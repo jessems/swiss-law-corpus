@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.6"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-02-16"
-source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5059/show_as_json"
+version: "2021-03-12"
+source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33160"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid
 
 (Härtefallverordnung-SO)
 
-Vom 07.12.2020 (Stand 16.02.2021)
+Vom 07.12.2020 (Stand 12.03.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Diese Verordnung bezweckt die Bereitstellung von finanziellen Mitteln zur Unterstützung von Unternehmen, welche aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den vom Bund angeordneten Massnamen zur Bekämpfung von Covid-19 im Sinne eines Härtefalls besonders betroffen sind.
+<sup>1</sup> Diese Verordnung bezweckt die Bereitstellung von finanziellen Mitteln zur Unterstützung von Unternehmen, welche aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den vom Bund angeordneten Massnahmen zur Bekämpfung von Covid-19 im Sinne eines Härtefalls besonders betroffen sind.
 
 ###### § 2 Verhältnis zu den Massnahmen des Bundes
 
@@ -53,25 +53,25 @@ beschliesst:
 
 # 2. Arten und Höchstgrenzen von Härtefallmassnahmen
 
-###### § 4 Härtefallbeiträge
+###### § 4 Härtefallmassnahmen\*
 
-<sup>1</sup> Die Fachstelle Standortförderung gewährt einmalig nicht rückzahlbare Härtefallbeiträge.\*
+<sup>1</sup> Härtefallmassnahmen werden in der Form von nicht rückzahlbaren Härtefallbeiträgen und Solidarbürgschaften gewährt.\*
 
-<sup>2</sup> Die Höhe des nicht rückzahlbaren Härtefallbeitrages beläuft sich pro Unternehmen auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019, jedoch auf höchstens 750'000 Franken.\*
+<sup>2</sup> Die Höchstgrenzen richten sich, vorbehältlich anderslautender Bestimmungen dieser Verordnung, nach der Covid-19-Härtefallverordnung des Bundes.\*
 
-<sup>2<sup>bis</sup></sup> In Abweichung von Absatz 2 kann der nicht rückzahlbare Härtefallbeitrag auf maximal 1.5 Millionen Franken erhöht werden, wenn die Eigentümer bzw. die Eigentümerinnen zusätzliches Eigenkapital einbringen oder Fremdkapitalgeber bzw. Fremdkapitalgeberinnen auf ihre Forderungen verzichten. Das zusätzliche Eigenkapital und der Forderungsverzicht müssen insgesamt mindestens dem vom Kanton zusätzlich gewährten Härtefallbeitrag entsprechen. Dabei bleibt der Höchstbeitrag auf 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 begrenzt.\*
+<sup>2<sup>bis</sup></sup> …\*
 
-<sup>3</sup> Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden sind, gilt der nach § 8 Absatz 2 berechnete Umsatz als durchschnittlicher Jahresumsatz der Jahre 2018 und 2019.
+<sup>3</sup> …\*
 
 ###### § 5 Solidarbürgschaft
 
-<sup>1</sup> Erreicht ein Unternehmen den maximalen Härtefallbeitrag von 750'000 Franken, kann die Fachstelle Standortförderung unter Vorbehalt von Absatz 2 und § 6 zusätzlich zu einem Härtefallbeitrag eine Solidarbürgschaft durch eine Bürgschaftsorganisation zusichern, sofern der verbürgte Kredit mindestens 500'000 Franken beträgt.\*
+<sup>1</sup> Erreicht ein Unternehmen die vorgesehene Höchstgrenze des Härtefallbeitrags, kann die Fachstelle Standortförderung unter Vorbehalt von Absatz 2 und § 4 Absatz 2 zusätzlich zu einem Härtefallbeitrag eine Solidarbürgschaft durch eine Bürgschaftsorganisation zusichern, sofern der verbürgte Kredit mindestens 500'000 Franken beträgt.\*
 
 <sup>2</sup> Die Höhe der vom Kanton mittels einer Bürgschaftsorganisation eingegangenen Bürgschaft beträgt pro Unternehmen höchstens 25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 jedoch höchstens 2 Millionen Franken (inkl. Zinszahlungen und Spesen).\*
 
 <sup>3</sup> Die Dauer einer Solidarbürgschaft nach dieser Verordnung beträgt höchstens zehn Jahre. Die nach dieser Verordnung gewährten Kredite sind innerhalb dieser Frist vollständig zu amortisieren.
 
-<sup>4</sup> Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden sind, gilt der nach § 8 Absatz 2 berechnete Umsatz als durchschnittlicher Jahresumsatz der Jahre 2018 und 2019.
+<sup>4</sup> …\*
 
 <sup>5</sup> Die Bürgschaft wird von der Bürgschaftsorganisation gewährt unter Verlustdeckung von 100 Prozent durch den Kanton. Die Fachstelle Standortförderung schliesst dazu mit der Bürgschaftsorganisation eine Leistungsvereinbarung ab. In der Leistungsvereinbarung werden insbesondere festgelegt:
 
@@ -84,86 +84,37 @@ beschliesst:
 
 <sup>6</sup> Der Bürgschaftsnehmer bzw. die Bürgschaftsnehmerin darf seine bzw. ihre Rechte und Pflichten aus dieser Verordnung oder aus dem Bürgschaftsvertrag weder abtreten noch sonst wie übertragen.
 
-###### § 6 Kumulation von Härtefallmassnahmen\*
-
-<sup>1</sup> Pro Unternehmen darf die rückzahlbare und die nicht rückzahlbare Unterstützung gesamthaft nicht mehr als 25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und höchstens 2.75 Millionen Franken betragen.\*
-
-<sup>1[[<sup>bis</sup>]]</sup> Bringen die Eigentümer bzw. die Eigentümerinnen zusätzliches Eigenkapital ein oder verzichten Fremdkapitalgeber bzw. Fremdkapitalgeberinnen gemäss § 4 Absatz 2<sup>bis</sup> auf Forderungen, darf die rückzahlbare und die nicht rückzahlbare Unterstützung pro Unternehmen gesamthaft nicht mehr als 25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 und höchstens 3.5 Millionen Franken betragen.\*
-
-<sup>2</sup> Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden sind, gilt der nach § 8 Absatz 2 berechnete Umsatz als durchschnittlicher Jahresumsatz der Jahre 2018 und 2019.
+###### § 6\* …\*
 
 # 3. Anforderungen an die Unternehmen
 
-###### § 7 Branchen, Rechtsform und UID-Nummer
+###### § 7 Branchen\*
 
-<sup>1</sup> Anspruchsberechtigt sind insbesondere Unternehmen in der Wertschöpfungskette der Eventbranche, Schausteller, Dienstleister der Reisebranche, Gastronomie- und Hotelleriebetriebe sowie touristische Betriebe, die
-
-- a)\* ihren Sitz am 1. Oktober 2020 im Kanton Solothurn haben;
-- b) als Einzelunternehmung, Personengesellschaft oder juristische Person konstituiert sind; und
-- c) über eine Unternehmens-Identifikationsnummer (UID-Nummer) verfügen.
-
-###### § 7a\* Unternehmen mit klar abgrenzbaren Tätigkeitsbereichen
-
-<sup>1</sup> Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden, können beantragen, dass die Anforderungen nach § 4 Absatz 2 und 3, § 5 Absatz 2, 3 und 4, § 6, § 8 Absatz 1 Buchstabe b und c, § 9 Absatz 1 Buchstabe c, § 10 sowie § 10a je Sparte separat beurteilt werden.
-
-###### § 8 Zeitpunkt der Gründung und Umsatz
-
-<sup>1</sup> Das Unternehmen belegt, dass:
-
-- a) es vor dem 1. März 2020 ins Handelsregister eingetragen worden ist oder, bei fehlendem Handelsregistereintrag, vor dem 1. März 2020 gegründet worden ist;
-- b) es im Durchschnitt der Jahre 2018 und 2019 einen Umsatz von mindestens 50'000 Franken erzielt hat;
-- c)\* seine Lohnkosten überwiegend in der Schweiz anfallen.
-
-<sup>2</sup> Hat das Unternehmen die Geschäftstätigkeit auf den 1. Januar 2020 oder später aufgenommen oder wurde es 2019 oder 2018 gegründet und sind darum die Geschäftsjahre 2019 oder 2018 überlang, so gilt als durchschnittlicher Umsatz nach Absatz 1 Buchstabe b der Umsatz, der zwischen dem 1. Januar 2018 und dem 29. Februar 2020 erzielt wurde, berechnet auf 12 Monate.
-
-###### § 9 Vermögens- und Kapitalsituation
-
-<sup>1</sup> Das Unternehmen hat zu belegen, dass es:
-
-- a) profitabel oder überlebensfähig ist;
-- b) die Massnahmen, die zum Schutz seiner Liquidität und seiner Kapitalbasis nötig sind, ergriffen hat;
-- c) keinen Anspruch auf branchenspezifische Covid-19-Finanzhilfen des Bundes in den Bereichen Kultur, Sport, öffentlicher Verkehr oder Medien hat.
-
-<sup>2</sup> Als profitabel oder überlebensfähig gilt ein Unternehmen, das:
+<sup>1</sup> Anspruchsberechtigt sind insbesondere Unternehmen in der Wertschöpfungskette der Eventbranche, Schausteller, Dienstleister der Reisebranche, Gastronomie- und Hotelleriebetriebe sowie touristische Betriebe.\*
 
 - a)\* …
-- b) sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem Konkursverfahren oder in Liquidation befindet;
-- c)\* sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat, es sei denn, dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist.
-- d)\* …
+- b)\* …
+- c)\* …
 
-###### § 10 Umsatzrückgang
+###### § 7<sup>bis</sup>\* Anforderungen und Einschränkung der Verwendung von Härtefallmassnahmen
 
-<sup>1</sup> Das Unternehmen belegt, dass sein Jahresumsatz 2020 in Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie unter 60 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 liegt.
+<sup>1</sup> Die Anforderungen, unter denen der Kanton Härtefallmassnahmen gewähren kann, sowie die Einschränkung der Verwendung dieser erhaltenen Härtefallmassnahmen, richten sich, soweit diese Verordnung nichts anderes vorsieht, nach der Covid-19-Härtefallverordnung des Bundes.
 
-<sup>1<sup>bis</sup></sup> Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz der letzten 12 Monate verwenden.\*
+###### § 7a\* …
 
-<sup>2</sup> Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden sind, gilt der nach § 8 Absatz 2 berechnete Umsatz als durchschnittlicher Jahresumsatz der Jahre 2018 und 2019.
+###### § 8\* …
 
-###### § 10a\* Ungedeckte Fixkosten
+###### § 9\* …
 
-<sup>1</sup> Das Unternehmen bestätigt, dass aus dem Umsatzrückgang am Jahresende 2020 bzw. bei einer Berechnung nach § 10 Absatz 1<sup>bis</sup> am Ende der 12 Monate erhebliche ungedeckte Fixkosten resultieren.\*
+###### § 10\* …
 
-###### § 10b\* Entfallende Anspruchsvoraussetzungen für behördlich geschlossene Unternehmen
+###### § 10a\* …
 
-<sup>1</sup> Für Unternehmen, die aufgrund von Massnahmen des Bundes oder des Kantons zur Eindämmung der Covid-19-Epidemie ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage schliessen müssen, entfallen die Anspruchsvoraussetzungen nach den §§ 9 Absatz 1 Buchstabe b und 10 Absätze 1 und 1<sup>bis</sup>.\*
+###### § 10b\* …
 
-###### § 10c\* Anspruchsvoraussetzungen für teilgeschlossene Unternehmen
+###### § 10c\* …
 
-<sup>1</sup> Als teilgeschlossen gelten Unternehmen, die aufgrund von Massnahmen des Bundes oder des Kantons zur Eindämmung der Covid-19-Epidemie ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage teilweise schliessen müssen.
-
-<sup>2</sup> Das teilgeschlossene Unternehmen belegt, dass
-
-- a) sein Jahresumsatz 2020 oder der Umsatz der letzten 12 Monate in Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie unter 75 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 liegt; und
-- b) mehr als 25 Prozent der Umsatzeinbusse (im Vergleich mit dem durchschnittlichen Jahresumsatz 2018 und 2019) durch die behördliche Schliessung verursacht wurde.
-
-###### § 11 Einschränkung der Verwendung
-
-<sup>1</sup> Das Unternehmen bestätigt gegenüber dem Kanton, dass es:
-
-- a)\* während drei Jahren oder bis zur Rückzahlung der erhaltenen Härtefallmassnahmen
-  -  keine Dividenden oder Tantiemen beschliesst oder ausschüttet oder Kapitaleinlagen rückerstattet, und
-  -  keine Darlehen an seine Eigentümer bzw. Eigentümerinnen vergibt;
-- b) die ihm gewährten Mittel nicht an eine mit ihm direkt oder indirekt verbundene Gruppengesellschaft, die ihren Sitz nicht in der Schweiz hat, überträgt; zulässig ist jedoch insbesondere das Erfüllen vorbestehender ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer Gruppenstruktur.
+###### § 11\* …
 
 ###### § 12 Ausschluss der Anspruchsberechtigung
 
@@ -178,9 +129,11 @@ beschliesst:
 
 <sup>1</sup> Das Gesuch ist mit Originalunterschrift der zeichnungsberechtigten Personen per Post sowie als Scan in elektronischer Form bei der Fachstelle Standortförderung über die vom Kanton bezeichneten digitalen Kanäle einzureichen. Die Unterlagen zum Gesuch sind ausschliesslich in elektronischer Form einzureichen.
 
-<sup>2</sup> Unternehmen haben das Gesuchsformular vollständig auszufüllen und sämtliche einverlangten Unterlagen gemäss § 16 einzureichen. Unvollständige Gesuche können ohne Begründung abgelehnt oder in der Bearbeitung zurückgestellt werden.
+<sup>2</sup> Unternehmen haben das Gesuchsformular vollständig auszufüllen und sämtliche für die Gesuchsprüfung notwendigen Unterlagen einzureichen. Unvollständige Gesuche können abgelehnt oder in der Bearbeitung zurückgestellt werden.\*
 
-<sup>3</sup> Fragen zum Gesuch können bei der Fachstelle Standortförderung in digitaler Form gestellt werden. Eine Rückmeldung erfolgt primär auf demselben Weg oder durch eine telefonische Kontaktaufnahme vonseiten der Fachstelle Standortförderung.
+<sup>2<sup>bis</sup></sup> Die im Gesuch gemachten Angaben gelten als verbindliche Selbstdeklaration. Es kann eine stichprobenweise Überprüfung erfolgen.\*
+
+<sup>3</sup> …\*
 
 ###### § 14 Frist zur Gesuchseinreichung
 
@@ -188,27 +141,9 @@ beschliesst:
 
 ###### § 15 Eintretensvoraussetzung
 
-<sup>1</sup> Auf Gesuche um Gewährung von Härtefallmassnahmen von Unternehmen, welche ihren Sitz gemäss Handelsregistereintrag oder UID-Register per 1. Oktober 2020 nicht im Kanton Solothurn haben, wird nicht eingetreten. Im falschen Kanton eingereichte Gesuche werden nicht weitergeleitet.
+<sup>1</sup> Auf Gesuche um Gewährung von Härtefallmassnahmen von Unternehmen, welche ihren Sitz gemäss Handelsregistereintrag oder UID-Register per 1. Oktober 2020 in einem anderen Kanton haben, wird nicht eingetreten. Im falschen Kanton eingereichte Gesuche werden nicht weitergeleitet.\*
 
-###### § 16 Einzureichende Unterlagen
-
-<sup>1</sup> Unternehmen, welche Härtefallmassnahmen im Sinne dieser Verordnung beantragen, haben unter Vorbehalt von § 10b folgende Unterlagen einzureichen:\*
-
-- a) vollständig ausgefülltes Gesuch gemäss § 13 Absatz 1;
-- b)\* Auszug aus dem Betreibungsregister (Ausstellungsdatum höchstens 30 Tage vor Antragstellung) und für ein allfälliges per 15. März 2020 hängiges Betreibungsverfahren für Sozialversicherungsbeiträge das Zahlungsbeleg oder die unterzeichnete Vereinbarung der Zahlungsplanung;
-- c)\* Auszug aus dem Handelsregister (Ausstellungsdatum höchstens 30 Tage vor Antragstellung) oder Bescheinigung über den Beginn der Selbständigkeit durch die zuständige Ausgleichskasse (falls das Unternehmen nicht im Handelsregister eingetragen ist);
-- d)\* …
-- e) letzte definitive Steuerverfügung (falls steuerpflichtig);
-- f)\* Jahresabschlüsse 2018 und 2019 (revidierte Jahresrechnung mit Bericht der Revisionsstelle, falls das Unternehmen der Revisionspflicht unterliegt);
-- g)\* durch einen Treuhänder bzw. eine Treuhänderin bestätigter definitiver Jahresabschluss 2020; soweit dieser noch nicht vorliegt, ist die durch einen Treuhänder bzw. eine Treuhänderin bestätigte provisorische Fassung einzureichen;
-- h)\* durch einen Treuhänder bzw. eine Treuhänderin bestätigte Jahresumsätze 2018, 2019, 2020 bzw. Monatsumsätze 2021 bei Umsatzrückgang gemäss § 10 Absatz 1<sup>bis</sup>;
-- i)\* Kontobescheinigung des Geschäftskontos per 31. Dezember 2020;
-- j)\* …
-- k)\* Fixkostenübersicht.
-
-<sup>2</sup> Zur Überprüfung der Anforderungen an die Unternehmen gemäss dieser Verordnung, kann die Fachstelle Standortförderung weitere Belege einverlangen.
-
-<sup>3</sup> Soweit keine Unterlagen einverlangt werden, gelten die im Gesuch gemachten Angaben als verbindliche Selbstdeklaration. Es kann eine stichprobenweise Überprüfung erfolgen.
+###### § 16\* …
 
 ###### § 17 Datenbekanntgabe
 
@@ -240,7 +175,7 @@ beschliesst:
 <sup>1</sup> Leistungen gemäss dieser Verordnung werden von einem Unternehmen ganz oder teilweise zurückgefordert,
 
 - a) falls nachträglich Tatsachen bekannt werden, die das Unternehmen im Zusammenhang mit der Beantragung einer Härtefallmassnahme gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer die gewährte Härtefallmassnahme hätte verweigert werden müssen;
-- b) falls § 11 dieser Verordnung nicht eingehalten wird.
+- b)\* falls die Einschränkung der Verwendung von Härtefallmassnahmen gemäss § 7<sup>bis</sup> nicht eingehalten wird.
 
 <sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^7].
 
@@ -270,7 +205,7 @@ Die Notverordnung gilt längstens bis zum 31. Dezember 2021.
 
 Publiziert im Amtsblatt vom 11. Dezember 2020.
 
-Vom Kantonsrat genehmigt am ... (KRB Nr. ...).
+Vom Kantonsrat genehmigt am 16. Dezember 2021 (KRB Nr. RG 0233/2020).
 
 GS 2020, 79
 
@@ -328,6 +263,34 @@ GS 2020, 79
 | 15.02.2021 | 16.02.2021 | § 16 Abs. 1, h) | geändert | GS 2021, 8 |
 | 15.02.2021 | 16.02.2021 | § 16 Abs. 1, i) | geändert | GS 2021, 8 |
 | 15.02.2021 | 16.02.2021 | § 16 Abs. 1, j) | aufgehoben | GS 2021, 8 |
+| 11.03.2021 | 12.03.2021 | § 4 | Sachüberschrift geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 4 Abs. 1 | geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 4 Abs. 2 | geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 4 Abs. 2<sup>bis</sup> | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 4 Abs. 3 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 5 Abs. 1 | geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 5 Abs. 4 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 6 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 7 | Sachüberschrift geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 7 Abs. 1 | geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 7 Abs. 1, a) | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 7 Abs. 1, b) | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 7 Abs. 1, c) | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 7<sup>bis</sup> | eingefügt | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 7a | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 8 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 9 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 10 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 10a | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 10b | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 10c | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 11 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 13 Abs. 2 | geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 13 Abs. 2<sup>bis</sup> | eingefügt | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 13 Abs. 3 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 15 Abs. 1 | geändert | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 16 | aufgehoben | GS 2021, 10 |
+| 11.03.2021 | 12.03.2021 | § 20 Abs. 1, b) | geändert | GS 2021, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -335,37 +298,64 @@ GS 2020, 79
 |---|---|---|---|---|
 | Erlass | 07.12.2020 | 01.01.2021 | Erstfassung | GS 2020, 79 |
 | § 2 Abs. 2 | 24.12.2020 | 01.01.2021 | geändert | GS 2020, 94 |
+| § 4 | 11.03.2021 | 12.03.2021 | Sachüberschrift geändert | GS 2021, 10 |
 | § 4 Abs. 1 | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 4 Abs. 1 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
 | § 4 Abs. 2 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 4 Abs. 2 | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 4 Abs. 2 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
 | § 4 Abs. 2<sup>bis</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 4 Abs. 2<sup>bis</sup> | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 4 Abs. 2<sup>bis</sup> | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
+| § 4 Abs. 3 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 5 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 5 Abs. 1 | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 5 Abs. 1 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
 | § 5 Abs. 2 | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 5 Abs. 4 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 6 | 19.01.2021 | 20.01.2021 | Sachüberschrift geändert | GS 2021, 3 |
+| § 6 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 6 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 6 Abs. 1 | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
 | § 6 Abs. 1[[<sup>bis</sup>]] | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 6 Abs. 1[[<sup>bis</sup>]] | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 7 | 11.03.2021 | 12.03.2021 | Sachüberschrift geändert | GS 2021, 10 |
+| § 7 Abs. 1 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
 | § 7 Abs. 1, a) | 15.12.2020 | 01.01.2021 | geändert | GS 2020, 85 |
+| § 7 Abs. 1, a) | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
+| § 7 Abs. 1, b) | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
+| § 7 Abs. 1, c) | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
+| § 7<sup>bis</sup> | 11.03.2021 | 12.03.2021 | eingefügt | GS 2021, 10 |
 | § 7a | 24.12.2020 | 01.01.2021 | eingefügt | GS 2020, 94 |
+| § 7a | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
+| § 8 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 8 Abs. 1, c) | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 9 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 9 Abs. 2, a) | 19.01.2021 | 20.01.2021 | aufgehoben | GS 2021, 3 |
 | § 9 Abs. 2, c) | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 9 Abs. 2, d) | 19.01.2021 | 20.01.2021 | aufgehoben | GS 2021, 3 |
+| § 10 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 10 Abs. 1<sup>bis</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 10a | 24.12.2020 | 01.01.2021 | eingefügt | GS 2020, 94 |
+| § 10a | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 10a Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 10b | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
+| § 10b | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 10b Abs. 1 | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
 | § 10c | 15.02.2021 | 16.02.2021 | eingefügt | GS 2021, 8 |
+| § 10c | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
+| § 11 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 11 Abs. 1, a) | 24.12.2020 | 01.01.2021 | geändert | GS 2020, 94 |
 | § 11 Abs. 1, a) | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 11 Abs. 1, a), 1. | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 11 Abs. 1, a), 2. | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 12 Abs. 1, b) | 15.02.2021 | 16.02.2021 | geändert | GS 2021, 8 |
+| § 13 Abs. 2 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
+| § 13 Abs. 2<sup>bis</sup> | 11.03.2021 | 12.03.2021 | eingefügt | GS 2021, 10 |
+| § 13 Abs. 3 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 14 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
+| § 15 Abs. 1 | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
+| § 16 | 11.03.2021 | 12.03.2021 | aufgehoben | GS 2021, 10 |
 | § 16 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 16 Abs. 1, b) | 19.01.2021 | 20.01.2021 | geändert | GS 2021, 3 |
 | § 16 Abs. 1, c) | 24.12.2020 | 01.01.2021 | geändert | GS 2020, 94 |
@@ -380,6 +370,7 @@ GS 2020, 79
 | § 16 Abs. 1, j) | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 16 Abs. 1, j) | 15.02.2021 | 16.02.2021 | aufgehoben | GS 2021, 8 |
 | § 16 Abs. 1, k) | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
+| § 20 Abs. 1, b) | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
 | Titel 6. | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 20<sup>bis</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 20<sup>ter</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
