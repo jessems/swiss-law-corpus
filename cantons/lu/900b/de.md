@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-20"
-source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/3710/show_as_json"
+version: "2021-03-13"
+source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/3720/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie
 
-vom 09.12.2020 (Stand 20.01.2021)
+vom 09.12.2020 (Stand 13.03.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -84,7 +84,8 @@ beschliesst:
 - e. durchschnittlicher Jahresumsatz 2018 und 2019 unter dem durch das Bundesrecht festgesetzten Betrag,
 - f. \* laufendes Betreibungsverfahren für Sozialversicherungsbeiträge, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen,
 - g. \* Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration,
-- h. \* ausstehende Staatssteuern der Steuerjahre 2018 oder früher oder laufendes Betreibungsverfahren für Staatssteuern der Steuerjahre 2019 und 2020, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen.
+- h. \* ausstehende Staatssteuern und direkte Bundessteuern der Steuerjahre 2019 oder früher oder laufendes Betreibungsverfahren für Staatssteuern oder direkte Bundessteuern des Steuerjahres 2020, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen,
+- i. \* rechtskräftige oder hängige Veranlagung der Steuerjahre 2018, 2019 oder 2020 nach pflichtgemässem Ermessen.
 
 <sup>4</sup> Die Unternehmen bestätigen im Gesuch, dass sie keines der Ausschlusskriterien erfüllen, andernfalls wird das Gesuch nicht weiterbearbeitet. Ausgeschlossene Unternehmen werden durch das Finanzdepartement informiert.
 
@@ -142,7 +143,7 @@ beschliesst:
 
 ###### § 13 Missbrauchsbekämpfung
 
-<sup>1</sup> Stellt sich im Nachhinein heraus, dass ein unterstütztes Unternehmen gegen das Verwendungsverbot gemäss Artikel 6 der Covid-19-Härtefallverordnung verstösst oder im Gesuch falsche Angaben gemacht hat, kann der Kreditvertrag von der Luzerner Kantonalbank gekündigt oder die Rückzahlung des gewährten Beitrages verlangt werden. \*
+<sup>1</sup> Stellt sich im Nachhinein heraus, dass ein unterstütztes Unternehmen gegen das Verwendungsverbot gemäss Artikel 6 der Covid-19-Härtefallverordnung verstösst, im Gesuch falsche Angaben gemacht hat oder innerhalb eines Jahres seit Gewährung oder vor Rückzahlung der Unterstützung in missbräuchlicher Absicht Personal entlässt oder den Betrieb aufgibt, kann der Kreditvertrag von der Luzerner Kantonalbank gekündigt oder die Rückzahlung des gewährten Beitrages verlangt werden. \*
 
 <sup>2</sup> Zur Überprüfung der im Gesuch gemachten Angaben können das externe Wirtschaftsprüfungsunternehmen, die Luzerner Kantonalbank und die zuständigen kantonalen Stellen bei den Unternehmen Stichprobenkontrollen durchführen. Dieses Recht ist in die entsprechenden Verträge aufzunehmen.
 
@@ -182,6 +183,10 @@ beschliesst:
 
 <sup>1</sup> Der Vollzug dieser Verordnung obliegt dem Finanzdepartement und der Dienststelle Raum und Wirtschaft.
 
+###### § 18a \* Übergangsbestimmung der Änderung vom 12. März 2021
+
+<sup>1</sup> Die Änderung von § 7 Absatz 3h und i vom 12. März 2021 ist auf alle hängigen Gesuche anwendbar.
+
 ###### § 19 Inkrafttreten und Befristung
 
 <sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Dezember 2020 in Kraft und gilt bis zum 31. Dezember 2021. Sie ist zu veröffentlichen.
@@ -201,11 +206,15 @@ G 2020-097
 | § 7 Abs. 3, f. | 19.01.2021 | 20.01.2021 | geändert | G 2021-008 |
 | § 7 Abs. 3, g. | 19.01.2021 | 20.01.2021 | geändert | G 2021-008 |
 | § 7 Abs. 3, h. | 19.01.2021 | 20.01.2021 | eingefügt | G 2021-008 |
+| § 7 Abs. 3, h. | 12.03.2021 | 13.03.2021 | geändert | G 2021-016 |
+| § 7 Abs. 3, i. | 12.03.2021 | 13.03.2021 | eingefügt | G 2021-016 |
 | § 7 Abs. 5 | 19.01.2021 | 20.01.2021 | eingefügt | G 2021-008 |
 | § 8 | 19.01.2021 | 20.01.2021 | Titel geändert | G 2021-008 |
 | § 8 Abs. 3<sup>bis</sup> | 19.01.2021 | 20.01.2021 | eingefügt | G 2021-008 |
 | § 9 Abs. 6 | 19.01.2021 | 20.01.2021 | geändert | G 2021-008 |
 | § 13 Abs. 1 | 19.01.2021 | 20.01.2021 | geändert | G 2021-008 |
+| § 13 Abs. 1 | 12.03.2021 | 13.03.2021 | geändert | G 2021-016 |
+| § 18a | 12.03.2021 | 13.03.2021 | eingefügt | G 2021-016 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -225,6 +234,10 @@ G 2020-097
 | 19.01.2021 | 20.01.2021 | § 8 Abs. 3<sup>bis</sup> | eingefügt | G 2021-008 |
 | 19.01.2021 | 20.01.2021 | § 9 Abs. 6 | geändert | G 2021-008 |
 | 19.01.2021 | 20.01.2021 | § 13 Abs. 1 | geändert | G 2021-008 |
+| 12.03.2021 | 13.03.2021 | § 7 Abs. 3, h. | geändert | G 2021-016 |
+| 12.03.2021 | 13.03.2021 | § 7 Abs. 3, i. | eingefügt | G 2021-016 |
+| 12.03.2021 | 13.03.2021 | § 13 Abs. 1 | geändert | G 2021-016 |
+| 12.03.2021 | 13.03.2021 | § 18a | eingefügt | G 2021-016 |
 
 [^1]: SR 818.102
 [^2]: SR 951.262
