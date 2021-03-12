@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-20"
-source: "https://www.lexfind.ch/tolv/194295/de"
+version: "2021-03-13"
+source: "https://www.lexfind.ch/tolv/200581/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 900b
 Verordnung
 über Härtefallmassnahmen für Luzerner
 Unternehmen im Zusammenhang mit der Covid-19Epidemie
-vom 9. Dezember 2020 (Stand 20. Januar 2021)
+vom 9. Dezember 2020 (Stand 13. März 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 12 Absatz 1 des Covid-19-Gesetzes vom 25. September 2020 1, Artikel 12 Absatz 1 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 20202 und § 9 Absatz 1a des
@@ -170,9 +170,12 @@ f. * laufendes Betreibungsverfahren für Sozialversicherungsbeiträge, es sei de
 Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung
 vor oder das Verfahren ist durch Zahlung abgeschlossen,
 g. * Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration,
-h. * ausstehende Staatssteuern der Steuerjahre 2018 oder früher oder laufendes Betreibungsverfahren für Staatssteuern der Steuerjahre 2019 und 2020, es sei denn, zum
-Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung
-vor oder das Verfahren ist durch Zahlung abgeschlossen.
+h. * ausstehende Staatssteuern und direkte Bundessteuern der Steuerjahre 2019 oder
+früher oder laufendes Betreibungsverfahren für Staatssteuern oder direkte Bundessteuern des Steuerjahres 2020, es sei denn, zum Zeitpunkt der Einreichung des
+Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das Verfahren ist durch
+Zahlung abgeschlossen,
+i. * rechtskräftige oder hängige Veranlagung der Steuerjahre 2018, 2019 oder 2020
+nach pflichtgemässem Ermessen.
 4
 Die Unternehmen bestätigen im Gesuch, dass sie keines der Ausschlusskriterien erfüllen, andernfalls wird das Gesuch nicht weiterbearbeitet. Ausgeschlossene Unternehmen
 werden durch das Finanzdepartement informiert.
@@ -199,13 +202,14 @@ insbesondere bezüglich Liquiditätsbedarf, Verschuldungsfaktor, Kredithöhe und
 
 Die Gesuche von Unternehmen, die auf Anordnung des Bundes oder des Kantons ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40
 Tage schliessen müssen, werden einer Plausibilitätsprüfung unterzogen. *
-4
-
-Das externe Wirtschaftsprüfungsunternehmen übermittelt die geprüften Härtefallgesuche der Expertengruppe mit einem Antrag zum Entscheid.
 
 Nr. 900b
 
 5
+
+4
+
+Das externe Wirtschaftsprüfungsunternehmen übermittelt die geprüften Härtefallgesuche der Expertengruppe mit einem Antrag zum Entscheid.
 
 § 9
 
@@ -251,6 +255,14 @@ Das Finanzdepartement kann den Zinssatz nach Absatz 2 jährlich per 31. März an
 auf die Covid-19-Solidarbürgschaftsverordnung vom 25. März 20206 gewährten Krediten. Es hört dabei die Luzerner Kantonalbank an. Das Zinsanpassungsrecht ist in die
 Verträge aufzunehmen.
 
+6
+
+SR 951.261
+
+6
+
+Nr. 900b
+
 § 11
 
 Kreditsicherungsvertrag
@@ -262,13 +274,6 @@ Kanton durch das Finanzdepartement unterzeichnet.
 2
 
 Die Kreditsicherungsgarantien sind auf 100 Prozent des von der Luzerner Kantonalbank gewährten Kreditbetrages begrenzt.
-6
-
-SR 951.261
-
-6
-
-Nr. 900b
 
 § 12
 
@@ -289,8 +294,10 @@ Im Übrigen gilt Artikel 12a des Covid-19-Gesetzes und Artikel 9 der Covid-19-H�
 § 13
 
 Missbrauchsbekämpfung
-Stellt sich im Nachhinein heraus, dass ein unterstütztes Unternehmen gegen das Verwendungsverbot gemäss Artikel 6 der Covid-19-Härtefallverordnung verstösst oder im
-Gesuch falsche Angaben gemacht hat, kann der Kreditvertrag von der Luzerner Kantonalbank gekündigt oder die Rückzahlung des gewährten Beitrages verlangt werden. *
+Stellt sich im Nachhinein heraus, dass ein unterstütztes Unternehmen gegen das Verwendungsverbot gemäss Artikel 6 der Covid-19-Härtefallverordnung verstösst, im Gesuch falsche Angaben gemacht hat oder innerhalb eines Jahres seit Gewährung oder vor
+Rückzahlung der Unterstützung in missbräuchlicher Absicht Personal entlässt oder den
+Betrieb aufgibt, kann der Kreditvertrag von der Luzerner Kantonalbank gekündigt oder
+die Rückzahlung des gewährten Beitrages verlangt werden. *
 1
 
 2
@@ -305,6 +312,10 @@ Die durch den Kanton abgesicherten Kredite werden von der Luzerner Kantonalbank
 bewirtschaftet.
 1
 
+Nr. 900b
+
+7
+
 2
 
 Die Luzerner Kantonalbank informiert die Dienststelle Raum und Wirtschaft mindestens halbjährlich über Amortisations- und Zinszahlungsrückstände bei den gesicherten
@@ -313,10 +324,6 @@ Krediten.
 
 Nach Eintritt eines Garantieverlustes wird das übliche Inkassoverfahren des Kantons
 eingeleitet.
-
-Nr. 900b
-
-7
 
 5 Schlussbestimmungen
 § 15
@@ -363,13 +370,6 @@ Der Vollzug dieser Verordnung obliegt dem Finanzdepartement und der Dienststelle
 Raum und Wirtschaft.
 1
 
-§ 19
-
-Inkrafttreten und Befristung
-Die Verordnung tritt rückwirkend auf den 1. Dezember 2020 in Kraft und gilt bis zum
-31. Dezember 2021. Sie ist zu veröffentlichen.
-1
-
 7
 8
 9
@@ -382,6 +382,23 @@ SRL Nr. 73a
 
 Nr. 900b
 
+§ 18a *
+
+Übergangsbestimmung der Änderung vom 12. März 2021
+Die Änderung von § 7 Absatz 3h und i vom 12. März 2021 ist auf alle hängigen Gesuche anwendbar.
+1
+
+§ 19
+
+Inkrafttreten und Befristung
+Die Verordnung tritt rückwirkend auf den 1. Dezember 2020 in Kraft und gilt bis zum
+31. Dezember 2021. Sie ist zu veröffentlichen.
+1
+
+Nr. 900b
+
+9
+
 Änderungstabelle - nach Paragraf
 Element
 Erlass
@@ -393,11 +410,15 @@ Erlass
 § 7 Abs. 3, f.
 § 7 Abs. 3, g.
 § 7 Abs. 3, h.
+§ 7 Abs. 3, h.
+§ 7 Abs. 3, i.
 § 7 Abs. 5
 §8
 § 8 Abs. 3bis
 § 9 Abs. 6
 § 13 Abs. 1
+§ 13 Abs. 1
+§ 18a
 
 Beschlussdatum
 09.12.2020
@@ -409,11 +430,15 @@ Beschlussdatum
 19.01.2021
 19.01.2021
 19.01.2021
+12.03.2021
+12.03.2021
 19.01.2021
 19.01.2021
 19.01.2021
 19.01.2021
 19.01.2021
+12.03.2021
+12.03.2021
 
 Inkrafttreten
 01.12.2020
@@ -425,11 +450,15 @@ Inkrafttreten
 20.01.2021
 20.01.2021
 20.01.2021
+13.03.2021
+13.03.2021
 20.01.2021
 20.01.2021
 20.01.2021
 20.01.2021
 20.01.2021
+13.03.2021
+13.03.2021
 
 Änderung
 Erstfassung
@@ -441,11 +470,15 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 Titel geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 
 Fundstelle G
 G 2020-097
@@ -457,15 +490,19 @@ G 2021-002
 G 2021-008
 G 2021-008
 G 2021-008
+G 2021-016
+G 2021-016
 G 2021-008
 G 2021-008
 G 2021-008
 G 2021-008
 G 2021-008
+G 2021-016
+G 2021-016
+
+10
 
 Nr. 900b
-
-9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -483,6 +520,10 @@ Beschlussdatum
 19.01.2021
 19.01.2021
 19.01.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
 
 Inkrafttreten
 01.12.2020
@@ -499,6 +540,10 @@ Inkrafttreten
 20.01.2021
 20.01.2021
 20.01.2021
+13.03.2021
+13.03.2021
+13.03.2021
+13.03.2021
 
 Element
 Erlass
@@ -515,6 +560,10 @@ Erlass
 § 8 Abs. 3bis
 § 9 Abs. 6
 § 13 Abs. 1
+§ 7 Abs. 3, h.
+§ 7 Abs. 3, i.
+§ 13 Abs. 1
+§ 18a
 
 Änderung
 Erstfassung
@@ -531,6 +580,10 @@ Titel geändert
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2020-097
@@ -547,3 +600,7 @@ G 2021-008
 G 2021-008
 G 2021-008
 G 2021-008
+G 2021-016
+G 2021-016
+G 2021-016
+G 2021-016
