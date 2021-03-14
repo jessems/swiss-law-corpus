@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210301-it-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210315/it/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210315-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia di COVID-19 nella sit
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 19 giugno 2020 (Stato 1° marzo 2021)
+del 19 giugno 2020 (Stato 15 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -113,13 +113,13 @@ Sono esentate dalla quarantena dei contatti le persone che:
 
 Le persone sottoposte alla quarantena dei contatti possono concluderla anticipatamente se:
 
-- a.
-  presentano all’autorità cantonale competente il risultato negativo di una delle seguenti analisi eseguite a proprie spese, purché l’analisi sia stata eseguita a partire dal settimo giorno di quarantena:
-  - 1. analisi di biologia molecolare per il SARS-CoV-2,
-  - 2. test rapidi per il SARS-CoV-2; e
+- a.[^21]
+  presentano all’autorità cantonale competente il risultato negativo di una delle seguenti analisi, purché l’analisi sia stata eseguita al più presto il settimo giorno di quarantena:
+  - [tab] 1. analisi di biologia molecolare per il SARS-CoV-2,
+  - [tab] 2. test rapido SARS-CoV-2 secondo lo standard diagnostico; e
 - b. l’autorità cantonale competente acconsente alla conclusione della quarantena.
 
-<sup>3</sup> Le persone che concludono anticipatamente la quarantena dei contatti secondo il capoverso 2 devono portare una mascherina facciale e tenersi a una distanza di almeno 1,5 metri da altre persone al di fuori del proprio domicilio o del proprio alloggio sino al giorno in cui sarebbe dovuta durare la quarantena.
+<sup>3</sup> Le persone a partire dai 12 anni che concludono anticipatamente la quarantena dei contatti secondo il capoverso 2 devono portare una mascherina facciale e tenersi a una distanza di almeno 1,5 metri da altre persone al di fuori del proprio domicilio o del proprio alloggio sino al giorno in cui sarebbe dovuta durare la quarantena.[^22]
 
 ###### Art. 3f Isolamento
 
@@ -154,7 +154,7 @@ Al piano di protezione si applicano le seguenti prescrizioni:
 - a. il piano deve prevedere provvedimenti concernenti l’igiene e il distanziamento per la struttura o la manifestazione;
 - b. deve prevedere provvedimenti che garantiscano il rispetto dell’obbligo della mascherina di cui all’articolo 3*b*;
 - c. deve prevedere provvedimenti che limitino l’accesso alla struttura o alla manifestazione in modo da garantire il rispetto della distanza obbligatoria. La prescrizione non si applica all’accesso ai veicoli dei trasporti pubblici;
-- d. se sono presenti persone esentate dall’obbligo della mascherina facciale in virtù dell’articolo 3*b* capoverso 2 o dell’articolo 6*e* o 6*f*, deve essere mantenuta la distanza obbligatoria o devono essere adottate ulteriori misure di protezione idonee, quale l’installazione di barriere efficaci. Se a causa del tipo di attività o delle circostanze locali questo non è possibile, occorre prevedere la registrazione dei dati di contatto delle persone presenti secondo l’articolo 5.[^21]
+- d. se sono presenti persone esentate dall’obbligo della mascherina facciale in virtù dell’articolo 3*b* capoverso 2 o dell’articolo 6*e* o 6*f*, deve essere mantenuta la distanza obbligatoria o devono essere adottate ulteriori misure di protezione idonee, quale l’installazione di barriere efficaci. Se a causa del tipo di attività o delle circostanze locali questo non è possibile, occorre prevedere la registrazione dei dati di contatto delle persone presenti secondo l’articolo 5.[^23]
 
 <sup>3</sup> Le prescrizioni di cui al capoverso 2 sono precisate nell’allegato 1. Il Dipartimento federale dell’interno (DFI) le aggiorna d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) in base allo stato attuale della scienza.
 
@@ -164,11 +164,11 @@ Al piano di protezione si applicano le seguenti prescrizioni:
 
 <sup>1</sup> In caso di registrazione dei dati di contatto secondo il numero 4 dell’allegato 1, le persone interessate devono essere informate in merito alla registrazione e all’impiego dei dati. Se i dati di contatto sono già disponibili, segnatamente negli istituti di formazione o in occasione di eventi privati, occorre informare in merito all’impiego.
 
-<sup>2</sup> Su richiesta, i dati di contatto devono essere trasmessi senza indugio in forma elettronica ai servizi cantonali competenti per l’identificazione e l’informazione delle persone sospette contagiate conformemente all’articolo 33 LEp.[^22]
+<sup>2</sup> Su richiesta, i dati di contatto devono essere trasmessi senza indugio in forma elettronica ai servizi cantonali competenti per l’identificazione e l’informazione delle persone sospette contagiate conformemente all’articolo 33 LEp.[^24]
 
 <sup>3</sup> I dati di contatto rilevati non possono essere trattati per nessun altro scopo e devono essere conservati fino a 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura e in seguito immediatamente cancellati.
 
-###### Art. 5a[^23] Disposizioni particolari per le strutture della ristorazione, i bar, i club, le discoteche e le sale da ballo
+###### Art. 5a[^25] Disposizioni particolari per le strutture della ristorazione, i bar, i club, le discoteche e le sale da ballo
 
 <sup>1</sup> L’esercizio di strutture della ristorazione, bar, club, discoteche e sale da ballo è vietato.
 
@@ -191,9 +191,9 @@ Il divieto non vige per le strutture seguenti:
 
 <sup>3</sup> Le strutture di cui al capoverso 2 lettere a e d possono restare aperte tra le ore 06.00 e le ore 23.00.
 
-###### Art. 5a<sup>bis</sup>[^24]
+###### Art. 5a<sup>bis</sup>[^26]
 
-###### Art. 5b[^25] Disposizioni particolari per le località di sport invernali
+###### Art. 5b[^27] Disposizioni particolari per le località di sport invernali
 
 <sup>1</sup> I Comuni con comprensori sciistici e numerosi ospiti che praticano sport invernali (località di sport invernali) devono elaborare e attuare un piano di protezione che preveda misure per garantire il rispetto delle prescrizioni sul distanziamento e per evitare assembramenti di persone nello spazio pubblico.
 
@@ -206,7 +206,7 @@ Il piano di protezione deve prevedere segnatamente quanto segue:
 - c. l’indicazione dei luoghi in cui possono essere effettuati i test COVID-19;
 - d. l’impiego di personale per sorvegliare il rispetto delle misure.
 
-###### Art. 5c[^26] Disposizioni particolari per i gestori di comprensori sciistici
+###### Art. 5c[^28] Disposizioni particolari per i gestori di comprensori sciistici
 
 <sup>1</sup> Per comprensorio sciistico s’intende l’insieme degli impianti di trasporto di un gestore, compresi le piste da sci e da slitta e altri impianti per sport sulla neve.
 
@@ -241,7 +241,7 @@ I Cantoni verificano regolarmente se il piano di protezione è attuato in modo c
 - a. dopo una prima ingiunzione, il gestore non attua correttamente il piano di protezione;
 - b. non è più adempiuta una delle condizioni di cui al capoverso 3 lettere a–d.
 
-###### Art. 5d[^27] Disposizioni particolari per le strutture culturali, ricreative, per il tempo libero e sportive
+###### Art. 5d[^29] Disposizioni particolari per le strutture culturali, ricreative, per il tempo libero e sportive
 
 <sup>1</sup>
 
@@ -254,13 +254,9 @@ I luoghi chiusi accessibili al pubblico di strutture culturali, ricreative, per 
 
 <sup>2</sup> I luoghi chiusi di strutture necessari per l’utilizzazione delle aree esterne, segnatamente l’area di entrata, gli impianti sanitari e gli spogliatoi, possono essere tenuti aperti.
 
-###### Art. 5e e 5f[^28]
+###### Art. 5e e 5f[^30]
 
-- d. gli sportelli delle strutture dei trasporti pubblici;
-- e. gli autonoleggi;
-- f. gli sportelli automatici per la fruizione di un servizio, in particolare il prelievo di denaro.
-
-###### Art. 6[^29] Disposizioni particolari per le manifestazioni e le fiere
+###### Art. 6[^31] Disposizioni particolari per le manifestazioni e le fiere
 
 <sup>1</sup>
 
@@ -280,9 +276,9 @@ Lo svolgimento di manifestazioni è vietato. Sono esclusi dal divieto:
 
 <sup>3</sup> Lo svolgimento di fiere in luoghi chiusi è vietato.
 
-###### Art. 6a e 6b[^30]
+###### Art. 6a e 6b[^32]
 
-###### Art. 6c[^31] Disposizioni particolari per le assemblee di enti politici, le manifestazioni politiche e della società civile e la raccolta di firme
+###### Art. 6c[^33] Disposizioni particolari per le assemblee di enti politici, le manifestazioni politiche e della società civile e la raccolta di firme
 
 <sup>1</sup>
 
@@ -290,11 +286,11 @@ Le seguenti manifestazioni non sono soggette ad alcuna limitazione del numero di
 
 - a. le assemblee degli organi legislativi federali, cantonali e comunali;
 - b. le assemblee inderogabili di enti di diritto pubblico;
-- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^32] sullo Stato ospite.
+- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^34] sullo Stato ospite.
 
 <sup>2</sup> Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono applicabili gli articoli 4–6. I partecipanti devono portare una mascherina facciale; si applicano tuttavia le deroghe di cui all’articolo 3*b* capoverso 2 lettere a e b.
 
-###### Art. 6d[^33]
+###### Art. 6d[^35]
 
 <sup>1</sup>
 
@@ -305,17 +301,17 @@ Le attività presenziali negli istituti di formazione sono vietate. Sono escluse
 - c.
   le seguenti attività se per il loro svolgimento è richiesta la presenza sul posto:
   - 1. le attività didattiche che sono una componente indispensabile di un corso di formazione;
-  - 2. gli esami svolti nel quadro di cicli di formazione, nell’ambito della formazione professionale superiore o per conseguire un attestato ufficiale.[^34]
+  - 2. gli esami svolti nel quadro di cicli di formazione, nell’ambito della formazione professionale superiore o per conseguire un attestato ufficiale.[^36]
 
-<sup>1bis</sup> In casi motivati, agli esami di cui al capoverso 1 possono partecipare più di 50 persone.[^35]
+<sup>1bis</sup> In casi motivati, agli esami di cui al capoverso 1 possono partecipare più di 50 persone.[^37]
 
 <sup>2</sup> Gli allievi e i docenti delle scuole del livello secondario II nonché il personale che lavora in queste scuole devono portare una mascherina facciale durante le attività presenziali. Sono fatte salve le situazioni in cui portare la mascherina complica notevolmente lo svolgimento della lezione.
 
-<sup>3</sup> ...[^36]
+<sup>3</sup> ...[^38]
 
-<sup>4</sup> ...[^37]
+<sup>4</sup> ...[^39]
 
-###### Art. 6e[^38] Disposizioni particolari per il settore dello sport
+###### Art. 6e[^40] Disposizioni particolari per il settore dello sport
 
 <sup>1</sup>
 
@@ -328,7 +324,7 @@ Nel settore dello sport sono ammesse le attività seguenti:
 
 <sup>2</sup> Per le attività sportive in gruppi fino a cinque persone di cui al capoverso 1 lettere a e b non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
 
-###### Art. 6f [^39] Disposizioni particolari per il settore culturale
+###### Art. 6f [^41] Disposizioni particolari per il settore culturale
 
 <sup>1</sup> Per l’esercizio di musei, biblioteche, archivi e istituzioni analoghe vige unicamente l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
 
@@ -356,7 +352,7 @@ Alle attività di canto si applica quanto segue:
 
 <sup>4</sup> Per le manifestazioni di cui al capoverso 2 lettera a in gruppi fino a cinque persone non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
 
-###### Art. 6g[^40] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
+###### Art. 6g[^42] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
 
 Le attività di organizzazioni o istituzioni di animazione socioculturale dell’infanzia e della gioventù sono ammesse se sono adempiute le seguenti condizioni:
 
@@ -371,17 +367,17 @@ Le attività di organizzazioni o istituzioni di animazione socioculturale dell�
 
 <sup>1</sup>
 
-L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 6–6*f* se:[^41]
+L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 6–6*f* se:[^43]
 
 - a. lo impongono interessi pubblici preponderanti;
-- a<sup>bis</sup>.[^42] nel Cantone o nella regione interessata la situazione epidemiologica lo consente in base agli indicatori di cui all’articolo 8 capoverso 1 lettera a; e
-- b.[^43] l’organizzatore o il gestore presenta un piano di protezione secondo l’articolo 4, che comprenda misure specifiche per impedire la diffusione del COVID-19 e interrompere le catene di trasmissione.
+- a<sup>bis</sup>.[^44] nel Cantone o nella regione interessata la situazione epidemiologica lo consente in base agli indicatori di cui all’articolo 8 capoverso 1 lettera a; e
+- b.[^45] l’organizzatore o il gestore presenta un piano di protezione secondo l’articolo 4, che comprenda misure specifiche per impedire la diffusione del COVID-19 e interrompere le catene di trasmissione.
 
-<sup>2</sup> a <sup>5</sup>...[^44]
+<sup>2</sup> a <sup>5</sup>...[^46]
 
-<sup>6</sup> ...[^45]
+<sup>6</sup> ...[^47]
 
-###### Art. 8[^46] Provvedimenti supplementari dei Cantoni
+###### Art. 8[^48] Provvedimenti supplementari dei Cantoni
 
 <sup>1</sup>
 
@@ -410,11 +406,11 @@ I gestori e gli organizzatori devono:
 - a. su richiesta, presentare il loro piano di protezione alle autorità cantonali competenti;
 - b. concedere alle autorità cantonali competenti l’accesso alle strutture e alle manifestazioni.
 
-<sup>1bis</sup> Le autorità cantonali competenti controllano regolarmente il rispetto dei piani di protezione, segnatamente nelle località di sport invernali e nei comprensori sciistici.[^47]
+<sup>1bis</sup> Le autorità cantonali competenti controllano regolarmente il rispetto dei piani di protezione, segnatamente nelle località di sport invernali e nei comprensori sciistici.[^49]
 
-<sup>2</sup> Se constatano che non è disponibile un piano di protezione adeguato oppure che il piano non è rispettato o è rispettato soltanto parzialmente, prendono immediatamente i provvedimenti opportuni. Possono emettere ingiunzioni, chiudere strutture oppure vietare o disperdere manifestazioni.[^48]
+<sup>2</sup> Se constatano che non è disponibile un piano di protezione adeguato oppure che il piano non è rispettato o è rispettato soltanto parzialmente, prendono immediatamente i provvedimenti opportuni. Possono emettere ingiunzioni, chiudere strutture oppure vietare o disperdere manifestazioni.[^50]
 
-<sup>3</sup> I capoversi 1 lettera a e 2 primo periodo si applicano anche ai piani di protezione delle località di sport invernali.[^49]
+<sup>3</sup> I capoversi 1 lettera a e 2 primo periodo si applicano anche ai piani di protezione delle località di sport invernali.[^51]
 
 # Sezione 4: Provvedimenti di protezione dei lavoratori
 
@@ -424,21 +420,21 @@ I gestori e gli organizzatori devono:
 
 <sup>1bis</sup>
 
-Nei locali chiusi, inclusi i veicoli, in cui è presente più di una persona tutte le persone devono portare una mascherina facciale. Quest’obbligo non vige per:[^50]
+Nei locali chiusi, inclusi i veicoli, in cui è presente più di una persona tutte le persone devono portare una mascherina facciale. Quest’obbligo non vige per:[^52]
 
-- a.[^51] ...
+- a.[^53] ...
 - b. le attività per le quali, per motivi di sicurezza o a causa della natura dell’attività, non può essere portata una mascherina;
-- c.[^52] le persone che secondo l’articolo 3*b* capoverso 2 sono esentate dall’obbligo di portare una mascherina facciale.[^53]
+- c.[^54] le persone che secondo l’articolo 3*b* capoverso 2 sono esentate dall’obbligo di portare una mascherina facciale.[^55]
 
-<sup>2</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine all’esterno.[^54]
+<sup>2</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine all’esterno.[^56]
 
-<sup>3</sup> Qualora per la natura dell’attività ciò sia possibile e attuabile senza un onere sproporzionato, i datori di lavoro provvedono affinché i lavoratori adempiano da casa i loro obblighi lavorativi. Adottano provvedimenti organizzativi e tecnici idonei a tal fine. Per l’adempimento da casa dei loro obblighi lavorativi in virtù di tale disposizione, ai lavoratori non è dovuta alcuna indennità per spese.[^55]
+<sup>3</sup> Qualora per la natura dell’attività ciò sia possibile e attuabile senza un onere sproporzionato, i datori di lavoro provvedono affinché i lavoratori adempiano da casa i loro obblighi lavorativi. Adottano provvedimenti organizzativi e tecnici idonei a tal fine. Per l’adempimento da casa dei loro obblighi lavorativi in virtù di tale disposizione, ai lavoratori non è dovuta alcuna indennità per spese.[^57]
 
-<sup>4</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^56].[^57]
+<sup>4</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^58].[^59]
 
 ###### Art. 11 Esecuzione, controlli e obblighi di collaborazione
 
-<sup>1</sup> In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^58] sul lavoro, l’esecuzione dell’articolo 10 compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^59] sull’assicurazione contro gli infortuni.
+<sup>1</sup> In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^60] sul lavoro, l’esecuzione dell’articolo 10 compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^61] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Le autorità esecutive competenti possono effettuare in ogni momento e senza preavviso controlli nelle strutture e nei luoghi.
 
@@ -461,27 +457,27 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 # Sezione 6: Disposizioni penali
 
-###### Art. 13[^60]
+###### Art. 13[^62]
 
 È punito con la multa chi:
 
-- a.[^61] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta i suoi obblighi di cui all’articolo 4 capoversi 1 e 2 e agli articoli 5*a*, 5*d* capoverso 1 e 6*d*–6*g*;
+- a.[^63] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta i suoi obblighi di cui all’articolo 4 capoversi 1 e 2 e agli articoli 5*a*, 5*d* capoverso 1 e 6*d*–6*g*;
 - b. in qualità di gestore o organizzatore intenzionalmente o per negligenza tratta i dati di contatto rilevati secondo l’articolo 5 per altri scopi o li conserva per più di 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura in violazione dell’articolo 5 capoverso 3;
 - c. intenzionalmente gestisce un comprensorio sciistico senza la necessaria autorizzazione secondo l’articolo 5*c* capoverso 2 o in deroga al piano di protezione approvato;
 - d. intenzionalmente svolge una manifestazione o partecipa a una manifestazione vietata secondo l’articolo 6 capoversi 1 e 2;
-- e.[^62] intenzionalmente svolge fiere il cui svolgimento è vietato secondo l’articolo 6 capoverso 3;
+- e.[^64] intenzionalmente svolge fiere il cui svolgimento è vietato secondo l’articolo 6 capoverso 3;
 - f. in violazione dell’articolo 3*a* o 3*b* capoverso 1, sui veicoli del trasporto pubblico, in luoghi chiusi e aree esterne accessibili al pubblico di strutture, compresi i mercati, nonché in aree di attesa delle ferrovie, delle linee di autobus e tram e degli impianti a fune, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile la deroga di cui all’articolo 3*a* capoverso 1 o all’articolo 3*b* capoverso 2;
 - g. intenzionalmente viola il divieto di assembramento nello spazio pubblico secondo l’articolo 3*c* capoverso 1 o secondo una disposizione può restrittiva del diritto cantonale;
-- h.[^63] in qualità di ospite di una struttura della ristorazione o di un bar riservati agli ospiti dell’albergo intenzionalmente viola l’obbligo di stare seduti di cui all’articolo 5*a* capoverso 2 lettera d numero 2;
+- h.[^65] in qualità di ospite di una struttura della ristorazione o di un bar riservati agli ospiti dell’albergo intenzionalmente viola l’obbligo di stare seduti di cui all’articolo 5*a* capoverso 2 lettera d numero 2;
 - i. intenzionalmente o per negligenza non porta una mascherina facciale a una manifestazione politica o a una raccolta di firme, a meno che non sia applicabile la deroga di cui all’articolo 6*c* capoverso 2 secondo periodo.
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 14 Modifica di altri atti normativi
 
-...[^64]
+...[^66]
 
-###### Art. 14a[^65] Disposizioni transitorie della modifica del 4 dicembre 2020
+###### Art. 14a[^67] Disposizioni transitorie della modifica del 4 dicembre 2020
 
 <sup>1</sup> I gestori di comprensori sciistici che hanno iniziato la loro attività prima del 9 dicembre 2020 e intendono proseguirla o che intendono iniziarla prima del 22 dicembre 2020 devono inoltrare entro l’11 dicembre 2020 all’autorità cantonale competente il piano di protezione secondo l’articolo 5*c* capoverso 4.
 
@@ -497,11 +493,11 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 <sup>2</sup> L’articolo 6 capoverso 4 e l’articolo 14 numero 2 entrano in vigore il 20 giugno 2020 alle ore 00.00.
 
-<sup>3</sup> ...[^66]
+<sup>3</sup> ...[^68]
 
-<sup>4</sup> ...[^67]
+<sup>4</sup> ...[^69]
 
-<sup>5</sup> ...[^68]
+<sup>5</sup> ...[^70]
 
 Allegato 1
 
@@ -603,51 +599,53 @@ Allegato 2
 [^18]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 [^19]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 [^20]: Introdotta dal n. I dell’O del 27 gen. 2021 (Quarantena dei contatti e isolamento), in vigore dall’8 feb. 2021 (RU 2021 60).
-[^21]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^22]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^23]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
-[^24]: Introdotto dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Abrogato dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
-[^25]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^26]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^27]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
-[^28]: Introdotti dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 7).
-[^29]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^30]: Introdotti dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogati dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
-[^31]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^32]: RS 192.12
-[^33]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 2 nov. 2020 (RU 2020 4503).
-[^34]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^35]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^36]: Abrogato dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
-[^37]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
-[^38]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
-[^39]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
-[^40]: Introdotto dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
-[^41]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^42]: Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^21]: Nuovo testo giusta il n. II 2 dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^22]: Nuovo testo giusta il n. II 2 dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^23]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^24]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^25]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
+[^26]: Introdotto dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Abrogato dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
+[^27]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^28]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^29]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
+[^30]: Introdotti dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 7).
+[^31]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^32]: Introdotti dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogati dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
+[^33]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^34]: RS 192.12
+[^35]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 2 nov. 2020 (RU 2020 4503).
+[^36]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^37]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^38]: Abrogato dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
+[^39]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre), in vigore dal 22 dic. 2020 al 28 feb. 2021 (RU 2020 5813, 2021 6).
+[^40]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
+[^41]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
+[^42]: Introdotto dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 al 31 mar. 2021 (RU 2021 110).
 [^43]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^44]: Introdotti dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Abrogati dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
-[^45]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Abrogato dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
-[^46]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^47]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^44]: Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^45]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^46]: Introdotti dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Abrogati dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
+[^47]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Abrogato dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
 [^48]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^49]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^50]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^51]: Abrogata dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
+[^50]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^51]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 [^52]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^53]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^53]: Abrogata dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
 [^54]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^55]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^56]: RS 818.101.24
-[^57]: Introdotto dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti) (RU 2021 7). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^58]: RS 822.11
-[^59]: RS 832.20
-[^60]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Ampliamento delle disposizioni penali e introduzione della procedura della multa disciplinare), in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 52).
-[^61]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^62]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^55]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^56]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^57]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^58]: RS 818.101.24
+[^59]: Introdotto dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti) (RU 2021 7). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^60]: RS 822.11
+[^61]: RS 832.20
+[^62]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Ampliamento delle disposizioni penali e introduzione della procedura della multa disciplinare), in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 52).
 [^63]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^64]: Le mod. possono essere consultate alla RU 2020 2213.
-[^65]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^66]: Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-[^67]: Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni)(RU 2020 3547). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
-[^68]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
+[^64]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^65]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^66]: Le mod. possono essere consultate alla RU 2020 2213.
+[^67]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^68]: Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+[^69]: Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni)(RU 2020 3547). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
+[^70]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
