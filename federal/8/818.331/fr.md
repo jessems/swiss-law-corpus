@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordonnance du 11 avril 2018 sur l'enregistrement des maladies oncologiques (OEMO)"
 short: "OEMO"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20200101-fr-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-2018-290-20210315-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’enregistrement des maladies oncologiques
 
 (OEMO)
 
-du 11 avril 2018 (Etat le 1<sup>er</sup> janvier 2020)
+du 11 avril 2018 (Etat le 15 mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -611,7 +611,7 @@ Les maladies ci-après, citées dans la version 2010 de la Classification intern
 | D01 | Carcinome in situ des organes digestifs, autres et non précisés | oui | oui | non | oui |
 | D02 | Carcinome in situ de l’oreille moyenne et de l’appareil respiratoire | oui | oui | non | oui |
 | D03 | Mélanome in situ | oui | oui | non | oui |
-| D04 | Carcinome in situ de la peau | oui | oui | non | oui |
+| D04 | ... |  |  |  |  |
 | D05 | Carcinome in situ du sein | oui | oui | non | oui |
 | D06 | Carcinome in situ du col de l’utérus | oui | oui | non | oui |
 | D07 | Carcinome in situ d’organes génitaux, autres et non précisés | oui | oui | non | oui |
