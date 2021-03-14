@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210311/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210311-de-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210315-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 11. März 2021)
+vom 27. Januar 2021 (Stand am 15. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -133,7 +133,7 @@ Personen nach Absatz 1, die bei der Einreise in die Schweiz keinen Test mit nega
 - a. mit einer molekularbiologischen Analyse auf Sars-CoV-2; oder
 - b. mit einem Sars-CoV-2-Schnelltest.
 
-<sup>4</sup> Personen in Einreisequarantäne können die Quarantäne vorzeitig beenden, wenn sie sich auf eigene Kosten mit einer molekularbiologischen Analyse auf Sars-CoV-2 oder mit einem Sars-CoV-2-Schnelltest testen lassen und das Resultat negativ ausfällt. Der Test darf frühestens am siebten Tag der Quarantäne erfolgen.[^8]
+<sup>4</sup> Personen in Einreisequarantäne können die Quarantäne vorzeitig beenden, wenn sie sich mit einer molekularbiologischen Analyse auf Sars-CoV-2 oder mit einem Sars-CoV-2-Schnelltest gemäss diagnostischem Standard testen lassen und das Resultat negativ ausfällt. Der Test darf frühestens am siebten Tag der Quarantäne erfolgen.[^8]
 
 <sup>5</sup> Personen, die nach Absatz 4 die Einreisequarantäne vorzeitig beenden, müssen bis zu dem Zeitpunkt, bis zu dem die Quarantäne nach Absatz 2 gedauert hätte, ausserhalb ihrer Wohnung oder Unterkunft eine Gesichtsmaske tragen und einen Abstand von mindestens 1,5 Metern zu anderen Personen einhalten.
 
@@ -362,7 +362,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^5]: Fassung gemäss Ziff. I der V vom 17. Febr. 2021 (Ausnahmen vom Erfordernis eines negativen Testergebnisses), in Kraft seit 22. Febr. 2021 (AS 2021 94).
 [^6]: Die Plattform für Personenbeförderungsunternehmen ist zugänglich unter https://swissplf.admin.ch
 [^7]: Aufgehoben durch Ziff. I der V vom 17. Febr. 2021 (Ausnahmen vom Erfordernis eines negativen Testergebnisses), mit Wirkung seit 22. Febr. 2021 (AS 2021 94).
-[^8]: Fassung gemäss Ziff. I der V vom 17. Febr. 2021 (Ausnahmen vom Erfordernis eines negativen Testergebnisses), in Kraft seit 22. Febr. 2021 (AS 2021 94).
+[^8]: Fassung gemäss Ziff. II 3 der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^9]: SR 192.12
 [^10]: Eingefügt durch Ziff. I der V vom 17. Febr. 2021 (Ausnahmen vom Erfordernis eines negativen Testergebnisses), in Kraft seit 22. Febr. 2021 (AS 2021 94).
 [^11]: Eingefügt durch Ziff. I der V vom 17. Febr. 2021 (Ausnahmen vom Erfordernis eines negativen Testergebnisses), in Kraft seit 22. Febr. 2021 (AS 2021 94).
