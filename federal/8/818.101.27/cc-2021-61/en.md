@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210311/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210311-en-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210315/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210315-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 11 March 2021)
+of 27 January 2021 (Status as of 15 March 2021)
 
 The Swiss Federal Council,
 
@@ -133,7 +133,7 @@ Persons under paragraph 1 who are unable to produce proof of a negative test on 
 - a. a molecular-biological test for Sars-CoV-2; or
 - b. a Sars-CoV-2 rapid test.
 
-<sup>4</sup> Persons required to quarantine on entry may leave quarantine within 10 days provided they undergo at their own expense either a molecular-biological analysis for Sars-CoV-2 or a Sars-CoV-2-rapid test and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine.[^8]
+<sup>4</sup> Persons required to quarantine on entry may leave quarantine within 10 days provided they undergo either a molecular-biological analysis for Sars-CoV-2 or a Sars-CoV-2-rapid test that meets the diagnostic standard and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine.[^8]
 
 <sup>5</sup> Persons who leave quarantine early pursuant to paragraph 4 must wear a face mask and maintain a distance of at least 1.5 metres from other persons when outside their home or accommodation until the point in time at which quarantine under paragraph 2 would have ended.
 
@@ -364,7 +364,7 @@ The following enactments are amended as follows:
 [^5]: Amended by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
 [^6]: The platform for passenger transport operators can be accessed at https://swissplf.admin.ch
 [^7]: Repealed by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), with effect from 22 Feb. 2021 (AS 2021 94).
-[^8]: Amended by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
+[^8]: Amended by No II 3 of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^9]: SR 192.12
 [^10]: Inserted by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
 [^11]: Inserted by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
