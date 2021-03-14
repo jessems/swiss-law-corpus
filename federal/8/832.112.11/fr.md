@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Ordonnance du DFI du 14 octobre 2019 sur la mise en œuvre de la compensation des risques dans l'assurance-maladie (OCoR-DFI)"
 short: "OCoR-DFI"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2019-618-20200101-fr-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-2019-618-20210315-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur la mise en œuvre de la compensation des risques <br>da
 
 (OCoR-DFI)
 
-du 14 octobre 2019 (Etat le 1<sup>er</sup> janvier 2020)
+du 14 octobre 2019 (Etat le 15 mars 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -48,12 +48,11 @@ Les PCG sont hiérarchisés comme suit:
 - h. le PCG «sclérose en plaques (MSK)» prime le PCG «maladies du système nerveux central sans sclérose en plaques (ZNS)»;
 - i. le PCG «douleur neuropathique (SMN)» prime le PCG «douleurs chroniques sans opioïdes (SMC)».
 
-###### Art. 4 Nombre minimal défini de doses quotidiennes standard
+###### Art. 4[^2] Nombre minimal défini de doses quotidiennes standard<br>de médicaments et nombre minimal défini d’emballages
 
-Le nombre minimal défini de doses quotidiennes standard (DDD) nécessaire à l’attribution à un PCG est de 180. Font exception:
+<sup>1</sup> Un assuré peut être attribué à un PCG lorsqu’au moins 180 doses quotidiennes standard (DDD) de médicaments lui ont été remises.
 
-- a. le PCG «cancer complexe (KRK)»: nombre minimal de 15;
-- b. le PCG «cancer (KRE)»: nombre minimal de 3.
+<sup>2</sup> Il peut être attribuée au PCG «cancer (KRE)» et au PCG «cancer complexe (KRK)» lorsqu’ au moins trois emballages de médicaments lui ont été remis.
 
 ###### Art. 5 Facteur de renchérissement des coûts
 
@@ -76,7 +75,8 @@ Annexe
 
 (art. 1)
 
-# Liste des PCG<sup>[^2]</sup>
+# Liste des PCG[^3]
 
 [^1]: RS 832.112.1
-[^2]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la liste des PCG n’est pas publiée au RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Assureurs et surveillance > Compensation des risques. La version applicable est celle du 14 mars 2019.
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 22 janv. 2021, en vigueur depuis le 15 mars 2021 (RO 2021 62).
+[^3]: La liste des PCG n’est pas publiée au RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Assureurs et surveillance > Compensation des risques. La version applicable est celle du 22 janvier 2021.

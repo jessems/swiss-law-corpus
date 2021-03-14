@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Verordnung des EDI vom 14. Oktober 2019 über die Umsetzung des Risikoausgleichs in der Krankenversicherung (VORA-EDI)"
 short: "VORA-EDI"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2019-618-20200101-de-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2019-618-20210315-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Umsetzung des Risikoausgleichs<br>in der Kranken
 
 (VORA-EDI)
 
-vom 14. Oktober 2019 (Stand am 1. Januar 2020)
+vom 14. Oktober 2019 (Stand am 15. März 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -48,12 +48,11 @@ Es gelten folgende Hierarchisierungen:
 - h. Die PCG «Multiple Sklerose (MSK)» ist hierarchisch höher als die PCG «Krankheiten des zentralen Nervensystems ohne Multiple Sklerose (ZNS)».
 - i. Die PCG «Neuropathischer Schmerz (SMN)» ist hierarchisch höher als die PCG «Chronische Schmerzen ohne Opioide (SMC)».
 
-###### Art. 4 Mindestanzahl der standardisierten Tagesdosen
+###### Art. 4[^2] Mindestanzahl der standardisierten Tagesdosen von Arzneimitteln und der Arzneimittelpackungen
 
-Die Mindestanzahl der standardisierten Tagesdosen (DDD) für die Einteilung in eine PCG beträgt 180. Davon ausgenommen sind:
+<sup>1</sup> Für die Einteilung in eine PCG benötigt eine versicherte Person mindestens 180 standardisierte Tagesdosen (DDD) von Arzneimitteln.
 
-- a. PCG «Krebs komplex (KRK)»: Mindestanzahl 15;
-- b. PCG «Krebs (KRE)»: Mindestanzahl 3.
+<sup>2</sup> Für die Einteilung in die PCG «Krebs (KRE)» und in die PCG «Krebs komplex (KRK)» benötigt eine versicherte Person mindestens drei Arzneimittelpackungen.
 
 ###### Art. 5 Teuerungsfaktor
 
@@ -76,7 +75,8 @@ Anhang
 
 (Art. 1)
 
-# PCG-Liste[^2]
+# PCG-Liste[^3]
 
 [^1]: SR 832.112.1
-[^2]: Die PCG-Liste wird nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie ist abrufbar unter: www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Risikoausgleich. Es gilt die Fassung vom 14. März 2019.
+[^2]: Fassung gemäss Ziff. I der V des EDI vom 22. Jan. 2021, in Kraft seit 15. März 2021 (AS 2021 62).
+[^3]: Die PCG-Liste wird in der AS nicht veröffentlicht. Sie kann eingesehen werden unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Risikoausgleich. Es gilt die Fassung vom 22. Januar 2021.
