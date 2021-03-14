@@ -3,42 +3,36 @@ jurisdiction: "SZ"
 number: "571.212"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-02-05"
-source: "https://www.lexfind.ch/tolv/196067/de"
+version: "2021-03-15"
+source: "https://www.lexfind.ch/tolv/206653/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33006"
 format: "pdf"
 ---
 
 571.212
 Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie 1
+
 (Vom 14. Oktober 2020)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
-Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG) 2
+Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG)2
 sowie Art. 2 und 8 der Verordnung über Massnahmen in der besonderen Lage zur
 Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung
-besondere Lage) 3,
-
+besondere Lage)3,
 beschliesst 4:
-
-I.
-
-Allgemeines 5
-
+I. Allgemeines 5
 §16
 
 Gegenstand und Zweck
 
-Diese Verordnung ordnet ergänzende Massnahmen gegenüber der Bevölkerung,
-Organisationen und Institutionen zur Bekämpfung der Covid-19-Epidemie an.
-2
-Sie legt die Zuständigkeiten fest und regelt den Vollzug.
-3
-Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu
-verhindern, Übertragungsketten zu unterbrechen und besonders gefährdete Personen zu schützen.
-1
+1 Diese Verordnung ordnet ergänzende Massnahmen gegenüber der Bevölkerung,
 
+Organisationen und Institutionen zur Bekämpfung der Covid-19-Epidemie an.
+2 Sie legt die Zuständigkeiten fest und regelt den Vollzug.
+3 Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu
+
+verhindern, Übertragungsketten zu unterbrechen und besonders gefährdete Personen zu schützen.
 II. Massnahmen 7
 §28
 §39
@@ -53,34 +47,40 @@ III. Zuständigkeiten 11
 Kontrollen und Vollzugshilfe
 a) Kantonale Behörden
 
-1
+1 Die Kantonspolizei und das Amt für Arbeit:
 
-Die Kantonspolizei und das Amt für Arbeit:
-
-SRSZ 1.2.2022
-
-1
-
-a) kontrollieren die Einhaltung der gestützt auf die Epidemien- und Covid-19Gesetzgebung angeordneten Massnahmen in ihrem Zuständigkeitsbereich;
+a) kontrollieren die Einhaltung der gestützt auf die Epidemien- und Covid-19-Gesetzgebung angeordneten Massnahmen in ihrem Zuständigkeitsbereich;
 b) koordinieren ihre Kontrollmassnahmen und Vollzugstätigkeiten untereinander
 und in Absprache mit dem Departement des Innern;
+SRSZ 1.2.2022
+
+1
+
+571.212
 c) erlassen unter Vorbehalt anderer Zuständigkeiten die erforderlichen Verfügungen und Anordnungen.
-2
-Die Kantonspolizei ist insbesondere für die Kontrolle von Bar- und Clubbetrieben, Veranstaltungen sowie Kundgebungen zuständig.
-3
-Das Amt für Arbeit ist insbesondere für die Kontrolle von gewerblichen und industriellen Betrieben, Gastronomiebetrieben sowie von Skibetrieben und Wintersportorten zuständig.
+2 Die Kantonspolizei ist insbesondere für die Kontrolle von Bar- und Clubbetrieben, Veranstaltungen sowie Kundgebungen zuständig.
+3 Das Amt für Arbeit ist insbesondere für die Kontrolle von gewerblichen und industriellen Betrieben, Gastronomiebetrieben sowie von Skibetrieben und Wintersportorten zuständig.
 § 5a 13
 
 b) Kommunale Behörden
 
-Die Bezirke und Gemeinden unterstützen die kantonalen Behörden bei der Kontrolle und beim Vollzug der Massnahmen zur Bekämpfung der Covid-19-Epidemie.
-2
-Sie setzen im Rahmen ihrer Zuständigkeiten, namentlich beim gesteigerten
-Gemeingebrauch, die Massnahmen zur Bekämpfung der Covid-19-Epidemie um.
-1
+1 Die Bezirke und Gemeinden unterstützen die kantonalen Behörden bei der Kon-
 
-IV. Schlussbestimmungen 14
-§ 6 15
+trolle und beim Vollzug der Massnahmen zur Bekämpfung der Covid-19-Epidemie.
+2 Sie setzen im Rahmen ihrer Zuständigkeiten, namentlich beim gesteigerten Gemeingebrauch, die Massnahmen zur Bekämpfung der Covid-19-Epidemie um.
+§ 5b 14
+
+c) Apotheker
+
+1 Apotheker, die nach § 15 Abs. 3 der Gesundheitsverordnung vom 23. Dezember
+
+2003 (GesV)15 über eine Bewilligung des Amtes für Gesundheit und Soziales verfügen, sind berechtigt, ohne ärztliche Verschreibung an gesunden Personen ab
+16 Jahren Impfungen gegen Covid-19 vorzunehmen.
+2 Mit Bewilligung der Kantonsapothekerin dürfen sie den technischen Impfvorgang unter ihrer fachlichen Aufsicht an geschultes Personal im Sinne von § 25
+Abs. 2 des Gesundheitsgesetzes vom 16. Oktober 2002 (GesG)16 delegieren.
+3 Die Kantonsapothekerin kann Weisungen über Covid-19-Impfungen in Apotheken erlassen.
+IV. Schlussbestimmungen 17
+§ 6 18
 
 Strafbestimmungen
 
@@ -91,42 +91,43 @@ das Ordnungsbussenverfahren zur Anwendung gelangt.
 
 Inkrafttreten und Veröffentlichung
 
-Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 16
-Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+1 Diese Verordnung tritt am 16. Oktober 2020 in Kraft.19
+2 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsamm-
 
-1
-2
+lung aufgenommen.
 
-GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623), vom 30. Oktober 2020 (GS 26-24), vom 15. Dezember 2020 (GS 26-34) und vom 2. Februar
-2021 (GS 26-41).
-2
-SR 818.101.
+1 GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 26-
+
+23), vom 30. Oktober 2020 (GS 26-24), vom 15. Dezember 2020 (GS 26-34), vom 2. Februar
+2021 (GS 26-41) und vom 23. Februar 2021 (GS 26-43).
+2 SR 818.101.
 3 SR 818.101.26.
+2
+
+571.212
 4 Ingress in der Fassung vom 30. Oktober 2020.
 5 Haupttitel neu eingefügt am 2. Februar 2021.
 6 Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 2. Februar 2021, bisheriger Abs. 2 wird
+
 zu Abs. 3.
 7 Haupttitel neu eingefügt am 2. Februar 2021.
 8 Aufgehoben am 30. Oktober 2020.
 9 Aufgehoben am 2. Februar 2021.
-1
-
-2
-
-571.212
-
 10 Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
 11 Haupttitel neu eingefügt am 2. Februar 2021.
 12 Neu eingefügt am 2. Februar 2021.
 13 Neu eingefügt am 2. Februar 2021.
-14 Haupttitel neu eingefügt am 2. Februar 2021.
-15 Fassung vom 2. Februar 2021.
-16 Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
-
+14 Neu eingefügt am 23. Februar 2021.
+15 SRSZ 571.111.
+16 SRSZ 571.110.
+17 Haupttitel neu eingefügt am 2. Februar 2021.
+18 Fassung vom 2. Februar 2021.
+19 Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
 2020 am 26. Oktober 2020 (Abl 2020 2674), vom 30. Oktober 2020 am 3. November 2020 (Abl
-2020 2722), vom 15. Dezember 2020 am 16. Dezember 2020 (Abl 2020 3154) und vom 2.
-Februar 2021 am 5. Februar 2021 (Abl 2021 291) in Kraft getreten.
+2020 2722), vom 15. Dezember 2020 am 16. Dezember 2020 (Abl 2020 3154), vom 2. Februar
+2021 am 5. Februar 2021 (Abl 2021 291) und vom 23. Februar 2021 am 15. März 2021 (Abl
+2021 661) in Kraft getreten.
 
-SRSZ 1.2.2022
+SRSZ 1.2.2022
 
 3
