@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Ordinanza dell'11 aprile 2018 sulla registrazione delle malattie tumorali (ORMT)"
 short: "ORMT"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20200101-it-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20210315/it/xml/fedlex-data-admin-ch-eli-cc-2018-290-20210315-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla registrazione delle malattie tumorali
 
 (ORMT)
 
-dell’11 aprile 2018 (Stato 1° gennaio 2020)
+dell’11 aprile 2018 (Stato 15 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -611,7 +611,7 @@ Le seguenti malattie in conformità alla Classificazione internazionale delle ma
 | D01 | Carcinoma in situ di altri e non specificati organi dell’apparato digerente | Sì | Sì | No | Sì |
 | D02 | Carcinoma in situ dell’orecchio medio e dell’apparato respiratorio | Sì | Sì | No | Sì |
 | D03 | Melanoma in situ | Sì | Sì | No | Sì |
-| D04 | Carcinoma in situ della cute | Sì | Sì | No | Sì |
+| D04 | ... |  |  |  |  |
 | D05 | Carcinoma in situ della mammella | Sì | Sì | No | Sì |
 | D06 | Carcinoma in situ della cervice uterina | Sì | Sì | No | Sì |
 | D07 | Carcinoma in situ di altri e non specificati organi dell’apparato genitale | Sì | Sì | No | Sì |
@@ -645,7 +645,7 @@ Allegato 2
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^6]
+...[^6]
 
 [^1]: RS 818.33
 [^2]: RS 831.10

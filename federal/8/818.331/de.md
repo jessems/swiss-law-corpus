@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/290"
 title: "Verordnung vom 11. April 2018 über die Registrierung von Krebserkrankungen (Krebsregistrierungsverordnung, KRV)"
 short: "KRV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20200101-de-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/290/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2018-290-20210315-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Registrierung von Krebserkrankungen
 
 (Krebsregistrierungsverordnung, KRV)
 
-vom 11. April 2018 (Stand am 1. Januar 2020)
+vom 11. April 2018 (Stand am 15. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -611,7 +611,7 @@ Folgende Erkrankungen gemäss der *International Classification of diseases*der 
 | D01 | Carcinoma in situ sonstiger und nicht näher bezeichneter Verdauungsorgane | ja | ja | nein | ja |
 | D02 | Carcinoma in situ des Mittelohrs und des Atmungssystems | ja | ja | nein | ja |
 | D03 | Melanoma in situ | ja | ja | nein | ja |
-| D04 | Carcinoma in situ der Haut | ja | ja | nein | ja |
+| D04 | ... |  |  |  |  |
 | D05 | Carcinoma in situ der Brustdrüse | ja | ja | nein | ja |
 | D06 | Carcinoma in situ der Cervix uteri | ja | ja | nein | ja |
 | D07 | Carcinoma in situ sonstiger und nicht näher bezeichneter Genitalorgane | ja | ja | nein | ja |
