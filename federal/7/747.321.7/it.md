@@ -4,8 +4,8 @@ sr: "747.321.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/327_331_331"
 title: "Ordinanza del 15 marzo 1971 sugli yacht marittimi svizzeri (Ordinanza sugli yacht)"
 lang: "it"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20090701/it/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20090701-it-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20210315/it/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20210315-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sugli yacht marittimi svizzeri
 
 (Ordinanza sugli yacht)**[^1]**
 
-del 15 marzo 1971 (Stato 1° luglio 2009)
+del 15 marzo 1971 (Stato 15 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -81,9 +81,9 @@ Possono essere iscritti nel registro degli yacht svizzeri soltanto i panfili spo
 - b. per i quali siano adempiute le condizioni di cui nella presente ordinanza in quanto concerne la cittadinanza del proprietario, l’assicurazione responsabilità civile, la denominazione e la procedura;
 - c. che non sono iscritti in un registro pubblico estero.
 
-<sup>2</sup> …[^7]
+<sup>2</sup> ...[^7]
 
-<sup>3</sup> a <sup>5</sup>…[^8]
+<sup>3</sup> a <sup>5</sup>...[^8]
 
 ###### Art. 6 Nazionalità
 
@@ -254,7 +254,7 @@ Il trasporto professionale di persone o merci su yacht svizzeri è vietato.
 
 ###### Art. 20 Disposizioni applicabili
 
-<sup>1</sup> Al comandante di uno yacht svizzero si applicano per analogia le disposizioni degli articoli 51 capoversi 1 e 2, 52, 53, 54 capoverso 1, 55 capoversi 1 e 3, 58, 71 e 119 capoverso 1 della legge sulla navigazione marittima.
+<sup>1</sup> Al comandante di uno yacht svizzero si applicano per analogia le disposizioni degli articoli 51 capoversi 1 e 2, 52, 53, 54 capoverso 1, 55 capoversi 1 e 3, 58, 71, 119 capoverso 1, 124*a* e 151*a* della legge federale sulla navigazione marittima sotto bandiera svizzera.[^23]
 
 <sup>2</sup> L’Ufficio svizzero della navigazione marittima stabilisce, in considerazione della natura, della grandezza e del tipo di costruzione dello yacht, quali siano i documenti, oltre al certificato di bandiera, da conservare a bordo e da tenere aggiornati da parte del comandante.
 
@@ -262,13 +262,13 @@ Il trasporto professionale di persone o merci su yacht svizzeri è vietato.
 
 ###### Art. 21
 
-<sup>1</sup> Se un proprietario di yacht svizzero assume, in rapporto di servizio per condurre il natante, un comandante, ufficiali o marinai, sono applicabili per analogia gli articoli 82 a 86 e 162 della legge sulla navigazione marittima e gli articoli 16, 33, 34, 41 capoverso 1, 42 capoverso 2, e 43 della rispettiva ordinanza d’esecuzione del 20 novembre 1956[^23]. Nel rimanente sono applicabili le disposizioni del Codice delle obbligazioni[^24] concernenti il contratto di lavoro.
+<sup>1</sup> Se un proprietario di yacht svizzero assume, in rapporto di servizio per condurre il natante, un comandante, ufficiali o marinai, sono applicabili per analogia gli articoli 82 a 86 e 162 della legge sulla navigazione marittima e gli articoli 16, 33, 34, 41 capoverso 1, 42 capoverso 2, e 43 della rispettiva ordinanza d’esecuzione del 20 novembre 1956[^24]. Nel rimanente sono applicabili le disposizioni del Codice delle obbligazioni[^25] concernenti il contratto di lavoro.
 
-<sup>2</sup> Le disposizioni della legge sulla navigazione marittima e della rispettiva ordinanza d’esecuzione del 20 novembre 1956[^25], concernenti le condizioni di lavoro, si applicano agli yacht di 300 tonnellate o più di stazza lorda.
+<sup>2</sup> Le disposizioni della legge sulla navigazione marittima e della rispettiva ordinanza d’esecuzione del 20 novembre 1956[^26], concernenti le condizioni di lavoro, si applicano agli yacht di 300 tonnellate o più di stazza lorda.
 
-###### Art. 22[^26]
+###### Art. 22[^27]
 
-###### Art. 23[^27]
+###### Art. 23[^28]
 
 # Disposizioni finali
 
@@ -282,7 +282,7 @@ Il trasporto professionale di persone o merci su yacht svizzeri è vietato.
 [^2]: RS 747.30
 [^3]: Nuovo testo giusta il n. I dell’O del 20 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2567).
 [^4]: Nuovo testo giusta il n. II 75 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^5]: Nuovo testo giusta il n. I dell’O del 20 set. 1976 (RU 1976 1893).
+[^5]: Nuovo testo giusta il n. I dell’O del 20 set. 1976, in vigore dal 15 ott. 1976 (RU 1976 1893).
 [^6]: RS 747.301
 [^7]: Abrogato dal n. I dell’O del 20 mag. 2009, con effetto dal 1° lug. 2009 (RU 2009 2567).
 [^8]: Introdotti dal n. I dell’O del 19 ott. 1983 (RU 1983 1385). Abrogati dal n. I dell’O del 20 mag. 2009, con effetto dal 1° lug. 2009 (RU 2009 2567).
@@ -300,8 +300,9 @@ Il trasporto professionale di persone o merci su yacht svizzeri è vietato.
 [^20]: Nuovo testo giusta il n. I dell’O del 20 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2567).
 [^21]: Nuovo testo giusta il n. I dell’O del 20 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2567).
 [^22]: Introdotto dal n. I dell’O del 20 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2567).
-[^23]: RS 747.301
-[^24]: RS 220
-[^25]: RS 747.301
-[^26]: Abrogato dal n. I dell’O del 20 mag. 2009, con effetto dal 1° lug. 2009 (RU 2009 2567).
+[^23]: Nuovo testo giusta il n. I dell’O del 3 feb. 2021, in vigore dal 15 mar. 2021 (RU 2021 69).
+[^24]: RS 747.301
+[^25]: RS 220
+[^26]: RS 747.301
 [^27]: Abrogato dal n. I dell’O del 20 mag. 2009, con effetto dal 1° lug. 2009 (RU 2009 2567).
+[^28]: Abrogato dal n. I dell’O del 20 mag. 2009, con effetto dal 1° lug. 2009 (RU 2009 2567).

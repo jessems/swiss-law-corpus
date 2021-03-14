@@ -4,8 +4,8 @@ sr: "747.321.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/327_331_331"
 title: "Ordonnance du 15 mars 1971 sur les yachts suisses naviguant en mer (Ordonnance sur les yachts)"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20090701/fr/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20090701-fr-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20210315-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les yachts suisses naviguant en mer
 
 (Ordonnance sur les yachts)**[^1]**
 
-du 15 mars 1971 (Etat le 1<sup>er</sup> juillet 2009)
+du 15 mars 1971 (Etat le 15 mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -33,7 +33,7 @@ arrête:
 
 <sup>2</sup> Bâle est le seul port d’enregistrement des yachts suisses.
 
-<sup>3</sup> Les yachts suisses arborent le pavillon suisse selon l’art. 3 de la loi sur la navigation maritime. L’Office suisse de la navigation maritime peut permettre aux propriétaires de yachts qui sont membres d’associations nautiques de caractère suisse, d’adjoindre au pavillon suisse l’emblème de leur association à condition qu’il n’en résulte pas de confusion avec le pavillon d’un autre Etat.
+<sup>3</sup> Les yachts suisses arborent le pavillon suisse selon l’art. 3 de la loi sur la navigation maritime. L’Office suisse de la navigation maritime peut permettre aux propriétaires de yachts qui sont membres d’associations nautiques de caractère suisse, d’adjoindre au pavillon suisse l’emblème de leur association à condition qu’il n’en résulte pas de confusion avec le pavillon d’un autre État.
 
 ## Registre suisse des yachts
 
@@ -87,7 +87,7 @@ Seuls peuvent être immatriculés dans le registre suisse des yachts, des bateau
 
 ###### Art. 6 Nationalité
 
-<sup>1</sup> Les propriétaires d’un yacht suisse doivent être citoyens suisses ou être une association suisse ayant pour but d’encourager les sports nautiques et la navigation de plaisance. Lorsque le propriétaire a la double nationalité, il ne peut pas faire immatriculer son yacht s’il réside dans l’Etat dont il est également ressortissant.
+<sup>1</sup> Les propriétaires d’un yacht suisse doivent être citoyens suisses ou être une association suisse ayant pour but d’encourager les sports nautiques et la navigation de plaisance. Lorsque le propriétaire a la double nationalité, il ne peut pas faire immatriculer son yacht s’il réside dans l’État dont il est également ressortissant.
 
 <sup>2</sup> Une association est considérée comme suisse au sens de la présente ordonnance lorsqu’elle a été créée en vertu des art. 60 et 61 du code civil suisse[^9], qu’elle a été inscrite au registre suisse du commerce, que les deux tiers au moins de ses membres sont des citoyens suisses ayant leur domicile en Suisse, que tous les membres du comité ou d’autres organes de l’association sont des citoyens suisses ayant leur domicile en Suisse, et qu’il n’y a aucun risque que des membres étrangers exercent une influence déterminante sur l’association.
 
@@ -137,7 +137,7 @@ L’assurance doit couvrir les droits à indemnisation des personnes lésées au
 
 <sup>3</sup>
 
-A l’appui de la demande, il y a lieu de joindre:
+À l’appui de la demande, il y a lieu de joindre:
 
 - a. pour les personnes physiques, l’acte d’origine ou le passeport du propriétaire;
 - b. pour les associations, les statuts, l’extrait du registre du commerce, la liste des membres avec indication de leur nationalité et de leur domicile, la composition des organes de l’association avec indication du lieu d’origine et du domicile des personnes constituant ces organes;
@@ -150,7 +150,7 @@ A l’appui de la demande, il y a lieu de joindre:
 
 ## Certificat de pavillon
 
-###### Art. 11 Etablissement et contenu
+###### Art. 11 Établissement et contenu
 
 <sup>1</sup> Après immatriculation du yacht dans le registre suisse des yachts, l’Office suisse de la navigation maritime délivre au propriétaire du yacht un certificat suisse de pavillon, dont il détermine la forme et le contenu.
 
@@ -254,7 +254,7 @@ Le transport professionnel de personnes ou de marchandises est interdit sur des 
 
 ###### Art. 20 Dispositions applicables
 
-<sup>1</sup> Les dispositions des art. 51, al. 1 et 2, 52, 53, 54, al. 1, 55, al. 1 et 3, 58, 71 et 119, al. 1, de la loi sur la navigation maritime s’appliquent par analogie au conducteur d’un yacht suisse.
+<sup>1</sup> Les dispositions des art. 51, al. 1 et 2, 52, 53, 54, al. 1, 55, al. 1 et 3, 58, 71, 119, al. 1, 124*a* et 151*a* de la loi fédérale sur la navigation maritime sous pavillon suisse s’appliquent par analogie au conducteur d’un yacht suisse.[^25]
 
 <sup>2</sup> L’Office suisse de la navigation maritime détermine, compte tenu de la nature, de la grandeur et du type de construction d’un yacht, les papiers qui doivent être conservés à bord en sus du certificat de pavillon, et que le conducteur du bateau doit veiller à tenir à jour.
 
@@ -262,17 +262,17 @@ Le transport professionnel de personnes ou de marchandises est interdit sur des 
 
 ###### Art. 21
 
-<sup>1</sup> Lorsque le propriétaire d’un yacht suisse engage, pour le conduire, un chef de bord, des officiers ou des marins avec lesquels s’établissent des rapports de service, les dispositions des art. 82 à 86 et 162 de la loi sur la navigation maritime, ainsi que les art. 16, 33, 34, 41, al. 1, 42, al. 2, et 43 de l’ordonnance y relative[^25] s’appliquent par analogie. Pour le reste, les dispositions du code des obligations[^26] concernant le contrat de travail sont applicables.
+<sup>1</sup> Lorsque le propriétaire d’un yacht suisse engage, pour le conduire, un chef de bord, des officiers ou des marins avec lesquels s’établissent des rapports de service, les dispositions des art. 82 à 86 et 162 de la loi sur la navigation maritime, ainsi que les art. 16, 33, 34, 41, al. 1, 42, al. 2, et 43 de l’ordonnance y relative[^26] s’appliquent par analogie. Pour le reste, les dispositions du code des obligations[^27] concernant le contrat de travail sont applicables.
 
-<sup>2</sup> Toutes les dispositions de la loi sur la navigation maritime et de l’ordonnance y relative[^27] qui concernent les conditions de travail s’appliquent aux yachts ayant 300 tonneaux de jaugeage brut ou plus.
-
-## …
-
-###### Art. 22[^28]
+<sup>2</sup> Toutes les dispositions de la loi sur la navigation maritime et de l’ordonnance y relative[^28] qui concernent les conditions de travail s’appliquent aux yachts ayant 300 tonneaux de jaugeage brut ou plus.
 
 ## …
 
-###### Art. 23[^29]
+###### Art. 22[^29]
+
+## …
+
+###### Art. 23[^30]
 
 ## Dispositions finales
 
@@ -286,7 +286,7 @@ Le transport professionnel de personnes ou de marchandises est interdit sur des 
 [^2]: RS 747.30
 [^3]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
 [^4]: Nouvelle teneur selon le ch. II 75 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 1976 (RO 1976 1893).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 20 sept. 1976, en vigueur depuis le 15 oct. 1976 (RO 1976 1893).
 [^6]: RS 747.301
 [^7]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
 [^8]: Introduits par le ch. I de l’O du 19 oct. 1983 (RO 1983 1385). Abrogés par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
@@ -306,8 +306,9 @@ Le transport professionnel de personnes ou de marchandises est interdit sur des 
 [^22]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
 [^24]: Introduit par le ch. I de l’O du 20 mai 2009, en vigueur depuis le 1er juillet 2009 (RO 2009 2567).
-[^25]: RS 747.301
-[^26]: RS 220
-[^27]: RS 747.301
-[^28]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 3 fév. 2021, en vigueur depuis le 15 mars 2021 (RO 2021 69).
+[^26]: RS 747.301
+[^27]: RS 220
+[^28]: RS 747.301
 [^29]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).
+[^30]: Abrogé par le ch. I de l’O du 20 mai 2009, avec effet au 1er juillet 2009 (RO 2009 2567).

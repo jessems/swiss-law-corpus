@@ -4,8 +4,8 @@ sr: "747.321.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/327_331_331"
 title: "Verordnung vom 15. März 1971 über die schweizerischen Jachten zur See (Jachtenverordnung)"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20090701/de/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20090701-de-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/327_331_331/20210315/de/xml/fedlex-data-admin-ch-eli-cc-1971-327_331_331-20210315-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die schweizerischen Jachten zur See
 
 (Jachtenverordnung)**[^1]**
 
-vom 15. März 1971 (Stand am 1. Juli 2009)
+vom 15. März 1971 (Stand am 15. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -250,7 +250,7 @@ Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jach
 
 ###### Art. 20 Anwendbare Bestimmungen
 
-<sup>1</sup> Die Bestimmungen der Artikel 51 Absätze 1 und 2, 52, 53, 54 Absatz 1, 55 Absätze 1 und 3, 58, 71 und 119 Absatz 1 des Seeschifffahrtsgesetzes finden entsprechende Anwendung auf den Schiffsführer einer schweizerischen Jacht.
+<sup>1</sup> Die Bestimmungen der Artikel 51 Absätze 1 und 2, 52, 53, 54 Absatz 1, 55 Absätze 1 und 3, 58, 71, 119 Absatz 1, 124*a* und 151*a* des Seeschifffahrtsgesetzes finden entsprechende Anwendung auf den Schiffsführer einer schweizerischen Jacht.[^24]
 
 <sup>2</sup> Das Schweizerische Seeschifffahrtsamt bestimmt entsprechend der Art, Grösse und Bauart einer Jacht die Schiffspapiere, die ausser dem Flaggenschein an Bord mitzuführen sind und deren Führung der Schiffsführer zu besorgen hat.
 
@@ -258,13 +258,13 @@ Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jach
 
 ###### Art. 21
 
-<sup>1</sup> Wenn der Eigentümer einer schweizerischen Jacht für deren Führung einen Schiffsführer, Schiffsoffiziere oder Seeleute anheuert, die in einem Dienstverhältnis zu ihm stehen, so finden die Bestimmungen der Artikel 82–86 und 162 des Seeschifffahrtsgesetzes und die Artikel 16, 33, 34, 41 Absatz 1, 42 Absatz 2 und 43 der Seeschifffahrtsverordnung vom 20. November 1956[^24] entsprechende Anwendung. Im übrigen sind die Bestimmungen des Obligationenrechts[^25] über den Arbeitsvertrag entsprechend anzuwenden.
+<sup>1</sup> Wenn der Eigentümer einer schweizerischen Jacht für deren Führung einen Schiffsführer, Schiffsoffiziere oder Seeleute anheuert, die in einem Dienstverhältnis zu ihm stehen, so finden die Bestimmungen der Artikel 82–86 und 162 des Seeschifffahrtsgesetzes und die Artikel 16, 33, 34, 41 Absatz 1, 42 Absatz 2 und 43 der Seeschifffahrtsverordnung vom 20. November 1956[^25] entsprechende Anwendung. Im übrigen sind die Bestimmungen des Obligationenrechts[^26] über den Arbeitsvertrag entsprechend anzuwenden.
 
 <sup>2</sup> Für Jachten mit 300 oder mehr Bruttoregistertonnen gelten sämtliche arbeitsrechtlichen Bestimmungen des Seeschifffahrtsgesetzes und der Seeschifffahrtsverordnung vom 20. November 1956.
 
-###### Art. 22[^26]
+###### Art. 22[^27]
 
-###### Art. 23[^27]
+###### Art. 23[^28]
 
 # Schlussbestimmung
 
@@ -278,7 +278,7 @@ Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jach
 [^2]: SR 747.30
 [^3]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
 [^4]: Fassung gemäss Ziff. II 75 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-[^5]: Fassung gemäss Ziff. I der V vom 20. Sept. 1976 (AS 1976 1893).
+[^5]: Fassung gemäss Ziff. I der V vom 20. Sept. 1976, in Kraft seit 15. Okt. 1976 (AS 1976 1893).
 [^6]: SR 747.301
 [^7]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
 [^8]: Eingefügt durch Ziff. I der V vom 19. Okt. 1983 (AS 1983 1385). Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
@@ -297,7 +297,8 @@ Der gewerbsmässige Transport von Personen oder Gütern auf schweizerischen Jach
 [^21]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
 [^22]: Fassung gemäss Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
 [^23]: Eingefügt durch Ziff. I der V vom 20. Mai 2009, in Kraft seit 1. Juli 2009 (AS 2009 2567).
-[^24]: SR 747.301
-[^25]: SR 220
-[^26]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
+[^24]: Fassung gemäss Ziff. I der V vom 3. Febr. 2021, in Kraft seit 15. März 2021 (AS 2021 69).
+[^25]: SR 747.301
+[^26]: SR 220
 [^27]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
+[^28]: Aufgehoben durch Ziff. I der V vom 20. Mai 2009, mit Wirkung seit 1. Juli 2009 (AS 2009 2567).
