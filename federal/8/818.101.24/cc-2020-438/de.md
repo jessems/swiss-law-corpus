@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210301-de-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210315-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 1. März 2021)
+vom 19. Juni 2020 (Stand am 15. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -208,9 +208,9 @@ Der Bund kann wichtige medizinische Güter gegen Bezahlung im Markt selber oder 
 
 <sup>4</sup> Nach Einreichung eines Zulassungsgesuchs für einen Covid-19-Impfstoff und eines Gesuchs um Erteilung einer Betriebsbewilligung nach Artikel 10 Absatz 1 Buchstabe b des Heilmittelgesetzes vom 15. Dezember 2000 kann die Gesuchstellerin einen Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragen, den Covid-19-Impfstoff bereits vor dessen Zulassung einzuführen und bis zur Zulassung einzulagern. Der beauftragte Betrieb muss die internationalen Regeln der Guten Vertriebspraxis gemäss Anhang 4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^22] einhalten.[^23]
 
-###### Art. 23 Ausnahmen für Medizinprodukte
+###### Art. 23 Ausnahmen für Medizinprodukte: Allgemeines[^24]
 
-<sup>1</sup> Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnahme von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach Artikel 10 der Medizinprodukteverordnung vom 17. Oktober 2001[^24] (MepV) durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder der Patientensicherheit oder -gesundheit liegt und unter Berücksichtigung ihrer Zweckbestimmung die Erfüllung der grundlegenden Anforderungen sowie die Wirksamkeit und Leistung ausreichend nachgewiesen werden.
+<sup>1</sup> Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnahme von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach Artikel 10 der Medizinprodukteverordnung vom 17. Oktober 2001[^25] (MepV) durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder der Patientensicherheit oder -gesundheit liegt und unter Berücksichtigung ihrer Zweckbestimmung die Erfüllung der grundlegenden Anforderungen sowie die Wirksamkeit und Leistung ausreichend nachgewiesen werden.
 
 <sup>2</sup> Im Rahmen der Risikoabwägung nach Absatz 1 berücksichtigt die Swissmedic insbesondere den durch das BAG ausgewiesenen Beschaffungsbedarf zur Verhütung und Bekämpfung des Coronavirus in der Schweiz.
 
@@ -227,9 +227,29 @@ Gesichtsmasken, für die kein Konformitätsbewertungsverfahren nach Artikel 10 M
 
 <sup>6</sup> Die Pflichten zur Produktebeobachtung nach der MepV, insbesondere die Sammel- und Meldepflichten betreffend schwerwiegende Vorkommnisse, gelten weiterhin.
 
-###### Art. 23a[^25] Ausnahme für Atemschutzmasken
+###### Art. 23a[^26] Ausnahmen für Medizinprodukte: Sars-CoV-2-Selbsttests
 
-<sup>1</sup> Atemschutzmasken, die nicht den Grundsätzen und Verfahren für die Konformitätsbewertung nach Artikel 3 Absatz 2 der PSA-Verordnung vom 25. Oktober 2017[^26] (PSAV) entsprechen und deren Abweichung von diesen Grundsätzen und Verfahren nicht gestützt auf Artikel 24 Absatz 3 in der Fassung vom 22. Juni 2020<sup>[^27]</sup> genehmigt wurde, dürfen nicht auf dem Markt bereitgestellt werden.
+<sup>1</sup> Die Swissmedic kann auf Gesuch hin das Inverkehrbringen von nicht automatisierten Einzelpatienten-Schnelltests zum direkten Nachweis von Sars-CoV-2 (Sars-CoV-2-Schnelltests), die vom Hersteller für die Eigenanwendung durch das Publikum vorgesehen sind (Sars-CoV-2-Selbsttests), für die kein Konformitätsbewertungsverfahren nach Artikel 10 MepV[^27] durchgeführt wurde, bewilligen.
+
+<sup>2</sup>
+
+Das Gesuch muss folgende Angaben enthalten:
+
+- a. Beschreibung des Produkts;
+- b. Nachweis des Antrags für ein Konformitätsbewertungsverfahren für das Produkt bei einer nach schweizerischem Recht bezeichneten Konformitätsbewertungsstelle oder bei einer benannten Stelle nach EU-Recht;
+- c. sofern keine Stelle den Antrag nach Buchstabe b annimmt, Kopien der Ablehnungen von mindestens zwei Stellen;
+- d. CE-Kennzeichnung des Sars-CoV-2-Schnelltests zur Fachanwendung, auf dem der Sars-CoV-2-Selbsttest basiert;
+- e. Nachweis der Erfüllung der Anforderungen nach Artikel 24*a* und der Mindestkriterien nach Anhang 5*a*Ziffer 3;
+- f. Nachweis der Gebrauchstauglichkeit des Produkts bei Eigenanwendung;
+- g. Nachweis der Erfüllung der speziell für die Eigenanwendung spezifizierten grundlegenden Anforderungen nach Anhang I der Richtlinie 98/79/EG[^28];
+- h aktuelle Risikoanalyse, die die Risiken, die sich aus der Eigenanwendung ergeben, berücksichtigt;
+- i. Produktkennzeichnung und Gebrauchsanweisung in den drei Amtssprachen.
+
+<sup>3</sup> Die Bewilligung wird gegenüber dem Hersteller oder seinem Schweizer Vertreter verfügt. Sie kann befristet werden und unter Auflagen oder Bedingungen erfolgen.
+
+###### Art. 23b[^29] Ausnahme für Atemschutzmasken
+
+<sup>1</sup> Atemschutzmasken, die nicht den Grundsätzen und Verfahren für die Konformitätsbewertung nach Artikel 3 Absatz 2 der PSA-Verordnung vom 25. Oktober 2017[^30] (PSAV) entsprechen und deren Abweichung von diesen Grundsätzen und Verfahren nicht gestützt auf Artikel 24 Absatz 3 in der Fassung vom 22. Juni 2020<sup>[^31]</sup> genehmigt wurde, dürfen nicht auf dem Markt bereitgestellt werden.
 
 <sup>2</sup>
 
@@ -240,16 +260,16 @@ Atemschutzmasken nach Absatz 1, die sich in Lagerbeständen von Bund und Kantone
 
 <sup>3</sup> Die Produktinformation muss bei der Abgabe verfügbar und mindestens in einer Amtssprache oder in Englisch abgefasst sein. Es muss sichergestellt sein, dass die Anwenderin oder der Anwender die notwendigen Voraussetzungen mitbringt, um das Produkt bestimmungsgemäss zu verwenden.
 
-###### Art. 24[^28] Einrichtungen, die nicht automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von Sars-CoV-2 durchführen dürfen
+###### Art. 24[^32] Durchführung von Sars-CoV-2-Schnelltests zur Fachanwendung <br>sowie Abgabe und Verwendung von Sars-CoV-2-Selbsttests[^33]
 
 <sup>1</sup>
 
-Nicht automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von Sars-CoV-2 (Sars-CoV-2-Schnelltests) dürfen nur in den folgenden Einrichtungen durchgeführt werden:
+Sars-CoV-2-Schnelltests zur Fachanwendung dürfen nur in den folgenden Einrichtungen durchgeführt werden:[^34]
 
-- a. in nach Artikel 16 des Epidemiengesetzes vom 28. September 2012[^29] (EpG) bewilligten Laboratorien und von ihnen betriebenen Probenentnahmestellen;
-- b.[^30] in Arztpraxen, Apotheken, Spitälern, Alters- und Pflegeheimen und sozialmedizinischen Institutionen sowie in Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
+- a. in nach Artikel 16 des Epidemiengesetzes vom 28. September 2012[^35] (EpG) bewilligten Laboratorien und von ihnen betriebenen Probenentnahmestellen;
+- b.[^36] in Arztpraxen, Apotheken, Spitälern, Alters- und Pflegeheimen und sozialmedizinischen Institutionen sowie in Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
 
-<sup>1bis</sup> Sie dürfen auch in und durch Organisationen der Krankenpflege und Hilfe zu Hause durchgeführt werden.[^31]
+<sup>1bis</sup> Sie dürfen auch in und durch Organisationen der Krankenpflege und Hilfe zu Hause sowie durch Assistenzpersonen nach dem Bundesgesetz vom 19. Juni 1959[^37] über die Invalidenversicherung (IVG) durchgeführt werden.[^38]
 
 <sup>2</sup> Sars-CoV-2-Schnelltests dürfen auch ausserhalb der in Absatz 1 erwähnten Einrichtungen durchgeführt werden, sofern eine Laborleiterin oder ein Laborleiter, eine Ärztin oder ein Arzt oder eine Apothekerin oder ein Apotheker die Verantwortung für die Einhaltung der Anforderungen der Artikel 24–24*b* übernimmt.
 
@@ -262,21 +282,29 @@ Auf molekularbiologischen Nachweisverfahren basierende Sars-CoV-2-Schnelltests d
 
 <sup>4</sup>
 
-Einrichtungen nach den Absätzen 1 Buchstabe b und 1<sup>bis</sup> dürfen Sars-CoV-2-Schnelltests ohne Bewilligung nach Artikel 16 EpG und ausserhalb von geschlossenen Systemen durchführen, wenn sie die folgenden Anforderungen erfüllen:[^32]
+Einrichtungen nach den Absätzen 1 Buchstabe b und 1<sup>bis</sup> dürfen Sars-CoV-2-Schnelltests zur Fachanwendung ohne Bewilligung nach Artikel 16 EpG und ausserhalb von geschlossenen Systemen durchführen, wenn sie die folgenden Anforderungen erfüllen:[^39]
 
 - a. Geeignete Sicherheitsmassnahmen und Schutzkonzepte zum Schutz der Menschen, der Tiere, der Umwelt und der biologischen Vielfalt sind vorgesehen und werden eingehalten.
-- b. Die Tests werden nur durch dafür spezifisch geschultes Personal und gemäss den Anweisungen der Testhersteller durchgeführt.
+- b.[^40] Die Tests werden nur durch dafür spezifisch geschulte Personen und gemäss den Anweisungen der Testhersteller durchgeführt.
 - c. Die Testergebnisse werden unter Aufsicht von Personen mit der notwendigen spezifischen Fachexpertise interpretiert; dazu können auch externe Fachpersonen beigezogen werden.
 - d. Die Einrichtungen führen eine Dokumentation, mit der die Rückverfolgbarkeit und die Qualität der eingesetzten Testsysteme nachgewiesen wird. Die Dokumentation ist aufzubewahren.
 - e. Die Einrichtungen sind vom Kanton ermächtigt, solche Tests durchzuführen.
 
+<sup>4bis</sup>
+
+Sars-CoV-2-Selbsttests dürfen abgegeben und verwendet werden, wenn sie:
+
+- a. gemäss Angaben des Herstellers zur Eigenanwendung vorgesehen und entsprechend zertifiziert oder nach Artikel 23*a* von der Swissmedic bewilligt sind;
+- b. die Anforderungen nach Artikel 24*a* und die Mindestkriterien nach Anhang 5*a* Ziffer 3 erfüllen;
+- c. durch Apotheken an das Publikum abgegeben werden.[^41]
+
 <sup>5</sup> Als Sars-CoV-2-Schnelltests gelten direkte Nachweismethoden, die die Antigene oder die Ribonukleinsäure von Sars-CoV-2 nachweisen. Die Tests erfolgen nicht automatisiert und mit minimalem Instrumentarium; automatisiert erfolgt höchstens das Ablesen des Testresultats.
 
-###### Art. 24a[^33] Durch andere Einrichtungen als nach Artikel 16 EpG <br>bewilligten Laboratorien zu verwendende Sars-CoV-2-Schnelltests[^34]
+###### Art. 24a[^42] Zulässige Sars-CoV-2-Schnelltests[^43]
 
-<sup>1</sup> Für Sars-CoV-2-Schnelltests dürfen nur Testsysteme verwendet werden, für die mittels einer unabhängigen Validierung durch ein nach Artikel 16 EpG bewilligtes Laboratorium nachgewiesen worden ist, dass deren Zuverlässigkeit und Leistung die Mindestkriterien nach Anhang 5*a* erfüllen.[^35]
+<sup>1</sup> Für Sars-CoV-2-Schnelltests dürfen nur Testsysteme verwendet werden, für die mittels einer unabhängigen Validierung durch ein nach Artikel 16 EpG bewilligtes Laboratorium nachgewiesen worden ist, dass deren Zuverlässigkeit und Leistung die Mindestkriterien nach Anhang 5*a* erfüllen.[^44]
 
-<sup>2</sup> Statt der Testsysteme nach Absatz 1 können im Einzelfall auch Testsysteme verwendet werden, deren Validierung von einem europäisch anerkannten Laboratorium oder einer europäisch anerkannten Einrichtung durchgeführt wurde, sofern das BAG diese Validierung, unter Beizug der Schweizerischen Gesellschaft für Mikrobiologie (SGM) oder des Nationalen Referenzzentrum für neu auftretende Virusinfektionen (NAVI), anerkennt.
+<sup>2</sup> Statt der Testsysteme nach Absatz 1 können im Einzelfall auch Testsysteme verwendet werden, deren Validierung von einem europäisch anerkannten Laboratorium oder einer europäisch anerkannten Einrichtung durchgeführt wurde, sofern das BAG diese Validierung anerkennt.[^45]
 
 <sup>3</sup> Die Testsysteme nach den Absätzen 1 und 2 dürfen nur verwendet werden, soweit dadurch eine genügende Versorgung mit Testmaterialien der Laboratorien nach Artikel 24 Absatz 1 Buchstabe a nicht gefährdet ist.
 
@@ -287,35 +315,23 @@ Einrichtungen nach den Absätzen 1 Buchstabe b und 1<sup>bis</sup> dürfen Sars-
 Die Absätze 1–4 gelten nicht für Sars-CoV-2-Schnelltests, die durchgeführt werden durch:
 
 - a. nach Artikel 16 EpG bewilligten Laboratorien und von ihnen betriebenen Probenentnahmestellen;
-- b. Einrichtungen, die keine Laboratorien sind, bei denen aber eine direkte und aktive Aufsicht und Verantwortung mit einem bewilligten Laboratorium vertraglich geregelt ist und die Aktivität von diesem betrieben wird.[^36]
+- b. Einrichtungen, die keine Laboratorien sind, bei denen aber eine direkte und aktive Aufsicht und Verantwortung mit einem bewilligten Laboratorium vertraglich geregelt ist und die Aktivität von diesem betrieben wird.[^46]
 
-###### Art. 24b[^37] Personen, bei denen Sars-CoV-2-Schnelltests durchgeführt <br>werden dürfen
+###### Art. 24b[^47] Information des Kantons über ein positives Testergebnis bei fehlender Bestätigungsdiagnostik
 
-<sup>1</sup> Sars-CoV-2-Schnelltests dürfen nur bei Personen durchgeführt werden, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Januar 2021[^38] erfüllen.[^39]
+Erfolgt nach einem positiven Ergebnis eines Sars-CoV-2-Schnelltests keine Bestätigungsdiagnostik und hat das EDI nicht gestützt auf Artikel 19 der Epidemienverordnung vom 29. April 2015[^48] eine Meldung der Befunde des Sars-CoV-2-Schnelltests festgelegt, so muss die für die Durchführung des Tests verantwortliche Einrichtung oder Person die für das Contact-Tracing zuständige kantonale Stelle über das positive Testergebnis informieren.
 
-<sup>2</sup>
-
-Sie dürfen auch bei Personen durchgeführt werden, die die Kriterien nach Absatz 1 nicht erfüllen, wenn:[^40]
-
-- a. die Anforderungen nach den Artikeln 24 Absatz 4 und 24*a* erfüllt sind;
-- b.
-  die Einrichtung oder die Person, die Sars-CoV-2-Schnelltests durchführt:
-  - 1. eine Probeentnahme in Hinblick auf eine molekularbiologische Analyse auf Sars-CoV-2 als Bestätigungsdiagnostik ermöglicht,
-  - 2. die für das Contact-Tracing zuständige kantonale Stelle informiert, wenn keine Bestätigungsdiagnostik erfolgt.
-
-<sup>3</sup> Das BAG veröffentlicht Informationen zum Einsatz von Sars-CoV-2-Schnelltests bei Personen, die die Kriterien nach Absatz 1 nicht erfüllen.
-
-###### Art. 24c[^41] Liste der Sars-CoV-2-Schnelltests
+###### Art. 24c[^49] Liste der Sars-CoV-2-Schnelltests
 
 <sup>1</sup> Das BAG führt eine Liste der Sars-CoV-2-Schnelltests, die verwendet werden können.
 
 <sup>2</sup> Es veröffentlicht die Liste auf seiner Webseite und aktualisiert sie.
 
-###### Art. 24d[^42] Zuständigkeit der Kantone bei der Durchführung <br>von Sars-CoV-2-Schnelltests
+###### Art. 24d[^50] Zuständigkeit der Kantone bei der Durchführung <br>von Sars-CoV-2-Schnelltests
 
 Die Kantone sind zuständig für die Kontrollen der Einhaltung und die Durchsetzung der Anforderungen der Artikel 24–24*b* bei Sars-CoV-2-Schnelltests, die nicht in Einrichtungen nach Artikel 24 Absatz 1 Buchstabe a durchgeführt werden.
 
-###### Art. 24e[^43] Bekanntgabe von Daten
+###### Art. 24e[^51] Bekanntgabe von Daten
 
 Die Swissmedic kann den in Artikel 12 Absatz 1 genannten Bundesstellen Daten zu wichtigen medizinischen Gütern bekanntgeben, soweit dies für den Vollzug dieser Verordnung erforderlich ist. Diese Daten dürfen keine besonders schützenswerten Personendaten enthalten.
 
@@ -334,88 +350,70 @@ Sie können zu diesem Zweck die Spitäler und Kliniken verpflichten:
 
 <sup>3</sup> Die Spitäler und Kliniken müssen dafür sorgen, dass im ambulanten und im stationären Bereich die Versorgung mit Arzneimitteln für Covid-19-Patientinnen und ‑Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und Behandlungen gewährleistet ist.
 
-###### Art. 26[^44] Übernahme der Kosten für Analysen auf Sars-CoV-2
+###### Art. 26[^52] Übernahme der Kosten für Analysen auf Sars-CoV-2
 
-<sup>1</sup> Der Bund übernimmt die Kosten von ambulant durchgeführten Analysen auf Sars-CoV-2 nach Anhang 6 bei Personen, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Januar 2021[^45] erfüllen. Die Leistungen, deren Kosten übernommen werden und die Höchstbeträge pro Leistung sind in Anhang 6 festgelegt. Das EDI kann die Höchstbeträge der Entwicklung der effektiven Kosten anpassen.[^46]
+<sup>1</sup> Der Bund übernimmt die Kosten von Analysen auf Sars-CoV-2 unter den Voraussetzungen nach Anhang 6 und bis zu den Höchstbeträgen, die in Anhang 6 festgelegt sind*.*
 
-<sup>2</sup>
+<sup>2</sup> Das BAG veröffentlicht wöchentlich auf seiner Webseite die Anzahl molekularbiologischer Analysen auf Sars-CoV-2 nach Anhang 6 Ziffer 1, die während einer Kalenderwoche in der Schweiz und in Liechtenstein durchgeführt worden sind. Das EDI kann die Höchstbeträge der Entwicklung der effektiven Kosten anpassen.
 
-Der Bund übernimmt die Kosten nur, wenn die Leistungen nach Anhang 6 durch folgende Leistungserbringer erbracht werden:
+<sup>3</sup> Für Analysen auf Sars-CoV-2 nach Anhang 6 müssen auf dem Auftrag an das Laboratorium die notwendigen Angaben für die elektronische Abrechnung, insbesondere die Versicherten- oder Kundennummer des Versicherers der getesteten Person vermerkt werden.
 
-- a.
-  folgende Leistungserbringer nach dem Bundesgesetz vom 18. März 1994[^47] über die Krankenversicherung (KVG):
-  - 1. Ärztinnen und Ärzte,
-  - 2. Apothekerinnen und Apotheker,
-  - 3. Spitäler,
-  - 4. Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni 1995[^48] über die Krankenversicherung (KVV) und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen,
-  - 5. Pflegeheime,
-  - 6. Organisationen der Krankenpflege und Hilfe zu Hause;
-- b. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden;
-- c. Altersheime;
-- d. sozialmedizinische Institutionen.[^49]
+<sup>4</sup> Für die Leistungen nach Anhang 6 wird keine Kostenbeteiligung nach Artikel 64 des Bundesgesetzes vom 18. März 1994[^53] über die Krankenversicherung (KVG) erhoben.
 
-<sup>3</sup> Auf dem Auftrag an das Laboratorium müssen die notwendigen Angaben für die elektronische Abrechnung, insbesondere die Versicherten- oder Kundennummer des Versicherers der getesteten Person vermerkt werden.[^50]
+<sup>5</sup> Die Leistungserbringer dürfen den getesteten Personen im Rahmen der Leistungen nach Anhang 6 keine weiteren Kosten verrechnen. Sie müssen dem Schuldner der Vergütung zudem direkte oder indirekte Vergünstigungen auf den Kostenanteilen nach Anhang 6 weitergeben.
 
-<sup>4</sup> Für die Leistungen nach Anhang 6 wird keine Kostenbeteiligung nach Artikel 64 KVG erhoben.
-
-<sup>5</sup> Die Leistungserbringer nach Absatz 2 dürfen den getesteten Personen im Rahmen der Leistungen nach Anhang 6 keine weiteren Kosten verrechnen. Sie müssen dem Schuldner der Vergütung zudem direkte oder indirekte Vergünstigungen auf den Kostenanteilen nach Anhang 6 Ziffern 1–3 weitergeben.
-
-<sup>6</sup> Die Kosten der Analysen auf Sars-CoV-2, die bei Personen durchgeführt werden, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Januar 2021 nicht erfüllen, werden nicht vom Bund übernommen.[^51]
-
-###### Art. 26a[^52] Schuldner der Vergütung der Leistungen
+###### Art. 26a[^54] Schuldner der Vergütungen der Leistungen
 
 <sup>1</sup>
 
-Wird die Analyse auf Sars-CoV-2 nach den Ziffern 1–4.3 der Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Januar 2021[^53] von einem Leistungserbringer nach Artikel 26 Absatz 2 durchgeführt, der über eine Zahlstellenregisternummer (ZSR-Nummer) verfügt, so wird die Vergütung der Leistungen nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG[^54] von folgenden Versicherern geschuldet:
+Wird die Leistung im Rahmen einer Analyse auf Sars-CoV-2 nach Anhang 6 Ziffer 1 von einem Leistungserbringer durchgeführt, der über eine Zahlstellenregisternummer (ZSR-Nummer) verfügt, oder wird der Sars-CoV-2-Selbsttest nach Anhang 6 Ziffer 3.3 durch einen Leistungserbringer abgegeben, der über eine ZSR-Nummer verfügt, so wird die Vergütung der Leistungen nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG<sup>[^55]</sup> von folgenden Versicherern geschuldet:
 
-- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^55], bei dem die getestete Person versichert ist;
+- a. bei Personen, die über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der Krankenkasse nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014<sup>[^56]</sup>, bei der die getestete Person versichert ist;
 - b. bei Personen, die bei der Militärversicherung gegen Krankheit versichert sind, von der Militärversicherung;
 - c. bei Personen, die nicht über eine obligatorische Krankenpflegeversicherung nach dem KVG verfügen, von der gemeinsamen Einrichtung nach Artikel 18 KVG.
 
-<sup>2</sup> Wird die Analyse auf Sars-CoV-2 nach den Ziffern 1–4.3 der Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Januar 2021 von einem Leistungserbringer nach Artikel 26 Absatz 2 durchgeführt, der über keine ZSR-Nummer verfügt, so schuldet der Kanton, in dem die Analyse auf Sars-CoV-2 durchgeführt wird, die Vergütung der Leistungen.
+<sup>2</sup> Wird die Leistung im Rahmen einer Analyse auf Sars-CoV-2 nach Anhang 6 Ziffer 1 von einem Leistungserbringer durchgeführt, der über keine ZSR-Nummer verfügt, so schuldet der Kanton, in dem die Probenentnahme durchgeführt wird, die Vergütung der Leistungen.
 
 <sup>3</sup>
 
-Wird die Analyse auf Sars-CoV-2 zur Prävention von Covid-19 bei besonders gefährdeten Personen (Ziff. 4.4 der Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Jan. 2021) durchgeführt, so können die Leistungserbringer nach Artikel 26 Absatz 2 als Schuldner der Vergütung der Leistung wählen:
+Wird die Analyse auf Sars-CoV-2 nach Anhang 6 Ziffern 1.1.1 Buchstaben i und j, 1.4.1 Buchstaben h und i und 3.1.1 Buchstabe a durchgeführt, so können die Leistungserbringer als Schuldner der Vergütung der Leistung wählen:
 
 - a. den Versicherer nach Absatz 1, der die Vergütung der Leistungen nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG schuldet; oder
-- b. den Kanton, in dem die Analyse auf Sars-CoV-2 durchgeführt wird.
+- b. den Kanton, in dem die Probenentnahme auf Sars-CoV-2 durchgeführt wird.
 
-<sup>4</sup> Wird die Analyse auf Sars-CoV-2 in Situationen mit erhöhtem Übertragungsrisiko (Ziff. 4.5 der Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Jan. 2021) durchgeführt, so schuldet der Kanton, in dem die Analyse auf Sars-CoV-2 durchgeführt wird, die Vergütung der Leistungen.
+<sup>4</sup> Wird die Analyse auf Sars-CoV-2 nach Anhang 6 Ziffern 2, 3.1.1 Buchstaben b und c und 3.2.1 Buchstaben b und c durchgeführt, so schuldet der Kanton, in dem die Probenentnahme auf Sars-CoV-2 durchgeführt wird, die Vergütung der Leistungen.
 
-###### Art. 26b[^56] Verfahren, wenn der Versicherer Schuldner <br>der Vergütung der Leistung ist
+###### Art. 26b[^57] Verfahren, wenn der Versicherer Schuldner der Vergütung der Leistung ist
 
-<sup>1</sup> Ist nach Artikel 26*a*Absätze 1 und 3 Buchstabe a ein Versicherer Schuldner der Vergütung der Leistung, so senden die Leistungserbringer nach Artikel 26 Absatz 2 die Rechnung über Leistungen nach Anhang 6 pro getestete Person dem zuständigen Versicherer. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
+<sup>1</sup> Ist nach Artikel 26*a*Absätze 1 und 3 Buchstabe a ein Versicherer Schuldner der Vergütung der Leistung, so senden die Leistungserbringer die Rechnung über Leistungen nach Anhang 6 pro getestete Person einzelfallweise oder quartalsweise gesammelt spätestens neun Monate nach Erbringung der Leistungen dem zuständigen Versicherer. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
 
-<sup>2</sup> In Fällen nach Artikel 26*a* Absatz 1 kann die Rechnung einzelfallweise oder quartalsweise gesammelt gesendet werden. In Fällen nach Artikel 26*a* Absatz 3 Buchstabe a muss die Rechnung quartalsweise gesammelt gesendet werden. In jedem Fall ist die Rechnung spätestens neun Monate nach Erbringung der Leistungen zu senden.
+<sup>2</sup> Die Leistungserbringer dürfen Leistungen nach Anhang 6 nicht nach der Position 3186.00 von Anhang 3 der Krankenpflege-Leistungsverordnung vom 29. September 1995<sup>[^58]</sup> (KLV) verrechnen.
 
-<sup>3</sup> Die Leistungserbringer nach Artikel 26 Absatz 2 dürfen Leistungen nach Anhang 6 nicht nach der Position 3186.00 von Anhang 3 der Krankenpflege-Leistungsverordnung vom 29. September 1995[^57] (KLV) verrechnen.
+<sup>3</sup> Die Versicherer kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen nach Anhang 6 korrekt abgerechnet hat. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG<sup>[^59]</sup>.
 
-<sup>4</sup> Die Versicherer kontrollieren die Rechnungen und prüfen, ob die Leistungen nach Anhang 6 von einem Leistungserbringer nach Artikel 26 Absatz 2 korrekt abgerechnet worden sind. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG[^58].
+<sup>4</sup> Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober. Die externen Revisionsstellen der Versicherer prüfen jährlich die Meldungen und die Existenz geeigneter Kontrollen im Sinne von Absatz 3 und erstatten dem BAG Bericht. Das BAG kann von den Versicherern zusätzliche Informationen zu den vergüteten Beträgen je Leistungserbringer verlangen.
 
-<sup>5</sup> Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern nach Artikel 26 Absatz 2 vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober. Die externen Revisionsstellen der Versicherer prüfen jährlich die Meldungen und die Existenz geeigneter Kontrollen im Sinne von Absatz 4 und erstatten dem BAG Bericht. Das BAG kann von den Versicherern zusätzliche Informationen zu den vergüteten Beträgen je Leistungserbringer nach Artikel 26 Absatz 2 verlangen.
+<sup>5</sup> Der Bund zahlt den Versicherern die von ihnen vergüteten Leistungen quartalsweise.
 
-<sup>6</sup> Der Bund zahlt den Versicherern die von ihnen vergüteten Leistungen quartalsweise.
+<sup>6</sup> Wurde die Leistung vom Leistungserbringer zu Unrecht in Rechnung gestellt, so kann der Versicherer bereits geleistete Vergütungen zurückfordern. Mit der Bezahlung der Leistung durch den Bund nach Absatz 5 geht ein allfälliger Rückforderungsanspruch auf den Bund über. Die Versicherer geben dem Bund die Daten bekannt, die für die Wahrnehmung des Rückforderungsanspruchs erforderlich sind. Die Daten dürfen keine besonders schützenswerten Personendaten enthalten.
 
-<sup>7</sup> Bei Verletzung der Meldepflichten nach Artikel 12 EpG bei Analysen auf Sars-CoV-2 nach Anhang 6 Ziffern 1.1 und 1.3–1.6 durch den Leistungserbringer kann der Bund die Vergütung beim Leistungserbringer zurückfordern.
+<sup>7</sup> Die gemeinsame Einrichtung stellt dem BAG quartalsweise ihre Verwaltungskosten für ihre Tätigkeit als Versicherer nach Artikel 26*a* Absätze 1 Buchstabe c und 3 Buchstabe a nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
 
-<sup>8</sup> Die gemeinsame Einrichtung stellt dem BAG quartalsweise ihre Verwaltungskosten für ihre Tätigkeit als Versicherer nach Artikel 26*a* Absätze 1 Buchstabe c und 3 Buchstabe a nach Aufwand in Rechnung. Der Stundenansatz beträgt 95 Franken und umfasst Lohnkosten, Sozialleistungen und Infrastrukturkosten. Für die in den Verwaltungskosten nicht enthaltenen Aufwendungen für allfällige Revisionen, Systemanpassungen und Negativzinsen werden die tatsächlichen Kosten vergütet.
+<sup>8</sup> Rechnungen für Analysen auf Sars-CoV-2, welche die Voraussetzungen von Anhang 6 nicht erfüllen, müssen mit dem Vermerk «Analyse auf Sars-CoV-2 ohne Erfüllung der Beprobungskriterien» versehen sein.
 
-<sup>9</sup> Die Rechnung für Analysen auf Sars-CoV-2, die bei Personen durchgeführt werden, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Januar 2021[^59] nicht erfüllen, muss mit dem Vermerk «Analyse auf Sars-CoV-2 ohne Erfüllung der Beprobungskriterien» versehen sein.
+###### Art. 26c[^60] Verfahren, wenn der Kanton Schuldner der Vergütung der Leistung ist
 
-###### Art. 26c[^60] Verfahren, wenn der Kanton Schuldner <br>der Vergütung der Leistung ist
+<sup>1</sup> Ist nach Artikel 26*a* Absätze 2, 3 Buchstabe b und 4 der Kanton Schuldner der Vergütung der Leistung, so senden die Leistungserbringer die Rechnung dem zuständigen Kanton spätestens neun Monate nach Erbringung der Leistungen quartalsweise gesammelt. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
 
-<sup>1</sup> Ist nach Artikel 26*a* Absätze 2, 3 Buchstabe b und 4 der Kanton Schuldner der Vergütung der Leistung, so senden die Leistungserbringer nach Artikel 26 Absatz 2 die Rechnung dem zuständigen Kanton spätestens neun Monate nach Erbringung der Leistungen quartalsweise gesammelt. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.
+<sup>2</sup> Die Leistungserbringer dürfen Leistungen nach Anhang 6 nicht nach der Position 3186.00 von Anhang 3 der KLV<sup>[^61]</sup> verrechnen.
 
-<sup>2</sup> Die Leistungserbringer nach Artikel 26 Absatz 2 dürfen Leistungen nach Anhang 6 nicht nach der Position 3186.00 von Anhang 3 der KLV[^61] verrechnen.
+<sup>3</sup> Die Kantone kontrollieren die Rechnungen und prüfen, ob der Leistungserbringer die Leistungen nach Anhang 6 korrekt abgerechnet hat. Sie haben die jeweiligen kantonalen Datenschutzbestimmungen zu beachten.
 
-<sup>3</sup> Die Kantone kontrollieren die Rechnungen und prüfen, ob die Leistungen nach Anhang 6 von einem Leistungserbringer nach Artikel 26 Absatz 2 korrekt abgerechnet worden sind. Sie haben die jeweiligen kantonalen Datenschutzbestimmungen zu beachten.
+<sup>4</sup> Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober.
 
-<sup>4</sup> Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern nach Artikel 26 Absatz 2 vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober.
+<sup>5</sup> Der Bund zahlt den Kantonen die von ihnen vergüteten Leistungen quartalsweise. Er bezahlt zudem einmalig eine Anschubfinanzierung an Kantone, die eine gezielte und repetitive Testung der Bevölkerung aufbauen. Die Kantone stellen dem Bund dafür nur die tatsächlichen Kosten in Rechnung, höchstens aber 8 Franken pro Einwohnerin und Einwohner. Anrechenbar sind Kosten im Bereich Informatik und Logistik.
 
-<sup>5</sup> Der Bund zahlt den Kantonen die von ihnen vergüteten Leistungen quartalsweise.
-
-<sup>6</sup> Bei Verletzung der Meldepflichten nach Artikel 12 EpG bei Analysen auf Sars-CoV-2 nach Anhang 6 Ziffern 1.1 und 1.3–1.6 durch den Leistungserbringer kann der Bund die Vergütung beim Leistungserbringer zurückfordern.
+<sup>6</sup> Wurde die Leistung vom Leistungserbringer zu Unrecht in Rechnung gestellt, so kann der Kanton bereits geleistete Vergütungen zurückfordern. Mit der Bezahlung der Leistung durch den Bund nach Absatz 5 geht ein allfälliger Rückforderungsanspruch auf den Bund über. Die Kantone geben dem Bund die Daten bekannt, die für die Wahrnehmung des Rückforderungsanspruchs erforderlich sind. Die Daten dürfen keine besonders schützenswerten Personendaten enthalten.
 
 # 4. Kapitel: Versammlungen von Gesellschaften
 
@@ -615,191 +613,415 @@ Anhang 5
 
 Anhang 5a
 
-(Art. 24*a* Abs. 1)
+(Art. 23*a* Abs. 2 Bst. e, 24 Abs. 4<sup>bis</sup>Bst. b und 24*a* Abs. 1)
 
 # Mindestkriterien in Bezug auf die Zuverlässigkeit und Leistung von Sars-CoV-2-Schnelltests
 
 ## 1 Allgemeines
 
-- 1.1 Alle zu validierenden Tests müssen mit einer Realtime-Reverse-Transkriptase-Polymerase-Kettenreaktion (RT-PCR) aus Nase-Rachen-Abstrich verglichen werden.
-- 1.2 Für die Verwendung solcher Sars-CoV-2-Schnelltests wird eine unabhängige Validierung vorausgesetzt. Die Sars-CoV-2-Schnelltests werden grundsätzlich anhand der klinischen Validierungskriterien nach Ziffer 2 validiert. Ausnahme sind Sars-CoV-2-Antigen-Schnelltests aus dem Nasen-Rachen-Abstrich; für diese Tests ist eine technische Validierung nach Ziffer 3 möglich.
+- 1.1 Die zu validierenden Tests müssen mit einer Realtime-Reverse-Transkriptase-Polymerase-Kettenreaktion (RT-PCR) aus Nase-Rachen-Abstrich verglichen werden. Für die Berechnung der Spezifität von auf molekularbiologischen Nachweisverfahren basierenden Sars-CoV-2-Schnelltests aus Speichelproben kann der zu validierende Test mit einer RT-PCR aus einer Speichelprobe verglichen werden.
+- 1.2 Für die Verwendung von Sars-CoV-2-Schnelltests wird eine unabhängige Validierung vorausgesetzt.
 
-## 2 Kriterien für die klinische Validierung
+## 2 Kriterien für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard
 
-- 2.1 Die Untersuchung von Sensitivität und Spezifität in der klinischen Validierung müssen auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV-2-negativen Proben basieren. Die verwendeten Proben müssen von symptomatischen Patientinnen und Patienten gemäss den klinischen Kriterien des BAG stammen, welche innerhalb von 0–4 Tagen nach Beginn der Symptomatik getestet worden sind.
-- 2.2 Die Sensitivität des Tests muss bei mindestens 85 % und die Spezifität bei mindestens 99 % liegen.
+### 2.1 Kriterien für die klinische Validierung
 
-## 3 Kriterien für die technische Validierung von Sars-CoV-2-<br>Antigen-Schnelltests aus Nasen-Rachen-Abstrich
+- 2.1.1 Die Untersuchung von Sensitivität und Spezifität in der klinischen Validierung muss auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV-2-negativen Proben basieren. Die verwendeten Proben müssen von symptomatischen Patientinnen und Patienten gemäss den klinischen Kriterien des BAG stammen, welche innerhalb von 0–4 Tagen nach Beginn der Symptomatik getestet worden sind.
+- 2.1.2 Die Sensitivität des Tests muss bei mindestens 85 Prozent und die Spezifität bei mindestens 99 Prozent liegen.
 
-- 3.1 Die Bestimmung von Sensitivität und Spezifität in der technischen Validierung muss auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV-2-negativen Proben basieren, davon mindestens 50 Proben mit einer Viruslast von mindestens 10e5 Viruskopien/ml.
-- 3.2
-  Die zu validierenden Antigen-Schnelltests haben folgende Mindestanforderungen betreffend die Sensitivität in Abhängigkeit der Kopienzahl des Ausgangsmaterials wie folgt zu erfüllen:
+### 2.2 Kriterien für die technische Validierung von <br>Sars-CoV-2-Antigen-Schnelltests aus Nasen-Rachen-Abstrich
+
+- 2.2.1 Die Untersuchung von Sensitivität und Spezifität in der technischen Validierung muss auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV-2-negativen Proben basieren, davon mindestens 50 Proben mit einer Viruslast von mindestens 10e5 Viruskopien/ml.
+- 2.2.2
+  Die zu validierenden Sars-CoV-2-Antigen-Schnelltests haben folgende Mindestanforderungen betreffend die Sensitivität in Abhängigkeit der Kopienzahl des Ausgangsmaterials wie folgt zu erfüllen:
   - – für 10e7 Kopien/ml: 95 %
   - – für 10e6 Kopien/ml: 90 %
   - – für 10e5 Kopien/ml: 80 %
-- 3.3 Die Anforderung an die Spezifität liegt bei mindestens 99 %.
+- 2.2.3 Die Spezifität des Tests muss bei mindestens 99 Prozent liegen.
+
+## 3 Kriterien für die klinische Validierung von Sars-CoV-2-Schnelltests zur Fachanwendung gemäss Screening-Standard und von Sars-CoV-2-Selbsttests
+
+### 3.1 Sensitivität
+
+- 3.1.1 Die Untersuchung der Sensitivität muss auf mindestens 100 Sars-CoV-2-positiven Proben basieren. Die verwendeten Proben müssen von symptomatischen Patientinnen und Patienten stammen, die innerhalb von 0–7 Tagen nach Beginn der Symptomatik getestet wurden.
+- 3.1.2 Die Sensitivität des Tests muss bei mindestens 80 Prozent liegen.
+
+### 3.2 Spezifität
+
+- 3.2.1 Die Untersuchung der Spezifität muss auf mindestens 100 Sars-CoV-2-negativen Proben basieren. Die verwendeten Proben müssen von symptomlosen Patientinnen und Patienten ohne konkretes Expositionsrisiko stammen.
+- 3.2.2 Die Spezifität des Tests muss bei mindestens 97 Prozent liegen.
+- 3.3 Kreuzreaktivität: Untersuchung auch von Proben mit hoher Konzentration an verwandten Humanen Coronaviren, darunter mindestens das Humane Coronavirus 229E, das Humane Coronavirus OC43, das Humane Coronavirus NL63 oder das Humane Coronavirus HKU1.
+- 3.4 Interferenz: Untersuchung auch von Pathogen-positiven Proben, bei denen das Pathogen eine analoge Symptomatik hervorrufen kann (Influenza A, B; RSV) oder mit dem Testprinzip interferieren könnte (Protein-A-positive *Staphylococcus aureus* bei Nasenabstrichen als Probenmatrix).
+- [tab]
 
 Anhang 6
 
-(Art. 26, 26*b* und 26*c*)
+(Art. 26, 26*a*, 26*b* und 26*c*)
 
 # Übernommene Leistungen und Höchstbeträge <br>bei Analysen auf Sars-CoV-2
 
-## 1 Analysen auf Sars-CoV-2 nach den Ziffern 1–4.3 der Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Januar 2021[^73]
+## 1 Regulärer Tarif für symptom- und fallorientierte Testungen
 
 ### 1.1 Molekularbiologische Analysen auf Sars-CoV-2
 
-- 1.1.1 Für molekularbiologische Analysen auf Sars-CoV-2 übernimmt der Bund höchstens 156 Franken.
-- 1.1.2.
-  Im Betrag nach Ziffer 1.1.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 1.1.1
+  Der Bund übernimmt die Kosten für molekularbiologische Analysen auf Sars-CoV-2 nur in folgenden Fällen:
+  - a. bei Personen, die symptomatisch sind;
+  - b. bei Kontaktpersonen, die sich in Quarantäne befinden;
+  - c. bei Personen, die die Kontaktquarantäne nach Artikel 3*e* der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^73] vorzeitig beenden möchten;
+  - d. bei Personen, die die Einreisequarantäne nach Artikel 7 Absatz 4 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021[^74] vorzeitig beenden möchten;
+  - e. bei Personen, die von der SwissCovid-App benachrichtigt werden, dass sie potenziell mit einer mit Sars-CoV-2 infizierten Person engeren Kontakt hatten; der Bund übernimmt die Kosten für einen einzigen Test, der frühestens am fünften Tag nach Erhalt der Benachrichtigung der SwissCovid-App durchgeführt wird;
+  - f. bei Personen mit Wohnsitz im Ausland, die in der Schweiz arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Wohnsitzstaat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
+  - g. bei Personen mit Wohnsitz in der Schweiz, die im Ausland arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Staat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
+  - h.
+    nach einem positiven Ergebnis bei einem:
+    - – Sars-CoV-2-Schnelltest zur Fachanwendung nach Ziffer 1.4.1 Buchstaben d und j, 2.1 oder 3.1, unabhängig davon, ob der Test mit einem Sars-CoV-2 Schnelltest gemäss diagnostischem Standard <br> oder gemäss Screening-Standard durchgeführt wurde,
+    - – Sars-CoV-2-Selbsttest nach Ziffer 3.3;
+  - i. nach einem positiven Ergebnis einer gepoolten molekularbiologischen Analyse nach Ziffer 1.2, 2.2 oder 3.2;
+  - j. bei einer ärztlich angeordneten Ausbruchsuntersuchung und -kontrolle.
+- 1.1.2
+  Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
+  - a.
+    bei der Probenentnahme durch:
+    - 1.
+      folgende Leistungserbringer nach dem KVG<sup>[^75]</sup>:
+      - – Ärztinnen und Ärzte
+      - – Apothekerinnen und Apotheker
+      - – Spitäler
+      - – Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni 1995[^76] über die Krankenversicherung (KVV) und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Pflegeheime
+      - – Organisationen der Krankenpflege und Hilfe zu Hause,
+    - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
+    - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
+    - 4. Assistenzpersonen nach dem IVG[^77];
+  - b. bei der Analyse durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallabo-ratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
+- 1.1.3
+  Für molekularbiologische Analysen auf Sars-CoV-2 übernimmt er höchstens 156 Franken. In diesem Betrag sind folgende Leistungen und Kostenanteile enthalten:
   - a. für die Probenentnahme:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2 | 25 Fr. |
-| Für die Übermittlung des Testergebnisses durch <br>den Leistungserbringer nach Artikel 26 Absatz 2 <br>an die getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG sowie <br>für die Anforderung des Freischaltcodes, der vom Proximity-Tracing-System für das Coronavirus <br>Sars-CoV-2 (PT-System) generiert wird, bei nachgewiesener Infektion | 2.50 Fr. |
+| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials | 25 Fr. |
+| Für die Übermittlung des Testergebnisses <br>an die getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG sowie <br>für die Anforderung des Freischaltcodes, der vom Proximity-Tracing-System für das Coronavirus <br>Sars-CoV-2 (PT-System) generiert wird, bei nachgewiesener Infektion | 2.50 Fr. |
 | Für ein ausführliches Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt, sofern ein solches durchgeführt wird | 22.50 Fr. |
 
 - b. für die molekularbiologische Analyse:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV[^74] und Spitallaboratorien nach Artikel 54 Absatz 2 KVV im Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material | 106 Fr. <br><br><br><br> <br> 82 Fr.<br><br> 24 Fr. |
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material | 87 Fr. <br><br><br><br> 82 Fr. <br><br> 5 Fr. |
+| Bei Durchführung im Auftrag eines anderen Leistungserbringers, davon:– für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG, wenn die Anzahl durchgeführter Analysen während einer Kalenderwoche in der Schweiz und in Liechtenstein beträgt: | 106 Fr. |
+| – < 100 000 | 82 Fr. |
+| – 100 000 – < 150 000 | 74 Fr. |
+| – 150 000 – < 200 000 | 70 Fr. |
+| – > 200 000 | 64 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
+| Bei Durchführung ohne Auftrag eines anderen Leistungserbringers, davon:– für die Analyse und Meldung an die Behörden nach Artikel 12 Absatz 2 EpG, wenn die Anzahl durchgeführter Analysen während einer Kalenderwoche in der Schweiz und in Liechtenstein beträgt: | 87 Fr. |
+| – < 100 000 | 82 Fr. |
+| – 100 000 – < 150 000 | 74 Fr. |
+| – 150 000 – < 200 000 | 70 Fr. |
+| – > 200 000 | 64 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 5 Fr. |
 
-### 1. 2Gepoolte molekularbiologische Analysen auf Sars-CoV-2
+### 1.2 Gepoolte molekularbiologische Analysen auf Sars-CoV-2
 
-- 1.2.1 Für gepoolte molekularbiologische Analysen auf Sars-CoV-2 übernimmt der Bund höchstens Fr. 273.50.
-- 1.2.2.
-  Im Betrag nach Ziffer 1.2.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 1.2.1 Der Bund übernimmt die Kosten für gepoolte molekularbiologische Analysen auf Sars-CoV-2 nur im Rahmen einer ärztlich angeordneten Ausbruchsuntersuchung und -kontrolle.
+- 1.2.2
+  Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
+  - a.
+    bei der Probenentnahme durch:
+    - 1.
+      folgende Leistungserbringer nach dem KVG:
+      - – Ärztinnen und Ärzte
+      - – Apothekerinnen und Apotheker
+      - – Spitäler
+      - – Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Pflegeheime
+      - – Organisationen der Krankenpflege und Hilfe zu Hause,
+    - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
+    - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
+    - 4. Assistenzpersonen nach dem IVG;
+  - b. bei der Analyse durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
+- 1.2.3
+  Für gepoolte molekularbiologische Analysen auf Sars-CoV-2 übernimmt er höchstens Fr. 279.50. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
   - a. für die Probenentnahme:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2 | 25 Fr. |
+| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials | 25 Fr. |
 | Für ein ausführliches Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt, sofern ein solches durchgeführt wird | 22.50 Fr. |
 
 - b. für die gepoolte molekularbiologische Analyse:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV im Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse mit Mindestpool-Grösse 4<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material Zuschlag nach Poolgrösse: ab Poolgrösse >4 ab Poolgrösse >9 ab Poolgrösse >14 ab Poolgrösse >19 | 226 Fr. <br><br><br><br><br> 82 Fr.<br> 24 Fr.<br><br> 30 Fr.<br> 60 Fr.<br> 90 Fr.<br> 120 Fr. |
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV ohne Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse mit Mindestpool-Grösse 4<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material Zuschlag nach Poolgrösse: ab Poolgrösse >4 ab Poolgrösse >9 ab Poolgrösse >14 ab Poolgrösse >19 | 207 Fr. <br><br><br><br> 82 Fr.<br> 5 Fr. <br><br><br> 30 Fr. 60 Fr. 90 Fr. 120 Fr. |
+| Bei Durchführung im Auftrag eines anderen Leistungserbringers, davon: | 232 Fr. |
+| – für die Analyse mit Mindestpoolgrösse 4 | 82 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
+| – Zuschlag pro zusätzliche Probenentnahme bis zur Maximalpoolgrösse 25 | 6 Fr. |
+| Bei Durchführung ohne Auftrag eines anderen Leistungserbringers, davon: | 213 Fr. |
+| – für die Analyse mit Mindestpoolgrösse 4 | 82 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 5 Fr. |
+| – Zuschlag pro zusätzliche Probenentnahme bis Maximalpoolgrösse 25 | 6 Fr. |
 
-### 1.3 Analysen auf Sars-CoV-2- Antikörper
+### 1.3 Analysen auf Sars-CoV-2-Antikörper
 
-- 1.3.1 Für die Analyse auf Sars-CoV-2-Antikörper übernimmt der Bund höchstens 99 Franken.
+- 1.3.1 Der Bund übernimmt die Kosten für Analysen auf Sars-CoV-2-Antikörper nur auf Anordnung der zuständigen kantonalen Stelle.
 - 1.3.2
-  Im Betrag nach Ziffer 1.3.1 sind folgende Leistungen und Kostenanteile enthalten:
+  Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
+  - a.
+    bei der Probenentnahme durch:
+    - 1.
+      folgende Leistungserbringer nach dem KVG:
+      - – Ärztinnen und Ärzte
+      - – Apothekerinnen und Apotheker
+      - – Spitäler
+      - – Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Pflegeheime
+      - – Organisationen der Krankenpflege und Hilfe zu Hause,
+    - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
+    - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
+    - 4. Assistenzpersonen nach dem IVG;
+  - b. bei der Analyse durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
+- 1.3.3
+  Für die Analyse auf Sars-CoV-2-Antikörper übernimmt er höchstens 99 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
   - a. für die Probenentnahme:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für das ausführliche Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt | 22.50 Fr. |
-| Für die Probenentnahme, einschliesslich des <br>Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2 Buchstabe a Ziffern 1, 3 und 4 | 25 Fr. |
+| Für das Patienten-Gespräch, die Probenentnahme, <br>einschliesslich des Schutzmaterials | 25 Fr. |
 | Für die Übermittlung des Testergebnisses an die <br>getestete Person und an die zuständigen Behörden <br>nach Artikel 12 Absatz 1 EpG | 2.50 Fr. |
+| Für das ausführliche Arzt-Patienten-Gespräch zur <br>Indikationsstellung durch die Ärztin oder den Arzt, <br>sofern ein solches durchgeführt wird | 22.50 Fr. |
 
 - b. für die Analyse auf Sars-CoV-2-Antikörper:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV auf Anordnung der Kantonsärztin oder des Kantonsarztes, davon: für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die <br> Overheadkosten und das <br> Probenentnahmematerial | 49 Fr. <br><br> 25 Fr. <br><br> 24 Fr. |
+| Bei Durchführung im Auftrag eines anderen <br>Leistungserbringers, davon: | 49 Fr. |
+| – für die Analyse und die Meldung an die <br>Behörden nach Artikel 12 Absatz 2 EpG | 25 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
+| Bei Durchführung ohne Auftrag eines anderen <br>Leistungserbringers, davon: | 30 Fr. |
+| – für die Analyse und die Meldung an die <br>Behörden nach Artikel 12 Absatz 2 EpG | 25 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 5 Fr. |
 
-### 1.4 Immunologische Analysen auf Sars-CoV-2-Antigene <br>und Sars-CoV-2-Schnelltests
+### 1.4 Immunologische Analysen auf Sars-CoV-2-Antigene und <br>Sars-CoV-2-Schnelltests zur Fachanwendung
 
-- 1.4.1 Für die immunologische Analyse auf Sars-CoV-2-Antigene und für einen Sars-CoV-2-Schnelltest übernimmt der Bund höchstens 99 Franken.
-- 1.4.2
-  Im Betrag nach Ziffer 1.4.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 1.4.1.
+  Der Bund übernimmt die Kosten für immunologische Analysen auf Sars-CoV-2-Antigene und für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard nur in folgenden Fällen:
+  - a. bei Personen, die symptomatisch sind;
+  - b. bei Kontaktpersonen, die sich in Quarantäne befinden;
+  - c. bei Personen, die die Kontaktquarantäne nach Artikel 3*e* der Covid-19-Verordnung besondere Lage vorzeitig beenden möchten;
+  - d. bei Personen, die die Einreisequarantäne nach Artikel 7 Absatz 4 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vorzeitig beenden möchten;
+  - e. bei Personen, die von der SwissCovid-App benachrichtigt werden, dass sie potenziell mit einer mit Sars-CoV-2 infizierten Person engeren Kontakt hatten; der Bund übernimmt die Kosten für einen einzigen Test, der frühestens am fünften Tag nach Erhalt der Benachrichtigung der SwissCovid-App durchgeführt wird;
+  - f. bei Personen mit Wohnsitz im Ausland, die in der Schweiz arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Wohnsitzstaat eine Pflicht zum Vorlegen eines negativen Ergebnisses einer immunologischen Analyse auf Sars-CoV-2-Antigene oder eines Sars-CoV-2-Schnelltests zur Fachanwendung angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
+  - g. bei Personen mit Wohnsitz in der Schweiz, die im Ausland arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Staat eine Pflicht zum Vorlegen eines negativen Ergebnisses einer immunologischen Analyse auf Sars-CoV-2-Antigene oder eines Sars-CoV-2-Schnelltests zur Fachanwendung angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
+  - h. bei nach einem positiven Ergebnis einer gepoolten molekularbiologischen Analyse nach Ziffer 1.2, 2.2 oder 3.2;
+  - i. bei einer ärztlich angeordneten Ausbruchsuntersuchung und -kontrolle;
+  - j.[^78] bei allen Personen, die nicht unter die Buchstaben a–i fallen.
+- 1.4.2 Er übernimmt zudem die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss Screening-Standard in Fällen nach Ziffer 1.4.1 Buchstaben f, g und j.
+- 1.4.3
+  Er übernimmt die Kosten für immunologische Analysen auf Sars-CoV-2-Antigene und für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard und gemäss Screening-Standard nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
+  - a.
+    bei der Probenentnahme und Analyse durch:
+    - 1.
+      folgende Leistungserbringer nach dem KVG:
+      - – Ärztinnen und Ärzte
+      - – Apothekerinnen und Apotheker
+      - – Spitäler
+      - – Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Pflegeheime
+      - – Organisationen der Krankenpflege und Hilfe zu Hause,
+  - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
+  - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder. Beschäftigung aufnehmen,
+  - 4. Assistenzpersonen nach dem IVG.
+- 1.4.4
+  Für immunologische Analysen auf Sars-CoV-2-Antigene und für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard und gemäss Screening-Standard übernimmt er höchstens 95.50 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
   - a. für die Probenentnahme:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2 | 25 Fr. |
-| Für die Übermittlung des Testergebnisses durch den Leistungserbringer nach Artikel 26 Absatz 2 an die getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG sowie Anforderung des vom PT-System generierten Freischaltcodes bei nachgewiesener Infektion | 2.50 Fr. |
+| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials | 25 Fr. |
+| Für die Übermittlung des Testergebnisses an die <br>getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG sowie Anforderung des vom PT-System generierten Freischaltcodes bei nachgewiesener Infektion | 2.50 Fr. |
 | Für ein ausführliches Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt, sofern ein solches durchgeführt wird | 22.50 Fr. |
 
-- b. für die immunologische Analyse auf Sars-CoV-2-Antigene und für einen Sars-CoV-2-Schnelltest:
+- b. für die immunologische Analyse auf Sars-CoV-2-Antigene und für einen Sars-CoV-2-Schnelltest zur Fachanwendung gemäss diagnostischem Standard und gemäss Screening-Standard:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung | 30 Fr. <br><br><br> 25 Fr. <br> <br> 5 Fr. |
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV im Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Overhead-<br> kosten und das Probenentnahmematerial | 49 Fr. <br><br><br> 25 Fr. <br><br> 24 Fr. |
-| Bei Durchführung durch einen anderen Leistungserbringer nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung | 30 Fr. <br><br> 25 Fr. <br><br> 5 Fr. |
+| Bei Durchführung ohne Auftrag eines anderen Leistungserbringers davon: | 26.50 Fr. |
+| – für die Analyse und die Meldung an die <br>Behörden nach Artikel 12 Absatz 2 EpG | 21.50 Fr. |
+| – für die Auftragsabwicklung | 5 Fr. |
+| Bei Durchführung im Auftrag eines anderen Leistungserbringers, davon: | 45.50 Fr. |
+| – für die Analyse und die Meldung an die <br>Behörden nach Artikel 12 Absatz 2 EpG | 21.50 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
 
-### 1.5 Mutationsspezifische Zweit-PCR auf Sars-CoV-2
+### 1.5 Molekularbiologischer Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten
 
-- 1.5.1 Für die mutationsspezifische Zweit-PCR auf Sars-CoV-2 übernimmt der Bund höchstens 106 Franken.
-- 1.5.2 Im Betrag nach Ziffer 1.5.1 sind folgende Leistungen und Kostenanteile enthalten:
-
-| Leistung | Höchstbetrag |
-|---|---|
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2 für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG | 82 Fr. |
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV im Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Overhead-<br> kosten und das Probenentnahmematerial | 106 Fr. <br><br><br> 82 Fr.<br><br> 24 Fr. |
-
-### 1.6 Sequenzierung auf Sars-CoV-2
-
-- 1.6.1 Für die Sequenzierung auf Sars-CoV-2 übernimmt der Bund höchstens Fr. 243.50.
-- 1.6.2. Im Betrag nach Ziffer 1.6.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 1.5.1 Der Bund übernimmt die Kosten für den molekularbiologischen Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten («Variant of Concern», VOC) nur nach einem positiven Ergebnis einer molekularbiologischen Analyse.
+- 1.5.2 Er übernimmt die Kosten nur, wenn die Leistungen erbracht werden durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
+- 1.5.3 Für den molekularbiologischen Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten übernimmt er 106 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Bei Durchführung durch mikrobiologische diagnostische Laboratorien mit einer Akkreditierung der Schweizerischen Akkreditierungsstelle (SAS) in Sequenzierung[^75] und Referenzlaboratorien, die die Voraussetzungen nach Artikel 17 EpG erfüllen, auf spezifische Anordnung der Kantonsärztin oder des Kantonsarztes,<br>davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material | 243.50 Fr. <br><br><br><br><br><br><br> 219.50 Fr.<br><br> 24 Fr. |
+| Bei Durchführung ohne Auftrag eines anderen Leistungserbringers für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG | 82 Fr. |
+| Bei Durchführung im Auftrag eines anderen Leistungserbringers, davon: | 106 Fr. |
+| – für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 82 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
 
-## 2 Analysen auf Sars-CoV-2 in Situationen mit erhöhtem Übertragungsrisiko (Ziff. 4.5 der Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Jan. 2021)
+### 1.6 Diagnostische Sequenzierung auf Sars-CoV-2
 
-### 2.1 Sars-CoV-2-Schnelltests
-
-- 2.1.1 Für einen Sars-CoV-2-Schnelltest in Situationen mit erhöhtem Übertragungsrisiko übernimmt der Bund höchstens 34 Franken.
-- 2.1.2 Im Betrag nach Ziffer 2.1.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 1.6.1 Der Bund übernimmt die Kosten für die diagnostische Sequenzierung auf Sars-CoV-2 nur bei einem begründeten Verdacht auf das Vorliegen einer besorgniserregenden Variante, für die noch keine Screening-Methode etabliert oder verfügbar ist, und nur auf spezifische Anordnung der zuständigen kantonalen Stelle.
+- 1.6.2
+  Er übernimmt die Kosten nur, wenn die Leistungen erbracht werden durch:
+  - a. mikrobiologische diagnostische Laboratorien mit einer Akkreditierung der Schweizerischen Akkreditierungsstelle (SAS) in Sequenzierung<sup>[^79]</sup>;
+  - b. Referenzlaboratorien, die die Voraussetzungen nach Artikel 17 EpG erfüllen.
+- 1.6.3 Für die Sequenzierung auf Sars-CoV-2 übernimmt er höchstens Fr. 243.50. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für die Probenentnahme und Testdurchführung mit einem Sars-CoV-2-Schnelltest, einschliesslich des Testmaterials, des Schutzmaterials und der Arbeitszeit, sowie für die Analyse und Auftragsabwicklung durch den Leistungserbringer nach Artikel 26 <br>Absatz 2 | 34 Fr. |
+| Für die Durchführung der Analyse, davon: | 243.50 Fr. |
+| – für die Analyse und die Meldung an die Behörden <br>nach Artikel 12 Absatz 2 EpG | 219.50 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
+
+## 2 Reduzierter Tarif für gezielte und repetitive Testungen
+
+### 2.1 Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard und gemäss Screening-Standard
+
+- 2.1.1
+  Der Bund übernimmt die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard und gemäss Screening-Standard nur in folgenden Fällen:
+  - a. bei gezielten und repetitiven Testungen in Schulen, Universitäten und Ausbildungsstätten zur Prävention und Früherkennung von Ausbrüchen, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
+  - b. in Situationen mit deutlich erhöhter Übertragungswahrscheinlichkeit, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
+  - c. im Rahmen von zeitlich begrenzten Testungen im Umfeld unkontrollierter Infektionsausbrüche, sofern die zuständige kantonale Stelle dies vorsieht.
+- 2.1.2
+  Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
+  - a.
+    bei der Probenentnahme und Analyse durch:
+    - 1.
+      folgende Leistungserbringer nach KVG:
+      - – Ärztinnen und Ärzte
+      - – Apothekerinnen und Apotheker
+      - – Spitäler
+      - – Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Pflegeheime
+      - – Organisationen der Krankenpflege und Hilfe zu Hause,
+    - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
+    - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
+    - 4. Assistenzpersonen nach dem IVG.
+- 2.1.3 Für einen Sars-CoV-2-Schnelltest zur Fachanwendung gemäss diagnostischem Standard oder gemäss Screening-Standard übernimmt er höchstens 34 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Für die Probenentnahme und Testdurchführung, einschliesslich des Testmaterials, des Schutzmaterials und der Arbeitszeit, sowie für die Analyse und Auftragsabwicklung | 34 Fr. |
 
 ### 2.2 Gepoolte molekularbiologische Analysen auf Sars-CoV-2
 
-- 2.2.1 Für gepoolte molekularbiologische Analysen auf Sars-CoV-2 in Situationen mit erhöhtem Übertragungsrisiko übernimmt der Bund höchstens Fr. 244.50.
-- 2.2.2.
-  Im Betrag nach Ziffer 2.2.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 2.2.1
+  Der Bund übernimmt die Kosten für gepoolte molekularbiologische Analysen auf Sars-CoV-2 nur in folgenden Fällen:
+  - a. bei gezielten und repetitiven Testungen in Schulen, Universitäten und Ausbildungsstätten zur Prävention und Früherkennung von Ausbrüchen, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
+  - b. in Situationen mit deutlich erhöhter Übertragungswahrscheinlichkeit, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
+  - c. im Rahmen von zeitlich begrenzten Testungen im Umfeld unkontrollierter Infektionsausbrüche, sofern die zuständige kantonale Stelle dies vorsieht.
+- 2.2.2
+  Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
+  - a.
+    bei der Probenentnahme durch:
+    - 1.
+      folgende Leistungserbringer nach dem KVG:
+      - – Ärztinnen und Ärzte
+      - – Apothekerinnen und Apotheker
+      - – Spitäler
+      - – Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+      - – Pflegeheime
+      - – Organisationen der Krankenpflege und Hilfe zu Hause,
+    - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden,
+    - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
+    - 4. Assistenzpersonen nach dem IVG;
+  - b. bei der Analyse durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
+- 2.2.3
+  Für gepoolte molekularbiologische Analysen auf Sars-CoV-2 übernimmt er höchstens Fr. 250.50. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
   - a. für die Probenentnahme:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für die Probenentnahme, einschliesslich des <br>Schutzmaterials und der Arbeitszeit und der Auftragsabwicklung durch den Leistungserbringer nach Artikel 26 Absatz 2 | 18.50 Fr. |
+| Für die Probenentnahme, einschliesslich des <br>Schutzmaterials und der Arbeitszeit und der Auftragsabwicklung | 18.50 Fr. |
 
 - b. für die gepoolte molekularbiologische Analyse:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV im Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: für die Analyse mit Mindestpool-Grösse 4<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material Zuschlag nach Poolgrösse: ab Poolgrösse >4 ab Poolgrösse >9 ab Poolgrösse >14 ab Poolgrösse >19 | 226 Fr. <br><br><br><br> 82 Fr.<br> 24 Fr. <br><br><br> 30 Fr. 60 Fr. 90 Fr. 120 Fr. |
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV ohne Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: für die Analyse mit Mindestpool-Grösse 4<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material Zuschlag nach Poolgrösse: ab Poolgrösse >4 ab Poolgrösse >9 ab Poolgrösse >14 ab Poolgrösse >19 | 207 Fr. <br><br><br><br> 82 Fr.<br> 5 Fr. <br><br><br> 30 Fr. 60 Fr. 90 Fr. 120 Fr. |
+| Bei Durchführung im Auftrag eines anderen Leistungserbringers, davon: | 232 Fr. |
+| – für die Analyse mit Mindestpoolgrösse 4 | 82 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
+| – Zuschlag pro zusätzliche Probenentnahme bis <br>Maximalpoolgrösse 25 | 6 Fr. |
+| Bei Durchführung ohne Auftrag eines anderen <br>Leistungserbringers, davon: | 213 Fr. |
+| – für die Analyse mit Mindestpoolgrösse 4 | 82 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 5 Fr. |
+| – Zuschlag pro zusätzliche Probenentnahme bis Maximalpoolgrösse 25 | 6 Fr. |
 
-## 3 Analysen auf Sars-CoV-2 zur Prävention von Covid-19 bei besonders gefährdeten Personen (Ziff. 4.4 der Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Jan. 2021)
+## 3 Basistarif für gezielte und repetitive Testungen
 
-### 3.1 Sars-CoV-2-Schnelltests
+### 3.1 Sars-CoV-2-Schnelltests zur Fachanwendung
 
-- 3.1.1 Für einen Sars-CoV-2-Schnelltest zur Prävention von Covid-19 bei besonders gefährdeten Personen übernimmt der Bund höchstens 8 Franken.
-- 3.1.2 Im Betrag nach Ziffer 3.1.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 3.1.1
+  Der Bund übernimmt die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard nur in folgenden Fällen:
+  - a. bei gezielten und repetitiven Testungen in Spitälern, Alters- und Pflegeheimen sowie anderen sozialmedizinischen Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen;
+  - b. bei gezielten und repetitiven Testungen in Betrieben und Vereinen, sofern die zuständige kantonale Stelle dem BAG ein Konzept vorlegt;
+  - c. bei einer Kontaktperson, die sich in Quarantäne befindet, und wenn bei 80 Prozent der Belegschaft des Betriebs, in dem die Kontaktperson arbeitet, eine gezielte und repetitive Testung durchgeführt wird.
+- 3.1.2 Er übernimmt zudem die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss Screening-Standard in Fällen nach Ziffer 3.1.1 Buchstabe b.
+- 3.1.3
+  Er übernimmt die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung nach den Ziffern 3.1.1 und 3.1.2 nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden durch:
+  - 1.
+    folgende Leistungserbringer nach KVG:
+    - – Ärztinnen und Ärzte
+    - – Apothekerinnen und Apotheker
+    - – Spitäler
+    - – Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen
+    - – Pflegeheime
+    - – Organisationen der Krankenpflege und Hilfe zu Hause,
+  - 2. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden;
+  - 3. sozialmedizinische Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen,
+  - 4. Assistenzpersonen nach dem IVG.
+- 3.1.4 Für einen Sars-CoV-2-Schnelltest zur Fachanwendung nach den Ziffern 3.1.1 und 3.1.2 übernimmt er höchstens 8 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für die Testdurchführung Sars-CoV-2-Schnelltest durch den Leistungserbringer nach Artikel 26 Absatz 2, nur das Testmaterial | 8 Fr. |
+| Für den Sars-CoV-2-Schnelltest zur Fachanwendung, <br>nur das Testmaterial | 8 Fr. |
 
 ### 3.2 Gepoolte molekularbiologische Analysen auf Sars-CoV-2
 
-- 3.2.1 Für gepoolte molekularbiologische Analysen auf Sars-CoV-2 zur Prävention von Covid-19 bei besonders gefährdeten Personen übernimmt der Bund höchstens 226 Franken.
-- 3.2.2 Im Betrag nach Ziffer 3.2.1 sind folgende Leistungen und Kostenanteile enthalten:
+- 3.2.1
+  Der Bund übernimmt die Kosten für gepoolte molekularbiologische Analysen auf Sars-CoV-2 nur in folgenden Fällen:
+  - a. bei gezielten und repetitiven Testungen in Spitälern, Alters- und Pflegeheimen sowie anderen sozialmedizinischen Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen;
+  - b. bei gezielten und repetitiven Testungen in Betrieben, sofern die zuständige kantonale Stelle dem BAG ein Konzept vorlegt;
+  - c. bei einer Kontaktperson, die sich in Quarantäne befindet, und wenn bei 80 Prozent der Belegschaft des Betriebs, in dem die Kontaktperson arbeitet, eine gezielte und repetitive Testung durchgeführt wird.
+- 3.2.2 Er übernimmt die Kosten nur, wenn die Leistungen erbracht werden durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
+- 3.2.3 Für gepoolte molekularbiologische Analysen auf Sars-CoV-2 übernimmt er höchstens 232 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV im Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse mit Mindestpool-Grösse 4<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material Zuschlag nach Poolgrösse: ab Poolgrösse >4 ab Poolgrösse >9 ab Poolgrösse >14 ab Poolgrösse >19 | 226 Fr. <br><br><br><br> 82 Fr.<br> 24 Fr. <br><br> 30 Fr. 60 Fr. 90 Fr. 120 Fr. |
-| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV ohne Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse mit Mindestpool-Grösse 4<br> für die Auftragsabwicklung, die Overheadkosten und das Probenentnahme-<br> material Zuschlag nach Poolgrösse: ab Poolgrösse >4 ab Poolgrösse >9 ab Poolgrösse >14 ab Poolgrösse >19 | 207 Fr. <br><br><br><br> 82 Fr.<br> 5 Fr. <br><br><br> 30 Fr. 60 Fr. 90 Fr. 120 Fr. |
+| Bei Durchführung im Auftrag eines anderen <br>Leistungserbringers, davon: | 232 Fr. |
+| – für die Analyse mit Mindestpoolgrösse 4 | 82 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 24 Fr. |
+| – Zuschlag pro zusätzliche Probenentnahme bis <br>Maximalpoolgrösse 25 | 6 Fr. |
+| Bei Durchführung ohne Auftrag eines anderen <br>Leistungserbringers, davon: | 213 Fr. |
+| – für die Analyse mit Mindestpoolgrösse 4 | 82 Fr. |
+| – für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial | 5 Fr. |
+| – Zuschlag pro zusätzliche Probenentnahme bis Maximalpoolgrösse 25 | 6 Fr. |
 
-## 4 Kostenübernahme im Fall von mehreren Analysen <br>bei einer Person
+### 3.3 Sars-CoV-2-Selbsttests
 
-- 4.1 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine Analyse auf Sars-CoV-2-Antikörper nach Ziffer 1.3 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.1.2 Buchstabe a und 1.3.2 Buchstabe a sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial nach den Ziffern 1.1.2 Buchstabe b und 1.3.2 Buchstabe b nur einmal.
-- 4.2 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine immunologische Analyse auf Sars-CoV-2-Antigene nach Ziffer 1.4 oder ein Sars-CoV-2-Schnelltest nach Ziffer 1.4 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.1.2 Buchstabe a und 1.4.2 Buchstabe a nur einmal.
-- 4.3 Werden bei einer Person sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine mutationsspezifische Zweit-PCR auf Sars-CoV-2 nach Ziffer 1.5 oder eine Sequenzierung auf Sars-CoV-2 nach Ziffer 1.6 vom selben Leistungserbringer nach Artikel 26 Absatz 2 durchgeführt, so übernimmt der Bund den Kostenanteil für die Auftragsabwicklung und die Overheadkosten nach den Ziffern 1.1.2 Buchstabe b und 1.5.2 Buchstabe a beziehungsweise 1.6.2 Buchstabe a nur einmal.
+- 3.3.1 Der Bund übernimmt die Kosten von maximal fünf Sars-CoV-2-Selbsttests pro Person innerhalb von 30 Tagen.
+- 3.3.2 Für einen Sars-CoV-2-Selbsttest übernimmt er höchstens 12 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Für den Sars-CoV-2-Selbsttest, nur das Testmaterial, <br>darin enthalten: der Fabrikabgabepreis, ein Zuschlag von 80 % auf den Fabrikabgabepreis sowie die Mehrwertsteuer zu einem Satz von 7,7 % | 12 Fr. |
+
+## 4 Limitationen
+
+- 4.1 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine Analyse auf Sars-CoV-2-Antikörper nach Ziffer 1.3 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.1.3 Buchstabe a und 1.3.3 Buchstabe a sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial nach den Ziffern 1.1.3 Buchstabe b und 1.3.3 Buchstabe b nur einmal.
+- 4.2 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine immunologische Analyse auf Sars-CoV-2-Antigene oder ein Sars-CoV-2-Schnelltest zur Fachanwendung gemäss diagnostischem Standard oder gemäss Screening-Standard nach Ziffer 1.4 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.1.3 Buchstabe a und 1.4.4 Buchstabe a nur einmal.
+- 4.3 Werden bei einer Person sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch ein molekularbiologischer Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten nach Ziffer 1.5 oder eine Sequenzierung auf Sars-CoV-2 nach Ziffer 1.6 vom selben Leistungserbringer durchgeführt, so übernimmt der Bund den Kostenanteil für die Auftragsabwicklung und die Overheadkosten nach den Ziffern 1.1.3 Buchstabe b und 1.5.3 beziehungsweise 1.6.3 nur einmal.
+- 4.4 Bei Analysen auf Sars-CoV-2, bei denen die Probenentnahme durch die getestete Person selbst durchgeführt werden kann, darf die Probenentnahme nicht verrechnet werden.
+- [tab]
 - [tab]
 
 Anhang 7
@@ -931,43 +1153,43 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^21]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
 [^22]: SR 812.212.1
 [^23]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^24]: SR 812.213
-[^25]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^26]: SR 930.115
-[^27]: AS 2020 2195
-[^28]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^29]: SR 818.101
-[^30]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^31]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^32]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^33]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^34]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^35]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^36]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^37]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^38]: Die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 27. Jan. 2021 sind abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen > Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
-[^39]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^40]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^41]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^42]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^43]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-[^44]: Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Sars-CoV-2-Antigen-Schnelltests), in Kraft seit 2. Nov. 2020 (AS 2020 4495).
-[^45]: Siehe Fussnote zu Art. 24b Abs. 1.
-[^46]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^47]: SR 832.10
-[^48]: SR 832.102
-[^49]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^50]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^51]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^52]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (AS 2020 2549). Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^53]: Siehe Fussnote zu Art. 24b Abs. 1.
-[^54]: SR 832.10
-[^55]: SR 832.12
-[^56]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
-[^57]: SR 832.112.31
-[^58]: SR 832.10
-[^59]: Siehe Fussnote zu Art. 24b Abs. 1.
-[^60]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^24]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^25]: SR 812.213
+[^26]: Eingefügt durch Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^27]: SR 812.813
+[^28]: Richtlinie 98/79/EG des Europäischen Parlamentes und des Rates vom 27. Oktober 1998 über In-vitro-Diagnostika, ABl. L 331 vom 7.12.1998, S. 1; zuletzt geändert durch Richt-linie 2011/100/EU, ABl. L 341 vom 22.12.2011, S. 50.
+[^29]: Ursprünglich: Art. 23a. Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^30]: SR 930.115
+[^31]: AS 2020 2195
+[^32]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^33]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^34]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^35]: SR 818.101
+[^36]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^37]: SR 831.20
+[^38]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^39]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^40]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^41]: Eingefügt durch Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^42]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^43]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^44]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^45]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^46]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^47]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^48]: SR 818.101.1
+[^49]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^50]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests) (AS 2020 5801). Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken), in Kraft seit 28. Jan. 2021 (AS 2021 54).
+[^51]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^52]: Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^53]: SR 832.10
+[^54]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (AS 2020 2549). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^55]: SR 832.10
+[^56]: SR 832.12
+[^57]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
+[^58]: SR 832.112.31
+[^59]: SR 832.10
+[^60]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^61]: SR 832.112.31
 [^62]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
 [^63]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. März 2021 (AS 2021 5, 109).
@@ -980,6 +1202,10 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^70]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
 [^71]: SR 812.213
 [^72]: SR 930.115
-[^73]: Siehe Fussnote zu Art. 24b Abs. 1.
-[^74]: SR 832.102
-[^75]: Die Liste der SAS der akkreditierten diagnostischen Laboratorien in der Schweiz mit Erfahrung in Sequenzierung von mikrobiologischen Proben ist abrufbar unter www.sas.admin.ch.
+[^73]: SR 818.101.26
+[^74]: SR 818.101.27
+[^75]: SR 832.10
+[^76]: SR 832.102
+[^77]: SR 831.20
+[^78]: In Kraft bis zum 31. Aug. 2021 (AS 2021 145).
+[^79]: Die Liste der SAS der akkreditierten diagnostischen Laboratorien in der Schweiz mit Erfahrung in Sequenzierung von mikrobiologischen Proben ist abrufbar unter www.sas.admin.ch.
