@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/618"
 title: "Ordinanza del DFI del 14 ottobre 2019 sull'attuazione della compensazione dei rischi nell'assicurazione malattie (OCoR-DFI)"
 short: "OCoR-DFI"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2019-618-20200101-it-xml-1.xml"
+version: "2021-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/618/20210315/it/xml/fedlex-data-admin-ch-eli-cc-2019-618-20210315-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sull’attuazione della compensazione dei rischi nell’ass
 
 (OCoR-DFI)
 
-del 14 ottobre 2019 (Stato 1° gennaio 2020)
+del 14 ottobre 2019 (Stato 15 marzo 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -48,12 +48,11 @@ Vigono i seguenti ordini gerarchici:
 - h. il PCG «sclerosi multipla (MSK)» è gerarchicamente superiore al PCG «malattie del sistema nervoso centrale esclusa la sclerosi multipla (ZNS)»;
 - i. il PCG «dolore neuropatico (SMN)» è gerarchicamente superiore al PCG «dolori cronici (esclusi gli oppioidi) (SMC)».
 
-###### Art. 4 Numero minimo di dosi giornaliere standard
+###### Art. 4[^2] Numero minimo di dosi giornaliere standard di medicamenti e di confezioni di medicamenti
 
-Il numero minimo di dosi giornaliere standard (DDD) per l’attribuzione a un PCG è 180. Fanno eccezione:
+<sup>1</sup> Per l’attribuzione a un PCG un assicurato necessita di almeno 180 dosi giornaliere standard (DDD) di medicamenti.
 
-- a. il PCG «tumore complesso (KRK)»: numero minimo 15;
-- b. il PCG «tumore (KRE)»: numero minimo 3.
+<sup>2</sup> Per l’attribuzione al PCG «tumore (KRE)» e al PCG «tumore complesso (KRK)» un assicurato necessita di almeno tre confezioni.
 
 ###### Art. 5 Fattore di rincaro
 
@@ -76,7 +75,8 @@ Allegato
 
 (art. 1)
 
-# Elenco dei PCG<sup>[^2]</sup>
+# Elenco dei PCG[^3]
 
 [^1]: RS 832.112.1
-[^2]: L’elenco dei PCG non è pubblicato nella RU conformemente all’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Può essere consultato all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Compensazione dei rischi. Fa stato la versione del 14 mar. 2019.
+[^2]: Nuovo testo giusta il n. I dell’O del DFI del 22 gen. 2021, in vigore dal 15 mar. 2021 (RU 2021 62).
+[^3]: L’elenco dei PCG non è pubblicato nella RU. Può essere consultato all’indirizzo www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Assicuratori e vigilanza > Compensazione dei rischi. Fa stato la versione del 22 gen. 2021.
