@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "911.2"
 title: "Vorläufige Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195115/de"
+version: "2021-03-16"
+source: "https://www.lexfind.ch/tolv/200673/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33312"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Vorläufige Verordnung
 über Härtefallmassnahmen für Unternehmen
 im Zusammenhang mit der Covid-19Epidemie
 (kantonale Covid-19-Härtefallverordnung)
-vom 19. Januar 2021 (Stand 1. Februar 2021)
+vom 19. Januar 2021 (Stand 16. März 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 87 Abs. 4 und Art. 43 Abs. 3 der Verfassung des Kantons
@@ -147,7 +147,7 @@ höchstens 500‘000 Franken pro Unternehmen.
 
 Die nicht rückzahlbaren Beiträge belaufen sich auf höchstens 20 Prozent
 des durchschnittlichen Jahresumsatzes 2018 und 2019 und auf höchstens
-100‘000 Franken pro Unternehmen.
+300‘000 Franken pro Unternehmen. *
 3
 
 Werden einem Unternehmen sowohl Solidarbürgschaften für Bankkredite
@@ -199,22 +199,11 @@ ein.
 Die Modalitäten werden in einer Vereinbarung mit dem Departement Bau
 und Volkswirtschaft geregelt.
 Art. 9
+1
 
 Gewährung von nicht rückzahlbaren Beiträgen
 
-1
-
-Die Höhe des nicht rückzahlbaren Beitrages wird unter Berücksichtigung
-folgender Umstände festgelegt:
-a)
-b)
-c)
-d)
-
-ungedeckte Fixkosten;
-volkswirtschaftliche Bedeutung des Unternehmens (Anzahl Mitarbeitende, Lernenden-Arbeitsplätze, regionale Wertschöpfung);
-seit dem 15. März 2020 eingeleitete Massnahmen zur Umsatzförderung;
-seit dem 15. März 2020 erfolgte Eigenkapitaleinlagen.
+…*
 
 2
 
@@ -227,20 +216,15 @@ Gesuchsverfahren
 1
 
 Härtefallmassnahmen werden auf Gesuch hin gewährt. Gesuche können
-einmalig ab 1. Februar 2021 bis zum 31. Juli 2021 ausschliesslich elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht werden.
+einmalig ab 1. Februar 2021 bis zum 30. September 2021 ausschliesslich
+elektronisch mittels des bereitgestellten Formulars beim Kanton eingereicht
+werden. *
 2
 
 Das Unternehmen hat in geeigneter Form zu bestätigen, dass alle Angaben im eingereichten Formular vollständig und wahr sind.
 3
 
 Das Amt für Wirtschaft und Arbeit prüft, ob das Gesuch die formellen Voraussetzungen dieser Verordnung und der Covid-19-Härtefallverordnung erfüllt.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-911.2
-
 4
 
 Für die materielle Prüfung bestellt das Departement Bau und Volkswirtschaft ein Fachgremium, bestehend aus externen Expertinnen und Experten
@@ -250,12 +234,19 @@ werden soll.
 Art. 11
 1
 
-Gesuchsunterlagen
-
 Mit dem Gesuchsformular sind elektronisch einzureichen:
 
 a)
 b)
+4
+
+Gesuchsunterlagen
+
+Unternehmens-Identifikationsnummer (UID-Nummer);
+Handelsregisterauszug;
+
+Ausserrhodische Gesetzessammlung
+
 c)
 d)
 e)
@@ -263,8 +254,8 @@ f)
 
 g)
 
-Unternehmens-Identifikationsnummer (UID-Nummer);
-Handelsregisterauszug;
+911.2
+
 die beiden letzten definitiven Steuerveranlagungen;
 Liquiditäts- und Finanzplanung für die Jahre 2021-2023;
 Betreibungsregisterauszug;
@@ -295,12 +286,6 @@ geführt werden.
 
 Im Einspracheverfahren ist gebühren- und kostenpflichtig, wer ganz oder
 teilweise unterliegt oder auf dessen Einsprache nicht eingetreten wird.
-5
-
-911.2
-
-Ausserrhodische Gesetzessammlung
-
 Art. 13
 
 Entbindung von Geheimhaltungsvorschriften
@@ -311,6 +296,13 @@ Mit Einreichung des Gesuchs entbindet die Gesuchstellerin oder der Gesuchsteller
 Gemeinden, mandatierte Dritte, die kreditgebende Bank und die BG OSTSÜD von den Geheimhaltungsvorschriften, insbesondere vom Bankkunden-,
 Steuer- und Amtsgeheimnis, soweit dies für die Beurteilung des Gesuchs,
 die Bewirtschaftung der Härtefallmassnahmen und die Missbrauchsbekämpfung nötig ist.
+
+5
+
+911.2
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Zur Erfüllung der Aufgaben nach diesem Erlass und nach der Covid-19Härtefallverordnung können die zuständigen Amtsstellen des Bundes, der
@@ -320,6 +312,8 @@ Die Gesuchstellerin oder der Gesuchsteller stimmt diesem Datenaustausch
 mit Einreichung des Gesuchs zu.
 Art. 14
 1
+
+Bewirtschaftung und Missbrauchsbekämpfung
 
 Das Departement Bau und Volkswirtschaft:
 
@@ -332,14 +326,99 @@ ergreift nach Eintritt von Bürgschaftsverlusten geeignete Massnahmen, um den Fo
 stellt die Missbrauchsbekämpfung sicher, insbesondere durch geeignete Bedingungen und Auflagen, Rückforderungsvorbehalte, Meldepflichten und Sicherheiten.
 
 Art. 15
-1
-
-Bewirtschaftung und Missbrauchsbekämpfung
 
 Strafbestimmung
+
+1
 
 Sofern keine schwerere strafbare Handlung nach dem Schweizerischen
 Strafgesetzbuch vorliegt, wird mit Busse bis zu 50'000 Franken bestraft, wer
 vorsätzlich mit falschen Angaben eine Härtefallmassnahme nach dieser Verordnung erwirkt oder die gewährten Mittel in Abweichung von Art. 6 der Covid-19-Härtefallverordnung verwendet.
+Art. 16 *
+
+Übergangsbestimmung zur Teilrevision vom 16. März 2021
+
+1
+
+Die Änderung von Art. 6 Abs. 2 wird rückwirkend auf den 1. Februar 2021
+angewendet.
+2
+
+Gesuchsverfahren, die vor dem Inkrafttreten der Teilrevision rechtskräftig
+erledigt wurden, werden auf Gesuch hin wiederaufgenommen.
 
 6
+
+Ausserrhodische Gesetzessammlung
+
+911.2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+16.03.2021
+16.03.2021
+16.03.2021
+16.03.2021
+
+Inkrafttreten
+16.03.2021
+16.03.2021
+16.03.2021
+16.03.2021
+
+Element
+Art. 6 Abs. 2
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 16
+
+Änderung
+geändert
+aufgehoben
+geändert
+eingefügt
+
+Lf. Nr. / Abl.
+1426 / 19.03.2021
+1426 / 19.03.2021
+1426 / 19.03.2021
+1426 / 19.03.2021
+
+7
+
+911.2
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 6 Abs. 2
+Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 16
+
+8
+
+Beschluss
+16.03.2021
+16.03.2021
+16.03.2021
+16.03.2021
+
+Inkrafttreten
+16.03.2021
+16.03.2021
+16.03.2021
+16.03.2021
+
+Änderung
+geändert
+aufgehoben
+geändert
+eingefügt
+
+Lf. Nr. / Abl.
+1426 / 19.03.2021
+1426 / 19.03.2021
+1426 / 19.03.2021
+1426 / 19.03.2021
