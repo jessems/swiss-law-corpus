@@ -1,175 +1,303 @@
 ---
 jurisdiction: "GE"
 number: "K 1 21.01"
-title: "Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
+title: "Règlement d'application de la loi sur les transports sanitaires urgents et l'aide sanitaire associée"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/199853/fr"
+version: "2021-03-17"
+source: "https://www.lexfind.ch/tolv/218769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31589"
 format: "pdf"
 ---
 
-Règlement d’application de la loi relative à la
-qualité, la rapidité et l’efficacité des transports
-sanitaires urgents
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+
+Source SILGENEVE PUBLIC
+
+Refonte
+
+Règlement d'application de la loi
+sur les transports sanitaires
+urgents et l'aide sanitaire
+associée
 (RTSU)
 
 K 1 21.01
 
-Tableau historique
-du 13 juin 2001
-(Entrée en vigueur : 1er juillet 2001)
+du 10 mars 2021
+(Entrée en vigueur : 17 mars 2021)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur la santé, du 7 avril 2006;
+vu la loi sur les transports sanitaires urgents et l’aide sanitaire associée, du 29 octobre 1999 (ci-après : la loi),
 arrête :
 
-Chapitre I Définitions
-Art. 1 Aide sanitaire urgente
-1 L’aide sanitaire urgente comprend :
-a) la centrale téléphonique centralisant pour le canton les appels relatifs aux transports sanitaires urgents (ci-après : centrale 144);
-b) le personnel et les moyens d’intervention affectés aux transports sanitaires urgents.
-2 La centrale 144 est seule compétente pour :
-a) réguler, tous les jours de l’année, 24 heures sur 24, les appels relatifs aux transports sanitaires urgents;
-b) coordonner, répartir, mettre en oeuvre le personnel et les moyens d’intervention, publics ou privés.
-3 Le personnel et les moyens d’intervention affectés aux transports sanitaires urgents sont mis en oeuvre directement et exclusivement par la centrale 144. Ils comprennent :
-a) le personnel et les moyens d’intervention de la brigade sanitaire de l’Etat de Genève (ci-après : brigade sanitaire cantonale);
-b) le personnel et les moyens d’intervention du service d’incendie et de secours de la Ville de Genève;
-c) le personnel et les moyens d’intervention des entreprises privées de transports sanitaires, selon les modalités des contrats conclus avec le médecin cantonal et approuvés par
-le Conseil d’Etat.
-Art. 2 Autorité compétente
-L’aide sanitaire urgente est placée sous l’autorité du médecin cantonal, qui est assisté dans l’accomplissement de ses tâches par une commission consultative nommée par le Conseil
-d’Etat.
+Chapitre I
 
-Chapitre II Organisation et surveillance
-Art. 3 Organisation
-1 Responsable de l’organisation et du bon fonctionnement de l’aide sanitaire urgente, le médecin cantonal prend toutes les mesures nécessaires à l’application de la loi et du règlement.
-2 A cet effet, le médecin cantonal est, en particulier, chargé des tâches suivantes :
-a) il approuve la planification du personnel et des moyens d’intervention affectés aux transports sanitaires urgents établie par le médecin spécialiste des urgences qui dirige la
-centrale 144. Cette planification définit notamment :
-– le nombre d’ambulanciers nécessaires;
-– le nombre d’ambulances nécessaires;
-– les moyens techniques nécessaires à la mise en oeuvre optimale du personnel et des moyens d’intervention;
-– la localisation des bases d’intervention nécessaires, en tenant compte des bases existantes, y compris les casernes du service d’incendie et de secours de la Ville de
-Genève;
-– la mise à disposition à titre gratuit du personnel et des moyens de la brigade sanitaire cantonale lorsque la police justifie de besoins propres;
-b) il approuve l’organisation de la centrale 144. Cette organisation, établie par le médecin spécialiste des urgences qui dirige la centrale, règle notamment :
-– la régulation des appels;
-– la coordination, la répartition et la mise en oeuvre du personnel et des moyens d’intervention, publics et privés;
-c) il veille à la conformité légale et réglementaire des services publics et des entreprises privées assurant des transports sanitaires urgents, notamment en vérifiant l’application
-des lois et règlements relatifs :
-– aux conditions générales d’exploitation;
-– à la formation et au perfectionnement des intervenants;
-– à l’équipement des véhicules d’intervention;
-d) il veille à l’efficacité des mesures proposées en matière de planification et d’organisation de l’aide sanitaire urgente lors de situations de catastrophe, notamment en prenant
-contact avec les autres cantons et les départements de France voisine.
-Art. 4 Fonctionnement
-1 La collaboration entre la centrale 144 et la brigade sanitaire cantonale (ambulances publiques cantonales dont celles du service de sécurité de l’Aéroport international de Genève, ciaprès : l’aéroport; cardiomobiles, hélicoptère médicalisé) est réglée dans un contrat qui est conclu entre le médecin cantonal, les Hôpitaux universitaires de Genève et l’aéroport.
-2 La collaboration entre la centrale 144 et le service incendie et secours de la Ville de Genève est réglée dans un contrat qui est conclu entre le médecin cantonal et le service incendie
-et secours de la Ville de Genève.
-3 La collaboration entre la centrale 144 et les entreprises privées d’ambulances est réglée dans des contrats de prestations, qui sont conclus entre le médecin cantonal et chacune des
-entreprises intéressées.
-4 Les contrats conclus selon les alinéas précédents sont soumis à l’approbation du Conseil d’Etat.
-Art. 5 Tarifs
-Après consultation des services publics, des entreprises privées d’ambulances, des assureurs-accident et des assureurs-maladie, le Conseil d’Etat arrête un tarif unique pour tout
-transport sanitaire d’urgence régulé par la centrale 144 et attesté par un bon.
-Art. 6 Statistiques et contrôle de qualité
-Le médecin cantonal établit les statistiques nécessaires à l’évaluation, quantitative et qualitative, des prestations :
-a) de la centrale 144;
-b) des services publics et des entreprises privées assurant les transports sanitaires urgents.
-Art. 7 Commission consultative
-1 Afin d’assister le médecin cantonal dans l’accomplissement des ses tâches, le Conseil d’Etat nomme une commission consultative de l’aide sanitaire urgente, qui :
-a) veille au bon fonctionnement de la centrale 144 et des transports sanitaires urgents;
-b) supervise l’application de la loi et du règlement;
-c) propose toute mesure utile afin d’améliorer l’efficacité et l’efficience de l’aide sanitaire urgente.
-2 La commission se compose de 10 personnes, soit : (1)
-a) d’un membre de la direction générale de la santé, qui la préside;
-b) du professeur ou du représentant de la Faculté de médecine chargé de la médecine d’urgence;
-c) du responsable de la centrale 144;
-d) d’un représentant de la brigade sanitaire cantonale;
-e) d’un représentant du service d’incendie et de secours de la Ville de Genève;
-f) d’un représentant des entreprises privées assurant les transports sanitaires urgents;
-g) d’un représentant des assureurs;
-h) d’un représentant des médecins privés;
-i) d’un représentant des patients;
-j) d’un représentant du personnel élu au scrutin majoritaire par les ambulanciers en activité au bénéfice d’un droit de pratique.
-3 La commission se réunit aussi souvent que nécessaire, mais au minimum cinq fois par an, en présence du médecin cantonal.
-4 Le secrétariat de la commission est assuré par la direction générale de la santé.
+Compétences et responsabilités
 
-Chapitre III Centrale téléphonique
+Art. 1
+Direction générale de la santé
+1 Les transports sanitaires urgents et l’aide sanitaire associée sont placés sous l'autorité de la direction générale
+de la santé, soit pour elle le service du médecin cantonal.
+2 A cette fin, le service du médecin cantonal :
+a) préavise toute demande d'autorisation de pratiquer une profession de la santé ou d'exploiter un service
+public ou privé dans le domaine des transports sanitaires urgents et de l’aide sanitaire associée;
+b) veille au bon fonctionnement des transports sanitaires urgents et de l’aide sanitaire associée et s'assure
+que les moyens mis à disposition suffisent à couvrir les besoins;
+c) prend les mesures nécessaires à l'application de la loi et de ses dispositions d'exécution;
+d) veille à la conformité légale et réglementaire des services publics et des entreprises privées assurant les
+transports sanitaires urgents et l'aide sanitaire associée notamment en vérifiant l'application des lois et
+règlements relatifs aux conditions générales d'exploitation, à la formation et au perfectionnement des
+intervenants et à l'équipement des véhicules d'intervention;
+e) inspecte régulièrement le personnel et les moyens mis en œuvre des services publics et privés des
+transports sanitaires urgents et de l’aide sanitaire associée, sur la base de listes de contrôles validées par
+le médecin cantonal sur proposition de la commission consultative des transports sanitaires urgents et de
+l’aide sanitaire associée;
+f) s’assure que les statistiques nécessaires à l'évaluation quantitative et qualitative des transports sanitaires
+urgents et de l’aide sanitaire associée sont délivrées par la centrale cantonale d’appels sanitaires urgents
+(ci-après : CASU), à l'aide des dossiers patients, des indicateurs de la CASU et des informations des
+partenaires des transports sanitaires urgents et de l’aide sanitaire associée;
+g) veille à l'efficacité des mesures proposées en matière de planification et d'organisation des transports
+sanitaires urgents et de l’aide sanitaire associée lors de situations particulières planifiées ou imprévues,
+en développant notamment la collaboration avec les autres cantons et les départements de France voisine;
+h) établit un rapport relatif à la planification des transports sanitaires urgents et de l’aide sanitaire associée
+qui est soumis au Conseil d'Etat pour approbation. Le cas échéant, il est intégré au rapport de planification
+sanitaire cantonal quadriennal;
+i) émet des directives précisant le présent règlement.
+Art. 2
+Commission consultative des transports sanitaires urgents et de l’aide sanitaire associée
+1 La commission consultative des transports sanitaires urgents et de l’aide sanitaire associée (ci-après : la
+commission consultative) assiste le service du médecin cantonal dans l'accomplissement de ses tâches
+conformément à la loi.
 
-Art. 8 Direction et personnel
-1 Placée sous l’autorité du médecin cantonal, la centrale 144 est dirigée par un médecin spécialiste des urgences, qui en assume les responsabilités médicales, administratives,
-financières et de formation continue.
-2 Le personnel de la centrale est constitué de permanenciers spécialisés dans le domaine de la régulation sanitaire d’urgence. Dans la mesure du possible, ceux-ci seront au bénéfice
-d’une formation d’ambulanciers professionnels.
-3 Le personnel de la centrale est en nombre suffisant pour assurer, tous les jours de l’année, un service 24 heures sur 24.
-Art. 9 Régulation
-1 La régulation de l’intervention d’urgence prend en compte :
-a) la nature et la gravité du cas (intervention médicalisée ou non);
-b) la mise à disposition du moyen approprié, public ou privé, permettant d’assurer la prise en charge la plus rapide possible;
-c) les difficultés éventuelles d’accès au site, au blessé ou au malade;
-d) les cas de désincarcération, d’intoxication par matières dangereuses, d’irradiation, de feu ou d’explosion pour lesquels il est fait systématiquement appel aux ambulances du
-service d’incendie et de secours de la Ville de Genève; pour les désincarcérations, le service de sécurité de l’aéroport peut être requis à titre subsidiaire;
-e) les accidents survenus sur le territoire de l’aéroport, qui relèvent du service de sécurité de l’aéroport;
-f) la nécessité de médicaliser le secours sur le lac et les cours d’eau par héliportage du personnel médical ou sanitaire.
-2 La régulation est effectuée sur la base de procédures standardisées. Tout acte de régulation fait l’objet d’un rapport standardisé permettant aussi bien son contrôle individuel que son
-exploitation statistique.
-3 La centrale 144 met en œuvre directement le moyen de transport le plus approprié à l’issue de la régulation.
-4 La régulation est soumise à un contrôle de qualité régulier.
-5 En cas d’accident sur la voie publique, de crime ou de délit, la centrale 144 informe la police.
-Art. 10 Equipement
-La centrale 144 est dotée des moyens techniques destinés :
+Source SILGENEVE PUBLIC, 1
+
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+2 La commission consultative se compose de 12 personnes, nommées par le Conseil d'Etat et représentant les
+
+divers acteurs des transports sanitaires urgents et de l’aide sanitaire associée, soit :
+a) d'un collaborateur de la direction générale de la santé, qui la préside;
+b) d'un représentant de la faculté de médecine chargé de la médecine d'urgence;
+c) d'un représentant de l'Ecole supérieure de soins ambulanciers de Genève;
+d) du médecin responsable de la CASU;
+e) d'un représentant de la brigade sanitaire cantonale;
+f) d'un représentant des services publics au sens de l'article 3, lettre b, de la loi, soit du groupement
+intercommunal chargé de la défense contre l’incendie (groupement SIS) ou du service de sauvetage et de
+lutte contre les incendies aéroportuaires de l'Aéroport international de Genève;
+g) d'un représentant des entreprises privées assurant les transports sanitaires urgents;
+h) d'un représentant des médecins responsables des services d'ambulance;
+i) d'un représentant des assureurs;
+j) d'un représentant des médecins privés;
+k) d'un représentant des patients;
+l) d'un représentant du personnel élu au scrutin majoritaire par les ambulanciers en activité au bénéfice d'un
+droit de pratique.
+3 La commission consultative se réunit au moins quatre fois par année, en présence du médecin cantonal.
+4 Le secrétariat de la commission consultative est assuré par la direction générale de la santé.
+5 La commission consultative peut fonctionner sous forme de sous-commission ou de groupe de travail pour
+préparer des préavis.
+6 La commission consultative peut solliciter des collaborations extérieures, privées ou publiques, et entendre
+librement des personnes de son choix, y compris les représentants d’associations professionnelles.
+
+Chapitre II
+
+CASU et organisation/régulation des moyens d’intervention
+
+Art. 3
+Conventions de collaboration
+1 La direction générale de la santé, soit pour elle le service du médecin cantonal, délègue aux Hôpitaux
+universitaires de Genève les tâches d'organisation et de fonctionnement de la CASU par le biais d'une
+convention.
+2 En fonction des conditions-cadre définies par la direction générale de la santé, soit pour elle le service du
+médecin cantonal, les Hôpitaux universitaires de Genève, soit pour eux la CASU, concluent une convention de
+collaboration opérationnelle avec chaque prestataire des transports sanitaires urgents et de l'aide sanitaire
+associée.
+3 La relation entre la CASU et la centrale d’engagement et de traitement des alarmes (CETA) du groupement
+SIS est réglée par une convention de collaboration entre les Hôpitaux universitaires de Genève et le groupement
+SIS.
+4 La convention énoncée à l'alinéa 1 est signée par le conseiller d'Etat chargé du département chargé de la
+santé et par le directeur général des Hôpitaux universitaires de Genève.
+5 Les conventions énoncées aux alinéas 2 et 3 sont soumises à l'approbation de la direction générale de la
+santé, soit pour elle le service du médecin cantonal.
+6 Les membres de la commission consultative peuvent consulter les conventions énoncées aux alinéas 1, 2 et
+3.
+Art. 4
+Moyens de la CASU
+La CASU est dotée des moyens humains et techniques destinés :
 a) à recevoir, enregistrer et identifier la provenance de tous les appels qui lui sont adressés;
-b) à mettre en œuvre les intervenants sanitaires permettant d’assurer la prise en charge la plus rapide possible (téléphonie, radio-communications, GPS, cartographie
-informatisée);
-c) à dévier les appels nécessitant le basculement ou l’exploitation simultanée de l’appel sur les autres centrales d’urgence (117, 118, urgences médicales);
-d) à diriger les intervenants vers le lieu d’intervention;
-e) à assumer son rôle en situation de catastrophe.
-Art. 11 Validation de l’urgence
-1 La centrale remet aux intervenants d’un transport sanitaire urgent régulé par elle un bon attestant du caractère urgent de l’intervention sanitaire effectuée.
-2 Celui-ci est joint à toute facture d’intervention sanitaire urgente pour sa prise en compte par les organismes d’assurance-accidents ou maladie.
+b) à géolocaliser les moyens d'intervention qui lui sont affiliés;
+c) à engager les intervenants sanitaires idoines, nécessaires à la prise en charge la plus rapide et la plus
+adéquate possibles (téléphonie, radio-communications, GPS, cartographie informatisée) sur l'ensemble de
+la chaîne de sauvetage;
+d) à transférer les appels ou à les exploiter simultanément aux autres centrales d'urgences (117, 118,
+urgences médicales);
+e) à guider les intervenants vers les lieux d'interventions;
+f) à assurer l'engagement et la coordination des moyens sanitaires nécessaires en situation particulière
+planifiée ou imprévue, le cas échéant sur site;
+g) à documenter les interventions par le biais d'une fiche d'intervention pré-hospitalière électronique;
+h) à analyser les statistiques disponibles et les projections en vue de préparer les planifications énoncées
+aux articles 9 et suivants. A cette fin, la CASU transmet des rapports réguliers à la commission consultative.
+Art. 5
 
-Chapitre IV Brigade sanitaire cantonale
-Art. 12 Composition
-La brigade sanitaire cantonale réunit le personnel et les moyens d’intervention suivants :
-a) les ambulances publiques cantonales, dont celles du service de sécurité de l’aéroport, et leur personnel;
-b) les véhicules du service mobile d’urgence et de réanimation (cardiomobiles) et leur personnel;
-c) l’hélicoptère médicalisé et son personnel.
-Art. 13 Direction et personnel
-1 Placée sous l’autorité des Hôpitaux universitaires de Genève, la brigade sanitaire cantonale est un service public cantonal. Elle est dirigée par un médecin spécialiste des urgences,
-qui en assume les responsabilités médicales, administratives, financières et de formation continue.
-2 Le personnel de la brigade sanitaire cantonale, composé d’ambulanciers au bénéfice d’un droit de pratique, est en nombre suffisant pour assurer, tous les jours de l’année, un service
-24 heures sur 24.
-3 L’engagement et la rémunération des ambulanciers du service de sécurité de l’aéroport restent de la compétence de l’Aéroport international de Genève. Il en va de même pour l’achat
-et le renouvellement, l’entretien et l’équipement de ses ambulances.
+Organisation et régulation des moyens d'intervention
+Source SILGENEVE PUBLIC, 2
 
-Chapitre V Dispositions finales et transitoires
-Art. 14 Clause abrogatoire
-1 Le règlement instituant une commission consultative de la centrale d’appels sanitaires urgents « 144 », du 4 mai 1988, est abrogé.
-2 Le règlement concernant le service d’hélicoptère, du 20 janvier 1993, est abrogé.
-Art. 15 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er juillet 2001.
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+1 La CASU définit, en concertation avec l'ensemble des partenaires des transports sanitaires urgents et de l’aide
+
+sanitaire associée, les modalités de mise à disposition des moyens d'intervention tout en les organisant
+conformément aux articles 6 et 7 de la loi.
+2 Un groupe comprenant l'ensemble des services partenaires des transports sanitaires urgents et de l'aide
+sanitaire associée est constitué aux fins de conseiller le médecin responsable de la CASU.
+3 La CASU régule et coordonne les moyens d'intervention en prenant particulièrement en compte :
+a) l'identification et la réponse adaptée en cas de situation particulière planifiée ou imprévue;
+b) les difficultés éventuelles d'accès au site, au blessé ou au malade;
+c) les dispositions spécifiques aux interventions particulières du groupement SIS et du service de sauvetage
+et de lutte contre les incendies aéroportuaires (SSLIA), selon l'article 6, alinéa 5, de la loi;
+d) la nécessité de médicaliser les secours sur le lac et les cours d'eau par héliportage.
+4 La régulation est effectuée sur la base de procédures standardisées, qui font l'objet de rapports, permettant
+aussi bien son contrôle individuel que son exploitation statistique.
+5 La CASU remet aux intervenants régulés des transports sanitaires urgents et de l’aide sanitaire associée des
+bons attestant du caractère urgent des missions effectuées.
+6 Ceux-ci servent de justificatifs de facturation aux organismes d'assurance-accidents ou maladie.
+7 La CASU doit disposer d'une certification qualité.
+8 En cas d'accident de circulation sur la voie publique, de crime ou de délit, la CASU informe la police.
+
+Chapitre III
+
+Brigade sanitaire cantonale
+
+Art. 6
+Missions
+1 Placée sous l'autorité des Hôpitaux universitaires de Genève, la brigade sanitaire cantonale (BSC) est une
+entité publique cantonale assurant les missions suivantes :
+a) médicalisation d’urgences par voie terrestre ou aérienne, pour les cas individuels et en cas de situation
+particulière planifiée ou imprévue;
+b) conduite sanitaire opérationnelle des événements majeurs, y compris les situations particulières planifiées
+ou imprévues, en lien avec les moyens d’intervention usuels.
+2 Les Hôpitaux universitaires de Genève, soit pour eux la brigade sanitaire cantonale, peuvent passer des
+conventions de collaboration avec les services partenaires pour l’échange de prestations relevant de leurs
+compétences respectives dans le cadre des missions définies à l'alinéa 1.
+Art. 7
+Moyens mis en œuvre et responsabilités
+1 La brigade sanitaire cantonale dispose des moyens opérationnels suivants :
+a) unités du service mobile d’urgence et de réanimation (SMUR) des Hôpitaux universitaires de Genève, des
+médecins superviseurs, de la base hélicoptère et de réserve;
+b) hélicoptère des Hôpitaux universitaires de Genève en partenariat avec la Garde aérienne suisse de
+sauvetage (REGA);
+c) moyens sanitaires d’exception, détenus par les Hôpitaux universitaires de Genève ou mis à disposition par
+voie conventionnelle tels que les véhicules de commandement et de soutien sanitaire.
+2 Elle est dirigée par un médecin disposant d’une attestation de formation complémentaire en médecine
+d’urgence, délivrée par la Société suisse de médecine d’urgence et de sauvetage (SSMUS), ou d’un titre jugé
+équivalent, qui en assume les responsabilités médicale et administrative.
+3 Les équipages de la brigade sanitaire cantonale, composés d'ambulanciers au bénéfice d’un diplôme ES
+(école supérieure) ou d’un titre équivalent, de pilotes d'hélicoptère et de médecins, sont en nombre suffisant
+pour assurer, tous les jours de l'année, leurs missions, 24 heures sur 24 et satisfaire aux exigences de la
+planification cantonale. La dotation minimale doit garantir la disponibilité d'un service mobile d’urgence et de
+réanimation et d'un médecin superviseur.
+4 La raison sociale des services affiliés à la brigade sanitaire cantonale est préservée.
+
+Chapitre IV
+
+Conditions d'autorisation
+
+Art. 8
+Exigences spécifiques
+1 Outre les conditions générales énoncées dans la loi, pour être autorisés à délivrer des prestations relatives
+aux transports sanitaires urgents et à l'aide sanitaire associée, les partenaires publics ou privés doivent :
+a) disposer d'une certification de qualité basée sur les directives professionnelles adaptées à la pratique ou,
+pour les nouveaux services, l'acquérir dans les 2 ans suivant leur création;
+b) se conformer à la législation fédérale en matière de circulation routière, et en particulier à l'aide-mémoire
+concernant l'utilisation des feux bleus et des avertisseurs à 2 sons alternés;
+c) être reliés à un système indiquant leur localisation et leur disponibilité en temps réel, fourni par la CASU;
+Source SILGENEVE PUBLIC, 3
+
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
+d) faire figurer visiblement sur leurs véhicules le numéro 144 de la CASU, le numéro de l'indicatif radio, la
+fonction du véhicule, la raison sociale du propriétaire du véhicule et, le cas échéant, le signe distinctif de
+la certification de l'interassociation de sauvetage du service concerné, à l'exception de toute autre
+indication, sauf dérogation du service du médecin cantonal et conformément aux directives en la matière;
+e) être placés sous la responsabilité d'un médecin responsable au bénéfice d'une autorisation de pratique
+dans le canton de Genève et d'une formation de médecine d'urgence, conformément aux directives sur la
+reconnaissance des services de sauvetage de l'interassociation de sauvetage (IAS).
+2 Les conditions particulières concernant d’autres moyens sanitaires mandatés par la CASU, tels que les
+moyens complémentaires et d’exception au sens de l’article 7, alinéa 1, lettre c, sont fixées par voie
+conventionnelle.
+
+Chapitre V
+
+Planification
+
+Art. 9
+Planification quadriennale
+1 La CASU établit une planification portant sur 4 années. La planification quadriennale des moyens
+d'intervention est approuvée par le service du médecin cantonal et fait partie intégrante du rapport de
+planification sanitaire quadriennal du département chargé de la santé, soumis à l'approbation du Conseil d'Etat.
+Elle est ajustée chaque année en fonction des besoins.
+2 La planification quadriennale définit :
+a) le nombre de professionnels de la santé nécessaires;
+b) le nombre et le type de moyens dédiés aux transports sanitaires urgents;
+c) le nombre et le type de moyens dédiés à l'aide sanitaire associée;
+d) les moyens techniques nécessaires à la mise en œuvre optimale du personnel et des moyens
+d'intervention;
+e) les moyens destinés à la prise en charge des situations particulières planifiées ou imprévues;
+f) la localisation des bases d'intervention nécessaires, en tenant compte des bases existantes;
+g) toute autre mesure visant à améliorer l’accessibilité, l’efficacité et l’efficience des transports sanitaires
+urgents et de l’aide sanitaire associée.
+Art. 10
+Planification trimestrielle
+1 La CASU établit une planification portant sur les horaires, les bases de départ, la composition des équipages
+et le nombre de véhicules mis à disposition par chaque service pour chaque trimestre, au plus tard le 15 du
+mois précédent et après consultation des services partenaires des transports sanitaires urgents et de l’aide
+sanitaire associée.
+2 La CASU met en œuvre la planification trimestrielle. Le détail de la planification par service ainsi que les
+modalités d'application des conditions qui leur sont fixées figurent dans les conventions de collaboration
+énoncées à l'article 3, alinéa 2.
+3 En cas de situation particulière planifiée ou imprévue, la CASU peut adapter les conditions spécifiques pour
+une période de 3 mois, au plus tard le 15 du mois précédant leur application. Les conditions concernent les
+horaires continus, les bases de départ, ainsi que la composition de l’équipage et le nombre des véhicules mis
+à sa disposition par chaque service public ou privé des transports sanitaires urgents et de l’aide sanitaire
+associée.
+4 Les moyens ainsi définis sont réservés pour la CASU. En cas d'indisponibilité, la CASU doit en être
+immédiatement avertie, afin de pouvoir prendre les mesures nécessaires.
+5 Cette planification trimestrielle est soumise à l’approbation du service du médecin cantonal.
+
+Chapitre VI
+
+Dispositions finales et transitoires
+
+Art. 11
+Clause abrogatoire
+Sont abrogés :
+a) le règlement d'application de la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires
+urgents, du 13 juin 2001;
+b) le règlement fixant le tarif des transports sanitaires urgents en 2012 (régime sans convention), du 5 février
+2014;
+c) le règlement fixant le tarif des transports sanitaires urgents (régime sans convention), du 5 février 2014.
+Art. 12
+Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE K 1 21.01: Règlement d'application de la loi sur les transports sanitaires urgents ...
 
 RSG
 
 Intitulé
 
-K 1 21.01
+K 1 21.01 R d'application de la loi sur les
+transports sanitaires urgents et
+l'aide sanitaire associée
+Modification : néant
 
-R d'application de la loi relative à la qualité, la rapidité et l'efficacité des transports sanitaires
-urgents
+Date
+d'adoption
 
-Date d'adoption
+Entrée en
+vigueur
 
-Entrée en vigueur
+10.03.2021
 
-13.06.2001
+17.03.2021
 
-01.07.2001
-
-10.03.2010
-
-01.06.2010
-
-Modification :
-1. n.t. : 7/2 phr. 1
+Source SILGENEVE PUBLIC, 5
