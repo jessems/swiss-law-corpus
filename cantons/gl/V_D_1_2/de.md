@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V D/1/2"
 title: "Vollzugsreglement zum Sachversicherungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/2/versions/1040/show_as_json"
+version: "2021-03-17"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20D/1/2/versions/2406/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6875"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V D/1/2
 
 Vollzugsreglement zum Sachversicherungsgesetz
 
-Vom 17.02.2011 (Stand 01.01.2011)
+Vom 17.02.2011 (Stand 17.03.2021)
 
 Der Verwaltungsrat der Glarnersach,
 
@@ -29,7 +29,7 @@ erlässt:
 
 ###### Art. 2 Rechnungsführung
 
-<sup>1</sup> Die Rechnungsführung erfolgt nach den anerkannten Standards und Regeln.
+<sup>1</sup> Die Rechnungsführung erfolgt nach den anerkannten Standards von Swiss GAAP FER[^2], insbesondere dem Standard Swiss GAAP FER 41 für Gebäudeversicherungen. \*
 
 <sup>2</sup> Für die Gebäudeversicherung im Monopol, die Versicherung im Wettbewerb, den Kulturschadenfonds sowie für die Prävention (Brandschutz) und das Feuerwehrinspektorat werden getrennte Rechnungen geführt.
 
@@ -183,7 +183,7 @@ erlässt:
 
 <sup>1</sup> Der Verwaltungsrat erlässt separate Vollzugsbestimmungen:
 
-- a. Prämientarif Gebäudeversicherung im Monopol;[^2]
+- a. Prämientarif Gebäudeversicherung im Monopol;[^3]
 - b. Geschäfts- und Organisationsreglement;
 - c. Schätzungsreglement Gebäudeversicherung im Monopol;
 - d. Reglement über die Schadenregulierung;
@@ -201,12 +201,15 @@ SBE XII
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 17.02.2011 | 01.01.2011 | Erlass | Erstfassung | SBE XII |
+| 17.03.2021 | 17.03.2021 | Art. 2 Abs. 1 | geändert | SBE 2023 05 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.02.2011 | 01.01.2011 | Erstfassung | SBE XII |
+| Art. 2 Abs. 1 | 17.03.2021 | 17.03.2021 | geändert | SBE 2023 05 |
 
 [^1]: GS V D/1/1
-[^2]: GS V D/1/3
+[^2]: https://www.fer.ch/standards/
+[^3]: GS V D/1/3
