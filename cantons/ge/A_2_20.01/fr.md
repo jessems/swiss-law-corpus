@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2021-03-10"
-source: "https://www.lexfind.ch/tolv/200531/fr"
+version: "2021-03-17"
+source: "https://www.lexfind.ch/tolv/200624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -85,7 +85,7 @@ aa) la commission consultative tripartite instituée par le règlement d’exéc
 bb) la commission d'examens instituée par le règlement d’exécution de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement;
 cc) la commission d’examens instituée par le règlement d'exécution de la loi sur les taxis et les voitures de transport avec chauffeur;
 dd) la commission consultative en matière de planification hospitalière;
-ee) la commission consultative de l'aide sanitaire urgente;
+ee) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée; (56)
 ff) la commission de coordination du réseau de soins et du maintien à domicile;
 gg) la commission consultative en matière d'addictions;
 hh) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
@@ -549,5 +549,11 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 17.10.2020
 02.12.2020
 10.03.2021
+
+56. n.t. : 4/ee
+
+10.03.2021
+
+17.03.2021
 
 Modifications :
