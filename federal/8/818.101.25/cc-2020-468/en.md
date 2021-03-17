@@ -4,8 +4,8 @@ sr: "818.101.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/468"
 title: "Ordinance of 24 June 2020 on the Proximity Tracing System for the Sars-CoV-2 coronavirus (PTSO)"
 lang: "en"
-version: "2020-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20201119/en/xml/fedlex-data-admin-ch-eli-cc-2020-468-20201119-en-xml-1.xml"
+version: "2021-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20210318/en/xml/fedlex-data-admin-ch-eli-cc-2020-468-20210318-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 (PTSO)
 
-of 24 June 2020 (Status as of 19 November 2020)
+of 24 June 2020 (Status as of 18 March 2021)
 
 The Swiss Federal Council,
 
@@ -183,11 +183,34 @@ The FOPH shall regularly provide the Swiss Federal Statistical Office (FSO) with
 
 <sup>2</sup> The FOPH shall submit a report to the Federal Council within six months of this Ordinance ceasing to apply.
 
+###### Art. 15a[^21] Connection of the PT System to related foreign systems
+
+<sup>1</sup> The PT System may only be connected to a foreign system (Art. 62*a* EpidA) if that system meets the requirements of Article 60*a* paragraph 5 letters a–d EpidA.
+
+<sup>2</sup> When connected, the VA backend and the foreign system are linked to an interconnection system for the mutual transmission of the private keys of infected app users.
+
+<sup>3</sup>
+
+The connection system is subject to the following rules:
+
+- a. It is operated by the FOPH or the responsible foreign body.
+- b. Article 60*a* paragraph 5 letter e EpidA and Article 14 of this Ordinance apply to the source code and the technical specifications of the connection system that the FOPH operates.
+- c. The data processing purposes are governed by Article 60*a* paragraph 2 EpidA.
+- d. The data in the system may be passed on to the FSO and the responsible foreign body in completely anonymised form for statistical purposes.
+- e. The data shall be erased as soon as they are no longer required in order to notify app users, but at the latest 14 days after their transmission to the system.
+
+<sup>4</sup>
+
+If the PT System is connected to a foreign system, the following applies in relation to the PT System’s operating procedures in addition to Articles 5 and 6:
+
+- a. During basic operations, the VA backend retrieves the private keys of infected users of the foreign system and the date of these keys from the connection system and places them on its list.
+- b. Following an infection, the VA backend transmits the private keys of the infected persons with the relevant date to the foreign system via the connection system.
+
 ###### Art. 16 Repeal of other legislation
 
-The COVID-19 Ordinance of 13 May 2020[^21] on the Proximity Tracing Pilot Trial is repealed.
+The COVID-19 Ordinance of 13 May 2020[^22] on the Proximity Tracing Pilot Trial is repealed.
 
-###### Art. 16a[^22] Updating the Annex
+###### Art. 16a[^23] Updating the Annex
 
 The Federal Department of Home Affairs (FDHA) shall update the Annex to this Ordinance in accordance with the current state of the art.
 
@@ -232,5 +255,6 @@ Number of days to be deducted: two.
 [^18]: SR 172.010
 [^19]: SR 172.010.442
 [^20]: SR 172.010.442
-[^21]: [AS 2020 1589]
-[^22]: Inserted by No I of the O of 18 Nov. 2020, in force since 19 Nov. 2020 (AS 2020 4733).
+[^21]: Inserted by No I of the O of 12 March 2021, in force since 18 March 2021 (AS 2021 144).
+[^22]: [AS 2020 1589]
+[^23]: Inserted by No I of the O of 18 Nov. 2020, in force since 19 Nov. 2020 (AS 2020 4733).
