@@ -4,8 +4,8 @@ sr: "818.101.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/468"
 title: "Ordonnance du 24 juin 2020 sur le système de traçage de proximité pour le coronavirus SARS-CoV-2 (OSTP)"
 lang: "fr"
-version: "2020-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20201119/fr/xml/fedlex-data-admin-ch-eli-cc-2020-468-20201119-fr-xml-1.xml"
+version: "2021-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20210318/fr/xml/fedlex-data-admin-ch-eli-cc-2020-468-20210318-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système de traçage de proximité pour le coronavirus SARS
 
 (OSTP)
 
-du 24 juin 2020 (Etat le 19 novembre 2020)
+du 24 juin 2020 (Etat le 18 mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -108,7 +108,7 @@ Le système de gestion des codes contient les données suivantes:
 - b. la date à laquelle les premiers symptômes sont apparus ou, si la personne infectée ne présente aucun symptôme, la date du test;
 - c. la date de la destruction des données visées aux let. a et b.
 
-<sup>2</sup> Ces données ne permettent pas de remonter aux participants.^
+<sup>2</sup> Ces données ne permettent pas de remonter aux participants.
 
 ###### Art. 8a[^8] Mode d’accès au système de gestion des codes
 
@@ -182,11 +182,34 @@ L’OFSP met régulièrement à la disposition de l’Office fédéral de la sta
 
 <sup>2</sup> Il fait rapport au Conseil fédéral au plus tard six mois après l’abrogation.
 
+###### Art. 15a[^21] Liaison du système TP avec des systèmes étrangers correspondants
+
+<sup>1</sup> Le système TP ne peut être relié avec un système étranger (art. 62*a* LEp) que si celui-ci remplit les conditions visées à l’art. 60*a*, al. 5, let. a à d, LEp.
+
+<sup>2</sup> Lors de la liaison, le *back-end* GR et le système étranger sont raccordés à un système de liaison pour permettre la transmission réciproque des clés privées des participants infectés.
+
+<sup>3</sup>
+
+Le système de liaison est soumis aux règles suivantes:
+
+- a. il est administré par l’OFSP ou par l’autorité étrangère compétente;
+- b. concernant le code source et les spécifications techniques des systèmes de liaison exploités par l’OFSP, l’art. 60*a*, al. 5, let. e, LEp et l’art. 14 de la présente ordonnance s’appliquent;
+- c. les buts du traitement des données se fondent sur l’art. 60*a*, al. 2, LEp;
+- d. les données du système peuvent être communiquées à l’OFS ou à l’autorité étrangère compétente à des fins statistiques, sous forme entièrement anonymisée;
+- e. les données du système sont détruites dès qu’elles ne sont plus nécessaires pour informer les participants, mai au plus tard 14 jours après leur transmission au système.
+
+<sup>4</sup>
+
+Si le système TP est relié à un système étranger, les dispositions ci-après s’appliquent en plus des fonctionnements du système TP visés aux art. 5 et 6:
+
+- a. dans le fonctionnement de base, le *back-end* GR extrait du système de liaison les clés privées des participants infectés du système étranger et la date des clés afin d’inscrire ces données sur sa liste;
+- b. après une infection, le *back-end* GR transmet au système étranger, par le biais du système de liaison, les clés privées du participant infecté et la date de celles-ci.
+
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance COVID-19 du 13 mai 2020 essai pilote traçage de proximité[^21] est abrogée.
+L’ordonnance COVID-19 du 13 mai 2020 essai pilote traçage de proximité[^22] est abrogée.
 
-###### Art. 16a[^22] Actualisation de l’annexe
+###### Art. 16a[^23] Actualisation de l’annexe
 
 Le Département fédéral de l’intérieur (DFI) actualise l’annexe à la présente ordonnance en fonction de l’état actuel des connaissances scientifiques.
 
@@ -231,5 +254,6 @@ Les conditions épidémiologiques relatives au rapprochement sont remplies si le
 [^18]: RS 172.010
 [^19]: RS 172.010.442
 [^20]: RS 172.010.442
-[^21]: [RO 2020 1589]
-[^22]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 19 nov. 2020 (RO 2020 4733).
+[^21]: Intrododuit par le ch. I de l’O du 12 mars 2021, en vigueur depuis le 18 mars 2021 (RO 2021 144).
+[^22]: [RO 2020 1589]
+[^23]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 19 nov. 2020 (RO 2020 4733).

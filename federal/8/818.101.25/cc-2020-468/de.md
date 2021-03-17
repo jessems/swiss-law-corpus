@@ -4,8 +4,8 @@ sr: "818.101.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/468"
 title: "Verordnung vom 24. Juni 2020 über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2 (VPTS)"
 lang: "de"
-version: "2020-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20201119/de/xml/fedlex-data-admin-ch-eli-cc-2020-468-20201119-de-xml-1.xml"
+version: "2021-03-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20210318/de/xml/fedlex-data-admin-ch-eli-cc-2020-468-20210318-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Proximity-Tracing-System für das Coronavirus Sars-CoV-
 
 (VPTS)
 
-vom 24. Juni 2020 (Stand am 19. November 2020)
+vom 24. Juni 2020 (Stand am 18. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -181,11 +181,34 @@ Das BAG stellt dem Bundesamt für Statistik (BFS) periodisch den aktuellen Besta
 
 <sup>2</sup> Bis spätestens sechs Monate nach dem Ausserkrafttreten erstattet das BAG dem Bundesrat Bericht.
 
+###### Art. 15a[^21] Verbindung des PT-Systems mit entsprechenden ausländischen Systemen
+
+<sup>1</sup> Das PT-System darf nur mit einem ausländischen System verbunden werden (Art. 62*a* EpG), wenn dieses die Voraussetzungen nach Artikel 60*a* Absatz 5 Buchstaben a–d EpG erfüllt.
+
+<sup>2</sup> Bei der Verbindung werden das VA-Backend und das ausländische System an ein Verbindungssystem zur gegenseitigen Übermittlung der privaten Schlüssel der infizierten teilnehmenden Personen angeschlossen.
+
+<sup>3</sup>
+
+Das Verbindungssystem untersteht den folgenden Regeln:
+
+- a. Es wird vom BAG oder von der zuständigen ausländischen Stelle betrieben.
+- b. Für den Quellcode und die technischen Spezifikationen der vom BAG betriebenen Verbindungssysteme gelten Artikel 60*a* Absatz 5 Buchstabe e EpG und Artikel 14 dieser Verordnung.
+- c. Die Bearbeitungszwecke richten sich nach Artikel 60*a* Absatz 2 EpG.
+- d. Die Daten des Systems können dem BFS und der zuständigen ausländischen Stelle zu Statistikzwecken in vollständig anonymisierter Form bekanntgegeben werden.
+- e. Sie werden vernichtet, sobald sie für die Benachrichtigung der teilnehmenden Personen nicht mehr erforderlich sind, spätestens aber 14 Tage nach ihrer Übermittlung an das System.
+
+<sup>4</sup>
+
+Ist das PT-System mit einem ausländischen System verbunden, so gilt zusätzlich zur Funktionsweise des PT-Systems nach den Artikeln 5 und 6 Folgendes:
+
+- a. Im Grundbetrieb ruft das VA-Backend die privaten Schlüssel der infizierten teilnehmenden Personen des ausländischen Systems sowie das Datum dieser Schlüssel aus dem Verbindungssystem ab und setzt sie auf seine Liste.
+- b. Nach einer Infektion übermittelt das VA-Backend die privaten Schlüssel der infizierten Personen mit dem jeweiligen Datum über das Verbindungssystem an das ausländische System.
+
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die Covid-19-Verordnung Pilotversuch Proximity-Tracing vom 13. Mai 2020[^21] wird aufgehoben.
+Die Covid-19-Verordnung Pilotversuch Proximity-Tracing vom 13. Mai 2020[^22] wird aufgehoben.
 
-###### Art. 16a[^22] Nachführung des Anhangs
+###### Art. 16a[^23] Nachführung des Anhangs
 
 Das Eidgenössische Departement des Innern (EDI) führt den Anhang zu dieser Verordnung entsprechend dem aktuellen Stand der Wissenschaften nach.
 
@@ -230,5 +253,6 @@ Anzahl abzuziehender Tage: zwei.
 [^18]: SR 172.010
 [^19]: SR 172.010.442
 [^20]: SR 172.010.442
-[^21]: [AS 2020 1589]
-[^22]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^21]: Eingefügt durch Ziff. I der V vom 12. März 2021, in Kraft seit 18. März 2021 (AS 2021 144).
+[^22]: [AS 2020 1589]
+[^23]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
