@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.506"
 title: "Reglement betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande"
 lang: "de"
-version: "2012-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.506/versions/2408/show_as_json"
+version: "2021-03-19"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.506/versions/2867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19447"
 format: "lexwork"
 ---
@@ -13,19 +13,17 @@ format: "lexwork"
 
 Reglement<br>betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande
 
-vom 29.08.2012 (Stand 01.10.2012)
+vom 29.08.2012 (Stand 19.03.2021)
 
 Der Staatsrat des Kantons Wallis
 
-eingesehen das Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923;
+eingesehen Artikel 125 des Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS);
 
-eingesehen Artikel 26 der Interkantonalen Vereinbarung vom 7. Januar 2005 über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten;
+eingesehen die westschweizer Vereinbarung über Geldspiele (Convention romande sur les jeux d'argent, CORJA) vom 25. November 2019;
 
-eingesehen Artikel 10 Absatz 3 der "9<sup>e</sup> Convention relative à la Loterie Romande" vom 18. November 2005;
+eingesehen Artikel 34 des Ausführungsgesetzes zum Bundesgesetz über Geldspiele (AGBGS) vom.11 November 2020;
 
-eingesehen Artikel 7 Absatz 1 der Verordnung betreffend die Verteilung der Gewinne aus Lotterien vom 4. Juli 2001;
-
-auf Antrag des Präsidiums,
+auf Antrag des für die Volkwirtschaft zuständigen Departements, \*
 
 beschliesst:
 
@@ -160,9 +158,11 @@ CSW -
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 29.08.2012 | 01.10.2012 | Erlass | Erstfassung | - |
+| 10.03.2021 | 19.03.2021 | Ingress | geändert | RO/AGS 2021-029 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 29.08.2012 | 01.10.2012 | Erstfassung | - |
+| Ingress | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-029 |
