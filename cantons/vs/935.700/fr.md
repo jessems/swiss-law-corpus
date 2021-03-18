@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.700"
 title: "Reglement über den Sportfonds"
 lang: "fr"
-version: "2018-12-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.700/versions/2477/show_as_json"
+version: "2021-03-19"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.700/versions/2869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18678"
 format: "lexwork"
 ---
@@ -15,25 +15,19 @@ Règlement<br>sur le Fonds du sport
 
 (RFdS)
 
-du 26.03.2014 (état 01.12.2018)
+du 26.03.2014 (état 19.03.2021)
 
 Le Conseil d'Etat du canton du Valais
 
-vu l'article 57 alinéa 1 de la Constitution du canton du Valais du 8 mars 1907;
+vu l'article 57 alinéa 1 de la Constitution cantonale;
 
-vu l'article 5 de la loi fédérale sur les loteries et les paris professionnels du 8 juin 1923;
+vu l'article 125 de la loi fédérale sur les jeux d'argent du 29 septembre 2017 (LJAr);
 
-vu l'article 6a de la loi concernant l'exécution de la loi fédérale sur les loteries et paris professionnels du 11 novembre 1926;
+vu la Convention romande sur les jeux d'argent du 25 novembre 2019 (CORJA);
 
-vu la Convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice des loteries et des paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse du 7 janvier 2005;
+vu l'article 41 des statuts de la Loterie Romande du 23 septembre 2019;
 
-vu la loi d'adhésion à la Convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice des loteries et des paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse du 10 novembre 2005;
-
-vu l'article 42 des statuts de la Loterie Romande du 29 mai 2008;
-
-vu la 9<sup>e</sup> Convention de la Loterie Romande du 18 novembre 2005;
-
-sur la proposition du Département de la formation et de la sécurité, \*
+sur la proposition du département en charge de l'économie, \*
 
 ordonne:[^1]
 
@@ -1272,6 +1266,7 @@ RCV BO/Abl. 14/2014
 | 28.11.2018 | 01.12.2018 | Art. A8-1 al. 1 | modifié | RO/AGS 2018-073 |
 | 28.11.2018 | 01.12.2018 | Art. A8-1 al. 2 | modifié | RO/AGS 2018-073 |
 | 28.11.2018 | 01.12.2018 | Art. A8-1 al. 3 | introduit | RO/AGS 2018-073 |
+| 10.03.2021 | 19.03.2021 | Préambule | modifié | RO/AGS 2021-031 |
 
 # Tableau des modifications par disposition
 
@@ -1279,6 +1274,7 @@ RCV BO/Abl. 14/2014
 |---|---|---|---|---|
 | Acte législatif | 26.03.2014 | 01.01.2014 | première version | BO/Abl. 14/2014 |
 | Préambule | 28.11.2018 | 01.12.2018 | modifié | RO/AGS 2018-073 |
+| Préambule | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-031 |
 | Art. 1 al. 1 | 28.11.2018 | 01.12.2018 | modifié | RO/AGS 2018-073 |
 | Art. 1 al. 2 | 28.11.2018 | 01.12.2018 | modifié | RO/AGS 2018-073 |
 | Art. 1 al. 3 | 28.11.2018 | 01.12.2018 | modifié | RO/AGS 2018-073 |
