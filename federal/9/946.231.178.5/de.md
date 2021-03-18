@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Verordnung vom 28. März 2018 über Massnahmen gegenüber Venezuela"
 lang: "de"
-version: "2020-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20201127/de/xml/fedlex-data-admin-ch-eli-cc-2018-191-20201127-de-xml-1.xml"
+version: "2021-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20210319/de/xml/fedlex-data-admin-ch-eli-cc-2018-191-20210319-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Venezuela
 
-vom 28. März 2018 (Stand am 27. November 2020) (Stand am 27. November 2020)
+vom 28. März 2018 (Stand am 19. März 2021) (Stand am 19. März 2021)
 
 Der Schweizerische Bundesrat,
 
