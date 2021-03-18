@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.506"
 title: "Reglement betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande"
 lang: "fr"
-version: "2012-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.506/versions/2408/show_as_json"
+version: "2021-03-19"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.506/versions/2867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19447"
 format: "lexwork"
 ---
@@ -13,19 +13,17 @@ format: "lexwork"
 
 Règlement<br>concernant l’attribution annuelle des bénéfices résultant de la Loterie romande au fonds de secours du Conseil d’Etat
 
-du 29.08.2012 (état 01.10.2012)
+du 29.08.2012 (état 19.03.2021)
 
 Le Conseil d'Etat du canton du Valais
 
-vu la loi fédérale sur les loteries et les paris professionnels du 8 juin 1923;
+vu l'article 125 de la loi fédérale sur les jeux d'argent du 29 septembre 2017 (LJAr);
 
-vu l’article 26 de la Convention intercantonale du 7 janvier 2005 sur la surveillance, l’autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l’ensemble de la Suisse;
+vu l’article 8 de la Convention romande sur les jeux d'argent du 25 novembre 2019 (CORJA);
 
-vu l’article 10 alinéa 3 de la 9<sup>e</sup> Convention relative à la Loterie romande du 18 novembre 2005;
+vu l'article 34 de la loi d'application de la loi fédérale sur les jeux d'argent du 11 novembre 2020 (LALJAr);
 
-vu l’article 7 alinéa 1 de l’ordonnance concernant l’attribution des bénéfices résultant des loteries du 4 juillet 2001;
-
-sur la proposition de la Présidence,
+sur la proposition du département en charge de l'économie, \*
 
 arrête:
 
@@ -160,9 +158,11 @@ RCV -
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 29.08.2012 | 01.10.2012 | Acte législatif | première version | - |
+| 10.03.2021 | 19.03.2021 | Préambule | modifié | RO/AGS 2021-029 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 29.08.2012 | 01.10.2012 | première version | - |
+| Préambule | 10.03.2021 | 19.03.2021 | modifié | RO/AGS 2021-029 |
