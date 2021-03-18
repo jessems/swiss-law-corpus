@@ -3,326 +3,166 @@ jurisdiction: "VS"
 number: "935.506"
 title: "Reglement betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande"
 lang: "de"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/99394/de"
+version: "2021-03-19"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.506/versions/2867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19447"
-format: "pdf"
+format: "lexwork"
 ---
 
 935.506
 
-Reglement
-betreffend die jährliche Verteilung der dem
-Hilfsfonds des Staatsrates zugeteilten
-Gewinne der Loterie Romande
-vom 29.08.2012 (Stand 01.10.2012)
+Reglement<br>betreffend die jährliche Verteilung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande
+
+vom 29.08.2012 (Stand 19.03.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen das Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923;
-eingesehen Artikel 26 der Interkantonalen Vereinbarung vom 7. Januar
-2005 über die Aufsicht sowie die Bewilligung und Ertragsverwendung von
-interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten;
-eingesehen Artikel 10 Absatz 3 der "9e Convention relative à la Loterie Romande" vom 18. November 2005;
-eingesehen Artikel 7 Absatz 1 der Verordnung betreffend die Verteilung der
-Gewinne aus Lotterien vom 4. Juli 2001;
-auf Antrag des Präsidiums,
+
+eingesehen Artikel 125 des Bundesgesetzes über Geldspiele vom 29. September 2017 (BGS);
+
+eingesehen die westschweizer Vereinbarung über Geldspiele (Convention romande sur les jeux d'argent, CORJA) vom 25. November 2019;
+
+eingesehen Artikel 34 des Ausführungsgesetzes zum Bundesgesetz über Geldspiele (AGBGS) vom.11 November 2020;
+
+auf Antrag des für die Volkwirtschaft zuständigen Departements, \*
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Das vorliegende Reglement regelt die Verwendung der dem Hilfsfonds
-des Staatsrates zugeteilten Gewinne der Loterie Romande.
-1
+<sup>1</sup> Das vorliegende Reglement regelt die Verwendung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande.
 
-Art. 2
+###### Art. 2 Verteilung der Gewinne
 
-Verteilung der Gewinne
+<sup>1</sup> Die dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande werden an gemeinnützige Institutionen oder Projekte verteilt.
 
-Die dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande werden an gemeinnützige Institutionen oder Projekte verteilt.
-1
+<sup>2</sup> Sie dürfen ausschliesslich der Ermöglichung oder Erleichterung gemeinnütziger Tätigkeiten dienen.
 
-Sie dürfen ausschliesslich der Ermöglichung oder Erleichterung gemeinnütziger Tätigkeiten dienen.
-2
+<sup>3</sup> Sie dürfen nicht zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen verwendet werden.
 
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Gemeinnützige Institutionen, gemeinnützige Projekte
 
-1
+<sup>1</sup> Als gemeinnützig gelten nicht gewinnorientierte Institutionen, die, ohne einen Meinungs-, Ideologie- und Glaubenszwang auszuüben, dem Gemeinwohl dienen.
 
-935.506
-Sie dürfen nicht zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen verwendet werden.
-3
+<sup>2</sup> Als gemeinnützig gelten Projekte, die einen sozialen Zweck erfüllen und geeignet sind, die Lebensbedingungen der gesamten oder eines Teils der Bevölkerung zu verbessern, sowie Tätigkeiten, die im Dienste des Gemeinwohls das gesellschaftliche Leben, die Bildung, das kulturelle Leben oder die wissenschaftliche Forschung fördern sollen.
 
-Art. 3
+# 2 Vollzugsorgane
 
-Gemeinnützige Institutionen, gemeinnützige Projekte
+###### Art. 4 Staatsrat
 
-Als gemeinnützig gelten nicht gewinnorientierte Institutionen, die, ohne
-einen Meinungs-, Ideologie- und Glaubenszwang auszuüben, dem Gemeinwohl dienen.
-1
+<sup>1</sup> Der Staatsrat hat folgende Befugnisse:
 
-Als gemeinnützig gelten Projekte, die einen sozialen Zweck erfüllen und
-geeignet sind, die Lebensbedingungen der gesamten oder eines Teils der
-Bevölkerung zu verbessern, sowie Tätigkeiten, die im Dienste des Gemeinwohls das gesellschaftliche Leben, die Bildung, das kulturelle Leben oder
-die wissenschaftliche Forschung fördern sollen.
-2
+- a) er überträgt dem Staatskanzler die Kompetenz zur Unterbreitung von Vorschlägen zur Aufteilung des Betrags aus dem Hilfsfonds des Staatsrates;
+- b) er prüft die vom Staatskanzler unterbreiteten Vorschläge zur Aufteilung des Betrags aus dem Hilfsfonds des Staatsrates.
 
-2 Vollzugsorgane
-Art. 4
-1
+###### Art. 5 Staatskanzler
 
-Der Staatsrat hat folgende Befugnisse:
+<sup>1</sup> Der Staatskanzler hat folgende Befugnisse:
 
-a)
+- a) er prüft die an den Staatsrat, an die Departementsvorsteher oder an den Staatskanzler gerichteten Spendengesuche;
+- b) er unterbreitet dem Staatsrat Vorschläge zur Aufteilung hinsichtlich der genannten Gesuche;
+- c) er überprüft die Verwendung der gewährten Spenden;
+- d) er erstattet dem Staatsrat jährlich Bericht.
 
-b)
+###### Art. 6 Finanzverwaltung
 
-er überträgt dem Staatskanzler die Kompetenz zur Unterbreitung von
-Vorschlägen zur Aufteilung des Betrags aus dem Hilfsfonds des
-Staatsrates;
-er prüft die vom Staatskanzler unterbreiteten Vorschläge zur Aufteilung des Betrags aus dem Hilfsfonds des Staatsrates.
+<sup>1</sup> Der Hilfsfonds des Staatsrates befindet sich auf einem von der Kantonalen Finanzverwaltung geführten Spezialkonto.
 
-Art. 5
-1
+# 3 Spendengesuche
 
-Staatsrat
+###### Art. 7 Grundsätze
 
-Staatskanzler
+<sup>1</sup> Die Spendengesuche sind schriftlich an den Staatsrat zu richten.
 
-Der Staatskanzler hat folgende Befugnisse:
+<sup>2</sup> Ihnen sind sachdienliche Unterlagen beizulegen, namentlich:
 
-a)
-b)
-c)
-d)
+- a) die Statuten;
+- b) der Tätigkeitsbericht des Vorjahres;
+- c) der von einem externen Organ geprüfte Finanzbericht;
+- d) die Bilanz und die Betriebsrechnung;
+- e) das Budget und das Tätigkeitsprogramm des Folgejahres.
 
-er prüft die an den Staatsrat, an die Departementsvorsteher oder an
-den Staatskanzler gerichteten Spendengesuche;
-er unterbreitet dem Staatsrat Vorschläge zur Aufteilung hinsichtlich
-der genannten Gesuche;
-er überprüft die Verwendung der gewährten Spenden;
-er erstattet dem Staatsrat jährlich Bericht.
+<sup>3</sup> Wenn sie direkt für ein gemeinnütziges Projekt bestimmt sind, müssen ihnen weitere sachdienliche Unterlagen beigelegt werden, namentlich:
 
-Art. 6
+- a) das Planungs- und Umsetzungskonzept des Projekts;
+- b) die Finanzierung des Projekts;
+- c) die Beschreibung der Dringlichkeit des Projekts.
 
-Finanzverwaltung
+<sup>4</sup> Der Staatskanzler kann jederzeit zusätzliche Informationen einverlangen.
 
-Der Hilfsfonds des Staatsrates befindet sich auf einem von der Kantonalen Finanzverwaltung geführten Spezialkonto.
-1
+<sup>5</sup> Es besteht kein Anspruch auf eine Spende.
 
-2
+<sup>6</sup> Im Rahmen des Möglichen sollte der Staatsrat seine Mittel den Direktbegünstigten gewähren.
 
-935.506
-3 Spendengesuche
-Art. 7
+###### Art. 8 Unzulässige Gesuche
 
-Grundsätze
+<sup>1</sup> Auf Spendengesuche mit folgender Bestimmung wird nicht eingetreten:
 
-1
+- a) Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen;
+- b) Deckung der Betriebskosten einer Institution;
+- c) Defizitgarantie oder -deckung;
+- d) Aktivität mit einem ausgeprägten politischen oder konfessionellen Charakter oder einem privaten Gewinnzweck;
+- e) Institution ohne Rechtspersönlichkeit;
+- f) Institution, welche die bestimmungsgemässe Verwendung der Spenden für ein früheres Projekt nicht ausreichend belegen konnte;
+- g) Institution, die im laufenden Jahr bereits Spenden erhalten hat oder für die ein weiteres Gesuch hängig ist.
 
-Die Spendengesuche sind schriftlich an den Staatsrat zu richten.
+###### Art. 9 Fristen
 
-2
+<sup>1</sup> Der Staatskanzler nimmt halbjährlich Verteilungen vor. Die Fristen für die Einreichung der Spendengesuche sind auf Ende Mai und Ende November festgelegt.
 
-Ihnen sind sachdienliche Unterlagen beizulegen, namentlich:
+<sup>2</sup> Spendengesuche, die vor Ablauf der Fristen nicht vollständig eingereicht wurden, werden erst im Verlauf des darauf folgenden Halbjahres behandelt.
 
-a)
-b)
-c)
-d)
-e)
+###### Art. 10 Erneuerung eines Gesuchs
 
-die Statuten;
-der Tätigkeitsbericht des Vorjahres;
-der von einem externen Organ geprüfte Finanzbericht;
-die Bilanz und die Betriebsrechnung;
-das Budget und das Tätigkeitsprogramm des Folgejahres.
+<sup>1</sup> Im Falle eines Gesuchs um Erneuerung einer Spende für dasselbe Projekt unterbreitet der Begünstigte dem Staatskanzler einen Bericht über die Umsetzung und den Fortschritt des dank des Hilfsfonds des Staatsrates realisierten Projekts.
 
-Wenn sie direkt für ein gemeinnütziges Projekt bestimmt sind, müssen ihnen weitere sachdienliche Unterlagen beigelegt werden, namentlich:
-3
+###### Art. 11 Zulässigkeitskriterien für Spendengesuche
 
-a)
-b)
-c)
+<sup>1</sup> Für Spendengesuche gelten folgende Zulässigkeitskriterien:
 
-das Planungs- und Umsetzungskonzept des Projekts;
-die Finanzierung des Projekts;
-die Beschreibung der Dringlichkeit des Projekts.
+- a) Deckung eines prioritären gemeinnützigen Bedarfs;
+- b) direkte Auswirkung für eine bedeutende Anzahl Personen;
+- c) Nutzung eines Maximums an ehrenamtlicher Tätigkeit auf allen Ebenen der gemeinnützigen Institution;
+- d) mindestens 50 Prozent andere Einkommensquellen als jene aus dem Hilfsfonds des Staatsrates;
+- e) Einreichung eines vollständigen und transparenten Dossiers sowohl in finanzieller Hinsicht als auch in Sachen Präsentation der gemeinnützigen Institution.
 
-4
+<sup>2</sup> Die Spendengesuche zertifizierter gemeinnütziger Institutionen werden prioritär behandelt.
 
-Der Staatskanzler kann jederzeit zusätzliche Informationen einverlangen.
+###### Art. 12 Unterbreitung der Vorschläge
 
-5
+<sup>1</sup> Sobald der Staatskanzler die Prüfung der zulässigen Gesuche abgeschlossen hat, unterbreitet er die Projekte, die er dem Staatsrat vorzuschlagen gedenkt, der Kantonalen Finanzverwaltung zur Stellungnahme.
 
-Es besteht kein Anspruch auf eine Spende.
+###### Art. 13 Entscheid
 
-Im Rahmen des Möglichen sollte der Staatsrat seine Mittel den Direktbegünstigten gewähren.
-6
+<sup>1</sup> Der Staatsrat fällt die Gewährungsentscheide. Die Entscheide des Staatsrates sind endgültig.
 
-Art. 8
-1
+###### Art. 14 Kontrolle
 
-Unzulässige Gesuche
+<sup>1</sup> Der Staatskanzler kann jederzeit von sich aus oder auf Begehren des Staatsrates eine Kontrolle oder eine Beurteilung der Tätigkeiten der Institution im Rahmen der aus dem Hilfsfonds des Staatsrates mitfinanzierten Projekte durchführen.
 
-Auf Spendengesuche mit folgender Bestimmung wird nicht eingetreten:
+###### Art. 15 Öffentlichkeitsarbeit
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> Bei jeder vom Begünstigten einer Spende aus dem Hilfsfonds des Staatsrates lancierten Veröffentlichung, Informations- und Kommunikationskampagne in der Öffentlichkeit oder in den Medien ist die Unterstützung des Kantons zu erwähnen.
 
-Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen;
-Deckung der Betriebskosten einer Institution;
-Defizitgarantie oder -deckung;
-Aktivität mit einem ausgeprägten politischen oder konfessionellen
-Charakter oder einem privaten Gewinnzweck;
-Institution ohne Rechtspersönlichkeit;
-Institution, welche die bestimmungsgemässe Verwendung der Spenden für ein früheres Projekt nicht ausreichend belegen konnte;
-Institution, die im laufenden Jahr bereits Spenden erhalten hat oder
-für die ein weiteres Gesuch hängig ist.
+###### Art. 16 Spendenmonitoring und jährlicher Bericht an den Staatsrat
 
-3
+<sup>1</sup> Der Staatskanzler überwacht die Verwendung der Spenden. Er verlangt bei den Begünstigten alle nützlichen Informationen ein.
 
-935.506
-Art. 9
+<sup>2</sup> Der Staatskanzler unterbreitet dem Staatsrat jährlich einen Bericht über die Verwendung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne der Loterie Romande.
 
-Fristen
+CSW -
 
-Der Staatskanzler nimmt halbjährlich Verteilungen vor. Die Fristen für die
-Einreichung der Spendengesuche sind auf Ende Mai und Ende November
-festgelegt.
-1
+# Änderungstabelle - Nach Beschluss
 
-Spendengesuche, die vor Ablauf der Fristen nicht vollständig eingereicht
-wurden, werden erst im Verlauf des darauf folgenden Halbjahres behandelt.
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 29.08.2012 | 01.10.2012 | Erlass | Erstfassung | - |
+| 10.03.2021 | 19.03.2021 | Ingress | geändert | RO/AGS 2021-029 |
 
-Art. 10
+# Änderungstabelle - Nach Artikel
 
-Erneuerung eines Gesuchs
-
-Im Falle eines Gesuchs um Erneuerung einer Spende für dasselbe
-Projekt unterbreitet der Begünstigte dem Staatskanzler einen Bericht über
-die Umsetzung und den Fortschritt des dank des Hilfsfonds des Staatsrates
-realisierten Projekts.
-1
-
-Art. 11
-1
-
-Zulässigkeitskriterien für Spendengesuche
-
-Für Spendengesuche gelten folgende Zulässigkeitskriterien:
-
-a)
-b)
-c)
-d)
-e)
-
-Deckung eines prioritären gemeinnützigen Bedarfs;
-direkte Auswirkung für eine bedeutende Anzahl Personen;
-Nutzung eines Maximums an ehrenamtlicher Tätigkeit auf allen Ebenen der gemeinnützigen Institution;
-mindestens 50 Prozent andere Einkommensquellen als jene aus dem
-Hilfsfonds des Staatsrates;
-Einreichung eines vollständigen und transparenten Dossiers sowohl in
-finanzieller Hinsicht als auch in Sachen Präsentation der gemeinnützigen Institution.
-
-Die Spendengesuche zertifizierter gemeinnütziger Institutionen werden
-prioritär behandelt.
-2
-
-Art. 12
-
-Unterbreitung der Vorschläge
-
-Sobald der Staatskanzler die Prüfung der zulässigen Gesuche abgeschlossen hat, unterbreitet er die Projekte, die er dem Staatsrat vorzuschlagen gedenkt, der Kantonalen Finanzverwaltung zur Stellungnahme.
-1
-
-Art. 13
-
-Entscheid
-
-Der Staatsrat fällt die Gewährungsentscheide. Die Entscheide des Staatsrates sind endgültig.
-1
-
-4
-
-935.506
-Art. 14
-
-Kontrolle
-
-Der Staatskanzler kann jederzeit von sich aus oder auf Begehren des
-Staatsrates eine Kontrolle oder eine Beurteilung der Tätigkeiten der Institution im Rahmen der aus dem Hilfsfonds des Staatsrates mitfinanzierten
-Projekte durchführen.
-1
-
-Art. 15
-
-Öffentlichkeitsarbeit
-
-Bei jeder vom Begünstigten einer Spende aus dem Hilfsfonds des Staatsrates lancierten Veröffentlichung, Informations- und Kommunikationskampagne in der Öffentlichkeit oder in den Medien ist die Unterstützung des
-Kantons zu erwähnen.
-1
-
-Art. 16
-
-Spendenmonitoring und jährlicher Bericht an den Staatsrat
-
-Der Staatskanzler überwacht die Verwendung der Spenden. Er verlangt
-bei den Begünstigten alle nützlichen Informationen ein.
-1
-
-Der Staatskanzler unterbreitet dem Staatsrat jährlich einen Bericht über
-die Verwendung der dem Hilfsfonds des Staatsrates zugeteilten Gewinne
-der Loterie Romande.
-2
-
-5
-
-935.506
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-29.08.2012
-
-6
-
-Inkrafttreten
-01.10.2012
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-Quelle Publikation
--
-
-935.506
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-
-Beschluss
-29.08.2012
-
-Inkrafttreten
-01.10.2012
-
-Änderung
-Erstfassung
-
-Quelle Publikation
--
-
-7
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 29.08.2012 | 01.10.2012 | Erstfassung | - |
+| Ingress | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-029 |
