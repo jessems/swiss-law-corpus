@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.520"
 title: "Verordnung betreffend die Verteilung des Anteils der Spielerträge aus dem Betrieb von Spielbanken"
 lang: "de"
-version: "2003-05-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/935.520/versions/2247/show_as_json"
+version: "2021-03-19"
+source: "https://lex.vs.ch/api/fr/texts_of_law/935.520/versions/2868/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19290"
 format: "lexwork"
 ---
@@ -13,31 +13,37 @@ format: "lexwork"
 
 Verordnung<br>betreffend die Verteilung des Anteils der Spielerträge aus dem Betrieb von Spielbanken
 
-vom 16.04.2003 (Stand 01.05.2003)
+vom 16.04.2003 (Stand 19.03.2021)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen Artikel 57 der Kantonsverfassung;
 
-eingesehen Artikel 3 des Ausführungsgesetzes zum Bundesgesetz über Glücksspiele und Spielbanken vom 6. Februar 2001;
+eingesehen das Bundesgestetz über Geldspiele vom 29. September 2017 (BGS);
 
-auf Antrag des Departementes für Volkswirtschaft, Institutionen und Sicherheit,
+eingesehen das Ausführungsgesetz zum Bundesgesetz über Geldspiele vom 11. November 2020 (AGBGS);
+
+auf Antrag des für die Volkswirtschaft zuständigen Departementes, \*
 
 verordnet:
 
 ###### Art. 1 Ernennung, Zusammensetzung und Aufgabe des Verteilorgans
 
-<sup>1</sup> Der Staatsrat ernennt eine Delegation, bestehend aus sieben von der Kantonsverwaltung unabhängigen Mitgliedern, welches mit der Verteilung der aus dem Betrieb von Spielbanken resultierenden Spielerträgen beauftragt ist (nachstehend: Delegation).
+<sup>1</sup> Der Staatsrat ernennt ein Verteilorgan (nachstehend: Delegation), bestehend aus sieben Mitgliedern und unabhängig von der Kantonsverwaltung. \*
 
 <sup>2</sup> Bei der Ernennung der Delegationsmitglieder ist eine ausgewogene regionale Vertretung zu gewährleisten.
 
 <sup>3</sup> Der Staatsrat kann das Verteilorgan betreffend die Verteilung der Erträge aus Lotterien mit der Verteilung der aus dem Betrieb von Spielbanken resultierenden Spielerträge beauftragen.
 
+###### Art. 1a \* Aufgabe der Delegation
+
+<sup>1</sup> Die Delegation ist zuständig für der Verteilung der aus dem Betrieb von Spielbanken resultierenden Spielerträgen.
+
 ###### Art. 2 Organisation der Delegation
 
 <sup>1</sup> Der Staatsrat ernennt den Präsidenten der Delegation. Im übrigen organisiert sich die Delegation selber.
 
-<sup>2</sup> Die Amtsdauer der Delegationsmitglieder beträgt höchstens zwölf Jahre.
+<sup>2</sup> Die Amtsdauer der Delegationsmitglieder beträgt höchstens 12 Jahre oder im Alter von 70 Jahren. \*
 
 <sup>3</sup> Jedes Mitglied kann schriftlich auf das Ende eines Kalenderjahres seine Demission einreichen.
 
@@ -57,9 +63,9 @@ verordnet:
 
 ###### Art. 5 Entscheidkompetenzen
 
-<sup>1</sup> Das Verteilorgan besitzt freies Ermessen.
+<sup>1</sup> Das Verteilorgan besitzt freies Beiträge. \*
 
-<sup>2</sup> Es besteht kein Rechtsanspruch auf Zusprechung eines Beitrages der Delegation.
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Zusprechung eines Beitrages der Delegation. \*
 
 <sup>3</sup> Die durch den Staatsrat genehmigten Entscheide der Delegation sind endgültig und mit keinem Rechtsmittel anfechtbar.
 
@@ -79,7 +85,7 @@ verordnet:
 - b) deren Tätigkeit den lokalen Rahmen übersteigt, jedoch innerhalb der Grenzen des Kantons verbleibt;
 - c) welche keinen privaten gewinnbringenden Zweck verfolgen und keinen überwiegenden politischen oder religiösen Charakter aufweisen.
 
-<sup>2</sup> Der Anteil der Spielerträge aus dem Betrieb von Spielbanken kann nicht zur Erfüllung öffentlich-rechtlicher Verpflichtungen von Gemeinwesen verwendet werden (Art. 5 BGLW).
+<sup>2</sup> Der Anteil der Spielerträge aus dem Betrieb von Spielbanken kann nicht zur Erfüllung öffentlich-rechtlicher Verpflichtungen von Gemeinwesen verwendet werden (Art. 31 Abs. 3 AGBGS). \*
 
 <sup>3</sup> Unter Einhaltung einschränkender Bedingungen können Beiträge gewährt werden an:
 
@@ -87,7 +93,7 @@ verordnet:
 - b) Freizeitbeschäftigungen (mit Ausnahme von Behinderten);
 - c) private Personen oder Vereinigungen, welche einen wohltätigen oder einen im öffentlichen Interesse liegenden Zweck verfolgen;
 - d) Ausbildung im sozialen und kulturellen Bereich;
-- e) Publikationen (Bücher, CD usw.) von kantonalem Interesse;
+- e) \* Publikationen von kantonalem Interesse;
 - f) Bauten, Renovationen von Gütern mit sozialem und kulturellem Interesse;
 - g) Deckung von Löhnen, Sozialabgaben oder Defizite von Organisationen ohne gewinnbringenden Zweck;
 - h) neues Gesuch innerhalb desselben Kalenderjahres.
@@ -102,11 +108,11 @@ verordnet:
 
 ###### Art. 9 Aufsicht und Genehmigung durch den Staatsrat
 
-<sup>1</sup> Die Organisations-, Entschädigungs- und Verteilprinzipien, die Jahresrechnungen, der Geschäftsbericht sowie die Entscheide der Delegation unterliegen der Genehmigung durch den Staatsrat.
+<sup>1</sup> Die Organisations-, Entschädigungs- und Verteilprinzipien, die Jahresrechnungen sowie die Entscheide der Delegation unterliegen der Genehmigung durch den Staatsrat. \*
 
 <sup>2</sup> Die Delegation hat dem zuständigen Departement jedes Jahr am 30. April den schriftlichen Tätigkeits- und Kontrollbericht über das vergangene Geschäftsjahr abzuliefern.
 
-<sup>3</sup> Das kantonale Finanzinspektorat überprüft jährlich die Rechnungen der Delegation (Bilanz, Gewinn- und Verlustrechnung).
+<sup>3</sup> Das kantonale Finanzinspektorat überprüft die Rechnungen der Delegation (Bilanz, Gewinn- und Verlustrechnung). \*
 
 ###### Art. 10 Inkrafttreten
 
@@ -119,9 +125,29 @@ CSW RO/AGS 2003 f 122 | d 131
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 16.04.2003 | 01.05.2003 | Erlass | Erstfassung | RO/AGS 2003 f 122 \| d 131 |
+| 10.03.2021 | 19.03.2021 | Ingress | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 1 Abs. 1 | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 1a | eingefügt | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 2 Abs. 2 | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 5 Abs. 1 | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 5 Abs. 2 | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 7 Abs. 2 | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 7 Abs. 3, e) | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 9 Abs. 1 | geändert | RO/AGS 2021-030 |
+| 10.03.2021 | 19.03.2021 | Art. 9 Abs. 3 | geändert | RO/AGS 2021-030 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 16.04.2003 | 01.05.2003 | Erstfassung | RO/AGS 2003 f 122 \| d 131 |
+| Ingress | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 1 Abs. 1 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 1a | 10.03.2021 | 19.03.2021 | eingefügt | RO/AGS 2021-030 |
+| Art. 2 Abs. 2 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 5 Abs. 1 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 5 Abs. 2 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 7 Abs. 2 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 7 Abs. 3, e) | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 9 Abs. 1 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
+| Art. 9 Abs. 3 | 10.03.2021 | 19.03.2021 | geändert | RO/AGS 2021-030 |
