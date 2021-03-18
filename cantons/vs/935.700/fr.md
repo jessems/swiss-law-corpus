@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.700"
 title: "Reglement über den Sportfonds"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/94056/fr"
+version: "2021-03-19"
+source: "https://www.lexfind.ch/tolv/200651/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18678"
 format: "pdf"
 ---
@@ -14,21 +14,16 @@ format: "pdf"
 Règlement
 sur le Fonds du sport
 (RFdS)
-du 26.03.2014 (état 01.12.2018)
+du 26.03.2014 (état 19.03.2021)
 
 Le Conseil d'Etat du canton du Valais
-vu l'article 57 alinéa 1 de la Constitution du canton du Valais du 8 mars
-1907;
-vu l'article 5 de la loi fédérale sur les loteries et les paris professionnels du
-8 juin 1923;
-vu l'article 6a de la loi concernant l'exécution de la loi fédérale sur les loteries et paris professionnels du 11 novembre 1926;
-vu la Convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice des loteries et des paris exploités sur le plan intercantonal
-ou sur l'ensemble de la Suisse du 7 janvier 2005;
-vu la loi d'adhésion à la Convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice des loteries et des paris exploités sur
-le plan intercantonal ou sur l'ensemble de la Suisse du 10 novembre 2005;
-vu l'article 42 des statuts de la Loterie Romande du 29 mai 2008;
-vu la 9e Convention de la Loterie Romande du 18 novembre 2005;
-sur la proposition du Département de la formation et de la sécurité, *
+vu l'article 57 alinéa 1 de la Constitution cantonale;
+vu l'article 125 de la loi fédérale sur les jeux d'argent du 29 septembre 2017
+(LJAr);
+vu la Convention romande sur les jeux d'argent du 25 novembre 2019
+(CORJA);
+vu l'article 41 des statuts de la Loterie Romande du 23 septembre 2019;
+sur la proposition du département en charge de l'économie, *
 ordonne: 1)
 
 1 Dispositions générales
@@ -40,6 +35,13 @@ Le présent règlement fixe l'organisation, les compétences et le fonctionnemen
 que la gestion administrative du Fonds du sport. *
 1
 
+Il règle également la répartition et l'utilisation de la part du bénéfice attribuée pour le sport par la Loterie romande au canton du Valais et des
+autres ressources du Fonds du sport. *
+2
+
+Les secteurs du sport handicap soutenus par le Fonds du sport sont définis de concert avec la Délégation valaisanne à la Loterie romande. *
+3
+
 1)
 
 Dans le présent règlement, toute désignation de personne, de statut ou de fonction
@@ -49,13 +51,6 @@ vise indifféremment l'homme ou la femme.
 1
 
 935.700
-Il règle également la répartition et l'utilisation de la part du bénéfice attribuée pour le sport par la Loterie romande au canton du Valais et des
-autres ressources du Fonds du sport. *
-2
-
-Les secteurs du sport handicap soutenus par le Fonds du sport sont définis de concert avec la Délégation valaisanne à la Loterie romande. *
-3
-
 Art. 2
 
 Principes
@@ -111,9 +106,6 @@ cantons. *
 Les bénéficiaires doivent être soit domiciliés, soit avoir leur siège en Va lais.
 13
 
-2
-
-935.700
 Art. 3
 
 Financement du Fonds du sport *
@@ -128,8 +120,12 @@ Il est alimenté annuellement par:
 
 a)
 
+2
+
 la part du bénéfice attribuée pour le sport par la Loterie Romande au
 canton du Valais;
+
+935.700
 b)
 les intérêts de la fortune du Fonds;
 c)
@@ -169,9 +165,6 @@ La présidence de la commission est assumée par le chef de l'Office du
 sport. *
 3
 
-3
-
-935.700
 Les membres de la commission sont soumis aux mêmes règles que les
 commissions cantonales, notamment en ce qui concerne les indemnités
 versées par le Fonds du sport. *
@@ -181,6 +174,9 @@ La durée du mandat est limitée à douze ans, sauf si la qualité de membre
 est liée à une fonction au sein de l'Etat. *
 5
 
+3
+
+935.700
 Art. 6
 1
 
@@ -220,11 +216,8 @@ Les dispositions concernant la récusation de la loi sur la procédure et la jur
 
 5
 
-4
-
 Les membres sont tenus au secret de fonction.
 
-935.700
 La commission établit chaque année, à l'intention du Conseil d'Etat, un
 rapport d'activité comprenant notamment la liste des bénéficiaires, la nature des réalisations soutenues ainsi que les comptes approuvés.
 6
@@ -233,6 +226,9 @@ Les frais liés à la gestion administrative, effectuée par l'Office du sport,
 sont prélevés sur le Fonds du sport. *
 7
 
+4
+
+935.700
 3 Modalités d'attribution
 Art. 8
 
@@ -268,9 +264,6 @@ Des aides annuelles peuvent être accordées aux Associations/Fédérations cant
 10. *
 1
 
-5
-
-935.700
 Toute nouvelle Association/Fédération peut adresser à la commission une
 demande d’aide accompagnée d’une description de l’Association/Fédération, de ses statuts, du procès-verbal de sa séance constitutive, de la liste
 des membres de son comité cantonal et d’un budget prévisionnel pour la
@@ -282,6 +275,9 @@ Pour les sports où il n'existe qu'un seul club/société dans le canton, le car
 remplit les conditions cumulatives fixées à l'article 10. *
 3
 
+5
+
+935.700
 Une seule Association/Fédération cantonale peut être reconnue par sport
 sur le territoire cantonal. *
 4
@@ -324,9 +320,6 @@ l’Association/Fédération cantonale notamment à ses clubs/sociétés, à
 ses réserves, à ses amortissements, à ses divers fonds et à d’autres
 groupements sportifs ou sociétés tierces ne sont pas considérées
 comme dépenses de fonctionnement ordinaire admises.
-6
-
-935.700
 Pour toute nouvelle Association/Fédération cantonale, le socle forfaitaire
 est déterminé par la commission par analogie aux forfaits attribués aux
 autres Associations/Fédérations cantonales. *
@@ -340,6 +333,9 @@ Tout bénéficiaire doit notamment fournir, dans les délais impartis, un rappor
 et contenant les comptes annuels, les effectifs détaillés de ses clubs/sociétés ainsi que toute autre information utile exigée par la commission. *
 1
 
+6
+
+935.700
 Les aides annuelles allouées par la commission doivent être utilisées
 dans leur totalité. *
 2
@@ -381,9 +377,6 @@ Les montants de l’aide sont fixés dans l’annexe 2 faisant partie intégrant
 du présent règlement. *
 4
 
-7
-
-935.700
 3.1.2 Aides annuelles aux groupements à caractère sportif *
 Art. 14
 
@@ -395,6 +388,9 @@ Des aides annuelles forfaitaires peuvent être accordées à des groupements à 
 Tout nouveau groupement à caractère sportif peut adresser à la commission une demande d’aide accompagnée de ses statuts. *
 2
 
+7
+
+935.700
 Art. 15
 
 Condition
@@ -431,11 +427,8 @@ dans leur totalité. *
 
 3
 
-8
-
 La commission peut procéder à des contrôles auprès des bénéficiaires. *
 
-935.700
 3.2 Aides ponctuelles *
 Art. 18
 
@@ -449,6 +442,9 @@ b) * clubs/sociétés sportifs membres d’une Association/Fédération cantonal
 c) * communes et collectivités publiques;
 d) * organisateurs de compétitions sportives, aux organisateurs de
 courses et de tournois juniors, de courses populaires et de manifestations promouvant le sport pour tous;
+8
+
+935.700
 e) * sportifs remplissant les conditions relatives à l’octroi de bourses
 fixées à l’article 22;
 f) * groupements à caractère sportif;
@@ -478,10 +474,6 @@ b)
 justifier un besoin reconnu et avéré;
 c) * mettre à disposition des infrastructures/installations à un tarif préférentiel pour notamment les cours, camps J+S organisés par l’Office
 du sport et les Associations/Fédérations cantonales, les clubs/sociétés, les écoles, et pour tout organisme à vocation sportive.
-
-9
-
-935.700
 4
 
 Aucune aide n'est attribuée pour: *
@@ -500,6 +492,10 @@ les voies d'accès,
 les installations destinées au public,
 5. * les véhicules et les machines d'entretien,
 6. * les aires non aménagées pour la pratique de l’activité sportive;
+
+9
+
+935.700
 d) * les remontées mécaniques, la construction et l'éclairage d'une piste
 de ski.
 Le requérant doit adresser à la commission, avant le début des travaux,
@@ -528,9 +524,6 @@ Le requérant doit, avant tout achat, adresser à la commission une demande d’
 Les conditions d'octroi et les montants de cette aide sont fixés dans l'annexe 4 faisant partie intégrante du présent règlement. *
 4
 
-10
-
-935.700
 Art. 21
 1
 
@@ -548,6 +541,10 @@ c) * les courses populaires réunissant plus de 300 participants (au départ
 de la course) et faisant l’objet d’un classement officiel;
 d) * les manifestations promouvant le sport pour tous réunissant plus de
 2’500 participants.
+
+10
+
+935.700
 Les activités sportives d’exhibition et de démonstration, les
 séminaires/conférences sportifs et les organisations qui redistribuent une
 partie prépondérante de leurs bénéfices ne reçoivent aucune aide. *
@@ -586,9 +583,6 @@ doit soutenir activement la promotion de la relève sportive cantonale, selon
 les modalités à déterminer par la commission. *
 7
 
-11
-
-935.700
 L'organisateur doit, avant la compétition/manifestation, adresser à la commission une demande d’aide accompagnée du budget, du descriptif de la
 compétition/manifestation comprenant la mise en valeur des bénévoles et,
 cas échéant, le programme détaillé de l’activité jeunesse. *
@@ -598,6 +592,9 @@ Les conditions d'octroi, les dépenses admises et les montants de cette
 aide sont fixés dans l’annexe 5 faisant partie intégrante du présent règlement. *
 9
 
+11
+
+935.700
 Art. 22
 
 Bourses sportives *
@@ -635,9 +632,6 @@ base des dépenses admises. L’aide ne peut pas être supérieure aux 2/3 du
 découvert. *
 5
 
-12
-
-935.700
 Pour les sports au programme des Jeux Olympiques, la bourse sportive
 peut être obtenue deux fois au maximum sur la durée d’une olympiade
 (quatre années), à savoir, une bourse pour la saison préolympique et une
@@ -649,6 +643,9 @@ non prévus au programme des Jeux Olympiques, la bourse sportive peut
 être obtenue deux fois au maximum sur une durée de quatre ans. *
 7
 
+12
+
+935.700
 Art. 23 *
 
 …
@@ -696,16 +693,15 @@ Le Fonds du sport peut soutenir la création et l'exploitation d'une plateforme 
 
 a) * une carte interactive des principales infrastructures et installations
 sportives;
-
-13
-
-935.700
 b) * des renseignements nécessaires aux différents partenaires (Associations/Fédérations cantonales, organisateurs de manifestations,
 clubs/sociétés, bénévoles, communes et privés);
 c) * un calendrier des principales manifestations sportives organisées en
 Valais;
 d) * les références et contacts des Associations/Fédérations cantonales.
 
+13
+
+935.700
 4 Dispositions finales
 Art. 27
 
@@ -740,17 +736,15 @@ Liste des annexes: *
 N°1 * Socles forfaitaires annuels attribués aux Associations/Fédérations
 cantonales
 N°2 * Aide annuelle pour un centre de formation d’une Association/Fédération cantonale
-
-14
-
-935.700
 N°3 * Construction, rénovation et transformation d'infrastructures/installations sportives non scolaires
 N°4 * Achat de matériel sportif
 N°5 * Compétitions sportives, tournois internationaux juniors, courses populaires et manifestations promouvant le sport pour tous
 N°6 * Bourses sportives
 N°7 * …
 N°8 * Les 100e anniversaires d'un club sportif, société sportive et Association/Fédération cantonale
+14
 
+935.700
 A1 Annexe 1 à l'article 11 alinéa 1 lettre a
 Art. A1-1
 
@@ -807,13 +801,6 @@ Association valaisanne de volleyball *
 
 32'000 *
 
-15
-
-935.700
-Associations/Fédérations
-
-Socles en Fr. *
-
 Association valaisanne de judo & ju- 17'500 *
 jitsu *
 Société des cavaliers valaisans *
@@ -836,6 +823,13 @@ suisse *
 Walliser Handballverband *
 
 10'500 *
+
+15
+
+935.700
+Associations/Fédérations
+
+Socles en Fr. *
 
 Association valaisanne de tennis de 10'500 *
 table *
@@ -893,13 +887,6 @@ Baseball *
 
 3'500 *
 
-16
-
-935.700
-Associations/Fédérations
-
-Socles en Fr. *
-
 Rugby Valais *
 
 3'500 *
@@ -924,6 +911,13 @@ abrogé *
 
 …
 
+16
+
+935.700
+Associations/Fédérations
+
+Socles en Fr. *
+
 abrogé *
 
 …
@@ -946,10 +940,6 @@ sous la conduite d’entraîneurs diplômés;
 2. * …
 b) * d’aménager les horaires du centre de formation en fonction des horaires scolaires, afin que les espoirs puissent vivre leur pratique sportive en parallèle des études ou d’une formation professionnelle et
 concilier au mieux ces deux activités.
-
-17
-
-935.700
 2
 
 Montant de l'aide: *
@@ -970,6 +960,9 @@ a) * les frais liés à l’encadrement technique;
 2. * …
 b) * la location des installations et des infrastructures nécessaires pour
 l’activité sportive;
+17
+
+935.700
 c) * les frais de leasing d’un bus permettant les déplacements des jeunes
 entre le centre de formation, l’école et le lieu des compétitions ou
 d’entraînement.
@@ -1008,14 +1001,6 @@ Terrain de beach volley
 
 6'000 *
 
-18
-
-935.700
-Pour les terrains de sport et
-pistes d’athlétisme
-
-Montants max. de l’aide en Fr. *
-
 Pistes circulaires synthétiques d'ath- 100'000 *
 létisme
 Installations d'athlétisme (pistes,
@@ -1050,6 +1035,14 @@ Système d'arrosage *
 
 15'000 *
 
+18
+
+935.700
+Pour les terrains de sport et
+pistes d’athlétisme
+
+Montants max. de l’aide en Fr. *
+
 Terrain multisports clôturé et aménagé de type agorespace (min.
 100m²) *
 
@@ -1081,9 +1074,6 @@ L’aide s’élève à 20 pour cent des dépenses admises, mais au maximum
 à: *
 4
 
-19
-
-935.700
 Pour les patinoires
 
 Montants max. de l’aide en Fr. *
@@ -1128,6 +1118,12 @@ Par vestiaire des arbitres 18m²
 Horloge *
 
 20'000 *
+19
+
+935.700
+Pour les patinoires
+
+Montants max. de l’aide en Fr. *
 
 Eclairage patinoire non couverte *
 
@@ -1176,13 +1172,6 @@ Par vestiaire 9m² pour les officiels
 
 4'500 *
 
-20
-
-935.700
-Pour une halle de curling
-
-Montants max. de l’aide en Fr. *
-
 Eclairage intérieur *
 
 25'000
@@ -1213,6 +1202,9 @@ L’aide s’élève à 20 pour cent des dépenses admises, mais au maximum
 à: *
 7
 
+20
+
+935.700
 Pour des stands de tir sportifs et
 tir à l’arc
 
@@ -1267,13 +1259,6 @@ Eclairage pour court extérieur *
 
 9'000
 
-21
-
-935.700
-Pour des installations de tennis
-
-Montants max. de l'aide en Fr. *
-
 Grillage par court *
 
 4'000
@@ -1313,6 +1298,12 @@ Arrosage *
 Par vestiaire 24 m² (maximum 2) *
 
 12'000
+21
+
+935.700
+Pour un practice de golf
+
+Montants max. de l'aide en Fr. *
 
 Grillage + Filets de protection *
 
@@ -1361,13 +1352,6 @@ Butte de départ à 8m
 
 18'000 *
 
-22
-
-935.700
-Pour une piste de BMX, pumptrack
-
-Montants max. de l'aide en Fr. *
-
 Par vestiaire 18m² (maximum 2) *
 
 9'000 *
@@ -1397,6 +1381,9 @@ L’aide s’élève à 20 pour cent des dépenses admises, mais au maximum
 à: *
 14
 
+22
+
+935.700
 Pour les installations de pétanque et analogues
 
 Montants max. de l'aide en Fr. *
@@ -1426,9 +1413,6 @@ L’aide s’élève à 20 pour cent des dépenses admises, mais au maximum
 à: *
 15
 
-23
-
-935.700
 Pour les piscines: nouvelle
 construction et rénovation
 
@@ -1455,6 +1439,10 @@ dans le calcul de l’aide. *
 Remarques:
 a) Le projet doit être conforme à la norme 301 de l’Office fédéral du sport,
 "Principes de planification".
+
+23
+
+935.700
 b) La Fédération valaisanne de natation doit être consultée au stade de
 l'élaboration du projet de construction ainsi que lors de travaux d'assainissement et/ou de rénovation.
 c) Il est recommandé de doter les bassins d'un fond mobile pour l’apprentissage de la natation. Une contribution spéciale de 20 pour cent, mais au
@@ -1465,9 +1453,6 @@ L’aide s’élève à 20 pour cent des dépenses admises, mais au maximum
 à: *
 16
 
-24
-
-935.700
 Pour la plongée
 
 Montants max. de l'aide en Fr. *
@@ -1503,6 +1488,9 @@ L’aide s’élève à 20 pour cent des dépenses admises, mais au maximum
 à: *
 20
 
+24
+
+935.700
 Pour des vestiaires à usage mixte Montants max. de l'aide en Fr.
 (sports d'été et d'hiver)
 Par vestiaire 30m² (maximum 2)
@@ -1522,13 +1510,15 @@ dépenses admises. *
 
 Le matériel non soutenu est le suivant: *
 
-a) * le matériel de sport personnel;
-b) * les vêtements de sport, les maillots et les équipements;
-25
+a) *
+b) *
+c) *
+d) *
 
-935.700
-c) * les équipements de gardien de but, toutes disciplines confondues;
-d) * le matériel consommable et dégradable à court terme (petit matériel,
+le matériel de sport personnel;
+les vêtements de sport, les maillots et les équipements;
+les équipements de gardien de but, toutes disciplines confondues;
+le matériel consommable et dégradable à court terme (petit matériel,
 ballons, balles, quilles, cerceaux, sautoirs, dossards, raquettes, volants, rubans, etc.);
 e) * les appareils de transmission, radios, DVA et caméras vidéo (sauf
 pour les Associations/Fédérations cantonales avec un quota maximum défini par la commission);
@@ -1546,10 +1536,18 @@ n) * les vélos;
 o) * les machines, les appareils d'entretien, de marquage, les installations
 de signalisation, les machines de délimitation de surface de jeux (rouleaux, tondeuses, engins de piste, surfaceuse, systèmes d’arrosage
 mobile, etc.);
-p) * les compresseurs pour ballon;
-q) * les bouteilles de plongée;
-r) * les animaux;
-s) * les appareils de sonorisation et de musique, exception faite pour la
+25
+
+935.700
+p) *
+q) *
+r) *
+s) *
+
+les compresseurs pour ballon;
+les bouteilles de plongée;
+les animaux;
+les appareils de sonorisation et de musique, exception faite pour la
 natation synchronisée;
 t) * les armes personnelles;
 u) * les frais annexes (transport, livraison, montage, frais de douane) qui
@@ -1559,9 +1557,6 @@ Tout autre matériel sportif que ceux mentionnés ci-dessus est traité par
 analogie par la commission. *
 3
 
-26
-
-935.700
 A5 Annexe 5 à l'article 21 alinéa 6
 Art. A5-1
 1
@@ -1586,33 +1581,44 @@ a) * l’aide se base sur les coûts effectifs liés à l’activité sportive, 
 faite notamment des éléments suivants:
 1. * les honoraires versés aux organisateurs et les charges sociales
 inhérentes,
+26
+
+935.700
+
+b) *
+
+c) *
+
+d) *
+
+e) *
+
+f) *
+
+3
+
 2. * les frais des contrats liés à la production tv et la production internet donnant droit à des contreparties financières pour l'organisateur,
 3. * les locations de bureaux,
 4. * les frais de préparation des pistes excepté les frais de construction d’installations de neige temporaires (décompte spécifique
 détaillé à fournir),
 5. * la part des price money qui excède 15 pour cent des dépenses
 admises de la Manifestation;
-b) * le montant de l’aide ordinaire pour une compétition est calculé au taux
+le montant de l’aide ordinaire pour une compétition est calculé au taux
 de 5 pour cent des dépenses admises, au minimum 1’000 francs et
 au maximum 50’000 francs;
-
-27
-
-935.700
-c) * si une compétition/manifestation se déroule sur plusieurs jours consécutifs, 2 jours supplémentaires au maximum seront pris en compte.
+si une compétition/manifestation se déroule sur plusieurs jours consécutifs, 2 jours supplémentaires au maximum seront pris en compte.
 Chaque jour supplémentaire donne droit à 20 pour cent du montant
 de base;
-d) * si dans le cadre d’une compétition, une activité sportive encadrée est
+si dans le cadre d’une compétition, une activité sportive encadrée est
 organisée en faveur des jeunes jusqu’à 20 ans, une aide supplémentaire de 20 pour cent du montant de l’aide ordinaire peut être accordée. Cette activité doit faire l’objet d’un budget, d’un programme et
 d’une comptabilisation à transmettre au Fonds du sport en même
 temps que la demande, voire que les comptes;
-e) * le total des aides ne peut pas excéder 80’000 francs par
+le total des aides ne peut pas excéder 80’000 francs par
 compétition/manifestation sportive se disputant sur plusieurs jours
 consécutifs, tournoi international junior, course populaire promouvant
 le sport pour tous;
-f) * pour des JO, des championnats du monde ou des championnats
+pour des JO, des championnats du monde ou des championnats
 d’Europe, la commission peut décider d’une aide supérieure exceptionnelle.
-3
 
 Cas particuliers:
 
@@ -1632,22 +1638,22 @@ Ski et les diverses finales nationales. *
 6
 
 …*
+27
 
+935.700
 7
 
 …*
 
 A6 Annexe 6 à l'article 22 alinéa 4
 Art. A6-1
-1
-
-28
-
-…*
 
 Bourses sportives *
 
-935.700
+1
+
+…*
+
 2
 
 L’octroi d’une bourse sportive est traité de la manière suivante: *
@@ -1670,6 +1676,10 @@ b) * Conditions: le potentiel bénéficiaire doit remplir les conditions cumulat
 d’une attestation de pré-sélection émanant de l’Association/Fédération nationale pour le championnat du monde en ce qui
 concerne les sports non olympiques et de Swiss Olympic pour
 ceux au programme des Jeux Olympiques;
+
+28
+
+935.700
 c) * Calcul de l’aide: le montant déterminant le droit à une bourse est
 composé des deux éléments suivants:
 1. * le revenu net imposable des parents, du représentant légal
@@ -1680,10 +1690,6 @@ la charge de ses parents, seuls son revenu est pris en compte,
 2. * le 5 pour cent de la fortune nette du requérant, des parents ou
 du représentant légal (déclaration d’impôts chiffre 4100 ou
 chiffre 4400);
-
-29
-
-935.700
 d) * Dépenses admises: sont notamment considérées comme dépenses
 admises liées au sport:
 1. * les frais de déplacement en Suisse (abonnement général CFF
@@ -1708,7 +1714,7 @@ aide sportive romande),
 Montant maximum de la bourse: le montant de la bourse annuelle correspond aux 66 pour cent des dépenses nettes admises liées au sport, en respectant les maxima ci-dessous: *
 3
 
-30
+29
 
 935.700
 Montant
@@ -1799,7 +1805,7 @@ francs. *
 La demande, avec le programme prévu et le budget par activité, doit parvenir à la commission l’année précédant le jubilé. *
 3
 
-31
+30
 
 935.700
 
@@ -2020,56 +2026,56 @@ modifié
 modifié
 modifié
 
-32
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
 
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
+31
 
 935.700
 Décision
@@ -2128,6 +2134,8 @@ Décision
 28.11.2018
 28.11.2018
 28.11.2018
+
+32
 
 Entrée en
 vigueur
@@ -2361,8 +2369,6 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 
-33
-
 935.700
 Décision
 28.11.2018
@@ -2420,8 +2426,6 @@ Décision
 28.11.2018
 28.11.2018
 28.11.2018
-
-34
 
 Entrée en
 vigueur
@@ -2655,6 +2659,8 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 
+33
+
 935.700
 Décision
 28.11.2018
@@ -2709,6 +2715,8 @@ vigueur
 
 01.12.2018
 
+34
+
 Elément
 
 Modification
@@ -2719,13 +2727,13 @@ Art. A0-1 al. 1, N°8
 Art. A1-1
 Art. A1-1 al. 1
 Art. A1-1 al. 1,
+Tableau, "Socles
+en Fr."
+Art. A1-1 al. 1,
 Tableau,
 "Association
 valaisanne de
 football" / "Socles
-en Fr."
-Art. A1-1 al. 1,
-Tableau, "Socles
 en Fr."
 Art. A1-1 al. 1,
 Tableau, "Ski
@@ -2772,23 +2780,11 @@ amateur"
 modifié
 titre modifié
 modifié
-modifié
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-
 renommé
 
 RO/AGS 2018-073
-
-modifié
-
 RO/AGS 2018-073
-
-renommé
-
+RO/AGS 2018-073
 RO/AGS 2018-073
 
 modifié
@@ -2807,6 +2803,10 @@ modifié
 
 RO/AGS 2018-073
 
+modifié
+
+RO/AGS 2018-073
+
 renommé
 
 RO/AGS 2018-073
@@ -2819,7 +2819,13 @@ renommé
 
 RO/AGS 2018-073
 
-35
+modifié
+
+RO/AGS 2018-073
+
+renommé
+
+RO/AGS 2018-073
 
 935.700
 Décision
@@ -2860,8 +2866,6 @@ vigueur
 28.11.2018
 
 01.12.2018
-
-36
 
 Elément
 
@@ -2957,6 +2961,8 @@ modifié
 
 RO/AGS 2018-073
 
+35
+
 935.700
 Décision
 28.11.2018
@@ -3000,6 +3006,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+36
 
 Elément
 
@@ -3101,8 +3109,6 @@ modifié
 
 RO/AGS 2018-073
 
-37
-
 935.700
 Décision
 28.11.2018
@@ -3146,8 +3152,6 @@ vigueur
 28.11.2018
 
 01.12.2018
-
-38
 
 Elément
 
@@ -3248,6 +3252,8 @@ modifié
 
 RO/AGS 2018-073
 
+37
+
 935.700
 Décision
 28.11.2018
@@ -3291,6 +3297,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+38
 
 Elément
 
@@ -3391,8 +3399,6 @@ renommé
 
 RO/AGS 2018-073
 
-39
-
 935.700
 Décision
 28.11.2018
@@ -3444,8 +3450,6 @@ vigueur
 28.11.2018
 
 01.12.2018
-
-40
 
 Elément
 
@@ -3554,6 +3558,8 @@ renommé
 
 RO/AGS 2018-073
 
+39
+
 935.700
 Décision
 28.11.2018
@@ -3613,6 +3619,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+40
 
 Elément
 
@@ -3730,8 +3738,6 @@ titre modifié
 
 RO/AGS 2018-073
 
-41
-
 935.700
 Décision
 28.11.2018
@@ -3805,8 +3811,6 @@ vigueur
 28.11.2018
 
 01.12.2018
-
-42
 
 Elément
 
@@ -3940,6 +3944,8 @@ modifié
 
 RO/AGS 2018-073
 
+41
+
 935.700
 Décision
 28.11.2018
@@ -3979,6 +3985,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+42
 
 Elément
 
@@ -4076,8 +4084,6 @@ modifié
 
 RO/AGS 2018-073
 
-43
-
 935.700
 Décision
 28.11.2018
@@ -4121,8 +4127,6 @@ vigueur
 
 01.12.2018
 01.12.2018
-
-44
 
 Elément
 
@@ -4163,6 +4167,10 @@ tion cantonale doit
 s’y entraîner
 régulièrement."
 Art. A3-1 al. 3,
+Tableau, "Montants
+max. de l’aide en
+Fr."
+Art. A3-1 al. 3,
 Tableau,
 "Construction ou
 rénovation y
@@ -4175,10 +4183,6 @@ s’y entraîner
 régulièrement." /
 "Montants max. de
 l’aide en Fr."
-Art. A3-1 al. 3,
-Tableau, "Montants
-max. de l’aide en
-Fr."
 Art. A3-1 al. 4
 Art. A3-1 al. 4,
 Tableau, "Surface
@@ -4210,19 +4214,21 @@ renommé
 RO/AGS 2018-073
 RO/AGS 2018-073
 
-modifié
-
-RO/AGS 2018-073
-
 renommé
 
 RO/AGS 2018-073
 
 modifié
+
+RO/AGS 2018-073
+
+modifié
 renommé
 
 RO/AGS 2018-073
 RO/AGS 2018-073
+
+43
 
 935.700
 Décision
@@ -4267,6 +4273,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+44
 
 Elément
 
@@ -4366,8 +4374,6 @@ modifié
 
 RO/AGS 2018-073
 
-45
-
 935.700
 Décision
 28.11.2018
@@ -4415,8 +4421,6 @@ vigueur
 28.11.2018
 
 01.12.2018
-
-46
 
 Elément
 
@@ -4524,6 +4528,8 @@ modifié
 
 RO/AGS 2018-073
 
+45
+
 935.700
 Décision
 28.11.2018
@@ -4563,6 +4569,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+46
 
 Elément
 
@@ -4659,8 +4667,6 @@ modifié
 
 RO/AGS 2018-073
 
-47
-
 935.700
 Décision
 28.11.2018
@@ -4708,8 +4714,6 @@ vigueur
 
 01.12.2018
 01.12.2018
-
-48
 
 Elément
 
@@ -4814,6 +4818,8 @@ renommé
 RO/AGS 2018-073
 RO/AGS 2018-073
 
+47
+
 935.700
 Décision
 28.11.2018
@@ -4868,6 +4874,8 @@ vigueur
 
 01.12.2018
 
+48
+
 Elément
 
 Modification
@@ -4875,14 +4883,14 @@ Modification
 Source publication
 
 Art. A3-1 al. 7,
+Tableau, "Montants
+max. de l’aide en
+Fr."
+Art. A3-1 al. 7,
 Tableau, "Par cible
 électronique" /
 "Montants max. de
 l’aide en Fr."
-Art. A3-1 al. 7,
-Tableau, "Montants
-max. de l’aide en
-Fr."
 Art. A3-1 al. 7,
 Tableau, "Par cible
 manuelle"
@@ -4930,11 +4938,11 @@ vestiaire homme
 max. de l'aide en
 Fr."
 
-modifié
+renommé
 
 RO/AGS 2018-073
 
-renommé
+modifié
 
 RO/AGS 2018-073
 
@@ -4979,8 +4987,6 @@ RO/AGS 2018-073
 modifié
 
 RO/AGS 2018-073
-
-49
 
 935.700
 Décision
@@ -5033,8 +5039,6 @@ vigueur
 
 01.12.2018
 01.12.2018
-
-50
 
 Elément
 
@@ -5091,10 +5095,9 @@ vestiaire 12m²
 l'aide en Fr."
 Art. A3-1 al. 10
 Art. A3-1 al. 10,
-Tableau, "Zone
-d'entraînement" /
-"Montants max. de
-l'aide en Fr."
+Tableau, "Montants
+max. de l'aide en
+Fr."
 
 renommé
 
@@ -5139,10 +5142,12 @@ modifié
 RO/AGS 2018-073
 
 modifié
-modifié
+renommé
 
 RO/AGS 2018-073
 RO/AGS 2018-073
+
+49
 
 935.700
 Décision
@@ -5196,6 +5201,8 @@ vigueur
 
 01.12.2018
 
+50
+
 Elément
 
 Modification
@@ -5203,9 +5210,10 @@ Modification
 Source publication
 
 Art. A3-1 al. 10,
-Tableau, "Montants
-max. de l'aide en
-Fr."
+Tableau, "Zone
+d'entraînement" /
+"Montants max. de
+l'aide en Fr."
 Art. A3-1 al. 10,
 Tableau,
 "Arrosage"
@@ -5227,15 +5235,15 @@ distance
 (maximum 10)"
 Art. A3-1 al. 11
 Art. A3-1 al. 11,
+Tableau, "Montants
+max. de l'aide en
+Fr."
+Art. A3-1 al. 11,
 Tableau,
 "Construction et
 rénovation" /
 "Montants max. de
 l'aide en Fr."
-Art. A3-1 al. 11,
-Tableau, "Montants
-max. de l'aide en
-Fr."
 Art. A3-1 al. 12
 Art. A3-1 al. 12,
 Tableau,
@@ -5244,6 +5252,10 @@ d’une piste
 (standard
 olympique)"
 Art. A3-1 al. 12,
+Tableau, "Montants
+max. de l'aide en
+Fr."
+Art. A3-1 al. 12,
 Tableau,
 "Construction
 d’une piste
@@ -5251,12 +5263,8 @@ d’une piste
 olympique)" /
 "Montants max. de
 l'aide en Fr."
-Art. A3-1 al. 12,
-Tableau, "Montants
-max. de l'aide en
-Fr."
 
-renommé
+modifié
 
 RO/AGS 2018-073
 
@@ -5281,16 +5289,6 @@ introduit
 RO/AGS 2018-073
 
 modifié
-modifié
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-
-renommé
-
-RO/AGS 2018-073
-
-modifié
 renommé
 
 RO/AGS 2018-073
@@ -5300,11 +5298,19 @@ modifié
 
 RO/AGS 2018-073
 
+modifié
+renommé
+
+RO/AGS 2018-073
+RO/AGS 2018-073
+
 renommé
 
 RO/AGS 2018-073
 
-51
+modifié
+
+RO/AGS 2018-073
 
 935.700
 Décision
@@ -5361,8 +5367,6 @@ vigueur
 28.11.2018
 
 01.12.2018
-
-52
 
 Elément
 
@@ -5397,16 +5401,16 @@ Art. A3-1 al. 12,
 Tableau, "Grillage"
 Art. A3-1 al. 13
 Art. A3-1 al. 13,
+Tableau, "Montants
+max. de l'aide en
+Fr."
+Art. A3-1 al. 13,
 Tableau,
 "Construction et
 aménagement des
 installations" /
 "Montants max. de
 l'aide en Fr."
-Art. A3-1 al. 13,
-Tableau, "Montants
-max. de l'aide en
-Fr."
 Art. A3-1 al. 14
 Art. A3-1 al. 14,
 Tableau, "Par piste
@@ -5449,16 +5453,6 @@ introduit
 RO/AGS 2018-073
 
 modifié
-modifié
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-
-renommé
-
-RO/AGS 2018-073
-
-modifié
 renommé
 
 RO/AGS 2018-073
@@ -5468,13 +5462,25 @@ modifié
 
 RO/AGS 2018-073
 
+modifié
 renommé
+
+RO/AGS 2018-073
+RO/AGS 2018-073
+
+modifié
 
 RO/AGS 2018-073
 
 renommé
 
 RO/AGS 2018-073
+
+renommé
+
+RO/AGS 2018-073
+
+51
 
 935.700
 Décision
@@ -5505,6 +5511,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+52
 
 Elément
 
@@ -5583,8 +5591,6 @@ renommé
 
 RO/AGS 2018-073
 
-53
-
 935.700
 Décision
 28.11.2018
@@ -5648,8 +5654,6 @@ vigueur
 01.12.2018
 01.12.2018
 01.12.2018
-
-54
 
 Elément
 
@@ -5773,6 +5777,8 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 
+53
+
 935.700
 Décision
 28.11.2018
@@ -5884,6 +5890,8 @@ vigueur
 28.11.2018
 
 01.12.2018
+
+54
 
 Elément
 
@@ -6054,8 +6062,6 @@ introduit
 
 RO/AGS 2018-073
 
-55
-
 935.700
 Décision
 28.11.2018
@@ -6147,8 +6153,6 @@ vigueur
 28.11.2018
 
 01.12.2018
-
-56
 
 Elément
 
@@ -6204,10 +6208,8 @@ Tableau, "de Fr.
 80'000 à Fr.
 89'999"
 Art. A6-1 al. 3,
-Tableau, "Montant
-maximum de la
-bourse (francs)" /
-"de Fr. 90'000 à Fr.
+Tableau, "de Fr.
+90'000 à Fr.
 99'999"
 
 introduit
@@ -6294,9 +6296,11 @@ renommé
 
 RO/AGS 2018-073
 
-modifié
+renommé
 
 RO/AGS 2018-073
+
+55
 
 935.700
 Décision
@@ -6316,6 +6320,7 @@ vigueur
 28.11.2018
 28.11.2018
 28.11.2018
+10.03.2021
 
 01.12.2018
 01.12.2018
@@ -6323,6 +6328,9 @@ vigueur
 01.12.2018
 01.12.2018
 01.12.2018
+19.03.2021
+
+56
 
 Elément
 
@@ -6331,8 +6339,10 @@ Modification
 Source publication
 
 Art. A6-1 al. 3,
-Tableau, "de Fr.
-90'000 à Fr.
+Tableau, "Montant
+maximum de la
+bourse (francs)" /
+"de Fr. 90'000 à Fr.
 99'999"
 Art. A6-1 al. 3,
 Tableau, "plus de
@@ -6343,8 +6353,9 @@ Art. A8-1
 Art. A8-1 al. 1
 Art. A8-1 al. 2
 Art. A8-1 al. 3
+Préambule
 
-renommé
+modifié
 
 RO/AGS 2018-073
 
@@ -6358,6 +6369,7 @@ titre modifié
 modifié
 modifié
 introduit
+modifié
 
 RO/AGS 2018-073
 RO/AGS 2018-073
@@ -6365,8 +6377,7 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-
-57
+RO/AGS 2021-031
 
 935.700
 
@@ -6383,6 +6394,7 @@ Entrée en
 vigueur
 01.01.2014
 
+Préambule
 Préambule
 Art. 1 al. 1
 Art. 1 al. 2
@@ -6430,10 +6442,9 @@ Titre 3.1
 Titre 3.1.1
 Art. 9 al. 1
 Art. 9 al. 2
-Art. 9 al. 3
 
 28.11.2018
-28.11.2018
+10.03.2021
 28.11.2018
 28.11.2018
 28.11.2018
@@ -6482,6 +6493,7 @@ Art. 9 al. 3
 28.11.2018
 
 01.12.2018
+19.03.2021
 01.12.2018
 01.12.2018
 01.12.2018
@@ -6528,9 +6540,6 @@ Art. 9 al. 3
 01.12.2018
 01.12.2018
 01.12.2018
-01.12.2018
-
-58
 
 Modification
 
@@ -6554,25 +6563,25 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 titre modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -6589,6 +6598,7 @@ modifié
 
 BO/Abl. 14/2014
 RO/AGS 2018-073
+RO/AGS 2021-031
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
@@ -6635,13 +6645,15 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-RO/AGS 2018-073
+
+57
 
 935.700
 Elément
 
 Décision
 
+Art. 9 al. 3
 Art. 9 al. 4
 Art. 10 al. 1
 Art. 10 al. 2
@@ -6696,7 +6708,299 @@ Art. 20 al. 1
 Art. 20 al. 2
 Art. 20 al. 3
 Art. 20 al. 4
+
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+
+58
+
+Entrée en
+vigueur
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+
+Modification
+
+Source publication
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+RO/AGS 2018-073
+
+935.700
+Elément
+
+Décision
+
 Art. 21
+Art. 21 al. 1
+Art. 21 al. 1, a)
+Art. 21 al. 1, b)
+Art. 21 al. 1, c)
+Art. 21 al. 1, d)
+Art. 21 al. 2
+Art. 21 al. 2, a)
+Art. 21 al. 2, b)
+Art. 21 al. 2, c)
+Art. 21 al. 2, d)
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21 al. 5
+Art. 21 al. 6
+Art. 21 al. 7
+Art. 21 al. 8
+Art. 21 al. 9
+Art. 22
+Art. 22 al. 1
+Art. 22 al. 1, a)
+Art. 22 al. 1, b)
+Art. 22 al. 1, c)
+Art. 22 al. 1, d)
+Art. 22 al. 1, e)
+Art. 22 al. 1, f)
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 22 al. 4
+Art. 22 al. 5
+Art. 22 al. 6
+Art. 22 al. 7
+Art. 23
+Art. 24
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 24 al. 3
+Art. 24 al. 4
+Art. 25
+Art. 25 al. 2
+Art. 25 al. 3
+Art. 26 al. 1
+Art. 26 al. 1, a)
+Art. 26 al. 1, b)
+Art. 26 al. 1, c)
+Art. 26 al. 1, d)
+Art. 27 al. 1
+Art. 28 al. 1
+Art. A0-1 al. 1
+Art. A0-1 al. 1, N°1
+Art. A0-1 al. 1, N°2
+Art. A0-1 al. 1, N°3
+Art. A0-1 al. 1, N°4
+Art. A0-1 al. 1, N°5
+Art. A0-1 al. 1, N°6
 
 28.11.2018
 28.11.2018
@@ -6816,61 +7120,61 @@ Modification
 
 Source publication
 
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 titre modifié
 modifié
-modifié
-introduit
-modifié
 introduit
 introduit
+introduit
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 introduit
 introduit
 titre modifié
 modifié
-modifié
-modifié
-modifié
+abrogé
 modifié
 modifié
 modifié
 modifié
 introduit
 modifié
+abrogé
 modifié
-modifié
+introduit
+introduit
+introduit
+abrogé
 titre modifié
 modifié
 modifié
 modifié
 modifié
 titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 RO/AGS 2018-073
 RO/AGS 2018-073
@@ -6935,315 +7239,7 @@ Elément
 
 Décision
 
-Art. 21 al. 1
-Art. 21 al. 1, a)
-Art. 21 al. 1, b)
-Art. 21 al. 1, c)
-Art. 21 al. 1, d)
-Art. 21 al. 2
-Art. 21 al. 2, a)
-Art. 21 al. 2, b)
-Art. 21 al. 2, c)
-Art. 21 al. 2, d)
-Art. 21 al. 3
-Art. 21 al. 4
-Art. 21 al. 5
-Art. 21 al. 6
-Art. 21 al. 7
-Art. 21 al. 8
-Art. 21 al. 9
-Art. 22
-Art. 22 al. 1
-Art. 22 al. 1, a)
-Art. 22 al. 1, b)
-Art. 22 al. 1, c)
-Art. 22 al. 1, d)
-Art. 22 al. 1, e)
-Art. 22 al. 1, f)
-Art. 22 al. 2
-Art. 22 al. 3
-Art. 22 al. 4
-Art. 22 al. 5
-Art. 22 al. 6
-Art. 22 al. 7
-Art. 23
-Art. 24
-Art. 24 al. 1
-Art. 24 al. 2
-Art. 24 al. 3
-Art. 24 al. 4
-Art. 25
-Art. 25 al. 2
-Art. 25 al. 3
-Art. 26 al. 1
-Art. 26 al. 1, a)
-Art. 26 al. 1, b)
-Art. 26 al. 1, c)
-Art. 26 al. 1, d)
-Art. 27 al. 1
-Art. 28 al. 1
-Art. A0-1 al. 1
-Art. A0-1 al. 1, N°1
-Art. A0-1 al. 1, N°2
-Art. A0-1 al. 1, N°3
-Art. A0-1 al. 1, N°4
-Art. A0-1 al. 1, N°5
-Art. A0-1 al. 1, N°6
 Art. A0-1 al. 1, N°7
-
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-
-60
-
-Entrée en
-vigueur
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-
-Modification
-
-Source publication
-
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-abrogé
-titre modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-
-935.700
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-
 Art. A0-1 al. 1, N°8
 Art. A1-1
 Art. A1-1 al. 1
@@ -7298,6 +7294,27 @@ valaisanne de
 basket-ball
 amateur"
 
+60
+
+Modification
+
+Source publication
+
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+
+abrogé
 modifié
 titre modifié
 modifié
@@ -7307,45 +7324,6 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
 RO/AGS 2018-073
 
 28.11.2018
@@ -7384,16 +7362,64 @@ RO/AGS 2018-073
 
 01.12.2018
 
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
 renommé
 
 RO/AGS 2018-073
 
-61
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
 
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A1-1 al. 1,
 Tableau,
@@ -7447,6 +7473,135 @@ clubs de
 badminton" /
 "Socles en Fr."
 
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+61
+
+935.700
+Elément
+
+Décision
+
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne de
+volleyball"
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne de
+volleyball" / "Socles
+en Fr."
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne de judo
+& ju-jitsu"
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne de judo
+& ju-jitsu" / "Socles
+en Fr."
+Art. A1-1 al. 1,
+Tableau, "Société
+des cavaliers
+valaisans"
+Art. A1-1 al. 1,
+Tableau, "Société
+des cavaliers
+valaisans" /
+"Socles en Fr."
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne de
+patinage"
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne de
+patinage" / "Socles
+en Fr."
+Art. A1-1 al. 1,
+Tableau,
+"Fédération
+cycliste
+valaisanne"
+Art. A1-1 al. 1,
+Tableau,
+"Fédération
+cycliste
+valaisanne" /
+"Socles en Fr."
+
 62
 
 Modification
@@ -7457,6 +7612,14 @@ Source publication
 
 Entrée en
 vigueur
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
 01.12.2018
 
 modifié
@@ -7545,55 +7708,54 @@ vigueur
 Art. A1-1 al. 1,
 Tableau,
 "Association
-valaisanne de
-volleyball"
+valaisanne de lutte
+suisse"
 Art. A1-1 al. 1,
 Tableau,
 "Association
-valaisanne de
-volleyball" / "Socles
+valaisanne de lutte
+suisse" / "Socles
 en Fr."
 Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de judo
-& ju-jitsu"
+Tableau, "Walliser
+Handballverband"
 Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de judo
-& ju-jitsu" / "Socles
-en Fr."
-Art. A1-1 al. 1,
-Tableau, "Société
-des cavaliers
-valaisans"
-Art. A1-1 al. 1,
-Tableau, "Société
-des cavaliers
-valaisans" /
+Tableau, "Walliser
+Handballverband" /
 "Socles en Fr."
 Art. A1-1 al. 1,
 Tableau,
 "Association
 valaisanne de
-patinage"
+tennis de table"
 Art. A1-1 al. 1,
 Tableau,
 "Association
 valaisanne de
-patinage" / "Socles
-en Fr."
+tennis de table" /
+"Socles en Fr."
 Art. A1-1 al. 1,
 Tableau,
-"Fédération
-cycliste
-valaisanne"
+"Association
+valaisanne des
+archers valaisans"
 Art. A1-1 al. 1,
 Tableau,
-"Fédération
-cycliste
-valaisanne" /
+"Association
+valaisanne des
+archers
+valaisans" /
+"Socles en Fr."
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne
+d'escrime"
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne
+d'escrime" /
 "Socles en Fr."
 
 renommé
@@ -7682,162 +7844,6 @@ Décision
 Art. A1-1 al. 1,
 Tableau,
 "Association
-valaisanne de lutte
-suisse"
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de lutte
-suisse" / "Socles
-en Fr."
-Art. A1-1 al. 1,
-Tableau, "Walliser
-Handballverband"
-Art. A1-1 al. 1,
-Tableau, "Walliser
-Handballverband" /
-"Socles en Fr."
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de
-tennis de table"
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de
-tennis de table" /
-"Socles en Fr."
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne des
-archers valaisans"
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne des
-archers
-valaisans" /
-"Socles en Fr."
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne
-d'escrime"
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne
-d'escrime" /
-"Socles en Fr."
-
-64
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-935.700
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
-Art. A1-1 al. 1,
-Tableau,
-"Association
 valaisanne de
 karaté"
 Art. A1-1 al. 1,
@@ -7888,7 +7894,43 @@ Tableau, "Course
 d'orientation
 Valais"
 
+64
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+
 renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
 
 RO/AGS 2018-073
 
@@ -7913,6 +7955,142 @@ RO/AGS 2018-073
 01.12.2018
 
 modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+935.700
+Elément
+
+Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+
+Art. A1-1 al. 1,
+Tableau, "Course
+d'orientation
+Valais" / "Socles en
+Fr."
+Art. A1-1 al. 1,
+Tableau,
+"Kantonaler
+Boccia-Verband"
+Art. A1-1 al. 1,
+Tableau,
+"Kantonaler
+Boccia-Verband" /
+"Socles en Fr."
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne des
+quilleurs sportifs"
+Art. A1-1 al. 1,
+Tableau,
+"Association
+valaisanne des
+quilleurs sportifs" /
+"Socles en Fr."
+Art. A1-1 al. 1,
+Tableau, "W.
+States pool club
+billiard"
+Art. A1-1 al. 1,
+Tableau, "W.
+States pool club
+billiard" / "Socles
+en Fr."
+Art. A1-1 al. 1,
+Tableau, "Union
+valaisanne des
+clubs d'échecs"
+Art. A1-1 al. 1,
+Tableau, "Union
+valaisanne des
+clubs d'échecs" /
+"Socles en Fr."
+Art. A1-1 al. 1,
+Tableau, "Club
+Aviron ValaisLéman"
+Art. A1-1 al. 1,
+Tableau, "Club
+Aviron ValaisLéman" / "Socles
+en Fr."
+Art. A1-1 al. 1,
+Tableau, "Baseball"
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
 
 RO/AGS 2018-073
 
@@ -7972,57 +8150,58 @@ Elément
 Décision
 
 Art. A1-1 al. 1,
-Tableau, "Course
-d'orientation
+Tableau, "Baseball"
+/ "Socles en Fr."
+Art. A1-1 al. 1,
+Tableau, "Rugby
+Valais"
+Art. A1-1 al. 1,
+Tableau, "Rugby
 Valais" / "Socles en
 Fr."
 Art. A1-1 al. 1,
-Tableau,
-"Kantonaler
-Boccia-Verband"
+Tableau, "KayakClub Chablais"
 Art. A1-1 al. 1,
-Tableau,
-"Kantonaler
-Boccia-Verband" /
+Tableau, "KayakClub Chablais" /
 "Socles en Fr."
 Art. A1-1 al. 1,
 Tableau,
 "Association
-valaisanne des
-quilleurs sportifs"
+valaisanne de uni
+hockey"
 Art. A1-1 al. 1,
 Tableau,
 "Association
-valaisanne des
-quilleurs sportifs" /
-"Socles en Fr."
-Art. A1-1 al. 1,
-Tableau, "W.
-States pool club
-billiard"
-Art. A1-1 al. 1,
-Tableau, "W.
-States pool club
-billiard" / "Socles
+valaisanne de uni
+hockey" / "Socles
 en Fr."
 Art. A1-1 al. 1,
-Tableau, "Union
-valaisanne des
-clubs d'échecs"
+Tableau,
+"Association
+valaisanne de ski
+alpinisme"
 Art. A1-1 al. 1,
-Tableau, "Union
-valaisanne des
-clubs d'échecs" /
+Tableau,
+"Association
+valaisanne de ski
+alpinisme" /
 "Socles en Fr."
 Art. A1-1 al. 1,
-Tableau, "Club
-Aviron ValaisLéman"
+Tableau,
+"Association
+subaquatique
+valaisanne"
 Art. A1-1 al. 1,
-Tableau, "Club
-Aviron ValaisLéman" / "Socles
-en Fr."
+Tableau,
+"Association
+subaquatique
+valaisanne" /
+"Socles en Fr."
 Art. A1-1 al. 1,
-Tableau, "Baseball"
+Tableau, "abrogé"
+Art. A1-1 al. 1,
+Tableau, "abrogé"
+Art. A2-1
 
 66
 
@@ -8124,167 +8303,6 @@ RO/AGS 2018-073
 
 01.12.2018
 
-renommé
-
-RO/AGS 2018-073
-
-935.700
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
-Art. A1-1 al. 1,
-Tableau, "Baseball"
-/ "Socles en Fr."
-Art. A1-1 al. 1,
-Tableau, "Rugby
-Valais"
-Art. A1-1 al. 1,
-Tableau, "Rugby
-Valais" / "Socles en
-Fr."
-Art. A1-1 al. 1,
-Tableau, "KayakClub Chablais"
-Art. A1-1 al. 1,
-Tableau, "KayakClub Chablais" /
-"Socles en Fr."
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de uni
-hockey"
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de uni
-hockey" / "Socles
-en Fr."
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de ski
-alpinisme"
-Art. A1-1 al. 1,
-Tableau,
-"Association
-valaisanne de ski
-alpinisme" /
-"Socles en Fr."
-Art. A1-1 al. 1,
-Tableau,
-"Association
-subaquatique
-valaisanne"
-Art. A1-1 al. 1,
-Tableau,
-"Association
-subaquatique
-valaisanne" /
-"Socles en Fr."
-Art. A1-1 al. 1,
-Tableau, "abrogé"
-Art. A1-1 al. 1,
-Tableau, "abrogé"
-Art. A2-1
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
 abrogé
 
 RO/AGS 2018-073
@@ -8305,12 +8323,24 @@ titre modifié
 
 RO/AGS 2018-073
 
-67
-
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+28.11.2018
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+01.12.2018
+01.12.2018
 
 Art. A2-1 al. 1
 Art. A2-1 al. 1, a)
@@ -8368,22 +8398,6 @@ d'athlétisme" /
 "Montants max. de
 l’aide en Fr."
 
-68
-
-Modification
-
-Source publication
-
-28.11.2018
-28.11.2018
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-01.12.2018
-01.12.2018
-
 modifié
 modifié
 abrogé
@@ -8516,20 +8530,12 @@ modifié
 
 RO/AGS 2018-073
 
+67
+
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
 
 Art. A3-1 al. 2,
 Tableau,
@@ -8585,55 +8591,19 @@ joueur" / "Montants
 max. de l’aide en
 Fr."
 
-modifié
+68
 
-RO/AGS 2018-073
+Modification
 
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
+Source publication
 
 28.11.2018
 
+Entrée en
+vigueur
 01.12.2018
 
 modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
 
 RO/AGS 2018-073
 
@@ -8653,12 +8623,68 @@ modifié
 
 RO/AGS 2018-073
 
-69
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
 
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A3-1 al. 2,
 Tableau, "Système
@@ -8714,18 +8740,6 @@ Art. A3-1 al. 4,
 Tableau, "Surface
 de glace"
 
-70
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
 renommé
 
 RO/AGS 2018-073
@@ -8801,21 +8815,13 @@ renommé
 
 RO/AGS 2018-073
 RO/AGS 2018-073
+
+69
 
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
 
 Art. A3-1 al. 4,
 Tableau, "Surface
@@ -8869,28 +8875,16 @@ emplacement)" /
 "Montants max. de
 l’aide en Fr."
 
-modifié
+70
 
-RO/AGS 2018-073
+Modification
 
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
+Source publication
 
 28.11.2018
 
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
+Entrée en
+vigueur
 01.12.2018
 
 modifié
@@ -8902,14 +8896,6 @@ RO/AGS 2018-073
 01.12.2018
 
 renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
 
 RO/AGS 2018-073
 
@@ -8945,12 +8931,52 @@ modifié
 
 RO/AGS 2018-073
 
-71
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
 
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A3-1 al. 4,
 Tableau, "Par
@@ -9008,18 +9034,6 @@ Tableau, "Eclairage
 patinoire couverte"
 Art. A3-1 al. 5
 
-72
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
 renommé
 
 RO/AGS 2018-073
@@ -9103,21 +9117,13 @@ RO/AGS 2018-073
 modifié
 
 RO/AGS 2018-073
+
+71
 
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
 
 Art. A3-1 al. 5,
 Tableau, "Surface
@@ -9172,44 +9178,16 @@ vestiaire homme
 max. de l’aide en
 Fr."
 
-renommé
+72
 
-RO/AGS 2018-073
+Modification
 
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
+Source publication
 
 28.11.2018
 
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-modifié
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-renommé
-
-RO/AGS 2018-073
-
-28.11.2018
-
+Entrée en
+vigueur
 01.12.2018
 
 renommé
@@ -9240,12 +9218,60 @@ modifié
 
 RO/AGS 2018-073
 
-73
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+renommé
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+modifié
+
+RO/AGS 2018-073
 
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A3-1 al. 5,
 Tableau, "Par
@@ -9300,18 +9326,6 @@ Art. A3-1 al. 7,
 Tableau, "Par cible
 électronique"
 
-74
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
 renommé
 
 RO/AGS 2018-073
@@ -9395,21 +9409,13 @@ renommé
 
 RO/AGS 2018-073
 RO/AGS 2018-073
+
+73
 
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
 
 Art. A3-1 al. 7,
 Tableau, "Par cible
@@ -9467,6 +9473,18 @@ vestiaire homme
 max. de l'aide en
 Fr."
 
+74
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+
 modifié
 
 RO/AGS 2018-073
@@ -9563,12 +9581,20 @@ modifié
 
 RO/AGS 2018-073
 
-75
-
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A3-1 al. 8,
 Tableau, "Par
@@ -9624,18 +9650,6 @@ d'entraînement" /
 "Montants max. de
 l'aide en Fr."
 
-76
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
 renommé
 
 RO/AGS 2018-073
@@ -9727,21 +9741,13 @@ modifié
 
 RO/AGS 2018-073
 RO/AGS 2018-073
+
+75
 
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
 
 Art. A3-1 al. 10,
 Tableau, "Montants
@@ -9797,6 +9803,18 @@ Tableau, "Montants
 max. de l'aide en
 Fr."
 
+76
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+
 renommé
 
 RO/AGS 2018-073
@@ -9888,13 +9906,21 @@ RO/AGS 2018-073
 renommé
 
 RO/AGS 2018-073
-
-77
 
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A3-1 al. 12,
 Tableau, "Butte de
@@ -9950,18 +9976,6 @@ Art. A3-1 al. 14,
 Tableau, "Par piste
 extérieure"
 
-78
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
 modifié
 
 RO/AGS 2018-073
@@ -10061,21 +10075,13 @@ RO/AGS 2018-073
 renommé
 
 RO/AGS 2018-073
+
+77
 
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
 
 Art. A3-1 al. 14,
 Tableau, "Par piste
@@ -10122,6 +10128,18 @@ Tableau, "Montants
 max. de l'aide en
 Fr."
 
+78
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+
 modifié
 
 RO/AGS 2018-073
@@ -10169,13 +10187,21 @@ RO/AGS 2018-073
 renommé
 
 RO/AGS 2018-073
-
-79
 
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A3-1 al. 15,
 Tableau, "Bassin
@@ -10233,18 +10259,6 @@ Art. A4-1 al. 2, j)
 Art. A4-1 al. 2, k)
 Art. A4-1 al. 2, l)
 
-80
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
 renommé
 
 RO/AGS 2018-073
@@ -10360,59 +10374,13 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
+
+79
 
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
-01.12.2018
 
 Art. A4-1 al. 2, m)
 Art. A4-1 al. 2, n)
@@ -10469,6 +10437,56 @@ Art. A6-1 al. 2, b),
 Art. A6-1 al. 2, b),
 2.
 
+80
+
+Modification
+
+Source publication
+
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+01.12.2018
+
 modifié
 modifié
 modifié
@@ -10642,13 +10660,21 @@ RO/AGS 2018-073
 introduit
 
 RO/AGS 2018-073
-
-81
 
 935.700
 Elément
 
 Décision
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 Art. A6-1 al. 2, b),
 3.
@@ -10704,18 +10730,6 @@ bourse (francs)" /
 "de Fr. 90'000 à Fr.
 99'999"
 
-82
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
-
 introduit
 
 RO/AGS 2018-073
@@ -10887,21 +10901,13 @@ RO/AGS 2018-073
 modifié
 
 RO/AGS 2018-073
+
+81
 
 935.700
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-28.11.2018
-
-Entrée en
-vigueur
-01.12.2018
 
 Art. A6-1 al. 3,
 Tableau, "de Fr.
@@ -10916,6 +10922,18 @@ Art. A8-1
 Art. A8-1 al. 1
 Art. A8-1 al. 2
 Art. A8-1 al. 3
+
+82
+
+Modification
+
+Source publication
+
+28.11.2018
+
+Entrée en
+vigueur
+01.12.2018
 
 renommé
 
@@ -10956,5 +10974,3 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-
-83
