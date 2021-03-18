@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.505"
 title: "Verordnung betreffend der Verteilung der Gewinne aus Lotterien"
 lang: "de"
-version: "2001-07-01"
-source: "https://www.lexfind.ch/tolv/94327/de"
+version: "2021-03-19"
+source: "https://www.lexfind.ch/tolv/243826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18717"
 format: "pdf"
 ---
@@ -14,25 +14,33 @@ format: "pdf"
 Verordnung
 betreffend der Verteilung der Gewinne aus
 Lotterien
-vom 04.07.2001 (Stand 01.07.2001)
+vom 04.07.2001 (Stand 19.03.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 der Kantonsverfassung;
-eingesehen Artikel 6b des Gesetzes zur Vollziehung des Bundesgesetzes
-betreffend die Lotterien und die gewerbsmässigen Wetten vom 11. November 1926;
-auf Antrag des Departementes für Volkswirtschaft, Institutionen und Sicherheit,
+eingesehen das Bundesgesetz über Geldspiele vom 29. September 2017
+(BGS);
+eingesehen das Ausführungsgesetz zum Bundesgesetz über Geldspiele
+vom 11. November 2020 (AGBGS);
+auf Antrag des für die Vorlkswirtschaft zuständigen Departementes, *
 verordnet:
 Art. 1
 
 Ernennung, Zusammensetzung und Aufgabe des Verteilorgans
 
-Der Staatsrat ernennt ein Verteilorgan (nachstehend: Delegation), bestehend aus sieben Mitgliedern und unabhängig von der Kantonsverwaltung,
-welches mit der Verteilung der Gewinne, resultierend aus dem Betrieb von
-Lotterien, beauftragt ist.
+Der Staatsrat ernennt ein Verteilorgan (nachstehend: Delegation), bestehend aus sieben Mitgliedern und unabhängig von der Kantonsverwaltung. *
 1
 
 Bei der Ernennung der Mitglieder der Delegation ist eine ausgewogene regionale Vertretung zu gewährleisten.
 2
+
+Art. 1a *
+
+Aufgabe der Delegation
+
+Die Delegation ist zuständig für die Verteilung des Kantonsanteil an den
+Erträgen aus Grossspielengemäss Artikel 6 Absatz 1 Buchstabe b AGBGS.
+1
 
 Art. 2
 
@@ -41,23 +49,23 @@ Organisation der Delegation
 Der Staatsrat ernennt den Präsidenten der Delegation. Im übrigen organisiert sich die Delegation selber.
 1
 
+Die Amtsdauer der Delegationsmitglieder beträgt höchstens 12 Jahre oder
+im Alter von 70 Jahren. *
 2
-
-Die Amtsdauer der Delegationsmitglieder beträgt höchstens zwölf Jahre.
 
 Jedes Mitglied kann schriftlich auf das Ende eines Kalenderjahres seine
 Demission einreichen.
 3
-
-Die Mitglieder der Delegation unterstehen dem Amtsgeheimnis gemäss
-Art. 320 des schweizerischen Strafgesetzbuches.
-4
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 935.505
+Die Mitglieder der Delegation unterstehen dem Amtsgeheimnis gemäss
+Art. 320 des schweizerischen Strafgesetzbuches.
+4
+
 Art. 3
 
 Verwaltung
@@ -86,9 +94,9 @@ Art. 5
 
 Entscheidkompetenzen
 
-Die Delegation besitzt freies Ermessen.
+Die Delegation besitzt freies Beiträge. *
 
-Es besteht kein Rechtsanspruch auf Zusprechung eines Beitrages der Delegation.
+Es besteht kein Rechtsanspruch auf Zusprechung eines Beitrages der Delegation. *
 2
 
 Art. 6
@@ -114,9 +122,8 @@ Art. 7
 
 Grundsätze betreffend der Verteilung der Gewinne
 
-Grundsätzlich wird der Betrag am Anteil der Gewinne aus dem Betrieb
-von Lotterien zugunsten wohltätiger Aktionen und Werke sowie solcher im
-öffentlichen Nutzen zugesprochen:
+Grundsätzlich wird der Betrag am Anteil der Gewinne aus dem Betrieb von
+Lotterien zugunsten wohltätiger Aktionen und Werke sowie solcher im öffentlichen Nutzen zugesprochen:
 1
 
 a)
@@ -125,16 +132,15 @@ b)
 c)
 
 welche Ziele im öffentlichen Interesse verfolgen, insbesondere solche
-im sozialen, kulturellen, künstlerischen, touristischen und wirtschaftlichen Bereich, im Behindertensport, der Erziehung, der Ausbildung
-und der Forschung, der Umwelt, der wissenschaftlichen Forschung,
-der Erhaltung des Allgemeingutes sowie im allgemeinen kantonalen
-Interesse;
+im sozialen, kulturellen, künstlerischen, touristischen und wirtschaftlichen Bereich, im Behindertensport, der Erziehung, der Ausbildung und
+der Forschung, der Umwelt, der wissenschaftlichen Forschung, der Erhaltung des Allgemeingutes sowie im allgemeinen kantonalen Interesse;
 deren Tätigkeit den lokalen Rahmen übersteigt, jedoch innerhalb der
 Grenzen des Kantons verbleibt;
-welche keinen privaten gewinnbringenden Zweck verfolgen und keinen überwiegenden politischen oder religiösen Charakter aufweisen.
+welche keinen privaten gewinnbringenden Zweck verfolgen und keinen
+überwiegenden politischen oder religiösen Charakter aufweisen.
 
-Der Ertrag aus dem Betrieb von Lotterien kann nicht zur Erfüllung öffent lich-rechtlicher Verpflichtungen von Gemeinwesen verwendet werden (Art.
-5 BGLW).
+Der Ertrag aus dem Betrieb von Lotterien kann nicht zur Erfüllung öffentlich-rechtlicher Verpflichtungen von Gemeinwesen verwendet werden (Art.
+31 Abs.3 AGBGS). *
 2
 
 Unter Einhaltung einschränkender Bedingungen können Beiträge gewährt
@@ -144,26 +150,30 @@ werden an:
 a)
 b)
 c)
-d)
-e)
-f)
-g)
-h)
 
 nebenberufliche künstlerische Aktivitäten;
 Freizeitbeschäftigungen (mit Ausnahme von Behinderten);
 privaten Personen oder Vereinigungen, welche einen wohltätigen oder
 einen im öffentlichen Interesse liegenden Zweck verfolgen;
+d)
 Ausbildungen im sozialen und kulturellen Bereich;
-Publikationen (Bücher, CD, etc.) von kantonalem Interesse;
-Bauten und Renovationen von Gütern von sozialem und kulturellem
-Interesse;
+e) * Publikationen von kantonalem Interesse;
+f)
+Bauten und Renovationen von Gütern von sozialem und kulturellem Interesse;
+g)
 die Deckung von Löhnen, Sozialabgaben oder Defizite von Organisationen ohne gewinnbringenden Zweck;
+h)
 ein neues Gesuch innerhalb desselben Kalenderjahres.
-
 Die Verteilkriterien sind zu Beginn des Kalenderjahres im Amtsblatt zu veröffentlichen.
 4
 
+5
+
+Der Staatsrat kann über seinen Hilfsfonds internationale Hilfe gewähren. *
+
+3
+
+935.505
 Art. 8
 
 Notwendige Unterlagen und Informationen
@@ -171,9 +181,6 @@ Notwendige Unterlagen und Informationen
 Die Delegation erlässt ein Reglement, welches insbesondere den Gesuchsablauf sowie die durch den Gesuchsteller zu hinterlegenden Unterlagen festlegt.
 1
 
-3
-
-935.505
 Der Gesuchsteller hat jederzeit auf Verlangen der Delegation alle notwendigen zusätzlichen Auskünfte zu erteilen.
 2
 
@@ -181,32 +188,26 @@ Art. 9
 
 Aufsicht und Genehmigung durch den Staatsrat
 
-Das Organisations-, Entschädigungs- und Verteilreglement, die Jahresrechnung, der Geschäftsbericht sowie die Entscheide der Delegation unterliegen der Genehmigung durch den Staatsrat.
+Das Organisations-, Entschädigungs- und Verteilreglement, die Jahresrechnung sowie die Entscheide der Delegation unterliegen der Genehmigung durch den Staatsrat. *
 1
 
 Die Delegation hat dem zuständigen Departement jedes Jahr am 30. April
 den schriftlichen Tätigkeitsbericht und den Kontrollbericht über das vergangene Geschäftsjahr abzuliefern.
 2
 
-Das kantonale Finanzinspektorat überprüft jährlich die Jahresrechnung
-der Delegation (Bilanz, Gewinn- und Verlustrechnung).
+Das kantonale Finanzinspektorat überprüft die Jahresrechnung der Delegation (Bilanz, Gewinn- und Verlustrechnung). *
 3
 
 Art. 10
 
 Rechtsmittel
 
-Die durch den Staatsrat genehmigten Entscheide der Delegation sind
-endgültig und mit keinem Rechtsmittel anfechtbar.
+Die durch den Staatsrat genehmigten Entscheide der Delegation sind endgültig und mit keinem Rechtsmittel anfechtbar.
 1
 
-Art. 11
+Art. 11 *
 
-Übergangsbestimmung
-
-Nach Ablauf einer Übergangsfrist von vier Jahren darf kein Mitglied der
-Kommission über mehr als zwölf Mitgliedschaftsjahre verfügen.
-1
+…
 
 Art. 12
 
@@ -222,19 +223,78 @@ Die vorliegende Verordnung tritt am 1. Juli 2001 in Kraft und wird im Amtsblatt 
 Änderungstabelle - Nach Beschluss
 Beschluss
 04.07.2001
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
 
 Inkrafttreten
 01.07.2001
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
 
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1
+Art. 1a
+Art. 2 Abs. 2
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 7 Abs. 2
+Art. 7 Abs. 3, e)
+Art. 7 Abs. 5
+Art. 9 Abs. 1
+Art. 9 Abs. 3
+Art. 11
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 Quelle Publikation
-RO/AGS 2001 f 156 | d
-162
+RO/AGS 2001 f 156 | d 162
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
 
 5
 
@@ -243,18 +303,77 @@ RO/AGS 2001 f 156 | d
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+Art. 1 Abs. 1
+Art. 1a
+Art. 2 Abs. 2
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 7 Abs. 2
+Art. 7 Abs. 3, e)
+Art. 7 Abs. 5
+Art. 9 Abs. 1
+Art. 9 Abs. 3
+Art. 11
 
 6
 
 Beschluss
 04.07.2001
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
 
 Inkrafttreten
 01.07.2001
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
+19.03.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 Quelle Publikation
-RO/AGS 2001 f 156 | d
-162
+RO/AGS 2001 f 156 | d 162
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
+RO/AGS 2021-028
