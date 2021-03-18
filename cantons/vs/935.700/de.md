@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "935.700"
 title: "Reglement über den Sportfonds"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/94056/de"
+version: "2021-03-19"
+source: "https://www.lexfind.ch/tolv/200651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18678"
 format: "pdf"
 ---
@@ -14,34 +14,16 @@ format: "pdf"
 Reglement
 über den Sportfonds
 (RSF)
-vom 26.03.2014 (Stand 01.12.2018)
+vom 26.03.2014 (Stand 19.03.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 57 Absatz 1 der Kantonsverfassung vom 8. März 1907;
-eingesehen Artikel 5 des Bundesgesetzes betreffend die Lotterien und die
-gewerbsmässigen Wetten vom 8. Juni 1923;
-eingesehen Artikel 6b des Gesetzes zur Vollziehung des Bundesgesetzes
-betreffend die Lotterien und die gewerbsmässigen Wetten vom 11. November 1926;
-eingesehen das interkantonale Abkommen über die Überwachung, die Bewilligung und die Aufteilung der Gewinne der Lotterien und Wetten auf interkantonaler oder gesamtschweizerischer Ebene vom 7. Januar 2005;
-eingesehen das Beitrittsgesetz zur interkantonalen Vereinbarung über die
-Aufsicht sowie die Bewilligung und die Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten vom
-10. November 2005;
-eingesehen Art. 42 der Statuten der Loterie Romande vom 29. Mai 2008;
-eingesehen die 9. Vereinbarung der Loterie Romande vom 18. November
-2005;
-auf Antrag des Departements für Bildung und Sicherheit,
-*
+eingesehen Artikel 57 Absatz 1 der Kantonsverfassung;
+eingesehen Artikel 125 des Bundesgestezes über Geldspiele vom 29. September 2017 (BGS);
+engesehen die westschweizer Vereinbarung über Geldspiele vom 25. November 2019 (Convention romande sur les jeux d'argent, CORJA);
+eingesehen Artikel 41 der Statuten der Loterie Romande vom 23. Septem ber 2019;
+auf Antrag des für die Volkswirtschaft zuständigen Departements, *
 verordnet: 1)
 
-1)
-
-Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts, oder der
-Funktion in gleicher Weise für Frau und Mann.
-* Änderungstabellen am Schluss des Erlasses
-
-1
-
-935.700
 1 Allgemeine Bestimmungen
 Art. 1
 
@@ -60,6 +42,15 @@ Die durch den Sport-Fonds unterstützten Bereiche des Behindertensports
 werden zusammen mit der Delegation der Loterie Romande definiert. *
 3
 
+1)
+
+Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts, oder der
+Funktion in gleicher Weise für Frau und Mann.
+* Änderungstabellen am Schluss des Erlasses
+
+1
+
+935.700
 Art. 2
 
 Grundsätze
@@ -102,9 +93,6 @@ Jeder Begünstigte muss die Verwendung der gewährten Unterstützung
 begründen können. *
 10
 
-2
-
-935.700
 Eine vollständige oder teilweise Rückerstattung der Unterstützungen
 kann dann verlangt werden, wenn diese gestützt auf falsche Angaben
 gewährt- oder nicht zum ursprünglich angegebenen Zweck eingesetzt worden sind. *
@@ -119,13 +107,15 @@ Die Begünstigten müssen ihren Wohn- oder Geschäftssitz im Wallis haben.
 13
 
 Art. 3
+1
+
+2
 
 Äufnung des Sport-Fonds *
 
-1
-
 Der Sport-Fonds wird durch den Fondsbestand gebildet. *
 
+935.700
 2
 
 Er wird jährlich geäufnet durch:
@@ -163,9 +153,6 @@ den Sport zuständigen Departements (nachfolgend: das Departement) für
 eine Periode von 4 Jahren ernannt. *
 1
 
-3
-
-935.700
 2
 
 Die Kommission besteht aus höchstens 13 Mitgliedern: *
@@ -186,6 +173,9 @@ Die Mandatsdauer ist auf zwölf Jahre begrenzt, ausser das Mandat hängt
 mit einer Funktion innerhalb des Staates zusammen. *
 5
 
+3
+
+935.700
 Art. 6
 1
 
@@ -211,9 +201,6 @@ Die Kommission trifft sich auf Einberufung des Vorsitzenden mindestens
 zweimal jährlich.
 1
 
-4
-
-935.700
 Sie berät unabhängig von der Anzahl der anwesenden Mitglieder. Die Vertretung ist ausgeschlossen. *
 2
 
@@ -238,6 +225,9 @@ Projekte sowie die angenommene Jahresrechnung enthält.
 Die Kosten für die administrative Verwaltung, die vom kantonalen Sportamt übernommen wird, werden aus dem Sport-Fonds beglichen. *
 7
 
+4
+
+935.700
 3 Zuteilungsmodalitäten
 Art. 8
 
@@ -260,10 +250,6 @@ d) * Walliser Nachwuchssportler;
 e) * Walliser Sportler, die sich auf Olympische Spiele oder Weltmeisterschaften vorbereiten, die nicht als Disziplin im Programm der Olympischen Spiele vorgesehen sind, aber von Swiss Olympic anerkannt
 sind;
 f) * Ausserordentliche Unterstützungen.
-
-5
-
-935.700
 3.1 Jährliche Unterstützungen an kantonale Verbände und
 Gruppierungen mit sportlichem Charakter *
 3.1.1 Jährliche Unterstützungen für kantonale Verbände *
@@ -281,6 +267,9 @@ kantonale Verband muss allen Klubs/Vereinen des Kantons, welche die
 gleiche Sportart praktizieren, die Möglichkeit geben, Mitglied zu werden. *
 2
 
+5
+
+935.700
 Für Sportarten, bei welchen es nur einen Klub/Verein im Kanton gibt, kann
 ihm der Charakter als kantonaler Verband zugesprochen werden, wenn er
 die unter Artikel 10 aufgeführten kumulativen Voraussetzungen erfüllt. *
@@ -309,10 +298,6 @@ Die den anerkannten kantonalen Verbänden jährlich zugesprochene Unterstützung
 
 a) * eine Grundpauschale, die in Anhang 1 präzisiert ist und Bestandteil
 des vorliegenden Reglements bildet, und
-
-6
-
-935.700
 b) * ein variabler Teil, welcher höchstens 15 Prozent des ordentlichen Betrags betragen darf, den die Loterie Romande dem Kanton Wallis
 jährlich für den Sport zuspricht. Dieser Ansatz wird von der Kommission jährlich festgelegt. Dieser Anteil wird den kantonalen Verbänden im
 Verhältnis ihrer Aktivmitglieder zwischen dem 5. und dem vollendeten
@@ -325,6 +310,9 @@ Für jeden neuen kantonalen Verband bestimmt die Kommission die
 Grundpauschale, wobei ihr die Pauschalen der anderen kantonalen Verbände als Anhaltspunkt dienen. *
 2
 
+6
+
+935.700
 Art. 12
 
 Nachweis und Kontrolle
@@ -361,9 +349,6 @@ gelangen kann, muss die Kommission in die Projektkonzeption integriert
 werden. *
 2bis
 
-7
-
-935.700
 Der kantonale Verband muss der Kommission jedes Jahr ein Gesuch um
 Unterstützung einreichen, dem das Budget und eine genaue Beschreibung
 der Aktivitäten beizulegen sind. *
@@ -384,6 +369,9 @@ Die Beträge der Unterstützungen werden in Anhang 2 festgelegt, welcher
 integraler Bestandteil dieses Reglements bildet. *
 4
 
+7
+
+935.700
 3.1.2 Jährliche Unterstützungen für Gruppierungen mit sportlichem
 Charakter *
 Art. 14
@@ -412,9 +400,6 @@ Die jährliche Unterstützung für sportliche Gruppierungen besteht aus einer
 Pauschale die von der Kommission bestimmt wird. *
 1
 
-8
-
-935.700
 Die jährliche Unterstützung darf in keinem Fall höher sein als 2/3 des Betrages des ordentlichen Betriebsaufwandes der sportlichen Gruppierung.
 Die Zuweisungen der sportlichen Gruppierung, insbesondere an ihre
 Klubs/Vereine, an ihre Reserven, an ihreAbschreibungen und an ihre verschiedenen Fonds oder an Dritte werden nicht als ordentliche Betriebsausgaben eingestuft. *
@@ -434,8 +419,11 @@ Die jährlichen Unterstützungen müssen vollumfänglich aufgebraucht werden *
 
 3
 
+8
+
 Die Kommission kann bei den Begünstigten Kontrollen durchführen *
 
+935.700
 3.2 Punktuelle Unterstützungen *
 Art. 18
 
@@ -460,10 +448,6 @@ Erhalt eines Stipendiums erfüllen;
 f) * Gruppierungen mit sportlichem Charakter;
 g) * Sportklubs/Vereine die Mitglied einer Gruppierung mit sportlichem
 Charakter sind.
-
-9
-
-935.700
 Art. 19
 
 Bau, Renovation und Umbau von nicht schulischen Sportanlagen *
@@ -490,6 +474,10 @@ b)
 er muss einen anerkannten und dringenden Bedarf belegen können;
 c) * Die Anlagen müssen zu Vorzugstarifen oder gratis zur Verfügung gestellt werden, insbesondere für Kurse, für vom kantonalen Sportamt
 organisierte J+S Lager, für kantonale Verbände, Clubs/Vereine, Schulen und für andere Organisationen mit sportlichem Hintergrund.
+
+9
+
+935.700
 4
 
 Keine Unterstützung wird gewährt für: *
@@ -514,9 +502,6 @@ Der Antragsteller muss der Kommission vor Beginn der Arbeiten ein begründetes G
 beigelegt sind. *
 5
 
-10
-
-935.700
 Die Bedingungen für die Gewährung einer Unterstützung und dessen
 Höhe werden in Anhang 3 festgelegt, der integraler Bestandteil dieses Reglements ist. *
 6
@@ -539,6 +524,9 @@ Die Bedingungen für die Gewährung einer Unterstützung und dessen
 Höhe werden in Anhang 4 festgelegt, der integraler Bestandteil dieses Reglements ist. *
 4
 
+10
+
+935.700
 Art. 21
 1
 
@@ -568,9 +556,7 @@ d) *
 …
 …
 …
-11
 
-935.700
 Eine zusätzliche Unterstützung von 20 Prozent des Grundbetrags kann
 für sportliche und körperliche Tätigkeiten, die speziell für Jugendliche bis
 zum vollendeten 20. Altersjahr organisiert werden, gewährt werden. *
@@ -593,6 +579,9 @@ Jeder Organisator einer erwähnten Veranstaltung muss die Nachwuchsförderung un
 Modalitäten. *
 7
 
+11
+
+935.700
 Der Organisator muss der Kommission vor der Veranstaltung ein Beitragsgesuch zustellen, dem ein Budget, die Beschreibung der Veranstaltung, inklusive der Freiwilligenarbeit und gegebenenfalls das detaillierte
 Programm der Jugendtätigkeit beizulegen ist. *
 8
@@ -615,9 +604,6 @@ b) * Sie sind Inhaber einer Talents Card von Swiss Olympic und damit als
 nationales Talent anerkannt;
 c) * Sie absolvieren eine schulische oder berufliche Ausbildung oder haben bereits eine Ausbildung nach der obligatorischen Schulzeit abgeschlossen;
 d) * Sie sind vorbildliche Vertreter für den Sport und betreiben kein Doping;
-12
-
-935.700
 e) * Sie haben vom kantonalen- und nationalen Sportverband einen positiven Vorentscheid oder vom nationalen Sportverband eine Vorselektion erhalten;
 f) * Sie sind im Wallis wohnhaft; die Kumulierung einer Unterstützung eines anderen Kantons ist nicht erlaubt.
 Der Antragsteller oder seine gesetzlichen Vertreter müssen der Kommission zu Beginn der Saison ein entsprechendes Gesuch einreichen, dem der
@@ -633,6 +619,9 @@ Höhe der Beiträge sind in Anhang 6 festgelegt, der integraler Bestandteil
 dieses Reglements ist. *
 4
 
+12
+
+935.700
 Am Ende der Saison müssen der Begünstigte oder seine gesetzlichen
 Vertreter der Kommission sämtliche Rechnungsbelege, welche im Zusammenhang mit der sportlichen Tätigkeit stehen, aushändigen. Der Betrag der
 Unterstützung wird anschliessend aufgrund der anerkannten Ausgaben berechnet. Die Unterstützung kann nicht höher sein als 2/3 des Fehlbetra ges. *
@@ -667,9 +656,6 @@ und ein 100-jähriges Jubiläum feiern, können unterstützt werden. *
 Der Antragsteller muss bei der Kommission vor der Veranstaltung ein Gesuch einreichen. *
 3
 
-13
-
-935.700
 Die Bedingungen für die Erteilung einer Unterstützung und die Höhe der
 Unterstützung werden in Anhang 8 festgelegt, der integraler Bestandteil
 dieses Reglements ist. *
@@ -690,6 +676,9 @@ Nachwuchssportler unterstützen. *
 Die Kommission legt jährlich die Höhe der Unterstützung zur Gesamtorganisation fest. *
 3
 
+13
+
+935.700
 Art. 26
 
 Kantonale Sportplattform
@@ -713,9 +702,6 @@ Verwendung des Sport-Toto-Fonds vom 10. Juni 1998, das interne Ausführungsregle
 des kantonalen Beratungsausschusses von J+S und Sport-Toto sowie Aufund Zuteilung der Sport-Toto-Finanzhilfen sowie ihre Ausführungsbestimmungen auf. *
 1
 
-14
-
-935.700
 Art. 28
 
 Übergangsbestimmungen
@@ -730,6 +716,9 @@ Inkrafttreten
 Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt rückwirkend am 1. Januar 2014 in Kraft.
 1
 
+14
+
+935.700
 A0 Anhänge
 Art. A0-1
 1
@@ -767,13 +756,6 @@ Ski Wallis
 
 285'000 *
 
-15
-
-935.700
-Kantonale Verbände
-
-Grundpauschale *
-
 Gym-Valais/Wallis *
 
 175'000 *
@@ -801,6 +783,12 @@ Walliser Eishockey-Verband *
 Walliser Schiesssport-Verband *
 
 49'000 *
+15
+
+935.700
+Kantonale Verbände
+
+Grundpauschale *
 
 Walliser Schwimm-Verband *
 
@@ -878,13 +866,6 @@ Kantonaler Boccia-Verband Wallis *
 
 3'500 *
 
-16
-
-935.700
-Kantonale Verbände
-
-Grundpauschale *
-
 Walliser Sportkegler-Verband *
 
 3'500 *
@@ -913,6 +894,13 @@ Rugby Valais *
 Kayak-Club Chablais *
 
 3'500 *
+
+16
+
+935.700
+Kantonale Verbände
+
+Grundpauschale *
 
 Walliser Unihockey-Verband *
 
@@ -951,10 +939,6 @@ a) * unter optimalen Rahmenbedingungen und unter der Leitung von diplomierten Tr
 b) * die Trainingszeiten auf ihre Unterrichtszeiten abzustimmen, sodass
 gleichzeitig ein Studium oder eine Berufslehre möglich ist und sich
 beide Aktivitäten miteinander vereinbaren lassen.
-
-17
-
-935.700
 2
 
 Höhe der finanziellen Unterstützung: *
@@ -965,6 +949,10 @@ Kommission jährlich bestimmt und berücksichtigen die Anzahl jungen
 Walliser, welche diese Zentren besuchen;
 b) * ist ein Ausbildungszentrum auf mehrere kantonale dezentrale
 Standorte verteilt, wird nur eine jährliche Unterstützung gewährt.
+
+17
+
+935.700
 3
 
 Zu den anerkannten Kosten zählen namentlich: *
@@ -1013,14 +1001,6 @@ Tartanbahn
 
 100'000 *
 
-18
-
-935.700
-Sportplätze, Spielfelder und
-Leichtathletikanlagen
-
-Höchstbeitrag in Franken *
-
 Leichtathletikanlagen (Bahnen,
 Weitsprunggrube, Wurfkreise und
 andere fixe Anlagen)
@@ -1038,6 +1018,14 @@ Eine Umkleidekabine für Frauenteams 12m² (höchsten 1) *
 Pro Umkleidekabinen für Schiedsrichter 12m² (höchstens 2) *
 
 6'000 *
+
+18
+
+935.700
+Sportplätze, Spielfelder und
+Leichtathletikanlagen
+
+Höchstbeitrag in Franken *
 
 Beleuchtung *
 
@@ -1090,13 +1078,6 @@ Eisfeld *
 
 Banden/Plexiglas/Boxen/Ersatzbän- 50'000 *
 ke, usw. *
-19
-
-935.700
-Eis-Hallen
-
-Höchstbeitrag in Franken *
-
 Bedachung *
 
 75'000 *
@@ -1117,6 +1098,13 @@ Pro Umkleidekabinen für Männerteams 42m² (höchstens 5) *
 Pro Umkleidekabinen für Frauenteams 24m² (höchstens 1) *
 
 12'000 *
+
+19
+
+935.700
+Eis-Hallen
+
+Höchstbeitrag in Franken *
 
 Pro Umkleidekabinen für Schiedsrichter 18m² (höchstens 2) *
 
@@ -1172,14 +1160,8 @@ Pro Umkleidekabine für Frauen
 Pro Umkleidekabine 9m² für Offiziel- 4'500 *
 le (höchsten 2) *
 Beleuchtung *
-20
 
 25'000
-
-935.700
-Curling-Halle:
-
-Höchstbeitrag in Franken *
 
 Uhr / Anzeigetafel pro Bahn *
 
@@ -1202,6 +1184,9 @@ Pro Umkleidekabine 24m² (höchstens 2) *
 
 12'000
 
+20
+
+935.700
 Der Beitrag beläuft sich auf 20 Prozent der anerkannten Kosten, wobei
 folgende Obergrenzen gelten: *
 7
@@ -1263,9 +1248,6 @@ Ballfang pro Feld (Gitter) *
 
 4'000
 
-21
-
-935.700
 Der Beitrag beläuft sich auf 20 Prozent der anerkannten Kosten, wobei
 folgende Obergrenzen gelten: *
 9
@@ -1293,6 +1275,12 @@ Höchstbeitrag in Franken *
 Driving Range
 
 12'000 *
+21
+
+935.700
+Golf-Practice
+
+Höchstbeitrag in Franken *
 
 Bewässerungssystem *
 
@@ -1351,13 +1339,6 @@ Beleuchtung *
 
 12'000
 
-22
-
-935.700
-BMX-Piste, Pump-Track
-
-Höchstbeitrag in Franken *
-
 Schutzeinzäunung/Gitter *
 
 6'000
@@ -1378,6 +1359,9 @@ Der Beitrag beläuft sich auf 20 Prozent der anerkannten Kosten, wobei
 folgende Obergrenzen gelten: *
 14
 
+22
+
+935.700
 Boccia-, Pétanque- und ähnliche
 Anlagen
 
@@ -1419,15 +1403,6 @@ Maschinen, Umkleidekabinen, Beleuchtung, usw. proportional der Benutzung eines K
 Unterstützung werden nur die von
 einem anerkannten Schwimmclub
 benützten Stunden berücksichtigt. *
-
-23
-
-935.700
-Schwimmbäder: Neubauten und
-Renovationen
-
-Höchstbeitrag in Franken *
-
 Innenbecken, inkl. Technikraum,
 300'000
 Maschinen, Umkleidekabinen, Beleuchtung, usw. proportional der
@@ -1440,6 +1415,9 @@ berücksichtigt. *
 Bemerkungen:
 a) Das Projekt muss der vom Bundesamt für Sport publizierten Norm 301
 Bäder – Grundlagen für Planung, Bau und Betrieb entsprechen.
+23
+
+935.700
 b) Der Walliser Schwimmverband muss für die Ausarbeitung eines Bauprojekts sowie für Sanierungs- und/oder Renovationsarbeiten konsultiert werden.
 c) Zum Erlernen des Schwimmens wird empfohlen, die Becken mit einem
 Hub-Boden auszurüsten. Eine spezielle Unterstützung von 20 Prozent, jedoch höchstens 50‘000 Franken, wird für diesen Hub-Boden gewährt.
@@ -1473,9 +1451,6 @@ Bergbahnen und Skipisten: *
 
 a) * Installationen von Bergbahnen sowie Beleuchtung und Erstellung von
 dauerhaften Skipisten erhalten keine Beiträge durch den Sport-Fonds.
-24
-
-935.700
 Der Beitrag beläuft sich auf 20 Prozent der anerkannten Kosten, wobei
 folgende Obergrenzen gelten: *
 19
@@ -1500,6 +1475,9 @@ Pro Umkleidekabine 30m² (höchstens 2)
 
 15'000
 
+24
+
+935.700
 A4 Anhang 4 zu Artikel 20 Absatz 4
 Art. A4-1
 
@@ -1529,9 +1507,6 @@ h) * Fahrzeuge;
 i) * Boote, welche nicht der Ausbildung und der Sicherheit von
 Wasserwettkämpfen dienen;
 j) * Flugzeuge;
-25
-
-935.700
 k) * Rettungsmaterial/-maschinen;
 l) * Verwaltungs- und Werbematerial;
 m) * Informatikmaterial (Hard- und Software);
@@ -1543,6 +1518,10 @@ q) * Tauchflaschen;
 r) * Tiere;
 s) * Musik- und Beschallungsanlagen, ausser für Synchronschwimmen;
 t) * Persönliche Waffen;
+
+25
+
+935.700
 u) * Zusätzliche Kosten (Transport, Lieferung, Montage, Zollkosten), welche 20 Prozent des Materialwertes überschreiten;
 v) * Fahrradträger, Skiträger, Anhänger, usw.
 Jegliches weitere Sportmaterial, welches nicht oben erwähnt ist, wird analog von der Kommission behandelt. *
@@ -1561,10 +1540,6 @@ a) * Wettkämpfe von Spitzensportlern, Amateuren und Junioren, internationalen J
 b) * Eine Zusage für eine finanzielle Unterstützung kann Organisatoren
 eingräumt werden, welche die Bedingungen erfüllen. Der definitive
 Betrag wird nach Vorlegen der vom Kontrollorgan revidierten Schlussabrechnung ausbezahlt. Dieser Betrag kann in keinem Fall höher ausfallen als der zugesagte Betrag;
-
-26
-
-935.700
 c) * Wettkämpfe von Spitzensportlern, Amateuren und Junioren, internationalen Juniorenturnieren, Volksläufen und sportliche Veranstaltungen, für welche ein finanzielles Zusage abgegeben wurde und die im
 letzten Moment aus Gründen höherer Gewalt abgesagt wurden, können gleichwohl eine finanzielle Unterstützung erhalten.
 d) * …
@@ -1578,29 +1553,41 @@ Abzug nachstehender Elemente:
 die anhaftenden Sozialleistungen,
 2. * Vertragskosten in Zusammenhang mit der Fernseh- und Internetproduktion, die dem Organisator Anrecht auf finanzielle Gegenleistung geben,
 3. * Mietkosten für Büroräumlichkeiten,
+
+26
+
+935.700
+
+b) *
+
+c) *
+
+d) *
+
+e) *
+
+f) *
+
+3
+
 4. * Kosten für die Vorbereitung von Pisten, ausgenommen die
 Kosten für den Bau von zeitliche beschränkten Beschneiungsanlagen (eine detaillierte und spezifische Abrechnung ist mitzuliefern),
 5. * der Anteil der Preisgelder, der 15 Prozent der anerkannten Ausgaben der Veranstaltung überschreitet;
-b) * Der Betrag der ordentlichen Unterstützung für einen Wettkampf ist
+Der Betrag der ordentlichen Unterstützung für einen Wettkampf ist
 berechnet zum Ansatz von 5 Prozent der anerkannten Ausgaben,
 mindestens 1'000 Franken und höchstens 50'000 Franken, auch
 wenn sich der Wettkampf auf mehrere aufeinanderfolgende Tage verteilt;
-c) * Wenn sich eine sportliche Veranstaltung/Wettkampf über mehrere
+Wenn sich eine sportliche Veranstaltung/Wettkampf über mehrere
 Tage erstreckt, so können höchstens zwei zusätzliche Tage abgerechnet werden. Jeder zusätzliche Tag gibt Anspruch auf 20 Prozent des
 Grundbetrages;
-d) * Wenn in diesem Rahmen eine spezielle und betreute Sporttätigkeit
+Wenn in diesem Rahmen eine spezielle und betreute Sporttätigkeit
 zugunsten von Jugendlichen bis zum vollendeten 20. Altersjahr organisiert wird, kann eine zusätzliche Unterstützung von 20 Prozent der
 ordentlichen Unterstützung gewährt werden. Diese Tätigkeit muss mit
 einem Budget, einem Programm und einer Buchführung belegt werden, die dem Sport-Fonds gleichzeitig mit der Anfrage oder der Abrechnung zuzustellen ist;
-
-27
-
-935.700
-e) * Ziehen sich Sportwettkämpfe, internationale Juniorenturniere, Volkslauf oder Veranstaltungen zur Förderung des Breitensports über mehrere aufeinanderfolgende Tage hin, darf die Unterstützung 80'000
+Ziehen sich Sportwettkämpfe, internationale Juniorenturniere, Volkslauf oder Veranstaltungen zur Förderung des Breitensports über mehrere aufeinanderfolgende Tage hin, darf die Unterstützung 80'000
 Franken nicht übersteigen;
-f) * Für Olympische Spiele, Welt- oder Europameisterschaften kann die
+Für Olympische Spiele, Welt- oder Europameisterschaften kann die
 Kommission eine höhere aussergewöhnliche Unterstützung beschliessen.
-3
 
 Sonderfälle
 
@@ -1618,7 +1605,9 @@ nationale Schlussrennen. *
 6
 
 …*
+27
 
+935.700
 7
 
 …*
@@ -1639,10 +1628,6 @@ a) * Grundsatz:
 vom Sport-Fonds finanziert wird, kann Sportlern, die unter 23
 Jahre alt sind und jenen über 23 Jahre, die für Olympische Spiele oder für Weltmeisterschaften von Sportarten, die Swiss Olympic angegliedert sind, aber nicht im Programm der Olympischen
 Spiele vorgesehen sind, subsidiär gewährt werden,
-
-28
-
-935.700
 2. * das Gesuch um Unterstützung muss zu Beginn der Saison eingereicht werden. Falls der Antrag den Bedingungen entspricht,
 erhalten der Antragsteller oder seine gesetzlichen Vertreter
 einen Brief, welcher das Eintreten auf das Gesuch bestätigt,
@@ -1657,6 +1642,10 @@ haben,
 4. * zusätzlich müssen Sportler, die älter als 23 Jahre als sind, im
 Besitz einer Bestätigung über deren Vorselektion durch den nationalen Verband für die Weltmeisterschaft von nicht-olympischen Sportarten und von Swiss Olympic für Sportarten, die auf
 dem Programm der Olympischen Spiele figurieren, sein;
+
+28
+
+935.700
 c) * Berechnung der Unterstützung: die Höhe des Stipendiums setzt sich
 aus den folgenden zwei Elementen zusammen:
 1. * das steuerpflichtige Nettoeinkommen der Eltern, des gesetzlichen Vertreters und/oder des volljährigen Antragstellers (Ziffer
@@ -1674,10 +1663,6 @@ Klasse),
 2. * Kosten, die verbunden sind mit den Wettkämpfen (Anmeldungen, Flugtickets ins Ausland und Hotelübernachtungen),
 3. * Trainingskosten (Sportlager in der Schweiz und im Ausland,
 Betreuung (Pauschale), weitere begründete Sportkosten),
-
-29
-
-935.700
 4. * Kosten für die sportliche Grundausrüstung (33 Prozent jedoch
 höchstens 6'000 Franken),
 5. * Übernachtung und Mahlzeiten, die für die Sporttätigkeit ausserhalb der Schulstruktur als unerlässlich und zugelassen gewertet
@@ -1690,6 +1675,10 @@ e) * Anerkannte Einnahmen: es werden nachstehende Einnahmen in Zusammenhang mit 
 2. * die Einkommen der nationalen- oder kantonalen Verbände,
 3. * institutionelle Einkommen (z.B. Schweizer Sporthilfe, Westschweizer Sporthilfe),
 4. * etwaige erhaltene Preisgelder (price money).
+
+29
+
+935.700
 Die Höhe des jährlichen Stipendiums entspricht 66 Prozent der anerkannten Nettoausgaben in Zusammenhang mit dem Sport, wobei folgende
 Höchstbeträge gelten: *
 3
@@ -1749,13 +1738,11 @@ Fr.
 Fr.
 2'500 *
 
-A7 … *
-Art. A7-1 * …
-30
-
 0
 
-935.700
+A7 … *
+Art. A7-1 * …
+
 A8 Anhang 8 zu Artikel 24 Absatz 4
 Art. A8-1
 
@@ -1773,7 +1760,7 @@ Kosten, bezogen auf die Aktivitäten des Basissports, wobei höchstens
 Der Antrag mit dem vorgesehenen Programm und dem Budget pro Tätigkeit muss der Kommission mindestens ein Jahr vor dem Jubiläum zugestellt werden. *
 3
 
-31
+30
 
 935.700
 
@@ -1830,8 +1817,6 @@ Beschluss
 28.11.2018
 28.11.2018
 28.11.2018
-
-32
 
 Inkrafttreten
 01.01.2014
@@ -2045,6 +2030,8 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 
+31
+
 935.700
 Beschluss
 28.11.2018
@@ -2161,6 +2148,8 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.12.2018
+
+32
 
 Element
 Art. 10 Abs. 2
@@ -2336,8 +2325,6 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 
-33
-
 935.700
 Beschluss
 28.11.2018
@@ -2450,8 +2437,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-34
 
 Element
 Art. 21 Abs. 1, a)
@@ -2622,6 +2607,8 @@ geändert
 
 RO/AGS 2018-073
 
+33
+
 935.700
 Beschluss
 28.11.2018
@@ -2689,6 +2676,8 @@ Inkrafttreten
 
 01.12.2018
 
+34
+
 Element
 Art. A0-1 Abs. 1,
 N°5
@@ -2701,11 +2690,11 @@ N°8
 Art. A1-1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-FussballVerband" /
+Tabelle,
 "Grundpauschale"
 Art. A1-1 Abs. 1,
-Tabelle,
+Tabelle, "Walliser
+FussballVerband" /
 "Grundpauschale"
 Art. A1-1 Abs. 1,
 Tabelle, "Ski
@@ -2758,22 +2747,10 @@ RO/AGS 2018-073
 
 Titel geändert
 geändert
-geändert
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-RO/AGS 2018-073
-
 umbenannt
 
 RO/AGS 2018-073
-
-geändert
-
 RO/AGS 2018-073
-
-umbenannt
-
 RO/AGS 2018-073
 
 geändert
@@ -2792,6 +2769,10 @@ geändert
 
 RO/AGS 2018-073
 
+geändert
+
+RO/AGS 2018-073
+
 umbenannt
 
 RO/AGS 2018-073
@@ -2804,7 +2785,13 @@ umbenannt
 
 RO/AGS 2018-073
 
-35
+geändert
+
+RO/AGS 2018-073
+
+umbenannt
+
+RO/AGS 2018-073
 
 935.700
 Beschluss
@@ -2856,8 +2843,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-36
 
 Element
 Art. A1-1 Abs. 1,
@@ -2953,6 +2938,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+35
+
 935.700
 Beschluss
 28.11.2018
@@ -3007,6 +2994,8 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
+
+36
 
 Element
 Art. A1-1 Abs. 1,
@@ -3110,8 +3099,6 @@ geändert
 
 RO/AGS 2018-073
 
-37
-
 935.700
 Beschluss
 28.11.2018
@@ -3170,8 +3157,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-38
 
 Element
 Art. A1-1 Abs. 1,
@@ -3284,6 +3269,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+37
+
 935.700
 Beschluss
 28.11.2018
@@ -3334,6 +3321,8 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
+
+38
 
 Element
 Art. A1-1 Abs. 1,
@@ -3435,8 +3424,6 @@ umbenannt
 
 RO/AGS 2018-073
 
-39
-
 935.700
 Beschluss
 28.11.2018
@@ -3505,8 +3492,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-40
 
 Element
 Art. A1-1 Abs. 1,
@@ -3630,6 +3615,8 @@ aufgehoben
 
 RO/AGS 2018-073
 
+39
+
 935.700
 Beschluss
 28.11.2018
@@ -3690,6 +3677,8 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
+
+40
 
 Element
 Art. A2-1 Abs. 1, b)
@@ -3800,8 +3789,6 @@ geändert
 
 RO/AGS 2018-073
 
-41
-
 935.700
 Beschluss
 28.11.2018
@@ -3844,8 +3831,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-42
 
 Element
 Art. A3-1 Abs. 2,
@@ -3946,6 +3931,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+41
+
 935.700
 Beschluss
 28.11.2018
@@ -3989,6 +3976,8 @@ Inkrafttreten
 
 01.12.2018
 
+42
+
 Element
 Art. A3-1 Abs. 2,
 Tabelle,
@@ -4021,6 +4010,10 @@ Verbands muss
 regelmässig in der
 Halle trainieren."
 Art. A3-1 Abs. 3,
+Tabelle,
+"Höchstbeitrag in
+Franken"
+Art. A3-1 Abs. 3,
 Tabelle, "Bau oder
 Renovation,
 inklusive fixe
@@ -4031,10 +4024,6 @@ kantonalen
 Verbands muss
 regelmässig in der
 Halle trainieren." /
-"Höchstbeitrag in
-Franken"
-Art. A3-1 Abs. 3,
-Tabelle,
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 4
@@ -4069,15 +4058,15 @@ umbenannt
 RO/AGS 2018-073
 RO/AGS 2018-073
 
-geändert
-
-RO/AGS 2018-073
-
 umbenannt
 
 RO/AGS 2018-073
 
 geändert
+
+RO/AGS 2018-073
+
+geändert
 umbenannt
 
 RO/AGS 2018-073
@@ -4086,8 +4075,6 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
-
-43
 
 935.700
 Beschluss
@@ -4131,8 +4118,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-44
 
 Element
 Art. A3-1 Abs. 4,
@@ -4230,6 +4215,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+43
+
 935.700
 Beschluss
 28.11.2018
@@ -4272,6 +4259,8 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
+
+44
 
 Element
 Art. A3-1 Abs. 4,
@@ -4370,8 +4359,6 @@ geändert
 
 RO/AGS 2018-073
 
-45
-
 935.700
 Beschluss
 28.11.2018
@@ -4414,8 +4401,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-46
 
 Element
 Art. A3-1 Abs. 5,
@@ -4517,6 +4502,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+45
+
 935.700
 Beschluss
 28.11.2018
@@ -4563,6 +4550,8 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
+
+46
 
 Element
 Art. A3-1 Abs. 5,
@@ -4613,9 +4602,7 @@ Tabelle, "Pro
 elektronische
 Scheibe"
 Art. A3-1 Abs. 7,
-Tabelle, "Pro
-elektronische
-Scheibe" /
+Tabelle,
 "Höchstbeitrag in
 Franken"
 
@@ -4661,11 +4648,9 @@ umbenannt
 RO/AGS 2018-073
 RO/AGS 2018-073
 
-geändert
+umbenannt
 
 RO/AGS 2018-073
-
-47
 
 935.700
 Beschluss
@@ -4720,11 +4705,11 @@ Inkrafttreten
 
 01.12.2018
 
-48
-
 Element
 Art. A3-1 Abs. 7,
-Tabelle,
+Tabelle, "Pro
+elektronische
+Scheibe" /
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 7,
@@ -4779,7 +4764,7 @@ Frauen 24m²
 (höchstens 1)"
 
 Änderung
-umbenannt
+geändert
 
 Quelle Publikation
 RO/AGS 2018-073
@@ -4829,6 +4814,8 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
+
+47
 
 935.700
 Beschluss
@@ -4880,6 +4867,8 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
+
+48
 
 Element
 Art. A3-1 Abs. 8,
@@ -4927,12 +4916,12 @@ Umkleidekabine
 in Franken"
 Art. A3-1 Abs. 10
 Art. A3-1 Abs. 10,
-Tabelle, "Driving
-Range" /
+Tabelle,
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 10,
-Tabelle,
+Tabelle, "Driving
+Range" /
 "Höchstbeitrag in
 Franken"
 
@@ -4977,16 +4966,14 @@ geändert
 RO/AGS 2018-073
 
 geändert
-geändert
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-
 umbenannt
 
 RO/AGS 2018-073
+RO/AGS 2018-073
 
-49
+geändert
+
+RO/AGS 2018-073
 
 935.700
 Beschluss
@@ -5043,8 +5030,6 @@ Inkrafttreten
 
 01.12.2018
 
-50
-
 Element
 Art. A3-1 Abs. 10,
 Tabelle,
@@ -5067,12 +5052,12 @@ Tabelle,
 (höchstens 10)"
 Art. A3-1 Abs. 11
 Art. A3-1 Abs. 11,
-Tabelle, "Bau und
-Renovation" /
+Tabelle,
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 11,
-Tabelle,
+Tabelle, "Bau und
+Renovation" /
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 12
@@ -5081,13 +5066,13 @@ Tabelle, "Bau einer
 Piste (olympischer
 Standard)"
 Art. A3-1 Abs. 12,
-Tabelle, "Bau einer
-Piste (olympischer
-Standard)" /
+Tabelle,
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 12,
-Tabelle,
+Tabelle, "Bau einer
+Piste (olympischer
+Standard)" /
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 12,
@@ -5126,16 +5111,6 @@ eingefügt
 RO/AGS 2018-073
 
 geändert
-geändert
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-
-umbenannt
-
-RO/AGS 2018-073
-
-geändert
 umbenannt
 
 RO/AGS 2018-073
@@ -5145,6 +5120,12 @@ geändert
 
 RO/AGS 2018-073
 
+geändert
+umbenannt
+
+RO/AGS 2018-073
+RO/AGS 2018-073
+
 umbenannt
 
 RO/AGS 2018-073
@@ -5156,6 +5137,12 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
+
+geändert
+
+RO/AGS 2018-073
+
+49
 
 935.700
 Beschluss
@@ -5212,6 +5199,8 @@ Inkrafttreten
 
 01.12.2018
 
+50
+
 Element
 Art. A3-1 Abs. 12,
 Tabelle, "Pro
@@ -5233,13 +5222,13 @@ Tabelle,
 /Gitter"
 Art. A3-1 Abs. 13
 Art. A3-1 Abs. 13,
-Tabelle, "Bau und
-Ausstattung der
-Anlagen" /
+Tabelle,
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 13,
-Tabelle,
+Tabelle, "Bau und
+Ausstattung der
+Anlagen" /
 "Höchstbeitrag in
 Franken"
 Art. A3-1 Abs. 14
@@ -5288,12 +5277,12 @@ eingefügt
 RO/AGS 2018-073
 
 geändert
-geändert
-
-RO/AGS 2018-073
-RO/AGS 2018-073
-
 umbenannt
+
+RO/AGS 2018-073
+RO/AGS 2018-073
+
+geändert
 
 RO/AGS 2018-073
 
@@ -5323,8 +5312,6 @@ eingefügt
 
 RO/AGS 2018-073
 
-51
-
 935.700
 Beschluss
 28.11.2018
@@ -5345,8 +5332,6 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
-
-52
 
 Element
 Art. A3-1 Abs. 14,
@@ -5404,6 +5389,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+51
+
 935.700
 Beschluss
 28.11.2018
@@ -5466,6 +5453,8 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.12.2018
+
+52
 
 Element
 Art. A3-1 Abs. 15,
@@ -5585,8 +5574,6 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 
-53
-
 935.700
 Beschluss
 28.11.2018
@@ -5699,8 +5686,6 @@ Inkrafttreten
 
 01.12.2018
 01.12.2018
-
-54
 
 Element
 Art. A4-1 Abs. 2, k)
@@ -5871,6 +5856,8 @@ eingefügt
 RO/AGS 2018-073
 RO/AGS 2018-073
 
+53
+
 935.700
 Beschluss
 28.11.2018
@@ -5961,6 +5948,12 @@ Inkrafttreten
 28.11.2018
 
 01.12.2018
+
+28.11.2018
+
+01.12.2018
+
+54
 
 Element
 Art. A6-1 Abs. 2,
@@ -6013,6 +6006,10 @@ Art. A6-1 Abs. 3,
 Tabelle, "von Fr.
 80'000 bis Fr.
 89'999"
+Art. A6-1 Abs. 3,
+Tabelle, "von Fr.
+90'000 bis Fr.
+99'999"
 
 Änderung
 eingefügt
@@ -6104,7 +6101,9 @@ umbenannt
 
 RO/AGS 2018-073
 
-55
+umbenannt
+
+RO/AGS 2018-073
 
 935.700
 Beschluss
@@ -6118,15 +6117,12 @@ Inkrafttreten
 01.12.2018
 
 28.11.2018
-
-01.12.2018
-
 28.11.2018
 28.11.2018
 28.11.2018
 28.11.2018
 28.11.2018
-28.11.2018
+10.03.2021
 
 01.12.2018
 01.12.2018
@@ -6134,8 +6130,7 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.12.2018
-
-56
+19.03.2021
 
 Element
 Art. A6-1 Abs. 3,
@@ -6146,10 +6141,6 @@ Franken)" / "von
 Fr. 90'000 bis Fr.
 99'999"
 Art. A6-1 Abs. 3,
-Tabelle, "von Fr.
-90'000 bis Fr.
-99'999"
-Art. A6-1 Abs. 3,
 Tabelle, "ab Fr.
 100'000"
 Titel A7
@@ -6158,15 +6149,12 @@ Art. A8-1
 Art. A8-1 Abs. 1
 Art. A8-1 Abs. 2
 Art. A8-1 Abs. 3
+Ingress
 
 Änderung
 geändert
 
 Quelle Publikation
-RO/AGS 2018-073
-
-umbenannt
-
 RO/AGS 2018-073
 
 eingefügt
@@ -6179,6 +6167,7 @@ Titel geändert
 geändert
 geändert
 eingefügt
+geändert
 
 RO/AGS 2018-073
 RO/AGS 2018-073
@@ -6186,12 +6175,16 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
+RO/AGS 2021-031
+
+55
 
 935.700
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 Ingress
 Art. 1 Abs. 1
 Art. 1 Abs. 2
@@ -6241,12 +6234,13 @@ Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 9 Abs. 3
 Art. 9 Abs. 4
-Art. 10 Abs. 1
+
+56
 
 Beschluss
 26.03.2014
 28.11.2018
-28.11.2018
+10.03.2021
 28.11.2018
 28.11.2018
 28.11.2018
@@ -6299,7 +6293,7 @@ Beschluss
 Inkrafttreten
 01.01.2014
 01.12.2018
-01.12.2018
+19.03.2021
 01.12.2018
 01.12.2018
 01.12.2018
@@ -6367,6 +6361,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -6400,11 +6395,11 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
 
 Quelle Publikation
 BO/Abl. 14/2014
 RO/AGS 2018-073
+RO/AGS 2021-031
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
@@ -6453,12 +6448,10 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-RO/AGS 2018-073
-
-57
 
 935.700
 Element
+Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 11 Abs. 1
 Art. 11 Abs. 1, a)
@@ -6514,11 +6507,9 @@ Art. 20 Abs. 2
 Art. 20 Abs. 3
 Art. 20 Abs. 4
 Art. 21
-Art. 21 Abs. 1
-
-58
 
 Beschluss
+28.11.2018
 28.11.2018
 28.11.2018
 28.11.2018
@@ -6607,8 +6598,10 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.12.2018
+01.12.2018
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -6697,6 +6690,7 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
+RO/AGS 2018-073
 
 28.11.2018
 
@@ -6715,9 +6709,7 @@ RO/AGS 2018-073
 28.11.2018
 28.11.2018
 28.11.2018
-28.11.2018
 
-01.12.2018
 01.12.2018
 01.12.2018
 01.12.2018
@@ -6737,7 +6729,6 @@ geändert
 geändert
 geändert
 Titel geändert
-geändert
 
 RO/AGS 2018-073
 RO/AGS 2018-073
@@ -6748,10 +6739,12 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-RO/AGS 2018-073
+
+57
 
 935.700
 Element
+Art. 21 Abs. 1
 Art. 21 Abs. 1, a)
 Art. 21 Abs. 1, b)
 Art. 21 Abs. 1, c)
@@ -6808,7 +6801,10 @@ N°3
 Art. A0-1 Abs. 1,
 N°4
 
+58
+
 Beschluss
+28.11.2018
 28.11.2018
 28.11.2018
 28.11.2018
@@ -6907,8 +6903,10 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.12.2018
+01.12.2018
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -7007,13 +7005,6 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-geändert
-
 RO/AGS 2018-073
 
 28.11.2018
@@ -7032,7 +7023,13 @@ geändert
 
 RO/AGS 2018-073
 
-59
+28.11.2018
+
+01.12.2018
+
+geändert
+
+RO/AGS 2018-073
 
 935.700
 Element
@@ -7084,8 +7081,6 @@ Art. A1-1 Abs. 1,
 Tabelle, "Walliser
 AmateurBasketballVerband"
 
-60
-
 Beschluss
 28.11.2018
 
@@ -7218,6 +7213,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+59
+
 935.700
 Element
 Art. A1-1 Abs. 1,
@@ -7262,6 +7259,8 @@ Volleyball-Verband"
 Art. A1-1 Abs. 1,
 Tabelle, "Walliser
 Judo- & Ju-JitsuVerband"
+
+60
 
 Beschluss
 28.11.2018
@@ -7362,8 +7361,6 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
-
-61
 
 935.700
 Element
@@ -7414,8 +7411,6 @@ Tabelle, "Walliser
 TischtennisVerband" /
 "Grundpauschale"
 
-62
-
 Beschluss
 28.11.2018
 
@@ -7523,6 +7518,8 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
+
+61
 
 935.700
 Element
@@ -7578,6 +7575,8 @@ Art. A1-1 Abs. 1,
 Tabelle, "Walliser
 OrientierungslaufGruppe"
 
+62
+
 Beschluss
 28.11.2018
 
@@ -7643,6 +7642,157 @@ RO/AGS 2018-073
 01.12.2018
 
 geändert
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+geändert
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+umbenannt
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+geändert
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+umbenannt
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+geändert
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+umbenannt
+
+RO/AGS 2018-073
+
+935.700
+Element
+Art. A1-1 Abs. 1,
+Tabelle, "Walliser
+OrientierungslaufGruppe" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle,
+"Kantonaler
+Boccia-Verband
+Wallis"
+Art. A1-1 Abs. 1,
+Tabelle,
+"Kantonaler
+Boccia-Verband
+Wallis" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "Walliser
+SportkeglerVerband"
+Art. A1-1 Abs. 1,
+Tabelle, "Walliser
+SportkeglerVerband" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "W.
+American-BillardVerband"
+Art. A1-1 Abs. 1,
+Tabelle, "W.
+American-BillardVerband" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "Union
+valaisanne des
+clubs d’échecs"
+Art. A1-1 Abs. 1,
+Tabelle, "Union
+valaisanne des
+clubs d’échecs" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "RuderKlub "Valais
+Léman""
+Art. A1-1 Abs. 1,
+Tabelle, "RuderKlub "Valais
+Léman"" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "Baseball
+Valais"
+
+Beschluss
+28.11.2018
+
+Inkrafttreten
+01.12.2018
+
+Änderung
+geändert
+
+Quelle Publikation
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+umbenannt
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+geändert
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+umbenannt
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+geändert
+
+RO/AGS 2018-073
+
+28.11.2018
+
+01.12.2018
+
+umbenannt
 
 RO/AGS 2018-073
 
@@ -7699,53 +7849,57 @@ RO/AGS 2018-073
 935.700
 Element
 Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-OrientierungslaufGruppe" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle,
-"Kantonaler
-Boccia-Verband
-Wallis"
-Art. A1-1 Abs. 1,
-Tabelle,
-"Kantonaler
-Boccia-Verband
-Wallis" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-SportkeglerVerband"
-Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-SportkeglerVerband" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "W.
-American-BillardVerband"
-Art. A1-1 Abs. 1,
-Tabelle, "W.
-American-BillardVerband" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "Union
-valaisanne des
-clubs d’échecs"
-Art. A1-1 Abs. 1,
-Tabelle, "Union
-valaisanne des
-clubs d’échecs" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "RuderKlub "Valais
-Léman""
-Art. A1-1 Abs. 1,
-Tabelle, "RuderKlub "Valais
-Léman"" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
 Tabelle, "Baseball
+Valais" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "Rugby
 Valais"
+Art. A1-1 Abs. 1,
+Tabelle, "Rugby
+Valais" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "KayakClub Chablais"
+Art. A1-1 Abs. 1,
+Tabelle, "KayakClub Chablais" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "Walliser
+UnihockeyVerband"
+Art. A1-1 Abs. 1,
+Tabelle, "Walliser
+UnihockeyVerband" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, "Walliser
+Ski-Alpinismus
+Verband"
+Art. A1-1 Abs. 1,
+Tabelle, "Walliser
+Ski-Alpinismus
+Verband" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle,
+"Subaquatique
+Valais"
+Art. A1-1 Abs. 1,
+Tabelle,
+"Subaquatique
+Valais" /
+"Grundpauschale"
+Art. A1-1 Abs. 1,
+Tabelle, ""
+Art. A1-1 Abs. 1,
+Tabelle, ""
+Art. A2-1
+Art. A2-1 Abs. 1
+Art. A2-1 Abs. 1, a)
+Art. A2-1 Abs. 1,
+a), 1.
+Art. A2-1 Abs. 1,
+a), 2.
 
 64
 
@@ -7845,161 +7999,6 @@ RO/AGS 2018-073
 
 01.12.2018
 
-umbenannt
-
-RO/AGS 2018-073
-
-935.700
-Element
-Art. A1-1 Abs. 1,
-Tabelle, "Baseball
-Valais" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "Rugby
-Valais"
-Art. A1-1 Abs. 1,
-Tabelle, "Rugby
-Valais" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "KayakClub Chablais"
-Art. A1-1 Abs. 1,
-Tabelle, "KayakClub Chablais" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-UnihockeyVerband"
-Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-UnihockeyVerband" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-Ski-Alpinismus
-Verband"
-Art. A1-1 Abs. 1,
-Tabelle, "Walliser
-Ski-Alpinismus
-Verband" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle,
-"Subaquatique
-Valais"
-Art. A1-1 Abs. 1,
-Tabelle,
-"Subaquatique
-Valais" /
-"Grundpauschale"
-Art. A1-1 Abs. 1,
-Tabelle, ""
-Art. A1-1 Abs. 1,
-Tabelle, ""
-Art. A2-1
-Art. A2-1 Abs. 1
-Art. A2-1 Abs. 1, a)
-Art. A2-1 Abs. 1,
-a), 1.
-Art. A2-1 Abs. 1,
-a), 2.
-
-Beschluss
-28.11.2018
-
-Inkrafttreten
-01.12.2018
-
-Änderung
-geändert
-
-Quelle Publikation
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-umbenannt
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-geändert
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-umbenannt
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-geändert
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-umbenannt
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-geändert
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-umbenannt
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-geändert
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-umbenannt
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
-geändert
-
-RO/AGS 2018-073
-
-28.11.2018
-
-01.12.2018
-
 aufgehoben
 
 RO/AGS 2018-073
@@ -8039,8 +8038,6 @@ RO/AGS 2018-073
 aufgehoben
 
 RO/AGS 2018-073
-
-65
 
 935.700
 Element
@@ -8092,8 +8089,6 @@ Tabelle,
 "Höchstbeitrag in
 Franken"
 
-66
-
 Beschluss
 28.11.2018
 28.11.2018
@@ -8213,6 +8208,8 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
+
+65
 
 935.700
 Element
@@ -8272,6 +8269,8 @@ Art. A3-1 Abs. 2,
 Tabelle,
 "Bewässerung"
 
+66
+
 Beschluss
 28.11.2018
 
@@ -8355,8 +8354,6 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
-
-67
 
 935.700
 Element
@@ -8415,8 +8412,6 @@ Tabelle, "Eisfeld" /
 "Höchstbeitrag in
 Franken"
 
-68
-
 Beschluss
 28.11.2018
 
@@ -8500,6 +8495,8 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
+
+67
 
 935.700
 Element
@@ -8556,6 +8553,8 @@ für Männerteams
 42m² (höchstens
 5)"
 
+68
+
 Beschluss
 28.11.2018
 
@@ -8639,8 +8638,6 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
-
-69
 
 935.700
 Element
@@ -8698,8 +8695,6 @@ gedeckte Eishalle
 (Innenanlage)"
 Art. A3-1 Abs. 5
 
-70
-
 Beschluss
 28.11.2018
 
@@ -8783,6 +8778,8 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
+
+69
 
 935.700
 Element
@@ -8843,6 +8840,8 @@ Umkleidekabine für
 Frauen 18m²
 (höchstens 1)"
 
+70
+
 Beschluss
 28.11.2018
 
@@ -8926,8 +8925,6 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
-
-71
 
 935.700
 Element
@@ -8985,8 +8982,6 @@ Scheibe" /
 "Höchstbeitrag in
 Franken"
 
-72
-
 Beschluss
 28.11.2018
 
@@ -9078,6 +9073,8 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
+
+71
 
 935.700
 Element
@@ -9136,6 +9133,8 @@ Umkleidekabine für
 Frauen 24m²
 (höchstens 1)"
 
+72
+
 Beschluss
 28.11.2018
 
@@ -9239,8 +9238,6 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
-
-73
 
 935.700
 Element
@@ -9298,8 +9295,6 @@ Tabelle,
 "Höchstbeitrag in
 Franken"
 
-74
-
 Beschluss
 28.11.2018
 
@@ -9399,6 +9394,8 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
+
+73
 
 935.700
 Element
@@ -9459,6 +9456,8 @@ Tabelle,
 "Höchstbeitrag in
 Franken"
 
+74
+
 Beschluss
 28.11.2018
 
@@ -9566,8 +9565,6 @@ RO/AGS 2018-073
 geändert
 
 RO/AGS 2018-073
-
-75
 
 935.700
 Element
@@ -9627,8 +9624,6 @@ Umkleidekabine
 18m² (höchstens
 4)"
 
-76
-
 Beschluss
 28.11.2018
 
@@ -9736,6 +9731,8 @@ RO/AGS 2018-073
 eingefügt
 
 RO/AGS 2018-073
+
+75
 
 935.700
 Element
@@ -9774,6 +9771,8 @@ Tabelle,
 "Höchstbeitrag in
 Franken"
 
+76
+
 Beschluss
 28.11.2018
 
@@ -9813,8 +9812,6 @@ RO/AGS 2018-073
 umbenannt
 
 RO/AGS 2018-073
-
-77
 
 935.700
 Element
@@ -9873,8 +9870,6 @@ Art. A4-1 Abs. 2, h)
 Art. A4-1 Abs. 2, i)
 Art. A4-1 Abs. 2, j)
 
-78
-
 Beschluss
 28.11.2018
 
@@ -9998,6 +9993,8 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
+
+77
 
 935.700
 Element
@@ -10057,6 +10054,8 @@ Art. A6-1 Abs. 2, b)
 Art. A6-1 Abs. 2,
 b), 1.
 
+78
+
 Beschluss
 28.11.2018
 28.11.2018
@@ -10280,8 +10279,6 @@ eingefügt
 
 RO/AGS 2018-073
 RO/AGS 2018-073
-
-79
 
 935.700
 Element
@@ -10336,8 +10333,6 @@ Tabelle, "von Fr.
 80'000 bis Fr.
 89'999"
 
-80
-
 Beschluss
 28.11.2018
 
@@ -10518,6 +10513,8 @@ umbenannt
 
 RO/AGS 2018-073
 
+79
+
 935.700
 Element
 Art. A6-1 Abs. 3,
@@ -10540,6 +10537,8 @@ Art. A8-1
 Art. A8-1 Abs. 1
 Art. A8-1 Abs. 2
 Art. A8-1 Abs. 3
+
+80
 
 Beschluss
 28.11.2018
@@ -10596,5 +10595,3 @@ RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
 RO/AGS 2018-073
-
-81
