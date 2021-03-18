@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordonnance du 28 mars 2018 instituant des mesures à l'encontre du Venezuela"
 lang: "fr"
-version: "2020-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20201127/fr/xml/fedlex-data-admin-ch-eli-cc-2018-191-20201127-fr-xml-1.xml"
+version: "2021-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20210319/fr/xml/fedlex-data-admin-ch-eli-cc-2018-191-20210319-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre du Venezuela
 
-du 28 mars 2018 (Etat le 27 novembre 2020)
+du 28 mars 2018 (Etat le 19 mars 2021)
 
 Le Conseil fédéral suisse,
 

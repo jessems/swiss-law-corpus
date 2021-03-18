@@ -4,8 +4,8 @@ sr: "946.231.178.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/191"
 title: "Ordinanza del 28 marzo 2018 che istituisce provvedimenti nei confronti del Venezuela"
 lang: "it"
-version: "2020-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20201127/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20201127-it-xml-1.xml"
+version: "2021-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/191/20210319/it/xml/fedlex-data-admin-ch-eli-cc-2018-191-20210319-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>del Venezuela
 
-del 28 marzo 2018 (Stato 27 novembre 2020) (Stato 27 novembre 2020)
+del 28 marzo 2018 (Stato 19 marzo 2021) (Stato 19 marzo 2021)
 
 Il Consiglio federale svizzero,
 
