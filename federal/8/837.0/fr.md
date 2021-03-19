@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (Loi sur l'assurance-chômage, LACI)"
 short: "LACI"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20210101-fr-xml-1.xml"
+version: "2021-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20210320/fr/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20210320-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur l’assurance-chômage obligatoire et l’indemnité en c
 
 (Loi sur l’assurance-chômage, LACI)
 
-du 25 juin 1982 (Etat le 1<sup>er</sup> janvier 2021)
+du 25 juin 1982 (Etat le 20 mars 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1444,7 +1444,7 @@ L’assurance est financée par:
 
 <sup>2</sup> ...[^347]
 
-<sup>3</sup> En 2020, la Confédération verse une participation extraordinaire au fonds de compensation. La somme totale de la participation extraordinaire est calculée sur la base des dépenses engagées pour l’indemnité en cas de réduction de l’horaire de travail pendant les périodes de décompte de l’année 2020.[^348]
+<sup>3</sup> La Confédération verse une participation extraordinaire au fonds de compensation en 2020 et en 2021. La somme totale des participations extraordinaires versées en 2020 et en 2021 est calculée sur la base des dépenses engagées pour l’indemnité en cas de réduction de l’horaire de travail pendant les périodes de décompte de chacune de ces années.[^348]
 
 <sup>4</sup> S’il est prévisible que la dette du fonds de compensation dépassera, à la fin de l’année 2021, 2,5 % de la somme des salaires soumis à cotisation et si ce dépassement est lié à l’épidémie de COVID-19, la Confédération peut verser une participation extraordinaire au fonds de compensation.[^349]
 
@@ -1821,6 +1821,10 @@ Date de l’entrée en vigueur: <br>Art. 51 à 58 et 109: 1<sup>er</sup> janvier
 
 Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures au montant maximal du gain assuré, jusqu’à la fin de l’année au cours de laquelle le capital propre du fonds de compensation, sous déduction des fonds de roulement nécessaires à l’exploitation, atteint ou dépasse 0,5 milliard de francs. La compétence du Conseil fédéral de percevoir une cotisation de 1 % au plus sur ces tranches de salaires en vertu de l’art. 90*c*, al. 1, est alors supprimée.
 
+# Disposition transitoire de la modification du 19 mars 2021[^476]
+
+Les chômeurs, qui ont atteint l’âge de 60 ans jusqu’au 1<sup>er</sup> juillet 2021 et qui ont cotisé pendant au moins 20 ans à l’AVS, n’arrivent pas en fin de droit dans l’assurance-chômage à partir du 1<sup>er</sup> janvier 2021 jusqu’à l’entrée en vigueur de la loi fédérale du 19 juin 2020 sur les prestations transitoires pour les chômeurs âgés[^477].
+
 [^1]: [RS 1 3; RO 1976 2001]. Aux disp. mentionnées correspondent actuellement les art. 110, al. 1, let. a et c, et 114 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2677; FF 1999 4601).
 [^3]: FF 1980 III 485
@@ -2168,7 +2172,7 @@ Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures a
 [^345]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
 [^346]: Introduit par le ch. I de la LF du 22 mars 2002 (RO 2003 1728; FF 2001 2123). Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er avr. 2011 (RO 2011 1167; FF 2008 7029).
 [^347]: Introduit par le ch. I 3 de la LF du 30 sept. 2011 sur les mesures visant à atténuer les effets du franc fort et à améliorer la compétitivité, en vigueur du 1er oct. 2011 au 30 sept. 2012 (RO 2011 4497; FF 2011 6217).
-[^348]: Introduit par le ch. I de la LF du 25 sept. 2020 (Financement additionnel de l’assurance-chômage), en vigueur du 26 sept. 2020 au 31 déc. 2022 (RO 2020 3847; FF 2020 6465).
+[^348]: Introduit par le ch. I de la LF du 25 sept. 2020 (Financement additionnel de l’assurance-chômage) (RO 2020 3847; FF 2020 6465). Nouvelle teneur selon le ch. I de la LF du 19 mars 2021 (Participation extraordinaire 2021 au fonds de compensation), en vigueur du 20 mars 2021 au 31 déc. 2021 (RO 2021 154; FF 2021 285).
 [^349]: Introduit par le ch. I de la LF du 25 sept. 2020 (Financement additionnel de l’assurance-chômage), en vigueur du 26 sept. 2020 au 31 déc. 2022 (RO 2020 3847; FF 2020 6465).
 [^350]: Introduit par le ch. I de la LF du 22 mars 2002, en vigueur depuis le 1er juil. 2003 (RO 2003 1728; FF 2001 2123).
 [^351]: [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 app. ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la LF du 7 oct. 2005 (RS 611.0).
@@ -2296,3 +2300,5 @@ Une cotisation de 1 % est prélevée sur les tranches de salaires supérieures a
 [^473]: RO 2003 1728. Abrogées par le ch. II 46 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^474]: RO 2011 1167 . Abrogée par le ch. II de la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 3519; FF 2013 1715).
 [^475]: RO 2013 3519; FF 2013 1715
+[^476]: RO 2021 153; FF 2021 285
+[^477]: RS 837.2; FF 2020 5357
