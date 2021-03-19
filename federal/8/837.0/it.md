@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184"
 title: "Legge federale del 25 giugno 1982 sull'assicurazione obbligatoria contro la disoccupazione e l'indennità per insolvenza (Legge sull'assicurazione contro la disoccupazione, LADI)"
 short: "LADI"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20210101-it-xml-1.xml"
+version: "2021-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/2184_2184_2184/20210320/it/xml/fedlex-data-admin-ch-eli-cc-1982-2184_2184_2184-20210320-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’assicurazione obbligatoria contro<br>la disoccupazione 
 
 (Legge sull’assicurazione contro la disoccupazione, LADI**[^1]**)
 
-del 25 giugno 1982 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 25 giugno 1982 (Stato 20 marzo 2021) (Stato 20 marzo 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1443,7 +1443,7 @@ L’assicurazione contro la disoccupazione è finanziata con:
 
 <sup>2</sup> ...[^342]
 
-<sup>3</sup> Nel 2020 la Confederazione eroga un contributo straordinario al fondo di compensazione. L’importo totale del contributo straordinario è calcolato in base alle spese generate dall’indennità per lavoro ridotto nei periodi di conteggio dell’anno 2020.[^343]
+<sup>3</sup> Nel 2020 e nel 2021 la Confederazione eroga un contributo straordinario al fondo di compensazione. Gli importi totali dei contributi straordinari per gli anni 2020 e 2021 sono calcolati in base alle spese generate dall’indennità per lavoro ridotto nei periodi di conteggio del pertinente anno.[^343]
 
 <sup>4</sup> Se è prevedibile che alla fine del 2021 il debito del fondo di compensazione superi il 2,5 per cento della somma dei salari soggetti a contribuzione e se questo superamento è riconducibile all’epidemia di COVID-19, la Confederazione può erogare al fondo di compensazione un contributo straordinario.[^344]
 
@@ -1820,6 +1820,10 @@ Data dell’entrata in vigore:<br>art. 51 a 58 e 109: 1° gennaio 1983[^468]<sup
 
 Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazione, dedotto il capitale di esercizio necessario per la gestione, raggiunge almeno 0,5 miliardi di franchi, è riscosso un contributo dell’1 per cento sulla parte di salario che supera il guadagno massimo assicurato. La competenza del Consiglio federale di riscuotere un contributo massimo dell’1 per cento su tale parte di salario secondo l’articolo 90*c* capoverso 1 è soppressa.
 
+# Disposizione transitoria della modifica del 19 marzo 2021[^473]
+
+Tra il 1° gennaio 2021 e l’entrata in vigore della legge federale del 19 giugno 2020[^474] sulle prestazioni transitorie per i disoccupati anziani i disoccupati che compiono 60 anni entro il 1° luglio 2021 e che hanno pagato i contributi all’AVS durante almeno 20 anni non esauriscono il diritto alle indennità di disoccupazione.
+
 [^1]: Nuova abbreviazione giusta il n. I della LF del 5 ott. 1990, in vigore dal 1° gen. 1992 (RU 1991 2125; FF 1989 III 325). Di questa mod. è tenuto conto in tutto il presente testo.
 [^2]: [CS 1 3; RU 1976 2001]. Alle disp. menzionate corrispondono ora gli art. 110 cpv. 1 lett. a e c nonché 114 della Cost. del 18 apr. 1999 (RS 101).
 [^3]: Nuovo testo giusta l’all. n. 2 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2677; FF 1999 4303).
@@ -2162,7 +2166,7 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^340]: Nuovo testo giusta il n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^341]: Introdotto dal n. I della LF del 22 mar. 2002 (RU 2003 1728; FF 2001 1967). Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° apr. 2011 (RU 2011 1167; FF 2008 6761).
 [^342]: Introdotto dal n. I 3 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco e migliorare la competitività, in vigore dal 1° ott. 2011 al 30 set. 2012 (RU 2011 4497; FF 2011 6005).
-[^343]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione), in vigore dal 26 set. 2020 al 31 dic. 2022 (RU 2020 3847; FF 2020 5879).
+[^343]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione) (RU 2020 3847; FF 2020 5879). Nuovo testo giusta il n. I della LF del 19 mar. 2021 (Contributo straordinario 2021 al fondo di compensazione), in vigore dal 20 mar. 2021 al 31 dic. 2021 (RU 2021 154; FF 2021 285).
 [^344]: Introdotto dal n. I della LF del 25 set. 2020 (Finanziamento supplementare dell’assicurazione contro la disoccupazione), in vigore dal 26 set. 2020 al 31 dic. 2022 (RU 2020 3847; FF 2020 5879).
 [^345]: Introdotto dal n. I della LF del 22 mar. 2002, in vigore dal 1° lug. 2003 (RU 2003 1728; FF 2001 1967).
 [^346]: [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471, 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]. Vedi ora: la LF del 7 ott. 2005 (RS 611.0).
@@ -2292,3 +2296,5 @@ Sino alla fine dell’anno nel quale il capitale proprio del fondo di compensazi
 [^470]: RU 2003 1728. Abrogata dal n. II 46 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
 [^471]: RU 2011 1167. Abrogata dal n. II della LF del 21 giu. 2013, con effetto dal 1° gen. 2014 (RU 2013 3519; FF 2013 1645).
 [^472]: RU 2013 3519; FF 2013 1645
+[^473]: RU 2021 153; FF 2021 285
+[^474]: RS 837.2; FF 2020 4935
