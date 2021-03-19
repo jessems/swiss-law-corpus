@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2020-10-17"
-source: "https://www.lexfind.ch/tolv/200059/fr"
+version: "2021-03-20"
+source: "https://www.lexfind.ch/tolv/200679/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -316,9 +316,12 @@ c) l’office cantonal du génie civil, qui comprend :
 1° la direction administrative et des grands projets,
 2° la direction des ponts et chaussées,
 3° la direction de l'entretien des routes; (3)
-d) l’office cantonal des véhicules, qui comprend : (3)
-1° le service cantonal des véhicules,
-2° le service cantonal de la fourrière des véhicules;
+d) l'office cantonal des véhicules, qui comprend :
+1° la direction des prestations,
+2° la direction de la gestion des risques et de la qualité,
+3° la direction des finances,
+4° la direction administrative et des ressources humaines,
+5° la direction juridique;(14)
 e) l’office cantonal des bâtiments, qui comprend : (3)
 1° la direction des constructions,
 2° la direction des rénovations et transformations,
@@ -378,10 +381,10 @@ a) l’office cantonal des assurances sociales, comprenant :
 familiales, caisses d’allocations familiales des administrations et institutions cantonales),
 2° l’office cantonal de l’assurance-invalidité;
 b) le fonds cantonal de compensation de l’assurance-maternité; (3)
+
 c) le fonds cantonal de compensation des allocations familiales;
 d) l’Hospice général (HG);
 e) les établissements publics pour l’intégration (EPI);
-
 f) les établissements pour personnes handicapées (EPH);
 g) la Fondation genevoise pour l'animation socioculturelle (FASe);(4)
 h) le Fonds de répartition des bénéfices de la Loterie romande; (13)
@@ -444,6 +447,10 @@ Entrée en vigueur
 02.09.2020
 17.10.2020
 
+17.03.2021
+
+20.03.2021
+
 Modifications :
 1. n.t. : 1/1c, 4 (note), 4/1 phr. 1
 2. n. : 5/1f, 5/1g, 5/2c, 5/2d, 5/2e, 5/2f, 5/2g, 7/2d;
@@ -465,3 +472,4 @@ a. : 9/1d
 13. n. : 3/1i, 6/2k, 9/2j;
 n.t. : 1, 2, 3/1d, 3/1h, 3/2, 4/1j 2°, 6/1a, 6/1b, 6/1f, 7/1e 5°, 9/2h;
 a. : 10 (d. : 11-13 >> 10-12)
+14. n.t. : 7/1d
