@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210315/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210315-en-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210322/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210322-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 15 March 2021)
+of 27 January 2021 (Status as of 22 March 2021)
 
 The Swiss Federal Council,
 
@@ -256,17 +256,29 @@ Bahrain
 
 Barbados
 
+Belgium
+
 Brazil
+
+Bulgaria
 
 Chile
 
 Czech Republic
 
+Cyprus
+
 Estonia
+
+Hungary
 
 Ireland
 
 Israel
+
+Jordan
+
+Kosovo
 
 Kuwait
 
@@ -290,7 +302,17 @@ Montenegro
 
 Netherlands
 
+North Macedonia
+
+Occupied Palestinian Territory
+
 Peru
+
+Poland
+
+Qatar
+
+Romania
 
 San Marino
 
@@ -302,9 +324,9 @@ Slovakia
 
 Slovenia
 
-St Lucia
-
 South Africa
+
+St Lucia
 
 Sweden
 
@@ -314,11 +336,18 @@ United Kingdom
 
 United States of America
 
+Uruguay
+
 ## 2. Regions in neighbouring countries
+
+Regions in Germany:
+
+- – State of Thüringen
 
 Regions in France:
 
 - – Centre-Val de Loire Region
+- – Corsica Region
 - – Hauts-de-France Region
 - – Île de France Region
 - – Normandy Region
@@ -331,21 +360,27 @@ Regions in Italy:
 
 - – Abruzzo Region
 - – Apulia Region
+- – Basilicata Region
 - – Emilia Romagna Region
 - – Friuli Venezia Giulia Region
 - – Campania Region
+- – Lazio Region
 - – Liguria Region
 - – Marche Region
 - – Molise Region
 - – Tuscany Region
 - – Umbria Region
+- – Veneto Region
 
 Regions in Austria:
 
+- – State of Burgenland
 - – State of Carinthia
 - – State of Lower Austria
+- – State of Upper Austria
 - – State of Salzburg
 - – State of Styria
+- – State of Vienna
 
 Annex 2
 
