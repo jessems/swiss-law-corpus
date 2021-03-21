@@ -4,8 +4,8 @@ sr: "412.101.220.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/678"
 title: "Ordonnance du SEFRI du 21 août 2020 sur la formation professionnelle initiale d'assistante socio-éducative / assistant socio-éducatif avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-678-20210101-fr-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20210322/fr/xml/fedlex-data-admin-ch-eli-cc-2020-678-20210322-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale<br>d’assistante socio-éducative / assistant socio-éducatif<br>avec certificat fédéral de capacité (CFC)
 
-du 21 août 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 août 2020 (État le 22 mars 2021)
 
 | 94308 | Assistante socio-éducative CFC / assistant socio-éducatif CFC |
 |---|---|
@@ -26,7 +26,7 @@ du 21 août 2020 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1], <br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2], <br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^3],
 
 arrête:
 
@@ -132,7 +132,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 2. participer à la planification de prestations favorisant l’éducation et le développement,
   - 3. suggérer et mettre en œuvre des prestations adaptées aux groupes et aux enfants,
   - 4. participer à l’analyse et à l’évaluation des prestations d’éducation et de développement,
-  - 5. soutenir les personnes en situation de handicap dans l’expression de leurs préoccupations et de leurs besoins quant à l’organisation de leur vie,
+  - 5.[^4] soutenir les personnes en situation de handicap dans l’expression de leurs préoccupations et de leurs besoins quant à l’organisation de leur vie,
   - 6. participer à la planification de prestations et d’activités pour les personnes en situation de handicap,
   - 7. accompagner les personnes en situation de handicap lors de la réalisation de prestations et d’activités,
   - 8. participer à l’évaluation des prestations et des activités pour les personnes en situation de handicap,
@@ -202,7 +202,7 @@ Dans le cadre d’une formation initiale en école, la formation à la pratique 
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^4].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^5].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -235,7 +235,7 @@ Dans le cadre d’une formation initiale en école, la formation à la pratique 
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^5] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -344,7 +344,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 1 | Mise en œuvre de compétences transversales Accompagnement au quotidien Encouragement de l’autonomie et de la participation Travail au sein d’une organisation et en équipe | 120 min |  | 70 % |
 | 2 | Gestes adéquats dans des situations d’accompagnement spécifiques Soutien à l’éducation et au développement, maintien et amélioration de la qualité de vie | 60 min |  | 30 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -447,7 +447,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 16 juin 2005 sur la formation professionnelle initiale d’assistant socio-éducatif avec certificat fédéral de capacité (CFC)[^7] est abrogée.
+L’ordonnance du SEFRI du 16 juin 2005 sur la formation professionnelle initiale d’assistant socio-éducatif avec certificat fédéral de capacité (CFC)[^8] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -480,7 +480,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Le plan de formation du 21 août 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^6]: RS 412.101.241
-[^7]: [RO 2005 2913, 2017 7331 ch. I 7 et II 7]
+[^4]: Erratum du 22 mars 2021, ne concerne que le texte italien (RO 2021 161).
+[^5]: RS 412.101.241
+[^6]: Le plan de formation du 21 août 2020 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^7]: RS 412.101.241
+[^8]: [RO 2005 2913, 2017 7331 ch. I 7 et II 7]

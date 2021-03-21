@@ -4,16 +4,16 @@ sr: "412.101.220.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/678"
 title: "Ordinanza della SEFRI del 21 agosto 2020 sulla formazione professionale di base Operatrice socioassistenziale / Operatore socioassistenziale con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-678-20210101-it-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20210322/it/xml/fedlex-data-admin-ch-eli-cc-2020-678-20210322-it-xml-7.xml"
 format: "akn"
 ---
 
 412.101.220.14
 
-Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Operatrice socioassistenziale / Operatore socioassistenziale<br>con attestato federale di capacità (AFC)
+Ordinanza della SEFRI <br>sulla formazione professionale di base <br>Operatrice socioassistenziale / Operatore socioassistenziale <br>con attestato federale di capacità (AFC)
 
-del 21 agosto 2020 (Stato 1° gennaio 2021)
+del 21 agosto 2020 (Stato 22 marzo 2021) (Stato 22 marzo 2021)
 
 | 94308 | Operatrice socioassistenziale AFC/ Operatore socioassistenziale AFC |
 |---|---|
@@ -26,7 +26,7 @@ del 21 agosto 2020 (Stato 1° gennaio 2021)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
-visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale;<br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr);<br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
+visto l’articolo 19 della legge del 13 dicembre 2002[^1] sulla formazione professionale; <br>visto l’articolo 12 dell’ordinanza del 19 novembre 2003[^2] sulla formazione professionale (OFPr); <br>visto l’articolo 4 capoverso 4 dell’ordinanza del 28 settembre 2007[^3] sulla protezione dei giovani lavoratori (OLL 5),
 
 ordina:
 
@@ -132,15 +132,15 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
   - 2. partecipare alla pianificazione delle offerte che favoriscono la formazione e lo sviluppo,
   - 3. proporre e attuare offerte riferite a gruppi e a bambini,
   - 4. partecipare all’analisi e alla valutazione delle offerte formative e di sviluppo,
-  - 5. aiutare le persone con disabilità a esprimere le proprie richieste ed esigenze su come organizzare la propria vita,
+  - 5.[^4] aiutare le persone con disabilità a esprimere le proprie richieste e i propri bisogni su come organizzare la propria vita,
   - 6. partecipare alla pianificazione delle offerte e attività per persone con disabilità,
   - 7. aiutare le persone con disabilità a sfruttare offerte e svolgere attività,
   - 8. partecipare alla valutazione delle offerte e attività per persone con disabilità,
-  - 9. partecipare all’identificazione delle esigenzei e degli interessi e riconoscere i contesti in cui le persone anziane hanno bisogno di assistenza,
+  - 9.[^5] partecipare all’identificazione dei bisogni e degli interessi e riconoscere i contesti in cui le persone anziane hanno bisogno di assistenza,
   - 10. partecipare alla pianificazione delle offerte e attività di assistenza per persone anziane,
   - 11. aiutare le persone anziane a sfruttare offerte e svolgere attività,
   - 12. partecipare alla valutazione delle offerte per persone anziane,
-  - 13. partecipare all’identificazione delle esigenze e riconoscere i contesti in cui le persone assistite hanno bisogno di assistenza,
+  - 13.[^6] partecipare all’identificazione dei bisogni e riconoscere i contesti in cui le persone assistite hanno bisogno di assistenza,
   - 14. partecipare alla pianificazione delle offerte e attività per le persone assistite,
   - 15. aiutare le persone assistite a sfruttare offerte e svolgere attività,
   - 16. partecipare alla valutazione delle offerte e attività per le persone assistite.
@@ -202,7 +202,7 @@ Nel quadro della formazione di base organizzata dalla scuola la formazione profe
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^4] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -227,7 +227,7 @@ Nel quadro della formazione di base organizzata dalla scuola la formazione profe
 | 3 | 8 | Comportamento in specifiche situazioni di accompagnamento |  | 2 | 2 | 2 | 2 |
 | **Totale****giorni** |  |  |  | **20** | **20** | **20** | **20** |
 
-<sup>3</sup> I corsi 1, 4 e 7 non sono sprecificati in base agli indirizzi professionali.
+<sup>3</sup> I corsi 1, 4 e 7 vengono frequentati dalle persone in formazione di tutti gli indirizzi professionali.[^8]
 
 <sup>4</sup> Nell’ultimo semestre della formazione professionale di base non si possono svolgere corsi interaziendali.
 
@@ -235,7 +235,7 @@ Nel quadro della formazione di base organizzata dalla scuola la formazione profe
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^5] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -330,7 +330,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 
 | Voce | Contenuto | Ponderazione |
 |---|---|---|
-| 1 | Campi di competenze operative | 70 % |
+| 1 | Tutti i campi di competenze operative[^10] | 70 % |
 | 2 | Colloquio professionale | 30 % |
 
 - b.
@@ -343,7 +343,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 1 | Competenze trasversali Accompagnamento quotidiano Sostegno all’autonomia e alla partecipazione Lavoro in un’organizzazione e in un’équipe | 120 min. |  | 70 % |
 | 2 | Comportamento in specifiche situazioni di accompagnamento Sostegno alla formazione, allo sviluppo, al mantenimento e alla promozione della qualità di vita | 60 min. |  | 30 % |
 
-- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -448,7 +448,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 16 giugno 2005<sup>[^7]</sup> sulla formazione professionale di base per operatori socioassistenziali con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 16 giugno 2005<sup>[^12]</sup> sulla formazione professionale di base per operatori socioassistenziali con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -470,8 +470,8 @@ Sono equivalenti all’attestato federale di capacità di cui all’articolo 21:
     - – assistenza agli handicappati
     - – assistenza agli anziani
     - – operatore socioassistenziale,
-  - 2. i certificati cantonali di capacità e i certificati riconosciuti dall’associazione *Schweizerischer Krippe**n**verband* *(SKV)* per educatori della prima infanzia (formazione triennale),
-  - 3. i certificati riconosciuti dall’associazione *Verband für anthroposophische Heilpädagogik und Sozialth**e**rapie in der Schweiz (VaHS*) per l’assistenza agli handicappati (formazione triennale);
+  - 2. i certificati cantonali di capacità e i certificati riconosciuti dall’associazione *Schweizerischer Krippenverband* *(SKV)* per educatori della prima infanzia (formazione triennale),
+  - 3. i certificati riconosciuti dall’associazione *Verband für anthroposophische Heilpädagogik und Sozialtherapie in der Schweiz (VaHS*) per l’assistenza agli handicappati (formazione triennale);
 
 c. Le formazioni cantonali riconosciute dalla CDPE, dalla CDOS e dalla SKV iniziate nel 2005.
 
@@ -482,7 +482,12 @@ La presente ordinanza entra in vigore il 1° gennaio 2021.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: RS 412.101.241
-[^5]: Il piano del 21 agosto 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
-[^6]: RS 412.101.241
-[^7]: [RU 2005 2913, 2017 7331 n. I 7 e II 7]
+[^4]: Correzione del 22 mar. 2021 (RU 2021 161).
+[^5]: Correzione del 22 mar. 2021 (RU 2021 161).
+[^6]: Correzione del 22 mar. 2021 (RU 2021 161).
+[^7]: RS 412.101.241
+[^8]: Correzione del 22 mar. 2021 (RU 2021 161).
+[^9]: Il piano del 21 agosto 2020 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z.
+[^10]: Correzione del 22 mar. 2021 (RU 2021 161).
+[^11]: RS 412.101.241
+[^12]: [RU 2005 2913, 2017 7331 n. I 7 e II 7]
