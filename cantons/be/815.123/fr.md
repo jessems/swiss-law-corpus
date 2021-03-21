@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-03-11"
-source: "https://www.lexfind.ch/tolv/200613/fr"
+version: "2021-03-22"
+source: "https://www.lexfind.ch/tolv/202076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 11.03.2021)
+du 04.11.2020 (état au 22.03.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -136,19 +136,7 @@ La vente d'aliments ou de boissons à consommer sur place n'est pas autorisée s
 
 2.2a Initiatives populaires et demandes de vote populaire au niveau
 cantonal et communal *
-Art. 8a *
-
-…
-
-Art. 8b *
-
-…
-
-Art. 8c *
-
-…
-
-Art. 8d *
+Art. 8a–8d *
 
 …
 
@@ -169,18 +157,18 @@ la législation sur les écoles de musique.
 Cette obligation ne vaut pas pour
 
 a*
+b
 
 les élèves de l’école enfantine et de la 1 re à la 4e années du degré primaire (3H à 6H);
+les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+facial pour des raisons particulières, notamment médicales, pour autant
+que d’autres mesures de protection appropriées soient prises;
 
 815.123
-b
 c
 
 4
 
-les personnes pouvant attester qu’elles ne peuvent pas porter de masque
-facial pour des raisons particulières, notamment médicales, pour autant
-que d’autres mesures de protection appropriées soient prises;
 toutes les personnes se trouvant dans une situation dans laquelle le port
 d'un masque facial entrave considérablement l’enseignement, pour autant
 que d’autres mesures de protection appropriées soient prises.
@@ -208,20 +196,12 @@ portent un masque facial et maintiennent la distance requise; elles peuvent se
 passer de masque dans les locaux spacieux si des règles de distanciation physique supplémentaires sont appliquées. *
 
 2.4 … *
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
+Art. 13–15 *
 
 2.5 … *
 Art. 16 *
+
+…
 
 …
 
@@ -609,8 +589,8 @@ Les articles 8a à 8d sont valables jusqu'au 22 janvier 2021. *
 
 2b
 
-Les articles 6a, 8, 9 à 12 et 16a à 16h sont valables jusqu'au 31 mars 2021. *
-
+Les articles 6a, 8, 9 à 12 ainsi que 16a à 16h sont valables jusqu'au 30 avril
+2021. *
 3
 
 …*
@@ -618,7 +598,7 @@ Les articles 6a, 8, 9 à 12 et 16a à 16h sont valables jusqu'au 31 mars 2021. *
 3a
 
 Les articles 2 et 3 à 5 ne sont pas applicables du 22 décembre 2020 jusqu'au
-31 mars 2021. *
+30 avril 2021. *
 Art. 29
 Publication extraordinaire
 1
@@ -903,6 +883,8 @@ Décision
 03.03.2021
 03.03.2021
 03.03.2021
+19.03.2021
+19.03.2021
 
 14
 Entrée en vigueur
@@ -947,6 +929,8 @@ Entrée en vigueur
 11.03.2021
 11.03.2021
 11.03.2021
+22.03.2021
+22.03.2021
 
 Elément
 
@@ -995,6 +979,8 @@ Art. 16c al. 3
 Art. 16d al. 1
 Art. 16d al. 2
 Art. 16d al. 3
+Art. 28 al. 2b
+Art. 28 al. 3a
 
 modifié
 introduit
@@ -1034,6 +1020,8 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1079,6 +1067,8 @@ modifié
 21-022
 21-022
 21-022
+21-025
+21-025
 
 15
 
@@ -1346,10 +1336,12 @@ Art. 28 al. 2a
 Art. 28 al. 2a
 Art. 28 al. 2b
 Art. 28 al. 2b
+Art. 28 al. 2b
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
+Art. 28 al. 3a
 Art. 28 al. 3a
 Art. 28 al. 3a
 Art. 28 al. 3a
@@ -1388,6 +1380,7 @@ Art. 28 al. 3a
 20.01.2021
 20.01.2021
 25.02.2021
+19.03.2021
 25.11.2020
 11.12.2020
 18.12.2020
@@ -1395,6 +1388,7 @@ Art. 28 al. 3a
 18.12.2020
 20.01.2021
 25.02.2021
+19.03.2021
 
 Entrée en vigueur
 21.01.2021
@@ -1431,6 +1425,7 @@ Entrée en vigueur
 21.01.2021
 21.01.2021
 01.03.2021
+22.03.2021
 25.11.2020
 12.12.2020
 19.12.2020
@@ -1438,6 +1433,7 @@ Entrée en vigueur
 19.12.2020
 21.01.2021
 01.03.2021
+22.03.2021
 
 Modification
 
@@ -1480,8 +1476,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 introduit
+modifié
 modifié
 modifié
 
@@ -1519,6 +1517,7 @@ modifié
 21-004
 21-004
 21-015
+21-025
 20-123
 20-136
 20-138
@@ -1526,3 +1525,4 @@ modifié
 20-138
 21-004
 21-015
+21-025
