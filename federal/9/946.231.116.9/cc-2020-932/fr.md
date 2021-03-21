@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/932"
 title: "Ordonnance instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2020-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20201221/fr/xml/fedlex-data-admin-ch-eli-cc-2020-932-20201221-fr-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210322/fr/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210322-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Bélarus
 
-du 11 décembre 2020 (Etat le 21 décembre 2020)
+du 11 décembre 2020 (Etat le 22 mars 2021)
 
 Le Conseil fédéral suisse,
 

@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/932"
 title: "Ordinanza che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2020-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20201221/it/xml/fedlex-data-admin-ch-eli-cc-2020-932-20201221-it-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20210322/it/xml/fedlex-data-admin-ch-eli-cc-2020-932-20210322-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti <br>della Bielorussia
 
-del 11 dicembre 2020 (Stato 21 dicembre 2020)
+del 11 dicembre 2020 (Stato 22 marzo 2021)
 
 Il Consiglio federale svizzero,
 
