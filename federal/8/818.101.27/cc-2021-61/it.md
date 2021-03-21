@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210315/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210315-it-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210322/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210322-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 15 marzo 2021)
+del 27 gennaio 2021 (Stato 22 marzo 2021) (Stato 22 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -250,17 +250,27 @@ Bahrein
 
 Barbados
 
+Belgio
+
 Brasile
 
+Bulgaria
+
 Cile
+
+Cipro
 
 Emirati Arabi Uniti
 
 Estonia
 
+Giordania
+
 Irlanda
 
 Israele
+
+Kosovo
 
 Kuwait
 
@@ -271,6 +281,8 @@ Libano
 Lituania
 
 Lussemburgo
+
+Macedonia del Nord
 
 Maldive
 
@@ -286,9 +298,15 @@ Paesi Bassi (Regno dei)
 
 Perù
 
+Polonia
+
+Qatar
+
 Repubblica Ceca
 
 Regno Unito
+
+Romania
 
 San Marino
 
@@ -302,18 +320,29 @@ Slovacchia
 
 Slovenia
 
-Sudafrica
-
 Stati Uniti
+
+Sudafrica
 
 Svezia
 
-## 2. Regioni degli Stati limitrofi
+Territorio palestinese occupato
+
+Ungheria
+
+Uruguay
+
+### 2. Regioni degli Stati limitrofi
+
+Regioni in Germania:
+
+- – Land Turingia
 
 Regioni in Francia:
 
 - – Regione Alta Francia
 - – Regione Centro-Valle della Loira
+- – Regione Corsica
 - – Regione Isola di Francia
 - – Regione Normandia
 - – Regione Nuova Aquitania
@@ -324,22 +353,28 @@ Regioni in Francia:
 Regioni in Italia:
 
 - – Regione Abruzzo
+- – Regione Basilicata
 - – Regione Campania
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
+- – Regione Lazio
 - – Regione Liguria
 - – Regione Marche
 - – Regione Molise
 - – Regione Puglia
 - – Regione Toscana
 - – Regione Umbria
+- – Regione Veneto
 
 Regioni in Austria:
 
+- – Land Alta Austria
 - – Land Bassa Austria
+- – Land Burgenland
 - – Land Carinzia
 - – Land Salisburgo
 - – Land Stiria
+- – Land Vienna
 
 Allegato 2
 
