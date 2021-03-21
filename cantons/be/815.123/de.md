@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-03-11"
-source: "https://www.lexfind.ch/tolv/200613/de"
+version: "2021-03-22"
+source: "https://www.lexfind.ch/tolv/202076/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 11.03.2021)
+vom 04.11.2020 (Stand 22.03.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -132,19 +132,7 @@ An Märkten dürfen keine Speisen und Getränke zur Konsumation vor Ort
 angeboten werden.
 
 2.2a Kantonale und kommunale Volksbegehren *
-Art. 8a *
-
-…
-
-Art. 8b *
-
-…
-
-Art. 8c *
-
-…
-
-Art. 8d *
+Art. 8a–8d *
 
 …
 
@@ -173,10 +161,6 @@ für Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
 für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den Unterricht wesentlich erschwert, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
 
-815.123
-
-4
-
 Art. 11
 Sportunterricht
 1
@@ -191,6 +175,10 @@ kann verzichtet werden in grossen Räumlichkeiten, wenn zusätzliche Abstandsvor
 im Freien eine Gesichtsmaske getragen oder der erforderliche Abstand
 eingehalten werden muss.
 
+815.123
+
+4
+
 Art. 12
 Unterricht im Bereich Künste bzw. Kultur
 1
@@ -198,15 +186,7 @@ Im Unterricht im Bereich Künste bzw. Kultur des fünften und sechsten Schuljahr
 grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben gelten. *
 
 2.4 … *
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
+Art. 13–15 *
 
 …
 
@@ -214,10 +194,6 @@ Art. 15 *
 Art. 16 *
 
 …
-
-5
-
-815.123
 
 2.6 Boden- und Waldverbesserungsgenossenschaften *
 Art. 16a * Statutarische Versammlungen und Abstimmungsversammlungen
@@ -237,6 +213,19 @@ Art. 16b * Maskentragpflicht
 In Ergänzung zu Artikel 3b der Covid-Verordnung besondere Lage muss jede
 Person in den Innenräumen der Vollzugseinrichtungen gemäss Artikel 6 bis 10
 und 13 der Verordnung vom 22. August 2018 über den Justizvollzug (Justizvollzugsverordnung, JVV)3) eine Gesichtsmaske tragen.
+
+1)
+2)
+3)
+
+BSG 913.111
+BSG 170.11
+BSG 341.11
+
+5
+
+815.123
+
 2
 
 Die Pflicht gemäss Absatz 1 gilt nicht, wenn sich eingewiesene Personen in
@@ -251,19 +240,6 @@ Eingewiesene Personen, die sich in Quarantäne befinden, können sich während e
 3
 
 Im Übrigen gelten die Bestimmungen zur Kontaktquarantäne gemäss Covid19-Verordnung besondere Lage sinngemäss. *
-
-1)
-2)
-3)
-
-BSG 913.111
-BSG 170.11
-BSG 341.11
-
-815.123
-
-6
-
 Art. 16d * Besuche
 1
 Besuche in den Vollzugseinrichtungen gemäss Artikel 6 bis 10 und 13 JVV
@@ -291,6 +267,11 @@ Art. 16f * Arbeitsentgelt
 Eingewiesene Personen, die infolge der Massnahmen zur Bekämpfung der
 Covid-19-Epidemie nicht arbeiten können, haben Anspruch auf ihr bisheriges
 Arbeitsentgelt.
+
+815.123
+
+6
+
 Art. 16g * Vollzugsunterbruch
 1
 Ein Vollzugsunterbruch gemäss Artikel 17 des Gesetzes vom 23. Januar 2018
@@ -302,16 +283,10 @@ Art. 16h * Weitere organisatorische Massnahmen
 Das Amt für Justizvollzug ergreift weitere notwendige organisatorische Massnahmen, um
 a
 b
-1)
 
 die Kontakte innerhalb der Vollzugseinrichtungen gemäss Artikel 6 bis 10
 und 13 JVV möglichst gering zu halten,
 zu verhindern, dass das Coronavirus von aussen eindringt.
-BSG 341.1
-
-7
-
-815.123
 
 3 Zuständigkeiten und Vollzug
 3.1 Allgemeines
@@ -340,7 +315,14 @@ Kontrolle der Umsetzung der Massnahmen zur Bekämpfung der Covid-19 Epidemie in 
 weiteren kantonalen Stellen und den Gemeinden.
 6
 
+1)
+
 …*
+BSG 341.1
+
+7
+
+815.123
 
 Art. 17a * Massnahmen
 1
@@ -357,11 +339,6 @@ Ordnet die Kantonspolizei eine Massnahme an, erstattet sie der Regierungsstattha
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter verfügt innert 48
 Stunden die Genehmigung der Massnahme, ansonsten sie hinfällt.
-
-815.123
-
-8
-
 5
 
 Bevor die Regierungsstatthalterin oder der Regierungsstatthalter die Aufhebung der Massnahme verfügt, konsultiert sie oder er die Gesundheits-, Sozialund Integrationsdirektion zum Schutzkonzept der Betreiberin oder des Betreibers resp. der Organisatorin oder des Organisators.
@@ -386,6 +363,10 @@ sowie zeitlich befristet sind,
 der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
 Sozial- und Integrationsdirektion.
 
+815.123
+
+8
+
 Art. 20
 
 Sicherstellung ausreichender Kapazitäten in Spitälern und Kliniken
@@ -406,10 +387,6 @@ Der Regierungsrat ist zuständig, alle Spitäler und Kliniken zu verpflichten,
 oder auf Abruf bereitzuhalten, und
 2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
 
-9
-
-815.123
-
 Art. 20a * Bewilligung für Betreiber von Skigebieten
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig für
@@ -428,6 +405,11 @@ kommuniziert das Ergebnis ihrer Einschätzung mit einem Ampelsystem.
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist an die Beurteilung der aktuellen epidemiologischen Lage, der Kapazitäten für das ContactTracing und in der Gesundheitsversorgung sowie der Testkapazitäten durch die
 Gesundheits-, Sozial- und Integrationsdirektion gebunden (Art. 5c Abs. 3 Bst. a
 bis d Covid-19-Verordnung besondere Lage).
+
+9
+
+815.123
+
 3
 
 Der Regierungsrat entscheidet auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion über die Schliessung von Skigebieten aufgrund der epidemiologischen Lage (Art. 5c Abs. 5 Bst. b der Covid-19-Verordnung besondere
@@ -442,11 +424,6 @@ Schutzkonzept trotz Mahnung nicht eingehalten, erstattet sie oder er der Direkti
 Der Regierungsrat entscheidet auf Antrag der Direktion für Inneres und Justiz
 über den Widerruf der Bewilligung wegen Nichteinhaltung des Schutzkonzepts
 (Art. 5c Abs. 5 Bst. a der Covid-19-Verordnung besondere Lage).
-
-815.123
-
-10
-
 Art. 20d * Covid-19-Impfungen durch Apothekerinnen und Apotheker
 1
 Apothekerinnen und Apotheker, die gestützt auf Artikel 19 Absatz 2 der Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV)1) über eine Bewilligung zur Durchführung von Impfungen verfügen, sind ermächtigt und beauftragt, an gesunden
@@ -477,6 +454,14 @@ nichts anderes vorsieht. *
 
 Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
 weiteren Kontrollbehörden ab.
+1)
+
+BSG 811.111
+
+815.123
+
+10
+
 Art. 23
 Kontrolltätigkeit
 1
@@ -490,14 +475,6 @@ kurze Frist an.
 
 Werden die Massnahmen trotz erfolgtem Hinweis der Gemeinde innert Frist
 nicht korrekt umgesetzt, verständigt die Gemeinde die Kantonspolizei.
-1)
-
-BSG 811.111
-
-11
-
-815.123
-
 Art. 24
 Meldung
 1
@@ -533,7 +510,13 @@ Lenk,
 Meiringen,
 Saanen,
 Zweisimmen.
+
+11
+
+815.123
+
 2
+
 In den Wintersportorten müssen im betreffenden Ort oder in der betreffenden
 Region genügend Testkapazitäten für Personen mit Symptomen von Covid-19
 zur Verfügung gestellt werden (Art. 5c Abs. 3 Bst. d Covid-19 Verordnung besondere Lage).
@@ -548,10 +531,6 @@ Art. 25
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
 Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich geahndet werden.
-
-815.123
-
-12
 
 5 Schlussbestimmungen
 Art. 26
@@ -583,30 +562,35 @@ Die Artikel 8a bis 8d gelten bis zum 22. Januar 2021. *
 
 2b
 
-Die Artikel 6a, 8, 9 bis 12 sowie 16a bis 16h gelten bis zum 31. März 2021. *
+Die Artikel 6a, 8, 9 bis 12 sowie 16a bis 16h gelten bis zum 30. April 2021. *
 
 3
 
+1)
+2)
+
 …*
+BSG 815.123
+BSG 815.124
+
+815.123
+
+12
 
 3a
 
-Die Artikel 2 sowie 3 bis 5 sind vom 22. Dezember 2020 bis zum 31. März
+Die Artikel 2 sowie 3 bis 5 sind vom 22. Dezember 2020 bis zum 30. April
 2021 nicht anwendbar. *
 Art. 29
 Ausserordentliche Veröffentlichung
 1
-Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 3) amtlich zu veröffentlichen (ausserordentliche
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 1) amtlich zu veröffentlichen (ausserordentliche
 Veröffentlichung).
 
 Bern, 4. November 2020
 
 1)
-2)
-3)
 
-BSG 815.123
-BSG 815.124
 BSG 103.1
 
 Im Namen des Regierungsrates
@@ -880,6 +864,8 @@ Beschluss
 03.03.2021
 03.03.2021
 03.03.2021
+19.03.2021
+19.03.2021
 
 14
 Inkrafttreten
@@ -923,6 +909,8 @@ Inkrafttreten
 11.03.2021
 11.03.2021
 11.03.2021
+22.03.2021
+22.03.2021
 
 Element
 Art. 6a
@@ -965,6 +953,8 @@ Art. 16c Abs. 3
 Art. 16d Abs. 1
 Art. 16d Abs. 2
 Art. 16d Abs. 3
+Art. 28 Abs. 2b
+Art. 28 Abs. 3a
 
 Änderung
 eingefügt
@@ -1004,6 +994,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1049,6 +1041,8 @@ BAG-Fundstelle
 21-022
 21-022
 21-022
+21-025
+21-025
 
 15
 
@@ -1310,10 +1304,12 @@ Art. 28 Abs. 2a
 Art. 28 Abs. 2a
 Art. 28 Abs. 2b
 Art. 28 Abs. 2b
+Art. 28 Abs. 2b
 Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 28 Abs. 3
+Art. 28 Abs. 3a
 Art. 28 Abs. 3a
 Art. 28 Abs. 3a
 Art. 28 Abs. 3a
@@ -1353,6 +1349,7 @@ Beschluss
 20.01.2021
 20.01.2021
 25.02.2021
+19.03.2021
 25.11.2020
 11.12.2020
 18.12.2020
@@ -1360,6 +1357,7 @@ Beschluss
 18.12.2020
 20.01.2021
 25.02.2021
+19.03.2021
 
 Inkrafttreten
 21.01.2021
@@ -1395,6 +1393,7 @@ Inkrafttreten
 21.01.2021
 21.01.2021
 01.03.2021
+22.03.2021
 25.11.2020
 12.12.2020
 19.12.2020
@@ -1402,6 +1401,7 @@ Inkrafttreten
 19.12.2020
 21.01.2021
 01.03.2021
+22.03.2021
 
 Änderung
 eingefügt
@@ -1440,8 +1440,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 
@@ -1479,6 +1481,7 @@ BAG-Fundstelle
 21-004
 21-004
 21-015
+21-025
 20-123
 20-136
 20-138
@@ -1486,3 +1489,4 @@ BAG-Fundstelle
 20-138
 21-004
 21-015
+21-025
