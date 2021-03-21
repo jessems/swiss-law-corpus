@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210315-fr-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210322/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210322-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 15 mars 2021)
+du 27 janvier 2021 (Etat le 22 mars 2021)
 
 Le Conseil fédéral suisse,
 
@@ -178,16 +178,20 @@ Toute personne obligée de se mettre en quarantaine-voyage en vertu de la prése
 
 # Section 4a[^11] <br>Obligations particulières des entreprises de transport aérien
 
-**Art. 9**a
+###### Art. 9a
 
 <sup>1</sup> Les entreprises de transport aérien doivent informer les passagers qu’ils sont tenus de se faire tester pour le SARS-CoV-2 avant le départ et qu’ils ne seront autorisés à monter dans l’avion que s’ils peuvent présenter un résultat de test négatif.
 
-<sup>2</sup> Avant le départ, elles doivent vérifier l’existence d’un résultat de test négatif basé sur une analyse répondant à l’état de la science et de la technique. Le prélèvement ne doit pas avoir été réalisé depuis:
+<sup>2</sup>
+
+Avant le départ, elles doivent vérifier l’existence d’un résultat de test négatif basé sur une analyse répondant à l’état de la science et de la technique. Le prélèvement ne doit pas avoir été réalisé depuis:
 
 - a. plus de 72 heures dans le cas d’une analyse de biologie moléculaire pour le SARS-CoV-2;
 - b. plus de 24 heures dans le cas d’un test immunologique rapide SARS-CoV-2.
 
-<sup>3</sup> Le document contenant le résultat du test doit contenir les informations suivantes:
+<sup>3</sup>
+
+Le document contenant le résultat du test doit contenir les informations suivantes:
 
 - a. le nom, le prénom et la date de naissance de la personne testée;
 - b. la date et l’heure du prélèvement;
@@ -196,7 +200,9 @@ Toute personne obligée de se mettre en quarantaine-voyage en vertu de la prése
 
 <sup>4</sup> Les entreprises de transport aérien doivent refuser l’accès à l’avion à tous les passagers qui ne peuvent apporter la preuve d’un résultat de test négatif au sens de l’al. 2.
 
-<sup>5</sup> Elles peuvent transporter les passagers suivants en l’absence d’un résultat de test négatif:
+<sup>5</sup>
+
+Elles peuvent transporter les passagers suivants en l’absence d’un résultat de test négatif:
 
 - a. les enfants de moins de douze ans;
 - b. les personnes munies d’une attestation médicale prouvant qu’elles doivent être transportées d’urgence en Suisse pour des raisons médicales;
@@ -234,7 +240,7 @@ Annexe 1
 
 (art. 2, al. 2)
 
-# Liste des États et zones présentant un risque élevé d’infection<sup>[^13]</sup>
+# Liste des États et zones présentant un risque élevé d’infection[^13]
 
 ## 1. États et zones
 
@@ -250,9 +256,15 @@ Bahreïn
 
 Barbade
 
+Belgique
+
 Brésil
 
+Bulgarie
+
 Chili
+
+Chypre
 
 Émirats arabes unis
 
@@ -260,9 +272,15 @@ Estonie
 
 États-Unis d’Amérique
 
+Hongrie
+
 Irlande
 
 Israël
+
+Jordanie
+
+Kosovo
 
 Koweït
 
@@ -273,6 +291,8 @@ Liban
 Lituanie
 
 Luxembourg
+
+Macédoine du Nord
 
 Maldives
 
@@ -287,6 +307,12 @@ Monténégro
 Pays-Bas (Royaume des)
 
 Pérou
+
+Pologne
+
+Qatar
+
+Roumanie
 
 Royaume-Uni
 
@@ -306,11 +332,20 @@ Suède
 
 Tchéquie
 
+Territoire palestinien occupé
+
+Uruguay
+
 ## 2. Zones des pays voisins
+
+Zones en Allemagne:
+
+- – Land Thüringen
 
 Zones en France:
 
 - – Région Centre-Val de Loire
+- – Région Corse
 - – Région Hauts-de-France
 - – Région Île-de-France
 - – Région Normandie
@@ -322,22 +357,28 @@ Zones en France:
 Zones en Italie:
 
 - – Regione Abruzzo
+- – Regione Basilicata
 - – Regione Campania
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
+- – Regione Lazio
 - – Regione Liguria
 - – Regione Marche
 - – Regione Molise
 - – Regione Puglia
 - – Regione Toscana
 - – Regione Umbria
+- – Regione Veneto
 
 Zones en Autriche:
 
+- – Land Burgenland
 - – Land Kärnten
 - – Land Niederösterreich
+- – Land Oberösterreich
 - – Land Salzburg
 - – Land Steiermark
+- – Land Wien
 
 Annexe 2
 

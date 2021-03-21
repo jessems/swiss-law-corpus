@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210315-de-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210322/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210322-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 15. März 2021)
+vom 27. Januar 2021 (Stand am 22. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -254,7 +254,13 @@ Bahrain
 
 Barbados
 
+Belgien
+
+Besetztes Palästinensisches Gebiet
+
 Brasilien
+
+Bulgarien
 
 Chile
 
@@ -263,6 +269,12 @@ Estland
 Irland
 
 Israel
+
+Jordanien
+
+Katar
+
+Kosovo
 
 Kuwait
 
@@ -286,7 +298,13 @@ Montenegro
 
 Niederlande (Königreich der)
 
+Nordmazedonien
+
 Peru
+
+Polen
+
+Rumänien
 
 San Marino
 
@@ -306,19 +324,30 @@ Südafrika
 
 Tschechien
 
-Vereinigte Arabische Emirate
+Ungarn
 
-Vereinigtes Königreich
+Uruguay
+
+Vereinigte Arabische Emirate
 
 Vereinigte Staaten von Amerika
 
+Vereinigtes Königreich
+
+Zypern
+
 ## 2. Gebiete der Nachbarstaaten
+
+Gebiete in Deutschland:
+
+- – Land Thüringen
 
 Gebiete in Frankreich:
 
 - – Region Centre-Val de Loire
 - – Region Hauts-de-France
 - – Region Île-de-France
+- – Region Korsika
 - – Region Normandie
 - – Region Nouvelle-Aquitaine
 - – Region Occitanie
@@ -329,21 +358,27 @@ Gebiete in Italien:
 
 - – Region Abruzzen
 - – Region Apulien
+- – Region Basilikata
 - – Region Emilia Romagna
 - – Region Friaul / Julisch Venetien
 - – Region Kampanien
+- – Region Latium
 - – Region Ligurien
 - – Region Marken
 - – Region Molise
 - – Region Toskana
 - – Region Umbrien
+- – Region Venetien
 
 Gebiete in Österreich:
 
+- – Land Burgenland
 - – Land Kärnten
 - – Land Niederösterreich
+- – Land Oberösterreich
 - – Land Salzburg
 - – Land Steiermark
+- – Land Wien
 
 Anhang 2
 
