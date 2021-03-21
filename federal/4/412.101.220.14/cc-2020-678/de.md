@@ -4,21 +4,21 @@ sr: "412.101.220.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/678"
 title: "Verordnung des SBFI vom 21. August 2020 über die berufliche Grundbildung Fachfrau Betreuung / Fachmann Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-678-20210101-de-xml-1.xml"
+version: "2021-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/678/20210322/de/xml/fedlex-data-admin-ch-eli-cc-2020-678-20210322-de-xml-5.xml"
 format: "akn"
 ---
 
 412.101.220.14
 
-Verordnung des SBFI <br>über die berufliche Grundbildung<br>Fachfrau Betreuung / Fachmann Betreuung<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Fachfrau Betreuung / Fachmann Betreuung <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 21. August 2020 (Stand am 1. Januar 2021)
+vom 21. August 2020 (Stand am 22. März 2021)
 
 | 94308 | Fachfrau Betreuung EFZ / Fachmann Betreuung EFZ |
 |---|---|
 |  | Assistante socio-éducative CFC / assistant socio-éducatif CFC |
-|  | Operatrice socioassistenziale AFC / Operatore socioassistenziale AFC |
+|  | Operatrice socioassistenziale AFC / <br>Operatore socioassistenziale AFC |
 | 94309 | Fachrichtung Kinder |
 | 94310 | Fachrichtung Menschen mit Beeinträchtigung |
 | 94311 | Fachrichtung Menschen im Alter |
@@ -26,7 +26,7 @@ vom 21. August 2020 (Stand am 1. Januar 2021)
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
 verordnet:
 
@@ -132,7 +132,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   - 2. bei der Planung von bildungs- und entwicklungsunterstützenden Angeboten mitwirken,
   - 3. gruppen- und kinderbezogene Angebote anregen und durchführen,
   - 4. beim Analysieren und Auswerten der Bildungs- und Entwicklungsangebote mitwirken,
-  - 5. Menschen mit Beeinträchtigung beim Ausdrücken ihrer Anliegen und Bedürfnisse in Bezug auf ihre Lebensgestaltung unterstützen,
+  - 5.[^4] Menschen mit Beeinträchtigung beim Ausdrücken ihrer Anliegen und Bedürfnisse in Bezug auf ihre Lebensgestaltung unterstützen,
   - 6. bei der Planung von Angeboten und Aktivitäten für Menschen mit Beeinträchtigung mitwirken,
   - 7. Menschen mit Beeinträchtigung bei Angeboten und Aktivitäten begleiten,
   - 8. bei der Auswertung von Angeboten und Aktivitäten für Menschen mit Beeinträchtigung mitwirken,
@@ -202,7 +202,7 @@ In einer schulisch organisierten Grundbildung wird die Bildung in beruflicher Pr
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^4] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^5] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -235,7 +235,7 @@ In einer schulisch organisierten Grundbildung wird die Bildung in beruflicher Pr
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^5] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -308,7 +308,7 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2. von dieser beruflichen Erfahrung mindestens zwei Jahre im Bereich der Fachfrau und des Fachmanns EFZ erworben hat, und
+  - 2. von dieser beruflichen Erfahrung mindestens zwei Jahre im Bereich der Fachfrau und des Fachmanns Betreuung EFZ erworben hat, und
   - 3. glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 16 Gegenstand
@@ -343,7 +343,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 1 | Anwenden von transversalen Kompetenzen Begleiten im Alltag Ermöglichen von Autonomie und Partizipation Arbeiten in einer Organisation und in einem Team | 120 Min. |  | 70 % |
 | 2 | Handeln in spezifischen Begleitsituationen; <br>Unterstützen von Bildung und Entwicklung, Erhalten und Fördern von Lebensqualität | 60 Min. |  | 30 % |
 
-- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -448,11 +448,11 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 16. Juni 2005<sup>[^7]</sup> über die berufliche Grundbildung Fachfrau Betreuung / Fachmann Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 16. Juni 2005<sup>[^8]</sup> über die berufliche Grundbildung Fachfrau Betreuung / Fachmann Betreuung mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
-<sup>1</sup> Lernende, die ihre Bildung als Fachfrau oder Fachmann Betreuung vor dem Inkrafttreten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2025
+<sup>1</sup> Lernende, die ihre Bildung als Fachfrau oder Fachmann Betreuung vor dem Inkrafttreten dieser Verordnung begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2025.
 
 <sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Fachfrau oder Fachmann Betreuung bis zum 31. Dezember 2025 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
@@ -481,7 +481,8 @@ Diese Verordnung tritt am 1. Januar 2021 in Kraft.
 [^1]: SR 412.10
 [^2]: SR 412.101
 [^3]: SR 822.115
-[^4]: SR 412.101.241
-[^5]: Der Bildungsplan vom 21. August 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter www.bvz.admin.ch > Berufe von A–Z.
-[^6]: SR 412.101.241
-[^7]: [AS 2005 2913, 2017 7331 Ziff. I 7 und II 7]
+[^4]: Die Berichtigung vom 22. März 2021 betrifft nur den italienischen Text (AS 2021 161).
+[^5]: SR 412.101.241
+[^6]: Der Bildungsplan vom 21. August 2020 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^7]: SR 412.101.241
+[^8]: [AS 2005 2913, 2017 7331 Ziff. I 7 und II 7]
