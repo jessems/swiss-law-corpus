@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2917/show_as_json"
+version: "2021-03-23"
+source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2974/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (Covid-19 Vo BL)
 
-Vom 10.11.2020 (Stand 01.03.2021)
+Vom 10.11.2020 (Stand 23.03.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
