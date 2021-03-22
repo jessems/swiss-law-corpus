@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.111220.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200279/fr"
+version: "2021-03-23"
+source: "https://www.lexfind.ch/tolv/206269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33088"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2021 (Actuelle)
-Document généré le : 04.03.2021
+Entrée en vigueur dès le 23.03.2021 (Actuelle)
+Document généré le : 22.04.2021
 
 ARRÊTÉ
 818.00.111220.1
@@ -21,10 +21,17 @@ complémentaires
 du 11 décembre 2020
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu l'articule 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme (loi
-sur les épidémies - LEp)
+sur les épidémies - LEp) [A]
 vu l'ordonnance fédérale du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie
-de COVID-19 en situation particulière
+de COVID-19 en situation particulière [B]
 arrête
+[A] Loi fédérale du 18.12.1970 sur la lutte contre les maladies transmissibles de l’homme (RS
+
+818.101)
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
+
 Art. 1
 
 Objet
@@ -32,12 +39,18 @@ Objet
 1 Le présent arrêté contient les dispositions d'application de l'ordonnance fédérale du 19 juin 2020 sur
 
 les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (ordonnance
-COVID-19 situation particulière).
+COVID-19 situation particulière)[B].
 
 2 Il contient également les mesures cantonales complémentaires prises en vertu de l'article 40 de la loi
 
 du 28 septembre 2012 fédérale sur la lutte contre les maladies transmissibles de l'homme (loi sur les
-épidémies; LEp).
+épidémies; LEp)[A].
+[A] Loi fédérale du 18.12.1970 sur la lutte contre les maladies transmissibles de l’homme (RS
+
+818.101)
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
 
 Art. 2
 
@@ -45,16 +58,17 @@ Situation extraordinaire
 
 1 Le canton se trouve en situation extraordinaire au sens de l'article 12 de la loi du 23 novembre 2004
 
-sur le protection de la population et l'état de nécessité est déclaré.
+sur le protection de la population[C] et l'état de nécessité est déclaré.
+
+1
+
 2 Le plan ORCA est mis en oeuvre.
 3 L'Etat-major cantonal de conduite est mis sur pied.
-
 4 La protection civile est mise sur pied dans son ensemble. Les membres appartenant au système de
 
 santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'autres catégories de
 dispenses.
-
-1
+[C] Loi du 23.11.2004 sur la protection de la population (BLV 510.11)
 
 Art. 3
 
@@ -117,22 +131,32 @@ Restaurants pour collaborateurs travaillant à l'extérieur 3
 
 1 Les restaurants peuvent fonctionner comme restaurants d'entreprise au sens de l'article 5a , alinéa 2,
 
-lettre b, de l'ordonnance COVID -19 situation particulière pour les employés travaillant à l'extérieur.
+lettre b, de l'ordonnance COVID -19 situation particulière[B] pour les employés travaillant à l'extérieur.
 2 Le Département de l'économie, de l'innovation et du sport
 
 d'application de l'alinéa 1er.
 
-Art. 4
+1
+2
+3
 
 fixe les conditions et les modalités
+
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+
+2
+
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
+
+Art. 4
 
 Autres établissements publics 2
 
 1 ...
-
-1
-2
-3
 
 a.
 
@@ -149,12 +173,6 @@ c.
 d.
 
 ...
-
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-
-2
 
 e.
 
@@ -181,7 +199,11 @@ Marchés 2, 3
 
 1 Les marchés en milieu ouvert qui demeurent possibles selon l'ordonnance COVID-19 Situation
 
-particulière peuvent être organisés aux conditions suivantes.
+particulière[B] peuvent être organisés aux conditions suivantes.
+
+2
+3
+
 a.
 
 le port du masque par les clients et les tenanciers de stands est obligatoire;
@@ -216,6 +238,11 @@ h.
 les normes sanitaires applicables, et notamment l'obligation du port du masque dans tout le secteur,
 doivent être dûment signalées.
 
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+
+3
+
 2 Afin de pouvoir exploiter un marché, l'organisateur du marché doit fournir, au minimum, les éléments
 
 suivants à l'autorité communale compétente :
@@ -243,13 +270,9 @@ toute personne, y compris les passants, et les horaires auxquels cette obligatio
 
 5 Les communes sont responsables du contrôle et du respect de l'application du présent article.
 
-2
-3
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-
-3
+situation particulière (RS 818.101.26)
 
 Art. 6
 
@@ -257,10 +280,14 @@ Domaines skiables 1, 3
 
 1 Le Chef de l'EMCC est l'autorité compétente pour autoriser l'exploitation d'un domaine skiable,
 
-conformément à l'article 5c de l'ordonnance COVID-19 Situation particulière. Il consulte préalablement
-le Médecin cantonal.
+conformément à l'article 5c de l'ordonnance COVID-19 Situation particulière[B]. Il consulte
+préalablement le Médecin cantonal.
 1bis ...
 2 ...
+
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
 
 Art. 7
 
@@ -268,12 +295,26 @@ Manifestations 2, 3
 
 1 Les manifestations politiques ou de la société civile au sens de l'article 6c, alinéa 2 de l'ordonnance
 
-COVID-19 Situation particulière sont autorisées jusqu'à 15 personnes.
+COVID-19 Situation particulière[B] sont autorisées jusqu'à 15 personnes.
 2 ...
 
 3 Les manifestations visant à la libre formation de l'opinion politique organisées à l'extérieur (stands
 
 d'information et de campagne) sont limitées à 20 personnes.
+
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
+
+1
+3
+2
+
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+4
 
 Art. 8
 
@@ -301,15 +342,10 @@ Art. 9
 
 Activités et établissements culturels 1, 2, 3
 
-1 Les institutions culturelles fermées au public en vertu de l'ordonnance COVID-19 Situation particulière
+1 Les institutions culturelles fermées au public en vertu de l'ordonnance COVID-19 Situation
 
-demeurent accessibles aux classes d'école visées par l'article 6d, alinéa 1, lettre a de ladite
-ordonnance.
-
-1
-3
-2
-
+particulière[B] demeurent accessibles aux classes d'école visées par l'article 6d, alinéa 1, lettre a de
+ladite ordonnance.
 a.
 
 ...
@@ -322,16 +358,14 @@ c.
 
 ...
 
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-
-4
-
 2 Les cinémas et théâtres sont accessibles pour des représentations données aux classes d'école
 
 visées par l'article 6d, alinéa 1 lettre a dans le cadre de leurs cours.
 3 ...
+
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
 
 Art. 10
 
@@ -345,11 +379,24 @@ Zones à forte affluence
 
 1 Les communes définissent les zones de forte affluence au sens de l'article 3c, alinéa 2 de
 
-l'ordonnance COVID-19 Situation particulière dans lesquelles le port du masque est obligatoire, ainsi
+l'ordonnance COVID-19 Situation particulière[B] dans lesquelles le port du masque est obligatoire, ainsi
 que les horaires auxquels cette obligation s'applique.
 2 L'entrée de ces zones, ainsi que l'obligation du port du masque qui y est imposée, doivent être dûment
 
 signalées.
+1
+2
+3
+
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+
+5
+
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
 
 Art. 12
 
@@ -386,8 +433,9 @@ tenue de la réunion en présentiel est indispensable à l'activité de l'entit�
 6 Lorsque des entreprises et institutions publiques ou parapubliques accueillent des élèves de dixième
 
 et de onzième année de la scolarité obligatoire pour des stages préprofessionnels au sens de l'article
-76 de la loi sur l'enseignement obligatoire, ces élèves ne sont pas pris en compte dans le nombre limite
-fixé à l'alinéa 3.
+76 de la loi sur l'enseignement obligatoire[D], ces élèves ne sont pas pris en compte dans le nombre
+limite fixé à l'alinéa 3.
+[D] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
 
 Art. 13
 
@@ -397,13 +445,6 @@ Véhicules
 
 personne, sauf si tous les occupants font partie d'une même cellule familiale ou s'il existe une
 séparation étanche entre les occupants.
-2
-3
-
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-
-5
 
 Art. 14
 
@@ -411,7 +452,27 @@ Allégements ponctuels
 
 1 Le Département de la santé et l'action sociale est l'autorité compétente pour octroyer les allégements
 
-au sens de l'article 7, alinéa 1er de l'Ordonnance COVID-19 situation particulière.
+au sens de l'article 7, alinéa 1er de l'Ordonnance COVID-19 situation particulière[B].
+
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
+
+2
+3
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+
+6
+
+Art. 14a
+
+Vaccination 4
+
+1 Les communes mettent gratuitement à disposition des services de l'Etat les locaux nécessaires à la
+
+campagne de vaccination itinérante, sans frais pour le canton.
 
 Art. 15
 
@@ -419,7 +480,7 @@ Surveillance et sanctions
 
 1 Sous la supervision de l'EMCC, les services de l'Etat et les communes, ainsi que les polices cantonale
 
-et communales effectuent les contrôles requis pour assurer la bonne exécution de l'ordonnance COVID19 situation particulière et du présent arrêté.
+et communales effectuent les contrôles requis pour assurer la bonne exécution de l'ordonnance COVID19 situation particulière[B] et du présent arrêté.
 2 Les communes et associations de communes sont tenues de fournir à cet effet tout le personnel
 
 nécessaire à l'EMCC et à la Police cantonale du commerce, sur réquisition de ces derniers.
@@ -430,13 +491,21 @@ oeuvre, ou que le présent arrêté ou ses dispositions d'application sont viol�
 appropriées. Il peut fermer des installations et des établissements et interdire ou disperser des
 manifestations.
 
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
+
 Art. 16
 
 Autorités pénales compétentes
 
 1 Les préfets et le Ministère public sont compétents pour prononcer les amendes au sens de l'article 13
 
-de l'ordonnance COVID-19 situation particulière.
+de l'ordonnance COVID-19 situation particulière[B].
+
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
 
 Art. 17
 
@@ -463,6 +532,14 @@ Abrogation
 contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales
 complémentaires est abrogé.
 
+4
+2
+
+Modifié par le arrêté du 17.03.2021 entré en vigueur le 23.03.2021
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+7
+
 Art. 20
 
 Entrée en vigueur et validité 2
@@ -474,4 +551,4 @@ Entrée en vigueur et validité 2
 
 Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
 
-6
+8
