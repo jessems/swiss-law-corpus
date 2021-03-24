@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2020-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20201015/it/xml/fedlex-data-admin-ch-eli-cc-2014-486-20201015-it-xml-1.xml"
+version: "2021-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20210325/it/xml/fedlex-data-admin-ch-eli-cc-2014-486-20210325-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti per impedire <br>l’aggiramento delle sanzioni internazionali in relazione <br>alla situazione in Ucraina
 
-del 27 agosto 2014 (Stato 15 ottobre 2020) (Stato 15 ottobre 2020)
+del 27 agosto 2014 (Stato 25 marzo 2021) (Stato 25 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -394,7 +394,7 @@ Allegato 4
 [^2]: RS 946.231
 [^3]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 (RU 2015 2311).
 [^4]: Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
-[^5]: Il contenuto degli all. 2 e 3 OBDI non è pubblicato né nella RU, né nella RS. Può essere consultato sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^5]: Il contenuto degli all. 2 e 3 OBDI non è pubblicato nella RU. Può essere consultato sul sito: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
 [^6]: RS 946.202.1
 [^7]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
 [^8]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 fino al 30 giu. 2023 (RU 2015 2311, 2019 1953). Vedi anche l’art. 15 cpv. 2 qui appresso.

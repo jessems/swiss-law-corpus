@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordonnance du 27 août 2014 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2020-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20201015/fr/xml/fedlex-data-admin-ch-eli-cc-2014-486-20201015-fr-xml-1.xml"
+version: "2021-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20210325/fr/xml/fedlex-data-admin-ch-eli-cc-2014-486-20210325-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures visant à empêcher le contournement de sanctions internationales en lien avec la situation en Ukraine
 
-du 27 août 2014 (Etat le 15 octobre 2020)
+du 27 août 2014 (Etat le 25 mars 2021)
 
 Le Conseil fédéral suisse,
 
