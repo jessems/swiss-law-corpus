@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210322/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210322-it-xml-1.xml"
+version: "2021-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210325/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210325-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 22 marzo 2021) (Stato 22 marzo 2021)
+del 27 gennaio 2021 (Stato 25 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -244,11 +244,7 @@ Albania
 
 Andorra
 
-Antigua e Barbuda
-
 Bahrein
-
-Barbados
 
 Belgio
 
@@ -266,8 +262,6 @@ Estonia
 
 Giordania
 
-Irlanda
-
 Israele
 
 Kosovo
@@ -277,8 +271,6 @@ Kuwait
 Lettonia
 
 Libano
-
-Lituania
 
 Lussemburgo
 
@@ -300,17 +292,11 @@ Perù
 
 Polonia
 
-Qatar
-
 Repubblica Ceca
-
-Regno Unito
 
 Romania
 
 San Marino
-
-Santa Lucia
 
 Seicelle
 
@@ -320,13 +306,11 @@ Slovacchia
 
 Slovenia
 
-Stati Uniti
-
 Sudafrica
 
 Svezia
 
-Territorio palestinese occupato
+Territorio palestinese (occupato)
 
 Ungheria
 
@@ -337,15 +321,12 @@ Uruguay
 Regioni in Germania:
 
 - – Land Turingia
-
-Regioni in Francia:
-
+- [tab] Regioni in Francia:
 - – Regione Alta Francia
 - – Regione Centro-Valle della Loira
 - – Regione Corsica
 - – Regione Isola di Francia
 - – Regione Normandia
-- – Regione Nuova Aquitania
 - – Regione Occitania
 - – Regione Paesi della Loira
 - – Regione Provenza-Alpi-Costa Azzurra
@@ -361,7 +342,6 @@ Regioni in Italia:
 - – Regione Liguria
 - – Regione Marche
 - – Regione Molise
-- – Regione Puglia
 - – Regione Toscana
 - – Regione Umbria
 - – Regione Veneto
