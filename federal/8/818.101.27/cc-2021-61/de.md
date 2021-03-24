@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210322/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210322-de-xml-1.xml"
+version: "2021-03-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210325/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210325-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 22. März 2021)
+vom 27. Januar 2021 (Stand am 25. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -248,15 +248,9 @@ Albanien
 
 Andorra
 
-Antigua und Barbuda
-
 Bahrain
 
-Barbados
-
 Belgien
-
-Besetztes Palästinensisches Gebiet
 
 Brasilien
 
@@ -266,13 +260,9 @@ Chile
 
 Estland
 
-Irland
-
 Israel
 
 Jordanien
-
-Katar
 
 Kosovo
 
@@ -282,15 +272,13 @@ Lettland
 
 Libanon
 
-Litauen
-
 Luxemburg
 
 Malediven
 
 Malta
 
-Moldawien
+Moldova
 
 Monaco
 
@@ -299,6 +287,8 @@ Montenegro
 Niederlande (Königreich der)
 
 Nordmazedonien
+
+Palästinensisches Gebiet (Besetztes)
 
 Peru
 
@@ -318,8 +308,6 @@ Slowakei
 
 Slowenien
 
-St. Lucia
-
 Südafrika
 
 Tschechien
@@ -329,10 +317,6 @@ Ungarn
 Uruguay
 
 Vereinigte Arabische Emirate
-
-Vereinigte Staaten von Amerika
-
-Vereinigtes Königreich
 
 Zypern
 
@@ -349,7 +333,6 @@ Gebiete in Frankreich:
 - – Region Île-de-France
 - – Region Korsika
 - – Region Normandie
-- – Region Nouvelle-Aquitaine
 - – Region Occitanie
 - – Region Pays de la Loire
 - – Region Provence-Alpes-Côte d’Azur
@@ -357,7 +340,6 @@ Gebiete in Frankreich:
 Gebiete in Italien:
 
 - – Region Abruzzen
-- – Region Apulien
 - – Region Basilikata
 - – Region Emilia Romagna
 - – Region Friaul / Julisch Venetien
