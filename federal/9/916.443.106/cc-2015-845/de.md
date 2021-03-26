@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210301-de-xml-1.xml"
+version: "2021-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210327/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210327-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-DS-EDI)
 
-vom 18. November 2015 (Stand am 1. März 2021) (Stand am 1. März 2021)
+vom 18. November 2015 (Stand am 27. März 2021) (Stand am 27. März 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -146,7 +146,7 @@ Anhang 1
 | 46. Entscheidung 2008/636/EG | Entscheidung 2008/636/EG der Kommission vom 22. Juli 2008 zur Festlegung der Liste von Drittländern, aus denen die Mitgliedstaaten Einfuhren von Eizellen und Embryonen von Schweinen zulassen, Fassung gemäss ABl. L 206 vom 2.8.2008, S. 32. |
 | 47. ... |  |
 | 48. Entscheidung 2008/698/EG | Entscheidung 2008/698/EG der Kommission vom 8. August 2008 über die vorübergehende Zulassung und die Einfuhr registrierter Pferde aus Südafrika in die Gemeinschaft, Fassung gemäss ABl. L 235 vom 2.9.2008, S. 16. |
-| 49. Verordnung (EG) Nr. 798/2008 | Verordnung (EG) Nr. 798/2008 der Kommission vom 8. August 2008 zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügel-erzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/256, ABl. L 58 vom 19.2.2021, S. 36. |
+| 49. Verordnung (EG) Nr. 798/2008 | Verordnung (EG) Nr. 798/2008 der Kommission vom 8. August 2008 zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügel-erzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2021/460, ABl. L 91 vom 17.3.2021, S. 7. |
 | 50. ... |  |
 | 51. Entscheidung 2008/946/EG | Entscheidung 2008/946/EG der Kommission vom 12. Dezember 2008 zur Durchführung der Richtlinie 2006/88/EG des Rates in Bezug auf Quarantänevorschriften für Tiere in Aquakultur, Fassung gemäss ABl. L 337 vom 16.12.2008, S. 94. |
 | 52. Verordnung (EG) Nr. 1251/2008 | Verordnung (EG) Nr. 1251/2008 der Kommission vom 12. Dezember 2008 zur Durchführung der Richtlinie 2006/88/EG des Rates hinsichtlich der Bedingungen und Bescheinigungsvorschriften für das Inverkehrbringen und die Einfuhr in die Gemeinschaft von Tieren in Aquakultur und Aquakulturerzeugnissen sowie zur Festlegung einer Liste von Überträgerarten, ABl. L 337 vom 16.12.2008, S. 41; zuletzt geändert durch Durchführungsverordnung (EU) 2020/2202, ABl. L 438 vom 28.12.2020, S. 1. |
@@ -436,7 +436,7 @@ Anhang 8
 [^3]: Durchführungsverordnung (EU) 2019/2007 der Kommission vom 18. November 2019 zur Festlegung von Durchführungsbestimmungen zur Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates in Bezug auf die Liste der Tiere, der Erzeugnisse tierischen Ursprungs, des Zuchtmaterials, der tierischen Nebenprodukte und der Folgeprodukte sowie des Heus und des Strohs, die an Grenzkontrollstellen amtlich zu kontrollieren sind, und zur Änderung der Entscheidung 2007/275/EG, Fassung gemäss ABl. L 312 vom 3.12.2019, S. 1.
 [^4]: Delegierte Verordnung (EU) 2019/2122 der Kommission vom 10. Oktober 2019 zur Ergänzung der Verordnung (EU) 2017/625 des Europäischen Parlaments und des Rates hinsichtlich bestimmter Kategorien von Tieren und Waren, die von amtlichen Kontrollen an Grenzkontrollstellen ausgenommen sind, hinsichtlich besonderer Kontrollen des persönlichen Gepäcks von Fahrgästen bzw. Passagieren und von für natürliche Personen bestimmten Kleinsendungen von Waren, die nicht in Verkehr gebracht werden sollen, sowie zur Änderung der Verordnung (EU) Nr. 142/2011 der Kommission, Fassung gemäss ABl. L 321 vom 12.12.2019, S. 9.
 [^5]: Entscheidung 2007/275/EG der Kommission vom 17. April 2007 mit einer Liste von zusammengesetzten Erzeugnissen, die an Grenzkontrollstellen zu kontrollieren sind, ABl. L 116 vom 4.5.2007, S. 9; zuletzt geändert durch Durchführungsverordnung (EU) 2019/2007, ABl. L 312 vom 3.12.2019, S. 1.
-[^6]: [AS 2007 2717, 2008 4443 5273, 2009 1619, 2010 5097, 2012 461 807 1607 3469 6439 6883, 2013 801 1061 1263 2129 2343 2697 3265 4089 4139 Ziff. I 2, 2014 391 705 1265 2469 3017 3139 3191 4517, 2015 561 565 633 725 931 1141 1211 2405 2707 2911 4193 4989]
+[^6]: [AS 2007 2717; 2008 4443, 5273; 2009 1619; 2010 5097; 2012 461, 807, 1607, 3469, 6439, 6883; 2013 801, 1061, 1263, 2129, 2343, 2697, 3265, 4089, 4139 Ziff. I 2; 2014 391, 705, 1265, 2469, 3017, 3139, 3191, 4517; 2015 561, 565, 633, 725, 931, 1141, 1211, 2405, 2707, 2911, 4193, 4989]
 [^7]: Entscheidung 2004/558/EG der Kommission vom 15. Juli 2004 zur Umsetzung der Richtlinie 64/432/EWG des Rates hinsichtlich ergänzender Garantien im innergemeinschaftlichen Handel mit Rindern in Bezug auf die infektiöse bovine Rhinotracheitis und der Genehmigung der von einigen Mitgliedstaaten vorgelegten Tilgungsprogramme, ABl. L 249 vom 23.7.2004, S. 20; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1101, ABl. L 182 vom 7.7.2016, S. 51.
 [^8]: Entscheidung 2008/185/EG der Kommission vom 21. Februar 2008 zur Festlegung zusätzlicher Garantien für den innergemeinschaftlichen Handel mit Schweinen hinsichtlich der Aujeszky-Krankheit und der Kriterien für die Informationsübermittlung, ABl. L 59 vom 4.3.2008, S. 19; zuletzt geändert durch Durchführungsbeschluss (EU) 2016/1782, ABl. L 272 vom 7.10.2016, S. 90.
 [^9]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/797, ABl. L 194 vom 18.6.2020, S. 1.
