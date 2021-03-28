@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.36"
 title: "Arrêté fixant la liste et les tarifs des prestations pour les établissements médico-sociaux (EMS) et pensions au bénéfice d’un contrat de prestations au sens de la LFinEMS"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/64905/fr"
+version: "2021-03-29"
+source: "https://www.lexfind.ch/tolv/206473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12543"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ bénéfice d’un contrat de prestations au sens de la
 LFinEMS
 
 État au
-1er janvier 2019
+29 mars 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
@@ -30,15 +30,14 @@ vu la loi de santé (LS), du 6 février 1995 ;
 vu le règlement provisoire d'exécution de la loi sur le financement des EMS
 (RELFinEMS), du 19 décembre 2012 ;
 vu le règlement sur la reconnaissance des conditions générales de travail des
-établissements médico-sociaux, article 24 LFinEMS (RRCGT), du 9 juillet
-2018 ;
+établissements médico-sociaux, article 24 LFinEMS (RRCGT), du 9 juillet 2018 ;
 sur la proposition du conseiller d'État, chef du Département des finances et de
 la santé,
 arrête :
 
 Tarifs
 
-Article premier Les prestations et tarifs applicables pour les établissements
+Article premier1) Les prestations et tarifs applicables pour les établissements
 médico-sociaux (EMS) et pensions au bénéfice d'un contrat de prestations au
 sens de la LFinEMS sont les suivants :
 a) Prestations individuelles
@@ -64,15 +63,16 @@ facturable une fois à l'entrée) ..................................
 300.––
 - autres prestations facturables ............................. .... selon annexe
 b) Prestations d'intérêt public
-- formation d'apprenti-e (par apprenti-e et
-par an) .........................................................................
+- formation d'apprenti-e (par apprenti-e sous contrat
+au 31 octobre et par an) ...............................................
 - autres prestations et missions particulières ...................
 
-5'000.––
+4'000.––
 1*
 
 1* Tarifs par EMS, déterminés dans le cadre du contrat de prestations.
 FO 2019 No 25
+1) Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet immédiat
 
 1
 
@@ -86,8 +86,8 @@ bénéficient d’un supplément de majoration de 3 francs et 60 centimes jusqu�
 
 Exécution
 
-Art. 3 Le Département des finances et de la santé est chargé de l’exécution
-du présent arrêté.
+Art. 3 Le Département des finances et de la santé est chargé de l’exécution du
+présent arrêté.
 
 Entrée en vigueur
 
