@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.10"
 title: "Règlement d'exécution de la loi sur la police"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194342/fr"
+version: "2021-03-29"
+source: "https://www.lexfind.ch/tolv/206469/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11797"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur la police (RELPol)
 
 Etat au
-1er janvier 2021
+29 mars 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police (LPol), du 4 novembre 20141);
@@ -798,30 +798,36 @@ la fin de la formation.
 Départ anticipé
 1. Pénalité
 
-Art. 539) En cas de refus de l'engagement proposé par la police neuchâteloise
+Art. 539) 1En cas de refus de l'engagement proposé par la police neuchâteloise
 ou de démission pour un motif étranger à un cas de force majeure avant
-l'expiration d’un délai de trois ans, le gendarme est tenu de rembourser à l’Etat
-un montant de 1.400 francs par mois de service manquant avant cette
-échéance.
+l'expiration d’un délai de trois ans, l’agent de police est tenu de rembourser à
+l’Etat tout ou partie des frais relatifs à sa formation.
 
 9)
 
-Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018
+Teneur selon A du 28 mai 2018 (FO 2018 N° 22) avec effet au 1 er juin 2018 et A du 29 mars
+2021 (FO 2021 N° 13) avec effet immédiat
 
 11
 
 561.10
+2
+
+Le montant à rembourser est calculé sur la base des coûts effectifs de formation
+répartis sur une période de trois ans, au prorata des mois de service manquant
+jusqu’à l’échéance des trois ans.
 2. Forfait
 
-Art. 54 En cas de circonstances particulières, le montant à rembourser à la
-police neuchâteloise par le gendarme qui démissionne avant le délai de trois
+Art. 5410) En cas de circonstances particulières, le montant à rembourser à la
+police neuchâteloise par l’agent de police qui démissionne avant le délai de trois
 ans peut être fixé de manière forfaitaire par le Conseil d'Etat.
 
 3. Assistant
 
-Art. 55 Les principes et obligations découlant des articles 51 et 52 s'appliquent
-par analogie aux assistants qui sont engagés par la police neuchâteloise. Le
-montant de la mensualité à rembourser s'élève à 300 francs par mois.
+Art. 5511) Les principes et obligations découlant des articles 51 et 52
+s'appliquent par analogie aux assistants qui sont engagés par la police
+neuchâteloise. Le montant de la mensualité à rembourser est calculé selon les
+modalités de l’article 53, alinéa 2.
 
 Droits et
 obligations
@@ -862,25 +868,28 @@ Promotions
 Grades sans
 commandement
 
-Art. 5910) 1A la condition que le travail et la conduite du collaborateur aient
+Art. 5912) 1A la condition que le travail et la conduite du collaborateur aient
 donné entière satisfaction, le chef de département peut le nommer à un grade
 supérieur tous les cinq, dix et quinze ans afin de reconnaître l'expérience
 cumulée dans la fonction, y compris dans un autre corps de police. Les grades
 sans commandement sont les suivants:
+
+10)
+
+Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet immédiat
+Teneur selon A du 29 mars 2021 (FO 2021 N° 13) avec effet immédiat
+12) Teneur selon A du 18 octobre 2017 (FO 2017 N o 42) avec effet immédiat et A du 13 décembre
+2017 (FO 2017 N° 50) avec effet rétroactif au 18 octobre 2017
+11)
+
+12
+
+561.10
 a) pour les gendarmes: appointé, caporal et sergent;
 b) pour les inspecteurs: inspecteur II, inspecteur I et inspecteur principal adjoint;
 c) pour les assistants: assistant de sécurité publique III, assistant de sécurité
 publique II et assistant de sécurité publique I;
 d) pour les opérateurs: opérateur III, opérateur II, opérateur I.
-
-10)
-
-12
-
-Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat et A du 13 décembre
-2017 (FO 2017 N° 50) avec effet rétroactif au 18 octobre 2017
-
-561.10
 2
 
 Les nominations prennent effet au 1er janvier de l'année suivant celle où
@@ -944,6 +953,10 @@ manière durable, aux conditions fixées aux lettres c) ou h) de l'article 46, a
 
 Le non-respect des conditions d'admission peut entraîner des mesures
 disciplinaires pouvant aller jusqu'à la révocation des rapports de service.
+
+13
+
+561.10
 Exercice de la
 fonction
 
@@ -954,10 +967,6 @@ confiance et la considération que requiert leur fonction.
 
 Ils accomplissent leurs tâches avec engagement, fidélité, honnêteté et
 impartialité, dans le respect des instructions reçues.
-
-13
-
-561.10
 Horaire de travail:
 1. Principe
 
@@ -983,7 +992,7 @@ peuvent être astreints à des services de piquet ou de permanence.
 
 Lorsqu'ils sont astreints à un service de piquet, ils sont soumis à l'arrêté réglant
 les modalités de validation et de rémunération du service de piquet dans
-l'administration cantonale11).
+l'administration cantonale13).
 Service de piquet
 et de permanence
 
@@ -996,7 +1005,7 @@ Le commandant de la police neuchâteloise édicte les modalités de calcul et es
 compétent pour statuer sur les éventuelles dérogations.
 Domicile
 
-Art. 6912) 1Le commandant de la police neuchâteloise est tenu de prendre
+Art. 6914) 1Le commandant de la police neuchâteloise est tenu de prendre
 domicile sur le territoire cantonal.
 2
 
@@ -1022,25 +1031,25 @@ au sein des différentes entités afin d'assurer la bonne marche du service.
 Avant de statuer sur les mutations, le commandant de la police neuchâteloise
 tient compte, dans la mesure du possible, de leur situation personnelle et
 familiale.
+
+13)
+14)
+
+14
+
+RSN 152.511.102
+Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
+
+561.10
 Dons
 
-Art. 71 1Conformément à l'article 24 LSt13), les dons et autres avantages de
+Art. 71 1Conformément à l'article 24 LSt15), les dons et autres avantages de
 nature à compromettre l'indépendance des membres de la police neuchâteloise
 sont interdits.
 2
 
 Le commandant de la police neuchâteloise établit les directives à cet égard.
 
-11)
-
-RSN 152.511.102
-Teneur selon A du 18 octobre 2017 (FO 2017 No 42) avec effet immédiat
-13) RSN 152.510
-12)
-
-14
-
-561.10
 CHAPITRE 5
 Droits
 Armement,
@@ -1065,7 +1074,7 @@ services de la police neuchâteloise sont les suivants:
 a) pour l'utilisation d'une automobile ou motocyclette privée pour les besoins du
 service, l'indemnité est celle prévue pour les titulaires de la fonction publique
 au sens du règlement concernant les indemnités versées aux titulaires des
-fonctions publiques, du 20 décembre 200214);
+fonctions publiques, du 20 décembre 200216);
 b) pour les agents de police en charge de chiens de police utilisés pour les
 besoins du service, l'indemnité prévue est de 5 francs par jour pour autant
 que l'animal ait moins de quatre ans, ou s'il est plus âgé, pour autant qu'il soit
@@ -1089,6 +1098,16 @@ réseau ACN.
 si les objets ou locaux utilisés pour le service, le cas échéant le trajet exécuté,
 l'ont été sur ordre ou avec le consentement du commandant de la police
 neuchâteloise.
+
+15)
+16)
+
+RSN 152.510
+RSN 152.511.2
+
+15
+
+561.10
 3Les dédommagements de frais figurant sous lettre c) du présent article ne sont
 
 pas versés lorsque les ayants droit sont absents durant une période continue de
@@ -1097,18 +1116,13 @@ plus de 30 jours (maladie, accident, service militaire, etc.) jusqu'à leur reto
 
 Le commandant peut décider en cas de besoin le remboursement de frais
 extraordinaires autres que ceux prévus par le présent article.
-Dédommagements
+Dédommagements Art. 74
 forfaitaires de frais
-14)
 
-RSN 152.511.2
-
-15
-
-561.10
-Art. 74 Les gendarmes et les assistants, à l'exception des bénéficiaires de
+Les gendarmes et les assistants, à l'exception des bénéficiaires de
 l'article 76 du présent règlement, ont droit aux dédommagements mentionnés à
 l'article 73, alinéa 1, lettre c) à raison de 85 francs par mois.
+
 Dédommagements Art. 75
 forfaitaires de frais
 
@@ -1165,26 +1179,22 @@ c) indemnité horaire de 5 francs par heure d'intervention effective durant un
 service de piquet, sauf dans les cas où l'indemnité horaire prévue aux lettres
 a et b du présent article doit être versée.
 
-Compensation
-horaire
-1. veilles
-
-Art. 80a15) Les collaborateurs de la police neuchâteloise effectuant un horaire
-de nuit avec veille (V3) bénéficient d'une compensation horaire de 30 minutes
-par heure de veille.
-
-15)
-
 16
-
-Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1er décembre 2016
 
 561.10
 Compensation
 horaire
+1. veilles
+
+Art. 80a17) Les collaborateurs de la police neuchâteloise effectuant un horaire
+de nuit avec veille (V3) bénéficient d'une compensation horaire de 30 minutes
+par heure de veille.
+
+Compensation
+horaire
 2. horaires de nuit
 
-Art. 80b16) Les collaborateurs de la police neuchâteloise effectuant plus de 32
+Art. 80b18) Les collaborateurs de la police neuchâteloise effectuant plus de 32
 heures dans la tranche horaire 20h – 7h dans le même mois civil, bénéficient
 d'une compensation horaire de 15 minutes par heure entière effectuée, dès la
 33ème heure.
@@ -1193,7 +1203,7 @@ d'une compensation horaire de 15 minutes par heure entière effectuée, dès la
 spéciales
 a) Principe
 
-Art. 8117) 1Les membres des groupes spécialisés de la police neuchâteloise
+Art. 8119) 1Les membres des groupes spécialisés de la police neuchâteloise
 ont droit aux indemnités suivantes, non cumulables entre elles:
 a) membres permanents du groupe d'intervention (GI) et membres non
 permanents : 3’900 francs, respectivement 1’320 francs, par an;
@@ -1240,23 +1250,23 @@ juridique
 Art. 83 Lorsqu'un membre de la police neuchâteloise est impliqué dans une
 procédure pénale, civile ou administrative, en raison d'un acte survenu dans
 l'exercice de ses fonctions, le commandant décide de la prise en charge
-financière de l'assistance juridique selon les directives internes de la police
-neuchâteloise.
 
-Réparation
-
-Art. 84 1Lorsqu'un agent de police judiciaire subit, dans l'exercice de ses
-fonctions, un dommage du fait de la destruction ou de l'endommagement d'une
-
-16)
 17)
 
 Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 er décembre 2016
-Teneur selon A du 9 septembre 2020 (FO 2020 N° 38) avec effet au 1 er janvier 2021
+Introduit par A du 23 novembre 2016 (FO 2016 N° 49) avec effet au 1 er décembre 2016
+19) Teneur selon A du 9 septembre 2020 (FO 2020 N° 38) avec effet au 1 er janvier 2021
+18)
 
 17
 
 561.10
+financière de l'assistance juridique selon les directives internes de la police
+neuchâteloise.
+Réparation
+
+Art. 84 1Lorsqu'un agent de police judiciaire subit, dans l'exercice de ses
+fonctions, un dommage du fait de la destruction ou de l'endommagement d'une
 chose lui appartenant, l'Etat lui accorde une réparation appropriée, s'il n'y a pas
 de tiers responsable en mesure de réparer le dommage.
 2
@@ -1286,9 +1296,9 @@ Dispositions
 abrogées
 
 Art. 86 Sont abrogés les textes suivants:
-a) le règlement d'exécution de la police neuchâteloise, du 13 mai 200918);
+a) le règlement d'exécution de la police neuchâteloise, du 13 mai 200920);
 b) l'arrêté relatif à la facturation des contrats de prestations de la police
-neuchâteloise, du 25 juin 201219).
+neuchâteloise, du 25 juin 201221).
 
 Entrée en vigueur
 
@@ -1299,8 +1309,8 @@ Publication
 Art. 88 Le présent règlement est publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-18)
-19)
+20)
+21)
 
 18
 
