@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.12"
 title: "Gesetz über Urnenabstimmungen in Versammlungsgemeinden während der Corona-Pandemie"
 lang: "de"
-version: "2020-11-30"
-source: "https://zh.odat.ch/cc/818.12-111.html"
+version: "2021-03-29"
+source: "https://zh.odat.ch/cc/818.12-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33069"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,11 +40,12 @@ Sofern es erhebliche öffentliche Interessen rechtfertigen und zeitliche Dringli
 
 <sup>2</sup> Unzulässig sind Urnenabstimmungen gemäss Abs. 1 lit. a für Erlass und Änderung der Bau- und Zonenordnung sowie von Gestaltungsplänen.
 
-###### § 3
+###### § 3[^5]
 
-Dieses Gesetz gilt bis zum 31. März 2021.
+Dieses Gesetz gilt bis zum 30. Juni 2021.
 
 [^1]: OS 75, 545.
 [^2]: Inkrafttreten: 30. November 2020.
 [^3]: ABl 2020-11-06.
 [^4]: LS 131.1.
+[^5]: Fassung gemäss G vom 22. März 2021 (OS 76, 112; ABl 2021-01-29). In Kraft seit 29. März 2021.
