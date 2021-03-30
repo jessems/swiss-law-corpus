@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "819.879"
 title: "Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und Gastronomie"
 lang: "de"
-version: "2021-01-27"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.879/versions/5176/show_as_json"
+version: "2021-03-31"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.879/versions/5210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33023"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und G
 
 (COVID-19-Verordnung Unterstützung Hotellerie Gastronomie)
 
-Vom 27. Oktober 2020 (Stand 27. Januar 2021)
+Vom 27. Oktober 2020 (Stand 31. März 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -62,6 +62,8 @@ beschliesst:
 <sup>13</sup> Beitragsberechtigt sind Unternehmen mit spezialisierten handwerklichen und gestalterischen Tätigkeiten, die einen überwiegenden Teil des Umsatzes aus dem Verkauf von Leistungen für die Durchführung der Basler Fasnacht erzielen. \*
 
 <sup>14</sup> Beitragsberechtigt sind Unternehmen, die ein Detailhandelsgeschäft betreiben. \*
+
+<sup>15</sup> Beitragsberechtigt sind Taxiunternehmen mit Sitz im Kanton Basel-Stadt. \*
 
 ###### § 3 Finanzierung
 
@@ -123,7 +125,7 @@ beschliesst:
 
 <sup>3</sup> Mit dem Gesuchformular ermächtigen die Gesuchstellerinnen und Gesuchsteller das zuständige Departement, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 
-<sup>4</sup> Das Gesuch ist beim zuständigen Departement bis spätestens 31. März 2021 einzureichen. \*
+<sup>4</sup> Das Gesuch ist beim zuständigen Departement bis spätestens 31. Mai 2021 einzureichen. \*
 
 ###### § 8 Prüfung der Gesuche
 
@@ -179,7 +181,6 @@ KB 31.10.2020
 | 17.11.2020 | 01.11.2020 | § 5 Abs. 7 | eingefügt | KB 21.11.2020 |
 | 17.11.2020 | 01.11.2020 | § 5a | eingefügt | KB 21.11.2020 |
 | 17.11.2020 | 01.11.2020 | § 6 Abs. 2 | eingefügt | KB 21.11.2020 |
-| 17.11.2020 | 01.11.2020 | § 7 Abs. 4 | geändert | KB 21.11.2020 |
 | 17.11.2020 | 01.11.2020 | § 9 | aufgehoben | KB 21.11.2020 |
 | 08.12.2020 | 09.12.2020 | § 2 Abs. 9 | eingefügt | KB 12.12.2020 |
 | 08.12.2020 | 09.12.2020 | § 2 Abs. 10 | eingefügt | KB 12.12.2020 |
@@ -209,6 +210,8 @@ KB 31.10.2020
 | 26.01.2021 | 27.01.2021 | § 6 | Titel geändert | KB 30.01.2021 |
 | 26.01.2021 | 27.01.2021 | § 6 Abs. 1 | geändert | KB 30.01.2021 |
 | 26.01.2021 | 27.01.2021 | § 6 Abs. 2 | geändert | KB 30.01.2021 |
+| 30.03.2021 | 31.03.2021 | § 2 Abs. 15 | eingefügt | KB 31.03.2021 |
+| 30.03.2021 | 31.03.2021 | § 7 Abs. 4 | geändert | KB 31.03.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,6 +244,7 @@ KB 31.10.2020
 | § 2 Abs. 12 | 26.01.2021 | 27.01.2021 | geändert | KB 30.01.2021 |
 | § 2 Abs. 13 | 26.01.2021 | 27.01.2021 | eingefügt | KB 30.01.2021 |
 | § 2 Abs. 14 | 26.01.2021 | 27.01.2021 | eingefügt | KB 30.01.2021 |
+| § 2 Abs. 15 | 30.03.2021 | 31.03.2021 | eingefügt | KB 31.03.2021 |
 | § 3 Abs. 1 | 26.01.2021 | 27.01.2021 | geändert | KB 30.01.2021 |
 | § 4 Abs. 1 | 26.01.2021 | 27.01.2021 | geändert | KB 30.01.2021 |
 | § 4 Abs. 1<sup>bis</sup> | 26.01.2021 | 27.01.2021 | eingefügt | KB 30.01.2021 |
@@ -264,7 +268,7 @@ KB 31.10.2020
 | § 6 Abs. 1 | 26.01.2021 | 27.01.2021 | geändert | KB 30.01.2021 |
 | § 6 Abs. 2 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 6 Abs. 2 | 26.01.2021 | 27.01.2021 | geändert | KB 30.01.2021 |
-| § 7 Abs. 4 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
+| § 7 Abs. 4 | 30.03.2021 | 31.03.2021 | geändert | KB 31.03.2021 |
 | § 9 | 17.11.2020 | 01.11.2020 | aufgehoben | KB 21.11.2020 |
 
 [^1]: SG 835.200
