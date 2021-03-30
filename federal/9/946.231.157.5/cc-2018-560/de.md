@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20200825/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20200825-de-xml-1.xml"
+version: "2021-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210331/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210331-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Myanmar
 
-vom 17. Oktober 2018 (Stand am 25. August 2020)
+vom 17. Oktober 2018 (Stand am 31. März 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -269,6 +269,6 @@ Ausgenommen von den Ziffern 1–3 ist:
 [^5]: SR 946.202.1
 [^6]: SR 946.202.1 Anhang 2 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
 [^7]: [AS 2006 2759, 2008 4549, 2012 2885]
-[^8]: [AS 2006 2759, 2008 4549, 2012 2885]
+[^8]: [AS 2006 2759; 2008 4549; 2012 2885]
 [^9]: SR 514.511
 [^10]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
