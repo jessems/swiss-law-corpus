@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2020-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20200825/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20200825-it-xml-1.xml"
+version: "2021-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210331/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210331-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti del Myanmar
 
-del 17 ottobre 2018 (Stato 25 agosto 2020)
+del 17 ottobre 2018 (Stato 31 marzo 2021)
 
 Il Consiglio federale svizzero,
 
@@ -267,7 +267,7 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 [^4]: RS 514.51
 [^5]: RS 946.202.1
 [^6]: RS 946.202.1 L’all. 2 OBDI è consultabile all’indirizzo: www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^7]: RU 2006 2759, 2008 4549, 2012 2885
-[^8]: [RU 2006 2759, 2008 4549 n. II, 2012 2885]
+[^7]: RU 2006 2759; 2008 4549; 2012 2885
+[^8]: [RU 2006 2759; 2008 4549 n. II; 2012 2885]
 [^9]: RS 514.511
 [^10]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
