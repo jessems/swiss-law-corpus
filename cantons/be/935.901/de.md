@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.901"
 title: "Prostitutionsgewerbeverordnung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/133484/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23789"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.901
 
 Prostitutionsgewerbeverordnung * (PGV)
-vom 05.12.2012 (Stand 01.08.2019)
+vom 05.12.2012 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 19 und 25 des Gesetzes vom 7. Juni 2012 über das Prostitutionsgewerbe (PGG)1),
@@ -216,12 +216,9 @@ Sie setzt sich zusammen aus Vertreterinnen und Vertretern
 a * der Regierungsstatthalterämter (Vorsitz),
 b * der Kantonspolizei,
 c * der Staatsanwaltschaft,
-d
-des Amts für Migration und Personenstand,
-e
-der Gesundheits- und Fürsorgedirektion,
-f
-der Arbeitsmarktbehörde der Volkswirtschaftsdirektion,
+d * des Amts für Bevölkerungsdienste,
+e * der Gesundheits-, Sozial- und Integrationsdirektion,
+f * der Arbeitsmarktbehörde der Wirtschafts-, Energie- und Umweltdirektion,
 g
 der vom Prostitutionsgewerbe betroffenen Gemeinden,
 h * der Leistungserbringer gemäss Artikel 58 Absatz 2 SHG,
@@ -234,20 +231,20 @@ informiert sich regelmässig über die Entwicklungen im Prostitutionsgewerbe,
 b
 fördert die Koordination der Tätigkeiten der zuständigen Behörden und
 der Leistungserbringer gemäss Artikel 58 Absatz 2 SHG,
-c
-macht der Polizei- und Militärdirektion zuhanden des Regierungsrats Vorschläge für Änderungen der Gesetzgebung,
-d * prüft die Wirksamkeit der im Bereich des Prostitutionsgewerbes getroffenen Massnahmen und erstattet der Polizei- und Militärdirektion bei Bedarf
-oder auf Verlangen Bericht.
+c * macht der Sicherheitsdirektion zuhanden des Regierungsrats Vorschläge
+für Änderungen der Gesetzgebung,
+d * prüft die Wirksamkeit der im Bereich des Prostitutionsgewerbes getroffenen Massnahmen und erstattet der Sicherheitsdirektion bei Bedarf oder
+auf Verlangen Bericht.
 4
 …*
 5
 
-Die Polizei- und Militärdirektion ernennt die Mitglieder auf Antrag der Behörden und Stellen gemäss Absatz 2. Im Übrigen konstituiert sich die Kommission
-selbst. *
+Die Sicherheitsdirektion ernennt die Mitglieder auf Antrag der Behörden und
+Stellen gemäss Absatz 2. Im Übrigen konstituiert sich die Kommission selbst. *
 6
 
-Die Amtsdauer der Mitglieder beträgt vier Jahre und wird stillschweigend verlängert, wenn die Polizei- und Militärdirektion keine neue Ernennung gemäss
-Absatz 5 vornimmt. *
+Die Amtsdauer der Mitglieder beträgt vier Jahre und wird stillschweigend verlängert, wenn die Sicherheitsdirektion keine neue Ernennung gemäss Absatz 5
+vornimmt. *
 
 4 Datenschutz *
 Art. 9
@@ -273,8 +270,9 @@ e
 Angaben zu weiteren nach dem PGG bewilligungspflichtigen Tätigkeiten
 der Bewilligungsinhaberin oder des Bewilligungsinhabers.
 2
-Das Amt für Betriebswirtschaft und Aufsicht der Justiz-, Gemeinde- und Kirchendirektion sorgt im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes
-vom 19. Februar 1986 (KDSG)1) für den Datenschutz.
+Das Amt für Dienstleistungen und Ressourcen der Direktion für Inneres und
+Justiz sorgt im Sinne von Artikel 8 Absatz 2 des Datenschutzgesetzes vom 19.
+Februar 1986 (KDSG)1) für den Datenschutz. *
 3
 
 Die Auskunfts- und Einsichtsrechte richten sich nach den Bestimmungen der
@@ -356,6 +354,14 @@ Beschluss
 12.06.2019
 12.06.2019
 12.06.2019
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.04.2013
@@ -386,6 +392,14 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -416,6 +430,14 @@ Titel 5
 Art. 11 Abs. 1
 Titel T1
 Art. T1-1
+Art. 8 Abs. 2, d
+Art. 8 Abs. 2, e
+Art. 8 Abs. 2, f
+Art. 8 Abs. 3, c
+Art. 8 Abs. 3, d
+Art. 8 Abs. 5
+Art. 8 Abs. 6
+Art. 9 Abs. 2
 
 Änderung
 Erstfassung
@@ -446,6 +468,14 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 13-7
@@ -476,6 +506,14 @@ BAG-Fundstelle
 19-038
 19-038
 19-038
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
 
 9
 
@@ -498,15 +536,23 @@ Art. 8
 Art. 8 Abs. 2, a
 Art. 8 Abs. 2, b
 Art. 8 Abs. 2, c
+Art. 8 Abs. 2, d
+Art. 8 Abs. 2, e
+Art. 8 Abs. 2, f
 Art. 8 Abs. 2, h
 Art. 8 Abs. 2, i
 Art. 8 Abs. 3
+Art. 8 Abs. 3, c
+Art. 8 Abs. 3, d
 Art. 8 Abs. 3, d
 Art. 8 Abs. 4
 Art. 8 Abs. 5
+Art. 8 Abs. 5
+Art. 8 Abs. 6
 Art. 8 Abs. 6
 Titel 4
 Art. 9
+Art. 9 Abs. 2
 Titel 5
 Art. 11 Abs. 1
 Titel T1
@@ -528,15 +574,23 @@ Beschluss
 12.06.2019
 12.06.2019
 12.06.2019
+24.02.2021
+24.02.2021
+24.02.2021
 12.06.2019
 12.06.2019
 12.06.2019
+24.02.2021
+12.06.2019
+24.02.2021
 12.06.2019
 12.06.2019
+24.02.2021
+12.06.2019
+24.02.2021
 12.06.2019
 12.06.2019
-12.06.2019
-12.06.2019
+24.02.2021
 12.06.2019
 12.06.2019
 12.06.2019
@@ -558,15 +612,23 @@ Inkrafttreten
 01.08.2019
 01.08.2019
 01.08.2019
+01.04.2021
+01.04.2021
+01.04.2021
 01.08.2019
 01.08.2019
 01.08.2019
+01.04.2021
+01.08.2019
+01.04.2021
 01.08.2019
 01.08.2019
+01.04.2021
+01.08.2019
+01.04.2021
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
+01.04.2021
 01.08.2019
 01.08.2019
 01.08.2019
@@ -589,14 +651,22 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
 eingefügt
 Titel geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
@@ -618,15 +688,23 @@ BAG-Fundstelle
 19-038
 19-038
 19-038
+21-021
+21-021
+21-021
 19-038
 19-038
 19-038
+21-021
+19-038
+21-021
 19-038
 19-038
+21-021
+19-038
+21-021
 19-038
 19-038
-19-038
-19-038
+21-021
 19-038
 19-038
 19-038
