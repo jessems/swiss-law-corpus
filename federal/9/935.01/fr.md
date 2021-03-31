@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/509"
 title: "Loi fédérale du 14 décembre 2012 portant sur l'obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications (LPPS)"
 short: "LPPS"
 lang: "fr"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/509/20130901/fr/xml/fedlex-data-admin-ch-eli-cc-2013-509-20130901-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/509/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-509-20210401-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>portant sur l’obligation des prestataires de services de dé
 
 (LPPS)
 
-du 14 décembre 2012 (Etat le 1<sup>er</sup> septembre 2013)
+du 14 décembre 2012 (État le 1<sup>er</sup> avril 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 95, al. 1, de la Constitution[^1],<br>vu l’annexe III de l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes[^2] (accord sur la libre circulation des personnes),<br>vu le message du Conseil fédéral du 4 avril 2012[^3],
+vu l’art. 95, al. 1, de la Constitution[^1],<br>vu l’annexe III de l’accord du 21 juin 1999 entre la Confédération suisse d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes[^2] (accord sur la libre circulation des personnes),<br>vu le message du Conseil fédéral du 4 avril 2012[^3],
 
 arrête:
 
@@ -36,13 +36,13 @@ Elle s’applique aux personnes qui remplissent les qualifications suivantes:
 - b. elles souhaitent fournir en Suisse, pendant une période maximale de 90 jours de travail effectifs par année civile, des prestations de services dans cette même profession réglementée;
 - c. elles peuvent, en application de l’annexe III de l’accord sur la libre circulation des personnes ou de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange (AELE)[^4], se prévaloir de la directive 2005/36/CE[^5].
 
-<sup>3</sup> Le Conseil fédéral détermine quelles professions réglementées tombent dans le champ d’application de la loi. A cet effet, il consulte préalablement les cantons.
+<sup>3</sup> ...[^6]
 
 ###### Art. 2 Obligation de déclarer
 
-<sup>1</sup> Les prestataires de services doivent procéder à une déclaration auprès du Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI) avant le début de leur activité professionnelle en Suisse.
+<sup>1</sup> Les prestataires de services doivent procéder à une déclaration auprès du Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI) avant le début de leur activité professionnelle en Suisse.
 
-<sup>2</sup> Le Conseil fédéral, se fondant sur l’art. 7 de la directive 2005/36/CE[^6], règle la forme, le contenu et la périodicité de la déclaration; il en mentionne les documents annexes.
+<sup>2</sup> Le Conseil fédéral, se fondant sur l’art. 7 de la directive 2005/36/CE[^7], règle la forme, le contenu et la périodicité de la déclaration; il en mentionne les documents annexes.
 
 ###### Art. 3 Procédure et vérification des qualifications professionnelles pour le cas des professions réglementées qui ont des implications en matière de santé ou de sécurité publiques
 
@@ -72,13 +72,13 @@ Le prestataire de services peut fournir sa prestation à l’une des conditions 
 - a. l’autorité compétente l’a informé que rien ne s’oppose à la prestation de services;
 - b. les délais fixés se sont écoulés sans qu’une autorité ne se soit manifestée.
 
-<sup>2</sup> Le Conseil fédéral fixe les délais dans lesquels les autorités doivent fournir aux prestataires de services l’information visée à l’al. 1. Ce faisant, il se fonde sur la directive 2005/36/CE[^7].
+<sup>2</sup> Le Conseil fédéral fixe les délais dans lesquels les autorités doivent fournir aux prestataires de services l’information visée à l’al. 1. Ce faisant, il se fonde sur la directive 2005/36/CE[^8].
 
 ###### Art. 6 Port des titres de formation et des titres professionnels
 
 <sup>1</sup> Le Conseil fédéral édicte des dispositions sur le port des titres de formation et des titres professionnels. Les dispositions pertinentes du droit cantonal et intercantonal sont réservées.
 
-<sup>2</sup> Le Conseil fédéral et les cantons se fondent sur la directive 2005/36/CE[^8] lors de l’élaboration des dispositions.
+<sup>2</sup> Le Conseil fédéral et les cantons se fondent sur la directive 2005/36/CE[^9] lors de l’élaboration des dispositions.
 
 ###### Art. 7 Dispositions pénales
 
@@ -93,17 +93,18 @@ Est puni de l’amende quiconque, intentionnellement ou par négligence:
 
 ###### Art. 8 Modification du droit en vigueur
 
-…[^9]
+...[^10]
 
-Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2013[^10]
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2013[^11]
 
 [^1]: RS 101
 [^2]: RS 0.142.112.681
 [^3]: FF 2012 4103
 [^4]: RS 0.632.31
-[^5]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 sept. 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse conformément à l’annexe III, section A, point 1, de l’Ac. sur la libre circulation des personnes.
-[^6]: Voir la note de bas de page ad art. 1, al. 2, let. c.
+[^5]: Directive 2005/36/CE du Parlement européen et du Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles, dans la version qui lie la Suisse conformément à l’annexe III, section A, point 1, de l’Ac. sur la libre circulation des personnes.
+[^6]: Abrogé par le ch. I de la LF du 25 septembre 2020, avec effet au 1er avril 2021 (RO 2021 135; FF 2020 3577).
 [^7]: Voir la note de bas de page ad art. 1, al. 2, let. c.
 [^8]: Voir la note de bas de page ad art. 1, al. 2, let. c.
-[^9]: Les mod. peuvent être consultées au RO 2013 2417.
-[^10]: ACF du 26 juin 2013 (RO 2013 2415).
+[^9]: Voir la note de bas de page ad art. 1, al. 2, let. c.
+[^10]: Les mod. peuvent être consultées au RO 2013 2417.
+[^11]: ACF du 26 juin 2013 (RO 2013 2415).
