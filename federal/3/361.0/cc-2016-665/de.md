@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Verordnung vom 26. Oktober 2016 über das automatisierte Polizeifahndungssystem (RIPOL-Verordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das automatisierte Polizeifahndungssystem
 
 (RIPOL-Verordnung)
 
-vom 26. Oktober 2016 (Stand am 1. Januar 2021)
+vom 26. Oktober 2016 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -252,7 +252,12 @@ Die Arten der Ausschreibungen sowie deren Prüfung und Verbreitung müssen von f
 
 <sup>1</sup> Die Datenübermittlung an die schweizerischen Vertretungen mit konsularischen Aufgaben und ausländischen Interpol-Stellen erfolgt chiffriert.
 
-<sup>2</sup> Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom 14. Juni 1993[^23] zum Bundesgesetz über den Datenschutz, der Cyberrisikenverordnung vom 27. Mai 2020[^24] sowie nach den Weisungen des Bundesrates vom 16. Januar 2019[^25] über die IKT-Sicherheit in der Bundesverwaltung.[^26]
+<sup>2</sup>
+
+Die Datensicherheit richtet sich nach:
+
+- a. der Verordnung vom 14. Juni 1993[^23] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^24].[^25]
 
 <sup>3</sup> Die beteiligten Behörden treffen in ihren Bereichen die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 
@@ -348,7 +353,7 @@ Abkürzungen:
 | MJ Militärjustizbehörden | IP Interpolstellen und Generalsekretariat |
 | NDB Nachrichtendienst des Bundes des Eidgenössisches Departements für Verteidigung, Bevölkerungsschutz und Sport | Mil Sich Militärische Sicherheit |
 | PPSP für Personensicherheitsprüfungen zuständige Behörden des Bundes | AwGB Ausstellende Behörden gem. Ausweisgesetz |
-| VBZ Vollzugsstelle des Bundes für den Zivildienst[^27] |  |
+| VBZ Vollzugsstelle des Bundes für den Zivildienst[^26] |  |
 
 |  | BAP | BA | BJ | SEM | BD | EZV GWK | EZV ZIV | ZISt | ESBK | MJ | NDB | PPSP | VBZ | SM | KAPO | MIGRA | SVA | SECO/KAA | GSR | LV | StraMa | EDA | IP | Mil Sich | AwGB |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -544,11 +549,11 @@ Anhang 2
 
 I
 
-Die RIPOL-Verordnung vom 15. Oktober 2008[^28] wird aufgehoben.
+Die RIPOL-Verordnung vom 15. Oktober 2008[^27] wird aufgehoben.
 
 II
 
-...[^29]
+...[^28]
 
 [^1]: SR 361
 [^2]: SR 235.11
@@ -574,8 +579,7 @@ II
 [^22]: SR 235.1
 [^23]: SR 235.11
 [^24]: SR 120.73
-[^25]: BBl 2019 1303
-[^26]: Fassung gemäss Anhang Ziff. 11 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^27]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^28]: [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789 Ziff. I 4]
-[^29]: Die Änderung kann unter AS 2016 3931 konsultiert werden.
+[^25]: Fassung gemäss Anhang Ziff. 18 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^26]: Seit 1.1.2019: Bundesamt für Zivildienst.
+[^27]: [AS 2008 5013, 2009 6937 Anhang 4 Ziff. II 15, 2011 1031 Anhang 3 Ziff. 4, 2014 3789 Ziff. I 4]
+[^28]: Die Änderung kann unter AS 2016 3931 konsultiert werden.

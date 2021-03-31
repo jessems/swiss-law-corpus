@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordonnance du 26 octobre 2016 sur le système de recherches informatisées de police (Ordonnance RIPOL)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système de recherches informatisées de police
 
 (Ordonnance RIPOL)
 
-du 26 octobre 2016 (Etat le 1<sup>er</sup> janvier 2021)
+du 26 octobre 2016 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -253,7 +253,12 @@ Fedpol règle dans son règlement de traitement les sortes de signalements ainsi
 
 <sup>1</sup> La transmission de données aux représentations suisses à l’étranger assumant des tâches consulaires ainsi qu’aux bureaux nationaux d’Interpol se fait sous forme chiffrée.
 
-<sup>2</sup> La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^24], par l’ordonnance du 27 mai 2020 sur les cyberrisques[^25] et par les directives du Conseil fédéral du 16 janvier 2019 concernant la sécurité informatique dans l’administration fédérale[^26].[^27]
+<sup>2</sup>
+
+La sécurité des données est régie par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^24];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^25].[^26]
 
 <sup>3</sup> Les autorités concernées adoptent, dans leur domaine, les mesures organisationnelles et techniques qui s’imposent conformément aux dispositions légales sur la protection des données.
 
@@ -349,7 +354,7 @@ Abréviations:
 | JM Autorités de la justice militaire | IP Service d’Interpol et Secrétariat général |
 | SRC Département fédéral de la défense, de la protection de la population et des sports, Service de renseignement de la Confédération | SéMi Sécurité militaire |
 | SCSP Service contrôles de sécurité relatifs aux personnes | AEDI Autorités d’établissement des documents d’identités |
-| OESC Organe d’exécution du service civil[^28] | [tab] |
+| OESC Organe d’exécution du service civil[^27] | [tab] |
 
 |  | OFP | MPC | OFJ | SEM | SR | AFD Cgfr | AFD civ | OCE | CFMJ | JM | SRC | SCSP | OESC | SM | POCA | MIGRA | OCR | SECO/OCT | PMCR | AEE | EPM | DFAE | IP | SéMi | AEDI |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -545,11 +550,11 @@ Annexe 2
 
 I
 
-L’ordonnance RIPOL du 15 octobre 2008[^29] est abrogée.
+L’ordonnance RIPOL du 15 octobre 2008[^28] est abrogée.
 
 II
 
-… [^30]
+… [^29]
 
 [^1]: RS 361
 [^2]: RS 235.11
@@ -576,8 +581,7 @@ II
 [^23]: RS 235.1
 [^24]: RS 235.11
 [^25]: RS 120.73
-[^26]: FF 2019 1283
-[^27]: Nouvelle teneur selon l’annexe ch. 11 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^28]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
-[^29]: [RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
-[^30]: La mod. peut être consultée au RO 2016 3931.
+[^26]: Nouvelle teneur selon l’annexe ch. 18 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^27]: Depuis le 1er janv. 2019 : Office fédéral du service civil.
+[^28]: [RO 2008 5013, 2009 6937 annexe 4 ch. II 15, 2014 3789 ch. I 4]
+[^29]: La mod. peut être consultée au RO 2016 3931.
