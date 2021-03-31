@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-694-20210101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2006-694-20210401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le casier judiciaire
 
 (Ordonnance VOSTRA)
 
-du 29 septembre 2006 (Etat le 1<sup>er</sup> janvier 2021)
+du 29 septembre 2006 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -532,8 +532,8 @@ L’extrait spécial contient en tout cas celles des données concernant les per
 
 En matière de sécurité des données, sont applicables:
 
-- a. l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^100];
-- b. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^101].
+- a.[^100] l’ordonnance du 27 mai 2020 sur les cyberrisques[^101];
+- b. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^102].
 
 <sup>2</sup> Les autorités raccordées adoptent, chacune dans leur ressort, les mesures organisationnelles et techniques nécessaires qui découlent de ces textes.
 
@@ -551,9 +551,9 @@ Chaque traitement de données dans VOSTRA fait l’objet d’une journalisation.
 
 # Section 9 Émoluments et répartition des charges financières
 
-###### Art. 30 Émoluments pour les extraits destinés à des particuliers et les extraits spéciaux[^102]
+###### Art. 30 Émoluments pour les extraits destinés à des particuliers et les extraits spéciaux[^103]
 
-<sup>1</sup> L’OFJ perçoit un émolument de 20 francs pour la délivrance d’un extrait ou d’un extrait spécial du casier judiciaire à un particulier.[^103]
+<sup>1</sup> L’OFJ perçoit un émolument de 20 francs pour la délivrance d’un extrait ou d’un extrait spécial du casier judiciaire à un particulier.[^104]
 
 <sup>2</sup> Lorsque plusieurs extraits concernant la même personne sont demandés, l’OFJ perçoit un émolument de 20 francs par extrait.
 
@@ -561,7 +561,7 @@ Chaque traitement de données dans VOSTRA fait l’objet d’une journalisation.
 
 <sup>4</sup> Sont inclus dans le montant de l’émolument les débours, à savoir les frais afférents aux prestations effectuées par des tiers, le coût des prestations fournies en matière de trafic des paiements et de recouvrement, ainsi que pour la transmission, la communication et l’exécution d’une commande.
 
-<sup>5</sup> Au demeurant, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^104] est applicable.
+<sup>5</sup> Au demeurant, l’ordonnance générale du 8 septembre 2004 sur les émoluments[^105] est applicable.
 
 ###### Art. 31 Répartition des charges financières entre la Confédération et les cantons
 
@@ -575,7 +575,7 @@ Chaque traitement de données dans VOSTRA fait l’objet d’une journalisation.
 
 ###### Art. 32 Droit applicable
 
-Le traitement à des fins de recherche, de planification et de statistique de données personnelles enregistrées dans VOSTRA est régi par l’art. 22 LPD [^105].
+Le traitement à des fins de recherche, de planification et de statistique de données personnelles enregistrées dans VOSTRA est régi par l’art. 22 LPD [^106].
 
 ###### Art. 33 Communication des données
 
@@ -587,7 +587,7 @@ Le traitement à des fins de recherche, de planification et de statistique de do
 
 ###### Art. 34 Abrogation du droit en vigueur
 
-L’ordonnance du 1<sup>er</sup> décembre 1999 sur le casier judiciaire informatisé[^106] est abrogée.
+L’ordonnance du 1<sup>er</sup> décembre 1999 sur le casier judiciaire informatisé[^107] est abrogée.
 
 ###### Art. 35 Entrée en vigueur
 
@@ -858,7 +858,7 @@ Annexe 3
 
 | Nom du champ de données | avec accès direct (en ligne) |  |  |  |  |  | par la voie écrite |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Service de coordination | Autorité cantonale de la justice pénale | Autorité cantonale de l’exécution des peines | Autorités cantonales chargées des questions relatives aux étrangers | Autorités chargées des naturalisations au niveau du canton | Office cantonal de la circulation routière | Autorités de tutelle[^107] et autorités d’adoption[^108] | Autorités compétentes pour la privation de liberté à des fins d’assistance[^109] | Autorités compétentes en vertu de la LMSI[^110] pour les contrôles de sécurité relatifs aux personnes | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+|  | Service de coordination | Autorité cantonale de la justice pénale | Autorité cantonale de l’exécution des peines | Autorités cantonales chargées des questions relatives aux étrangers | Autorités chargées des naturalisations au niveau du canton | Office cantonal de la circulation routière | Autorités de tutelle[^108] et autorités d’adoption[^109] | Autorités compétentes pour la privation de liberté à des fins d’assistance[^110] | Autorités compétentes en vertu de la LMSI[^111] pour les contrôles de sécurité relatifs aux personnes | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | 1. Données concernant les personnes |  |  |  |  |  |  |  |  |  |  |  |
 | Numéro attribué aux données concernant les personnes (n<sup>o</sup> de système successif) | C | C | C | C | C | C | C | *C* | C | C | – |
 
@@ -1035,14 +1035,15 @@ Annexe 3
 [^97]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4779).
 [^98]: Introduit par le ch. I de l’O du 19 nov. 2014 (RO 2014 4461). Abrogé par le ch. I de l’O du 30 nov. 2018, avec effet au 1er janv. 2019 (RO 2018 4779).
 [^99]: RS 235.1
-[^100]: [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 (RS 172.010.58).
-[^101]: RS 235.11
-[^102]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4461).
+[^100]: Nouvelle teneur selon l’annexe ch. 15 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^101]: RS 120.73
+[^102]: RS 235.11
 [^103]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4461).
-[^104]: RS 172.041.1
-[^105]: RS 235.1
-[^106]: [RO 1999 3509, 2000 2964, 2003 3669 annexe ch. 7 5267 annexe ch. 1, 2004 4813 annexe ch. 9, 2006 939]
-[^107]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de de l’adulte et de l’enfant.
-[^108]: Nouvelle expression selon le ch. II de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). Il a été tenu compte de cette mod. dans tout le présent texte.
-[^109]: Cette colonne est sans objet suite à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013.
-[^110]: RS 120
+[^104]: Nouvelle teneur selon le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4461).
+[^105]: RS 172.041.1
+[^106]: RS 235.1
+[^107]: [RO 1999 3509, 2000 2964, 2003 3669 annexe ch. 7 5267 annexe ch. 1, 2004 4813 annexe ch. 9, 2006 939]
+[^108]: Depuis l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013: autorité de protection de de l’adulte et de l’enfant.
+[^109]: Nouvelle expression selon le ch. II de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). Il a été tenu compte de cette mod. dans tout le présent texte.
+[^110]: Cette colonne est sans objet suite à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation; RO 2011 725) le 1er janv. 2013.
+[^111]: RS 120

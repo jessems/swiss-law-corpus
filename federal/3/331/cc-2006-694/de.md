@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Verordnung vom 29. September 2006 über das Strafregister (VOSTRA-Verordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2006-694-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2006-694-20210401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Strafregister
 
 (VOSTRA-Verordnung)
 
-vom 29. September 2006 (Stand am 1. Januar 2021)
+vom 29. September 2006 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -532,8 +532,8 @@ Der Sonderprivatauszug enthält in jedem Fall folgende Daten aus dem Datensatz �
 
 Für die Gewährleistung der Datensicherheit gelten namentlich:
 
-- a. die Bundesinformatikverordnung vom 26. September 2003[^101];
-- b. die Verordnung vom 14. Juni 1993[^102] zum Bundesgesetz über den Datenschutz.
+- a.[^101] die Cyberrisikenverordnung vom 27. Mai 2020[^102];
+- b. die Verordnung vom 14. Juni 1993[^103] zum Bundesgesetz über den Datenschutz.
 
 <sup>2</sup> Die angeschlossenen Behörden treffen in ihrem Bereich die daraus resultierenden organisatorischen und technischen Massnahmen.
 
@@ -551,9 +551,9 @@ Jede Datenbearbeitung in VOSTRA wird protokolliert.
 
 # 9. Abschnitt: Gebühren und Aufteilung der Kosten
 
-###### Art. 30 Gebühren für Privatauszüge und Sonderprivatauszüge[^103]
+###### Art. 30 Gebühren für Privatauszüge und Sonderprivatauszüge[^104]
 
-<sup>1</sup> Das BJ erhebt für die Ausstellung von Privatauszügen und von Sonderprivatauszügen eine Gebühr von 20 Franken.[^104]
+<sup>1</sup> Das BJ erhebt für die Ausstellung von Privatauszügen und von Sonderprivatauszügen eine Gebühr von 20 Franken.[^105]
 
 <sup>2</sup> Werden über die gleiche Person mehrere Auszüge verlangt, so wird für jeden Auszug eine Gebühr von 20 Franken erhoben.
 
@@ -561,7 +561,7 @@ Jede Datenbearbeitung in VOSTRA wird protokolliert.
 
 <sup>4</sup> In der Gebühr sind die Auslagen eingeschlossen, namentlich die Kosten für beigezogene Dritte, die Leistungen im Zahlungsverkehr, beim Inkasso sowie im Bereich der Übermittlung, der Kommunikation und der Abwicklung des Bestellwesens erbringen.
 
-<sup>5</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^105].
+<sup>5</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^106].
 
 ###### Art. 31 Aufteilung der Kosten zwischen Bund und Kantonen
 
@@ -575,7 +575,7 @@ Jede Datenbearbeitung in VOSTRA wird protokolliert.
 
 ###### Art. 32 Anwendbares Recht
 
-Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung, Planung und Statistik richtet sich nach Artikel 22 DSG[^106].
+Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung, Planung und Statistik richtet sich nach Artikel 22 DSG[^107].
 
 ###### Art. 33 Datenbekanntgabe
 
@@ -587,7 +587,7 @@ Die Bearbeitung von Personendaten aus VOSTRA zu Zwecken der Forschung, Planung u
 
 ###### Art. 34 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 1999[^107] über das automatisierte Strafregister wird aufgehoben.
+Die Verordnung vom 1. Dezember 1999[^108] über das automatisierte Strafregister wird aufgehoben.
 
 ###### Art. 35 Inkrafttreten
 
@@ -862,7 +862,7 @@ M = Meldung ohne Abfrage
 
 | Datenfeldname | mit direktem Zugriff (online) | auf schriftlichem Weg |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|  | Koordinationsstellen <br>(KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden <br>auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden[^108] und Adoptionsbehörden | *Für den für**sorger**i**schen Freiheits**en**t**zug zuständ**i**ge Behörden*[^109] | Nach BWIS<sup>[^110]</sup><br>für Personensicherheitsprüfungen <br>zuständige <br>Behörden | Begnadigungsbehörden | Amnestiebehörden |
+|  | Koordinationsstellen <br>(KOST) | Strafjustizbehörden | Strafvollzugsbehörden | Ausländerbehörden | Einbürgerungsbehörden <br>auf Stufe Kanton | Strassenverkehrsämter | Vormundschaftsbehörden[^109] und Adoptionsbehörden | *Für den für**sorger**i**schen Freiheits**en**t**zug zuständ**i**ge Behörden*[^110] | Nach BWIS<sup>[^111]</sup><br>für Personensicherheitsprüfungen <br>zuständige <br>Behörden | Begnadigungsbehörden | Amnestiebehörden |
 | 1. Datensatz über Personen |  |  |  |  |  |  |  |  |  |  |  |
 | Nummer des Datensatzes <br>über Personen (fortlaufende <br>Systemnummer) | A | A | A | A | A | A | A | *A* | A | A | – |
 | Nachname, Geburtsname, Vorname | E | E | A | A | A | A | A | *A* | A | A | – |
@@ -1040,13 +1040,14 @@ M = Meldung ohne Abfrage
 [^98]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4779).
 [^99]: Eingefügt durch Ziff. I der V vom 19. Nov. 2014 (AS 2014 4461). Aufgehoben durch Ziff. I der V vom 30. Nov. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4779).
 [^100]: SR 235.1
-[^101]: [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011 (SR 172.010.58).
-[^102]: SR 235.11
-[^103]: Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461).
+[^101]: Fassung gemäss Anhang Ziff. 15 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^102]: SR 120.73
+[^103]: SR 235.11
 [^104]: Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461).
-[^105]: SR 172.041.1
-[^106]: SR 235.1
-[^107]: [AS 1999 3509, 2000 2964, 2003 5267 Anhang Ziff. 1, 2004 4813 Anhang Ziff. 9, 2006 939]
-[^108]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindes- und Erwachsenenschutzbehörden.
-[^109]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: ist diese Spalte gegenstandslos.
-[^110]: SR 120
+[^105]: Fassung gemäss Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4461).
+[^106]: SR 172.041.1
+[^107]: SR 235.1
+[^108]: [AS 1999 3509, 2000 2964, 2003 5267 Anhang Ziff. 1, 2004 4813 Anhang Ziff. 9, 2006 939]
+[^109]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: Kindes- und Erwachsenenschutzbehörden.
+[^110]: Seit Inkrafttreten des BG vom 19. Dez. 2008 (Erwachsenenschutz, Personenrecht und Kindesrecht; AS 2011 725) am 1. Jan. 2013: ist diese Spalte gegenstandslos.
+[^111]: SR 120
