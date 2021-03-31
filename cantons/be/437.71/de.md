@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.71"
 title: "Verordnung über die Förderung des Freizeitsportes"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/113241/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200848/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20936"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Förderung des Freizeitsportes
-vom 23.09.1987 (Stand 01.01.2004)
+vom 23.09.1987 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 6 und 10 Ziffer 4 des Gesetzes vom 11. Februar 1985
@@ -29,8 +29,8 @@ Durch den Freizeitsport soll lebenslang eine turnerisch-sportliche Betätigung
 ermöglicht werden.
 2
 
-Die staatliche Förderung hat zum Ziel, das örtliche turnerisch-sportliche Angebot für den Freizeitsport zu öffnen und zu unterstützen. Dabei sind vor allem
-der Jahreszeit angepasste, familienfreundliche Angebote zu fördern.
+Die staatliche Förderung hat zum Ziel, das örtliche turnerisch-sportliche
+Angebot für den Freizeitsport zu öffnen und zu unterstützen. Dabei sind vor allem der Jahreszeit angepasste, familienfreundliche Angebote zu fördern.
 Art. 2
 Organisation
 1
@@ -90,7 +90,7 @@ den Bestimmungen dieser Verordnung im Freizeitsport mitzuwirken.
 Art. 6
 Nähere Regelung
 1
-Die Polizei- und Militärdirektion regelt, soweit notwendig, das Nähere. *
+Die Sicherheitsdirektion regelt, soweit notwendig, das Nähere. *
 Art. 7
 Inkrafttreten
 1
@@ -121,6 +121,7 @@ Beschluss
 17.09.2003
 17.09.2003
 17.09.2003
+24.02.2021
 
 Inkrafttreten
 01.01.1988
@@ -136,6 +137,7 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.04.2021
 
 Element
 Erlass
@@ -151,6 +153,7 @@ Art. 4 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 4
 Art. 6 Abs. 1
+Art. 6 Abs. 1
 
 Änderung
 Erstfassung
@@ -162,6 +165,7 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -181,6 +185,7 @@ BAG-Fundstelle
 03-88
 03-88
 03-88
+21-020
 
 437.71
 
@@ -201,6 +206,7 @@ Art. 5 Abs. 4
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1
 
 Beschluss
 23.09.1987
@@ -216,6 +222,7 @@ Beschluss
 16.12.1992
 29.10.1997
 17.09.2003
+24.02.2021
 
 Inkrafttreten
 01.01.1988
@@ -231,6 +238,7 @@ Inkrafttreten
 01.01.1993
 01.01.1998
 01.01.2004
+01.04.2021
 
 Änderung
 Erstfassung
@@ -238,6 +246,7 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -261,3 +270,4 @@ BAG-Fundstelle
 1992 d 507 | f 529
 97-99
 03-88
+21-020
