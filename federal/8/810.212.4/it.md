@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordinanza del 16 marzo 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza sull'attribuzione di organi)"
 lang: "it"
-version: "2017-11-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20171115/it/xml/fedlex-data-admin-ch-eli-cc-2007-281-20171115-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2007-281-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente l’attribuzione di organi per il trapianto
 
 (Ordinanza sull’attribuzione di organi)
 
-del 16 marzo 2007 (Stato 15 novembre 2017)
+del 16 marzo 2007 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -474,7 +474,7 @@ Hanno accesso online ai dati contenuti in SOAS:
   - 4. gli esperti medici,
   - 5. le persone responsabili della notifica di dati sulla donazione di organi da parte di persone viventi;
 - c. presso gli ospedali: le persone responsabili del coordinamento a livello locale;
-- d. presso l’UFSP: i collaboratori della Sezione trapianti e medicina della procreazione responsabili di SOAS;
+- d. presso l’UFSP: i collaboratori della Sezione trapianti[^22] responsabili di SOAS;
 - e. presso il laboratorio HLA nazionale: i collaboratori scientifici.
 
 ###### Art. 34h Comunicazione di dati
@@ -486,13 +486,18 @@ Il servizio nazionale di attribuzione può, in caso di offerta di organi all’e
 
 ###### Art. 34i Sicurezza dei dati e verbalizzazione
 
-<sup>1</sup> Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^22] relativa alla legge federale sulla protezione dei dati e le disposizioni in materia di sicurezza TIC dell’ordinanza del 9 dicembre 2011[^23] sull’informatica nell’Amministrazione federale.
+<sup>1</sup>
+
+Per garantire la sicurezza dei dati si applicano:
+
+- a. gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^23] relativa alla legge federale sulla protezione dei dati;
+- b. l’ordinanza del 27 maggio 2020[^24] sui ciber-rischi.[^25]
 
 <sup>2</sup> Gli accessi a SOAS sono verbalizzati.
 
 ###### Art. 34j Periodo di conservazione dei dati
 
-Fatta eccezione per i dati di cui all’articolo 15*a* dell’ordinanza del 16 marzo 2007[^24] sui trapianti, i dati contenuti in SOAS sono conservati per dieci anni.
+Fatta eccezione per i dati di cui all’articolo 15*a* dell’ordinanza del 16 marzo 2007[^26] sui trapianti, i dati contenuti in SOAS sono conservati per dieci anni.
 
 ###### Art. 34k Diritto d’accesso e di rettifica
 
@@ -502,11 +507,11 @@ Le domande di accesso ai dati personali e di rettifica devono essere indirizzate
 
 <sup>1</sup> Il servizio nazionale di attribuzione può trattare, in forma pseudonimizzata, i dati registrati in SOAS a scopo di analisi o per l’organizzazione e il coordinamento a livello nazionale delle attività legate all’attribuzione.
 
-<sup>2</sup> Ai fini dell’attribuzione di reni secondo l’ordinanza del 18 ottobre 2017[^25] sul trapianto incrociato tra vivi, il servizio nazionale di attribuzione trasferisce nella banca dati Swiss Kidney Paired Donation System i dati delle persone ammesse al programma e già registrate in SOAS.
+<sup>2</sup> Ai fini dell’attribuzione di reni secondo l’ordinanza del 18 ottobre 2017[^27] sul trapianto incrociato tra vivi, il servizio nazionale di attribuzione trasferisce nella banca dati Swiss Kidney Paired Donation System i dati delle persone ammesse al programma e già registrate in SOAS.
 
 ###### Art. 34m Trattamento dei dati per scopi di ricerca
 
-<sup>1</sup> L’UFSP può trattare per scopi di ricerca i dati personali registrati in SOAS o, su richiesta, comunicarli a terzi. Può collegare tali dati, come pure i dati ottenuti da terzi, con i dati già esistenti. Si applicano le disposizioni della legge del 30 settembre 2011[^26] sulla ricerca umana.
+<sup>1</sup> L’UFSP può trattare per scopi di ricerca i dati personali registrati in SOAS o, su richiesta, comunicarli a terzi. Può collegare tali dati, come pure i dati ottenuti da terzi, con i dati già esistenti. Si applicano le disposizioni della legge del 30 settembre 2011[^28] sulla ricerca umana.
 
 <sup>2</sup>
 
@@ -521,7 +526,7 @@ L’UFSP mette a disposizione i dati personali in forma anonimizzata, salvo che 
 
 Se un organo non ha trovato un ricevente in Svizzera, il servizio nazionale di attribuzione lo offre a organismi di attribuzione esteri comunicando i dati del donatore in forma anonimizzata conformemente all’articolo 27 capoverso 3.
 
-###### Art. 36[^27] Offerte di organi provenienti dall’estero
+###### Art. 36[^29] Offerte di organi provenienti dall’estero
 
 <sup>1</sup>
 
@@ -537,7 +542,7 @@ Il servizio nazionale di attribuzione può accettare un’offerta relativa a un 
 
 <sup>1</sup> Il servizio nazionale di attribuzione può concludere accordi sullo scambio di organi con organismi di attribuzione esteri per gli organi per i quali in Svizzera non è possibile selezionare un ricevente.
 
-<sup>2</sup> Per i pazienti di cui all’articolo 18 capoverso 2 della legge dell’8 ottobre 2004 sui trapianti, gli accordi secondo il capoverso 1 possono essere conclusi per tutti gli organi per i quali in Svizzera non è possibile selezionare un ricevente con un grado di priorità uguale o superiore a quello del ricevente estero.[^28]
+<sup>2</sup> Per i pazienti di cui all’articolo 18 capoverso 2 della legge dell’8 ottobre 2004 sui trapianti, gli accordi secondo il capoverso 1 possono essere conclusi per tutti gli organi per i quali in Svizzera non è possibile selezionare un ricevente con un grado di priorità uguale o superiore a quello del ricevente estero.[^30]
 
 <sup>3</sup> L’Ufficio federale della sanità pubblica approva questi accordi se è garantito che lo scambio di organi avviene secondo le condizioni dell’articolo 36.
 
@@ -551,7 +556,7 @@ Il servizio nazionale di attribuzione può accettare un’offerta relativa a un 
 
 ###### Art. 39 Protezione dei dati
 
-Il trattamento dei dati personali e la sicurezza dei dati si conformano agli articoli 48 e 49 dell’ordinanza del 16 marzo 2007[^29] sui trapianti.
+Il trattamento dei dati personali e la sicurezza dei dati si conformano agli articoli 48 e 49 dell’ordinanza del 16 marzo 2007[^31] sui trapianti.
 
 # Capitolo 6: Entrata in vigore
 
@@ -580,11 +585,13 @@ La presente ordinanza entra in vigore il 1° luglio 2007.
 [^19]: RS 810.211
 [^20]: RS 810.212.3
 [^21]: RS 810.211
-[^22]: RS 235.11
-[^23]: RS 172.010.58
-[^24]: RS 810.211
-[^25]: RS 810.212.3
-[^26]: RS 810.30
-[^27]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
-[^28]: Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
-[^29]: RS 810.211
+[^22]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1).
+[^23]: RS 235.11
+[^24]: RS 120.73
+[^25]: Nuovo testo giusta l’all. n. 30 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^26]: RS 810.211
+[^27]: RS 810.212.3
+[^28]: RS 810.30
+[^29]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 15 nov. 2017 (RU 2017 5663).
+[^30]: Nuovo testo giusta il n. I 2 dell’O del 23 mar. 2016 concernente l’esecuzione della legislazione sui trapianti, in vigore dal 1° mag. 2016 (RU 2016 1171).
+[^31]: RS 810.211
