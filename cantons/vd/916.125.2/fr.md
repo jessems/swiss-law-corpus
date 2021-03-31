@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "916.125.2"
 title: "RÈGLEMENT sur les vins vaudois"
 lang: "fr"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/200434/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/233009/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18379"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.02.2021 (Actuelle)
-Document généré le : 26.02.2021
+Entrée en vigueur dès le 01.04.2021 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 05.12.2023
 
 RÈGLEMENT
 sur les vins vaudois
@@ -36,7 +36,9 @@ arrête
 [D] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
 
 alimentaires et les objets usuels (BLV 817.01)
-[E] Ordonnance du 14.11.2007 sur la viticulture et l’importation de vin (RS 916.140)
+[E]
+
+Ordonnance fédérale du 14.11.2007 sur la viticulture et l’importation de vin (RS 916.140)
 [F] Ordonnance du 06.12.2016 du DFI sur les boissons (RS 817.022.12)
 
 1
@@ -100,8 +102,7 @@ Yvonand ;
 
 e.
 
-la région de Bonvillars comprend les communes de Bonvillars, Concise, Corcelles-près-Concise, Fiez,
-Grandson, Montagny-près-Yverdon, Onnens et Valeyres-sous-Montagny ;
+la région de Bonvillars comprend les communes de Bonvillars, Champagne Concise, Corcelles-prèsConcise, Fiez, Grandson, Montagny-près-Yverdon, Onnens et Valeyres-sous-Montagny ;
 
 f.
 
@@ -151,7 +152,7 @@ de la Corniche ;
 
 i.
 
-la région de Champagne comprend le territoire de la commune de Champagne.
+...
 
 Art. 4
 
@@ -160,8 +161,7 @@ Appellation d'origine contrôlée de région viticole 3, 5, 8
 1 Le vin issu des raisins récoltés sur le territoire d'une région viticole a droit à l'appellation d'origine
 
 contrôlée de cette région, savoir "Chablais", "Lavaux", "La Côte", "Côtes-de-l'Orbe", "Bonvillars", "Vully",
-"Dézaley Grand cru", "Calamin Grand cru" ou « Commune de Champagne » pour autant qu'il réponde aux
-exigences des articles 14 à 21d.
+"Dézaley Grand cru", "Calamin Grand cru" pour autant qu'il réponde aux exigences des articles 14 à 21d.
 2 Le vin issu des raisins récoltés sur le territoire de la commune de Puidoux sis au nord de la route de la
 
 Corniche entre le chemin de la Chapotannaz et la coulisse de la Chenalettaz a également droit à
@@ -404,9 +404,9 @@ Lieux de production de la région du Calamin 3
 
 Art. 12c
 
-Lieux de production de la région Champagne 8
+... 8
 
-1 La région de Champagne constitue un seul lieu de production.
+1 ...
 
 Titre II
 
@@ -425,24 +425,7 @@ Art. 13a
 
 8
 
-1 L'appellation d'origine contrôlée « Commune de Champagne » est réservée aux vins blancs tranquilles
-
-d'appellation d'origine contrôlée issus de raisins du cépage Chasselas exclusivement récoltés sur le
-territoire de cette commune, et qui ne peuvent être coupés.
-
-2 Les vins provenant de la région de Champagne ont droit à l'appellation Bonvillars, pour autant qu'ils
-
-satisfassent aux exigences de l'article 18 se rapportant à cette région, ainsi qu'aux articles 14 à 21d.
-
-2
-3
-8
-
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-6
+1 ...
 
 Chapitre II
 Art. 14
@@ -459,7 +442,19 @@ proposés par l'Interprofession et agréés par le service en charge de la vitic
 
 fribourgeoise du 1er octobre 2009 sur la vigne et le vin.
 
-[G] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+2
+3
+8
+6
+
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+
+6
+
+[G] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre III
 Art. 15
@@ -488,18 +483,6 @@ Arrosage 2, 3, 6, 8
 
 véraison.
 
-2
-3
-6
-8
-
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-7
-
 Chapitre IV
 Art. 18
 
@@ -509,14 +492,25 @@ Exigences 2, 3, 8
 
 1 Les teneurs naturelles minimales en sucre (% Brix) sont les suivantes :
 
+3
+6
+2
+8
+
+Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+7
+
 Cépages
 blancs
 
 Gamay
 
 Autres
-cépages
-rouges
+cépages rouges
 
 Chablais
 
@@ -548,52 +542,37 @@ Bonvillars
 
 17,0 (70° Oe) 18,2 (75° Oe)
 
-Dézaley Grand cru
-
-17,3 (71° Oe)
+Dézaley Grand cru 17,3 (71° Oe)
 
 19,3 (80° Oe) 20,5 (85° Oe)
 
-Calamin Grand cru
-
-17,3 (71° Oe)
+Calamin Grand cru 17,3 (71° Oe)
 
 19,3 (80° Oe) 20,5 (85° Oe)
 
-Commune de
-Champagne
-
-15,7 (64° Oe)
-
-Chasselas
 2 Pour la région du Vully, les teneurs naturelles minimales en sucre (% Brix) sont les suivantes :
 
 Chasselas
 
-15,7(64° Oe)
+15,7 (64° Oe)
 
-Autres blancs 17,0(70° Oe)
+Autres blancs
+
+17,0 (70° Oe)
+
 Pinot noir
 
-18,2(75° Oe)
+18,2 (75° Oe)
 
-Autres rouges 17,0(70° Oe)
+Autres rouges
+
+17,0 (70° Oe)
 
 Art. 19
 
 Paiement à la qualité
 
 1 Le paiement de la vendange doit s'effectuer de manière à favoriser sa qualité.
-
-2
-3
-8
-
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-8
 
 Chapitre V
 Art. 20
@@ -609,6 +588,8 @@ officiel de la vendange[H].
 [H] Règlement du 16.07.1993 sur la limitation de la production et le contrôle officiel de la vendange
 
 ( BLV 916.125.1)
+
+8
 
 Chapitre VI
 Art. 21
@@ -663,14 +644,6 @@ vins doux, vendanges tardives et sélection de grains nobles.
 
 fructose égale ou supérieure à 45 g/l.
 
-2
-5
-
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
-
-9
-
 3 Pour le surplus, l'appendice 9 de l'annexe 2 de l'ordonnance fédérale sur les boissons alcooliques
 
 s'applique.
@@ -685,8 +658,18 @@ ont, soit subi une période de vieillissement d'au moins deux ans, soit été é
 particulières, ne peuvent avoir une teneur en acidité volatile supérieure à :
 a.
 
+2
+5
+8
+
 pour les vins blancs, rouges et rosés, 20 milliéquivalents par litre ou 1.2 g/l exprimé en acide
 acétique ;
+
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+9
 
 b.
 
@@ -698,7 +681,9 @@ présent règlement, de vendanges tardives et de sélection de grains nobles.
 
 3 Pour le surplus, les limites pour la teneur en acidité volatile des vins telles que fixées en annexe à
 
-l'ordonnance fédérale sur les boissons s'applique.
+l'ordonnance fédérale sur les boissons[F] s'applique.
+
+[F] Ordonnance du 06.12.2016 du DFI sur les boissons (RS 817.022.12)
 
 Art. 21d
 
@@ -726,18 +711,12 @@ vol., respectivement de 0.5 % vol. pour la liqueur d'expédition.
 
 de plus de 8 % le volume initial de la cuvée.
 
-6 Pour le surplus, l'appendice 12 de l'annexe 9 de l'ordonnance sur les boissons s'applique.
+6 Pour le surplus, l'appendice 12 de l'annexe 9 de l'ordonnance sur les boissons[F] s'applique.
 7 Les vins mousseux travaillés selon la présente disposition ne peuvent pas être réutilisés dans les vins
 
 tranquilles de la catégorie AOC.
 
-5
-8
-
-Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-10
+[F] Ordonnance du 06.12.2016 du DFI sur les boissons (RS 817.022.12)
 
 Chapitre VII
 Art. 22
@@ -747,6 +726,14 @@ Conditions particulières
 Désignation des appellations d'origine contrôlée
 
 1 La mention "Appellation d'origine contrôlée" doit figurer en toutes lettres sur l'étiquette.
+
+5
+8
+
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+10
 
 Art. 23
 
@@ -806,13 +793,6 @@ pondérale décroissant.
 4 La mention d'un cépage n'est autorisée que s'il représente au moins 15% de l'assemblage, à
 
 l'exception des vins du Vully, pour lesquels cette proportion peut être inférieure.
-5
-3
-
-Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-
-11
 
 5 A l'exception des vins du Vully, pour lesquels le coupage est interdit, les vins rosés vaudois peuvent
 
@@ -821,6 +801,14 @@ Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
 6 L'"œil de Perdrix", vin rosé issu de raisins du cépage Pinot noir, peut être coupé uniquement avec du
 
 Pinot gris ou du Pinot blanc, jusqu'à concurrence de 10%.
+
+5
+3
+
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+
+11
 
 Chapitre VIII
 Art. 24
@@ -879,14 +867,6 @@ compétente pour contrôler l'application du présent règlement.
 
 présent règlement et de leur déclassement en classes inférieures.
 
-1
-8
-
-Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-12
-
 Art. 28
 
 Commission de dégustation AOC 2, 8
@@ -894,6 +874,16 @@ Commission de dégustation AOC 2, 8
 1 Il est constitué une commission de dégustation des vins d'appellation d'origine contrôlée
 
 (Commission de dégustation AOC).
+
+1
+8
+2
+
+Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+
+12
 
 2 Ses membres sont nommés pour la durée de la législature par le Conseil d'Etat, sur proposition des
 
@@ -942,18 +932,6 @@ contrôle des denrées alimentaires lors de prélèvement d'échantillons.
 émoluments perçus par le Service de la viticulture et la Commission de dégustation des vins
 d'appellation d'origine contrôlée lors de dégustation.
 
-2
-8
-3
-6
-
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-
-13
-
 Art. 31
 
 Recours
@@ -961,6 +939,16 @@ Recours
 1 Les décisions du département retirant l'appellation d'origine contrôlée et ordonnant le déclassement
 
 peuvent faire l'objet d'un recours au Tribunal cantonal, Cour de droit administratif et public.
+
+8
+3
+6
+
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+
+13
 
 Titre III
 
@@ -1021,14 +1009,6 @@ traditionnellement désigné comme château.
 
 historiquement ou traditionnellement désigné comme château.
 
-1
-8
-
-Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-14
-
 3 La mention est formée du terme "château" associé au nom historique ou traditionnel du bâtiment
 
 considéré.
@@ -1038,6 +1018,14 @@ Art. 35
 Abbaye
 
 1 Les dispositions de l'article 34 sont applicables par analogie.
+
+1
+8
+
+Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+14
 
 Art. 36
 
@@ -1074,11 +1062,9 @@ considérées pour autant qu'elles bénéficient des mêmes conditions de sol et
 
 Art. 37a
 
-Appellation Commune de Champagne 8
+... 8
 
-1 Les vins de l'appellation d'origine contrôlée « Commune de Champagne » doivent comporter la
-
-mention « Vin suisse » dans le même champ visuel que celui de l'appellation.
+1 ...
 
 Art. 38
 
@@ -1101,12 +1087,6 @@ Mention du lieu de production
 de la commune ou du lieu de production auquel le territoire viticole concerné appartient en totalité ou
 en majorité.
 
-8
-
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-15
-
 Art. 40
 
 Noms de fantaisie 8
@@ -1115,6 +1095,12 @@ Noms de fantaisie 8
 
 articles 33 à 37 est prohibé.
 2 ...
+
+8
+
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+15
 
 Chapitre III
 Art. 41
@@ -1152,18 +1138,6 @@ Mutations 3, 6
 propriétaire, extension d'un domaine, etc., doit être annoncée sans tarder au service, au plus tard avant
 la prochaine récolte.
 
-8
-1
-3
-6
-
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-
-16
-
 Titre IV
 
 MENTIONS DE CRUS
@@ -1187,6 +1161,16 @@ teneur naturelle en sucre est supérieure de 5° Oe aux minima prévus à l'arti
 2bis Pour le Dézaley Grand cru et le Calamin Grand cru, toutes les vendanges mises en oeuvre doivent
 
 respecter les teneurs en sucre fixées à l'article 18.
+
+1
+3
+6
+
+Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
+Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+
+16
 
 3 Les vins bénéficiant de la mention "Grand cru" ne peuvent pas être coupés.
 4 La mention du millésime est obligatoire.
@@ -1233,13 +1217,6 @@ Pratiques viticoles
 1 Les vins doivent être obtenus conformément au cahier des charges de la production intégrée, de la
 
 production biologique ou de pratiques équivalentes.
-3
-1
-
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
-
-17
 
 2 La densité de plantation minimale est de 6'000 pieds par hectare.
 3 Les vendanges doivent être effectuées manuellement.
@@ -1252,6 +1229,12 @@ Cépages admis 1, 3, 6, 8
 2 D'autres cépages peuvent être admis par le service sur proposition de l'Interprofession pour autant
 
 que :
+
+1
+3
+6
+8
+
 a.
 
 la démonstration de leur importance qualitative puisse être apportée ;
@@ -1260,6 +1243,13 @@ b.
 
 une dégustation portant sur plusieurs millésimes et plusieurs producteurs fournisse des résultats
 probants ;
+
+Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
+Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+17
 
 c.
 
@@ -1308,19 +1298,6 @@ Art. 51
 Dispositions particulières
 
 1 La vinification et la mise en bouteille doivent avoir intégralement lieu dans le Canton de Vaud.
-
-1
-3
-6
-8
-
-Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
-Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-18
-
 2 Les bouteilles utilisées doivent être de forme vaudoise et de contenances suivantes : 35, 37.5, 70, 75,
 
 140 ou 150 cl.
@@ -1339,6 +1316,14 @@ Commission des Premiers grands crus
 2 Ses membres sont nommés pour la durée de la législature par le Conseil d'Etat, sur proposition des
 
 organisations professionnelles. Ils sont rééligibles.
+
+1
+3
+
+Modifié par le règlement du 10.11.2010 entré en vigueur le 15.11.2010
+Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
+
+18
 
 3 Le département en fixe les règles d'organisation et de fonctionnement [J] . Il peut déléguer des tâches
 
@@ -1382,12 +1367,6 @@ tout autre organe désigné par le département, chez le producteur.
 2 La procédure de prélèvement est fixée par le département.
 3 Le service en charge de la consommation applique son tarif.
 
-8
-
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-19
-
 Art. 55
 
 Recours
@@ -1407,6 +1386,14 @@ Sélection de grains nobles 5
 1 La mention "Sélection de grains nobles" est réservée aux vins d'appellation d'origine contrôlée
 
 élaborés avec des raisins atteints par la pourriture noble.
+
+8
+5
+
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+
+19
 
 2 La teneur naturelle minimale en sucre est au minimum de 26,0% Brix (110°Oe).
 3 Les opérations d'enrichissement ou de concentration du moût sont interdites.
@@ -1448,14 +1435,6 @@ Réserve 8
 
 commerce après une période de vieillissement d'au moins 18 mois pour les vins rouges et 12 mois pour
 les vins blancs à partir du 1er octobre de l'année de récolte.
-5
-8
-
-Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-20
-
 2 La mention « Grande réserve » n'est pas admise.
 
 Titre VI
@@ -1470,11 +1449,20 @@ Dispositions pénales
 
 dispositions pénales de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets
 usuels[K] et à la loi relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires
-et les objets usuels[D].
-[D] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
+et les objets usuels[L].
+
+5
+8
+
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
+
+20
+
+[K] Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[L] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
 
 alimentaires et les objets usuels (BLV 817.01)
-[K] Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
 
 Art. 60
 
@@ -1505,8 +1493,6 @@ Abrogation
 
 1 Les règlements suivants sont abrogés:
 
-8
-
 -
 
 règlement du 19 juin 1985 sur les appellations d'origine des vins vaudois
@@ -1523,10 +1509,6 @@ règlement du 26 mars 1993 sur la qualité des vins vaudois
 
 règlement du 28 juin 1995 sur les appellations d'origine contrôlées des vins vaudois.
 
-Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
-
-21
-
 Art. 62
 
 Exécution et entrée en vigueur
@@ -1535,20 +1517,23 @@ Exécution et entrée en vigueur
 
 l'exécution du présent règlement qui entre en vigueur le 1er juin 2009, à l'exception des
 articles 44 à 55 dont l'entrée en vigueur sera fixée ultérieurement.
+
 Les articles 44 à 55 sont entrés en vigueur le 15 novembre 2010 (FAO 19.11.2010).
 
 Annexes 3, 4, 7
 1. Liste des cépages_2018
 
+8
 3
 4
 7
 
+Modifié par le règlement du 13.01.2021 entré en vigueur le 01.02.2021
 Modifié par le règlement du 20.03.2013 entré en vigueur le 01.04.2013
 Modifié par le règlement du 28.06.2013 entré en vigueur le 01.07.2013
 Modifié par le règlement du 13.07.2018 entré en vigueur le 13.07.2018
 
-22
+21
 
 Liste des cépages_2018
 
