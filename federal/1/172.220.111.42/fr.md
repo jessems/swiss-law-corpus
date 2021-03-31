@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Ordonnance du 5 novembre 2014 sur le traitement des données personnelles sur l'Intranet et l'Extranet du DFAE (Ordonnance Web-DFAE)"
 lang: "fr"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20141201/fr/xml/fedlex-data-admin-ch-eli-cc-2014-655-20141201-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-655-20210401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le traitement des données personnelles sur l’Intranet et l�
 
 (Ordonnance Web-DFAE)
 
-du 5 novembre 2014 (Etat le 1<sup>er</sup> décembre 2014)
+du 5 novembre 2014 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -119,7 +119,12 @@ Les personnes suivantes ont accès à l’Extranet du DFAE:
 
 ###### Art. 12 Sécurité des données
 
-<sup>1</sup> La sécurité des données et la sécurité informatique doivent être assurées conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^4] et à l’art. 10 de l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^5].
+<sup>1</sup>
+
+La sécurité des données et la sécurité informatique sont régies par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^4];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^5].[^6]
 
 <sup>2</sup> Le SG-DFAE édicte un règlement relatif au traitement des données qui définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -257,4 +262,5 @@ D Saisie manuelle des données personnelles (obligatoire)
 [^2]: RS 172.220.1
 [^3]: RS 172.010.59
 [^4]: RS 235.11
-[^5]: RS 172.010.58
+[^5]: RS 120.73
+[^6]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
