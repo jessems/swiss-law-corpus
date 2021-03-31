@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.901"
 title: "Prostitutionsgewerbeverordnung"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/133484/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23789"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l’exercice de la prostitution * (OEP)
-du 05.12.2012 (état au 01.08.2019)
+du 05.12.2012 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 19 et 25 de la loi du 7 juin 2012 sur l’exercice de la prostitution
@@ -235,15 +235,20 @@ La Commission sur l’exercice de la prostitution (ComEP) siège en tant qu’or
 
 Elle est composée de personnes représentant
 
-a * les préfectures (présidence),
-b * la Police cantonale,
-c * le Ministère public,
-d
-l’Office de la population et des migrations,
-e
-la Direction de la santé publique et de la prévoyance sociale,
-f
-l’autorité du marché du travail de la Direction de l’économie publique,
+a*
+b*
+c*
+d*
+e*
+f*
+
+les préfectures (présidence),
+la Police cantonale,
+le Ministère public,
+l’Office de la population,
+la Direction de la santé, des affaires sociales et de l’intégration,
+l’autorité du marché du travail de la Direction de l’économie, de l’énergie
+et de l’environnement,
 g
 les communes concernées par l’activité de prostitution,
 h * les fournisseurs de prestations définis à l’article 58, alinéa 2 LASoc,
@@ -257,20 +262,20 @@ la prostitution;
 b
 encourage la coordination des activités des autorités compétentes et des
 fournisseurs de prestations définis à l’article 58, alinéa 2 LASoc;
-c
-fait des propositions à la Direction de la police et des affaires militaires en
-vue de modifications de la législation par le Conseil-exécutif;
+c * fait des propositions à la Direction de la sécurité en vue de modifications
+de la législation par le Conseil-exécutif;
 d * contrôle l’efficacité des mesures prises dans le domaine de l’exercice de
-la prostitution et, en cas de besoin ou sur demande, en fait rapport à la Direction de la police et des affaires militaires.
+la prostitution et, en cas de besoin ou sur demande, en fait rapport à la Direction de la sécurité.
 4
 …*
 5
 
-La Direction de la police et des affaires militaires en nomme les membres sur
-proposition des autorités et services visés à l’alinéa 2. Pour le surplus, la commission se constitue elle-même. *
+La Direction de la sécurité en nomme les membres sur proposition des autorités et services visés à l’alinéa 2. Pour le surplus, la commission se constitue
+elle-même. *
 6
 
-La période de fonction des membres est de quatre ans et le mandat est prolongé tacitement, dans la mesure où la Direction de la police et des affaires militaires ne procède pas à une nouvelle nomination au sens de l’alinéa 5. *
+La période de fonction des membres est de quatre ans et le mandat est prolongé tacitement, dans la mesure où la Direction de la sécurité ne procède pas
+à une nouvelle nomination au sens de l’alinéa 5. *
 
 935.901
 
@@ -293,10 +298,9 @@ les indications relatives à des contrôles déjà effectués (date, manquements
 e
 les indications relatives à d’autres activités de la personne titulaire et soumises à autorisation en vertu de la LEP.
 2
-L’Office de gestion et de surveillance de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques est responsable de la protection
-des données, conformément à l’article 8, alinéa 2 de la loi du 19 février 1986
-sur la protection des données (LCPD)1).
+L’Office des services et des ressources de la Direction de l’intérieur et de la
+justice est responsable de la protection des données, conformément à l’article
+8, alinéa 2 de la loi du 19 février 1986 sur la protection des données (LCPD) 1). *
 3
 
 Le droit d’obtenir des renseignements et de consulter des documents est soumis aux dispositions de la législation relative à la protection des données.
@@ -390,6 +394,14 @@ Entrée en vigueur
 12.06.2019
 12.06.2019
 12.06.2019
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 01.08.2019
 01.08.2019
@@ -415,6 +427,14 @@ Entrée en vigueur
 01.08.2019
 01.08.2019
 01.08.2019
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -450,6 +470,14 @@ Titre 5
 Art. 11 al. 1
 Titre T1
 Art. T1-1
+Art. 8 al. 2, d
+Art. 8 al. 2, e
+Art. 8 al. 2, f
+Art. 8 al. 3, c
+Art. 8 al. 3, d
+Art. 8 al. 5
+Art. 8 al. 6
+Art. 9 al. 2
 
 première version
 modifié
@@ -485,6 +513,14 @@ introduit
 abrogé
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 19-038
 19-038
@@ -510,6 +546,14 @@ introduit
 19-038
 19-038
 19-038
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
 
 9
 
@@ -546,15 +590,23 @@ Art. 8
 Art. 8 al. 2, a
 Art. 8 al. 2, b
 Art. 8 al. 2, c
+Art. 8 al. 2, d
+Art. 8 al. 2, e
+Art. 8 al. 2, f
 Art. 8 al. 2, h
 Art. 8 al. 2, i
 Art. 8 al. 3
+Art. 8 al. 3, c
+Art. 8 al. 3, d
 Art. 8 al. 3, d
 Art. 8 al. 4
 Art. 8 al. 5
+Art. 8 al. 5
+Art. 8 al. 6
 Art. 8 al. 6
 Titre 4
 Art. 9
+Art. 9 al. 2
 Titre 5
 Art. 11 al. 1
 Titre T1
@@ -579,15 +631,23 @@ modifié
 12.06.2019
 12.06.2019
 12.06.2019
+24.02.2021
+24.02.2021
+24.02.2021
 12.06.2019
 12.06.2019
 12.06.2019
+24.02.2021
+12.06.2019
+24.02.2021
 12.06.2019
 12.06.2019
+24.02.2021
+12.06.2019
+24.02.2021
 12.06.2019
 12.06.2019
-12.06.2019
-12.06.2019
+24.02.2021
 12.06.2019
 12.06.2019
 12.06.2019
@@ -606,15 +666,23 @@ modifié
 01.08.2019
 01.08.2019
 01.08.2019
+01.04.2021
+01.04.2021
+01.04.2021
 01.08.2019
 01.08.2019
 01.08.2019
+01.04.2021
+01.08.2019
+01.04.2021
 01.08.2019
 01.08.2019
+01.04.2021
+01.08.2019
+01.04.2021
 01.08.2019
 01.08.2019
-01.08.2019
-01.08.2019
+01.04.2021
 01.08.2019
 01.08.2019
 01.08.2019
@@ -634,14 +702,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
 introduit
 titre modifié
+modifié
 introduit
 abrogé
 introduit
@@ -660,15 +736,23 @@ introduit
 19-038
 19-038
 19-038
+21-021
+21-021
+21-021
 19-038
 19-038
 19-038
+21-021
+19-038
+21-021
 19-038
 19-038
+21-021
+19-038
+21-021
 19-038
 19-038
-19-038
-19-038
+21-021
 19-038
 19-038
 19-038
