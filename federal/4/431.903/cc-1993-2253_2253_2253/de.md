@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Verordnung vom 30. Juni 1993 über das Betriebs- und Unternehmensregister (BURV)"
 short: "BURV"
 lang: "de"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20190401/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20190401-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20210401/de/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Betriebs- und Unternehmensregister
 
 (BURV)**<sup>[^1]</sup>**
 
-vom 30. Juni 1993 (Stand am 1. April 2019)
+vom 30. Juni 1993 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -65,7 +65,7 @@ Im BUR sind die folgenden Daten enthalten:
 - j. Grundkapital der Aktiengesellschaften;
 - k.[^6] für Betriebe, die dem Landwirtschaftsgesetz vom 29. April 1998[^7], dem Tierseuchengesetz vom 1. Juli 1966[^8], dem Tierschutzgesetz vom 16. Dezember 2005[^9] oder dem Lebensmittelgesetz vom 9. Oktober 1992[^10] unterstehen: Name und Adresse des Betriebs und des Bewirtschafters oder der Bewirtschafterin beziehungsweise des Tierhalters oder der Tierhalterin sowie Name, Beruf und Geburtsjahr der verantwortlichen Person;
 - k<sup>bis</sup>.[^11] für Landwirtschaftsbetriebe zusätzlich zu den Daten nach Buchstabe k: Betriebsstruktur;
-- l.[^12] …
+- l.[^12] ...
 - m. nichtsprechende Identifikationsnummer (ENTID-Nummer) des Unternehmens;
 - n. nichtsprechende Referenz-Identifikationsnummer (REF-ENT Nummer);
 - o. Statusangaben zur Aktivität;
@@ -134,7 +134,7 @@ Umfang und Modalitäten des Zugriffs auf die Daten sind im Anhang festgelegt.
 
 <sup>1</sup> Die Daten werden vom BFS[^33] übernommen, eingegeben und mutiert, nachdem die nötigen Überprüfungen vorgenommen worden sind.[^34]
 
-<sup>2</sup> …[^35]
+<sup>2</sup> ...[^35]
 
 ###### Art. 7[^36] Aufbewahrung, Archivierung und Vernichtung der Daten
 
@@ -216,7 +216,7 @@ Folgende Amtsstellen sind für statistische Zwecke an das System angeschlossen:
 - i.[^52] ESTV;
 - j.[^53] Eidgenössische Zollverwaltung (EZV);
 - k.[^54] kantonale Landwirtschaftsämter (KLA);
-- 1.[^55] …
+- 1.[^55] ...
 - [tab] m.[^56] Schweizerische Nationalbank (SNB).
 - n.[^57] Bundesamt für Raumentwicklung (ARE);
 - o.[^58] Bundesamt für Umwelt (BAFU).
@@ -280,7 +280,10 @@ Aus dem BUR dürfen keine Daten veröffentlicht werden, die Rückschlüsse auf d
 
 ###### Art. 15[^92] Datensicherheit
 
-Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni 1993[^93] zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 26. September 2003[^94].
+Für die Datensicherheit gelten:
+
+- a. die Verordnung vom 14. Juni 1993[^93] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^94].
 
 ###### Art. 16 Strafbestimmungen
 
@@ -490,7 +493,7 @@ In der jeweiligen Sprache alphabetisch aufgenommen:
 [^89]: Fassung gemäss Ziff. I der V vom 13. Juni 2000, in Kraft seit 1. Aug. 2000 (AS 2000 1735).
 [^90]: [AS 1993 2243, 1995 153 Anhang 1 Ziff. 3, 2000 667 1555 Art. 18. AS 2003 2197 Art. 23]. Siehe heute die V vom 25. Juni 2003 über die Gebühren und Entschädigungen für statistische Dienstleistungen von Verwaltungseinheiten des Bundes (SR 431.09).
 [^91]: SR 235.1
-[^92]: Fassung gemäss Anhang Ziff. II 4 der Bundesinformatikverordnung vom 26. Sept. 2003, in Kraft seit 1. Okt. 2003 (AS 2003 3687).
+[^92]: Fassung gemäss Anhang Ziff. 26 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^93]: SR 235.11
-[^94]: [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011 (SR 172.010.58).
+[^94]: SR 120.73
 [^95]: [AS 1988 2187, 1990 521]
