@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Verordnung vom 30. Juni 1993 über die Organisation der Bundesstatistik"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20080801/de/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20080801-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/de/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Organisation der Bundesstatistik
 
-vom 30. Juni 1993 (Stand am 1. August 2008)
+vom 30. Juni 1993 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -132,11 +132,11 @@ Die Kommission für die Bundesstatistik (Kommission) berät den Bundesrat und di
 
 <sup>5</sup> Das Bundesamt koordiniert die Beziehungen des Bundes zu internationalen Organisationen im Bereich der Statistik. Es stellt zudem den Datenaustausch der Bundesstatistik mit den zuständigen internationalen Organisationen sicher, sofern er nicht durch andere Statistikproduzenten des Bundes gewährleistet wird. Der Datenaustausch über Netzwerke geschieht in Zusammenarbeit mit dem Bundesamt für Informatik und Telekommunikation[^4].
 
-###### Art. 10 Datenschutz und Datensicherheit
+###### Art. 10[^5] Datenschutz und Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung des Datenschutzes gelten neben den Bestimmungen des Gesetzes und der Verordnung vom 30. Juni 1993[^5] über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Datenschutzgesetzes vom 19. Juni 1992[^6] und der Datenschutzverordnung vom 14. Juni 1993[^7].
+<sup>1</sup> Für die Gewährleistung des Datenschutzes gelten neben den Bestimmungen des Gesetzes und der Verordnung vom 30. Juni 1993[^6] über die Durchführung von statistischen Erhebungen des Bundes auch die Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^7] über den Datenschutz und der Verordnung vom 14. Juni 1993[^8] zum Bundesgesetz über den Datenschutz.
 
-<sup>2</sup> Für die Gewährleistung der Datensicherheit gelten neben den Bestimmungen des Gesetzes auch die der Bundesinformatikverordnung vom 26. September 2003[^8] und der Datenschutzverordnung zum Bundesgesetz über den Datenschutz.[^9]
+<sup>2</sup> Für die Gewährleistung der Datensicherheit gelten neben den Bestimmungen des Gesetzes auch diejenigen der Cyberrisikenverordnung vom 27. Mai 2020[^9] und der Verordnung vom 14. Juni 1993 zum Bundesgesetz über den Datenschutz.
 
 ###### Art. 11 Diffusion
 
@@ -184,11 +184,11 @@ Stiftung Gemeinsame Einrichtung KVG
 [^2]: [AS 1979 114, 1983 170 931 Art. 59 Ziff. 2, 1985 699, 1987 226 Ziff. II 2 808, 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1, 288 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093Anhang Ziff. 2 4362 Art. 1 5050 Anhang Ziff. 1, 1996 1486 1498 Anhang Ziff. 1, 546Anhang Ziff. 1. AS 1997 2022 Art. 63]. Siehe heute das Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (SR 172.010).
 [^3]: [AS 1973 1559, 1989 50, 1996 518 Art. 72 Ziff. 2. AS 1996 1651 Art. 21 Bst. b]. Siehe heute die Verordnung über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen (SR 172.311).
 [^4]: Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-[^5]: SR 431.012.1
-[^6]: SR 235.1
-[^7]: SR 235.11
-[^8]: SR 172.010.58
-[^9]: Fassung gemäss Anhang Ziff. II 2 der Bundesinformatikverordnung vom 26. Sept. 2003 (SR 172.010.58).
+[^5]: Fassung gemäss Anhang Ziff. 10 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^6]: SR 431.012.1
+[^7]: SR 235.1
+[^8]: SR 235.11
+[^9]: SR 120.73
 [^10]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
 [^11]: Fassung gemäss Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).
 [^12]: Eingefügt durch Ziff. I der V vom 28. Juni 2006, in Kraft seit 1. Aug. 2006 (AS 2006 2799).

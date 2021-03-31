@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordinance of 30 June 1993 on the Organisation of Federal Statistics"
 lang: "en"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20080801/en/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20080801-en-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/en/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ English is not an official language of the Swiss Confederation. This translation
 
 Ordinance<br>on the Organisation of Federal Statistics
 
-of 30 June 1993 (Status as on 1 August 2008)
+of 30 June 1993 (Status as on 1 April 2021)
 
 The Swiss Federal Council,
 
-based on Article 25 paragraph 1 of the Federal Statistics Act of 9 October 1992[^1] (“the Act”),
+based on Article 25 paragraph 1 of the Federal Statistics Act of 9 October 1992[^1] <br>(the Act),
 
 ordains:
 
@@ -86,7 +86,7 @@ Statistical work comprises:
 
 <sup>1</sup>
 
-The Federal Statistics Committee (“the Committee”) advises the Federal Council and the federal statistics generators on the following matters:
+The Federal Statistics Committee (the Committee) advises the Federal Council and the federal statistics generators on the following matters:
 
 - a. the preparation of the multi-year programme and the supervision of this programme;
 - b. the provision of recommendations and guidelines for statistical work;
@@ -134,11 +134,11 @@ The Federal Statistics Committee (“the Committee”) advises the Federal Counc
 
 <sup>5</sup> The Federal Office coordinates the relations of the Confederation with international organisations in the field of statistics. It also guarantees the exchange of data between the federal statistical bodies and the relevant international organisations, insofar as this is not guaranteed by other federal statistics generators. The exchange of data via networks is carried out in cooperation with the Federal Office for Information Technology and Systems[^4].
 
-###### Art. 10 Data protection and data security
+###### Art. 10[^5] Data protection and data security
 
-<sup>1</sup> In order to guarantee data protection, in addition to the provisions of the Act and the Ordinance of 30 June 1993[^5] on the Conduct of Federal Statistical Surveys, the provisions of the Data Protection Act of 19 June 1992[^6] and the Data Protection Ordinance of 14 June 1993[^7] apply.
+<sup>1</sup> In order to guarantee data protection, in addition to the provisions of the Act and the Ordinance of 30 June 1993[^6] on the Conduct of Federal Statistical Surveys, the provisions of the Federal Act of 19 June 1992[^7] on Data Protection and the Ordinance of 14 June 1993[^8] to the Data Protection Act apply.
 
-<sup>2</sup> In order to guarantee data security, in addition to the provisions of the Act, the Federal Information Technology Ordinance of 26 September 2003[^8] and the Ordinance to the Federal Act on Data Protection[^9] apply.
+<sup>2</sup> In order to guarantee data security, in addition to the provisions of the Act, the provisions of the Cyber Risks Ordinance of 27 May 2020[^9] and the Ordinance to the Federal Act on Data Protection also apply.
 
 ###### Art. 11 Statistical information
 
@@ -148,7 +148,7 @@ The Federal Statistics Committee (“the Committee”) advises the Federal Counc
 
 The Federal Office maintains:
 
-- a. an integrated and structured collection of statistical and geographical data (the “data warehouse”);
+- a. an integrated and structured collection of statistical and geographical data (data warehouse);
 - b. a central online statistical information system that provides access to statistical results and metadata from affiliated databases for various target groups.[^10]
 
 <sup>3</sup> It provides these facilities to the federal statistics generators and other data providers for the provision of statistical information.[^11]
@@ -163,7 +163,7 @@ Annex
 
 (Art. 2 para. 1)
 
-# Institutions subject to the Act (Art. 2 para. 2 and 3 of the Act)
+# Institutions subject to the Act <br>(Art. 2 para. 2 and 3 of the Act)
 
 Federal Institute of Technology Zurich (ETHZ), Federal Institute of Technology Lausanne (ETHL), the General Secretariat of the ETH Board and the following research institutes:
 
@@ -183,14 +183,14 @@ Swiss Service for Alcohol-related Issues (Fachstelle für Alkoholfragen) (SFA)
 HIA Collective Institution (Gemeinsame Einrichtung KVG)
 
 [^1]: SR 431.01
-[^2]: [AS 1979 114, 1983 170 931 Art. 59 No. 2, 1985 699, 1987 226 No. II 2 808, 1989 2116, 1990 3 Art. 1 1530 No. II 1 1587 Art. 1, 1991 362 No. I, 1992 2 Art. 1, 288 Annex No. 2 510 581 Annex No. 2, 1993 1770, 1995 978 4093Annex No. 2 4362 Art. 1 5050 Annex No. 1, 1996 1486 1498 Annex No. 1, 546Annex No. 1. AS 1997 2022 Art. 63]. See now the Government and Administration Organisation Act of 21 March 1997 (SR 172.010).
-[^3]: [AS 1973 1559, 1989 50, 1996 518 Art. 72 No. 2. AS 1996 1651 Art. 21 let. b]. See now the Ordinance on the Daily Allowances and Remuneration of the Members of Extra-Parliamentary Committees (SR 172.311).
-[^4]: Title in accordance with the unpublished Federal Council Decree dated 19 Dec. 1997.
-[^5]: SR 431.012.1
-[^6]: SR 235.1
-[^7]: SR 235.11
-[^8]: SR 172.010.58
-[^9]: Wording according to Annex No. II 2 of the Federal Information Technology Ordinance of 26 Sept. 2003 (SR 172.010.58).
-[^10]: Wording according to No. I of the Ordinance of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
-[^11]: Wording according to No. I of the Ordinance of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
-[^12]: Inserted by No. I of the Ordinance of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^2]: [AS 1979 114, 1983 170 931 Art. 59 No 2, 1985 699, 1987 226 No II 2 808, 1989 2116, 1990 3 Art. 1 1530 No II 1 1587 Art. 1, 1991 362 No I, 1992 2 Art. 1, 288 Annex No 2 510 581 Annex No 2, 1993 1770, 1995 978 4093Annex No 2 4362 Art. 1 5050 Annex No 1, 1996 1486 1498 Annex No 1, 546Annex No 1. AS 1997 2022 Art. 63]. See now the Government and Administration Organisation Act of 21 March 1997 (SR 172.010).
+[^3]: [AS 1973 1559, 1989 50, 1996 518 Art. 72 No 2. AS 1996 1651 Art. 21 let. b]. See now the Ordinance on the Daily Allowances and Remuneration of the Members of Extra-Parliamentary Committees (SR 172.311).
+[^4]: Term in accordance with the unpublished FCF of 19 Dec. 1997.
+[^5]: Amended by Annex No 10 of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^6]: SR 431.012.1
+[^7]: SR 235.1
+[^8]: SR 235.11
+[^9]: SR 120.73
+[^10]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^11]: Amended by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
+[^12]: Inserted by No I of the O of 28 June 2006, in force since 1 Aug. 2006 (AS 2006 2799).
