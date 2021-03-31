@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT)"
 short: "OITE-PT"
 lang: "fr"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20200301/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20200301-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-843-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>réglant les échanges d’importation, de transit et d’exporta
 
 (OITE-PT)
 
-du 18 novembre 2015 (Etat le 1<sup>er</sup> mars 2020)
+du 18 novembre 2015 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1255,13 +1255,13 @@ L’OSAV veille à ce que les dispositions sur la protection des données soient
 
 L’OSAV veille à la rectification des données erronées.
 
-###### Art. 102g Sécurité informatique
+###### Art. 102g[^128] Sécurité informatique
 
-Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^128].
+Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^129].
 
 ###### Art. 102h Archivage et effacement des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^129].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi fédérale du 26 juin 1998 sur l’archivage[^130].
 
 <sup>2</sup> Les données relatives aux autorisations délivrées sont effacées 20 ans après le dernier traitement, celles relatives aux demandes rejetées 5 ans après le dernier traitement.
 
@@ -1277,12 +1277,12 @@ Le système d’information OITE peut être couplé avec le système «e-dec» e
 
 Sont facturés à l’importateur les émoluments et coûts d’importation ci-après:
 
-- a. les émoluments pour les prestations et décisions de l’OSAV fixés dans l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^130];
+- a. les émoluments pour les prestations et décisions de l’OSAV fixés dans l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV[^131];
 - b. les émoluments et coûts inhérents aux mesures et aux contrôles ordonnés par la Confédération et les cantons;
-- c.[^131] les coûts des analyses de laboratoire visés à l’art. 64, al. 2 et 3;
+- c.[^132] les coûts des analyses de laboratoire visés à l’art. 64, al. 2 et 3;
 - d. les coûts des analyses de laboratoire ordonnées dans le cadre des contrôles par sondage si les résultats en sont défavorables;
 - e. les coûts liés à la quarantaine visée à l’art. 85;
-- e<sup>bis</sup>.[^132] les coûts occasionnés par les mesures de sauvegarde à prendre temporairement selon l’art. 5, al. 1, let. e;
+- e<sup>bis</sup>.[^133] les coûts occasionnés par les mesures de sauvegarde à prendre temporairement selon l’art. 5, al. 1, let. e;
 - f. les coûts occasionnés par une analyse des risques réalisée au cas par cas visée à l’art. 5, al. 4.
 
 <sup>2</sup> Les coûts des analyses de laboratoire sont facturés directement par le laboratoire mandaté.
@@ -1307,9 +1307,9 @@ Les cantons peuvent percevoir des émoluments sur la base du droit cantonal pour
 
 ###### Art. 107 Décisions et voies de droit
 
-<sup>1</sup> Les autorisations et les autres décisions de l’OSAV sont régies par la loi du 20 décembre 1968 sur la procédure administrative[^133]. Pour les oppositions, l’art. 59*b* LFE est également applicable.
+<sup>1</sup> Les autorisations et les autres décisions de l’OSAV sont régies par la loi du 20 décembre 1968 sur la procédure administrative[^134]. Pour les oppositions, l’art. 59*b* LFE est également applicable.
 
-<sup>2</sup> Les oppositions et recours relevant du champ d’application de la législation sur les denrées alimentaires sont régis par les art. 67 à 71 LDAl.[^134]
+<sup>2</sup> Les oppositions et recours relevant du champ d’application de la législation sur les denrées alimentaires sont régis par les art. 67 à 71 LDAl.[^135]
 
 <sup>3</sup> La procédure des autorités d’exécution cantonales est régie par le droit cantonal de procédure administrative.
 
@@ -1317,7 +1317,7 @@ Les cantons peuvent percevoir des émoluments sur la base du droit cantonal pour
 
 <sup>1</sup>
 
-Le vétérinaire cantonal ou le chimiste cantonal chargé de prendre des mesures annonce à l’autorité de poursuite pénale compétente les infractions graves aux législations sur les épizooties, sur la protection des animaux, sur les denrées alimentaires et sur l’élevage, en particulier celles portant sur:[^135]
+Le vétérinaire cantonal ou le chimiste cantonal chargé de prendre des mesures annonce à l’autorité de poursuite pénale compétente les infractions graves aux législations sur les épizooties, sur la protection des animaux, sur les denrées alimentaires et sur l’élevage, en particulier celles portant sur:[^136]
 
 - a. l’identité et la provenance des animaux ou des produits animaux;
 - b. la protection de la santé de l’être humain et des animaux;
@@ -1327,13 +1327,13 @@ Le vétérinaire cantonal ou le chimiste cantonal chargé de prendre des mesures
 
 ###### Art. 109 Poursuite pénale
 
-<sup>1</sup> En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale cantonale ou l’OSAV ouvre une poursuite pénale. S’il y a simultanément infraction à la LD[^136] ou à la loi du 12 juin 2009 sur la TVA[^137], l’AFD ouvre une poursuite pénale.
+<sup>1</sup> En cas d’importation illégale ou de transit illégal, l’autorité de poursuite pénale cantonale ou l’OSAV ouvre une poursuite pénale. S’il y a simultanément infraction à la LD[^137] ou à la loi du 12 juin 2009 sur la TVA[^138], l’AFD ouvre une poursuite pénale.
 
 <sup>2</sup> L’AFD notifie et exécute, à la demande des autorités de poursuite pénale cantonales, les mandats de répression et les prononcés pénaux pour les infractions sur lesquelles elle a elle-même enquêté.
 
 <sup>3</sup> En cas d’exportation illégale, l’autorité de poursuite pénale cantonale ouvre une poursuite pénale.
 
-<sup>4</sup> L’art. 37 LDAl est réservé.[^138]
+<sup>4</sup> L’art. 37 LDAl est réservé.[^139]
 
 # Chapitre 10 Dispositions finales
 
@@ -1384,15 +1384,15 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux[^139];
-- 2. l’ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers[^140];
-- 3. l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits animaux par voie aérienne en provenance de pays tiers[^141].
+- 1. l’ordonnance du 18 avril 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux[^140];
+- 2. l’ordonnance du 18 avril 2007 concernant l’importation et le transit d’animaux par voie aérienne en provenance de pays tiers[^141];
+- 3. l’ordonnance du 27 août 2008 concernant l’importation et le transit de produits animaux par voie aérienne en provenance de pays tiers[^142].
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^142]
+...[^143]
 
 [^1]: RS 455
 [^2]: RS 817.0
@@ -1521,18 +1521,19 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^125]: Introduit par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
 [^126]: Introduite par le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
 [^127]: RS 235.1
-[^128]: RS 172.010.58
-[^129]: RS 152.1
-[^130]: RS 916.472
-[^131]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^132]: Introduite par le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^133]: RS 172.021
-[^134]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^135]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
-[^136]: RS 631.0
-[^137]: RS 641.20
-[^138]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
-[^139]: [RO 2007 1847, 2008 2985 annexe 6 ch. II 1 4157 5197, 2009 1567, 2011 2699 annexe 8 ch. II 6 5803 annexe 2 ch. II 7, 2012 2855, 2013 949 3041 I 15, 2014 1691 annexe 3 ch. II 10 2243 annexe ch. 3]
-[^140]: [RO 2007 2743, 2008 4167 4867, 2012 28616407 annexe 2 ch. 3, 2014 4521 annexe 6 ch. II 3]
-[^141]: [RO 2008 4173 4869, 2009 1569, 2011 2699 annexe 8 ch. II 7, 2012 2863, 2015 1827 II]
-[^142]: Les mod. peuvent être consultées au RO 2015 5201.
+[^128]: Nouvelle teneur selon l’annexe ch. 35 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^129]: RS 120.73
+[^130]: RS 152.1
+[^131]: RS 916.472
+[^132]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
+[^133]: Introduite par le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
+[^134]: RS 172.021
+[^135]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
+[^136]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2017, en vigueur depuis le 1er avr. 2017 (RO 2017 1661).
+[^137]: RS 631.0
+[^138]: RS 641.20
+[^139]: Nouvelle teneur selon le ch. I de l’O du 15 janv. 2020, en vigueur depuis le 1er mars 2020 (RO 2020 411).
+[^140]: [RO 2007 1847, 2008 2985 annexe 6 ch. II 1 4157 5197, 2009 1567, 2011 2699 annexe 8 ch. II 6 5803 annexe 2 ch. II 7, 2012 2855, 2013 949 3041 I 15, 2014 1691 annexe 3 ch. II 10 2243 annexe ch. 3]
+[^141]: [RO 2007 2743, 2008 4167 4867, 2012 28616407 annexe 2 ch. 3, 2014 4521 annexe 6 ch. II 3]
+[^142]: [RO 2008 4173 4869, 2009 1569, 2011 2699 annexe 8 ch. II 7, 2012 2863, 2015 1827 II]
+[^143]: Les mod. peuvent être consultées au RO 2015 5201.
