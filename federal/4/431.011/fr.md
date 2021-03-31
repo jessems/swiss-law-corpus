@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordonnance du 30 juin 1993 concernant l'organisation de la statistique fédérale"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20080801/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20080801-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>concernant l’organisation de la statistique fédérale
 
-du 30 juin 1993 (Etat le 1<sup>er</sup> août 2008)
+du 30 juin 1993 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -132,11 +132,11 @@ La Commission de la statistique fédérale (commission) conseille le Conseil fé
 
 <sup>5</sup> L’office coordonne les relations entre la Confédération et les organisations internationales en matière de statistique. Il assure en outre l’échange de données entre la statistique fédérale et les organisations internationales concernées, à moins que d’autres producteurs de statistiques de la Confédération ne s’en chargent. L’échange de données par réseau est effectué en collaboration avec l’Office fédéral de l’informatique et de la télécommunication[^4].
 
-###### Art. 10 Protection et sécurité des données
+###### Art. 10[^5] Protection et sécurité des données
 
-<sup>1</sup> La protection des données est assurée par les dispositions spécifiques de la loi et de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^5], ainsi que par celles de la loi fédérale du 19 juin 1992 sur la protection des données[^6] et de l’ordonnance correspondante du 14 juin 1993[^7].
+<sup>1</sup> La protection des données est assurée par les dispositions spécifiques de la loi et de l’ordonnance du 30 juin 1993 concernant l’exécution des relevés statistiques fédéraux[^6], ainsi que par celles de la loi fédérale du 19 juin 1992 sur la protection des données[^7] et de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^8].
 
-<sup>2</sup> La sécurité des données est assurée par les dispositions spécifiques de la loi, l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^8] et l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données.[^9]
+<sup>2</sup> La sécurité des données est assurée par les dispositions spécifiques de la loi, ainsi que par celles de l’ordonnance du 27 mai 2020 sur les cyberrisques[^9] et de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données.
 
 ###### Art. 11 Diffusion
 
@@ -184,11 +184,11 @@ Institution commune LAMal
 [^2]: [RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116, 1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2 510 581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63]. Voir actuellement «la LF du 21 mars 1997 sur l’organisation du gouvernement et de l’administration» (RS 172.010).
 [^3]: [RO 1973 1559, 1989 50, 1996 518 art. 72 ch. 2. RO 1996 1651 art. 21 let. b]. Voir actuellement l’O du 12 déc. 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres des commissions extraparlementaires (RS 172.311).
 [^4]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-[^5]: RS 431.012.1
-[^6]: RS 235.1
-[^7]: RS 235.11
-[^8]: RS 172.010.58
-[^9]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 26 sept. 2003 sur l’informatique dans l’administration fédérale (RS 172.010.58).
+[^5]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^6]: RS 431.012.1
+[^7]: RS 235.1
+[^8]: RS 235.11
+[^9]: RS 120.73
 [^10]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
 [^12]: Introduit par le ch. I de l’O du 28 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2799).
