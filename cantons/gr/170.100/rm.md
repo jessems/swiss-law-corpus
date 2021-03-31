@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "rm"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192720/rm"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/207254/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Lescha davart il cussegl grond (LCG)
-dals 08-12-2005 (versiun dals 01-01-2017)
+dals 08-12-2005 (versiun dals 01-04-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin ils art. 27 al. 5, 28 al. 3, 31, 32 al. 3 e 49 al. 2 da la constituziun
@@ -829,6 +829,17 @@ regenza.
 Il cussegl grond po prender conclus per cuntinuar cun las planisaziuns e per las
 coordinar areguard il cuntegn e po dar incumbensas a la regenza.
 
+6.1.A LEGISLAZIUN *
+Art. 64a *
+Infurmaziun
+1
+En las missivas al Cussegl grond davart revisiuns parzialas u totalas da leschas
+explitgescha la Regenza pli detagliadamain il cuntegn d'ina ordinaziun executiva che
+duai vegnir relaschada da la Regenza.
+2
+Sche pussaivel suttametta la Regenza il sboz da l'ordinaziun executiva da la
+Regenza per infurmaziun a la cumissiun cumpetenta.
+
 6.2. RAPPORTS SPEZIALS
 Art. 65
 Geners
@@ -845,6 +856,10 @@ enconuschientscha.
 Rapports spezials ston vegnir approvads dal cussegl grond, sch'ina lescha u
 in'ordinaziun prevesa quai. Il cussegl grond als po er approvar parzialmain u refusar
 l'approvaziun.
+
+16
+
+170.100
 Art. 66
 Posiziun
 1
@@ -854,7 +869,7 @@ regenza tenor l'artitgel 65 en ina valitaziun generala ed areguard singulas part
 Il cussegl grond prenda enconuschientscha da tals rapports, e quai cun consentir,
 cun refusar, en furma d'ina decleraziun u senza prender posiziun.
 
-16
+17
 
 170.100
 6.3. RELAZIUNS EXTERNAS
@@ -901,9 +916,9 @@ president elegì dal cussegl grond.
 
 1)
 
-DG 170.140
+18
 
-17
+DG 170.140
 
 170.100
 Art. 72
@@ -912,7 +927,7 @@ Aboliziun e midada dal dretg vertent *
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart la
 represchentanza dals circuls en il cussegl grond dal chantun Grischun dals 4 da
 zercladur 19722).
-2 3)
+2 2)
 *
 Art. 73
 Referendum ed entrada en vigur
@@ -925,12 +940,12 @@ sutvart.
 L'artitgel 71 entra en vigur il 1. da zercladur 2006.
 
 2)
-3)
-
-18
+2)
 
 CUL 1972, 141 e CUL 1995, 3426
 Las midadas dal dretg vertent na vegnan betg inditgadas.
+
+19
 
 170.100
 
@@ -972,6 +987,10 @@ Conclus
 20-10-2015
 20-10-2015
 19-04-2016
+09-12-2020
+09-12-2020
+
+20
 
 Entrada en vigur
 01-08-2006
@@ -1010,6 +1029,8 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-11-2016
+01-04-2021
+01-04-2021
 
 Element
 relasch
@@ -1048,6 +1069,8 @@ Agiunta 1
 Art. 34 al. 1
 Art. 56 al. 1
 Art. 12 al. 1
+Titel 6.1.a
+Art. 64a
 
 Modificaziun
 emprima versiun
@@ -1086,6 +1109,8 @@ integraziun
 midada
 midada
 midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2006, 4571
@@ -1106,8 +1131,8 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2016-019
-
-19
+2021-013
+2021-013
 
 170.100
 
@@ -1146,11 +1171,11 @@ Art. 62 al. 4
 Art. 62a
 Art. 63
 Art. 64
+Titel 6.1.a
+Art. 64a
 Art. 72
 Art. 72 al. 2
 Agiunta 1
-
-20
 
 Conclus
 08-12-2005
@@ -1186,6 +1211,8 @@ Conclus
 17-10-2006
 17-10-2006
 17-10-2006
+09-12-2020
+09-12-2020
 18-04-2012
 18-04-2012
 13-01-2015
@@ -1224,6 +1251,8 @@ Entrada en vigur
 01-05-2007
 01-05-2007
 01-05-2007
+01-04-2021
+01-04-2021
 01-08-2012
 01-08-2012
 01-01-2016
@@ -1262,6 +1291,8 @@ aboliziun
 integraziun
 revisiun totala
 midada dal titel
+integraziun
+integraziun
 midada dal titel
 integraziun
 integraziun
@@ -1284,7 +1315,11 @@ Publicaziun en la CUL
 2006, 3309
 2016-001
 2006, 3309
+2021-013
+2021-013
 2015-005
+
+21
 
 170.100-A1
 
@@ -1340,7 +1375,7 @@ Landquart, Trimmis, Vaz sut, Zizers
 Falera, Glion, Laax, Sagogn, Schluein,
 Sursaissa Mundaun
 Fideris, Furna, Jenaz
-Claustra-Serneus
+Claustra
 Cunter en il Partenz, Küblis
 Lumnezia, Val S. Pieder
 Luzein

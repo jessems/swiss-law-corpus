@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "it"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192720/it"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/207254/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Legge sul Gran Consiglio (LGC)
-del 8 dicembre 2005 (stato 1 gennaio 2017)
+del 8 dicembre 2005 (stato 1 aprile 2021)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti gli art. 27 cpv. 5, 28 cpv. 3, 31, 32 cpv. 3 e 49 cpv. 2 della Costituzione cantonale2);
@@ -692,6 +692,18 @@ Il Gran Consiglio prende atto delle pianificazioni politiche del Governo.
 Per portare avanti le pianificazioni e per il coordinamento contenutistico, il Gran
 Consiglio può prendere decisioni e assegnare incarichi al Governo.
 
+6.1.A LEGISLAZIONE *
+Art. 64a *
+Informazione
+1
+Nei messaggi a destinazione del Gran Consiglio concernenti revisioni parziali o totali di leggi il Governo fornisce informazioni più dettagliate in merito al contenuto di
+una prevista ordinanza governativa di esecuzione.
+2
+Per quanto possibile, il Governo sottopone il progetto di ordinanza governativa di
+esecuzione per informazione alla Commissione competente.
+15
+
+170.100
 6.2. RAPPORTI SPECIALI
 Art. 65
 Tipi
@@ -703,12 +715,7 @@ b)
 rapporti su singoli settori specifici.
 2
 Il Governo sottopone al Gran Consiglio tali rapporti speciali per conoscenza.
-
-15
-
-170.100
 3
-
 I rapporti speciali devono essere approvati dal Gran Consiglio se ciò è previsto da
 una legge o da un'ordinanza. Esso può anche approvarli solo parzialmente oppure
 negare l'approvazione.
@@ -742,14 +749,6 @@ Art. 69
 Regolamento organico
 1
 Il Gran Consiglio emana un regolamento organico 1) relativo all'attività del Parlamento e all'attuazione dettagliata delle disposizioni contenute nella presente legge.
-Art. 70
-
-Disposizioni transitorie
-1. Periodo di carica delle commissioni permanenti
-1
-Il periodo di carica massimo ammesso si determina secondo il nuovo diritto dopo
-l'entrata in vigore della presente legge. Il periodo di carica dei membri di commis sioni permanenti già trascorso secondo il diritto previgente viene interamente considerato per il nuovo periodo di carica.
-
 1)
 
 16
@@ -757,6 +756,13 @@ l'entrata in vigore della presente legge. Il periodo di carica dei membri di com
 CSC 170.140
 
 170.100
+Art. 70
+
+Disposizioni transitorie
+1. Periodo di carica delle commissioni permanenti
+1
+Il periodo di carica massimo ammesso si determina secondo il nuovo diritto dopo
+l'entrata in vigore della presente legge. Il periodo di carica dei membri di commis sioni permanenti già trascorso secondo il diritto previgente viene interamente considerato per il nuovo periodo di carica.
 Art. 71
 2. Sessione di giugno 2006
 1
@@ -828,6 +834,8 @@ Decisione
 20.10.2015
 20.10.2015
 19.04.2016
+09.12.2020
+09.12.2020
 
 18
 
@@ -868,6 +876,8 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.11.2016
+01.04.2021
+01.04.2021
 
 Elemento
 atto normativo
@@ -906,6 +916,8 @@ Allegato 1
 Art. 34 cpv. 1
 Art. 56 cpv. 1
 Art. 12 cpv. 1
+Titolo 6.1.a
+Art. 64a
 
 Cambiamento
 prima versione
@@ -944,6 +956,8 @@ introduzione
 modifica
 modifica
 modifica
+introduzione
+introduzione
 
 Rimando AGS
 2006, 4571
@@ -964,6 +978,8 @@ Rimando AGS
 2016-001
 2016-001
 2016-019
+2021-013
+2021-013
 
 170.100
 
@@ -1002,6 +1018,8 @@ Art. 62 cpv. 4
 Art. 62a
 Art. 63
 Art. 64
+Titolo 6.1.a
+Art. 64a
 Art. 72
 Art. 72 cpv. 2
 Allegato 1
@@ -1040,6 +1058,8 @@ Decisione
 17.10.2006
 17.10.2006
 17.10.2006
+09.12.2020
+09.12.2020
 18.04.2012
 18.04.2012
 13.01.2015
@@ -1078,6 +1098,8 @@ Entrata in vigore
 01.05.2007
 01.05.2007
 01.05.2007
+01.04.2021
+01.04.2021
 01.08.2012
 01.08.2012
 01.01.2016
@@ -1116,6 +1138,8 @@ abrogazione
 introduzione
 revisione totale
 modifica titolo
+introduzione
+introduzione
 modifica titolo
 introduzione
 introduzione
@@ -1138,6 +1162,8 @@ Rimando AGS
 2006, 3309
 2016-001
 2006, 3309
+2021-013
+2021-013
 2015-005
 
 19
@@ -1196,7 +1222,7 @@ Landquart, Trimmis, Untervaz, Zizers
 Falera, Ilanz/Glion, Laax, Obersaxen
 Mundaun, Sagogn, Schluein
 Fideris, Furna, Jenaz
-Klosters-Serneus
+Klosters
 Conters i.P., Küblis
 Lumnezia, Vals
 Luzein

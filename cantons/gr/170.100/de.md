@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.100"
 title: "Gesetz über den Grossen Rat"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192720/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/207254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9486"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.100
 
 Gesetz über den Grossen Rat (Grossratsgesetz; GRG)
-Vom 8. Dezember 2005 (Stand 1. Januar 2017)
+Vom 8. Dezember 2005 (Stand 1. April 2021)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 27 Abs. 5, 28 Abs. 3, 31, 32 Abs. 3 und 49 Abs. 2 der Kantonsverfassung2),
@@ -685,6 +685,21 @@ genommen.
 2
 Der Grosse Rat kann zur Weiterführung der Planungen und zur inhaltlichen Koordination Beschlüsse fassen und der Regierung Aufträge erteilen.
 
+6.1.A RECHTSETZUNG *
+Art. 64a *
+Information
+1
+In Botschaften an den Grossen Rat zu Teil- oder Totalrevisionen von Gesetzen
+macht die Regierung nähere Ausführungen über den Inhalt einer vorgesehenen regierungsrätlichen Ausführungsverordnung.
+
+15
+
+170.100
+2
+
+Soweit möglich, unterbreitet die Regierung den Entwurf zur regierungsrätlichen
+Ausführungsverordnung der zuständigen Kommission zur Information.
+
 6.2. BESONDERE BERICHTE
 Art. 65
 Arten
@@ -694,11 +709,7 @@ a)
 spezielle Rechenschaftsberichte;
 b)
 Berichte zu einzelnen Sachbereichen.
-15
-
-170.100
 2
-
 Die Regierung unterbreitet dem Grossen Rat solche besonderen Berichte zur
 Kenntnisnahme.
 3
@@ -726,19 +737,14 @@ Rechtssetzungsbereich.
 2
 Die Kommissionen stehen der Regierung während den Vertragsverhandlungen beratend zur Seite und können dieser Vorschläge zum Inhalt der Verträge unterbreiten.
 
+16
+
+170.100
 7. Schlussbestimmungen
 Art. 69
 Geschäftsordnung
 1
 Der Grosse Rat erlässt eine Geschäftsordnung1) für den Ratsbetrieb und zur näheren Ausführung der Bestimmungen dieses Gesetzes.
-
-1)
-
-16
-
-BR 170.140
-
-170.100
 Art. 70
 
 Übergangsbestimmungen
@@ -771,9 +777,11 @@ Dieses Gesetz tritt unter Vorbehalt des nachstehenden Absatzes 3 am 1. August
 3
 Artikel 71 tritt am 1. Juni 2006 in Kraft.
 
+1)
 2)
 3)
 
+BR 170.140
 AGS 1972, 141 und AGS 1995, 3426
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 
@@ -819,6 +827,8 @@ Beschluss
 20.10.2015
 20.10.2015
 19.04.2016
+09.12.2020
+09.12.2020
 
 18
 
@@ -859,6 +869,8 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.11.2016
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -897,6 +909,8 @@ Anhang 1
 Art. 34 Abs. 1
 Art. 56 Abs. 1
 Art. 12 Abs. 1
+Titel 6.1.a
+Art. 64a
 
 Änderung
 Erstfassung
@@ -935,6 +949,8 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2006, 4571
@@ -955,6 +971,8 @@ AGS Fundstelle
 2016-001
 2016-001
 2016-019
+2021-013
+2021-013
 
 170.100
 
@@ -993,6 +1011,8 @@ Art. 62 Abs. 4
 Art. 62a
 Art. 63
 Art. 64
+Titel 6.1.a
+Art. 64a
 Art. 72
 Art. 72 Abs. 2
 Anhang 1
@@ -1031,6 +1051,8 @@ Beschluss
 17.10.2006
 17.10.2006
 17.10.2006
+09.12.2020
+09.12.2020
 18.04.2012
 18.04.2012
 13.01.2015
@@ -1069,6 +1091,8 @@ Inkrafttreten
 01.05.2007
 01.05.2007
 01.05.2007
+01.04.2021
+01.04.2021
 01.08.2012
 01.08.2012
 01.01.2016
@@ -1107,6 +1131,8 @@ aufgehoben
 eingefügt
 totalrevidiert
 Titel geändert
+eingefügt
+eingefügt
 Titel geändert
 eingefügt
 eingefügt
@@ -1129,6 +1155,8 @@ AGS Fundstelle
 2006, 3309
 2016-001
 2006, 3309
+2021-013
+2021-013
 2015-005
 
 19
@@ -1187,7 +1215,7 @@ Landquart, Trimmis, Untervaz, Zizers
 Falera, Ilanz/Glion, Laax, Obersaxen
 Mundaun, Sagogn, Schluein
 Fideris, Furna, Jenaz
-Klosters-Serneus
+Klosters
 Conters i.P., Küblis
 Lumnezia, Vals
 Luzein
