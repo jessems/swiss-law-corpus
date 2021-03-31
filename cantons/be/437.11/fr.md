@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.11"
 title: "Gesetz über die Förderung von Turnen und Sport"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/113442/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20953"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'encouragement de la gymnastique et des sports
-du 11.02.1985 (état au 01.01.2004)
+du 11.02.1985 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -23,13 +23,10 @@ arrête:
 Art. 1
 But
 1
-La présente loi définit les tâches et les compétences en matière
-d'encouragement de la gymnastique et des sports. Elle règle en outre
-l'application des dispositions y relatives de la législation fédérale.
+La présente loi définit les tâches et les compétences en matière d'encouragement de la gymnastique et des sports. Elle règle en outre l'application des dispositions y relatives de la législation fédérale.
 2
 
-Elle encourage un développement sain de la jeunesse et contribue au
-maintien de la santé pour toutes les tranches d'âge.
+Elle encourage un développement sain de la jeunesse et contribue au maintien de la santé pour toutes les tranches d'âge.
 Art. 2
 
 Sport à l'école
@@ -45,8 +42,7 @@ avec les prescriptions fédérales.
 3
 
 La participation aux cours d'éducation physique et de sport doit être, dans la
-mesure du possible et, en cas de besoin, selon des directives médicales,
-facilitée aux handicapés.
+mesure du possible et, en cas de besoin, selon des directives médicales, facilitée aux handicapés.
 Art. 3
 2 Sport scolaire facultatif
 1
@@ -71,22 +67,16 @@ et les monitrices du sport scolaire facultatif. *
 Art. 4
 Formation des maîtres
 1
-La formation, le perfectionnement et la formation continue des maîtres
-habilités à enseigner l'éducation physique et les sports sont réglés par les
-dispositions applicables aux études pédagogiques, compte tenu des
-prescriptions fédérales.
+La formation, le perfectionnement et la formation continue des maîtres habilités à enseigner l'éducation physique et les sports sont réglés par les dispositions applicables aux études pédagogiques, compte tenu des prescriptions fédérales.
 Art. 5
 Jeunesse et Sport (J+S)
 1
 L'application des prescriptions fédérales relatives à Jeunesse et Sport et
 l'exécution des tâches qui incombent aux cantons ressortissent à la Direction
-de la police et des affaires militaires. *
+de la sécurité. *
 2
 
-La Direction de la police et des affaires militaires assure en collaboration avec
-les sociétés et associations le déroulement des manifestations organisées
-dans le cadre de Jeunesse et Sport, la formation et le perfectionnement des
-moniteurs de cette institution. *
+La Direction de la sécurité assure en collaboration avec les sociétés et associations le déroulement des manifestations organisées dans le cadre de Jeunesse et Sport, la formation et le perfectionnement des moniteurs de cette institution. *
 Art. 5a *
 
 …
@@ -95,8 +85,7 @@ Art. 6
 Sport de loisir
 1
 Le canton encourage le sport de loisir. Il soutient les efforts de coordination et
-de collaboration des institutions sportives, des associations sportives et des
-organisations de jeunesse.
+de collaboration des institutions sportives, des associations sportives et des organisations de jeunesse.
 2
 
 Il organise, dans un cadre restreint et en collaboration avec des sociétés et
@@ -106,15 +95,12 @@ Art. 7
 Installations de gymnastique et de sport
 1 Plan cantonal d'aménagement des installations sportives
 1
-En collaboration avec les associations d'aménagement régional, les
-communes et les autres Directions du Conseil-exécutif, la Direction de la police
-et des affaires militaires établit un plan cantonal d'aménagement des
-installations sportives pour les projets d'importance cantonale ou régionale. *
+En collaboration avec les associations d'aménagement régional, les communes et les autres Directions du Conseil-exécutif, la Direction de la sécurité
+établit un plan cantonal d'aménagement des installations sportives pour les
+projets d'importance cantonale ou régionale. *
 2
 
-Le plan cantonal d'aménagement des installations sportives doit être
-approuvé par le Conseil-exécutif. Il lie les autorités et constitue la base pour
-d'éventuelles subventions.
+Le plan cantonal d'aménagement des installations sportives doit être approuvé par le Conseil-exécutif. Il lie les autorités et constitue la base pour d'éventuelles subventions.
 Art. 8
 2 Aménagement et entretien des centres de cours et de sport
 1
@@ -143,8 +129,8 @@ ayant trait à la gymnastique et aux sports, sous réserve des compétences que
 la loi attribue à d'autres organes.
 3
 
-La commission est subordonnée à la Direction de la police et des affaires
-militaires. *
+La commission est subordonnée à la Direction de la sécurité. *
+
 Art. 10
 Autres dispositions
 1
@@ -153,27 +139,20 @@ dispositions d'exécution qui concernent notamment
 1.
 
 la surveillance de l'Etat sur l'enseignement de l'éducation physique et des
-sports à tous les degrés scolaires y compris la formation, le
-perfectionnement et la formation continue des maîtres;
+sports à tous les degrés scolaires y compris la formation, le perfectionnement et la formation continue des maîtres;
 2. le sport scolaire facultatif;
 3. Jeunesse et Sport, en particulier pour
 a
 la formation des moniteurs,
 b
-l'indemnisation des organes et des responsables des cours, pour
-autant qu'elle ne soit pas fixée par la Confédération, ainsi que les
-dispositions relatives à l'octroi de congés aux enseignants qui
-participent à des cours de moniteurs,
+l'indemnisation des organes et des responsables des cours, pour autant qu'elle ne soit pas fixée par la Confédération, ainsi que les dispositions relatives à l'octroi de congés aux enseignants qui participent à des cours de moniteurs,
 c
-les frais à la charge des participants à des manifestations
-cantonales;
+les frais à la charge des participants à des manifestations cantonales;
 4. * …
 5. l'encouragement du sport de loisir;
-6. l'organisation et les tâches de la commission d'experts pour la
-gymnastique et les sports et
-7. le rapport aux autorités fédérales concernant l'enseignement de
-l'éducation physique et des sports ainsi que la construction d'installations
-de sport.{.
+6. l'organisation et les tâches de la commission d'experts pour la gymnastique et les sports et
+7. le rapport aux autorités fédérales concernant l'enseignement de l'éducation physique et des sports ainsi que la construction d'installations de
+sport.{.
 
 437.11
 
@@ -184,7 +163,7 @@ Art. 11
 Dispositions finales
 1 Modification d'une loi
 1
-La loi du 7 février 1954 sur l'Université 1) est modifiée comme suit:
+La loi du 7 février 1954 sur l'Université1) est modifiée comme suit:
 Art. 12
 2 Entrée en vigueur
 1
@@ -224,9 +203,12 @@ Décision
 14.04.2003
 14.04.2003
 14.04.2003
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 23.04.1986
 01.06.1990
 01.01.1990
@@ -239,6 +221,10 @@ vigueur
 01.01.2004
 01.01.2004
 01.01.2004
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -258,6 +244,10 @@ Art. 5 al. 1
 Art. 5 al. 2
 Art. 7 al. 1
 Art. 9 al. 3
+Art. 5 al. 1
+Art. 5 al. 2
+Art. 7 al. 1
+Art. 9 al. 3
 
 première version
 introduit
@@ -265,6 +255,10 @@ introduit
 abrogé
 abrogé
 titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -284,6 +278,10 @@ modifié
 03-121
 03-121
 03-121
+21-020
+21-020
+21-020
+21-020
 
 437.11
 
@@ -299,10 +297,14 @@ Art. 2
 Art. 2 al. 1
 Art. 3 al. 3
 Art. 5 al. 1
+Art. 5 al. 1
+Art. 5 al. 2
 Art. 5 al. 2
 Art. 5a
 Art. 5a
 Art. 7 al. 1
+Art. 7 al. 1
+Art. 9 al. 3
 Art. 9 al. 3
 Art. 10 al. 1, 4.
 Art. 10 al. 1, 4.
@@ -312,26 +314,33 @@ Art. 10 al. 1, 4.
 16.06.1997
 16.06.1997
 14.04.2003
+24.02.2021
 14.04.2003
+24.02.2021
 22.11.1989
 21.03.1995
 14.04.2003
+24.02.2021
 14.04.2003
+24.02.2021
 22.11.1989
 21.03.1995
 
-Entrée en
-vigueur
+Entrée en vigueur
 23.04.1986
 01.01.1998
 01.01.1998
 01.08.1998
 01.01.2004
+01.04.2021
 01.01.2004
+01.04.2021
 01.06.1990
 01.01.1996
 01.01.2004
+01.04.2021
 01.01.2004
+01.04.2021
 01.01.1990
 01.01.1996
 
@@ -345,8 +354,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 abrogé
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -357,10 +370,14 @@ abrogé
 97-137
 97-137
 03-121
+21-020
 03-121
+21-020
 1990 d 77 | f 82
 95-117
 03-121
+21-020
 03-121
+21-020
 1990 d 77 | f 82
 95-117
