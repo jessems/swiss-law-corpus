@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Ordonnance du 20 avril 2016 sur le contrôle de l'origine licite des produits de la pêche maritime importés"
 lang: "fr"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20181101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-272-20181101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-272-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le contrôle de l’origine licite des produits de la pêche maritime importés
 
-du 20 avril 2016 (Etat le 1<sup>er</sup> novembre 2018)
+du 20 avril 2016 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -42,7 +42,7 @@ Elle ne s’applique pas:
 
 Au sens de la présente ordonnance, on entend par:
 
-- a. *Etat du pavillon:* l’Etat qui a immatriculé un navire de pêche battant pavillon de ce pays;
+- a. *État du pavillon:* l’État qui a immatriculé un navire de pêche battant pavillon de ce pays;
 - b. *lot:* les produits de la pêche expédiés simultanément ou sous le couvert d’un document de transport unique à un importateur;
 - c.
   *personnes responsables:*
@@ -63,7 +63,7 @@ Les produits de la pêche visés à l’annexe 1 peuvent être importés à titr
 - a. s’ils sont d’origine licite;
 - b. s’ils sont accompagnés des documents requis.
 
-<sup>2</sup> Les produits de la pêche qui ne proviennent pas de l’un des Etats du pavillon mentionnés à l’annexe 2 doivent être en outre accompagnés d’un certificat de capture. L’importation de ces produits est soumise à la procédure de notification préalable prévue à la section 3.
+<sup>2</sup> Les produits de la pêche qui ne proviennent pas de l’un des États du pavillon mentionnés à l’annexe 2 doivent être en outre accompagnés d’un certificat de capture. L’importation de ces produits est soumise à la procédure de notification préalable prévue à la section 3.
 
 ###### Art. 5 Origine licite
 
@@ -75,19 +75,19 @@ Ils ne proviennent pas de la pêche illicite, non déclarée ou non réglementé
 
 - a.
   effectuées par des navires de pêche:
-  - 1. dûment immatriculés par l’Etat du pavillon,
+  - 1. dûment immatriculés par l’État du pavillon,
   - 2. clairement identifiables,
-  - 3. non soumis à des mesures d’interdiction émises par un Etat particulier, des communautés d’Etats ou des organisations de pêche régionales,
+  - 3. non soumis à des mesures d’interdiction émises par un État particulier, des communautés d’États ou des organisations de pêche régionales,
   - 4. disposant des autorisations de pêche requises pour la capture des espèces de poissons concernées, et
-  - 5. exerçant leur activité de pêche dans le respect des règles fixées par l’Etat concerné et par l’organisation de pêche régionale compétente;
-- b. déclarées lors du débarquement conformément aux dispositions de l’Etat concerné ou de l’organisation de pêche régionale compétente, et
+  - 5. exerçant leur activité de pêche dans le respect des règles fixées par l’État concerné et par l’organisation de pêche régionale compétente;
+- b. déclarées lors du débarquement conformément aux dispositions de l’État concerné ou de l’organisation de pêche régionale compétente, et
 - c. ne dépassant pas les limites des quotas de pêche applicables à l’espèce de poisson concernée.
 
 ###### Art. 6 Certificat de capture
 
 <sup>1</sup> Le certificat de capture atteste que les poissons des espèces et quantités indiquées ont été capturés licitement par un navire autorisé à pratiquer la pêche durant une période déterminée et sur un territoire de pêche défini ou un type de pêche particulier.
 
-<sup>2</sup> Le certificat doit être validé par l’Etat du pavillon du navire de pêche qui a capturé le poisson dont sont issus les produits de la pêche.
+<sup>2</sup> Le certificat doit être validé par l’État du pavillon du navire de pêche qui a capturé le poisson dont sont issus les produits de la pêche.
 
 <sup>3</sup> Le certificat de capture doit contenir les données du modèle figurant à l’annexe 3.
 
@@ -106,13 +106,13 @@ Par documents d’accompagnement, on entend, pour chaque lot, les documents suiv
 
 ###### Art. 8 Interdiction d’importer
 
-Il est interdit d’importer des produits de la pêche visés à l’annexe 5 en provenance des Etats du pavillon qui y sont inscrits.
+Il est interdit d’importer des produits de la pêche visés à l’annexe 5 en provenance des États du pavillon qui y sont inscrits.
 
-# Section 3 Procédure de notification préalable prévue pour les lots ne provenant pas des Etats du pavillon inscrits à l’annexe 2
+# Section 3 Procédure de notification préalable prévue pour les lots ne provenant pas des États du pavillon inscrits à l’annexe 2
 
 ###### Art. 9 Notification préalable du lot
 
-<sup>1</sup> L’arrivée d’un lot de produits de la pêche ne provenant pas des Etats du pavillon inscrits à l’annexe 2 doit être notifiée préalablement, au plus tard trois jours ouvrés avant la date d’importation prévue, à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
+<sup>1</sup> L’arrivée d’un lot de produits de la pêche ne provenant pas des États du pavillon inscrits à l’annexe 2 doit être notifiée préalablement, au plus tard trois jours ouvrés avant la date d’importation prévue, à l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
 
 <sup>2</sup> L’OSAV peut accorder un délai plus court si cela se justifie.
 
@@ -167,7 +167,7 @@ L’OSAV et l’Administration fédérale des douanes (AFD) sont compétents pou
 
 ###### Art. 15 Contestations
 
-Les organes de contrôle contestent les lots qui ne proviennent pas des Etats du pavillon mentionnés à l’annexe 2 et ne remplissent pas les conditions d’importation. Ils contestent notamment les lots:
+Les organes de contrôle contestent les lots qui ne proviennent pas des États du pavillon mentionnés à l’annexe 2 et ne remplissent pas les conditions d’importation. Ils contestent notamment les lots:
 
 - a. qui n’ont pas fait l’objet d’une notification préalable réglementaire;
 - b. qui sont dépourvus des documents requis ou accompagnés de documents lacunaires à l’expiration d’un délai supplémentaire;
@@ -183,7 +183,7 @@ Les organes de contrôle contestent les lots qui ne proviennent pas des Etats du
 
 Les infractions aux art. 4, 8, 11 et 12 sont punies conformément à l’art. 26, al. 1, let. b, LCITES.
 
-# Section 6 Emoluments et débours
+# Section 6 Émoluments et débours
 
 ###### Art. 18
 
@@ -193,7 +193,7 @@ Les infractions aux art. 4, 8, 11 et 12 sont punies conformément à l’art. 26
 
 # Section 7 Traitement des données
 
-###### Art. 19 Echange d’informations entre les organes de contrôle
+###### Art. 19 Échange d’informations entre les organes de contrôle
 
 L’OSAV et l’AFD échangent toutes les informations nécessaires à l’accomplissement de leurs tâches.
 
@@ -206,7 +206,7 @@ Les données suivantes concernant les lots soumis à la procédure de notificati
 - a. les données relatives à l’établissement de destination;
 - b. le nom et l’adresse de l’importateur et de la personne qui déclare le lot à la douane en vue du dédouanement;
 - c. les données concernant le lot, à savoir la quantité exprimée en kilogrammes, les espèces de poissons et les zones de pêche par certificat de capture et les numéros des certificats de capture;
-- d. l’Etat du pavillon qui a établi les certificats de capture;
+- d. l’État du pavillon qui a établi les certificats de capture;
 - e. les certificats de capture numérisés;
 - f. les documents d’accompagnement numérisés;
 - g. le numéro de mainlevée;
@@ -245,18 +245,18 @@ S’il existe des doutes sur l’origine licite d’un lot et pour autant que le
 
 - a. les autorités nationales de la pêche;
 - b. les organes douaniers nationaux;
-- c. les autorités de l’UE et des Etats membres de l’UE qui sont chargées de la surveillance de la pêche et de la mise en œuvre des mesures contre la pêche illicite, non déclarée ou non réglementée;
+- c. les autorités de l’UE et des États membres de l’UE qui sont chargées de la surveillance de la pêche et de la mise en œuvre des mesures contre la pêche illicite, non déclarée ou non réglementée;
 - d. les organisations régionales de la pêche;
 - e. les organisations internationales de l’alimentation et de la pêche;
 - f. les organes policiers nationaux et internationaux.
 
-###### Art. 24 Sécurité informatique
+###### Art. 24[^7] Sécurité informatique
 
-Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^7].
+Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^8].
 
 ###### Art. 25 Archivage et suppression des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^8].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^9].
 
 <sup>2</sup> Les données sont supprimées au plus tard après dix ans.
 
@@ -268,37 +268,37 @@ Les mesures pour garantir la sécurité informatique sont régies par l’ordonn
 
 <sup>2</sup> Il peut actualiser l’annexe 2 après avoir entendu le Département fédéral de l’économie, de la formation et de la recherche et le Département fédéral des affaires étrangères; l’actualisation est régie par l’art. 27.
 
-###### Art. 27 Inscription et radiation des Etats du pavillon à l’annexe 2 par le DFI
+###### Art. 27 Inscription et radiation des États du pavillon à l’annexe 2 par le DFI
 
-<sup>1</sup> Le DFI peut inscrire des Etats du pavillon à l’annexe 2 s’ils en font la demande. La demande doit être rédigée et motivée dans l’une des langues officielles suisses ou en anglais.
+<sup>1</sup> Le DFI peut inscrire des États du pavillon à l’annexe 2 s’ils en font la demande. La demande doit être rédigée et motivée dans l’une des langues officielles suisses ou en anglais.
 
 <sup>2</sup>
 
-Un Etat du pavillon est inscrit à l’annexe 2 aux conditions suivantes:
+Un État du pavillon est inscrit à l’annexe 2 aux conditions suivantes:
 
 - a.
-  l’Etat du pavillon:
+  l’État du pavillon:
   - 1. dispose d’une législation visant à prévenir la pêche illicite, non déclarée et non réglementée,
   - 2. dispose d’une autorité responsable de la surveillance des dispositions légales,
   - 3. dispose des instruments d’exécution nécessaires à la mise en œuvre des dispositions légales,
   - 4. effectue le nombre de contrôles nécessaires pour vérifier le respect des dispositions légales,
   - 5. est membre des organisations de pêche régionales compétentes dans les zones de pêche,
   - 6. a ratifié des accords internationaux visant une pêche durable, et
-- b. il n’existe pas d’éléments fondés donnant à penser que l’Etat tolère, favorise ou promeut la pêche illicite, non déclarée ou non réglementée.
+- b. il n’existe pas d’éléments fondés donnant à penser que l’État tolère, favorise ou promeut la pêche illicite, non déclarée ou non réglementée.
 
 <sup>3</sup> Pour ses investigations, le DFI prend en compte les informations des autorités étrangères et des organisations internationales mentionnées à l’art. 23, et les résultats des procédures de contrôle appliquées à l’importation des produits de la pêche.
 
-<sup>4</sup> Les Etats du pavillon dont il est prévu de refuser la demande d’inscription à l’annexe 2 ou de rayer l’inscription à l’annexe 2 sont consultés au préalable.
+<sup>4</sup> Les États du pavillon dont il est prévu de refuser la demande d’inscription à l’annexe 2 ou de rayer l’inscription à l’annexe 2 sont consultés au préalable.
 
-###### Art. 28 Inscription des Etats du pavillon et des produits de la pêche à l’annexe 5
+###### Art. 28 Inscription des États du pavillon et des produits de la pêche à l’annexe 5
 
-<sup>1</sup> Un Etat du pavillon est inscrit à l’annexe 5 s’il existe des éléments fondés donnant à penser que cet Etat tolère, favorise ou promeut la pêche illicite, non déclarée ou non réglementée.
+<sup>1</sup> Un État du pavillon est inscrit à l’annexe 5 s’il existe des éléments fondés donnant à penser que cet État tolère, favorise ou promeut la pêche illicite, non déclarée ou non réglementée.
 
 <sup>2</sup> Lors des investigations, il est notamment tenu compte des informations des autorités étrangères et des organisations internationales visées à l’art. 23 et des résultats des procédures de contrôle appliquées à l’importation des produits de la pêche.
 
-E<sup>3</sup> Si l’Etat concerné tolère, favorise ou promeut dans une mesure considérable la pêche illicite, non déclarée ou non réglementée, l’ensemble des produits de la pêche provenant de cet Etat est inscrit à l’annexe 5; autrement, seuls les produits de la pêche des espèces pour lesquelles la licéité des captures n’est pas garantie y sont inscrits.
+E<sup>3</sup> Si l’État concerné tolère, favorise ou promeut dans une mesure considérable la pêche illicite, non déclarée ou non réglementée, l’ensemble des produits de la pêche provenant de cet État est inscrit à l’annexe 5; autrement, seuls les produits de la pêche des espèces pour lesquelles la licéité des captures n’est pas garantie y sont inscrits.
 
-<sup>4</sup> Les Etats du pavillon qu’il est prévu d’inscrire à l’annexe 5 sont préalablement consultés par le DFI.
+<sup>4</sup> Les États du pavillon qu’il est prévu d’inscrire à l’annexe 5 sont préalablement consultés par le DFI.
 
 # Section 9 Entrée en vigueur
 
@@ -529,9 +529,9 @@ Annexe 2
 
 (art. 4, al. 2, 9, al. 1, 15, 26, al. 2, et 27)
 
-# Etats du pavillon en provenance desquels des produits de pêche peuvent être importés sans le certificat de capture et sans la procédure de notification préalable
+# États du pavillon en provenance desquels des produits de pêche peuvent être importés sans le certificat de capture et sans la procédure de notification préalable
 
-| Etat du pavillon | Code ISO |
+| État du pavillon | Code ISO |
 |---|---|
 | Allemagne | DE |
 | Australie | AU |
@@ -544,7 +544,7 @@ Annexe 2
 | Danemark | DK |
 | Espagne | ES |
 | Estonie | EE |
-| Etats-Unis | US |
+| États-Unis | US |
 | Finlande | FI |
 | France | FR |
 | Grèce | GR |
@@ -581,7 +581,7 @@ Annexe 3
 | **2.** | Nom du navire de pêche | Pavillon, port d’attache et numéro d’immatriculation | Indicatif d’appel radio | Numéros Lloyd’s/OMI (le cas échéant) |  |
 | Numéro de la licence de pêche date limite de validité | Numéro Inmarsat | Fax, téléphone | Adresse électronique (le cas échéant) |  |  |
 | **3.** | Description du produit | Type de transformation autorisée à bord | **4.** | Mesures de conservation et de gestion applicables |  |
-| Espèce | Code CN des produits | Zones et dates de capture | Poids vif estimé (kg) | Poids débarqué estimé (kg) | Ev. poids débarqué vérifié (kg) |
+| Espèce | Code CN des produits | Zones et dates de capture | Poids vif estimé (kg) | Poids débarqué estimé (kg) | Év. poids débarqué vérifié (kg) |
 | **5.** | Nom du capitaine du navire de pêche | Signature | Cachet |  |  |
 | **6.** | Déclaration de transbordement en mer | Signature et date | Date/zone/position de transbordement | Poids estimé (kg) |  |
 | Capitaine du navire receveur | Signature | Nom du navire | Indicatif d’appel radio | Numéros Lloyd’s/OMI (le cas échéant) |  |
@@ -590,7 +590,7 @@ Annexe 3
 |---|---|---|---|---|---|---|---|
 | Nom | Autorité | Signature | Adresse | Téléphone | Port de débarquement | Date de débarquement | Cachet ou tampon |
 | **8.** | Nom et adresse de l’exportateur | Signature | Date | Cachet |  |  |  |
-| **9.** | Validation par l’autorité de l’Etat du pavillon |  |  |  |  |  |  |
+| **9.** | Validation par l’autorité de l’État du pavillon |  |  |  |  |  |  |
 | Nom/titre | Signature | Date | Cachet ou tampon |  |  |  |  |
 | **10.** | Informations sur le transport, *voir annexe* |  |  |  |  |  |  |
 | **11.** | Déclaration de l’importateur |  |  |  |  |  |  |
@@ -605,7 +605,7 @@ Annexe 4
 
 # Déclaration établie par l’usine de transformation (modèle)
 
-Je confirme, par la présente, que les produits de la pêche transformés ci-après: …
+Je confirme, par la présente, que les produits de la pêche transformés ci-après: ...
 
 (description des produits et code de la nomenclature combinée) sont issus de captures pratiquées dans les limites fixées dans les certificats de capture suivants:
 
@@ -632,9 +632,9 @@ Annexe 5
 
 (art. 8 et 28)
 
-# Etats du pavillon en provenance desquels certaines importations sont interdites et produits de la pêche concernés
+# États du pavillon en provenance desquels certaines importations sont interdites et produits de la pêche concernés
 
-| Etat du pavillon | Code ISO | Espèces de poissons concernées par l’interdiction d’importation | Numéros du tarif concernés par l’interdiction d’importation | Statut de la transformation | Remarques |
+| État du pavillon | Code ISO | Espèces de poissons concernées par l’interdiction d’importation | Numéros du tarif concernés par l’interdiction d’importation | Statut de la transformation | Remarques |
 |---|---|---|---|---|---|
 
 [^1]: RS 453
@@ -643,5 +643,6 @@ Annexe 5
 [^4]: Règlement (CE) no 136/2004 de la Commission du 22 janvier 2004 fixant les procédures des contrôles vétérinaires aux postes d’inspection frontaliers de la Communauté lors de l’importation des produits en provenance de pays tiers, JO L 21 du 28.1.2004, p. 11; modifié en dernier lieu par le règlement d’exécution (UE) no 494/2014, JO L 139 du 14.5.2014, p. 11.
 [^5]: RS 916.472
 [^6]: Décision 2004/292/CE de la Commission du 30 mars 2004 relative à la mise en application du système TRACES et modifiant la décision 92/486/CEE, JO L 94 du 31.3.2004, p. 63; modifiée en dernier lieu par la décision 2005/515/CE, JO L 187 du 19.7.2005, p. 29.
-[^7]: RS 172.010.58
-[^8]: RS 152.1
+[^7]: Nouvelle teneur selon l’annexe ch. 27 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^8]: RS 120.73
+[^9]: RS 152.1
