@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.411"
 title: "Studienordnung für die Bachelorstudiengänge Angewandte Sprachen, Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/132815/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "pdf"
 ---
@@ -37,15 +37,15 @@ Vertiefungen
 Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an.
 2 Die Studiengänge Angewandte Sprachen und Kommunikation
 können in den folgenden Vertiefungen durchgeführt werden:
-a. Angewandte Sprachen:
+a.11 Angewandte Sprachen:
 – Mehrsprachige Kommunikation,
-– Technikkommunikation,
+– Fachkommunikation und Informationsdesign,
 – Multimodale Kommunikation,
 b. Kommunikation:
 – Journalismus,
 – Organisationskommunikation.
 §§ 4 und 5.9
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 1
 
@@ -76,24 +76,29 @@ Eignungsprüfung
 a. Kommunikative Fähigkeiten,
 b. Potenzial für Studium und Beruf.
 3 Die Einzelheiten werden im Anhang geregelt.
+§ 9.12
 
-Aufnahmeprüfung
+C. Aufbau des Studiums11
+Gliederung
 
-§ 9. 1 Nicht prüfungsfrei zum Bachelorstudium zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung
-ablegen.8
-2 Die Einzelheiten werden im Anhang geregelt.
+§ 10.11 Die Studiengänge sind in eine Assessmentstufe und ein
+Hauptstudium gegliedert. Die Details zum Umfang der Assessmentstufe und des Hauptstudiums sind im Anhang zur Studienordnung geregelt.
 
-C. Assessmentstufe
-Umfang
+Bestehen
+Assessmentstufe
 
-§ 10. Die Assessmentstufe umfasst 60 Credits. Die Leistungen in
-der Assessmentstufe werden in einem Zeugnis ausgewiesen.
+§ 11.11 Die Assessmentstufe ist bestanden, wenn
+a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen der
+Assessmentstufe bestanden sind,
+b. die im Anhang vorgeschriebene Anzahl ECTS-Credits erreicht sind.
 
-Abschluss
+Bestehen
+Hauptstudium
 
-§ 11. Die Assessmentstufe ist bestanden, wenn
-a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen der Assessmentstufe bestanden sind,
-b. 60 Credits erreicht sind.
+§ 12.11 Das Hauptstudium ist bestanden, wenn
+a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen des
+Hauptstudiums bestanden sind,
+b. die im Anhang vorgeschriebene Anzahl ECTS-Credits erreicht sind.
 
 2
 
@@ -101,13 +106,7 @@ Angew. Sprachen, Kommunikation/Sprachliche Integration
 
 414.253.411
 
-D. Hauptstudium
-§ 12. Das Hauptstudium ist bestanden, wenn
-Abschluss
-a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen des Hauptstudiums bestanden sind,
-b. 120 Credits erreicht sind.
-
-E. Prüfungen und andere Leistungsnachweise
+D.11 Prüfungen und andere Leistungsnachweise
 § 13. 1 Die Bachelorarbeit wird im dritten Studienjahr verfasst. Bachelorarbeit
 Mit der Bachelorarbeit kann begonnen werden, wenn die Vorausset- a. Beginn
 zungen gemäss Anhang erfüllt sind.
@@ -115,25 +114,36 @@ zungen gemäss Anhang erfüllt sind.
 § 14. 1 Bachelorarbeiten werden von einem oder einer Dozieren- b. Expertinnen
 den abgenommen. Es können Expertinnen oder Experten beigezogen und Experten
 werden. Über den Beizug entscheidet die Studiengangleitung.
-2 Als Expertinnen und Experten werden studiengangunabhängige
-Fachleute eingesetzt. Die Benotung erfolgt einvernehmlich mit den
-prüfenden Dozierenden. Kommt keine Einigung zustande, steht der
-Stichentscheid der oder dem prüfenden Dozierenden zu.
+2 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der
+oder dem prüfenden Dozierenden zu.11
 § 15.5 Wer ein Modul nicht besteht, muss die Leistungsnachweise Wiederholung
 des Moduls nach Massgabe des Anhangs wiederholen.
 
-F. Studienabschluss und Bachelordiplom
+E.11 Studienabschluss und Bachelordiplom
 § 16. Das Bachelordiplom wird erteilt, wenn
-Bestehensvorausa. die Assessmentstufe und das Hauptstudium bestanden sind und
-setzungen
-b. mindestens 60 Credits im Hauptstudium im gewählten Studiengang
-des Departements Angewandte Linguistik der ZHAW erreicht
-wurden.
+a. die Assessmentstufe und das Hauptstudium bestanden sind und
+b.11 180 ECTS-Credits erreicht sind.
+
+Bestehensvoraussetzungen
+
 § 17. 1 Die Abschlussnote setzt sich aus den Noten der promotions- Abschlussnote
 relevanten Module im Assessment und im Hauptstudium zusammen.8
 2 Die Modulnoten werden nach Credits gewichtet.
-
-1. 10. 19 - 106
+§ 17 a.7 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gel- Überzählige
+Credits aus
+ten die überzähligen Wahlpflichtmodule als Wahlmodule.
+Wahlpflicht2 Die Studiengangleitung regelt,
+modulen
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+§ 18.6 Die Bachelorstudiengänge werden mit folgenden Titeln Titel
+abgeschlossen:
+a. Bachelor of Arts ZFH in Angewandten Sprachen mit Vertiefung in
+[gewählte Vertiefungsrichtung],
+b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in [gewählte Vertiefungsrichtung],
+1. 4. 21 - 112
 
 3
 
@@ -141,38 +151,20 @@ relevanten Module im Assessment und im Hauptstudium zusammen.8
 
 Angew. Sprachen, Kommunikation/Sprachliche Integration
 
-Überzählige
-Credits aus
-Wahlpflichtmodulen
-
-§ 17 a.7 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
-2 Die Studiengangleitung regelt,
-a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-b. wie die Studierenden bei der Wahl der Module bestimmen, welche
-Wahlpflichtmodule überzählig sind.
-3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
-
-Titel
-
-§ 18.6 Die Bachelorstudiengänge werden mit folgenden Titeln
-abgeschlossen:
-a. Bachelor of Arts ZFH in Angewandten Sprachen mit Vertiefung in
-[gewählte Vertiefungsrichtung],
-b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in [gewählte
-Vertiefungsrichtung],
 c.7 Bachelor of Arts ZFH in Sprachlicher Integration – Deutsch als
 Fremd- und Zweitsprache.
 
-G. Schlussbestimmung
+F.11 Schlussbestimmung
 Genehmigung
 und
 Inkrafttreten
 
 § 19. 1 Diese Studienordnung tritt nach der Genehmigung durch
 den Fachhochschulrat am 1. August 2009 in Kraft.
-2 Sie ersetzt für die Bachelorstudiengänge Übersetzen und Kommunikation die Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006.
+2 Sie ersetzt für die Bachelorstudiengänge Übersetzen und Kommunikation die Studien- und Prüfungsordnung der Zürcher Hochschule
+Winterthur vom 8. Juni 2006.
 
-H. Übergangsbestimmungen
+G.11 Übergangsbestimmungen
 Allgemein
 
 § 20. Studierende, die ihr Bachelorstudium vor dem Herbstsemester 2009/2010 aufgenommen haben, unterstehen den nachfolgenden
@@ -185,14 +177,11 @@ der Assessmentstufe
 2 Teilzeitstudierende, die bei Inkrafttreten dieser Studienordnung
 die Assessmentstufe noch nicht bestanden haben, werden der vorliegenden Studienordnung unterstellt.
 3 Die Studiengangleitung legt fest, welche bereits erbrachten Leistungen angerechnet werden und welche neu zu erbringen sind.
-4
 
-Angew. Sprachen, Kommunikation/Sprachliche Integration
+Studierende im
+Hauptstudium
 
-414.253.411
-
-§ 22. 1 Studierende, die im Herbstsemester 2009/2010 das Haupt- Studierende im
-studium beginnen oder bereits einen Teil des Hauptstudiums abgelegt Hauptstudium
+§ 22. 1 Studierende, die im Herbstsemester 2009/2010 das Hauptstudium beginnen oder bereits einen Teil des Hauptstudiums abgelegt
 haben, setzen das Studium nach der Studien- und Prüfungsordnung
 der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
 2 Vollzeitstudierende, die bis Ende Frühlingssemester 2012, und
@@ -200,6 +189,22 @@ Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium
 nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.3
 3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter
 Leistungen.
+
+4
+
+Angew. Sprachen, Kommunikation/Sprachliche Integration
+
+414.253.411
+
+H. Übergangsbestimmungen zur Änderung vom 24. September 202010
+§ 23.10 Studierende, die vor dem Herbstsemester 2021/2022 mit dem Studiengang
+Hauptstudium begonnen haben, schliessen mit den Vertiefungstiteln ge- Angewandte
+mäss der vor der Änderung vom 24. September 2020 geltenden Rege- Sprachen
+lung ab. Im Übrigen unterstehen sie der Studienordnung gemäss der
+nach der Änderung vom 24. September 2020 geltenden Regelung.
+§ 24.10 Studierende, die ihr Studium vor dem Herbstsemester 2021/ Studiengänge
+2022 begonnen haben, werden der Studienordnung gemäss der nach der Kommunikation und SprachÄnderung vom 24. September 2020 geltenden Regelung unterstellt.
+liche Integration
 
 1
 
@@ -219,9 +224,15 @@ seit 1. April 2015.
 1. Oktober 2019.
 9 Aufgehoben durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft
 seit 1. Oktober 2019.
+10 Eingefügt durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In
+Kraft seit 1. April 2021.
+11 Fassung gemäss B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In
+Kraft seit 1. April 2021.
+12 Aufgehoben durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In
+Kraft seit 1. April 2021.
 2
 
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 5
 
