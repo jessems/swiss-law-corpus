@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2019-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20190506/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20190506-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul trattamento dei dati segnaletici <br>di natura biometrica
 
-del 6 dicembre 2013 (Stato 6 maggio 2019) (Stato 6 maggio 2019)
+del 6 dicembre 2013 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -155,13 +155,13 @@ Per la pianificazione nonché per test, ottimizzazioni del sistema e formazioni 
 La sicurezza dei dati è retta da:
 
 - a. l’ordinanza del 14 giugno 1993[^12] relativa alla legge federale sulla protezione dei dati;
-- b. l’ordinanza del 9 dicembre 2011[^13] sull’informatica nell’Amministrazione federale.
+- b.[^13] l’ordinanza del 27 maggio 2020[^14] sui ciber-rischi.
 
 # Sezione 3: Trattamento dei dati in altri sistemi d’informazione
 
 ###### Art. 15
 
-<sup>1</sup> Il numero di controllo del processo e i corrispondenti dati personali o inerenti al caso sono trattati in IPAS oppure in SIMIC.[^14]
+<sup>1</sup> Il numero di controllo del processo e i corrispondenti dati personali o inerenti al caso sono trattati in IPAS oppure in SIMIC.[^15]
 
 <sup>2</sup> Il numero di controllo del processo è collegato dal servizio competente della gestione di AFIS agli altri dati personali o inerenti alle tracce contenuti in IPAS o SIMIC.
 
@@ -225,13 +225,13 @@ Il servizio competente della gestione di AFIS cancella i dati segnaletici di nat
 - d. un anno dopo l’abbandono definitivo del procedimento;
 - e. cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale totale o parziale della pena;
 - f. cinque anni dopo il pagamento di una multa o di una pena pecuniaria, dopo la fine di un lavoro di pubblica utilità o dopo l’esecuzione di una corrispondente pena da commutazione;
-- g. cinque anni dopo un’ammonizione, dopo la fine di una prestazione personale o dopo il pagamento di una multa ai sensi degli articoli 22–24 del diritto penale minorile del 20 giugno 2003[^15] (DPMin);
+- g. cinque anni dopo un’ammonizione, dopo la fine di una prestazione personale o dopo il pagamento di una multa ai sensi degli articoli 22–24 del diritto penale minorile del 20 giugno 2003[^16] (DPMin);
 - h. cinque anni dopo la fine del periodo di prova in caso di sospensione condizionale di una multa, di una prestazione personale o di una privazione della libertà ai sensi dell’articolo 35 DPMin;
 - i. cinque anni dopo l’esecuzione di una misura protettiva ai sensi degli articoli 12–14 DPMin;
 - j. dieci anni dopo l’esecuzione di una privazione della libertà ai sensi dell’articolo 25 DPMin;
 - k. dieci anni dopo la fine dell’esecuzione di un collocamento ai sensi dell’articolo 15 DPMin;
-- l.[^16] dieci anni dopo la fine dell’interdizione di esercitare un’attività ai sensi degli articoli 67 del Codice penale, 50 del Codice penale militare del 13 giugno 1927[^17] (CPM) o 16*a* capoverso 1 DPMin;
-- m.[^18] dieci anni dopo la fine del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67*b* del Codice penale, 50*b*CPM o 16*a* capoverso 2 DPMin.
+- l.[^17] dieci anni dopo la fine dell’interdizione di esercitare un’attività ai sensi degli articoli 67 del Codice penale, 50 del Codice penale militare del 13 giugno 1927[^18] (CPM) o 16*a* capoverso 1 DPMin;
+- m.[^19] dieci anni dopo la fine del divieto di avere contatti e di accedere ad aree determinate ai sensi degli articoli 67*b* del Codice penale, 50*b*CPM o 16*a* capoverso 2 DPMin.
 
 <sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, i dati non sono cancellati se l’assoluzione o l’abbandono del procedimento sono avvenuti per non imputabilità dell’autore.
 
@@ -242,7 +242,7 @@ Tutti i dati che non sono stati cancellati in virtù del capoverso 1 sono cancel
 - a. 30 anni dopo il rilevamento segnaletico;
 - b. in caso di materiale segnaletico estero, 30 anni dopo la registrazione in IPAS.
 
-<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a o*66*a*<sup>bis</sup> del Codice penale[^19] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^20], fedpol cancella i dati 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura terapeutica o la fine dell’espulsione.[^21]
+<sup>4</sup> In caso di esecuzione di una pena detentiva, di internamento, di misure terapeutiche o di espulsione ai sensi dell’articolo 66*a o*66*a*<sup>bis</sup> del Codice penale[^20] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^21], fedpol cancella i dati 20 anni dopo la liberazione dalla pena detentiva o dall’internamento o dopo l’esecuzione della misura terapeutica o la fine dell’espulsione.[^22]
 
 ###### Art. 18 Dettagli sulla cancellazione
 
@@ -290,13 +290,13 @@ Le seguenti autorità comunicano al servizio competente per la gestione di AFIS 
 
 ###### Art. 23 Trattamento delle comunicazioni di cancellazione
 
-Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^22]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
+Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^23]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza del 21 novembre 2001[^23] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
+L’ordinanza del 21 novembre 2001[^24] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
 
 ###### Art. 25 Modifica di altri atti normativi
 
@@ -320,7 +320,7 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^24]
+…[^25]
 
 [^1]: RS 311.0
 [^2]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
@@ -334,15 +334,16 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^10]: RS 152.1
 [^11]: RS 312.0
 [^12]: RS 235.11
-[^13]: RS 172.010.58
-[^14]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^15]: RS 311.1
-[^16]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
-[^17]: RS 321.0
-[^18]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
-[^19]: RS 311.0
-[^20]: RS 321.0
-[^21]: Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^22]: RS 361.2
-[^23]: [RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
-[^24]: Le mod. possono essere consultate alla RU 2014 163.
+[^13]: Nuovo testo giusta l’all. n. 20 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^14]: RS 120.73
+[^15]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^16]: RS 311.1
+[^17]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+[^18]: RS 321.0
+[^19]: Introdotta dal n. I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4479).
+[^20]: RS 311.0
+[^21]: RS 321.0
+[^22]: Nuovo testo giusta il n. I 12 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^23]: RS 361.2
+[^24]: [RU 2002 171, 2004 2577 4813 all. n. 11, 2006 957 1945 all. 3 n. 7, 2008 4943 n. I 13]
+[^25]: Le mod. possono essere consultate alla RU 2014 163.
