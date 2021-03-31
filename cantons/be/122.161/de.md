@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.161"
 title: "Verordnung über Niederlassung und Aufenthalt der Schweizer"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/129498/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200869/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Niederlassung und Aufenthalt der Schweizer (VNA)
-vom 18.06.1986 (Stand 01.02.2016)
+vom 18.06.1986 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 in Ausführung von Artikel 17 des Gesetzes vom 12. September 1985 über Niederlassung und Aufenthalt der Schweizer1),
@@ -44,7 +44,7 @@ c
 
 die Angaben gemäss Artikel 6 des Bundesgesetzes vom 23. Juni 2006
 über die Harmonisierung der Einwohnerregister und anderer amtlicher
-Personenregister (Registerharmonisierungsgesetz, RHG 2)),
+Personenregister (Registerharmonisierungsgesetz, RHG2)),
 die administrative und die physische Wohnungsnummer gemäss Artikel
 14a und 15 der Verordnung vom 12. März 2008 über die Harmonisierung
 amtlicher Register (RegV3)), die Korrespondenzsprache, das Datum der
@@ -84,7 +84,8 @@ Art. 2a *
 Art. 3
 Amtliche Meldungen
 1
-Die Gemeinde teilt ihr gemeldete Adressen, die nicht im Gebäude- und Wohnungsregister eingetragen sind, dem Amt für Geoinformation der Bau-, Verkehrs- und Energiedirektion mit. *
+Die Gemeinde teilt ihr gemeldete Adressen, die nicht im Gebäude- und Wohnungsregister eingetragen sind, dem Amt für Geoinformation der Direktion für
+Inneres und Justiz mit. *
 2
 
 Sobald die Gemeinde Kenntnis von einem Todesfall erhält, erstattet sie dem
@@ -92,7 +93,7 @@ Siegelungsorgan unverzüglich davon Meldung und überlässt ihm eine Kopie
 der amtlichen Todesmitteilung des Zivilstandsamts, das den Todesfall beurkundet hat. *
 3
 
-Der Gerichtsschreiber meldet den Einwohnerkontrollen gerichtlich angeordnete Schriftensperrungen.
+Das Gericht meldet den Einwohnerkontrollen gerichtlich angeordnete Schriftensperrungen. *
 Art. 3a *
 
 …
@@ -167,7 +168,7 @@ mit einem Heimatausweis an.
 
 Die Anwendung dieses Absatzes wird bezüglich der Identifikationsanforderungen gemäss Artikel
 5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
-Die Anwendung dieses Absatzes wird gemäss Artikel 5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausgesetzt.
+Die Anwendung dieses Absatzes wird gemäss Artikel 5 eUmzug VV (BAG 18-099) für die gemäss Artikel 4 eUmzug VV an den jeweiligen Versuchsphasen beteiligten Gemeinden ausge setzt.
 
 122.161
 
@@ -285,6 +286,8 @@ Beschluss
 24.10.2012
 16.10.2013
 09.12.2015
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.07.1986
@@ -306,6 +309,8 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.02.2016
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -327,6 +332,8 @@ Art. 2 Abs. 1, d
 Art. 7
 Art. 12 Abs. 1
 Art. 2 Abs. 1, b
+Art. 3 Abs. 1
+Art. 3 Abs. 3
 
 Änderung
 Erstfassung
@@ -338,6 +345,8 @@ geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -369,6 +378,8 @@ BAG-Fundstelle
 12-97
 13-81
 16-001
+21-020
+21-020
 
 7
 
@@ -384,7 +395,9 @@ Art. 2 Abs. 1, d
 Art. 2a
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 1
 Art. 3 Abs. 2
+Art. 3 Abs. 3
 Art. 3a
 Art. 4
 Art. 5
@@ -405,7 +418,9 @@ Beschluss
 12.03.2008
 12.03.2008
 01.07.2009
+24.02.2021
 27.10.2004
+24.02.2021
 12.03.2008
 12.03.2008
 27.10.2004
@@ -426,7 +441,9 @@ Inkrafttreten
 01.06.2008
 01.06.2008
 01.10.2009
+01.04.2021
 01.01.2005
+01.04.2021
 01.06.2008
 01.06.2008
 01.01.2005
@@ -445,6 +462,8 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -468,7 +487,9 @@ BAG-Fundstelle
 08-40
 08-40
 09-81
+21-020
 04-90
+21-020
 08-40
 08-40
 04-90
