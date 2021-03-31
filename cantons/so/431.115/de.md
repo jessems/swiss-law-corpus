@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "431.115"
 title: "Verordnung über das Kuratorium für Kulturförderung"
 lang: "de"
-version: "2004-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/431.115/versions/3716/show_as_json"
+version: "2021-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/431.115/versions/5068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15229"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Kuratorium für Kulturförderung
 
-Vom 26.01.2004 (Stand 01.07.2004)
+Vom 26.01.2004 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -57,7 +57,7 @@ beschliesst:
 
 - a) Bildende Kunst und Architektur;
 - b) Foto und Film;
-- c) Kulturaustausch;
+- c)\* Kulturpflege;
 - d) Literatur;
 - e) Musik;
 - f) Theater und Tanz.
@@ -65,9 +65,9 @@ beschliesst:
 <sup>2</sup> Die Fachkommissionen setzen sich zusammen aus:
 
 - a) dem Leiter oder der Leiterin;
-- b) zwei bis sechs weiteren Mitgliedern.
+- b)\* zwei bis vier weiteren Mitgliedern.
 
-<sup>3</sup> Mindestens ein Mitglied je Fachkommission muss Kunstschaffender oder Kunstschaffende sein.
+<sup>3</sup> Mindestens ein Mitglied je Fachkommission muss Kunst- beziehungsweise Kulturschaffender oder Kunst- beziehungsweise Kulturschaffende sein.\*
 
 <sup>4</sup> Die Fachkommissionen sind beschlussfähig, wenn wenigstens die Hälfte der Mitglieder anwesend ist. Beschlüsse werden mit einfacher Mehrheit gefasst. Bei Stimmengleichheit hat der Leiter oder die Leiterin den Stichentscheid.
 
@@ -134,7 +134,7 @@ beschliesst:
 
 - a) schöpferische Aufträge im Bereiche der Kultur;
 - b) die Vergabe von Auszeichnungspreisen für Verdienste im Bereich des künstlerischen und kulturellen Schaffens;
-- c) die Gewährung von Produktions- und Publikationsbeiträgen sowie Defizitdeckungsgarantien zulasten des Lotterie-Fonds;
+- c)\* die Gewährung von Produktions- und Publikationsbeiträgen sowie Defizitdeckungsgarantien zulasten des Swisslos-Fonds;
 - d) den Ankauf von Kunstwerken;
 - e) die Realisierung von Projekten mit grosser kulturpolitischer Bedeutung.
 
@@ -157,7 +157,7 @@ beschliesst:
 
 ###### § 13 Fachkommissionen
 
-<sup>1</sup> Die Fachkommissionen unterstützen und fördern das zeitgenössische Kunstschaffen und die Leistungen von Kulturvermittelnden, indem sie Produktionsbeiträge, Publikationsbeiträge und Defizitdeckungsgarantien beantragen sowie Anträge auf Ankauf von Kunstwerken einreichen und Kulturschaffenden und kulturellen Institutionen, Veranstaltern und Veranstalterinnen Beratungen anbieten oder an solchen Beratungen Dritter partizipieren.
+<sup>1</sup> Die Fachkommissionen unterstützen und fördern das zeitgenössische Kunst- und Kulturschaffen und die Leistungen von Kulturvermittelnden, indem sie Produktionsbeiträge, Publikationsbeiträge und Defizitdeckungsgarantien beantragen sowie Anträge auf Ankauf von Kunstwerken einreichen und Kulturschaffenden und kulturellen Institutionen, Veranstaltern und Veranstalterinnen Beratungen anbieten oder an solchen Beratungen Dritter partizipieren.\*
 
 <sup>2</sup> Sie beantragen dem Leitenden Ausschuss u.a. Vorschläge auf Verleihung von Auszeichnungspreisen, die Gewährung von Werkjahrbeiträgen, die Organisation von Künstlerbegegnungen und die Durchführung von Wettbewerben zur Förderung des kulturellen Schaffens.
 
@@ -226,12 +226,22 @@ GS 99, 50
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 26.01.2004 | 01.07.2004 | Erlass | Erstfassung | GS 99, 50 |
+| 25.01.2021 | 01.04.2021 | § 4 Abs. 1, c) | geändert | GS 2021, 4 |
+| 25.01.2021 | 01.04.2021 | § 4 Abs. 2, b) | geändert | GS 2021, 4 |
+| 25.01.2021 | 01.04.2021 | § 4 Abs. 3 | geändert | GS 2021, 4 |
+| 25.01.2021 | 01.04.2021 | § 11 Abs. 1, c) | geändert | GS 2021, 4 |
+| 25.01.2021 | 01.04.2021 | § 13 Abs. 1 | geändert | GS 2021, 4 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.01.2004 | 01.07.2004 | Erstfassung | GS 99, 50 |
+| § 4 Abs. 1, c) | 25.01.2021 | 01.04.2021 | geändert | GS 2021, 4 |
+| § 4 Abs. 2, b) | 25.01.2021 | 01.04.2021 | geändert | GS 2021, 4 |
+| § 4 Abs. 3 | 25.01.2021 | 01.04.2021 | geändert | GS 2021, 4 |
+| § 11 Abs. 1, c) | 25.01.2021 | 01.04.2021 | geändert | GS 2021, 4 |
+| § 13 Abs. 1 | 25.01.2021 | 01.04.2021 | geändert | GS 2021, 4 |
 
 [^1]: GS 84,44 (BGS 431.11).
 [^2]: GS 87, 582 (BGS 431.117).
