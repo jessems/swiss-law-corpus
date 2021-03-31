@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "923.11"
 title: "Fischereigesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/100222/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19558"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la pêche (LPê)
-du 21.06.1995 (état au 01.01.2020)
+du 21.06.1995 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 22, 2e alinéa de la loi fédérale du 21 juin 1991 sur la pêche 1), l'article
@@ -102,8 +102,8 @@ pêche dans l'accomplissement de leurs tâches.
 2
 
 Elles collaborent étroitement avec le service compétent de la Direction de
-l'économie publique pour évaluer les projets qui touchent les intérêts de la
-pêche.
+l’économie, de l’énergie et de l’environnement pour évaluer les projets qui
+touchent les intérêts de la pêche. *
 
 3
 
@@ -138,9 +138,7 @@ de poissons et d'écrevisses.
 Art. 6
 Préservation des espèces et des races
 1
-Le service compétent de la Direction de l'économie publique peut édicter des
-limitations de capture ou d'exploitation et des interdictions de pêcher, aux fins
-de protéger les tronçons de cours d'eau dans lesquels les poissons et les écrevisses ont un statut de menace de 1 à 3.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut édicter des limitations de capture ou d'exploitation et des interdictions de pêcher, aux fins de protéger les tronçons de cours d'eau dans les quels les poissons et les écrevisses ont un statut de menace de 1 à 3. *
 2
 
 Si la mesure de protection nécessite l'intégration de parcelles de terrain,
@@ -158,8 +156,8 @@ si un avantage piscicole considérable en résulte;
 si une zone de frai est créée ou mise en valeur ou
 si la diversité des espèces est augmentée.
 2
-Les mesures sont planifiées et réalisées en collaboration avec le service compétent de la Direction de l'économie publique et le service cantonal compétent
-dans le domaine de l'aménagement des eaux.
+Les mesures sont planifiées et réalisées en collaboration avec le service compétent de la Direction de l’économie, de l’énergie et de l’environnement et le
+service cantonal compétent dans le domaine de l'aménagement des eaux. *
 
 923.11
 
@@ -180,8 +178,8 @@ les dispositions du droit fédéral.
 
 Les plans directeurs des eaux et les plans d'aménagement des eaux sont
 soumis, dès les travaux préliminaires, au service compétent de la Direction de
-l'économie publique, qui définit les mesures à prendre en matière de technique
-piscicole.
+l’économie, de l’énergie et de l’environnement, qui définit les mesures à
+prendre en matière de technique piscicole. *
 3
 
 a
@@ -199,11 +197,12 @@ Art. 9
 2. Compétences
 1
 L'octroi de l'autorisation incombe au service compétent de la Direction de
-l'économie publique.
+l’économie, de l’énergie et de l’environnement. *
 2
 
 Si le projet requiert d'autres autorisations, la compétence et la procédure sont
-régies par les prescriptions de la loi de coordination 2).
+régies par les prescriptions de la loi de coordination du 21 mars 1994
+(LCoord)2). *
 Art. 10
 Mesures d'assainissement
 1
@@ -229,7 +228,8 @@ RS 923.0
 Art. 11
 Réalisation
 1
-Le service compétent de la Direction de l'économie publique suit la planification et la réalisation des mesures en matière de pêche ayant trait à des interventions techniques et à des mesures d'assainissement.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement suit la planification et la réalisation des mesures en matière de
+pêche ayant trait à des interventions techniques et à des mesures d'assainissement. *
 Art. 12
 Exécution par substitution
 1
@@ -243,8 +243,7 @@ La reproduction naturelle ne doit pas être perturbée pendant la période de
 frai.
 2
 
-Le service compétent de la Direction de l'économie publique peut accorder
-des dérogations dans des cas dûment motivés.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut accorder des dérogations dans des cas dûment motivés. *
 3
 
 Les travaux urgents à effectuer en cas de catastrophe sont réservés.
@@ -297,8 +296,9 @@ Le droit de pêcher peut être limité à certaines périodes de la journée, ai
 qu'à certains jours ouvrables et certains jours fériés.
 2
 
-Pour de justes motifs, le service compétent de la Direction de l’économie publique peut édicter des interdictions locales de pêcher ou d’autres restrictions
-moins importantes. *
+Pour de justes motifs, le service compétent de la Direction de l’économie, de
+l’énergie et de l’environnement peut édicter des interdictions locales de pêcher
+ou d’autres restrictions moins importantes. *
 3
 
 Des limitations du nombre de captures pour la pêche à la ligne peuvent être
@@ -312,7 +312,7 @@ Art. 19
 
 Poissons géniteurs, poissons servant d'appâts, organismes servant de pâture
 1
-La capture de poissons géniteurs nécessite une autorisation du service compétent de la Direction de l'économie publique.
+La capture de poissons géniteurs nécessite une autorisation du service compétent de la Direction de l’économie, de l’énergie et de l’environnement. *
 2
 
 La capture de poissons servant d'appâts et d'organismes servant de pâture
@@ -337,9 +337,10 @@ droit civil.
 Art. 21
 Nouvelles constructions, interdictions d'accès
 1
-Une autorisation du service compétent de la Direction de l'économie publique
-est nécessaire pour établir des constructions, des installations et des clôtures
-entravant ou empêchant le passage sur les rives des cours d'eau de droit régalien.
+Une autorisation du service compétent de la Direction de l’économie, de
+l’énergie et de l’environnement est nécessaire pour établir des constructions,
+des installations et des clôtures entravant ou empêchant le passage sur les
+rives des cours d'eau de droit régalien. *
 2
 
 Si le projet requiert d'autres autorisations, la compétence et la procédure sont
@@ -347,7 +348,7 @@ régies par les prescriptions de la loi de coordination 1).
 3
 
 Toute interdiction d'accès limitant le droit de passage sur les rives ne peut
-être édictée qu'avec l'accord du service compétent de la Direction de l'économie publique.
+être édictée qu'avec l'accord du service compétent de la Direction de l’économie, de l’énergie et de l’environnement. *
 Art. 22
 Concours de pêche
 1
@@ -362,9 +363,9 @@ terme adapté aux eaux.
 Art. 24
 Captures particulières
 1
-Le service compétent de la Direction de l'économie publique peut autoriser,
-organiser ou ordonner des captures particulières dans l'intérêt de l'exploitation
-et de la préservation de la diversité des espèces et des peuplements, notamment pour
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut autoriser, organiser ou ordonner des captures particulières
+dans l'intérêt de l'exploitation et de la préservation de la diversité des espèces
+et des peuplements, notamment pour *
 a
 b
 c
@@ -396,9 +397,7 @@ RSB 724.1
 Art. 25
 Repeuplement
 1
-Chaque année, le service compétent de la Direction de l'économie publique
-édicte pour les eaux de droit régalien un plan de repeuplement définissant les
-espèces et les quantités de poissons et d'écrevisses à immerger.
+Chaque année, le service compétent de la Direction de l’économie, de l’énergie et de l’environnement édicte pour les eaux de droit régalien un plan de repeuplement définissant les espèces et les quantités de poissons et d'écre visses à immerger. *
 2
 
 Il peut, en outre, ordonner, limiter, interdire ou soumettre à autorisation des
@@ -406,9 +405,9 @@ mesures de repeuplement pour toutes les eaux.
 Art. 26
 Recours à des tiers
 1
-Le service compétent de la Direction de l'économie publique peut recourir,
-avec leur accord, aux personnes qui pratiquent la pêche professionnelle, aux titulaires de droits de pêche privés, et aux fermiers et fermières, s'il s'agit d'eaux
-affermées, pour réaliser des mesures de protection.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut recourir, avec leur accord, aux personnes qui pratiquent la
+pêche professionnelle, aux titulaires de droits de pêche privés, et aux fermiers
+et fermières, s'il s'agit d'eaux affermées, pour réaliser des mesures de protection. *
 
 2.5 Collecte de données
 Art. 27
@@ -417,12 +416,12 @@ Quiconque exerce la pêche aux poissons ou aux écrevisses peut être tenu
 d'établir et d'envoyer une statistique des captures.
 2
 
-Le service compétent de la Direction de l'économie publique dépouille les résultats et collecte lui-même ou fait collecter par des tiers d'autres données
-concernant les poissons, les écrevisses et les organismes leur servant de pâture, ainsi que leurs biotopes.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement dépouille les résultats et collecte lui-même ou fait collecter par des
+tiers d'autres données concernant les poissons, les écrevisses et les organismes leur servant de pâture, ainsi que leurs biotopes. *
 3
 
 Il peut exiger d'autres données, notamment une statistique des mesures de
-repeuplement.
+repeuplement. *
 
 3 Régale de la pêche et contribution aux mesures de protection *
 Art. 28
@@ -438,16 +437,15 @@ mesure où il n'en fait pas usage lui-même.
 
 Les droits de pêche privés existants sont réservés.
 
+9
+
+923.11
+
 Art. 29
 Pêche libre à la ligne
 1
 La pêche pratiquée de la rive est autorisée sans patente au bord des lacs de
 Brienz, de Thoune et de Bienne dans le cadre des dispositions d'exécution.
-
-9
-
-923.11
-
 Art. 30
 
 Patentes
@@ -477,7 +475,7 @@ patentes annuelles. *
 Art. 32 *
 3. Remise de la patente
 1
-Le service compétent de la Direction de l’économie publique délivre les patentes.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement délivre les patentes. *
 Art. 33
 4. Devoirs des titulaires de patente
 1
@@ -494,23 +492,22 @@ Les adolescents reçoivent leur dernière patente d'adolescent pour l'année civ
 Les titulaires d'une patente d'adolescent, âgés de moins de dix ans, ne
 peuvent exercer la pêche qu'en étant accompagnés d'une personne de plus de
 16 ans et elle-même titulaire d'une patente.
-3
-4
-
-Cette limitation n'est pas applicable à l'exercice de la pêche libre à la ligne.
-
-Une patente de personne en formation est attribuée aux personnes en formation à partir de l'année civile de leur 17 e anniversaire et jusqu'à la fin de l'année
-civile de leur 25e anniversaire. *
 
 923.11
+3
 
 10
 
+Cette limitation n'est pas applicable à l'exercice de la pêche libre à la ligne.
+
+4
+
+Une patente de personne en formation est attribuée aux personnes en formation à partir de l'année civile de leur 17 e anniversaire et jusqu'à la fin de l'année
+civile de leur 25e anniversaire. *
 Art. 35
 Affermage
 1
-Le service compétent de la Direction de l'économie publique désigne les eaux
-qui peuvent être affermées.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement désigne les eaux qui peuvent être affermées. *
 2
 
 Le contrat d'affermage est en général conclu avec la personne ou la collectivité offrant la meilleure garantie d'une pêche exercée avec compétence et dans
@@ -545,28 +542,33 @@ Art. 38
 Les émoluments de patentes de pêche à la ligne varient en fonction de la durée de validité et sont fixés comme suit: *
 a*
 b*
+c*
+d*
+e*
+f*
 
 une année civile:
 CHF 250
 une année civile (y compris la capture de poissons servant d’appâts): CHF
 280
-c * 30 jours:
+30 jours:
 CHF 180
-d * sept jours:
+sept jours:
 CHF 100
-e * un jour:
+un jour:
 CHF 32
-f * une patente d’invité durant une année civile:
+une patente d’invité durant une année civile:
 CHF 85
-2
-Les personnes qui ne sont pas domiciliées dans le canton paient le double
-des émoluments pour les patentes de pêche à la ligne selon le 1 er alinéa,
-lettres a à c. *
 
 11
 
 923.11
 
+2
+
+Les personnes qui ne sont pas domiciliées dans le canton paient le double
+des émoluments pour les patentes de pêche à la ligne selon le 1 er alinéa,
+lettres a à c. *
 3
 
 Les émoluments de patentes d’adolescent sont fixés comme suit pour tous
@@ -632,15 +634,14 @@ patente de catégorie II:
 CHF 1350
 CHF 675
 
-Art. 41
-5. Adaptation au renchérissement
-1
-Le Conseil-exécutif adapte périodiquement le tarif des émoluments au renchérissement.
-
 923.11
 
 12
 
+Art. 41
+5. Adaptation au renchérissement
+1
+Le Conseil-exécutif adapte périodiquement le tarif des émoluments au renchérissement.
 Art. 42
 6. Restitution
 1
@@ -684,7 +685,7 @@ Le canton a un droit de préemption sur les droits de pêche privés.
 2
 
 L'aliénation de droits de pêche privés doit être notifiée au service compétent
-de la Direction de l'économie publique.
+de la Direction de l’économie, de l’énergie et de l’environnement. *
 3
 
 1)
@@ -722,7 +723,7 @@ Aides financières
 1
 Le canton peut octroyer des aides financières allant jusqu'à 80 pour cent des
 frais engendrés aux tiers engagés contractuellement par le service compétent
-de la Direction de l'économie publique.
+de la Direction de l’économie, de l’énergie et de l’environnement. *
 2
 
 Il peut en outre octroyer des aides financières allant jusqu'à 50 pour cent des
@@ -748,10 +749,7 @@ L'octroi de subventions peut être soumis à des conditions et charges.
 Art. 49
 Restitution
 1
-Le service compétent de la Direction de l'économie publique refuse de verser
-des subventions promises ou exige le remboursement partiel ou intégral de
-subventions versées, si le ou la bénéficiaire ne respecte pas les conditions et
-les charges qui y sont liées.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement refuse de verser des subventions promises ou exige le remboursement partiel ou intégral de subventions versées, si le ou la bénéficiaire ne respecte pas les conditions et les charges qui y sont liées. *
 
 923.11
 
@@ -763,8 +761,8 @@ Il peut agir de même si les prestations attendues de la part du ou de la béné
 Art. 50
 Information
 1
-Le service compétent de la Direction de l'économie publique veille à informer
-le public comme il convient sur le domaine de la pêche.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement veille à informer le public comme il convient sur le domaine de la
+pêche. *
 2
 
 Il coordonne cette information avec celle de tiers.
@@ -788,8 +786,8 @@ a*
 les gardes-pêche cantonaux et les surveillants et surveillantes volontaires
 de la pêche et, de manière subsidiaire,
 b * les autres organes de police du canton et des communes.
-c* …
-d* …
+c–d *
+…
 2
 Les organes de surveillance se remplacent mutuellement lorsque la tâche le
 permet ou que la situation l'exige. *
@@ -818,8 +816,7 @@ Ancien alinéa 2
 Art. 54
 Garde-pêche
 1
-Le service compétent de la Direction de l'économie publique nomme les
-garde-pêche cantonaux et les surveillants et les surveillantes volontaires.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement nomme les garde-pêche cantonaux et les surveillants et les surveillantes volontaires. *
 2
 
 Les garde-pêche cantonaux ont notamment les responsabilités suivantes:
@@ -832,15 +829,15 @@ diriger les arrondissements de surveillance;
 exploiter les installations cantonales de pisciculture, et
 surveiller la pêche professionnelle et la pêche à la ligne.
 3
-Le service compétent de la Direction de l'économie publique fait appel à des
-surveillants et à des surveillantes volontaires pour aider les organes cantonaux
-de surveillance.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement fait appel à des surveillants et à des surveillantes volontaires pour
+aider les organes cantonaux de surveillance. *
 Art. 55
 Commission de la pêche
 1
-La Direction de l'économie publique nomme une Commission de la pêche
-dont la durée de fonction est de quatre ans; elle est composée de neuf
-membres qui conseillent les autorités chargées de la pêche.
+La Direction de l’économie, de l’énergie et de l’environnement nomme une
+Commission de la pêche dont la durée de fonction est de quatre ans; elle est
+composée de neuf membres qui conseillent les autorités chargées de la
+pêche. *
 2
 
 La science piscicole et les organisations cantonales de pêche à la ligne et de
@@ -866,6 +863,10 @@ de la diminution de la capacité du rendement piscicole des eaux affectées,
 des dépenses à engager pour rétablir l'état d'origine, et
 des inconvénients occasionnés par le dommage.
 
+923.11
+
+16
+
 Art. 57
 Coûts des mesures préventives
 1
@@ -873,11 +874,6 @@ Les coûts des mesures préventives que les autorités ou les tiers compétents
 prennent pour éviter un effet préjudiciable imminent, ainsi que pour le constater
 et l'éliminer, peuvent être mis à la charge de la personne qui serait responsable
 à l'apparition du dommage.
-
-923.11
-
-16
-
 Art. 58
 Droit découlant du contrat d'affermage
 1
@@ -885,8 +881,8 @@ Les fermiers et fermières d'eaux cantonales sont habilités à demander euxmêm
 Art. 59
 Litiges
 1
-Le service compétent de la Direction de l'économie publique fait valoir ses
-prétentions contre la personne responsable au moyen d'une décision.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement fait valoir ses prétentions contre la personne responsable au moyen
+d'une décision. *
 2
 
 Le Tribunal administratif connaît des actions portant sur des prétentions de
@@ -906,10 +902,7 @@ b
 c
 d
 
-e
-f*
-g
-h
+e*
 
 aura exercé la pêche sans autorisation;
 aura fait sans autorisation un acte nécessitant une autorisation, ou aura
@@ -922,22 +915,24 @@ de pêcher, les devoirs de précaution, les engins de pêche et accessoires,
 les modes de capture, les longueurs minimales, la pêche des poissons
 géniteurs, la pêche des poissons servant d'appâts et des organismes servant de pâture, les concours de pêche, ainsi que les prescriptions de protection et d'exploitation;
 aura entravé ou empêché, sans l'autorisation du service compétent de la
-Direction de l'économie publique, le passage sur les rives soumises au
-droit de pêche cantonal;
-n’aura pas respecté l’obligation d’établir et d’envoyer la statistique de la
-pêche ou qui possède plus qu’un exemplaire de statistique de la pêche
-quant à sa patente;
-n'aura pas respecté les prescriptions limitant la pratique d'activités sportives;
-ne se sera pas conformée à une ordonnance exécutoire à elle adressée
-qui faisait référence aux prescriptions pénales du présent article, ou
+Direction de l’économie, de l’énergie et de l’environnement, le passage
+sur les rives soumises au droit de pêche cantonal;
 
 17
 
 923.11
 
-i*
+f*
 
-aura fourni des indications fausses ou trompeuses lors de l’achat de patentes.
+n’aura pas respecté l’obligation d’établir et d’envoyer la statistique de la
+pêche ou qui possède plus qu’un exemplaire de statistique de la pêche
+quant à sa patente;
+g
+n'aura pas respecté les prescriptions limitant la pratique d'activités sportives;
+h
+ne se sera pas conformée à une ordonnance exécutoire à elle adressée
+qui faisait référence aux prescriptions pénales du présent article, ou
+i * aura fourni des indications fausses ou trompeuses lors de l’achat de patentes.
 2
 La tentative et la complicité sont punissables.
 Art. 61
@@ -951,8 +946,7 @@ Poursuite pénale
 La poursuite pénale incombe aux autorités de poursuite pénale ordinaires.
 2
 
-Le service compétent de la Direction de l'économie publique peut exercer les
-droits de partie dans la procédure pénale.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut exercer les droits de partie dans la procédure pénale. *
 Art. 63
 Infractions dans la gestion
 1
@@ -969,26 +963,26 @@ pendant une période allant jusqu'à cinq ans.
 Art. 65 *
 Mesure administrative
 1
-Le service compétent de la Direction de l’économie publique peut refuser l’octroi de la patente ou retirer une patente déjà octroyée si une personne a enfreint gravement ou à plusieurs reprises les prescriptions sur la pêche ou si elle
-a fourni des indications fausses ou trompeuses lors de l’achat de la patente.
-Art. 66
-Communication
-1
-Les autorités de justice pénale communiquent immédiatement au service
-compétent de la Direction de l'économie publique tous les jugements rendus en
-vertu de la législation sur la pêche.
-2
-
-Le service compétent de la Direction de l'économie publique fournit sur demande aux services chargés de l'octroi des patentes des renseignements sur
-les jugements communiqués.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut refuser l’octroi de la patente ou retirer une patente déjà octroyée si une personne a enfreint gravement ou à plusieurs reprises les prescriptions sur la pêche ou si elle a fourni des indications fausses ou trompeuses
+lors de l’achat de la patente. *
 
 923.11
 
 18
 
+Art. 66
+Communication
+1
+Les autorités de justice pénale communiquent immédiatement au service
+compétent de la Direction de l’économie, de l’énergie et de l’environnement
+tous les jugements rendus en vertu de la législation sur la pêche. *
+2
+
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement fournit sur demande aux services chargés de l'octroi des patentes
+des renseignements sur les jugements communiqués. *
 3
 
-Il peut communiquer à tous les services compétents pour délivrer des patentes de pêche à la ligne les jugements qui peuvent justifier le refus de la patente.
+Il peut communiquer à tous les services compétents pour délivrer des patentes de pêche à la ligne les jugements qui peuvent justifier le refus de la patente. *
 4
 
 Tous les jugements communiqués sont détruits au plus tard dix ans après réception.
@@ -997,17 +991,17 @@ Tous les jugements communiqués sont détruits au plus tard dix ans après réce
 Art. 67
 Exécution
 1
-Sauf disposition contraire de la présente loi, l'exécution des prescriptions fédérales et cantonales de la législation sur la pêche incombe au service compétent de la Direction de l'économie publique.
+Sauf disposition contraire de la présente loi, l'exécution des prescriptions fédérales et cantonales de la législation sur la pêche incombe au service compétent de la Direction de l’économie, de l’énergie et de l’environnement. *
 2
 
-Le service compétent de la Direction de l'économie publique peut recourir
-contractuellement à des tiers pour accomplir ses tâches, notamment pour la
-délivrance des patentes ainsi que pour les mesures ayant trait à la régénération et à l’exploitation. *
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut recourir contractuellement à des tiers pour accomplir ses
+tâches, notamment pour la délivrance des patentes ainsi que pour les mesures
+ayant trait à la régénération et à l’exploitation. *
 3
 
 La conclusion de contrats concernant la pêche dans les eaux intercantonales
 incombe au Conseil-exécutif. Il peut en confier la compétence à la Direction de
-l'économie publique.
+l’économie, de l’énergie et de l’environnement. *
 Art. 68
 Ordonnance d'exécution
 1
@@ -1018,10 +1012,6 @@ a
 b
 c
 d
-e
-f
-
-1)
 
 Il édicte des dispositions d'exécution concernant notamment
 la prévention des atteintes pendant la période de protection;
@@ -1029,19 +1019,18 @@ la limitation de la pratique d'activités sportives sur les plans et cours
 d'eau;
 les limitations temporaires générales de l'exercice de la pêche;
 l'octroi de subventions;
-les limitations de capture et d'exploitation ainsi que les interdictions de pêcher aux fins de protéger les espèces et les races menacées, ainsi que
-leurs biotopes;
-la préparation et la réalisation de mesures concernant de nouvelles installations conformément à l'article 9, 1 er alinéa de la loi fédérale sur la
-pêche1), ainsi que de mesures d'amélioration et de reconstitution;
-
-RS 923.0
 
 19
 
 923.11
 
-g
+e
 
+les limitations de capture et d'exploitation ainsi que les interdictions de pêcher aux fins de protéger les espèces et les races menacées, ainsi que
+leurs biotopes;
+f * la préparation et la réalisation de mesures concernant de nouvelles installations conformément à l'article 9, 1er alinéa de la loi fédérale du 21 juin
+1991 sur la pêche (LFSP)1), ainsi que de mesures d'amélioration et de reconstitution;
+g
 les engins et les modes de pêche, y compris les principes fixant le
 nombre d'engins de pêche pouvant être utilisés pour la pêche professionnelle;
 h
@@ -1070,37 +1059,37 @@ t * les modalités de délivrance des patentes, ainsi que
 u * la fourniture d'une preuve du travail de protection effectué et le montant
 de la contribution aux mesures de protection.
 3
-Il peut déléguer ses compétences selon le 2 e alinéa, lettres e à u à la Direction de l'économie publique. *
+Il peut déléguer ses compétences selon le 2 e alinéa, lettres e à u à la Direction de l’économie, de l’énergie et de l’environnement. *
 Art. 69
 Voies de droit
 1
 Les décisions rendues en vertu de la législation sur la pêche par le service
-compétent de la Direction de l'économie publique sont susceptibles de recours
-auprès de la Direction de l'économie publique. *
+compétent de la Direction de l’économie, de l’énergie et de l’environnement
+sont susceptibles de recours auprès de la Direction de l’économie, de l’énergie
+et de l’environnement. *
 2
 
+1)
+
 …*
+RS 923.0
+
+923.11
+
+20
 
 3
 
 Pour le surplus, les prescriptions de la loi du 23 mai 1989 sur la procédure et
 la juridiction administratives (LPJA)1) sont applicables. *
 
-1)
-
-RSB 155.21
-
-923.11
-
-20
-
 9 Dispositions transitoires et finales
 Art. 70
-Prescriptions limitant la pratique d'activités sportives1)
+Prescriptions limitant la pratique d'activités sportives2)
 1
 Tant que la protection nécessaire n'est pas réglée dans des conventions déclarées obligatoires au sens de l'article 14, 2 e alinéa, le Conseil-exécutif peut
 édicter les limitations indispensables par voie d'ordonnance, après consultation
-des milieux concernés.2)
+des milieux concernés.3)
 Art. 71
 Droit applicable
 1
@@ -1115,9 +1104,9 @@ Les textes législatifs suivants sont modifiés:
 2.
 3.
 
-Loi du 3 décembre 1950 sur l'utilisation des eaux3):
-Loi du 9 avril 1967 sur la chasse et sur la protection du gibier et des oiseaux4):
-Loi du 15 septembre 1992 sur la protection de la nature 5):
+Loi du 3 décembre 1950 sur l'utilisation des eaux4):
+Loi du 9 avril 1967 sur la chasse et sur la protection du gibier et des oiseaux5):
+Loi du 15 septembre 1992 sur la protection de la nature 6):
 
 Art. 73
 Abrogation de textes législatifs
@@ -1127,25 +1116,22 @@ Les textes législatifs suivants sont abrogés:
 2.
 3.
 
+1)
+2)
+
+3)
+
+4)
+5)
+
+6)
+
 loi du 4 décembre 1960 sur la pêche,
 loi du 14 décembre 1865 sur la liquidation et le rachat des droits de
 pêche,
 décret du 13 novembre 1991 sur les émoluments de la pêche.
 
-Art. 74
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi.
-
-1)
-
-2)
-
-3)
-4)
-
-5)
-
+RSB 155.21
 Rectifié
 par
 la
@@ -1165,9 +1151,16 @@ Abrogée par L du 25. 3. 2002 sur la chasse et la protection de la faune sauvage
 RSB 426.11
 
 21
-Berne, le 21 juin 1995
 
 923.11
+
+Art. 74
+Entrée en vigueur
+1
+Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi.
+
+Berne, le 21 juin 1995
+
 Au nom du Grand Conseil,
 le président: Emmenegger
 le chancelier: Nuspliger
@@ -1412,6 +1405,39 @@ Décision
 06.06.2018
 06.06.2018
 06.06.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 923.11
 Entrée en vigueur
@@ -1426,6 +1452,39 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -1444,6 +1503,39 @@ Art. 68 al. 2, s
 Art. 68 al. 2, t
 Art. 68 al. 2, u
 Art. 68 al. 3
+Art. 4 al. 2
+Art. 6 al. 1
+Art. 7 al. 2
+Art. 8 al. 2
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 11 al. 1
+Art. 13 al. 2
+Art. 17 al. 2
+Art. 19 al. 1
+Art. 21 al. 1
+Art. 21 al. 3
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 32 al. 1
+Art. 35 al. 1
+Art. 45 al. 2
+Art. 47 al. 1
+Art. 49 al. 1
+Art. 50 al. 1
+Art. 54 al. 1
+Art. 54 al. 3
+Art. 55 al. 1
+Art. 59 al. 1
+Art. 60 al. 1, e
+Art. 62 al. 2
+Art. 65 al. 1
+Art. 66 al. 1
+Art. 66 al. 2
+Art. 66 al. 3
 
 modifié
 modifié
@@ -1456,6 +1548,39 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 18-091
 18-091
@@ -1468,10 +1593,88 @@ modifié
 18-091
 18-091
 18-091
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 923.11
+Décision
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 24
+Entrée en vigueur
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 68 al. 2, f
+Art. 68 al. 3
+Art. 69 al. 1
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+
+25
+
+923.11
 
 Tableau des modifications par disposition
 Elément
@@ -1479,14 +1682,33 @@ Elément
 Décision
 
 Texte législatif
+Art. 4 al. 2
+Art. 6 al. 1
+Art. 7 al. 2
+Art. 8 al. 2
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 11 al. 1
+Art. 13 al. 2
 Art. 17 al. 2
+Art. 17 al. 2
+Art. 19 al. 1
+Art. 21 al. 1
+Art. 21 al. 3
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
 Titre 3
 Art. 31
 Art. 31 al. 3
 Art. 32
+Art. 32 al. 1
 Art. 33 al. 1
 Art. 34
 Art. 34 al. 4
+Art. 35 al. 1
 Art. 36
 Art. 37 al. 2
 Art. 38 al. 1
@@ -1500,35 +1722,35 @@ Art. 38 al. 2
 Art. 38 al. 2
 Art. 38 al. 2
 Art. 38 al. 3
-Art. 38 al. 3, a
-Art. 38 al. 3, b
-Art. 38 al. 3, c
-Art. 38 al. 3, d
-Art. 38 al. 3, e
-Art. 38 al. 3a
-Art. 38 al. 4
-Art. 40
-Art. 43a
-Art. 46 al. 1, c
-Art. 52 al. 1, a
-Art. 52 al. 1, b
-Art. 52 al. 1, c
-Art. 52 al. 1, d
-Art. 52 al. 2
-Art. 60 al. 1
-Art. 60 al. 1, f
-Art. 60 al. 1, i
-Art. 65
 
 21.06.1995
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 20.11.2008
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 06.06.2018
 20.11.2008
 20.11.2008
 20.11.2008
+17.02.2021
 20.11.2008
 06.06.2018
 06.06.2018
+17.02.2021
 20.11.2008
 06.06.2018
 20.11.2008
@@ -1541,37 +1763,37 @@ Art. 65
 25.03.2002
 20.11.2008
 06.06.2018
-20.11.2008
-06.06.2018
-06.06.2018
-06.06.2018
-06.06.2018
-06.06.2018
-06.06.2018
-20.11.2008
-20.11.2008
-06.06.2018
-20.11.2008
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-25.03.2002
-14.12.2004
-20.11.2008
-20.11.2008
 20.11.2008
 
 Entrée en vigueur
 01.01.1996
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.11.2009
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2020
 01.11.2009
 01.11.2009
 01.11.2009
+01.04.2021
 01.11.2009
 01.01.2020
 01.01.2020
+01.04.2021
 01.11.2009
 01.01.2020
 01.11.2009
@@ -1584,25 +1806,6 @@ Entrée en vigueur
 01.05.2003
 01.11.2009
 01.01.2020
-01.11.2009
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.11.2009
-01.11.2009
-01.01.2020
-01.11.2009
-01.05.2003
-01.05.2003
-01.05.2003
-01.05.2003
-01.05.2003
-01.01.2007
-01.11.2009
-01.11.2009
 01.11.2009
 
 Modification
@@ -1612,10 +1815,28 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 introduit
 modifié
 modifié
+modifié
 titre modifié
 introduit
 modifié
@@ -1631,35 +1852,36 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-introduit
 modifié
 
 95-110
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 09-100
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 18-091
 09-100
 09-100
 09-100
+21-017
 09-100
 18-091
 18-091
+21-017
 09-100
 18-091
 09-100
@@ -1672,28 +1894,247 @@ modifié
 02-68, 03-33
 09-100
 18-091
-09-100
-18-091
-18-091
-18-091
-18-091
-18-091
-18-091
-09-100
-09-100
-18-091
-09-100
-02-68, 03-33
-02-68, 03-33
-02-68, 03-33
-02-68, 03-33
-02-68, 03-33
-06-129
-09-100
-09-100
 09-100
 
-25
+923.11
+
+26
+
+Elément
+
+Décision
+
+Art. 38 al. 3, a
+Art. 38 al. 3, b
+Art. 38 al. 3, c
+Art. 38 al. 3, d
+Art. 38 al. 3, e
+Art. 38 al. 3a
+Art. 38 al. 4
+Art. 40
+Art. 43a
+Art. 45 al. 2
+Art. 46 al. 1, c
+Art. 47 al. 1
+Art. 49 al. 1
+Art. 50 al. 1
+Art. 52 al. 1, a
+Art. 52 al. 1, b
+Art. 52 al. 1, c
+Art. 52 al. 1, d
+Art. 52 al. 2
+Art. 54 al. 1
+Art. 54 al. 3
+Art. 55 al. 1
+Art. 59 al. 1
+Art. 60 al. 1
+Art. 60 al. 1, e
+Art. 60 al. 1, f
+Art. 60 al. 1, i
+Art. 62 al. 2
+Art. 65
+Art. 65 al. 1
+Art. 66 al. 1
+Art. 66 al. 2
+Art. 66 al. 3
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 67 al. 2
+Art. 67 al. 3
+Art. 68 al. 2, f
+Art. 68 al. 2, p
+Art. 68 al. 2, s
+Art. 68 al. 2, t
+Art. 68 al. 2, t
+Art. 68 al. 2, u
+Art. 68 al. 3
+
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+06.06.2018
+20.11.2008
+20.11.2008
+06.06.2018
+17.02.2021
+20.11.2008
+17.02.2021
+17.02.2021
+17.02.2021
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+25.03.2002
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+14.12.2004
+17.02.2021
+20.11.2008
+20.11.2008
+17.02.2021
+20.11.2008
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+20.11.2008
+17.02.2021
+17.02.2021
+17.02.2021
+20.11.2008
+06.06.2018
+20.11.2008
+06.06.2018
+06.06.2018
+20.11.2008
+
+Entrée en vigueur
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.11.2009
+01.11.2009
+01.01.2020
+01.04.2021
+01.11.2009
+01.04.2021
+01.04.2021
+01.04.2021
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.01.2007
+01.04.2021
+01.11.2009
+01.11.2009
+01.04.2021
+01.11.2009
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.11.2009
+01.04.2021
+01.04.2021
+01.04.2021
+01.11.2009
+01.01.2020
+01.11.2009
+01.01.2020
+01.01.2020
+01.11.2009
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+
+18-091
+18-091
+18-091
+18-091
+18-091
+18-091
+09-100
+09-100
+18-091
+21-017
+09-100
+21-017
+21-017
+21-017
+02-68, 03-33
+02-68, 03-33
+02-68, 03-33
+02-68, 03-33
+02-68, 03-33
+21-017
+21-017
+21-017
+21-017
+06-129
+21-017
+09-100
+09-100
+21-017
+09-100
+21-017
+21-017
+21-017
+21-017
+21-017
+09-100
+21-017
+21-017
+21-017
+09-100
+18-091
+09-100
+18-091
+18-091
+09-100
+
+27
 
 923.11
 
@@ -1701,40 +2142,25 @@ Elément
 
 Décision
 
-Art. 67 al. 2
-Art. 68 al. 2, p
-Art. 68 al. 2, s
-Art. 68 al. 2, t
-Art. 68 al. 2, t
-Art. 68 al. 2, u
 Art. 68 al. 3
 Art. 68 al. 3
+Art. 69 al. 1
 Art. 69 al. 1
 Art. 69 al. 2
 Art. 69 al. 3
 
-20.11.2008
-20.11.2008
 06.06.2018
+17.02.2021
 20.11.2008
-06.06.2018
-06.06.2018
-20.11.2008
-06.06.2018
-20.11.2008
+17.02.2021
 10.04.2008
 10.04.2008
 
 Entrée en vigueur
-01.11.2009
-01.11.2009
 01.01.2020
+01.04.2021
 01.11.2009
-01.01.2020
-01.01.2020
-01.11.2009
-01.01.2020
-01.11.2009
+01.04.2021
 01.01.2009
 01.01.2009
 
@@ -1745,23 +2171,13 @@ Référence ROB
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-modifié
-modifié
 modifié
 abrogé
 modifié
 
-09-100
-09-100
 18-091
+21-017
 09-100
-18-091
-18-091
-09-100
-18-091
-09-100
+21-017
 08-109
 08-109
