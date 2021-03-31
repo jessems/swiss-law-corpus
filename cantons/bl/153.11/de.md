@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192574/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200836/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. Januar 2021)
+Vom 4. Januar 2000 (Stand 1. April 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 19971) über die
@@ -83,7 +83,7 @@ Gleitzeitmodell
 1
 Die tägliche Arbeitszeit kann von den Mitarbeiterinnen und Mitarbeitern unter
 Berücksichtigung der betrieblichen Anforderungen zwischen 06.00 Uhr und
-20.00 Uhr erbracht werden.
+00.00 Uhr erbracht werden, wobei kein Anspruch auf Nachtzulagen entsteht. *
 2
 Grundsätzlich sind Ansprechzeiten von 08.00 Uhr bis 12.00 Uhr und von
 13.30 Uhr bis 17.00 Uhr zu gewährleisten.
@@ -91,8 +91,7 @@ Grundsätzlich sind Ansprechzeiten von 08.00 Uhr bis 12.00 Uhr und von
 Aufgrund betrieblicher Anforderungen können andere Ansprechzeiten oder
 einzelne feste Arbeitseinsätze angeordnet werden.
 4
-Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das
-Arbeitsende gemäss Abs. 1 auf 22.00 Uhr verschieben, wobei aber kein Anspruch auf eine Nachtzulage entsteht.
+…*
 § 6*
 Telearbeit
 1
@@ -103,6 +102,9 @@ vom ordentlichen dienstlichen Arbeitsplatz in der kantonalen Verwaltung ausgefü
 Kommunikationstechnik unterstützt.
 3
 Nicht als Telearbeit gelten der gelegentliche Fernzugriff auf die Informatiksysteme und das Datennetz der Kantonsverwaltung sowie Tätigkeiten, die sporadisch räumlich entfernt vom ordentlichen dienstlichen Arbeitsplatz in der kantonalen Verwaltung ausgeführt werden.
+4
+Es besteht kein Rechtsanspruch auf Telearbeit noch kann diese angeordnet
+werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -110,16 +112,14 @@ GS 33.1033
 153.11
 
 3
-4
-
-Es besteht kein Rechtsanspruch auf Telearbeit noch kann diese angeordnet
-werden.
 5
+
 Die Anstellungsbehörde entscheidet über den Antrag auf Telearbeit.
-6
 Die Telearbeitenden haben dafür Gewähr zu bieten, dass auch am Telearbeitsplatz das Dienstgeheimnis sowie die datenschutzrechtlichen Bestimmungen jederzeit eingehalten werden.
 7
 Das Nähere regelt das Personalamt in einer Richtlinie.
+6
+
 § 6a *
 
 …
@@ -157,16 +157,16 @@ Die Anstellungsbehörden stellen dem Personalamt die kommentierten Angaben aus i
 Ampelsteuerung
 1
 Während des Jahres erfolgt die Bewirtschaftung des Zeitkontos mit dem System der Ampelsteuerung.
+2
+Das Nähere regelt das Personalamt in einer Richtlinie.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
 
-153.11
-
 4
-2
 
-Das Nähere regelt das Personalamt in einer Richtlinie.
+153.11
 
 § 7c *
 Kompensation Zeitsaldo
@@ -184,8 +184,8 @@ Mitarbeiterinnen und Mitarbeiter haben grundsätzlich Anspruch auf die 5Tage-Woc
 2
 Die wöchentliche Arbeitszeit wird in der Regel von Montag bis Freitag erbracht.
 3
-Mitarbeiterinnen und Mitarbeiter, die im Gleitzeitmodell beschäftigt sind, können ihre Arbeit auch an Samstagen erbringen, sofern es die betrieblichen Anforderungen zulassen. Nicht angeordnete Samstagsarbeit berechtigt nicht zu
-Zulagen. *
+Mitarbeiterinnen und Mitarbeiter, die im Gleitzeitmodell beschäftigt sind, können ihre Arbeit auch an Samstagen sowie, in Absprache mit der bzw. dem Vorgesetzten, an Sonntagen und Feiertagen erbringen, sofern es die betrieblichen
+Anforderungen zulassen. Nicht angeordnete Samstags-, Sonntags- und Feiertagsarbeit berechtigt nicht zu Zulagen. *
 4
 In Organisationseinheiten mit notwendiger Betriebsbereitschaft an Samstagen, Sonntagen und gesetzlichen Feiertagen gelten auch diese als Arbeitstage.
 5
@@ -209,6 +209,7 @@ Die tägliche Höchstarbeitszeit, inklusive angeordneter Überzeit, beträgt
 12 Stunden.
 2
 Sie darf nur in Ausnahmefällen bzw. Notfällen überschritten werden.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -406,12 +407,10 @@ Eintragungen
 1
 Auf dem Zeiterfassungsbogen oder mittels Zeiterfassungsgerät sind folgende
 Eintragungen vorzunehmen:
-a.
-Arbeitsbeginn jeweils am Vormittag und am Nachmittag;
-b.
-Arbeitsende jeweils am Vormittag und am Nachmittag;
-c.
-jede an die Sollarbeitszeit anzurechnende Abwesenheit mit Begründung.
+a. * Arbeitsbeginn;
+b. * Arbeitsende;
+c. * jede an die Sollarbeitszeit anzurechnende Abwesenheit mit Begründung;
+d. * jede unbezahlte Pause.
 2
 Im Zeiterfassungsbogen erfolgt die Eintragung in Zehntelstunden. Bei der
 elektronischen Erfassung werden Minuten erfasst.
@@ -1561,6 +1560,76 @@ aufgehoben
 
 GS 2020.108
 
+08.12.2020
+
+01.04.2021
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2021.034
+
+08.12.2020
+
+01.04.2021
+
+§ 5 Abs. 4
+
+aufgehoben
+
+GS 2021.034
+
+08.12.2020
+
+01.04.2021
+
+§ 8 Abs. 3
+
+geändert
+
+GS 2021.034
+
+08.12.2020
+
+01.04.2021
+
+§ 23 Abs. 1, lit. a.
+
+geändert
+
+GS 2021.034
+
+08.12.2020
+
+01.04.2021
+
+§ 23 Abs. 1, lit. b.
+
+geändert
+
+GS 2021.034
+
+08.12.2020
+
+01.04.2021
+
+§ 23 Abs. 1, lit. c.
+
+geändert
+
+GS 2021.034
+
+08.12.2020
+
+01.04.2021
+
+§ 23 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2021.034
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -1659,6 +1728,26 @@ GS 37.1039
 totalrevidiert
 
 GS 37.1039
+
+§ 5 Abs. 1
+
+08.12.2020
+
+01.04.2021
+
+geändert
+
+GS 2021.034
+
+§ 5 Abs. 4
+
+08.12.2020
+
+01.04.2021
+
+aufgehoben
+
+GS 2021.034
 
 §6
 
@@ -1820,6 +1909,16 @@ geändert
 
 GS 37.1039
 
+§ 8 Abs. 3
+
+08.12.2020
+
+01.04.2021
+
+geändert
+
+GS 2021.034
+
 § 9 Abs. 1
 
 10.07.2001
@@ -1930,6 +2029,23 @@ eingefügt
 
 GS 2016.062
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 17 Abs. 2
 
 18.09.2012
@@ -1959,23 +2075,6 @@ GS 37.1039
 aufgehoben
 
 GS 37.1039
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-18
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18
 
@@ -2056,6 +2155,46 @@ GS 37.1039
 geändert
 
 GS 37.1039
+
+§ 23 Abs. 1, lit. a.
+
+08.12.2020
+
+01.04.2021
+
+geändert
+
+GS 2021.034
+
+§ 23 Abs. 1, lit. b.
+
+08.12.2020
+
+01.04.2021
+
+geändert
+
+GS 2021.034
+
+§ 23 Abs. 1, lit. c.
+
+08.12.2020
+
+01.04.2021
+
+geändert
+
+GS 2021.034
+
+§ 23 Abs. 1, lit. d.
+
+08.12.2020
+
+01.04.2021
+
+eingefügt
+
+GS 2021.034
 
 § 25
 
@@ -2317,6 +2456,23 @@ geändert
 
 GS 37.1039
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 33 Abs. 6
 
 04.11.2008
@@ -2386,23 +2542,6 @@ GS 37.1039
 eingefügt
 
 GS 2015.093
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 36 Abs. 1
 
