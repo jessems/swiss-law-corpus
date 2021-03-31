@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.126.1"
 title: "Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den Erwerb von Grundstücken durch Personen im Ausland"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121374/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200824/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21937"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz vom 16. Dezember 1983 über den
 Erwerb von Grundstücken durch Personen im Ausland (EG BewG)
-vom 25.09.1988 (Stand 01.01.2010)
+vom 25.09.1988 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 36 des Bundesgesetzes vom 16. Dezember 1983 über den
-Erwerb von Grundstücken durch Personen im Ausland (BewG) 1),
+Erwerb von Grundstücken durch Personen im Ausland (BewG)1),
 auf Antrag des Regierungsrats,
 beschliesst:
 
@@ -32,12 +32,12 @@ Sinn von Artikel 15 Absatz 1 Buchstabe a BewG2). *
 2
 
 Bei Kompetenzkonflikten zwischen Regierungsstatthaltern entscheidet die
-Volkswirtschaftsdirektion. *
+Wirtschafts-, Energie- und Umweltdirektion. *
 Art. 2
 Beschwerdeberechtigte Behörde
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion ist beschwerdeberechtigte
-Behörde im Sinn von Artikel 15 Absatz 1 Buchstabe b BewG 3). *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion ist beschwerdeberechtigte Behörde im Sinn von Artikel 15 Absatz 1 Buchstabe b
+BewG3). *
 Art. 3
 Beschwerdeinstanz
 1
@@ -45,13 +45,9 @@ Das Verwaltungsgericht ist einzige Beschwerdeinstanz im Sinn von Artikel 15
 Absatz 1 Buchstabe c BewG4). *
 2
 
-…*
-
-3
-
-Für das Beschwerdeverfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetzes5) massgebend, soweit das Bundesrecht keine Regelung
-enthält. *
 1)
+
+…*
 
 SR 211.412.41
 SR 211.412.41
@@ -59,8 +55,6 @@ SR 211.412.41
 SR 211.412.41
 4)
 SR 211.412.41
-5)
-BSG 155.21
 * Änderungstabellen am Schluss des Erlasses
 1988 d 226 | f 231
 2)
@@ -69,6 +63,10 @@ BSG 155.21
 
 2
 
+3
+
+Für das Beschwerdeverfahren sind die Bestimmungen des Verwaltungsrechtspflegegesetzes1) massgebend, soweit das Bundesrecht keine Regelung
+enthält. *
 Art. 4
 Aufsicht
 1
@@ -97,29 +95,24 @@ Kontingents bewilligt werden (Art. 9 Abs. 2 BewG).
 Art. 7
 Fremdenverkehrsgemeinden
 1
-Die Volkswirtschaftsdirektion bestimmt auf Antrag des Gemeinderats kantonal
-letztinstanzlich die Fremdenverkehrsgemeinden im Sinn von Artikel 9 Absatz 3
-BewG4). *
+Die Wirtschafts-, Energie- und Umweltdirektion bestimmt auf Antrag des
+Gemeinderats kantonal letztinstanzlich die Fremdenverkehrsgemeinden im
+Sinn von Artikel 9 Absatz 3 BewG4). *
 2
 
-Sie hört die Bau-, Verkehrs- und Energiedirektion an und holt die Genehmigung des Bundesrats ein. *
+Sie hört die Bau- und Verkehrsdirektion an und holt die Genehmigung des
+Bundesrats ein. *
 Art. 8
 Veröffentlichung
 1
 Die Liste der Fremdenverkehrsgemeinden wird in die Gesetzessammlung
 aufgenommen.
-2
-
-Sie wird zusätzlich einmal jährlich im Kantonalen Amtsblatt veröffentlicht.
-
-3
-
-Die gesperrten Gemeinden werden besonders gekennzeichnet.
-
+1)
 2)
 3)
 4)
 
+BSG 155.21
 SR 211.412.41
 SR 211.412.41
 SR 211.412.41
@@ -128,13 +121,22 @@ SR 211.412.41
 
 215.126.1
 
+2
+
+Sie wird zusätzlich einmal jährlich im Kantonalen Amtsblatt veröffentlicht. *
+
+3
+
+Die gesperrten Gemeinden werden besonders gekennzeichnet.
+
 Art. 9
 Einschränkungen nach Gemeinderecht
 1
 Die Fremdenverkehrsgemeinden können durch Beschluss der Stimmberechtigten die in Artikel 13 Absatz 1 BewG 1) festgehaltenen Einschränkungen einführen, namentlich eine befristete Bewilligungssperre für den Erwerb von Ferienwohnungen und Wohneinheiten in einem Apparthotel beschliessen.
 2
 
-Die Beschlüsse der Stimmberechtigten sind der zuständigen Stelle der Volkswirtschaftsdirektion mitzuteilen. *
+Die Beschlüsse der Stimmberechtigten sind der zuständigen Stelle der
+Wirtschafts-, Energie- und Umweltdirektion mitzuteilen. *
 3
 
 Für den Erwerb von Ferienwohnungen sowie von Wohneinheiten in Apparthotels gilt eine vorsorgliche Bewilligungssperre, solange
@@ -155,8 +157,8 @@ Es besteht kein Rechtsanspruch auf eine Zuteilung aus dem kantonalen Kontingent;
 Art. 11
 Kontingentszuteilung
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion ist für die Zuteilung des
-kantonalen Kontingents zuständig. *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion ist für
+die Zuteilung des kantonalen Kontingents zuständig. *
 2
 
 Das Jahreskontingent darf bis Mitte des laufenden Jahrs höchstens zu 60
@@ -166,20 +168,13 @@ Prozent ausgeschöpft werden.
 a
 b
 
+1)
+2)
+
 Die Zuteilung des Kontingents im Einzelfall ist nur anfechtbar
 im Rahmen der Grundsatzbewilligung oder
 zusammen mit dem Entscheid des Regierungsstatthalters, wenn ein Gesuch für eine einzelne Bewilligung vorliegt.
 
-Art. 12
-Zuteilungskriterien
-1
-Bei der Zuteilung der Anzahl Einheiten aus dem kantonalen Kontingent sind
-folgende Grundsätze zu beachten:
-a
-1)
-2)
-
-die Finanzierung muss sichergestellt sein;
 SR 211.412.41
 SR 211.412.41
 
@@ -187,8 +182,15 @@ SR 211.412.41
 
 4
 
+Art. 12
+Zuteilungskriterien
+1
+Bei der Zuteilung der Anzahl Einheiten aus dem kantonalen Kontingent sind
+folgende Grundsätze zu beachten:
+a
 b
 
+die Finanzierung muss sichergestellt sein;
 in erster Linie sind Vorhaben zu begünstigen, die am besten für die regionale Förderung des Fremdenverkehrs geeignet sind;
 c
 Vorhaben im Zusammenhang mit der Erstellung, Erweiterung oder Erneuerung von Hotels geniessen gegenüber Projekten für die Erstellung
@@ -224,30 +226,32 @@ a
 b*
 
 bei der Gemeindebehörde am Ort der gelegenen Sache,
-bei der zuständigen Stelle der Volkswirtschaftsdirektion , sofern das
-kantonale Bewilligungskontingent beansprucht werden soll,
+bei der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion,
+sofern das kantonale Bewilligungskontingent beansprucht werden soll,
 c
 bei andern eidgenössischen und kantonalen Amtsstellen, sofern dies im
 BewG1) oder in der dazugehörigen Verordnung vorgeschrieben ist.
 3
 Er ist befugt, von weitern Amtsstellen Mitberichte einzuholen.
-Art. 15
-1
-Das Grundbuchamt überweist dem Regierungsstatthalter zuhanden des Bundesamtes für Justiz die Formulare gemäss der Verordnung über den Erwerb
-von Grundstücken durch Personen im Ausland (BewV). 2) *
-2
 
-Der Regierungsstatthalter meldet der zuständigen Stelle der Volkswirtschaftsdirektion bis Ende Januar die jährlichen statistischen Angaben. *
 1)
-2)
 
 SR 211.412.41
-SR 211.412.411
 
 5
 
 215.126.1
 
+Art. 15
+Statistik *
+1
+Das Grundbuchamt überweist dem Regierungsstatthalter zuhanden des Bundesamtes für Justiz die Formulare gemäss der eidgenössischen Verordnung
+vom 1. Oktober 1984 über den Erwerb von Grundstücken durch Personen im
+Ausland (BewV)1). *
+2
+
+Der Regierungsstatthalter meldet der zuständigen Stelle der Wirtschafts-,
+Energie- und Umweltdirektion bis Ende Januar die jährlichen statistischen Angaben. *
 Art. 16
 Vollzug
 1
@@ -272,9 +276,7 @@ a
 b
 
 c
-
-d
-
+1)
 2)
 
 Amtsbezirk Biel
@@ -286,6 +288,19 @@ Amtsbezirk Courtelary
 3. Tramelan¹
 Amtsbezirk Frutigen
 1. Adelboden
+SR 211.412.411
+1. 12. 1988
+
+215.126.1
+
+d
+
+e
+f
+g
+h
+i
+
 2. Aeschi bei Spiez
 3. * Frutigen
 4. Kandergrund¹
@@ -296,20 +311,6 @@ Amtsbezirk Interlaken
 2. * Bönigen
 3. * Brienz
 4. * Brienzwiler
-1. 12. 1988
-
-215.126.1
-
-e
-f
-g
-h
-i
-
-k
-
-l
-
 5. Därligen
 6. * Grindelwald
 7. * Gündlischwand
@@ -339,6 +340,20 @@ Amtsbezirk Oberhasli
 2. Guttannen¹
 3. Hasliberg
 4. * Innertkirchen
+
+6
+
+7
+
+k
+
+l
+
+m
+n
+o
+
+215.126.1
 5. Meiringen
 6. Schattenhalb¹
 Amtsbezirk Obersimmental
@@ -349,15 +364,6 @@ Amtsbezirk Obersimmental
 Amtsbezirk Saanen
 1. Gsteig
 2. Lauenen
-
-6
-
-7
-m
-n
-o
-
-215.126.1
 3. Saanen
 Amtsbezirk Schwarzenburg
 1. Guggisberg
@@ -635,6 +641,30 @@ Inkrafttreten
 01.01.2009
 24.08.2009
 
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
 Element
 Art. A1-1 Abs. 1,
 d, 7.
@@ -649,6 +679,17 @@ Art. 1 Abs. 2
 Art. 7 Abs. 1
 Art. A1-1 Abs. 1,
 d, 12.
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 8 Abs. 2
+Art. 9 Abs. 2
+Art. 11 Abs. 1
+Art. 14 Abs. 2, b
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 2
 
 Änderung
 eingefügt
@@ -678,6 +719,30 @@ eingefügt
 08-109
 09-74
 
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+
 215.126.1
 
 10
@@ -687,19 +752,30 @@ Element
 Erlass
 Art. 1 Abs. 1
 Art. 1 Abs. 2
+Art. 1 Abs. 2
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 3
 Art. 7 Abs. 1
+Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 2
+Art. 8 Abs. 2
+Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 11 Abs. 1
 Art. 11 Abs. 1
+Art. 11 Abs. 1
 Art. 14 Abs. 2, b
 Art. 14 Abs. 2, b
+Art. 14 Abs. 2, b
+Art. 15
 Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 2
 Art. 15 Abs. 2
 Art. 15 Abs. 2
 Art. A1-1 Abs. 1,
@@ -714,63 +790,75 @@ Art. A1-1 Abs. 1,
 d, 4.
 Art. A1-1 Abs. 1,
 d, 6.
-Art. A1-1 Abs. 1,
-d, 7.
-Art. A1-1 Abs. 1,
-d, 8.
-Art. A1-1 Abs. 1,
-d, 9.
-Art. A1-1 Abs. 1,
-d, 12.
-Art. A1-1 Abs. 1,
-d, 13
-Art. A1-1 Abs. 1,
-d, 14.
 
 Beschluss
 25.09.1988
 28.03.2006
 10.04.2008
+17.02.2021
 29.10.1997
+17.02.2021
 17.09.1992
 17.09.1992
 17.09.1992
 10.04.2008
+17.02.2021
 28.03.2006
+17.02.2021
+17.02.2021
 30.06.1993
 29.10.1997
+17.02.2021
 30.06.1993
 29.10.1997
+17.02.2021
 30.06.1993
 29.10.1997
+17.02.2021
+17.02.2021
 28.03.2006
+17.02.2021
 30.06.1993
 29.10.1997
+17.02.2021
 10.11.1998
 
 Inkrafttreten
 01.12.1988
 01.01.2010
 01.01.2009
+01.04.2021
 01.01.1998
+01.04.2021
 15.12.1992
 15.12.1992
 15.12.1992
 01.01.2009
+01.04.2021
 01.01.2010
+01.04.2021
+01.04.2021
 01.01.1993
 01.01.1998
+01.04.2021
 01.01.1993
 01.01.1998
+01.04.2021
 01.01.1993
 01.01.1998
+01.04.2021
+01.04.2021
 01.01.2010
+01.04.2021
 01.01.1993
 01.01.1998
+01.04.2021
 22.02.1999
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -788,27 +876,47 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
 1988 d 226 | f 231
 08-134
 08-109
+21-016
 97-94
+21-016
 1992 d 332 | f 346
 1992 d 332 | f 346
 1992 d 332 | f 346
 08-109
+21-016
 08-134
+21-016
+21-016
 1993 d 472 | f 494
 97-94
+21-016
 1993 d 472 | f 494
 97-94
+21-016
 1993 d 472 | f 494
 97-94
+21-016
+21-016
 08-134
+21-016
 1993 d 472 | f 494
 97-94
+21-016
 99-9
 
 30.04.2001
@@ -851,12 +959,46 @@ eingefügt
 
 98-1
 
+11
+Element
+Art. A1-1 Abs. 1,
+d, 7.
+Art. A1-1 Abs. 1,
+d, 8.
+Art. A1-1 Abs. 1,
+d, 9.
+Art. A1-1 Abs. 1,
+d, 12.
+Art. A1-1 Abs. 1,
+d, 13
+Art. A1-1 Abs. 1,
+d, 14.
+Art. A1-1 Abs. 1,
+d, 16.
+Art. A1-1 Abs. 1,
+d, 17.
+Art. A1-1 Abs. 1,
+d, 18.
+Art. A1-1 Abs. 1,
+d, 19.
+Art. A1-1 Abs. 1,
+h, 1.
+Art. A1-1 Abs. 1, i,
+4.
+Art. A1-1 Abs. 1,
+k, 4.
+
+215.126.1
+Beschluss
 29.04.2005
 
+Inkrafttreten
 25.07.2005
 
+Änderung
 eingefügt
 
+BAG-Fundstelle
 05-53
 
 07.11.2000
@@ -899,34 +1041,12 @@ eingefügt
 
 97-18
 
-11
-Element
-Art. A1-1 Abs. 1,
-d, 16.
-Art. A1-1 Abs. 1,
-d, 17.
-Art. A1-1 Abs. 1,
-d, 18.
-Art. A1-1 Abs. 1,
-d, 19.
-Art. A1-1 Abs. 1,
-h, 1.
-Art. A1-1 Abs. 1, i,
-4.
-Art. A1-1 Abs. 1,
-k, 4.
-
-215.126.1
-Beschluss
 28.02.2008
 
-Inkrafttreten
 28.04.2008
 
-Änderung
 eingefügt
 
-BAG-Fundstelle
 08-31
 
 07.11.2000
