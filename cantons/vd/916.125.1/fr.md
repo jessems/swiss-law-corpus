@@ -3,488 +3,1191 @@ jurisdiction: "VD"
 number: "916.125.1"
 title: "RÈGLEMENT sur la limitation de la production et le contrôle officiel de la vendange"
 lang: "fr"
-version: "2016-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/03b5177c-0d66-4461-a206-c26357d769f5/html"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/246981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21824"
-format: "portal-html"
+format: "pdf"
 ---
 
+Entrée en vigueur dès le 01.04.2021 (Actuelle)
+Document généré le : 11.10.2024
+
 RÈGLEMENT
-
-sur la limitation de la production et le contrôle officiel de la vendange
-
+916.125.1
+sur la limitation de la production et le contrôle officiel de la
+vendange
 (RLPV)
-
 du 16 juillet 1993
-
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu la loi fédérale sur l'agriculture du 3 octobre 1951[^1]
-
-vu l'ordonnance fédérale sur la viticulture et le placement des produits viticoles (statut du vin) du 23 décembre 1971[^2]
-
-vu la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels[^3] et son ordonnance d'exécution du 26 mai 1936[^4]
-
-vu l'arrêté fédéral sur la viticulture du 19 juin 1992 (AFVIT)
-
-vu la loi du 21 novembre 1973 sur la viticulture[^5]
-
-vu les préavis du Département de l'agriculture, de l'industrie et du commerce , et du Département de l'intérieur et de la santé publique
-
+vu la loi fédérale sur l'agriculture du 29 avril 1998 [A]
+vu l'ordonnance fédérale sur la viticulture et l'importation du vin du 14 novembre 2017 [B]
+vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels [C] et son
+ordonnance d'exécution du 16 décembre 2016 [D]
+vu la loi du 21 novembre 1973 sur la viticulture [E]
+vu les préavis du Département de l'économie de l'innovation et du sport
 arrête
+[A] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[B]
 
-# Titre I Limitation de la production
+Ordonnance fédérale du 14.11.2007 sur la viticulture et l’importation de vin (RS 916.140)
+[C] Loi fédérale du 20.06.2014 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[D] Ordonnance du 16.12.2016 sur les denrées alimentaires et les objets usuels (RS 817.02)
+[E] Loi du 21.11.1973 sur la viticulture (BLV 916.125)
 
-## Chapitre I Registre cantonal des vignes
+Titre I
 
-###### Art. 1 Définition[^6]
+Limitation de la production
 
-<sup>1</sup> Le registre cantonal des vignes donne l'état des parcelles viticoles de chaque propriétaire.
+Chapitre I
 
-<sup>2</sup> Il est établi par commune de situation et comprend un récapitulatif pour l'ensemble du canton.
+Registre cantonal des vignes
 
-<sup>3</sup> Il détermine l'attribution des quotas individuels de production (acquits).
+Art. 1
 
-###### Art. 2 Parcelles viticoles
+Définitions 10
 
-<sup>1</sup> Sont des parcelles viticoles :
+1 Le registre des vignes décrit les particularités des surfaces plantées en vigne ou en cours de
 
-- a. celles qui sont incluses dans la zone viticole délimitée par le cadastre viticole fédéral, inscrites en nature de vigne au registre foncier ;
-- b. celles qui sont identifiées comme vignes hors zone viticole, enregistrées et figurant spécialement sur les plans du cadastre viticole, et qui répondent aux critères suivants:
-  - plantées ou reconstituées après le levé du cadastre viticole, mais avant l'entrée en vigueur de l'interdiction de planter à l'extérieur de ce dernier ;
-  - reconstituées après remboursement des subsides de transformation ;
-  - provenant de la zone C, au sens des dispositions légales fédérales antérieures, et reconstituées en conformité avec les exigences légales en vigueur ;
-- c. celles des propriétaires fonciers ou fermiers qui ne possèdent pas de vigne, mais qui cultivent pour leur propre consommation une surface ne dépassant pas quatre cents mètres carrés autorisée jusqu'au 24 janvier 1992, et deux cents mètres carrés dès cette date ;
-- d. celles qui sont incluses dans la zone viticole mais plantées sur un domaine public non encore répertorié au registre foncier (mensuration numérique) ;
-- e. celles qui sont décrites sous lettres a) à d) et laissées en jachère ou repos du sol durant moins de cinq ans dès l'entrée en vigueur du présent règlement ;
-- f. celles qui sont décrites sous lettres a) à d) et plantées en jeunes vignes encore improductives.
+reconstitution, sises sur le territoire du canton de Vaud. Il est mis à jour annuellement.
 
-###### Art. 3 Contenu[^7]
+2 Il est basé sur des géodonnées (LGéo)[F] saisies, mises à jour et gérées selon le droit fédéral et
 
-<sup>1</sup> Au regard de chaque parcelle, le registre cantonal des vignes indique :
+cantonal en la matière.
+10
 
-- a. la commune de situation ;
-- b. les nom, prénom(s) et adresse du propriétaire et, le cas échéant, ceux du locataire ou du fermier ;
-- c. le numéro de référence ;
-- d. les indications cadastrales (folio, numéro, nom local) ;
-- e. le ou les lieux de production et mention au sens du règlement du 27 mai 2009 sur les vins vaudois[^8] . L'article 13 du présent règlement définit les conditions auxquelles plusieurs classes de vins peuvent être produites sur une même parcelle;
-- f. la surface totale viticole cadastrée, exprimée en mètres carrés ;
-- g. la surface occupée par cépage, exprimée en mètres carrés ;
-- h. la désignation du ou des cépage(s).
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
 
-<sup>2</sup> Chaque propriétaire ou son représentant doit attester de l'exactitude des déclarations.
+1
 
-###### Art. 4 Obligations des propriétaires[^9]
+3 Il détermine l'attribution des quotas individuels de production (acquits) à l'exploitant, quel que soit
 
-<sup>1</sup> Par l'intermédiaire des communes, les propriétaires de biens-fonds viticoles doivent annoncer au service en charge de la viticulture au fur et à mesure, mais le 31 mai de chaque année au plus tard, toutes les données qui modifient l'état de leurs parcelles, notamment les changements qui interviennent dans l'encépagement.
+son statut (propriétaire, fermier, vigneron-tâcheron, bénéficiaire d'un contrat de métayage ou de prêt à
+usage notamment).
+4 La notion d'exploitant est définie par l'ordonnance fédérale sur la terminologie agricole et la
 
-###### Art. 5 Tâches des communes[^10]
+reconnaissance des formes d'exploitation (OTerm)[G].
 
-<sup>1</sup> Les communes ont pour tâches :
+5 Conformément à l'OTerm[G], les termes exploitant et producteur sont synonymes.
+6 Les droits de production relatifs aux parcelles qui ne font pas partie d'une exploitation reconnue au
 
-- de réceptionner toutes les données relatives à la tenue à jour du registre cantonal des vignes ;
-- d'en contrôler et attester l'exactitude ;
-- de les transmettre au service en charge de la viticulture au fur et à mesure de leur arrivée, mais au plus tard pour le 31 mai de chaque année.
+sens de l'OTerm[G] sont attribués à la personne qui exploite à ses risques et périls.
 
-###### Art. 6 Tâches du canton[^11]
+7 Pour tout ou partie d'une même parcelle viticole, le service en charge de la viticulture (ci-après: le
 
-<sup>1</sup> Le service en charge de la viticulture :
+service)[H] ne reconnaît qu'un seul ayant-droit.
 
-- tient à jour le registre cantonal des vignes ;
-- renseigne les communes et leur fournit tous documents utiles à la tenue du registre cantonal des vignes.
+[F] Loi fédérale du 05.10.2007 sur la géoinformation (RS 510.62)
+[G] Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes
 
-###### Art. 7 Contestations[^12]
+d'exploitation, RS 910.91
+[H] Voir l'organigramme de l'Etat de Vaud
 
-<sup>1</sup> Les contestations doivent être adressées, avec les pièces utiles, à l'autorité communale.
+Art. 2
 
-<sup>2</sup> Les communes les transmettent au service en charge de la viticulture , avec leur préavis, dans un délai de quinze jours à compter de la date de réception.
+Parcelles viticoles
 
-<sup>3</sup> Les décisions du service en charge de la viticulture peuvent faire l'objet d'un recours dans un délai de dix jours dès leur notification, auprès du chef du Département de l'agriculture, de l'industrie et du commerce . Celui-ci statue définitivement.
+1 Sont des parcelles viticoles :
 
-###### Art. 8 Office des vins vaudois
+a.
 
-<sup>1</sup> L'Office des vins vaudois peut accéder aux données du registre cantonal des vignes dans la mesure nécessaire à la perception de la taxe à la surface.
+celles qui sont incluses dans la zone viticole délimitée par le cadastre viticole fédéral, inscrites en
+nature de vigne au registre foncier ;
 
-## Chapitre II Acquit
+b.
 
-###### Art. 9 Définition[^13]
+celles qui sont identifiées comme vignes hors zone viticole, enregistrées et figurant spécialement
+sur les plans du cadastre viticole, et qui répondent aux critères suivants:
+-
 
-<sup>1</sup> Document officiel, établi par le canton sur la base des données du registre cantonal des vignes, l'acquit fixe les droits maxima d'encavage de l'encaveur ou de livraison du producteur, séparément pour les cépages blancs et rouges.
+plantées ou reconstituées après le levé du cadastre viticole, mais avant l'entrée en vigueur de
+l'interdiction de planter à l'extérieur de ce dernier ;
 
-###### Art. 10 Formes[^14]
+-
 
-<sup>1</sup> Les acquits se présentent sous deux formes :
+reconstituées après remboursement des subsides de transformation ;
 
-- a. acquits initiaux par cépages blancs ou rouges ;
-- b. acquits partiels résultant de la division de l'acquit initial.
+-
 
-###### Art. 11 Contenu[^15]
+provenant de la zone C, au sens des dispositions légales fédérales antérieures, et
+reconstituées en conformité avec les exigences légales en vigueur ;
 
-<sup>1</sup> Les acquits énoncent notamment :
+c.
 
-- a. Acquit initial
-  - 1. numéro de référence (identique à celui du registre cantonal des vignes) ;
-  - 2. nom, prénom(s) et adresse du propriétaire et, le cas échéant, de son représentant ;
-  - 3. année ;
-  - 4. district et commune ;
-  - 5. lieu(x) de production et mention(s) ;
-  - 6. surface en m<sup>2</sup>;
-  - 7. droit de production ou d'encavage, exprimé en litres, par classe ;
-  - 8. signature de l'ayant droit.
-- b. Acquit partiel
-  - 1. les éléments de l'acquit initial ;
-  - 2. raison sociale de la cave de destination de la vendange ;
-  - 3. numéro de division.
+celles des propriétaires fonciers ou fermiers qui ne possèdent pas de vigne, mais qui cultivent pour
+leur propre consommation une surface ne dépassant pas quatre cents mètres carrés autorisée
+jusqu'au 24 janvier 1992, et deux cents mètres carrés dès cette date ;
 
-###### Art. 12 Droits de production[^16]
+d.
 
-<sup>1</sup> Les droits de production sont attribués au propriétaire sur la base de l'ensemble de ses parcelles au sens de l'article 2, par cépages (blanc et rouge) et par lieu de production et mention.
+celles qui sont incluses dans la zone viticole mais plantées sur un domaine public non encore
+répertorié au registre foncier (mensuration numérique) ;
 
-<sup>2</sup> Ils sont intransmissibles.
+e.
 
-<sup>3</sup> En la matière, seules peuvent intervenir des compensations entre parcelles complantées du même cépage et bénéficiant des mêmes lieu de production et mention.
+celles qui sont décrites sous lettres a) à d) et laissées en jachère ou repos du sol durant moins de
+cinq ans dès l'entrée en vigueur du présent règlement ;
 
-###### Art. 13 Obligations des propriétaires[^17]
+f.
 
-<sup>1</sup> Sur chaque acquit initial ou partiel doit être indiquée clairement la classe unique choisie par l'ayant droit à laquelle est affectée la surface figurant sur l'acquit concerné.
+celles qui sont décrites sous lettres a) à d) et plantées en jeunes vignes encore improductives.
 
-<sup>2</sup> Lorsque de la vendange destinée à l'élaboration de vins de classes AOC et vin de pays est simultanément produite sur une seule et même parcelle cadastrale, le périmètre de la fraction de cette parcelle réservée à la production de vin de pays doit être clairement balisé.
+2
 
-<sup>3</sup> Chaque parcelle concernée par les dispositions de l'alinéa 2 du présent article doit être balisée et déclarée par les propriétaires ou exploitants au service en charge de la viticulture jusqu'au 10 septembre de chaque année.
+Art. 3
 
-###### Art. 14[^18]
+Contenu 6, 7, 10
 
-<sup>1</sup> L'acquit justifiant les apports de vendange doit accompagner chaque livraison de vendange et chaque encavage.
+1 Au regard de chaque parcelle, le registre des vignes indique notamment :
 
-<sup>2</sup> Il en va de même des récoltes livrées hors du canton.
+a.
 
-###### Art. 15 Tâches des communes[^19]
+la commune de situation ;
 
-<sup>1</sup> Les communes ont pour tâches :
+b.
 
-- d'établir les acquits partiels et de les remettre aux propriétaires ;
-- de transmettre au service en charge de la viticulture , en fin de vendanges, les acquits initiaux et copies des acquits partiels y relatifs.
+le nom de l'exploitant et ses coordonnées ;
 
-###### Art. 16 Tâches du canton[^20]
+c.
 
-<sup>1</sup> Le service en charge de la viticulture établit les acquits initiaux et les adresse aux ayants droit jusqu'au 1er septembre de chaque année.
+le numéro de la parcelle cadastrale ;
 
-###### Art. 17 …[^21]
+d.
 
-## Chapitre III Modalités de limitation de la production
+les termes viticoles spécifiques liés à une dénomination cadastrale identifiée s'il en est fait usage ;
 
-###### Art. 18 Compétences[^22]
+e.
 
-<sup>1</sup> La limitation de la production est définie comme il suit :
+la région et le lieu de production ;
 
-- a. Classe AOC
-  - La production de raisins destinés à l'élaboration de vins de la classe AOC est limitée à l'unité de surface. Elle ne peut être supérieure à 1,12 l/m <sup>2</sup>pour les raisins blancs et à 0,96 l/m <sup>2</sup>pour les raisins rouges.
-  - Après avoir entendu la Communauté interprofessionnelle du vin vaudois, le Département de l'économie fixe les quantités de production maximales, qui peuvent être différenciées selon les régions, les lieux de production et mentions
-- b. Autres classes
-  - Après consultation de la Communauté interprofessionnelle du vin vaudois, le Département de l'économie peut limiter les quantités de production maximales des vins de pays avec dénomination traditionnelle propre.
+f.
 
-<sup>2</sup> Pour la région du Vully, la limitation de la production est définie chaque année par le Département de l'économie, pour correspondre à celle applicable au Vully fribourgeois.
+la surface en m2 cultivée en vigne ou en reconstitution ;
 
-###### Art. 19 Cumul[^23]
+g.
 
-<sup>1</sup> Les quantités de production maximales à l'unité de surface par cépage, par lieu de production et par classe ne peuvent en aucun cas être cumulées.
+la densité de plantation en pieds/hectare ;
 
-###### Art. 20 Déclassement d'office[^24]
+h.
 
-<sup>1</sup> Le dépassement des quantités maximales entraîne d'office le déclassement, avec les conséquences suivantes :
+le nom du cépage ;
 
-- Lorsque les quantités récoltées dépassent les quantités maximales uniquement fixées selon l'article 18, pour la classe AOC, l'ensemble de la production est déclassée en vin de pays.
-- Lorsque les quantités récoltées dépassent les quantités maximales de la classe vin de pays avec dénomination traditionnelle propre fixées selon l'article 18, l'ensemble de la production est déclassé en vin de table pour autant qu'il n'en dépasse pas les quantités maximales fixées.
-- Lorsque les quantités récoltées dépassent la quantité maximale de la classe vin de table, leur surplus ne peut être transformé qu'en produits non alcooliques ou en vins industriels.
+i.
 
-###### Art. 21 Publication[^25]
+les noms des clones de cépage et du porte-greffe ;
 
-<sup>1</sup> Le Département de l'agriculture, de l'industrie et du commerce publie chaque année les quantités de production maximales dans la Feuille des avis officiels du canton de Vaud.
+j.
 
-# Titre II Contrôle officiel de la vendange
+l'année de plantation ou d'arrachage ;
 
-## Chapitre I Dispositions générales
+k.
 
-###### Art. 22 Champ d'application[^26]
+la couverture du sol ;
 
-<sup>1</sup> Le contrôle qualitatif (teneur en sucre) et quantitatif est obligatoire pour tous les raisins produits sur sol vaudois.
+l.
 
-###### Art. 23 Direction[^27]
+la technique d'entretien sous le rang ;
 
-<sup>1</sup> Ce contrôle est placé sous la direction conjointe du service en charge de la viticulture et du Laboratoire cantonal.
+m.
 
-###### Art. 24 Surveillance et exécution[^28]
+le système de conduite de la vigne ;
 
-<sup>1</sup> Il est surveillé par des contrôleurs officiels (contrôleurs de la vendange), formés et nommés par le Département de l'agriculture, de l'industrie et du commerce , désignés pour chacune des régions viticoles; les inspecteurs des denrées alimentaires du Laboratoire cantonal y concourent.
+n.
 
-<sup>2</sup> Il est exécuté par les encaveurs, les propriétaires de vendange ou leurs représentants.
+l'origine des plants.
 
-<sup>3</sup> A leur demande, les encaveurs ou leurs représentants peuvent être assermentés.
+2 Chaque exploitant doit attester de l'exactitude des déclarations.
 
-###### Art. 25 Collaboration des communes[^29]
+Art. 4
 
-<sup>1</sup> Les communes collaborent à l'établissement des secteurs de travail des contrôleurs officiels.
+Obligation des exploitants 9, 10
 
-###### Art. 26 Contrôleurs officiels[^30]
+1 Les exploitants de biens-fonds viticoles doivent enregistrer et valider ces données dans l'application
 
-<sup>1</sup> Les contrôleurs officiels sont assimilés au personnel chargé du contrôle des denrées alimentaires conformément à la loi du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels[^31] .
+informatique mise à sa disposition par le service au plus tard le 15 mai de chaque année.
 
-<sup>2</sup> Ils sont soumis aux mêmes règles et sont notamment tenus de garder le secret sur les constatations qu'ils font dans l'exercice de leurs fonctions.
+2 Seules les surfaces annoncées de façon exacte, complète et conforme à la situation de fait et au droit
 
-<sup>3</sup> Ils sont responsables du bon déroulement du contrôle et ils donnent aux encaveurs, aux propriétaires de vendange ou à leurs représentants toutes directives utiles.
+dans ce délai donnent droit à la délivrance d'un acquit.
 
-<sup>4</sup> …
+Art. 5
 
-<sup>5</sup> …
+... 9, 10
 
-###### Art. 27 …[^32]
+1 ...
 
-###### Art. 28 Obligation des encaveurs[^33]
+-
 
-<sup>1</sup> Les encaveurs, les propriétaires de vendange ou leurs représentants contrôlent quantitativement et qualitativement chaque apport de raisins et en spécifient toutes autres caractéristiques requises.
+...
 
-###### Art. 29 Confidentialité des résultats
+-
 
-<sup>1</sup> En aucun cas, les résultats individuels du contrôle de la vendange ne peuvent être communiqués à l'autorité fiscale.
+...
 
-## Chapitre II Détermination quantitative de la production et modalités
+-
 
-###### Art. 30 Définition - Attestations de contrôle[^34]
+...
 
-<sup>1</sup> On entend par volume de la vendange la quantité de raisins fraîchement récoltés, exprimée en kilogrammes.
+Modifié par le règlement du 25.04.2007 entré en vigueur le 01.05.2007
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+9
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+6
+7
 
-<sup>2</sup> Cette quantité est établie par lot au fur et à mesure des apports, par cépage, par commune et par appellation du lieu de production. Elle figure sur les attestations de contrôle ou toute autre formule agréée par l'autorité cantonale.
+3
 
-###### Art. 31 Rendement[^35]
+Art. 6
 
-<sup>1</sup> Il est admis un rendement maximal de 80 litres de vin clair pour 100 kilogrammes de raisins, tous cépages confondus.
+Tâches du canton 9, 10
 
-###### Art. 32 Vendanges mises sur paille ou en tunnel de séchage
+1 Le service peut en tout temps procéder au contrôle de l'exactitude des renseignements fournis et
 
-<sup>1</sup> Les volumes de vendange récoltés pour être mis sur paille ou en tunnel de séchage à destination d'une vinification de type flétrie et douce sont englobés dans les droits de production (acquits), auxquels ils ne peuvent donc pas être ajoutés.
+exiger de l'exploitant, à cet effet, toute pièce justificative.
+-
 
-<sup>2</sup> La détermination du volume doit être effectuée en raisins frais, au moment de la vendange.
+...
 
-###### Art. 33 Jus de raisins
+-
 
-<sup>1</sup> Les volumes de vendange récoltés pour être transformés en jus de raisins sont englobés dans les droits de production (acquits), auxquels ils ne peuvent donc pas être ajoutés.
+...
 
-###### Art. 34 Raisins de table[^36]
+Art. 7
 
-<sup>1</sup> La récolte de raisins de table n'est pas englobée dans les droits de production (acquits), auxquels elle peut être ajoutée.
+Réclamations 9, 10
 
-###### Art. 35 Responsabilités des producteurs
+1 Les réclamations sont adressées, dans les trente jours dès la notification de la décision attaquée, au
 
-<sup>1</sup> Les producteurs sont seuls responsables du respect des droits de production qui sont indiqués sur leurs acquits, et répondent d'éventuels déclassements.
+service avec les pièces utiles.
+2 ...
 
-###### Art. 36 Contestations[^37]
+3 Les décisions du service peuvent faire l'objet d'un recours dans un délai de trente jours dès leur
 
-<sup>1</sup> Les contestations entre les intéressés doivent être faites au moment du contrôle.
+notification, auprès du chef du département en charge de la viticulture (ci-après: le département)[H].
+4 Pour le surplus, la loi du 28 octobre 2008 sur la procédure administrative[I] s'applique.
 
-<sup>2</sup> Dans ce cas, le service en charge de la viticulture est saisi sans délai par l'encaveur, le propriétaire de la vendange ou leurs représentants et statue conformément à la loi sur la juridiction et la procédure administratives[^38] , applicable par analogie. Sa décision peut faire l'objet d'un recours au Tribunal administratif.
+[H] Voir l'organigramme de l'Etat de Vaud
+[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
-<sup>3</sup> …
+Art. 8
 
-<sup>4</sup> …
+Office des vins vaudois
 
-<sup>5</sup> …
+1 L'Office des vins vaudois peut accéder aux données du registre cantonal des vignes dans la mesure
 
-## Chapitre III Contrôle de la qualité
+nécessaire à la perception de la taxe à la surface.
 
-###### Art. 37 Mesure de la qualité[^39]
+Chapitre II
+Art. 9
 
-<sup>1</sup> Le contrôle de la teneur en sucre est effectué au moyen de réfractomètres dont le modèle est agréé.
+Acquit
 
-<sup>2</sup> Sur demande, le Laboratoire cantonal fournit des solutions d'étalonnage.
+Définition 10
 
-<sup>3</sup> Les encaveurs, les propriétaires de vendange ou leurs représentants sont responsables du bon état de fonctionnement des réfractomètres utilisés.
+1 Document officiel, établi par le canton sur la base des données du registre des vignes, l'acquit fixe les
 
-<sup>4</sup> Les réfractomètres des contrôleurs officiels sont contrôlés et étalonnés chaque année avant les vendanges par le Laboratoire cantonal.
+droits maxima d'encavage de l'encaveur ou de livraison du producteur, séparément par cépage.
 
-###### Art. 38 Prise de l'échantillon[^40]
+Art. 10
 
-<sup>1</sup> La prise d'échantillon sera faite par l'encaveur ou son représentant de manière à obtenir une fraction de jus représentative du lot concerné. Le moût contrôlé, avant tout traitement, proviendra de l'assemblage de plusieurs fractions prises avant pressurage.
+Formes 1
 
-<sup>2</sup> Les installations de réception doivent être aménagées de façon à faciliter la prise d'échantillons.
+1 Les acquits se présentent sous deux formes :
 
-###### Art. 39 Mesure de la teneur en sucre[^41]
+a.
 
-<sup>1</sup> Le contrôle de la qualité est effectué par l'encaveur, le propriétaire de la vendange ou leurs représentants.
+acquits initiaux par cépages blancs ou rouges ;
 
-<sup>2</sup> Les résultats sont enregistrés sur l'attestation de contrôle ou toute autre formule agréée par l'autorité cantonale, signée par l'encaveur, le propriétaire de la vendange ou leurs représentants, qui en attestent l'exactitude et en conservent une copie.
+b.
 
-<sup>3</sup> …
+acquits partiels résultant de la division de l'acquit initial.
 
-###### Art. 40 Vendanges mises sur paille ou en tunnel de séchage[^42]
+9
+10
+1
 
-<sup>1</sup> Le sondage sera effectué immédiatement après vendange sur la base d'un échantillonnage représentatif de grappes prélevées au hasard, foulées à la main et dont le jus grossièrement filtré sera recueilli jusqu'à obtention d'un volume d'un litre.
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
 
-###### Art. 41 Contestations[^43]
+4
 
-<sup>1</sup> Les contestations entre les intéressés doivent être faites au moment du contrôle.
+Art. 11
 
-<sup>2</sup> Dans ce cas, l'encaveur, le propriétaire de la vendange ou leurs représentants procèdent immédiatement à un deuxième contrôle.
+Contenu 1, 7, 10
 
-<sup>3</sup> Si des divergences subsistent, l'encaveur, le propriétaire de la vendange ou leurs représentants requièrent un nouveau contrôle par le contrôleur officiel.
+1 Les acquits énoncent notamment :
 
-<sup>4</sup> Le contrôleur officiel prélève un échantillon qui sera envoyé sans délai au Laboratoire cantonal qui statue conformément à la loi sur la juridiction et la procédure administratives[^38] , applicable par analogie. Sa décision peut faire l'objet d'un recours au Tribunal administratif.
+a.
 
-<sup>5</sup> Conformément à l'article 30 de la loi du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels[^31] , l'autorité de décision ou de recours pourra ordonner d'office des mesures provisionnelles lorsqu'elle accorde un effet suspensif.
+b.
 
-## Chapitre IV Contrôle de l'encavage
+Acquit initial
+1.
 
-###### Art. 42 …[^44]
+numéro de référence ;
 
-###### Art. 43 Obligations des encaveurs:[^45] – a) déclassement
+2.
 
-<sup>1</sup> Les encaveurs constatent le déclassement confor-mément à l'article 20.
+nom, prénom(s) et adresse de l'exploitant ;
 
-<sup>2</sup> Les quantités réceptionnées d'une classe choisie qui n'atteignent pas les teneurs naturelles minimales en sucre requises pour cette classe sont déclassées en classe inférieure.
+3.
 
-<sup>3</sup> Les raisins et les moûts des différentes classes doivent être encavés et vinifiés séparément.
+année ;
 
-###### Art. 44 b) récipients vinaires
+4.
 
-<sup>1</sup> Les récipients vinaires utilisés pour la vinification et le stockage doivent porter l'indication de leur contenu et être munis de jauges ou de tous autres dispositifs permettant un contrôle quantitatif aisé.
+commune
 
-<sup>2</sup> Au besoin, ces installations peuvent être vérifiées par le Bureau cantonal des poids et mesures.
+5.
 
-###### Art. 45 c) déclaration des acquits et de l'encavage[^46]
+lieu(x) de production et mention(s) ;
 
-<sup>1</sup> Les encaveurs sont tenus de remplir une déclaration d'encavage indiquant notamment :
+6.
 
-- a. le numéro d'encaveur ;
-- b. les nom, prénom(s) et adresse de l'encaveur, ou raison sociale et adresse de l'entreprise ;
-- c. le nombre total d'acquits déposés et la surface totale qu'ils représentent ;
-- d. le ou les cépages ;
-- e. les droits de production exprimés en litres de vin clair, pour les cépages blancs et rouges et le cas échéant par classe ;
-- f. le ou les lieux de production et mentions ;
-- g. le ou les degré(s) moyen(s) par cépage(s), mention(s) et classe(s), selon l'article 39 ;
-- h. le volume encavé exprimé en litres de vin clair par cépage, classe et mention ;
-- i. le lieu, la date, le sceau et la signature de l'encaveur ou de l'entreprise.
+surface en m2;
 
-###### Art. 46 d) acheminement[^47]
+7.
 
-<sup>1</sup> L'original de la déclaration d'encavage est remis au service en charge de la viticulture dès la fin des vendanges, mais au plus tard le 10 novembre de chaque année.
+droit de production ou d'encavage, exprimé en kilos, par classe ;
 
-<sup>2</sup> Les originaux des attestations de contrôle ou de toute formule correspondante agréée par l'autorité cantonale sont joints à l'original de la déclaration prévue à l'alinéa premier.
+8.
 
-###### Art. 47 Exécution des contrôles[^48]
+...
 
-<sup>1</sup> Les encaveurs et entreprises concessionnés sont contrôlés par la Commission fédérale du commerce des vins.
+Acquit partiel
+1.
 
-<sup>2</sup> Les encaveurs non concessionnés sont soumis au contrôle du Laboratoire cantonal, qui peut en déléguer l'exécution à tout organisme désigné à cet effet, et requérir la collaboration du service en charge de la viticulture .
+les éléments de l'acquit initial ;
 
-<sup>3</sup> Les encaveurs et entreprises sont tenus de présenter les pièces justificatives requises aux organes de contrôle et de leur donner libre accès aux locaux ou installations de réception ou d'encavage.
+2.
 
-###### Art. 48 Documents de contrôle[^49]
+...
 
-<sup>1</sup> Les encaveurs tiennent à disposition des organes de contrôle les documents suivants, qui doivent être conservés durant dix ans :
+3.
 
-- a. copie de la déclaration d'encavage (pièce de référence pour les vérifications) ;
-- b. acquit(s) ;
-- c. copies des attestations de sondage ou de toute formule correspondante agréée par l'autorité cantonale.
+numéro de division.
 
-<sup>2</sup> De plus, les encaveurs non concessionnés, durant dix ans, tiennent à disposition des organes de contrôle :
+Art. 12
 
-- a. l'état des stocks au 31 décembre de chaque année établi sur formule ad hoc fournie par le Laboratoire cantonal ;
-- b. les pièces justificatives permettant en tout temps de déterminer les mouvements de cave.
+Droits de production 1, 7, 10
 
-<sup>3</sup> Les producteurs et encaveurs non concessionnés et concessionnés annoncent mensuellement au service en charge de la viticulture , sur formule ad hoc, tous les achats et les ventes de moûts et de vins en vrac effectués. Les données fournies sont en tout temps mises à disposition des organes de contrôle.
+1 Les droits de production sont attribués à l'exploitant sur la base de l'ensemble des parcelles
 
-###### Art. 48a Gestion du marché[^50]
+exploitées au sens de l'article 2, par cépages et par lieu de production et mention.
+2 Ils sont intransmissibles.
 
-<sup>1</sup> Les encaveurs remplissent un récapitulatif des stocks au 31 décembre de chaque année établi sur formule ad hoc.
+3 En la matière, seules peuvent intervenir des compensations entre parcelles complantées du
 
-<sup>2</sup> Cette formule est remise au service en charge de la viticulture au plus tard le 31 janvier de l'année suivante.
+même cépage et bénéficiant des mêmes lieu de production et mention.
 
-<sup>3</sup> Les données des formules individuelles ne peuvent en aucun cas être communiquées à l'autorité fiscale ou à des tiers.
+Art. 13
 
-<sup>4</sup> La synthèse des données est remise aux organisations professionnelles intéressées et peut être librement diffusée.
+Obligations des exploitants 1, 6, 7, 8, 10
 
-###### Art. 49 Résultats du contrôle de la vendange[^51]
+1 Chaque acquit initial ou partiel peut être attribué à la classe unique choisie par l'ayant droit à laquelle
 
-<sup>1</sup> Le service en charge de la viticulture communique les résultats du contrôle de la vendange à l'Office fédéral de l'agriculture au plus tard à fin novembre de chaque année.
+est affectée la surface figurant sur l'acquit concerné.
 
-<sup>2</sup> Ces résultats sont remis aux organisations professionnelles intéressées, et peuvent être librement diffusés.
+2 Lorsque de la vendange destinée à l'élaboration de vins de classes AOC et vin de pays est
 
-# Titre III Dispositions finales, abrogatoires et exécutoires
+simultanément produite sur une seule et même parcelle cadastrale, le périmètre de la fraction de cette
+parcelle réservée à la production de vin de pays doit être clairement balisé.
 
-###### Art. 50 Infractions et sanctions[^52]
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+6
+Modifié par le règlement du 25.04.2007 entré en vigueur le 01.05.2007
+8
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+1
+7
 
-<sup>1</sup> Toute infraction au présent règlement sera punie conformément aux dispositions pénales de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels[^3] , et celles de l'arrêté fédéral sur la viticulture du 19 juin 1992 .
+5
 
-<sup>2</sup> La poursuite a lieu conformément à la loi du 18 novembre 1969 sur les contraventions[^53] .
+3 Chaque parcelle concernée par les dispositions de l'alinéa 2 du présent article doit être balisée et
 
-###### Art. 51 Abrogation
+déclarée par les exploitants au service jusqu'au 31 juillet de chaque année.
 
-<sup>1</sup> Le règlement du 3 septembre 1982 sur le contrôle officiel de la vendange est abrogé.
+Art. 14
 
-###### Art. 52 Exécution et mise en vigueur
+10
 
-<sup>1</sup> Le Département de l'agriculture, de l'industrie et du commerce , et le Département de l'intérieur et de la santé publique sont chargés de l'exécution du présent règlement qui entre immédiatement en vigueur.
+1 L'acquit correspondant doit être attribué à l'encaveur concerné au plus tard au moment de chaque
 
-[^1]: Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[^2]: Ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
-[^3]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
-[^4]: Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
-[^5]: Loi du 21.11.1973 sur la viticulture (BLV 916.125)
-[^6]: Historique: Modif. 10 du 17.03.2021 (Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1-3; entrée en vigueur au 01.04.2021; Introduction Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^7]: Historique: Modif. 6 du 25.04.2007 (Modification Al. 1 e; entrée en vigueur au 01.05.2007) / Modif. 7 du 29.06.2011 (Modification Al. 1 e; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Modification Al. 1, a-h; entrée en vigueur au 01.04.2021; Introduction Al. 1, i-n; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^8]: Règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
-[^9]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^10]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Abrogation tArt; entrée en vigueur au 01.04.2021; Abrogation Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^11]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Abrogation Al. 1, Tiret 1-2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^12]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 2,3; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Abrogation Al. 2; entrée en vigueur au 01.04.2021; Modification Al. 3; entrée en vigueur au 01.04.2021; Introduction Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^13]: Historique: Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^14]: Historique: Modif. 1 du 06.07.1994 (Modification Al. 1 a; entrée en vigueur au 06.07.1994)
-[^15]: Historique: Modif. 1 du 06.07.1994 (Modification Al. 1 f,i; entrée en vigueur au 06.07.1994) / Modif. 7 du 29.06.2011 (Modification Al. 1 e,h; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1, a, 1,2,4,7; entrée en vigueur au 01.04.2021; Abrogation Al. 1, a, 8; entrée en vigueur au 01.04.2021; Abrogation Al. 1, b, 2; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^16]: Historique: Modif. 1 du 06.07.1994 (Modification Al. 1; entrée en vigueur au 06.07.1994; Introduction Al. 3; entrée en vigueur au 06.07.1994) / Modif. 7 du 29.06.2011 (Modification Al. 1,3; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^17]: Historique: Modif. 1 du 06.07.1994 (Modification Art. 13; entrée en vigueur au 06.07.1994) / Modif. 6 du 25.04.2007 (Modification Al. 1; entrée en vigueur au 01.05.2007; Introduction Al. 2-3; entrée en vigueur au 01.05.2007) / Modif. 7 du 29.06.2011 (Modification Al. 1,2; entrée en vigueur au 01.07.2011) / Modif. 8 du 26.08.2015 (Modification Al. 3; entrée en vigueur au 01.09.2015) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1,3; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^18]: Historique: Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^19]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Abrogation tArt; entrée en vigueur au 01.04.2021; Abrogation Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^20]: Historique: Modif. 1 du 06.07.1994 (Modification Art. 16; entrée en vigueur au 06.07.1994) / Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^21]: Historique: Modif. 1 du 06.07.1994 (Modification Al. 1; entrée en vigueur au 06.07.1994; Abrogation Al. 2; entrée en vigueur au 06.07.1994) / Modif. 7 du 29.06.2011 (Abrogation Art. 17; entrée en vigueur au 01.07.2011)
-[^22]: Historique: Modif. 4 du 16.06.2000 (Modification Art. 18; entrée en vigueur au 16.06.2000) / Modif. 5 du 18.06.2001 (Modification Art. 18; entrée en vigueur au 18.06.2001) / Modif. 7 du 29.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011; Introduction Al. 2; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1, a, Tiret 1-2; entrée en vigueur au 01.04.2021; Modification Al. 1, b, Tiret 1; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^23]: Historique: Modif. 1 du 06.07.1994 (Modification Art. 19; entrée en vigueur au 06.07.1994) / Modif. 2 du 24.05.1995 (Modification Art. 19; entrée en vigueur au 24.05.1995) / Modif. 7 du 29.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011)
-[^24]: Historique: Modif. 1 du 06.07.1994 (Modification Art. 20; entrée en vigueur au 06.07.1994) / Modif. 7 du 29.06.2011 (Modification Al. 1; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1, Tiret 2; entrée en vigueur au 01.04.2021; Abrogation Al. 1, Tiret 3; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^25]: Historique: Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021)
-[^26]: Historique: Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Al. 2-3; entrée en vigueur au 01.04.2021)
-[^27]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021)
-[^28]: Historique: Modif. 2 du 24.05.1995 (Modification Art. 24; entrée en vigueur au 24.05.1995) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1-2; entrée en vigueur au 01.04.2021; Abrogation Al. 3; entrée en vigueur au 01.04.2021)
-[^29]: Historique: Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Abrogation tArt; entrée en vigueur au 01.04.2021; Abrogation Al. 1; entrée en vigueur au 01.04.2021)
-[^30]: Historique: Modif. 2 du 24.05.1995 (Modification Al. 1,3; entrée en vigueur au 24.05.1995; Abrogation Al. 4,5; entrée en vigueur au 24.05.1995) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1,3; entrée en vigueur au 01.04.2021)
-[^31]: Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (BLV 817.01)
-[^32]: Historique: Modif. 2 du 24.05.1995 (Abrogation Art. 27; entrée en vigueur au 24.05.1995)
-[^33]: Historique: Modif. 2 du 24.05.1995 (Modification Art. 28; entrée en vigueur au 24.05.1995) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021)
-[^34]: Historique: Modif. 2 du 24.05.1995 (Modification Al. 2; entrée en vigueur au 24.05.1995) / Modif. 7 du 29.06.2011 (Introduction Al. 2; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021)
-[^35]: Historique: Modif. 1 du 06.07.1994 (Modification Art. 31; entrée en vigueur au 06.07.1994)
-[^36]: Historique: Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021)
-[^37]: Historique: Modif. 2 du 24.05.1995 (Modification Al. 1,2; entrée en vigueur au 24.05.1995; Abrogation Al. 3-5; entrée en vigueur au 24.05.1995) / Modif. 9 du 16.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021)
-[^38]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^39]: Historique: Modif. 2 du 24.05.1995 (Modification Art. 37; entrée en vigueur au 24.05.1995)
-[^40]: Historique: Modif. 2 du 24.05.1995 (Modification Al. 1; entrée en vigueur au 24.05.1995)
-[^41]: Historique: Modif. 1 du 06.07.1994 (Modification Al. 3; entrée en vigueur au 06.07.1994) / Modif. 2 du 24.05.1995 (Modification Al. 1,2; entrée en vigueur au 24.05.1995; Abrogation Al. 3; entrée en vigueur au 24.05.1995) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021)
-[^42]: Historique: Modif. 2 du 24.05.1995 (Modification Art. 40; entrée en vigueur au 24.05.1995)
-[^43]: Historique: Modif. 2 du 24.05.1995 (Modification Art. 41; entrée en vigueur au 24.05.1995) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 2-5; entrée en vigueur au 01.04.2021)
-[^44]: Historique: Modif. 1 du 06.07.1994 (Abrogation Art. 42; entrée en vigueur au 06.07.1994)
-[^45]: Historique: Modif. 1 du 06.07.1994 (Modification Al. 1,2; entrée en vigueur au 06.07.1994) / Modif. 7 du 29.06.2011 (Modification Al. 2,3; entrée en vigueur au 01.07.2011)
-[^46]: Historique: Modif. 7 du 29.06.2011 (Modification Al. 1 e-h; entrée en vigueur au 01.07.2011) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Abrogation Al. 1, a-f; entrée en vigueur au 01.04.2021; Modification Al. 1, h; entrée en vigueur au 01.04.2021; Abrogation Al. 1, i; entrée en vigueur au 01.04.2021)
-[^47]: Historique: Modif. 2 du 24.05.1995 (Modification Art. 46; entrée en vigueur au 24.05.1995) / Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Abrogation Al. 2; entrée en vigueur au 01.04.2021)
-[^48]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 2; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Abrogation Al. 2; entrée en vigueur au 01.04.2021; Modification Al. 3; entrée en vigueur au 01.04.2021)
-[^49]: Historique: Modif. 1 du 06.07.1994 (Modification Al. 1 a; entrée en vigueur au 06.07.1994; Abrogation Al. 1 d; entrée en vigueur au 06.07.1994) / Modif. 3 du 16.07.1997 (Modification Art. 48; entrée en vigueur au 16.07.1997) / Modif. 8 du 26.08.2015 (Introduction Al. 3; entrée en vigueur au 01.09.2015) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1, a; entrée en vigueur au 01.04.2021; Abrogation Al. 1, b-c; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021; Modification Al. 2, a; entrée en vigueur au 01.04.2021; Abrogation Al. 3; entrée en vigueur au 01.04.2021)
-[^50]: Historique: Modif. 3 du 16.07.1997 (Introduction Art. 48a; entrée en vigueur au 16.07.1997) / Modif. 8 du 26.08.2015 (Modification Al. 2; entrée en vigueur au 01.09.2015) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1-3; entrée en vigueur au 01.04.2021)
-[^51]: Historique: Modif. 9 du 16.12.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021)
-[^52]: Historique: Modif. 2 du 24.05.1995 (Modification Art. 50; entrée en vigueur au 24.05.1995) / Modif. 10 du 17.03.2021 (Introduction Art. 1, Al. 4-7; entrée en vigueur au 01.04.2021; Introduction Art. 3, Al. 1, i-n; entrée en vigueur au 01.04.2021; Introduction Art. 4, Al. 2; entrée en vigueur au 01.04.2021; Introduction Art. 7, Al. 4; entrée en vigueur au 01.04.2021; Introduction Art. 21a; entrée en vigueur au 01.04.2021; Introduction Art. 21b; entrée en vigueur au 01.04.2021; Introduction Art. 21c; entrée en vigueur au 01.04.2021; Introduction Art. 21d; entrée en vigueur au 01.04.2021; Introduction Art. 21e; entrée en vigueur au 01.04.2021; Introduction Art. 21f; entrée en vigueur au 01.04.2021; Introduction Art. 21g; entrée en vigueur au 01.04.2021; Introduction Art. 22, Al. 2-3; entrée en vigueur au 01.04.2021; Modification Al. 1-2; entrée en vigueur au 01.04.2021)
-[^53]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^54]: Loi fédérale du 05.10.2007 sur la géoinformation (RS 510.62)
-[^55]: Voir l'organigramme de l'Etat de Vaud
-[^56]: Règlement du 26.03.1993 sur la qualité des vins vaudois ( BLV 916.125.3), abrogé par règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
-[^57]: Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0), ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
-[^58]: Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes d'exploitation, RS 910.91
-[^59]: Règlement du 19.06.1985 sur les appellations d'origine des vins vaudois ( BLV 916.125.4), abrogé par règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
-[^60]: Service de l'agriculture et de la viticulture
-[^61]: Ordonnance fédérale du 14.11.2007 sur la viticulture et l’importation de vin (RS 916.140)
-[^62]: Ordonnance du 16.12.2016 sur les denrées alimentaires et les objets usuels (RS 817.02)
-[^63]: Loi fédérale du 20.06.2014 sur les denrées alimentaires et les objets usuels (RS 817.0)
-[^64]: Abrogé par loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+livraison de vendange.
+
+2 Il en va de même des récoltes livrées hors du canton.
+
+Art. 15
+
+... 9, 10
+
+1 ...
+
+-
+
+...
+
+-
+
+...
+
+Art. 16
+
+Tâches du canton 1, 9, 10
+
+1 Le service établit, sur la base des indications figurant dans le registre des vignes, les acquits de
+
+chaque exploitant, jusqu'au 1er septembre. L'acquit comprend au minimum les informations fixées par
+l'ordonnance fédérale sur la viticulture et l'importation de vin.
+
+Art. 17
+
+… 1, 7
+
+Chapitre III
+Art. 18
+
+Modalités de limitation de la production
+
+Compétences 4, 5, 7, 10
+
+1 La limitation de la production est définie comme il suit :
+
+a.
+
+b.
+
+10
+9
+1
+7
+4
+5
+
+Classe AOC
+-
+
+La production de raisins destinés à l'élaboration de vins de la classe AOC est limitée à l'unité
+de surface. Elle ne peut être supérieure à 1,4 kg/m2 pour les raisins blancs et à 1,2 kg/m2 pour
+les raisins rouges.
+
+-
+
+Après avoir entendu la Communauté interprofessionnelle du vin vaudois, le département fixe
+les quantités de production maximales, qui peuvent être différenciées selon les régions, les
+lieux de production et mentions.
+
+Autres classes
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+Modifié par le règlement du 16.06.2000 entré en vigueur le 16.06.2000
+Modifié par le règlement du 18.06.2001 entré en vigueur le 18.06.2001
+
+6
+
+-
+
+Après consultation de la Communauté interprofessionnelle du vin vaudois, le département
+peut limiter les quantités de production maximales des vins de pays avec dénomination
+traditionnelle propre.
+
+2 Pour la région du Vully, la limitation de la production est définie chaque année par le département,
+
+pour correspondre à celle applicable au Vully fribourgeois.
+
+Art. 19
+
+Cumul 1, 2, 7
+
+1 Les quantités de production maximales à l'unité de surface par cépage, par lieu de production et par
+
+classe ne peuvent en aucun cas être cumulées.
+
+Art. 20
+
+Déclassement d'office 1, 7, 10
+
+1 Le dépassement des quantités maximales entraîne d'office le déclassement, avec les conséquences
+
+suivantes :
+-
+
+Lorsque les quantités récoltées dépassent les quantités maximales uniquement fixées selon
+l'article 18, pour la classe AOC, l'ensemble de la production est déclassée en vin de pays.
+
+-
+
+Lorsque les quantités récoltées dépassent les quantités maximales de la classe vin de pays avec
+dénomination traditionnelle propre fixées selon l'article 18, l'ensemble de la production est déclassé
+en vin de table.
+
+-
+
+...
+
+Art. 21
+
+Publication 10
+
+1 Le département publie chaque année les quantités de production maximales dans la Feuille des avis
+
+officiels du canton de Vaud.
+
+Chapitre IV
+Art. 21a
+
+Protection des données 10
+
+Gestion des données 10
+
+1 Le département, par le service, exploite en tant que responsable de traitement un système
+
+d'information viticole.
+
+Art. 21b
+
+Finalité 10
+
+1 Le système d'information viticole poursuit les buts suivants :
+
+a.
+
+mettre en œuvre les dispositions fédérales en assurant la traçabilité des lots de vendange et en
+garantissant le respect des quotas ;
+
+b.
+
+tenir et mettre à jour les statistiques cantonales relatives au registre des vignes ;
+
+c.
+
+gérer les maladies de quarantaine ;
+
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+7
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+1
+2
+
+7
+
+d.
+
+assurer, lorsque cela est nécessaire, notamment à des fins de gestion des paiements directs, le lien
+avec le Registre cantonal des personnes et le Registre fiscal.
+
+Art. 21c
+
+Données collectées 10
+
+Le système d'information contient les données personnelles suivantes relatives aux exploitants et
+aux encaveurs :
+1
+
+a.
+
+les noms et prénoms ;
+
+b.
+
+l'adresse;
+
+c.
+
+le numéro de téléphone (portable et/ou fixe) ;
+
+d.
+
+l'adresse électronique ;
+
+e.
+
+le numéro d'identification de l'exploitant et de l'exploitation (IDE) ;
+
+f.
+
+le numéro du registre du commerce.
+
+Art. 21d
+
+Liens avec les autres registres 10
+
+1 Le service collecte les données destinées à alimenter le système auprès des personnes et entités
+
+suivantes :
+a.
+
+le Registre Foncier ;
+
+b.
+
+le Registre cantonal des personnes ;
+
+c.
+
+toutes autres entités ou tiers lorsque cela est nécessaire à l'accomplissement des tâches du
+service.
+
+Art. 21e
+
+Communication des données 10
+
+1 Un accès en ligne aux données du Système d'informations viticoles est donné aux personnes et
+
+entités suivantes dans l'accomplissement de leurs tâches légales :
+a.
+
+l'Office fédéral de l'agriculture ;
+
+b.
+
+le Contrôle suisse du commerce du vin ;
+
+c.
+
+l'Office des Vins Vaudois ;
+
+d.
+
+la Communauté interprofessionnelles du Vin Vaudois ;
+
+e.
+
+l'Observatoire suisse du marché du vin.
+
+2 Le service communique à l'organe fédéral de contrôle du commerce du vin les données nécessaires à
+
+l'accomplissement de ses tâches légales.
+
+3 L'échange d'informations entre cantons d'origine sur les lots de raisins encavés hors canton est
+
+autorisé.
+
+10
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+
+8
+
+Art. 21f
+
+Sécurité des données 10
+
+1 Le responsable de traitement met en œuvre toutes les mesures techniques et organisationnelles pour
+
+assurer la sécurité des données personnelles traitées, soit notamment contre leur perte, leur
+destruction, ainsi que tout traitement illicite. Le service est autorisé à sous-traiter la sécurité des
+données.
+
+Art. 21g
+
+Conservation, effacement, archivage et destruction des données 10
+
+1 Les données sont conservées tant qu'elles sont nécessaires à l'accomplissement des tâches du
+
+service. En principe, la durée de conservation est de 10 ans.
+2 Les données qui ne sont plus nécessaires sont effacées.
+
+3 Les données visées à l'article 3 sont proposées aux Archives cantonales avec les documents qui s'y
+
+rattachent. Les données et les documents que les Archives cantonales jugent sans valeur archivistique
+sont détruits. Les données nécessaires à des fins de statistique, de recherche, sont rendues anonymes.
+
+Titre II
+
+Contrôle officiel de la vendange
+
+Chapitre I
+
+Dispositions générales
+
+Art. 22
+
+Champ d'application 10
+
+1 Le contrôle qualitatif (teneur en sucre) et quantitatif est obligatoire pour tous les raisins produits sur
+
+sol vaudois.
+
+2 Ce contrôle s'effectue au moyen d'une application informatique mise à disposition des exploitants et
+
+des encaveurs par le service.
+
+3 Les exploitants et les encaveurs s'enregistrent auprès du service et renseignent les informations sur
+
+la base des instructions de ce dernier. Ils sont responsables de l'exactitude des informations qu'ils
+fournissent.
+
+Art. 23
+
+Direction 9, 10
+
+1 Ce contrôle est placé sous la direction conjointe du service et de l'Office de la consommation.
+
+Art. 24
+
+Surveillance et exécution 2, 10
+
+1 Ce contrôle est surveillé par des contrôleurs officiels (contrôleurs de la vendange), formés et nommés
+
+par le département.
+
+2 Il est exécuté par les encaveurs.
+3 ...
+
+10
+9
+2
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+
+9
+
+Art. 25
+
+... 10
+
+1 ...
+
+Art. 26
+
+Contrôleurs officiels 2, 10
+
+1 Les contrôleurs officiels sont assimilés au personnel chargé du contrôle des denrées alimentaires
+
+conformément aux dispositions fédérales et cantonales en la matière.
+
+2 Ils sont soumis aux mêmes règles et sont notamment tenus de garder le secret sur les constatations
+
+qu'ils font dans l'exercice de leurs fonctions.
+
+3 Ils sont responsables du bon déroulement du contrôle et ils donnent aux encaveurs, aux exploitants,
+
+aux propriétaires de vendange ou à leurs représentants toutes directives utiles.
+4…
+5…
+
+Art. 27
+
+…2
+
+Art. 28
+
+Obligation des encaveurs 2, 10
+
+1 Les encaveurs contrôlent quantitativement et qualitativement chaque apport de raisin et en spécifient
+
+toute autre caractéristique requise.
+
+Art. 29
+
+Confidentialité des résultats
+
+1 En aucun cas, les résultats individuels du contrôle de la vendange ne peuvent être communiqués à
+
+l'autorité fiscale.
+
+Chapitre II
+Art. 30
+
+Détermination quantitative de la production et modalités
+
+Définition 2, 7, 10
+
+1 On entend par volume de la vendange la quantité de raisins fraîchement récoltés, exprimée en
+
+kilogrammes.
+
+2 Cette quantité est établie par lot au fur et à mesure des apports, par cépage, par commune, par
+
+appellation, et par lieu de production. Elle est enregistrée sur l'application informatique mise à
+disposition par le service en charge de la viticulture[H].
+[H] Voir l'organigramme de l'Etat de Vaud
+
+10
+2
+7
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+
+10
+
+Art. 31
+
+Rendement 1
+
+1 Il est admis un rendement maximal de 80 litres de vin clair pour 100 kilogrammes de raisins, tous
+
+cépages confondus.
+
+Art. 32
+
+Vendanges mises sur paille ou en tunnel de séchage
+
+1 Les volumes de vendange récoltés pour être mis sur paille ou en tunnel de séchage à destination
+
+d'une vinification de type flétrie et douce sont englobés dans les droits de production (acquits),
+auxquels ils ne peuvent donc pas être ajoutés.
+2 La détermination du volume doit être effectuée en raisins frais, au moment de la vendange.
+
+Art. 33
+
+Jus de raisins
+
+1 Les volumes de vendange récoltés pour être transformés en jus de raisins sont englobés dans les
+
+droits de production (acquits), auxquels ils ne peuvent donc pas être ajoutés.
+
+Art. 34
+
+Raisin de table 10
+
+1 La récolte de raisin de table est englobée dans les droits de production (acquits), auxquels elle ne
+
+peut donc pas être ajoutée.
+
+Art. 35
+
+Responsabilités des producteurs
+
+1 Les producteurs sont seuls responsables du respect des droits de production qui sont indiqués sur
+
+leurs acquits, et répondent d'éventuels déclassements.
+
+Art. 36
+
+Contestations 2, 9, 10
+
+1 Les contestations entre les intéressés doivent être faites au moment du contrôle.
+2 Dans ce cas, le service en charge de la viticulture[H] est saisi sans délai par l'encaveur, l'exploitant, le
+
+propriétaire de la vendange ou leurs représentants et statue conformément à la loi sur la procédure
+administrative[I], applicable par analogie. Sa décision peut faire l'objet d'un recours au Tribunal
+cantonal.
+3…
+4…
+5…
+
+[H] Voir l'organigramme de l'Etat de Vaud
+[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+1
+10
+2
+9
+
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+
+11
+
+Chapitre III
+Art. 37
+
+Contrôle de la qualité
+
+Mesure de la qualité 2
+
+1 Le contrôle de la teneur en sucre est effectué au moyen de réfractomètres dont le modèle est agréé.
+2 Sur demande, le Laboratoire cantonal fournit des solutions d'étalonnage.
+3 Les encaveurs, les propriétaires de vendange ou leurs représentants sont responsables du bon état
+
+de fonctionnement des réfractomètres utilisés.
+
+4 Les réfractomètres des contrôleurs officiels sont contrôlés et étalonnés chaque année avant les
+
+vendanges par le Laboratoire cantonal.
+
+Art. 38
+
+Prise de l'échantillon 2
+
+1 La prise d'échantillon sera faite par l'encaveur ou son représentant de manière à obtenir une fraction
+
+de jus représentative du lot concerné. Le moût contrôlé, avant tout traitement, proviendra de
+l'assemblage de plusieurs fractions prises avant pressurage.
+
+2 Les installations de réception doivent être aménagées de façon à faciliter la prise d'échantillons.
+
+Art. 39
+
+Mesure de la teneur en sucre 1, 2, 10
+
+1 Le contrôle de la qualité est effectué par l'encaveur, le propriétaire de la vendange ou leurs
+
+représentants.
+
+2 Les résultats sont enregistrés sur l'application informatique mise à disposition par le service.
+3…
+
+Art. 40
+
+Vendanges mises sur paille ou en tunnel de séchage 2
+
+1 Le sondage sera effectué immédiatement après vendange sur la base d'un échantillonnage
+
+représentatif de grappes prélevées au hasard, foulées à la main et dont le jus grossièrement filtré sera
+recueilli jusqu'à obtention d'un volume d'un litre.
+
+Art. 41
+
+Contestations 2, 10
+
+1 Les contestations entre les intéressés doivent être faites au moment du contrôle.
+2 Dans ce cas, l'encaveur, l'exploitant, le propriétaire de la vendange ou leurs représentants procèdent
+
+immédiatement à un deuxième contrôle.
+
+3 Si des divergences subsistent, l'encaveur, l'exploitant, le propriétaire de la vendange ou leurs
+
+représentants requièrent un nouveau contrôle par le contrôleur officiel.
+
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+2
+1
+
+12
+
+4 Le contrôleur officiel prélève un échantillon qui sera envoyé sans délai à l'Office de la consommation
+
+qui statue conformément à la loi sur la procédure administrative, applicable par analogie. Sa décision
+peut faire l'objet d'un recours au Tribunal cantonal.
+
+5 L'autorité de décision ou de recours pourra ordonner d'office des mesures provisionnelles lorsqu'elle
+
+accorde un effet suspensif.
+
+Chapitre IV
+
+Contrôle de l'encavage
+
+Art. 42
+
+…1
+
+Art. 43
+
+Obligations des encaveurs: 1, 7
+
+a) déclassement
+
+1 Les encaveurs constatent le déclassement conformément à l'article 20.
+2 Les quantités réceptionnées d'une classe choisie qui n'atteignent pas les teneurs naturelles
+
+minimales en sucre requises pour cette classe sont déclassées en classe inférieure.
+
+3 Les raisins et les moûts des différentes classes doivent être encavés et vinifiés séparément.
+
+Art. 44
+
+b) récipients vinaires
+
+1 Les récipients vinaires utilisés pour la vinification et le stockage doivent porter l'indication de leur
+
+contenu et être munis de jauges ou de tous autres dispositifs permettant un contrôle quantitatif aisé.
+2 Au besoin, ces installations peuvent être vérifiées par le Bureau cantonal des poids et mesures.
+
+Art. 45
+
+c) déclaration des acquits et de l'encavage 7, 10
+
+1 Les encaveurs sont tenus de déclarer leur encavage sur l'application informatique mise à disposition
+
+par le service en charge de la viticulture indiquant notamment :
+a.
+
+...
+
+b.
+
+...
+
+c.
+
+...
+
+d.
+
+...
+
+e.
+
+...
+
+f.
+
+...
+
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+1
+7
+
+13
+
+g.
+
+le ou les degré(s) moyen(s) par cépage(s), mention(s) et classe(s), selon l'article 39 ;
+
+h.
+
+le volume encavé exprimé en kilos de raisin par cépage, classe et mention ;
+
+i.
+
+...
+
+Art. 46
+
+d) transmission 2, 9, 10
+
+1 Toutes les données d'encavage sont validées dans l'application informatique au plus tard le 30
+
+novembre de chaque année.
+2 ...
+
+Art. 47
+
+Exécution des contrôles 9, 10
+
+1 Les encaveurs sont contrôlés par le Contrôle suisse du commerce des vins.
+2 ...
+3 Les encaveurs sont tenus de présenter les éléments justificatifs requis aux organes de contrôle et de
+
+leur donner libre accès aux locaux ou installations de réception ou d'encavage.
+
+Art. 48
+
+Documents de contrôle 1, 3, 8, 10
+
+1 Les encaveurs tiennent à disposition des organes de contrôle les documents suivants, qui doivent
+
+être conservés durant dix ans :
+a.
+
+données numériques des acquits et de la déclaration d'encavage;
+
+b.
+
+...
+
+c.
+
+...
+
+2 De plus, les encaveurs, durant dix ans, tiennent à disposition des organes de contrôle:
+
+a.
+
+l'état des stocks au 31 décembre de chaque année ;
+
+b.
+
+les pièces justificatives permettant en tout temps de déterminer les mouvements de cave.
+
+3 ...
+
+Art. 48a
+
+Gestion du marché 3, 8, 10
+
+1 Les encaveurs saisissent un récapitulatif des stocks au 31 décembre de chaque année dans
+
+l'application informatique.
+
+2 Ce récapitulatif est validé dans l'application informatique au plus tard le 31 janvier de l'année
+
+suivante.
+
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+1
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+3
+Modifié par le règlement du 16.07.1997 entré en vigueur le 16.07.1997
+8
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+2
+9
+
+14
+
+3 Les données des stocks ne peuvent en aucun cas être communiquées à l'autorité fiscale ou à des
+
+tiers, hormis au Contrôle suisse du commerce des vins.
+
+4 La synthèse des données est remise aux organisations professionnelles intéressées et peut être
+
+librement diffusée.
+
+Art. 49
+
+Résultats du contrôle de la vendange 9, 10
+
+1 Le service en charge de la viticulture[H] communique les résultats du contrôle de la vendange à l'Office
+
+fédéral de l'agriculture au plus tard à fin janvier de chaque année.
+
+2 Ces résultats sont remis aux organisations professionnelles intéressées, et peuvent être librement
+
+diffusés.
+
+[H] Voir l'organigramme de l'Etat de Vaud
+
+Titre III
+Art. 50
+
+Dispositions finales, abrogatoires et exécutoires
+Infractions et sanctions 2, 10
+
+1 Toute infraction au présent règlement sera punie conformément aux dispositions pénales de la loi
+
+fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels[C], et celles de la loi fédérale
+du 29 avril 1998 sur l'agriculture[A].
+2 La poursuite a lieu conformément à la loi du 19 mai 2009 sur les contraventions[J].
+
+[A] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[C] Loi fédérale du 20.06.2014 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[J] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+
+Art. 51
+
+Abrogation
+
+1 Le règlement du 3 septembre 1982 sur le contrôle officiel de la vendange est abrogé.
+
+Art. 52
+
+Exécution et mise en vigueur
+
+1 Le Département de l'agriculture, de l'industrie et du commerce , et le Département de l'intérieur et de la
+
+santé publique sont chargés de l'exécution du présent règlement qui entre immédiatement en vigueur.
+
+9
+10
+2
+
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+
+15
