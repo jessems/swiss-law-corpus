@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "525.31"
 title: "Verordnung über die Sportschiessanlagen"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/130386/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200876/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23174"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Sportschiessanlagen
-vom 25.10.2006 (Stand 01.01.2007)
+vom 25.10.2006 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 23 der eidgenössischen Verordnung vom 15. November
@@ -32,11 +32,11 @@ Diese Verordnung regelt die sicherheitstechnische Genehmigung und Kontrolle von 
 kantonaler Schiessanlagenexperte
 Art. 2
 1
-Das Amt für Bevölkerungsschutz, Sport und Militär (BSM) der Polizei- und Militärdirektion ist die Fachstelle für den sicherheitstechnischen Bereich von
-Sportschiessanlagen.
+Das Amt für Bevölkerungsschutz, Sport und Militär (BSM) der Sicherheitsdirektion ist die Fachstelle für den sicherheitstechnischen Bereich von Sportschiessanlagen. *
 2
 
-Das BSM bezeichnet die kantonale Schiessanlagenexpertin oder den kantonalen Schiessanlagenexperten und deren oder dessen Stellvertretung.
+Es bezeichnet die kantonale Schiessanlagenexpertin oder den kantonalen
+Schiessanlagenexperten und deren oder dessen Stellvertretung. *
 3
 
 Die kantonale Schiessanlagenexpertin oder der kantonale Schiessanlagenexperte
@@ -233,18 +233,28 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 25.10.2006
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2007
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 06-115
+21-020
+21-020
 
 7
 
@@ -253,15 +263,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 
 Beschluss
 25.10.2006
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2007
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 06-115
+21-020
+21-020
