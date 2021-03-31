@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.01"
 title: "Loi sur la police du commerce"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194370/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/232290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11801"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur la police du commerce (LPCom)
 
 Etat au
-1er janvier 2021
+1er avril 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettres b, e, f et h, 26 et 33 de la Constitution de la
@@ -65,11 +65,11 @@ Art. 43) Dans la présente loi, on entend par:
 a) "entité": personne physique ou morale;
 b) "personne responsable": personne physique à laquelle une entité confère la
 responsabilité opérationnelle d'une activité soumise à autorisation;
-
 FO 2014 No 11
 1) RSN 101
 2) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-3) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+3) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1 er janvier 2021
+et L du 26 janvier 2021 (FO 2021 N° 7) avec effet au 1 er avril 2021
 
 1
 
@@ -86,13 +86,13 @@ g) "restauration": remise de denrées alimentaires à consommer sur place;
 h) "danse publique": danse organisée dans un lieu accessible au public;
 j) "maison de jeu": entreprise telle que définie par la législation fédérale sur les
 jeux d’argent;
-j) "maison de jeu": entreprise telle que définie par la législation fédérale sur les
-maisons de jeu;
 k) "automates": appareils automatiques offrant au public des marchandises
 sans l'intervention d'un tiers;
 l) "produits du tabac": produits du tabac et produits contenant des succédanés
-de tabac destinés à être fumés, tels que définis par la législation fédérale sur
-le tabac;
+de tabac, tels que définis par la législation fédérale sur le tabac;
+lbis) "cigarette électronique": dispositif utilisé sans tabac permettant d’inhaler les
+émissions d’un liquide avec ou sans nicotine chauffé au moyen d’une source
+externe d’énergie, ainsi que les recharges pour ce dispositif;
 m) "boissons alcooliques", "boisson spiritueuse", "commerce de détail de
 boissons alcooliques" et "débit de boissons alcooliques": boissons ainsi que
 commerce et débit de boissons tels que définis par la législation fédérale sur
@@ -381,9 +381,20 @@ Le Conseil d'Etat peut, pour des motifs d'ordre public, restreindre l'offre de
 marchandises ou services dans les foires et marchés.
 
 CHAPITRE 6
-Boissons alcooliques et produits du tabac
+Boissons alcooliques,
+électroniques7)
 Pratiques
 interdites
+
+produits
+
+du
+
+tabac
+
+et
+
+cigarettes
 
 Art. 21 1En complément des dispositions fédérales limitant la remise de
 boissons alcooliques, il est interdit:
@@ -406,7 +417,7 @@ dans les commerces est autorisée jusqu'à l'heure de fermeture.
 Redevance:
 1. principe
 
-Art. 227) 1Dans le but de couvrir une partie des frais liés à l'alcoolisme et aux
+Art. 228) 1Dans le but de couvrir une partie des frais liés à l'alcoolisme et aux
 autres dépendances, le commerce de détail de boissons alcooliques est soumis
 à une redevance annuelle correspondant:
 a) à 3% du chiffre d'affaires réalisé par la vente de boissons spiritueuses, mais
@@ -423,15 +434,17 @@ Le Conseil d'Etat peut réduire les minima et la redevance fixe si le commerce
 n'est qu'occasionnel.
 2. exceptions
 
-Art. 238) 1Pour la vente de leur production de boissons fermentées, les
+Art. 239) 1Pour la vente de leur production de boissons fermentées, les
 producteurs du canton sont exemptés de redevance.
 
 7)
 8)
+9)
 
 6
 
-Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
+Teneur selon L du 26 janvier 2021 (FO 2021 N° 7) avec effet au 1er avril 2021
+Teneur selon L du 2 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
 Teneur selon L du 26 juin 2018 (FO 2018 N° 28) avec effet au 1 er janvier 2019
 
 941.01
@@ -449,17 +462,27 @@ redevance.
 Si le chiffre d'affaires soumis à redevance ne peut être déterminé de manière
 certaine, le service procède à une estimation.
 Interdiction de
-vente de tabac
+remise aux
+mineurs
 
-Art. 25 La vente de produits du tabac aux mineurs est interdite.
+Art. 2510) 1La remise à titre commercial de produits du tabac, de cigarettes
+électroniques aux mineurs est interdite.
+L’interdiction de remise aux mineurs doit être indiquée de manière visible et
+lisible à l’intérieur du lieu de vente.
+2
+
+3
+
+Les produits du tabac et les cigarettes électroniques ne peuvent être vendus
+au moyen d’automates que si ces produits ne sont pas accessibles aux mineurs.
 
 CHAPITRE 7
 Petites loteries, petits tournois de poker et appareils de jeux
-d’adresse9)
-Section 1: petites loteries10)
+d’adresse11)
+Section 1: petites loteries12)
 Définitions
 
-Art. 2611) Les "tombolas" et les "lotos" constituent des petites loteries
+Art. 2613) Les "tombolas" et les "lotos" constituent des petites loteries
 organisées à l’occasion d’une réunion récréative, avec des lots uniquement en
 nature, lorsque l’émission, le tirage des billets et la distribution des lots sont en
 corrélation directe avec la réunion récréative et que la somme totale maximale
@@ -467,7 +490,7 @@ des mises est peu élevée.
 
 Requête
 
-Art. 2712) 1La demande d’autorisation et les documents joints doivent fournir
+Art. 2714) 1La demande d’autorisation et les documents joints doivent fournir
 les éléments suffisants pour déterminer si l'exploitant garantit une gestion et une
 exploitation des jeux transparentes et irréprochables, et de nature à présenter
 un risque faible de jeu excessif.
@@ -481,11 +504,27 @@ Abrogé.
 
 Conditions d’octroi
 
-Art. 2813) 1Les articles 32, 33, 34, alinéas 3 à 7, et 37 à 40 de la loi fédérale sur
-les jeux d’argent (LJAr), du 29 septembre 201714), ainsi que l'article 37 de
-l’ordonnance sur les jeux d’argent (OJAr), du 7 novembre 201815), s'appliquent
+Art. 2815) 1Les articles 32, 33, 34, alinéas 3 à 7, et 37 à 40 de la loi fédérale sur
+les jeux d’argent (LJAr), du 29 septembre 201716), ainsi que l'article 37 de
+l’ordonnance sur les jeux d’argent (OJAr), du 7 novembre 201817), s'appliquent
 par analogie aux tombolas et lotos au sens de l’article 26 dont la somme totale
 des mises se situe entre 10’000 et 50'000 francs.
+
+10)
+
+Teneur selon L du 26 janvier 2021 (FO 2021 N° 7) avec effet au 1 er avril 2021
+Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+12) Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+13) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+14) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+15) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+16) RS 935.51
+17) RS 935.511
+11)
+
+7
+
+941.01
 2
 
 L'exploitation dans le canton d'une loterie intercantonale au sens de l'article 34,
@@ -496,24 +535,10 @@ l'autorisation de l'autorité compétente.
 La durée maximale d'exploitation d'une petite loterie est de six mois à compter
 de la mise en vente.
 
-9)
-
-Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-11) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-12) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-13) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-14) RS 935.51
-15) RS 935.511
-10)
-
-7
-
-941.01
-Section 2 : petits tournois de poker16)
+Section 2 : petits tournois de poker18)
 Définitions
 
-Art. 2917) On entend par:
+Art. 2919) On entend par:
 a) "tournois occasionnels": tout tournoi de poker organisé par un exploitant
 gérant moins de 12 tournois par an et se tenant dans un lieu hébergeant
 moins de 12 tournois par an;
@@ -525,7 +550,7 @@ Interdiction de
 participation des
 mineurs
 
-Art. 3018) 1La participation aux tournois de poker est interdite aux personnes
+Art. 3020) 1La participation aux tournois de poker est interdite aux personnes
 âgées de moins de 18 ans révolus.
 2
 
@@ -534,7 +559,7 @@ Abrogé.
 Conditions d’octroi
 1. généralités
 
-Art. 30a19) 1Les exigences des articles 33 et 36 LJAr et de l'article 39 OJAr
+Art. 30a21) 1Les exigences des articles 33 et 36 LJAr et de l'article 39 OJAr
 s'appliquent à l'ensemble des tournois organisés sur le territoire du canton.
 2
 
@@ -548,7 +573,7 @@ Chaque autorisation est valable pour une durée maximale de six mois.
 2. tournois
 réguliers
 
-Art. 30b20) Les exploitants de tournois réguliers doivent en outre remplir les
+Art. 30b22) Les exploitants de tournois réguliers doivent en outre remplir les
 conditions suivantes:
 a) s'interdire, ainsi que leur personnel, toute participation aux tournois qu'ils
 organisent;
@@ -561,23 +586,24 @@ e) présenter un plan de mesures concrètes pour lutter contre le jeu excessif e
 le jeu illégal dans ses locaux;
 f) assurer qu'ils connaissent l'identité, l'âge, l'adresse de domicile de chaque
 joueur;
-g) fournir à l'autorité, à la fin de chaque semestre, un rapport statistique sur les
-pratiques de jeu dans ses locaux.
 
-16)
+18)
 
 Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
 Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-18) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-19) Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-20) Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
-17)
+20) Teneur selon L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+21) Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+22) Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
+19)
 
 8
 
 941.01
-Section 3 : appareils de jeux d’adresse21)
-Art. 30c22) 1Les appareils servant aux jeux d’adresse au sens de l’article 3,
+g) fournir à l'autorité, à la fin de chaque semestre, un rapport statistique sur les
+pratiques de jeu dans ses locaux.
+
+Section 3 : appareils de jeux d’adresse23)
+Art. 30c24) 1Les appareils servant aux jeux d’adresse au sens de l’article 3,
 lettre d, LJAr non qualifiés de jeux de grande envergure au sens de l’article 3,
 lettre e, LJAr sont interdits.
 2
@@ -647,8 +673,8 @@ différer l'acquisition et informer immédiatement la police.
 Le Conseil d'Etat précise les informations qui doivent être recueillies lors de
 transactions importantes.
 
-21)
-22)
+23)
+24)
 
 Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
 Introduit par L du 26 mai 2020 (RSN 933.52 ; FO 2020 N° 24) avec effet au 1er janvier 2021
@@ -725,7 +751,7 @@ Inspection et
 prélèvement
 d’échantillons
 
-Art. 4523) 1Dans l’accomplissement de leur tâche, les agents du service et
+Art. 4525) 1Dans l’accomplissement de leur tâche, les agents du service et
 de la police ont accès, pendant les heures d’exploitation usuelles, aux biensfonds, exploitations, locaux et véhicules.
 2
 
@@ -735,16 +761,16 @@ a) procéder au contrôle de l’identité des personnes qui y travaillent;
 b) requérir la production de pièces;
 c) prélever des échantillons.
 
-23)
+25)
 
 10
 
-Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1 er janvier 2017
+Teneur selon L du 30 août 2016 (RSN 941.70; FO 2016 N° 37) avec effet au 1er janvier 2017
 
 941.01
 3
 
-Les dispositions du Code de procédure pénale suisse24) sont réservées.
+Les dispositions du Code de procédure pénale suisse26) sont réservées.
 
 Mesures
 
@@ -798,7 +824,7 @@ Recours
 Art. 50 Les décisions rendues par le service en application des législations
 fédérales et cantonales peuvent faire l'objet d'un recours au département puis
 au Tribunal cantonal, conformément à loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197925).
+administratives (LPJA), du 27 juin 197927).
 
 CHAPITRE 12
 Dispositions pénales
@@ -812,8 +838,8 @@ dispositions d'exécution sont punies de l'amende d'un montant maximum de
 
 La tentative et la complicité sont punissables.
 
-24)
-25)
+26)
+27)
 
 RS 312.0
 RSN 152.130
@@ -824,7 +850,7 @@ RSN 152.130
 Ordonnances
 pénales
 
-Art. 5226) 1Le service poursuit et sanctionne les contraventions aux législations
+Art. 5228) 1Le service poursuit et sanctionne les contraventions aux législations
 cantonale et fédérale par voie d'ordonnance pénale, conformément au code de
 procédure pénale.
 2
@@ -875,22 +901,22 @@ l’entrée en vigueur de la présente loi.
 Abrogation
 
 Art. 56 Sont abrogées:
-a) la loi sur la police du commerce, du 30 septembre 199127);
-b) la loi sur les collectes, du 30 septembre 199128),
+a) la loi sur la police du commerce, du 30 septembre 199129);
+b) la loi sur les collectes, du 30 septembre 199130),
 c) la loi concernant l'exécution de la loi fédérale, du 8 juin 1923, sur les loteries
-et les paris professionnels (LE-LFLot), du 19 mai 192429),
-d) la loi concernant la profession de maître coiffeur, du 18 novembre 194230),
-e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199531).
+et les paris professionnels (LE-LFLot), du 19 mai 192431),
+d) la loi concernant la profession de maître coiffeur, du 18 novembre 194232),
+e) l'article 50, alinéa 5, de la loi de la loi de santé (LS), du 6 février 199533).
 
-26)
+28)
 
 Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 RLN XVI 559
-28) RLN XVI 582
-29) RLN I 451
-30) RLN I 782
-31) FO 1995 N° 14
-27)
+30) RLN XVI 582
+31) RLN I 451
+32) RLN I 782
+33) FO 1995 N° 14
+29)
 
 12
 
