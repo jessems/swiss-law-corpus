@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192561/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les poids et mesures (OPM)
-du 16.08.2000 (état au 01.01.2021)
+du 16.08.2000 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 16, alinéa 1, 17 et 24, alinéa 1 de la loi fédérale du 17 juin
@@ -27,14 +27,14 @@ Art. 1
 Surveillance des poids et mesures du canton
 1
 Les poids et mesures du canton sont placés sous la surveillance de l'Office
-de l'économie bernoise (beco). *
+de l’économie (OEC). *
 Art. 2 *
 Exécution
 1
-La responsabilité de l’exécution incombe au beco, aux vérificateurs et vérificatrices ainsi qu’à leur personnel assistant.
+La responsabilité de l’exécution incombe à l'OEC, aux vérificateurs et vérificatrices ainsi qu’à leur personnel assistant. *
 2
 
-Le beco conclut un contrat de prestations avec les vérificateurs et les vérificatrices et règle l’indemnisation de leurs travaux, pour autant que ceux-ci ne
+L'OEC conclut un contrat de prestations avec les vérificateurs et les vérificatrices et règle l’indemnisation de leurs travaux, pour autant que ceux-ci ne
 soient pas couverts par les émoluments et prévus dans la législation fédérale
 sur la métrologie. *
 Art. 3 *
@@ -77,16 +77,12 @@ Le vérificateur ou la vérificatrice dirige l'office de vérification.
 Il ou elle peut engager du personnel assistant par un contrat de droit privé.
 Celui-ci détermine en particulier la rémunération du personnel assistant, versée
 par le vérificateur ou la vérificatrice, ainsi que les obligations professionnelles
-spéciales lui incombant. L'engagement doit être approuvé par le beco. *
+spéciales lui incombant. L'engagement doit être approuvé par l'OEC. *
 Art. 5
 Suppléance *
 1
-Le beco règle la suppléance des vérificateurs et des vérificatrices. *
-2
-
-…*
-
-3
+L'OEC règle la suppléance des vérificateurs et des vérificatrices. *
+2–3
 
 …*
 
@@ -110,7 +106,7 @@ ordinaires.
 2
 
 Les vérificateurs et vérificatrices ainsi que leur personnel assistant sont tenus
-de signaler toute infraction au beco. Ce dernier dépose une plainte pénale
+de signaler toute infraction à l'OEC. Ce dernier dépose une plainte pénale
 contre les personnes fautives auprès du ministère public compétent. *
 
 3
@@ -121,11 +117,12 @@ contre les personnes fautives auprès du ministère public compétent. *
 Art. 9
 1
 Les décisions prononcées par les vérificateurs et les vérificatrices ainsi que
-par le beco peuvent faire l'objet, dans les 30 jours à compter de leur notification, d'un recours adressé à la Direction de l'économie publique. *
+par l'OEC peuvent faire l'objet, dans les 30 jours à compter de leur notification,
+d'un recours adressé à la Direction de l’économie, de l’énergie et de l’environnement. *
 2
 
-La procédure de recours est régie par la loi sur la procédure et la juridiction
-administratives.
+La procédure de recours est régie par la loi du 23 mai 1989 sur la procédure
+et la juridiction administratives (LPJA)1). *
 
 5 Dispositions finales
 Art. 10
@@ -146,6 +143,14 @@ Kaufdorf, Kehrsatz, Kiesen, Kirchdorf (BE), Konolfingen, Landiswil, Langnau im
 Emmental, Lauperswil, Linden, Mirchel, Münsingen, Niederhünigen, Niedermuhlern, Oberdiessbach, Oberhünigen, Oberthal, Oppligen, Riggisberg, Röthenbach im Emmental, Rubigen, Rüderswil, Rüeggisberg, Rüschegg, Schangnau, Schwarzenburg, Signau, Thurnen, Toffen, Trub, Trubschachen, Wald
 (BE), Walkringen, Wichtrach, Worb, Zäziwil. *
 
+1)
+
+RSB 155.21
+
+941.11
+
+4
+
 A2 Annexe 2: Office de vérification BE+3 (à l'art. 3, lit. c) *
 Art. A2-1 * Office de vérification BE+3
 1
@@ -154,10 +159,6 @@ Ferenbalm, Frauenkappelen, Gurbrü, Hasle b. Burgdorf, Ittigen, Kirchlindach,
 Köniz, Krauchthal, Kriechenwil, Laupen, Lützelflüh, Meikirch, Mühleberg, Münchenwiler, Muri b. Bern, Neuenegg, Oberbalm, Oberburg, Ostermundigen,
 Rüegsau, Stettlen, Sumiswald, Trachselwald, Vechigen, Wileroltigen, Wohlen
 b. Bern, Zollikofen. *
-
-941.11
-
-4
 
 A3 Annexe 3: Office de vérification BE+4 (à l'art. 3, lit. d) *
 Art. A3-1 * Office de vérification BE+4
@@ -403,11 +404,27 @@ modifié
 Décision
 14.10.2020
 16.12.2020
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 6
 Entrée en vigueur
 01.01.2021
 01.01.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -417,12 +434,36 @@ Référence ROB
 
 Art. A3-1 al. 1
 Art. A1-1 al. 1
+Art. 1 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 4 al. 2
+Art. 5 al. 1
+Art. 8 al. 2
+Art. 9 al. 1
+Art. 9 al. 2
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
 20-104
 20-141
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 7
 
@@ -437,11 +478,16 @@ Texte législatif
 Préambule
 Préambule
 Art. 1 al. 1
+Art. 1 al. 1
 Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
 Art. 2 al. 2
 Art. 3
 Art. 4 al. 2
+Art. 4 al. 2
 Art. 5
+Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 2
@@ -456,7 +502,10 @@ Art. 7 al. 1
 Art. 7 al. 3
 Art. 8 al. 2
 Art. 8 al. 2
+Art. 8 al. 2
 Art. 9 al. 1
+Art. 9 al. 1
+Art. 9 al. 2
 Titre A1
 Titre A1
 Art. A1-1
@@ -466,26 +515,23 @@ Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
 Art. A1-1 al. 1
-Art. A1-1 al. 1
-Titre A2
-Art. A2-1
-Art. A2-1 al. 1
-Titre A3
-Art. A3-1
-Art. A3-1 al. 1
-Art. A3-1 al. 1
 
 16.08.2000
 16.09.2009
 21.10.2015
 26.02.2003
+17.02.2021
 16.09.2009
+17.02.2021
 21.10.2015
+17.02.2021
 16.09.2009
 26.02.2003
+17.02.2021
 21.10.2015
 16.09.2009
 21.10.2015
+17.02.2021
 26.02.2003
 21.10.2015
 26.02.2003
@@ -498,7 +544,10 @@ Art. A3-1 al. 1
 16.09.2009
 26.02.2003
 27.10.2010
+17.02.2021
 26.02.2003
+17.02.2021
+17.02.2021
 16.09.2009
 01.12.2010
 16.09.2009
@@ -508,27 +557,24 @@ Art. A3-1 al. 1
 16.11.2016
 22.11.2017
 06.11.2019
-16.12.2020
-16.09.2009
-16.09.2009
-28.11.2018
-16.09.2009
-16.09.2009
-06.11.2013
-13.11.2013
 
 Entrée en vigueur
 01.01.2001
 01.01.2010
 01.01.2016
 01.05.2003
+01.04.2021
 01.01.2010
+01.04.2021
 01.01.2016
+01.04.2021
 01.01.2010
 01.05.2003
+01.04.2021
 01.01.2016
 01.01.2010
 01.01.2016
+01.04.2021
 01.05.2003
 01.01.2016
 01.05.2003
@@ -541,7 +587,10 @@ Entrée en vigueur
 01.01.2010
 01.05.2003
 01.01.2011
+01.04.2021
 01.05.2003
+01.04.2021
+01.04.2021
 01.01.2010
 01.01.2011
 01.01.2010
@@ -551,14 +600,6 @@ Entrée en vigueur
 01.01.2017
 01.01.2018
 01.01.2020
-01.01.2021
-01.01.2010
-01.01.2010
-01.01.2019
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
 
 Modification
 
@@ -572,10 +613,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 abrogé
@@ -588,21 +634,16 @@ abrogé
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 introduit
-introduit
 modifié
 introduit
-introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -610,13 +651,18 @@ modifié
 09-106
 15-84
 03-31
+21-017
 09-106
+21-017
 15-84
+21-017
 09-106
 03-31
+21-017
 15-84
 09-106
 15-84
+21-017
 03-31
 15-84
 03-31
@@ -629,7 +675,10 @@ modifié
 09-106
 03-31
 10-108
+21-017
 03-31
+21-017
+21-017
 09-106
 10-105
 09-106
@@ -639,14 +688,6 @@ modifié
 16-082
 17-063
 19-068
-20-141
-09-106
-09-106
-18-101
-09-106
-09-106
-13-98
-13-101
 
 941.11
 
@@ -656,13 +697,37 @@ Elément
 
 Décision
 
+Art. A1-1 al. 1
+Titre A2
+Art. A2-1
+Art. A2-1 al. 1
+Titre A3
+Art. A3-1
+Art. A3-1 al. 1
+Art. A3-1 al. 1
 Art. A3-1 al. 1
 Art. A3-1 al. 1
 
+16.12.2020
+16.09.2009
+16.09.2009
+28.11.2018
+16.09.2009
+16.09.2009
+06.11.2013
+13.11.2013
 28.10.2015
 14.10.2020
 
 Entrée en vigueur
+01.01.2021
+01.01.2010
+01.01.2010
+01.01.2019
+01.01.2010
+01.01.2010
+01.01.2014
+01.01.2014
 01.01.2016
 01.01.2021
 
@@ -671,7 +736,23 @@ Modification
 Référence ROB
 
 modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 
+20-141
+09-106
+09-106
+18-101
+09-106
+09-106
+13-98
+13-101
 15-89
 20-104
