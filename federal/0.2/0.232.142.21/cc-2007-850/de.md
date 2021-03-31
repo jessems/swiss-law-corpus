@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Ausführungsordnung vom 7. Dezember 2006 zum Europäischen Patentübereinkommen (AO EPÜ 2000) (mit Gebührenordnung)"
 short: "AO EPÜ 2000"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2007-850-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2007-850-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Angenommen vom Verwaltungsrat am 7. Dezember 2006
 
 In Kraft getreten für die Schweiz am 13. Dezember 2007
 
-(Stand am 1. Januar 2021)
+(Stand am 1. April 2021)
 
 # Erster Teil Ausführungsvorschriften zum Ersten Teil des Übereinkommens
 
@@ -216,19 +216,11 @@ Von dem Tag an, an dem ein Dritter nachweist, dass er ein nationales Verfahren n
 
 ### Regel 19Einreichung der Erfindernennung
 
-(1) Die Erfindernennung hat im Antrag auf Erteilung eines europäischen Patents zu erfolgen. Ist jedoch der Anmelder nicht oder nicht allein der Erfinder, so ist die Erfindernennung in einem gesonderten Schriftstück einzureichen. Sie muss den Namen, die Vornamen und die vollständige Anschrift des Erfinders, die in Artikel 81 genannte Erklärung und die Unterschrift des Anmelders oder Vertreters enthalten.
+(1) Die Erfindernennung hat im Antrag auf Erteilung eines europäischen Patents zu erfolgen. Ist jedoch der Anmelder nicht oder nicht allein der Erfinder, so ist die Erfindernennung in einem gesonderten Schriftstück einzureichen. Sie muss den Namen, die Vornamen, den Wohnsitzstaat und den Wohnort des Erfinders, die in Artikel 81 genannte Erklärung und die Unterschrift des Anmelders oder Vertreters enthalten.[^14]
 
 (2) Die Richtigkeit der Erfindernennung wird vom Europäischen Patentamt nicht geprüft.
 
-(3) Ist der Anmelder nicht oder nicht allein der Erfinder, so teilt das Europäische Patentamt dem genannten Erfinder die in der Erfindernennung enthaltenen und die folgenden weiteren Angaben mit:
-
-- a) Nummer der europäischen Patentanmeldung;
-- b) Anmeldetag der europäischen Patentanmeldung und, wenn eine Priorität in Anspruch genommen worden ist, Tag, Staat und Aktenzeichen der früheren Anmeldung;
-- c) Name des Anmelders;
-- d) Bezeichnung der Erfindung;
-- e) die benannten Vertragsstaaten.
-
-(4) Der Anmelder und der Erfinder können aus der Unterlassung der Mitteilung nach Absatz 3 und aus darin enthaltenen Fehlern keine Ansprüche herleiten.
+(3) und (4) ...[^15]
 
 ### Regel 20Bekanntmachung der Erfindernennung
 
@@ -301,7 +293,7 @@ Der Anmelder muss innerhalb von vier Monaten nach Einreichung der europäischen 
 Biotechnologische Erfindungen sind auch dann patentierbar, wenn sie zum Gegenstand haben:
 
 - a) biologisches Material, das mit Hilfe eines technischen Verfahrens aus seiner natürlichen Umgebung isoliert oder hergestellt wird, auch wenn es in der Natur schon vorhanden war;
-- b)[^14] unbeschadet der Regel 28 Absatz 2 Pflanzen oder Tiere, wenn die Ausführung der Erfindung technisch nicht auf eine bestimmte Pflanzensorte oder Tierrasse beschränkt ist;
+- b)[^16] unbeschadet der Regel 28 Absatz 2 Pflanzen oder Tiere, wenn die Ausführung der Erfindung technisch nicht auf eine bestimmte Pflanzensorte oder Tierrasse beschränkt ist;
 - c) ein mikrobiologisches oder sonstiges technisches Verfahren oder ein durch diese Verfahren gewonnenes Erzeugnis, sofern es sich dabei nicht um eine Pflanzensorte oder Tierrasse handelt.
 
 ### Regel 28Ausnahmen von der Patentierbarkeit
@@ -313,7 +305,7 @@ Biotechnologische Erfindungen sind auch dann patentierbar, wenn sie zum Gegensta
 - c) die Verwendung von menschlichen Embryonen zu industriellen oder kommerziellen Zwecken;
 - d) Verfahren zur Veränderung der genetischen Identität von Tieren, die geeignet sind, Leiden dieser Tiere ohne wesentlichen medizinischen Nutzen für den Menschen oder das Tier zu verursachen, sowie die mit Hilfe solcher Verfahren erzeugten Tiere.
 
-(2) Nach Artikel 53 b) werden europäische Patente nicht erteilt für ausschliesslich durch ein im Wesentlichen biologisches Verfahren gewonnene Pflanzen oder Tiere.[^15]
+(2) Nach Artikel 53 b) werden europäische Patente nicht erteilt für ausschliesslich durch ein im Wesentlichen biologisches Verfahren gewonnene Pflanzen oder Tiere.[^17]
 
 ### Regel 29Der menschliche Körper und seine Bestandteile
 
@@ -335,7 +327,7 @@ Biotechnologische Erfindungen sind auch dann patentierbar, wenn sie zum Gegensta
 
 (1) Wird bei einer Erfindung biologisches Material verwendet oder bezieht sie sich auf biologisches Material, das der Öffentlichkeit nicht zugänglich ist und in der europäischen Patentanmeldung nicht so beschrieben werden kann, dass ein Fachmann die Erfindung danach ausführen kann, so gilt die Erfindung nur dann als gemäss Artikel 83 offenbart, wenn:
 
-- a) eine Probe des biologischen Materials spätestens am Anmeldetag bei einer anerkannten Hinterlegungsstelle unter denselben Bedingungen wie denen des Budapester Vertrags über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren vom 28. April 1977[^16] hinterlegt worden ist;
+- a) eine Probe des biologischen Materials spätestens am Anmeldetag bei einer anerkannten Hinterlegungsstelle unter denselben Bedingungen wie denen des Budapester Vertrags über die internationale Anerkennung der Hinterlegung von Mikroorganismen für die Zwecke von Patentverfahren vom 28. April 1977[^18] hinterlegt worden ist;
 - b) die Anmeldung in der ursprünglich eingereichten Fassung die dem Anmelder zur Verfügung stehenden massgeblichen Angaben über die Merkmale des biologischen Materials enthält;
 - c) die Hinterlegungsstelle und die Eingangsnummer des hinterlegten biologischen Materials in der Anmeldung angegeben sind; und
 - d) – falls das biologische Material nicht vom Anmelder hinterlegt wurde – Name und Anschrift des Hinterlegers in der Anmeldung angegeben sind und dem Europäischen Patentamt durch Vorlage von Urkunden nachgewiesen wird, dass der Hinterleger den Anmelder ermächtigt hat, in der Anmeldung auf das hinterlegte biologische Material Bezug zu nehmen, und vorbehaltlos und unwiderruflich seine Zustimmung erteilt hat, dass das von ihm hinterlegte Material nach Massgabe der Regel 33 der Öffentlichkeit zugänglich gemacht wird.
@@ -348,7 +340,7 @@ Biotechnologische Erfindungen sind auch dann patentierbar, wenn sie zum Gegensta
 
 Massgebend ist die Frist, die zuerst abläuft. Die Mitteilung dieser Angaben gilt vorbehaltlos und unwiderruflich als Zustimmung des Anmelders, dass das von ihm hinterlegte biologische Material nach Massgabe der Regel 33 der Öffentlichkeit zugänglich gemacht wird.
 
-### Regel 32[^17]Sachverständigenlösung
+### Regel 32[^19]Sachverständigenlösung
 
 (1) Bis zum Abschluss der technischen Vorbereitungen für die Veröffentlichung der europäischen Patentanmeldung kann der Anmelder dem Europäischen Patentamt mitteilen, dass
 
@@ -377,7 +369,7 @@ Die Verpflichtung, das biologische Material nur zu Versuchszwecken zu verwenden,
 
 (5) Das Europäische Patentamt übermittelt der Hinterlegungsstelle und dem Anmelder oder Patentinhaber eine Kopie des Antrags mit der in Absatz 4 vorgesehenen Bestätigung.
 
-(6) Das Europäische Patentamt veröffentlicht in seinem Amtsblatt das Verzeichnis der Hinterlegungsstellen, die für die Anwendung der Regeln 31, 33 und 34 anerkannt sind.[^18]
+(6) Das Europäische Patentamt veröffentlicht in seinem Amtsblatt das Verzeichnis der Hinterlegungsstellen, die für die Anwendung der Regeln 31, 33 und 34 anerkannt sind.[^20]
 
 ### Regel 34Erneute Hinterlegung von biologischem Material
 
@@ -399,13 +391,13 @@ Ist nach Regel 31 hinterlegtes biologisches Material bei der anerkannten Hinterl
 
 ### Regel 36Europäische Teilanmeldungen
 
-(1) Der Anmelder kann eine Teilanmeldung zu jeder anhängigen früheren europäischen Patentanmeldung einreichen.[^19]
+(1) Der Anmelder kann eine Teilanmeldung zu jeder anhängigen früheren europäischen Patentanmeldung einreichen.[^21]
 
-(2) Eine Teilanmeldung ist in der Verfahrenssprache der früheren Anmeldung einzureichen. Sie kann, wenn Letztere nicht in einer Amtssprache des Europäischen Patentamts abgefasst war, in der Sprache der früheren Anmeldung eingereicht werden; eine Übersetzung in der Verfahrenssprache der früheren Anmeldung ist innerhalb von zwei Monaten nach Einreichung der Teilanmeldung nachzureichen. Die Teilanmeldung ist beim Europäischen Patentamt in München, Den Haag oder Berlin einzureichen.[^20]
+(2) Eine Teilanmeldung ist in der Verfahrenssprache der früheren Anmeldung einzureichen. Sie kann, wenn Letztere nicht in einer Amtssprache des Europäischen Patentamts abgefasst war, in der Sprache der früheren Anmeldung eingereicht werden; eine Übersetzung in der Verfahrenssprache der früheren Anmeldung ist innerhalb von zwei Monaten nach Einreichung der Teilanmeldung nachzureichen. Die Teilanmeldung ist beim Europäischen Patentamt in München, Den Haag oder Berlin einzureichen.[^22]
 
 (3) Die Anmeldegebühr und die Recherchengebühr sind für die Teilanmeldung innerhalb eines Monats nach ihrer Einreichung zu entrichten. Wird die Anmeldegebühr oder die Recherchengebühr nicht rechtzeitig entrichtet, so gilt die Anmeldung als zurückgenommen.
 
-(4) Die Benennungsgebühr ist innerhalb von sechs Monaten nach dem Tag zu entrichten, an dem im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts zu der Teilanmeldung hingewiesen worden ist. Regel 39 Absätze 2 und 3 ist anzuwenden.[^21]
+(4) Die Benennungsgebühr ist innerhalb von sechs Monaten nach dem Tag zu entrichten, an dem im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts zu der Teilanmeldung hingewiesen worden ist. Regel 39 Absätze 2 und 3 ist anzuwenden.[^23]
 
 ### Regel 37Übermittlung europäischer Patentanmeldungen
 
@@ -416,7 +408,7 @@ Ist nach Regel 31 hinterlegtes biologisches Material bei der anerkannten Hinterl
 
 (2) Eine europäische Patentanmeldung, die dem Europäischen Patentamt nicht innerhalb von 14 Monaten nach ihrer Einreichung oder, wenn eine Priorität in Anspruch genommen worden ist, nach dem Prioritätstag zugeht, gilt als zurückgenommen. Für diese Anmeldung bereits entrichtete Gebühren werden zurückerstattet.
 
-### Regel 38[^22]Anmeldegebühr und Recherchengebühr
+### Regel 38[^24]Anmeldegebühr und Recherchengebühr
 
 (1) Die Anmeldegebühr und die Recherchengebühr sind innerhalb eines Monats nach Einreichung der europäischen Patentanmeldung zu entrichten.
 
@@ -424,9 +416,9 @@ Ist nach Regel 31 hinterlegtes biologisches Material bei der anerkannten Hinterl
 
 (3) Die in Absatz 2 genannte Zusatzgebühr ist innerhalb eines Monats nach Einreichung der europäischen Patentanmeldung oder innerhalb eines Monats nach Einreichung des ersten Anspruchssatzes oder innerhalb eines Monats nach Einreichung der beglaubigten Abschrift nach Regel 40 Absatz 3 zu entrichten, je nachdem, welche Frist zuletzt abläuft.
 
-(4) Die Gebührenordnung kann im Fall einer Teilanmeldung, die zu einer früheren Anmeldung eingereicht wird, die ihrerseits eine Teilanmeldung ist, als Teil der Anmeldegebühr eine Zusatzgebühr vorsehen.[^23]
+(4) Die Gebührenordnung kann im Fall einer Teilanmeldung, die zu einer früheren Anmeldung eingereicht wird, die ihrerseits eine Teilanmeldung ist, als Teil der Anmeldegebühr eine Zusatzgebühr vorsehen.[^25]
 
-### Regel 39[^24]Benennungsgebühren
+### Regel 39[^26]Benennungsgebühren
 
 (1) Die Benennungsgebühr ist innerhalb von sechs Monaten nach dem Tag zu entrichten, an dem im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts hingewiesen worden ist.
 
@@ -499,7 +491,7 @@ Ist nach Regel 31 hinterlegtes biologisches Material bei der anerkannten Hinterl
 
 (5) Die Anzahl der Patentansprüche hat sich mit Rücksicht auf die Art der beanspruchten Erfindung in vertretbaren Grenzen zu halten. Die Patentansprüche sind fortlaufend mit arabischen Zahlen zu nummerieren.
 
-(6) Die Patentansprüche dürfen bei der Angabe der technischen Merkmale der Erfindung nicht auf die Beschreibung oder die Zeichnungen Bezug nehmen, es sei denn, dies ist unbedingt erforderlich. Insbesondere dürfen sie keine Formulierungen enthalten wie «wie beschrieben in Teil … der Beschreibung» oder «wie in Abbildung … der Zeichnungen dargestellt».
+(6) Die Patentansprüche dürfen bei der Angabe der technischen Merkmale der Erfindung nicht auf die Beschreibung oder die Zeichnungen Bezug nehmen, es sei denn, dies ist unbedingt erforderlich. Insbesondere dürfen sie keine Formulierungen enthalten wie «wie beschrieben in Teil ... der Beschreibung» oder «wie in Abbildung ... der Zeichnungen dargestellt».
 
 (7) Sind der europäischen Patentanmeldung Zeichnungen mit Bezugszeichen beigefügt, so sollen die in den Patentansprüchen angegebenen technischen Merkmale mit denselben, in Klammern gesetzten Bezugszeichen versehen werden, wenn dies das Verständnis des Patentanspruchs erleichtert. Die Bezugszeichen dürfen nicht zu einer einschränkenden Auslegung des Patentanspruchs herangezogen werden.
 
@@ -511,7 +503,7 @@ Ist nach Regel 31 hinterlegtes biologisches Material bei der anerkannten Hinterl
 
 ### Regel 45Gebührenpflichtige Patentansprüche
 
-(1) Enthält eine europäische Patentanmeldung mehr als fünfzehn Patentansprüche, so sind für den sechzehnten und jeden weiteren Patentanspruch Anspruchsgebühren nach Massgabe der Gebührenordnung zu entrichten.[^25]
+(1) Enthält eine europäische Patentanmeldung mehr als fünfzehn Patentansprüche, so sind für den sechzehnten und jeden weiteren Patentanspruch Anspruchsgebühren nach Massgabe der Gebührenordnung zu entrichten.[^27]
 
 (2) Die Anspruchsgebühren sind innerhalb eines Monats nach Einreichung des ersten Anspruchssatzes zu entrichten. Werden die Anspruchsgebühren nicht rechtzeitig entrichtet, so können sie noch innerhalb eines Monats nach einer Mitteilung über die Fristversäumung entrichtet werden.
 
@@ -574,7 +566,7 @@ Unterer Rand: 1 cm
 
 (2) Die Unterlagen der Anmeldung sind in einer Form einzureichen, die die elektronische und unmittelbare Vervielfältigung, insbesondere durch Scanning, Fotografie, elektrostatisches Verfahren, Foto‑Offsetdruck und Mikroverfilmung, in unbeschränkter Stückzahl ermöglicht. Die Blätter müssen glatt und knitterfrei sein. Sie dürfen nicht gefaltet sein und sind einseitig zu beschriften.
 
-(3) Die Unterlagen der Anmeldung sind auf biegsamem, festem, weissem, glattem, mattem und widerstandsfähigem Papier im Format A4 (29,7 cm mal 21 cm) einzureichen. Vorbehaltlich des Absatzes 9 und der Regel 46 Absatz 2 h) ist jedes Blatt in der Weise zu verwenden, dass die kurzen Seiten oben und unten erscheinen (Hochformat).[^26]
+(3) Die Unterlagen der Anmeldung sind auf biegsamem, festem, weissem, glattem, mattem und widerstandsfähigem Papier im Format A4 (29,7 cm mal 21 cm) einzureichen. Vorbehaltlich des Absatzes 9 und der Regel 46 Absatz 2 h) ist jedes Blatt in der Weise zu verwenden, dass die kurzen Seiten oben und unten erscheinen (Hochformat).[^28]
 
 (4) Jeder Bestandteil der Anmeldung (Antrag, Beschreibung, Patentansprüche, Zeichnungen und Zusammenfassung) muss auf einem neuen Blatt beginnen. Alle Blätter müssen so miteinander verbunden sein, dass sie leicht gewendet, entfernt und wieder miteinander verbunden werden können.
 
@@ -606,7 +598,7 @@ Unterer Rand: 3 cm
 
 (9) Der Antrag auf Erteilung eines europäischen Patents, die Beschreibung, die Patentansprüche und die Zusammenfassung dürfen keine Zeichnungen enthalten. Die Beschreibung, die Patentansprüche und die Zusammenfassung können chemische oder mathematische Formeln enthalten. Die Beschreibung und die Zusammenfassung können Tabellen enthalten. Ein Patentanspruch darf dies nur dann, wenn sein Gegenstand die Verwendung von Tabellen wünschenswert erscheinen lässt. Tabellen sowie chemische oder mathematische Formeln können im Querformat wiedergegeben werden, wenn sie im Hochformat nicht befriedigend dargestellt werden können. Tabellen oder chemische oder mathematische Formeln, die im Querformat wiedergegeben werden, sind so anzuordnen, dass der Kopf der Tabellen oder Formeln auf der linken Seite des Blattes erscheint.
 
-(10) Grössen sind in internationalen Standards entsprechenden Einheiten anzugeben, soweit zweckdienlich nach dem metrischen System unter Verwendung der SI-Einheiten. Soweit Angaben diesem Erfordernis nicht genügen, sind die internationalen Standards entsprechenden Einheiten zusätzlich anzugeben. Es sind nur solche technischen Bezeichnungen, Formeln, Zeichen und Symbole zu verwenden, die auf dem Fachgebiet allgemein anerkannt sind.[^27]
+(10) Grössen sind in internationalen Standards entsprechenden Einheiten anzugeben, soweit zweckdienlich nach dem metrischen System unter Verwendung der SI-Einheiten. Soweit Angaben diesem Erfordernis nicht genügen, sind die internationalen Standards entsprechenden Einheiten zusätzlich anzugeben. Es sind nur solche technischen Bezeichnungen, Formeln, Zeichen und Symbole zu verwenden, die auf dem Fachgebiet allgemein anerkannt sind.[^29]
 
 (11) Terminologie und Zeichen sind in der gesamten europäischen Patentanmeldung einheitlich zu verwenden.
 
@@ -624,9 +616,9 @@ Unterer Rand: 3 cm
 
 ### Regel 51Fälligkeit
 
-(1) Die Jahresgebühren für die europäische Patentanmeldung sind jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Anmeldetag für diese Anmeldung fällt. Die Jahresgebühr für das dritte Jahr kann frühestens sechs Monate vor ihrer Fälligkeit wirksam entrichtet werden. Alle anderen Jahresgebühren können frühestens drei Monate vor ihrer Fälligkeit wirksam entrichtet werden.[^28]
+(1) Die Jahresgebühren für die europäische Patentanmeldung sind jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Anmeldetag für diese Anmeldung fällt. Die Jahresgebühr für das dritte Jahr kann frühestens sechs Monate vor ihrer Fälligkeit wirksam entrichtet werden. Alle anderen Jahresgebühren können frühestens drei Monate vor ihrer Fälligkeit wirksam entrichtet werden.[^30]
 
-(2) Wird eine Jahresgebühr nicht bis zum Fälligkeitstag nach Absatz 1 entrichtet, so kann sie noch innerhalb von sechs Monaten nach Fälligkeit entrichtet werden, sofern innerhalb dieser Frist eine Zuschlagsgebühr entrichtet wird. Die in Artikel 86 Absatz 1 festgelegte Rechtsfolge tritt mit Ablauf der Sechsmonatsfrist ein.[^29]
+(2) Wird eine Jahresgebühr nicht bis zum Fälligkeitstag nach Absatz 1 entrichtet, so kann sie noch innerhalb von sechs Monaten nach Fälligkeit entrichtet werden, sofern innerhalb dieser Frist eine Zuschlagsgebühr entrichtet wird. Die in Artikel 86 Absatz 1 festgelegte Rechtsfolge tritt mit Ablauf der Sechsmonatsfrist ein.[^31]
 
 (3) Jahresgebühren, die für eine frühere Patentanmeldung am Tag der Einreichung einer Teilanmeldung fällig geworden sind, sind auch für die Teilanmeldung zu entrichten und werden mit deren Einreichung fällig. Diese Gebühren und eine Jahresgebühr, die bis zum Ablauf von vier Monaten nach Einreichung der Teilanmeldung fällig wird, können innerhalb dieser Frist ohne Zuschlagsgebühr entrichtet werden. Absatz 2 ist anzuwenden.
 
@@ -664,7 +656,7 @@ Unterer Rand: 3 cm
 
 (2) Die Abschrift der früheren Anmeldung gilt als ordnungsgemäss eingereicht, wenn eine dem Europäischen Patentamt zugängliche Abschrift dieser Anmeldung unter den vom Präsidenten des Europäischen Patentamts festgelegten Bedingungen in die Akte der europäischen Patentanmeldung aufzunehmen ist.
 
-(3) Ist die frühere Anmeldung nicht in einer Amtssprache des Europäischen Patentamts abgefasst und ist die Wirksamkeit des Prioritätsanspruchs für die Beurteilung der Patentierbarkeit der Erfindung relevant, so fordert das Europäische Patentamt den Anmelder oder Inhaber des europäischen Patents auf, innerhalb einer zu bestimmenden Frist eine Übersetzung der Anmeldung in einer der Amtssprachen einzureichen. Statt der Übersetzung kann eine Erklärung vorgelegt werden, dass die europäische Patentanmeldung eine vollständige Übersetzung der früheren Anmeldung ist. Absatz 2 ist entsprechend anzuwenden. Wird eine angeforderte Übersetzung einer früheren Anmeldung nicht rechtzeitig eingereicht, so erlischt der Anspruch auf die Priorität dieser Anmeldung für die europäische Patentanmeldung oder das europäische Patent. Der Anmelder oder Inhaber des europäischen Patents wird hiervon unterrichtet.[^30]
+(3) Ist die frühere Anmeldung nicht in einer Amtssprache des Europäischen Patentamts abgefasst und ist die Wirksamkeit des Prioritätsanspruchs für die Beurteilung der Patentierbarkeit der Erfindung relevant, so fordert das Europäische Patentamt den Anmelder oder Inhaber des europäischen Patents auf, innerhalb einer zu bestimmenden Frist eine Übersetzung der Anmeldung in einer der Amtssprachen einzureichen. Statt der Übersetzung kann eine Erklärung vorgelegt werden, dass die europäische Patentanmeldung eine vollständige Übersetzung der früheren Anmeldung ist. Absatz 2 ist entsprechend anzuwenden. Wird eine angeforderte Übersetzung einer früheren Anmeldung nicht rechtzeitig eingereicht, so erlischt der Anspruch auf die Priorität dieser Anmeldung für die europäische Patentanmeldung oder das europäische Patent. Der Anmelder oder Inhaber des europäischen Patents wird hiervon unterrichtet.[^32]
 
 ### Regel 54Ausstellung von Prioritätsunterlagen
 
@@ -703,7 +695,7 @@ Ergibt die Prüfung nach Artikel 90 Absatz 1, dass die Anmeldung nicht den Erfor
 
 Steht der Anmeldetag einer europäischen Patentanmeldung fest, so prüft das Europäische Patentamt nach Artikel 90 Absatz 3, ob:
 
-- a)[^31] eine nach Artikel 14 Absatz 2, Regel 36 Absatz 2 Satz 2 oder Regel 40 Absatz 3 Satz 2 erforderliche Übersetzung der Anmeldung rechtzeitig eingereicht worden ist;
+- a)[^33] eine nach Artikel 14 Absatz 2, Regel 36 Absatz 2 Satz 2 oder Regel 40 Absatz 3 Satz 2 erforderliche Übersetzung der Anmeldung rechtzeitig eingereicht worden ist;
 - b) der Antrag auf Erteilung eines europäischen Patents den Erfordernissen der Regel 41 entspricht;
 - c) die Anmeldung einen oder mehrere Patentansprüche nach Artikel 78 Absatz 1 c) oder eine Bezugnahme auf eine früher eingereichte Anmeldung nach Regel 40 Absätze 1 c), 2 und 3 enthält, die zum Ausdruck bringt, dass sie auch die Patentansprüche ersetzt;
 - d) die Anmeldung eine Zusammenfassung nach Artikel 78 Absatz 1 e) enthält;
@@ -711,8 +703,8 @@ Steht der Anmeldetag einer europäischen Patentanmeldung fest, so prüft das Eur
 - f) die Erfindernennung nach Regel 19 Absatz 1 erfolgt ist;
 - g) gegebenenfalls den Erfordernissen der Regeln 52 und 53 für die Inanspruchnahme der Priorität entsprochen worden ist;
 - h) gegebenenfalls den Erfordernissen des Artikels 133 Absatz 2 entsprochen worden ist;
-- i) die Anmeldung den in Regel 46 und Regel 49 Absätze 1−9 und 12*a–d*[^32] vorgeschriebenen Erfordernissen entspricht;
-- j)[^33] die Anmeldung den in Regel 30 vorgeschriebenen Erfordernissen entspricht.
+- i) die Anmeldung den in Regel 46 und Regel 49 Absätze 1−9 und 12*a–d*[^34] vorgeschriebenen Erfordernissen entspricht;
+- j)[^35] die Anmeldung den in Regel 30 vorgeschriebenen Erfordernissen entspricht.
 
 ### Regel 58Beseitigung von Mängeln in den Anmeldungsunterlagen
 
@@ -750,13 +742,13 @@ Ist das Aktenzeichen der früheren Anmeldung nach Regel 52 Absatz 1 oder die Abs
 
 (2) Die Stellungnahme nach Absatz 1 wird nicht zusammen mit dem Recherchenbericht veröffentlicht.
 
-### Regel 62a[^34]Anmeldungen mit mehreren unabhängigen Patentansprüchen
+### Regel 62a[^36]Anmeldungen mit mehreren unabhängigen Patentansprüchen
 
 (1) Ist das Europäische Patentamt der Auffassung, dass die Patentansprüche in der ursprünglich eingereichten Fassung Regel 43 Absatz 2 nicht entsprechen, so fordert es den Anmelder auf, innerhalb einer Frist von zwei Monaten die Regel 43 Absatz 2 entsprechenden Patentansprüche anzugeben, auf deren Grundlage die Recherche durchzuführen ist. Teilt der Anmelder diese Angabe nicht rechtzeitig mit, so wird die Recherche auf der Grundlage des ersten Patentanspruchs in jeder Kategorie durchgeführt.
 
 (2) Die Prüfungsabteilung fordert den Anmelder auf, die Patentansprüche auf den recherchierten Gegenstand zu beschränken, es sei denn, sie stellt fest, dass der Einwand nach Absatz 1 nicht gerechtfertigt war.
 
-### Regel 63[^35]Unvollständige Recherche
+### Regel 63[^37]Unvollständige Recherche
 
 (1) Ist das Europäische Patentamt der Auffassung, dass die europäische Patentanmeldung diesem Übereinkommen so wenig entspricht, dass es unmöglich ist, auf der Grundlage des gesamten beanspruchten Gegenstands oder eines Teils desselben sinnvolle Ermittlungen über den Stand der Technik durchzuführen, so fordert es den Anmelder auf, innerhalb einer Frist von zwei Monaten eine Erklärung mit Angaben zu dem zu recherchierenden Gegenstand abzugeben.
 
@@ -766,7 +758,7 @@ Ist das Aktenzeichen der früheren Anmeldung nach Regel 52 Absatz 1 oder die Abs
 
 ### Regel 64Europäischer Recherchenbericht bei mangelnder Einheitlichkeit
 
-(1) Entspricht die europäische Patentanmeldung nach Auffassung des Europäischen Patentamts nicht den Anforderungen an die Einheitlichkeit der Erfindung, so erstellt es einen teilweisen Recherchenbericht für die Teile der Anmeldung, die sich auf die in den Patentansprüchen zuerst erwähnte Erfindung oder Gruppe von Erfindungen im Sinne des Artikels 82 beziehen. Es teilt dem Anmelder mit, dass für jede weitere Erfindung innerhalb einer Frist von zwei Monaten eine weitere Recherchengebühr zu entrichten ist, wenn der europäische Recherchenbericht diese Erfindung erfassen soll. Der europäische Recherchenbericht wird für die Teile der Anmeldung erstellt, die sich auf die Erfindungen beziehen, für die Recherchengebühren entrichtet worden sind.[^36]
+(1) Entspricht die europäische Patentanmeldung nach Auffassung des Europäischen Patentamts nicht den Anforderungen an die Einheitlichkeit der Erfindung, so erstellt es einen teilweisen Recherchenbericht für die Teile der Anmeldung, die sich auf die in den Patentansprüchen zuerst erwähnte Erfindung oder Gruppe von Erfindungen im Sinne des Artikels 82 beziehen. Es teilt dem Anmelder mit, dass für jede weitere Erfindung innerhalb einer Frist von zwei Monaten eine weitere Recherchengebühr zu entrichten ist, wenn der europäische Recherchenbericht diese Erfindung erfassen soll. Der europäische Recherchenbericht wird für die Teile der Anmeldung erstellt, die sich auf die Erfindungen beziehen, für die Recherchengebühren entrichtet worden sind.[^38]
 
 (2) Eine nach Absatz 1 gezahlte Recherchengebühr wird zurückgezahlt, wenn der Anmelder dies im Verlauf der Prüfung der europäischen Patentanmeldung beantragt und die Prüfungsabteilung feststellt, dass die Mitteilung nach Absatz 1 nicht gerechtfertigt war.
 
@@ -796,7 +788,7 @@ Gleichzeitig mit der Erstellung des europäischen Recherchenberichts bestimmt da
 
 (4) Wurden die Patentansprüche nicht am Anmeldetag eingereicht, wird dies bei der Veröffentlichung angegeben. Sind vor Abschluss der technischen Vorbereitungen für die Veröffentlichung der Anmeldung die Patentansprüche nach Regel 137 Absatz 2 geändert worden, so werden neben den Patentansprüchen in der ursprünglich eingereichten Fassung auch die neuen oder geänderten Patentansprüche veröffentlicht.
 
-### Regel 69[^37]Mitteilungen über die Veröffentlichung
+### Regel 69[^39]Mitteilungen über die Veröffentlichung
 
 (1) Das Europäische Patentamt teilt dem Anmelder den Tag mit, an dem im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts hingewiesen wird, und weist ihn auf Regel 70 Absatz 1, Artikel 94 Absatz 2 und Regel 70*a* Absatz 1 hin.
 
@@ -812,7 +804,7 @@ Gleichzeitig mit der Erstellung des europäischen Recherchenberichts bestimmt da
 
 ## Kapitel IV Prüfung durch die Prüfungsabteilung
 
-### Regel 70a[^38]Erwiderung auf den erweiterten europäischen Recherchenbericht
+### Regel 70a[^40]Erwiderung auf den erweiterten europäischen Recherchenbericht
 
 (1) In der dem europäischen Recherchenbericht beiliegenden Stellungnahme gibt das Europäische Patentamt dem Anmelder Gelegenheit, zum erweiterten europäischen Recherchenbericht Stellung zu nehmen, und fordert ihn gegebenenfalls auf, innerhalb der in Regel 70 Absatz 1 genannten Frist die Mängel zu beseitigen, die in der dem europäischen Recherchenbericht beiliegenden Stellungnahme festgestellt wurden, und die Beschreibung, die Patentansprüche und die Zeichnungen zu ändern.
 
@@ -820,7 +812,7 @@ Gleichzeitig mit der Erstellung des europäischen Recherchenberichts bestimmt da
 
 (3) Wenn der Anmelder einer Aufforderung nach Absatz 1 oder 2 weder nachkommt noch zu ihr Stellung nimmt, gilt die Anmeldung als zurückgenommen.
 
-### Regel 70b[^39]Anforderung einer Kopie der Recherchenergebnisse
+### Regel 70b[^41]Anforderung einer Kopie der Recherchenergebnisse
 
 (1) Stellt das Europäische Patentamt zum Zeitpunkt, an dem die Prüfungsabteilung zuständig wird, fest, dass die Kopie nach Regel 141 Absatz 1 vom Anmelder nicht eingereicht worden ist und nicht nach Regel 141 Absatz 2 als ordnungsgemäss eingereicht gilt, so fordert es den Anmelder auf, innerhalb einer Frist von zwei Monaten die Kopie einzureichen oder eine Erklärung abzugeben, dass ihm die Recherchenergebnisse nach Regel 141 Absatz 1 nicht vorliegen.
 
@@ -832,19 +824,19 @@ Gleichzeitig mit der Erstellung des europäischen Recherchenberichts bestimmt da
 
 (2) Die Mitteilungen nach Artikel 94 Absatz 3 sind zu begründen; dabei sollen alle Gründe zusammengefasst werden, die der Erteilung des europäischen Patents entgegenstehen.
 
-(3) Bevor die Prüfungsabteilung die Erteilung des europäischen Patents beschliesst, teilt sie dem Anmelder die Fassung, in der sie das europäische Patent zu erteilen beabsichtigt, und die zugehörigen bibliografischen Daten mit. In dieser Mitteilung fordert die Prüfungsabteilung den Anmelder auf, innerhalb einer Frist von vier Monaten die Erteilungs- und Veröffentlichungsgebühr zu entrichten sowie eine Übersetzung der Patentansprüche in den beiden Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind.[^40]
+(3) Bevor die Prüfungsabteilung die Erteilung des europäischen Patents beschliesst, teilt sie dem Anmelder die Fassung, in der sie das europäische Patent zu erteilen beabsichtigt, und die zugehörigen bibliografischen Daten mit. In dieser Mitteilung fordert die Prüfungsabteilung den Anmelder auf, innerhalb einer Frist von vier Monaten die Erteilungs- und Veröffentlichungsgebühr zu entrichten sowie eine Übersetzung der Patentansprüche in den beiden Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind.[^42]
 
-(4) Enthält die europäische Patentanmeldung in der für die Erteilung vorgesehenen Fassung mehr als fünfzehn Patentansprüche, so fordert die Prüfungsabteilung den Anmelder auf, innerhalb der Frist nach Absatz 3 für den sechzehnten und jeden weiteren Patentanspruch Anspruchsgebühren zu entrichten, soweit diese nicht bereits nach Regel 45 oder Regel 162 entrichtet worden sind.[^41]
+(4) Enthält die europäische Patentanmeldung in der für die Erteilung vorgesehenen Fassung mehr als fünfzehn Patentansprüche, so fordert die Prüfungsabteilung den Anmelder auf, innerhalb der Frist nach Absatz 3 für den sechzehnten und jeden weiteren Patentanspruch Anspruchsgebühren zu entrichten, soweit diese nicht bereits nach Regel 45 oder Regel 162 entrichtet worden sind.[^43]
 
-(5) Wenn der Anmelder innerhalb der Frist nach Absatz 3 die Gebühren nach Absatz 3 und gegebenenfalls Absatz 4 entrichtet und die Übersetzungen nach Absatz 3 einreicht, gilt dies als Einverständnis mit der ihm nach Absatz 3 mitgeteilten Fassung und als Beleg für die Verifizierung der bibliografischen Daten.[^42]
+(5) Wenn der Anmelder innerhalb der Frist nach Absatz 3 die Gebühren nach Absatz 3 und gegebenenfalls Absatz 4 entrichtet und die Übersetzungen nach Absatz 3 einreicht, gilt dies als Einverständnis mit der ihm nach Absatz 3 mitgeteilten Fassung und als Beleg für die Verifizierung der bibliografischen Daten.[^44]
 
-(6) Wenn der Anmelder innerhalb der Frist nach Absatz 3 begründete Änderungen oder Berichtigungen in der ihm mitgeteilten Fassung beantragt oder an der letzten von ihm vorgelegten Fassung festhält, so erlässt die Prüfungsabteilung im Falle ihrer Zustimmung eine neue Mitteilung nach Absatz 3; andernfalls nimmt sie das Prüfungsverfahren wieder auf.[^43]
+(6) Wenn der Anmelder innerhalb der Frist nach Absatz 3 begründete Änderungen oder Berichtigungen in der ihm mitgeteilten Fassung beantragt oder an der letzten von ihm vorgelegten Fassung festhält, so erlässt die Prüfungsabteilung im Falle ihrer Zustimmung eine neue Mitteilung nach Absatz 3; andernfalls nimmt sie das Prüfungsverfahren wieder auf.[^45]
 
-(7) Werden die Erteilungs- und Veröffentlichungsgebühr oder die Anspruchsgebühren nicht rechtzeitig entrichtet oder die Übersetzungen nicht rechtzeitig eingereicht, so gilt die europäische Patentanmeldung als zurückgenommen.[^44]
+(7) Werden die Erteilungs- und Veröffentlichungsgebühr oder die Anspruchsgebühren nicht rechtzeitig entrichtet oder die Übersetzungen nicht rechtzeitig eingereicht, so gilt die europäische Patentanmeldung als zurückgenommen.[^46]
 
-(8)–(11) …[^45]
+(8)–(11) ...[^47]
 
-### Regel 71a[^46]Abschluss des Erteilungsverfahrens
+### Regel 71a[^48]Abschluss des Erteilungsverfahrens
 
 (1) Die Entscheidung über die Erteilung des europäischen Patents ergeht, wenn alle Gebühren entrichtet sind, eine Übersetzung der Patentansprüche in den beiden Amtssprachen des Europäischen Patentamts eingereicht ist, die nicht die Verfahrenssprache sind, und Einverständnis mit der für die Erteilung vorgesehenen Fassung besteht. In der Entscheidung ist die ihr zugrunde liegende Fassung der europäischen Patentanmeldung anzugeben.
 
@@ -937,7 +929,7 @@ Unbeschadet der Regel 138 können die Beschreibung, die Patentansprüche und die
 
 (1) Bevor die Einspruchsabteilung die Aufrechterhaltung des europäischen Patents in geändertem Umfang beschliesst, teilt sie den Beteiligten mit, in welcher Fassung sie das Patent aufrechtzuerhalten beabsichtigt, und fordert sie auf, innerhalb von zwei Monaten Stellung zu nehmen, wenn sie mit dieser Fassung nicht einverstanden sind.
 
-(2) Ist ein Beteiligter mit der von der Einspruchsabteilung mitgeteilten Fassung nicht einverstanden, so kann das Einspruchsverfahren fortgesetzt werden. Andernfalls fordert die Einspruchsabteilung den Patentinhaber nach Ablauf der Frist nach Absatz 1 auf, innerhalb einer Frist von drei Monaten die vorgeschriebene Gebühr zu entrichten und eine Übersetzung der geänderten Patentansprüche in den Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind. Wurden in der mündlichen Verhandlung Entscheidungen nach Artikel 106 Absatz 2 oder Artikel 111 Absatz 2 auf Schriftstücke gestützt, die nicht der Regel 49 Absatz 8 entsprachen, so wird der Patentinhaber aufgefordert, die geänderte Fassung innerhalb der Dreimonatsfrist in einer Form einzureichen, die der Regel 49 Absatz 8 entspricht.[^47]
+(2) Ist ein Beteiligter mit der von der Einspruchsabteilung mitgeteilten Fassung nicht einverstanden, so kann das Einspruchsverfahren fortgesetzt werden. Andernfalls fordert die Einspruchsabteilung den Patentinhaber nach Ablauf der Frist nach Absatz 1 auf, innerhalb einer Frist von drei Monaten die vorgeschriebene Gebühr zu entrichten und eine Übersetzung der geänderten Patentansprüche in den Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind. Wurden in der mündlichen Verhandlung Entscheidungen nach Artikel 106 Absatz 2 oder Artikel 111 Absatz 2 auf Schriftstücke gestützt, die nicht der Regel 49 Absatz 8 entsprachen, so wird der Patentinhaber aufgefordert, die geänderte Fassung innerhalb der Dreimonatsfrist in einer Form einzureichen, die der Regel 49 Absatz 8 entspricht.[^49]
 
 (3) Werden die nach Absatz 2 erforderlichen Handlungen nicht rechtzeitig vorgenommen, so können sie noch innerhalb von zwei Monaten nach der Mitteilung über die Fristversäumung vorgenommen werden, sofern innerhalb dieser Frist eine Zuschlagsgebühr entrichtet wird. Andernfalls wird das Patent widerrufen.
 
@@ -993,7 +985,7 @@ Gegenstand des Beschränkungs‑ oder Widerrufsverfahrens nach Artikel 105*a* is
 
 ### Regel 92Antragserfordernisse
 
-(1) Der Antrag auf Beschränkung oder Widerruf eines europäischen Patents ist schriftlich in einer der Amtssprachen des Europäischen Patentamts zu stellen. Er kann auch in einer Amtssprache eines Vertragsstaats eingereicht werden, sofern innerhalb der in Regel 6 Absatz 2 genannten Frist eine Übersetzung in einer der Amtssprachen des Europäischen Patentamts vorgelegt wird. Die Vorschriften des Dritten Teils der Ausführungsordnung sind auf die im Beschränkungs- oder Widerrufsverfahren eingereichten Unterlagen entsprechend anzuwenden.[^48]
+(1) Der Antrag auf Beschränkung oder Widerruf eines europäischen Patents ist schriftlich in einer der Amtssprachen des Europäischen Patentamts zu stellen. Er kann auch in einer Amtssprache eines Vertragsstaats eingereicht werden, sofern innerhalb der in Regel 6 Absatz 2 genannten Frist eine Übersetzung in einer der Amtssprachen des Europäischen Patentamts vorgelegt wird. Die Vorschriften des Dritten Teils der Ausführungsordnung sind auf die im Beschränkungs- oder Widerrufsverfahren eingereichten Unterlagen entsprechend anzuwenden.[^50]
 
 (2) Der Antrag muss enthalten:
 
@@ -1019,7 +1011,7 @@ Stellt die Prüfungsabteilung fest, dass der Antrag auf Beschränkung oder Wider
 
 (2) Ist ein Antrag auf Beschränkung zulässig, so prüft die Prüfungsabteilung, ob die geänderten Patentansprüche gegenüber den Ansprüchen in der erteilten oder im Einspruchs- oder Beschränkungsverfahren geänderten Fassung eine Beschränkung darstellen und den Artikeln 84 und 123 Absätze 2 und 3 genügen. Entspricht der Antrag nicht diesen Erfordernissen, so gibt die Prüfungsabteilung dem Antragsteller einmal Gelegenheit, die festgestellten Mängel zu beseitigen und die Patentansprüche und gegebenenfalls die Beschreibung und Zeichnungen innerhalb einer zu bestimmenden Frist zu ändern.
 
-(3) Ist einem Antrag auf Beschränkung nach Absatz 2 stattzugeben, so teilt die Prüfungsabteilung dies dem Antragsteller mit und fordert ihn auf, innerhalb einer Frist von drei Monaten die vorgeschriebene Gebühr zu entrichten und eine Übersetzung der geänderten Patentansprüche in den Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind; Regel 82 Absatz 3 erster Satz ist entsprechend anzuwenden. Nimmt der Antragsteller diese Handlungen rechtzeitig vor, so beschränkt die Prüfungsabteilung das Patent.[^49]
+(3) Ist einem Antrag auf Beschränkung nach Absatz 2 stattzugeben, so teilt die Prüfungsabteilung dies dem Antragsteller mit und fordert ihn auf, innerhalb einer Frist von drei Monaten die vorgeschriebene Gebühr zu entrichten und eine Übersetzung der geänderten Patentansprüche in den Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind; Regel 82 Absatz 3 erster Satz ist entsprechend anzuwenden. Nimmt der Antragsteller diese Handlungen rechtzeitig vor, so beschränkt die Prüfungsabteilung das Patent.[^51]
 
 (4) Unterlässt es der Antragsteller, auf die Mitteilung nach Absatz 2 rechtzeitig zu antworten oder kann dem Antrag auf Beschränkung nicht stattgegeben werden, oder nimmt der Antragsteller die nach Absatz 3 erforderlichen Handlungen nicht rechtzeitig vor, so weist die Prüfungsabteilung den Antrag zurück.
 
@@ -1080,7 +1072,7 @@ Die Entscheidung ist von dem Vorsitzenden der Beschwerdekammer und dem dafür zu
 - g) die Entscheidungsgründe;
 - h) die Formel der Entscheidung, gegebenenfalls einschliesslich der Entscheidung über die Kosten.
 
-### Regel 103[^50]Rückzahlung der Beschwerdegebühr
+### Regel 103[^52]Rückzahlung der Beschwerdegebühr
 
 (1) Die Beschwerdegebühr wird in voller Höhe zurückgezahlt, wenn
 
@@ -1139,7 +1131,7 @@ Ein Antrag nach Artikel 112*a* Absatz 2 a)–d) ist nur zulässig, wenn der Verf
 
 (2) Stellt die Grosse Beschwerdekammer fest, dass der Antrag Regel 107 Absatz 1 a) nicht entspricht, so teilt sie dies dem Antragsteller mit und fordert ihn auf, innerhalb einer zu bestimmenden Frist die festgestellten Mängel zu beseitigen. Werden diese nicht rechtzeitig beseitigt, so verwirft die Grosse Beschwerdekammer den Antrag als unzulässig.
 
-(3) Ist der Antrag begründet, so hebt die Grosse Beschwerdekammer die Entscheidung der Beschwerdekammer auf und ordnet die Wiedereröffnung des Verfahrens vor der nach Regel 12*a*[^51] zuständigen Beschwerdekammer an. Die Grosse Beschwerdekammer kann anordnen, dass Mitglieder der Beschwerdekammer, die an der aufgehobenen Entscheidung mitgewirkt haben, zu ersetzen sind.
+(3) Ist der Antrag begründet, so hebt die Grosse Beschwerdekammer die Entscheidung der Beschwerdekammer auf und ordnet die Wiedereröffnung des Verfahrens vor der nach Regel 12*a*[^53] zuständigen Beschwerdekammer an. Die Grosse Beschwerdekammer kann anordnen, dass Mitglieder der Beschwerdekammer, die an der aufgehobenen Entscheidung mitgewirkt haben, zu ersetzen sind.
 
 ### Regel 109Verfahren bei Anträgen auf Überprüfung
 
@@ -1200,7 +1192,7 @@ Die Grosse Beschwerdekammer ordnet die Rückzahlung der Gebühr für einen Antra
 
 (2) Sind dem Anmelder oder Patentinhaber die Gründe mitgeteilt worden, die der Erteilung oder Aufrechterhaltung des Patents entgegenstehen, so kann er aufgefordert werden, bis zu dem in Absatz 1 zweiter Satz genannten Zeitpunkt Unterlagen einzureichen, die den Erfordernissen des Übereinkommens genügen. Absatz 1 dritter und vierter Satz ist entsprechend anzuwenden.
 
-### Regel 117[^52]Entscheidung über eine Beweisaufnahme
+### Regel 117[^54]Entscheidung über eine Beweisaufnahme
 
 Hält das Europäische Patentamt die Vernehmung von Beteiligten, Zeugen oder Sachverständigen oder eine Augenscheinseinnahme für erforderlich, so erlässt es eine entsprechende Entscheidung, in der das betreffende Beweismittel, die rechtserheblichen Tatsachen und Tag, Uhrzeit und Ort der Beweisaufnahme angegeben werden und mitgeteilt wird, ob diese als Videokonferenz durchgeführt wird. Hat ein Beteiligter die Vernehmung von Zeugen oder Sachverständigen beantragt, so wird in der Entscheidung eine Frist bestimmt, in der der Antragsteller deren Namen und Anschrift mitteilen muss.
 
@@ -1213,7 +1205,7 @@ Hält das Europäische Patentamt die Vernehmung von Beteiligten, Zeugen oder Sac
 - a) einen Auszug aus der in Regel 117 genannten Entscheidung, aus der Tag, Uhrzeit und Ort der angeordneten Beweisaufnahme**,**die Angabe, ob sie als Videokonferenz durchgeführt wird**,**sowie die Tatsachen hervorgehen, über die die Beteiligten, Zeugen oder Sachverständigen vernommen werden sollen;
 - b) die Namen der Beteiligten sowie die Rechte, die den Zeugen und Sachverständigen nach Regel 122 Absätze 2 bis 4 zustehen;
 - c) einen Hinweis darauf, dass ein zum Erscheinen in den Räumlichkeiten des Europäischen Patentamts geladener Beteiligter, Zeuge oder Sachverständiger auf Antrag per Videokonferenz vernommen werden kann;
-- d) einen Hinweis darauf, dass der Beteiligte, Zeuge oder Sachverständige seine Vernehmung durch ein zuständiges Gericht seines Wohnsitzstaats nach Regel 120 beantragen kann, sowie eine Aufforderung, dem Europäischen Patentamt innerhalb einer zu bestimmenden Frist mitzuteilen, ob er bereit ist, vor dem Europäischen Patentamt zu erscheinen.[^53]
+- d) einen Hinweis darauf, dass der Beteiligte, Zeuge oder Sachverständige seine Vernehmung durch ein zuständiges Gericht seines Wohnsitzstaats nach Regel 120 beantragen kann, sowie eine Aufforderung, dem Europäischen Patentamt innerhalb einer zu bestimmenden Frist mitzuteilen, ob er bereit ist, vor dem Europäischen Patentamt zu erscheinen.[^55]
 
 ### Regel 119Durchführung der Beweisaufnahme vor dem Europäischen <br>Patentamt
 
@@ -1278,7 +1270,7 @@ Hält das Europäische Patentamt die Vernehmung von Beteiligten, Zeugen oder Sac
 
 (2) Die Niederschrift über die Aussage eines Zeugen, Sachverständigen oder Beteiligten wird diesem vorgelesen, zur Durchsicht vorgelegt oder, wenn sie mit technischen Einrichtungen aufgezeichnet wurde, vorgespielt, sofern er nicht auf dieses Recht verzichtet. In der Niederschrift wird vermerkt, dass dies geschehen und die Niederschrift von der Person genehmigt ist, die ausgesagt hat. Wird die Niederschrift nicht genehmigt, so werden die Einwendungen vermerkt. Das Vorspielen der Niederschrift und die Genehmigung erübrigen sich, wenn die Aussage wörtlich und unmittelbar unter Verwendung von technischen Einrichtungen aufgezeichnet wurde.
 
-(3) Die Niederschrift wird von dem Bediensteten, der für die Aufnahme zuständig ist, und dem Bediensteten, der die mündliche Verhandlung oder Beweisaufnahme leitet, durch ihre Unterschrift oder andere geeignete Mittel als authentisch bestätigt.[^54]
+(3) Die Niederschrift wird von dem Bediensteten, der für die Aufnahme zuständig ist, und dem Bediensteten, der die mündliche Verhandlung oder Beweisaufnahme leitet, durch ihre Unterschrift oder andere geeignete Mittel als authentisch bestätigt.[^56]
 
 (4) Die Beteiligten erhalten eine Abschrift der Niederschrift.
 
@@ -1286,12 +1278,12 @@ Hält das Europäische Patentamt die Vernehmung von Beteiligten, Zeugen oder Sac
 
 ### Regel 125Allgemeine Vorschriften
 
-(1) Das Europäische Patentamt stellt von Amts wegen alle Entscheidungen und Ladungen sowie die Bescheide und Mitteilungen zu, durch die eine Frist in Lauf gesetzt wird oder die nach dem Übereinkommen zuzustellen sind oder für die der Präsident des Europäischen Patentamts die Zustellung vorgeschrieben hat. Zugestellt wird dabei entweder das Originalschriftstück, eine vom Europäischen Patentamt beglaubigte oder mit Dienstsiegel versehene Abschrift dieses Schriftstücks, ein mit Dienstsiegel versehener Computerausdruck oder ein elektronisches Dokument, das ein Dienstsiegel aufweist oder anderweitig beglaubigt ist. Abschriften von Schriftstücken, die von Beteiligten eingereicht werden, bedürfen keiner solchen Beglaubigung.[^55]
+(1) Das Europäische Patentamt stellt von Amts wegen alle Entscheidungen und Ladungen sowie die Bescheide und Mitteilungen zu, durch die eine Frist in Lauf gesetzt wird oder die nach dem Übereinkommen zuzustellen sind oder für die der Präsident des Europäischen Patentamts die Zustellung vorgeschrieben hat. Zugestellt wird dabei entweder das Originalschriftstück, eine vom Europäischen Patentamt beglaubigte oder mit Dienstsiegel versehene Abschrift dieses Schriftstücks, ein mit Dienstsiegel versehener Computerausdruck oder ein elektronisches Dokument, das ein Dienstsiegel aufweist oder anderweitig beglaubigt ist. Abschriften von Schriftstücken, die von Beteiligten eingereicht werden, bedürfen keiner solchen Beglaubigung.[^57]
 
 (2) Die Zustellung wird bewirkt:
 
-- a)[^56] durch Postdienste nach Regel 126;
-- b)[^57] durch Einrichtungen zur elektronischen Nachrichtenübermittlung nach Regel 127;
+- a)[^58] durch Postdienste nach Regel 126;
+- b)[^59] durch Einrichtungen zur elektronischen Nachrichtenübermittlung nach Regel 127;
 - c) durch Übergabe im Europäischen Patentamt nach Regel 128 oder
 - d) durch öffentliche Bekanntmachung nach Regel 129.
 
@@ -1299,9 +1291,9 @@ Hält das Europäische Patentamt die Vernehmung von Beteiligten, Zeugen oder Sac
 
 (4) Kann das Europäische Patentamt die formgerechte Zustellung eines Schriftstücks nicht nachweisen oder ist das Schriftstück unter Verletzung von Zustellungsvorschriften zugegangen, so gilt das Schriftstück als an dem Tag zugestellt, den das Europäische Patentamt als Tag des Zugangs nachweist.
 
-### Regel 126[^58]Zustellung durch Postdienste
+### Regel 126[^60]Zustellung durch Postdienste
 
-(1) Alle Zustellungen durch Postdienste erfolgen mittels eingeschriebenen Briefs.[^59]
+(1) Alle Zustellungen durch Postdienste erfolgen mittels eingeschriebenen Briefs.[^61]
 
 (2) Bei der Zustellung gemäss Absatz 1 gilt der Brief mit dem zehnten Tag nach der Übergabe an den Postdiensteanbieter als zugestellt, es sei denn, er ist nicht oder an einem späteren Tag zugegangen; im Zweifel hat das Europäische Patentamt den Zugang des Schriftstücks und gegebenenfalls den Tag des Zugangs nachzuweisen.
 
@@ -1309,7 +1301,7 @@ Hält das Europäische Patentamt die Vernehmung von Beteiligten, Zeugen oder Sac
 
 (4) Soweit die Zustellung durch Postdienste durch die Absätze 1 bis 3 nicht geregelt ist, ist das Recht des Staats anzuwenden, in dem die Zustellung erfolgt.
 
-### Regel 127[^60]Zustellung durch Einrichtungen zur elektronischen Nachrichtenübermittlung
+### Regel 127[^62]Zustellung durch Einrichtungen zur elektronischen Nachrichtenübermittlung
 
 (1) Die Zustellung kann durch Einrichtungen zur elektronischen Nachrichtenübermittlung bewirkt werden, die der Präsident des Europäischen Patentamts unter Festlegung der Bedingungen für ihre Benutzung bestimmt.
 
@@ -1321,7 +1313,7 @@ Die Zustellung kann in den Dienstgebäuden des Europäischen Patentamts durch un
 
 ### Regel 129Öffentliche Zustellung
 
-(1) Kann die Anschrift des Empfängers nicht festgestellt werden oder war die Zustellung nach Regel 126 Absatz 1 auch nach einem zweiten Versuch unmöglich, so wird durch öffentliche Bekanntmachung zugestellt.[^61]
+(1) Kann die Anschrift des Empfängers nicht festgestellt werden oder war die Zustellung nach Regel 126 Absatz 1 auch nach einem zweiten Versuch unmöglich, so wird durch öffentliche Bekanntmachung zugestellt.[^63]
 
 (2) Der Präsident des Europäischen Patentamts bestimmt, in welcher Weise die öffentliche Bekanntmachung erfolgt und wann die Frist von einem Monat zu laufen beginnt, nach deren Ablauf das Schriftstück als zugestellt gilt.
 
@@ -1355,13 +1347,13 @@ Die Zustellung kann in den Dienstgebäuden des Europäischen Patentamts durch un
 
 ### Regel 133Verspäteter Zugang von Schriftstücken
 
-(1) Ein beim Europäischen Patentamt verspätet eingegangenes Schriftstück gilt als rechtzeitig eingegangen, wenn es nach Massgabe der vom Präsidenten des Europäischen Patentamts festgelegten Bedingungen rechtzeitig vor Ablauf der Frist bei einem anerkannten Postdiensteanbieter aufgegeben wurde, es sei denn, das Schriftstück ist später als drei Monate nach Ablauf der Frist eingegangen.[^62]
+(1) Ein beim Europäischen Patentamt verspätet eingegangenes Schriftstück gilt als rechtzeitig eingegangen, wenn es nach Massgabe der vom Präsidenten des Europäischen Patentamts festgelegten Bedingungen rechtzeitig vor Ablauf der Frist bei einem anerkannten Postdiensteanbieter aufgegeben wurde, es sei denn, das Schriftstück ist später als drei Monate nach Ablauf der Frist eingegangen.[^64]
 
 (2) Absatz 1 ist entsprechend anzuwenden, falls Handlungen bei der zuständigen Behörde nach Artikel 75 Absätze 1 b) oder 2 b) vorgenommen werden.
 
 ### Regel 134Verlängerung von Fristen
 
-(1) Läuft eine Frist an einem Tag ab, an dem eine der Annahmestellen des Europäischen Patentamts nach Regel 35 Absatz 1 zur Entgegennahme von Schriftstücken nicht geöffnet ist oder an dem die Post aus anderen als den in Absatz 2 genannten Gründen dort nicht zugestellt wird, so erstreckt sich die Frist auf den nächstfolgenden Tag, an dem alle Annahmestellen zur Entgegennahme von Schriftstücken geöffnet sind und an dem die Post zugestellt wird. Satz 1 ist entsprechend anzuwenden, wenn Schriftstücke, die durch vom Präsidenten des Europäischen Patentamts gemäss Regel 2 Absatz 1 zugelassene Einrichtungen zur elektronischen Nachrichtenübermittlung eingereicht werden, nicht entgegengenommen werden können.[^63]
+(1) Läuft eine Frist an einem Tag ab, an dem eine der Annahmestellen des Europäischen Patentamts nach Regel 35 Absatz 1 zur Entgegennahme von Schriftstücken nicht geöffnet ist oder an dem die Post aus anderen als den in Absatz 2 genannten Gründen dort nicht zugestellt wird, so erstreckt sich die Frist auf den nächstfolgenden Tag, an dem alle Annahmestellen zur Entgegennahme von Schriftstücken geöffnet sind und an dem die Post zugestellt wird. Satz 1 ist entsprechend anzuwenden, wenn Schriftstücke, die durch vom Präsidenten des Europäischen Patentamts gemäss Regel 2 Absatz 1 zugelassene Einrichtungen zur elektronischen Nachrichtenübermittlung eingereicht werden, nicht entgegengenommen werden können.[^65]
 
 (2) Läuft eine Frist an einem Tag ab, an dem die Zustellung oder Übermittlung der Post in einem Vertragsstaat allgemein gestört war, so erstreckt sich die Frist für Beteiligte, die in diesem Staat ihren Wohnsitz oder Sitz haben oder einen Vertreter mit Geschäftssitz in diesem Staat bestellt haben, auf den ersten Tag nach Beendigung der Störung. Ist der betreffende Staat der Sitzstaat des Europäischen Patentamts, so gilt diese Vorschrift für alle Beteiligten und ihre Vertreter. Der erste Satz ist auf die Frist nach Regel 37 Absatz 2 entsprechend anzuwenden.
 
@@ -1369,13 +1361,13 @@ Die Zustellung kann in den Dienstgebäuden des Europäischen Patentamts durch un
 
 (4) Der Tag des Beginns und des Endes einer Störung nach Absatz 2 wird vom Europäischen Patentamt bekannt gemacht.
 
-(5) Unbeschadet der Absätze 1 bis 4 kann jeder Beteiligte nachweisen, dass an einem der letzten zehn Tage vor Ablauf einer Frist die Zustellung oder Übermittlung der Post mit Wirkung für den Sitz oder Wohnsitz oder den Ort der Geschäftstätigkeit des Beteiligten oder seines Vertreters durch ein außerordentliches Ereignis wie eine Naturkatastrophe, einen Krieg, eine Störung der öffentlichen Ordnung, einen allgemeinen Ausfall einer der vom Präsidenten des Europäischen Patentamts gemäss Regel 2 Absatz 1 zugelassenen Einrichtungen zur elektronischen Nachrichtenübermittlung oder durch ähnliche Ursachen gestört war. Ist dieser Nachweis für das Europäische Patentamt überzeugend, so gilt ein verspätet eingegangenes Schriftstück als rechtzeitig eingegangen, sofern der Versand spätestens am fünften Tag nach Ende der Störung vorgenommen wurde.[^64]
+(5) Unbeschadet der Absätze 1 bis 4 kann jeder Beteiligte nachweisen, dass an einem der letzten zehn Tage vor Ablauf einer Frist die Zustellung oder Übermittlung der Post mit Wirkung für den Sitz oder Wohnsitz oder den Ort der Geschäftstätigkeit des Beteiligten oder seines Vertreters durch ein außerordentliches Ereignis wie eine Naturkatastrophe, einen Krieg, eine Störung der öffentlichen Ordnung, einen allgemeinen Ausfall einer der vom Präsidenten des Europäischen Patentamts gemäss Regel 2 Absatz 1 zugelassenen Einrichtungen zur elektronischen Nachrichtenübermittlung oder durch ähnliche Ursachen gestört war. Ist dieser Nachweis für das Europäische Patentamt überzeugend, so gilt ein verspätet eingegangenes Schriftstück als rechtzeitig eingegangen, sofern der Versand spätestens am fünften Tag nach Ende der Störung vorgenommen wurde.[^66]
 
 ### Regel 135Weiterbehandlung
 
 (1) Der Antrag auf Weiterbehandlung nach Artikel 121 Absatz 1 ist durch Entrichtung der vorgeschriebenen Gebühr innerhalb von zwei Monaten nach der Mitteilung über die Fristversäumung oder einen Rechtsverlust zu stellen. Die versäumte Handlung ist innerhalb der Antragsfrist nachzuholen.
 
-(2) Von der Weiterbehandlung ausgeschlossen sind die in Artikel 121 Absatz 4 genannten Fristen sowie die Fristen nach Regel 6 Absatz 1, Regel 16 Absatz 1 a), Regel 31 Absatz 2, Regel 36 Absatz 2, Regel 40 Absatz 3, Regel 51 Absätze 2–5, Regel 52 Absätze 2 und 3, Regeln 55, 56, 58, 59, 62*a*, 63, 64, Regel 112 Absatz 2 und Regel 164 Absätze 1 und 2.[^65]
+(2) Von der Weiterbehandlung ausgeschlossen sind die in Artikel 121 Absatz 4 genannten Fristen sowie die Fristen nach Regel 6 Absatz 1, Regel 16 Absatz 1 a), Regel 31 Absatz 2, Regel 36 Absatz 2, Regel 40 Absatz 3, Regel 51 Absätze 2–5, Regel 52 Absätze 2 und 3, Regeln 55, 56, 58, 59, 62*a*, 63, 64, Regel 112 Absatz 2 und Regel 164 Absätze 1 und 2.[^67]
 
 (3) Über den Antrag auf Weiterbehandlung entscheidet das Organ, das über die versäumte Handlung zu entscheiden hat.
 
@@ -1391,7 +1383,7 @@ Die Zustellung kann in den Dienstgebäuden des Europäischen Patentamts durch un
 
 ## Kapitel VI Änderungen und Berichtigungen
 
-### Regel 137[^66]Änderung der europäischen Patentanmeldung
+### Regel 137[^68]Änderung der europäischen Patentanmeldung
 
 (1) Vor Erhalt des europäischen Recherchenberichts darf der Anmelder die Beschreibung, die Patentansprüche oder die Zeichnungen der europäischen Patentanmeldung nicht ändern, sofern nichts anderes bestimmt ist.
 
@@ -1417,7 +1409,7 @@ In Entscheidungen des Europäischen Patentamts können nur sprachliche Fehler, S
 
 ## Kapitel VII Auskünfte über den Stand der Technik
 
-### Regel 141[^67]Auskünfte über den Stand der Technik
+### Regel 141[^69]Auskünfte über den Stand der Technik
 
 (1) Ein Anmelder, der im Sinne des Artikels 87 eine Priorität in Anspruch nimmt, hat eine Kopie der Recherchenergebnisse der Behörde, bei der die frühere Anmeldung eingereicht worden ist, zusammen mit der europäischen Patentanmeldung, im Fall einer Euro-PCT-Anmeldung bei Eintritt in die europäische Phase, oder unverzüglich, sobald ihm diese Ergebnisse vorliegen, einzureichen.
 
@@ -1435,7 +1427,7 @@ In Entscheidungen des Europäischen Patentamts können nur sprachliche Fehler, S
 - b) wenn der Anmelder oder Patentinhaber aufgrund eines gegen sein Vermögen gerichteten Verfahrens aus rechtlichen Gründen verhindert ist, das Verfahren fortzusetzen;
 - c) wenn der Vertreter des Anmelders oder Patentinhabers stirbt, seine Geschäftsfähigkeit verliert oder aufgrund eines gegen sein Vermögen gerichteten Verfahrens aus rechtlichen Gründen verhindert ist, das Verfahren fortzusetzen.
 
-(2) Wird dem Europäischen Patentamt bekannt, wer in den Fällen des Absatzes 1 a) oder b) berechtigt ist, das Verfahren fortzusetzen, so teilt es dieser Person und gegebenenfalls den übrigen Beteiligten mit, dass das Verfahren nach Ablauf einer zu bestimmenden Frist wiederaufgenommen wird. Wenn dem Europäischen Patentamt drei Jahre nach der Bekanntmachung des Tags der Unterbrechung im Europäischen Patentblatt nicht bekannt geworden ist, wer berechtigt ist, das Verfahren fortzusetzen, kann es einen Zeitpunkt festsetzen, zu dem es beabsichtigt, das Verfahren von Amts wegen wiederaufzunehmen.[^68]
+(2) Wird dem Europäischen Patentamt bekannt, wer in den Fällen des Absatzes 1 a) oder b) berechtigt ist, das Verfahren fortzusetzen, so teilt es dieser Person und gegebenenfalls den übrigen Beteiligten mit, dass das Verfahren nach Ablauf einer zu bestimmenden Frist wiederaufgenommen wird. Wenn dem Europäischen Patentamt drei Jahre nach der Bekanntmachung des Tags der Unterbrechung im Europäischen Patentblatt nicht bekannt geworden ist, wer berechtigt ist, das Verfahren fortzusetzen, kann es einen Zeitpunkt festsetzen, zu dem es beabsichtigt, das Verfahren von Amts wegen wiederaufzunehmen.[^70]
 
 (3) Im Fall des Absatzes 1 c) wird das Verfahren wiederaufgenommen, wenn dem Europäischen Patentamt die Bestellung eines neuen Vertreters des Anmelders angezeigt wird oder das Amt den übrigen Beteiligten die Bestellung eines neuen Vertreters des Patentinhabers angezeigt hat. Hat das Europäische Patentamt drei Monate nach dem Beginn der Unterbrechung des Verfahrens noch keine Anzeige über die Bestellung eines neuen Vertreters erhalten, so teilt es dem Anmelder oder Patentinhaber mit:
 
@@ -1499,11 +1491,11 @@ Das Europäische Patentamt kann vorbehaltlich der in Artikel 128 Absätze 1–4 
 
 ### Regel 147Anlage, Führung und Aufbewahrung von Akten
 
-(1) Zu allen europäischen Patentanmeldungen und Patenten werden vom Europäischen Patentamt Akten in elektronischer Form angelegt, geführt und aufbewahrt.[^69]
+(1) Zu allen europäischen Patentanmeldungen und Patenten werden vom Europäischen Patentamt Akten in elektronischer Form angelegt, geführt und aufbewahrt.[^71]
 
-(2) Der Präsident des Europäischen Patentamts bestimmt die erforderlichen technischen und administrativen Bedingungen für die Verwaltung elektronischer Akten nach Massgabe von Absatz 1.[^70]
+(2) Der Präsident des Europäischen Patentamts bestimmt die erforderlichen technischen und administrativen Bedingungen für die Verwaltung elektronischer Akten nach Massgabe von Absatz 1.[^72]
 
-(3) In eine elektronische Akte aufgenommene Unterlagen gelten als Originale. Die ursprünglich eingereichte Papierfassung einer solchen Unterlage wird erst nach Ablauf von mindestens fünf Jahren vernichtet. Diese Aufbewahrungsdauer beginnt am Ende des Jahres, in dem die Unterlage in die elektronische Akte aufgenommen wurde.[^71]
+(3) In eine elektronische Akte aufgenommene Unterlagen gelten als Originale. Die ursprünglich eingereichte Papierfassung einer solchen Unterlage wird erst nach Ablauf von mindestens fünf Jahren vernichtet. Diese Aufbewahrungsdauer beginnt am Ende des Jahres, in dem die Unterlage in die elektronische Akte aufgenommen wurde.[^73]
 
 (4) Die Akten werden mindestens fünf Jahre ab dem Ende des Jahres aufbewahrt, in dem:
 
@@ -1582,7 +1574,7 @@ Das Europäische Patentamt kann vorbehaltlich der in Artikel 128 Absätze 1–4 
 
 (11) Die Bevollmächtigung eines Zusammenschlusses von Vertretern gilt als Bevollmächtigung für jeden Vertreter, der den Nachweis erbringt, dass er in diesem Zusammenschluss tätig ist.
 
-### Regel 153Zeugnisverweigerungsrecht[^72]
+### Regel 153Zeugnisverweigerungsrecht[^74]
 
 (1) Wird ein zugelassener Vertreter in ebendieser Eigenschaft zurate gezogen, so sind in Verfahren vor dem Europäischen Patentamt alle diesbezüglichen Mitteilungen zwischen dem Vertreter und seinem Mandanten oder Dritten, die unter Artikel 2 der Vorschriften in Disziplinarangelegenheiten von zugelassenen Vertretern fallen, auf Dauer von der Offenlegung befreit, sofern der Mandant darauf nicht ausdrücklich verzichtet.
 
@@ -1599,7 +1591,7 @@ Das Europäische Patentamt kann vorbehaltlich der in Artikel 128 Absätze 1–4 
 - a) dem 1. Januar für Mitglieder, die an diesem Tag in der Liste eingetragen sind; oder
 - b) dem Tag der Eintragung für Mitglieder, die nach dem 1. Januar des Jahres, für das der Beitrag fällig ist, in die Liste eingetragen worden sind;
 
-entrichtet hat.[^73]
+entrichtet hat.[^75]
 
 (2) Unbeschadet der nach Artikel 134*a* Absatz 1 c) getroffenen Disziplinarmassnahmen wird die Eintragung eines zugelassenen Vertreters von Amts wegen nur gelöscht:
 
@@ -1629,7 +1621,7 @@ entrichtet hat.[^73]
 
 ## Regel 157Das Europäische Patentamt als Anmeldeamt
 
-(1) Das Europäische Patentamt ist als Anmeldeamt im Sinne des PCT[^74] zuständig, wenn der Anmelder Staatsangehöriger eines Vertragsstaats dieses Übereinkommens und des PCT ist oder dort seinen Wohnsitz oder Sitz hat. Wählt der Anmelder das Europäische Patentamt als Anmeldeamt, so ist die internationale Anmeldung unbeschadet des Absatzes 3 unmittelbar beim Europäischen Patentamt einzureichen. Artikel 75 Absatz 2 ist entsprechend anzuwenden.
+(1) Das Europäische Patentamt ist als Anmeldeamt im Sinne des PCT[^76] zuständig, wenn der Anmelder Staatsangehöriger eines Vertragsstaats dieses Übereinkommens und des PCT ist oder dort seinen Wohnsitz oder Sitz hat. Wählt der Anmelder das Europäische Patentamt als Anmeldeamt, so ist die internationale Anmeldung unbeschadet des Absatzes 3 unmittelbar beim Europäischen Patentamt einzureichen. Artikel 75 Absatz 2 ist entsprechend anzuwenden.
 
 (2) Wird das Europäische Patentamt als Anmeldeamt nach dem PCT tätig, so ist die internationale Anmeldung in deutscher, englischer oder französischer Sprache einzureichen. Der Präsident des Europäischen Patentamts kann bestimmen, dass die internationale Anmeldung und dazugehörige Unterlagen in mehreren Stücken einzureichen sind.
 
@@ -1643,7 +1635,7 @@ entrichtet hat.[^73]
 
 (2) Im Fall des Artikels 34 Absatz 3 a) PCT ist für jede weitere Erfindung, für die eine internationale vorläufige Prüfung durchzuführen ist, eine zusätzliche Gebühr für diese Prüfung zu entrichten.
 
-(3) Ist eine zusätzliche Gebühr unter Widerspruch entrichtet worden, so nimmt das Europäische Patentamt die Prüfung des Widerspruchs nach Regel 40.2 c)–e) oder Regel 68.3 c)–e) PCT[^75] vorbehaltlich der Zahlung der vorgeschriebenen Widerspruchsgebühr vor. Weitere Einzelheiten des Verfahrens bestimmt der Präsident des Europäischen Patentamts.
+(3) Ist eine zusätzliche Gebühr unter Widerspruch entrichtet worden, so nimmt das Europäische Patentamt die Prüfung des Widerspruchs nach Regel 40.2 c)–e) oder Regel 68.3 c)–e) PCT[^77] vorbehaltlich der Zahlung der vorgeschriebenen Widerspruchsgebühr vor. Weitere Einzelheiten des Verfahrens bestimmt der Präsident des Europäischen Patentamts.
 
 ## Regel 159Das Europäische Patentamt als Bestimmungsamt oder ausgewähltes Amt - Erfordernisse für den Eintritt in die europäische Phase
 
@@ -1652,7 +1644,7 @@ entrichtet hat.[^73]
 - a) die gegebenenfalls nach Artikel 153 Absatz 4 erforderliche Übersetzung der internationalen Anmeldung einzureichen;
 - b) die Anmeldungsunterlagen anzugeben, die dem europäischen Erteilungsverfahren in der ursprünglich eingereichten oder in geänderter Fassung zugrunde zu legen sind;
 - c) die Anmeldegebühr nach Artikel 78 Absatz 2 zu entrichten;
-- d)[^76] die Benennungsgebühr zu entrichten, wenn die Frist nach Regel 39 Absatz 1 früher abläuft;
+- d)[^78] die Benennungsgebühr zu entrichten, wenn die Frist nach Regel 39 Absatz 1 früher abläuft;
 - e) die Recherchengebühr zu entrichten, wenn ein ergänzender europäischer Recherchenbericht erstellt werden muss;
 - f) den Prüfungsantrag nach Artikel 94 zu stellen, wenn die Frist nach Regel 70 Absatz 1 früher abläuft;
 - g) die Jahresgebühr für das dritte Jahr nach Artikel 86 Absatz 1 zu entrichten, wenn diese Gebühr nach Regel 51 Absatz 1 früher fällig wird;
@@ -1660,23 +1652,23 @@ entrichtet hat.[^73]
 
 (2) Für Entscheidungen des Europäischen Patentamts nach Artikel 25 Absatz 2 a) PCT sind die Prüfungsabteilungen zuständig.
 
-## Regel 160[^77]Folgen der Nichterfüllung bestimmter Erfordernisse
+## Regel 160[^79]Folgen der Nichterfüllung bestimmter Erfordernisse
 
 (1) Wird die Übersetzung der internationalen Anmeldung nicht rechtzeitig eingereicht oder der Prüfungsantrag nicht rechtzeitig gestellt oder wird die Anmeldegebühr, die Recherchengebühr oder die Benennungsgebühr nicht rechtzeitig entrichtet, so gilt die europäische Patentanmeldung als zurückgenommen.
 
 (2) Stellt das Europäische Patentamt fest, dass die Anmeldung nach Absatz 1 als zurückgenommen gilt, so teilt es dies dem Anmelder mit. Regel 112 Absatz 2 ist entsprechend anzuwenden.
 
-## Regel 161[^78]Änderung der Anmeldung
+## Regel 161[^80]Änderung der Anmeldung
 
 (1) Ist das Europäische Patentamt für eine Euro-PCT-Anmeldung als Internationale Recherchenbehörde und, wenn ein Antrag nach Artikel 31 PCT gestellt wurde, auch als mit der internationalen vorläufigen Prüfung beauftragte Behörde tätig gewesen, so gibt es dem Anmelder Gelegenheit, zum schriftlichen Bescheid der Internationalen Recherchenbehörde oder zum internationalen vorläufigen Prüfungsbericht Stellung zu nehmen, und fordert ihn gegebenenfalls auf, innerhalb von sechs Monaten nach der entsprechenden Mitteilung die im schriftlichen Bescheid oder im internationalen vorläufigen Prüfungsbericht festgestellten Mängel zu beseitigen und die Beschreibung, die Patentansprüche und die Zeichnungen zu ändern. Hat das Europäische Patentamt einen ergänzenden internationalen Recherchenbericht erstellt, ergeht die Aufforderung gemäss erstem Satz in Bezug auf die Erläuterungen nach Massgabe der Regel 45*bis*.7 e) PCT. Wenn der Anmelder einer Aufforderung nach erstem oder zweitem Satz weder nachkommt noch zu ihr Stellung nimmt, gilt die Anmeldung als zurückgenommen.
 
 (2) Erstellt das Europäische Patentamt einen ergänzenden europäischen Recherchenbericht zu einer Euro-PCT-Anmeldung, so kann die Anmeldung innerhalb von sechs Monaten nach einer entsprechenden Mitteilung an den Anmelder einmal geändert werden. Die geänderte Anmeldung wird der ergänzenden europäischen Recherche zugrunde gelegt.
 
-## Regel 162[^79]Gebührenpflichtige Patentansprüche
+## Regel 162[^81]Gebührenpflichtige Patentansprüche
 
 (1) Enthalten die Anmeldungsunterlagen, die dem europäischen Erteilungsverfahren zugrunde zu legen sind, mehr als fünfzehn Ansprüche, so sind für den sechzehnten und jeden weiteren Anspruch innerhalb der Frist nach Regel 159 Absatz 1 Anspruchsgebühren nach Massgabe der Gebührenordnung zu entrichten.
 
-(2) Werden die Anspruchsgebühren nicht rechtzeitig entrichtet, so können sie noch innerhalb der Frist nach Regel 161 Absatz 1 bzw. Absatz 2 entrichtet werden. Werden innerhalb dieser Frist geänderte Ansprüche eingereicht, so werden die Anspruchsgebühren auf der Grundlage der geänderten Ansprüche berechnet und sind innerhalb dieser Frist zu entrichten.[^80]
+(2) Werden die Anspruchsgebühren nicht rechtzeitig entrichtet, so können sie noch innerhalb der Frist nach Regel 161 Absatz 1 bzw. Absatz 2 entrichtet werden. Werden innerhalb dieser Frist geänderte Ansprüche eingereicht, so werden die Anspruchsgebühren auf der Grundlage der geänderten Ansprüche berechnet und sind innerhalb dieser Frist zu entrichten.[^82]
 
 (3) Anspruchsgebühren, die innerhalb der Frist nach Absatz 1 entrichtet werden und die nach Absatz 2 zweiter Satz fälligen Gebühren übersteigen, werden zurückerstattet.
 
@@ -1686,7 +1678,7 @@ entrichtet hat.[^73]
 
 (1) Sind die Angaben über den Erfinder nach Regel 19 Absatz 1 nicht innerhalb der Frist nach Regel 159 Absatz 1 mitgeteilt worden, so fordert das Europäische Patentamt den Anmelder auf, die Angaben innerhalb von zwei Monaten zu machen.
 
-(2) Wird die Priorität einer früheren Anmeldung in Anspruch genommen und ist das Aktenzeichen der früheren Anmeldung oder deren Abschrift nach Regel 52 Absatz 1 und Regel 53 nicht innerhalb der Frist nach Regel 159 Absatz 1 eingereicht worden, so fordert das Europäische Patentamt den Anmelder auf, das Aktenzeichen oder die Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.[^81]
+(2) Wird die Priorität einer früheren Anmeldung in Anspruch genommen und ist das Aktenzeichen der früheren Anmeldung oder deren Abschrift nach Regel 52 Absatz 1 und Regel 53 nicht innerhalb der Frist nach Regel 159 Absatz 1 eingereicht worden, so fordert das Europäische Patentamt den Anmelder auf, das Aktenzeichen oder die Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.[^83]
 
 (3) Liegt dem Europäischen Patentamt bei Ablauf der in Regel 159 Absatz 1 genannten Frist ein dem Standard der Verwaltungsvorschriften zum PCT entsprechendes Sequenzprotokoll nicht vor, so wird der Anmelder aufgefordert, innerhalb von zwei Monaten ein Sequenzprotokoll einzureichen, das den vom Präsidenten des Europäischen Patentamts erlassenen Vorschriften entspricht. Regel 30 Absätze 2 und 3 ist entsprechend anzuwenden.
 
@@ -1696,7 +1688,7 @@ entrichtet hat.[^73]
 
 (6) Werden die in den Absätzen 1, 4 und 5 genannten Mängel nicht rechtzeitig beseitigt, so wird die europäische Patentanmeldung zurückgewiesen. Wird der in Absatz 2 genannte Mangel nicht rechtzeitig beseitigt, so geht das Prioritätsrecht für die Anmeldung verloren.
 
-## Regel 164[^82]Einheitlichkeit der Erfindung und weitere Recherchen
+## Regel 164[^84]Einheitlichkeit der Erfindung und weitere Recherchen
 
 (1) Ist das Europäische Patentamt der Auffassung, dass die Anmeldungsunterlagen, die der ergänzenden europäischen Recherche zugrunde zu legen sind, den Anforderungen an die Einheitlichkeit der Erfindung nicht entsprechen, so:
 
@@ -1724,13 +1716,13 @@ entrichtet hat.[^73]
 
 Eine Euro‑PCT‑Anmeldung gilt als Stand der Technik nach Artikel 54 Absatz 3, wenn die in Artikel 153 Absatz 3 oder 4 festgelegten Voraussetzungen erfüllt sind und die Anmeldegebühr nach Regel 159 Absatz 1 c) entrichtet worden ist.
 
-# Übergangsbestimmungen der Änderung vom 21. Oktober 2008[^83]
+# Übergangsbestimmungen der Änderung vom 21. Oktober 2008[^85]
 
 (1) Die mit Artikel 1 Nummern 5–8, 10–17 und 20 dieses Beschlusses neu gefassten Bestimmungen der Ausführungsordnung treten am 1. April 2009 in Kraft.
 
 (2) Die mit Artikel 1 Nummern 1–4, 9, 18 und 19 dieses Beschlusses neu gefassten Bestimmungen der Ausführungsordnung treten am 1. April 2009 in Kraft und gelten für europäische Patentanmeldungen, die ab diesem Zeitpunkt eingereicht werden, sowie für internationale Anmeldungen, die ab diesem Zeitpunkt in die regionale Phase eintreten.
 
-# Übergangsbestimmungen der Änderung vom 25. März 2009[^84]
+# Übergangsbestimmungen der Änderung vom 25. März 2009[^86]
 
 (1) Die in Artikel 1 dieses Beschlusses genannten Vorschriften treten am 1. April 2010 in Kraft.
 
@@ -1738,91 +1730,95 @@ Eine Euro‑PCT‑Anmeldung gilt als Stand der Technik nach Artikel 54 Absatz 3,
 
 (3) Die durch Artikel 1 Nummer 8 dieses Beschlusses geänderte Regel 161 gilt für europäische Patentanmeldungen, zu denen vor dem 1. April 2010 keine Mitteilung nach der geltenden Regel 161 ergangen ist.
 
-# Übergangsbestimmungen der Änderung vom 25. März 2009[^85]
+# Übergangsbestimmungen der Änderung vom 25. März 2009[^87]
 
 (1) Dieser Beschluss tritt am 1. April 2010 in Kraft.
 
 (2) Regel 36 Absätze (1) und (2) in der durch diesen Beschluss geänderten Fassung sind auf Teilanmeldungen anzuwenden, die ab diesem Datum eingereicht werden.
 
-# Übergangsbestimmungen der Änderung vom 28. Oktober 2009[^86]
+# Übergangsbestimmungen der Änderung vom 28. Oktober 2009[^88]
 
 (1) Die in Artikel 1 dieses Beschlusses genannten Vorschriften treten am 1. Januar 2011 in Kraft.
 
 (2) Die durch Artikel 1 Absatz 1 dieses Beschlusses geänderte Regel 141 sowie die neue durch diesen Beschluss eingeführte Regel 70*b* gelten für europäische Patentanmeldungen und internationale Anmeldungen, die ab diesem Datum eingereicht werden.
 
-# Übergangsbestimmungen der Änderung vom 26. Oktober 2010[^87]
+# Übergangsbestimmungen der Änderung vom 26. Oktober 2010[^89]
 
 (1) Dieser Beschluss tritt am 26. Oktober 2010 in Kraft.
 
 (2) Unbeschadet des Artikels 3 des Beschlusses CA/D 2/09 des Verwaltungsrats gilt die mit Artikel 1 dieses Beschlusses neu gefasste Regel 36 Absatz 1 für ab dem 1. April 2010 eingereichte Teilanmeldungen.
 
-# Übergangsbestimmungen der Änderung vom 26. Oktober 2010[^88]
+# Übergangsbestimmungen der Änderung vom 26. Oktober 2010[^90]
 
 (1) Dieser Beschluss tritt am 1. Mai 2011 in Kraft.
 
 (2) Die mit Artikel 1 dieses Beschlusses neu gefassten Regeln 161 und 162 EPÜ gelten für Euro-PCT-Anmeldungen, für die bis 1. Mai 2011 keine Mitteilung nach den geltenden Regeln 161 und 162 EPÜ ergangen ist.
 
-# Übergangsbestimmungen der Änderung vom 26. Oktober 2010[^89]
+# Übergangsbestimmungen der Änderung vom 26. Oktober 2010[^91]
 
 (1) Die in Artikel 1 dieses Beschlusses genannten Bestimmungen treten am 1. April 2012 in Kraft.
 
 (2) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 71 EPÜ und neu eingefügte Regel 71*a* EPÜ gelten für europäische Patentanmeldungen, für die bis zum Tag des Inkrafttretens dieser Bestimmungen keine Mitteilung nach der bisherigen Regel 71 Absatz (3) EPÜ versandt wurde.
 
-# Übergangsbestimmungen der Änderung vom 27. Juni 2012[^90]
+# Übergangsbestimmungen der Änderung vom 27. Juni 2012[^92]
 
 (1) Dieser Beschluss tritt am 1. April 2013 in Kraft.
 
 (2) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 53 EPÜ gilt für europäische und Euro-PCT-Anmeldungen sowie europäische Patente, für die bei Inkrafttreten der geänderten Vorschrift noch keine Aufforderung nach Regel 53 (3) EPÜ ergangen ist.
 
-# Übergangsbestimmungen der Änderung vom 16. Oktober 2013[^91]
+# Übergangsbestimmungen der Änderung vom 16. Oktober 2013[^93]
 
 (1) Dieser Beschluss tritt am 1. April 2014 in Kraft.
 
 (2) Er gilt für Teilanmeldungen, die ab diesem Datum eingereicht werden.
 
-# Übergangsbestimmungen der Änderung vom 13. Dezember 2013[^92]
+# Übergangsbestimmungen der Änderung vom 13. Dezember 2013[^94]
 
 (1) Regel 6 EPÜ und Artikel 14 (1) der Gebührenordnung in der gemäss Artikel 1 und Artikel 2 dieses Beschlusses geänderten Fassung gelten für europäische Patentanmeldungen, die ab dem 1. April 2014 eingereicht werden, sowie für internationale Anmeldungen, die ab diesem Zeitpunkt in die europäische Phase eintreten.
 
 (2) Regel 6 EPÜ und Artikel 14 (1) der Gebührenordnung in der gemäss Artikel 1 und Artikel 2 dieses Beschlusses geänderten Fassung gelten für Einsprüche und Beschwerden, die ab dem 1. April 2014 eingelegt werden, sowie für Überprüfungsanträge und Anträge auf Beschränkung oder Widerruf, die ab diesem Zeitpunkt gestellt werden.
 
-# Übergangsbestimmungen der Änderung vom 16. Oktober 2013[^93]
+# Übergangsbestimmungen der Änderung vom 16. Oktober 2013[^95]
 
 (1) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 164 (1) EPÜ gilt für alle Anmeldungen, für die der ergänzende europäische Recherchenbericht nach Artikel 153 (7) EPÜ bei ihrem Inkrafttreten nicht erstellt worden ist.
 
 (2) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 164 (2) EPÜ gilt für alle Anmeldungen, für die die erste Mitteilung nach Artikel 94 (3) EPÜ und Regel 71 (1) und (2) EPÜ bzw. gegebenenfalls Regel 71 (3) EPÜ bei ihrem Inkrafttreten nicht erstellt worden ist.
 
-# Übergangsbestimmungen der Änderung vom 14. Oktober 2015[^94]
+# Übergangsbestimmungen der Änderung vom 14. Oktober 2015[^96]
 
 Die in Artikel 1 dieses Beschlusses enthaltene Bestimmung gilt für alle europäischen Patente, für die in der mündlichen Verhandlung am oder nach dem Tag ihres Inkrafttretens eine Entscheidung nach Artikel 106 Absatz 2 oder Artikel 111 Absatz 2 EPÜ erlassen wird.
 
-# Übergangsbestimmungen der Änderung vom 14. Oktober 2015[^95]
+# Übergangsbestimmungen der Änderung vom 14. Oktober 2015[^97]
 
 Die in Artikel 1 dieses Beschlusses genannten Vorschriften gelten für alle europäischen Patentanmeldungen und Patente mit der Massgabe, dass die in Regel 147 (3) EPÜ vorgesehene 5-jährige Aufbewahrungsdauer unabhängig davon, wann eine Unterlage in die elektronische Akte aufgenommen wurde, nicht vor dem 31. Dezember 2018 endet.
 
-# Übergangsbestimmungen der Änderung vom 14. Dezember 2016[^96]
+# Übergangsbestimmungen der Änderung vom 14. Dezember 2016[^98]
 
 Die neu gefasste Regel 162 (2) EPÜ ist auf alle Euro-PCT-Anmeldungen anzuwenden, für die bei Inkrafttreten die Mitteilung nach den Regeln 161 und 162 EPÜ noch nicht ergangen ist.
 
-# Übergangsbestimmungen der Änderung vom 28. Juni 2017[^97]
+# Übergangsbestimmungen der Änderung vom 28. Juni 2017[^99]
 
 Die neu gefassten Regeln 32 und 33 EPÜ gelten für europäische Patentanmeldungen, die beim Inkrafttreten des Beschlusses anhängig sind, und für europäische Patentanmeldungen, die nach diesem Zeitpunkt eingereicht werden.
 
-# Übergangsbestimmungen der Änderung vom 29. Juni 2017[^98]
+# Übergangsbestimmungen der Änderung vom 29. Juni 2017[^100]
 
 Die neu gefassten Regeln 27 und 28 EPÜ sind anzuwenden auf ab diesem Datum eingereichte europäische Patentanmeldungen sowie auf zu diesem Zeitpunkt anhängige europäische Patentanmeldungen und europäische Patente.
 
-# Übergangsbestimmungen der Änderung vom 5. Oktober 2017[^99]
+# Übergangsbestimmungen der Änderung vom 5. Oktober 2017[^101]
 
 Die mit diesem Beschluss neu gefasste Regel 51 Absatz 1 EPÜ ist auf alle Anmeldungen anzuwenden, bei denen die Jahresgebühr ab dem 1. April 2018 entrichtet wird.
 
-# Übergangsbestimmungen der Änderung vom 12. Dezember 2019[^100]
+# Übergangsbestimmungen der Änderung vom 12. Dezember 2019[^102]
 
 Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 103 EPÜ gilt für Beschwerden, die bei Inkrafttreten des Beschlusses anhängig sind und für Beschwerden, die nach diesem Zeitpunkt eingelegt werden.
 
-# Übergangsbestimmungen der Änderung vom 26. März 2020[^101]
+# Übergangsbestimmungen der Änderung vom 26. März 2020[^103]
 
 Die mit Artikel 1 dieses Beschlusses geänderte Regel 142 Absatz 2 gilt für alle Ver-fahren, die an diesem Datum bereits unterbrochen sind oder ab diesem Datum unter-brochen werden.
+
+# Übergangsbestimmungen der Änderung vom 15. Dezember 2020[^104]
+
+Die mit Artikel 1 dieses Beschlusses geänderte Regel 19 EPÜ tritt am 1. April 2021 in Kraft. Die neu gefasste Regel 19 (1) EPÜ ist auf jede an oder nach diesem Tag eingereichte oder berichtigte Erfindernennung anzuwenden. Die neu gefasste Regel 19 (1) EPÜ ist auch auf jede an oder nach diesem Tag in die europäische Phase eintretende internationale Anmeldung anzuwenden.
 
 Geltungsbereich der Ausführungsordnung
 
@@ -1839,91 +1835,94 @@ Geltungsbereich der Ausführungsordnung
 [^11]: Eingefügt durch Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 30. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2017 7193).
 [^12]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 30. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2017 7193).
 [^13]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^14]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 29. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 7201). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^15]: Eingefügt durch Art. 2 des Beschlusses des Verwaltungsrats vom 29. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 7201). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^16]: SR 0.232.145.1
-[^17]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 28. Juni 2017, in Kraft seit 1. Okt. 2017 (AS 2017 7203). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^18]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 28. Juni 2017, in Kraft seit 1. Okt. 2017 (AS 2017 7203). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^19]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. April 2014 (AS 2014 2403). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^20]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 471). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^21]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^22]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^23]: Eingefügt durch Art. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. April 2014 (AS 2014 2403). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^24]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^25]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 6. März 2008 (AS 2008 1745). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^26]: Fassung gemäss Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^27]: Fassung gemäss Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^28]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 5. Okt. 2017, in Kraft seit 1. April 2018 (AS 2018 2763). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^29]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 14. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 7199).
-[^30]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 27. Juni 2012, in Kraft seit 1. April 2013 (AS 2013 929). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^31]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 471). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^32]: Verweis gemäss Art. 2 des Beschlusses des Verwaltungsrats vom 30. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2017 7193).
-[^33]: Fassung gemäss Art. 1 Ziff. 7 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^34]: Eingefügt durch Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^35]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^36]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^37]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^38]: Eingefügt durch Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^39]: Eingefügt durch Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 28. Okt. 2009, in Kraft seit 1. Jan. 2011 (AS 2010 4443). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^40]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^41]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^14]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 15. Dez. 2020, in Kraft seit 1. April 2021 (AS 2021 224). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^15]: Aufgehoben durch Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 15. Dez. 2020, mit Wirkung 1. April 2021 (AS 2021 224).
+[^16]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 29. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 7201). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^17]: Eingefügt durch Art. 2 des Beschlusses des Verwaltungsrats vom 29. Juni 2017, in Kraft seit 1. Juli 2017 (AS 2017 7201). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^18]: SR 0.232.145.1
+[^19]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 28. Juni 2017, in Kraft seit 1. Okt. 2017 (AS 2017 7203). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^20]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 28. Juni 2017, in Kraft seit 1. Okt. 2017 (AS 2017 7203). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^21]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. April 2014 (AS 2014 2403). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^22]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 471). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^23]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^24]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^25]: Eingefügt durch Art. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. April 2014 (AS 2014 2403). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^26]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^27]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 6. März 2008 (AS 2008 1745). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^28]: Fassung gemäss Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^29]: Fassung gemäss Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^30]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 5. Okt. 2017, in Kraft seit 1. April 2018 (AS 2018 2763). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^31]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 14. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 7199).
+[^32]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 27. Juni 2012, in Kraft seit 1. April 2013 (AS 2013 929). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^33]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 471). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^34]: Verweis gemäss Art. 2 des Beschlusses des Verwaltungsrats vom 30. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2017 7193).
+[^35]: Fassung gemäss Art. 1 Ziff. 7 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^36]: Eingefügt durch Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^37]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^38]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^39]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^40]: Eingefügt durch Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^41]: Eingefügt durch Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 28. Okt. 2009, in Kraft seit 1. Jan. 2011 (AS 2010 4443). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 [^42]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 [^43]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 [^44]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^45]: Aufgehoben durch Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, mit Wirkung seit 1. April 2012 (AS 2011 3303).
-[^46]: Eingefügt durch Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^47]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Mai 2016 (AS 2017 2095). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^48]: Fassung gemäss Art. 1 Ziff. 13 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^49]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303).
-[^50]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 12. Dez. 2019, in Kraft seit 1. April 2020 (AS 2020 1471). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^51]: Verweis gemäss Art. 2 des Beschlusses des Verwaltungsrats vom 30. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2017 7193).
-[^52]: Fassung gemäss Art. 1 Abs. 1 des Beschlusses des Verwaltungsrats vom 15. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2021 84).
-[^53]: Fassung gemäss Art. 1 Abs. 2 des Beschlusses des Verwaltungsrats vom 15. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2021 84).
-[^54]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^55]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^56]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^45]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^46]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^47]: Aufgehoben durch Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, mit Wirkung seit 1. April 2012 (AS 2011 3303).
+[^48]: Eingefügt durch Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^49]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Mai 2016 (AS 2017 2095). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^50]: Fassung gemäss Art. 1 Ziff. 13 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^51]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. April 2012 (AS 2011 3303).
+[^52]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 12. Dez. 2019, in Kraft seit 1. April 2020 (AS 2020 1471). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^53]: Verweis gemäss Art. 2 des Beschlusses des Verwaltungsrats vom 30. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2017 7193).
+[^54]: Fassung gemäss Art. 1 Abs. 1 des Beschlusses des Verwaltungsrats vom 15. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2021 84).
+[^55]: Fassung gemäss Art. 1 Abs. 2 des Beschlusses des Verwaltungsrats vom 15. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2021 84).
+[^56]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
 [^57]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^58]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^59]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 28. März 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3515).
-[^60]: Fassung gemäss Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^61]: Fassung gemäss Art. 1 Ziff. 6 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^62]: Fassung gemäss Art. 1 Ziff. 7 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^63]: Fassung gemäss Art. 1 Ziff. 8 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^64]: Fassung gemäss Art. 1 Ziff. 9 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
-[^65]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. Nov. 2014 (AS 2014 3275).
-[^66]: Fassung gemäss Art. 1 Ziff. 7 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^67]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 28. Okt. 2009, in Kraft seit 1. Jan. 2011 (AS 2010 4443). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^68]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 26. März 2020, in Kraft seit 1. Juli 2020 (AS 2020 2877). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^69]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Nov. 2016 (AS 2017 2097).
-[^70]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Nov. 2016 (AS 2017 2097).
-[^71]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Nov. 2016 (AS 2017 2097). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^72]: Fassung gemäss Art. 1 Ziff. 15 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^73]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 7. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2019 345).
-[^74]: SR 0.232.141.1
-[^75]: SR 0.232.141.1
-[^76]: Fassung gemäss Art. 1 Ziff. 18 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^77]: Fassung gemäss Art. 1 Ziff. 19 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^78]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. Mai 2011 (AS 2011 1513). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^79]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. Mai 2011 (AS 2011 1513). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^80]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 14. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 7199). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^81]: Fassung gemäss Art. 1 Ziff. 20 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^82]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. Nov. 2014 (AS 2014 3275). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-[^83]: AS 2009 2539 Art. 2
-[^84]: AS 2010 83 Art. 2
-[^85]: AS 2010 471 Art. 2
-[^86]: AS 2010 4443 Art. 2
-[^87]: AS 2010 5923 Art. 2
-[^88]: AS 2011 1513 Art. 2
-[^89]: AS 2011 3303 Art. 2
-[^90]: AS 2013 929 Art. 2
-[^91]: AS 2014 2403 Art. 2
-[^92]: AS 2014 2405 Art. 4
-[^93]: AS 2014 3275 Art. 3
-[^94]: AS 2017 2095 Art. 2
-[^95]: AS 2017 2097 Art. 2 Abs. 2
-[^96]: AS 2017 7199 Art. 3
-[^97]: AS 2017 7203 Art. 2
-[^98]: AS 2017 7201 Art. 3
-[^99]: AS 2018 2763 Art. 3
-[^100]: AS 2020 1471 Art. 2
-[^101]: AS 2020 2877 Art. 2
+[^58]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^59]: Fassung gemäss Art. 1 Ziff. 3 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^60]: Fassung gemäss Art. 1 Ziff. 4 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^61]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 28. März 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3515).
+[^62]: Fassung gemäss Art. 1 Ziff. 5 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^63]: Fassung gemäss Art. 1 Ziff. 6 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^64]: Fassung gemäss Art. 1 Ziff. 7 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^65]: Fassung gemäss Art. 1 Ziff. 8 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^66]: Fassung gemäss Art. 1 Ziff. 9 des Beschlusses des Verwaltungsrats vom 15. Okt. 2014, in Kraft seit 1. April 2015 (AS 2015 4199).
+[^67]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. Nov. 2014 (AS 2014 3275).
+[^68]: Fassung gemäss Art. 1 Ziff. 7 des Beschlusses des Verwaltungsrats vom 25. März 2009, in Kraft seit 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^69]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 28. Okt. 2009, in Kraft seit 1. Jan. 2011 (AS 2010 4443). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^70]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 26. März 2020, in Kraft seit 1. Juli 2020 (AS 2020 2877). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^71]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Nov. 2016 (AS 2017 2097).
+[^72]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Nov. 2016 (AS 2017 2097).
+[^73]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 14. Okt. 2015, in Kraft seit 1. Nov. 2016 (AS 2017 2097). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^74]: Fassung gemäss Art. 1 Ziff. 15 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^75]: Fassung gemäss Art. 1 des Beschlusses des Verwaltungsrats vom 7. Juni 2018, in Kraft seit 1. Jan. 2019 (AS 2019 345).
+[^76]: SR 0.232.141.1
+[^77]: SR 0.232.141.1
+[^78]: Fassung gemäss Art. 1 Ziff. 18 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^79]: Fassung gemäss Art. 1 Ziff. 19 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^80]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. Mai 2011 (AS 2011 1513). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^81]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 26. Okt. 2010, in Kraft seit 1. Mai 2011 (AS 2011 1513). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^82]: Fassung gemäss Art. 1 Ziff. 2 des Beschlusses des Verwaltungsrats vom 14. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2017 7199). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^83]: Fassung gemäss Art. 1 Ziff. 20 des Beschlusses des Verwaltungsrats vom 21. Okt. 2008, in Kraft seit 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^84]: Fassung gemäss Art. 1 Ziff. 1 des Beschlusses des Verwaltungsrats vom 16. Okt. 2013, in Kraft seit 1. Nov. 2014 (AS 2014 3275). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+[^85]: AS 2009 2539 Art. 2
+[^86]: AS 2010 83 Art. 2
+[^87]: AS 2010 471 Art. 2
+[^88]: AS 2010 4443 Art. 2
+[^89]: AS 2010 5923 Art. 2
+[^90]: AS 2011 1513 Art. 2
+[^91]: AS 2011 3303 Art. 2
+[^92]: AS 2013 929 Art. 2
+[^93]: AS 2014 2403 Art. 2
+[^94]: AS 2014 2405 Art. 4
+[^95]: AS 2014 3275 Art. 3
+[^96]: AS 2017 2095 Art. 2
+[^97]: AS 2017 2097 Art. 2 Abs. 2
+[^98]: AS 2017 7199 Art. 3
+[^99]: AS 2017 7203 Art. 2
+[^100]: AS 2017 7201 Art. 3
+[^101]: AS 2018 2763 Art. 3
+[^102]: AS 2020 1471 Art. 2
+[^103]: AS 2020 2877 Art. 2
+[^104]: AS 2021 224 Art. 2
