@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordonnance du 18 décembre 2013 sur le système central d'information sur les visas et sur le système national d'information sur les visas (Ordonnance VIS, OVIS)"
 short: "OVIS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système central d’information sur les visas et sur le sy
 
 (Ordonnance VIS, OVIS)
 
-du 18 décembre 2013 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 décembre 2013 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -457,7 +457,7 @@ La sécurité des données est régie par:
 
 - a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^51];
 - b.[^52] l’ordonnance du 27 mai 2020 sur les cyberrisques[^53];
-- c.[^54] les directives du Conseil fédéral du 16 janvier 2019 concernant la sécurité informatique dans l’administration fédérale[^55].
+- c.[^54] ...
 
 ###### Art. 35 Statistiques
 
@@ -473,7 +473,7 @@ La sécurité des données est régie par:
 
 ###### Art. 36 Conseillers à la protection des données
 
-<sup>1</sup> Le conseiller à la protection des données du DFJP contribue à faire respecter les dispositions relatives à la protection des données. Il coordonne l’exécution des tâches visées à l’al. 2 avec les offices concernés.[^56]
+<sup>1</sup> Le conseiller à la protection des données du DFJP contribue à faire respecter les dispositions relatives à la protection des données. Il coordonne l’exécution des tâches visées à l’al. 2 avec les offices concernés.[^55]
 
 <sup>2</sup>
 
@@ -491,13 +491,13 @@ Les conseillers à la protection des données des offices concernés veillent, d
 
 <sup>2</sup> Dans l’exercice de ses tâches, le PFPDT collabore avec le Contrôleur européen de la protection des données; il est le point de contact national de ce dernier.
 
-<sup>3</sup> Le PFPDT est l’autorité nationale au sens de l’art. 41, par. 1, du règlement VIS UE[^57] et des art. 8, par. 5, et 11 de la décision VIS UE[^58]. Il est chargé de remplir les tâches définies dans ces articles.
+<sup>3</sup> Le PFPDT est l’autorité nationale au sens de l’art. 41, par. 1, du règlement VIS UE[^56] et des art. 8, par. 5, et 11 de la décision VIS UE[^57]. Il est chargé de remplir les tâches définies dans ces articles.
 
 # Chapitre 6 Dispositions finales
 
 ###### Art. 38 Abrogation d’un autre acte
 
-L’ordonnance VIS du 6 juillet 2011[^59] est abrogée.
+L’ordonnance VIS du 6 juillet 2011[^58] est abrogée.
 
 ###### Art. 39 Modification d’un autre acte
 
@@ -515,21 +515,21 @@ Annexe 1
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^60];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^61];
-- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^62];
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^63];
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^64];
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^65].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^59];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^60];
+- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^61];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^62];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^63];
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^64].
 
 # 2. Accords d’association à Dublin
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^66];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^67];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^68];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^69].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse[^65];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^66];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^67];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^68].
 
 Annexe 2
 
@@ -542,7 +542,7 @@ Annexe 2
 Niveaux d’accès:
 
 - A Consulter en ligne
-- B Traiter et transférer les données au C-VIS conformément au règlement VIS UE[^70]
+- B Traiter et transférer les données au C-VIS conformément au règlement VIS UE[^69]
 - Vide Pas d’accès
 
 Unités organisationnelles:
@@ -604,7 +604,7 @@ TAF Tribunal administratif fédéral: quatrième, cinquième et sixième cours
 | Lieu et date de la décision | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Sur mandat de représentation <br>d’un autre État Schengen (oui/non) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Nom et adresse de l’autorité | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Territoire sur lequel le titulaire est autorisé à voyager conformément au code des visas UE[^71] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
+| Territoire sur lequel le titulaire est autorisé à voyager conformément au code des visas UE[^70] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Nombre d’entrées autorisées durant la période de validité | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Durée de validité du visa: dates de début et de fin | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Catégorie de visa | B | A | B | B | A | A | A | A | A | B | A | A | A | A | A | A |
@@ -654,7 +654,7 @@ TAF Tribunal administratif fédéral: quatrième, cinquième et sixième cours
 | Durée du séjour autorisé par le visa (> 90 jours) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
 | Communication des visas délivrés | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Dossier VIS Mail (annonces) | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Annexes concernant le demandeur de visa[^72] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
+| Annexes concernant le demandeur de visa[^71] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
 | Émoluments et frais | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
 
 Annexe 3
@@ -688,9 +688,9 @@ Unités organisationnelles:
 
 ## C-VIS
 
-| Dénomination des champs de données | SEM I statistiques | SEM II<br>visas | SEM III<br>asile Application du règlement Dublin UE<sup>[^73]</sup> | SEM IV asile Procédure d’asile | MIGRA et OCF en tant qu’autorités émettrices de visas | OCF<br>contrôle frontières | RSE | DFAE | CP<br>sur territoire suisse | CE Fedpol |
+| Dénomination des champs de données | SEM I statistiques | SEM II<br>visas | SEM III<br>asile Application du règlement Dublin UE<sup>[^72]</sup> | SEM IV asile Procédure d’asile | MIGRA et OCF en tant qu’autorités émettrices de visas | OCF<br>contrôle frontières | RSE | DFAE | CP<br>sur territoire suisse | CE Fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|
-| I. Données du dépôt de la demande |  |  |  |  |  |  |  |  |  |  |
+| **I. Données du dépôt de la demande** |  |  |  |  |  |  |  |  |  |  |
 | Numéro de la demande |  | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | État de la procédure: demande déposée | A | A |  |  | A | A | A | A | A | A |
 | Sur mandat de représentation d’un autre État Schengen (oui/non) |  | A |  |  | A |  | A | A |  | A |
@@ -725,12 +725,12 @@ Unités organisationnelles:
 | Mention «sans objet», car les empreintes ne peuvent être produites | A | A |  |  | A |  | A | A |  |  |
 | Mention «sans objet», car les empreintes ne sont pas obligatoires | A | A |  |  | A |  | A | A |  |  |
 | Saisie empreintes digitales (oui/non) |  |  |  |  |  | A |  |  | A |  |
-| II. Données en cas de délivrance du visa |  |  |  |  |  |  |  |  |  |  |
+| **II. Données en cas de délivrance du visa** |  |  |  |  |  |  |  |  |  |  |
 | État de la procédure: visa délivré ou procédure close en raison du retrait de la demande | A | A | A | A | A | A | A | A | A | A |
 | Lieu et date de la décision | A | A |  | A | A | A | A | A | A | A |
 | Sur mandat de représentation d’un autre État Schengen (oui/non) |  | A | A | A | A | A | A | A | A | A |
 | Nom et adresse de l’autorité | A | A | A | A | A | A | A | A | A | A |
-| Territoire sur lequel le titulaire est autorisé à voyager conformément au code des visas UE[^74] | A | A |  | A | A | A | A | A | A | A |
+| Territoire sur lequel le titulaire est autorisé à voyager conformément au code des visas UE[^73] | A | A |  | A | A | A | A | A | A | A |
 | Nombre d’entrées autorisées durant la période de validité |  | A |  | A | A | A | A | A | A | A |
 | Durée de validité du visa: dates du début et de fin |  | A | A | A | A | A | A | A | A | A |
 | Type de visa | A | A | A | A | A | A | A | A | A | A |
@@ -738,25 +738,25 @@ Unités organisationnelles:
 | Visa délivré sur un feuillet séparé (oui/non) |  | A |  | A | A | A | A | A | A | A |
 | Vignette visa remplie à la main |  | A |  | A | A | A | A | A | A | A |
 | Durée du séjour autorisé par le visa |  | A | A | A | A | A | A | A | A | A |
-| III. Données en cas d’interruption de l’examen de la demande |  |  |  |  |  |  |  |  |  |  |
+| **III. Données en cas d’interruption de l’examen de la demande** |  |  |  |  |  |  |  |  |  |  |
 | État de la procédure: interrompue | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Sur mandat de représentation d’un autre État Schengen (oui/non) |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Nom et adresse de l’autorité | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Lieu et date de la décision | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | État Schengen compétent pour traiter la demande |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
-| IV. Données en cas de refus du visa |  |  |  |  |  |  |  |  |  |  |
+| **IV. Données en cas de refus du visa** |  |  |  |  |  |  |  |  |  |  |
 | État de la procédure: refusé | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Sur mandant de représentation d’un autre État Schengen (oui/non) |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Nom et adresse de l’autorité | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Lieu et date de la décision | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Motifs du refus | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
-| V. Données en cas d’annulation ou de révocation du visa |  |  |  |  |  |  |  |  |  |  |
+| **V. Données en cas d’annulation ou de révocation du visa** |  |  |  |  |  |  |  |  |  |  |
 | État de la procédure: annulation/révocation | A | A |  | A | A | A | A | A | A | A |
 | Sur mandat de représentation d’un autre État Schengen (oui/non) |  | A |  | A | A | A | A | A | A | A |
 | Nom et adresse de l’autorité | A | A |  | A | A | A | A | A | A | A |
 | Lieu et date de la décision | A | A |  | A | A | A | A | A | A | A |
 | Motifs d’annulation ou de révocation<br>(à insérer manuellement) | A | A |  | A | A | A | A | A | A | A |
-| VI. Données en cas de prolongation du visa |  |  |  |  |  |  |  |  |  |  |
+| **VI. Données en cas de prolongation du visa** |  |  |  |  |  |  |  |  |  |  |
 | État de la procédure: prolongation | A | A | A | A | A | A | A | A | A | A |
 | Sur mandat de représentation d’un autre État Schengen (oui/non) |  | A | A | A | A | A | A | A | A | A |
 | Nom et adresse de l’autorité | A | A | A | A | A | A | A | A | A | A |
@@ -767,7 +767,7 @@ Unités organisationnelles:
 | Territoire sur lequel le titulaire du visa est autorisé à voyager si la validité territoriale diffère du visa d’origine | A | A |  | A | A | A | A | A | A | A |
 | Type de visa prolongé | A | A | A | A | A | A | A | A | A | A |
 | Motifs de la prolongation | A | A |  | A | A | A | A | A | A | A |
-| VII. Liens entre les demandes |  |  |  |  |  |  |  |  |  |  |
+| **VII. Liens entre les demandes** |  |  |  |  |  |  |  |  |  |  |
 | Dossiers liés (parenté: conjoint, enfants) |  | A | A<sup>2</sup> | A<sup>2</sup> | A | A | A | A | A |  |
 | Dossiers liés (groupe) |  | A |  |  | A | A | A | A | A |  |
 | Dossiers successifs du demandeur | A | A |  | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
@@ -778,7 +778,7 @@ Annexe 4
 
 # Modification d’un autre acte
 
-...[^75]
+...[^74]
 
 [^1]: RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: R (CE) no 767/2008 du Parlement européen et du Conseil du 9 juil. 2008 concernant le système d’information sur les visas (VIS) et l’échange de données entre les États membres sur les visas de court séjour (règlement VIS), JO L 218 du 13.8.2008, p. 60; modifié en dernier lieu par le R (UE) no 610/2013, JO L 182 du 29.6.2013, p. 1.
@@ -833,25 +833,24 @@ Annexe 4
 [^51]: RS 235.11
 [^52]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
 [^53]: RS 120.73
-[^54]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^55]: FF 2019 1283
-[^56]: Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
-[^57]: Cf. note de bas de page relative à l’art. 2, let. a.
-[^58]: Cf. note de bas de page relative à l’art. 21, al. 1.
-[^59]: [RO 2011 3861 4379 4451]
-[^60]: RS 0.362.31
-[^61]: RS 0.362.1
-[^62]: RS 0.362.11
-[^63]: RS 0.362.32
-[^64]: RS 0.362.33
-[^65]: RS 0.362.311
-[^66]: RS 0.142.392.68
-[^67]: RS 0.362.32
-[^68]: RS 0.142.393.141
-[^69]: RS 0.142.395.141
-[^70]: Cf. note de bas de page relative à l’art. 2, let. a.
-[^71]: Cf. note de bas de page relative à l’art. 6, al. 1.
-[^72]: Ces annexes sont sous forme pdf (documents du demandeur de visa, notices) et seront remplacées ultérieurement, quand tous les documents seront scannés, par un e-dossier.
-[^73]: Cf. note de bas de page relative à l’art. 15, al. 1.
-[^74]: Cf. note de bas de page relative à l’art. 6, al. 1.
-[^75]: La mod. peut être consultée au RO 2014 3.
+[^54]: Abrogée par l’annexe ch. 4 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^55]: Nouvelle teneur selon le ch. II de l’O du 2 sept. 2015, en vigueur depuis le 1er oct. 2015 (RO 2015 3047).
+[^56]: Cf. note de bas de page relative à l’art. 2, let. a.
+[^57]: Cf. note de bas de page relative à l’art. 21, al. 1.
+[^58]: [RO 2011 3861 4379 4451]
+[^59]: RS 0.362.31
+[^60]: RS 0.362.1
+[^61]: RS 0.362.11
+[^62]: RS 0.362.32
+[^63]: RS 0.362.33
+[^64]: RS 0.362.311
+[^65]: RS 0.142.392.68
+[^66]: RS 0.362.32
+[^67]: RS 0.142.393.141
+[^68]: RS 0.142.395.141
+[^69]: Cf. note de bas de page relative à l’art. 2, let. a.
+[^70]: Cf. note de bas de page relative à l’art. 6, al. 1.
+[^71]: Ces annexes sont sous forme pdf (documents du demandeur de visa, notices) et seront remplacées ultérieurement, quand tous les documents seront scannés, par un e-dossier.
+[^72]: Cf. note de bas de page relative à l’art. 15, al. 1.
+[^73]: Cf. note de bas de page relative à l’art. 6, al. 1.
+[^74]: La mod. peut être consultée au RO 2014 3.
