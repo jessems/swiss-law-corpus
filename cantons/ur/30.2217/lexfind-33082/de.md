@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-02-26"
-source: "https://www.lexfind.ch/tolv/200152/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200940/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 26. Januar 20211; Stand am 26. Februar 2021)
+(vom 26. März 20211; Stand am 1. April 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -33,13 +33,13 @@ bei Präsenzveranstaltungen eine Gesichtsmaske tragen.
 Unterricht wesentlich erschwert.
 Artikel 2
 
-Strafbestimmung
+Besondere Bestimmung für politische und zivilgesellschaftliche Kundgebungen
 
-Widerhandlungen gegen die Vorschriften dieses Reglements werden
-gemäss Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich
-geahndet.
+In Abweichung von Artikel 6c Absatz 2 der Covid-19-Verordnung besondere
+Lage6 sind politische und zivilgesellschaftliche Kundgebungen von mehr als
+300 Personen verboten.
 
-AB vom 29. Januar 2021
+AB vom 1. April 2021
 SR 818.101
 3
 SR 818.101.1
@@ -47,6 +47,8 @@ SR 818.101.1
 RB 30.2111
 5
 RB 30.2215
+6
+SR 818.101.26
 1
 2
 
@@ -55,18 +57,19 @@ RB 30.2215
 30.2217
 Artikel 3
 
+Strafbestimmung
+
+Widerhandlungen gegen die Vorschriften dieses Reglements werden
+gemäss Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich
+geahndet.
+Artikel 4
+
 Inkrafttreten und Geltungsdauer
 
-Dieses Reglement tritt am 28. Januar 2021 um 0.00 Uhr in Kraft. Es gilt bis
-zum 1. April 2021.6 7
+Dieses Reglement tritt am 1. April 2021 in Kraft. Es gilt bis zum
+30. April 2021.
 Im Auftrag des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
-
-Dringliche Veröffentlichung vom 26 Januar 2021 im Sinne von Art. 1d Abs. 1 Bst. a Reglement über das Amtsblatt und das Rechtsbuch (RB 3.1311)
-7
-Fassung gemäss RRB vom 26. Februar 2021. Dringliche Veröffentlichung vom 26. Februar 2021 im Sinne von Artikel 1d Absatz 1 Buchstabe a Reglement über das Amtsblatt
-und das Rechtsbuch (RB 3.1311)
-6
 
 2
