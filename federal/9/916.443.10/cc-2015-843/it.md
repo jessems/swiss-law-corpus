@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/843"
 title: "Ordinanza del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT)"
 short: "OITE-PT"
 lang: "it"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20200301/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20200301-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/843/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2015-843-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente l’importazione, il transito e l’esportazione <br>d
 
 (OITE-PT)
 
-del 18 novembre 2015 (Stato 1° marzo 2020) (Stato 1° marzo 2020)
+del 18 novembre 2015 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1250,13 +1250,13 @@ L’USAV provvede affinché le disposizioni in materia di protezione dei dati ve
 
 L’USAV provvede alla rettifica di dati inesatti.
 
-###### Art. 102g Sicurezza informatica
+###### Art. 102g[^125] Sicurezza informatica
 
-Le misure volte a garantire la sicurezza informatica sono disciplinate dall’ordinanza del 9 dicembre 2011[^125] sull’informatica nell’Amministrazione federale.
+Le misure volte a garantire la sicurezza informatica sono disciplinate dall’ordinanza del 27 maggio 2020[^126] sui ciber-rischi.
 
 ###### Art. 102h Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati è disciplinata dalle prescrizioni della legge del 26 giugno 1998[^126] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati è disciplinata dalle prescrizioni della legge del 26 giugno 1998[^127] sull’archiviazione.
 
 <sup>2</sup> I dati relativi alle autorizzazioni rilasciate vengono sono cancellati dopo 20 anni dall’ultimo trattamento, i dati relativi alle domande respinte dopo cinque anni dall’ultimo trattamento.
 
@@ -1272,12 +1272,12 @@ Per il confronto elettronico dei dati relativi alle partite importate il sistema
 
 Sono a carico dell’importatore le seguenti tasse e costi relativi alle importazioni:
 
-- a. le tasse per le prestazioni e le decisioni dell’USAV secondo l’ordinanza del 30 ottobre 1985[^127] sulle tasse dell’USAV;
+- a. le tasse per le prestazioni e le decisioni dell’USAV secondo l’ordinanza del 30 ottobre 1985[^128] sulle tasse dell’USAV;
 - b. le tasse e i costi dovuti ai provvedimenti e ai controlli disposti dalla Confederazione o dai Cantoni;
-- c.[^128] i costi sostenuti per gli esami di laboratorio secondo l’articolo 64 capoversi 2 e 3;
+- c.[^129] i costi sostenuti per gli esami di laboratorio secondo l’articolo 64 capoversi 2 e 3;
 - d. i costi degli esami di laboratorio disposti nell’ambito di controlli a campione, se l’esito di tali esami è sfavorevole;
 - e. i costi relativi alla quarantena di cui all’articolo 85;
-- e<sup>bis</sup>.[^129] i costi dovuti a misure cautelative da adottare temporaneamente secondo l’articolo 5 capoverso 1 lettera e;
+- e<sup>bis</sup>.[^130] i costi dovuti a misure cautelative da adottare temporaneamente secondo l’articolo 5 capoverso 1 lettera e;
 - f. i costi dovuti a un’analisi dei rischi nel singolo caso secondo l’articolo 5 capoverso 4.
 
 <sup>2</sup> I costi degli esami di laboratorio sono fatturati direttamente dal laboratorio incaricato.
@@ -1302,9 +1302,9 @@ I Cantoni possono riscuotere tasse conformemente al diritto cantonale per presta
 
 ###### Art. 107 Decisioni e mezzi di ricorso
 
-<sup>1</sup> Le autorizzazioni e le altre decisioni dell’USAV sono disciplinate dalla legge del 20 dicembre 1968[^130] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
+<sup>1</sup> Le autorizzazioni e le altre decisioni dell’USAV sono disciplinate dalla legge del 20 dicembre 1968[^131] sulla procedura amministrativa. Per le opposizioni si applica inoltre l’articolo 59*b* LFE.
 
-<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^131]
+<sup>2</sup> Le opposizioni e i ricorsi rientranti nel campo d’applicazione della legislazione sulle derrate alimentari sono disciplinati dagli articoli 67–71 LDerr.[^132]
 
 <sup>3</sup> La procedura delle autorità cantonali d’esecuzione è disciplinata dal diritto procedurale del rispettivo Cantone.
 
@@ -1312,7 +1312,7 @@ I Cantoni possono riscuotere tasse conformemente al diritto cantonale per presta
 
 <sup>1</sup>
 
-Il veterinario cantonale o il chimico cantonale responsabile per la disposizione di misure notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali, sulle derrate alimentari e sull’allevamento di bestiame, in particolare quelle concernenti:[^132]
+Il veterinario cantonale o il chimico cantonale responsabile per la disposizione di misure notifica all’autorità competente per il perseguimento penale le infrazioni riscontrate alla legislazione sulle epizoozie, sulla protezione degli animali, sulle derrate alimentari e sull’allevamento di bestiame, in particolare quelle concernenti:[^133]
 
 - a. l’identità e la provenienza degli animali o dei prodotti animali;
 - b. la tutela della salute umana e animale; o
@@ -1322,13 +1322,13 @@ Il veterinario cantonale o il chimico cantonale responsabile per la disposizione
 
 ###### Art. 109 Perseguimento penale
 
-<sup>1</sup> In caso di importazione o transito illegali, l’autorità cantonale competente per il perseguimento penale o l’USAV promuove un’azione penale. Se contemporaneamente sussiste un’infrazione alla LD[^133] o alla legge del 12 giugno 2009[^134] sull’IVA, è l’AFD a promuovere un’azione penale.
+<sup>1</sup> In caso di importazione o transito illegali, l’autorità cantonale competente per il perseguimento penale o l’USAV promuove un’azione penale. Se contemporaneamente sussiste un’infrazione alla LD[^134] o alla legge del 12 giugno 2009[^135] sull’IVA, è l’AFD a promuovere un’azione penale.
 
 <sup>2</sup> Su richiesta dell’autorità cantonale competente per il perseguimento penale o dell’USAV, l’AFD notifica ed esegue i decreti penali e le decisioni penali per infrazioni che sono state oggetto di un’inchiesta da parte della stessa AFD.
 
 <sup>3</sup> In caso di esportazione illegale, l’autorità cantonale competente per il perseguimento penale promuove un’azione penale.
 
-<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^135]
+<sup>4</sup> È fatto salvo l’articolo 37 LDerr.[^136]
 
 # Capitolo 10: Disposizioni finali
 
@@ -1379,15 +1379,15 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 18 aprile 2007[^136] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali;
-- 2. l’ordinanza del 18 aprile 2007[^137] concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi;
-- 3. l’ordinanza del 27 agosto 2008[^138] concernente l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi.
+- 1. l’ordinanza del 18 aprile 2007[^137] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali;
+- 2. l’ordinanza del 18 aprile 2007[^138] concernente l’importazione e il transito per via aerea di animali provenienti da Paesi terzi;
+- 3. l’ordinanza del 27 agosto 2008[^139] concernente l’importazione e il transito per via aerea di prodotti animali provenienti da Paesi terzi.
 
 II
 
 I seguenti atti normativi sono modificati come segue:
 
-....[^139]
+...[^140]
 
 [^1]: RS 455
 [^2]: RS 817.0
@@ -1513,18 +1513,19 @@ I seguenti atti normativi sono modificati come segue:
 [^122]: Introdotto dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
 [^123]: Introdotta dal n. I dell’O del 3 mar. 2017, in vigore dal 1° apr. 2017 (RU 2017 1661).
 [^124]: RS 235.1
-[^125]: RS 172.010.58
-[^126]: RS 152.1
-[^127]: RS 916.472
-[^128]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^129]: Introdotta dal n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^130]: RS 172.021
-[^131]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^132]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 1661).
-[^133]: RS 631.0
-[^134]: RS 641.20
-[^135]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
-[^136]: [RU 2007 1847, 2008 2985 all. 6 n. II 1 4157 5197, 2009 1567, 2011 2699 all. 8 n. II 6 5803 all. 2 n. II 7, 2012 2855, 2013 949 3041 n. I 15, 2014 1691 all. 3 n. II 10 2243 all n. 3]
-[^137]: [RU 2007 2743, 2008 4167 4867, 2012 2861 6407 all. 2 n. 3, 2014 4521 all. 6 n. II 3]
-[^138]: [RU 2008 4173 4869, 2009 1569, 2011 2699 all. 8 n. II 7, 2012 2863, 2015 1827 II]
-[^139]: Le mod. possono essere consultate alla RU 2015 5201.
+[^125]: Nuovo testo giusta l’all. n. 35 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^126]: RS 120.73
+[^127]: RS 152.1
+[^128]: RS 916.472
+[^129]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^130]: Introdotta dal n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^131]: RS 172.021
+[^132]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^133]: Nuovo testo giusta il n. I dell’O del 3 mar. 2017, in vigore dal 1° mag. 2017 (RU 2017 1661).
+[^134]: RS 631.0
+[^135]: RS 641.20
+[^136]: Nuovo testo giusta il n. I dell’O del 15 gen. 2020, in vigore dal 1° mar. 2020 (RU 2020 411).
+[^137]: [RU 2007 1847, 2008 2985 all. 6 n. II 1 4157 5197, 2009 1567, 2011 2699 all. 8 n. II 6 5803 all. 2 n. II 7, 2012 2855, 2013 949 3041 n. I 15, 2014 1691 all. 3 n. II 10 2243 all. n. 3]
+[^138]: [RU 2007 2743, 2008 4167 4867, 2012 2861 6407 all. 2 n. 3, 2014 4521 all. 6 n. II 3]
+[^139]: [RU 2008 4173 4869, 2009 1569, 2011 2699 all. 8 n. II 7, 2012 2863, 2015 1827 II]
+[^140]: Le mod. possono essere consultate alla RU 2015 5201.
