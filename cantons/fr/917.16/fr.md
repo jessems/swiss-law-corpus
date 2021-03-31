@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8566/show_as_json"
+version: "2021-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté concernant les subventions cantonales en faveur d'améliorations foncières
 
-du 19.12.1995 (version entrée en vigueur le 01.01.2014)
+du 19.12.1995 (version entrée en vigueur le 01.04.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -104,6 +104,8 @@ Arrête:
 
 <sup>2</sup> Toutefois, pour les constructions rurales il n'est pas versé de subvention lorsque le montant de celle-ci est inférieur à 12'000 francs.
 
+<sup>3</sup> Les montants minimaux de la subvention et des coûts subventionnables prévus aux alinéas 1 et 2 ne s'appliquent pas aux mesures de construction ni aux installations qui contribuent à réaliser les objectifs relevant de la protection de l'environnement ou à remplir les exigences de la protection du patrimoine et du paysage.
+
 # 3 Fonds des améliorations foncières
 
 ###### Art. 8
@@ -179,6 +181,7 @@ BL/AGS 1995 f 639 / d 637
 | 11.11.2013 | Art. 8 | modifié | 01.01.2014 | 2013_114 |
 | 11.11.2013 | Art. 9 | modifié | 01.01.2014 | 2013_114 |
 | 11.11.2013 | Art. 10a | introduit | 01.01.2014 | 2013_114 |
+| 02.03.2021 | Art. 7 al. 3 | introduit | 01.04.2021 | 2021_030 |
 
 # Tableau des modifications – Par article
 
@@ -202,6 +205,7 @@ BL/AGS 1995 f 639 / d 637
 | Art. 7 | modifié | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 7 | modifié | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 7 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 7 al. 3 | introduit | 02.03.2021 | 01.04.2021 | 2021_030 |
 | Art. 8 | modifié | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 8 | modifié | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 8 | modifié | 11.11.2013 | 01.01.2014 | 2013_114 |
