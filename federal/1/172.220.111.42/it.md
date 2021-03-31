@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Ordinanza del 5 novembre 2014 sull'elaborazione di dati personali nell'Intranet e nell'Extranet del DFAE (Ordinanza Web DFAE)"
 lang: "it"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20141201/it/xml/fedlex-data-admin-ch-eli-cc-2014-655-20141201-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-655-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’elaborazione di dati personali nell’Intranet e nell’Extr
 
 (Ordinanza Web DFAE)
 
-del 5 novembre 2014 (Stato 1° dicembre 2014)
+del 5 novembre 2014 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -119,7 +119,12 @@ Le seguenti persone hanno accesso all’Extranet DFAE:
 
 ###### Art. 12 Sicurezza dei dati
 
-<sup>1</sup> La sicurezza dei dati e la sicurezza informatica sono disciplinate dall’ordinanza del 14 giugno 1993[^4] relativa alla legge federale sulla protezione dei dati e dall’articolo 10 dell’ordinanza del 9 dicembre 2011[^5] sull’informatica nell’Amministrazione federale.
+<sup>1</sup>
+
+La sicurezza dei dati e la sicurezza informatica sono disciplinate:
+
+- a. dall’ordinanza del 14 giugno 1993[^4] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^5] sui ciber-rischi.[^6]
 
 <sup>2</sup> La SG DFAE emana un regolamento per il trattamento dei dati. Quest’ultimo disciplina le misure organizzative e tecniche atte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -249,4 +254,5 @@ LegendaA Servizi di elenchi UFIT (ripresa automatica)B Attribuzione automatica d
 [^2]: RS 172.220.1
 [^3]: RS 172.010.59
 [^4]: RS 235.11
-[^5]: RS 172.010.58
+[^5]: RS 120.73
+[^6]: Nuovo testo giusta l’all. n. 8 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).

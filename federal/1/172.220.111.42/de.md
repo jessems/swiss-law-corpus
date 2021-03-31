@@ -4,8 +4,8 @@ sr: "172.220.111.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/655"
 title: "Verordnung vom 5. November 2014 über die Bearbeitung von Personendaten im Intranet und im Extranet des EDA (Web-EDA-Verordnung)"
 lang: "de"
-version: "2014-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20141201/de/xml/fedlex-data-admin-ch-eli-cc-2014-655-20141201-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/655/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-655-20210401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Bearbeitung von Personendaten im Intranet und im Extrane
 
 (Web-EDA-Verordnung)
 
-vom 5. November 2014 (Stand am 1. Dezember 2014)
+vom 5. November 2014 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -119,7 +119,12 @@ Folgende Personen haben Zugriff auf das Extranet EDA:
 
 ###### Art. 12 Datensicherheit
 
-<sup>1</sup> Die Daten- und Informatiksicherheit richtet sich nach der Verordnung vom 14. Juni 1993[^4] zum Bundesgesetz über den Datenschutz und nach Artikel 10 der Bundesinformatikverordnung vom 9. Dezember 2011[^5].
+<sup>1</sup>
+
+Die Daten- und die Informatiksicherheit richten sich nach:
+
+- a. der Verordnung vom 14. Juni 1993[^4] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^5].[^6]
 
 <sup>2</sup> Das GS EDA erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -153,7 +158,12 @@ Anhang
 
 # Herkunft und Umfang der Daten
 
-ZeichenerklärungA Verzeichnisdienste BIT (automatische Übernahme)B Automatische Vergabe durch das Web EDAC Manuelle Eingabe eigener Daten (freiwillig)D Manuelle Eingabe eigener Daten (obligatorisch)
+Zeichenerklärung
+
+- A Verzeichnisdienste BIT (automatische Übernahme)
+- B Automatische Vergabe durch das Web EDA
+- C Manuelle Eingabe eigener Daten (freiwillig)
+- D Manuelle Eingabe eigener Daten (obligatorisch)
 
 ## A. Intranet EDA:<br>Herkunft und Umfang der Daten von Angestellten des EDA, <br>von Angestellten der übrigen Bundesverwaltung und von Dritten mit Zugriff auf das Bundesverwaltungsnetz
 
@@ -236,7 +246,7 @@ ZeichenerklärungA Verzeichnisdienste BIT (automatische Übernahme)B Automatisch
 | Mobile Telefonnummern | C |
 | E-Mail-Adresse | D |
 | Fax | C |
-| Unternehmen (tätig für …) | D |
+| Unternehmen (tätig für ...) | D |
 | Referenzperson im EDA (Name/Vorname) | D |
 | Stellvertretung (Name/Vorname) | C |
 | Arbeitszeiten | C |
@@ -249,4 +259,5 @@ ZeichenerklärungA Verzeichnisdienste BIT (automatische Übernahme)B Automatisch
 [^2]: SR 172.220.1
 [^3]: SR 172.010.59
 [^4]: SR 235.11
-[^5]: SR 172.010.58
+[^5]: SR 120.73
+[^6]: Fassung gemäss Anhang Ziff. 8 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
