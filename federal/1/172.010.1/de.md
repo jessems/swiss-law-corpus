@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210401/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Januar 2021)
+vom 25. November 1998 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1148,7 +1148,7 @@ Anhang 2
 
 | Zuständiges <br>Departement | Ausserparlamentarische Kommission |
 |---|---|
-| EDI | Eidgenössische Kommission für Denkmalpflege Eidgenössische Kommission für Strahlenschutz Eidgenössische Kommission für Tierversuche Eidgenössische Kommission für genetische Untersuchungen beim Menschen Nationale Ethikkommission im Bereich der Humanmedizin Fachkommission für Radiopharmazeutika Medizinalberufekommission Psychologieberufekommission Prüfungskommission für das Veterinärwesen |
+| EDI | Eidgenössische Kommission für Denkmalpflege Eidgenössische Kommission für Strahlenschutz Eidgenössische Kommission für Tierversuche Eidgenössische Kommission für genetische Untersuchungen beim Menschen Nationale Ethikkommission im Bereich der Humanmedizin Fachkommission für Radiopharmazeutika Medizinalberufekommission Psychologieberufekommission Prüfungskommission für das Veterinärwesen Eidgenössische Qualitätskommission |
 | EJPD | Eidgenössische Fachkommission zur Beurteilung der Behandelbarkeit lebenslänglich verwahrter Straftäter |
 | EFD | Eidgenössische Kommission für Bauprodukte Kommission für die eidgenössische Diplomprüfung für beeidigte Edelmetallprüferinnen und -prüfer |
 | WBF | Aufsichtskommission für den Ausgleichsfonds der Arbeitslosenversicherung Rat für Raumordnung Schweizerischer Wissenschaftsrat (SWR) |
