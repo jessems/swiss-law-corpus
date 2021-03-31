@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "941.11"
 title: "Verordnung über das Mass- und Gewichtswesen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192561/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19463"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Mass- und Gewichtswesen (MGV)
-vom 16.08.2000 (Stand 01.01.2021)
+vom 16.08.2000 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 16 Absatz 1, Artikel 17 und Artikel 24 Absatz 1
@@ -29,16 +29,16 @@ beschliesst:
 Art. 1
 Aufsicht über das kantonale Mass- und Gewichtswesen
 1
-Das kantonale Mass- und Gewichtswesen steht unter der Aufsicht des Amtes
-für Berner Wirtschaft (beco) . *
+Das kantonale Mass- und Gewichtswesen steht unter der Aufsicht des Amts
+für Wirtschaft (AWI). *
 Art. 2 *
 Vollzug
 1
-Für den Vollzug sind das beco, die Eichmeisterinnen und Eichmeister sowie
-deren Assistenzpersonal zuständig.
+Für den Vollzug sind das AWI, die Eichmeisterinnen und Eichmeister sowie
+deren Assistenzpersonal zuständig. *
 2
 
-Das beco schliesst mit den Eichmeisterinnen und Eichmeistern einen Leistungsvertrag ab und regelt die Abgeltung für die Arbeitsaufwendungen, soweit
+Das AWI schliesst mit den Eichmeisterinnen und Eichmeistern einen Leistungsvertrag ab und regelt die Abgeltung für die Arbeitsaufwendungen, soweit
 diese nicht durch die Gebühren gemäss der Bundesgesetzgebung über das
 Messwesen abgedeckt sind. *
 Art. 3 *
@@ -77,17 +77,14 @@ Organisation der Eichämter
 Die Eichmeisterin oder der Eichmeister steht dem Eichamt vor.
 2
 
-Die Eichmeisterin oder der Eichmeister kann Assistenzpersonal mittels privatrechtlichem Vertrag anstellen. Dieser bestimmt insbesondere die Entschädigung des Assistenzpersonals durch die Eichmeisterin oder den Eichmeister sowie die besonderen dem Assistenzpersonal obliegenden Berufspflichten. Die
-Anstellung bedarf der Genehmigung durch das beco . *
+Sie oder er kann Assistenzpersonal mittels privatrechtlichem Vertrag anstellen. Dieser bestimmt insbesondere die Entschädigung des Assistenzpersonals
+durch die Eichmeisterin oder den Eichmeister sowie die besonderen dem
+Assistenzpersonal obliegenden Berufspflichten. Die Anstellung bedarf der Genehmigung durch das AWI. *
 Art. 5
 Stellvertretung *
 1
-Das beco regelt die Stellvertretung der Eichmeisterinnen und Eichmeister. *
-2
-
-…*
-
-3
+Das AWI regelt die Stellvertretung der Eichmeisterinnen und Eichmeister. *
+2–3
 
 …*
 
@@ -109,7 +106,7 @@ eidgenössischen und kantonalen Mass- und Gewichtsordnung obliegt den ordentlich
 2
 
 Die Eichmeisterinnen und Eichmeister sowie deren Assistenzpersonal haben
-Widerhandlungen dem beco zu melden. Dieses reicht gegen Fehlbare bei der
+Widerhandlungen dem AWI zu melden. Dieses reicht gegen Fehlbare bei der
 zuständigen Staatsanwaltschaft Strafanzeige ein. *
 
 3
@@ -119,12 +116,11 @@ zuständigen Staatsanwaltschaft Strafanzeige ein. *
 4 Rechtspflege
 Art. 9
 1
-Gegen Verfügungen der Eichmeisterinnen und Eichmeister sowie des beco
-kann innert 30 Tagen seit der Eröffnung bei der Volkswirtschaftsdirektion Beschwerde geführt werden. *
+Gegen Verfügungen der Eichmeisterinnen und Eichmeister sowie des AWI
+kann innert 30 Tagen seit der Eröffnung bei der Wirtschafts-, Energie- und Umweltdirektion Beschwerde geführt werden. *
 2
 
-Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes
-über die Verwaltungsrechtspflege1).
+Das Beschwerdeverfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
 
 5 Schlussbestimmungen
 Art. 10
@@ -404,19 +400,59 @@ BAG-Fundstelle
 941.11
 Beschluss
 16.12.2020
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 6
 Inkrafttreten
 01.01.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. A1-1 Abs. 1
+Art. 1 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 4 Abs. 2
+Art. 5 Abs. 1
+Art. 8 Abs. 2
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 20-141
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 7
 
@@ -428,11 +464,16 @@ Erlass
 Ingress
 Ingress
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 2 Abs. 2
 Art. 3
 Art. 4 Abs. 2
+Art. 4 Abs. 2
 Art. 5
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 2
@@ -447,7 +488,10 @@ Art. 7 Abs. 1
 Art. 7 Abs. 3
 Art. 8 Abs. 2
 Art. 8 Abs. 2
+Art. 8 Abs. 2
 Art. 9 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 2
 Titel A1
 Titel A1
 Art. A1-1
@@ -458,27 +502,24 @@ Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
 Art. A1-1 Abs. 1
-Titel A2
-Art. A2-1
-Art. A2-1 Abs. 1
-Titel A3
-Art. A3-1
-Art. A3-1 Abs. 1
-Art. A3-1 Abs. 1
-Art. A3-1 Abs. 1
 
 Beschluss
 16.08.2000
 16.09.2009
 21.10.2015
 26.02.2003
+17.02.2021
 16.09.2009
+17.02.2021
 21.10.2015
+17.02.2021
 16.09.2009
 26.02.2003
+17.02.2021
 21.10.2015
 16.09.2009
 21.10.2015
+17.02.2021
 26.02.2003
 21.10.2015
 26.02.2003
@@ -491,7 +532,10 @@ Beschluss
 16.09.2009
 26.02.2003
 27.10.2010
+17.02.2021
 26.02.2003
+17.02.2021
+17.02.2021
 16.09.2009
 01.12.2010
 16.09.2009
@@ -502,27 +546,24 @@ Beschluss
 22.11.2017
 06.11.2019
 16.12.2020
-16.09.2009
-16.09.2009
-28.11.2018
-16.09.2009
-16.09.2009
-06.11.2013
-13.11.2013
-28.10.2015
 
 Inkrafttreten
 01.01.2001
 01.01.2010
 01.01.2016
 01.05.2003
+01.04.2021
 01.01.2010
+01.04.2021
 01.01.2016
+01.04.2021
 01.01.2010
 01.05.2003
+01.04.2021
 01.01.2016
 01.01.2010
 01.01.2016
+01.04.2021
 01.05.2003
 01.01.2016
 01.05.2003
@@ -535,7 +576,10 @@ Inkrafttreten
 01.01.2010
 01.05.2003
 01.01.2011
+01.04.2021
 01.05.2003
+01.04.2021
+01.04.2021
 01.01.2010
 01.01.2011
 01.01.2010
@@ -546,14 +590,6 @@ Inkrafttreten
 01.01.2018
 01.01.2020
 01.01.2021
-01.01.2010
-01.01.2010
-01.01.2019
-01.01.2010
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2016
 
 Änderung
 Erstfassung
@@ -564,10 +600,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
@@ -580,21 +621,16 @@ aufgehoben
 geändert
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 eingefügt
-eingefügt
 geändert
 eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -604,13 +640,18 @@ BAG-Fundstelle
 09-106
 15-84
 03-31
+21-017
 09-106
+21-017
 15-84
+21-017
 09-106
 03-31
+21-017
 15-84
 09-106
 15-84
+21-017
 03-31
 15-84
 03-31
@@ -623,7 +664,10 @@ BAG-Fundstelle
 09-106
 03-31
 10-108
+21-017
 03-31
+21-017
+21-017
 09-106
 10-105
 09-106
@@ -634,6 +678,54 @@ BAG-Fundstelle
 17-063
 19-068
 20-141
+
+941.11
+Element
+Titel A2
+Art. A2-1
+Art. A2-1 Abs. 1
+Titel A3
+Art. A3-1
+Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
+Art. A3-1 Abs. 1
+
+8
+Beschluss
+16.09.2009
+16.09.2009
+28.11.2018
+16.09.2009
+16.09.2009
+06.11.2013
+13.11.2013
+28.10.2015
+14.10.2020
+
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.01.2019
+01.01.2010
+01.01.2010
+01.01.2014
+01.01.2014
+01.01.2016
+01.01.2021
+
+Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
 09-106
 09-106
 18-101
@@ -642,20 +734,4 @@ BAG-Fundstelle
 13-98
 13-101
 15-89
-
-941.11
-Element
-Art. A3-1 Abs. 1
-
-8
-Beschluss
-14.10.2020
-
-Inkrafttreten
-01.01.2021
-
-Änderung
-geändert
-
-BAG-Fundstelle
 20-104
