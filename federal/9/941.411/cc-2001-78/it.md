@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordinanza del 27 novembre 2000 sugli esplosivi (OEspl)"
 short: "OEspl"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210201-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli esplosivi
 
 (OEspl)
 
-del 27 novembre 2000 (Stato 1° febbraio 2021)
+del 27 novembre 2000 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1388,13 +1388,18 @@ L’offerta di dati all’Archivio federale è retta dall’articolo 21 della le
 
 ###### Art. 117j Sicurezza dei dati
 
-<sup>1</sup> La sicurezza dei dati è retta dall’articolo 7 della legge federale del 19 giugno 1992[^160] sulla protezione dei dati, dall’ordinanza del 27 maggio 2020[^161] sui ciber-rischi e dalle istruzioni del Consiglio federale del 16 gennaio 2019[^162] sulla sicurezza TIC nell’Amministrazione federale.[^163]
+<sup>1</sup>
+
+La sicurezza dei dati è retta:
+
+- a. dall’articolo 7 della legge federale del 19 giugno 1992[^160] sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^161] sui ciber-rischi.[^162]
 
 <sup>2</sup> L’UCEP adotta le misure organizzative necessarie per impedire l’accesso non autorizzato ai dati.
 
 ###### Art. 117k Diritto all’informazione
 
-Il diritto all’informazione, alla rettifica e alla distruzione dei dati è retto dalle disposizioni della legge federale del 19 giugno 1992[^164] sulla protezione dei dati.
+Il diritto all’informazione, alla rettifica e alla distruzione dei dati è retto dalle disposizioni della legge federale del 19 giugno 1992[^163] sulla protezione dei dati.
 
 ###### Art. 117l Regolamento sul trattamento dei dati
 
@@ -1402,22 +1407,22 @@ Fedpol emana un regolamento sul trattamento dei dati in Barbara.
 
 # Titolo 10: Disposizioni finali
 
-###### Art. 118[^165] Allegati
+###### Art. 118[^164] Allegati
 
 Il Dipartimento federale di giustizia e polizia può adeguare gli allegati 1–16 alle circostanze.
 
-###### Art. 119[^166]
+###### Art. 119[^165]
 
-###### Art. 119a[^167] Disposizioni transitorie concernenti la modifica del 12 maggio 2010
+###### Art. 119a[^166] Disposizioni transitorie concernenti la modifica del 12 maggio 2010
 
-<sup>1</sup> e <sup>2</sup> ...[^168]
+<sup>1</sup> e <sup>2</sup> ...[^167]
 
 - a. 1° gennaio 2012 per i fuochi d’artificio delle categorie F1–F3;
 - b. 1° gennaio 2014 per le categorie T1, T2, P1, P2, P3 e F4.
 
 <sup>3</sup> Con l’entrata in vigore della modifica del 12 maggio 2010, i pezzi pirotecnici non necessitano di alcun attestato di conformità, se la loro ammissione è avvenuta conformemente al diritto anteriore e non è ancora scaduta. Quest’esenzione è valida fino alla scadenza dell’ammissione, tuttavia non oltre il 3 luglio 2017.
 
-<sup>4</sup> ...[^169]
+<sup>4</sup> ...[^168]
 
 <sup>5</sup> Se per un pezzo pirotecnico non sono state ancora definite le norme necessarie per la procedura di valutazione della conformità, prevista dall’articolo 25, l’UCEP è competente per l’ammissione secondo le disposizioni dell’allegato 16.
 
@@ -1429,15 +1434,15 @@ Il Dipartimento federale di giustizia e polizia può adeguare gli allegati 1–1
 
 <sup>9</sup> I permessi di brillamento A con data anteriore al 1° gennaio 1991 nonché la menzione speciale per staccare valanghe con data d’esame anteriore al 1° gennaio 1988 abilitano soltanto all’utilizzazione entro i limiti finora ammessi.
 
-###### Art. 119b[^170] Disposizione transitoria concernente l’identificazione e la tracciabilità degli esplosivi
+###### Art. 119b[^169] Disposizione transitoria concernente l’identificazione e la tracciabilità degli esplosivi
 
-I requisiti in materia d’identificazione e di tracciabilità degli esplosivi di cui agli articoli 20, 21, 23 e all’allegato 14 devono essere soddisfatti a decorrere dal 5 aprile 2013. I requisiti di cui all’allegato 14 numero 2 capoverso 10 e numeri 12 e 13 devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.[^171]
+I requisiti in materia d’identificazione e di tracciabilità degli esplosivi di cui agli articoli 20, 21, 23 e all’allegato 14 devono essere soddisfatti a decorrere dal 5 aprile 2013. I requisiti di cui all’allegato 14 numero 2 capoverso 10 e numeri 12 e 13 devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.[^170]
 
-###### Art. 119c[^172] Disposizione transitoria concernente le etichette dei pezzi pirotecnici
+###### Art. 119c[^171] Disposizione transitoria concernente le etichette dei pezzi pirotecnici
 
 Le etichette dei pezzi pirotecnici recanti la vecchia denominazione delle categorie (1–4) sono ammesse sul mercato al massimo fino al 31 gennaio 2026.
 
-###### Art. 119d[^173] Disposizioni transitorie della modifica del 12 aprile 2017
+###### Art. 119d[^172] Disposizioni transitorie della modifica del 12 aprile 2017
 
 <sup>1</sup>
 
@@ -1448,15 +1453,15 @@ Le autorizzazioni di fabbricazione o d’importazione possono essere rilasciate 
 
 <sup>2</sup> Le autorizzazioni di fabbricazione o d’importazione rilasciate prima del 3 luglio 2017 rimangono valide fino alla loro scadenza.
 
-<sup>3</sup> ...[^174]
+<sup>3</sup> ...[^173]
 
-###### Art. 119e[^175] Disposizione transitoria della modifica del 18 novembre 2020
+###### Art. 119e[^174] Disposizione transitoria della modifica del 18 novembre 2020
 
 I pezzi pirotecnici la cui fabbricazione o importazione è stata autorizzata secondo l’articolo 119*d* capoversi 1 e 2 possono essere messi a disposizione sul mercato al massimo fino al 31 gennaio 2023.
 
 ###### Art. 120 Abrogazione del diritto previgente
 
-L’ordinanza sugli esplosivi del 26 marzo 1980[^176] è abrogata.
+L’ordinanza sugli esplosivi del 26 marzo 1980[^175] è abrogata.
 
 ###### Art. 121 Entrata in vigore
 
@@ -1916,7 +1921,7 @@ Allegato 15
 
 # Equivalenze terminologiche
 
-Per interpretare correttamente le direttive 2014/28/UE[^177], 2013/29/UE[^178] e 2008/43/CE[^179] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
+Per interpretare correttamente le direttive 2014/28/UE[^176], 2013/29/UE[^177] e 2008/43/CE[^178] a cui rimanda la presente ordinanza, occorre tener conto delle equivalenze seguenti:
 
 ## 1. Espressioni in tedesco
 
@@ -2208,21 +2213,20 @@ vuoto = nessun accesso
 [^159]: RS 152.1
 [^160]: RS 235.1
 [^161]: RS 120.73
-[^162]: FF 2019 1173
-[^163]: Nuovo testo giusta l’all. n. 20 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^164]: RS 235.1
-[^165]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^166]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
-[^167]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-[^168]: Abrogati dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2627).
-[^169]: Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
-[^170]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 4 apr. 2012 (RU 2012 1485).
-[^171]: Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
-[^172]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
-[^173]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
-[^174]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° feb. 2021 (RU 2020 5763).
-[^175]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° feb. 2021 (RU 2020 5763).
-[^176]: [RU 1980 536, 1984 424, 1990 1982, 1998 993, 2000 187 art. 21 n. 9 291 n. II 8]
+[^162]: Nuovo testo giusta l’all. n. 37 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^163]: RS 235.1
+[^164]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^165]: Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
+[^166]: Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+[^167]: Abrogati dal n. I dell’O del 12 apr. 2017, con effetto dal 1° mag. 2017 (RU 2017 2627).
+[^168]: Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
+[^169]: Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 4 apr. 2012 (RU 2012 1485).
+[^170]: Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
+[^171]: Introdotto dal n. I dell’O del 25 nov. 2015, in vigore dal 20 apr. 2016 (RU 2016 247).
+[^172]: Introdotto dal n. I dell’O del 12 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2627).
+[^173]: Abrogato dal n. I dell’O del 18 nov. 2020, con effetto dal 1° feb. 2021 (RU 2020 5763).
+[^174]: Introdotto dal n. I dell’O del 18 nov. 2020, in vigore dal 1° feb. 2021 (RU 2020 5763).
+[^175]: [RU 1980 536, 1984 424, 1990 1982, 1998 993, 2000 187 art. 21 n. 9 291 n. II 8]
+[^176]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
 [^177]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
 [^178]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.
-[^179]: Cfr. nota a piè di pagina relativa all’art. 1a cpv. 2.

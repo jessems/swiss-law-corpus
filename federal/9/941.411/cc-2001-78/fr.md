@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordonnance sur les explosifs du 27 novembre 2000 (OExpl)"
 short: "OExpl"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210201-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2001-78-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les substances explosibles
 
 (Ordonnance sur les explosifs, OExpl)
 
-du 27 novembre 2000 (Etat le 1<sup>er</sup> février 2021)
+du 27 novembre 2000 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1386,13 +1386,18 @@ Les données du fichier sont proposées aux Archives fédérales suisses conform
 
 ###### Art. 117j Sécurité des données
 
-<sup>1</sup> La sécurité des données est garantie conformément à l’art. 7 de la loi fédérale du 19 juin 1992 sur la protection des données[^163], à l’ordonnance du 27 mai 2020 sur les cyberrisques[^164] et aux directives du Conseil fédéral du 16 janvier 2019 concernant la sécurité informatique dans l’administration fédérale[^165].[^166]
+<sup>1</sup>
+
+La sécurité des données est garantie conformément à:
+
+- a. l’art. 7 de la loi fédérale du 19 juin 1992 sur la protection des données[^163];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^164].[^165]
 
 <sup>2</sup> L’OCEP prend les mesures nécessaires du point de vue organisationnel pour empêcher les accès non autorisés aux données.
 
 ###### Art. 117k Droit d’accès des personnes concernées
 
-Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la suppression des données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^167].
+Le droit d’accès des personnes concernées aux données, de même que le droit à la rectification et à la suppression des données, sont régis par la loi fédérale du 19 juin 1992 sur la protection des données[^166].
 
 ###### Art. 117l Règlement de traitement
 
@@ -1400,19 +1405,19 @@ L’Office fédéral de la police édicte un règlement relatif au traitement de
 
 # Titre 10 Dispositions finales
 
-###### Art. 118[^168] Annexes
+###### Art. 118[^167] Annexes
 
 Le Département fédéral de justice et police peut adapter les annexes 1 à 16 aux circonstances.
 
-###### Art. 119[^169]
+###### Art. 119[^168]
 
-###### Art. 119a[^170] Dispositions transitoires relatives à la modification du 12 mai 2010
+###### Art. 119a[^169] Dispositions transitoires relatives à la modification du 12 mai 2010
 
-<sup>1</sup> et <sup>2</sup> ...[^171]
+<sup>1</sup> et <sup>2</sup> ...[^170]
 
 <sup>3</sup> Lors de l’entrée en vigueur de la modification du 12 mai 2010, aucune attestation de conformité ne doit être présentée pour les engins pyrotechniques au bénéfice d’une homologation délivrée selon l’ancien droit et non encore échue. Cette exemption ne pourra s’appliquer au-delà de la date d’expiration de l’homologation mais au plus tard jusqu’au 3 juillet 2017.
 
-<sup>4</sup> ...[^172]
+<sup>4</sup> ...[^171]
 
 <sup>5</sup> Si les normes requises pour la procédure d’évaluation de conformité prévue par l’art. 25 n’existent pas encore pour un engin pyrotechnique, l’OCEP est compétent pour l’homologation selon les règles de l’annexe 16.
 
@@ -1424,15 +1429,15 @@ Le Département fédéral de justice et police peut adapter les annexes 1 à 16 
 
 <sup>9</sup> Les permis avec mention A portant une date d’examen antérieure au 1<sup>er</sup> janvier 1991, ainsi que la mention relative aux travaux de minage spéciaux déclenchement d’avalanches avec une date d’examen antérieure au 1<sup>er</sup> janvier 1988, n’autorisent toutefois l’utilisation des matières explosives que dans les limites admises jusqu’ici.
 
-###### Art. 119b[^173] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
+###### Art. 119b[^172] Disposition transitoire relative à l’identification et à la traçabilité des explosifs
 
-Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^174]
+Les exigences relatives à l’identification et à la traçabilité des explosifs formulées aux art. 20, 21 et 23, ainsi qu’à l’annexe 14, doivent être remplies dès le 5 avril 2013. Les exigences formulées à l’annexe 14, ch. 2, al. 10, et ch. 12 et 13 ne doivent toutefois être remplies qu’à partir du 5 avril 2015.[^173]
 
-###### Art. 119c[^175] Disposition transitoire relative aux étiquettes des engins pyrotechniques
+###### Art. 119c[^174] Disposition transitoire relative aux étiquettes des engins pyrotechniques
 
 Les étiquettes d’engins pyrotechniques comportant l’ancienne dénomination des catégories (1 à 4) sont tolérées sur le marché jusqu’au 31 janvier 2026 au plus tard.
 
-###### Art. 119d[^176] Dispositions transitoires relatives à la modification du 12 avril 2017
+###### Art. 119d[^175] Dispositions transitoires relatives à la modification du 12 avril 2017
 
 <sup>1</sup>
 
@@ -1443,15 +1448,15 @@ Une autorisation de fabrication ou d’importation peut être octroyée jusqu’
 
 <sup>2</sup> Les autorisations de fabrication ou d’importation octroyées avant le 3 juillet 2017 demeurent valables jusqu’à l’échéance de leur validité.
 
-<sup>3</sup> ...[^177]
+<sup>3</sup> ...[^176]
 
-###### Art. 119e[^178] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 119e[^177] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les engins pyrotechniques dont la fabrication ou l’importation a été autorisée conformément à l’art. 119*d*, al. 1 et 2, peuvent être mis à disposition sur le marché jusqu’au 31 janvier 2023 au plus tard.
 
 ###### Art. 120 Abrogation du droit en vigueur
 
-L’ordonnance du 26 mars 1980 sur les explosifs[^179] est abrogée.
+L’ordonnance du 26 mars 1980 sur les explosifs[^178] est abrogée.
 
 ###### Art. 121 Entrée en vigueur
 
@@ -1905,7 +1910,7 @@ Annexe 15
 
 # Équivalences terminologiques
 
-Pour interpréter correctement les directives 2014/28/UE[^180], 2013/29/UE[^181] et 2008/43/CE[^182], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
+Pour interpréter correctement les directives 2014/28/UE[^179], 2013/29/UE[^180] et 2008/43/CE[^181], auxquelles renvoie la présente ordonnance, on appliquera les équivalences terminologiques suivantes:
 
 ## 1 Termes allemands
 
@@ -2200,21 +2205,20 @@ Services cantonaux compétents
 [^162]: RS 152.1
 [^163]: RS 235.1
 [^164]: RS 120.73
-[^165]: FF 2019 1283
-[^166]: Nouvelle teneur selon l’annexe ch. 20 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^167]: RS 235.1
-[^168]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^169]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
-[^170]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
-[^171]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
-[^172]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
-[^173]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
-[^174]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
-[^175]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
-[^176]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
-[^177]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
-[^178]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
-[^179]: [RO 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 ch. 9 291 annexe ch. II 8]
+[^165]: Nouvelle teneur selon l’annexe ch. 37 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^166]: RS 235.1
+[^167]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^168]: Abrogé par le ch. I de l’O du 12 mai 2010, avec effet au 1er juil. 2010 (RO 2010 2229).
+[^169]: Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juil. 2010 (RO 2010 2229).
+[^170]: Abrogés par le ch. I de l’O du 12 avr. 2017, avec effet au 1er mai 2017 (RO 2017 2627).
+[^171]: Abrogé par le ch. I de l’O du 21 mars 2012, avec effet au 4 avr. 2012 (RO 2012 1485).
+[^172]: Introduit par le ch. I de l’O du 21 mars 2012, en vigueur depuis le 4 avr. 2012 (RO 2012 1485)
+[^173]: Nouvelle teneur de la phrase selon le ch. I de l’O du 21 sept. 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 5315).
+[^174]: Introduit par le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 20 avr. 2016 (RO 2016 247).
+[^175]: Introduit par le ch. I de l’O du 12 avr. 2017, en vigueur depuis le 1er mai 2017 (RO 2017 2627).
+[^176]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er fév. 2021 (RO 2020 5763).
+[^177]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er fév. 2020 (RO 2020 5763).
+[^178]: [RO 1980 536, 1990 1982, 1998 993, 2000 187 art. 21 ch. 9 291 annexe ch. II 8]
+[^179]: Cf. note de bas de page relative à l’art. 1a, al. 2.
 [^180]: Cf. note de bas de page relative à l’art. 1a, al. 2.
 [^181]: Cf. note de bas de page relative à l’art. 1a, al. 2.
-[^182]: Cf. note de bas de page relative à l’art. 1a, al. 2.
