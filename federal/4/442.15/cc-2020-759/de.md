@@ -4,8 +4,8 @@ sr: "442.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/759"
 title: "Verordnung vom 14. Oktober 2020 über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung)"
 lang: "de"
-version: "2021-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20210128/de/xml/fedlex-data-admin-ch-eli-cc-2020-759-20210128-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2020-759-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Massnahmen im Kulturbereich <br>gemäss Covid-19-Gesetz
 
 (Covid-19-Kulturverordnung)
 
-vom 14. Oktober 2020 (Stand am 28. Januar 2021)
+vom 14. Oktober 2020 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -42,6 +42,7 @@ In Artikel 11 des Covid-19-Gesetzes vom 25. September 2020 und in dieser Verordn
 - c. *Kulturunternehmen*: juristische Person, die ihren Geschäftsumsatz mehrheitlich im Kulturbereich erzielt;
 - d. *Kulturschaffende*: natürliche Personen, die hauptberuflich im Kulturbereich tätig sind;
 - e. *hauptberuflich im Kulturbereich tätig sein*: im Sinne von Artikel 6 Absatz 2 erster Satz der Kulturförderungsverordnung vom 23. November 2011[^2] (KFV) professionell tätig sein;
+- e<sup>bis</sup>.[^3] *Freischaffende*: Kulturschaffende, die zwischen dem 1. Januar 2018 und der Gesuchseinreichung mindestens vier befristete Anstellungen bei mindestens zwei verschiedenen Arbeitgebern aus dem Kulturbereich hatten;
 - f. *Kulturverein im Laienbereich*: Verein von Kulturschaffenden aus den Sparten Musik und Theater, die nicht im Sinne von Artikel 6 Absatz 2 erster Satz KFV professionell tätig sind;
 - g. *staatliche Massnahmen*: Massnahmen auf Anordnung der Behörden des Bundes, der Kantone und der Gemeinden zur Bekämpfung des Coronavirus (Covid-19);
 - h. *Transformationsprojekt*: Projekt, das auf das Ziel nach Artikel 1 Buchstabe b ausgerichtet ist und die strukturelle Neuausrichtung eines Kulturunternehmens oder dessen Publikumsgewinnung zum Gegenstand hat.
@@ -52,20 +53,20 @@ In Artikel 11 des Covid-19-Gesetzes vom 25. September 2020 und in dieser Verordn
 
 Es können folgende Finanzhilfen gewährt werden:
 
-- a.[^3] Ausfallentschädigungen für Kulturunternehmen und für Kulturschaffende zur Entschädigung finanzieller Einbussen im Zusammenhang mit Veranstaltungen, Projekten und Einschränkungen des Kulturbetriebs;
+- a.[^4] Ausfallentschädigungen für Kulturunternehmen und für Kulturschaffende zur Entschädigung finanzieller Einbussen im Zusammenhang mit Veranstaltungen, Projekten und Einschränkungen des Kulturbetriebs;
 - b. Beiträge an Transformationsprojekte;
 - c. Geldleistungen an Kulturschaffende zur Deckung der unmittelbaren Lebenshaltungskosten (Nothilfe);
 - d. Unterstützung von Kulturvereinen im Laienbereich zur Entschädigung finanzieller Einbussen im Zusammenhang mit Veranstaltungen.
 
 <sup>2</sup> Es besteht kein Anspruch auf Finanzhilfen. Die Kantone können kulturpolitische Prioritäten setzen.
 
-# 2. Abschnitt: Ausfallentschädigung für Kulturunternehmen und für Kulturschaffende[^4]
+# 2. Abschnitt: Ausfallentschädigung für Kulturunternehmen und für Kulturschaffende[^5]
 
 ###### Art. 4 Anspruchsvoraussetzungen
 
-<sup>1</sup> Kulturunternehmen und Kulturschaffende erhalten auf Gesuch Finanzhilfen für den finanziellen Schaden, der aus der Absage, Verschiebung oder eingeschränkten Durchführung von Veranstaltungen und Projekten oder aufgrund betrieblicher Einschränkungen infolge der Umsetzung staatlicher Massnahmen entsteht.[^5]
+<sup>1</sup> Kulturunternehmen und Kulturschaffende erhalten auf Gesuch Finanzhilfen für den finanziellen Schaden, der aus der Absage, Verschiebung oder eingeschränkten Durchführung von Veranstaltungen und Projekten oder aufgrund betrieblicher Einschränkungen infolge der Umsetzung staatlicher Massnahmen entsteht.[^6]
 
-<sup>2</sup> Kulturschaffende müssen ihren Wohnsitz in der Schweiz haben. Sie können nur den finanziellen Schaden geltend machen, der ihnen im Zusammenhang mit einer selbstständigen Erwerbstätigkeit entsteht.[^6]
+<sup>2</sup> Kulturschaffende müssen ihren Wohnsitz in der Schweiz haben. Sie können nur den finanziellen Schaden geltend machen, der ihnen im Zusammenhang mit einer selbstständigen Erwerbstätigkeit oder mit ihrer Tätigkeit als Freischaffende entsteht.[^7]
 
 <sup>3</sup>
 
@@ -102,14 +103,13 @@ Gesuche sind bei den von den Kantonen bezeichneten zuständigen Stellen wie folg
   - 2. für Schäden zwischen dem 1. Januar 2021 und dem 30. April 2021: bis zum 31. Mai 2021,
   - 3. für Schäden zwischen dem 1. Mai 2021 und dem 31. August 2021: bis zum 30. September 2021,
   - 4. für Schäden zwischen dem 1. September 2021 und dem 31. Dezember 2021: bis zum 30. November 2021;
-- b.
+- b.[^8]
   bei Gesuchen von Kulturschaffenden:
-  - 1. für Schäden zwischen dem 19. Dezember 2020 und dem 31. Januar 2021: bis zum 28. Februar 2021,
-  - 2. für Schäden zwischen dem 1. Februar 2021 und dem 30. April 2021: bis zum 31. Mai 2021,
-  - 3. für Schäden zwischen dem 1. Mai 2021 und dem 31. August 2021: bis zum 30. September 2021,
-  - 4. für Schäden zwischen dem 1. September 2021 und dem 31. Dezember 2021: bis zum 30. November 2021.[^7]
+  - 1. für Schäden zwischen dem 1. November 2020 und dem 30. April 2021: bis zum 31. Mai 2021,
+  - 2. für Schäden zwischen dem 1. Mai 2021 und dem 31. August 2021: bis zum 30. September 2021,
+  - 3. für Schäden zwischen dem 1. September 2021 und dem 31. Dezember 2021: bis zum 30. November 2021.[^9]
 
-<sup>2</sup> Örtlich zuständig ist der Kanton am Sitz des Kulturunternehmens beziehungsweise am Wohnsitz des Kulturschaffenden.[^8]
+<sup>2</sup> Örtlich zuständig ist der Kanton am Sitz des Kulturunternehmens beziehungsweise am Wohnsitz des Kulturschaffenden.[^10]
 
 <sup>3</sup> Die Kantone entscheiden über die Gesuche. Das Verfahren richtet sich nach kantonalem Recht.
 
@@ -136,7 +136,7 @@ Die Gesuche werden nach den folgenden Kriterien beurteilt:
 
 ###### Art. 9 Höhe der Finanzhilfen
 
-<sup>1</sup> Die Finanzhilfen decken höchstens 80 Prozent der Kosten eines Projekts.[^9]
+<sup>1</sup> Die Finanzhilfen decken höchstens 80 Prozent der Kosten eines Projekts.[^11]
 
 <sup>2</sup> Sie betragen höchstens 300 000 Franken pro Kulturunternehmen.
 
@@ -158,13 +158,13 @@ Für das Verfahren gilt Artikel 6.
 
 <sup>2</sup> Als anrechenbare Ausgaben gelten Wohnkosten, Versicherungsprämien, Krankheitskosten und weitere Ausgaben des unmittelbaren Lebensunterhaltes wie namentlich Unterhaltsbeiträge und Kosten für externe Kinderbetreuung.
 
-<sup>3</sup> Als anrechenbares Einkommen gilt das voraussichtliche steuerbare Gesamteinkommen aus unselbstständiger Anstellung oder selbstständiger Tätigkeit sowie weiteres Einkommen wie namentlich aus Taggeldern, Renten, Vermietung, Tantiemen und Corona-Erwerbsersatz.
+<sup>3</sup> Als anrechenbares Einkommen gilt das voraussichtliche steuerbare Gesamteinkommen aus unselbstständiger Anstellung oder selbstständiger Tätigkeit sowie weiteres Einkommen wie namentlich aus Taggeldern, Renten, Vermietung, Tantiemen und Corona-Erwerbsersatz. Auf das Einkommen aus unselbstständiger Anstellung oder selbstständiger Tätigkeit wird ein Freibetrag von 1000 Franken gewährt.[^12]
 
-<sup>4</sup> Ein anrechenbares Einkommen von über 60 000 Franken bei Einzelpersonen beziehungsweise 80 000 Franken bei Ehepaaren schliesst eine Nothilfe aus. Die Einkommensgrenze erhöht sich je unterhaltspflichtiges Kind um 15 000 Franken.[^10]
+<sup>4</sup> Ein anrechenbares Einkommen von über 60 000 Franken bei Einzelpersonen beziehungsweise 80 000 Franken bei Ehepaaren schliesst eine Nothilfe aus. Die Einkommensgrenze erhöht sich je unterhaltspflichtiges Kind um 15 000 Franken.[^13]
 
-<sup>5</sup> Als anrechenbares Vermögen gilt das frei verfügbare Vermögen zum Zeitpunkt der Gesuchseinreichung. Dazu gehören verfügbare Mittel auf Bankkonten und in Finanzanlagen. Als nicht frei verfügbares Vermögen gelten namentlich Vorsorgeguthaben, Lebensversicherungen, eine selbstbewohnte Liegenschaft, Musikinstrumente, selbst geschaffene Kunstwerke sowie Fahrzeuge und sonstige Sachen, die zur Berufsausübung notwendig sind. Bei Verheirateten wird unter Vorbehalt eines anderslautenden Ehevertrags das gemeinsam verwaltete freie Vermögen hälftig angerechnet.
+<sup>5</sup> Als anrechenbares Vermögen gilt das frei verfügbare Vermögen zum Zeitpunkt der Gesuchseinreichung. Dazu gehören verfügbare Mittel auf Bankkonten und in Finanzanlagen. Als nicht frei verfügbares Vermögen gelten namentlich Vorsorgeguthaben, Lebensversicherungen, Liegenschaften, Musikinstrumente, selbst geschaffene Kunstwerke sowie Fahrzeuge und sonstige Sachen, die zur Berufsausübung notwendig sind. Bei Verheirateten wird unter Vorbehalt eines anderslautenden Ehevertrags das gemeinsam verwaltete freie Vermögen hälftig angerechnet.[^14]
 
-<sup>6</sup> Ein anrechenbares Vermögen von über 45 000 Franken schliesst eine Nothilfe aus. Die Vermögensgrenze erhöht sich für jedes unterhaltspflichtige Kind um 15 000 Franken.[^11]
+<sup>6</sup> Ein anrechenbares Vermögen von über 60 000 Franken schliesst eine Nothilfe aus. Die Vermögensgrenze erhöht sich für jedes unterhaltspflichtige Kind um 20 000 Franken.[^15]
 
 ###### Art. 13 Berechnung und Höhe der Nothilfe
 
@@ -178,7 +178,7 @@ Für das Verfahren gilt Artikel 6.
 
 <sup>1</sup> Gesuche können bis zum 30. November 2021 beim Verein Suisseculture Sociale eingereicht werden.
 
-<sup>2</sup> Suisseculture Sociale entscheidet als Behörde im Sinne von Artikel 1 Absatz 2 Buchstabe e des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^12] (VwVG) über die Gesuche.
+<sup>2</sup> Suisseculture Sociale entscheidet als Behörde im Sinne von Artikel 1 Absatz 2 Buchstabe e des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^16] (VwVG) über die Gesuche.
 
 ## 5. Abschnitt: Kulturvereine im Laienbereich
 
@@ -186,7 +186,7 @@ Für das Verfahren gilt Artikel 6.
 
 <sup>1</sup> Kulturvereine im Laienbereich erhalten auf Gesuch Finanzhilfen für den finanziellen Schaden, der aus der Absage, Verschiebung oder eingeschränkten Durchführung von Veranstaltungen entsteht.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> ...[^17]
 
 ###### Art. 16 Berechnung des Schadens und Höhe der Entschädigung
 
@@ -207,7 +207,7 @@ Ersatzfähig sind nur Schäden, die:
 
 <sup>1</sup> Gesuche können bis zum 30. November 2021 bei den vom Eidgenössischen Departement des Innern anerkannten Dachverbänden eingereicht werden.
 
-<sup>2</sup> Die Dachverbände entscheiden als Behörden im Sinne von Artikel 1 Absatz 2 Buchstabe e VwVG[^14] über die Gesuche.
+<sup>2</sup> Die Dachverbände entscheiden als Behörden im Sinne von Artikel 1 Absatz 2 Buchstabe e VwVG[^18] über die Gesuche.
 
 # 6. Abschnitt: Gemeinsame Verfahrensbestimmungen
 
@@ -220,6 +220,8 @@ Ersatzfähig sind nur Schäden, die:
 <sup>3</sup> Sie sind zu wahrheitsgemässen und vollständigen Angaben in ihren Gesuchen verpflichtet. Allenfalls zu Unrecht ausbezahlte Leistungen werden zurückgefordert.
 
 <sup>4</sup> Die Durchführungsstellen für den Corona-Erwerbsersatz liefern den Durchführungsstellen nach dieser Verordnung auf deren Anfrage die für die Leistungsberechnung notwendigen Angaben.
+
+<sup>5</sup> Die Durchführungsstellen nach dieser Verordnung können der Gesuchstellerin oder dem Gesuchsteller einen Vorschuss in der Höhe von maximal der Hälfte der voraussichtlich zu gewährenden Finanzhilfe leisten, sofern die Erfüllung der Anspruchsvoraussetzungen und der Beitragskriterien nach summarischer Prüfung der wesentlichen Gesuchsunterlagen als gegeben erscheint und der Entscheid zur Finanzhilfe 30 Tage nach Einreichung des Gesuchs noch nicht vorliegt. Wird die Finanzhilfe abgelehnt, so muss der Vorschuss zurückerstattet werden. Ist die Finanzhilfe geringer als der Vorschuss, so muss die Differenz zurückerstattet werden.[^19]
 
 # 7. Abschnitt: Vollzug, Rechtsmittelverfahren und Finanzierung
 
@@ -246,7 +248,7 @@ Das Rechtsmittelverfahren richtet sich:
 
 ###### Art. 22 Übergangsbestimmung
 
-Gesuche, die vor dem 21. September 2020 eingereicht wurden und beim Inkrafttreten dieser Verordnung hängig sind, werden nach der Covid-Verordnung Kultur vom 20. März 2020[^15] beurteilt.
+Gesuche, die vor dem 21. September 2020 eingereicht wurden und beim Inkrafttreten dieser Verordnung hängig sind, werden nach der Covid-Verordnung Kultur vom 20. März 2020[^20] beurteilt.
 
 ###### Art. 23 Inkrafttreten
 
@@ -256,16 +258,21 @@ Gesuche, die vor dem 21. September 2020 eingereicht wurden und beim Inkrafttrete
 
 [^1]: SR 818.102
 [^2]: SR 442.11
-[^3]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^3]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
 [^4]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
 [^5]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
 [^6]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
-[^7]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021, in Kraft seit 28. Jan. 2021 (AS 2021 51).
-[^8]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
-[^9]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^7]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
+[^8]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
+[^9]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021, in Kraft seit 28. Jan. 2021 (AS 2021 51).
 [^10]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
 [^11]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
-[^12]: SR 172.021
-[^13]: Aufgehoben durch Ziff. I der V vom 18. Dez. 2020, mit Wirkung seit 19. Dez. 2020 (AS 2020 5799).
-[^14]: SR 172.021
-[^15]: AS 2020 855 1583
+[^12]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
+[^13]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^14]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
+[^15]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
+[^16]: SR 172.021
+[^17]: Aufgehoben durch Ziff. I der V vom 18. Dez. 2020, mit Wirkung seit 19. Dez. 2020 (AS 2020 5799).
+[^18]: SR 172.021
+[^19]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 182).
+[^20]: AS 2020 855, 1583

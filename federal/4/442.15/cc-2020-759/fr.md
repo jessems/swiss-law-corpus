@@ -4,8 +4,8 @@ sr: "442.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/759"
 title: "Ordonnance du 14 octobre 2020 sur les mesures dans le domaine de la culture prévues par la loi COVID-19 (Ordonnance COVID-19 culture)"
 lang: "fr"
-version: "2021-01-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20210128/fr/xml/fedlex-data-admin-ch-eli-cc-2020-759-20210128-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-759-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures dans le domaine de la culture prévues <br>par la 
 
 (Ordonnance COVID-19 culture)
 
-du 14 octobre 2020 (Etat le 28 janvier 2021)
+du 14 octobre 2020 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -42,6 +42,7 @@ Au sens de l’art. 11 de la loi COVID-19 du 25 septembre 2020 et de la présent
 - c. *entreprise culturelle*: personne morale qui réalise la majorité de son chiffre d’affaires dans le domaine de la culture;
 - d. *acteur culturel*: personne physique dont l’activité professionnelle s’exerce principalement dans le domaine de la culture;
 - e. *exercer une activité professionnelle principalement dans le domaine de la culture*: être un acteur culturel professionnel au sens de l’art. 6, al. 2, 1<sup>re</sup> phrase, de l’ordonnance du 23 novembre 2011 sur l’encouragement de la culture (OLEC)[^2];
+- e<sup>bis</sup>.[^3] *intermittent*: acteur culturel qui, entre le 1<sup>er</sup> janvier 2018 et le moment du dépôt de la demande, a contracté au moins quatre engagements à durée déterminée auprès d’au moins deux employeurs différents du domaine de la culture;
 - f. *association culturelle d’amateurs*: association d’acteurs culturels actifs dans les domaines de la musique et du théâtre qui n’exercent pas une activité professionnelle au sens de l’art. 6, al. 2, 1<sup>re</sup> phrase, OLEC;
 - g. *mesures de l’État*: dispositions ordonnées par les autorités fédérales, cantonales et communales pour lutter contre le coronavirus (COVID-19);
 - h. *projet de transformation:* projet poursuivant l’objectif formulé à l’art. 1, let. b, et visant à opérer la réorientation structurelle d’une entreprise culturelle ou à lui faire gagner du public.
@@ -52,20 +53,20 @@ Au sens de l’art. 11 de la loi COVID-19 du 25 septembre 2020 et de la présent
 
 Des aides financières peuvent être allouées sous les formes suivantes:
 
-- a.[^3] indemnisation des entreprises culturelles et des acteurs culturels pour les pertes financières en lien avec leurs manifestations, leurs projets ou les restrictions imposées à l’activité culturelle;
+- a.[^4] indemnisation des entreprises culturelles et des acteurs culturels pour les pertes financières en lien avec leurs manifestations, leurs projets ou les restrictions imposées à l’activité culturelle;
 - b. contributions à des projets de transformation;
 - c. prestations pécuniaires aux acteurs culturels pour couvrir leurs frais d’entretien immédiats (aide d’urgence);
 - d. soutien d’associations culturelles d’amateurs pour les dédommager des pertes financières en lien avec leurs manifestations.
 
 <sup>2</sup> L’octroi d’une aide financière ne constitue pas un droit. Les cantons peuvent fixer des priorités en matière de politique culturelle.
 
-# Section 2 Indemnisation des entreprises culturelles et des acteurs culturels[^4]
+# Section 2 Indemnisation des entreprises culturelles et des acteurs culturels[^5]
 
 ###### Art. 4 Conditions d’octroi
 
-<sup>1</sup> Les entreprises culturelles et les acteurs culturels reçoivent, sur demande, des aides financières pour les pertes financières résultant de l’annulation, du report ou de la tenue dans un format réduit de manifestations ou de projets, ou en raison de limitations de l’activité par suite de la mise en œuvre des mesures de l’État.[^5]
+<sup>1</sup> Les entreprises culturelles et les acteurs culturels reçoivent, sur demande, des aides financières pour les pertes financières résultant de l’annulation, du report ou de la tenue dans un format réduit de manifestations ou de projets, ou en raison de limitations de l’activité par suite de la mise en œuvre des mesures de l’État.[^6]
 
-<sup>2</sup> Les acteurs culturels doivent être domiciliés en Suisse. Ils ne peuvent faire valoir que les dommages subis dans l’exercice d’une activité lucrative indépendante.[^6]
+<sup>2</sup> Les acteurs culturels doivent être domiciliés en Suisse. Ils ne peuvent faire valoir que les dommages subis dans l’exercice d’une activité lucrative indépendante ou en tant qu’intermittents.[^7]
 
 <sup>3</sup>
 
@@ -102,14 +103,13 @@ Les demandes doivent être déposées auprès des services compétents désigné
   - 2. pour les dommages subis entre le 1<sup>er</sup> janvier 2021 et le 30 avril 2021: jusqu’au 31 mai 2021,
   - 3. pour les dommages subis entre le 1<sup>er</sup> mai 2021 et le 31 août 2021: jusqu’au 30 septembre 2021,
   - 4. pour les dommages subis entre le 1<sup>er</sup> septembre 2021 et le 31 décembre 2021: jusqu’au 30 novembre 2021;
-- b.
+- b.[^8]
   demandes déposées par des acteurs culturels:
-  - 1. pour les dommages subis entre 19 décembre 2020 et le 31 janvier 2021: jusqu’au 28 février 2021,
-  - 2. pour les dommages subis entre 1<sup>er</sup> février 2021 et le 30 avril 2021: jusqu’au 31 mai 2021,
-  - 3. pour les dommages subis entre 1<sup>er</sup> mai 2021 et le 31 août 2021: jusqu’au 30 septembre 2021,
-  - 4. pour les dommages subis entre 1<sup>er</sup> septembre 2021 et le 31 décembre 2021: jusqu’au 30 novembre 2021.[^7]
+  - 1. pour les dommages subis entre le 1<sup>er</sup> novembre 2020 et le 30 avril 2021: jusqu’au 31 mai 2021,
+  - 2. pour les dommages subis entre le 1<sup>er</sup> mai 2021 et le 31 août 2021: jusqu’au 30 septembre 2021,
+  - 3. pour les dommages subis entre le 1<sup>er</sup> septembre 2021 et le 31 décembre 2021: jusqu’au 30 novembre 2021.[^9]
 
-<sup>2</sup> Le canton compétent est celui dans lequel l’entreprise culturelle a son siège ou l’acteur culturel son domicile.[^8]
+<sup>2</sup> Le canton compétent est celui dans lequel l’entreprise culturelle a son siège ou l’acteur culturel son domicile.[^10]
 
 <sup>3</sup> Les cantons statuent sur les demandes. La procédure est régie par le droit cantonal.
 
@@ -136,7 +136,7 @@ Les demandes sont évaluées sur la base des critères suivants:
 
 ###### Art. 9 Montant des aides financières
 
-<sup>1</sup> Les aides financières couvrent au maximum 80 % des coûts d’un projet.[^9]
+<sup>1</sup> Les aides financières couvrent au maximum 80 % des coûts d’un projet.[^11]
 
 <sup>2</sup> Elles se montent au maximum à 300 000 francs par entreprise culturelle.
 
@@ -158,13 +158,13 @@ La procédure est réglée à l’art. 6.
 
 <sup>2</sup> Sont réputées dépenses imputables les coûts de logement, les primes d’assurance, les coûts de maladie et les autres frais d’entretien immédiats tels que les contributions d’entretien et les frais de garde extra-familiale des enfants.
 
-<sup>3</sup> Est réputé revenu déterminant le revenu total imposable prévu provenant d’un emploi salarié ou d’une activité indépendante ainsi que d’autres revenus issus d’indemnités journalières, de rentes, de locations, de tantièmes et d’allocations pour perte de gain COVID-19.
+<sup>3</sup> Est réputé revenu déterminant le revenu total imposable prévu provenant d’un emploi salarié ou d’une activité indépendante ainsi que d’autres revenus issus d’indemnités journalières, de rentes, de locations, de tantièmes et d’allocations pour perte de gain COVID-19. Une franchise de 1000 francs est octroyée sur les revenus provenant d’un emploi salarié ou d’une activité indépendante.[^12]
 
-<sup>4</sup> Un revenu déterminant supérieur à 60 000 francs pour les personnes seules ou à 80 000 francs pour les couples exclut l’aide d’urgence. Cette limite est augmentée de 15 000 francs pour chaque enfant à charge.[^10]
+<sup>4</sup> Un revenu déterminant supérieur à 60 000 francs pour les personnes seules ou à 80 000 francs pour les couples exclut l’aide d’urgence. Cette limite est augmentée de 15 000 francs pour chaque enfant à charge.[^13]
 
-<sup>5</sup> Est réputée fortune déterminante la fortune librement disponible au moment du dépôt de la demande. En font partie les avoirs disponibles sur des comptes bancaires ou sous forme d’immobilisations financières. Sont réputés fortune non librement disponible les avoirs de prévoyance, les assurances sur la vie, les biens immobiliers acquis pour un usage personnel, les instruments de musique, les œuvres d’art de création propre, les véhicules et autres choses nécessaires à l’exercice de la profession. La fortune librement disponible gérée en commun par les conjoints est prise en compte par moitié pour chacun d’eux, sauf si le contrat de mariage en dispose autrement.
+<sup>5</sup> Est réputée fortune déterminante la fortune librement disponible au moment du dépôt de la demande. En font partie les avoirs disponibles sur des comptes bancaires ou sous forme d’immobilisations financières. Sont réputés fortune non librement disponible les avoirs de prévoyance, les assurances sur la vie, les biens immobiliers, les instruments de musique, les œuvres d’art de création propre, les véhicules et autres choses nécessaires à l’exercice de la profession. La fortune librement disponible gérée en commun par les conjoints est prise en compte par moitié pour chacun d’eux, sauf si le contrat de mariage en dispose autrement.[^14]
 
-<sup>6</sup> Une fortune déterminante supérieure à 45 000 francs exclut l’aide d’urgence. Cette limite est augmentée de 15 000 francs pour chaque enfant à charge.[^11]
+<sup>6</sup> Une fortune déterminante supérieure à 60 000 francs exclut l’aide d’urgence. Cette limite est augmentée de 20 000 francs pour chaque enfant à charge.[^15]
 
 ###### Art. 13 Calcul et montant de l’aide d’urgence
 
@@ -178,7 +178,7 @@ La procédure est réglée à l’art. 6.
 
 <sup>1</sup> Les demandes peuvent être déposées d’ici au 30 novembre 2021 auprès de l’association Suisseculture Sociale.
 
-<sup>2</sup> Suisseculture Sociale statue sur les demandes en tant qu’autorité au sens de l’art. 1, al. 2, let. e, de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^12].
+<sup>2</sup> Suisseculture Sociale statue sur les demandes en tant qu’autorité au sens de l’art. 1, al. 2, let. e, de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^16].
 
 ## Section 5 Associations culturelles d’amateurs
 
@@ -186,7 +186,7 @@ La procédure est réglée à l’art. 6.
 
 <sup>1</sup> Les associations culturelles d’amateurs reçoivent, sur demande, des aides financières pour les pertes financières résultant de l’annulation, du report ou de la tenue dans un format réduit de manifestations.
 
-<sup>2</sup> ...[^13]
+<sup>2</sup> ...[^17]
 
 ###### Art. 16 Calcul du dommage et montant de l’indemnité
 
@@ -207,7 +207,7 @@ Ne peuvent être compensés par une indemnité que les dommages qui:
 
 <sup>1</sup> Les demandes peuvent être déposées d’ici au 30 novembre 2021 auprès des associations faîtières reconnues par le Département fédéral de l’intérieur.
 
-<sup>2</sup> Les associations faîtières statuent sur les demandes en tant qu’autorités au sens de l’art. 1, al. 2, let. e, PA[^14].
+<sup>2</sup> Les associations faîtières statuent sur les demandes en tant qu’autorités au sens de l’art. 1, al. 2, let. e, PA[^18].
 
 # Section 6 Dispositions de procédure communes
 
@@ -220,6 +220,8 @@ Ne peuvent être compensés par une indemnité que les dommages qui:
 <sup>3</sup> Ils sont tenus de fournir des données véridiques et complètes dans leurs demandes. Le remboursement des prestations éventuellement versées indûment est exigé.
 
 <sup>4</sup> Les services chargés des allocations pour perte de gain COVID-19 fournissent aux organes d’exécution au sens de la présente ordonnance, à leur demande, les informations nécessaires au calcul des prestations.
+
+<sup>5</sup> Les organes d’exécution au sens de la présente ordonnance peuvent verser aux requérants une avance jusqu’à concurrence de la moitié de l’aide financière prévisible si, après un examen sommaire des principaux documents de la demande, les conditions d’octroi et les critères semblent remplis et si la décision n’a pas encore été rendue 30 jours après le dépôt de la demande d’aide financière. Si la demande d’aide financière est rejetée, l’avance doit être remboursée. Si le montant de l’aide financière octroyée est inférieur à celui de l’avance versée, la différence doit être remboursée.[^19]
 
 # Section 7 Exécution, voies de droit et financement
 
@@ -246,7 +248,7 @@ Les voies de droit sont régies:
 
 ###### Art. 22 Disposition transitoire
 
-Les demandes déposées avant le 21 septembre 2020 et en suspens à l’entrée en vigueur de la présente ordonnance sont examinées conformément à l’ordonnance COVID dans le secteur de la culture du 20 mars 2020[^15].
+Les demandes déposées avant le 21 septembre 2020 et en suspens à l’entrée en vigueur de la présente ordonnance sont examinées conformément à l’ordonnance COVID dans le secteur de la culture du 20 mars 2020[^20].
 
 ###### Art. 23 Entrée en vigueur
 
@@ -256,16 +258,21 @@ Les demandes déposées avant le 21 septembre 2020 et en suspens à l’entrée 
 
 [^1]: RS 818.102
 [^2]: RS 442.11
-[^3]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 182).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021, en vigueur depuis le 28 janv. 2021 (RO 2021 51).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 182).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 182).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021, en vigueur depuis le 28 janv. 2021 (RO 2021 51).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
-[^12]: RS 172.021
-[^13]: Abrogé par le ch. I de l’O du 18 déc. 2020, avec effet au 19 déc. 2020 (RO 2020 5799).
-[^14]: RS 172.021
-[^15]: RO 2020 855 1583
+[^12]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 182).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5799).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 182).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 182).
+[^16]: RS 172.021
+[^17]: Abrogé par le ch. I de l’O du 18 déc. 2020, avec effet au 19 déc. 2020 (RO 2020 5799).
+[^18]: RS 172.021
+[^19]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 182).
+[^20]: RO 2020 855, 1583
