@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/100532/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la chasse (OCh)
-du 26.02.2003 (état au 01.07.2018)
+du 26.02.2003 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 7, alinéa 4 et l'article 34 de la loi du 25 mars 2002 sur la chasse et la
@@ -31,7 +31,7 @@ La planification de la chasse a lieu dans des zones de gestion du gibier.
 2
 
 Les zones de gestion du gibier sont des périmètres délimités sur la base de
-considérations relatives à la biologie de la faune sauvage et de don-nées géo graphiques en vue de la gestion du gibier à grande échelle.
+considérations relatives à la biologie de la faune sauvage et de données géographiques en vue de la gestion du gibier à grande échelle. *
 Art. 2
 Espèces animales concernées par la planification de la chasse
 1
@@ -97,8 +97,7 @@ chasse avec la participation des milieux de la chasse, des forêts, de l'agricul
 
 Se fondant sur les objectifs et les mesures de la planification de la chasse et
 après consultation de la Commission de la chasse et de la protection de la
-faune sauvage (CCPFS), la Direction de l'économie publique fixe les contingents de chasse annuels. Elle peut interdire entièrement ou partiellement la
-chasse pour de justes motifs.
+faune sauvage (CCPFS), la Direction de l’économie, de l’énergie et de l’environnement fixe les contingents de chasse annuels. Elle peut interdire entièrement ou partiellement la chasse pour de justes motifs. *
 4
 
 L'Inspection de la chasse prend d'autres mesures nécessaires pour atteindre
@@ -143,7 +142,7 @@ Une personne capable d'exercer les droits civils dont les animaux domestiques, l
 subissent des dommages causés par les renards, les blaireaux, les fouines et
 les martres, les ratons laveurs, les corneilles noires, les corbeaux freux, les
 pies, les geais, les tourterelles turques, les étourneaux, les merles et les pigeons domestiques retournés à l'état sauvage, est autorisée à effaroucher ou,
-si nécessaire, à tirer ou à capturer puis à tuer les animaux causant ces dom mages. *
+si nécessaire, à tirer ou à capturer puis à tuer les animaux causant ces dommages. *
 2
 
 Elle prend toutes les précautions pour épargner à l'animal des souffrances inutiles et protéger sa dignité, ainsi que pour ménager les femelles pendant la
@@ -197,10 +196,11 @@ L'annexe 1 à la présente ordonnance fixe pour chaque type de patente les espè
 relâche.
 2
 
-La Direction de l'économie publique peut, pour une saison de chasse donnée
-et certaines zones de gestion du gibier présentant une population que le
-nombre de ses individus rend intolérable, prolonger la chasse au sanglier jusqu'à fin février, si la CCPFS le propose en se fondant sur les objectifs et les
-mesures de la planification de la chasse.
+La Direction de l’économie, de l’énergie et de l’environnement peut, pour une
+saison de chasse donnée et certaines zones de gestion du gibier présentant
+une population que le nombre de ses individus rend intolérable, prolonger la
+chasse au sanglier jusqu'à fin février, si la CCPFS le propose en se fondant sur
+les objectifs et les mesures de la planification de la chasse. *
 3
 
 Dans les régions confrontées à d'intolérables dommages causés par la faune
@@ -224,10 +224,12 @@ l'émolument fixé à l'annexe 2.
 3
 
 Se fondant sur les objectifs et les mesures de la planification de la chasse et
-après consultation de la CCPFS, la Direction de l'économie publique peut, pour
-une saison de chasse donnée et certaines zones de gestion du gibier présentant une population que le nombre de ses individus rend intolérable, autoriser
-le tir de biches en lactation, à la condition impérative que la mère et son faon
-soient tirés ensemble et présentés simultanément au contrôle. *
+après consultation de la CCPFS, la Direction de l’économie, de l’énergie et de
+l’environnement peut, pour une saison de chasse donnée et certaines zones
+de gestion du gibier présentant une population que le nombre de ses individus
+rend intolérable, autoriser le tir de biches en lactation, à la condition impérative
+que la mère et son faon soient tirés ensemble et présentés simultanément au
+contrôle. *
 Art. 12
 Infractions aux règles de l'éthique de la chasse
 1
@@ -288,15 +290,14 @@ Art. 15
 Restrictions de lieu
 1
 La chasse est interdite
-a
+a*
 
 dans les zones de protection de la faune sauvage ou dans les réserves
 naturelles caractérisées par une interdiction de chasser, désignées de
 manière particulière dans l'ordonnance du 26 février 2003 sur la protection de la faune sauvage (OPFS)2),
-b
-dans les zones désignées par la Direction de l'économie publique sur la
-base de l'article 36 et dans les aires d'accès aux ouvrages de passage à
-faune,
+b * dans les zones désignées par la Direction de l’économie, de l’énergie et
+de l’environnement sur la base de l'article 36 et dans les aires d'accès aux
+ouvrages de passage à faune,
 c * sous réserve de l’alinéa 4, dans un rayon de 100 mètres autour des bâtiments habités en permanence, pour autant qu’aucune forêt, aucun peuplement de type forestier ni aucune haie réduisant la visibilité ne se trouve
 entre le bâtiment et la personne autorisée à chasser.
 2
@@ -304,7 +305,7 @@ Les défenses d'accès militaires ou d'autre type doivent être respectées.
 3
 
 La chasse sur la partie neuchâteloise du lac de Bienne est autorisée pour les
-titulaires d'une patente de chasse bernoise.
+titulaires d'une patente de chasse bernoise. *
 4
 
 Les titulaires d’une autorisation de chasser peuvent chasser le renard, le blaireau, la fouine, le chien viverrin ou le raton laveur avec le consentement des
@@ -349,12 +350,11 @@ Art. 17
 Le ou la garde-faune peut contester l'aptitude d'un chien de chasse à des
 types de chasse déterminés et notifier par écrit au détenteur ou à la détentrice
 cette décision en indiquant la possibilité de recourir auprès de la Direction de
-l'économie publique.
+l’économie, de l’énergie et de l’environnement. *
 2
 
-Lors de la procédure de recours, la Direction de l'économie publique peut
-faire appel, pour l'examen spécialisé, à un groupe d'experts composé d'au
-maximum trois spécialistes, nommé par la CCPFS.
+Lors de la procédure de recours, la Direction de l’économie, de l’énergie et de
+l’environnement peut faire appel, pour l'examen spécialisé, à un groupe d'experts composé d'au maximum trois spécialistes, nommé par la CCPFS. *
 3
 
 Les membres du groupe d'experts perçoivent la même indemnisation que les
@@ -589,8 +589,10 @@ Art. 25
 Fixation du supplément destiné à la protection et du patrimoine de
 la Caisse
 1
-La Direction de l'économie publique fixe, après consultation du service mandaté, le montant du supplément destiné à la protection de la faune sauvage de
-manière à ce que le patrimoine de la Caisse pour la protection de la faune sau vage soit, à la fin de l'exercice annuel, d'au moins 100'000 francs et au maximum de 500'000 francs.
+La Direction de l’économie, de l’énergie et de l’environnement fixe, après
+consultation du service mandaté, le montant du supplément destiné à la protection de la faune sauvage de manière à ce que le patrimoine de la Caisse
+pour la protection de la faune sauvage soit, à la fin de l'exercice annuel, d'au
+moins 100'000 francs et au maximum de 500'000 francs. *
 Art. 26
 Mesures donnant droit à des contributions, bénéficiaires
 1
@@ -645,7 +647,7 @@ Art. 30
 Montant du supplément pour les dommages causés par la faune
 sauvage
 1
-La Direction de l'économie publique fixe chaque année le montant du supplément pour les dommages causés par la faune sauvage.
+La Direction de l’économie, de l’énergie et de l’environnement fixe chaque année le montant du supplément pour les dommages causés par la faune sauvage. *
 Art. 31
 Emoluments de tir
 1
@@ -671,8 +673,8 @@ de la chasse avant le début de sa validité.
 2
 
 En cas de ventes insuffisantes de patentes supplémentaires, la Direction de
-l'économie publique peut réduire de 40 francs au maximum la taxe régalienne
-par patente supplémentaire.
+l’économie, de l’énergie et de l’environnement peut réduire de 40 francs au
+maximum la taxe régalienne par patente supplémentaire. *
 
 1)
 
@@ -686,8 +688,8 @@ RSB 641.1
 (CCPFS)
 Art. 34
 1
-La Direction de l'économie publique nomme pour une durée de quatre ans la
-CCPFS, composée de représentants et représentantes
+La Direction de l’économie, de l’énergie et de l’environnement nomme pour
+une durée de quatre ans la CCPFS, composée de représentants et représentantes *
 a
 b
 c
@@ -704,12 +706,14 @@ Les membres de la CCPFS sont choisis de manière à ce que les intérêts du
 sport et du tourisme soient aussi représentés.
 2a
 
-La Direction de l’économie publique octroie au Conseil du Jura bernois et au
-Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
+La Direction de l’économie, de l’énergie et de l’environnement octroie au
+Conseil du Jura bernois et au Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
 3
 
-La CCPFS est l'organe d'expertise et de consultation de la Direction de l'économie publique dans les domaines de la chasse, de la planification de la
-chasse, du gibier, des dommages causés par la faune sauvage et de la protection des animaux. Elle apporte son soutien à l'Office de l'agriculture et de la nature et à l'Inspection de la chasse et les conseille. *
+La CCPFS est l'organe d'expertise et de consultation de la Direction de l’économie, de l’énergie et de l’environnement dans les domaines de la chasse, de
+la planification de la chasse, du gibier, des dommages causés par la faune
+sauvage et de la protection des animaux. Elle apporte son soutien à l'Office de
+l'agriculture et de la nature et à l'Inspection de la chasse et les conseille. *
 4
 
 Elle se constitue elle-même.
@@ -735,7 +739,9 @@ leur perfectionnement.
 8 Prescriptions d'exécution
 Art. 36
 1
-La Direction de l'économie publique édictera dans une ordonnance de direction d'autres prescriptions d'exécution, en particulier sur
+La Direction de l’économie, de l’énergie et de l’environnement édictera dans
+une ordonnance de Direction d'autres prescriptions d'exécution, en particulier
+sur *
 a
 b
 c
@@ -782,13 +788,12 @@ Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
-2.
+
 1)
 2)
 
 ordonnance du 25 mars 1992 sur la chasse et sur la protection du gibier
 et des oiseaux (OCh) (RSB 922.111),
-ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21),
 BSG 922.51
 BSG 426.111
 
@@ -796,10 +801,13 @@ BSG 426.111
 
 922.111
 
-3.
+2.
 
+ordonnance du 4 juin 1975 concernant les examens d'aptitude des chasseurs (RSB 922.21),
 ordonnance du 14 octobre 1992 sur l'examen complémentaire pour les
 chasseurs (OECC) (RSB 922.25).
+
+3.
 
 Art. 40
 Entrée en vigueur
@@ -1076,9 +1084,41 @@ Entrée en vigueur
 
 29.06.2016
 23.05.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 01.05.2017
 01.07.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -1102,6 +1142,22 @@ Art. 21 al. 1, Tableau, "Fin de
 l'heure d'été jusqu'au 15 novembre"
 Art. 34 al. 3
 Art. 34 al. 2a
+Art. 1 al. 2
+Art. 4 al. 3
+Art. 10 al. 2
+Art. 11 al. 3
+Art. 15 al. 1, a
+Art. 15 al. 1, b
+Art. 15 al. 3
+Art. 17 al. 1
+Art. 17 al. 2
+Art. 25 al. 1
+Art. 30 al. 1
+Art. 33 al. 2
+Art. 34 al. 1
+Art. 34 al. 2a
+Art. 34 al. 3
+Art. 36 al. 1
 
 introduit
 renommé
@@ -1135,9 +1191,41 @@ introduit
 
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 16-049
 18-043
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 922.111
 
@@ -1153,17 +1241,26 @@ Modification
 Référence ROB
 
 26.02.2003
+17.02.2021
+17.02.2021
 20.02.2013
 29.06.2016
 20.02.2013
+17.02.2021
 29.06.2016
 13.04.2011
+17.02.2021
 09.04.2008
 16.09.2009
 29.06.2016
+17.02.2021
+17.02.2021
 16.09.2009
+17.02.2021
 16.09.2009
 09.04.2008
+17.02.2021
+17.02.2021
 13.04.2011
 29.06.2016
 29.06.2016
@@ -1173,17 +1270,26 @@ Référence ROB
 
 Entrée en vigueur
 01.05.2003
+01.04.2021
+01.04.2021
 01.06.2013
 01.05.2017
 01.06.2013
+01.04.2021
 01.05.2017
 01.09.2011
+01.04.2021
 01.06.2008
 01.12.2009
 01.05.2017
+01.04.2021
+01.04.2021
 01.12.2009
+01.04.2021
 01.12.2009
 01.06.2008
+01.04.2021
+01.04.2021
 01.04.2012
 01.05.2017
 01.05.2017
@@ -1192,17 +1298,26 @@ Entrée en vigueur
 01.05.2017
 
 Texte législatif
+Art. 1 al. 2
+Art. 4 al. 3
 Art. 8 al. 1
 Art. 9 al. 1, b
 Art. 10
+Art. 10 al. 2
 Art. 10 al. 3
+Art. 11 al. 3
 Art. 11 al. 3
 Art. 14 al. 1
 Art. 14 al. 2
 Art. 14 al. 2a
+Art. 15 al. 1, a
+Art. 15 al. 1, b
 Art. 15 al. 1, c
+Art. 15 al. 3
 Art. 15 al. 4
 Art. 16a
+Art. 17 al. 1
+Art. 17 al. 2
 Art. 17a
 Art. 17a
 Art. 17a al. 1
@@ -1222,21 +1337,28 @@ Art. 17a al. 4
 Art. 17a al. 5
 Art. 19
 Art. 21 al. 1, Tableau, "Août"
-Art. 21 al. 1, Tableau, "Septembre"
-Art. 21 al. 1, Tableau, "Septembre" / "soir"
 
 première version
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 modifié
 modifié
+modifié
 introduit
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 introduit
 titre modifié
 modifié
@@ -1245,17 +1367,26 @@ modifié
 introduit
 
 03-29
+21-017
+21-017
 13-31
 16-049
 13-31
+21-017
 16-049
 11-46
+21-017
 08-43
 09-104
 16-049
+21-017
+21-017
 09-104
+21-017
 09-104
 08-43
+21-017
+21-017
 11-46
 16-049
 16-049
@@ -1315,22 +1446,6 @@ renommé
 08-43
 16-049
 
-29.06.2016
-
-01.05.2017
-
-renommé
-
-16-049
-
-29.06.2016
-
-01.05.2017
-
-modifié
-
-16-049
-
 19
 
 922.111
@@ -1348,6 +1463,8 @@ Référence ROB
 Entrée en vigueur
 01.05.2017
 
+Art. 21 al. 1, Tableau, "Septembre"
+Art. 21 al. 1, Tableau, "Septembre" / "soir"
 Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
 de l'heure d'été"
 Art. 21 al. 1, Tableau, "Du 1 octobre jusqu'à la fin
@@ -1364,14 +1481,36 @@ Art. 22a
 Art. 23 al. 4
 Art. 23 al. 4
 Art. 24 al. 1
+Art. 25 al. 1
+Art. 30 al. 1
+Art. 33 al. 2
+Art. 34 al. 1
+Art. 34 al. 2a
 Art. 34 al. 2a
 Art. 34 al. 3
 Art. 34 al. 3
+Art. 34 al. 3
 Art. 35 al. 1
+Art. 36 al. 1
 Annexe 1
 Annexe 1
 Annexe 2
-Annexe 2
+
+renommé
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+modifié
+
+16-049
+
+29.06.2016
+
+01.05.2017
 
 renommé
 
@@ -1407,14 +1546,20 @@ introduit
 22.10.2003
 04.12.2013
 22.10.2003
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 23.05.2018
+17.02.2021
 22.10.2003
 29.06.2016
+17.02.2021
 22.10.2003
+17.02.2021
 09.04.2008
 20.02.2013
 28.06.2006
-13.04.2011
 
 01.06.2013
 01.09.2011
@@ -1422,14 +1567,20 @@ introduit
 01.01.2004
 01.01.2016
 01.01.2004
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.07.2018
+01.04.2021
 01.01.2004
 01.05.2017
+01.04.2021
 01.01.2004
+01.04.2021
 01.06.2008
 01.06.2013
 01.09.2006
-01.04.2012
 
 introduit
 introduit
@@ -1437,11 +1588,17 @@ introduit
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 modifié
-Contenu modifié
+modifié
+modifié
+modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -1452,13 +1609,42 @@ Contenu modifié
 03-97
 14-11
 03-97
+21-017
+21-017
+21-017
+21-017
 18-043
+21-017
 03-97
 16-049
+21-017
 03-97
+21-017
 08-43
 13-31
 06-79
+
+922.111
+
+20
+
+Elément
+
+Décision
+
+Annexe 2
+
+13.04.2011
+
+Entrée en vigueur
+01.04.2012
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+
 11-46
 
 1
