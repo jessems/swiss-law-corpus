@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.90"
 title: "Gesetz über das Prostitutionsgewerbe"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/133504/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23793"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über das Prostitutionsgewerbe (PGG)
-vom 07.06.2012 (Stand 01.04.2013)
+vom 07.06.2012 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 37 der Kantonsverfassung1),
@@ -283,7 +283,7 @@ Art. 14
 Vorsorgliche Massnahme
 1
 Die zuständigen Stellen der Gemeinden und die Kantonspolizei können die
-Ausübung der Tätigkeiten nach Artikel 5 Absatz 1 Buchstaben a und b vorsorg lich unterbinden, wenn Gefahr in Verzug ist oder Ruhe und Ordnung schwerwiegend gestört sind.
+Ausübung der Tätigkeiten nach Artikel 5 Absatz 1 Buchstaben a und b vorsorglich unterbinden, wenn Gefahr in Verzug ist oder Ruhe und Ordnung schwerwiegend gestört sind.
 2
 
 Die Bewilligungsbehörde ist umgehend zu benachrichtigen.
@@ -307,9 +307,8 @@ nur jährliche Pauschalgebühren zulässig.
 Art. 16
 Bereitstellung von Angeboten
 1
-Die Gesundheits- und Fürsorgedirektion stellt Angebote zur Prävention und
-zur gesundheitlichen und sozialen Betreuung für Personen bereit, die im
-Kanton die Prostitution ausüben.
+Die Gesundheits-, Sozial- und Integrationsdirektion stellt Angebote zur Prävention und zur gesundheitlichen und sozialen Betreuung für Personen bereit,
+die im Kanton die Prostitution ausüben. *
 2
 
 Im Übrigen gelten die Bestimmungen des SHG.
@@ -333,7 +332,7 @@ Die Regierungsstatthalterin oder der Regierungsstatthalter ist Bewilligungsbehö
 2
 
 Bewilligungsgesuche sind bei der zuständigen Stelle der Standortgemeinde
-einzureichen; diese prüft und leitet sie mit ihrer Stellungnahme an die Bewilli gungsbehörde weiter.
+einzureichen; diese prüft und leitet sie mit ihrer Stellungnahme an die Bewilligungsbehörde weiter.
 3
 
 Die Gemeinden überwachen die Einhaltung dieses Gesetzes. Sie be-zeichnen eine für die Erfüllung der Aufgaben nach diesem Gesetz zustän-dige Stelle. Vorbehalten bleibt die Zuständigkeit der Kantonspolizei nach den Bestimmungen des Polizeigesetzes vom 8. Juni 1997 (PolG) 1).
@@ -418,12 +417,12 @@ Elektronisches Abrufverfahren
 Die Bewilligungsbehörde kann die von ihr nach diesem Gesetz bearbeiteten
 Daten durch ein elektronisches Abrufverfahren den folgenden Stellen zugänglich machen:
 a
-b
+b*
 c
 d
 
 der Kantonspolizei,
-der für den Bereich der Migration zuständigen Stelle der Polizei- und Militärdirektion,
+der für den Bereich der Migration zuständigen Stelle der Sicherheitsdirektion,
 den zum Vollzug dieses Gesetzes zuständigen Stellen der Gemeinden,
 den Leistungserbringern gemäss Artikel 58 Absatz 2 SHG, die Aufgaben
 nach Artikel 71 Buchstabe e SHG ausführen.
@@ -434,7 +433,7 @@ nach Artikel 71 Buchstabe e SHG ausführen.
 
 2
 
-Die zum Abruf berechtigten Stellen dürfen die Daten zur Erfüllung der jeweili gen ihnen von diesem Gesetz zugewiesenen Aufgaben verwenden. Der Zugriff
+Die zum Abruf berechtigten Stellen dürfen die Daten zur Erfüllung der jeweiligen ihnen von diesem Gesetz zugewiesenen Aufgaben verwenden. Der Zugriff
 ist örtlich und sachlich auf diejenigen Daten zu beschränken, die zur Aufgabenerfüllung erforderlich sind.
 3
 
@@ -462,7 +461,8 @@ Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Ausführungsbestimmungen.
 2
 
-Er kann im Bereich der Prostitution Bestimmungen über die Sicherheit, Sauberkeit und Hygiene erlassen.
+Er kann im Bereich der Prostitution Bestimmungen über die Sicherheit,
+Sauberkeit und Hygiene erlassen.
 3
 
 a
@@ -481,8 +481,7 @@ die Informationssicherheit.
 Art. 26
 Rechtspflege
 1
-Gegen Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter, die gestützt auf dieses Gesetz erlassen werden, kann bei der Polizei- und
-Militärdirektion Beschwerde geführt werden.
+Gegen Verfügungen der Regierungsstatthalterinnen und Regierungsstatthalter, die gestützt auf dieses Gesetz erlassen werden, kann bei der Sicherheitsdirektion Beschwerde geführt werden. *
 
 935.90
 
@@ -558,18 +557,33 @@ Inkraftsetzung auf den 1. April 2013
 Änderungstabelle - nach Beschluss
 Beschluss
 07.06.2012
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.04.2013
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Art. 16 Abs. 1
+Art. 23 Abs. 1, b
+Art. 26 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 13-1
+21-021
+21-021
+21-021
 
 13
 
@@ -578,15 +592,30 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 16 Abs. 1
+Art. 23 Abs. 1, b
+Art. 26 Abs. 1
 
 Beschluss
 07.06.2012
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.04.2013
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 13-1
+21-021
+21-021
+21-021
