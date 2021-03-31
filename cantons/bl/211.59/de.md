@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.59"
 title: "Kantonale Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/17862/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200835/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4163"
 format: "pdf"
 ---
@@ -14,10 +14,11 @@ format: "pdf"
 1
 
 Kantonale Verordnung über den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen (KÖREBKV)
-Vom 12. Dezember 2017 (Stand 1. Januar 2018)
+Vom 12. Dezember 2017 (Stand 1. April 2021)
+
 Der Regierungsrat,
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) und auf § 177a des Gesetzes vom 16. November 2006 2) über
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und auf § 177a des Gesetzes vom 16. November 20062) über
 die Einführung des Zivilgesetzbuches (EG ZGB),
 beschliesst
 § 1
@@ -55,8 +56,8 @@ Die Bereitstellung der Daten obliegt den nach der jeweiligen Fachgesetzgebung zu
 3)
 4)
 
-GS 29.276, SGS 100
-GS, SGS 211
+SGS 100
+SGS 211
 SR 510.622.4
 SR 510.62
 
@@ -71,7 +72,7 @@ GS 2017.074
 3
 
 Für die Aufbereitung der Daten können Private beauftragt werden.
-Die Aufgaben richten sich nach Art. 5 ÖREBKV1).
+Die Aufgaben richten sich nach Art. 5 ÖREBKV2).
 
 § 4
 Aufnahmeverfahren
@@ -89,15 +90,13 @@ Zugang
 1
 Das Amt für Geoinformation hat Interessierten den unentgeltlichen, elektronischen Zugang zum ÖREB-Kataster zu gewähren.
 § 6
-Beglaubigte Auszüge nach Art. 14 bis 15 ÖREBKV2)
+Beglaubigte Auszüge nach Art. 14 ÖREBKV3) *
 1
-Das Amt für Geoinformation ist die zuständige Stelle für die Erstellung und die
-Abgabe beglaubigter Auszüge aus dem Kataster.
+Es werden keine Beglaubigungen von Katasterauszügen erstellt. *
 2
-Für das Ausstellen eines beglaubigten Auszugs wird eine Gebühr von
-CHF 50 erhoben.
+…*
 3
-Für Auswertungen von Geobasisdaten des Katasters werden keine nachträglichen Beglaubigungen ausgestellt.
+…*
 § 7
 Programmvereinbarung und Berichterstattung
 1
@@ -106,8 +105,8 @@ Der Regierungsrat vereinbart die Planung des ÖREB-Katasters in einer mehrjähri
 Das Amt für Geoinformation erstattet dem Bundesamt für Landestopografie
 jährlich Bericht über die Verwendung der Beiträge.
 
-1) SR 510.622.4
 2) SR 510.622.4
+3) SR 510.622.4
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -138,6 +137,46 @@ Erstfassung
 
 GS 2017.074
 
+09.03.2021
+
+01.04.2021
+
+§6
+
+Titel geändert
+
+GS 2021.023
+
+09.03.2021
+
+01.04.2021
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2021.023
+
+09.03.2021
+
+01.04.2021
+
+§ 6 Abs. 2
+
+aufgehoben
+
+GS 2021.023
+
+09.03.2021
+
+01.04.2021
+
+§ 6 Abs. 3
+
+aufgehoben
+
+GS 2021.023
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.074
@@ -166,6 +205,46 @@ Erlass
 Erstfassung
 
 GS 2017.074
+
+§6
+
+09.03.2021
+
+01.04.2021
+
+Titel geändert
+
+GS 2021.023
+
+§ 6 Abs. 1
+
+09.03.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.023
+
+§ 6 Abs. 2
+
+09.03.2021
+
+01.04.2021
+
+aufgehoben
+
+GS 2021.023
+
+§ 6 Abs. 3
+
+09.03.2021
+
+01.04.2021
+
+aufgehoben
+
+GS 2021.023
 
 * Änderungstabellen am Schluss des Erlasses
 
