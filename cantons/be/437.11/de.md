@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.11"
 title: "Gesetz über die Förderung von Turnen und Sport"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/113442/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20953"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Förderung von Turnen und Sport
-vom 11.02.1985 (Stand 01.01.2004)
+vom 11.02.1985 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -68,12 +68,12 @@ Die Aus-, Fort- und Weiterbildung der Lehrer, die Turn- und Sportunterricht erte
 Art. 5
 Jugend und Sport (J+S)
 1
-Die Anwendung der Bundesvorschriften über Jugend und Sport und die Erfüllung kantonaler Aufgaben in diesem Bereich obliegen der Polizei- und Militärdirektion. *
+Die Anwendung der Bundesvorschriften über Jugend und Sport und die Erfüllung kantonaler Aufgaben in diesem Bereich obliegen der Sicherheitsdirektion. *
 2
 
-Polizei- und Militärdirektion sorgt für die Durchführung von Veranstaltungen
-im Rahmen von Jugend und Sport sowie für die Aus- und Fortbildung der Leiter
-in Zusammenarbeit mit Vereinen und Verbänden. *
+Die Sicherheitsdirektion sorgt für die Durchführung von Veranstaltungen im
+Rahmen von Jugend und Sport sowie für die Aus- und Fortbildung der Leiter in
+Zusammenarbeit mit Vereinen und Verbänden. *
 Art. 5a *
 
 …
@@ -92,9 +92,7 @@ Art. 7
 Turn- und Sportanlagen
 1 Sportstättenplanung
 1
-Polizei- und Militärdirektion betreibt in Zusammenarbeit mit den übrigen Direktionen des Regierungsrates, den Regionalplanungsverbänden und den
-Gemeinden eine kantonale Sportstättenplanung für Projekte von kantonaler
-und regionaler Bedeutung. *
+Die Sicherheitsdirektion betreibt in Zusammenarbeit mit den übrigen Direktionen des Regierungsrates, den Regionalplanungsverbänden und den Gemeinden eine kantonale Sportstättenplanung für Projekte von kantonaler und regionaler Bedeutung. *
 2
 
 Die Sportstättenplanung ist vom Regierungsrat zu genehmigen. Sie ist für die
@@ -122,7 +120,7 @@ Diese berät die Direktionen des Regierungsrates in allen Fragen von Turnen
 und Sport unter Vorbehalt der gesetzlichen Befugnisse anderer Organe.
 3
 
-Die Kommission ist der Polizei- und Militärdirektion unterstellt. *
+Die Kommission ist der Sicherheitsdirektion unterstellt. *
 
 Art. 10
 Weitere Bestimmungen
@@ -191,6 +189,10 @@ Beschluss
 14.04.2003
 14.04.2003
 14.04.2003
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 23.04.1986
@@ -205,6 +207,10 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -219,6 +225,10 @@ Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 7 Abs. 1
 Art. 9 Abs. 3
+Art. 5 Abs. 1
+Art. 5 Abs. 2
+Art. 7 Abs. 1
+Art. 9 Abs. 3
 
 Änderung
 Erstfassung
@@ -227,6 +237,10 @@ eingefügt
 aufgehoben
 aufgehoben
 Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -247,6 +261,10 @@ BAG-Fundstelle
 03-121
 03-121
 03-121
+21-020
+21-020
+21-020
+21-020
 
 437.11
 
@@ -259,10 +277,14 @@ Art. 2
 Art. 2 Abs. 1
 Art. 3 Abs. 3
 Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 5 Abs. 2
 Art. 5 Abs. 2
 Art. 5a
 Art. 5a
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 9 Abs. 3
 Art. 9 Abs. 3
 Art. 10 Abs. 1, 4.
 Art. 10 Abs. 1, 4.
@@ -273,11 +295,15 @@ Beschluss
 16.06.1997
 16.06.1997
 14.04.2003
+24.02.2021
 14.04.2003
+24.02.2021
 22.11.1989
 21.03.1995
 14.04.2003
+24.02.2021
 14.04.2003
+24.02.2021
 22.11.1989
 21.03.1995
 
@@ -287,11 +313,15 @@ Inkrafttreten
 01.01.1998
 01.08.1998
 01.01.2004
+01.04.2021
 01.01.2004
+01.04.2021
 01.06.1990
 01.01.1996
 01.01.2004
+01.04.2021
 01.01.2004
+01.04.2021
 01.01.1990
 01.01.1996
 
@@ -302,8 +332,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -315,10 +349,14 @@ BAG-Fundstelle
 97-137
 97-137
 03-121
+21-020
 03-121
+21-020
 1990 d 77 | f 82
 95-117
 03-121
+21-020
 03-121
+21-020
 1990 d 77 | f 82
 95-117
