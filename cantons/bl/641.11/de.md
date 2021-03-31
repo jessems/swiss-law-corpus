@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192602/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200841/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für den Kindergarten und die Primarschule
-Vom 13. Mai 2003 (Stand 1. Januar 2021)
+Vom 13. Mai 2003 (Stand 1. April 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -1173,9 +1173,11 @@ Sie leitet das Sekretariat der Schule.
 r.
 Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer
 Busse gegenüber den Erziehungsberechtigten.
+*
+s.
+Sie gewährleistet die Kooperation der Schule mit dem Schulsozialdienst.
 2
 Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -3161,6 +3163,33 @@ GS 34.0947
 641.11
 
 31
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+23.03.2021
+
+01.04.2021
+
+§ 65 Abs. 1, lit. s.
+
+eingefügt
+
+GS 2021.036
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+32
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3559,7 +3588,7 @@ GS 34.0947
 
 641.11
 
-32
+33
 Element
 
 Beschluss
@@ -3986,7 +4015,7 @@ GS 34.0947
 
 641.11
 
-33
+34
 Element
 
 Beschluss
@@ -4413,7 +4442,7 @@ GS 34.0947
 
 641.11
 
-34
+35
 Element
 
 Beschluss
@@ -4684,6 +4713,16 @@ aufgehoben
 
 GS 2016.036
 
+§ 65 Abs. 1, lit. s.
+
+23.03.2021
+
+01.04.2021
+
+eingefügt
+
+GS 2021.036
+
 § 66
 
 08.07.2014
@@ -4824,6 +4863,23 @@ eingefügt
 
 GS 37.630
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+36
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 73b
 
 25.10.2011
@@ -4835,13 +4891,5 @@ eingefügt
 GS 37.661
 
 * Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-35
-
-* Änderungstabellen am Schluss des Erlasses
-
-641.11
 
 GS 34.0947
