@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/193632/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Umweltverträglichkeitsprüfung (KUVPV)
-vom 14.10.2009 (Stand 01.08.2020)
+vom 14.10.2009 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)1) sowie die Verordnung des Bundesrates vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV) 2),
@@ -44,9 +44,10 @@ diesem Zweck eine gemeinsame Vertretung bezeichnen.
 Art. 3
 Zuständige Fachstellen
 1
-Das Amt für Umweltkoordination und Energie (AUE) ist die zuständige Umweltschutzfachstelle nach Artikel 12 Absatz 1 UVPV. Es ist insbesondere zuständig für
+Das Amt für Umwelt und Energie (AUE) ist die zuständige Umweltschutzfachstelle nach Artikel 12 Absatz 1 UVPV. Es ist insbesondere zuständig für *
 a
 b
+
 1)
 
 die Stellungnahme nach Artikel 8 Absatz 2 UVPV zu Voruntersuchung und
@@ -74,7 +75,7 @@ den Erlass von Richtlinien nach Artikel 10 Absatz 2 UVPV,
 e
 die Beratung in allgemeinen Fragen betreffend die UVP.
 2
-Die Leitbehörde hört das AUE an, bevor sie das Verfahrensprogramm erlässt.
+Die Leitbehörde hört das AUE an, bevor sie das Verfahrensprogramm erlässt. *
 3
 
 Zur Beurteilung der in der UVP zu behandelnden Teilbereiche sind die Fachstellen zuständig, welche die Vorschriften über den Umweltschutz in diesen
@@ -101,26 +102,30 @@ Art. 6
 Mitwirkung des BAFU bei kantonalen Verfahren
 1
 Ist das BAFU gestützt auf den Anhang zur UVPV anzuhören, legt ihm das
-AUE die Stellungnahme zu Voruntersuchung und Pflichtenheft sowie die Gesamtbeurteilung vor und bezieht seine Stellungnahme in die Endfassungen ein.
+AUE die Stellungnahme zu Voruntersuchung und Pflichtenheft sowie die Gesamtbeurteilung vor und bezieht seine Stellungnahme in die Endfassungen
+ein. *
 2
 
 Ist das BAFU gestützt auf Artikel 6 Absatz 2 des Bundesgesetzes vom 4. Oktober 1991 über den Wald (Waldgesetz, WaG) 1) anzuhören, führt das Amt für
 Wald und Naturgefahren (AWN) die Anhörung durch und leitet das Ergebnis an
 das AUE weiter. *
-Art. 7
-Koordination mit Subventionsentscheiden
-1
-Die Leitbehörde holt die Stellungnahme der Subventionsbehörde des Bundes
-nach Artikel 22 Absatz 1 UVPV über die kantonale Subventionsbehörde ein.
+
 1)
 
 SR 921.0
 
 3
-2
 
 820.111
-Das AUE gibt dem BAFU direkt Kenntnis von seiner Gesamtbeurteilung.
+
+Art. 7
+Koordination mit Subventionsentscheiden
+1
+Die Leitbehörde holt die Stellungnahme der Subventionsbehörde des Bundes
+nach Artikel 22 Absatz 1 UVPV über die kantonale Subventionsbehörde ein.
+2
+
+Das AUE gibt dem BAFU direkt Kenntnis von seiner Gesamtbeurteilung. *
 
 Art. 8
 Behandlungsfristen
@@ -162,6 +167,12 @@ Beschluss
 23.10.2019
 05.02.2020
 05.02.2020
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.01.2010
@@ -171,6 +182,12 @@ Inkrafttreten
 01.01.2020
 01.08.2020
 01.08.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -180,6 +197,12 @@ Art. 6 Abs. 2
 Anhang 1
 Art. 4 Abs. 1
 Anhang 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 7 Abs. 2
+Anhang 1
 
 Änderung
 Erstfassung
@@ -187,6 +210,12 @@ geändert
 Inhalt geändert
 geändert
 Inhalt geändert
+geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Inhalt geändert
 
@@ -198,6 +227,12 @@ BAG-Fundstelle
 19-069
 20-031
 20-031
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 5
 
@@ -206,57 +241,87 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 4 Abs. 1
 Art. 5 Abs. 1
+Art. 6 Abs. 1
 Art. 6 Abs. 2
+Art. 6 Abs. 2
+Art. 7 Abs. 2
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
 
 Beschluss
 14.10.2009
+17.02.2021
+17.02.2021
 05.02.2020
 25.08.2010
+17.02.2021
 23.10.2019
+17.02.2021
+17.02.2021
 31.08.2016
 23.10.2019
 05.02.2020
+17.02.2021
 
 Inkrafttreten
 01.01.2010
+01.04.2021
+01.04.2021
 01.08.2020
 01.11.2010
+01.04.2021
 01.01.2020
+01.04.2021
+01.04.2021
 01.01.2017
 01.01.2020
 01.08.2020
+01.04.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
 09-117
+21-016
+21-016
 20-031
 10-68
+21-016
 19-069
+21-016
+21-016
 16-086
 19-069
 20-031
+21-016
 
 1
 
 820.111-A1
 
 Anhang 1 zu Artikel 4 Absatz 1
-(Stand 01.08.2020)
+(Stand 01.04.2021)
 
-UVP-Anlagen und massgebliche Verfahren im Kanton Bern
+UVP-Anlagen und massgebliche Verfahren im Kanton
 Unter Vorbehalt von Artikel 4 Absatz 2 wird die Umweltverträglichkeit in den folgenden massgeblichen Verfahren (Art. 5 UVPV) geprüft.
 Betrifft das Vorhaben einen mit * gekennzeichneten Anlagetyp, so muss im massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3 UVPV).
 Nr.
@@ -309,7 +374,7 @@ Erlass der kommunalen Überbau- Amt für Gemeinden und Raumordungsordnung (Art. 
 Parkhäuser und -plätze für
 Baubewilligungsverfahren (BauG) Baubewilligungsbehörde
 mehr als 500 Motorwagen
-Schifffahrt
+Schiffahrt
 Industriehafen mit ortsfesten
 Lade- und Entlade-Einrichtun- Baubewilligungsverfahren (BauG) Baubewilligungsbehörde
 gen
@@ -434,7 +499,7 @@ als 5 MW, die nicht an Gebäuden angebracht sind
 Übertragung und Lagerung von
 Energie
 Lager für Gas, Brennstoff und
-Treibstoff, die bei Normalbedingungen mehr als 50 000 m3
+Teibstoff, die bei Normalbedingungen mehr als 50 000 m3
 Baubewilligungsverfahren (BauG) Baubewilligungsbehörde
 Gas bzw. 5000 m3 Flüssigkeit
 enthalten
