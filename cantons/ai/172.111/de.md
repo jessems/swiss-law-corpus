@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188836/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss über die
 Departemente, Amtsstellen und
 Kommissionen *
 (StKB Dep)
-vom 3. April 2001 (Stand 1. Juli 2020)
+vom 3. April 2001 (Stand 1. April 2021)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 10 der Verordnung über die Departemente (DepV) vom
 26. März 2001 und Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872, *
@@ -455,8 +455,7 @@ Stiftungsaufsicht
 Amt für öffentlichen Verkehr
 Arbeitsamt
 Betreibungs- und Konkursamt
-Erbschaftsamt
-Grundbuchamt
+Grundbuch- und Erbschaftsamt
 
 Kommissionen:
 
@@ -481,8 +480,8 @@ d)
 e)
 f)
 g)
-h)
-i)
+h) *
+i) *
 2
 
 Kanton Appenzell Innerrhoden
@@ -1223,6 +1222,42 @@ geändert
 
 Kanton Appenzell Innerrhoden
 
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+01.09.2020
+
+01.04.2021
+
+Art. 8 Abs. 1, h)
+
+geändert
+
+2021-7
+
+01.09.2020
+
+01.04.2021
+
+Art. 8 Abs. 1, i)
+
+geändert
+
+2021-7
+
+10
+
+172.111
+
+Kanton Appenzell Innerrhoden
+
 Änderungstabelle – Nach Artikel
 Element
 
@@ -1544,11 +1579,12 @@ geändert
 
 --
 
-10
+11
 
 172.111
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -1829,6 +1865,26 @@ geändert
 
 -
 
+Art. 8 Abs. 1, h)
+
+01.09.2020
+
+01.04.2021
+
+geändert
+
+2021-7
+
+Art. 8 Abs. 1, i)
+
+01.09.2020
+
+01.04.2021
+
+geändert
+
+2021-7
+
 Art. 8 Abs. 2, g)
 
 23.06.2020
@@ -1879,6 +1935,21 @@ eingefügt
 
 -
 
+12
+
+172.111
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 9 Abs. 2, c)
 
 23.06.2020
@@ -1899,10 +1970,4 @@ geändert
 
 -
 
-11
-
-172.111
-
-12
-
-Kanton Appenzell Innerrhoden
+13
