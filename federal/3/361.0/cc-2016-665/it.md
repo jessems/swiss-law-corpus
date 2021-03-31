@@ -4,8 +4,8 @@ sr: "361.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/665"
 title: "Ordinanza del 26 ottobre 2016 sul sistema di ricerca informatizzato di polizia (Ordinanza RIPOL)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/665/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-665-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema di ricerca informatizzato di polizia
 
 (Ordinanza RIPOL)
 
-del 26 ottobre 2016 (Stato 1° gennaio 2021)
+del 26 ottobre 2016 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -252,7 +252,12 @@ Fedpol disciplina nel regolamento sul trattamento dei dati i tipi di segnalazion
 
 <sup>1</sup> La comunicazione di dati alle rappresentanze svizzere all’estero con compiti consolari e ai servizi esteri Interpol avviene in forma cifrata.
 
-<sup>2</sup> La sicurezza dei dati è disciplinata dall’ordinanza del 14 giugno 1993[^23] relativa alla legge federale sulla protezione dei dati, dall’ordinanza del 27 maggio 2020[^24] sui ciber-rischi e dalle istruzioni del Consiglio federale del 16 gennaio 2019[^25] sulla sicurezza TIC nell’Amministrazione federale.[^26]
+<sup>2</sup>
+
+La sicurezza dei dati è disciplinata:
+
+- a. dall’ordinanza del 14 giugno 1993[^23] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^24] sui ciber-rischi.[^25]
 
 <sup>3</sup> Le autorità partecipanti adottano, nei rispettivi settori, le misure adeguate d’ordine organizzativo e tecnico in virtù delle disposizioni in materia di protezione dei dati.
 
@@ -348,7 +353,7 @@ Abbreviazioni:
 | GM Autorità della giustizia militare | IP Servizi Interpol e Segretariato generale |
 | SIC Servizio delle attività informative della Confederazione del Dipartimento federale della difesa, della protezione, della popolazione e dello sport | Sic mil Sicurezza militare |
 | ACSP Autorità della Confederazione competenti per i controlli di sicurezza relativi alle persone | ARDI Autorità di rilascio in base alla legge sui documenti d’identità |
-| OESC Organo d’esecuzione della Confederazione per il servizio civile[^27] | [tab] |
+| OESC Organo d’esecuzione della Confederazione per il servizio civile[^26] | [tab] |
 
 |  | UFP | MPC | UFG | SEM | SR | AFD Cgcf | AFD Civ | SIF | CFCG | GM | SIC | ACSP | OESC | SM | POLCA | MIGRA | UCS | SECO/UCL | PMCR | AEEG | EPM | DFAE | IP | Sic mil | ARDI |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -544,11 +549,11 @@ Allegato 2
 
 I
 
-L’ordinanza RIPOL del 15 ottobre 2008[^28] è abrogata.
+L’ordinanza RIPOL del 15 ottobre 2008[^27] è abrogata.
 
 II
 
-...[^29]
+...[^28]
 
 [^1]: RS 361
 [^2]: RS 235.11
@@ -574,8 +579,7 @@ II
 [^22]: RS 235.1
 [^23]: RS 235.11
 [^24]: RS 120.73
-[^25]: FF 2019 1173
-[^26]: Nuovo testo giusta l’all. n. 11 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^27]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^28]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
-[^29]: La mod. può essere consultata alla RU 2016 3931.
+[^25]: Nuovo testo giusta l’all. n. 18 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^26]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
+[^27]: [RU 2008 5013, 2009 6937 all. 4 n. II 15, 2011 1031 all. 3 n. 4, 2014 3789 n. I 4]
+[^28]: La mod. può essere consultata alla RU 2016 3931.
