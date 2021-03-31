@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordinanza del 15 ottobre 2008 sul Registro nazionale di polizia"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20190101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2008-701-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>sul Registro nazionale di polizia
 
-del 15 ottobre 2008 (Stato 1° gennaio 2019)
+del 15 ottobre 2008 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -152,7 +152,12 @@ Il consulente per la protezione dei dati può esaminare il verbale per i seguent
 
 ###### Art. 12 Sicurezza dei dati
 
-<sup>1</sup> Per la salvaguardia della sicurezza dei dati si applicano l’ordinanza del 14 giugno 1993[^19] relativa alla legge federale sulla protezione dei dati, l’ordinanza del 26 settembre 2003[^20] concernente l’informatica e la telecomunicazione nell’Amministrazione federale nonché le istruzioni del CIC del 27 settembre 2004 sulla sicurezza informatica nell’Amministrazione federale.
+<sup>1</sup>
+
+Per la salvaguardia della sicurezza dei dati si applicano:
+
+- a. l’ordinanza del 14 giugno 1993[^19] relativa alla legge federale sulla protezione dei dati;
+- b. l’ordinanza del 27 maggio 2020[^20] sui ciber-rischi.[^21]
 
 <sup>2</sup> I servizi collegati prendono i provvedimenti tecnici e organizzativi necessari conformemente alle disposizioni in materia di protezione dei dati, al fine di impedire l’accesso ai dati alle persone non autorizzate.
 
@@ -176,7 +181,7 @@ b. per l’installazione e la gestione della distribuzione capillare sul loro te
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 22 novembre 2006[^21] sulla fase pilota del Registro nazionale di polizia è abrogata.
+L’ordinanza del 22 novembre 2006[^22] sulla fase pilota del Registro nazionale di polizia è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -320,10 +325,10 @@ vide = nessun accesso
 
 [^1]: RS 361
 [^2]: RS 361.2
-[^3]: Nuovo testo giusta il n. II 17 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+[^3]: Nuovo testo giusta l’all. 4 n. II 17 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 [^4]: RS 351.1
 [^5]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4613).
-[^6]: Nuovo testo giusta il n. 5 dell’all. 3 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+[^6]: Nuovo testo giusta l’all. 3 n. 5 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
 [^7]: RS 120
 [^8]: RS 361.2
 [^9]: RS 360.2
@@ -337,5 +342,6 @@ vide = nessun accesso
 [^17]: RS 361.0
 [^18]: [RU 2008 2229 4943 6305 all. n. 17, 2009 6937 all. 4 n. II 18. RU 2013 855 art. 57]. Vedi ora l’O dell’8 mar. 2013 (RS 362.0).
 [^19]: RS 235.11
-[^20]: [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093 art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
-[^21]: [RU 2006 4875, 2008 3215]
+[^20]: RS 120.73
+[^21]: Nuovo testo giusta l’all. n. 21 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^22]: [RU 2006 4875, 2008 3215]
