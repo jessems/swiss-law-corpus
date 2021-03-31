@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.51"
 title: "Kantonale Tierseuchenverordnung"
 lang: "fr"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/100817/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les épizooties (OCE)
-du 03.11.1999 (état au 01.07.2017)
+du 03.11.1999 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 59, alinéa 1 de la loi fédérale du 1 er juillet 1966 sur les épizooties
@@ -23,7 +23,7 @@ vu l’article 59, alinéa 1 de la loi fédérale du 1 er juillet 1966 sur les �
 juin 1995 sur les épizooties (OFE)2), l’article 40, alinéas 3 à 5 de l’ordonnance
 fédérale du 25 mai 2011 concernant l’élimination des sous-produits animaux
 (OESPA)3), l’article 36, alinéa 1 de la loi du 18 juin 2003 sur les déchets (LD) 4),
-les articles 12, alinéa 3, et 51 de la loi cantonale du 16 juin 1997 sur l’agricul ture (LCAB)5) ainsi que l’article 6, alinéa 2 de la loi du 27 mars 2012 sur les
+les articles 12, alinéa 3, et 51 de la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB)5) ainsi que l’article 6, alinéa 2 de la loi du 27 mars 2012 sur les
 chiens6),
 sur proposition de la Direction de l'économie publique, *
 arrête:
@@ -36,9 +36,9 @@ sous-produits animaux. *
 
 2 Police des épizooties
 Art. 2
-Service vétérinaire cantonal
+Office des affaires vétérinaires *
 1
-Le Service vétérinaire cantonal exécute les dispositions régissant la lutte
+L'Office des affaires vétérinaires exécute les dispositions régissant la lutte
 contre les épizooties, dans la mesure où les législations fédérale et cantonale
 n'en attribuent pas la compétence à d'autres organes. *
 
@@ -67,27 +67,23 @@ RSB 916.31
 Il coordonne son activité d'exécution en matière de zoonoses (art. 1 er, 1er al.,
 lit. a LFE7)) avec l'Office du médecin cantonal et le Laboratoire cantonal, et en
 cas d'épizooties du gibier ou des poissons, avec les Inspections de la chasse
-et de la pêche.
+et de la pêche. *
 3
 
-Il coordonne l'activité des organes de la police des épizooties au sens des articles 3 à 8 et définit leurs tâches dans le cadre de la LFE et de l'OFE.
+Il coordonne l'activité des organes de la police des épizooties au sens des articles 3 à 8 et définit leurs tâches dans le cadre de la LFE et de l'OFE. *
 Art. 3 *
 Vétérinaires officiels
 1
-Afin d’assurer une exécution efficace, le Service vétérinaire cantonal nomme
-le nombre requis de vétérinaires officiels, ainsi que leurs suppléants ou suppléantes.
-Art. 4 *
-
-…
-
-Art. 5 *
+Afin d’assurer une exécution efficace, l'Office des affaires vétérinaires nomme
+le nombre requis de vétérinaires officiels, ainsi que leurs suppléants ou suppléantes. *
+Art. 4–5 *
 
 …
 
 Art. 6 *
 Commissaires des ruchers
 1
-Le Service vétérinaire cantonal nomme, d’entente avec les fédérations cantonales d’apiculture, le nombre requis de commissaires des ruchers régionaux.
+L'Office des affaires vétérinaires nomme, d’entente avec les fédérations cantonales d’apiculture, le nombre requis de commissaires des ruchers régionaux.
 La partie francophone du canton constitue une région. *
 2
 
@@ -96,11 +92,11 @@ ou la vétérinaire cantonal(e), ainsi que les inspecteurs et inspectrices des r
 Art. 7 *
 Inspecteurs et inspectrices des ruchers
 1
-Le Service vétérinaire cantonal nomme le nombre d’inspecteurs ou d’inspectrices des ruchers nécessaire à une exécution efficace. *
+L'Office des affaires vétérinaires nomme le nombre d’inspecteurs ou d’inspectrices des ruchers nécessaire à une exécution efficace. *
 2
 
 Il fixe le territoire attribué aux inspecteurs ou inspectrices des ruchers par
-communes et par régions.
+communes et par régions. *
 Art. 8
 Organes de police
 1
@@ -120,7 +116,7 @@ Art. 9
 Personnes, autorités et services chargés de tâches spéciales de
 la police des épizooties
 1
-Si besoin est, le Service vétérinaire cantonal peut faire appel à la collaboration de personnes, d'autorités et de services qui, en vertu de conditions particulières, peuvent accomplir des tâches spéciales pour la police des épizooties.
+Si besoin est, l'Office des affaires vétérinaires peut faire appel à la collaboration de personnes, d'autorités et de services qui, en vertu de conditions particulières, peuvent accomplir des tâches spéciales pour la police des épizooties. *
 2
 
 Les organes de surveillance de la chasse et de la pêche, qui remplissent des
@@ -129,21 +125,16 @@ Art. 10
 Indemnités des organes de la police des épizooties
 1
 Les vétérinaires officiels, ainsi que les vétérinaires non officiels chargés de
-tâches de la police des épizooties touchent des indemnités au sens de l'ordon nance du 19 décembre 2012 sur les barèmes des indemnités perçues pour les
+tâches de la police des épizooties touchent des indemnités au sens de l'ordonnance du 19 décembre 2012 sur les barèmes des indemnités perçues pour les
 actes accomplis dans le cadre de la lutte contre les épizooties (OHE) 1) *
 2
 
 Les indemnités destinées aux autres organes de la police des épizooties sont
 fixées dans des contrats de travail de droit public ou dans des conventions de
-prestations, sur la base des directives de l’Office de l’agriculture et de la nature
-(OAN). *
+prestations, sur la base des directives de l'Office des affaires vétérinaires. *
 
 3 Trafic d'animaux
-Art. 11 *
-
-…
-
-Art. 12 *
+Art. 11–12 *
 
 …
 
@@ -187,28 +178,26 @@ et de l'article 32b, alinéa 1b de l'ordonnance du 21 janvier 2009 sur la protec
 détentrice de chien.
 Art. 13b * Accès aux données par les particuliers
 1
-En vue de l'identification et de la restitution rapide d'animaux trouvés, le Service vétérinaire cantonal peut habiliter sur demande les organisations et les
+En vue de l'identification et de la restitution rapide d'animaux trouvés, l'Office
+des affaires vétérinaires peut habiliter sur demande les organisations et les
 personnes suivantes conformément à l'OFE à consulter auprès de l'exploitant
-de la banque de données, au moyen du numéro de puce électronique ou de tatouage d'un chien, le nom officiel (nom de famille) et le prénom usuel (prénom), l'adresse postale et l'adresse électronique ainsi que le numéro de téléphone du détenteur ou de la détentrice du chien :
+de la banque de données, au moyen du numéro de puce électronique ou de tatouage d'un chien, le nom officiel (nom de famille) et le prénom usuel (prénom), l'adresse postale et l'adresse électronique ainsi que le numéro de téléphone du détenteur ou de la détentrice du chien : *
 a
 
 organisations de protection des animaux affiliées à l'Association faîtière
 des organisations bernoises de protection des animaux,
-b
-refuges pour animaux disposant d'une autorisation d'exploiter du Service
-vétérinaire cantonal,
-c
-vétérinaires disposant d'une autorisation d'exercer dans le canton de
-Berne.
+b * refuges pour animaux disposant d'une autorisation d'exploiter de l'Office
+des affaires vétérinaires,
+c * vétérinaires disposant d'une autorisation d'exercer dans le canton.
 2
 Les conditions nécessaires pour bénéficier de l'autorisation d'accès aux données sont l'aptitude de l'organisation ou de la personne requérante ainsi que la
 signature d'une déclaration de confidentialité.
 3
 
-Le Service vétérinaire cantonal tient une liste des organisations et personnes
+L'Office des affaires vétérinaires tient une liste des organisations et personnes
 autorisées, et contrôle périodiquement si celles-ci remplissent toujours les
 conditions pour bénéficier de l'autorisation d'accès aux données. Il publie cette
-liste sur Internet.
+liste sur Internet. *
 
 1)
 
@@ -221,8 +210,8 @@ RSB 916.812
 Art. 14
 Estivage et hivernage
 1
-L'OAN édicte des prescriptions générales d'estivage et d'hivernage au sens
-de l'article 32, 1er alinéa OFE1). *
+L'Office des affaires vétérinaires édicte des prescriptions générales d'estivage
+et d'hivernage au sens de l'article 32, 1er alinéa OFE2). *
 
 4 Produits animaux
 Art. 15 *
@@ -240,13 +229,13 @@ doivent être remis directement à l'entreprise GZM Extraktionswerk AG à Lyss. 
 Art. 16
 Autorisations
 1
-Le Service vétérinaire cantonal délivre les autorisations d'exploitation prescrites pour les entreprises d'élimination ainsi que les autres autorisations requises en matière d'élimination par l'OESPA2). *
+L'Office des affaires vétérinaires délivre les autorisations d'exploitation prescrites pour les entreprises d'élimination ainsi que les autres autorisations requises en matière d'élimination par l'OESPA2). *
 Art. 17
 Répartition des frais
 1
-L'OAN met les coûts occasionnés au canton par l'élimination de sous-produits
-animaux à la charge des centres collecteurs, au prorata des quantités annuelles de déchets que ceux-ci acheminent vers l'entreprise GZM Extraktionswerk AG. Ces mêmes coûts peuvent ensuite être répercutés sur les détenteurs
-et les détentrices d'animaux. *
+L'Office des affaires vétérinaires met les coûts occasionnés au canton par
+l'élimination de sous-produits animaux à la charge des centres collecteurs, au
+prorata des quantités annuelles de déchets que ceux-ci acheminent vers l'entreprise GZM Extraktionswerk AG. Ces mêmes coûts peuvent ensuite être répercutés sur les détenteurs et les détentrices d'animaux. *
 2
 
 Les communes prennent en charge, à titre de frais généraux pour l'élimination
@@ -254,7 +243,7 @@ des déchets, les dépenses consenties pour
 a
 b
 c
-1)
+2)
 2)
 
 la construction, l'exploitation et l'entretien d'un centre collecteur communal
@@ -288,8 +277,8 @@ Art. 18
 Epizooties nouvelles
 1
 Si une maladie dangereuse et contagieuse, non mentionnée dans l'OFE 1), se
-déclare, le Conseil-exécutif peut, sur proposition du Service vétérinaire cantonal ou de l'Office vétérinaire fédéral, ordonner les mesures nécessaires et fixer
-l'indemnité à verser par la Caisse des épizooties.
+déclare, le Conseil-exécutif peut, sur proposition de l'Office des affaires vétérinaires ou de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires, ordonner les mesures nécessaires et fixer l'indemnité à verser par la
+Caisse des épizooties. *
 Art. 19
 Nettoyage et désinfection
 1
@@ -352,18 +341,15 @@ Les effectifs pour les cotisations des détenteurs et détentrices d’animaux
 conformément à l’alinéa 1, lettres a à g sont définis selon l'ordonnance fédérale
 du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (ordonnance sur les paiements directs, OPD)4) et l'ordonnance fédérale du 23 octobre
 2013 sur les systèmes d'information dans le domaine de l'agriculture (OSIAgr)5). *
-a*
-b*
-c*
+4
+
 1)
 2)
 3)
 4)
 5)
 
-…
-…
-…
+La cotisation minimale par unité d’élevage est de 18 francs. *
 
 RS 916.401
 RSB 910.1
@@ -372,11 +358,8 @@ RS 910.13
 RS 919.117.71
 
 916.51
-4
 
 8
-
-La cotisation minimale par unité d’élevage est de 18 francs. *
 
 5
 
@@ -425,27 +408,27 @@ engagées pour la lutte contre les zoonoses.
 
 Il rembourse à la Caisse des épizooties 100 pour cent des dépenses engagées pour la lutte contre les maladies des abeilles et pour le soutien du Service
 sanitaire apicole, jusqu’à concurrence de 500'000 francs par année.
+Art. 23a * Service des intérêts sur la fortune
+1
+Les intérêts servis sur la fortune de la Caisse des épizooties sont reversés à
+la Caisse des épizooties.
 
 9
 
 916.51
 
-Art. 23a * Service des intérêts sur la fortune
-1
-Les intérêts servis sur la fortune de la Caisse des épizooties sont reversés à
-la Caisse des épizooties.
 Art. 24
 Prestations aux frais de lutte
 1
 Les frais d'examens de laboratoire pour les diagnostics et les contrôles de
 traitement effectués lors de la surveillance de troupeaux contaminés ou suspects sont à la charge de la Caisse des épizooties, mais en règle générale
-seulement si ces mesures ont été ordonnées par le Service vétérinaire cantonal.
+seulement si ces mesures ont été ordonnées par l'Office des affaires vétérinaires. *
 Art. 25 *
 Contributions aux services d'hygiène des animaux
 1
 Il est possible de soutenir les services sanitaires des animaux, placés sous la
-surveillance de l’Office vétérinaire fédéral et au bénéfice d’une subvention fédérale, par une contribution de la Caisse des épizooties aux frais imputables;
-cette contribution ne peut pas dépasser la subvention fédérale maximale.
+surveillance de l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires et au bénéfice d’une subvention fédérale, par une contribution de la
+Caisse des épizooties aux frais imputables; cette contribution ne peut pas dépasser la subvention fédérale maximale. *
 Art. 26 *
 Indemnités pour pertes d'animaux
 1
@@ -455,45 +438,44 @@ Art. 27
 Omission de vaccination
 1
 Toute indemnisation pour pertes d'animaux est refusée lorsque le détenteur
-ou la détentrice des animaux a omis de les soumettre aux vaccinations ordon nées par le Service vétérinaire cantonal.
+ou la détentrice des animaux a omis de les soumettre aux vaccinations ordonnées par l'Office des affaires vétérinaires. *
 Art. 28
 
 Procédure d'estimation
 1. En général
 1
-Le Service vétérinaire cantonal désigne les experts estimateurs et estimatrices de cas en cas.
+L'Office des affaires vétérinaires désigne les experts estimateurs et estimatrices de cas en cas. *
 2
 
-Un procès-verbal des estimations sera tenu selon les instructions du Service
-vétérinaire cantonal.
+Un procès-verbal des estimations sera tenu selon les instructions de l'Office
+des affaires vétérinaires. *
 Art. 29 *
 2. Concernant des colonies d'abeilles
 1
 L’estimation de la valeur des colonies d’abeilles à détruire relève de la compétence des inspecteurs et inspectrices des ruchers.
-
-916.51
-
-10
-
 Art. 30
 3. Concernant du matériel
 1
 Lorsqu'il s'impose de détruire ou d'endommager des biens pour empêcher la
 propagation d'une épizootie, il y a lieu d'établir au préalable un procès-verbal.
+
+916.51
+
+10
+
 Art. 31
 Versement de l'indemnité
 1
 Après réception du procès-verbal d'estimation, des notes de frais et des
-autres pièces justificatives éventuelles, le Service vétérinaire cantonal ordonne
-le versement de l'indemnité par la Caisse des épizooties.
+autres pièces justificatives éventuelles, l'Office des affaires vétérinaires ordonne le versement de l'indemnité par la Caisse des épizooties. *
 2
 
-Lorsque l'indemnité dépasse le seuil de compétence financière du Service vétérinaire cantonal, ce dernier adresse une proposition appropriée à l'autorité
-compétente à ce niveau financier.
+Lorsque l'indemnité dépasse le seuil de compétence financière de l'Office des
+affaires vétérinaires, ce dernier adresse une proposition appropriée à l'autorité
+compétente à ce niveau financier. *
 Art. 31a * Rapport
 1
-L’OAN établit chaque année un rapport sur l’alimentation, l’état de la fortune
-et l’affectation des ressources de la Caisse des épizooties.
+L'Office des affaires vétérinaires établit chaque année un rapport sur l’alimentation, l’état de la fortune et l’affectation des ressources de la Caisse des épizooties. *
 
 7 Voies de droit
 Art. 32
@@ -502,10 +484,8 @@ Opposition et recours *
 Les décisions concernant le prélèvement de cotisations de détenteurs et détentrices d'animaux par la Caisse des épizooties peuvent faire l'objet d'une opposition. *
 2
 
-Les décisions et les décisions sur opposition du Service vétérinaire cantonal
-et des organes de la police des épizooties qui lui sont subordonnés peuvent
-être attaquées dans un délai de 30 jours par voie de recours à la Direction de
-l'économie publique. *
+Les décisions et les décisions sur opposition de l'Office des affaires vétérinaires et des organes de la police des épizooties qui lui sont subordonnés
+peuvent être attaquées dans un délai de 30 jours par voie de recours à la Direction de l’économie, de l’énergie et de l’environnement. *
 3
 
 La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1). *
@@ -515,6 +495,10 @@ Art. 33
 Modification d'un acte législatif
 1
 L'OHV2) est modifiée comme suit.
+Art. 34
+Abrogation d'un acte législatif
+1
+L'ordonnance du 25 novembre 1981 portant exécution de la législation fédérale sur les épizooties est abrogée.
 
 1)
 2)
@@ -526,10 +510,6 @@ Abrogée par O du 19. 12. 2012 sur les barèmes des indemnités perçues pour le
 
 916.51
 
-Art. 34
-Abrogation d'un acte législatif
-1
-L'ordonnance du 25 novembre 1981 portant exécution de la législation fédérale sur les épizooties est abrogée.
 Art. 35
 Entrée en vigueur
 1
@@ -807,6 +787,18 @@ Décision
 17.05.2017
 17.05.2017
 17.05.2017
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 916.51
 Entrée en vigueur
@@ -842,6 +834,18 @@ Entrée en vigueur
 01.07.2017
 01.07.2017
 01.07.2017
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -881,6 +885,18 @@ Art. 32 al. 2
 Art. 32 al. 3
 Titre T1
 Art. T1-1
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 3 al. 1
+Art. 6 al. 1
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 9 al. 1
+Art. 10 al. 2
+Art. 13b al. 1
+Art. 13b al. 1, b
 
 modifié
 modifié
@@ -914,6 +930,18 @@ modifié
 introduit
 introduit
 introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 17-024
 17-024
@@ -947,10 +975,112 @@ introduit
 17-024
 17-024
 17-024
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 916.51
+Décision
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 14
+Entrée en vigueur
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 13b al. 1, c
+Art. 13b al. 3
+Art. 14 al. 1
+Art. 16 al. 1
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 27 al. 1
+Art. 28 al. 1
+Art. 28 al. 2
+Art. 31 al. 1
+Art. 31 al. 2
+Art. 31a al. 1
+Art. 32 al. 2
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+
+15
+
+916.51
 
 Tableau des modifications par disposition
 Elément
@@ -960,16 +1090,26 @@ Décision
 Texte législatif
 Préambule
 Art. 1 al. 1
+Art. 2
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 3
 Art. 3
+Art. 3 al. 1
 Art. 4
 Art. 5
 Art. 6
 Art. 6 al. 1
+Art. 6 al. 1
 Art. 7
 Art. 7 al. 1
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 9 al. 1
 Art. 10 al. 1
 Art. 10 al. 1
+Art. 10 al. 2
 Art. 10 al. 2
 Art. 10 al. 2
 Art. 11
@@ -982,38 +1122,38 @@ Art. 13 al. 2
 Art. 13 al. 3
 Art. 13a
 Art. 13b
+Art. 13b al. 1
+Art. 13b al. 1, b
+Art. 13b al. 1, c
+Art. 13b al. 3
 Art. 14 al. 1
-Art. 15
-Art. 15a
-Art. 15a
-Art. 15a al. 1
-Art. 15a al. 2
-Art. 16 al. 1
-Art. 17 al. 1
-Art. 17 al. 1
-Art. 17 al. 4
-Art. 17 al. 5
-Art. 19 al. 3
-Art. 20
-Art. 21
-Art. 21
-Art. 21 al. 1
+Art. 14 al. 1
 
 03.11.1999
 12.09.2012
 12.09.2012
+17.02.2021
 14.01.2009
+17.02.2021
+17.02.2021
+17.02.2021
 14.01.2009
+17.02.2021
 14.01.2009
 14.01.2009
 14.01.2009
 12.09.2012
+17.02.2021
 12.09.2012
 17.05.2017
+17.02.2021
+17.02.2021
+17.02.2021
 14.01.2009
 17.05.2017
 14.01.2009
 17.05.2017
+17.02.2021
 14.01.2009
 14.01.2009
 31.05.2006
@@ -1024,39 +1164,39 @@ Art. 21 al. 1
 17.05.2017
 17.05.2017
 17.05.2017
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 22.10.2003
-12.09.2012
-11.02.2004
-12.09.2012
-12.09.2012
-12.09.2012
-14.01.2009
-12.09.2012
-17.05.2017
-12.09.2012
-12.09.2012
-29.10.2008
-12.09.2012
-14.01.2009
-17.05.2017
-12.09.2012
+17.02.2021
 
 Entrée en vigueur
 01.01.2000
 01.01.2013
 01.01.2013
+01.04.2021
 01.04.2009
+01.04.2021
+01.04.2021
+01.04.2021
 01.04.2009
+01.04.2021
 01.04.2009
 01.04.2009
 01.04.2009
 01.01.2013
+01.04.2021
 01.01.2013
 01.07.2017
+01.04.2021
+01.04.2021
+01.04.2021
 01.04.2009
 01.07.2017
 01.04.2009
 01.07.2017
+01.04.2021
 01.04.2009
 01.04.2009
 15.08.2006
@@ -1067,22 +1207,12 @@ Entrée en vigueur
 01.07.2017
 01.07.2017
 01.07.2017
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2004
-01.01.2013
-01.06.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.04.2009
-01.01.2013
-01.07.2017
-01.01.2013
-01.01.2013
-01.01.2009
-01.01.2013
-01.04.2009
-01.07.2017
-01.01.2013
+01.04.2021
 
 Modification
 
@@ -1091,10 +1221,20 @@ Référence ROB
 première version
 modifié
 modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1115,36 +1255,36 @@ introduit
 introduit
 modifié
 modifié
-introduit
-titre modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
 modifié
 
 99-96
 12-71
 12-71
+21-017
 09-17
+21-017
+21-017
+21-017
 09-17
+21-017
 09-17
 09-17
 09-17
 12-71
+21-017
 12-71
 17-024
+21-017
+21-017
+21-017
 09-17
 17-024
 09-17
 17-024
+21-017
 09-17
 09-17
 06-73
@@ -1155,31 +1295,39 @@ modifié
 17-024
 17-024
 17-024
+21-017
+21-017
+21-017
+21-017
 03-97
-12-71
-04-21
-12-71
-12-71
-12-71
-09-17
-12-71
-17-024
-12-71
-12-71
-08-125
-12-71
-09-17
-17-024
-12-71
-
-15
+21-017
 
 916.51
+
+16
 
 Elément
 
 Décision
 
+Art. 15
+Art. 15a
+Art. 15a
+Art. 15a al. 1
+Art. 15a al. 2
+Art. 16 al. 1
+Art. 16 al. 1
+Art. 17 al. 1
+Art. 17 al. 1
+Art. 17 al. 1
+Art. 17 al. 4
+Art. 17 al. 5
+Art. 18 al. 1
+Art. 19 al. 3
+Art. 20
+Art. 21
+Art. 21
+Art. 21 al. 1
 Art. 21 al. 1, a
 Art. 21 al. 1, b
 Art. 21 al. 1, c
@@ -1201,81 +1349,250 @@ Art. 21b
 Art. 22
 Art. 23
 Art. 23a
+Art. 24 al. 1
 Art. 25
+Art. 25 al. 1
 Art. 26
+Art. 27 al. 1
+
+12.09.2012
+11.02.2004
+12.09.2012
+12.09.2012
+12.09.2012
+14.01.2009
+17.02.2021
+12.09.2012
+17.05.2017
+17.02.2021
+12.09.2012
+12.09.2012
+17.02.2021
+29.10.2008
+12.09.2012
+14.01.2009
+17.05.2017
+12.09.2012
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+12.09.2012
+17.05.2017
+17.05.2017
+12.09.2012
+17.05.2017
+17.05.2017
+12.09.2012
+12.09.2012
+14.01.2009
+17.02.2021
+14.01.2009
+17.02.2021
+12.09.2012
+17.02.2021
+
+Entrée en vigueur
+01.01.2013
+01.06.2004
+01.01.2013
+01.01.2013
+01.01.2013
+01.04.2009
+01.04.2021
+01.01.2013
+01.07.2017
+01.04.2021
+01.01.2013
+01.01.2013
+01.04.2021
+01.01.2009
+01.01.2013
+01.04.2009
+01.07.2017
+01.01.2013
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.01.2013
+01.07.2017
+01.07.2017
+01.01.2013
+01.07.2017
+01.07.2017
+01.01.2013
+01.01.2013
+01.04.2009
+01.04.2021
+01.04.2009
+01.04.2021
+01.01.2013
+01.04.2021
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+
+12-71
+04-21
+12-71
+12-71
+12-71
+09-17
+21-017
+12-71
+17-024
+21-017
+12-71
+12-71
+21-017
+08-125
+12-71
+09-17
+17-024
+12-71
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+12-71
+17-024
+17-024
+12-71
+17-024
+17-024
+12-71
+12-71
+09-17
+21-017
+09-17
+21-017
+12-71
+21-017
+
+17
+
+916.51
+
+Elément
+
+Décision
+
+Art. 28 al. 1
+Art. 28 al. 2
 Art. 29
+Art. 31 al. 1
+Art. 31 al. 2
 Art. 31a
+Art. 31a al. 1
 Art. 32
 Art. 32 al. 1
 Art. 32 al. 1
+Art. 32 al. 2
 Art. 32 al. 2
 Art. 32 al. 3
 Titre T1
 Art. T1-1
 
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-12.09.2012
-17.05.2017
-17.05.2017
-12.09.2012
-17.05.2017
-17.05.2017
-12.09.2012
-12.09.2012
+17.02.2021
+17.02.2021
 14.01.2009
+17.02.2021
+17.02.2021
 14.01.2009
-12.09.2012
-14.01.2009
-14.01.2009
+17.02.2021
 17.05.2017
 29.10.2008
 17.05.2017
 17.05.2017
+17.02.2021
 17.05.2017
 17.05.2017
 17.05.2017
 
 Entrée en vigueur
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.01.2013
-01.07.2017
-01.07.2017
-01.01.2013
-01.07.2017
-01.07.2017
-01.01.2013
-01.01.2013
+01.04.2021
+01.04.2021
 01.04.2009
+01.04.2021
+01.04.2021
 01.04.2009
-01.01.2013
-01.04.2009
-01.04.2009
+01.04.2021
 01.07.2017
 01.01.2009
 01.07.2017
 01.07.2017
+01.04.2021
 01.07.2017
 01.07.2017
 01.07.2017
@@ -1289,27 +1606,10 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 introduit
 modifié
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1317,35 +1617,18 @@ introduit
 introduit
 introduit
 
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-12-71
-17-024
-17-024
-12-71
-17-024
-17-024
-12-71
-12-71
+21-017
+21-017
 09-17
+21-017
+21-017
 09-17
-12-71
-09-17
-09-17
+21-017
 17-024
 08-122
 17-024
 17-024
+21-017
 17-024
 17-024
 17-024

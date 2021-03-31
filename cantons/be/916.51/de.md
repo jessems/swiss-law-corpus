@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.51"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/100817/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19650"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 916.51
 
 Kantonale Tierseuchenverordnung (KTSV)
-vom 03.11.1999 (Stand 01.07.2017)
+vom 03.11.1999 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 59 Absatz 1 des eidgenössischen Tierseuchengesetzes
@@ -35,9 +35,9 @@ Diese Verordnung regelt den Vollzug der Bundesgesetzgebung über die Tierseuchen
 
 2 Tierseuchenpolizei
 Art. 2
-Kantonaler Veterinärdienst
+Amt für Veterinärwesen *
 1
-Der Kantonale Veterinärdienst vollzieht die Bestimmungen über die Tierseuchenbekämpfung, sofern nach der eidgenössischen oder der kantonalen Gesetzgebung nicht andere Organe als zuständig erklärt werden. *
+Das Amt für Veterinärwesen vollzieht die Bestimmungen über die Tierseuchenbekämpfung, sofern nach der eidgenössischen oder der kantonalen Gesetzgebung nicht andere Organe als zuständig erklärt werden. *
 
 1)
 
@@ -61,29 +61,25 @@ BSG 916.31
 
 2
 
-Er koordiniert seine Vollzugstätigkeit im Bereich der Zoonosen (Art. 1 Abs. 1
+Es koordiniert seine Vollzugstätigkeit im Bereich der Zoonosen (Art. 1 Abs. 1
 Bst. a TSG1)) mit dem Kantonsarztamt und dem Kantonalen Laboratorium, bei
-Wild- und Fischseuchen mit dem Jagd- und dem Fischereiinspektorat.
+Wild- und Fischseuchen mit dem Jagd- und dem Fischereiinspektorat. *
 3
 
-Er koordiniert die Tätigkeit der tierseuchenpolizeilichen Organe nach den Artikeln 3 bis 8 und legt ihre Aufgabenbereiche im Rahmen des TSG und der TSV
-fest.
+Es koordiniert die Tätigkeit der tierseuchenpolizeilichen Organe nach den Artikeln 3 bis 8 und legt ihre Aufgabenbereiche im Rahmen des TSG und der TSV
+fest. *
 Art. 3 *
 Amtliche Tierärztinnen und Tierärzte
 1
-Der Kantonale Veterinärdienst ernennt die für einen wirksamen Vollzug erforderliche Anzahl amtlicher Tierärztinnen und Tierärzte sowie deren Stellvertreterinnen und Stellvertreter.
-Art. 4 *
-
-…
-
-Art. 5 *
+Das Amt für Veterinärwesen ernennt die für einen wirksamen Vollzug erforderliche Anzahl amtlicher Tierärztinnen und Tierärzte sowie deren Stellvertreterinnen und Stellvertreter. *
+Art. 4–5 *
 
 …
 
 Art. 6 *
 Bienenkommissärinnen und Bienenkommissäre
 1
-Der Kantonale Veterinärdienst ernennt im Einvernehmen mit den kantonalen
+Das Amt für Veterinärwesen ernennt im Einvernehmen mit den kantonalen
 Bienenzüchterverbänden die nötige Anzahl regionaler Bienenkommissärinnen
 und Bienenkommissäre. Der französischsprachige Kantonsteil bildet eine Region. *
 2
@@ -92,11 +88,11 @@ Die Bienenkommissärinnen und Bienenkommissäre stehen der Kantonstierärztin od
 Art. 7 *
 Bieneninspektorinnen und Bieneninspektoren
 1
-Der Kantonale Veterinärdienst ernennt die für einen wirksamen Vollzug erforderliche Anzahl Bieneninspektorinnen und Bieneninspektoren. *
+Das Amt für Veterinärwesen ernennt die für einen wirksamen Vollzug erforderliche Anzahl Bieneninspektorinnen und Bieneninspektoren. *
 2
 
-Er bestimmt die gebietsmässige Zuordnung der Gemeinden und Regionen zu
-den Bieneninspektorinnen und Bieneninspektoren.
+Es bestimmt die gebietsmässige Zuordnung der Gemeinden und Regionen zu
+den Bieneninspektorinnen und Bieneninspektoren. *
 Art. 8
 Polizeiorgane
 1
@@ -115,8 +111,8 @@ Art. 9
 
 Personen, Behörden und Fachstellen mit besonderen tierseuchenpolizeilichen Aufgaben
 1
-Soweit erforderlich, kann der Kantonale Veterinärdienst Personen, Behörden
-und Fachstellen beiziehen, die kraft besonderer Voraussetzungen Spezialaufgaben für die Tierseuchenpolizei erfüllen können.
+Soweit erforderlich, kann das Amt für Veterinärwesen Personen, Behörden
+und Fachstellen beiziehen, die kraft besonderer Voraussetzungen Spezialaufgaben für die Tierseuchenpolizei erfüllen können. *
 2
 
 Die Organe der Wildhut und der Fischereiaufsicht haben bei der Erfüllung von
@@ -129,14 +125,11 @@ und Tierärzte mit tierseuchenpolizeilichem Auftrag werden gemäss der Verordnun
 Verrichtungen im Rahmen der Tierseuchenbekämpfung (ETV)1) entschädigt. *
 2
 
-Die Entschädigungen der übrigen tierseuchenpolizeilichen Organe sind aufgrund von Weisungen des Amtes für Landwirtschaft und Natur (LANAT) in öffentlich-rechtlichen Arbeitsverträgen oder in Leistungsvereinbarungen festzusetzen. *
+Die Entschädigungen der übrigen tierseuchenpolizeilichen Organe sind aufgrund von Weisungen des Amtes für Veterinärwesen in öffentlich-rechtlichen
+Arbeitsverträgen oder in Leistungsvereinbarungen festzusetzen. *
 
 3 Verkehr mit Tieren
-Art. 11 *
-
-…
-
-Art. 12 *
+Art. 11–12 *
 
 …
 
@@ -179,29 +172,26 @@ der Verordnung vom 21. Januar 2009 über den Tierschutz und die Hunde
 (THV)1) abrufen.
 Art. 13b * Datenzugriff durch Private
 1
-Der Kantonale Veterinärdienst kann zur raschen Identifizierung und Rückgabe
+Das Amt für Veterinärwesen kann zur raschen Identifizierung und Rückgabe
 von Findeltieren auf Gesuch hin folgende Organisationen und Personen im
 Sinne der TSV ermächtigen, bei der Datenbankbetreiberin anhand der Mikrochip- oder Tätowiernummer eines Hundes den amtlichen Namen (Nachnamen)
-und den Rufnamen (Vornamen), die Wohn- und E-Mail-Adresse sowie die Telefonnummer der Hundehalterin oder des Hundehalters abzufragen:
+und den Rufnamen (Vornamen), die Wohn- und E-Mail-Adresse sowie die Telefonnummer der Hundehalterin oder des Hundehalters abzufragen: *
 a
 
 Tierschutzorganisationen, die dem Dachverband Berner Tierschutzorganisationen angegliedert sind,
-b
-Tierheime mit Betriebsbewilligung des Kantonalen Veterinärdienstes,
-c
-Tierärztinnen und Tierärzte mit Berufsausübungsbewilligung im Kanton
-Bern.
+b * Tierheime mit Betriebsbewilligung des Amtes für Veterinärwesen,
+c * Tierärztinnen und Tierärzte mit Berufsausübungsbewilligung im Kanton.
 2
 Als Voraussetzungen für die Zugriffsberechtigung gelten die Eignung der gesuchstellenden Organisation oder Person sowie die Unterzeichnung einer Vertraulichkeitserklärung.
 3
 
-Der Kantonale Veterinärdienst führt eine Liste mit den berechtigten Organisationen und Personen und überprüft periodisch, ob die Voraussetzungen für die
-Zugriffsberechtigung noch erfüllt sind. Er veröffentlicht die Liste im Internet.
+Das Amt für Veterinärwesen führt eine Liste mit den berechtigten Organisationen und Personen und überprüft periodisch, ob die Voraussetzungen für die
+Zugriffsberechtigung noch erfüllt sind. Es veröffentlicht die Liste im Internet. *
 Art. 14
 Sömmerung und Winterung
 1
-Das LANAT erlässt Allgemeinverfügungen über Sömmerung und Winterung
-im Sinne von Artikel 32 Absatz 1 TSV2). *
+Das Amt für Veterinärwesen erlässt Allgemeinverfügungen über Sömmerung
+und Winterung im Sinne von Artikel 32 Absatz 1 TSV2). *
 
 1)
 2)
@@ -230,14 +220,12 @@ direkt der GZM Extraktionswerk AG in Lyss abzugeben. *
 Art. 16
 Bewilligungen
 1
-Der Kantonale Veterinärdienst erteilt die Betriebsbewilligungen für Entsorgungsbetriebe und die übrigen nach VTNP 1) im Bereich der Entsorgung vorgeschriebenen Bewilligungen. *
+Das Amt für Veterinärwesen erteilt die Betriebsbewilligungen für Entsorgungsbetriebe und die übrigen nach VTNP 1) im Bereich der Entsorgung vorgeschriebenen Bewilligungen. *
 Art. 17
 Verteilung der Kosten
 1
-Das LANAT auferlegt den Sammelstellen die Kosten, die dem Kanton für die
-Entsorgung von tierischen Nebenprodukten entstehen, im Verhältnis zu den
-jährlich der GZM Extraktionswerk AG abgelieferten Abfallmengen. Die Kosten
-können auf die Tierhalterinnen und Tierhalter überwälzt werden. *
+Das Amt für Veterinärwesen auferlegt den Sammelstellen die Kosten, die dem
+Kanton für die Entsorgung von tierischen Nebenprodukten entstehen, im Verhältnis zu den jährlich der GZM Extraktionswerk AG abgelieferten Abfallmengen. Die Kosten können auf die Tierhalterinnen und Tierhalter überwälzt werden. *
 2
 
 Die Gemeinden tragen im Rahmen der allgemeinen Aufwendungen für die
@@ -255,7 +243,6 @@ Die Tierseuchenkasse übernimmt die Kosten für Spezialtransporte verseuchter od
 4
 
 Betriebe, die gewerbsmässig schlachten oder Fleisch verarbeiten, übernehmen die Kosten für die Entsorgung der bei ihnen anfallenden tierischen Nebenprodukte gemäss ihren schriftlichen Vereinbarungen mit den Entsorgungsbetrieben. *
-
 1)
 
 SR 916.441.22
@@ -273,8 +260,8 @@ Nebenprodukte zur Sammelstelle. *
 Art. 18
 Neu auftretende Tierseuchen
 1
-Tritt eine übertragbare, bösartige Krankheit auf, die nicht in der TSV 1)aufgeführt ist, so kann der Regierungsrat auf Antrag des Kantonalen Veterinärdienstes oder des Bundesamtes für Veterinär-wesen die notwendigen Massnahmen
-anordnen und die Entschädi-gungen zulasten der Tierseuchenkasse festsetzen.
+Tritt eine übertragbare, bösartige Krankheit auf, die nicht in der TSV 1)aufgeführt ist, so kann der Regierungsrat auf Antrag des Amtes für Veterinärwesen
+oder des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen die notwendigen Massnahmen anordnen und die Entschädigungen zulasten der Tierseuchenkasse festsetzen. *
 Art. 19
 Reinigung und Desinfektion
 1
@@ -331,12 +318,16 @@ Die Tierbestände für die Tierhalterbeiträge nach Absatz 1 Buchstaben a bis g
 werden gemäss der eidgenössischen Verordnung vom 23. Oktober 2013 über
 die Direktzahlungen an die Landwirtschaft (Direktzahlungsverordnung, DZV) 3)
 und der eidgenössischen Verordnung vom 23. Oktober 2013 über Informationssysteme im Bereich der Landwirtschaft (ISLV)4) bestimmt. *
-a* …
-b* …
-c* …
 4
+
 Der Mindestbeitrag, der pro Tierhaltung zu leisten ist, beträgt 18 Franken. *
 
+5
+
+Die Tierhalterbeiträge werden mit dem Agrarinformationssystem des LANAT
+berechnet und den Tierhalterinnen und Tierhaltern vom LANAT in Rechnung
+gestellt. Bei den Tierhalterinnen und Tierhaltern, die Direktzahlungen gemäss
+DZV beziehen, können die Tierhalterbeiträge von den Direktzahlungen abgezogen werden. *
 1)
 2)
 3)
@@ -351,12 +342,6 @@ SR 919.117.71
 
 8
 
-5
-
-Die Tierhalterbeiträge werden mit dem Agrarinformationssystem des LANAT
-berechnet und den Tierhalterinnen und Tierhaltern vom LANAT in Rechnung
-gestellt. Bei den Tierhalterinnen und Tierhaltern, die Direktzahlungen gemäss
-DZV beziehen, können die Tierhalterbeiträge von den Direktzahlungen abgezogen werden. *
 6
 
 Soweit die Beiträge gemäss Absatz 1 nicht entrichtet wurden, werden keine
@@ -401,22 +386,23 @@ Prozent, jedoch höchstens bis zu jährlich 500'000 Franken.
 Art. 23a * Verzinsung des Vermögens
 1
 Die Zinserträge aus dem Vermögen der Tierseuchenkasse fliessen in die Tierseuchenkasse.
+Art. 24
+Leistungen an die Bekämpfungskosten
+1
+Die Kosten der Laboruntersuchungen für Diagnose und Behandlungskontrollen zur Überwachung verseuchter oder verdächtiger Bestände gehen zulasten
+der Tierseuchenkasse, in der Regel jedoch nur soweit diese Massnahmen
+vom Amt für Veterinärwesen verfügt wurden. *
 
 9
 
 916.51
 
-Art. 24
-Leistungen an die Bekämpfungskosten
-1
-Die Kosten der Laboruntersuchungen für Diagnose und Behandlungskontrollen zur Überwachung verseuchter oder verdächtiger Bestände gehen zulasten
-der Tierseuchenkasse, in der Regel jedoch nur soweit diese Massnahmen vom
-Kantonalen Veterinärdienst verfügt wurden.
 Art. 25 *
 Beiträge an die Tiergesundheitsdienste
 1
-Aus der Tierseuchenkasse können Tiergesundheitsdienste, die unter der Aufsicht des Bundesamtes für Veterinärwesen stehen und einen Bundesbeitrag erhalten, mit einem Beitrag an die anrechenbaren Kosten unterstützt werden, der
-den höchstmöglichen Bundesbeitrag nicht übersteigen darf.
+Aus der Tierseuchenkasse können Tiergesundheitsdienste, die unter der Aufsicht des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen stehen
+und einen Bundesbeitrag erhalten, mit einem Beitrag an die anrechenbaren
+Kosten unterstützt werden, der den höchstmöglichen Bundesbeitrag nicht übersteigen darf. *
 Art. 26 *
 Entschädigungsleistungen für Tierverluste
 1
@@ -426,17 +412,18 @@ Art. 27
 Unterlassene Impfung
 1
 Die Entschädigung für Tierverluste wird verweigert, wenn die Tierhalterin oder
-der Tierhalter die vom Kantonalen Veterinärdienst angeordneten Impfungen unterlassen hat.
+der Tierhalter die vom Amt für Veterinärwesen angeordneten Impfungen unterlassen hat. *
 Art. 28
 
 Schätzungsverfahren
 1. Im Allgemeinen
 1
-Der Kantonale Veterinärdienst bezeichnet die Schätzungsexpertinnen und
--experten im Einzelfall.
+Das Amt für Veterinärwesen bezeichnet die Schätzungsexpertinnen und
+-experten im Einzelfall. *
 2
 
-Über die Schätzungen ist nach den Weisungen des Kantonalen Veterinärdienstes ein Protokoll aufzunehmen.
+Über die Schätzungen ist nach den Weisungen des Amtes für Veterinärwesen
+ein Protokoll aufzunehmen. *
 Art. 29 *
 2. Bei Bienenvölkern
 1
@@ -445,22 +432,24 @@ Art. 30
 3. Bei Material
 1
 Vor der Vernichtung oder Beschädigung von Gegenständen, die zur Verhinderung der Verschleppung einer Seuche vernichtet oder beschädigt werden müssen, ist ein Protokoll aufzunehmen.
+Art. 31
+Ausrichtung der Entschädigung
+1
+Nach Eingang des Schätzungsprotokolls, der Rechnungen für die Kosten und
+allfälliger sonstiger Belege verfügt das Amt für Veterinärwesen die Auszahlung
+der Entschädigung durch die Tierseuchenkasse. *
+2
+
+Übersteigt die Entschädigung die Finanzkompetenz des Amtes für Veterinärwesen, so stellt dieses der finanzkompetenten Behörde Antrag. *
 
 916.51
 
 10
 
-Art. 31
-Ausrichtung der Entschädigung
-1
-Nach Eingang des Schätzungsprotokolls, der Rechnungen für die Kosten und
-allfälliger sonstiger Belege verfügt der Kantonale Veterinärdienst die Auszahlung der Entschädigung durch die Tierseuchenkasse.
-2
-
-Übersteigt die Entschädigung die Finanzkompetenz des Kantonalen Veterinärdienstes, so stellt dieser der finanzkompetenten Behörde Antrag.
 Art. 31a * Berichterstattung
 1
-Das LANAT erstellt jährlich einen Bericht über die Äufnung, den Vermögensstand und die Verwendung der Mittel der Tierseuchenkasse.
+Das Amt für Veterinärwesen erstellt jährlich einen Bericht über die Äufnung,
+den Vermögensstand und die Verwendung der Mittel der Tierseuchenkasse. *
 
 7 Rechtspflege
 Art. 32
@@ -470,9 +459,8 @@ Gegen Verfügungen über Tierhalterbeiträge an die Tierseuchenkasse kann
 Einsprache erhoben werden. *
 2
 
-Verfügungen und Einspracheentscheide des Kantonalen Veterinärdienstes
-und der ihm nachgeordneten tierseuchenpolizeilichen Organe können innert 30
-Tagen mit Beschwerde bei der Volkswirtschaftsdirektion angefochten werden. *
+Verfügungen und Einspracheentscheide des Amtes für Veterinärwesen und
+der ihm nachgeordneten tierseuchenpolizeilichen Organe können innert 30 Tagen mit Beschwerde bei der Wirtschafts-, Energie- und Umweltdirektion angefochten werden. *
 3
 
 Das Verfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai
@@ -492,26 +480,24 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
+T1 Übergangsbestimmung der Änderung vom 17.05.2017 *
+Art. T1-1 *
+1
+Artikel 21 Absätze 1 Buchstaben a bis g und 4 ist rückwirkend auf den 1. Januar 2017 anwendbar.
+2
+
 1)
 2)
+
+Artikel 17 Absatz 1 ist ab dem 1. Januar 2018 anwendbar.
 
 BSG 155.21
 Aufgehoben durch V vom 19. 12 .2012 über die Entschädigungsansätze für amtliche Verrichtungen im Rahmen der Tierseuchenbekämpfung, BSG 811.941
 
 11
-
-916.51
-
-T1 Übergangsbestimmung der Änderung vom 17.05.2017 *
-Art. T1-1 *
-1
-Artikel 21 Absätze 1 Buchstaben a bis g und 4 ist rückwirkend auf den 1. Ja nuar 2017 anwendbar.
-2
-
-Artikel 17 Absatz 1 ist ab dem 1. Januar 2018 anwendbar.
-
 Bern, 3. November 1999
 
+916.51
 Im Namen des Regierungsrates
 Der Präsident: Bhend
 Der Staatsschreiber: Nuspliger
@@ -774,6 +760,20 @@ Beschluss
 17.05.2017
 17.05.2017
 17.05.2017
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 916.51
 Inkrafttreten
@@ -808,6 +808,20 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. 10 Abs. 2
@@ -841,6 +855,20 @@ Art. 32 Abs. 2
 Art. 32 Abs. 3
 Titel T1
 Art. T1-1
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3 Abs. 1
+Art. 6 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 9 Abs. 1
+Art. 10 Abs. 2
+Art. 13b Abs. 1
+Art. 13b Abs. 1, b
+Art. 13b Abs. 1, c
+Art. 13b Abs. 3
 
 Änderung
 geändert
@@ -874,6 +902,20 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 17-024
@@ -907,26 +949,127 @@ BAG-Fundstelle
 17-024
 17-024
 17-024
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 916.51
+Beschluss
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 14
+Inkrafttreten
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Element
+Art. 14 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 24 Abs. 1
+Art. 25 Abs. 1
+Art. 27 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 31 Abs. 1
+Art. 31 Abs. 2
+Art. 31a Abs. 1
+Art. 32 Abs. 2
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+
+15
+
+916.51
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Ingress
 Art. 1 Abs. 1
+Art. 2
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
 Art. 3
+Art. 3 Abs. 1
 Art. 4
 Art. 5
 Art. 6
 Art. 6 Abs. 1
+Art. 6 Abs. 1
 Art. 7
 Art. 7 Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 9 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 11
@@ -939,40 +1082,40 @@ Art. 13 Abs. 2
 Art. 13 Abs. 3
 Art. 13a
 Art. 13b
+Art. 13b Abs. 1
+Art. 13b Abs. 1, b
+Art. 13b Abs. 1, c
+Art. 13b Abs. 3
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 15
-Art. 15a
-Art. 15a
-Art. 15a Abs. 1
-Art. 15a Abs. 2
-Art. 16 Abs. 1
-Art. 17 Abs. 1
-Art. 17 Abs. 1
-Art. 17 Abs. 4
-Art. 17 Abs. 5
-Art. 19 Abs. 3
-Art. 20
-Art. 21
-Art. 21
-Art. 21 Abs. 1
-Art. 21 Abs. 1, a
 
 Beschluss
 03.11.1999
 12.09.2012
 12.09.2012
+17.02.2021
 14.01.2009
+17.02.2021
+17.02.2021
+17.02.2021
 14.01.2009
+17.02.2021
 14.01.2009
 14.01.2009
 14.01.2009
 12.09.2012
+17.02.2021
 12.09.2012
 17.05.2017
+17.02.2021
+17.02.2021
+17.02.2021
 14.01.2009
 17.05.2017
 14.01.2009
 17.05.2017
+17.02.2021
 14.01.2009
 14.01.2009
 31.05.2006
@@ -983,40 +1126,40 @@ Beschluss
 17.05.2017
 17.05.2017
 17.05.2017
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 22.10.2003
+17.02.2021
 12.09.2012
-11.02.2004
-12.09.2012
-12.09.2012
-12.09.2012
-14.01.2009
-12.09.2012
-17.05.2017
-12.09.2012
-12.09.2012
-29.10.2008
-12.09.2012
-14.01.2009
-17.05.2017
-12.09.2012
-17.05.2017
 
 Inkrafttreten
 01.01.2000
 01.01.2013
 01.01.2013
+01.04.2021
 01.04.2009
+01.04.2021
+01.04.2021
+01.04.2021
 01.04.2009
+01.04.2021
 01.04.2009
 01.04.2009
 01.04.2009
 01.01.2013
+01.04.2021
 01.01.2013
 01.07.2017
+01.04.2021
+01.04.2021
+01.04.2021
 01.04.2009
 01.07.2017
 01.04.2009
 01.07.2017
+01.04.2021
 01.04.2009
 01.04.2009
 15.08.2006
@@ -1027,32 +1170,32 @@ Inkrafttreten
 01.07.2017
 01.07.2017
 01.07.2017
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2004
+01.04.2021
 01.01.2013
-01.06.2004
-01.01.2013
-01.01.2013
-01.01.2013
-01.04.2009
-01.01.2013
-01.07.2017
-01.01.2013
-01.01.2013
-01.01.2009
-01.01.2013
-01.04.2009
-01.07.2017
-01.01.2013
-01.07.2017
 
 Änderung
 Erstfassung
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1073,19 +1216,9 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-Titel geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 
@@ -1093,18 +1226,28 @@ BAG-Fundstelle
 99-96
 12-71
 12-71
+21-017
 09-17
+21-017
+21-017
+21-017
 09-17
+21-017
 09-17
 09-17
 09-17
 12-71
+21-017
 12-71
 17-024
+21-017
+21-017
+21-017
 09-17
 17-024
 09-17
 17-024
+21-017
 09-17
 09-17
 06-73
@@ -1115,26 +1258,34 @@ BAG-Fundstelle
 17-024
 17-024
 17-024
+21-017
+21-017
+21-017
+21-017
 03-97
+21-017
 12-71
-04-21
-12-71
-12-71
-12-71
-09-17
-12-71
-17-024
-12-71
-12-71
-08-125
-12-71
-09-17
-17-024
-12-71
-17-024
 
-15
+916.51
 Element
+Art. 15a
+Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 2
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 18 Abs. 1
+Art. 19 Abs. 3
+Art. 20
+Art. 21
+Art. 21
+Art. 21 Abs. 1
+Art. 21 Abs. 1, a
 Art. 21 Abs. 1, b
 Art. 21 Abs. 1, c
 Art. 21 Abs. 1, d
@@ -1155,13 +1306,214 @@ Art. 21b
 Art. 22
 Art. 23
 Art. 23a
+Art. 24 Abs. 1
 Art. 25
+Art. 25 Abs. 1
 Art. 26
+Art. 27 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+
+16
+Beschluss
+11.02.2004
+12.09.2012
+12.09.2012
+12.09.2012
+14.01.2009
+17.02.2021
+12.09.2012
+17.05.2017
+17.02.2021
+12.09.2012
+12.09.2012
+17.02.2021
+29.10.2008
+12.09.2012
+14.01.2009
+17.05.2017
+12.09.2012
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+17.05.2017
+12.09.2012
+17.05.2017
+17.05.2017
+12.09.2012
+17.05.2017
+17.05.2017
+12.09.2012
+12.09.2012
+14.01.2009
+17.02.2021
+14.01.2009
+17.02.2021
+12.09.2012
+17.02.2021
+17.02.2021
+17.02.2021
+
+Inkrafttreten
+01.06.2004
+01.01.2013
+01.01.2013
+01.01.2013
+01.04.2009
+01.04.2021
+01.01.2013
+01.07.2017
+01.04.2021
+01.01.2013
+01.01.2013
+01.04.2021
+01.01.2009
+01.01.2013
+01.04.2009
+01.07.2017
+01.01.2013
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.07.2017
+01.01.2013
+01.07.2017
+01.07.2017
+01.01.2013
+01.07.2017
+01.07.2017
+01.01.2013
+01.01.2013
+01.04.2009
+01.04.2021
+01.04.2009
+01.04.2021
+01.01.2013
+01.04.2021
+01.04.2021
+01.04.2021
+
+Änderung
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+04-21
+12-71
+12-71
+12-71
+09-17
+21-017
+12-71
+17-024
+21-017
+12-71
+12-71
+21-017
+08-125
+12-71
+09-17
+17-024
+12-71
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+17-024
+12-71
+17-024
+17-024
+12-71
+17-024
+17-024
+12-71
+12-71
+09-17
+21-017
+09-17
+21-017
+12-71
+21-017
+21-017
+21-017
+
+17
+Element
 Art. 29
+Art. 31 Abs. 1
+Art. 31 Abs. 2
 Art. 31a
+Art. 31a Abs. 1
 Art. 32
 Art. 32 Abs. 1
 Art. 32 Abs. 1
+Art. 32 Abs. 2
 Art. 32 Abs. 2
 Art. 32 Abs. 3
 Titel T1
@@ -1169,67 +1521,31 @@ Art. T1-1
 
 916.51
 Beschluss
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-17.05.2017
-12.09.2012
-17.05.2017
-17.05.2017
-12.09.2012
-17.05.2017
-17.05.2017
-12.09.2012
-12.09.2012
 14.01.2009
+17.02.2021
+17.02.2021
 14.01.2009
-12.09.2012
-14.01.2009
-14.01.2009
+17.02.2021
 17.05.2017
 29.10.2008
 17.05.2017
 17.05.2017
+17.02.2021
 17.05.2017
 17.05.2017
 17.05.2017
 
 Inkrafttreten
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.07.2017
-01.01.2013
-01.07.2017
-01.07.2017
-01.01.2013
-01.07.2017
-01.07.2017
-01.01.2013
-01.01.2013
 01.04.2009
+01.04.2021
+01.04.2021
 01.04.2009
-01.01.2013
-01.04.2009
-01.04.2009
+01.04.2021
 01.07.2017
 01.01.2009
 01.07.2017
 01.07.2017
+01.04.2021
 01.07.2017
 01.07.2017
 01.07.2017
@@ -1238,28 +1554,10 @@ Inkrafttreten
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 eingefügt
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1268,34 +1566,16 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-17-024
-12-71
-17-024
-17-024
-12-71
-17-024
-17-024
-12-71
-12-71
 09-17
+21-017
+21-017
 09-17
-12-71
-09-17
-09-17
+21-017
 17-024
 08-122
 17-024
 17-024
+21-017
 17-024
 17-024
 17-024
