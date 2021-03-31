@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2021-01-14"
-source: "https://www.lexfind.ch/tolv/194290/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 14. Januar 2021)
+Vom 15. April 2020 (Stand 1. April 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung und Art. 6 Abs. 1 der Verordnung
@@ -23,8 +23,8 @@ beschliesst:
 1. Einleitung
 § 1
 Zweck und Geltungsbereich
-1
-Diese Verordnung bezweckt, komplementär zu den Bundesmassnahmen schwerwiegende wirtschaftliche Störungen infolge der Coronavirus-Pandemie zu vermeiden durch: *
+1 Diese Verordnung bezweckt, komplementär zu den Bundesmassnahmen schwerwiegende wirtschaftliche Störungen infolge der Coronavirus-Pandemie zu vermeiden
+durch: *
 a) * …
 b) * …
 c) * …
@@ -34,12 +34,16 @@ e) * …
 f) * Entschädigungen im freiwilligen Schulsport,
 g) * Härtefallmassnahmen gemäss der Verordnung über Härtefallmassnahmen für
 Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020 2),
-
+h) * Solidarbürgschaften gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über
+Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19Verordnung Mannschaftssport) vom 4. November 2020 3),
+i) * Beiträge an touristische Angebote mit einer Personenbeförderungskonzession.
 1)
 2)
+3)
 
 SR 442.15
 SR 951.262
+SR 415.022
 
 * Änderungstabellen am Schluss des Erlasses
 2020/5-10
@@ -47,13 +51,10 @@ SR 951.262
 1
 
 961.212
-h) * Solidarbürgschaften gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über
-Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19Verordnung Mannschaftssport) vom 4. November 2020 3),
-i) * Beiträge an touristische Angebote mit einer Personenbeförderungskonzession.
-2
-Es besteht kein Rechtsanspruch auf Leistungen gemäss dieser Verordnung. Die
-Ausrichtung von Leistungen erfolgt nur im Rahmen der vorhandenen Mittel und in
-der Reihenfolge der eingegangenen Gesuche.
+2 Es besteht kein Rechtsanspruch auf Leistungen gemäss dieser Verordnung. Die Aus-
+
+richtung von Leistungen erfolgt nur im Rahmen der vorhandenen Mittel und in der
+Reihenfolge der eingegangenen Gesuche.
 § 2*
 
 …
@@ -81,176 +82,186 @@ der Reihenfolge der eingegangenen Gesuche.
 2.4 Leistungen für Härtefälle
 § 7*
 
-3)
-
-2
-
 …
 
-SR 415.022
+§ 7a * Härtefallmassnahmen für Unternehmen mit Umsatzeinbussen ab 25 % *
+1 Der Kanton gewährt Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19-Härtefallverordnung erfüllen, auf Gesuch hin Kreditausfallgarantien oder nicht rückzahlbare Beiträge, die den Anforderungen des 3. Abschnitts der
+Covid-19-Härtefallverordnung entsprechen. *
+
+2
 
 961.212
-§ 7a * Härtefallmassnahmen gemäss Covid-19-Härtefallverordnung
-1
-Der Kanton gewährt Unternehmen, welche die Anforderungen des 1. und 2.
-Abschnitts der Covid-19-Härtefallverordnung erfüllen, auf Gesuch hin rückzahlbare
-Darlehen, Bürgschaften oder Kreditausfallgarantien oder nicht rückzahlbare Beiträge, die den Anforderungen des 3. Abschnitts der Covid-19-Härtefallverordnung entsprechen. *
-1bis
-In Abweichung zu Art. 5 Covid-19-Härtefallverordnung gewährt der Kanton Härtefallmassnahmen auch an Unternehmen, deren Jahresumsatz 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19Epidemie nachweislich unter 75 % des durchschnittlichen Jahresumsatzes der Jahre
-2018 und 2019 liegt. *
-1ter
-Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 von Fr. 50'000.– bis
-Fr. 100'000.– werden ausschliesslich nicht rückzahlbare Beiträge in der Höhe von
-maximal 20 % des durchschnittlichen Jahresumsatzes 2018 und 2019 gewährt. *
-1quater
-Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen
-dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war. Es muss
-zudem den Nachweis der Überlebensfähigkeit erbringen, der glaubhaft aufzeigt, dass
-die Finanzierung des Unternehmens mit der Härtefallmassnahme gesichert werden
-kann. *
-1quinquies
-Bringen Eigentümer frisches Eigenkapital in das Unternehmen ein oder verzichten Fremdkapitalgeber auf ihre Forderungen, können nicht rückzahlbare Beiträge in der Höhe bis höchstens Fr. 1.5 Mio. ausgerichtet werden. Das zusätzliche
-Eigenkapital oder der Forderungsverzicht müssen insgesamt mindestens dem vom
-Kanton zusätzlich gewährten Beitrag entsprechen.
+1bis In Abweichung zu Art. 5 Covid-19-Härtefallverordnung gewährt der Kanton Här-
+
+tefallmassnahmen an Unternehmen, deren Umsatzeinbusse im Jahr 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19Epidemie im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und
+2019 25 % oder mehr beträgt. Bei Umsatzrückgängen in den Monaten Januar 2021
+bis Juni 2021 kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz der letzten 12 Monate verwenden. Die
+Höhe der Härtefallmassnahmen berechnet sich nach dem Liquiditätsbedarf des Unternehmens. *
+1ter Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 von Fr. 50'000.– bis
+Fr. 100'000.– werden ausschliesslich nicht rückzahlbare Beiträge in der Höhe von maximal 20 % des durchschnittlichen Jahresumsatzes 2018 und 2019 gewährt. *
+1quater Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem
+1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war. Es muss zudem
+den Nachweis der Überlebensfähigkeit erbringen, der glaubhaft aufzeigt, dass die Finanzierung des Unternehmens mit der Härtefallmassnahme gesichert werden kann. *
+1quinquies Bringen Eigentümer frisches Eigenkapital in das Unternehmen ein oder verzichten Fremdkapitalgeber auf ihre Forderungen, können nicht rückzahlbare Beiträge
+in der Höhe bis höchstens Fr. 1.5 Mio. ausgerichtet werden. Das zusätzliche Eigenkapital oder der Forderungsverzicht müssen insgesamt mindestens dem vom Kanton zusätzlich gewährten Beitrag entsprechen.
 *
-2
-Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und
-Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. März
-2020 gegründet wurden und Sitz im Kanton Aargau haben.
-3
-Gesuche sind bis spätestens 30. April 2021 über das elektronische Behördenportal
-einzureichen.
-4
-Für die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19-Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons zu berücksichtigen.
-5
-Die Kreditausfallgarantien des Kantons zugunsten der Geschäftsbanken von aargauischen Unternehmen betragen 100 % des Kredits.
-6
-In den Darlehens-, Bürgschafts- und Garantieverträgen beziehungsweise Verfügungen über die nicht rückzahlbaren Beiträge werden geeignete Bedingungen und Auflagen zur Missbrauchsbekämpfung, namentlich Rückforderungsvorbehalte, Meldepflichten und Sicherheiten, festgelegt.
+2 Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020
+gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden
+haben und Sitz im Kanton Aargau haben. *
+3 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
+einzureichen. *
+3bis Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
+im vereinfachten Verfahren ohne Einzelfallprüfung nicht rückzahlbare Beiträge in der
+Höhe von 10 % des Umsatzes, maximal Fr. 20'000.–, ausgerichtet werden. *
+4 Für die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19-Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons zu berücksichtigen.
+5 Die Kreditausfallgarantien des Kantons zugunsten der Geschäftsbanken von aargauischen Unternehmen betragen 100 % des Kredits.
+6 In den Garantieverträgen beziehungsweise Verfügungen über die nicht rückzahlbaren Beiträge werden geeignete Bedingungen und Auflagen zur Missbrauchsbekämpfung, namentlich Rückforderungsvorbehalte, Meldepflichten und Sicherheiten, festgelegt. *
 
 3
 
 961.212
 § 7b * Härtefallmassnahmen bei behördlich angeordneten Betriebsschliessungen
 (Fixkostenbeiträge)
-1
-Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie juristischen Personen mit Sitz im Kanton Aargau, welche die Anforderungen des 1. und 2. Abschnitts
-der Covid-19-Härtefallverordnung erfüllen, werden Fixkostenbeiträge in Form von
-nicht rückzahlbaren Beiträgen ausgerichtet, wenn der ganze Betrieb oder ein wesentlicher Betriebsteil vom 1. November 2020 bis 30. April 2021 während insgesamt
-mindestens 40 Tagen aufgrund einer behördlichen Anordnung schliessen muss. Ein
-wesentlicher Betriebsteil liegt vor, wenn der Umsatzanteil dieses Betriebsteils am
-Gesamtumsatz 2019 mindestens 25 % beträgt.
-2
-Die Mindestdauer der behördlich angeordneten Betriebsschliessung gilt nicht für
+1 Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19Härtefallverordnung erfüllen, werden Fixkostenbeiträge in Form von nicht rückzahlbaren Beiträgen ausgerichtet, wenn der ganze Betrieb oder ein wesentlicher Betriebsteil vom 1. November 2020 bis 30. Juni 2021 während insgesamt mindestens 40 Tagen
+aufgrund einer behördlichen Anordnung schliessen muss. Ein wesentlicher Betriebsteil liegt vor, wenn der Umsatzanteil dieses Betriebsteils am Gesamtumsatz 2019 mindestens 25 % beträgt. *
+2 Die Mindestdauer der behördlich angeordneten Betriebsschliessung gilt nicht für
 Unternehmen, welche aufgrund der Allgemeinverfügung des Kantonsärztlichen
 Dienstes des Kantons Aargau vom 18. Dezember 2020 schliessen mussten.
-3
-Pro Unternehmen kann ein Gesuch für alle im Kanton betroffenen Betriebsteile
-eingereicht werden.
-4
-Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt pro Monat maximal Fr.
-50'000.-.
-5
-Das Unternehmen hat gegenüber dem Kanton zu bestätigen, dass es zwischen dem
+3 Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020
+gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden
+haben und Sitz im Kanton Aargau haben. Pro Unternehmen kann ein Gesuch für alle
+betroffenen Betriebsteile eingereicht werden. *
+4 Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt pro Monat maximal
+Fr. 50'000.-.
+5 Das Unternehmen hat gegenüber dem Kanton zu bestätigen, dass es zwischen dem
 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
-6
-Das Unternehmen muss gegenüber dem Kanton bestätigen, dass es beabsichtigt,
+6 Das Unternehmen muss gegenüber dem Kanton bestätigen, dass es beabsichtigt,
 nach der behördlich angeordneten Schliessung wieder zu öffnen. Der Kanton kann
-Fixkostenbeiträge zurückverlangen, wenn das Unternehmen nach der behördlich
-angeordneten Schliessung nicht weitergeführt wird.
-7
-Bereits bezogene Härtefallhilfen des Kantons Aargau werden bei der Bestimmung
-des Fixkostenbeitrags nicht angerechnet.
-8
-Gesuche sind bis spätestens 30. April 2021 über das elektronische Behördenportal
-einzureichen.
-
-2.5 Vollzug
-§ 8
-Aufgabenübertragung an die Hightech Zentrum Aargau AG
-1
-Der Vollzug der Leistungen für Härtefälle gemäss den §§ 7a und 7b ist der Hightech Zentrum Aargau AG mit Sitz in Brugg übertragen. *
-2
-Die Hightech Zentrum Aargau AG kann Dritte zur Unterstützung bei Beratung und
-Gesuchsbearbeitung beiziehen.
-3
-Die Hightech Zentrum Aargau AG stellt über die Gesuche betreffend Leistungen
-für Härtefälle gemäss den §§ 7a und 7b Antrag an das Departement Volkswirtschaft
-und Inneres (DVI). *
+Fixkostenbeiträge zurückverlangen, wenn das Unternehmen nach der behördlich angeordneten Schliessung nicht weitergeführt wird.
+7 Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a und 7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung nicht überschritten werden dürfen. *
+7bis Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7b erhalten haben,
+können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die
+Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung dürfen nicht überschritten werden. *
+8 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
+einzureichen. *
 
 4
 
 961.212
-4
+§ 7c *
 
-Der Kanton übernimmt die Verwaltungskosten, die der Hightech Zentrum Aargau
+Härtefallmassnahmen für von geschlossenen Betrieben stark abhängige
+Unternehmen (Fixkostenbeiträge)
+1 Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19Härtefallverordnung erfüllen, werden Fixkostenbeiträge in Form von nicht rückzahlbaren Beiträgen ausgerichtet, wenn der Anteil am Gesamtumsatz 2019 durch direkte
+Lieferungen und Dienstleistungen an behördlich geschlossene Betriebe gemäss § 7b
+Abs. 1 mindestens 25 % beträgt.
+2 Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020
+gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden
+haben und Sitz im Kanton Aargau haben. Pro Unternehmen kann ein Gesuch für alle
+betroffenen Betriebsteile eingereicht werden.
+3 Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung der belieferten Betriebe und anteilmässig für jenen Anteil am Gesamtumsatz, der
+durch Lieferungen an solche Betriebe im Jahr 2019 erzielt wurde, ausgerichtet. Der
+Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen
+Gesamtaufwand 2019 und beträgt höchstens 20 % des durchschnittlichen Jahresumsatzes 2018 und 2019, pro Monat maximal Fr. 50'000.–.
+4 Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem
+1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
+5 Das Unternehmen muss gegenüber dem Kanton bestätigen, dass es beabsichtigt, seinen Betrieb nach der behördlich angeordneten Schliessung der belieferten Betriebe
+weiterzuführen. Der Kanton kann Fixkostenbeiträge zurückverlangen, wenn das Unternehmen nach der behördlich angeordneten Schliessung der belieferten Betriebe
+nicht weitergeführt wird.
+6 Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a und 7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung nicht überschritten werden dürfen.
+7 Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7c erhalten haben,
+können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die
+Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung dürfen nicht überschritten werden.
+8 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
+einzureichen.
+
+5
+
+961.212
+§ 7d * Härtefallmassnahmen für Unternehmen mit Umsatzeinbussen ab 40 %
+1 Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19Härtefallverordnung erfüllen und deren Umsatzeinbusse im Jahr 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019
+40 % oder mehr beträgt, können auf Gesuch hin nicht rückzahlbare Beiträge ausgerichtet werden. Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021
+kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahresumsatzes 2020 den Umsatz der letzten 12 Monate verwenden.
+2 Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020
+gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden
+haben und Sitz im Kanton Aargau haben.
+3 Die nicht rückzahlbaren Beiträge berechnen sich anhand eines branchenüblichen
+Fixkostenanteils am Gesamtumsatz 2019 zuzüglich Abschreibungen und anhand der
+Umsatzeinbusse im Jahr 2020 respektive der letzten 12 Monate gegenüber den Jahren
+2018 und 2019. Im Zusammenhang mit besonderem Personalaufwand kann das Departement Volkswirtschaft und Inneres (DVI) den Fixkostenansatz erhöhen. Eine Abgeltung wird für die Monate November 2020 bis Juni 2021 gewährt.
+4 Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem
+1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
+5 Bringen Eigentümer frisches Eigenkapital in das Unternehmen ein oder verzichten
+Fremdkapitalgeber auf ihre Forderungen, können nicht rückzahlbare Beiträge in der
+Höhe bis höchstens Fr. 1.5 Mio. ausgerichtet werden. Das zusätzliche Eigenkapital
+oder der Forderungsverzicht müssen insgesamt mindestens dem vom Kanton zusätzlich gewährten Beitrag entsprechen.
+6 Für die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19-Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons zu berücksichtigen.
+7 Bereits gewährte nicht rückzahlbare Beiträge gemäss §§ den 7a–7c werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung nicht überschritten werden dürfen.
+8 Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7d erhalten haben,
+können einen nicht rückzahlbaren Beitrag gemäss den §§ 7b und 7c sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die Voraussetzungen erfüllen.
+9 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
+einzureichen.
+
+6
+
+961.212
+2.5 Vollzug
+§ 8
+Aufgabenübertragung an die Hightech Zentrum Aargau AG
+1 Der Vollzug der Leistungen für Härtefälle gemäss den §§ 7a–7d ist der Hightech
+Zentrum Aargau AG mit Sitz in Brugg übertragen. *
+2 Die Hightech Zentrum Aargau AG kann Dritte zur Unterstützung bei Beratung und
+Gesuchsbearbeitung beiziehen.
+3 Die Hightech Zentrum Aargau AG stellt über die Gesuche betreffend Leistungen für
+Härtefälle gemäss den §§ 7a–7d Antrag an das DVI. *
+4 Der Kanton übernimmt die Verwaltungskosten, die der Hightech Zentrum Aargau
 AG durch die Aufgabenerfüllung entstehen. Massgeblich ist der zwischen der Hightech Zentrum Aargau AG und dem Kanton geschlossene Vertrag.
 § 9
 Abwicklungsgesellschaft
-1
-Zum Vollzug der Kreditausfallgarantien gemäss § 7a zieht der Kanton eine private
+1 Zum Vollzug der Kreditausfallgarantien gemäss § 7a zieht der Kanton eine private
 Treuhandgesellschaft als Stellvertreterin bei (Abwicklungsgesellschaft). *
-2
-Die kreditgebende Geschäftsbank meldet der Abwicklungsgesellschaft vorgesehene
-Kreditauszahlungen. Stellt die Abwicklungsgesellschaft eine Mehrfacherfassung
-fest, informiert sie umgehend die Geschäftsbank, damit sie die Kredite nicht ausbezahlt. *
-3
-Die Abwicklungsgesellschaft unterstützt die Hightech Zentrum Aargau AG bei der
-Beratung und Antragsstellung für Leistungen für Härtefälle gemäss den §§ 7a und
-7b. *
-4
-Die Abwicklungsgesellschaft berichtet dem DVI und dem Departement Finanzen
+2 Die kreditgebende Geschäftsbank meldet der Abwicklungsgesellschaft vorgesehene
+Kreditauszahlungen. Stellt die Abwicklungsgesellschaft eine Mehrfacherfassung fest,
+informiert sie umgehend die Geschäftsbank, damit sie die Kredite nicht ausbezahlt. *
+3 Die Abwicklungsgesellschaft unterstützt die Hightech Zentrum Aargau AG bei der
+Beratung und Antragsstellung für Leistungen für Härtefälle gemäss den §§ 7a–7d. *
+4 Die Abwicklungsgesellschaft berichtet dem DVI und dem Departement Finanzen
 und Ressourcen (DFR) gemeinsam halbjährlich über Anzahl und Höhe der unter der
 Kreditausfallgarantie gezogenen Kredite und über die von den Banken für diese Kredite gemachten Rückstellungen. *
-5
-Der Kanton übernimmt die Verwaltungskosten, die der Abwicklungsgesellschaft
+5 Der Kanton übernimmt die Verwaltungskosten, die der Abwicklungsgesellschaft
 aufgrund der Aufgabenerfüllung entstehen. Massgeblich ist der zwischen der Abwicklungsgesellschaft und dem Kanton geschlossene Vertrag.
 § 10
 
 Aufgaben der kreditgebenden Geschäftsbanken der aargauischen Unternehmen
-1
-Die kreditgebenden Geschäftsbanken der aargauischen Unternehmen prüfen die
-Voraussetzungen für die Gewährung von Krediten mit kantonaler Kreditausfallgarantie gemäss § 7a. *
-2
-Sie melden der Abwicklungsgesellschaft vorgesehene Kreditauszahlungen. *
-3
-Sie berichten der Abwicklungsgesellschaft periodisch über Amortisations- und
+1 Die kreditgebenden Geschäftsbanken der aargauischen Unternehmen prüfen die Voraussetzungen für die Gewährung von Krediten mit kantonaler Kreditausfallgarantie
+gemäss § 7a. *
+2 Sie melden der Abwicklungsgesellschaft vorgesehene Kreditauszahlungen. *
+3 Sie berichten der Abwicklungsgesellschaft periodisch über Amortisations- und
 Zinszahlungsrückstände der gemäss § 7a gewährten Kredite. *
-4
-Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen
-Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen
-Kreditausfallgarantievertrag.
-§ 11
-Aufgaben der Departemente DVI und DFR
-1
-Das DVI entscheidet über die Anträge der Hightech Zentrum Aargau AG betreffend
-Gesuche betreffend Leistungen für Härtefälle gemäss den §§ 7a und 7b. Es weist das
-DFR zur Zahlung zugunsten des unterstützten Unternehmens an. *
-2
-Bei ganz oder teilweise abgewiesenen Gesuchen gemäss Abs. 1 erlässt das DVI
-einen begründeten Entscheid mit Rechtsmittelbelehrung. Rechtsmittelinstanz ist der
-Regierungsrat.
-5
+4 Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen Kreditausfallgarantievertrag.
+
+7
 
 961.212
-3
-
-Das DVI widerruft die Entscheide betreffend Sofortzahlungen und Leistungen für
+§ 11
+Aufgaben der Departemente DVI und DFR
+1 Das DVI entscheidet über die Anträge der Hightech Zentrum Aargau AG betreffend
+Gesuche betreffend Leistungen für Härtefälle gemäss den §§ 7a–7d. Es weist das DFR
+zur Zahlung zugunsten des unterstützten Unternehmens an. *
+2 Bei ganz oder teilweise abgewiesenen Gesuchen gemäss Abs. 1 erlässt das DVI einen begründeten Entscheid mit Rechtsmittelbelehrung. Rechtsmittelinstanz ist der
+Regierungsrat.
+3 Das DVI widerruft die Entscheide betreffend Sofortzahlungen und Leistungen für
 Härtefälle, wenn im Rahmen der Selbstdeklaration falsche Angaben gemacht wurden.
-4
-Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderli chen Zahlungen vor.
+4 Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderlichen Zahlungen vor.
 § 12
 Entbindung von Geheimhaltungsvorschriften und Datenschutz
-1
-Damit die Angaben der Gesuche um finanzielle Unterstützung überprüft werden
+1 Damit die Angaben der Gesuche um finanzielle Unterstützung überprüft werden
 können, hat das gesuchstellende aargauische Unternehmen die Hightech Zentrum
 Aargau AG, die kreditgebende Bank und die zuständigen Amtsstellen von Bund und
-Kanton sowie die Abwicklungsgesellschaft von den Geheimhaltungsvorschriften,
-insbesondere vom Bankkunden-, Steuer- und Amtsgeheimnis zu entbinden.
-2
-Zur Erfüllung der Aufgaben gemäss dieser Verordnung können die Hightech
-Zentrum Aargau AG, die kreditgebenden Banken, die zuständigen Amtsstellen von
-Bund und Kanton sowie die Abwicklungsgesellschaft untereinander die notwendigen Daten austauschen. Das gesuchstellende aargauische Unternehmen hat diesem
-Datenaustausch zuzustimmen.
+Kanton sowie die Abwicklungsgesellschaft von den Geheimhaltungsvorschriften, insbesondere vom Bankkunden-, Steuer- und Amtsgeheimnis zu entbinden.
+2 Zur Erfüllung der Aufgaben gemäss dieser Verordnung können die Hightech Zentrum Aargau AG, die kreditgebenden Banken, die zuständigen Amtsstellen von Bund
+und Kanton sowie die Abwicklungsgesellschaft untereinander die notwendigen Daten
+austauschen. Das gesuchstellende aargauische Unternehmen hat diesem Datenaustausch zuzustimmen.
 
 3. Ausfallentschädigungen für Kulturunternehmen und
 Kulturschaffende und Beiträge an Transformationsprojekte *
@@ -258,71 +269,62 @@ Kulturschaffende und Beiträge an Transformationsprojekte *
 
 Ausfallentschädigungen und Beiträge an Transformationsprojekte gemäss
 COVID-19-Kulturverordnung *
-1
-Das Departement Bildung, Kultur und Sport (BKS) ist zuständig für die Behandlung von Gesuchen um Ausrichtung von Ausfallentschädigungen und von Finanzhilfen zur Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10
-der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz
-(Covid-19-Kulturverordnung) vom 14. Oktober 2020 1). *
+1 Das Departement Bildung, Kultur und Sport (BKS) ist zuständig für die Behandlung
+von Gesuchen um Ausrichtung von Ausfallentschädigungen und von Finanzhilfen zur
+Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10 der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19Kulturverordnung) vom 14. Oktober 2020 1). *
 
 3bis. … *
 § 13a * …
-
 1)
 
-6
+8
 
 SR 442.15
 
 961.212
 3ter. Entschädigungen im freiwilligen Schulsport *
 § 13b * Gewährung von Entschädigungen im freiwilligen Schulsport
-1
-Der Kanton richtet allen Leiterinnen und Leitern von bewilligten Schulsportkursen,
+1 Der Kanton richtet allen Leiterinnen und Leitern von bewilligten Schulsportkursen,
 die während respektive wegen der Coronavirus-Pandemie nicht vollumfänglich
 durchgeführt werden konnten, eine Entschädigung von pauschal Fr. 735.– pro Kurs
 mit 60-minütigen Lektionen beziehungsweise von pauschal Fr. 945.– pro Kurs mit
 90-minütigen Lektionen aus.
-2
-Die Auszahlungen der Entschädigungen erfolgen nach Abschluss des Angebots
-über den J+S-Schulcoach durch den Kanton.
+2 Die Auszahlungen der Entschädigungen erfolgen nach Abschluss des Angebots über
+den J+S-Schulcoach durch den Kanton.
 
 3quater. Solidarbürgschaften im Sport *
 § 13c * Solidarbürgschaften im Sport
-1
-Das BKS kann gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen
-im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) vom 4. November 2020 1)) Sicherheiten in Form von Solidarbürgschaften leisten.
+1 Das BKS kann gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen
+im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport)
+vom 4. November 2020 1)) Sicherheiten in Form von Solidarbürgschaften leisten.
 
 3quinquies. Beiträge an touristische Angebote mit einer
 Personenbeförderungskonzession *
 § 13d * Beiträge an touristische Angebote mit einer Personenbeförderungskonzession
-1
-Der Kanton richtet touristischen Angeboten mit einer Personenbeförderungskonzession auf Gesuch hin finanzielle Beiträge aus.
-2
-Finanzielle Beiträge des Kantons setzen voraus, dass
+1 Der Kanton richtet touristischen Angeboten mit einer Personenbeförderungskonzession auf Gesuch hin finanzielle Beiträge aus.
+2 Finanzielle Beiträge des Kantons setzen voraus, dass
 a)
 die COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis
 30. September 2020 nach Abzug aller Reserven den in den Geschäftsjahren
 2017–2019 erzielten Reingewinn des Unternehmens übersteigen und
 b)
-das Unternehmen für die Geschäftsjahre 2020 und 2021 keine Dividenden
-ausschüttet.
-3
-Der Kanton gewährt finanzielle Beiträge im Umfang der COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis 30. September 2020 unter Berücksichtigung der zumutbaren Kosteneinsparungen, der Kurzarbeitsentschädigungen,
-der anrechenbaren Reserven und eines angemessenen erwarteten Gewinns der
-nächsten Jahre.
-4
-Das DVI entscheidet über die Gesuche.
+das Unternehmen für die Geschäftsjahre 2020 und 2021 keine Dividenden ausschüttet.
+3 Der Kanton gewährt finanzielle Beiträge im Umfang der COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis 30. September 2020 unter Berücksichtigung der zumutbaren Kosteneinsparungen, der Kurzarbeitsentschädigungen, der
+anrechenbaren Reserven und eines angemessenen erwarteten Gewinns der nächsten
+Jahre.
+4 Das DVI entscheidet über die Gesuche.
+
 1)
 
 SR 415.022
 
-7
+9
 
 961.212
 4. Schlussbestimmungen
 § 14
 Inkrafttreten und Dauer
-1
-Diese Verordnung tritt am 20. April 2020 in Kraft. Sie gilt für die Dauer von längstens zwei Jahren ab Inkrafttreten. Sie kann nicht verlängert werden.
+1 Diese Verordnung tritt am 20. April 2020 in Kraft. Sie gilt für die Dauer von längstens zwei Jahren ab Inkrafttreten. Sie kann nicht verlängert werden.
 
 Aarau, 15. April 2020
 
@@ -332,10 +334,9 @@ Dieth
 Staatsschreiberin
 Trivigno
 
-8
+10
 
 961.212
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 06.05.2020
@@ -399,6 +400,9 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
 
 Inkrafttreten
 11.05.2020
@@ -462,6 +466,9 @@ Inkrafttreten
 01.12.2020
 01.12.2020
 01.12.2020
+24.12.2020
+24.12.2020
+24.12.2020
 
 Element
 § 1 Abs. 1, lit. d)
@@ -525,6 +532,9 @@ Titel 3quater.
 Titel 3quinquies.
 § 13d
 Anhang 01
+§ 1 Abs. 1, lit. d)
+§ 7a Abs. 1bis
+§ 7a Abs. 1ter
 
 Änderung
 geändert
@@ -588,6 +598,9 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2020/7-01
@@ -651,15 +664,15 @@ AGS Fundstelle
 2020/15-26
 2020/15-26
 2020/15-26
+2020/16-01
+2020/16-01
+2020/16-01
 
-9
+11
 
 961.212
 Beschluss
 23.12.2020
-23.12.2020
-23.12.2020
-23.12.2020
 20.01.2021
 20.01.2021
 20.01.2021
@@ -669,14 +682,29 @@ Beschluss
 20.01.2021
 20.01.2021
 20.01.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 
-10
+12
 
 Inkrafttreten
 24.12.2020
-24.12.2020
-24.12.2020
-24.12.2020
 14.01.2021
 14.01.2021
 14.01.2021
@@ -686,11 +714,26 @@ Inkrafttreten
 14.01.2021
 14.01.2021
 14.01.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
-§ 1 Abs. 1, lit. d)
-§ 7a Abs. 1bis
-§ 7a Abs. 1ter
 Titel 3.
 § 7a Abs. 1
 § 7a Abs. 1ter
@@ -701,15 +744,48 @@ Titel 3.
 § 8 Abs. 3
 § 9 Abs. 3
 § 11 Abs. 1
+§ 7a
+§ 7a Abs. 1
+§ 7a Abs. 1bis
+§ 7a Abs. 2
+§ 7a Abs. 3
+§ 7a Abs. 3bis
+§ 7a Abs. 6
+§ 7b Abs. 1
+§ 7b Abs. 3
+§ 7b Abs. 7
+§ 7b Abs. 7bis
+§ 7b Abs. 8
+§ 7c
+§ 7d
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 9 Abs. 3
+§ 11 Abs. 1
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -719,9 +795,6 @@ geändert
 
 AGS Fundstelle
 2020/16-01
-2020/16-01
-2020/16-01
-2020/16-01
 AGS 2021/01-01
 AGS 2021/01-01
 AGS 2021/01-01
@@ -731,9 +804,26 @@ AGS 2021/01-01
 AGS 2021/01-01
 AGS 2021/01-01
 AGS 2021/01-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
 
 961.212
-
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
@@ -773,30 +863,33 @@ Titel 2.3
 § 7 Abs. 3, lit. a)
 § 7 Abs. 5
 § 7a
+§ 7a
 § 7a Abs. 1
+§ 7a Abs. 1
+§ 7a Abs. 1bis
 § 7a Abs. 1bis
 § 7a Abs. 1ter
 § 7a Abs. 1ter
 § 7a Abs. 1quater
 § 7a Abs. 1quinquies
+§ 7a Abs. 2
+§ 7a Abs. 3
+§ 7a Abs. 3bis
+§ 7a Abs. 6
 § 7b
+§ 7b Abs. 1
+§ 7b Abs. 3
+§ 7b Abs. 7
+§ 7b Abs. 7bis
+§ 7b Abs. 8
+§ 7c
+§ 7d
+§ 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 1
 § 8 Abs. 3
 § 8 Abs. 3
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 3
-§ 9 Abs. 3
-§ 9 Abs. 4
-§ 10 Abs. 1
-§ 10 Abs. 2
-§ 10 Abs. 3
-§ 11 Abs. 1
-§ 11 Abs. 1
-Titel 3.
-Titel 3.
-§ 13
+§ 8 Abs. 3
 
 Beschluss
 16.12.2020
@@ -836,30 +929,33 @@ Beschluss
 06.05.2020
 23.09.2020
 16.12.2020
+24.03.2021
 20.01.2021
+24.03.2021
 23.12.2020
+24.03.2021
 23.12.2020
 20.01.2021
 20.01.2021
 20.01.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 20.01.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 16.12.2020
 20.01.2021
+24.03.2021
 16.12.2020
 20.01.2021
-16.12.2020
-16.12.2020
-16.12.2020
-20.01.2021
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-20.01.2021
-16.12.2020
-23.12.2020
-16.12.2020
+24.03.2021
 
 Inkrafttreten
 01.12.2020
@@ -899,30 +995,33 @@ Inkrafttreten
 11.05.2020
 30.09.2020
 01.12.2020
+01.04.2021
 14.01.2021
+01.04.2021
 24.12.2020
+01.04.2021
 24.12.2020
 14.01.2021
 14.01.2021
 14.01.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 14.01.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.12.2020
 14.01.2021
+01.04.2021
 01.12.2020
 14.01.2021
-01.12.2020
-01.12.2020
-01.12.2020
-14.01.2021
-01.12.2020
-01.12.2020
-01.12.2020
-01.12.2020
-01.12.2020
-14.01.2021
-01.12.2020
-24.12.2020
-01.12.2020
+01.04.2021
 
 Änderung
 geändert
@@ -962,15 +1061,196 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2020/7-01
+2020/15-26
+2020/16-01
+2020/7-01
+2020/9-14
+2020/15-26
+2020/9-14
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2020/7-01
+2020/7-01
+2020/7-01
+2020/7-01
+2020/9-14
+2020/15-26
+2020/15-26
+2020/7-01
+2020/15-26
+2020/15-26
+2020/9-14
+2020/13-01
+2020/15-26
+2020/7-01
+2020/15-26
+2020/7-01
+2020/13-01
+2020/15-26
+AGS 2021/03-01
+AGS 2021/01-01
+AGS 2021/03-01
+2020/16-01
+AGS 2021/03-01
+2020/16-01
+AGS 2021/01-01
+AGS 2021/01-01
+AGS 2021/01-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/01-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+AGS 2021/03-01
+2020/15-26
+AGS 2021/01-01
+AGS 2021/03-01
+2020/15-26
+AGS 2021/01-01
+AGS 2021/03-01
+
+13
+
+961.212
+Element
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 9 Abs. 3
+§ 9 Abs. 3
+§ 9 Abs. 4
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 11 Abs. 1
+§ 11 Abs. 1
+§ 11 Abs. 1
+Titel 3.
+Titel 3.
+§ 13
+§ 13 Abs. 1
+Titel 3bis.
+Titel 3bis.
+§ 13a
+§ 13a
+Titel 3ter.
+§ 13b
+Titel 3quater.
+§ 13c
+Titel 3quinquies.
+§ 13d
+Anhang 01
+Anhang 01
+
+14
+
+Beschluss
+16.12.2020
+16.12.2020
+16.12.2020
+20.01.2021
+24.03.2021
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+20.01.2021
+24.03.2021
+16.12.2020
+23.12.2020
+16.12.2020
+16.12.2020
+06.05.2020
+16.12.2020
+06.05.2020
+16.12.2020
+17.06.2020
+17.06.2020
+16.12.2020
+16.12.2020
+16.12.2020
+16.12.2020
+06.05.2020
+16.12.2020
+
+Inkrafttreten
+01.12.2020
+01.12.2020
+01.12.2020
+14.01.2021
+01.04.2021
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+14.01.2021
+01.04.2021
+01.12.2020
+24.12.2020
+01.12.2020
+01.12.2020
+11.05.2020
+01.12.2020
+11.05.2020
+01.12.2020
+22.06.2020
+22.06.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+11.05.2020
+01.12.2020
+
+Änderung
 geändert
 geändert
 geändert
@@ -986,121 +1266,6 @@ geändert
 geändert
 geändert
 Titel geändert
-
-AGS Fundstelle
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2020/7-01
-2020/15-26
-2020/16-01
-2020/7-01
-2020/9-14
-2020/15-26
-2020/9-14
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2020/7-01
-2020/7-01
-2020/7-01
-2020/7-01
-2020/9-14
-2020/15-26
-2020/15-26
-2020/7-01
-2020/15-26
-2020/15-26
-2020/9-14
-2020/13-01
-2020/15-26
-2020/7-01
-2020/15-26
-2020/7-01
-2020/13-01
-2020/15-26
-AGS 2021/01-01
-2020/16-01
-2020/16-01
-AGS 2021/01-01
-AGS 2021/01-01
-AGS 2021/01-01
-AGS 2021/01-01
-2020/15-26
-AGS 2021/01-01
-2020/15-26
-AGS 2021/01-01
-2020/15-26
-2020/15-26
-2020/15-26
-AGS 2021/01-01
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-2020/15-26
-AGS 2021/01-01
-2020/15-26
-2020/16-01
-2020/15-26
-
-11
-
-961.212
-Element
-§ 13 Abs. 1
-Titel 3bis.
-Titel 3bis.
-§ 13a
-§ 13a
-Titel 3ter.
-§ 13b
-Titel 3quater.
-§ 13c
-Titel 3quinquies.
-§ 13d
-Anhang 01
-Anhang 01
-
-12
-
-Beschluss
-16.12.2020
-06.05.2020
-16.12.2020
-06.05.2020
-16.12.2020
-17.06.2020
-17.06.2020
-16.12.2020
-16.12.2020
-16.12.2020
-16.12.2020
-06.05.2020
-16.12.2020
-
-Inkrafttreten
-01.12.2020
-11.05.2020
-01.12.2020
-11.05.2020
-01.12.2020
-22.06.2020
-22.06.2020
-01.12.2020
-01.12.2020
-01.12.2020
-01.12.2020
-11.05.2020
-01.12.2020
-
-Änderung
 geändert
 eingefügt
 aufgehoben
@@ -1116,6 +1281,21 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+2020/15-26
+2020/15-26
+2020/15-26
+AGS 2021/01-01
+AGS 2021/03-01
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+2020/15-26
+AGS 2021/01-01
+AGS 2021/03-01
+2020/15-26
+2020/16-01
+2020/15-26
 2020/15-26
 2020/7-01
 2020/15-26
