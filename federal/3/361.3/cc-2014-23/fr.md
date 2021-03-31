@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2019-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20190506/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20190506-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le traitement des données signalétiques biométriques
 
-du 6 décembre 2013 (Etat le 6 mai 2019)
+du 6 décembre 2013 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -25,7 +25,7 @@ arrête:
 
 ###### Art. 1 Objet et but
 
-<sup>1</sup> La présente ordonnance règle le traitement des données signalétiques biométriques par l’Office fédéral de la police (fedpol) et par le Secrétariat d’Etat aux migrations (SEM).[^2]
+<sup>1</sup> La présente ordonnance règle le traitement des données signalétiques biométriques par l’Office fédéral de la police (fedpol) et par le Secrétariat d’État aux migrations (SEM).[^2]
 
 <sup>2</sup> Le traitement des données signalétiques biométriques a pour but de permettre aux autorités fédérales et cantonales d’identifier des personnes vivantes ou décédées, d’identifier les traces relevées sur les lieux d’une infraction et d’établir des liens entre plusieurs infractions.
 
@@ -155,13 +155,13 @@ Des données pseudonymisées peuvent être traitées à des fins de planificatio
 La sécurité des données est garantie par:
 
 - a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^12];
-- b. l’ordonnance du 9 décembre 2011 sur l’informatique et la télécommunication dans l’administration fédérale[^13].
+- b.[^13] l’ordonnance du 27 mai 2020 sur les cyberrisques[^14].
 
 # Section 3 Traitement des données dans d’autres systèmes d’information
 
 ###### Art. 15
 
-<sup>1</sup> Le numéro de contrôle du processus, ainsi que les données personnelles correspondantes ou les données relatives au cas, sont traités dans IPAS ou dans le SYMIC.[^14]
+<sup>1</sup> Le numéro de contrôle du processus, ainsi que les données personnelles correspondantes ou les données relatives au cas, sont traités dans IPAS ou dans le SYMIC.[^15]
 
 <sup>2</sup> Le service chargé de la gestion d’AFIS relie le numéro de contrôle du processus aux autres données personnelles ou relatives à une trace contenues dans IPAS ou dans le SYMIC.
 
@@ -225,13 +225,13 @@ Le service chargé de la gestion d’AFIS efface les données signalétiques bio
 - d. un an après le non-lieu;
 - e. cinq ans après l’expiration du délai d’épreuve lorsqu’il s’agit d’une peine assortie du sursis ou du sursis partiel;
 - f. cinq ans après le paiement d’une amende ou d’une peine pécuniaire, après la cessation d’un travail d’intérêt général ou après l’exécution d’une peine de substitution;
-- g. cinq ans après une réprimande, la fin d’une prestation personnelle ou le paiement d’une amende au sens des art. 22 à 24 du droit pénal des mineurs du 20 juin 2003 (DPMin)[^15];
+- g. cinq ans après une réprimande, la fin d’une prestation personnelle ou le paiement d’une amende au sens des art. 22 à 24 du droit pénal des mineurs du 20 juin 2003 (DPMin)[^16];
 - h. cinq ans après l’expiration du délai d’épreuve en cas de sursis à l’exécution d’une amende, d’une prestation personnelle ou d’une privation de liberté au sens de l’art. 35 DPMin;
 - i. cinq ans après l’exécution d’une mesure de protection au sens des art. 12 à 14 DPMin;
 - j. dix ans après l’exécution d’une privation de liberté au sens de l’art. 25 DPMin;
 - k. dix ans après la cessation d’un placement au sens de l’art. 15 DPMin;
-- l.[^16] dix ans après la fin d’une interdiction d’exercer une activité au sens de l’art. 67 du code pénal, de l’art. 50 du code pénal militaire du 13 juin 1927 (CPM)[^17] ou de l’art. 16*a*, al. 1, DPMin;
-- m.[^18] dix ans après la fin d’une interdiction de contact ou d’une interdiction géographique au sens de l’art. 67*b* du code pénal, de l’art. 50*b* CPM ou de l’art. 16*a*, al. 2, DPMin.
+- l.[^17] dix ans après la fin d’une interdiction d’exercer une activité au sens de l’art. 67 du code pénal, de l’art. 50 du code pénal militaire du 13 juin 1927 (CPM)[^18] ou de l’art. 16*a*, al. 1, DPMin;
+- m.[^19] dix ans après la fin d’une interdiction de contact ou d’une interdiction géographique au sens de l’art. 67*b* du code pénal, de l’art. 50*b* CPM ou de l’art. 16*a*, al. 2, DPMin.
 
 <sup>2</sup> Dans les cas visés à l’al. 1, let. c et d, les données ne sont pas effacées lorsque l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.
 
@@ -242,7 +242,7 @@ Toutes les données qui n’ont pas été effacées en vertu de l’al. 1 sont e
 - a. 30 ans après la saisie signalétique;
 - b. en cas de matériel signalétique étranger, 30 ans après sa saisie dans IPAS.
 
-<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée, se voit appliquer une mesure thérapeutique ou a été expulsée au sens de l’art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^19] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^20], fedpol efface ses données 20 ans après la libération de la peine privative de liberté ou de l’internement, ou après la fin de la mesure thérapeutique en question ou de la durée d’expulsion.[^21]
+<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée, se voit appliquer une mesure thérapeutique ou a été expulsée au sens de l’art. 66*a* ou 66*a*<sup>bis</sup> du code pénal[^20] ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927[^21], fedpol efface ses données 20 ans après la libération de la peine privative de liberté ou de l’internement, ou après la fin de la mesure thérapeutique en question ou de la durée d’expulsion.[^22]
 
 ###### Art. 18 Détails de l’effacement
 
@@ -290,13 +290,13 @@ Les autorités suivantes avertissent le service chargé de la gestion d’AFIS l
 
 ###### Art. 23 Traitement des communications d’effacement
 
-Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^22]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
+Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^23]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
 
 # Section 6 Dispositions finales
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^23] est abrogée.
+L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^24] est abrogée.
 
 ###### Art. 25 Modification d’autres actes
 
@@ -320,7 +320,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^24]
+…[^25]
 
 [^1]: RS 311.0
 [^2]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
@@ -334,15 +334,16 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^10]: RS 152.1
 [^11]: RS 312.0
 [^12]: RS 235.11
-[^13]: RS 172.010.58
-[^14]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
-[^15]: RS 311.1
-[^16]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
-[^17]: RS 321.0
-[^18]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
-[^19]: RS 311.0
-[^20]: RS 321.0
-[^21]: Nouvelle teneur selon le ch. I 12 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^22]: RS 361.2
-[^23]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
-[^24]: Les mod. peuvent être consultées au RO 2014 163.
+[^13]: Nouvelle teneur selon l’annexe ch. 20 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^14]: RS 120.73
+[^15]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
+[^16]: RS 311.1
+[^17]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
+[^18]: RS 321.0
+[^19]: Introduite par le ch. I de l’O du 28 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4479).
+[^20]: RS 311.0
+[^21]: RS 321.0
+[^22]: Nouvelle teneur selon le ch. I 12 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^23]: RS 361.2
+[^24]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
+[^25]: Les mod. peuvent être consultées au RO 2014 163.
