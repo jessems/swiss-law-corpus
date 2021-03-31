@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2851/show_as_json"
+version: "2021-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2970/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.01.2021)
+Vom 04.01.2000 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -58,13 +58,13 @@ beschliesst:
 
 ###### § 5 \* Gleitzeitmodell
 
-<sup>1</sup> Die tägliche Arbeitszeit kann von den Mitarbeiterinnen und Mitarbeitern unter Berücksichtigung der betrieblichen Anforderungen zwischen 06.00 Uhr und 20.00 Uhr erbracht werden.
+<sup>1</sup> Die tägliche Arbeitszeit kann von den Mitarbeiterinnen und Mitarbeitern unter Berücksichtigung der betrieblichen Anforderungen zwischen 06.00 Uhr und 00.00 Uhr erbracht werden, wobei kein Anspruch auf Nachtzulagen entsteht. \*
 
 <sup>2</sup> Grundsätzlich sind Ansprechzeiten von 08.00 Uhr bis 12.00 Uhr und von 13.30 Uhr bis 17.00 Uhr zu gewährleisten.
 
 <sup>3</sup> Aufgrund betrieblicher Anforderungen können andere Ansprechzeiten oder einzelne feste Arbeitseinsätze angeordnet werden.
 
-<sup>4</sup> Für die Ausübung bestimmter Funktionen kann die Anstellungsbehörde das Arbeitsende gemäss Abs. 1 auf 22.00 Uhr verschieben, wobei aber kein Anspruch auf eine Nachtzulage entsteht.
+<sup>4</sup> … \*
 
 ###### § 6 \* Telearbeit
 
@@ -128,7 +128,7 @@ beschliesst:
 
 <sup>2</sup> Die wöchentliche Arbeitszeit wird in der Regel von Montag bis Freitag erbracht.
 
-<sup>3</sup> Mitarbeiterinnen und Mitarbeiter, die im Gleitzeitmodell beschäftigt sind, können ihre Arbeit auch an Samstagen erbringen, sofern es die betrieblichen Anforderungen zulassen. Nicht angeordnete Samstagsarbeit berechtigt nicht zu Zulagen. \*
+<sup>3</sup> Mitarbeiterinnen und Mitarbeiter, die im Gleitzeitmodell beschäftigt sind, können ihre Arbeit auch an Samstagen sowie, in Absprache mit der bzw. dem Vorgesetzten, an Sonntagen und Feiertagen erbringen, sofern es die betrieblichen Anforderungen zulassen. Nicht angeordnete Samstags-, Sonntags- und Feiertagsarbeit berechtigt nicht zu Zulagen. \*
 
 <sup>4</sup> In Organisationseinheiten mit notwendiger Betriebsbereitschaft an Samstagen, Sonntagen und gesetzlichen Feiertagen gelten auch diese als Arbeitstage.
 
@@ -269,9 +269,10 @@ beschliesst:
 
 <sup>1</sup> Auf dem Zeiterfassungsbogen oder mittels Zeiterfassungsgerät sind folgende Eintragungen vorzunehmen:
 
-- a. Arbeitsbeginn jeweils am Vormittag und am Nachmittag;
-- b. Arbeitsende jeweils am Vormittag und am Nachmittag;
-- c. jede an die Sollarbeitszeit anzurechnende Abwesenheit mit Begründung.
+- a. \* Arbeitsbeginn;
+- b. \* Arbeitsende;
+- c. \* jede an die Sollarbeitszeit anzurechnende Abwesenheit mit Begründung;
+- d. \* jede unbezahlte Pause.
 
 <sup>2</sup> Im Zeiterfassungsbogen erfolgt die Eintragung in Zehntelstunden. Bei der elektronischen Erfassung werden Minuten erfasst.
 
@@ -519,6 +520,13 @@ GS 33.1033
 | 10.11.2020 | 01.01.2021 | § 39a Abs. 1 | geändert | GS 2020.087 |
 | 08.12.2020 | 01.12.2020 | § 7 Abs. 4<sup>bis</sup> | eingefügt | GS 2020.108 |
 | 08.12.2020 | 01.12.2020 | § 7c Abs. 3 | aufgehoben | GS 2020.108 |
+| 08.12.2020 | 01.04.2021 | § 5 Abs. 1 | geändert | GS 2021.034 |
+| 08.12.2020 | 01.04.2021 | § 5 Abs. 4 | aufgehoben | GS 2021.034 |
+| 08.12.2020 | 01.04.2021 | § 8 Abs. 3 | geändert | GS 2021.034 |
+| 08.12.2020 | 01.04.2021 | § 23 Abs. 1, Bst. a. | geändert | GS 2021.034 |
+| 08.12.2020 | 01.04.2021 | § 23 Abs. 1, Bst. b. | geändert | GS 2021.034 |
+| 08.12.2020 | 01.04.2021 | § 23 Abs. 1, Bst. c. | geändert | GS 2021.034 |
+| 08.12.2020 | 01.04.2021 | § 23 Abs. 1, Bst. d. | eingefügt | GS 2021.034 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -532,6 +540,8 @@ GS 33.1033
 | § 3 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 4 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 5 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
+| § 5 Abs. 1 | 08.12.2020 | 01.04.2021 | geändert | GS 2021.034 |
+| § 5 Abs. 4 | 08.12.2020 | 01.04.2021 | aufgehoben | GS 2021.034 |
 | § 6 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 6a | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 7 | 25.10.2011 | 01.01.2012 | totalrevidiert | GS 37.664 |
@@ -548,6 +558,7 @@ GS 33.1033
 | § 7c | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
 | § 7c Abs. 3 | 08.12.2020 | 01.12.2020 | aufgehoben | GS 2020.108 |
 | § 8 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 8 Abs. 3 | 08.12.2020 | 01.04.2021 | geändert | GS 2021.034 |
 | § 9 Abs. 1 | 10.07.2001 | 01.01.2002 | geändert | GS 34.228 |
 | § 9 Abs. 3 | 18.09.2012 | 01.01.2013 | eingefügt | GS 37.1039 |
 | § 10 Abs. 4 | 03.04.2007 | 01.01.2007 | eingefügt | GS 36.94 |
@@ -570,6 +581,10 @@ GS 33.1033
 | § 19 | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 21 Abs. 1 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 22 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 23 Abs. 1, Bst. a. | 08.12.2020 | 01.04.2021 | geändert | GS 2021.034 |
+| § 23 Abs. 1, Bst. b. | 08.12.2020 | 01.04.2021 | geändert | GS 2021.034 |
+| § 23 Abs. 1, Bst. c. | 08.12.2020 | 01.04.2021 | geändert | GS 2021.034 |
+| § 23 Abs. 1, Bst. d. | 08.12.2020 | 01.04.2021 | eingefügt | GS 2021.034 |
 | § 25 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
 | § 25 Abs. 1 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
 | § 25 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
