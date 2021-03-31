@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/117331/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200808/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 426.111
 
 Naturschutzverordnung (NSchV)
-vom 10.11.1993 (Stand 01.07.2018)
+vom 10.11.1993 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 62 des Naturschutzgesetzes vom 15. September 1992 1) und
@@ -166,7 +166,7 @@ Regeln über die Rechtsnachfolge.
 Art. 8
 Mitwirkung der Betroffenen
 1
-Die ANF sorgt dafür, dass die betroffenen Grundeigentümer und -eigentümerinnen, Bewirtschafterinnen und Bewirtschafter, weitere in ihren Rechten betroffene Personen, Vereinigungen oder Körperschaften sowie Gemeinden über beabsichtigte Unterschutzstellungen frühzeitig informiert werden und schon bei
+Die ANF sorgt dafür, dass die betroffenen Grundeigentümerinnen und -eigentümer, Bewirtschafterinnen und Bewirtschafter, weitere in ihren Rechten betroffene Personen, Vereinigungen oder Körperschaften sowie Gemeinden über beabsichtigte Unterschutzstellungen frühzeitig informiert werden und schon bei
 der Planung mitwirken können. *
 2
 
@@ -183,7 +183,8 @@ c
 an besonderen Orientierungsversammlungen diese Unterlagen zur Diskussion gestellt werden.
 3
 Im Rahmen der Mitwirkung können Einwendungen erhoben und Anregungen
-unterbreitet werden. Sie sind der Volkswirtschaftsdirektion in Form des Gesprächs-, des Versammlungsprotokolls oder eines zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen. Die Gesprächsprotokolle sind nicht öffentlich. *
+unterbreitet werden. Sie sind der Wirtschafts-, Energie- und Umweltdirektion in
+Form des Gesprächs-, des Versammlungsprotokolls oder eines zusammenfassenden Mitwirkungsberichtes zur Kenntnis zu bringen. Die Gesprächsprotokolle sind nicht öffentlich. *
 
 426.111
 
@@ -226,8 +227,9 @@ die verlangten Unterlagen zur Verfügung. *
 Art. 11
 Artenschutzzonen
 1
-Zusätzlich zu den Naturschutzgebieten kann die Volkswirtschaftsdirektion für
-bestimmte Zonen besondere Vorschriften zum Schutze von Tier- und Pflanzenarten verfügen.
+Zusätzlich zu den Naturschutzgebieten kann die Wirtschafts-, Energie- und
+Umweltdirektion für bestimmte Zonen besondere Vorschriften zum Schutze von
+Tier- und Pflanzenarten verfügen. *
 2
 
 Vorbehalten bleiben die besonderen Bestimmungen der Gesetzgebung über
@@ -411,9 +413,9 @@ Inhalt des Schutzes
 1
 Es ist verboten, geschützte Tiere absichtlich
 a
-b
+b*
 c
-d
+d*
 
 zu fangen, zu verletzen oder zu töten;
 ihre Eier, Larven, Puppen sowie ihre Nester zu beschädigen oder wegzunehmen;
@@ -562,14 +564,14 @@ Gebieten und Objekten von lokaler Bedeutung nebst Musterinventaren Anleitungen f
 Art. 35
 Fachkommission Biodiversität *
 1
-Die Volkswirtschaftsdirektion wählt für eine Amtsdauer von vier Jahren eine
-Fachkommission Biodiversität mit höchstens elf Mitgliedern und bezeichnet die
-Präsidentin oder den Präsidenten. Die Kommission besteht aus verwaltungsexternen Fachleuten, die sich mit Fragen der Biodiversität befassen. *
+Die Wirtschafts-, Energie- und Umweltdirektion wählt für eine Amtsdauer von
+vier Jahren eine Fachkommission Biodiversität mit höchstens elf Mitgliedern
+und bezeichnet die Präsidentin oder den Präsidenten. Die Kommission besteht
+aus verwaltungsexternen Fachleuten, die sich mit Fragen der Biodiversität befassen. *
 1a
 
-Die Volkswirtschaftsdirektion gewährt dem Bernjurassischen Rat und dem
-Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
-Biel das Recht, vorgängig eine Kandidatin oder einen Kandidaten vorzuschlagen. *
+Die Wirtschafts-, Energie- und Umweltdirektion gewährt dem Bernjurassischen Rat und dem Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel das Recht, vorgängig eine Kandidatin oder einen
+Kandidaten vorzuschlagen. *
 2
 
 Die Fachkommission Biodiversität nimmt aus fachlicher Sicht zuhanden des
@@ -890,6 +892,13 @@ Beschluss
 11.11.2015
 11.11.2015
 23.05.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 14
 Inkrafttreten
@@ -905,6 +914,13 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.07.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Titel 3.4
@@ -918,6 +934,13 @@ Art. 35 Abs. 5
 Art. 36a
 Anhang 1
 Anhang 2
+Art. 35 Abs. 1a
+Art. 8 Abs. 1
+Art. 8 Abs. 3
+Art. 11 Abs. 1
+Art. 26 Abs. 1, b
+Art. 26 Abs. 1, d
+Art. 35 Abs. 1
 Art. 35 Abs. 1a
 
 Änderung
@@ -933,6 +956,13 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 15-97
@@ -947,6 +977,13 @@ BAG-Fundstelle
 15-97
 15-97
 18-043
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 15
 
@@ -960,6 +997,8 @@ Art. 2 Abs. 1, c
 Art. 5 Abs. 1
 Art. 6 Abs. 2
 Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 3
 Art. 8 Abs. 3
 Art. 9
 Art. 9 Abs. 1
@@ -968,6 +1007,7 @@ Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 10 Abs. 1
 Art. 10 Abs. 2
+Art. 11 Abs. 1
 Art. 13 Abs. 3
 Art. 15 Abs. 1
 Titel 3
@@ -983,6 +1023,8 @@ Art. 24 Abs. 1
 Art. 24 Abs. 3
 Art. 24 Abs. 3
 Art. 25 Abs. 1
+Art. 26 Abs. 1, b
+Art. 26 Abs. 1, d
 Art. 27 Abs. 1
 Art. 27 Abs. 3
 Art. 27 Abs. 4
@@ -991,11 +1033,6 @@ Art. 29a
 Art. 30 Abs. 1, a
 Art. 32 Abs. 3
 Art. 33 Abs. 1
-Art. 33 Abs. 1
-Art. 33 Abs. 1
-Art. 33 Abs. 1
-Art. 34 Abs. 1
-Art. 35
 
 Beschluss
 10.11.1993
@@ -1004,7 +1041,9 @@ Beschluss
 06.06.2012
 06.06.2012
 06.06.2012
+17.02.2021
 29.10.2008
+17.02.2021
 24.01.1996
 24.01.1996
 24.01.1996
@@ -1012,6 +1051,7 @@ Beschluss
 11.11.2015
 06.06.2012
 06.06.2012
+17.02.2021
 06.06.2012
 24.01.1996
 11.11.2015
@@ -1027,6 +1067,8 @@ Beschluss
 24.01.1996
 06.06.2012
 11.11.2015
+17.02.2021
+17.02.2021
 06.06.2012
 06.06.2012
 11.11.2015
@@ -1035,11 +1077,6 @@ Beschluss
 26.02.2003
 06.06.2012
 11.12.1996
-29.10.1997
-22.11.2003
-06.06.2012
-06.06.2012
-11.11.2015
 
 Inkrafttreten
 01.01.1994
@@ -1048,7 +1085,9 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.07.2012
+01.04.2021
 01.01.2009
+01.04.2021
 01.04.1996
 01.04.1996
 01.04.1996
@@ -1056,6 +1095,7 @@ Inkrafttreten
 01.01.2016
 01.07.2012
 01.07.2012
+01.04.2021
 01.07.2012
 01.04.1996
 01.01.2016
@@ -1071,6 +1111,8 @@ Inkrafttreten
 01.04.1996
 01.07.2012
 01.01.2016
+01.04.2021
+01.04.2021
 01.07.2012
 01.07.2012
 01.01.2016
@@ -1079,11 +1121,6 @@ Inkrafttreten
 01.05.2003
 01.07.2012
 01.01.1998
-01.01.1998
-01.01.2004
-01.07.2012
-01.07.2012
-01.01.2016
 
 Änderung
 Erstfassung
@@ -1093,9 +1130,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1118,16 +1158,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 
 BAG-Fundstelle
 1993 d 653 | f 684
@@ -1136,7 +1173,9 @@ BAG-Fundstelle
 12-50
 12-50
 12-50
+21-016
 08-122
+21-016
 96-23
 96-23
 96-23
@@ -1144,6 +1183,7 @@ BAG-Fundstelle
 15-97
 12-50
 12-50
+21-016
 12-50
 96-23
 15-97
@@ -1159,6 +1199,8 @@ BAG-Fundstelle
 96-23
 12-50
 15-97
+21-016
+21-016
 12-50
 12-50
 15-97
@@ -1167,15 +1209,17 @@ BAG-Fundstelle
 03-29
 12-50
 97-11
-97-94
-03-97
-12-50
-12-50
-15-97
 
 426.111
 Element
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 34 Abs. 1
+Art. 35
 Art. 35 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 1a
 Art. 35 Abs. 1a
 Art. 35 Abs. 2
 Art. 35 Abs. 3
@@ -1190,8 +1234,15 @@ Anhang 2
 
 16
 Beschluss
+29.10.1997
+22.11.2003
+06.06.2012
+06.06.2012
 11.11.2015
+11.11.2015
+17.02.2021
 23.05.2018
+17.02.2021
 11.11.2015
 06.06.2012
 11.11.2015
@@ -1204,8 +1255,15 @@ Beschluss
 11.11.2015
 
 Inkrafttreten
+01.01.1998
+01.01.2004
+01.07.2012
+01.07.2012
 01.01.2016
+01.01.2016
+01.04.2021
 01.07.2018
+01.04.2021
 01.01.2016
 01.07.2012
 01.01.2016
@@ -1219,7 +1277,14 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1232,8 +1297,15 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+97-94
+03-97
+12-50
+12-50
 15-97
+15-97
+21-016
 18-043
+21-016
 15-97
 12-50
 15-97
