@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "916.125.1"
 title: "RÈGLEMENT sur la limitation de la production et le contrôle officiel de la vendange"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/200737/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/246981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21824"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2016 jusqu'au 31.03.2021 (Actuelle)
-Document généré le : 29.03.2021
+Entrée en vigueur dès le 01.04.2021 (Actuelle)
+Document généré le : 11.10.2024
 
 RÈGLEMENT
 916.125.1
@@ -19,22 +19,20 @@ vendange
 (RLPV)
 du 16 juillet 1993
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale sur l'agriculture du 3 octobre 1951 [A]
-vu l'ordonnance fédérale sur la viticulture et le placement des produits viticoles (statut du vin)
-du 23 décembre 1971 [B]
-vu la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers
-objets usuels [C] et son ordonnance d'exécution du 26 mai 1936 [D]
-vu l'arrêté fédéral sur la viticulture du 19 juin 1992 (AFVIT)
+vu la loi fédérale sur l'agriculture du 29 avril 1998 [A]
+vu l'ordonnance fédérale sur la viticulture et l'importation du vin du 14 novembre 2017 [B]
+vu la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels [C] et son
+ordonnance d'exécution du 16 décembre 2016 [D]
 vu la loi du 21 novembre 1973 sur la viticulture [E]
-vu les préavis du Département de l'agriculture, de l'industrie et du commerce [F] , et du
-Département de l'intérieur et de la santé publique
+vu les préavis du Département de l'économie de l'innovation et du sport
 arrête
 [A] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
-[B] Ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
-[C] Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
-[D] Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
+[B]
+
+Ordonnance fédérale du 14.11.2007 sur la viticulture et l’importation de vin (RS 916.140)
+[C] Loi fédérale du 20.06.2014 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[D] Ordonnance du 16.12.2016 sur les denrées alimentaires et les objets usuels (RS 817.02)
 [E] Loi du 21.11.1973 sur la viticulture (BLV 916.125)
-[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
 Titre I
 
@@ -46,14 +44,43 @@ Registre cantonal des vignes
 
 Art. 1
 
-Définition
+Définitions 10
 
-1 Le registre cantonal des vignes donne l'état des parcelles viticoles de chaque propriétaire.
-2 Il est établi par commune de situation et comprend un récapitulatif pour l'ensemble du canton.
+1 Le registre des vignes décrit les particularités des surfaces plantées en vigne ou en cours de
+
+reconstitution, sises sur le territoire du canton de Vaud. Il est mis à jour annuellement.
+
+2 Il est basé sur des géodonnées (LGéo)[F] saisies, mises à jour et gérées selon le droit fédéral et
+
+cantonal en la matière.
+10
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
 
 1
 
-3 Il détermine l'attribution des quotas individuels de production (acquits).
+3 Il détermine l'attribution des quotas individuels de production (acquits) à l'exploitant, quel que soit
+
+son statut (propriétaire, fermier, vigneron-tâcheron, bénéficiaire d'un contrat de métayage ou de prêt à
+usage notamment).
+4 La notion d'exploitant est définie par l'ordonnance fédérale sur la terminologie agricole et la
+
+reconnaissance des formes d'exploitation (OTerm)[G].
+
+5 Conformément à l'OTerm[G], les termes exploitant et producteur sont synonymes.
+6 Les droits de production relatifs aux parcelles qui ne font pas partie d'une exploitation reconnue au
+
+sens de l'OTerm[G] sont attribués à la personne qui exploite à ses risques et périls.
+
+7 Pour tout ou partie d'une même parcelle viticole, le service en charge de la viticulture (ci-après: le
+
+service)[H] ne reconnaît qu'un seul ayant-droit.
+
+[F] Loi fédérale du 05.10.2007 sur la géoinformation (RS 510.62)
+[G] Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes
+
+d'exploitation, RS 910.91
+[H] Voir l'organigramme de l'Etat de Vaud
 
 Art. 2
 
@@ -104,14 +131,13 @@ f.
 
 celles qui sont décrites sous lettres a) à d) et plantées en jeunes vignes encore improductives.
 
+2
+
 Art. 3
 
-Contenu 6, 7
+Contenu 6, 7, 10
 
-1 Au regard de chaque parcelle, le registre cantonal des vignes indique :
-
-6
-7
+1 Au regard de chaque parcelle, le registre des vignes indique notamment :
 
 a.
 
@@ -119,100 +145,129 @@ la commune de situation ;
 
 b.
 
-les nom, prénom(s) et adresse du propriétaire et, le cas échéant, ceux du locataire ou du fermier ;
+le nom de l'exploitant et ses coordonnées ;
 
 c.
 
-le numéro de référence ;
+le numéro de la parcelle cadastrale ;
 
 d.
 
-les indications cadastrales (folio, numéro, nom local) ;
+les termes viticoles spécifiques liés à une dénomination cadastrale identifiée s'il en est fait usage ;
 
 e.
 
-le ou les lieux de production et mention au sens du règlement du 27 mai 2009 sur les vins vaudois [G]
-. L'article 13 du présent règlement définit les conditions auxquelles plusieurs classes de vins
-peuvent être produites sur une même parcelle;
+la région et le lieu de production ;
 
 f.
 
-la surface totale viticole cadastrée, exprimée en mètres carrés ;
+la surface en m2 cultivée en vigne ou en reconstitution ;
 
 g.
 
-la surface occupée par cépage, exprimée en mètres carrés ;
-
-Modifié par le règlement du 25.04.2007 entré en vigueur le 01.05.2007
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-
-2
+la densité de plantation en pieds/hectare ;
 
 h.
 
-la désignation du ou des cépage(s).
+le nom du cépage ;
 
-2 Chaque propriétaire ou son représentant doit attester de l'exactitude des déclarations.
+i.
 
-[G] Règlement du 27.05.2009 sur les vins vaudois (BLV 916.125.2)
+les noms des clones de cépage et du porte-greffe ;
+
+j.
+
+l'année de plantation ou d'arrachage ;
+
+k.
+
+la couverture du sol ;
+
+l.
+
+la technique d'entretien sous le rang ;
+
+m.
+
+le système de conduite de la vigne ;
+
+n.
+
+l'origine des plants.
+
+2 Chaque exploitant doit attester de l'exactitude des déclarations.
 
 Art. 4
 
-Obligations des propriétaires 9
+Obligation des exploitants 9, 10
 
-1 Par l'intermédiaire des communes, les propriétaires de biens-fonds viticoles doivent annoncer au
+1 Les exploitants de biens-fonds viticoles doivent enregistrer et valider ces données dans l'application
 
-service en charge de la viticulture au fur et à mesure, mais le 31 mai de chaque année au plus tard,
-toutes les données qui modifient l'état de leurs parcelles, notamment les changements qui
-interviennent dans l'encépagement.
+informatique mise à sa disposition par le service au plus tard le 15 mai de chaque année.
+
+2 Seules les surfaces annoncées de façon exacte, complète et conforme à la situation de fait et au droit
+
+dans ce délai donnent droit à la délivrance d'un acquit.
 
 Art. 5
 
-Tâches des communes 9
+... 9, 10
 
-1 Les communes ont pour tâches :
-
--
-
-de réceptionner toutes les données relatives à la tenue à jour du registre cantonal des vignes ;
+1 ...
 
 -
 
-d'en contrôler et attester l'exactitude ;
+...
 
 -
 
-de les transmettre au service en charge de la viticulture au fur et à mesure de leur arrivée, mais au
-plus tard pour le 31 mai de chaque année.
+...
+
+-
+
+...
+
+Modifié par le règlement du 25.04.2007 entré en vigueur le 01.05.2007
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+9
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+6
+7
+
+3
 
 Art. 6
 
-Tâches du canton 9
+Tâches du canton 9, 10
 
-1 Le service en charge de la viticulture :
+1 Le service peut en tout temps procéder au contrôle de l'exactitude des renseignements fournis et
+
+exiger de l'exploitant, à cet effet, toute pièce justificative.
+-
+
+...
 
 -
 
-tient à jour le registre cantonal des vignes ;
-
--
-
-renseigne les communes et leur fournit tous documents utiles à la tenue du registre cantonal des
-vignes.
+...
 
 Art. 7
 
-Contestations 9
+Réclamations 9, 10
 
-1 Les contestations doivent être adressées, avec les pièces utiles, à l'autorité communale.
-2 Les communes les transmettent au service en charge de la viticulture , avec leur préavis, dans un
+1 Les réclamations sont adressées, dans les trente jours dès la notification de la décision attaquée, au
 
-délai de quinze jours à compter de la date de réception.
+service avec les pièces utiles.
+2 ...
 
-3 Les décisions du service en charge de la viticulture peuvent faire l'objet d'un recours dans un délai de
+3 Les décisions du service peuvent faire l'objet d'un recours dans un délai de trente jours dès leur
 
-dix jours dès leur notification, auprès du chef du Département de l'agriculture, de l'industrie et du
-commerce . Celui-ci statue définitivement.
+notification, auprès du chef du département en charge de la viticulture (ci-après: le département)[H].
+4 Pour le surplus, la loi du 28 octobre 2008 sur la procédure administrative[I] s'applique.
+
+[H] Voir l'organigramme de l'Etat de Vaud
+[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 8
 
@@ -222,23 +277,16 @@ Office des vins vaudois
 
 nécessaire à la perception de la taxe à la surface.
 
-9
-
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-
-3
-
 Chapitre II
 Art. 9
 
 Acquit
 
-Définition
+Définition 10
 
-1 Document officiel, établi par le canton sur la base des données du registre cantonal des vignes,
+1 Document officiel, établi par le canton sur la base des données du registre des vignes, l'acquit fixe les
 
-l'acquit fixe les droits maxima d'encavage de l'encaveur ou de livraison du producteur, séparément pour
-les cépages blancs et rouges.
+droits maxima d'encavage de l'encaveur ou de livraison du producteur, séparément par cépage.
 
 Art. 10
 
@@ -254,9 +302,19 @@ b.
 
 acquits partiels résultant de la division de l'acquit initial.
 
+9
+10
+1
+
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+
+4
+
 Art. 11
 
-Contenu 1, 7
+Contenu 1, 7, 10
 
 1 Les acquits énoncent notamment :
 
@@ -264,17 +322,14 @@ a.
 
 b.
 
-1
-7
-
 Acquit initial
 1.
 
-numéro de référence (identique à celui du registre cantonal des vignes) ;
+numéro de référence ;
 
 2.
 
-nom, prénom(s) et adresse du propriétaire et, le cas échéant, de son représentant ;
+nom, prénom(s) et adresse de l'exploitant ;
 
 3.
 
@@ -282,7 +337,7 @@ année ;
 
 4.
 
-district et commune ;
+commune
 
 5.
 
@@ -294,11 +349,11 @@ surface en m2;
 
 7.
 
-droit de production ou d'encavage, exprimé en litres, par classe ;
+droit de production ou d'encavage, exprimé en kilos, par classe ;
 
 8.
 
-signature de l'ayant droit.
+...
 
 Acquit partiel
 1.
@@ -307,24 +362,19 @@ les éléments de l'acquit initial ;
 
 2.
 
-raison sociale de la cave de destination de la vendange ;
+...
 
 3.
 
 numéro de division.
 
-Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-
-4
-
 Art. 12
 
-Droits de production 1, 7
+Droits de production 1, 7, 10
 
-1 Les droits de production sont attribués au propriétaire sur la base de l'ensemble de ses parcelles au
+1 Les droits de production sont attribués à l'exploitant sur la base de l'ensemble des parcelles
 
-sens de l'article 2, par cépages (blanc et rouge) et par lieu de production et mention.
+exploitées au sens de l'article 2, par cépages et par lieu de production et mention.
 2 Ils sont intransmissibles.
 
 3 En la matière, seules peuvent intervenir des compensations entre parcelles complantées du
@@ -333,64 +383,65 @@ même cépage et bénéficiant des mêmes lieu de production et mention.
 
 Art. 13
 
-Obligations des propriétaires 1, 6, 7, 8
+Obligations des exploitants 1, 6, 7, 8, 10
 
-1 Sur chaque acquit initial ou partiel doit être indiquée clairement la classe unique choisie par l'ayant
+1 Chaque acquit initial ou partiel peut être attribué à la classe unique choisie par l'ayant droit à laquelle
 
-droit à laquelle est affectée la surface figurant sur l'acquit concerné.
+est affectée la surface figurant sur l'acquit concerné.
 
 2 Lorsque de la vendange destinée à l'élaboration de vins de classes AOC et vin de pays est
 
 simultanément produite sur une seule et même parcelle cadastrale, le périmètre de la fraction de cette
 parcelle réservée à la production de vin de pays doit être clairement balisé.
+
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+6
+Modifié par le règlement du 25.04.2007 entré en vigueur le 01.05.2007
+8
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+1
+7
+
+5
+
 3 Chaque parcelle concernée par les dispositions de l'alinéa 2 du présent article doit être balisée et
 
-déclarée par les propriétaires ou exploitants au service en charge de la viticulture
-jusqu'au 10 septembre de chaque année.
+déclarée par les exploitants au service jusqu'au 31 juillet de chaque année.
 
 Art. 14
-1 L'acquit justifiant les apports de vendange doit accompagner chaque livraison de vendange et chaque
 
-encavage.
+10
+
+1 L'acquit correspondant doit être attribué à l'encaveur concerné au plus tard au moment de chaque
+
+livraison de vendange.
 
 2 Il en va de même des récoltes livrées hors du canton.
 
 Art. 15
 
-Tâches des communes 9
+... 9, 10
 
-1 Les communes ont pour tâches :
-
--
-
-d'établir les acquits partiels et de les remettre aux propriétaires ;
+1 ...
 
 -
 
-de transmettre au service en charge de la viticulture , en fin de vendanges, les acquits initiaux et
-copies des acquits partiels y relatifs.
+...
+
+-
+
+...
 
 Art. 16
 
-Tâches du canton 1, 9
+Tâches du canton 1, 9, 10
 
-1 Le service en charge de la viticulture établit les acquits initiaux et les adresse aux ayants droit
+1 Le service établit, sur la base des indications figurant dans le registre des vignes, les acquits de
 
-jusqu'au 1er septembre de chaque année.
-
-1
-7
-6
-8
-9
-
-Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 25.04.2007 entré en vigueur le 01.05.2007
-Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-
-5
+chaque exploitant, jusqu'au 1er septembre. L'acquit comprend au minimum les informations fixées par
+l'ordonnance fédérale sur la viticulture et l'importation de vin.
 
 Art. 17
 
@@ -401,7 +452,7 @@ Art. 18
 
 Modalités de limitation de la production
 
-Compétences 4, 5, 7
+Compétences 4, 5, 7, 10
 
 1 La limitation de la production est définie comme il suit :
 
@@ -409,29 +460,46 @@ a.
 
 b.
 
+10
+9
+1
+7
+4
+5
+
 Classe AOC
 -
 
 La production de raisins destinés à l'élaboration de vins de la classe AOC est limitée à l'unité
-de surface. Elle ne peut être supérieure à 1,12 l/m 2pour les raisins blancs et à 0,96 l/m 2pour
+de surface. Elle ne peut être supérieure à 1,4 kg/m2 pour les raisins blancs et à 1,2 kg/m2 pour
 les raisins rouges.
 
 -
 
-Après avoir entendu la Communauté interprofessionnelle du vin vaudois, le Département de
-l'économie fixe les quantités de production maximales, qui peuvent être différenciées selon les
-régions, les lieux de production et mentions
+Après avoir entendu la Communauté interprofessionnelle du vin vaudois, le département fixe
+les quantités de production maximales, qui peuvent être différenciées selon les régions, les
+lieux de production et mentions.
 
 Autres classes
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+Modifié par le règlement du 16.06.2000 entré en vigueur le 16.06.2000
+Modifié par le règlement du 18.06.2001 entré en vigueur le 18.06.2001
+
+6
+
 -
 
-Après consultation de la Communauté interprofessionnelle du vin vaudois, le Département de
-l'économie peut limiter les quantités de production maximales des vins de pays avec
-dénomination traditionnelle propre.
+Après consultation de la Communauté interprofessionnelle du vin vaudois, le département
+peut limiter les quantités de production maximales des vins de pays avec dénomination
+traditionnelle propre.
 
-2 Pour la région du Vully, la limitation de la production est définie chaque année par le Département de
+2 Pour la région du Vully, la limitation de la production est définie chaque année par le département,
 
-l'économie, pour correspondre à celle applicable au Vully fribourgeois.
+pour correspondre à celle applicable au Vully fribourgeois.
 
 Art. 19
 
@@ -443,18 +511,11 @@ classe ne peuvent en aucun cas être cumulées.
 
 Art. 20
 
-Déclassement d'office 1, 7
+Déclassement d'office 1, 7, 10
 
 1 Le dépassement des quantités maximales entraîne d'office le déclassement, avec les conséquences
 
 suivantes :
-
-1
-7
-4
-5
-2
-
 -
 
 Lorsque les quantités récoltées dépassent les quantités maximales uniquement fixées selon
@@ -464,28 +525,181 @@ l'article 18, pour la classe AOC, l'ensemble de la production est déclassée en
 
 Lorsque les quantités récoltées dépassent les quantités maximales de la classe vin de pays avec
 dénomination traditionnelle propre fixées selon l'article 18, l'ensemble de la production est déclassé
-en vin de table pour autant qu'il n'en dépasse pas les quantités maximales fixées.
-
-Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 16.06.2000 entré en vigueur le 16.06.2000
-Modifié par le règlement du 18.06.2001 entré en vigueur le 18.06.2001
-Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
-
-6
+en vin de table.
 
 -
 
-Lorsque les quantités récoltées dépassent la quantité maximale de la classe vin de table, leur
-surplus ne peut être transformé qu'en produits non alcooliques ou en vins industriels.
+...
 
 Art. 21
 
-Publication
+Publication 10
 
-1 Le Département de l'agriculture, de l'industrie et du commerce publie chaque année les quantités de
+1 Le département publie chaque année les quantités de production maximales dans la Feuille des avis
 
-production maximales dans la Feuille des avis officiels du canton de Vaud.
+officiels du canton de Vaud.
+
+Chapitre IV
+Art. 21a
+
+Protection des données 10
+
+Gestion des données 10
+
+1 Le département, par le service, exploite en tant que responsable de traitement un système
+
+d'information viticole.
+
+Art. 21b
+
+Finalité 10
+
+1 Le système d'information viticole poursuit les buts suivants :
+
+a.
+
+mettre en œuvre les dispositions fédérales en assurant la traçabilité des lots de vendange et en
+garantissant le respect des quotas ;
+
+b.
+
+tenir et mettre à jour les statistiques cantonales relatives au registre des vignes ;
+
+c.
+
+gérer les maladies de quarantaine ;
+
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+7
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+1
+2
+
+7
+
+d.
+
+assurer, lorsque cela est nécessaire, notamment à des fins de gestion des paiements directs, le lien
+avec le Registre cantonal des personnes et le Registre fiscal.
+
+Art. 21c
+
+Données collectées 10
+
+Le système d'information contient les données personnelles suivantes relatives aux exploitants et
+aux encaveurs :
+1
+
+a.
+
+les noms et prénoms ;
+
+b.
+
+l'adresse;
+
+c.
+
+le numéro de téléphone (portable et/ou fixe) ;
+
+d.
+
+l'adresse électronique ;
+
+e.
+
+le numéro d'identification de l'exploitant et de l'exploitation (IDE) ;
+
+f.
+
+le numéro du registre du commerce.
+
+Art. 21d
+
+Liens avec les autres registres 10
+
+1 Le service collecte les données destinées à alimenter le système auprès des personnes et entités
+
+suivantes :
+a.
+
+le Registre Foncier ;
+
+b.
+
+le Registre cantonal des personnes ;
+
+c.
+
+toutes autres entités ou tiers lorsque cela est nécessaire à l'accomplissement des tâches du
+service.
+
+Art. 21e
+
+Communication des données 10
+
+1 Un accès en ligne aux données du Système d'informations viticoles est donné aux personnes et
+
+entités suivantes dans l'accomplissement de leurs tâches légales :
+a.
+
+l'Office fédéral de l'agriculture ;
+
+b.
+
+le Contrôle suisse du commerce du vin ;
+
+c.
+
+l'Office des Vins Vaudois ;
+
+d.
+
+la Communauté interprofessionnelles du Vin Vaudois ;
+
+e.
+
+l'Observatoire suisse du marché du vin.
+
+2 Le service communique à l'organe fédéral de contrôle du commerce du vin les données nécessaires à
+
+l'accomplissement de ses tâches légales.
+
+3 L'échange d'informations entre cantons d'origine sur les lots de raisins encavés hors canton est
+
+autorisé.
+
+10
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+
+8
+
+Art. 21f
+
+Sécurité des données 10
+
+1 Le responsable de traitement met en œuvre toutes les mesures techniques et organisationnelles pour
+
+assurer la sécurité des données personnelles traitées, soit notamment contre leur perte, leur
+destruction, ainsi que tout traitement illicite. Le service est autorisé à sous-traiter la sécurité des
+données.
+
+Art. 21g
+
+Conservation, effacement, archivage et destruction des données 10
+
+1 Les données sont conservées tant qu'elles sont nécessaires à l'accomplissement des tâches du
+
+service. En principe, la durée de conservation est de 10 ans.
+2 Les données qui ne sont plus nécessaires sont effacées.
+
+3 Les données visées à l'article 3 sont proposées aux Archives cantonales avec les documents qui s'y
+
+rattachent. Les données et les documents que les Archives cantonales jugent sans valeur archivistique
+sont détruits. Les données nécessaires à des fins de statistique, de recherche, sont rendues anonymes.
 
 Titre II
 
@@ -497,66 +711,71 @@ Dispositions générales
 
 Art. 22
 
-Champ d'application
+Champ d'application 10
 
 1 Le contrôle qualitatif (teneur en sucre) et quantitatif est obligatoire pour tous les raisins produits sur
 
 sol vaudois.
 
+2 Ce contrôle s'effectue au moyen d'une application informatique mise à disposition des exploitants et
+
+des encaveurs par le service.
+
+3 Les exploitants et les encaveurs s'enregistrent auprès du service et renseignent les informations sur
+
+la base des instructions de ce dernier. Ils sont responsables de l'exactitude des informations qu'ils
+fournissent.
+
 Art. 23
 
-Direction 9
+Direction 9, 10
 
-1 Ce contrôle est placé sous la direction conjointe du service en charge de la viticulture et du
-
-Laboratoire cantonal.
+1 Ce contrôle est placé sous la direction conjointe du service et de l'Office de la consommation.
 
 Art. 24
 
-Surveillance et exécution 2
+Surveillance et exécution 2, 10
 
-1 Il est surveillé par des contrôleurs officiels (contrôleurs de la vendange), formés et nommés par le
+1 Ce contrôle est surveillé par des contrôleurs officiels (contrôleurs de la vendange), formés et nommés
 
-Département de l'agriculture, de l'industrie et du commerce , désignés pour chacune des régions
-viticoles; les inspecteurs des denrées alimentaires du Laboratoire cantonal y concourent.
-2 Il est exécuté par les encaveurs, les propriétaires de vendange ou leurs représentants.
-3 A leur demande, les encaveurs ou leurs représentants peuvent être assermentés.
+par le département.
+
+2 Il est exécuté par les encaveurs.
+3 ...
+
+10
+9
+2
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+
+9
 
 Art. 25
 
-Collaboration des communes
+... 10
 
-1 Les communes collaborent à l'établissement des secteurs de travail des contrôleurs officiels.
+1 ...
 
 Art. 26
 
-Contrôleurs officiels 2
+Contrôleurs officiels 2, 10
 
 1 Les contrôleurs officiels sont assimilés au personnel chargé du contrôle des denrées alimentaires
 
-conformément à la loi du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992
-sur les denrées alimentaires et les objets usuels [H] .
+conformément aux dispositions fédérales et cantonales en la matière.
+
 2 Ils sont soumis aux mêmes règles et sont notamment tenus de garder le secret sur les constatations
 
 qu'ils font dans l'exercice de leurs fonctions.
 
-3 Ils sont responsables du bon déroulement du contrôle et ils donnent aux encaveurs, aux propriétaires
+3 Ils sont responsables du bon déroulement du contrôle et ils donnent aux encaveurs, aux exploitants,
 
-de vendange ou à leurs représentants toutes directives utiles.
-9
-2
-
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
-
-7
-
+aux propriétaires de vendange ou à leurs représentants toutes directives utiles.
 4…
 5…
-
-[H] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
-
-alimentaires et les objets usuels (BLV 817.01)
 
 Art. 27
 
@@ -564,11 +783,11 @@ Art. 27
 
 Art. 28
 
-Obligation des encaveurs 2
+Obligation des encaveurs 2, 10
 
-1 Les encaveurs, les propriétaires de vendange ou leurs représentants contrôlent quantitativement et
+1 Les encaveurs contrôlent quantitativement et qualitativement chaque apport de raisin et en spécifient
 
-qualitativement chaque apport de raisins et en spécifient toutes autres caractéristiques requises.
+toute autre caractéristique requise.
 
 Art. 29
 
@@ -583,16 +802,27 @@ Art. 30
 
 Détermination quantitative de la production et modalités
 
-Définition - Attestations de contrôle 2, 7
+Définition 2, 7, 10
 
 1 On entend par volume de la vendange la quantité de raisins fraîchement récoltés, exprimée en
 
 kilogrammes.
 
-2 Cette quantité est établie par lot au fur et à mesure des apports, par cépage, par commune et par
+2 Cette quantité est établie par lot au fur et à mesure des apports, par cépage, par commune, par
 
-appellation du lieu de production. Elle figure sur les attestations de contrôle ou toute autre formule
-agréée par l'autorité cantonale.
+appellation, et par lieu de production. Elle est enregistrée sur l'application informatique mise à
+disposition par le service en charge de la viticulture[H].
+[H] Voir l'organigramme de l'Etat de Vaud
+
+10
+2
+7
+
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+
+10
 
 Art. 31
 
@@ -619,23 +849,14 @@ Jus de raisins
 1 Les volumes de vendange récoltés pour être transformés en jus de raisins sont englobés dans les
 
 droits de production (acquits), auxquels ils ne peuvent donc pas être ajoutés.
-2
-7
-1
-
-Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
-
-8
 
 Art. 34
 
-Raisins de table
+Raisin de table 10
 
-1 La récolte de raisins de table n'est pas englobée dans les droits de production (acquits), auxquels elle
+1 La récolte de raisin de table est englobée dans les droits de production (acquits), auxquels elle ne
 
-peut être ajoutée.
+peut donc pas être ajoutée.
 
 Art. 35
 
@@ -647,19 +868,32 @@ leurs acquits, et répondent d'éventuels déclassements.
 
 Art. 36
 
-Contestations 2, 9
+Contestations 2, 9, 10
 
 1 Les contestations entre les intéressés doivent être faites au moment du contrôle.
-2 Dans ce cas, le service en charge de la viticulture est saisi sans délai par l'encaveur, le propriétaire de
+2 Dans ce cas, le service en charge de la viticulture[H] est saisi sans délai par l'encaveur, l'exploitant, le
 
-la vendange ou leurs représentants et statue conformément à la loi sur la juridiction et la procédure
-administratives [I] , applicable par analogie. Sa décision peut faire l'objet d'un recours au Tribunal
-administratif.
+propriétaire de la vendange ou leurs représentants et statue conformément à la loi sur la procédure
+administrative[I], applicable par analogie. Sa décision peut faire l'objet d'un recours au Tribunal
+cantonal.
 3…
 4…
 5…
 
+[H] Voir l'organigramme de l'Etat de Vaud
 [I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+1
+10
+2
+9
+
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+
+11
 
 Chapitre III
 Art. 37
@@ -689,26 +923,15 @@ l'assemblage de plusieurs fractions prises avant pressurage.
 
 2 Les installations de réception doivent être aménagées de façon à faciliter la prise d'échantillons.
 
-2
-9
-
-Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-
-9
-
 Art. 39
 
-Mesure de la teneur en sucre 1, 2
+Mesure de la teneur en sucre 1, 2, 10
 
 1 Le contrôle de la qualité est effectué par l'encaveur, le propriétaire de la vendange ou leurs
 
 représentants.
 
-2 Les résultats sont enregistrés sur l'attestation de contrôle ou toute autre formule agréée par l'autorité
-
-cantonale, signée par l'encaveur, le propriétaire de la vendange ou leurs représentants, qui en attestent
-l'exactitude et en conservent une copie.
+2 Les résultats sont enregistrés sur l'application informatique mise à disposition par le service.
 3…
 
 Art. 40
@@ -722,30 +945,33 @@ recueilli jusqu'à obtention d'un volume d'un litre.
 
 Art. 41
 
-Contestations 2
+Contestations 2, 10
 
 1 Les contestations entre les intéressés doivent être faites au moment du contrôle.
-2 Dans ce cas, l'encaveur, le propriétaire de la vendange ou leurs représentants procèdent
+2 Dans ce cas, l'encaveur, l'exploitant, le propriétaire de la vendange ou leurs représentants procèdent
 
 immédiatement à un deuxième contrôle.
 
-3 Si des divergences subsistent, l'encaveur, le propriétaire de la vendange ou leurs représentants
+3 Si des divergences subsistent, l'encaveur, l'exploitant, le propriétaire de la vendange ou leurs
 
-requièrent un nouveau contrôle par le contrôleur officiel.
+représentants requièrent un nouveau contrôle par le contrôleur officiel.
 
-4 Le contrôleur officiel prélève un échantillon qui sera envoyé sans délai au Laboratoire cantonal qui
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+2
+1
 
-statue conformément à la loi sur la juridiction et la procédure administratives [I] , applicable par
-analogie. Sa décision peut faire l'objet d'un recours au Tribunal administratif.
+12
 
-5 Conformément à l'article 30 de la loi du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9
+4 Le contrôleur officiel prélève un échantillon qui sera envoyé sans délai à l'Office de la consommation
 
-octobre 1992 sur les denrées alimentaires et les objets usuels [H] , l'autorité de décision ou de recours
-pourra ordonner d'office des mesures provisionnelles lorsqu'elle accorde un effet suspensif.
-[H] Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
+qui statue conformément à la loi sur la procédure administrative, applicable par analogie. Sa décision
+peut faire l'objet d'un recours au Tribunal cantonal.
 
-alimentaires et les objets usuels (BLV 817.01)
-[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+5 L'autorité de décision ou de recours pourra ordonner d'office des mesures provisionnelles lorsqu'elle
+
+accorde un effet suspensif.
 
 Chapitre IV
 
@@ -761,18 +987,7 @@ Obligations des encaveurs: 1, 7
 
 a) déclassement
 
-1 Les encaveurs constatent le déclassement confor-mément à l'article 20.
-
-1
-2
-7
-
-Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
-Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-
-10
-
+1 Les encaveurs constatent le déclassement conformément à l'article 20.
 2 Les quantités réceptionnées d'une classe choisie qui n'atteignent pas les teneurs naturelles
 
 minimales en sucre requises pour cette classe sont déclassées en classe inférieure.
@@ -790,34 +1005,42 @@ contenu et être munis de jauges ou de tous autres dispositifs permettant un con
 
 Art. 45
 
-c) déclaration des acquits et de l'encavage 7
+c) déclaration des acquits et de l'encavage 7, 10
 
-1 Les encaveurs sont tenus de remplir une déclaration d'encavage indiquant notamment :
+1 Les encaveurs sont tenus de déclarer leur encavage sur l'application informatique mise à disposition
 
+par le service en charge de la viticulture indiquant notamment :
 a.
 
-le numéro d'encaveur ;
+...
 
 b.
 
-les nom, prénom(s) et adresse de l'encaveur, ou raison sociale et adresse de l'entreprise ;
+...
 
 c.
 
-le nombre total d'acquits déposés et la surface totale qu'ils représentent ;
+...
 
 d.
 
-le ou les cépages ;
+...
 
 e.
 
-les droits de production exprimés en litres de vin clair, pour les cépages blancs et rouges et le cas
-échéant par classe ;
+...
 
 f.
 
-le ou les lieux de production et mentions ;
+...
+
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+1
+7
+
+13
 
 g.
 
@@ -825,143 +1048,124 @@ le ou les degré(s) moyen(s) par cépage(s), mention(s) et classe(s), selon l'ar
 
 h.
 
-le volume encavé exprimé en litres de vin clair par cépage, classe et mention ;
+le volume encavé exprimé en kilos de raisin par cépage, classe et mention ;
 
 i.
 
-le lieu, la date, le sceau et la signature de l'encaveur ou de l'entreprise.
+...
 
 Art. 46
 
-d) acheminement 2, 9
+d) transmission 2, 9, 10
 
-1 L'original de la déclaration d'encavage est remis au service en charge de la viticulture dès la fin des
+1 Toutes les données d'encavage sont validées dans l'application informatique au plus tard le 30
 
-vendanges, mais au plus tard le 10 novembre de chaque année.
-
-2 Les originaux des attestations de contrôle ou de toute formule correspondante agréée par l'autorité
-
-cantonale sont joints à l'original de la déclaration prévue à l'alinéa premier.
+novembre de chaque année.
+2 ...
 
 Art. 47
 
-Exécution des contrôles 9
+Exécution des contrôles 9, 10
 
-1 Les encaveurs et entreprises concessionnés sont contrôlés par la Commission fédérale du commerce
+1 Les encaveurs sont contrôlés par le Contrôle suisse du commerce des vins.
+2 ...
+3 Les encaveurs sont tenus de présenter les éléments justificatifs requis aux organes de contrôle et de
 
-des vins.
-
-7
-2
-9
-
-Modifié par le règlement du 29.06.2011 entré en vigueur le 01.07.2011
-Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
-Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
-
-11
-
-2 Les encaveurs non concessionnés sont soumis au contrôle du Laboratoire cantonal, qui peut en
-
-déléguer l'exécution à tout organisme désigné à cet effet, et requérir la collaboration du service en
-charge de la viticulture .
-3 Les encaveurs et entreprises sont tenus de présenter les pièces justificatives requises aux organes de
-
-contrôle et de leur donner libre accès aux locaux ou installations de réception ou d'encavage.
+leur donner libre accès aux locaux ou installations de réception ou d'encavage.
 
 Art. 48
 
-Documents de contrôle 1, 3, 8
+Documents de contrôle 1, 3, 8, 10
 
 1 Les encaveurs tiennent à disposition des organes de contrôle les documents suivants, qui doivent
 
 être conservés durant dix ans :
 a.
 
-copie de la déclaration d'encavage (pièce de référence pour les vérifications) ;
+données numériques des acquits et de la déclaration d'encavage;
 
 b.
 
-acquit(s) ;
+...
 
 c.
 
-copies des attestations de sondage ou de toute formule correspondante agréée par l'autorité
-cantonale.
+...
 
-2 De plus, les encaveurs non concessionnés, durant dix ans, tiennent à disposition des organes de
+2 De plus, les encaveurs, durant dix ans, tiennent à disposition des organes de contrôle:
 
-contrôle :
 a.
 
-l'état des stocks au 31 décembre de chaque année établi sur formule ad hoc fournie par le
-Laboratoire cantonal ;
+l'état des stocks au 31 décembre de chaque année ;
 
 b.
 
 les pièces justificatives permettant en tout temps de déterminer les mouvements de cave.
 
-3 Les producteurs et encaveurs non concessionnés et concessionnés annoncent mensuellement au
-
-service en charge de la viticulture , sur formule ad hoc, tous les achats et les ventes de moûts et de
-vins en vrac effectués. Les données fournies sont en tout temps mises à disposition des organes de
-contrôle.
+3 ...
 
 Art. 48a
 
-Gestion du marché 3, 8
+Gestion du marché 3, 8, 10
 
-1 Les encaveurs remplissent un récapitulatif des stocks au 31 décembre de chaque année établi sur
+1 Les encaveurs saisissent un récapitulatif des stocks au 31 décembre de chaque année dans
 
-formule ad hoc.
+l'application informatique.
 
-2 Cette formule est remise au service en charge de la viticulture au plus tard le 31 janvier de l'année
+2 Ce récapitulatif est validé dans l'application informatique au plus tard le 31 janvier de l'année
 
 suivante.
 
-3 Les données des formules individuelles ne peuvent en aucun cas être communiquées à l'autorité
+Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
+Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+10 Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
+1
+Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
+3
+Modifié par le règlement du 16.07.1997 entré en vigueur le 16.07.1997
+8
+Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
+2
+9
 
-fiscale ou à des tiers.
+14
+
+3 Les données des stocks ne peuvent en aucun cas être communiquées à l'autorité fiscale ou à des
+
+tiers, hormis au Contrôle suisse du commerce des vins.
 
 4 La synthèse des données est remise aux organisations professionnelles intéressées et peut être
 
 librement diffusée.
 
-1
-3
-8
-
-Modifié par le règlement du 06.07.1994 entré en vigueur le 06.07.1994
-Modifié par le règlement du 16.07.1997 entré en vigueur le 16.07.1997
-Modifié par le règlement du 26.08.2015 entré en vigueur le 01.09.2015
-
-12
-
 Art. 49
 
-Résultats du contrôle de la vendange 9
+Résultats du contrôle de la vendange 9, 10
 
-1 Le service en charge de la viticulture communique les résultats du contrôle de la vendange à l'Office
+1 Le service en charge de la viticulture[H] communique les résultats du contrôle de la vendange à l'Office
 
-fédéral de l'agriculture au plus tard à fin novembre de chaque année.
+fédéral de l'agriculture au plus tard à fin janvier de chaque année.
 
 2 Ces résultats sont remis aux organisations professionnelles intéressées, et peuvent être librement
 
 diffusés.
 
+[H] Voir l'organigramme de l'Etat de Vaud
+
 Titre III
 Art. 50
 
 Dispositions finales, abrogatoires et exécutoires
-Infractions et sanctions 2
+Infractions et sanctions 2, 10
 
 1 Toute infraction au présent règlement sera punie conformément aux dispositions pénales de la loi
 
-fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels [C] , et celles de l'arrêté
-fédéral sur la viticulture du 19 juin 1992 .
-2 La poursuite a lieu conformément à la loi du 18 novembre 1969 sur les contraventions[J] .
+fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels[C], et celles de la loi fédérale
+du 29 avril 1998 sur l'agriculture[A].
+2 La poursuite a lieu conformément à la loi du 19 mai 2009 sur les contraventions[J].
 
-[C] Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
+[A] Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
+[C] Loi fédérale du 20.06.2014 sur les denrées alimentaires et les objets usuels (RS 817.0)
 [J] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Art. 51
@@ -979,9 +1183,11 @@ Exécution et mise en vigueur
 santé publique sont chargés de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 9
+10
 2
 
 Modifié par le arrêté du 16.12.2015 entré en vigueur le 01.01.2016
+Modifié par le règlement du 17.03.2021 entré en vigueur le 01.04.2021
 Modifié par le règlement du 24.05.1995 entré en vigueur le 24.05.1995
 
-13
+15
