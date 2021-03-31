@@ -3,362 +3,221 @@ jurisdiction: "BE"
 number: "916.31"
 title: "Hundegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133411/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23777"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-916.31
-
 Hundegesetz
-vom 27.03.2012 (Stand 01.01.2013)
+
+vom 27.03.2012 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 42 Absatz 1 des eidgenössischen Tierschutzgesetzes vom
-16. Dezember 2005 (TSchG1)) und Artikel 59 Absatz 1 des eidgenössischen
-Tierseuchengesetzes vom 1. Juli 1966 (TSG2)),
+
+gestützt auf Artikel 42 Absatz 1 des eidgenössischen Tierschutzgesetzes vom 16. Dezember 2005 (TSchG[^1]) und Artikel 59 Absatz 1 des eidgenössischen Tierseuchengesetzes vom 1. Juli 1966 (TSG[^2]),
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
-Zweck und Gegenstand
-1
-Dieses Gesetz bezweckt den sicheren und verantwortungsbewussten Umgang mit Hunden.
-2
+# 1 Allgemeine Bestimmungen
 
-a
-b
-c
-d
-e
+###### Art. 1 Zweck und Gegenstand
 
-Es regelt
-die Zuständigkeiten und die Datenbekanntgabe im Hundewesen,
-die allgemeine Prävention gegen Konflikte mit Hunden,
-die Pflichten der Hundehalterinnen und Hundehalter,
-die Massnahmen zur Einschränkung der Hundehaltung im Einzelfall,
-die Hundetaxe.
+<sup>1</sup> Dieses Gesetz bezweckt den sicheren und verantwortungsbewussten Umgang mit Hunden.
 
-Art. 2
-Zuständigkeiten
-1
-Die zuständige Stelle der Volkswirtschaftsdirektion vollzieht dieses Gesetz,
-sofern durch die eidgenössische oder kantonale Gesetzgebung nicht andere
-Stellen als zuständig erklärt werden.
-2
+<sup>2</sup> Es regelt
 
-Die Gemeinden erfüllen die ihnen durch dieses Gesetz und seine Ausführungserlasse zugewiesenen Aufgaben und nehmen im Zusammenhang mit
-Hunden ihre gemeindepolizeilichen Pflichten wahr.
+- a die Zuständigkeiten und die Datenbekanntgabe im Hundewesen,
+- b die allgemeine Prävention gegen Konflikte mit Hunden,
+- c die Pflichten der Hundehalterinnen und Hundehalter,
+- d die Massnahmen zur Einschränkung der Hundehaltung im Einzelfall,
+- e die Hundetaxe.
 
-1)
+###### Art. 2 Zuständigkeiten
 
-SR 455
-SR 916.40
-* Änderungstabellen am Schluss des Erlasses
-12-66
-2)
+<sup>1</sup> Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion vollzieht dieses Gesetz, sofern durch die eidgenössische oder kantonale Gesetzgebung nicht andere Stellen als zuständig erklärt werden. \*
 
-916.31
+<sup>2</sup> Die Gemeinden erfüllen die ihnen durch dieses Gesetz und seine Ausführungserlasse zugewiesenen Aufgaben und nehmen im Zusammenhang mit Hunden ihre gemeindepolizeilichen Pflichten wahr.
 
-2
+###### Art. 3 Datenbekanntgabe
 
-Art. 3
-Datenbekanntgabe
-1
-Die mit dem Vollzug dieses Gesetzes betrauten kantonalen und kommunalen
-Behörden geben einander unaufgefordert Massnahmen und Feststellungen,
-die auf einen allfälligen Handlungsbedarf im Sinne von Artikel 12 Absatz 1
-schliessen lassen, sowie die Personalien der Halterinnen und Halter der betroffenen Hunde bekannt.
-2
+<sup>1</sup> Die mit dem Vollzug dieses Gesetzes betrauten kantonalen und kommunalen Behörden geben einander unaufgefordert Massnahmen und Feststellungen, die auf einen allfälligen Handlungsbedarf im Sinne von Artikel 12 Absatz 1 schliessen lassen, sowie die Personalien der Halterinnen und Halter der betroffenen Hunde bekannt.
 
-Die Gerichte teilen der zuständigen Stelle der Volkswirtschaftsdirektion unaufgefordert alle Urteile mit, welche verhaltensauffällige Hunde betreffen.
+<sup>2</sup> Die Gerichte teilen der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion unaufgefordert alle Urteile mit, welche verhaltensauffällige Hunde betreffen. \*
 
-2 Allgemeine Prävention gegen Konflikte mit Hunden
-Art. 4
-1
-Der Kanton kann den sicheren und verantwortungsbewussten Umgang mit
-Hunden mit geeigneten Massnahmen fördern.
-2
+# 2 Allgemeine Prävention gegen Konflikte mit Hunden
 
-Er kann dazu insbesondere Kampagnen und andere Massnahmen der Öffentlichkeitsarbeit durchführen oder diejenige anderer öffentlicher oder privater Organisationen mittragen.
+###### Art. 4
 
-3 Pflichten der Hundehalterinnen und Hundehalter
-Art. 5
-Grundsätze
-1
-Hunde sind so zu halten, dass sie Menschen und Tiere nicht belästigen oder
-gefährden.
-2
+<sup>1</sup> Der Kanton kann den sicheren und verantwortungsbewussten Umgang mit Hunden mit geeigneten Massnahmen fördern.
 
-Sie dürfen im öffentlichen Raum nicht unbeaufsichtigt laufen gelassen werden
-und sind jederzeit wirksam unter Kontrolle zu halten.
-3
+<sup>2</sup> Er kann dazu insbesondere Kampagnen und andere Massnahmen der Öffentlichkeitsarbeit durchführen oder diejenige anderer öffentlicher oder privater Organisationen mittragen.
 
-Herdenschutzhunde dürfen bei ihren Einsätzen zum Schutz der Herde unbeaufsichtigt gelassen werden. Der Regierungsrat regelt das Nähere durch Verordnung.
-4
+# 3 Pflichten der Hundehalterinnen und Hundehalter
 
-Vorbehalten bleiben die Vorschriften der eidgenössischen Tierschutzgesetzgebung über die artgerechte Hundehaltung sowie Einsätze von Diensthunden
-als Zwangsmittel der Kantonspolizei.
-Art. 6
-Kennzeichnung und Registrierung
-1
-Wer einen Hund hält, hat diesen nach den Vorschriften der eidgenössischen
-Tierseuchengesetzgebung zu kennzeichnen und zu registrieren.
-2
+###### Art. 5 Grundsätze
 
-Der Regierungsrat regelt die Zugriffsmöglichkeiten auf die entsprechende Datenbank durch Verordnung.
+<sup>1</sup> Hunde sind so zu halten, dass sie Menschen und Tiere nicht belästigen oder gefährden.
 
-3
+<sup>2</sup> Sie dürfen im öffentlichen Raum nicht unbeaufsichtigt laufen gelassen werden und sind jederzeit wirksam unter Kontrolle zu halten.
 
-916.31
+<sup>3</sup> Herdenschutzhunde dürfen bei ihren Einsätzen zum Schutz der Herde unbeaufsichtigt gelassen werden. Der Regierungsrat regelt das Nähere durch Verordnung.
 
-Art. 7
-Leinen- und Maulkorbpflicht
-1
-Wer einen Hund mit sich führt, muss ihn in den folgenden Fällen an der Leine
-halten:
-a
-b
-c
-d
+<sup>4</sup> Vorbehalten bleiben die Vorschriften der eidgenössischen Tierschutzgesetzgebung über die artgerechte Hundehaltung sowie Einsätze von Diensthunden als Zwangsmittel der Kantonspolizei.
 
-beim Fehlen anderer wirksamer Kontrollmöglichkeiten,
-auf Schulanlagen, öffentlichen Spiel- und Sportplätzen,
-in öffentlichen Verkehrsmitteln, an Bahnhöfen und Haltestellen,
-beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden),
-e
-auf Anordnung im Einzelfall.
-2
-Die Gemeinden überwachen die Einhaltung der Leinenpflicht nach Absatz 1
-und können weitere Orte bezeichnen, an denen Hunde an der Leine zu führen
-sind.
-3
+###### Art. 6 Kennzeichnung und Registrierung
 
-Sie können in Einzelfällen Ausnahmen von der Leinenpflicht nach den Absätzen 1 und 2 bewilligen.
-4
+<sup>1</sup> Wer einen Hund hält, hat diesen nach den Vorschriften der eidgenössischen Tierseuchengesetzgebung zu kennzeichnen und zu registrieren.
 
-Vorbehalten bleiben Leinenpflichten gemäss der Jagd- und Naturschutzgesetzgebung.
-5
+<sup>2</sup> Der Regierungsrat regelt die Zugriffsmöglichkeiten auf die entsprechende Datenbank durch Verordnung.
 
-Hunde müssen einen Maulkorb tragen, wenn
+###### Art. 7 Leinen- und Maulkorbpflicht
 
-a
-b
+<sup>1</sup> Wer einen Hund mit sich führt, muss ihn in den folgenden Fällen an der Leine halten:
 
-sie bissig sind,
-es im Einzelfall angeordnet worden ist.
+- a beim Fehlen anderer wirksamer Kontrollmöglichkeiten,
+- b auf Schulanlagen, öffentlichen Spiel- und Sportplätzen,
+- c in öffentlichen Verkehrsmitteln, an Bahnhöfen und Haltestellen,
+- d beim Betreten von Weiden, auf denen sich Nutztiere aufhalten (bestossene Weiden),
+- e auf Anordnung im Einzelfall.
 
-Art. 8
-Zutrittsverbote für Hunde
-1
-Die Gemeinden können Orte bezeichnen, zu denen Hunde keinen Zutritt haben.
-Art. 9
-Ausführen von Hunden im Rudel
-1
-Pro Person dürfen nicht mehr als drei Hunde, die älter als vier Monate sind,
-gleichzeitig ausgeführt werden.
-2
+<sup>2</sup> Die Gemeinden überwachen die Einhaltung der Leinenpflicht nach Absatz 1 und können weitere Orte bezeichnen, an denen Hunde an der Leine zu führen sind.
 
-Der Regierungsrat kann durch Verordnung Ausnahmen für besonders ausgewiesene Halterinnen und Halter oder besonders ausgebildete Hunde vorsehen.
-Art. 10
-Beseitigung von Hundekot
-1
-Wer einen Hund ausführt, hat dessen Kot zu beseitigen.
-Art. 11
-Haftpflichtversicherung
-1
-Die Halterin oder der Halter muss über eine Haftpflichtversicherung verfügen,
-welche die Risiken der Hundehaltung abdeckt.
-2
+<sup>3</sup> Sie können in Einzelfällen Ausnahmen von der Leinenpflicht nach den Absätzen 1 und 2 bewilligen.
 
-Der Regierungsrat bestimmt die Deckungssumme durch Verordnung.
+<sup>4</sup> Vorbehalten bleiben Leinenpflichten gemäss der Jagd- und Naturschutzgesetzgebung.
 
-916.31
+<sup>5</sup> Hunde müssen einen Maulkorb tragen, wenn
 
-4
+- a sie bissig sind,
+- b es im Einzelfall angeordnet worden ist.
 
-3
+###### Art. 8 Zutrittsverbote für Hunde
 
-Die Versicherungspolice ist auf Verlangen den mit dem Vollzug dieses Gesetzes betrauten kantonalen und kommunalen Behörden vorzuweisen.
+<sup>1</sup> Die Gemeinden können Orte bezeichnen, zu denen Hunde keinen Zutritt haben.
 
-4 Einschränkungen der Hundehaltung im Einzelfall
-Art. 12
-Massnahmen
-1
-Die zuständige Stelle der Volkswirtschaftsdirektion ordnet die erforderlichen
-Einschränkungen der Hundehaltung im Einzelfall an, wenn
-a
-b
+###### Art. 9 Ausführen von Hunden im Rudel
 
-ein Hund Menschen oder Tiere verletzt hat,
-ein Hund übermässiges Aggressionsverhalten oder andere Verhaltensauffälligkeiten zeigt,
-c
-die Halterin oder der Halter nicht genügende Gewähr für eine sichere und
-verantwortungsbewusste Hundehaltung bietet.
-2
-Sie ordnet insbesondere folgende Massnahmen an:
-a
-b
+<sup>1</sup> Pro Person dürfen nicht mehr als drei Hunde, die älter als vier Monate sind, gleichzeitig ausgeführt werden.
 
-Verhaltensüberprüfung des Hundes durch Sachverständige,
-Verpflichtung der Halterin oder des Halters zum Besuch von Ausbildungskursen mit oder ohne Hund,
-c
-Verpflichtung der Halterin oder des Halters zum Besuch einer Verhaltenstherapie mit dem Hund,
-d
-Verbot, einen Hund zum Schutzdienst auszubilden oder dafür einzusetzen,
-e
-Verpflichtung der Halterin oder des Halters, den Hund auf öffentlichem
-Grund an der Leine zu führen oder ihm einen Maulkorb anzulegen oder
-beides zu tun,
-f
-namentliche Bezeichnung der Personen, die den Hund ausführen dürfen,
-g
-Verpflichtung der Halterin oder des Halters, bauliche oder andere Vorkehrungen zu treffen, die verhindern, dass sich der Hund vom privaten Grund
-entfernen kann,
-h
-vorübergehende Platzierung des Hundes zur Beobachtung in einem Tierheim oder in einer andern geeigneten Tierhaltung,
-i
-Beschlagnahme des Hundes,
-k
-befristetes oder unbefristetes Verbot des Haltens von Hunden im Allgemeinen oder von Hunden bestimmter Rassentypen oder Grössen,
-l
-Zuchtverbot oder Auflagen für die Zucht,
-m Sterilisation oder Kastration des Hundes,
-n
-Tötung des Hundes.
-3
-Vorbehalten bleiben Massnahmen der Gemeinden gestützt auf die Polizeigesetzgebung.
+<sup>2</sup> Der Regierungsrat kann durch Verordnung Ausnahmen für besonders ausgewiesene Halterinnen und Halter oder besonders ausgebildete Hunde vorsehen.
 
-5
+###### Art. 10 Beseitigung von Hundekot
 
-916.31
+<sup>1</sup> Wer einen Hund ausführt, hat dessen Kot zu beseitigen.
 
-5 Hundetaxe
-Art. 13
-1
-Die Gemeinden können eine Hundetaxe erheben. Der Ertrag ist zur Finanzierung von Tätigkeiten im Hundewesen zu verwenden.
-2
+###### Art. 11 Haftpflichtversicherung
 
-Taxpflichtig sind Halterinnen und Halter mit Wohnsitz in der Gemeinde, sofern
-ihr Hund älter ist als sechs Monate.
-3
+<sup>1</sup> Die Halterin oder der Halter muss über eine Haftpflichtversicherung verfügen, welche die Risiken der Hundehaltung abdeckt.
 
-Es wird keine Hundetaxe erhoben für
+<sup>2</sup> Der Regierungsrat bestimmt die Deckungssumme durch Verordnung.
 
-a
-b
+<sup>3</sup> Die Versicherungspolice ist auf Verlangen den mit dem Vollzug dieses Gesetzes betrauten kantonalen und kommunalen Behörden vorzuweisen.
 
-Hilfs- und Begleithunde von Menschen mit einer Behinderung,
-Hunde, die sich zur Neuplatzierung vorübergehend in Tierheimen befinden,
-c
-Hunde, für die im gleichen Jahr bereits in einer andern Gemeinde oder in
-einem andern Kanton eine Hundetaxe entrichtet worden ist.
-4
-Die Gemeinden können weitere Kategorien von Hunden ganz oder teilweise
-von der Hundetaxe befreien.
-5
+# 4 Einschränkungen der Hundehaltung im Einzelfall
 
-Sie regeln nach den Vorschriften der Gemeindegesetzgebung, ob und in welcher Höhe sie eine Hundetaxe erheben.
+###### Art. 12 Massnahmen
 
-6 Rechtspflege und Strafbestimmungen
-Art. 14
-Rechtspflege
-1
-Gegen Verfügungen der zuständigen Stelle der Volkswirtschaftsdirektion nach
-diesem Gesetz kann bei der Volkswirtschaftsdirektion Beschwerde geführt werden.
-2
+<sup>1</sup> Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion ordnet die erforderlichen Einschränkungen der Hundehaltung im Einzelfall an, wenn \*
 
-Für die Veranlagung der Hundetaxe gelten die Vorschriften der Steuergesetzgebung über die fakultativen Gemeindesteuern.
-3
+- a ein Hund Menschen oder Tiere verletzt hat,
+- b ein Hund übermässiges Aggressionsverhalten oder andere Verhaltensauffälligkeiten zeigt,
+- c die Halterin oder der Halter nicht genügende Gewähr für eine sichere und verantwortungsbewusste Hundehaltung bietet.
 
-Im Übrigen richtet sich das Verfahren nach dem Gesetz vom 23. Mai 1989
-über die Verwaltungsrechtspflege (VRPG1)).
-Art. 15
+<sup>2</sup> Sie ordnet insbesondere folgende Massnahmen an:
 
-Strafbestimmungen
-1. Verstösse gegen Hundehaltungsvorschriften
-1
-Wer vorsätzlich oder fahrlässig den Bestimmungen der Artikel 5 Absätze 1
-und 2, 7 Absätze 1 und 5, 9 Absatz 1, 10 oder 11 Absätze 1 und 3 oder den in
-Ausführung dieser oder anderer Bestimmungen dieses Gesetzes erlassenen
-Vorschriften über die Hundehaltung zuwiderhandelt, wird mit Busse bestraft.
-1)
+- a Verhaltensüberprüfung des Hundes durch Sachverständige,
+- b Verpflichtung der Halterin oder des Halters zum Besuch von Ausbildungskursen mit oder ohne Hund,
+- c Verpflichtung der Halterin oder des Halters zum Besuch einer Verhaltenstherapie mit dem Hund,
+- d Verbot, einen Hund zum Schutzdienst auszubilden oder dafür einzusetzen,
+- e Verpflichtung der Halterin oder des Halters, den Hund auf öffentlichem Grund an der Leine zu führen oder ihm einen Maulkorb anzulegen oder beides zu tun,
+- f namentliche Bezeichnung der Personen, die den Hund ausführen dürfen,
+- g Verpflichtung der Halterin oder des Halters, bauliche oder andere Vorkehrungen zu treffen, die verhindern, dass sich der Hund vom privaten Grund entfernen kann,
+- h vorübergehende Platzierung des Hundes zur Beobachtung in einem Tierheim oder in einer andern geeigneten Tierhaltung,
+- i Beschlagnahme des Hundes,
+- k befristetes oder unbefristetes Verbot des Haltens von Hunden im Allgemeinen oder von Hunden bestimmter Rassentypen oder Grössen,
+- l Zuchtverbot oder Auflagen für die Zucht,
+- m Sterilisation oder Kastration des Hundes,
+- n Tötung des Hundes.
 
-BSG 155.21
+<sup>3</sup> Vorbehalten bleiben Massnahmen der Gemeinden gestützt auf die Polizeigesetzgebung.
 
-916.31
+# 5 Hundetaxe
 
-6
+###### Art. 13
 
-Art. 16
-2. Hinterziehung von Hundetaxen
-1
-Mit Busse bis 5000 Franken wird bestraft, wer als taxpflichtige Person vorsätzlich oder fahrlässig bewirkt oder zu bewirken versucht, dass die Erhebung
-der Hundetaxe zu Unrecht unterbleibt oder die Hundetaxe unrechtmässig rückerstattet oder ungerechtfertigt erlassen wird.
-2
+<sup>1</sup> Die Gemeinden können eine Hundetaxe erheben. Der Ertrag ist zur Finanzierung von Tätigkeiten im Hundewesen zu verwenden.
 
-Die Gemeinden setzen die Busse nach Absatz 1 fest. Diese fällt ihnen zu.
+<sup>2</sup> Taxpflichtig sind Halterinnen und Halter mit Wohnsitz in der Gemeinde, sofern ihr Hund älter ist als sechs Monate.
 
-7 Schlussbestimmungen
-Art. 17
-Aufhebung eines Erlasses
-1
-Das Gesetz vom 25. Oktober 1903 über die Hundetaxe wird aufgehoben
-(BSG 665.1).
-Art. 18
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>3</sup> Es wird keine Hundetaxe erhoben für
 
-Bern, 27. März 2012
+- a Hilfs- und Begleithunde von Menschen mit einer Behinderung,
+- b Hunde, die sich zur Neuplatzierung vorübergehend in Tierheimen befinden,
+- c Hunde, für die im gleichen Jahr bereits in einer andern Gemeinde oder in einem andern Kanton eine Hundetaxe entrichtet worden ist.
 
-Im Namen des Grossen Rates
-Der Präsident: Giauque
-Die Vizestaatsschreiberin: Aeschmann
+<sup>4</sup> Die Gemeinden können weitere Kategorien von Hunden ganz oder teilweise von der Hundetaxe befreien.
 
-RRB Nr. 1411 vom 19. September 2012:
-Inkraftsetzung auf den 1. Januar 2013
+<sup>5</sup> Sie regeln nach den Vorschriften der Gemeindegesetzgebung, ob und in welcher Höhe sie eine Hundetaxe erheben.
 
-7
+# 6 Rechtspflege und Strafbestimmungen
 
-916.31
+###### Art. 14 Rechtspflege
+
+<sup>1</sup> Gegen Verfügungen der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion nach diesem Gesetz kann bei der Wirtschafts-, Energie- und Umweltdirektion Beschwerde geführt werden. \*
+
+<sup>2</sup> Für die Veranlagung der Hundetaxe gelten die Vorschriften der Steuergesetzgebung über die fakultativen Gemeindesteuern.
+
+<sup>3</sup> Im Übrigen richtet sich das Verfahren nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^3]. \*
+
+###### Art. 15 Strafbestimmungen 1. Verstösse gegen Hundehaltungsvorschriften
+
+<sup>1</sup> Wer vorsätzlich oder fahrlässig den Bestimmungen der Artikel 5 Absätze 1 und 2, 7 Absätze 1 und 5, 9 Absatz 1, 10 oder 11 Absätze 1 und 3 oder den in Ausführung dieser oder anderer Bestimmungen dieses Gesetzes erlassenen Vorschriften über die Hundehaltung zuwiderhandelt, wird mit Busse bestraft.
+
+###### Art. 16 2. Hinterziehung von Hundetaxen
+
+<sup>1</sup> Mit Busse bis 5000 Franken wird bestraft, wer als taxpflichtige Person vorsätzlich oder fahrlässig bewirkt oder zu bewirken versucht, dass die Erhebung der Hundetaxe zu Unrecht unterbleibt oder die Hundetaxe unrechtmässig rückerstattet oder ungerechtfertigt erlassen wird.
+
+<sup>2</sup> Die Gemeinden setzen die Busse nach Absatz 1 fest. Diese fällt ihnen zu.
+
+# 7 Schlussbestimmungen
+
+###### Art. 17 Aufhebung eines Erlasses
+
+<sup>1</sup> Das Gesetz vom 25. Oktober 1903 über die Hundetaxe wird aufgehoben (BSG 665.1).
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 27. März 2012 Im Namen des Grossen Rates Der Präsident: Giauque Die Vizestaatsschreiberin: Aeschmann
+
+RRB Nr. 1411 vom 19. September 2012: Inkraftsetzung auf den 1. Januar 2013
 
 Änderungstabelle - nach Beschluss
-Beschluss
-27.03.2012
 
-Inkrafttreten
-01.01.2013
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-12-66
-
-916.31
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 27.03.2012 | 01.01.2013 | Erlass | Erstfassung | 12-66 |
+| 17.02.2021 | 01.04.2021 | Art. 2 Abs. 1 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 3 Abs. 2 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 12 Abs. 1 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 14 Abs. 1 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 14 Abs. 3 | geändert | 21-017 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-27.03.2012
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.03.2012 | 01.01.2013 | Erstfassung | 12-66 |
+| Art. 2 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 3 Abs. 2 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 12 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 14 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 14 Abs. 3 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
 
-Inkrafttreten
-01.01.2013
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-12-66
+[^1]: SR 455
+[^2]: SR 916.40
+[^3]: BSG 155.21
