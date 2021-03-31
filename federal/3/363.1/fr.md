@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordonnance du 3 décembre 2004 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Ordonnance sur les profils d'ADN)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-812-20180101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-812-20210401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’utilisation de profils d’ADN dans les <br>procédures p�
 
 (Ordonnance sur les profils d’ADN)
 
-du 3 décembre 2004 (Etat le 1<sup>er</sup> janvier 2018)
+du 3 décembre 2004 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -250,7 +250,12 @@ Si une procédure pénale est disjointe ou jointe, en vertu de l’art. 30 du co
 
 ###### Art. 19 Sécurité des données
 
-<sup>1</sup> La sécurité des données est régie par les art. 20 à 23 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^34], par l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^35] et par les recommandations de l’Unité de stratégie informatique de la Confédération.
+<sup>1</sup>
+
+La sécurité des données est régie par:
+
+- a. les art. 20 à 23 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^34];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^35].[^36]
 
 <sup>2</sup> Les cantons garantissent la sécurité des données dans leur domaine conformément aux règles visées à l’al. 1. Les dispositions cantonales plus strictes relatives à la sécurité des données sont réservées.
 
@@ -264,11 +269,11 @@ Le DFJP et les cantons exécutent la présente ordonnance dans leurs domaines d�
 
 ###### Art. 21 Modification du droit en vigueur
 
-...[^36]
+...[^37]
 
 ###### Art. 22 Dispositions transitoires
 
-<sup>1</sup> Les cantons indiquent à fedpol le 31 décembre 2009 au plus tard, la date d’effacement de chaque profil d’ADN figurant dans le système d’information qui a été établi conformément à l’ordonnance ADNS du 31 mai 2000[^37].
+<sup>1</sup> Les cantons indiquent à fedpol le 31 décembre 2009 au plus tard, la date d’effacement de chaque profil d’ADN figurant dans le système d’information qui a été établi conformément à l’ordonnance ADNS du 31 mai 2000[^38].
 
 <sup>2</sup> Dans les cas motivés, le DFJP peut accorder une prolongation de délai.
 
@@ -310,6 +315,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2005.
 [^32]: RS 311.0
 [^33]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2005, en vigueur depuis le 1er août 2005 (RO 2005 3337).
 [^34]: RS 235.11
-[^35]: RS 172.010.58
-[^36]: La mod. peut être consultée au RO 2004 5279.
-[^37]: [RO 2000 1715, 2002 111 art. 19 ch. 1]
+[^35]: RS 120.73
+[^36]: Nouvelle teneur selon l’annexe ch. 23 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^37]: La mod. peut être consultée au RO 2004 5279.
+[^38]: [RO 2000 1715, 2002 111 art. 19 ch. 1]
