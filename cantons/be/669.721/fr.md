@@ -1,143 +1,94 @@
 ---
 jurisdiction: "BE"
 number: "669.721"
-title: "Verordnung über die pauschale Steueranrechnung"
+title: "Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/108896/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20478"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'imputation d'impôts étrangers prélevés à la source \* (OIIS)
 
-669.721
-
-Ordonnance
-sur l'imputation forfaitaire d'impôt (OIF)
-du 18.10.2000 (état au 01.01.2001)
+du 18.10.2000 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 15 de l'ordonnance fédérale du 22 août 1967 relative à l'imputation
-forfaitaire d'impôt1),
-sur proposition de la Direction des finances,
+
+vu les articles 15 et 20 de l'ordonnance fédérale du 22 août 1967 relative à l’imputation d’impôts étrangers prélevés à la source[^1],
+
+sur proposition de la Direction des finances, \*
+
 arrête:
-Art. 1
-Compétence
-1
-L'exécution de l'imputation forfaitaire d'impôt incombe à l'Intendance
-cantonale des impôts.
-Art. 2
-Demande d'imputation
-1
-La demande d'imputation forfaitaire d'impôt doit être établie sur un formulaire
-spécial (feuille complémentaire d'imputation forfaitaire d'impôt) à déposer
-auprès de l'Intendance cantonale des impôts accompagné des justificatifs ad
-hoc.
-Art. 3
-Remboursement et compensation
-1
-Le montant de l'imputation forfaitaire d'impôt est remboursé à la personne
-ayant droit.
-2
 
-Le cas échéant, il peut être compensé avec les arriérés d'impôts cantonal et
-communal.
+###### Art. 1 Compétence
 
-1)
+<sup>1</sup> L'exécution de l'imputation d'impôts étrangers prélevés à la source incombe à l'Intendance cantonale des impôts. \*
 
-RS 672.201
-* Tableaux des modifications à la fin du document
-00-104
+###### Art. 2 Demande d'imputation
 
-669.721
+<sup>1</sup> La demande d'imputation d'impôts étrangers prélevés à la source doit être établie sur un formulaire spécial (feuille complémentaire de demande d'imputation d'impôts étrangers retenus à la source) à déposer auprès de l'Intendance cantonale des impôts, accompagné des justificatifs ad hoc. \*
 
-2
+###### Art. 3 Remboursement et compensation
 
-Art. 4
-Décompte entre le canton et les communes
-1
-S'il subsiste un montant forfaitaire d'impôt à imputer après mise à la charge
-de la Confédération selon l'article 20 de l'ordonnance fédérale relative à
-l'imputation forfaitaire d'impôt1), il est mis à la charge du canton et de la
-commune de domicile du requérant ou de la requérante, proportionnellement à
-leurs quotités d'impôt.
-Art. 5
-Organisation et procédure
-1
-Au surplus, les dispositions de l'ordonnance du 18 octobre 2000 sur le
-remboursement de l'impôt anticipé (ORI)2) s'appliquent en ce qui concerne
-l'organisation et la procédure.
-Art. 6
-Abrogation d'un acte législatif
-1
-L'ordonnance du 29 décembre 1967 sur l'imputation forfaitaire d'impôt (RSB
-669.721) est abrogée.
-Art. 7
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2001.
+<sup>1</sup> Le montant de l'imputation d'impôts étrangers prélevés à la source est remboursé à la personne ayant droit. \*
 
-Berne, le 18 octobre 2000
+<sup>2</sup> Le cas échéant, il peut être compensé avec les arriérés d'impôts cantonal et communal.
 
-Au nom du Conseil-exécutif,
-la présidente: Andres
-le chancelier: Nuspliger
+###### Art. 4 Décompte entre le canton et les communes
 
-Approuvée par l'Administration fédérale des contributions, division
-remboursement, le 12 décembre 2000.
+<sup>1</sup> Le montant des impôts étrangers prélevés à la source et imputables devant être réparti entre le canton et les communes conformément à l'article 20, alinéa 1, lettre a (personnes physiques) de l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source[^2] est mis à la charge du canton et de la commune de domicile du requérant ou de la requérante, proportionnellement à leurs quotités d'impôt. \*
 
-1)
-2)
+<sup>2</sup> Le montant des impôts étrangers prélevés à la source et imputables devant être réparti entre le canton et les communes conformément à l'article 20, alinéa 1, lettre b (personnes morales) de l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source est mis à la charge du canton, de la commune du siège et de la paroisse de la personne morale demandant l'imputation, proportionnellement à leurs quotités d'impôt. \*
 
-RS 672.201
-RSB 668.21
+<sup>3</sup> Le montant des impôts étrangers prélevés à la source et imputables devant être retranché de la part cantonale à l'impôt fédéral direct (art. 196 de la loi fédérale du 14 décembre 1990 sur l'impôt fédéral direct [LIFD][^3]) conformément à l'article 20, alinéa 2 de l'ordonnance fédérale relative à l'imputation d'impôts étrangers prélevés à la source est mis à la charge du canton, des communes et des paroisses, proportionnellement à leur participation respective à la part cantonale à l'impôt fédéral direct (art. 2a de la loi du 21 mai 2000 sur les impôts [LI][^4]). \*
 
-3
+###### Art. 5 Organisation et procédure
 
-669.721
+<sup>1</sup> Au surplus, les dispositions de l'ordonnance du 18 octobre 2000 sur le remboursement de l'impôt anticipé (ORI)[^5] s'appliquent en ce qui concerne l'organisation et la procédure.
+
+###### Art. 6 Abrogation d'un acte législatif
+
+<sup>1</sup> L'ordonnance du 29 décembre 1967 sur l'imputation forfaitaire d'impôt (RSB 669.721) est abrogée.
+
+###### Art. 7 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2001.
+
+Berne, le 18 octobre 2000 Au nom du Conseil-exécutif, la présidente: Andres le chancelier: Nuspliger
+
+Approuvée par l'Administration fédérale des contributions, division remboursement, le 12 décembre 2000.
 
 Tableau des modifications par date de décision
-Décision
-18.10.2000
 
-Entrée en
-vigueur
-01.01.2001
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-00-104
-
-669.721
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 18.10.2000 | 01.01.2001 | Texte législatif | première version | 00-104 |
+| 24.02.2021 | 01.04.2021 | Titre de l'acte législatif | modifié | 21-019 |
+| 24.02.2021 | 01.04.2021 | Préambule | modifié | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 1 al. 1 | modifié | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 2 al. 1 | modifié | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 3 al. 1 | modifié | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 4 al. 1 | modifié | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 4 al. 2 | introduit | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 4 al. 3 | introduit | 21-019 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 18.10.2000 | 01.01.2001 | première version | 00-104 |
+| Titre de l'acte législatif | 24.02.2021 | 01.04.2021 | modifié | 21-019 |
+| Préambule | 24.02.2021 | 01.04.2021 | modifié | 21-019 |
+| Art. 1 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-019 |
+| Art. 2 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-019 |
+| Art. 3 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-019 |
+| Art. 4 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-019 |
+| Art. 4 al. 2 | 24.02.2021 | 01.04.2021 | introduit | 21-019 |
+| Art. 4 al. 3 | 24.02.2021 | 01.04.2021 | introduit | 21-019 |
 
-Texte législatif
-
-18.10.2000
-
-Entrée en
-vigueur
-01.01.2001
-
-Modification
-
-Référence ROB
-
-première version
-
-00-104
+[^1]: RS 672.201
+[^2]: RS 672.201
+[^3]: RS 642.11
+[^4]: RSB 661.11
+[^5]: RSB 668.21
