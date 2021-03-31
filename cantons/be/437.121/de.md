@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "437.121"
 title: "Verordnung über die Fachkommission für Sport"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/113331/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200887/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20946"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Fachkommission für Sport * (FAKOV)
-vom 27.05.1998 (Stand 01.01.2004)
+vom 27.05.1998 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 10 Ziffer 6 des Gesetzes vom 11. Februar 1985 über die
@@ -25,7 +25,8 @@ beschliesst:
 Art. 1
 Zusammensetzung und Wahl
 1
-Die Fachkommission für Sport (FAKOV) besteht aus neun bis dreizehn Mitgliedern. Sie umfasst *
+Die Fachkommission für Sport besteht aus neun bis dreizehn Mitgliedern. Sie
+umfasst *
 a*
 b*
 c
@@ -36,17 +37,15 @@ eine Vertretung des Institutes für Sport- und Sportwissenschaft der Universitä
 d
 eine Vertretung des Bernischen Turnlehrerinnen- und Turnlehrer-Vereins
 (BTLV),
-e
-eine Vertretung der Erziehungsdirektion,
+e * eine Vertretung der Bildungs- und Kulturdirektion,
 f * zwei bis sechs weitere Mitglieder, die in Ergänzung der unter a bis e genannten Mitglieder eine ausgewogene Vertretung aller Sportbereiche, insbesondere von Jugendsport, Sport aller Schulstufen, Sport mit Behinderten, Sport mit Seniorinnen und Senioren, Leistungs- und Spitzensport,
 Bau und Betrieb von Sportanlagen, gewährleisten.
 2
 Der deutsch- und der französischsprachige Kantonsteil sowie die Geschlechter müssen angemessen vertreten sein.
 3
 
-Der Regierungsrat ernennt die Mitglieder auf Antrag der Polizei- und Militärdirektion. Für die Mitglieder gemäss Absatz 1 Buchstaben b bis e werden dem
-Regierungsrat die gemeldeten Vertretungen der entsprechenden Institutionen
-vorgeschlagen. *
+Der Regierungsrat ernennt die Mitglieder auf Antrag der Sicherheitsdirektion.
+Für die Mitglieder gemäss Absatz 1 Buchstaben b bis e werden dem Regierungsrat die gemeldeten Vertretungen der entsprechenden Institutionen vorgeschlagen. *
 
 1)
 
@@ -61,7 +60,8 @@ BSG 437.11
 Art. 2
 Organisation
 1
-Das Präsidium der Kommission wird von der Polizei- und Militärdirektion bestimmt. Im Übrigen konstituiert sich die Kommission selbst. *
+Das Präsidium der Kommission wird von der Sicherheitsdirektion bestimmt.
+Im Übrigen konstituiert sich die Kommission selbst. *
 2
 
 Die Kommission kann zeitlich begrenzt Arbeitsgruppen einsetzen. *
@@ -87,9 +87,8 @@ Antragsrecht teil.
 Art. 5
 Sitzungen und Beschlüsse der Kommission
 1
-Die Kommission tritt auf Einladung des Präsidiums oder der Polizei- und Militärdirektion zusammen, so oft es die Geschäfte erfordern, jährlich wenigstens
-zweimal. Ferner kann ein Drittel der Mitglieder die Einberufung einer Sitzung
-verlangen. *
+Die Kommission tritt auf Einladung des Präsidiums oder der Sicherheitsdirektion zusammen, so oft es die Geschäfte erfordern, jährlich wenigstens zweimal.
+Ferner kann ein Drittel der Mitglieder die Einberufung einer Sitzung verlangen. *
 2
 
 Die Kommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
@@ -203,6 +202,11 @@ Beschluss
 17.09.2003
 17.09.2003
 17.09.2003
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.08.1998
@@ -226,6 +230,11 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -249,6 +258,11 @@ Art. 7 Abs. 2, c
 Art. 7 Abs. 2, d
 Art. 7 Abs. 2, e
 Art. 7 Abs. 4
+Art. 1 Abs. 1
+Art. 1 Abs. 1, e
+Art. 1 Abs. 3
+Art. 2 Abs. 1
+Art. 5 Abs. 1
 
 Änderung
 Erstfassung
@@ -261,7 +275,6 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 Titel geändert
 geändert
 geändert
@@ -271,7 +284,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 98-35
@@ -295,6 +314,11 @@ BAG-Fundstelle
 03-88
 03-88
 03-88
+21-020
+21-020
+21-020
+21-020
+21-020
 
 437.121
 
@@ -305,15 +329,20 @@ Element
 Erlass
 Erlasstitel
 Art. 1 Abs. 1
+Art. 1 Abs. 1
 Art. 1 Abs. 1, a
 Art. 1 Abs. 1, b
+Art. 1 Abs. 1, e
 Art. 1 Abs. 1, f
 Art. 1 Abs. 3
+Art. 1 Abs. 3
+Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 3 Abs. 1
 Art. 4
 Art. 4
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 2
@@ -328,16 +357,21 @@ Beschluss
 27.05.1998
 17.09.2003
 17.09.2003
+24.02.2021
+17.09.2003
+17.09.2003
+24.02.2021
+17.09.2003
+17.09.2003
+24.02.2021
+17.09.2003
+24.02.2021
 17.09.2003
 17.09.2003
 17.09.2003
 17.09.2003
 17.09.2003
-17.09.2003
-17.09.2003
-17.09.2003
-17.09.2003
-17.09.2003
+24.02.2021
 17.09.2003
 17.09.2003
 17.09.2003
@@ -351,16 +385,21 @@ Inkrafttreten
 01.08.1998
 01.01.2004
 01.01.2004
+01.04.2021
+01.01.2004
+01.01.2004
+01.04.2021
+01.01.2004
+01.01.2004
+01.04.2021
+01.01.2004
+01.04.2021
 01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
 01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
+01.04.2021
 01.01.2004
 01.01.2004
 01.01.2004
@@ -372,6 +411,10 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -391,22 +434,28 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 
 BAG-Fundstelle
 98-35
 03-88
 03-88
+21-020
+03-88
+03-88
+21-020
+03-88
+03-88
+21-020
+03-88
+21-020
 03-88
 03-88
 03-88
 03-88
 03-88
-03-88
-03-88
-03-88
-03-88
-03-88
+21-020
 03-88
 03-88
 03-88
