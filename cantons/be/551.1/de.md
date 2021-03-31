@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/191364/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 551.1
 
 Polizeigesetz (PolG)
-vom 10.02.2019 (Stand 01.01.2020)
+vom 10.02.2019 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 37 der Kantonsverfassung1),
@@ -293,7 +293,7 @@ Die Kantonspolizei und die Gemeinden haben im Rahmen dieses Auftrags sowie ihrer
 Art. 15
 Kantonale Fachstelle zur Bekämpfung häuslicher Gewalt
 1
-Die zuständige Stelle der Polizei- und Militärdirektion trifft Massnahmen gegen häusliche Gewalt, indem sie
+Die zuständige Stelle der Sicherheitsdirektion trifft Massnahmen gegen häusliche Gewalt, indem sie *
 a
 
 die Zusammenarbeit der mit häuslicher Gewalt befassten Behörden und
@@ -314,16 +314,13 @@ Absatz 1 dies erfordert.
 Art. 16
 Kantonale Aufsichtsbehörde im Bereich des Staatsschutzes
 1
-Die Polizei- und Militärdirektorin oder der Polizei- und Militärdirektor übt im
-Rahmen des Bundesrechts die Aufsicht über die Tätigkeiten der Kantonspolizei
-gemäss Artikel 9 Absatz 1 Buchstabe g aus.
+Die Sicherheitsdirektorin oder der Sicherheitsdirektor übt im Rahmen des
+Bundesrechts die Aufsicht über die Tätigkeiten der Kantonspolizei gemäss Artikel 9 Absatz 1 Buchstabe g aus. *
 2
 
-Die Polizei- und Militärdirektion verfügt über eine interne Stabsstelle, welche
-die Polizei- und Militärdirektorin oder den Polizei- und Militärdirektor bei der
-Wahrnehmung seiner Dienstaufsicht über das kantonale Staatsschutzvollzugsorgan unterstützt, namentlich bei der Überprüfung der Rechtmässigkeit und
-Angemessenheit, der Zweckmässigkeit sowie der Wirksamkeit der Aktivitäten
-des kantonalen Staatsschutzvollzugsorgans.
+Die Sicherheitsdirektion verfügt über eine interne Stabsstelle, welche die Sicherheitsdirektorin oder den Sicherheitsdirektor bei der Wahrnehmung seiner
+Dienstaufsicht über das kantonale Staatsschutzvollzugsorgan unterstützt, namentlich bei der Überprüfung der Rechtmässigkeit und Angemessenheit, der
+Zweckmässigkeit sowie der Wirksamkeit der Aktivitäten des kantonalen Staatsschutzvollzugsorgans. *
 1)
 2)
 
@@ -336,8 +333,8 @@ BSG 271.1
 
 3
 
-Die Polizei- und Militärdirektorin oder der Polizei- und Militärdirektor orientiert
-den Regierungsrat mindestens einmal pro Jahr über die Aktivitäten des kantonalen Staatsschutzvollzugsorgans.
+Die Sicherheitsdirektorin oder der Sicherheitsdirektor orientiert den Regierungsrat mindestens einmal pro Jahr über die Aktivitäten des kantonalen
+Staatsschutzvollzugsorgans. *
 4
 
 Sie oder er erstattet der parlamentarischen Oberaufsicht einmal pro Jahr
@@ -446,7 +443,7 @@ Leistungseinkauf bei der Kantonspolizei
 Die Gemeinden können Leistungen bei der Kantonspolizei einkaufen.
 2
 
-Zu diesem Zweck schliessen sie mit dem Kanton, handelnd durch die Polizeiund Militärdirektion, einen Ressourcen- oder einen Brennpunktvertrag ab.
+Zu diesem Zweck schliessen sie mit dem Kanton, handelnd durch die Sicherheitsdirektion, einen Ressourcen- oder einen Brennpunktvertrag ab. *
 3
 
 Sie haben der Kantonspolizei die von ihnen bestellten Leistungen abzugelten.
@@ -454,17 +451,17 @@ Sie haben der Kantonspolizei die von ihnen bestellten Leistungen abzugelten.
 Art. 23
 Regionalisierung
 1
-Die Gemeinden können mit der Polizei- und Militärdirektion die gemeinsame
-Erfüllung von Aufgaben gemäss Artikel 22 vereinbaren, wenn ein räumlichsachlicher Zusammenhang besteht und dadurch der operative Polizeibetrieb
-nicht erschwert wird.
+Die Gemeinden können mit der Sicherheitsdirektion die gemeinsame Erfüllung von Aufgaben gemäss Artikel 22 vereinbaren, wenn ein räumlich-sachlicher Zusammenhang besteht und dadurch der operative Polizeibetrieb nicht
+erschwert wird. *
 2
 
 Sie bezeichnen das Organ, das die aus dem Vertrag fliessenden Zuständigkeiten gegenüber dem Kanton wahrnimmt.
 Art. 24
 Vertragsabschluss
 1
-Die Polizei- und Militärdirektion ist im Rahmen der verfügbaren Personalressourcen verpflichtet, Verträge abzuschliessen, sofern gegen die Vertragsschliessung keine objektiven und von der Kantonspolizei nicht zu vertretenden
-Gründe vorliegen.
+Die Sicherheitsdirektion ist im Rahmen der verfügbaren Personalressourcen
+verpflichtet, Verträge abzuschliessen, sofern gegen die Vertragsschliessung
+keine objektiven und von der Kantonspolizei nicht zu vertretenden Gründe vorliegen. *
 
 4.2.2 Ressourcenvertrag
 Art. 25
@@ -527,7 +524,8 @@ Der kostendeckende Stundenansatz beträgt 105.20 Franken pro Stunde und
 wird jährlich an die Entwicklung der Gehälter des Kantonspersonals angepasst.
 3
 
-Die Polizei- und Militärdirektion veröffentlicht den jeweils aktuellen Stundenansatz.
+Die Sicherheitsdirektion veröffentlicht den jeweils aktuellen Stundenansatz. *
+
 Art. 29
 Abzug der Pauschale
 1
@@ -573,10 +571,9 @@ Massgebend ist der Stundenansatz gemäss Artikel 28 Absatz 2.
 Art. 34
 Ruhender Verkehr
 1
-Die Polizei- und Militärdirektion überträgt die Überwachung des ruhenden
-Verkehrs mit Bussenerhebung und entsprechender Anzeige an die Gemeinden,
-wenn sie dies beantragen und die Voraussetzungen gemäss Artikel 38 erfüllt
-sind.
+Die Sicherheitsdirektion überträgt die Überwachung des ruhenden Verkehrs
+mit Bussenerhebung und entsprechender Anzeige an die Gemeinden, wenn sie
+dies beantragen und die Voraussetzungen gemäss Artikel 38 erfüllt sind. *
 
 551.1
 
@@ -613,9 +610,9 @@ Anzeigen erstatten, wenn sie dies beantragen und die Voraussetzungen gemäss Art
 Art. 37
 Migration und Gewerbepolizei
 1
-Die Polizei- und Militärdirektion kann die Erfüllung einzelner Aufgaben nach
-Kapitel 3 dieses Gesetzes in den Bereichen Migration und Gewerbepolizei
-durch Vertrag an die Gemeinden übertragen.
+Die Sicherheitsdirektion kann die Erfüllung einzelner Aufgaben nach Kapitel 3
+dieses Gesetzes in den Bereichen Migration und Gewerbepolizei durch Vertrag
+an die Gemeinden übertragen. *
 Art. 38
 Voraussetzungen
 1
@@ -624,7 +621,8 @@ gemäss Artikel 34 bis 37, insbesondere die adäquate Aus- und Weiterbildung,
 durch Verordnung.
 2
 
-Er kann die Polizei- und Militärdirektion für die Festlegung gewisser Einzelheiten durch Direktionsverordnung für zuständig erklären.
+Er kann die Sicherheitsdirektion für die Festlegung gewisser Einzelheiten
+durch Direktionsverordnung für zuständig erklären. *
 
 13
 
@@ -637,7 +635,8 @@ Die im Ordnungsbussenverfahren erhobenen Einnahmen aus der Aufgabenerfüllung ge
 Art. 40
 Aufsicht
 1
-Die Polizei- und Militärdirektion beaufsichtigt den Vollzug der an die Gemeinden übertragenen Aufgaben und kann fachliche Weisungen erlassen.
+Die Sicherheitsdirektion beaufsichtigt den Vollzug der an die Gemeinden
+übertragenen Aufgaben und kann fachliche Weisungen erlassen. *
 2
 
 Sie kann diese Kompetenzen an die Kantonspolizei übertragen.
@@ -645,9 +644,8 @@ Sie kann diese Kompetenzen an die Kantonspolizei übertragen.
 Art. 41
 Widerruf
 1
-Die Polizei- und Militärdirektion kann die Aufgabenübertragung widerrufen,
-wenn die Gemeinden die Voraussetzungen gemäss Artikel 34 bis 38 nicht mehr
-erfüllen.
+Die Sicherheitsdirektion kann die Aufgabenübertragung widerrufen, wenn die
+Gemeinden die Voraussetzungen gemäss Artikel 34 bis 38 nicht mehr erfüllen. *
 
 4.2.5 Differenzbereinigung
 Art. 42
@@ -665,12 +663,11 @@ Kantonspolizei erbrachten Interventionsleistungen in missbräuchlicher Art ungen
 statt.
 3
 
-Kommen die Schlichtungsverhandlungen zu keinem Ergebnis, setzt die Polizei- und Militärdirektion die von der Kernstadt zu entrichtende Abgeltung durch
-Verfügung fest.
+Kommen die Schlichtungsverhandlungen zu keinem Ergebnis, setzt die Sicherheitsdirektion die von der Kernstadt zu entrichtende Abgeltung durch Verfügung fest. *
 4
 
 Verbleiben im Zusammenhang mit einem abgeschlossenen Vertrag Differenzen zwischen der Kantonspolizei und einer Gemeinde, findet ein Schlichtungsgespräch gemäss Absatz 2 statt. Kommt keine Einigung zustande, erlässt die
-Polizei- und Militärdirektion auf Gesuch hin eine Verfügung.
+Sicherheitsdirektion auf Gesuch hin eine Verfügung. *
 
 551.1
 
@@ -678,9 +675,9 @@ Polizei- und Militärdirektion auf Gesuch hin eine Verfügung.
 
 5
 
-Die Verfügungen der Polizei- und Militärdirektion gemäss Absatz 3 und 4 können beim Verwaltungsgericht angefochten werden. Das Verfahren richtet sich
-nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG)1).
+Die Verfügungen der Sicherheitsdirektion gemäss Absatz 3 und 4 können
+beim Verwaltungsgericht angefochten werden. Das Verfahren richtet sich nach
+dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1). *
 Art. 43
 Zuständigkeitskonflikte
 1
@@ -715,6 +712,7 @@ Die Kantonspolizei legt die operativen und taktischen Belange fest, insbesondere
 
 Sie kann bei unmittelbarer Gefahr oder zeitlicher Dringlichkeit von sich aus
 handeln.
+
 1)
 
 BSG 155.21
@@ -783,7 +781,8 @@ BSG 631.1
 Art. 51
 Bei Ressourcenverträgen
 1
-Bei Gemeinden, die mit der Polizei- und Militärdirektion einen Ressourcenvertrag abgeschlossen haben, bildet die Abgeltung der Leistungen für Veranstaltungen, insbesondere wiederkehrende, Bestandteil des Vertrags.
+Bei Gemeinden, die mit der Sicherheitsdirektion einen Ressourcenvertrag abgeschlossen haben, bildet die Abgeltung der Leistungen für Veranstaltungen,
+insbesondere wiederkehrende, Bestandteil des Vertrags. *
 2
 
 Davon ausgenommen sind in der Jahresplanung nicht berücksichtigte einmalige Veranstaltungen mit überwiegend kommerziellem Charakter oder überdurchschnittlich grossem polizeilichen Aufwand.
@@ -816,8 +815,8 @@ Findet eine Veranstaltung in mehreren Gemeinden statt, stellt die Kantonspolizei
 Die Gemeinden haben sich in der Regel angemessen an den Kosten zu beteiligen. Sie sprechen sich ab und bezeichnen eine Ansprechperson.
 3
 
-Die Polizei- und Militärdirektion, die Gemeinden und die Veranstalterin oder
-der Veranstalter verständigen sich vorgängig über die Verteilung der polizeilichen Kosten.
+Die Sicherheitsdirektion, die Gemeinden und die Veranstalterin oder der Veranstalter verständigen sich vorgängig über die Verteilung der polizeilichen
+Kosten. *
 4
 5
 
@@ -886,7 +885,7 @@ Tätigkeit
 Das Kontaktgremium Sicherheit Kanton-Gemeinden kann Evaluationen, Audits oder Wirtschaftlichkeitsprüfungen durchführen.
 2
 
-Es gibt Empfehlungen zuhanden der Polizei- und Militärdirektion ab.
+Es gibt Empfehlungen zuhanden der Sicherheitsdirektion ab. *
 
 Art. 60
 Zusammensetzung
@@ -895,10 +894,11 @@ Das Kontaktgremium Sicherheit Kanton-Gemeinden besteht aus paritätischen
 Vertretungen des Kantons und der Gemeinden und zählt höchstens zehn Mitglieder, die vom Regierungsrat ernannt werden.
 2
 
-Es wird von der Polizei- und Militärdirektorin oder vom Polizei- und Militärdirektor geleitet.
+Es wird von der Sicherheitsdirektorin oder vom Sicherheitsdirektor geleitet. *
+
 3
 
-Das Sekretariat ist administrativ der Polizei- und Militärdirektion unterstellt.
+Das Sekretariat ist administrativ der Sicherheitsdirektion unterstellt. *
 
 5 Zusammenarbeit zwischen der Kantonspolizei und anderen
 Behörden sowie Privaten
@@ -1902,7 +1902,7 @@ Art. 125
 Die zuständige Behörde verfügt die Videoüberwachung.
 2
 
-Die Verfügung ist zu veröffentlichen. Sie kann mit Beschwerde bei der Polizeiund Militärdirektion angefochten werden.
+Die Verfügung ist zu veröffentlichen. Sie kann mit Beschwerde bei der Sicherheitsdirektion angefochten werden. *
 3
 
 Die zuständige Aufsichtsstelle für Datenschutz kann Beschwerde führen.
@@ -2351,8 +2351,8 @@ Gesetz vorsieht oder dies für die ersuchende Stelle zur Erfüllung ihrer gesetz
 Das Gesuch hat den Zweck des Informationsberichts, die gesetzliche Grundlage und die Art der verlangten Informationen zu enthalten.
 3
 
-Im Zweifelsfall entscheidet die Polizei- und Militärdirektion über die Erstellung
-eines Informationsberichts.
+Im Zweifelsfall entscheidet die Sicherheitsdirektion über die Erstellung eines
+Informationsberichts. *
 4
 
 Sofern das rechtliche Gehör nicht von der ersuchenden Behörde gewährt
@@ -2533,18 +2533,17 @@ Art. 163
 1
 Die Polizeikommandantin oder der Polizeikommandant und ihre oder seine
 Stellvertretung werden vom Regierungsrat angestellt. Für die Anstellung der
-übrigen Mitarbeiterinnen und Mitarbeiter ist die Polizei- und Militärdirektion zuständig.
+übrigen Mitarbeiterinnen und Mitarbeiter ist die Sicherheitsdirektion zuständig. *
+2
+
+Mitarbeiterinnen und Mitarbeiter der Kantonspolizei mit Polizeistatus werden
+von der Sicherheitsdirektorin bzw. vom Sicherheitsdirektor vereidigt. Die Polizeikommandantin oder der Polizeikommandant kann weitere Dienstzweige
+oder einzelne Mitarbeiterinnen und Mitarbeiter zur Vereidigung bestimmen. *
 
 51
 
 551.1
 
-2
-
-Mitarbeiterinnen und Mitarbeiter der Kantonspolizei mit Polizeistatus werden
-von der Polizei- und Militärdirektorin bzw. vom Polizei- und Militärdirektor vereidigt. Die Polizeikommandantin oder der Polizeikommandant kann weitere
-Dienstzweige oder einzelne Mitarbeiterinnen und Mitarbeiter zur Vereidigung
-bestimmen.
 3
 
 Im Rahmen der Vereidigung wird wie folgt ein Eid oder ein Gelübde abgelegt:
@@ -2580,16 +2579,16 @@ Nicht uniformierte Mitarbeiterinnen und Mitarbeiter belegen ihre Berechtigung,
 indem sie vor der Vornahme der polizeilichen Handlung den Polizeiausweis
 vorweisen. Lassen es die Umstände nicht zu, wird dies sobald als möglich
 nachgeholt.
-
-551.1
-
-52
-
 Art. 167
 Dienstort
 1
 Die Polizeikommandantin oder der Polizeikommandant kann einen Dienstort
 anordnen, soweit es der zweckmässige und wirtschaftliche Personaleinsatz erfordert. Dabei ist nach Möglichkeit auf die persönlichen Verhältnisse der Betroffenen Rücksicht zu nehmen.
+
+551.1
+
+52
+
 Art. 168
 Wohnsitzpflicht
 1
@@ -2623,37 +2622,34 @@ Der Regierungsrat regelt nach den Erfordernissen sowie den Bedürfnissen
 des polizeilichen Dienstbetriebs vom allgemeinen Personalrecht abweichende
 Bestimmungen über besondere Leistungen wie Pikett, Spesen, Zulagen und
 Zeitgutschriften durch Verordnung und trägt dabei den besonderen Belastungen des polizeilichen Dienstbetriebs angemessen Rechnung. Er kann seine
-Kompetenz an die Polizei- und Militärdirektion übertragen.
+Kompetenz an die Sicherheitsdirektion übertragen. *
 5
 
 Abweichende Bestimmungen sind insbesondere für folgende Bereiche vorzusehen:
 a
 b
 c
+d
+e
+f
+g
+h
 
 befristete oder unbefristete Übernahme von zusätzlichen Aufgaben sowie
 besondere Tätigkeiten und Funktionen,
 Höhe der Entschädigung und Zeitgutschriften für Pikettdienste, namentlich an Wochenenden,
 Verpflegung und Unterkunft,
-
-53
-
-551.1
-
-d
-e
-f
-g
-
 Zeitgutschriften bei Wochenend- und Nachtarbeit,
 polizeiliche Sondereinsätze mit Gefährdungspotenzial,
 Übernahme von besonderen Funktionen im Ordnungsdienst,
 Bereithaltung und Garagierung von privaten Fahrzeugen für den polizeilichen Einsatz,
 Erreichbarkeit ausserhalb von Dienst- und Pikettzeiten,
-spontanes Einrücken aus den Ferien oder der übrigen Freizeit bei ausserordentlichen, nicht planbaren Ereignissen.
 
-h
+53
 i
+
+551.1
+spontanes Einrücken aus den Ferien oder der übrigen Freizeit bei ausserordentlichen, nicht planbaren Ereignissen.
 
 Art. 170
 Handeln in dienstfreier Zeit
@@ -2688,16 +2684,17 @@ Zur Lagedarstellung im Einsatz kann die Kantonspolizei technische Geräte
 einsetzen, die die Ortung der Mitarbeiterinnen und Mitarbeiter ermöglichen, soweit es zu deren Schutz oder wegen der Komplexität des Einsatzes erforderlich
 ist.
 
-551.1
-
-54
-
 10.2.7 Einhaltung der Dienstpflichten und Massnahmen bei
 Pflichtverletzungen
 Art. 174
 Grundsätze
 1
 Die Mitarbeiterinnen und Mitarbeiter der Kantonspolizei sind gehalten, jederzeit die dienstlichen Pflichten zu befolgen sowie die Disziplin und das gute Ansehen der Kantonspolizei zu wahren.
+
+551.1
+
+54
+
 2
 
 Gegen Mitarbeiterinnen und Mitarbeiter der Kantonspolizei, die vorsätzlich
@@ -2738,7 +2735,16 @@ durch Verordnung.
 
 Er regelt insbesondere die Anstellungsvoraussetzungen, wobei er namentlich
 Ausnahmen von den Erfordernissen des Schweizer Bürgerrechts und einer bestandenen polizeilichen Grundschulung vorsehen kann.
+3
 
+Er kann seine Befugnisse ganz oder teilweise an die Sicherheitsdirektion delegieren. *
+
+11 Haftung
+Art. 177
+Grundsätze
+1
+Die Haftung des Kantons und das Verfahren richten sich grundsätzlich nach
+den Bestimmungen des PG.
 1)
 
 BSG 153.01
@@ -2747,20 +2753,10 @@ BSG 153.01
 
 551.1
 
-3
-
-Er kann seine Befugnisse ganz oder teilweise an die Polizei- und Militärdirektion delegieren.
-
-11 Haftung
-Art. 177
-Grundsätze
-1
-Die Haftung des Kantons und das Verfahren richten sich grundsätzlich nach
-den Bestimmungen des PG.
 2
 
 Die Haftung der Gemeinden und das Verfahren richten sich grundsätzlich
-nach den Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG) 1).
+nach den Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG) 2).
 3
 
 Die persönliche Haftung von Organen des Kantons und der Gemeinden ist
@@ -2791,7 +2787,14 @@ Art. 180
 Der Kanton Bern übernimmt die Mehrkosten, wenn Mitarbeiterinnen und Mitarbeiter der Kantonspolizei durch die an einem ausserkantonalen Einsatzort
 geltenden Bestimmungen über die Haftung für von ihnen verursachte Schäden
 schlechter gestellt werden als bei der Anwendung bernischen Rechts.
-1)
+Art. 181
+
+Personen- und Sachschäden von Mitarbeiterinnen und Mitarbeitern der Kantonspolizei
+1
+Für Personen- und Sachschäden von Mitarbeiterinnen und Mitarbeitern der
+Kantonspolizei gilt Artikel 54 PG.
+
+2)
 
 BSG 170.11
 
@@ -2799,12 +2802,6 @@ BSG 170.11
 
 56
 
-Art. 181
-
-Personen- und Sachschäden von Mitarbeiterinnen und Mitarbeitern der Kantonspolizei
-1
-Für Personen- und Sachschäden von Mitarbeiterinnen und Mitarbeitern der
-Kantonspolizei gilt Artikel 54 PG.
 2
 
 Liegen besondere Umstände vor, kann die Kantonspolizei auf Gesuch hin ergänzende Leistungen an die Geschädigte oder den Geschädigten oder die Hinterbliebenen erbringen, sofern der erlittene Schaden nicht anderweitig ersetzt
@@ -2846,17 +2843,16 @@ Rechtspflege
 1
 Für den Rechtsschutz gelten die Bestimmungen des VRPG, soweit dieses
 Gesetz keine abweichende Regelung vorsieht.
-
-57
-
-551.1
-
 2
 
 Gegen die Mitteilung der verdeckten Fahndung in der Vorermittlung gemäss
 Artikel 111 ff., der verdeckten Vorermittlung gemäss Artikel 114 ff. sowie der
 Observation gemäss Artikel 118 ff. kann Beschwerde beim Verwaltungsgericht
 geführt werden.
+
+57
+
+551.1
 
 13 Übergangs- und Schlussbestimmungen
 Art. 185
@@ -2900,26 +2896,26 @@ Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
-1)
-2)
-3)
-
-Polizeigesetz vom 8. Juni 1997 (PolG; BSG 551.1),
-BSG 311.1
-BSG 732.11
-BSG 871.11
-
-551.1
 2.
 
-58
-
+Polizeigesetz vom 8. Juni 1997 (PolG; BSG 551.1),
 Gesetz vom 20. Juni 1996 über die Kantonspolizei (KPG; BSG 552.1).
 
 Art. 189
 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+1)
+2)
+3)
+
+BSG 311.1
+BSG 732.11
+BSG 871.11
+
+551.1
+
+58
 
 A1 Anhang 1 zu Artikel 48
 Art. A1-1 Pauschale für Interventionskosten
@@ -2977,18 +2973,153 @@ Anwendbar bis zum 31. Mai 2020, BAG 20-048
 Änderungstabelle - nach Beschluss
 Beschluss
 10.02.2019
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 22 Abs. 2
+Art. 23 Abs. 1
+Art. 24 Abs. 1
+Art. 28 Abs. 3
+Art. 34 Abs. 1
+Art. 37 Abs. 1
+Art. 38 Abs. 2
+Art. 40 Abs. 1
+Art. 41 Abs. 1
+Art. 42 Abs. 3
+Art. 42 Abs. 4
+Art. 42 Abs. 5
+Art. 51 Abs. 1
+Art. 53 Abs. 3
+Art. 59 Abs. 2
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 125 Abs. 2
+Art. 152 Abs. 3
+Art. 163 Abs. 1
+Art. 163 Abs. 2
+Art. 169 Abs. 4
+Art. 176 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 19-077
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 61
 
@@ -2997,15 +3128,150 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 15 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 3
+Art. 22 Abs. 2
+Art. 23 Abs. 1
+Art. 24 Abs. 1
+Art. 28 Abs. 3
+Art. 34 Abs. 1
+Art. 37 Abs. 1
+Art. 38 Abs. 2
+Art. 40 Abs. 1
+Art. 41 Abs. 1
+Art. 42 Abs. 3
+Art. 42 Abs. 4
+Art. 42 Abs. 5
+Art. 51 Abs. 1
+Art. 53 Abs. 3
+Art. 59 Abs. 2
+Art. 60 Abs. 2
+Art. 60 Abs. 3
+Art. 125 Abs. 2
+Art. 152 Abs. 3
+Art. 163 Abs. 1
+Art. 163 Abs. 2
+Art. 169 Abs. 4
+Art. 176 Abs. 3
 
 Beschluss
 10.02.2019
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 19-077
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
