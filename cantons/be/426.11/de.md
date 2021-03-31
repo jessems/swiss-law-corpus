@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.11"
 title: "Naturschutzgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/117445/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201991/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21359"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 426.11
 
 Naturschutzgesetz
-vom 15.09.1992 (Stand 01.01.2013)
+vom 15.09.1992 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -185,8 +185,7 @@ Die Gemeinden können Inventare über schutzwürdige Gebiete und Objekte
 von lokaler Bedeutung erstellen und führen.
 3
 
-Die Volkswirtschaftsdirektion genehmigt die kantonalen Inventare, der
-Gemeinderat die Gemeindeinventare.
+Die Wirtschafts-, Energie- und Umweltdirektion genehmigt die kantonalen Inventare, der Gemeinderat die Gemeindeinventare. *
 Art. 10
 2 Funktion
 1
@@ -207,7 +206,8 @@ Die Vorschriften und die ergänzenden vertraglichen Regelungen über Naturschutz
 3
 
 Die zuständigen Behörden können in Einzelfällen Ausnahmen nach Artikel 7
-bewilligen. Über Ausnahmen vom Verwendungsverbot im Wald entscheidet unabhängig von der Einreihung des Objektes die Forstinspektion im Einvernehmen mit der für Naturschutz zuständigen Stelle der Volkswirtschaftsdirektion. *
+bewilligen. Über Ausnahmen vom Verwendungsverbot im Wald entscheidet unabhängig von der Einreihung des Objektes das Amt für Wald und Naturgefahren im Einvernehmen mit der für Naturschutz zuständigen Stelle der
+Wirtschafts-, Energie- und Umweltdirektion. *
 
 1.2 Organisation
 Art. 12
@@ -215,38 +215,38 @@ Organe
 1
 Der Vollzug der Naturschutzgesetzgebung obliegt insbesondere
 a*
-b
+b*
 c*
 d
-e
 
 …
-der Volkswirtschaftsdirektion,
-der zuständigen Stelle dieser Direktion
+der Wirtschafts-, Energie- und Umweltdirektion,
+der zuständigen Stelle dieser Direktion,
 den Gemeinden,
-den vom Regierungsrat bezeichneten Organen der Naturschutzaufsicht
-und
 
 5
 
 426.11
 
-f
+e
 
+den vom Regierungsrat bezeichneten Organen der Naturschutzaufsicht
+und
+f
 den beauftragten Naturschutzorganisationen im Rahmen ihres Auftrages.
+2
 Vorbehalten bleibt die Zuständigkeit anderer Direktionen und Amtsstellen in
 den gesetzlich vorgesehenen Fällen und aufgrund besonderer Regelung des
 Regierungsrates.
-2
-
 Art. 13 *
 
 …
 
 Art. 14
-2 Volkswirtschaftsdirektion
+2 Wirtschafts-, Energie- und Umweltdirektion *
 1
-Die Volkswirtschaftsdirektion ist Aufsichtsbehörde auf dem Gebiet des Naturschutzes.
+Die Wirtschafts-, Energie- und Umweltdirektion ist Aufsichtsbehörde auf dem
+Gebiet des Naturschutzes. *
 2
 
 Sie stellt schutzwürdige Gebiete und Objekte von nationaler und regionaler
@@ -262,7 +262,8 @@ Sie vertritt den Kanton in Rechtsstreiten.2)
 Art. 15
 Kantonale Fachstelle für Naturschutz *
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion ist die kantonale Fachstelle für Naturschutz. *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion ist die
+kantonale Fachstelle für Naturschutz. *
 2
 
 Ihr obliegen der Vollzug der Naturschutzvorschriften sowie die Koordination
@@ -270,31 +271,40 @@ der Massnahmen, soweit die Gesetzgebung nichts anderes bestimmt oder der
 Regierungsrat keine besondere Regelung trifft.
 3
 
-Die zuständige Stelle der Volkswirtschaftsdirektion *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion *
 
 a*
 b
 c
 d
-e
 
 1)
 2)
 
-bereitet die Unterschutzstellungen durch die Volkswirtschaftsdirektion vor;
+bereitet die Unterschutzstellungen durch die Wirtschafts-, Energie- und
+Umweltdirektion vor;
 erlässt die erforderlichen Verfügungen;
 erteilt Ausnahmebewilligungen, soweit nicht Naturschutzgebiete oder Naturschutzobjekte von lokaler Bedeutung betroffen sind;
 sorgt für die nötigen Gestaltungs- und Unterhaltsmassnahmen in Naturschutzgebieten von nationaler und regionaler Bedeutung;
-schliesst im Rahmen ihrer Finanzkompetenz Vereinbarungen über die Erhaltung, Nutzung und Bewirtschaftung von Naturschutzgebieten, Naturschutzobjekten und Ausgleichsflächen von nationaler und regionaler Bedeutung ab;
 
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 Die Absätze 3 und 4 entsprechen den bisherigen Absätzen 2 und 3
 
 426.11
+e
+
 f
+g
+h
+i*
+k
+l
+m
+n
 
 6
 
+schliesst im Rahmen ihrer Finanzkompetenz Vereinbarungen über die Erhaltung, Nutzung und Bewirtschaftung von Naturschutzgebieten, Naturschutzobjekten und Ausgleichsflächen von nationaler und regionaler Bedeutung ab;
 richtet im Rahmen ihrer Finanzkompetenz Abgeltungen, Entschädigungen
 und Beiträge aus;
 berät und unterstützt die Gemeinden auf dem Gebiet des Naturschutzes;
@@ -306,14 +316,6 @@ informiert die Bevölkerung und die Vollzugsorgane über die Belange des
 Naturschutzes und führt Ausbildungsveranstaltungen durch;
 führt die Erfolgskontrolle der angeordneten Massnahmen durch.
 
-g
-h
-i*
-k
-l
-m
-n
-
 Art. 16
 4 Gemeinden
 1
@@ -324,6 +326,10 @@ Ebene.
 Die Gemeinden
 
 a
+b
+c
+d
+e
 
 sichern die schutzwürdigen Gebiete und Objekte von lokaler Bedeutung
 und beschliessen über ihre Unterschutzstellung;
@@ -334,11 +340,6 @@ können Abgeltungen, Entschädigungen und Beiträge ausrichten;
 können die Inventare über schutzwürdige Gebiete und Objekte von lokaler
 Bedeutung führen.
 
-b
-c
-d
-e
-
 Art. 17
 5 Naturschutzaufsicht
 1
@@ -348,22 +349,22 @@ a*
 die freiwilligen Naturschutzaufseherinnen und -aufseher sowie subsidiär
 durch die
 b * übrigen kantonalen und kommunalen Polizeiorgane.
-c* …
-d* …
+c–d *
+…
+
+7
+
+426.11
+
 2
+
 Die Organe der Naturschutzaufsicht erfüllen die ihnen zugewiesenen Aufgaben.1)
 3
 
 Sie vertreten sich gegenseitig, wo es die Aufgabe erlaubt oder die Situation
 es erfordert. *
-1)
-
-Entspricht dem bisherigen Absatz 1
-
-7
 4
 
-426.11
 Sie sind Teil der gerichtlichen Polizei.2)
 
 Art. 18
@@ -399,25 +400,29 @@ Die Gemeinden sorgen für Schutz und Unterhalt der Biotope von lokaler Bedeutung
 3
 
 Der Kanton und die Gemeinden ziehen zur Regelung des Schutzes und für
-den Unterhalt von Biotopen im Wald den Forstdienst bei.
+den Unterhalt von Biotopen im Wald den Forstdienst bei. *
 4
 
-Die Volkswirtschaftsdirektion regelt die Einschränkung der Jagd oder der Fischerei in Naturschutzgebieten im Schutzbeschluss nach Anhörung der zuständigen Fachstellen. *
+Die Wirtschafts-, Energie- und Umweltdirektion regelt die Einschränkung der
+Jagd oder der Fischerei in Naturschutzgebieten im Schutzbeschluss nach Anhörung der zuständigen Fachstellen. *
+
+1)
+2)
+
+Entspricht dem bisherigen Absatz 1
+Entspricht dem bisherigen Absatz 3
+
+426.11
+
+8
+
 Art. 20
 Begriff
 1
 Als Biotope gelten schutzwürdige wichtige natürliche und naturnahe Lebensräume der einheimischen Tier- und Pflanzenarten, wie bedeutende Einstandsgebiete für Tiere, seltene Waldgesellschaften, artenreiche Wiesen und Waldsäume, ökologisch wertvolle hochstämmige Obstgärten, Moore, Riede, Uferbereiche, Bäche und stehende Kleingewässer.
 2
 
-2)
-
 Der Kanton und die Gemeinden streben eine Vernetzung der Biotope an.
-
-Entspricht dem bisherigen Absatz 3
-
-426.11
-
-8
 
 Art. 21
 Ökologischer Ausgleich
@@ -446,7 +451,13 @@ mit Beiträgen.
 2
 
 Beitragsberechtigt ist, wer einen Trockenstandort, ein Feuchtgebiet oder eine
-artenreiche Fettwiese bewirtschaftet und mit der zuständigen Stelle der Volkswirtschaftsdirektion einen Bewirtschaftungsvertrag abgeschlossen hat. *
+artenreiche Fettwiese bewirtschaftet und mit der zuständigen Stelle der
+Wirtschafts-, Energie- und Umweltdirektion einen Bewirtschaftungsvertrag abgeschlossen hat. *
+
+9
+
+426.11
+
 3
 
 Schutzmassnahmen nach diesem Gesetz oder gestützt auf die Baugesetzgebung bleiben vorbehalten.
@@ -461,11 +472,6 @@ Feuchtgebiete sind extensiv genutztes Grünland mit besonders schutzwürdigen Pf
 
 Artenreiche Fettwiesen sind mässig gedüngte Zweischnittwiesen und Weiden
 mit besonders schutzwürdigen Pflanzenbeständen auf mittleren Böden.
-
-9
-
-426.11
-
 Art. 24
 
 3 Beiträge
@@ -488,7 +494,7 @@ kann eine Mindestfläche bezeichnen.
 3
 
 Die benötigten Mittel für die Ausrichtung von Bewirtschaftungsbeiträgen werden alljährlich in den Voranschlag der für Naturschutz zuständigen Stelle der
-Volkswirtschaftsdirektion aufgenommen. *
+Wirtschafts-, Energie- und Umweltdirektion aufgenommen. *
 Art. 25
 3.2 Einmalige Beiträge
 1
@@ -503,21 +509,7 @@ Art. 26
 1
 Wer ein im kantonalen Inventar verzeichnetes Gebiet bewirtschaftet, kann
 den Abschluss eines Bewirtschaftungsvertrages mit der zuständigen Stelle der
-Volkswirtschaftsdirektion verlangen. *
-2
-
-Das Naturschutzinspektorat schlägt dem Bewirtschafter oder der Bewirtschafterin eines verzeichneten Gebietes den Abschluss eines Bewirtschaftungsvertrages vor und orientiert über die Abgeltung, die Bewirtschaftungsauflagen und
-die Nutzungsbeschränkungen.
-3
-
-Wer einen Bewirtschaftungsvertrag abschliessen will, aber mit der Abgeltung,
-den Bewirtschaftungsauflagen oder den Nutzungsbeschränkungen nicht einverstanden ist, kann deren Festsetzung in einer anfechtbaren Verfügung verlangen.
-Art. 27
-
-Hecken und Feldgehölze
-1 Schutz
-1
-Hecken und Feldgehölze sind in ihrem Bestand geschützt.
+Wirtschafts-, Energie- und Umweltdirektion verlangen. *
 
 426.11
 
@@ -525,7 +517,21 @@ Hecken und Feldgehölze sind in ihrem Bestand geschützt.
 
 2
 
-Über Ausnahmen vom Beseitigungsverbot entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter. Sie oder er teilt den beschwerdeberechtigten Organisationen und der zuständigen Stelle der Volkswirtschaftsdirektion Ausnahmen mit. *
+Das Naturschutzinspektorat schlägt der Bewirtschafterin oder dem Bewirtschafter eines verzeichneten Gebietes den Abschluss eines Bewirtschaftungsvertrages vor und orientiert über die Abgeltung, die Bewirtschaftungsauflagen
+und die Nutzungsbeschränkungen. *
+3
+
+Wer einen Bewirtschaftungsvertrag abschliessen will, aber mit der Abgeltung,
+den Bewirtschaftungsauflagen oder den Nutzungsbeschränkungen nicht einverstanden ist, kann deren Festsetzung in einer anfechtbaren Verfügung verlangen. *
+Art. 27
+
+Hecken und Feldgehölze
+1 Schutz
+1
+Hecken und Feldgehölze sind in ihrem Bestand geschützt.
+2
+
+Über Ausnahmen vom Beseitigungsverbot entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter. Sie oder er teilt den beschwerdeberechtigten Organisationen und der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion Ausnahmen mit. *
 Art. 28
 2 Begriffe
 1
@@ -551,6 +557,11 @@ Begriffe
 Als schutzwürdige geologische Objekte gelten namentlich erratische Blöcke,
 Gletscherschliffe, Gletschermühlen, geologische Aufschlüsse, Fundstellen von
 Mineralien und Versteinerungen, Höhlen und Quellen von entstehungsgeschichtlichem oder wissenschaftlichem Interesse oder von besonderer Schönheit.
+
+11
+
+426.11
+
 2
 
 Als schutzwürdige botanische Objekte gelten namentlich wichtige, markante
@@ -567,23 +578,19 @@ Der Kanton trifft Massnahmen zur Erhaltung seltener oder bedrohter Pflanzen- und
 
 Der Regierungsrat bezeichnet durch Verordnung die Pflanzen und Tiere, die
 zusätzlich zu den vom Bundesrecht genannten geschützt sind.
-
-11
-
-426.11
-
 3
 
 Er legt die erforderlichen Schutzmassnahmen fest, soweit sie für das ganze
-Kantonsgebiet gelten. In den übrigen Fällen ist die Volkswirtschaftsdirektion zuständig.
+Kantonsgebiet gelten. In den übrigen Fällen ist die Wirtschafts-, Energie- und
+Umweltdirektion zuständig. *
 4
 
-Die zuständige Stelle der Volkswirtschaftsdirektion kann widerrechtlich behändigte Pflanzen und Tiere beschlagnahmen und fehlbare Personen um Ersatz
-innert Frist verpflichten, unter Androhung der Ersatzvornahme. In Ausnahmefällen kann eine angemessene Ersatzleistung in Geld festgesetzt werden. *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann widerrechtlich behändigte Pflanzen und Tiere beschlagnahmen und fehlbare Personen um Ersatz innert Frist verpflichten, unter Androhung der Ersatzvornahme. In Ausnahmefällen kann eine angemessene Ersatzleistung in Geld festgesetzt werden. *
 Art. 32
 2 Ausnahmen
 1
-Die zuständige Stelle der Volkswirtschaftsdirektionkann aus wichtigen Gründen Ausnahmen bewilligen *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann
+aus wichtigen Gründen Ausnahmen bewilligen *
 a
 b
 
@@ -595,36 +602,37 @@ Art. 33
 Wildwachsende Pflanzen
 1
 Das Sammeln wildwachsender Pflanzen (einschliesslich Früchten, Pilzen,
-Moosen und Flechten) zu Erwerbszwecken erfordert eine Bewilligung der zuständigen Stelle der Volkswirtschaftsdirektion. Ausgenommen sind die ordentliche land- und forstwirtschaftliche Nutzung und das Sammeln von Pilzen, Beeren, Tee- und Heilkräutern in ortsüblichem Umfang. *
+Moosen und Flechten) zu Erwerbszwecken erfordert eine Bewilligung der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion. Ausgenommen sind die ordentliche land- und forstwirtschaftliche Nutzung und das Sammeln von Pilzen, Beeren, Tee- und Heilkräutern in ortsüblichem Umfang. *
 2
 
 Der Regierungsrat erlässt nähere Vorschriften.
-
-Art. 34
-Freilebende Tiere
-1
-Das Fangen freilebender Tiere zu Erwerbszwecken bedarf einer Bewilligung
-der zuständigen Stelle der Volkswirtschaftsdirektion , soweit dafür nicht eine
-Bewilligung nach der Tierschutzgesetzgebung, der Jagdgesetzgebung oder der
-Fischereigesetzgebung erforderlich ist. *
-Art. 35
-Ansiedlung fremder Tier- und Pflanzenarten
-1
-Gesuche um Ansiedlung landes- und standortfremder Tier- und Pflanzenarten
-sind bei der zuständigen Stelle der Volkswirtschaftsdirektioneinzureichen. *
-2
-
-Die zuständige Stelle der Volkswirtschaftsdirektion leitet die Gesuche mit ihrem Mitbericht an die Bundesbehörden weiter. *
 
 426.11
 
 12
 
+Art. 34
+Freilebende Tiere
+1
+Das Fangen freilebender Tiere zu Erwerbszwecken bedarf einer Bewilligung
+der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion, soweit
+dafür nicht eine Bewilligung nach der Tierschutzgesetzgebung, der Jagdgesetzgebung oder der Fischereigesetzgebung erforderlich ist. *
+Art. 35
+Ansiedlung fremder Tier- und Pflanzenarten
+1
+Gesuche um Ansiedlung landes- und standortfremder Tier- und Pflanzenarten
+sind bei der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion
+einzureichen. *
+2
+
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion leitet die
+Gesuche mit ihrem Mitbericht an die Bundesbehörden weiter. *
 3
 
 Bei Gesuchen um Ansiedlung landes- oder standortfremder Tierarten, die der
 Jagd- oder der Fischereigesetzgebung unterstehen, treten die Fachstellen für
-Jagd oder Fischerei an die zuständige Stelle der Volkswirtschaftsdirektion. *
+Jagd oder Fischerei an die zuständige Stelle der Wirtschafts-, Energie- und
+Umweltdirektion. *
 
 2.4 Unterschutzstellung
 Art. 36
@@ -642,18 +650,22 @@ Diese nennen das Schutzziel und die Schutzmassnahmen.
 Die Vorschriften über die Unterschutzstellung gelten sinngemäss für die Änderung bestehender Schutzbeschlüsse.
 4
 
-Unterschutzstellungen können bei der zuständigen Stelle der Volkswirtschaftsdirektion oder der Gemeinde beantragt werden. *
+Unterschutzstellungen können bei der zuständigen Stelle der Wirtschafts-,
+Energie- und Umweltdirektion oder der Gemeinde beantragt werden. *
 Art. 37
 
 2 Einspracheverfahren
 2.1 Auflage
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion veranlasst die öffentliche
-Auflage des Planentwurfs und der Vorschriften in den betroffenen Gemeinden
-und orientiert soweit bekannt die betroffenen Grundeigentümer. *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion veranlasst die öffentliche Auflage des Planentwurfs und der Vorschriften in den
+betroffenen Gemeinden und orientiert soweit bekannt die betroffenen Grundeigentümerinnen und Grundeigentümer. *
 2
 
 Die Auflage wird im Amtsblatt und im amtlichen Anzeiger veröffentlicht. *
+
+13
+
+426.11
 
 3
 
@@ -673,14 +685,7 @@ a*
 
 Personen, die durch den Schutzbeschluss besonders berührt und in
 schutzwürdigen Interessen betroffen sind,
-
-13
-
-426.11
-
-b*
-
-die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni 1985 (BauG1)),
+b * die privaten Organisationen nach Artikel 35a und 35c Absatz 3 des Baugesetzes vom 9. Juni 1985 (BauG1)),
 c
 die Behörden der Gemeinden und die Organe von Gemeindeverbindungen, des Kantons und des Bundes zur Wahrung der ihnen anvertrauten
 öffentlichen Interessen.
@@ -689,18 +694,29 @@ Das Verfahren richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltung
 Art. 39
 2.3 Einspracheverhandlungen *
 1
-Die Gemeinde schickt die Einsprache an die zuständige Stelle der Volkswirtschaftsdirektion. Diese kann Einspracheverhandlungen durchführen. *
+Die Gemeinde schickt die Einsprache an die zuständige Stelle der
+Wirtschafts-, Energie- und Umweltdirektion. Diese kann Einspracheverhandlungen durchführen. *
 2
 
-Sie leitet die Unterlagen für den Schutzbeschluss zusammen mit ihrer Stellungnahme an die Volkswirtschaftsdirektion weiter. *
+Sie leitet die Unterlagen für den Schutzbeschluss zusammen mit ihrer Stellungnahme an die Wirtschafts-, Energie- und Umweltdirektion weiter. *
 3
 
 Soweit öffentlich aufgelegte Pläne oder Vorschriften vor der Unterschutzstellung geändert werden, ist den unmittelbar Betroffenen Kenntnis und Gelegenheit zur Einsprache oder Beschwerde zu geben.
 Art. 40 *
 3 Beschlussfassung
 1
-Die Volkswirtschaftsdirektion entscheidet über die unerledigten Einsprachen
-und beschliesst über die Unterschutzstellung.
+Die Wirtschafts-, Energie- und Umweltdirektion entscheidet über die unerledigten Einsprachen und beschliesst über die Unterschutzstellung. *
+
+1)
+2)
+
+BSG 721.0
+BSG 155.21
+
+426.11
+
+14
+
 Art. 41
 Schutzbeschlüsse der Gemeinden
 1
@@ -714,32 +730,22 @@ die geringfügige Änderung von Nutzungsplänen sinngemäss.
 
 Über Ausnahmen von Schutzbeschlüssen entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter. Für das Verfahren gelten die Vorschriften
 über das Baubewilligungsverfahren sinngemäss. Die Regierungsstatthalterin
-oder der Regierungsstatthalter teilt der zuständigen Stelle der Volkswirtschaftsdirektion Ausnahmen mit. *
-
-1)
-2)
-
-BSG 721.0
-BSG 155.21
-
-426.11
-
-14
+oder der Regierungsstatthalter teilt der zuständigen Stelle der Wirtschafts-,
+Energie- und Umweltdirektion Ausnahmen mit. *
 
 3 Besondere Massnahmen und Finanzierung
 3.1 Durchsetzung
 Art. 42
 Beratung
 1
-Die zuständige Stelle der Volkswirtschaftsdirektionberät und unterstützt die
-Gemeinden bei der Durchführung der Naturschutzaufgaben. *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion berät
+und unterstützt die Gemeinden bei der Durchführung der Naturschutzaufgaben. *
 Art. 43
 
 Naturschutzpolizei
 1 Aufgaben
 1
-Die Naturschutzpolizei ist unter Aufsicht der Volkswirtschaftsdirektion Sache
-der zuständigen Stelle der Volkswirtschaftsdirektion und der Gemeinden. *
+Die Naturschutzpolizei ist unter Aufsicht der Wirtschafts-, Energie- und Umweltdirektion Sache der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion und der Gemeinden. *
 2
 
 Die Organe der Naturschutzpolizei treffen im Rahmen ihrer Zuständigkeit alle
@@ -754,6 +760,11 @@ Art. 44
 Ist ein schutzwürdiges oder ein geschütztes Gebiet oder Objekt gefährdet, so
 verfügt die zuständige Behörde die erforderlichen vorläufigen Sicherungs- und
 Erhaltungsmassnahmen. Diese Verfügungen sind sofort vollstreckbar.
+
+15
+
+426.11
+
 2
 
 Im Anschluss an die vorläufige Massnahme leitet die zuständige Behörde für
@@ -761,7 +772,7 @@ schutzwürdige Gebiete oder Objekte unverzüglich das Verfahren zur Unterschutzs
 3
 
 Eingriffe in den Wasserhaushalt und baubewilligungspflichtige Vorhaben in
-Biotopen, die in Bundesinventaren verzeichnet, aber noch nicht grundeigentümerverbindlich gesichert sind, bedürfen einer Bewilligung der zuständigen Stelle der Volkswirtschaftsdirektion . *
+Biotopen, die in Bundesinventaren verzeichnet, aber noch nicht grundeigentümerverbindlich gesichert sind, bedürfen einer Bewilligung der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion . *
 Art. 45
 3 Wiederherstellung
 1
@@ -772,11 +783,6 @@ Verfügung ist sofort vollstreckbar.
 Kann der Eingriff in der Folge nicht bewilligt werden, so setzt die zuständige
 Behörde den Pflichtigen eine angemessene Frist zur Wiederherstellung des
 rechtmässigen Zustandes unter Androhung der Ersatzvornahme.
-
-15
-
-426.11
-
 3
 
 Ist eine Wiederherstellung nicht möglich, so verhält die zuständige Behörde
@@ -784,17 +790,21 @@ die Pflichtigen zu angemessenem Realersatz. In Ausnahmefällen kann eine
 Ersatzleistung in Geld festgesetzt werden.
 4
 
-Rechtskräftig verfügte Massnahmen, welche die Pflichtigen innerhalb der angesetzten Frist nicht oder nicht vorschriftsgemäss ausführen, lässt das zuständige Gemeinwesen auf ihre Kosten vornehmen.
+Rechtskräftig verfügte Massnahmen, welche die Pflichtigen innerhalb der
+angesetzten Frist nicht oder nicht vorschriftsgemäss ausführen, lässt das zuständige Gemeinwesen auf ihre Kosten vornehmen.
 Art. 46
 Verfügungen der kantonalen Aufsichtsbehörde
 1
 Vernachlässigt eine Gemeinde ihre Pflichten aus diesem Gesetz, so setzt ihr
-die Volkswirtschaftsdirektion eine angemessene Frist zur Durchführung der erforderlichen Massnahmen unter Androhung der Ersatzvornahme.
+die Wirtschafts-, Energie- und Umweltdirektion eine angemessene Frist zur
+Durchführung der erforderlichen Massnahmen unter Androhung der Ersatzvornahme. *
 2
 
-Werden die Massnahmen innerhalb der angesetzten Frist nicht oder nicht vorschriftsgemäss ausgeführt, so lässt sie die Volkswirtschaftsdirektion auf Kosten
-der Gemeinde vornehmen. Für Unterschutzstellungen findet das Verfahren
-über den kantonalen Schutzbeschluss Anwendung.
+Werden die Massnahmen innerhalb der angesetzten Frist nicht oder nicht vorschriftsgemäss ausgeführt, so lässt sie die Wirtschafts-, Energie- und Umweltdirektion auf Kosten der Gemeinde vornehmen. Für Unterschutzstellungen findet das Verfahren über den kantonalen Schutzbeschluss Anwendung. *
+
+426.11
+
+16
 
 3.2 Enteignung und Eigentumsbeschränkungen
 Art. 47
@@ -824,11 +834,6 @@ einer Enteignung gleichkommen.
 
 Entschädigungsansprüche sind an das Gemeinwesen zu richten, in dessen
 Interesse die Eigentumsbeschränkungen verfügt wurden.
-
-426.11
-
-16
-
 Art. 50
 Verzicht und Verjährung
 1
@@ -846,6 +851,11 @@ Beiträge an Projekte von Gemeinden oder Dritten
 Der Kanton kann Gemeinden oder Dritten für deren Projekte zum Schutz, zur
 Gestaltung und zum Unterhalt der Biotope sowie zur Erhaltung und Förderung
 geschützter und gefährdeter Arten Beiträge ausrichten.
+
+17
+
+426.11
+
 2
 
 Die Beiträge werden nach der naturschützerischen Bedeutung der Massnahme oder des Objekts, die mit dem Projekt gefördert werden sollen, abgestuft
@@ -871,12 +881,8 @@ Abgeltungen und Entschädigungen werden zusammen ausgerichtet, wenn
 die Voraussetzungen erfüllt sind.
 4
 
-Die benötigten Mittel für die Ausrichtung von Abgeltungen und Entschädigungen werden alljährlich in den Voranschlag der zuständigen Stelle der Volkswirtschaftsdirektion aufgenommen. *
-
-17
-
-426.11
-
+Die benötigten Mittel für die Ausrichtung von Abgeltungen und Entschädigungen werden alljährlich in den Voranschlag der zuständigen Stelle der
+Wirtschafts-, Energie- und Umweltdirektion aufgenommen. *
 5
 
 Die in Verträgen vereinbarten Abgeltungen und Entschädigungen werden auf
@@ -887,18 +893,22 @@ Vergütungen
 Der Kanton vergütet den von ihm beauftragten Organisationen und Fachstellen die Aufwendungen, die mit der zweckmässigen und rationellen Aufgabenerfüllung verbunden sind und nicht durch Einnahmen oder Beiträge Dritter gedeckt werden.
 2
 
-Im Rahmen ihrer Finanzkompetenz setzt die Volkswirtschaftsdirektion, in den
-übrigen Fällen der Regierungsrat die Vergütungen fest.
+Im Rahmen ihrer Finanzkompetenz setzt die Wirtschafts-, Energie- und Umweltdirektion, in den übrigen Fällen der Regierungsrat die Vergütungen fest. *
 Art. 55
 Unterstützung von Organisationen
 1
 Der Kanton kann Organisationen, die im Interesse des Naturschutzes tätig
 sind, einmalige oder jährliche Unterstützungsbeiträge ausrichten.
+
+426.11
+
+18
+
 Art. 56
 Rückerstattung
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion verfügt die Rückerstattung
-von Staatsleistungen, die zu Unrecht bezogen wurden. *
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion verfügt
+die Rückerstattung von Staatsleistungen, die zu Unrecht bezogen wurden. *
 
 4 Strafen
 Art. 57
@@ -931,10 +941,6 @@ Widerhandlungen gemäss Artikel 57 verjähren nach drei Jahren.
 
 Die absolute Verjährung tritt nach sechs Jahren ein.
 
-426.11
-
-18
-
 Art. 59
 Verschiedene Bestimmungen
 1
@@ -949,10 +955,14 @@ Art. 60 *
 Zuständigkeit und Verfahren
 1
 Gegen Verfügungen gestützt auf die Naturschutzgesetzgebung kann bei der
-Volkswirtschaftsdirektion Beschwerde geführt werden.
+Wirtschafts-, Energie- und Umweltdirektion Beschwerde geführt werden. *
 2
 
 Im Übrigen gilt das VRPG.
+
+19
+
+426.11
 
 Art. 61 *
 Beschwerdebefugnis von Gemeinden und Organisationen *
@@ -978,20 +988,11 @@ Art. 64
 Inkrafttreten
 1
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
-
-1)
-
-BSG 721.0
-
-19
-
-426.11
-
 Art. 65
 Änderung eines Erlasses
 1
 Mit dem Inkrafttreten dieses Gesetzes wird folgender Erlass geändert:
-Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge 1)
+Gesetz vom 27. August 1981 über Bewirtschaftungsbeiträge 2)
 Art. 66
 Anpassung von Vorschriften und Plänen
 1
@@ -999,10 +1000,20 @@ Die Vorschriften und Pläne der Gemeinden und Regionen sind, soweit nötig,
 spätestens bei der nächsten umfassenden Revision der Ortsplanung den Bestimmungen dieses Gesetzes anzupassen.
 2
 
-Für das Verfahren gilt Artikel 146 des Baugesetzes 2) sinngemäss.
+1)
+2)
+3)
 
+Für das Verfahren gilt Artikel 146 des Baugesetzes3) sinngemäss.
+
+BSG 721.0
+Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1
+BSG 721.0
+
+426.11
 Bern, 15. September 1992
 
+20
 Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Vizestaatsschreiber: Krähenbühl
@@ -1010,15 +1021,9 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 3993 vom 17. November 1993:
 Inkraftsetzung auf den 1. Januar 1994
 
-1)
-2)
-
-Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1
-BSG 721.0
+21
 
 426.11
-
-20
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1241,7 +1246,7 @@ BAG-Fundstelle
 08-109
 08-109
 
-21
+426.11
 Beschluss
 10.04.2008
 10.04.2008
@@ -1258,8 +1263,38 @@ Beschluss
 23.11.2011
 23.11.2011
 23.11.2011
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
-426.11
+22
 Inkrafttreten
 01.01.2009
 01.01.2009
@@ -1276,6 +1311,36 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. 38 Abs. 3
@@ -1293,69 +1358,24 @@ Art. 37 Abs. 2
 Art. 52
 Art. 53
 Art. 53 Abs. 1
-
-Änderung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-
-BAG-Fundstelle
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-09-64
-09-64
-10-75
-12-29
-12-29
-12-29
-
-426.11
-
-22
-
-Änderungstabelle - nach Artikel
-Element
-Erlass
+Art. 9 Abs. 3
 Art. 11 Abs. 3
-Art. 12 Abs. 1, a
+Art. 12 Abs. 1, b
 Art. 12 Abs. 1, c
-Art. 13
-Art. 14 Abs. 2
-Art. 15
+Art. 14
+Art. 14 Abs. 1
 Art. 15 Abs. 1
 Art. 15 Abs. 3
 Art. 15 Abs. 3, a
-Art. 15 Abs. 3, i
-Art. 17 Abs. 1
-Art. 17 Abs. 1, a
-Art. 17 Abs. 1, b
-Art. 17 Abs. 1, c
-Art. 17 Abs. 1, d
-Art. 17 Abs. 3
+Art. 19 Abs. 3
 Art. 19 Abs. 4
 Art. 22 Abs. 2
 Art. 24 Abs. 3
 Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3
 Art. 27 Abs. 2
+Art. 31 Abs. 3
 Art. 31 Abs. 4
 Art. 32 Abs. 1
 Art. 33 Abs. 1
@@ -1365,29 +1385,235 @@ Art. 35 Abs. 2
 Art. 35 Abs. 3
 Art. 36 Abs. 4
 Art. 37 Abs. 1
-Art. 37 Abs. 2
-Art. 38 Abs. 2, a
-Art. 38 Abs. 2, b
-Art. 38 Abs. 3
-Art. 39
 Art. 39 Abs. 1
 Art. 39 Abs. 2
-Art. 40
+Art. 40 Abs. 1
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+09-64
+09-64
+10-75
+12-29
+12-29
+12-29
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+
+23
+Beschluss
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+
+426.11
+Inkrafttreten
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Element
 Art. 41 Abs. 3
 Art. 42 Abs. 1
 Art. 43 Abs. 1
+Art. 44 Abs. 3
+Art. 46 Abs. 1
+Art. 46 Abs. 2
+Art. 53 Abs. 4
+Art. 54 Abs. 2
+Art. 56 Abs. 1
+Art. 60 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+
+426.11
+
+24
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 9 Abs. 3
+Art. 11 Abs. 3
+Art. 11 Abs. 3
+Art. 12 Abs. 1, a
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, c
+Art. 12 Abs. 1, c
+Art. 13
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 15
+Art. 15 Abs. 1
+Art. 15 Abs. 1
+Art. 15 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 3, a
+Art. 15 Abs. 3, a
+Art. 15 Abs. 3, i
+Art. 17 Abs. 1
+Art. 17 Abs. 1, a
+Art. 17 Abs. 1, b
+Art. 17 Abs. 1, c
+Art. 17 Abs. 1, d
+Art. 17 Abs. 3
+Art. 19 Abs. 3
+Art. 19 Abs. 4
+Art. 19 Abs. 4
+Art. 22 Abs. 2
+Art. 22 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 3
+Art. 26 Abs. 1
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3
+Art. 27 Abs. 2
+Art. 27 Abs. 2
+Art. 31 Abs. 3
+Art. 31 Abs. 4
+Art. 31 Abs. 4
 
 Beschluss
 15.09.1992
+17.02.2021
 29.10.1997
+17.02.2021
+10.04.2008
+17.02.2021
+29.10.1997
+17.02.2021
+10.04.2008
+17.02.2021
+17.02.2021
 10.04.2008
 29.10.1997
-10.04.2008
-10.04.2008
 29.10.1997
+17.02.2021
 29.10.1997
-29.10.1997
+17.02.2021
 10.04.2008
+17.02.2021
 25.03.2002
 21.06.1995
 25.03.2002
@@ -1395,43 +1621,43 @@ Beschluss
 25.03.2002
 25.03.2002
 25.03.2002
+17.02.2021
 10.04.2008
+17.02.2021
 29.10.1997
+17.02.2021
 29.10.1997
+17.02.2021
 29.10.1997
+17.02.2021
+17.02.2021
+17.02.2021
 29.10.1997
+17.02.2021
+17.02.2021
 29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-29.10.1997
-24.03.2010
-10.04.2008
-28.01.2009
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-29.10.1997
-29.10.1997
-29.10.1997
+17.02.2021
 
 Inkrafttreten
 01.01.1994
+01.04.2021
 01.01.1998
+01.04.2021
+01.01.2009
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.2009
+01.04.2021
+01.04.2021
 01.01.2009
 01.01.1998
-01.01.2009
-01.01.2009
 01.01.1998
+01.04.2021
 01.01.1998
-01.01.1998
+01.04.2021
 01.01.2009
+01.04.2021
 01.05.2003
 01.01.1996
 01.05.2003
@@ -1439,44 +1665,44 @@ Inkrafttreten
 01.05.2003
 01.05.2003
 01.05.2003
+01.04.2021
 01.01.2009
+01.04.2021
 01.01.1998
+01.04.2021
 01.01.1998
+01.04.2021
 01.01.1998
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.1998
+01.04.2021
+01.04.2021
 01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
-01.11.2010
-01.01.2009
-01.09.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.1998
-01.01.1998
-01.01.1998
+01.04.2021
 
 Änderung
 Erstfassung
 geändert
-aufgehoben
+geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
 eingefügt
 Titel geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1493,15 +1719,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
@@ -1511,15 +1728,24 @@ geändert
 
 BAG-Fundstelle
 1993 d 5 | f 6
+21-016
 97-94
+21-016
+08-109
+21-016
+97-94
+21-016
+08-109
+21-016
+21-016
 08-109
 97-94
-08-109
-08-109
 97-94
+21-016
 97-94
-97-94
+21-016
 08-109
+21-016
 02-68
 95-110
 02-68
@@ -1527,36 +1753,63 @@ BAG-Fundstelle
 02-68
 02-68
 02-68
+21-016
 08-109
+21-016
 97-94
+21-016
 97-94
+21-016
 97-94
+21-016
+21-016
+21-016
 97-94
+21-016
+21-016
 97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-97-94
-10-75
-08-109
-09-64
-08-109
-08-109
-08-109
-08-109
-08-109
-97-94
-97-94
-97-94
+21-016
 
-23
+25
 Element
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 33 Abs. 1
+Art. 33 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 3
+Art. 36 Abs. 4
+Art. 36 Abs. 4
+Art. 37 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 2
+Art. 38 Abs. 2, a
+Art. 38 Abs. 2, b
+Art. 38 Abs. 3
+Art. 39
+Art. 39 Abs. 1
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 2
+Art. 40
+Art. 40 Abs. 1
+Art. 41 Abs. 3
+Art. 41 Abs. 3
+Art. 42 Abs. 1
+Art. 42 Abs. 1
+Art. 43 Abs. 1
+Art. 43 Abs. 1
 Art. 43 Abs. 1
 Art. 44 Abs. 3
+Art. 44 Abs. 3
+Art. 46 Abs. 1
+Art. 46 Abs. 2
 Art. 48
 Art. 52
 Art. 52
@@ -1564,17 +1817,47 @@ Art. 52
 Art. 53
 Art. 53 Abs. 1
 Art. 53 Abs. 4
-Art. 56 Abs. 1
-Art. 57 Abs. 1
-Art. 57 Abs. 2
-Art. 60
-Art. 61
-Art. 61
 
 426.11
 Beschluss
-10.04.2008
 29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+24.03.2010
+10.04.2008
+28.01.2009
+10.04.2008
+10.04.2008
+10.04.2008
+17.02.2021
+10.04.2008
+17.02.2021
+10.04.2008
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+17.02.2021
+29.10.1997
+10.04.2008
+17.02.2021
+29.10.1997
+17.02.2021
+17.02.2021
+17.02.2021
 10.04.2008
 18.06.1997
 27.11.2000
@@ -1582,16 +1865,46 @@ Beschluss
 23.11.2011
 23.11.2011
 29.10.1997
-29.10.1997
-14.12.2004
-14.12.2004
-10.04.2008
-10.04.2008
-28.01.2009
 
 Inkrafttreten
-01.01.2009
 01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.11.2010
+01.01.2009
+01.09.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.04.2021
+01.01.2009
+01.04.2021
+01.01.2009
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.04.2021
+01.01.1998
+01.01.2009
+01.04.2021
+01.01.1998
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2009
 01.01.1998
 01.01.2002
@@ -1599,10 +1912,136 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.1998
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+97-94
+21-016
+97-94
+21-016
+97-94
+21-016
+97-94
+21-016
+97-94
+21-016
+97-94
+21-016
+97-94
+21-016
+97-94
+21-016
+10-75
+08-109
+09-64
+08-109
+08-109
+08-109
+21-016
+08-109
+21-016
+08-109
+21-016
+97-94
+21-016
+97-94
+21-016
+97-94
+08-109
+21-016
+97-94
+21-016
+21-016
+21-016
+08-109
+97-130
+01-48
+12-29
+12-29
+12-29
+97-94
+
+426.11
+Element
+Art. 53 Abs. 4
+Art. 54 Abs. 2
+Art. 56 Abs. 1
+Art. 56 Abs. 1
+Art. 57 Abs. 1
+Art. 57 Abs. 2
+Art. 60
+Art. 60 Abs. 1
+Art. 61
+Art. 61
+
+26
+Beschluss
+17.02.2021
+17.02.2021
+29.10.1997
+17.02.2021
+14.12.2004
+14.12.2004
+10.04.2008
+17.02.2021
+10.04.2008
+28.01.2009
+
+Inkrafttreten
+01.04.2021
+01.04.2021
 01.01.1998
+01.04.2021
 01.01.2007
 01.01.2007
 01.01.2009
+01.04.2021
 01.01.2009
 01.09.2009
 
@@ -1613,29 +2052,19 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 Titel geändert
 geändert
 
 BAG-Fundstelle
-08-109
+21-016
+21-016
 97-94
-08-109
-97-130
-01-48
-12-29
-12-29
-12-29
-97-94
-97-94
+21-016
 06-129
 06-129
 08-109
+21-016
 08-109
 09-64
