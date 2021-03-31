@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.191"
 title: "Fleischkontrollverordnung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/104917/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201990/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20085"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Ordonnance
 sur le contrôle des viandes (OCoV)
-du 23.10.1996 (état au 01.01.2019)
+du 23.10.1996 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 47, 50 et 69 de la loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (loi sur les denrées alimentaires, LDAI) 1), l'article
 42 de l’ordonnance fédérale du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes (OAbCV) 2) et l’article 188, alinéa 1 de l’ordonnance fédérale du 23 avril 2008 sur la protection des animaux (OPAn) 3),
-sur proposition de la Direction de l'économie publique, *
+sur proposition de la Direction de l’économie publique, *
 arrête:
 
 1 Champ d'application
@@ -34,13 +34,15 @@ de traitement du gibier. *
 Art. 2
 Surveillance et coordination
 1
-Le Service vétérinaire cantonal exécute, sous la surveillance de l'Office de
-l'agriculture et de la nature et de la Direction de l'économie publique, les dispo sitions de la législation sur les denrées alimentaires relevant du champ d'application de la présente ordonnance. *
+L'Office des affaires vétérinaires exécute les dispositions de la législation sur
+les denrées alimentaires relevant du champ d'application de la présente ordonnance. *
 2
 
-Le Service vétérinaire cantonal, le Laboratoire cantonal et l'Office du médecin
-cantonal coordonnent leur activité d'exécution.
+L'Office des affaires vétérinaires, le Laboratoire cantonal et l'Office du médecin cantonal coordonnent leur activité d'exécution. *
+3
 
+Pour des tâches de contrôle spéciales, il peut être fait appel à la collaboration
+d'autres autorités.
 1)
 
 RS 817.0
@@ -55,10 +57,6 @@ RS 455.1
 
 2
 
-3
-
-Pour des tâches de contrôle spéciales, il peut être fait appel à la collaboration
-d'autres autorités.
 4
 
 Le Laboratoire cantonal ou d'autres laboratoires appropriés effectuent les
@@ -75,7 +73,7 @@ affectés au contrôle des animaux avant l’abattage et au contrôle des viande
 selon l’article 54 OAbCV. *
 2
 
-Le ou la vétérinaire cantonal(e) dirige le Service vétérinaire cantonal et assume notamment les tâches et les fonctions suivantes:
+Le ou la vétérinaire cantonal(e) dirige l'Office des affaires vétérinaires et assume notamment les tâches et les fonctions suivantes: *
 a*
 b
 c*
@@ -87,7 +85,7 @@ f*
 autorisation pour abattoirs et établissements de traitement du gibier,
 décision et coordination d'inspections, de prélèvements d'échantillons et
 d'analyses confiés aux organes de contrôle,
-décision de mesures selon les articles 34 à 37 LDAl2),
+décision de mesures selon les articles 34 à 37 LDAl 2),
 formation de base, formation qualifiante, formation continue et examen
 des organes de contrôle, dans la mesure où ce n’est pas l’Office fédéral
 de la sécurité alimentaire et des affaires vétérinaires (OSAV) qui est compétent,
@@ -102,10 +100,11 @@ Art. 5 *
 2. Organes chargés de l’inspection du bétail de boucherie et des
 viandes *
 1
-Afin d'assurer l’inspection du bétail de boucherie et des viandes, le Service
-vétérinaire cantonal fixe pour chaque abattoir et établissement de traitement du
+Afin d'assurer l’inspection du bétail de boucherie et des viandes, l'Office des
+affaires vétérinaires fixe pour chaque abattoir et établissement de traitement du
 gibier l’effectif nécessaire de vétérinaires officiels et d’auxiliaires officiels affectés au contrôle des animaux avant l’abattage et au contrôle des viandes ainsi
 que de suppléants et suppléantes. Il définit leur cahier des charges. *
+
 1)
 2)
 
@@ -120,23 +119,11 @@ RS 817.0
 
 Dans les petits établissements ou les établissements situés dans les régions
 de montagne et les régions périphériques, il peut charger de l’inspection du bétail de boucherie et des viandes des vétérinaires qui ne sont pas officiels. *
-3
+3–5
 
 …*
 
-4
-
-…*
-
-5
-
-…*
-
-Art. 6 *
-
-…
-
-Art. 7 *
+Art. 6–7 *
 
 …*
 
@@ -148,7 +135,7 @@ et continue des organes de contrôle sont régis par l’ordonnance fédérale
 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public. *
 2
 
-Le Service vétérinaire cantonal renseigne sur demande les personnes intéressées quant aux formations qualifiante et continue offertes par l’OSAV aux
+L'Office des affaires vétérinaires renseigne sur demande les personnes intéressées quant aux formations qualifiante et continue offertes par l’OSAV aux
 vétérinaires officiels et aux auxiliaires officiels affectés au contrôle des animaux
 avant l’abattage et au contrôle des viandes, ainsi que sur les établissements
 agréés pour la formation pratique. *
@@ -168,20 +155,20 @@ pesage des animaux abattus (OPAAb)1). *
 5…*
 Art. 10 *
 
+…
+
+6 Compensation des charges et voies de droit *
+Art. 11 *
+
 1)
 
-…
+…*
 
 RS 916.341.1
 
 817.191
 
 4
-
-6 Compensation des charges et voies de droit *
-Art. 11 *
-
-…*
 
 Art. 11a * Compensation des charges
 1
@@ -190,17 +177,17 @@ ainsi que les coûts de formation, d’équipement et d’infrastructure pour la
 en place du contrôle cantonal des viandes d’un montant total annuel de 580
 000 francs sont portés à la compensation des charges, en vertu de l’article 22
 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation
-des charges (LPFC)2).
+des charges (LPFC)1).
 Art. 12
 Voies de droit
 1
 Les décisions des vétérinaires officiels ou des vétérinaires officiellement chargés de l’inspection du bétail de boucherie et des viandes relatives aux mesures
 et aux certificats de conformité prévus par la LDAI peuvent être attaquées par
-voie d’opposition auprès du Service vétérinaire cantonal. *
+voie d’opposition auprès de l'Office des affaires vétérinaires. *
 2
 
-Les décisions sur opposition prises par le Service vétérinaire cantonal
-peuvent être attaquées par voie de recours auprès de la Direction de l'économie publique. *
+Les décisions sur opposition prises par l'Office des affaires vétérinaires
+peuvent être attaquées par voie de recours auprès de la Direction de l’économie, de l’énergie et de l’environnement. *
 3
 
 Les délais d’opposition et de recours sont régis par la LDAl. *
@@ -208,7 +195,7 @@ Les délais d’opposition et de recours sont régis par la LDAl. *
 4
 
 Pour le reste, la procédure de recours est régie par la loi du 23 mai 1989 sur
-la procédure et la juridiction administratives (LPJA) 3). *
+la procédure et la juridiction administratives (LPJA) 2). *
 Art. 13
 1
 …*
@@ -217,42 +204,45 @@ Poursuites pénales
 
 2
 
-Le Service vétérinaire cantonal dénonce à l'autorité de poursuite pénale les
+L'Office des affaires vétérinaires dénonce à l'autorité de poursuite pénale les
 infractions aux dispositions du droit régissant les denrées alimentaires. Dans
 les cas d’infraction de peu de gravité, les organes de contrôle peuvent renoncer à dénoncer l’acte. *
 
 7 Dispositions transitoire et finales
 Art. 14 *
 
-2)
-3)
-
-RSB 631.1
-RSB 155.21
-
 …
-
-5
-
-817.191
 
 Art. 15
 Modification de textes législatifs
 1
 Les textes législatifs suivants sont modifiés:
 1.
-2.
-3.
-4.
+1)
+2)
+3)
 
 Ordonnance du 21 septembre 1994 portant introduction de la loi fédérale
-sur les denrées alimentaires1):
+sur les denrées alimentaires3):
+RSB 631.1
+RSB 155.21
+RSB 817.0
+
+5
+
+817.191
+
+2.
+
 Ordonnance du 25 novembre 1981 d'exécution de la législation fédérale
-sur les épizooties2):
+sur les épizooties1):
 Ordonnance du 24 avril 1985 portant introduction de la législation fédérale
-sur la protection des animaux3):
+sur la protection des animaux2):
 Ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale4):
+cantonale3):
+
+3.
+4.
 
 Art. 16
 Abrogation d'un texte législatif
@@ -282,27 +272,23 @@ l'économie publique présente au Conseil-exécutif d'ici fin 2016 une adaptatio
 du montant prévu par l'article 11a, afin de corriger les éventuelles différences
 qui seraient apparues entre le budget et le compte annuel 2014.
 
+Berne, le 23 octobre 1996
+
 1)
 2)
 3)
-4)
 
-RSB 817.0
+Au nom du Conseil-exécutif,
+le président: Lauri
+le chancelier: Nuspliger
+
 Abrogée par O cantonale du 3. 11. 1999 sur les épizooties; RSB 916.51
 Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
 RSB 154.21
 
 817.191
-Berne, le 23 octobre 1996
 
 6
-Au nom du Conseil-exécutif,
-le président: Lauri
-le chancelier: Nuspliger
-
-7
-
-817.191
 
 Tableau des modifications par date de décision
 Décision
@@ -474,8 +460,8 @@ abrogé
 modifié
 abrogé
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -523,7 +509,7 @@ modifié
 12-60
 18-082
 
-817.191
+7
 Décision
 14.11.2018
 14.11.2018
@@ -545,8 +531,17 @@ Décision
 14.11.2018
 14.11.2018
 14.11.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
-8
+817.191
 Entrée en vigueur
 01.01.2019
 01.01.2019
@@ -568,6 +563,15 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -595,6 +599,15 @@ Art. 12 al. 1
 Art. 12 al. 4
 Art. 13 al. 1
 Art. 13 al. 2
+Préambule
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 2
+Art. 5 al. 1
+Art. 8 al. 2
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 13 al. 2
 
 modifié
 modifié
@@ -616,6 +629,15 @@ modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 18-082
 18-082
@@ -637,10 +659,19 @@ modifié
 18-082
 18-082
 18-082
-
-9
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 817.191
+
+8
 
 Tableau des modifications par disposition
 Elément
@@ -650,12 +681,16 @@ Décision
 Texte législatif
 Préambule
 Préambule
+Préambule
 Art. 1
 Art. 1 al. 1
 Art. 1 al. 1
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
 Art. 3 al. 1
 Art. 3 al. 1
+Art. 3 al. 2
 Art. 3 al. 2, a
 Art. 3 al. 2, a
 Art. 3 al. 2, c
@@ -668,6 +703,7 @@ Art. 4
 Art. 5
 Art. 5
 Art. 5
+Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 2
@@ -683,21 +719,20 @@ Art. 8
 Art. 8 al. 1
 Art. 8 al. 2
 Art. 8 al. 2
-Art. 8 al. 3
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 2
-Titre 5
 
 23.10.1996
 21.10.2009
 14.11.2018
+17.02.2021
 21.10.2009
 04.07.2012
 14.11.2018
 22.10.2003
+17.02.2021
+17.02.2021
 21.10.2009
 14.11.2018
+17.02.2021
 21.10.2009
 14.11.2018
 14.11.2018
@@ -712,6 +747,7 @@ Titre 5
 04.07.2012
 04.07.2012
 14.11.2018
+17.02.2021
 04.07.2012
 14.11.2018
 04.07.2012
@@ -724,23 +760,22 @@ Titre 5
 21.10.2009
 14.11.2018
 04.07.2012
-14.11.2018
-04.07.2012
-14.11.2018
-21.10.2009
-14.11.2018
 14.11.2018
 
 Entrée en vigueur
 01.01.1997
 01.01.2010
 01.01.2019
+01.04.2021
 01.01.2010
 01.01.2013
 01.01.2019
 01.01.2004
+01.04.2021
+01.04.2021
 01.01.2010
 01.01.2019
+01.04.2021
 01.01.2010
 01.01.2019
 01.01.2019
@@ -755,6 +790,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2019
+01.04.2021
 01.01.2013
 01.01.2019
 01.01.2013
@@ -767,11 +803,6 @@ Entrée en vigueur
 01.01.2010
 01.01.2019
 01.01.2013
-01.01.2019
-01.01.2013
-01.01.2019
-01.01.2010
-01.01.2019
 01.01.2019
 
 Modification
@@ -794,6 +825,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 titre modifié
@@ -802,6 +837,7 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -814,21 +850,20 @@ modifié
 modifié
 modifié
 modifié
-abrogé
-modifié
-modifié
-abrogé
-abrogé
 
 96-96
 09-125
 18-082
+21-016
 09-125
 12-60
 18-082
 03-97
+21-016
+21-016
 09-125
 18-082
+21-016
 09-125
 18-082
 18-082
@@ -843,6 +878,7 @@ abrogé
 12-60
 12-60
 18-082
+21-016
 12-60
 18-082
 12-60
@@ -856,20 +892,21 @@ abrogé
 18-082
 12-60
 18-082
-12-60
-18-082
-09-125
-18-082
-18-082
+
+9
 
 817.191
-
-10
 
 Elément
 
 Décision
 
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 2
+Titre 5
 Art. 10
 Titre 6
 Titre 6
@@ -880,10 +917,13 @@ Art. 11 al. 1
 Art. 11a
 Art. 12 al. 1
 Art. 12 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
 Art. 12 al. 2
 Art. 12 al. 3
 Art. 12 al. 4
 Art. 13 al. 1
+Art. 13 al. 2
 Art. 13 al. 2
 Art. 14
 Titre T1
@@ -891,6 +931,12 @@ Art. T1-1
 Titre T2
 Art. T2-1
 
+17.02.2021
+04.07.2012
+14.11.2018
+21.10.2009
+14.11.2018
+14.11.2018
 14.11.2018
 04.07.2012
 14.11.2018
@@ -901,11 +947,14 @@ Art. T2-1
 04.07.2012
 21.10.2009
 14.11.2018
+17.02.2021
 29.10.2008
+17.02.2021
 21.10.2009
 14.11.2018
 14.11.2018
 14.11.2018
+17.02.2021
 21.10.2009
 21.10.2009
 21.10.2009
@@ -913,6 +962,12 @@ Art. T2-1
 04.07.2012
 
 Entrée en vigueur
+01.04.2021
+01.01.2013
+01.01.2019
+01.01.2010
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2013
 01.01.2019
@@ -923,11 +978,14 @@ Entrée en vigueur
 01.01.2014
 01.01.2010
 01.01.2019
+01.04.2021
 01.01.2009
+01.04.2021
 01.01.2010
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
 01.01.2010
 01.01.2010
 01.01.2010
@@ -938,6 +996,12 @@ Modification
 
 Référence ROB
 
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
 abrogé
 modifié
 modifié
@@ -951,7 +1015,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 abrogé
+modifié
 modifié
 abrogé
 introduit
@@ -959,6 +1026,12 @@ introduit
 introduit
 introduit
 
+21-016
+12-60
+18-082
+09-125
+18-082
+18-082
 18-082
 12-60
 18-082
@@ -969,11 +1042,14 @@ introduit
 12-60
 09-125
 18-082
+21-016
 08-122
+21-016
 09-125
 18-082
 18-082
 18-082
+21-016
 09-125
 09-125
 09-125
