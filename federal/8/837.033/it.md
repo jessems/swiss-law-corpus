@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Ordinanza del 20 marzo 2020 sulle misure nel settore dell'assicurazione contro la disoccupazione riguardo al coronavirus (COVID-19) (Ordinanza COVID-19 assicurazione contro la disoccupazione)"
 lang: "it"
-version: "2021-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210121/it/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210121-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle misure nel settore dell’assicurazione contro la disoccupazi
 
 (Ordinanza COVID-19 assicurazione contro la disoccupazione)
 
-del 20 marzo 2020 (Stato 21 gennaio 2021)
+del 20 marzo 2020 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -113,11 +113,15 @@ In deroga all’articolo 38 capoverso 3 lettere b e c LADI[^10], il datore di la
 
 <sup>4bis</sup> La durata di validità secondo il capoverso 4 è prorogata fino al 31 marzo 2021.[^34]
 
-<sup>5</sup> L’articolo 8*f* ha effetto sino al 30 giugno 2021.[^35]
+<sup>4ter</sup> La durata di validità secondo i capoversi 4 e 4<sup>bis</sup> è prorogata fino al 30 giugno 2021.[^35]
 
-<sup>6</sup> L’articolo 3 ha effetto sino al 31 marzo 2021.[^36]
+<sup>5</sup> L’articolo 8*f* ha effetto sino al 30 giugno 2021.[^36]
 
-<sup>7</sup> L’articolo 4 ha effetto sino al 30 giugno 2021.[^37]
+<sup>6</sup> L’articolo 3 ha effetto sino al 31 marzo 2021.[^37]
+
+<sup>6bis</sup> La durata di validità secondo il capoverso 6 è prorogata fino al 30 giugno 2021.[^38]
+
+<sup>7</sup> L’articolo 4 ha effetto sino al 30 giugno 2021.[^39]
 
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I 8 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19 alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
@@ -153,6 +157,8 @@ In deroga all’articolo 38 capoverso 3 lettere b e c LADI[^10], il datore di la
 [^32]: Introdotto dal n. I dell’O del 20 gen. 2021, in vigore dal 21 gen. 2021 (RU 2021 16).
 [^33]: Introdotto dal n. I dell’O del 12 ago. 2020, in vigore dal 1° set. 2020 (RU 2020 3569).
 [^34]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 6449).
-[^35]: Introdotto dal n. I dell’O del 28 ott. 2020, in vigore dal 1° set. 2020 (RU 2020 4517).
-[^36]: Introdotto dal n. I dell’O del 20 gen. 2021, in vigore dal 21 gen. 2021 (RU 2021 16).
+[^35]: Introdotto dal n. I dell’O del 19 mar. 2021 (Prolungamento della procedura semplificata e dell’abolizione del periodo d’attesta), in vigore dal 1° apr. 2021 (RU 2021 169).
+[^36]: Introdotto dal n. I dell’O del 28 ott. 2020, in vigore dal 1° set. 2020 (RU 2020 4517).
 [^37]: Introdotto dal n. I dell’O del 20 gen. 2021, in vigore dal 21 gen. 2021 (RU 2021 16).
+[^38]: Introdotto dal n. I dell’O del 19 mar. 2021 (Prolungamento della procedura semplificata e dell’abolizione del periodo d’attesta), in vigore dal 1° apr. 2021 (RU 2021 169).
+[^39]: Introdotto dal n. I dell’O del 20 gen. 2021, in vigore dal 21 gen. 2021 (RU 2021 16).
