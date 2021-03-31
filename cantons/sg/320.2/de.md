@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.2"
 title: "Gesetz über die Spitalverbunde"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.2/versions/2159/show_as_json"
+version: "2021-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.2/versions/3134/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15537"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Spitalverbunde
 
 (GSV)
 
-vom 22.09.2002 (Stand 01.01.2017)
+vom 22.09.2002 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -43,11 +43,14 @@ als Gesetz:[^3]
 
 ###### Art. 2<sup>bis</sup>\* Standorte
 
-<sup>1</sup> Der Kantonsrat legt die Spitalstandorte fest.
+<sup>1</sup> Der Kantonsrat legt fest:\*
+
+- a)\* die Spitalstandorte;
+- b)\* die Standorte mit einem Gesundheits- und Notfallzentrum, das über ein auf den regionalen Bedarf abgestimmtes Notfallversorgungsangebot verfügt.
 
 ###### Art. 3\* Aufgaben a) allgemein
 
-<sup>1</sup> Der Spitalverbund trägt bei:
+<sup>1</sup> Der Spitalverbund trägt insbesondere bei:\*
 
 - a) zur bedarfsgerechten Spitalversorgung;
 - b) zur Notfallversorgung bei Krankheit und Unfall;
@@ -58,6 +61,20 @@ als Gesetz:[^3]
 <sup>1</sup> Die Regierung konkretisiert die Aufgaben des Spitalverbundes im Leistungsauftrag.
 
 <sup>2</sup> Der Leistungsauftrag kann das Leistungsangebot an Spitalstandorten vorgeben.
+
+###### Art. 4<sup>bis</sup>\* c) weitere Leistungen 1. Grundsatz
+
+<sup>1</sup> Der Spitalverbund kann weitere Leistungen mit Bezug zur Gesundheitsversorgung anbieten, soweit die Erfüllung des Leistungsauftrags und die langfristige Gesundheitsversorgung nicht beeinträchtigt werden.
+
+<sup>2</sup> Die mit weiteren Leistungen verbundenen Kosten und Erträge werden separat erfasst und ausgewiesen.
+
+###### Art. 4<sup>ter</sup>\* 2. Gesundheits- und Notfallzentren
+
+<sup>1</sup> Der Spitalverbund betreibt an den nach Art. 2<sup>bis</sup> Bst. b dieses Erlasses festgelegten Standorten Gesundheits- und Notfallzentren, soweit dieses Angebot nicht hinreichend durch private Leistungserbringer aufgebaut und sichergestellt wird. Er arbeitet soweit möglich mit privaten Leistungserbringern zusammen.
+
+###### Art. 4<sup>quater</sup>\* 3. weitere ambulante Leistungen
+
+<sup>1</sup> Der Spitalverbund kann weitere ambulante Leistungen ausserhalb der Spitalinfrastruktur und der Gesundheits- und Notfallzentren anbieten, soweit eine bedarfsgerechte Versorgung nicht hinreichend durch private Leistungserbringer sichergestellt wird.
 
 # (2.) II. Organe
 
@@ -276,8 +293,15 @@ nGS 37–84
 | Art. 1 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
 | Art. 2 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
 | Art. 2<sup>bis</sup> | eingefügt | 41–7 | 22.11.2005 | *keine Angabe* |
+| Art. 2<sup>bis</sup>, Abs. 1 | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 2<sup>bis</sup>, Abs. 1, a) | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 2<sup>bis</sup>, Abs. 1, b) | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
 | Art. 3 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
 | Art. 4 | geändert | 47–44 | 31.01.2012 | *keine Angabe* |
+| Art. 4<sup>bis</sup> | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 4<sup>ter</sup> | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 4<sup>quater</sup> | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
 | Art. 5 | geändert | 41–7 | 22.11.2005 | *keine Angabe* |
 | Art. 5 | Artikeltitel geändert | 2016-047 | 04.08.2015 | 01.06.2016 |
 | Art. 5, Abs. 1 | geändert | 2016-047 | 04.08.2015 | 01.06.2016 |
@@ -361,6 +385,13 @@ nGS 37–84
 | 28.06.2016 | 28.06.2016 | Art. 17<sup>decies</sup> | eingefügt | 2016-077 |
 | 28.06.2016 | 01.01.2017 | Art. 18 | aufgehoben | 2016-077 |
 | 28.06.2016 | 01.01.2017 | Art. 23 | eingefügt | 2016-077 |
+| 02.02.2021 | 01.04.2021 | Art. 2<sup>bis</sup>, Abs. 1 | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 2<sup>bis</sup>, Abs. 1, a) | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 2<sup>bis</sup>, Abs. 1, b) | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 3, Abs. 1 | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 4<sup>bis</sup> | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 4<sup>ter</sup> | eingefügt | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 4<sup>quater</sup> | eingefügt | 2021-026 |
 
 [^1]: ABl 2001, 2671 ff.
 [^2]: sGS 111.1.
