@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Verordnung vom 4. Dezember 2009 über verwaltungspolizeiliche Massnahmen des Bundesamtes für Polizei und über das Informationssystem HOOGAN (VVMH)"
 short: "VVMH"
 lang: "de"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130201/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20130201-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2009-847-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Verordnung <br>über verwaltungspolizeiliche Massnahmen <br>des Bundesamtes für Polizei und <br>über das Informationssystem HOOGAN<br>(VVMH)**<sup>[^1]</sup>**
 
-vom 4. Dezember 2009 (Stand am 1. Februar 2013)
+vom 4. Dezember 2009 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -30,7 +30,7 @@ Diese Verordnung regelt:
 
 - a. die Durchführung verwaltungspolizeilicher Massnahmen, gestützt auf das BWIS, durch das Bundesamt für Polizei (fedpol);
 - b. das Informationssystem HOOGAN von fedpol;
-- c. …[^4]
+- c. ...[^4]
 
 ###### Art. 2[^5]
 
@@ -226,7 +226,7 @@ Es weist den Empfänger oder die Empfängerin darauf hin, dass:
 Für die Gewährleistung der Datensicherheit gelten:
 
 - a. Artikel 20 der Verordnung vom 14. Juni 1993[^26] zum Bundesgesetz über den Datenschutz (VDSG);
-- b. die Verordnung vom 26. September 2003[^27] (BinfV) über die Informatik und Telekommunikation in der Bundesverwaltung.
+- b.[^27] die Cyberrisikenverordnung vom 27. Mai 2020[^28].
 
 <sup>2</sup>
 
@@ -236,9 +236,9 @@ Fedpol regelt in einem Bearbeitungsreglement:
 - b. die automatische Protokollierung der eingegebenen Daten;
 - c. die technischen Anforderungen, denen die Endgeräte der Benutzerinnen und Benutzer genügen müssen.
 
-# 5. Abschnitt: …
+# 5. Abschnitt: ...
 
-###### Art. 14–28[^28]
+###### Art. 14–28[^29]
 
 # 6. Abschnitt: Inkrafttreten
 
@@ -312,5 +312,6 @@ Anhang
 [^24]: Fassung gemäss Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^25]: Eingefügt durch Ziff. I der V vom 14. Dez. 2012, in Kraft seit 1. Febr. 2013 (AS 2013 1).
 [^26]: SR 235.11
-[^27]: SR 172.010.58
-[^28]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
+[^27]: Fassung gemäss Anhang Ziff. 1 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^28]: SR 120.73
+[^29]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2012, mit Wirkung seit 1. Jan. 2013 (AS 2012 6781).
