@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Justizvollzug"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/119172/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200859/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Justizvollzug (Justizvollzugsverordnung, JVV)
-vom 22.08.2018 (Stand 01.12.2018)
+vom 22.08.2018 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 3, Artikel 10 Absatz 3, Artikel 11 Absatz 2, Artikel
@@ -28,22 +28,22 @@ beschliesst:
 
 1 Organisation und Aufgaben
 1.1 Behörden des Justizvollzugs
-1.1.1 Zuständige Stellen der Polizei- und Militärdirektion
+1.1.1 Zuständige Stellen der Sicherheitsdirektion *
 Art. 1
 Amt für Justizvollzug (AJV)
 1
 Das Amt für Justizvollzug (AJV) ist die für den Justizvollzug zuständige Stelle
-der Polizei- und Militärdirektion. Artikel 2 bleibt vorbehalten.
+der Sicherheitsdirektion. Artikel 2 bleibt vorbehalten. *
 2
 
 Es erlässt ein Organisationsreglement.
 
 Art. 2
-Amt für Migration und Personenstand (MIP)
+Amt für Bevölkerungsdienste (ABEV) *
 1
-Der Migrationsdienst (MIDI) des Amts für Migration und Personenstand (MIP)
-ist die zuständige Stelle der Polizei- und Militärdirektion für den Vollzug der
-strafrechtlichen Landesverweisung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 1937 (StGB) 3) und erlässt die damit zusammenhängenden Anordnungen.
+Der Migrationsdienst (MIDI) des Amts für Bevölkerungsdienste (ABEV) ist die
+zuständige Stelle der Sicherheitsdirektion für den Vollzug der strafrechtlichen
+Landesverweisung nach dem Schweizerischen Strafgesetzbuch vom 21. Dezember 1937 (StGB)3) und erlässt die damit zusammenhängenden Anordnungen. *
 
 1)
 
@@ -256,13 +256,12 @@ die Hausordnung,
 g
 die Bestätigung der Kenntnisnahme des Gesuchs durch die Standortgemeinde.
 3
-Die Polizei- und Militärdirektion entscheidet über das Gesuch.
+Die Sicherheitsdirektion entscheidet über das Gesuch. *
 Art. 15
 Aufsicht
 1
 Das AJV übt die Aufsicht über den Vollzug von Freiheitsstrafen und freiheitsentziehenden strafrechtlichen Massnahmen an Erwachsenen in den privaten
-Einrichtungen aus und informiert die Polizei- und Militärdirektion periodisch und
-im Ereignisfall.
+Einrichtungen aus und informiert die Sicherheitsdirektion periodisch und im Ereignisfall. *
 2
 
 Es kann mit Kontrollbesuchen überprüfen, ob die gesetzlichen Vorschriften
@@ -283,7 +282,8 @@ Eine Bewilligung zum Vollzug von Freiheitsstrafen und freiheitsentziehenden
 strafrechtlichen Massnahmen an Erwachsenen wird auf unbestimmte Zeit erteilt.
 2
 
-Die Polizei- und Militärdirektion kann die Bewilligung dauerhaft oder vorübergehend entziehen, wenn
+Die Sicherheitsdirektion kann die Bewilligung dauerhaft oder vorübergehend
+entziehen, wenn *
 a
 
 die private Einrichtung die gesetzlichen Vorschriften oder die Auflagen der
@@ -308,13 +308,12 @@ Das Gesuch muss sinngemäss insbesondere die Angaben und Unterlagen
 nach der Sozialhilfegesetzgebung enthalten.
 3
 
-Die Polizei- und Militärdirektion entscheidet über das Gesuch.
+Die Sicherheitsdirektion entscheidet über das Gesuch. *
 
 Art. 18
 Aufsicht
 1
-Das AJV übt die Aufsicht über den Betrieb in den privaten Einrichtungen sinngemäss nach der Sozialhilfegesetzgebung aus und informiert die Polizei- und
-Militärdirektion periodisch und im Ereignisfall.
+Das AJV übt die Aufsicht über den Betrieb in den privaten Einrichtungen sinngemäss nach der Sozialhilfegesetzgebung aus und informiert die Sicherheitsdirektion periodisch und im Ereignisfall. *
 2
 
 Es kann mit Kontrollbesuchen überprüfen, ob die gesetzlichen Vorschriften
@@ -361,7 +360,7 @@ Bewilligt die Strafbehörde den vorzeitigen Straf- und Massnahmenvollzug,
 teilt sie dies den BVD unverzüglich mit.
 2
 
-Die BVD verfügen den Zeitpunkt des Antritts und den Vollzugsort des vorzeiti gen Straf- und Massnahmenvollzugs.
+Die BVD verfügen den Zeitpunkt des Antritts und den Vollzugsort des vorzeitigen Straf- und Massnahmenvollzugs.
 Art. 22
 
 Mitteilung und Übermittlung des Strafentscheids und der Strafakten
@@ -969,7 +968,7 @@ Umfang des Anspruchs auf Arbeitsentgelt
 Die eingewiesene Person hat vollen Anspruch auf das Arbeitsentgelt bei amtlichen Besuchen, Gerichtsterminen, Therapiesitzungen, Arztbesuchen, Ausund Weiterbildungen sowie Besuchen von im Anwaltsregister registrierten Anwältinnen und Anwälten, die während den ordentlichen Arbeitszeiten stattfinden.
 2
 
-Sie hat Anspruch auf ein reduziertes Arbeitsentgelt, das mindestens der Hälf te des mittleren Ansatzes entspricht, bei Krankheit, Unfall, unverschuldeter
+Sie hat Anspruch auf ein reduziertes Arbeitsentgelt, das mindestens der Hälfte des mittleren Ansatzes entspricht, bei Krankheit, Unfall, unverschuldeter
 Arbeitsunfähigkeit und fehlender Arbeitsmöglichkeit.
 3
 
@@ -2119,7 +2118,7 @@ Stammdaten der eingewiesenen Person:
 7. Aufenthalts- und Niederlassungsbewilligung,
 8. Adressen,
 9. Versichertennummer nach dem Bundesgesetz vom 20. Dezember
-1946 über die Alters- und Hinterlassenenversicherung (AHVG)1),
+1946 über die Alters- und Hinterlassenenversicherung (AHVG) 1),
 10. Krankenkasse und Versichertennummer,
 11. Konfession,
 Behörden des Justizvollzugs und Vollzugseinrichtungen,
@@ -2553,8 +2552,8 @@ vorläufigen Festnahmen,
 polizeilichem Gewahrsam und Sicherheitsgewahrsam,
 Untersuchungs- und Sicherheitshaft.
 2
-Das MIP trägt bei Einweisungen durch Behörden des Kantons Bern die
-Vollzugskosten bei freiheitsentziehenden Zwangsmassnahmen des Ausländerrechts.
+Das ABEV trägt bei Einweisungen durch Behörden des Kantons Bern die
+Vollzugskosten bei freiheitsentziehenden Zwangsmassnahmen des Ausländerrechts. *
 3
 
 Die einweisende Behörde des Kantons Bern trägt die Vollzugskosten bei ausserdienstlichem Arrest und Ersatzfreiheitsstrafen nach dem MStG.
@@ -2571,7 +2570,7 @@ Schweiz
 1
 Die persönlichen Auslagen von ausländischen Eingewiesenen ohne Wohnsitz
 in der Schweiz werden bei Einweisungen durch Behörden des Kantons Bern in
-den Vollzug einer freiheitsentziehenden Zwangsmassnahme des Ausländerrechts subsidiär vom MIP getragen.
+den Vollzug einer freiheitsentziehenden Zwangsmassnahme des Ausländerrechts subsidiär vom ABEV getragen. *
 2
 
 Sie werden bei Einweisungen durch Behörden des Kantons Bern in den
@@ -2658,18 +2657,73 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 22.08.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Titel 1.1.1
+Art. 1 Abs. 1
+Art. 2
+Art. 2 Abs. 1
+Art. 14 Abs. 3
+Art. 15 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 3
+Art. 18 Abs. 1
+Art. 150 Abs. 2
+Art. 151 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-060
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 51
 
@@ -2678,15 +2732,70 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Titel 1.1.1
+Art. 1 Abs. 1
+Art. 2
+Art. 2 Abs. 1
+Art. 14 Abs. 3
+Art. 15 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 3
+Art. 18 Abs. 1
+Art. 150 Abs. 2
+Art. 151 Abs. 1
 
 Beschluss
 22.08.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-060
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
