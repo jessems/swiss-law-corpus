@@ -3,354 +3,217 @@ jurisdiction: "BE"
 number: "901.1"
 title: "Wirtschaftsförderungsgesetz"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/101401/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253651/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19763"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
-
-901.1
-
 Wirtschaftsförderungsgesetz (WFG)
-vom 12.03.1997 (Stand 01.01.2005)
+
+vom 12.03.1997 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 50 der Kantonsverfassung1),
+
+in Ausführung von Artikel 50 der Kantonsverfassung[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Ziele
-1
-Der Kanton strebt eine Stärkung der bernischen Wirtschaftskraft und Wettbewerbsfähigkeit durch eine nachhaltige, umwelt- und sozialverträgliche
-wirtschaftliche Entwicklung an.
-2
+# 1 Allgemeines
 
-Sofern es die Wirtschaftslage erfordert, kann er besondere Massnahmen treffen, die auf einzelne Regionen ausgerichtet werden können.
-3
+###### Art. 1 Ziele
 
-Er berücksichtigt insbesondere seine Entwicklungsziele sowie diejenigen der
-Regionen und vermeidet einen direkten Einfluss auf den Wettbewerb.
-Art. 2
-Grundsätze
-1
-Der Kanton setzt sich für bessere Rahmenbedingungen für die bernische
-Wirtschaft ein, fördert die Zusammenarbeit zwischen den Kantonen und unterstützt die Innovation, die Öffnung nach aussen sowie strukturelle Verbesserungen.
-2
+<sup>1</sup> Der Kanton strebt eine Stärkung der bernischen Wirtschaftskraft und Wettbewerbsfähigkeit durch eine nachhaltige, umwelt- und sozialverträgliche wirtschaftliche Entwicklung an.
 
-Er stellt die Eigenverantwortung der Wirtschaft in den Vordergrund.
+<sup>2</sup> Sofern es die Wirtschaftslage erfordert, kann er besondere Massnahmen treffen, die auf einzelne Regionen ausgerichtet werden können.
 
-3
+<sup>3</sup> Er berücksichtigt insbesondere seine Entwicklungsziele sowie diejenigen der Regionen und vermeidet einen direkten Einfluss auf den Wettbewerb.
 
-In ausgewählten Fällen kann er seine Tätigkeiten durch Leistungen zugunsten
-einzelner Unternehmen der Privatwirtschaft ergänzen.
-Art. 3
-Aufgaben der Wirtschaftsförderung
-1
-Die Wirtschaftsförderung nimmt insbesondere folgende Aufgaben wahr:
-a
+###### Art. 2 Grundsätze
 
-1)
+<sup>1</sup> Der Kanton setzt sich für bessere Rahmenbedingungen für die bernische Wirtschaft ein, fördert die Zusammenarbeit zwischen den Kantonen und unterstützt die Innovation, die Öffnung nach aussen sowie strukturelle Verbesserungen.
 
-Standortpromotion, um den Wirtschaftsstandort Kanton Bern als Teil der
-Wirtschaftsräume Mittelland, Jurabogen und Schweiz bekannt zu machen,
+<sup>2</sup> Er stellt die Eigenverantwortung der Wirtschaft in den Vordergrund.
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-97-123
+<sup>3</sup> In ausgewählten Fällen kann er seine Tätigkeiten durch Leistungen zugunsten einzelner Unternehmen der Privatwirtschaft ergänzen.
 
-901.1
+###### Art. 3 Aufgaben der Wirtschaftsförderung
 
-2
+<sup>1</sup> Die Wirtschaftsförderung nimmt insbesondere folgende Aufgaben wahr:
 
-b
+- a Standortpromotion, um den Wirtschaftsstandort Kanton Bern als Teil der Wirtschaftsräume Mittelland, Jurabogen und Schweiz bekannt zu machen,
+- b Anlaufstelle, um zwischen Wirtschaft und Verwaltung zu vermitteln, den Zugang zu Technologie-, Markt- und Managementkenntnissen zu verbessern sowie die Zusammenarbeit und den Erfahrungsaustausch zu fördern,
+- c Vermittlung von Grundstücken und
+- d Handelsförderung.
 
-Anlaufstelle, um zwischen Wirtschaft und Verwaltung zu vermitteln, den
-Zugang zu Technologie-, Markt- und Managementkenntnissen zu verbessern sowie die Zusammenarbeit und den Erfahrungsaustausch zu fördern,
-c
-Vermittlung von Grundstücken und
-d
-Handelsförderung.
-2
-Sie kann neue Vorhaben bernischer Unternehmen sowie die Gründung und
-die Ansiedlung neuer Unternehmen im Kanton Bern mit Geld oder geldwerten
-Leistungen (Beiträgen) unterstützen.
-3
+<sup>2</sup> Sie kann neue Vorhaben bernischer Unternehmen sowie die Gründung und die Ansiedlung neuer Unternehmen im Kanton Bern mit Geld oder geldwerten Leistungen (Beiträgen) unterstützen.
 
-Sie vollzieht zudem Wirtschaftsförderungsprogramme des Bundes.
+<sup>3</sup> Sie vollzieht zudem Wirtschaftsförderungsprogramme des Bundes. \*
 
-Art. 4 *
-Vollzug
-1
-Die Förderung der Wirtschaft ist Aufgabe der Volkswirtschaftsdirektion.
-2
+###### Art. 4 \* Vollzug
 
-Die Ausgabenbefugnisse des Volks und des Grossen Rates werden im Bereich der Wirtschaftsförderung dem Regierungsrat übertragen.
-Art. 5
-Zusammenarbeit
-1
-Die Wirtschaftsförderung arbeitet mit dem Bund, mit anderen Kantonen, mit
-Gemeinden sowie mit Wirtschafts- und regionalen Organisationen zusammen.
-2
+<sup>1</sup> Die Förderung der Wirtschaft ist Aufgabe der Wirtschafts-, Energie- und Umweltdirektion. \*
 
-Sie kann mit einem Leistungsauftrag eigene Aufgaben für eine bestimmte Zeit
-ganz oder teilweise Dritten übertragen, insbesondere an
-a
-b
-c
+<sup>2</sup> Die Ausgabenbefugnisse des Volks und des Grossen Rates werden im Bereich der Wirtschaftsförderung dem Regierungsrat übertragen.
 
-Technologievermittlungsstellen und Gründerzentren,
-Volkswirtschaftskammern und regionale Organisationen sowie
-Bürgschaftsgenossenschaften.
+###### Art. 5 Zusammenarbeit
 
-Art. 6
+<sup>1</sup> Die Wirtschaftsförderung arbeitet mit dem Bund, mit anderen Kantonen, mit Gemeinden sowie mit Wirtschafts- und regionalen Organisationen zusammen.
 
-Beiträge
-1. Starthilfebeiträge
-1
-Die Wirtschaftsförderung kann Organisationen, die im Sinne dieses Gesetzes
-tätig sind, befristete Starthilfebeiträge ausrichten.
-2
+<sup>2</sup> Sie kann mit einem Leistungsauftrag eigene Aufgaben für eine bestimmte Zeit ganz oder teilweise Dritten übertragen, insbesondere an
 
-Der Beitrag wird aufgrund einer Leistungsvereinbarung festgelegt und darf 50
-Prozent der anrechenbaren Kosten nicht überschreiten.
-3
+- a Technologievermittlungsstellen und Gründerzentren,
+- b Volkswirtschaftskammern und regionale Organisationen sowie
+- c Bürgschaftsgenossenschaften.
 
-Es besteht kein Rechtsanspruch auf einen Beitrag.
+###### Art. 6 Beiträge 1. Starthilfebeiträge
 
-Art. 7
-2. Kapitalbeiträge
-1
-Der Kanton kann Bürgschaftsgenossenschaften Kapitalbeiträge gewähren.
-2
+<sup>1</sup> Die Wirtschaftsförderung kann Organisationen, die im Sinne dieses Gesetzes tätig sind, befristete Starthilfebeiträge ausrichten.
 
-Die Wirtschaftsförderung schliesst in diesem Fall eine Leistungsvereinbarung
-ab, mit welcher insbesondere die Erfüllung der Voraussetzungen gemäss Artikel 10 sichergestellt wird.
+<sup>2</sup> Der Beitrag wird aufgrund einer Leistungsvereinbarung festgelegt und darf 50 Prozent der anrechenbaren Kosten nicht überschreiten.
 
-3
+<sup>3</sup> Es besteht kein Rechtsanspruch auf einen Beitrag.
 
-901.1
+###### Art. 7 2. Kapitalbeiträge
 
-2 Massnahmen zugunsten einzelner Unternehmen
-Art. 8
-Anlaufstelle
-1
-Die Wirtschaftsförderung ist Anlaufstelle für Anliegen der Wirtschaft.
-2
+<sup>1</sup> Der Kanton kann Bürgschaftsgenossenschaften Kapitalbeiträge gewähren.
 
-Sie kann von anderen kantonalen Stellen Auskünfte über hängige Verwaltungsverfahren einholen.
-3
+<sup>2</sup> Die Wirtschaftsförderung schliesst in diesem Fall eine Leistungsvereinbarung ab, mit welcher insbesondere die Erfüllung der Voraussetzungen gemäss Artikel 10 sichergestellt wird.
 
-Diese erteilen ihr im gleichen Umfang Auskunft wie gegenüber dem Unternehmen, das sich an die Anlaufstelle gewendet hat.
-Art. 9
-Grundstücke
-1
-Die Wirtschaftsförderung vermittelt Grundstücke für die Weiterentwicklung bestehender sowie die Ansiedlung neuer Unternehmen.
-2
+# 2 Massnahmen zugunsten einzelner Unternehmen
 
-Der Regierungsrat bezeichnet die dazu bestimmten Liegenschaften des
-Kantons, legt die Konditionen fest und beauftragt die Wirtschaftsförderung mit
-deren Vermittlung.
-3
+###### Art. 8 Anlaufstelle
 
-Die Volkswirtschaftsdirektion kann dem Regierungsrat Anträge zur Grundstückpolitik stellen.
-Art. 10
-Leistungen
-1
-Die Wirtschaftsförderung kann als Anreiz für besondere unternehmerische
-Initiativen Beiträge gewähren, wenn diese zur Schaffung neuer oder zum längerfristigen Erhalt bestehender Arbeitsplätze entscheidend sind.
-2
+<sup>1</sup> Die Wirtschaftsförderung ist Anlaufstelle für Anliegen der Wirtschaft.
 
-Als besondere unternehmerische Initiativen gelten sowohl neue Projekte bestehender bernischer Unternehmen wie auch die Ansiedlung oder die Gründung neuer Unternehmen.
-3
+<sup>2</sup> Sie kann von anderen kantonalen Stellen Auskünfte über hängige Verwaltungsverfahren einholen.
 
-a
-b
-c
-d
+<sup>3</sup> Diese erteilen ihr im gleichen Umfang Auskunft wie gegenüber dem Unternehmen, das sich an die Anlaufstelle gewendet hat.
 
-Beiträge sind ausgeschlossen für
-Strukturerhaltung,
-reine Sitzverlegungen innerhalb der Schweiz,
-Sanierungen und Nachholinvestitionen sowie für
-Investitionen zur Erfüllung behördlicher Vorschriften oder Auflagen.
+###### Art. 9 Grundstücke
 
-Art. 11
-Beiträge an Unternehmen
-1
-Beiträge bemessen sich nach der volkswirtschaftlichen Bedeutung des Vorhabens für den Kanton Bern.
-2
+<sup>1</sup> Die Wirtschaftsförderung vermittelt Grundstücke für die Weiterentwicklung bestehender sowie die Ansiedlung neuer Unternehmen.
 
-Sie betragen in der Regel höchstens 500 000 Franken, auf keinen Fall aber
-mehr als die Hälfte der anrechenbaren Kosten.
+<sup>2</sup> Der Regierungsrat bezeichnet die dazu bestimmten Liegenschaften des Kantons, legt die Konditionen fest und beauftragt die Wirtschaftsförderung mit deren Vermittlung.
 
-901.1
-3
+<sup>3</sup> Die Wirtschafts-, Energie- und Umweltdirektion kann dem Regierungsrat Anträge zur Grundstückpolitik stellen. \*
 
-4
+###### Art. 10 Leistungen
 
-Es besteht kein Rechtsanspruch auf einen Beitrag.
+<sup>1</sup> Die Wirtschaftsförderung kann als Anreiz für besondere unternehmerische Initiativen Beiträge gewähren, wenn diese zur Schaffung neuer oder zum längerfristigen Erhalt bestehender Arbeitsplätze entscheidend sind.
 
-Art. 12
-Verfahren
-1
-Die Wirtschaftsförderung verlangt die für die Beurteilung eines Vorhabens erforderlichen Unterlagen.
-2
+<sup>2</sup> Als besondere unternehmerische Initiativen gelten sowohl neue Projekte bestehender bernischer Unternehmen wie auch die Ansiedlung oder die Gründung neuer Unternehmen.
 
-Sie kann verlangen, dass das Gesuch durch eine bestimmte Institution, beispielsweise die finanzierende Bank, eingereicht wird.
-Art. 13
-Bedingungen und Auflagen
-1
-Beiträge sind für die Dauer von höchstens fünf Jahren insbesondere mit folgenden Bedingungen und Auflagen zu verbinden:
-a
+<sup>3</sup> Beiträge sind ausgeschlossen für
 
-Einhaltung der Gesamtarbeitsverträge oder der orts- und branchenüblichen Arbeitsbedingungen,
-b
-Führen einer kaufmännischen Buchhaltung und
-c
-regelmässige Berichterstattung über die Geschäftsentwicklung.
-2
-Werden innert fünf Jahren Gewinne ausgeschüttet oder die Eigenbezüge erhöht, ist der Kanton im Verhältnis seiner Leistungen zu beteiligen.
-Art. 14
-Rückforderung
-1
-Für die Rückforderung eines Beitrags gilt das Staatsbeitragsgesetz.
-2
+- a Strukturerhaltung,
+- b reine Sitzverlegungen innerhalb der Schweiz,
+- c Sanierungen und Nachholinvestitionen sowie für
+- d Investitionen zur Erfüllung behördlicher Vorschriften oder Auflagen.
 
-Eine Rückforderung ist zudem möglich, wenn die vereinbarten Voraussetzungen für eine Rückzahlung erfüllt sind.
-Art. 15
-Bundesmassnahmen
-1
-Der Regierungsrat kann durch Verordnung Wirtschaftsförderungsprogramme
-des Bundes übernehmen, die eine kantonale Beteiligung vorsehen.
-2
+###### Art. 11 Beiträge an Unternehmen
 
-Die Verordnung regelt insbesondere die vom Bund vorgesehenen Kantonsbeiträge und -bürgschaften sowie die Leistungen Dritter.
+<sup>1</sup> Beiträge bemessen sich nach der volkswirtschaftlichen Bedeutung des Vorhabens für den Kanton Bern.
 
-3 Vollzug, Übergangs- und Schlussbestimmungen
-Art. 16
-Ausführungsbestimmungen
-1
-Der Regierungsrat erlässt die zum Vollzug notwendigen Ausführungsbestimmungen.
-Art. 17
-Fonds
-1
-Vom Bestand des Grundstückfonds werden höchstens drei Millionen Franken
-für Beiträge gemäss Artikel 7 zurückgestellt.
+<sup>2</sup> Sie betragen in der Regel höchstens 500 000 Franken, auf keinen Fall aber mehr als die Hälfte der anrechenbaren Kosten.
 
-5
+<sup>3</sup> Es besteht kein Rechtsanspruch auf einen Beitrag.
 
-901.1
+###### Art. 12 Verfahren
 
-2
+<sup>1</sup> Die Wirtschaftsförderung verlangt die für die Beurteilung eines Vorhabens erforderlichen Unterlagen.
 
-Der Wirtschaftsförderungs- und der Grundstückfonds werden nach Inkrafttreten dieses Gesetzes regelmässig auf den Betrag reduziert, der die bestehen den Verpflichtungen sowie mögliche Bürgschaftsverluste abdeckt, und nach
-vollständigem Abschluss aller Geschäfte durch einen Beschluss der Volkswirtschaftsdirektion aufgelöst.
-3
+<sup>2</sup> Sie kann verlangen, dass das Gesuch durch eine bestimmte Institution, beispielsweise die finanzierende Bank, eingereicht wird.
 
-Die Liegenschaften des Grundstückfonds werden dem Finanzvermögen im
-Sinne der Finanzhaushaltgesetzgebung zugeordnet.
-4
+###### Art. 13 Bedingungen und Auflagen
 
-Die verbleibenden Bestände werden nicht verzinst; Überschüsse fliessen in
-die allgemeine Staatskasse.
-Art. 18
-Gesellschaft zur Förderung der bernischen Wirtschaft
-1
-Der Verwaltungsaufwand der Gesellschaft zur Förderung der bernischen
-Wirtschaft (Gesellschaft) geht zu Lasten des Wirtschaftsförderungsfonds.
-2
+<sup>1</sup> Beiträge sind für die Dauer von höchstens fünf Jahren insbesondere mit folgenden Bedingungen und Auflagen zu verbinden:
 
-Die Gesellschaft ist von den direkten Staats- und Gemeindesteuern befreit.
+- a Einhaltung der Gesamtarbeitsverträge oder der orts- und branchenüblichen Arbeitsbedingungen,
+- b Führen einer kaufmännischen Buchhaltung und
+- c regelmässige Berichterstattung über die Geschäftsentwicklung.
 
-3
+<sup>2</sup> Werden innert fünf Jahren Gewinne ausgeschüttet oder die Eigenbezüge erhöht, ist der Kanton im Verhältnis seiner Leistungen zu beteiligen.
 
-Sie wird nach Erfüllung aller eingegangenen Verpflichtungen durch Beschluss
-der Genossenschaft aufgelöst.
-4
+###### Art. 14 Rückforderung
 
-Über die Verwendung eines allfälligen Überschusses entscheidet die Genossenschaft.
-Art. 19
-Aufhebung von Erlassen
-1
-Folgende Erlasse und Beschlüsse werden aufgehoben:
-1.
-2.
+<sup>1</sup> Für die Rückforderung eines Beitrags gilt das Staatsbeitragsgesetz.
 
-Gesetz vom 12. Dezember 1971 über die Förderung der Wirtschaft,
-Dekret vom 15. September 1971 über die Organisation der Wirtschaftsförderung,
-3. Grossratsbeschluss vom 8. November 1972 betreffend den Fonds zur
-Förderung der Wirtschaft und
-4. Grossratsbeschluss vom 8. Februar 1979 betreffend die Erhöhung des
-Fonds für Landerwerb und -erschliessung.
-2
-Der Grossratsbeschluss vom 8. November 1972 betreffend die Gesellschaft
-zur Förderung der bernischen Wirtschaft wird mit der Auflösung der Gesellschaft aufgehoben.
-Art. 20
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+<sup>2</sup> Eine Rückforderung ist zudem möglich, wenn die vereinbarten Voraussetzungen für eine Rückzahlung erfüllt sind.
 
-901.1
-Bern, 12. März 1997
+###### Art. 15 Bundesmassnahmen
 
-6
-Im Namen des Grossen Rates
-Der Vizepräsident: Seiler
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Der Regierungsrat kann durch Verordnung Wirtschaftsförderungsprogramme des Bundes übernehmen, die eine kantonale Beteiligung vorsehen.
 
-RRB Nr. 2468 vom 22. Oktober 1997:
-Inkraftsetzung auf den 1. Januar 1998
+<sup>2</sup> Die Verordnung regelt insbesondere die vom Bund vorgesehenen Kantonsbeiträge und -bürgschaften sowie die Leistungen Dritter.
 
-7
+# 3 Vollzug, Übergangs- und Schlussbestimmungen
 
-901.1
+###### Art. 16 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug notwendigen Ausführungsbestimmungen.
+
+###### Art. 17 Fonds
+
+<sup>1</sup> Vom Bestand des Grundstückfonds werden höchstens drei Millionen Franken für Beiträge gemäss Artikel 7 zurückgestellt.
+
+<sup>2</sup> Der Wirtschaftsförderungs- und der Grundstückfonds werden nach Inkrafttreten dieses Gesetzes regelmässig auf den Betrag reduziert, der die bestehenden Verpflichtungen sowie mögliche Bürgschaftsverluste abdeckt, und nach vollständigem Abschluss aller Geschäfte durch einen Beschluss der Wirtschafts-, Energie- und Umweltdirektion aufgelöst. \*
+
+<sup>3</sup> Die Liegenschaften des Grundstückfonds werden dem Finanzvermögen im Sinne der Finanzhaushaltgesetzgebung zugeordnet.
+
+<sup>4</sup> Die verbleibenden Bestände werden nicht verzinst; Überschüsse fliessen in die allgemeine Staatskasse.
+
+###### Art. 18 Gesellschaft zur Förderung der bernischen Wirtschaft
+
+<sup>1</sup> Der Verwaltungsaufwand der Gesellschaft zur Förderung der bernischen Wirtschaft (Gesellschaft) geht zu Lasten des Wirtschaftsförderungsfonds.
+
+<sup>2</sup> Die Gesellschaft ist von den direkten Staats- und Gemeindesteuern befreit.
+
+<sup>3</sup> Sie wird nach Erfüllung aller eingegangenen Verpflichtungen durch Beschluss der Genossenschaft aufgelöst.
+
+<sup>4</sup> Über die Verwendung eines allfälligen Überschusses entscheidet die Genossenschaft.
+
+###### Art. 19 Aufhebung von Erlassen
+
+<sup>1</sup> Folgende Erlasse und Beschlüsse werden aufgehoben:
+
+- 1. Gesetz vom 12. Dezember 1971 über die Förderung der Wirtschaft,
+- 2. Dekret vom 15. September 1971 über die Organisation der Wirtschaftsförderung,
+- 3. Grossratsbeschluss vom 8. November 1972 betreffend den Fonds zur Förderung der Wirtschaft und
+- 4. Grossratsbeschluss vom 8. Februar 1979 betreffend die Erhöhung des Fonds für Landerwerb und -erschliessung.
+
+<sup>2</sup> Der Grossratsbeschluss vom 8. November 1972 betreffend die Gesellschaft zur Förderung der bernischen Wirtschaft wird mit der Auflösung der Gesellschaft aufgehoben.
+
+###### Art. 20 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 12. März 1997 Im Namen des Grossen Rates Der Vizepräsident: Seiler Der Staatsschreiber: Nuspliger
+
+RRB Nr. 2468 vom 22. Oktober 1997: Inkraftsetzung auf den 1. Januar 1998
 
 Änderungstabelle - nach Beschluss
-Beschluss
-12.03.1997
-26.03.2002
 
-Inkrafttreten
-01.01.1998
-01.01.2005
-
-Element
-Erlass
-Art. 4
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-97-123
-03-115
-
-901.1
-
-8
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 12.03.1997 | 01.01.1998 | Erlass | Erstfassung | 97-123 |
+| 26.03.2002 | 01.01.2005 | Art. 4 | geändert | 03-115 |
+| 17.02.2021 | 01.04.2021 | Art. 3 Abs. 3 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 4 Abs. 1 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 9 Abs. 3 | geändert | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 17 Abs. 2 | geändert | 21-017 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 4
 
-Beschluss
-12.03.1997
-26.03.2002
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.03.1997 | 01.01.1998 | Erstfassung | 97-123 |
+| Art. 3 Abs. 3 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 4 | 26.03.2002 | 01.01.2005 | geändert | 03-115 |
+| Art. 4 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 9 Abs. 3 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
+| Art. 17 Abs. 2 | 17.02.2021 | 01.04.2021 | geändert | 21-017 |
 
-Inkrafttreten
-01.01.1998
-01.01.2005
-
-Änderung
-Erstfassung
-geändert
-
-BAG-Fundstelle
-97-123
-03-115
+[^1]: BSG 101.1
