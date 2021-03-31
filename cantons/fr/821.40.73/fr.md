@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200522/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200930/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 01.03.2021)
+du 10.11.2020 (version entrée en vigueur le 01.04.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -283,10 +283,9 @@ conduite et des Directions concernées.
 Art. 14
 Durée de validité
 1
-Les présentes mesures portent effet jusqu'au 31 mars 2021. En fonction de
-la situation sanitaire, elles peuvent être adaptées ou leur durée de validité,
-prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le
-droit fédéral.
+Les présentes mesures portent effet jusqu'au 30 avril 2021. En fonction de la
+situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le droit
+fédéral.
 2
 Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020,
 publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures
@@ -616,6 +615,7 @@ Elément touché
 02.03.2021
 02.03.2021
 02.03.2021
+22.03.2021
 
 Art. 2a
 Art. 3a al. 1
@@ -666,6 +666,7 @@ Art. 7 al. 3
 Art. 11 al. 1
 Art. 12
 Art. 13
+Art. 14 al. 1
 Art. 14 al. 1
 
 Type de
@@ -720,6 +721,7 @@ modifié
 abrogé
 abrogé
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -773,6 +775,7 @@ vigueur
 01.03.2021
 01.03.2021
 01.03.2021
+01.04.2021
 
 9
 
@@ -827,6 +830,7 @@ Source (ROF depuis 2002)
 2021_028
 2021_028
 2021_028
+2021_039
 
 821.40.73
 
@@ -1145,6 +1149,7 @@ Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 1
+Art. 14 al. 1
 
 Type de
 modification
@@ -1192,6 +1197,7 @@ introduit
 introduit
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1250,6 +1256,7 @@ Adoption
 06.01.2021
 19.01.2021
 02.03.2021
+22.03.2021
 
 11
 
@@ -1305,6 +1312,7 @@ vigueur
 09.01.2021
 19.01.2021
 01.03.2021
+01.04.2021
 
 Source (ROF depuis 2002)
 2021_001
@@ -1357,3 +1365,10 @@ Source (ROF depuis 2002)
 2021_001
 2021_006
 2021_028
+2021_039
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
+12

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200522/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200930/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 01.03.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 01.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -293,7 +293,7 @@ und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser V
 Art. 14
 Geltungsdauer
 1
-Diese Massnahmen gelten bis 31. März 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer
+Diese Massnahmen gelten bis 30. April 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer
 verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben
 vorbehalten.
 2
@@ -621,6 +621,7 @@ Beschluss
 02.03.2021
 02.03.2021
 02.03.2021
+22.03.2021
 
 Berührtes Element
 Art. 3a Abs. 1
@@ -672,6 +673,7 @@ Art. 11 Abs. 1
 Art. 12
 Art. 13
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 
 Änderungstyp
 geändert
@@ -722,6 +724,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 9
@@ -776,6 +779,7 @@ Inkrafttreten
 01.03.2021
 01.03.2021
 01.03.2021
+01.04.2021
 
 Quelle (ASF seit 2002)
 2020_186
@@ -827,6 +831,7 @@ Quelle (ASF seit 2002)
 2021_028
 2021_028
 2021_028
+2021_039
 
 821.40.73
 
@@ -1147,6 +1152,7 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 
 Änderungstyp
 eingefügt
@@ -1192,6 +1198,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1249,6 +1256,7 @@ Beschluss
 06.01.2021
 19.01.2021
 02.03.2021
+22.03.2021
 
 11
 
@@ -1302,6 +1310,7 @@ Inkrafttreten
 09.01.2021
 19.01.2021
 01.03.2021
+01.04.2021
 
 Quelle (ASF seit 2002)
 2020_186
@@ -1353,3 +1362,4 @@ Quelle (ASF seit 2002)
 2021_001
 2021_006
 2021_028
+2021_039
