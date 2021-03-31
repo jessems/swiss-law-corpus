@@ -1,124 +1,94 @@
 ---
 jurisdiction: "BE"
 number: "669.721"
-title: "Verordnung über die pauschale Steueranrechnung"
+title: "Verordnung über die Anrechnung ausländischer Quellensteuern"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/108896/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20478"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Anrechnung ausländischer Quellensteuern \* (QStAV)
 
-669.721
-
-Verordnung
-über die pauschale Steueranrechnung (VPS)
-vom 18.10.2000 (Stand 01.01.2001)
+vom 18.10.2000 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 15 der eidgenössischen Verordnung vom 22. August 1967
-über die pauschale Steueranrechnung1),
-auf Antrag der Finanzdirektion,
+
+gestützt auf die Artikel 15 und 20 der eidgenössischen Verordnung vom 22. August 1967 über die Anrechnung ausländischer Quellensteuern[^1],
+
+auf Antrag der Finanzdirektion, \*
+
 beschliesst:
-Art. 1
-Zuständigkeit
-1
-Zuständig für die Durchführung der pauschalen Steueranrechnung ist die
-kantonale Steuerverwaltung.
-Art. 2
-Antrag auf Anrechnung
-1
-Der Antrag auf pauschale Steueranrechnung ist auf einem besonderen Formular (Ergänzungsblatt pauschale Steueranrechnung) zusammen mit den entsprechenden Belegen der kantonalen Steuerverwaltung einzureichen.
-Art. 3
-Barrückerstattung und Verrechnung
-1
-Der Betrag der pauschalen Steueranrechnung wird den berechtigten Personen in bar zurückerstattet.
-2
 
-Bei Steuerausständen (Kantons- und Gemeindesteuern) kann mit diesen verrechnet werden.
-Art. 4
-Abrechnung zwischen Kanton und Gemeinden
-1
-Soweit nach Belastung des Bundes gemäss Artikel 20 der eidgenössischen
-Verordnung über die pauschale Steueranrechnung 2) ein pauschal anzurechnender Betrag verbleibt, wird er dem Kanton und der Wohnsitzgemeinde der
-antragstellenden Person nach Massgabe der Steueranlagen belastet.
+###### Art. 1 Zuständigkeit
 
-1)
+<sup>1</sup> Zuständig für die Durchführung der Anrechnung ausländischer Quellensteuern ist die kantonale Steuerverwaltung. \*
 
-SR 672.201
-SR 672.201
-* Änderungstabellen am Schluss des Erlasses
-00-104
-2)
+###### Art. 2 Antrag auf Anrechnung
 
-669.721
+<sup>1</sup> Der Antrag auf Anrechnung ausländischer Quellensteuern ist auf einem besonderen Formular (Ergänzungsblatt Antrag auf Anrechnung ausländischer Quellensteuern) zusammen mit den entsprechenden Belegen der kantonalen Steuerverwaltung einzureichen. \*
 
-2
+###### Art. 3 Barrückerstattung und Verrechnung
 
-Art. 5
-Organisation und Verfahren
-1
-Im Übrigen finden auf die Organisation und das Verfahren die Bestimmungen
-der Verordnung vom 18. Oktober 2000 über die Rückerstattung der Verrechnungssteuer (VRV)3) Anwendung.
-Art. 6
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 29. Dezember 1967 über die pauschale Steueranrechnung (BSG 669.721) wird aufgehoben.
-Art. 7
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+<sup>1</sup> Der Betrag der Anrechnung ausländischer Quellensteuern wird den berechtigten Personen zurückerstattet. \*
 
-Bern, 18. Oktober 2000
+<sup>2</sup> Bei Steuerausständen (Kantons- und Gemeindesteuern) kann mit diesen verrechnet werden.
 
-Im Namen des Regierungsates
-Die Präsidentin: Andres
-Der Staatsschreiber: Nuspliger
+###### Art. 4 Abrechnung zwischen Kanton und Gemeinden
+
+<sup>1</sup> Der Betrag der anrechenbaren ausländischen Quellensteuern, der nach Artikel 20 Absatz 1 Buchstabe a (natürliche Personen) der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern[^2] Kanton und Gemeinden zugewiesen wird, wird dem Kanton und der Wohnsitzgemeinde der antragstellenden Person nach Massgabe der Steueranlagen belastet. \*
+
+<sup>2</sup> Der Betrag der anrechenbaren ausländischen Quellensteuern, der nach Artikel 20 Absatz 1 Buchstabe b (juristische Personen) der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern Kanton und Gemeinden zugewiesen wird, wird dem Kanton, der Sitzgemeinde und der Kirchgemeinde der antragstellenden Person nach Massgabe der Steueranlagen belastet. \*
+
+<sup>3</sup> Der Betrag der anrechenbaren ausländischen Quellensteuern, der nach Artikel 20 Absatz 2 der eidgenössischen Verordnung über die Anrechnung ausländischer Quellensteuern auf den Kantonsanteil an der direkten Bundessteuer (Art. 196 des Bundesgesetzes vom 14. Dezember 1990 über die direkte Bundessteuer [DBG][^3]) entfällt, wird Kanton, Gemeinden und Kirchgemeinden nach Massgabe ihrer jeweiligen Beteiligung am Kantonsanteil an der direkten Bundessteuer (Art. 2a des Steuergesetzes vom 21. Mai 2000 [StG][^4]) belastet. \*
+
+###### Art. 5 Organisation und Verfahren
+
+<sup>1</sup> Im Übrigen finden auf die Organisation und das Verfahren die Bestimmungen der Verordnung vom 18. Oktober 2000 über die Rückerstattung der Verrechnungssteuer (VRV)[^5] Anwendung.
+
+###### Art. 6 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 29. Dezember 1967 über die pauschale Steueranrechnung (BSG 669.721) wird aufgehoben.
+
+###### Art. 7 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
+Bern, 18. Oktober 2000 Im Namen des Regierungsates Die Präsidentin: Andres Der Staatsschreiber: Nuspliger
 
 Von der Eidgenösschischen Steuerverwaltung, Abteilung Rückerstattung, genehmigt am 12. Dezember 2000.
 
-3)
-
-BSG 668.21
-
-3
-
-669.721
-
 Änderungstabelle - nach Beschluss
-Beschluss
-18.10.2000
 
-Inkrafttreten
-01.01.2001
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-00-104
-
-669.721
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 18.10.2000 | 01.01.2001 | Erlass | Erstfassung | 00-104 |
+| 24.02.2021 | 01.04.2021 | Erlasstitel | geändert | 21-019 |
+| 24.02.2021 | 01.04.2021 | Ingress | geändert | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 1 Abs. 1 | geändert | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 2 Abs. 1 | geändert | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 3 Abs. 1 | geändert | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 4 Abs. 1 | geändert | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 4 Abs. 2 | eingefügt | 21-019 |
+| 24.02.2021 | 01.04.2021 | Art. 4 Abs. 3 | eingefügt | 21-019 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-18.10.2000
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 18.10.2000 | 01.01.2001 | Erstfassung | 00-104 |
+| Erlasstitel | 24.02.2021 | 01.04.2021 | geändert | 21-019 |
+| Ingress | 24.02.2021 | 01.04.2021 | geändert | 21-019 |
+| Art. 1 Abs. 1 | 24.02.2021 | 01.04.2021 | geändert | 21-019 |
+| Art. 2 Abs. 1 | 24.02.2021 | 01.04.2021 | geändert | 21-019 |
+| Art. 3 Abs. 1 | 24.02.2021 | 01.04.2021 | geändert | 21-019 |
+| Art. 4 Abs. 1 | 24.02.2021 | 01.04.2021 | geändert | 21-019 |
+| Art. 4 Abs. 2 | 24.02.2021 | 01.04.2021 | eingefügt | 21-019 |
+| Art. 4 Abs. 3 | 24.02.2021 | 01.04.2021 | eingefügt | 21-019 |
 
-Inkrafttreten
-01.01.2001
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-00-104
+[^1]: SR 672.201
+[^2]: SR 672.201
+[^3]: SR 642.11
+[^4]: BSG 661.11
+[^5]: BSG 668.21
