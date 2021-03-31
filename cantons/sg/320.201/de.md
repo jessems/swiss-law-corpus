@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.201"
 title: "Kantonsratsbeschluss über die Übertragung der Spitalimmobilien"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185497/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17292"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Kantonsratsbeschluss
 über die Übertragung der Spitalimmobilien
-vom 1. März 2016 (Stand 1. Januar 2017)
+vom 1. März 2016 (Stand 1. April 2021)
 
 Der Kantonsrat
 beschliesst:1
@@ -72,7 +72,7 @@ Ziff. 4
 Die Spitalanlagengesellschaften setzen die in folgenden Kantonsratsbeschlüssen
 genehmigten Projekte auf eigene Rechnung um:
 a) Kantonsratsbeschluss über den Neubau der Häuser 07A/07B des Kantonsspitals St.Gallen vom 30. November 2014;
-b) Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Altstätten vom 30. November 2014;
+b)* …
 c) Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Grabs
 vom 30. November 2014;
 d) Kantonsratsbeschluss über die Erneuerung und Erweiterung des Spitals Linth
@@ -99,15 +99,15 @@ Projekte nach Ziff. 4 Abs. 1 dieses Erlasses rückzahlbare Darlehen im Umfang de
 im jeweiligen Kantonsratsbeschluss bewilligten Kredite ausrichten.
 1
 
-2
-
-320.201
 Darlehen werden basierend auf einem zum Zeitpunkt der Darlehensgewährung
 geltenden und der Refinanzierung des Kantons angepassten Zinssatz mit einer
 Laufzeit von höchstens zehn Jahren verzinst. Der Zinssatz wird nach Ablauf der
 Laufzeit den aktuellen Konditionen angepasst.
 2
 
+2
+
+320.201
 Ziff. 6
 Der Aufwertungsgewinn, der im Zusammenhang mit der Übertragung der
 Grundstücke an die Spitalanlagengesellschaften resultiert, wird dem freien Eigenkapital des Kantons zugewiesen.
@@ -120,30 +120,40 @@ Grundstücke an die Spitalanlagengesellschaften resultiert, wird dem freien Eige
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Ziff. 4, Abs. 1, b)
 
 Änderungstyp
 Grunderlass
+aufgehoben
 
 nGS-Fundstelle
 2017-005
+2021-027
 
 Erlassdatum Vollzugsbeginn
 01.03.2016
 01.01.2017
+02.02.2021
+01.04.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 01.03.2016
 01.01.2017
 Erlass
+02.02.2021
+01.04.2021
+Ziff. 4, Abs. 1, b)
 
 4
 
 Änderungstyp
 Grunderlass
+aufgehoben
 
 nGS-Fundstelle
 2017-005
+2021-027
 
 320.201
 Anhang
