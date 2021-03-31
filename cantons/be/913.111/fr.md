@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/100975/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la procédure des améliorations foncières et forestières (OPAF)
-du 05.11.1997 (état au 01.01.2020)
+du 05.11.1997 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 33 de la loi cantonale du 16 juin 1997 sur l'agriculture 1) (LCAB), l'article 17 de la loi cantonale du 5 mai 1997 sur les forêts 2) (LCFo) et l'article 34
@@ -33,11 +33,11 @@ Art. 2
 Compétences
 1
 Le Service des améliorations structurelles et de la production (SASP) est le
-service compétent de la Direction de l'économie publique pour les améliorations foncières. *
+service compétent de la Direction de l’économie, de l’énergie et de l’environnement pour les améliorations foncières. *
 2
 
 L'Office des forêts et des dangers naturels (OFDN) est le service compétent
-de la Direction de l'économie publique pour les améliorations forestières. *
+de la Direction de l’économie, de l’énergie et de l’environnement pour les améliorations forestières. *
 3
 
 En cas de projet mixte, les deux services administratifs désignent d'un commun accord celui qui est compétent.
@@ -331,10 +331,8 @@ La décision d'approbation oblige tous les intéressés à collaborer.
 3
 
 Les projets de communes, de consortages, de corporations et d'autres collectivités, qui incluent aussi des immeubles de tiers, ainsi que de corporations
-d'alpage au sens des articles 103 et 104 de la loi sur l'introduction du Code civil
-suisse1), requièrent l'approbation par la Direction de l'économie publique au
-même titre qu'un projet collectif.
-
+d'alpage au sens des articles 103 et 104 de la loi du 28 mai 1911 sur l'introduc tion du Code civil suisse (LiCCS)1), requièrent l'approbation par la Direction de
+l’économie, de l’énergie et de l’environnement au même titre qu'un projet collectif. *
 1)
 
 RSB 211.1
@@ -515,7 +513,7 @@ périmètre aux mesures de construction ainsi que les rectifications de limites.
 4
 
 Les décisions prises selon le 1er alinéa ainsi que les modifications importantes
-du périmètre requièrent l'approbation de la Direction de l'économie publique.
+du périmètre requièrent l'approbation de la Direction de l’économie, de l’énergie et de l’environnement. *
 5
 
 Le service compétent approuve les modifications du périmètre de moindre importance.
@@ -529,8 +527,10 @@ Pour faciliter la réalisation du projet, l'organisme responsable peut acquérir
 gré à gré des immeubles et des droits réels limités.
 2
 
-La Direction de l'économie publique peut ordonner la mention au registre foncier d'une restriction de droit public de la propriété en vue d'assurer la cession
-ultérieure de terrains en faveur des ouvrages publics concernés.
+La Direction de l’économie, de l’énergie et de l’environnement peut ordonner
+la mention au registre foncier d'une restriction de droit public de la propriété en
+vue d'assurer la cession ultérieure de terrains en faveur des ouvrages publics
+concernés. *
 Art. 34
 Servitudes
 1
@@ -550,21 +550,21 @@ d'eau, installations techniques et autres semblables sont attribués en règle g
 
 La reprise de ces équipements par des communes ou d'autres collectivités
 est réservée. *
-3
-
-Si une telle mesure s'avère opportune, il est procédé à une nouvelle répartition des propriétés foncières limitrophes en cas d'aménagements de chemins,
-d'aménagements des eaux ou d'autres aménagements semblables. *
 
 11
 
 913.111
 
+3
+
+Si une telle mesure s'avère opportune, il est procédé à une nouvelle répartition des propriétés foncières limitrophes en cas d'aménagements de chemins,
+d'aménagements des eaux ou d'autres aménagements semblables. *
 Art. 36
 Modifications ultérieures
 1
 Pour corriger des vices constatés ultérieurement ou en cas de changement
-des conditions, la Direction de l'économie publique peut modifier d'office des
-plans passés en force tant qu'ils n'ont pas été approuvés.
+des conditions, la Direction de l’économie, de l’énergie et de l’environnement
+peut modifier d'office des plans passés en force tant qu'ils n'ont pas été approuvés. *
 2
 
 Le droit d'opposition des propriétaires fonciers concernés demeure garanti.
@@ -572,7 +572,8 @@ Le droit d'opposition des propriétaires fonciers concernés demeure garanti.
 Art. 37
 Approbation de projets achevés
 1
-La Direction de l'économie publique peut exceptionnellement se limiter à approuver des parties du périmètre, des immeubles déterminés ou des modifica tions des limites s'imposant ultérieurement pour des raisons de construction.
+La Direction de l’économie, de l’énergie et de l’environnement peut exceptionnellement se limiter à approuver des parties du périmètre, des immeubles déterminés ou des modifications des limites s'imposant ultérieurement pour des
+raisons de construction. *
 2
 
 Dans le délai d'un mois à compter de l'approbation, le service compétent dépose au bureau du registre foncier les documents approuvés en vue de l'inscription du nouvel état de propriété et des modifications de droit en découlant.
@@ -596,6 +597,11 @@ La commission d'estimation prépare les prescriptions régissant la taxationtype
 La base pour la taxation-type des terres arables et de la forêt est constituée
 en règle générale par la carte des cotes du sol; pour la forêt, il convient de se
 fonder en outre sur la valeur des peuplements (valeur des boisés).
+
+913.111
+
+12
+
 4
 
 La commission d'estimation calcule les valeurs de taxation en se fondant sur
@@ -606,11 +612,6 @@ Le tribunal régional compétent statue sur l'existence des droits ou obligation
 de droit privé contestés. Les droits contestés seront considérés comme établis,
 si l'opposant ou l'opposante n'intente pas une action dans le délai fixé par la
 commission d'estimation. *
-
-913.111
-
-12
-
 Art. 40
 Nouvelle répartition
 1
@@ -638,17 +639,23 @@ Indemnités
 Les propriétaires fonciers participant au projet ont droit à une indemnité en
 espèces
 a
+b
+c
+d
 
 lorsque des différences de valeur entre le droit selon la nouvelle répartition et les immeubles nouvellement attribués doivent être compensées;
-b
 lorsque la réunion n'a porté que sur un petit immeuble de faible valeur et
 qu'aucune compensation réelle ne peut être fournie;
-c
 lorsqu'aucune attribution conforme à leur droit n'est possible et que l'attribution minorée ne semble pas supportable;
-d
 lorsqu'ils doivent fournir des prestations particulières qui ne peuvent être
 indemnisées par une compensation réelle;
+
+13
+
+913.111
+
 e
+
 lorsqu'ils subissent d'autres inconvénients justifiant, selon les principes du
 droit d'expropriation, un droit à l'indemnité. La compensation dans le
 cadre de la répartition des frais est réservée.
@@ -656,11 +663,6 @@ cadre de la répartition des frais est réservée.
 En cas d'attribution majorée selon le 1 er alinéa, lettre a, ou lorsque d'autres
 avantages particuliers résultent pour eux du projet, les propriétaires fonciers
 sont tenus de verser une indemnité à l'organisme responsable.
-
-13
-
-913.111
-
 3
 
 En cas de compensation d'une attribution majorée ou minorée, la valeur de
@@ -700,6 +702,11 @@ d'entretien sera créé et alimenté.
 3
 
 Si une commune ou une tierce personne prend en charge l'entretien, le service compétent indique les mesures propres à le garantir.
+
+913.111
+
+14
+
 4
 
 Un droit d'utilisation n'existe que dans les limites de capacité de l'installation;
@@ -710,11 +717,6 @@ où l'installation n'est pas déjà chargée au maximum.
 Si une installation est modifiée à la demande de tiers, son efficacité ne doit
 pas s'en trouver compromise. L'organisme responsable peut exiger que l'installation soit modifiée de manière à améliorer son rendement ou son exploitation,
 ou à éliminer ses défauts.
-
-913.111
-
-14
-
 Art. 47
 Exécution par substitution
 1
@@ -752,6 +754,11 @@ octroyer le permis de cette obligation de restitution.
 Le raccordement de biens-fonds non agricoles à un réseau d'approvisionnement en eau construit à l'aide des subventions allouées dans le cadre d'une
 amélioration foncière ou forestière n'est admissible que si le montant à restituer
 a été payé.
+
+15
+
+913.111
+
 Art. 50
 Prescription
 1
@@ -761,10 +768,6 @@ droit fédéral.
 
 Le délai commence à courir dès que le service compétent a eu connaissance
 du droit à la restitution.
-
-15
-
-913.111
 
 6 Voies de droit
 Art. 51
@@ -787,7 +790,8 @@ elle mentionne que les oppositions doivent être motivées et déposées par éc
 au secrétariat communal durant le délai de mise à l’enquête de 30 jours. *
 4
 
-Pour les projets nécessitant une étude d'impact sur l'environnement, le rapport d'impact sur l'environnement et le rapport de l’Office de la coordination environnementale et de l’énergie sont également mis à l'enquête publique. *
+Pour les projets nécessitant une étude d'impact sur l'environnement, le rapport d'impact sur l'environnement et le rapport de l’Office de l’environnement et
+de l’énergie sont également mis à l'enquête publique. *
 Art. 52
 
 Oppositions
@@ -800,17 +804,17 @@ les fait tenir à l'autorité chargée de statuer.
 La commission d'estimation, assistée de la direction du projet, tente de trouver un accord à l'amiable avec l'opposant ou l'opposante et éventuellement les
 autres propriétaires fonciers touchés par l'opposition. Le service compétent est
 convoqué à la séance de conciliation.
+
+913.111
+
+16
+
 3
 
 Le ou la notaire mandatée prête son concours à l'examen des oppositions formées contre le nouvel état des droits réels limités, des mentions et annotations.
 4
 
 Si la tentative de conciliation échoue, l'organisme responsable rend une décision attaquable par voie de recours.
-
-913.111
-
-16
-
 Art. 53
 2. Oppositions contre le périmètre
 1
@@ -850,15 +854,13 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
+17
 Berne, le 5 novembre 1997
 
+913.111
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
-
-17
-
-913.111
 
 Approuvée par le Département fédéral de justice et police le 21 novembre
 1997.
@@ -893,6 +895,14 @@ Décision
 30.04.2014
 30.04.2014
 23.10.2019
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Entrée en vigueur
 01.01.1998
@@ -919,6 +929,14 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -950,6 +968,14 @@ Art. 35 al. 3
 Art. 38
 Art. 38 al. 1
 Art. 2 al. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 24 al. 3
+Art. 32 al. 4
+Art. 33 al. 2
+Art. 36 al. 1
+Art. 37 al. 1
+Art. 51 al. 4
 
 première version
 modifié
@@ -973,6 +999,14 @@ introduit
 modifié
 modifié
 titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -1000,6 +1034,14 @@ modifié
 14-47
 14-47
 19-069
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 19
 
@@ -1013,6 +1055,8 @@ Décision
 Texte législatif
 Art. 2 al. 1
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 2 al. 2
 Art. 2 al. 2
 Art. 10 al. 1
 Art. 10 al. 1
@@ -1023,22 +1067,30 @@ Art. 13 al. 3
 Art. 14
 Art. 15
 Art. 21 al. 1
+Art. 24 al. 3
 Art. 26 al. 1
 Art. 28a
 Art. 30 al. 2
 Art. 31a
+Art. 32 al. 4
+Art. 33 al. 2
 Art. 35 al. 2
 Art. 35 al. 3
+Art. 36 al. 1
+Art. 37 al. 1
 Art. 38
 Art. 38 al. 1
 Art. 39 al. 5
 Art. 51 al. 3
 Art. 51 al. 4
+Art. 51 al. 4
 
 05.11.1997
 27.01.1999
 30.04.2014
+17.02.2021
 23.10.2019
+17.02.2021
 27.01.1999
 30.04.2014
 25.10.2006
@@ -1048,23 +1100,31 @@ Art. 51 al. 4
 27.10.2010
 27.10.2010
 25.08.2010
+17.02.2021
 30.04.2014
 30.04.2014
 30.04.2014
 30.04.2014
+17.02.2021
+17.02.2021
 30.04.2014
 30.04.2014
+17.02.2021
+17.02.2021
 30.04.2014
 30.04.2014
 27.10.2010
 25.08.2010
 26.10.2005
+17.02.2021
 
 Entrée en vigueur
 01.01.1998
 01.01.1999
 01.01.2014
+01.04.2021
 01.01.2020
+01.04.2021
 01.01.1999
 01.01.2014
 28.03.2006
@@ -1074,17 +1134,23 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.11.2010
+01.04.2021
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2021
+01.04.2021
 01.01.2014
 01.01.2014
+01.04.2021
+01.04.2021
 01.01.2014
 01.01.2014
 01.01.2011
 01.11.2010
 01.01.2006
+01.04.2021
 
 Modification
 
@@ -1097,19 +1163,27 @@ modifié
 modifié
 modifié
 modifié
-abrogé
+modifié
 modifié
 abrogé
 modifié
 abrogé
+modifié
+abrogé
+modifié
 modifié
 modifié
 introduit
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -1118,7 +1192,9 @@ modifié
 97-114
 99-20
 14-47
+21-017
 19-069
+21-017
 99-20
 14-47
 06-122
@@ -1128,14 +1204,20 @@ modifié
 10-108
 10-108
 10-68
+21-017
 14-47
 14-47
 14-47
 14-47
+21-017
+21-017
 14-47
 14-47
+21-017
+21-017
 14-47
 14-47
 10-108
 10-68
 05-129
+21-017
