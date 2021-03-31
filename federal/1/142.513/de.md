@@ -4,8 +4,8 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Verordnung vom 12. April 2006 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung)"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2006-303-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2006-303-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Zentrale Migrationsinformationssystem
 
 (ZEMIS-Verordnung)
 
-vom 12. April 2006 (Stand am 1. Januar 2021)
+vom 12. April 2006 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -320,11 +320,16 @@ Ausnahmsweise können diesen Stellen auch nicht anonymisierte Personendaten beka
 
 ###### Art. 17 Informatiksicherheit (Art. 5 Abs. 1 BGIAA)
 
-<sup>1</sup> Die Datensicherheit richtet sich nach den Bestimmungen der Verordnung vom 14. Juni 1993[^97] zum Bundesgesetz über den Datenschutz und den Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 26. September 2003[^98] sowie nach den Empfehlungen des Informatikstrategieorgans Bund.
+<sup>1</sup>
 
-<sup>2</sup> Das SEM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik, die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach dem AsylG[^99] beauftragten Dritten, die Schweizerische Ausgleichskasse und die kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
+Die Datensicherheit richtet sich nach:
 
-###### Art. 18 Archivierung und Vernichtung[^100], Einschränkung des Zugriffs (Art. 17 Bst. c und d BGIAA)
+- a. der Verordnung vom 14. Juni 1993[^97] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^98].[^99]
+
+<sup>2</sup> Das SEM, die Behörden nach den Artikeln 9 und 10, das Bundesamt für Statistik, die Schweizerische Flüchtlingshilfe, die mit der Führung der Sicherheitskonti nach dem AsylG[^100] beauftragten Dritten, die Schweizerische Ausgleichskasse und die kantonalen Ausgleichskassen treffen in ihrem Bereich die angemessenen organisatorischen und technischen Massnahmen zur Sicherung der Personendaten.
+
+###### Art. 18 Archivierung und Vernichtung[^101], Einschränkung des Zugriffs (Art. 17 Bst. c und d BGIAA)
 
 <sup>1</sup> Daten, die nicht mehr benötigt werden, werden dem Bundesarchiv zur Archivierung angeboten. Die vom Bundesarchiv als nicht archivwürdig bezeichneten Daten werden vernichtet.
 
@@ -340,15 +345,15 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 - b. Sofern für ein Pflege- oder Adoptivkind keine Anwesenheitsregelung erfolgt ist, werden die Daten des Einreiseentscheids für Pflege- und Adoptivkinder nach 26 Monaten vernichtet.
 - c. Im Todesfall werden die Daten fünf Jahre nach dem Tod vernichtet.
 - d. Im Falle der Beendigung der Anwesenheit in der Schweiz werden die Daten 15 Jahre nach der Beendigung vernichtet.
-- e.[^101] Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34 der Verordnung vom 24. Oktober 2007[^102] über Zulassung, Aufenthalt und Erwerbstätigkeit werden nach zehn Jahren vernichtet.
-- f.[^103] Verpflichtungserklärungen werden nach fünf Jahren vernichtet;
-- g.[^104] Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen Erfassung oder spätestens fünf Jahre nach der Erfassung vernichtet.
+- e.[^102] Die Engagementsdaten nach den Artikeln 19 Absatz 4 Buchstabe b und 34 der Verordnung vom 24. Oktober 2007[^103] über Zulassung, Aufenthalt und Erwerbstätigkeit werden nach zehn Jahren vernichtet.
+- f.[^104] Verpflichtungserklärungen werden nach fünf Jahren vernichtet;
+- g.[^105] Die biometrischen Daten zum Ausländerausweis werden bei jeder neuen Erfassung oder spätestens fünf Jahre nach der Erfassung vernichtet.
 
 <sup>5</sup> Bestand in einem Fall nach Absatz 4 Buchstabe d eine Entfernungs- oder Fernhaltemassnahme, so werden die Personendaten frühestens fünf Jahre nach Ablauf dieser Massnahme vernichtet.
 
 ###### Art. 19 Rechte der Betroffenen (Art. 6 BGIAA)
 
-<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^105] über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 1968[^106] über das Verwaltungsverfahren sowie nach den Artikeln 111*e–*111*g* AIG[^107].[^108]
+<sup>1</sup> Die Rechte der Betroffenen, insbesondere das Auskunfts-, das Berichtigungs- und das Vernichtungsrecht sowie das Recht auf Information über die Beschaffung besonders schützenswerter Personendaten, richten sich nach den Bestimmungen des Bundesgesetzes vom 19. Juni 1992[^106] über den Datenschutz (DSG) und des Bundesgesetzes vom 20. Dezember 1968[^107] über das Verwaltungsverfahren sowie nach den Artikeln 111*e–*111*g* AIG[^108].[^109]
 
 <sup>2</sup> Will eine betroffene Person Rechte geltend machen, so hat sie sich über ihre Identität auszuweisen und ein schriftliches Gesuch beim SEM einzureichen.
 
@@ -360,7 +365,7 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 
 <sup>1</sup> Das SEM erstellt, soweit es zur Erfüllung seiner gesetzlichen Aufgaben erforderlich ist, in Zusammenarbeit mit dem Bundesamt für Statistik periodisch Statistiken aufgrund der in ZEMIS erfassten Daten. Diese Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
 
-<sup>2</sup> Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken ab, die sie für die Erfüllung ihrer Aufgaben nach dem AIG[^109], AsylG[^110], BüG[^111], Freizügigkeitsabkommen[^112] und EFTA-Übereinkommen[^113] sowie nach den Schengen-Assoziierungsabkommen[^114] und den Dublin-Assoziierungsabkommen[^115] benötigen.[^116]
+<sup>2</sup> Es gibt den Behörden des Bundes, der Kantone und der Gemeinden die Statistiken ab, die sie für die Erfüllung ihrer Aufgaben nach dem AIG[^110], AsylG[^111], BüG[^112], Freizügigkeitsabkommen[^113] und EFTA-Übereinkommen[^114] sowie nach den Schengen-Assoziierungsabkommen[^115] und den Dublin-Assoziierungsabkommen[^116] benötigen.[^117]
 
 <sup>3</sup> Es veröffentlicht die wichtigsten Statistiken.
 
@@ -368,10 +373,10 @@ Das SEM vernichtet die nicht archivwürdigen Personendaten in ZEMIS nach folgend
 
 <sup>5</sup>
 
-Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Statistikerhebungsverordnung vom 30. Juni 1993[^117]:
+Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes, bei der Migrationsstatistik und bei der Erwerbstätigenstatistik mit. Es liefert dem Bundesamt für Statistik zur Erfüllung seiner Aufgaben gemäss der Statistikerhebungsverordnung vom 30. Juni 1993[^118]:
 
 - a. regelmässig Einzeldaten über Bestand und Bewegungen der in ZEMIS aufgeführten Ausländerinnen und Ausländer;
-- b. die für die Erstellung der Sozialhilfestatistik notwendigen Daten über Asylsuchende, vorläufig Aufgenommene und Flüchtlinge.[^118]
+- b. die für die Erstellung der Sozialhilfestatistik notwendigen Daten über Asylsuchende, vorläufig Aufgenommene und Flüchtlinge.[^119]
 
 <sup>6</sup> Es kann den auf ZEMIS zugriffsberechtigten Stellen bewilligen, aufgrund ihrer eigenen Daten selbst Statistiken zu erstellen.
 
@@ -385,7 +390,7 @@ Es wirkt bei der jährlichen eidgenössischen Statistik des Bevölkerungsstandes
 
 ###### Art. 22
 
-<sup>1</sup> Private Personen und Organisationen schulden dem SEM für Anfragen nach Artikel 15 Absatz 2 eine Gebühr von 40 Franken.[^119]
+<sup>1</sup> Private Personen und Organisationen schulden dem SEM für Anfragen nach Artikel 15 Absatz 2 eine Gebühr von 40 Franken.[^120]
 
 <sup>2</sup>
 
@@ -396,13 +401,13 @@ Eine kostendeckende Gebühr schuldet dem SEM:
 
 <sup>3</sup> Hat eine Person die unrichtige Erfassung ihrer Daten pflichtwidrig verursacht, so können ihr die Kosten für die Berichtigung in Rechnung gestellt werden.
 
-<sup>4</sup> Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AIG vom 24. Oktober 2007[^120] anwendbar.[^121]
+<sup>4</sup> Im Übrigen sind die allgemeinen Bestimmungen der Gebührenverordnung AIG vom 24. Oktober 2007[^121] anwendbar.[^122]
 
 # 9. Abschnitt: Schlussbestimmungen
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. November 1994[^122] über das Zentrale Ausländerregister wird aufgehoben.
+Die Verordnung vom 23. November 1994[^123] über das Zentrale Ausländerregister wird aufgehoben.
 
 ###### Art. 24 Änderung bisherigen Rechts
 
@@ -414,15 +419,15 @@ Die Änderung bisherigen Rechts wird im Anhang 3 geregelt.
 
 Falls nach Inkrafttreten dieser Verordnung zur Überbrückung schwerwiegender technischer oder organisatorischer Störungen die bisherigen Informationssysteme Zentrales Ausländerregister (ZAR) und Automatisiertes Personenregistratursystem (AUPER) weiter betrieben werden müssen, bleiben folgende Verordnungen in ihrer bisher geltenden Fassung anwendbar:
 
-- a. Verordnung vom 23. November 1994[^123] über das Zentrale Ausländerregister;
-- b. Asylverordnung 3 vom 11. August 1999[^124]<sup></sup>über die Bearbeitung von Personendaten;
-- c. Verordnung vom 18. November 1992[^125] über das automatisierte Personenregistratursystem AUPER.
+- a. Verordnung vom 23. November 1994[^124] über das Zentrale Ausländerregister;
+- b. Asylverordnung 3 vom 11. August 1999[^125]<sup></sup>über die Bearbeitung von Personendaten;
+- c. Verordnung vom 18. November 1992[^126] über das automatisierte Personenregistratursystem AUPER.
 
-<sup>2</sup> Die Informationssysteme ZAR und AUPER sind spätestens sechs Monate nach der Inbetriebnahme von ZEMIS ausser Betrieb zu setzen. Sämtliche Daten dieser Systeme sind zu vernichten oder dem Bundesarchiv abzuliefern (Art. 21 DSG[^126]).[^127]
+<sup>2</sup> Die Informationssysteme ZAR und AUPER sind spätestens sechs Monate nach der Inbetriebnahme von ZEMIS ausser Betrieb zu setzen. Sämtliche Daten dieser Systeme sind zu vernichten oder dem Bundesarchiv abzuliefern (Art. 21 DSG[^127]).[^128]
 
-###### Art. 25a[^128] Übergangsbestimmungen zur Änderung vom 21. November 2007
+###### Art. 25a[^129] Übergangsbestimmungen zur Änderung vom 21. November 2007
 
-<sup>1</sup> Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buchstabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 2006[^129] in Kraft.
+<sup>1</sup> Die Änderung vom 21. November 2007 tritt gleichzeitig mit den Artikeln 6 Buchstabe a und 13 Absatz 1 sowie den Ziffern 1–3 des Anhangs des Registerharmonisierungsgesetzes vom 23. Juni 2006[^130] in Kraft.
 
 <sup>2</sup>
 
@@ -431,7 +436,7 @@ Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe 
 - a. es sich um eine Person des Ausländerbereichs handelt, welche über eine gültige Aufenthaltsbewilligung von mehr als vier Monaten verfügt;
 - b. es sich um eine Person des Asylbereichs handelt, deren Einreisegeschäft in der Schweiz noch nicht abgeschlossen ist.
 
-<sup>3</sup> Das Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Versichertennummer an ZEMIS richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^130] über die Alters- und Hinterlassenenversicherung.
+<sup>3</sup> Das Verfahren zur erstmaligen und umfassenden Bekanntgabe der AHV-Versichertennummer an ZEMIS richtet sich nach den Artikeln 133<sup>bis</sup> und 134<sup>quater</sup> der Verordnung vom 31. Oktober 1947[^131] über die Alters- und Hinterlassenenversicherung.
 
 ###### Art. 26 Inkrafttreten
 
@@ -484,7 +489,7 @@ Organisationseinheiten:
 - GREPO Grenzkontrollorgane des Bundes und der Kantone
 - KAA kantonale und kommunale Arbeitsämter
 - KAPO kantonale und kommunale Polizeibehörden
-- KOM tripartite Kommissionen nach Artikel 7 Absatz 1 Buchstabe b des Entsendegesetzes vom 8. Oktober 1999[^131]
+- KOM tripartite Kommissionen nach Artikel 7 Absatz 1 Buchstabe b des Entsendegesetzes vom 8. Oktober 1999[^132]
 - KSt kantonale Steuerbehörden
 - MIGRA kantonale, regionale und kommunale Ausländerbehörden, Ausländerbehörden des Fürstentums Liechtenstein
 - NDB Nachrichtendienst des Bundes
@@ -531,7 +536,7 @@ Organisationseinheiten:
 | Annullierungsdatum | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
 | Archivierungsklasse | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
 | 2. Dokument-Informationen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Kategorie (AIG[^132], AsylG[^133], BüG[^134]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Kategorie (AIG[^133], AsylG[^134], BüG[^135]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
 | Bezeichnung des Dokuments | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
 | Datum des Dokuments | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
 | Zuständige/r Sachbearbeiter/in | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
@@ -664,7 +669,7 @@ Organisationseinheiten:
 | Einsatzort und -adresse | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |
 | Stand Meldeverfahren nach dem Freizügigkeitsabkommen | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  | A | A |  |
 | Geleistete Diensttage | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  | A | A | A |
-| Negativentscheid für selbstständige Erwerbstätigkeit gemäss VEP[^135] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |
+| Negativentscheid für selbstständige Erwerbstätigkeit gemäss VEP[^136] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |
 | Lohn | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |
 | i. Betriebsdaten |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Betriebsnummer ZEMIS | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |
@@ -899,7 +904,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-...[^136]
+...[^137]
 
 Anhang 4
 
@@ -911,21 +916,21 @@ Anhang 4
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^137] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^138] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^139] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^140] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^141] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^142] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^138] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^139] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^140] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^141] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^142] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^143] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 ## 2. Dublin-Assoziierungsabkommen
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^143] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- b. Übereinkommen vom 17. Dezember 2004[^144] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^145] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^146] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^144] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- b. Übereinkommen vom 17. Dezember 2004[^145] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^146] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^147] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 [^1]: SR 142.51
 [^2]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
@@ -1024,52 +1029,53 @@ Die Dublin-Assoziierungsabkommen umfassen:
 [^95]: Eingefügt durch Anhang Ziff. 1 der V vom 26. Jan. 2011 über die Unternehmens-Identifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 [^96]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010 (AS 2011 99). Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 933).
 [^97]: SR 235.11
-[^98]: [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 449. AS 2011 6093 Art. 29]. Siehe heute: die V vom 9 Dez. 2011 (SR 172.010.58).
-[^99]: SR 142.31
-[^100]: Ausdruck gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^101]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^102]: SR 142.201
-[^103]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^104]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011 (AS 2011 99).
-[^105]: SR 235.1
-[^106]: SR 172.021
-[^107]: SR 142.20
-[^108]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^109]: SR 142.20
-[^110]: SR 142.31
-[^111]: SR 141.0
-[^112]: SR 0.142.112.681
-[^113]: SR 0.632.31
-[^114]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
-[^115]: Diese Abk. sind in Anhang 4 Ziff. 2 aufgeführt.
-[^116]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
-[^117]: SR 431.012.1
-[^118]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^98]: SR 120.73
+[^99]: Fassung gemäss Anhang Ziff. 5 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^100]: SR 142.31
+[^101]: Ausdruck gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 933). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^102]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^103]: SR 142.201
+[^104]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^105]: Eingefügt durch Anhang Ziff. 2 der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011 (AS 2011 99).
+[^106]: SR 235.1
+[^107]: SR 172.021
+[^108]: SR 142.20
+[^109]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^110]: SR 142.20
+[^111]: SR 142.31
+[^112]: SR 141.0
+[^113]: SR 0.142.112.681
+[^114]: SR 0.632.31
+[^115]: Diese Abk. sind in Anhang 4 Ziff. 1 aufgeführt.
+[^116]: Diese Abk. sind in Anhang 4 Ziff. 2 aufgeführt.
+[^117]: Fassung gemäss Ziff. I 1 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
+[^118]: SR 431.012.1
 [^119]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
-[^120]: SR 142.209
-[^121]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^122]: [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
+[^120]: Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 5197).
+[^121]: SR 142.209
+[^122]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
 [^123]: [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
-[^124]: AS 1999 2351, 2001 1752, 2004 4813 Anhang Ziff. 5
-[^125]: [AS 1992 2425, 1994 2880, 1999 2351 Anhang 3, 2000 1227 Anhang Ziff. II 2 2937, 2003 4333, 2004 4813 Anhang Ziff. 6]
-[^126]: SR 235.1
-[^127]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
-[^128]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
-[^129]: SR 431.02
-[^130]: SR 831.101
-[^131]: SR 823.20
-[^132]: SR 142.20
-[^133]: SR 142.31
-[^134]: SR 141.0
-[^135]: Verordnung vom 22. Mai 2002 über die Einführung des freien Personenverkehrs (SR 142.203)
-[^136]: Die Änderungen können unter AS 2006 1945 konsultiert werden.
-[^137]: SR 0.362.31
-[^138]: SR 0.362.1
-[^139]: SR 0.362.11
-[^140]: SR 0.362.32
-[^141]: SR 0.362.33
-[^142]: SR 0.362.311
-[^143]: SR 0.142.392.68
-[^144]: SR 0.362.32
-[^145]: SR 0.142.393.141
-[^146]: SR 0.142.395.141
+[^124]: [AS 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 Art. 35 Ziff. 3, 2003 1380 Art. 18 Ziff. 1, 2004 1569 Ziff. II 3 4813 Anhang Ziff. 4, 2005 1321]
+[^125]: AS 1999 2351, 2001 1752, 2004 4813 Anhang Ziff. 5
+[^126]: [AS 1992 2425, 1994 2880, 1999 2351 Anhang 3, 2000 1227 Anhang Ziff. II 2 2937, 2003 4333, 2004 4813 Anhang Ziff. 6]
+[^127]: SR 235.1
+[^128]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5615).
+[^129]: Eingefügt durch Anhang Ziff. 1 der Registerharmonisierungsverordnung vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
+[^130]: SR 431.02
+[^131]: SR 831.101
+[^132]: SR 823.20
+[^133]: SR 142.20
+[^134]: SR 142.31
+[^135]: SR 141.0
+[^136]: Verordnung vom 22. Mai 2002 über die Einführung des freien Personenverkehrs (SR 142.203)
+[^137]: Die Änderungen können unter AS 2006 1945 konsultiert werden.
+[^138]: SR 0.362.31
+[^139]: SR 0.362.1
+[^140]: SR 0.362.11
+[^141]: SR 0.362.32
+[^142]: SR 0.362.33
+[^143]: SR 0.362.311
+[^144]: SR 0.142.392.68
+[^145]: SR 0.362.32
+[^146]: SR 0.142.393.141
+[^147]: SR 0.142.395.141
