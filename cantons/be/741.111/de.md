@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.111"
 title: "Kantonale Energieverordnung"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/107218/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202003/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20307"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 741.111
 
 Kantonale Energieverordnung (KEnV)
-vom 26.10.2011 (Stand 01.09.2016)
+vom 26.10.2011 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 des Energiegesetzes des Bundes vom 26. Juni 1998
@@ -118,13 +118,6 @@ Der kommunale Richtplan Energie
 
 a
 
-b
-c
-d
-e
-f
-g
-
 definiert Ziele und Grundsätze für die kommunale Energieversorgung in
 Abstimmung mit der räumlichen Entwicklung, unter Berücksichtigung der
 Ziele des KEnG, der Energiestrategie und der übergeordneten Energieund Raumplanung,
@@ -139,18 +132,22 @@ Verteilungs- und Nutzungssysteme fest und
 legt prioritäre Standorte für grössere Energieanlagen sowie grosse oder
 wichtige Verteilinfrastrukturen für leitungsgebundene Energieträger fest.
 
+b
+c
+d
+e
+f
+g
+
 Art. 4
 2. Priorisierung der Energieträger
 1
 In prioritären Versorgungsgebieten gemäss Artikel 3 Absatz 3 Buchstabe f
 darf in der Regel nur ein Energieträger festgelegt werden. *
-1. * …
-2. * …
-3. * …
-4. * …
-5. * …
 2
+
 Es gilt folgende Prioritätenordnung: *
+
 1.
 2.
 3.
@@ -167,16 +164,16 @@ Art. 5
 Regionaler Richtplan Energie
 1
 Für den regionalen Richtplan Energie nach Artikel 11 KEnG gelten sinngemäss die gleichen inhaltlichen Anforderungen wie für den kommunalen Richtplan Energie.
-
-741.111
-
-4
-
 Art. 6
 Form
 1
 Die Richtpläne Energie bestehen aus einer Karte und Massnahmenblättern,
 die durch wechselseitige Verweisungen miteinander verbunden sind.
+
+741.111
+
+4
+
 2
 
 Die Darstellung richtet sich nach den Mustern des Amtes für Gemeinden und
@@ -184,7 +181,8 @@ Raumordnung.
 Art. 7
 Verfahren
 1
-Das Amt für Gemeinden und Raumordnung hört das Amt für Umweltkoordination und Energie im Vorprüfungs- und Genehmigungsverfahren an.
+Das Amt für Gemeinden und Raumordnung hört das Amt für Umwelt und
+Energie im Vorprüfungs- und Genehmigungsverfahren an. *
 
 2.2 Nutzungsbonus bei kommunalen Nutzungsplänen
 Art. 8 *
@@ -200,22 +198,22 @@ und soweit nötig mit den Nachbarkantonen zusammen.
 2
 
 Können sich Netzbetreiber, Endverbraucherinnen, Endverbraucher, Elektrizitätserzeugerinnen und Elektrizitätserzeuger über eine Streitfrage nicht einigen,
-entscheidet das Amt für Umweltkoordination und Energie im Rahmen seiner
-Zuständigkeit über die Streitfrage mit Verfügung.
+entscheidet das Amt für Umwelt und Energie im Rahmen seiner Zuständigkeit
+über die Streitfrage mit Verfügung. *
 Art. 10
 Verfahren
 1
-Das Amt für Umweltkoordination und Energie eröffnet seine Verfügung betreffend Bezeichnung und Zuteilung der Netzgebiete und Erteilung von Leistungsaufträgen dem Netzbetreiber, dem Netzeigentümer und den betroffenen
-Gemeinden.
+Das Amt für Umwelt und Energie eröffnet seine Verfügung betreffend Bezeichnung und Zuteilung der Netzgebiete und Erteilung von Leistungsaufträgen
+dem Netzbetreiber, dem Netzeigentümer und den betroffenen Gemeinden. *
 2
 
-Vor der erstmaligen Bezeichnung, Zuteilung und Erteilung eines Leistungsauftrags und bei einer Änderung hört das Amt für Umweltkoordination und Energie
-alle betroffenen Energieversorgungsunternehmen und Gemeinden an.
+Vor der erstmaligen Bezeichnung, Zuteilung und Erteilung eines Leistungsauftrags und bei einer Änderung hört das Amt für Umwelt und Energie alle betroffenen Energieversorgungsunternehmen und Gemeinden an. *
 Art. 11
 Kataster der Netzgebiete
 1
-Das Amt für Umweltkoordination und Energie führt einen Kataster der Netzgebiete, aus dem ersichtlich ist, welchen Netzbetreibern die Gebiete zugeteilt sind
-und wer in diesen Gebieten das Eigentum am Netz hat. Der Kataster ist öffentlich.
+Das Amt für Umwelt und Energie führt einen Kataster der Netzgebiete, aus
+dem ersichtlich ist, welchen Netzbetreibern die Gebiete zugeteilt sind und wer
+in diesen Gebieten das Eigentum am Netz hat. Der Kataster ist öffentlich. *
 
 5
 
@@ -224,10 +222,8 @@ und wer in diesen Gebieten das Eigentum am Netz hat. Der Kataster ist öffentlic
 Art. 12
 Mitteilungspflicht
 1
-Die Netzbetreiber und Netzeigentümer teilen dem Amt für Umweltkoordination
-und Energie geplante oder absehbare Änderungen der Eigentums- oder
-Betriebsverhältnisse mit und stellen gegebenenfalls Antrag zur Änderung der
-Bezeichnung und Zuteilung der Netzgebiete.
+Die Netzbetreiber und Netzeigentümer teilen dem Amt für Umwelt und Energie geplante oder absehbare Änderungen der Eigentums- oder Betriebsverhältnisse mit und stellen gegebenenfalls Antrag zur Änderung der Bezeichnung
+und Zuteilung der Netzgebiete. *
 Art. 13
 Duldungspflicht
 1
@@ -402,13 +398,11 @@ Wärmedämmung
 Folgende Installationen einschliesslich Armaturen und Pumpen sind durchgehend mindestens mit den Dämmstärken gemäss Anhang 5 gegen Wärmeverluste zu dämmen:
 a
 b*
-c*
-d*
 
 Verteilleitungen einer Heizung in unbeheizten Räumen und im Freien,
 alle warmgehaltenen Teile des Warmwasserverteilsystems, in beheizten
 oder in unbeheizten Räumen und im Freien.
-…
+c–d *
 …
 
 9
@@ -607,9 +601,8 @@ Anhang 7. *
 
 Die Anforderungen müssen mit Massnahmen am Standort erfüllt werden. *
 
-a* …
-b* …
 3
+
 Erweiterungen von bestehenden Gebäuden, die als Neubauten im Sinne von
 Artikel 1 Absatz 2 gelten, sind von den Anforderungen gemäss Absatz 1 befreit,
 wenn die neu geschaffene Energiebezugsfläche *
@@ -619,15 +612,16 @@ b
 weniger als 50 Quadratmeter oder
 maximal 20 Prozent der Energiebezugsfläche des bestehenden Gebäudeteils und nicht mehr als 1000 Quadratmeter beträgt.
 
-13
-
-741.111
-
 Art. 31
 Berechnungsregeln *
 1
 Die Berechnung des gewichteten Energiebedarfs für Heizung, Warmwasser,
 Lüftung und Klimatisierung richtet sich nach Anhang 7. *
+
+13
+
+741.111
+
 2
 
 Elektrizität aus Eigenstromerzeugung wird nicht in die Berechnung des
@@ -744,15 +738,15 @@ die Anforderungen des Minergie-P-Standards gemäss dem Reglement zur Nutzung des
 2
 
 Für Gesamtrenovationen von bestehenden Gebäuden, die unter Artikel 52
-Absatz 3 KEnG fallen, gelten mindestens die Anforderungen des Minergie-Standards gemäss dem Reglement zur Nutzung der Marke MINERGIE
-vom 18. Dezember 2009, Stand Januar 2010.
+Absatz 3 KEnG fallen, gelten mindestens die Anforderungen des MinergieStandards gemäss dem Reglement zur Nutzung der Marke MINERGIE vom
+18. Dezember 2009, Stand Januar 2010.
 
 4.3 Grossverbraucher
 Art. 41
 Vertragliche Regelung
 1
-Die Bau-, Verkehrs- und Energiedirektion kann im Rahmen der vom Regierungsrat vorgegebenen Ziele mit einzelnen oder mit Gruppen von Grossverbrauchern mittel- und langfristige Verbrauchsziele vereinbaren. Sie berücksichtigt dabei die Effizienz des Energieeinsatzes zum Zeitpunkt der Zielfestlegung
-und die absehbare technische und wirtschaftliche Entwicklung der Verbraucher.
+Die Wirtschafts-, Energie- und Umweltdirektion kann im Rahmen der vom Regierungsrat vorgegebenen Ziele mit einzelnen oder mit Gruppen von Grossverbrauchern mittel- und langfristige Verbrauchsziele vereinbaren. Sie berücksichtigt dabei die Effizienz des Energieeinsatzes zum Zeitpunkt der Zielfestlegung
+und die absehbare technische und wirtschaftliche Entwicklung der Verbraucher. *
 2
 
 Im Vertrag werden mindestens festgelegt:
@@ -769,8 +763,7 @@ Berichterstattung,
 Befreiung von den Minimalanforderungen,
 Vertragsdauer.
 3
-Die Bau-, Verkehrs- und Energiedirektion kann den Vertrag durch Verfügung
-kündigen, wenn die Verbrauchsziele nicht erreicht werden.
+Die Wirtschafts-, Energie- und Umweltdirektion kann den Vertrag durch Verfügung kündigen, wenn die Verbrauchsziele nicht erreicht werden. *
 Art. 42
 Befreiung
 1
@@ -779,15 +772,13 @@ folgender Bestimmungen des KEnG und dieser Verordnung entbunden werden:
 a
 b*
 c
-d
 
 Artikel 40 Absatz 2 KEnG (ortsfeste elektrische Widerstandsheizungen),
 …
 Artikel 44 Absatz 2 KEnG (Abwärmenutzung),
-Artikel 46 KEnG (Wärmenutzung bei mit erneuerbaren gasförmigen
-Brennstoffen betriebenen Elektrizitätserzeugungsanlagen),
 
 741.111
+d
 e
 f
 g
@@ -803,6 +794,8 @@ q*
 
 16
 
+Artikel 46 KEnG (Wärmenutzung bei mit erneuerbaren gasförmigen
+Brennstoffen betriebenen Elektrizitätserzeugungsanlagen),
 Artikel 47 KEnG (Wärmenutzung bei mit erneuerbaren festen oder flüssigen Brennstoffen betriebenen Elektrizitätserzeugungsanlagen),
 Artikel 48 KEnG (Heizungen im Freien),
 Artikel 50 KEnG (nur zeitweise belegte Gebäude),
@@ -837,7 +830,6 @@ Form der Staatsbeiträge
 1
 Die Staatsbeiträge werden als nichtrückzahlbare Beiträge (Beiträge à fonds
 perdu) ausgerichtet.
-
 1)
 
 BSG 706.111
@@ -873,7 +865,7 @@ Eigentümerinnen und Eigentümer, die für Gebäude Finanzhilfen nach Artikel
 Art. 48
 Zuständigkeit und Termine
 1
-Gesuche um Staatsbeiträge sind beim Amt für Umweltkoordination und Energie einzureichen.
+Gesuche um Staatsbeiträge sind beim Amt für Umwelt und Energie einzureichen. *
 2
 
 Sie sind vor Baubeginn oder Durchführung der Massnahme einzureichen. Auf
@@ -921,9 +913,7 @@ Der Regierungsrat legt periodisch die Höhe der Pauschalbeiträge fest.
 
 3
 
-Das Amt für Umweltkoordination und Energie kann mit den Planungsregionen
-und Regionalkonferenzen einen Leistungsvertrag über Abgeltungen und Aufgaben abschliessen. Vorbehalten bleibt die Zustimmung der für die Bewilligung
-der Ausgabe zuständigen Behörde.
+Das Amt für Umwelt und Energie kann mit den Planungsregionen und Regionalkonferenzen einen Leistungsvertrag über Abgeltungen und Aufgaben abschliessen. Vorbehalten bleibt die Zustimmung der für die Bewilligung der Ausgabe zuständigen Behörde. *
 Art. 54
 2. Aufgaben und Qualitätsanforderungen
 1
@@ -955,7 +945,7 @@ kann ein Unkostenbeitrag in Rechnung gestellt werden.
 Art. 55
 3. Qualitätssicherung
 1
-Die Planungsregionen oder Regionalkonferenzen reichen dem Amt für Umweltkoordination und Energie jährlich folgende Dokumente ein:
+Die Planungsregionen oder Regionalkonferenzen reichen dem Amt für Umwelt und Energie jährlich folgende Dokumente ein: *
 a
 b
 c
@@ -1009,15 +999,15 @@ gewährt, wenn eine Verbesserung um mindestens zwei Effizienzklassen des
 GEAK hinsichtlich Gebäudehülle und Gesamtenergieeffizienz erreicht wird.
 2
 
-Das Amt für Umweltkoordination und Energie erteilt Mieterinnen und Mietern
-auf schriftliche Anfrage hin Auskunft darüber, ob und in welcher Höhe Finanzhilfen an ihr Mietobjekt zugesichert oder ausbezahlt worden sind.
+Das Amt für Umwelt und Energie erteilt Mieterinnen und Mietern auf schriftliche Anfrage hin Auskunft darüber, ob und in welcher Höhe Finanzhilfen an ihr
+Mietobjekt zugesichert oder ausbezahlt worden sind. *
 
 6 Vollzug
 Art. 60
 Zuständige Stelle
 1
-Zuständige Stelle der Bau-, Verkehrs- und Energiedirektion für den Vollzug
-der Energiegesetzgebung ist das Amt für Umweltkoordination und Energie.
+Zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion für den
+Vollzug der Energiegesetzgebung ist das Amt für Umwelt und Energie. *
 Art. 61
 Nachweis der Einhaltung der Minimalanforderungen
 1
@@ -1037,7 +1027,7 @@ Baubewilligungsbehörde entscheidet über die Gesuche.
 Art. 64
 Ausnahmen
 1
-Das Amt für Umweltkoordination und Energie entscheidet über Ausnahmen
+Das Amt für Umwelt und Energie entscheidet über Ausnahmen *
 a
 b
 c
@@ -1046,7 +1036,8 @@ von den Vorschriften über die Energienutzung gemäss Artikel 36 KEnG,
 von der Anpassungspflicht für Baudenkmäler gemäss Artikel 38 KEnG,
 für Heizungen im Freien gemäss Artikel 48 Absatz 2 KEnG.
 2
-Zu Ausnahmegesuchen nach Artikel 38 KEnG hört das Amt für Umweltkoordination und Energie die kantonale Denkmalpflege an.
+Zu Ausnahmegesuchen gemäss Artikel 38 KEnG hört das Amt für Umwelt und
+Energie die kantonale Denkmalpflege an. *
 
 21
 
@@ -1355,10 +1346,55 @@ Anhang 7
 Anhang 8
 
 18.05.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Anhang 9
+Art. 7 Abs. 1
+Art. 9 Abs. 2
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 41 Abs. 1
+Art. 41 Abs. 3
+Art. 48 Abs. 1
+Art. 53 Abs. 3
+Art. 55 Abs. 1
+Art. 59 Abs. 2
+Art. 60 Abs. 1
+Art. 64 Abs. 1
+Art. 64 Abs. 2
 
 Änderung
 aufgehoben
@@ -1374,6 +1410,21 @@ geändert
 Name und Inhalt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-037
@@ -1387,6 +1438,21 @@ BAG-Fundstelle
 16-037
 16-037
 16-037
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 741.111
 
@@ -1403,7 +1469,13 @@ Art. 4 Abs. 1, 3.
 Art. 4 Abs. 1, 4.
 Art. 4 Abs. 1, 5.
 Art. 4 Abs. 2
+Art. 7 Abs. 1
 Art. 8
+Art. 9 Abs. 2
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 12 Abs. 1
 Art. 14 Abs. 1, b
 Art. 15 Abs. 1
 Art. 17 Abs. 2, c
@@ -1430,12 +1502,6 @@ Art. 30 Abs. 2, b
 Art. 30 Abs. 3
 Art. 31
 Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 32
-Art. 32 Abs. 1
-Art. 34 Abs. 1
-Art. 35 Abs. 1, b
 
 Beschluss
 26.10.2011
@@ -1447,13 +1513,13 @@ Beschluss
 18.05.2016
 18.05.2016
 18.05.2016
+17.02.2021
 18.05.2016
-18.05.2016
-18.05.2016
-18.05.2016
-18.05.2016
-18.05.2016
-18.05.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 18.05.2016
 18.05.2016
 18.05.2016
@@ -1491,13 +1557,13 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.04.2021
 01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
-01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.09.2016
 01.09.2016
 01.09.2016
@@ -1535,7 +1601,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1561,12 +1633,6 @@ aufgehoben
 aufgehoben
 eingefügt
 Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
@@ -1579,13 +1645,13 @@ BAG-Fundstelle
 16-037
 16-037
 16-037
+21-016
 16-037
-16-037
-16-037
-16-037
-16-037
-16-037
-16-037
+21-016
+21-016
+21-016
+21-016
+21-016
 16-037
 16-037
 16-037
@@ -1618,11 +1684,26 @@ BAG-Fundstelle
 741.111
 
 Element
+Art. 31 Abs. 2
+Art. 31 Abs. 3
+Art. 32
+Art. 32 Abs. 1
+Art. 34 Abs. 1
+Art. 35 Abs. 1, b
+Art. 41 Abs. 1
+Art. 41 Abs. 3
 Art. 42 Abs. 1, b
 Art. 42 Abs. 1, o
 Art. 42 Abs. 1, p
 Art. 42 Abs. 1, q
 Art. 47 Abs. 1
+Art. 48 Abs. 1
+Art. 53 Abs. 3
+Art. 55 Abs. 1
+Art. 59 Abs. 2
+Art. 60 Abs. 1
+Art. 64 Abs. 1
+Art. 64 Abs. 2
 Anhang 1
 Anhang 2
 Anhang 3
@@ -1635,6 +1716,21 @@ Beschluss
 18.05.2016
 18.05.2016
 18.05.2016
+17.02.2021
+17.02.2021
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+18.05.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+18.05.2016
 18.05.2016
 18.05.2016
 18.05.2016
@@ -1645,6 +1741,21 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.09.2016
+01.04.2021
+01.04.2021
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.09.2016
 01.09.2016
 01.09.2016
@@ -1663,10 +1774,25 @@ Anhang 9
 01.09.2016
 
 Änderung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 Inhalt geändert
 Inhalt geändert
@@ -1683,6 +1809,21 @@ BAG-Fundstelle
 16-037
 16-037
 16-037
+16-037
+21-016
+21-016
+16-037
+16-037
+16-037
+16-037
+16-037
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 16-037
 16-037
 16-037
