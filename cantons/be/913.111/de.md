@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/100975/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Verfahren bei Boden- und Waldverbesserungen (VBWV)
-vom 05.11.1997 (Stand 01.01.2020)
+vom 05.11.1997 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 33 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni
@@ -33,11 +33,11 @@ Diese Verordnung gilt für alle unter amtlicher Mitwirkung durchgeführten Boden
 Art. 2
 Zuständigkeit
 1
-Die Abteilung Strukturverbesserungen und Produktion (ASP) ist die zuständige Stelle der Volkswirtschaftsdirektion für Bodenverbesserungen. *
+Die Abteilung Strukturverbesserungen und Produktion (ASP) ist die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion für Bodenverbesserungen. *
 2
 
 Das Amt für Wald und Naturgefahren (AWN) ist die zuständige Stelle der
-Volkswirtschaftsdirektion für Waldverbesserungen. *
+Wirtschafts-, Energie- und Umweltdirektion für Waldverbesserungen. *
 3
 
 Bei gemischten Unternehmen bezeichnen die beiden Amtsstellen nach gegenseitiger Absprache die zuständige Stelle.
@@ -47,7 +47,6 @@ Amtliche Mitwirkung
 Die amtliche Mitwirkung wird unter Vorbehalt von Artikel 4 Absatz 3 gewährt
 bei Boden- und Waldverbesserungen,
 a
-
 1)
 
 welche mit öffentlichen Beiträgen unterstützt werden sollen;
@@ -329,8 +328,9 @@ Der Genehmigungsbeschluss verpflichtet alle Beteiligten zur Mitwirkung.
 3
 
 Vorhaben von Gemeinden, Bäuerten, Korporationen und anderen Körperschaften, bei denen auch Grundstücke Dritter beigezogen werden, sowie von
-Alpkorporationen im Sinne von Artikel 103 und 104 des Einführungsgesetzes
-zum Zivilgesetzbuch1) bedürfen der Genehmigung durch die Volkswirtschaftsdirektion wie ein genossenschaftliches Unternehmen.
+Alpkorporationen im Sinne von Artikel 103 und 104 des Gesetzes vom 28. Mai
+1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
+ZGB)1) bedürfen der Genehmigung durch die Wirtschafts-, Energie- und Umweltdirektion wie ein genossenschaftliches Unternehmen. *
 
 3 Die Boden- oder Waldverbesserungsgenossenschaft
 Art. 25
@@ -366,11 +366,7 @@ Art. 27
 2. Vorstand
 1
 Dem Vorstand der Genossenschaft obliegt die ganze Geschäftsführung, soweit diese in den Statuten nicht ausdrücklich der Genossenschaftsversammlung vorbehalten ist.
-2
 
-Als Präsidentin oder Präsident, Sekretärin oder Sekretär und Kassiererin oder
-Kassierer können auch Personen gewählt werden, die nicht Eigentümerinnen
-oder Eigentümer von beigezogenen Grundstücken sind.
 1)
 
 BSG 211.1
@@ -379,6 +375,11 @@ BSG 211.1
 
 8
 
+2
+
+Als Präsidentin oder Präsident, Sekretärin oder Sekretär und Kassiererin oder
+Kassierer können auch Personen gewählt werden, die nicht Eigentümerinnen
+oder Eigentümer von beigezogenen Grundstücken sind.
 3
 
 Familienangehörige und Pächterinnen und Pächter können als bevollmächtigte Vertretung der Grundeigentümerinnen und Grundeigentümer in den Vorstand gewählt werden.
@@ -421,6 +422,10 @@ Die Rechnungsrevisorinnen und -revisoren überprüfen die Genossenschaftsrechnun
 
 Sie erstatten der Genossenschaftsversammlung Bericht.
 
+9
+
+913.111
+
 Art. 29
 Statuten
 1
@@ -428,12 +433,6 @@ Die Statuten müssen Bestimmungen enthalten über:
 a
 b
 c
-
-Zweck, Umfang und allfällige Sektionen des Unternehmens,
-Rechte und Pflichten der Genossenschaftsmitglieder,
-Organisation,
-
-9
 d
 e
 f
@@ -442,7 +441,9 @@ h
 i
 k
 
-913.111
+Zweck, Umfang und allfällige Sektionen des Unternehmens,
+Rechte und Pflichten der Genossenschaftsmitglieder,
+Organisation,
 Wahl der Projektleitung und der übrigen Beauftragten,
 Ausführung des Unternehmens,
 Vorgehen bei Projektänderungen,
@@ -482,16 +483,16 @@ Genossenschaften, deren Organisation sich nach der Strukturverbesserungsgesetzge
 Sie haben den zuständigen Steuerbehörden auf Verlangen eine Bestätigung
 der ASP über die Massgeblichkeit der Strukturverbesserungsgesetzgebung
 vorzulegen.
-Art. 32
-Änderungen
-1
-Boden- und Waldverbesserungsgenossenschaften können sich mit anderen
-zu einer neuen Genossenschaft vereinigen, andere Genossenschaften übernehmen, sich aufteilen, Teilgebiete entlassen oder sich solche angliedern.
 
 913.111
 
 10
 
+Art. 32
+Änderungen
+1
+Boden- und Waldverbesserungsgenossenschaften können sich mit anderen
+zu einer neuen Genossenschaft vereinigen, andere Genossenschaften übernehmen, sich aufteilen, Teilgebiete entlassen oder sich solche angliedern.
 2
 
 Perimeteränderungen können von den davon betroffenen Grundeigentümerinnen und Grundeigentümern, dem Vorstand der Genossenschaft oder der
@@ -505,7 +506,7 @@ Prozent der Perimeterfläche ausmachen, die Anpassung des Perimeterrandes
 an bauliche Massnahmen sowie Grenzbereinigungen.
 4
 
-Die nach Absatz 1 gefassten Beschlüsse und die wesentlichen Perimeteränderungen bedürfen der Genehmigung durch die Volkswirtschaftsdirektion.
+Die nach Absatz 1 gefassten Beschlüsse und die wesentlichen Perimeteränderungen bedürfen der Genehmigung durch die Wirtschafts-, Energie- und Umweltdirektion. *
 5
 
 Die zuständige Stelle genehmigt unwesentliche Perimeteränderungen.
@@ -519,7 +520,8 @@ Um die Durchführung des Unternehmens zu erleichtern, kann die Trägerin
 Grundstücke und beschränkte dingliche Rechte freihändig erwerben.
 2
 
-Die Volkswirtschaftsdirektion kann die Verpflichtung zu einer späteren Landabtretung für die genannten Werke als öffentlichrechtliche Eigentumsbeschränkung im Grundbuch anmerken lassen.
+Die Wirtschafts-, Energie- und Umweltdirektion kann die Verpflichtung zu einer späteren Landabtretung für die genannten Werke als öffentlich-rechtliche
+Eigentumsbeschränkung im Grundbuch anmerken lassen. *
 Art. 34
 Dienstbarkeiten
 1
@@ -528,6 +530,11 @@ Soweit es das Unternehmen erfordert, können Dienstbarkeiten und Grundlasten err
 
 Unter der gleichen Voraussetzung können öffentlich-rechtliche Eigentumsbeschränkungen (Durchgangsrechte, Reckwege, Reistrechte und dergleichen)
 angeordnet oder übertragen werden.
+
+11
+
+913.111
+
 Art. 35
 Gemeinsame Anlagen
 1
@@ -539,24 +546,18 @@ Die Übernahme dieser Anlagen durch Gemeinden oder andere Körperschaften bleibt
 
 Soweit zweckmässig, ist bei Weganlagen, Wasserbauten und dergleichen das
 anstossende Grundeigentum neu zu ordnen. *
-
-11
-
-913.111
-
 Art. 36
 Nachträgliche Änderungen
 1
-Zur Behebung nachträglich festgestellter Mängel oder bei veränderten Verhältnissen kann die Volkswirtschaftsdirektion rechtskräftige Pläne bis zur Genehmigung von Amtes wegen abändern.
+Zur Behebung nachträglich festgestellter Mängel oder bei veränderten Verhältnissen kann die Wirtschafts-, Energie- und Umweltdirektion rechtskräftige
+Pläne bis zur Genehmigung von Amtes wegen abändern. *
 2
 
 Das Einspracherecht der betroffenen Grundeigentümerinnen und Grundeigentümer bleibt gewahrt.
 Art. 37
 Genehmigung abgeschlossener Unternehmen
 1
-Die Volkswirtschaftsdirektion kann ausnahmsweise die Genehmigung nur für
-einzelne Teile des Beizugsgebietes, für einzelne Grundstücke oder für spätere
-baubedingte Grenzänderungen verfügen.
+Die Wirtschafts-, Energie- und Umweltdirektion kann ausnahmsweise die Genehmigung nur für einzelne Teile des Beizugsgebietes, für einzelne Grundstücke oder für spätere baubedingte Grenzänderungen verfügen. *
 2
 
 Die genehmigten Akten sind durch die zuständige Stelle innert 30 Tagen nach
@@ -580,6 +581,11 @@ die Bewertung des alten Besitzstandes.
 
 Die Schätzungskommission bereitet die für das Unternehmen massgebenden
 Bonitierungsvorschriften vor.
+
+913.111
+
+12
+
 3
 
 Grundlage für die Bonitierung von Kulturland und Wald bildet in der Regel die
@@ -588,11 +594,6 @@ Bodenwertkarte, für den Wald zusätzlich der Bestandeswert (Wert der Bestockung
 
 Ausgehend von der Bodenwertkarte ermittelt die Schätzungskommission die
 Bonitierungswerte.
-
-913.111
-
-12
-
 5
 
 Über den Bestand bestrittener privater Rechte und Lasten urteilt das zuständige Regionalgericht. Bestrittene Rechte sind als bestehend zu betrachten,
@@ -627,26 +628,26 @@ Die beteiligten Grundeigentümerinnen und Grundeigentümer haben Anspruch
 auf eine Entschädigung in Geld, wenn
 a
 b
-c
-d
-e
 
 Wertunterschiede zwischen dem Anspruch auf Neuzuteilung und den neu
 zugewiesenen Grundstücken auszugleichen sind;
 nur ein kleines Grundstück von geringem Wert eingeworfen wurde und
 kein entsprechender Realersatz geleistet werden kann;
-keine anspruchsgerechte Zuteilung möglich ist und die angebotene Minderzuteilung als unzumutbar erscheint;
-sie besondere Leistungen zu erbringen haben, die nicht durch Realersatz
-abgegolten werden können oder
-sie andere Nachteile erleiden, die nach den Grundsätzen des Enteignungsrechts einen Entschädigungsanspruch begründen. Vorbehalten
-bleibt der Ausgleich im Rahmen der Kostenverteilung.
 
 13
 
 913.111
 
-2
+c
 
+keine anspruchsgerechte Zuteilung möglich ist und die angebotene Minderzuteilung als unzumutbar erscheint;
+d
+sie besondere Leistungen zu erbringen haben, die nicht durch Realersatz
+abgegolten werden können oder
+e
+sie andere Nachteile erleiden, die nach den Grundsätzen des Enteignungsrechts einen Entschädigungsanspruch begründen. Vorbehalten
+bleibt der Ausgleich im Rahmen der Kostenverteilung.
+2
 Im Falle einer Mehrzuteilung gemäss Absatz 1 Buchstabe a oder wenn ihr
 oder ihm aus dem Unternehmen auf andere Weise besondere Vorteile erwachsen, hat die Grundeigentümerin oder der Grundeigentümer der Trägerin
 eine Entschädigung zu leisten.
@@ -677,6 +678,11 @@ Art. 46
 1
 Bei gemeinschaftlichen Unternehmen hat sich die Trägerin spätestens nach
 Abschluss desselben im Hinblick auf den Unterhalt, die Benützung und die Verwaltung des Werks zu organisieren.
+
+913.111
+
+14
+
 2
 
 Das Unterhalts- und Benützungsreglement unterliegt der Genehmigung durch
@@ -686,11 +692,6 @@ ein Unterhaltsfonds zu äufnen ist.
 
 Übernimmt eine Gemeinde oder eine Dritte oder ein Dritter den Unterhalt, so
 bezeichnet die zuständige Stelle die zu dessen Sicherung erforderlichen Massnahmen.
-
-913.111
-
-14
-
 4
 
 Ein Benutzungsanspruch besteht nur im Rahmen der Leistungsfähigkeit der
@@ -731,6 +732,11 @@ Garantieerklärung
 Ist die Gemeinde Bauherrin, kann sie anstelle der Grundbuchanmerkung eine
 Garantieverpflichtung für die Rückerstattungen im Sinne der eidgenössischen
 Bodenverbesserungsverordnung eingehen.
+
+15
+
+913.111
+
 2
 
 Eine Baubewilligung darf erst erteilt werden, wenn die Rückerstattung erfolgt
@@ -741,11 +747,6 @@ Rückerstattungspflicht aufmerksam.
 Der Anschluss nicht landwirtschaftlich genutzter Liegenschaften an eine mit
 Boden- oder Waldverbesserungsbeiträgen errichtete Wasserversorgung ist erst
 zulässig, wenn der zurückzuerstattende Betrag bezahlt ist.
-
-15
-
-913.111
-
 Art. 50
 Verjährung
 1
@@ -775,8 +776,14 @@ mit dem Hinweis, dass Einsprachen während der Auflagefrist von 30 Tagen
 schriftlich mit Begründung bei der Gemeindeschreiberei einzureichen sind. *
 4
 
-Bei Unternehmen, die der Umweltverträglichkeitsprüfung unterliegen, ist in jedem Fall zusätzlich der Umweltverträglichkeitsbericht und der Bericht des Amts
-für Umweltkoordination und Energie aufzulegen. *
+Bei Unternehmen, die der Umweltverträglichkeitsprüfung unterliegen, sind in
+jedem Fall zusätzlich der Umweltverträglichkeitsbericht und der Bericht des
+Amts für Umwelt und Energie aufzulegen. *
+
+913.111
+
+16
+
 Art. 52
 
 Einsprache
@@ -790,11 +797,6 @@ Die Schätzungskommission versucht, zusammen mit der Projektleitung, der
 Einsprecherin oder dem Einsprecher sowie allfällig weiteren von der Einsprache betroffenen Grundeigentümerinnen und Grundeigentümern eine gütliche
 Einigung herbeizuführen. Die zuständige Stelle ist zur Einigungsverhandlung
 einzuladen.
-
-913.111
-
-16
-
 3
 
 Bei Behandlung der Einsprachen gegen die Neuordnung der beschränkten
@@ -828,23 +830,28 @@ Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
-2.
-3.
 
 Meliorationsverordnung vom 6. Juni 1979,
+
+17
+
+913.111
+
+2.
+
 Verordnung vom 27. April 1994 über die Geschäftsführung der Bodenverbesserungskommission,
 Verordnung vom 31. Juli 1964 über das Verfahren bei Anmeldung und
 Vollzug einer Güterzusammenlegung im Grundbuch und die Obliegenheiten des beigezogenen Notars.
+
+3.
 
 Art. 56
 Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
 
-17
 Bern, 5. November 1997
 
-913.111
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
@@ -881,6 +888,14 @@ Beschluss
 30.04.2014
 30.04.2014
 23.10.2019
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.01.1998
@@ -907,6 +922,14 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -933,6 +956,14 @@ Art. 35 Abs. 3
 Art. 38
 Art. 38 Abs. 1
 Art. 2 Abs. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 24 Abs. 3
+Art. 32 Abs. 4
+Art. 33 Abs. 2
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 51 Abs. 4
 
 Änderung
 Erstfassung
@@ -957,6 +988,14 @@ eingefügt
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -985,6 +1024,14 @@ BAG-Fundstelle
 14-47
 14-47
 19-069
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 19
 
@@ -995,6 +1042,8 @@ Element
 Erlass
 Art. 2 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 2 Abs. 2
 Art. 10 Abs. 1
 Art. 10 Abs. 1
@@ -1005,23 +1054,31 @@ Art. 13 Abs. 3
 Art. 14
 Art. 15
 Art. 21 Abs. 1
+Art. 24 Abs. 3
 Art. 26 Abs. 1
 Art. 28a
 Art. 30 Abs. 2
 Art. 31a
+Art. 32 Abs. 4
+Art. 33 Abs. 2
 Art. 35 Abs. 2
 Art. 35 Abs. 3
+Art. 36 Abs. 1
+Art. 37 Abs. 1
 Art. 38
 Art. 38 Abs. 1
 Art. 39 Abs. 5
 Art. 51 Abs. 3
+Art. 51 Abs. 4
 Art. 51 Abs. 4
 
 Beschluss
 05.11.1997
 27.01.1999
 30.04.2014
+17.02.2021
 23.10.2019
+17.02.2021
 27.01.1999
 30.04.2014
 25.10.2006
@@ -1031,23 +1088,31 @@ Beschluss
 27.10.2010
 27.10.2010
 25.08.2010
+17.02.2021
 30.04.2014
 30.04.2014
 30.04.2014
 30.04.2014
+17.02.2021
+17.02.2021
 30.04.2014
 30.04.2014
+17.02.2021
+17.02.2021
 30.04.2014
 30.04.2014
 27.10.2010
 25.08.2010
 26.10.2005
+17.02.2021
 
 Inkrafttreten
 01.01.1998
 01.01.1999
 01.01.2014
+01.04.2021
 01.01.2020
+01.04.2021
 01.01.1999
 01.01.2014
 28.03.2006
@@ -1057,17 +1122,23 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.11.2010
+01.04.2021
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2021
+01.04.2021
 01.01.2014
 01.01.2014
+01.04.2021
+01.04.2021
 01.01.2014
 01.01.2014
 01.01.2011
 01.11.2010
 01.01.2006
+01.04.2021
 
 Änderung
 Erstfassung
@@ -1077,19 +1148,27 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
 aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1099,7 +1178,9 @@ BAG-Fundstelle
 97-114
 99-20
 14-47
+21-017
 19-069
+21-017
 99-20
 14-47
 06-122
@@ -1109,14 +1190,20 @@ BAG-Fundstelle
 10-108
 10-108
 10-68
+21-017
 14-47
 14-47
 14-47
 14-47
+21-017
+21-017
 14-47
 14-47
+21-017
+21-017
 14-47
 14-47
 10-108
 10-68
 05-129
+21-017
