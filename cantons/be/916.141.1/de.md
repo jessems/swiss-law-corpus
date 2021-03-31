@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.141.1"
 title: "Gesetz über den Rebbau"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/100863/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19662"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Gesetz
 über den Rebbau (RebG)
-vom 13.09.1995 (Stand 01.01.2009)
+vom 13.09.1995 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf den Bundesbeschluss vom 19. Juni 1992 über den Rebbau 1), auf
 die Verordnung des Bundesrates vom 23. Dezember 1971 über den Rebbau
-und den Absatz der Rebbauerzeugnisse 2) (Weinstatut) sowie auf Artikel 702
+und den Absatz der Rebbauerzeugnisse2) (Weinstatut) sowie auf Artikel 702
 des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907 3),
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -80,8 +80,8 @@ Beratung
 Der Kanton unterhält einen Beratungsdienst für Rebbau.
 2
 
-Die zuständige Stelle der Volkswirtschaftsdirektion kann für die Erfüllung der
-Beratungsaufgaben Dritte beiziehen.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann für
+die Erfüllung der Beratungsaufgaben Dritte beiziehen. *
 3
 
 Leistungsauftrag und Höhe der Abgeltungen an beigezogene Dritte werden
@@ -124,7 +124,8 @@ Sie können diese Pflicht ganz oder für zusammenhängende Teile der Rebbauzone 
 Art. 8
 Flächeninventar
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion führt ein Inventar der rebbestockten Flächen.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion führt ein
+Inventar der rebbestockten Flächen. *
 2
 
 Die Bewirtschafterinnen und Bewirtschafter sind verpflichtet, die notwendigen
@@ -132,10 +133,8 @@ Angaben zu liefern, insbesondere auch über Änderungen der Sorten und des
 Ausmasses der bewirtschafteten Fläche.
 3
 
-Die zuständige Stelle der Volkswirtschaftsdirektion ist berechtigt, bei den
-Grundbuchämtern Auskünfte über die Eigentumsverhältnisse innerhalb der
-Rebbauzone einzuholen und die Grundstücksdaten der zuständigen Stelle der
-Finanzdirektion zu verwenden.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion ist berechtigt, bei den Grundbuchämtern Auskünfte über die Eigentumsverhältnisse
+innerhalb der Rebbauzone einzuholen und die Grundstücksdaten der zuständigen Stelle der Finanzdirektion zu verwenden. *
 Art. 9
 Mindestzuckergehalt *
 1
@@ -192,8 +191,9 @@ die Traubenkäuferin oder den Traubenkäufer.
 Art. 13
 Amtliche Kontrolle
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion führt eine stichprobenweise Überprüfung der ausgefüllten Kontrollblätter sowie der Einhaltung der
-Kontrollvorschriften durch.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion führt
+eine stichprobenweise Überprüfung der ausgefüllten Kontrollblätter sowie der
+Einhaltung der Kontrollvorschriften durch. *
 2
 
 Die Kontrollorgane verfügen nebst ihrem Zutrittsrecht über die Berechtigung,
@@ -210,7 +210,8 @@ wird.
 Art. 15
 Weinlesedeklaration
 1
-Die Weinlesedeklaration wird von der zuständigen Stelle der Volkswirtschaftsdirektion aufgrund der Kontrollblätter erstellt.
+Die Weinlesedeklaration wird von der zuständigen Stelle der Wirtschafts-,
+Energie- und Umweltdirektion aufgrund der Kontrollblätter erstellt. *
 
 3 Beiträge
 Art. 16
@@ -258,8 +259,8 @@ und 18 periodisch der Teuerung an.
 Art. 20
 Bezeichnung der Organisationen *
 1
-Die Volkswirtschaftsdirektion bezeichnet die für die jeweilige Produktionsregion zuständigen Berufsorganisationen, denen nach diesem Gesetz Aufgaben
-zukommen.
+Die Wirtschafts-, Energie- und Umweltdirektion bezeichnet die für die jeweilige Produktionsregion zuständigen Berufsorganisationen, denen nach diesem
+Gesetz Aufgaben zukommen. *
 2
 
 Sie tritt beim Fehlen geeigneter Berufsorganisationen an deren Stelle. *
@@ -267,9 +268,8 @@ Sie tritt beim Fehlen geeigneter Berufsorganisationen an deren Stelle. *
 Art. 21
 Mitteilungspflicht
 1
-Die Berufsorganisationen teilen der zuständigen Stelle der Volkswirtschaftsdirektion die Beschlüsse rechtsetzenden Inhalts (Art. 4 Abs. 1, 6 Abs. 2 Bst. a
-und b, Art. 9, Art. 10 Abs. 1 und 2, Art. 11) mit, welche sie gestützt auf dieses
-Gesetz erlassen.
+Die Berufsorganisationen teilen der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion die Beschlüsse rechtsetzenden Inhalts (Art. 4 Abs. 1,
+6 Abs. 2 Bst. a und b, Art. 9, Art. 10 Abs. 1 und 2, Art. 11) mit, welche sie gestützt auf dieses Gesetz erlassen. *
 
 916.141.1
 
@@ -286,10 +286,8 @@ Zeitpunkt des Inkrafttretens eine von der Publikationsgesetzgebung abweichende R
 Art. 22
 Einschreiten der Behörde
 1
-Die Volkswirtschaftsdirektion schreitet als Aufsichtsbehörde von Amtes wegen
-oder auf Anzeige hin ein, wenn die rechtsetzenden Beschlüsse der Berufsorganisationen offensichtlich rechtswidrig oder auf eine gegen die Statuten oder
-zwingende privatrechtliche Vorschriften über die Körperschaften verstossende
-Weise zustande gekommen sind.
+Die Wirtschafts-, Energie- und Umweltdirektion schreitet als Aufsichtsbehörde
+von Amtes wegen oder auf Anzeige hin ein, wenn die rechtsetzenden Beschlüsse der Berufsorganisationen offensichtlich rechtswidrig oder auf eine gegen die Statuten oder zwingende privatrechtliche Vorschriften über die Körperschaften verstossende Weise zustande gekommen sind. *
 2
 
 Sie erlässt nach erfolgloser Mahnung oder in Fällen zeitlicher Dringlichkeit die
@@ -300,7 +298,8 @@ Art. 23
 Vollzug
 1
 Soweit der Vollzug nicht den Berufsorganisationen oder den Gemeinden
-übertragen ist, obliegt er der zuständigen Stelle der Volkswirtschaftsdirektion.
+übertragen ist, obliegt er der zuständigen Stelle der Wirtschafts-, Energie- und
+Umweltdirektion. *
 Art. 24
 Ausführungsbestimmungen
 1
@@ -309,7 +308,7 @@ Vollzug notwendigen Ausführungsbestimmungen.
 2
 
 Er kann die Befugnis zum Erlass von Bestimmungen über die Kontrolle und
-das Flächeninventar der Volkswirtschaftsdirektion übertragen.
+das Flächeninventar der Wirtschafts-, Energie- und Umweltdirektion übertragen. *
 3
 
 Er kann den Berufsorganisationen Aufgaben übertragen, die den Kantonen im
@@ -355,8 +354,7 @@ Strafverfahren
 Die Strafverfolgung obliegt den ordentlichen Behörden der Strafrechtspflege.
 2
 
-Die Volkswirtschaftsdirektion kann im Strafverfahren Parteirechte ausüben.
-
+Die Wirtschafts-, Energie- und Umweltdirektion kann im Strafverfahren Parteirechte ausüben. *
 Art. 28
 Widerhandlung in Geschäftsbetrieben
 1
@@ -379,15 +377,15 @@ Art. 30
 Bisherige Regelung
 1
 Bis zum Erlass eines Reglementes über die kontrollierten Ursprungsbezeichnungen durch die Berufsorganisationen gilt die bisherige Regelung.
-Art. 31
-Auflösung des Fonds
-1
-Der Regierungsrat regelt die Verwendung der Mittel des aufgelösten Rebfonds durch Beschluss.
 
 916.141.1
 
 8
 
+Art. 31
+Auflösung des Fonds
+1
+Der Regierungsrat regelt die Verwendung der Mittel des aufgelösten Rebfonds durch Beschluss.
 Art. 32
 Aufhebung von Erlassen
 1
@@ -433,6 +431,17 @@ Beschluss
 16.06.1997
 10.04.2008
 10.04.2008
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.08.1996
@@ -450,6 +459,17 @@ Inkrafttreten
 01.01.1998
 01.01.2009
 01.01.2009
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -467,6 +487,17 @@ Art. 20
 Art. 20 Abs. 2
 Art. 1 Abs. 2
 Art. 25
+Art. 5 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 3
+Art. 13 Abs. 1
+Art. 15 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 24 Abs. 2
+Art. 27 Abs. 2
 
 Änderung
 Erstfassung
@@ -478,10 +509,21 @@ geändert
 Titel geändert
 geändert
 geändert
+Titel geändert
 geändert
 Titel geändert
-Titel geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -501,6 +543,17 @@ BAG-Fundstelle
 97-126
 08-109
 08-109
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 916.141.1
 
@@ -510,9 +563,12 @@ BAG-Fundstelle
 Element
 Erlass
 Art. 1 Abs. 2
+Art. 5 Abs. 2
 Art. 6
 Art. 6 Abs. 1
 Art. 6 Abs. 2
+Art. 8 Abs. 1
+Art. 8 Abs. 3
 Art. 9
 Art. 9 Abs. 1
 Art. 10
@@ -520,13 +576,27 @@ Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 11
 Art. 11
+Art. 13 Abs. 1
+Art. 15 Abs. 1
 Art. 20
+Art. 20 Abs. 1
 Art. 20 Abs. 2
+Art. 21 Abs. 1
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 24 Abs. 2
 Art. 25
+Art. 27 Abs. 2
 
 Beschluss
 13.09.1995
 10.04.2008
+17.02.2021
+16.06.1997
+16.06.1997
+16.06.1997
+17.02.2021
+17.02.2021
 16.06.1997
 16.06.1997
 16.06.1997
@@ -534,16 +604,27 @@ Beschluss
 16.06.1997
 16.06.1997
 16.06.1997
+17.02.2021
+17.02.2021
 16.06.1997
+17.02.2021
 16.06.1997
-16.06.1997
-16.06.1997
-16.06.1997
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 10.04.2008
+17.02.2021
 
 Inkrafttreten
 01.08.1996
 01.01.2009
+01.04.2021
+01.01.1998
+01.01.1998
+01.01.1998
+01.04.2021
+01.04.2021
 01.01.1998
 01.01.1998
 01.01.1998
@@ -551,33 +632,55 @@ Inkrafttreten
 01.01.1998
 01.01.1998
 01.01.1998
+01.04.2021
+01.04.2021
 01.01.1998
+01.04.2021
 01.01.1998
-01.01.1998
-01.01.1998
-01.01.1998
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2009
+01.04.2021
 
 Änderung
 Erstfassung
 geändert
-Titel geändert
-geändert
-geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
 geändert
 geändert
+geändert
 Titel geändert
+geändert
 Titel geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 96-50
 08-109
+21-017
+97-126
+97-126
+97-126
+21-017
+21-017
 97-126
 97-126
 97-126
@@ -585,9 +688,14 @@ BAG-Fundstelle
 97-126
 97-126
 97-126
+21-017
+21-017
 97-126
+21-017
 97-126
-97-126
-97-126
-97-126
+21-017
+21-017
+21-017
+21-017
 08-109
+21-017
