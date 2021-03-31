@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-18"
-source: "https://www.lexfind.ch/tolv/194296/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200781/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung über Massnahmen in der
 besonderen Lage zur Bekämpfung der Covid-19-Epidemie
-vom 12. Dezember 2020 (Stand 18. Januar 2021)
+vom 12. Dezember 2020 (Stand 1. April 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -155,39 +155,15 @@ dieses Erlasses und der Covid-19-Verordnung besondere Lage zuständig sind.
 2
 
 II. Zusätzliche Massnahmen des Kantons
-Art. 10
+Art. 10*
 
-(2)
-
-Besuche in Betagten- und Pflegeheimen
-
-Besuche in öffentlichen und privaten Betagten- und Pflegeheimen unterliegen
-folgenden Einschränkungen:
-a) Besucherinnen und Besucher melden ihren Besuch im Voraus bei der Einrichtung an. Die Leitung der Einrichtung kann allgemeine oder individuelle
-Besuchszeiten festlegen;
-b) Besucherinnen und Besucher mit Symptomen einer Covid-19-Erkrankung erhalten keinen Einlass;
-c) Besucherinnen und Besucher geben der Einrichtung ihre Kontaktdaten an;
-d) die Bewohnerin oder der Bewohner empfängt je Tag höchstens zwei Besucherinnen oder Besucher. Die Leitung der Einrichtung kann Ausnahmen bewilligen.
-1
-
-7
-
-SR 818.101.
-
-3
-
-313.2
-Besuche finden in allgemein zugänglichen Räumen wie Cafeterien und Foyers
-statt, in denen das Einhalten der Schutzmassnahmen überwacht werden kann. Die
-Leitung der Einrichtung kann Besuche im Zimmer einer Bewohnerin oder eines
-Bewohners allgemein oder im Einzelfall zulassen, wenn:
-a) das Einhalten der Schutzmassnahmen im Zimmer gewährleistet ist und
-b) es betriebliche Bedingungen oder die individuellen Verhältnisse der Bewohnerin oder des Bewohners erfordern.
-2
+…
 
 Art. 11
 
 Besuche in Spitälern
+
+(2)
 
 Besuche in öffentlichen oder privaten Spitälern (Akutspitäler, psychiatrische Kliniken, Reha-Kliniken) sind verboten. Das Besuchsverbot umfasst sämtliche Räumlichkeiten eines Spitals, einschliesslich Gemeinschaftsräume wie Cafeterien und
 Andachtsräume oder Kapellen.
@@ -200,6 +176,13 @@ c) Besucherinnen und Besucher von dementen oder besonders unterstützungsbedürf
 d) Besucherinnen und Besucher von palliativen Patientinnen und Patienten.
 2
 
+7
+
+SR 818.101.
+
+3
+
+313.2
 Für Besuche nach Abs. 2 dieser Bestimmung gelten folgende Einschränkungen:
 a) Besucherinnen und Besucher mit Symptomen einer Covid-19-Erkrankung erhalten keinen Einlass;
 b) Besucherinnen und Besucher geben dem Spital ihre Kontaktdaten an;
@@ -222,9 +205,6 @@ Art. 13*
 
 …
 
-4
-
-313.2
 Art. 14
 
 Quarantäne
@@ -249,17 +229,18 @@ vom 28. September 20129 mit Busse bestraft.
 8
 9
 
+4
+
 Gemäss der Definition auf der Webseite des Bundesamtes für Gesundheit, abrufbar unter
 https://www.bag.admin.ch.
 SR 818.101.
-
-5
 
 313.2
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 10
 Art. 12
 Art. 13
 
@@ -267,45 +248,54 @@ Art. 13
 Grunderlass
 aufgehoben
 aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 2020-107
+2021-030
 2021-007
 ---
 
 Erlassdatum
 12.12.2020
+30.03.2021
 19.01.2021
 12.12.2020
 
 Vollzugsbeginn
 13.12.2020
+01.04.2021
 18.01.2021
 18.01.2021
 
 Änderungstyp
 Grunderlass
+aufgehoben
 aufgehoben
 aufgehoben
 
 nGS-Fundstelle
 2020-107
 --2021-007
+2021-030
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 12.12.2020
 12.12.2020
 19.01.2021
-
-6
+30.03.2021
 
 Vollzugsbeginn
 13.12.2020
 18.01.2021
 18.01.2021
+01.04.2021
 
 Bestimmung
 Erlass
 Art. 13
 Art. 12
+Art. 10
+
+5
