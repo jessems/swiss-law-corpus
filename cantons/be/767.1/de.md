@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "767.1"
-title: "Gesetz über die Schiffahrt und die Besteuerung der Schiffe"
+title: "Gesetz über die Schifffahrt und die Besteuerung der Schiffe"
 lang: "de"
-version: "2005-07-01"
-source: "https://www.lexfind.ch/tolv/106165/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200827/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20213"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 767.1
 
 Gesetz
-über die Schiffahrt und die Besteuerung der Schiffe (Schiffahrtsgesetz)
-vom 19.02.1990 (Stand 01.07.2005)
+über die Schifffahrt und die Besteuerung der Schiffe * (Schifffahrtsgesetz)
+vom 19.02.1990 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 92 der Staatsverfassung vom 4. Juni 1893 1), das Bundesgesetz vom 3. Oktober 1975 über die Binnenschiffahrt 2) sowie das Bundesgesetz
+gestützt auf Artikel 92 der Staatsverfassung vom 4. Juni 1893 1), das Bundesgesetz vom 3. Oktober 1975 über die Binnenschifffahrt 2) sowie das Bundesgesetz
 vom 7. Oktober 1983 über den Umweltschutz3),
-auf Antrag des Regierungsrates,
+auf Antrag des Regierungsrates, *
 beschliesst:
 
 1 Einleitung
@@ -29,28 +29,27 @@ Zweck
 1
 Dieses Gesetz regelt
 a
-b
+b*
 c
 
 die Benützung der Gewässer durch Schiffe,
-die Inanspruchnahme der Gewässer durch Einrichtungen für die Schiffahrt
-und den Wassersport,
+die Inanspruchnahme der Gewässer durch Einrichtungen für die Schifffahrt und den Wassersport,
 die Besteuerung der Schiffe.
 
-2 Ausübung der Schiffahrt
+2 Ausübung der Schifffahrt *
 Art. 2
-Ausübung der Schiffahrt
+Ausübung der Schifffahrt *
 1
-Die Schiffahrt auf öffentlichen Gewässern ist frei.
+Die Schifffahrt auf öffentlichen Gewässern ist frei. *
 2
 
 Soweit das öffentliche Interesse oder der Schutz wichtiger Rechtsgüter es erfordern, kann der Grosse Rat durch Dekret im Rahmen des Bundesrechtes
-a
+a*
 b
 
 1)
 
-die Schiffahrt auf bestimmten bernischen Gewässern einschränken,
+die Schifffahrt auf bestimmten bernischen Gewässern einschränken,
 die Zahl der auf einem Gewässer zugelassenen Schiffe begrenzen.
 
 Aufgehoben durch Verfassung des Kantons Bern vom 6. 6. 1993; BSG 101.1
@@ -67,9 +66,9 @@ SR 814.01
 
 3
 
-Die Schiffahrtsbehörde kann im Rahmen des Bundesrechtes für bestimmte
+Die Schifffahrtsbehörde kann im Rahmen des Bundesrechtes für bestimmte
 Gewässerabschnitte Verkehrsbeschränkungen und Anordnungen erlassen, soweit der Schutz der Betroffenen vor Lärm und Luftverschmutzung, die Sicherheit, die Erleichterung oder die Regelung des Verkehrs, der Schutz der Ufer,
-der Pflanzen- und Tierwelt oder der Gewässer dies erfordern.
+der Pflanzen- und Tierwelt oder der Gewässer dies erfordern. *
 4
 
 Für Massnahmen auf interkantonalen Gewässern schliesst der Regierungsrat
@@ -77,17 +76,14 @@ Vereinbarungen mit anderen Kantonen ab.
 Art. 3
 Zuständigkeiten
 1
-Schiffahrtsbehörde ist das Strassenverkehrs- und Schiffahrtsamt. Es ist, soweit nicht ausdrücklich anders geregelt, zuständig für den Vollzug aller eidgenössischen und kantonalen Vorschriften über die Binnenschiffahrt.
+Schifffahrtsbehörde ist das Strassenverkehrs- und Schifffahrtsamt. Es ist, soweit nicht ausdrücklich anders geregelt, zuständig für den Vollzug aller eidgenössischen und kantonalen Vorschriften über die Binnenschifffahrt. *
 2
 
 Die Kantonspolizei sorgt für die öffentliche Sicherheit, Ruhe und Ordnung auf
 den Gewässern.
 3
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion ist zuständig
-für die Erteilung der Bewilligungen für gesteigerten Gemeingebrauch und
-Sondernutzung. Die betroffenen Gemeinden sowie Fachorganisationen sind
-anzuhören. *
+Die zuständige Stelle der Bau- und Verkehrsdirektion ist zuständig für die Erteilung der Bewilligungen für gesteigerten Gemeingebrauch und Sondernutzung. Die betroffenen Gemeinden sowie Fachorganisationen sind anzuhören. *
 Art. 4
 Begriffe
 1
@@ -107,10 +103,10 @@ beeinträchtigt werden.
 
 Wenn ein Schiff nicht zum Verkehr zugelassen ist oder sein Betrieb den Verkehr oder die Umwelt gefährdet, darf es nicht eingewassert werden.
 Art. 6
-Stilliegen
+Stillliegen *
 1
-Für das dauernde Stilliegen eines Schiffes in öffentlichen Gewässern darf nur
-ein von der zuständigen Behörde bewilligter Schiffsliegeplatz benützt werden.
+Für das dauernde Stillliegen eines Schiffes in öffentlichen Gewässern darf nur
+ein von der zuständigen Behörde bewilligter Schiffsliegeplatz benützt werden. *
 
 3
 
@@ -140,7 +136,7 @@ haften solidarisch.
 Art. 8
 Gesteigerter Gemeingebrauch, Sondernutzung
 1
-Für jede über den Gemeingebrauch hinausgehende Inanspruchnahme von öffentlichen Gewässern durch Einrichtungen für die Schiffahrt und den Wassersport ist eine Bewilligung erforderlich.
+Für jede über den Gemeingebrauch hinausgehende Inanspruchnahme von öffentlichen Gewässern durch Einrichtungen für die Schifffahrt und den Wassersport ist eine Bewilligung erforderlich. *
 2
 
 Eine solche Bewilligung ist auch dann erforderlich, wenn der unter dem beanspruchten Gewässerteil liegende Grund und Boden im Eigentum von Gemeinden oder Privaten steht.
@@ -168,18 +164,18 @@ Art. 9
 Verantwortlichkeit
 1
 Die Verantwortlichkeiten für Schäden am Gewässer und seinen Ufern, die aus
-der Benützung des Gewässers durch die Schiffahrt und den Wassersport entstehen, richten sich nach den Vorschriften über den Gewässerschutz.
+der Benützung des Gewässers durch die Schifffahrt und den Wassersport entstehen, richten sich nach den Vorschriften über den Gewässerschutz. *
 Art. 10
 Verankerungsbewilligung
 1
 Eine Verankerungsbewilligung ist erforderlich für die Erstellung und Erweiterung
-a
+a*
 b
 
-von Anlagen für die Schiffahrt und
+von Anlagen für die Schifffahrt und
 von Anlagen auf dem Wasser für die Ausübung des Bade- und Wassersports.
 2
-Die Verankerungsbewilligung wird durch die Schiffahrtsbehörde als schiffahrtspolizeiliche Zusatzbewilligung zur Baubewilligung erteilt.
+Die Verankerungsbewilligung wird durch die Schifffahrtsbehörde als schifffahrtspolizeiliche Zusatzbewilligung zur Baubewilligung erteilt. *
 Art. 11
 Schiffsliegeplätze
 1
@@ -189,13 +185,14 @@ Der Regierungsrat regelt die Verwaltung und Vermietung der dem Staat gehörenden
 Der Regierungsrat erlässt Richtlinien für die Vermietung der dem Staat gehörenden oder von ihm verwalteten Schiffsliegeplätze.
 3
 
+Er berücksichtigt dabei
+
 a
-b
+b*
 c
 
-Er berücksichtigt dabei
 den Wohnsitz der Bewerberin oder des Bewerbers,
-deren Beziehung zur Schiffahrt und
+deren Beziehung zur Schifffahrt und
 das Verfügen der Bewerberin oder des Bewerbers über einen Schiffsliegeplatz.
 
 Art. 12 *
@@ -206,12 +203,12 @@ werden von haupt- und nebenamtlichen Expertinnen und Experten durchgeführt.
 Art. 13
 Fähren
 1
-Der Betrieb von Fähren bedarf einer Bewilligung der kantonalen Schiffahrtsbehörde, soweit er nicht unter das Personenbeförderungsregal des Bundes
-fällt.
+Der Betrieb von Fähren bedarf einer Bewilligung der kantonalen Schifffahrtsbehörde, soweit er nicht unter das Personenbeförderungsregal des Bundes
+fällt. *
 Art. 14
 Vermietung
 1
-Die gewerbsmässige Vermietung von Schiffen an Dritte bedarf der Bewilligung der kantonalen Schiffahrtsbehörde.
+Die gewerbsmässige Vermietung von Schiffen an Dritte bedarf der Bewilligung der kantonalen Schifffahrtsbehörde. *
 
 5
 
@@ -222,7 +219,7 @@ Vorteilsausgleich
 1
 Wer aus einer Verkehrsanordnung einen besonderen Vorteil zieht, trägt die
 Kosten der Bekanntmachung sowie der Beschaffung, des Anbringens und des
-Unterhaltes der Schiffahrtszeichen. In begründeten Fällen kann die Schiffahrtsbehörde einen Teil der Kosten erlassen.
+Unterhaltes der Schifffahrtszeichen. In begründeten Fällen kann die Schifffahrtsbehörde einen Teil der Kosten erlassen. *
 
 3 Rettungsdienst auf dem Wasser
 Art. 16
@@ -296,33 +293,32 @@ Art. 22
 Steuerperiode
 1
 Steuerperiode ist das Kalenderjahr. Die Steuer ist im voraus, pauschal für die
-gesamte Schiffahrtssaison des entsprechenden Kalenderjahres, zu entrichten.
+gesamte Schifffahrtssaison des entsprechenden Kalenderjahres, zu entrichten. *
 2
 
 Die Hälfte der Steuer wird geschuldet, wenn die Inverkehrsetzung nach dem
 31. Juli oder die Ausserverkehrsetzung vor dem 1. August erfolgt.
 
 5 Beiträge im Interesse der Durchführung von Aufgaben im
-Zusammenhang mit der Schiffahrt
+Zusammenhang mit der Schifffahrt *
 Art. 23
 Interkantonale Vereinigungen
 1
 An Vereinigungen, die sich für die interkantonale Zusammenarbeit unter den
-Behörden in der Schiffahrt einsetzen, können Beiträge ausgerichtet werden.
+Behörden in der Schifffahrt einsetzen, können Beiträge ausgerichtet werden. *
 Art. 24
 Anlagen
 1
 Für die Errichtung von öffentlichen Anlagen, die der Ein- und Auswasserung
-von Schiffen oder der Sicherheit und dem Umweltschutz in der Schiffahrt dienen, können Beiträge ausgerichtet werden.
+von Schiffen oder der Sicherheit und dem Umweltschutz in der Schifffahrt dienen, können Beiträge ausgerichtet werden. *
 2
 
 Die Beitragszahlungen dürfen jährlich gesamthaft 500 000 Franken nicht
 übersteigen.
 3
 
-Die Beitragszahlungen sind vor ihrer Ausrichtung mit den Zielen und allfälligen Zahlungen nach dem Gesetz vom 6. Juni 1982 über See- und Flussufer 1)
-zu koordinieren.
-
+Die Beitragszahlungen sind vor ihrer Ausrichtung mit den Zielen und allfälligen Zahlungen nach dem Gesetz vom 6. Juni 1982 über See- und Flussufer
+(See- und Flussufergesetz, SFG)1) zu koordinieren. *
 1)
 
 BSG 704.1
@@ -337,8 +333,7 @@ Beitragsausrichtung
 Der Regierungsrat legt das Verfahren zur Prüfung der Projekte und zur Ausrichtung der Beiträge fest und beschliesst unter Vorbehalt der Finanzkompetenz des Grossen Rates endgültig.
 2
 
-Die Polizei- und Militärdirektion berücksichtigt die Beiträge im Rahmen ihres
-Voranschlages. *
+Die Sicherheitsdirektion berücksichtigt die Beiträge im Rahmen ihres Voranschlages. *
 3
 
 Es besteht kein Anspruch auf Ausrichtung von Beiträgen.
@@ -348,14 +343,15 @@ Art. 26
 Beschwerde
 1
 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann
-bei der Polizei- und Militärdirektion Beschwerde erhoben werden. *
+bei der Sicherheitsdirektion Beschwerde erhoben werden. *
 2
 
-Gegen Verfügungen, die gestützt auf Artikel 8 dieses Gesetzes erlassen wer den, kann bei der Bau-, Verkehrs- und Energiedirektion Beschwerde erhoben
-werden. *
+Gegen Verfügungen, die gestützt auf Artikel 8 erlassen werden, kann bei der
+Bau- und Verkehrsdirektion Beschwerde erhoben werden. *
 3
 
-Im übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege1).
+Im übrigen richtet sich das Verfahren nach dem Gesetz vom 23. Mai 1989
+über die Verwaltungsrechtspflege (VRPG)1). *
 
 7 Schlussbestimmungen
 Art. 27
@@ -415,6 +411,35 @@ Beschluss
 19.04.2004
 19.04.2004
 16.09.2004
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.1991
@@ -424,6 +449,35 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.07.2005
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -433,9 +487,67 @@ Art. 8 Abs. 5
 Art. 3 Abs. 3
 Art. 26 Abs. 2
 Art. 12
+Erlasstitel
+Ingress
+Art. 1 Abs. 1, b
+Titel 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2, a
+Art. 2 Abs. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 3
+Art. 6
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 2
+Art. 11 Abs. 3, b
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 22 Abs. 1
+Titel 5
+Art. 23 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 3
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -451,6 +563,35 @@ BAG-Fundstelle
 04-72
 04-72
 05-45
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
 
 767.1
 
@@ -459,33 +600,149 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1, b
+Titel 2
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2, a
+Art. 2 Abs. 3
+Art. 3 Abs. 1
 Art. 3 Abs. 3
+Art. 3 Abs. 3
+Art. 6
+Art. 6 Abs. 1
+Art. 8 Abs. 1
 Art. 8 Abs. 5
+Art. 9 Abs. 1
+Art. 10 Abs. 1, a
+Art. 10 Abs. 2
+Art. 11 Abs. 3, b
 Art. 12
+Art. 13 Abs. 1
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 22 Abs. 1
+Titel 5
+Art. 23 Abs. 1
+Art. 24 Abs. 1
+Art. 24 Abs. 3
+Art. 25 Abs. 2
 Art. 25 Abs. 2
 Art. 26 Abs. 1
+Art. 26 Abs. 1
 Art. 26 Abs. 2
+Art. 26 Abs. 2
+Art. 26 Abs. 3
 
 Beschluss
 19.02.1990
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 19.04.2004
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 14.04.2003
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 16.09.2004
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 31.03.1993
+24.02.2021
 31.03.1993
+24.02.2021
 19.04.2004
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.1991
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2005
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2004
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.07.2005
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.1993
+01.04.2021
 01.01.1993
+01.04.2021
 01.01.2005
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -495,9 +752,38 @@ geändert
 
 BAG-Fundstelle
 1990 d 195 | f 201
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
 04-72
+21-021
+21-021
+21-021
+21-021
 03-121
+21-021
+21-021
+21-021
+21-021
 05-45
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
+21-021
 1993 d 263 | f 280
+21-021
 1993 d 263 | f 280
+21-021
 04-72
+21-021
+21-021
