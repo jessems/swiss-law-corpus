@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192894/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. Januar 2021)
+Vom 23. September 2002 (Stand 1. April 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt § 45 Absatz 3 des Gesetzes über das Staatspersonal vom 27. September 19921)
@@ -329,10 +329,17 @@ Anhang 1
 
 Anhang 2
 
+25.01.2021
+
+01.04.2021
+
+Anhang 2
+
 Änderung
 geändert
 aufgehoben
 totalrevidiert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -361,6 +368,7 @@ GS 2016, 29
 GS 2016, 29
 GS 2017, 17
 GS 2020, 34
+GS 2021, 5
 
 5
 
@@ -456,12 +464,19 @@ Anhang 2
 
 01.01.2021
 
+Anhang 2
+
+25.01.2021
+
+01.04.2021
+
 6
 
 Änderung
 aufgehoben
 totalrevidiert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -490,6 +505,7 @@ GS 2015, 7
 GS 2015, 59
 GS 2016, 29
 GS 2020, 34
+GS 2021, 5
 
 126.511.31
 Anhang 11)
@@ -832,12 +848,12 @@ Arbeitsgerichte aufgehoben am 9. November 2010.
 5
 
 126.511.31
-Anhang 21)
-zur Verordnung über die Sitzungsgelder und die
-Sitzungspauschalen
-Festsetzung der Sitzungspauschalen nach § 9 der Verordnung
+Anhang 2 1 )
+zur Verordnung über die S itzungs gelder und die
+S itzungs paus chalen
+Fes ts etzung der S itzungs paus chalen nach § 9 der Verordnung
 Franken
-Bau- und Justizdepartement
+Bau- und Jus tizdepartem ent
 ...2)
 ...3)
 ...4)
@@ -849,9 +865,11 @@ Bau- und Justizdepartement
 ...10)
 ...11)
 ...12)
-Flurnamenkommission
+Flurnam enkom m is s ion
 Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Pauschale pro Halbtag
 ...13)
+
+1
 
 )
 )
@@ -868,21 +886,21 @@ Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Paus
 )
 9
 )
-1
 2
 3
 
+10
+
 )
 )
 )
 
-10
 11
 12
 
-)
-
 13
+
+)
 
 100
 
@@ -905,8 +923,8 @@ Abschnitt Einbürgerungskommission aufgehoben am 21. Oktober 2003.
 
 126.511.31
 Franken
-Departement für Bildung und Kultur
-Qualifikationsverfahren der beruflichen Grundbildung1)
+Departem ent für Bildung und Kultur
+Qualifikations v erfahren der beruflichen Grundbildung 1)
 Chefexperten oder Chefexpertinnen: für Aufsicht, Korrektur, Bewertung der Prüfungen, Betreuung bei der Einsichtnahme in die Prüfungsakten, Ausarbeitung von Stellungnahmen; pro Stunde
 Maximum pro Tag (Taggeld)
 Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
@@ -958,24 +976,14 @@ bis 5000
 
 Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
 kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
-)
-
-1
-
-)
-)
-)
-5
-)
-6
-)
-7
-)
-8
-)
-2
-3
-4
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
 2
 
@@ -1000,18 +1008,18 @@ Für die Teilnahme am obligatorischen Expertenkurs (Taggeld)
 1903)
 3804)
 
-Beschwerdekommission der Berufsbildung
+Bes chw erdekom m is s ion der Berufs bildung
 Präsident oder Präsidentin: pro Beschwerdefall
 
 105
 
-Berufsmaturitätsprüfungen
+Berufs m aturitäts prüfungen
 Experten oder Expertinnen: für Genehmigung der Prüfungsaufgaben,
 Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht verfassen über Prüfungsverlauf, Prüfungsevaluation; pro Stunde
 
 40
 
-Maturitätsprüfungen
+Maturitäts prüfungen
 Ressortleitende der Maturitätskommission: für Arbeiten ausserhalb
 der Sitzungen; pauschal jährlich5)
 Fachexperten oder Fachexpertinnen: insbesondere für Genehmigung
@@ -1023,32 +1031,30 @@ und Besprechungen; pro Stunde6)
 
 40
 
-…7 )
+…7)
 
-Finanzdepartement
+Finanzdepartem ent
 ...8)
-Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
+Prüfungs kom m is s ion für Verw altungs beam te der Am ts chr eibereien:
 Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
 Mitglieder: für die Vorbereitung der mündlichen Prüfung
 
-)
-)
-)
-4
-)
+1)
+2)
+3)
+4)
 5
-)
-6
-)
-7
-)
-1
-2
-3
 
 )
+)
+)
+
+6
+7
 
 8
+
+)
 
 Franken
 
@@ -1067,30 +1073,30 @@ Abschnitt Pensionskasse aufgehoben am 13. September 2016.
 3
 
 126.511.31
-Departement des Innern
-Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
+Departem ent des Innern
+Verm ittlungs kom m is s ion bei öffentlich-rechtlichen Ans tellungen
 Mitglieder: für das Aktenstudium, pro Sitzung
 
 Franken
 200
 
-Mietschlichtungsstelle
+Miets chlichtungs s telle
 Mitglieder: für das Aktenstudium, pro Sitzung
 
 200
 
-Schlichtungsstelle nach dem Gleichstellungsgesetz für Arbeitsverhältnisse nach dem Obligationenrecht
+S chlichtungs s telle nach dem Gleichs tellungs ges etz für A rbeits v erhältnis s e nach dem Obligationenrecht
 Mitglieder: für das Aktenstudium, pro Sitzung
 
 200
 
-Kantonale Ethikkommission
+Kantonale Ethikkom m is s ion
 Mitglieder: für das Aktenstudium; pro Sitzung
 
 130
 
 ...1)
-Kindes- und Erwachsenenschutzbehörde2)
+Kindes - und Erw achs enens chutzbehörde 2)
 Mitglieder: für das Aktenstudium und Abklärungen; pro Sitzung,
 unabhängig von der Anzahl Fälle
 Sofern das Aktenstudium oder die Abklärungen besonders zeitraubend sind, kann das Präsidium der KESB diese Entschädigung angemessen erhöhen
@@ -1099,8 +1105,8 @@ Sofern das Aktenstudium oder die Abklärungen besonders zeitraubend sind, kann d
 
 bis 700
 
-Volkswirtschaftsdepartement
-Verwaltungskommission der Solothurnischen Gebäudeversicherung
+Volks w irts chafts departem ent
+Verw altungs kom m is s ion der S olothurnis chen Gebäudev er s icherung
 Präsident: für das Aktenstudium (zahlbar an die Staatskasse)
 Mitglieder: für das Aktenstudium, pro Jahr
 
@@ -1108,27 +1114,28 @@ Franken
 5'000
 3'000
 
-Nebenamtliche Schätzer oder Schätzerinnen der Schätzungskommission der Solothurnischen Gebäudeversicherung
+Nebenam tliche S chätzer oder S chätzerinnen der S chätzung s kom m is s ion der S olothurnis chen Gebäudev ers icherung
 pro Halbtag
 
 2003)
 
-Fachkommission Bürgerrecht4)
+Fachkom m is s ion Bürgerrecht 4)
 Mitglieder: für Zirkularbeschlüsse pro Sendung
 
 100
 
-)
-)
-
 1
+
+)
+)
 
 2
 
+3
+
 )
 )
 
-3
 4
 
 4
@@ -1140,17 +1147,21 @@ Fassung vom 29. Mai 2012.
 Abschnitt Fachkommission Bürgerrecht angefügt am 12. Juli 2005.
 
 126.511.31
-Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
-und der Invalidenversicherungs-Stelle des Kantons Solothurn1)
+Verw altungs rat der Aus gleichs kas s e des Kantons S olothurn
+und der Inv alidenv ers icherungs -S telle des Kantons S olothurn 1)
 Präsident oder Präsidentin: für das Aktenstudium,
 pro Jahr (zahlbar an die Staatskasse)
 Mitglieder: für das Aktenstudium, pro Jahr
+Kom m is s ion für Inv es titions hilfen in der Landw irts chaft 2)
+Mitglieder: für das Aktenstudium, pro Sitzung
 
 5'000
 3‘000
 
-Staatskanzlei2)
-Anwaltskammer
+200
+
+S taats kanzlei 3)
+Anw alts kam m er
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
 jährlich
 Mitglieder und Ersatzmitglieder: für das Aktenstudium, pro Sitzung,
@@ -1159,6 +1170,26 @@ Mitglieder und Ersatzmitglieder: für die Übernahme eines Normalreferates, vom 
 Referat
 Mitglieder und Ersatzmitglieder: für die Übernahme eines besonders
 aufwändigen Referates; vom Präsident oder von der Präsidentin zugesprochen; pro Referat
+Juris tis che Prüfungs kom m is s ion
+Mitglieder oder Ersatzmitglieder: für das Stellen einer schriftlichen
+Aufgabe; pro Aufgabe
+Referent oder Referentin: für die Korrektur der Lösung einer schriftlichen Aufgabe, pro Aufgabenlösung
+Andere Mitglieder: für die Korrektur der Lösung einer schriftlichen
+Aufgabe, pro Aufgabenlösung
+Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen Prüfung, pro Prüfungstag
+Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerden gegen Entscheide der Kommission; pro Stunde
+
+1
+
+)
+
+2
+
+)
+
+3
+
+)
 
 Franken
 1'500
@@ -1169,23 +1200,6 @@ Franken
 
 bis 700
 
-Juristische Prüfungskommission
-Mitglieder oder Ersatzmitglieder: für das Stellen einer schriftlichen
-Aufgabe; pro Aufgabe
-Referent oder Referentin: für die Korrektur der Lösung einer schriftlichen Aufgabe, pro Aufgabenlösung
-Andere Mitglieder: für die Korrektur der Lösung einer schriftlichen
-Aufgabe, pro Aufgabenlösung
-Mitglieder oder Ersatzmitglieder: für die Vorbereitung der mündlichen Prüfung, pro Prüfungstag
-Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerden gegen Entscheide der Kommission; pro Stunde
-
-)
-
-1
-
-)
-
-2
-
 250
 70
 40
@@ -1195,6 +1209,8 @@ Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerd
 Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
 Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
 2010.
+Abschnitt Kommission für Investitionshilfen in der Landwirtschaft eingefügt am
+25. Januar 2021.
 Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 
 5
@@ -1202,7 +1218,7 @@ Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 126.511.31
 Franken
 Gerichte
-Obergericht / Verwaltungsgericht / Versicherungsgericht
+Obergericht / Verw altungs gericht / Vers icherungs gericht
 Ersatzrichter oder Ersatzrichterin: für das Aktenstudium; pro Sitzung,
 unabhängig von deren Dauer und der Anzahl Fälle
 Sofern das Aktenstudium besonders zeitraubend ist, kann der Kammergerichtspräsident oder die Kammer, bzw. der Präsident oder die
@@ -1210,7 +1226,7 @@ Präsidentin des Verwaltungs-, bzw. Versicherungsgerichts diese Entschädigung a
 Ersatzrichter oder Ersatzrichterin: Bei der Übernahme von Referaten
 wird die Entschädigung nach dem Arbeitsaufwand durch den Kammergerichtspräsidenten oder die Kammergerichtspräsidentin, bzw.
 den Präsidenten oder die Präsidentin des Verwaltungs-, bzw. Versicherungsgerichts festgesetzt. Der Stundenansatz wird durch die Gerichtsverwaltungskommission auf Antrag des Obergerichts bestimmt.
-Amtsgericht
+Am ts gericht
 Amtsrichter oder Amtsrichterin und Ersatzrichter oder Ersatzrichterin:
 für das Aktenstudium; pro Sitzung, unabhängig von der Anzahl Fälle
 Sofern das Aktenstudium besonders zeitraubend ist, kann der Amtsgerichtspräsident oder die Amtsgerichtspräsidentin diese Entschädigung angemessen erhöhen
@@ -1230,7 +1246,7 @@ Jugendgericht
 Jugendrichter und Ersatzrichter: für das Aktenstudium; pro Sitzung,
 unabhängig von deren Dauer und der Anzahl Fälle
 
-Steuergericht
+S teuergericht
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 jährlich
 Vizepräsident oder Vizepräsidentin: für Arbeiten ausserhalb der Sitzungen bei Übernahme des Vorsitzes bei Sitzungen, pauschal jährlich2)
@@ -1238,12 +1254,13 @@ Mitglieder: für Arbeiten ausserhalb der Sitzungen pauschal jährlich
 Ersatzmitglieder: für Arbeiten ausserhalb der Sitzungen pauschal
 jährlich
 
+1
+
 )
 )
 )
 4
 )
-1
 2
 3
 
@@ -1277,7 +1294,7 @@ für die Formulierung der an der Sitzung gefällten Urteile; pro Sitzung, unabh�
 
 450
 
-Kantonale Schätzungskommission
+Kantonale S chätzungs kom m is s ion
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
 pauschal jährlich
 Vizepräsident oder Vizepräsidentin: für Arbeiten ausserhalb der Sitzungen bei Übernahme des Vorsitzes bei Sitzungen, pauschal jährlich
@@ -1292,7 +1309,7 @@ Stellvertretung des Aktuars oder der Aktuarin; für die Formulierung
 der an den Sitzungen gefällten Urteile; pro Sitzung
 Selbständigerwerbende als Stellvertretung des Aktuars oder der Aktuarin: für die Formulierung der an der Sitzung gefällten Urteile; pro
 Sitzung
-Schiedsgericht in der Kranken- und Unfallversicherung
+S chieds gericht in der Kranken- und Unfallv ers icherung
 Mitglieder: für das Aktenstudium; pro Sitzung, unabhängig
 von deren Dauer und der Anzahl Fälle
 Selbständigerwerbende: pro Sitzung zusätzlich
