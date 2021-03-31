@@ -4,8 +4,8 @@ sr: "852.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/666"
 title: "Ordonnance du 5 novembre 2014 sur le système de gestion de personnes, de dossiers et d'affaires de la Direction consulaire (Ordonnance SAS-DFAE)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/666/20150101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-666-20150101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/666/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-666-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le système de gestion de personnes, de dossiers et d’affai
 
 (Ordonnance SAS-DFAE)
 
-du 5 novembre 2014 (Etat le 1<sup>er</sup> janvier 2015)
+du 5 novembre 2014 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -69,7 +69,7 @@ Tout document relatif aux affaires enregistrées électroniquement peut être en
 
 ###### Art. 7 Durée de conservation, archivage et destruction des données
 
-<sup>1</sup> A l’expiration d’un délai de dix ans à compter de la date du dernier traitement, mais de 30 ans au plus à compter de la date d’ouverture du dossier, les données sont proposées aux Archives fédérales.
+<sup>1</sup> À l’expiration d’un délai de dix ans à compter de la date du dernier traitement, mais de 30 ans au plus à compter de la date d’ouverture du dossier, les données sont proposées aux Archives fédérales.
 
 <sup>2</sup> Les données que les Archives fédérales jugent sans valeur archivistique sont détruites.
 
@@ -108,8 +108,8 @@ Tout document relatif aux affaires enregistrées électroniquement peut être en
 La sécurité informatique est régie:
 
 - a. par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^3];
-- b. par les dispositions de la section sur la sécurité informatique de l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^4];
-- c. par les directives du Conseil fédéral du 14 août 2013 concernant la sécurité des TIC dans l’administration fédérale[^5].
+- b.[^4] par l’ordonnance du 27 mai 2020 sur les cyberrisques[^5];
+- c.[^6] …
 
 <sup>2</sup> La DC édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -135,7 +135,7 @@ Annexe 1
 
 # Données traitées dans le système SAS-DFAE et personnes concernées
 
-|  | Requérant | Enfants du requérant | Epoux et partenaires enregistrés | Enfants de l’époux ou du partenaire enregistré | Père et mère | Concubin | Enfants du concubin | Personnes faisant ménage <br>commun | Personnes de référence |
+|  | Requérant | Enfants du requérant | Époux et partenaires enregistrés | Enfants de l’époux ou du partenaire enregistré | Père et mère | Concubin | Enfants du concubin | Personnes faisant ménage <br>commun | Personnes de référence |
 |---|---|---|---|---|---|---|---|---|---|
 | Noms et prénoms | x | x | x | x | x | x | x | x | x |
 | Nom d’emprunt | x |  |  |  |  |  |  |  |  |
@@ -143,7 +143,7 @@ Annexe 1
 | Date et lieu de naissance | x | x | x | x |  | x | x | x |  |
 | Lieu et canton d’origine | x | x | x | x |  |  | x |  |  |
 | Nationalités et mode d’acquisition | x | x | x | x |  | x | x | x |  |
-| Etat-civil | x | x | x | x |  | x | x |  |  |
+| État-civil | x | x | x | x |  | x | x |  |  |
 | Langue de correspondance | x |  | x |  |  |  |  |  |  |
 | Langue maternelle | x |  | x |  |  |  |  |  |  |
 | Profession | x |  | x |  |  | x |  |  |  |
@@ -174,7 +174,8 @@ Annexe 2
 - 2. Numéros générés en continu par le système d’exploitation
 
 [^1]: RS 172.010
-[^2]: RS 852.1
+[^2]: [RO 1973 1976; 1995 1126 ch. II 7; 2000 1915 annexe ch. 2; 2008 3437 ch. II 48; 2009 5685 ch. I 2; 2014 3789 ch. I 5. RO 2015 3857 annexe ch. I let. b]
 [^3]: RS 235.11
-[^4]: RS 172.010.58
-[^5]: FF 2013 6003
+[^4]: Nouvelle teneur selon l’annexe ch. 33 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^5]: RS 120.73
+[^6]: Abrogée par l’annexe ch. 33 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
