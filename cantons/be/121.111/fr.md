@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Kantons- und Gemeindebürgerrecht"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/129565/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -16,12 +16,12 @@ format: "pdf"
 Ordonnance
 sur le droit de cité cantonal et le droit de cité communal (Ordonnance sur
 le droit de cité, ODC)
-du 20.09.2017 (état au 01.01.2018)
+du 20.09.2017 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 22, alinéa 3 et 29 de la loi du 13 juin 2017 sur le droit de cité
 cantonal et le droit de cité communal (loi sur le droit de cité, LDC) 1),
-sur proposition de la Direction de la police et des affaires militaires,
+sur proposition de la Direction de la police et des affaires militaires, *
 arrête:
 
 1 Généralités
@@ -35,7 +35,7 @@ Elle règle en particulier les compétences et concrétise et complète les cond
 Art. 2
 Compétences
 1
-La Direction de la police et des affaires militaires a compétence pour
+La Direction de la sécurité a compétence pour *
 a
 b
 
@@ -43,7 +43,7 @@ octroyer le droit de cité cantonal en vertu de l'article 22, alinéa 3 LDC;
 annuler une naturalisation ordinaire (art. 36, al. 3 de la loi du 20 juin 2014
 sur la nationalité suisse, LN2)).
 2
-L'Office de la population et des migrations (OPM) a compétence pour
+L'Office de la population (OPOP) a compétence pour *
 a
 b
 c
@@ -95,7 +95,7 @@ Art. 3
 Droit de cité en cas de une fusion de communes
 1
 Les demandes formulées sur la base des articles 3, alinéa 2 et 31 LDC
-doivent être soumises par écrit à l'OPM, au moyen du formulaire officiel accompagné d'une copie du passeport ou de la carte d'identité.
+doivent être soumises par écrit à l'OPOP, au moyen du formulaire officiel accompagné d'une copie du passeport ou de la carte d'identité. *
 2
 
 Les personnes qui sont mariées ou liées par un partenariat enregistré et possèdent le même lieu d'origine peuvent déposer une demande individuelle ou
@@ -129,7 +129,7 @@ La demande d'admission au droit de cité ou au droit de bourgeoisie doit être
 déposée auprès de la commune concernée au moyen du formulaire officiel accompagné des documents requis.
 2
 
-Les personnes de nationalité suisse et les communes doivent utiliser le formulaire officiel mis à leur disposition par l'OPM.
+Les personnes de nationalité suisse et les communes doivent utiliser le formulaire officiel mis à leur disposition par l'OPOP. *
 3
 
 La demande d'admission au droit de cité ou au droit de bourgeoisie doit être
@@ -165,12 +165,12 @@ Les communes consignent les faits déterminants pour l'admission au droit de
 cité ou au droit de bourgeoisie dans leur décision de préavis favorable.
 2
 
-Elles doivent utiliser le formulaire officiel mis à leur disposition par l'OPM pour
-rendre leur décision de préavis favorable à l'admission au droit de cité ou au
-droit de bourgeoisie.
+Elles doivent utiliser le formulaire officiel mis à leur disposition par l'OPOP
+pour rendre leur décision de préavis favorable à l'admission au droit de cité ou
+au droit de bourgeoisie. *
 3
 
-Elles transmettent à l'OPM toutes les décisions finales entrées en force, accompagnées du dossier complet de la procédure.
+Elles transmettent à l'OPOP toutes les décisions finales entrées en force, accompagnées du dossier complet de la procédure. *
 
 121.111
 
@@ -241,9 +241,9 @@ RS 141.01
 
 2
 
-L'attestation de réussite au test de naturalisation ne dispense pas les communes ni l'OPM de contrôler que la personne étrangère s'est familiarisée avec
-les conditions de vie suisses et locales conformément à l'article 12, alinéa 1,
-lettre b LDC.
+L'attestation de réussite au test de naturalisation ne dispense pas les communes ni l'OPOP de contrôler que la personne étrangère s'est familiarisée
+avec les conditions de vie suisses et locales conformément à l'article 12, alinéa
+1, lettre b LDC. *
 3
 
 En cas d'échec au test de naturalisation, la personne étrangère se voit recommander de suivre un cours de naturalisation.
@@ -289,11 +289,11 @@ pièces du Ministère public des mineurs.
 
 4
 
-Les communes peuvent demander à l'OPM, par écrit et sur présentation
+Les communes peuvent demander à l'OPOP, par écrit et sur présentation
 d'une copie de la demande de naturalisation et de l'extrait du casier judiciaire
 pour les particuliers qui leur ont été remis, des informations sur d'éventuelles
 inscriptions dans le casier judiciaire informatisé VOSTRA qui pourraient revêtir
-une pertinence pour la procédure de naturalisation en cours.
+une pertinence pour la procédure de naturalisation en cours. *
 Art. 12
 Attestation des connaissances linguistiques
 1
@@ -375,7 +375,7 @@ La demande de naturalisation doit être déposée auprès de la commune dont
 le droit de cité est sollicité au moyen du formulaire officiel accompagné des documents requis.
 2
 
-Les personnes étrangères et les communes doivent utiliser le formulaire officiel mis à leur disposition par l'OPM.
+Les personnes étrangères et les communes doivent utiliser le formulaire officiel mis à leur disposition par l'OPOP. *
 Art. 16
 Documents à joindre à la demande
 1
@@ -431,7 +431,7 @@ naturalisation en vertu de l'article 12, alinéa 1, lettre d LDC.
 Art. 18
 Étapes de la procédure
 1
-Les communes mènent les enquêtes nécessaires à l'évaluation de l'intégration en vertu des prescriptions cantonales; elles ont un entretien de naturalisation avec la personne étrangère et examinent le respect des conditions de naturalisation.
+Les communes mènent les enquêtes nécessaires à l'évaluation de l'intégration en vertu des prescriptions cantonales; elles ont un entretien de naturalisation avec la personne étrangère et examinent le respect des conditions de na turalisation.
 
 9
 
@@ -440,21 +440,21 @@ Les communes mènent les enquêtes nécessaires à l'évaluation de l'intégrati
 2
 
 Elles consignent les faits pertinents pour la naturalisation dans un rapport
-d'enquête officiel, qu'elles mettent à jour sur demande de l'OPM. Pour les enfants mineurs, elles y consignent les faits déterminants en fonction de l'âge et
-du stade de développement.
+d'enquête officiel, qu'elles mettent à jour sur demande de l'OPOP. Pour les enfants mineurs, elles y consignent les faits déterminants en fonction de l'âge et
+du stade de développement. *
 3
 
-Elles remettent à l'OPM les décisions de préavis sur l'octroi ou le refus du
+Elles remettent à l'OPOP les décisions de préavis sur l'octroi ou le refus du
 droit de cité communal une fois qu'elles sont entrées en force, accompagnées
-du dossier complet de la procédure.
+du dossier complet de la procédure. *
 4
 
-L'OPM examine la demande après le préavis communal, mène d'autres enquêtes si nécessaire et requiert l'autorisation fédérale de naturalisation.
+L'OPOP examine la demande après le préavis communal, mène d'autres enquêtes si nécessaire et requiert l'autorisation fédérale de naturalisation. *
 5
 
 Les communes doivent utiliser les formulaires officiels mis à leur disposition
-par l'OPM pour établir le rapport d'enquête et la décision relative au préavis sur
-l'octroi du droit de cité communal.
+par l'OPOP pour établir le rapport d'enquête et la décision relative au préavis
+sur l'octroi du droit de cité communal. *
 Art. 19
 Entretien de naturalisation
 1
@@ -514,7 +514,7 @@ de deux ans au maximum.
 Art. 23
 Communication
 1
-L'OPM communique
+L'OPOP communique *
 a
 
 la décision d'admission au droit de cité ou au droit de bourgeoisie à la
@@ -533,7 +533,7 @@ Art. 24
 Demande
 1
 La demande de libération du droit de cité d'une commune municipale ou
-mixte doit être soumise à l'OPM.
+mixte doit être soumise à l'OPOP. *
 2
 
 La demande de libération du droit de bourgeoisie doit être soumise à la commune bourgeoise.
@@ -546,18 +546,19 @@ Art. 25
 Communication
 1
 La commune bourgeoise communique la libération du droit de bourgeoisie à
-l'OPM après son entrée en force et y joint le dossier complet de la procédure.
+l'OPOP après son entrée en force et y joint le dossier complet de la procédure. *
 2
 
-L'OPM communique la libération du droit de cité ou du droit de bourgeoisie à
-l'office de l'état civil responsable de l'enregistrement après son entrée en force.
+L'OPOP communique la libération du droit de cité ou du droit de bourgeoisie à
+l'office de l'état civil responsable de l'enregistrement après son entrée en
+force. *
 
 4 Archivage et consultation des dossiers, émoluments
 Art. 26
 Archivage et consultation des dossiers
 1
 Les dossiers relatifs aux procédures d'admission au droit de cité ou au droit
-de bourgeoisie et de libération sont conservés par l'OPM.
+de bourgeoisie et de libération sont conservés par l'OPOP. *
 2
 
 Les communes peuvent consulter gratuitement les dossiers qui les
@@ -573,7 +574,7 @@ La procédure de naturalisation ne se poursuit qu'une fois que les émoluments
 facturés ont été acquittés.
 3
 
-L'OPM exige des communes au moins une fois par année qu'elles lui reversent les émoluments cantonaux qu'elles ont encaissés.
+L'OPOP exige des communes au moins une fois par année qu'elles lui reversent les émoluments cantonaux qu'elles ont encaissés. *
 4
 
 Le montant des émoluments cantonaux est régi par l'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance sur
@@ -584,12 +585,8 @@ Art. 28
 Modification d'un acte législatif
 1
 L'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments, OEmo)2) est modifiée.
-Art. 29
-Abrogration d'un acte législatif
-1
-L'ordonnance du 1er mars 2006 sur la procédure de naturalisation et d'admission au droit de cité (ordonnance sur la naturalisation, ONat) (RSB 121.111) est
-abrogée.
+cantonale (ordonnance sur les émoluments, OEmo) 2) est modifiée.
+
 1)
 2)
 
@@ -600,6 +597,11 @@ RSB 154.21
 
 12
 
+Art. 29
+Abrogration d'un acte législatif
+1
+L'ordonnance du 1er mars 2006 sur la procédure de naturalisation et d'admission au droit de cité (ordonnance sur la naturalisation, ONat) (RSB 121.111) est
+abrogée.
 Art. 30
 Entrée en vigueur
 1
@@ -618,9 +620,49 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.09.2017
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.01.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -629,10 +671,70 @@ Modification
 Référence ROB
 
 Texte législatif
+Préambule
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 1
+Art. 4 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 9 al. 2
+Art. 11 al. 4
+Art. 15 al. 2
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 18 al. 5
+Art. 23 al. 1
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 26 al. 1
+Art. 27 al. 3
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 17-046
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 121.111
 
@@ -644,16 +746,116 @@ Elément
 Décision
 
 Texte législatif
+Préambule
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3 al. 1
+Art. 4 al. 2
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 9 al. 2
+Art. 11 al. 4
+Art. 15 al. 2
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 18 al. 5
+Art. 23 al. 1
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 25 al. 2
+Art. 26 al. 1
+Art. 27 al. 3
 
 20.09.2017
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.01.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 17-046
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
