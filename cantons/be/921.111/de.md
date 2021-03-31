@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "921.111"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/100599/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19615"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 921.111
 
 Kantonale Waldverordnung (KWaV)
-vom 29.10.1997 (Stand 01.01.2020)
+vom 29.10.1997 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Kantonalen Waldgesetzes vom 5. Mai 1997 1)
@@ -51,22 +51,15 @@ beauftragten Nachführungsgeometer im Datenmodell der Nutzungsplanung digital er
 3
 
 Die erfassten oder aufzuhebenden Waldgrenzen werden in der Nutzungsplanung abgebildet und zusammen mit dem Nutzungsplan öffentlich aufgelegt. *
-4
+4–7
 
 …*
 
-5
-
-…*
-
-6
-
-…*
-
-7
-
-…*
-
+Art. 2a *
+2. Einspracheverfahren
+1
+Gegen die erfassten oder aufzuhebenden Waldgrenzen kann während der
+Auflagefrist schriftlich und begründet Einsprache erhoben werden.
 1)
 
 BSG 921.11
@@ -77,11 +70,6 @@ BSG 921.11
 
 2
 
-Art. 2a *
-2. Einspracheverfahren
-1
-Gegen die erfassten oder aufzuhebenden Waldgrenzen kann während der
-Auflagefrist schriftlich und begründet Einsprache erhoben werden.
 2
 
 Die Gemeinde führt die Einspracheverhandlungen zusammen mit der Waldabteilung durch.
@@ -93,7 +81,7 @@ Art. 2b *
 3. Rechtsmittel und zeitliche Koordination
 1
 Gegen Verfügungen der Waldabteilungen über die Waldgrenzen kann bei der
-Volkswirtschaftsdirektion Beschwerde geführt werden.
+Wirtschafts-, Energie- und Umweltdirektion Beschwerde geführt werden. *
 2
 
 Die Verfügung im Waldfeststellungsverfahren und die Genehmigung im Nutzungsplanungsverfahren sowie diesbezügliche Beschwerdeentscheide sind
@@ -128,16 +116,15 @@ Holzförderung
 Der Kanton fördert die Verwendung von einheimischem Holz als Bau- und
 Werkstoff sowie als Energieträger bei all seinen Tätigkeiten. Er unterstützt
 Massnahmen zur Förderung der Holzverwendung sowie der Holzforschung. *
-
-3
-
-921.111
-
 2
 
 Bei der Projektierung von kantonalen und vom Kanton zu mindestens zehn
 Prozent subventionierten Bauten ist die Holzbauweise zu prüfen. Dabei sind
 auch ökologische Kriterien zu berücksichtigen.
+
+3
+
+921.111
 
 2 Pflege und Nutzung des Waldes
 2.1 Forstliche Planung
@@ -179,26 +166,25 @@ vorzunehmen.
 Art. 7
 Mitwirkungsmöglichkeiten
 1
-Die Waldabteilung informiert die Waldeigentümerinnen und -eigentümer und
-die übrige Bevölkerung sowie die Gemeinden und die kantonalen Fachstellen
-frühzeitig über Erstellung oder Revision des Regionalen Waldplans.
+Die Waldabteilung informiert die Waldeigentümerinnen und Waldeigentümer
+und die übrige Bevölkerung sowie die Gemeinden und die kantonalen Fachstellen frühzeitig über Erstellung oder Revision des Regionalen Waldplans. *
 2
 
 Zur Begleitung der Planung zieht sie die Waldeigentümerinnen und Waldeigentümer sowie weitere betroffene Kreise und die kantonalen Fachstellen bei. *
+3
+
+Der Regionale Waldplan wird nach vorgängiger Publikation im Amtsblatt und
+in den Amtsanzeigern ganz oder in Teilabschnitten an geeigneten Orten während mindestens 30 Tagen zur öffentlichen Mitwirkung aufgelegt.
 
 921.111
 
 4
 
-3
-
-Der Regionale Waldplan wird nach vorgängiger Publikation im Amtsblatt und
-in den Amtsanzeigern ganz oder in Teilabschnitten an geeigneten Orten während mindestens 30 Tagen zur öffentlichen Mitwirkung aufgelegt.
 4
 
 Im Rahmen der Mitwirkung können von jedermann Einwendungen erhoben
-und Anregungen unterbreitet werden. Sie sind der Volkswirtschaftsdirektion in
-geeigneter Form zur Kenntnis zu bringen. *
+und Anregungen unterbreitet werden. Sie sind der Wirtschafts-, Energie- und
+Umweltdirektion in geeigneter Form zur Kenntnis zu bringen. *
 Art. 8 *
 Forstbetriebliches Planungswerk (Betriebsplan)
 1
@@ -235,6 +221,10 @@ e * die Erhöhung der Widerstandsfähigkeit der Waldbestände im Hinblick auf
 die Auswirkungen des Klimawandels.
 2
 Die Bewirtschaftung schont die Vegetation, den Boden und die schützenswerten Biotope. *
+Art. 10
+Bewirtschaftung von Wytweiden und Weidwäldern *
+1
+Wytweiden und Weidwälder sind extensiv zu bewirtschaften. *
 
 1)
 
@@ -244,10 +234,6 @@ BSG 921.11
 
 921.111
 
-Art. 10
-Bewirtschaftung von Wytweiden und Weidwäldern *
-1
-Wytweiden und Weidwälder sind extensiv zu bewirtschaften. *
 2
 
 Zur Verjüngung und Erhaltung der Bestockung kann die Waldabteilung waldbauliche Massnahmen anordnen und die Beweidung mit bestimmten Tierarten
@@ -289,26 +275,26 @@ c
 d
 e
 f
-g
 
 Der Vertrag enthält in der Regel *
+
 die Beschreibung des Waldgebietes und seine Eintragung in einem Plan,
 die Ziele und die dafür zu erbringenden Leistungen,
 überprüfbare qualitative und quantitative Vorgaben,
 die Entschädigungen,
 Bestimmungen über die Leistungskontrollen,
 Bestimmungen über Dauer, Kündigung und vorzeitige Auflösung des Vertrages sowie
+g
 Regeln über die Rechtsnachfolge.
+3
+Der Abschluss eines Vertrages kann davon abhängig gemacht werden, dass
+sich die betroffenen Waldeigentümerinnen und Waldeigentümer zu einer geeigneten Rechtsgemeinschaft zusammenschliessen oder dass sich Dritte an den
+Kosten beteiligen.
 
 921.111
 
 6
 
-3
-
-Der Abschluss eines Vertrages kann davon abhängig gemacht werden, dass
-sich die betroffenen Waldeigentümerinnen und Waldeigentümer zu einer geeigneten Rechtsgemeinschaft zusammenschliessen oder dass sich Dritte an den
-Kosten beteiligen.
 4
 
 Vorbehalten bleiben Verträge, die sich auf das Naturschutzgesetz vom 15.
@@ -348,6 +334,11 @@ betreffend Veräusserung oder Teilung von Wald.
 Veräussern Gemeinden oder Korporationen Waldflächen von weniger als 25
 Aren, gilt die Bewilligung als erteilt.
 
+2.2.2 Verhütung und Behebung von Waldschäden
+Art. 18
+Forstschutz
+1
+Die Waldeigentümerinnen und Waldeigentümer treffen die erforderlichen vorbeugenden Massnahmen und sorgen für die Behebung von Waldschäden, sofern die Erhaltung des Waldes oder dessen Funktionen gefährdet sind. *
 1)
 2)
 3)
@@ -360,11 +351,6 @@ SR 921.0
 
 921.111
 
-2.2.2 Verhütung und Behebung von Waldschäden
-Art. 18
-Forstschutz
-1
-Die Waldeigentümerinnen und Waldeigentümer treffen die erforderlichen vorbeugenden Massnahmen und sorgen für die Behebung von Waldschäden, sofern die Erhaltung des Waldes oder dessen Funktionen gefährdet sind. *
 2
 
 Besteht die Gefahr von Waldschäden, ist geschlagenes und nicht entrindetes
@@ -409,11 +395,6 @@ Bewirtschafterinnen und Bewirtschafter, die auf ihren oder auf benachbarten
 Grundstücken besonders gefährliche Schadorganismen feststellen, die nach
 den Vorschriften des Bundes meldepflichtig sind, haben dies unverzüglich dem
 AWN zu melden.
-
-921.111
-
-8
-
 2
 
 Sie haben die vom AWN angeordneten Massnahmen auf ihren Grundstücken
@@ -423,6 +404,11 @@ umzusetzen. Ist ihnen dies nicht zumutbar, unterstützen sie die vom AWN damit B
 Werden Grundstücke nicht bewirtschaftet, obliegt die Pflicht zur Umsetzung
 der Massnahmen oder zur Unterstützung der vom AWN Beauftragten der
 Grundeigentümerin oder dem Grundeigentümer.
+
+921.111
+
+8
+
 Art. 18d * Betretungsrecht
 1
 Für die Durchführung von Überwachungs-, Kontroll- und Bekämpfungsmassnahmen sind die Mitarbeiterinnen und Mitarbeiter des AWN, der Gemeinden
@@ -460,11 +446,6 @@ Waldgebiete, in denen zur Verhütung von Wildschäden besondere Massnahmen getro
 
 Im übrigen gelten die Bestimmungen der Gesetzgebung über Jagd, Wild- und
 Vogelschutz.
-
-9
-
-921.111
-
 Art. 21 *
 
 Feuern im Wald
@@ -475,6 +456,10 @@ Feuern nicht gemäss Absatz 3 untersagt worden ist. *
 2
 
 …*
+
+9
+
+921.111
 
 3
 
@@ -512,11 +497,6 @@ Sie werden für mindestens 50 Jahre vom AWN ausgeschieden und im Grundbuch angem
 
 In Totalreservaten ist auf menschliche Eingriffe grundsätzlich zu verzichten; in
 Teilreservaten wird der Wald zur Erreichung der Ziele in bestimmter Weise gepflegt oder bewirtschaftet.
-
-921.111
-
-10
-
 4
 
 Wenn der Schutz und die Erhaltung bedrohter Tier- und Pflanzenarten, ein
@@ -526,6 +506,11 @@ Art. 23
 1
 Als ökologischer Ausgleich im Wald gelten besondere Massnahmen im Bereich der Waldbiodiversität. Sie ergänzen und vernetzen Waldreservate und
 Naturschutzgebiete. *
+
+921.111
+
+10
+
 2
 
 Die Waldabteilung berät die Gemeinden und sorgt für eine gemeindeübergreifende Koordination der ökologischen Ausgleichsmassnahmen.
@@ -567,10 +552,6 @@ Errichtung von Waldreservaten,
 Veräusserung und Verpachtung von Waldparzellen und
 Waldzusammenlegungen.
 
-11
-
-921.111
-
 Art. 25
 
 Besondere Vorschriften
@@ -583,6 +564,11 @@ Art. 26
 1
 Die gemeinschaftlichen Eigentümerinnen und Eigentümer können die Zuweisung von individuellen und übertragbaren Nutzungsrechten am gemeinsamen
 Eigentum vorsehen.
+
+11
+
+921.111
+
 2
 
 Zum Zwecke der gemeinsamen Bewirtschaftung von Waldparzellen kann als
@@ -593,7 +579,7 @@ Art. 27
 1
 Im Rahmen seiner Beratungstätigkeit unterstützt der Forstdienst Verkauf,
 Tausch oder Verpachtung von Wald sowie die Erarbeitung von Pacht- und Bewirtschaftungsverträgen, soweit durch diese Massnahmen die Bewirtschaftung
-wesentlich verbessert werden kann.
+wesentlich verbessert werden kann. *
 
 2.2.5 Arbeitssicherheit
 Art. 28
@@ -610,14 +596,6 @@ Sie dauert mindestens zehn Tage. *
 
 Beim Nachweis mehrjähriger praktischer Erfahrung kann die obligatorische
 Grundausbildung um höchstens fünf Tage verkürzt werden. *
-
-1)
-
-SR 210
-
-921.111
-
-12
 
 3 Schutz des Waldes vor Eingriffen
 3.1 Zugänglichkeit
@@ -637,6 +615,14 @@ c
 radsportliche Veranstaltungen mit voraussichtlich mehr als 200 Teilnehmerinnen und Teilnehmern,
 d
 reitsportliche Veranstaltungen mit voraussichtlich mehr als 50 Teilnehmerinnen und Teilnehmern,
+1)
+
+SR 210
+
+921.111
+
+12
+
 e* …
 f * Veranstaltungen in Waldreservaten.
 2
@@ -654,23 +640,14 @@ Einwilligungserklärung der besonders betroffenen Waldeigentümerinnen und
 -eigentümer spätestens drei Monate vor dem geplanten Durchführungstermin
 bei folgenden Behörden einzureichen: *
 a*
-b*
-c*
-d*
 
 Gesuche nach Artikel 29 Absatz 1 Buchstabe a bei der zuständigen
 Gemeinde zuhanden des Regierungsstatthalteramts,
-Gesuche nach Artikel 29 Absatz 1 Buchstaben b und d beim AWN,
-Gesuche nach Artikel 29 Absatz 1 Buchstabe c beim Strassenverkehrsund Schifffahrtsamt,
-Gesuche nach Artikel 29 Absatz 1 Buchstaben a1 und f je nach geplanter
+b * Gesuche nach Artikel 29 Absatz 1 Buchstaben b und d beim AWN,
+c * Gesuche nach Artikel 29 Absatz 1 Buchstabe c beim Strassenverkehrsund Schifffahrtsamt,
+d * Gesuche nach Artikel 29 Absatz 1 Buchstaben a1 und f je nach geplanter
 Aktivität bei der zuständigen Behörde gemäss Buchstaben a bis c.
-
-13
-
-921.111
-
 2
-
 Periodisch und im selben Rahmen stattfindende Veranstaltungen können für
 mehrere Jahre bewilligt werden.
 3
@@ -688,6 +665,14 @@ gestattet.
 Besonders bezeichnete Pisten nach Artikel 22 Absatz 2 KWaG 1) sind im Einverständnis mit den betroffenen Waldeigentümerinnen und Waldeigentümern
 festgelegte, ohne bauliche Massnahmen errichtete und von der Waldabteilung
 bewilligte Rad- oder Reitparcours im Wald abseits von Wegen.
+
+1)
+
+BSG 921.11
+
+13
+
+921.111
 
 3.2 Waldstrassen
 Art. 32
@@ -713,17 +698,6 @@ Die Waldabteilung setzt sich mit den Einsprachen auseinander und genehmigt den W
 Art. 32a * Änderung des Waldstrassenplans
 1
 Für Änderungen des Waldstrassenplans gelten die Bestimmungen zum Erlass des Waldstrassenplans (Art. 32), unter Vorbehalt von Absatz 2, sinnge mäss.
-
-1)
-2)
-
-BSG 921.11
-BSG 921.11
-
-921.111
-
-14
-
 2
 
 Geringfügige Änderungen des Plans kann die Waldabteilung mit Zustimmung
@@ -741,6 +715,13 @@ Art. 33
 Massnahmen bei Missachtung der Fahrverbote
 1
 Die Waldabteilung und die Gemeinde sind befugt, eine Waldstrasse nach vorgängiger Anhörung der Trägerschaft mit einer Barriere oder anderen Hindernissen zu sperren, wenn das gesetzliche Fahrverbot regelmässig missachtet wird.
+2)
+
+BSG 921.11
+
+921.111
+
+14
 
 3.3 Waldabstand
 Art. 34 *
@@ -762,11 +743,6 @@ von Bauten, die nicht für den Aufenthalt von Menschen bestimmt sind, Lagergebä
 ein minimaler Waldabstand von 15 Metern eingehalten wird und die Zustimmung der betroffenenen Waldeigentümerin oder des Waldeigentümers vorliegt.
 2
 Die Waldabteilung befindet über die Ausnahmegesuche.
-
-15
-
-921.111
-
 Art. 34a * Wald-Baulinien
 1
 Für grössere, zusammenhängende Baugebiete können die Gemeinden in
@@ -787,6 +763,14 @@ Wald-Baulinien bedürfen der Zustimmung der Waldabteilung.
 
 Vereinbarungen zur Waldrandpflege gemäss Artikel 26 Absatz 3 KWaG sind
 durch die Waldabteilung im Grundbuch anzumerken. *
+1)
+
+SR 921.0
+
+15
+
+921.111
+
 Art. 34b * Neuaufforstungen
 1
 Als Neuaufforstung gemäss Artikel 25 Absatz 2 KWaG gilt die Bepflanzung einer bisher unbestockten Fläche mit dem Ziel, diese Fläche als Wald anerkennen zu lassen.
@@ -802,10 +786,10 @@ Nichtforstliche Kleinbauten und -anlagen können bewilligt werden, wenn sie
 auf einen Standort im Wald angewiesen sind und die Waldfunktionen nur unwesentlich beeinträchtigen.
 2
 
-Als nichtforstliche Kleinbauten und -anlagen gelten namentlich *
-
 a
 b
+
+Als nichtforstliche Kleinbauten und -anlagen gelten namentlich *
 
 Sport- und Lehrpfade,
 kleine erdverlegte Leitungen, Transformatorenstationen sowie Antennenanlagen,
@@ -814,17 +798,7 @@ und Anlagen,
 c * Hochsitze, die nicht auf einer forstlichen Planungsgrundlage basieren,
 d
 Bienenhäuschen,
-1)
-
-SR 921.0
-
-921.111
-
-16
-
-e*
-
-Material- oder Geräteschuppen zum Unterhalt öffentlicher Werke mit einer
+e * Material- oder Geräteschuppen zum Unterhalt öffentlicher Werke mit einer
 Grundfläche von höchstens 50 Quadratmetern,
 e1 * Bauten und Anlagen für standortgebundene Sport-, Freizeit- und Erholungseinrichtungen im Wald,
 f * freie oder überdeckte Feuerstellen sowie Unterstände mit einer Grundfläche von höchstens 50 Quadratmetern,
@@ -838,6 +812,10 @@ Reitparcours im Wald sowie das Aufstellen von Hindernissen darauf, und
 m * Kleingewässer.
 3
 Die Waldabteilung befindet über die Bewilligungsgesuche.
+
+921.111
+
+16
 
 4 Schutz vor Naturereignissen
 Art. 36
@@ -855,26 +833,19 @@ von Risiken aus Schnee- und Massenbewegungsprozessen innerhalb und ausserhalb de
 1a
 2
 
+a
+
 Sie ist zudem die Fachstelle für Vegetationsbrände. *
 
 Die Abteilung Naturgefahren *
 
-a
-b*
-
 berät, unterstützt und beaufsichtigt Gemeinden, Anlagebetreiberinnen und
 -betreiber sowie Dritte bei der Vorbereitung und Durchführung von
 Schutzmassnahmen;
-koordiniert subventionierte Massnahmen zur Reduktion von Risiken aus
+b * koordiniert subventionierte Massnahmen zur Reduktion von Risiken aus
 Naturereignissen, soweit dafür nicht Anlagebetreiberinnen und -betreiber
 verantwortlich sind;
-
-17
-
-921.111
-
 c
-
 plant in besonderen Fällen im Auftrag von Dritten Schutzmassnahmen,
 leitet die Ausführungsarbeiten oder führt sie selber aus;
 d
@@ -893,6 +864,11 @@ Flurbrandgefahr.
 3
 Vorbehalten bleibt die Zuständigkeit des TBA für den Hochwasserschutz und
 Bodenbewegungen im Gewässerbereich. *
+
+17
+
+921.111
+
 Art. 38
 2. Grundlagenbeschaffung
 1
@@ -910,11 +886,6 @@ e * einen Kataster der Messstellen, der die relevanten Messstellen für die Sich
 2
 Zur Beschaffung von Entscheidungsgrundlagen für die Warnung vor Naturereignissen errichtet die Abteilung Naturgefahren in Ergänzung zum nationalen
 Messnetz regionale Messstellen. *
-
-921.111
-
-18
-
 Art. 39
 
 Aufgaben der Gemeinden
@@ -942,6 +913,11 @@ allen anderen raumwirksamen Tätigkeiten.
 Sie sorgen dafür, dass neue und bestehende Bauten und Anlagen bezüglich
 ihres Standortes, der Nutzungsart oder der Bauweise soweit zumutbar den vorhandenen Naturgefahren angepasst werden, gegebenenfalls durch Verlegung
 an sichere Orte.
+
+921.111
+
+18
+
 Art. 40
 2. Organisatorische Massnahmen
 1
@@ -963,10 +939,6 @@ ihnen diese Massnahmen zumutbar sind.
 
 Widersetzt sich eine Waldeigentümerin oder ein Waldeigentümer den besonderen Bewirtschaftungsvorschriften, ordnet die Waldabteilung auf Antrag der
 Gemeinden die Ersatzvornahme an. *
-
-19
-
-921.111
 
 5 Beiträge
 5.1 Allgemeines
@@ -996,7 +968,13 @@ finanzielle Belastung für die Trägerschaft,
 Kostenwirksamkeit und Qualität der Massnahme,
 Eigeninteresse sowie Vorleistungen der Trägerschaft,
 Grad der eigentumsübergreifenden und überbetrieblichen Zusammenarbeit.
+
+19
+
+921.111
+
 2
+
 Soweit zuverlässige Erfahrungswerte vorliegen und keine besonderen
 Schwierigkeiten bei der Ermittlung des wirtschaftlich begründeten Aufwands
 bestehen, werden die Beiträge in Form von leistungsabhängigen Pauschalen
@@ -1009,10 +987,6 @@ Gesuchseinreichung
 1
 Die Beitragsgesuche sind zusammen mit den erforderlichen Unterlagen beim
 AWN einzureichen. *
-
-921.111
-
-20
 
 5.2 Abgeltungen und Finanzhilfen mit Bundesbeteiligung
 Art. 45 *
@@ -1046,7 +1020,14 @@ Gesuche um Investitionskredite sind bei der Waldabteilung einzureichen.
 
 Die Bernische Stiftung für Agrarkredite verfügt auf Antrag des AWN und nach
 Prüfung der finanziellen und formellen Anforderungen die Kreditgewährung. *
+1)
+
+SR 921.0
+
+921.111
 3
+
+20
 
 Sie vollzieht den Zahlungsverkehr.
 
@@ -1058,14 +1039,6 @@ Kündigung des Kredites verfügen. *
 5
 
 Mit der Gewährung des Investitionskredites verpflichtet sich der Kanton gegenüber dem Bund zur Rückzahlung, soweit die Schuldnerin oder der Schuldner seiner Rückzahlungspflicht nicht nachkommt.
-
-1)
-
-SR 921.0
-
-21
-
-921.111
 
 5.4 Eigenständige Kantonsbeiträge
 Art. 47
@@ -1095,24 +1068,25 @@ An die Kosten des periodischen Unterhalts von Waldstrassen können
 pauschal Finanzhilfen von bis zu 50 Prozent ausgerichtet werden, wenn *
 a
 b
+c
 
 die Strasse im Waldstrassenplan enthalten ist;
 eine rechtlich selbständige Trägerschaft sowie eine zweckmässige Benützungs- und Unterhaltsregelung für die Waldstrasse bestehen
-c
 die Verkehrsbeschränkungen recht-und zweckmässig geregelt sind und
 korrekt vollzogen werden;
+
+21
+
+921.111
+
 d
+
 weitere regelmässige Benützerinnen und Benützer der Strasse sich am
 Unterhalt beteiligen und
 e
 der Unterhaltsbedarf von der Waldabteilung bestätigt ist.
 2
 Vernachlässigt die Trägerschaft den laufenden Unterhalt, können keine Beiträge ausgerichtet werden.
-
-921.111
-
-22
-
 Art. 51
 3. Absatzförderung von Holz
 1
@@ -1144,6 +1118,10 @@ Prozent der beitragsberechtigten Kosten gewährt werden.
 Als forstliche Planungsgrundlagen im Sinne von Absatz 1 gelten insbesondere regionale Bestandesaufnahmen nach einheitlichen kantonalen Kriterien und
 gestützt darauf ausgearbeitete Massnahmenpläne.
 
+921.111
+
+22
+
 6 Kantonaler Forstdienst
 6.1 Übertragung kantonaler Aufgaben
 Art. 52
@@ -1154,21 +1132,11 @@ Das AWN kann die Aufgaben gemäss Artikel 40 KWaG 1) mit einem Leistungsvertrag 
 
 Der Leistungsvertrag regelt mindestens folgende Gegenstände: *
 
-a*
+a * Art, Umfang und Kontrolle der zu übertragenden Aufgaben,
 b
-c
-1)
-
-Art, Umfang und Kontrolle der zu übertragenden Aufgaben,
 Geltungsgebiet (Perimeter),
+c
 überprüfbare qualitative Vorgaben für die Aufgabenerfüllung,
-
-BSG 921.11
-
-23
-
-921.111
-
 d* …
 e
 Erfolgskontrolle,
@@ -1187,7 +1155,7 @@ Waldeigentümerinnen und -eigentümern in Betracht.
 2
 
 Die Trägerschaft muss über das erforderliche Fachpersonal nach Artikel 51
-WaG1) verfügen.
+WaG2) verfügen.
 3
 
 …*
@@ -1206,6 +1174,16 @@ Waldfläche und die Besitzverhältnisse. *
 
 Bei Geländeverhältnissen und Waldfunktionen, die besonderen zusätzlichen
 Aufwand verursachen, können Zuschläge bezahlt werden. *
+1)
+2)
+
+BSG 921.11
+SR 921.0
+
+23
+
+921.111
+
 4
 
 Bei wesentlichen Änderungen der Vertragsgrundlagen ist die Pauschalabgeltung anzupassen.
@@ -1218,15 +1196,8 @@ Aufwand abgegolten werden.
 
 Verursacht die Überwachung des Waldzustandes aufgrund einer ausserordentlichen Schadensituation einen wesentlich grösseren Aufwand als angenommen, kann für die Mehrleistungen eine zusätzliche Entschädigung ausgerichtet werden.
 Art. 56 *
-1)
-
-SR 921.0
 
 …
-
-921.111
-
-24
 
 6.2 Bewirtschaftung des Staatswaldes
 Art. 57 *
@@ -1262,8 +1233,12 @@ Kostenpflichtige Dienstleistungen
 1
 Wo der Forstdienst zugunsten von Dritten Arbeiten übernimmt oder durch die
 von ihm verlangten Dienstleistungen ein offensichtlicher Vorteil entsteht, sind
-die Kosten den begünstigten Dritten aufzuerlegen.
+die Kosten den begünstigten Dritten aufzuerlegen. *
+
+921.111
 2
+
+24
 
 …*
 
@@ -1273,7 +1248,7 @@ Art. 60 *
 
 6.4 Forstliche Bildung *
 Art. 61
-Aufgaben des Forstdienstes
+Aufgaben des Forstdienstes *
 1
 Das AWN kann Leistungen für die forstliche Grund-, Fort- und Weiterbildung
 sowie für die Berufsbildung fachverwandter Zweige erbringen. *
@@ -1281,23 +1256,11 @@ sowie für die Berufsbildung fachverwandter Zweige erbringen. *
 
 Es kann Finanzhilfen an die obligatorische Grundausbildung für Holzernteund Motorsägearbeiten sowie die Fortbildung von ungelernten Arbeitskräften
 im Wald leisten. *
-
-25
-3
-
-…*
-
-4
-
-…*
-
-5
+3–5
 
 …*
 
 Art. 62 *
-
-921.111
 
 …
 
@@ -1327,7 +1290,11 @@ Organisation der Revierträgerschaften
 1
 Mit Aufhebung des Revierbeschlusses durch das AWN entfällt die Pflicht zur
 Bildung einer Revierkommission. *
+
+25
 2
+
+921.111
 
 Die neuen Revierträgerschaften *
 
@@ -1341,11 +1308,6 @@ d * fördern die Zusammenarbeit der Waldeigentümerinnen und -eigentümer
 innerhalb des Reviers.
 3
 …*
-
-921.111
-
-26
-
 Art. 66
 Neuberechnung der Revierbeiträge
 1
@@ -1376,29 +1338,34 @@ Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben
 1.
+2.
+3.
+4.
+5.
+
+1)
 
 Einführungsverordnung vom 22. Juni 1994 zum Bundesgesetz über den
 Wald,
-2. Verordnung vom 23. Juli 1974 betreffend Bauten in Waldnähe,
-3. Verordnung vom 6. Mai 1975 über Waldbewirtschaftungsverträge,
-4. Verordnung vom 6. Mai 1975 über die Forstreservefonds,
-5. Verordnung vom 31. Juli 1928 betreffend die Holzversteigerung des Staates,
-6. Verordnung vom 2. Dezember 1905 über die Organisation des Forstdienstes im Kanton Bern,
+Verordnung vom 23. Juli 1974 betreffend Bauten in Waldnähe,
+Verordnung vom 6. Mai 1975 über Waldbewirtschaftungsverträge,
+Verordnung vom 6. Mai 1975 über die Forstreservefonds,
+Verordnung vom 31. Juli 1928 betreffend die Holzversteigerung des Staates,
+BSG 921.11
+
+921.111
+
+26
+
+6.
+
+Verordnung vom 2. Dezember 1905 über die Organisation des Forstdienstes im Kanton Bern,
 7. Verordnung vom 5. Februar 1974 über die Organisation und Befugnisse
 der Revierkommissionen,
 8. Verordnung vom 22. November 1984 über die Berufslehre für Forstwarte,
 9. Verordnung vom 19. Oktober 1994 über die Anstellungsbedingungen des
 Personals über die Waldpflege und
 10. Verordnung vom 5. Februar 1974 über die Kostenteilung zwischen Waldeigentümern und Staat.
-
-1)
-
-BSG 921.11
-
-27
-
-921.111
-
 Art. 69
 Inkrafttreten
 1
@@ -1427,9 +1394,9 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 BAG 13–104
 
-921.111
+27
 
-28
+921.111
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1652,7 +1619,7 @@ BAG-Fundstelle
 13-83
 13-83
 
-29
+921.111
 Beschluss
 16.10.2013
 16.10.2013
@@ -1700,7 +1667,7 @@ Beschluss
 23.10.2019
 23.10.2019
 
-921.111
+28
 Inkrafttreten
 01.01.2014
 01.01.2014
@@ -1865,6 +1832,243 @@ BAG-Fundstelle
 13-83
 13-83
 13-83
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+
+29
+Beschluss
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+
+921.111
+Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Element
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 13 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 16 Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 3
+Art. 18a
+Art. 18b
+Art. 18c
+Art. 18d
+Art. 18e
+Art. 19 Abs. 2
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21a Abs. 2
+Art. 22 Abs. 2
+Art. 24 Abs. 1, h
+Art. 28 Abs. 2
+Art. 28 Abs. 3
+Art. 28 Abs. 4
+Art. 29 Abs. 1, a1
+Art. 29 Abs. 3
+Art. 30 Abs. 1
+Art. 30 Abs. 1, a
+Art. 30 Abs. 1, b
+Art. 30 Abs. 1, c
+Art. 30 Abs. 1, d
+Art. 32
+Art. 32 Abs. 4
+Art. 32 Abs. 5
+Art. 32a
+Art. 32b
+Art. 34 Abs. 1, a
+Art. 34 Abs. 1, b
+Art. 34a Abs. 1a
+Art. 34a Abs. 4
+Art. 34b
+Art. 35 Abs. 2, b1
+Art. 35 Abs. 2, c
+
+Änderung
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
+19-069
 19-069
 19-069
 19-069
@@ -1986,53 +2190,60 @@ Inkrafttreten
 01.01.2020
 
 Element
-Art. 10
-Art. 10 Abs. 1
-Art. 10 Abs. 3
-Art. 11 Abs. 1
-Art. 13 Abs. 1
-Art. 13 Abs. 2
-Art. 13 Abs. 4
-Art. 16 Abs. 2
-Art. 18 Abs. 1
-Art. 18 Abs. 3
-Art. 18a
-Art. 18b
-Art. 18c
-Art. 18d
-Art. 18e
-Art. 19 Abs. 2
-Art. 20 Abs. 1
-Art. 21 Abs. 1
-Art. 21 Abs. 2
-Art. 21 Abs. 3
-Art. 21a Abs. 2
-Art. 22 Abs. 2
-Art. 24 Abs. 1, h
-Art. 28 Abs. 2
-Art. 28 Abs. 3
-Art. 28 Abs. 4
-Art. 29 Abs. 1, a1
-Art. 29 Abs. 3
-Art. 30 Abs. 1
-Art. 30 Abs. 1, a
-Art. 30 Abs. 1, b
-Art. 30 Abs. 1, c
-Art. 30 Abs. 1, d
-Art. 32
-Art. 32 Abs. 4
-Art. 32 Abs. 5
-Art. 32a
-Art. 32b
-Art. 34 Abs. 1, a
-Art. 34 Abs. 1, b
-Art. 34a Abs. 1a
-Art. 34a Abs. 4
-Art. 34b
-Art. 35 Abs. 2, b1
-Art. 35 Abs. 2, c
+Art. 35 Abs. 2, e
+Art. 35 Abs. 2, e1
+Art. 35 Abs. 2, f
+Art. 35 Abs. 2, k
+Art. 35 Abs. 2, l
+Art. 35 Abs. 2, m
+Art. 36 Abs. 1
+Art. 37
+Art. 37 Abs. 1
+Art. 37 Abs. 1a
+Art. 37 Abs. 2
+Art. 37 Abs. 2, b
+Art. 37 Abs. 2, g
+Art. 37 Abs. 2, h
+Art. 37 Abs. 2, i
+Art. 37 Abs. 2, k
+Art. 37 Abs. 3
+Art. 38 Abs. 1
+Art. 38 Abs. 1, a
+Art. 38 Abs. 1, b
+Art. 38 Abs. 1, c
+Art. 38 Abs. 1, d
+Art. 38 Abs. 1, e
+Art. 38 Abs. 2
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 2a
+Art. 40 Abs. 2
+Art. 41 Abs. 2
+Art. 42 Abs. 2
+Art. 43 Abs. 1
+Art. 43 Abs. 1, e
+Art. 43 Abs. 1, f
+Art. 44 Abs. 1
+Art. 46 Abs. 2
+Art. 46 Abs. 4
+Art. 47 Abs. 1
+Art. 52 Abs. 1
+Art. 52 Abs. 3
+Art. 56
+Art. 57 Abs. 2
+Art. 57 Abs. 3
+Art. 58 Abs. 1, d
+Art. 59 Abs. 2
+Art. 61 Abs. 1
 
 Änderung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -2040,43 +2251,36 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
+aufgehoben
 geändert
 
 BAG-Fundstelle
@@ -2139,40 +2343,14 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 921.111
 Inkrafttreten
@@ -2187,209 +2365,14 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Element
-Art. 35 Abs. 2, e
-Art. 35 Abs. 2, e1
-Art. 35 Abs. 2, f
-Art. 35 Abs. 2, k
-Art. 35 Abs. 2, l
-Art. 35 Abs. 2, m
-Art. 36 Abs. 1
-Art. 37
-Art. 37 Abs. 1
-Art. 37 Abs. 1a
-Art. 37 Abs. 2
-Art. 37 Abs. 2, b
-Art. 37 Abs. 2, g
-Art. 37 Abs. 2, h
-Art. 37 Abs. 2, i
-Art. 37 Abs. 2, k
-Art. 37 Abs. 3
-Art. 38 Abs. 1
-Art. 38 Abs. 1, a
-Art. 38 Abs. 1, b
-Art. 38 Abs. 1, c
-Art. 38 Abs. 1, d
-Art. 38 Abs. 1, e
-Art. 38 Abs. 2
-Art. 39 Abs. 1
-Art. 39 Abs. 2
-Art. 39 Abs. 2a
-Art. 40 Abs. 2
-Art. 41 Abs. 2
-Art. 42 Abs. 2
-Art. 43 Abs. 1
-Art. 43 Abs. 1, e
-Art. 43 Abs. 1, f
-Art. 44 Abs. 1
-Art. 46 Abs. 2
-Art. 46 Abs. 4
-Art. 47 Abs. 1
-Art. 52 Abs. 1
-Art. 52 Abs. 3
-Art. 56
-Art. 57 Abs. 2
-Art. 57 Abs. 3
-Art. 58 Abs. 1, d
-Art. 59 Abs. 2
-Art. 61 Abs. 1
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-
-921.111
-Beschluss
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-
-32
-Inkrafttreten
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Titel 6.5
@@ -2403,6 +2386,14 @@ Art. 65 Abs. 2, d
 Art. 65 Abs. 3
 Titel T1
 Art. T1-1
+Art. 2b Abs. 1
+Art. 7 Abs. 1
+Art. 7 Abs. 4
+Art. 18 Abs. 3
+Art. 27 Abs. 1
+Art. 59 Abs. 1
+Art. 61
+Art. 65 Abs. 2, a
 
 Änderung
 aufgehoben
@@ -2416,6 +2407,14 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 
 BAG-Fundstelle
 19-069
@@ -2429,10 +2428,18 @@ BAG-Fundstelle
 19-069
 19-069
 19-069
-
-33
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 921.111
+
+32
 
 Änderungstabelle - nach Artikel
 Element
@@ -2452,6 +2459,7 @@ Art. 2 Abs. 6
 Art. 2 Abs. 7
 Art. 2a
 Art. 2b
+Art. 2b Abs. 1
 Art. 3 Abs. 1
 Art. 3 Abs. 2
 Art. 3 Abs. 3
@@ -2460,7 +2468,9 @@ Art. 4 Abs. 1
 Art. 5 Abs. 1
 Art. 6 Abs. 1a
 Art. 6 Abs. 2
+Art. 7 Abs. 1
 Art. 7 Abs. 2
+Art. 7 Abs. 4
 Art. 7 Abs. 4
 Art. 8
 Art. 9 Abs. 1, d
@@ -2475,9 +2485,6 @@ Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 13 Abs. 4
 Art. 15 Abs. 2
-Art. 16 Abs. 2
-Art. 18 Abs. 1
-Art. 18 Abs. 2
 
 Beschluss
 29.10.1997
@@ -2496,6 +2503,7 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+17.02.2021
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2504,21 +2512,20 @@ Beschluss
 16.10.2013
 23.10.2019
 23.10.2019
+17.02.2021
 16.10.2013
 16.10.2013
-16.10.2013
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
+17.02.2021
 16.10.2013
 23.10.2019
 23.10.2019
 23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 16.10.2013
+23.10.2019
 23.10.2019
 23.10.2019
 16.10.2013
@@ -2540,6 +2547,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2548,21 +2556,20 @@ Inkrafttreten
 01.01.2014
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.04.2021
 01.01.2014
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2020
 01.01.2020
 01.01.2014
@@ -2585,12 +2592,15 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 Titel geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2601,9 +2611,6 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -2628,6 +2635,7 @@ BAG-Fundstelle
 19-069
 19-069
 19-069
+21-017
 19-069
 19-069
 19-069
@@ -2636,27 +2644,30 @@ BAG-Fundstelle
 13-83
 19-069
 19-069
+21-017
 13-83
 13-83
-13-83
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
+21-017
 13-83
 19-069
 19-069
 19-069
+19-069
+19-069
+19-069
+19-069
 13-83
+19-069
 19-069
 19-069
 13-83
 
-921.111
+33
 Element
+Art. 16 Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
 Art. 18 Abs. 3
 Art. 18a
 Art. 18b
@@ -2682,6 +2693,7 @@ Art. 24 Abs. 1, h
 Art. 24 Abs. 1, i
 Art. 24 Abs. 1, k
 Art. 24 Abs. 1, l
+Art. 27 Abs. 1
 Art. 28 Abs. 2
 Art. 28 Abs. 3
 Art. 28 Abs. 4
@@ -2697,16 +2709,15 @@ Art. 30 Abs. 1, d
 Art. 32
 Art. 32 Abs. 4
 Art. 32 Abs. 5
-Art. 32a
-Art. 32b
-Art. 34
-Art. 34 Abs. 1, a
-Art. 34 Abs. 1, b
 
-34
+921.111
 Beschluss
 23.10.2019
 23.10.2019
+16.10.2013
+23.10.2019
+17.02.2021
+23.10.2019
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2730,6 +2741,7 @@ Beschluss
 16.10.2013
 16.10.2013
 16.10.2013
+17.02.2021
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2743,17 +2755,16 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-16.10.2013
 23.10.2019
 23.10.2019
 
 Inkrafttreten
 01.01.2020
 01.01.2020
+01.01.2014
+01.01.2020
+01.04.2021
+01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2777,6 +2788,7 @@ Inkrafttreten
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2790,16 +2802,15 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2014
 01.01.2020
 01.01.2020
 
 Änderung
+geändert
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2824,6 +2835,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -2839,15 +2851,14 @@ eingefügt
 Titel geändert
 geändert
 aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 19-069
 19-069
+13-83
+19-069
+21-017
+19-069
 19-069
 19-069
 19-069
@@ -2871,6 +2882,7 @@ BAG-Fundstelle
 13-83
 13-83
 13-83
+21-017
 19-069
 19-069
 19-069
@@ -2884,16 +2896,16 @@ BAG-Fundstelle
 19-069
 19-069
 19-069
-19-069
-19-069
-19-069
-19-069
-13-83
 19-069
 19-069
 
-35
+921.111
 Element
+Art. 32a
+Art. 32b
+Art. 34
+Art. 34 Abs. 1, a
+Art. 34 Abs. 1, b
 Art. 34a
 Art. 34a Abs. 1a
 Art. 34a Abs. 4
@@ -2934,14 +2946,14 @@ Art. 38 Abs. 2
 Art. 39 Abs. 1
 Art. 39 Abs. 2
 Art. 39 Abs. 2a
-Art. 40 Abs. 2
-Art. 41 Abs. 2
-Art. 42 Abs. 2
-Art. 43
-Art. 43 Abs. 1
 
-921.111
+34
 Beschluss
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
 16.10.2013
 23.10.2019
 23.10.2019
@@ -2981,14 +2993,14 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-24.10.2007
 23.10.2019
 
 Inkrafttreten
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2020
 01.01.2020
@@ -3028,14 +3040,14 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2008
 01.01.2020
 
 Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3076,13 +3088,13 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+19-069
+19-069
+13-83
+19-069
+19-069
 13-83
 19-069
 19-069
@@ -3122,15 +3134,15 @@ BAG-Fundstelle
 19-069
 19-069
 19-069
-19-069
-19-069
-19-069
-19-069
-07-129
 19-069
 
-921.111
+35
 Element
+Art. 40 Abs. 2
+Art. 41 Abs. 2
+Art. 42 Abs. 2
+Art. 43
+Art. 43 Abs. 1
 Art. 43 Abs. 1, e
 Art. 43 Abs. 1, f
 Art. 44 Abs. 1
@@ -3163,21 +3175,16 @@ Art. 57
 Art. 57 Abs. 2
 Art. 57 Abs. 3
 Art. 58 Abs. 1, d
+Art. 59 Abs. 1
 Art. 59 Abs. 2
 Art. 60
 Titel 6.4
+Art. 61
 Art. 61 Abs. 1
 Art. 61 Abs. 1
 Art. 61 Abs. 1
-Art. 61 Abs. 2
-Art. 61 Abs. 3
-Art. 61 Abs. 4
-Art. 61 Abs. 5
-Art. 62
-Titel 6.5
-Art. 63
 
-36
+921.111
 Beschluss
 23.10.2019
 23.10.2019
@@ -3186,6 +3193,11 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+23.10.2019
+24.10.2007
+23.10.2019
+23.10.2019
+23.10.2019
 24.10.2007
 16.10.2013
 24.10.2007
@@ -3211,18 +3223,13 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+17.02.2021
 23.10.2019
 16.10.2013
 09.11.2005
+17.02.2021
 27.11.2002
 16.10.2013
-23.10.2019
-16.10.2013
-16.10.2013
-09.11.2005
-09.11.2005
-09.11.2005
-23.10.2019
 23.10.2019
 
 Inkrafttreten
@@ -3233,6 +3240,11 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2008
 01.01.2014
 01.01.2008
@@ -3258,46 +3270,17 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2020
 01.01.2014
 01.01.2006
+01.04.2021
 01.01.2003
 01.01.2014
-01.01.2020
-01.01.2014
-01.01.2014
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2020
 01.01.2020
 
 Änderung
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 geändert
 aufgehoben
 geändert
@@ -3305,19 +3288,43 @@ geändert
 geändert
 eingefügt
 geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 19-069
@@ -3327,6 +3334,11 @@ BAG-Fundstelle
 19-069
 19-069
 19-069
+19-069
+07-129
+19-069
+19-069
+19-069
 07-129
 13-83
 07-129
@@ -3352,26 +3364,29 @@ BAG-Fundstelle
 19-069
 19-069
 19-069
+21-017
 19-069
 13-83
 05-136
+21-017
 03-5
 13-83
 19-069
-13-83
-13-83
-05-136
-05-136
-05-136
-19-069
-19-069
 
-37
+921.111
 Element
+Art. 61 Abs. 2
+Art. 61 Abs. 3
+Art. 61 Abs. 4
+Art. 61 Abs. 5
+Art. 62
+Titel 6.5
+Art. 63
 Titel 6.6
 Art. 63a
 Art. 65 Abs. 1
 Art. 65 Abs. 2
+Art. 65 Abs. 2, a
 Art. 65 Abs. 2, a
 Art. 65 Abs. 2, b
 Art. 65 Abs. 2, c
@@ -3380,13 +3395,21 @@ Art. 65 Abs. 3
 Titel T1
 Art. T1-1
 
-921.111
+36
 Beschluss
 16.10.2013
 16.10.2013
+09.11.2005
+09.11.2005
+09.11.2005
+23.10.2019
+23.10.2019
+16.10.2013
+16.10.2013
 23.10.2019
 23.10.2019
 23.10.2019
+17.02.2021
 23.10.2019
 23.10.2019
 23.10.2019
@@ -3397,9 +3420,17 @@ Beschluss
 Inkrafttreten
 01.01.2014
 01.01.2014
+01.01.2006
+01.01.2006
+01.01.2006
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2014
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -3408,11 +3439,19 @@ Inkrafttreten
 01.01.2020
 
 Änderung
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 geändert
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3423,9 +3462,17 @@ eingefügt
 BAG-Fundstelle
 13-83
 13-83
+05-136
+05-136
+05-136
+19-069
+19-069
+13-83
+13-83
 19-069
 19-069
 19-069
+21-017
 19-069
 19-069
 19-069

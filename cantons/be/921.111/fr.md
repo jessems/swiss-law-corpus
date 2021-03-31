@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "921.111"
 title: "Kantonale Waldverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/100599/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19615"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les forêts (OCFo)
-du 29.10.1997 (état au 01.01.2020)
+du 29.10.1997 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi cantonale du 5 mai 1997 sur les forêts (LCFo) 1),
@@ -49,30 +49,19 @@ dans le modèle de données du plan d'affectation, en collaboration avec le géo
 3
 
 Les limites de forêt saisies ou à supprimer sont représentées sur le plan d'affectation et mis en dépôt public avec ce dernier. *
-4
-
-…*
-
-5
-
-…*
-
-6
-
-…*
+4–7
 
 1)
+
+…*
 
 RSB 921.11
 * Tableaux des modifications à la fin du document
 97-105
 
 921.111
-7
 
 2
-
-…*
 
 Art. 2a *
 2. Procédure d'opposition
@@ -90,7 +79,8 @@ Art. 2b *
 3. Voies de droit et harmonisation chronologique
 1
 Les décisions des divisions forestières concernant les limites de forêt peuvent
-faire l'objet d'un recours auprès de la Direction de l'économie publique.
+faire l'objet d'un recours auprès de la Direction de l’économie, de l’énergie et
+de l’environnement. *
 2
 
 Il convient d'harmoniser chronologiquement la décision en procédure de
@@ -182,7 +172,7 @@ Art. 7
 Possibilités de participation
 1
 La division forestière renseigne à temps les propriétaires forestiers et le reste
-de la population, ainsi que les communes et les services spécialisés cantonaux, sur l'établissement ou la révision du plan forestier.
+de la population, ainsi que les communes et les services spécialisés cantonaux, sur l'établissement ou la révision du plan forestier. *
 2
 
 Lors du suivi de la planification, elle consulte les propriétaires forestiers ainsi
@@ -196,7 +186,7 @@ aux endroits adéquats, en une ou plusieurs étapes, pour la participation publi
 
 Des objections et des suggestions peuvent être formulées dans le cadre de la
 participation. Elles doivent être portées à la connaissance de la Direction de
-l’économie publique sous la forme appropriée. *
+l’économie, de l’énergie et de l’environnement sous la forme appropriée. *
 Art. 8 *
 Programme de gestion forestière (plan de gestion)
 1
@@ -376,7 +366,7 @@ doivent être évacués de la forêt ou traités par le ou la propriétaire du b
 contre l'attaque des insectes. *
 3
 
-Si le risque de dégâts provient de peuplements boisés ou de plantations situés hors de la forêt, le Service forestier peut ordonner des mesures de prévention ou de réduction des dangers hors de cette dernière. *
+Si le risque de dégâts provient de peuplements boisés ou de plantations situés hors de la forêt, le service forestier peut ordonner des mesures de prévention ou de réduction des dangers hors de cette dernière. *
 Art. 18a * Tâches phytosanitaires de l'OFDN
 1
 L'OFDN assure la réception des signalements portant sur des organismes
@@ -594,9 +584,9 @@ au sens de l'article 703 du Code civil suisse1).
 Art. 27
 3. Aliénation ou affermage
 1
-Dans le cadre de son activité de vulgarisation, le Service forestier soutient la
+Dans le cadre de son activité de vulgarisation, le service forestier soutient la
 vente, l'échange ou l'affermage de forêts ainsi que l'établissement de contrats
-d'affermage et d'exploitation, pour autant que ces mesures permettent d'améliorer sensiblement la gestion.
+d'affermage et d'exploitation, pour autant que ces mesures permettent d'améliorer sensiblement la gestion. *
 
 2.2.5 Sécurité au travail
 Art. 28
@@ -1304,9 +1294,9 @@ planification et de la réalisation de mesures de protection.
 Art. 59
 Prestations de service payantes
 1
-Lorsque le Service forestier se charge de travaux en faveur de tiers ou que
-les prestations de service qui lui sont demandées apportent un avantage
-évident, les frais doivent en être imputés aux bénéficiaires.
+Lorsque le service forestier se charge de travaux en faveur de tiers ou que les
+prestations de service qui lui sont demandées apportent un avantage évident,
+les frais doivent en être imputés aux bénéficiaires. *
 2
 
 …*
@@ -1321,7 +1311,7 @@ Art. 60 *
 
 6.4 Formation forestière *
 Art. 61
-Tâches du Service forestier
+Tâches du service forestier *
 1
 L’OFDN peut fournir des prestations pour la formation de base, la formation
 continue et le perfectionnement dans le domaine forestier, ainsi que pour la formation professionnelle dans des branches de métiers apparentées. *
@@ -1330,15 +1320,7 @@ continue et le perfectionnement dans le domaine forestier, ainsi que pour la for
 Il peut fournir des aides financières à la formation de base obligatoire pour les
 travaux de récolte du bois et les travaux à la tronçonneuse, ainsi que pour la
 formation continue de la main-d’œuvre sans formation forestière. *
-3
-
-…*
-
-4
-
-…*
-
-5
+3–5
 
 …*
 
@@ -1372,20 +1354,25 @@ Organismes responsables des triages
 1
 L'obligation de créer une commission de triage disparaît avec l'abrogation par
 l'OFDN de l'homologation des triages. *
-
-921.111
 2
-
-26
 
 Les nouveaux organismes responsables des triages *
 
 a*
+b*
+c*
 
-s'organisent en conséquence et désignent les interlocuteurs ou interlocutrices pour le Service forestier;
-b * concluent la convention de prestations avec l'OFDN;
-c * rendent compte de l'exécution du mandat de prestations et
-d * encouragent la collaboration entre les propriétaires forestiers au sein du
+s'organisent en conséquence et désignent les interlocuteurs ou interlocutrices pour le service forestier;
+concluent la convention de prestations avec l'OFDN;
+rendent compte de l'exécution du mandat de prestations et
+
+921.111
+
+26
+
+d*
+
+encouragent la collaboration entre les propriétaires forestiers au sein du
 triage.
 3
 …*
@@ -1423,6 +1410,10 @@ Les textes législatifs suivants sont abrogés:
 2.
 3.
 4.
+5.
+6.
+7.
+
 1)
 
 ordonnance du 22 juin 1994 portant introduction de la loi fédérale sur les
@@ -1431,27 +1422,28 @@ ordonnance du 23 juillet 1974 concernant les constructions à proximité de
 la forêt,
 ordonnance du 6 mai 1975 sur les contrats de gestion de forêts,
 ordonnance du 6 mai 1975 concernant les fonds de réserve forestiers,
+ordonnance du 31 juillet 1928 sur les ventes aux enchères de bois de
+l'Etat,
+ordonnance du 2 décembre 1905 concernant l'organisation du service forestier dans le canton de Berne,
+ordonnance du 5 février 1974 sur l'organisation et les attributions de la
+commission de triage forestier,
 RSB 921.11
 
 27
 
 921.111
 
-5.
+8.
 
-ordonnance du 31 juillet 1928 sur les ventes aux enchères de bois de
-l'Etat,
-6. ordonnance du 2 décembre 1905 concernant l'organisation du service forestier dans le canton de Berne,
-7. ordonnance du 5 février 1974 sur l'organisation et les attributions de la
-commission de triage forestier,
-8. ordonnance du 22 novembre 1984 sur l'apprentissage des forestiers-bûcherons,
+ordonnance du 22 novembre 1984 sur l'apprentissage des forestiers-bûcherons,
 9. ordonnance du 19 octobre 1994 sur les conditions d'engagement du personnel s'occupant des soins à donner à la forêt,
 10. ordonnance du 5 février 1974 sur la répartition des frais entre les propriétaires de forêts et l'Etat.
 Art. 69
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1 er janvier 1998, sous réserve du
-2e alinéa.
+e
+2 alinéa.
 2
 
 Les articles 49 et 50 entrent en vigueur le 1er janvier 2001.
@@ -2419,6 +2411,14 @@ Décision
 23.10.2019
 23.10.2019
 23.10.2019
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 32
 Entrée en vigueur
@@ -2437,6 +2437,14 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -2459,6 +2467,14 @@ Art. 65 al. 2, d
 Art. 65 al. 3
 Titre T1
 Art. T1-1
+Art. 2b al. 1
+Art. 7 al. 1
+Art. 7 al. 4
+Art. 18 al. 3
+Art. 27 al. 1
+Art. 59 al. 1
+Art. 61
+Art. 65 al. 2, a
 
 introduit
 modifié
@@ -2475,6 +2491,14 @@ introduit
 abrogé
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 
 19-069
 19-069
@@ -2491,6 +2515,14 @@ introduit
 19-069
 19-069
 19-069
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 33
 
@@ -2517,6 +2549,7 @@ Art. 2 al. 6
 Art. 2 al. 7
 Art. 2a
 Art. 2b
+Art. 2b al. 1
 Art. 3 al. 1
 Art. 3 al. 2
 Art. 3 al. 3
@@ -2525,7 +2558,9 @@ Art. 4 al. 1
 Art. 5 al. 1
 Art. 6 al. 1a
 Art. 6 al. 2
+Art. 7 al. 1
 Art. 7 al. 2
+Art. 7 al. 4
 Art. 7 al. 4
 Art. 8
 Art. 9 al. 1, d
@@ -2539,9 +2574,6 @@ Art. 13 al. 1
 Art. 13 al. 1
 Art. 13 al. 2
 Art. 13 al. 4
-Art. 15 al. 2
-Art. 16 al. 2
-Art. 18 al. 1
 
 29.10.1997
 16.10.2013
@@ -2559,6 +2591,7 @@ Art. 18 al. 1
 23.10.2019
 23.10.2019
 23.10.2019
+17.02.2021
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2567,21 +2600,20 @@ Art. 18 al. 1
 16.10.2013
 23.10.2019
 23.10.2019
+17.02.2021
 16.10.2013
 16.10.2013
-16.10.2013
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
+17.02.2021
 16.10.2013
 23.10.2019
 23.10.2019
 23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
 16.10.2013
+23.10.2019
 23.10.2019
 23.10.2019
 
@@ -2602,6 +2634,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2610,21 +2643,20 @@ Entrée en vigueur
 01.01.2014
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2014
 01.01.2014
-01.01.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.04.2021
 01.01.2014
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2014
+01.01.2020
 01.01.2020
 01.01.2020
 
@@ -2649,12 +2681,15 @@ abrogé
 introduit
 introduit
 modifié
+modifié
 introduit
 introduit
 titre modifié
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -2665,9 +2700,6 @@ introduit
 titre modifié
 modifié
 introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -2690,6 +2722,7 @@ modifié
 19-069
 19-069
 19-069
+21-017
 19-069
 19-069
 19-069
@@ -2698,21 +2731,20 @@ modifié
 13-83
 19-069
 19-069
+21-017
 13-83
 13-83
-13-83
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
-19-069
+21-017
 13-83
 19-069
 19-069
 19-069
+19-069
+19-069
+19-069
+19-069
 13-83
+19-069
 19-069
 19-069
 
@@ -2724,7 +2756,11 @@ Elément
 
 Décision
 
+Art. 15 al. 2
+Art. 16 al. 2
+Art. 18 al. 1
 Art. 18 al. 2
+Art. 18 al. 3
 Art. 18 al. 3
 Art. 18a
 Art. 18b
@@ -2750,6 +2786,7 @@ Art. 24 al. 1, h
 Art. 24 al. 1, i
 Art. 24 al. 1, k
 Art. 24 al. 1, l
+Art. 27 al. 1
 Art. 28 al. 2
 Art. 28 al. 3
 Art. 28 al. 4
@@ -2763,15 +2800,14 @@ Art. 30 al. 1, b
 Art. 30 al. 1, c
 Art. 30 al. 1, d
 Art. 32
-Art. 32 al. 4
-Art. 32 al. 5
-Art. 32a
-Art. 32b
-Art. 34
 
 16.10.2013
 23.10.2019
 23.10.2019
+16.10.2013
+23.10.2019
+17.02.2021
+23.10.2019
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2795,6 +2831,7 @@ Art. 34
 16.10.2013
 16.10.2013
 16.10.2013
+17.02.2021
 23.10.2019
 23.10.2019
 23.10.2019
@@ -2808,16 +2845,15 @@ Art. 34
 23.10.2019
 23.10.2019
 23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-16.10.2013
 
 Entrée en vigueur
 01.01.2014
 01.01.2020
 01.01.2020
+01.01.2014
+01.01.2020
+01.04.2021
+01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2841,6 +2877,7 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2854,18 +2891,17 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2014
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -2890,6 +2926,7 @@ modifié
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 introduit
@@ -2903,15 +2940,14 @@ introduit
 introduit
 introduit
 titre modifié
-modifié
-abrogé
-introduit
-introduit
-modifié
 
 13-83
 19-069
 19-069
+13-83
+19-069
+21-017
+19-069
 19-069
 19-069
 19-069
@@ -2935,6 +2971,7 @@ modifié
 13-83
 13-83
 13-83
+21-017
 19-069
 19-069
 19-069
@@ -2948,11 +2985,6 @@ modifié
 19-069
 19-069
 19-069
-19-069
-19-069
-19-069
-19-069
-13-83
 
 35
 
@@ -2962,6 +2994,11 @@ Elément
 
 Décision
 
+Art. 32 al. 4
+Art. 32 al. 5
+Art. 32a
+Art. 32b
+Art. 34
 Art. 34 al. 1, a
 Art. 34 al. 1, b
 Art. 34a
@@ -3001,14 +3038,14 @@ Art. 38 al. 1, c
 Art. 38 al. 1, d
 Art. 38 al. 1, e
 Art. 38 al. 2
-Art. 39 al. 1
-Art. 39 al. 2
-Art. 39 al. 2a
-Art. 40 al. 2
-Art. 41 al. 2
 
 23.10.2019
 23.10.2019
+23.10.2019
+23.10.2019
+16.10.2013
+23.10.2019
+23.10.2019
 16.10.2013
 23.10.2019
 23.10.2019
@@ -3026,11 +3063,6 @@ Art. 41 al. 2
 16.10.2013
 23.10.2019
 16.10.2013
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
-23.10.2019
 23.10.2019
 23.10.2019
 23.10.2019
@@ -3055,6 +3087,11 @@ Art. 41 al. 2
 Entrée en vigueur
 01.01.2020
 01.01.2020
+01.01.2020
+01.01.2020
+01.01.2014
+01.01.2020
+01.01.2020
 01.01.2014
 01.01.2020
 01.01.2020
@@ -3072,11 +3109,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2020
 01.01.2014
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -3102,6 +3134,11 @@ Modification
 
 Référence ROB
 
+modifié
+abrogé
+introduit
+introduit
+modifié
 modifié
 modifié
 introduit
@@ -3141,14 +3178,14 @@ introduit
 introduit
 introduit
 modifié
-modifié
-modifié
-introduit
-modifié
-modifié
 
 19-069
 19-069
+19-069
+19-069
+13-83
+19-069
+19-069
 13-83
 19-069
 19-069
@@ -3166,11 +3203,6 @@ modifié
 13-83
 19-069
 13-83
-19-069
-19-069
-19-069
-19-069
-19-069
 19-069
 19-069
 19-069
@@ -3200,6 +3232,11 @@ Elément
 
 Décision
 
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 2a
+Art. 40 al. 2
+Art. 41 al. 2
 Art. 42 al. 2
 Art. 43
 Art. 43 al. 1
@@ -3235,33 +3272,33 @@ Art. 57
 Art. 57 al. 2
 Art. 57 al. 3
 Art. 58 al. 1, d
+Art. 59 al. 1
 Art. 59 al. 2
 Art. 60
 Titre 6.4
-Art. 61 al. 1
-Art. 61 al. 1
-Art. 61 al. 1
-Art. 61 al. 2
-Art. 61 al. 3
-Art. 61 al. 4
 
 23.10.2019
-24.10.2007
 23.10.2019
 23.10.2019
-23.10.2019
-23.10.2019
-24.10.2007
 23.10.2019
 23.10.2019
 23.10.2019
 24.10.2007
-16.10.2013
+23.10.2019
+23.10.2019
+23.10.2019
+23.10.2019
+24.10.2007
+23.10.2019
+23.10.2019
+23.10.2019
 24.10.2007
 16.10.2013
 24.10.2007
+16.10.2013
 24.10.2007
 24.10.2007
+24.10.2007
 16.10.2013
 23.10.2019
 16.10.2013
@@ -3280,34 +3317,34 @@ Art. 61 al. 4
 23.10.2019
 23.10.2019
 23.10.2019
+17.02.2021
 23.10.2019
-16.10.2013
-09.11.2005
-27.11.2002
-16.10.2013
-23.10.2019
-16.10.2013
 16.10.2013
 09.11.2005
 
 Entrée en vigueur
 01.01.2020
-01.01.2008
 01.01.2020
 01.01.2020
-01.01.2020
-01.01.2020
-01.01.2008
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2008
-01.01.2014
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
 01.01.2008
 01.01.2014
 01.01.2008
+01.01.2014
 01.01.2008
 01.01.2008
+01.01.2008
 01.01.2014
 01.01.2020
 01.01.2014
@@ -3326,13 +3363,8 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2020
-01.01.2014
-01.01.2006
-01.01.2003
-01.01.2014
-01.01.2020
-01.01.2014
 01.01.2014
 01.01.2006
 
@@ -3340,6 +3372,11 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+introduit
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -3375,33 +3412,33 @@ modifié
 modifié
 introduit
 modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
 modifié
 abrogé
 abrogé
+modifié
 
 19-069
-07-129
 19-069
 19-069
-19-069
-19-069
-07-129
 19-069
 19-069
 19-069
 07-129
-13-83
+19-069
+19-069
+19-069
+19-069
+07-129
+19-069
+19-069
+19-069
 07-129
 13-83
 07-129
+13-83
 07-129
 07-129
+07-129
 13-83
 19-069
 13-83
@@ -3420,13 +3457,8 @@ abrogé
 19-069
 19-069
 19-069
+21-017
 19-069
-13-83
-05-136
-03-5
-13-83
-19-069
-13-83
 13-83
 05-136
 
@@ -3438,6 +3470,13 @@ Elément
 
 Décision
 
+Art. 61
+Art. 61 al. 1
+Art. 61 al. 1
+Art. 61 al. 1
+Art. 61 al. 2
+Art. 61 al. 3
+Art. 61 al. 4
 Art. 61 al. 5
 Art. 62
 Titre 6.5
@@ -3447,6 +3486,7 @@ Art. 63a
 Art. 65 al. 1
 Art. 65 al. 2
 Art. 65 al. 2, a
+Art. 65 al. 2, a
 Art. 65 al. 2, b
 Art. 65 al. 2, c
 Art. 65 al. 2, d
@@ -3454,6 +3494,13 @@ Art. 65 al. 3
 Titre T1
 Art. T1-1
 
+17.02.2021
+27.11.2002
+16.10.2013
+23.10.2019
+16.10.2013
+16.10.2013
+09.11.2005
 09.11.2005
 09.11.2005
 23.10.2019
@@ -3463,6 +3510,7 @@ Art. T1-1
 23.10.2019
 23.10.2019
 23.10.2019
+17.02.2021
 23.10.2019
 23.10.2019
 23.10.2019
@@ -3471,6 +3519,13 @@ Art. T1-1
 23.10.2019
 
 Entrée en vigueur
+01.04.2021
+01.01.2003
+01.01.2014
+01.01.2020
+01.01.2014
+01.01.2014
+01.01.2006
 01.01.2006
 01.01.2006
 01.01.2020
@@ -3480,6 +3535,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.04.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -3491,6 +3547,13 @@ Modification
 
 Référence ROB
 
+titre modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
 abrogé
 abrogé
 abrogé
@@ -3500,6 +3563,7 @@ introduit
 modifié
 modifié
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -3507,6 +3571,13 @@ abrogé
 introduit
 introduit
 
+21-017
+03-5
+13-83
+19-069
+13-83
+13-83
+05-136
 05-136
 05-136
 19-069
@@ -3516,6 +3587,7 @@ introduit
 19-069
 19-069
 19-069
+21-017
 19-069
 19-069
 19-069
