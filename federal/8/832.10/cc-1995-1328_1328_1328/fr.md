@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328"
 title: "Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal)"
 short: "LAMal"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1328_1328_1328/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-1328_1328_1328-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’assurance-maladie
 
 (LAMal)
 
-du 18 mars 1994 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 mars 1994 (Etat le 1<sup>er</sup> avril 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -564,9 +564,11 @@ Le tarif est une base de calcul de la rémunération; il peut notamment:
 
 <sup>4</sup> Les tarifs et les prix sont fixés par convention entre les assureurs et les fournisseurs de prestations (convention tarifaire) ou, dans les cas prévus par la loi, par l’autorité compétente. Ceux-ci veillent à ce que les conventions tarifaires soient fixées d’après les règles applicables en économie d’entreprise et structurées de manière appropriée. Lorsqu’il s’agit de conventions conclues entre des fédérations, les organisations qui représentent les intérêts des assurés sur le plan cantonal ou fédéral sont entendues avant la conclusion.
 
+<sup>4bis</sup> Les tarifs et les prix sont déterminés en fonction de la rémunération des fournisseurs de prestations qui fournissent la prestation tarifée obligatoirement assurée, dans la qualité nécessaire, de manière efficiente et avantageuse.[^124]
+
 <sup>5</sup> Les tarifs à la prestation doivent se fonder sur une structure tarifaire uniforme, fixée par convention sur le plan suisse. Si les partenaires tarifaires ne peuvent s’entendre sur une structure tarifaire uniforme, le Conseil fédéral la fixe.
 
-<sup>5bis</sup> Le Conseil fédéral peut procéder à des adaptations de la structure tarifaire si celle-ci s’avère inappropriée et que les parties ne peuvent s’entendre sur une révision de la structure.[^124]
+<sup>5bis</sup> Le Conseil fédéral peut procéder à des adaptations de la structure tarifaire si celle-ci s’avère inappropriée et que les parties ne peuvent s’entendre sur une révision de la structure.[^125]
 
 <sup>6</sup> Les parties à la convention et les autorités compétentes veillent à ce que les soins soient appropriés et leur qualité de haut niveau, tout en étant le plus avantageux possible.
 
@@ -586,7 +588,7 @@ Si, du fait de la récusation de fournisseurs de prestations, le traitement des 
 
 <sup>1</sup> Les parties à une convention tarifaire sont un ou plusieurs fournisseurs de prestations, ou fédérations de fournisseurs de prestations, d’une part, et un ou plusieurs assureurs ou fédérations d’assureurs, d’autre part.
 
-<sup>1bis</sup> Les parties à une convention tarifaire peuvent aussi être des cantons pour les mesures de prévention au sens de l’art. 26 exécutées dans le cadre de programmes organisés au niveau national ou cantonal au sens de l’art. 64, al. 6, let. d.[^125]
+<sup>1bis</sup> Les parties à une convention tarifaire peuvent aussi être des cantons pour les mesures de prévention au sens de l’art. 26 exécutées dans le cadre de programmes organisés au niveau national ou cantonal au sens de l’art. 64, al. 6, let. d.[^126]
 
 <sup>2</sup> Si la partie à une convention est une fédération, la convention ne lie les membres de ladite fédération que s’ils ont adhéré à la convention. Les non-membres qui exercent leur activité dans le rayon conventionnel peuvent également adhérer à la convention. Celle-ci peut prévoir qu’ils doivent verser une contribution équitable aux frais causés par sa conclusion et son exécution. Elle règle les modalités des déclarations d’adhésion ou de retrait, et leur publication.
 
@@ -607,7 +609,7 @@ Ne sont pas admises et donc nulles en particulier les mesures suivantes, qu’el
 
 <sup>1</sup> Si aucune convention tarifaire ne peut être conclue entre les fournisseurs de prestations et les assureurs, le gouvernement cantonal fixe le tarif, après avoir consulté les intéressés.
 
-<sup>2</sup> S’il n’existe aucune convention tarifaire pour le traitement ambulatoire d’un assuré hors de son lieu de résidence, de son lieu de travail ou des environs ou encore pour le traitement hospitalier d’un assuré hors de son canton de résidence, le gouvernement du canton où le fournisseur de prestations est installé à titre permanent fixe le tarif.[^126]
+<sup>2</sup> S’il n’existe aucune convention tarifaire pour le traitement ambulatoire d’un assuré hors de son lieu de résidence, de son lieu de travail ou des environs ou encore pour le traitement hospitalier d’un assuré hors de son canton de résidence, le gouvernement du canton où le fournisseur de prestations est installé à titre permanent fixe le tarif.[^127]
 
 <sup>3</sup> Lorsque les fournisseurs de prestations et les assureurs ne parviennent pas à s’entendre sur le renouvellement d’une convention tarifaire, le gouvernement cantonal peut la prolonger d’une année. Si aucune convention n’est conclue dans ce délai, il fixe le tarif après avoir consulté les intéressés.
 
@@ -621,11 +623,11 @@ Ne sont pas admises et donc nulles en particulier les mesures suivantes, qu’el
 
 <sup>4</sup> Le tarif-cadre est abrogé pour les parties qui ont conclu une nouvelle convention tarifaire dès l’approbation de celle-ci.
 
-###### Art. 49[^127] Conventions tarifaires avec les hôpitaux
+###### Art. 49[^128] Conventions tarifaires avec les hôpitaux
 
-<sup>1</sup> Pour rémunérer le traitement hospitalier, y compris le séjour et les soins à l’hôpital (art. 39, al. 1) ou dans une maison de naissance (art. 29), les parties à une convention conviennent de forfaits.[^128] En règle générale, il s’agit de forfaits par cas. Les forfaits sont liés aux prestations et se basent sur des structures uniformes pour l’ensemble de la Suisse. Les partenaires à une convention peuvent convenir que des prestations diagnostiques ou thérapeutiques spéciales ne sont pas comprises dans le forfait mais facturées séparément. Les tarifs hospitaliers sont déterminés en fonction de la rémunération des hôpitaux qui fournissent la prestation tarifée obligatoirement assurée, dans la qualité nécessaire, de manière efficiente et avantageuse.
+<sup>1</sup> Pour rémunérer le traitement hospitalier, y compris le séjour et les soins à l’hôpital (art. 39, al. 1) ou dans une maison de naissance (art. 29), les parties à une convention conviennent de forfaits.[^129] En règle générale, il s’agit de forfaits par cas. Les forfaits sont liés aux prestations et se basent sur des structures uniformes pour l’ensemble de la Suisse. Les partenaires à une convention peuvent convenir que des prestations diagnostiques ou thérapeutiques spéciales ne sont pas comprises dans le forfait mais facturées séparément. Les tarifs hospitaliers sont déterminés en fonction de la rémunération des hôpitaux qui fournissent la prestation tarifée obligatoirement assurée, dans la qualité nécessaire, de manière efficiente et avantageuse.
 
-<sup>2</sup> Les partenaires tarifaires instituent, conjointement avec les cantons, une organisation compétente pour l’élaboration, le développement, l’adaptation et la maintenance des structures. Pour financer ces activités, une contribution couvrant les coûts peut être prélevée par cas facturé. Les hôpitaux doivent à cet effet livrer à l’organisation les données nécessaires sur les coûts et les prestations. Si une telle organisation fait défaut, le Conseil fédéral l’institue de manière contraignante pour les partenaires tarifaires. Les structures élaborées par l’organisation et leurs adaptations sont soumises par les partenaires tarifaires au Conseil fédéral pour approbation. Si les partenaires ne peuvent s’entendre sur les structures, le Conseil fédéral les fixe.[^129]
+<sup>2</sup> Les partenaires tarifaires instituent, conjointement avec les cantons, une organisation compétente pour l’élaboration, le développement, l’adaptation et la maintenance des structures. Pour financer ces activités, une contribution couvrant les coûts peut être prélevée par cas facturé. Les hôpitaux doivent à cet effet livrer à l’organisation les données nécessaires sur les coûts et les prestations. Si une telle organisation fait défaut, le Conseil fédéral l’institue de manière contraignante pour les partenaires tarifaires. Les structures élaborées par l’organisation et leurs adaptations sont soumises par les partenaires tarifaires au Conseil fédéral pour approbation. Si les partenaires ne peuvent s’entendre sur les structures, le Conseil fédéral les fixe.[^130]
 
 <sup>3</sup>
 
@@ -644,7 +646,7 @@ Les rémunérations au sens de l’al. 1 ne comprennent pas les parts que repré
 
 <sup>8</sup> En collaboration avec les cantons, le Conseil fédéral fait procéder à l’échelle nationale à des comparaisons entre hôpitaux – qu’il publie par la suite – en ce qui concerne notamment les coûts et la qualité des résultats médicaux. Les hôpitaux et les cantons doivent livrer les documents requis à cette fin.
 
-###### Art. 49a[^130] Rémunération des prestations hospitalières
+###### Art. 49a[^131] Rémunération des prestations hospitalières
 
 <sup>1</sup> Les rémunérations au sens de l’art. 49, al. 1, sont prises en charge par le canton et les assureurs, selon leur part respective.
 
@@ -657,25 +659,25 @@ Les cantons prennent en charge la part cantonale:
   des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège et qui sont hospitalisés en Suisse, s’ils appartiennent aux catégories suivantes:
   - 1. les frontaliers et les membres de leur famille,
   - 2. les membres de la famille des personnes qui sont titulaires d’une autorisation d’établissement, d’une autorisation de séjour ou d’une autorisation de séjour de courte durée en Suisse,
-  - 3. les personnes qui perçoivent une prestation de l’assurance-chômage suisse et les membres de leur famille.[^131]
+  - 3. les personnes qui perçoivent une prestation de l’assurance-chômage suisse et les membres de leur famille.[^132]
 
-<sup>2bis</sup> Le canton qui prend en charge la part cantonale pour les assurés visés à l’al. 2, let. b, est considéré comme le canton de résidence au sens de la présente loi.[^132]
+<sup>2bis</sup> Le canton qui prend en charge la part cantonale pour les assurés visés à l’al. 2, let. b, est considéré comme le canton de résidence au sens de la présente loi.[^133]
 
-<sup>2ter</sup> Chaque canton fixe pour chaque année civile, au plus tard neuf mois avant le début de de celle-ci, la part cantonale qu’il prend en charge. Celle-ci doit s’élever à 55 % au moins.[^133]
+<sup>2ter</sup> Chaque canton fixe pour chaque année civile, au plus tard neuf mois avant le début de de celle-ci, la part cantonale qu’il prend en charge. Celle-ci doit s’élever à 55 % au moins.[^134]
 
 <sup>3</sup> Le canton de résidence verse sa part de la rémunération directement à l’hôpital. Les modalités sont convenues entre l’hôpital et le canton. L’assureur et le canton peuvent convenir que le canton paie sa part à l’assureur, et que ce dernier verse les deux parts à l’hôpital. La facturation entre l’hôpital et l’assureur est réglée à l’art. 42.
 
-<sup>3bis</sup> En cas de traitement hospitalier en Suisse suivi par des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège et qui touchent une rente suisse ou par des membres de leur famille, les cantons assument collectivement la prise en charge de la part cantonale fixée par le canton où se situe l’hôpital. Le montant dû à ce titre par chacun des cantons est réparti entre eux proportionnellement à leur population résidante.[^134]
+<sup>3bis</sup> En cas de traitement hospitalier en Suisse suivi par des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège et qui touchent une rente suisse ou par des membres de leur famille, les cantons assument collectivement la prise en charge de la part cantonale fixée par le canton où se situe l’hôpital. Le montant dû à ce titre par chacun des cantons est réparti entre eux proportionnellement à leur population résidante.[^135]
 
-<sup>4</sup> Les assureurs peuvent conclure avec les hôpitaux ou les maisons de naissance non répertoriés au sens de l’art. 39, mais qui remplissent les conditions fixées aux art. 38 et 39, al. 1, let. a à c et f, des conventions sur la rémunération des prestations fournies au titre de l’assurance obligatoire des soins.[^135] Cette rémunération ne peut être plus élevée que la part visée à l’al. 2.
+<sup>4</sup> Les assureurs peuvent conclure avec les hôpitaux ou les maisons de naissance non répertoriés au sens de l’art. 39, mais qui remplissent les conditions fixées aux art. 38 et 39, al. 1, let. a à c et f, des conventions sur la rémunération des prestations fournies au titre de l’assurance obligatoire des soins.[^136] Cette rémunération ne peut être plus élevée que la part visée à l’al. 2.
 
-###### Art. 50[^136] Prise en charge des coûts dans les établissements médico-sociaux
+###### Art. 50[^137] Prise en charge des coûts dans les établissements médico-sociaux
 
 En cas de séjour dans un établissement médico-social (art. 39, al. 3), l’assureur prend en charge les mêmes prestations que pour un traitement ambulatoire, conformément à l’art. 25*a*. L’art. 49, al. 7 et 8, est applicable par analogie.
 
 ###### Art. 51 Budget global des hôpitaux et établissements médico-sociaux
 
-<sup>1</sup> Le canton peut fixer, en tant qu’instrument de gestion des finances, un montant global pour le financement des hôpitaux ou des établissements médico-sociaux. La répartition des coûts selon l’art. 49*a* est réservée.[^137]
+<sup>1</sup> Le canton peut fixer, en tant qu’instrument de gestion des finances, un montant global pour le financement des hôpitaux ou des établissements médico-sociaux. La répartition des coûts selon l’art. 49*a* est réservée.[^138]
 
 <sup>2</sup> Le canton consulte au préalable les fournisseurs de prestations et les assureurs.
 
@@ -692,21 +694,21 @@ Après avoir consulté les commissions compétentes et conformément aux princip
   - 3. des dispositions sur l’obligation de prise en charge et l’étendue de la rémunération des moyens et d’appareils diagnostiques ou thérapeutiques;
 - b. l’office établit une liste, avec prix, des préparations pharmaceutiques et des médicaments confectionnés (liste des spécialités). Celle-ci doit également comprendre les génériques meilleur marché qui sont interchangeables avec les préparations originales.
 
-<sup>2</sup> En matière d’infirmités congénitales (art. 3, al. 2, LPGA[^138]), les mesures thérapeutiques du catalogue des prestations de l’assurance-invalidité sont reprises dans les dispositions et listes établies en vertu de l’al. 1.[^139]
+<sup>2</sup> En matière d’infirmités congénitales (art. 3, al. 2, LPGA[^139]), les mesures thérapeutiques du catalogue des prestations de l’assurance-invalidité sont reprises dans les dispositions et listes établies en vertu de l’al. 1.[^140]
 
 <sup>3</sup> Les analyses, médicaments, moyens et appareils diagnostiques ou thérapeutiques peuvent être facturés au plus d’après les tarifs, prix et taux de rémunération au sens de l’al. 1. Le Conseil fédéral désigne les analyses effectuées au cabinet du médecin pour lesquelles le tarif peut être fixé d’après les art. 46 et 48.
 
-###### Art. 52a[^140] Droit de substitution
+###### Art. 52a[^141] Droit de substitution
 
 Le pharmacien peut remplacer des préparations originales de la liste des spécialités par des génériques meilleur marché de cette liste, à moins que le médecin ou le chiropraticien n’exige expressément la délivrance d’une préparation originale. Il informe la personne qui a prescrit la médication de la préparation qu’il a délivrée.
 
-###### Art. 53[^141] Recours au Tribunal administratif fédéral
+###### Art. 53[^142] Recours au Tribunal administratif fédéral
 
 <sup>1</sup> Les décisions des gouvernements cantonaux visées aux art. 39, 45, 46, al. 4, 47, 48, al. 1 à 3, 51, 54, 55 et 55*a*peuvent faire l’objet d’un recours au Tribunal administratif fédéral.
 
 <sup>2</sup>
 
-La procédure de recours est régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^142] et la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^143]. Les exceptions suivantes sont réservées:
+La procédure de recours est régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^143] et la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^144]. Les exceptions suivantes sont réservées:
 
 - a. les preuves et faits nouveaux ne peuvent être présentés que s’ils résultent de l’acte attaqué; toute conclusion nouvelle est irrecevable;
 - b. les art. 22*a* et 53 PA ne sont pas applicables;
@@ -734,7 +736,7 @@ Ces autorités sont:
 - b. le département s’agissant de tarifs ou de prix d’après l’art. 52, al. 1, let. a, ch. 1 et 2, ainsi que let. b;
 - c. le gouvernement cantonal s’agissant de conventions tarifaires approuvées par lui en vertu de l’art. 46, al. 4.
 
-###### Art. 55a[^144] Limitation de l’admission à pratiquer à la charge de l’assurance‑maladie
+###### Art. 55a[^145] Limitation de l’admission à pratiquer à la charge de l’assurance‑maladie
 
 <sup>1</sup>
 
@@ -771,13 +773,13 @@ Le fournisseur de prestations doit répercuter sur le débiteur de la rémunéra
 - a. d’un autre fournisseur de prestations agissant sur son mandat;
 - b. de personnes ou d’institutions qui fournissent des médicaments ou des moyens et appareils diagnostiques ou thérapeutiques.
 
-<sup>3bis</sup> Les assureurs et les fournisseurs de prestations peuvent prévoir, dans une convention, que les avantages visés à l’al. 3, let. b, ne sont pas répercutés intégralement. Cette convention doit être communiquée aux autorités compétentes si celles-ci en font la demande. Elle doit garantir qu’une majeure partie des avantages sera répercutée et que les avantages non répercutés seront utilisés de manière vérifiable pour améliorer la qualité du traitement.[^145]
+<sup>3bis</sup> Les assureurs et les fournisseurs de prestations peuvent prévoir, dans une convention, que les avantages visés à l’al. 3, let. b, ne sont pas répercutés intégralement. Cette convention doit être communiquée aux autorités compétentes si celles-ci en font la demande. Elle doit garantir qu’une majeure partie des avantages sera répercutée et que les avantages non répercutés seront utilisés de manière vérifiable pour améliorer la qualité du traitement.[^146]
 
 <sup>4</sup> Si le fournisseur de prestations ne répercute pas cet avantage, l’assuré ou l’assureur peut en exiger la restitution.
 
 <sup>5</sup> Les fournisseurs de prestations et les assureurs prévoient dans les conventions tarifaires des mesures destinées à garantir le caractère économique des prestations. Ils veillent en particulier à éviter une réitération inutile d’actes diagnostiques lorsqu’un assuré consulte plusieurs fournisseurs de prestations.
 
-<sup>6</sup> Les fournisseurs de prestations et les assureurs conviennent d’une méthode visant à contrôler le caractère économique des prestations.[^146]
+<sup>6</sup> Les fournisseurs de prestations et les assureurs conviennent d’une méthode visant à contrôler le caractère économique des prestations.[^147]
 
 ###### Art. 57 Médecins-conseils
 
@@ -791,30 +793,131 @@ Le fournisseur de prestations doit répercuter sur le débiteur de la rémunéra
 
 <sup>5</sup> Le médecin-conseil évalue les cas en toute indépendance. Ni l’assureur ni le fournisseur de prestations ni leurs fédérations ne peuvent lui donner de directives.
 
-<sup>6</sup> Les fournisseurs de prestations doivent donner aux médecins-conseils les indications dont ils ont besoin pour remplir leurs tâches selon l’al. 4. S’il n’est pas possible d’obtenir ces informations par un autre moyen, le médecin-conseil peut examiner lui-même l’assuré; il doit en informer préalablement le médecin traitant et lui communiquer le résultat de l’examen. Si les circonstances le justifient, l’assuré peut toutefois exiger que l’examen soit effectué par un médecin autre que le médecin-conseil. Lorsque l’assuré et l’assureur ne peuvent s’entendre, le tribunal arbitral au sens de l’art. 89 tranche, en dérogation à l’art. 58, al. 1, LPGA[^147].[^148]
+<sup>6</sup> Les fournisseurs de prestations doivent donner aux médecins-conseils les indications dont ils ont besoin pour remplir leurs tâches selon l’al. 4. S’il n’est pas possible d’obtenir ces informations par un autre moyen, le médecin-conseil peut examiner lui-même l’assuré; il doit en informer préalablement le médecin traitant et lui communiquer le résultat de l’examen. Si les circonstances le justifient, l’assuré peut toutefois exiger que l’examen soit effectué par un médecin autre que le médecin-conseil. Lorsque l’assuré et l’assureur ne peuvent s’entendre, le tribunal arbitral au sens de l’art. 89 tranche, en dérogation à l’art. 58, al. 1, LPGA[^148].[^149]
 
-<sup>7</sup> Les médecins-conseils ne transmettent aux organes compétents des assureurs que les indications dont ceux-ci ont besoin pour décider de la prise en charge d’une prestation, pour fixer la rémunération, pour calculer la compensation des risques ou pour motiver une décision. Ce faisant, ils respectent les droits de la personnalité des assurés.[^149]
+<sup>7</sup> Les médecins-conseils ne transmettent aux organes compétents des assureurs que les indications dont ceux-ci ont besoin pour décider de la prise en charge d’une prestation, pour fixer la rémunération, pour calculer la compensation des risques ou pour motiver une décision. Ce faisant, ils respectent les droits de la personnalité des assurés.[^150]
 
 <sup>8</sup> Les associations faîtières suisses de médecins et d’assureurs règlent la transmission des indications au sens de l’al. 7, la formation continue et le statut des médecins-conseils. Si elles ne peuvent s’entendre, le Conseil fédéral édicte les dispositions nécessaires.
 
-###### Art. 58 Garantie de la qualité
+###### Art. 58[^151] Développement de la qualité
 
-<sup>1</sup> Après avoir consulté les organisations intéressées, le Conseil fédéral peut prévoir des contrôles scientifiques et systématiques pour garantir la qualité ou l’adéquation des prestations que l’assurance obligatoire des soins prend en charge.
+Le Conseil fédéral fixe tous les quatre ans les objectifs en matière de garantie et d’encouragement de la qualité des prestations (développement de la qualité), après consultation des organisations intéressées. Il peut les adapter en cours de période si les bases qui ont servi à les fixer ont considérablement changé.
 
-<sup>2</sup> Il peut en confier l’exécution aux associations professionnelles ou à d’autres institutions.
+###### Art. 58a[^152] Mesures de développement de la qualité incombant aux fournisseurs de prestations et aux assureurs
 
-<sup>3</sup>
+<sup>1</sup> Les fédérations des fournisseurs de prestations et des assureurs concluent des conventions relatives au développement de la qualité (conventions de qualité) valables pour l’ensemble du territoire suisse.
 
-Il détermine les mesures servant à garantir ou à rétablir la qualité ou l’adéquation des prestations. Il peut en particulier prévoir que:
+<sup>2</sup>
 
-- a. l’accord du médecin-conseil est nécessaire avant l’exécution de certaines mesures diagnostiques ou thérapeutiques, notamment celles qui sont particulièrement coûteuses;
-- b. des mesures diagnostiques ou thérapeutiques particulièrement coûteuses ou difficiles ne seront prises en charge par l’assurance obligatoire des soins que lorsqu’elles sont pratiquées par des fournisseurs de prestations qualifiés en la matière. Il peut désigner ces fournisseurs de prestations.
+Les conventions de qualité règlent au moins les points suivants:
 
-###### Art. 59[^150] Manquements aux exigences relatives au caractère économique et à la garantie de la qualité des prestations
+- a. la mesure de la qualité;
+- b. les mesures de développement de la qualité;
+- c. la collaboration entre partenaires conventionnels pour la définition de mesures d’amélioration;
+- d. le contrôle du respect des mesures d’amélioration;
+- e. la publication de la mesure de la qualité et des mesures d’amélioration;
+- f. les sanctions en cas de violation de la convention;
+- g. la présentation d’un rapport annuel sur l’état du développement de la qualité établi à l’intention de la Commission fédérale pour la qualité et du Conseil fédéral.
+
+<sup>3</sup> Les règles de développement de la qualité sont déterminées en fonction des fournisseurs de prestations qui fournissent la prestation obligatoirement assurée, dans la qualité nécessaire, de manière efficiente et avantageuse.
+
+<sup>4</sup> Les conventions de qualité sont soumises à l’approbation du Conseil fédéral.
+
+<sup>5</sup> Si les fédérations des fournisseurs de prestations et des assureurs ne peuvent s’entendre sur une convention de qualité, le Conseil fédéral fixe les règles pour les domaines prévus à l’al. 2, let. a à e et g.
+
+<sup>6</sup> Les fournisseurs de prestations sont tenus de respecter les règles de développement de la qualité fixées par convention.
+
+<sup>7</sup> Le respect des règles du développement de la qualité est une des conditions pour pratiquer à la charge de l’assurance obligatoire des soins.
+
+###### Art. 58b[^153] Commission fédérale pour la qualité
+
+<sup>1</sup> Afin de réaliser ses objectifs en matière de développement de la qualité, le Conseil fédéral institue une commission (Commission fédérale pour la qualité) et en nomme les membres.
+
+<sup>2</sup> Il veille à une représentation équitable des cantons, des fournisseurs de prestations, des assureurs, des assurés, des associations de patients et des spécialistes.
+
+<sup>3</sup> La Commission fédérale pour la qualité édicte un règlement interne. Elle y règle notamment son organisation et sa procédure de décision. Le règlement interne est soumis à l’approbation du département.
+
+<sup>4</sup> La Commission fédérale pour la qualité édicte un règlement relatif à l’utilisation des fonds. Elle y règle notamment le calcul des indemnités et des aides financières. Ce règlement est soumis à l’approbation du département.
+
+<sup>5</sup> La Commission fédérale pour la qualité publie ses décisions sous une forme appropriée.
+
+###### Art. 58c[^154] Tâches et compétences de la Commission fédérale pour la qualité
 
 <sup>1</sup>
 
-Les fournisseurs de prestations qui ne respectent pas les exigences relatives au caractère économique et à la garantie de la qualité des prestations qui sont prévues dans la loi (art. 56 et 58) ou dans un contrat font l’objet de sanctions. Celles-ci sont:
+La Commission fédérale pour la qualité a les tâches et les compétences suivantes:
+
+- a. elle conseille le Conseil fédéral, les cantons, les fournisseurs de prestations et les assureurs sur la coordination des mesures de développement de la qualité;
+- b. elle charge des tiers d’élaborer de nouveaux indicateurs de qualité et de développer les indicateurs existants; elle émet des recommandations aux autorités sur les indicateurs à utiliser;
+- c. elle examine les rapports visés à l’art. 58*a*, al. 2, let. g, établis par les fédérations des fournisseurs de prestations et des assureurs, et soumet à ces fédérations des recommandations en matière de développement de la qualité;
+- d. elle conseille le Conseil fédéral lors de la détermination des mesures que celui-ci prévoit sur la base des art. 58*a* et 58*h*;
+- e. elle charge des tiers de procéder à des études et à des examens systématiques;
+- f. elle charge des tiers de réaliser des programmes nationaux de développement de la qualité, de garantir l’identification et l’analyse des risques pour la sécurité des patients, de prendre des mesures de réduction de ces risques et d’assurer le développement de méthodes visant à promouvoir la sécurité des patients; elle s’adresse notamment aux organisations qui disposent de l’expérience requise dans ces domaines ainsi que dans l’application des connaissances en collaboration avec les spécialistes compétents;
+- g. elle peut soutenir des projets nationaux ou régionaux de développement de la qualité;
+- h. elle soumet aux autorités compétentes et aux fédérations des fournisseurs de prestations et des assureurs des recommandations relatives à la mesure de la qualité et aux prescriptions générales en matière de qualité, en particulier à la qualité de l’indication, ainsi qu’aux mesures à prendre dans des cas particuliers.
+
+<sup>2</sup> Sur proposition de la Commission fédérale pour la qualité, le Conseil fédéral fixe chaque année les objectifs assignés à celle-ci et la manière de contrôler leur réalisation.
+
+<sup>3</sup> Les cantons, les fournisseurs de prestations et les assureurs sont tenus de communiquer aux tiers mandatés par la Commission fédérale pour la qualité les données dont ces derniers ont besoin pour remplir les tâches visées à l’al. 1, let. e et f.
+
+<sup>4</sup> Les tiers garantissent l’anonymat des patients.
+
+<sup>5</sup> Le Conseil fédéral règle les modalités de la collecte, du traitement et de la transmission des données prévues aux al. 3 et 4.
+
+###### Art. 58d[^155] Indemnités
+
+<sup>1</sup> Dans les limites des crédits autorisés, la Confédération indemnise pour leurs prestations les tiers auxquels a été confiée une des tâches visées à l’art. 58*c*, al. 1, let b, e ou f.
+
+<sup>2</sup> Les indemnités sont octroyées sur demande par la Commission fédérale pour la qualité sous forme de subventions globales en vertu de contrats de prestations.
+
+<sup>3</sup> Le Conseil fédéral définit les exigences et la procédure applicables à l’octroi des indemnités.
+
+###### Art. 58e[^156] Aides financières
+
+<sup>1</sup> Dans les limites des crédits autorisés, la Confédération peut soutenir des projets nationaux ou régionaux de développement de la qualité au moyen d’aides financières.
+
+<sup>2</sup> Les aides financières sont octroyées sur demande par la Commission fédérale pour la qualité en vertu de contrats de prestations. Elles couvrent au maximum 50 % des coûts.
+
+<sup>3</sup> Le Conseil fédéral définit les exigences et la procédure applicables à l’octroi d’aides financières.
+
+###### Art. 58f[^157] Financement des tâches et du fonctionnement de la Commission fédérale pour la qualité
+
+<sup>1</sup> Le financement des coûts de la Commission fédérale pour la qualité pour son fonctionnement, pour l’accomplissement de ses tâches visées à l’art. 58*c*, al. 1, pour les indemnités au sens de l’art. 58*d* et pour les aides financières au sens de l’art. 58*e* est assuré à raison d’un tiers chacun par la Confédération, par les cantons et par les assureurs.
+
+<sup>2</sup> Les dépenses annuelles maximales pour le financement des coûts résultent de la multiplication du nombre d’adultes au sens de l’art. 16*a*, al. 4, par 0,07 % de la prime moyenne annuelle de l’assurance obligatoire des soins des assurés visés à l’art. 16*a*, al. 3, pour la franchise déterminée par le Conseil fédéral conformément à l’art. 64, al. 3, et la couverture accidents.
+
+<sup>3</sup> Pour la part de la Confédération, les crédits nécessaires sont inscrits au budget.
+
+<sup>4</sup> La part des cantons est calculée sur la base de leur population résidente.
+
+<sup>5</sup> La part des assureurs est calculée sur la base du nombre de leurs assurés soumis à l’assurance obligatoire des soins.
+
+<sup>6</sup> Le Conseil fédéral définit, dans le cadre de la fixation des objectifs visés à l’art. 58, la contribution annuelle de la Confédération, des cantons et des assureurs, compte tenu du montant maximal prévu à l’al. 2 et de la répartition des coûts prévue à l’al. 1.
+
+<sup>7</sup> L’office encaisse les contributions des cantons et des assureurs et perçoit des intérêts moratoires en cas de retard de paiement.
+
+<sup>8</sup> Le Conseil fédéral règle les détails du versement et de la gestion des contributions financières.
+
+###### Art. 58g[^158] Crédit global
+
+L’Assemblée fédérale décide, sous la forme d’un crédit global pluriannuel, du montant maximal que la Commission fédérale pour la qualité peut octroyer sous forme d’indemnités au sens de l’art. 58*d* et d’aides financières au sens de l’art. 58*e*.
+
+###### Art. 58h[^159] Mesures définies par le Conseil fédéral pour développer la qualité et garantir ou rétablir l’adéquation des prestations
+
+<sup>1</sup>
+
+Le Conseil fédéral définit des mesures de développement de la qualité, ainsi que des mesures visant à garantir ou à rétablir l’adéquation des prestations. Il peut en particulier prévoir que:
+
+- a. l’accord du médecin-conseil est nécessaire avant l’exécution de certaines mesures diagnostiques ou thérapeutiques, notamment celles qui sont particulièrement coûteuses;
+- b. des mesures diagnostiques ou thérapeutiques particulièrement coûteuses ou difficiles ne seront prises en charge par l’assurance obligatoire des soins que lorsqu’elles sont pratiquées par des fournisseurs de prestations qualifiés en la matière.
+
+<sup>2</sup> Il peut désigner de manière plus détaillée les fournisseurs de prestations visés à l’al. 1, let. b.
+
+###### Art. 59[^160] Manquements aux exigences relatives au caractère économique et au développement de la qualité des prestations[^161]
+
+<sup>1</sup>
+
+Les fournisseurs de prestations qui ne respectent pas les exigences relatives au caractère économique et à la garantie de la qualité des prestations qui sont prévues dans la loi (art. 56, 58*a* et 58*h*) ou dans une convention font l’objet de sanctions. Celles-ci comprennent, en plus des sanctions prévues par les conventions de qualité:[^162]
 
 - a. l’avertissement;
 - b. la restitution de tout ou partie des honoraires touchés pour des prestations fournies de manière inappropriée;
@@ -825,16 +928,18 @@ Les fournisseurs de prestations qui ne respectent pas les exigences relatives au
 
 <sup>3</sup>
 
-Constituent notamment des manquements aux exigences légales ou contractuelles visées à l’al. 1:
+Constituent notamment des manquements aux exigences légales ou conventionnelles visées à l’al. 1:[^163]
 
 - a. le non-respect du caractère économique des prestations au sens de l’art. 56, al. 1;
 - b. l’inexécution ou la mauvaise exécution du devoir d’information au sens de l’art. 57, al. 6;
-- c. l’obstruction aux mesures de garantie de la qualité prévues à l’art. 58;
+- c.[^164] le non-respect des mesures prévues aux art. 58*a* et 58*h*;
 - d. le non-respect de la protection tarifaire visée à l’art. 44;
 - e. la non-répercussion d’avantages au sens de l’art. 56, al. 3;
 - f. la manipulation frauduleuse de décomptes ou la production d’attestations contraires à la vérité.
 
-###### Art. 59a[^151] Données des fournisseurs de prestations
+<sup>4</sup> Les ressources financières provenant des amendes et des sanctions sont utilisées par le Conseil fédéral pour financer des mesures destinées à garantir la qualité au sens de la présente loi.[^165]
+
+###### Art. 59a[^166] Données des fournisseurs de prestations
 
 <sup>1</sup>
 
@@ -857,7 +962,7 @@ Les fournisseurs de prestations doivent communiquer aux autorités fédérales c
 
 ### Section 1 ...
 
-###### Art. 60[^152]
+###### Art. 60[^167]
 
 ### Section 2 Primes des assurés
 
@@ -865,19 +970,19 @@ Les fournisseurs de prestations doivent communiquer aux autorités fédérales c
 
 <sup>1</sup> L’assureur fixe le montant des primes à payer par ses assurés. Sauf disposition contraire de la présente loi, l’assureur prélève des primes égales auprès de ses assurés.
 
-<sup>2</sup> L’assureur échelonne les montants des primes selon les différences des coûts cantonaux. Des exceptions sont possibles pour les effectifs très peu importants. Le lieu de résidence de l’assuré est déterminant.[^153]
+<sup>2</sup> L’assureur échelonne les montants des primes selon les différences des coûts cantonaux. Des exceptions sont possibles pour les effectifs très peu importants. Le lieu de résidence de l’assuré est déterminant.[^168]
 
-<sup>2bis</sup> L’assureur peut échelonner les primes selon les régions. Le département délimite uniformément les régions ainsi que les différences maximales admissibles de primes fondées sur les différences de coûts entre les régions.[^154]
+<sup>2bis</sup> L’assureur peut échelonner les primes selon les régions. Le département délimite uniformément les régions ainsi que les différences maximales admissibles de primes fondées sur les différences de coûts entre les régions.[^169]
 
-<sup>3</sup> Pour les enfants et les jeunes adultes, l’assureur fixe une prime plus basse que celle des autres assurés; la prime des enfants doit être inférieure à celle des jeunes adultes.[^155]
+<sup>3</sup> Pour les enfants et les jeunes adultes, l’assureur fixe une prime plus basse que celle des autres assurés; la prime des enfants doit être inférieure à celle des jeunes adultes.[^170]
 
-<sup>3bis</sup> Le Conseil fédéral peut fixer les réductions de primes visées à l’al. 3.[^156]
+<sup>3bis</sup> Le Conseil fédéral peut fixer les réductions de primes visées à l’al. 3.[^171]
 
-<sup>4</sup> Pour les assurés résidant dans un État membre de l’Union européenne, en Islande ou en Norvège, les primes sont calculées en fonction de l’État de résidence. Le Conseil fédéral édicte les dispositions sur la fixation et l’encaissement des primes de ces assurés.[^157]
+<sup>4</sup> Pour les assurés résidant dans un État membre de l’Union européenne, en Islande ou en Norvège, les primes sont calculées en fonction de l’État de résidence. Le Conseil fédéral édicte les dispositions sur la fixation et l’encaissement des primes de ces assurés.[^172]
 
-<sup>5</sup> ...[^158]
+<sup>5</sup> ...[^173]
 
-###### Art. 61a[^159] Prélèvement des primes des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège
+###### Art. 61a[^174] Prélèvement des primes des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège
 
 Les primes des membres de la famille d’une personne qui est assurée parce qu’elle exerce une activité lucrative en Suisse, parce qu’elle touche une rente suisse ou parce qu’elle perçoit une prestation de l’assurance-chômage suisse sont prélevées auprès de ladite personne.
 
@@ -892,13 +997,13 @@ Le Conseil fédéral peut autoriser la pratique d’autres formes d’assurance,
 - a. l’assuré qui consent à une participation aux coûts plus élevée que celle qui est prévue à l’art. 64 bénéficie en contrepartie d’une réduction de prime;
 - b. le montant de la prime de l’assuré dépend de la question de savoir si, pendant une certaine période, il a bénéficié ou non de prestations.
 
-<sup>2bis</sup> La participation aux coûts, de même que la perte de la réduction de prime selon les autres formes d’assurance désignées à l’al. 2 ne peuvent être assurées ni par une caisse-maladie ni par une institution d’assurance privée. Il est également interdit aux associations, aux fondations ou à d’autres institutions de prévoir la prise en charge des coûts découlant de ces formes d’assurance. Les dispositions de droit public de la Confédération et des cantons sont réservées.[^160]
+<sup>2bis</sup> La participation aux coûts, de même que la perte de la réduction de prime selon les autres formes d’assurance désignées à l’al. 2 ne peuvent être assurées ni par une caisse-maladie ni par une institution d’assurance privée. Il est également interdit aux associations, aux fondations ou à d’autres institutions de prévoir la prise en charge des coûts découlant de ces formes d’assurance. Les dispositions de droit public de la Confédération et des cantons sont réservées.[^175]
 
-<sup>3</sup> Le Conseil fédéral règle en détail les formes particulières d’assurance. Il fixe, notamment en se fondant sur les besoins de l’assurance, les limites maximales des réductions de primes et les limites minimales des suppléments de primes. La compensation des risques selon les art. 16 à 17*a* reste dans tous les cas réservée.[^161]
+<sup>3</sup> Le Conseil fédéral règle en détail les formes particulières d’assurance. Il fixe, notamment en se fondant sur les besoins de l’assurance, les limites maximales des réductions de primes et les limites minimales des suppléments de primes. La compensation des risques selon les art. 16 à 17*a* reste dans tous les cas réservée.[^176]
 
 ###### Art. 63 Indemnisation de tiers
 
-<sup>1</sup> Si une association d’employeurs, une association de travailleurs ou une autorité d’assistance se charge de tâches d’exécution de l’assurance-maladie, l’assureur les indemnise de façon appropriée. En dérogation à l’art. 28, al. 1, LPGA[^162], cette règle est aussi applicable lorsqu’un employeur se charge de ces tâches.[^163]
+<sup>1</sup> Si une association d’employeurs, une association de travailleurs ou une autorité d’assistance se charge de tâches d’exécution de l’assurance-maladie, l’assureur les indemnise de façon appropriée. En dérogation à l’art. 28, al. 1, LPGA[^177], cette règle est aussi applicable lorsqu’un employeur se charge de ces tâches.[^178]
 
 <sup>2</sup> Le Conseil fédéral fixe les limites maximales des indemnités.
 
@@ -928,20 +1033,20 @@ Le Conseil fédéral peut:
 - a. prévoir une participation aux coûts plus élevée pour certaines prestations;
 - b. réduire ou supprimer la participation aux coûts des traitements de longue durée et du traitement de maladies graves;
 - c. supprimer la participation aux coûts pour une assurance impliquant un choix limité d’après l’art. 41, al. 4, lorsque cette participation se révèle inappropriée;
-- d.[^164] supprimer la franchise pour certaines mesures de prévention exécutées dans le cadre de programmes organisés au niveau national ou cantonal
+- d.[^179] supprimer la franchise pour certaines mesures de prévention exécutées dans le cadre de programmes organisés au niveau national ou cantonal
 
 <sup>7</sup>
 
 L’assureur ne peut prélever aucune participation aux coûts des prestations suivantes:
 
 - a. prestations visées à l’art. 29, al. 2;
-- b. prestations visées aux art. 25 et 25*a* qui sont fournies à partir de la 13<sup>e</sup> semaine de grossesse, pendant l’accouchement, et jusqu’à huit semaines après l’accouchement.[^165]
+- b. prestations visées aux art. 25 et 25*a* qui sont fournies à partir de la 13<sup>e</sup> semaine de grossesse, pendant l’accouchement, et jusqu’à huit semaines après l’accouchement.[^180]
 
-<sup>8</sup> La participation aux coûts ne peut être assurée ni par une caisse-maladie, ni par une institution d’assurance privée. Il est également interdit aux associations, aux fondations ou à d’autres institutions de prévoir la prise en charge de ces coûts. Les dispositions de droit public de la Confédération et des cantons sont réservées.[^166]
+<sup>8</sup> La participation aux coûts ne peut être assurée ni par une caisse-maladie, ni par une institution d’assurance privée. Il est également interdit aux associations, aux fondations ou à d’autres institutions de prévoir la prise en charge de ces coûts. Les dispositions de droit public de la Confédération et des cantons sont réservées.[^181]
 
-### Section 3a[^167] Non-paiement des primes et des participations aux coûts
+### Section 3a[^182] Non-paiement des primes et des participations aux coûts
 
-###### Art. 64a[^168]
+###### Art. 64a[^183]
 
 <sup>1</sup> Lorsque l’assuré n’a pas payé des primes ou des participations aux coûts échues, l’assureur lui envoie une sommation, précédée d’au moins un rappel écrit; il lui impartit un délai de 30 jours et l’informe des conséquences d’un retard de paiement (al. 2).
 
@@ -949,7 +1054,7 @@ L’assureur ne peut prélever aucune participation aux coûts des prestations s
 
 <sup>3</sup> L’assureur annonce à l’autorité cantonale compétente les débiteurs concernés et, pour chacun, le montant total des créances relevant de l’assurance obligatoire des soins (primes et participations aux coûts arriérées, intérêts moratoires et frais de poursuite) pour lesquelles un acte de défaut de biens ou un titre équivalent a été délivré durant la période considérée. Il demande à l’organe de contrôle désigné par le canton d’attester l’exactitude des données communiquées et transmet cette attestation au canton.
 
-<sup>4</sup> Le canton prend en charge 85 % des créances ayant fait l’objet de l’annonce prévue à l’al. 3.[^169]
+<sup>4</sup> Le canton prend en charge 85 % des créances ayant fait l’objet de l’annonce prévue à l’al. 3.[^184]
 
 <sup>5</sup> L’assureur conserve les actes de défaut de biens et les titres équivalents jusqu’au paiement intégral des créances arriérées. Dès que l’assuré a payé tout ou partie de sa dette à l’assureur, celui-ci rétrocède au canton 50 % du montant versé par l’assuré.
 
@@ -959,29 +1064,29 @@ L’assureur ne peut prélever aucune participation aux coûts des prestations s
 
 <sup>8</sup> Le Conseil fédéral règle les tâches de l’organe de révision et désigne les titres jugés équivalents à un acte de défaut de biens. Il règle également les modalités de la procédure de sommation et de poursuite ainsi que les modalités de transmission des données des assureurs aux cantons et des versements des cantons aux assureurs.
 
-<sup>9</sup> Le Conseil fédéral édicte des dispositions sur le non-paiement des primes et des participations aux coûts des personnes tenues de s'assurer qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège. Si le droit de l’État concerné permet à l’assureur de recouvrer les primes et participations aux coûts impayées, le Conseil fédéral peut obliger les cantons à prendre en charge 85 % des créances ayant fait l’objet de l’annonce visée à l’al. 3. Si le droit de l’État concerné ne le permet pas, le Conseil fédéral peut accorder aux assureurs le droit de suspendre la prise en charge des coûts des prestations.[^170]
+<sup>9</sup> Le Conseil fédéral édicte des dispositions sur le non-paiement des primes et des participations aux coûts des personnes tenues de s'assurer qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège. Si le droit de l’État concerné permet à l’assureur de recouvrer les primes et participations aux coûts impayées, le Conseil fédéral peut obliger les cantons à prendre en charge 85 % des créances ayant fait l’objet de l’annonce visée à l’al. 3. Si le droit de l’État concerné ne le permet pas, le Conseil fédéral peut accorder aux assureurs le droit de suspendre la prise en charge des coûts des prestations.[^185]
 
 ### Section 4 Réduction des primes par les subsides des pouvoirs publics
 
-###### Art. 65[^171] Réduction des primes par les cantons
+###### Art. 65[^186] Réduction des primes par les cantons
 
-<sup>1</sup> Les cantons accordent une réduction de primes aux assurés de condition économique modeste. Ils versent directement le montant correspondant aux assureurs concernés. Le Conseil fédéral peut faire bénéficier de cette réduction les personnes tenues de s’assurer qui n’ont pas de domicile en Suisse mais qui y séjournent de façon prolongée.[^172]
+<sup>1</sup> Les cantons accordent une réduction de primes aux assurés de condition économique modeste. Ils versent directement le montant correspondant aux assureurs concernés. Le Conseil fédéral peut faire bénéficier de cette réduction les personnes tenues de s’assurer qui n’ont pas de domicile en Suisse mais qui y séjournent de façon prolongée.[^187]
 
-<sup>1bis</sup> Pour les bas et moyens revenus, les cantons réduisent de 80 % au moins les primes des enfants et de 50 % au moins celles des jeunes adultes en formation.[^173]
+<sup>1bis</sup> Pour les bas et moyens revenus, les cantons réduisent de 80 % au moins les primes des enfants et de 50 % au moins celles des jeunes adultes en formation.[^188]
 
-<sup>2</sup> L’échange des données entre les cantons et les assureurs se déroule selon une procédure uniforme. Le Conseil fédéral règle les modalités après avoir entendu les cantons et les assureurs.[^174]
+<sup>2</sup> L’échange des données entre les cantons et les assureurs se déroule selon une procédure uniforme. Le Conseil fédéral règle les modalités après avoir entendu les cantons et les assureurs.[^189]
 
 <sup>3</sup> Les cantons veillent, lors de l’examen des conditions d’octroi, à ce que les circonstances économiques et familiales les plus récentes soient prises en considération, notamment à la demande de l’assuré. Après avoir déterminé le cercle des ayants droit, les cantons veillent également à ce que les montants versés au titre de la réduction des primes le soient de manière à ce que les ayants droit n’aient pas à satisfaire à l’avance à leur obligation de payer les primes.
 
 <sup>4</sup> Les cantons informent régulièrement les assurés de leur droit à la réduction des primes.
 
-<sup>4bis</sup> Le canton communique à l’assureur les données concernant les bénéficiaires du droit à la réduction des primes et le montant de la réduction suffisamment tôt pour que celui-ci puisse en tenir compte lors de la facturation des primes. L’assureur informe le bénéficiaire du montant effectif de la réduction des primes au plus tard lors de la facturation suivante.[^175]
+<sup>4bis</sup> Le canton communique à l’assureur les données concernant les bénéficiaires du droit à la réduction des primes et le montant de la réduction suffisamment tôt pour que celui-ci puisse en tenir compte lors de la facturation des primes. L’assureur informe le bénéficiaire du montant effectif de la réduction des primes au plus tard lors de la facturation suivante.[^190]
 
-<sup>5</sup> Les assureurs sont tenus à une collaboration qui s’étend au-delà de l’assistance administrative prévue à l’art. 82.[^176]
+<sup>5</sup> Les assureurs sont tenus à une collaboration qui s’étend au-delà de l’assistance administrative prévue à l’art. 82.[^191]
 
-<sup>6</sup> Les cantons transmettent à la Confédération des données anonymes relatives aux assurés bénéficiaires, afin que celle-ci puisse examiner si les buts de politique sociale et familiale ont été atteints. Le Conseil fédéral édicte les dispositions d’exécution.[^177]
+<sup>6</sup> Les cantons transmettent à la Confédération des données anonymes relatives aux assurés bénéficiaires, afin que celle-ci puisse examiner si les buts de politique sociale et familiale ont été atteints. Le Conseil fédéral édicte les dispositions d’exécution.[^192]
 
-###### Art. 65a[^178] Réduction des primes par les cantons en faveur des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège
+###### Art. 65a[^193] Réduction des primes par les cantons en faveur des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège
 
 Les cantons accordent une réduction des primes aux assurés de condition économique modeste désignées ci-après qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège, soit:
 
@@ -989,7 +1094,7 @@ Les cantons accordent une réduction des primes aux assurés de condition écono
 - b. aux membres de la famille des personnes titulaires d’une autorisation d’établissement, d’une autorisation de séjour ou d’une autorisation de séjour de courte durée en Suisse;
 - c. aux personnes qui perçoivent une prestation de l’assurance-chômage suisse et aux membres de leur famille.
 
-###### Art. 66[^179] Subsides de la Confédération
+###### Art. 66[^194] Subsides de la Confédération
 
 <sup>1</sup> La Confédération accorde aux cantons des subsides annuels destinés à réduire les primes au sens des art. 65 et 65*a*.
 
@@ -997,9 +1102,9 @@ Les cantons accordent une réduction des primes aux assurés de condition écono
 
 <sup>3</sup> Le Conseil fédéral fixe la part des subsides fédéraux qui revient à chaque canton d’après sa population résidente et le nombre des assurés visés à l’art. 65*a*, let. a.
 
-###### Art. 66a[^180] Réduction des primes par la Confédération en faveur des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège[^181]
+###### Art. 66a[^195] Réduction des primes par la Confédération en faveur des assurés qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège[^196]
 
-<sup>1</sup> La Confédération accorde une réduction des primes aux assurés de condition économique modeste qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège et qui touchent une rente suisse ainsi qu’aux membres de leur famille.[^182]
+<sup>1</sup> La Confédération accorde une réduction des primes aux assurés de condition économique modeste qui résident dans un État membre de l’Union européenne, en Islande ou en Norvège et qui touchent une rente suisse ainsi qu’aux membres de leur famille.[^197]
 
 <sup>2</sup> La Confédération assume le financement des subsides destinés à la réduction des primes des assurés visés à l’al. 1.
 
@@ -1009,7 +1114,7 @@ Les cantons accordent une réduction des primes aux assurés de condition écono
 
 ###### Art. 67 Adhésion
 
-<sup>1</sup> Toute personne qui est domiciliée en Suisse ou y exerce une activité lucrative et qui est âgée de quinze ans au moins mais n’a pas atteint l’âge de 65 ans peut conclure une assurance d’indemnités journalières avec un assureur au sens des art. 2, al. 1, ou 3, LSAMal[^183].[^184]
+<sup>1</sup> Toute personne qui est domiciliée en Suisse ou y exerce une activité lucrative et qui est âgée de quinze ans au moins mais n’a pas atteint l’âge de 65 ans peut conclure une assurance d’indemnités journalières avec un assureur au sens des art. 2, al. 1, ou 3, LSAMal[^198].[^199]
 
 <sup>2</sup> Elle peut, à cet effet, choisir un autre assureur que celui de l’assurance obligatoire des soins.
 
@@ -1021,7 +1126,7 @@ L’assurance d’indemnités journalières peut être conclue sous la forme d�
 - b. organisations d’employeurs ou des associations professionnelles, pour leurs membres et les travailleurs de leurs membres;
 - c. organisations de travailleurs, pour leurs membres.
 
-###### Art. 68[^185]
+###### Art. 68[^200]
 
 ###### Art. 69 Réserve d’assurance
 
@@ -1059,21 +1164,21 @@ Le nouvel assureur n’a pas le droit d’instituer de nouvelles réserves si l�
 
 <sup>1</sup> L’assureur convient avec le preneur d’assurance du montant des indemnités journalières assurées. Ils peuvent limiter la couverture aux risques de la maladie et de la maternité.
 
-<sup>1bis</sup> Les prestations prises en charge sont rattachées à la période d’incapacité de travail.[^186]
+<sup>1bis</sup> Les prestations prises en charge sont rattachées à la période d’incapacité de travail.[^201]
 
-<sup>2</sup> Le droit aux indemnités journalières prend naissance lorsque l’assuré a une capacité de travail réduite au moins de moitié (art. 6 LPGA[^187]).[^188] À défaut d’accord contraire, le droit prend naissance le troisième jour qui suit le début de la maladie. Le versement des prestations peut être différé moyennant une réduction correspondante du montant de la prime. Lorsque la naissance du droit à l’indemnité journalière est subordonnée à un délai d’attente convenu entre les parties, durant lequel l’employeur est tenu de verser le salaire, ce délai peut être déduit de la durée minimale du versement de l’indemnité journalière.
+<sup>2</sup> Le droit aux indemnités journalières prend naissance lorsque l’assuré a une capacité de travail réduite au moins de moitié (art. 6 LPGA[^202]).[^203] À défaut d’accord contraire, le droit prend naissance le troisième jour qui suit le début de la maladie. Le versement des prestations peut être différé moyennant une réduction correspondante du montant de la prime. Lorsque la naissance du droit à l’indemnité journalière est subordonnée à un délai d’attente convenu entre les parties, durant lequel l’employeur est tenu de verser le salaire, ce délai peut être déduit de la durée minimale du versement de l’indemnité journalière.
 
-<sup>3</sup> Les indemnités journalières doivent être versées, pour une ou plusieurs maladies, durant au moins 720 jours dans une période de 900 jours. L’art. 67 LPGA n’est pas applicable.[^189]
+<sup>3</sup> Les indemnités journalières doivent être versées, pour une ou plusieurs maladies, durant au moins 720 jours dans une période de 900 jours. L’art. 67 LPGA n’est pas applicable.[^204]
 
 <sup>4</sup> En cas d’incapacité partielle de travail, une indemnité journalière réduite en conséquence est versée pendant la durée prévue à l’al. 3. La couverture d’assurance est maintenue pour la capacité de travail résiduelle.
 
-<sup>5</sup> Lorsque les indemnités journalières sont réduites par suite d’une surindemnisation au sens de l’art. 78 de la présente loi et de l’art. 69 LPGA, la personne atteinte d’une incapacité de travail a droit à l’équivalent de 720 indemnités journalières complètes.[^190] Les délais relatifs à l’octroi des indemnités journalières sont prolongés en fonction de la réduction.
+<sup>5</sup> Lorsque les indemnités journalières sont réduites par suite d’une surindemnisation au sens de l’art. 78 de la présente loi et de l’art. 69 LPGA, la personne atteinte d’une incapacité de travail a droit à l’équivalent de 720 indemnités journalières complètes.[^205] Les délais relatifs à l’octroi des indemnités journalières sont prolongés en fonction de la réduction.
 
-<sup>6</sup> L’art. 19, al. 2, LPGA n’est applicable que lorsque l’employeur a participé au financement de l’assurance d’indemnités journalières. Sont réservés d’autres arrangements contractuels.[^191]
+<sup>6</sup> L’art. 19, al. 2, LPGA n’est applicable que lorsque l’employeur a participé au financement de l’assurance d’indemnités journalières. Sont réservés d’autres arrangements contractuels.[^206]
 
 ###### Art. 73 Coordination avec l’assurance-chômage
 
-<sup>1</sup> Les chômeurs atteints d’une incapacité de travail (art. 6 LPGA[^192]) supérieure à 50 % reçoivent des indemnités journalières entières et ceux qui sont atteints d’une incapacité de travail de plus de 25 %, mais de 50 % au maximum, des demi-indemnités journalières lorsqu’en vertu de leurs conditions d’assurance ou d’arrangements contractuels les assureurs versent, en principe, des prestations pour un même taux d’incapacité de travail.[^193]
+<sup>1</sup> Les chômeurs atteints d’une incapacité de travail (art. 6 LPGA[^207]) supérieure à 50 % reçoivent des indemnités journalières entières et ceux qui sont atteints d’une incapacité de travail de plus de 25 %, mais de 50 % au maximum, des demi-indemnités journalières lorsqu’en vertu de leurs conditions d’assurance ou d’arrangements contractuels les assureurs versent, en principe, des prestations pour un même taux d’incapacité de travail.[^208]
 
 <sup>2</sup> Les chômeurs assurés peuvent prétendre, moyennant une adaptation équitable des primes, à la transformation de leur ancienne assurance en une assurance dont les prestations sont versées dès le 31<sup>e</sup> jour, sous garantie du montant des anciennes indemnités journalières et sans prendre en considération l’état de santé au moment de la transformation.
 
@@ -1083,7 +1188,7 @@ Le nouvel assureur n’a pas le droit d’instituer de nouvelles réserves si l�
 
 <sup>2</sup> Les indemnités journalières doivent être versées pendant 16 semaines, dont au moins 8 après l’accouchement. Elles ne peuvent être imputées sur la durée prévue à l’art. 72, al. 3, et doivent être allouées même si cette durée est expirée.
 
-###### Art. 75[^194]
+###### Art. 75[^209]
 
 ###### Art. 76 Primes des assurés
 
@@ -1093,7 +1198,7 @@ Le nouvel assureur n’a pas le droit d’instituer de nouvelles réserves si l�
 
 <sup>3</sup> L’assureur peut échelonner les primes d’après l’âge d’entrée et selon les régions.
 
-<sup>4</sup> L’art. 61, al. 2 et 4,[^195] est applicable par analogie.
+<sup>4</sup> L’art. 61, al. 2 et 4,[^210] est applicable par analogie.
 
 <sup>5</sup> Le Conseil fédéral peut édicter des dispositions plus détaillées sur la réduction des primes au sens de l’al. 2 et leur échelonnement au sens de l’al. 3.
 
@@ -1101,7 +1206,7 @@ Le nouvel assureur n’a pas le droit d’instituer de nouvelles réserves si l�
 
 Dans l’assurance collective, les assureurs peuvent prévoir des primes qui diffèrent de celles de l’assurance individuelle. Leurs montants doivent être fixés de manière à ce que l’assurance collective soit au moins autonome.
 
-# Titre 4[^196] Dispositions particulières sur la coordination, la responsabilité et le recours
+# Titre 4[^211] Dispositions particulières sur la coordination, la responsabilité et le recours
 
 ###### Art. 78 Coordination des prestations
 
@@ -1109,97 +1214,97 @@ Le Conseil fédéral peut régler la coordination des indemnités journalières;
 
 ###### Art. 78a Responsabilité pour dommages
 
-L’institution commune, les assurés et les tiers doivent faire valoir leurs prétentions en réparation au sens de l’art. 78 LPGA[^197] auprès de l’assureur, qui statue sur celles-ci par voie de décision.
+L’institution commune, les assurés et les tiers doivent faire valoir leurs prétentions en réparation au sens de l’art. 78 LPGA[^212] auprès de l’assureur, qui statue sur celles-ci par voie de décision.
 
 ###### Art. 79 Limitation du droit de recours
 
-La limitation du droit de recours visée à l’art. 75, al. 2, LPGA[^198] n’est pas applicable.
+La limitation du droit de recours visée à l’art. 75, al. 2, LPGA[^213] n’est pas applicable.
 
-###### Art. 79a[^199] Droit de recours des cantons
+###### Art. 79a[^214] Droit de recours des cantons
 
 <sup>1</sup>
 
-Le droit de recours visé à l’art. 72 LPGA[^200] s’applique par analogie:
+Le droit de recours visé à l’art. 72 LPGA[^215] s’applique par analogie:
 
 - a. au canton de résidence pour les parts de rémunération que celui-ci a versées en vertu des art. 25*a*, 41 et 49*a*;
 - b. aux cantons pour les parts de rémunération qu’ils ont versées collectivement en vertu de l’art. 49*a*, al. 3<sup>bis</sup>, en relation avec l’art. 41.
 
 <sup>2</sup> L’institution commune fait valoir le droit de recours des cantons visés à l’al. 1, let. b.
 
-# Titre 5 Dispositions particulières sur la procédure et les voies de droit et dispositions pénales[^201]
+# Titre 5 Dispositions particulières sur la procédure et les voies de droit et dispositions pénales[^216]
 
-###### Art. 80 Procédure simplifiée[^202]
+###### Art. 80 Procédure simplifiée[^217]
 
-<sup>1</sup> Les prestations d’assurance sont allouées selon la procédure simplifiée prévue par l’art. 51 LPGA[^203]. En dérogation à l’art. 49, al. 1, LPGA, cette règle s’applique également aux prestations importantes.[^204]
+<sup>1</sup> Les prestations d’assurance sont allouées selon la procédure simplifiée prévue par l’art. 51 LPGA[^218]. En dérogation à l’art. 49, al. 1, LPGA, cette règle s’applique également aux prestations importantes.[^219]
 
-<sup>2</sup> ...[^205]
+<sup>2</sup> ...[^220]
 
 <sup>3</sup> Il ne peut subordonner la communication de sa décision à l’obligation d’épuiser la voie interne de recours qu’il a prévue.
 
-###### Art. 81[^206]
+###### Art. 81[^221]
 
-###### Art. 82[^207] Assistance administrative dans des cas particuliers
+###### Art. 82[^222] Assistance administrative dans des cas particuliers
 
-En dérogation à l’art. 33 LPGA[^208], les assureurs fournissent gratuitement à la demande des autorités compétentes les renseignements et les documents nécessaires à:
+En dérogation à l’art. 33 LPGA[^223], les assureurs fournissent gratuitement à la demande des autorités compétentes les renseignements et les documents nécessaires à:
 
-- a.[^209] l’exercice du droit de recours prévu à l’art. 79*a*;
+- a.[^224] l’exercice du droit de recours prévu à l’art. 79*a*;
 - b. la fixation de la réduction des primes.
 
-###### Art. 82a[^210] Vérification de la répercussion des avantages
+###### Art. 82a[^225] Vérification de la répercussion des avantages
 
 L’office vérifie si les fournisseurs de prestations répercutent les avantages sur le débiteur de la rémunération et sur les assureurs, conformément à l’art. 56, al. 3, let. b, ou s’ils les utilisent pour améliorer la qualité du traitement, compte tenu de l’art. 56, al. 3bis. Il est autorisé à collecter toutes les données nécessaires à cette vérification auprès des assureurs et des prestataires ainsi que de leurs fournis-seurs et à décider la répercussion des avantages.
 
-###### Art. 83[^211] Numéro d’assuré AVS
+###### Art. 83[^226] Numéro d’assuré AVS
 
-Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à utiliser systématiquement le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^212].
+Les organes chargés d’appliquer la présente loi, d’en contrôler ou surveiller l’exécution sont habilités à utiliser systématiquement le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^227].
 
-###### Art. 84[^213] Traitement de données personnelles
+###### Art. 84[^228] Traitement de données personnelles
 
-Les organes chargés d’appliquer la présente loi ou la LSAMal[^214], d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que la présente loi ou la LSAMal leur assignent, notamment pour:[^215]
+Les organes chargés d’appliquer la présente loi ou la LSAMal[^229], d’en contrôler ou surveiller l’exécution sont habilités à traiter et à faire traiter les données personnelles, y compris les données sensibles et les profils de la personnalité, qui leur sont nécessaires pour accomplir les tâches que la présente loi ou la LSAMal leur assignent, notamment pour:[^230]
 
 - a. veiller au respect de l’obligation de s’assurer;
 - b. calculer et percevoir les primes;
 - c. établir le droit aux prestations, les calculer, les allouer et les coordonner avec celles d’autres assurances sociales;
-- d. établir le droit à des réductions de primes au sens de l’art. 65[^216], les calculer et les verser;
+- d. établir le droit à des réductions de primes au sens de l’art. 65[^231], les calculer et les verser;
 - e. faire valoir une prétention récursoire contre le tiers responsable;
 - f. surveiller l’exécution de la présente loi;
 - g. établir des statistiques;
-- [tab] h.[^217] attribuer ou vérifier le numéro d’assuré AVS;
-- i.[^218] calculer la compensation des risques.
+- [tab] h.[^232] attribuer ou vérifier le numéro d’assuré AVS;
+- i.[^233] calculer la compensation des risques.
 
-###### Art. 84a[^219] Communication de données
+###### Art. 84a[^234] Communication de données
 
 <sup>1</sup>
 
-Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou la LSAMal[^220] ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^221]:[^222]
+Dans la mesure où aucun intérêt privé prépondérant ne s’y oppose, les organes chargés d’appliquer la présente loi ou la LSAMal[^235] ou d’en contrôler ou surveiller l’application peuvent communiquer des données, en dérogation à l’art. 33 LPGA[^236]:[^237]
 
-- a.[^223] à d’autres organes chargés d’appliquer la présente loi ou la LSAMal ou d’en contrôler ou surveiller l’exécution, lorsque ces données sont nécessaires à l’accomplissement des tâches que la présente loi ou la LSAMal leur assignent;
+- a.[^238] à d’autres organes chargés d’appliquer la présente loi ou la LSAMal ou d’en contrôler ou surveiller l’exécution, lorsque ces données sont nécessaires à l’accomplissement des tâches que la présente loi ou la LSAMal leur assignent;
 - b. aux organes d’une autre assurance sociale, lorsque, en dérogation à l’art. 32, al. 2, LPGA, l’obligation de les communiquer résulte d’une loi fédérale;
-- [tab] b<sup>bis</sup>.[^224] aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
-- c. aux autorités compétentes en matière d’impôt à la source, conformément aux art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^225] et aux dispositions cantonales correspondantes;
-- d. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^226];
+- [tab] b<sup>bis</sup>.[^239] aux organes d’une autre assurance sociale, en vue d’attribuer ou de vérifier le numéro d’assuré AVS;
+- c. aux autorités compétentes en matière d’impôt à la source, conformément aux art. 88 et 100 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^240] et aux dispositions cantonales correspondantes;
+- d. aux organes de la statistique fédérale, conformément à la loi du 9 octobre 1992 sur la statistique fédérale[^241];
 - e. aux organismes chargés d’établir des statistiques servant à l’exécution de la présente loi, lorsque les données sont nécessaires à l’accomplissement de cette tâche et que l’anonymat des assurés est garanti;
-- f.[^227] aux autorités cantonales compétentes, s’agissant des données visées à l’art. 22*a* qui sont nécessaires à la planification des hôpitaux et des établissements médico-sociaux ainsi qu’à l’examen des tarifs;
+- f.[^242] aux autorités cantonales compétentes, s’agissant des données visées à l’art. 22*a* qui sont nécessaires à la planification des hôpitaux et des établissements médico-sociaux ainsi qu’à l’examen des tarifs;
 - g. aux autorités d’instruction pénale, lorsqu’il s’agit de dénoncer ou de prévenir un crime;
-- [tab] gbis.[^228] au Service de renseignement de la Confédération (SRC) ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^229];
+- [tab] gbis.[^243] au Service de renseignement de la Confédération (SRC) ou aux organes de sûreté des cantons à son intention, lorsqu’il existe une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, de la loi fédérale du 25 septembre 2015 sur le renseignement[^244];
 - h.
   dans des cas d’espèce et sur demande écrite et motivée:
   - 1. aux autorités compétentes en matière d’aide sociale, lorsqu’elles leur sont nécessaires pour fixer ou modifier des prestations, en exiger la restitution ou prévenir des versements indus,
   - 2. aux tribunaux civils, lorsqu’elles leur sont nécessaires pour régler un litige relevant du droit de la famille ou des successions,
   - 3. aux tribunaux pénaux et aux organes d’instruction pénale, lorsqu’elles leur sont nécessaires pour établir les faits en cas de crime ou de délit,
-  - 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^230],
-  - 5.[^231] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^232];
-  - 6.[^233] ...[^234]
+  - 4. aux offices des poursuites, conformément aux art. 91, 163 et 222 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^245],
+  - 5.[^246] aux autorités de protection de l’enfant et de l’adulte visées à l’art. 448, al. 4, CC[^247];
+  - 6.[^248] ...[^249]
 
-<sup>2</sup> *...*[^235]
+<sup>2</sup> *...*[^250]
 
-<sup>3</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^236]
+<sup>3</sup> En dérogation à l’art. 33 LPGA, les données d’intérêt général qui se rapportent à l’application de la présente loi peuvent être publiées. L’anonymat des assurés doit être garanti.[^251]
 
-<sup>4</sup> En dérogation à l’art. 33 LPGA, les assureurs sont habilités à communiquer des données aux autorités d’aide sociale ou aux autorités cantonales compétentes en cas de retard de paiement, lorsque, après une sommation infructueuse, l’assuré ne paie pas les primes ou les participations aux coûts échues.[^237]
+<sup>4</sup> En dérogation à l’art. 33 LPGA, les assureurs sont habilités à communiquer des données aux autorités d’aide sociale ou aux autorités cantonales compétentes en cas de retard de paiement, lorsque, après une sommation infructueuse, l’assuré ne paie pas les primes ou les participations aux coûts échues.[^252]
 
 <sup>5</sup>
 
-Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^238]
+Dans les autres cas, des données peuvent être communiquées à des tiers, en dérogation à l’art. 33 LPGA:[^253]
 
 - a. s’agissant de données non personnelles, lorsqu’un intérêt prépondérant le justifie;
 - b. s’agissant de données personnelles, lorsque la personne concernée y a, en l’espèce, consenti par écrit ou, s’il n’est pas possible d’obtenir son consentement, lorsque les circonstances permettent de présumer qu’il en va de l’intérêt de l’assuré.
@@ -1210,23 +1315,23 @@ Dans les autres cas, des données peuvent être communiquées à des tiers, en d
 
 <sup>8</sup> Les données sont communiquées en principe par écrit et gratuitement. Le Conseil fédéral peut prévoir la perception d’émoluments pour les cas nécessitant des travaux particulièrement importants.
 
-###### Art. 84b[^239] Garantie de la protection des données par les assureurs
+###### Art. 84b[^254] Garantie de la protection des données par les assureurs
 
-Les assureurs prennent les mesures techniques et organisationnelles nécessaires pour garantir la protection des données; ils établissent en particulier les règlements de traitement des données nécessaires conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^240]. Ces règlements sont soumis à l’appréciation du préposé fédéral à la protection des données et à la transparence et sont rendus publics.
+Les assureurs prennent les mesures techniques et organisationnelles nécessaires pour garantir la protection des données; ils établissent en particulier les règlements de traitement des données nécessaires conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^255]. Ces règlements sont soumis à l’appréciation du préposé fédéral à la protection des données et à la transparence et sont rendus publics.
 
-###### Art. 85[^241] Opposition (art. 52 LPGA[^242])
+###### Art. 85[^256] Opposition (art. 52 LPGA[^257])
 
 L’assureur ne peut subordonner la communication de sa décision sur opposition à l’obligation d’épuiser une voie interne de recours.
 
-###### Art. 86[^243] Recours (art. 56 LPGA[^244])
+###### Art. 86[^258] Recours (art. 56 LPGA[^259])
 
 L’assureur ne peut subordonner le droit de l’assuré de s’adresser au tribunal cantonal des assurances à l’obligation d’épuiser une voie interne de recours.
 
-###### Art. 87[^245] Litiges entre assureurs
+###### Art. 87[^260] Litiges entre assureurs
 
 En cas de litige entre assureurs, le tribunal des assurances du canton du siège de l’assureur défendeur est compétent.
 
-###### Art. 88[^246]
+###### Art. 88[^261]
 
 ###### Art. 89 Tribunal arbitral cantonal
 
@@ -1242,55 +1347,55 @@ En cas de litige entre assureurs, le tribunal des assurances du canton du siège
 
 <sup>6</sup> Les jugements contiennent les motifs retenus, l’indication des voies de recours et les noms des membres du tribunal; ils sont communiqués par écrit.
 
-###### Art. 90[^247]
+###### Art. 90[^262]
 
-###### Art. 90a[^248] Tribunal administratif fédéral
+###### Art. 90a[^263] Tribunal administratif fédéral
 
-<sup>1</sup> En dérogation à l’art. 58, al. 2, LPGA[^249], les décisions et les décisions sur opposition de l’institution commune prises en vertu de l’art. 18, al. 2<sup>bis</sup> et 2<sup>ter</sup>, peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. Celui-ci statue également sur les recours contre les décisions de l’institution commune prises en vertu de l’art. 18, al. 2<sup>quinquies</sup>.
+<sup>1</sup> En dérogation à l’art. 58, al. 2, LPGA[^264], les décisions et les décisions sur opposition de l’institution commune prises en vertu de l’art. 18, al. 2<sup>bis</sup> et 2<sup>ter</sup>, peuvent faire l’objet d’un recours devant le Tribunal administratif fédéral. Celui-ci statue également sur les recours contre les décisions de l’institution commune prises en vertu de l’art. 18, al. 2<sup>quinquies</sup>.
 
-<sup>2</sup> Le Tribunal administratif fédéral connaît des recours contre les décisions des gouvernements cantonaux visées à l’art. 53.[^250]
+<sup>2</sup> Le Tribunal administratif fédéral connaît des recours contre les décisions des gouvernements cantonaux visées à l’art. 53.[^265]
 
-###### Art. 91[^251] Tribunal fédéral
+###### Art. 91[^266] Tribunal fédéral
 
-Les jugements rendus par le tribunal cantonal arbitral peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^252].
+Les jugements rendus par le tribunal cantonal arbitral peuvent faire l’objet d’un recours devant le Tribunal fédéral, conformément à la loi du 17 juin 2005 sur le Tribunal fédéral[^267].
 
-###### Art. 92[^253] Délits
+###### Art. 92[^268] Délits
 
 <sup>1</sup>
 
-Est puni d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit passible d’une peine plus lourde prévue par le code pénal[^254], quiconque:
+Est puni d’une peine pécuniaire de 180 jours-amende au plus, à moins qu’il ne s’agisse d’un crime ou d’un délit passible d’une peine plus lourde prévue par le code pénal[^269], quiconque:
 
 - a. se dérobe, partiellement ou totalement, à l’obligation de s’assurer, par des indications fausses ou incomplètes ou de toute autre manière;
 - b. obtient pour lui-même ou pour autrui, sur la base de la présente loi, une prestation qui ne lui revient pas, par des indications fausses ou incomplètes ou de toute autre manière;
-- c.[^255] ...
-- d.[^256] ne répercute pas les avantages au sens de l’art. 56, al. 3.
+- c.[^270] ...
+- d.[^271] ne répercute pas les avantages au sens de l’art. 56, al. 3.
 
-<sup>2</sup> En dérogation à l’art. 79, al. 2, LPGA[^257], l’office poursuit et juge les infractions à l’art. 56, al. 3, let. b en relation avec l’art. 92, al. 1, let. d.[^258]
+<sup>2</sup> En dérogation à l’art. 79, al. 2, LPGA[^272], l’office poursuit et juge les infractions à l’art. 56, al. 3, let. b en relation avec l’art. 92, al. 1, let. d.[^273]
 
-###### Art. 93[^259]
+###### Art. 93[^274]
 
-###### Art. 93a[^260]
+###### Art. 93a[^275]
 
-###### Art. 94[^261]
+###### Art. 94[^276]
 
-###### Art. 95[^262]
+###### Art. 95[^277]
 
-# Titre 6[^263] Relation avec le droit européen
+# Titre 6[^278] Relation avec le droit européen
 
-###### Art. 95a[^264]
+###### Art. 95a[^279]
 
 <sup>1</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou de l’un ou de plusieurs États membres de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États membres de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État membre de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, sont applicables aux prestations comprises dans le champ d’application de la présente loi les actes suivants dans leur version qui lie la Suisse en vertu de l’annexe II, section A de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (ALCP)[^265]:
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse ou de l’un ou de plusieurs États membres de l’Union européenne et qui sont des ressortissants suisses ou des ressortissants de l’un des États membres de l’Union européenne, pour les réfugiés ou les apatrides qui résident en Suisse ou dans un État membre de l’Union européenne, ainsi que pour les membres de la famille et les survivants de ces personnes, sont applicables aux prestations comprises dans le champ d’application de la présente loi les actes suivants dans leur version qui lie la Suisse en vertu de l’annexe II, section A de l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes (ALCP)[^280]:
 
-- a. règlement (CE) n<sup>o</sup>883/2004[^266];
-- b. règlement (CE) n<sup>o</sup> 987/2009[^267];
-- c. règlement (CEE) n<sup>o</sup> 1408/71[^268];
-- d. règlement (CEE) n<sup>o</sup> 574/72[^269].
+- a. règlement (CE) n<sup>o</sup>883/2004[^281];
+- b. règlement (CE) n<sup>o</sup> 987/2009[^282];
+- c. règlement (CEE) n<sup>o</sup> 1408/71[^283];
+- d. règlement (CEE) n<sup>o</sup> 574/72[^284].
 
 <sup>2</sup>
 
-Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, sont applicables aux prestations comprises dans le champ d’application de la présente loi les actes suivants dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^270] (convention AELE):
+Pour les personnes qui sont ou qui ont été soumises à la législation sur la sécurité sociale de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein et qui sont des ressortissants de la Suisse, de l’Islande, de la Norvège ou du Liechtenstein, ou qui résident en tant que réfugiés ou apatrides en Suisse ou sur le territoire de l’Islande, de la Norvège ou du Liechtenstein, ainsi que pour les membres de la famille et les survivants de ces personnes, sont applicables aux prestations comprises dans le champ d’application de la présente loi les actes suivants dans leur version qui lie la Suisse en vertu de l’appendice 2 de l’annexe K de la Convention du 4 janvier 1960 instituant l’Association européenne de libre-échange[^285] (convention AELE):
 
 - a. règlement (CE) no 883/2004;
 - b. règlement (CE) no 987/2009;
@@ -1301,7 +1406,7 @@ Pour les personnes qui sont ou qui ont été soumises à la législation sur la 
 
 <sup>4</sup> Les expressions «États membres de l’Union européenne», «États membres de la Communauté européenne», «États de l’Union européenne» et «États de la Communauté européenne» figurant dans la présente loi désignent les États auxquels s’applique l’accord sur la libre circulation des personnes.
 
-# Titre 7[^271] Dispositions finales
+# Titre 7[^286] Dispositions finales
 
 ## Chapitre 1 Exécution
 
@@ -1319,7 +1424,7 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 ###### Art. 98 Poursuite de la pratique de l’assurance par les caisses-maladie reconnues
 
-<sup>1</sup> Les caisses-maladie reconnues selon la loi fédérale du 13 juin 1911[^272] et qui veulent continuer de pratiquer l’assurance-maladie conformément à la présente loi doivent le communiquer à l’office au plus tard six mois avant l’entrée en vigueur de la loi. Elles doivent simultanément lui soumettre les tarifs des primes de l’assurance obligatoire des soins et de l’assurance facultative d’indemnités journalières pour approbation, conformément aux art. 61, al. 4, et 76, al. 4,[^273] de la loi.
+<sup>1</sup> Les caisses-maladie reconnues selon la loi fédérale du 13 juin 1911[^287] et qui veulent continuer de pratiquer l’assurance-maladie conformément à la présente loi doivent le communiquer à l’office au plus tard six mois avant l’entrée en vigueur de la loi. Elles doivent simultanément lui soumettre les tarifs des primes de l’assurance obligatoire des soins et de l’assurance facultative d’indemnités journalières pour approbation, conformément aux art. 61, al. 4, et 76, al. 4,[^288] de la loi.
 
 <sup>2</sup> Les caisses dont le domaine d’activité se limitait d’après l’ancien droit à une entreprise ou à une association professionnelle peuvent continuer de pratiquer l’assurance d’indemnités journalières dans le cadre restreint précité. Elles doivent l’indiquer dans leur communication au sens de l’al. 1.
 
@@ -1329,11 +1434,11 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>1</sup> Les caisses-maladie qui renoncent à pratiquer l’assurance-maladie conformément à la présente loi cessent d’être reconnues dès son entrée en vigueur. Elles doivent en informer par écrit leurs membres et l’office au plus tard six mois avant l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Lesdites caisses doivent se dissoudre si elles n’ont pas obtenu, lors de l’entrée en vigueur de la présente loi, l’agrément de pratiquer des assurances au sens de la LSA[^274]. La pratique de l’assurance d’indemnités journalières limitée à une entreprise ou à une association professionnelle est réservée. Après avoir consulté la FINMA, l’office décide de la part de la fortune de ces caisses à utiliser conformément à l’al. 3.[^275]
+<sup>2</sup> Lesdites caisses doivent se dissoudre si elles n’ont pas obtenu, lors de l’entrée en vigueur de la présente loi, l’agrément de pratiquer des assurances au sens de la LSA[^289]. La pratique de l’assurance d’indemnités journalières limitée à une entreprise ou à une association professionnelle est réservée. Après avoir consulté la FINMA, l’office décide de la part de la fortune de ces caisses à utiliser conformément à l’al. 3.[^290]
 
 <sup>3</sup> Si la fortune d’une caisse dissoute n’est pas transférée, lors d’une fusion, à un autre assureur au sens de l’art. 11, un excédent de fortune éventuel constaté dans les caisses organisées selon le droit privé revient au fonds couvrant les cas d’insolvabilité de l’institution commune (art. 18).
 
-###### Art. 100[^276]
+###### Art. 100[^291]
 
 ###### Art. 101 Fournisseurs de prestations et médecins-conseils
 
@@ -1349,7 +1454,7 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>2</sup> Les dispositions des caisses relatives aux prestations pour soins excédant le catalogue selon l’art. 34, al. 1, (prestations statutaires, assurances complémentaires) doivent être adaptées au nouveau droit dans le délai d’une année dès l’entrée en vigueur de la loi. Les droits et les obligations des assurés sont régis par l’ancien droit tant que l’adaptation n’est pas effectuée. La caisse doit offrir à ses assurés des contrats qui prévoient une couverture d’assurance ayant au moins la même étendue que celle dont ils bénéficiaient jusqu’alors. Les périodes d’assurance accomplies sous l’ancien droit sont prises en compte lors de la fixation des primes.
 
-<sup>3</sup> Les rapports d’assurance existant, selon l’ancien droit, avec des caisses qui perdent leur reconnaissance et qui continuent de pratiquer l’assurance en tant qu’institution d’assurance au sens de la LSA[^277] (art. 99), sont caducs dès l’entrée en vigueur de la présente loi. L’assuré peut toutefois demander le maintien de ses rapports d’assurance pour autant que l’institution d’assurance offre une assurance correspondante.
+<sup>3</sup> Les rapports d’assurance existant, selon l’ancien droit, avec des caisses qui perdent leur reconnaissance et qui continuent de pratiquer l’assurance en tant qu’institution d’assurance au sens de la LSA[^292] (art. 99), sont caducs dès l’entrée en vigueur de la présente loi. L’assuré peut toutefois demander le maintien de ses rapports d’assurance pour autant que l’institution d’assurance offre une assurance correspondante.
 
 <sup>4</sup> Les contrats existant, selon l’ancien droit, avec d’autres assureurs que les caisses-maladie reconnues pour des risques couverts par l’assurance obligatoire des soins selon la présente loi sont caducs dès l’entrée en vigueur de celle-ci. Les primes payées pour la période postérieure à l’entrée en vigueur de la loi seront restituées. Les prestations d’assurance dues pour des accidents survenus avant l’entrée en vigueur de la loi sont allouées d’après les anciens contrats.
 
@@ -1369,11 +1474,11 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>3</sup> Le Conseil fédéral fixe la date à partir de laquelle les hôpitaux et les établissements médico-sociaux doivent satisfaire à l’art. 49, al. 6 et 7.
 
-###### Art. 104a[^278]
+###### Art. 104a[^293]
 
-###### Art. 105[^279]
+###### Art. 105[^294]
 
-###### Art. 105a[^280] Effectif des assurés déterminant pour la compensation des risques
+###### Art. 105a[^295] Effectif des assurés déterminant pour la compensation des risques
 
 <sup>1</sup> Les requérants d’asile, les personnes admises à titre provisoire et les personnes à protéger qui ne sont pas titulaires d’une autorisation de séjour qui séjournent en Suisse et qui bénéficient de l’aide sociale sont exclus de l’effectif des assurés déterminant pour la compensation des risques.
 
@@ -1381,9 +1486,9 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>3</sup> Pour accomplir les tâches qui lui incombent en vertu de la présente loi, l’office peut requérir des assureurs des données relatives au cercle des assurés énumérés à l’al. 1.
 
-###### Art. 106[^281]
+###### Art. 106[^296]
 
-###### Art. 106a à 106c[^282]
+###### Art. 106a à 106c[^297]
 
 ## Chapitre 3 Référendum et entrée en vigueur
 
@@ -1393,23 +1498,23 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Il peut raccourcir les délais prévus aux art. 98, al. 1, 99, al. 1, et 100.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1996[^283]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1996[^298]
 
-Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1<sup>er</sup> juin 1995[^284]
+Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1<sup>er</sup> juin 1995[^299]
 
-# Dispositions finales de la modification du 24 mars 2000[^285]
+# Dispositions finales de la modification du 24 mars 2000[^300]
 
 <sup>1</sup> Les contrats, accords ou droits statutaires mentionnés aux art. 7, al. 7, 62, al. 2<sup>bis</sup>, et 64, al. 8, et touchés par la présente modification sont caducs dès l’entrée en vigueur de celle-ci.
 
 <sup>2</sup> Les cantons édictent les dispositions d’exécution de l’art. 65 avant l’entrée en vigueur de la présente modification. Lorsqu’il ne peut édicter à temps les dispositions définitives pour l’art. 65, le gouvernement cantonal peut arrêter une réglementation provisoire.
 
-# Disposition transitoire du 8 octobre 2004<br>(Tarif des soins)[^286]
+# Disposition transitoire du 8 octobre 2004<br>(Tarif des soins)[^301]
 
-# Disposition finale de la modification du 18 mars 2005 (Réduction des primes)[^287]
+# Disposition finale de la modification du 18 mars 2005 (Réduction des primes)[^302]
 
-# Dispositions transitoires de la modification du 20 décembre 2006[^288]
+# Dispositions transitoires de la modification du 20 décembre 2006[^303]
 
-# Dispositions transitoires de la modification du 21 décembre 2007 (Financement hospitalier)[^289]
+# Dispositions transitoires de la modification du 21 décembre 2007 (Financement hospitalier)[^304]
 
 <sup>1</sup> L’introduction des forfaits liés aux prestations au sens de l’art. 49, al. 1, ainsi que l’application des règles de financement au sens de l’art. 49*a*, y compris l’inclusion des coûts d’investissement, doivent être terminées au plus tard le 31 décembre 2011.
 
@@ -1426,17 +1531,17 @@ Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1<sup>er</sup> juin
 
 <sup>6</sup> La réglementation prévue à l’art. 41, al. 1<sup>bis</sup>, est également mise en œuvre à la date d’introduction des forfaits prévue à l’al. 1.
 
-# Dispositions transitoires de la modification du 21 décembre 2007 (Compensation des risques)[^290]
+# Dispositions transitoires de la modification du 21 décembre 2007 (Compensation des risques)[^305]
 
-# Dispositions transitoires de la modification du 13 juin 2008[^291]
+# Dispositions transitoires de la modification du 13 juin 2008[^306]
 
 <sup>1</sup> Le montant des contributions aux soins selon l’art. 25*a*, al. 1, est fixé au départ de telle manière qu’il corresponde à l’ensemble des rémunérations pour les soins dispensés sous forme ambulatoire ou dans un établissement médico-social dans l’année précédant l’entrée en vigueur de la présente modification. Si cette règle ne peut pas être respectée la première année après l’entrée en vigueur de la présente modification, le Conseil fédéral procède aux adaptations nécessaires les années suivantes.
 
 <sup>2</sup> Les tarifs et conventions tarifaires valables à l’entrée en vigueur de la présente modification seront alignés dans un délai de trois ans sur les contributions aux soins fixées par le Conseil fédéral. Les gouvernements cantonaux règlent l’adaptation.
 
-# Disposition transitoire de la modification du 12 juin 2009[^292]
+# Disposition transitoire de la modification du 12 juin 2009[^307]
 
-# Dispositions transitoires de la modification du 19 mars 2010[^293]
+# Dispositions transitoires de la modification du 19 mars 2010[^308]
 
 <sup>1</sup> L’assureur rembourse les prestations à l’assuré (tiers garant), au fournisseur de prestations (tiers payant) ou au canton si le canton prend en charge les éléments suivants:
 
@@ -1447,39 +1552,43 @@ Art. 11 à 14, 18, 61 al. 4, 76 al. 4, 97 à 104, 107 al. 2: 1<sup>er</sup> juin
 
 <sup>3</sup> Les cantons mettent en œuvre le système de réduction des primes prévu à l’art. 65, al. 1, dans un délai de deux ans à compter de l’entrée en vigueur de la présente modification. Le canton prend en charge 87 % au lieu de 85 % des créances visées à l’art. 64*a*, al. 4, aussi longtemps que le montant de la réduction des primes est versé directement à l’assuré.
 
-# Disposition transitoire de la modification du 23 décembre 2011[^294]
+# Disposition transitoire de la modification du 23 décembre 2011[^309]
 
 Le Conseil fédéral fixe pour les fournisseurs de prestations visés à l’art. 35, al. 2, let. a, la méthode visant à contrôler le caractère économique des prestations au sens de l’art. 56, al. 6, si les assureurs et les fournisseurs de prestations ne sont pas convenus d’une méthode dans un délai de 12 mois suivant l’entrée en vigueur de la présente modification.
 
-# Dispositions transitoires de la modification du 21 juin 2013 (Réintroduction temporaire de l’admission selon le besoin)[^295]
+# Dispositions transitoires de la modification du 21 juin 2013 (Réintroduction temporaire de l’admission selon le besoin)[^310]
 
-# Dispositions transitoires relatives à la modification du 19 juin 2015 (Dossier électronique du patient)[^296]
+# Dispositions transitoires relatives à la modification du 19 juin 2015 (Dossier électronique du patient)[^311]
 
 <sup>1</sup> Les hôpitaux, y compris ceux qui concluent des conventions au sens de l’art. 49*a*, al. 4, doivent se conformer à l’art. 39, al. 1, let. f, dans un délai transitoire de trois ans après l’entrée en vigueur de la modification du 19 juin 2015.
 
 <sup>2</sup> Les maisons de naissance, y compris celles qui concluent des conventions au sens de l’art. 49*a*, al. 4, ainsi que les établissements médico-sociaux doivent se conformer à l’art. 39, al. 1, let. f, dans un délai transitoire de cinq ans après l’entrée en vigueur de la modification du 19 juin 2015.
 
-# Dispositions transitoires de la modification du 17 juin 2016 (Prolongation de la limitation de l’admission à pratiquer à la charge de l’assurance-maladie)[^297]
+# Dispositions transitoires de la modification du 17 juin 2016 (Prolongation de la limitation de l’admission à pratiquer à la charge de l’assurance-maladie)[^312]
 
-# Disposition transitoire de la modification du 17 mars 2017[^298]
+# Disposition transitoire de la modification du 17 mars 2017[^313]
 
 Les cantons mettent en œuvre le système de réduction des primes pour les enfants prévu à l’art. 65, al. 1<sup>bis</sup>, dans un délai de deux ans à compter de l’entrée en vigueur de la modification du 17 mars 2017.
 
-# Dispositions transitoires de la modification du 14 décembre 2018 (Prolongation de la limitation de l’admission à pratiquer à la charge de l’assurance-maladie)[^299]
+# Dispositions transitoires de la modification du 14 décembre 2018 (Prolongation de la limitation de l’admission à pratiquer à la charge de l’assurance-maladie)[^314]
 
 <sup>1</sup> Les médecins qui ont été admis en vertu de l’art. 36 et ont pratiqué dans leur propre cabinet à la charge de l’assurance obligatoire des soins avant l’entrée en vigueur de la modification du 14 décembre 2018 ne sont pas soumis à la preuve du besoin.
 
 <sup>2</sup> Les médecins qui ont exercé au sein d’une institution au sens de l’art. 36*a* ou dans le domaine ambulatoire d’un hôpital au sens de l’art. 39 avant l’entrée en vigueur de la présente modification ne sont pas soumis à la preuve du besoin s’ils continuent d’exercer au sein de la même institution ou dans le domaine ambulatoire du même hôpital.
 
+# Disposition transitoire de la modification du 21 juin 2019[^315]
+
+Les fédérations des fournisseurs de prestations et des assureurs soumettent pour approbation au Conseil fédéral les conventions de qualité, pour la première fois, un an après l’entrée en vigueur de la modification du 21 juin 2019.
+
 Annexe
 
 # Abrogation et modification de lois fédérales
 
-## 1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie[^300] est abrogée.
+## 1. La loi fédérale du 13 juin 1911 sur l’assurance-maladie[^316] est abrogée.
 
 ## 2. à 6.
 
-...[^301]
+...[^317]
 
 [^1]: [RS 1 3]. À la disp. mentionnée correspond actuellement l’art. 117 de la Cst. du 18 avr. 1999 (RS 101).
 [^2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
@@ -1604,181 +1713,197 @@ Annexe
 [^121]: Nouvelle teneur de la phrase selon l’annexe ch. 11 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007; RO 2007 5259; FF 2006 515).
 [^122]: RS 816.1
 [^123]: Introduit par l’art. 25 de la LF du 19 juin 2015 sur le dossier électronique du patient, en vigueur depuis le 15 avr. 2017 (RO 2017 2201; FF 2013 4747).
-[^124]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013 (RO 2012 4085; FF 2011 6793 6801).
-[^125]: Introduit par l’art. 86 ch. 3 de la L sur les épidémies du 28 sept. 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1435; FF 2011 291).
-[^126]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
-[^127]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^128]: Nouvelle teneur selon le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
-[^129]: Voir aussi l’al. 1 des disp. fin. de la mod. 22 oct. 2008 de l’O sur l’assurance-maladie (RS 832.102).
-[^130]: Introduit par le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207). Voir aussi les disp. fin. de cette mod. à la fin du texte.
-[^131]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
-[^132]: Introduit par le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
+[^124]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^125]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013 (RO 2012 4085; FF 2011 6793 6801).
+[^126]: Introduit par l’art. 86 ch. 3 de la L sur les épidémies du 28 sept. 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1435; FF 2011 291).
+[^127]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
+[^128]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^129]: Nouvelle teneur selon le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
+[^130]: Voir aussi l’al. 1 des disp. fin. de la mod. 22 oct. 2008 de l’O sur l’assurance-maladie (RS 832.102).
+[^131]: Introduit par le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207). Voir aussi les disp. fin. de cette mod. à la fin du texte.
+[^132]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
 [^133]: Introduit par le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
 [^134]: Introduit par le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
-[^135]: Nouvelle teneur selon l’art. 25 de la LF du 19 juin 2015 sur le dossier électronique du patient, en vigueur depuis le 15 avr. 2017 (RO 2017 2201; FF 2013 4747).Voir aussi des disp. trans. de cette mod. à la fin du texte.
-[^136]: Nouvelle teneur selon le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
-[^137]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
-[^138]: RS 830.1
-[^139]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^140]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
-[^141]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
-[^142]: RS 173.32
-[^143]: RS 172.021
-[^144]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305 2311; FF 1999 727). Nouvelle teneur selon le ch. I de la LF du 14 décembre 2018, en vigueur du 1er juil. 2019 au 30 juin 2021 (RO 2019 1211; FF 2018 6397 6745). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-[^145]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
-[^146]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013 (RO 2012 4087; FF 2011 2359). Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^147]: RS 830.1
-[^148]: Nouvelle teneur de la phrase selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^149]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Compensation des risques), en vigueur depuis le 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
-[^150]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Stratégie globale, compensation des risques), en vigueur depuis le 1er janv. 2005 (RO 2005 1071; FF 2004 4019).
-[^151]: Introduit par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^152]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^153]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^154]: Introduit par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^155]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 1843; FF 2016 6989 7729).
-[^156]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
-[^157]: Introduit par le ch. I 9 de la LF du 8 oct. 1999 sur l’Ac. entre la Suisse et la CE et ses États membres sur la libre circulation des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
-[^158]: Introduit par le ch. I de la LF du 18 déc. 1998 (RO 1999 2041; FF 1998 1072 1078). Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^159]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2002 858; FF 2000 3751). Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
-[^160]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727). Voir aussi l’al. 1 des disp. fin. de cette mod. à la fin du texte.
-[^161]: Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er janv. 2017 (RO 2014 3345; FF 2013 7021 7519).
-[^162]: RS 830.1
-[^163]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^164]: Introduite par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
-[^165]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er mars 2014 (RO 2014 387; FF 2013 2191 2201)
-[^166]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727). Voir aussi l’al. 1 des disp. fin. de cette mod. à la fin du texte.
-[^167]: Introduite par le ch. I de la LF du 18 mars 2005 (Réduction des primes), en vigueur depuis le 1er janv. 2006 (RO 2005 3587; FF 2004 4089).
-[^168]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
-[^169]: Voir aussi les dips. trans. de la mod. du 19 mars 2010 à la fin du texte.
-[^170]: 2e et 3e phrases introduites par le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2018 (RO 2017 6717; FF 2016 1).
-[^171]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727). Voir aussi l’al. 2 des disp. fin. de cette mod., à la fin du texte.
-[^172]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987). Voir aussi les disp. trans. de la mod. du 19 mars 2010, à la fin du texte.
-[^173]: Introduit par le ch. I de la LF du 18 mars 2005 (Réduction des primes) (RO 2005 3587; FF 2004 4089). Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 1843; FF 2016 6989 7729).Voir aussi la disp. trans. de cette mod. à la fin du texte.
-[^174]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
-[^175]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
-[^176]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
-[^177]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2005 (Réduction des primes), en vigueur depuis le 1er janv. 2006 (RO 2005 3587; FF 2004 4089).
-[^178]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2002 858; FF 2000 3751). Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
-[^179]: Nouvelle teneur selon le ch. II 26 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^180]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er juin 2002 (RO 2002 858; FF 2000 3751).
-[^181]: Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
-[^182]: Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
-[^183]: RS 832.12
-[^184]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^185]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^186]: Introduit par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^187]: RS 830.1
-[^188]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^189]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^190]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^191]: Introduit par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^192]: RS 830.1
-[^193]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^194]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^195]: Actuellement: art. 61 al. 2 et 5.
-[^196]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^197]: RS 830.1
-[^198]: RS 830.1
-[^199]: Introduit par le ch. I de la LF du 21 déc. 2007 (Financement hospitalier) (RO 2008 2049; FF 2004 5207). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
-[^200]: RS 830.1
-[^201]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^202]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^203]: RS 830.1
+[^135]: Introduit par le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
+[^136]: Nouvelle teneur selon l’art. 25 de la LF du 19 juin 2015 sur le dossier électronique du patient, en vigueur depuis le 15 avr. 2017 (RO 2017 2201; FF 2013 4747).Voir aussi des disp. trans. de cette mod. à la fin du texte.
+[^137]: Nouvelle teneur selon le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, en vigueur depuis le 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
+[^138]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
+[^139]: RS 830.1
+[^140]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^141]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
+[^142]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
+[^143]: RS 173.32
+[^144]: RS 172.021
+[^145]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305 2311; FF 1999 727). Nouvelle teneur selon le ch. I de la LF du 14 décembre 2018, en vigueur du 1er juil. 2019 au 30 juin 2021 (RO 2019 1211; FF 2018 6397 6745). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^146]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
+[^147]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er janv. 2013 (RO 2012 4087; FF 2011 2359). Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^148]: RS 830.1
+[^149]: Nouvelle teneur de la phrase selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^150]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Compensation des risques), en vigueur depuis le 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
+[^151]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^152]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^153]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^154]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^155]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^156]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^157]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^158]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^159]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^160]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 2004 (Stratégie globale, compensation des risques), en vigueur depuis le 1er janv. 2005 (RO 2005 1071; FF 2004 4019).
+[^161]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^162]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^163]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^164]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^165]: Introduit par le ch. I de la LF du 21 juin 2019 (Renforcement de la qualité et de l’économicité), en vigueur depuis le 1er avr. 2021 (RO 2021 151; FF 2016 217).
+[^166]: Introduit par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^167]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^168]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^169]: Introduit par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^170]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 1843; FF 2016 6989 7729).
+[^171]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
+[^172]: Introduit par le ch. I 9 de la LF du 8 oct. 1999 sur l’Ac. entre la Suisse et la CE et ses États membres sur la libre circulation des personnes (RO 2002 701; FF 1999 5440). Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
+[^173]: Introduit par le ch. I de la LF du 18 déc. 1998 (RO 1999 2041; FF 1998 1072 1078). Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^174]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2002 858; FF 2000 3751). Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
+[^175]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727). Voir aussi l’al. 1 des disp. fin. de cette mod. à la fin du texte.
+[^176]: Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2014, en vigueur depuis le 1er janv. 2017 (RO 2014 3345; FF 2013 7021 7519).
+[^177]: RS 830.1
+[^178]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^179]: Introduite par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727).
+[^180]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er mars 2014 (RO 2014 387; FF 2013 2191 2201)
+[^181]: Introduit par le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727). Voir aussi l’al. 1 des disp. fin. de cette mod. à la fin du texte.
+[^182]: Introduite par le ch. I de la LF du 18 mars 2005 (Réduction des primes), en vigueur depuis le 1er janv. 2006 (RO 2005 3587; FF 2004 4089).
+[^183]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
+[^184]: Voir aussi les dips. trans. de la mod. du 19 mars 2010 à la fin du texte.
+[^185]: 2e et 3e phrases introduites par le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2018 (RO 2017 6717; FF 2016 1).
+[^186]: Nouvelle teneur selon le ch. I de la LF du 24 mars 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2305; FF 1999 727). Voir aussi l’al. 2 des disp. fin. de cette mod., à la fin du texte.
+[^187]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987). Voir aussi les disp. trans. de la mod. du 19 mars 2010, à la fin du texte.
+[^188]: Introduit par le ch. I de la LF du 18 mars 2005 (Réduction des primes) (RO 2005 3587; FF 2004 4089). Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er janv. 2019 (RO 2018 1843; FF 2016 6989 7729).Voir aussi la disp. trans. de cette mod. à la fin du texte.
+[^189]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
+[^190]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
+[^191]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2012 (RO 2011 3523, FF 2009 5973 5987).
+[^192]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2005 (Réduction des primes), en vigueur depuis le 1er janv. 2006 (RO 2005 3587; FF 2004 4089).
+[^193]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2002 858; FF 2000 3751). Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
+[^194]: Nouvelle teneur selon le ch. II 26 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^195]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er juin 2002 (RO 2002 858; FF 2000 3751).
+[^196]: Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
+[^197]: Nouvelle teneur selon le ch. I 8 de la LF du 14 déc. 2001 relative aux disp. concernant la libre circulation des personnes de l’Ac. amendant la Conv. instituant l’AELE, en vigueur depuis le 1er juin 2002 (RO 2002 685; FF 2001 4729).
+[^198]: RS 832.12
+[^199]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^200]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^201]: Introduit par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^202]: RS 830.1
+[^203]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^204]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^205]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^206]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^207]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^208]: RS 830.1
-[^209]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
-[^210]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
-[^211]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^212]: RS 831.10
-[^213]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2755; FF 2000 219).
-[^214]: RS 832.12
-[^215]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^216]: Actuellement: art. 65 et 65a.
-[^217]: Introduite par le l’annexe ch. 11 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^218]: Introduite par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), en vigueur depuis le 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
-[^219]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2755; FF 2000 219).
-[^220]: RS 832.12
-[^221]: RS 830.1
-[^222]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^223]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^224]: Introduite par l’annexe ch. 11 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^225]: RS 642.11
-[^226]: RS 431.01
-[^227]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
-[^228]: Introduite par l’annexe ch. 11 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 17 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^229]: RS 121
-[^230]: RS 281.1
-[^231]: Introduit par l’annexe ch. 28 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^232]: RS 210
-[^233]: Introduit par l’annexe ch. 11 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 17 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^234]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^235]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^236]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^237]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^238]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
-[^239]: Introduit par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), en vigueur depuis le 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
-[^240]: RS 235.11
-[^241]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^242]: RS 830.1
-[^243]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^244]: RS 830.1
-[^245]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^246]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^247]: Abrogé par l’annexe ch. 110 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^248]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2002 858; FF 2000 3751). Nouvelle teneur selon l’annexe ch. 110 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^249]: RS 830.1
-[^250]: Introduit par le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
-[^251]: Nouvelle teneur selon l’annexe ch. 110 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^252]: RS 173.110
-[^253]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-[^254]: RS 311.0
-[^255]: Abrogée par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^256]: Introduit par l’annexe ch. II 8 de la L du 15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
+[^205]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^206]: Introduit par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^207]: RS 830.1
+[^208]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^209]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^210]: Actuellement: art. 61 al. 2 et 5.
+[^211]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^212]: RS 830.1
+[^213]: RS 830.1
+[^214]: Introduit par le ch. I de la LF du 21 déc. 2007 (Financement hospitalier) (RO 2008 2049; FF 2004 5207). Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2019 (RO 2017 6717; FF 2016 1).
+[^215]: RS 830.1
+[^216]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^217]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^218]: RS 830.1
+[^219]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^220]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^221]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^222]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^223]: RS 830.1
+[^224]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^225]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
+[^226]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^227]: RS 831.10
+[^228]: Nouvelle teneur selon le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2755; FF 2000 219).
+[^229]: RS 832.12
+[^230]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^231]: Actuellement: art. 65 et 65a.
+[^232]: Introduite par le l’annexe ch. 11 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^233]: Introduite par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), en vigueur depuis le 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
+[^234]: Introduit par le ch. I de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2755; FF 2000 219).
+[^235]: RS 832.12
+[^236]: RS 830.1
+[^237]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^238]: Nouvelle teneur selon l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, en vigueur depuis le 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^239]: Introduite par l’annexe ch. 11 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^240]: RS 642.11
+[^241]: RS 431.01
+[^242]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
+[^243]: Introduite par l’annexe ch. 11 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 17 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^244]: RS 121
+[^245]: RS 281.1
+[^246]: Introduit par l’annexe ch. 28 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^247]: RS 210
+[^248]: Introduit par l’annexe ch. 11 de la LF du 23 déc. 2011 (RO 2012 3745; FF 2007 4773, 2010 7147). Nouvelle teneur selon l’annexe ch. II 17 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^249]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^250]: Abrogé par le ch. I de l’O de l’Ass. féd. du 21 juin 2002, avec effet au 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^251]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^252]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^253]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 21 juin 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3453; FF 2002 763).
+[^254]: Introduit par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), en vigueur depuis le 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
+[^255]: RS 235.11
+[^256]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^257]: RS 830.1
-[^258]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
-[^259]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^260]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727). Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^261]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
-[^262]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^263]: Introduit par le ch. I 9 de la LF du 8 oct. 1999 sur l’Ac. entre la Suisse et la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
-[^264]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2018 (RO 2017 6717; FF 2016 1).
-[^265]: RS 0.142.112.681
-[^266]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
-[^267]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
-[^268]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
-[^269]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
-[^270]: RS 0.632.31
-[^271]: Anciennement tit. 6
-[^272]: [RS 8 283]
-[^273]: Actuellement: art. 61 al. 5 et 76 al. 4.
-[^274]: RS 961.01
-[^275]: Nouvelle teneur de la phrase selon l’annexe ch. 12 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
-[^276]: Abrogé par le ch. II 43 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^277]: Voir actuellement la LF du 17 déc. 2004 (RS 961.01).
-[^278]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727). Abrogé par le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, avec effet au 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
-[^279]: Abrogé par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), avec effet au 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
-[^280]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007 (RO 2006 4823; FF 2002 6359).
-[^281]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014 (Correction des primes), en vigueur du 1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
-[^282]: Introduits par le ch. I de la LF du 21 mars 2014 (Correction des primes), en vigueur du 1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
-[^283]: Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
-[^284]: Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
-[^285]: RO 2000 2305 ; FF 1999 727
-[^286]: RO 2004 4375; FF 2004 4019. Abrogée par le ch. I de la LF du 20 déc. 2006 (Tarif des soins), avec effet au 1er déc. 2006 (RO 2006 5767; FF 2006 7159 7167).
-[^287]: RO 2005 3587; FF 2004 4089. Abrogée par le ch. I de la LF du 17 mars 2017, avec effet au 1er janv. 2019 (RO 2018 1843; FF 2016 6989 7729).
-[^288]: RO 2006 5767; FF 2006 7159 7167. En vigueur jusqu’au 31 déc. 2008.
-[^289]: RO 2008 2049; FF 2004 5207
-[^290]: RO 2009 4755; FF 2004 5207. Abrogées par le ch. I de la LF du 21 mars 2014, avec effet au 1er janv. 2017 (RO 2014 3345; FF 2013 7021 7519).
-[^291]: RO 2009 3517; FF 2005 1911
-[^292]: RO 2009 5265; FF 2009 2977 2987. En vigueur jusqu’au 31 déc. 2011.
-[^293]: RO 2011 3523; FF 2009 5973 5987
-[^294]: RO 2012 4087; FF 2011 2359
-[^295]: RO 2013 2065; FF 2012 8709. En vigueur jusqu’au 30 juin 2016.
-[^296]: RO 2017 2201; FF 2013 4747
-[^297]: RO 2016 2265; FF 2016 3349 3359. En vigueur jusqu’au 30 juin 2019.
-[^298]: RO 2018 1843; FF 2016 6989 7729
-[^299]: RO 2019 1211; FF 2018 6397 6745. En vigueur jusqu’au 30 juin 2021.
-[^300]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
-[^301]: Les mod. peuvent être consultées au RO 1995 1328.
+[^258]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^259]: RS 830.1
+[^260]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^261]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^262]: Abrogé par l’annexe ch. 110 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^263]: Introduit par le ch. I de la LF du 6 oct. 2000 (RO 2002 858; FF 2000 3751). Nouvelle teneur selon l’annexe ch. 110 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^264]: RS 830.1
+[^265]: Introduit par le ch. I de la LF du 21 déc. 2007 (Financement hospitalier), en vigueur depuis le 1er janv. 2009 (RO 2008 2049; FF 2004 5207).
+[^266]: Nouvelle teneur selon l’annexe ch. 110 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^267]: RS 173.110
+[^268]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+[^269]: RS 311.0
+[^270]: Abrogée par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^271]: Introduit par l’annexe ch. II 8 de la L du 15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
+[^272]: RS 830.1
+[^273]: Introduit par l’annexe ch. 4 de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2020 (RO 2017 2745, 2019 1393; FF 2013 1).
+[^274]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^275]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727). Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^276]: Abrogé par l’annexe ch. 2 de la L du 26 sept. 2014 sur la surveillance de l’assurance-maladie, avec effet au 1er janv. 2016 (RO 2015 5137; FF 2012 1725).
+[^277]: Abrogé par l’annexe ch. 11 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371; FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^278]: Introduit par le ch. I 9 de la LF du 8 oct. 1999 sur l’Ac. entre la Suisse et la CE et ses États membres sur la libre circulation des personnes, en vigueur depuis le 1er juin 2002 (RO 2002 701; FF 1999 5440).
+[^279]: Nouvelle teneur selon le ch. I de la LF du 30 sept. 2016 (Adaptation de dispositions à caractère international), en vigueur depuis le 1er janv. 2018 (RO 2017 6717; FF 2016 1).
+[^280]: RS 0.142.112.681
+[^281]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.1).
+[^282]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (RS 0.831.109.268.11).
+[^283]: Règlement (CEE) no 1408/71 du Conseil du 14 juin 1971 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2004 121, 2008 4219 4273, 2009 4831) et la convention AELE révisée.
+[^284]: Règlement (CEE) no 574/72 du Conseil du 21 mars 1972 fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté; dans la dernière version en vigueur selon l’accord sur la libre circulation des personnes (RO 2005 3909, 2008 4273, 2009 621 4845) et la convention AELE révisée.
+[^285]: RS 0.632.31
+[^286]: Anciennement tit. 6
+[^287]: [RS 8 283]
+[^288]: Actuellement: art. 61 al. 5 et 76 al. 4.
+[^289]: RS 961.01
+[^290]: Nouvelle teneur de la phrase selon l’annexe ch. 12 de la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+[^291]: Abrogé par le ch. II 43 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^292]: Voir actuellement la LF du 17 déc. 2004 (RS 961.01).
+[^293]: Introduit par le ch. I de la LF du 24 mars 2000 (RO 2000 2305; FF 1999 727). Abrogé par le ch. I 3 de la LF du 13 juin 2008 sur le nouveau régime de financement des soins, avec effet au 1er janv. 2011 (RO 2009 3517 6847 ch. I; FF 2005 1911).
+[^294]: Abrogé par le ch. I de la LF du 21 déc. 2007 (Compensation des risques), avec effet au 1er janv. 2012 (RO 2009 4755; FF 2004 5207).
+[^295]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er janv. 2007 (RO 2006 4823; FF 2002 6359).
+[^296]: Nouvelle teneur selon le ch. I de la LF du 21 mars 2014 (Correction des primes), en vigueur du 1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
+[^297]: Introduits par le ch. I de la LF du 21 mars 2014 (Correction des primes), en vigueur du 1er janv. 2015 au 31 déc. 2017 (RO 2014 2463; FF 2012 1707).
+[^298]: Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
+[^299]: Art. 1 de l’O du 12 avril 1995 [RO 1995 1367]
+[^300]: RO 2000 2305 ; FF 1999 727
+[^301]: RO 2004 4375; FF 2004 4019. Abrogée par le ch. I de la LF du 20 déc. 2006 (Tarif des soins), avec effet au 1er déc. 2006 (RO 2006 5767; FF 2006 7159 7167).
+[^302]: RO 2005 3587; FF 2004 4089. Abrogée par le ch. I de la LF du 17 mars 2017, avec effet au 1er janv. 2019 (RO 2018 1843; FF 2016 6989 7729).
+[^303]: RO 2006 5767; FF 2006 7159 7167. En vigueur jusqu’au 31 déc. 2008.
+[^304]: RO 2008 2049; FF 2004 5207
+[^305]: RO 2009 4755; FF 2004 5207. Abrogées par le ch. I de la LF du 21 mars 2014, avec effet au 1er janv. 2017 (RO 2014 3345; FF 2013 7021 7519).
+[^306]: RO 2009 3517; FF 2005 1911
+[^307]: RO 2009 5265; FF 2009 2977 2987. En vigueur jusqu’au 31 déc. 2011.
+[^308]: RO 2011 3523; FF 2009 5973 5987
+[^309]: RO 2012 4087; FF 2011 2359
+[^310]: RO 2013 2065; FF 2012 8709. En vigueur jusqu’au 30 juin 2016.
+[^311]: RO 2017 2201; FF 2013 4747
+[^312]: RO 2016 2265; FF 2016 3349 3359. En vigueur jusqu’au 30 juin 2019.
+[^313]: RO 2018 1843; FF 2016 6989 7729
+[^314]: RO 2019 1211; FF 2018 6397 6745. En vigueur jusqu’au 30 juin 2021.
+[^315]: RO 2021 151; FF 2016 217
+[^316]: [RS 8 283; RO 1959 888, 1964 961, 1968 66, 1971 1461 ch. II art. 6 ch. 2,1977 2249 ch. I 611, 1978 1836 annexe ch. 4, 1982 196 1676 annexe ch. 1 2184 art. 114,1990 1091, 1991 362 ch. II 412, 1992 288 annexe ch. 37, 1995 511]
+[^317]: Les mod. peuvent être consultées au RO 1995 1328.
