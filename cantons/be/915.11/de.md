@@ -3,807 +3,245 @@ jurisdiction: "BE"
 number: "915.11"
 title: "Verordnung über die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/100914/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253395/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19676"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung \* (LBV)
 
-915.11
-
-Verordnung
-über die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung *
-(LBV)
-vom 05.11.1997 (Stand 01.01.2006)
+vom 05.11.1997 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 29 und 51 des Kantonalen Landwirtschaftsgesetzes vom
-16. Juni 1997 1) (KLwG),
-auf Antrag der Volkswirtschaftsdirektion, *
+
+gestützt auf Artikel 29 und 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni 1997 [^1] (KLwG),
+
+auf Antrag der Volkswirtschaftsdirektion, \*
+
 beschliesst:
 
-1…*
-Art. 1 *
-Geltungsbereich *
-1
-Diese Verordnung regelt, nach welchen Grundsätzen die landwirtschaftliche
-und bäuerlich-hauswirtschaftliche Beratung durchgeführt und organisiert wird.
+# 1 … \*
 
-2…*
-Art. 2 *
+###### Art. 1 \* Geltungsbereich \*
 
-…
+<sup>1</sup> Diese Verordnung regelt, nach welchen Grundsätzen die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung durchgeführt und organisiert wird.
 
-Art. 3 *
+# 2 … \*
 
-…
+###### Art. 2–4 \*…
 
-Art. 4 *
+###### Art. 5 Beratung
 
-…
+<sup>1</sup> Die Beratung erfüllt durch Hilfe zur Selbsthilfe folgende Ziele:
 
-Art. 5
-Beratung
-1
-Die Beratung erfüllt durch Hilfe zur Selbsthilfe folgende Ziele:
-a
-b
-c
+- a Förderung von wettbewerbsfähigen und nachhaltig wirtschaftenden landwirtschaftlichen Unternehmen,
+- b Erarbeitung und Förderung wirksamer landwirtschaftlicher Vermarktungsstrukturen in der Region und
+- c Förderung der Zusammenarbeit zwischen Landwirtschaft, Gewerbe und Tourismus.
 
-1)
+<sup>2</sup> Die Beratung unterstützt die landwirtschaftliche Bevölkerung bei der Weiterentwicklung ihrer beruflichen Qualifikationen, hilft ihr die Probleme in der Betriebsführung eigenverantwortlich zu lösen und unterstützt sie bei der Weiterentwicklung der fachlichen, betriebswirtschaftlichen und sozialen Kompetenzen.
 
-Förderung von wettbewerbsfähigen und nachhaltig wirtschaftenden landwirtschaftlichen Unternehmen,
-Erarbeitung und Förderung wirksamer landwirtschaftlicher Vermarktungsstrukturen in der Region und
-Förderung der Zusammenarbeit zwischen Landwirtschaft, Gewerbe und
-Tourismus.
+<sup>3</sup> Bei der Durchführung der Beratung ist auf die erschwerten Produktions- und Lebensbedingungen im Berggebiet und in Randregionen gebührend Rücksicht zu nehmen.
 
-BSG 910.1
-* Änderungstabellen am Schluss des Erlasses
-97-112
+###### Art. 5a \* Beratungsleistungen
 
-915.11
+<sup>1</sup> Beratungsleistungen werden erbracht
 
-2
+- a als Einzelberatung auf individuelle Nachfrage hin,
+- b durch Information, Weiterbildung und Projektbegleitung (Gruppenberatung).
 
-2
+###### Art. 6 \* Organisation \*
 
-Die Beratung unterstützt die landwirtschaftliche Bevölkerung bei der Weiterentwicklung ihrer beruflichen Qualifikationen, hilft ihr die Probleme in der
-Betriebsführung eigenverantwortlich zu lösen und unterstützt sie bei der Weiterentwicklung der fachlichen, betriebswirtschaftlichen und sozialen Kompetenzen.
-3
+<sup>1</sup> Die landwirtschaftlichen Bildungs- und Beratungszentren sind zuständig für die Beratung.
 
-Bei der Durchführung der Beratung ist auf die erschwerten Produktions- und
-Lebensbedingungen im Berggebiet und in Randregionen gebührend Rücksicht
-zu nehmen.
-Art. 5a *
-Beratungsleistungen
-1
-Beratungsleistungen werden erbracht
-a
-b
+<sup>2</sup> Das Amt für Landwirtschaft und Natur (LANAT) bestimmt das Angebot an Beratungsleistungen.
 
-als Einzelberatung auf individuelle Nachfrage hin,
-durch Information, Weiterbildung und Projektbegleitung (Gruppenberatung).
+###### Art. 7 Beigezogene Dritte
 
-Art. 6 *
-Organisation *
-1
-Die landwirtschaftlichen Bildungs- und Beratungszentren sind zuständig für
-die Beratung.
-2
+<sup>1</sup> Der Kanton kann betreffend die Beratung mit anderen Kantonen, Institutionen und Organisationen zusammenarbeiten. \*
 
-Das Amt für Landwirtschaft und Natur (LANAT) bestimmt das Angebot an Beratungsleistungen.
-Art. 7
-Beigezogene Dritte
-1
-Der Kanton kann betreffend die Beratung mit anderen Kantonen, Institutionen
-und Organisationen zusammenarbeiten. *
-2
+<sup>2</sup> Die Wirtschafts-, Energie- und Umweltdirektion schliesst die entsprechenden Leistungsvereinbarungen ab und geht die Beitragsverpflichtungen ein. \*
 
-Die Volkswirtschaftsdirektion schliesst die entsprechenden Leistungsvereinbarungen ab und geht die Beitragsverpflichtungen ein.
-3
+<sup>3</sup> … \*
 
-…*
+###### Art. 8 \*…
 
-Art. 8 *
+# 3 … \*
 
-…
+###### Art. 9–10 \*…
 
-3…*
-Art. 9 *
+# 4 … \*
 
-…
+###### Art. 11–12 \*…
 
-Art. 10 *
+###### Art. 13 \* Schulrat \*
 
-…
+<sup>1</sup> Der Schulrat der kantonalen landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsfachschule berät die Wirtschafts-, Energie- und Umweltdirektion und das LANAT in grundsätzlichen Fragen der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Beratung. \*
 
-4…*
-Art. 11 *
+###### Art. 14–17 \*…
 
-…
+# 5 … \*
 
-3
+###### Art. 18 Beiträge und Entschädigungen \*
 
-915.11
+<sup>1</sup> Die Wirtschafts-, Energie- und Umweltdirektion kann berufsbildende Kurse, berufskundliche Veranstaltungen, Wettbewerbe und Vorträge, die von landwirtschaftlichen Organisationen veranstaltet werden, durch Beiträge unterstützen. \*
 
-Art. 12 *
+<sup>2</sup> … \*
 
-…
+<sup>3</sup> Das LANAT setzt die Entschädigungen für die nebenamtlichen Beratungskräfte fest. \*
 
-Art. 13 *
-Schulrat *
-1
-Der Schulrat der kantonalen landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Berufsfachschule berät die Volkswirtschaftsdirektion und das LANAT in grundsätzlichen Fragen der landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Beratung.
-Art. 14 *
+<sup>4</sup> … \*
 
-…
+# 6 … \*
 
-Art. 15 *
+###### Art. 19 \* Gebührenbemessung \*
 
-…
+<sup>1</sup> Die Gebühren für Beratungsleistungen bemessen sich nach dem Grad des öffentlichen Interesses an der Leistung.
 
-Art. 16 *
+<sup>2</sup> Für Beratungsleistungen, die überwiegend im privaten Interesse der Empfängerin oder des Empfängers liegen, werden marktgerechte Gebühren erhoben.
 
-…
+<sup>3</sup> Für Beratungsleistungen mit hohem öffentlichem Interesse werden die Gebühren angemessen herabgesetzt.
 
-Art. 17 *
+# 7 Schlussbestimmungen
 
-…
+###### Art. 20 Aufhebung von Erlassen
 
-5…*
-Art. 18
-Beiträge und Entschädigungen *
-1
-Die Volkswirtschaftsdirektion kann berufsbildende Kurse, berufskundliche Veranstaltungen, Wettbewerbe und Vorträge, die von landwirtschaftlichen Organisationen veranstaltet werden, durch Beiträge unterstützen. *
-2
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-…*
+- 1. Verordnung vom 19. Oktober 1994 über die landwirtschaftliche und bäuerlich-hauswirtschaftliche Berufsbildung,
+- 2. Verordnung vom 23. Januar 1995 über die Organisation der Lehrlingsausbildung der Käserinnen und Käser,
+- 3. Beschluss der Landwirtschaftsdirektion vom 16. Januar 1989 betreffend Reglement über die Berufslehre und die Lehrlingsprüfung für Landwirte,
+- 4. Beschluss der Landwirtschaftsdirektion vom 1. Juli 1992 betreffend Reglement über die Fähigkeitsprüfung für Landwirte,
+- 5. Direktionsverordnung vom 14. August 1996 über die landwirtschaftliche Meisterprüfung.
 
-3
+###### Art. 21 Inkrafttreten
 
-Das LANAT setzt die Entschädigungen für die nebenamtlichen Beratungskräfte fest. *
-4
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
 
-…*
-
-6…*
-Art. 19 *
-Gebührenbemessung *
-1
-Die Gebühren für Beratungsleistungen bemessen sich nach dem Grad des öffentlichen Interesses an der Leistung.
-2
-
-Für Beratungsleistungen, die überwiegend im privaten Interesse der Empfängerin oder des Empfängers liegen, werden marktgerechte Gebühren erhoben.
-3
-
-Für Beratungsleistungen mit hohem öffentlichem Interesse werden die Gebühren angemessen herabgesetzt.
-
-915.11
-
-4
-
-7 Schlussbestimmungen
-Art. 20
-Aufhebung von Erlassen
-1
-Folgende Erlasse werden aufgehoben:
-1.
-2.
-3.
-4.
-5.
-
-Verordnung vom 19. Oktober 1994 über die landwirtschaftliche und bäuerlich-hauswirtschaftliche Berufsbildung,
-Verordnung vom 23. Januar 1995 über die Organisation der Lehrlingsausbildung der Käserinnen und Käser,
-Beschluss der Landwirtschaftsdirektion vom 16. Januar 1989 betreffend
-Reglement über die Berufslehre und die Lehrlingsprüfung für Landwirte,
-Beschluss der Landwirtschaftsdirektion vom 1. Juli 1992 betreffend Reglement über die Fähigkeitsprüfung für Landwirte,
-Direktionsverordnung vom 14. August 1996 über die landwirtschaftliche
-Meisterprüfung.
-
-Art. 21
-Inkrafttreten
-1
-Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
-
-Bern, 5. November 1997
-
-Im Namen des Regierungsrates
-Die Präsidentin: Zölch
-Der Staatsschreiber: Nuspliger
-
-5
-
-915.11
+Bern, 5. November 1997 Im Namen des Regierungsrates Die Präsidentin: Zölch Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-05.11.1997
-27.01.1999
-27.01.1999
-27.01.1999
-27.01.1999
-20.02.2002
-20.02.2002
-20.02.2002
-20.02.2002
-20.02.2002
-20.02.2002
-20.02.2002
-22.10.2003
-22.10.2003
-22.10.2003
-22.11.2003
-22.11.2003
-22.11.2003
-22.11.2003
-22.11.2003
-22.11.2003
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
 
-Inkrafttreten
-01.01.1998
-01.04.1999
-01.04.1999
-01.04.1999
-01.04.1999
-01.05.2002
-01.05.2002
-01.05.2002
-01.05.2002
-01.05.2002
-01.05.2002
-01.05.2002
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-
-Element
-Erlass
-Art. 6
-Art. 6
-Art. 13
-Art. 13
-Art. 6
-Art. 7 Abs. 1
-Art. 9
-Art. 13
-Art. 14
-Art. 15
-Art. 16
-Art. 6
-Art. 16
-Art. 17
-Art. 1
-Art. 6
-Art. 7 Abs. 3
-Art. 9
-Art. 10
-Art. 18 Abs. 3
-Erlasstitel
-Ingress
-Titel 1
-Art. 1
-Art. 1
-Titel 2
-Art. 2
-Art. 3
-Art. 4
-Art. 5a
-Art. 6
-Art. 6
-Art. 7 Abs. 1
-Art. 7 Abs. 3
-Art. 8
-Titel 3
-Art. 9
-Art. 10
-Titel 4
-Art. 11
-Art. 12
-
-Änderung
-Erstfassung
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-BAG-Fundstelle
-97-112
-99-21
-99-21
-99-21
-99-21
-02-18
-02-18
-02-18
-02-18
-02-18
-02-18
-02-18
-03-97
-03-97
-03-97
-03-97
-03-97
-03-97
-03-97
-03-97
-03-97
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-
-915.11
-Beschluss
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-
-6
-Inkrafttreten
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-
-Element
-Art. 13
-Art. 13
-Art. 15
-Titel 5
-Art. 18
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Titel 6
-Art. 19
-Art. 19
-
-Änderung
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-
-BAG-Fundstelle
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-
-7
-
-915.11
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 05.11.1997 |  | 01.01.1998 |  | Erlass |  | Erstfassung |  | 97-112 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 6 |  | Titel geändert |  | 99-21 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 6 |  | geändert |  | 99-21 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 13 |  | Titel geändert |  | 99-21 |  |
+| 27.01.1999 |  | 01.04.1999 |  | Art. 13 |  | geändert |  | 99-21 |  |
+| 20.02.2002 |  | 01.05.2002 |  | Art. 6 |  | geändert |  | 02-18 |  |
+| 20.02.2002 |  | 01.05.2002 |  | Art. 7 Abs. 1 |  | geändert |  | 02-18 |  |
+| 20.02.2002 |  | 01.05.2002 |  | Art. 9 |  | geändert |  | 02-18 |  |
+| 20.02.2002 |  | 01.05.2002 |  | Art. 13 |  | geändert |  | 02-18 |  |
+| 20.02.2002 |  | 01.05.2002 |  | Art. 14 |  | aufgehoben |  | 02-18 |  |
+| 20.02.2002 |  | 01.05.2002 |  | Art. 15 |  | geändert |  | 02-18 |  |
+| 20.02.2002 |  | 01.05.2002 |  | Art. 16 |  | geändert |  | 02-18 |  |
+| 22.10.2003 |  | 01.01.2004 |  | Art. 6 |  | Titel geändert |  | 03-97 |  |
+| 22.10.2003 |  | 01.01.2004 |  | Art. 16 |  | aufgehoben |  | 03-97 |  |
+| 22.10.2003 |  | 01.01.2004 |  | Art. 17 |  | aufgehoben |  | 03-97 |  |
+| 22.11.2003 |  | 01.01.2004 |  | Art. 1 |  | geändert |  | 03-97 |  |
+| 22.11.2003 |  | 01.01.2004 |  | Art. 6 |  | geändert |  | 03-97 |  |
+| 22.11.2003 |  | 01.01.2004 |  | Art. 7 Abs. 3 |  | geändert |  | 03-97 |  |
+| 22.11.2003 |  | 01.01.2004 |  | Art. 9 |  | geändert |  | 03-97 |  |
+| 22.11.2003 |  | 01.01.2004 |  | Art. 10 |  | geändert |  | 03-97 |  |
+| 22.11.2003 |  | 01.01.2004 |  | Art. 18 Abs. 3 |  | geändert |  | 03-97 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Erlasstitel |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Ingress |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Titel 1 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 1 |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 1 |  | Titel geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Titel 2 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 2 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 3 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 4 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 5a |  | eingefügt |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 6 |  | Titel geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 6 |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 7 Abs. 1 |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 7 Abs. 3 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 8 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Titel 3 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 9 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 10 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Titel 4 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 11 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 12 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 13 |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 13 |  | Titel geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 15 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Titel 5 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 18 |  | Titel geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 18 Abs. 1 |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 18 Abs. 2 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 18 Abs. 3 |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 18 Abs. 4 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Titel 6 |  | aufgehoben |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 19 |  | geändert |  | 05-136 |  |
+| 09.11.2005 |  | 01.01.2006 |  | Art. 19 |  | Titel geändert |  | 05-136 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 7 Abs. 2 |  | geändert |  | 21-017 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 13 Abs. 1 |  | geändert |  | 21-017 |  |
+| 17.02.2021 |  | 01.04.2021 |  | Art. 18 Abs. 1 |  | geändert |  | 21-017 |  |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Titel 1
-Art. 1
-Art. 1
-Art. 1
-Titel 2
-Art. 2
-Art. 3
-Art. 4
-Art. 5a
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 6
-Art. 7 Abs. 1
-Art. 7 Abs. 1
-Art. 7 Abs. 3
-Art. 7 Abs. 3
-Art. 8
-Titel 3
-Art. 9
-Art. 9
-Art. 9
-Art. 10
-Art. 10
-Titel 4
-Art. 11
-Art. 12
-Art. 13
-Art. 13
-Art. 13
-Art. 13
-Art. 13
-Art. 14
-Art. 15
-Art. 15
-Art. 16
 
-Beschluss
-05.11.1997
-09.11.2005
-09.11.2005
-09.11.2005
-22.11.2003
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-27.01.1999
-27.01.1999
-20.02.2002
-22.10.2003
-22.11.2003
-09.11.2005
-09.11.2005
-20.02.2002
-09.11.2005
-22.11.2003
-09.11.2005
-09.11.2005
-09.11.2005
-20.02.2002
-22.11.2003
-09.11.2005
-22.11.2003
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-27.01.1999
-27.01.1999
-20.02.2002
-09.11.2005
-09.11.2005
-20.02.2002
-20.02.2002
-09.11.2005
-20.02.2002
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | BAG-Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Erlass |  | 05.11.1997 |  | 01.01.1998 |  | Erstfassung |  | 97-112 |  |
+| Erlasstitel |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Ingress |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Titel 1 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 1 |  | 22.11.2003 |  | 01.01.2004 |  | geändert |  | 03-97 |  |
+| Art. 1 |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Art. 1 |  | 09.11.2005 |  | 01.01.2006 |  | Titel geändert |  | 05-136 |  |
+| Titel 2 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 2 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 3 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 4 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 5a |  | 09.11.2005 |  | 01.01.2006 |  | eingefügt |  | 05-136 |  |
+| Art. 6 |  | 27.01.1999 |  | 01.04.1999 |  | Titel geändert |  | 99-21 |  |
+| Art. 6 |  | 27.01.1999 |  | 01.04.1999 |  | geändert |  | 99-21 |  |
+| Art. 6 |  | 20.02.2002 |  | 01.05.2002 |  | geändert |  | 02-18 |  |
+| Art. 6 |  | 22.10.2003 |  | 01.01.2004 |  | Titel geändert |  | 03-97 |  |
+| Art. 6 |  | 22.11.2003 |  | 01.01.2004 |  | geändert |  | 03-97 |  |
+| Art. 6 |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Art. 6 |  | 09.11.2005 |  | 01.01.2006 |  | Titel geändert |  | 05-136 |  |
+| Art. 7 Abs. 1 |  | 20.02.2002 |  | 01.05.2002 |  | geändert |  | 02-18 |  |
+| Art. 7 Abs. 1 |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Art. 7 Abs. 2 |  | 17.02.2021 |  | 01.04.2021 |  | geändert |  | 21-017 |  |
+| Art. 7 Abs. 3 |  | 22.11.2003 |  | 01.01.2004 |  | geändert |  | 03-97 |  |
+| Art. 7 Abs. 3 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 8 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Titel 3 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 9 |  | 20.02.2002 |  | 01.05.2002 |  | geändert |  | 02-18 |  |
+| Art. 9 |  | 22.11.2003 |  | 01.01.2004 |  | geändert |  | 03-97 |  |
+| Art. 9 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 10 |  | 22.11.2003 |  | 01.01.2004 |  | geändert |  | 03-97 |  |
+| Art. 10 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Titel 4 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 11 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 12 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 13 |  | 27.01.1999 |  | 01.04.1999 |  | Titel geändert |  | 99-21 |  |
+| Art. 13 |  | 27.01.1999 |  | 01.04.1999 |  | geändert |  | 99-21 |  |
+| Art. 13 |  | 20.02.2002 |  | 01.05.2002 |  | geändert |  | 02-18 |  |
+| Art. 13 |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Art. 13 |  | 09.11.2005 |  | 01.01.2006 |  | Titel geändert |  | 05-136 |  |
+| Art. 13 Abs. 1 |  | 17.02.2021 |  | 01.04.2021 |  | geändert |  | 21-017 |  |
+| Art. 14 |  | 20.02.2002 |  | 01.05.2002 |  | aufgehoben |  | 02-18 |  |
+| Art. 15 |  | 20.02.2002 |  | 01.05.2002 |  | geändert |  | 02-18 |  |
+| Art. 15 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 16 |  | 20.02.2002 |  | 01.05.2002 |  | geändert |  | 02-18 |  |
+| Art. 16 |  | 22.10.2003 |  | 01.01.2004 |  | aufgehoben |  | 03-97 |  |
+| Art. 17 |  | 22.10.2003 |  | 01.01.2004 |  | aufgehoben |  | 03-97 |  |
+| Titel 5 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 18 |  | 09.11.2005 |  | 01.01.2006 |  | Titel geändert |  | 05-136 |  |
+| Art. 18 Abs. 1 |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Art. 18 Abs. 1 |  | 17.02.2021 |  | 01.04.2021 |  | geändert |  | 21-017 |  |
+| Art. 18 Abs. 2 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 18 Abs. 3 |  | 22.11.2003 |  | 01.01.2004 |  | geändert |  | 03-97 |  |
+| Art. 18 Abs. 3 |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Art. 18 Abs. 4 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Titel 6 |  | 09.11.2005 |  | 01.01.2006 |  | aufgehoben |  | 05-136 |  |
+| Art. 19 |  | 09.11.2005 |  | 01.01.2006 |  | geändert |  | 05-136 |  |
+| Art. 19 |  | 09.11.2005 |  | 01.01.2006 |  | Titel geändert |  | 05-136 |  |
 
-Inkrafttreten
-01.01.1998
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.04.1999
-01.04.1999
-01.05.2002
-01.01.2004
-01.01.2004
-01.01.2006
-01.01.2006
-01.05.2002
-01.01.2006
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.05.2002
-01.01.2004
-01.01.2006
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.04.1999
-01.04.1999
-01.05.2002
-01.01.2006
-01.01.2006
-01.05.2002
-01.05.2002
-01.01.2006
-01.05.2002
-
-Änderung
-Erstfassung
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-
-BAG-Fundstelle
-97-112
-05-136
-05-136
-05-136
-03-97
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-05-136
-99-21
-99-21
-02-18
-03-97
-03-97
-05-136
-05-136
-02-18
-05-136
-03-97
-05-136
-05-136
-05-136
-02-18
-03-97
-05-136
-03-97
-05-136
-05-136
-05-136
-05-136
-99-21
-99-21
-02-18
-05-136
-05-136
-02-18
-02-18
-05-136
-02-18
-
-915.11
-Element
-Art. 16
-Art. 17
-Titel 5
-Art. 18
-Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 3
-Art. 18 Abs. 4
-Titel 6
-Art. 19
-Art. 19
-
-8
-Beschluss
-22.10.2003
-22.10.2003
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-22.11.2003
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-09.11.2005
-
-Inkrafttreten
-01.01.2004
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-
-Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-
-BAG-Fundstelle
-03-97
-03-97
-05-136
-05-136
-05-136
-05-136
-03-97
-05-136
-05-136
-05-136
-05-136
-05-136
+[^1]: BSG 910.1
