@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.11"
 title: "Gesetz zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie"
 lang: "fr"
-version: "2020-11-06"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.11/versions/6619/show_as_json"
+version: "2021-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.11/versions/6812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi approuvant les mesures urgentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19
 
-du 14.10.2020 (version entrée en vigueur le 06.11.2020)
+du 14.10.2020 (version entrée en vigueur le 01.04.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -79,7 +79,7 @@ Décrète:
 
 <sup>1</sup> Le Conseil d'Etat peut décider de mesures complémentaires pour des cas de rigueur s'il subsiste des montants provenant de mesures abrogées non entièrement utilisés dans le cadre des mesures d'urgence décrites à l'article 2 al. 1.
 
-<sup>2</sup> Le Conseil d'Etat définit les cas de rigueur en tenant notamment compte des réalités économiques du canton et de la situation fiscale des ayants droit économiques bénéficiaires des mesures. Le soutien n'est accordé que si les entreprises étaient rentables ou viables avant le début de la crise du COVID-19.
+<sup>2</sup> Le Conseil d'Etat définit les cas de rigueur en tenant notamment compte des réalités économiques du canton. Le soutien n'est accordé que si les entreprises étaient rentables ou viables avant le début de la crise du COVID-19.
 
 <sup>3</sup> Le montant total du coût des mesures complémentaires pour des cas de rigueur ne peut dépasser 15 millions de francs.
 
@@ -108,9 +108,11 @@ Décrète:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 14.10.2020 | Acte | acte de base | 06.11.2020 | 2020_138 |
+| 23.03.2021 | Art. 6 al. 2 | modifié | 01.04.2021 | 2021_038 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.10.2020 | 06.11.2020 | 2020_138 |
+| Art. 6 al. 2 | modifié | 23.03.2021 | 01.04.2021 | 2021_038 |
