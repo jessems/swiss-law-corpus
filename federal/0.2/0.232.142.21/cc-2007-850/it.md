@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Regolamento di esecuzione del 7 dicembre 2006 della Convenzione sul brevetto europeo (RE CBE 2000) (con R sulle tasse)"
 short: "RE CBE 2000"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2007-850-20210101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2007-850-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -24,7 +24,7 @@ Approvato dal Consiglio d’amministrazione il 7 dicembre 2006
 
 Entrato in vigore per la Svizzera il 13 dicembre 2007
 
-(Stato 1° gennaio 2021)
+(Stato 1° aprile 2021)
 
 # Parte prima: Disposizioni di applicazione della parte prima della Convenzione
 
@@ -218,19 +218,11 @@ Dal giorno in cui un terzo fornisce la prova di aver avviato una procedura nazio
 
 ### Regola 19Menzione dell’inventore
 
-(1) La menzione dell’inventore deve essere fatta nella richiesta di concessione del brevetto europeo. Tuttavia, se il richiedente non è l’inventore o l’unico inventore, questa menzione deve essere fatta in un documento distinto. Essa deve contenere il cognome, i nomi e l’indirizzo completo dell’inventore, la dichiarazione di cui all’articolo 81 e la firma del richiedente o quella del suo mandatario.
+(1) La menzione dell’inventore deve essere fatta nella richiesta di concessione del brevetto europeo. Tuttavia, se il richiedente non è l’inventore o l’unico inventore, questa menzione deve essere fatta in un documento distinto. Essa deve contenere il cognome, i nomi, lo Stato sul cui territorio egli risiede e il domicilio dell’inventore, la dichiarazione di cui all’articolo 81 e la firma del richiedente o quella del suo mandatario.[^14]
 
 (2) L’Ufficio europeo dei brevetti non verifica l’esattezza della menzione dell’inventore.
 
-(3) Se il richiedente non è l’inventore o l’unico inventore, l’Ufficio europeo dei brevetti informa l’inventore menzionato delle indicazioni contenute nella menzione e delle indicazioni seguenti:
-
-- a) il numero della domanda di brevetto europeo;
-- b) la data di deposito della domanda di brevetto europeo e, se è stata rivendicata una priorità, data, Stato e numero di deposito della domanda anteriore;
-- c) il nome del richiedente;
-- d) il titolo dell’invenzione;
-- e) gli Stati contraenti designati.
-
-(4) Il richiedente e l’inventore non possono prevalersi dell’omissione della notificazione di cui al paragrafo 3 né degli errori in essa contenuti.
+(3) e (4) …[^15]
 
 ### Regola 20Pubblicazione della menzione dell’inventore
 
@@ -303,7 +295,7 @@ Il richiedente deve, entro un termine di quattro mesi a decorrere dal deposito d
 Le invenzioni biotecnologiche sono brevettabili anche se hanno quale oggetto:
 
 - a) un materiale biologico che viene isolato dal suo ambiente naturale o viene prodotto per il tramite di un procedimento tecnico, anche se esisteva già in natura;
-- b)[^14] impregiudicata la regola 28 paragrafo 2, piante o animali, se l’eseguibilità dell’invenzione non è tecnicamente limitata a una determinata varietà vegetale o razza animale;
+- b)[^16] impregiudicata la regola 28 paragrafo 2, piante o animali, se l’eseguibilità dell’invenzione non è tecnicamente limitata a una determinata varietà vegetale o razza animale;
 - c) un procedimento microbiologico o un altro procedimento tecnico oppure un prodotto ottenuto mediante tali procedimenti, sempre che non si tratti di una varietà vegetale o razza animale.
 
 ### Regola 28Eccezioni alla brevettabilità
@@ -315,7 +307,7 @@ Le invenzioni biotecnologiche sono brevettabili anche se hanno quale oggetto:
 - c) l’impiego di embrioni umani a fini industriali o commerciali;
 - d) i procedimenti per modificare l’identità genetica degli animali, atti a provocare loro sofferenze senza utilità medica sostanziale per l’uomo o l’animale, nonché gli animali risultanti da siffatti procedimenti.
 
-(2) Conformemente all’articolo 53 lettera b), i brevetti europei non vengono concessi per le varietà vegetali o le razze animali ottenute con procedimenti essenzialmente biologici.[^15]
+(2) Conformemente all’articolo 53 lettera b), i brevetti europei non vengono concessi per le varietà vegetali o le razze animali ottenute con procedimenti essenzialmente biologici.[^17]
 
 ### Regola 29Il corpo umano e i suoi elementi
 
@@ -337,7 +329,7 @@ Le invenzioni biotecnologiche sono brevettabili anche se hanno quale oggetto:
 
 (1) Se concerne o impiega materiale biologico non accessibile al pubblico e che non può essere descritto nella domanda di brevetto europeo in modo da permettere ad un esperto del ramo di attuarla, un’invenzione è considerata esposta conformemente alle disposizioni dell’articolo 83 unicamente se:
 
-- a) un campione del materiale biologico è stato depositato, al più tardi alla data di deposito della domanda, presso un’autorità di deposito abilitata in conformità alle condizioni del Trattato di Budapest sul riconoscimento internazionale del deposito di microrganismi ai fini della procedura in materia di brevetti del 28 aprile 1977[^16];
+- a) un campione del materiale biologico è stato depositato, al più tardi alla data di deposito della domanda, presso un’autorità di deposito abilitata in conformità alle condizioni del Trattato di Budapest sul riconoscimento internazionale del deposito di microrganismi ai fini della procedura in materia di brevetti del 28 aprile 1977[^18];
 - b) la domanda, quale è stata depositata, contiene le informazioni pertinenti di cui il richiedente dispone sulle caratteristiche del materiale biologico;
 - c) la domanda indica l’autorità di deposito e il numero di entrata del materiale biologico depositato; e
 - d) – nel caso in cui il materiale biologico non è stato depositato dal richiedente il nome e l’indirizzo del depositante sono indicati nella domanda e all’Ufficio europeo dei brevetti è fornito un documento che prova che il depositante ha autorizzato il richiedente a riferirsi nella domanda al materiale biologico depositato e ha consentito senza riserve ed irrevocabilmente a mettere a disposizione del pubblico il materiale biologico, conformemente alla regola 33.
@@ -350,7 +342,7 @@ Le invenzioni biotecnologiche sono brevettabili anche se hanno quale oggetto:
 
 È applicabile il termine che scade per primo. La comunicazione di queste indicazioni significa che il richiedente consente, senza riserve e in modo irrevocabile, a mettere il materiale biologico depositato a disposizione del pubblico, conformemente alle disposizioni della regola 33.
 
-### Regola 32[^17]Soluzione dell’esperto
+### Regola 32[^19]Soluzione dell’esperto
 
 (1) Fino al termine dei preparativi tecnici in vista della pubblicazione della domanda di brevetto europeo, il richiedente può informare l’Ufficio europeo dei brevetti che:
 
@@ -379,7 +371,7 @@ L’obbligo di utilizzare il materiale biologico al solo scopo sperimentale non 
 
 (5) L’Ufficio europeo dei brevetti trasmette all’autorità di deposito, nonché al richiedente o al titolare del brevetto, una copia della richiesta munita della certificazione prevista al paragrafo 4.
 
-(6) L’Ufficio europeo dei brevetti pubblica nella sua Gazzetta ufficiale l’elenco delle autorità di deposito abilitate per l’applicazione delle regole 31, 33 e 34.[^18]
+(6) L’Ufficio europeo dei brevetti pubblica nella sua Gazzetta ufficiale l’elenco delle autorità di deposito abilitate per l’applicazione delle regole 31, 33 e 34.[^20]
 
 ### Regola 34Nuovo deposito di materiale biologico
 
@@ -401,13 +393,13 @@ Se materiale biologico depositato conformemente alla regola 31 cessa di essere a
 
 ### Regola 36Domande divisionali europee
 
-(1) Il richiedente può depositare una domanda divisionale relativa a una domanda anteriore di brevetto europeo ancora pendente.[^19]
+(1) Il richiedente può depositare una domanda divisionale relativa a una domanda anteriore di brevetto europeo ancora pendente.[^21]
 
-(2) Una domanda divisionale deve essere redatta nella lingua della procedura della domanda anteriore. Può essere depositata nella lingua della domanda anteriore se quest’ultima non è stata redatta in una lingua ufficiale dell’Ufficio europeo dei brevetti; una traduzione nella lingua della procedura della domanda anteriore deve essere presentata entro due mesi a decorrere dal deposito della domanda divisionale. La domanda divisionale deve essere depositata presso l’Ufficio europeo dei brevetti a Monaco, L’Aia o Berlino.[^20]
+(2) Una domanda divisionale deve essere redatta nella lingua della procedura della domanda anteriore. Può essere depositata nella lingua della domanda anteriore se quest’ultima non è stata redatta in una lingua ufficiale dell’Ufficio europeo dei brevetti; una traduzione nella lingua della procedura della domanda anteriore deve essere presentata entro due mesi a decorrere dal deposito della domanda divisionale. La domanda divisionale deve essere depositata presso l’Ufficio europeo dei brevetti a Monaco, L’Aia o Berlino.[^22]
 
 (3) Le tasse di deposito e di ricerca devono essere pagate per ogni domanda divisionale, entro un mese dal suo deposito. Se la tassa di deposito o di ricerca non è pagata in tempo, la domanda è considerata ritirata.
 
-(4) La tassa di designazione deve essere pagata entro sei mesi dalla data in cui il Bollettino europeo dei brevetti ha menzionato la pubblicazione del rapporto di ricerca europea per la domanda divisionale. È applicabile la disposizione della regola 39, paragrafi 2 e 3.[^21]
+(4) La tassa di designazione deve essere pagata entro sei mesi dalla data in cui il Bollettino europeo dei brevetti ha menzionato la pubblicazione del rapporto di ricerca europea per la domanda divisionale. È applicabile la disposizione della regola 39, paragrafi 2 e 3.[^23]
 
 ### Regola 37Trasmissione delle domande di brevetto europeo
 
@@ -418,7 +410,7 @@ Se materiale biologico depositato conformemente alla regola 31 cessa di essere a
 
 (2) Una domanda di brevetto europeo che non perviene all’Ufficio europeo dei brevetti entro un termine di quattordici mesi a decorrere dal deposito oppure, se una priorità è stata rivendicata, a decorrere dalla data di priorità, è considerata ritirata. Sono rimborsate le tasse già pagate per questa domanda.
 
-### Regola 38[^22]Tassa di deposito e tassa di ricerca
+### Regola 38[^24]Tassa di deposito e tassa di ricerca
 
 (1) La tassa di deposito e la tassa di ricerca devono essere pagate entro il termine di un mese a decorrere dal deposito della domanda di brevetto europeo.
 
@@ -426,9 +418,9 @@ Se materiale biologico depositato conformemente alla regola 31 cessa di essere a
 
 (3) La tassa di cui al paragrafo 2 deve essere pagata entro un mese dal deposito della domanda di brevetto europeo o entro un mese dal deposito del primo gruppo di rivendicazioni o entro un mese dal deposito della copia certificata ai sensi della regola 40 capoverso 3, secondo il termine che scade più tardi.
 
-(4) Il regolamento sulle tasse può prevedere una tassa suppletiva in aggiunta alla tassa di deposito per le domande divisionali depositate sulla base di una domanda anteriore a sua volta divisionale.[^23]
+(4) Il regolamento sulle tasse può prevedere una tassa suppletiva in aggiunta alla tassa di deposito per le domande divisionali depositate sulla base di una domanda anteriore a sua volta divisionale.[^25]
 
-### Regola 39[^24] Tasse di designazione
+### Regola 39[^26] Tasse di designazione
 
 (1) La tassa di designazione deve essere pagata entro sei mesi dalla data in cui il Bollettino europeo dei brevetti ha menzionato la pubblicazione del rapporto di ricerca europea.
 
@@ -513,7 +505,7 @@ Se materiale biologico depositato conformemente alla regola 31 cessa di essere a
 
 ### Regola 45Rivendicazioni soggette a tassa
 
-(1) Se una domanda di brevetto europeo contiene più di quindici rivendicazioni, per la sedicesima rivendicazione e per ogni rivendicazione ulteriore devono essere versate tasse di rivendicazione conformemente al regolamento relativo alle tasse.[^25]
+(1) Se una domanda di brevetto europeo contiene più di quindici rivendicazioni, per la sedicesima rivendicazione e per ogni rivendicazione ulteriore devono essere versate tasse di rivendicazione conformemente al regolamento relativo alle tasse.[^27]
 
 (2) Le tasse di rivendicazione devono essere pagate entro un mese a decorrere dal deposito del primo gruppo di rivendicazioni. Le tasse di rivendicazione, qualora non siano pagate entro i termini, possono essere pagate entro il termine di un mese a decorrere dalla notificazione dell’inosservanza del termine fissato.
 
@@ -573,7 +565,7 @@ Se materiale biologico depositato conformemente alla regola 31 cessa di essere a
 
 (2) I documenti della domanda devono essere presentati in modo che consentano la riproduzione elettronica e diretta, in particolare mediante scansione, fotografia, procedimento elettrostatico, stampa offset e microfilm, in numero illimitato di esemplari. I fogli non devono presentare strappi né essere spiegazzati o piegati. Una sola facciata dei fogli deve essere utilizzata.
 
-(3) I documenti della domanda devono essere presentati su carta flessibile, forte, bianca, liscia, non lucida e resistente, nel formato A4 (29,7 cm × 21 cm). Fatti salvi il paragrafo 9 e la regola 46 paragrafo 2 lettera h), ogni foglio deve essere utilizzato in modo che i lati corti si trovino in alto e in basso (senso verticale).[^26]
+(3) I documenti della domanda devono essere presentati su carta flessibile, forte, bianca, liscia, non lucida e resistente, nel formato A4 (29,7 cm × 21 cm). Fatti salvi il paragrafo 9 e la regola 46 paragrafo 2 lettera h), ogni foglio deve essere utilizzato in modo che i lati corti si trovino in alto e in basso (senso verticale).[^28]
 
 (4) Ogni documento della domanda (richiesta, descrizione, rivendicazioni, disegni, estratto) deve incominciare su un nuovo foglio. Tutti i fogli devono essere riuniti in modo da poter essere facilmente sfogliati, separati e nuovamente riuniti.
 
@@ -599,7 +591,7 @@ Le dimensioni massime raccomandate per i margini di cui sopra sono le seguenti:
 
 (9) La richiesta di concessione del brevetto europeo, la descrizione, le rivendicazioni e l’estratto non devono contenere disegni. La descrizione, le rivendicazioni e l’estratto possono contenere formule chimiche o matematiche. La descrizione e l’estratto possono contenere tabelle. Le rivendicazioni possono contenere tabelle soltanto se il loro oggetto ne fa apparire l’interesse. Le tabelle e le formule matematiche o chimiche possono essere disposte orizzontalmente sul foglio se non possono essere presentate convenientemente nel senso verticale. Le tabelle o le formule matematiche o chimiche, disposte orizzontalmente, devono essere presentate in modo che le loro parti superiori siano poste sul lato sinistro del foglio.
 
-(10) I valori devono essere espressi nelle unità degli standard internazionali e, se il caso specifico lo giustifica, nel sistema metrico utilizzando le unità del Sistema Internazionale. Inoltre, ogni indicazione che non risponda a tale esigenza dovrà essere espressa nelle unità degli standard internazionali. Si devono utilizzare soltanto termini, formule, segni e simboli tecnici generalmente accettati nel ramo.[^27]
+(10) I valori devono essere espressi nelle unità degli standard internazionali e, se il caso specifico lo giustifica, nel sistema metrico utilizzando le unità del Sistema Internazionale. Inoltre, ogni indicazione che non risponda a tale esigenza dovrà essere espressa nelle unità degli standard internazionali. Si devono utilizzare soltanto termini, formule, segni e simboli tecnici generalmente accettati nel ramo.[^29]
 
 (11) La terminologia e i segni della domanda di brevetto europeo devono essere uniformi.
 
@@ -617,9 +609,9 @@ Le dimensioni massime raccomandate per i margini di cui sopra sono le seguenti:
 
 ### Regola 51Pagamento delle tasse annuali
 
-(1) Il pagamento delle tasse annuali per una domanda di brevetto europeo è esigibile, per ogni anno successivo, l’ultimo giorno del mese omonimo di quello del deposito della domanda di brevetto europeo. La tassa annuale per il terzo anno può essere validamente pagata al più presto sei mesi prima della sua scadenza. Le tasse annuali successive possono essere validamente pagate al più presto tre mesi prima della loro scadenza.[^28]
+(1) Il pagamento delle tasse annuali per una domanda di brevetto europeo è esigibile, per ogni anno successivo, l’ultimo giorno del mese omonimo di quello del deposito della domanda di brevetto europeo. La tassa annuale per il terzo anno può essere validamente pagata al più presto sei mesi prima della sua scadenza. Le tasse annuali successive possono essere validamente pagate al più presto tre mesi prima della loro scadenza.[^30]
 
-(2) Se una tassa annuale non viene pagata entro la scadenza di cui al paragrafo 1, può essere ancora validamente pagata entro sei mesi a decorrere dalla scadenza versando, entro detto termine, una soprattassa. La conseguenza giuridica di cui all’articolo 86 capoverso 1 diventa effettiva allo scadere del termine di sei mesi.[^29]
+(2) Se una tassa annuale non viene pagata entro la scadenza di cui al paragrafo 1, può essere ancora validamente pagata entro sei mesi a decorrere dalla scadenza versando, entro detto termine, una soprattassa. La conseguenza giuridica di cui all’articolo 86 capoverso 1 diventa effettiva allo scadere del termine di sei mesi.[^31]
 
 (3) Le tasse annue esigibili per una domanda anteriore alla data in cui viene depositata una domanda divisionale devono essere pagate anche per la domanda divisionale e sono esigibili quando questa viene depositata. Queste tasse, nonché qualsiasi tassa annua esigibile entro quattro mesi a decorrere dal deposito della domanda divisionale, possono essere pagate senza soprattassa entro il termine suddetto. Sono applicabili le disposizioni del paragrafo 2.
 
@@ -657,7 +649,7 @@ Le dimensioni massime raccomandate per i margini di cui sopra sono le seguenti:
 
 (2) La copia della domanda anteriore è considerata debitamente prodotta se una copia di tale domanda, a disposizione dell’Ufficio europeo dei brevetti, viene allegata all’inserto della domanda di brevetto europeo secondo le modalità stabilite dal Presidente dell’Ufficio europeo dei brevetti.
 
-(3) Se la domanda anteriore non è redatta in una delle lingue ufficiali dell’Ufficio europeo dei brevetti e l’efficacia del diritto di priorità è rilevante per l’apprezzamento della brevettabilità dell’invenzione, l’Ufficio europeo dei brevetti invita il richiedente o il titolare del brevetto europeo a presentare una traduzione della domanda in una delle lingue ufficiali entro un termine da stabilire. In luogo della traduzione può essere presentata una dichiarazione nella quale si attesti che la domanda di brevetto europeo è una traduzione integrale della domanda anteriore. Sono applicabili le disposizioni del paragrafo 2. Se la traduzione della domanda anteriore non è presentata entro il termine stabilito, il diritto di priorità della domanda decade per la domanda di brevetto europeo o per il brevetto europeo. Il richiedente o il titolare del brevetto europeo viene informato di tale situazione.[^30]
+(3) Se la domanda anteriore non è redatta in una delle lingue ufficiali dell’Ufficio europeo dei brevetti e l’efficacia del diritto di priorità è rilevante per l’apprezzamento della brevettabilità dell’invenzione, l’Ufficio europeo dei brevetti invita il richiedente o il titolare del brevetto europeo a presentare una traduzione della domanda in una delle lingue ufficiali entro un termine da stabilire. In luogo della traduzione può essere presentata una dichiarazione nella quale si attesti che la domanda di brevetto europeo è una traduzione integrale della domanda anteriore. Sono applicabili le disposizioni del paragrafo 2. Se la traduzione della domanda anteriore non è presentata entro il termine stabilito, il diritto di priorità della domanda decade per la domanda di brevetto europeo o per il brevetto europeo. Il richiedente o il titolare del brevetto europeo viene informato di tale situazione.[^32]
 
 ### Regola 54Rilascio di documenti di priorità
 
@@ -696,7 +688,7 @@ Se dall’esame ai sensi dell’articolo 90 paragrafo 1 risulta che la domanda n
 
 Se a una domanda di brevetto europeo è stata riconosciuta una data di deposito, l’Ufficio europeo dei brevetti esamina, a norma dell’articolo 90 paragrafo 3 se:
 
-- a)[^31] è stata presentata entro i termini una traduzione della domanda richiesta conformemente alle disposizioni dell’articolo 14 paragrafo 2, della regola 36 paragrafo 2 secondo periodo o della regola 40 paragrafo 3 secondo periodo;
+- a)[^33] è stata presentata entro i termini una traduzione della domanda richiesta conformemente alle disposizioni dell’articolo 14 paragrafo 2, della regola 36 paragrafo 2 secondo periodo o della regola 40 paragrafo 3 secondo periodo;
 - b) la richiesta di concessione del brevetto europeo soddisfa le condizioni della regola 41;
 - c) la domanda contiene una o più rivendicazioni ai sensi dell’articolo 78 paragrafo 1 lettera c) oppure un riferimento ad una domanda anteriore a norma della regola 40 paragrafi 1 lettera c), 2 e 3, dal quale risulti che esso sostituisce anche le rivendicazioni;
 - d) la domanda contiene un estratto ai sensi dell’articolo 78 paragrafo 1 lettera e);
@@ -704,8 +696,8 @@ Se a una domanda di brevetto europeo è stata riconosciuta una data di deposito,
 - f) la menzione dell’inventore è stata fatta in conformità alla regola 19 paragrafo 1;
 - g) ove occorra, sono state soddisfatte le esigenze delle regole 52 e 53 relative alla rivendicazione di priorità;
 - h) ove occorra, sono state soddisfatte le condizioni dell’articolo 133 paragrafo 2;
-- i) la domanda soddisfa le condizioni previste dalla regola 46 e dalla regola 49 paragrafi 1–9 e 12*a*–12*d*[^32];
-- j)[^33] la domanda soddisfa le condizioni previste dalla regola 30.
+- i) la domanda soddisfa le condizioni previste dalla regola 46 e dalla regola 49 paragrafi 1–9 e 12*a*–12*d*[^34];
+- j)[^35] la domanda soddisfa le condizioni previste dalla regola 30.
 
 ### Regola 58Correzione di irregolarità nei documenti della domanda
 
@@ -743,13 +735,13 @@ Se non sono stati presentati in tempo utile il numero di deposito della domanda 
 
 (2) Il parere di cui al paragrafo 1 non è pubblicato insieme al rapporto di ricerca.
 
-### Regola 62a[^34]Domande contenenti più rivendicazioni indipendenti
+### Regola 62a[^36]Domande contenenti più rivendicazioni indipendenti
 
 (1) Se ritiene che le rivendicazioni nel testo depositato inizialmente non sono conformi alla regola 43 paragrafo 2, l’Ufficio europeo dei brevetti invita il richiedente a indicare, entro un termine di due mesi, le rivendicazioni conformi alla regola 43 paragrafo 2 sulla base delle quali deve essere effettuata la ricerca. Se il richiedente non fornisce queste indicazioni entro i termini, la ricerca viene effettuata sulla base della prima rivendicazione in ogni categoria.
 
 (2) La divisione di esame invita il richiedente a limitare le rivendicazioni agli elementi oggetto della ricerca, salvo se constata che l’obiezione secondo il paragrafo 1 non era giustificata.
 
-### Regola 63[^35]Ricerca incompleta
+### Regola 63[^37]Ricerca incompleta
 
 (1) Se l’Ufficio europeo dei brevetti stima che la domanda di brevetto europeo non è conforme alla Convenzione, a tal punto che una ricerca significativa sullo stato della tecnica non può essere effettuata nei riguardi di tutti gli elementi rivendicati o di una parte di essi, invita il richiedente a presentare, entro un termine di due mesi, una dichiarazione che indichi gli elementi oggetto della ricerca.
 
@@ -759,7 +751,7 @@ Se non sono stati presentati in tempo utile il numero di deposito della domanda 
 
 ### Regola 64Rapporto di ricerca europea in caso di assenza di unità dell’invenzione
 
-(1) L’Ufficio europeo dei brevetti, qualora stimi che la domanda di brevetto europeo non soddisfa l’esigenza concernente l’unità dell’invenzione, redige un rapporto parziale di ricerca per le parti della domanda di brevetto europeo che si riferiscono all’invenzione o a più invenzioni ai sensi dell’articolo 82, citata in primo luogo nelle rivendicazioni. Esso comunica al richiedente che se il rapporto di ricerca europea deve coprire le altre invenzioni, una nuova tassa di ricerca deve essere pagata per ogni altra invenzione entro un termine di due mesi. Il rapporto di ricerca europea viene redatto per le parti della domanda di brevetto europeo che si riferiscono alle invenzioni per le quali le tasse di ricerca sono state pagate.[^36]
+(1) L’Ufficio europeo dei brevetti, qualora stimi che la domanda di brevetto europeo non soddisfa l’esigenza concernente l’unità dell’invenzione, redige un rapporto parziale di ricerca per le parti della domanda di brevetto europeo che si riferiscono all’invenzione o a più invenzioni ai sensi dell’articolo 82, citata in primo luogo nelle rivendicazioni. Esso comunica al richiedente che se il rapporto di ricerca europea deve coprire le altre invenzioni, una nuova tassa di ricerca deve essere pagata per ogni altra invenzione entro un termine di due mesi. Il rapporto di ricerca europea viene redatto per le parti della domanda di brevetto europeo che si riferiscono alle invenzioni per le quali le tasse di ricerca sono state pagate.[^38]
 
 (2) Ogni tassa pagata a norma del paragrafo 1 viene rimborsata se, nel corso dell’esame della domanda di brevetto europeo, il richiedente ne fa domanda e se la divisione di esame costata che la comunicazione di cui al paragrafo 1 non era giustificata.
 
@@ -789,7 +781,7 @@ L’Ufficio europeo dei brevetti redige il rapporto di ricerca europea e, contem
 
 (4) Se le rivendicazioni non sono state presentate alla data di deposito, occorre indicarlo al momento della pubblicazione. Se, prima della fine dei preparativi tecnici per la pubblicazione della domanda di brevetto europeo, le rivendicazioni sono state modificate conformemente alla regola 137 paragrafo 2, la pubblicazione contiene sia le rivendicazioni nel testo depositato inizialmente sia le rivendicazioni nuove o modificate.
 
-### Regola 69[^37]Informazioni concernenti la pubblicazione
+### Regola 69[^39]Informazioni concernenti la pubblicazione
 
 (1) L’Ufficio europeo dei brevetti notifica al richiedente la data in cui il Bollettino europeo dei brevetti ha menzionato la pubblicazione del rapporto di ricerca europea e richiama la sua attenzione sulle disposizioni della regola 70 paragrafo 1, dell’articolo 94 paragrafo 2 e della regola 70*a* paragrafo 1.
 
@@ -805,7 +797,7 @@ L’Ufficio europeo dei brevetti redige il rapporto di ricerca europea e, contem
 
 ## Capitolo IV: Esame da parte della divisione di esame
 
-### Regola 70a[^38]Risposta al rapporto di ricerca europea ampliato
+### Regola 70a[^40]Risposta al rapporto di ricerca europea ampliato
 
 (1) Nel parere allegato al rapporto di ricerca europea, l’Ufficio europeo dei brevetti dà la possibilità al richiedente di prendere posizione in merito al rapporto di ricerca europea ampliato e, se del caso, lo invita a rimediare alle irregolarità constatate nel summenzionato parere e a modificare la descrizione, le rivendicazioni e i disegni entro il termine previsto alla regola 70 paragrafo 1.
 
@@ -813,7 +805,7 @@ L’Ufficio europeo dei brevetti redige il rapporto di ricerca europea e, contem
 
 (3) Se il richiedente non ottempera all’invito di cui al paragrafo 1 o 2 oppure non prende posizione in merito, la domanda è considerata ritirata.
 
-### Regola 70b[^39]Richiesta di una copia dei risultati della ricerca
+### Regola 70b[^41]Richiesta di una copia dei risultati della ricerca
 
 (1) Qualora, al momento in cui la divisione di esame diventa competente, l’Ufficio europeo dei brevetti constati che il richiedente non ha presentato la copia in virtù della regola 141 paragrafo 1 e questa non è considerata debitamente prodotta ai sensi della regola 141 paragrafo 2, l’Ufficio invita il richiedente a presentare, entro un termine di due mesi, tale copia o a presentare una dichiarazione in cui asserisce di non disporre dei risultati della ricerca ai sensi della regola 141 paragrafo 1.
 
@@ -825,19 +817,19 @@ L’Ufficio europeo dei brevetti redige il rapporto di ricerca europea e, contem
 
 (2) Ogni notificazione fatta a norma dell’articolo 94 paragrafo 3, deve essere motivata e indicare, se del caso, tutti i motivi che ostano alla concessione del brevetto europeo.
 
-(3) Prima di prendere la decisione di concedere il brevetto europeo, la divisione di esame notifica al richiedente il testo in cui essa intende concedere il brevetto europeo e i relativi dati bibliografici e lo invita, entro un termine di quattro mesi, a pagare le tasse di concessione e di pubblicazione e a presentare una traduzione delle rivendicazioni nelle due lingue ufficiali dell’Ufficio europeo dei brevetti diverse da quelle della procedura.[^40]
+(3) Prima di prendere la decisione di concedere il brevetto europeo, la divisione di esame notifica al richiedente il testo in cui essa intende concedere il brevetto europeo e i relativi dati bibliografici e lo invita, entro un termine di quattro mesi, a pagare le tasse di concessione e di pubblicazione e a presentare una traduzione delle rivendicazioni nelle due lingue ufficiali dell’Ufficio europeo dei brevetti diverse da quelle della procedura.[^42]
 
-(4) Se il testo previsto per la concessione del brevetto europeo comporta più di quindici rivendicazioni, la divisione di esame invita il richiedente a pagare, entro il termine previsto dal paragrafo 3, le tasse di rivendicazione per la sedicesima rivendicazione e per tutte le rivendicazioni supplementari, nella misura in cui tali tasse non siano già state pagate in virtù della regola 45 o della regola 162.[^41]
+(4) Se il testo previsto per la concessione del brevetto europeo comporta più di quindici rivendicazioni, la divisione di esame invita il richiedente a pagare, entro il termine previsto dal paragrafo 3, le tasse di rivendicazione per la sedicesima rivendicazione e per tutte le rivendicazioni supplementari, nella misura in cui tali tasse non siano già state pagate in virtù della regola 45 o della regola 162.[^43]
 
-(5) Se il richiedente paga le tasse di cui al paragrafo 3 e, se del caso, del paragrafo 4 entro il termine fissato dal paragrafo 3 e presenta la traduzione di cui al paragrafo 3, si ritiene che egli sia d’accordo con il testo previsto per la concessione notificatogli in virtù del paragrafo 3 e che i dati bibliografici siano stati verificati.[^42]
+(5) Se il richiedente paga le tasse di cui al paragrafo 3 e, se del caso, del paragrafo 4 entro il termine fissato dal paragrafo 3 e presenta la traduzione di cui al paragrafo 3, si ritiene che egli sia d’accordo con il testo previsto per la concessione notificatogli in virtù del paragrafo 3 e che i dati bibliografici siano stati verificati.[^44]
 
-(6) Se il richiedente, entro il termine di cui al paragrafo 3, chiede modifiche o rettifiche motivate del testo notificatogli o non intende derogare all’ultima versione da lui proposta, la divisione di esame emette una nuova notifica in virtù del paragrafo 3 se accetta la posizione del richiedente; in caso contrario riavvia la procedura d’esame.[^43]
+(6) Se il richiedente, entro il termine di cui al paragrafo 3, chiede modifiche o rettifiche motivate del testo notificatogli o non intende derogare all’ultima versione da lui proposta, la divisione di esame emette una nuova notifica in virtù del paragrafo 3 se accetta la posizione del richiedente; in caso contrario riavvia la procedura d’esame.[^45]
 
-(7) Se la tassa di concessione, la tassa di pubblicazione o le tasse di rivendicazione non sono state pagate in tempo utile o se le traduzioni non sono state presentate in tempo utile, la domanda di brevetto europeo è considerata ritirata.[^44]
+(7) Se la tassa di concessione, la tassa di pubblicazione o le tasse di rivendicazione non sono state pagate in tempo utile o se le traduzioni non sono state presentate in tempo utile, la domanda di brevetto europeo è considerata ritirata.[^46]
 
-(8) a (11)[^45] ...
+(8) a (11)[^47] ...
 
-### Regola 71a[^46]Conclusione della procedura di concessione
+### Regola 71a[^48]Conclusione della procedura di concessione
 
 (1) La decisione in merito alla concessione di un brevetto europeo è emessa se sono state pagate tutte le tasse, se è stata presentata una traduzione delle rivendicazioni di brevetto nelle due lingue ufficiali dell’Ufficio europeo dei brevetti diverse da quella della procedura e se è stato raggiunto un accordo sul testo previsto per la concessione. La decisione indica il testo della domanda di brevetto europeo in base al quale il brevetto europeo è concesso.
 
@@ -930,7 +922,7 @@ Impregiudicata la regola 138, la descrizione, le rivendicazioni e i disegni poss
 
 (1) Prima di prendere la decisione di mantenere il brevetto europeo nella sua forma modificata, la divisione di opposizione notifica alle parti che essa intende mantenere il brevetto così modificato e le invita a presentare le loro deduzioni entro il termine di due mesi qualora non siano d’accordo su tale forma.
 
-(2) In caso di disaccordo sul testo notificato dalla divisione di opposizione, l’esame dell’opposizione può essere proseguito. Nel caso contrario, la divisione di opposizione, trascorso il termine di cui al paragrafo 1, invita il titolare del brevetto europeo a pagare entro il termine di tre mesi la tassa dovuta e a presentare una traduzione delle rivendicazioni modificate nelle due lingue dell’Ufficio europeo dei brevetti diverse da quella della procedura. Se in una procedura orale sono state prese decisioni ai sensi dell’articolo 106 paragrafo 2 o dell’articolo 111 paragrafo 2 sulla base di documenti non conformi alla regola 49 paragrafo 8, il titolare del brevetto è invitato a presentare la versione modificata entro il termine di tre mesi in una forma conforme alla regola 49 paragrafo 8.[^47]
+(2) In caso di disaccordo sul testo notificato dalla divisione di opposizione, l’esame dell’opposizione può essere proseguito. Nel caso contrario, la divisione di opposizione, trascorso il termine di cui al paragrafo 1, invita il titolare del brevetto europeo a pagare entro il termine di tre mesi la tassa dovuta e a presentare una traduzione delle rivendicazioni modificate nelle due lingue dell’Ufficio europeo dei brevetti diverse da quella della procedura. Se in una procedura orale sono state prese decisioni ai sensi dell’articolo 106 paragrafo 2 o dell’articolo 111 paragrafo 2 sulla base di documenti non conformi alla regola 49 paragrafo 8, il titolare del brevetto è invitato a presentare la versione modificata entro il termine di tre mesi in una forma conforme alla regola 49 paragrafo 8.[^49]
 
 (3) Se gli atti richiesti nel paragrafo 2 non sono adempiuti entro i termini fissati, possono esserlo ancora validamente entro un termine di due mesi a decorrere dalla notificazione relativa all’inosservanza del termine previsto, sempre che sia versata nel detto termine una soprattassa. In caso contrario il brevetto è revocato.
 
@@ -986,7 +978,7 @@ La divisione di esame decide sulle richieste di limitazione o di revoca del brev
 
 ### Regola 92Condizioni della richiesta
 
-(1) La richiesta di limitazione o di revoca di un brevetto europeo deve essere presentata per scritto in una delle lingue dell’Ufficio europeo dei brevetti. La richiesta può essere presentata anche in una lingua di uno Stato contraente, sempreché una traduzione in una delle lingue dell’Ufficio europeo dei brevetti venga presentata entro i termini di cui alla regola 6 paragrafo 2. Le disposizioni della parte terza del regolamento d’esecuzione si applicano ai documenti presentati nel corso della procedura di limitazione o di revoca.[^48]
+(1) La richiesta di limitazione o di revoca di un brevetto europeo deve essere presentata per scritto in una delle lingue dell’Ufficio europeo dei brevetti. La richiesta può essere presentata anche in una lingua di uno Stato contraente, sempreché una traduzione in una delle lingue dell’Ufficio europeo dei brevetti venga presentata entro i termini di cui alla regola 6 paragrafo 2. Le disposizioni della parte terza del regolamento d’esecuzione si applicano ai documenti presentati nel corso della procedura di limitazione o di revoca.[^50]
 
 (2) La richiesta deve contenere:
 
@@ -1012,7 +1004,7 @@ Se la divisione di esame constata che la richiesta di limitazione o di revoca de
 
 (2) Se una richiesta di limitazione è ricevibile, la divisione di esame verifica se le rivendicazioni modificate rappresentano una limitazione nei confronti delle rivendicazioni nel testo in cui sono state concesse o in cui state modificate nella procedura di opposizione o di limitazione e se soddisfano le disposizioni degli articoli 84 e 123 paragrafi 2 e 3. Se la richiesta non soddisfa tali condizioni, la divisione di esame dà una possibilità al richiedente di rimediare alle irregolarità constatate e, ove occorra, di modificare la descrizione e i disegni entro un termine da stabilire.
 
-(3) Se la richiesta di limitazione deve essere accolta in virtù del paragrafo 2, la divisione di esame informa il richiedente e lo invita a pagare entro un termine di tre mesi la tassa prevista e a presentare una traduzione delle rivendicazioni modificate nelle lingue dell’Ufficio europeo dei brevetti diverse da quella della procedura; si applicano le disposizioni della regola 82 paragrafo 3 primo periodo. Se questi atti sono adempiuti entro i termini fissati, la divisione di esame limita il brevetto.[^49]
+(3) Se la richiesta di limitazione deve essere accolta in virtù del paragrafo 2, la divisione di esame informa il richiedente e lo invita a pagare entro un termine di tre mesi la tassa prevista e a presentare una traduzione delle rivendicazioni modificate nelle lingue dell’Ufficio europeo dei brevetti diverse da quella della procedura; si applicano le disposizioni della regola 82 paragrafo 3 primo periodo. Se questi atti sono adempiuti entro i termini fissati, la divisione di esame limita il brevetto.[^51]
 
 (4) Se il richiedente non ottempera all’invito di cui al paragrafo 2 entro il termine assegnatogli o la richiesta di limitazione non può essere accolta, oppure se gli atti richiesti al paragrafo 3 non sono adempiuti entro i termini fissati, la divisione di esame respinge la richiesta.
 
@@ -1073,7 +1065,7 @@ La decisione è certificata autentica dal presidente della commissione di ricors
 - g) i motivi;
 - h) il dispositivo, ivi compresa eventualmente la decisione concernente spese procedurali.
 
-### Regola 103[^50]Rimborso della tassa di ricorso
+### Regola 103[^52]Rimborso della tassa di ricorso
 
 (1) La tassa di ricorso viene rimborsata integralmente:
 
@@ -1132,7 +1124,7 @@ Una richiesta ai sensi dell’articolo 112*a* paragrafo 2 lettere a)–d), è ri
 
 (2) Se la Commissione allargata di ricorso costata che la richiesta non è conforme alle disposizioni della regola 107 paragrafo 1 lettera a), essa ne fa notifica al richiedente e lo invita a rimediare alle irregolarità costatate entro un termine da stabilire. Se la richiesta non è regolarizzata entro tale termine, la Commissione allargata di ricorso la respinge dichiarandola irricevibile.
 
-(3) Se la richiesta è fondata, la Commissione allargata di ricorso annulla la decisione impugnata e ordina di riaprire la procedura davanti alla commissione di ricorso competente in virtù della regola 12*a* paragrafo 4[^51]. La Commissione allargata di ricorso può ordinare la sostituzione di membri della commissione di ricorso che hanno partecipato alla decisione annullata.
+(3) Se la richiesta è fondata, la Commissione allargata di ricorso annulla la decisione impugnata e ordina di riaprire la procedura davanti alla commissione di ricorso competente in virtù della regola 12*a* paragrafo 4[^53]. La Commissione allargata di ricorso può ordinare la sostituzione di membri della commissione di ricorso che hanno partecipato alla decisione annullata.
 
 ### Regola 109Procedura per le richieste di revisione
 
@@ -1193,7 +1185,7 @@ La Commissione allargata di ricorso ordina il rimborso della tassa per la richie
 
 (2) Il richiedente o il titolare del brevetto che abbia ricevuto comunicazione dei motivi in contrasto con la concessione o il mantenimento del brevetto può essere invitato a presentare, al più tardi alla data di cui al paragrafo 1 secondo periodo, documenti che soddisfino le condizioni poste dalla Convenzione. Il paragrafo 1, terzo e quarto periodo, è applicabile.
 
-### Regola 117[^52]Decisione su un’istruzione
+### Regola 117[^54]Decisione su un’istruzione
 
 Se ritiene necessario sentire parti, testimoni o esperti oppure procedere a un sopralluogo, l’Ufficio europeo dei brevetti prende all’uopo una decisione nella quale sono indicati il corrispondente mezzo di prova, i fatti pertinenti da provare, il giorno, l’ora e il luogo dell’istruzione e se questa si svolgerà tramite videoconferenza. Se l’audizione di testimoni o di esperti è stata chiesta da una parte, la decisione stabilisce il termine entro il quale il richiedente deve dichiarare il loro nome e indirizzo.
 
@@ -1206,7 +1198,7 @@ Se ritiene necessario sentire parti, testimoni o esperti oppure procedere a un s
 - a) un estratto della decisione di cui alla regola 117, nel quale devono essere precisati in particolare il giorno, l’ora e il luogo dell’istruzione ordinata e se questa si svolgerà tramite videoconferenza, come pure i fatti sui quali le parti, testimoni ed esperti saranno sentiti;
 - b) la designazione delle parti e l’indicazione dei diritti che spettano ai testimoni e agli esperti in virtù delle disposizioni della regola 122 paragrafi 2–4;
 - c) un’indicazione secondo la quale una parte, un testimone o un esperto citato a comparire nei locali dell’Ufficio europeo dei brevetti può chiedere di essere sentito tramite videoconferenza;
-- d) un’indicazione secondo la quale ogni parte, ogni testimone o ogni esperto può chiedere di essere sentito dalle autorità giudiziarie competenti dello Stato sul cui territorio egli risiede in virtù della regola 120, come pure un invito a comunicare all’Ufficio europeo dei brevetti, entro un termine da stabilire, se è disposto a comparire dinanzi a detto Ufficio.[^53]
+- d) un’indicazione secondo la quale ogni parte, ogni testimone o ogni esperto può chiedere di essere sentito dalle autorità giudiziarie competenti dello Stato sul cui territorio egli risiede in virtù della regola 120, come pure un invito a comunicare all’Ufficio europeo dei brevetti, entro un termine da stabilire, se è disposto a comparire dinanzi a detto Ufficio.[^55]
 
 ### Regola 119Istruzione probatoria dinanzi all’Ufficio europeo dei brevetti
 
@@ -1271,7 +1263,7 @@ Se ritiene necessario sentire parti, testimoni o esperti oppure procedere a un s
 
 (2) Il verbale della deposizione di un testimonio, di un esperto o di una parte è letto in sua presenza o gli è sottoposto per conoscenza oppure, se è registrato con mezzi tecnici, riprodotto, a meno che egli rinunci a questo diritto. L’esecuzione di questa formalità e l’approvazione della persona che ha deposto sono menzionate nel verbale. Qualora il verbale non sia approvato, le osservazioni formulate sono menzionate. La riproduzione del verbale e l’approvazione non sono necessari se la deposizione è stata registrata letteralmente e direttamente con l’impiego di mezzi tecnici.
 
-(3) Il verbale è certificato autentico dall’agente competente per la redazione e dall’agente che ha condotto la procedura orale o l’istruzione con la firma di entrambi o mediante altri accorgimenti adeguati.[^54]
+(3) Il verbale è certificato autentico dall’agente competente per la redazione e dall’agente che ha condotto la procedura orale o l’istruzione con la firma di entrambi o mediante altri accorgimenti adeguati.[^56]
 
 (4) Le parti ricevono una copia del verbale.
 
@@ -1279,12 +1271,12 @@ Se ritiene necessario sentire parti, testimoni o esperti oppure procedere a un s
 
 ### Regola 125Disposizioni generali
 
-(1) L’Ufficio europeo dei brevetti trasmette d’ufficio tutte le decisioni e citazioni, nonché le decisioni e le comunicazioni che fanno decorrere un termine o la cui notifica è prevista dalla Convenzione o è prescritta dal Presidente dell’Ufficio europeo dei brevetti. Le notifiche riguardano l’originale del documento ovvero una copia di questo documento certificata conforme o provvista del sigillo dell’Ufficio europeo dei brevetti, ovvero uno stampato ottenuto con un computer o un documento elettronico provvisto di sigillo o altrimenti certificato autentico. Le copie dei documenti presentate dalle parti non richiedono detta certificazione.[^55]
+(1) L’Ufficio europeo dei brevetti trasmette d’ufficio tutte le decisioni e citazioni, nonché le decisioni e le comunicazioni che fanno decorrere un termine o la cui notifica è prevista dalla Convenzione o è prescritta dal Presidente dell’Ufficio europeo dei brevetti. Le notifiche riguardano l’originale del documento ovvero una copia di questo documento certificata conforme o provvista del sigillo dell’Ufficio europeo dei brevetti, ovvero uno stampato ottenuto con un computer o un documento elettronico provvisto di sigillo o altrimenti certificato autentico. Le copie dei documenti presentate dalle parti non richiedono detta certificazione.[^57]
 
 (2) La notifica avviene:
 
-- a)[^56] mediante un servizio postale in conformità con la regola 126;
-- b)[^57] mediante mezzi elettronici di comunicazione in conformità con la regola 127;
+- a)[^58] mediante un servizio postale in conformità con la regola 126;
+- b)[^59] mediante mezzi elettronici di comunicazione in conformità con la regola 127;
 - c) mediante consegna nei locali dell’Ufficio europeo dei brevetti in conformità con la regola 128 oppure
 - d) mediante pubblicazione in conformità con la regola 129.
 
@@ -1292,9 +1284,9 @@ Se ritiene necessario sentire parti, testimoni o esperti oppure procedere a un s
 
 (4) Se un documento è pervenuto al destinatario e l’Ufficio europeo dei brevetti non è in grado di provarne la regolare notifica, oppure se le disposizioni relative alla notifica non sono state osservate, il documento è considerato notificato alla data in cui l’Ufficio europeo dei brevetti prova che è stato ricevuto.
 
-### Regola 126[^58]Notifica mediante un servizio postale
+### Regola 126[^60]Notifica mediante un servizio postale
 
-(1) Tutte le notifiche mediante un servizio postale sono fatte con lettera raccomandata.[^59]
+(1) Tutte le notifiche mediante un servizio postale sono fatte con lettera raccomandata.[^61]
 
 (2) La notifica fatta in conformità con il paragrafo 1 è considerata consegnata al destinatario nel decimo giorno che segue la consegna al fornitore di servizi postali, a meno che il documento da notificare non gli sia pervenuto ovvero non gli sia pervenuto più tardi; in caso di contestazione, spetta all’Ufficio europeo dei brevetti provare che la lettera è giunta a destinazione o, se del caso, stabilire la data della sua consegna al destinatario.
 
@@ -1302,7 +1294,7 @@ Se ritiene necessario sentire parti, testimoni o esperti oppure procedere a un s
 
 (4) Nella misura in cui la notifica mediante un servizio postale non è interamente disciplinata dalle disposizioni dei paragrafi 1-3, alla medesima è applicabile la legislazione dello Stato in cui la notifica è effettuata.
 
-### Regola 127[^60]Notifica mediante mezzi tecnici di comunicazione
+### Regola 127[^62]Notifica mediante mezzi tecnici di comunicazione
 
 (1) La notifica può essere effettuata mediante mezzi elettronici di comunicazione determinati dal Presidente dell’Ufficio europeo dei brevetti, che ne decide le condizioni d’utilizzazione.
 
@@ -1348,13 +1340,13 @@ La notifica può essere effettuata nei locali dell’Ufficio europeo dei brevett
 
 ### Regola 133Documenti depositati in ritardo
 
-(1) I documenti depositati in ritardo all’Ufficio europeo dei brevetti sono considerati depositati tempestivamente se, conformemente ai criteri stabiliti dal Presidente dell’Ufficio, sono stati consegnati in tempo utile entro la scadenza del termine a un servizio postale riconosciuto, a meno che vengano recapitati più di tre mesi dopo la scadenza del termine.[^61]
+(1) I documenti depositati in ritardo all’Ufficio europeo dei brevetti sono considerati depositati tempestivamente se, conformemente ai criteri stabiliti dal Presidente dell’Ufficio, sono stati consegnati in tempo utile entro la scadenza del termine a un servizio postale riconosciuto, a meno che vengano recapitati più di tre mesi dopo la scadenza del termine.[^63]
 
 (2) Il paragrafo 1 è applicabile per gli atti compiuti presso l’amministrazione competente di cui all’articolo 75 paragrafo 1 lettera b) o paragrafo 2 lettera b).
 
 ### Regola 134Proroga dei termini
 
-(1) Se un termine scade in un giorno in cui uno degli uffici di ricevimento dell’Ufficio europeo dei brevetti ai sensi della regola 35 paragrafo 1 non è aperto per ricevere il deposito dei documenti o in un giorno in cui la posta non vi è distribuita, per motivi diversi da quelli citati nel paragrafo 2, il termine è prorogato fino al primo giorno successivo in cui tutti gli uffici di ricevimento sono aperti per ricevere questo deposito e in cui la posta è distribuita. Il primo periodo è applicabile nel caso in cui documenti presentati mediante mezzi elettronici di comunicazione autorizzati dal Presidente dell’Ufficio europeo dei brevetti in conformità con la regola 2 paragrafo 1 non possano essere ricevuti.[^62]
+(1) Se un termine scade in un giorno in cui uno degli uffici di ricevimento dell’Ufficio europeo dei brevetti ai sensi della regola 35 paragrafo 1 non è aperto per ricevere il deposito dei documenti o in un giorno in cui la posta non vi è distribuita, per motivi diversi da quelli citati nel paragrafo 2, il termine è prorogato fino al primo giorno successivo in cui tutti gli uffici di ricevimento sono aperti per ricevere questo deposito e in cui la posta è distribuita. Il primo periodo è applicabile nel caso in cui documenti presentati mediante mezzi elettronici di comunicazione autorizzati dal Presidente dell’Ufficio europeo dei brevetti in conformità con la regola 2 paragrafo 1 non possano essere ricevuti.[^64]
 
 (2) Se un termine scade in un giorno in cui la consegna o la distribuzione della posta subisce una perturbazione generale in uno Stato contraente, il termine è prorogato fino al primo giorno successivo alla fine di questo periodo di perturbazione per le parti che hanno il loro domicilio o la loro sede in questo Stato o che hanno designato mandatari aventi il loro domicilio professionale in questo Stato. Nel caso in cui lo Stato considerato è lo Stato in cui l’Ufficio europeo dei brevetti ha la sua sede, la presente disposizione è applicabile a tutte le parti e ai loro mandatari. Il primo periodo è applicabile al termine di cui alla regola 37 paragrafo 2.
 
@@ -1362,13 +1354,13 @@ La notifica può essere effettuata nei locali dell’Ufficio europeo dei brevett
 
 (4) Il giorno dell’inizio e della fine di una perturbazione ai sensi del paragrafo 2 è reso noto dall’Ufficio europeo dei brevetti.
 
-(5) In deroga ai paragrafi 1-4, ogni parte può dimostrare che, in uno degli ultimi 10 giorni precedenti la scadenza di un termine, la consegna o la distribuzione della posta con effetto per la sede o il domicilio o il luogo dell’attività commerciale della parte o di un suo mandatario è stata perturbata da un evento straordinario quale una catastrofe naturale, una guerra, disordini civili, un guasto generale di uno dei mezzi elettronici di comunicazione autorizzati dal Presidente dell’Ufficio europeo dei brevetti in conformità con la regola 2 paragrafo 1 oppure per motivi analoghi. Se l’Ufficio europeo dei brevetti ritiene questa prova convincente, un documento depositato in ritardo è considerato depositato tempestivamente, a condizione che l’invio sia stato effettuato al più tardi il quinto giorno dopo la fine della perturbazione.[^63]
+(5) In deroga ai paragrafi 1-4, ogni parte può dimostrare che, in uno degli ultimi 10 giorni precedenti la scadenza di un termine, la consegna o la distribuzione della posta con effetto per la sede o il domicilio o il luogo dell’attività commerciale della parte o di un suo mandatario è stata perturbata da un evento straordinario quale una catastrofe naturale, una guerra, disordini civili, un guasto generale di uno dei mezzi elettronici di comunicazione autorizzati dal Presidente dell’Ufficio europeo dei brevetti in conformità con la regola 2 paragrafo 1 oppure per motivi analoghi. Se l’Ufficio europeo dei brevetti ritiene questa prova convincente, un documento depositato in ritardo è considerato depositato tempestivamente, a condizione che l’invio sia stato effettuato al più tardi il quinto giorno dopo la fine della perturbazione.[^65]
 
 ### Regola 135Prosecuzione della procedura
 
 (1) La richiesta di prosecuzione della procedura di cui all’articolo 121 paragrafo 1 deve essere presentata, contro pagamento della tassa prevista, entro un termine di due mesi dalla notificazione relativa all’inosservanza del termine o alla perdita di un diritto. L’atto omesso deve essere compiuto entro questo medesimo termine.
 
-(2) Sono esclusi dalla prosecuzione della procedura i termini di cui all’articolo 121 paragrafo 4 nonché quelli di cui alla regola 6 paragrafo 1, regola 16 paragrafo 1 lettera a), regola 31 paragrafo 2, regola 36 paragrafo 2, regola 40 paragrafo 3, regola 51 paragrafi 2–5, regola 52 paragrafi 2 e 3, regole 55, 56, 58, 59, 62*a*, 63, 64, regola 112 paragrafo 2 e regola 164 paragrafi 1 e 2.[^64]
+(2) Sono esclusi dalla prosecuzione della procedura i termini di cui all’articolo 121 paragrafo 4 nonché quelli di cui alla regola 6 paragrafo 1, regola 16 paragrafo 1 lettera a), regola 31 paragrafo 2, regola 36 paragrafo 2, regola 40 paragrafo 3, regola 51 paragrafi 2–5, regola 52 paragrafi 2 e 3, regole 55, 56, 58, 59, 62*a*, 63, 64, regola 112 paragrafo 2 e regola 164 paragrafi 1 e 2.[^66]
 
 (3) L’organo competente a statuire sull’atto omesso decide in merito alla richiesta di prosecuzione della procedura.
 
@@ -1384,7 +1376,7 @@ La notifica può essere effettuata nei locali dell’Ufficio europeo dei brevett
 
 ## Capitolo VI: Modifiche e correzioni
 
-### Regola 137[^65]Modifica della domanda di brevetto europeo
+### Regola 137[^67]Modifica della domanda di brevetto europeo
 
 (1) Salvo disposizione contraria, il richiedente non può modificare la descrizione, le rivendicazioni o i disegni di una domanda di brevetto europeo prima di aver ricevuto il rapporto di ricerca europea.
 
@@ -1410,7 +1402,7 @@ Nelle decisioni dell’Ufficio europeo dei brevetti, solo gli errori linguistici
 
 ## Capitolo VII: Informazioni sullo stato della tecnica
 
-### Regola 141[^66]Informazioni sullo stato della tecnica
+### Regola 141[^68]Informazioni sullo stato della tecnica
 
 (1) Un richiedente che rivendica una priorità ai sensi dell’articolo 87 deve presentare una copia dei risultati di qualsivoglia ricerca effettuata dall’autorità cui è stata trasmessa la domanda di brevetto anteriore, insieme alla domanda di brevetto europeo, al momento dell’entrata nella fase europea se si tratta di una domanda euro-PCT o non appena dispone di tali risultati.
 
@@ -1428,7 +1420,7 @@ Nelle decisioni dell’Ufficio europeo dei brevetti, solo gli errori linguistici
 - b) se il richiedente o il titolare del brevetto europeo è giuridicamente impedito di proseguire la procedura a causa di un’azione intentata contro i suoi beni;
 - c) in caso di decesso o di incapacità del mandatario del richiedente o del mandatario del titolare del brevetto europeo, oppure se il mandatario è giuridicamente impedito di proseguire la procedura a causa di un’azione intentata contro i suoi beni.
 
-(2) Se conosce l’identità della persona abilitata a proseguire la procedura nei casi di cui al paragrafo 1 lettera a) o b), l’Ufficio europeo dei brevetti indirizza a questa persona ed eventualmente alle altre parti una notificazione nella quale è indicato che la procedura sarà ripresa alla scadenza di un termine da stabilire. Se, tre anni dopo la pubblicazione nel Bollettino europeo dei brevetti della data dell’interruzione non è venuto a conoscenza dell’identità della persona abilitata a proseguire la procedura, l’Ufficio europeo dei brevetti può stabilire un termine entro il quale intende riprendere d’ufficio la procedura interrotta.[^67]
+(2) Se conosce l’identità della persona abilitata a proseguire la procedura nei casi di cui al paragrafo 1 lettera a) o b), l’Ufficio europeo dei brevetti indirizza a questa persona ed eventualmente alle altre parti una notificazione nella quale è indicato che la procedura sarà ripresa alla scadenza di un termine da stabilire. Se, tre anni dopo la pubblicazione nel Bollettino europeo dei brevetti della data dell’interruzione non è venuto a conoscenza dell’identità della persona abilitata a proseguire la procedura, l’Ufficio europeo dei brevetti può stabilire un termine entro il quale intende riprendere d’ufficio la procedura interrotta.[^69]
 
 (3) Nel caso di cui al paragrafo 1 lettera c), la procedura è ripresa quando l’Ufficio europeo dei brevetti è informato della nomina di un nuovo mandatario del richiedente o quando questo Ufficio ha notificato alle altre parti la nomina di un nuovo mandatario del titolare del brevetto europeo. Se, entro un termine di tre mesi a decorrere dall’inizio dell’interruzione della procedura, l’Ufficio europeo dei brevetti non ha ricevuto un annuncio relativo alla nomina di un nuovo mandatario, esso indirizza al richiedente o al titolare del brevetto europeo una comunicazione nella quale indica che:
 
@@ -1492,11 +1484,11 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 ### Regola 147Allestimento, gestione e conservazione degli inserti
 
-(1) L’Ufficio europeo dei brevetti allestisce, gestisce e conserva in forma elettronica gli inserti relativi a ciascuna domanda di brevetto europeo e a ciascun brevetto europeo.[^68]
+(1) L’Ufficio europeo dei brevetti allestisce, gestisce e conserva in forma elettronica gli inserti relativi a ciascuna domanda di brevetto europeo e a ciascun brevetto europeo.[^70]
 
-(2) Il presidente dell’Ufficio europeo dei brevetti stabilisce le modalità tecniche e amministrative richieste per la gestione degli inserti elettronici ai sensi del paragrafo 1.[^69]
+(2) Il presidente dell’Ufficio europeo dei brevetti stabilisce le modalità tecniche e amministrative richieste per la gestione degli inserti elettronici ai sensi del paragrafo 1.[^71]
 
-(3) I documenti assunti in un inserto elettronico sono considerati come originali. La versione cartacea depositata inizialmente di un tale documento è distrutta dopo un periodo minimo di cinque anni. Questo periodo di conservazione inizia allo scadere dell’anno nel corso del quale il documento è stato assunto nell’inserto elettronico.[^70]
+(3) I documenti assunti in un inserto elettronico sono considerati come originali. La versione cartacea depositata inizialmente di un tale documento è distrutta dopo un periodo minimo di cinque anni. Questo periodo di conservazione inizia allo scadere dell’anno nel corso del quale il documento è stato assunto nell’inserto elettronico.[^72]
 
 (4) Gli inserti sono conservati per almeno cinque anni a decorrere dallo scadere dell’anno nel corso del quale, secondo i casi:
 
@@ -1575,7 +1567,7 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 (11) La designazione di un gruppo di mandatari conferisce la capacità d’agire a ogni mandatario che può dimostrare di far parte del gruppo stesso.
 
-### Regola 153Diritto di non deporre[^71]
+### Regola 153Diritto di non deporre[^73]
 
 (1) Quando un mandatario abilitato è interpellato in quanto tale, nelle procedure dinanzi all’Ufficio europeo dei brevetti tutte le comunicazioni a tale proposito tra il mandatario e il suo mandante o terzi coperte dall’articolo 2 del regolamento disciplinare dei mandatari abilitati sono liberate dall’obbligo della pubblicità, a meno che il mandante abbia espressamente rinunciato a questo diritto.
 
@@ -1590,7 +1582,7 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 (1) Ogni mandatario abilitato viene radiato dalla lista dei mandatari abilitati a sua richiesta oppure se, malgrado ripetuti richiami, non ha pagato la sua quota annuale all’Istituto dei mandatari abilitati presso l’Ufficio europeo dei brevetti entro cinque mesi a decorrere:
 
 - a) dal 1° gennaio, per i membri che sono iscritti nella lista a quella data; o
-- b) dal giorno dell’iscrizione, per i membri che sono stati iscritti nella lista dopo il 1° gennaio dell’anno per il quale è dovuta la quota.[^72]
+- b) dal giorno dell’iscrizione, per i membri che sono stati iscritti nella lista dopo il 1° gennaio dell’anno per il quale è dovuta la quota.[^74]
 
 (2) Fatti salvi i provvedimenti disciplinari presi in applicazione dell’articolo 134*a* paragrafo 1 lettera c), ogni mandatario abilitato può essere radiato d’ufficio soltanto:
 
@@ -1620,7 +1612,7 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 ## Regola 157L’Ufficio europeo dei brevetti come Ufficio ricevente
 
-(1) L’Ufficio europeo dei brevetti funge da Ufficio ricevente ai sensi del PCT[^73], se il richiedente è cittadino di uno Stato contraente della presente Convenzione e del PCT oppure vi ha il domicilio o la sede. Se il richiedente sceglie l’Ufficio europeo dei brevetti come Ufficio ricevente, la domanda internazionale deve essere presentata direttamente presso l’Ufficio europeo dei brevetti, ferme restando le disposizioni del paragrafo 3. Sono applicabili le disposizioni dell’articolo 75 paragrafo 2.
+(1) L’Ufficio europeo dei brevetti funge da Ufficio ricevente ai sensi del PCT[^75], se il richiedente è cittadino di uno Stato contraente della presente Convenzione e del PCT oppure vi ha il domicilio o la sede. Se il richiedente sceglie l’Ufficio europeo dei brevetti come Ufficio ricevente, la domanda internazionale deve essere presentata direttamente presso l’Ufficio europeo dei brevetti, ferme restando le disposizioni del paragrafo 3. Sono applicabili le disposizioni dell’articolo 75 paragrafo 2.
 
 (2) Quando l’Ufficio europeo dei brevetti funge da Ufficio ricevente ai sensi del PCT, la domanda internazionale deve essere depositata in tedesco, in inglese o in francese. Il Presidente dell’Ufficio europeo dei brevetti può prescrivere che la domanda internazionale e i relativi documenti siano presentati in più esemplari.
 
@@ -1634,7 +1626,7 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 (2) Nel caso di cui all’articolo 34 paragrafo 3 lettera a) PCT, per ognuna delle altre invenzioni che deve formare oggetto di esame preliminare internazionale deve essere pagata una tassa d’esame addizionale.
 
-(3) Quando è stata pagata con riserva una tassa addizionale, l’Ufficio europeo dei brevetti esamina la riserva ai sensi della regola 40.2 lettere c)-e) o della regola 68.3 lettere c)-e) PCT[^74], salvo il pagamento della tassa di riserva prescritta. Ulteriori modalità della procedura sono stabilite dal Presidente dell’Ufficio europeo dei brevetti.
+(3) Quando è stata pagata con riserva una tassa addizionale, l’Ufficio europeo dei brevetti esamina la riserva ai sensi della regola 40.2 lettere c)-e) o della regola 68.3 lettere c)-e) PCT[^76], salvo il pagamento della tassa di riserva prescritta. Ulteriori modalità della procedura sono stabilite dal Presidente dell’Ufficio europeo dei brevetti.
 
 ## Regola 159L’Ufficio europeo dei brevetti quale Ufficio designato o eletto – Esigenze per l’entrata nella fase europea
 
@@ -1643,7 +1635,7 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 - a) presenta, se del caso, la traduzione della domanda internazionale, richiesta in virtù dell’articolo 153 paragrafo 4;
 - b) indica i documenti di domanda, quali presentati inizialmente o nella versione modificata, sui quali si basa la procedura europea di concessione;
 - c) paga la tassa di deposito di cui all’articolo 78 paragrafo 2;
-- d)[^75] paga la tassa di designazione se è già trascorso il termine di cui alla regola 39 paragrafo 1;
+- d)[^77] paga la tassa di designazione se è già trascorso il termine di cui alla regola 39 paragrafo 1;
 - e) paga la tassa di ricerca se deve essere redatto un rapporto complementare di ricerca europea;
 - f) presenta la richiesta di esame conformemente all’articolo 94 se il termine menzionato nella regola 70 paragrafo 1 scade prima;
 - g) paga la tassa annua per il terzo anno conformemente all’articolo 86 paragrafo 1, se essa è esigibile anticipatamente in conformità con la regola 51 paragrafo 1;
@@ -1651,23 +1643,23 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 (2) Per le decisioni dell’Ufficio europeo dei brevetti di cui all’articolo 25 paragrafo 2 lettera a) PCT sono competenti le divisioni di esame.
 
-## Regola 160[^76]Conseguenze in caso di inadempimento di talune esigenze
+## Regola 160[^78]Conseguenze in caso di inadempimento di talune esigenze
 
 (1) Se la traduzione della domanda internazionale non è stata presentata o la richiesta d’esame non è stata formulata in tempo utile, o se la tassa di deposito o di ricerca o di designazione non è stata pagata in tempo utile, la domanda di brevetto europeo è considerata ritirata.
 
 (2) Se l’Ufficio europeo dei brevetti constata che la domanda di brevetto è considerata ritirata secondo il paragrafo 1, lo notifica al richiedente. La regola 112 paragrafo 2 è applicabile di conseguenza.
 
-## Regola 161[^77]Modifica della domanda
+## Regola 161[^79]Modifica della domanda
 
 (1) Se ha funto da amministrazione incaricata della ricerca internazionale e, se è stata presentata una domanda ai sensi dell’articolo 31 PCT, anche da amministrazione incaricata dell’esame preliminare internazionale per una domanda euro-PCT, l’Ufficio europeo dei brevetti dà la possibilità al richiedente di prendere posizione in merito al parere scritto dell’amministrazione incaricata della ricerca internazionale o sul rapporto d’esame preliminare internazionale e, se del caso, lo invita a rimediare alle irregolarità constatate nel parere scritto o nel rapporto d’esame preliminare internazionale e a modificare la descrizione, le rivendicazioni e i disegni entro un termine di sei mesi a decorrere dalla relativa notificazione. Se l’Ufficio europeo dei brevetti ha redatto un rapporto complementare di ricerca internazionale, l’invito emesso in conformità al primo periodo riguarda le spiegazioni fornite in conformità della regola 45*bis*.7 e) PCT. Se il richiedente non ottempera all’invito di cui al primo o secondo periodo oppure non prende posizione in merito, la domanda è considerata ritirata.
 
 (2) Se l’Ufficio europeo dei brevetti redige un rapporto complementare di ricerca europea relativo a una domanda euro-PTC, la domanda può essere modificata una sola volta entro un termine di sei mesi dalla relativa notificazione al richiedente. La domanda modificata serve come base per la ricerca europea complementare.
 
-## Regola 162[^78]Rivendicazioni soggette a tassa
+## Regola 162[^80]Rivendicazioni soggette a tassa
 
 (1) Se i documenti della domanda sui quali si fonda la procedura di concessione europea contengono più di quindici rivendicazioni, per la sedicesima rivendicazione e per ogni rivendicazione ulteriore devono essere versate tasse di rivendicazione conformemente al regolamento relativo alle tasse entro il termine previsto dalla regola 159 paragrafo 1.
 
-(2) Le tasse di rivendicazione, qualora non siano pagate entro i termini, possono essere ancora validamente pagate entro il termine di cui alla regola 161 paragrafo 1 o paragrafo 2. Se entro tale termine supplementare vengono presentate rivendicazioni modificate, le tasse di rivendicazione sono calcolate in base alle rivendicazioni modificate e devono essere pagate entro lo stesso termine.[^79]
+(2) Le tasse di rivendicazione, qualora non siano pagate entro i termini, possono essere ancora validamente pagate entro il termine di cui alla regola 161 paragrafo 1 o paragrafo 2. Se entro tale termine supplementare vengono presentate rivendicazioni modificate, le tasse di rivendicazione sono calcolate in base alle rivendicazioni modificate e devono essere pagate entro lo stesso termine.[^81]
 
 (3) Le tasse di rivendicazione pagate entro il termine di cui al paragrafo 1 che superano le tasse esigibili di cui al paragrafo 2 secondo periodo vengono rimborsate.
 
@@ -1677,7 +1669,7 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 (1) Qualora alla scadenza del termine fissato nella regola 159 paragrafo 1 le informazioni riguardanti l’inventore di cui alla regola 19 paragrafo 1 non siano ancora state comunicate, l’Ufficio europeo dei brevetti invita il richiedente a fornire tali informazioni entro un termine di due mesi.
 
-(2) Qualora sia rivendicata la priorità di una domanda anteriore e il numero di deposito o la copia della domanda anteriore previsti nella regola 52 paragrafo 1 e nella regola 53 non siano ancora stati presentati allo scadere del termine applicabile fissato nella regola 159 paragrafo 1, l’Ufficio europeo dei brevetti invita il richiedente a presentare il numero di deposito o la copia entro un termine di due mesi. Sono applicabili le disposizioni della regola 53 paragrafo 2.[^80]
+(2) Qualora sia rivendicata la priorità di una domanda anteriore e il numero di deposito o la copia della domanda anteriore previsti nella regola 52 paragrafo 1 e nella regola 53 non siano ancora stati presentati allo scadere del termine applicabile fissato nella regola 159 paragrafo 1, l’Ufficio europeo dei brevetti invita il richiedente a presentare il numero di deposito o la copia entro un termine di due mesi. Sono applicabili le disposizioni della regola 53 paragrafo 2.[^82]
 
 (3) Qualora allo scadere del termine di cui alla regola 159 paragrafo 1 non sia pervenuto all’Ufficio europeo dei brevetti un elenco della sequenza conforme allo standard delle istruzioni amministrative del PCT, il richiedente è sollecitato a depositare entro un termine di due mesi un elenco della sequenza redatto conformemente alle regole stabilite dal Presidente dell’Ufficio europeo dei brevetti . È applicabile la regola 30 paragrafi 2 e 3.
 
@@ -1687,7 +1679,7 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 (6) Se il richiedente non rimedia alle irregolarità di cui ai paragrafi 1, 4 e 5 entro i termini stabiliti, la domanda di brevetto europeo viene respinta. Se il richiedente non rimedia all’irregolarità di cui al paragrafo 2 in tempo utile, il diritto di priorità per la domanda si estingue.
 
-## Regola 164[^81]Unità dell’invenzione e ricerche supplementari
+## Regola 164[^83]Unità dell’invenzione e ricerche supplementari
 
 (1) L’Ufficio europeo dei brevetti, qualora stimi che i documenti della domanda sui quali si fonda la ricerca europea complementare non soddisfano l’esigenza concernente l’unità dell’invenzione:
 
@@ -1715,13 +1707,13 @@ Salve le restrizioni previste dall’articolo 128, paragrafi 1–4 e dalla regol
 
 Una domanda euro-PCT è considerata compresa nello stato della tecnica ai sensi dell’articolo 54 paragrafo 3 se sono adempiute le condizioni previste all’articolo 153 ai paragrafi 3 o 4 ed è stata pagata la tassa di deposito di cui alla regola 159 paragrafo 1 lettera c).
 
-# Disposizioni transitorie della modifica del 21 ottobre 2008[^82]
+# Disposizioni transitorie della modifica del 21 ottobre 2008[^84]
 
 (1) Le disposizioni del regolamento di esecuzione modificate all’articolo 1, numeri da 5 a 8, da 10 a 17 e 20 della presente decisione entrano in vigore il 1° aprile 2009.
 
 (2) Le disposizioni del regolamento di esecuzione modificate all’articolo 1, numeri da 1 a 4, 9, 18 e 19 della presente decisione entrano in vigore il 1° aprile 2009 e valgono per le domande di brevetto europeo presentate a decorrere da tale data, nonché per le domande internazionali che entrano nella fase regionale a decorrere da tale data.
 
-# Disposizioni transitorie della modifica del 25 marzo 2009[^83]
+# Disposizioni transitorie della modifica del 25 marzo 2009[^85]
 
 (1) Le disposizioni di cui all’articolo 1 della presente decisione entrano in vigore il 1° aprile 2010.
 
@@ -1729,95 +1721,103 @@ Una domanda euro-PCT è considerata compresa nello stato della tecnica ai sensi 
 
 (3) La regola 161 come modificata dall’articolo 1 punto 8 della presente decisione è applicabile alle domande di brevetto europeo per cui non è stata emessa alcuna notificazione prima del 1° aprile 2010 ai sensi della vigente regola 161.
 
-# Disposizioni transitorie della modifica del 25 marzo 2009[^84]
+# Disposizioni transitorie della modifica del 25 marzo 2009[^86]
 
 (1) La presente decisione entra in vigore il 1° aprile 2010.
 
 (2) La regola 36 paragrafi 1 e 2, come modificata dalla presente decisione, è applicabile alle domande divisionali presentate a decorrere da tale data.
 
-# Disposizioni transitorie della modifica del 28 ottobre 2009[^85]
+# Disposizioni transitorie della modifica del 28 ottobre 2009[^87]
 
 (1) Le disposizioni di cui all’articolo 1 della presente decisione entrano in vigore il 1° gennaio 2011.
 
 (2) La regola 141 come modificata dall’articolo 1 paragrafo 1 e la nuova regola 70*b* sono applicabili alle domande di brevetto europeo e alle domande internazionali presentate a decorrere da tale data.
 
-# Disposizioni transitorie della modifica del 26 ottobre 2010[^86]
+# Disposizioni transitorie della modifica del 26 ottobre 2010[^88]
 
 (1) La presente decisione entra in vigore il 26 ottobre 2010.
 
 (2) Senza pregiudizio dell’articolo 3 della decisione CA/D 2/09 del Consiglio d’amministrazione, la regola 36 paragrafo 1, modificata all’articolo 1 della presente decisione, vale per le domande divisionali presentate a decorrere dal 1° aprile 2010.
 
-# Disposizioni transitorie della modifica del 26 ottobre 2010[^87]
+# Disposizioni transitorie della modifica del 26 ottobre 2010[^89]
 
 (1) La presente decisione entra in vigore il 1° maggio 2011.
 
 (2) Le nuove regole 161 e 162 CBE come modificate dall’articolo 1 della presente decisione si applicano alle domande di brevetto euro-PCT per le quali, al 1° maggio 2011, non è stata emessa alcuna notificazione ai sensi delle vigenti regole 161 e 162 CBE.
 
-# Disposizioni transitorie della modifica del 26 ottobre 2010[^88]
+# Disposizioni transitorie della modifica del 26 ottobre 2010[^90]
 
 (1) Le disposizioni di cui all’articolo 1 della presente decisione entrano in vigore il 1° aprile 2012.
 
 (2) La nuova regola 71 CBE come modificata dall’articolo 1 della presente decisione e la nuova regola 71*a* CBE introdotta dall’articolo 1 della presente decisione si applicano alle domande di brevetto europeo per le quali non è stata emessa alcuna notificazione prima dell’entrata in vigore di tali disposizioni ai sensi della precedente regola 71 paragrafo 3 CBE.
 
-# Disposizioni transitorie della modifica del 27 giugno 2012[^89]
+# Disposizioni transitorie della modifica del 27 giugno 2012[^91]
 
 (1) La presente decisione entra in vigore il 1° aprile 2013.
 
 (2) La nuova regola 53 CBE come modificata dall’articolo 1 della presente decisione si applica alle domande di brevetto europeo e alle domande euro-PCT, nonché ai brevetti europei per i quali non è ancora stato emesso alcun invito ai sensi della regola 53 (3) CBE prima dell’entrata in vigore di tale disposizione.
 
-# Disposizioni transitorie della modifica del 16 ottobre 2013[^90]
+# Disposizioni transitorie della modifica del 16 ottobre 2013[^92]
 
 (1) La presente decisione entra in vigore il 1° aprile 2014.
 
 (2) È applicabile alle domande divisionali presentate a decorrere da tale data.
 
-# Disposizioni transitorie della modifica del 13 dicembre 2013[^91]
+# Disposizioni transitorie della modifica del 13 dicembre 2013[^93]
 
 (1) La regola 6 CBE e l’articolo 14 (1) del regolamento sulle tasse, come modificati in virtù dell’articolo 1 e dell’articolo 2 della presente decisione, sono applicabili alle domande di brevetto europeo presentate a decorrere dal 1° aprile 2014, nonché alle domande internazionali che entrano nella fase europea a decorrere da tale data.
 
 (2) La regola 6 CBE e l’articolo 14 (1) del regolamento sulle tasse, come modificati in virtù dell’articolo 1 e dell’articolo 2 della presente decisione, sono applicabili alle opposizioni o ai ricorsi interposti a decorrere dal 1° aprile 2014, nonché alle richieste di revisione, di limitazione o di revoca presentate a decorrere da tale data.
 
-# Disposizioni transitorie della modifica del 13 dicembre 2013[^92]
+# Disposizioni transitorie della modifica del 13 dicembre 2013[^94]
 
 (1) La regola 103 CBE come modificata dall’articolo 1 della presente decisione entra in vigore il 1° aprile 2014.
 
 (2) La regola 103 CBE come modificata dall’articolo 1 della presente decisione si applica ai ricorsi pendenti alla data di entrata in vigore della decisione e ai ricorsi presentati dopo tale data.
 
-# Disposizioni transitorie della modifica del 16 ottobre 2013[^93]
+# Disposizioni transitorie della modifica del 16 ottobre 2013[^95]
 
 (1) La regola 164 (1) CBE come modificata dall’articolo 1 della presente decisione si applica a tutte le notificazioni per le quali non è stato redatto il rapporto complementare di ricerca europea di cui all’articolo 153 (7) CBE al momento della sua entrata in vigore.
 
 (2) La regola 164 (2) CBE come modificata dall’articolo 1 si applica a tutte le domande per le quali non è stata emessa la prima notificazione secondo l’articolo 94 (3) CBE e la regola 71 (1) e (2) CBE o eventualmente la regola 71 (3) CBE al momento della sua entrata in vigore.
 
-# Disposizioni transitorie della modifica del 14 ottobre 2015[^94]
+# Disposizioni transitorie della modifica del 14 ottobre 2015[^96]
 
 La disposizione di cui all’articolo 1 della presente decisione si applica a tutti i brevetti europei per i quali, il giorno dell’entrata in vigore di tale disposizione o dopo tale data, nell’ambito della procedura orale è presa una decisione secondo l’articolo 106 paragrafo 2 o secondo l’articolo 111 paragrafo 2 CBE.
 
-# Disposizioni transitorie della modifica del 14 ottobre 2015[^95]
+# Disposizioni transitorie della modifica del 14 ottobre 2015[^97]
 
 Le disposizioni di cui all’articolo 1 della presente decisione si applicano a tutte le domande di brevetto europeo e a tutti i brevetti europei, purché il periodo di conservazione di cinque anni previsto alla regola 147(3) CBE non scada prima del 31 dicembre 2018, a prescindere dalla data in cui il documento è stato assunto nell’inserto elettronico.
 
-# Disposizioni transitorie della modifica del 14 dicembre 2016[^96]
+# Disposizioni transitorie della modifica del 14 dicembre 2016[^98]
 
 La regola 162 (2) CBE nel nuovo tenore modificato dall'articolo 1 si applica a tutte le domande di brevetto euro-PCT per cui alla data di entrata in vigore non è stata emessa alcuna notificazione secondo le regole 161 e 162.
 
-# Disposizioni transitorie della modifica del 28 giugno 2017[^97]
+# Disposizioni transitorie della modifica del 28 giugno 2017[^99]
 
 Le regole 32 e 33 CBE nel nuovo tenore modificato dall’articolo 1 della presente decisione si applicano alle domande di brevetto europeo pendenti alla data di entrata in vigore della presente decisione e alle domande di brevetto europeo depositate dopo questa data.
 
-# Disposizioni transitorie della modifica del 29 giugno 2017[^98]
+# Disposizioni transitorie della modifica del 29 giugno 2017[^100]
 
 Le regole 27 e 28 CBE nel nuovo tenore secondo gli articoli 1 e 2 della presente decisione si applicano alle domande di brevetto europeo depositate a partire da questa data come anche ai brevetti europei e alle domande di brevetto europeo pendenti a questa data.
 
-# Disposizioni transitorie della modifica del 5 ottobre 2017[^99]
+# Disposizioni transitorie della modifica del 5 ottobre 2017[^101]
 
 La regola 51 (1) CBE come modificata dall'articolo 1 della presente decisione si applica a tutte le domande per cui la tassa annuale è pagata a partire dal 1° aprile 2018.
 
-# Disposizioni transitorie della modifica del 12 dicembre 2019[^100]
+# Disposizioni transitorie della modifica del 12 dicembre 2019[^102]
 
 La regola 103 del regolamento di esecuzione della CBE come modificata dall’articolo 1 della presente decisione si applica ai ricorsi in sospeso al momento dell’entrata in vigore della presente decisione nonché a quelli presentati dopo l’entrata in vigore della presente decisione.
 
-# Disposizioni transitorie della modifica del 26 marzo 2020[^101]Campo d’applicazione del Regolamento d’esecuzione[^102]
+# Disposizioni transitorie della modifica del 26 marzo 2020[^103]
+
+La regola 142 paragrafo 2 modificata dall’articolo 1 della presente decisione si applica a tutte le procedure già interrotte in tale data o interrotte a partire da tale data.
+
+# Disposizioni transitorie della modifica del 15 dicembre 2020[^104]
+
+La regola 19 del regolamento di esecuzione della CBE come modificata dall’articolo 1 della presente decisione entra in vigore il 1° aprile 2021. La nuova regola 19 (1) del regolamento di esecuzione della CBE si applica a tutte le menzioni dell’inventore presentate o rettificate a quella data o a decorrere da quella data. La nuova regola 19 (1) del regolamento di esecuzione della CBE si applica altresì a tutte le domande internazionali che entrano nella fase europea a quella data o a decorrere da quella data.
+
+Campo d’applicazione del Regolamento d’esecuzione
 
 [^1]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
 [^2]: RS 0.232.142.2 (gli art. menzionati qui di seguito si riferiscono a detta Conv.).
@@ -1832,92 +1832,94 @@ La regola 103 del regolamento di esecuzione della CBE come modificata dall’art
 [^11]: Introdotta dall’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 30 giu. 2016, in vigore dal 1° lug. 2016 (RU 2017 7193).
 [^12]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 30 giu. 2016, in vigore dal 1° lug. 2016 (RU 2017 7193).
 [^13]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-[^14]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 29 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017 7201). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^15]: Introdotto dall’art. 2 della Dec. del Consiglio d’amministrazione del 29 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017 7201). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^16]: RS 0.232.145.1
-[^17]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 28 giu. 2017, in vigore dal 1° ott. 2017 (RU 2017 7203). Vedi anche le disp. trans. di detta mod. alla fine del testo.
-[^18]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 28 giu. 2017, in vigore dal 1° ott. 2017 (RU 2017 7203). Vedi anche le disp. trans. di detta mod. alla fine del testo.
-[^19]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° apr. 2014 (RU 2014 2403). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^20]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 471). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^21]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^22]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^23]: Introdotto dal’art. 1 della Dec. del Consiglio d’amministrazione del Consiglio d’amministrazione del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° apr. 2014 (RU 2014 2403). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^24]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^25]: Nuovo testo giusta l’art. 1 par. 1 della Dec. del Consiglio d’amministrazione del 6 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1745).
-[^26]: Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-[^27]: Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-[^28]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 5 ott. 2017, in vigore dal 1° apr. 2018 (RU 2018 2763). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^29]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 14 dic. 2016, in vigore dal 1° gen. 2017 (RU 2017 7199).
-[^30]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 27 giu. 2012, in vigore dal 1° apr. 2013 (RU 2013 929). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^31]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 471).
-[^32]: Nuovi rimandi giusta l’art. 2 della Dec. del Consiglio d’amministrazione del 30 giu. 2016, in vigore dal 1° lug. 2016 (RU 2017 7193).
-[^33]: Nuovo testo giusta l’art. 1 n. 7 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-[^34]: Introdotta dall’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^35]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^36]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83).
-[^37]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83).
-[^38]: Introdotta dall’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^39]: Introdotta dall’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 28 ott. 2009, in vigore dal 1° gen. 2011 (RU 2010 4443). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^40]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^41]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^14]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 15 dic. 2020, in vigore dal 1° apr. 2021 (RU 2021 224). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^15]: Abrogate dall’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 15 dic. 2020, con effetto dal 1° apr. 2021 (RU 2021 224).
+[^16]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 29 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017 7201). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^17]: Introdotto dall’art. 2 della Dec. del Consiglio d’amministrazione del 29 giu. 2017, in vigore dal 1° lug. 2017 (RU 2017 7201). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^18]: RS 0.232.145.1
+[^19]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 28 giu. 2017, in vigore dal 1° ott. 2017 (RU 2017 7203). Vedi anche le disp. trans. di detta mod. alla fine del testo.
+[^20]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 28 giu. 2017, in vigore dal 1° ott. 2017 (RU 2017 7203). Vedi anche le disp. trans. di detta mod. alla fine del testo.
+[^21]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° apr. 2014 (RU 2014 2403). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^22]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 471). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^23]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^24]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^25]: Introdotto dal’art. 1 della Dec. del Consiglio d’amministrazione del Consiglio d’amministrazione del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° apr. 2014 (RU 2014 2403). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^26]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^27]: Nuovo testo giusta l’art. 1 par. 1 della Dec. del Consiglio d’amministrazione del 6 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 1745).
+[^28]: Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
+[^29]: Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
+[^30]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 5 ott. 2017, in vigore dal 1° apr. 2018 (RU 2018 2763). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^31]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 14 dic. 2016, in vigore dal 1° gen. 2017 (RU 2017 7199).
+[^32]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 27 giu. 2012, in vigore dal 1° apr. 2013 (RU 2013 929). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^33]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 471).
+[^34]: Nuovi rimandi giusta l’art. 2 della Dec. del Consiglio d’amministrazione del 30 giu. 2016, in vigore dal 1° lug. 2016 (RU 2017 7193).
+[^35]: Nuovo testo giusta l’art. 1 n. 7 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
+[^36]: Introdotta dall’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^37]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^38]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83).
+[^39]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83).
+[^40]: Introdotta dall’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^41]: Introdotta dall’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 28 ott. 2009, in vigore dal 1° gen. 2011 (RU 2010 4443). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 [^42]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 [^43]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 [^44]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^45]: Abrogate dall’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, con effetto dal 1° apr. 2012 (RU 2011 3303).
-[^46]: Introdotta dall’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^47]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° mag. 2016 (RU 2017 2095). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^48]: Nuovo testo giusta l’art. 1 n. 13 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-[^49]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303).
-[^50]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 12 dic. 2019, in vigore dal 1° apr. 2020 (RU 2020 1471).
-[^51]: Nuovo rimando giusta l’art. 2 della Dec. del Consiglio d’amministrazione del 30 giu. 2016, in vigore dal 1° lug. 2016 (RU 2017 7193).
-[^52]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 15 dic. 2020, in vigore dal 1° gen. 2021 (RU 2021 84).
-[^53]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 15 dic. 2020, in vigore dal 1° gen. 2021 (RU 2021 84).
-[^54]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^55]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^56]: Nuovo testo giusta l’art. 1 n. 3 d della Dec. el Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^45]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^46]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^47]: Abrogate dall’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, con effetto dal 1° apr. 2012 (RU 2011 3303).
+[^48]: Introdotta dall’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^49]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° mag. 2016 (RU 2017 2095). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^50]: Nuovo testo giusta l’art. 1 n. 13 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
+[^51]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° apr. 2012 (RU 2011 3303).
+[^52]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 12 dic. 2019, in vigore dal 1° apr. 2020 (RU 2020 1471).
+[^53]: Nuovo rimando giusta l’art. 2 della Dec. del Consiglio d’amministrazione del 30 giu. 2016, in vigore dal 1° lug. 2016 (RU 2017 7193).
+[^54]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 15 dic. 2020, in vigore dal 1° gen. 2021 (RU 2021 84).
+[^55]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 15 dic. 2020, in vigore dal 1° gen. 2021 (RU 2021 84).
+[^56]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
 [^57]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^58]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^59]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 28 mar. 2019, in vigore dal 1° nov. 2019 (RU 2019 3515).
-[^60]: Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^61]: Nuovo testo giusta l’art. 1 n. 7 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^62]: Nuovo testo giusta l’art. 1 n. 8 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^63]: Nuovo testo giusta l’art. 1 n. 9 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
-[^64]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° nov. 2014 (RU 2014 3275).
-[^65]: Nuovo testo giusta l’art. 1 n. 7 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^66]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 28 ott. 2009, in vigore dal 1° gen. 2011 (RU 2010 4443). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^67]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 26 mar. 2020, in vigore dal 1° lug. 2020 (RU 2020 2877). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^68]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° nov. 2016 (RU 2017 2097).
-[^69]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° nov. 2016 (RU 2017 2097).
-[^70]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° nov. 2016 (RU 2017 2097). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^71]: Nuovo testo giusta l’art. 1 n. 15 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-[^72]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2019 345).
-[^73]: RS 0.232.141.1
-[^74]: RS 0.232.141.1
-[^75]: Nuovo testo giusta l’art. 1 n. 18 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^76]: Nuovo testo giusta l’art. 1 n. 19 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^77]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° mag. 2011 (RU 2011 1513). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^78]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° mag. 2011 (RU 2011 1513). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^79]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 14 dic. 2016, in vigore dal 1° gen. 2017 (RU 2017 7199). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^80]: Nuovo testo giusta l’art. 1 n. 20 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
-[^81]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° nov. 2014 (RU 2014 3275). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^82]: RU 2009 2539 art. 2
-[^83]: RU 2010 83 art. 2
-[^84]: RU 2010 471 art. 2
-[^85]: RU 2010 4443 art. 2
-[^86]: RU 2010 5923 art. 2
-[^87]: RU 2011 1513 art. 2
-[^88]: RU 2011 3303 art. 2
-[^89]: RU 2013 929 art. 2
-[^90]: RU 2014 2403 art. 2
-[^91]: RU 2014 2405 art. 4
-[^92]: RU 2014 2407 art. 2
-[^93]: RU 2014 3275 art. 3
-[^94]: RU 2017 2095 art. 2
-[^95]: RU 2017 2097 art. 2 par. 2
-[^96]: RU 2017 7199 art. 3
-[^97]: RU 2017 7203 art. 2
-[^98]: RU 2017 7201 art. 3
-[^99]: RU 2018 2763 art. 3
-[^100]: RU 2020 1471 art. 2
-[^101]: RU 2020 2877 art. 2
-[^102]: Vedi il campo d’applicazione della Conv. sul brevetto europeo (RS 0.232.142.2).
+[^58]: Nuovo testo giusta l’art. 1 n. 3 d della Dec. el Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^59]: Nuovo testo giusta l’art. 1 n. 3 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^60]: Nuovo testo giusta l’art. 1 n. 4 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^61]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 28 mar. 2019, in vigore dal 1° nov. 2019 (RU 2019 3515).
+[^62]: Nuovo testo giusta l’art. 1 n. 5 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^63]: Nuovo testo giusta l’art. 1 n. 7 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^64]: Nuovo testo giusta l’art. 1 n. 8 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^65]: Nuovo testo giusta l’art. 1 n. 9 della Dec. del Consiglio d’amministrazione del 15 ott. 2014, in vigore dal 1° apr. 2015 (RU 2015 4199).
+[^66]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° nov. 2014 (RU 2014 3275).
+[^67]: Nuovo testo giusta l’art. 1 n. 7 della Dec. del Consiglio d’amministrazione del 25 mar. 2009, in vigore dal 1° apr. 2010 (RU 2010 83). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^68]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 28 ott. 2009, in vigore dal 1° gen. 2011 (RU 2010 4443). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^69]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 26 mar. 2020, in vigore dal 1° lug. 2020 (RU 2020 2877). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^70]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° nov. 2016 (RU 2017 2097).
+[^71]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° nov. 2016 (RU 2017 2097).
+[^72]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 14 ott. 2015, in vigore dal 1° nov. 2016 (RU 2017 2097). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^73]: Nuovo testo giusta l’art. 1 n. 15 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
+[^74]: Nuovo testo giusta l’art. 1 della Dec. del Consiglio d’amministrazione del 7 giu. 2018, in vigore dal 1° gen. 2019 (RU 2019 345).
+[^75]: RS 0.232.141.1
+[^76]: RS 0.232.141.1
+[^77]: Nuovo testo giusta l’art. 1 n. 18 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^78]: Nuovo testo giusta l’art. 1 n. 19 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^79]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° mag. 2011 (RU 2011 1513). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^80]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 26 ott. 2010, in vigore dal 1° mag. 2011 (RU 2011 1513). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^81]: Nuovo testo giusta l’art. 1 n. 2 della Dec. del Consiglio d’amministrazione del 14 dic. 2016, in vigore dal 1° gen. 2017 (RU 2017 7199). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^82]: Nuovo testo giusta l’art. 1 n. 20 della Dec. del Consiglio d’amministrazione del 21 ott. 2008, in vigore dal 1° apr. 2009 (RU 2009 2539).
+[^83]: Nuovo testo giusta l’art. 1 n. 1 della Dec. del Consiglio d’amministrazione del 16 ott. 2013, in vigore dal 1° nov. 2014 (RU 2014 3275). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^84]: RU 2009 2539 art. 2
+[^85]: RU 2010 83 art. 2
+[^86]: RU 2010 471 art. 2
+[^87]: RU 2010 4443 art. 2
+[^88]: RU 2010 5923 art. 2
+[^89]: RU 2011 1513 art. 2
+[^90]: RU 2011 3303 art. 2
+[^91]: RU 2013 929 art. 2
+[^92]: RU 2014 2403 art. 2
+[^93]: RU 2014 2405 art. 4
+[^94]: RU 2014 2407 art. 2
+[^95]: RU 2014 3275 art. 3
+[^96]: RU 2017 2095 art. 2
+[^97]: RU 2017 2097 art. 2 par. 2
+[^98]: RU 2017 7199 art. 3
+[^99]: RU 2017 7203 art. 2
+[^100]: RU 2017 7201 art. 3
+[^101]: RU 2018 2763 art. 3
+[^102]: RU 2020 1471 art. 2
+[^103]: RU 2020 2877 art. 2
+[^104]: RU 2021 224 art. 2
