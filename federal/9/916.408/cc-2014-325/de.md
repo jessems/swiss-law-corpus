@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Verordnung vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst (ISVet-V)"
 short: "ISVet-V"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2014-325-20200701-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-325-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Informationssysteme für den öffentlichen<br>Veterinä
 
 (ISVet-V)
 
-vom 6. Juni 2014 (Stand am 1. Juli 2020)
+vom 6. Juni 2014 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -363,19 +363,19 @@ Die Behörden oder die anerkannten Laboratorien, welche die Daten in ASAN, ALIS 
 
 ###### Art. 28 Informatiksicherheit
 
-<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^34].
+<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^34].[^35]
 
-<sup>2</sup> Die Bestimmungen über die Systemsicherheit müssen Teil der für die technische Wartung von ASAN, von ALIS und von Fleko mit Dritten abgeschlossenen Leistungsvereinbarungen sowie der Nutzungsvereinbarungen mit den Kantonen sein.[^35]
+<sup>2</sup> Die Bestimmungen über die Systemsicherheit müssen Teil der für die technische Wartung von ASAN, von ALIS und von Fleko mit Dritten abgeschlossenen Leistungsvereinbarungen sowie der Nutzungsvereinbarungen mit den Kantonen sein.[^36]
 
 <sup>3</sup> Die Kantone und die anerkannten Laboratorien sorgen für die Informatiksicherheit in ihrem Bereich.
 
 ###### Art. 29 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^36].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^37].
 
 <sup>2</sup> Die Löschung der Daten erfolgt nach spätestens 30 Jahren.
 
-###### Art. 29a[^37] Finanzierung von ASAN und ALIS
+###### Art. 29a[^38] Finanzierung von ASAN und ALIS
 
 <sup>1</sup> Die Kosten für den Betrieb von ASAN und von ALIS gehen zu einem Drittel zulasten des Bundes und zu zwei Dritteln zulasten der Kantone. An den Kosten für die Fachstelle beteiligen sich die Kantone mit 250 000 Franken jährlich.
 
@@ -396,10 +396,10 @@ Das BLV erlässt namentlich technische Weisungen betreffend:
 - a. die Spezifizierung von Schnittstellen und Datenübertragungsmechanismen zu anderen Subsystemen, zu Informationssystemen der Kantone und zu beauftragten Dritten;
 - b. die Datenübertragungsfrequenzen;
 - c. die Standardisierung von Dateninhalten und Referenzlisten;
-- d.[^38] die technischen und organisatorischen Anforderungen für die Benützung von ASAN, von ALIS und von Fleko;
+- d.[^39] die technischen und organisatorischen Anforderungen für die Benützung von ASAN, von ALIS und von Fleko;
 - e. die Form und die Anwendung des Datenkataloges von ASAN;
 - f. die Form und Struktur der Untersuchungs- und Standarddaten von ALIS;
-- g.[^39] die Form und die Anwendung des Datenkatalogs von Fleko.
+- g.[^40] die Form und die Anwendung des Datenkatalogs von Fleko.
 
 ###### Art. 31 Aufhebung und Änderung anderer Erlasse
 
@@ -546,13 +546,13 @@ Anhang 3
 
 I
 
-Die Verordnung vom 29. Oktober 2008[^40] über das Informationssystem für den öffentlichen Veterinärdienst wird aufgehoben.
+Die Verordnung vom 29. Oktober 2008[^41] über das Informationssystem für den öffentlichen Veterinärdienst wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^41]
+...[^42]
 
 [^1]: SR 916.40
 [^2]: SR 817.0
@@ -587,11 +587,12 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^31]: SR 235.1
 [^32]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
 [^33]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^34]: SR 172.010.58
-[^35]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^36]: SR 152.1
-[^37]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^38]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^39]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^40]: [AS 2008 5589, 2013 3041 Ziff. I 14]
-[^41]: Die Änderungen können unter AS 2014 1691 konsultiert werden.
+[^34]: SR 120.73
+[^35]: Fassung gemäss Anhang Ziff. 34 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^36]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^37]: SR 152.1
+[^38]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^39]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^40]: Eingefügt durch Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^41]: [AS 2008 5589, 2013 3041 Ziff. I 14]
+[^42]: Die Änderungen können unter AS 2014 1691 konsultiert werden.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Ordinanza del 6 giugno 2014 concernente i sistemi d&#700;informazione per il servizio veterinario pubblico (O-SISVet)"
 short: "O-SISVet"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2014-325-20200701-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-325-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i sistemi dʼinformazione<br>per il servizio veterinari
 
 (O-SISVet)
 
-del 6 giugno 2014 (Stato 1° luglio 2020) (Stato 1° luglio 2020)
+del 6 giugno 2014 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -54,11 +54,11 @@ Essa comprende in particolare disposizioni riguardanti:
 
 Si intendono per:
 
-- a. *sistema d’infor**mazione centrale comune*: sistema d’informazione centrale lungo la filiera alimentare comune allʼUfficio federale della sicurezza alimentare e di veterinaria (USAV) e allʼUfficio federale dellʼagricoltura (UFAG), finalizzato a garantire la sicurezza delle derrate alimentari e degli alimenti per animali, la salute e la protezione degli animali nonché una produzione primaria ineccepibile;
+- a. *sistema d’informazione centrale comune*: sistema d’informazione centrale lungo la filiera alimentare comune allʼUfficio federale della sicurezza alimentare e di veterinaria (USAV) e allʼUfficio federale dellʼagricoltura (UFAG), finalizzato a garantire la sicurezza delle derrate alimentari e degli alimenti per animali, la salute e la protezione degli animali nonché una produzione primaria ineccepibile;
 - b*.* *sottosistema:* sistema dʼinformazione facente parte del sistema d’informazione centrale comune;
 - c. *gestione:* prestazioni ricorrenti e messa a disposizione dellʼinfrastruttura tecnica che garantiscono il corretto funzionamento di un sistema dʼinformazione;
 - d. *sviluppo:*ampliamento di un sistema dʼinformazione, in particolare adeguamenti per adempiere nuove disposizioni legali;
-- e. *postazione dʼaccesso*: licenza che consente lʼaccesso a un sistema dʼinformazione;
+- e. *postazione dʼac**cesso*: licenza che consente lʼaccesso a un sistema dʼinformazione;
 - f *terzi incaricati:* persone od organizzazioni cui lʼautorità competente affida per contratto lo svolgimento di compiti dʼesecuzione previsti per legge nei settori della salute e della protezione degli animali nonché dellʼigiene delle derrate alimentari;
 - g. *produzione primaria:* produzione di derrate alimentari e alimenti per animali non trasformati.
 
@@ -362,19 +362,19 @@ Le autorità o i laboratori riconosciuti che hanno inserito o trasmesso i dati a
 
 ###### Art. 28 Sicurezza informatica
 
-<sup>1</sup> Le misure atte a garantire la sicurezza informatica sono rette dallʼordinanza del 9 dicembre 2011[^34] sullʼinformatica nellʼAmministrazione federale.
+<sup>1</sup> Le misure atte a garantire la sicurezza informatica sono rette dall’ordinanza del 27 maggio 2020[^34] sui ciber-rischi.[^35]
 
-<sup>2</sup> Le disposizioni concernenti la sicurezza dei sistemi devono costituire parte integrante degli accordi di prestazione conclusi con terzi volti a garantire la manutenzione tecnica di ASAN, ALIS e Fleko nonché degli accordi di utilizzazione conclusi con i Cantoni.[^35]
+<sup>2</sup> Le disposizioni concernenti la sicurezza dei sistemi devono costituire parte integrante degli accordi di prestazione conclusi con terzi volti a garantire la manutenzione tecnica di ASAN, ALIS e Fleko nonché degli accordi di utilizzazione conclusi con i Cantoni.[^36]
 
 <sup>3</sup> I Cantoni e i laboratori riconosciuti provvedono alla sicurezza informatica nel proprio settore.
 
 ###### Art. 29 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> Lʼarchiviazione dei dati è retta dalla legge del 26 giugno 1998[^36] sullʼarchiviazione.
+<sup>1</sup> Lʼarchiviazione dei dati è retta dalla legge del 26 giugno 1998[^37] sullʼarchiviazione.
 
 <sup>2</sup> La cancellazione dei dati avviene al massimo dopo 30 anni.
 
-###### Art. 29a[^37] Finanziamento di ASAN e di ALIS
+###### Art. 29a[^38] Finanziamento di ASAN e di ALIS
 
 <sup>1</sup> I costi di gestione di ASAN e di ALIS sono sostenuti in ragione di un terzo dalla Confederazione e di due terzi dai Cantoni. I Cantoni partecipano ai costi per il servizio specializzato con un importo annuo pari a 250 000 franchi.
 
@@ -395,10 +395,10 @@ LʼUSAV emana in particolare istruzioni tecniche su:
 - a. la specificazione di interfacce e meccanismi di trasmissione dei dati ad altri sottosistemi, ai sistemi dʼinformazione dei Cantoni e a terzi incaricati;
 - b. le frequenze di trasmissione dei dati;
 - c. la standardizzazione dei contenuti dei dati e degli elenchi di riferimento;
-- d.[^38] requisiti tecnici e organizzativi per lʼutilizzo di ASAN, di ALIS e di Fleko;
+- d.[^39] requisiti tecnici e organizzativi per lʼutilizzo di ASAN, di ALIS e di Fleko;
 - e. la forma e lʼutilizzo del catalogo dei dati di ASAN;
 - f. la forma e la struttura dei dati delle analisi e dei dati standard di ALIS;
-- g.[^39] forma e utilizzo del catalogo dati di Fleko.
+- g.[^40] forma e utilizzo del catalogo dati di Fleko.
 
 ###### Art. 31 Abrogazione e modifica di altri atti normativi
 
@@ -544,13 +544,13 @@ Allegato 3
 
 # Abrogazione e modifica di altri atti normativi
 
-Lʼordinanza del 29 ottobre 2008[^40] concernente il Sistema dʼinformazione per il Servizio veterinario pubblico è abrogata.
+Lʼordinanza del 29 ottobre 2008[^41] concernente il Sistema dʼinformazione per il Servizio veterinario pubblico è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^41]
+…[^42]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -585,11 +585,12 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^31]: RS 235.1
 [^32]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
 [^33]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^34]: RS 172.010.58
-[^35]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^36]: RS 152.1
-[^37]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^38]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^39]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^40]: [RU 2008 5589, 2013 3041 n. I 14]
-[^41]: Le mod. possono essere consultate alla RU2014 1691.
+[^34]: RS 120.73
+[^35]: Nuovo testo giusta l’all. n. 34 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^36]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^37]: RS 152.1
+[^38]: Introdotto dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^39]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^40]: Introdotta dal n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^41]: [RU 2008 5589, 2013 3041 n. I 14]
+[^42]: Le mod. possono essere consultate alla RU2014 1691.
