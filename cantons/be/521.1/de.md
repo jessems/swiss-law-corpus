@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "521.1"
 title: "Kantonales Bevölkerungsschutz- und Zivilschutzgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/112071/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20792"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 521.1
 
 Kantonales Bevölkerungsschutz- und Zivilschutzgesetz (KBZG)
-vom 19.03.2014 (Stand 01.01.2015)
+vom 19.03.2014 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 37 der Kantonsverfassung 1), gestützt auf Artikel 6, 27
 Absatz 3, 27a Absatz 4, 38 Absatz 1, 47, 67 Absatz 1 und 75 Absatz 3 des
 Bundesgesetzes vom 4. Oktober 2002 über den Bevölkerungsschutz und den
-Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG) 2), auf Artikel 4 Absatz 1,
+Zivilschutz (Bevölkerungs- und Zivilschutzgesetz, BZG)2), auf Artikel 4 Absatz 1,
 10, 11 und 14 des Bundesgesetzes vom 6. Oktober 1966 über den Schutz der
 Kulturgüter bei bewaffneten Konflikten3) sowie auf Artikel 54 des Bundesgesetzes vom 8. Oktober 1982 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)4),
 auf Antrag des Regierungsrates,
@@ -240,7 +240,7 @@ c
 die Bereithaltung und Koordination von Material und Infrastrukturen durch
 alle Partnerorganisationen.
 2
-Die zuständige Stelle der Polizei- und Militärdirektion koordiniert die Vorbereitungsmassnahmen.
+Die zuständige Stelle der Sicherheitsdirektion koordiniert die Vorbereitungsmassnahmen. *
 3
 
 Der Kanton kann finanzielle Beiträge an die Erstellung der Notfallplanungen
@@ -248,8 +248,8 @@ leisten. Der Regierungsrat regelt die Einzelheiten durch Verordnung.
 Art. 14
 Alarmierung
 1
-Die zuständige Stelle der Polizei- und Militärdirektion ist im Bereich der Alarmierung zuständig für die Beschallungsplanung und für die Koordination der
-Beschaffung der Sirenenanlagen nach den Vorgaben des Bundes.
+Die zuständige Stelle der Sicherheitsdirektion ist im Bereich der Alarmierung
+zuständig für die Beschallungsplanung und für die Koordination der Beschaffung der Sirenenanlagen nach den Vorgaben des Bundes. *
 2
 
 Die Gemeinden sind zuständig für die Alarmierung der Bevölkerung gemäss
@@ -361,7 +361,7 @@ Sie erfüllen bei Katastrophen, in Notlagen und bei Grossereignissen Führungs- 
 
 Sie überprüfen periodisch die Vorbereitungen und die Einsatzbereitschaft der
 kommunalen Führungsorgane und Einsatzformationen sowie der Alarmstellen
-der Gemeinden nach den Vorgaben und in Zusammenarbeit mit der zuständigen Stelle der Polizei- und Militärdirektion.
+der Gemeinden nach den Vorgaben und in Zusammenarbeit mit der zuständigen Stelle der Sicherheitsdirektion. *
 Art. 21
 Organe und Mittel
 1
@@ -384,7 +384,7 @@ Notlagen in ihrem Gebiet.
 Art. 23
 Aufgaben
 1
-Die Gemeinden ermitteln periodisch das vorhandene Gefahren- und Gefährdungspotenzial nach den Vorgaben der zuständigen Stelle der Polizei- und Militärdirektion.
+Die Gemeinden ermitteln periodisch das vorhandene Gefahren- und Gefährdungspotenzial nach den Vorgaben der zuständigen Stelle der Sicherheitsdirektion. *
 2
 
 Sie treffen die erforderlichen Vorbereitungsmassnahmen gemäss Artikel 13
@@ -431,7 +431,7 @@ ein regionales Führungsorgan (RFO) bilden.
 2
 
 Die Bildung eines RFO, das Gemeinden verschiedener Verwaltungskreise
-umfasst, erfordert die vorgängige Bewilligung der Polizei- und Militärdirektion.
+umfasst, erfordert die vorgängige Bewilligung der Sicherheitsdirektion. *
 Art. 26
 Überörtliche Führung
 1
@@ -508,8 +508,9 @@ Der KSD koordiniert bei Katastrophen, in Notlagen und bei Grossereignissen
 die eingesetzten sanitätsdienstlichen Mittel des öffentlichen Gesundheitswesens, privater Organisationen und des Bundes.
 2
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion leitet den KSD
-und ordnet die notwendigen Massnahmen an. Artikel 31 bleibt vorbehalten.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion
+leitet den KSD und ordnet die notwendigen Massnahmen an. Artikel 31 bleibt
+vorbehalten. *
 Art. 31
 Zuständigkeiten
 1
@@ -526,9 +527,9 @@ oder in einer dem Wohnsitz nahegelegenen sanitätsdienstlichen Einrichtung zum D
 Er kann den Kanton in sanitätsdienstliche Räume unterteilen.
 3
 
-Die zuständige Stelle der Gesundheits- und Fürsorgedirektion legt nach Vorgabe des Bundes und in Absprache mit der zuständigen Stelle der Polizei- und
-Militärdirektion sowie den Eigentümerinnen und Eigentümern Anzahl,
-Standorte, Ausrüstung und Betriebsbereitschaft der geschützten sanitätsdienstlichen Einrichtungen fest und regelt deren Unterhalt durch einen Leistungsvertrag.
+Die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion legt
+nach Vorgabe des Bundes und in Absprache mit der zuständigen Stelle der Sicherheitsdirektion sowie den Eigentümerinnen und Eigentümern Anzahl,
+Standorte, Ausrüstung und Betriebsbereitschaft der geschützten sanitätsdienstlichen Einrichtungen fest und regelt deren Unterhalt durch einen Leistungsvertrag. *
 
 2.4.4 Technische Betriebe
 Art. 32
@@ -655,8 +656,7 @@ Die dem Kanton obliegenden Aufgaben werden von den in der Sache zuständigen Dir
 Regierungsstatthaltern wahrgenommen.
 2
 
-Die zuständige Stelle der Polizei- und Militärdirektion leitet, koordiniert und
-beaufsichtigt die Massnahmen der Vollzugsorgane.
+Die zuständige Stelle der Sicherheitsdirektion leitet, koordiniert und beaufsichtigt die Massnahmen der Vollzugsorgane. *
 3
 
 Der Regierungsrat kann den zuständigen kantonalen Vollzugsorganen je
@@ -668,7 +668,8 @@ Gemeinden
 Die Gemeinden bezeichnen eine zuständige Stelle und legen deren Organisation nach den Vorgaben des Kantons fest.
 2
 
-Sie bereiten auf Anweisung der zuständigen Stelle der Polizei- und Militärdirektion den Bewirtschaftungsfall vor.
+Sie bereiten auf Anweisung der zuständigen Stelle der Sicherheitsdirektion
+den Bewirtschaftungsfall vor. *
 Art. 43
 Wirtschaft
 1
@@ -703,7 +704,7 @@ Sicherheitskommunikationsnetz vor allem den Bedürfnissen der Partnerorganisatio
 3
 
 Die Benützerinnen und Benützer stellen das erforderliche Bedienungspersonal für die Kommunikationsmittel sicher und sorgen nach den Richtlinien der
-zuständigen Stelle der Polizei- und Militärdirektion für die fachliche Ausbildung.
+zuständigen Stelle der Sicherheitsdirektion für die fachliche Ausbildung. *
 Art. 46
 Kommunikation und Software
 1
@@ -724,8 +725,8 @@ Organisationsstruktur
 Die Gemeinden bilden eigene oder regionale Zivilschutzorganisationen.
 2
 
-Die Zivilschutzorganisationen umfassen mindestens 11 000 Einwohnerinnen
-und Einwohner mit mindestens 80 aktiv eingeteilten Schutzdienstpflichtigen.
+Die Zivilschutzorganisationen umfassen mindestens 11'000 Einwohnerinnen
+und Einwohner mit mindestens 80 aktiv eingeteilten Schutzdienstpflichtigen. *
 3
 
 Der Regierungsrat legt die Standardstruktur fest.
@@ -735,11 +736,13 @@ Der Regierungsrat legt die Standardstruktur fest.
 Regionale Zivilschutzorganisationen haben die Grenzen der Verwaltungskreise einzuhalten.
 5
 
-In besonderen Fällen kann die Polizei- und Militärdirektion Ausnahmen bewilligen.
+In besonderen Fällen kann die Sicherheitsdirektion Ausnahmen bewilligen. *
+
 Art. 48
 Kantonale Formation
 1
-Die zuständige Stelle der Polizei- und Militärdirektion bildet kantonale Formationen für besondere, in der Zuständigkeit des Kantons liegende Aufgaben.
+Die zuständige Stelle der Sicherheitsdirektion bildet kantonale Formationen
+für besondere, in der Zuständigkeit des Kantons liegende Aufgaben. *
 
 15
 
@@ -753,8 +756,7 @@ Bund einer Grundfunktion zugeteilt und in diejenige Zivilschutzorganisation eing
 2
 
 Personen, die eingebürgert werden und bei der Einbürgerung älter als 25
-Jahre sind, werden von den Gemeinden der zuständigen Stelle der Polizei- und
-Militärdirektion zur Rekrutierung gemeldet.
+Jahre sind, werden von den Gemeinden der zuständigen Stelle der Sicherheitsdirektion zur Rekrutierung gemeldet. *
 3
 
 Die Zivilschutzorganisation entscheidet je nach Bedarf über die Einteilung zur
@@ -762,14 +764,15 @@ Dienstleistung in der eigenen Zivilschutzorganisation bzw. über die direkte Ein
 4
 
 Gegen den Entscheid der Zivilschutzorganisation kann beim zuständigen
-Gemeindeorgan und gegen dessen Entscheid bei der Polizei- und Militärdirektion Beschwerde geführt werden. Diese entscheidet kantonal letztinstanzlich.
+Gemeindeorgan und gegen dessen Entscheid bei der Sicherheitsdirektion Beschwerde geführt werden. Diese entscheidet kantonal letztinstanzlich. *
 5
 
-Die zuständige Stelle der Polizei- und Militärdirektion entscheidet über die
-Einteilung in die kantonalen Formationen.
+Die zuständige Stelle der Sicherheitsdirektion entscheidet über die Einteilung
+in die kantonalen Formationen. *
 6
 
-Die zuständige Stelle der Polizei- und Militärdirektion und die Gemeinden führen die Kontrolle über die bei ihnen eingeteilten Schutzdienstpflichtigen.
+Die zuständige Stelle der Sicherheitsdirektion und die Gemeinden führen die
+Kontrolle über die bei ihnen eingeteilten Schutzdienstpflichtigen. *
 Art. 50
 Aktive Dienstleistungsdauer
 1
@@ -780,22 +783,19 @@ Die Zivilschutzorganisation entscheidet über die vorzeitige Einteilung in die
 ausgebildete Reserve.
 3
 
-Die zuständige Stelle der Polizei- und Militärdirektion entscheidet aufgrund
-der bundesrechtlichen Vorgaben auf Ersuchen hin über die Befreiung von der
-Schutzdienstpflicht zugunsten einer Partnerorganisation.
+Die zuständige Stelle der Sicherheitsdirektion entscheidet aufgrund der bundesrechtlichen Vorgaben auf Ersuchen hin über die Befreiung von der Schutzdienstpflicht zugunsten einer Partnerorganisation. *
 Art. 51
 Freiwilliger Schutzdienst
 1
 Über den freiwilligen Schutzdienst entscheiden nach Massgabe des Bedarfs
 die Zivilschutzorganisationen der Gemeinden und für Dienstleistungen in den
-kantonalen Formationen die zuständige Stelle der Polizei- und Militärdirektion.
+kantonalen Formationen die zuständige Stelle der Sicherheitsdirektion. *
 
 3.2 Zuständigkeiten
 Art. 52
-Polizei- und Militärdirektion
+Sicherheitsdirektion *
 1
-Der zuständigen Stelle der Polizei- und Militärdirektion obliegen der Vollzug
-des Zivilschutzes, dessen Systemsteuerung und das Controlling.
+Der zuständigen Stelle der Sicherheitsdirektion obliegen der Vollzug des Zivilschutzes, dessen Systemsteuerung und das Controlling. *
 
 521.1
 
@@ -830,7 +830,7 @@ Dienstleistungen gemäss Artikel 54 Buchstabe a sind zeitlich unbeschränkt.
 Art. 56
 2. Instandstellungsarbeiten
 1
-Instandstellungsarbeiten erfordern eine vorgängige Bewilligung der zuständigen Stelle der Polizei- und Militärdirektion.
+Instandstellungsarbeiten erfordern eine vorgängige Bewilligung der zuständigen Stelle der Sicherheitsdirektion. *
 2
 
 Sie werden auf 21 Tage pro Jahr und Schutzdienstleistenden beschränkt.
@@ -841,12 +841,12 @@ Der Zivilschutz darf während dreier Jahre nach einem Ereignis für dessen Insta
 4
 
 Die zeitliche Obergrenze nach Absatz 2 und die Frist nach Absatz 3 können
-unter Berücksichtigung der Vorgaben des Bundes in Ausnahmefällen verlängert werden. Über Ausnahmen entscheidet die zuständige Stelle der Polizeiund Militärdirektion.
+unter Berücksichtigung der Vorgaben des Bundes in Ausnahmefällen verlängert werden. Über Ausnahmen entscheidet die zuständige Stelle der Sicherheitsdirektion. *
 Art. 57
 3. Einsätze zugunsten der Gemeinschaft
 1
 Einsätze zugunsten der Gemeinschaft erfordern eine vorgängige Bewilligung
-der zuständigen Stelle der Polizei- und Militärdirektion.
+der zuständigen Stelle der Sicherheitsdirektion. *
 2
 
 Die Dauer der Einsätze zugunsten der Gemeinschaft wird wie folgt festgelegt:
@@ -902,7 +902,7 @@ Jahres, in dem sie 30 Jahre alt werden.
 
 Personen, die freiwillig Schutzdienst leisten, absolvieren die Grundausbildung
 innerhalb von drei Jahren nach der Rekrutierung. Verfügt eine Person bereits
-über eine gleichwertige Ausbildung, so bestimmt die zuständige Stelle der Polizei- und Militärdirektion, ob sie die Grundausbildung absolvieren muss.
+über eine gleichwertige Ausbildung, so bestimmt die zuständige Stelle der Sicherheitsdirektion, ob sie die Grundausbildung absolvieren muss. *
 
 1)
 
@@ -919,9 +919,9 @@ Im Rahmen der Vorgaben des Bundes nach Artikel 33 bis 38 BZG sind die
 Gemeinden zuständig für die Durchführung der Grund-, Zusatz- und Kaderausbildung sowie für die Wiederholungskurse der Schutzdienstpflichtigen.
 2
 
-Im gleichen Rahmen ist die zuständige Stelle der Polizei- und Militärdirektion
-für die Ausbildung der Angehörigen der kantonalen Formationen, für Teile der
-Ausbildung der Kommandantinnen und Kommandanten und für die Weiterbildung der Schutzdienstpflichtigen gemäss Artikel 35 Absatz 2 BZG zuständig.
+Im gleichen Rahmen ist die zuständige Stelle der Sicherheitsdirektion für die
+Ausbildung der Angehörigen der kantonalen Formationen, für Teile der Ausbildung der Kommandantinnen und Kommandanten und für die Weiterbildung der
+Schutzdienstpflichtigen gemäss Artikel 35 Absatz 2 BZG zuständig. *
 Art. 61
 Ausbildungsdauer
 1
@@ -981,8 +981,9 @@ Aufhebung von Ausbildungszentren
 Werden Zivilschutzausbildungszentren aufgehoben und zweckentfremdet genutzt oder veräussert (Art. 42 Abs. 1 BZG), so sind die Kantonsbeiträge in Analogie der Handhabung des Bundes zurückzuerstatten.
 2
 
-Wird die Aufhebung von Zivilschutzausbildungszentren durch den Kanton angeordnet, so sind keine Kantonsbeiträge zurückzuerstatten. An Landerwerbskosten geleistete Kantonsbeiträge sind zurückzuerstatten, sofern das Land
-gewinnbringend veräussert wird.
+Wird die Aufhebung von Zivilschutzausbildungszentren durch den Kanton
+angeordnet, so sind keine Kantonsbeiträge zurückzuerstatten. An Landerwerbskosten geleistete Kantonsbeiträge sind zurückzuerstatten, sofern das
+Land gewinnbringend veräussert wird.
 
 3.5 Material
 Art. 65
@@ -991,7 +992,9 @@ Einsatzmaterial und persönliche Ausrüstung
 Die Gemeinden beschaffen das Einsatzmaterial und die persönliche Ausrüstung der Schutzdienstleistenden.
 2
 
-Die zuständige Stelle der Polizei- und Militärdirektion unterstützt die Gemeinden bei der Evaluation des Materials und koordiniert die Beschaffung im Hinblick auf die Interoperabilität.
+Die zuständige Stelle der Sicherheitsdirektion unterstützt die Gemeinden bei
+der Evaluation des Materials und koordiniert die Beschaffung im Hinblick auf
+die Interoperabilität. *
 3
 
 Sie beschafft das für die kantonalen Formationen benötigte Material.
@@ -1022,10 +1025,10 @@ Kanton oder einer anderen Institution zugewiesen sind.
 20
 
 Art. 68
-Aufgaben der Polizei- und Militärdirektion
+Aufgaben der Sicherheitsdirektion *
 1
-Die zuständige Stelle der Polizei- und Militärdirektion ist zuständig für die
-Steuerung und das Controlling im Bereich des Kulturgüterschutzes.
+Die zuständige Stelle der Sicherheitsdirektion ist zuständig für die Steuerung
+und das Controlling im Bereich des Kulturgüterschutzes. *
 Art. 69
 Schutzmassnahmen
 1
@@ -1034,14 +1037,14 @@ zu deren Schutz zu treffen oder zu dulden.
 
 4. Schutzbauten, Ersatzbeiträge
 Art. 70
-Aufgaben der Polizei- und Militärdirektion
+Aufgaben der Sicherheitsdirektion *
 1
-Die zuständige Stelle der Polizei- und Militärdirektion vollzieht die Steuerung
-des Schutzraumbaus nach den Vorgaben des Bundes, ist zuständig für das Inkasso der Ersatzbeiträge und führt als Spezialfinanzierung den Ersatzbeitragsfonds gemäss Artikel 47 BZG.
+Die zuständige Stelle der Sicherheitsdirektion vollzieht die Steuerung des
+Schutzraumbaus nach den Vorgaben des Bundes, ist zuständig für das Inkasso der Ersatzbeiträge und führt als Spezialfinanzierung den Ersatzbeitragsfonds gemäss Artikel 47 BZG. *
 Art. 71
 Aufgaben der Gemeinden
 1
-Die Gemeinden führen die periodische Schutzraumkontrolle gemäss den Vorgaben von Bund und Kanton durch und reichen das Ergebnis bei der zuständigen Stelle der Polizei- und Militärdirektion gemäss deren Vorgaben ein.
+Die Gemeinden führen die periodische Schutzraumkontrolle gemäss den Vorgaben von Bund und Kanton durch und reichen das Ergebnis bei der zuständigen Stelle der Sicherheitsdirektion gemäss deren Vorgaben ein. *
 2
 
 Sie erstellen die Zuweisungsplanung gemäss den Vorgaben von Bund und
@@ -1076,7 +1079,8 @@ Art. 73
 Höhe der Ersatzbeiträge
 1
 Für jeden nicht erstellten Schutzplatz ist ein Ersatzbeitrag zu leisten. Der Regierungsrat legt dessen Höhe im Rahmen der bundesrechtlichen Vorgaben
-durch Verordnung fest. Er kann seine Befugnisse an die Polizei- und Militärdirektion übertragen.
+durch Verordnung fest. Er kann seine Befugnisse an die Sicherheitsdirektion
+übertragen. *
 Art. 74
 Fälligkeit der Ersatzbeiträge
 1
@@ -1084,7 +1088,8 @@ Die Ersatzbeiträge sind nach erfolgter Schnurgerüstabnahme gemäss den
 Vorschriften der Baugesetzgebung zu entrichten.
 2
 
-Die Gemeinden melden der zuständigen Stelle der Polizei- und Militärdirektion den Vollzug der Schnurgerüstabnahme.
+Die Gemeinden melden der zuständigen Stelle der Sicherheitsdirektion den
+Vollzug der Schnurgerüstabnahme. *
 Art. 75
 Ersatzbeitragsfonds, Verwendung der Ersatzbeiträge
 1
@@ -1092,7 +1097,7 @@ Sämtliche Ersatzbeiträge fliessen in den Ersatzbeitragsfonds des Kantons.
 2
 
 Die Verwendung der Ersatzbeiträge wird gemäss den Vorgaben des Bundes
-durch den Regierungsrat geregelt. Dieser kann seine Befugnisse an die Polizei- und Militärdirektion übertragen.
+durch den Regierungsrat geregelt. Dieser kann seine Befugnisse an die Sicherheitsdirektion übertragen. *
 3
 
 Die durch die Verwaltung des Ersatzbeitragsfonds entstehenden Kosten gehen zulasten dieser Spezialfinanzierung.
@@ -1109,9 +1114,8 @@ werden.
 Art. 76
 Gemeinsame Schutzräume
 1
-Die zuständige Stelle der Polizei- und Militärdirektion kann anordnen, dass
-die für einzelne Gebäude zu erstellenden Schutzplätze bei Neubauten zu
-gemeinsamen Schutzräumen zusammengelegt werden.
+Die zuständige Stelle der Sicherheitsdirektion kann anordnen, dass die für
+einzelne Gebäude zu erstellenden Schutzplätze bei Neubauten zu gemeinsamen Schutzräumen zusammengelegt werden. *
 2
 
 Für jedes einzelne Gebäude ist vor dessen Baubeginn eine Sicherheitsleistung im Umfang des Ersatzbeitrags zu entrichten.
@@ -1138,8 +1142,8 @@ sind keine Kantonsbeiträge zurückzuerstatten.
 Art. 78
 Schutzanlagen
 1
-Die zuständige Stelle der Polizei- und Militärdirektion legt nach den Vorgaben
-des Bundes den Bedarf an Schutzanlagen fest.
+Die zuständige Stelle der Sicherheitsdirektion legt nach den Vorgaben des
+Bundes den Bedarf an Schutzanlagen fest. *
 2
 
 Sie sorgt für die Erstellung, die Ausrüstung, den Unterhalt und die Erneuerung
@@ -1358,7 +1362,7 @@ Art. 96
 Änderung eines Erlasses
 1
 Das Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG)1) wird wie folgt geändert:
+und der Verwaltung (Organisationsgesetz, OrG) 1) wird wie folgt geändert:
 Art. 97
 
 Aufhebung von Erlassen
@@ -1400,18 +1404,203 @@ Inkraftsetzung auf den 1. Januar 2015
 Änderungstabelle - nach Beschluss
 Beschluss
 19.03.2014
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2015
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Art. 13 Abs. 2
+Art. 14 Abs. 1
+Art. 20 Abs. 3
+Art. 23 Abs. 1
+Art. 25 Abs. 2
+Art. 30 Abs. 2
+Art. 31 Abs. 3
+Art. 41 Abs. 2
+Art. 42 Abs. 2
+Art. 45 Abs. 3
+Art. 47 Abs. 2
+Art. 47 Abs. 5
+Art. 48 Abs. 1
+Art. 49 Abs. 2
+Art. 49 Abs. 4
+Art. 49 Abs. 5
+Art. 49 Abs. 6
+Art. 50 Abs. 3
+Art. 51 Abs. 1
+Art. 52
+Art. 52 Abs. 1
+Art. 56 Abs. 1
+Art. 56 Abs. 4
+Art. 57 Abs. 1
+Art. 59 Abs. 4
+Art. 60 Abs. 2
+Art. 65 Abs. 2
+Art. 68
+Art. 68 Abs. 1
+Art. 70
+Art. 70 Abs. 1
+Art. 71 Abs. 1
+Art. 73 Abs. 1
+Art. 74 Abs. 2
+Art. 75 Abs. 2
+Art. 76 Abs. 1
+Art. 78 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 14-81
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 29
 
@@ -1420,15 +1609,200 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 13 Abs. 2
+Art. 14 Abs. 1
+Art. 20 Abs. 3
+Art. 23 Abs. 1
+Art. 25 Abs. 2
+Art. 30 Abs. 2
+Art. 31 Abs. 3
+Art. 41 Abs. 2
+Art. 42 Abs. 2
+Art. 45 Abs. 3
+Art. 47 Abs. 2
+Art. 47 Abs. 5
+Art. 48 Abs. 1
+Art. 49 Abs. 2
+Art. 49 Abs. 4
+Art. 49 Abs. 5
+Art. 49 Abs. 6
+Art. 50 Abs. 3
+Art. 51 Abs. 1
+Art. 52
+Art. 52 Abs. 1
+Art. 56 Abs. 1
+Art. 56 Abs. 4
+Art. 57 Abs. 1
+Art. 59 Abs. 4
+Art. 60 Abs. 2
+Art. 65 Abs. 2
+Art. 68
+Art. 68 Abs. 1
+Art. 70
+Art. 70 Abs. 1
+Art. 71 Abs. 1
+Art. 73 Abs. 1
+Art. 74 Abs. 2
+Art. 75 Abs. 2
+Art. 76 Abs. 1
+Art. 78 Abs. 1
 
 Beschluss
 19.03.2014
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2015
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 14-81
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
