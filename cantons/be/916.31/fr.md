@@ -3,406 +3,221 @@ jurisdiction: "BE"
 number: "916.31"
 title: "Hundegesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133411/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253814/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23777"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi sur les chiens
 
-916.31
-
-Loi
-sur les chiens
-du 27.03.2012 (état au 01.01.2013)
+du 27.03.2012 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
-vu l’article 42, alinéa 1 de la loi fédérale du 16 décembre 2005 sur la protection
-des animaux (LPA)1) et l’article 59, alinéa 1 de la loi fédérale du 1 er juillet 1966
-sur les épizooties (LFE)2),
+
+vu l’article 42, alinéa 1 de la loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)[^1] et l’article 59, alinéa 1 de la loi fédérale du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^2],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
 
-1 Dispositions générales
-Art. 1
-But et objet
-1
-La présente loi a pour but d’assurer que les chiens soient traités de manière
-sûre et responsable.
-2
+# 1 Dispositions générales
 
-a
-b
-c
-d
-e
+###### Art. 1 But et objet
 
-Elle règle
-les compétences et la communication des données dans les affaires
-canines,
-la prévention générale des conflits impliquant des chiens,
-les obligations des détenteurs et des détentrices de chiens,
-les mesures visant à restreindre la détention de chiens dans des cas
-particuliers,
-la taxe des chiens.
+<sup>1</sup> La présente loi a pour but d’assurer que les chiens soient traités de manière sûre et responsable.
 
-Art. 2
-Compétences
-1
-Le service compétent de la Direction de l’économie publique exécute la
-présente loi, pour autant que la législation fédérale ou la législation cantonale
-n’attribue pas cette compétence à d’autres services.
-2
+<sup>2</sup> Elle règle
 
-Les communes remplissent les tâches qui leur sont attribuées par la présente
-loi et par ses dispositions d’exécution, et assument les tâches de police
-communale en rapport avec les chiens.
-1)
+- a les compétences et la communication des données dans les affaires canines,
+- b la prévention générale des conflits impliquant des chiens,
+- c les obligations des détenteurs et des détentrices de chiens,
+- d les mesures visant à restreindre la détention de chiens dans des cas particuliers,
+- e la taxe des chiens.
 
-RS 455
-RS 916.40
-* Tableaux des modifications à la fin du document
-12-66
-2)
+###### Art. 2 Compétences
 
-916.31
+<sup>1</sup> Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement exécute la présente loi, pour autant que la législation fédérale ou la législation cantonale n’attribue pas cette compétence à d’autres services. \*
 
-2
+<sup>2</sup> Les communes remplissent les tâches qui leur sont attribuées par la présente loi et par ses dispositions d’exécution, et assument les tâches de police communale en rapport avec les chiens.
 
-Art. 3
-Communication des données
-1
-Les autorités cantonales et communales chargées de l’application de la
-présente loi se transmettent spontanément les mesures et les observations qui
-laissent supposer la nécessité d’une intervention au sens de l’article 12, alinéa
-1, ainsi que l’identité du détenteur ou de la détentrice des chiens concernés.
-2
+###### Art. 3 Communication des données
 
-Les tribunaux communiquent spontanément au service compétent de la
-Direction de l’économie publique tous les jugements portant sur les chiens qui
-attirent l’attention par leur comportement.
+<sup>1</sup> Les autorités cantonales et communales chargées de l’application de la présente loi se transmettent spontanément les mesures et les observations qui laissent supposer la nécessité d’une intervention au sens de l’article 12, alinéa 1, ainsi que l’identité du détenteur ou de la détentrice des chiens concernés.
 
-2 Prévention générale des conflits impliquant des chiens
-Art. 4
-1
-Le canton peut, par des mesures appropriées, encourager les détenteurs et
-détentrices de chiens à traiter ceux-ci d’une manière sûre et responsable.
-2
+<sup>2</sup> Les tribunaux communiquent spontanément au service compétent de la Direction de l’économie, de l’énergie et de l’environnement tous les jugements portant sur les chiens qui attirent l’attention par leur comportement. \*
 
-A cet effet, il peut notamment organiser des campagnes d’information ou
-d’autres mesures de sensibilisation, ou soutenir celles d’autres organisations
-publiques ou privées.
+# 2 Prévention générale des conflits impliquant des chiens
 
-3 Obligations des détenteurs et détentrices de chiens
-Art. 5
-Principes
-1
-Les chiens doivent être détenus de manière à ne pas importuner ou mettre en
-danger les êtres humains ou d’autres animaux.
-2
+###### Art. 4
 
-Ils ne peuvent pas être laissés sans surveillance dans les espaces publics ou
-accessibles au public et doivent pouvoir être maîtrisés à tout moment.
-3
+<sup>1</sup> Le canton peut, par des mesures appropriées, encourager les détenteurs et détentrices de chiens à traiter ceux-ci d’une manière sûre et responsable.
 
-Les chiens de protection des troupeaux peuvent être laissés sans
-surveillance lorsqu’ils sont utilisés pour protéger le troupeau. Le Conseilexécutif édicte par voie d’ordonnance les prescriptions de détail.
-4
+<sup>2</sup> A cet effet, il peut notamment organiser des campagnes d’information ou d’autres mesures de sensibilisation, ou soutenir celles d’autres organisations publiques ou privées.
 
-Les prescriptions de la législation fédérale sur la protection des animaux
-relatives à une détention des chiens respectueuse de leurs besoins et à
-l’utilisation de chiens de service comme mesures de contrainte par la police
-cantonale sont réservées.
-Art. 6
-Identification et enregistrement
-1
-Quiconque détient un chien doit identifier et enregistrer celui-ci conformément
-aux prescriptions de la législation fédérale sur les épizooties.
+# 3 Obligations des détenteurs et détentrices de chiens
 
-3
+###### Art. 5 Principes
 
-916.31
+<sup>1</sup> Les chiens doivent être détenus de manière à ne pas importuner ou mettre en danger les êtres humains ou d’autres animaux.
 
-2
+<sup>2</sup> Ils ne peuvent pas être laissés sans surveillance dans les espaces publics ou accessibles au public et doivent pouvoir être maîtrisés à tout moment.
 
-Le Conseil-exécutif règle par voie d’ordonnance les possibilités d’accès à la
-banque de données correspondante.
-Art. 7
-Laisse et muselière
-1
-Quiconque promène un chien doit le tenir en laisse
-a
-b
-c
-d
-e
+<sup>3</sup> Les chiens de protection des troupeaux peuvent être laissés sans surveillance lorsqu’ils sont utilisés pour protéger le troupeau. Le Conseil-exécutif édicte par voie d’ordonnance les prescriptions de détail.
 
-en l’absence d’autres possibilités de contrôle efficaces;
-dans les écoles, les aires de jeux et de sport publiques;
-dans les transports publics, dans les gares et aux arrêts;
-lorsque des pâturages où séjourne du bétail sont franchis;
-si l’ordre en est donné dans un cas particulier.
-2
-Les communes contrôlent que l’obligation de tenir les chiens en laisse selon
-l’alinéa 1 est respectée et peuvent désigner d’autres lieux où les chiens doivent
-être également tenus en laisse.
-3
+<sup>4</sup> Les prescriptions de la législation fédérale sur la protection des animaux relatives à une détention des chiens respectueuse de leurs besoins et à l’utilisation de chiens de service comme mesures de contrainte par la police cantonale sont réservées.
 
-Elles peuvent, dans des cas déterminés, accorder des dérogations à
-l’obligation de tenir les chiens en laisse selon les alinéas 1 et 2.
-4
+###### Art. 6 Identification et enregistrement
 
-L’obligation de tenir les chiens en laisse selon les législations sur la chasse et
-sur la protection de la nature est réservée.
-5
+<sup>1</sup> Quiconque détient un chien doit identifier et enregistrer celui-ci conformément aux prescriptions de la législation fédérale sur les épizooties.
 
-a
-b
+<sup>2</sup> Le Conseil-exécutif règle par voie d’ordonnance les possibilités d’accès à la banque de données correspondante.
 
-Les chiens doivent porter une muselière, si
-ils ont tendance à mordre;
-l’ordre en a été donné dans un cas particulier.
+###### Art. 7 Laisse et muselière
 
-Art. 8
-Accès interdit aux chiens
-1
-Les communes peuvent désigner des lieux auxquels les chiens n’ont pas
-accès.
-Art. 9
-Sorties de chiens en groupe
-1
-Une personne n’est pas autorisée à promener plus de trois chiens ayant plus
-de quatre mois à la fois.
-2
+<sup>1</sup> Quiconque promène un chien doit le tenir en laisse
 
-Le Conseil-exécutif peut prévoir des exceptions pour des détenteurs ou des
-détentrices particulièrement expérimentés ou pour des chiens spécialement
-éduqués.
-Art. 10
-Elimination des déjections des chiens
-1
-Quiconque promène un chien doit en éliminer les déjections.
+- a en l’absence d’autres possibilités de contrôle efficaces;
+- b dans les écoles, les aires de jeux et de sport publiques;
+- c dans les transports publics, dans les gares et aux arrêts;
+- d lorsque des pâturages où séjourne du bétail sont franchis;
+- e si l’ordre en est donné dans un cas particulier.
 
-916.31
+<sup>2</sup> Les communes contrôlent que l’obligation de tenir les chiens en laisse selon l’alinéa 1 est respectée et peuvent désigner d’autres lieux où les chiens doivent être également tenus en laisse.
 
-4
+<sup>3</sup> Elles peuvent, dans des cas déterminés, accorder des dérogations à l’obligation de tenir les chiens en laisse selon les alinéas 1 et 2.
 
-Art. 11
-Assurance responsabilité civile
-1
-Le détenteur ou la détentrice doit être au bénéfice d’une assurance
-responsabilité civile qui couvre les risques liés à la détention des chiens.
-2
+<sup>4</sup> L’obligation de tenir les chiens en laisse selon les législations sur la chasse et sur la protection de la nature est réservée.
 
-Le Conseil-exécutif fixe par voie d’ordonnance le montant de la couverture.
+<sup>5</sup> Les chiens doivent porter une muselière, si
 
-3
+- a ils ont tendance à mordre;
+- b l’ordre en a été donné dans un cas particulier.
 
-La police d’assurance doit être présentée sur demande aux autorités
-cantonales et communales chargées de l’exécution de la présente loi.
+###### Art. 8 Accès interdit aux chiens
 
-4 Restrictions à la détention de chiens dans des cas particuliers
-Art. 12
-Mesures
-1
-Le service compétent de la Direction de l’économie publique applique les
-restrictions nécessaires à la détention de chiens dans des cas particuliers,
-lorsque
-a
-b
+<sup>1</sup> Les communes peuvent désigner des lieux auxquels les chiens n’ont pas accès.
 
-un chien a blessé un être humain ou un animal;
-un chien présente un comportement agressif excessif ou d’autres
-comportements particuliers;
-c
-le détenteur ou la détentrice n’offre pas de garantie suffisante quant à la
-détention sûre et responsable de son chien.
-2
-Il ordonne en particulier les mesures suivantes:
-a
-b
-c
-d
-e
-f
-g
-h
-i
-k
+###### Art. 9 Sorties de chiens en groupe
 
-faire examiner le comportement du chien par des experts ou des
-expertes;
-obliger le détenteur ou la détentrice à suivre des cours de formation avec
-ou sans son chien;
-obliger le détenteur ou la détentrice à faire suivre une thérapie
-comportementale à son chien;
-interdire de dresser le chien à la défense ou de l’utiliser à cette fin;
-obliger, sur le domaine public, le détenteur ou la détentrice à tenir le chien
-en laisse, à lui mettre une muselière ou les deux;
-désigner nommément les personnes autorisées à promener le chien;
-obliger le détenteur ou la détentrice à prendre des mesures de
-construction ou d’autre nature empêchant le chien de quitter le terrain
-privé;
-placer temporairement le chien en observation dans un refuge pour
-animaux ou dans un autre lieu approprié;
-faire saisir le chien;
-interdire, pour une durée déterminée ou indéterminée, la détention de
-chiens de manière générale ou de chiens de certaines races ou de
-certaines tailles;
+<sup>1</sup> Une personne n’est pas autorisée à promener plus de trois chiens ayant plus de quatre mois à la fois.
 
-5
+<sup>2</sup> Le Conseil-exécutif peut prévoir des exceptions pour des détenteurs ou des détentrices particulièrement expérimentés ou pour des chiens spécialement éduqués.
 
-916.31
+###### Art. 10 Elimination des déjections des chiens
 
-l
-interdire l’élevage ou le soumettre à des charges;
-m faire stériliser ou castrer le chien;
-n
-faire euthanasier le chien.
-3
-Les mesures des communes fondées sur la législation sur la police sont
-réservées.
+<sup>1</sup> Quiconque promène un chien doit en éliminer les déjections.
 
-5 Taxe des chiens
-Art. 13
-1
-Les communes peuvent percevoir une taxe des chiens. Le produit de la taxe
-sert à financer les tâches liées aux affaires canines.
-2
+###### Art. 11 Assurance responsabilité civile
 
-Les détenteurs et les détentrices dont le domicile se trouve dans la commune
-sont soumis à la taxe, pour autant que leur chien soit âgé de plus de six mois.
-3
+<sup>1</sup> Le détenteur ou la détentrice doit être au bénéfice d’une assurance responsabilité civile qui couvre les risques liés à la détention des chiens.
 
-Aucune taxe n’est perçue pour
+<sup>2</sup> Le Conseil-exécutif fixe par voie d’ordonnance le montant de la couverture.
 
-a
+<sup>3</sup> La police d’assurance doit être présentée sur demande aux autorités cantonales et communales chargées de l’exécution de la présente loi.
 
-les chiens d’assistance ou d’accompagnement des personnes
-handicapées;
-b
-les chiens se trouvant temporairement dans des refuges pour animaux,
-en attendant un nouveau placement;
-c
-les chiens pour lesquels une taxe des chiens a déjà été payée la même
-année dans une autre commune ou dans un autre canton.
-4
-Les communes peuvent exonérer d’autres catégories de chien de tout ou
-partie de la taxe des chiens.
-5
+# 4 Restrictions à la détention de chiens dans des cas particuliers
 
-Elles se fondent sur les prescriptions de la législation communale pour
-décider s’il convient de prélever la taxe des chiens et pour en définir le
-montant.
+###### Art. 12 Mesures
 
-6 Voies de droit et dispositions pénales
-Art. 14
-Voies de droit
-1
-Les décisions rendues par le service compétent de la Direction de l’économie
-publique en vertu de la présente loi sont susceptibles de recours auprès de la
-Direction de l’économie publique.
-2
+<sup>1</sup> Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement applique les restrictions nécessaires à la détention de chiens dans des cas particuliers, lorsque \*
 
-La perception de la taxe des chiens est soumise aux prescriptions de la
-législation sur les impôts communaux facultatifs.
-3
+- a un chien a blessé un être humain ou un animal;
+- b un chien présente un comportement agressif excessif ou d’autres comportements particuliers;
+- c le détenteur ou la détentrice n’offre pas de garantie suffisante quant à la détention sûre et responsable de son chien.
 
-Au surplus, la procédure est régie par la loi du 23 mai 1989 sur la procédure
-et la juridiction administratives (LPJA)1).
-1)
+<sup>2</sup> Il ordonne en particulier les mesures suivantes:
 
-RSB 155.21
+- a faire examiner le comportement du chien par des experts ou des expertes;
+- b obliger le détenteur ou la détentrice à suivre des cours de formation avec ou sans son chien;
+- c obliger le détenteur ou la détentrice à faire suivre une thérapie comportementale à son chien;
+- d interdire de dresser le chien à la défense ou de l’utiliser à cette fin;
+- e obliger, sur le domaine public, le détenteur ou la détentrice à tenir le chien en laisse, à lui mettre une muselière ou les deux;
+- f désigner nommément les personnes autorisées à promener le chien;
+- g obliger le détenteur ou la détentrice à prendre des mesures de construction ou d’autre nature empêchant le chien de quitter le terrain privé;
+- h placer temporairement le chien en observation dans un refuge pour animaux ou dans un autre lieu approprié;
+- i faire saisir le chien;
+- k interdire, pour une durée déterminée ou indéterminée, la détention de chiens de manière générale ou de chiens de certaines races ou de certaines tailles;
+- l interdire l’élevage ou le soumettre à des charges;
+- m faire stériliser ou castrer le chien;
+- n faire euthanasier le chien.
 
-916.31
+<sup>3</sup> Les mesures des communes fondées sur la législation sur la police sont réservées.
 
-6
+# 5 Taxe des chiens
 
-Art. 15
+###### Art. 13
 
-Dispositions pénales
-1. Infractions aux prescriptions sur la détention de chien
-1
-Quiconque enfreint intentionnellement ou par négligence les dispositions des
-articles 5, alinéas 1 et 2, 7, alinéas 1 et 5, 9, alinéa 1, 10 ou 11, alinéas 1 et 3,
-les prescriptions édictées en exécution de ces dispositions ou d’autres
-dispositions de la présente loi sera puni de l’amende.
-Art. 16
-2. Soustraction de la taxe des chiens
-1
-Toute personne assujettie à la taxe des chiens qui, intentionnellement ou par
-négligence, obtient ou tente d’obtenir que cette taxe ne soit pas prélevée alors
-qu’elle devrait l’être, qu’elle soit illégalement restituée ou qu’elle fasse l’objet
-d’une exonération abusive sera punie d’une amende de 5000 francs au plus.
-2
+<sup>1</sup> Les communes peuvent percevoir une taxe des chiens. Le produit de la taxe sert à financer les tâches liées aux affaires canines.
 
-Les communes fixent l’amende prévue à l’alinéa 1. Celle-ci leur revient.
+<sup>2</sup> Les détenteurs et les détentrices dont le domicile se trouve dans la commune sont soumis à la taxe, pour autant que leur chien soit âgé de plus de six mois.
 
-7 Dispositions finales
-Art. 17
-Abrogation d’un acte législatif
-1
-La loi du 25 octobre 1903 sur la taxe des chiens est abrogée (RSB 665.1).
-Art. 18
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+<sup>3</sup> Aucune taxe n’est perçue pour
 
-Berne, le 27 mars 2012
+- a les chiens d’assistance ou d’accompagnement des personnes handicapées;
+- b les chiens se trouvant temporairement dans des refuges pour animaux, en attendant un nouveau placement;
+- c les chiens pour lesquels une taxe des chiens a déjà été payée la même année dans une autre commune ou dans un autre canton.
 
-Au nom du Grand Conseil,
-le président: Giauque
-la vice-chancelière: Aeschmann
+<sup>4</sup> Les communes peuvent exonérer d’autres catégories de chien de tout ou partie de la taxe des chiens.
 
-ACE n° 1411 du 19 septembre 2012:
-entrée en vigueur le 1er janvier 2013
+<sup>5</sup> Elles se fondent sur les prescriptions de la législation communale pour décider s’il convient de prélever la taxe des chiens et pour en définir le montant.
 
-7
+# 6 Voies de droit et dispositions pénales
 
-916.31
+###### Art. 14 Voies de droit
+
+<sup>1</sup> Les décisions rendues par le service compétent de la Direction de l’économie, de l’énergie et de l’environnement en vertu de la présente loi sont susceptibles de recours auprès de la Direction de l’économie, de l’énergie et de l’environnement. \*
+
+<sup>2</sup> La perception de la taxe des chiens est soumise aux prescriptions de la législation sur les impôts communaux facultatifs.
+
+<sup>3</sup> Au surplus, la procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)[^3]. \*
+
+###### Art. 15 Dispositions pénales 1. Infractions aux prescriptions sur la détention de chien
+
+<sup>1</sup> Quiconque enfreint intentionnellement ou par négligence les dispositions des articles 5, alinéas 1 et 2, 7, alinéas 1 et 5, 9, alinéa 1, 10 ou 11, alinéas 1 et 3, les prescriptions édictées en exécution de ces dispositions ou d’autres dispositions de la présente loi sera puni de l’amende.
+
+###### Art. 16 2. Soustraction de la taxe des chiens
+
+<sup>1</sup> Toute personne assujettie à la taxe des chiens qui, intentionnellement ou par négligence, obtient ou tente d’obtenir que cette taxe ne soit pas prélevée alors qu’elle devrait l’être, qu’elle soit illégalement restituée ou qu’elle fasse l’objet d’une exonération abusive sera punie d’une amende de 5000 francs au plus.
+
+<sup>2</sup> Les communes fixent l’amende prévue à l’alinéa 1. Celle-ci leur revient.
+
+# 7 Dispositions finales
+
+###### Art. 17 Abrogation d’un acte législatif
+
+<sup>1</sup> La loi du 25 octobre 1903 sur la taxe des chiens est abrogée (RSB 665.1).
+
+###### Art. 18 Entrée en vigueur
+
+<sup>1</sup> Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
+
+Berne, le 27 mars 2012 Au nom du Grand Conseil, le président: Giauque la vice-chancelière: Aeschmann
+
+ACE n° 1411 du 19 septembre 2012: entrée en vigueur le 1<sup>er</sup> janvier 2013
 
 Tableau des modifications par date de décision
-Décision
-27.03.2012
 
-Entrée en
-vigueur
-01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-12-66
-
-916.31
-
-8
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 27.03.2012 | 01.01.2013 | Texte législatif | première version | 12-66 |
+| 17.02.2021 | 01.04.2021 | Art. 2 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 3 al. 2 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 12 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 14 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 14 al. 3 | modifié | 21-017 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 27.03.2012 | 01.01.2013 | première version | 12-66 |
+| Art. 2 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 3 al. 2 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 12 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 14 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 14 al. 3 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
 
-Texte législatif
-
-27.03.2012
-
-Entrée en
-vigueur
-01.01.2013
-
-Modification
-
-Référence ROB
-
-première version
-
-12-66
+[^1]: RS 455
+[^2]: RS 916.40
+[^3]: RSB 155.21
