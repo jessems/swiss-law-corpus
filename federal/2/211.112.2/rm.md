@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinaziun dals 28 d'avrigl 2004 davart il stadi civil (OSC)"
 short: "OSC"
 lang: "rm"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20200101/rm/xml/fedlex-data-admin-ch-eli-cc-2004-362-20200101-rm-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20210401/rm/xml/fedlex-data-admin-ch-eli-cc-2004-362-20210401-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinaziun davart il stadi civil
 
 (OSC)
 
-dals 28 d’avrigl 2004 (versiun dal 1. da schaner 2020)
+dals 28 d’avrigl 2004 (versiun dal 1. d’avrigl 2021)
 
 Il Cussegl federal svizzer,
 
@@ -1517,7 +1517,7 @@ Las datas vegnan registradas tenor il set da caracters (norma ISO 8859-15[^256])
 
 <sup>1</sup> Las autoritads da surveglianza ed il UFSC surveglian che la protecziun e la segirezza da las datas vegnia observada en il rom da lur activitad da surveglianza e d’inspecziun (art. 84 ed 85). Els procuran che las mancanzas en connex cun la protecziun e cun la segirezza da las datas vegnian eliminadas uschè svelt sco pussaivel.
 
-<sup>2</sup> Il UFSC consultescha l’Incumbensà federal per la protecziun da datas e per la transparenza[^259] sco erl’organ da strategia informatica da la Confederaziun.
+<sup>2</sup> Il UFSC consultescha l’Incumbensà federal per la protecziun da datas e per la transparenza sco er il Center naziunal per la cybersegirezza.[^259]
 
 # 10. chapitel Surveglianza e cumpetenzas da las autoritads federalas[^260]
 
@@ -2115,7 +2115,7 @@ Dretgs d’access
 [^256]: La norma pon ins retrair tar l’Associaziun svizra per normas, Sulzerallee 70, 8404 Winterthur; www.snv.ch. Ella po er vegnir consultada en l’internet sin la pagina da l’Organisaziun internaziunala da normalisaziun (www.iso.org).
 [^257]: SR 172.042.110
 [^258]: Versiun tenor la cifra II 2 da l’agiunta da l’O dals 8 da dec. 2017 davart l’emissiun da documents publics electronics e da legalisaziuns electronicas, en vigur dapi il 1. da favr. 2018 (AS 2018 89).
-[^259]: La designaziun da l’unitad administrativa è vegnida adattada applitgond l’art. 16 al. 3 da l’O dals 17 da nov. 2004 davart las publicaziuns uffizialas (AS 2004 4937).
+[^259]: Versiun tenor la cifra 9 da l’agiunta da l’O dals 24 da favr. 2021, en vigur dapi il 1. d’avr. 2021 (AS 2021 132).
 [^260]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
 [^261]: Versiun tenor la cifra I da l’O dals 26 d’oct. 2016, en vigur dapi il 1. da fan. 2017 (AS 2016 3925).
 [^262]: Versiun tenor la cifra I da l’O dals 31 d’oct. 2018, en vigur dapi il 1. da schan. 2019 (AS 2018 4309).
