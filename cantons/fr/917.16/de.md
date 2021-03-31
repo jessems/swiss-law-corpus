@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "917.16"
 title: "Beschluss über die Kantonsbeiträge an die Bodenverbesserungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8566/show_as_json"
+version: "2021-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/917.16/versions/8567/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Kantonsbeiträge an die Bodenverbesserungen
 
-vom 19.12.1995 (Fassung in Kraft getreten am 01.01.2014)
+vom 19.12.1995 (Fassung in Kraft getreten am 01.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -104,6 +104,8 @@ beschliesst:
 
 <sup>2</sup> Für landwirtschaftliche Hochbauten werden jedoch keine Beiträge unter 12'000 Franken gewährt.
 
+<sup>3</sup> Die Minimalbeträge nach Absatz 1 und 2 der Beiträge und der anrechenbaren Kosten gelten nicht für bauliche Massnahmen und Einrichtungen, mit denen ökologische Ziele verwirklicht und Anforderungen des Heimat- und Landschaftsschutzes erfüllt werden.
+
 # 3 Fonds für Bodenverbesserungen
 
 ###### Art. 8
@@ -179,6 +181,7 @@ BL/AGS 1995 f 639 / d 637
 | 11.11.2013 | Art. 8 | geändert | 01.01.2014 | 2013_114 |
 | 11.11.2013 | Art. 9 | geändert | 01.01.2014 | 2013_114 |
 | 11.11.2013 | Art. 10a | eingefügt | 01.01.2014 | 2013_114 |
+| 02.03.2021 | Art. 7 Abs. 3 | eingefügt | 01.04.2021 | 2021_030 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -202,6 +205,7 @@ BL/AGS 1995 f 639 / d 637
 | Art. 7 | geändert | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 7 | geändert | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 7 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
+| Art. 7 Abs. 3 | eingefügt | 02.03.2021 | 01.04.2021 | 2021_030 |
 | Art. 8 | geändert | 26.01.1999 | 01.01.1999 | BL/AGS 1999 f 10 / d 11 |
 | Art. 8 | geändert | 18.12.2001 | 01.01.2002 | 2002_004 |
 | Art. 8 | geändert | 11.11.2013 | 01.01.2014 | 2013_114 |
