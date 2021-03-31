@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.111"
 title: "Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen"
 lang: "de"
-version: "2020-07-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/1830/show_as_json"
+version: "2021-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.111/versions/1915/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1250"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Departemente, Amtsstellen und Kommissionen
 
 (StKB Dep)
 
-vom 03.04.2001 (Stand 01.07.2020)
+vom 03.04.2001 (Stand 01.04.2021)
 
 Die Standeskommission des Kantons Appenzell I. Rh.,
 
@@ -240,8 +240,8 @@ beschliesst:
 - e) Amt für öffentlichen Verkehr
 - f) Arbeitsamt
 - g) Betreibungs- und Konkursamt
-- h) Erbschaftsamt
-- i) Grundbuchamt
+- h) \* Grundbuch- und Erbschaftsamt
+- i) \*
 
 <sup>2</sup> Kommissionen:
 
@@ -345,6 +345,8 @@ cGS -
 | 23.06.2020 | 01.07.2020 | Art. 8 Abs. 2, g) | eingefügt | 2020-17 |
 | 23.06.2020 | 01.07.2020 | Art. 9 Abs. 1, c) | geändert | 2020-17 |
 | 23.06.2020 | 01.07.2020 | Art. 9 Abs. 2, c) | geändert | 2020-17 |
+| 01.09.2020 | 01.04.2021 | Art. 8 Abs. 1, h) | geändert | 2021-7 |
+| 01.09.2020 | 01.04.2021 | Art. 8 Abs. 1, i) | geändert | 2021-7 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -408,6 +410,8 @@ cGS -
 | Art. 7 Abs. 2, f) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 7 Abs. 3, c) | 23.06.2020 | 01.07.2020 | aufgehoben | 2020-17 |
 | Art. 8 | 03.05.2011 | 03.05.2011 | geändert | - |
+| Art. 8 Abs. 1, h) | 01.09.2020 | 01.04.2021 | geändert | 2021-7 |
+| Art. 8 Abs. 1, i) | 01.09.2020 | 01.04.2021 | geändert | 2021-7 |
 | Art. 8 Abs. 2, g) | 23.06.2020 | 01.07.2020 | eingefügt | 2020-17 |
 | Art. 9 | 03.05.2011 | 03.05.2011 | geändert | - |
 | Art. 9 Abs. 1 | 18.08.2014 | 18.08.2014 | geändert | - |
