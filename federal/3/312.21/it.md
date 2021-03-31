@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/815"
 title: "Ordinanza del 7 novembre 2012 sulla protezione extraprocessuale dei testimoni (OPTes)"
 short: "OPTes"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20130101/it/xml/fedlex-data-admin-ch-eli-cc-2012-815-20130101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2012-815-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione extraprocessuale dei testimoni
 
 (OPTes)
 
-del 7 novembre 2012 (Stato 1° gennaio 2013)
+del 7 novembre 2012 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -200,8 +200,8 @@ In occasione di ogni trasmissione di dati il Servizio di protezione dei testimon
 Per garantire la sicurezza dei dati si applicano:
 
 - a. l’ordinanza del 14 giugno 1993[^6] relativa alla legge federale sulla protezione dei dati;
-- b. l’ordinanza del 9 dicembre 2011[^7] sull’informatica nell’Amministrazione federale;
-- c. le istruzioni del Consiglio informatico della Confederazione del 27 settembre 2004[^8] sulla sicurezza informatica nell’Amministrazione federale.
+- b.[^7] l’ordinanza del 27 maggio 2020[^8] sui ciber-rischi;
+- c.[^9] ...
 
 <sup>2</sup> Il Servizio di protezione dei testimoni adotta le ulteriori misure organizzative e tecniche necessarie per impedire che persone non autorizzate accedano ai dati.
 
@@ -227,7 +227,7 @@ Per garantire la sicurezza dei dati si applicano:
 
 <sup>1</sup> Conformemente all’articolo 34 capoverso 2 LPTes la metà delle spese di gestione del Servizio di protezione dei testimoni è a carico dei Cantoni ed è ripartita in base alla proporzione della loro popolazione rispetto alla popolazione complessiva della Svizzera.
 
-<sup>2</sup> La proporzione determinante della popolazione è stabilita sulla base delle statistiche annuali della Confederazione più recenti secondo la legge federale del 9 ottobre 1992[^9] sulla statistica federale, la legge federale del 22 giugno 2007[^10] sul censimento federale della popolazione e le relative ordinanze.
+<sup>2</sup> La proporzione determinante della popolazione è stabilita sulla base delle statistiche annuali della Confederazione più recenti secondo la legge federale del 9 ottobre 1992[^10] sulla statistica federale, la legge federale del 22 giugno 2007[^11] sul censimento federale della popolazione e le relative ordinanze.
 
 ###### Art. 19 Spese di gestione
 
@@ -307,7 +307,7 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-…[^11]
+...[^12]
 
 [^1]: RS 312.2
 [^2]: RS 312.0
@@ -315,8 +315,9 @@ Le ordinanze qui appresso sono modificate come segue:
 [^4]: RS 312.0
 [^5]: RS 510.411
 [^6]: RS 235.11
-[^7]: RS 172.010.58
-[^8]: www.isb.admin.ch > Temi > Sicurezza > Basi per la sicurezza
-[^9]: RS 431.01
-[^10]: RS 431.112
-[^11]: Le modifiche possono essere consultate alla RU 2012 6731.
+[^7]: Nuovo testo giusta l’all. n. 14 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^8]: RS 120.73
+[^9]: Abrogata dall’all. n. 14 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^10]: RS 431.01
+[^11]: RS 431.112
+[^12]: Le mod. possono essere consultate alla RU 2012 6731.
