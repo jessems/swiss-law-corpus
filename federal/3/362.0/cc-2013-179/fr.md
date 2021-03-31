@@ -4,8 +4,8 @@ sr: "362.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/179"
 title: "Ordonnance du 8 mars 2013 sur la partie nationale du Système d'information Schengen (N-SIS) et sur le bureau SIRENE (Ordonnance N-SIS)"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-179-20210101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/179/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2013-179-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la partie nationale du Système d’information Schengen (N-SI
 
 (Ordonnance N-SIS)
 
-du 8 mars 2013 (Etat le 1<sup>er</sup> janvier 2021)
+du 8 mars 2013 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -761,7 +761,7 @@ La sécurité des données se fonde sur:
 
 - a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^71];
 - b.[^72] l’ordonnance du 27 mai 2020 sur les cyberrisques[^73];
-- c.[^74] les directives du Conseil fédéral 16 janvier 2019 concernant la sécurité informatique dans l’administration fédérale[^75].
+- c.[^74] ...
 
 <sup>2</sup> Fedpol fixe les mesures organisationnelles et techniques prévues pour prévenir un traitement indu des données dans le règlement de traitement visé à l’art. 3, al. 2, et règle la journalisation automatique du traitement et de la consultation des données.
 
@@ -795,7 +795,7 @@ Le DFJP peut adapter les annexes en accord avec les départements concernés.
 
 ###### Art. 57 Abrogation du droit en vigueur
 
-L’ordonnance du 7 mai 2008 sur la partie nationale du Système d’information Schengen (N-SIS) et sur le bureau SIRENE[^76] est abrogée.
+L’ordonnance du 7 mai 2008 sur la partie nationale du Système d’information Schengen (N-SIS) et sur le bureau SIRENE[^75] est abrogée.
 
 ###### Art. 58 Entrée en vigueur
 
@@ -809,12 +809,12 @@ Annexe 1
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (AAS)[^77];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^78];
-- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^79];
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^80];
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^81];
-- f. Protocole du 28 février 2008 entre l’Union européenne, la Communauté européenne, la Suisse et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^82].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (AAS)[^76];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^77];
+- c. Arrangement du 22 septembre 2011 entre l’Union Européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission Européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^78];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^79];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^80];
+- f. Protocole du 28 février 2008 entre l’Union européenne, la Communauté européenne, la Suisse et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^81].
 
 Annexe 2
 
@@ -1052,7 +1052,7 @@ Modèle
 
 Calibre
 
-RFID set ID[^83]
+RFID set ID[^82]
 
 Numéro du tag RFID
 
@@ -1571,13 +1571,12 @@ Mise en garde contre les dangers (personne armée, brutale, en fuite)
 [^71]: RS 235.11
 [^72]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
 [^73]: RS 120.73
-[^74]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^75]: FF 2019 1283
-[^76]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18]
-[^77]: RS 0.362.31
-[^78]: RS 0.362.1
-[^79]: RS 0.362.11
-[^80]: RS 0.362.32
-[^81]: RS 0.362.33
-[^82]: RS 0.362.311
-[^83]: RFID: Radio Frequency Identification Devices (technologie d’identification par radiofréquence)
+[^74]: Abrogée par l’annexe ch. 22 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^75]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18]
+[^76]: RS 0.362.31
+[^77]: RS 0.362.1
+[^78]: RS 0.362.11
+[^79]: RS 0.362.32
+[^80]: RS 0.362.33
+[^81]: RS 0.362.311
+[^82]: RFID: Radio Frequency Identification Devices (technologie d’identification par radiofréquence)
