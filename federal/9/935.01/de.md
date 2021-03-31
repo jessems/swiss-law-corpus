@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/509"
 title: "Bundesgesetz vom 14. Dezember 2012 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD)"
 short: "BGMD"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/509/20130901/de/xml/fedlex-data-admin-ch-eli-cc-2013-509-20130901-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/509/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2013-509-20210401-de-xml-5.xml"
 format: "akn"
 ---
 
 935.01
 
-Bundesgesetz<br>über die Meldepflicht und die Nachprüfung der<br>Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen
+Bundesgesetz<br>über die Meldepflicht und die Nachprüfung der <br>Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen
 
 (BGMD)
 
-vom 14. Dezember 2012 (Stand am 1. September 2013)
+vom 14. Dezember 2012 (Stand am 1. April 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -36,15 +36,15 @@ Es gilt für Personen, die:
 - b. in diesem reglementierten Beruf während höchstens 90 Arbeitstagen pro Kalenderjahr in der Schweiz Dienstleistungen erbringen wollen; und
 - c. sich nach Anhang III des Freizügigkeitsabkommens oder nach Anhang K des Übereinkommens vom 4. Januar 1960[^4] zur Errichtung der Europäischen Freihandelsassoziation (EFTA) auf die Richtlinie 2005/36/EG[^5] berufen können.
 
-<sup>3</sup> Der Bundesrat bestimmt, welche reglementierten Berufe unter dieses Gesetz fallen. Dazu hört er vorgängig die Kantone an.
+<sup>3</sup> ...[^6]
 
 ###### Art. 2 Meldepflicht
 
 <sup>1</sup> Dienstleistungserbringerinnen und -erbringer müssen dem Staatssekretariat für Bildung, Forschung und Innovation (SBFI) vor der Aufnahme ihrer beruflichen Tätigkeit in der Schweiz Meldung erstatten.
 
-<sup>2</sup> Der Bundesrat regelt gestützt auf Artikel 7 der Richtlinie 2005/36/EG[^6] Form, Inhalt und Periodizität der Meldung; er bestimmt die Begleitdokumente.
+<sup>2</sup> Der Bundesrat regelt gestützt auf Artikel 7 der Richtlinie 2005/36/EG[^7] Form, Inhalt und Periodizität der Meldung; er bestimmt die Begleitdokumente.
 
-###### Art. 3 Verfahren und Nachprüfung der Berufsqualifikationen<br>bei reglementierten Berufen mit Auswirkung<br>auf die öffentliche Gesundheit oder Sicherheit
+###### Art. 3 Verfahren und Nachprüfung der Berufsqualifikationen bei reglementierten Berufen mit Auswirkung auf die öffentliche Gesundheit oder Sicherheit
 
 <sup>1</sup> Bei reglementierten Berufen mit Auswirkung auf die öffentliche Gesundheit oder Sicherheit leitet das SBFI die Meldung und ihre Begleitdokumente unverzüglich an die für die Anerkennung der Berufsqualifikationen zuständige Stelle des Bundes oder der Kantone weiter.
 
@@ -52,7 +52,7 @@ Es gilt für Personen, die:
 
 <sup>3</sup> Ist eine kantonale Behörde oder ein interkantonales Organ zuständig, so richtet sich das Verfahren zur Nachprüfung von Berufsqualifikationen nach dem kantonalen oder interkantonalen Recht.
 
-###### Art. 4 Verfahren bei reglementierten Berufen ohne Auswirkung<br>auf die öffentliche Gesundheit oder Sicherheit
+###### Art. 4 Verfahren bei reglementierten Berufen ohne Auswirkung <br>auf die öffentliche Gesundheit oder Sicherheit
 
 <sup>1</sup>
 
@@ -72,13 +72,13 @@ Die Dienstleistungserbringerin oder der Dienstleistungserbringer darf die Dienst
 - a. die zuständige Behörde ihr oder ihm mitgeteilt hat, dass der Erbringung der Dienstleistung nichts entgegensteht; oder
 - b. die festgelegten Fristen ohne Mitteilung durch eine Behörde abgelaufen sind.
 
-<sup>2</sup> Der Bundesrat legt die Fristen für die Mitteilung durch die Behörden nach Absatz 1 fest. Er richtet sich dabei nach der Richtlinie 2005/36/EG[^7].
+<sup>2</sup> Der Bundesrat legt die Fristen für die Mitteilung durch die Behörden nach Absatz 1 fest. Er richtet sich dabei nach der Richtlinie 2005/36/EG[^8].
 
 ###### Art. 6 Führen der Ausbildungs- und Berufsbezeichnungen
 
 <sup>1</sup> Der Bundesrat erlässt Vorschriften über das Führen der Ausbildungs- und der Berufsbezeichnungen. Die einschlägigen Bestimmungen des kantonalen und des interkantonalen Rechts bleiben vorbehalten.
 
-<sup>2</sup> Der Bundesrat und die Kantone richten sich beim Erlass ihrer Vorschriften nach der Richtlinie 2005/36/EG[^8].
+<sup>2</sup> Der Bundesrat und die Kantone richten sich beim Erlass ihrer Vorschriften nach der Richtlinie 2005/36/EG[^9].
 
 ###### Art. 7 Strafbestimmungen
 
@@ -95,17 +95,18 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^9]
+...[^10]
 
-Datum des Inkrafttretens: 1. September 2013[^10]
+Datum des Inkrafttretens: 1. September 2013[^11]
 
 [^1]: SR 101
 [^2]: SR 0.142.112.681
 [^3]: BBl 2012 4401
 [^4]: SR 0.632.31
-[^5]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. Sept. 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz verbindlichen Fassung gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens.
-[^6]: Siehe Fussnote zu Art. 1 Abs. 2 Bst. c.
+[^5]: Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen, in der für die Schweiz verbindlichen Fassung gemäss Anhang III Abschnitt A Ziffer 1 des Freizügigkeitsabkommens.
+[^6]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2020, mit Wirkung seit 1. April 2021 (AS 2021 135; BBl 2020 3681).
 [^7]: Siehe Fussnote zu Art. 1 Abs. 2 Bst. c.
 [^8]: Siehe Fussnote zu Art. 1 Abs. 2 Bst. c.
-[^9]: Die Änderungen können unter AS 2013 2417 konsultiert werden.
-[^10]: BRB vom 26. Juni 2013 (AS 2013 2415).
+[^9]: Siehe Fussnote zu Art. 1 Abs. 2 Bst. c.
+[^10]: Die Änderungen können unter AS 2013 2417 konsultiert werden.
+[^11]: BRB vom 26. Juni 2013 (AS 2013 2415).
