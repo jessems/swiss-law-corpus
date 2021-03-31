@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Verordnung vom 23. September 2016 über das elektronische Personen-, Akten- und Geschäftsverwaltungssystem des Bundesamtes für Justiz (ELPAG-Verordnung)"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20161101/de/xml/fedlex-data-admin-ch-eli-cc-2016-555-20161101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-555-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das elektronische Personen-, Akten- und Geschäftsverwaltung
 
 (ELPAG-Verordnung)
 
-vom 23. September 2016 (Stand am 1. November 2016)
+vom 23. September 2016 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -161,10 +161,10 @@ Die für den Vollzug des Bundesgesetzes vom 21. März 1997[^5] über Massnahmen 
 Die Datensicherheit richtet sich nach:
 
 - a. der Verordnung vom 14. Juni 1993[^6] zum Bundesgesetz über den Datenschutz;
-- b. der Bundesinformatikverordnung vom 9. Dezember 2011[^7];
-- c. den Weisungen des Bundesrates vom 1. Juli 2015[^8] über die IKT-Sicherheit in der Bundesverwaltung.
+- b.[^7] der Cyberrisikenverordnung vom 27. Mai 2020[^8];
+- c.[^9] ....
 
-<sup>2</sup> Dokumente im System werden abweichend von Artikel 12 Absatz 2 der GEVER-Verordnung vom 30. November 2012[^9] nicht verschlüsselt; sie werden jedoch durch technische Vorkehrungen vor unbefugtem Zugriff geschützt.
+<sup>2</sup> Dokumente im System werden abweichend von Artikel 12 Absatz 2 der GEVER-Verordnung vom 30. November 2012[^10] nicht verschlüsselt; sie werden jedoch durch technische Vorkehrungen vor unbefugtem Zugriff geschützt.
 
 ###### Art. 15 Protokollierung
 
@@ -180,7 +180,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 17 Statistik
 
-<sup>1</sup> Die Verwendung von im System erfassten Personendaten für statistische Zwecke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 1992[^10] über den Datenschutz.
+<sup>1</sup> Die Verwendung von im System erfassten Personendaten für statistische Zwecke richtet sich nach Artikel 22 des Bundesgesetzes vom 19. Juni 1992[^11] über den Datenschutz.
 
 <sup>2</sup> Die für statistische Zwecke verwendeten und veröffentlichten Daten müssen so aufbereitet werden, dass jegliche Rückschlüsse auf konkrete Personen unmöglich sind.
 
@@ -188,7 +188,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 18 Aufhebung eines anderen Erlasses
 
-Die PAGIRUS-Verordnung vom 16. Dezember 2009[^11] wird aufgehoben.
+Die PAGIRUS-Verordnung vom 16. Dezember 2009[^12] wird aufgehoben.
 
 ###### Art. 19 Übergangsbestimmungen
 
@@ -201,7 +201,7 @@ Die folgenden Daten werden nach dieser Verordnung elektronisch im System erfasst
 - a. alle im PAGIRUS elektronisch vorhandenen Daten;
 - b. Papier-Dokumente, die zur Weiterbearbeitung eines Falls benötigt werden.
 
-<sup>3</sup> Die Dokumente aus PAGIRUS-Dossiers, die im System elektronisch erfasst werden, unterstehen dem neuen Recht. Insbesondere gelten für die elektronische Erfassung von Papierdokumenten Artikel 10 der GEVER-Verordnung vom 30. November 2012[^12] und die betreffenden Bestimmungen des Bearbeitungsreglements zum Trägerwandel.
+<sup>3</sup> Die Dokumente aus PAGIRUS-Dossiers, die im System elektronisch erfasst werden, unterstehen dem neuen Recht. Insbesondere gelten für die elektronische Erfassung von Papierdokumenten Artikel 10 der GEVER-Verordnung vom 30. November 2012[^13] und die betreffenden Bestimmungen des Bearbeitungsreglements zum Trägerwandel.
 
 <sup>4</sup> Die verbleibenden PAGIRUS-Papierdossiers mit den darin noch enthaltenen Dokumenten unterstehen weiterhin dem bisherigen Recht.
 
@@ -211,13 +211,14 @@ Diese Verordnung tritt am 1. November 2016 in Kraft.
 
 [^1]: SR 172.010
 [^2]: SR 351.1
-[^3]: SR 172.010.441
-[^4]: SR 172.010.441
+[^3]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^4]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
 [^5]: SR 120
 [^6]: SR 235.11
-[^7]: SR 172.010.58
-[^8]: BBl 2015 5795
-[^9]: SR 172.010.441
-[^10]: SR 235.1
-[^11]: [AS 2010 1, 2012 6731 Anhang Ziff. 5, 2014 3789 Ziff. I 3]
-[^12]: SR 172.010.441
+[^7]: Fassung gemäss Anhang Ziff. 16 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^8]: SR 120.73
+[^9]: Aufgehoben durch Anhang Ziff. 16 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^10]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
+[^11]: SR 235.1
+[^12]: [AS 2010 1, 2012 6731 Anhang Ziff. 5, 2014 3789 Ziff. I 3]
+[^13]: [AS 2012 6669, 2014 723. AS 2019 1311 Art. 19 Bst. a]. Siehe heute: die V vom 3. April 2019 (SR 172.010.441).
