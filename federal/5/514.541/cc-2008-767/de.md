@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Waffen, Waffenzubehör und Munition
 
 (Waffenverordnung, WV)
 
-vom 2. Juli 2008 (Stand am 1. Januar 2021)
+vom 2. Juli 2008 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1137,11 +1137,16 @@ Das Anbieten von Personendaten aus der Datenbank nach Artikel 59*a* an das Bunde
 
 ###### Art. 66c[^132] Datensicherheit
 
-<sup>1</sup> Die Gewährleistung der Datensicherheit richtet sich nach der Verordnung vom 14. Juni 1993[^133] zum Bundesgesetz über den Datenschutz, der Cyberrisikenverordnung vom 27. Mai 2020[^134] sowie den Weisungen des Bundesrates vom 16. Januar 2019[^135] über die IKT-Sicherheit in der Bundesverwaltung.[^136]
+<sup>1</sup>
+
+Die Gewährleistung der Datensicherheit richtet sich nach:
+
+- a. der Verordnung vom 14. Juni 1993[^133] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^134].[^135]
 
 <sup>2</sup> Die Zentralstelle Waffen trifft die erforderlichen organisatorischen Massnahmen, um den unbefugten Zugriff auf die Daten zu verhindern.
 
-###### Art. 66d[^137] Bearbeitungsreglement
+###### Art. 66d[^136] Bearbeitungsreglement
 
 Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken nach Artikel 32*a* Absatz 1 WG und nach Artikel 59*a*dieser Verordnung.
 
@@ -1157,7 +1162,7 @@ Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken 
 
 <sup>4</sup> Ist der Beizug der kantonalen Polizei nicht zweckmässig oder nicht möglich, so erstellt die Zollverwaltung nach Rücksprache mit der Polizei die Feststellungsprotokolle und übergibt diese zusammen mit den beschlagnahmten Gegenständen der zuständigen Untersuchungsbehörde zur Einleitung eines Strafverfahrens.
 
-###### Art. 68[^138] Meldungen kantonaler Behörden an die Zentralstelle Waffen (Art. 30a, 31 Abs. 4 und 32k WG)[^139]
+###### Art. 68[^137] Meldungen kantonaler Behörden an die Zentralstelle Waffen (Art. 30a, 31 Abs. 4 und 32k WG)[^138]
 
 <sup>1</sup> Die kantonalen Vollzugsbestimmungen sind der Zentralstelle Waffen mitzuteilen.
 
@@ -1165,28 +1170,28 @@ Fedpol erlässt ein Reglement für die Bearbeitung der Daten in den Datenbanken 
 
 Die zuständige Behörde des Wohnsitzkantons meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, denen die Bewilligung verweigert oder entzogen oder deren Waffe eingezogen wurde:
 
-- a. Name, Vorname, Geburtsname, Geburtsdatum, Adresse, Staatsangehörigkeit und Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^140] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer) sowie die Umstände, die zur Verweigerung oder zum Entzug der Bewilligung oder zur Einziehung der Waffe Anlass gegeben haben;
+- a. Name, Vorname, Geburtsname, Geburtsdatum, Adresse, Staatsangehörigkeit und Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^139] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer) sowie die Umstände, die zur Verweigerung oder zum Entzug der Bewilligung oder zur Einziehung der Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum des Erwerbs;
-- c. Datum der Erfassung in der Datenbank.[^141]
+- c. Datum der Erfassung in der Datenbank.[^140]
 
 <sup>3</sup>
 
 Ferner meldet sie der Zentralstelle Waffen im automatisierten Verfahren die Daten nach Absatz 2 Buchstaben a–c von Personen:
 
 - a. ohne Niederlassungsbewilligung in der Schweiz, die im Inland eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben;
-- b. mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.[^142]
+- b. mit Wohnsitz in einem anderen Schengen-Staat, die im Inland eine Feuerwaffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil erworben haben.[^141]
 
-<sup>4</sup> Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentralstelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.[^143]
+<sup>4</sup> Die Erteilung und der Entzug von Waffenhandelsbewilligungen sind der Zentralstelle Waffen im automatisierten Verfahren unverzüglich zu melden. Die Zentralstelle Waffen informiert das Staatssekretariat für Wirtschaft.[^142]
 
 ###### Art. 69 Meldungen der Militärverwaltung an die Zentralstelle Waffen (Art. 32j Abs. 2 WG)
 
-Die Logistikbasis der Armee meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, die beim Austritt aus der Armee eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil zu Eigentum erhalten haben oder denen die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:[^144]
+Die Logistikbasis der Armee meldet der Zentralstelle Waffen im automatisierten Verfahren folgende Daten von Personen, die beim Austritt aus der Armee eine Waffe oder einen wesentlichen oder besonders konstruierten Waffenbestandteil zu Eigentum erhalten haben oder denen die persönliche Waffe oder die Leihwaffe abgenommen, entzogen oder nicht abgegeben wurde:[^143]
 
-- a.[^145] Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Versichertennummer sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
+- a.[^144] Name, Vorname, Geburtsname, Geburtsdatum, Adresse und AHV-Versichertennummer sowie die Umstände, die zur Abnahme, zum Entzug oder zur Nichtabgabe der Waffe Anlass gegeben haben;
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung;
 - c. Datum der Erfassung in der Datenbank.
 
-###### Art. 70[^146] Meldungen der Zentralstelle Waffen (Art. 32c Abs. 4 und 5 WG)
+###### Art. 70[^145] Meldungen der Zentralstelle Waffen (Art. 32c Abs. 4 und 5 WG)
 
 <sup>1</sup>
 
@@ -1204,13 +1209,13 @@ Sie meldet der zuständigen Behörde des Wohnsitzkantons im automatisierten Verf
 - b. Waffenart, Hersteller oder Herstellerin, Bezeichnung, Kaliber, Waffennummer sowie Datum der Übertragung;
 - c. Datum der Erfassung in der Datenbank.
 
-###### Art. 71[^147] Meldung des rechtmässigen Besitzes von Feuerwaffen und Bestätigung (Art. 42b Abs. 1 WG)
+###### Art. 71[^146] Meldung des rechtmässigen Besitzes von Feuerwaffen und Bestätigung (Art. 42b Abs. 1 WG)
 
 <sup>1</sup> Die Meldung nach Artikel 42*b* WG kann mit dem dafür vorgesehenen Formular bei der zuständigen kantonalen Behörde eingereicht werden. Die Kantone müssen zudem eine elektronische Einreichung der Meldung ermöglichen.
 
 <sup>2</sup> Die zuständige kantonale Behörde bestätigt den Besitz von Waffen, die nach Artikel 42*b* Absatz 1 WG gemeldet wurden oder unter die Ausnahme von Artikel 42*b* Absatz 2 WG fallen. Sie bestimmt, ob die Bestätigungen von Amtes wegen oder auf Gesuch hin erfolgen.
 
-###### Art. 71a[^148] Übergangsbestimmung zur Änderung vom 14. Juni 2019
+###### Art. 71a[^147] Übergangsbestimmung zur Änderung vom 14. Juni 2019
 
 <sup>1</sup> Waffenerwerbsscheine, die vor Inkrafttreten der Änderung vom 14. Juni 2019 ausgestellt wurden, berechtigen weiterhin zum Erwerb von Ordonnanz-Seriefeuerwaffen, die zu halbautomatischen Feuerwaffen umgebaut wurden, und von Feuerwaffen nach Artikel 5 Absatz 1 Buchstaben c und d WG. Sie können für diese Waffen aber nicht mehr verlängert werden.
 
@@ -1224,7 +1229,7 @@ Die Kantone legen die Art und Weise der elektronischen Meldungen nach Artikel 30
 
 - a. die Meldungen nach den Artikeln 9*c*, 11 Absatz 3 und 17 Absatz 7 WG sowie nach Artikel 9*e* dieser Verordnung, wobei für diese Meldungen eine Frist von 20 statt 30 Tagen gilt;
 - b. Meldungen über das Verbringen von Feuerwaffen und wesentlichen Bestandteilen von Feuerwaffen ins schweizerische Staatsgebiet; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Sitz des Inhabers oder der Inhaberin der Waffenhandelsbewilligung zu richten;
-- c. Meldungen über den Ersatz von Waffenbestandteilen nach Artikel 9*d* und Artikel 20 Absatz 2; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Wohnsitz der erwerbenden Person zu richten.[^149]
+- c. Meldungen über den Ersatz von Waffenbestandteilen nach Artikel 9*d* und Artikel 20 Absatz 2; diese Meldungen müssen die Angaben nach Artikel 30*a* Absatz 2 enthalten und sind innert 20 Tagen per E-Mail an die zuständige kantonale Behörde am Wohnsitz der erwerbenden Person zu richten.[^148]
 
 ###### Art. 72 Aufhebung und Änderung bisherigen Rechts
 
@@ -1394,14 +1399,14 @@ I
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 21. September 1998[^150] über Waffen, Waffenzubehör und Munition;
-- 2. Verordnung des EJPD vom 1. Februar 2002[^151] über verbotene Munition.
+- 1. Verordnung vom 21. September 1998[^149] über Waffen, Waffenzubehör und Munition;
+- 2. Verordnung des EJPD vom 1. Februar 2002[^150] über verbotene Munition.
 
 II
 
 Die nachfolgenden Verordnungen werden wie folgt geändert:
 
-...[^152]
+...[^151]
 
 [^1]: SR 514.54
 [^2]: SR 510.10
@@ -1537,21 +1542,20 @@ Die nachfolgenden Verordnungen werden wie folgt geändert:
 [^132]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
 [^133]: SR 235.11
 [^134]: SR 120.73
-[^135]: BBl 2019 1303
-[^136]: Fassung gemäss Anhang Ziff. 13 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^137]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^138]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
-[^139]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^140]: SR 831.10
+[^135]: Fassung gemäss Anhang Ziff. 11 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^136]: Eingefügt durch Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^137]: Fassung gemäss Ziff. I der V vom 21. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6781).
+[^138]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
+[^139]: SR 831.10
+[^140]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
 [^141]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^142]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^143]: Ursprünglich: Abs. 3
+[^142]: Ursprünglich: Abs. 3
+[^143]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
 [^144]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
 [^145]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^146]: Fassung gemäss Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 2117).
-[^147]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^148]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
-[^149]: In Kraft seit 14. Dez. 2019 (AS 2019 2377).
-[^150]: [AS 1998 2549, 2001 1009, 2002 319 Ziff. II 2671, 2003 5143, 2005 2695 Ziff. II 4, 2007 1469 Anhang 4 Ziff. 11]
-[^151]: [AS 2002 258]
-[^152]: Die Änd. können unter AS 2008 5525 konsultiert werden.
+[^146]: Fassung gemäss Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^147]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
+[^148]: In Kraft seit 14. Dez. 2019 (AS 2019 2377).
+[^149]: [AS 1998 2549, 2001 1009, 2002 319 Ziff. II 2671, 2003 5143, 2005 2695 Ziff. II 4, 2007 1469 Anhang 4 Ziff. 11]
+[^150]: [AS 2002 258]
+[^151]: Die Änd. können unter AS 2008 5525 konsultiert werden.
