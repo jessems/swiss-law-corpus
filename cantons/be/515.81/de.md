@@ -3,200 +3,86 @@ jurisdiction: "BE"
 number: "515.81"
 title: "Grossratsbeschluss über die Errichtung der Laupenstiftung"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/112091/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253588/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20800"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Grossratsbeschluss über die Errichtung der Laupenstiftung \*
 
-515.81
-
-Grossratsbeschluss
-über die Errichtung der Laupenstiftung *
-vom 24.06.1939 (Stand 01.01.1993)
+vom 24.06.1939 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
+
 in Erinnerung an den von Bern und seinen Verbündeten zur Wahrung der Unabhängigkeit und Behauptung der Freiheit gegen fremde Übermacht vor sechshundert Jahren erstrittenen Sieg bei Laupen;
+
 in dankbarem Gedenken an die für ihr Vaterland auf dem Schlachtfeld gefallenen Wehrmänner;
-im Bestreben und zum Zwecke, die Angehörigen unserer Armee und des Zivilschutzes gegen Schäden zu schützen, die sie in Erfüllung ihrer Dienstpflicht erleiden, *
+
+im Bestreben und zum Zwecke, die Angehörigen unserer Armee und des Zivilschutzes gegen Schäden zu schützen, die sie in Erfüllung ihrer Dienstpflicht erleiden, \*
+
 beschliesst:
-Art. 1 *
-1
-Unter dem Namen «Laupenstiftung» wird ein kantonaler Unterstützungsfonds
-errichtet, aus welchem bernische Angehörige der Armee und des Zivilschutzes
-oder ihre Angehörigen unterstützt werden sollen, welche bei der Ausübung ihrer Dienstpflicht unverschuldet in Not geraten sind.
-2
 
-Die Unterstützung soll nach Massgabe der Hilfsmittel des Fonds besonders in
-solchen Fällen ausgerichtet werden, in denen weder durch die Militärversicherung noch durch die Winkelriedstiftung, noch durch die Nationalspende oder
-andere Fonds genügend geholfen werden kann und namentlich auch da einsetzen, wo bernische Angehörige der Armee und des Zivilschutzes und ihre Angehörigen infolge länger dauernder Dienstleistung in Not oder Bedrängnis geraten.
-Art. 1a *
+###### Art. 1 \*
 
-…
+<sup>1</sup> Unter dem Namen «Laupenstiftung» wird ein kantonaler Unterstützungsfonds errichtet, aus welchem bernische Angehörige der Armee und des Zivilschutzes oder ihre Angehörigen unterstützt werden sollen, welche bei der Ausübung ihrer Dienstpflicht unverschuldet in Not geraten sind.
 
-Art. 2
-1
-Der Staat stellt der «Laupenstiftung» einen einmaligen Betrag von 100'000
-Franken zur Verfügung. *
-2
+<sup>2</sup> Die Unterstützung soll nach Massgabe der Hilfsmittel des Fonds besonders in solchen Fällen ausgerichtet werden, in denen weder durch die Militärversicherung noch durch die Winkelriedstiftung, noch durch die Nationalspende oder andere Fonds genügend geholfen werden kann und namentlich auch da einsetzen, wo bernische Angehörige der Armee und des Zivilschutzes und ihre Angehörigen infolge länger dauernder Dienstleistung in Not oder Bedrängnis geraten.
 
-Andere bestehende Fonds zu ähnlichen Zwecken können mit der Laupenstiftung vereinigt werden.
-* Änderungstabellen am Schluss des Erlasses
--
+###### Art. 1a \*…
 
-515.81
+###### Art. 2
 
-2
+<sup>1</sup> Der Staat stellt der «Laupenstiftung» einen einmaligen Betrag von 100'000 Franken zur Verfügung. \*
 
-3
+<sup>2</sup> Andere bestehende Fonds zu ähnlichen Zwecken können mit der Laupenstiftung vereinigt werden.
 
-Im übrigen soll die «Laupenstiftung» durch freiwillige Zuwendungen Dritter
-und den Ertrag ihrer Zinsen geäufnet werden. *
-Art. 3 *
-1
-Die «Laupenstiftung» steht unter der Aufsicht der kantonalen Polizei- und Militärdirektion *
-Art. 4
-1
-Der Regierungsrat wird mit dem Vollzug dieses Beschlusses beauftragt.
-2
+<sup>3</sup> Im übrigen soll die «Laupenstiftung» durch freiwillige Zuwendungen Dritter und den Ertrag ihrer Zinsen geäufnet werden. \*
 
-Er ordnet die Organisation und die Verwaltung der Stiftung durch ein Reglement.
-Art. 5
-1
-Dieser Beschluss tritt mit dem heutigen Tag in Kraft.
+###### Art. 3 \*
 
-Bern, 24. Juni 1939
+<sup>1</sup> Die «Laupenstiftung» steht unter der Aufsicht der Sicherheitsdirektion. \*
 
-Im Namen des Grossen Rates
-Der Präsident: von Steiger
-Der Staatsschreiber: Schneider
+###### Art. 4
 
-3
+<sup>1</sup> Der Regierungsrat wird mit dem Vollzug dieses Beschlusses beauftragt.
 
-515.81
+<sup>2</sup> Er ordnet die Organisation und die Verwaltung der Stiftung durch ein Reglement.
+
+###### Art. 5
+
+<sup>1</sup> Dieser Beschluss tritt mit dem heutigen Tag in Kraft.
+
+Bern, 24. Juni 1939 Im Namen des Grossen Rates Der Präsident: von Steiger Der Staatsschreiber: Schneider
 
 Änderungstabelle - nach Beschluss
-Beschluss
-24.06.1939
-03.02.1971
-12.02.1987
-12.02.1987
-12.02.1987
-12.02.1987
-12.02.1987
-12.02.1987
-12.02.1987
-31.03.1993
 
-Inkrafttreten
-24.06.1939
-03.02.1971
-01.04.1987
-01.04.1987
-01.04.1987
-01.04.1987
-01.04.1987
-01.04.1987
-01.04.1987
-01.01.1993
-
-Element
-Erlass
-Art. 1a
-Erlasstitel
-Ingress
-Art. 1
-Art. 1a
-Art. 2 Abs. 1
-Art. 2 Abs. 3
-Art. 3
-Art. 3 Abs. 1
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1971 d 57 | f 34
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1993 d 263 | f 280
-
-515.81
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 24.06.1939 | 24.06.1939 | Erlass | Erstfassung | - |
+| 03.02.1971 | 03.02.1971 | Art. 1a | eingefügt | 1971 d 57 \| f 34 |
+| 12.02.1987 | 01.04.1987 | Erlasstitel | geändert | 1987 d 82 \| f 84 |
+| 12.02.1987 | 01.04.1987 | Ingress | geändert | 1987 d 82 \| f 84 |
+| 12.02.1987 | 01.04.1987 | Art. 1 | geändert | 1987 d 82 \| f 84 |
+| 12.02.1987 | 01.04.1987 | Art. 1a | aufgehoben | 1987 d 82 \| f 84 |
+| 12.02.1987 | 01.04.1987 | Art. 2 Abs. 1 | geändert | 1987 d 82 \| f 84 |
+| 12.02.1987 | 01.04.1987 | Art. 2 Abs. 3 | geändert | 1987 d 82 \| f 84 |
+| 12.02.1987 | 01.04.1987 | Art. 3 | geändert | 1987 d 82 \| f 84 |
+| 31.03.1993 | 01.01.1993 | Art. 3 Abs. 1 | geändert | 1993 d 263 \| f 280 |
+| 24.02.2021 | 01.04.2021 | Art. 3 Abs. 1 | geändert | 21-020 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Ingress
-Art. 1
-Art. 1a
-Art. 1a
-Art. 2 Abs. 1
-Art. 2 Abs. 3
-Art. 3
-Art. 3 Abs. 1
 
-Beschluss
-24.06.1939
-12.02.1987
-12.02.1987
-12.02.1987
-03.02.1971
-12.02.1987
-12.02.1987
-12.02.1987
-12.02.1987
-31.03.1993
-
-Inkrafttreten
-24.06.1939
-01.04.1987
-01.04.1987
-01.04.1987
-03.02.1971
-01.04.1987
-01.04.1987
-01.04.1987
-01.04.1987
-01.01.1993
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1971 d 57 | f 34
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1987 d 82 | f 84
-1993 d 263 | f 280
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.06.1939 | 24.06.1939 | Erstfassung | - |
+| Erlasstitel | 12.02.1987 | 01.04.1987 | geändert | 1987 d 82 \| f 84 |
+| Ingress | 12.02.1987 | 01.04.1987 | geändert | 1987 d 82 \| f 84 |
+| Art. 1 | 12.02.1987 | 01.04.1987 | geändert | 1987 d 82 \| f 84 |
+| Art. 1a | 03.02.1971 | 03.02.1971 | eingefügt | 1971 d 57 \| f 34 |
+| Art. 1a | 12.02.1987 | 01.04.1987 | aufgehoben | 1987 d 82 \| f 84 |
+| Art. 2 Abs. 1 | 12.02.1987 | 01.04.1987 | geändert | 1987 d 82 \| f 84 |
+| Art. 2 Abs. 3 | 12.02.1987 | 01.04.1987 | geändert | 1987 d 82 \| f 84 |
+| Art. 3 | 12.02.1987 | 01.04.1987 | geändert | 1987 d 82 \| f 84 |
+| Art. 3 Abs. 1 | 31.03.1993 | 01.01.1993 | geändert | 1993 d 263 \| f 280 |
+| Art. 3 Abs. 1 | 24.02.2021 | 01.04.2021 | geändert | 21-020 |
