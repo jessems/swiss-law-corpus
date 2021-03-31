@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/416"
 title: "Ordinance of 27 May 2020 on Protection against Cyber Risks in the Federal Administration (Cyber Risks Ordinance, CyRV)"
 short: "CyRV"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/416/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2020-416-20210101-en-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/416/20210401/en/xml/fedlex-data-admin-ch-eli-cc-2020-416-20210401-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Protection against Cyber Risks <br>in the Federal Administration
 
 (Cyber Risks Ordinance, CyRV)
 
-of 27 May 2020 (Status as of 1 January 2021)
+of 27 May 2020 (Status as of 1 April 2021)
 
 The Swiss Federal Council,
 
@@ -49,7 +49,8 @@ In this Ordinance:
 - d. *resilience* means the ability of a system, organisation or society to withstand internal or external disruptions and to maintain proper functionality or restore it as quickly and completely as possible;
 - e. *information technology security* means the aspect of cyber security that relates to technical systems;
 - f. *IT security directives* means the security standards that apply to the organisational measures, processes, services and technology;
-- g. *critical infrastructures* means processes, systems and facilities that are essential for the proper functioning of the economy or the well-being of the population.
+- g. *critical infrastructures* means processes, systems and facilities that are essential for the proper functioning of the economy or the well-being of the population;
+- h.[^6] *protected IT systems* is a generic term for applications, services, systems, networks, data collections, infrastructures and information technology products; protected IT systems can include a combination of several identical or related systems;
 
 # Chapter 2 Principles governing Protection against Cyber Risks
 
@@ -90,7 +91,7 @@ The Federal Council shall carry out the following tasks:
 
 The Cyber Core Group (CyCG) shall comprise:
 
-- a. the Federal Cyber Security Delegate (Art. 6*a* of the Federal Department of Finance Organisation Ordinance of 17 Feb. 2010[^6]) as the representative of the Federal Department of Finance (FDF);
+- a. the Federal Cyber Security Delegate (Art. 6*a* of the Federal Department of Finance Organisation Ordinance of 17 Feb. 2010[^7]) as the representative of the Federal Department of Finance (FDF);
 - b. a representative of the Federal Department of Defence, Civil Protection and Sport (DDPS);
 - c. a representative of the Federal Department of Justice and Police (FDJP);
 - d. a representative of the cantons appointed by the Conference of Cantonal Governments.
@@ -133,7 +134,7 @@ The NCS StC has the following tasks:
 
 ###### Art. 10 IT Security Committee
 
-<sup>1</sup> The IT Security Committee (ITSC) comprises a representative of the National Cyber Security Centre (NCSC[^7]), the departmental and the Federal Chancellery IT security officers and the IT security officers for standard information and communication technology services (ICT).
+<sup>1</sup> The IT Security Committee (ITSC) comprises a representative of the National Cyber Security Centre (NCSC[^8]), the departmental and the Federal Chancellery IT security officers and the IT security officers for standard information and communication technology services (ICT).
 
 <sup>2</sup> Additional persons may be included in an advisory capacity on a case-by-case basis.
 
@@ -153,7 +154,7 @@ The Federal Cyber Security Delegate has the following tasks:
 - c. He or she ensures the visibility of the activities of the Confederation related to cyber risks, contributes to achieving the best possible conditions for an innovative cyber security economy, is the relevant federal contact person for cyber risks and represents the Confederation in the relevant committees and working groups; he or she ensures the best possible coordination of the work of the cantons and of the Confederation to protect Switzerland against cyber risks.
 - d. He or she represents the NCSC in the federal crisis units.
 - e. He or she shall issue IT security directives.
-- f.[^8] He or she decides on derogations from the directives that he or she issues; if the derogations also affect directives issued by the Federal Chancellery on the digital transformation und ICT steering, he or she shall consult the Federal Chancellery beforehand.
+- f.[^9] He or she decides on derogations from the directives that he or she issues; if the derogations also affect directives issued by the Federal Chancellery on the digital transformation und ICT steering, he or she shall consult the Federal Chancellery beforehand.
 
 <sup>2</sup> He or she shall regularly inform the FDF on behalf of the Federal Council about the status of information technology security in the departments and the Federal Chancellery.
 
@@ -205,35 +206,95 @@ After consulting with the offices concerned, the NCSC shall assume overall respo
 
 <sup>1</sup> The departments and the Federal Chancellery shall report to the NCSC at the end of the year on the status of information technology security.
 
-<sup>2</sup> The internal service providers in accordance with Article 9 DTIO[^9] shall submit regular reports to the NCSC on weaknesses and cyber incidents that have been detected and on measures planned and taken for their rectification.[^10]
+<sup>2</sup> The internal service providers in accordance with Article 9 DTIO[^10] shall submit regular reports to the NCSC on weaknesses and cyber incidents that have been detected and on measures planned and taken for their rectification.[^11]
 
-<sup>3</sup> The departments and the Federal Chancellery shall each appoint an IT security officer (ITSOD).
+<sup>3</sup> The departments and the Federal Chancellery shall each appoint a departmental IT security officer (ITSOD), who shall act on the direct instructions of the head of department.[^12]
 
-###### Art. 14 Administrative units and their service providers
+<sup>4</sup>
 
-<sup>1</sup> The administrative units shall each appoint an IT security officer (ITSOO). The Digital Transformation and ICT Steering Sector at the Federal Chancellery shall also appoint an IT security officer for the ICT standard services.[^11]
+The ITSODs are in particular responsible for:
+
+- a. coordinating IT security aspects within the department or the Federal Chancellery and with the offices responsible for cross-departmental coordination and cooperation.
+- b. drawing up the required principles for implementing the IT security directives and for organisation at the level of the department or the Federal Chancellery.[^13]
+
+<sup>5</sup> The departments and the Federal Chancellery shall regulate the relationship between the ITSODs and the IT security officers for the administrative units (ITSOOs), in particular technical leadership on security issues.[^14]
+
+###### Art. 14[^15] Administrative units and their service providers
+
+<sup>1</sup> The administrative units shall each appoint an IT security officer (ITSOO) who shall act on the direct instructions of the head of the administrative unit. The Digital Transformation and ICT Steering Sector at the Federal Chancellery (DTI Sector of the FCh) shall also appoint an IT security officer for standard services.
 
 <sup>2</sup>
 
-The administrative units are responsible for protecting their computer systems, applications and data (protected systems). They shall carry out the following tasks:
+The ITSOOs and the IT security officer for standard services shall carry out the following tasks:
 
-- a. They shall check their protected systems regularly and take the required security measures; they shall in particular ensure that these measures are documented for the individual protected systems in the current manner.
-- b. They are responsible for compliance with the IT security directives and the decisions of the Federal Council, the NCSC and the departments or the Federal Chancellery within the scope of their responsibilities.
-- c. They are responsible, subject to Article 12 paragraph 5, for managing cyber incidents that affect their protected systems.
+- a. They shall ensure the rapid implementation of the IT security directives and the use of the security procedures in the administrative units (Chapter 3*a*).
+- b. They shall ensure that employees are made aware of and receive training on IT security issues on taking up employment and periodically thereafter and are familiar with the responsibilities and procedures for information technology security in their working environment relevant to their level and function.
+- c. They shall report to the head of their administrative unit at least every six months on the current status of information technology security in their administrative unit.
+
+<sup>3</sup>
+
+The administrative units are responsible for the security of their protected IT systems. They shall carry out the following tasks:
+
+- a. They shall conduct an inventory of their protected IT systems and take the required security measures; they shall in particular ensure that these measures are documented for the individual protected systems in the current manner.
+- b. They are responsible for compliance with and the implementation of the IT security directives and the decisions of the Federal Council, the NCSC and the departments or the Federal Chancellery within the scope of their responsibilities.
+- c. They are responsible, subject to Article 12 paragraph 5, for managing cyber incidents that affect their protected IT systems.
 - d. When obtaining services from an external service provider, they shall ensure that the IT security directives form part of the contractual relationship with that provider.
-- e. They shall verify that external service providers are in compliance with the IT security directives requirements in a suitable manner.
+- e. They shall verify in an appropriate manner whether external service providers are complying with the IT directives.
+- f. They shall ensure that the responsibilities for information technology security at an operational level are set out in the project and performance agreements between service providers and service procurers.
+- g. They shall ensure that persons to whom this Ordinance does not apply are only allowed access to federal IT infrastructure if they undertake to comply with the IT security directives.
 
-<sup>3</sup> The service providers shall ensure that they have the capacities required to manage cyber incidents that affect their own systems and those of their service procurers.
+<sup>4</sup>
 
-<sup>4</sup> The service providers shall report any weaknesses and security incidents immediately to the service recipients.
+The service providers shall perform the following functions:
 
-<sup>5</sup> The service recipients shall work with the service providers to define a process for managing cyber incidents. The process shall in particular regulate the decision-making powers in relation to immediate measures.
+- a. They shall provide their service procurers on request with all the information required to protect their protected IT systems in an appropriate form.
+- b. They shall ensure that they have the capacities required to conduct a technical analysis and manage cyber incidents that affect them directly or affect their service procurers.
+- c. They shall report to their service procurers without delay any weaknesses and security incidents that they detect that relate to their protected IT systems.
+- d. They shall work with the service providers to define a process for managing cyber incidents. The process shall in particular regulate decision-making powers in relation to immediate measures.
 
-<sup>6</sup> If it is not possible to manage a cyber incident in accordance with the defined process, the parties concerned shall inform the NCSC so that it can decide on what further action to take.
+<sup>5</sup> If it is not possible to manage a cyber incident in accordance with the defined process, the parties concerned shall inform the NCSC so that it can decide on what further action to take.
 
-<sup>7</sup> The administrative units shall consult the NCSC in connection with security-relevant IT directives as well as projects.
+<sup>6</sup> The administrative units shall consult the NCSC in connection with security-relevant IT directives as well as projects.
 
-<sup>8</sup> The administrative units are responsible for developing, implementing and checking standards and regulations in relation to cyber security in their sectors. The NCSC shall wherever possible provide them with experts from the pool mentioned in Article 12 paragraph 1 letter g.
+<sup>7</sup> They are responsible for developing, implementing and checking standards and regulations in relation to cyber security in their sectors. The NCSC shall wherever possible provide them with experts from the pool mentioned in Article 12 paragraph 1 letter g.
+
+###### Art. 14a[^16] Employees
+
+Employees of the Federal Administration who use IT Resources are responsible for using them in accordance with the regulations.
+
+# Chapter 3a[^17] Security Procedures
+
+###### Art. 14b Protection needs analysis
+
+<sup>1</sup> The administrative units shall ensure that an up-to-date protection needs analysis is available for all protected IT systems. In the case of IT projects, they must conduct the protection needs analysis before the project release.
+
+<sup>2</sup> In the protection needs analysis, they shall assess the aspects of confidentiality, availability, integrity, comprehensibility and vulnerability to espionage.
+
+###### Art. 14c Basic protection
+
+The administrative units shall implement the directives on basic protection for all protected IT systems and document the implementation.
+
+###### Art. 14d Increased protection
+
+<sup>1</sup> If the protection needs analysis discloses an increased need for protection, the administrative units, in addition to implementing the security directives on basic protection and based on a risk analysis, shall devise further security measures and document and implement the same.
+
+<sup>2</sup> The administrative units shall identify risks that cannot be reduced or can only be insufficiently reduced (residual risks), and document the same. The project client or the business process owner and the head of the administrative unit shall take note of the residual risks and confirm the same in writing.
+
+<sup>3</sup> The head of the administrative unit concerned shall decide whether known residual risks are accepted.
+
+###### Art. 14e Periodicity
+
+<sup>1</sup> The security procedures must be carried out at least every five years.
+
+<sup>2</sup> In the event of security-relevant modifications being made to the protected IT system or to the threat situation, the procedures must be carried out immediately.
+
+# Chapter 3b[^18] Costs Incurred Decentrally
+
+**Art. 14**f
+
+<sup>1</sup> The costs of information technology security incurred decentrally are part of the project and the operating costs.
+
+<sup>2</sup> Sufficient account must be taken of such costs in the planning.
 
 # Chapter 4 Final Provisions
 
@@ -243,7 +304,7 @@ The amendment of other legislation is regulated in the Annex.
 
 ###### Art. 16 Transitional provision to Article 2 letter b
 
-<sup>1</sup> Authorities and offices that have undertaken by agreement with the Federal IT Steering Unit (FITSU) to comply with the provisions of the Federal Administration Information Technology Ordinance of 9 December 2011[^12] (FAITO) before this Ordinance comes into force shall be subject until 31 December 2021 to the obligations in accordance with this Ordinance to the extent under the current law.[^13]
+<sup>1</sup> Authorities and offices that have undertaken by agreement with the Federal IT Steering Unit (FITSU) to comply with the provisions of the Federal Administration Information Technology Ordinance of 9 December 2011[^19] (FAITO) before this Ordinance comes into force shall be subject until 31 December 2021 to the obligations in accordance with this Ordinance to the extent under the current law.[^20]
 
 <sup>2</sup> They shall be subject to this Ordinance from 1 January 2022, unless the agreement is terminated on or before 31 December 2021.
 
@@ -265,19 +326,26 @@ Annex
 
 The ordinances below are amended as follows:
 
-...[^14]
+...[^21]
 
 [^1]: SR 120
 [^2]: SR 172.010
 [^3]: SR 172.010.1
 [^4]: Amended by Annex No 1 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
 [^5]: SR 172.010.58
-[^6]: SR 172.215.1
-[^7]: Footnote not relevant to English text
-[^8]: Amended by Annex No 1 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
-[^9]: SR 172.010.58
-[^10]: Amended by Annex No 1 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
+[^6]: Inserted by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^7]: SR 172.215.1
+[^8]: Footnote not relevant to English text
+[^9]: Amended by Annex No 1 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
+[^10]: SR 172.010.58
 [^11]: Amended by Annex No 1 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
-[^12]: AS 2011 6093, 2015 4873, 2016 1783 3445, 2018 1093, 2020 2107
-[^13]: Amended by Annex No 1 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
-[^14]: The amendments may be consulted under AS 2020 2107.
+[^12]: Amended by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^13]: Inserted by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^14]: Inserted by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^15]: Amended by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^16]: Inserted by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^17]: Inserted by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^18]: Inserted by No I of the O of 24 Feb. 2021, in force since 1 April 2021 (AS 2021 132).
+[^19]: AS 2011 6093, 2015 4873, 2016 1783 3445, 2018 1093, 2020 2107
+[^20]: Amended by Annex No 1 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
+[^21]: The amendments may be consulted under AS 2020 2107.
