@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.104"
 title: "Beschluss betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten"
 lang: "de"
-version: "2019-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.104/versions/2531/show_as_json"
+version: "2021-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.104/versions/2875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19021"
 format: "lexwork"
 ---
@@ -13,17 +13,21 @@ format: "lexwork"
 
 Beschluss<br>betreffend die beim Vollzug des Gesundheitsgesetzes anfallenden Kosten
 
-vom 18.12.2013 (Stand 01.07.2019)
+vom 18.12.2013 (Stand 01.04.2021)
 
 Der Staatsrat des Kantons Wallis
 
 eingesehen das Bundesgesetz über die universitären Medizinalberufe vom 23. Juni 2006 (Medizinalberufegesetz, MedBG);
 
+eingesehen das Bundesgesetz über die Psychologieberufe vom 18. März 2011 (PsyG);
+
+eingesehen das Bundesgesetz über die Gesundheitsberufe vom 30. September 2016 (GesBG);
+
 eingesehen das Bundesgesetz über Arzneimittel und Medizinprodukte vom 15. Dezember 2000 (Heilmittelgesetz, HMG) und dessen Ausführungsbestimmungen;
 
 eingesehen das Bundesgesetz über die Betäubungsmittel und die psychotropen Stoffe vom 3. Oktober 1951 (Betäubungsmittelgesetz, BetmG) und dessen Ausführungsbestimmungen;
 
-eingesehen das Gesundheitsgesetz vom 14. Februar 2008 und dessen Ausführungsbestimmungen, insbesondere was die Ausübung und die Beaufsichtigung der Gesundheitsberufe, den Betrieb von Krankenanstalten und -institutionen;
+eingesehen das Gesundheitsgesetz vom 12. März 2020 (GG) und dessen Ausführungsbestimmungen, insbesondere was die Ausübung und die Beaufsichtigung der Gesundheitsberufe, den Betrieb von Krankenanstalten und -institutionen;
 
 eingesehen die Heilmittelverordnung vom 4. März 2009 und die Verordnung über biomedizinische Forschung am Menschen vom 4. März 2009;
 
@@ -31,7 +35,9 @@ eingesehen Artikel 88 und folgende des Gesetzes über das Verwaltungsverfahren u
 
 eingesehen das Gesetz betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar);
 
-auf Antrag des Departements für Gesundheit, Soziales und Kultur,
+auf Antrag des für die Gesundheit zuständigen Departements,
+
+\*
 
 beschliesst:
 
@@ -176,6 +182,14 @@ beschliesst:
 
 - a) Kontrolle mit Bericht nach einem Gesetzesverstoss gegen den Schutz vor Passivrauchen
 
+## 2.5a Medizinisch-technische Grossgeräte \*
+
+###### Art. 9a \* Gesuch auf Zulassung zum Betrieb von medizinisch-technischen Grossgeräten
+
+<sup>1</sup> Für die Prüfung eines Gesuchs auf Zulassung zum Betrieb von medizinisch-technischen Grossgeräten im Sinne des Gesundheitsgesetzes werden folgende Gebühren erhoben:
+
+- a) Prüfung des Gesuchs und Erteilung oder Ablehnung der Zulassung
+
 ## 2.6 Gemeinsame Bestimmungen
 
 ###### Art. 10 Inspektionen und Kontrollen
@@ -211,12 +225,16 @@ CSW BO/Abl. 52/2013
 | 29.05.2019 | 01.07.2019 | Art. 5 Abs. 1, c) | geändert | RO/AGS 2019-051 |
 | 29.05.2019 | 01.07.2019 | Art. 5 Abs. 2 | eingefügt | RO/AGS 2019-051 |
 | 29.05.2019 | 01.07.2019 | Art. 11 Abs. 2 | eingefügt | RO/AGS 2019-051 |
+| 14.04.2021 | 01.04.2021 | Ingress | geändert | RO/AGS 2021-042 |
+| 14.04.2021 | 01.04.2021 | Titel 2.5a | eingefügt | RO/AGS 2021-042 |
+| 14.04.2021 | 01.04.2021 | Art. 9a | eingefügt | RO/AGS 2021-042 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 18.12.2013 | 01.01.2014 | Erstfassung | BO/Abl. 52/2013 |
+| Ingress | 14.04.2021 | 01.04.2021 | geändert | RO/AGS 2021-042 |
 | Art. 3 Abs. 1, a) | 21.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-067 |
 | Art. 3 Abs. 1, a <sup>bis</sup>) | 21.11.2018 | 01.01.2019 | eingefügt | RO/AGS 2018-067 |
 | Art. 3 Abs. 1, f) | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-051 |
@@ -224,4 +242,6 @@ CSW BO/Abl. 52/2013
 | Art. 5 Abs. 1, c) | 29.05.2019 | 01.07.2019 | geändert | RO/AGS 2019-051 |
 | Art. 5 Abs. 2 | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-051 |
 | Art. 5a | 19.10.2016 | 01.01.2017 | eingefügt | BO/Abl. 44/2016 |
+| Titel 2.5a | 14.04.2021 | 01.04.2021 | eingefügt | RO/AGS 2021-042 |
+| Art. 9a | 14.04.2021 | 01.04.2021 | eingefügt | RO/AGS 2021-042 |
 | Art. 11 Abs. 2 | 29.05.2019 | 01.07.2019 | eingefügt | RO/AGS 2019-051 |
