@@ -3,175 +3,122 @@ jurisdiction: "BE"
 number: "832.011"
 title: "Einführungsverordnung zur eidgenössischen Arbeitsgesetzgebung"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/104177/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20011"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Einführungsverordnung zur eidgenössischen Arbeitsgesetzgebung (EV ArG)
 
-832.011
-
-Einführungsverordnung zur eidgenössischen Arbeitsgesetzgebung (EV
-ArG)
-vom 31.08.2016 (Stand 01.11.2016)
+vom 31.08.2016 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41 des Bundesgesetzes vom 13. März 1964 über die Arbeit
-in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)1),
+
+gestützt auf Artikel 41 des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz, ArG)[^1],
+
 auf Antrag der Volkswirtschaftsdirektion,
+
 beschliesst:
 
-1 Allgemeines
-Art. 1
-Gegenstand
-1
-Diese Verordnung regelt die Umsetzung der eidgenössischen Arbeitsgesetzgebung im Kanton Bern.
-Art. 2
-Zuständigkeit
-1
-Das Amt für Berner Wirtschaft (beco) ist für den Vollzug zuständig.
-2
+# 1 Allgemeines
 
-Es erteilt insbesondere Plangenehmigungen und Betriebsbewilligungen nach
-Artikel 7 ArG.
-3
+###### Art. 1 Gegenstand
 
-Es fordert zudem die Entschädigungen bei der Eidgenössischen Koordinationskommission für Arbeitssicherheit (EKAS) ein.
-Art. 3
-Plangenehmigung
-1
-Die Plangenehmigung nach Artikel 7 ArG ist
-a
-b
+<sup>1</sup> Diese Verordnung regelt die Umsetzung der eidgenössischen Arbeitsgesetzgebung im Kanton Bern.
 
-ein Amtsbericht des beco im Baubewilligungsverfahren,
-eine Bewilligung des beco nach dieser Verordnung, wenn ein Vorhaben
-keine Baubewilligung benötigt.
+###### Art. 2 Zuständigkeit
 
-Art. 4
-Verfahren
-1
-Das Verfahren für Bewilligungen gemäss Artikel 3 Absatz 1 Buchstabe b richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG)2).
-1)
+<sup>1</sup> Das Amt für Wirtschaft (AWI) ist für den Vollzug zuständig. \*
 
-SR 822.11
-BSG 155.21
-* Änderungstabellen am Schluss des Erlasses
-16-057
-2)
+<sup>2</sup> Es erteilt insbesondere Plangenehmigungen und Betriebsbewilligungen nach Artikel 7 ArG.
 
-832.011
+<sup>3</sup> Es fordert zudem die Entschädigungen bei der Eidgenössischen Koordinationskommission für Arbeitssicherheit (EKAS) ein.
 
-2
+###### Art. 3 Plangenehmigung
 
-2 Plangenehmigung ausserhalb des Baubewilligungsverfahrens
-Art. 5
-Gesuch
-1
-Das Gesuch um Plangenehmigung ist bei der Gemeinde unter Verwendung
-der amtlichen Formulare einzureichen.
-2
+<sup>1</sup> Die Plangenehmigung nach Artikel 7 ArG ist
 
-Es hat alle für die Beurteilung der Arbeitssicherheit erforderlichen Angaben
-samt den zugehörigen Plänen zu enthalten.
-Art. 6
-Aufgaben der Gemeinde
-1
-Die Gemeinde nimmt die formelle Prüfung der Unterlagen vor und verlangt
-gegebenenfalls deren Ergänzung.
-2
+- a \* ein Amtsbericht des AWI im Baubewilligungsverfahren,
+- b \* eine Bewilligung des AWI nach dieser Verordnung, wenn ein Vorhaben keine Baubewilligung benötigt.
 
-Sie leitet die vollständigen Unterlagen an das beco weiter.
+###### Art. 4 Verfahren
 
-3
+<sup>1</sup> Das Verfahren für Bewilligungen gemäss Artikel 3 Absatz 1 Buchstabe b richtet sich nach dem Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)[^2].
 
-Ergibt die Prüfung, dass für das Vorhaben eine Baubewilligung nötig
-ist, führt sie das Verfahren als Baubewilligungsverfahren fort.
-Art. 7
-Fachberichte
-1
-Das beco holt die erforderlichen Fachberichte ein, insbesondere bei der
-Schweizerischen Unfallversicherungsanstalt (SUVA).
-Art. 8
-Entscheid und Eröffnung
-1
-Das beco erteilt die Plangenehmigung.
-2
+# 2 Plangenehmigung ausserhalb des Baubewilligungsverfahrens
 
-Es eröffnet diese der Gesuchstellerin oder dem Gesuchsteller und informiert
-Stellen, die einen Fachbericht eingereicht haben.
+###### Art. 5 Gesuch
 
-3 Betriebsbewilligung
-Art. 9
-Entscheid
-1
-Das beco erteilt die Betriebsbewilligung gestützt auf die Abnahme des Vorhabens.
-Art. 10
-Adressat und Gültigkeit
-1
-Die Betriebsbewilligung gemäss Artikel 7 ArG wird auf den Namen des Unternehmens ausgestellt.
-2
+<sup>1</sup> Das Gesuch um Plangenehmigung ist bei der Gemeinde unter Verwendung der amtlichen Formulare einzureichen.
 
-Sie geht automatisch auf eine Rechtsnachfolgerin oder einen Rechtsnachfolger über.
-3
+<sup>2</sup> Es hat alle für die Beurteilung der Arbeitssicherheit erforderlichen Angaben samt den zugehörigen Plänen zu enthalten.
 
-Sie ist unbefristet gültig.
+###### Art. 6 Aufgaben der Gemeinde
 
-3
+<sup>1</sup> Die Gemeinde nimmt die formelle Prüfung der Unterlagen vor und verlangt gegebenenfalls deren Ergänzung.
 
-832.011
+<sup>2</sup> Sie leitet die vollständigen Unterlagen an das AWI weiter. \*
 
-4 Schlussbestimmungen
-Art. 11
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. November 2016 in Kraft.
+<sup>3</sup> Ergibt die Prüfung, dass für das Vorhaben eine Baubewilligung nötig ist, führt sie das Verfahren als Baubewilligungsverfahren fort.
 
-Bern, 31. August 2016
+###### Art. 7 Fachberichte
 
-Im Namen des Regierungsrates
-Die Präsidentin: Simon
-Der Staatsschreiber: Auer
+<sup>1</sup> Das AWI holt die erforderlichen Fachberichte ein, insbesondere bei der Schweizerischen Unfallversicherungsanstalt (SUVA). \*
 
-832.011
+###### Art. 8 Entscheid und Eröffnung
 
-4
+<sup>1</sup> Das AWI erteilt die Plangenehmigung. \*
+
+<sup>2</sup> Es eröffnet diese der Gesuchstellerin oder dem Gesuchsteller und informiert Stellen, die einen Fachbericht eingereicht haben.
+
+# 3 Betriebsbewilligung
+
+###### Art. 9 Entscheid
+
+<sup>1</sup> Das AWI erteilt die Betriebsbewilligung gestützt auf die Abnahme des Vorhabens. \*
+
+###### Art. 10 Adressat und Gültigkeit
+
+<sup>1</sup> Die Betriebsbewilligung gemäss Artikel 7 ArG wird auf den Namen des Unternehmens ausgestellt.
+
+<sup>2</sup> Sie geht automatisch auf eine Rechtsnachfolgerin oder einen Rechtsnachfolger über.
+
+<sup>3</sup> Sie ist unbefristet gültig.
+
+# 4 Schlussbestimmungen
+
+###### Art. 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. November 2016 in Kraft.
+
+Bern, 31. August 2016 Im Namen des Regierungsrates Die Präsidentin: Simon Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-31.08.2016
 
-Inkrafttreten
-01.11.2016
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-16-057
-
-5
-
-832.011
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 31.08.2016 | 01.11.2016 | Erlass | Erstfassung | 16-057 |
+| 17.02.2021 | 01.04.2021 | Art. 2 Abs. 1 | geändert | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 3 Abs. 1, a | geändert | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 3 Abs. 1, b | geändert | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 6 Abs. 2 | geändert | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 7 Abs. 1 | geändert | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 8 Abs. 1 | geändert | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 9 Abs. 1 | geändert | 21-016 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-31.08.2016
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 31.08.2016 | 01.11.2016 | Erstfassung | 16-057 |
+| Art. 2 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-016 |
+| Art. 3 Abs. 1, a | 17.02.2021 | 01.04.2021 | geändert | 21-016 |
+| Art. 3 Abs. 1, b | 17.02.2021 | 01.04.2021 | geändert | 21-016 |
+| Art. 6 Abs. 2 | 17.02.2021 | 01.04.2021 | geändert | 21-016 |
+| Art. 7 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-016 |
+| Art. 8 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-016 |
+| Art. 9 Abs. 1 | 17.02.2021 | 01.04.2021 | geändert | 21-016 |
 
-Inkrafttreten
-01.11.2016
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-16-057
+[^1]: SR 822.11
+[^2]: BSG 155.21
