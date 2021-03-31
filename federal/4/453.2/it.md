@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Ordinanza del 20 aprile 2016 concernente il controllo della provenienza legale dei prodotti della pesca marittima importati"
 lang: "it"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20181101/it/xml/fedlex-data-admin-ch-eli-cc-2016-272-20181101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-272-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>concernente il controllo della provenienza legale dei prodotti della pesca marittima importati
 
-del 20 aprile 2016 (Stato 1° novembre 2018) (Stato 1° novembre 2018)
+del 20 aprile 2016 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -250,13 +250,13 @@ Se sussistono dubbi sulla provenienza legale di una partita, le scansioni dei do
 - e. organizzazioni internazionali per la nutrizione e la pesca;
 - f. organi di polizia nazionali e internazionali.
 
-###### Art. 24 Sicurezza informatica
+###### Art. 24[^7] Sicurezza informatica
 
-I provvedimenti volti a garantire la sicurezza informatica sono retti dall’ordinanza del 9 dicembre 2011[^7] sull’informatica nell’Amministrazione federale.
+I provvedimenti volti a garantire la sicurezza informatica sono retti dall’ordinanza del 27 maggio 2020[^8] sui ciber-rischi.
 
 ###### Art. 25 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^8] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati è retta dalle prescrizioni della legge del 26 giugno 1998[^9] sull’archiviazione.
 
 <sup>2</sup> I dati sono cancellati al più tardi dopo dieci anni.
 
@@ -646,5 +646,6 @@ Allegato 5
 [^4]: Regolamento (CE) n. 136/2004 della Commissione, del 22 gennaio 2004, che fissa le modalità dei controlli veterinari da effettuare ai posti d’ispezione frontalieri della Comunità sui prodotti importati da paesi terzi, GU L 21 del 28.1.2004, pag. 11; modificato da ultimo dal regolamento di esecuzione (UE) n. 494/2014, GU L 139 del 14.5.2014, pag. 11.
 [^5]: RS 916.472
 [^6]: Decisione 2004/292/CE della Commissione, del 30 marzo 2004, relativa all’applicazione del sistema TRACES recante modifica della decisione 92/486/CEE, GU L 94 del 31.3.2004, pag. 63; modificata da ultimo dalla decisione 2005/515/CE, GU L 187 del 19.7.2005, pag. 29.
-[^7]: RS 172.010.58
-[^8]: RS 152.1
+[^7]: Nuovo testo giusta l’all. n. 27 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^8]: RS 120.73
+[^9]: RS 152.1

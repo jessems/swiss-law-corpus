@@ -4,8 +4,8 @@ sr: "453.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/272"
 title: "Verordnung vom 20. April 2016 über die Kontrolle der rechtmässigen Herkunft von eingeführten Erzeugnissen der Meeresfischerei"
 lang: "de"
-version: "2018-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20181101/de/xml/fedlex-data-admin-ch-eli-cc-2016-272-20181101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/272/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-272-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Kontrolle der rechtmässigen Herkunft von<br>eingeführten Erzeugnissen der Meeresfischerei
 
-vom 20. April 2016 (Stand am 1. November 2018)
+vom 20. April 2016 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -250,13 +250,13 @@ Bestehen Zweifel an der rechtmässigen Herkunft einer Sendung, so können die Sc
 - e. internationale Organisationen für Ernährung und Fischerei;
 - f. nationale und internationale Polizeiorgane.
 
-###### Art. 24 Informatiksicherheit
+###### Art. 24[^7] Informatiksicherheit
 
-Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 9. Dezember 2011[^7].
+Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^8].
 
 ###### Art. 25 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^8].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^9].
 
 <sup>2</sup> Die Daten werden nach spätestens 10 Jahren gelöscht.
 
@@ -611,7 +611,7 @@ Anhang 4
 
 # Verarbeitungserklärung (Muster)
 
-Hiermit bestätige ich, dass die verarbeiteten Fischereierzeugnisse: …
+Hiermit bestätige ich, dass die verarbeiteten Fischereierzeugnisse: ...
 
 (Beschreibung der Erzeugnisse und Code-Nummer der kombinierten Nomenklatur) aus Fängen stammen, die im Rahmen der nachstehenden Fangbescheinigungen getätigt wurden:
 
@@ -649,5 +649,6 @@ Anhang 5
 [^4]: Verordnung (EG) Nr. 136/2004 der Kommission vom 22. Januar 2004 mit Verfahren für die Veterinärkontrollen von aus Drittländern eingeführten Erzeugnissen an den Grenzkontrollstellen der Gemeinschaft, ABl. L 21 vom 28.1.2004, S. 11; zuletzt geändert durch Durchführungsverordnung (EU) Nr. 494/2014, ABl. L 139 vom 14.5.2014, S. 11.
 [^5]: SR 916.472
 [^6]: Entscheidung 2004/292/EG der Kommission vom 30. März 2004 zur Einführung des TRACES-Systems und zur Änderung der Entscheidung 92/486/EWG, ABl. L 94 vom 31.3.2004, S. 63; zuletzt geändert durch Entscheidung 2005/515/EG, ABl. L 187 vom 19.7.2005, S. 29.
-[^7]: SR 172.010.58
-[^8]: SR 152.1
+[^7]: Fassung gemäss Anhang Ziff. 27 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^8]: SR 120.73
+[^9]: SR 152.1
