@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.11"
 title: "Gesetz zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-11-06"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.11/versions/6619/show_as_json"
+version: "2021-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.11/versions/6812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33028"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie
 
-vom 14.10.2020 (Fassung in Kraft getreten am 06.11.2020)
+vom 14.10.2020 (Fassung in Kraft getreten am 01.04.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -79,7 +79,7 @@ beschliesst:
 
 <sup>1</sup> Der Staatsrat kann zusätzliche Massnahmen für Härtefälle beschliessen, sofern im Rahmen der Sofortmassnahmen nach Artikel 2 Abs. 1 nicht vollständig verwendete Beträge aus den aufgehobenen Massnahmen vorhanden sind.
 
-<sup>2</sup> Der Staatsrat bestimmt die Härtefälle unter Berücksichtigung namentlich der volkswirtschaftlichen Gegebenheiten des Kantons und der Steuersituation der wirtschaftlich berechtigten Personen, die von den Massnahmen profitieren. Die Unterstützung wird nur gewährt, wenn die Unternehmen vor Beginn der COVID-19-Krise rentabel und überlebensfähig waren.
+<sup>2</sup> Der Staatsrat bestimmt die Härtefälle unter Berücksichtigung namentlich der volkswirtschaftlichen Gegebenheiten des Kantons. Die Unterstützung wird nur gewährt, wenn die Unternehmen vor Beginn der COVID-19-Krise rentabel und überlebensfähig waren.
 
 <sup>3</sup> Die Gesamtkosten der zusätzlichen Massnahmen für Härtefälle dürfen 15 Millionen Franken nicht überschreiten.
 
@@ -108,9 +108,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 14.10.2020 | Erlass | Grunderlass | 06.11.2020 | 2020_138 |
+| 23.03.2021 | Art. 6 Abs. 2 | geändert | 01.04.2021 | 2021_038 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.10.2020 | 06.11.2020 | 2020_138 |
+| Art. 6 Abs. 2 | geändert | 23.03.2021 | 01.04.2021 | 2021_038 |
