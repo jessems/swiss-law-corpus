@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Verordnung vom 18. Dezember 2013 über das zentrale Visa-Informationssystem und das nationale Visumsystem (Visa-Informationssystem-Verordnung, VISV)"
 short: "VISV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das zentrale Visa-Informationssystem und<br>das nationale Vi
 
 (Visa-Informationssystem-Verordnung, VISV)
 
-vom 18. Dezember 2013 (Stand am 1. Januar 2021)
+vom 18. Dezember 2013 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -457,7 +457,7 @@ Die Datensicherheit richtet sich nach:
 
 - a. der Verordnung vom 14. Juni 1993[^53] zum Bundesgesetz über den Datenschutz;
 - b.[^54] der Cyberrisikenverordnung vom 27. Mai 2020[^55];
-- c.[^56] den Weisungen des Bundesrates vom 16. Januar 2019[^57] über die IKT-Sicherheit in der Bundesverwaltung.
+- c.[^56] ...
 
 ###### Art. 35 Statistiken
 
@@ -473,7 +473,7 @@ Die Datensicherheit richtet sich nach:
 
 ###### Art. 36 Datenschutzberatung
 
-<sup>1</sup> Die Datenschutzberaterin oder der Datenschutzberater des EJPD unterstützt die Einhaltung der Datenschutzvorschriften. Sie oder er koordiniert mit den beteiligten Bundesämtern die Erfüllung der Aufgaben nach Absatz 2.[^58]
+<sup>1</sup> Die Datenschutzberaterin oder der Datenschutzberater des EJPD unterstützt die Einhaltung der Datenschutzvorschriften. Sie oder er koordiniert mit den beteiligten Bundesämtern die Erfüllung der Aufgaben nach Absatz 2.[^57]
 
 <sup>2</sup>
 
@@ -491,13 +491,13 @@ Die Datenschutzberaterinnen und Datenschutzberater der beteiligten Bundesämter 
 
 <sup>2</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
 
-<sup>3</sup> Er ist die nationale Behörde nach Artikel 41 Absatz 1 der EU-VIS-Verordnung[^59] und den Artikeln 8 Absatz 5 und 11 des EU-VIS-Beschlusses[^60]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
+<sup>3</sup> Er ist die nationale Behörde nach Artikel 41 Absatz 1 der EU-VIS-Verordnung[^58] und den Artikeln 8 Absatz 5 und 11 des EU-VIS-Beschlusses[^59]. Er ist für die Wahrnehmung der in diesen Artikeln festgelegten Aufgaben verantwortlich.
 
 # 6. Kapitel: Schlussbestimmungen
 
 ###### Art. 38 Aufhebung eines anderen Erlasses
 
-Die Visa-Informationssystem-Verordnung vom 6. Juli 2011[^61] wird aufgehoben.
+Die Visa-Informationssystem-Verordnung vom 6. Juli 2011[^60] wird aufgehoben.
 
 ###### Art. 39 Änderung eines anderen Erlasses
 
@@ -515,21 +515,21 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^62] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
-- b. Abkommen vom 26. Oktober 2004[^63] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^64] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^65] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^66] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^67] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands*.*
+- a. Abkommen vom 26. Oktober 2004[^61] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (SAA);
+- b. Abkommen vom 26. Oktober 2004[^62] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^63] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^64] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^65] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^66] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands*.*
 
 # 2. Dublin-Assoziierungsabkommen
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^68] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^69] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^70] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^71] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^67] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^68] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^69] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^70] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 2
 
@@ -542,7 +542,7 @@ Anhang 2
 Zugangsstufen:
 
 - A Online-Abfragen
-- B Bearbeiten der Daten und Übermittlung an das C-VIS nach der EU-VIS-Verordnung[^72]
+- B Bearbeiten der Daten und Übermittlung an das C-VIS nach der EU-VIS-Verordnung[^71]
 - Leer Kein Zugang
 
 Organisationseinheiten:
@@ -603,7 +603,7 @@ Organisationseinheiten:
 | Ort und Datum des Entscheids | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Name und Adresse der Behörde | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Gebiet, in das die Visuminhaberin oder der der Visuminhaber nach dem Visakodex[^73] reisen darf | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
+| Gebiet, in das die Visuminhaberin oder der der Visuminhaber nach dem Visakodex[^72] reisen darf | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Zahl der erlaubten Einreisen während der Gültigkeitsdauer | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Gültigkeitsdauer des Visums: Beginn- und Ablaufdatum | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Visumkategorie | B | A | B | B | A | A | A | A | A | B | A | A | A | A | A | A |
@@ -653,7 +653,7 @@ Organisationseinheiten:
 | Dauer des durch das Visum erlaubten Aufenthalts (> 90 Tage) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
 | Visummeldung | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Dossier VIS-Mail (Meldungen) | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Anhänge betreffend die Gesuchstellerin oder den Gesuchsteller[^74] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
+| Anhänge betreffend die Gesuchstellerin oder den Gesuchsteller[^73] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
 | Visagebühren und Spesen | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
 
 Anhang 3
@@ -688,9 +688,9 @@ Organisationseinheiten:
 
 ## C-VIS
 
-| Bezeichnung der Datenfelder | SEM I Statistik | SEM II Visa | SEM III Asyl Anwendung EU-Dublin-Verordnung<sup>[^75]</sup> | SEM IV Asyl Asylverfahren | MIGRA und GREPO als Visa ausstellende Behörden | GREPO Grenzkontrolle | AV | EDA | KAPO im Hoheits-gebiet der Schweiz | EZ fedpol |
+| Bezeichnung der Datenfelder | SEM I Statistik | SEM II Visa | SEM III Asyl Anwendung EU-Dublin-Verordnung<sup>[^74]</sup> | SEM IV Asyl Asylverfahren | MIGRA und GREPO als Visa ausstellende Behörden | GREPO Grenzkontrolle | AV | EDA | KAPO im Hoheits-gebiet der Schweiz | EZ fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|
-| I. Daten bei der Gesuchstellung |  |  |  |  |  |  |  |  |  |  |
+| **I. Daten bei der Gesuchstellung** |  |  |  |  |  |  |  |  |  |  |
 | Gesuchsnummer |  | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Statusinformation: Gesuch gestellt | A | A |  |  | A | A | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A |  |  | A |  | A | A |  | A |
@@ -723,12 +723,12 @@ Organisationseinheiten:
 | Eintrag «entfällt», da Bereitstellung der Fingerabdrücke nicht möglich ist | A | A |  |  | A |  | A | A |  |  |
 | Eintrag «entfällt», da Bereitstellung der Fingerabdrücke nicht erforderlich ist | A | A |  |  | A |  | A | A |  |  |
 | Fingerabdrücke erfasst (ja/nein) |  |  |  |  |  | A |  |  | A |  |
-| II. Daten bei der Visumerteilung |  |  |  |  |  |  |  |  |  |  |
+| **II. Daten bei der Visumerteilung** |  |  |  |  |  |  |  |  |  |  |
 | Statusinformation: Visum erteilt oder Verfahren aufgrund von Rückzug des Gesuchs durch Gesuchsteller/in abgeschlossen | A | A | A | A | A | A | A | A | A | A |
 | Ort und Datum des Entscheids | A | A |  | A | A | A | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A | A | A | A | A | A | A | A | A |
 | Name und Adresse der Behörde | A | A | A | A | A | A | A | A | A | A |
-| Gebiet, in das die Visuminhaberin oder der Visuminhaber nach dem Visakodex[^76] reisen darf | A | A |  | A | A | A | A | A | A | A |
+| Gebiet, in das die Visuminhaberin oder der Visuminhaber nach dem Visakodex[^75] reisen darf | A | A |  | A | A | A | A | A | A | A |
 | Zahl der erlaubten Einreisen während der Gültigkeitsdauer |  | A |  | A | A | A | A | A | A | A |
 | Gültigkeitsdauer des Visums: Beginn- und Ablaufdatum |  | A | A | A | A | A | A | A | A | A |
 | Visumkategorie | A | A | A | A | A | A | A | A | A | A |
@@ -736,25 +736,25 @@ Organisationseinheiten:
 | Visum auf einem separaten Formblatt erteilt (ja/nein) |  | A |  | A | A | A | A | A | A | A |
 | Visumvignette handschriftlich ausgefüllt |  | A |  | A | A | A | A | A | A | A |
 | Dauer des durch das Visum erlaubten Aufenthalts |  | A | A | A | A | A | A | A | A | A |
-| III. Daten bei Nichtfortführung der Prüfung des Gesuchs |  |  |  |  |  |  |  |  |  |  |
+| **III. Daten bei Nichtfortführung der Prüfung des Gesuchs** |  |  |  |  |  |  |  |  |  |  |
 | Statusinformation: nicht fortgeführt | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Name und Adresse der Behörde | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Ort und Datum des Entscheids | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Schengen-Staat, der für die Prüfung des Gesuchs zuständig ist |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
-| IV. Daten bei Ablehnung des Visums |  |  |  |  |  |  |  |  |  |  |
+| **IV. Daten bei Ablehnung des Visums** |  |  |  |  |  |  |  |  |  |  |
 | Statusinformation: abgelehnt | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Name und Adresse der Behörde | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Ort und Datum des Entscheids | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Gründe für die Ablehnung | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
-| V. Daten bei Annullierung oder Aufhebung eines Visums |  |  |  |  |  |  |  |  |  |  |
+| **V. Daten bei Annullierung oder Aufhebung eines Visums** |  |  |  |  |  |  |  |  |  |  |
 | Statusinformation: annulliert, aufgehoben | A | A |  | A | A | A | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A |  | A | A | A | A | A | A | A |
 | Name und Adresse der Behörde | A | A |  | A | A | A | A | A | A | A |
 | Ort und Datum des Entscheids | A | A |  | A | A | A | A | A | A | A |
 | Gründe für die Annullierung oder die Aufhebung (von Hand einzutragen) | A | A |  | A | A | A | A | A | A | A |
-| VI. Daten bei Verlängerung eines Visums |  |  |  |  |  |  |  |  |  |  |
+| **VI. Daten bei Verlängerung eines Visums** |  |  |  |  |  |  |  |  |  |  |
 | Statusinformation: verlängert | A | A | A | A | A | A | A | A | A | A |
 | Im Namen eines anderen Schengen-Staats (ja/nein) |  | A | A | A | A | A | A | A | A | A |
 | Name und Adresse der Behörde | A | A | A | A | A | A | A | A | A | A |
@@ -765,7 +765,7 @@ Organisationseinheiten:
 | Gebiet, in das die Visuminhaberin oder der Visuminhaber reisen darf, falls das verlängerte Visum eine andere räumliche Gültigkeit als das ursprüngliche Visum hat | A | A |  | A | A | A | A | A | A | A |
 | Kategorie des verlängerten Visums | A | A | A | A | A | A | A | A | A | A |
 | Gründe für die Verlängerung | A | A |  | A | A | A | A | A | A | A |
-| VII. Verknüpfungen zwischen Gesuchen |  |  |  |  |  |  |  |  |  |  |
+| **VII. Verknüpfungen zwischen Gesuchen** |  |  |  |  |  |  |  |  |  |  |
 | Verknüpfte Gesuchsdatensätze (Verwandtschaft: Ehepartner/in, Kinder) |  | A | A<sup>2</sup> | A<sup>2</sup> | A | A | A | A | A |  |
 | Verknüpfte Gesuchsdatensätze (Gruppe) |  | A |  |  | A | A | A | A | A |  |
 | Aufeinanderfolgende Gesuchsdatensätze der Gesuchstellerin oder des Gesuchstellers | A | A |  | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
@@ -776,7 +776,7 @@ Anhang 4
 
 # Änderung eines anderen Erlasses
 
-...[^77]
+...[^76]
 
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -833,25 +833,24 @@ Anhang 4
 [^53]: SR 235.11
 [^54]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
 [^55]: SR 120.73
-[^56]: Fassung gemäss Anhang Ziff. 3 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^57]: BBl 2019 1303
-[^58]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
-[^59]: Siehe Fussnote zu Art. 2 Bst. a.
-[^60]: Siehe Fussnote zu Art. 21 Abs. 1.
-[^61]: [AS 2011 3861 4379 4451]
-[^62]: SR 0.362.31
-[^63]: SR 0.362.1
-[^64]: SR 0.362.11
-[^65]: SR 0.362.32
-[^66]: SR 0.362.33
-[^67]: SR 0.362.311
-[^68]: SR 0.142.392.68
-[^69]: SR 0.362.32
-[^70]: SR 0.142.393.141
-[^71]: SR 0.142.395.141
-[^72]: Vgl. Fussnote zu Art. 2 Bst. a.
-[^73]: Vgl. Fussnote zu Art. 6 Abs. 1.
-[^74]: Diese Anhänge (Dokumente der gesuchstellenden Person, Bemerkungen) sind im PDF-Format verfügbar und werden durch ein E-Dossier ersetzt, sobald alle Dokumente gescannt sind.
-[^75]: Vgl. Fussnote zu Art. 15 Abs. 1.
-[^76]: Vgl. Fussnote zu Art. 6 Abs. 1.
-[^77]: Die Änderung kann unter AS 2014 3 konsultiert werden.
+[^56]: Aufgehoben durch Anhang Ziff. 4 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^57]: Fassung gemäss Ziff. II der V vom 2. Sept. 2015, in Kraft seit 1. Okt. 2015 (AS 2015 3047).
+[^58]: Siehe Fussnote zu Art. 2 Bst. a.
+[^59]: Siehe Fussnote zu Art. 21 Abs. 1.
+[^60]: [AS 2011 3861 4379 4451]
+[^61]: SR 0.362.31
+[^62]: SR 0.362.1
+[^63]: SR 0.362.11
+[^64]: SR 0.362.32
+[^65]: SR 0.362.33
+[^66]: SR 0.362.311
+[^67]: SR 0.142.392.68
+[^68]: SR 0.362.32
+[^69]: SR 0.142.393.141
+[^70]: SR 0.142.395.141
+[^71]: Vgl. Fussnote zu Art. 2 Bst. a.
+[^72]: Vgl. Fussnote zu Art. 6 Abs. 1.
+[^73]: Diese Anhänge (Dokumente der gesuchstellenden Person, Bemerkungen) sind im PDF-Format verfügbar und werden durch ein E-Dossier ersetzt, sobald alle Dokumente gescannt sind.
+[^74]: Vgl. Fussnote zu Art. 15 Abs. 1.
+[^75]: Vgl. Fussnote zu Art. 6 Abs. 1.
+[^76]: Die Änderung kann unter AS 2014 3 konsultiert werden.
