@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.11"
 title: "Verordnung über den Justizvollzug"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/119172/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21587"
 format: "pdf"
 ---
@@ -15,34 +15,32 @@ format: "pdf"
 
 Ordonnance
 sur l'exécution judiciaire (OEJ)
-du 22.08.2018 (état au 01.12.2018)
+du 22.08.2018 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, alinéa 3, 10, alinéa 3, 11, alinéa 2, 16, alinéa 6, 23, alinéa 3 et
-65, alinéa 1 de la loi du 23 janvier 2018 sur l'exécution judiciaire (LEJ) 1) et l'article 12e de la loi du 20 janvier 2009 portant introduction de la loi fédérale sur
+65, alinéa 1 de la loi du 23 janvier 2018 sur l'exécution judiciaire (LEJ)1) et l'article 12e de la loi du 20 janvier 2009 portant introduction de la loi fédérale sur
 l'asile et de la loi fédérale sur les étrangers (LiLFAE) 2),
 sur proposition de la Direction de la police et des affaires militaires,
 arrête:
 
 1 Organisation et tâches
 1.1 Autorités d'exécution judiciaire
-1.1.1 Services compétents de la Direction de la police et des affaires
-militaires
+1.1.1 Services compétents de la Direction de la sécurité *
 Art. 1
 Office de l'exécution judiciaire
 1
 L'Office de l'exécution judiciaire est le service compétent de la Direction de la
-police et des affaires militaires en matière d'exécution judiciaire. L'article 2 est
-réservé.
+sécurité en matière d'exécution judiciaire. L'article 2 est réservé. *
 2
 
 L'Office de l'exécution judiciaire édicte un règlement d'organisation.
 
 Art. 2
-Office de la population et des migrations
+Office de la population *
 1
-Le Service des migrations de l'Office de la population et des migrations est le
-service compétent de la Direction de la police et des affaires militaires en matière d'exécution des expulsions au sens du Code pénal suisse du 21 décembre 1937 (CP)3) et ordonne les mesures qui s'y rapportent.
+Le Service des migrations de l'Office de la population est le service compétent de la Direction de la sécurité en matière d'exécution des expulsions au
+sens du Code pénal suisse du 21 décembre 1937 (CP)3) et ordonne les mesures qui s'y rapportent. *
 
 1)
 
@@ -195,7 +193,7 @@ a
 
 de mesures pénales de protection entraînant la privation de liberté et de
 privations de liberté au sens de la loi fédérale du 20 juin 2003 régissant la
-condition pénale des mineurs (droit pénal des mineurs, DPMin)1),
+condition pénale des mineurs (droit pénal des mineurs, DPMin) 1),
 b
 de mesures de protection de l'enfant au sens du Code civil suisse du 10
 décembre 1907 (CC)2).
@@ -269,15 +267,14 @@ g
 attestation de la commune où est sis l'établissement que cette dernière a
 pris connaissance de la demande.
 3
-La Direction de la police et des affaires militaires statue sur la demande.
+La Direction de la sécurité statue sur la demande. *
 Art. 15
 Surveillance
 1
 L'Office de l'exécution judiciaire exerce la surveillance sur l'exécution de
 peines privatives de liberté et de mesures privatives de liberté de droit pénal
 concernant des adultes dans des établissements privés; il informe la Direction
-de la police et des affaires militaires périodiquement et en cas d'événement
-particulier.
+de la sécurité périodiquement et en cas d'événement particulier. *
 
 341.11
 
@@ -299,7 +296,8 @@ L'autorisation d'exécuter des peines privatives de liberté et des mesures priv
 durée indéterminée.
 2
 
-La Direction de la police et des affaires militaires peut prononcer le retrait définitif ou temporaire de l'autorisation
+La Direction de la sécurité peut prononcer le retrait définitif ou temporaire de
+l'autorisation *
 a
 
 si l'établissement privé enfreint, de manière répétée, malgré un avertissement, les prescriptions légales ou les conditions liées à l'autorisation ou
@@ -324,14 +322,14 @@ l'Office de l'exécution judiciaire.
 La demande est soumise à la législation sur l'aide sociale par analogie, notamment pour ce qui est des indications et des documents qu'elle doit comporter.
 3
 
-La Direction de la police et des affaires militaires statue sur la demande.
+La Direction de la sécurité statue sur la demande. *
 
 Art. 18
 Surveillance
 1
 L'Office de l'exécution judiciaire exerce la surveillance sur l'exploitation des
-établissements privés en appliquant la législation sur l'aide sociale par analogie; il informe la Direction de la police et des affaires militaires périodiquement
-et en cas d'événement particulier.
+établissements privés en appliquant la législation sur l'aide sociale par analogie; il informe la Direction de la sécurité périodiquement et en cas d'événement
+particulier. *
 
 7
 
@@ -347,7 +345,7 @@ rapports et à charger des spécialistes de réaliser des contrôles.
 Art. 19
 Bénévoles
 1
-L'Office de l'exécution judiciaire collabore avec un nombre suffisant de bénévoles au profil adéquat.
+L'Office de l'exécution judiciaire collabore avec un nombre suffisant de béné voles au profil adéquat.
 2
 
 Il dirige les bénévoles sur le plan professionnel et veille à ce qu'ils suivent des
@@ -1143,7 +1141,7 @@ sécurité et l'ordre, les limiter ou les interdire, en particulier lorsqu'il y 
 craindre un abus de ce droit ou qu'un contact va à l'encontre du but de l'exécution.
 3
 
-En règle générale, la personne détenue prend à sa charge les frais engendrés par les contacts.
+En règle générale, la personne détenue prend à sa charge les frais engen drés par les contacts.
 4
 
 La direction de l'établissement d'exécution définit l'ampleur et les modalités
@@ -1283,7 +1281,7 @@ Les directions des établissements d'exécution et la direction de la SPESP assu
 les méthodes du travail social.
 2
 
-Les établissements d'exécution et la SPESP apportent, directement ou indirectement, l'aide sociale et spécifique nécessaire sur le plan personnel et économique, notamment dans les domaines du logement, du travail, de la formation et du perfectionnement, de la santé, des relations, des loisirs et des finances.
+Les établissements d'exécution et la SPESP apportent, directement ou indirectement, l'aide sociale et spécifique nécessaire sur le plan personnel et économique, notamment dans les domaines du logement, du travail, de la formation et du perfectionnement, de la santé, des relations, des loisirs et des fi nances.
 3
 
 L'Office de l'exécution judiciaire règle les compétences en détail.
@@ -2570,7 +2568,7 @@ La SPESP décide au cas par cas du montant précis de la participation.
 
 3
 
-Elle peut, sur demande de la personne détenue et compte tenu de sa situation financière, la dispenser totalement ou partiellement de participer aux frais.
+Elle peut, sur demande de la personne détenue et compte tenu de sa situa tion financière, la dispenser totalement ou partiellement de participer aux frais.
 Art. 148
 Semi-détention
 1
@@ -2581,7 +2579,7 @@ personne détenue réalise un revenu pendant la semi-détention, elle doit parti
 
 La SPESP décide au cas par cas du montant précis de la participation.
 
-Elle peut, sur demande de la personne détenue et compte tenu de sa situation financière, la dispenser totalement ou partiellement de participer aux frais.
+Elle peut, sur demande de la personne détenue et compte tenu de sa situa tion financière, la dispenser totalement ou partiellement de participer aux frais.
 
 47
 
@@ -2620,11 +2618,10 @@ de l'arrestation provisoire,
 de la garde et de la garde prolongée,
 de la détention provisoire et de la détention pour des motifs de sûreté.
 2
-En cas de placement par des autorités cantonales bernoises, l'Office de la population et des migrations prend en charge les frais d'exécution des mesures
-de contrainte relevant du droit des étrangers et requérant la privation de liberté.
+En cas de placement par des autorités cantonales bernoises, l'Office de la population prend en charge les frais d'exécution des mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté. *
 3
 
-L'autorité de placement du canton de Berne prend en charge les frais d'exé cution des arrêts en dehors du service et des peines privatives de liberté de
+L'autorité de placement du canton de Berne prend en charge les frais d'exécution des arrêts en dehors du service et des peines privatives de liberté de
 substitution au sens du CPM.
 
 7.3 Prise en charge des dépenses personnelles
@@ -2636,7 +2633,7 @@ En cas de placement par des autorités cantonales bernoises en exécution de
 mesures de contrainte relevant du droit des étrangers et requérant la privation
 de liberté, les dépenses personnelles des personnes détenues étrangères
 sans domicile en Suisse sont prises en charge à titre subsidiaire par l'Office de
-la population et des migrations.
+la population. *
 
 341.11
 
@@ -2732,9 +2729,31 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 22.08.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -2743,10 +2762,43 @@ Modification
 Référence ROB
 
 Texte législatif
+Titre 1.1.1
+Art. 1 al. 1
+Art. 2
+Art. 2 al. 1
+Art. 14 al. 3
+Art. 15 al. 1
+Art. 16 al. 2
+Art. 17 al. 3
+Art. 18 al. 1
+Art. 150 al. 2
+Art. 151 al. 1
 
 première version
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 18-060
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 51
 
@@ -2758,16 +2810,71 @@ Elément
 Décision
 
 Texte législatif
+Titre 1.1.1
+Art. 1 al. 1
+Art. 2
+Art. 2 al. 1
+Art. 14 al. 3
+Art. 15 al. 1
+Art. 16 al. 2
+Art. 17 al. 3
+Art. 18 al. 1
+Art. 150 al. 2
+Art. 151 al. 1
 
 22.08.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 18-060
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
