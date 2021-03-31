@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210315/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210315-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 15 mars 2021)
+du 19 juin 2020 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
-vu les art. 3, 4 et 8 de la loi COVID-19 du 25 septembre 2020[^1],<br>vu l’art. 63, al. 3, de la loi du 15 décembre 2000 sur les produits thérapeutiques[^2],<br>vu l’art. 41, al. 1, de la loi du 28 septembre 2012 sur les épidémies (LEp)<sup>[^3]</sup>,[^4]
+vu les art. 3, 4, 5, let. a et b, et 8 de la loi COVID-19 du 25 septembre 2020[^1], <br>vu l’art. 63, al. 3, de la loi du 15 décembre 2000 sur les produits thérapeutiques[^2],<br>vu l’art. 41, al. 1, de la loi du 28 septembre 2012 sur les épidémies (LEp)[^3],[^4]
 
 arrête:
 
@@ -1183,7 +1183,7 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^1]: RS 818.102
 [^2]: RS 812.21
 [^3]: RS 818.101
-[^4]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021 (Protection des employés vulnérables – prolongation), en vigueur depuis le 1er avr. 2021 (RO 2021 167).
 [^5]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2020 (Assouplissements en matière de frontière, d’entrée, de séjour et d’admission sur le marché du travail), en vigueur depuis le 6 juil. 2020 (RO 2020 2611).
 [^6]: RS 142.20
 [^7]: RS 0.142.112.681
@@ -1242,7 +1242,7 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^60]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire) (RO 2021 54). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
 [^61]: RS 832.112.31
 [^62]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^63]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mars 2021 (RO 2021 5, 109).
+[^63]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 avr. 2021 (RO 2021 5, 109, 167).
 [^64]: RS 830.31
 [^65]: RS 818.101.26
 [^66]: [RO 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 ch. 2]
