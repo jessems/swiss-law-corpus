@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/2480/show_as_json"
+version: "2021-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/2880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Kulturförderungsgesetz
 
 (KFG)
 
-vom 15.11.1996 (Stand 01.01.2019)
+vom 15.11.1996 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Wallis
 
-eingesehen die Artikel 31 und 42 der kantonalen Verfassung;
+eingesehen die Artikel 31 und 42 der Kantonsverfassung;
 
-auf Antrag des Staatsrates,
+auf Antrag des Staatsrates, \*
 
 verordnet:
 
@@ -129,13 +129,15 @@ verordnet:
 - a) Vermächtnisse, Schenkungen und weitere Mittel, die ihm zugewiesen werden können;
 - b) \* eine Vermögenserträge.
 
-###### Art. 15 Künstlerische Gestaltung von Gebäuden
+###### Art. 15 Kunst am Bau \*
 
-<sup>1</sup> Die Voranschläge für den Bau oder für bedeutende Renovierungen von Gebäuden des Staates oder seiner Institutionen enthalten einen Betrag für die künstlerische Gestaltung.
+<sup>1</sup> Treten der Staat, seine Institutionen oder Anstalten als Bauherr auf, so ist im Budget für den Bau oder die bedeutende Renovierung von Gebäuden, Kunstbauten sowie Tiefbauarbeiten, die von sozialem, kulturellem oder touristischem Interesse sind, ein Betrag für Kunst am Bau vorzusehen. Dieser Betrag entspricht einem Prozentsatz des gesamten Baubudgets, der im Reglement zur Kulturförderung festgehalten ist. Die Summe für Kunst am Bau beträgt jedoch nie mehr als 600'000 Franken (LIK Mai 2020 = 100). \*
 
-<sup>2</sup> Der Staatsrat erlässt Bestimmungen über die Berechnung des einzusetzenden Betrages unter Berücksichtigung der Zweckbestimmung des Gebäudes sowie der Art und der Kosten der Arbeiten.
+<sup>2</sup> Ist der Bauherr eines vom Staat subventionierten Bauvorhabens oder einer bedeutenden Renovierung gemäss Absatz 1 eine Gemeinde, ein Gemeindeverband oder eine öffentlich-rechtliche Institution, so kann der Bauherr eine Kunst-am-Bau-Intervention vorsehen. In diesem Fall wird die staatliche Subvention für Kunst am Bau zum gleichen Satz wie für den Rest des Bauwerkes berechnet. \*
 
-<sup>3</sup> Wird der Bau oder die Renovation eines kommunalen oder interkommunalen Gebäudes, das zum öffentlichen Gebrauch bestimmt ist, vom Staat subventioniert, so werden die Ausgaben für die künstlerische Gestaltung im gleichen Verhältnis subventioniert wie die übrigen Ausgaben, gemäss den Bestimmungen in Absatz 2.
+<sup>3</sup> Der Staatsrat erlässt ein Reglement über die Berechnungsweise der vorzusehenden Beträge sowie über die Ansätze und die Art der Bauwerke und Arbeiten, die subventioniert werden können. \*
+
+<sup>4</sup> Der Staatsrat legt auf dem Reglementsweg die Modalitäten für die Erhaltung von Kunst am Bau fest. \*
 
 ## 2.2 Organisation
 
@@ -477,12 +479,19 @@ CSW RO/AGS 1997 f 43, 336 | d 46, 345
 | 15.06.2018 | 01.01.2019 | Art. 20c | eingefügt | RO/AGS 2019-006, 2019-007 |
 | 15.06.2018 | 01.01.2019 | Art. 20d | eingefügt | RO/AGS 2019-006, 2019-007 |
 | 15.06.2018 | 01.01.2019 | Art. 20e | eingefügt | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.04.2021 | Ingress | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 | Titel geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 1 | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 2 | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 3 | geändert | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 Abs. 4 | eingefügt | RO/AGS 2021-048, 2021-049 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.11.1996 | 01.07.1997 | Erstfassung | RO/AGS 1997 f 43, 336 \| d 46, 345 |
+| Ingress | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
 | Art. 1 Abs. 2 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
 | Art. 1 Abs. 2, a) | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
 | Art. 1 Abs. 2, b) | 15.06.2018 | 01.01.2019 | eingefügt | RO/AGS 2019-006, 2019-007 |
@@ -490,6 +499,11 @@ CSW RO/AGS 1997 f 43, 336 | d 46, 345
 | Art. 6 Abs. 3 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
 | Art. 14 Abs. 1, b) | 12.03.2014 | 01.01.2015 | aufgehoben | BO/Abl. 15/2014 |
 | Art. 14 Abs. 1, b) | 10.11.2016 | 01.01.2018 | wieder in Kraft | BO/Abl. 49/2016, 34/2017 |
+| Art. 15 | 15.06.2018 | 01.04.2021 | Titel geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 1 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 2 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 3 | 15.06.2018 | 01.04.2021 | geändert | RO/AGS 2021-048, 2021-049 |
+| Art. 15 Abs. 4 | 15.06.2018 | 01.04.2021 | eingefügt | RO/AGS 2021-048, 2021-049 |
 | Titel 3 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
 | Art. 19 | 15.06.2018 | 01.01.2019 | Titel geändert | RO/AGS 2019-006, 2019-007 |
 | Art. 19 Abs. 1 | 15.06.2018 | 01.01.2019 | geändert | RO/AGS 2019-006, 2019-007 |
