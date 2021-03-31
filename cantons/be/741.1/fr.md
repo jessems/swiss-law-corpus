@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.1"
 title: "Kantonales Energiegesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107156/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20303"
 format: "pdf"
 ---
@@ -15,15 +15,13 @@ format: "pdf"
 
 Loi
 cantonale sur l'énergie (LCEn)
-du 15.05.2011 (état au 01.01.2012)
+du 15.05.2011 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 89, alinéas 1 et 4 de la Constitution fédérale (Cst.) 1) et
 de l’article 35, alinéas 2 et 3 de la Constitution cantonale (ConstC) 2), vu l’article
-19 de la loi fédérale du 26 juin 1998 sur l’énergie (loi sur l’énergie, LEne) 3),
-l’article 30, alinéa 1 de la loi fédérale du 23 mars 2007 sur l’approvisionnement
-en électricité (LApEl)4) et l’article 36 de la loi fédérale du 7 octobre 1983 sur la
-protection de l’environnement (loi sur la protection de l’environnement, LPE) 5),
+19 de la loi fédérale du 26 juin 1998 sur l’énergie (loi sur l’énergie, LEne) 3), l’article 30, alinéa 1 de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
+électricité (LApEl)4) et l’article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (loi sur la protection de l’environnement, LPE) 5),
 sur proposition du Conseil-exécutif,
 arrête:
 
@@ -70,25 +68,21 @@ Art. 2
 Buts
 1
 La présente loi vise, dans l’optique du développement durable, en matière
-d’approvisionnement en énergie et d’utilisation de l’énergie, la rationalité, la
-sécurité, le respect de l’environnement et du climat, ainsi qu’un
-approvisionnement en énergie suffisant.
+d’approvisionnement en énergie et d’utilisation de l’énergie, la rationalité, la sécurité, le respect de l’environnement et du climat, ainsi qu’un approvisionnement en énergie suffisant.
 2
 
 Elle vise en particulier les buts suivants:
 
 a
 
-garantir un approvisionnement en énergie pour la population et
-l’économie sûr et à un prix avantageux,
+garantir un approvisionnement en énergie pour la population et l’économie sûr et à un prix avantageux,
 b
 encourager les économies d’énergie et l’utilisation judicieuse et efficace
 de l’énergie,
 c
 encourager l’utilisation d’énergies renouvelables,
 d
-réduire la dépendance par rapport aux agents énergétiques non
-renouvelables,
+réduire la dépendance par rapport aux agents énergétiques non renouvelables,
 e
 améliorer la protection du climat.
 3
@@ -96,8 +90,7 @@ Elle a pour buts
 a
 b
 
-de réduire, à l’échelle de tout le canton, les besoins en chaleur des
-bâtiments d’au moins 20 pour cent d’ici à 2035,
+de réduire, à l’échelle de tout le canton, les besoins en chaleur des bâtiments d’au moins 20 pour cent d’ici à 2035,
 de couvrir autant que possible, à l’échelle de tout le canton, les besoins
 en chaleur et en électricité par des énergies renouvelables et neutres du
 point de vue des émissions de CO2.
@@ -107,8 +100,7 @@ Champ d’application
 1
 La présente loi s’applique à l’approvisionnement en énergie sur le territoire du
 canton, que l’énergie soit utilisée à l’intérieur ou à l’extérieur du canton. Elle
-s’applique en outre à l’utilisation de l’énergie dans les bâtiments et les
-installations situés sur le territoire du canton.
+s’applique en outre à l’utilisation de l’énergie dans les bâtiments et les installa tions situés sur le territoire du canton.
 2
 
 Le canton et les communes tiennent compte, dans leurs activités législatives,
@@ -139,14 +131,11 @@ d’électricité, de chaleur à distance, de froid à distance ou de gaz.
 4
 
 Sont dites énergies renouvelables la force hydraulique, l’énergie solaire, la
-géothermie, la chaleur ambiante, l’énergie éolienne et l’énergie tirée de la
-biomasse ou de déchets de biomasse.
+géothermie, la chaleur ambiante, l’énergie éolienne et l’énergie tirée de la biomasse ou de déchets de biomasse.
 5
 
-Les gros consommateurs sont les consommateurs d’énergie dont la
-consommation de chaleur dépasse 5 gigawattheures (GWh) ou dont la
-consommation d’électricité est supérieure à 0,5 GWh par site de
-consommation et par an.
+Les gros consommateurs sont les consommateurs d’énergie dont la consommation de chaleur dépasse 5 gigawattheures (GWh) ou dont la consommation
+d’électricité est supérieure à 0,5 GWh par site de consommation et par an.
 6
 
 Les communes sont les communes municipales et les communes mixtes au
@@ -158,16 +147,21 @@ Sont appelées gestionnaires de réseau les entreprises d’approvisionnement
 en énergie qui gèrent un réseau de distribution d’électricité.
 2
 
-Zone de desserte désigne la zone géographique dans laquelle un
-gestionnaire de réseau est responsable de raccorder les consommateurs
-finaux et les producteurs d’électricité au réseau électrique à un niveau
-déterminé de réseau.
+Zone de desserte désigne la zone géographique dans laquelle un gestionnaire de réseau est responsable de raccorder les consommateurs finaux et les
+producteurs d’électricité au réseau électrique à un niveau déterminé de réseau.
 3
 
-Sont dits consommateurs finaux les clients et les clientes achetant de
-l’électricité pour leurs propres besoins; cette définition n’englobe ni l’électricité
-fournie aux centrales électriques pour leurs propres besoins, ni celle destinée à
-faire fonctionner les pompes des centrales de pompage.
+Sont dits consommateurs finaux les clients et les clientes achetant de l’électricité pour leurs propres besoins; cette définition n’englobe ni l’électricité fournie
+aux centrales électriques pour leurs propres besoins, ni celle destinée à faire
+fonctionner les pompes des centrales de pompage.
+
+2 Planification énergétique
+2.1 Planification énergétique du canton
+Art. 6
+Bases
+1
+La Direction de l'économie, de l'énergie et de l'environnement procure les
+bases permettant d’estimer les besoins et l’offre en énergie futurs dans le canton, et de tenir compte des répercussions significatives sur l’environnement. *
 
 1)
 
@@ -177,35 +171,21 @@ RSB 170.11
 
 4
 
-2 Planification énergétique
-2.1 Planification énergétique du canton
-Art. 6
-Bases
-1
-La Direction des travaux publics, des transports et de l’énergie procure les
-bases permettant d’estimer les besoins et l’offre en énergie futurs dans le
-canton de Berne, et de tenir compte des répercussions significatives sur
-l’environnement.
 2
 
-A cet effet, elle est habilitée à exiger les renseignements et les documents
-nécessaires auprès des administrations publiques, des entreprises
-d’approvisionnement en énergie actives dans le canton de Berne et des gros
-consommateurs. Elle échange régulièrement des informations avec les
-entreprises d’approvisionnement en énergie.
+A cet effet, elle est habilitée à exiger les renseignements et les documents nécessaires auprès des administrations publiques, des entreprises d’approvisionnement en énergie actives dans le canton et des gros consommateurs. Elle
+échange régulièrement des informations avec les entreprises d’approvisionnement en énergie. *
 3
 
-La Direction des travaux publics, des transports et de l’énergie et les
-personnes aux services desquelles elle recourt sauvegardent les intérêts
-publics et privés de maintien du secret.
+Elle et les personnes aux services desquelles elle recourt sauvegardent les
+intérêts publics et privés de maintien du secret. *
 Art. 7
 Stratégie énergétique du Conseil-exécutif
 1
-Le Conseil-exécutif fixe les objectifs en matière de politique énergétique
-cantonale dans sa stratégie énergétique. Il indique comment et dans quels
-délais ils doivent être réalisés. Il tient compte à cet effet des directives en
-matière de politique énergétique de la Confédération et des principes du
-développement durable.
+Le Conseil-exécutif fixe les objectifs en matière de politique énergétique can tonale dans sa stratégie énergétique. Il indique comment et dans quels délais
+ils doivent être réalisés. Il tient compte à cet effet des directives en matière de
+politique énergétique de la Confédération et des principes du développement
+durable.
 2
 
 Il contrôle périodiquement le contenu et la mise en oeuvre de la stratégie
@@ -221,26 +201,24 @@ Le Conseil-exécutif élabore périodiquement des plans de mesures servant à
 la mise en œuvre de la stratégie énergétique.
 2
 
-La Direction des travaux publics, des transports et de l’énergie peut conclure
+La Direction de l'économie, de l'énergie et de l'environnement peut conclure
 des contrats de prestations avec les communes, les régions d’aménagement,
 les conférences régionales, les entreprises d’approvisionnement en énergie ou
-les personnes privées pour mettre la stratégie énergétique en œuvre.
-
-5
-
-741.1
-
+les personnes privées pour mettre la stratégie énergétique en œuvre. *
 Art. 9
 Plan directeur cantonal
 1
 Le Conseil-exécutif désigne dans le plan directeur cantonal les sites servant
-aux infrastructures actuelles et futures d’approvisionnement en énergie et
-d’utilisation de l’énergie qui sont importants pour l’approvisionnement en
-énergie du canton et qui requièrent une coordination.
+aux infrastructures actuelles et futures d’approvisionnement en énergie et d’utilisation de l’énergie qui sont importants pour l’approvisionnement en énergie du
+canton et qui requièrent une coordination.
 2
 
 Il tient compte à cet effet des planifications énergétiques de la Confédération
 et de celle des cantons voisins.
+
+5
+
+741.1
 
 2.2 Planification énergétique des communes et des régions
 Art. 10
@@ -248,14 +226,12 @@ Art. 10
 Plans directeurs de l’énergie des communes et des régions
 1. Plan directeur communal de l’énergie
 1
-Le plan directeur communal de l’énergie coordonne le développement
-territorial visé et l’approvisionnement en énergie. Il indique dans quel ordre et
-avec quels moyens les objectifs doivent être réalisés.
+Le plan directeur communal de l’énergie coordonne le développement territorial visé et l’approvisionnement en énergie. Il indique dans quel ordre et avec
+quels moyens les objectifs doivent être réalisés.
 2
 
 Le Conseil-exécutif désigne dans le plan directeur cantonal les communes
-d’une certaine grandeur tenues d’édicter un plan directeur communal de
-l’énergie. Les autres communes sont libres d’en édicter un.
+d’une certaine grandeur tenues d’édicter un plan directeur communal de l’énergie. Les autres communes sont libres d’en édicter un.
 3
 
 Les communes voisines harmonisent leurs plans directeurs de l’énergie.
@@ -263,9 +239,8 @@ Les communes voisines harmonisent leurs plans directeurs de l’énergie.
 Art. 11
 2. Plan directeur régional de l’énergie
 1
-La région d’aménagement ou la conférence régionale peut procéder à
-l’harmonisation supracommunale nécessaire en édictant un plan directeur
-régional de l’énergie.
+La région d’aménagement ou la conférence régionale peut procéder à l’harmonisation supracommunale nécessaire en édictant un plan directeur régional
+de l’énergie.
 Art. 12
 3. Forme et procédure
 1
@@ -273,14 +248,7 @@ Le Conseil-exécutif fixe par voie d’ordonnance la forme et le contenu minimal
 des plans directeurs de l’énergie des communes et des régions.
 2
 
-La procédure d’édiction des plans directeurs communaux et des plans
-directeurs régionaux de l’énergie est régie par la législation sur les
-constructions.
-
-741.1
-
-6
-
+La procédure d’édiction des plans directeurs communaux et des plans directeurs régionaux de l’énergie est régie par la législation sur les constructions.
 Art. 13
 
 Plans d’affectation communaux
@@ -291,71 +259,65 @@ matière de construction ou dans leurs plans de quartier, pour tout leur territo
 ou une partie de celui-ci, les obligations suivantes:
 a
 
+b
+
 en cas de construction d’un bâtiment, ou en cas de transformation ou de
 changement d’affectation d’un bâtiment qui permette d’avoir une influence
-sur l’utilisation de l'énergie, utiliser un agent énergétique renouvelable
-déterminé, ou raccorder le bâtiment à un réseau de distribution de chaleur
+sur l’utilisation de l'énergie, utiliser un agent énergétique renouvelable déterminé, ou raccorder le bâtiment à un réseau de distribution de chaleur
 ou de froid à distance;
-b
-en cas de construction ou d’agrandissement d’un bâtiment, réduire
-davantage la part des énergies non renouvelables admissibles pour les
-besoins en chaleur.
+en cas de construction ou d’agrandissement d’un bâtiment, réduire davantage la part des énergies non renouvelables admissibles pour les besoins
+en chaleur.
+
+741.1
+
+6
+
 2
-Dans les cas où la commune prévoit une obligation de raccordement à un
-réseau de distribution de chaleur ou de froid à distance, l’entreprise
-d’approvisionnement en énergie compétente a l’obligation, en fonction de la
-quantité d’énergie disponible, de livrer la chaleur ou le froid à distance
-nécessaires aux ménages et aux entreprises situés dans le secteur.
+
+Dans les cas où la commune prévoit une obligation de raccordement à un réseau de distribution de chaleur ou de froid à distance, l’entreprise d’approvisionnement en énergie compétente a l’obligation, en fonction de la quantité
+d’énergie disponible, de livrer la chaleur ou le froid à distance nécessaires aux
+ménages et aux entreprises situés dans le secteur.
 Art. 14
 2. Bonus d’affectation
 1
-Les communes peuvent prévoir un bonus d’affectation dans leur
-réglementation fondamentale en matière de construction ou dans leurs plans
-de quartier, à savoir que le degré d’affectation en matière de construction soit
-augmenté de dix pour cent au maximum, lorsque
+Les communes peuvent prévoir un bonus d’affectation dans leur réglementation fondamentale en matière de construction ou dans leurs plans de quartier, à
+savoir que le degré d’affectation en matière de construction soit augmenté de
+dix pour cent au maximum, lorsque
 a
 
 les bâtiments remplissent des exigences nettement plus élevées que le
 standard minimal en matière d’utilisation de l’énergie, et que
 b
-les proportions des bâtiments, isolément et entre eux, et la qualité des
-espaces extérieurs n’en souffrent pas.
+les proportions des bâtiments, isolément et entre eux, et la qualité des espaces extérieurs n’en souffrent pas.
 2
 Le bonus d’affectation au sens de l’alinéa 1 ne peut pas être transféré à un
 autre bien-fonds et, lorsque plusieurs bâtiments sont construits sur le même
-bien-fonds, il n’est valable que pour ceux qui remplissent les exigences de
-l’alinéa 1.
-
-7
-
-741.1
-
+bien-fonds, il n’est valable que pour ceux qui remplissent les exigences de l’alinéa 1.
 Art. 15
 
-3. Prescriptions en matière de centrales de chauffage et de
-centrales thermiques communes
+3. Prescriptions en matière de centrales de chauffage et de centrales thermiques communes
 1
 Les communes peuvent, dans leur réglementation fondamentale en matière
-de construction ou dans leurs plans de quartier, prescrire pour les grands
-ensembles et pour les nouvelles zones à bâtir la construction d’une centrale de
+de construction ou dans leurs plans de quartier, prescrire pour les grands ensembles et pour les nouvelles zones à bâtir la construction d’une centrale de
 chauffage ou d’une centrale thermique communes.
 2
 
-Les propriétaires fonciers concernés planifient, construisent, exploitent et
-financent ces installations ensemble ou en délèguent contractuellement la
-planification, la construction ou l’exploitation à des tiers.
+Les propriétaires fonciers concernés planifient, construisent, exploitent et financent ces installations ensemble ou en délèguent contractuellement la planification, la construction ou l’exploitation à des tiers.
 3
 
 En cas de désaccord au niveau des propriétaires fonciers quant à la prise en
 charge des frais, la commune fixe par voie de décision la répartition des frais
 en fonction du degré d’intérêt de chacun d’eux.
+
+7
+
+741.1
+
 Art. 16
 
-4. Réserves quant à l’utilisation d’énergies renouvelables
-autoproduites
+4. Réserves quant à l’utilisation d’énergies renouvelables autoproduites
 1
-Quiconque couvre au plus 25 pour cent du besoin en chaleur autorisé en
-matière de chauffage et d’eau chaude par des énergies non renouvelables ne
+Quiconque couvre au plus 25 pour cent du besoin en chaleur autorisé en matière de chauffage et d’eau chaude par des énergies non renouvelables ne
 peut pas être obligé à se raccorder à un réseau de distribution de chaleur à
 distance, à une centrale de chauffage ou à une centrale thermique communes.
 2
@@ -366,50 +328,45 @@ réseau de distribution de chaleur à distance, à une centrale de chauffage ou 
 une centrale thermique communes.
 Art. 17
 
-5. Dispositions du droit des constructions portant sur la
-conception architecturale
+5. Dispositions du droit des constructions portant sur la conception architecturale
 1
 Dans le cadre de l’édiction de dispositions du droit des constructions portant
-sur la conception architecturale, les communes veillent à ce que ces
-dispositions n’entravent pas inutilement l’efficacité en matière d’utilisation de
-l’énergie dans les bâtiments ni l’utilisation active ou passive de l’énergie
-solaire.
-
-741.1
-
-8
+sur la conception architecturale, les communes veillent à ce que ces dispositions n’entravent pas inutilement l’efficacité en matière d’utilisation de l’énergie
+dans les bâtiments ni l’utilisation active ou passive de l’énergie solaire.
 
 3 Energie de réseau
 3.1 Dispositions générales
 Art. 18
 Principes de planification
 1
-La planification, la construction, l’entretien et le financement du réseau de
-distribution d’énergie incombent aux entreprises d’approvisionnement en
-énergie compétentes.
+La planification, la construction, l’entretien et le financement du réseau de distribution d’énergie incombent aux entreprises d’approvisionnement en énergie
+compétentes.
 2
 
-Dans leur planification, elles tiennent compte des principes enmatière
-d’aménagement prévus par la loi fédérale du 22 juin 1979 sur l’aménagement
-du territoire (loi sur l’aménagement du territoire, LAT) 1). En particulier, elles
-coordonnent la planification avec l’aménagement du territoire au niveau
-communal et avec la planification des communes en matière d’équipement, et
-elles tiennent compte du paysage, des sites et, dans la mesure du possible, du
-parcellement existant des biens-fonds.
+Dans leur planification, elles tiennent compte des principes en matière d’aménagement prévus par la loi fédérale du 22 juin 1979 sur l’aménagement du territoire (loi sur l’aménagement du territoire, LAT) 1). En particulier, elles coordonnent la planification avec l’aménagement du territoire au niveau communal
+et avec la planification des communes en matière d’équipement, et elles
+tiennent compte du paysage, des sites et, dans la mesure du possible, du parcellement existant des biens-fonds. *
+
+1)
+
+RS 700
+
+741.1
+
+8
+
 3
 
 Dans la mesure du possible et si cela n’est pas disproportionné, les nouvelles
 conduites doivent être enterrées. En ce qui concerne les conduites à poser
-sous les routes ou qui y sont déjà installées, les entreprises
-d’approvisionnement en énergie coordonnent leurs travaux avec les travaux
-routiers prévus par les propriétaires des routes.
+sous les routes ou qui y sont déjà installées, les entreprises d’approvisionnement en énergie coordonnent leurs travaux avec les travaux routiers prévus
+par les propriétaires des routes.
 Art. 19
 Autorisations en matière de conduites
 1
 La procédure d’autorisation des lignes à courant fort et des lignes à courant
 faible et des conduites de gaz, dont les plans sont obligatoirement soumis à
-approbation en vertu du droit fédéral, est régie par les dispositions du droit
-fédéral.
+approbation en vertu du droit fédéral, est régie par les dispositions du droit fédéral.
 2
 
 L’obligation d’autorisation et la procédure d’autorisation pour les autres
@@ -420,19 +377,9 @@ Art. 20
 Garantie de droit public des droits de passage de conduites
 1. Droit applicable
 1
-La garantie des droits de passage de conduites concernant les lignes à
-courant fort et les lignes à courant faible et les conduites de gaz dont les plans
+La garantie des droits de passage de conduites concernant les lignes à cou rant fort et les lignes à courant faible et les conduites de gaz dont les plans
 sont obligatoirement soumis à approbation en vertu du droit fédéral, est régie
 par la législation fédérale.
-
-1)
-
-RS 700
-
-9
-
-741.1
-
 2
 
 Lorsqu’ils ne peuvent pas être garantis en droit privé, les droits de passage
@@ -442,27 +389,25 @@ Art. 21
 2. Compétence et procédure
 1
 Si la desserte en énergie n’est pas déjà réglementée par un plan de quartier
-de la commune et que celle-ci n’est pas disposée à élaborer un plan de
-quartier à cet effet, l’entreprise d’approvisionnement en énergie peut l’élaborer
-elle-même.
+de la commune et que celle-ci n’est pas disposée à élaborer un plan de quartier à cet effet, l’entreprise d’approvisionnement en énergie peut l’élaborer ellemême.
 2
 
-La commune est compétente pour édicter le plan de quartier, le service
-compétent de la Direction des travaux publics, des transports et de l’énergie
-pour son approbation.
+La commune est compétente pour édicter le plan de quartier, le service compétent de la Direction de l'économie, de l'énergie et de l'environnement pour
+son approbation. *
 3
 
 Au surplus, la procédure est régie par la législation sur les constructions.
 
+9
+
+741.1
+
 Art. 22
 3. Plan de quartier cantonal
 1
-Si la commune renonce à édicter un plan de quartier ou que plusieurs
-communes concernées ne parviennent pas à s’entendre, la Direction des
-travaux publics, des transports et de l’énergie édicte un plan de quartier
-cantonal, dans la mesure où cela est nécessaire pour remplir un mandat
-d’approvisionnement ou pour sauvegarder des intérêts régionaux menacés ou
-des intérêts cantonaux.
+Si la commune renonce à édicter un plan de quartier ou que plusieurs communes concernées ne parviennent pas à s’entendre, la Direction de l'économie, de l'énergie et de l'environnement édicte un plan de quartier cantonal,
+dans la mesure où cela est nécessaire pour remplir un mandat d’approvisionnement ou pour sauvegarder des intérêts régionaux menacés ou des intérêts
+cantonaux. *
 2
 
 Au surplus, la procédure est régie par la législation sur les constructions.
@@ -475,31 +420,22 @@ d’énergie.
 2
 
 Sur les biens-fonds concernés, aucune construction ou installation ne peut
-être réalisée ni aucune mesure prise qui empêcheraient ou entraveraient
-considérablement la construction ou l’entretien du réseau de distribution
-d’énergie ou qui en menaceraient l’existence.
+être réalisée ni aucune mesure prise qui empêcheraient ou entraveraient considérablement la construction ou l’entretien du réseau de distribution d’énergie
+ou qui en menaceraient l’existence.
 3
 
 Le tracé approuvé des conduites peut faire l’objet d’une mention au registre
 foncier.
-
-741.1
-
-10
-
 Art. 24
 5. Indemnités
 1
 Les dispositions de la loi du 3 octobre 1965 sur l’expropriation 1) ainsi que la
 législation sur les constructions régissent les droits des propriétaires fonciers à
-faire valoir et à obtenir d’éventuelles indemnités des entreprises
-d’approvisionnement en énergie.
+faire valoir et à obtenir d’éventuelles indemnités des entreprises d’approvisionnement en énergie.
 Art. 25
 Contrats communaux
 1
-Les communes peuvent convenir contractuellement avec les entreprises
-d’approvisionnement en énergie de redevances et de prestations relatives à
-l’utilisation du domaine public et à d’autres inconvénients.
+Les communes peuvent convenir contractuellement avec les entreprises d’approvisionnement en énergie de redevances et de prestations relatives à l’utilisation du domaine public et à d’autres inconvénients.
 
 3.2 Approvisionnement en électricité
 Art. 26
@@ -508,97 +444,78 @@ Droit applicable
 Pour les réseaux de distribution d’électricité alimentés en courant alternatif de
 50 hertz, la LApEl est applicable. Les dispositions de la présente section
 doivent être observées à titre complémentaire.
+1)
+
+RSB 711.0
+
+741.1
+
+10
+
 Art. 27
 Désignation et attribution de nouvelles zones de desserte
 1
 Dans les territoires non encore équipés en électricité, une zone de desserte
-est désignée en cas de besoin. Pour la désigner, il faut tenir compte
-notamment des critères de sécurité de l’approvisionnement, de rentabilité de
-l’équipement, de rentabilité de l’exploitation du réseau, ainsi que de la
-planification communale en matière d’aménagement du territoire, d’équipement
-et d’énergie.
+est désignée en cas de besoin. Pour la désigner, il faut tenir compte notamment des critères de sécurité de l’approvisionnement, de rentabilité de l’équipement, de rentabilité de l’exploitation du réseau, ainsi que de la planification
+communale en matière d’aménagement du territoire, d’équipement et d’énergie.
 2
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie désigne les zones de desserte pour chacun des niveaux de réseau 3,
-5 et 7.
+Le service compétent de la Direction de l'économie, de l'énergie et de l'environnement désigne les zones de desserte pour chacun des niveaux de réseau
+3, 5 et 7. *
 3
 
 Il attribue par voie de décision une nouvelle zone de desserte au gestionnaire
-de réseau qui est le mieux placé pour garantir la sécurité de
-l’approvisionnement ainsi que la rentabilité de l’équipement et la rentabilité de
-l’exploitation du réseau.
+de réseau qui est le mieux placé pour garantir la sécurité de l’approvisionnement ainsi que la rentabilité de l’équipement et la rentabilité de l’exploitation du
+réseau.
+Art. 28
+Mandats de prestations visés à l’article 5, alinéa 1 LApEl
+1
+Le service compétent de la Direction de l'économie, de l'énergie et de l'environnement peut attribuer des mandats de prestations aux gestionnaires de réseau, pour *
+a
+b*
 
-1)
+renforcer l’approvisionnement de base;
+garantir la sécurité de l’approvisionnement dans la zone de desserte, notamment pour maîtriser les situations extraordinaires, ou
+c
+améliorer l’efficacité énergétique.
+2
+Lors de l’attribution de mandats de prestations, les distorsions concurrentielles entre les gestionnaires de réseau doivent être évitées.
+Art. 29
+Changement des circonstances
+1
+Si les circonstances changent, le service compétent de la Direction de l'économie, de l'énergie et de l'environnement adapte les zones de desserte, la décision d’attribution et les mandats de prestations. *
+Art. 30
+Obligation de raccordement dans la zone de desserte
+1
+Les gestionnaires de réseau sont tenus, dans leur zone de desserte, de raccorder au réseau de distribution d’électricité
+a
+b
 
-RSB 711.0
+tous les consommateurs finaux se trouvant en zone à bâtir;
+tous les bâtiments et tous les sites bâtis habités à l’année situés en dehors de la zone à bâtir;
 
 11
 
 741.1
 
-Art. 28
-Mandats de prestations visés à l’article 5, alinéa 1 LApEl
-1
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie peut attribuer des mandats de prestations aux gestionnaires de
-réseau, pour
-a
-b
-
-renforcer l’approvisionnement de base;
-garantir la sécurité de l’approvisionnement dans la zone de desserte,
-notamment pour maîtriser les situations extraordinaires, ou
 c
-améliorer l’efficacité énergétique.
-2
-Lors de l’attribution de mandats de prestations, les distorsions
-concurrentielles entre les gestionnaires de réseau doivent être évitées.
-Art. 29
-Changement des circonstances
-1
-Si les circonstances changent, le service compétent de la Direction des
-travaux publics, des transports et de l’énergie adapte les zones de desserte, la
-décision d’attribution et les mandats de prestations.
-Art. 30
-Obligation de raccordement dans la zone de desserte
-1
-Les gestionnaires de réseau sont tenus, dans leur zone de desserte, de
-raccorder au réseau de distribution d’électricité
-a
-b
 
-tous les consommateurs finaux se trouvant en zone à bâtir;
-tous les bâtiments et tous les sites bâtis habités à l’année situés en
-dehors de la zone à bâtir;
-c
 tous les bâtiments et toutes les installations hors de la zone à bâtir qui
-sont conformes à l’affectation de la zone ou dont l’implantation est
-imposée par leur destination;
+sont conformes à l’affectation de la zone ou dont l’implantation est imposée par leur destination;
 d
-toutes les installations hors de la zone à bâtir qui requièrent un
-raccordement électrique pour des raisons de sécurité, et
+toutes les installations hors de la zone à bâtir qui requièrent un raccordement électrique pour des raisons de sécurité, et
 e
 tous les producteurs d’électricité.
 2
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie peut, sur requête, obliger un gestionnaire de réseau à raccorder au
+Le service compétent de la Direction de l'économie, de l'énergie et de l'environnement peut, sur requête, obliger un gestionnaire de réseau à raccorder au
 réseau électrique des consommateurs finaux situés hors de la zone à bâtir et
-ne bénéficiant pas de l’obligation de raccordement au sens de l’alinéa 1, si
-l’auto-approvisionnement n’est pas possible techniquement ou pas supportable
-économiquement.
-
-741.1
-
-12
-
+ne bénéficiant pas de l’obligation de raccordement au sens de l’alinéa 1, si l’auto-approvisionnement n’est pas possible techniquement ou pas supportable
+économiquement. *
 Art. 31
 Obligation de raccordement hors de la zone de desserte
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l’énergie peut, sur requête et si les circonstances sont particulières, obliger un
-gestionnaire de réseau à raccorder à son réseau des consommateurs finaux et
-des producteurs d’électricité d’une autre zone de desserte.
+Le service compétent de la Direction de l'économie, de l'énergie et de l'environnement peut, sur requête et si les circonstances sont particulières, obliger
+un gestionnaire de réseau à raccorder à son réseau des consommateurs finaux et des producteurs d’électricité d’une autre zone de desserte. *
 2
 
 L’obligation de raccordement incombant au gestionnaire de réseau de l’autre
@@ -610,20 +527,14 @@ Les coûts du raccordement au réseau de distribution d’électricité existant
 en principe à la charge du consommateur final ou de la consommatrice finale.
 2
 
-S’agissant des coûts de raccordement incombant aux
-d’électricité, la législation fédérale sur l’énergie est applicable.
-
-producteurs
-
+S’agissant des coûts de raccordement incombant aux producteurs d’électricité, la législation fédérale sur l’énergie est applicable.
 Art. 33
 
 Mesures visant à réduire les différences disproportionnées entre
 les tarifs d’utilisation du réseau
 1
-Le Conseil-exécutif prend les mesures nécessaires pour réduire les
-différences disproportionnées entre les tarifs d’utilisation du réseau visées à
-l’article 14, alinéa 4, 1re phrase LApEl. Il consulte au préalable les milieux
-concernés.
+Le Conseil-exécutif prend les mesures nécessaires pour réduire les différences disproportionnées entre les tarifs d’utilisation du réseau visées à l’article
+14, alinéa 4, 1re phrase LApEl. Il consulte au préalable les milieux concernés.
 
 4 Utilisation de l’énergie
 4.1 Dispositions générales
@@ -631,28 +542,24 @@ Art. 34
 Principes
 1
 L’énergie doit être utilisée de manière économe et efficace.
+
+741.1
+
+12
+
 2
 
 Les énergies renouvelables et les rejets de chaleur doivent être exploités
 dans la mesure du possible.
 3
 
-Les bâtiments et les installations doivent être construits, exploités et
-entretenus de manière que les pertes d’énergie soient aussi faibles que
-possible.
+Les bâtiments et les installations doivent être construits, exploités et entretenus de manière que les pertes d’énergie soient aussi faibles que possible.
 Art. 35
 
-Fixation des exigences minimales détaillées en matière
-d’utilisation de l’énergie
+Fixation des exigences minimales détaillées en matière d’utilisation de l’énergie
 1
 Le Conseil-exécutif fixe par voie d’ordonnance, dans le cadre des dispositions
-suivantes, les exigences minimales détaillées en matière d’utilisation de
-l’énergie pour les bâtiments et installations existants et à construire.
-
-13
-
-741.1
-
+suivantes, les exigences minimales détaillées en matière d’utilisation de l’énergie pour les bâtiments et installations existants et à construire.
 2
 
 Il prend en compte le principe selon lequel les mesures visant les économies
@@ -663,13 +570,10 @@ des connaissances techniques et il harmonise ses exigences avec celles des
 autres cantons.
 3
 
-Il peut prévoir des facilitations ou l’exemption du respect des exigences
-minimales pour les projets qui sont mineurs au niveau de l’utilisation de
-l’énergie.
+Il peut prévoir des facilitations ou l’exemption du respect des exigences minimales pour les projets qui sont mineurs au niveau de l’utilisation de l’énergie.
 Art. 36
 1
-Des dérogations aux dispositions sur l’utilisation de l’énergie peuvent être
-accordées si les conditions de dérogation de la loi du 9 juin 1985 sur les
+Des dérogations aux dispositions sur l’utilisation de l’énergie peuvent être accordées si les conditions de dérogation de la loi du 9 juin 1985 sur les
 constructions (LC)1) sont remplies.
 2
 
@@ -678,43 +582,38 @@ L’article 38 est réservé.
 4.2 Obligation d’adaptation
 Art. 37
 
-Obligation d’adaptation pour les bâtiments et installations
-existants
+Obligation d’adaptation pour les bâtiments et installations existants
 1
-Sauf disposition contraire figurant ci-après, les bâtiments ou les parties de
-bâtiments qui ne répondent pas aux exigences minimales valables
-respectivement pour les bâtiments existants et pour les parties de bâtiments
-existantes, doivent être adaptés à ces exigences au plus tard en cas de
-transformation ou de réaffectation influençant l’utilisation de l’énergie.
+Sauf disposition contraire figurant ci-après, les bâtiments ou les parties de bâtiments qui ne répondent pas aux exigences minimales valables respectivement pour les bâtiments existants et pour les parties de bâtiments existantes,
+doivent être adaptés à ces exigences au plus tard en cas de transformation ou
+de réaffectation influençant l’utilisation de l’énergie.
+
+1)
+
+RSB 721.0
+
+13
+
+741.1
+
 2
 
-Sauf disposition contraire figurant ci-après, les installations techniques du
-bâtiment doivent être adaptées lorsqu’elles sont renouvelées, transformées ou
+Sauf disposition contraire figurant ci-après, les installations techniques du bâtiment doivent être adaptées lorsqu’elles sont renouvelées, transformées ou
 modifiées.
 Art. 38
 Dérogations pour les monuments historiques
 1
 Pour les monuments historiques, des dérogations à l’obligation d’adaptation
 au sens de l’article 37 peuvent être accordées pour des motifs de protection
-des monuments historiques, dans la mesure où l’objectif de protection le
-requiert et que l’intérêt public à la protection du bâtiment concerné prévale sur
+des monuments historiques, dans la mesure où l’objectif de protection le requiert et que l’intérêt public à la protection du bâtiment concerné prévale sur
 l’intérêt public à son adaptation.
-
-1)
-
-RSB 721.0
-
-741.1
-
-14
 
 4.3 Exigences minimales
 Art. 39
 Exigences portant sur l’enveloppe du bâtiment
 1
-Dans le cas des bâtiments chauffés, ventilés, refroidis ou humidifiés,
-l’enveloppe du bâtiment doit être aménagée de manière que les pertes
-d’énergie soient aussi faibles que possible.
+Dans le cas des bâtiments chauffés, ventilés, refroidis ou humidifiés, l’enveloppe du bâtiment doit être aménagée de manière que les pertes d’énergie
+soient aussi faibles que possible.
 Art. 40
 
 Exigences posées aux installations techniques des bâtiments
@@ -732,48 +631,40 @@ Sont interdits
 l’installation de nouveaux chauffages électriques fixes à résistances pour
 le chauffage des bâtiments,
 le remplacement, par des chauffages électriques fixes à résistances, des
-chauffages électriques fixes à résistances dotés d’un système de
-distribution de chaleur par eau.
+chauffages électriques fixes à résistances dotés d’un système de distribution de chaleur par eau.
 
 Art. 41
 
-2. Installations de ventilation, de refroidissement et de
-climatisation
+2. Installations de ventilation, de refroidissement et de climatisation
 1
 Pour les installations de ventilation, de refroidissement et de climatisation, il
-faut dans la mesure du possible utiliser des énergies renouvelables ou des
-rejets de chaleur.
+faut dans la mesure du possible utiliser des énergies renouvelables ou des re jets de chaleur.
 2
 
-Le Conseil-exécutif peut fixer les besoins en énergie admissibles pour les
-installations de ventilation, de refroidissement et de climatisation.
+Le Conseil-exécutif peut fixer les besoins en énergie admissibles pour les installations de ventilation, de refroidissement et de climatisation.
+
+741.1
+
+14
+
 Art. 42
 
-Besoins en chaleur, part maximale des énergies non
-renouvelables
+Besoins en chaleur, part maximale des énergies non renouvelables
 1
 Le Conseil-exécutif peut fixer les besoins en chaleur admissibles pour le
 chauffage et la production d’eau chaude pour les nouveaux bâtiments et pour
 l’agrandissement de bâtiments existants.
 2
 
-S’agissant des bâtiments nouveaux ou agrandis, 80 pour cent au plus des
-besoins en chaleur admissibles peuvent être couverts par de l’énergie non
-renouvelable.
+S’agissant des bâtiments nouveaux ou agrandis, 80 pour cent au plus des besoins en chaleur admissibles peuvent être couverts par de l’énergie non renouvelable.
 3
 
 Le Conseil-exécutif peut réduire cette part maximale en concertation avec les
 autres cantons.
-
-15
-
-741.1
-
 Art. 43
 Décompte individuel des frais de chauffage et d’eau chaude
 1
-Les nouveaux bâtiments et groupes de nouveaux bâtiments dotés d’un
-approvisionnement en chaleur centralisé pour cinq unités d’occupation ou plus
+Les nouveaux bâtiments et groupes de nouveaux bâtiments dotés d’un approvisionnement en chaleur centralisé pour cinq unités d’occupation ou plus
 doivent être équipés des appareils nécessaires au relevé de la consommation
 individuelle de chaleur pour le chauffage et l’eau chaude.
 2
@@ -784,35 +675,32 @@ lors de la rénovation complète du système de chauffage ou d’eau chaude.
 3
 
 Si les appareils nécessaires au relevé de la consommation individuelle de
-chaleur sont installés, une part prépondérante des frais de chauffage et de
-production d’eau chaude doit être répartie entre les consommateurs et les
+chaleur sont installés, une part prépondérante des frais de chauffage et de production d’eau chaude doit être répartie entre les consommateurs et les
 consommatrices en fonction de la consommation individuelle.
 Art. 44
 Couplage chaleur-force et utilisation des rejets de chaleur
 1
-Les nouvelles installations de production de chaleur fonctionnant aux
-énergies fossiles doivent en principe être aménagées en installations de
-couplage chaleur-force. Le Conseil-exécutif fixe la limite de puissance
-thermique en dessous de laquelle les installations de production de chaleur ne
-tombent pas sous le coup de cette disposition.
+Les nouvelles installations de production de chaleur fonctionnant aux énergies fossiles doivent en principe être aménagées en installations de couplage
+chaleur-force. Le Conseil-exécutif fixe la limite de puissance thermique en dessous de laquelle les installations de production de chaleur ne tombent pas sous
+le coup de cette disposition.
 2
 
-Les installations produisant des rejets de chaleur utilisables doivent être
-dotées d’équipements permettant leur exploitation, en particulier leur
-récupération.
+Les installations produisant des rejets de chaleur utilisables doivent être dotées d’équipements permettant leur exploitation, en particulier leur récupération.
+
+15
+
+741.1
+
 Art. 45
 
-Utilisation de chaleur dans les installations de production
-d’électricité
+Utilisation de chaleur dans les installations de production d’électricité
 1. Installations fonctionnant aux combustibles fossiles
 1
 La construction et la modification d’installations de production d’électricité
-fonctionnant aux combustibles fossiles et affichant une puissance thermique
-inférieure à dix mégawatts ne sont admissibles que si la chaleur générée par
-leur exploitation est utilisée entièrement et dans les règles de l’art. Pour les
-installations affichant une puissance thermique supérieure ou égale à dix
-mégawatts, la chaleur générée par leur exploitation doit être utilisée dans la
-mesure du possible et dans les règles de l’art.
+fonctionnant aux combustibles fossiles et affichant une puissance thermique inférieure à dix mégawatts ne sont admissibles que si la chaleur générée par leur
+exploitation est utilisée entièrement et dans les règles de l’art. Pour les installations affichant une puissance thermique supérieure ou égale à dix mégawatts,
+la chaleur générée par leur exploitation doit être utilisée dans la mesure du
+possible et dans les règles de l’art.
 2
 
 Font exception les installations non reliées au réseau général de distribution
@@ -821,52 +709,44 @@ d’électricité.
 
 Au surplus, les dispositions de la LEne sont applicables.
 
-741.1
-
-16
-
 Art. 46
 
-2. Installations fonctionnant aux combustibles gazeux
-renouvelables
+2. Installations fonctionnant aux combustibles gazeux renouvelables
 1
 La construction d’installations de production d’électricité fonctionnant aux
 combustibles gazeux renouvelables n’est admissible que si la chaleur générée
 par leur exploitation est utilisée en grande partie et dans les règles de l’art.
 2
 
-Cette exigence n’est pas applicable si des déchets verts agricoles sont
-principalement valorisés, qu’il n’y ait pas de raccordement au réseau général
-de distribution de gaz et qu’un tel raccordement ne puisse pas être réalisé à un
-coût proportionnellement raisonnable.
+Cette exigence n’est pas applicable si des déchets verts agricoles sont principalement valorisés, qu’il n’y ait pas de raccordement au réseau général de distribution de gaz et qu’un tel raccordement ne puisse pas être réalisé à un coût
+proportionnellement raisonnable.
 Art. 47
 
-3. Installations fonctionnant aux combustibles renouvelables
-solides ou liquides
+3. Installations fonctionnant aux combustibles renouvelables solides ou liquides
 1
 La construction d’installations de production d’électricité fonctionnant aux
-combustibles renouvelables solides ou liquides n’est admissible que si la
-chaleur générée par leur exploitation est utilisée en grande partie et dans les
+combustibles renouvelables solides ou liquides n’est admissible que si la chaleur générée par leur exploitation est utilisée en grande partie et dans les
 règles de l’art.
 Art. 48
 Chauffages à l’extérieur
 1
 Les chauffages à l’extérieur doivent être exploités exclusivement avec des
 énergies renouvelables ou des rejets de chaleur non utilisables autrement.
+
+741.1
 2
 
 a
 b
 c
 
+16
+
 Des exceptions à l’alinéa 1 sont admissibles si
 la sécurité des personnes, des animaux ou des choses, ou la protection
-d’équipements techniques exigent l’exploitation d’un chauffage à
-l’extérieur, que
-des mesures de construction et des mesures d’exploitation soient
-impossibles ou disproportionnées, et que
-le chauffage à l’extérieur soit équipé d’un réglage dépendant de la
-température et de l’humidité.
+d’équipements techniques exigent l’exploitation d’un chauffage à l’extérieur, que
+des mesures de construction et des mesures d’exploitation soient impossibles ou disproportionnées, et que
+le chauffage à l’extérieur soit équipé d’un réglage dépendant de la température et de l’humidité.
 
 Art. 49
 Piscines chauffées en plein air
@@ -878,11 +758,6 @@ d’énergies renouvelables ou de rejets de chaleur non utilisables autrement.
 Les pompes à chaleur électriques peuvent être utilisées pour le chauffage des
 piscines en plein air si la surface de l’eau peut être couverte afin d’éviter les
 pertes de chaleur.
-
-17
-
-741.1
-
 Art. 50
 Bâtiments occupés seulement par intermittence
 1
@@ -893,26 +768,27 @@ distance.
 Art. 51
 Eclairage
 1
-L’exploitation des éclairages doit être efficace énergétiquement et
-respectueuse de l’environnement. La puissance et la durée de l’éclairage
-doivent être réduites au niveau nécessaire pour la sécurité et au niveau exigé
-pour son usage spécifique.
+L’exploitation des éclairages doit être efficace énergétiquement et respectueuse de l’environnement. La puissance et la durée de l’éclairage doivent être
+réduites au niveau nécessaire pour la sécurité et au niveau exigé pour son
+usage spécifique.
 2
 
 Le Conseil-exécutif peut fixer les besoins en électricité admissibles pour
 l’éclairage des bâtiments qui ne sont pas des bâtiments d’habitation.
 3
 
-Les éclairages qui diffusent de la lumière vers le ciel ou qui illuminent le
-paysage sont interdits. Pour de justes motifs, la commune peut autoriser des
-dérogations limitées dans le temps. Les installations en place conformes à
-l’ancien droit peuvent être rénovées ou déplacées si l’exploitant ou l’exploitante
-prouve que leur consommation diminuera.
+Les éclairages qui diffusent de la lumière vers le ciel ou qui illuminent le paysage sont interdits. Pour de justes motifs, la commune peut autoriser des dérogations limitées dans le temps. Les installations en place conformes à l’ancien
+droit peuvent être rénovées ou déplacées si l’exploitant ou l’exploitante prouve
+que leur consommation diminuera.
 4
 
 L’interdiction selon l’alinéa 3 ne concerne pas les éclairages bien ciblés sur
 des objets particuliers, tels que des monuments historiques, des pistes de ski,
 etc.
+
+17
+
+741.1
 
 4.4 Augmentation des exigences
 Art. 52
@@ -934,44 +810,36 @@ coûts de construction lors de la réalisation ou de la rénovation complète d�
 bâtiment, les exigences minimales en matière d’utilisation de l’énergie sont
 augmentées.
 
-741.1
-
-18
-
 4.5 Gros consommateurs
 Art. 53
 Principe
 1
-La Direction des travaux publics, des transports et de l’énergie peut obliger
-les gros consommateurs à analyser leur consommation d’énergie et à prendre
-les mesures pouvant raisonnablement être exigées d’optimisation de la
-consommation ainsi que de réduction des nuisances à l’environnement et de
-réduction des émissions de gaz à effet de serre.
+La Direction de l'économie, de l'énergie et de l'environnement peut obliger les
+gros consommateurs à analyser leur consommation d’énergie et à prendre les
+mesures pouvant raisonnablement être exigées d’optimisation de la consommation ainsi que de réduction des nuisances à l’environnement et de réduction
+des émissions de gaz à effet de serre. *
 2
 
 Les mesures peuvent raisonnablement être exigées si elles correspondent au
 niveau des connaissances techniques, qu’elles sont rentables sur la durée
-d’utilisation de l’investissement et qu’elles n’entraînent pas d’inconvénients
-majeurs au niveau de l’exploitation.
+d’utilisation de l’investissement et qu’elles n’entraînent pas d’inconvénients majeurs au niveau de l’exploitation. *
 Art. 54
 Réglementation contractuelle
 1
-L’article 53, alinéa 1 n’est pas applicable aux gros consommateurs qui
-s’engagent individuellement ou collectivement, en passant un contrat avec la
-Direction des travaux publics, des transports et de l’énergie, à respecter les
-objectifs en matière d’évolution de la consommation d’énergie fixés par le
-Conseil-exécutif.
+L’article 53, alinéa 1 n’est pas applicable aux gros consommateurs qui s’engagent individuellement ou collectivement, en passant un contrat avec la Direction de l'économie, de l'énergie et de l'environnement, à respecter les objectifs
+en matière d’évolution de la consommation d’énergie fixés par le Conseil-exécutif. *
 2
 
-En outre, le Conseil-exécutif peut dispenser de l’obligation de respecter
-certaines exigences minimales en matière d’énergie (art. 39 ss) les gros
-consommateurs qui s’engagent au sens de l’alinéa 1 à respecter les objectifs
-fixés.
+En outre, le Conseil-exécutif peut dispenser de l’obligation de respecter certaines exigences minimales en matière d’énergie (art. 39 ss) les gros consommateurs qui s’engagent au sens de l’alinéa 1 à respecter les objectifs fixés. *
+
+741.1
+
+18
+
 3
 
-Les contrats en matière de réduction de la consommation d’énergie ou de
-réduction des émissions de CO2 que les gros consommateurs concluent avec
-la Confédération sont assimilés aux contrats au sens de l’alinéa 1.
+Les contrats en matière de réduction de la consommation d’énergie ou de réduction des émissions de CO2 que les gros consommateurs concluent avec la
+Confédération sont assimilés aux contrats au sens de l’alinéa 1. *
 
 5 Encouragement
 Art. 55
@@ -983,17 +851,7 @@ l’environnement.
 Art. 56
 Information, conseil
 1
-Le canton encourage et soutient l’information, la
-perfectionnement ainsi que le conseil en matière énergétique.
-
-formation,
-
-le
-
-19
-
-741.1
-
+Le canton encourage et soutient l’information, la formation, le perfectionnement ainsi que le conseil en matière énergétique.
 2
 
 Les régions d’aménagement ou les conférences régionales gèrent des
@@ -1001,18 +859,15 @@ centres de conseil en matière d’énergie indépendants (centres de conseil en
 énergie).
 3
 
-Le canton alloue des indemnités aux régions d’aménagement ou aux
-conférences régionales pour les frais des conseils en matière énergétique
-lorsque les exigences de qualité du Conseil-exécutif, fixées par voie
-d'ordonnance, sont remplies. Les indemnités sont allouées sous forme de
-subventions forfaitaires de 0.80 à 1.50 francs par habitant de la région
-concernée.
+Le canton alloue des indemnités aux régions d’aménagement ou aux conférences régionales pour les frais des conseils en matière énergétique lorsque
+les exigences de qualité du Conseil-exécutif, fixées par voie d'ordonnance,
+sont remplies. Les indemnités sont allouées sous forme de subventions forfaitaires de 0.80 à 1.50 francs par habitant de la région concernée.
 Art. 57
 Planification en matière d’énergie, contrats de prestations
 1
 Dans la mesure où la présente loi prescrit l’édiction d’un plan directeur de
-l’énergie, le canton fournit aux assujettis à cette obligation une indemnité de 50
-pour cent des coûts imputables.
+l'énergie, le canton fournit aux assujettis à cette obligation une indemnité de 50
+pour cent des coûts imputables. *
 2
 
 a
@@ -1024,30 +879,25 @@ des coûts imputables pour l’élaboration de plans directeurs de l’énergie
 d’autres coûts imputables découlant de contrats de prestations au sens
 de l’article 8, alinéa 2.
 
+19
+
+741.1
+
 Art. 58
 Utilisation de l’énergie
 1
 Le canton peut allouer des aides financières couvrant
 a
 
-au maximum 50 pour cent des coûts imputables pour les examens
-préalables portant sur la réalisation d’installations de production d’énergie
-ou sur la réalisation de réseaux de distribution d’énergies renouvelables
-ou de rejets de chaleur;
+au maximum 50 pour cent des coûts imputables pour les examens préalables portant sur la réalisation d’installations de production d’énergie ou
+sur la réalisation de réseaux de distribution d’énergies renouvelables ou
+de rejets de chaleur;
 b
 au maximum 35 pour cent des coûts d’investissements pour la réalisation
-ou le remplacement d’installations destinées à produire, distribuer ou
-utiliser des énergies renouvelables ou des rejets de chaleur, ou pour
-l’amélioration de l’efficacité énergétique.
+ou le remplacement d’installations destinées à produire, distribuer ou utiliser des énergies renouvelables ou des rejets de chaleur, ou pour l’amélioration de l’efficacité énergétique.
 2
 Il peut allouer des aides financières s'élevant au maximum à 250 francs par
-mètre carré de surface de référence énergétique pour les bâtiments
-particulièrement efficaces sur le plan énergétique.
-
-741.1
-
-20
-
+mètre carré de surface de référence énergétique pour les bâtiments particuliè rement efficaces sur le plan énergétique.
 Art. 59
 
 Adaptation des bâtiments ainsi que démolition et construction d’un
@@ -1059,8 +909,7 @@ certificat énergétique cantonal des bâtiments.
 2
 
 La subvention au sens de l’alinéa 1 se chiffre entre 5000 et 250 000 francs
-par bâtiment. Dans cette fourchette, sont déterminants pour la fixation du
-montant
+par bâtiment. Dans cette fourchette, sont déterminants pour la fixation du montant
 a
 b
 c
@@ -1077,13 +926,17 @@ plus petite.
 Art. 60
 Coopératives de cautionnement
 1
-Le canton peut allouer des aides financières aux coopératives de
-cautionnement qui se portent garantes de prêts hypothécaires servant à
-l’adaptation de bâtiments sur le plan énergétique.
+Le canton peut allouer des aides financières aux coopératives de cautionnement qui se portent garantes de prêts hypothécaires servant à l’adaptation de
+bâtiments sur le plan énergétique.
 2
 
 Les aides financières peuvent être allouées pour la couverture des pertes sur
 cautionnement et pour les frais administratifs.
+
+741.1
+
+20
+
 3
 
 Les pertes sur cautionnement ne sont couvertes que jusqu’à un montant de
@@ -1097,22 +950,14 @@ de rang postérieur d’un montant maximal de 15 millions de francs.
 Art. 61
 Dispositions d’exécution
 1
-Le Conseil-exécutif édicte les dispositions requises pour l’exécution de la
-présente loi, en particulier celles concernant
+Le Conseil-exécutif édicte les dispositions requises pour l’exécution de la présente loi, en particulier celles concernant
 a
 
 les exigences posées aux plans directeurs de l’énergie des communes et
 des régions;
-
-21
-
-741.1
-
 b
-
 la détermination et l’attribution des zones de desserte, les mandats de
-prestations des gestionnaires de réseau ainsi que l’obligation de
-raccordement;
+prestations des gestionnaires de réseau ainsi que l’obligation de raccordement;
 c
 les exigences minimales en matière d’utilisation de l’énergie;
 d
@@ -1124,51 +969,44 @@ f
 les subventions cantonales visées au chapitre 5.
 2
 Dès qu’un traité intercantonal introduit le certificat énergétique cantonal des
-bâtiments ainsi que les exigences en matière de respect des classes
-d’efficacité, le Conseil-exécutif peut fixer par voie d’ordonnance que les
-bâtiments doivent respecter une certaine classe d’efficacité du certificat
-énergétique cantonal des bâtiments au lieu des exigences minimales en
-matière d’utilisation de l’énergie.
+bâtiments ainsi que les exigences en matière de respect des classes d’efficacité, le Conseil-exécutif peut fixer par voie d’ordonnance que les bâtiments
+doivent respecter une certaine classe d’efficacité du certificat énergétique cantonal des bâtiments au lieu des exigences minimales en matière d’utilisation de
+l’énergie.
 Art. 62
 
-Contrôle du respect des exigences minimales en matière
-d’utilisation de l’énergie
+Contrôle du respect des exigences minimales en matière d’utilisation de l’énergie
 1. Dans la procédure d’octroi du permis de construire
 1
 L’observation des exigences minimales en matière d’utilisation de l’énergie
 est contrôlée dans le cadre de la procédure d’octroi du permis de construire.
-Les autorités d’octroi du permis de construire qui ne disposent pas de
-personnel spécialisé en la matière font appel à des professionnels ou des
-professionnelles avérés du domaine de l’énergie.
+Les autorités d’octroi du permis de construire qui ne disposent pas de person nel spécialisé en la matière font appel à des professionnels ou des professionnelles avérés du domaine de l’énergie.
 2
 
 Pour les projets faisant l’objet d’une étude d’impact sur l’environnement au
-sens de la LPE, le rapport d’impact sur l’environnement doit établir que les
-exigences minimales sont respectées.
+sens de la LPE, le rapport d’impact sur l’environnement doit établir que les exigences minimales sont respectées.
+
+21
+
+741.1
+
 3
 
-Il incombe au service compétent de la Direction des travaux publics, des
-transports et de l’énergie d’accorder les dérogations au sens des articles 36,
-38 et 48. S’agissant des demandes de dérogation au sens de l’article 38, il
-consulte le Service cantonal des monuments historiques.
+Il incombe au service compétent de la Direction de l'économie, de l'énergie et
+de l'environnement d’accorder les dérogations au sens des articles 36, 38 et
+48. S’agissant des demandes de dérogation au sens de l’article 38, il consulte
+le Service cantonal des monuments historiques. *
 Art. 63
 2. Projets non soumis à l’octroi du permis de construire
 1
 Le maître d’ouvrage doit veiller lui-même au respect des exigences minimales
 en matière d’utilisation de l’énergie lors de l’exécution d’un projet non soumis à
 l’octroi du permis de construire.
-
-741.1
-
-22
-
 Art. 64
 
 Application des exigences minimales en matière d’utilisation de
 l’énergie
 1
-Il incombe aux communes de faire respecter les exigences minimales en
-matière d’utilisation de l’énergie lors de la construction, de la modification ou du
+Il incombe aux communes de faire respecter les exigences minimales en matière d’utilisation de l’énergie lors de la construction, de la modification ou du
 changement d’affectation de bâtiments et d’installations. La procédure est régie
 par les prescriptions de la législation sur les constructions concernant la police
 des constructions.
@@ -1180,63 +1018,51 @@ afin de faire respecter les exigences minimales. Si nécessaire, elles ordonnent
 le rétablissement de l’état conforme au droit.
 3
 
-Les autorités de la police des constructions qui ne disposent pas de
-personnel spécialisé en la matière font appel à des professionnels ou des
-professionnelles avérés du domaine de l’énergie pour contrôler les travaux et
-pour éventuellement ordonner des mesures de rétablissement.
+Les autorités de la police des constructions qui ne disposent pas de personnel spécialisé en la matière font appel à des professionnels ou des professionnelles avérés du domaine de l’énergie pour contrôler les travaux et pour éven tuellement ordonner des mesures de rétablissement.
 Art. 65
 Soutien et surveillance
 1
-La Direction des travaux publics, des transports et de l’énergie soutient les
-autorités d’octroi du permis de construire et celles de la police des
-constructions dans l’exécution de la présente loi.
+La Direction de l'économie, de l'énergie et de l'environnement soutient les autorités d’octroi du permis de construire et celles de la police des constructions
+dans l’exécution de la présente loi. *
 2
 
-Si les autorités d’octroi du permis de construire ou de la police des
-constructions négligent leurs obligations en matière d’exécution de la présente
-loi, en dépit d’un avertissement, et que des intérêts publics s’en trouvent
-menacés, le service compétent de la Direction des travaux publics, des
-transports et de l’énergie peut ordonner les mesures nécessaires à leur place.
+Si les autorités d’octroi du permis de construire ou de la police des construc tions négligent leurs obligations en matière d’exécution de la présente loi, en
+dépit d’un avertissement, et que des intérêts publics s’en trouvent menacés, le
+service compétent de la Direction de l'économie, de l'énergie et de l'environnement peut ordonner les mesures nécessaires à leur place. *
+
+741.1
+
+22
+
 Art. 66
 
 Compétences des autorités de la police des constructions et des
 autorités de surveillance
 1
-Les autorités de la police des constructions et le service compétent de la
-Direction des travaux publics, des transports et de l’énergie sont habilités à
-exiger des maîtres d’ouvrage, des propriétaires, des locataires ou des fermiers
-ou fermières de bâtiments, d’installations et d’équipements toutes les données
-et tous les documents requis pour remplir leurs tâches; ils peuvent pénétrer
-dans les immeubles et examiner les bâtiments, les installations et les
-équipements à contrôler.
+Les autorités de la police des constructions et le service compétent de la Direction de l'économie, de l'énergie et de l'environnement sont habilités à exiger
+des maîtres d’ouvrage, des propriétaires, des locataires ou des fermiers ou fermières de bâtiments, d’installations et d’équipements toutes les données et
+tous les documents requis pour remplir leurs tâches; ils peuvent pénétrer dans
+les immeubles et examiner les bâtiments, les installations et les équipements à
+contrôler. *
 2
 
-Les personnes mentionnées à l’alinéa 1 sont tenues de collaborer aux
-travaux de contrôle et de les faciliter dans la mesure où cela peut
-raisonnablement être exigé d’elles.
-
-23
-
-741.1
-
+Les personnes mentionnées à l’alinéa 1 sont tenues de collaborer aux travaux de contrôle et de les faciliter dans la mesure où cela peut raisonnablement être exigé d’elles.
 Art. 67
 
-Exécution des mandats de prestations et de l’obligation de
-raccordement
+Exécution des mandats de prestations et de l’obligation de raccordement
 1
 Si un gestionnaire de réseau ne remplit pas ses mandats de prestations au
 sens de l’article 28 ou ses obligations de raccordement au sens de l’article 30,
-le service compétent de la Direction des travaux publics, des transports et de
-l’énergie lui fixe un délai approprié pour s’exécuter. Si nécessaire, ledit service
-procède à l’exécution par substitution.
+le service compétent de la Direction de l'économie, de l'énergie et de l'environnement lui fixe un délai approprié pour s’exécuter. Si nécessaire, ledit service
+procède à l’exécution par substitution. *
 2
 
 Si l’approvisionnement de base ou la sécurité de l’approvisionnement dans
-une zone de desserte est menacée, le service compétent de la Direction des
-travaux publics, des transports et de l’énergie peut retirer l’exploitation de la
+une zone de desserte est menacée, le service compétent de la Direction de
+l'économie, de l'énergie et de l'environnement peut retirer l’exploitation de la
 zone de desserte concernée au gestionnaire de réseau et l’attribuer à un autre
 gestionnaire de réseau après avoir consulté le propriétaire du réseau et la
-commune.
+commune. *
 Art. 68
 Dispositions pénales
 1
@@ -1245,36 +1071,28 @@ concernant les constructions et les équipements indiquées aux articles 39 à 5
 aux dispositions d’exécution s’y rapportant ou aux décisions fondées sur ces
 prescriptions, sont passibles des sanctions prévues par les articles 50 à 52 de
 la loi sur les constructions.
+
+23
+
+741.1
+
 Art. 69
 Voies de droit
 1
-Les décisions du service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques fondées sur les articles 10 à 17, de
-même que toutes les décisions basées sur la présente loi prononcées dans la
-procédure d’octroi du permis de construire ou dans la procédure de la police
-des constructions, sont attaquables en vertu des prescriptions de la loi sur les
-constructions.
+Les décisions du service compétent de la Direction de l’intérieur et de la justice fondées sur les articles 10 à 17, de même que toutes les décisions basées
+sur la présente loi prononcées dans la procédure d’octroi du permis de
+construire ou dans la procédure de la police des constructions, sont attaquables en vertu des prescriptions de la loi sur les constructions. *
 2
 
-Les décisions du service compétent de la Direction des travaux publics, des
-transports et de l’énergie fondées sur l’article 27, alinéas 1 et 2 peuvent être
-attaquées par voie de recours auprès de la Direction des travaux publics, des
-transports et de l’énergie, dont la décision peut être portée devant le Conseilexécutif. Celui-ci statue en qualité de dernière instance cantonale.
+Les décisions du service compétent de la Direction de l'économie, de l'énergie et de l'environnement fondées sur l’article 27, alinéas 1 et 2 peuvent être
+attaquées par voie de recours auprès de la Direction de l'économie, de l'énergie et de l'environnement, dont la décision peut être portée devant le Conseilexécutif. Celui-ci statue en qualité de dernière instance cantonale. *
 3
 
 Les communes sont habilitées à former recours.
 
 4
 
-Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA)1) s’appliquent.
-1)
-
-RSB 155.21
-
-741.1
-
-24
+Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la ju ridiction administratives (LPJA)1) s’appliquent. *
 
 7 Dispositions transitoires et dispositions finales
 Art. 70
@@ -1287,32 +1105,36 @@ communaux de l’énergie dans les dix ans à compter de l’entrée en vigueur 
 la présente loi.
 2
 
-Si une commune ne respecte pas le délai prévu à l’alinéa 1, le Conseilexécutif peut habiliter le service compétent de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques à procéder à l’exécution
-par substitution. Les décisions de ce service en matière d’exécution par
-substitution peuvent être attaquées par voie de recours auprès de la Direction
-de la justice, des affaires communales et des affaires ecclésiastiques. Celle-ci
-statue en qualité de dernière instance cantonale.
+Si une commune ne respecte pas le délai prévu à l’alinéa 1, le Conseil-exécutif peut habiliter le service compétent de la Direction de l’intérieur et de la justice à procéder à l’exécution par substitution. Les décisions de ce service en
+matière d’exécution par substitution peuvent être attaquées par voie de recours
+auprès de la Direction de l’intérieur et de la justice. Celle-ci statue en qualité de
+dernière instance cantonale. *
 3
 
 Les prescriptions communales obligeant les propriétaires fonciers à raccorder
 leurs bâtiments à un réseau d’approvisionnement en gaz naturel ne sont plus
 applicables dix ans après l’entrée en vigueur de la présente loi.
+
+1)
+
+RSB 155.21
+
+741.1
+
+24
+
 Art. 71
 2. Exigences en matière d’utilisation de l’énergie
 1
-Les exigences minimales visées à la section 4.3 s’appliquent à tous les
-projets soumis à l’octroi du permis de construire pour lesquels une demande
-de permis de construire a été déposée après la date d’entrée en vigueur de la
-présente loi. Elles s’appliquent à tous les projets de construction non soumis à
+Les exigences minimales visées à la section 4.3 s’appliquent à tous les projets soumis à l’octroi du permis de construire pour lesquels une demande de
+permis de construire a été déposée après la date d’entrée en vigueur de la présente loi. Elles s’appliquent à tous les projets de construction non soumis à
 l’octroi du permis de construire, dont l’exécution n’a pas encore débuté à la
 date d’entrée en vigueur de la présente loi.
 Art. 72
 3. Chauffages électriques fixes à résistances existants
 1
-Les chauffages électriques fixes à résistances existants doivent être
-remplacés par des chauffages répondant aux exigences de la présente loi dans
-les 20 ans à compter de son entrée en vigueur.
+Les chauffages électriques fixes à résistances existants doivent être remplacés par des chauffages répondant aux exigences de la présente loi dans les 20
+ans à compter de son entrée en vigueur.
 Art. 73
 Modification d’actes législatifs
 1
@@ -1320,18 +1142,8 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 
-1)
-2)
-
 Loi du 16 mars 1998 sur les communes (LCo)1),
 Loi du 9 juin 1985 sur les constructions (LC)2).
-
-RSB 170.11
-RSB 721.0
-
-25
-
-741.1
 
 Art. 74
 Abrogation d’actes législatifs
@@ -1342,8 +1154,7 @@ Les actes législatifs suivants sont abrogés:
 3.
 
 loi du 14 mai 1981 sur l’énergie (LEn) (RSB 741.1),
-décret du 21 août 1990 sur les principes directeurs de la politique
-énergétique du canton (RSB 741.21),
+décret du 21 août 1990 sur les principes directeurs de la politique énergétique du canton (RSB 741.21),
 décret du 4 février 1987 sur les prestations financières consenties par
 l’Etat pour l’approvisionnement en énergie (DPAE) (RSB 741.61).
 
@@ -1354,12 +1165,21 @@ Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
 Berne, le 17 mars 2010
 
+1)
+2)
+
+RSB 170.11
+RSB 721.0
+
 Au nom du Grand Conseil,
 la présidente: Bornoz Flück
 le chancelier: Nuspliger
 
+25
 ACE n° 1024 du 15 juin 2011:
 entrée en vigueur le 1er janvier 2012
+
+741.1
 
 741.1
 
@@ -1368,10 +1188,67 @@ entrée en vigueur le 1er janvier 2012
 Tableau des modifications par date de décision
 Décision
 15.05.2011
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2012
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -1380,10 +1257,97 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 8 al. 2
+Art. 18 al. 2
+Art. 21 al. 2
+Art. 22 al. 1
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 28 al. 1, b
+Art. 29 al. 1
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 53 al. 1
+Art. 53 al. 2
+Art. 54 al. 1
+Art. 54 al. 2
+Art. 54 al. 3
+Art. 57 al. 1
+Art. 62 al. 3
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 66 al. 1
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 4
+Art. 70 al. 2
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 11-91
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 27
 
@@ -1395,17 +1359,161 @@ Elément
 Décision
 
 Texte législatif
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 8 al. 2
+Art. 18 al. 2
+Art. 21 al. 2
+Art. 22 al. 1
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 28 al. 1, b
+Art. 29 al. 1
+Art. 30 al. 2
+Art. 31 al. 1
+Art. 53 al. 1
+Art. 53 al. 2
+Art. 54 al. 1
+Art. 54 al. 2
+Art. 54 al. 3
+Art. 57 al. 1
+Art. 62 al. 3
+Art. 65 al. 1
+Art. 65 al. 2
+Art. 66 al. 1
+Art. 67 al. 1
+Art. 67 al. 2
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 4
+Art. 70 al. 2
 
 15.05.2011
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2012
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 11-91
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
