@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-18"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3096/show_as_json"
+version: "2021-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3132/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie
 
-vom 12.12.2020 (Stand 18.01.2021)
+vom 12.12.2020 (Stand 01.04.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -86,19 +86,7 @@ als Verordnung:[^2]
 
 # (2) II. Zusätzliche Massnahmen des Kantons
 
-###### Art. 10 Besuche in Betagten- und Pflegeheimen
-
-<sup>1</sup> Besuche in öffentlichen und privaten Betagten- und Pflegeheimen unterliegen folgenden Einschränkungen:
-
-- a) Besucherinnen und Besucher melden ihren Besuch im Voraus bei der Einrichtung an. Die Leitung der Einrichtung kann allgemeine oder individuelle Besuchszeiten festlegen;
-- b) Besucherinnen und Besucher mit Symptomen einer Covid-19-Erkrankung erhalten keinen Einlass;
-- c) Besucherinnen und Besucher geben der Einrichtung ihre Kontaktdaten an;
-- d) die Bewohnerin oder der Bewohner empfängt je Tag höchstens zwei Besucherinnen oder Besucher. Die Leitung der Einrichtung kann Ausnahmen bewilligen.
-
-<sup>2</sup> Besuche finden in allgemein zugänglichen Räumen wie Cafeterien und Foyers statt, in denen das Einhalten der Schutzmassnahmen überwacht werden kann. Die Leitung der Einrichtung kann Besuche im Zimmer einer Bewohnerin oder eines Bewohners allgemein oder im Einzelfall zulassen, wenn:
-
-- a) das Einhalten der Schutzmassnahmen im Zimmer gewährleistet ist und
-- b) es betriebliche Bedingungen oder die individuellen Verhältnisse der Bewohnerin oder des Bewohners erfordern.
+###### Art. 10\* …
 
 ###### Art. 11 Besuche in Spitälern
 
@@ -141,6 +129,7 @@ nGS 2020-107
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-107 | 12.12.2020 | 13.12.2020 |
+| Art. 10 | aufgehoben | 2021-030 | 30.03.2021 | 01.04.2021 |
 | Art. 12 | aufgehoben | 2021-007 | 19.01.2021 | 18.01.2021 |
 | Art. 13 | aufgehoben | --- | 12.12.2020 | 18.01.2021 |
 
@@ -151,6 +140,7 @@ nGS 2020-107
 | 12.12.2020 | 13.12.2020 | Erlass | Grunderlass | 2020-107 |
 | 12.12.2020 | 18.01.2021 | Art. 13 | aufgehoben | --- |
 | 19.01.2021 | 18.01.2021 | Art. 12 | aufgehoben | 2021-007 |
+| 30.03.2021 | 01.04.2021 | Art. 10 | aufgehoben | 2021-030 |
 
 [^1]: SR 818.101.26, nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: Art. 13 in Vollzug ab 13. Dezember 2020 bis 17. Januar 2021, übrige Bestimmungen in Vollzug ab 13. Dezember 2020.
