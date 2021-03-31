@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "123.22"
 title: "Einführungsverordnung zum eidgenössischen Ausweisgesetz"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200142/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 portant introduction de la loi fédérale sur les documents d'identité (OiLDI)
-du 23.12.2009 (état au 01.03.2021)
+du 23.12.2009 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4, alinéa 1, 5, alinéa 1 et 12, alinéa 3 de la loi fédérale du 22 juin
@@ -28,17 +28,17 @@ arrête:
 Art. 1
 Compétence
 1
-Le Service des documents d’identité (SDI) de l’Office de la population et des
-migrations (OPM) remplit en tant qu’autorité d’établissement les tâches concernant les documents d’identité des ressortissants suisses domiciliés dans le
-canton de Berne.
+Le Service des documents d’identité (SDI) de l’Office de la population (OPOP)
+remplit en tant qu’autorité d’établissement les tâches concernant les documents d’identité des ressortissants suisses domiciliés dans le canton de
+Berne. *
 2
 
-L’OPM peut déléguer certaines tâches à un autre de ses services.
+L’OPOP peut déléguer certaines tâches à un autre de ses services. *
 
 Art. 2
 Centres de documents d’identité
 1
-Le SDI gère les centres de documents d’identité mentionnés en annexe.
+Le SDI gère les centres de documents d'identité mentionnés à l'annexe 1. *
 2
 
 Le centre principal est sis à Berne. Il fait office de service responsable à
@@ -64,16 +64,16 @@ Tâches spéciales
 1
 Le SDI gère un service destiné à l’établissement de passeports provisoires au
 centre principal à Berne. Cette tâche peut également être assumée pour des
-ressortissants domiciliés dans un autre canton, si un contrat le prévoit.
+ressortissants domiciliés dans un autre canton, si un contrat le prévoit. *
 2
 
 Le SDI saisit les données biométriques pour les documents de voyage au
 sens de l’article 59 LEtr pour les personnes étrangères domiciliées dans le
-canton de Berne.
+canton de Berne. *
 3
 
 Après l’entrée en vigueur des dispositions fédérales y relatives, le SDI saisit
-également les données biométriques pour les documents d’identité de la population étrangère du canton de Berne établis par des autorités suisses.
+également les données biométriques pour les documents d’identité de la population étrangère du canton de Berne établis par des autorités suisses. *
 Art. 4
 Langues officielles
 1
@@ -117,7 +117,7 @@ Art. 7
 Dérogation à l’obligation de se présenter en personne
 1
 Le SDI peut dispenser la personne requérante de l’obligation de se présenter
-personnellement, conformément à l’article 12, alinéa 4 OLDI.
+personnellement, conformément à l’article 12, alinéa 4 OLDI. *
 2
 
 Si la personne requérante est dispensée de l’obligation de se présenter personnellement, les données personnelles ainsi que les données biométriques
@@ -132,7 +132,7 @@ Enregistrement de l’image du visage
 1
 Seul le SDI procède à l’enregistrement de l’image du visage en tant que photographie pour établir l’ensemble des documents. Les photographies sous
 forme digitale ou papier amenées par les personnes requérantes ne sont pas
-admises.
+admises. *
 Art. 9
 Données personnelles
 1
@@ -143,7 +143,7 @@ la plate-forme des systèmes des registres communaux (O GERES) 1). *
 Art. 10
 Documents requis
 1
-L’OPM peut notamment exiger des personnes requérantes ou de leurs représentants légaux les documents supplémentaires suivants:
+L’OPOP peut notamment exiger des personnes requérantes ou de leurs représentants légaux les documents supplémentaires suivants: *
 a
 b
 c
@@ -182,7 +182,7 @@ digitales.
 Art. 12
 1
 L’annonce de perte de documents d’identité est régie par l’article 23 OLDI.
-Toute perte peut également être annoncée au SDI.
+Toute perte peut également être annoncée au SDI. *
 2
 
 Seule la Police cantonale bernoise (POCA) est compétente pour l’inscription
@@ -201,11 +201,11 @@ Art. 14
 1
 S’agissant de l’établissement d’avis de perte de documents d’identité, les
 émoluments de la POCA sont régis par l’annexe V C, chiffre 5.1.2 de l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
-(ordonnance sur les émoluments; OEmo)1).
+(ordonnance sur les émoluments; OEmo)1). *
 2
 
-L’émolument est partagé entre l’OPM et la POCA à raison de 50 pour cent à
-chacune des deux entités.
+L’émolument est partagé entre l’OPOP et la POCA à raison de 50 pour cent à
+chacune des deux entités. *
 Art. 15 *
 3. Autres cas
 1
@@ -228,7 +228,7 @@ Tous les émoluments et débours doivent être versés sur place lors du dépôt
 de la demande.
 2
 
-Le SDI décide des moyens de paiement admis.
+Le SDI décide des moyens de paiement admis. *
 
 Art. 17
 2. Exception
@@ -240,7 +240,7 @@ facturé.
 5 Heures d’ouverture des centres de documents d’identité
 Art. 18
 1
-Le SDI fixe les heures d’ouverture des centres de documents d’identité.
+Le SDI fixe les heures d’ouverture des centres de documents d’identité. *
 2
 
 Il peut prévoir des heures d’ouverture du lundi au samedi.
@@ -334,11 +334,39 @@ Décision
 23.12.2009
 23.05.2012
 20.01.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.03.2010
 01.08.2012
 01.03.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -349,14 +377,56 @@ Référence ROB
 Texte législatif
 Art. 15
 Art. 9 al. 1
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 7 al. 1
+Art. 8 al. 1
+Art. 10 al. 1
+Art. 12 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 16 al. 2
+Art. 18 al. 1
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
 10-11
 12-45
 21-006
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 123.22
 
@@ -368,17 +438,59 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
+Art. 1 al. 2
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 7 al. 1
+Art. 8 al. 1
 Art. 9 al. 1
+Art. 10 al. 1
+Art. 12 al. 1
+Art. 14 al. 1
+Art. 14 al. 2
 Art. 15
+Art. 16 al. 2
+Art. 18 al. 1
 
 23.12.2009
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 20.01.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 23.05.2012
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.03.2010
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.03.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.08.2012
+01.04.2021
+01.04.2021
 
 Modification
 
@@ -387,7 +499,35 @@ Référence ROB
 première version
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 10-11
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 21-006
+21-020
+21-020
+21-020
+21-020
 12-45
+21-020
+21-020
