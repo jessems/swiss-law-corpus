@@ -3,130 +3,113 @@ jurisdiction: "ZH"
 number: "415.418"
 title: "Habilitationsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-03-01"
-source: "https://zh.odat.ch/cc/415.418-075.html"
+version: "2021-04-01"
+source: "https://zh.odat.ch/cc/415.418-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21855"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Habilitationsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich
+Habilitationsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich (HabilO RWF)
 
-(vom 25. November 2002)[^1]
+(vom 2. Dezember 2020)[^1]
 
-###### § 1 Zulassung zum Habilitationsverfahren
+Die Fakultätsversammlung,
+
+gestützt auf § 34 Abs. 3 Ziff. 2 des Universitätsgesetzes vom 15. März 1998 (UniG)[^2] und § 27 Abs. 1 der Rahmenverordnung über die Habilitation der Universität Zürich vom 16. Dezember 2019 (RVO Habil),[^3]
+
+beschliesst:
+
+###### § 1 Geltungsbereich
+
+<sup>1</sup> Die Habilitationsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich (HabilO RWF) regelt das Verfahren der Habilitation an der Rechtswissenschaftlichen Fakultät der Universität Zürich (RWF).
+
+<sup>2</sup> Sie stützt sich auf die Rahmenverordnung über die Habilitation an der Universität Zürich vom 16. Dezember 2019 (RVO Habil) und konkretisiert diese nach Massgabe der besonderen Voraussetzungen für die RWF.
+
+<sup>3</sup> Soweit die HabilO RWF keine Bestimmungen enthält, gilt unmittelbar die RVO Habil.
+
+###### § 2 Grundlagen
+
+Die Grundlagen für die Habilitation bilden eine schriftliche und eine mündliche Habilitationsleistung.
+
+###### § 3 Schriftliche Habilitationsleistung
+
+<sup>1</sup> Das Thema der schriftliche Habilitationsleistung muss sich deutlich von dem der Dissertation unterscheiden.
+
+<sup>2</sup> Als Fachgebiete stehen in der Regel die an der Fakultät vertretenen Fächer zur Verfügung. Die Fakultätsversammlung ist nicht verpflichtet, auf Habilitationsverfahren einzutreten, denen eine schriftliche Habilitationsleistung zugrunde liegt, die mit den an der Fakultät vertretenen Fächern keinen oder nur einen unzureichenden Zusammenhang aufweisen.
+
+<sup>3</sup> Die schriftliche Habilitationsleistung ist grundsätzlich in Form einer Monografie zu verfassen.
+
+<sup>4</sup> Werden mehrere wissenschaftliche Abhandlungen als schriftliche Habilitationsleistung eingereicht, gelten folgende Anforderungen:
+
+- a. Die Abhandlungen können lediglich dann als schriftliche Habilitationsleistung gelten, wenn sie insgesamt einen besonders hohen Qualitätsstand aufweisen.
+- b. Es muss sich um wissenschaftlich hervorragende Leistungen handeln; die eingereichten Publikationen haben sich im Quervergleich zu anderen Arbeiten auf demselben Gebiet qualitativ deutlich abzuheben und müssen überdurchschnittliche Erkenntniswerte aufweisen.
+- c. Die Abhandlungen müssen auf die Bearbeitung von Grundsatzfragen ausgerichtet sein.
+- d. Abhandlungen, die ein zu enges Fachgebiet behandeln, können nicht als schriftliche Habilitationsleistung angenommen werden.
+- e. Eine Person, die eine Vielzahl von Publikationen einreicht, kann durch die Dekanin oder den Dekan aufgefordert werden, diejenigen zu bezeichnen, die sie auf jeden Fall begutachtet haben möchte.
+- f. Die Abhandlungen müssen gesamthaft mindestens den Anforderungen an eine Monografie entsprechen. Ein repräsentativer Teil der Abhandlungen soll in einem thematischen Zusammenhang stehen. Die wichtigsten Ergebnisse sollen ausführlich zusammengefasst werden, wobei darzulegen ist, dass die gestellten Anforderungen erfüllt sind. Die konzeptionelle Eigenleistung der Habilitandin oder des Habilitanden muss erkenn- und nachweisbar sein. Bei Publikationen mit mehreren Autorinnen oder Autoren ist eine Erklärung über den eigenen Beitrag beizufügen.
+
+###### § 4 Zulassung zum Habilitationsverfahren
 
 <sup>1</sup> Für die Zulassung zum Habilitationsverfahren ist grundsätzlich das Doktorat der Rechtswissenschaft einer schweizerischen Universität oder ein gleichwertiger Ausweis erforderlich.
 
-<sup>2</sup> In begründeten Fällen kann die Fakultätsversammlung auch Promovierte anderer Fachrichtungen und ausländischer Universitäten zulassen.
+<sup>2</sup> Die Fakultätsversammlung kann Promovierte anderer Fachrichtungen und ausländischer Universitäten zulassen.
 
-###### § 2 Eröffnung des Habilitationsverfahrens
+<sup>3</sup> Die Fakultätsversammlung entscheidet über Eintreten oder Nichteintreten auf das Habilitationsgesuch.
 
-<sup>1</sup> Das Habilitationsverfahren wird durch die Einreichung des Habilitationsgesuchs beim Dekanat eröffnet.
+###### § 5 Begutachtung der schriftlichen Habilitationsleistung
 
-<sup>2</sup> Das Habilitationsgesuch ist unter genauer Bezeichnung des Fachgebiets, für das die Venia Legendi erteilt werden soll, schriftlich an das Dekanat zu richten.
+<sup>1</sup> Die Beurteilung der schriftlichen Habilitationsleistung erfolgt durch die Fakultätsversammlung gestützt auf eingeholte Gutachten.
 
-<sup>3</sup> Dem Gesuch sind der Lebenslauf, das Publikationsverzeichnis, das Verzeichnis der gehaltenen Lehrveranstaltungen sowie drei Exemplare der Habilitationsschrift beizulegen. Ferner ist bekannt zu geben, ob jemals bei einer anderen Universität ein Habilitationsgesuch eingereicht wurde und wie gegebenenfalls der Stand des Verfahrens ist.
+<sup>2</sup> Die Fakultätsversammlung bestimmt in der Regel zwei Gutachterinnen oder Gutachter. Mindestens eines der Gutachten ist von einer externen Expertin oder einem externen Experten zu verfassen.
 
-<sup>4</sup> Den Habilitandinnen und Habilitanden wird empfohlen, möglichst frühzeitig vor der Einreichung des Gesuchs mit der Dekanin oder dem Dekan oder einer Professorin oder einem Professor des angestrebten Lehrgebietes Kontakt aufzunehmen.
+<sup>3</sup> Es können mehr als zwei Gutachterinnen oder Gutachter bestimmt werden, sei es von Anfang an oder erst nach Vorliegen der ursprünglichen Gutachten.
 
-<sup>5</sup> Die Fakultätsversammlung entscheidet endgültig über Eintreten oder Nichteintreten auf das Habilitationsgesuch.
+<sup>4</sup> Die Gutachterinnen oder Gutachter beurteilen die schriftliche Habilitationsleistung; sie legen in einem schriftlichen Bericht Stärken und Schwächen der Arbeit dar und gewichten diese.
 
-###### § 3 Grundlagen für die Habilitation
+<sup>5</sup> Kommt eine Gutachterin oder ein Gutachter zum Schluss, dass die Arbeit an sich positiv zu beurteilen ist, dies aber die Behebung von insgesamt nicht grundlegend ins Gewicht fallenden Mängeln voraussetzt, darf sie oder er in Absprache mit den weiteren Gutachterinnen und Gutachtern die Arbeit zur Verbesserung zurückgeben, muss aber die Dekanin oder den Dekan informieren.
 
-Die Grundlagen für die Habilitation bilden eine Habilitationsschrift und eine mündliche Habilitationsleistung.
+<sup>6</sup> Eine solche Rückgabe ist ausgeschlossen, wenn es sich um erhebliche Mängel handelt, deren Behebung der Arbeit ein anderes Gepräge gibt.
 
-###### § 4 Dauer des Habilitationsverfahrens
+###### § 6 Fakultätsentscheid über die schriftliche Habilitationsleistung
 
-Das Habilitationsverfahren in der Fakultät ist in der Regel spätestens anderthalb Jahre nach Einreichung des Habilitationsgesuchs abzuschliessen.
+<sup>1</sup> Die Fakultätsversammlung entscheidet über die schriftliche Habilitationsleistung, nachdem alle stimmberechtigten Fakultätsmitglieder während mindestens zweier Wochen die Möglichkeit hatten, Einsicht in die schriftliche Habilitationsleistung und die Gutachten zu nehmen.
 
-###### § 5 Schriftliche Habilitationsleistung
+<sup>2</sup> Die Fakultätsversammlung kann die schriftliche Habilitationsleistung abnehmen, abweisen oder sie zur Verbesserung zurückgeben; eine abgewiesene schriftliche Habilitationsleistung kann nicht nochmals eingereicht werden.
 
-<sup>1</sup> Die Habilitationsschrift ist ein selbstständiger wissenschaftlicher Beitrag zu einem Thema aus dem Fachgebiet, für das die Venia Legendi erteilt werden soll. Der wissenschaftliche Beitrag der Habilitationsschrift muss einem internationalen Vergleich standhalten und neue Ergebnisse und Erkenntnisse enthalten, die durch adäquate Methoden erarbeitet worden sind.
+<sup>3</sup> Weist die Fakultätsversammlung eine schriftliche Habilitationsleistung ab, wird der Habilitandin oder dem Habilitanden Gelegenheit gegeben, das Habilitationsgesuch zurückzuziehen; in diesem Fall kann die zurückgezogene schriftliche Habilitationsleistung nicht nochmals eingereicht werden.
 
-<sup>2</sup> Als Fachgebiete stehen in der Regel die in der Promotionsordnung[^2] genannten Fächer zur Verfügung. Die Fakultätsversammlung ist nicht verpflichtet, auf Habilitationsverfahren einzutreten, denen eine Habilitationsschrift zugrunde liegt, die mit den an der Fakultät gelehrten Fächern keinen oder nur einen unzureichenden Zusammenhang aufweisen.
+###### § 7 Mündliche Habilitationsleistung
 
-<sup>3</sup> Das Thema der Habilitationsschrift muss sich in der Regel deutlich von dem der Dissertation unterscheiden.
+<sup>1</sup> Vor der Abnahme der schriftlichen Habilitationsleistung fordert die Dekanin oder der Dekan die Habilitandin oder den Habilitanden auf, drei Themenvorschläge für einen wissenschaftlichen Vortrag einzureichen. Keines der Themen darf aus dem engeren Gebiet der schriftliche Habilitationsleistung stammen.
 
-<sup>4</sup> Die Habilitationsschrift ist grundsätzlich in Form einer Monografie zu verfassen.
-
-<sup>5</sup> Werden mehrere wissenschaftliche Abhandlungen als Habilitationsschrift eingereicht, so gelten folgende Anforderungen:
-
-- a. Die Abhandlungen können lediglich dann als Habilitationsschrift gelten, wenn sie insgesamt einen besonders hohen Qualitätsstand aufweisen.
-- b. Es muss sich um wissenschaftlich hervorragende Leistungen handeln; die eingereichten Publikationen haben sich im Quervergleich zu andern Arbeiten auf demselben Gebiet (z.B. bei einzelnen Kommentierungen von Gesetzesbestimmungen im Vergleich zu den Arbeiten anderer Kommentatorinnen und Kommentatoren desselben Gesetzes) qualitativ deutlich abzuheben und müssen überdurchschnittliche Erkenntniswerte aufweisen.
-- c. Die Abhandlungen müssen auf die Bearbeitung von Grundsatzfragen ausgerichtet sein.
-- d. Abhandlungen, die ausschliesslich ein enges Fachgebiet behandeln, können nicht als Habilitationsschrift angenommen werden; dasselbe gilt, falls die Arbeiten den Fachbereich der beantragten Venia Legendi nicht ausreichend abdecken.
-- e. Eine Person, welche eine Vielzahl von Publikationen einreicht, kann durch die Dekanin bzw. den Dekan aufgefordert werden, diejenigen zu bezeichnen, die sie auf jeden Fall begutachtet haben möchte.
-- f. Die Abhandlungen müssen gesamthaft mindestens den Anforderungen an eine Monografie entsprechen. Ein repräsentativer Teil der Abhandlungen soll in einem thematischen Zusammenhang stehen. Die wichtigsten Ergebnisse sollen ausführlich zusammengefasst werden, wobei darzulegen ist, dass die gestellten Anforderungen erfüllt sind. Die konzeptionelle Eigenleistung der Habilitandin oder des Habilitanden muss erkenn- und nachweisbar sein. Bei Publikationen mit mehreren Autorinnen oder Autoren ist eine Erklärung über den eigenen Beitrag beizufügen.
-
-###### § 6 Begutachtung der schriftlichen Habilitationsleistung
-
-<sup>1</sup> Die Beurteilung der Habilitationsschrift erfolgt durch die Fakultätsversammlung gestützt auf eingeholte Gutachten.
-
-<sup>2</sup> Die Fakultätsversammlung bestimmt in der Regel aus ihrem Kreis zwei Gutachterinnen oder Gutachter; in besonderen Fällen können auch fakultätsexterne Gutachterinnen oder Gutachter beigezogen werden.
-
-<sup>3</sup> Nötigenfalls können mehr als zwei Gutachterinnen oder Gutachter bestimmt werden, sei es von Anfang an oder erst nach Vorliegen der ursprünglichen Gutachten.
-
-<sup>4</sup> Werden mehrere wissenschaftliche Abhandlungen als Habilitationsschrift eingereicht, so kann die Fakultätsversammlung bestimmen, dass zusätzlich zu den Gutachterinnen oder Gutachtern die zuständigen Fachvertreterinnen oder Fachvertreter je über eine der Publikationen einen Bericht einreichen.
-
-<sup>5</sup> Die Gutachterinnen bzw. Gutachter beurteilen die Habilitationsschrift; sie legen in einem schriftlichen Bericht Stärken und Schwächen der Arbeit klar dar und gewichten diese.
-
-<sup>6</sup> Kommt eine Gutachterin oder ein Gutachter zum Schluss, dass die Arbeit an sich positiv zu beurteilen ist, dies aber die Behebung von insgesamt nicht grundlegend ins Gewicht fallenden Mängeln voraussetzt, so darf sie oder er die Arbeit zur Verbesserung zurückgeben, muss aber zwingend das Dekanat informieren. Eine solche Rückgabe ist ausgeschlossen, wenn es sich um erhebliche Mängel handelt, deren Behebung der Arbeit ein anderes Gepräge gibt.
-
-###### § 7 Fakultätsentscheid über die schriftliche Habilitationsleistung
-
-<sup>1</sup> Die Fakultätsversammlung entscheidet über die schriftliche Habilitationsleistung, nachdem alle stimmberechtigten Fakultätsmitglieder während mindestens zweier Wochen selber die Möglichkeit hatten, Einsicht in die Habilitationsschrift und die Gutachten zu erhalten.
-
-<sup>2</sup> Die Fakultätsversammlung kann die Habilitationsschrift abnehmen, abweisen, sie zur Verbesserung zurückgeben oder nicht auf sie eintreten; eine abgewiesene Habilitationsschrift kann nicht nochmals eingereicht werden.
-
-<sup>3</sup> Weist die Fakultätsversammlung eine Habilitationsschrift ab, so wird der Habilitandin oder dem Habilitanden vor der Antragstellung an die Erweiterte Universitätsleitung Gelegenheit gegeben, das Habilitationsgesuch zurückzuziehen; in diesem Fall kann die zurückgezogene Habilitationsschrift nicht nochmals eingereicht werden.
-
-###### § 8 Mündliche Habilitationsleistung
-
-<sup>1</sup> Nach Abnahme der Habilitationsschrift fordert die Dekanin bzw. der Dekan die Habilitandin oder den Habilitanden auf, drei Themenvorschläge für einen Probevortrag einzureichen; keines der Themen darf aus dem engeren Gebiet der Habilitationsschrift stammen.
-
-<sup>2</sup> Die Fakultätsversammlung wählt aus diesen Vorschlägen ein Thema aus und lädt die Habilitandin bzw. den Habilitanden zu einem Probevortrag ein. Der Habilitandin oder dem Habilitanden wird die Themenwahl 10 Tage vor dem Probevortrag mitgeteilt. Die Fakultätsversammlung kann die eingereichten Themenvorschläge auch zurückweisen und neue Themenvorschläge einfordern.
+<sup>2</sup> Die Fakultätsversammlung wählt aus diesen Vorschlägen ein Thema aus und lädt die Habilitandin oder den Habilitanden zu einem Vortrag ein. Der Habilitandin oder dem Habilitanden wird die Themenwahl zehn Tage vor dem Vortrag mitgeteilt. Die Fakultätsversammlung kann die eingereichten Themenvorschläge auch zurückweisen und neue Themenvorschläge einfordern.
 
 <sup>3</sup> Die Habilitandin oder der Habilitand hält vor der Fakultätsversammlung einen Vortrag von 20 Minuten Dauer und beantwortet anschliessend Fragen aus dem Auditorium.
 
-<sup>4</sup> Sie oder er hat dadurch den Nachweis wissenschaftlicher Kompetenz sowie der Befähigung zur Vermittlung eines wissenschaftlichen Sachverhaltes in didaktisch-methodisch fundierter Weise zu erbringen.
+<sup>4</sup> Die Habilitandin oder der Habilitand hat dadurch den Nachweis wissenschaftlicher Kompetenz sowie der Befähigung zur Vermittlung eines wissenschaftlichen Gegenstandes in didaktisch-methodisch fundierter Weise zu erbringen.
 
-<sup>5</sup> Wird die mündliche Habilitationsleistung als ungenügend beurteilt, erhält die Habilitandin oder der Habilitand im Rahmen des laufenden Habilitationsverfahrens einmal Gelegenheit zur Wiederholung. Dabei müssen drei neue Themenvorschläge eingereicht werden. Der Vortrag und die Diskussion sind zu protokollieren.
+<sup>5</sup> Wird die mündliche Habilitationsleistung als ungenügend beurteilt, erhält die Habilitandin oder der Habilitand im Rahmen des laufenden Habilitationsverfahrens einmal Gelegenheit zur Wiederholung. Dabei müssen drei neue Themenvorschläge eingereicht werden. Vom zweiten Vortrag und vom anschliessenden Kolloquium wird eine Tonaufzeichnung erstellt.
 
-<sup>6</sup> Die Fakultätsversammlung kann der Habilitandin oder dem Habilitanden die mündliche Habilitationsleistung erlassen, wenn diese oder dieser bereits als Professorin oder Professor der Rechtswissenschaftlichen Fakultät der Universität Zürich oder einer anderen Universität doziert hat.[^3]
+###### § 8 Publikation der schriftlichen Habilitationsleistung
 
-###### § 9 Fakultätsantrag
+<sup>1</sup> Die schriftliche Habilitationsleistung ist in der Regel innerhalb von drei Jahren nach Erteilung der Venia Legendi zu veröffentlichen.
 
-Hat die Fakultätsversammlung sowohl die schriftliche als auch die mündliche Habilitationsleistung als genügend beurteilt, so stellt sie der Erweiterten Universitätsleitung Antrag auf Erteilung der Venia Legendi in den von ihr bezeichneten Fachgebieten. Andernfalls lautet der Antrag auf Abweisung des Habilitationsgesuchs.
+<sup>2</sup> Die Fakultätsversammlung legt die Zahl allfälliger Pflichtexemplare fest und bestimmt die Modalitäten der Veröffentlichung.
 
-###### § 10 Pflichtexemplare
+###### § 9 Einsichtsrecht
 
-<sup>1</sup> Innerhalb von zwei Jahren nach Erteilung der Venia Legendi sind die vorgeschriebenen Pflichtexemplare abzuliefern; diese müssen als Habilitationsschrift der Universität Zürich gekennzeichnet sein. Wenn die Habilitationsschrift aus einer durch einen einleitenden und zusammenfassenden Text ergänzten Reihe wissenschaftlicher Abhandlungen besteht, muss diese mit einer Titelseite versehen und eingebunden sein.
+Gesuche um Akteneinsicht sind an die Dekanin oder den Dekan zu richten.
 
-<sup>2</sup> Erscheint die Habilitationsschrift in einer Schriftenreihe, so sind mit Internetpublikation 55, ohne Internetpublikation 70 Pflichtexemplare abzuliefern. Erscheint die Habilitationsschrift nicht in einer Schriftenreihe, so sind mit Internetpublikation 60, ohne Internetpublikation 90 Pflichtexemplare abzuliefern.
+###### § 10 Inkrafttreten
 
-###### § 11 Umhabilitierung
+Diese Habilitationsordnung tritt unter Vorbehalt der Genehmigung[^4] durch die Erweiterte Universitätsleitung am 1. April 2021 in Kraft.
 
-<sup>1</sup> Hat die Habilitandin oder der Habilitand bereits an einer anderen Universität unter vergleichbaren Bedingungen für das Fachgebiet habilitiert, für das sie oder er sich an der Universität Zürich bewirbt, so kann die Fakultät ihr oder ihm das Einreichen einer Habilitationsschrift und damit verbunden die Ablieferung der Pflichtexemplare erlassen.
+###### § 11 Übergangsbestimmung
 
-<sup>2</sup> Hat die Habilitandin oder der Habilitand an einer anderen Universität unter vergleichbaren Bedingungen für das Fachgebiet habilitiert, für das sie oder er sich an der Universität Zürich bewirbt, und bereits während mehreren Jahren doziert, so kann die Fakultät ihr oder ihm auch die Probevorlesung erlassen.
+Laufende Habilitationsverfahren, die vor dem Inkrafttreten dieser Habilitationsordnung eröffnet wurden, richten sich nach den Bestimmungen der Habilitationsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich vom 25. November 2002. Vorbehalten bleibt § 28 RVO Habil.
 
-###### § 12 Antrittsvorlesung
-
-Die Privatdozentin oder der Privatdozent ist verpflichtet, innerhalb eines Jahres nach Erteilung der Venia Legendi eine öffentliche Antrittsvorlesung zu halten.
-
-###### § 13 Akteneinsichtsrecht
-
-<sup>1</sup> Gesuche um Akteneinsicht sind an die zuständige Instanz zu richten. Bis zur Antragstellung an die Erweiterte Universitätsleitung auf Erteilung oder Nichterteilung der Venia Legendi ist die Fakultät, danach die Erweiterte Universitätsleitung zuständig.
-
-<sup>2</sup> Die Akteneinsicht wird in der Regel erst nach Eröffnung des Entscheides der Erweiterten Universitätsleitung gewährt.
-
-<sup>3</sup> Die zuständige Instanz kann bei Vorliegen von wichtigen Gründen die Akteneinsicht beschränken und die Bekanntgabe der Namen der Gutachterinnen und Gutachter verweigern.
-
-###### § 14 Schlussbestimmungen
-
-Diese Habilitationsordnung tritt am 1. Januar 2003 in Kraft.
-
-[^1]: OS 57, 367. Vom Universitätsrat erlassen.
-[^2]: LS 415.413.
-[^3]: Eingefügt durch URB vom 16. Januar 2006 (OS 66, 805). In Kraft seit 1. März 2006.
+[^1]: OS 76, 68; Begründung siehe ABl 2021-02-12.
+[^2]: LS 415.11.
+[^3]: LS 415.23.
+[^4]: Von der Erweiterten Universitätsleitung am 2. Februar 2021 genehmigt.
