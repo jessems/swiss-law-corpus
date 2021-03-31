@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.215.1"
 title: "Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas"
 lang: "fr"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/104360/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/242370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20031"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur le contrôle des installations de combustion alimentées à l'huile
 «extra-légère» et au gaz (OCIC)
-du 14.04.2004 (état au 01.09.2016)
+du 14.04.2004 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 7, lettre d de la loi du 16 novembre 1989 sur la protection de l’air
@@ -82,16 +82,16 @@ Art. 7
 Tâches des communes
 1
 Les communes exécutent le contrôle des installations de combustion d’après
-les directives du beco.
+les directives de l'Office de l'environnement et de l'énergie (OEE). *
 2
 
-Elles transmettent les résultats du contrôle au beco et lui déclarent les cas
-particuliers.
+Elles transmettent les résultats du contrôle à l'OEE et lui déclarent les cas
+particuliers. *
 Art. 8
-Tâches du beco
+Tâches de l'OEE *
 1
-Le beco aide les communes dans le traitement et l’analyse des résultats des
-mesures ainsi que dans des questions générales d’exécution.
+L'OEE aide les communes dans le traitement et l’analyse des résultats des
+mesures ainsi que dans des questions générales d’exécution. *
 2
 
 Il fournit aux communes les formulaires nécessaires à la réalisation des
@@ -103,17 +103,17 @@ contrôles et à l’évaluation annuelle des résultats des contrôles.
 4
 
 Il perçoit des émoluments pour ses prestations de services selon l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale
-(Ordonnance sur les émoluments, OEmo)1).
+(Ordonnance sur les émoluments, OEmo)4). *
 Art. 9
 Contrôle
 1
-Le contrôle porte sur les émissions et les pertes par les effluents gazeux se lon l’OPair.
+Le contrôle porte sur les émissions et les pertes par les effluents gazeux selon l’OPair.
 2
 
 Les mesures doivent être réalisées conformément aux recommandations de
 l’Office fédéral de l’environnement (OFEV) en la matière (Mesure des émissions des installations de combustion alimentées à l’huile extra-légère, au gaz
 ou au bois, version 2013). *
-1)
+4)
 
 RSB 154.21
 
@@ -133,15 +133,16 @@ La fréquence des contrôles est allongée à quatre ans, si, lors du contrôle 
 bon comportement dans le long terme.
 3
 
-Le beco édicte des directives sur les conditions à l’allongement de la fréquence des contrôles.
+L'OEE édicte des directives sur les conditions à l’allongement de la fréquence
+des contrôles. *
 Art. 11
 Réglage
 1
 La commune conteste dans une décision les installations qui ne correspondent pas aux normes de l’OPair.
 2
 
-L’installation qui fait l’objet d’une contestation doit être réglée dans un délai de
-30 jours.
+L’installation qui fait l’objet d’une contestation doit être réglée dans un délai
+de 30 jours.
 3
 
 L’entreprise mandatée procède à un contrôle ultérieur et remet les résultats à
@@ -183,7 +184,7 @@ La commune peut exiger des émoluments équitables pour les contrôles et les
 contrôles ultérieurs ainsi que pour la charge administrative du contrôle des installations de combustion.
 2
 
-Le tarif des émoluments pour le contrôle des installations doit être communiqué au beco.
+Le tarif des émoluments pour le contrôle des installations doit être communiqué à l'OEE. *
 
 3 Personnel de contrôle de la commune
 Art. 15
@@ -202,38 +203,33 @@ d’autres remises en état des installations.
 Art. 16
 Attestation
 1
-La personne chargée de l’exécution du contrôle par la commune doit être déclarée par écrit au beco.
+La personne chargée de l’exécution du contrôle par la commune doit être déclarée par écrit à l'OEE. *
 2
 
-Le beco lui délivre une attestation de contrôleur ou contrôleuse des installations de combustion.
+L'OEE lui délivre une attestation de contrôleur ou contrôleuse des installations
+de combustion. *
 3
 
 Il peut autoriser provisoirement le travail de personnes qui n’ont pas encore
 obtenu le brevet selon l’article 15, alinéa 2.
 4
 
-Si la personne chargée de l’exécution du contrôle ne remplit pas ses obligations ou ne les remplit qu’incomplètement, le beco peut lui retirer l’attestation
-selon l’alinéa 2 après l’avoir entendue.
+Si la personne chargée de l’exécution du contrôle ne remplit pas ses obligations ou ne les remplit qu’incomplètement, l'OEE peut lui retirer l’attestation selon l’alinéa 2 après l’avoir entendue. *
 
 4 Personnel des entreprises d’installation et d’entretien
 Art. 17
 1
 Les mesures de réception et de contrôle exécutées par des entreprises d’installation et d’entretien ne sont considérées comme exécutées au sens des
 prescriptions de la présente ordonnance qu’une fois que le personnel affecté à
-ces tâches a passé avec succès les modules de formation prévus par l’OFEV. *
-2
-
-…*
-
-3
+ces tâches a passé avec succès les modules de formation prévus par
+l’OFEV. *
+2–4
 
 …*
 
 5
-4
 
 823.215.1
-…*
 
 5 Dispositions finales
 Art. 18
@@ -277,6 +273,16 @@ Décision
 22.06.2016
 22.06.2016
 22.06.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Entrée en vigueur
 01.07.2004
@@ -295,6 +301,16 @@ Entrée en vigueur
 01.09.2016
 01.09.2016
 01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -318,6 +334,16 @@ Art. 17 al. 1
 Art. 17 al. 2
 Art. 17 al. 3
 Art. 17 al. 4
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 4
+Art. 10 al. 3
+Art. 14 al. 2
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 4
 
 première version
 modifié
@@ -335,6 +361,16 @@ modifié
 abrogé
 abrogé
 abrogé
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 04-28
 08-80
@@ -352,6 +388,16 @@ abrogé
 16-044
 16-044
 16-044
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 7
 
@@ -370,9 +416,19 @@ Art. 5 al. 1
 Art. 6
 Art. 6
 Art. 6a
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8
+Art. 8 al. 1
 Art. 8 al. 3
+Art. 8 al. 4
 Art. 9 al. 2
 Art. 9 al. 2
+Art. 10 al. 3
+Art. 14 al. 2
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 4
 Art. 17 al. 1
 Art. 17 al. 1
 Art. 17 al. 2
@@ -387,9 +443,19 @@ Art. 17 al. 4
 25.06.2008
 18.06.2014
 22.06.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 27.10.2010
+17.02.2021
 18.06.2014
 22.06.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 27.10.2010
 22.06.2016
 22.06.2016
@@ -405,9 +471,19 @@ Entrée en vigueur
 01.09.2008
 01.01.2015
 01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2011
+01.04.2021
 01.01.2015
 01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2011
 01.09.2016
 01.09.2016
@@ -426,7 +502,17 @@ modifié
 modifié
 abrogé
 introduit
+modifié
+modifié
+titre modifié
+modifié
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -443,9 +529,19 @@ abrogé
 08-80
 14-65
 16-044
+21-016
+21-016
+21-016
+21-016
 10-98
+21-016
 14-65
 16-044
+21-016
+21-016
+21-016
+21-016
+21-016
 10-98
 16-044
 16-044
