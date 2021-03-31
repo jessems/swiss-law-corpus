@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Verordnung vom 20. August 2014 über das Informationssystem des Zivildienstes"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20210101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-482-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das Informationssystem des Zivildienstes
 
-vom 20. August 2014 (Stand am 1. Januar 2021)
+vom 20. August 2014 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -147,7 +147,7 @@ Die Datensicherheit richtet sich nach:
 
 - a. den Artikeln 8–12 der Verordnung vom 14. Juni 1993[^13] zum Bundesgesetz über den Datenschutz;
 - b.[^14] der Cyberrisikenverordnung vom 27. Mai 2020[^15];
-- c.[^16] den Weisungen des Bundesrates vom 16. Januar 2019[^17] über die IKT-Sicherheit in der Bundesverwaltung.[^18]
+- c.[^16] ... [^17]
 
 <sup>2</sup> Die nach Artikel 7 berechtigten Behörden und privaten Personen und Institutionen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, damit ihre Personendaten vor Verlust, vor Entwendung und gegen unbefugte Bearbeitung oder Kenntnisnahme geschützt sind.
 
@@ -167,7 +167,7 @@ Während fünf Jahren werden aufbewahrt:
 
 ###### Art. 13 Archivierung
 
-<sup>1</sup> Nach Ablauf der Aufbewahrungsdauer werden nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^19] über den Datenschutz alle Daten vom ZIVI dem Bundesarchiv abgeliefert, anonymisiert oder vernichtet.
+<sup>1</sup> Nach Ablauf der Aufbewahrungsdauer werden nach Artikel 21 des Bundesgesetzes vom 19. Juni 1992[^18] über den Datenschutz alle Daten vom ZIVI dem Bundesarchiv abgeliefert, anonymisiert oder vernichtet.
 
 <sup>2</sup> Die dem Bundesarchiv abgelieferten Daten werden in E-ZIVI vernichtet.
 
@@ -187,7 +187,7 @@ Das ZIVI gibt dem Bundesamt für Statistik die Daten bekannt, die es zur Erfüll
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 30. Juni 2004[^20] über das Informationssystem des Zivildienstes wird aufgehoben.
+Die Verordnung vom 30. Juni 2004[^19] über das Informationssystem des Zivildienstes wird aufgehoben.
 
 ###### Art. 17 Übergangsbestimmung
 
@@ -199,7 +199,7 @@ Die Verordnung vom 30. Juni 2004[^20] über das Informationssystem des Zivildien
 
 ###### Art. 18 Übergangsordnung für Fälle schwerwiegender Störungen <br>in der Einführungsphase
 
-Falls nach Inkrafttreten dieser Verordnung das bisherige Informationssystem ZIVI+ zur Überbrückung schwerwiegender technischer oder organisatorischer Störungen weiter betrieben oder wieder in Betrieb genommen werden muss, bleibt die Verordnung vom 30. Juni 2004[^21] über das Informationssystem des Zivildienstes während längstens neun Monaten nach Inkrafttreten dieser Verordnung in ihrer bisher geltenden Fassung anwendbar.
+Falls nach Inkrafttreten dieser Verordnung das bisherige Informationssystem ZIVI+ zur Überbrückung schwerwiegender technischer oder organisatorischer Störungen weiter betrieben oder wieder in Betrieb genommen werden muss, bleibt die Verordnung vom 30. Juni 2004[^20] über das Informationssystem des Zivildienstes während längstens neun Monaten nach Inkrafttreten dieser Verordnung in ihrer bisher geltenden Fassung anwendbar.
 
 ###### Art. 19 Inkrafttreten
 
@@ -390,11 +390,10 @@ Anhang
 [^11]: Eingefügt durch Ziff. I der V vom 3. Juni 2016, in Kraft seit 1. Juli 2016 (AS 2016 1927).
 [^12]: Eingefügt durch Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
 [^13]: SR 235.11
-[^14]: Fassung gemäss Anhang Ziff. 19 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^14]: Fassung gemäss Anhang Ziff. 31 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^15]: SR 120.73
-[^16]: Fassung gemäss Anhang Ziff. 19 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
-[^17]: BBl 2019 1303
-[^18]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
-[^19]: SR 235.1
+[^16]: Aufgehoben durch Anhang Ziff. 31 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^17]: Fassung gemäss Ziff. I der V vom 15. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6699).
+[^18]: SR 235.1
+[^19]: [AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
 [^20]: [AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
-[^21]: [AS 2004 3633, 2007 4525 Ziff. II 9, 2009 1119]
