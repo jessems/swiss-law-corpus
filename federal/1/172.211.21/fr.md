@@ -4,8 +4,8 @@ sr: "172.211.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/797"
 title: "Ordonnance du 18 novembre 2015 sur le système d'information relatif au service VIP (Ordonnance SIVIP)"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-797-20160101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-797-20210401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur le système d’information relatif au service VIP
 
 (Ordonnance SIVIP)
 
-du 18 novembre 2015 (Etat le 1<sup>er</sup> janvier 2016)
+du 18 novembre 2015 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -27,7 +27,7 @@ arrête:
 
 ###### Art. 1 Objet
 
-La présente ordonnance règle l’exploitation et l’utilisation du système d’information relatif au service VIP (SIVIP) du Protocole du Département fédéral des affaires étrangères (DFAE) au sein du Secrétariat d’Etat du DFAE.
+La présente ordonnance règle l’exploitation et l’utilisation du système d’information relatif au service VIP (SIVIP) du Protocole du Département fédéral des affaires étrangères (DFAE) au sein du Secrétariat d’État du DFAE.
 
 ###### Art. 2 But et fonctionnalités du SIVIP
 
@@ -120,7 +120,12 @@ Les entités suivantes peuvent consulter toutes les données dans le SIVIP (droi
 
 ###### Art. 11 Sécurité des données
 
-<sup>1</sup> La sécurité des données et la sécurité informatique sont régies par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^2], par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^3] et par les directives du Conseil fédéral du 1<sup>er</sup> juillet 2015 concernant la sécurité informatique dans l’administration fédérale[^4].
+<sup>1</sup>
+
+La sécurité des données et la sécurité informatique sont régies par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^2];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^3].[^4]
 
 <sup>2</sup> Le Protocole du DFAE édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -148,8 +153,8 @@ Annexe
 
 - 1.1 Souverain
 - 1.2 Conjoint du souverain
-- 1.3 Chef d’Etat
-- 1.4 Conjoint du chef d’Etat
+- 1.3 Chef d’État
+- 1.4 Conjoint du chef d’État
 - 1.5 Secrétaire général de l’ONU
 - 1.6 Membre de maison royale ou princière
 - 1.7 Chef de gouvernement (niveau national)
@@ -159,7 +164,7 @@ Annexe
 ## 2 Visite bilatérale (à l’invitation d’une autorité fédérale)
 
 - 2.1 Souverain
-- 2.2 Chef d’Etat
+- 2.2 Chef d’État
 - 2.3 Secrétaire général de l’ONU
 - 2.4 Membre de maison royale ou princière
 - 2.5 Chef de gouvernement (niveau national)
@@ -173,7 +178,7 @@ Annexe
 - 2.12 a Président de la Commission européenne ou commissaire européen
 - 2.12 b Président de la Commission de l’Union africaine ou commissaire de l’Union africaine
 - 2.13 Vice-ministre
-- 2.14 Secrétaire d’Etat
+- 2.14 Secrétaire d’État
 - 2.15 Haut dignitaire religieux
 - 2.16 Haut dignitaire militaire
 - 2.17 Haut représentant du pouvoir judiciaire
@@ -183,7 +188,7 @@ Annexe
 ## 3 Participation à un événement multilatéral en Suisse
 
 - 3.1 Souverain
-- 3.2 Chef d’Etat
+- 3.2 Chef d’État
 - 3.3 Secrétaire général de l’ONU
 - 3.4 Membre de maison royale ou princière
 - 3.5 Chef de gouvernement (niveau national)
@@ -207,5 +212,5 @@ Annexe
 
 [^1]: RS 172.010
 [^2]: RS 235.11
-[^3]: RS 172.010.58
-[^4]: FF 2015 5313
+[^3]: RS 120.73
+[^4]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
