@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6784/show_as_json"
+version: "2021-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6813/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 01.03.2021)
+du 10.11.2020 (version entrée en vigueur le 01.04.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -165,7 +165,7 @@ Arrête:
 
 ###### Art. 14 Durée de validité
 
-<sup>1</sup> Les présentes mesures portent effet jusqu'au 31 mars 2021. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
+<sup>1</sup> Les présentes mesures portent effet jusqu'au 30 avril 2021. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
 
 <sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
 
@@ -274,6 +274,7 @@ Arrête:
 | 02.03.2021 | Art. 12 | abrogé | 01.03.2021 | 2021_028 |
 | 02.03.2021 | Art. 13 | abrogé | 01.03.2021 | 2021_028 |
 | 02.03.2021 | Art. 14 al. 1 | modifié | 01.03.2021 | 2021_028 |
+| 22.03.2021 | Art. 14 al. 1 | modifié | 01.04.2021 | 2021_039 |
 
 # Tableau des modifications – Par article
 
@@ -378,3 +379,4 @@ Arrête:
 | Art. 14 al. 1 | modifié | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 14 al. 1 | modifié | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 14 al. 1 | modifié | 02.03.2021 | 01.03.2021 | 2021_028 |
+| Art. 14 al. 1 | modifié | 22.03.2021 | 01.04.2021 | 2021_039 |
