@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101347/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 cantonale sur l'agriculture (LCAB)
-du 16.06.1997 (état au 01.01.2019)
+du 16.06.1997 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 118 de la loi fédérale du 3 octobre 1951 sur l'amélioration de l'agri culture et le maintien de la population paysanne 1), l'article 56 de la loi fédérale
@@ -97,7 +97,7 @@ nouveaux défis découlant de la politique agricole, des principes de la gestion
 Les subventions sont attribuées pour la réalisation de ces buts selon un ordre
 des priorités et affectées aux projets essentiels.
 Art. 3
-2. Mise en uvre
+2. Mise en œuvre *
 1
 Dans la mise en œuvre de la politique agricole, l'enchaînement des opérations est optimisé de manière à réduire au strict nécessaire l'appareil administratif mis en place à cet effet.
 2
@@ -284,11 +284,11 @@ RS 916.40
 
 3
 
-Le Conseil-exécutif désigne le service compétent de la Direction de l'économie publique, une organisation ou une personne en tant qu’autorité au sens de
-l’article 104, alinéa 2 du code de procédure pénale suisse du 5 octobre 2007
-(CPP)2), à laquelle est reconnue la qualité de partie, avec tous les droits, dans
-les procédures pénales concernant des infractions aux prescriptions relatives à
-la protection des animaux. *
+Le Conseil-exécutif désigne le service compétent de la Direction de l’économie, de l’énergie et de l’environnement, une organisation ou une personne en
+tant qu’autorité au sens de l’article 104, alinéa 2 du code de procédure pénale
+suisse du 5 octobre 2007 (CPP)2), à laquelle est reconnue la qualité de partie,
+avec tous les droits, dans les procédures pénales concernant des infractions
+aux prescriptions relatives à la protection des animaux. *
 4
 
 Elle ne peut exercer les droits définis au 2e et 3e alinéa lorsqu'il est question
@@ -427,11 +427,7 @@ Les centres assurent la vulgarisation dans les régions.
 
 En cas de besoin, ils fournissent des prestations conformes à la législation
 sur la formation professionnelle.
-Art. 27a *
-
-…
-
-Art. 28 *
+Art. 27a–28 *
 
 …
 
@@ -442,16 +438,15 @@ Le Conseil-exécutif est habilité à conclure avec d’autres cantons, institut
 ou organisations des accords pour la vulgarisation dans le domaine de l’agriculture, et à contracter les obligations de subventionnement qui s’ensuivent. *
 2
 
-Il peut déléguer cette compétence à la Direction de l'économie publique par
-voie d'ordonnance.
+Il peut déléguer cette compétence à la Direction de l’économie, de l’énergie et
+de l’environnement par voie d'ordonnance. *
+3
+
+Les compétences ordinaires en matière d'autorisation de dépenses sont réservées en ce qui concerne la participation à des projets de construction.
 
 9
 
 910.1
-
-3
-
-Les compétences ordinaires en matière d'autorisation de dépenses sont réservées en ce qui concerne la participation à des projets de construction.
 
 4a … *
 Art. 29a * Taxes *
@@ -462,15 +457,7 @@ qu’ils assurent dans le domaine de l’agriculture et de l’économie familia
 
 Les coûts de la documentation de cours et du matériel sont à la charge des
 participants et des participantes.
-Art. 29b *
-
-…*
-
-Art. 29c *
-
-…*
-
-Art. 29d *
+Art. 29b–29d *
 
 …*
 
@@ -497,14 +484,14 @@ protection de la nature, des eaux, des animaux, de l'environnement, du paysage e
 3
 
 Elles doivent être ajustées à la planification générale, en particulier à l'aménagement du territoire.
+4
+
+Toute décision sur l'encouragement de projets d'amélioration foncière doit tenir compte de la disponibilité de crédits suffisants permettant de réaliser le projet en temps utile.
 
 910.1
 
 10
 
-4
-
-Toute décision sur l'encouragement de projets d'amélioration foncière doit tenir compte de la disponibilité de crédits suffisants permettant de réaliser le projet en temps utile.
 Art. 32
 
 Définitions
@@ -551,15 +538,14 @@ Art. 34
 Aides aux exploitations paysannes
 1
 Le canton peut prendre ses propres mesures d'aides aux exploitations paysannes pour compléter la mesure d'accompagnement sociale de la Confédération.
-
-11
-
-910.1
-
 Art. 35
 Sécurité sociale
 1
 Le canton peut prendre des mesures pour garantir la sécurité sociale des personnes travaillant dans l'agriculture.
+
+11
+
+910.1
 
 7 Subventions cantonales
 Art. 36
@@ -572,11 +558,11 @@ mesures.
 2
 
 Les aides financières sont versées aux exploitants et exploitantes, aux détenteurs et détentrices d'animaux, aux communes ou aux organes responsables
-de projets innovateurs et de projets d'améliorations foncières.
+de projets innovateurs et de projets d'améliorations foncières. *
 3
 
 Elles peuvent également être allouées par contrat de droit public. En cas de
-différends découlant du contrat, le service compétent de la Direction de l’économie publique rend une décision susceptible de recours. *
+différends découlant du contrat, le service compétent de la Direction de l’économie, de l’énergie et de l’environnement rend une décision susceptible de recours. *
 Art. 37
 Indemnités
 1
@@ -600,16 +586,15 @@ La subvention ordinaire versée pour l’amélioration des structures ne dépass
 pas 40 pour cent des frais liés à la réalisation ou 80 pour cent de ces frais dans
 le cadre de la mise en œuvre de conventions-programmes passées avec la
 Confédération. Des subventions plus élevées peuvent être versées si la Confédération verse des contributions supplémentaires ainsi que dans les cas de rigueur. *
-
-910.1
-
-12
-
 4
 
 Les subventions destinées au lancement de produits innovants ne dépassent
 pas 50 pour cent des frais déterminants.
+
+910.1
 5
+
+12
 
 Le délai de remboursement d'un emprunt est de 20 ans au maximum.
 
@@ -630,8 +615,9 @@ aux exploitations paysannes.
 2
 
 Le montant de ces prêts ne doit pas dépasser par année dix pour cent des
-subventions accordées par l'Office de l'agriculture et au total 60 pour cent de la
-moyenne des sommes budgétées les dix dernières années à compter du premier versement.
+subventions accordées par l'Office de l'agriculture et de la nature et au total 60
+pour cent de la moyenne des sommes budgétées les dix dernières années à
+compter du premier versement. *
 3
 
 Le canton prend en charge les pertes encourues sur ces prêts.
@@ -655,15 +641,18 @@ Les dispositions de la loi sur les subventions cantonales s'appliquent à l'obli
 
 Si la législation fédérale prévoit une obligation de rembourser plus étendue,
 elle est appliquée par analogie aux subventions du canton.
+3
+
+Il existe, en faveur du canton et de la commune, une hypothèque légale au
+sens des articles 109, lettre f et 109a, lettre f de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)1) pour garantir le remboursement des subventions versées pour les améliorations structurelles. *
+1)
+
+RSB 211.1
 
 13
 
 910.1
 
-3
-
-Il existe, en faveur du canton et de la commune, une hypothèque légale au
-sens des articles 109, lettre f et 109a, lettre f de la loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)1) pour garantir le remboursement des subventions versées pour les améliorations structurelles. *
 4
 
 Si le fait entraînant l'obligation de rembourser se produit dans le cours d'un
@@ -674,9 +663,7 @@ en partie au remboursement.
 Art. 43
 Exécution
 1
-La Direction de l'économie publique assure l'exécution de la législation de la
-Confédération et du canton, à moins que la législation n'attribue la compétence
-à d'autres unités administratives.
+La Direction de l’économie, de l’énergie et de l’environnement assure l'exécution de la législation de la Confédération et du canton, à moins que la législation n'attribue la compétence à d'autres unités administratives. *
 Art. 44
 Devoir de participation
 1
@@ -697,17 +684,9 @@ Il peut confier à la Fondation bernoise de crédit agricole (CAB) la mise en
 œuvre des mesures d'améliorations structurelles et de la mesure d'accompagnement sociale.
 3
 
-La Direction de l'économie publique peut, dans le cadre de l'exécution de la
-législation sur l'agriculture, déléguer des tâches d'exécution à des tiers au
-moyen de contrats de prestation.
-
-1)
-
-RSB 211.1
-
-910.1
-
-14
+La Direction de l’économie, de l’énergie et de l’environnement peut, dans le
+cadre de l'exécution de la législation sur l'agriculture, déléguer des tâches
+d'exécution à des tiers au moyen de contrats de prestation. *
 
 9 Voies de droit
 Art. 46
@@ -719,7 +698,12 @@ Art. 47
 Recours
 1
 Les décisions et décisions sur opposition fondées sur la législation agricole
-peuvent être contestées par voie de recours auprès de la Direction de l'économie publique.
+peuvent être contestées par voie de recours auprès de la Direction de l’économie, de l’énergie et de l’environnement. *
+
+910.1
+
+14
+
 2
 
 L'exclusion des voies de droit au sens de l'article 48 et les compétences
@@ -751,15 +735,6 @@ La tentative et la complicité sont punissables.
 3
 
 Les dispositions du présent article s'appliquent uniquement si la poursuite pénale de l'acte punissable n'est pas prévue dans d'autres dispositions légales.
-
-1)
-
-RSB 155.21
-
-15
-
-910.1
-
 Art. 50
 Responsabilité des sociétés commerciales
 1
@@ -773,6 +748,15 @@ Art. 51
 Dispositions d'exécution et droit complémentaire
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
+
+1)
+
+RSB 155.21
+
+15
+
+910.1
+
 2
 
 Il peut édicter par voie d'ordonnance des prescriptions complémentaires
@@ -813,11 +797,6 @@ plus soumise au régime de l'approbation obligatoire, sous réserve du 2e aliné
 
 Les caisses existantes peuvent reprendre d'autres caisses ou fusionner avec
 elles. Les caisses ainsi modifiées sont également considérées comme des corporations de droit public. L'approbation des statuts par la Direction de l'économie publique leur confère la qualité de personne morale.
-
-910.1
-
-16
-
 3
 
 Le Conseil-exécutif règle par voie d'ordonnance les détails de droit transitoire,
@@ -832,6 +811,11 @@ la Caisse des épizooties.
 Les avoirs des caisses d'assurance du bétail dissoutes qui ont été déposés à
 la Banque cantonale bernoise sont attribués à la Caisse des épizooties dix ans
 après la décision de dissolution, sous réserve du 3e alinéa.
+
+910.1
+
+16
+
 3
 
 La Direction de l'économie publique peut dans les dix ans qui suivent la décision de dissolution d'une caisse d'assurance du bétail en attribuer les avoirs à
@@ -858,13 +842,11 @@ Les actes législatifs suivants sont abrogés:
 6.
 7.
 8.
-
-1)
-2)
+9.
 
 loi du 25 septembre 1960 portant introduction de la loi sur l'agriculture,
 loi du 27 août 1981 instituant des contributions à l'exploitation,
-loi du 8 décembre 1963 portant introduction de la loi fédérale sur les cré dits d'investissements dans l'agriculture et l'aide aux exploitations paysannes,
+loi du 8 décembre 1963 portant introduction de la loi fédérale sur les crédits d'investissements dans l'agriculture et l'aide aux exploitations paysannes,
 loi du 20 janvier 1994 sur la Caisse des épizooties,
 loi du 5 février 1974 sur l'assurance du bétail,
 décret du 7 novembre 1974 concernant le Fonds des dommages causés
@@ -873,15 +855,6 @@ décret du 14 septembre 1989 sur l'octroi de contributions en faveur de la
 conversion d'exploitations agricoles à l'agriculture biologique,
 décret du 8 février 1982 concernant les subventions cantonales destinées
 à la propagation des races reconnues de chevaux, bovins et de menu bétail,
-RSB 916.141.1
-RSB 215.124.1
-
-17
-
-910.1
-
-9.
-
 arrêté du Grand Conseil du 14 septembre 1942 portant création d'une fondation «Aide aux paysans bernois».
 
 Art. 57
@@ -891,14 +864,23 @@ Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
 Berne, le 16 juin 1997
 
+1)
+2)
+
+RSB 916.141.1
+RSB 215.124.1
+
 Au nom du Grand Conseil,
 le président: Seiler
 le chancelier: Nuspliger
 
+17
 ACE n° 2684 du 19 novembre 1997:
 entrée en vigueur le 1er janvier 1998
 Approuvée par le Département fédéral de justice et police le 21 novembre
 1997
+
+910.1
 
 910.1
 
@@ -1124,8 +1106,73 @@ introduit
 18-088
 
 19
+Décision
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 910.1
+Entrée en vigueur
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 3
+Art. 13 al. 3
+Art. 29 al. 2
+Art. 36 al. 2
+Art. 36 al. 3
+Art. 40 al. 2
+Art. 43 al. 1
+Art. 45 al. 3
+Art. 47 al. 1
+Art. 47 al. 3
+
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+
+910.1
+
+20
 
 Tableau des modifications par disposition
 Elément
@@ -1133,6 +1180,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 3
 Art. 4 al. 1
 Titre 2.2
 Art. 10
@@ -1145,6 +1193,7 @@ Art. 12 al. 2, c
 Art. 12 al. 3
 Art. 13 al. 3
 Art. 13 al. 3
+Art. 13 al. 3
 Art. 14
 Titre 4
 Art. 26 al. 1
@@ -1153,6 +1202,7 @@ Art. 27
 Art. 27a
 Art. 28
 Art. 29 al. 1
+Art. 29 al. 2
 Titre 4a
 Art. 29a
 Art. 29a
@@ -1162,19 +1212,17 @@ Art. 29c
 Art. 29c
 Art. 29d
 Art. 29d
+Art. 36 al. 2
+Art. 36 al. 3
 Art. 36 al. 3
 Art. 38 al. 3
+Art. 40 al. 2
 Art. 42 al. 3
-Art. 47 al. 3
-Art. 49
-Art. 49 al. 1
-Art. 49 al. 1, a
-Art. 49 al. 1, a1
-Art. 51 al. 2
-Art. 51 al. 2, b
-Art. 51 al. 2, c
+Art. 43 al. 1
+Art. 45 al. 3
 
 16.06.1997
+17.02.2021
 14.06.2005
 06.06.2018
 06.06.2018
@@ -1187,6 +1235,7 @@ Art. 51 al. 2, c
 23.11.2011
 11.06.2009
 06.06.2018
+17.02.2021
 23.11.2011
 14.06.2005
 14.06.2005
@@ -1195,6 +1244,7 @@ Art. 51 al. 2, c
 14.06.2005
 14.06.2005
 14.06.2005
+17.02.2021
 14.06.2005
 29.11.2000
 14.06.2005
@@ -1204,20 +1254,18 @@ Art. 51 al. 2, c
 14.06.2005
 20.11.2000
 14.06.2005
+17.02.2021
 23.11.2011
+17.02.2021
 23.11.2011
+17.02.2021
 16.06.2011
-10.04.2008
-14.12.2004
-06.06.2018
-06.06.2018
-06.06.2018
-14.06.2005
-14.06.2005
-14.06.2005
+17.02.2021
+17.02.2021
 
 Entrée en vigueur
 01.01.1998
+01.04.2021
 01.01.2006
 01.01.2019
 01.01.2019
@@ -1230,6 +1278,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2011
 01.01.2019
+01.04.2021
 01.01.2013
 01.01.2006
 01.01.2006
@@ -1238,6 +1287,7 @@ Entrée en vigueur
 01.01.2006
 01.01.2006
 01.01.2006
+01.04.2021
 01.01.2006
 01.08.2001
 01.01.2006
@@ -1247,23 +1297,21 @@ Entrée en vigueur
 01.01.2006
 01.08.2001
 01.01.2006
+01.04.2021
 01.01.2013
+01.04.2021
 01.01.2013
+01.04.2021
 01.01.2012
-01.01.2009
-01.01.2007
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2006
-01.01.2006
-01.01.2006
+01.04.2021
+01.04.2021
 
 Modification
 
 Référence ROB
 
 première version
+titre modifié
 modifié
 modifié
 titre modifié
@@ -1279,10 +1327,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 abrogé
 abrogé
+modifié
 modifié
 abrogé
 titre modifié
@@ -1293,19 +1343,17 @@ titre modifié
 abrogé
 titre modifié
 abrogé
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
 modifié
 introduit
 modifié
 modifié
-abrogé
+modifié
+modifié
+modifié
+modifié
 
 97-126
+21-017
 05-142
 18-088
 18-088
@@ -1318,6 +1366,7 @@ abrogé
 12-29
 09-148, 10-44
 18-088
+21-017
 12-29
 05-142
 05-142
@@ -1326,6 +1375,7 @@ abrogé
 05-142
 05-142
 05-142
+21-017
 05-142
 01-43
 05-142
@@ -1335,10 +1385,75 @@ abrogé
 05-142
 01-43
 05-142
+21-017
 12-29
+21-017
 12-29
+21-017
 11-116
+21-017
+21-017
+
+21
+
+910.1
+
+Elément
+
+Décision
+
+Art. 47 al. 1
+Art. 47 al. 3
+Art. 47 al. 3
+Art. 49
+Art. 49 al. 1
+Art. 49 al. 1, a
+Art. 49 al. 1, a1
+Art. 51 al. 2
+Art. 51 al. 2, b
+Art. 51 al. 2, c
+
+17.02.2021
+10.04.2008
+17.02.2021
+14.12.2004
+06.06.2018
+06.06.2018
+06.06.2018
+14.06.2005
+14.06.2005
+14.06.2005
+
+Entrée en vigueur
+01.04.2021
+01.01.2009
+01.04.2021
+01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2006
+01.01.2006
+01.01.2006
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+
+21-017
 08-109
+21-017
 06-129
 18-088
 18-088
@@ -1346,7 +1461,3 @@ abrogé
 05-142
 05-142
 05-142
-
-910.1
-
-20

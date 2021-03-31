@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.1"
 title: "Kantonales Landwirtschaftsgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/101347/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201973/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19751"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 910.1
 
 Kantonales Landwirtschaftsgesetz (KLwG)
-vom 16.06.1997 (Stand 01.01.2019)
+vom 16.06.1997 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 118 des Bundesgesetzes vom 3. Oktober 1951 über die
@@ -22,9 +22,9 @@ Förderung der Landwirtschaft und die Erhaltung des Bauernstandes 1), Artikel
 56 des Bundesgesetzes vom 23. März 1962 über Investitionskredite und
 Betriebshilfe in der Landwirtschaft2), Artikel 59 des Tierseuchengesetzes vom 1.
 Juli 19663), Artikel 36 des Tierschutzgesetzes vom 9. März 1978 4), Artikel 18
-des Milchwirtschaftsbeschlusses 1988 vom 16. Dezember 19885), Artikel 35
+des Milchwirtschaftsbeschlusses 1988 vom 16. Dezember 1988 5), Artikel 35
 und 65 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz 6)
-und in Ausführung von Artikel 51 der Kantonsverfassung7),
+und in Ausführung von Artikel 51 der Kantonsverfassung 7),
 auf Antrag des Regierungsrates,
 beschliesst:
 
@@ -94,7 +94,7 @@ agrarpolitische, betriebswirtschaftliche, ökologische und sozioökonomische Her
 Soweit für das Erreichen dieser Ziele Staatsbeiträge zur Verfügung gestellt
 werden, sind diese nach Prioritäten geordnet und schwerpunktmässig einzusetzen.
 Art. 3
-2. Vollzug
+2. Vollzug *
 1
 Die Verwaltungsabläufe beim Vollzug der Agrarpolitik sind zu optimieren. Die
 Administration wird auf das unbedingt Notwendige beschränkt.
@@ -262,8 +262,9 @@ Die Dachorganisation der bernischen Tierschutzorganisationen ist befugt, gegen V
 führen.
 3
 
-Der Regierungsrat bezeichnet die zuständige Stelle der Volkswirtschaftsdirektion, eine Organisation oder eine Person, der in Strafverfahren betreffend Tierschutzdelikte als Behörde im Sinne von Artikel 104 Absatz 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO) 2) volle Parteirechte
-zukommen. *
+Der Regierungsrat bezeichnet die zuständige Stelle der Wirtschafts-, Energieund Umweltdirektion, eine Organisation oder eine Person, der in Strafverfahren
+betreffend Tierschutzdelikte als Behörde im Sinne von Artikel 104 Absatz 2 der
+Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (StPO) 2) volle Parteirechte zukommen. *
 4
 
 Die Rechte gemäss Absatz 2 und 3 stehen ihr nicht zu, soweit es um Tierversuche geht.
@@ -322,7 +323,7 @@ Massnahmen gegen Bodenbelastungen erlassen.
 Art. 19
 Gewässerschutz und Luft
 1
-Der Kanton kann Massnahmen zur Verringerung der Belastung von Gewässern und Luft durch Emissionen aus der Landwirtschaft treffen oder unterstüt zen.
+Der Kanton kann Massnahmen zur Verringerung der Belastung von Gewässern und Luft durch Emissionen aus der Landwirtschaft treffen oder unterstützen.
 2
 
 Er kann Massnahmen für eine umweltgerechte Lagerung und Verwendung
@@ -407,11 +408,7 @@ Die Zentren stellen die Beratung in der Region sicher.
 2
 
 Sie erbringen bei Bedarf Leistungsangebote gemäss der Berufsbildungsgesetzgebung.
-Art. 27a *
-
-…
-
-Art. 28 *
+Art. 27a–28 *
 
 …
 
@@ -423,8 +420,8 @@ Kantonen, Institutionen oder Organisationen Verträge abzuschliessen und die
 entsprechenden Beitragsverpflichtungen einzugehen. *
 2
 
-Er kann diese Zuständigkeit durch Verordnung der Volkswirtschaftsdirektion
-übertragen.
+Er kann diese Zuständigkeit durch Verordnung der Wirtschafts-, Energie- und
+Umweltdirektion übertragen. *
 3
 
 Für die Beteiligung an Bauten bleiben die ordentlichen Finanzbefugnisse vorbehalten.
@@ -438,27 +435,20 @@ Landwirtschaft und der bäuerlichen Hauswirtschaft Gebühren.
 
 Die Kosten für Kursunterlagen und Material übernehmen die Teilnehmenden.
 
-Art. 29b *
+Art. 29b–29d *
 
 …*
-
-Art. 29c *
-
-…*
-
-Art. 29d *
-
-…*
-
-9
-
-910.1
 
 5 Strukturverbesserungen
 Art. 30
 Förderung
 1
 Der Kanton fördert Strukturverbesserungen.
+
+9
+
+910.1
+
 2
 
 Er unterstützt im Rahmen einzelbetrieblicher Förderungsmassnahmen Hauptund Zuerwerbsbetriebe. Im Berggebiet und in der voralpinen Hügelzone kann
@@ -505,25 +495,25 @@ Art. 33
 Landwirtschaftliche Bodenverbesserungen sind Massnahmen oder Werke, die
 bezwecken,
 a
+b
+c
+d
 
 die Bewirtschaftungsstrukturen zu verbessern und die Bewirtschaftung zu
 erleichtern,
+die Ertragsfähigkeit des Bodens zu erhalten oder zu verbessern,
+den Boden vor Verwüstung oder Zerstörung durch Naturereignisse zu
+schützen,
+den ökologischen Wert der Landschaft zu erhöhen,
 
 910.1
 
 10
 
-b
-c
-
-die Ertragsfähigkeit des Bodens zu erhalten oder zu verbessern,
-den Boden vor Verwüstung oder Zerstörung durch Naturereignisse zu
-schützen,
-d
-den ökologischen Wert der Landschaft zu erhöhen,
 e
-die wirtschaftliche Nutzung von Pachtland zu ermöglichen oder
 f
+
+die wirtschaftliche Nutzung von Pachtland zu ermöglichen oder
 die dezentrale Besiedelung aufrechtzuerhalten.
 2
 Als Bodenverbesserungen gelten ebenfalls Massnahmen, die darauf ausgerichtet sind, Unterhaltsarbeiten oder ähnliches gemeinschaftlich durchzuführen.
@@ -551,12 +541,13 @@ unterstützungswürdig bezeichnet oder in denen es den Kanton berechtigt oder
 verpflichtet, Massnahmen zu treffen, Finanzhilfen leisten.
 2
 
-Die Finanzhilfen werden Bewirtschafterinnen oder Bewirtschaftern, Tierhalterinnen oder Tierhaltern, Trägerinnen und Trägern innovativer Projekte sowie
-von Bodenverbesserungen und Gemeinden ausgerichtet.
+Die Finanzhilfen werden Bewirtschafterinnen und Bewirtschaftern, Tierhalterinnen und Tierhaltern, Trägerinnen und Trägern innovativer Projekte sowie von
+Bodenverbesserungen und Gemeinden ausgerichtet. *
 3
 
 Sie können auch durch öffentlich-rechtlichen Vertrag zugesprochen werden.
-Bei Streitigkeiten aus dem Vertrag erlässt die zuständige Stelle der Volkswirt schaftsdirektion eine anfechtbare Verfügung. *
+Bei Streitigkeiten aus dem Vertrag erlässt die zuständige Stelle der
+Wirtschafts-, Energie- und Umweltdirektion eine anfechtbare Verfügung. *
 Art. 37
 Abgeltungen
 1
@@ -607,8 +598,9 @@ Gewährung von Darlehen für Strukturverbesserungen und Betriebshilfen weiterver
 2
 
 Die Höhe dieser Darlehen darf jährlich nicht mehr als zehn Prozent der
-Staatsbeiträge des Amtes für Landwirtschaft und gesamthaft nicht mehr als 60
-Prozent des durchschnittlichen Voranschlages der letzten zehn Jahre ab erstmaliger Zahlung betragen.
+Staatsbeiträge des Amtes für Landwirtschaft und Natur und gesamthaft nicht
+mehr als 60 Prozent des durchschnittlichen Voranschlages der letzten zehn
+Jahre ab erstmaliger Zahlung betragen. *
 3
 
 Der Kanton trägt einen allfälligen Verlust aus diesen Darlehen.
@@ -646,8 +638,8 @@ Falls der die Rückerstattung auslösende Tatbestand im Zuge einer Strukturanpas
 Art. 43
 Vollzug
 1
-Die Volkswirtschaftsdirektion vollzieht die Gesetzgebung von Bund und
-Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten als zuständig erklärt.
+Die Wirtschafts-, Energie- und Umweltdirektion vollzieht die Gesetzgebung
+von Bund und Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten als zuständig erklärt. *
 Art. 44
 Mitwirkungspflicht
 1
@@ -674,7 +666,9 @@ Der Regierungsrat kann geeigneten Dritten durch Verordnung Vollzugsaufgaben im B
 Er kann der Bernischen Stiftung für Agrarkredite (BAK) den Vollzug der Strukturverbesserungsmassnahmen sowie der sozialen Begleitmassnahme übertragen.
 3
 
-Die Volkswirtschaftsdirektion kann im Rahmen des Vollzugs der Landwirtschaftsgesetzgebung mittels Leistungsvereinbarungen geeignete Dritte beiziehen.
+Die Wirtschafts-, Energie- und Umweltdirektion kann im Rahmen des Vollzugs
+der Landwirtschaftsgesetzgebung mittels Leistungsvereinbarungen geeignete
+Dritte beiziehen. *
 
 9 Rechtspflege
 Art. 46
@@ -685,14 +679,14 @@ Landwirtschaftsgesetzgebung stützen, kann Einsprache erhoben werden, sofern die
 Art. 47
 Beschwerde
 1
-Verfügungen und Einspracheentscheide, die sich auf die Landwirtschaftsgesetzgebung stützen, unterliegen der Beschwerde an die Volkswirtschaftsdirektion.
+Verfügungen und Einspracheentscheide, die sich auf die Landwirtschaftsgesetzgebung stützen, unterliegen der Beschwerde an die Wirtschafts-, Energieund Umweltdirektion. *
 2
 
 Vorbehalten bleiben der Ausschluss des Rechtsmittelwegs gemäss Artikel 48
 sowie die Zuständigkeiten anderer Instanzen nach der besonderen Gesetzgebung.
 3
 
-Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)). *
+Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
 Art. 48
 Ausnahmen
 1
@@ -900,6 +894,7 @@ Beschluss
 06.06.2018
 06.06.2018
 06.06.2018
+17.02.2021
 
 Inkrafttreten
 01.01.1998
@@ -943,6 +938,7 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
 
 Element
 Erlass
@@ -986,6 +982,7 @@ Art. 13 Abs. 3
 Art. 49 Abs. 1
 Art. 49 Abs. 1, a
 Art. 49 Abs. 1, a1
+Art. 3
 
 Änderung
 Erstfassung
@@ -1029,6 +1026,7 @@ geändert
 geändert
 geändert
 eingefügt
+Titel geändert
 
 BAG-Fundstelle
 97-126
@@ -1072,14 +1070,73 @@ BAG-Fundstelle
 18-088
 18-088
 18-088
+21-017
 
 910.1
+Beschluss
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 18
+Inkrafttreten
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Element
+Art. 13 Abs. 3
+Art. 29 Abs. 2
+Art. 36 Abs. 2
+Art. 36 Abs. 3
+Art. 40 Abs. 2
+Art. 43 Abs. 1
+Art. 45 Abs. 3
+Art. 47 Abs. 1
+Art. 47 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+
+19
+
+910.1
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3
 Art. 4 Abs. 1
 Titel 2.2
 Art. 10
@@ -1092,6 +1149,7 @@ Art. 12 Abs. 2, c
 Art. 12 Abs. 3
 Art. 13 Abs. 3
 Art. 13 Abs. 3
+Art. 13 Abs. 3
 Art. 14
 Titel 4
 Art. 26 Abs. 1
@@ -1100,6 +1158,7 @@ Art. 27
 Art. 27a
 Art. 28
 Art. 29 Abs. 1
+Art. 29 Abs. 2
 Titel 4a
 Art. 29a
 Art. 29a
@@ -1109,20 +1168,19 @@ Art. 29c
 Art. 29c
 Art. 29d
 Art. 29d
+Art. 36 Abs. 2
+Art. 36 Abs. 3
 Art. 36 Abs. 3
 Art. 38 Abs. 3
+Art. 40 Abs. 2
 Art. 42 Abs. 3
-Art. 47 Abs. 3
-Art. 49
-Art. 49 Abs. 1
-Art. 49 Abs. 1, a
-Art. 49 Abs. 1, a1
-Art. 51 Abs. 2
-Art. 51 Abs. 2, b
-Art. 51 Abs. 2, c
+Art. 43 Abs. 1
+Art. 45 Abs. 3
+Art. 47 Abs. 1
 
 Beschluss
 16.06.1997
+17.02.2021
 14.06.2005
 06.06.2018
 06.06.2018
@@ -1135,6 +1193,7 @@ Beschluss
 23.11.2011
 11.06.2009
 06.06.2018
+17.02.2021
 23.11.2011
 14.06.2005
 14.06.2005
@@ -1143,6 +1202,7 @@ Beschluss
 14.06.2005
 14.06.2005
 14.06.2005
+17.02.2021
 14.06.2005
 29.11.2000
 14.06.2005
@@ -1152,20 +1212,19 @@ Beschluss
 14.06.2005
 20.11.2000
 14.06.2005
+17.02.2021
 23.11.2011
+17.02.2021
 23.11.2011
+17.02.2021
 16.06.2011
-10.04.2008
-14.12.2004
-06.06.2018
-06.06.2018
-06.06.2018
-14.06.2005
-14.06.2005
-14.06.2005
+17.02.2021
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.01.1998
+01.04.2021
 01.01.2006
 01.01.2019
 01.01.2019
@@ -1178,6 +1237,7 @@ Inkrafttreten
 01.01.2013
 01.01.2011
 01.01.2019
+01.04.2021
 01.01.2013
 01.01.2006
 01.01.2006
@@ -1186,6 +1246,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+01.04.2021
 01.01.2006
 01.08.2001
 01.01.2006
@@ -1195,20 +1256,19 @@ Inkrafttreten
 01.01.2006
 01.08.2001
 01.01.2006
+01.04.2021
 01.01.2013
+01.04.2021
 01.01.2013
+01.04.2021
 01.01.2012
-01.01.2009
-01.01.2007
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2006
-01.01.2006
-01.01.2006
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+Titel geändert
 geändert
 geändert
 Titel geändert
@@ -1224,10 +1284,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 aufgehoben
 Titel geändert
@@ -1238,20 +1300,19 @@ Titel geändert
 aufgehoben
 Titel geändert
 aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 97-126
+21-017
 05-142
 18-088
 18-088
@@ -1264,6 +1325,7 @@ BAG-Fundstelle
 12-29
 09-148, 10-44
 18-088
+21-017
 12-29
 05-142
 05-142
@@ -1272,6 +1334,7 @@ BAG-Fundstelle
 05-142
 05-142
 05-142
+21-017
 05-142
 01-43
 05-142
@@ -1281,10 +1344,65 @@ BAG-Fundstelle
 05-142
 01-43
 05-142
+21-017
 12-29
+21-017
 12-29
+21-017
 11-116
+21-017
+21-017
+21-017
+
+910.1
+Element
+Art. 47 Abs. 3
+Art. 47 Abs. 3
+Art. 49
+Art. 49 Abs. 1
+Art. 49 Abs. 1, a
+Art. 49 Abs. 1, a1
+Art. 51 Abs. 2
+Art. 51 Abs. 2, b
+Art. 51 Abs. 2, c
+
+20
+Beschluss
+10.04.2008
+17.02.2021
+14.12.2004
+06.06.2018
+06.06.2018
+06.06.2018
+14.06.2005
+14.06.2005
+14.06.2005
+
+Inkrafttreten
+01.01.2009
+01.04.2021
+01.01.2007
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2006
+01.01.2006
+01.01.2006
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
 08-109
+21-017
 06-129
 18-088
 18-088
@@ -1292,7 +1410,3 @@ BAG-Fundstelle
 05-142
 05-142
 05-142
-
-19
-
-910.1
