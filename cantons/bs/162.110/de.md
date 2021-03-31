@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.110"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/3859/show_as_json"
+version: "2021-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.110/versions/5224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3437"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zum Personalgesetz \*
 
-Vom 27. Juni 2000 (Stand 1. Juli 2016)
+Vom 27. Juni 2000 (Stand 1. April 2021)
 
 Der Regierungsrat des Kantons Basel Stadt,
 
@@ -31,6 +31,7 @@ erlässt folgende Verordnung:
 - b) Nebenämter
 - c) Massnahmen
 - d) Bewährungsfrist
+- d<sup>bis</sup>) \* Kündigung
 - e) Abfindung
 - f) Personalrekurskommission
 
@@ -40,12 +41,12 @@ erlässt folgende Verordnung:
 
 # B. Die Anstellung
 
-###### § 3 \* Anstellungsbehörden
+###### § 3 Anstellungsbehörden
 
-<sup>1</sup> Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin bzw. einem Departementsvorsteher direkt unterstellten Funktionen sowie für nachfolgende, spezielle Funktionen:
+<sup>1</sup> Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin oder einem Departementsvorsteher direkt unterstellten Funktionen sowie der Vizestaatsschreiberin oder des Vizestaatsschreibers. \*
 
-- a) Vizestaatsschreiberin oder Vizestaatsschreiber
-- b) Die in § 13 Abs. 1 der Verordnung über die Sicherstellung der Regierungs- und Verwaltungstätigkeit in besonderen und ausserordentlichen Lagen vom 27. Juni 2006 genannten Funktionen.
+- a) \* …
+- b) \* …
 
 ###### § 4 Schweizer Bürgerrecht
 
@@ -55,6 +56,20 @@ erlässt folgende Verordnung:
 - b) Funktionen des Militärs Basel-Stadt, welche Disziplinargewalt gegenüber Angehörigen der Armee auszuüben haben
 - c) \* Funktionen des Bevölkerungsschutzes Basel-Stadt, welche die Überweisungen mit Antrag an die Staatsanwaltschaft vornehmen und/oder im Instruktionsbereich tätig sind
 - d) \* ...
+
+###### § 4a \* Probezeit bei verwaltungsinternem Stellenwechsel
+
+<sup>1</sup> Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung kann im Anstellungsvertrag eine Probezeit vereinbart werden:
+
+- a) wenn Mitarbeitende die Stelle freiwillig wechseln;
+- b) wenn Auszubildende nach Abschluss der Ausbildung unbefristet angestellt werden;
+- c) wenn Praktikantinnen und Praktikanten nach Abschluss eines Praktikums unbefristet angestellt werden.
+
+<sup>2</sup> Für die Probezeit nach Abs. 1 lit. a gelten die Kündigungsfristen gemäss § 28 des Personalgesetzes.
+
+###### § 4b \* Probezeit nach Eingliederungsmassnahmen
+
+<sup>1</sup> Erfolgt nach der Absolvierung einer Eingliederungsmassnahme eine öffentlich-rechtliche Anstellung, kann im Anstellungsvertrag eine Probezeit vereinbart werden.
 
 # C. Nebenämter
 
@@ -81,6 +96,30 @@ erlässt folgende Verordnung:
 ###### § 8 Ansprüche bei Ausscheiden aus dem Nebenamt
 
 <sup>1</sup> Mit dem Ausscheiden aus dem Nebenamt erlischt der Anspruch auf Leistungen des Kantons. Insbesondere besteht kein Anspruch auf eine Abfindung.
+
+###### § 8b \* Arbeitskleidung
+
+<sup>1</sup> Den Mitarbeitenden werden je nach Funktion und Aufgabe die für die berufliche Aufgabenerfüllung erforderliche Schutzkleidung sowie die vorgeschriebenen Uniformen zur Verfügung gestellt oder entschädigt.
+
+<sup>2</sup> Die Mitarbeitenden haben für das Tragen von Zivilkleidung nur dann Anspruch auf eine angemessene Entschädigung:
+
+- a) wenn die Kleidung wegen der besonderen Arbeit ausserordentlich stark abgenutzt oder verschmutzt wird;
+- b) wenn betreffend die Auswahl der Kleidung aufgrund von Vorgaben des Arbeitgebers keine Wahlfreiheit besteht und die Kleidung zur privaten Nutzung ungeeignet ist;
+- c) wenn während der Arbeit eine Uniform oder eine Schutzkleidung getragen werden muss, jedoch aufgrund von Vorgaben des Arbeitgebers für zeitlich befristete Einsätze Zivilkleidung zu tragen ist und diesbezüglich keine Wahlfreiheit besteht.
+
+<sup>3</sup> Die Reinigung und Instandhaltung der Arbeitskleidung erfolgt grundsätzlich durch die Mitarbeitenden.
+
+<sup>4</sup> Die Dienststellen können für ihre Bereiche ergänzende Regelungen erlassen. Diese unterliegen der Genehmigung durch die Departementsvorsteherin oder den Departementsvorsteher.
+
+###### § 8c \* Kostenvorschuss für Anwaltskosten
+
+<sup>1</sup> Mitarbeitende, gegen die im Zusammenhang mit ihrer Tätigkeit von der Polizei oder der Staatsanwaltschaft ein Vorverfahren eingeleitet wird, können den Arbeitgeber um einen Kostenvorschuss für die Anwaltskosten ersuchen.
+
+<sup>2</sup> Zuständig zur Gewährung eines Kostenvorschusses ist bis zur Einstellung des Vorverfahrens, dem Erlass eines Strafbefehls oder der Anklageerhebung die oder der Departementsvorstehende. Für die Periode danach entscheidet der Regierungsrat über die Gewährung von Rechtsschutz gemäss § 15 des Personalgesetzes.
+
+<sup>3</sup> Werden Mitarbeitende verurteilt, so haben sie den ihnen vom Arbeitgeber bezahlten Kostenvorschuss für Anwaltskosten vollständig zurückzuzahlen, sofern sie ihre Dienstpflichten vorsätzlich oder grobfahrlässig verletzt haben.
+
+<sup>4</sup> Die Mitarbeitenden haben den ihnen bezahlten Kostenvorschuss für Anwaltskosten zurückzuzahlen, wenn und soweit dieser und allfällige Leistungen Dritter zusammen die entstandenen Gesamtkosten übersteigt.
 
 # D. Massnahmen
 
@@ -129,6 +168,17 @@ erlässt folgende Verordnung:
 
 <sup>5</sup> Ein Rekurs gegen eine vorsorgliche Massnahme hat keine aufschiebende Wirkung. \*
 
+## IV. Versetzung nach § 12 Abs. 3 des Personalgesetzes \*
+
+###### § 13a \* Betriebliches Erfordernis
+
+<sup>1</sup> Eine Versetzung aus betrieblichen Gründen kann insbesondere dann angeordnet werden, wenn Mitarbeitende an der bisherigen Stelle nicht weiterbeschäftigt werden können:
+
+- a) wegen einer Reorganisation;
+- b) wegen eines vollständigen oder teilweisen Entfalls der gemäss Stellenbeschreibung auszuübenden Aufgaben;
+- c) wegen einer Veränderung des Anforderungsprofils der Stelle durch neue Vorschriften oder neue Aufgaben;
+- d) wegen eines gestörten Betriebsklimas, welches die Sicherstellung des geordneten Vollzugs der Aufgaben beeinträchtigt.
+
 # E. Bewährungsfrist
 
 ###### § 14 Zuständigkeit und Formvorschrift
@@ -140,6 +190,12 @@ erlässt folgende Verordnung:
 ###### § 15 Anfechtbarkeit der Bewährungsfrist
 
 <sup>1</sup> Die Auferlegung der Bewährungsfrist kann nicht selbständig mittels Rekurs angefochten werden. Allfällige Einwendungen gegen die Auferlegung einer Bewährungsfrist können im Rahmen eines nachfolgenden Rekursverfahrens gegen eine Kündigung oder eine rekursfähige Massnahme im Sinne von § 24 Abs. 2 oder § 25 des Personalgesetzes geltend gemacht werden.
+
+# E<sup>bis</sup>. Kündigung \*
+
+###### § 15a \* Keine aufschiebende Wirkung
+
+<sup>1</sup> Einem Rekurs gegen eine fristlose Kündigung gemäss § 32 des Personalgesetzes oder gegen eine Kündigung aufgrund schwerer Pflichtverletzung gemäss § 30 Abs. 2 lit. d des Personalgesetzes kommt keine aufschiebende Wirkung zu.
 
 # F. Abfindung
 
@@ -175,7 +231,7 @@ erlässt folgende Verordnung:
 
 ###### § 21 Entzug oder Wiederherstellung der aufschiebenden Wirkung
 
-<sup>1</sup> Die Präsidentin bzw. der Präsident der Personalrekurskommission kann auf Antrag einer Partei die aufschiebende Wirkung des Rekurses entziehen oder die von der Anstellungsbehörde entzogene aufschiebende Wirkung wieder herstellen.
+<sup>1</sup> Die Präsidentin bzw. der Präsident der Personalrekurskommission kann auf Antrag einer Partei die aufschiebende Wirkung des Rekurses entziehen bzw. die von der Anstellungsbehörde oder gemäss dieser Verordnung entzogene aufschiebende Wirkung wieder herstellen. \*
 
 ###### § 22 Prozessvertretung bei Streitigkeiten über Diskriminierungen im Erwerbsleben
 
@@ -211,6 +267,8 @@ erlässt folgende Verordnung:
 
 <sup>3</sup> Die als privatrechtlich bezeichneten Arbeitsverträge sind bis spätestens 30. Juni 2001 durch öffentlich-rechtliche Arbeitsverträge zu ersetzen. Sofern von zuständiger Behörde schriftlich eine günstigere Regelung gewährleistet worden ist und diese günstigere Regelung nicht in Widerspruch zu den gesetzlichen Bestimmungen steht, ist sie in den öffentlich-rechtlichen Arbeitsvertrag zu übernehmen.
 
+*Schlussbestimmung*
+
 Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2000 wirksam.[^3]
 
 KB 08.07.2000
@@ -222,13 +280,25 @@ KB 08.07.2000
 | 27.06.2000 | 01.07.2000 | Erlass | Erstfassung | KB 08.07.2000 |
 | 11.12.2007 | 16.12.2007 | Erlasstitel | geändert | - |
 | 11.12.2007 | 16.12.2007 | § 1 | totalrevidiert | - |
-| 11.12.2007 | 16.12.2007 | § 3 | totalrevidiert | - |
 | 11.12.2007 | 16.12.2007 | § 4 Abs. 1, lit. d) | aufgehoben | - |
 | 11.12.2007 | 16.12.2007 | § 9 | totalrevidiert | - |
 | 11.12.2007 | 16.12.2007 | § 13 Abs. 5 | eingefügt | - |
 | 11.12.2007 | 16.12.2007 | § 19 Abs. 2 | geändert | - |
 | 24.11.2009 | 29.11.2009 | § 16 | totalrevidiert | - |
 | 28.06.2016 | 01.07.2016 | § 4 Abs. 1, lit. c) | geändert | KB 02.07.2016 |
+| 30.03.2021 | 01.04.2021 | § 1 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 3 Abs. 1 | geändert | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 3 Abs. 1, lit. a) | aufgehoben | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 3 Abs. 1, lit. b) | aufgehoben | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 4a | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 4b | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 8b | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 8c | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | Titel IV. | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 13a | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | Titel E<sup>bis</sup>. | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 15a | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 01.04.2021 | § 21 Abs. 1 | geändert | KB 03.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -237,13 +307,25 @@ KB 08.07.2000
 | Erlass | 27.06.2000 | 01.07.2000 | Erstfassung | KB 08.07.2000 |
 | Erlasstitel | 11.12.2007 | 16.12.2007 | geändert | - |
 | § 1 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
-| § 3 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
+| § 1 Abs. 1, lit. d<sup>bis</sup>) | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| § 3 Abs. 1 | 30.03.2021 | 01.04.2021 | geändert | KB 03.04.2021 |
+| § 3 Abs. 1, lit. a) | 30.03.2021 | 01.04.2021 | aufgehoben | KB 03.04.2021 |
+| § 3 Abs. 1, lit. b) | 30.03.2021 | 01.04.2021 | aufgehoben | KB 03.04.2021 |
 | § 4 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 4 Abs. 1, lit. d) | 11.12.2007 | 16.12.2007 | aufgehoben | - |
+| § 4a | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| § 4b | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| § 8b | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| § 8c | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
 | § 9 | 11.12.2007 | 16.12.2007 | totalrevidiert | - |
 | § 13 Abs. 5 | 11.12.2007 | 16.12.2007 | eingefügt | - |
+| Titel IV. | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| § 13a | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| Titel E<sup>bis</sup>. | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
+| § 15a | 30.03.2021 | 01.04.2021 | eingefügt | KB 03.04.2021 |
 | § 16 | 24.11.2009 | 29.11.2009 | totalrevidiert | - |
 | § 19 Abs. 2 | 11.12.2007 | 16.12.2007 | geändert | - |
+| § 21 Abs. 1 | 30.03.2021 | 01.04.2021 | geändert | KB 03.04.2021 |
 
 [^1]: SG 162.100.
 [^2]: § 12 redaktionell berichtigt.
