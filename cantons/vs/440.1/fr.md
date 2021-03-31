@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2019-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/2480/show_as_json"
+version: "2021-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.1/versions/2880/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "lexwork"
 ---
@@ -15,13 +15,13 @@ Loi<br>sur la promotion de la culture
 
 (LPrC)
 
-du 15.11.1996 (état 01.01.2019)
+du 15.11.1996 (état 01.04.2021)
 
 Le Grand Conseil du canton du Valais
 
 vu les articles 31 et 42 de la Constitution cantonale;
 
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, \*
 
 ordonne:
 
@@ -129,13 +129,15 @@ ordonne:
 - a) les legs, les dons et toutes les autres ressources qui peuvent lui être affectées;
 - b) \* le produit de la fortune du fonds.
 
-###### Art. 15 Animation artistique des bâtiments
+###### Art. 15 Intervention artistique sur les constructions \*
 
-<sup>1</sup> Les budgets de construction ou de rénovation importante de bâtiments de l'Etat ou de ses institutions comprennent un montant réservé à l'animation artistique.
+<sup>1</sup> Lorsque l’Etat, ses institutions ou ses établissements en sont les maîtres d’ouvrage, les budgets de construction ou de restauration importante de bâtiments, d’ouvrages d’art ainsi que de constructions et aménagements de génie civil qui représentent un intérêt social, culturel ou touristique comprennent un montant réservé à l’intervention artistique. Ce montant représente un pourcentage de l’ensemble du budget dédié à la construction qui figure dans le règlement sur la promotion de la culture. La somme réservée à l'intervention artistique n'est cependant jamais supérieure à 600'000 francs (indice des prix à la consommation mai 2020 = 100). \*
 
-<sup>2</sup> Le Conseil d'Etat édicte des dispositions sur le mode de calcul des montants à réserver, compte tenu de l'affectation du bâtiment ainsi que du genre et du coût des travaux.
+<sup>2</sup> Lorsque le maître d’ouvrage d’une construction ou d’une rénovation importante au sens de l’alinéa 1 est une commune, une association de communes ou une institution de droit public et que cette construction est subventionnée par l’Etat, le maître d’ouvrage peut prévoir une intervention artistique, le cas échéant, celle-ci est mise au bénéfice de la subvention cantonale au même titre que la construction elle-même. \*
 
-<sup>3</sup> Lorsque la construction ou la rénovation d'un bâtiment communal ou intercommunal affecté à l'usage public est subventionnée par l'Etat, les dépenses relatives à l'animation artistique sont subventionnées dans la même proportion que les autres dépenses et ce conformément aux dispositions de l'alinéa 2.
+<sup>3</sup> Le Conseil d’Etat édicte un règlement sur le mode de calcul des montants à réserver et sur les taux et la nature des constructions et travaux qui peuvent faire l’objet d’une subvention. \*
+
+<sup>4</sup> Le Conseil d’Etat fixe dans le règlement les modalités de conservation des interventions artistiques. \*
 
 ## 2.2 Organisation
 
@@ -477,12 +479,19 @@ RCV RO/AGS 1997 f 43, 336 | d 46, 345
 | 15.06.2018 | 01.01.2019 | Art. 20c | introduit | RO/AGS 2019-006, 2019-007 |
 | 15.06.2018 | 01.01.2019 | Art. 20d | introduit | RO/AGS 2019-006, 2019-007 |
 | 15.06.2018 | 01.01.2019 | Art. 20e | introduit | RO/AGS 2019-006, 2019-007 |
+| 15.06.2018 | 01.04.2021 | Préambule | modifié | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 | titre modifié | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 al. 1 | modifié | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 al. 2 | modifié | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 al. 3 | modifié | RO/AGS 2021-048, 2021-049 |
+| 15.06.2018 | 01.04.2021 | Art. 15 al. 4 | introduit | RO/AGS 2021-048, 2021-049 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.11.1996 | 01.07.1997 | première version | RO/AGS 1997 f 43, 336 \| d 46, 345 |
+| Préambule | 15.06.2018 | 01.04.2021 | modifié | RO/AGS 2021-048, 2021-049 |
 | Art. 1 al. 2 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2019-006, 2019-007 |
 | Art. 1 al. 2, a) | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2019-006, 2019-007 |
 | Art. 1 al. 2, b) | 15.06.2018 | 01.01.2019 | introduit | RO/AGS 2019-006, 2019-007 |
@@ -490,6 +499,11 @@ RCV RO/AGS 1997 f 43, 336 | d 46, 345
 | Art. 6 al. 3 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2019-006, 2019-007 |
 | Art. 14 al. 1, b) | 12.03.2014 | 01.01.2015 | abrogé | BO/Abl. 15/2014 |
 | Art. 14 al. 1, b) | 10.11.2016 | 01.01.2018 | remis en vigueur | BO/Abl. 49/2016, 34/2017 |
+| Art. 15 | 15.06.2018 | 01.04.2021 | titre modifié | RO/AGS 2021-048, 2021-049 |
+| Art. 15 al. 1 | 15.06.2018 | 01.04.2021 | modifié | RO/AGS 2021-048, 2021-049 |
+| Art. 15 al. 2 | 15.06.2018 | 01.04.2021 | modifié | RO/AGS 2021-048, 2021-049 |
+| Art. 15 al. 3 | 15.06.2018 | 01.04.2021 | modifié | RO/AGS 2021-048, 2021-049 |
+| Art. 15 al. 4 | 15.06.2018 | 01.04.2021 | introduit | RO/AGS 2021-048, 2021-049 |
 | Titre 3 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2019-006, 2019-007 |
 | Art. 19 | 15.06.2018 | 01.01.2019 | titre modifié | RO/AGS 2019-006, 2019-007 |
 | Art. 19 al. 1 | 15.06.2018 | 01.01.2019 | modifié | RO/AGS 2019-006, 2019-007 |
