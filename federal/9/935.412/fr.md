@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/530"
 title: "Ordonnance du 12 août 2015 sur le système de traitement des données relatives aux prestations de sécurité privées (OTPSP)"
 short: "OTPSP"
 lang: "fr"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20150901/fr/xml/fedlex-data-admin-ch-eli-cc-2015-530-20150901-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-530-20210401-fr-xml-7.xml"
 format: "akn"
 ---
 
 935.412
 
-Ordonnance<br>sur le système de traitement des données relatives <br>aux prestations de sécurité privées
+Ordonnance <br>sur le système de traitement des données relatives <br>aux prestations de sécurité privées
 
 (OTPSP)
 
-du 12 août 2015 (Etat le 1<sup>er</sup> septembre 2015)
+du 12 août 2015 (État le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -86,7 +86,12 @@ Tout document relatif aux affaires enregistrées électroniquement peut être en
 
 ###### Art. 9 Sécurité des données
 
-<sup>1</sup> La sécurité des données et la sécurité informatique sont régies par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^4], par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^5] et par les directives du Conseil fédéral du 14 août 2013 concernant la sécurité des TIC dans l’administration fédérale[^6].
+<sup>1</sup>
+
+La sécurité des données et la sécurité informatique sont régies par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^4];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^5].[^6]
 
 <sup>2</sup> La DP édicte un règlement relatif au traitement des données. Celui-ci définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -157,7 +162,7 @@ Annexe 3
 
 # Données relatives au mandant et au destinataire des prestations de sécurité privées
 
-- 1. Nom ou désignation : personne physique ou morale, organisation internationale, gouvernement, groupe, etc.
+- 1. Nom ou désignation: personne physique ou morale, organisation internationale, gouvernement, groupe, etc.
 - 2. Pour les personnes physiques: date de naissance
 - 3. Lieu d’exécution de l’activité envisagée
 - 4. Indications sur le poste: fonction, rôle, rang, position, etc.
@@ -167,5 +172,5 @@ Annexe 3
 [^2]: RS 935.41
 [^3]: RS 935.411
 [^4]: RS 235.11
-[^5]: RS 172.010.58
-[^6]: FF 2013 6003
+[^5]: RS 120.73
+[^6]: Nouvelle teneur selon l’annexe ch. 36 de l’O du 24 février 2021, en vigueur depuis le 1er avril 2021 (RO 2021 132).
