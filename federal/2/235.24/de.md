@@ -4,8 +4,8 @@ sr: "235.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/21"
 title: "Verordnung vom 9. Dezember 2011 über das Informationssystem EDAssist+"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/21/20160901/de/xml/fedlex-data-admin-ch-eli-cc-2012-21-20160901-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/21/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2012-21-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über das Informationssystem EDAssist+
 
-vom 9. Dezember 2011 (Stand am 1. September 2016)
+vom 9. Dezember 2011 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -141,7 +141,12 @@ EDAssist+ besteht aus den folgenden Bereichen:
 
 ###### Art. 16 Daten- und Informatiksicherheit
 
-<sup>1</sup> Die Daten- und Informatiksicherheit richtet sich nach der Verordnung vom 14. Juni 1993[^8] zum Bundesgesetz über den Datenschutz und nach Artikel 10 der Bundesinformatikverordnung vom 9. Dezember 2011[^9].
+<sup>1</sup>
+
+Die Daten- und die Informatiksicherheit richten sich nach:
+
+- a. der Verordnung vom 14. Juni 1993[^8] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^9].[^10]
 
 <sup>2</sup> Die KD erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -161,7 +166,7 @@ Die Zugriffe und die Änderungen in EDAssist+ werden laufend protokolliert. Die 
 
 ###### Art. 19 Änderung bisherigen Rechts
 
-…[^10]
+...[^11]
 
 ###### Art. 20 Inkrafttreten
 
@@ -200,7 +205,7 @@ Anhang 2
 - 7. Kontaktangaben (Telefon, Fax, E-Mail)
 - 8. Heimatorte
 - 9. Nationalitäten
-- 10. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^11] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer)
+- 10. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^12] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer)
 - 11. Ereignis
 - 12. Unterstützungsbedarf
 - 13. Angaben zur Kontaktperson (Namen, Vornamen, Adressen, Kontaktangaben, Sprachen und Geschlecht)
@@ -239,7 +244,7 @@ Anhang 4
 - 7. Kontaktangaben (Telefon, Fax, E-Mail)
 - 8. Heimatorte
 - 9. Nationalitäten
-- 10. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^12] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer)
+- 10. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer)
 - 11. Ereignis
 - 12. Unterstützungsbedarf
 - 13. Angaben zur Kontaktperson (Namen, Vornamen, Adressen, Kontaktangaben, Sprachen und Geschlecht)
@@ -280,7 +285,7 @@ Anhang 6
 - 7. Kontaktangaben (Telefon, Fax, E-Mail)
 - 8. Heimatorte
 - 9. Nationalitäten
-- 10. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^13] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer)
+- 10. Versichertennummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^14] über die Alters- und Hinterlassenenversicherung (AHV-Versichertennummer)
 - 11. Ereignis
 - 12. Angaben zur Kontaktperson (Namen, Vornamen, Adressen, Kontaktangaben, Sprachen und Geschlecht)
 - 13. Beziehung zur Kontaktperson
@@ -299,8 +304,9 @@ Anhang 6
 [^6]: Eingefügt durch Art. 17 Ziff. 1 der Verordnung E-VERA vom 17. Aug. 2016, in Kraft seit 1. Sept. 2016 (AS 2016 2933).
 [^7]: SR 235.1
 [^8]: SR 235.11
-[^9]: SR 172.010.58
-[^10]: Die Änderung kann unter AS 2012 337 konsultiert werden.
-[^11]: SR 831.10
+[^9]: SR 120.73
+[^10]: Fassung gemäss Anhang Ziff. 13 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^11]: Die Änderung kann unter AS 2012 337 konsultiert werden.
 [^12]: SR 831.10
 [^13]: SR 831.10
+[^14]: SR 831.10
