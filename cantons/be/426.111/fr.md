@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.111"
 title: "Naturschutzverordnung"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/117331/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21349"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de la nature (OPN)
-du 10.11.1993 (état au 01.07.2018)
+du 10.11.1993 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 62 de la loi du 15 septembre 1992 sur la protection de la nature 1) et
@@ -69,7 +69,7 @@ g
 
 de leur intégrité relative.
 D'autres critères, tels que la valeur scientifique, la particularité géologique, la
-beauté du paysage ou certaines atteintes en cours peuvent être pris en considération pour estimer si un biotope ou un objet est digne de protection.
+beauté du paysage ou certaines atteintes en cours peuvent être pris en consi dération pour estimer si un biotope ou un objet est digne de protection.
 2
 
 Art. 3
@@ -183,8 +183,9 @@ b
 c
 à mettre en discussion ces documents lors de séances d'information spéciales.
 3
-Des objections et des suggestions peuvent être faites dans le cadre de la participation. Elles doivent être portées à la connaissance de la Direction de l'économie publique sous la forme d'un procès-verbal des entretiens, d'un procèsverbal de l'assemblée ou d'un rapport de participation. Les procès-verbaux des
-entretiens ne sont pas publics. *
+Des objections et des suggestions peuvent être faites dans le cadre de la participation. Elles doivent être portées à la connaissance de la Direction de l’économie, de l’énergie et de l’environnement sous la forme d'un procès-verbal des
+entretiens, d'un procès-verbal de l'assemblée ou d'un rapport de participation.
+Les procès-verbaux des entretiens ne sont pas publics. *
 
 426.111
 
@@ -225,8 +226,9 @@ disposition de celui-ci les documents demandés. *
 Art. 11
 Zones de protection d'espèces
 1
-En plus des réserves naturelles, la Direction de l'économie publique peut arrêter des prescriptions particulières visant la protection d'espèces animales et
-végétales dans certaines zones.
+En plus des réserves naturelles, la Direction de l’économie, de l’énergie et de
+l’environnement peut arrêter des prescriptions particulières visant la protection
+d'espèces animales et végétales dans certaines zones. *
 2
 
 Les dispositions particulières de la législation sur la chasse et sur la protection du gibier et des oiseaux, ainsi que sur la pêche, sont réservées.
@@ -412,18 +414,18 @@ Dispositions de protection
 1
 Il est interdit
 a
-b
+b*
 c
-d
+d*
 
 de capturer, de blesser ou de tuer intentionnellement des animaux protégés;
-d'endommager intentionnellement ou d'emporter leurs ufs, leurs larves,
+d'endommager intentionnellement ou d'emporter leurs œufs, leurs larves,
 leurs pupes ainsi que leurs nids;
 de déranger ou d'endommager intentionnellement leurs lieux d'incubation
 ou leurs aires de repos préférées;
 d'emporter, d'expédier, d'offrir, d'exporter, de remettre à des tiers, d'acquérir, de prendre en garde ces animaux, qu'ils soient morts ou vifs, ou de
 participer à de tels actes; les présentes dispositions sont aussi valables
-pour les ufs, les larves, les pupes et les nids de ces animaux.
+pour les œufs, les larves, les pupes et les nids de ces animaux.
 
 Art. 27
 Dérogation
@@ -568,14 +570,14 @@ d'inventaires de zones et d'objets dignes de protection d'importance locale.
 Art. 35
 Commission spécialisée de la biodiversité *
 1
-La Direction de l’économie publique nomme onze membres au plus qui
-forment la Commission spécialisée de la biodiversité pour une période de fonction de quatre ans et en désigne le président ou la présidente. La commission
-est composée d’experts externes à l’administration qui traitent de questions
-ayant trait à la biodiversité. *
+La Direction de l’économie, de l’énergie et de l’environnement nomme onze
+membres au plus qui forment la Commission spécialisée de la biodiversité pour
+une période de fonction de quatre ans et en désigne le président ou la présidente. La commission est composée d’experts externes à l’administration qui
+traitent de questions ayant trait à la biodiversité. *
 1a
 
-La Direction de l’économie publique octroie au Conseil du Jura bernois et au
-Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
+La Direction de l’économie, de l’énergie et de l’environnement octroie au
+Conseil du Jura bernois et au Conseil des affaires francophones du district bilingue de Bienne le droit de proposer en priorité un candidat ou une candidate. *
 2
 
 La Commission spécialisée de la biodiversité, en sa qualité d’experte, prend
@@ -596,6 +598,15 @@ Le SPN assure le secrétariat. *
 L’indemnisation des membres de la commission est réglée par l’ordonnance
 du 2 juillet 1980 concernant les indemnités journalières et de déplacement des
 membres des commissions cantonales1). *
+
+1)
+
+RSB 152.256
+
+426.111
+
+12
+
 Art. 36
 Contributions en faveur d'organisations
 1
@@ -604,18 +615,9 @@ l'intérêt de la protection de la nature peuvent être octroyées dans le cadre
 crédits disponibles
 a
 
-1)
-
 si les buts de l'organisation sont orientés sur ceux de la législation sur la
 protection de la nature;
-RSB 152.256
-
-426.111
-
-12
-
 b
-
 si l'organisation a son siège dans le canton de Berne et qu'elle dispose
 des structures nécessaires;
 c
@@ -650,19 +652,21 @@ Art. 38
 Abrogation d'un texte législatif
 1
 L'ordonnance du 8 février 1972 sur la protection de la nature est abrogée.
-Art. 39
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 1994.
-
 1)
 
 RS 210
 
 13
-Berne, le 10 novembre 1993
 
 426.111
+
+Art. 39
+Entrée en vigueur
+1
+La présente ordonnance entre en vigueur le 1er janvier 1994.
+
+Berne, le 10 novembre 1993
+
 Au nom du Conseil-exécutif,
 le vice-président: Annoni
 le chancelier: Nuspliger
@@ -905,6 +909,13 @@ Décision
 11.11.2015
 11.11.2015
 23.05.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 426.111
 Entrée en vigueur
@@ -921,6 +932,13 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.07.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -941,6 +959,13 @@ Art. 36a
 Annexe 1
 Annexe 2
 Art. 35 al. 1a
+Art. 8 al. 1
+Art. 8 al. 3
+Art. 11 al. 1
+Art. 26 al. 1, b
+Art. 26 al. 1, d
+Art. 35 al. 1
+Art. 35 al. 1a
 
 modifié
 introduit
@@ -955,6 +980,13 @@ introduit
 Contenu modifié
 Contenu modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 15-97
 15-97
@@ -969,6 +1001,13 @@ introduit
 15-97
 15-97
 18-043
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 426.111
 
@@ -985,6 +1024,8 @@ Art. 2 al. 1, c
 Art. 5 al. 1
 Art. 6 al. 2
 Art. 8 al. 1
+Art. 8 al. 1
+Art. 8 al. 3
 Art. 8 al. 3
 Art. 9
 Art. 9 al. 1
@@ -993,6 +1034,7 @@ Art. 9 al. 2
 Art. 9 al. 2
 Art. 10 al. 1
 Art. 10 al. 2
+Art. 11 al. 1
 Art. 13 al. 3
 Art. 15 al. 1
 Titre 3
@@ -1008,6 +1050,8 @@ Art. 24 al. 1
 Art. 24 al. 3
 Art. 24 al. 3
 Art. 25 al. 1
+Art. 26 al. 1, b
+Art. 26 al. 1, d
 Art. 27 al. 1
 Art. 27 al. 3
 Art. 27 al. 4
@@ -1015,11 +1059,6 @@ Titre 3.4
 Art. 29a
 Art. 30 al. 1, a
 Art. 32 al. 3
-Art. 33 al. 1
-Art. 33 al. 1
-Art. 33 al. 1
-Art. 33 al. 1
-Art. 34 al. 1
 
 10.11.1993
 06.06.2012
@@ -1027,7 +1066,9 @@ Art. 34 al. 1
 06.06.2012
 06.06.2012
 06.06.2012
+17.02.2021
 29.10.2008
+17.02.2021
 24.01.1996
 24.01.1996
 24.01.1996
@@ -1035,6 +1076,7 @@ Art. 34 al. 1
 11.11.2015
 06.06.2012
 06.06.2012
+17.02.2021
 06.06.2012
 24.01.1996
 11.11.2015
@@ -1050,17 +1092,14 @@ Art. 34 al. 1
 24.01.1996
 06.06.2012
 11.11.2015
+17.02.2021
+17.02.2021
 06.06.2012
 06.06.2012
 11.11.2015
 11.11.2015
 11.11.2015
 26.02.2003
-06.06.2012
-11.12.1996
-29.10.1997
-22.11.2003
-06.06.2012
 06.06.2012
 
 Entrée en vigueur
@@ -1070,7 +1109,9 @@ Entrée en vigueur
 01.07.2012
 01.07.2012
 01.07.2012
+01.04.2021
 01.01.2009
+01.04.2021
 01.04.1996
 01.04.1996
 01.04.1996
@@ -1078,6 +1119,7 @@ Entrée en vigueur
 01.01.2016
 01.07.2012
 01.07.2012
+01.04.2021
 01.07.2012
 01.04.1996
 01.01.2016
@@ -1093,17 +1135,14 @@ Entrée en vigueur
 01.04.1996
 01.07.2012
 01.01.2016
+01.04.2021
+01.04.2021
 01.07.2012
 01.07.2012
 01.01.2016
 01.01.2016
 01.01.2016
 01.05.2003
-01.07.2012
-01.01.1998
-01.01.1998
-01.01.2004
-01.07.2012
 01.07.2012
 
 Modification
@@ -1117,9 +1156,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 titre modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1142,13 +1184,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 
@@ -1158,7 +1197,9 @@ modifié
 12-50
 12-50
 12-50
+21-016
 08-122
+21-016
 96-23
 96-23
 96-23
@@ -1166,6 +1207,7 @@ modifié
 15-97
 12-50
 12-50
+21-016
 12-50
 96-23
 15-97
@@ -1181,17 +1223,14 @@ modifié
 96-23
 12-50
 15-97
+21-016
+21-016
 12-50
 12-50
 15-97
 15-97
 15-97
 03-29
-12-50
-97-11
-97-94
-03-97
-12-50
 12-50
 
 17
@@ -1202,8 +1241,15 @@ Elément
 
 Décision
 
+Art. 33 al. 1
+Art. 33 al. 1
+Art. 33 al. 1
+Art. 33 al. 1
+Art. 34 al. 1
 Art. 35
 Art. 35 al. 1
+Art. 35 al. 1
+Art. 35 al. 1a
 Art. 35 al. 1a
 Art. 35 al. 2
 Art. 35 al. 3
@@ -1216,9 +1262,16 @@ Annexe 1
 Annexe 1
 Annexe 2
 
+11.12.1996
+29.10.1997
+22.11.2003
+06.06.2012
+06.06.2012
 11.11.2015
 11.11.2015
+17.02.2021
 23.05.2018
+17.02.2021
 11.11.2015
 06.06.2012
 11.11.2015
@@ -1231,9 +1284,16 @@ Annexe 2
 11.11.2015
 
 Entrée en vigueur
+01.01.1998
+01.01.1998
+01.01.2004
+01.07.2012
+01.07.2012
 01.01.2016
 01.01.2016
+01.04.2021
 01.07.2018
+01.04.2021
 01.01.2016
 01.07.2012
 01.01.2016
@@ -1249,9 +1309,16 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -1263,9 +1330,16 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+97-11
+97-94
+03-97
+12-50
+12-50
 15-97
 15-97
+21-016
 18-043
+21-016
 15-97
 12-50
 15-97
