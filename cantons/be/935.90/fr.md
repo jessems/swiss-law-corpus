@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.90"
 title: "Gesetz über das Prostitutionsgewerbe"
 lang: "fr"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/133504/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200879/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23793"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l’exercice de la prostitution (LEP)
-du 07.06.2012 (état au 01.04.2013)
+du 07.06.2012 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
 en application de l’article 37 de la Constitution cantonale 1),
@@ -34,18 +34,15 @@ c
 
 à protéger les personnes exerçant la prostitution contre toute forme
 d’abus ou d’exploitation, notamment les atteintes à leur liberté d’action et
-de décision, et à imposer des conditions de travail conformes à la
-législation;
+de décision, et à imposer des conditions de travail conformes à la législation;
 à mettre en œuvre des mesures préventives, sociales et sanitaires;
-à protéger la population contre les nuisances engendrées par la
-prostitution.
+à protéger la population contre les nuisances engendrées par la prostitution.
 
 Art. 2
 Prostitution
 1
 Par prostitution, il est entendu l’activité d’une personne qui se livre à des
-actes d’ordre sexuel en faveur d’un nombre déterminé ou indéterminé de
-personnes moyennant rémunération.
+actes d’ordre sexuel en faveur d’un nombre déterminé ou indéterminé de personnes moyennant rémunération.
 2
 
 La fourniture de prestations sexuelles contre rémunération est admise. La
@@ -71,8 +68,7 @@ Art. 3
 Définition
 1
 Par prostitution de rue, il est entendu le fait de se tenir sur le domaine public,
-dans des lieux accessibles au public ou dans des lieux exposés à la vue du
-public, avec l’intention de pratiquer la prostitution.
+dans des lieux accessibles au public ou dans des lieux exposés à la vue du public, avec l’intention de pratiquer la prostitution.
 Art. 4
 Restrictions
 1
@@ -93,8 +89,7 @@ publics, à entraver la circulation, à engendrer d’autres nuisances ou à ble
 la décence.
 3
 
-Elles peuvent prévoir des exceptions à l’interdiction prévue à l’alinéa 1 à
-certains endroits déterminés.
+Elles peuvent prévoir des exceptions à l’interdiction prévue à l’alinéa 1 à certains endroits déterminés.
 
 3 Mise à disposition de locaux et activité d’intermédiaire
 Art. 5
@@ -103,21 +98,17 @@ Activités soumises à autorisation
 Une autorisation est nécessaire pour les activités suivantes:
 a
 
-mettre à la disposition de tiers des locaux affectés à l’exercice de la
-prostitution;
+mettre à la disposition de tiers des locaux affectés à l’exercice de la prostitution;
 b
 assurer l’intermédiaire entre personnes exerçant la prostitution et clients
 ou clientes potentiels.
 2
-Les dispositions de la loi du 11 novembre 1993 sur l’hôtellerie et la
-restauration (LHR)1) sont réservées.
+Les dispositions de la loi du 11 novembre 1993 sur l’hôtellerie et la restauration (LHR)1) sont réservées.
 Art. 6
 Exception
 1
-Dans le cas visé à l’article 5, alinéa 1, lettre a, l’autorisation n’est pas
-nécessaire lorsque le bailleur ou la bailleresse ne loue pas plus d’un local
-affecté à l’exercice de la prostitution et que celle-ci est exercée exclusivement
-par la personne au nom de laquelle le contrat écrit est établi.
+Dans le cas visé à l’article 5, alinéa 1, lettre a, l’autorisation n’est pas nécessaire lorsque le bailleur ou la bailleresse ne loue pas plus d’un local affecté à
+l’exercice de la prostitution et que celle-ci est exercée exclusivement par la personne au nom de laquelle le contrat écrit est établi.
 1)
 
 RSB 935.11
@@ -140,8 +131,7 @@ Elle est personnelle et intransmissible.
 3
 
 Si une personne morale entend exercer une activité soumise à autorisation
-par la présente loi, elle doit désigner une personne physique en qualité de
-personne responsable.
+par la présente loi, elle doit désigner une personne physique en qualité de personne responsable.
 Art. 8
 Conditions d’octroi de l’autorisation
 1
@@ -159,16 +149,14 @@ d
 si ses antécédents et son comportement garantissent que l’activité sera
 exercée conformément à la loi.
 2
-Les conditions de l’alinéa 1, lettre d ne sont notamment pas remplies si la
-personne a été condamnée pour infraction contre la liberté ou contre l’intégrité
+Les conditions de l’alinéa 1, lettre d ne sont notamment pas remplies si la personne a été condamnée pour infraction contre la liberté ou contre l’intégrité
 sexuelle (livre 2, titres 4 et 5 du Code pénal suisse, CP 1)), ou encore si elle a
 porté atteinte ou met en danger la sécurité et l’ordre public en Suisse ou à
 l’étranger.
 Art. 9
 Durée
 1
-L’autorisation est délivrée pour une période de cinq ans. Elle peut être
-renouvelée sur demande.
+L’autorisation est délivrée pour une période de cinq ans. Elle peut être renouvelée sur demande.
 2
 
 La durée de validité de l’autorisation peut être réduite si des circonstances
@@ -191,8 +179,7 @@ Art. 10
 Obligations de la personne titulaire
 1. Tenue du registre
 1
-La personne titulaire de l’autorisation tient un registre sur l’identité des
-personnes exerçant la prostitution dans sa sphère de responsabilité au sens de
+La personne titulaire de l’autorisation tient un registre sur l’identité des personnes exerçant la prostitution dans sa sphère de responsabilité au sens de
 l’article 5, alinéa 1.
 2
 
@@ -219,41 +206,33 @@ g
 h
 i
 
+k
 1)
 
 s’assurer que l’exercice de la prostitution dans ce cadre n’est pas
 contraire aux dispositions du Code pénal, en particulier que toutes les
-personnes qui exercent la prostitution le font de leur plein gré et sans
-subir aucune forme de contrainte;
+personnes qui exercent la prostitution le font de leur plein gré et sans subir aucune forme de contrainte;
 s’assurer qu’aucune personne mineure n’exerce la prostitution;
-s’assurer que les locaux répondent aux exigences de sécurité, de
-salubrité et d’hygiène prévues par la législation;
+s’assurer que les locaux répondent aux exigences de sécurité, de salubrité et d’hygiène prévues par la législation;
 s’assurer que les personnes exerçant la prostitution sont autorisées à le
 faire du point de vue de la législation sur les étrangers;
 prévenir toute atteinte à l’ordre et à la tranquillité publics;
-s’assurer que les fournisseurs de prestations au sens de l’article 58,
-alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1), qui exécutent
+s’assurer que les fournisseurs de prestations au sens de l’article 58, alinéa 2 de la loi du 11 juin 2001 sur l’aide sociale (LASoc) 1), qui exécutent
 les tâches en vertu de l’article 71, lettre e LASoc, ont en tout temps accès
 aux locaux affectés ou liés à l’exercice de la prostitution;
-s’assurer que les autorités compétentes au sens de l’article 18 peuvent
-effectuer des contrôles en tout temps conformément à l’article 12, alinéa
-1;
+s’assurer que les autorités compétentes au sens de l’article 18 peuvent effectuer des contrôles en tout temps conformément à l’article 12, alinéa 1;
 annoncer immédiatement à l’autorité compétente pour l’autorisation tout
 changement dans les conditions prévues à l’article 8;
 désigner, pour toute absence de plus d’un mois, une personne suppléante
 dont elle communiquera les coordonnées à l’autorité compétente pour
 l’autorisation, la personne titulaire de l’autorisation restant responsable du
 respect des dispositions pertinentes;
+s’assurer que les personnes exerçant la prostitution ont accès aux informations concernant les offres selon l’article 16, alinéa 1.
 RSB 860.1
 
 5
 
 935.90
-
-k
-
-s’assurer que les personnes exerçant la prostitution ont accès aux
-informations concernant les offres selon l’article 16, alinéa 1.
 
 Art. 12
 Contrôles
@@ -285,11 +264,8 @@ Un avertissement peut être prononcé au lieu du retrait dans les cas visés à
 l’alinéa 1, lettre a s’ils sont de peu de gravité.
 3
 
-En cas de retrait fondé sur l’alinéa 1, lettre a ou lettre b en relation avec
-l’article 8, alinéa 1, lettre d, l’autorité compétente fixe un délai de un à cinq ans
-pendant lequel la personne qui était titulaire ne peut présenter une nouvelle
-demande d’autorisation. Le délai court dès le jour où la décision de retrait est
-devenue exécutoire.
+En cas de retrait fondé sur l’alinéa 1, lettre a ou lettre b en relation avec l’article 8, alinéa 1, lettre d, l’autorité compétente fixe un délai de un à cinq ans
+pendant lequel la personne qui était titulaire ne peut présenter une nouvelle demande d’autorisation. Le délai court dès le jour où la décision de retrait est de venue exécutoire.
 Art. 14
 Mesure provisoire
 1
@@ -298,23 +274,24 @@ cesser provisoirement les activités au sens de l’article 5, alinéa 1, lettre
 s’il y a péril en la demeure ou en cas d’atteinte grave à l’ordre et à la tranquillité
 publics.
 2
-3
 
 L’autorité compétente pour l’autorisation doit être informée immédiatement.
+
+3
 
 Elle lève l’interdiction ou rend une décision fondée sur l’article 13. La levée de
 l’interdiction peut être assortie de conditions et de charges conformément à
 l’article 7, alinéa 1.
-
-935.90
-
-6
-
 Art. 15
 Emoluments
 1
 L’autorité compétente pour l’autorisation perçoit un émolument pour l’octroi, le
 refus ou le retrait d’une autorisation ainsi que pour un avertissement.
+
+935.90
+
+6
+
 2
 
 Les communes peuvent percevoir un émolument auprès de la personne qui
@@ -327,9 +304,9 @@ annuel est admise pour les contrôles prévus à l’article 12, alinéa 1.
 Art. 16
 Offres
 1
-La Direction de la santé publique et de la prévoyance sociale propose des
+La Direction de la santé, des affaires sociales et de l’intégration propose des
 offres de prévention et d’assistance sanitaire et sociale pour les personnes
-exerçant la prostitution dans le canton de Berne.
+exerçant la prostitution dans le canton de Berne. *
 2
 
 Au surplus, les dispositions de la LASoc sont applicables.
@@ -337,10 +314,8 @@ Au surplus, les dispositions de la LASoc sont applicables.
 Art. 17
 Information des personnes exerçant la prostitution
 1
-Les autorités compétentes et les fournisseurs de prestations au sens de
-l’article 58, alinéa 2 LASoc veillent à ce que les personnes exerçant la
-prostitution soient suffisamment informées quant à leurs droits et à leurs
-obligations.
+Les autorités compétentes et les fournisseurs de prestations au sens de l’article 58, alinéa 2 LASoc veillent à ce que les personnes exerçant la prostitution
+soient suffisamment informées quant à leurs droits et à leurs obligations.
 
 5 Compétences, collaboration et protection des données
 Art. 18
@@ -359,6 +334,11 @@ Les communes exercent la surveillance de l’application de la présente loi.
 Elles désignent un service compétent pour accomplir les tâches au sens de la
 présente loi. La compétence de la Police cantonale fondée sur les dispositions
 de la loi du 8 juin 1997 sur la police (LPol)1) est réservée.
+4
+
+Les autorités de police des étrangers peuvent être appelées à collaborer pour
+certaines tâches. Ces autorités et la Police cantonale peuvent effectuer leurs
+propres contrôles conformément à l’article 12.
 
 1)
 
@@ -368,22 +348,15 @@ RSB 551.1
 
 935.90
 
-4
-
-Les autorités de police des étrangers peuvent être appelées à collaborer pour
-certaines tâches. Ces autorités et la Police cantonale peuvent effectuer leurs
-propres contrôles conformément à l’article 12.
 Art. 19
 Collaboration
 1
-Les autorités compétentes et les fournisseurs de prestations au sens de
-l’article 58, alinéa 2 LASoc collaborent afin de garantir une application uniforme
-de la présente loi.
+Les autorités compétentes et les fournisseurs de prestations au sens de l’article 58, alinéa 2 LASoc collaborent afin de garantir une application uniforme de
+la présente loi.
 2
 
-A cet effet, le Conseil-exécutif peut mettre sur pied une commission
-spécialisée pour le canton et les communes, qui peut se voir déléguer des
-tâches d’évaluation.
+A cet effet, le Conseil-exécutif peut mettre sur pied une commission spécialisée pour le canton et les communes, qui peut se voir déléguer des tâches
+d’évaluation.
 3
 
 Il fixe la composition et les modalités de travail de la commission par voie
@@ -394,26 +367,24 @@ Information
 1. par le fournisseur de prestations
 1
 Les fournisseurs de prestations au sens de l’article 58, alinéa 2 LASoc qui
-exécutent des tâches en vertu de l’article 71, lettre e LASoc peuvent
-communiquer des données dans la mesure où la LASoc le prévoit.
+exécutent des tâches en vertu de l’article 71, lettre e LASoc peuvent communiquer des données dans la mesure où la LASoc le prévoit.
 2
 
-La libération des fournisseurs de prestations de l’obligation de dénoncer
-prévue à l’article 48, alinéa 1 de la loi du 11 juin 2009 portant introduction du
-code de procédure civile, du code de procédure pénale et de la loi sur la
-procédure pénale applicable aux mineurs (LiCPM) 1) est régie par analogie par
-les dispositions de la LASoc.
+La libération des fournisseurs de prestations de l’obligation de dénoncer prévue à l’article 48, alinéa 1 de la loi du 11 juin 2009 portant introduction du code
+de procédure civile, du code de procédure pénale et de la loi sur la procédure
+pénale applicable aux mineurs (LiCPM) 1) est régie par analogie par les dispositions de la LASoc.
 3
 
 Les fournisseurs de prestations ont qualité pour dénoncer les faits dont ils ont
-connaissance lors de leurs activités et qui font soupçonner une infraction à
-l’article 27, alinéa 2.
+connaissance lors de leurs activités et qui font soupçonner une infraction à l’article 27, alinéa 2.
 Art. 21
 2. par les autres autorités
 1
-La communication de données personnelles par les autres autorités
-compétentes pour l’application de la présente loi est régie par les dispositions
-de la législation sur la protection des données.
+La communication de données personnelles par les autres autorités compétentes pour l’application de la présente loi est régie par les dispositions de la législation sur la protection des données.
+2
+
+Dans des cas déterminés, ces autorités peuvent échanger des données personnelles, y compris des données personnelles particulièrement dignes de protection, qu’elles traitent dans le cadre de l’application de la présente loi au sujet
+des personnes titulaires de l’autorisation lorsque le ou la destinataire en a impérativement besoin pour accomplir ses tâches légales.
 
 1)
 
@@ -423,48 +394,33 @@ RSB 271.1
 
 8
 
-2
-
-Dans des cas déterminés, ces autorités peuvent échanger des données
-personnelles, y compris des données personnelles particulièrement dignes de
-protection, qu’elles traitent dans le cadre de l’application de la présente loi au
-sujet des personnes titulaires de l’autorisation lorsque le ou la destinataire en a
-impérativement besoin pour accomplir ses tâches légales.
 3
 
 Dans des cas déterminés, elles peuvent de leur propre chef communiquer
 des données personnelles, y compris données personnelles particulièrement
 dignes de protection concernant des personnes titulaires de l’autorisation ou
 des personnes exerçant la prostitution à des fournisseurs de prestations au
-sens de l’article 58, alinéa 2 LASoc qui exécutent des tâches en vertu de
-l’article 71, lettre e LASoc, lorsque le ou la destinataire en a impérativement
-besoin pour accomplir ses tâches légales.
+sens de l’article 58, alinéa 2 LASoc qui exécutent des tâches en vertu de l’ar ticle 71, lettre e LASoc, lorsque le ou la destinataire en a impérativement besoin pour accomplir ses tâches légales.
 Art. 22
 3. concernant les infractions aux dispositions de la présente loi
 1
 Les autorités cantonales et communales peuvent communiquer de leur
-propre chef à l’autorité compétente pour l’autorisation les informations
-concernant des infractions aux dispositions de la présente loi.
+propre chef à l’autorité compétente pour l’autorisation les informations concernant des infractions aux dispositions de la présente loi.
 2
 
-Les autorités au sens de l’article 18 sont tenues de communiquer les
-données.
+Les autorités au sens de l’article 18 sont tenues de communiquer les données.
 3
 
-Les obligations particulières de garder le secret prévues par la loi sont
-réservées.
+Les obligations particulières de garder le secret prévues par la loi sont réservées.
 Art. 23
 Accès par procédure d’appel
 1
-L’autorité compétente pour l’autorisation peut, par une procédure d’appel
-informatisée, mettre les données traitées en vertu de la présente loi à la
-disposition des organes suivants:
+L’autorité compétente pour l’autorisation peut, par une procédure d’appel informatisée, mettre les données traitées en vertu de la présente loi à la disposition des organes suivants:
 a
-b
+b*
 
 la Police cantonale,
-le service de la Direction de la police et des affaires militaires compétent
-en matière d’immigration,
+le service de la Direction de la sécurité compétent en matière d’immigration,
 c
 les services communaux compétents pour l’application de la présente loi,
 d
@@ -475,24 +431,21 @@ Les services habilités à accéder aux données par une procédure d’appel
 peuvent utiliser les données pour accomplir les tâches qui leur sont attribuées
 par la présente loi. L’accès doit être limité à raison du lieu et de la matière aux
 données nécessaires à l’accomplissement des tâches.
+3
+
+L’autorité compétente pour l’autorisation peut communiquer à l’Intendance
+cantonale des impôts des données personnelles traitées dans le cadre de l’application de la présente loi concernant des personnes titulaires de l’autorisation
+ainsi que des données concernant le début et la fin d’une activité au sens de
+l’article 5, alinéa 1, et les rendre accessibles par une procédure d’appel informatisée, lorsque l’Intendance des impôts en a besoin pour accomplir ses
+tâches légales.
 
 9
 
 935.90
 
-3
-
-L’autorité compétente pour l’autorisation peut communiquer à l’Intendance
-cantonale des impôts des données personnelles traitées dans le cadre de
-l’application de la présente loi concernant des personnes titulaires de
-l’autorisation ainsi que des données concernant le début et la fin d’une activité
-au sens de l’article 5, alinéa 1, et les rendre accessibles par une procédure
-d’appel informatisée, lorsque l’Intendance des impôts en a besoin pour
-accomplir ses tâches légales.
 4
 
-Les données particulièrement dignes de protection ne peuvent pas être
-rendues accessibles par une procédure d’appel informatisée.
+Les données particulièrement dignes de protection ne peuvent pas être rendues accessibles par une procédure d’appel informatisée.
 Art. 24
 Conservation et destruction des données
 1
@@ -507,12 +460,10 @@ sont réservées.
 Art. 25
 Dispositions d’exécution
 1
-Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la
-présente loi.
+Le Conseil-exécutif édicte les dispositions nécessaires à l’exécution de la présente loi.
 2
 
-Il peut adopter des dispositions en matière de sécurité, de salubrité et
-d’hygiène spécifiquement liées au domaine de la prostitution.
+Il peut adopter des dispositions en matière de sécurité, de salubrité et d’hygiène spécifiquement liées au domaine de la prostitution.
 3
 
 a
@@ -532,17 +483,11 @@ Art. 26
 Voies de droit
 1
 Les décisions rendues par les préfets et préfètes en vertu de la présente loi
-peuvent être contestées par un recours adressé à la Direction de la police et
-des affaires militaires.
+peuvent être contestées par un recours adressé à la Direction de la sécurité. *
 2
 
 Le recours formé contre une décision fondée sur l’article 13, alinéa 1 n’a pas
 d’effet suspensif, à moins que la décision n’en dispose autrement.
-
-935.90
-
-10
-
 3
 
 Au surplus, la procédure et les voies de droit sont régies par les dispositions
@@ -554,17 +499,23 @@ Dispositions pénales
 Toute personne qui contrevient aux dispositions communales ou cantonales
 restreignant l’exercice de la prostitution de rue sera punie de l’amende en vertu
 de l’article 199 CP.
+1)
+
+RSB 155.21
+
+935.90
+
+10
+
 2
 
 Toute personne qui exerce une activité soumise à autorisation par la présente
 loi sans être au bénéfice de l’autorisation exigée ou qui enfreint les obligations
 prévues aux articles 10 et 11 sera punie d’une amende de 50'000 francs au
-plus, pour autant qu’il ne s’agisse pas d’un crime ou d’un délit puni plus
-sévèrement par le droit fédéral. La tentative et la complicité sont punissables.
+plus, pour autant qu’il ne s’agisse pas d’un crime ou d’un délit puni plus sévèrement par le droit fédéral. La tentative et la complicité sont punissables.
 3
 
-Les condamnations prononcées en vertu de la présente loi sont
-communiquées à l’autorité compétente pour l’autorisation.
+Les condamnations prononcées en vertu de la présente loi sont communiquées à l’autorité compétente pour l’autorisation.
 
 7 Dispositions transitoires et dispositions finales
 Art. 28
@@ -584,26 +535,16 @@ Les actes législatifs suivants sont modifiés:
 1.
 2.
 
-Loi du 11 juin 2001 sur l’aide sociale (LASoc):2)
-Loi du 11 novembre 1993 sur l’hôtellerie et la restauration (LHR): 3)
+Loi du 11 juin 2001 sur l’aide sociale (LASoc):1)
+Loi du 11 novembre 1993 sur l’hôtellerie et la restauration (LHR): 2)
 
 Art. 30
 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
-1)
-2)
-3)
-
-RSB 155.21
-RSB 860.1
-RSB 935.11
-
-11
 Berne, le 7 juin 2012
 
-935.90
 Au nom du Grand Conseil,
 la présidente: Rufer-Wüthrich
 la vice-chancelière: Aeschmann
@@ -611,17 +552,28 @@ la vice-chancelière: Aeschmann
 ACE n° 1730 du 5 décembre 2012:
 entrée en vigueur le 1er avril 2013
 
-935.90
+1)
+2)
 
-12
+RSB 860.1
+RSB 935.11
+
+11
+
+935.90
 
 Tableau des modifications par date de décision
 Décision
 07.06.2012
+24.02.2021
+24.02.2021
+24.02.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2013
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -630,14 +582,23 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 16 al. 1
+Art. 23 al. 1, b
+Art. 26 al. 1
 
 première version
+modifié
+modifié
+modifié
 
 13-1
-
-13
+21-021
+21-021
+21-021
 
 935.90
+
+12
 
 Tableau des modifications par disposition
 Elément
@@ -645,17 +606,31 @@ Elément
 Décision
 
 Texte législatif
+Art. 16 al. 1
+Art. 23 al. 1, b
+Art. 26 al. 1
 
 07.06.2012
+24.02.2021
+24.02.2021
+24.02.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.04.2013
+01.04.2021
+01.04.2021
+01.04.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
 
 13-1
+21-021
+21-021
+21-021
