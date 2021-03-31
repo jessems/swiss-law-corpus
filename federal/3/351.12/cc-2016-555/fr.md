@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordonnance du 23 septembre 2016 sur le système électronique de gestion de personnes, de dossiers et d'affaires de l'Office fédéral de la justice (Ordonnance GPDA)"
 lang: "fr"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20161101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20161101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-555-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système électronique de gestion de personnes, de dossiers
 
 (Ordonnance GPDA)
 
-du 23 septembre 2016 (Etat le 1<sup>er</sup> novembre 2016)
+du 23 septembre 2016 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -108,11 +108,11 @@ L’OFJ peut régler la conversion de documents dans le règlement de traitement
 
 <sup>5</sup> L’OFJ peut autoriser d’autres collaborateurs à traiter les données directement dans le système dans la mesure où ils sont chargés de tâches en rapport avec l’un des domaines d’application visés à l’art. 3.
 
-# Section 4 Droits d’accès du Secrétariat d’Etat aux migrations, de l’Office fédéral de la police et du Service de renseignement de la Confédération
+# Section 4 Droits d’accès du Secrétariat d’État aux migrations, de l’Office fédéral de la police et du Service de renseignement de la Confédération
 
-###### Art. 9 Secrétariat d’Etat aux migrations
+###### Art. 9 Secrétariat d’État aux migrations
 
-Les unités organisationnelles ci-après du Secrétariat d’Etat aux migrations ont accès en ligne aux données d’identité des personnes qui font l’objet de la part de l’OFJ d’un traitement des données dans le domaine de l’entraide judiciaire internationale en matière pénale:
+Les unités organisationnelles ci-après du Secrétariat d’État aux migrations ont accès en ligne aux données d’identité des personnes qui font l’objet de la part de l’OFJ d’un traitement des données dans le domaine de l’entraide judiciaire internationale en matière pénale:
 
 - a. domaine de direction Immigration et intégration: dans la division Nationalité, les sections Naturalisation Suisse alémanique 1 et 2, et la section Naturalisation Suisse romande et Tessin; dans la division Entrée, la section Identification et Consultation des visas;
 - b. domaine de direction Planification et ressources: dans la section Gestion des documents, les services Gestion des données Immigration et intégration et Gestion des données Asile et retour;
@@ -161,10 +161,10 @@ Les unités organisationnelles du Service de renseignement de la Confédération
 La sécurité informatique est régie par les dispositions suivantes:
 
 - a. ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^6];
-- b. ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^7];
-- c. directives du Conseil fédéral du 1<sup>er</sup> juillet 2015 concernant la sécurité informatique dans l’administration fédérale[^8].
+- b.[^7] ordonnance du 27 mai 2020 sur les cyberrisques[^8];
+- c.[^9] …
 
-<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^9], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
+<sup>2</sup> En dérogation à l’art. 12, al. 2, de l’ordonnance GEVER du 30 novembre 2012[^10], les documents enregistrés dans le système ne sont pas chiffrés; ils sont cependant techniquement protégés contre les accès non autorisés.
 
 ###### Art. 15 Journalisation
 
@@ -180,7 +180,7 @@ La sécurité informatique est régie par les dispositions suivantes:
 
 ###### Art. 17 Statistiques
 
-<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 22 de la loi fédérale du 19 juin 1992 sur la protection des données[^10].
+<sup>1</sup> L’utilisation à des fins de statistique de données personnelles enregistrées dans le système est régie par l’art. 22 de la loi fédérale du 19 juin 1992 sur la protection des données[^11].
 
 <sup>2</sup> Les données utilisées et publiées à des fins de statistique doivent être présentées sous une forme qui empêche toute identification des personnes concernées.
 
@@ -188,7 +188,7 @@ La sécurité informatique est régie par les dispositions suivantes:
 
 ###### Art. 18 Abrogation d’un autre acte
 
-L’ordonnance PAGIRUS du 16 décembre 2009[^11] est abrogée.
+L’ordonnance PAGIRUS du 16 décembre 2009[^12] est abrogée.
 
 ###### Art. 19 Dispositions transitoires
 
@@ -201,7 +201,7 @@ Les données suivantes sont saisies dans le nouveau système en vertu de la pré
 - a. toutes les données électroniques de PAGIRUS;
 - b. les documents papier nécessaires à la poursuite d’une procédure.
 
-<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^12] et par les dispositions du règlement de traitement relatives à la conversion de documents.
+<sup>3</sup> Les documents relevant des dossiers PAGIRUS qui sont saisis dans le nouveau système sont soumis au nouveau droit. La numérisation des documents papier est notamment régie par l’art. 10 de l’ordonnance GEVER du 30 novembre 2012[^13] et par les dispositions du règlement de traitement relatives à la conversion de documents.
 
 <sup>4</sup> Les autres dossiers papier PAGIRUS et les documents qu’ils contiennent restent soumis à l’ancien droit.
 
@@ -211,13 +211,14 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> novembre 2016.
 
 [^1]: RS 172.010
 [^2]: RS 351.1
-[^3]: RS 172.010.441
-[^4]: RS 172.010.441
+[^3]: [RO 2010 6669; 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^4]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
 [^5]: RS 120
 [^6]: RS 235.11
-[^7]: RS 172.010.58
-[^8]: FF 2015 5313
-[^9]: RS 172.010.441
-[^10]: RS 235.1
-[^11]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
-[^12]: RS 172.010.441
+[^7]: Nouvelle teneur selon l’annexe ch. 16 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^8]: RS 120.73
+[^9]: Abrogée par l’annexe ch. 16 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^10]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
+[^11]: RS 235.1
+[^12]: [RO 2010 1, 2012 6731 annexe ch. 5, 2014 3789 ch. I 3]
+[^13]: [RO 2010 6669, 2014 723. RO 2019 1311 art. 19]. Voir actuellement l’O du 3 avr. 2019 (RS 172.010.441).
