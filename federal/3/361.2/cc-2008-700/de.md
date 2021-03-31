@@ -4,8 +4,8 @@ sr: "361.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/700"
 title: "Verordnung vom 15. Oktober 2008 über das informatisierte Personennachweis, Aktennachweis- und Verwaltungssystem im Bundesamt für Polizei (IPAS-Verordnung)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20180101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/700/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-700-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das informatisierte Personennachweis‑, <br>Aktennachweis-
 
 (IPAS-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. Januar 2018)
+vom 15. Oktober 2008 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -182,9 +182,12 @@ Die Ablieferung von Daten aus dem Informationssystem an das Bundesarchiv richtet
 
 Das Recht auf Auskunft, Berichtigung oder Löschung von Daten richtet sich nach den Bestimmungen des DSG[^21]. Für Daten, die durch Interpol vermittelt wurden, bleibt Artikel 13 der Verordnung vom 1. Dezember 1986[^22] über das Nationale Zentralbüro Interpol Bern vorbehalten. Für Daten, die durch Europol vermittelt wurden, bleibt Artikel 7 Ziffer 5 des Abkommens vom 24. September 2004[^23] zwischen der Schweiz und dem Europäischen Polizeiamt vorbehalten. Für Daten, die einen Bezug aufweisen zu einer Ausschreibung im N-SIS, bleibt Artikel 49 der N-SIS-Verordnung vom 7. Mai 2008[^24] vorbehalten. Für den Eintrag von Daten ins Geschäfts- und Aktenverwaltungssystem von fedpol, die in die Zuständigkeit der BKP fallen, bleibt Artikel 8 BPI vorbehalten.
 
-###### Art. 12 Datensicherheit
+###### Art. 12[^25] Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni 1993[^25] zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung vom 26. September 2003[^26] sowie die Weisungen des Informatikrates Bund vom 27. September 2004 über die Informatiksicherheit in der Bundesverwaltung.
+Für die Gewährleistung der Datensicherheit gelten:
+
+- a. die Verordnung vom 14. Juni 1993[^26] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^27].
 
 ###### Art. 13 Protokollierung
 
@@ -194,7 +197,7 @@ Jede Bearbeitung von Daten im IPAS ist in einem Protokoll festzuhalten. Die Prot
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die IPAS-Verordnung vom 21. November 2001[^27] wird aufgehoben.
+Die IPAS-Verordnung vom 21. November 2001[^28] wird aufgehoben.
 
 ###### Art. 15 Inkrafttreten
 
@@ -248,7 +251,7 @@ Stämme von Objekten
 - 1. Nummer
 - 2. Name des Objekts
 - 3. Beschreibung
-- 4. Ereignisbezogene Daten (Datum/Zeit von … bis …)
+- 4. Ereignisbezogene Daten (Datum/Zeit von ... bis ...)
 - 5. Land, aus dem das Objekt oder Ereignis stammt
 - 6. Objekt- oder Ereignistyp
 - 7. Adresse
@@ -292,8 +295,8 @@ Geschäftsinhalt der natürlichen und juristischen Personen und der Objekte
 - 3. Angaben über vorhandene Fotos, Fingerabdrücke und DNA-Profile
 - 4. Anmerkungen (Fragen und Antworten in Bezug auf das Geschäft)
 - 5. «Hits» (Vergleiche, Ergebnisse)
-- 6. Massnahmen[^28]
-- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)[^29]
+- 6. Massnahmen[^29]
+- 7. Anmerkungen (Text bestehend aus 600 Zeichen über Vorgänge und Tatbestände, die die Person oder das Objekt betreffen.)[^30]
 - 8. Besondere Bemerkungen
 
 Geschäfts- und Aktenverwaltungssystem von fedpol
@@ -435,8 +438,9 @@ Legende
 [^22]: [AS 1986 2318, 1987 279, 1992 1618 Anhang Ziff. 5, 1993 1962 Art. 36 Ziff. 7, 1996 3097, 1998 1561, 2001 3316, 2005 1351, 2008 4943 Ziff. I 11, 2012 6731 Anhang Ziff. 6. AS 2013 2201 Art. 18]. Siehe heute: Art. 16 der Interpol-Verordnung vom 21. Juni 2013 (SR 366.1).
 [^23]: SR 0.362.2
 [^24]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute die V vom 8. März 2013 (SR 362.0).
-[^25]: SR 235.11
-[^26]: [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011 6093]. Siehe heute die V vom 9. Dez. 2011 (SR 172.010.58).
-[^27]: [AS 2002 111, 2004 4813 Anhang Ziff. 10, 2006 945]
-[^28]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS-DNA verwendet.
-[^29]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
+[^25]: Fassung gemäss Anhang Ziff. 19 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^26]: SR 235.11
+[^27]: SR 120.73
+[^28]: [AS 2002 111, 2004 4813 Anhang Ziff. 10, 2006 945]
+[^29]: Die unter Punkte 1–6 aufgeführten Datenfelder werden nur für die Kategorie AFIS-DNA verwendet.
+[^30]: Das unter Punkt 7 aufgeführte Datenfeld wird nur für die Kategorien Interpol, Nachforschung nach vermissten Personen und Identitätsausweise verwendet.
