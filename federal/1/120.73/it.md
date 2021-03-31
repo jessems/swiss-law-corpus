@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/416"
 title: "Ordinanza del 27 maggio 2020 sulla protezione contro i ciber-rischi nell'Amministrazione federale (Ordinanza sui ciber-rischi, OCiber)"
 short: "OCiber"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/416/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-416-20210101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/416/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2020-416-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione contro i ciber-rischi nell’Amministrazione fede
 
 (Ordinanza sui ciber-rischi, OCiber)
 
-del 27 maggio 2020 (Stato 1° gennaio 2021)
+del 27 maggio 2020 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -47,7 +47,8 @@ Nella presente ordinanza s’intende per:
 - d. *resilienza:* la capacità di un sistema, di un’organizzazione o di una società di resistere a perturbazioni di origine interna o esterna e di mantenere il regolare funzionamento o di ripristinarlo il più rapidamente e completamente possibile;
 - e. *sicurezza informatica:* l’aspetto della cibersicurezza che riguarda i sistemi tecnici;
 - f. *direttive in materia di sicurezza informatica:* i requisiti di sicurezza che riguardano l’organizzazione, i processi, le prestazioni di servizi e la tecnica;
-- g. *infrastrutture critiche:* i processi, i sistemi e le installazioni essenziali per il funzionamento dell’economia o il benessere della popolazione.
+- g. *infrastrutture critiche:* i processi, i sistemi e le installazioni essenziali per il funzionamento dell’economia o il benessere della popolazione;
+- h.[^6] *oggetti informatici da proteggere*: applicazioni, servizi, sistemi, reti, collezioni di dati, infrastrutture e prodotti informatici; più oggetti identici o connessi tra loro possono essere raggruppati in un solo oggetto informatico da proteggere.
 
 # Capitolo 2: Principi per la protezione contro i ciber-rischi
 
@@ -88,7 +89,7 @@ Il Consiglio federale svolge le seguenti funzioni:
 
 Il Comitato ristretto Ciber è composto:
 
-- a. del delegato alla cibersicurezza (art. 6*a* dell’ordinanza del 17 febbraio 2010[^6] sull’organizzazione del Dipartimento federale delle finanze) quale rappresentante del Dipartimento federale delle finanze (DFF);
+- a. del delegato alla cibersicurezza (art. 6*a* dell’ordinanza del 17 febbraio 2010[^7] sull’organizzazione del Dipartimento federale delle finanze) quale rappresentante del Dipartimento federale delle finanze (DFF);
 - b. di un rappresentante del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS);
 - c. di un rappresentante del Dipartimento federale di giustizia e polizia (DFGP);
 - d. di un rappresentante dei Cantoni designato dalla conferenza dei Governi cantonali competente.
@@ -131,7 +132,7 @@ Il CD SNPC ha i seguenti compiti:
 
 ###### Art. 10 Comitato per la sicurezza informatica
 
-<sup>1</sup> Il comitato per la sicurezza informatica (C-SI) si compone di un rappresentante del Centro nazionale per la cibersicurezza (NCSC[^7]), degli incaricati della sicurezza informatica dei dipartimenti e della Cancelleria federale nonché dell’incaricato della sicurezza informatica dei servizi standard delle tecnologie dell’informazione e della comunicazione (TIC).
+<sup>1</sup> Il comitato per la sicurezza informatica (C-SI) si compone di un rappresentante del Centro nazionale per la cibersicurezza (NCSC[^8]), degli incaricati della sicurezza informatica dei dipartimenti e della Cancelleria federale nonché dell’incaricato della sicurezza informatica dei servizi standard delle tecnologie dell’informazione e della comunicazione (TIC).
 
 <sup>2</sup> In casi specifici possono essere coinvolte altre persone con funzione consultiva.
 
@@ -150,7 +151,7 @@ Il delegato alla cibersicurezza ha i seguenti compiti:
 - c. assicurare la visibilità delle attività della Confederazione nel settore dei ciber-rischi, contribuire alla creazione di condizioni quadro ottimali per un’economia innovativa della cibersicurezza, fungere da principale persona di riferimento della Confederazione per le questioni inerenti ai ciber-rischi e rappresentare la Confederazione nelle commissioni e nei gruppi di lavoro rilevanti; assicurare un coordinamento ottimale dei lavori dei Cantoni e della Confederazione volto a proteggere la Svizzera dai ciber-rischi;
 - d. rappresentare il NCSC negli stati maggiori di crisi della Confederazione;
 - e. emanare direttive in materia di sicurezza informatica;
-- f.[^8] decidere sulle deroghe alle direttive che ha emanato; se queste deroghe riguardano anche le direttive della Cancelleria federale concernenti la trasformazione digitale e la governance delle TIC, il delegato alla cibersicurezza consulta previamente quest’ultima.
+- f.[^9] decidere sulle deroghe alle direttive che ha emanato; se queste deroghe riguardano anche le direttive della Cancelleria federale concernenti la trasformazione digitale e la governance delle TIC, il delegato alla cibersicurezza consulta previamente quest’ultima.
 
 <sup>2</sup> Il delegato alla cibersicurezza informa regolarmente il DFF, all’attenzione del Consiglio federale, sullo stato della sicurezza informatica nei dipartimenti e nella Cancelleria federale.
 
@@ -202,35 +203,95 @@ Nel caso di un ciberincidente che minaccia il corretto funzionamento dell’Ammi
 
 <sup>1</sup> Alla fine dell’anno i dipartimenti e la Cancelleria federale riferiscono al NCSC in merito allo stato della sicurezza informatica.
 
-<sup>2</sup> I fornitori di prestazioni interni di cui all’articolo 9 OTDI[^9] informano regolarmente il NCSC sulle vulnerabilità scoperte e sui ciberincidenti, nonché sulle misure previste e adottate per porvi rimedio.[^10]
+<sup>2</sup> I fornitori di prestazioni interni di cui all’articolo 9 OTDI[^10] informano regolarmente il NCSC sulle vulnerabilità scoperte e sui ciberincidenti, nonché sulle misure previste e adottate per porvi rimedio.[^11]
 
-<sup>3</sup> I dipartimenti e la Cancelleria federale designano ciascuno un incaricato della sicurezza informatica (ISID).
+<sup>3</sup> I dipartimenti e la Cancelleria federale designano ciascuno un incaricato della sicurezza informatica (ISID), che opera su incarico diretto della direzione del dipartimento.[^12]
 
-###### Art. 14 Unità amministrative e i loro fornitori di prestazioni
+<sup>4</sup>
 
-<sup>1</sup> Ogni unità amministrativa designa il proprio incaricato della sicurezza informatica (ISIU). Il settore Trasformazione digitale e governance delle TIC della Cancelleria federale nomina inoltre un incaricato della sicurezza informatica per i servizi standard TIC.[^11]
+Gli ISID hanno segnatamente i seguenti compiti:
+
+- a. coordinare tutti gli aspetti della sicurezza informatica all’interno del dipartimento o della Cancelleria federale nonché con i servizi preposti al coordinamento e alla collaborazione interdipartimentali;
+- b. elaborare le basi necessarie per l’attuazione delle direttive in materia di sicurezza informatica e per l’organizzazione a livello di dipartimento o della Cancelleria federale.[^13]
+
+<sup>5</sup> I dipartimenti e la Cancelleria federale disciplinano il rapporto tra l’ISID e l’incaricato della sicurezza informatica delle unità amministrative (ISIU), segnatamente la responsabilità tecnica per le questioni di sicurezza.[^14]
+
+###### Art. 14[^15] Unità amministrative e i loro fornitori di prestazioni
+
+<sup>1</sup> Ogni unità amministrativa designa il proprio ISIU, che opera su incarico diretto della direzione dell’unità amministrativa. Il settore Trasformazione digitale e governance delle TIC della Cancelleria federale (settore TDT) designa inoltre un incaricato della sicurezza informatica per i servizi standard.
 
 <sup>2</sup>
 
-Le unità amministrative sono responsabili della protezione dei loro sistemi informatici, delle loro applicazioni e dei loro dati (oggetti da proteggere). Hanno le seguenti funzioni:
+Gli ISIU e l’incaricato della sicurezza informatica per i servizi standard hanno i seguenti compiti:
 
-- a. esaminare regolarmente gli oggetti da proteggere e adottare le necessarie misure di sicurezza; provvedere segnatamente affinché la documentazione di queste misure sia aggiornata per ogni oggetto da proteggere;
-- b. garantire il rispetto delle direttive in materia di sicurezza informatica, nonché delle decisioni del Consiglio federale, del NCSC e dei dipartimenti o della Cancelleria federale nel loro settore di competenza;
-- c. fatto salvo l’articolo 12 capoverso 5, gestire i ciberincidenti che riguardano i loro oggetti da proteggere;
+- a. garantire una rapida attuazione delle direttive in materia di sicurezza informatica e l’applicazione delle procedure di sicurezza (cap. 3*a*.);
+- b. provvedere affinché al momento dell’assunzione, e in seguito periodicamente, i collaboratori vengano sensibilizzati e istruiti sui temi legati alla sicurezza informatica e conoscano le competenze e i processi della sicurezza informatica nel loro ambito lavorativo, a seconda del livello gerarchico e della funzione;
+- c. informare il responsabile dell’unità amministrativa almeno ogni sei mesi sullo stato della sicurezza informatica all’interno dell’unità amministrativa.
+
+<sup>3</sup>
+
+Le unità amministrative sono responsabili della sicurezza dei propri oggetti informatici da proteggere. Hanno le seguenti funzioni:
+
+- a. tenere un inventario dei loro oggetti informatici da proteggere e adottare le necessarie misure di sicurezza; provvedere segnatamente affinché la documentazione di queste misure sia aggiornata per ogni oggetto informatico da proteggere;
+- b. garantire il rispetto e l’attuazione delle direttive in materia di sicurezza informatica, delle procedure di sicurezza nonché delle decisioni del Consiglio federale, dell’NCSC e dei dipartimenti o della Cancelleria federale nel loro settore di competenza;
+- c. fatto salvo l’articolo 12 capoverso 5, gestire i ciberincidenti che riguardano i loro oggetti informatici da proteggere;
 - d. in caso di acquisizione di prestazioni presso un fornitore esterno, garantire che le direttive in materia di sicurezza informatica siano parte integrante del rapporto contrattuale con il fornitore;
-- e. verificare in modo appropriato che le direttive in materia di sicurezza informatica siano rispettate dai fornitori esterni.
+- e. verificare in modo appropriato che i fornitori esterni rispettino le direttive in materia di sicurezza informatica;
+- f. assicurare che le responsabilità per la sicurezza informatica a livello operativo siano definite negli accordi di progetto e di prestazione tra i fornitori di prestazioni e i beneficiari di prestazioni;
+- g. provvedere affinché le persone a cui la presente ordinanza non è applicabile possano accedere all’infrastruttura informatica della Confederazione soltanto se si impegnano a rispettare le direttive in materia di sicurezza informatica.
 
-<sup>3</sup> I fornitori di prestazioni garantiscono di disporre delle capacità necessarie per gestire i ciberincidenti che potrebbero verificarsi a essi stessi o ai loro beneficiari di prestazioni.
+<sup>4</sup>
 
-<sup>4</sup> I fornitori di prestazioni comunicano senza indugio ai beneficiari di prestazioni le vulnerabilità scoperte e gli incidenti in relazione alla sicurezza.
+I fornitori di prestazioni hanno le seguenti funzioni:
 
-<sup>5</sup> I beneficiari di prestazioni definiscono in collaborazione con i fornitori di prestazioni un processo di gestione dei ciberincidenti. Questo processo disciplina segnatamente le competenze decisionali per l’adozione di misure urgenti.
+- a. su richiesta, mettere a disposizione dei beneficiari di prestazioni in forma adeguata tutte le informazioni necessarie alla protezione degli oggetti informatici da proteggere;
+- b. garantire di disporre delle capacità necessarie alle analisi tecniche e alla gestione dei ciberincidenti che possono verificarsi ai loro danni o ai danni dei beneficiari di prestazioni;
+- c. comunicare senza indugio ai beneficiari di prestazioni le vulnerabilità scoperte e gli incidenti legati alla sicurezza riguardanti i loro oggetti informatici da proteggere;
+- d. definire in collaborazione con i beneficiari di prestazioni un processo di gestione dei ciberincidenti; questo processo disciplina segnatamente le competenze decisionali per l’adozione di misure urgenti.
 
-<sup>6</sup> Se un ciberincidente non può essere gestito nell’ambito del processo definito, gli interessati informano il NCSC al fine di determinare l’ulteriore modo di procedere.
+<sup>5</sup> Se un ciberincidente non può essere gestito nell’ambito del processo definito, gli interessati informano il NCSC al fine di determinare l’ulteriore modo di procedere.
 
-<sup>7</sup> Le unità amministrative consultano il NCSC in merito a direttive e progetti informatici rilevanti dal profilo della sicurezza.
+<sup>6</sup> Le unità amministrative consultano il NCSC in merito a direttive e progetti informatici rilevanti dal profilo della sicurezza.
 
-<sup>8</sup> Le unità amministrative sono responsabili dello sviluppo, dell’attuazione e dell’esame di standard e norme in materia di cibersicurezza nei loro settori. Per quanto possibile, il NCSC mette loro a disposizione esperti del pool di cui all’articolo 12 capoverso 1 lettera g.
+<sup>7</sup> Sono responsabili dello sviluppo, dell’attuazione e dell’esame di standard e norme in materia di cibersicurezza nei loro settori. Per quanto possibile, il NCSC mette a loro disposizione esperti del pool di cui all’articolo 12 capoverso 1 lettera g.
+
+###### Art. 14a[^16] Collaboratori
+
+I collaboratori dell’Amministrazione federale che utilizzano mezzi informatici sono responsabili del loro utilizzo conforme alle prescrizioni.
+
+# Capitolo 3a:[^17] Procedura di sicurezza
+
+###### Art. 14b Analisi del bisogno di protezione
+
+<sup>1</sup> Le unità amministrative garantiscono che tutti gli oggetti informatici da proteggere siano stati sottoposti a un’analisi recente del bisogno di protezione. Per i progetti IT devono eseguire l’analisi del bisogno di protezione prima dell’avvio del progetto.
+
+<sup>2</sup> Nell’ambito dell’analisi del bisogno di protezione valutano gli aspetti della confidenzialità, dell’accessibilità, dell’integrità, della tracciabilità e della minaccia di spionaggio da parte dei servizi di informazione.
+
+###### Art. 14c Protezione di base
+
+Le unità amministrative attuano le direttive per la protezione di base per tutti gli oggetti informatici da proteggere e documentano l’attuazione.
+
+###### Art. 14d Protezione elevata
+
+<sup>1</sup> Se dall’analisi del bisogno di protezione risulta un bisogno di protezione elevato, oltre all’attuazione delle direttive in materia di sicurezza per la protezione di base le unità amministrative definiscono, sulla base di un’analisi dei rischi, ulteriori misure di sicurezza, le documentano e le attuano.
+
+<sup>2</sup> Le unità amministrative rilevano e documentano i rischi che non possono essere ridotti o possono esserlo soltanto in misura insufficiente (rischi residui). Il committente del progetto, il responsabile dei processi aziendali e la direzione dell’unità amministrativa prendono atto dei rischi residui e ne danno conferma per scritto.
+
+<sup>3</sup> Spetta al responsabile dell’unità amministrativa competente decidere se assumere i rischi residui noti.
+
+###### Art. 14e Periodicità
+
+<sup>1</sup> Le procedure di sicurezza devono essere eseguite almeno ogni cinque anni.
+
+<sup>2</sup> Devono essere eseguite senza indugio se l’oggetto informatico da proteggere o la situazione di minaccia subiscono modifiche rilevanti per la sicurezza.
+
+# Capitolo 3b:[^18] Costi sostenuti a livello decentralizzato
+
+**Art. 14**f
+
+<sup>1</sup> I costi sostenuti a livello decentralizzato per la sicurezza informatica fanno parte dei costi dei progetti e di quelli di esercizio.
+
+<sup>2</sup> Devono essere debitamente considerati nella pianificazione.
 
 # Capitolo 4: Disposizioni finali
 
@@ -240,7 +301,7 @@ La modifica di altri atti normativi è disciplinata nell’allegato.
 
 ###### Art. 16 Disposizione transitoria dell’articolo 2 lettera b
 
-<sup>1</sup> Le autorità, le organizzazioni e le persone di diritto pubblico o privato che, prima dell’entrata in vigore della presente ordinanza, si sono impegnate mediante un accordo con l’Organo direzione informatica della Confederazione (ODIC) a rispettare le disposizioni dell’ordinanza del 9 dicembre 2011[^12] sull’informatica nell’Amministrazione federale sottostanno sino al 31 dicembre 2021 agli obblighi della presente ordinanza nella misura del regime precedente.[^13]
+<sup>1</sup> Le autorità, le organizzazioni e le persone di diritto pubblico o privato che, prima dell’entrata in vigore della presente ordinanza, si sono impegnate mediante un accordo con l’Organo direzione informatica della Confederazione (ODIC) a rispettare le disposizioni dell’ordinanza del 9 dicembre 2011[^19] sull’informatica nell’Amministrazione federale sottostanno sino al 31 dicembre 2021 agli obblighi della presente ordinanza nella misura del regime precedente.[^20]
 
 <sup>2</sup> Sottostanno alla presente ordinanza a partire dal 1° gennaio 2022, sempre che l’accordo non sia stato sciolto al più tardi con effetto al 31 dicembre 2021.
 
@@ -262,19 +323,26 @@ Allegato
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^14]
+...[^21]
 
 [^1]: RS 120
 [^2]: RS 172.010
 [^3]: RS 172.010.1
 [^4]: Nuovo testo giusta l’all. n. 1 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
 [^5]: RS 172.010.58
-[^6]: RS 172.215.1
-[^7]: National Cyber Security Centre
-[^8]: Nuovo testo giusta l’all. n. 1 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^9]: RS 172.010.58
-[^10]: Nuovo testo giusta l’all. n. 1 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^6]: Introdotta dal n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^7]: RS 172.215.1
+[^8]: National Cyber Security Centre
+[^9]: Nuovo testo giusta l’all. n. 1 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^10]: RS 172.010.58
 [^11]: Nuovo testo giusta l’all. n. 1 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^12]: RU 2011 6093, 2015 4873, 2016 1783 3445, 2018 1093, 2020 2107
-[^13]: Nuovo testo giusta l’all. n. 1 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^14]: Le mod. possono essere consultate alla RU 2020 2107.
+[^12]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^13]: Introdotto dal n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^14]: Introdotto dal n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^15]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^16]: Introdotto dal n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^17]: Introdotto dal n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^18]: Introdotto dal n. I dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^19]: RU 2011 6093; 2015 4873; 2016 1783, 3445; 2018 1093; 2020 2107
+[^20]: Nuovo testo giusta l’all. n. 1 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
+[^21]: Le mod. possono essere consultate alla RU 2020 2107.
