@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.111"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/193631/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200849/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23291"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 551.111
 
 Polizeiverordnung (PolV)
-vom 20.11.2019 (Stand 01.01.2020)
+vom 20.11.2019 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 16 Absatz 5, Artikel 38, Artikel 48 Absatz 3, Artikel 52 Absatz
@@ -1127,7 +1127,7 @@ Art. 60
 1
 Die Kantonspolizei hält die Grundsätze ihrer Aufgabenerfüllung und ihrer internen Organisation sowie die Kompetenzordnung in einem Reglement fest.
 Sie berücksichtigt dabei die kantonalen Vorgaben und insbesondere die Direktionsverordnung vom 28. Februar 2011 über die Delegation von Befugnissen
-der Polizei- und Militärdirektion (DelDV POM)1).
+der Sicherheitsdirektion (DelDV SID)1). *
 2
 
 a
@@ -1570,18 +1570,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 20.11.2019
+24.02.2021
 
 Inkrafttreten
 01.01.2020
+01.04.2021
 
 Element
 Erlass
+Art. 60 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 19-078
+21-020
 
 551.111
 
@@ -1590,15 +1595,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 60 Abs. 1
 
 Beschluss
 20.11.2019
+24.02.2021
 
 Inkrafttreten
 01.01.2020
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 19-078
+21-020
