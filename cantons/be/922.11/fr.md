@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.11"
 title: "Gesetz über Jagd und Wildtierschutz"
 lang: "fr"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/100450/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253657/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19596"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la chasse et la protection de la faune sauvage (LCh)
-du 25.03.2002 (état au 01.05.2018)
+du 25.03.2002 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 31 et 52 de la Constitution cantonale 1) et vu l'article
@@ -24,8 +24,7 @@ sur proposition du Conseil-exécutif,
 arrête:
 
 1 Dispositions générales
-Art. 1
-But et effets
+Art. 1 But et effets
 1
 La présente loi exécute et complète la législation fédérale sur la chasse.
 2
@@ -62,8 +61,7 @@ RS 922.0
 
 2
 
-Art. 2
-Fonctions de la chasse
+Art. 2 Fonctions de la chasse
 1
 La chasse
 a
@@ -92,17 +90,16 @@ contingents différenciés par régions sont fixés lorsque certains effectifs d
 faune sauvage se révèlent trop élevés ou trop bas.
 3
 
-Le service compétent de la Direction de l'économie publique prépare les documents nécessaires, entend les parties concernées et planifie la chasse. Il informe les parties concernées de manière appropriée sur la planification de la
-chasse et sur sa mise en application.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement prépare les documents nécessaires, entend les parties concernées
+et planifie la chasse. Il informe les parties concernées de manière appropriée
+sur la planification de la chasse et sur sa mise en application. *
 
 2.2 Droit de chasse
-Art. 4
-Système de chasse
+Art. 4 Système de chasse
 1
 Le canton exerce son droit régalien en délivrant des autorisations de chasse
 individuelles (chasse à patente).
-Art. 5
-Droit de chasse
+Art. 5 Droit de chasse
 1
 Est autorisé à chasser le ou la titulaire d'une autorisation de chasse.
 2
@@ -114,8 +111,7 @@ Conseil-exécutif sont réservées.
 
 922.11
 
-Art. 6
-Conditions personnelles
+Art. 6 Conditions personnelles
 1
 L'autorisation de chasse est délivrée aux personnes qui
 a
@@ -129,17 +125,15 @@ ont réussi un examen de chasse reconnu et
 d
 se sont acquittées des taxes régaliennes et des émoluments prescrits.
 2
-Elle est refusée aux personnes qui ont été privées du droit de chasse par ju gement ou par mesure administrative ou à celles qui, pour des raisons de santé, pourraient représenter une menace pour des tiers ou ne pourraient pas
+Elle est refusée aux personnes qui ont été privées du droit de chasse par jugement ou par mesure administrative ou à celles qui, pour des raisons de santé, pourraient représenter une menace pour des tiers ou ne pourraient pas
 exercer la chasse.
 3
 
-Le service compétent de la Direction de l'économie publique est habilité, au
-besoin, à exiger du requérant ou de la requérante le certificat d'un médecinconseil.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement est habilité, au besoin, à exiger du requérant ou de la requérante le
+certificat d'un médecin-conseil. *
 
 2.3 Autorisations de chasse
-Art. 7
-
-Autorisations de chasse
+Art. 7 Autorisations de chasse
 1. Patentes
 1
 Les types de patentes ci-après sont délivrés à titre personnel et pour une période définie:
@@ -179,23 +173,19 @@ peuvent l'être qu'avec une patente supplémentaire.
 
 5
 
-Le service compétent de la Direction de l'économie publique répartit en catégories les espèces pouvant être chassées et définit les catégories qui peuvent
-être chassées avec les différentes patentes conformément à la planification de
-la chasse.
-Art. 8
-2. Patentes supplémentaires pour chamois et chevreuils
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement répartit en catégories les espèces pouvant être chassées et définit
+les catégories qui peuvent être chassées avec les différentes patentes conformément à la planification de la chasse. *
+Art. 8 2. Patentes supplémentaires pour chamois et chevreuils
 1
 Une patente supplémentaire peut être délivrée en complément à une patente
 A ou B pour chaque chamois supplémentaire ou pour chaque chevreuil supplémentaire.
 2
 
-Le service compétent de la Direction de l'économie publique fixe les contingents annuels de patentes supplémentaires conformément à la planification de
-la chasse et à l'estimation de la demande de patentes.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement fixe les contingents annuels de patentes supplémentaires conformément à la planification de la chasse et à l'estimation de la demande de patentes. *
 3
 
 Il peut fixer le champ d'application spatial et temporel des patentes supplémentaires différemment de celui des patentes A ou B.
-Art. 9
-3. Cartes d'invitation
+Art. 9 3. Cartes d'invitation
 1
 Avec une carte d'invitation, une personne autorisée à chasser peut faire participer à son droit de chasse une personne invitée pendant une journée.
 2
@@ -205,44 +195,37 @@ La personne invitée doit remplir les conditions nécessaires à l'octroi d'une 
 
 Elle ne peut exercer la chasse qu'en compagnie de la personne qui l'a invitée.
 
-Art. 10
-4. Autorisations spéciales
+Art. 10 4. Autorisations spéciales
 1
 Des autorisations spéciales de durée limitée peuvent être délivrées aux personnes remplissant les conditions énoncées à l'article 6, dans les limites des
 périodes de chasse ordinaires ou en dehors, pour la chasse d'animaux ou d'espèces particuliers ou dans des zones particulières.
 
 2.4 Taxes régaliennes et émoluments
-Art. 11
-
-Taxes régaliennes et émoluments pour
+Art. 11 Taxes régaliennes et émoluments pour
 autorisations spéciales et tirs
 1
 Les taxes régaliennes pour les autorisations de chasse sont fixées comme
 suit:
-a*
-b*
-c*
-d*
-
-Patente de base:
-Patente de base liée à une autre patente:
-Patente A pour le tir d'un animal:
-Patente B pour le tir d'un animal:
+a * Patente de base:
+b * Patente de base liée à une autre patente:
+c * Patente A pour le tir d'un animal:
 
 CHF 263
 CHF 105
-CHF 210
 CHF 210
 
 5
 
 922.11
 
+d*
 e*
 f*
 g*
 h*
 
+Patente B pour le tir d'un animal:
+CHF 210
 Patente A pour le tir de deux animaux:
 CHF 420
 Patente B pour le tir de deux animaux:
@@ -264,15 +247,14 @@ francs.
 3
 
 Pour les animaux tirés avec une autorisation spéciale, le service compétent
-de la Direction de l'économie publique peut en outre percevoir, selon la valeur
-de l'animal tiré, des taxes particulières de tir d'une valeur allant de 100 à 1000
-francs.
+de la Direction de l’économie, de l’énergie et de l’environnement peut en outre
+percevoir, selon la valeur de l'animal tiré, des taxes particulières de tir d'une
+valeur allant de 100 à 1000 francs. *
 4
 
 Les taxes régaliennes pour les personnes n'ayant pas leur domicile dans le
-canton de Berne sont le triple du barème fixé à l'alinéa 1.
-Art. 12
-Adaptation des taxes régaliennes
+canton sont le triple du barème fixé à l'alinéa 1. *
+Art. 12 Adaptation des taxes régaliennes
 1
 Le Conseil-exécutif peut minorer ou majorer les taxes régaliennes de 20 pour
 cent au maximum lorsque les objectifs de la planification de la chasse ne
@@ -281,10 +263,9 @@ patentes.
 2
 
 De plus, il peut adapter périodiquement les taxes régaliennes au renchérissement.
-Art. 13
-Suppléments
+Art. 13 Suppléments
 1
-Un supplément de 150 francs au maximum affecté à la prévention et à la couverture des dommages causés par la faune sauvage est perçu sur la taxe ré galienne pour la patente de base.
+Un supplément de 150 francs au maximum affecté à la prévention et à la couverture des dommages causés par la faune sauvage est perçu sur la taxe régalienne pour la patente de base.
 2
 
 Un supplément de 150 francs au maximum, destiné à l'encouragement des
@@ -296,11 +277,10 @@ canton; ce montant est de 700 francs au maximum pour les personnes domiciliées 
 6
 
 2.5 Exercice de la chasse
-Art. 14
-Ethique de la chasse
+Art. 14 Ethique de la chasse
 1
-Les chasseurs et les chasseuses épargnent à l'animal tou tes souffrances et
-tous dérangements inutiles, et respectent sa dignité.
+Les chasseurs et les chasseuses épargnent à l'animal toutes souffrances et
+tous dérangements inutiles, et respectent sa dignité. *
 2
 
 Ils ont en particulier la responsabilité de rechercher les animaux blessés en
@@ -309,30 +289,26 @@ temps voulu et dans les règles.
 
 Les gardes-faune peuvent être appelés à collaborer à la recherche d'animaux
 sauvages blessés.
-Art. 15
-Restrictions de chasse
+Art. 15 Restrictions de chasse
 1
 La chasse peut faire l'objet de restrictions par la fixation de périodes de
 chasse, d'heures de tir et de jours de relâche.
 2
 
 En outre, la chasse peut faire l'objet de restrictions de lieu lorsque la protection de la population, des animaux, des cultures ou lorsque d'autres intérêts importants l'exigent.
-Art. 16
-Utilisation de chiens
+Art. 16 Utilisation de chiens
 1
 Seuls des chiens appropriés peuvent être utilisés en nombre limité pour la
 chasse.
-Art. 17
-Utilisation de moyens de transport
+Art. 17 Utilisation de moyens de transport
 1
 L'utilisation de véhicules automobiles peut faire l'objet de restrictions de
-temps et de lieu afin de modérer l'exercice de la chasse ou d'éviter de déran ger inutilement la faune sauvage.
+temps et de lieu afin de modérer l'exercice de la chasse ou d'éviter de déranger inutilement la faune sauvage.
 2
 
 L'utilisation d'aéronefs n'est autorisée que pour l'évacuation d'animaux.
 
-Art. 18
-Aide à la chasse
+Art. 18 Aide à la chasse
 1
 Les personnes ne disposant pas d'un droit de chasse ne sont pas autorisées
 à participer activement à la chasse.
@@ -340,11 +316,11 @@ Les personnes ne disposant pas d'un droit de chasse ne sont pas autorisées
 
 Les exceptions sont réglées par voie d'ordonnance.
 
-Art. 19
-Obligations de contrôle
+Art. 19 Obligations de contrôle
 1
 Le chasseur ou la chasseuse doit remplir une carte de contrôle du gibier tiré à
-l'attention du service compétent de la Direction de l'économie publique.
+l'attention du service compétent de la Direction de l’économie, de l’énergie et
+de l’environnement. *
 
 7
 
@@ -357,13 +333,11 @@ sauvage, le Conseil-exécutif peut introduire par voie d'ordonnance l'obligation
 de présenter le gibier tiré.
 
 3 Protection
-Art. 20
-Protection et mise en réseau des biotopes
+Art. 20 Protection et mise en réseau des biotopes
 1
 Le canton et les communes veillent à la conservation et à l'amélioration des
 biotopes conformément aux dispositions de la législation cantonale sur la protection de la nature.
-Art. 21
-Protection contre les dérangements, information
+Art. 21 Protection contre les dérangements, information
 1
 La faune sauvage est protégée des dérangements de manière appropriée.
 2
@@ -377,8 +351,7 @@ Les autorités informent la population sur les effets des dérangements sur la
 faune sauvage.
 
 4 Subventions cantonales et financements spéciaux
-Art. 22
-Subventions
+Art. 22 Subventions
 1
 Le canton alloue des indemnités appropriées pour les dommages causés aux
 forêts, aux cultures agricoles et aux animaux de rente par les espèces d'animaux sauvages mentionnées dans le droit fédéral, ainsi que pour les mesures
@@ -387,8 +360,7 @@ de prévention des dommages causés par la faune sauvage.
 
 Il peut fournir des aides financières aux mesures prises dans l'intérêt de la
 chasse ou de la protection de la faune sauvage.
-Art. 23
-Indemnités
+Art. 23 Indemnités
 1
 Les prestations fournies par des tiers selon l'article 28 sont en principe indemnisées en fonction de taux fixés à l'avance. Les intérêts propres des tiers à l'accomplissement de la tâche doivent être pris en considération de manière appropriée.
 
@@ -396,12 +368,11 @@ Les prestations fournies par des tiers selon l'article 28 sont en principe indem
 
 8
 
-Art. 24
-Fonds pour les dommages causés par la faune sauvage
+Art. 24 Fonds pour les dommages causés par la faune sauvage
 1
 Le canton gère à titre de financement spécial le Fonds pour les dommages
 causés par la faune sauvage, qui est administré par le service compétent de la
-Direction de l'économie publique.
+Direction de l’économie, de l’énergie et de l’environnement. *
 2
 
 Le fonds est alimenté par
@@ -419,11 +390,10 @@ Il sert au financement des subventions mentionnées à l'article 22, alinéa 1.
 
 Les suppléments mentionnés à l'article 13, alinéa 1 ne peuvent être utilisés
 que pour le financement de mesures d'indemnisation et de prévention de dommages causés par le gibier.
-Art. 25
-Caisse pour la protection de la faune sauvage
+Art. 25 Caisse pour la protection de la faune sauvage
 1
-Le service compétent de la Direction de l'économie publique charge un service approprié externe à l'administration cantonale de créer et de gérer une
-caisse pour la protection de la faune sauvage.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement charge un service approprié externe à l'administration cantonale de
+créer et de gérer une caisse pour la protection de la faune sauvage. *
 2
 
 Il y verse les recettes annuelles provenant du supplément pour les mesures
@@ -431,7 +401,7 @@ de protection.
 3
 
 La caisse sert au financement de mesures de protection de la faune sauvage
-et d'autres dépenses consacrées à cet effet, de même qu'à couvrir les dé penses engendrées par l'aide à la recherche d'animaux sauvages blessés lors
+et d'autres dépenses consacrées à cet effet, de même qu'à couvrir les dépenses engendrées par l'aide à la recherche d'animaux sauvages blessés lors
 de la chasse.
 4
 
@@ -450,16 +420,15 @@ A la fin du mandat, le patrimoine de la caisse est transmis au canton. Ce dernie
 922.11
 
 5 Exécution et voies de droit
-Art. 26
-Tâches de l'administration cantonale
+Art. 26 Tâches de l'administration cantonale
 1
-Le service compétent de la Direction de l'économie publique garantit l'exécution des législations fédérale et cantonale sur la chasse et la protection de la
-faune sauvage ainsi que la défense des intérêts publics.
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement garantit l'exécution des législations fédérale et cantonale sur la
+chasse et la protection de la faune sauvage ainsi que la défense des intérêts
+publics. *
 2
 
 La recherche d'animaux sauvages blessés indépendamment de la chasse incombe aux gardes-faune.
-Art. 27
-Surveillance
+Art. 27 Surveillance
 1
 La surveillance de la chasse et de la faune sauvage est exercée par
 a
@@ -480,8 +449,7 @@ l'exige.
 
 Les gardes-faune sont habilités à infliger et encaisser des amendes d'ordre.
 
-Art. 28
-Délégation de tâches cantonales
+Art. 28 Délégation de tâches cantonales
 1
 Le Conseil-exécutif peut, aux fins de réduire les coûts, déléguer, par voie d'ordonnance, à des tiers qualifiés des tâches d'exécution découlant de la présente
 législation ainsi que les compétences qui y sont liées de rendre des décisions.
@@ -492,41 +460,35 @@ commune de tâches.
 3
 
 Dans le cadre de l'exécution de la présente législation, le service compétent
-de la Direction de l'économie publique peut faire appel à des tiers appropriés
-au moyen de contrats de prestations.
-Art. 29
-Commission de la chasse et de la protection de la faune sauvage
+de la Direction de l’économie, de l’énergie et de l’environnement peut faire appel à des tiers appropriés au moyen de contrats de prestations. *
+Art. 29 Commission de la chasse et de la protection de la faune sauvage
 1
-La Direction de l'économie publique élit pour une durée de quatre ans la
-Commission de la chasse et de la protection de la faune sauvage, constituée
-de onze personnes au plus.
+La Direction de l’économie, de l’énergie et de l’environnement élit pour une
+durée de quatre ans la Commission de la chasse et de la protection de la faune
+sauvage, constituée de onze personnes au plus. *
 
 922.11
 
 10
 
-Art. 30
-Voies de droit
+Art. 30 Voies de droit
 1
-Recours peut être formé auprès de la Direction de l'économie publique contre
-les décisions rendues par le service compétent de la Direction de l'économie
-publique ou par des tiers habilités en application de la législation sur la chasse
-et la protection de la faune sauvage.
+Recours peut être formé auprès de la Direction de l’économie, de l’énergie et
+de l’environnement contre les décisions rendues par le service compétent de la
+Direction de l’économie, de l’énergie et de l’environnement ou par des tiers habilités en application de la législation sur la chasse et la protection de la faune
+sauvage. *
 2
 
-La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administratives1).
+La procédure est régie par la loi du 23 mai 1989 sur la procédure et la juridiction administratives3). *
 
 6 Sanctions
-Art. 31
-Contraventions
+Art. 31 Contraventions
 1
 Dans la mesure où les normes pénales fédérales ne sont pas applicables, est
 passible d'une amende n'excédant pas 20'000 francs toute personne qui
-a
-
-aura contrevenu aux dispositions d'exécution ou aux dispositions complémentaires édictées par le Conseil-exécutif ou la Direction de l'économie
-publique en matière d'éthique de la chasse, d'obligation de contrôle et de
-déclaration ainsi que de moyens de transport, d'armes ou de munitions;
+a * aura contrevenu aux dispositions d'exécution ou aux dispositions complémentaires édictées par le Conseil-exécutif ou la Direction de l’économie,
+de l’énergie et de l’environnement en matière d'éthique de la chasse,
+d'obligation de contrôle et de déclaration ainsi que de moyens de transport, d'armes ou de munitions;
 b
 aura obtenu une autorisation de chasse au moyen de fausses indications
 ou en dissimulant des faits;
@@ -539,30 +501,30 @@ La tentative et la complicité sont également punissables.
 3
 
 Les autorités de justice pénale communiquent immédiatement au service
-compétent de la Direction de l'économie publique tous les jugements entrés en
-force, prononcés en application de la législation sur la chasse.
-Art. 32
-Tir par méprise
+compétent de la Direction de l’économie, de l’énergie et de l’environnement
+tous les jugements entrés en force, prononcés en application de la législation
+sur la chasse. *
+Art. 32 Tir par méprise
 1
 Les animaux tirés dans la mauvaise catégorie seront saisis ou un émolument
 n'excédant pas le produit de la vente sera réclamé.
-Art. 33
-Mesures administratives
-1
-En cas d'infractions à la présente législation, le service compétent de la Direction de l'économie publique peut prendre les mesures administratives suivantes:
-a
-1)
 
-avertissement écrit,
+3)
+
 RSB 155.21
 
 11
 
 922.11
 
+Art. 33 Mesures administratives
+1
+En cas d'infractions à la présente législation, le service compétent de la Direction de l’économie, de l’énergie et de l’environnement peut prendre les mesures administratives suivantes: *
+a
 b
 c
 
+avertissement écrit,
 remboursement de la valeur du gibier,
 séquestre et saisie d'animaux, d'armes, d'engins et de moyens auxiliaires.
 2
@@ -576,11 +538,11 @@ Art. 34
 Le Conseil-exécutif édicte les dispositions d'exécution.
 2
 
-Il peut édicter des dispositions de droit complémentaire concernant
-
 a
 b
 c
+
+Il peut édicter des dispositions de droit complémentaire concernant
 
 la liste des espèces pouvant être chassées ou protégées,
 la prolongation des périodes de protection de droit fédéral,
@@ -604,28 +566,25 @@ la détention d'animaux sauvages,
 m la composition et les tâches de la Commission de la chasse et de la protection de la faune sauvage.
 3
 Il peut déléguer ses compétences par voie d'ordonnance à la Direction de
-l'économie publique.
+l’économie, de l’énergie et de l’environnement. *
+
+922.11
+
+12
 
 8 Dispositions transitoires et dispositions finales
-Art. 35
-Dissolution du Fonds pour la chasse
+Art. 35 Dissolution du Fonds pour la chasse
 1
 Les ressources du Fonds pour la chasse seront épuisées conformément à
 leur ancienne affectation pour des mesures au sens de l'article 22, alinéa 2.
 2
 
 Après épuisement de ses ressources, le fonds sera considéré comme dissous, et les dépenses du service compétent de la Direction de l'économie publique seront budgétées dans le compte de fonctionnement.
-
-922.11
-
-12
-
 3
 
 Le Fonds pour la protection du gibier est abrogé avec l'entrée en vigueur de
 la présente loi. Simultanément, le patrimoine du financement spécial sera versé dans la Caisse pour la protection de la faune sauvage conformément à l'article 25.
-Art. 36
-Modification d'actes législatifs
+Art. 36 Modification d'actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -634,12 +593,11 @@ Les actes législatifs suivants sont modifiés:
 
 Loi portant sur l'introduction de la loi fédérale du 24 juin 1970 sur les
 amendes d'ordre infligées aux usagers de la route et instituant d'autres
-amendes d'ordre1):
-Loi du 15 septembre 1992 sur la protection de la nature 2):
-Loi du 21 juin 1995 sur la pêche (LPê)3):
+amendes d'ordre4):
+Loi du 15 septembre 1992 sur la protection de la nature5):
+Loi du 21 juin 1995 sur la pêche (LPê)6):
 
-Art. 37
-Abrogation d'actes législatifs
+Art. 37 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -648,16 +606,15 @@ Les actes législatifs suivants sont abrogés:
 décret du 6 septembre 1972 sur les amendes d'ordre (RSB 324.11),
 loi du 9 avril 1967 sur la chasse et sur la protection du gibier et des oiseaux (RSB 922.11).
 
-Art. 38
-Entrée en vigueur
+Art. 38 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 
 Berne, le 25 mars 2002
 
-1)
-2)
-3)
+4)
+5)
+6)
 
 RSB 324.1
 RSB 426.11
@@ -700,6 +657,25 @@ Décision
 06.12.2017
 06.12.2017
 06.12.2017
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Entrée en vigueur
 01.01.2003
@@ -715,6 +691,25 @@ Entrée en vigueur
 01.05.2018
 01.05.2018
 01.05.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -735,8 +730,46 @@ Art. 11 al. 1, h
 Art. 11 al. 1, i
 Art. 11 al. 1, k
 Art. 11 al. 1, l
+Art. 3 al. 3
+Art. 6 al. 3
+Art. 7 al. 5
+Art. 8 al. 2
+Art. 11 al. 3
+Art. 11 al. 4
+Art. 14 al. 1
+Art. 19 al. 1
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 28 al. 3
+Art. 29 al. 1
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 31 al. 1, a
+Art. 31 al. 3
+Art. 33 al. 1
+Art. 34 al. 3
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -763,6 +796,25 @@ modifié
 17-066
 17-066
 17-066
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 15
 
@@ -774,6 +826,10 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 3
+Art. 6 al. 3
+Art. 7 al. 5
+Art. 8 al. 2
 Art. 11 al. 1, a
 Art. 11 al. 1, b
 Art. 11 al. 1, c
@@ -786,8 +842,27 @@ Art. 11 al. 1, i
 Art. 11 al. 1, k
 Art. 11 al. 1, k
 Art. 11 al. 1, l
+Art. 11 al. 3
+Art. 11 al. 4
+Art. 14 al. 1
+Art. 19 al. 1
+Art. 24 al. 1
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 28 al. 3
+Art. 29 al. 1
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 31 al. 1, a
+Art. 31 al. 3
+Art. 33 al. 1
+Art. 34 al. 3
 
 25.03.2002
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 06.12.2017
 06.12.2017
 06.12.2017
@@ -800,9 +875,28 @@ Art. 11 al. 1, l
 13.04.2011
 06.12.2017
 06.12.2017
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Entrée en vigueur
 01.01.2003
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.05.2018
 01.05.2018
 01.05.2018
@@ -815,6 +909,21 @@ Entrée en vigueur
 01.06.2011
 01.05.2018
 01.05.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Modification
 
@@ -833,8 +942,31 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 02-68
+21-017
+21-017
+21-017
+21-017
 17-066
 17-066
 17-066
@@ -847,3 +979,18 @@ modifié
 11-41
 17-066
 17-066
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
