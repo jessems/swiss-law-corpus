@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210315/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210315-en-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210401/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210401-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,11 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 15 March 2021)
+of 19 June 2020 (Status as of 1 April 2021)
 
 The Swiss Federal Council,
 
-based on Articles 3, 4 and 8 of the COVID-19 Act of 25 September 2020[^1], <br>on Article 63 paragraph 3 of the Therapeutic Products Act of 15 December 2000[^2],<br>and on Article 41 paragraph 1 of the Epidemics Act of 28 September 2012<sup>[^3]</sup> <br>(EpidA),[^4]
+based on Articles 3, 4, 5 letters a and b and 8 of the COVID-19 Act of <br>25 September 2020[^1], <br>on Article 63 paragraph 3 of the Therapeutic Products Act of 15 December 2000[^2],<br>and on Article 41 paragraph 1 of the Epidemics Act of 28 September 2012<sup>[^3]</sup> <br>(EpidA),[^4]
 
 ordains:
 
@@ -1187,7 +1187,7 @@ According to the current state of science, a high risk can only be assumed for c
 [^1]: SR 818.102
 [^2]: SR 812.21
 [^3]: SR 818.101
-[^4]: Amended by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 March 2021 (AS 2021 5, 109).
+[^4]: Amended by No I of the O of 19 March 2021 (Employees at High Risk - Extension), in force from 1 April 2021 (AS 2021 167).
 [^5]: Amended by No I of the O of 24 June 2020 (Relaxation of Measures relating to Borders, Entry and Admission for Residence and Employment), in force since 6 July 2020 (AS 2020 2611).
 [^6]: SR 142.20
 [^7]: SR 0.142.112.681
@@ -1246,7 +1246,7 @@ According to the current state of science, a high risk can only be assumed for c
 [^60]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^61]: SR 832.112.31
 [^62]: Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^63]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 March 2021 (AS 2021 5, 109).
+[^63]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 30 April 2021 (AS 2021 5, 109, 167).
 [^64]: SR 830.31
 [^65]: SR 818.101.26
 [^66]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]

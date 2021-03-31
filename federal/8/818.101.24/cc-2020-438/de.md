@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210315/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210315-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 15. März 2021)
+vom 19. Juni 2020 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf die Artikel 3, 4 und 8 des Covid-19-Gesetzes vom 25. September 2020[^1], auf Artikel 63 Absatz 3 des Heilmittelgesetzes vom 15. Dezember 2000[^2] <br>und auf Artikel 41 Absatz 1 des Epidemiengesetzes vom 28. September 2012<sup>[^3]</sup> (EpG),[^4]
+gestützt auf die Artikel 3, 4, 5 Buchstaben a und b sowie 8 des Covid-19-Gesetzes vom 25. September 2020[^1], <br>auf Artikel 63 Absatz 3 des Heilmittelgesetzes vom 15. Dezember 2000[^2] <br>und auf Artikel 41 Absatz 1 des Epidemiengesetzes vom 28. September 2012[^3] (EpG),[^4]
 
 verordnet:
 
@@ -1133,7 +1133,7 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^1]: SR 818.102
 [^2]: SR 812.21
 [^3]: SR 818.101
-[^4]: Fassung gemäss Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. März 2021 (AS 2021 5, 109).
+[^4]: Fassung gemäss Ziff. I der V vom 19. März 2021 (Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer – Verlängerung), in Kraft seit 1. April 2021 (AS 2021 167).
 [^5]: Fassung gemäss Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
 [^6]: SR 142.20
 [^7]: SR 0.142.112.681
@@ -1192,7 +1192,7 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^60]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^61]: SR 832.112.31
 [^62]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
-[^63]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. März 2021 (AS 2021 5, 109).
+[^63]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. April 2021 (AS 2021 5, 109, 167).
 [^64]: SR 830.31
 [^65]: SR 818.101.26
 [^66]: [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
