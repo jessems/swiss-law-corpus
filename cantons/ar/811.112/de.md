@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "811.112"
 title: "Verordnung über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/811.112/versions/1040/show_as_json"
+version: "2021-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/811.112/versions/1642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1943"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Gesundheitsvorsorge in Schulen und Heimen für Kinder und Jugendliche
 
-vom 08.03.1994 (Stand 01.01.2016)
+vom 08.03.1994 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
-gestützt auf Art. 32 des Schulgesetzes vom 26. April 1981[^1] sowie auf Art. 12 der Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz[^2],
+gestützt auf Art. 32 des Schulgesetzes vom 26. April 1981[^1] sowie auf Art. 12 der Verordnung vom 8. Dezember 1986 zum Gesundheitsgesetz, \*
 
 verordnet:
 
@@ -27,7 +27,7 @@ verordnet:
 
 <sup>1</sup> Der ärztliche Dienst berät Eltern, Behörden und Lehrerschaft in Fragen der Gesundheitserziehung und -vorsorge.
 
-<sup>2</sup> Für jede Gemeinde wählt die Sanitätskommission auf Antrag des Gemeinderates einen oder mehrere Schulärztinnen oder Schulärzte.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Schulkommission ist für die Organisation und Durchführung des schulärztlichen Dienstes verantwortlich.
 
@@ -57,6 +57,8 @@ verordnet:
 
 <sup>1</sup> Bei ansteckenden Krankheiten und Parasiten treffen die Schulärztinnen und Schulärzte die erforderlichen Massnahmen in Absprache mit dem Kantonsarzt.
 
+<sup>2</sup> Das Departement Bildung und Kultur erlässt nötigenfalls Weisungen zur Organisation des Schulbetriebs. \*
+
 ###### Art. 6 Freie Arztwahl
 
 <sup>1</sup> Mit Ausnahme der schulärztlichen Untersuchung nach Art. 2 Abs. 1 haben die Eltern das Recht auf freie Arztwahl.
@@ -85,7 +87,7 @@ verordnet:
 
 ###### Art. 9 Tarif
 
-<sup>1</sup> Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst.[^3] \*
+<sup>1</sup> Der Regierungsrat erlässt einen Tarif für den schulärztlichen und -zahnärztlichen Dienst. \*
 
 ###### Art. 10 Kostenträger
 
@@ -97,7 +99,7 @@ verordnet:
 
 ###### Art. 11 Zuständigkeit; Rechenschaftsberichte
 
-<sup>1</sup> Die Sanitätskommission beaufsichtigt die ärztlichen und zahnärztlichen Dienste in den Schulen und Heimen; sie orientiert gegebenenfalls das Departement Bildung und Kultur. \*
+<sup>1</sup> Das Departement Gesundheit und Soziales beaufsichtigt die ärztlichen und zahnärztlichen Dienste in den Schulen und Heimen; es orientiert gegebenenfalls das Departement Bildung und Kultur. \*
 
 <sup>2</sup> Die ärztlichen und zahnärztlichen Dienste erstatten dem Departement Gesundheit und Soziales und der Schulkommission jährlich einen Bericht über ihre Tätigkeit. \*
 
@@ -107,7 +109,7 @@ verordnet:
 
 <sup>1</sup> Diese Verordnung tritt sofort in Kraft.
 
-<sup>2</sup> Sie ersetzt die Verordnung vom 24. September 1973 über den ärztlichen Dienst in den Schulen und Heimen[^4].
+<sup>2</sup> Sie ersetzt die Verordnung vom 24. September 1973 über den ärztlichen Dienst in den Schulen und Heimen[^2].
 
 Lf. Nr. / Abl. 477
 
@@ -122,20 +124,26 @@ Lf. Nr. / Abl. 477
 | 11.05.2015 | 01.01.2016 | Art. 8 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 11 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 11 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 30.03.2021 | 01.04.2021 | Ingress | geändert | 1429 / 01.04.2021 |
+| 30.03.2021 | 01.04.2021 | Art. 1 Abs. 2 | aufgehoben | 1429 / 01.04.2021 |
+| 30.03.2021 | 01.04.2021 | Art. 5 Abs. 2 | eingefügt | 1429 / 01.04.2021 |
+| 30.03.2021 | 01.04.2021 | Art. 11 Abs. 1 | geändert | 1429 / 01.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 08.03.1994 | 08.03.1994 | Erstfassung | 477 |
+| Ingress | 30.03.2021 | 01.04.2021 | geändert | 1429 / 01.04.2021 |
+| Art. 1 Abs. 2 | 30.03.2021 | 01.04.2021 | aufgehoben | 1429 / 01.04.2021 |
 | Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 2 | 30.03.2021 | 01.04.2021 | eingefügt | 1429 / 01.04.2021 |
 | Art. 7 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 8 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 9 Abs. 1 | 08.03.1994 | 08.03.1994 | geändert | 477 |
 | Art. 11 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 11 Abs. 1 | 30.03.2021 | 01.04.2021 | geändert | 1429 / 01.04.2021 |
 | Art. 11 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 
-[^1]: bGS 411.0
-[^2]: bGS 811.11
-[^3]: Gemäss Beschluss vom 14. Mai 2013 (Abl. 2013; S. 572) legt der Regierungsrat die Tarife, gültig ab 1. Januar 2013, für die Eintrittsuntersuchungen auf pauschal Fr. 50.- pro Kind und bei Austrittsuntersuchungen auf pauschal Fr. 30.- pro Kind fest.
-[^4]: bGS 411.4 (aGS IV/639)
+[^1]: Siehe heute Art. 42 Schulverordnung (bGS 411.1)
+[^2]: bGS 411.4 (aGS IV/639)
