@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.1"
 title: "Gesetz über die Spitalplanung und -finanzierung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/185314/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/238202/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17049"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Spitalplanung und -finanzierung
-vom 31. Januar 2012 (Stand 1. Januar 2017)
+vom 31. Januar 2012 (Stand 1. April 2021)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 24. Mai 20111 Kenntnis genommen und
 erlässt
-in Ausführung der Bundesgesetzgebung über die Krankenversicherung 2
+in Ausführung der Bundesgesetzgebung über die Krankenversicherung2
 als Gesetz:3
 
 I. Allgemeine Bestimmungen
@@ -389,13 +389,10 @@ Art. 24
 
 Zusätzliche kantonale Beiträge
 
-Wo kostendeckende Vergütungssysteme fehlen, können den Spitälern mit
-Standort im Kanton St.Gallen Beiträge an die ungedeckten Kosten gewährt werden
-für:
-a) versorgungspolitisch sinnvolle und notwendige ambulante Pflichtleistungen
-der obligatorischen Krankenpflegeversicherung;
-b) versorgungspolitisch sinnvolle und notwendige ambulante oder stationäre
-Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
+Wo kostendeckende Vergütungssysteme fehlen, können den Spitälern und weiteren Leistungserbringern mit Standort im Kanton St.Gallen Beiträge an die ungedeckten Kosten gewährt werden für:*
+a)* versorgungspolitisch notwendige ambulante Pflichtleistungen der obligatorischen Krankenpflegeversicherung;
+b)* versorgungspolitisch notwendige ambulante oder stationäre Pflichtleistungen
+der Unfall-, Invaliden- und Militärversicherung;
 c) Leistungen innovativer Versorgungsmodelle der Psychiatrie;
 1
 
@@ -412,7 +409,8 @@ SR 832.10.
 7
 
 320.1
-d) Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden.
+d)* Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden;
+e)* Sicherstellung der regionalen Notfallversorgung.
 Beiträge können gewährt werden, wenn:
 1. die Leistung wirtschaftlich erbracht wird;
 2. die ungedeckten Kosten nicht durch Gewinne aus Zusatzleistungen gedeckt
@@ -536,6 +534,11 @@ Art. 4, Abs. 1, g)
 Art. 7, Abs. 2, a)
 Art. 7, Abs. 2, b)
 Art. 7, Abs. 2, c)
+Art. 24, Abs. 1
+Art. 24, Abs. 1, a)
+Art. 24, Abs. 1, b)
+Art. 24, Abs. 1, d)
+Art. 24, Abs. 1, e)
 Art. 35
 
 Änderungstyp
@@ -548,6 +551,11 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 
 nGS-Fundstelle
@@ -560,6 +568,11 @@ nGS-Fundstelle
 2016-091
 2016-091
 2016-091
+2021-026
+2021-026
+2021-026
+2021-026
+2021-026
 2016-091
 
 Erlassdatum
@@ -572,6 +585,11 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+02.02.2021
+02.02.2021
+02.02.2021
+02.02.2021
+02.02.2021
 28.06.2016
 
 Vollzugsbeginn
@@ -584,6 +602,11 @@ Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2017
 
 Änderungstyp
@@ -597,6 +620,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 47–44
@@ -609,6 +637,11 @@ nGS-Fundstelle
 2016-091
 2016-091
 2016-091
+2021-026
+2021-026
+2021-026
+2021-026
+2021-026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -622,6 +655,11 @@ Erlassdatum
 28.06.2016
 28.06.2016
 28.06.2016
+02.02.2021
+02.02.2021
+02.02.2021
+02.02.2021
+02.02.2021
 
 10
 
@@ -636,6 +674,11 @@ Vollzugsbeginn
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Bestimmung
 Erlass
@@ -648,3 +691,8 @@ Art. 7, Abs. 2, a)
 Art. 7, Abs. 2, b)
 Art. 7, Abs. 2, c)
 Art. 35
+Art. 24, Abs. 1
+Art. 24, Abs. 1, a)
+Art. 24, Abs. 1, b)
+Art. 24, Abs. 1, d)
+Art. 24, Abs. 1, e)
