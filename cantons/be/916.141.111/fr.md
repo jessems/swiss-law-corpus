@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "916.141.111"
 title: "Rebbauverordnung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/100898/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19669"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la viticulture (OVit)
-du 29.05.1996 (état au 01.01.2019)
+du 29.05.1996 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 1, alinéa 2, 21, alinéa 3 et 24 de la loi du 13 septembre 1995 sur
@@ -42,15 +42,11 @@ Appellations d’origine contrôlées
 Le règlement sur les appellations d’origine contrôlées (AOCR) 2) des deux fédérations de vignerons des lacs de Bienne et de Thoune régit l’usage des appellations concernant les vins portant l’appellation d’origine contrôlée pour les
 trois régions de production du lac de Thoune, du lac de Bienne et du reste du
 territoire cantonal.
-Art. 3 *
-
-…
-
-Art. 4 *
-
-…
+Art. 3–4 *
 
 1)
+
+…
 
 RSB 916.141.1
 RSB 916.141.111.3
@@ -85,50 +81,42 @@ que de les publier dans le Recueil officiel des lois bernoises. *
 En cas d'urgence, l'entrée en vigueur des décisions peut, sous réserve de
 l'accord de l'OAN, être fixée à la date à laquelle les intéressés sont informés. *
 Art. 7a *
-1
+1–2
 …*
-2
-
-…*
-
 3
+
+Contrôle du commerce des vins et des vendanges *
 
 L’OAN *
 
 a*
 b*
 
-Contrôle du commerce des vins et des vendanges *
-
 met à la disposition de la Fondation « Contrôle suisse du commerce des
 vins » les fiches de cave sous forme électronique ou par procédure d'appel;
 transmet chaque année à l'Office fédéral de l'agriculture le rapport sur les
 résultats du contrôle des vendanges ainsi que les statistiques afférentes.
 
-Art. 7b *
-
-…
-
-Art. 7c *
+Art. 7b–7c *
 
 …*
 
 Art. 8
 Délégation de compétences législatives
 1
-Après consultation des organisations professionnelles, la Direction de l'économie publique édicte des dispositions concernant le contrôle de la vendange et
-l'inventaire des surfaces.
-
-3
-
-916.141.111
-
+Après consultation des organisations professionnelles, la Direction de l’économie, de l’énergie et de l’environnement édicte des dispositions concernant le
+contrôle de la vendange et l'inventaire des surfaces. *
 Art. 9
 Droit transitoire
 1
 Les vins de catégorie 1 issus de la récolte 1996 ou plus vieux peuvent être
 dotés de l'appellation selon l'ancien droit à condition d'avoir été produits selon
 celui-ci.
+
+3
+
+916.141.111
+
 Art. 10
 Abrogation d'actes législatifs
 1
@@ -196,6 +184,7 @@ Décision
 14.11.2018
 14.11.2018
 14.11.2018
+17.02.2021
 
 Entrée en vigueur
 01.08.1996
@@ -232,6 +221,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
 
 Elément
 
@@ -273,6 +263,7 @@ Art. 7a al. 3
 Art. 7a al. 3, a
 Art. 7a al. 3, b
 Art. 7c
+Art. 8 al. 1
 
 première version
 abrogé
@@ -308,6 +299,7 @@ modifié
 introduit
 introduit
 abrogé
+modifié
 
 96-47
 99-22
@@ -343,6 +335,7 @@ abrogé
 18-086
 18-086
 18-086
+21-017
 
 5
 
@@ -385,6 +378,7 @@ Art. 7c
 Art. 7c
 Art. 7c al. 1
 Art. 7c al. 2
+Art. 8 al. 1
 Titre T1
 Art. T1-1
 
@@ -420,6 +414,7 @@ Art. T1-1
 14.11.2018
 15.12.2010
 15.12.2010
+17.02.2021
 23.01.2008
 23.01.2008
 
@@ -456,6 +451,7 @@ Entrée en vigueur
 01.01.2019
 01.03.2011
 01.03.2011
+01.04.2021
 01.04.2008
 01.04.2008
 
@@ -495,6 +491,7 @@ titre modifié
 abrogé
 abrogé
 abrogé
+modifié
 introduit
 introduit
 
@@ -530,5 +527,6 @@ introduit
 18-086
 11-5
 11-5
+21-017
 08-18
 08-18
