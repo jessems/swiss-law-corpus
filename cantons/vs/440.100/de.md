@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.100"
 title: "Reglement zur Kulturförderung"
 lang: "de"
-version: "2010-11-19"
-source: "https://lex.vs.ch/api/fr/texts_of_law/440.100/versions/1784/show_as_json"
+version: "2021-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.100/versions/2882/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19253"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>zur Kulturförderung
 
 (RKF)
 
-vom 10.11.2010 (Stand 19.11.2010)
+vom 10.11.2010 (Stand 01.04.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -146,22 +146,26 @@ verordnet:
 
 <sup>3</sup> Das Departement entscheidet über die Benutzung des Fonds.
 
-###### Art. 11 Künstlerische Gestaltung von Gebäuden (Art. 15 KFG)
+###### Art. 11 Kunst am Bau (Art. 15 KFG) \*
 
-<sup>1</sup> Wenn der Staat Neubauten erstellt oder an einer seiner Liegenschaften Renovationsarbeiten ausführen lässt, die eine Million Franken übersteigen, stellt er 0.5 bis 2 Prozent des Gesamtbetrages für die künstlerische Gestaltung zur Verfügung. Im allgemeinen Voranschlag ist ein entsprechender Posten vorgesehen.
+<sup>1</sup> Für sämtliche Neubauten oder Tiefbaukonstruktionen und -anlagen, bei denen der Staat als Bauherr auftritt und für die im Investitionsbudget entsprechende Mittel veranschlagt werden müssen, wird ein den tatsächlichen Bau- oder Renovierungskosten entsprechender Betrag für Kunst am Bau-Interventionen reserviert (KAB). \*
 
-<sup>2</sup> Das für die öffentlichen Bauten zuständige Departement bestimmt in Anlehnung an das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle über die künstlerische Gestaltung auf Vorschlag einer Expertengruppe oder einer Fachjury, bestehend aus Berufsleuten der visuellen Künste, dem Architekten des Projektes, einem Vertreter der Dienststelle oder der nutzniessenden Dienststelle oder Institution und je einem Vertreter der für die Gebäude und die Kultur zuständigen Departemente.
+<sup>2</sup> Als Kunst am Bau-Intervention gilt die Integration von Werken, Schöpfungen, Beschriftungen oder anderen künstlerischen Formen innerhalb oder ausserhalb des Bauwerks, die mit dessen Architektur, seiner Funktion, seinem Publikum und der Öffentlichkeit im Allgemeinen interagieren. \*
 
-<sup>3</sup> Die Ausführung kann durch Bestellung, Aufruf an die Künstler oder durch eingeschränkten oder allgemeinen Wettbewerb erfolgen. Die erworbenen Kunstwerke gehören zum kantonalen Fonds für Dekoration.
+<sup>3</sup> Lässt der Staat ein Gebäude bauen oder gibt Tiefbauarbeiten in Auftrag oder lässt Renovierungsarbeiten durchführen, deren Kosten die Summe von 500'000 Franken übersteigen, werden 0,5 bis 2 Prozent der Kosten für die Kunst am Bau-Intervention vorgesehen. Der für diese Intervention vorgesehene Höchstbetrag beträgt 600'000 Franken. Im allgemeinen Voranschlag ist ein entsprechender Posten vorgesehen. \*
 
-<sup>4</sup> Angesichts der Lage, der Nutzung und der Art des betreffenden Gebäudes kann der Staat auf die Verwirklichung einer künstlerischen Gestaltung verzichten. In diesem Fall werden 0.5 Prozent der Baukosten an den kantonalen Kulturfonds entrichtet. Dieser Betrag dient dem Ankauf von Kunstwerken zugunsten des kantonalen Fonds für Dekoration.
+<sup>4</sup> Die Dienststellen, welche die Bauherrschaft innehaben und die Dienststelle für Kultur legen die zur Anwendung kommenden Verfahren in Anlehnung an das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons fest. \*
 
-<sup>5</sup> Beim Bau oder der Renovation von kommunalen oder interkommunalen Gebäuden, die zum öffentlichen Gebrauch bestimmt sind und vom Staat subventioniert werden, werden die Ausgaben betreffend die künstlerische Gestaltung gesprochen:
+<sup>5</sup> Die Dienststelle für Kultur unterhält in Zusammenarbeit mit den Dienststellen, welche die Bauherrschaft innehaben, ein Inventar der Kunst am Bau-Interventionen \*
 
-- a) falls der Gesamtbetrag der subventionierten Arbeiten eine Million übersteigt;
-- b) falls der für die künstlerische Gestaltung vorgesehene Betrag zwischen 0.5 und 2 Prozent der subventionierten Gesamtkosten ausmacht;
-- c) falls das Kunstwerk durch einen diplomierten und/oder anerkannten Künstler ausgeführt wird;
-- d) falls der Baumeister bei der Wahl des für die künstlerische Gestaltung bestimmten Kunstwerkes einen Delegierten des für die Bauten zuständigen Departements zuzieht.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+
+<sup>6</sup> Angesichts der Lage, der Nutzung und der Art des betreffenden Gebäudes kann der Staat auf die Verwirklichung einer Kunst am Bau-Intervention verzichten. In diesem Fall werden 0,5 Prozent der Baukosten an den kantonalen Kulturfonds entrichtet. Dieser Betrag dient dem Ankauf von Kunstwerken zugunsten des Kantonalen Fonds für zeitgenössische Kunst. Wird der für die Kunst am Bau-Intervention vorgesehene Betrag nicht in vollem Umfang verwendet, wird der Restbetrag dem Kantonalen Fonds für zeitgenössische Kunst zugeführt. \*
+
+<sup>7</sup> Die vorstehenden Bestimmungen gelangen für die Einrichtungen des öffentlichen Rechts sowie für die Gemeinden, die für den Bau oder die Renovation eines Gebäudes oder eines Tiefbauprojekts von öffentlichem Nutzen eine Unterstützung des Staates beanspruchen, zur Anwendung. \*
 
 ###### Art. 12 Kulturelle Bildungsstätten (Art. 22 KFG)
 
@@ -378,9 +382,33 @@ CSW BO/Abl. 46/2010
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 10.11.2010 | 19.11.2010 | Erlass | Erstfassung | BO/Abl. 46/2010 |
+| 21.04.2021 | 01.04.2021 | Art. 11 | Titel geändert | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 1 | geändert | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 2 | geändert | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 3 | geändert | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 4 | geändert | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 5 | geändert | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 5, a) | aufgehoben | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 5, b) | aufgehoben | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 5, c) | aufgehoben | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 5, d) | aufgehoben | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 6 | eingefügt | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 Abs. 7 | eingefügt | RO/AGS 2021-050 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 10.11.2010 | 19.11.2010 | Erstfassung | BO/Abl. 46/2010 |
+| Art. 11 | 21.04.2021 | 01.04.2021 | Titel geändert | RO/AGS 2021-050 |
+| Art. 11 Abs. 1 | 21.04.2021 | 01.04.2021 | geändert | RO/AGS 2021-050 |
+| Art. 11 Abs. 2 | 21.04.2021 | 01.04.2021 | geändert | RO/AGS 2021-050 |
+| Art. 11 Abs. 3 | 21.04.2021 | 01.04.2021 | geändert | RO/AGS 2021-050 |
+| Art. 11 Abs. 4 | 21.04.2021 | 01.04.2021 | geändert | RO/AGS 2021-050 |
+| Art. 11 Abs. 5 | 21.04.2021 | 01.04.2021 | geändert | RO/AGS 2021-050 |
+| Art. 11 Abs. 5, a) | 21.04.2021 | 01.04.2021 | aufgehoben | RO/AGS 2021-050 |
+| Art. 11 Abs. 5, b) | 21.04.2021 | 01.04.2021 | aufgehoben | RO/AGS 2021-050 |
+| Art. 11 Abs. 5, c) | 21.04.2021 | 01.04.2021 | aufgehoben | RO/AGS 2021-050 |
+| Art. 11 Abs. 5, d) | 21.04.2021 | 01.04.2021 | aufgehoben | RO/AGS 2021-050 |
+| Art. 11 Abs. 6 | 21.04.2021 | 01.04.2021 | eingefügt | RO/AGS 2021-050 |
+| Art. 11 Abs. 7 | 21.04.2021 | 01.04.2021 | eingefügt | RO/AGS 2021-050 |
