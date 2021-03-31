@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.43"
 title: "Regierungsbeschluss über die Spitalliste Rehabilitation"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/185473/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/206523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17249"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Spitalliste Rehabilitation
-vom 27. März 2018 (Stand 1. April 2018)
+vom 27. März 2018 (Stand 1. April 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -49,33 +49,37 @@ nGS 2018-048
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Anhang 1
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2018-048
+Inhalt geändert 2021-039
 
 Erlassdatum Vollzugsbeginn
 27.03.2018
 01.04.2018
+09.03.2021
+01.04.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 27.03.2018
 01.04.2018
 Erlass
+09.03.2021
+01.04.2021
+Anhang 1
 
 2
 
-Änderungstyp
+Änderungstyp nGS-Fundstelle
 Grunderlass
-
-nGS-Fundstelle
 2018-048
+Inhalt geändert 2021-039
 
-331.43
-Anhang 1
+sGS 331.43
+Anhang 11
 Spitalliste Rehabilitation für den Kanton St.Gallen
 Kinder und
 Jugendliche
@@ -117,7 +121,6 @@ NF
 
 SG Kliniken Valens
 SG Klinik Oberwaid
-SG Clinic Bad Ragaz
 AG Rehaklinik Bellikon
 AR Klinik Gais
 AR Rheinburg-Klinik
@@ -134,7 +137,7 @@ ZH Zürcher RehaZentrum Wald
 ZH Universitätsklinik Balgrist
 ZH Rehazentrum Affoltern a. A.
 
-Leistungsauftrag gültig bis 31. März 2021
+Leistungsauftrag gültig bis 31. Dezember 2023
 MS: Muskuloskelettale Rehabilitation
 N: Neurologische Rehabilitation
 Q: Paraplegiologische Rehabilitation
@@ -146,12 +149,15 @@ P: Pulmonale Rehabilitation
 G: Geriatrische Rehabilitation
 NF: Neurologische Frührehabilitation
 PÄ: allgemeine pädiatrische Rehabilitation
-a: 	Die Leistungsaufträge an die Rehaklinik Bellikon beschränken sich auf die im Vertrag zwischen
-der Rehaklinik Bellikon und santésuisse vom 29. August 2008 vereinbarte Indikationsliste für
-Patientinnen und Patienten mit mittleren bis schweren Gesundheitsfolgen.
+a: 	Die Leistungsaufträge an die Rehaklinik Bellikon beschränken sich auf mittlere und schwere
+Fälle.
 b: 	Der Leistungsauftrag an das REHAB Basel beschränkt sich auf Wachkomapatientinnen und
 -patienten, auf Patientinnen und Patienten mit schweren traumatischen Hirnverletzungen
 (Doppeltrauma spinal und cranial) und auf Patientinnen und Patienten mit schweren neuropsychiatrischen Syndromen und spezifischer Überwachungspflichtigkeit.
+
+1
+
+Fassung gemäss Nachtrag vom 9. März 2021, nGS 2021-039.
 
 331.43
 Anhang 2
