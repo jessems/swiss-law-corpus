@@ -4,8 +4,8 @@ sr: "235.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/21"
 title: "Ordonnance du 9 décembre 2011 sur le système d'information EDAssist+"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/21/20160901/fr/xml/fedlex-data-admin-ch-eli-cc-2012-21-20160901-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/21/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2012-21-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le système d’information EDAssist+
 
-du 9 décembre 2011 (Etat le 1<sup>er</sup> septembre 2016)
+du 9 décembre 2011 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -141,7 +141,12 @@ Le système EDAssist+ se compose des domaines suivants:
 
 ###### Art. 16 Sécurité des données et sécurité informatique
 
-<sup>1</sup> La sécurité des données et la sécurité informatique doivent être assurées conformément à l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^8] ainsi qu’à l’art. 10 de l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^9].
+<sup>1</sup>
+
+La sécurité des données et la sécurité informatique sont régies par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^8];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^9].[^10]
 
 <sup>2</sup> La DC édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -161,7 +166,7 @@ Les accès au système EDAssist+ et les modifications qui y sont effectuées son
 
 ###### Art. 19 Modification du droit en vigueur
 
-...[^10]
+...[^11]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -200,13 +205,13 @@ Annexe 2
 - 7. Coordonnées (téléphone, fax, courriel)
 - 8. Lieux d’origine
 - 9 Nationalités
-- 10. Numéro d’assuré selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^11] (numéro d’assuré AVS)
-- 11. Evènement
+- 10. Numéro d’assuré selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^12] (numéro d’assuré AVS)
+- 11. Évènement
 - 12. Assistance nécessaire
 - 13. Informations concernant la personne de contact (noms, prénoms, adresses, coordonnées, langues et sexe)
 - 14. Lien entre la personne portée disparue et la personne de contact
 - 15. Lieu de séjour
-- 16. Etat (décédé/e, blessé/e, malade, en bonne santé)
+- 16. État (décédé/e, blessé/e, malade, en bonne santé)
 - 17. Date du dernier contact
 - 18. Numéro de passeport
 
@@ -239,13 +244,13 @@ Annexe 4
 - 7. Coordonnées (téléphone, fax, courriel)
 - 8. Lieux d’origine
 - 9. Nationalités
-- 10. Numéro d’assuré selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^12] (numéro d’assuré AVS)
-- 11. Evènement
+- 10. Numéro d’assuré selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^13] (numéro d’assuré AVS)
+- 11. Évènement
 - 12. Assistance nécessaire
 - 13. Informations concernant la personne de contact (noms, prénoms, adresses, coordonnées, langues et sexe)
 - 14. Lien entre la personne portée disparue et la personne de contact
 - 15. Lieu de séjour
-- 16. Etat (décédé/e, blessé/e, malade, en bonne santé)
+- 16. État (décédé/e, blessé/e, malade, en bonne santé)
 - 17. Date du dernier contact
 - 18. Lieu de rassemblement
 - 19. Moyen de transport
@@ -280,14 +285,14 @@ Annexe 6
 - 7. Coordonnées (téléphone, fax, courriel)
 - 8. Lieux d’origine
 - 9. Nationalités
-- 10. Numéro d’assuré selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^13] (numéro d’assuré AVS)
-- 11. Evènement
+- 10. Numéro d’assuré selon l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^14] (numéro d’assuré AVS)
+- 11. Évènement
 - 12. Informations concernant la personne de contact (noms, prénoms, adresses, coordonnées, langues et sexe)
 - 13. Lien entre la personne portée disparue et la personne de contact
 - 14. Assurances
 - 15. Bénéficiaire d’une rente AI
 - 16. Obligation de s’annoncer (militaires)
-- 17. Etat (décédé/e, blessé/e, malade, en bonne santé)
+- 17. État (décédé/e, blessé/e, malade, en bonne santé)
 - 18. Données portant sur des mesures d’aide sociale et des poursuites ou sanctions pénales et administratives selon l’art. 4, al. 3, let. b, de la loi
 - 19. Numéro de passeport
 
@@ -299,8 +304,9 @@ Annexe 6
 [^6]: Introduit par l’art. 17 ch. 1 de l’O du 17 août 2016 sur le système d’information E-VERA, en vigueur depuis le 1er sept. 2016 (RO 2016 2933).
 [^7]: RS 235.1
 [^8]: RS 235.11
-[^9]: RS 172.010.58
-[^10]: La mod. peut être consultée au RO 2012 337.
-[^11]: RS 831.10
+[^9]: RS 120.73
+[^10]: Nouvelle teneur selon l’annexe ch. 13 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^11]: La mod. peut être consultée au RO 2012 337.
 [^12]: RS 831.10
 [^13]: RS 831.10
+[^14]: RS 831.10
