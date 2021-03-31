@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinance of 18 December 2013 on the Central Visa Information System and the National Visa System (Visa Information System-Ordinance, VISO)"
 short: "VISO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210101-en-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210401/en/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210401-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Central Visa Information System and the National Visa System
 
 (Visa Information System Ordinance, VISO)
 
-of 18 December 2013 (Status as of 1 January 2021)
+of 18 December 2013 (Status as of 1 April 2021)
 
 The Swiss Federal Council,
 
@@ -459,7 +459,7 @@ Data security is governed by:
 
 - a. the Ordinance of 14 June 1993[^53] to the Federal Act on Data Protection;
 - b.[^54] the Cyber Risks Ordinance of 27 May 2020[^55];
-- c.[^56] the Federal Council directives of 16 January 2019[^57] on ICT security in the Federal Administration.
+- c.[^56] ...
 
 ###### Art. 35 Statistics
 
@@ -475,7 +475,7 @@ Data security is governed by:
 
 ###### Art. 36 Advice on data protection
 
-<sup>1</sup> The data protection adviser to the FDJP shall provide support to ensure compliance with the data protection regulations. He or she shall coordinate with the federal offices involved so that they fulfil their duties under paragraph 2.[^58]
+<sup>1</sup> The data protection adviser to the FDJP shall provide support to ensure compliance with the data protection regulations. He or she shall coordinate with the federal offices involved so that they fulfil their duties under paragraph 2.[^57]
 
 <sup>2</sup>
 
@@ -493,13 +493,13 @@ The data protection advisers to the federal offices involved shall in their part
 
 <sup>2</sup> The FDPIC shall work with the European Data Protection Commissioner in fulfilling his duties; he is the national contact person for such matters.
 
-<sup>3</sup> He is the national authority under Article 41 paragraph 1 EU VIS Regulation[^59] and Articles 8 paragraph 5 and 11 EU VIS Decision[^60]. He is responsible for fulfilling the duties set out in these articles.
+<sup>3</sup> He is the national authority under Article 41 paragraph 1 EU VIS Regulation[^58] and Articles 8 paragraph 5 and 11 EU VIS Decision[^59]. He is responsible for fulfilling the duties set out in these articles.
 
 # Chapter 6 Final Provisions
 
 ###### Art. 38 Repeal of another enactment
 
-The Visa Information System Ordinance of 6 July 2011[^61] is repealed.
+The Visa Information System Ordinance of 6 July 2011[^60] is repealed.
 
 ###### Art. 39 Amendment of another enactment
 
@@ -517,21 +517,21 @@ Annex 1
 
 The Schengen Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^62] between the Swiss Confederation that European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
-- b. the Agreement of 26 October 2004[^63] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
-- c. Arrangement of 22 September 2011[^64] between the European Union and the Republic of Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the Swiss Confederation on the participation by those States in the work of the committees which assist the European Commission in the exercise of its executive powers as regards the implementation, application and development of the Schengen Acquis;
-- d. the Agreement of 17 December 2004[^65] between the Swiss Confederation that Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- e. the Agreement of 28 April 2005[^66] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
-- f. the Protocol of 28 February 2008[^67] between the Swiss Confederation that European Union that European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation that European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
+- a. the Agreement of 26 October 2004[^61] between the Swiss Confederation that European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
+- b. the Agreement of 26 October 2004[^62] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
+- c. Arrangement of 22 September 2011[^63] between the European Union and the Republic of Iceland, the Principality of Liechtenstein, the Kingdom of Norway and the Swiss Confederation on the participation by those States in the work of the committees which assist the European Commission in the exercise of its executive powers as regards the implementation, application and development of the Schengen Acquis;
+- d. the Agreement of 17 December 2004[^64] between the Swiss Confederation that Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- e. the Agreement of 28 April 2005[^65] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
+- f. the Protocol of 28 February 2008[^66] between the Swiss Confederation that European Union that European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation that European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
 
 # 2. Dublin Association Agreements
 
 The Dublin Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^68] between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
-- b. the Agreement of 17 December 2004[^69] between the Swiss Confederation that Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- c. the Protocol of 28 February 2008[^70] between the Swiss Confederation that European Community and the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
-- d. the Protocol of 28 February 2008[^71] between the Swiss Confederation that European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland.
+- a. the Agreement of 26 October 2004[^67] between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
+- b. the Agreement of 17 December 2004[^68] between the Swiss Confederation that Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- c. the Protocol of 28 February 2008[^69] between the Swiss Confederation that European Community and the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
+- d. the Protocol of 28 February 2008[^70] between the Swiss Confederation that European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland.
 
 Annex 2
 
@@ -544,7 +544,7 @@ Legend
 Access levels
 
 - A: Online consultations
-- B: Processing of data and transmission to the C-VIS under the EU VIS Regulation[^72]
+- B: Processing of data and transmission to the C-VIS under the EU VIS Regulation[^71]
 - Empty: No access
 
 Organisational units
@@ -605,7 +605,7 @@ Organisational units
 | Place and date of decision | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | On behalf of another Schengen state (yes/no) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Name and address of authority | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Area into which the visa holder may travel under the Visa Code[^73] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
+| Area into which the visa holder may travel under the Visa Code[^72] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Number of entries permitted during the term of validity | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Term of validity of the visa: commencement date and expiry date | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Visa category | B | A | B | B | A | A | A | A | A | B | A | A | A | A | A | A |
@@ -655,7 +655,7 @@ Organisational units
 | Duration of stay permitted by visa (> 90 days) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
 | Visa notice | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | VIS Mail dossier (notices) | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Annexes relating to the applicant[^74] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
+| Annexes relating to the applicant[^73] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
 | Visa charges and expenses | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
 
 Annex 3
@@ -690,7 +690,7 @@ Organisational units
 
 C-VIS
 
-| Type of data field | SEM I statistics | SEM II Visa | SEM III asylum Application of EU Dublin Ordinance<sup>[^75]</sup> | SEM IV asylum Asylum procedure | MIGRA and BORPO as visa issuing authorities | BORPO border check | RA | FDFA | CAPO on Swiss sovereign territory | fedpol OC |
+| Type of data field | SEM I statistics | SEM II Visa | SEM III asylum Application of EU Dublin Ordinance<sup>[^74]</sup> | SEM IV asylum Asylum procedure | MIGRA and BORPO as visa issuing authorities | BORPO border check | RA | FDFA | CAPO on Swiss sovereign territory | fedpol OC |
 |---|---|---|---|---|---|---|---|---|---|---|
 | I. Data in the application |  |  |  |  |  |  |  |  |  |  |
 | Application number |  | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
@@ -731,7 +731,7 @@ C-VIS
 | Place and date of decision | A | A |  | A | A | A | A | A | A | A |
 | On behalf of another Schengen state (yes/no) | A | A | A | A | A | A | A | A | A | A |
 | Name and address of authority |  | A | A | A | A | A | A | A | A | A |
-| Area into which the visa holder may travel under the Visa Code[^76] | A | A |  | A | A | A | A | A | A | A |
+| Area into which the visa holder may travel under the Visa Code[^75] | A | A |  | A | A | A | A | A | A | A |
 | Number of entries permitted during the term of validity |  | A |  | A | A | A | A | A | A | A |
 | Term of validity of the visa: commencement date and expiry date |  | A | A | A | A | A | A | A | A | A |
 | Visa category | A | A | A | A | A | A | A | A | A | A |
@@ -781,7 +781,7 @@ Annex 4
 
 # Amendment of another enactment
 
-...[^77]
+...[^76]
 
 [^1]: SR 142.20
 [^2]: This title was revised on 1 Jan. 2019 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512). The modification has been made throughout the text.
@@ -838,25 +838,24 @@ Annex 4
 [^53]: SR 235.11
 [^54]: Amended by Annex No 3 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
 [^55]: SR 120.73
-[^56]: Amended by Annex No 3 of the O of 25 Nov. 2020 on the Digital Transformation and ICT, in force since 1 Jan. 2021 (AS 2020 5871).
-[^57]: BBl 2019 1303
-[^58]: Amended by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
-[^59]: See footnote to Art. 2 let. a.
-[^60]: See footnote to Art. 21 para. 1.
-[^61]: [AS 2011 3861 4379 4451]
-[^62]: SR 0.362.31
-[^63]: SR 0.362.1
-[^64]: SR 0.362.11
-[^65]: SR 0.362.32
-[^66]: SR 0.362.33
-[^67]: SR 0.362.311
-[^68]: SR 0.142.392.68
-[^69]: SR 0.362.32
-[^70]: SR 0.142.393.141
-[^71]: SR 0.142.395.141
-[^72]: See footnote to Art. 2 let. a.
-[^73]: See footnote to Art. 6 para. 1.
-[^74]: These Annexes (Documents relating to the applicant, remarks) are available in PDF format and are replaced by an e-dossier as soon as all the documents have been scanned.
-[^75]: See footnote to Art. 15 para. 1.
-[^76]: See footnote to Art. 6 para. 1.
-[^77]: The amendment may be consulted under AS 2014 3.
+[^56]: Repealed by Annex No 4 of the O of 24 Feb. 2021, with effect from 1 April 2021 (AS 2021 132).
+[^57]: Amended by No II of the O of 2 Sept. 2015, in force since 1 Oct. 2015 (AS 2015 3047).
+[^58]: See footnote to Art. 2 let. a.
+[^59]: See footnote to Art. 21 para. 1.
+[^60]: [AS 2011 3861 4379 4451]
+[^61]: SR 0.362.31
+[^62]: SR 0.362.1
+[^63]: SR 0.362.11
+[^64]: SR 0.362.32
+[^65]: SR 0.362.33
+[^66]: SR 0.362.311
+[^67]: SR 0.142.392.68
+[^68]: SR 0.362.32
+[^69]: SR 0.142.393.141
+[^70]: SR 0.142.395.141
+[^71]: See footnote to Art. 2 let. a.
+[^72]: See footnote to Art. 6 para. 1.
+[^73]: These Annexes (Documents relating to the applicant, remarks) are available in PDF format and are replaced by an e-dossier as soon as all the documents have been scanned.
+[^74]: See footnote to Art. 15 para. 1.
+[^75]: See footnote to Art. 6 para. 1.
+[^76]: The amendment may be consulted under AS 2014 3.

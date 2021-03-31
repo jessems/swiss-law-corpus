@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/2"
 title: "Ordinanza del 18 dicembre 2013 sul sistema centrale d'informazione visti e sul sistema nazionale d'informazione visti (Ordinanza VIS, OVIS)"
 short: "OVIS"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/2/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-2-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul sistema centrale d’informazione visti<br>e sul sistema nazion
 
 (Ordinanza VIS, OVIS)
 
-del 18 dicembre 2013 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 18 dicembre 2013 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -463,7 +463,7 @@ La sicurezza dei dati è retta da:
 
 - a. l’ordinanza del 14 giugno 1993[^52] relativa alla legge federale sulla protezione dei dati (OLPD);
 - b.[^53] l’ordinanza del 27 maggio 2020[^54] sui ciber-rischi;
-- c.[^55] le istruzioni del Consiglio federale del 16 gennaio 2019[^56] sulla sicurezza TIC nell’Amministrazione federale.
+- c.[^55] ...
 
 ###### Art. 35 Statistiche
 
@@ -479,7 +479,7 @@ La sicurezza dei dati è retta da:
 
 ###### Art. 36 Consulenza in materia di protezione dei dati
 
-<sup>1</sup> Il consulente per la protezione dei dati del DFGP contribuisce a far rispettare le prescrizioni sulla protezione dei dati. Coordina con gli uffici coinvolti l’esecuzione dei compiti di cui al capoverso 2.[^57]
+<sup>1</sup> Il consulente per la protezione dei dati del DFGP contribuisce a far rispettare le prescrizioni sulla protezione dei dati. Coordina con gli uffici coinvolti l’esecuzione dei compiti di cui al capoverso 2.[^56]
 
 <sup>2</sup>
 
@@ -497,13 +497,13 @@ I consulenti per la protezione dei dati degli uffici coinvolti, ciascuno nel pro
 
 <sup>2</sup> Nell’esercizio delle proprie funzioni, l’IFPDT coopera con il Garante europeo della protezione dei dati; per quest’ultimo funge da referente nazionale.
 
-<sup>3</sup> L’IFPDT è l’autorità nazionale secondo l’articolo 41 paragrafo 1 del regolamento VIS UE[^58] e gli articoli 8 paragrafo 5 e 11 della decisione VIS UE[^59]. Gli incombono i compiti definiti in tali articoli.
+<sup>3</sup> L’IFPDT è l’autorità nazionale secondo l’articolo 41 paragrafo 1 del regolamento VIS UE[^57] e gli articoli 8 paragrafo 5 e 11 della decisione VIS UE[^58]. Gli incombono i compiti definiti in tali articoli.
 
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 38 Abrogazione di un altro atto normativo
 
-L’ordinanza VIS del 6 luglio 2011[^60] è abrogata.
+L’ordinanza VIS del 6 luglio 2011[^59] è abrogata.
 
 ###### Art. 39 Modifica di un altro atto normativo
 
@@ -521,21 +521,21 @@ Allegato 1
 
 Gli accordi di associazione alla normativa di Schengen comprendono:
 
-- a. Accordo del 26 ottobre 2004[^61] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004[^62] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011[^63] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’*acquis* di Schengen;
-- d. Accordo del 17 dicembre 2004[^64] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005[^65] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008[^66] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^60] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004[^61] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011[^62] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’*acquis* di Schengen;
+- d. Accordo del 17 dicembre 2004[^63] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005[^64] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008[^65] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 # 2. Accordi d’associazione a Dublino
 
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-- a. Accordo del 26 ottobre 2004[^67] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
-- b. Accordo del 17 dicembre 2004[^68] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^69] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^70] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^66] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- b. Accordo del 17 dicembre 2004[^67] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^68] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^69] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
 
 Allegato 2
 
@@ -548,7 +548,7 @@ Allegato 2
 Livelli d’accesso:
 
 - A Consultazione in rete
-- B Trattamento e trasferimento dei dati C-VIS conformemente al regolamento VIS UE<sup>[^71]</sup>
+- B Trattamento e trasferimento dei dati C-VIS conformemente al regolamento VIS UE<sup>[^70]</sup>
 - Vuoto Nessun accesso
 
 Unità organizzative:
@@ -609,7 +609,7 @@ ORBIS
 | Luogo e data della decisione | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Nome e indirizzo dell’autorità | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
-| Territorio in cui il titolare è autorizzato a viaggiare conformemente al codice dei visti UE[^72] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
+| Territorio in cui il titolare è autorizzato a viaggiare conformemente al codice dei visti UE[^71] | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Numero d’entrate autorizzate durante il periodo di validità | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Durata di validità del visto: date di inizio e di scadenza | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Categoria di visto | B | A | B | B | A | A | A | A | A | B | A | A | A | A | A | A |
@@ -659,7 +659,7 @@ ORBIS
 | Durata del soggiorno autorizzato dal visto (> 90 giorni) | B | A | B | B | A | A | A | A | A | B | B | B | A | A | A | A |
 | Comunicazione dei visti rilasciati | B | A | B | B | A | A | A | A | A | B | A | B | A | A | A | A |
 | Fascicolo VIS Mail (avvisi) | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
-| Allegati concernenti il richiedente il visto[^73] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
+| Allegati concernenti il richiedente il visto[^72] | B |  | B | B |  |  |  |  |  | B | A | B |  |  |  |  |
 | Emolumenti e spese | B |  | B | B |  |  |  |  |  | B | B | B |  |  |  |  |
 
 Allegato 3
@@ -696,9 +696,9 @@ CO fedpol Punto d’accesso centrale
 
 C-VIS
 
-| Campi di dati | SEM I statistiche | SEM II visti | SEM III asilo Applicazione del regolamento Dublino UE[^74] | SEM IV asilo Procedura d’asilo | MIGRA e OCF in qualità di autorità rilascianti i visti | OCF controllo frontiere | RSE | DFAE | CP sul territorio svizzero | CO fedpol |
+| Campi di dati | SEM I statistiche | SEM II visti | SEM III asilo Applicazione del regolamento Dublino UE[^73] | SEM IV asilo Procedura d’asilo | MIGRA e OCF in qualità di autorità rilascianti i visti | OCF controllo frontiere | RSE | DFAE | CP sul territorio svizzero | CO fedpol |
 |---|---|---|---|---|---|---|---|---|---|---|
-| I. Dati relativi al deposito della domanda |  |  |  |  |  |  |  |  |  |  |
+| **I. Dati relativi al deposito della domanda** |  |  |  |  |  |  |  |  |  |  |
 | Numero della domanda |  | A | A | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Stato della procedura: domanda depositata | A | A |  |  | A | A | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A |  |  | A |  | A | A |  | A |
@@ -733,12 +733,12 @@ C-VIS
 | Menzione «privo d’oggetto» in quanto le impronte non possono essere prodotte | A | A |  |  | A |  | A | A |  |  |
 | Menzione «privo d’oggetto» in quanto le impronte non sono obbligatorie | A | A |  |  | A |  | A | A |  |  |
 | Registrazione impronte digitali sì/no |  |  |  |  |  | A |  |  | A |  |
-| II. Dati da indicare in caso di rilascio del visto |  |  |  |  |  |  |  |  |  |  |
+| **II.****Dati da indicare in caso di rilascio del visto** |  |  |  |  |  |  |  |  |  |  |
 | Stato della procedura: visto rilasciato oppure procedura conclusa a motivo del ritiro della domanda | A | A | A | A | A | A | A | A | A | A |
 | Luogo e data della decisione | A | A |  | A | A | A | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A | A | A | A | A | A | A | A | A |
 | Nome e indirizzo dell’autorità | A | A | A | A | A | A | A | A | A | A |
-| Territorio in cui il titolare del visto è autorizzato a spostarsi conformemente al codice dei visti UE[^75] | A | A |  | A | A | A | A | A | A | A |
+| Territorio in cui il titolare del visto è autorizzato a spostarsi conformemente al codice dei visti UE[^74] | A | A |  | A | A | A | A | A | A | A |
 | Numero di entrate autorizzate durante il periodo di validità del visto |  | A |  | A | A | A | A | A | A | A |
 | Durata di validità del visto: date di inizio e di scadenza |  | A | A | A | A | A | A | A | A | A |
 | Tipo di visto | A | A | A | A | A | A | A | A | A | A |
@@ -746,25 +746,25 @@ C-VIS
 | Visto rilasciato su foglio separato (sì/no) |  | A |  | A | A | A | A | A | A | A |
 | Vignetta di visto completata a mano |  | A |  | A | A | A | A | A | A | A |
 | Durata del soggiorno autorizzato dal visto |  | A | A | A | A | A | A | A | A | A |
-| III. Dati da indicare in caso di interruzione dell’esame della domanda |  |  |  |  |  |  |  |  |  |  |
+| **III.****Dati da indicare in caso di interruzione dell’esame della domanda** |  |  |  |  |  |  |  |  |  |  |
 | Stato della procedura: interrotta | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Nome e indirizzo dell’autorità | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Luogo e data della decisione | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Stato Schengen competente per l’esame della domanda |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
-| IV. Dati da indicare in caso di rifiuto del visto |  |  |  |  |  |  |  |  |  |  |
+| **IV. Dati da indicare in caso di rifiuto del visto** |  |  |  |  |  |  |  |  |  |  |
 | Stato della procedura: rifiutato | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> |  |
 | Nome e indirizzo dell’autorità | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Luogo e data della decisione | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
 | Motivi del rifiuto | A | A |  |  | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
-| V. Dati da indicare in caso di annullamento o revoca del visto |  |  |  |  |  |  |  |  |  |  |
+| **V.****Dati da indicare in caso di annullamento o revoca del visto** |  |  |  |  |  |  |  |  |  |  |
 | Stato della procedura: annullamento, revoca | A | A |  | A | A | A | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A |  | A | A | A | A | A | A | A |
 | Nome e indirizzo dell’autorità | A | A |  | A | A | A | A | A | A | A |
 | Luogo e data della decisione | A | A |  | A | A | A | A | A | A | A |
 | Motivi dell’annullamento o della revoca (inserire manualmente) | A | A |  | A | A | A | A | A | A | A |
-| VI. Dati da indicare in caso di proroga del visto |  |  |  |  |  |  |  |  |  |  |
+| **VI. Dati da indicare in caso di proroga del visto** |  |  |  |  |  |  |  |  |  |  |
 | Stato della procedura: proroga | A | A | A | A | A | A | A | A | A | A |
 | Su mandato di rappresentanza di un altro Stato Schengen (sì/no) |  | A | A | A | A | A | A | A | A | A |
 | Nome e indirizzo dell’autorità | A | A | A | A | A | A | A | A | A | A |
@@ -775,7 +775,7 @@ C-VIS
 | Territorio in cui il titolare del visto è autorizzato a spostarsi se la validità territoriale del visto prorogato differisce da quella del visto d’origine | A | A |  | A | A | A | A | A | A | A |
 | Tipo di visto prorogato | A | A | A | A | A | A | A | A | A | A |
 | Motivi della proroga | A | A |  | A | A | A | A | A | A | A |
-| VII. Collegamenti tra domande |  |  |  |  |  |  |  |  |  |  |
+| **VII. Collegamenti tra domande** |  |  |  |  |  |  |  |  |  |  |
 | Fascicoli correlati (parentela: coniuge, figli) |  | A | A<sup>2</sup> | A<sup>2</sup> | A | A | A | A | A |  |
 | Fascicoli correlati (gruppo) |  | A |  |  | A | A | A | A | A |  |
 | Fascicoli successivi del richiedente | A | A |  | A | A | A<sup>1</sup> | A | A | A<sup>1</sup> | A |
@@ -786,7 +786,7 @@ Allegato 4
 
 # Modifica di un altro atto normativo
 
-...[^76]
+...[^75]
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -842,25 +842,24 @@ Allegato 4
 [^52]: RS 235.11
 [^53]: Nuovo testo giusta l’all. n. 3 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
 [^54]: RS 120.73
-[^55]: Nuovo testo giusta l’all. n. 3 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
-[^56]: FF 2019 1173
-[^57]: Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-[^58]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^59]: Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
-[^60]: [RU 2011 3861 4379 4451]
-[^61]: RS 0.362.31
-[^62]: RS 0.362.1
-[^63]: RS 0.362.11
-[^64]: RS 0.362.32
-[^65]: RS 0.362.33
-[^66]: RS 0.362.311
-[^67]: RS 0.142.392.68
-[^68]: RS 0.362.32
-[^69]: RS 0.142.393.141
-[^70]: RS 0.142.395.141
-[^71]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
-[^72]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1
-[^73]: Allegati in formato pdf (documenti del richiedente il visto, note) che dopo la scansione di tutti i documenti saranno sostituiti da un fascicolo elettronico.
-[^74]: Cfr. nota a piè di pagina relativa all’art. 15 cpv. 1.
-[^75]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
-[^76]: Le mod. possono essere consultate alla RU 2014 3.
+[^55]: Abrogata dall’all. n. 4 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^56]: Nuovo testo giusta il n. II dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^57]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^58]: Cfr. nota a piè di pagina relativa all’art. 21 cpv. 1.
+[^59]: [RU 2011 3861 4379 4451]
+[^60]: RS 0.362.31
+[^61]: RS 0.362.1
+[^62]: RS 0.362.11
+[^63]: RS 0.362.32
+[^64]: RS 0.362.33
+[^65]: RS 0.362.311
+[^66]: RS 0.142.392.68
+[^67]: RS 0.362.32
+[^68]: RS 0.142.393.141
+[^69]: RS 0.142.395.141
+[^70]: Cfr. nota a piè di pagina relativa all’art. 2 lett. a.
+[^71]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1
+[^72]: Allegati in formato pdf (documenti del richiedente il visto, note) che dopo la scansione di tutti i documenti saranno sostituiti da un fascicolo elettronico.
+[^73]: Cfr. nota a piè di pagina relativa all’art. 15 cpv. 1.
+[^74]: Cfr. nota a piè di pagina relativa all’art. 6 cpv. 1.
+[^75]: Le mod. possono essere consultate alla RU 2014 3.
