@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Ordinanza del 3 dicembre 2004 sull'utilizzo di profili del DNA nel procedimento penale e per l'identificazione di persone sconosciute o scomparse (Ordinanza sui profili del DNA)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2004-812-20180101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2004-812-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’utilizzo di profili del DNA nel procedimento penale e per l�
 
 (Ordinanza sui profili del DNA)
 
-del 3 dicembre 2004 (Stato 1° gennaio 2018)
+del 3 dicembre 2004 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -250,7 +250,12 @@ Se un procedimento penale è disgiunto o riunito con quello di un altro Cantone 
 
 ###### Art. 19 Sicurezza dei dati
 
-<sup>1</sup> La sicurezza dei dati è disciplinata dagli articoli 20–23 dell’ordinanza del 14 giugno 1993[^34] relativa alla legge federale sulla protezione dei dati, dall’ordinanza del 26 settembre 2003[^35] sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo di strategia informatica della Confederazione.
+<sup>1</sup>
+
+La sicurezza dei dati è disciplinata:
+
+- a. dagli articoli 20–23 dell’ordinanza del 14 giugno 1993[^34] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^35] sui ciber-rischi.[^36]
 
 <sup>2</sup> I Cantoni garantiscono la sicurezza dei dati nel loro settore conformemente alle disposizioni di cui al capoverso 1. Sono fatte salve disposizioni cantonali più restrittive in materia di protezione dei dati.
 
@@ -264,11 +269,11 @@ Il DFGP e i Cantoni eseguono la presente ordinanza nei loro rispettivi settori.
 
 ###### Art. 21 Modifica del diritto vigente
 
-...[^36]
+...[^37]
 
 ###### Art. 22 Disposizioni transitorie
 
-<sup>1</sup> Entro il 31 dicembre 2009 i Cantoni comunicano al fedpol la data di cancellazione per ogni profilo del DNA registrato nel sistema d’informazione e allestito in base all’ordinanza SIDNA del 31 maggio 2000[^37].
+<sup>1</sup> Entro il 31 dicembre 2009 i Cantoni comunicano al fedpol la data di cancellazione per ogni profilo del DNA registrato nel sistema d’informazione e allestito in base all’ordinanza SIDNA del 31 maggio 2000[^38].
 
 <sup>2</sup> In casi motivati, il DFGP può concedere una proroga.
 
@@ -310,6 +315,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2005.
 [^32]: RS 311.0
 [^33]: Nuovo testo giusta il n. I dell’O del 22 giu. 2005, in vigore dal 1° ago. 2005 (RU 2005 3337).
 [^34]: RS 235.11
-[^35]: RS 172.010.58
-[^36]: Le mod. possono essere consultate alla RU 2004 5279.
-[^37]: [RU 2000 1715, 2002 111 art. 19 n. 1]
+[^35]: RS 120.73
+[^36]: Nuovo testo giusta l’all. n. 23 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^37]: Le mod. possono essere consultate alla RU 2004 5279.
+[^38]: [RU 2000 1715, 2002 111 art. 19 n. 1]
