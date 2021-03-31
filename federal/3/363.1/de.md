@@ -4,8 +4,8 @@ sr: "363.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/812"
 title: "Verordnung vom 3. Dezember 2004 über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Verordnung)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2004-812-20180101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/812/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2004-812-20210401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Verwendung von DNA-Profilen im <br>Strafverfahren und z
 
 (DNA-Profil-Verordnung)
 
-vom 3. Dezember 2004 (Stand am 1. Januar 2018)
+vom 3. Dezember 2004 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -250,7 +250,12 @@ Wird ein Strafverfahren nach Artikel 30 der Strafprozessordnung[^28] getrennt od
 
 ###### Art. 19 Datensicherheit
 
-<sup>1</sup> Die Datensicherheit richtet sich nach den Artikeln 20–23 der Verordnung vom 14. Juni 1993[^34] zum Bundesgesetz über den Datenschutz, nach der Bundesinformatikverordnung vom 26. September 2003[^35] und nach den Empfehlungen des Informatikstrategieorgans des Bundes.
+<sup>1</sup>
+
+Die Datensicherheit richtet sich nach:
+
+- a. den Artikeln 20–23 der Verordnung vom 14. Juni 1993[^34] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^35].[^36]
 
 <sup>2</sup> Die Kantone gewährleisten die Datensicherheit in ihrem Bereich gemäss den Vorgaben nach Absatz 1. Weitergehende kantonale Bestimmungen zur Datensicherheit bleiben vorbehalten.
 
@@ -264,11 +269,11 @@ Das EJPD und die Kantone vollziehen diese Verordnung in ihrem jeweiligen Bereich
 
 ###### Art. 21 Änderung bisherigen Rechts
 
-…[^36]
+...[^37]
 
 ###### Art. 22 Übergangsbestimmungen
 
-<sup>1</sup> Die Kantone melden dem fedpol bis zum 31. Dezember 2009 das Datum der Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNA-Verordnung vom 31. Mai 2000[^37] erstellt worden ist.
+<sup>1</sup> Die Kantone melden dem fedpol bis zum 31. Dezember 2009 das Datum der Löschung für jedes DNA-Profil im Informationssystem, das gestützt auf die EDNA-Verordnung vom 31. Mai 2000[^38] erstellt worden ist.
 
 <sup>2</sup> In begründeten Fällen kann das EJPD eine Fristverlängerung gewähren.
 
@@ -310,6 +315,7 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 [^32]: SR 311.0
 [^33]: Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005 (AS 2005 3337).
 [^34]: SR 235.11
-[^35]: SR 172.010.58
-[^36]: Die Änderung kann unter AS 2004 5279 konsultiert werden.
-[^37]: [AS 2000 1715, 2002 111 Art. 19 Ziff. 1]
+[^35]: SR 120.73
+[^36]: Fassung gemäss Anhang Ziff. 23 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^37]: Die Änderung kann unter AS 2004 5279 konsultiert werden.
+[^38]: [AS 2000 1715, 2002 111 Art. 19 Ziff. 1]
