@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/815"
 title: "Verordnung vom 7. November 2012 über den ausserprozessualen Zeugenschutz (ZeugSV)"
 short: "ZeugSV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-815-20130101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2012-815-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den ausserprozessualen Zeugenschutz
 
 (ZeugSV)
 
-vom 7. November 2012 (Stand am 1. Januar 2013)
+vom 7. November 2012 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -200,8 +200,8 @@ Die Zeugenschutzstelle informiert die Empfängerinnen und Empfänger bei jeder B
 Für die Gewährleistung der Datensicherheit gelten:
 
 - a. die Verordnung vom 14. Juni 1993[^6] zum Bundesgesetz über den Datenschutz;
-- b. die Bundesinformatikverordnung vom 9. Dezember 2011[^7];
-- c. die Weisungen des Informatikrates Bund vom 27. September 2004[^8] über die Informatiksicherheit in der Bundesverwaltung.
+- b.[^7] die Cyberrisikenverordnung vom 27. Mai 2020[^8];
+- c.[^9] ...
 
 <sup>2</sup> Die Zeugenschutzstelle trifft die weiteren erforderlichen organisatorischen und technischen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -227,7 +227,7 @@ Für die Gewährleistung der Datensicherheit gelten:
 
 <sup>1</sup> Die hälftig von den Kantonen zu tragenden Betriebskosten der Zeugenschutzstelle nach Artikel 34 Absatz 2 ZeugSG werden auf die Kantone nach Massgabe ihres Anteils an der Gesamtbevölkerung der Schweiz aufgeteilt.
 
-<sup>2</sup> Datengrundlagen für die Bestimmung des massgeblichen Bevölkerungsanteils sind die Statistiken des Bundes über das jeweils letzte verfügbare Jahr gemäss dem Bundesstatistikgesetz vom 9. Oktober 1992[^9], dem Bundesgesetz vom 22. Juni 2007[^10] über die eidgenössische Volkszählung und den dazugehörigen Verordnungen.
+<sup>2</sup> Datengrundlagen für die Bestimmung des massgeblichen Bevölkerungsanteils sind die Statistiken des Bundes über das jeweils letzte verfügbare Jahr gemäss dem Bundesstatistikgesetz vom 9. Oktober 1992[^10], dem Bundesgesetz vom 22. Juni 2007[^11] über die eidgenössische Volkszählung und den dazugehörigen Verordnungen.
 
 ###### Art. 19 Betriebskosten
 
@@ -307,7 +307,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^11]
+...[^12]
 
 [^1]: SR 312.2
 [^2]: SR 312.0
@@ -315,8 +315,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^4]: SR 312.0
 [^5]: SR 510.411
 [^6]: SR 235.11
-[^7]: SR 172.010.58
-[^8]: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen
-[^9]: SR 431.01
-[^10]: SR 431.112
-[^11]: Die Änderungen können unter AS 2012 6731 konsultiert werden.
+[^7]: Fassung gemäss Anhang Ziff. 14 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^8]: SR 120.73
+[^9]: Aufgehoben durch Anhang Ziff. 14 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^10]: SR 431.01
+[^11]: SR 431.112
+[^12]: Die Änderungen können unter AS 2012 6731 konsultiert werden.

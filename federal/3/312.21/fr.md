@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/815"
 title: "Ordonnance du 7 novembre 2012 sur la protection extraprocédurale des témoins (OTém)"
 short: "OTém"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-815-20130101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/815/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2012-815-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection extraprocédurale des témoins
 
 (OTém)
 
-du 7 novembre 2012 (Etat le 1<sup>er</sup> janvier 2013)
+du 7 novembre 2012 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -36,7 +36,7 @@ La présente ordonnance règle:
 - d. la coopération du Service de protection des témoins avec l’étranger;
 - e. la répartition des frais entre les cantons et l’indemnisation, par les cantons, des prestations de conseil et de soutien de la Confédération.
 
-# Section 2 Elaboration du programme de protection des témoins
+# Section 2 Élaboration du programme de protection des témoins
 
 ###### Art. 2 Forme et contenu de la demande
 
@@ -200,8 +200,8 @@ Lors de toute communication de données, le Service de protection des témoins i
 La sécurité des données est garantie par:
 
 - a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^6];
-- b. l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^7];
-- c. les directives du CI du 27 septembre 2004 concernant la sécurité informatique dans l’administration fédérale[^8].
+- b.[^7] l’ordonnance du 27 mai 2020 sur les cyberrisques[^8];
+- c.[^9] …
 
 <sup>2</sup> Le Service de protection des témoins prend les autres mesures nécessaires du point de vue organisationnel et technique pour empêcher les tiers non autorisés d’accéder aux données.
 
@@ -227,7 +227,7 @@ La sécurité des données est garantie par:
 
 <sup>1</sup> Les frais d’exploitation du Service de protection des témoins, dont la moitié est à la charge des cantons conformément à l’art. 34, al. 2, LTém, sont répartis entre les cantons en fonction de la proportion de leur population par rapport à la population totale de la Suisse.
 
-<sup>2</sup> Les statistiques annuelles de la Confédération les plus récentes selon la loi du 9 octobre 1992 sur la statistique fédérale[^9], la loi du 22 juin 2007 sur le recensement fédéral de la population[^10] et leurs ordonnances tiennent lieu de bases de données pour déterminer la proportion de la population à prendre en compte.
+<sup>2</sup> Les statistiques annuelles de la Confédération les plus récentes selon la loi du 9 octobre 1992 sur la statistique fédérale[^10], la loi du 22 juin 2007 sur le recensement fédéral de la population[^11] et leurs ordonnances tiennent lieu de bases de données pour déterminer la proportion de la population à prendre en compte.
 
 ###### Art. 19 Frais d’exploitation
 
@@ -305,7 +305,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^11]
+…[^12]
 
 [^1]: RS 312.2
 [^2]: RS 312.0
@@ -313,8 +313,9 @@ Annexe
 [^4]: RS 312.0
 [^5]: RS 510.411
 [^6]: RS 235.11
-[^7]: RS 172.010.58
-[^8]: www.isb.admin.ch > Thèmes > Sécurité > Bases de sécurité
-[^9]: RS 431.01
-[^10]: RS 431.112
-[^11]: Les mod. peuvent être consultées au RO 2012 6731.
+[^7]: Nouvelle teneur selon l’annexe ch. 14 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^8]: RS 120.73
+[^9]: Abrogée par l’annexe ch. 14 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^10]: RS 431.01
+[^11]: RS 431.112
+[^12]: Les mod. peuvent être consultées au RO 2012 6731.
