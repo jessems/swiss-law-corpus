@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordonnance du 25 août 2004 sur le Bureau de communication en matière de blanchiment d'argent (OBCBA)"
 short: "OBCBA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-626-20200101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-626-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Bureau de communication en matière<br>de blanchiment d’a
 
 (OBCBA)
 
-du 25 août 2004 (Etat le 1<sup>er</sup> janvier 2020)
+du 25 août 2004 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -77,7 +77,7 @@ Le bureau traite les communications et les informations:[^14]
 - d.[^18] selon les art. 9, al. 1<sup>bis</sup>, et 15, al. 5, LBA, lorsqu’elles émanent de négociants ainsi que de leurs organes de révision;
 - e.[^19] selon l’art. 7, al 1 et 2, LVP[^20].
 
-**Art. 3***[^21]*Analyse des communications
+###### Art. 3[^21] Analyse des communications
 
 <sup>1</sup>
 
@@ -270,7 +270,12 @@ Le système d’information sert à:
 
 ###### Art. 19 Sécurité des données et journalisation
 
-<sup>1</sup> La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^64] et l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^65].[^66]
+<sup>1</sup>
+
+La sécurité des données est régie par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^64];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^65].[^66]
 
 <sup>2</sup> L’Office fédéral de la police (fedpol) fixe, dans un règlement sur le traitement des données, les mesures organisationnelles et techniques à prendre pour éviter le traitement non autorisé des données et pour assurer la journalisation automatique du traitement des données.[^67]
 
@@ -626,8 +631,8 @@ Annexe 2
 [^62]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
 [^63]: Nouvelle teneur selon le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
 [^64]: RS 235.11
-[^65]: RS 172.010.58
-[^66]: Nouvelle teneur selon le ch. I de l’O du 16 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3497).
+[^65]: RS 120.73
+[^66]: Nouvelle teneur selon l’annexe ch. 38 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^67]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
 [^68]: Nouvelle teneur selon l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, en vigueur depuis le 1er janv. 2016 (RO 2015 4819).
 [^69]: Abrogés par l’annexe 2 ch. II 3 de l’O du 11 nov. 2015 sur le blanchiment d’argent, avec effet au 1er janv. 2016 (RO 2015 4819).
@@ -638,7 +643,7 @@ Annexe 2
 [^74]: RS 235.1
 [^75]: Abrogé par le ch. I de l’O du 16 oct. 2013, avec effet au 1er nov. 2013 (RO 2013 3497).
 [^76]: RS 152.1
-[^77]: RS 152.11/.21
+[^77]: RS 152.11, 152.12, 152.13, 152.21
 [^78]: [RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362, 2003 3687 annexe ch. II 6]
 [^79]: Introduit par le ch. I de l’O du 27 nov. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 4701).
 [^80]: Nouvelle teneur selon le ch. I 20 de l’O du 15 oct. 2008 sur les adaptations découlant de la loi fédérale sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).

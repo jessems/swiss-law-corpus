@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Verordnung vom 25. August 2004 über die Meldestelle für Geldwäscherei (MGwV)"
 short: "MGwV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2004-626-20200101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2004-626-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Meldestelle für Geldwäscherei
 
 (MGwV)
 
-vom 25. August 2004 (Stand am 1. Januar 2020)
+vom 25. August 2004 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -114,7 +114,7 @@ Meldungen nach Artikel 2 Buchstaben a–c müssen enthalten:
 
 <sup>3</sup> Übermittelt die Meldestelle einer Strafverfolgungsbehörde gemäss Artikel 23 Absatz 5 GwG gemeldete Informationen oder erhält sie eine Meldung gestützt auf Artikel 9 Absatz 1 Buchstabe c GwG, so gibt sie die Frist an, während der die Vermögenssperre nach Artikel 10 Absatz 2 GwG aufrechterhalten bleibt.[^29]
 
-<sup>4</sup> …[^30]
+<sup>4</sup> ...[^30]
 
 ## 2. Abschnitt: Überprüfung und Abklärungen
 
@@ -182,7 +182,7 @@ Stellt die Meldestelle fest, dass ein Finanzintermediär seine Sorgfaltspflicht 
 
 ###### Art. 12 Schweizer Behörden
 
-<sup>1</sup> …[^47]
+<sup>1</sup> ...[^47]
 
 <sup>2</sup> Hat die Meldestelle Kenntnis, dass bereits eine Strafverfolgungsbehörde gegen im entsprechenden Ersuchen erwähnte Personen ermittelt, so verweist sie die ersuchende Behörde für weitere Informationen in der Regel an diese Strafverfolgungsbehörde.[^48]
 
@@ -271,7 +271,12 @@ Das Informationssystem dient der:
 
 ###### Art. 19 Datensicherheit und Protokollierung
 
-<sup>1</sup> Für die Datensicherheit gelten die Verordnung vom 14. Juni 1993[^66] zum Bundesgesetz über den Datenschutz und die Bundesinformatikverordnung vom 9. Dezember 2011[^67].[^68]
+<sup>1</sup>
+
+Für die Datensicherheit gelten:
+
+- a. die Verordnung vom 14. Juni 1993[^66] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^67].[^68]
 
 <sup>2</sup> Das Bundesamt für Polizei (fedpol) regelt in einem Datenbearbeitungsreglement die organisatorischen und technischen Massnahmen, die unbefugtes Bearbeiten der Daten verhindern und die automatische Protokollierung der Datenbearbeitung sicherstellen.[^69]
 
@@ -560,7 +565,6 @@ Anhang 1
   - j. Registrierungsnummer
   - k. Identifikationsnummer
   - l. Kommentar betreffend die Abklärungen nach Artikel 19 GwV
-- [tab]
 
 Anhang 2
 
@@ -630,8 +634,8 @@ Anhang 2
 [^64]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
 [^65]: Fassung gemäss Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
 [^66]: SR 235.11
-[^67]: SR 172.010.58
-[^68]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
+[^67]: SR 120.73
+[^68]: Fassung gemäss Anhang Ziff. 38 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
 [^69]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
 [^70]: Fassung gemäss Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4819).
 [^71]: Aufgehoben durch Anhang 2 Ziff. II 3 der Geldwäschereiverordnung vom 11. Nov. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4819).
@@ -644,7 +648,7 @@ Anhang 2
 [^78]: Aufgehoben durch Ziff. I der V vom 16. Okt. 2013, mit Wirkung seit 1. Nov. 2013 (AS 2013 3497).
 [^79]: Fassung gemäss Ziff. I der V vom 16. Okt. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3497).
 [^80]: SR 152.1
-[^81]: SR 152.11/.21
+[^81]: SR 152.11/152.12/152.13/152.21
 [^82]: [AS 1998 905, 2000 1369 Art. 30 Ziff. 2, 2002 96 Art. 30 111 Art. 19 Ziff. 2 4362, 2003 3687 Anhang Ziff. II 6]
 [^83]: Eingefügt durch Ziff. I der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4701).
 [^84]: Fassung gemäss Ziff. I 20 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
