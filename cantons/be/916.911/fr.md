@@ -3,397 +3,231 @@ jurisdiction: "BE"
 number: "916.911"
 title: "Kantonale Verordnung über die Tierarzneimittel"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133265/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23741"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance cantonale sur les médicaments vétérinaires (OCMédV)
 
-916.911
-
-Ordonnance
-cantonale sur les médicaments vétérinaires (OCMédV)
-du 21.09.2011 (état au 01.01.2012)
+du 21.09.2011 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 30, alinéa 2 de la loi fédérale du 15 décembre 2000 sur les
-médicaments et les dispositifs médicaux (loi sur les produits thérapeutiques,
-LPTh)1),
+
+vu l’article 30, alinéa 2 de la loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (loi sur les produits thérapeutiques, LPTh)[^1],
+
 sur proposition de la Direction de l’économie publique,
+
 arrête:
 
-1 Dispositions générales
-Art. 1
-Objet
-1
-La présente ordonnance règle l’exécution de la législation sur les produits
-thérapeutiques dans le domaine des médicaments vétérinaires.
-2
+# 1 Dispositions générales
 
-Elle règle également l’exécution de la législation sur les stupéfiants, lorsque
-ceux-ci sont utilisés comme médicaments vétérinaires.
-Art. 2
-Organe d’exécution
-1
-Le Service vétérinaire est l’organe d’exécution compétent selon l’article 30 de
-l’ordonnance fédérale du 18 août 2004 sur les médicaments vétérinaires
-(OMédV)2).
+###### Art. 1 Objet
 
-1)
+<sup>1</sup> La présente ordonnance règle l’exécution de la législation sur les produits thérapeutiques dans le domaine des médicaments vétérinaires.
 
-RS 812.21
-RS 812.212.27
-* Tableaux des modifications à la fin du document
-11-111
-2)
+<sup>2</sup> Elle règle également l’exécution de la législation sur les stupéfiants, lorsque ceux-ci sont utilisés comme médicaments vétérinaires.
 
-916.911
+###### Art. 2 Organe d’exécution
 
-2
+<sup>1</sup> L'Office des affaires vétérinaires est l’organe d’exécution compétent selon l’article 30 de l’ordonnance fédérale du 18 août 2004 sur les médicaments vétérinaires (OMédV)[^2]. \*
 
-2 Autorisation du commerce de détail des médicaments
-vétérinaires
-2.1 Objet et délimitation des activités soumises à autorisation
-Art. 3
-1
-Les établissements suivants, qui remettent des médicaments vétérinaires des
-catégories de remise A à D, doivent disposer d’une autorisation du Service
-vétérinaire:
-a
-b
-c
-d
-e
+# 2 Autorisation du commerce de détail des médicaments vétérinaires
 
-pharmacies vétérinaires privées,
-pharmacies de cliniques vétérinaires,
-commerces zoologiques,
-commerces apicoles,
-autres commerces de détail, dont l’assortiment médicamenteux est
-majoritairement constitué de médicaments vétérinaires.
+## 2.1 Objet et délimitation des activités soumises à autorisation
 
-2.2 Conditions d’octroi de l’autorisation
-Art. 4
-Personne responsable
-1
-Une personne physique disposant des qualifications spécialisées requises est
-responsable au sein de l’établissement de la remise des médicaments
-vétérinaires.
-Art. 5
-Qualifications de la personne responsable
-1
-Les qualifications spécialisées de la personne responsable doivent
-comprendre les autorisations, les formations ou les perfectionnements
-suivants:
-a
+###### Art. 3
 
-b
+<sup>1</sup> Les établissements suivants, qui remettent des médicaments vétérinaires des catégories de remise A à D, doivent disposer d’une autorisation de l'Office des affaires vétérinaires: \*
 
-dans les pharmacies vétérinaires privées et les autres commerces de
-détail dont l’assortiment médicamenteux est majoritairement constitué de
-médicaments vétérinaires, une autorisation cantonale d’exercer la
-profession de vétérinaire, de pharmacien, de pharmacienne ou de
-droguiste;
-dans les pharmacies des cliniques vétérinaires, un diplôme fédéral de
-pharmacien ou de pharmacienne, ou un diplôme étranger de pharmacien
-ou de pharmacienne reconnu au niveau fédéral ou, si l’établissement ne
-fabrique pas lui-même les médicaments vétérinaires et que ceux-ci sont
-remis directement au détenteur ou à la détentrice d’animaux seulement
-pour des traitements en cours, un diplôme de vétérinaire correspondant;
+- a pharmacies vétérinaires privées,
+- b pharmacies de cliniques vétérinaires,
+- c commerces zoologiques,
+- d commerces apicoles,
+- e autres commerces de détail, dont l’assortiment médicamenteux est majoritairement constitué de médicaments vétérinaires.
 
-3
+## 2.2 Conditions d’octroi de l’autorisation
 
-916.911
+###### Art. 4 Personne responsable
 
-c
+<sup>1</sup> Une personne physique disposant des qualifications spécialisées requises est responsable au sein de l’établissement de la remise des médicaments vétérinaires.
 
-dans les commerces zoologiques, une formation validée par l’Office
-vétérinaire fédéral (OVF);
-dans les commerces apicoles, la fréquentation d’un cours validé par l’OVF
-et une formation continue régulière.
+###### Art. 5 Qualifications de la personne responsable
 
-d
+<sup>1</sup> Les qualifications spécialisées de la personne responsable doivent comprendre les autorisations, les formations ou les perfectionnements suivants:
 
-Art. 6
-Assurance-qualité
-1
-L’établissement applique un système d’assurance-qualité adéquat et adapté à
-son type d’activité et à sa taille.
-2
+- a dans les pharmacies vétérinaires privées et les autres commerces de détail dont l’assortiment médicamenteux est majoritairement constitué de médicaments vétérinaires, une autorisation cantonale d’exercer la profession de vétérinaire, de pharmacien, de pharmacienne ou de droguiste;
+- b \* dans les pharmacies des cliniques vétérinaires, un diplôme fédéral de pharmacien ou de pharmacienne, ou un diplôme étranger de pharmacien ou de pharmacienne reconnu au niveau fédéral ou, si l’établissement ne fabrique pas lui-même les médicaments vétérinaires et que ceux-ci sont remis directement au détenteur ou à la détentrice d’animaux seulement pour des traitements en cours, un diplôme de vétérinaire correspondant;
+- c \* dans les commerces zoologiques, une formation validée par l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV);
+- d \* dans les commerces apicoles, la fréquentation d’un cours validé par l’OSAV et une formation continue régulière.
 
-L’organisation, la responsabilité et les mesures concernant l’emploi de
-médicaments vétérinaires, ainsi que les responsabilités pour la gestion,
-l’autorisation et la conservation de documents se rapportant à ceux-ci font en
-particulier l’objet d’une réglementation écrite.
+###### Art. 6 Assurance-qualité
 
-2.3 Charges concernant l’exploitation
-Art. 7
-Exigences en matière de personnel
-1
-Le personnel engagé dans l’établissement dispose d’une formation
-spécialisée suffisante.
-Art. 8
-Exigences en matière de locaux et d’installations
-1
-Les locaux et les installations doivent être conçus de telle manière que le
-stockage, la surveillance et la remise des médicaments vétérinaires se
-déroulent correctement.
-2
+<sup>1</sup> L’établissement applique un système d’assurance-qualité adéquat et adapté à son type d’activité et à sa taille.
 
-L’établissement doit disposer des locaux et des installations suivants:
+<sup>2</sup> L’organisation, la responsabilité et les mesures concernant l’emploi de médicaments vétérinaires, ainsi que les responsabilités pour la gestion, l’autorisation et la conservation de documents se rapportant à ceux-ci font en particulier l’objet d’une réglementation écrite.
 
-a
+## 2.3 Charges concernant l’exploitation
 
-locaux et armoires adéquats pour conserver les médicaments vétérinaires
-auxquels les personnes non autorisées n’ont pas accès;
-b
-installations frigorifiques adéquates pour les médicaments vétérinaires qui
-doivent être conservés à basse température;
-c
-possibilités d’entreposage séparées et pouvant être fermées à clé pour
-les stupéfiants et les médicaments vétérinaires analogues, conformément
-aux prescriptions de la législation sur les stupéfiants.
-3
-Le Service vétérinaire peut exiger des mesures de sécurité spéciales, si des
-stupéfiants sont conservés dans un établissement.
-Art. 9
-Exigences en matière de stockage
-1
-L’établissement conserve les médicaments vétérinaires des catégories de
-remise A à D séparément des autres marchandises.
+###### Art. 7 Exigences en matière de personnel
 
-916.911
+<sup>1</sup> Le personnel engagé dans l’établissement dispose d’une formation spécialisée suffisante.
 
-4
+###### Art. 8 Exigences en matière de locaux et d’installations
 
-2
+<sup>1</sup> Les locaux et les installations doivent être conçus de telle manière que le stockage, la surveillance et la remise des médicaments vétérinaires se déroulent correctement.
 
-Il veille à ce que les médicaments vétérinaires ne subissent pas d’effets
-dommageables.
-3
+<sup>2</sup> L’établissement doit disposer des locaux et des installations suivants:
 
-Il ne stocke pas de médicament vétérinaire qu’il n’est pas autorisé à remettre
-ou à transformer. Font exception les retours de médicaments vétérinaires en
-vue d’une élimination correcte.
+- a locaux et armoires adéquats pour conserver les médicaments vétérinaires auxquels les personnes non autorisées n’ont pas accès;
+- b installations frigorifiques adéquates pour les médicaments vétérinaires qui doivent être conservés à basse température;
+- c possibilités d’entreposage séparées et pouvant être fermées à clé pour les stupéfiants et les médicaments vétérinaires analogues, conformément aux prescriptions de la législation sur les stupéfiants.
 
-2.4 Procédure d’autorisation
-Art. 10
-Dépôt et dossier de demande
-1
-Les demandes doivent être adressées au Service vétérinaire.
-2
+<sup>3</sup> L'Office des affaires vétérinaires peut exiger des mesures de sécurité spéciales, si des stupéfiants sont conservés dans un établissement. \*
 
-Les pharmacies vétérinaires privées, les pharmacies de cliniques
-vétérinaires, les pharmacies et les drogueries doivent fournir les documents
-suivants:
-a
+###### Art. 9 Exigences en matière de stockage
 
-l’autorisation de pratiquer de la personne qualifiée responsable pour la
-remise des médicaments vétérinaires,
-b
-le concept d’assurance-qualité.
-3
-Les commerces zoologiques et apicoles doivent fournir les documents
-suivants:
-a
-b
+<sup>1</sup> L’établissement conserve les médicaments vétérinaires des catégories de remise A à D séparément des autres marchandises.
 
-une attestation qu’une formation ou un cours validé par l’OVF a été suivi,
-le concept d’assurance-qualité.
-4
-Les commerces apicoles doivent en outre prouver que les cours de formation
-continue prescrits par la Confédération ont été suivis.
-5
+<sup>2</sup> Il veille à ce que les médicaments vétérinaires ne subissent pas d’effets dommageables.
 
-Si nécessaire, le Service vétérinaire peut exiger d’autres documents.
+<sup>3</sup> Il ne stocke pas de médicament vétérinaire qu’il n’est pas autorisé à remettre ou à transformer. Font exception les retours de médicaments vétérinaires en vue d’une élimination correcte.
 
-6
+## 2.4 Procédure d’autorisation
 
-Les demandes doivent être présentées au plus tard trois mois avant la date
-prévue de l’ouverture de l’établissement.
-Art. 11
-Autorisation
-1
-Si les conditions d’octroi (art. 5 à 7) sont remplies, une autorisation à durée
-déterminée est accordée gratuitement.
-2
+###### Art. 10 Dépôt et dossier de demande
 
-Après examen des charges concernant l’exploitation (art. 8 à 10) lors d’une
-inspection, une autorisation payante et en règle générale à durée indéterminée
-est accordée.
-3
+<sup>1</sup> Les demandes doivent être adressées à l'Office des affaires vétérinaires. \*
 
-L’autorisation est accordée à des personnes physiques ou morales ainsi qu’à
-des sociétés commerciales.
-4
+<sup>2</sup> Les pharmacies vétérinaires privées, les pharmacies de cliniques vétérinaires, les pharmacies et les drogueries doivent fournir les documents suivants:
 
-Elle est établie séparément pour chaque succursale ou filiale.
+- a l’autorisation de pratiquer de la personne qualifiée responsable pour la remise des médicaments vétérinaires,
+- b le concept d’assurance-qualité.
 
-5
+<sup>3</sup> Les commerces zoologiques et apicoles doivent fournir les documents suivants:
 
-Elle peut être assortie de charges ou de conditions.
+- a \* une attestation qu’une formation ou un cours validé par l’OSAV a été suivi,
+- b le concept d’assurance-qualité.
 
-5
+<sup>4</sup> Les commerces apicoles doivent en outre prouver que les cours de formation continue prescrits par la Confédération ont été suivis.
 
-916.911
+<sup>5</sup> Si nécessaire, l'Office des affaires vétérinaires peut exiger d’autres documents. \*
 
-6
+<sup>6</sup> Les demandes doivent être présentées au plus tard trois mois avant la date prévue de l’ouverture de l’établissement.
 
-Le nom de la personne qualifiée responsable pour la remise des
-médicaments vétérinaires figure sur l’autorisation.
-Art. 12
-Obligation d’annoncer
-1
-Les titulaires d’une autorisation doivent annoncer au Service vétérinaire dans
-les 30 jours
-a
-b
-c
+###### Art. 11 Autorisation
 
-les modifications importantes des locaux ou des installations,
-le changement de la personne qualifiée responsable,
-les fermetures de commerce.
+<sup>1</sup> Si les conditions d’octroi (art. 5 à 7) sont remplies, une autorisation à durée déterminée est accordée gratuitement.
 
-3 Inspections et mesures administratives
-Art. 13
-Inspections
-1
-Les inspections sont régies par les articles 30ss OMédV.
-Art. 14
-Mesures administratives
-1
-Le Service vétérinaire peut retirer l’autorisation si les conditions requises pour
-son octroi ne sont plus remplies ou s’il constate, ultérieurement, qu’elle n’aurait
-pas dû être délivrée.
-2
+<sup>2</sup> Après examen des charges concernant l’exploitation (art. 8 à 10) lors d’une inspection, une autorisation payante et en règle générale à durée indéterminée est accordée.
 
-En cas de violation du devoir de diligence lié à l’entreprise ou de prescriptions
-du droit régissant les produits thérapeutiques, le Service vétérinaire peut
-ordonner les mesures suivantes à l’encontre du titulaire de l’autorisation:
-a
-b
+<sup>3</sup> L’autorisation est accordée à des personnes physiques ou morales ainsi qu’à des sociétés commerciales.
 
-un avertissement,
-un blâme.
-3
-L’autorisation peut être retirée en cas de violation grave ou répétée du devoir
-de diligence lié à l’entreprise ou de prescriptions du droit régissant les produits
-thérapeutiques.
-4
+<sup>4</sup> Elle est établie séparément pour chaque succursale ou filiale.
 
-Le Service vétérinaire peut de surcroît prendre des mesures administratives
-en vertu de l’article 66, alinéa 2 LPTh.
+<sup>5</sup> Elle peut être assortie de charges ou de conditions.
 
-4 Voies de droit
-Art. 15
-1
-Les décisions du Service vétérinaire peuvent faire l’objet d’un recours auprès
-de la Direction de l’économie publique.
-2
+<sup>6</sup> Le nom de la personne qualifiée responsable pour la remise des médicaments vétérinaires figure sur l’autorisation.
 
-La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la
-procédure et la juridiction administratives (LPJA)1).
-1)
+###### Art. 12 Obligation d’annoncer
 
-RSB 155.21
+<sup>1</sup> Les titulaires d’une autorisation doivent annoncer à l'Office des affaires vétérinaires dans les 30 jours \*
 
-916.911
+- a les modifications importantes des locaux ou des installations,
+- b le changement de la personne qualifiée responsable,
+- c les fermetures de commerce.
 
-6
+# 3 Inspections et mesures administratives
 
-5 Dispositions transitoires et dispositions finales
-Art. 16
+###### Art. 13 Inspections
 
-Délai accordé aux établissements existants pour le dépôt de la
-demande
-1
-Au moment de l’entrée en vigueur de la présente ordonnance, les pharmacies
-vétérinaires privées, les pharmacies de cliniques vétérinaires et les autres
-établissements existants disposent d’une année au plus pour déposer la
-demande d’octroi de l’autorisation.
-Art. 17
-Modification d’actes législatifs
-1
-Les actes législatifs suivants sont modifiés:
-1.
-2.
-3.
+<sup>1</sup> Les inspections sont régies par les articles 30ss OMédV.
 
-Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
-Direction de l’économie publique (Ordonnance d’organisation ECO, OO
-ECO)1),
-Ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la
-Direction de la santé publique et de la prévoyance sociale (Ordonnance
-d’organisation SAP, OO SAP)2),
-Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments, OEmo)3).
+###### Art. 14 Mesures administratives
 
-Art. 18
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2012.
+<sup>1</sup> L'Office des affaires vétérinaires peut retirer l’autorisation si les conditions requises pour son octroi ne sont plus remplies ou s’il constate, ultérieurement, qu’elle n’aurait pas dû être délivrée. \*
 
-Berne, le 21 septembre 2011
+<sup>2</sup> En cas de violation du devoir de diligence lié à l’entreprise ou de prescriptions du droit régissant les produits thérapeutiques, il peut ordonner les mesures suivantes à l’encontre du titulaire de l’autorisation: \*
 
-1)
-2)
-3)
+- a un avertissement,
+- b un blâme.
 
-RSB 152.221.111
-RSB 152.221.121
-RSB 154.21
+<sup>3</sup> L’autorisation peut être retirée en cas de violation grave ou répétée du devoir de diligence lié à l’entreprise ou de prescriptions du droit régissant les produits thérapeutiques.
 
-Au nom du Conseil-exécutif,
-le président: Pulver
-le chancelier: Nuspliger
+<sup>4</sup> L'Office des affaires vétérinaires peut de surcroît prendre des mesures administratives en vertu de l’article 66, alinéa 2 LPTh. \*
 
-7
+# 4 Voies de droit
 
-916.911
+###### Art. 15
+
+<sup>1</sup> Les décisions de l'Office des affaires vétérinaires peuvent faire l’objet d’un recours auprès de la Direction de l’économie, de l’énergie et de l’environnement. \*
+
+<sup>2</sup> La procédure est régie par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)[^3].
+
+# 5 Dispositions transitoires et dispositions finales
+
+###### Art. 16 Délai accordé aux établissements existants pour le dépôt de la demande
+
+<sup>1</sup> Au moment de l’entrée en vigueur de la présente ordonnance, les pharmacies vétérinaires privées, les pharmacies de cliniques vétérinaires et les autres établissements existants disposent d’une année au plus pour déposer la demande d’octroi de l’autorisation.
+
+###### Art. 17 Modification d’actes législatifs
+
+<sup>1</sup> Les actes législatifs suivants sont modifiés:
+
+- 1. Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de l’économie publique (Ordonnance d’organisation ECO, OO ECO)[^4],
+- 2. Ordonnance du 29 novembre 2000 sur l’organisation et les tâches de la Direction de la santé publique et de la prévoyance sociale (Ordonnance d’organisation SAP, OO SAP)[^5],
+- 3. Ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (Ordonnance sur les émoluments, OEmo)[^6].
+
+###### Art. 18 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2012.
+
+Berne, le 21 septembre 2011 Au nom du Conseil-exécutif, le président: Pulver le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-21.09.2011
 
-Entrée en
-vigueur
-01.01.2012
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-11-111
-
-916.911
-
-8
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 21.09.2011 | 01.01.2012 | Texte législatif | première version | 11-111 |
+| 17.02.2021 | 01.04.2021 | Art. 2 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 3 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 5 al. 1, b | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 5 al. 1, c | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 5 al. 1, d | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 8 al. 3 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 10 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 10 al. 3, a | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 10 al. 5 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 12 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 14 al. 1 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 14 al. 2 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 14 al. 4 | modifié | 21-017 |
+| 17.02.2021 | 01.04.2021 | Art. 15 al. 1 | modifié | 21-017 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 21.09.2011 | 01.01.2012 | première version | 11-111 |
+| Art. 2 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 3 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 5 al. 1, b | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 5 al. 1, c | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 5 al. 1, d | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 8 al. 3 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 10 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 10 al. 3, a | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 10 al. 5 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 12 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 14 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 14 al. 2 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 14 al. 4 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
+| Art. 15 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-017 |
 
-Texte législatif
-
-21.09.2011
-
-Entrée en
-vigueur
-01.01.2012
-
-Modification
-
-Référence ROB
-
-première version
-
-11-111
+[^1]: RS 812.21
+[^2]: RS 812.212.27
+[^3]: RSB 155.21
+[^4]: RSB 152.221.111
+[^5]: RSB 152.221.121
+[^6]: RSB 154.21
