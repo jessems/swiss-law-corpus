@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "505.11"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-03-09"
-source: "https://www.lexfind.ch/tolv/200538/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/252936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33308"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ format: "pdf"
 Verordnung
 über Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit Covid-19 (Härtefallverordnung BL)
-Vom 26. Januar 2021 (Stand 9. März 2021)
-
+Vom 26. Januar 2021 (Stand 1. April 2021)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), Art. 12 des Bundesgesetzes vom 25. September 20202) über
@@ -76,8 +75,8 @@ Anteil gemäss Abs. 2 Bst. a um maximal 10 Prozentpunkte erhöht. *
 Die Schliessungsdauer nach Abs. 2 Bst. a bemisst sich an der auf ganze Monate gerundeten Dauer der behördlich angeordneten Schliessungen im Kanton
 Basel-Landschaft. *
 5
-Es gelten die Mindestanforderungen und Höchstgrenzen gemäss Art. 2–4
-und Art. 8 Abs. 2 und 4 der Covid-19-Härtefallverordnung des Bundes.
+Es gelten die Mindestanforderungen und Höchstgrenzen gemäss Art. 2,
+Art. 4–6, Art. 8, Art. 8a und Art. 8d der Covid-19-Härtefallverordnung des Bundes. *
 § 4
 Härtefallhilfe aufgrund massgeblichen Umsatzrückgangs
 1
@@ -96,27 +95,39 @@ dem ausgewiesenen Umsatzrückgang in Prozenten
 b.
 und einer branchenspezifischen Fixkostenquote gemäss Anhang 1.
 4
-Es gelten die Mindestanforderungen und Höchstgrenzen gemäss Art. 2–4
-und Art. 8 Abs. 2 und 4 der Covid-19-Härtefallverordnung des Bundes.
+Es gelten die Mindestanforderungen und Höchstgrenzen gemäss Art. 2,
+Art. 4–6, Art. 8, Art. 8a und Art. 8d der Covid-19-Härtefallverordnung des Bundes. *
 § 4a *
-Branchenzugehörigkeit
+Branchenzugehörigkeit und Unternehmenssitz *
 1
 Die Branchenzugehörigkeit des antragstellenden Unternehmens richtet sich
 nach dem Eintrag im Betriebs- und Unternehmensregister (BUR) des Bundesamtes für Statistik.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
 
-3
-
 505.11
 
+3
+
+Als Sitz gemäss Art. 13 Abs. 1 der Covid-19-Härtefallverordnung des Bundes
+gilt der Unternehmenssitz gemäss Handelsregister. *
+2
+
 § 4b *
-Erhöhung des maximalen Beitrags
+
+…
+
+§ 4c *
+Durchschnittlicher Jahresumsatz
 1
-Eine Erhöhung des maximalen Beitrags gemäss Art. 8 Abs. 2bis der Covid-19Härtefallverordnung des Bundes ist nur möglich, wenn das antragstellende Unternehmen in einem Sanierungskonzept über 4 Jahre aufzeigen kann, dass
-das Unternehmen gewinnbringend betrieben werden kann.
+Als durchschnittlicher Jahresumsatz gemäss Art. 3 Abs. 2 Bst. a der Covid19-Härtefallverordnung des Bundes gilt der höhere Wert der beiden Berechnungsmöglichkeiten.
+§ 4d *
+Unternehmen mit mehr als CHF 5 Mio. Umsatz
+1
+Für Härtefallhilfen an Unternehmen mit mehr als CHF 5 Mio. Umsatz gelten
+die Mindestanforderungen, Höchstgrenzen und Fixkostenquoten gemäss
+Art. 5b Abs. 1 Bst. b, Art. 8b, Art. 8c, Art. 8e und Art. 8f der Covid-19-Härtefallverordnung des Bundes.
 § 5
 Vermögens- und Kapitalsituation
 1
@@ -126,8 +137,8 @@ Gruppengesellschaften eine Wesentlichkeitsgrenze von maximal 10 % des Afonds-per
 § 6
 Verbürgte Bankkredite
 1
-Zusätzlich zu den A-fonds-perdu-Beiträgen gemäss § 4 und § 5 kann der
-Kanton zu 80 % für die Kredite bürgen, welche im Rahmen der Härtefallmassnahmen bei Banken aufgenommen werden. Das restliche Risiko trägt das kre ditgebende Finanzinstitut.
+Zusätzlich zu den A-fonds-perdu-Beiträgen gemäss § 3 und § 4 kann der
+Kanton zu 80 % für die Kredite bürgen, welche im Rahmen der Härtefallmassnahmen bei Banken aufgenommen werden. Das restliche Risiko trägt das kreditgebende Finanzinstitut. *
 2
 Die Ausgestaltung der Konditionen der durch den Kanton im Rahmen der
 Umsetzung der Härtefallmassnahmen verbürgten Bankkredite von den verschiedenen Bankinstituten erfolgt möglichst einheitlich gemäss den folgenden
@@ -140,13 +151,6 @@ Die Laufzeit des Kredits beginnt mit dem Datum der Unterzeichnung des
 Kreditvertrags.
 c.
 Die Amortisation des Kredits erfolgt ab dem 3. Jahr der Laufzeit des Kredits und beträgt während 5 Jahren linear je 20 % des ursprünglichen Kredits.
-d
-Die Amortisation erfolgt zu gleichen Teilen auf dem durch den Kanton
-besicherten und dem unbesicherten Teil des Kredits.
-e.
-Der Zinssatz für den durch den Kanton besicherten Teil des Kredits beträgt grundsätzlich 0 %. Er wird durch den Kanton jährlich überprüft und
-in Anlehnung an die Zinssätze des Bundes für die Covid-19 Überbrückungskredite festgelegt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
@@ -154,6 +158,15 @@ GS 2021.006
 4
 
 505.11
+
+d
+
+Die Amortisation erfolgt zu gleichen Teilen auf dem durch den Kanton
+besicherten und dem unbesicherten Teil des Kredits.
+Der Zinssatz für den durch den Kanton besicherten Teil des Kredits beträgt grundsätzlich 0 %. Er wird durch den Kanton jährlich überprüft und
+in Anlehnung an die Zinssätze des Bundes für die Covid-19 Überbrückungskredite festgelegt.
+
+e.
 
 3 Verfahren
 § 7
@@ -189,16 +202,7 @@ Gesuchsformular
 Das Gesuch ist in elektronischer Form bei der Standortförderung über die
 vom Kanton bezeichneten digitalen Kanäle einzureichen. Die Unterlagen zum
 Gesuch sind ausschliesslich in elektronischer Form einzureichen.
-2
-Unternehmen haben das Gesuchsformular vollständig auszufüllen und sämtliche einverlangten Unterlagen gemäss § 10 einzureichen. Unvollständige Gesuche werden in der Bearbeitung zurückgestellt und der Gesuchsteller respektive die Gesuchstellerin zur Ergänzung aufgefordert.
-3
-Fragen zum Gesuch können per Telefon über die im Internet bezeichnete
-Nummer gestellt werden.
-§ 9
-Frist zur Gesuchseinreichung
-1
-Gesuche können bis spätestens 30. September 2021 eingereicht werden.
-Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
@@ -207,6 +211,17 @@ GS 2021.006
 
 505.11
 
+Unternehmen haben das Gesuchsformular vollständig auszufüllen und sämtliche einverlangten Unterlagen gemäss § 10 einzureichen. Unvollständige Gesuche werden in der Bearbeitung zurückgestellt und der Gesuchsteller respektive die Gesuchstellerin zur Ergänzung aufgefordert.
+3
+Fragen zum Gesuch können per Telefon über die im Internet bezeichnete
+Nummer gestellt werden.
+2
+
+§ 9
+Frist zur Gesuchseinreichung
+1
+Gesuche können bis spätestens 30. September 2021 eingereicht werden.
+Verspätet eingereichte Gesuche werden ohne weitere Begründung abgelehnt.
 § 10
 Einzureichende Unterlagen
 1
@@ -219,8 +234,9 @@ c.
 Auszug aus dem Handelsregister;
 d.
 aktuellen Kontoauszug AHV-Kasse;
+*
 e.
-AHV-Jahresdeklaration 2019;
+AHV-Jahresdeklaration seit 2019;
 f.
 aktuelles BVG-Prämienkonto.
 2
@@ -229,25 +245,30 @@ a.
 Unterlagen gemäss Abs. 1;
 b.
 Jahresrechnung 2020 oder Umsatz-Kontenblätter der letzten 12 Monate;
+*
 c.
-Kontoblätter Aktionärsdarlehen 2020;
+Kontoblätter Aktionärsdarlehen seit 2020;
 d.
 Covid-Kreditvertrag (nach Notverordnung);
-e.
-Kontoauszug Covid-Kredit 2020;
-f.
-MWSt-Abrechnungen 2020;
-g.
-Bestätigung oder Abrechnungen Kurzarbeitsentschädigungen 2020;
-h.
-Bestätigung oder Abrechnungen Covid-Erwerbsersatz 2020.
+e. * Kontoauszug Covid-Kredit seit 2020;
+f. * MWSt-Abrechnungen seit 2020;
+g. * Bestätigung oder Abrechnungen Kurzarbeitsentschädigungen seit 2020;
+h. * Bestätigung oder Abrechnungen Covid-Erwerbsersatz seit 2020.
 3
-Unternehmen, welche Bürgschaften im Sinne § 6 dieser Verordnung beantragen, haben zusätzlich ein Budget und eine Liquiditätsplanung für die Jahre
-2020–2021 einzureichen.
+Unternehmen, welche Bürgschaften im Sinne § 6 dieser Verordnung beantragen, haben zusätzlich ein Budget und eine Liquiditätsplanung für mindestens
+2 Jahre einzureichen. *
 4
 Zur Überprüfung der Anforderungen an die Unternehmen gemäss dieser Verordnung können die Standortförderung und die Finanzverwaltung weitere Belege einverlangen.
 5
 Soweit keine Unterlagen einverlangt werden, gelten die im Gesuch gemachten Angaben als verbindliche Selbstdeklaration. Es kann eine stichprobenweise Überprüfung erfolgen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2021.006
+
+6
+
+505.11
+
 § 11
 Entscheid über die Gewährung von Härtefallmassnahmen
 1
@@ -258,15 +279,6 @@ Innert 10 Tagen kann bei der Standortförderung eine beschwerdefähige Verfügun
 Gegen die Verfügung kann innert 10 Tagen, vom Empfang der Verfügung an
 gerechnet beim Regierungsrat schriftlich und begründet Beschwerde erhoben
 werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2021.006
-
-6
-
-505.11
-
 § 12
 Anspruch auf die finanzielle Unterstützung
 1
@@ -283,6 +295,17 @@ dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und
 aufgrund derer die gewährte Härtefallmassnahme hätte verweigert werden müssen;
 b.
 falls Art. 6 der Covid-19-Härtefallverordnung des Bundes nicht eingehalten wird.
+§ 14 *
+Übergangsbestimmungen
+1
+Die mit der Änderung der Covid-19-Härtefallverordnung des Bundes vom
+31. März 2021 angepassten Voraussetzungen und Kriterien gelten für alle Gesuche, welche ab dem 1. April 2021 eingereicht werden.
+2
+Gesuche, welche bereits vor dem 1. April 2021 eingereicht worden sind und
+welche durch die geänderten Vorgaben des Bundes Anrecht auf höhere Härtefallhilfen haben würden, werden auf Basis der geänderten Vorgaben neu geprüft.
+3
+Das Dividendenverbot nach Art. 6 Bst. a der Covid-19-Härtefallverordnung
+des Bundes in der Fassung der Änderung vom 31. März 2021 gilt für Unternehmen, denen Härtefallhilfen ab dem 1. April 2021 zugesichert werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -292,8 +315,8 @@ GS 2021.006
 
 7
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -393,6 +416,166 @@ Inhalt geändert
 
 GS 2021.025
 
+20.04.2021
+
+01.04.2021
+
+§ 3 Abs. 5
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 4 Abs. 4
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 4a
+
+Titel geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 4a Abs. 2
+
+eingefügt
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 4b
+
+aufgehoben
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 4c
+
+eingefügt
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 4d
+
+eingefügt
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 10 Abs. 1, Bst. e.
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 10 Abs. 2, Bst. c.
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 10 Abs. 2, Bst. e.
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 10 Abs. 2, Bst. f.
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 10 Abs. 2, Bst. g.
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 10 Abs. 2, Bst. h.
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 10 Abs. 3
+
+geändert
+
+GS 2021.041
+
+20.04.2021
+
+01.04.2021
+
+§ 14
+
+eingefügt
+
+GS 2021.041
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.006
@@ -401,10 +584,10 @@ GS 2021.006
 
 8
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -442,6 +625,26 @@ geändert
 
 GS 2021.013
 
+§ 3 Abs. 5
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 4 Abs. 4
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
 § 4a
 
 09.03.2021
@@ -451,6 +654,26 @@ GS 2021.013
 eingefügt
 
 GS 2021.025
+
+§ 4a
+
+20.04.2021
+
+01.04.2021
+
+Titel geändert
+
+GS 2021.041
+
+§ 4a Abs. 2
+
+20.04.2021
+
+01.04.2021
+
+eingefügt
+
+GS 2021.041
 
 § 4b
 
@@ -462,6 +685,36 @@ eingefügt
 
 GS 2021.025
 
+§ 4b
+
+20.04.2021
+
+01.04.2021
+
+aufgehoben
+
+GS 2021.041
+
+§ 4c
+
+20.04.2021
+
+01.04.2021
+
+eingefügt
+
+GS 2021.041
+
+§ 4d
+
+20.04.2021
+
+01.04.2021
+
+eingefügt
+
+GS 2021.041
+
 § 5 Abs. 1
 
 09.03.2021
@@ -471,6 +724,96 @@ GS 2021.025
 geändert
 
 GS 2021.025
+
+§ 6 Abs. 1
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 10 Abs. 1, Bst. e.
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 10 Abs. 2, Bst. c.
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 10 Abs. 2, Bst. e.
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 10 Abs. 2, Bst. f.
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 10 Abs. 2, Bst. g.
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 10 Abs. 2, Bst. h.
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 10 Abs. 3
+
+20.04.2021
+
+01.04.2021
+
+geändert
+
+GS 2021.041
+
+§ 14
+
+20.04.2021
+
+01.04.2021
+
+eingefügt
+
+GS 2021.041
 
 Anhang 1
 
