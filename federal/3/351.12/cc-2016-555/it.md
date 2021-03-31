@@ -4,8 +4,8 @@ sr: "351.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/555"
 title: "Ordinanza del 23 settembre 2016 sul sistema elettronico di gestione delle persone, degli atti e delle pratiche dell'Ufficio federale di giustizia (Ordinanza EGPAP)"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20161101/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20161101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/555/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-555-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema elettronico di gestione delle persone, degli atti<br>e 
 
 (Ordinanza EGPAP)
 
-del 23 settembre 2016 (Stato 1° novembre 2016)
+del 23 settembre 2016 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -161,10 +161,10 @@ Le unità organizzative del Servizio delle attività informative della Confedera
 La sicurezza dei dati è retta:
 
 - a. dall’ordinanza del 14 giugno 1993[^6] relativa alla legge federale sulla protezione dei dati;
-- b. dall’ordinanza del 9 dicembre 2011[^7] sull’informatica nell’Amministrazione federale;
-- c. dalle istruzioni del Consiglio federale del 1° luglio 2015[^8] sulla sicurezza TIC nell’Amministrazione federale.
+- b.[^7] dall’ordinanza del 27 maggio 2020[^8] sui ciber-rischi;
+- c.[^9] ...
 
-<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^9] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
+<sup>2</sup> In deroga all’articolo 12 capoverso 2 dell’ordinanza GEVER del 30 novembre 2012[^10] i documenti nel sistema non sono criptati; sono tuttavia protetti da accessi non autorizzati mediante misure tecniche.
 
 ###### Art. 15 Verbalizzazione
 
@@ -180,7 +180,7 @@ La sicurezza dei dati è retta:
 
 ###### Art. 17 Statistica
 
-<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 22 della legge federale del 19 giugno 1992[^10] sulla protezione dei dati.
+<sup>1</sup> L’utilizzazione dei dati personali rilevati nel sistema per scopi statistici è retto dall’articolo 22 della legge federale del 19 giugno 1992[^11] sulla protezione dei dati.
 
 <sup>2</sup> I dati utilizzati e pubblicati per scopi statistici devono essere trattati in modo da rendere impossibile risalire alle persone in questione.
 
@@ -188,7 +188,7 @@ La sicurezza dei dati è retta:
 
 ###### Art. 18 Abrogazione di un altro atto normativo
 
-L’ordinanza PAGIRUS del 16 dicembre 2009[^11] è abrogata.
+L’ordinanza PAGIRUS del 16 dicembre 2009[^12] è abrogata.
 
 ###### Art. 19 Disposizioni transitorie
 
@@ -201,7 +201,7 @@ Sono rilevati elettronicamente nel sistema secondo la presente ordinanza e cance
 - a. tutti i dati disponibili in PAGIRUS in formato elettronico;
 - b. i documenti cartacei necessari per l’ulteriore trattamento di un caso.
 
-<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^12] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
+<sup>3</sup> I documenti dei dossier PAGIRUS rilevati elettronicamente nel sistema soggiacciono al nuovo diritto. Al rilevamento elettronico di documenti cartacei si applicano in particolare l’articolo 10 dell’ordinanza GEVER del 30 novembre 2012[^13] e le pertinenti disposizioni del regolamento sul trattamento concernenti il cambio di supporto.
 
 <sup>4</sup> I rimanenti dossier cartacei PAGIRUS con i documenti che ancora contengono continuano a essere assoggettati al diritto anteriore.
 
@@ -211,13 +211,14 @@ La presente ordinanza entra in vigore il 1° novembre 2016.
 
 [^1]: RS 172.010
 [^2]: RS 351.1
-[^3]: RS 172.010.441
-[^4]: RS 172.010.441
+[^3]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^4]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
 [^5]: RS 120
 [^6]: RS 235.11
-[^7]: RS 172.010.58
-[^8]: FF 2015 4787
-[^9]: RS 172.010.441
-[^10]: RS 235.1
-[^11]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
-[^12]: RS 172.010.441
+[^7]: Nuovo testo giusta l’all. n. 16 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^8]: RS 120.73
+[^9]: Abrogata dall’all. n. 16 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^10]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
+[^11]: RS 235.1
+[^12]: [RU 2010 1, 2012 6731 all. n. 5, 2014 3789 I 3]
+[^13]: [RU 2010 6669; 2014 723. RU 2019 1311 art. 19]. Vedi ora l’O del 3 apr. 2019 (RS 172.010.441).
