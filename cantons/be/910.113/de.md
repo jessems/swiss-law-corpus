@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.113"
 title: "Verordnung über Strukturverbesserungen in der Landwirtschaft"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/101030/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19697"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Strukturverbesserungen in der Landwirtschaft (SVV)
-vom 05.11.1997 (Stand 01.01.2014)
+vom 05.11.1997 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes
@@ -358,7 +358,7 @@ Aufwendungen für die Anschaffung von beweglichem Inventar;
 Kosten für nicht projektgemäss oder nicht fachgemäss ausgeführte Arbeiten und Kosten für Mehrarbeiten, die offensichtlich auf eine unsorgfältige
 Projektierung oder auf Mängel bei der Bauleitung zurückzuführen sind;
 Kosten aus der Mitberücksichtigung von Massnahmen, die nicht durch die
-Zielsetzung der Artikel 1 und 2 KLwG 1) geboten sind;
+Zielsetzung der Artikel 1 und 2 KLwG1) geboten sind;
 Kosten für Arbeiten, die über einen einfachen und zweckmässigen Ausbau hinausgehen;
 Kosten für Betrieb und laufenden Unterhalt der Anlagen und Bauten sowie
 für die sich daraus ergebenden Reparaturen und
@@ -439,7 +439,8 @@ Die ASP beurteilt die Gesuche in der Reihenfolge ihres Eintreffens. *
 
 3
 
-Sie gewährt die Beiträge bei Vorliegen der Voraussetzungen nach der Prioritätenordnung der Volkswirtschaftsdirektion im Rahmen der vorhandenen Budgetmittel.
+Sie gewährt die Beiträge bei Vorliegen der Voraussetzungen nach der Prioritätenordnung der Wirtschafts-, Energie- und Umweltdirektion im Rahmen der
+vorhandenen Budgetmittel. *
 4
 
 An die Kosten von Arbeiten und Werken, die ohne Bewilligung angefangen
@@ -626,7 +627,8 @@ Art. 25
 Rechtspflege
 1
 Verfügungen der ASP und der BAK können innert 30 Tagen seit Eröffnung mit
-Beschwerde an die Volkswirtschaftsdirektion angefochten werden. *
+Beschwerde an die Wirtschafts-, Energie- und Umweltdirektion angefochten
+werden. *
 
 910.113
 
@@ -634,8 +636,9 @@ Beschwerde an die Volkswirtschaftsdirektion angefochten werden. *
 
 2
 
-Im übrigen richtet sich das Beschwerdeverfahren nach dem Gesetz vom 23.
-Mai 1989 über die Verwaltungsrechtspflege 1); Artikel 48 KLwG 2) bleibt vorbehalten.
+Im Übrigen richtet sich das Beschwerdeverfahren nach dem Gesetz vom 23.
+Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1); Artikel 48 KLwG2) bleibt
+vorbehalten. *
 
 5 Übergangs- und Schlussbestimmungen
 Art. 26
@@ -887,11 +890,17 @@ Inkrafttreten
 30.04.2014
 30.04.2014
 30.04.2014
+17.02.2021
+17.02.2021
+17.02.2021
 
 01.01.2014
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. 2 Abs. 1, Tabelle, "16." /
@@ -903,6 +912,9 @@ Art. 2 Abs. 2
 Art. 12 Abs. 2
 Art. 13 Abs. 4
 Art. 17 Abs. 1
+Art. 13 Abs. 3
+Art. 25 Abs. 1
+Art. 25 Abs. 2
 
 Änderung
 geändert
@@ -914,11 +926,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 14-47
 14-47
 14-47
 14-47
+21-017
+21-017
+21-017
 
 13
 
@@ -949,6 +967,7 @@ Art. 10 Abs. 2
 Art. 12 Abs. 2
 Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 13 Abs. 3
 Art. 13 Abs. 4
 Art. 14 Abs. 1
 Art. 14 Abs. 2
@@ -959,7 +978,6 @@ Art. 18 Abs. 2
 Art. 19 Abs. 1
 Art. 19 Abs. 3
 Art. 19 Abs. 4
-Art. 20
 
 Beschluss
 05.11.1997
@@ -1029,6 +1047,7 @@ eingefügt
 30.04.2014
 18.09.2013
 18.09.2013
+17.02.2021
 30.04.2014
 18.09.2013
 18.09.2013
@@ -1039,7 +1058,6 @@ eingefügt
 27.01.1999
 18.09.2013
 18.09.2013
-27.01.1999
 
 01.01.2014
 01.01.2008
@@ -1053,6 +1071,7 @@ eingefügt
 01.01.2014
 01.01.2014
 01.01.2014
+01.04.2021
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1063,7 +1082,6 @@ eingefügt
 01.01.1999
 01.01.2014
 01.01.2014
-01.01.1999
 
 geändert
 eingefügt
@@ -1087,7 +1105,7 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
+geändert
 
 14-47
 07-128
@@ -1101,6 +1119,7 @@ Titel geändert
 14-47
 13-73
 13-73
+21-017
 14-47
 13-73
 13-73
@@ -1111,10 +1130,10 @@ Titel geändert
 99-19
 13-73
 13-73
-99-19
 
 910.113
 Element
+Art. 20
 Art. 20 Abs. 1
 Art. 20 Abs. 3
 Art. 20 Abs. 3
@@ -1125,11 +1144,14 @@ Art. 24 Abs. 2
 Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 25 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
 
 14
 Beschluss
 27.01.1999
 27.01.1999
+27.01.1999
 18.09.2013
 18.09.2013
 18.09.2013
@@ -1138,10 +1160,13 @@ Beschluss
 18.09.2013
 22.10.2003
 18.09.2013
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.01.1999
 01.01.1999
+01.01.1999
 01.01.2014
 01.01.2014
 01.01.2014
@@ -1150,8 +1175,11 @@ Inkrafttreten
 01.01.2014
 01.01.2004
 01.01.2014
+01.04.2021
+01.04.2021
 
 Änderung
+Titel geändert
 geändert
 geändert
 geändert
@@ -1162,10 +1190,13 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 
 BAG-Fundstelle
 99-19
 99-19
+99-19
 13-73
 13-73
 13-73
@@ -1174,3 +1205,5 @@ BAG-Fundstelle
 13-73
 03-97
 13-73
+21-017
+21-017
