@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordinanza del 30 giugno 1993 sul Registro delle imprese e degli stabilimenti (ORIS)"
 short: "ORIS"
 lang: "it"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20190401/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20190401-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro delle imprese e degli stabilimenti
 
 (ORIS)**[^1]**
 
-del 30 giugno 1993 (Stato 1° aprile 2019) (Stato 1° aprile 2019)
+del 30 giugno 1993 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -280,7 +280,10 @@ I dati del RIS che consentono di trarre conclusioni sulla situazione di determin
 
 ###### Art. 15[^103] Sicurezza dei dati
 
-La sicurezza dei dati è garantita dalle disposizioni dell’ordinanza del 14 giugno 1993[^104] relativa alla legge sulla protezione dei dati e da quelle dell’ordinanza del 26 settembre 2003[^105] sull’informatica nell’Amministrazione federale.
+La sicurezza dei dati è garantita:
+
+- a. dall’ordinanza del 14 giugno 1993[^104] relativa alla legge sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^105] sui ciber-rischi.
 
 ###### Art. 16 Disposizioni penali
 
@@ -354,7 +357,7 @@ Abbreviazioni e spiegazioniIn ordine alfabetico:AFC Amministrazione federale del
 [^11]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la L del 20 giu. 2014 (RS 817.0).
 [^12]: Introdotta dal n. I dell’O del 18 ago. 2010 (RU 2010 3945). Nuovo testo giusta il n. I dell’O del 7 nov. 2018, in vigore dal 1° dic. 2018 (RU 2018 4137).
 [^13]: Abrogata dal n. I dell’O del 7 nov. 2018, con effetto dal 1° dic. 2018 (RU 2018 4137).
-[^14]: Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^14]: Introdotta dall’all. n. 5 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 [^15]: Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
 [^16]: Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
 [^17]: Nuovo testo giusta il n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
@@ -364,7 +367,7 @@ Abbreviazioni e spiegazioniIn ordine alfabetico:AFC Amministrazione federale del
 [^21]: Introdotta dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
 [^22]: Introdotta dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
 [^23]: Introdotta dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1703).
-[^24]: Originaria lett. d
+[^24]: Originaria lett. d.
 [^25]: Originaria lett. e. Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 1° ott. 2010 (RU 2010 3945).
 [^26]: Originaria lett. f. Introdotta dal n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 [^27]: Introdotta dal n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009 (RU 2009 4145).
@@ -405,13 +408,13 @@ Abbreviazioni e spiegazioniIn ordine alfabetico:AFC Amministrazione federale del
 [^62]: Introdotta dal n. I dell’O del 29 giu. 1994, in vigore dal 1° ago. 1994 (RU 1994 1585).
 [^63]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 [^64]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
-[^65]: Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Abrogata dal n. II 5 dell’all. 2 all’O del 15 set. 2017 sull’alcol, in vigore dal 1° gen. 2018 (RU 2017 5161).
+[^65]: Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Abrogata dell’all. 2 n. II 5 dell’O del 15 set. 2017 sull’alcol, in vigore dal 1° gen. 2018 (RU 2017 5161).
 [^66]: Introdotta dal n. I dell’O del 26 giu. 1996 (RU 1996 2274). Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 [^67]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 [^68]: Introdotta dal n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 [^69]: Nuovo testo giusta il n. I dell’O del 26 giu. 1996, in vigore dal 1° ago. 1996 (RU 1996 2274).
 [^70]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
-[^71]: Introdotta dal n. 5 dell’all. all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^71]: Introdotta dall’all. n. 5 all’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
 [^72]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2851).
 [^73]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
 [^74]: Nuovo testo giusta il n. I dell’O del 4 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1779).
@@ -443,7 +446,7 @@ Abbreviazioni e spiegazioniIn ordine alfabetico:AFC Amministrazione federale del
 [^100]: Nuovo testo giusta il n. I dell’O del 13 giu. 2000, in vigore dal 1° ago. 2000 (RU 2000 1735).
 [^101]: [RU 1993 2243, 1995 153 all. 1 n. 3, 2000 667 1555 art. 18. RU 2003 2197 art. 23]. Ora: O del 25 giu. 2003 sugli emolumenti e le indennità per le prestazioni di servizi statistici delle unità amministrative della Confederazione (RS 431.09).
 [^102]: RS 235.1
-[^103]: Nuovo testo giusta il n. II 4 dell’all. all’O del 26 set. 2003 sull’informatica nell’amministrazione federale, in vigore dal 1° ott. 2003 (RU 2003 3687).
+[^103]: Nuovo testo giusta l’all. n. 26 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^104]: RS 235.11
-[^105]: [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all n. 2, 2011 4491. RU 2011 6039 art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
+[^105]: RS 120.73
 [^106]: [RU 1988 2187, 1990 521]

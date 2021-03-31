@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253"
 title: "Ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements (OREE)"
 short: "OREE"
 lang: "fr"
-version: "2019-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20190401/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20190401-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2253_2253_2253/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2253_2253_2253-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>sur le Registre des entreprises et des établissements
 
-(OREE**[^1]**)
+(OREE[^1])
 
-du 30 juin 1993 (Etat le 1<sup>er</sup> avril 2019)
+du 30 juin 1993 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -65,7 +65,7 @@ Le REE contient les données suivantes:
 - j. le capital social des sociétés anonymes;
 - k.[^6] pour les entreprises soumises à la loi du 29 avril 1998 sur l’agriculture[^7], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^8], à la loi du 16 décembre 2005 sur la protection des animaux[^9] ou à la loi du 9 octobre 1992 sur les denrées alimentaires[^10]: le nom et l’adresse de l’entreprise, le nom et l’adresse de l’exploitant ou de l’éleveur, ainsi que le nom, la profession et l’année de naissance de la personne responsable;
 - k<sup>bis</sup>.[^11] pour les exploitations agricoles: en plus des données mentionnées à la let. k, la structure de l’exploitation;
-- l.[^12] …
+- l.[^12] ...
 - m. un numéro d’enregistrement non significatif (numéro ENTID) de l’unité entreprise;
 - n. un numéro d’enregistrement de référence non significatif (numéro REF‑ENT);
 - o. les codes du statut d’activité;
@@ -134,7 +134,7 @@ L’étendue et les modalités de l’accès aux données sont réglées dans l�
 
 <sup>1</sup> L’OFS[^33] reprend les données, les enregistre dans le REE et les modifie, après avoir effectué préalablement les vérifications nécessaires.[^34]
 
-<sup>2</sup> …[^35]
+<sup>2</sup> ...[^35]
 
 ###### Art. 7[^36] Archivage
 
@@ -206,8 +206,8 @@ Il peut en outre communiquer à des services publics et à des particuliers, à 
 Les services publics suivants ont accès au système d’information du REE à des fins statistiques:
 
 - a.[^45] l’OFS;
-- b.[^46] le Secrétariat d’Etat à l’économie (SECO);
-- c. le Secrétariat d’Etat aux migrations (SEM)[^47];
+- b.[^46] le Secrétariat d’État à l’économie (SECO);
+- c. le Secrétariat d’État aux migrations (SEM)[^47];
 - d. l’Office fédéral des assurances sociales (OFAS);
 - e. l’Office fédéral de l’énergie (OFEN);
 - f. les offices cantonaux et communaux de statistique (OCS);
@@ -216,7 +216,7 @@ Les services publics suivants ont accès au système d’information du REE à d
 - i.[^50] l’AFC;
 - j.[^51] l’Administration fédérale des douanes (AFD);
 - k.[^52] les offices cantonaux de l’agriculture (OCA);
-- l.[^53] …
+- l.[^53] ...
 - m.[^54] la Banque nationale Suisse (BNS);
 - n.[^55] l’Office fédéral du développement territorial (ARE);
 - o.[^56] l’Office fédéral de l’environnement (OFEV).
@@ -249,7 +249,7 @@ Les services publics suivants ont accès au système d’information du REE à d
 - u.[^77] les Offices d’assurance-invalidité cantonaux;
 - v.[^78] l’office fédéral de la santé publique (OFSP);
 - w.[^79] les caisses de chômage reconnues (CCh);
-- x.[^80] le Secrétariat d’Etat à la formation, à la recherche et à l’innovation (SEFRI)[^81];
+- x.[^80] le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI)[^81];
 - y.[^82] les RCCC;
 - z.[^83] l’Office fédéral de l’aviation civile (OFAC);
 - z<sup>bis</sup>.[^84] l’Office fédéral de la communication (OFCOM);
@@ -263,7 +263,7 @@ z<sup>quater</sup>.[^86] la Commission fédérale de la poste (PostCom).
 
 Les données contenues dans le REE qui permettent de déduire des faits relatifs à une entreprise ou à un établissement ne doivent en aucun cas faire l’objet d’une publication, à l’exception du code de l’activité économique.
 
-###### Art. 13 Emoluments
+###### Art. 13 Émoluments
 
 <sup>1</sup> En règle générale, l’OFS communique les données du REE contre émolument.
 
@@ -281,7 +281,10 @@ Les données contenues dans le REE qui permettent de déduire des faits relatifs
 
 ###### Art. 15[^90] Sécurité des données
 
-La sécurité des données est régie par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^91] et l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^92].
+La sécurité des données est régie par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^91];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^92].
 
 ###### Art. 16 Dispositions pénales
 
@@ -338,9 +341,9 @@ Par ordre alphabétique:
 - PostCom Commission fédérale de la poste
 - RCCC Registres de la Confédération, des cantons et des communes
 - RFA Régie fédérale des alcools
-- SECO Secrétariat d’Etat à l’économie
-- SEFRI Secrétariat d’Etat à la formation, à la recherche et à l’innovation
-- SEM Secrétariat d’Etat aux migrations
+- SECO Secrétariat d’État à l’économie
+- SEFRI Secrétariat d’État à la formation, à la recherche et à l’innovation
+- SEM Secrétariat d’État aux migrations
 - SPE Services de protection de l’environnement des cantons
 - UFAL Unité fédérale pour la filière alimentaire
 - 1 Système d’information pour les données sur les exploitations, les structures et les contributions (SIPA) de l’OFAG
@@ -365,7 +368,7 @@ Par ordre alphabétique:
 
 ## REE
 
-| Type d’accès et contenu | Contenu <br>REE | Echanges avec d’autres systèmes | Utilisateurs |  |  |  |  |  |  |  |  |
+| Type d’accès et contenu | Contenu <br>REE | Échanges avec d’autres systèmes | Utilisateurs |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  | OFS | ARE, OFEV, SECO | AFC, AFD, AI, CCh, CFST, IVI, OCET, OET, OFAC, OFCOM, OFEN, PostCom, RFA, RCCC, SEFRI, SEM | OFAS, CCC, CCP | CNA | OCS | BNS | BFEG | CC, OFAG, OFAE, OCA, OVC, OFSP OSAV, SPE, UFAL |
 | Numéro REE de l’établissement | X | 1,2,3,4,5,6, 7,8,9,10,12 | A,D | A,C,D | A,C,D | A,C,D | D | A,C,D | A,C,D | A | A,C,D |
@@ -489,7 +492,7 @@ Par ordre alphabétique:
 [^87]: Nouvelle teneur selon le ch. I de l’O du 13 juin 2000, en vigueur depuis le 1er août 2000 (RO 2000 1735).
 [^88]: [RO 1993 2243, 1995 153 annexe 1 ch. 3, 2000 667 1555 art. 18. RO 2003 2197 art. 23]. Voir actuellement l’O du 25 juin 2003 sur les émoluments et indemnités perçus pour les prestations de services statistiques des unités administratives de la Confédération (RS 431.09).
 [^89]: RS 235.1
-[^90]: Nouvelle teneur selon le ch. II 4 de l’annexe à l’O du 26 sept. 2003 sur l’informatique dans l’administration fédérale, en vigueur depuis le 1er oct. 2003 (RO 2003 3687).
+[^90]: Nouvelle teneur selon l’annexe ch. 26 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^91]: RS 235.11
-[^92]: [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique dans l’administration fédérale (RS 172.010.58).
+[^92]: RS 120.73
 [^93]: [RO 1988 2187, 1990 521]
