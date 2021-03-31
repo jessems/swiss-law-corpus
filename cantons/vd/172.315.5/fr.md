@@ -3,257 +3,172 @@ jurisdiction: "VD"
 number: "172.315.5"
 title: "RÈGLEMENT sur la Commission d'évaluation des fonctions"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/200591/fr"
+version: "2021-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.315.5?id=ccfcf2e1-5baf-487d-a144-ae618e534d0d"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24308"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2014 jusqu'au 31.03.2021 (Actuelle)
-Document généré le : 12.03.2021
-
 RÈGLEMENT
+
 sur la Commission d'évaluation des fonctions
+
 (RCEv.Fonc.)
 
-172.315.5
-
 du 4 décembre 2013
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 24, alinéa 3 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud [A]
-vu l'article 38 du règlement du 9 décembre 2002 d'application de la loi
-du 12 novembre 2001 sur le personnel de l'Etat de Vaud [B]
-vu le préavis du Département des infrastructures et des ressources humaines [C]
+
+vu l'article 24, alinéa 3 de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^1]
+
+vu l'article 38 du règlement du 9 décembre 2002 d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^2]
+
+vu le préavis du Département des infrastructures et des ressources humaines[^3]
+
 arrête
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[B] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud
 
-(BLV 172.31.1)
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+# Chapitre I Compétences et désignation
 
-Chapitre I
-Art. 1
+###### Art. 1 Principe
 
-Compétences et désignation
-Principe
+<sup>1</sup> Il est institué une Commission chargée de l'évaluation des fonctions (ci-après : la Commission).
 
-1 Il est institué une Commission chargée de l'évaluation des fonctions (ci-après : la Commission).
+###### Art. 2 Compétences[^4]
 
-Art. 2
+<sup>1</sup> La Commission est compétente pour:
 
-Compétences
+- a. Évaluer un nouveau métier;
+- b. Réévaluer un métier répertorié dans le recueil des emplois-types ou dans le catalogue des fonctions spécifiques, lorsque le métier a évolué de manière substantielle, en particulier en termes d'exigences de formation;
+- c. La création et la suppression d'une chaîne.
 
-1 La Commission examine les demandes d'évaluation et de réévaluation d'une fonction répertoriée dans
+<sup>2</sup> La Commission n'est pas compétente pour évaluer des postes.
 
-la grille des fonctions au sens du règlement du 28 novembre 2008 relatif à la classification des
-fonctions[D] ou dans le catalogue des fonctions spécifiques et transmet ses propositions au Conseil
-d'Etat.
-2 La Commission se prononce sur :
+- a. ...
+- b. ...
+- c. ...
+- d. ...
 
-a.
+<sup>3</sup> Le service en charge du personnel informe la Commission de toute modification formelle de la grille des fonctions.
 
-l'évaluation d'une nouvelle fonction ;
+###### Art. 3 Définition[^5]
 
-b.
+<sup>1</sup> L'évaluation ou la réévaluation d'un métier consiste à procéder à la notation des critères résultant de la méthode d'évaluation des fonctions en vigueur.
 
-la modification d'un profil de fonction (réévaluation, réexamen) ;
+###### Art. 4 Désignation
 
-c.
+<sup>1</sup> Dans les trois mois suivant le début de chaque législature, le Conseil d'Etat désigne les trois représentants de l'Etat et leurs trois suppléants. Ils ne font pas partie du personnel de l'Etat de Vaud.
 
-la création ou la suppression d'une chaîne ;
+<sup>2</sup> Dans les trois mois suivant le début de chaque législature, les syndicats et associations faîtières du personnel reconnus par le Conseil d'Etat (ci-après : les syndicats et associations) désignent les trois représentants des collaborateurs et leurs trois suppléants.
 
-d.
+###### Art. 5 Règlement interne
 
-la modification de la nomenclature de la grille des fonctions.
+<sup>1</sup> La Commission adopte un règlement qui régit son fonctionnement interne.
 
-1
+<sup>2</sup> Il traite notamment de la confidentialité des travaux et de la récusation.
 
-[D] Règlement du 28.11.2008 relatif à la classification des fonctions (BLV 172.315.1)
+<sup>3</sup> Le règlement est publié.
 
-Art. 3
+###### Art. 6 Présidence
 
-Définition
+<sup>1</sup> Chaque année, la Commission désigne un président choisi alternativement parmi les représentants de l'Etat et des syndicats et associations. Il dirige les débats.
 
-1 L'évaluation ou la réévaluation d'une fonction consiste à procéder à la notation des critères résultant
+<sup>2</sup> La Commission désigne également un vice-président parmi les représentants de la délégation qui n'assume pas la présidence. Il remplace le président en cas d'absence.
 
-de la méthode d'évaluation des fonctions en vigueur de manière à intégrer le résultat obtenu dans la
-grille des fonctions ou dans le catalogue des fonctions spécifiques.
+###### Art. 7 Secrétariat
 
-Art. 4
+<sup>1</sup> Le secrétariat de la Commission est assuré par le Service du personnel de l'Etat de Vaud (ci-après : SPEV)[^3] sous la conduite du président.
 
-Désignation
+<sup>2</sup> Le SPEV fournit le support technique et logistique nécessaire. Il transmet les référentiels et tout autre document jugé utile par la Commission.
 
-1 Dans les trois mois suivant le début de chaque législature, le Conseil d'Etat désigne les trois
+###### Art. 8 Séances
 
-représentants de l'Etat et leurs trois suppléants. Ils ne font pas partie du personnel de l'Etat de Vaud.
-2 Dans les trois mois suivant le début de chaque législature, les syndicats et associations faîtières du
+<sup>1</sup> La Commission se réunit sur convocation de son président ou à la demande d'au moins deux de ses membres.
 
-personnel reconnus par le Conseil d'Etat (ci-après : les syndicats et associations) désignent les trois
-représentants des collaborateurs et leurs trois suppléants.
+###### Art. 9 Représentativité et quorum
 
-Art. 5
+<sup>1</sup> La Commission siège valablement si les représentants des collaborateurs et de l'Etat sont représentés à part égale.
 
-Règlement interne
+<sup>2</sup> Le quorum est fixé à quatre membres.
 
-1 La Commission adopte un règlement qui régit son fonctionnement interne.
-2 Il traite notamment de la confidentialité des travaux et de la récusation.
-3 Le règlement est publié.
+###### Art. 10 Propositions
 
-Art. 6
+<sup>1</sup> Les propositions et les conclusions de la Commission sont adoptées à la majorité des membres présents.
 
-Présidence
+<sup>2</sup> En cas d'égalité, la voix du président est déterminante.
 
-1 Chaque année, la Commission désigne un président choisi alternativement parmi les représentants de
+# Chapitre II Procédure
 
-l'Etat et des syndicats et associations. Il dirige les débats.
+###### Art. 11 Saisine[^6]
 
-2 La Commission désigne également un vice-président parmi les représentants de la délégation qui
+<sup>1</sup> La Commission peut être saisie par le Conseil d'Etat ou les syndicats et associations du personnel.
 
-n'assume pas la présidence. Il remplace le président en cas d'absence.
+<sup>2</sup> La demande est adressée au président de la Commission. Elle doit être dûment motivée et prévoir des conclusions. A défaut, un délai supplémentaire est accordé au demandeur pour la compléter. Si l'argumentaire reste insuffisant, la Commission refuse d'entrer en matière.
 
-Art. 7
+<sup>3</sup> ...
 
-Secrétariat
+###### Art. 12 Examen de sa compétence[^7] – ...
 
-1 Le secrétariat de la Commission est assuré par le Service du personnel de l'Etat de Vaud (ci-après :
+<sup>1</sup> Le président convoque la Commission dans le mois qui suit la réception de la demande.
 
-SPEV)[C] sous la conduite du président.
+<sup>2</sup> La Commission statue sur sa compétence au plus tard un mois après s'être réunie.
 
-2 Le SPEV fournit le support technique et logistique nécessaire. Il transmet les référentiels et tout autre
+<sup>3</sup> Lorsque la compétence de la Commission est établie, cette dernière transmet la demande au service en charge du personnel pour analyse.
 
-document jugé utile par la Commission.
+<sup>4</sup> Lorsque la Commission ne s'estime pas compétente, elle en informe la partie qui l'a saisie.
 
-[C] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+###### Art. 13 Analyse du service en charge du personnel[^8]
 
-Art. 8
+<sup>1</sup> Le service en charge du personnel procède à l'évaluation selon la méthode d'évaluation en vigueur.
 
-Séances
+<sup>2</sup> Dans un délai de six mois à compter de la fin des travaux d'instruction et d'analyse, il transmet à la Commission un rapport contenant ses conclusions ainsi que les référentiels et documents techniques sur lesquels il s'est fondé.
 
-1 La Commission se réunit sur convocation de son président ou à la demande d'au moins deux de ses
+<sup>3</sup> La Commission peut requérir du service en charge du personnel des compléments ainsi que documents qu'elle juge utiles.
 
-membres.
+###### Art. 14 Examen de la Commission[^9]
 
-2
+<sup>1</sup> La Commission peut procéder à des auditions en vue de la rédaction de son rapport. A défaut, elle peut demander des renseignements écrits.
 
-Art. 9
+<sup>1bis</sup> Elle adresse son rapport contenant sa proposition et ses annexes au Conseil d'Etat dans un délai de trois mois dès réception du rapport du service en charge du personnel.
 
-Représentativité et quorum
+<sup>2</sup> L'analyse effectuée par le service en charge du personnel ainsi que les documents sur lesquels elle est fondée sont joints au rapport.
 
-1 La Commission siège valablement si les représentants des collaborateurs et de l'Etat sont
+###### Art. 15 Décision du Conseil d'Etat[^10]
 
-représentés à part égale.
+<sup>1</sup> Le Conseil d'Etat statue sur la base du rapport de la Commission.
 
-2 Le quorum est fixé à quatre membres.
+<sup>2</sup> Il informe la Commission de sa décision, ainsi que le syndicat ou l'association qui l'a saisie.
 
-Art. 10
+<sup>3</sup> Le service en charge du personnel adapte la grille des fonctions conformément à la décision du Conseil d'Etat.
 
-Propositions
+###### Art. 16 Indemnité
 
-1 Les propositions et les conclusions de la Commission sont adoptées à la majorité des membres
+<sup>1</sup> Les membres de la Commission sont indemnisés conformément à l'arrêté du Conseil d'Etat sur les commissions[^11] .
 
-présents.
+<sup>2</sup> Lorsque les séances ont lieu durant le temps de travail, les membres de la Commission représentant les syndicats et associations et qui sont des collaborateurs de l'Etat de Vaud bénéficient d'une décharge annuelle qui n'excède pas 40 jours par association. Dans ce cas, l'indemntié prévue à l'alinéa 1 n'est pas versée.
 
-2 En cas d'égalité, la voix du président est déterminante.
+<sup>3</sup> La décharge n'est pas comprise dans la décharge annuelle globale prévue par la LPers[^1].
 
-Chapitre II
-Art. 11
+###### Art. 17 Dispositions transitoires – a) Institution de la Commission
 
-Procédure
+<sup>1</sup> Le délai de trois mois fixé à l'article 4 court dès l'entrée en vigueur du présent règlement pour l'institution initiale de la Commission.
 
-Saisine
+###### Art. 18 b) Présidence
 
-1 La Commission peut être saisie d'une demande au sens de l'article 2 par le Conseil d'Etat ou par les
+<sup>1</sup> Le premier président de la Commission est choisi parmi les représentants de l'employeur.
 
-syndicats et associations.
+###### Art. 19 Entrée en vigueur
 
-2 Les demandes sont adressées au président de la Commission.
-3 Le président convoque la Commission dans les deux mois suivant la réception de la demande.
+<sup>1</sup> Le Département des infrastructures et des ressources humaines[^3] est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2014.
 
-Art. 12
-
-Traitement de la demande
-
-a) Procédure
-
-1 La Commission détermine sa compétence.
-2 Lorsque la demande relève de sa compétence, elle la transmet au SPEV pour analyse.
-3 Elle peut solliciter l'avis d'un expert. Dans ce cas, elle en informe préalablement le Conseil d'Etat.
-4 Elle peut procéder à des auditions.
-
-Art. 13
-
-b) Analyse du SPEV
-
-1 Le SPEV procède à l'évaluation de la fonction selon la méthode d'évaluation en vigueur.
-2 Il communique à la Commission ses conclusions ainsi que les référentiels et documents techniques
-
-sur lesquels il s'est fondé.
-
-3 La Commission peut demander des compléments au SPEV ainsi que tous les documents nécessaires
-
-qu'elle juge utiles.
-
-Art. 14
-
-c) Rapport de la Commission
-
-1 La Commission rédige un rapport contenant sa proposition et ses conclusions qu'elle adresse au
-
-Conseil d'Etat avec ses annexes.
-
-3
-
-2 L'analyse effectuée par le SPEV ainsi que les documents qui ont servi à l'analyse sont joints au
-
-rapport transmis au Conseil d'Etat.
-
-Art. 15
-
-d) Décision du Conseil d'Etat
-
-1 Le Conseil d'Etat statue sur la base du rapport de la Commission.
-2 Il informe la Commission de sa décision, ainsi que le syndicat ou l'association qui l'a saisie.
-
-Art. 16
-
-Indemnité
-
-1 Les membres de la Commission sont indemnisés conformément à l'arrêté du Conseil d'Etat sur les
-
-commissions[E] .
-
-2 Lorsque les séances ont lieu durant le temps de travail, les membres de la Commission représentant
-
-les syndicats et associations et qui sont des collaborateurs de l'Etat de Vaud bénéficient d'une
-décharge annuelle qui n'excède pas 40 jours par association. Dans ce cas, l'indemntié prévue à
-l'alinéa 1 n'est pas versée.
-3 La décharge n'est pas comprise dans la décharge annuelle globale prévue par la LPers[A].
-
-[A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[E] Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
-
-Art. 17
-
-Dispositions transitoires
-
-a) Institution de la Commission
-
-1 Le délai de trois mois fixé à l'article 4 court dès l'entrée en vigueur du présent règlement pour
-
-l'institution initiale de la Commission.
-
-Art. 18
-
-b) Présidence
-
-1 Le premier président de la Commission est choisi parmi les représentants de l'employeur.
-
-Art. 19
-
-Entrée en vigueur
-
-1 Le Département des infrastructures et des ressources humaines[C] est chargé de l'exécution du
-
-présent règlement qui entre en vigueur le 1er janvier 2014.
-
-4
+[^1]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^2]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 1 du 03.03.2021 (Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Al. 1, a-c; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021; Abrogation Al. 2, a-d; entrée en vigueur au 01.04.2021; Introduction Al. 3; entrée en vigueur au 01.04.2021)
+[^5]: Historique: Modif. 1 du 03.03.2021 (Modification Al. 1; entrée en vigueur au 01.04.2021)
+[^6]: Historique: Modif. 1 du 03.03.2021 (Modification Al. 1-2; entrée en vigueur au 01.04.2021; Abrogation Al. 3; entrée en vigueur au 01.04.2021)
+[^7]: Historique: Modif. 1 du 03.03.2021 (Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1-4; entrée en vigueur au 01.04.2021)
+[^8]: Historique: Modif. 1 du 03.03.2021 (Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1-3; entrée en vigueur au 01.04.2021)
+[^9]: Historique: Modif. 1 du 03.03.2021 (Modification tArt; entrée en vigueur au 01.04.2021; Modification Al. 1; entrée en vigueur au 01.04.2021; Introduction Al. 1bis; entrée en vigueur au 01.04.2021; Modification Al. 2; entrée en vigueur au 01.04.2021)
+[^10]: Historique: Modif. 1 du 03.03.2021 (Modification tArt; entrée en vigueur au 01.04.2021; Introduction Al. 3; entrée en vigueur au 01.04.2021)
+[^11]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^12]: Règlement du 28.11.2008 relatif à la classification des fonctions (BLV 172.315.1)
