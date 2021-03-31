@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Verordnung vom 17. August 2016 über das Informationssystem E-VERA (Verordnung E-VERA, VEVERA)"
 short: "VEVERA"
 lang: "de"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20160901/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20160901-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2016-487-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Informationssystem E-VERA
 
 (Verordnung E-VERA, VEVERA)
 
-vom 17. August 2016 (Stand am 1. September 2016)
+vom 17. August 2016 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -155,8 +155,8 @@ Das E-VERA weist eine elektronische Schnittstelle zum Informationssystem EDAssis
 Die Informatiksicherheit richtet sich nach:
 
 - a. der Verordnung vom 14. Juni 1993[^9] zum Bundesgesetz über den Datenschutz;
-- b. Artikel 10 der Bundesinformatikverordnung vom 9. Dezember 2011[^10];
-- c. den Weisungen des Bundesrates vom 1. Juli 2015[^11] über die IKT-Sicherheit in der Bundesverwaltung.
+- b.[^10] der Cyberrisikenverordnung vom 27. Mai 2020[^11];
+- c.[^12] ...
 
 <sup>2</sup> Die KD erlässt ein Bearbeitungsreglement. Dieses enthält die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie zur Kontrolle der Datenbearbeitung.
 
@@ -170,13 +170,13 @@ Die Informatiksicherheit richtet sich nach:
 
 ###### Art. 16 Aufhebung eines anderen Erlasses
 
-Die VERA-Verordnung vom 7. Juni 2004[^12] wird aufgehoben.
+Die VERA-Verordnung vom 7. Juni 2004[^13] wird aufgehoben.
 
 ###### Art. 17 Änderung anderer Erlasse
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^13]
+...[^14]
 
 ###### Art. 18 Inkrafttreten
 
@@ -262,7 +262,8 @@ Anhang 2
 [^7]: SR 431.012.1
 [^8]: SR 431.021
 [^9]: SR 235.11
-[^10]: SR 172.010.58
-[^11]: BBl 2015 5795
-[^12]: [AS 2004 2997, 2007 6719 Anhang Ziff. 4, 2012 337 Art. 19]
-[^13]: Die Änderungen können unter AS 2016 2933 konsultiert werden.
+[^10]: Fassung gemäss Anhang Ziff. 12 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^11]: SR 120.73
+[^12]: Aufgehoben durch Anhang Ziff. 12 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^13]: [AS 2004 2997, 2007 6719 Anhang Ziff. 4, 2012 337 Art. 19]
+[^14]: Die Änderungen können unter AS 2016 2933 konsultiert werden.

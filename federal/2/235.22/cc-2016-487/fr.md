@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordonnance du 17 août 2016 sur le système d'information E-VERA (O E-VERA)"
 short: "O E-VERA"
 lang: "fr"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20160901/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20160901-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-487-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le système d’information E-VERA
 
 (O E-VERA)
 
-du 17 août 2016 (Etat le 1<sup>er</sup> septembre 2016)
+du 17 août 2016 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -155,8 +155,8 @@ E-VERA présente une interface électronique avec le système d’information ED
 La sécurité informatique est régie par:
 
 - a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^9];
-- b. l’art. 10 de l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^10];
-- c. les directives du Conseil fédéral du 1<sup>er</sup> juillet 2015 concernant la sécurité informatique dans l’administration fédérale[^11].
+- b.[^10] l’ordonnance du 27 mai 2020 sur les cyberrisques[^11];
+- c.[^12] …
 
 <sup>2</sup> La DC édicte un règlement relatif au traitement des données. Ce dernier définit les mesures techniques et organisationnelles requises pour assurer la sécurité des données ainsi que le contrôle du traitement des données.
 
@@ -170,13 +170,13 @@ La sécurité informatique est régie par:
 
 ###### Art. 16 Abrogation d’un autre acte
 
-L’ordonnance VERA du 7 juin 2004[^12] est abrogée.
+L’ordonnance VERA du 7 juin 2004[^13] est abrogée.
 
 ###### Art. 17 Modification d’autres actes
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^13]
+…[^14]
 
 ###### Art. 18 Entrée en vigueur
 
@@ -209,7 +209,7 @@ Explication des signes:
 | Date de naissance | A | A | B | B | B | B | B/D | B/D | D | C |
 | Lieu de naissance | A | A | B | B | B | B | B/D | B/D | D | C |
 | Sexe | A | A | B | B | B | B | B/D | B/D | D | C |
-| Etat civil | A | A | B | B | B | B | B/D | B/D | D | C |
+| État civil | A | A | B | B | B | B | B/D | B/D | D | C |
 | Lieu d’origine | A | A | B | B | B | B | B/D | B | D | C |
 | Nationalité / Droit de cité | A | A | B | B | B | B | B/D | B/D | D | C |
 | Indications relatives à la naturalisation, perte de la nationalité: lieu, date, autorité, force de chose jugée | A | A | B | B | B | B | B/D | B/D | D | C |
@@ -262,7 +262,8 @@ Annexe 2
 [^7]: RS 431.012.1
 [^8]: RS 431.021
 [^9]: RS 235.11
-[^10]: RS 172.010.58
-[^11]: FF 2015 5315
-[^12]: [RO 2004 2997, 2007 6719 annexe ch. 4,2012 337 art. 19]
-[^13]: Les mod. peuvent être consultées au RO 2016 2933.
+[^10]: Nouvelle teneur selon l’annexe ch. 12 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^11]: RS 120.73
+[^12]: Abrogée par l’annexe ch. 12 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^13]: [RO 2004 2997, 2007 6719 annexe ch. 4,2012 337 art. 19]
+[^14]: Les mod. peuvent être consultées au RO 2016 2933.

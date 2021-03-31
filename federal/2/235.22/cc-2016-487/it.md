@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordinanza del 17 agosto 2016 concernente il sistema d'informazione E-VERA (Ordinanza E-VERA)"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20160901/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20160901-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione E-VERA
 
 (Ordinanza E-VERA)
 
-del 17 agosto 2016 (Stato 1° settembre 2016)
+del 17 agosto 2016 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -154,8 +154,8 @@ E-VERA dispone di un’interfaccia elettronica con il sistema d’informazione E
 La sicurezza informatica è retta:
 
 - a. dall’ordinanza del 14 giugno 1993[^9] relativa alla legge federale sulla protezione dei dati;
-- b. dall’articolo 10 dell’ordinanza del 9 dicembre 2011[^10] sull’informatica nell’Amministrazione federale;
-- c. dalle istruzioni del Consiglio federale del 1° luglio 2015[^11] sulla sicurezza TIC nell’Amministrazione federale.
+- b.[^10] dall’ordinanza del 27 maggio 2020[^11] sui ciber-rischi;
+- c.[^12] ...
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Il regolamento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -169,13 +169,13 @@ La sicurezza informatica è retta:
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza VERA del 7 giugno 2004[^12] è abrogata.
+L’ordinanza VERA del 7 giugno 2004[^13] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^13]
+...[^14]
 
 ###### Art. 18 Entrata in vigore
 
@@ -261,7 +261,8 @@ Allegato 2
 [^7]: RS 431.012.1
 [^8]: RS 431.021
 [^9]: RS 235.11
-[^10]: RS 172.010.58
-[^11]: FF 2015 4787
-[^12]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
-[^13]: Le mod. possono essere consultate alla RU 2016 2933.
+[^10]: Nuovo testo giusta l’all. n. 12 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^11]: RS 120.73
+[^12]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^13]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
+[^14]: Le mod. possono essere consultate alla RU 2016 2933.
