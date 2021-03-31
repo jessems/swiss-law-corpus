@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "950"
 title: "Verordnung zum Bundesgesetz über das Messwesen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192781/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/237231/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10831"
 format: "pdf"
 ---
@@ -12,24 +12,22 @@ format: "pdf"
 Nr. 950
 Verordnung
 zum Bundesgesetz über das Messwesen
-vom 11. Dezember 2001 (Stand 1. Januar 2021)
+vom 11. Dezember 2001 (Stand 1. April 2021)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die Artikel 13 und 14 des Bundesgesetzes über das Messwesen vom 9. Juni
-19771, auf die Artikel 4 und 9 der Verordnung über die Aufgaben und Befugnisse der
-Kantone im Messwesen vom 15. Februar 20062 und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 20053,
+gestützt auf Artikel 17 Absätze 1 und 2 des Bundesgesetzes über das Messwesen vom
+17. Juni 20111, auf Artikel 2 Absätze 1 und 2 der Verordnung über die Zuständigkeiten
+im Messwesen vom 7. Dezember 20122 und auf Artikel 6 Absatz 3 der Eichgebührenverordnung vom 23. November 20053,
 auf Antrag des Sicherheitsdepartementes, *
 beschliesst:
 
 1 Organisation
 § 1
-
-Eichkreise
-Das Kantonsgebiet wird in die vier Eichkreise LU+1, LU+2, LU+3 und LU+4 aufgeteilt. *
 1
-
 2
 
+Eichkreise
+Das Kantonsgebiet wird in die drei Eichkreise LU+1, LU+2 und LU+3 aufgeteilt. *
 Die Gebietsaufteilung ist im Anhang 1 dieser Verordnung festgelegt.
 
 § 2
@@ -51,7 +49,7 @@ Aufgaben.
 *
 
 SR 941.20
-SR 941.292
+SR 941.206
 SR 941.298.1
 Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
 in den §§ 2 und 3 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
@@ -67,11 +65,13 @@ Die Eichmeisterinnen und -meister vertreten sich gegenseitig.
 
 § 3
 1
+2
 
-Aufsicht
+Aufsicht und Eichamt *
 Die Luzerner Polizei übt die Aufsicht und die Kontrolle über das Messwesen aus.
+Das Eichamt ist der Luzerner Polizei angegliedert. *
 
-2…*
+2… *
 § 4*
 
 …
@@ -141,16 +141,16 @@ Fr. 440.–
 8.
 über 25 000 kg bis 30 000 kg
 Fr. 480.–
-9.
-über 30 000 kg bis 40 000 kg
-Fr. 525.–
-10. über 40 000 kg bis 50 000 kg
-Fr. 600.–
 
 Nr. 950
 
 3
 
+9.
+über 30 000 kg bis 40 000 kg
+Fr. 525.–
+10. über 40 000 kg bis 50 000 kg
+Fr. 600.–
 11. über 50 000 kg bis 60 000 kg
 Fr. 680.–
 12. zusätzlich Eichmeister-Fahrspesen pro Kunde
@@ -265,7 +265,7 @@ Nr. 950
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 1987 5 wird
+Die Verordnung zum Bundesgesetz über das Messwesen vom 4. Dezember 19875 wird
 aufgehoben.
 1
 
@@ -276,47 +276,35 @@ Inkrafttreten
 Die Verordnung tritt am 1. Januar 2002 in Kraft. Sie ist zu veröffentlichen.
 
 Anhang 1: Gebiete der vier Eichkreise
-§ A1-1 *
+§ A1-1 * Eichkreis LU+1
+1
 
-Eichkreis LU+1
 Gemeinden Alberswil, Altbüron, Altishofen, Buttisholz, Dagmersellen, Egolzwil, Ettiswil, Fischbach, Grossdietwil, Grosswangen, Hergiswil, Luthern, Mauensee, Menznau,
-Nebikon, Neuenkirch, Nottwil, Pfaffnau, Reiden, Roggliswil, Ruswil, Schötz, Ufhusen,
-Wauwil, Wikon, Willisau, Wolhusen und Zell *
-1
-
-§ A1-2 *
-
-Eichkreis LU+2
-Gemeinden Beromünster, Büron, Eich, Geuensee, Hildisrieden, Knutwil, Oberkirch,
-Rickenbach, Schenkon, Schlierbach, Sempach, Sursee und Triengen
-1
-
+Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Roggliswil, Ruswil,
+Schötz, Sursee, Ufhusen, Wauwil, Wikon, Willisau, Wolhusen und Zell *
 2
 
-Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton
+Eichung der Durchlaufzähler für Lebensmittel im ganzen Kanton *
 
-§ A1-3 *
-
-Eichkreis LU+3
-Gemeinden Doppleschwand, Emmen, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle,
-Horw, Kriens, Malters, Romoos, Schüpfheim, Schwarzenberg, Werthenstein und Ortsteil
-Littau der Gemeinde Luzern
+§ A1-2 * Eichkreis LU+2
 1
 
-§ A1-4 *
-
-Eichkreis LU+4
-Gemeinden Adligenswil, Aesch, Ballwil, Buchrain, Dierikon, Ebikon, Ermensee,
-Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Luzern
-(ohne Ortsteil Littau), Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg,
-Schongau, Udligenswil, Vitznau und Weggis *
-1
-
+Gemeinden Adligenswil, Aesch, Ballwil, Beromünster, Buchrain, Büron, Dierikon,
+Ebikon, Ermensee, Eschenbach, Geuensee, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Inwil, Knutwil, Luzern (ohne Ortsteil Littau), Meggen, Meierskappel,
+Rain, Rickenbach, Römerswil, Root, Rothenburg, Schlierbach, Schongau, Triengen, Udligenswil, Vitznau und Weggis *
 2
+
+Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton *
+
+§ A1-3 * Eichkreis LU+3
+1
+
+Gemeinden Doppleschwand, Eich, Emmen, Entlebuch, Escholzmatt-Marbach, Flühli,
+Hasle, Hildisrieden, Horw, Kriens, Malters, Romoos, Schenkon, Schüpfheim, Schwarzenberg, Sempach, Werthenstein und Ortsteil Littau der Gemeinde Luzern *
+
+§ A1-4 * …
 
 5
-
-Eichung der Messanlagen für Mineralöle auf Tankfahrzeugen im ganzen Kanton
 
 G 1987 304 (SRL Nr. 950)
 
@@ -328,7 +316,11 @@ Nr. 950
 Element
 Erlass
 Ingress
+Ingress
 § 1 Abs. 1
+§ 1 Abs. 1
+§3
+§ 3 Abs. 2
 Titel 2
 §4
 §5
@@ -340,15 +332,25 @@ Titel 2
 § A1-1
 § A1-1 Abs. 1
 § A1-1 Abs. 1
+§ A1-1 Abs. 1
+§ A1-1 Abs. 2
 § A1-2
+§ A1-2 Abs. 1
+§ A1-2 Abs. 2
 § A1-3
+§ A1-3 Abs. 1
+§ A1-4
 § A1-4
 § A1-4 Abs. 1
 
 Beschlussdatum
 11.12.2001
 09.12.2008
+09.03.2021
 14.01.2003
+09.03.2021
+09.03.2021
+09.03.2021
 18.03.2014
 09.12.2008
 18.03.2014
@@ -360,15 +362,25 @@ Beschlussdatum
 18.03.2014
 20.08.2019
 09.12.2020
+09.03.2021
+09.03.2021
 18.03.2014
+09.03.2021
+09.03.2021
 18.03.2014
+09.03.2021
 18.03.2014
+09.03.2021
 09.12.2020
 
 Inkrafttreten
 01.01.2002
 01.01.2009
+01.04.2021
 01.01.2003
+01.04.2021
+01.04.2021
+01.04.2021
 01.07.2014
 01.01.2009
 01.07.2014
@@ -380,15 +392,25 @@ Inkrafttreten
 01.07.2014
 01.01.2020
 01.01.2021
+01.04.2021
+01.04.2021
 01.07.2014
+01.04.2021
+01.04.2021
 01.07.2014
+01.04.2021
 01.07.2014
+01.04.2021
 01.01.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -401,14 +423,24 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 
 Fundstelle G
 G 2001 481
 G 2008 472
+G 2021-014
 G 2003 1
+G 2021-014
+G 2021-014
+G 2021-014
 G 2014 179
 G 2008 472
 G 2014 179
@@ -420,9 +452,15 @@ G 2011 45
 G 2014 179
 G 2019-036
 G 2020-099
+G 2021-014
+G 2021-014
 G 2014 179
+G 2021-014
+G 2021-014
 G 2014 179
+G 2021-014
 G 2014 179
+G 2021-014
 G 2020-099
 
 6
@@ -449,6 +487,16 @@ Beschlussdatum
 20.08.2019
 09.12.2020
 09.12.2020
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
+09.03.2021
 
 Inkrafttreten
 01.01.2002
@@ -469,6 +517,16 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -489,6 +547,16 @@ Titel 2
 § A1-1 Abs. 1
 § A1-1 Abs. 1
 § A1-4 Abs. 1
+Ingress
+§ 1 Abs. 1
+§3
+§ 3 Abs. 2
+§ A1-1 Abs. 1
+§ A1-1 Abs. 2
+§ A1-2 Abs. 1
+§ A1-2 Abs. 2
+§ A1-3 Abs. 1
+§ A1-4
 
 Änderung
 Erstfassung
@@ -509,6 +577,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2001 481
@@ -529,3 +607,13 @@ G 2014 179
 G 2019-036
 G 2020-099
 G 2020-099
+G 2021-014
+G 2021-014
+G 2021-014
+G 2021-014
+G 2021-014
+G 2021-014
+G 2021-014
+G 2021-014
+G 2021-014
+G 2021-014
