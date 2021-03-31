@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2021-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2790/show_as_json"
+version: "2021-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/641.11/versions/2972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>für den Kindergarten und die Primarschule
 
-Vom 13.05.2003 (Stand 01.01.2021)
+Vom 13.05.2003 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -733,6 +733,7 @@ beschliesst:
 - p. Sie erstellt zuhanden der vorgesetzten Instanzen das Budget und die Abrechnung der Schule und führt die Budgetkontrolle.
 - q. Sie leitet das Sekretariat der Schule.
 - r. Sie beantragt dem Schulrat die Ermahnung oder das Aussprechen einer Busse gegenüber den Erziehungsberechtigten.
+- s. \* Sie gewährleistet die Kooperation der Schule mit dem Schulsozialdienst.
 
 <sup>2</sup> Der Aufgabenkatalog kann nach den Bedürfnissen der Schulen ergänzt werden.
 
@@ -1064,6 +1065,7 @@ GS 34.0947
 | 17.11.2020 | 01.01.2021 | § 7 Abs. 1, Bst. c. | aufgehoben | GS 2020.092 |
 | 17.11.2020 | 01.01.2021 | § 7 Abs. 1, Bst. d. | aufgehoben | GS 2020.092 |
 | 17.11.2020 | 01.01.2021 | § 7 Abs. 2 | eingefügt | GS 2020.092 |
+| 23.03.2021 | 01.04.2021 | § 65 Abs. 1, Bst. s. | eingefügt | GS 2021.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1215,6 +1217,7 @@ GS 34.0947
 | § 48 Abs. 2, Bst. k. | 22.12.2015 | 01.01.2016 | geändert | GS 2015.096 |
 | § 48 Abs. 2, Bst. l. | 22.12.2015 | 01.01.2016 | eingefügt | GS 2015.096 |
 | § 64 Abs. 3 | 23.08.2016 | 01.08.2016 | aufgehoben | GS 2016.036 |
+| § 65 Abs. 1, Bst. s. | 23.03.2021 | 01.04.2021 | eingefügt | GS 2021.036 |
 | § 66 | 08.07.2014 | 01.08.2014 | totalrevidiert | GS 2014.073 |
 | § 70 Abs. 1 | 08.07.2014 | 01.08.2014 | geändert | GS 2014.073 |
 | § 70 Abs. 2 | 08.07.2014 | 01.08.2014 | geändert | GS 2014.073 |
