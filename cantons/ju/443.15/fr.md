@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "443.15"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures dans le domaine de la culture prévues par la loi COVID-19"
 lang: "fr"
-version: "2020-12-19"
-source: "https://www.lexfind.ch/tolv/206215/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/206445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33100"
 format: "pdf"
 ---
@@ -58,10 +58,10 @@ de droit public, ni des unités administratives de l’Etat;
 1
 
 443.15
-b) les acteurs culturels qui peuvent faire valoir des dommages subis dans
-l’exercice d’une activité lucrative indépendante, qui ont leur domicile dans
-le canton du Jura et qui y étaient déjà domiciliés quand le dommage est
-survenu.5)
+b)7) les acteurs culturels qui peuvent faire valoir des dommages subis dans
+l’exercice d’une activité lucrative indépendante ou en tant qu'intermittents,
+qui ont leur domicile dans le canton du Jura et qui y étaient déjà domiciliés
+quand le dommage est survenu.5)
 Les organisations d’amateurs sont réputées entreprises culturelles et
 peuvent prétendre aux aides financières visées à l’article 1, alinéa 1, lettre a, si
 elles sont dotées d’un budget d’au moins 50 000 francs pour leurs
@@ -207,6 +207,16 @@ aux directives du Département de la formation, de la culture et des sports du
 20 mars 2020 sur l’atténuation des conséquences économiques du coronavirus
 (COVID-19) dans le secteur de la culture.
 
+Disposition
+transitoire
+
+Art. 9a8) Les demandes d'indemnisation des entreprises culturelles et des
+acteurs culturels déposées en application de la présente ordonnance
+concernent les dommages subis dès le 1er novembre 2020. Les demandes
+d'indemnisation peuvent également concerner la période du 21 septembre au
+31 octobre 2020 si le dommage n'était pas encore survenu le 20 septembre
+2020.
+
 Entrée en
 vigueur et durée
 de validité
@@ -235,6 +245,9 @@ RS 442.15
 5) Nouvelle teneur selon le ch. I de l'ordonnance du 2 mars 2021, en vigueur depuis le
 19 décembre 2020
 6) Introduit par le ch. I de l'ordonnance du 2 mars 2021, en vigueur depuis le 19 décembre 2020
+7) Nouvelle teneur selon le ch. I de l'ordonnance du 27 avril 2021, en vigueur depuis le 1er avril
+2021
+8) Introduit par le ch. I de l'ordonnance du 27 avril 2021, en vigueur depuis le 1 er avril 2021
 2)
 
 5
