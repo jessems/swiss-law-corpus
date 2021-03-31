@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.59"
 title: "Kantonale Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/211.59/versions/2031/show_as_json"
+version: "2021-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.59/versions/2938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4163"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonale Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbes
 
 (KÖREBKV)
 
-Vom 12.12.2017 (Stand 01.01.2018)
+Vom 12.12.2017 (Stand 01.04.2021)
 
 Der Regierungsrat,
 
-gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und auf § 177a des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches (EG ZGB),
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und auf § 177a des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches (EG ZGB),
 
 beschliesst
 
@@ -58,13 +58,13 @@ beschliesst
 
 <sup>1</sup> Das Amt für Geoinformation hat Interessierten den unentgeltlichen, elektronischen Zugang zum ÖREB-Kataster zu gewähren.
 
-###### § 6 Beglaubigte Auszüge nach Art. 14 bis 15 ÖREBKV[^6]
+###### § 6 Beglaubigte Auszüge nach Art. 14 ÖREBKV[^6] \*
 
-<sup>1</sup> Das Amt für Geoinformation ist die zuständige Stelle für die Erstellung und die Abgabe beglaubigter Auszüge aus dem Kataster.
+<sup>1</sup> Es werden keine Beglaubigungen von Katasterauszügen erstellt. \*
 
-<sup>2</sup> Für das Ausstellen eines beglaubigten Auszugs wird eine Gebühr von CHF 50 erhoben.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für Auswertungen von Geobasisdaten des Katasters werden keine nachträglichen Beglaubigungen ausgestellt.
+<sup>3</sup> … \*
 
 ###### § 7 Programmvereinbarung und Berichterstattung
 
@@ -79,15 +79,23 @@ GS 2017.074
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 12.12.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017.074 |
+| 09.03.2021 | 01.04.2021 | § 6 | Titel geändert | GS 2021.023 |
+| 09.03.2021 | 01.04.2021 | § 6 Abs. 1 | geändert | GS 2021.023 |
+| 09.03.2021 | 01.04.2021 | § 6 Abs. 2 | aufgehoben | GS 2021.023 |
+| 09.03.2021 | 01.04.2021 | § 6 Abs. 3 | aufgehoben | GS 2021.023 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 12.12.2017 | 01.01.2018 | Erstfassung | GS 2017.074 |
+| § 6 | 09.03.2021 | 01.04.2021 | Titel geändert | GS 2021.023 |
+| § 6 Abs. 1 | 09.03.2021 | 01.04.2021 | geändert | GS 2021.023 |
+| § 6 Abs. 2 | 09.03.2021 | 01.04.2021 | aufgehoben | GS 2021.023 |
+| § 6 Abs. 3 | 09.03.2021 | 01.04.2021 | aufgehoben | GS 2021.023 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: GS, SGS 211
+[^1]: SGS 100
+[^2]: SGS 211
 [^3]: SR 510.622.4
 [^4]: SR 510.62
 [^5]: SR 510.622.4
