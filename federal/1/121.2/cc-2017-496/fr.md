@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/496"
 title: "Ordonnance du 16 août 2017 sur les systèmes d'information et les systèmes de stockage de données du Service de renseignement de la Confédération (OSIS-SRC)"
 short: "OSIS-SRC"
 lang: "fr"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/496/20200401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-496-20200401-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/496/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-496-20210401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information et les systèmes de stockage de 
 
 (OSIS-SRC)
 
-du 16 août 2017 (Etat le 1<sup>er</sup> avril 2020)
+du 16 août 2017 (État le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -135,7 +135,7 @@ Les collaborateurs du SRC qui attribuent les documents originaux à un système 
 
 <sup>1</sup> Le SRC veille, au moment de l’effacement, à ce que toutes les données devant être archivées aient été transférées dans un module d’archivage.
 
-<sup>2</sup> Il efface les données dans les systèmes d’information et de stockage dans un délai de 3 mois à compter de l’expiration de la durée de conservation fixée aux art. 7, al. 2, 21, al. 2, 28, 34, al. 2, 40, 45, 50, 55, 60, 65 et 70.
+<sup>2</sup> Il efface les données dans les systèmes d’information et de stockage dans un délai de 3 mois à compter de l’expiration de la durée de conservation fixée aux art. 7, al. 7, 21, al. 2, 28, 34, al. 2, 40, 45, 50, 55, 60, 65 et 70.
 
 <sup>3</sup> Il efface un objet dans IASA SRC ou IASA-EXTR SRC lorsque le dernier document source y relatif a été effacé.
 
@@ -191,9 +191,9 @@ Le SRC règle la responsabilité et les compétences en lien avec ses systèmes 
 Pour assurer la sécurité des données s’appliquent:
 
 - a. l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^3];
-- b. l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^4];
-- c. l’ordonnance du 4 juillet 2007 concernant la protection des informations[^5];
-- d. les directives du Conseil fédéral du 1<sup>er</sup> juillet 2015 sur la sécurité informatique de l’administration fédérale[^6].
+- b.[^4] l’ordonnance du 27 mai 2020 sur les cyberrisques[^5];
+- c. l’ordonnance du 4 juillet 2007 concernant la protection des informations[^6];
+- d.[^7] ...
 
 <sup>2</sup> Le SRC règle dans les règlements de traitement les mesures techniques et organisationnelles propres à empêcher le traitement de données par des personnes non autorisées.
 
@@ -209,7 +209,7 @@ Pour assurer la sécurité des données s’appliquent:
 
 ###### Art. 15 Transmission de données hors du réseau SiLAN
 
-La transmission de données hors du réseau SiLAN est régie par l’ordonnance du 4 juillet 2007 concernant la protection des informations[^7].
+La transmission de données hors du réseau SiLAN est régie par l’ordonnance du 4 juillet 2007 concernant la protection des informations[^8].
 
 # Section 4 Dispositions particulières applicables au système IASA SRC
 
@@ -241,7 +241,7 @@ Ils marquent les documents sources qui:
 - a. sont évalués comme désinformations ou informations erronées et qui sont nécessaires à l’évaluation de la situation ou d’une source, ou qui
 - b. ont été collectés en vertu de l’art. 5, al. 6, LRens.
 
-<sup>3</sup> Ils marquent les objets en lien avec des personnes physiques ou morales qui ont été collectés sur la base de la liste d’observation en vertu de l’art. 72 LRens ou d’une procédure d’examen selon l’art. 37 ORens[^8].
+<sup>3</sup> Ils marquent les objets en lien avec des personnes physiques ou morales qui ont été collectés sur la base de la liste d’observation en vertu de l’art. 72 LRens ou d’une procédure d’examen selon l’art. 37 ORens[^9].
 
 ###### Art. 19 Droits d’accès
 
@@ -325,7 +325,7 @@ Ils marquent les documents sources qui se fondent sur des données qui:
 
 Ils marquent les objets en lien avec des personnes physiques et morales:
 
-- a. qui ont été collectés sur la base de la liste d’observation en vertu de l’art. 72 LRens ou d’une procédure d’examen selon l’art. 37 ORens[^9];
+- a. qui ont été collectés sur la base de la liste d’observation en vertu de l’art. 72 LRens ou d’une procédure d’examen selon l’art. 37 ORens[^10];
 - b. qui n’appartiennent à aucun groupement déterminé par le Conseil fédéral en vertu de l’art. 70, al. 1, let. c, LRens, ou qui
 - c. ont un rapport identifiable avec un objet, mais aucune pertinence propre en lien avec les activités de l’extrémisme violent (tiers).
 
@@ -446,7 +446,7 @@ GEVER SRC comprend:
 
 <sup>1</sup> Le contenu du système GEVER SRC se fonde sur l’art. 52, al. 2, LRens.
 
-<sup>2</sup> En dérogation à l’art. 11 de l’ordonnance GEVER du 3 avril 2019[^10], les données classifiées «confidentiel» et «secret» sont versées dans le système GEVER SRC sans être chiffrées.[^11]
+<sup>2</sup> En dérogation à l’art. 11 de l’ordonnance GEVER du 3 avril 2019[^11], les données classifiées «confidentiel» et «secret» sont versées dans le système GEVER SRC sans être chiffrées.[^12]
 
 <sup>3</sup> Le catalogue des données personnelles figure à l’annexe 1.
 
@@ -498,7 +498,7 @@ Le système PES comprend des domaines triés par événements et thématiques en
 
 <sup>1</sup> Les droits d’accès se fondent sur l’art. 53, al. 3 et 4, LRens.
 
-<sup>2</sup> Les autorités et les offices mentionnés à l’annexe 3 ORens[^12] ont accès au système PES aux fins indiquées dans ladite annexe et aux conditions qui y sont fixées.
+<sup>2</sup> Les autorités et les offices mentionnés à l’annexe 3 ORens[^13] ont accès au système PES aux fins indiquées dans ladite annexe et aux conditions qui y sont fixées.
 
 <sup>3</sup>
 
@@ -684,7 +684,7 @@ La durée de conservation des données dans le système de stockage des données
 
 <sup>1</sup> Les droits d’accès se fondent sur l’art. 58, al. 5, LRens.
 
-<sup>2</sup> Il y a lieu d’établir des droits d’accès distincts pour chaque opération au sens de l’art. 12 ORens[^13]. Ces droits s’appliquent à toutes les données résultant des mesures de recherche qui sont réalisées en corrélation avec l’opération.
+<sup>2</sup> Il y a lieu d’établir des droits d’accès distincts pour chaque opération au sens de l’art. 12 ORens[^14]. Ces droits s’appliquent à toutes les données résultant des mesures de recherche qui sont réalisées en corrélation avec l’opération.
 
 <sup>3</sup> Les droits d’accès individuels sont réglés à l’annexe 13. Ils sont soumis à l’autorisation du SRC pour chaque mesure de recherche.
 
@@ -714,18 +714,18 @@ Le SRC efface les données provenant de mesures de recherche soumises à autoris
 
 Les actes suivants sont abrogés:
 
-- 1. ordonnance du 8 octobre 2014 sur les systèmes d’information du Service de renseignement de la Confédération[^14];
-- 2. ordonnance du DDPS du 27 juillet 2015 sur les champs de données et les droits d’accès aux systèmes d’information ISAS et ISIS[^15].
+- 1. ordonnance du 8 octobre 2014 sur les systèmes d’information du Service de renseignement de la Confédération[^15];
+- 2. ordonnance du DDPS du 27 juillet 2015 sur les champs de données et les droits d’accès aux systèmes d’information ISAS et ISIS[^16].
 
 ###### Art. 72 Dispositions transitoires relatives au contrôle de la qualité
 
-<sup>1</sup> Les délais prévus aux art. 20, 27 et 33 pour la vérification périodique des blocs de données personnelles débutent au moment de leur saisie initiale ou de leur dernière vérification périodique dans les systèmes d’information pour la sécurité extérieure (ISAS) et pour la sécurité intérieure (ISIS) au sens de l’art. 1, let. a et b, de l’ordonnance du 8 octobre 2014 sur les systèmes d’information du Service de renseignement de la Confédération[^16].
+<sup>1</sup> Les délais prévus aux art. 20, 27 et 33 pour la vérification périodique des blocs de données personnelles débutent au moment de leur saisie initiale ou de leur dernière vérification périodique dans les systèmes d’information pour la sécurité extérieure (ISAS) et pour la sécurité intérieure (ISIS) au sens de l’art. 1, let. a et b, de l’ordonnance du 8 octobre 2014 sur les systèmes d’information du Service de renseignement de la Confédération[^17].
 
 <sup>2</sup> Les vérifications annuelles prévues aux art. 38, 44 et 59 et la vérification périodique selon l’art. 54 sont réalisées pour la première fois en 2018.
 
 ###### Art. 73 Dispositions transitoires relatives aux durées de conservation
 
-Les durées de conservation des données dans les systèmes d’information énumérés à l’art. 1 débutent au moment de leur saisie initiale dans les systèmes d’information visés à l’art. 1 de l’ordonnance du 8 octobre 2014 sur les systèmes d’information du Service de renseignement de la Confédération[^17].
+Les durées de conservation des données dans les systèmes d’information énumérés à l’art. 1 débutent au moment de leur saisie initiale dans les systèmes d’information visés à l’art. 1 de l’ordonnance du 8 octobre 2014 sur les systèmes d’information du Service de renseignement de la Confédération[^18].
 
 ###### Art. 74 Dispositions transitoires pour le système INDEX SRCant
 
@@ -894,7 +894,7 @@ Annexe 6
 |---|---|---|---|
 | Responsable d’application SRC (technique) | A | A | A |
 | Archiviste du SRC | X | X | X |
-| Autorités selon l’annexe 3 ORens[^18] | E | E | – |
+| Autorités selon l’annexe 3 ORens[^19] | E | E | – |
 | Personne saisissant des données à fedpol | XX | XX | – |
 | Personne saisissant des données au Centre fédéral de situation | X | X | X |
 | Collaborateur du service interne de contrôle de qualité du SRC | S | S | S |
@@ -1087,18 +1087,19 @@ X = lire, muter, classer, effacer
 [^1]: RS 121
 [^2]: RS 121.1
 [^3]: RS 235.11
-[^4]: RS 172.010.58
-[^5]: RS 510.411
-[^6]: Le texte des directives est accessible sur le site Internet de l’Unité de pilotage informatique de la Confédération www.isb.admin.ch >Thèmes > Sécurité > Base de sécurité > Directives du Conseil fédéral concernant la sécurité des TIC dans l’administration fédérale
-[^7]: RS 510.411
-[^8]: RS 121.1
+[^4]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^5]: RS 120.73
+[^6]: RS 510.411
+[^7]: Abrogée par l’annexe ch. 2 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^8]: RS 510.411
 [^9]: RS 121.1
-[^10]: RS 172.010.441
-[^11]: Nouvelle teneur selon l’art. 20, ch. 1, de l’O GEVER du 3 avr. 2019, en vigueur depuis le 1er avr. 2020 (RO 2019 1311).
-[^12]: RS 121.1
+[^10]: RS 121.1
+[^11]: RS 172.010.441
+[^12]: Nouvelle teneur selon l’art. 20, ch. 1, de l’O GEVER du 3 avr. 2019, en vigueur depuis le 1er avr. 2020 (RO 2019 1311).
 [^13]: RS 121.1
-[^14]: [RO 2014 3231]
-[^15]: [RO 2015 2685]
-[^16]: [RO 2014 3231]
+[^14]: RS 121.1
+[^15]: [RO 2014 3231]
+[^16]: [RO 2015 2685]
 [^17]: [RO 2014 3231]
-[^18]: RS 121.1
+[^18]: [RO 2014 3231]
+[^19]: RS 121.1
