@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.110"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/186025/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202081/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3437"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung zum Personalgesetz
 
 1)
 
-Vom 27. Juni 2000 (Stand 1. Juli 2016)
+Vom 27. Juni 2000 (Stand 1. April 2021)
 Der Regierungsrat des Kantons Basel Stadt,
 gestützt auf § 3 des Personalgesetzes vom 17. November 1999 2),
 erlässt folgende Verordnung:
@@ -31,10 +31,15 @@ Gegenstand und Geltungsbereich
 In dieser Verordnung werden in Ausführung des Personalgesetzes folgende Bereiche geregelt:
 a)
 Anstellung
-b) Nebenämter
+b)
+Nebenämter
 c)
 Massnahmen
-d) Bewährungsfrist
+d)
+Bewährungsfrist
+bis 4)
+d )
+Kündigung
 e)
 Abfindung
 f)
@@ -45,14 +50,16 @@ Abweichende Bestimmungen für besondere Personalkategorien oder bezüglich spezi
 1
 
 B. Die Anstellung
-§ 3 4)
+§ 3
 
 Anstellungsbehörden
 
-Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin bzw. einem Departementsvorsteher direkt unterstellten Funktionen sowie für nachfolgende, spezielle Funktionen:
-a)
-Vizestaatsschreiberin oder Vizestaatsschreiber
-b) Die in § 13 Abs. 1 der Verordnung über die Sicherstellung der Regierungs- und Verwaltungstätigkeit in besonderen und ausserordentlichen Lagen vom 27. Juni 2006 genannten Funktionen.
+Der Regierungsrat ist Anstellungsbehörde für alle einer Departementsvorsteherin oder einem Depar tementsvorsteher direkt unterstellten Funktionen sowie der Vizestaatsschreiberin oder des Vizestaatsschreibers. 5)
+a) 6)
+…
+7)
+b)
+…
 1
 
 § 4
@@ -64,33 +71,62 @@ b) Die in § 13 Abs. 1 der Verordnung über die Sicherstellung der Regierungs- u
 4)
 5)
 6)
+7)
+8)
 
 Schweizer Bürgerrecht
 
 Bei den nachfolgenden Funktionen ist das Schweizer Bürgerrecht eine Anstellungsvoraussetzung:
 a)
 Sachbearbeiterinnen / Sachbearbeiter des Bürgerrechtsdienstes
-b) Funktionen des Militärs Basel-Stadt, welche Disziplinargewalt gegenüber Angehörigen der
-Armee auszuüben haben
-5)
+b)
+Funktionen des Militärs Basel-Stadt, welche Disziplinargewalt gegenüber Angehörigen
+der Armee auszuüben haben
+8)
 c)
-Funktionen des Bevölkerungsschutzes Basel-Stadt, welche die Überweisungen mit Antrag an
-die Staatsanwaltschaft vornehmen und/oder im Instruktionsbereich tätig sind
-6)
-d) ...
-
+Funktionen des Bevölkerungsschutzes Basel-Stadt, welche die Überweisungen mit Antrag an die Staatsanwaltschaft vornehmen und/oder im Instruktionsbereich tätig sind
 Titel in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
 SG 162.100.
 § 1 in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
-§ 3 in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Fassung vom 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Aufgehoben am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
 Fassung vom 28. Juni 2016, wirksam seit 1. Juli 2016 (KB 02.07.2016)
-§ 4 lit. d) aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
 
 1
 
 Verordnung zum Personalgesetz
 
+d) 9)
+§ 4a 10)
+
 162.110
+
+...
+Probezeit bei verwaltungsinternem Stellenwechsel
+
+Bei einem Stellenwechsel innerhalb der kantonalen Verwaltung kann im Anstellungsvertrag eine Probezeit vereinbart werden:
+a)
+wenn Mitarbeitende die Stelle freiwillig wechseln;
+b)
+wenn Auszubildende nach Abschluss der Ausbildung unbefristet angestellt werden;
+c)
+wenn Praktikantinnen und Praktikanten nach Abschluss eines Praktikums unbefristet
+angestellt werden.
+1
+
+2
+
+Für die Probezeit nach Abs. 1 lit. a gelten die Kündigungsfristen gemäss § 28 des Personalgesetzes.
+
+§ 4b 11)
+
+Probezeit nach Eingliederungsmassnahmen
+
+Erfolgt nach der Absolvierung einer Eingliederungsmassnahme eine öffentlich-rechtliche Anstellung,
+kann im Anstellungsvertrag eine Probezeit vereinbart werden.
+1
 
 C. Nebenämter
 § 5
@@ -117,11 +153,13 @@ Entlassung durch den Kanton
 Der Kanton kann die Inhaberin bzw. den Inhaber eines Nebenamtes während der Amtsperiode entlassen, wenn:
 a)
 die vorgeschriebenen Wählbarkeitserfordernisse nicht mehr erfüllt sind,
-b) die Amtsinhaberin bzw. der Amtsinhaber längerfristig oder dauernd an der Ausübung des
+b)
+die Amtsinhaberin bzw. der Amtsinhaber längerfristig oder dauernd an der Ausübung des
 Amtes verhindert ist,
 c)
 das Amt aufgehoben wird,
-d) eine Verletzung der Amtspflicht gegeben ist
+d)
+eine Verletzung der Amtspflicht gegeben ist
 e)
 oder eine strafbare Handlung im Sinne von § 30 Abs. 2 lit. e des Personalgesetzes vorliegt.
 1
@@ -133,9 +171,67 @@ Ansprüche bei Ausscheiden aus dem Nebenamt
 Mit dem Ausscheiden aus dem Nebenamt erlischt der Anspruch auf Leistungen des Kantons. Insbe sondere besteht kein Anspruch auf eine Abfindung.
 1
 
+9)
+10)
+11)
+
+§ 4 lit. d) aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+
+2
+
+Verordnung zum Personalgesetz
+
+§ 8b 12)
+
+162.110
+
+Arbeitskleidung
+
+Den Mitarbeitenden werden je nach Funktion und Aufgabe die für die berufliche Aufgabenerfüllung
+erforderliche Schutzkleidung sowie die vorgeschriebenen Uniformen zur Verfügung gestellt oder entschädigt.
+2
+Die Mitarbeitenden haben für das Tragen von Zivilkleidung nur dann Anspruch auf eine angemessene Entschädigung:
+a)
+wenn die Kleidung wegen der besonderen Arbeit ausserordentlich stark abgenutzt oder
+verschmutzt wird;
+b)
+wenn betreffend die Auswahl der Kleidung aufgrund von Vorgaben des Arbeitgebers keine Wahlfreiheit besteht und die Kleidung zur privaten Nutzung ungeeignet ist;
+c)
+wenn während der Arbeit eine Uniform oder eine Schutzkleidung getragen werden muss,
+jedoch aufgrund von Vorgaben des Arbeitgebers für zeitlich befristete Einsätze Zivilkleidung zu tragen ist und diesbezüglich keine Wahlfreiheit besteht.
+1
+
+Die Reinigung und Instandhaltung der Arbeitskleidung erfolgt grundsätzlich durch die Mitarbeitenden.
+4
+Die Dienststellen können für ihre Bereiche ergänzende Regelungen erlassen. Diese unterliegen der
+Genehmigung durch die Departementsvorsteherin oder den Departementsvorsteher.
+3
+
+§ 8c 13)
+
+Kostenvorschuss für Anwaltskosten
+
+Mitarbeitende, gegen die im Zusammenhang mit ihrer Tätigkeit von der Polizei oder der Staatsanwaltschaft ein Vorverfahren eingeleitet wird, können den Arbeitgeber um einen Kostenvorschuss für
+die Anwaltskosten ersuchen.
+2
+Zuständig zur Gewährung eines Kostenvorschusses ist bis zur Einstellung des Vorverfahrens, dem
+Erlass eines Strafbefehls oder der Anklageerhebung die oder der Departementsvorstehende. Für die
+Periode danach entscheidet der Regierungsrat über die Gewährung von Rechtsschutz gemäss § 15 des
+Personalgesetzes.
+3
+Werden Mitarbeitende verurteilt, so haben sie den ihnen vom Arbeitgeber bezahlten Kostenvorschuss
+für Anwaltskosten vollständig zurückzuzahlen, sofern sie ihre Dienstpflichten vorsätzlich oder grob fahrlässig verletzt haben.
+4
+Die Mitarbeitenden haben den ihnen bezahlten Kostenvorschuss für Anwaltskosten zurückzuzahlen,
+wenn und soweit dieser und allfällige Leistungen Dritter zusammen die entstandenen Gesamtkosten
+übersteigt.
+1
+
 D. Massnahmen
 I. Allgemeine Vorschriften
-§ 9 7)
+§ 9 14)
 
 Geltungsbereich
 
@@ -149,23 +245,28 @@ Rechtliches Gehör
 Bevor Massnahmen angeordnet werden, ist der betroffenen Mitarbeiterin bzw. dem betroffenen Mitarbeiter Gelegenheit zur Stellungnahme zu geben.
 2
 Die Mitarbeiterin bzw. der Mitarbeiter hat das Recht, Einblick in die Verfahrensakten zu nehmen.
-3
-Die Mitarbeiterin bzw. der Mitarbeiter kann eine Vertrauensperson beiziehen.
-4
-Bei unaufschiebbaren vorsorglichen Massnahmen sind die vorstehenden Rechte spätestens nach An ordnung der vorsorglichen Massnahme zu gewähren.
 1
 
-7)
+12)
+13)
+14)
 
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
 § 9 in der Fassung des RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
 
-2
+3
 
 Verordnung zum Personalgesetz
 
-§ 11
-
 162.110
+
+Die Mitarbeiterin bzw. der Mitarbeiter kann eine Vertrauensperson beiziehen.
+Bei unaufschiebbaren vorsorglichen Massnahmen sind die vorstehenden Rechte spätestens nach An ordnung der vorsorglichen Massnahme zu gewähren.
+3
+4
+
+§ 11
 
 Formvorschriften
 
@@ -179,11 +280,12 @@ II. Massnahmen gemäss § 24 des Personalgesetzes
 
 Frist bei Kürzung des Lohnanspruches
 
-Führt eine Änderung des Aufgabengebietes zu einer Kürzung des Lohnanspruches, ist für die Wirksamkeit der Lohnkürzung die Kündigungsfrist einzuhalten. Bei befristeten Arbeitsverhältnissen ist
-eine dreimonatige Frist einzuhalten.
+Führt eine Änderung des Aufgabengebietes zu einer Kürzung des Lohnanspruches, ist für die
+Wirksamkeit der Lohnkürzung die Kündigungsfrist einzuhalten. Bei befristeten Arbeitsverhältnissen
+ist eine dreimonatige Frist einzuhalten.
 1
 
-8)
+15)
 
 III. Vorsorgliche Massnahmen gemäss § 25 des Personalgesetzes
 § 13
@@ -194,10 +296,12 @@ Vorsorgliche Massnahmen
 Eine vorsorgliche Massnahme kann insbesondere angeordnet werden, wenn
 a)
 ein Verbrechen oder Vergehen in Frage steht,
-b) zu befürchten ist, dass die Untersuchung erschwert würde,
+b)
+zu befürchten ist, dass die Untersuchung erschwert würde,
 c)
 zu befürchten ist, dass das Interesse des Dienstes geschädigt würde,
-d) eine von sexueller Belästigung betroffene Person zu schützen ist.
+d)
+eine von sexueller Belästigung betroffene Person zu schützen ist.
 
 Eine vorsorgliche Massnahme muss entweder durch eine definitive Massnahme im Sinne von § 24
 des Personalgesetzes ersetzt oder aber aufgehoben werden.
@@ -207,8 +311,42 @@ wenn unmittelbar Gefahr für Leib, Leben oder für Sachgüter besteht.
 4
 Bei unaufschiebbaren vorsorglichen Massnahmen ist nicht die vorsorgliche Massnahme der vorgesetzten Person, sondern erst der Genehmigungsbeschluss der Anstellungsbehörde anfechtbar.
 5
-Ein Rekurs gegen eine vorsorgliche Massnahme hat keine aufschiebende Wirkung. 9)
+Ein Rekurs gegen eine vorsorgliche Massnahme hat keine aufschiebende Wirkung. 16)
 2
+
+IV. Versetzung nach § 12 Abs. 3 des Personalgesetzes 17)
+§ 13a 18)
+
+Betriebliches Erfordernis
+
+Eine Versetzung aus betrieblichen Gründen kann insbesondere dann angeordnet werden, wenn Mitarbeitende an der bisherigen Stelle nicht weiterbeschäftigt werden können:
+a)
+wegen einer Reorganisation;
+b)
+wegen eines vollständigen oder teilweisen Entfalls der gemäss Stellenbeschreibung auszuübenden Aufgaben;
+c)
+wegen einer Veränderung des Anforderungsprofils der Stelle durch neue Vorschriften
+oder neue Aufgaben;
+d)
+wegen eines gestörten Betriebsklimas, welches die Sicherstellung des geordneten
+Vollzugs der Aufgaben beeinträchtigt.
+1
+
+15)
+16)
+17)
+18)
+
+§ 12 redaktionell berichtigt.
+§ 13 Abs. 5 beigefügt durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+
+4
+
+Verordnung zum Personalgesetz
+
+162.110
 
 E. Bewährungsfrist
 § 14
@@ -230,20 +368,18 @@ nachfolgenden Rekursverfahrens gegen eine Kündigung oder eine rekursfähige Mas
 von § 24 Abs. 2 oder § 25 des Personalgesetzes geltend gemacht werden.
 1
 
-8)
-9)
+Ebis. Kündigung 19)
+§ 15a 20)
 
-§ 12 redaktionell berichtigt.
-§ 13 Abs. 5 beigefügt durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007).
+Keine aufschiebende Wirkung
 
-3
-
-Verordnung zum Personalgesetz
-
-162.110
+Einem Rekurs gegen eine fristlose Kündigung gemäss § 32 des Personalgesetzes oder gegen eine
+Kündigung aufgrund schwerer Pflichtverletzung gemäss § 30 Abs. 2 lit. d des Personalgesetzes kommt
+keine aufschiebende Wirkung zu.
+1
 
 F. Abfindung
-§ 16 10)
+§ 16 21)
 Die Abfindung wird von der Anstellungsbehörde nach Massgabe der vom Regierungsrat mit Beschluss vom 13. Januar 2004 festgelegten Richttabelle und nach den Umständen des Einzelfalles fest gelegt.
 2
 Insgesamt darf höchstens der doppelte Betrag des gemäss Richttabelle ermittelten Werts als Abfin dung festgelegt werden.
@@ -276,9 +412,24 @@ Verhandlung
 Die Personalrekurskommission tagt jeweils in einem Dreiergremium, bestehend aus der Präsidentin
 bzw. dem Präsidenten sowie je einer Vertretung der Arbeitgeber- und der Arbeitnehmerschaft. Es
 müssen jeweils beide Geschlechter vertreten sein.
-2
-Die Personalrekurskommission hört die Parteien an. Über jede Verhandlung wird ein Protokoll geführt. 11)
 1
+
+19)
+20)
+21)
+
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+Eingefügt am 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+§ 16 in der Fassung des RRB vom 24. 11. 2009 (wirksam seit 29. 11. 2009).
+
+5
+
+Verordnung zum Personalgesetz
+
+162.110
+
+Die Personalrekurskommission hört die Parteien an. Über jede Verhandlung wird ein Protokoll geführt. 22)
+2
 
 § 20
 
@@ -292,7 +443,8 @@ Wenn die Parteien auf die Durchführung einer mündlichen Verhandlung und auf ei
 Entzug oder Wiederherstellung der aufschiebenden Wirkung
 
 Die Präsidentin bzw. der Präsident der Personalrekurskommission kann auf Antrag einer Partei die
-aufschiebende Wirkung des Rekurses entziehen oder die von der Anstellungsbehörde entzogene auf schiebende Wirkung wieder herstellen.
+aufschiebende Wirkung des Rekurses entziehen bzw. die von der Anstellungsbehörde oder gemäss
+dieser Verordnung entzogene aufschiebende Wirkung wieder herstellen. 23)
 1
 
 § 22
@@ -310,19 +462,7 @@ Beschwerdeverfahren wegen sexueller Belästigung
 Die besonderen Vorschriften zum Beschwerdeverfahren in der Verordnung über den Schutz vor sexueller Belästigung am Arbeitsplatz bleiben vorbehalten.
 1
 
-10)
-11)
-
-§ 16 in der Fassung des RRB vom 24. 11. 2009 (wirksam seit 29. 11. 2009).
-§ 19: Abs. 2 aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007); dadurch wurde der bisherige Abs. 3 zu Abs. 2.
-
-4
-
-Verordnung zum Personalgesetz
-
 § 24
-
-162.110
 
 Kosten
 
@@ -358,15 +498,29 @@ sind und deren Amtsdauer am 30. Juni 2000 endet, erhalten bis spätestens 30. Ju
 2
 Mitarbeiterinnen und Mitarbeiter, die gemäss § 9 des Beamtengesetzes definitiv angestellt sind, so wie provisorische und aushilfsweise Angestellte erhalten einen Arbeitsvertrag gemäss Personalgesetz,
 wenn sich das Arbeitsverhältnis in einem wesentlichen Punkt ändert.
-3
-Die als privatrechtlich bezeichneten Arbeitsverträge sind bis spätestens 30. Juni 2001 durch öffentlich-rechtliche Arbeitsverträge zu ersetzen. Sofern von zuständiger Behörde schriftlich eine günstigere
-Regelung gewährleistet worden ist und diese günstigere Regelung nicht in Widerspruch zu den gesetzlichen Bestimmungen steht, ist sie in den öffentlich-rechtlichen Arbeitsvertrag zu übernehmen.
 1
 
-Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2000 wirksam. 12)
+22)
+23)
 
-12)
+§ 19: Abs. 2 aufgehoben durch RRB vom 11. 12. 2007 (wirksam seit 16. 12. 2007); dadurch wurde der bisherige Abs. 3 zu Abs. 2.
+Fassung vom 30. März 2021, in Kraft seit 1. April 2021 (KB 03.04.2021)
+
+6
+
+Verordnung zum Personalgesetz
+
+162.110
+
+Die als privatrechtlich bezeichneten Arbeitsverträge sind bis spätestens 30. Juni 2001 durch öffentlich-rechtliche Arbeitsverträge zu ersetzen. Sofern von zuständiger Behörde schriftlich eine günstigere
+Regelung gewährleistet worden ist und diese günstigere Regelung nicht in Widerspruch zu den gesetzlichen Bestimmungen steht, ist sie in den öffentlich-rechtlichen Arbeitsvertrag zu übernehmen.
+3
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2000 wirksam. 24)
+
+24)
 
 Publiziert am 8. 7. 2000.
 
-5
+7
