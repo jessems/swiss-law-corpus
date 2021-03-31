@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "fr"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/103887/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201982/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Ordonnance
 sur le marché du travail (OMT)
-du 29.10.2003 (état au 01.05.2019)
+du 29.10.2003 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 41, alinéa 2 de la loi fédérale du 6 octobre 1989 sur le service de
 l’emploi et la location de services (LSE) 1), ainsi que les articles 31 et 35, alinéa
-1 de la loi du 23 juin 2003 sur le marché du travail (LMT)2),
+1 de la loi du 23 juin 2003 sur le marché du travail (LMT) 2),
 sur proposition de la Direction de l'économie publique, *
 arrête:
 
@@ -45,10 +45,10 @@ b * Travail.Suisse/Berne,
 c
 angestellte bern.
 3
-Les directions concernées sont représentées par un collaborateur ou une collaboratrice de la Direction de l'économie publique, de la Direction de la santé
-publique et de la prévoyance sociale, de la Direction de la police et des affaires
-militaires, de la Direction de l'instruction publique et de la Direction des travaux
-publics, des transports et de l'énergie. *
+Les directions concernées sont représentées par un collaborateur ou une collaboratrice de la Direction de l’économie, de l’énergie et de l’environnement, de
+la Direction de la santé, des affaires sociales et de l’intégration, de la Direction
+de la sécurité, de la Direction de l’instruction publique et de la culture et de la
+Direction des travaux publics et des transports. *
 Art. 2
 Durée du mandat
 1
@@ -114,7 +114,7 @@ Les comités institués par la CCMT peuvent collaborer avec les organes compéte
 Art. 6
 Secrétariat
 1
-L'office de l'économie bernoise (beco) est chargé du secrétariat.
+L'Office de l'économie (OEC) est chargé du secrétariat. *
 2
 
 1)
@@ -152,63 +152,42 @@ Art. 9 *
 …
 
 1.3 … *
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-Art. 13 *
+Art. 10–13 *
 
 …
 
 1.4 Observation du marché du travail
 Art. 14
 1
-Le beco procède régulièrement à la saisie et à l'évaluation:
+L'OEC procède régulièrement à la saisie et à l'évaluation: *
 a
-b
-c
-d
-2)
 
 de recensements de salaires, de statistiques de l'emploi et de recensements des entreprises effectués par l'Office fédéral de la statistique,
+b
 de données fournies par des organisations d'employeurs et d'employés
 sur les conditions de salaire et de travail,
+c
 de statistiques de l'assurance-chômage,
+d
 de données concernant des travailleurs et des travailleuses étrangers.
+2
+Il documente les conventions collectives ainsi que les accords et les recommandations par branches sur les conditions de salaire et de travail.
+3
+
+Pour l'appréciation de certains cas, il peut recenser des données pour des régions, des secteurs économiques ou des branches spécifiques.
+2)
+
 RSB 152.256
 
 836.111
 
 4
 
-2
-
-Il documente les conventions collectives ainsi que les accords et les recommandations par branches sur les conditions de salaire et de travail.
-3
-
-Pour l'appréciation de certains cas, il peut recenser des données pour des régions, des secteurs économiques ou des branches spécifiques.
-
 2 Service de l'emploi
 2.1 … *
-Art. 15 *
+Art. 15–17 *
 
 …*
-
-Art. 16 *
-
-…
-
-Art. 17 *
-
-…
 
 2.1a Collaboration interinstitutionnelle *
 Art. 17a * Tâches et composition du groupe de pilotage
@@ -233,31 +212,21 @@ Les décisions du groupe de pilotage lient les autorités impliquées.
 
 Le groupe de pilotage se compose des directeurs et directrices des autorités
 suivantes:
-a
+a*
 b*
 c*
 d
-e
+e*
 f*
-1)
-
-beco,
-Office de l’enseignement secondaire du 2e degré et de la formation professionnelle (OSP),
-Orientation professionnelle et personnelle (centres OP) de l'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle
-(OSP),
-Office AI de Berne (OAIB),
-Office des affaires sociales (OAS) du canton de Berne,
-Service social de la Ville de Berne,
-
-RSB 836.11
-
-5
-
-836.111
-
 g*
 
-Office de la population et des migrations (OPM).
+Office de l'assurance-chômage (OAC),
+Office des écoles moyennes et de la formation professionnelle (OMP),
+Orientation professionnelle et personnelle (centres OP) de l'OMP,
+Office AI de Berne (OAIB),
+Office de l’intégration et de l’action sociale (OIAS) du canton de Berne,
+Service social de la Ville de Berne,
+Office de la population (OPOP).
 
 Art. 17b * Organisation du groupe de pilotage
 1
@@ -268,11 +237,19 @@ Il peut former des groupes de travail permanents ou spécifiques aux projets.
 
 3
 
-Le beco assure le secrétariat du groupe de pilotage.
+L'OAC assure le secrétariat du groupe de pilotage. *
 
 Art. 17c *
 
+1)
+
+RSB 836.11
+
 …
+
+5
+
+836.111
 
 Art. 17d * Traitement des données
 1
@@ -285,7 +262,7 @@ Les institutions visées à l'article 14 LMT ne transmettent que les données pe
 Art. 18
 Examens
 1
-Le beco est notamment habilité à
+L'OEC est notamment habilité à *
 a
 b
 c*
@@ -305,15 +282,11 @@ selon la forme choisie:
 a*
 b*
 
-auprès du beco pour les cautionnements, les assurances de garantie et
+auprès de l'OEC pour les cautionnements, les assurances de garantie et
 les assurances de cautionnement,
 auprès d'une banque opérant en Suisse, avec attestation correspondante
-à l'attention du beco, pour les obligations de caisse ou les versements en
+à l'attention de l'OEC, pour les obligations de caisse ou les versements en
 numéraire.
-
-836.111
-
-6
 
 3 Mesures cantonales de marché du travail
 Art. 20
@@ -328,6 +301,11 @@ Les dispositions fédérales régissant les coûts et la durée de mesures de ma
 
 Des exceptions sont admises dans la mesure où celles-ci sont nécessaires à
 la réinsertion professionnelle.
+
+836.111
+
+6
+
 Art. 21
 Subventions aux organisations et entreprises
 1
@@ -360,19 +338,12 @@ Art. 22 *
 Art. 23
 Conclusion de contrats de collaboration
 1
-La Direction de l'économie publique est habilitée à conclure des contrats de
-collaboration au sens de l'article 32, alinéa 1 LMT 1) et à prendre les engagements de contributions correspondants.
+La Direction de l’économie, de l’énergie et de l’environnement est habilitée à
+conclure des contrats de collaboration au sens de l'article 32, alinéa 1 LMT 1) et
+à prendre les engagements de contributions correspondants. *
 Art. 24 *
 
-1)
-
-RSB 836.11
-
 …
-
-7
-
-836.111
 
 5 Dispositions transitoires et dispositions finales
 Art. 25
@@ -387,8 +358,19 @@ ordonnance tombent sous le coup du nouveau droit.
 3
 
 La délégation de compétences selon l'article 5 de l'ordonnance du 3 mars
-1982 sur l'admission de travailleurs étrangers 1) aux communes de Berne,
+1982 sur l'admission de travailleurs étrangers 2) aux communes de Berne,
 Bienne et Thoune reste effective au plus tard jusqu'au 31 décembre 2004.
+
+1)
+2)
+
+RSB 836.11
+RSB 122.27
+
+7
+
+836.111
+
 Art. 26
 Abrogation d'actes législatifs
 1
@@ -413,10 +395,6 @@ le président: Gasche
 le chancelier: Nuspliger
 
 Approuvée par le Département fédéral de l'économie le 1er décembre 2003
-
-1)
-
-RSB 122.27
 
 836.111
 
@@ -464,6 +442,7 @@ Décision
 20.03.2019
 20.03.2019
 20.03.2019
+17.02.2021
 
 Entrée en vigueur
 01.01.2004
@@ -506,6 +485,7 @@ Entrée en vigueur
 01.05.2019
 01.05.2019
 01.05.2019
+01.04.2021
 
 Elément
 
@@ -553,6 +533,7 @@ Art. 1 al. 1
 Art. 1 al. 2
 Art. 1 al. 2, b
 Art. 1 al. 3
+Art. 1 al. 3
 
 première version
 abrogé
@@ -587,6 +568,7 @@ modifié
 introduit
 abrogé
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -635,10 +617,86 @@ modifié
 19-016
 19-016
 19-016
+21-016
 
 9
+Décision
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 836.111
+Entrée en vigueur
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 6 al. 1
+Art. 14 al. 1
+Art. 17a al. 3, a
+Art. 17a al. 3, b
+Art. 17a al. 3, c
+Art. 17a al. 3, e
+Art. 17a al. 3, g
+Art. 17b al. 3
+Art. 18 al. 1
+Art. 19 al. 1, a
+Art. 19 al. 1, b
+Art. 23 al. 1
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+
+836.111
+
+10
 
 Tableau des modifications par disposition
 Elément
@@ -651,8 +709,10 @@ Art. 1 al. 1
 Art. 1 al. 2
 Art. 1 al. 2, b
 Art. 1 al. 3
+Art. 1 al. 3
 Art. 3 al. 1, e
 Art. 3 al. 2
+Art. 6 al. 1
 Art. 6 al. 2
 Titre 1.2
 Art. 9
@@ -661,6 +721,7 @@ Art. 10
 Art. 11
 Art. 12
 Art. 13
+Art. 14 al. 1
 Titre 2.1
 Art. 15
 Art. 15
@@ -669,22 +730,20 @@ Art. 16
 Art. 17
 Titre 2.1a
 Art. 17a
+Art. 17a al. 3, a
+Art. 17a al. 3, b
 Art. 17a al. 3, b
 Art. 17a al. 3, c
+Art. 17a al. 3, c
+Art. 17a al. 3, e
 Art. 17a al. 3, f
 Art. 17a al. 3, g
+Art. 17a al. 3, g
 Art. 17b
+Art. 17b al. 3
 Art. 17c
 Art. 17c
 Art. 17d
-Art. 18 al. 1, c
-Art. 18 al. 1, d
-Art. 19 al. 1, a
-Art. 19 al. 1, b
-Art. 22
-Art. 24
-Art. 25 al. 2
-Titre A1
 
 29.10.2003
 26.10.2016
@@ -692,8 +751,10 @@ Titre A1
 20.03.2019
 20.03.2019
 20.03.2019
+17.02.2021
 12.09.2012
 26.10.2016
+17.02.2021
 26.10.2016
 26.10.2016
 26.10.2016
@@ -702,6 +763,7 @@ Titre A1
 26.10.2016
 26.10.2016
 26.10.2016
+17.02.2021
 26.10.2016
 12.09.2012
 12.09.2012
@@ -710,22 +772,20 @@ Titre A1
 12.09.2012
 19.09.2007
 19.09.2007
+17.02.2021
+26.10.2016
+17.02.2021
+26.10.2016
+17.02.2021
+17.02.2021
 26.10.2016
 26.10.2016
-26.10.2016
-26.10.2016
+17.02.2021
 19.09.2007
+17.02.2021
 19.09.2007
 26.10.2016
 26.10.2016
-14.10.2009
-26.10.2016
-26.10.2016
-26.10.2016
-12.09.2012
-12.09.2012
-19.09.2007
-12.09.2012
 
 Entrée en vigueur
 01.01.2004
@@ -734,8 +794,10 @@ Entrée en vigueur
 01.05.2019
 01.05.2019
 01.05.2019
+01.04.2021
 01.01.2013
 01.01.2017
+01.04.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -744,6 +806,7 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2021
 01.01.2017
 01.01.2013
 01.01.2013
@@ -752,22 +815,20 @@ Entrée en vigueur
 01.01.2013
 01.01.2008
 01.01.2008
+01.04.2021
+01.01.2017
+01.04.2021
+01.01.2017
+01.04.2021
+01.04.2021
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
+01.04.2021
 01.01.2008
+01.04.2021
 01.01.2008
 01.01.2017
 01.01.2017
-01.01.2010
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2013
 
 Modification
 
@@ -779,7 +840,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
+modifié
 modifié
 introduit
 abrogé
@@ -789,6 +852,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 abrogé
 modifié
 titre modifié
@@ -800,19 +864,17 @@ introduit
 modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-abrogé
-introduit
-abrogé
 modifié
 modifié
 modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
 abrogé
-abrogé
-abrogé
-abrogé
+introduit
 
 03-99
 16-069
@@ -820,8 +882,10 @@ abrogé
 19-016
 19-016
 19-016
+21-016
 12-69
 16-069
+21-016
 16-069
 16-069
 16-069
@@ -830,6 +894,7 @@ abrogé
 16-069
 16-069
 16-069
+21-016
 16-069
 12-69
 12-69
@@ -838,23 +903,95 @@ abrogé
 12-69
 07-100
 07-100
+21-016
+16-069
+21-016
+16-069
+21-016
+21-016
 16-069
 16-069
-16-069
-16-069
+21-016
 07-100
+21-016
 07-100
 16-069
 16-069
-09-119
-16-069
-16-069
-16-069
-12-69
-12-69
-07-100
-12-69
+
+11
 
 836.111
 
-10
+Elément
+
+Décision
+
+Art. 18 al. 1
+Art. 18 al. 1, c
+Art. 18 al. 1, d
+Art. 19 al. 1, a
+Art. 19 al. 1, a
+Art. 19 al. 1, b
+Art. 19 al. 1, b
+Art. 22
+Art. 23 al. 1
+Art. 24
+Art. 25 al. 2
+Titre A1
+
+17.02.2021
+14.10.2009
+26.10.2016
+26.10.2016
+17.02.2021
+26.10.2016
+17.02.2021
+12.09.2012
+17.02.2021
+12.09.2012
+19.09.2007
+12.09.2012
+
+Entrée en vigueur
+01.04.2021
+01.01.2010
+01.01.2017
+01.01.2017
+01.04.2021
+01.01.2017
+01.04.2021
+01.01.2013
+01.04.2021
+01.01.2013
+01.01.2008
+01.01.2013
+
+Modification
+
+Référence ROB
+
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+
+21-016
+09-119
+16-069
+16-069
+21-016
+16-069
+21-016
+12-69
+21-016
+12-69
+07-100
+12-69
