@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Ordonnance du 15 septembre 2017 sur les systèmes d'information dans le domaine de la formation professionnelle et des hautes écoles (OSFPrHE)"
 short: "OSFPrHE"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-574-20200101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-574-20210401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les systèmes d’information dans le domaine de la formation 
 
 (OSFPrHE)
 
-du 15 septembre 2017 (Etat le 1<sup>er</sup> janvier 2020)
+du 15 septembre 2017 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -296,7 +296,12 @@ Les droits des personnes concernées, notamment le droit d’accès et le droit 
 
 ###### Art. 21 Sécurité des données
 
-<sup>1</sup> La sécurité des données et la sécurité informatique sont régies par la loi fédérale du 19 juin 1992 sur la protection des données[^18] et ses dispositions d’exécution, par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^19] et par les directives du Conseil fédéral du 1<sup>er</sup> juillet 2015 concernant la sécurité informatique dans l’administration fédérale[^20].
+<sup>1</sup>
+
+La sécurité des données et la sécurité informatique sont régies par:
+
+- a. la loi fédérale du 19 juin 1992 sur la protection des données[^18] et ses dispositions d’exécution;
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^19].[^20]
 
 <sup>2</sup> Le SEFRI édicte un concept de rôles et d’accès dans lequel il définit son organisation interne, les procédures de traitement des données et de contrôle, et les mesures de sécurité.
 
@@ -330,5 +335,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^16]: Introduite par le ch. I de l’O du 16 oct. 2019, en vigueur depuis le 1er janv. 2020 (RO 2019 3225).
 [^17]: RS 235.1
 [^18]: RS 235.1
-[^19]: RS 172.010.58
-[^20]: FF 2015 5313
+[^19]: RS 120.73
+[^20]: Nouvelle teneur selon l’annexe ch. 24 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
