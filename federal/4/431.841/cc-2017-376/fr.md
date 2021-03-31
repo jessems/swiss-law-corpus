@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordonnance du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements (ORegBL)"
 short: "ORegBL"
 lang: "fr"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20170701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20170701-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-376-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Registre fédéral des bâtiments et des logements
 
 (ORegBL)
 
-du 9 juin 2017 (Etat le 1<sup>er</sup> juillet 2017)
+du 9 juin 2017 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -242,7 +242,7 @@ L’OFS permet un accès en ligne aux données du RegBL pour la réalisation de 
 
 L’OFS publie sur Internet les données du RegBL du niveau d’accès A selon l’annexe 1.
 
-###### Art. 17 Emoluments
+###### Art. 17 Émoluments
 
 <sup>1</sup> L’utilisation des données mises à disposition sur Internet est gratuite.
 
@@ -254,9 +254,12 @@ L’OFS publie sur Internet les données du RegBL du niveau d’accès A selon l
 
 # Section 4 Sécurité des données
 
-###### Art. 18
+###### Art. 18[^9]
 
-La sécurité des données est régie par les dispositions de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^9] et par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^10].
+La sécurité des données est régie par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^10];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^11].
 
 # Section 5 Dispositions finales
 
@@ -285,7 +288,7 @@ Annexe 1
 | Numéro du bâtiment attribué par le canton ou la commune | A |
 | Commune politique | A |
 | Référence aux biens-fonds | A |
-| Indication d’adressage selon art. 26*a* et 26*b* ONGéo[^11] | A |
+| Indication d’adressage selon art. 26*a* et 26*b* ONGéo[^12] | A |
 | Catégorie du bâtiment | A |
 | Statut du bâtiment (projeté, achevé, démoli) | A |
 | Date ou période de construction et de démolition du bâtiment | A |
@@ -304,7 +307,7 @@ Annexe 1
 | Dimensions du logement (surface) | B |
 | Structure du logement (nombre de pièce, installation de cuisine, multiniveau) | B |
 | Affectation du logement | B |
-| Restriction d’utilisation du logement (au sens de la LRS[^12]) | B |
+| Restriction d’utilisation du logement (au sens de la LRS[^13]) | B |
 | Informations concernant les projets de construction |  |
 | Identificateur du projet attribué par l’OFS (EPROID) | B |
 | Commune politique | B |
@@ -326,13 +329,13 @@ Annexe 2
 
 I
 
-L’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^13] est abrogée.
+L’ordonnance du 31 mai 2000 sur le Registre fédéral des bâtiments et des logements[^14] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^14]
+...[^15]
 
 [^1]: RS 431.01
 [^2]: RS 700
@@ -342,9 +345,10 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^6]: RS 510.625
 [^7]: RS 431.012.1
 [^8]: RS 431.09
-[^9]: RS 235.11
-[^10]: RS 172.010.58
-[^11]: RS 510.625
-[^12]: RS 702
-[^13]: [RO 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 annexe ch. 7, 2012 4707]
-[^14]: Les mod. peuvent être consultées au RO 2017 3459.
+[^9]: Nouvelle teneur selon l’annexe ch. 25 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^10]: RS 235.11
+[^11]: RS 120.73
+[^12]: RS 510.625
+[^13]: RS 702
+[^14]: [RO 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 annexe ch. 7, 2012 4707]
+[^15]: Les mod. peuvent être consultées au RO 2017 3459.
