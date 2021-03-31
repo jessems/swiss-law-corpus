@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (Etat le 1<sup>er</sup> janvier 2021)
+du 25 novembre 1998 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -972,9 +972,9 @@ L’administration fédérale se compose des unités suivantes:
 |  | **1.** | **Unités de l’administration fédérale**centrale**:** |  |  |
 |  |  | 1.1 | Bundeskanzlei (BK) Chancellerie fédérale (ChF) Cancelleria federale (CaF) Chanzlia federala (ChF) |  |
 |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
-|  |  | **2.1** | **Unités administratives****sans personnalité juridique devenues aut****o****nomes sur le plan organisationnel:** |  |
+|  |  | **2.1** | **Unités administratives****sans personnalité juridique devenues autonomes sur le plan organisationnel:** |  |
 |  |  |  | 2.1.1 | Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB) Préposé fédéral à la protection des données et à la transparence (PFPDT) Incaricato federale della protezione dei dati e della trasparenza (IFPDT) Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) |
-|  |  | **2.2** | **Corporations, établissements et fondations devenus juridiqu****e****ment autonomes:** |  |
+|  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  | Aucun |  |
 |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
 |  |  |  | Aucune |  |
@@ -1005,9 +1005,9 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  | 1.8 | Bundesamt für Sozialversicherungen (BSV) Office fédéral des assurances sociales (OFAS) Ufficio federale delle assicurazioni sociali (UFAS) Uffizi federal d’assicuranzas socialas (UFAS) |  |
 |  |  |  | 1.9 | Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) Ufficio federale della sicurezza alimentare e di veterinaria (USAV) Uffizi federal da segirezza alimentara e fatgs veterinars (USAV) |  |
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
-|  |  |  | **2.1** | **Unités administratives sans personnalité juridique dev****e****nues autonomes sur le plan organisationnel:** |  |
+|  |  |  | **2.1** | **Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel:** |  |
 |  |  |  |  |  | Aucune |
-|  |  |  | **2.2** | **Corporations, établissements et fondations devenus jurid****i****quement autonomes:** |  |
+|  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
 |  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
@@ -1027,7 +1027,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.1.1 | ... |
 |  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
-|  |  |  | **2.2** | **Corporations, établissements et fondations devenus jurid****i****quement autonomes:** |  |
+|  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) |
 |  |  |  |  | 2.2.3 | Eidgenössische Revisionsaufsichtsbehörde (RAB) Autorité fédérale de surveillance en matière de révision (ASR) Autorità federale di sorveglianza dei revisori (ASR) Autoritad federala da surveglianza en chaussas da revisiun (ASR) |
@@ -1069,7 +1069,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | **2.1** | **Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel:** |  |
 |  |  |  |  | 2.1.1 | Eidgenössische Finanzkontrolle (EFK) Contrôle fédéral des finances (CDF) Controllo federale delle finanze (CDF) Controlla federala da finanzas (CDF) |
-|  |  |  | **2.2** | **Corporations, établissements et fondations devenus jurid****i****quement autonomes:** |  |
+|  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössische Finanzmarktaufsicht (FINMA) Autorité fédérale de surveillance des marchés financiers (FINMA) Autorità federale di vigilanza sui mercati finanziari (FINMA) Autoritad federala per la surveglianza dals martgads da finanzas (FINMA) |
 |  |  |  |  | 2.2.2 | Pensionskasse des Bundes PUBLICA Caisse fédérale de pensions PUBLICA Cassa pensioni della Confederazione PUBLICA Cassa federala da pensiun PUBLICA |
 |  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
@@ -1090,7 +1090,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | **2.1** | **Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel:** |  |
 |  |  |  |  | 2.1.1 | Bereich der Eidgenössischen Technischen Hochschulen (ETH-Bereich) Domaine des écoles polytechniques fédérales (domaine des EPF) Settore dei politecnici federali (settore dei PF) Sectur da las scolas politecnicas federalas (sectur da las PF) |
-|  |  |  | **2.2** | **Corporations, établissements et fondations devenus jurid****i****quement autonomes:** |  |
+|  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Schweiz Tourismus (ST) Suisse Tourisme (ST) Svizzera Turismo (ST) Svizra Turissem (ST) |
 |  |  |  |  | 2.2.2 | Schweizerische Gesellschaft für Hotelkredit (SGH) Société suisse de crédit hôtelier (SCH) Società svizzera di credito alberghiero (SCA) Societad svizra da credit d’hotel (SCH) |
 |  |  |  |  | 2.2.3 | Schweizerische Exportrisikoversicherung (SERV) Assurance suisse contre les risques à l’exportation (ASRE) Assicurazione svizzera contro i rischi delle esportazioni (ASRE) Assicuranza svizra cunter las ristgas da l’export (ASRE) |
@@ -1102,7 +1102,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA) Laboratoire fédéral d’essai des matériaux et de recherche (EMPA) Laboratorio federale di prova dei materiali e di ricerca (EMPA) Institut federal da controlla da material e da perscrutaziun (EMPA) |
 |  |  |  |  | 2.2.10 | Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG) Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG) Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (EAWAG) Institut federal per provediment, serenaziun e protecziun da las auas (EAWAG) |
 |  |  |  |  | 2.2.11 | Schweizerische Agentur für Innovationsförderung (Innosuisse) Agence suisse pour l’encouragement de l’innovation (Innosuisse) Agenzia svizzera per la promozione dell’innovazione (Innosuisse) Agentura svizra per la promoziun da l’innovaziun (Innosuisse) |
-|  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération d****é****tient une participation majoritaire :** |  |
+|  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire :** |  |
 |  |  |  |  | 2.3.1 | Swiss Investment Fund for Emerging Markets (SIFEM AG) Swiss Investment Fund for Emerging Markets (SIFEM SA) Swiss Investment Fund for Emerging Markets (SIFEM SA) Swiss Investment Fund for Emerging Markets (SIFEM SA) |
 
 |  | VII. | Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) Departament federal per ambient, traffic, energia e communicaziun (DATEC) |  |  |  |
@@ -1119,7 +1119,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | **2.1** | **Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel** |  |
 |  |  |  |  | Aucune |  |
-|  |  |  | **2.2** | **Corporations, établissements et fondations devenus jurid****i****quement autonomes:** |  |
+|  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Eidgenössisches Nuklearsicherheitsinspektorat (ENSI) Inspection fédérale de la sécurité nucléaire (IFSN) Ispettorato federale della sicurezza nucleare (IFSN) Inspecturat federal per la segirezza nucleara (IFSN) |
 |  |  |  |  | 2.2.2 | Stilllegungs- und Entsorgungsfonds für Kernanlagen Fonds de désaffectation et Fonds de gestion pour les installations nucléaires Fondo di disattivazione e Fondo di smaltimento per gli impianti nucleari Fond da serrada e fond da dismessa per ils implants nuclears |
 |  |  |  |  | 2.2.3 | Schweizerische Trassenvergabestelle (Trassenvergabestelle) Service suisse d’attribution des sillons (Service d’attribution des sillons) Servizio svizzero di assegnazione delle tracce (Servizio di assegnazione delle tracce) Servetsch svizzer d’attribuziun dals trassés (Servetsch d’attribuziun dals trassés) |
@@ -1142,7 +1142,7 @@ Annexe 2
 | DEFR | Commission de surveillance du fonds de compensation de l’assurance-chômage Conseil de l’organisation du territoire Conseil suisse de la science (CSS) |
 | DETEC | Commission fédérale d’experts pour la sécurité biologique Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain Commission fédérale des médias Commission fédérale de sécurité nucléaire Commission fédérale pour la protection de la nature et du paysage Commission fédérale pour la recherche énergétique Commission fédérale de l’hygiène de l’air Commission fédérale pour la lutte contre le bruit Plate-forme nationale «Dangers naturels» |
 | DFF | Commission fédérale des produits de construction Commission pour les examens fédéraux d’essayeurs-jurés |
-| DFI | Commission d’examens du secteur vétérinaire public Commission des produits radiopharmaceutiques Commission des professions médicales Commission des professions de la psychologie Commission fédérale des monuments historiques Commission fédérale de radioprotection Commission fédérale pour les expériences sur animaux Commission fédérale pour l’analyse génétique humaine Commission nationale d’éthique dans le domaine de la médecine humaine |
+| DFI | Commission d’examens du secteur vétérinaire public Commission des produits radiopharmaceutiques Commission des professions médicales Commission des professions de la psychologie Commission fédérale des monuments historiques Commission fédérale de radioprotection Commission fédérale pour la qualité Commission fédérale pour les expériences sur animaux Commission fédérale pour l’analyse génétique humaine Commission nationale d’éthique dans le domaine de la médecine humaine |
 | DFJP | Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie |
 
 ### 1.2 Type S2; indemnité journalière: 400 francs

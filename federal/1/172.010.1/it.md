@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° gennaio 2021)
+del 25 novembre 1998 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1137,7 +1137,7 @@ Allegato 2
 
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
-| DFI | Commissione d’esame del settore veterinario pubblico Commissione delle professioni mediche Commissione delle professioni psicologiche Commissione federale per gli esami genetici sull’essere umano Commissione federale dei monumenti storici Commissione federale della radioprotezione Commissione federale per gli esperimenti sugli animali Commissione nazionale d’etica in materia di medicina umana Commissione tecnica per i radiofarmaci |
+| DFI | Commissione d’esame del settore veterinario pubblico Commissione delle professioni mediche Commissione delle professioni psicologiche Commissione federale per gli esami genetici sull’essere umano Commissione federale dei monumenti storici Commissione federale della radioprotezione Commissione federale per gli esperimenti sugli animali Commissione nazionale d’etica in materia di medicina umana Commissione tecnica per i radiofarmaci Commissione federale per la qualità |
 | DFGP | Commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita |
 | DFF | Commissione degli esami federali dei saggiatori giurati Commissione federale dei prodotti da costruzione |
 | DEFR | Commissione di sorveglianza per il fondo di compensazione dell’assicurazione contro la disoccupazione Consiglio per l’assetto del territorio Consiglio svizzero della scienza (CSS) |
