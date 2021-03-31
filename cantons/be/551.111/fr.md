@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.111"
 title: "Polizeiverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/193631/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23291"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la police (OPol)
-du 20.11.2019 (état au 01.01.2020)
+du 20.11.2019 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 16, alinéa 5, 38, 48, alinéa 3, 52, alinéa 2, 75, alinéa 1, 76, ali néa 2, 103, alinéa 3, 128, 138, alinéa 2, 155, alinéa 2, 169, alinéas 4 et 5, 176,
@@ -1140,7 +1140,7 @@ Art. 60
 1
 La Police cantonale définit dans un règlement les principes régissant l'exécution de ses tâches, son organisation interne et l'attribution des compétences. À
 cet égard, elle tient compte des prescriptions cantonales, notamment de l'ordonnance de Direction du 28 février 2011 sur la délégation de compétences de
-la Direction de la police et des affaires militaires (ODDél POM) 1).
+la Direction de la sécurité (ODDél DSE)1). *
 2
 
 a
@@ -1597,9 +1597,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 20.11.2019
+24.02.2021
 
 Entrée en vigueur
 01.01.2020
+01.04.2021
 
 Elément
 
@@ -1608,10 +1610,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 60 al. 1
 
 première version
+modifié
 
 19-078
+21-020
 
 31
 
@@ -1623,16 +1628,21 @@ Elément
 Décision
 
 Texte législatif
+Art. 60 al. 1
 
 20.11.2019
+24.02.2021
 
 Entrée en vigueur
 01.01.2020
+01.04.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 19-078
+21-020
