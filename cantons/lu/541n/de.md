@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "541n"
 title: "Reglement über den Zertifikatslehrgang (Certificate of Advanced Studies) «Religionsunterricht» an der Theologischen Fakultät der Universität Luzern"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/541n/versions/2959/show_as_json"
+version: "2021-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/541n/versions/3731/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11908"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Zertifikatslehrgang (Certificate of Advanced Studies) «Religionsunterricht» an der Theologischen Fakultät der Universität Luzern
 
-vom 22.12.2016 (Stand 01.08.2017)
+vom 22.12.2016 (Stand 01.04.2021)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -27,9 +27,9 @@ beschliesst:
 
 <sup>1</sup> Der Zertifikatslehrgang «Religionsunterricht» (im Folgenden: Lehrgang) ist ein universitäres Weiterbildungsangebot der Theologischen Fakultät.
 
-<sup>2</sup> Der Lehrgang vermittelt religionspädagogische Fach- und Vermittlungskompetenzen im Praxisfeld des schulischen Religionsunterrichts.
+<sup>2</sup> Der Lehrgang vermittelt religionspädagogische Fach- und Vermittlungskompetenzen im Praxisfeld des Religionsunterrichts. \*
 
-<sup>3</sup> Der Lehrgang ist eine Ergänzung und Erweiterung des grundständigen Hochschulabschlusses und richtet sich an Theologinnen und Theologen sowie weitere kirchliche Mitarbeitende mit Hochschulabschluss, die mit Blick auf das religionspädagogische Arbeitsfeld schulischer Religionsunterricht aufbauende und spezialisierende Fach- und Vermittlungskompetenzen erwerben möchten.
+<sup>3</sup> Der Lehrgang ist eine Ergänzung und Erweiterung des grundständigen Hochschulabschlusses und richtet sich an Theologinnen und Theologen sowie weitere kirchliche Mitarbeitende mit Hochschulabschluss, die mit Blick auf das religionspädagogische Arbeitsfeld Religionsunterricht aufbauende und spezialisierende Fach- und Vermittlungskompetenzen erwerben möchten. \*
 
 ###### § 2 Gegenstand
 
@@ -101,7 +101,7 @@ beschliesst:
 
 ###### § 12 Praxisberatung
 
-<sup>1</sup> Die Praxisberatung dient der Reflexion und Bearbeitung konkreter Aufgabenstellungen und Herausforderungen im schulischer Religionsunterricht.
+<sup>1</sup> Die Praxisberatung dient der Reflexion und Bearbeitung konkreter Aufgabenstellungen und Herausforderungen im Religionsunterricht. \*
 
 <sup>2</sup> Absolventinnen und Absolventen des Lehrgangs sind verpflichtet, an mindestens vier Veranstaltungen der Praxisberatung teilzunehmen.
 
@@ -129,7 +129,7 @@ beschliesst:
 
 ###### § 17 Zertifikatsarbeit
 
-<sup>1</sup> Innerhalb von 6 Monaten nach Beendigung der Lehrveranstaltungen sowie der Auswertungsveranstaltung ist eine Zertifikatsarbeit einzureichen. Die Anforderungen an die Zertifikatsarbeit werden im Studienplan formuliert.
+<sup>1</sup> Innerhalb von 6 Monaten nach Beendigung der Lehrveranstaltungen ist eine Zertifikatsarbeit einzureichen. Die Anforderungen an die Zertifikatsarbeit werden im Studienplan formuliert. \*
 
 ###### § 18 Bestehen, Nichtbestehen und Wiederholen
 
@@ -155,7 +155,7 @@ beschliesst:
 
 ###### § 21 Höhe der Kursgelder
 
-<sup>1</sup> Die Kursgelder des Lehrgangs werden vom Rektor der Universität Luzern auf Antrag der Studienleitung festgelegt.
+<sup>1</sup> Die Kursgelder des Lehrgangs werden von der Rektorin oder vom Rektor der Universität Luzern auf Antrag der Studienleitung festgelegt. \*
 
 <sup>2</sup> Die Kursgelder decken die Kosten für den Besuch der einzelnen Lehrveranstaltungen (inkl. Personal- und Verwaltungskosten), die Bewertung der Leistungsnachweise und die von der Kursleitung abgegebenen Kursunterlagen.
 
@@ -192,12 +192,22 @@ G 2017-005
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 22.12.2016 | 01.08.2017 | Erstfassung | G 2017-005 |
+| § 1 Abs. 2 | 24.03.2021 | 01.04.2021 | geändert | G 2021-024 |
+| § 1 Abs. 3 | 24.03.2021 | 01.04.2021 | geändert | G 2021-024 |
+| § 12 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | G 2021-024 |
+| § 17 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | G 2021-024 |
+| § 21 Abs. 1 | 24.03.2021 | 01.04.2021 | geändert | G 2021-024 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 22.12.2016 | 01.08.2017 | Erlass | Erstfassung | G 2017-005 |
+| 24.03.2021 | 01.04.2021 | § 1 Abs. 2 | geändert | G 2021-024 |
+| 24.03.2021 | 01.04.2021 | § 1 Abs. 3 | geändert | G 2021-024 |
+| 24.03.2021 | 01.04.2021 | § 12 Abs. 1 | geändert | G 2021-024 |
+| 24.03.2021 | 01.04.2021 | § 17 Abs. 1 | geändert | G 2021-024 |
+| 24.03.2021 | 01.04.2021 | § 21 Abs. 1 | geändert | G 2021-024 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 539i
