@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "820.111"
 title: "Verordnung über die Umweltverträglichkeitsprüfung"
 lang: "fr"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/193632/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20072"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 relative à l'étude d'impact sur l'environnement (OCEIE)
-du 14.10.2009 (état au 01.08.2020)
+du 14.10.2009 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 36 de la loi fédérale du 7 octobre 1983 sur la protection de l’environnement (LPE)1) et l’ordonnance fédérale du 19 octobre 1988 relative à l’étude
@@ -41,8 +41,8 @@ les initiateurs, qui désignent une représentation commune tant que l’organis
 Art. 3
 Services spécialisés compétents
 1
-L’Office de la coordination environnementale et de l’énergie (OCEE) est le
-service cantonal spécialisé de la protection de l’environnement au sens de l’article 12, alinéa1 OEIE. Il est notamment compétent pour
+L’Office de l’environnement et de l’énergie (OEE) est le service cantonal spécialisé de la protection de l’environnement au sens de l’article 12, alinéa1
+OEIE. Il est notamment compétent pour *
 a
 b
 1)
@@ -72,7 +72,7 @@ d
 e
 prêter conseil sur toute question d’ordre général ayant trait à l’EIE.
 2
-L’autorité directrice consulte l’OCEE avant de fixer le déroulement de la procédure.
+L’autorité directrice consulte l’OEE avant de fixer le déroulement de la procédure. *
 3
 
 L’évaluation d’un domaine sectoriel devant être traité dans l’EIE est du ressort
@@ -102,14 +102,14 @@ La publication au sens de l’article 15 OEIE est assurée dans les meilleurs d�
 Art. 6
 Participation de l’OFEV dans la procédure cantonale
 1
-Lorsque l’OFEV doit être consulté en vertu de l’annexe à l’OEIE, l’OCEE lui
+Lorsque l’OFEV doit être consulté en vertu de l’annexe à l’OEIE, l’OEE lui
 communique la prise de position relative à l’enquête préliminaire et au cahier
 des charges, ainsi que l’évaluation globale. Il recueille l’avis de l’OFEV et en
-tient compte dans la version finale des documents de l’étude.
+tient compte dans la version finale des documents de l’étude. *
 2
 
 Lorsque l’OFEV doit être consulté en vertu de l’article 6, alinéa 2 de la loi fédérale du 4 octobre 1991 sur les forêts (loi sur les forêts, LFo) 1), l’Office des forêts et des dangers naturels (OFDN) organise la consultation et en transmet le
-résultat à l’OCEE. *
+résultat à l’OEE. *
 Art. 7
 Coordination avec les décisions de subvention
 1
@@ -117,8 +117,7 @@ L’autorité directrice recueille l’avis de l’autorité fédérale compéte
 de l’autorité cantonale compétente en matière de subventions.
 2
 
-L’OCEE communique directement à l’OFEV les résultats de son évaluation
-globale.
+L’OEE communique directement à l’OFEV les résultats de son évaluation globale. *
 Art. 8
 Délais de traitement
 1
@@ -166,6 +165,12 @@ Décision
 23.10.2019
 05.02.2020
 05.02.2020
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Entrée en vigueur
 01.01.2010
@@ -175,6 +180,12 @@ Entrée en vigueur
 01.01.2020
 01.08.2020
 01.08.2020
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -189,12 +200,24 @@ Art. 6 al. 2
 Annexe 1
 Art. 4 al. 1
 Annexe 1
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 6 al. 1
+Art. 6 al. 2
+Art. 7 al. 2
+Annexe 1
 
 première version
 modifié
 Contenu modifié
 modifié
 Contenu modifié
+modifié
+Contenu modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 Contenu modifié
 
@@ -205,6 +228,12 @@ Contenu modifié
 19-069
 20-031
 20-031
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 820.111
 
@@ -216,29 +245,47 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1
+Art. 3 al. 2
 Art. 4 al. 1
 Art. 5 al. 1
+Art. 6 al. 1
 Art. 6 al. 2
+Art. 6 al. 2
+Art. 7 al. 2
+Annexe 1
 Annexe 1
 Annexe 1
 Annexe 1
 
 14.10.2009
+17.02.2021
+17.02.2021
 05.02.2020
 25.08.2010
+17.02.2021
 23.10.2019
+17.02.2021
+17.02.2021
 31.08.2016
 23.10.2019
 05.02.2020
+17.02.2021
 
 Entrée en vigueur
 01.01.2010
+01.04.2021
+01.04.2021
 01.08.2020
 01.11.2010
+01.04.2021
 01.01.2020
+01.04.2021
+01.04.2021
 01.01.2017
 01.01.2020
 01.08.2020
+01.04.2021
 
 Modification
 
@@ -248,27 +295,39 @@ première version
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
 
 09-117
+21-016
+21-016
 20-031
 10-68
+21-016
 19-069
+21-016
+21-016
 16-086
 19-069
 20-031
+21-016
 
 1
 
 820.111-A1
 
 Annexe 1 à l’article 4, alinéa 1
-(état au 01.08.2020)
+(état au 01.04.2021)
 
 Installations soumises à EIE et procédures décisives dans le
-canton de Berne
+canton
 L’impact sur l’environnement est examiné dans le cadre des procédures décisives ci-après (art. 5 OEIE), sous réserve de l’article 4, alinéa 2.
 Lorsque le projet concerne un type d’installation marqué d’un astérisque (*),
 l’OFEV doit être consulté dans le cadre de la procédure décisive (art. 12, al. 3
