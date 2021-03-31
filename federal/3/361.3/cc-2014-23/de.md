@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten"
 lang: "de"
-version: "2019-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20190506/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20190506-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-23-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über die Bearbeitung biometrischer <br>erkennungsdienstlicher Daten
 
-vom 6. Dezember 2013 (Stand am 6. Mai 2019)
+vom 6. Dezember 2013 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -155,13 +155,13 @@ Für die Geschäftsplanung sowie für Tests, Systemoptimierungen und Schulungen 
 Die Datensicherheit richtet sich nach:
 
 - a. der Verordnung vom 14. Juni 1993[^12] zum Bundesgesetz über den Datenschutz;
-- b. der Bundesinformatikverordnung vom 9. Dezember 2011[^13].
+- b.[^13] der Cyberrisikenverordnung vom 27. Mai 2020[^14].
 
 # 3. Abschnitt: Datenbearbeitung in anderen Informationssystemen
 
 ###### Art. 15
 
-<sup>1</sup> Die Prozesskontrollnummer und die entsprechenden Personendaten oder Fallangaben werden im IPAS oder im ZEMIS des SEM bearbeitet.[^14]
+<sup>1</sup> Die Prozesskontrollnummer und die entsprechenden Personendaten oder Fallangaben werden im IPAS oder im ZEMIS des SEM bearbeitet.[^15]
 
 <sup>2</sup> Die Prozesskontrollnummer wird vom für die Führung des AFIS zuständigen Dienst mit den weiteren Personen- oder Spurendaten des IPAS oder ZEMIS verknüpft.
 
@@ -225,13 +225,13 @@ Der für die Führung von AFIS zuständige Dienst löscht die biometrischen erke
 - d. ein Jahr nach der definitiven Einstellung des Verfahrens;
 - e. fünf Jahre nach Ablauf der Probezeit bei bedingtem oder teilbedingtem Strafvollzug;
 - f. fünf Jahre nach der Zahlung einer Busse oder einer Geldstrafe, nach der Beendigung einer gemeinnützigen Arbeit oder nach dem Vollzug einer entsprechenden Umwandlungsstrafe;
-- g. fünf Jahre nach der Erteilung eines Verweises, der Beendigung einer persönlichen Leistung oder nach der Bezahlung einer Busse nach den Artikeln <br> 22–24 des Jugendstrafgesetzes vom 20. Juni 2003[^15] (JStG);
+- g. fünf Jahre nach der Erteilung eines Verweises, der Beendigung einer persönlichen Leistung oder nach der Bezahlung einer Busse nach den Artikeln <br> 22–24 des Jugendstrafgesetzes vom 20. Juni 2003[^16] (JStG);
 - h. fünf Jahre nach der Probezeit bei bedingtem Vollzug einer Busse, einer persönlichen Leistung oder eines Freiheitsentzuges nach Artikel 35 JStG;
 - i. fünf Jahre nach dem Vollzug einer Schutzmassnahme nach den Artikeln <br> 12–14 JStG;
 - j. zehn Jahre nach dem Vollzug eines Freiheitsentzuges nach Artikel 25 JStG;
 - k. zehn Jahre nach der Beendigung des Vollzugs einer Unterbringung nach Artikel 15 JStG;
-- l.[^16] zehn Jahre nach Ende eines Tätigkeitsverbots nach Artikel 67 des Strafgesetzbuches, nach Artikel 50 des Militärstrafgesetzes vom 13. Juni 1927[^17] (MStG) oder nach Artikel 16*a* Absatz 1 JStG;
-- m.[^18] zehn Jahre nach Ende eines Kontakt- und Rayonverbots nach Artikel 67*b* des Strafgesetzbuches, nach Artikel 50*b*MStG oder nach Artikel 16*a* Absatz 2 JStG.
+- l.[^17] zehn Jahre nach Ende eines Tätigkeitsverbots nach Artikel 67 des Strafgesetzbuches, nach Artikel 50 des Militärstrafgesetzes vom 13. Juni 1927[^18] (MStG) oder nach Artikel 16*a* Absatz 1 JStG;
+- m.[^19] zehn Jahre nach Ende eines Kontakt- und Rayonverbots nach Artikel 67*b* des Strafgesetzbuches, nach Artikel 50*b*MStG oder nach Artikel 16*a* Absatz 2 JStG.
 
 <sup>2</sup> In den Fällen nach Absatz 1 Buchstaben c und d werden die Daten nicht gelöscht, wenn der Freispruch oder die Verfahrenseinstellung wegen Schuldunfähigkeit der Täterin oder des Täters erfolgte.
 
@@ -242,7 +242,7 @@ Alle Daten, die nicht bereits nach Absatz 1 gelöscht worden sind, werden unter 
 - a. 30 Jahre nach der erkennungsdienstlichen Erfassung;
 - b. im Falle ausländischen erkennungsdienstlichen Materials: 30 Jahre nach dessen Erfassung im IPAS.
 
-<sup>4</sup> Beim Vollzug einer Freiheitsstrafe, bei der Verwahrung, bei therapeutischen Massnahmen oder bei Landesverweisungen nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^19] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^20] löscht fedpol die Daten 20 Jahre nach der Entlassung aus der Freiheitsstrafe oder der Verwahrung, beziehungsweise nach dem Vollzug der therapeutischen Massnahme oder dem Ende der Landesverweisung.[^21]
+<sup>4</sup> Beim Vollzug einer Freiheitsstrafe, bei der Verwahrung, bei therapeutischen Massnahmen oder bei Landesverweisungen nach Artikel 66*a* oder 66*a*<sup>bis</sup> des Strafgesetzbuchs[^20] oder Artikel 49*a* oder 49*a*<sup>bis</sup> des Militärstrafgesetzes vom 13. Juni 1927[^21] löscht fedpol die Daten 20 Jahre nach der Entlassung aus der Freiheitsstrafe oder der Verwahrung, beziehungsweise nach dem Vollzug der therapeutischen Massnahme oder dem Ende der Landesverweisung.[^22]
 
 ###### Art. 18 Einzelheiten der Löschung
 
@@ -290,13 +290,13 @@ Die folgenden Behörden melden dem für die Führung von AFIS zuständigen Diens
 
 ###### Art. 23 Bearbeitung der Löschmeldungen
 
-Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^22]. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
+Der für die Führung von AFIS zuständige Dienst löscht aufgrund der Meldung nach Artikel 22 die Daten im IPAS gemäss Artikel 9 der IPAS-Verordnung vom 15. Oktober 2008[^23]. Gleichzeitig löst er die Löschung der biometrischen erkennungsdienstlichen Daten im AFIS aus.
 
 # 6. Abschnitt: Schlussbestimmungen
 
 ###### Art. 24 Aufhebung eines andern Erlasses
 
-Die Verordnung vom 21. November 2001[^23] über die Bearbeitung biometrischer erkennungsdienstlicher Daten wird aufgehoben.
+Die Verordnung vom 21. November 2001[^24] über die Bearbeitung biometrischer erkennungsdienstlicher Daten wird aufgehoben.
 
 ###### Art. 25 Änderung anderer Erlasse
 
@@ -320,7 +320,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^24]
+...[^25]
 
 [^1]: SR 311.0
 [^2]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
@@ -334,15 +334,16 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^10]: SR 152.1
 [^11]: SR 312.0
 [^12]: SR 235.11
-[^13]: SR 172.010.58
-[^14]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
-[^15]: SR 311.1
-[^16]: Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4479).
-[^17]: SR 321.0
-[^18]: Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4479).
-[^19]: SR 311.0
-[^20]: SR 321.0
-[^21]: Fassung gemäss Ziff. I 12 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^22]: SR 361.2
-[^23]: [AS 2002 171, 2004 2577 4813 Anhang Ziff. 11, 2006 957 1945 Anhang 3 Ziff. 7, 2008 4943 Ziff. I 13]
-[^24]: Die Änderungen können unter AS 2014 163 konsultiert werden.
+[^13]: Fassung gemäss Anhang Ziff. 20 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^14]: SR 120.73
+[^15]: Fassung gemäss Ziff. I 2 der V vom 3. April 2019 über die Lieferung von biometrischen Daten an und Zugriffe im Migrationsbereich auf das N-SIS, in Kraft seit 6. Mai 2019 (AS 2019 1257).
+[^16]: SR 311.1
+[^17]: Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4479).
+[^18]: SR 321.0
+[^19]: Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4479).
+[^20]: SR 311.0
+[^21]: SR 321.0
+[^22]: Fassung gemäss Ziff. I 12 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^23]: SR 361.2
+[^24]: [AS 2002 171, 2004 2577 4813 Anhang Ziff. 11, 2006 957 1945 Anhang 3 Ziff. 7, 2008 4943 Ziff. I 13]
+[^25]: Die Änderungen können unter AS 2014 163 konsultiert werden.
