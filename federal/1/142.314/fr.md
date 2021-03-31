@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20190601-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 3 sur l’asile *<br>*relative au traitement de données personnelles
 
 (Ordonnance 3 sur l’asile, OA 3)
 
-du 11 août 1999 (Etat le 1<sup>er</sup> juin 2019)
+du 11 août 1999 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -32,16 +32,16 @@ arrête:
 
 ###### Art. 1a[^3] Systèmes d’information (art. 96 et 99a à 102 LAsi; art. 2 LDEA)<sup>[^4]</sup>
 
-Le Secrétariat d’Etat aux migrations (SEM)[^5] exploite les systèmes d’information suivants dans le cadre de l’exécution de ses tâches légales:
+Le Secrétariat d’État aux migrations (SEM)[^5] exploite les systèmes d’information suivants dans le cadre de l’exécution de ses tâches légales:
 
 - a. le système d’information central sur la migration (SYMIC) conformément à l’ordonnance SYMIC du 12 avril 2006[^6];
 - b.[^7] la banque de données Kompass;
 - c. l’administration des prêts;
-- d.[^8] …
+- d.[^8] ...
 - e. la banque de données sur le financement de l’asile (Finasi);
 - f. la banque de données sur les cas médicaux;
 - g. la banque de données «Aide au retour individuelle»;
-- h.[^9] …
+- h.[^9] ...
 - i. le système d’information destiné aux centres de la Confédération[^10] et aux logements dans les aéroports (MIDES);
 - j. le système d’information AURORA visé à l’art. 12 de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers[^11];
 - k.[^12] la banque de données sur le pool d’interprètes (DOPO);
@@ -61,7 +61,7 @@ Le SEM peut rendre accessibles, par une procédure d’appel, les informations c
 
 - a. aux autorités cantonales de police des étrangers;
 - b. aux représentants de l’administration fédérale qui ont besoin d’informations sur les pays de provenance des requérants d’asile pour accomplir leur travail;
-- c. aux autorités d’Etats étrangers et aux organisations internationales avec lesquelles la Suisse entretient un échange institutionnalisé d’informations.
+- c. aux autorités d’États étrangers et aux organisations internationales avec lesquelles la Suisse entretient un échange institutionnalisé d’informations.
 
 ###### Art. 1c[^18] Administration des prêts
 
@@ -110,7 +110,7 @@ Le SEM peut rendre accessibles, par une procédure d’appel, les informations c
 La banque de données DOPO contient les données ci-après concernant les personnes qui sont indispensables pour planifier et mener les auditions:
 
 - a. les données personnelles;
-- b. les plans d’intervention; et
+- b. les plans d’intervention, et
 - c.
   les données entrant en ligne de compte dans la rémunération des personnes suivantes:
   - 1. les interprètes,
@@ -166,11 +166,11 @@ La banque de données DOPO dispose d’interfaces avec les systèmes suivants:
 
 ###### Art. 2[^35] Interdiction de communiquer des données (art. 97, al. 1 et 2 LAsi)
 
-Les autorités fédérales et cantonales qui envisagent de communiquer à l’Etat d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié reconnu ou une personne à protéger résidant en Suisse doivent au préalable s’assurer auprès du SEM que la demande d’asile a été rejetée en première instance ou qu’une décision de non-entrée en matière a été rendue ou encore que la communication de ces données ne met en danger ni l’intéressé ni ses proches.
+Les autorités fédérales et cantonales qui envisagent de communiquer à l’État d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié reconnu ou une personne à protéger résidant en Suisse doivent au préalable s’assurer auprès du SEM que la demande d’asile a été rejetée en première instance ou qu’une décision de non-entrée en matière a été rendue ou encore que la communication de ces données ne met en danger ni l’intéressé ni ses proches.
 
 ###### Art. 3 Communication de données en vue d’obtenir des documents de voyage (art. 97, al. 3, let. b, LAsi)
 
-S’il s’avère nécessaire de transmettre les empreintes digitales d’une personne à son Etat d’origine ou de provenance aux fins d’assurer l’exécution du renvoi, il ne doit pas transparaître que la personne concernée a déposé une demande d’asile en Suisse.
+S’il s’avère nécessaire de transmettre les empreintes digitales d’une personne à son État d’origine ou de provenance aux fins d’assurer l’exécution du renvoi, il ne doit pas transparaître que la personne concernée a déposé une demande d’asile en Suisse.
 
 ###### Art. 4[^36] Collaboration avec des autorités de poursuite pénale (art. 98a LAsi)
 
@@ -203,7 +203,7 @@ Afin d’établir l’identité de requérants d’asile et de personnes à prot
 
 <sup>7</sup> Lorsque les données biométriques relevées par des services de police étrangers (INTERPOL) concordent avec celles enregistrées par le SEM, ce dernier décide, en vertu de l’art. 97, al. 1, LAsi, s’il est licite de transmettre les résultats à des autorités étrangères.
 
-###### Art. 6a[^43] Communication de données personnelles à un Etat non lié par un des accords d’association à Dublin (art. 102c, al. 3 et 4, LAsi)
+###### Art. 6a[^43] Communication de données personnelles à un État non lié par un des accords d’association à Dublin (art. 102c, al. 3 et 4, LAsi)
 
 Il y a protection adéquate de la personne concernée au sens de l’art. 102*c*, al. 3, LAsi lorsque des garanties suffisantes résultant notamment de clauses contractuelles et portant sur les données transmises et leur traitement sont fournies sur les points suivants:
 
@@ -211,7 +211,7 @@ Il y a protection adéquate de la personne concernée au sens de l’art. 102*c*
 - b. la finalité de la communication des données est clairement déterminée;
 - c. les données ne sont traitées que dans les limites nécessaires à leur communication;
 - d. les autorités habilitées à traiter les données transmises sont clairement désignées;
-- e. la transmission des données à un autre Etat n’assurant pas un niveau de protection adéquat est interdite;
+- e. la transmission des données à un autre État n’assurant pas un niveau de protection adéquat est interdite;
 - f. la conservation et la destruction des données sont clairement réglementées;
 - g. la personne concernée a le droit de faire rectifier des données inexactes;
 - h. la personne concernée est informée du traitement de ses données personnelles et des conditions-cadres de ce dernier;
@@ -219,11 +219,11 @@ Il y a protection adéquate de la personne concernée au sens de l’art. 102*c*
 - j. la sécurité des données est garantie;
 - k. la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière illicite.
 
-###### Art. 6b[^44] Communication de données à un Etat Dublin
+###### Art. 6b[^44] Communication de données à un État Dublin
 
 <sup>1</sup>
 
-Dans le cadre de l’application des accords d’association à Dublin[^45], avant de transférer un requérant d’asile vers l’Etat responsable lié par un de ces accords (Etat Dublin), le SEM doit transmettre à cet Etat les données suivantes:
+Dans le cadre de l’application des accords d’association à Dublin[^45], avant de transférer un requérant d’asile vers l’État responsable lié par un de ces accords (État Dublin), le SEM doit transmettre à cet État les données suivantes:
 
 - a. les données personnelles mentionnées à l’annexe VI du règlement (CE) n° 1560/2003[^46], et
 - b. pour les personnes qui nécessitent des soins médicaux ou un traitement, les informations concernant leur état de santé physique et psychique conformément à l’annexe IX du règlement (CE) n° 1560/2003.
@@ -238,7 +238,7 @@ Dans le cadre de l’application des accords d’association à Dublin[^45], ava
 
 <sup>1</sup> Dans des cas particuliers, le SEM peut communiquer aux autorités de la Confédération, des cantons et des communes ainsi qu’à des organisations privées, les données personnelles dont elles ont besoin pour s’acquitter de leurs tâches légales.
 
-<sup>2</sup> D’une manière générale, les données personnelles ne sont pas communiquées aux particuliers. A titre exceptionnel, l’adresse d’une personne peut être communiquée lorsque la personne requérante est à même de prouver qu’elle en a besoin pour exercer des droits lui revenant ou pour défendre d’autres intérêts dignes de protection.
+<sup>2</sup> D’une manière générale, les données personnelles ne sont pas communiquées aux particuliers. À titre exceptionnel, l’adresse d’une personne peut être communiquée lorsque la personne requérante est à même de prouver qu’elle en a besoin pour exercer des droits lui revenant ou pour défendre d’autres intérêts dignes de protection.
 
 ###### Art. 10 Communication de listes
 
@@ -260,18 +260,18 @@ Dans le cadre de l’application des accords d’association à Dublin[^45], ava
 
 Les Services AFIS ADN vérifient également les empreintes digitales:
 
-- a. lorsque, à la suite de l’octroi de la protection internationale à une personne par un Etat Dublin et du marquage consécutif des données dans Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur marquage; ou
+- a. lorsque, à la suite de l’octroi de la protection internationale à une personne par un État Dublin et du marquage consécutif des données dans Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur marquage, ou
 - b. lorsque, lors de l’effacement anticipé des données d’une personne dans Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur effacement.
 
 ###### Art. 11a[^50] Droit d’accès et droit à la rectification ou à l’effacement des données Eurodac
 
 <sup>1</sup> Si une personne fait valoir son droit d’accès, son droit à la rectification ou son droit à l’effacement de données Eurodac, elle doit fournir les indications nécessaires à son identification, empreintes digitales comprises, et présenter une demande écrite au SEM.
 
-<sup>2</sup> Le SEM traite la demande de droit d’accès en accord avec l’autorité qui a saisi les données ou avec l’Etat qui a transféré les données à l’unité centrale.
+<sup>2</sup> Le SEM traite la demande de droit d’accès en accord avec l’autorité qui a saisi les données ou avec l’État qui a transféré les données à l’unité centrale.
 
 <sup>3</sup> Il enregistre toute demande de droit d’accès et la transmet au préposé fédéral à la protection des données et à la transparence (PFPDT). Il informe ce dernier de la façon dont la demande a été traitée.
 
-<sup>4</sup> Si une personne fait valoir son droit à la rectification ou à l’effacement de données Eurodac qui n’ont pas été saisies par les autorités suisses, le SEM prend contact dans un délai raisonnable avec les Etats qui ont saisi les données et leur transmet la demande. Le SEM informe la personne concernée de la transmission de la requête.
+<sup>4</sup> Si une personne fait valoir son droit à la rectification ou à l’effacement de données Eurodac qui n’ont pas été saisies par les autorités suisses, le SEM prend contact dans un délai raisonnable avec les États qui ont saisi les données et leur transmet la demande. Le SEM informe la personne concernée de la transmission de la requête.
 
 <sup>5</sup> Le SEM traite les demandes d’accès, de rectification ou d’effacement sans délai.
 
@@ -294,8 +294,8 @@ La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est 
 La sécurité des données est régie par:
 
 - a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^56];
-- b. le chapitre de l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^57] relatif à la sécurité informatique;
-- c. les directives du Conseil fédéral du 14 août 2013 concernant la sécurité des TIC dans l’administration fédérale[^58].
+- b.[^57] l’ordonnance du 27 mai 2020 sur les cyberrisques[^58];
+- c.[^59] ...
 
 ###### Art. 13 Archivage
 
@@ -303,7 +303,7 @@ Les données qui ne sont plus utilisées sont archivées ou détruites. Elles so
 
 ###### Art. 14 Statistiques, planification et recherche
 
-<sup>1</sup> …[^59]
+<sup>1</sup> ...[^60]
 
 <sup>2</sup> Le SEM peut communiquer aux autorités, aux universités et à leurs instituts ainsi qu’à des organisations privées des données personnelles à des fins relevant de la recherche et de la planification. Le nom des personnes concernées ne doit pas être fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment du SEM.
 
@@ -317,7 +317,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-…[^60]
+...[^61]
 
 Annexe 4
 
@@ -327,10 +327,10 @@ Annexe 4
 
 Les accords d’association à Dublin comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite dans un Etat membre ou en Suisse (AAD)[^61];
-- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’Etat responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^62];
-- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’Etat responsable de l’examen d’une demande d’asile présentée dans un Etat membre ou en Suisse[^63];
-- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat responsable de l’examen d’une demande d’asile présentées dans un Etat Membre ou en Suisse[^64].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif aux critères et aux mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite dans un État membre ou en Suisse (AAD)[^62];
+- b. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^63];
+- c. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentée dans un État membre ou en Suisse[^64];
+- d. Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’État responsable de l’examen d’une demande d’asile présentées dans un État Membre ou en Suisse[^65].
 
 Annexe 5
 
@@ -352,14 +352,14 @@ Unités organisationnelles:
 - Encadrement: Collaborateurs externes du domaine Encadrement
 - Flupo: Police aéroportuaire
 - Sécurité: Collaborateurs externes du domaine Sécurité
-- SEM: Secrétariat d’Etat aux migrations
+- SEM: Secrétariat d’État aux migrations
 - – I: Superutilisateurs
 - – II: Secrétariat
 - – III: Direction Centre d’enregistrement et de procédure (CEP)
 - – IV: Bureau de répartition
 - – V: Centrale CEP
 - – VI: Collaborateurs spécialisés du domaine de l’asile
-- – VII: Domaine Echange de données et identification
+- – VII: Domaine Échange de données et identification
 - – VIII: Domaine Saisie et mise à jour des données
 - – IX: Domaine Analyses linguistiques
 - [tab]
@@ -387,7 +387,7 @@ Unités organisationnelles:
 | Nationalité | B | B | A | A | A | B |  | A |  | B | B | A | A |
 | Langue | B | B | A | A | A | B |  | A |  | B | B | A | A |
 | Deuxième langue | B | B | A | A | A | B |  | A |  | B | B | A | A |
-| Etat civil | B | B | A | A | A | B |  | A |  | B | B | A | A |
+| État civil | B | B | A | A | A | B |  | A |  | B | B | A | A |
 | Représentant légal | B | B | A | A | A | A |  | A |  | A | A | A | A |
 | Personne de confiance | B | B | A | A | A | A |  | A |  | A | A | A | A |
 | Type de personne (personne principale/personne secondaire) | B | B | A | A | A | A |  | A |  | A | B | A | A |
@@ -463,7 +463,7 @@ Unités organisationnelles:
 | Deuxième nationalité | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Nationalité à la naissance | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Code de provenance | B | A | A |  | A | B |  |  |  | B |  |  |  |
-| Etat civil depuis: | B | A | A |  | A | B |  |  |  | B |  |  |  |
+| État civil depuis: | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Indications sur le partenaire | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Religion | B | A | A |  | A | B |  |  |  | B |  |  |  |
 | Identité secondaire | B | A | A |  | A | B |  |  |  | B |  |  |  |
@@ -643,11 +643,12 @@ Annexe 6
 [^54]: Règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de l’application efficace du règlement (UE) n° 604/2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride et relatif aux demandes de comparaison avec les données d’Eurodac présentées par les autorités répressives des Etats membres et Europol à des fins répressives, et modifiant le règlement (UE) n° 1077/2011 portant création d’une agence européenne pour la gestion opérationnelle des systèmes d’information à grande échelle au sein de l’espace de liberté, de sécurité et de justice (refonte), version du JO L 180 du 29.6.2013, p. 1.
 [^55]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015 (RO 2015 1849).
 [^56]: RS 235.11
-[^57]: RS 172.010.58
-[^58]: Ces directives peuvent être consultées sur le site Internet de l’Unité de pilotage informatique de la Confédération: www.isb.admin.ch > Thèmes > Sécurité > Bases de sécurité > Directives de la sécurité informatique
-[^59]: Abrogé par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-[^60]: Les mod. peuvent être consultées au RO 1999 2351.
-[^61]: RS 0.142.392.68
-[^62]: RS 0.362.32
-[^63]: RS 0.142.393.141
-[^64]: RS 0.142.395.141
+[^57]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^58]: RS 120.73
+[^59]: Abrogée par l’annexe ch. 3 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^60]: Abrogé par l’annexe 3 ch. 5 de l’O du 12 avr. 2006 sur le système d’information central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+[^61]: Les mod. peuvent être consultées au RO 1999 2351.
+[^62]: RS 0.142.392.68
+[^63]: RS 0.362.32
+[^64]: RS 0.142.393.141
+[^65]: RS 0.142.395.141

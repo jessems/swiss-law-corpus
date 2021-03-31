@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20190601/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20190601-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20210401/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3<br>über die Bearbeitung von Personendaten
 
 (Asylverordnung 3, AsylV 3)
 
-vom 11. August 1999 (Stand am 1. Juni 2019)
+vom 11. August 1999 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -37,11 +37,11 @@ Das Staatssekretariat für Migration (SEM)[^5] betreibt zur Erfüllung seiner ge
 - a. Zentrales Migrationsinformationssystem (ZEMIS) nach der ZEMIS-Verordnung vom 12. April 2006[^6];
 - b.[^7] Datenbank Kompass;
 - c. Geschäftsverwaltung Darlehen;
-- d.[^8] …
+- d.[^8] ...
 - e. Datenbank Finanzierung Asyl (Finasi);
 - f. Datenbank Medizinalfälle;
 - g. Datenbank individuelle Rückkehrhilfe;
-- h.[^9] …
+- h.[^9] ...
 - i. Informationssystem der Zentren des Bundes[^10] und der Unterkünfte an den Flughäfen (MIDES);
 - j.[^11] Informationssystem AURORA nach Artikel 12 der Verordnung vom 11. August 1999[^12] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen;
 - k.[^13] Datenbank Dolmetscher Pool (DOPO);
@@ -294,8 +294,8 @@ Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet si
 Die Datensicherheit richtet sich nach:
 
 - a. der Verordnung vom 14. Juni 1993[^56] zum Bundesgesetz über den Datenschutz;
-- b. dem Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 9. Dezember 2011[^57];
-- c. den Weisungen des Bundesrates vom 14. August 2013[^58] über die IKT-Sicherheit in der Bundesverwaltung.
+- b.[^57] der Cyberrisikenverordnung vom 27. Mai 2020[^58];
+- c.[^59] ...
 
 ###### Art. 13 Archivierung
 
@@ -303,7 +303,7 @@ Daten, die nicht mehr benötigt werden, müssen archiviert oder vernichtet werde
 
 ###### Art. 14 Statistik, Planung und Forschung
 
-<sup>1</sup> …[^59]
+<sup>1</sup> ...[^60]
 
 <sup>2</sup> Das SEM kann Personendaten zu Forschungs- oder Planungszwecken Behörden, Universitäten und deren Instituten sowie privaten Organisationen bekannt geben. Die Daten müssen anonymisiert werden, soweit der Zweck des Bearbeitens es erlaubt. Die Ergebnisse sind so zu veröffentlichen, dass die betroffenen Personen nicht bestimmbar sind. Die Weiterleitung dieser Daten ist nur mit Zustimmung des SEM zulässig.
 
@@ -317,7 +317,7 @@ Anhang 3
 
 # Änderung bisherigen Rechts
 
-…[^60]
+...[^61]
 
 Anhang 4
 
@@ -327,10 +327,10 @@ Anhang 4
 
 Die Dublin-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^61] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
-- b. Übereinkommen vom 17. Dezember 2004[^62] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- c. Protokoll vom 28. Februar 2008[^63] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
-- d. Protokoll vom 28. Februar 2008[^64] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
+- a. Abkommen vom 26. Oktober 2004[^62] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+- b. Übereinkommen vom 17. Dezember 2004[^63] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- c. Protokoll vom 28. Februar 2008[^64] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+- d. Protokoll vom 28. Februar 2008[^65] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags.
 
 Anhang 5
 
@@ -643,11 +643,12 @@ Anhang 6
 [^54]: Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates über die Einrichtung von Eurodac für den Abgleich von Fingerabdruckdaten zum Zwecke der effektiven Anwendung der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist und über die Gefahrenabwehr und Strafverfolgung dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten sowie zur Änderung der Verordnung (EU) Nr. 1077/2011 zur Einreichung einer Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, der Sicherheit und des Rechts (Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 1.
 [^55]: Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 20. Juli 2015 (AS 2015 1849).
 [^56]: SR 235.11
-[^57]: SR 172.010.58
-[^58]: Diese Weisungen sind im Internet auf den Seiten des Informatiksteuerorgans des Bundes (ISB) abrufbar: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen > Weisungen Informatiksicherheit.
-[^59]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-[^60]: Die Änderung kann unter AS 1999 2351 konsultiert werden.
-[^61]: SR 0.142.392.68
-[^62]: SR 0.362.32
-[^63]: SR 0.142.393.141
-[^64]: SR 0.142.395.141
+[^57]: Fassung gemäss Anhang Ziff. 3 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^58]: SR 120.73
+[^59]: Aufgehoben durch Anhang Ziff. 3 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).
+[^60]: Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+[^61]: Die Änderung kann unter AS 1999 2351 konsultiert werden.
+[^62]: SR 0.142.392.68
+[^63]: SR 0.362.32
+[^64]: SR 0.142.393.141
+[^65]: SR 0.142.395.141
