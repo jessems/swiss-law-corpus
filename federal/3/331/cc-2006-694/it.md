@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2006-694-20210101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2006-694-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul casellario giudiziale
 
 (Ordinanza VOSTRA)
 
-del 29 settembre 2006 (Stato 1° gennaio 2021)
+del 29 settembre 2006 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -532,8 +532,8 @@ L’estratto specifico per privati riporta in ogni caso i seguenti dati personal
 
 Per garantire la sicurezza dei dati si applicano in particolare:
 
-- a. l’ordinanza del 26 settembre 2003[^102] sull’informatica nell’Amministrazione federale;
-- b. l’ordinanza del 14 giugno 1993[^103] relativa alla legge federalesulla protezione dei dati.
+- a.[^102] l’ordinanza del 27 maggio 2020[^103] sui ciber-rischi;
+- b. l’ordinanza del 14 giugno 1993[^104] relativa alla legge federalesulla protezione dei dati.
 
 <sup>2</sup> Le autorità collegate prendono, nel proprio settore, provvedimenti adeguati d’ordine organizzativo e tecnico.
 
@@ -551,9 +551,9 @@ Ogni trattamento di dati in VOSTRA viene registrato.
 
 # Sezione 9: Emolumenti e ripartizione dei costi
 
-###### Art. 30 Emolumenti per estratti per privati ed estratti specifici per privati[^104]
+###### Art. 30 Emolumenti per estratti per privati ed estratti specifici per privati[^105]
 
-<sup>1</sup> L’UFG riscuote un emolumento di 20 franchi per il rilascio di un estratto per privati o di un estratto specifico per privati.[^105]
+<sup>1</sup> L’UFG riscuote un emolumento di 20 franchi per il rilascio di un estratto per privati o di un estratto specifico per privati.[^106]
 
 <sup>2</sup> Se per la medesima persona sono chiesti più estratti, l’emolumento di 20 franchi è riscosso per ogni estratto.
 
@@ -561,7 +561,7 @@ Ogni trattamento di dati in VOSTRA viene registrato.
 
 <sup>4</sup> Nell’emolumento sono compresi gli esborsi, segnatamente i costi per la consultazione di terzi, le prestazioni in relazione al traffico dei pagamenti e all’incasso nonché nell’ambito della trasmissione, della comunicazione e del trattamento delle ordinazioni.
 
-<sup>5</sup> Per il resto è applicabile l’ordinanza generale dell’8 settembre 2004[^106] sugli emolumenti.
+<sup>5</sup> Per il resto è applicabile l’ordinanza generale dell’8 settembre 2004[^107] sugli emolumenti.
 
 ###### Art. 31 Ripartizione dei costi tra Confederazione e Cantoni
 
@@ -575,7 +575,7 @@ Ogni trattamento di dati in VOSTRA viene registrato.
 
 ###### Art. 32 Diritto applicabile
 
-Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD[^107].
+Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD[^108].
 
 ###### Art. 33 Comunicazione dei dati ’
 
@@ -587,7 +587,7 @@ Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianif
 
 ###### Art. 34 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 1999[^108] sul casellario giudiziale informatizzato è abrogata.
+L’ordinanza del 1° dicembre 1999[^109] sul casellario giudiziale informatizzato è abrogata.
 
 ###### Art. 35 Entrata in vigore
 
@@ -860,11 +860,11 @@ M = Comunicazione senza consultazione
 
 |  | Con accesso diretto (on line) | Previa richiesta scritta |  |  |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della <br>giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie[^109] e autorità competenti in materia di adozione | *Autorità comp**e**tenti per la priv**a**zione della libe**r**tà per**sonale a fini assiste**n**ziali*[^110] | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI[^111] | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della <br>giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie[^110] e autorità competenti in materia di adozione | *Autorità competenti per la priva**zione della libertà per**sonale a fini assistenziali*[^111] | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI[^112] | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 | 1. Dati personali |  |  |  |  |  |  |  |  |  |  |  |
 | Numero d’identità (numero sistematico progressivo) | A | A | A | A | A | A | A | *A* | A | A | – |
 
-| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della <br>giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | *Autorità comp**e**tenti per la priv**a**zione della libe**r**tà per**sonale a fini assiste**n**ziali* | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
+| Nome del campo di dati | Servizi di coordinamento (SCC) | Autorità della <br>giustizia penale | Autorità preposte all’esecuzione penale | Polizia degli stranieri | Autorità competenti per la naturalizzazione a livello cantonale | Uffici della circolazione | Autorità tutorie e autorità competenti in materia di adozione | *Autorità competenti per la priva**zione della libertà per**sonale a fini assistenziali* | Autorità competenti in materia di controlli di sicurezza relativi alle persone secondo la LMSI | Autorità competente in materia di grazia | Autorità competente in materia di amnistia |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Cognome, cognome di nascita, nome | E | E | A | A | A | A | A | *A* | A | A | – |
 | Cognomi precedenti | E | A | A | A | A | A | A | *A* | A | A | – |
@@ -1038,13 +1038,14 @@ M = Comunicazione senza consultazione
 [^99]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4779).
 [^100]: Introdotto dal n. I dell’O del 19 nov. 2014 (RU 2014 4461). Abrogato dal n. I dell’O del 30 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4779).
 [^101]: RS 235.1
-[^102]: [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093 art. 29 cpv. 1]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58).
-[^103]: RS 235.11
-[^104]: Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+[^102]: Nuovo testo giusta l’all. n. 15 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^103]: RS 120.73
+[^104]: RS 235.11
 [^105]: Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
-[^106]: RS 172.041.1
-[^107]: RS 235.1
-[^108]: [RU 1999 3509, 2000 2964, 2003 3669 all. n. 7 5267 all. n. 1, 2004 4813 all. n. 9, 2006 939]
-[^109]: Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione degli adulti e dei minori.
-[^110]: Colonna priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013.
-[^111]: RS 120
+[^106]: Nuovo testo giusta il n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4461).
+[^107]: RS 172.041.1
+[^108]: RS 235.1
+[^109]: [RU 1999 3509, 2000 2964, 2003 3669 all. n. 7 5267 all. n. 1, 2004 4813 all. n. 9, 2006 939]
+[^110]: Dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013: autorità di protezione degli adulti e dei minori.
+[^111]: Colonna priva d’oggetto dall’entrata in vigore della LF del 19 dic. 2008 (Protezione degli adulti, diritto delle persone e diritto della filiazione; RU 2011 725) il 1° gen. 2013.
+[^112]: RS 120
