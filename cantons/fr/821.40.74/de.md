@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200517/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Massnahmen für die Wahrung der
 Kapazitäten im Gesundheitsbereich im Rahmen der
 Bekämpfung des Coronavirus (VMWKG)
-vom 28.10.2020 (Fassung in Kraft getreten am 01.03.2021)
+vom 28.10.2020 (Fassung in Kraft getreten am 01.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 3 Abs. 4 des Bundesgesetzes vom 25. September 2020
@@ -81,7 +81,7 @@ Massnahmen für eine Dauer von höchstens einem Monat treffen. Die Kompetenz zur
 Art. 6
 Geltungsdauer
 1
-Diese Verordnung bleibt bis 31. März 2021 um Mitternacht in Kraft; Artikel
+Diese Verordnung bleibt bis 30. April 2021 um Mitternacht in Kraft; Artikel
 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
 2
 Sollte die gesundheitliche Lage dies erfordern, kann die Geltungsdauer verlängert werden.
@@ -100,12 +100,14 @@ Beschluss
 22.12.2020
 19.01.2021
 02.03.2021
+22.03.2021
 
 Berührtes Element
 Erlass
 Art. 6 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 3
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 
@@ -116,6 +118,7 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
 
 Inkrafttreten
 29.10.2020
@@ -124,6 +127,7 @@ Inkrafttreten
 22.12.2020
 19.01.2021
 01.03.2021
+01.04.2021
 
 Quelle (ASF seit 2002)
 2020_136
@@ -132,6 +136,7 @@ Quelle (ASF seit 2002)
 2020_189
 2021_006
 2021_028
+2021_039
 
 Inkrafttreten
 29.10.2020
@@ -140,6 +145,7 @@ Inkrafttreten
 14.12.2020
 19.01.2021
 01.03.2021
+01.04.2021
 
 Quelle (ASF seit 2002)
 2020_136
@@ -148,6 +154,7 @@ Quelle (ASF seit 2002)
 2020_182
 2021_006
 2021_028
+2021_039
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -157,11 +164,13 @@ Art. 5 Abs. 3
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -173,5 +182,6 @@ Beschluss
 14.12.2020
 19.01.2021
 02.03.2021
+22.03.2021
 
 3
