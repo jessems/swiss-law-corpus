@@ -4,8 +4,8 @@ sr: "852.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/666"
 title: "Verordnung vom 5. November 2014 über das Personen-, Akten- und Geschäftsverwaltungssystem der Konsularischen Direktion (SAS-EDA-Verordnung)"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/666/20150101/de/xml/fedlex-data-admin-ch-eli-cc-2014-666-20150101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/666/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2014-666-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über das Personen-, Akten- und <br>Geschäftsverwaltungssystem d
 
 (SAS-EDA-Verordnung)
 
-vom 5. November 2014 (Stand am 1. Januar 2015)
+vom 5. November 2014 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -108,8 +108,8 @@ Alle Dokumente zu elektronisch gespeicherten Geschäften können in SAS-EDA erfa
 Die Informatiksicherheit richtet sich nach:
 
 - a. der Verordnung vom 14. Juni 1993[^3] zum Bundesgesetz über den Datenschutz;
-- b. dem Abschnitt über die Informatiksicherheit in der Bundesinformatikverordnung vom 9. Dezember 2011[^4];
-- c. den Weisungen des Bundesrates vom 14. August 2013[^5] über die IKT-Sicherheit in der Bundesverwaltung.
+- b.[^4] der Cyberrisikenverordnung vom 27. Mai 2020[^5];
+- c.[^6] ...
 
 <sup>2</sup> Die KD erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -174,7 +174,8 @@ Anhang 2
 - 2. Fortlaufende vom Betriebssystem vergebene Nummern
 
 [^1]: SR 172.010
-[^2]: SR 852.1
+[^2]: [AS 1973 1976, 1995 1126, 2000 1915, 2008 3437, 2009 5685, 2011 725, 2014 3789. AS 2015 3857 Anhang Ziff. 1 Bst. b]
 [^3]: SR 235.11
-[^4]: SR 172.010.58
-[^5]: BBl 2013 6713
+[^4]: Fassung gemäss Anhang Ziff. 33 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^5]: SR 120.73
+[^6]: Aufgehoben durch Anhang Ziff. 33 der V vom 24. Febr. 2021, mit Wirkung seit 1. April 2021 (AS 2021 132).

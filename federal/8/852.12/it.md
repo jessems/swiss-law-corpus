@@ -4,8 +4,8 @@ sr: "852.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/666"
 title: "Ordinanza del 5 novembre 2014 sul sistema di gestione delle persone, dei dossier e delle pratiche della Direzione consolare (Ordinanza SAS-DFAE)"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/666/20150101/it/xml/fedlex-data-admin-ch-eli-cc-2014-666-20150101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/666/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2014-666-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sul sistema di gestione delle persone, dei dossier e <br>delle pra
 
 (Ordinanza SAS-DFAE)
 
-del 5 novembre 2014 (Stato 1° gennaio 2015)
+del 5 novembre 2014 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -108,8 +108,8 @@ Ogni documento relativo alle pratiche registrate elettronicamente può essere re
 La sicurezza informatica è retta:
 
 - a. dall’ordinanza del 14 giugno 1993[^3] relativa alla legge federale sulla protezione dei dati;
-- b. dalle disposizioni della sezione sulla sicurezza informatica fissate nell’ordinanza del 9 dicembre 2011[^4] sull’informatica nell’Amministrazione federale;
-- c. dalle istruzioni del Consiglio federale del 14 agosto 2013[^5] sulla sicurezza TIC nell’Amministrazione federale.
+- b.[^4] dall’ordinanza del 27 maggio 2020[^5] sui ciber-rischi;
+- c.[^6] ...
 
 <sup>2</sup> La DC emana un regolamento relativo al trattamento dei dati. Quest’ultimo disciplina i provvedimenti organizzativi e tecnici volti ad assicurare la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -174,7 +174,8 @@ Allegato 2
 - 2. Numeri progressivi generati dal sistema di gestione.
 
 [^1]: RS 2014 3895 RS 172.010
-[^2]: RS 852.1
+[^2]: [RU 1973 1976, 1995 1126 n. II 7, 2000 1915 all. n. 2, 2008 3437 n. II 48, 2009 5685 n. I 2, 2014 3789 n. I 5. RU 2015 3857 all. n. I lett. b]
 [^3]: RS 235.11
-[^4]: RS 172.010.58
-[^5]: FF 2013 5771
+[^4]: Nuovo testo giusta l’all. n. 33 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^5]: RS 120.73
+[^6]: Abrogata dall’all. n. 33 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
