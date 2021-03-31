@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2021-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210320/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210320-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (Etat le 20 mars 2021)
+du 25 septembre 2020 (Etat le 1<sup>er</sup> avril 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -351,7 +351,7 @@ Le Conseil fédéral prend les mesures suivantes dans le domaine des médias:
 
 ###### Art. 15 Mesures en cas de perte de gain
 
-<sup>1</sup> Le Conseil fédéral peut prévoir le versement d’allocations pour perte de gain aux personnes qui doivent interrompre ou limiter de manière significative leur activité lucrative à cause de mesures prises pour surmonter l’épidémie de COVID-19. Seules les personnes frappées par une perte de gain ou de salaire et qui, dans leur entreprise, ont subi une perte de chiffre d’affaires d’au moins 40 % par rapport au chiffre d’affaires moyen des années 2015 à 2019 sont considérées comme ayant dû limiter de manière significative leur activité lucrative.[^67]
+<sup>1</sup> Le Conseil fédéral peut prévoir le versement d’allocations pour perte de gain aux personnes qui doivent interrompre ou limiter de manière significative leur activité lucrative à cause de mesures prises pour surmonter l’épidémie de COVID-19. Seules les personnes frappées par une perte de gain ou de salaire et qui, dans leur entreprise, ont subi une perte de chiffre d’affaires d’au moins 30 % par rapport au chiffre d’affaires moyen des années 2015 à 2019 sont considérées comme ayant dû limiter de manière significative leur activité lucrative.[^67]
 
 <sup>2</sup> Ont également droit à l’allocation notamment les personnes qui exercent une activité lucrative indépendante au sens de l’art. 12 de la loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)[^68] et les personnes qui occupent une position assimilable à celle d’un employeur.
 
@@ -523,7 +523,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^64]: RS 783.0
 [^65]: Introduite par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
 [^66]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 20 mars au 31 déc. 2021 (RO 2021 153; FF 2021 285).
-[^67]: Nouvelle teneur de la phrase selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^67]: Nouvelle teneur de la phrase selon le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifesta-tions), en vigueur du 1er avr. 2021 au 30 juin 2021 (RO 2021 153; FF 2021 285).
 [^68]: RS 830.1
 [^69]: RS 837.0
 [^70]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2023 (RO 2020 5821; FF 2020 8505).
