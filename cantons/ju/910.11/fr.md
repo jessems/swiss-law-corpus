@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.11"
 title: "Décret sur le développement rural"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47022/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202103/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8838"
 format: "pdf"
 ---
@@ -378,7 +378,7 @@ incombent en vertu des articles 31, 31a et 31b en collaboration avec d'autres
 cantons ou d'autres instances.
 2 Le Département de l'Economie peut également confier tout ou partie de ces
 
-tâches aux préposés à l'agriculture ou à d'autres organismes de contrôle.
+tâches à des organismes de contrôle.17)
 b) Indemnisation
 
 Art. 32a15) Dans la mesure où ils ne sont pas rémunérés directement par les
@@ -390,23 +390,7 @@ calculé sur cette base.
 
 910.11
 
-Préposés à
-l'agriculture
-
-Art. 33 1 Les préposés à l'agriculture sont notamment chargés d'informer les
-autorités communales et les agriculteurs, de collecter les données
-nécessaires à l'application de la politique agricole fédérale et de procéder aux
-contrôles qui y sont liés.
-2 Les préposés à l'agriculture sont nommés par le Département de l'Economie
-
-pour la législature; au terme d'une période, ils peuvent être reconduits dans
-leurs fonctions.14)
-3 Les préposés à l'agriculture doivent être au bénéficie d'un certificat fédéral
-
-de capacité en agriculture et, en principe, d'une maîtrise fédérale
-d'agriculteur.
-4 …16)
-
+Art. 3318)
 Financement
 a) Exploitants
 
@@ -421,25 +405,13 @@ en fonction du coût effectif des contrôles et inspections réalisés.
 
 Ils peuvent, avec l'accord des exploitants, être directement déduits des
 contributions octroyées.
-b) Communes
-
-Art. 33b15) 1 Les communes participent à raison de 30 % aux frais inhérents à
-l'activité des préposés à l'agriculture pour les contrôles et l'information.
-2
-
-La répartition entre les communes a lieu sur la base de leurs surfaces
-agricoles utiles (SAU; article 14 de l'ordonnance fédérale du 7 décembre 1998
-sur la terminologie agricole (OTerm)5)) respectives.
+Art. 33b18)
 SECTION 9 : Dispositions particulières
 Collaborations
 extérieures
 
 Art. 34 L'Etat et ses services collaborent aux activités propres à favoriser le
 développement rural.
-
-8
-
-910.11
 
 Activités
 culturelles
@@ -453,17 +425,16 @@ Voies de droit
 Art. 36 Les décisions rendues en vertu du présent décret peuvent faire l'objet
 d'un recours conformément aux dispositions du Code de procédure
 administrative6). L'article 16, alinéa 2, demeure réservé.
-
-Régime
-transitoire
-
-Art. 37 L'entrée en fonction des préposés à l'agriculture interviendra le 1 er
-janvier 2005 au plus tard.
+Art. 3718)
 
 Abrogation
 
 Art. 38 Le décret du 30 novembre 1994 sur le développement rural est
 abrogé.
+
+8
+
+910.11
 
 Entrée en
 vigueur
@@ -477,28 +448,15 @@ Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
 
 1)
-2)
-3)
-4)
-5)
-6)
-7)
 
 RS 910.1
 RSJU 910.1
-RSJU 914.1
-RS 910.13
-RS 910.91
-RSJU 175.1
-1er septembre 2001
-
-9
-
-910.11
-
-8)
-
-Nouvelle teneur selon l'article 26, alinéa 2, de la loi du 19 mai 2004 sur la formation
+3) RSJU 914.1
+4) RS 910.13
+5) RS 910.91
+6) RSJU 175.1
+7) 1er septembre 2001
+8) Nouvelle teneur selon l'article 26, alinéa 2, de la loi du 19 mai 2004 sur la formation
 professionnelle en agriculture et en économie familiale (RSJU 915.11), en vigueur depuis
 le 1er août 2004
 9) Nouvelle teneur selon le ch. l du décret du 17 décembre 2004, en vigueur depuis le
@@ -508,7 +466,7 @@ le 1er août 2004
 2005
 12) Nouvelle teneur selon le ch. XXVI de la loi du 1 er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
-13) Introduit par le ch. I du décret du 21 novembre 2012, en vigueur depuis le 1 er janvier 2013
+13) Introduit par le ch. I du décret du 21 novembre 2012, en vigueur depuis le 1er janvier 2013
 14) Nouvelle teneur selon le ch. Il de la loi du 17 décembre 2014 portant modification des
 actes législatifs liés à des mesures d'économie dans le domaine de l'agriculture, en
 vigueur depuis le 1er janvier 2016
@@ -518,5 +476,16 @@ depuis le 1er janvier 2016
 16) Abrogé par le ch. Il de la loi du 17 décembre 2014 portant modification des actes législatifs
 liés à des mesures d'économie dans le domaine de l'agriculture, en vigueur depuis le
 1er janvier 2016
+2)
+
+9
+
+910.11
+
+17) Nouvelle
+
+teneur selon le ch. I du décret du 19 novembre 2020, en vigueur depuis le
+1er avril 2021
+18) Abrogé par le ch. I du décret du 19 novembre 2020, en vigueur depuis le 1er avril 2021
 
 10
