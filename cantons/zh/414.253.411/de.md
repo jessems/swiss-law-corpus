@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.411"
 title: "Studienordnung für die Bachelorstudiengänge Angewandte Sprachen, Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2019-10-01"
-source: "https://zh.odat.ch/cc/414.253.411-106.html"
+version: "2021-04-01"
+source: "https://zh.odat.ch/cc/414.253.411-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -36,15 +36,15 @@ Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Studienricht
 
 <sup>2</sup> Die Studiengänge Angewandte Sprachen und Kommunikation können in den folgenden Vertiefungen durchgeführt werden:
 
-- a. Angewandte Sprachen:
+- a. [^4] Angewandte Sprachen:
   - Mehrsprachige Kommunikation,
-  - Technikkommunikation,
+  - Fachkommunikation und Informationsdesign,
   - Multimodale Kommunikation,
 - b. Kommunikation:
   - Journalismus,
   - Organisationskommunikation.
 
-§§ 4 und 5.[^4]
+§§ 4 und 5.[^5]
 
 ###### § 6 Studienform
 
@@ -71,35 +71,29 @@ Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Studienricht
 
 <sup>3</sup> Die Einzelheiten werden im Anhang geregelt.
 
-###### § 9 Aufnahmeprüfung
+###### § 9[^6]
 
-<sup>1</sup> Nicht prüfungsfrei zum Bachelorstudium zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen.[^1]
+# C. Aufbau des Studiums[^4]
 
-<sup>2</sup> Die Einzelheiten werden im Anhang geregelt.
+###### § 10[^4] Gliederung
 
-# C. Assessmentstufe
+Die Studiengänge sind in eine Assessmentstufe und ein Hauptstudium gegliedert. Die Details zum Umfang der Assessmentstufe und des Hauptstudiums sind im Anhang zur Studienordnung geregelt.
 
-###### § 10 Umfang
-
-Die Assessmentstufe umfasst 60 Credits. Die Leistungen in der Assessmentstufe werden in einem Zeugnis ausgewiesen.
-
-###### § 11 Abschluss
+###### § 11[^4] Bestehen Assessmentstufe
 
 Die Assessmentstufe ist bestanden, wenn
 
-- a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen der Assessmentstufe bestanden sind,
-- b. 60 Credits erreicht sind.
+- a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen der Assessmentstufe bestanden sind,
+- b. die im Anhang vorgeschriebene Anzahl ECTS-Credits erreicht sind.
 
-# D. Hauptstudium
-
-###### § 12 Abschluss
+###### § 12[^4] Bestehen Hauptstudium
 
 Das Hauptstudium ist bestanden, wenn
 
-- a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen des Hauptstudiums bestanden sind,
-- b. 120 Credits erreicht sind.
+- a. die im Anhang vorgeschriebenen Module bzw. Modulgruppen des Hauptstudiums bestanden sind,
+- b. die im Anhang vorgeschriebene Anzahl ECTS-Credits erreicht sind.
 
-# E. Prüfungen und andere Leistungsnachweise
+# D.[^4] Prüfungen und andere Leistungsnachweise
 
 ###### § 13 Bachelorarbeit – a. Beginn
 
@@ -111,20 +105,19 @@ Das Hauptstudium ist bestanden, wenn
 
 <sup>1</sup> Bachelorarbeiten werden von einem oder einer Dozierenden abgenommen. Es können Expertinnen oder Experten beigezogen werden. Über den Beizug entscheidet die Studiengangleitung.
 
-<sup>2</sup> Als Expertinnen und Experten werden studiengangunabhängige Fachleute eingesetzt. Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
+<sup>2</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.[^4]
 
-###### § 15[^5] Wiederholung
+###### § 15[^7] Wiederholung
 
 Wer ein Modul nicht besteht, muss die Leistungsnachweise des Moduls nach Massgabe des Anhangs wiederholen.
 
-# F. Studienabschluss und Bachelordiplom
+# E.[^4] Studienabschluss und Bachelordiplom
 
 ###### § 16 Bestehensvoraussetzungen
 
 Das Bachelordiplom wird erteilt, wenn
 
-- a. die Assessmentstufe und das Hauptstudium bestanden sind und
-- b. mindestens 60 Credits im Hauptstudium im gewählten Studiengang des Departements Angewandte Linguistik der ZHAW erreicht wurden.
+- a. die Assessmentstufe und das Hauptstudium bestanden sind und b.[^4] 180 ECTS-Credits erreicht sind.
 
 ###### § 17 Abschlussnote
 
@@ -132,7 +125,7 @@ Das Bachelordiplom wird erteilt, wenn
 
 <sup>2</sup> Die Modulnoten werden nach Credits gewichtet.
 
-###### § 17a[^6] Überzählige Credits aus Wahlpflichtmodulen
+###### § 17a[^8] Überzählige Credits aus Wahlpflichtmodulen
 
 <sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 
@@ -143,15 +136,15 @@ Das Bachelordiplom wird erteilt, wenn
 
 <sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
 
-###### § 18[^7] Titel
+###### § 18[^9] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 - a. Bachelor of Arts ZFH in Angewandten Sprachen mit Vertiefung in [gewählte Vertiefungsrichtung],
 - b. Bachelor of Arts ZFH in Kommunikation mit Vertiefung in [gewählte Vertiefungsrichtung],
-- c. [^6] Bachelor of Arts ZFH in Sprachlicher Integration – Deutsch als Fremd- und Zweitsprache.
+- c. [^8] Bachelor of Arts ZFH in Sprachlicher Integration – Deutsch als Fremd- und Zweitsprache.
 
-# G. Schlussbestimmung
+# F.[^4] Schlussbestimmung
 
 ###### § 19 Genehmigung und Inkrafttreten
 
@@ -159,13 +152,13 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 <sup>2</sup> Sie ersetzt für die Bachelorstudiengänge Übersetzen und Kommunikation die Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006.
 
-# H. Übergangsbestimmungen
+# G.[^4] Übergangsbestimmungen
 
 ###### § 20 Allgemein
 
 Studierende, die ihr Bachelorstudium vor dem Herbstsemester 2009/2010 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-###### § 21[^8] Studierende in der Assessmentstufe
+###### § 21[^10] Studierende in der Assessmentstufe
 
 <sup>1</sup> Vollzeitstudierende, die im Studienjahr 2008/2009 die Assessmentstufe einmal nicht bestanden haben, wiederholen die Assessmentstufe nach der vorliegenden Studienordnung.
 
@@ -177,9 +170,19 @@ Studierende, die ihr Bachelorstudium vor dem Herbstsemester 2009/2010 aufgenomme
 
 <sup>1</sup> Studierende, die im Herbstsemester 2009/2010 das Hauptstudium beginnen oder bereits einen Teil des Hauptstudiums abgelegt haben, setzen das Studium nach der Studien- und Prüfungsordnung der Zürcher Hochschule Winterthur vom 8. Juni 2006 fort.
 
-<sup>2</sup> Vollzeitstudierende, die bis Ende Frühlingssemester 2012, und Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.[^8]
+<sup>2</sup> Vollzeitstudierende, die bis Ende Frühlingssemester 2012, und Teilzeitstudierende, die bis Ende Frühlingssemester 2015 das Studium nicht abgeschlossen haben, werden für das weitere Studium der vorliegenden Studienordnung unterstellt.[^10]
 
 <sup>3</sup> Die Studiengangleitung regelt die Anrechnung bereits erbrachter Leistungen.
+
+# H. Übergangsbestimmungen zur Änderung vom 24. September 2020[^11]
+
+###### § 23[^11] Studiengang Angewandte Sprachen
+
+Studierende, die vor dem Herbstsemester 2021/2022 mit dem Hauptstudium begonnen haben, schliessen mit den Vertiefungstiteln gemäss der vor der Änderung vom 24. September 2020 geltenden Regelung ab. Im Übrigen unterstehen sie der Studienordnung gemäss der nach der Änderung vom 24. September 2020 geltenden Regelung.
+
+###### § 24[^11] Studiengänge Kommunikation und Sprachliche Integration
+
+Studierende, die ihr Studium vor dem Herbstsemester 2021/ 2022 begonnen haben, werden der Studienordnung gemäss der nach der Änderung vom 24. September 2020 geltenden Regelung unterstellt.
 
 # Anhang[^1] zur Studienordnung für die Bachelorstudiengänge Angewandte Sprachen, Kommunikation und Sprachliche Integration – Deutsch als Fremd- und Zweitsprache an der Zürcher Hochschule für Angewandte Wissenschaften
 
@@ -202,9 +205,12 @@ www.zhaw.ch ) eingesehen werden.
 [^1]: Fassung gemäss B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
 [^2]: OS 64, 413. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^3]: LS 414.252.3.
-[^4]: Aufgehoben durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
-[^5]: Fassung gemäss B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
-[^6]: Eingefügt durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
-[^7]: Fassung gemäss B vom 30. Oktober 2014 (OS 70, 13; ABl 2014-12-19). In Kraft seit 1. April 2015.
-[^8]: Fassung gemäss B vom 26. August 2010 (OS 65, 699; ABl 2010, 2118). In Kraft seit 1. Januar 2011.
-[^9]: Eingefügt durch B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^4]: Fassung gemäss B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In Kraft seit 1. April 2021.
+[^5]: Aufgehoben durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
+[^6]: Aufgehoben durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In Kraft seit 1. April 2021.
+[^7]: Fassung gemäss B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
+[^8]: Eingefügt durch B vom 9. Mai 2019 (OS 74, 496; ABl 2019-07-26). In Kraft seit 1. Oktober 2019.
+[^9]: Fassung gemäss B vom 30. Oktober 2014 (OS 70, 13; ABl 2014-12-19). In Kraft seit 1. April 2015.
+[^10]: Fassung gemäss B vom 26. August 2010 (OS 65, 699; ABl 2010, 2118). In Kraft seit 1. Januar 2011.
+[^11]: Eingefügt durch B vom 24. September 2020 (OS 76, 7; ABl 2020-11-20). In Kraft seit 1. April 2021.
+[^12]: Eingefügt durch B vom 20. März 2014 (OS 69, 285; ABl 2014-04-25). In Kraft seit 1. August 2014.
