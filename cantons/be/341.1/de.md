@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Justizvollzug"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/119382/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/208203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Gesetz
 über den Justizvollzug (Justizvollzugsgesetz, JVG)
-vom 23.01.2018 (Stand 01.12.2018)
+vom 23.01.2018 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 123 Absatz 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV) 1), gestützt auf Artikel 91 Absatz 3, Artikel 372 Absatz 1, Artikel 376, Artikel 377, Artikel 379 und Artikel 380
+in Ausführung von Artikel 123 Absatz 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV)1), gestützt auf Artikel 91 Absatz 3, Artikel 372 Absatz 1, Artikel 376, Artikel 377, Artikel 379 und Artikel 380
 Absatz 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937
 (StGB)2) sowie Artikel 235 Absatz 5 und Artikel 439 Absatz 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung,
 StPO)3),
@@ -71,13 +71,13 @@ h
 2
 
 freiheitsentziehende strafrechtliche Schutzmassnahmen und Freiheitsentzüge an Jugendlichen nach dem Bundesgesetz vom 20. Juni 2003 über
-das Jugendstrafrecht (Jugendstrafgesetz, JStG) 1),
+das Jugendstrafrecht (Jugendstrafgesetz, JStG) 3),
 Auslieferungshaft,
 vorläufige Festnahme nach der StPO und dem MStP,
-polizeilicher Gewahrsam und Sicherheitsgewahrsam nach dem Polizeigesetz vom ■■■ (PolG)2),
+polizeilicher Gewahrsam und Sicherheitsgewahrsam nach dem Polizeigesetz vom 10. Februar 2019 (PolG)4),
 freiheitsentziehende Zwangsmassnahmen des Ausländerrechts,
 ausserdienstlicher Arrest nach dem MStG,
-fürsorgerische Unterbringungen nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 (ZGB)3).
+fürsorgerische Unterbringungen nach dem Schweizerischen Zivilgesetzbuch vom 10. Dezember 1907 (ZGB)5).
 
 Art. 2
 Geltungsbereich
@@ -99,15 +99,15 @@ Massgebendes Recht
 1
 Das Bundesrecht, besondere Bestimmungen des kantonalen Rechts sowie
 das Konkordat der Kantone der Nordwest- und Innerschweiz vom 5. Mai 2006
-über den Vollzug von Strafen und Massnahmen4) bleiben vorbehalten.
+über den Vollzug von Strafen und Massnahmen6) bleiben vorbehalten.
 2
 
 Weitere Erlasse der Konferenz des Strafvollzugskonkordats der Nordwestund Innerschweiz sowie die Beschlüsse und Empfehlungen von Organen internationaler Organisationen werden zur Auslegung herangezogen.
 
-1)
-2)
 3)
 4)
+5)
+6)
 
 SR 311.1
 BSG 551.1
@@ -136,10 +136,10 @@ den Abschluss von Vollzugsvereinbarungen mit einzelnen Kantonen der
 anderen Strafvollzugskonkordate.
 
 Art. 5
-Polizei- und Militärdirektion
+Sicherheitsdirektion *
 1
-Die Polizei- und Militärdirektion ist verantwortlich für den Justizvollzug im
-Kanton Bern.
+Die Sicherheitsdirektion ist verantwortlich für den Justizvollzug im Kanton
+Bern. *
 2
 
 a
@@ -153,9 +153,9 @@ die Bereitstellung von Vollzugseinrichtungen und von gesonderten Abteilungen fü
 Eingewiesenen.
 
 Art. 6
-Zuständige Stelle der Polizei- und Militärdirektion
+Zuständige Stelle der Sicherheitsdirektion *
 1
-Die zuständige Stelle der Polizei- und Militärdirektion
+Die zuständige Stelle der Sicherheitsdirektion *
 a
 
 b
@@ -199,9 +199,9 @@ führt das Straf- und Massnahmenvollzugsregister.
 Art. 7
 Strafbehörden
 1
-Die Strafbehörden üben die ihnen nach der StPO, der JStPO, dem MStP, dem
-EG ZSJ und dem Gesetz vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) 1) zustehenden Befugnisse
-im Bereich des Justizvollzugs aus.
+Die Strafbehörden üben die ihnen nach der StPO, der JStPO, dem MStP,
+dem EG ZSJ und dem Gesetz vom 11. Juni 2009 über die Organisation der
+Gerichtsbehörden und der Staatsanwaltschaft (GSOG) 2) zustehenden Befugnisse im Bereich des Justizvollzugs aus.
 
 2.2 Vollzugseinrichtungen
 Art. 8
@@ -226,7 +226,7 @@ Die Gefängnisse dienen dem Vollzug von
 a
 b
 
-1)
+2)
 
 Untersuchungs- und Sicherheitshaft an Erwachsenen und Jugendlichen,
 kurzen Freiheitsstrafen bis zu 30 Tagen an Erwachsenen und Jugendlichen,
@@ -346,7 +346,7 @@ wenn überwiegende Interessen der Betroffenen vorliegen und keine besonderen Bes
 Art. 14
 Private Einrichtungen
 1
-Die Polizei- und Militärdirektion kann im Rahmen des Bundesrechts bei Bedarf privaten Einrichtungen mit einer Betriebsbewilligung nach der Sozialhilfegesetzgebung die Bewilligung erteilen, Freiheitsstrafen und freiheitsentziehende strafrechtliche Massnahmen an Erwachsenen zu vollziehen.
+Die Sicherheitsdirektion kann im Rahmen des Bundesrechts bei Bedarf privaten Einrichtungen mit einer Betriebsbewilligung nach der Sozialhilfegesetzgebung die Bewilligung erteilen, Freiheitsstrafen und freiheitsentziehende strafrechtliche Massnahmen an Erwachsenen zu vollziehen. *
 2
 
 Ausnahmsweise kann sie einer privaten Einrichtung eigenständig eine
@@ -375,13 +375,15 @@ physischen Zwang gemäss den Artikeln 36 und 37 anwenden und
 Disziplinarsanktionen gemäss Artikel 42 anordnen mit Ausnahme des Entzugs oder der Beschränkung von Aussenkontakten gemäss Artikel 42 Absatz 1 Buchstabe b Ziffer 2 und des Arrests gemäss Artikel 42 Absatz 1
 Buchstabe d.
 5
-Die Polizei- und Militärdirektion legt in der Bewilligung die Befugnisse der privaten Einrichtungen fest und bestimmt insbesondere die in der jeweiligen privaten Einrichtung zulässigen Sicherheitsmassnahmen, Zwangsanwendungen
-und Disziplinarsanktionen.
+Die Sicherheitsdirektion legt in der Bewilligung die Befugnisse der privaten
+Einrichtungen fest und bestimmt insbesondere die in der jeweiligen privaten
+Einrichtung zulässigen Sicherheitsmassnahmen, Zwangsanwendungen und
+Disziplinarsanktionen. *
 Art. 15
 Private Personen
 1
-Die zuständige Stelle der Polizei- und Militärdirektion kann für die Erfüllung
-einzelner Aufgaben private Personen beiziehen, insbesondere in den Bereichen Gesundheit, Betreuung, Sicherheit und Transport.
+Die zuständige Stelle der Sicherheitsdirektion kann für die Erfüllung einzelner
+Aufgaben private Personen beiziehen, insbesondere in den Bereichen Gesundheit, Betreuung, Sicherheit und Transport. *
 2
 
 Die privaten Personen müssen über die erforderlichen Fachkompetenzen verfügen.
@@ -398,8 +400,10 @@ Artikeln 36 und 37 anwenden, wenn die Sicherheit und Ordnung nicht anders
 gewährleistet werden können.
 4
 
-Die zuständige Stelle der Polizei- und Militärdirektion legt in einem Leistungsvertrag die Befugnisse der privaten Personen fest und bestimmt insbesondere
-die im Einzelfall zulässigen Zwangsanwendungen durch private Personen gemäss Absatz 3.
+Die zuständige Stelle der Sicherheitsdirektion legt in einem Leistungsvertrag
+die Befugnisse der privaten Personen fest und bestimmt insbesondere die im
+Einzelfall zulässigen Zwangsanwendungen durch private Personen gemäss
+Absatz 3. *
 Art. 16
 Gemeinsame Bestimmungen
 1
@@ -620,11 +624,9 @@ c
 12
 
 d
-e
-
 zur Überwachung von Ersatzmassnahmen nach der StPO,
-zur Überwachung von Weisungen und Auflagen der zuständigen Stelle
-der Polizei- und Militärdirektion.
+e * zur Überwachung von Weisungen und Auflagen der zuständigen Stelle
+der Sicherheitsdirektion.
 3
 Der Regierungsrat regelt die Bearbeitung von Personendaten, insbesondere
 die Auswertung und die Vernichtung, durch Verordnung.
@@ -661,7 +663,8 @@ die Sozialdienste der Gemeinden,
 die Steuerbehörden,
 die Betreibungs- und Konkursämter.
 3
-Die zuständige Stelle der Polizei- und Militärdirektion kann folgenden Behörden Personendaten von Eingewiesenen, einschliesslich besonders schützenswerter Personendaten, im elektronischen Abrufverfahren zugänglich machen:
+Die zuständige Stelle der Sicherheitsdirektion kann folgenden Behörden Personendaten von Eingewiesenen, einschliesslich besonders schützenswerter
+Personendaten, im elektronischen Abrufverfahren zugänglich machen: *
 a
 
 b
@@ -683,8 +686,8 @@ SR 150.2
 
 Im Hinblick auf die Erfüllung von Aufgaben im Sinne des PolG, insbesondere
 um konkrete Gefahren für die öffentliche Sicherheit und Ordnung abzuwehren,
-eingetretene Störungen zu beseitigen und die Begehung von unmittelbar bevorstehenden oder die Fortsetzung von bereits begonnenen Straftaten zu verhindern, ist die zuständige Stelle der Polizei- und Militärdirektion vorbehältlich
-besonderer Geheimhaltungspflichten ermächtigt, der Kantonspolizei Personendaten von Eingewiesenen, einschliesslich besonders schützenswerter Personendaten, zu melden, soweit dies erforderlich ist.
+eingetretene Störungen zu beseitigen und die Begehung von unmittelbar bevorstehenden oder die Fortsetzung von bereits begonnenen Straftaten zu verhindern, ist die zuständige Stelle der Sicherheitsdirektion vorbehältlich besonderer Geheimhaltungspflichten ermächtigt, der Kantonspolizei Personendaten
+von Eingewiesenen, einschliesslich besonders schützenswerter Personendaten, zu melden, soweit dies erforderlich ist. *
 Art. 25
 Datenaustausch mit Fachpersonen und beigezogenen Privaten
 1
@@ -698,16 +701,13 @@ Erkenntnisse, Diagnosen und Prognosen mit, soweit dies die besonderen Geheimhalt
 3
 
 Fachpersonen und beigezogene Private, die mit dem Vollzug einer strafrechtlichen Massnahme an Erwachsenen betraut sind oder die eine von der
-Vollzugsbehörde angeordnete Therapie durchführen, haben der Vollzugsbehörde, der Leitung der Vollzugseinrichtung und den Strafbehörden die Informationen mitzuteilen, die zur Beurteilung der Sozialisierungsbemühungen, der Entlassungsvorbereitungen sowie der Gefährdung der öffentlichen Sicherheit
-durch die eingewiesene Person relevant sind, ohne dass sie von den besonderen Geheimhaltungspflichten entbunden werden müssen.
+Vollzugsbehörde angeordnete Therapie durchführen, haben der Vollzugsbehörde, der Leitung der Vollzugseinrichtung und den Strafbehörden die Informationen mitzuteilen, die zur Beurteilung der Sozialisierungsbemühungen,
+der Entlassungsvorbereitungen sowie der Gefährdung der öffentlichen Sicherheit durch die eingewiesene Person relevant sind, ohne dass sie von den besonderen Geheimhaltungspflichten entbunden werden müssen.
 Art. 26
 Datenbekanntgabe an Dritte
 1
-Die Mitarbeiterinnen und Mitarbeiter der zuständigen Stelle der Polizei- und
-Militärdirektion sowie Fachpersonen und beigezogene Private können Dritten
-Personendaten, einschliesslich besonders schützenswerter Personendaten,
-bekanntgeben, wenn dies zur Erfüllung ihrer gesetzlichen oder vertraglichen
-Aufgaben erforderlich ist und soweit dies das Berufsgeheimnis zulässt.
+Die Mitarbeiterinnen und Mitarbeiter der zuständigen Stelle der Sicherheitsdirektion sowie Fachpersonen und beigezogene Private können Dritten Personendaten, einschliesslich besonders schützenswerter Personendaten, bekanntgeben, wenn dies zur Erfüllung ihrer gesetzlichen oder vertraglichen Aufgaben
+erforderlich ist und soweit dies das Berufsgeheimnis zulässt. *
 2
 
 Das Informationsrecht der Opfer, ihrer Angehörigen oder Dritter nach dem
@@ -720,10 +720,7 @@ StGB bleibt vorbehalten.
 Art. 27
 Meldepflicht
 1
-Die Mitarbeiterinnen und Mitarbeiter der zuständigen Stelle der Polizei- und
-Militärdirektion sowie Fachpersonen und beigezogene Private haben die
-Pflicht, wichtige Tatsachen, die ihnen im Rahmen ihrer beruflichen Tätigkeit zur
-Kenntnis gelangen, der jeweils zuständigen Leitung zu melden.
+Die Mitarbeiterinnen und Mitarbeiter der zuständigen Stelle der Sicherheitsdirektion sowie Fachpersonen und beigezogene Private haben die Pflicht, wichtige Tatsachen, die ihnen im Rahmen ihrer beruflichen Tätigkeit zur Kenntnis gelangen, der jeweils zuständigen Leitung zu melden. *
 2
 
 a
@@ -803,14 +800,13 @@ und insbesondere in nicht einsehbaren Körperöffnungen unerlaubte Gegenstände 
 Arzt vornehmen lassen.
 3
 
-Sie kann bei Verdacht auf Betäubungsmittel- oder Alkoholmissbrauch Urinproben, Atemluftkontrollen, Blutproben, Haaranalysen und ähnliche Kontrollen vornehmen lassen.
+Sie kann bei Verdacht auf Betäubungsmittel- oder Alkoholmissbrauch Urinproben, Atemluftkontrollen, Blutproben, Haaranalysen und ähnliche Kontrollen
+vornehmen lassen.
 Art. 32
 Visuelle Überwachung und Aufzeichnung
 1
 Die Vollzugseinrichtungen und Transportfahrzeuge der zuständigen Stelle der
-Polizei- und Militärdirektion können mit technischen Geräten zur visuellen
-Überwachung und Aufzeichnung ausgerüstet werden. Die technischen Geräte
-dienen
+Sicherheitsdirektion können mit technischen Geräten zur visuellen Überwachung und Aufzeichnung ausgerüstet werden. Die technischen Geräte dienen *
 a
 
 der Gewährleistung der Sicherheit und Ordnung in den Vollzugseinrichtungen und in den Transportfahrzeugen,
@@ -971,26 +967,24 @@ Die Vollzugsbehörde kann gegenüber Eingewiesenen, an denen eine richterlich an
 StGB zu vollziehen ist, eine Zwangsmedikation verfügen, wenn diese zur erfolgreichen Durchführung der Massnahme unter forensisch-psychiatrischen
 Gesichtspunkten unumgänglich erscheint.
 2
+3
 
 Die Massnahme wird durch medizinisches Fachpersonal durchgeführt.
 
-3
-
 Die Vollzugsbehörde und das medizinische Fachpersonal orientieren sich an
 den Bestimmungen des ZGB, soweit dies sachgerecht erscheint.
+
+19
+
+341.1
 
 6.4 Disziplinarwesen
 Art. 41
 Disziplinartatbestände
 1
-Eingewiesene, die in schuldhafter Weise gegen dieses Gesetz, dessen Ausführungsbestimmungen, die Hausordnungen der Vollzugseinrichtungen, andere
-Vollzugsvorschriften, den Vollzugsplan sowie Anordnungen der Leitung oder
+Eingewiesene, die in schuldhafter Weise gegen dieses Gesetz, dessen Ausführungsbestimmungen, die Hausordnungen der Vollzugseinrichtungen, andere Vollzugsvorschriften, den Vollzugsplan sowie Anordnungen der Leitung oder
 des Personals der Vollzugseinrichtung verstossen, können sanktioniert werden.
-
-19
 2
-
-341.1
 
 Als Disziplinartatbestände gelten insbesondere
 
@@ -1015,7 +1009,9 @@ Handel mit verbotenen Gegenständen wie Waffen und waffenähnlichen
 Gegenständen oder von Schriftstücken und Bargeld unter Umgehung der
 Kontrolle,
 i
-Ein- und Ausfuhr, Beschaffung, Herstellung, Besitz, Konsum von und Handel mit Alkohol und Betäubungsmitteln oder ähnlich wirkenden Stoffen sowie der Missbrauch von Arzneimitteln,
+Ein- und Ausfuhr, Beschaffung, Herstellung, Besitz, Konsum von und
+Handel mit Alkohol und Betäubungsmitteln oder ähnlich wirkenden Stoffen
+sowie der Missbrauch von Arzneimitteln,
 k
 die missbräuchliche Verwendung von Geräten zur elektronischen Kommunikation, von Geräten der Unterhaltungselektronik, von elektronischer
 Hard- und Software und von elektronischen Speichermedien,
@@ -1033,9 +1029,15 @@ Disziplinarsanktionen
 1
 Die Disziplinarsanktionen sind
 a
-b
 
 der schriftliche Verweis,
+
+341.1
+
+20
+
+b
+
 bei Vorliegen eines Sachzusammenhangs zum Disziplinartatbestand der
 zeitweise Entzug oder die Beschränkung von
 1. Freizeitbeschäftigungen bis zu zwei Monaten,
@@ -1043,15 +1045,9 @@ zeitweise Entzug oder die Beschränkung von
 Seelsorgern vorbehalten bleibt,
 3. Ausgängen und Urlauben bis zu sechs Monaten oder
 4. der Verwendung von Geldmitteln bis zu zwei Monaten,
-
-341.1
-
-20
-
 c
-d
-
 die Busse bis zu 200 Franken,
+d
 der Arrest in der eigenen, in einer leer stehenden Zelle oder in einer dafür
 eingerichteten Sicherheitszelle für höchstens 14 Tage.
 2
@@ -1090,6 +1086,11 @@ Gegenstände und Vermögenswerte, die durch ein Disziplinarvergehen erlangt
 worden sind, an oder mit denen ein Disziplinarvergehen begangen worden ist
 oder die zur Begehung eines Disziplinarvergehens bestimmt waren, werden
 eingezogen.
+
+21
+
+341.1
+
 2
 
 Sie können zugunsten des Kantons verwertet, unbrauchbar gemacht oder
@@ -1099,11 +1100,6 @@ Verjährung
 1
 Die Verfolgung eines Disziplinarvergehens verjährt drei Monate nach seiner
 Begehung.
-
-21
-
-341.1
-
 2
 
 Die Verjährung ruht, solange sich die eingewiesene Person ausserhalb der
@@ -1119,7 +1115,9 @@ Rechtskraft der Verfügung.
 Art. 47
 Zuständigkeiten
 1
-Die zuständige Stelle der Polizei- und Militärdirektion verfügt Disziplinarsanktionen bei Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer Vollzugseinrichtung richten.
+Die zuständige Stelle der Sicherheitsdirektion verfügt Disziplinarsanktionen
+bei Widerhandlungen, die sich gegen die Direktorin oder den Direktor einer
+Vollzugseinrichtung richten. *
 2
 
 In allen anderen Fällen verfügt die Leitung der Vollzugseinrichtung.
@@ -1128,7 +1126,7 @@ In allen anderen Fällen verfügt die Leitung der Vollzugseinrichtung.
 Art. 48
 Verfügung
 1
-Die zuständige Stelle der Polizei- und Militärdirektion kann mündlich verfügen.
+Die zuständige Stelle der Sicherheitsdirektion kann mündlich verfügen. *
 2
 
 Die Eingewiesenen können eine schriftliche Verfügung verlangen.
@@ -1146,16 +1144,21 @@ Einweisungs- und Verlegungsverfügungen der Vollzugsbehörde.
 Art. 49
 Beschwerde
 1
-Gegen Verfügungen der zuständigen Stelle der Polizei- und Militärdirektion
-können die Eingewiesenen Beschwerde bei der Polizei- und Militärdirektion
-führen
+Gegen Verfügungen der zuständigen Stelle der Sicherheitsdirektion können
+die Eingewiesenen Beschwerde bei der Sicherheitsdirektion führen *
 a
+b
 
 in persönlichen vollzugsrechtlichen Angelegenheiten und bei besonderen
 Sicherheitsmassnahmen innert 30 Tagen seit Eröffnung,
-b
 bei Disziplinarsanktionen innert drei Tagen seit Eröffnung.
+
+341.1
+
+22
+
 2
+
 Die Beschwerdefrist ist gewahrt, wenn die Beschwerde rechtzeitig der
 Schweizerischen Post oder dem Personal der Vollzugseinrichtung übergeben
 wird. Das Personal bestätigt die Übergabe schriftlich.
@@ -1164,11 +1167,6 @@ Aufschiebende Wirkung
 1
 Die Beschwerde hat aufschiebende Wirkung, sofern die verfügende oder die
 instruierende Behörde aus wichtigen Gründen nichts Gegenteiliges anordnet.
-
-341.1
-
-22
-
 2
 
 Die Beschwerde gegen folgende Verfügungen hat keine aufschiebende Wirkung, es sei denn, die verfügende oder die instruierende Behörde erteilt diese
@@ -1185,14 +1183,15 @@ Art. 51
 Einigungsverfahren
 1
 Beschwerden gegen Verfügungen der Leitung der Vollzugseinrichtung sind
-bei der zuständigen Stelle der Polizei- und Militärdirektion einzureichen.
+bei der zuständigen Stelle der Sicherheitsdirektion einzureichen. *
 2
 
-Die zuständige Stelle der Polizei- und Militärdirektion versucht nach Durchführung eines einfachen Schriftenwechsels, eine gütliche Einigung herbeizuführen.
+Die zuständige Stelle der Sicherheitsdirektion versucht nach Durchführung eines einfachen Schriftenwechsels, eine gütliche Einigung herbeizuführen. *
 3
 
 Gelingt die gütliche Einigung nicht innerhalb von 30 Tagen seit Eingang der
-Beschwerde, leitet die zuständige Stelle der Polizei- und Militärdirektion die Akten zur weiteren Behandlung und zum Entscheid an die Polizei- und Militärdirektion weiter.
+Beschwerde, leitet die zuständige Stelle der Sicherheitsdirektion die Akten zur
+weiteren Behandlung und zum Entscheid an die Sicherheitsdirektion weiter. *
 4
 
 Das Einigungsverfahren findet nicht statt, wenn sich die Beschwerden ganz
@@ -1201,8 +1200,8 @@ Wirkung richten.
 Art. 52
 Beschwerde an das Obergericht
 1
-Gegen Verfügungen und Beschwerdeentscheide der Polizei- und Militärdirektion im Bereich des Justizvollzugs kann innert 30 Tagen seit der Eröffnung beim
-Obergericht Beschwerde geführt werden.
+Gegen Verfügungen und Beschwerdeentscheide der Sicherheitsdirektion im
+Bereich des Justizvollzugs kann innert 30 Tagen seit der Eröffnung beim Obergericht Beschwerde geführt werden. *
 2
 
 Betrifft eine Beschwerde den drohenden Vollzug einer verjährten Freiheitsstrafe oder strafrechtlichen Massnahme, kann die betroffene Person innert 30
@@ -1249,8 +1248,7 @@ im direkten Zusammenhang mit dem Vollzug durchzuführende Aktivitäten
 im Rahmen der Vollzugsplanung.
 3
 Die Vollzugseinrichtungen erheben ein nach Aufwand abgestuftes und durch
-die Polizei- und Militärdirektion festgelegtes Kostgeld, das der Deckung der
-Vollzugskosten dient.
+die Sicherheitsdirektion festgelegtes Kostgeld, das der Deckung der Vollzugskosten dient. *
 Art. 55
 Persönliche Auslagen
 1
@@ -1320,7 +1318,7 @@ Art. 57
 Lastenausgleich Sozialhilfe
 1
 Wenn die eingewiesene Person ihren Wohnsitz im Kanton Bern hat, finanziert
-der Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugs kosten folgender Formen des Freiheitsentzugs vor und führt diese dem Lastenausgleich Sozialhilfe zu:
+der Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugskosten folgender Formen des Freiheitsentzugs vor und führt diese dem Lastenausgleich Sozialhilfe zu:
 a
 
 stationäre strafrechtliche Massnahmen an Erwachsenen, wenn durch das
@@ -1352,7 +1350,7 @@ sind.
 Art. 58
 1
 Wenn die eingewiesene Person keinen Wohnsitz im Kanton Bern hat, trägt
-der Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugs kosten bei
+der Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugskosten bei
 a
 b
 c
@@ -1503,10 +1501,10 @@ BSG 152.01
 
 28
 
-Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 1),
+Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 3),
 Gesetz vom 16. Juni 2011 über freiheitsbeschränkende Massnahmen im
-Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG)2),
-Gesundheitsgesetz vom 2. Dezember 1984 (GesG)3).
+Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG)4),
+Gesundheitsgesetz vom 2. Dezember 1984 (GesG)5).
 
 Art. 67
 Aufhebung eines Erlasses
@@ -1534,9 +1532,9 @@ Der Staatsschreiber: Auer
 RRB Nr. 739 vom 27. Juni 2018:
 Inkraftsetzung auf den 1. Dezember 2018
 
-1)
-2)
 3)
+4)
+5)
 
 BSG 271.1
 BSG 341.13
@@ -1549,18 +1547,128 @@ BSG 811.01
 Änderungstabelle - nach Beschluss
 Beschluss
 23.01.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Art. 5
+Art. 5 Abs. 1
+Art. 6
+Art. 6 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 5
+Art. 15 Abs. 1
+Art. 15 Abs. 4
+Art. 23 Abs. 2, e
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 26 Abs. 1
+Art. 27 Abs. 1
+Art. 32 Abs. 1
+Art. 47 Abs. 1
+Art. 48 Abs. 1
+Art. 49 Abs. 1
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 51 Abs. 3
+Art. 52 Abs. 1
+Art. 54 Abs. 3
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-074
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 341.1
 
@@ -1569,15 +1677,125 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 5
+Art. 5 Abs. 1
+Art. 6
+Art. 6 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 5
+Art. 15 Abs. 1
+Art. 15 Abs. 4
+Art. 23 Abs. 2, e
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 26 Abs. 1
+Art. 27 Abs. 1
+Art. 32 Abs. 1
+Art. 47 Abs. 1
+Art. 48 Abs. 1
+Art. 49 Abs. 1
+Art. 51 Abs. 1
+Art. 51 Abs. 2
+Art. 51 Abs. 3
+Art. 52 Abs. 1
+Art. 54 Abs. 3
 
 Beschluss
 23.01.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-074
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
