@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/100532/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 922.111
 
 Jagdverordnung (JaV)
-vom 26.02.2003 (Stand 01.07.2018)
+vom 26.02.2003 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Absatz 4 und Artikel 34 des Gesetzes vom 25. März 2002
@@ -29,7 +29,7 @@ Wildräume
 Die Jagdplanung erfolgt in Wildräumen.
 2
 
-Wildräume sind Perimeter, die auf Grund von wildbiologischen Gesichtspunkten sowie geografischen Gegebenheiten für die grossräumige Wildbewirtschaftung ausgeschieden worden sind.
+Wildräume sind Perimeter, die auf Grund von wildbiologischen Gesichtspunkten sowie geografischen Gegebenheiten für die grossräumige Wildbewirtschaftung ausgeschieden worden sind. *
 Art. 2
 Von der Jagdplanung erfasste Wildarten
 1
@@ -87,8 +87,8 @@ Wo dies der Fall ist, führt das Jagdinspektorat die Jagdplanung unter Mitwirkun
 3
 
 Gestützt auf die Ziele und Massnahmen der Jagdplanung und nach Anhörung
-der Kommission für Jagd und Wildtierschutz (KJW) legt die Volkswirtschaftsdirektion die jährlichen Jagdkontingente fest. Sie kann aus wichtigen Gründen
-die Jagd ganz oder teilweise verbieten.
+der Kommission für Jagd und Wildtierschutz (KJW) legt die Wirtschafts-, Energie- und Umweltdirektion die jährlichen Jagdkontingente fest. Sie kann aus
+wichtigen Gründen die Jagd ganz oder teilweise verbieten. *
 4
 
 Das Jagdinspektorat ergreift weitere, für das Erreichen der Ziele der Jagdplanung nötige Massnahmen im eigenen Zuständigkeitsbereich oder zeigt sie den
@@ -180,8 +180,9 @@ Jagdbare Tierarten, Jagdzeiten und Schontage
 Anhang 1 zu dieser Verordnung legt für jede Patentart die jagdbaren Tierarten, die Jagdzeiten und die Schontage fest.
 2
 
-Die Volkswirtschaftsdirektion kann jeweils für eine Jagdsaison und für einzelne, untragbar hohe Bestände aufweisende Wildräume die Wildschweinjagd bis
-Ende Februar verlängern, wenn die KJW dies gestützt auf die Ziele und Massnahmen der Jagdplanung beantragt.
+Die Wirtschafts-, Energie- und Umweltdirektion kann jeweils für eine Jagdsaison und für einzelne, untragbar hohe Bestände aufweisende Wildräume die
+Wildschweinjagd bis Ende Februar verlängern, wenn die KJW dies gestützt auf
+die Ziele und Massnahmen der Jagdplanung beantragt. *
 3
 
 Sie kann jeweils für eine Jagdsaison in Gebieten mit untragbarer Wildschadensituation die Ansitzjagd auf Rehwild an Donnerstagen erlauben. *
@@ -196,10 +197,10 @@ in die Abschusskontrolle eintragen und die in Anhang 2 festgelegte Gebühr entri
 3
 
 Gestützt auf die Ziele und Massnahmen der Jagdplanung und nach Anhörung
-der KJW kann die Volkswirtschaftsdirektion jeweils für eine Jagdsaison und für
-einzelne, untragbar hohe Bestände aufweisende Wildräume die Erlegung Milch
-tragender Rothirschkühe gestatten, aber nur mit der Auflage, dass das Muttertier zusammen mit dem Kalb erlegt und beide Tiere gleichzeitig zur Kontrolle
-vorgewiesen werden. *
+der KJW kann die Wirtschafts-, Energie- und Umweltdirektion jeweils für eine
+Jagdsaison und für einzelne, untragbar hohe Bestände aufweisende Wildräume die Erlegung Milch tragender Rothirschkühe gestatten, aber nur mit der
+Auflage, dass das Muttertier zusammen mit dem Kalb erlegt und beide Tiere
+gleichzeitig zur Kontrolle vorgewiesen werden. *
 Art. 12
 Verstösse gegen die Weidgerechtigkeit
 1
@@ -248,18 +249,17 @@ Wildschweine bei genügender Sicht bis zwei Stunden nach Sonnenuntergang
 gestattet. *
 3
 
-Vorbehalten bleibt der Nachtansitz. 1)
+Vorbehalten bleibt der Nachtansitz.1)
 
 Art. 15
 Örtliche Beschränkungen
 1
 Die Jagd ist verboten
-a
+a*
 
 in den in der Verordnung vom 26. Februar 2003 über den Wildtierschutz
-(WTSchV)2)besonders bezeichneten Wildschutz- oder Naturschutzgebieten mit Jagdverboten,
-b
-in den von der Volkswirtschaftsdirektion gestützt auf Artikel 36 bezeichneten Gebieten und den Zugangsbereichen von Bauwerken für die Wildquerung,
+(WTSchV)2) besonders bezeichneten Wildschutz- oder Naturschutzgebieten mit Jagdverboten,
+b * in den von der Wirtschafts-, Energie- und Umweltdirektion gestützt auf Artikel 36 bezeichneten Gebieten und den Zugangsbereichen von Bauwerken für die Wildquerung,
 c * unter Vorbehalt von Absatz 4 im Umkreis von 100 Metern von ständig bewohnten Gebäuden, soweit sich nicht Wald, eine waldähnliche Bestockung oder eine sichtbehindernde Hecke zwischen dem Gebäude und der
 jagdberechtigten Person befindet.
 2
@@ -267,7 +267,7 @@ Militärische und andere Betretungsverbote sind zu beachten.
 3
 
 Auf der neuenburgischen Wasserfläche des Bielersees ist die Jagd allen im
-Kanton Bern Jagdberechtigten gestattet.
+Kanton Jagdberechtigten gestattet. *
 1)
 2)
 
@@ -315,12 +315,12 @@ Art. 17
 1
 Die Wildhüterin oder der Wildhüter kann einen Jagdhund als für bestimmte
 Jagdarten ungeeignet absprechen und der Halterperson diesen Entscheid mit
-dem Hinweis auf die Beschwerdemöglichkeit an die Volkswirtschaftsdirektion
-schriftlich eröffnen.
+dem Hinweis auf die Beschwerdemöglichkeit an die Wirtschafts-, Energie- und
+Umweltdirektion schriftlich eröffnen. *
 2
 
-Die Volkswirtschaftsdirektion kann für die fachliche Beurteilung im Beschwerdeverfahren eine von der KJW ernannte Expertengruppe von höchstens drei
-Fachleuten beiziehen.
+Die Wirtschafts-, Energie- und Umweltdirektion kann für die fachliche Beurteilung im Beschwerdeverfahren eine von der KJW ernannte Expertengruppe von
+höchstens drei Fachleuten beiziehen. *
 3
 
 Die Mitglieder der Expertengruppe erhalten die gleiche Entschädigung wie die
@@ -385,7 +385,7 @@ Tragen einer Waffe, ungeachtet ob sie geladen oder ungeladen ist, nur im Rahmen 
 2
 
 Am Vortag eines Jagdtags oder am Tag danach darf die ungeladene Waffe
-auf den üblichen Wegen zu Fuss ins Jagdgebiet hinein- bzw. aus diesem hin ausgetragen werden.
+auf den üblichen Wegen zu Fuss ins Jagdgebiet hinein- bzw. aus diesem hinausgetragen werden.
 3
 
 Schusswaffen und Munition dürfen auch während der Jagdzeit, der Durchführung von Selbsthilfemassnahmen nach Artikel 5 Absatz 2 JWG oder der Jagd
@@ -539,9 +539,9 @@ Sie räumt dem Kanton beim Bankinstitut angemessene Interventionsmöglichkeiten 
 Art. 25
 Festlegung des Hegezuschlags und des Kassenvermögens
 1
-Die Volkswirtschaftsdirektion legt die Höhe des Hegezuschlags nach Anhörung der beauftragten Stelle so fest, dass das Vermögen der Hegekasse am
-Ende des Geschäftsjahrs mindestens 100'000 und höchstens 500'000 Franken
-beträgt.
+Die Wirtschafts-, Energie- und Umweltdirektion legt die Höhe des Hegezuschlags nach Anhörung der beauftragten Stelle so fest, dass das Vermögen der
+Hegekasse am Ende des Geschäftsjahrs mindestens 100'000 und höchstens
+500'000 Franken beträgt. *
 Art. 26
 
 Beitragsberechtigte Massnahmen, Empfängerinnen und Empfänger
@@ -591,7 +591,7 @@ Für die Sicherung des Beitragszwecks sind die Bestimmungen des Staatsbeitragsge
 Art. 30
 Höhe des Wildschadenzuschlags
 1
-Die Volkswirtschaftsdirektion legt die Höhe des Wildschadenzuschlags jährlich fest.
+Die Wirtschafts-, Energie- und Umweltdirektion legt die Höhe des Wildschadenzuschlags jährlich fest. *
 Art. 31
 Abschussgebühren
 1
@@ -615,7 +615,8 @@ Rückerstattung und Vergünstigung
 Die Patentabgaben werden unter Abzug der Verwaltungskosten zurückerstattet, sofern das betreffende Patent vor Beginn seiner Gültigkeit dem Jagdinspektorat zurückgegeben worden ist.
 2
 
-Bei ungenügendem Absatz von Zusatzpatenten kann die Volkswirtschaftsdirektion die Regalabgabe bis zu 40 Franken pro Zusatzpatent senken.
+Bei ungenügendem Absatz von Zusatzpatenten kann die Wirtschafts-, Energie- und Umweltdirektion die Regalabgabe bis zu 40 Franken pro Zusatzpatent
+senken. *
 1)
 
 BSG 641.1
@@ -627,8 +628,8 @@ BSG 641.1
 6 Kommission für Jagd und Wildtierschutz (KJW)
 Art. 34
 1
-Die Volkswirtschaftsdirektion wählt für eine Amtsdauer von vier Jahren die
-KJW, bestehend aus Vertreterinnen und Vertretern
+Die Wirtschafts-, Energie- und Umweltdirektion wählt für eine Amtsdauer von
+vier Jahren die KJW, bestehend aus Vertreterinnen und Vertretern *
 a
 b
 c
@@ -645,13 +646,13 @@ Die Mitglieder der KJW sind so auszuwählen, dass auch die Interessen des
 Sports und des Tourismus vertreten werden.
 2a
 
-Die Volkswirtschaftsdirektion gewährt dem Bernjurassischen Rat und dem
-Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks
-Biel das Recht, vorgängig eine Kandidatin oder einen Kandidaten vorzuschlagen. *
+Die Wirtschafts-, Energie- und Umweltdirektion gewährt dem Bernjurassischen Rat und dem Rat für französischsprachige Angelegenheiten des zweisprachigen Amtsbezirks Biel das Recht, vorgängig eine Kandidatin oder einen
+Kandidaten vorzuschlagen. *
 3
 
-Die KJW ist das begutachtende und vorberatende Organ der Volkswirtschaftsdirektion für Fragen des Jagdwesens, der Jagdplanung, der jagdbaren
-Wildtierarten, des Wildschadenwesens und des Wildtierschutzes. Sie unterstützt das LANAT und das Jagdinspektorat und steht ihnen beratend zur Seite. *
+Die KJW ist das begutachtende und vorberatende Organ der Wirtschafts-,
+Energie- und Umweltdirektion für Fragen des Jagdwesens, der Jagdplanung,
+der jagdbaren Wildtierarten, des Wildschadenwesens und des Wildtierschutzes. Sie unterstützt das LANAT und das Jagdinspektorat und steht ihnen beratend zur Seite. *
 4
 
 Sie konstituiert sich selbst.
@@ -676,8 +677,7 @@ Es erlässt ein Dienstreglement über die Rechte und die Pflichten der freiwilli
 8 Ausführungsvorschriften
 Art. 36
 1
-Die Volkswirtschaftsdirektion erlässt in einer Direktionsverordnung weitere
-Ausführungsvorschriften insbesondere über
+Die Wirtschafts-, Energie- und Umweltdirektion erlässt in einer Direktionsverordnung weitere Ausführungsvorschriften insbesondere über *
 a
 b
 c
@@ -715,7 +715,7 @@ Folgende Erlasse werden geändert:
 1.
 2.
 
-Verordnung vom 22. November 1995 über die Verhütung und Entschädigung von Wildschäden (Wildschadenverordnung, WSV)1):
+Verordnung vom 22. November 1995 über die Verhütung und Entschädigung von Wildschäden (Wildschadenverordnung, WSV) 1):
 Naturschutzverordnung vom 10. November 1993 (NSchV)2) :
 
 Art. 39
@@ -1018,9 +1018,41 @@ Inkrafttreten
 
 29.06.2016
 23.05.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 01.05.2017
 01.07.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. 21 Abs. 1, Tabelle, "August"
@@ -1037,6 +1069,22 @@ Sommerzeit – 15.
 November"
 Art. 34 Abs. 3
 Art. 34 Abs. 2a
+Art. 1 Abs. 2
+Art. 4 Abs. 3
+Art. 10 Abs. 2
+Art. 11 Abs. 3
+Art. 15 Abs. 1, a
+Art. 15 Abs. 1, b
+Art. 15 Abs. 3
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 25 Abs. 1
+Art. 30 Abs. 1
+Art. 33 Abs. 2
+Art. 34 Abs. 1
+Art. 34 Abs. 2a
+Art. 34 Abs. 3
+Art. 36 Abs. 1
 
 Änderung
 umbenannt
@@ -1070,9 +1118,41 @@ eingefügt
 
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 16-049
 18-043
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 17
 
@@ -1081,17 +1161,26 @@ eingefügt
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 2
+Art. 4 Abs. 3
 Art. 8 Abs. 1
 Art. 9 Abs. 1, b
 Art. 10
+Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 11 Abs. 3
 Art. 11 Abs. 3
 Art. 14 Abs. 1
 Art. 14 Abs. 2
 Art. 14 Abs. 2a
+Art. 15 Abs. 1, a
+Art. 15 Abs. 1, b
 Art. 15 Abs. 1, c
+Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 16a
+Art. 17 Abs. 1
+Art. 17 Abs. 2
 Art. 17a
 Art. 17a
 Art. 17a Abs. 1
@@ -1111,24 +1200,29 @@ Art. 17a Abs. 4
 Art. 17a Abs. 5
 Art. 19
 Art. 21 Abs. 1, Tabelle, "August"
-Art. 21 Abs. 1, Tabelle, "September"
-Art. 21 Abs. 1, Tabelle, "September" / "Abend"
-Art. 21 Abs. 1, Tabelle, "1. Oktober
-– Ende der Sommerzeit"
 
 Beschluss
 26.02.2003
+17.02.2021
+17.02.2021
 20.02.2013
 29.06.2016
 20.02.2013
+17.02.2021
 29.06.2016
 13.04.2011
+17.02.2021
 09.04.2008
 16.09.2009
 29.06.2016
+17.02.2021
+17.02.2021
 16.09.2009
+17.02.2021
 16.09.2009
 09.04.2008
+17.02.2021
+17.02.2021
 13.04.2011
 29.06.2016
 29.06.2016
@@ -1138,17 +1232,26 @@ Beschluss
 
 Inkrafttreten
 01.05.2003
+01.04.2021
+01.04.2021
 01.06.2013
 01.05.2017
 01.06.2013
+01.04.2021
 01.05.2017
 01.09.2011
+01.04.2021
 01.06.2008
 01.12.2009
 01.05.2017
+01.04.2021
+01.04.2021
 01.12.2009
+01.04.2021
 01.12.2009
 01.06.2008
+01.04.2021
+01.04.2021
 01.04.2012
 01.05.2017
 01.05.2017
@@ -1161,14 +1264,23 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -1178,17 +1290,26 @@ eingefügt
 
 BAG-Fundstelle
 03-29
+21-017
+21-017
 13-31
 16-049
 13-31
+21-017
 16-049
 11-46
+21-017
 08-43
 09-104
 16-049
+21-017
+21-017
 09-104
+21-017
 09-104
 08-43
+21-017
+21-017
 11-46
 16-049
 16-049
@@ -1248,32 +1369,12 @@ umbenannt
 08-43
 16-049
 
-29.06.2016
-
-01.05.2017
-
-umbenannt
-
-16-049
-
-29.06.2016
-
-01.05.2017
-
-geändert
-
-16-049
-
-29.06.2016
-
-01.05.2017
-
-umbenannt
-
-16-049
-
 922.111
 Element
+Art. 21 Abs. 1, Tabelle, "September"
+Art. 21 Abs. 1, Tabelle, "September" / "Abend"
+Art. 21 Abs. 1, Tabelle, "1. Oktober
+– Ende der Sommerzeit"
 Art. 21 Abs. 1, Tabelle, "1. Oktober
 – Ende der Sommerzeit" / "Nachmittag"
 Art. 21 Abs. 1, Tabelle, "1. Oktober
@@ -1287,10 +1388,17 @@ Art. 22a
 Art. 23 Abs. 4
 Art. 23 Abs. 4
 Art. 24 Abs. 1
+Art. 25 Abs. 1
+Art. 30 Abs. 1
+Art. 33 Abs. 2
+Art. 34 Abs. 1
+Art. 34 Abs. 2a
 Art. 34 Abs. 2a
 Art. 34 Abs. 3
 Art. 34 Abs. 3
+Art. 34 Abs. 3
 Art. 35 Abs. 1
+Art. 36 Abs. 1
 Anhang 1
 Anhang 1
 Anhang 2
@@ -1304,9 +1412,33 @@ Inkrafttreten
 01.05.2017
 
 Änderung
-geändert
+umbenannt
 
 BAG-Fundstelle
+16-049
+
+29.06.2016
+
+01.05.2017
+
+geändert
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+umbenannt
+
+16-049
+
+29.06.2016
+
+01.05.2017
+
+geändert
+
 16-049
 
 29.06.2016
@@ -1331,10 +1463,17 @@ eingefügt
 22.10.2003
 04.12.2013
 22.10.2003
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 23.05.2018
+17.02.2021
 22.10.2003
 29.06.2016
+17.02.2021
 22.10.2003
+17.02.2021
 09.04.2008
 20.02.2013
 28.06.2006
@@ -1346,10 +1485,17 @@ eingefügt
 01.01.2004
 01.01.2016
 01.01.2004
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.07.2018
+01.04.2021
 01.01.2004
 01.05.2017
+01.04.2021
 01.01.2004
+01.04.2021
 01.06.2008
 01.06.2013
 01.09.2006
@@ -1361,7 +1507,14 @@ eingefügt
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1376,10 +1529,17 @@ Inhalt geändert
 03-97
 14-11
 03-97
+21-017
+21-017
+21-017
+21-017
 18-043
+21-017
 03-97
 16-049
+21-017
 03-97
+21-017
 08-43
 13-31
 06-79
