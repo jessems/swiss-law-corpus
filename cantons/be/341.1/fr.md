@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Justizvollzug"
 lang: "fr"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/119382/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/208203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Loi
 sur l'exécution judiciaire (LEJ)
-du 23.01.2018 (état au 01.12.2018)
+du 23.01.2018 (état au 01.04.2021)
 
 Le Grand Conseil du canton de Berne,
-en application de l'article 123, alinéa 2 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.) 1), vu les articles 91, alinéa 3, 372, alinéa
+en application de l'article 123, alinéa 2 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.)1), vu les articles 91, alinéa 3, 372, alinéa
 1, 376, 377, 379 et 380, alinéa 3 du Code pénal suisse du 21 décembre 1937
 (CP)2), et vu les articles 235, alinéa 5 et 439, alinéa 1 du Code de procédure
 pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP) 3),
@@ -81,7 +81,8 @@ mesures pénales de protection entraînant la privation de liberté et privation
 juin 2003 régissant la condition pénale des mineurs (droit pénal des mineurs, DPMin)3),
 détention en vue de l'extradition,
 arrestation provisoire au sens du CPP et de la PPM,
-garde et garde prolongée au sens de la loi du ■■■ sur la police (LPol) 4),
+garde et garde prolongée au sens de la loi du 10 février 2019 sur la police
+(LPol)4),
 mesures de contrainte relevant du droit des étrangers et requérant la privation de liberté,
 arrêts en dehors du service au sens du CPM,
 placement à des fins d'assistance au sens du Code civil suisse du 10 décembre 1907 (CC)5).
@@ -121,7 +122,7 @@ Droit déterminant
 1
 Le droit fédéral, les dispositions particulières du droit cantonal et le concordat
 de la Suisse du Nord-Ouest et de la Suisse centrale sur l'exécution des peines
-et mesures du 5 mai 20061) sont réservés.
+et mesures du 5 mai 20063) sont réservés.
 2
 
 Les autres actes législatifs édictés par la conférence du Concordat de la
@@ -146,16 +147,17 @@ conclure des accords d'exécution avec des cantons appartenant à un
 autre concordat sur l'exécution des peines et mesures.
 
 Art. 5
-Direction de la police et des affaires militaires
+Direction de la sécurité *
 1
-La Direction de la police et des affaires militaires est responsable de l'exécu tion judiciaire dans le canton de Berne.
+La Direction de la sécurité est responsable de l'exécution judiciaire dans le
+canton de Berne. *
 2
 
 a
 b
 c
 
-1)
+3)
 
 Lui incombent notamment
 la surveillance des unités organisationnelles qui lui sont subordonnées;
@@ -170,10 +172,9 @@ RSB 349.1-1
 4
 
 Art. 6
-
-Service compétent de la Direction de la police et des affaires militaires
+Service compétent de la Direction de la sécurité *
 1
-Le service compétent de la Direction de la police et des affaires militaires
+Le service compétent de la Direction de la sécurité *
 a
 
 b
@@ -209,6 +210,7 @@ Les autorités pénales exercent les compétences qui leur sont attribuées par
 le CPP, la PPMin, la PPM, la LiCPM et la loi du 11 juin 2009 sur l'organisation
 des autorités judiciaires et du Ministère public (LOJM) 4) en matière d'exécution
 judiciaire.
+
 1)
 2)
 
@@ -248,52 +250,48 @@ Prisons
 1
 Les prisons servent à l'exécution
 a
+b
+c
+d
+e
+f
+g
+h
+i
+k
 
 de la détention provisoire et de la détention pour des motifs de sûreté
 d'adultes et de mineurs,
-b
 de courtes peines privatives de liberté jusqu'à 30 jours, concernant des
 adultes ou des mineurs,
-c
 de peines privatives de liberté sous forme de semi-détention, concernant
 des adultes ou des mineurs,
-d
 de la détention en vue de l'extradition d'adultes et de mineurs,
-e
 de mesures pénales de protection entraînant la privation de liberté et de
 la privation de liberté concernant des mineurs, sous forme d'arrêts et de
 détention préventive,
-f
 d'arrestations provisoires d'adultes ou de mineurs au sens du CPP et de
 la PPM,
-g
 de garde et de garde prolongée d'adultes ou de mineurs au sens de la
 LPol,
-h
 de la détention d'adultes ou de mineurs en transfert,
-i
 de mesures de contrainte relevant du droit des étrangers et requérant la
 privation de liberté, concernant des adultes ou des mineurs,
-k
 d'arrêts en dehors du service au sens du CPM.
+
+341.1
 2
+
+6
+
 Elles servent exceptionnellement à l'exécution
+
 a
 
 de peines privatives de liberté et de mesures privatives de liberté de droit
 pénal concernant des adultes qui, pour des raisons de discipline, de sécurité ou de place, ne peuvent temporairement pas être exécutées à un
 autre endroit;1)
-
-1)
-
-Rectifiée par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la
-
-341.1
-
-6
-
 b
-
 de la détention pour des motifs de sécurité relevant du droit de l'exécution
 des peines et mesures;
 c
@@ -310,7 +308,7 @@ Art. 10
 Les établissements pénitentiaires servent à l'exécution par des adultes de
 peines privatives de liberté et de mesures privatives de liberté de droit pénal, et
 à l'exécution par des adultes et des mineurs de mesures de contrainte relevant
-du droit des étrangers et requérant la privation de liberté. 1)
+du droit des étrangers et requérant la privation de liberté. 2)
 2
 
 Ils servent exceptionnellement à l'exécution de la détention pour des motifs
@@ -332,6 +330,9 @@ d'exécution en lien avec les mineurs par voie d'ordonnance.
 
 1)
 
+2)
+
+Rectifiée par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la
 loi sur les publications officielles.
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -341,11 +342,11 @@ sur les publications officielles.
 341.1
 
 Art. 12
-Autres établissements d'exécution1)
+Autres établissements d'exécution2)
 1
 Les peines privatives de liberté et les mesures privatives de liberté de droit
 pénal peuvent être exécutées dans d'autres établissements d'exécution, dans
-le cadre du droit fédéral:2)
+le cadre du droit fédéral:3)
 a
 b
 c
@@ -385,9 +386,9 @@ l'autorité de placement, déroger aux prescriptions de séparation lorsque les
 personnes concernées y ont un intérêt prépondérant et qu'aucune disposition
 particulière ne s'y oppose.
 
-1)
-
 2)
+
+3)
 
 Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
 sur les publications officielles.
@@ -402,10 +403,10 @@ sur les publications officielles.
 Art. 14
 Établissements privés
 1
-La Direction de la police et des affaires militaires peut, dans le cadre du droit
-fédéral et en cas de besoin, autoriser des établissements privés au bénéfice
-d'une autorisation d'exploiter en vertu de la législation sur l'aide sociale à exécuter des peines privatives de liberté et des mesures privatives de liberté de
-droit pénal concernant des adultes.
+La Direction de la sécurité peut, dans le cadre du droit fédéral et en cas de
+besoin, autoriser des établissements privés au bénéfice d'une autorisation
+d'exploiter en vertu de la législation sur l'aide sociale à exécuter des peines privatives de liberté et des mesures privatives de liberté de droit pénal concernant
+des adultes. *
 2
 
 Dans des cas exceptionnels, elle peut délivrer une autorisation d'exploiter à
@@ -436,7 +437,8 @@ user de contrainte physique au sens des articles 36 et 37 et
 prononcer des sanctions disciplinaires au sens de l'article 42, à l'exception de la suppression ou de la limitation des contacts avec l'extérieur selon l'article 42, alinéa 1, lettre b, chiffre 2 et des arrêts selon l'article 42,
 alinéa 1, lettre d.
 5
-La Direction de la police et des affaires militaires indique dans son autorisation les compétences qui reviennent à l'établissement privé concerné et détermine en particulier les mesures de sûreté, les contraintes et les sanctions disciplinaires qui y sont admises.
+La Direction de la sécurité indique dans son autorisation les compétences qui
+reviennent à l'établissement privé concerné et détermine en particulier les mesures de sûreté, les contraintes et les sanctions disciplinaires qui y sont admises. *
 
 1)
 
@@ -450,10 +452,8 @@ sur les publications officielles.
 Art. 15
 Personnes privées
 1
-Le service compétent de la Direction de la police et des affaires militaires peut
-impliquer des personnes privées dans l'accomplissement de certaines tâches,
-en particulier dans les domaines de la santé, de l'encadrement, de la sécurité
-et du transport.
+Le service compétent de la Direction de la sécurité peut impliquer des personnes privées dans l'accomplissement de certaines tâches, en particulier
+dans les domaines de la santé, de l'encadrement, de la sécurité et du transport. *
 2
 
 Les personnes privées doivent disposer des connaissances techniques nécessaires.
@@ -464,9 +464,9 @@ particulier pendant la surveillance d'un établissement et la sécurisation d'un
 transport, lorsque la sécurité et l'ordre ne peuvent être assurés d'une autre manière.
 4
 
-Le service compétent de la Direction de la police et des affaires militaires détermine dans un contrat de prestations les compétences qui reviennent aux
-personnes privées et détermine en particulier les usages de contrainte qui sont
-admissibles dans chaque cas selon l'alinéa 3.
+Le service compétent de la Direction de la sécurité détermine dans un contrat
+de prestations les compétences qui reviennent aux personnes privées et détermine en particulier les usages de contrainte qui sont admissibles dans chaque
+cas selon l'alinéa 3. *
 Art. 16
 Dispositions communes
 1
@@ -479,7 +479,7 @@ Ils sont placés sous la surveillance du canton.
 3
 
 Dans la mesure rendue nécessaire par cette surveillance, les établissements
-et personnes privés sont tenus, sans devoir être libérés d'éventuelles obliga tions particulières de garder le secret,
+et personnes privés sont tenus, sans devoir être libérés d'éventuelles obligations particulières de garder le secret,
 a
 b
 c
@@ -701,12 +701,10 @@ c
 pour l'application d'interdictions de contact et d'interdictions géographiques au sens du CP, du DPMin et du CPM,
 d
 pour la surveillance de mesures de substitution au sens du CPP,
-e
-pour la surveillance du respect des règles de conduite et des conditions
-ordonnées par le service compétent de la Direction de la police et des affaires militaires.
+e * pour la surveillance du respect des règles de conduite et des conditions
+ordonnées par le service compétent de la Direction de la sécurité.
 3
-Le Conseil-exécutif règle par voie d'ordonnance le traitement et, en particulier,
-l'exploitation et la destruction de données personnelles.
+Le Conseil-exécutif règle par voie d'ordonnance le traitement et, en particu lier, l'exploitation et la destruction de données personnelles.
 Art. 24
 Échange de données entre autorités
 1
@@ -727,6 +725,7 @@ f
 g
 h
 i
+k
 
 Sont notamment considérés comme autres autorités
 les autorités pénales,
@@ -738,19 +737,16 @@ les offices régionaux de placement,
 les caisses de compensation,
 les services sociaux des communes,
 les autorités fiscales,
+les offices des poursuites et faillites.
 
 341.1
 
 14
 
-k
-
-les offices des poursuites et faillites.
-Le service compétent de la Direction de la police et des affaires militaires peut
-permettre aux autorités suivantes d'accéder aux données personnelles des
-personnes détenues, y compris celles qui sont particulièrement dignes de pro tection, par une procédure d'appel électronique:
 3
 
+Le service compétent de la Direction de la sécurité peut permettre aux autorités suivantes d'accéder aux données personnelles des personnes détenues, y
+compris celles qui sont particulièrement dignes de protection, par une procédure d'appel électronique: *
 a
 
 Police cantonale, dans la mesure où elle en a besoin pour accomplir des
@@ -764,7 +760,10 @@ des recherches du lieu de séjour.
 4
 Dans le cadre de l'accomplissement de tâches au sens de la LPol, en particulier pour écarter des dangers concrets pour la sécurité et l'ordre publics, réprimer des troubles, empêcher la commission imminente d'actes punissables ou
 interrompre la commission de tels actes, le service compétent de la Direction
-de la police et des affaires militaires peut, sous réserve d'obligations particulières de garder le secret, communiquer des données personnelles de personnes détenues, y compris celles qui sont particulièrement dignes de protection, à la Police cantonale, dans la mesure nécessaire.
+de la sécurité peut, sous réserve d'obligations particulières de garder le secret,
+communiquer des données personnelles de personnes détenues, y compris
+celles qui sont particulièrement dignes de protection, à la Police cantonale,
+dans la mesure nécessaire. *
 Art. 25
 
 Échange de données avec des spécialistes et des établissements
@@ -798,11 +797,10 @@ obligations particulières de garder le secret.
 Art. 26
 Communication de données à des tiers
 1
-Les agents et agentes du service compétent de la Direction de la police et
-des affaires militaires ainsi que les spécialistes et les établissements et personnes privés impliqués peuvent communiquer des données personnelles, y
-compris celles qui sont particulièrement dignes de protection, à des tiers dans
-la mesure où ces derniers en ont besoin pour accomplir des tâches légales ou
-contractuelles et où le secret professionnel le leur permet.
+Les agents et agentes du service compétent de la Direction de la sécurité ainsi que les spécialistes et les établissements et personnes privés impliqués
+peuvent communiquer des données personnelles, y compris celles qui sont
+particulièrement dignes de protection, à des tiers dans la mesure où ces derniers en ont besoin pour accomplir des tâches légales ou contractuelles et où
+le secret professionnel le leur permet. *
 2
 
 Le droit à l'information dont jouissent les victimes, leurs proches ou des tiers
@@ -810,8 +808,9 @@ en vertu du CP est réservé.
 Art. 27
 Obligation d'annonce
 1
-Les agents et agentes du service compétent de la Direction de la police et
-des affaires militaires ainsi que les spécialistes et les établissements et personnes privés impliqués ont l'obligation d'annoncer à l'organe de direction compétent les faits importants dont ils ont connaissance dans le cadre de leur activité professionnelle.
+Les agents et agentes du service compétent de la Direction de la sécurité ainsi que les spécialistes et les établissements et personnes privés impliqués ont
+l'obligation d'annoncer à l'organe de direction compétent les faits importants
+dont ils ont connaissance dans le cadre de leur activité professionnelle. *
 2
 
 a
@@ -907,8 +906,8 @@ Art. 32
 Surveillance visuelle et enregistrement de données
 1
 Les établissements d'exécution et les véhicules du service compétent de la
-Direction de la police et des affaires militaires peuvent être équipés d'instruments techniques pour la surveillance visuelle et l'enregistrement de données.
-Ces instruments techniques servent à
+Direction de la sécurité peuvent être équipés d'instruments techniques pour la
+surveillance visuelle et l'enregistrement de données. Ces instruments techniques servent à *
 a
 
 assurer la sûreté et l'ordre dans les établissements d'exécution et dans
@@ -1076,7 +1075,8 @@ personne détenue.
 Art. 40
 Médication sous contrainte dans le cadre d'une mesure
 1
-L'autorité d'exécution peut ordonner la médication sous contrainte de personnes détenues condamnées par le tribunal à l'exécution d'une mesure thérapeutique institutionnelle en vertu de l'article 59 CP, si cette médication paraît incontournable pour le succès de la mesure, d'un point de vue médico-légal et
+L'autorité d'exécution peut ordonner la médication sous contrainte de personnes détenues condamnées par le tribunal à l'exécution d'une mesure thérapeutique institutionnelle en vertu de l'article 59 CP, si cette médication paraît
+incontournable pour le succès de la mesure, d'un point de vue médico-légal et
 psychiatrique.
 2
 
@@ -1185,7 +1185,7 @@ détenue, du comportement passé de cette dernière pendant l'exécution, de sa
 situation personnelle et des effets de la sanction sur sa réinsertion.
 2
 
-En cas de récidive, les sanctions disciplinaires peuvent être augmentées jus qu'aux plafonds prévus par la loi.
+En cas de récidive, les sanctions disciplinaires peuvent être augmentées jusqu'aux plafonds prévus par la loi.
 Art. 44
 Sursis et fin anticipée
 1
@@ -1230,8 +1230,8 @@ l'entrée en force de la décision.
 Art. 47
 Compétences
 1
-Le service compétent de la Direction de la police et des affaires militaires prononce les sanctions disciplinaires portant sur des infractions dirigées contre le
-directeur ou la directrice de l'établissement d'exécution.
+Le service compétent de la Direction de la sécurité prononce les sanctions
+disciplinaires portant sur des infractions dirigées contre le directeur ou la directrice de l'établissement d'exécution. *
 2
 
 La direction de l'établissement d'exécution prononce les sanctions dans tous
@@ -1241,8 +1241,8 @@ les autres cas.
 Art. 48
 Décision
 1
-Le service compétent de la Direction de la police et des affaires militaires peut
-rendre des décisions oralement.
+Le service compétent de la Direction de la sécurité peut rendre des décisions
+oralement. *
 2
 
 La personne détenue peut exiger une décision écrite.
@@ -1263,8 +1263,7 @@ Art. 49
 Recours
 1
 Les personnes détenues peuvent recourir contre les décisions rendues par le
-service compétent de la Direction de la police et des affaires militaires devant
-la Direction de la police et des affaires militaires
+service compétent de la Direction de la sécurité devant la Direction de la sécurité *
 a
 
 dans un délai de 30 jours à compter de la notification, pour les affaires
@@ -1301,23 +1300,22 @@ Art. 51
 Procédure de conciliation
 1
 Les recours formés contre des décisions rendues par la direction de l'établissement d'exécution doivent être adressés au service compétent de la Direction
-de la police et des affaires militaires.
+de la sécurité. *
 2
 
-Le service compétent de la Direction de la police et des affaires militaires
-tente une conciliation après un échange d'écritures simple.
+Le service compétent de la Direction de la sécurité tente une conciliation
+après un échange d'écritures simple. *
 3
 
-Si la conciliation n'aboutit pas dans les 30 jours qui suivent la réception du recours, il transmet le dossier à la Direction de la police et des affaires militaires
-pour suite du traitement et décision.
+Si la conciliation n'aboutit pas dans les 30 jours qui suivent la réception du recours, il transmet le dossier à la Direction de la sécurité pour suite du traitement et décision. *
 4
 
-La procédure de conciliation n'est pas engagée si le recours porte intégralement ou partiellement sur le retrait de l'effet suspensif ou sur le refus de l'accorder.
+La procédure de conciliation n'est pas engagée si le recours porte intégralement ou partiellement sur le retrait de l'effet suspensif ou sur le refus de l'ac corder.
 Art. 52
 Recours devant la Cour suprême
 1
-Les décisions et les décisions sur recours rendues par la Direction de la police et des affaires militaires en matière d'exécution judiciaire peuvent être
-contestées devant la Cour suprême dans les 30 jours à compter de leur notification.
+Les décisions et les décisions sur recours rendues par la Direction de la sécurité en matière d'exécution judiciaire peuvent être contestées devant la Cour
+suprême dans les 30 jours à compter de leur notification. *
 2
 
 Les personnes menacées de devoir exécuter une peine privative de liberté ou
@@ -1364,7 +1362,7 @@ les activités en lien direct avec l'exécution dans le cadre du plan d'exécuti
 3
 Pour couvrir les frais d'exécution, les établissements d'exécution perçoivent
 une indemnité calculée sur la base de la charge de travail occasionnée et fixée
-par la Direction de la police et des affaires militaires.
+par la Direction de la sécurité. *
 Art. 55
 Dépenses personnelles
 1
@@ -1663,9 +1661,53 @@ RSB 811.01
 Tableau des modifications par date de décision
 Décision
 23.01.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -1674,10 +1716,76 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 5
+Art. 5 al. 1
+Art. 6
+Art. 6 al. 1
+Art. 14 al. 1
+Art. 14 al. 5
+Art. 15 al. 1
+Art. 15 al. 4
+Art. 23 al. 2, e
+Art. 24 al. 3
+Art. 24 al. 4
+Art. 26 al. 1
+Art. 27 al. 1
+Art. 32 al. 1
+Art. 47 al. 1
+Art. 48 al. 1
+Art. 49 al. 1
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 51 al. 3
+Art. 52 al. 1
+Art. 54 al. 3
 
 première version
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 18-074
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 341.1
 
@@ -1689,16 +1797,126 @@ Elément
 Décision
 
 Texte législatif
+Art. 5
+Art. 5 al. 1
+Art. 6
+Art. 6 al. 1
+Art. 14 al. 1
+Art. 14 al. 5
+Art. 15 al. 1
+Art. 15 al. 4
+Art. 23 al. 2, e
+Art. 24 al. 3
+Art. 24 al. 4
+Art. 26 al. 1
+Art. 27 al. 1
+Art. 32 al. 1
+Art. 47 al. 1
+Art. 48 al. 1
+Art. 49 al. 1
+Art. 51 al. 1
+Art. 51 al. 2
+Art. 51 al. 3
+Art. 52 al. 1
+Art. 54 al. 3
 
 23.01.2018
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Entrée en vigueur
 01.12.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Modification
 
 Référence ROB
 
 première version
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 18-074
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
