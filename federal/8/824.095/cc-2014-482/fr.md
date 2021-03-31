@@ -4,8 +4,8 @@ sr: "824.095"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/482"
 title: "Ordonnance du 20 août 2014 sur le système d'information du service civil"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20210101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/482/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-482-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>sur le système d’information du service civil
 
-du 20 août 2014 (Etat le 1<sup>er</sup> janvier 2021)
+du 20 août 2014 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -146,7 +146,7 @@ La sécurité des données est régie par les dispositions suivantes:
 
 - a. les art. 8 à 12 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^13];
 - b.[^14] l’ordonnance du 27 mai 2020 sur les cyberrisques[^15];
-- c.[^16] les directives du Conseil fédéral du 16 janvier 2019 concernant la sécurité informatique dans l’administration fédérale[^17].[^18]
+- c.[^16] …[^17]
 
 <sup>2</sup> Les autorités, les particuliers et les institutions privées autorisées en vertu de l’art. 7 prennent les mesures organisationnelles et techniques requises, conformément au droit de la protection des données, afin de protéger les données personnelles contre toute perte ou tout vol et contre tout traitement ou consultation non autorisés.
 
@@ -166,7 +166,7 @@ Sont conservées pendant cinq ans:
 
 ###### Art. 13 Archivage
 
-- [tab] <sup>1</sup> A l’échéance de la durée de conservation, le CIVI transmet aux Archives fédérales, rend anonymes ou détruit toutes les données, conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^19].
+- [tab] <sup>1</sup> A l’échéance de la durée de conservation, le CIVI transmet aux Archives fédérales, rend anonymes ou détruit toutes les données, conformément à l’art. 21 de la loi fédérale du 19 juin 1992 sur la protection des données[^18].
 - [tab] <sup>2</sup> Les données transmises aux Archives fédérales sont détruites dans le système E‑ZIVI.
 
 ###### Art. 14 Statistiques
@@ -185,7 +185,7 @@ Le CIVI communique à l’Office fédéral de la statistique les données dont c
 
 ###### Art. 16 Abrogation d’autres actes
 
-L’ordonnance du 30 juin 2004 sur le système d’information du service civil[^20] est abrogée.
+L’ordonnance du 30 juin 2004 sur le système d’information du service civil[^19] est abrogée.
 
 ###### Art. 17 Dispositions transitoires
 
@@ -197,7 +197,7 @@ L’ordonnance du 30 juin 2004 sur le système d’information du service civil[
 
 ###### Art. 18 Régime transitoire en cas de perturbations importantes pendant la période d’introduction
 
-Si, après l’entrée en vigueur de la présente ordonnance, le système d’information ZIVI+ doit être maintenu ou remis en fonction en vue de surmonter de graves perturbations techniques ou organisationnelles, l’ordonnance du 30 juin 2004 sur le système d’information du service civil[^21] demeure applicable pendant neuf mois au plus à compter de l’entrée en vigueur de la présente ordonnance.
+Si, après l’entrée en vigueur de la présente ordonnance, le système d’information ZIVI+ doit être maintenu ou remis en fonction en vue de surmonter de graves perturbations techniques ou organisationnelles, l’ordonnance du 30 juin 2004 sur le système d’information du service civil[^20] demeure applicable pendant neuf mois au plus à compter de l’entrée en vigueur de la présente ordonnance.
 
 ###### Art. 19 Entrée en vigueur
 
@@ -388,11 +388,10 @@ Annexe
 [^11]: Introduite par le ch. I de l’O du 3 juin 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1927).
 [^12]: Introduite par le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
 [^13]: RS 235.11
-[^14]: Nouvelle teneur selon l’annexe ch. 19 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
+[^14]: Nouvelle teneur selon l’annexe ch. 31 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^15]: RS 120.73
-[^16]: Nouvelle teneur selon l’annexe ch. 19 de l’O du 25 nov. 2020 sur la coordination de la transformation numérique et la gouvernance de l’informatique dans l’administration fédérale, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
-[^17]: FF 2019 1283
-[^18]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
-[^19]: RS 235.1
+[^16]: Abrogée par l’annexe ch. 31 de l’O du 24 fév. 2021, avec effet au 1er avr. 2021 (RO 2021 132).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 15 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6699).
+[^18]: RS 235.1
+[^19]: [RO 2004 3633, 2007 4525, 2009 1119]
 [^20]: [RO 2004 3633, 2007 4525, 2009 1119]
-[^21]: [RO 2004 3633, 2007 4525, 2009 1119]
