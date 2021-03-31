@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "817.191"
 title: "Fleischkontrollverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/104917/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20085"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 817.191
 
 Fleischkontrollverordnung (FlKV)
-vom 23.10.1996 (Stand 01.01.2019)
+vom 23.10.1996 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 47, 50 und 69 des Bundesgesetzes vom 20. Juni 2014 über
@@ -35,17 +35,17 @@ Schlachttier- und Fleischuntersuchung in Schlacht- und Wildbearbeitungsbetrieben
 Art. 2
 Aufsicht und Koordination
 1
-Der Kantonale Veterinärdienst vollzieht unter Aufsicht des Amtes für Landwirtschaft und Natur und der Volkswirtschaftsdirektion die Bestimmungen der
-Lebensmittelgesetzgebung im Geltungsbereich dieser Verordnung. *
+Das Amt für Veterinärwesen vollzieht die Bestimmungen der Lebensmittelgesetzgebung im Geltungsbereich dieser Verordnung. *
 2
 
-Der Kantonale Veterinärdienst, das Kantonale Laboratorium und das Kantonsarztamt koordinieren ihre Vollzugstätigkeit.
+Das Amt für Veterinärwesen, das Kantonale Laboratorium und das Kantonsarztamt koordinieren ihre Vollzugstätigkeit. *
 3
 
 Für besondere Kontrollaufgaben können weitere Behörden beigezogen werden.
 4
 
 Das kantonale Laboratorium oder andere geeignete Laboratorien führen chemische und mikrobiologische Untersuchungen durch.
+
 1)
 
 SR 817.0
@@ -72,7 +72,7 @@ Fleischuntersuchung nach Artikel 5 der eidgenössischen Verordnung vom 16.
 November 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen1) sowie die amtlichen Fachassistentinnen und Fachassistenten Schlachttier- und Fleischuntersuchung nach Artikel 54 VSFK unterstellt. *
 2
 
-Die Kantonstierärztin oder der Kantonstierarzt leitet den Kantonalen Veterinärdienst und hat insbesondere folgende Aufgaben und Befugnisse:
+Die Kantonstierärztin oder der Kantonstierarzt leitet das Amt für Veterinärwesen und hat insbesondere folgende Aufgaben und Befugnisse: *
 a*
 b
 c*
@@ -83,7 +83,7 @@ f*
 Bewilligung für Schlacht- und Wildbearbeitungsbetriebe,
 Anordnung und Koordination der Inspektionen, Probenerhebungen und
 Untersuchungen durch die Kontrollorgane,
-Anordnung von Massnahmen nach Artikel 34 bis 37 LMG 2),
+Anordnung von Massnahmen nach Artikel 34 bis 37 LMG2),
 Aus-, Weiter- und Fortbildung sowie Prüfung der Kontrollorgane, soweit
 nicht das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)
 zuständig ist,
@@ -97,38 +97,27 @@ Art. 4 *
 Art. 5 *
 2. Organe der Schlachttier- und Fleischuntersuchung *
 1
-Der Kantonale Veterinärdienst bestimmt für jeden Schlacht- und Wildbearbeitungsbetrieb die zur Schlachttier- und Fleischuntersuchung erforderliche Anzahl amtlicher Tierärztinnen und Tierärzte, amtlicher Fachassistentinnen und
-Fachassistenten Schlachttier- und Fleischuntersuchung sowie Stellvertreterinnen und Stellvertreter. Er legt deren Aufgabenbereich fest. *
+Das Amt für Veterinärwesen bestimmt für jeden Schlacht- und Wildbearbeitungsbetrieb die zur Schlachttier- und Fleischuntersuchung erforderliche Anzahl amtlicher Tierärztinnen und Tierärzte, amtlicher Fachassistentinnen und
+Fachassistenten Schlachttier- und Fleischuntersuchung sowie Stellvertreterinnen und Stellvertreter. Es legt deren Aufgabenbereich fest. *
 2
 
 Er kann in Kleinbetrieben oder Betrieben in Berg- und Randregionen nichtamtliche Tierärztinnen und Tierärzte mit der Schlachttier- und Fleischuntersuchung betrauen. *
-3
+3–5
 
 …*
 
-4
-
-…*
-
+Art. 6–7 *
 1)
 2)
 
 SR 916.402
 SR 817.0
 
+…*
+
 3
-5
 
 817.191
-…*
-
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…*
 
 3 Aus-, Weiter- und Fortbildung *
 Art. 8 *
@@ -138,8 +127,8 @@ Kontrollorgane richten sich nach der eidgenössischen Verordnung über die
 Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen. *
 2
 
-Der Kantonale Veterinärdienst orientiert Interessentinnen und Interessenten
-auf Anfrage über die vom BLV angebotene Weiter- und Fortbildung für die amtlichen Tierärztinnen und Tierärzte und die amtlichen Fachassistentinnen und
+Das Amt für Veterinärwesen orientiert Interessentinnen und Interessenten auf
+Anfrage über die vom BLV angebotene Weiter- und Fortbildung für die amtlichen Tierärztinnen und Tierärzte und die amtlichen Fachassistentinnen und
 Fachassistenten Schlachttier- und Fleischuntersuchung sowie über die für die
 praktische Ausbildung zugelassenen Betriebe. *
 3
@@ -150,7 +139,7 @@ praktische Ausbildung zugelassenen Betriebe. *
 Art. 9
 1
 Die Betreiberin oder der Betreiber der Schlachtanlage ermittelt das Schlachtgewicht nach den Bestimmungen der eidgenössischen Verordnung des WBF
-vom 7. April 2017 über die Ermittlung des Schlachtgewichts (SGV) 1). *
+vom 7. April 2017 über die Ermittlung des Schlachtgewichts (SGV)1). *
 2
 
 …*
@@ -163,32 +152,36 @@ Art. 10 *
 6 Lastenausgleich und Rechtspflege *
 Art. 11 *
 
-1)
-
 …*
-
-SR 916.341.1
-
-817.191
-
-4
 
 Art. 11a * Lastenausgleich
 1
 Die ungedeckten Kosten der Schlachttier- und Fleischuntersuchung sowie die
 Ausbildungs-, Ausrüstungs- und Infrastrukturkosten für den Aufbau der kantonalen Fleischkontrolle im Gesamtbetrag von jährlich 580 000 Franken werden
 dem Lastenausgleich nach Artikel 22 des Gesetzes vom 27. November 2000
-über den Finanz- und Lastenausgleich (FILAG)1) zugeführt.
+über den Finanz- und Lastenausgleich (FILAG)2) zugeführt.
+
+1)
+2)
+
+SR 916.341.1
+BSG 631.1
+
+817.191
+
+4
+
 Art. 12
 Rechtsschutz
 1
 Verfügungen der amtlichen Tierärztinnen und Tierärzte oder Tierärztinnen und
 Tierärzte mit amtlichem Auftrag zur Schlachttier- und Fleischuntersuchung über
 Massnahmen sowie Bescheinigungen über die Konformität nach LMG können
-beim Kantonalen Veterinärdienst mit Einsprache angefochten werden. *
+beim Amt für Veterinärwesen mit Einsprache angefochten werden. *
 2
 
-Einspracheentscheide des Kantonalen Veterinärdienstes können mit Beschwerde bei der Volkswirtschaftsdirektion angefochten werden. *
+Einspracheentscheide des Amtes für Veterinärwesen können mit Beschwerde
+bei der Wirtschafts-, Energie- und Umweltdirektion angefochten werden. *
 3
 
 Die Einsprache- und Beschwerdefristen richten sich nach dem LMG. *
@@ -196,7 +189,7 @@ Die Einsprache- und Beschwerdefristen richten sich nach dem LMG. *
 4
 
 Im übrigen richtet sich das Beschwerdeverfahren nach dem Gesetz vom 23.
-Mai 1989 über die Verwaltungsrechtspflege (VRPG)2). *
+Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
 Art. 13
 1
 …*
@@ -205,7 +198,7 @@ Strafverfolgung
 
 2
 
-Der Kantonale Veterinärdienst zeigt Widerhandlungen gegen Vorschriften des
+Das Amt für Veterinärwesen zeigt Widerhandlungen gegen Vorschriften des
 Lebensmittelrechts der Strafverfolgungsbehörde an. In leichten Fällen können
 die Kontrollorgane auf eine Strafanzeige verzichten. *
 
@@ -220,29 +213,30 @@ Art. 15
 Folgende Erlasse werden geändert:
 1.
 2.
+3.
+4.
+
 1)
 2)
 3)
 4)
+5)
 
 Einführungsverordnung vom 21. September 1994 zum eidgenössischen
-Lebensmittelgesetz3):
-Verordnung vom 25. November 1981 über den Vollzug der Bundesgesetzgebung über die Tierseuchenbekämpfung4):
-BSG 631.1
+Lebensmittelgesetz2):
+Verordnung vom 25. November 1981 über den Vollzug der Bundesgesetzgebung über die Tierseuchenbekämpfung3):
+Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung4):
+Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung5):
+
 BSG 155.21
 BSG 817.0
 Aufgehoben durch Kantonale Tierseuchenverordnung vom 3. 11. 1999; BSG 916.51
+Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
+BSG 154.21
 
 5
 
 817.191
-
-3.
-
-Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung3):
-Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung4):
-
-4.
 
 Art. 16
 Aufhebung eines Erlasses
@@ -272,15 +266,9 @@ Betrags nach Artikel 11a, um allfällige Differenzen zu korrigieren, die sich zw
 
 Bern, 23. Oktober 1996
 
-3)
-4)
-
 Im Namen des Regierungsrates
 Der Präsident: Lauri
 Der Staatsschreiber: Nuspliger
-
-Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
-BSG 154.21
 
 817.191
 
@@ -455,8 +443,8 @@ aufgehoben
 geändert
 aufgehoben
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -528,6 +516,15 @@ Beschluss
 14.11.2018
 14.11.2018
 14.11.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 817.191
 Inkrafttreten
@@ -550,6 +547,15 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. 3 Abs. 1
@@ -570,6 +576,15 @@ Art. 11
 Art. 12 Abs. 1
 Art. 12 Abs. 4
 Art. 13 Abs. 1
+Art. 13 Abs. 2
+Ingress
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3 Abs. 2
+Art. 5 Abs. 1
+Art. 8 Abs. 2
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 13 Abs. 2
 
 Änderung
@@ -592,6 +607,15 @@ geändert
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-082
@@ -613,6 +637,15 @@ BAG-Fundstelle
 18-082
 18-082
 18-082
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 817.191
 
@@ -623,12 +656,16 @@ Element
 Erlass
 Ingress
 Ingress
+Ingress
 Art. 1
 Art. 1 Abs. 1
 Art. 1 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 3 Abs. 1
 Art. 3 Abs. 1
+Art. 3 Abs. 2
 Art. 3 Abs. 2, a
 Art. 3 Abs. 2, a
 Art. 3 Abs. 2, c
@@ -641,6 +678,7 @@ Art. 4
 Art. 5
 Art. 5
 Art. 5
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 2
@@ -656,100 +694,95 @@ Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 2
 Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 9 Abs. 2
-Titel 5
-Art. 10
+Art. 8 Abs. 2
 
 Beschluss
 23.10.1996
 21.10.2009
 14.11.2018
+17.02.2021
 21.10.2009
 04.07.2012
 14.11.2018
 22.10.2003
+17.02.2021
+17.02.2021
 21.10.2009
+14.11.2018
+17.02.2021
+21.10.2009
+14.11.2018
 14.11.2018
 21.10.2009
 14.11.2018
 14.11.2018
 21.10.2009
-14.11.2018
-14.11.2018
-21.10.2009
-04.07.2012
-21.10.2009
-21.10.2009
-21.10.2009
-04.07.2012
-04.07.2012
-14.11.2018
-04.07.2012
-14.11.2018
-04.07.2012
 04.07.2012
 21.10.2009
 21.10.2009
 21.10.2009
 04.07.2012
+04.07.2012
+14.11.2018
+17.02.2021
+04.07.2012
+14.11.2018
+04.07.2012
+04.07.2012
+21.10.2009
+21.10.2009
+21.10.2009
+04.07.2012
 21.10.2009
 21.10.2009
 14.11.2018
 04.07.2012
 14.11.2018
-04.07.2012
-14.11.2018
-21.10.2009
-14.11.2018
-14.11.2018
-14.11.2018
+17.02.2021
 
 Inkrafttreten
 01.01.1997
 01.01.2010
 01.01.2019
+01.04.2021
 01.01.2010
 01.01.2013
 01.01.2019
 01.01.2004
+01.04.2021
+01.04.2021
 01.01.2010
+01.01.2019
+01.04.2021
+01.01.2010
+01.01.2019
 01.01.2019
 01.01.2010
 01.01.2019
 01.01.2019
 01.01.2010
-01.01.2019
-01.01.2019
-01.01.2010
-01.01.2013
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2013
-01.01.2013
-01.01.2019
-01.01.2013
-01.01.2019
-01.01.2013
 01.01.2013
 01.01.2010
 01.01.2010
 01.01.2010
 01.01.2013
+01.01.2013
+01.01.2019
+01.04.2021
+01.01.2013
+01.01.2019
+01.01.2013
+01.01.2013
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2013
 01.01.2010
 01.01.2010
 01.01.2019
 01.01.2013
 01.01.2019
-01.01.2013
-01.01.2019
-01.01.2010
-01.01.2019
-01.01.2019
-01.01.2019
+01.04.2021
 
 Änderung
 Erstfassung
@@ -768,6 +801,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 Titel geändert
@@ -776,6 +813,7 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -788,59 +826,60 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
 96-96
 09-125
 18-082
+21-016
 09-125
 12-60
 18-082
 03-97
+21-016
+21-016
 09-125
+18-082
+21-016
+09-125
+18-082
 18-082
 09-125
 18-082
 18-082
 09-125
-18-082
-18-082
-09-125
-12-60
-09-125
-09-125
-09-125
-12-60
-12-60
-18-082
-12-60
-18-082
-12-60
 12-60
 09-125
 09-125
 09-125
 12-60
+12-60
+18-082
+21-016
+12-60
+18-082
+12-60
+12-60
+09-125
+09-125
+09-125
+12-60
 09-125
 09-125
 18-082
 12-60
 18-082
-12-60
-18-082
-09-125
-18-082
-18-082
-18-082
+21-016
 
 9
 Element
+Art. 8 Abs. 3
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 9 Abs. 2
+Titel 5
+Art. 10
 Titel 6
 Titel 6
 Art. 11
@@ -850,10 +889,13 @@ Art. 11 Abs. 1
 Art. 11a
 Art. 12 Abs. 1
 Art. 12 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
 Art. 12 Abs. 2
 Art. 12 Abs. 3
 Art. 12 Abs. 4
 Art. 13 Abs. 1
+Art. 13 Abs. 2
 Art. 13 Abs. 2
 Art. 14
 Titel T1
@@ -865,6 +907,12 @@ Art. T2-1
 Beschluss
 04.07.2012
 14.11.2018
+21.10.2009
+14.11.2018
+14.11.2018
+14.11.2018
+04.07.2012
+14.11.2018
 04.07.2012
 04.07.2012
 14.11.2018
@@ -872,11 +920,14 @@ Beschluss
 04.07.2012
 21.10.2009
 14.11.2018
+17.02.2021
 29.10.2008
+17.02.2021
 21.10.2009
 14.11.2018
 14.11.2018
 14.11.2018
+17.02.2021
 21.10.2009
 21.10.2009
 21.10.2009
@@ -886,6 +937,12 @@ Beschluss
 Inkrafttreten
 01.01.2013
 01.01.2019
+01.01.2010
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2013
+01.01.2019
 01.01.2013
 01.01.2013
 01.01.2019
@@ -893,11 +950,14 @@ Inkrafttreten
 01.01.2014
 01.01.2010
 01.01.2019
+01.04.2021
 01.01.2009
+01.04.2021
 01.01.2010
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
 01.01.2010
 01.01.2010
 01.01.2010
@@ -905,6 +965,12 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -917,7 +983,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 eingefügt
@@ -928,6 +997,12 @@ eingefügt
 BAG-Fundstelle
 12-60
 18-082
+09-125
+18-082
+18-082
+18-082
+12-60
+18-082
 12-60
 12-60
 18-082
@@ -935,11 +1010,14 @@ BAG-Fundstelle
 12-60
 09-125
 18-082
+21-016
 08-122
+21-016
 09-125
 18-082
 18-082
 18-082
+21-016
 09-125
 09-125
 09-125
