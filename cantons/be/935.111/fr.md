@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.111"
 title: "Gastgewerbeverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/99813/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19503"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'hôtellerie et la restauration (OHR)
-du 13.04.1994 (état au 01.01.2020)
+du 13.04.1994 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, 47 et 55 de la loi du 11 novembre 1993 sur l'hôtellerie et la
@@ -244,15 +244,7 @@ fondations privées, qui ne sont pas reconnaissables de l'extérieur comme étab
 groupes ayant réservé.
 
 3 Effets de lumière et de laser, amplificateurs de son *
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-Art. 14 *
+Art. 12–14 *
 
 …
 
@@ -266,11 +258,7 @@ jusqu'à ce que leur innocuité soit prouvée par un service spécialisé.
 3
 
 La personne responsable veille à ce que les amplificateurs de son ne dépassent pas le niveau sonore autorisé. *
-Art. 16 *
-
-…
-
-Art. 17 *
+Art. 16–17 *
 
 …
 
@@ -279,18 +267,19 @@ Art. 17a *
 1
 L'autorité délivrant les autorisations prescrit dans l'autorisation octroyée en
 vertu de l'article 7, alinéa 1, lettre a LHR l'usage de vaisselle réutilisable consignée nécessitant une station de lavage qui correspond aux exigences en vigueur en matière d'hygiène.
-
-935.111
 2
-
-6
-
-Il est possible de renoncer à la mesure prévue à l'alinéa 1
 
 a
 
+Il est possible de renoncer à la mesure prévue à l'alinéa 1
 si la mise à disposition de vaisselle réutilisable sur le lieu de la manifestation entraîne une charge disproportionnée ou
+
+935.111
+
+6
+
 b
+
 s'il existe une solution équivalente pour limiter les répercussions sur l'environnement.
 3
 Si la mise à disposition de vaisselle réutilisable sur le lieu de la manifestation
@@ -327,8 +316,7 @@ d'hôtellerie et de restauration ainsi que la Police cantonale peuvent accéder
 au système par le biais d'une procédure d'appel électronique.
 Art. 18b * Compétence relative à l'autorisation des nuits libres
 1
-L'Office de l'économie bernoise (beco) autorise les nuits libres cantonales
-pour les événements qui concernent plus d'un arrondissement administratif.
+L'Office de l’économie (OEC) autorise les nuits libres cantonales pour les événements qui concernent plus d'un arrondissement administratif. *
 2
 
 Le préfet ou la préfète autorise les nuits libres régionales pour les événements qui concernent le territoire de plusieurs communes relevant de son arrondissement administratif.
@@ -461,10 +449,8 @@ b * les lieux de rencontre assujettis à la LHR, qui sont tenus par des bénévo
 c* …
 d * les établissements publics en dehors des localités, dans des régions de
 randonnée pédestre ou de ski, comptant au plus 50 places assises et servant des repas simples;
-e* …
-f* …
-g* …
-h* …
+e–h *
+…
 i
 les établissements avec autorisation d'exploiter E.
 2
@@ -484,22 +470,23 @@ a mis en place un système de répartition du travail et dispose de personnel qu
 4
 Elle peut exiger un concept d'exploitation avec descriptif des postes pour
 prouver que l'établissement dispose de l'organisation appropriée. *
+Art. 20
+Formations reconnues
+1
+L'OEC reconnaît les diplômes d'associations professionnelles bernoises
+comme certificats de capacité bernois si *
+a*
+b*
+
+les conditions prévues à l'article 20 LHR sont remplies,
+…
 
 935.111
 
 10
 
-Art. 20
-Formations reconnues
-1
-Le beco reconnaît les diplômes d'associations professionnelles bernoises
-comme certificats de capacité bernois si *
-a*
-b*
 c*
 
-les conditions prévues à l'article 20 LHR sont remplies,
-…
 la fréquentation du cours n'est pas une condition d'admission à l'examen
 et
 d
@@ -514,7 +501,7 @@ certificat de capacité d'hôtellerie et de restauration». *
 
 4
 
-Le beco délivre également sur demande les attestations requises en vertu de
+L'OEC délivre également sur demande les attestations requises en vertu de
 l'accord du 21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation
 des personnes1). *
 
@@ -542,6 +529,11 @@ Les fumoirs sont des locaux annexes fermés de l’établissement, sans installa
 
 Le local de débit principal de l’établissement (salle de restaurant) ne peut pas
 servir de fumoir.
+3
+
+Aucune prestation ne peut être offerte dans le fumoir qui ne soit disponible
+dans le reste de l’établissement, à l’exception des marchandises et des services destinés aux fumeurs.
+
 1)
 
 RS 0.142.112.681
@@ -550,10 +542,6 @@ RS 0.142.112.681
 
 935.111
 
-3
-
-Aucune prestation ne peut être offerte dans le fumoir qui ne soit disponible
-dans le reste de l’établissement, à l’exception des marchandises et des services destinés aux fumeurs.
 Art. 20c * Disposition des fumoirs
 1
 Les fumoirs sont disposés de façon à
@@ -600,27 +588,22 @@ L’interdiction de servir de l’alcool de l’article 29, alinéa 2, lettre b 
 a
 b
 c
+d
 
 aux dégustations,
 à l’offre gracieuse d’alcool lors de vernissages, d’inaugurations de magasin et autres,
 au service des membres de la famille et des connaissances qui ont été
 personnellement invités,
-
-935.111
-d
-
-12
-
 à l’inclusion de boissons dans une offre globale pour autant que la part de
 boissons dans l’offre reste secondaire.
 
-Art. 22 *
+Art. 22–23 *
 
 …
 
-Art. 23 *
+935.111
 
-…
+12
 
 Art. 24 *
 Mets alcoolisés
@@ -669,11 +652,6 @@ un plan de situation.
 Les demandes d’autorisation unique sont assorties d’un modèle en matière
 de protection de la jeunesse et, le cas échéant, de la programmation musicale
 envisagée. *
-
-13
-
-935.111
-
 5
 
 Sont notamment produits à la demande de la commune ou de la préfecture: *
@@ -685,6 +663,10 @@ nom et l’adresse des personnes responsables,
 un projet de stationnement approuvé par le propriétaire.
 
 b
+
+13
+
+935.111
 
 Art. 26
 Délais
@@ -705,11 +687,7 @@ qui comptent plus de 200 places assises ou qui prévoient la venue de plus de
 
 Les extraits du casier judiciaire et les communiqués de jugements pénaux ne
 doivent pas être conservés plus de cinq ans.1)
-Art. 27 *
-
-…
-
-Art. 28 *
+Art. 27–28 *
 
 …
 
@@ -730,14 +708,7 @@ Les redevances dues pour les autorisations supplémentaires de danse, spectacle 
 la préfète seront perçues à partir du 1er juillet 1994 selon le nouveau droit.
 3
 
-1)
-
 Les redevances payées auparavant seront prises en compte.
-Ancien alinéa 3
-
-935.111
-
-14
 
 Art. 31
 Abrogation de textes législatifs
@@ -745,10 +716,19 @@ Abrogation de textes législatifs
 Les textes législatifs suivants sont abrogés:
 1.
 2.
-3.
+
+1)
 
 ordonnance du 23 mars 1983 sur l'hôtellerie et la restauration,
 ordonnance du 23 mars 1983 sur le fonds de l'hôtellerie et de la restauration et
+
+Ancien alinéa 3
+
+935.111
+3.
+
+14
+
 ordonnance du 10 juillet 1985 sur l'exploitation à titre professionnel des
 établissements de danse et de spectacles ainsi que sur le jeu dans les
 établissements de l'hôtellerie et de la restauration.
@@ -1043,6 +1023,7 @@ Décision
 19.09.2018
 19.09.2018
 20.11.2019
+17.02.2021
 
 16
 Entrée en vigueur
@@ -1089,6 +1070,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2020
+01.04.2021
 
 Elément
 
@@ -1139,6 +1121,7 @@ Art. 25 al. 4
 Titre T2
 Art. T2-1
 Art. 18d1
+Art. 18b al. 1
 
 modifié
 introduit
@@ -1183,6 +1166,7 @@ modifié
 introduit
 introduit
 introduit
+modifié
 
 18-066
 18-066
@@ -1227,10 +1211,36 @@ introduit
 18-066
 18-066
 19-084
+21-017
 
 17
+Décision
+17.02.2021
+17.02.2021
 
 935.111
+Entrée en vigueur
+01.04.2021
+01.04.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 20 al. 1
+Art. 20 al. 4
+
+modifié
+modifié
+
+21-017
+21-017
+
+935.111
+
+18
 
 Tableau des modifications par disposition
 Elément
@@ -1263,6 +1273,7 @@ Titre 4
 Art. 18
 Art. 18a
 Art. 18b
+Art. 18b al. 1
 Titre 5
 Art. 18c
 Art. 18d
@@ -1277,7 +1288,6 @@ Art. 19 al. 1, b
 Art. 19 al. 1, c
 Art. 19 al. 1, d
 Art. 19 al. 1, e
-Art. 19 al. 1, f
 
 13.04.1994
 19.09.2018
@@ -1305,11 +1315,11 @@ Art. 19 al. 1, f
 19.09.2018
 19.09.2018
 19.09.2018
+17.02.2021
 19.09.2018
 19.09.2018
 19.09.2018
 20.11.2019
-19.09.2018
 19.09.2018
 19.09.2018
 19.09.2018
@@ -1348,11 +1358,11 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2020
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1395,6 +1405,7 @@ titre modifié
 introduit
 introduit
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -1407,7 +1418,6 @@ modifié
 modifié
 abrogé
 modifié
-abrogé
 abrogé
 
 94-38
@@ -1436,6 +1446,7 @@ abrogé
 18-066
 18-066
 18-066
+21-017
 18-066
 18-066
 18-066
@@ -1450,16 +1461,16 @@ abrogé
 18-066
 18-066
 18-066
-18-066
+
+19
 
 935.111
-
-18
 
 Elément
 
 Décision
 
+Art. 19 al. 1, f
 Art. 19 al. 1, g
 Art. 19 al. 1, h
 Art. 19 al. 2
@@ -1468,11 +1479,13 @@ Art. 19 al. 3
 Art. 19 al. 4
 Art. 20 al. 1
 Art. 20 al. 1
+Art. 20 al. 1
 Art. 20 al. 1, a
 Art. 20 al. 1, b
 Art. 20 al. 1, c
 Art. 20 al. 2
 Art. 20 al. 3
+Art. 20 al. 4
 Art. 20 al. 4
 Art. 20 al. 4
 Art. 20 al. 4
@@ -1501,17 +1514,17 @@ Art. 27
 Art. 28
 Titre T1
 Art. T1-1
-Titre T2
-Art. T2-1
 
 19.09.2018
 19.09.2018
+19.09.2018
 20.03.2002
 19.09.2018
 19.09.2018
 19.09.2018
 26.02.2003
 19.09.2018
+17.02.2021
 19.09.2018
 19.09.2018
 19.09.2018
@@ -1520,6 +1533,7 @@ Art. T2-1
 20.03.2002
 26.02.2003
 19.09.2018
+17.02.2021
 01.04.2009
 01.04.2009
 01.04.2009
@@ -1545,18 +1559,18 @@ Art. T2-1
 01.04.2009
 09.04.2008
 09.04.2008
-19.09.2018
-19.09.2018
 
 Entrée en vigueur
 01.01.2019
 01.01.2019
+01.01.2019
 01.06.2002
 01.01.2019
 01.01.2019
 01.01.2019
 01.05.2003
 01.01.2019
+01.04.2021
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1565,6 +1579,7 @@ Entrée en vigueur
 01.06.2002
 01.05.2003
 01.01.2019
+01.04.2021
 01.07.2009
 01.07.2009
 01.07.2009
@@ -1590,8 +1605,6 @@ Entrée en vigueur
 01.07.2009
 01.07.2008
 01.07.2008
-01.01.2019
-01.01.2019
 
 Modification
 
@@ -1599,6 +1612,7 @@ Référence ROB
 
 abrogé
 abrogé
+abrogé
 modifié
 abrogé
 introduit
@@ -1606,22 +1620,24 @@ introduit
 modifié
 modifié
 modifié
-abrogé
-modifié
 modifié
 abrogé
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 modifié
 modifié
 abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+abrogé
 abrogé
 modifié
 modifié
@@ -1636,19 +1652,19 @@ introduit
 modifié
 abrogé
 abrogé
-introduit
-introduit
 introduit
 introduit
 
 18-066
 18-066
+18-066
 02-24
 18-066
 18-066
 18-066
 03-31
 18-066
+21-017
 18-066
 18-066
 18-066
@@ -1657,6 +1673,7 @@ introduit
 02-24
 03-31
 18-066
+21-017
 09-44
 09-44
 09-44
@@ -1682,5 +1699,31 @@ introduit
 09-44
 08-42
 08-42
+
+935.111
+
+20
+
+Elément
+
+Décision
+
+Titre T2
+Art. T2-1
+
+19.09.2018
+19.09.2018
+
+Entrée en vigueur
+01.01.2019
+01.01.2019
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+
 18-066
 18-066

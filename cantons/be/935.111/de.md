@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.111"
 title: "Gastgewerbeverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/99813/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19503"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 935.111
 
 Gastgewerbeverordnung (GGV)
-vom 13.04.1994 (Stand 01.01.2020)
+vom 13.04.1994 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9, 47 und 55 des Gastgewerbegesetzes vom 11. November
@@ -222,15 +222,7 @@ nicht als Gastgewerbebetriebe erkennbar sind und in der Regel nur vorangemeldete
 935.111
 
 3 Laser und Lichteffekte, Verstärkeranlagen *
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-Art. 14 *
+Art. 12–14 *
 
 …
 
@@ -245,11 +237,7 @@ Unschädlichkeit durch einen Bericht einer sachverständigen Stelle nachgewiesen
 3
 
 Die verantwortliche Person sorgt dafür, dass Verstärkeranlagen den zulässigen Schalldruckpegel nicht überschreiten. *
-Art. 16 *
-
-…
-
-Art. 17 *
+Art. 16–17 *
 
 …
 
@@ -275,10 +263,6 @@ Aufwand bereitgestellt werden kann, müssen geeignete Massnahmen zur Vermeidung 
 
 Strengere Vorschriften der Gemeinden bleiben vorbehalten.
 
-935.111
-
-6
-
 4 Überzeit und Freinächte *
 Art. 18
 
@@ -286,6 +270,11 @@ Frei wählbare Verlängerungen der Überzeit im Durchschreibeverfahren *
 1
 Die Bewilligungen für frei wählbare Verlängerungen müssen spätestens zur
 Polizeistunde ausgefüllt sein.
+
+935.111
+
+6
+
 2
 
 Sie sind am folgenden Tag der Bewilligungsbehörde oder einer anderen, von
@@ -307,8 +296,7 @@ Kantonspolizei können in einem elektronischen Abrufverfahren auf das System
 zugreifen.
 Art. 18b * Zuständigkeit zur Bewilligung von Freinächten
 1
-Das Amt für Berner Wirtschaft (beco) bewilligt kantonale Freinächte aufgrund
-von Ereignissen, die mehr als einen Verwaltungskreis betreffen.
+Das Amt für Wirtschaft (AWI) bewilligt kantonale Freinächte aufgrund von Ereignissen, die mehr als einen Verwaltungskreis betreffen. *
 2
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter bewilligt regionale
@@ -323,26 +311,25 @@ Art. 18c * Zivilrechtliche Berechtigung
 1
 Als zivilrechtlich berechtigt gelten
 a
-b
-c
 
 Eigentümerinnen und Eigentümer, sofern sie den Betrieb nicht vermietet
 haben,
+b
 Mieterinnen und Mieter oder Pächterinnen und Pächter,
+c
 Personen, die zumindest zu einem Drittel an der entsprechenden
 Betriebsgesellschaft beteiligt sind,
-
-7
-
-935.111
-
 d
-
 Personen, die einen Arbeitsvertrag mit dem Betrieb abgeschlossen haben
 und über ein umfassendes Weisungsrecht zur Betriebsführung verfügen.
 2
 Die Bewilligungsbehörde überprüft die zivilrechtliche Berechtigung in der Regel anhand der Unterschrift der Eigentümerin oder des Eigentümers auf dem
 Gesuchsformular.
+
+7
+
+935.111
+
 3
 
 Liegt die Unterschrift nicht vor, ist die zivilrechtliche Berechtigung mit anderen
@@ -382,23 +369,25 @@ Art. 18e * Mehrere Betriebe
 1
 Eine verantwortliche Person kann mehr als einen Betrieb führen, sofern sie
 a
+b
+c
+
 1)
 
 die zivilrechtliche Berechtigung nachweist,
+mehrmals pro Woche zu im Voraus bestimmten Zeiten in ihren Betrieben
+anwesend ist,
+mit einer geeigneten Organisation dafür sorgt, dass die Angestellten über
+die für ihre Aufgaben erforderlichen Qualifikationen verfügen.
+
 BSG 551.411
 
 935.111
 
 8
 
-b
-
-mehrmals pro Woche zu im Voraus bestimmten Zeiten in ihren Betrieben
-anwesend ist,
-c
-mit einer geeigneten Organisation dafür sorgt, dass die Angestellten über
-die für ihre Aufgaben erforderlichen Qualifikationen verfügen.
 2
+
 Die Höchstzahl der gleichzeitig geführten Betriebe hängt insbesondere von ihrer räumlichen Distanz, den Betriebsarten und den fachlichen Qualifikationen
 der verantwortlichen Person ab.
 3
@@ -430,30 +419,24 @@ Art. 19
 Ein gastgewerblicher Fähigkeitsausweis oder eine andere anerkannte Ausbildung ist nicht erforderlich für *
 a*
 b*
-c*
-d*
-e*
-f*
 
 öffentliche Gastgewerbebetriebe von Spitälern, Alters- und Pflegeheimen,
 dem GGG unterstellte Begegnungsstätten, die mit ehrenamtlich tätigen
 Mitarbeiterinnen und Mitarbeitern geführt werden,
-…
-öffentliche Gastgewerbebetriebe ausserhalb von Ortschaften im Wanderoder Skigebiet mit nicht mehr als 50 Sitzplätzen und einem einfachen
+c* …
+d * öffentliche Gastgewerbebetriebe ausserhalb von Ortschaften im Wanderoder Skigebiet mit nicht mehr als 50 Sitzplätzen und einem einfachen
 Speiseangebot,
+e–h *
 …
-…
+i
+Betriebe mit Betriebsbewilligung E.
+2
+…*
 
 9
 
 935.111
 
-g* …
-h* …
-i
-Betriebe mit Betriebsbewilligung E.
-2
-…*
 3
 
 Die Bewilligungsbehörde kann in besonderen Fällen ganz oder teilweise
@@ -472,7 +455,7 @@ Stellenbeschrieben verlangen. *
 Art. 20
 Anerkennung
 1
-Das beco anerkennt Abschlüsse bernischer Berufsverbände als bernische Fähigkeitsausweise, wenn *
+Das AWI anerkennt Abschlüsse bernischer Berufsverbände als bernische Fähigkeitsausweise, wenn *
 die Voraussetzungen von Artikel 20 GGG1) erfüllt sind;
 …
 der Kursbesuch nicht Voraussetzung für die Zulassung zur Prüfung ist
@@ -493,18 +476,8 @@ c*
 
 4
 
-Das beco stellt zudem auf Gesuch hin die Bescheinigungen aus, die nach
-dem Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit2) erforderlich sind. *
-
-1)
-2)
-
-BSG 935.11
-SR 0.142.112.681
-
-935.111
-
-10
+Das AWI stellt zudem auf Gesuch hin die Bescheinigungen aus, die nach dem
+Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit2) erforderlich sind. *
 
 5a Schutz vor Passivrauchen *
 Art. 20a * Öffentlich zugängliche Innenräume
@@ -513,12 +486,21 @@ Als öffentlich zugänglich gelten alle für die Allgemeinheit zugänglichen Inn
 unterstehen.
 2
 
-Zu den öffentlich zugänglichen Innenräumen gehören
-
 a
+1)
+2)
+
+Zu den öffentlich zugänglichen Innenräumen gehören
+Verkehrsflächen wie Korridore oder Treppen, Aufzüge sowie Toiletten,
+BSG 935.11
+SR 0.142.112.681
+
+935.111
+
+10
+
 b
 
-Verkehrsflächen wie Korridore oder Treppen, Aufzüge sowie Toiletten,
 Festzelte und Wintergärten, auch wenn Seitenwände geöffnet werden
 können.
 3
@@ -557,11 +539,7 @@ Die Fläche der Fumoirs eines Betriebs darf höchstens einen Drittel der Bodenfl
 Art. 20d * Zutritt zu Fumoirs
 1
 Der Zutritt zu Fumoirs ist Personen unter 18 Jahren verboten.
-
-11
 2
-
-935.111
 
 Das Zutrittsalter ist am Eingang deutlich anzuschreiben.
 
@@ -571,6 +549,10 @@ Fumoirs sind in der Betriebsbewilligung aufzuführen.
 2
 
 Die Bewilligungsbehörde kann im Einzelfall Abweichungen von Artikel 20c Absatz 2 bewilligen, wenn besondere Verhältnisse dies erfordern, wie zum Beispiel bestehende bauliche Gegebenheiten oder eine grosse Anzahl von Gästen.
+
+11
+
+935.111
 
 6 Alkohol *
 Art. 21 *
@@ -590,11 +572,7 @@ der Einschluss von Getränken in ein Gesamtangebot, sofern der Getränkeanteil i
 
 d
 
-Art. 22 *
-
-…
-
-Art. 23 *
+Art. 22–23 *
 
 …
 
@@ -621,35 +599,35 @@ die bisherige Betriebsbewilligung,
 eine Kopie des gastgewerblichen Fähigkeitsausweises,
 ein Auszug aus dem Strafregister,
 eine Kopie des Arbeitsvertrags, wenn der Betrieb im Angestelltenverhältnis geführt werden soll,
+e * der Nachweis der zivilrechtlichen Berechtigung, wenn die Eigentümerin
+oder der Eigentümer das Gesuchsformular nicht unterzeichnet hat.
+3
+Dem Gesuch um Eröffnung eines neuen Betriebs sind beizulegen
+a*
+b
+c
+d
+e
+
+ein Betriebskonzept mit Hinweis auf einen allfälligen Alkoholausschank
+und ein allfälliges Musikkonzept,
+die gewünschten Betriebszeiten,
+eine Liste aller Ausschankräume und Bewirtungsmöglichkeiten im Freien
+mit der Grundfläche in Quadratmetern und der Anzahl Sitzplätze,
+eine Liste der Gästezimmer und der hotelmässig bewirtschafteten Appartements,
+Grundriss- und Schnittpläne sowie
 
 935.111
 
 12
 
-e*
-
-der Nachweis der zivilrechtlichen Berechtigung, wenn die Eigentümerin
-oder der Eigentümer das Gesuchsformular nicht unterzeichnet hat.
-3
-Dem Gesuch um Eröffnung eines neuen Betriebs sind beizulegen
-a*
-
-ein Betriebskonzept mit Hinweis auf einen allfälligen Alkoholausschank
-und ein allfälliges Musikkonzept,
-b
-die gewünschten Betriebszeiten,
-c
-eine Liste aller Ausschankräume und Bewirtungsmöglichkeiten im Freien
-mit der Grundfläche in Quadratmetern und der Anzahl Sitzplätze,
-d
-eine Liste der Gästezimmer und der hotelmässig bewirtschafteten Appartements,
-e
-Grundriss- und Schnittpläne sowie
 f
+
 ein Situationsplan.
-4
 Dem Gesuch für eine Einzelbewilligung ist ein Jugendschutzkonzept und das
 allfällige Musikkonzept beizulegen. *
+4
+
 5
 
 Auf Aufforderung der Gemeinde oder des Regierungsstatthalteramts sind insbesondere nachzureichen: *
@@ -678,21 +656,9 @@ vor dem geplanten Anlass. *
 
 Auszüge aus dem Strafregister und Mitteilungen von Strafurteilen dürfen
 längstens fünf Jahre aufbewahrt werden.1)
-Art. 27 *
+Art. 27–28 *
 
 …
-
-Art. 28 *
-
-…
-
-1)
-
-Entspricht dem bisherigen Absatz 3
-
-13
-
-935.111
 
 8 Übergangs- und Schlussbestimmungen
 Art. 29
@@ -710,7 +676,14 @@ Recht bezogen.
 Für Zusatzbewilligungen für Tanz, Unterhaltung und Überzeit sowie für
 Jahresbewilligung der Regierungsstatthalterin oder des Regierungsstatthalters
 werden die Abgaben ab 1. Juli 1994 nach neuem Recht bezogen.
+1)
+
+Entspricht dem bisherigen Absatz 3
+
+13
 3
+
+935.111
 
 Bereits früher bezahlte Abgaben werden angerechnet.
 
@@ -742,17 +715,15 @@ Art. T2-1 *
 1
 Artikel 18f ist ab dem 1. Juli 2019 anwendbar.
 
-935.111
 Bern, 13. April 1994
 
-14
 Im Namen des Regierungsrates
 Der Präsident: Fehr
 Der Staatsschreiber: Nuspliger
 
-15
-
 935.111
+
+14
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -975,7 +946,7 @@ BAG-Fundstelle
 18-066
 18-066
 
-935.111
+15
 Beschluss
 19.09.2018
 19.09.2018
@@ -1019,8 +990,11 @@ Beschluss
 19.09.2018
 19.09.2018
 20.11.2019
+17.02.2021
+17.02.2021
+17.02.2021
 
-16
+935.111
 Inkrafttreten
 01.01.2019
 01.01.2019
@@ -1064,6 +1038,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2020
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. 10a
@@ -1108,6 +1085,9 @@ Art. 25 Abs. 4
 Titel T2
 Art. T2-1
 Art. 18d1
+Art. 18b Abs. 1
+Art. 20 Abs. 1
+Art. 20 Abs. 4
 
 Änderung
 eingefügt
@@ -1152,6 +1132,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 18-066
@@ -1196,10 +1179,13 @@ BAG-Fundstelle
 18-066
 18-066
 19-084
-
-17
+21-017
+21-017
+21-017
 
 935.111
+
+16
 
 Änderungstabelle - nach Artikel
 Element
@@ -1229,6 +1215,7 @@ Titel 4
 Art. 18
 Art. 18a
 Art. 18b
+Art. 18b Abs. 1
 Titel 5
 Art. 18c
 Art. 18d
@@ -1244,7 +1231,6 @@ Art. 19 Abs. 1, c
 Art. 19 Abs. 1, d
 Art. 19 Abs. 1, e
 Art. 19 Abs. 1, f
-Art. 19 Abs. 1, g
 
 Beschluss
 13.04.1994
@@ -1273,11 +1259,11 @@ Beschluss
 19.09.2018
 19.09.2018
 19.09.2018
+17.02.2021
 19.09.2018
 19.09.2018
 19.09.2018
 20.11.2019
-19.09.2018
 19.09.2018
 19.09.2018
 19.09.2018
@@ -1317,11 +1303,11 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
 01.01.2019
 01.01.2019
 01.01.2019
 01.01.2020
-01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1362,6 +1348,7 @@ Titel geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1374,7 +1361,6 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
 aufgehoben
 aufgehoben
 
@@ -1405,6 +1391,7 @@ BAG-Fundstelle
 18-066
 18-066
 18-066
+21-017
 18-066
 18-066
 18-066
@@ -1420,10 +1407,10 @@ BAG-Fundstelle
 18-066
 18-066
 18-066
-18-066
 
-935.111
+17
 Element
+Art. 19 Abs. 1, g
 Art. 19 Abs. 1, h
 Art. 19 Abs. 2
 Art. 19 Abs. 2
@@ -1431,11 +1418,13 @@ Art. 19 Abs. 3
 Art. 19 Abs. 4
 Art. 20 Abs. 1
 Art. 20 Abs. 1
+Art. 20 Abs. 1
 Art. 20 Abs. 1, a
 Art. 20 Abs. 1, b
 Art. 20 Abs. 1, c
 Art. 20 Abs. 2
 Art. 20 Abs. 3
+Art. 20 Abs. 4
 Art. 20 Abs. 4
 Art. 20 Abs. 4
 Art. 20 Abs. 4
@@ -1467,8 +1456,9 @@ Art. T1-1
 Titel T2
 Art. T2-1
 
-18
+935.111
 Beschluss
+19.09.2018
 19.09.2018
 20.03.2002
 19.09.2018
@@ -1476,6 +1466,7 @@ Beschluss
 19.09.2018
 26.02.2003
 19.09.2018
+17.02.2021
 19.09.2018
 19.09.2018
 19.09.2018
@@ -1484,6 +1475,7 @@ Beschluss
 20.03.2002
 26.02.2003
 19.09.2018
+17.02.2021
 01.04.2009
 01.04.2009
 01.04.2009
@@ -1514,12 +1506,14 @@ Beschluss
 
 Inkrafttreten
 01.01.2019
+01.01.2019
 01.06.2002
 01.01.2019
 01.01.2019
 01.01.2019
 01.05.2003
 01.01.2019
+01.04.2021
 01.01.2019
 01.01.2019
 01.01.2019
@@ -1528,6 +1522,7 @@ Inkrafttreten
 01.06.2002
 01.05.2003
 01.01.2019
+01.04.2021
 01.07.2009
 01.07.2009
 01.07.2009
@@ -1558,6 +1553,7 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 eingefügt
@@ -1565,11 +1561,13 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -1602,12 +1600,14 @@ eingefügt
 
 BAG-Fundstelle
 18-066
+18-066
 02-24
 18-066
 18-066
 18-066
 03-31
 18-066
+21-017
 18-066
 18-066
 18-066
@@ -1616,6 +1616,7 @@ BAG-Fundstelle
 02-24
 03-31
 18-066
+21-017
 09-44
 09-44
 09-44
@@ -1643,3 +1644,7 @@ BAG-Fundstelle
 08-42
 18-066
 18-066
+
+935.111
+
+18
