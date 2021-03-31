@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Verordnung vom 15. Oktober 2008 über den Nationalen Polizeiindex (Polizeiindex-Verordnung)"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20190101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-701-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den Nationalen Polizeiindex
 
 (Polizeiindex-Verordnung)
 
-vom 15. Oktober 2008 (Stand am 1. Januar 2019)
+vom 15. Oktober 2008 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -159,7 +159,12 @@ Der oder die Datenschutzbeauftragte kann die Protokollierung zu folgenden Zwecke
 
 ###### Art. 12 Datensicherheit
 
-<sup>1</sup> Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni 1993[^18] zum Bundesgesetz über den Datenschutz, die Bundesinformatikverordnung vom 26. September 2003[^19] sowie die Weisungen des Informatikrates Bund vom 27. September 2004 über die Informatiksicherheit in der Bundesverwaltung.
+<sup>1</sup>
+
+Für die Gewährleistung der Datensicherheit gelten:
+
+- a. die Verordnung vom 14. Juni 1993[^18] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^19].[^20]
 
 <sup>2</sup> Die angeschlossenen Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um den Zugriff unbefugter Personen auf die Daten zu verhindern.
 
@@ -184,7 +189,7 @@ Die Kantone übernehmen:
 
 ###### Art. 15 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 22. November 2006[^20] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
+Die Verordnung vom 22. November 2006[^21] über den Pilotbetrieb des Nationalen Polizeiindexes wird aufgehoben.
 
 ###### Art. 16 Inkrafttreten
 
@@ -344,5 +349,6 @@ Anhang
 [^16]: SR 361.0
 [^17]: [AS 2008 2229 4943 Ziff. I 21 6305 Anhang Ziff. 17, 2009 6937 Anhang 4 Ziff. II 18. AS 2013 855 Art. 57]. Siehe heute: die V vom 8. März 2013 (SR 362.0).
 [^18]: SR 235.11
-[^19]: [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011 (SR 172.010.58).
-[^20]: [AS 2006 4875, 2008 3215]
+[^19]: SR 120.73
+[^20]: Fassung gemäss Anhang Ziff. 21 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^21]: [AS 2006 4875, 2008 3215]

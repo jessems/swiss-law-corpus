@@ -4,8 +4,8 @@ sr: "361.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/701"
 title: "Ordonnance du 15 octobre 2008 sur l'index national de police"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20190101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/701/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-701-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur l’index national de police
 
-du 15 octobre 2008 (Etat le 1<sup>er</sup> janvier 2019)
+du 15 octobre 2008 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -156,7 +156,12 @@ Le conseiller à la protection des données peut utiliser le procès-verbal aux 
 
 ###### Art. 12 Sécurité des données
 
-<sup>1</sup> La sécurité des données est garantie par l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^20], l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans l’administration fédérale[^21], ainsi que les directives du CI du 27 septembre 2004 concernant la sécurité informatique dans l’administration fédérale.
+<sup>1</sup>
+
+La sécurité des données est garantie par:
+
+- a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^20];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^21].[^22]
 
 <sup>2</sup> Les organes rattachés à l’index prennent les mesures nécessaires du point de vue organisationnel et technique, conformément aux dispositions de la législation sur la protection des données, pour empêcher les tiers non autorisés d’accéder aux données.
 
@@ -181,7 +186,7 @@ Les cantons assument:
 
 ###### Art. 15 Abrogation du droit en vigueur
 
-L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^22] est abrogée.
+L’ordonnance du 22 novembre 2006 sur l’exploitation pilote de l’index national de police[^23] est abrogée.
 
 ###### Art. 16 Entrée en vigueur
 
@@ -201,7 +206,7 @@ X = accès
 
 vide = pas d’accès
 
-## Etat-major fedpol
+## État-major fedpol
 
 |  | Identification de personnes | Date de l’inscription | Motif de l’inscription | Autorité compétente | Source des informations |
 |---|---|---|---|---|---|
@@ -223,7 +228,7 @@ vide = pas d’accès
 
 |  | Identification de personnes | Date de l’inscription | Motif de l’inscription | Autorité compétente | Source des informations |
 |---|---|---|---|---|---|
-| Berne, protection de l’Etat | X | X | X | X | X |
+| Berne, protection de l’État | X | X | X | X | X |
 | Berne, terrorisme | X | X | X | X | X |
 | Berne, criminalité économique | X | X | X | X | X |
 | CCECI | X | X | X | X | X |
@@ -231,7 +236,7 @@ vide = pas d’accès
 | Antenne Lausanne | X | X | X | X | X |
 | Antenne Lugano | X | X | X | X | X |
 | Conseiller à la protection des données | X | X | X | X | X |
-| Etat-major opérationnel du procureur général (EMO-PG) | X | X | X | X | X |
+| État-major opérationnel du procureur général (EMO-PG) | X | X | X | X | X |
 
 ## Coopération policière internationale
 
@@ -244,7 +249,7 @@ vide = pas d’accès
 
 |  | Identification de personnes | Date de l’inscription | Motif de l’inscription | Autorité compétente | Source des informations |
 |---|---|---|---|---|---|
-| Unité Evaluation de la menace | X | X | X | X | X |
+| Unité Évaluation de la menace | X | X | X | X | X |
 | Division Sécurité des personnes | X | X | X | X | X |
 | Commissariat Sécurité des magistrats et des représentations étrangères | X | X | X | X | X |
 | Commissariat Sécurité des visiteurs étrangers | X | X | X | X | X |
@@ -290,14 +295,14 @@ vide = pas d’accès
 
 |  | Identification de personnes | Date de l’inscription | Motif de l’inscription | Autorité compétente | Source des informations |
 |---|---|---|---|---|---|
-| Coordinateurs d’engagement de la centrale de situation et d’engagement (Etat-major Séc. Mil.) | X | X | X | X | X |
+| Coordinateurs d’engagement de la centrale de situation et d’engagement (État-major Séc. Mil.) | X | X | X | X | X |
 | Engagement sof des centrales d’engagement (PM Rég) | X | X | X | X | X |
 | Of et sof de police judiciaire des centrales d’engagement (PM Rég) | X | X | X | X | X |
 | Police militaire de la circulation, sof des centrales d’engagement (PM Rég) | X | X | X | X | X |
-| S spéc PM Séc Mil: Détachement de reconnaissance PM et Etat-major | X | X | X | X | X |
+| S spéc PM Séc Mil: Détachement de reconnaissance PM et État-major | X | X | X | X | X |
 | PM ter | X | X | X | X | X |
 
-## Etat-major de l’armée/Chancellerie fédérale
+## État-major de l’armée/Chancellerie fédérale
 
 |  | Identification de personnes | Date de l’inscription | Motif de l’inscription | Autorité compétente | Source des informations |
 |---|---|---|---|---|---|
@@ -329,11 +334,11 @@ vide = pas d’accès
 
 [^1]: RS 361
 [^2]: RS 361.2
-[^3]: Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
-[^4]: Nouvelle teneur selon le ch. II 17 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
+[^3]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
+[^4]: Nouvelle teneur selon le l’annexe 4 ch. II 17 de l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 [^5]: RS 351.1
 [^6]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4613).
-[^7]: Nouvelle teneur selon le ch. 5 de l’annexe 3 à l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
+[^7]: Nouvelle teneur selon l’annexe 3 ch. 5 de l’O du 4 mars 2011 sur le contrôles de sécurité relatifs aux personnes, en vigueur depuis le 1er avr. 2011 (RO 2011 1031).
 [^8]: RS 120
 [^9]: RS 361.2
 [^10]: RS 360.2
@@ -347,5 +352,6 @@ vide = pas d’accès
 [^18]: RS 361.0
 [^19]: [RO 2008 2229 4943 ch. I 21 6305 annexe ch. 17, 2009 6937 annexe 4 ch. II 18. RO 2013 855 art. 57]. Voir actuellement l’O du 8 mars 2013 (RS 362.0).
 [^20]: RS 235.11
-[^21]: [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 (RS 172.010.58).
-[^22]: [RO 2006 4875, 2008 3215]
+[^21]: RS 120.73
+[^22]: Nouvelle teneur selon l’annexe ch. 21 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^23]: [RO 2006 4875, 2008 3215]
