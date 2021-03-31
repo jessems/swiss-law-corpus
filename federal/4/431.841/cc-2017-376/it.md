@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Ordinanza del 9 giugno 2017 sul Registro federale degli edifici e delle abitazioni (OREA)"
 short: "OREA"
 lang: "it"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20170701/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20170701-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2017-376-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul Registro federale degli edifici e delle abitazioni
 
 (OREA)
 
-del 9 giugno 2017 (Stato 1° luglio 2017)
+del 9 giugno 2017 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -254,9 +254,12 @@ L’UST pubblica in Internet i dati del REA del livello di autorizzazione all’
 
 # Sezione 4: Sicurezza dei dati
 
-###### Art. 18
+###### Art. 18[^9]
 
-La sicurezza dei dati è disciplinata nell’ordinanza del 14 giugno 1993[^9] relativa alla legge federale sulla protezione dei dati e nell’ordinanza del 9 dicembre 2011[^10] sull’informatica nell’Amministrazione federale.
+La sicurezza dei dati è disciplinata:
+
+- a. nell’ordinanza del 14 giugno 1993[^10] relativa alla legge federale sulla protezione dei dati;
+- b. nell’ordinanza del 27 maggio 2020[^11] sui ciber-rischi.
 
 # Sezione 5: Disposizioni finali
 
@@ -285,7 +288,7 @@ Allegato 1
 | Numero dell’edificio attribuito dal Cantone o dal comune | A |
 | Comune politico | A |
 | Riferimento ai fondi | A |
-| Indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^11] | A |
+| Indicazione dell’indirizzo secondo gli articoli 26*a* e 26*b* ONGeo[^12] | A |
 | Categoria dell’edificio | A |
 | Stato dell’edificio (progettato, terminato, demolito) | A |
 | Data o periodo di costruzione e data o periodo di demolizione dell’edificio | A |
@@ -303,7 +306,7 @@ Allegato 1
 | Stato dell’abitazione (progettato, terminato, demolito) | A |
 | Dimensioni dell’abitazione (superficie) | B |
 | Struttura dell’abitazione (numero di locali, equipaggiata di cucina, su più piani) | B |
-| Destinazione dell’abitazione (secondo la LASec[^12]) | B |
+| Destinazione dell’abitazione (secondo la LASec[^13]) | B |
 | Limitazione d’uso dell’abitazione (secondo la LASec) | B |
 | Informazioni concernenti i progetti di costruzione |  |
 | Identificatore del progetto di costruzione (EPROID) attribuito dall’UST | B |
@@ -326,13 +329,13 @@ Allegato 2
 
 I
 
-L’ordinanza del 31 maggio 2000[^13] sul Registro federale degli edifici e delle abitazioni è abrogata.
+L’ordinanza del 31 maggio 2000[^14] sul Registro federale degli edifici e delle abitazioni è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^14]
+...[^15]
 
 [^1]: RS 431.01
 [^2]: RS 700
@@ -342,9 +345,10 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^6]: RS 510.625
 [^7]: RS 431.012.1
 [^8]: RS 431.09
-[^9]: RS 235.11
-[^10]: RS 172.010.58
-[^11]: RS 510.625
-[^12]: RS 702
-[^13]: [RU 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 all. n. 7, 2012 4707]
-[^14]: Le mod. possono essere consultate alla RU 2017 3459.
+[^9]: Nuovo testo giusta l’all. n. 25 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^10]: RS 235.11
+[^11]: RS 120.73
+[^12]: RS 510.625
+[^13]: RS 702
+[^14]: [RU 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 all. n. 7, 2012 4707]
+[^15]: Le mod. possono essere consultate alla RU 2017 3459.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/376"
 title: "Verordnung vom 9. Juni 2017 über das eidgenössische Gebäude- und Wohnungsregister (VGWR)"
 short: "VGWR"
 lang: "de"
-version: "2017-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20170701/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20170701-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/376/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2017-376-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das eidgenössische Gebäude- und Wohnungsregister
 
 (VGWR)
 
-vom 9. Juni 2017 (Stand am 1. Juli 2017)
+vom 9. Juni 2017 (Stand am 1. April 2021) (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -254,9 +254,12 @@ Das BFS veröffentlicht die Daten des GWR der Stufe A nach Anhang 1 im Internet.
 
 # 4. Abschnitt: Datensicherheit
 
-###### Art. 18
+###### Art. 18[^9]
 
-Für die Datensicherheit gelten die Bestimmungen der Verordnung vom 14. Juni 1993[^9] zum Bundesgesetz über den Datenschutz und der Bundesinformatikverordnung vom 9. Dezember 2011[^10].
+Für die Datensicherheit gelten:
+
+- a. die Verordnung vom 14. Juni 1993[^10] zum Bundesgesetz über den Datenschutz;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^11].
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -285,7 +288,7 @@ Anhang 1
 | Gebäudenummer des Kantons oder der Gemeinde | A |
 | Politische Gemeinde | A |
 | Referenz zu den Grundstücken | A |
-| Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^11] | A |
+| Adressierungsangaben nach Artikel 26*a* und 26*b* GeoNV[^12] | A |
 | Gebäudekategorie | A |
 | Gebäudestatus (projektiert, erstellt, abgebrochen) | A |
 | Baudatum oder -periode und Abbruchdatum oder -periode des Gebäudes | A |
@@ -304,7 +307,7 @@ Anhang 1
 | Wohnungsdimensionen (Fläche) | B |
 | Wohnungsstruktur (Anzahl Zimmer, Kocheinrichtung, mehrstöckig) | B |
 | Nutzungsart der Wohnung | B |
-| Nutzungseinschränkung der Wohnung (im Sinne von ZWG[^12]) | B |
+| Nutzungseinschränkung der Wohnung (im Sinne von ZWG[^13]) | B |
 | Bauprojektinformationen |  |
 | Bauprojektidentifikator des BFS (EPROID) | B |
 | Politische Gemeinde | B |
@@ -326,13 +329,13 @@ Anhang 2
 
 I
 
-Die Verordnung vom 31. Mai 2000[^13] über das eidgenössische Gebäude- und Wohnungsregister wird aufgehoben.
+Die Verordnung vom 31. Mai 2000[^14] über das eidgenössische Gebäude- und Wohnungsregister wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^14]
+...[^15]
 
 [^1]: SR 431.01
 [^2]: SR 700
@@ -342,9 +345,10 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^6]: SR 510.625
 [^7]: SR 431.012.1
 [^8]: SR 431.09
-[^9]: SR 235.11
-[^10]: SR 172.010.58
-[^11]: SR 510.625
-[^12]: SR 702
-[^13]: [AS 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 Anhang Ziff. 7, 2012 4707]
-[^14]: Die Änderungen können unter AS 2017 3459 konsultiert werden.
+[^9]: Fassung gemäss Anhang Ziff. 25 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^10]: SR 235.11
+[^11]: SR 120.73
+[^12]: SR 510.625
+[^13]: SR 702
+[^14]: [AS 2000 1555, 2004 3367, 2005 3381, 2007 3399 6719 Anhang Ziff. 7, 2012 4707]
+[^15]: Die Änderungen können unter AS 2017 3459 konsultiert werden.
