@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.111"
 title: "Verordnung über Produktion und Vermarktung in der Landwirtschaft"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/101243/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201968/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19740"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Produktion und Vermarktung in der Landwirtschaft (PVLV)
-vom 05.11.1997 (Stand 01.01.2016)
+vom 05.11.1997 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 51 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni
@@ -125,7 +125,7 @@ e
 den Antrag und die Unterschrift.
 2
 Das LANAT stimmt die Projektförderung soweit erforderlich auf andere kantonale Massnahmen ab und nimmt insbesondere bei sektorübergreifenden Verbundprojekten und regionalen Grossverbundprojekten Rücksprache mit dem
-Amt für Berner Wirtschaft oder dem Amt für Gemeinden und Raumordnung. *
+Amt für Wirtschaft oder dem Amt für Gemeinden und Raumordnung. *
 3
 
 …*
@@ -138,15 +138,15 @@ Art. 6 *
 Kontrolle der Primärproduktion von Lebensmitteln tierischer Herkunft und der Schlachtung *
 1
 Die Kontrolle der Primärproduktion von Lebensmitteln tierischer Herkunft und
-der Schlachtung obliegt dem Kantonalen Veterinärdienst. *
+der Schlachtung obliegt dem Amt für Veterinärwesen. *
 2
 
-Die Mitarbeiterinnen und Mitarbeiter des Kantonalen Veterinärdienstes üben
-ihre Funktionen als Organe der gerichtlichen Polizei aus. *
+Die Mitarbeiterinnen und Mitarbeiter des Amtes für Veterinärwesen üben ihre
+Funktionen als Organe der gerichtlichen Polizei aus. *
 3
 
-Der Kantonale Veterinärdienst zeigt Widerhandlungen gegen Vorschriften des
-Lebensmittelrechts der Strafverfolgungsbehörde an. In leichten Fällen kann er
+Das Amt für Veterinärwesen zeigt Widerhandlungen gegen Vorschriften des
+Lebensmittelrechts der Strafverfolgungsbehörde an. In leichten Fällen kann es
 auf eine Strafanzeige verzichten. *
 4
 
@@ -169,41 +169,7 @@ der Milchwirtschaft fördern. *
 
 Die Beratung der einzelnen Marktteilnehmerinnen und -teilnehmer erfolgt im
 Auftragsverhältnis.
-Art. 7 *
-
-…
-
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 9a *
-
-…
-
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
+Art. 7–14 * …
 
 4 Tierproduktion
 Art. 15
@@ -220,11 +186,7 @@ Artikel 22 schliesst den nutztierbezogenen Kontrollaufwand mit ein.
 
 Die Kontrollen sind soweit als möglich zu koordinieren.
 
-Art. 15a *
-
-…
-
-Art. 15b *
+Art. 15a–15b *
 
 …
 
@@ -232,11 +194,8 @@ Art. 16 *
 Vermarktungsbeiträge *
 1
 Den Produzentinnen und Produzenten von beitragsberechtigten Schlachttieren der Rinder-, Schaf- und Ziegengattung oder Mastremonten können Beiträge in Form von Grund- und Transportbeiträgen ausgerichtet werden. *
-
-5
 2
 
-910.111
 Beiträge werden nur gewährt für Tiere, die
 
 a
@@ -247,13 +206,26 @@ b * aus der Berg- oder Hügelzone stammen und in einem vom LANAT bewilligten Sch
 3
 Die Tiere müssen ausserdem
 a
+b*
+
+1)
+2)
 
 aus Betrieben stammen, welche den ökologischen Leistungsnachweis gemäss der Verordnung vom 7. Dezember 1998 über die Direktzahlungen
 an die Landwirtschaft (Direktzahlungsverordnung, DZV2)) erbringen,
-b * vor der Veräusserung, soweit die Rindergattung betroffen ist, mindestens
+vor der Veräusserung, soweit die Rindergattung betroffen ist, mindestens
 drei Monate oder, soweit die Schaf- und Ziegenhaltung betroffen ist, zwei
 Monate auf dem eigenen Betrieb gehalten worden sein.
+
+SR 916.341
+SR 910.13
+
+5
+
+910.111
+
 4
+
 Für Schafe und Ziegen werden die Beiträge nach Absatz 1 zudem nur
 gewährt, wenn je Betrieb jährlich mindestens vier Tiere vermarktet werden. *
 5
@@ -285,20 +257,10 @@ Absatz 2 SV können Beiträge ausgerichtet werden. *
 Die Beiträge richten sich nach der Zahl der mit Protokoll abgerechneten Tiere.
 Die Beiträge betragen
 a
-1)
-2)
-
-für Grossviehmarktorte höchstens zehn Franken je Stück,
-SR 916.341
-SR 910.13
-
-910.111
-
-6
-
 b
 c
 
+für Grossviehmarktorte höchstens zehn Franken je Stück,
 für Kälbermarktorte höchstens fünf Franken je Bankkalb,
 für Schafmarktorte höchstens drei Franken je Schaf.
 3
@@ -318,6 +280,11 @@ Das LANAT kann mit repräsentativen Produzenten- oder Branchenorganisationen wie
 Durchführung der Marktorganisation an anerkannten öffentlichen Marktorten
 gemäss Artikel 6 Absatz 2 SV sowie zur Übernahme von Dienstleistungen im
 öffentlichen Interesse abschliessen. Leistungsaufwand, welcher bereits anderweitig abgegolten wird, wird nicht vergütet.
+
+910.111
+
+6
+
 Art. 17a * Ausbildungsbeiträge
 1
 An die Ausbildung junger Schweizer Pferde kann ein Beitrag von höchstens
@@ -351,11 +318,6 @@ beim Abrechnungsbüro des Marktorts einzureichen. *
 Beitragsgesuche nach Artikel 16 Absatz 2 Buchstabe b sind für Tiere der Rindergattung spätestens 90 Tage und für Tiere der Schaf- und Ziegengattung
 spätestens ein Jahr nach dem Schlachttag beim LANAT einzureichen; dieses
 kann für bestimmte Tierkategorien die Jahresfrist abkürzen. *
-
-7
-
-910.111
-
 4
 
 Beitragsgesuche nach Artikel 17 Absätze 3 und 4 sind zu Beginn des Beitragsjahres bzw. spätestens 30 Tage vor dem Anlass beim LANAT einzureichen. Gesuche nach Artikel 17 Absatz 3 müssen ein Budget der Aufwendungen
@@ -372,14 +334,18 @@ landwirtschaftlichen Beiträgen erforderlich sind, und führen auch Feldkontroll
 durch; die Erhebungsstellenleiterin oder der Erhebungsstellenleiter bestätigt
 nur die Prüfung, aber nicht die Richtigkeit der Daten. *
 2
+3
 
 Das LANAT macht stichprobeweise Nachkontrollen. *
-
-3
 
 Falls die Gesuchstellerin oder der Gesuchsteller zugleich Beiträge nach der
 Naturschutzgesetzgebung geltend macht, oder wenn dies aus andern Gründen
 gerechtfertigt erscheint, ist die Kontrolle mit anderen Organen zu koordinieren.
+
+7
+
+910.111
+
 4
 
 Die Einhaltung der Regeln hinsichtlich des ökologischen Leistungsnachweises, der besonders tierfreundlichen Haltung landwirtschaftlicher Nutztiere, des
@@ -398,29 +364,32 @@ Art. 20 *
 2. Auszahlung *
 1
 Das LANAT richtet die Beiträge aus, wenn die Voraussetzungen des Bundesrechts erfüllt sind. *
-
-1)
-
-SR 910.133
-
-910.111
-
-8
-
 2
 
 Die Gesuche um Ausrichtung von Direktzahlungen sind spätestens am Erhebungsdatum gemäss der eidgenössischen Verordnung vom 7. Dezember 1998
-über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung1)) über die vom LANAT bezeichnete Internetseite
+über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung2)) über die vom LANAT bezeichnete Internetseite
 auf einem gesicherten elektronischen Erfassungssystem zu hinterlegen. *
 3
 
 Sie sind entweder mit einer qualifizierten elektronischen Signatur nach Artikel
 2 Buchstabe c des Bundesgesetzes vom 19. Dezember 2003 über Zertifizierungsdienste im Bereich der elektronischen Signatur (Bundesgesetz über die
-elektronische Signatur, ZertES2)) zu versehen oder mit einem unterzeichneten,
+elektronische Signatur, ZertES3)) zu versehen oder mit einem unterzeichneten,
 der Erhebungsstelle der Gemeinde bis zum Datum nach Absatz 2 einzureichenden Übersichtsblatt zu bestätigen. *
 4
 
 Das LANAT stellt den Bewirtschafterinnen und Bewirtschaftern die Zugangsdaten und allfällige Nachfristansetzungen zur Datenbearbeitung an die von ihnen angegebene Mailadresse oder per Post zu. Die Beitragsverfügungen werden per Post zugestellt und sind über die Zugangsdaten auch im Internet einsehbar. *
+1)
+2)
+3)
+
+SR 910.133
+SR 919.117.71
+SR 943.03
+
+910.111
+
+8
+
 Art. 21
 
 Finanzhilfen und Abgeltungen
@@ -447,17 +416,7 @@ Das LANAT wählt eine Fachkommission für Obst und Beeren von höchstens
 sieben Mitgliedern als beratendes Organ.
 Art. 23a *
 
-1)
-2)
-
 …
-
-SR 919.117.71
-SR 943.03
-
-9
-
-910.111
 
 6 Datenzugriff und Rechtspflege
 Art. 24 *
@@ -484,24 +443,29 @@ Bewirtschafter erfordern: *
 a
 b
 c
-d
-e
-f
 
 das Amt für Gemeinden und Raumordnung,
 das Amt für Wasser und Abfall,
 die Bienenkommissarinnen und -kommissare,
+
+9
+
+910.111
+
+d
+e
+f*
+
 die Erhebungsstellen der Gemeinden,
 die Fondation Rurale Interjurassienne,
 die Trägerschaften von Projekten, die nach der eidgenössischen Verordnung vom 4. April 2001 über die regionale Förderung der Qualität und der
 Vernetzung von ökologischen Ausgleichsflächen in der Landwirtschaft
-(Öko-Qualitätsverordnung, ÖQV1)) gefördert werden,
+(Öko-Qualitätsverordnung, ÖQV)1) gefördert werden,
 g
 die Kontrollorganisationen,
 h
 die Regierungsstatthalterämter,
-i
-die Rechtsabteilung der Volkswirtschaftsdirektion.
+i * die Rechtsabteilung der Wirtschafts-, Energie- und Umweltdirektion.
 4
 Es führt eine Liste mit den individuell festgelegten Zugriffsberechtigungen
 sämtlicher interner und externer Personen. *
@@ -510,34 +474,36 @@ sämtlicher interner und externer Personen. *
 Die Steuerverwaltung und die zuständige Stelle des LANAT beschränken den
 Zugriff im Abrufverfahren so, dass den abrufenden Stellen sachlich höchstens
 diejenigen Daten zur Verfügung stehen, die sie zu ihrer Aufgabenerfüllung benötigen.
-1)
-
-SR 910.14
-
-910.111
-
-10
-
 Art. 25
 Rechtspflege *
 1
 Gegen Beitragsverfügungen des LANAT nach den Artikeln 15 und 20 kann innert 30 Tagen bei diesem Einsprache erhoben werden. *
 2
 
-Verfügungen des Kantonalen Laboratoriums können innert 30 Tagen mit Beschwerde bei der Gesundheits- und Fürsorgedirektion angefochten werden. *
+Verfügungen des Kantonalen Laboratoriums können innert 30 Tagen mit Beschwerde bei der Wirtschafts-, Energie- und Umweltdirektion angefochten werden. *
 3
 
 Verfügungen und Einspracheverfügungen des LANAT können innert 30 Tagen
-mit Beschwerde bei der Volkswirtschaftsdirektion angefochten werden. *
+mit Beschwerde bei der Wirtschafts-, Energie- und Umweltdirektion angefochten werden. *
 4
 
 Das Verfahren richtet sich nach den Vorschriften des Gesetzes vom 23. Mai
-1989 über die Verwaltungsrechtspflege (VRPG1)). *
+1989 über die Verwaltungsrechtspflege (VRPG)2). *
 
 7 Übergangs- und Schlussbestimmungen
 Art. 26
 
+1)
+2)
+
+SR 910.14
+BSG 155.21
+
 …
+
+910.111
+
+10
 
 Art. 27
 Viehversicherungskassen
@@ -559,8 +525,6 @@ Folgende Erlasse werden aufgehoben:
 5.
 6.
 
-1)
-
 Verordnung vom 17. November 1993 über die Ausrichtung von Direktzahlungen für die Landwirtschaft,
 Reglement vom 23. April 1954 für die Kantonale Zentralstelle für Obstbau,
 Verordnung vom 9. November 1965 zum Bundesgesetz vom 2. Oktober
@@ -570,12 +534,6 @@ Kontroll- und Beratungsdienst und den Eutergesundheitsdienst,
 Viehversicherungsverordnung vom 21. Dezember 1988,
 Verordnung vom 17. Januar 1990 über die Ausrichtung von Beiträgen an
 Nutztierhalter.
-
-BSG 155.21
-
-11
-
-910.111
 
 Art. 29
 Inkrafttreten
@@ -590,6 +548,11 @@ Bis Ende 2009 kann der Kantonsanteil nach Artikel 6a Absatz 2 bis zu 40 Prozent 
 
 Die Kundendaten des per 1. Januar 2007 aufgehobenen Milchwirtschaftlichen
 Inspektions- und Beratungsdienstes (MIBD) über die Qualitätskontrolle der Verkehrsmilch werden zum Zweck der bundesrechtlich vorgeschriebenen Kontrollen an die vom Bund beauftragten Nachfolgeorganisationen übertragen.
+
+11
+
+910.111
+
 3
 
 Die Kundendaten des MIBD über die milchwirtschaftliche Beratung werden
@@ -993,17 +956,17 @@ geändert
 geändert
 Titel geändert
 geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
+Titel geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 Titel geändert
-geändert
 aufgehoben
 geändert
 geändert
@@ -1014,8 +977,8 @@ geändert
 geändert
 Titel geändert
 geändert
-geändert
 Titel geändert
+geändert
 
 BAG-Fundstelle
 03-97
@@ -1313,6 +1276,15 @@ Beschluss
 04.11.2015
 04.11.2015
 04.11.2015
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 910.111
 Inkrafttreten
@@ -1326,6 +1298,15 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Art. 24 Abs. 4
@@ -1338,6 +1319,15 @@ Art. 6 Abs. 4
 Art. 6a
 Art. 6a Abs. 1
 Art. 6a Abs. 2
+Art. 5 Abs. 2
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 24 Abs. 3, f
+Art. 24 Abs. 3, i
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 25 Abs. 4
 
 Änderung
 eingefügt
@@ -1350,6 +1340,15 @@ eingefügt
 Titel geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-63
@@ -1362,6 +1361,15 @@ BAG-Fundstelle
 15-91
 15-91
 15-91
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
+21-017
 
 910.111
 
@@ -1392,6 +1400,7 @@ Art. 5 Abs. 1
 Art. 5 Abs. 2
 Art. 5 Abs. 2
 Art. 5 Abs. 2
+Art. 5 Abs. 2
 Art. 5 Abs. 3
 Titel 3
 Titel 3
@@ -1402,15 +1411,14 @@ Art. 6
 Art. 6
 Art. 6 Abs. 1
 Art. 6 Abs. 1
+Art. 6 Abs. 1
 Art. 6 Abs. 2
 Art. 6 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 3
 Art. 6 Abs. 4
-Art. 6a
-Art. 6a
-Art. 6a
-Art. 6a
 
 Beschluss
 05.11.1997
@@ -1436,6 +1444,7 @@ Beschluss
 26.02.2003
 22.11.2003
 19.05.2004
+17.02.2021
 29.06.2011
 25.10.2006
 04.11.2015
@@ -1446,14 +1455,13 @@ Beschluss
 04.11.2015
 27.01.1999
 04.11.2015
+17.02.2021
 27.01.1999
 04.11.2015
+17.02.2021
 06.09.2000
 04.11.2015
-04.11.2015
-06.09.2000
-25.10.2006
-25.10.2006
+17.02.2021
 04.11.2015
 
 Inkrafttreten
@@ -1480,6 +1488,7 @@ Inkrafttreten
 01.05.2003
 01.01.2004
 01.08.2004
+01.04.2021
 01.08.2011
 01.01.2007
 01.01.2016
@@ -1490,18 +1499,18 @@ Inkrafttreten
 01.01.2016
 01.05.1999
 01.01.2016
+01.04.2021
 01.05.1999
 01.01.2016
+01.04.2021
 01.01.2002
 01.01.2016
-01.01.2016
-01.01.2002
-01.01.2007
-01.01.2007
+01.04.2021
 01.01.2016
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1538,11 +1547,10 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
-Titel geändert
-Titel geändert
+geändert
+geändert
+eingefügt
 
 BAG-Fundstelle
 97-110
@@ -1568,6 +1576,7 @@ BAG-Fundstelle
 03-31
 03-97
 04-41
+21-017
 11-63
 06-117
 15-91
@@ -1578,18 +1587,21 @@ BAG-Fundstelle
 15-91
 99-17
 15-91
+21-017
 99-17
 15-91
+21-017
 00-70
 15-91
-15-91
-00-70
-06-117
-06-117
+21-017
 15-91
 
 17
 Element
+Art. 6a
+Art. 6a
+Art. 6a
+Art. 6a
 Art. 6a Abs. 1
 Art. 6a Abs. 1
 Art. 6a Abs. 1
@@ -1631,13 +1643,13 @@ Art. 16 Abs. 2, b
 Art. 16 Abs. 3, b
 Art. 16 Abs. 4
 Art. 16 Abs. 6
-Art. 17
-Art. 17
-Art. 17
-Art. 17 Abs. 1
 
 910.111
 Beschluss
+06.09.2000
+25.10.2006
+25.10.2006
+04.11.2015
 22.10.2003
 19.05.2004
 04.11.2015
@@ -1679,12 +1691,12 @@ Beschluss
 29.06.2011
 22.08.2007
 22.08.2007
-19.05.2004
-19.05.2004
-22.08.2007
-06.09.2000
 
 Inkrafttreten
+01.01.2002
+01.01.2007
+01.01.2007
+01.01.2016
 01.01.2004
 01.08.2004
 01.01.2016
@@ -1726,12 +1738,12 @@ Inkrafttreten
 01.08.2011
 01.01.2008
 01.01.2008
-01.08.2004
-01.08.2004
-01.01.2008
-01.01.2002
 
 Änderung
+eingefügt
+geändert
+Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1765,20 +1777,20 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 Titel geändert
 geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-Titel geändert
-Titel geändert
 geändert
 
 BAG-Fundstelle
+00-70
+06-117
+06-117
+15-91
 03-97
 04-41
 15-91
@@ -1820,13 +1832,13 @@ BAG-Fundstelle
 11-63
 07-83
 07-83
-04-41
-04-41
-07-83
-00-70
 
 910.111
 Element
+Art. 17
+Art. 17
+Art. 17
+Art. 17 Abs. 1
 Art. 17 Abs. 4
 Art. 17a
 Art. 18
@@ -1864,17 +1876,17 @@ Art. 24 Abs. 2
 Art. 24 Abs. 2
 Art. 24 Abs. 3
 Art. 24 Abs. 3
+Art. 24 Abs. 3, f
+Art. 24 Abs. 3, i
 Art. 24 Abs. 4
 Art. 25
-Art. 25 Abs. 1
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 25 Abs. 2
-Art. 25 Abs. 2
-Art. 25 Abs. 3
 
 18
 Beschluss
+19.05.2004
+19.05.2004
+22.08.2007
+06.09.2000
 22.08.2007
 22.08.2007
 19.05.2004
@@ -1912,16 +1924,16 @@ Beschluss
 29.06.2011
 19.05.2004
 29.06.2011
+17.02.2021
+17.02.2021
 29.06.2011
-27.01.1999
-27.01.1999
-19.05.2004
-27.01.1999
-25.10.2006
-29.10.2008
 27.01.1999
 
 Inkrafttreten
+01.08.2004
+01.08.2004
+01.01.2008
+01.01.2002
 01.01.2008
 01.01.2008
 01.08.2004
@@ -1959,20 +1971,20 @@ Inkrafttreten
 01.08.2011
 01.08.2004
 01.08.2011
+01.04.2021
+01.04.2021
 01.08.2011
-01.01.1999
-01.01.1999
-01.08.2004
-01.05.1999
-01.01.2007
-01.01.2009
 01.01.1999
 
 Änderung
-eingefügt
-eingefügt
 geändert
 Titel geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2006,16 +2018,16 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 eingefügt
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
+04-41
+04-41
+07-83
+00-70
 07-83
 07-83
 04-41
@@ -2053,21 +2065,26 @@ BAG-Fundstelle
 11-63
 04-41
 11-63
+21-017
+21-017
 11-63
-99-17
-99-17
-04-41
-99-17
-06-117
-08-122
 99-17
 
 19
 Element
+Art. 25 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 2
+Art. 25 Abs. 2
+Art. 25 Abs. 2
 Art. 25 Abs. 3
 Art. 25 Abs. 3
 Art. 25 Abs. 3
 Art. 25 Abs. 3
+Art. 25 Abs. 3
+Art. 25 Abs. 3
+Art. 25 Abs. 4
 Art. 25 Abs. 4
 Art. 25 Abs. 4
 Art. 26 Abs. 1
@@ -2077,24 +2094,42 @@ Art. T1-1
 
 910.111
 Beschluss
+27.01.1999
+19.05.2004
+27.01.1999
+25.10.2006
+29.10.2008
+17.02.2021
+27.01.1999
 22.11.2003
 19.05.2004
 25.10.2006
 29.10.2008
+17.02.2021
 27.01.1999
 25.10.2006
+17.02.2021
 27.01.1999
 19.05.2004
 25.10.2006
 25.10.2006
 
 Inkrafttreten
+01.01.1999
+01.08.2004
+01.05.1999
+01.01.2007
+01.01.2009
+01.04.2021
+01.01.1999
 01.01.2004
 01.08.2004
 01.01.2007
 01.01.2009
+01.04.2021
 01.05.1999
 01.01.2007
+01.04.2021
 01.01.1999
 01.08.2004
 01.01.2007
@@ -2107,18 +2142,36 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+99-17
+04-41
+99-17
+06-117
+08-122
+21-017
+99-17
 03-97
 04-41
 06-117
 08-122
+21-017
 99-17
 06-117
+21-017
 99-17
 04-41
 06-117
