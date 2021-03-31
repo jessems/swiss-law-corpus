@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/3/1"
 title: "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2020-02-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/3/1/versions/2142/show_as_json"
+version: "2021-04-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/3/1/versions/2230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7542"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung \*
 
 (Gesundheitsberufeverordnung, GesBV)
 
-Vom 12.08.2008 (Stand 01.02.2020)
+Vom 12.08.2008 (Stand 01.04.2021)
 
 Der Regierungsrat,
 
@@ -239,7 +239,7 @@ erlässt:
 
 <sup>1</sup> (Es sind die Berufsbezeichnungen und die notwendigen beruflichen Qualifikationen, sodann Bestimmungen zum Tätigkeitsgebiet und besondere Berufsausübungsbestimmungen aufgeführt.) \*
 
-- a. \* Apothekerin oder Apotheker: 1. eidg. Diplom oder ein von der Medizinalberufekommission (MEBEKO) als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel. Mit Bewilligung der Hauptabteilung sind Apothekerinnen und Apotheker, die über eine genügende fachliche Aus- und Weiterbildung verfügen, befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren Impfungen gegen Grippe, Impfungen gegen Frühsommer-Meningoenzephalitis (FSME) und Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch einen Arzt erfolgt ist, vorzunehmen;
+- a. \* Apothekerin oder Apotheker: 1. eidg. Diplom oder ein von der Medizinalberufekommission (MEBEKO) als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel. Mit Bewilligung der Hauptabteilung sind Apothekerinnen und Apotheker, die über eine genügende fachliche Aus- und Weiterbildung verfügen, befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren Impfungen gegen Grippe, Impfungen gegen Frühsommer-Meningoenzephalitis (FSME), Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn die erste Impfung durch einen Arzt erfolgt ist, sowie Impfungen gegen Covid-19 vorzunehmen;
 - b. \* Ärztin oder Arzt: 1. eidg. Diplom oder ein von der MEBEKO als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
 - c. \* …
 - d. \* Chiropraktorin oder Chiropraktor: 1. eidg. Diplom oder ein von der MEBEKO als gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
@@ -395,6 +395,7 @@ SBE XI/1 9
 | 21.01.2020 | 01.02.2020 | Art. A1-1 Abs. 1, q. | geändert | SBE 2020 02 |
 | 21.01.2020 | 01.02.2020 | Art. A1-1 Abs. 1, r. | geändert | SBE 2020 02 |
 | 21.01.2020 | 01.02.2020 | Art. A1-1 Abs. 1, s. | geändert | SBE 2020 02 |
+| 16.03.2021 | 01.04.2021 | Art. A1-1 Abs. 1, a. | geändert | SBE 2021 08 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -486,6 +487,7 @@ SBE XI/1 9
 | Art. A1-1 Abs. 1 | 21.01.2020 | 01.02.2020 | geändert | SBE 2020 02 |
 | Art. A1-1 Abs. 1, a. | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Art. A1-1 Abs. 1, a. | 21.01.2020 | 01.02.2020 | geändert | SBE 2020 02 |
+| Art. A1-1 Abs. 1, a. | 16.03.2021 | 01.04.2021 | geändert | SBE 2021 08 |
 | Art. A1-1 Abs. 1, b. | 19.12.2017 | 01.01.2018 | geändert | SBE 2017 34 |
 | Art. A1-1 Abs. 1, c. | 16.09.2008 | 01.09.2008 | geändert | SBE XI/1 32 |
 | Art. A1-1 Abs. 1, c. | 19.12.2017 | 01.01.2018 | aufgehoben | SBE 2017 34 |
