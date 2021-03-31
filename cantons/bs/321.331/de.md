@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5194/show_as_json"
+version: "2021-04-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 1. März 2021)
+Vom 3. November 2020 (Stand 1. April 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -29,23 +29,9 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 
-###### § 2 Erhebung von Kontaktdaten
+###### § 2 \* …
 
-<sup>1</sup> Bei der Erhebung von Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage hat die Betreiberin bzw. der Betreiber oder die Organisatorin bzw. der Organisator mittels Kontrolle des Identitätsausweises oder anderweitig die Richtigkeit der erhobenen Daten zu gewährleisten.
-
-###### § 3 Schliessung von Restaurationsbetrieben \*
-
-<sup>1</sup> Restaurationsbetriebe sind für das Publikum geschlossen. \*
-
-<sup>2</sup> Davon ausgenommen sind: \*
-
-- a) \* Betriebs- und Schulkantinen;
-- b) \* Gassenküchen und ähnliche Angebote;
-- c) \* an Hotels angeschlossene Restaurants für Hotelgäste;
-- d) \* Lieferdienste für Mahlzeiten;
-- e) \* Take-Away einschliesslich Foodtrucks.
-
-<sup>3</sup> … \*
+###### § 3 \* …
 
 ###### § 3a Einrichtungen im Sportbereich \*
 
@@ -57,13 +43,7 @@ beschliesst:
 
 <sup>3</sup> Die Nutzung von Turnhallen und Hallenbädern sowie Innenräumen von sonstigen Sportanlagen und Sportstadien ist für Prüfungen zur Erlangung eines Studien- oder Lehrabschlusses bei Bildungsgängen im Bereich Sport, Tanz, Bewegung und Gesundheit zulässig. \*
 
-###### § 3b \* Schliessung von weiteren Einrichtungen und Betrieben
-
-<sup>1</sup> Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das Publikum geschlossen:
-
-- a) Spielsalons und Casinos;
-- b ) \* Innenräume von Freizeit- und Unterhaltungseinrichtungen (namentlich Bowling- und Billiardcenter) mit Ausnahme von Jugendtreffpunkten;
-- c) \* Bordell- und Erotikbetriebe, Cabarets und ähnliche Lokale. Prostitution ist verboten.
+###### § 3b \* …
 
 ###### § 3c \* …
 
@@ -78,9 +58,7 @@ beschliesst:
 
 <sup>3</sup> Weitere Ausnahmen können im kantonalen Schutzkonzept für die Volksschulen geregelt werden. \*
 
-###### § 5 Strafbestimmung
-
-<sup>1</sup> Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 2 - 3b verletzt, wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. \*
+###### § 5 \* …
 
 *Schlussbestimmung*
 
@@ -93,7 +71,6 @@ KB 04.11.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.11.2020 | 04.11.2020 | Erlass | Erstfassung | KB 04.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 | Titel geändert | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 1 | geändert | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2 | geändert | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. a) | eingefügt | KB 21.11.2020 |
@@ -101,7 +78,6 @@ KB 04.11.2020
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3b | eingefügt | KB 21.11.2020 |
 | 15.12.2020 | 21.12.2020 | § 3 Abs. 3 | aufgehoben | KB 19.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 3b Abs. 1, lit. c) | geändert | KB 19.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 3c | aufgehoben | KB 19.12.2020 |
@@ -115,13 +91,18 @@ KB 04.11.2020
 | 24.02.2021 | 01.03.2021 | § 4 Abs. 2, lit. a) | geändert | KB 27.02.2021 |
 | 24.02.2021 | 01.03.2021 | § 4 Abs. 2, lit. b) | geändert | KB 27.02.2021 |
 | 24.02.2021 | 01.03.2021 | § 4 Abs. 3 | eingefügt | KB 27.02.2021 |
+| 30.03.2021 | 01.04.2021 | § 2 | aufgehoben | KB 31.03.2021 |
+| 30.03.2021 | 01.04.2021 | § 3 | aufgehoben | KB 31.03.2021 |
+| 30.03.2021 | 01.04.2021 | § 3b | aufgehoben | KB 31.03.2021 |
+| 30.03.2021 | 01.04.2021 | § 5 | aufgehoben | KB 31.03.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.11.2020 | 04.11.2020 | Erstfassung | KB 04.11.2020 |
-| § 3 | 19.11.2020 | 23.11.2020 | Titel geändert | KB 21.11.2020 |
+| § 2 | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
+| § 3 | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
 | § 3 Abs. 1 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
 | § 3 Abs. 2 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
 | § 3 Abs. 2, lit. a) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
@@ -135,17 +116,18 @@ KB 04.11.2020
 | § 3a Abs. 2 | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 3a Abs. 2<sup>bis</sup> | 24.02.2021 | 01.03.2021 | aufgehoben | KB 27.02.2021 |
 | § 3a Abs. 3 | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
-| § 3b | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3b | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
 | § 3b Abs. 1, lit. b ) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 3b Abs. 1, lit. c) | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
 | § 3c | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
 | § 4 Abs. 2, lit. a) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 4 Abs. 2, lit. b) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 4 Abs. 3 | 24.02.2021 | 01.03.2021 | eingefügt | KB 27.02.2021 |
+| § 5 | 30.03.2021 | 01.04.2021 | aufgehoben | KB 31.03.2021 |
 | § 5 Abs. 1 | 19.01.2021 | 23.01.2021 | geändert | KB 20.01.2021 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
-[^5]: Die Befristung für die §§ 3 - 4 wird neu bis 31. März 2021 festgelegt (RRB vom 24.02.2021, KB 27.02.2021)
+[^5]: Die Befristung für die §§ 3a - 4 wird neu bis 30. April 2021 festgelegt (RRB vom 30. 03.2021, KB 31.03.2021)
