@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2014/325"
 title: "Ordonnance du 6 juin 2014 concernant les systèmes d'information du service vétérinaire public (OSIVét)"
 short: "OSIVét"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2014-325-20200701-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/325/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2014-325-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>concernant les systèmes d’information <br>du service vétérin
 
 (OSIVét)
 
-du 6 juin 2014 (Etat le 1<sup>er</sup> juillet 2020)
+du 6 juin 2014 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -363,19 +363,19 @@ Les autorités ou les laboratoires agréés qui ont saisi des données dans ASAN
 
 ###### Art. 28 Sécurité informatique
 
-<sup>1</sup> Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 9 décembre 2011 sur l’informatique dans l’administration fédérale[^34].
+<sup>1</sup> Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^34].[^35]
 
-<sup>2</sup> Les dispositions régissant la sécurité informatique du système doivent être intégrées dans les contrats de maintenance d’ASAN, d’ALIS et de Fleko conclues avec des tiers et dans les conventions d’utilisation passées avec les cantons.[^35]
+<sup>2</sup> Les dispositions régissant la sécurité informatique du système doivent être intégrées dans les contrats de maintenance d’ASAN, d’ALIS et de Fleko conclues avec des tiers et dans les conventions d’utilisation passées avec les cantons.[^36]
 
 <sup>3</sup> Les cantons et les laboratoires agréés veillent à la sécurité informatique dans leur domaine d’activité.
 
 ###### Art. 29 Archivage et effacement des données
 
-<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^36].
+<sup>1</sup> L’archivage des données est régi par les dispositions de la loi du 26 juin 1998 sur l’archivage[^37].
 
 <sup>2</sup> Les données sont effacées au plus tard 30 ans après leur saisie.
 
-###### Art. 29a[^37] Financement d’ASAN et d’ALIS
+###### Art. 29a[^38] Financement d’ASAN et d’ALIS
 
 <sup>1</sup> Les coûts d’exploitation d’ASAN et d’ALIS sont supportés à raison d’un tiers par la Confédération et de deux tiers par les cantons. Les cantons participent à hauteur de 250 000 francs par année à la prise en charge des coûts du service technique.
 
@@ -396,10 +396,10 @@ L’OSAV édicte des directives techniques concernant notamment:
 - a. la spécification des interfaces et des mécanismes de transfert des données à d’autres sous-systèmes, aux systèmes d’information des cantons ou aux tiers mandatés;
 - b. la fréquence à laquelle les données doivent être transférées;
 - c. la standardisation du contenu des données et des listes de référence;
-- d.[^38] les exigences techniques et organisationnelles pour l’utilisation d’ASAN, d’ALIS et de Fleko;
+- d.[^39] les exigences techniques et organisationnelles pour l’utilisation d’ASAN, d’ALIS et de Fleko;
 - e. la forme et l’application de la liste des données contenues dans ASAN;
 - f. la forme et la structure des données d’analyses et des données standard d’ALIS;
-- g.[^39] la forme et l’application de la liste des données contenues dans Fleko.
+- g.[^40] la forme et l’application de la liste des données contenues dans Fleko.
 
 ###### Art. 31 Abrogation et modification d’autres actes
 
@@ -570,13 +570,13 @@ Annexe 3
 
 I
 
-L’ordonnance du 29 octobre 2008 concernant le Système d’information du Service vétérinaire public[^40] est abrogée.
+L’ordonnance du 29 octobre 2008 concernant le Système d’information du Service vétérinaire public[^41] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^41]
+…[^42]
 
 [^1]: RS 916.40
 [^2]: RS 817.0
@@ -611,11 +611,12 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^31]: RS 235.1
 [^32]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
 [^33]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^34]: RS 172.010.58
-[^35]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^36]: RS 152.1
-[^37]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^38]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^39]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
-[^40]: RO 2008 5589, 2013 3041 ch. I 14
-[^41]: Les mod. peuvent être consultées au RO 2014 1691.
+[^34]: RS 120.73
+[^35]: Nouvelle teneur selon l’annexe ch. 34 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^37]: RS 152.1
+[^38]: Introduit par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^40]: Introduite par le ch. I de l’O du 31 oct. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4543).
+[^41]: RO 2008 5589, 2013 3041 ch. I 14
+[^42]: Les mod. peuvent être consultées au RO 2014 1691.
