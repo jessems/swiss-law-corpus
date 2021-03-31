@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410"
 title: "Hochschulordnung der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2020-07-01"
-source: "https://zh.odat.ch/cc/414.410-109.html"
+version: "2021-04-01"
+source: "https://zh.odat.ch/cc/414.410-112.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23563"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -289,7 +289,7 @@ Die Hochschulleitung erlässt eine Hausordnung, die einen geordneten, für alle 
 
 <sup>3</sup> Bereiche sind Organisationseinheiten der dritten Ebene, die einer Abteilung des Prorektorats Ausbildung zugeordnet sind. Sie leisten fächer- und themenspezifische Beiträge für die Studiengänge und verantworten die Leistungen in ihrem Bereich.
 
-<sup>4</sup> Zentren sind Organisationseinheiten der dritten Ebene, die dem Prorektorat Forschung und Entwicklung oder einer Abteilung des Prorektorats Weiterbildung und Dienstleistungen zugeordnet sind. Sie bearbeiten Schwerpunkte ihres Leistungsbereichs und verantworten die damit zusammenhängenden Projekte.
+<sup>4</sup> Zentren sind Organisationseinheiten der dritten Ebene, die einer Abteilung des Prorektorats Forschung und Entwicklung oder des Prorektorats Weiterbildung und Dienstleistungen zugeordnet sind. Sie bearbeiten Schwerpunkte ihres Leistungsbereichs und verantworten die damit zusammenhängenden Projekte.[^4]
 
 <sup>5</sup> Teams sind Organisationseinheiten der dritten Ebene, die andere Organisationseinheiten bei der Leistungserbringung unterstützen. Sie erfüllen Steuerungsaufgaben und erbringen und verantworten interne Dienstleistungen.
 
@@ -403,7 +403,7 @@ Fachgruppen sind nach disziplinären Kriterien strukturierte ständige Arbeitsgr
 
 Die Kommissionen regeln Aufgaben und Organisation in einer Geschäftsordnung. Diese unterliegt der Genehmigung durch die Hochschulleitung. Die Genehmigung kann delegiert werden.
 
-### E. Schlussbestimmung[^4]
+### E. Schlussbestimmung[^5]
 
 ###### § 55 Inkrafttreten
 
@@ -412,4 +412,5 @@ Diese Hochschulordnung ersetzt diejenige vom 7. April 2008 und tritt nach der Ge
 [^1]: OS 73, 89; Begründung siehe ABl 2017-12-29. Vom Fachhochschulrat genehmigt am 12. Dezember 2017.
 [^2]: LS 414.10.
 [^3]: Fassung gemäss B vom 18. Dezember 2019 (OS 75, 273; ABl 2020-03-27). In Kraft seit 1. Juli 2020.
-[^4]: Eingefügt durch B vom 18. Dezember 2019 (OS 75, 273; ABl 2020-03-27). In Kraft seit 1. Juli 2020.
+[^4]: Fassung gemäss B vom 30. September 2020 (OS 76, 66; ABl 2020-12-24). In Kraft seit 1. April 2021.
+[^5]: Eingefügt durch B vom 18. Dezember 2019 (OS 75, 273; ABl 2020-03-27). In Kraft seit 1. Juli 2020.
