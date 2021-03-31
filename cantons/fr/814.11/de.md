@@ -1,25 +1,30 @@
 ---
 jurisdiction: "FR"
 number: "814.11"
-title: "Ausführungsverordnung zur Lärmschutz-Verordnung des Bundes"
+title: "Lärmschutz- und Schallverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/27239/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/206614/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5887"
 format: "pdf"
 ---
 
 814.11
-Ausführungsverordnung zur Lärmschutz-Verordnung des
-Bundes (AVLSV)
-vom 17.03.2009 (Fassung in Kraft getreten am 01.01.2009)
+Lärmschutz- und Schallverordnung (LSSV)
+vom 17.03.2009 (Fassung in Kraft getreten am 01.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz
 (USG);
 gestützt auf die Lärmschutz-Verordnung des Bundes vom 15. Dezember
 1986 (LSV);
+gestützt auf den 4. und 6. Abschnitt der Bundesverordnung vom 27. Februar
+2019 zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (V-NISSG);
 gestützt auf das Strassengesetz vom 15. Dezember 1967 (StrG);
+gestützt auf das Gesetz vom 24. September 1991 über die öffentlichen Gaststätten (ÖGG) und sein Ausführungsreglement vom 16. November 1992
+(ÖGR);
+gestützt auf das Raumplanungs- und Baugesetz vom 2. Dezember 2008
+(RPBG);
 auf Antrag der Raumplanungs-, Umwelt- und Baudirektion,
 
 beschliesst:
@@ -29,36 +34,34 @@ Gegenstand
 
 Art. 1
 1
-Diese Verordnung führt die Lärmschutz-Verordnung des Bundes vom
-15. Dezember 1986 (LSV) aus. Sie legt Folgendes fest:
-a) die Kompetenzen und Aufgaben der einzelnen kantonalen Behörden,
-die mit der Ausführung der Lärmschutzgesetzgebung betraut sind;
+Diese Verordnung führt die Lärmschutz-Verordnung des Bundes (LSV) und
+die Abschnitte 4 und 6 der Bundesverordnung zum Bundesgesetz über den
+Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (VNISSG) aus. Sie legt Folgendes fest:
+a) die Kompetenzen und Aufgaben der kantonalen und kommunalen Behörden, die mit der Ausführung der Gesetzgebung über den Lärmschutz
+und den Schutz vor schädlichem Schall betraut sind;
 b) die anwendbaren Verfahren;
 c) die Modalitäten der Beitragsleistungen für die Lärmsanierung von
 Gemeindestrassen und von Privatstrassen im Gemeingebrauch;
-d) die weiteren Ausführungsbestimmungen.
-2
-
-Zuständigkeiten
-
-Art. 2
-Raumplanungs-, Umwelt- und Baudirektion (RUBD)
-1
-Die Raumplanungs-, Umwelt- und Baudirektion (RUBD):
-a) ordnet Sanierungen an;
-b) gewährt Erleichterungen;
-
 1
 
 814.11
 
 Lärmschutz – V
 
-c)
-
-ordnet die Schalldämmung von lärmbelasteten Gebäuden durch die
+d) die weiteren Ausführungsbestimmungen.
+2
+Die in der Spezialgesetzgebung vorgesehenen Kompetenzen bleiben vorbehalten.
+2 Zuständigkeiten
+Art. 2
+Raumplanungs-, Umwelt- und Baudirektion (RUBD)
+1
+Die Raumplanungs-, Umwelt- und Baudirektion (RUBD):
+a) ordnet Sanierungen an;
+b) gewährt Erleichterungen;
+c) ordnet die Schalldämmung von lärmbelasteten Gebäuden durch die
 Eigentümerschaft an;
-d) legt die Fristen für die Ausführung der Massnahmen fest.
+d) legt die Fristen für die Ausführung der Massnahmen fest;
+e) sorgt für die Koordination zwischen den verschiedenen kantonalen Akteuren im Bereich des Lärmschutzes.
 2
 Sie entscheidet auf Stellungnahme der betroffenen Dienststellen. Sie kann
 die Ausführung ihrer Aufgaben dem Amt für Umwelt übertragen.
@@ -69,8 +72,7 @@ Amt für Umwelt (AfU)
 1
 Das Amt für Umwelt (AfU):
 a) ordnet Lärmmessungen an;
-b) kontrolliert die Einhaltung der Emissionsbegrenzungen und der
-Schallschutzmassnahmen, die von der RUBD oder der Oberamtsperson angeordnet wurden;
+b) kontrolliert die Einhaltung der Emissionsbegrenzungen und der Schallschutzmassnahmen, die von der RUBD oder der Oberamtsperson angeordnet wurden;
 c) ermittelt die Aussenlärmimmissionen ortsfester Anlagen oder ordnet
 deren Ermittlung an, wenn Grund zur Annahme besteht, dass die
 massgebenden Belastungsgrenzwerte überschritten werden oder ihre
@@ -83,82 +85,129 @@ g) koordiniert die Massnahmen im Bereich des Lärmschutzes;
 h) berät die Vollzugsbehörden;
 i)
 klärt die Öffentlichkeit auf;
-j)
-begutachtet die Planungsdossiers und Baubewilligungsgesuche in
-lärmbelasteten Gebieten;
-k) reicht dem Bundesamt für Umwelt auf Aufforderung hin die Lärmbelastungskataster ein;
-l)
-führt alle Aufgaben aus, die diese Verordnung nicht ausdrücklich einer
-andern Behörde überträgt.
-Art. 4
-Tiefbauamt (TBA)
-1
-Das Tiefbauamt (TBA):
-a) erstellt den Lärmbelastungskataster für die Kantonsstrassen, führt diesen nach und lässt ihn dem AfU zukommen;
-b) plant und verwirklicht die Lärmsanierung der Kantonsstrassen unter
-Einhaltung der von der Bundesgesetzgebung vorgegebenen Fristen.
 2
 
 814.11
 
 Lärmschutz – V
-2
 
+j)
+
+begutachtet die Planungsdossiers und Baubewilligungsgesuche in lärmbelasteten Gebieten;
+k) reicht dem Bundesamt für Umwelt auf Aufforderung hin die Lärmbelastungskataster ein;
+k1) kontrolliert die Einhaltung der Emissionsbegrenzungen nach den Artikeln 9 ÖGG sowie 21 und 27 V-NISSG;
+k2) begutachtet die Patentgesuche gemäss der Gesetzgebung über die öffentliche Gaststätten;
+k3) nimmt die Meldungen über Veranstaltungen mit elektroakustisch verstärktem Schall nach den Artikeln 20 Abs. 1 V-NISSG und 72 ÖGR
+entgegen;
+l)
+führt alle Aufgaben aus, die diese Verordnung nicht ausdrücklich einer
+andern Behörde überträgt.
+2
+Das AfU erstellt regelmässig einen Bericht über die kantonalen Prioritäten
+und Massnahmen im Bereich des Lärmschutzes. Der Bericht wird der RUBD
+zur Genehmigung unterbreitet; diese holt die Meinungen der betroffenen Direktionen ein.
+Art. 4
+Tiefbauamt (TBA)
+1
+Das Tiefbauamt (TBA):
+a) erstellt den Lärmbelastungskataster (einschliesslich Verkehrsdaten) für
+die Kantonsstrassen, führt diesen nach und lässt ihn dem AfU zukommen;
+b) plant und verwirklicht die Lärmsanierung der Kantonsstrassen unter
+Einhaltung der von der Bundesgesetzgebung vorgegebenen Fristen.
+2
 Es stellt sicher, dass die Lärmschutzvorgaben bei den Projekten für den
-Neu- und Ausbau von Kantonsstrassen, bei Massnahmen zur Verkehrsberuhigung und Geschwindigkeitsreduktion sowie bei Signalisationsvorhaben
-auf diesen Strassen berücksichtigt werden.
+Neu- und Ausbau von Kantonsstrassen, bei Massnahmen zur Verkehrsberuhigung und Geschwindigkeitsreduktion sowie bei Signalisationsvorhaben auf
+diesen Strassen berücksichtigt werden.
+Art. 4a
+Amt für Mobilität (MobA)
+1
+Das Amt für Mobilität (MobA) stellt auf Anfrage der zuständigen Behörden
+die Verkehrsdaten zur Verfügung.
+2
+Es prüft die Plausibilität der von Dritten gelieferten Verkehrsdaten.
+
+3
+
+814.11
+
+Lärmschutz – V
+
 Art. 5
 Bau- und Raumplanungsamt (BRPA)
 1
-Bei Verfahren zur Erschliessung von Bauzonen, die sich in einem lärmbe lasteten Gebiet befinden und für Gebäude mit lärmempfindlichen Räumen
+Bei Verfahren zur Erschliessung von Bauzonen, die sich in einem lärmbelasteten Gebiet befinden und für Gebäude mit lärmempfindlichen Räumen
 bestimmt sind, prüft das Bau- und Raumplanungsamt (BRPA) für die Anwendung von Artikel 30 LSV, ob die Bauzonen bereits erschlossen sind oder
 nicht.
 Art. 6
 Oberamtsperson
 1
-Im Baubewilligungsverfahren entscheidet die Oberamtsperson über die
-notwendigen Massnahmen im Zusammenhang mit dem Lärmschutz (Art.
-30, 31, 32 und 37a LSV).
+Die Oberamtsperson entscheidet im Rahmen der Anwendung der Raumplanungs- und Baugesetzgebung und der Gesetzgebung über öffentliche Gaststätten über die notwendigen Massnahmen im Zusammenhang mit dem
+Lärmschutz und dem Schutz vor schädlichem Schall. Sie wendet dabei die
+Richtlinien des Bundes an.
+2
+Sie nimmt die Meldungen über Veranstaltungen mit elektroakustisch verstärktem Schall nach Artikel 20 Abs. 1 V-NISSG entgegen.
+3
+Die Befugnisse der Oberamtsperson in Fragen der öffentlichen Ordnung
+bleiben vorbehalten.
+Art. 6a
+Kantonspolizei (Pol)
+1
+Die Kantonspolizei (Pol) kann Kontrollen und Messungen in Veranstaltungs- und Gewerbelokalen gemäss Artikel 27 Abs.1 V-NISSG durchführen.
+2
+Die Befugnisse der Kantonspolizei (Pol) in Fragen der öffentlichen Ordnung, des Strassenverkehrs und der öffentlichen Gaststätten bleiben vorbehalten.
 Art. 7
 Gemeinden
 1
 Die Gemeinden:
-a) erstellen den Lärmbelastungskataster für die Gemeindestrassen und
-Privatstrassen im Gemeingebrauch, führen diesen nach und lassen ihn
-dem AfU zukommen;
-b) planen und verwirklichen die Lärmsanierung der Gemeindestrassen
-und Privatstrassen im Gemeingebrauch, so dass die von der Bundesgesetzgebung vorgegebenen Fristen eingehalten werden.
-2
-Sie stellen sicher, dass die Lärmschutzvorgaben bei den Projekten für den
-Neu- und Ausbau von Gemeindestrassen und Privatstrassen im Gemeinge brauch, bei Massnahmen zur Verkehrsberuhigung und Geschwindigkeitsreduktion sowie bei Signalisationsvorhaben auf diesen Strassen berücksichtigt
-werden.
-3
-Die Gemeinden legen in den Zonennutzungsplänen und den einschlägigen
-Reglementen die Empfindlichkeitsstufe der verschiedenen Zonen fest.
-3
+a) erstellen den Lärmbelastungskataster (einschliesslich Verkehrsdaten)
+für die Gemeindestrassen und Privatstrassen im Gemeingebrauch, führen diesen nach und lassen ihn dem AfU zukommen;
+b) planen und verwirklichen die Lärmsanierung der Gemeindestrassen und
+Privatstrassen im Gemeingebrauch, so dass die von der Bundesgesetzgebung vorgegebenen Fristen eingehalten werden;
+c) begrenzen die Emissionen beweglicher Geräte und Maschinen und den
+Lärm, der diesen Emissionen gleichgestellt ist, indem sie in einem allgemein verbindlichen Reglement Betriebszeiten oder bauliche Massnahmen anordnen (Art. 4 LSV); die Richtlinien des Bundes, namentlich
+zum Baulärm, bleiben vorbehalten;
 
-Emissionsbegrenzungen und Sanierungen
-
-Art. 8
-Emissionsbegrenzungen (Art. 7 ff. LSV)
-1
-Emissionsbegrenzungen bei neuen oder geänderten ortsfesten Anlagen
-werden von der Verfügungsbehörde im Rahmen des massgeblichen Verfah rens festgelegt.
-
-3
+4
 
 814.11
 
 Lärmschutz – V
-2
 
+d)
+
+sorgen für die Einhaltung der Lärmschutzgesetzgebung im Bereich der
+Baupolizei (Art. 165 und 170 RPBG);
+e) führen unter den Bedingungen nach Artikel 9 Abs. 4 ÖGG bestimmte
+Kontrollen durch.
+2
+Sie stellen sicher, dass die Lärmschutzvorgaben bei den Projekten für den
+Neu- und Ausbau von Gemeindestrassen und Privatstrassen im Gemeingebrauch, bei Massnahmen zur Verkehrsberuhigung und Geschwindigkeitsreduktion sowie bei Signalisationsvorhaben auf diesen Strassen berücksichtigt
+werden.
+3
+Die Gemeinden legen in den Zonennutzungsplänen und den einschlägigen
+Reglementen die Empfindlichkeitsstufe der verschiedenen Zonen fest.
+4
+Die Gemeinden behandeln die Klagen in ihrem Zuständigkeitsbereich und
+bemühen sich dabei um eine Schlichtung. Auf ihr Ersuchen nimmt das AfU
+eine technische Bewertung der Immissionen vor. Erweist sich eine Sanierungsverfügung als nötig, so leiten die Gemeinden das Dossier an die RUBD
+weiter.
+5
+Die Befugnisse nach kommunalem Polizeirecht im Bereich der öffentlichen
+Ruhe bleiben vorbehalten.
+3 Emissionsbegrenzungen und Sanierungen
+Art. 8
+Emissionsbegrenzungen (Art. 7 ff. LSV)
+1
+Emissionsbegrenzungen bei neuen oder geänderten ortsfesten Anlagen werden von der Verfügungsbehörde im Rahmen des massgeblichen Verfahrens
+festgelegt.
+2
 Eine allfällige Erleichterung wird von der RUBD vor der Hauptverfügung
 gewährt.
 Art. 9
 Wahrnehmbar stärkere Lärmimmissionen (Art. 8 und 9 LSV)
 1
-Eine Erhöhung der Lärmimmissionen von mehr als 1 dB bei mindestens
-einem lärmempfindlichen Raum gilt in der Regel als «wahrnehmbar stärke re Lärmimmissionen» im Sinne der Artikel 8 und 9 LSV.
+Eine Erhöhung der Lärmimmissionen von mehr als 1 dB bei mindestens einem lärmempfindlichen Raum gilt in der Regel als «wahrnehmbar stärkere
+Lärmimmissionen» im Sinne der Artikel 8 und 9 LSV.
 Art. 10
 Sanierungen (Art. 13 ff. LSV) – Allgemein
 1
@@ -166,7 +215,14 @@ Die RUBD ordnet bei ortsfesten Anlagen, die wesentlich zur Überschreitung der I
 2
 Sie verlangt von der Inhaberschaft der Anlage Sanierungspläne.
 3
-Sie legt die Fristen für die Umsetzung der Massnahmen fest und entschei det über allenfalls beantragte Erleichterungen.
+Sie legt die Fristen für die Umsetzung der Massnahmen fest und entscheidet
+über allenfalls beantragte Erleichterungen.
+5
+
+814.11
+
+Lärmschutz – V
+
 Art. 11
 
 Sanierungen (Art. 13 ff. LSV) – Umbau und Erweiterung sanierungsbedürftiger Anlagen
@@ -177,9 +233,10 @@ Art. 12
 Sanierungen (Art. 13 ff. LSV) – Projekte mit Folgen für die Sanierung einer bestehenden Strasse
 1
 Macht ein Bauprojekt oder eine Verkehrsmassnahme die Sanierung einer
-Strasse oder weitergehende Sanierungsmassnahmen erforderlich, so muss
-ein Sanierungsprojekt für den betroffenen Perimeter ausgearbeitet werden.
-Der Sanierungsperimeter muss anlässlich der öffentlichen Auflage des Bauprojekts oder der Veröffentlichung der Verkehrsmassnahme definiert werden. Das Sanierungsprojekt muss spätestens zwei Jahre nach Ende der Bauarbeiten öffentlich aufgelegt werden.
+Strasse oder weitergehende Sanierungsmassnahmen erforderlich, so muss ein
+Sanierungsprojekt für den betroffenen Perimeter ausgearbeitet werden. Der
+Sanierungsperimeter muss anlässlich der öffentlichen Auflage des Bauprojekts oder der Veröffentlichung der Verkehrsmassnahme definiert werden.
+Das Sanierungsprojekt muss spätestens zwei Jahre nach Ende der Bauarbeiten öffentlich aufgelegt werden.
 2
 Sind wegen einer Anlage Massnahmen nach Absatz 1 erforderlich, so muss
 sich die Inhaberschaft an der Sanierung beteiligen. Die Kostenverteilung ist
@@ -187,68 +244,54 @@ in der Regel Gegenstand einer Vereinbarung.
 Art. 13
 Sanierungen (Art. 13 ff. LSV) – Anhörung der Betroffenen
 1
-Bevor die RUBD Sanierungsmassnahmen nach den Artikeln 10 und 12 anordnet, hört sie die Betroffenen und die Inhaberschaft der Anlage an und
-lässt ihnen hierfür den Verfügungsentwurf zukommen.
-
-4
-
-814.11
-
-Lärmschutz – V
+Bevor die RUBD Sanierungsmassnahmen nach den Artikeln 10 und 12 anordnet, hört sie die Betroffenen und die Inhaberschaft der Anlage an und lässt
+ihnen hierfür den Verfügungsentwurf zukommen.
 2
-
 Können die Betroffenen der Sanierung einer ortsfesten Anlage nicht genau
 definiert werden, so veröffentlicht die RUBD den Entwurf zur Sanierungsverfügung im Amtsblatt und informiert die Inhaberschaft der Anlage über
 diese Anhörung.
 3
-Die Inhaberschaft der Anlage und alle Betroffenen können innerhalb von
-30 Tagen zuhanden der RUBD eine Stellungnahme einreichen.
+Die Inhaberschaft der Anlage und alle Betroffenen können innerhalb von 30
+Tagen zuhanden der RUBD eine Stellungnahme einreichen.
 Art. 14
 Sanierungen (Art. 13 ff. LSV) – Verfügung
 1
-Die Sanierungsverfügung der RUBD wird der Inhaberschaft der Anlage
-zugestellt. Erfolgte die Anhörung mit Veröffentlichung im Amtsblatt, so
-wird auch die Sanierungsverfügung im Amtsblatt publiziert.
+Die Sanierungsverfügung der RUBD wird der Inhaberschaft der Anlage zugestellt. Erfolgte die Anhörung mit Veröffentlichung im Amtsblatt, so wird
+auch die Sanierungsverfügung im Amtsblatt publiziert.
 2
-Ist die Sanierung Bestandteil eines Bauprojekts oder einer Nutzungsände rung, so wird die Sanierungsverfügung zusammen mit der Hauptverfügung
+Ist die Sanierung Bestandteil eines Bauprojekts oder einer Nutzungsänderung, so wird die Sanierungsverfügung zusammen mit der Hauptverfügung
 kommuniziert.
 3
-Gegen die Sanierungsverfügung kann beim Kantonsgericht Beschwerde
-eingereicht werden.
-4
+Gegen die Sanierungsverfügung kann beim Kantonsgericht Beschwerde eingereicht werden.
+6
 
-Beiträge für Sanierungen und Schallschutzmassnahmen bei
-bestehenden Strassen (Art. 21 ff. LSV und Art. 72c und 72d StrG)
+814.11
 
+Lärmschutz – V
+
+4 Beiträge für Sanierungen bei bestehenden Strassen (Art. 21 ff. LSV
+sowie Art. 72c und 72d StrG)
 Art. 15
 Gesuch und Programmvereinbarung (Art. 22 und 23 LSV)
 1
 Das AfU verfasst in Zusammenarbeit mit dem TBA das Gesuch um Beiträge und reicht es beim Bundesamt für Umwelt ein.
 2
-Bei der Ausarbeitung der Programmvereinbarung werden die Prioritäten
-für Sanierungsprojekte nach folgenden Kriterien festgelegt:
+Bei der Ausarbeitung der Programmvereinbarung werden die Prioritäten für
+Sanierungsprojekte nach folgenden Kriterien festgelegt:
 a) Ausmass der Überschreitung der Belastungsgrenzwerte;
 b) Zahl der betroffenen Personen;
 c) Wirkungs-Index-Strasse;
-d) Wahrscheinlichkeit einer Verwirklichung innerhalb der Periode, für
-die die Programmvereinbarung gilt.
+d) Wahrscheinlichkeit einer Verwirklichung innerhalb der Periode, für die
+die Programmvereinbarung gilt.
 3
 Dabei ist dafür zu sorgen, dass die Projekte für Gemeindestrassen und Privatstrassen im Gemeingebrauch berücksichtigt werden.
 Art. 16
 Beitragsbemessung
 1
-Der Beitrag an die Sanierungsprojekte für Gemeindestrassen und Privatstrassen im Gemeingebrauch richtet sich nach dem Beitrag, den der Bund
-im Rahmen der Programmvereinbarung vorsieht.
-
-5
-
-814.11
-
-Lärmschutz – V
+Der Beitrag an die Sanierungsprojekte für Gemeindestrassen und Privatstrassen im Gemeingebrauch richtet sich nach dem Beitrag, den der Bund im
+Rahmen der Programmvereinbarung vorsieht.
 2
-
-Für Schallschutzmassnahmen an bestehenden Gebäuden wird ein
-Pauschalbetrag von 400 Franken pro Schallschutzfenster oder andere bauli che, in ihrer Wirkung gleichwertige Schallschutzmassnahme gewährt.
+…
 3
 Der Bauherr liefert dem Kanton sämtliche Informationen, die für die Beurteilung des Projekts nötig sind. Die Behörde kann Kontrollen durchführen
 oder von Dritten durchführen lassen.
@@ -260,14 +303,17 @@ Auszahlung
 Die Auszahlung des Beitrags erfolgt im Rahmen der Beträge, die der
 Kanton in Anwendung der Programmvereinbarung vom Bund erhält.
 2
-Der Beitrag wird nach der Genehmigung der Schlussabrechnung für das
-Sanierungsprojekt ausbezahlt.
+Der Beitrag wird nach der Genehmigung der Schlussabrechnung für das Sanierungsprojekt ausbezahlt.
 3
 Eine Teilzahlung ist jedoch nach Beendigung der Arbeiten auf der Grundlage einer provisorischen Abrechnung möglich.
-5
 
-Schlussbestimmungen
+7
 
+814.11
+
+Lärmschutz – V
+
+5 Schlussbestimmungen
 Art. 18
 Aufhebung bisherigen Rechts
 1
@@ -278,38 +324,311 @@ Inkrafttreten
 1
 Diese Verordnung wird rückwirkend auf den 1. Januar 2009 in Kraft gesetzt.
 
-6
+Genehmigung
+Die Änderung vom 23.02.2021 ist vom Eidgenössischen Departement für
+Umwelt, Verkehr, Energie und Kommunikation am 12.05.2021 genehmigt
+worden (siehe ASF INFO 2021-21).
+
+8
 
 814.11
 
 Lärmschutz – V
-
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 17.03.2009
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
 
 Berührtes Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 2
+Art. 2 Abs. 1, e)
+Art. 3 Abs. 1, k1)
+Art. 3 Abs. 1, k2)
+Art. 3 Abs. 1, k3)
+Art. 3 Abs. 2
+Art. 4 Abs. 1, a)
+Art. 4a
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6a
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Abschnitt 4
+Art. 16 Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2009
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Quelle (ASF seit 2002)
 2009_030
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+
+Inkrafttreten
+01.01.2009
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Quelle (ASF seit 2002)
+2009_030
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Erlasstitel
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 2
+Art. 2 Abs. 1, e)
+Art. 3 Abs. 1, k1)
+Art. 3 Abs. 1, k2)
+Art. 3 Abs. 1, k3)
+Art. 3 Abs. 2
+Art. 4 Abs. 1, a)
+Art. 4a
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 6a
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 17.03.2009
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
 
-7
+9
 
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2009
-2009_030
+814.11
+
+Lärmschutz – V
+Berührtes Element
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 7 Abs. 1, e)
+Art. 7 Abs. 4
+Art. 7 Abs. 5
+Abschnitt 4
+Art. 16 Abs. 2
+
+Änderungstyp
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+
+Beschluss
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+23.02.2021
+
+10
+
+Inkrafttreten
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Quelle (ASF seit 2002)
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
+2021_027
