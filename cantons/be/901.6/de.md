@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.6"
 title: "Innovationsförderungsgesetz"
 lang: "de"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/134484/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24109"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 901.6
 
 Innovationsförderungsgesetz (IFG)
-vom 27.01.2016 (Stand 01.10.2016)
+vom 27.01.2016 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 50 der Kantonsverfassung1),
@@ -22,8 +22,7 @@ auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeines
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz dient der Stärkung der Innovationskraft der Berner Wirtschaft
 und damit der Verwirklichung der wirtschaftspolitischen Ziele des Kantons.
@@ -31,8 +30,7 @@ und damit der Verwirklichung der wirtschaftspolitischen Ziele des Kantons.
 
 Dazu fördert der Kanton Institutionen der anwendungsorientierten Forschung
 und Entwicklung mit den Instrumenten von Artikel 3.
-Art. 2
-Grundsätze
+Art. 2 Grundsätze
 1
 Die Förderung richtet sich nach den Grundsätzen der Nachhaltigen Entwicklung.
 2
@@ -41,9 +39,8 @@ Sie ist auf die massgebenden Pläne und Entwicklungsziele des Kantons
 abzustimmen.
 3
 
-Der Kanton arbeitet mit dem Bund, anderen Kantonen sowie Dritten zusam men, die im Sinne dieses Gesetzes tätig sind.
-Art. 3
-Förderinstrumente
+Der Kanton arbeitet mit dem Bund, anderen Kantonen sowie Dritten zusammen, die im Sinne dieses Gesetzes tätig sind.
+Art. 3 Förderinstrumente
 1
 Die Förderung erfolgt durch
 a
@@ -73,8 +70,7 @@ BSG 101.1
 
 Auf die Anschubfinanzierung besteht kein Rechtsanspruch.
 
-Art. 4
-Vertretung in Gesellschaften
+Art. 4 Vertretung in Gesellschaften
 1
 Eine Vertretung des Kantons im obersten Leitungsorgan von Gesellschaften
 und Immobiliengesellschaften mit Kantonsbeteiligung ist auf höchstens acht
@@ -83,17 +79,16 @@ Jahre befristet.
 
 Sie wird durch das zuständige Wahlorgan der Gesellschaft gewählt.
 
-Art. 5
-Berichterstattung
+Art. 5 Berichterstattung
 1
-Die Volkswirtschaftsdirektion orientiert die Öffentlichkeit gemäss den Vorgaben der Informationsgesetzgebung regelmässig über den Vollzug dieses Gesetzes.
+Die Wirtschafts-, Energie- und Umweltdirektion orientiert die Öffentlichkeit gemäss den Vorgaben der Informationsgesetzgebung regelmässig über den
+Vollzug dieses Gesetzes. *
 2
 
 Sie orientiert die zuständige Kommission des Grossen Rats über weitere Einzelheiten des Vollzugs.
 
 2 Finanzhilfen an Vorhaben
-Art. 6
-Form und Verhältnis zu andern Leistungen
+Art. 6 Form und Verhältnis zu andern Leistungen
 1
 Finanzhilfen werden als pauschale Beiträge oder rückzahlbare Darlehen ausgerichtet.
 2
@@ -104,8 +99,7 @@ Sie werden in der Form von Investitions- oder Betriebsbeiträgen geleistet.
 
 Sie sind subsidiär und mit anderen Leistungen zu koordinieren.
 
-Art. 7
-Kriterien
+Art. 7 Kriterien
 1
 Gefördert werden können Vorhaben, die
 a
@@ -133,16 +127,14 @@ die durch Verordnung festgelegte Mindestgrösse nicht erreichen.
 
 901.6
 
-Art. 8
-Umfang
+Art. 8 Umfang
 1
 Der Ansatz beträgt in der Regel bis zu 50 Prozent der anrechenbaren Kosten.
 2
 
 Er kann in besonderen Fällen bis zu 80 Prozent betragen, wenn die übrigen
 20 Prozent durch eigene Leistungen der Gesuchstellerin oder des Gesuchstellers oder durch Leistungen der Privatwirtschaft erbracht werden.
-Art. 9
-Befristung
+Art. 9 Befristung
 1
 Finanzhilfen werden für höchstens acht Jahre gewährt.
 2
@@ -150,11 +142,10 @@ Finanzhilfen werden für höchstens acht Jahre gewährt.
 Die Verlängerung um höchstens vier Jahre ist in besonderen Fällen möglich,
 sofern unerwartete äussere Umstände dazu geführt haben, dass die Eigenwirtschaftlichkeit des Vorhabens noch nicht erreicht worden ist und diese mit der
 zusätzlichen Förderung erreicht werden kann.
-Art. 10
-Verfahren
+Art. 10 Verfahren
 1
-Die zuständige Stelle der Volkswirtschaftsdirektion legt die Einzelheiten der
-Förderung in einem Leistungsvertrag fest.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion legt die
+Einzelheiten der Förderung in einem Leistungsvertrag fest. *
 2
 
 Der Leistungsvertrag regelt die Folgen einer Überdeckung sowie das Verbot
@@ -171,12 +162,10 @@ Bei den Beteiligungen handelt es sich kapital- und stimmenmässig um eine
 Minderheitsbeteiligung.
 3
 
-Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung,
-ihre Veräusserung und ihre Erhöhung im Rahmen von Absatz 2.
+Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung, ihre Veräusserung und ihre Erhöhung im Rahmen von Absatz 2.
 
 4 Beteiligungen an Immobiliengesellschaften
-Art. 12
-Beteiligung des Kantons
+Art. 12 Beteiligung des Kantons
 1
 Der Kanton kann sich in besonderen Fällen an Immobiliengesellschaften beteiligen, deren Zweck auf Liegenschaften ausgerichtet ist, die ganz oder teilweise von Institutionen der anwendungsorientierten Forschung und Entwicklung genutzt werden.
 
@@ -188,8 +177,7 @@ Der Kanton kann sich in besonderen Fällen an Immobiliengesellschaften beteilige
 
 Mit der Beteiligung sollen die Erstellung, die Erweiterung und der Betrieb von
 Liegenschaften gemäss Absatz 1 ermöglicht oder verbilligt werden.
-Art. 13
-Anteil
+Art. 13 Anteil
 1
 Der Kanton verfügt an einer einzelnen Immobiliengesellschaft kapital- und
 stimmenmässig über eine Beteiligung von höchstens 25 Prozent.
@@ -198,8 +186,7 @@ stimmenmässig über eine Beteiligung von höchstens 25 Prozent.
 Die Beteiligung kann in besonderen Fällen auf bis zu 49 Prozent erhöht werden, wenn dies zum Erhalt der Gesellschaft erforderlich ist.
 3
 
-Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung,
-ihre Veräusserung und ihre Erhöhung im Rahmen der Absätze 1 und 2.
+Die für die Ausgabe zuständige Behörde entscheidet über die Beteiligung, ihre Veräusserung und ihre Erhöhung im Rahmen der Absätze 1 und 2.
 
 5 Inkrafttreten
 Art. 14
@@ -228,18 +215,28 @@ Inkraftsetzung auf den 1. Oktober 2016
 Änderungstabelle - nach Beschluss
 Beschluss
 27.01.2016
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.10.2016
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Art. 5 Abs. 1
+Art. 10 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 16-056
+21-017
+21-017
 
 901.6
 
@@ -248,15 +245,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 5 Abs. 1
+Art. 10 Abs. 1
 
 Beschluss
 27.01.2016
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.10.2016
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
 
 BAG-Fundstelle
 16-056
+21-017
+21-017
