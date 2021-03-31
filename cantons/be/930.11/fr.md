@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "930.11"
 title: "Verordnung über Handel und Gewerbe"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/99996/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19529"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le commerce et l'industrie (OCI)
-du 24.01.2007 (état au 01.01.2019)
+du 24.01.2007 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 39 de la loi fédérale du 23 mars 2001 sur le crédit à la consomma tion (LCC)1), l’article 18, alinéa 1 de la loi fédérale du 17 décembre 2010 sur les
@@ -181,23 +181,7 @@ l’attention, par des caractères très lisibles, sur le fait que la remise et 
 de tabac aux enfants et aux jeunes de moins de 18 ans sont interdites.
 
 4…*
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-Art. 13 *
-
-…
-
-Art. 14 *
+Art. 10–14 *
 
 …
 
@@ -216,16 +200,22 @@ c * la conclusion d’une assurance responsabilité civile professionnelle couvr
 francs.
 2
 L’autorisation est délivrée pour cinq ans au plus.
-
-5
-
-930.11
-
 Art. 14b * Taux d'intérêt maximal
 1
 Le taux d'intérêt applicable lors de l'octroi d'un prêt ne peut pas dépasser le
 taux d'intérêt maximal selon l'article 1 de l'ordonnance fédérale du 6 novembre
 2002 relative à la loi fédérale sur le crédit à la consommation (OLCC) 1) et à l'ordonnance du DFJP sur le taux d'intérêt maximal pour les crédits à la consommation2).
+
+1)
+2)
+
+RS 221.214.11
+RS 221.214.111
+
+5
+
+930.11
+
 Art. 14c * Généralités concernant les coûts
 1
 Sous réserve des dispositions de l'article 14d, le taux d'intérêt selon l'article
@@ -261,16 +251,6 @@ Si l'objet mis en gage n'a pas été dégagé à la date convenue, le prêteur o
 prêteuse sur gages est tenue de sommer la personne ayant constitué le gage
 par lettre recommandée et, si celle-ci ne peut être dûment remise, par une publication unique du numéro du reçu correspondant dans l'organe officiel afin
 que cet objet soit remboursé dans les huit jours.
-1)
-2)
-
-RS 221.214.11
-RS 221.214.111
-
-930.11
-
-6
-
 2
 
 Si cette sommation reste vaine, l'objet mis en gage est vendu aux enchères
@@ -280,29 +260,27 @@ publiques sans poursuite préalable.
 La procédure de vente aux enchères publiques est régie par l'article 132 de la
 loi du 28 mai 1911 sur l'introduction du Code civil suisse (LiCCS) 1) .
 
+1)
+
+RSB 211.1
+
+930.11
+
+6
+
 5 Procédure et juridiction
 Art. 15
 Exécution de la LCI *
 1
-Le beco est le service compétent pour autoriser des exceptions temporaires
-selon l’article 14, alinéa 2 LCI et pour exécuter les tâches selon l’article 21
-LCI. *
-a* …
-b* …
-c* …
-d* …
+L'Office de l'économie (OEC) est le service compétent pour autoriser des exceptions temporaires selon l’article 14, alinéa 2 LCI et pour exécuter les tâches
+selon l’article 21 LCI. *
 2
+
 Le préfet ou la préfète est le service compétent pour ordonner des fermetures
 selon l’article 14, alinéa 3 et l’article 18a LCI. *
-a*
-b*
-
-…
-…
-
 Art. 15a * Exécution du droit fédéral
 1
-Le beco est le service compétent pour
+L'OEC est le service compétent pour *
 a
 b
 
@@ -322,15 +300,6 @@ délivrer les autorisations pour exercer la profession de prêteur sur gages.
 Le préfet ou la préfète est le service compétent pour délivrer les autorisations
 aux personnes pratiquant le commerce itinérant selon l’article 2, alinéa 1,
 lettres a et b de la loi fédérale sur le commerce itinérant.
-
-1)
-
-RSB 211.1
-
-7
-
-930.11
-
 Art. 16
 Documents
 1
@@ -338,13 +307,18 @@ Les services compétents demandent les documents nécessaires à leur appréciat
 ou du registre des poursuites.
 2
 
-Le beco peut demander d’autres documents, notamment un corapport de la
-commune-siège ou une prise de position des salariés ou de leurs organisations.
+L'OEC peut demander d’autres documents, notamment un corapport de la
+commune-siège ou une prise de position des salariés ou de leurs organisations. *
 Art. 17
 Juridiction
 1
-La Direction de l’économie publique statue sur les recours formés contre des
-décisions du préfet ou de la préfète.
+La Direction de l’économie, de l’énergie et de l’environnement statue sur les
+recours formés contre des décisions du préfet ou de la préfète. *
+
+7
+
+930.11
+
 2
 
 Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la ju ridiction administratives (LPJA)1) sont applicables.
@@ -369,8 +343,6 @@ Les actes législatifs suivants sont abrogés:
 3.
 4.
 
-1)
-
 ordonnance du 19 mai 1993 sur l’exploitation de distributeurs automatiques de marchandises et de prestations de services (Ordonnance sur
 les distributeurs automatiques), (RSB 817.015),
 ordonnance du 29 octobre 1997 sur l’ouverture des magasins dans les
@@ -379,12 +351,6 @@ ordonnance du 29 octobre 1997 sur les guides de montagne (OGMont),
 (RSB 935.221),
 ordonnance du 12 décembre 1973 concernant le contrôle des prix (RSB
 942.1).
-
-RSB 155.21
-
-930.11
-
-8
 
 Art. 21
 Entrée en vigueur
@@ -399,6 +365,15 @@ Les dispositions des contrats de gage conclus avant le 1er janvier 2019 qui ne
 seraient pas conformes aux prescriptions des articles 14b à 14e sont valables
 jusqu'à l'échéance contractuelle convenue, mais au plus tard jusqu'au 30 juin
 2019.
+
+1)
+
+RSB 155.21
+
+930.11
+
+8
+
 2
 
 Lorsque les contrats de gage mentionnés à l'alinéa 1 font l'objet d'un avenant
@@ -455,6 +430,10 @@ Décision
 14.11.2018
 14.11.2018
 14.11.2018
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Entrée en vigueur
 01.01.2007
@@ -491,6 +470,10 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Elément
 
@@ -532,6 +515,10 @@ Art. 14d
 Art. 14e
 Titre T1
 Art. T1-1
+Art. 15 al. 1
+Art. 15a al. 1
+Art. 16 al. 2
+Art. 17 al. 1
 
 première version
 modifié
@@ -567,6 +554,10 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 
 07-29
 08-62
@@ -602,6 +593,10 @@ introduit
 18-085
 18-085
 18-085
+21-017
+21-017
+21-017
+21-017
 
 930.11
 
@@ -636,6 +631,7 @@ Art. 14d
 Art. 14e
 Art. 15
 Art. 15 al. 1
+Art. 15 al. 1
 Art. 15 al. 1, a
 Art. 15 al. 1, b
 Art. 15 al. 1, c
@@ -644,6 +640,9 @@ Art. 15 al. 2
 Art. 15 al. 2, a
 Art. 15 al. 2, b
 Art. 15a
+Art. 15a al. 1
+Art. 16 al. 2
+Art. 17 al. 1
 Titre T1
 Art. T1-1
 
@@ -671,6 +670,7 @@ Art. T1-1
 14.11.2018
 04.11.2015
 04.11.2015
+17.02.2021
 04.11.2015
 04.11.2015
 04.11.2015
@@ -679,6 +679,9 @@ Art. T1-1
 04.11.2015
 04.11.2015
 04.11.2015
+17.02.2021
+17.02.2021
+17.02.2021
 14.11.2018
 14.11.2018
 
@@ -707,6 +710,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2016
 01.01.2016
+01.04.2021
 01.01.2016
 01.01.2016
 01.01.2016
@@ -715,6 +719,9 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2016
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2019
 01.01.2019
 
@@ -746,6 +753,7 @@ introduit
 introduit
 titre modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -754,6 +762,9 @@ modifié
 abrogé
 abrogé
 introduit
+modifié
+modifié
+modifié
 introduit
 introduit
 
@@ -781,6 +792,7 @@ introduit
 18-085
 15-93
 15-93
+21-017
 15-93
 15-93
 15-93
@@ -789,5 +801,8 @@ introduit
 15-93
 15-93
 15-93
+21-017
+21-017
+21-017
 18-085
 18-085
