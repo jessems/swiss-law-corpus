@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "141.11.160620.1"
 title: "DÉCRET instituant une dispense d'assermentation pour les naturalisations"
 lang: "fr"
-version: "2020-06-30"
-source: "https://www.lexfind.ch/tolv/200545/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/231602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32698"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 30.06.2020 (Actuelle)
-Document généré le : 10.03.2021
+Entrée en vigueur dès le 01.04.2021 (Actuelle)
+Document généré le : 16.08.2023
 
 DÉCRET
 141.11.160620.1
@@ -34,9 +34,13 @@ accorder la naturalisation sans assermentation.
 [B] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
 
 Art. 2
-1 Le présent décret entre en vigueur à la date de sa publication. Il est en vigueur jusqu'au 30 septembre
 
-2020. Il peut être prorogé en cas de poursuite de la pandémie.
+1
+
+1 Le présent décret entre en vigueur à la date de sa publication. Il est en vigueur jusqu'au 31 mai 2021.
+2 En cas de poursuite de la pandémie, il peut être prorogé par le Conseil d'Etat par voie d'arrêté pour une
+
+durée de six mois. Le Conseil d'Etat peut faire usage de la prorogation à deux reprises au maximum.
 
 Art. 3
 1 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte et le mettra en
@@ -44,5 +48,9 @@ Art. 3
 vigueur conformément à l'article 2.
 
 2 Le présent décret n'est pas sujet au référendum facultatif.
+
+1
+
+Modifié par le décret du 02.02.2021 entré en vigueur le 01.04.2021
 
 1
