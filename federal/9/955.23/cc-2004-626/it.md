@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2004-626-20200101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2004-626-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’Ufficio di comunicazione in materia <br>di riciclaggio di de
 
 (OURD)
 
-del 25 agosto 2004 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 25 agosto 2004 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -271,7 +271,12 @@ Il sistema d’informazione serve per:
 
 ###### Art. 19 Sicurezza dei dati e aggiornamento
 
-<sup>1</sup> La sicurezza dei dati è retta dall’ordinanza del 14 giugno 1993[^64] relativa alla legge federale sulla protezione dei dati e dall’ordinanza del 9 dicembre 2011[^65] sull’informatica nell’Amministrazione federale.[^66]
+<sup>1</sup>
+
+La sicurezza dei dati è retta:
+
+- a. dall’ordinanza del 14 giugno 1993[^64] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^65] sui ciber-rischi.[^66]
 
 <sup>2</sup> L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.[^67]
 
@@ -627,8 +632,8 @@ Allegato 2
 [^62]: Nuova espressione testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701). Di detta mod. è tenuto conto in tutto il testo.
 [^63]: Nuovo testo giusta il n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
 [^64]: RS 235.11
-[^65]: RS 172.010.58
-[^66]: Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
+[^65]: RS 120.73
+[^66]: Nuovo testo giusta l’all. n. 38 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
 [^67]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 [^68]: Nuovo testo giusta l’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, in vigore dal 1° gen. 2016 (RU 2015 4819).
 [^69]: Abrogati dall’all. 2 n. II 3 dell’O dell’11 nov. 2015 sul riciclaggio di denaro, con effetto dal 1° gen. 2016 (RU 2015 4819).
@@ -640,7 +645,7 @@ Allegato 2
 [^75]: RS 235.1
 [^76]: Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
 [^77]: RS 152.1
-[^78]: RS 152.11/.21
+[^78]: RS 152.11,152.12,152.13,152.21
 [^79]: [RU 1998 905,2000 1369 art. 30 n. 2,2002 96 art. 30 111 art. 19 n. 2 4362, 2003 3687 all. n. II 6]
 [^80]: Introdotto dal n. I dell’O del 27 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4701).
 [^81]: Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
