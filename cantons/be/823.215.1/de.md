@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "823.215.1"
 title: "Verordnung über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und Gas"
 lang: "de"
-version: "2016-09-01"
-source: "https://www.lexfind.ch/tolv/104360/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/242370/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20031"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ format: "pdf"
 Verordnung
 über die Kontrolle der Feuerungsanlagen mit Heizöl «Extra leicht» und
 Gas (VKF)
-vom 14.04.2004 (Stand 01.09.2016)
+vom 14.04.2004 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 7 Buchstabe d des Gesetzes vom 16. November 1989 zur
-Reinhaltung der Luft (Lufthygienegesetz, LHG) 1) und Artikel 61 Absatz 1 des
+Reinhaltung der Luft (Lufthygienegesetz, LHG)1) und Artikel 61 Absatz 1 des
 Kantonalen Energiegesetzes vom 15. Mai 2011 (KEnG)2),
 auf Antrag der Volkswirtschaftsdirektion, *
 beschliesst:
@@ -33,7 +33,7 @@ Diese Verordnung regelt den Vollzug der Luftreinhaltung bei Feuerungsanlagen (An
 Art. 2 *
 Emissionsbegrenzung
 1
-Anlagen dürfen die Werte für Emissionen und Abgasverluste gemäss der eidgenössischen Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV) 3) nicht
+Anlagen dürfen die Werte für Emissionen und Abgasverluste gemäss der eidgenössischen Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)3) nicht
 überschreiten.
 Art. 3
 Zutritt zu den Anlagen
@@ -79,15 +79,15 @@ Art. 7
 Aufgaben der Gemeinden
 1
 Die Gemeinden vollziehen die Feuerungskontrolle nach den Richtlinien des
-beco.
+Amtes für Umwelt und Energie (AUE). *
 2
 
-Sie übermitteln deren Ergebnisse dem beco und melden ihm besondere Vorfälle.
+Sie übermitteln deren Ergebnisse dem AUE und melden ihm besondere Vorfälle. *
 Art. 8
-Aufgaben des beco
+Aufgaben des AUE *
 1
-Das beco unterstützt die Gemeinden bei der Verarbeitung und Auswertung
-der Messergebnisse und in allgemeinen Vollzugsfragen.
+Das AUE unterstützt die Gemeinden bei der Verarbeitung und Auswertung
+der Messergebnisse und in allgemeinen Vollzugsfragen. *
 2
 
 Es liefert den Gemeinden die Formulare für die Durchführung der Kontrollen
@@ -99,7 +99,7 @@ und die jährliche Auswertung der Kontrollergebnisse.
 4
 
 Es erhebt für seine Leistungen Gebühren gemäss der Verordnung vom 22.
-Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV1)).
+Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV)4). *
 Art. 9
 Kontrolle
 1
@@ -116,7 +116,7 @@ Art. 10
 Kontrollrhythmus
 1
 Die Anlagen werden in der Regel alle zwei Jahre kontrolliert.
-1)
+4)
 
 BSG 154.21
 
@@ -126,11 +126,10 @@ BSG 154.21
 
 2
 
-Die Kontrollen finden alle vier Jahre statt, wenn die Anlage anlässlich der periodischen Kontrolle die lufthygienischen und energetischen Grenzwerte deutlich
-unterschreitet und ein gutes Langzeitverhalten aufweist.
+Die Kontrollen finden alle vier Jahre statt, wenn die Anlage anlässlich der periodischen Kontrolle die lufthygienischen und energetischen Grenzwerte deutlich unterschreitet und ein gutes Langzeitverhalten aufweist.
 3
 
-Das beco erlässt Richtlinien über die Voraussetzungen für grössere Kontrollabstände.
+Das AUE erlässt Richtlinien über die Voraussetzungen für grössere Kontrollabstände. *
 Art. 11
 Einregulierung
 1
@@ -177,7 +176,7 @@ Gebühren der Gemeinde
 Für die Kontrollen und Nachkontrollen der Anlagen sowie für den Verwaltungsaufwand der Feuerungskontrolle kann die Gemeinde angemessene Gebühren verlangen.
 2
 
-Der Gebührentarif für die Feuerungskontrolle ist dem beco mitzuteilen.
+Der Gebührentarif für die Feuerungskontrolle ist dem AUE mitzuteilen. *
 
 823.215.1
 
@@ -199,10 +198,10 @@ Sie darf keine Anpassungen, Einregulierungen oder andere Instandstellungsarbeite
 Art. 16
 Ausweis
 1
-Die von der Gemeinde bestimmte Person ist dem beco schriftlich zu melden.
+Die von der Gemeinde bestimmte Person ist dem AUE schriftlich zu melden. *
 2
 
-Das beco stellt ihr einen Ausweis als Feuerungskontrolleurin oder Feuerungskontrolleur aus.
+Das AUE stellt ihr einen Ausweis als Feuerungskontrolleurin oder Feuerungskontrolleur aus. *
 3
 
 Es kann Personen provisorisch zulassen, die den Fachausweis nach Artikel
@@ -210,7 +209,7 @@ Es kann Personen provisorisch zulassen, die den Fachausweis nach Artikel
 4
 
 Erfüllt die zuständige Person ihre Pflichten nicht oder nur mangelhaft, so kann
-das beco nach deren Anhörung den Ausweis nach Absatz 2 entziehen.
+das AUE nach deren Anhörung den Ausweis nach Absatz 2 entziehen. *
 
 4 Personal der Installations- und der Servicefirmen
 Art. 17
@@ -219,15 +218,7 @@ Abnahme- und Nachmessungen durch Installations- und Servicefirmen gelten
 nur dann als nach den Vorschriften dieser Verordnung ausgeführt, wenn das
 dafür eingesetzte Personal die vom BAFU vorgesehenen Ausbildungsmodule
 erfolgreich abgeschlossen hat. *
-2
-
-…*
-
-3
-
-…*
-
-4
+2–4
 
 …*
 
@@ -237,18 +228,15 @@ Aufhebung eines Erlasses
 1
 Die Verordnung vom 23. Mai 1990 über die Kontrolle der Feuerungsanlagen
 mit Heizöl «Extra leicht» und Gas mit einer Feuerungswärmeleistung bis zu einem Megawatt (VKF) (BSG 823.215.1) wird aufgehoben.
-
-5
-
-823.215.1
-
 Art. 19
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
+5
 Bern, 14. Juli 2004
 
+823.215.1
 Im Namen des Regierungsrates
 Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
@@ -277,6 +265,16 @@ Beschluss
 22.06.2016
 22.06.2016
 22.06.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.07.2004
@@ -295,6 +293,16 @@ Inkrafttreten
 01.09.2016
 01.09.2016
 01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -313,6 +321,16 @@ Art. 17 Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 4
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 4
+Art. 10 Abs. 3
+Art. 14 Abs. 2
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 4
 
 Änderung
 Erstfassung
@@ -331,6 +349,16 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 04-28
@@ -349,6 +377,16 @@ BAG-Fundstelle
 16-044
 16-044
 16-044
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 7
 
@@ -364,9 +402,19 @@ Art. 5 Abs. 1
 Art. 6
 Art. 6
 Art. 6a
+Art. 7 Abs. 1
+Art. 7 Abs. 2
+Art. 8
+Art. 8 Abs. 1
 Art. 8 Abs. 3
+Art. 8 Abs. 4
 Art. 9 Abs. 2
 Art. 9 Abs. 2
+Art. 10 Abs. 3
+Art. 14 Abs. 2
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 4
 Art. 17 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 2
@@ -382,9 +430,19 @@ Beschluss
 25.06.2008
 18.06.2014
 22.06.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 27.10.2010
+17.02.2021
 18.06.2014
 22.06.2016
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 27.10.2010
 22.06.2016
 22.06.2016
@@ -400,9 +458,19 @@ Inkrafttreten
 01.09.2008
 01.01.2015
 01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2011
+01.04.2021
 01.01.2015
 01.09.2016
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.01.2011
 01.09.2016
 01.09.2016
@@ -418,7 +486,17 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+Titel geändert
+geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -436,9 +514,19 @@ BAG-Fundstelle
 08-80
 14-65
 16-044
+21-016
+21-016
+21-016
+21-016
 10-98
+21-016
 14-65
 16-044
+21-016
+21-016
+21-016
+21-016
+21-016
 10-98
 16-044
 16-044
