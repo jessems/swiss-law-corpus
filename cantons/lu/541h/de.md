@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "541h"
 title: "Studien- und Prüfungsordnung (SPO) für den Studiengang Bachelor of Arts in Religionspädagogik (BA Religionspädagogik)"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/201020/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/206211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11813"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 541h
 Studien- und Prüfungsordnung
 (SPO) für den Studiengang Bachelor of Arts in
 Religionspädagogik (BA Religionspädagogik)
-vom 29. Juni 2011 (Stand 1. August 2011)
+vom 29. Juni 2011 (Stand 1. April 2021)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -63,8 +63,7 @@ Studiengang ist dem Religionspädagogischen Institut angegliedert.
 § 4
 
 Die Leitung des Studiengangs
-Für die Leitung des Studiengangs BA Religionspädagogik sind die Organe gemäss
-§§ 7–13 der Studien- und Prüfungsordnung des Religionspädagogischen Instituts2 (nachfolgend SPO RPI) zuständig.
+Für die Leitung des Studiengangs BA Religionspädagogik sind die Organe gemäss Institutsreglement des Religionspädagogischen lnstituts zuständig. *
 1
 
 § 5
@@ -78,6 +77,18 @@ Der BA Religionspädagogik umfasst 180 Credits und hat eine Normalstudiendauer v
 
 Das Studium BA Religionspädagogik kann jeweils im Herbstsemester begonnen werden.
 
+§ 5a *
+
+Mobilitäts- und Gaststudien
+Mobilitäts- und Gaststudierenden steht das Lehrangebot des Religionspädagogischen
+Instituts (RPI) offen. Ausgeschlossen davon sind praktische Studien, Praxisreflexion und
+Supervision.
+1
+
+2
+
+Im Übrigen gelten die Bestimmungen der Theologischen Fakultät der Universität Luzern (Rahmenstudienordnung vom 24. April 20132, §§ 17 und 30).
+
 2 Zulassungs- und Studienvoraussetzungen
 § 6
 
@@ -89,28 +100,30 @@ Zum Studiengang BA Religionspädagogik wird zugelassen, wer die Bedingungen gem�
 
 Studiengangsspezifische Voraussetzungen
 In einem Aufnahmeverfahren werden die studiengangsspezifischen Voraussetzungen
-für ein pädagogisches Studium gemäss SPO RPI § 14 Absatz 1c abgeklärt.
+für ein pädagogisches Studium wie auch die überfachlichen Kompetenzen abgeklärt
+(Details regelt der Studienplan). *
 1
 
 2
 
-Zur Klärung des Vorliegens eines strafrechtlichen Vorbehalts, der die Ausübung eines
-pädagogischen Berufs in Frage stellen würde, legen die Interessenten einen Auszug aus
-dem eidgenössischen Zentralstrafregister vor.
+SRL Nr. 541i
+
+Nr. 541h
+
+3
+
+2
+
+Zur Klärung des Vorliegens eines strafrechtlichen Vorbehalts legen die Interessentinnen
+und Interessenten einen Auszug aus dem eidgenössischen Zentralstrafregister sowie
+einen Sonderprivatauszug vor. Dies ist Voraussetzung für die Vergabe der Praxisstelle im
+Aufbaustudium. *
 3
 
 Die Leitung des Studiengangs BA Religionspädagogik entscheidet darüber, ob die studiengangsspezifischen Voraussetzungen erfüllt sind.
 4
 
 Die Immatrikulation und die Erhebung der Gebühren richten sich nach dem übergeordneten universitären Recht.
-
-2
-
-SRL Nr. 542b
-
-Nr. 541h
-
-3
 
 § 8
 
@@ -131,14 +144,14 @@ Gliederung des Studiums
 Der Studiengang BA Religionspädagogik gliedert sich in
 a.
 Grundstudium
-60 Cr
 b.
 Aufbaustudium
-120 Cr
 2
-Im Studium kann ein Schwerpunkt in Theologie oder in Religionswissenschaft gesetzt
-werden.
+…*
 1
+
+60 Cr
+120 Cr
 
 § 10
 
@@ -153,11 +166,15 @@ dem Nachweis der berufsspezifischen Eignung.
 Die Aufteilung auf Fachbereiche richtet sich nach dem Ausbildungskonzept des Religionspädagogischen Instituts. Für das Lehrangebot sind die Professuren der Theologischen
 Fakultät zuständig.
 
+4
+
+Nr. 541h
+
 § 11
 
 Berufsspezifische Eignung
 Im Rahmen der pädagogischen und berufspraktischen Ausbildung findet eine Eignungsbeurteilung gemäss den Richtlinien für pädagogische Berufe statt 3. Es werden für
-das religionspädagogische Berufsfeld relevante allgemeine und persönliche Eigenschaften wie Kommunikations- und Sozialkompetenz, Lern- und Arbeitsverhalten, pädagogische Haltung, Reflexionsfähigkeit und Berufsrollenübernahme beurteilt.
+das religionspädagogische Berufsfeld relevante überfachliche Kompetenzen beurteilt. *
 1
 
 2
@@ -166,15 +183,6 @@ Wird bei einer Studentin oder einem Studenten festgestellt, dass sie oder er sic
 religionspädagogische Berufsfeld nur bedingt oder nicht eignet, verfügt die Leitung des
 Studiengangs auf Antrag der Dozierendenkonferenz Auflagen oder den Ausschluss vom
 weiteren Studium.
-
-3
-
-Vgl. Empfehlungen der COHEP zur Eignungsabklärung an Pädagogischen Hochschulen, 15. November 2005.
-
-4
-
-Nr. 541h
-
 3
 
 Die Verfügung von Auflagen oder die Ausschlussverfügung erfolgt schriftlich durch
@@ -196,50 +204,49 @@ die Auflagen erfüllt sind.
 3
 
 Kann die Eignung für eine religionspädagogische Tätigkeit nicht fristgerecht nachgewiesen werden, muss das Studium abgebrochen werden. Frühestens nach einer Frist von
-zwei Jahren kann sich der Student bzw. die Studentin für eine Wiederaufnahme bewerben unter der Bedingung, dass die in den Auflagen beschriebenen Mängel aufgearbeitet
-sind.
+zwei Jahren kann sich die Studentin bzw. der Student für eine Wiederaufnahme bewerben unter der Bedingung, dass die in den Auflagen beschriebenen Mängel aufgearbeitet
+sind. *
 
 § 13
 
 Aufbaustudium
 Das Aufbaustudium umfasst
-a.
-das religionspädagogische Modul Grundlagen und Integration,
-b.
-zwei der drei fachdidaktischen Wahlpflichtmodule:
-1.
-Schulischer Religionsunterricht,
-2.
-Gemeindekatechese,
+a. * den religionspädagogischen Kompetenzbereich Religionspädagogische Grundlagen und Vernetzung,
+b. * zwei der drei fachdidaktischen Wahlpflichtkompetenzbereiche:
+1. * Religionsunterricht,
+2. * Katechese,
 3.
 Kirchliche Jugendarbeit,
 c.
 Hauptvorlesungen mit benoteten Prüfungen,
 d.
 die berufspraktischen Studien,
-e.
-die Bachelorarbeit.
-2
-Die Aufteilung auf Fachbereiche und das Verfassen von schriftlichen Seminararbeiten
-in den Modulen a und b richten sich nach den Vorgaben der Professur für Religionspädagogik/Katechetik.
+e. * die Bachelorprüfung,
+f. * die Bachelorarbeit.
 1
 
 3
 
-Vier Hauptvorlesungen (c) mit benoteten Prüfungen sind an den Professuren der Theologischen Fakultät oder am Religionswissenschaftlichen Seminar der Kultur- und Sozialwissenschaftlichen Fakultät in folgenden Fachbereichen zu -belegen:
-a.
-biblischer und historischer Bereich,
-b.
-Bereich Dogmatik oder Religionswissenschaft (je nach Schwerpunktsetzung vgl.
-§ 9 Abs. 2),
-c.
-Bereich Ethik,
-d.
-frei wählbar.
+Vgl. Empfehlungen der COHEP zur Eignungsabklärung an Pädagogischen Hochschulen, 15. November 2005.
 
 Nr. 541h
 
 5
+
+2
+
+Die Aufteilung auf Fachbereiche und das Verfassen von zwei umfangreichen schriftlichen Arbeiten in den Kompetenzbereichen a und b richten sich nach den Vorgaben der
+Professur für Religionspädagogik/Katechetik. *
+3
+
+Vier Hauptvorlesungen mit benoteten Prüfungen sind an den Professuren der Theologischen Fakultät in folgenden Fachbereichen zu belegen: *
+a.
+biblischer und historischer Bereich,
+b. * Bereich Dogmatik oder Religionswissenschaft,
+c.
+Bereich Ethik,
+d.
+frei wählbar.
 
 § 14
 
@@ -279,6 +286,11 @@ Für Studienleistungen, Leistungsnachweise und Prüfungen, die während des Stud
 Studienleistungen, Leistungsnachweise und Prüfungen, die an einer anderen Fakultät
 oder Hochschule erbracht wurden, werden anerkannt, wenn sie in Inhalt, Umfang und
 Zielsetzung gleichwertig zu den Anforderungen des Studiengangs BA Religionspädagogik sind.
+
+6
+
+Nr. 541h
+
 3
 
 Gegen Anerkennungs- und Prüfungsentscheide, die im Rahmen des Studiengangs BA
@@ -293,11 +305,6 @@ Voraussetzung für den Erwerb von Credits ist das Erbringen von als genügend er
 2
 
 Die Vergabe von Credits für im Rahmen des Studiengangs BA Religionspädagogik erbrachte Studienleistungen richtet sich nach Massgabe der für die Lehrveranstaltung zuständigen Hochschuleinrichtung.
-
-6
-
-Nr. 541h
-
 3
 
 Prüfungen, schriftliche Arbeiten und Praxisleistungen werden mit Noten oder Prädikaten gemäss der SPO RPI § 16 bewertet.
@@ -305,15 +312,16 @@ Prüfungen, schriftliche Arbeiten und Praxisleistungen werden mit Noten oder Pr�
 § 18
 
 Nichtbestehen und Wiederholen von Leistungsnachweisen
-Bei Nichtbestehen kann der Leistungsnachweis einmal wiederholt werden. Wird die
-Wiederholung erneut nicht bestanden, werden keine Credits vergeben. Die Lehrveranstaltung und der Leistungsnachweis müssen wiederholt oder durch eine andere Veranstaltung im selben Fach ersetzt werden.
+Bei Nichtbestehen kann jeder Leistungsnachweis einmal wiederholt werden. Wird die
+Wiederholung erneut nicht bestanden, werden keine Credits vergeben. Die Lehrveranstaltung und der Leistungsnachweis können einmal wiederholt oder durch eine andere
+Veranstaltung im selben Fach ersetzt werden. *
 1
 
 2
 
 Wird der Leistungsnachweis nach dem wiederholten Besuch der Veranstaltung oder in
-der Ersatzveranstaltung wiederum wiederholt nicht bestanden, so kann das Bachelorstudium nicht fortgesetzt werden. Der Student bzw. die Studentin wird vom BA Religionspädagogik ausgeschlossen. Die Ausschlussverfügung erfolgt schriftlich durch die Leitung des Studiengangs. Das rechtliche Gehör und die Rechtsmittel gemäss § 22 werden
-gewährt.
+der Ersatzveranstaltung wiederum wiederholt nicht bestanden, so kann das Bachelorstudium nicht fortgesetzt werden. Die Studentin bzw. der Student wird vom BA Religionspädagogik ausgeschlossen. Die Ausschlussverfügung erfolgt schriftlich durch die Leitung des Studiengangs. Das rechtliche Gehör und die Rechtsmittel gemäss § 22 werden
+gewährt. *
 3
 
 Die Examinatoren ziehen bei der Wiederholung eines Leistungsnachweises einen weiteren Dozenten oder eine weitere Dozentin als Zweitgutachter bei.
@@ -327,6 +335,14 @@ von der Universität Luzern beim Rektorat beantragt. 4 Wird die Täuschung erst 
 
 Ein unbegründet versäumter Leistungsnachweis gilt als «nicht bestanden» und kann
 einmal wiederholt werden.
+
+4
+
+§§ 32 Abs. 2, 36 Abs. 2 und 3 Statut der Universität Luzern
+
+Nr. 541h
+
+7
 
 5 Bachelordiplom
 § 19
@@ -345,20 +361,10 @@ b.
 der Note der Seminararbeit im Grundstudium,
 c.
 der Noten von vier Hauptvorlesungen mit benoteten Prüfungen des Aufbaustudiums,
-1
-
-4
-
-§§ 32 Abs. 2, 36 Abs. 2 und 3 Statut der Universität Luzern
-
-Nr. 541h
-d.
+d. * der Noten der zwei umfangreichen schriftlichen Arbeiten im Aufbaustudium,
 e.
-
-7
-
-der Noten der drei Seminararbeiten im Aufbaustudium,
 der fünffach gezählten Note der Bachelorarbeit.
+1
 
 § 21
 
@@ -392,6 +398,10 @@ Mit dem Diplom wird der Absolventin oder dem Absolventen ein Diploma Supplement
 gemäss europäischem Standard ausgehändigt. Es enthält eine Liste der erworbenen Credits, der Noten und Leistungsbeurteilungen sowie der berufspraktischen Qualifizierung
 gemäss den absolvierten fachdidaktischen Wahlpflichtmodulen.
 
+8
+
+Nr. 541h
+
 6 Schlussbestimmungen
 § 22
 
@@ -417,42 +427,232 @@ Die Studien- und Prüfungsordnung tritt am 1. August 2011 in Kraft.
 SRL Nr. 539
 SRL Nr. 40
 
-8
-
-Nr. 541h
-
-Änderungstabelle - nach Paragraf
-Element
-Erlass
-
-Beschlussdatum
-29.06.2011
-
-Inkrafttreten
-01.08.2011
-
-Änderung
-Erstfassung
-
-Fundstelle G
-G 2011 210
-
 Nr. 541h
 
 9
 
-Änderungstabelle - nach Beschlussdatum
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 4 Abs. 1
+§ 5a
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 9 Abs. 2
+§ 11 Abs. 1
+§ 12 Abs. 3
+§ 13 Abs. 1, a.
+§ 13 Abs. 1, b.
+§ 13 Abs. 1, b., 1.
+§ 13 Abs. 1, b., 2.
+§ 13 Abs. 1, e.
+§ 13 Abs. 1, f.
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 3, b.
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 20 Abs. 1, d.
+
 Beschlussdatum
 29.06.2011
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
 
 Inkrafttreten
 01.08.2011
-
-Element
-Erlass
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Fundstelle G
 G 2011 210
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+
+10
+
+Nr. 541h
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+29.06.2011
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+24.03.2021
+
+Inkrafttreten
+01.08.2011
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Element
+Erlass
+§ 4 Abs. 1
+§ 5a
+§ 7 Abs. 1
+§ 7 Abs. 2
+§ 9 Abs. 2
+§ 11 Abs. 1
+§ 12 Abs. 3
+§ 13 Abs. 1, a.
+§ 13 Abs. 1, b.
+§ 13 Abs. 1, b., 1.
+§ 13 Abs. 1, b., 2.
+§ 13 Abs. 1, e.
+§ 13 Abs. 1, f.
+§ 13 Abs. 2
+§ 13 Abs. 3
+§ 13 Abs. 3, b.
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 20 Abs. 1, d.
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2011 210
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
+G 2021-022
