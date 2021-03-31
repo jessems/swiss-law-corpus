@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.120"
 title: "Gebührenordnung der BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2018-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.120/versions/2569/show_as_json"
+version: "2021-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.120/versions/3610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1614"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührenordnung der BVG- und Stiftungsaufsicht Aargau \*
 
 (Gebührenordnung BVSA)
 
-Vom 11.06.2012 (Stand 01.03.2018)
+Vom 11.06.2012 (Stand 01.04.2021)
 
 Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
 
@@ -37,26 +37,26 @@ beschliesst:
 
 | Bruttovermögen in Franken | Gebühr in Franken |
 |---|---|
-| bis 100'000.– | 300.– \* |
-| 100'001.– bis 500'000.– | 600.– \* |
-| 500'001.– bis 1’000'000.– | 900.– \* |
-| 1'000'001.– bis 2'500'000.– | 1'200.– \* |
-| 2'500'001.– bis 5'000'000.– | 1'500.– \* |
-| 5'000'001.– bis 7'500'000.– | 1'800.– \* |
-| 7'500'001.– bis 10'000'000.– | 2'100.– \* |
-| 10'000'001.– bis 15'000'000.– | 2'400.– \* |
-| 15'000'001.– bis 25'000'000.– | 2'700.– \* |
-| 25'000'001.– bis 50'000'000.– | 3'000.– \* |
-| 50'000'001.– bis 100'000'000.– | 3'300.– \* |
-| 100'000'001.– bis 250'000'000.– | 3'900.– \* |
-| 250'000'001.– bis 500'000'000.– | 4'800.– \* |
-| 500'000'001.– bis 1'000'000'000.– | 5'700.– \* |
-| 1'000'000'001.– bis 5'000'000'000.– | 7'200.– \* |
-| über 5'000'000'000.– | 8'100.– \* |
+| bis 100'000.– | 375.– \* |
+| 100'001.– bis 500'000.– | 750.– \* |
+| 500'001.– bis 1’000'000.– | 1'125.– \* |
+| 1'000'001.– bis 2'500'000.– | 1'500.– \* |
+| 2'500'001.– bis 5'000'000.– | 1'875.– \* |
+| 5'000'001.– bis 7'500'000.– | 2'250.– \* |
+| 7'500'001.– bis 10'000'000.– | 2'625.– \* |
+| 10'000'001.– bis 15'000'000.– | 3'000.– \* |
+| 15'000'001.– bis 25'000'000.– | 3'375.– \* |
+| 25'000'001.– bis 50'000'000.– | 3'750.– \* |
+| 50'000'001.– bis 100'000'000.– | 4'125.– \* |
+| 100'000'001.– bis 250'000'000.– | 4'875.– \* |
+| 250'000'001.– bis 500'000'000.– | 6'000.– \* |
+| 500'000'001.– bis 1'000'000'000.– | 7'125.– \* |
+| 1'000'000'001.– bis 5'000'000'000.– | 9'000.– \* |
+| über 5'000'000'000.– | 10'125.– \* |
 
 <sup>2</sup> Als Bruttovermögen gilt die Bilanzsumme. Bei Vorsorgeeinrichtungen mit Versicherungsverträgen werden die Rückkaufswerte zur Bilanzsumme hinzugerechnet.
 
-<sup>3</sup> Für die Prüfung von Sammel- und Gemeinschaftseinrichtungen wird eine Zusatzgebühr zur jährlichen Aufsichtsgebühr gemäss Absatz 1 im Umfang von Fr. 1'200.– erhoben. \*
+<sup>3</sup> Für die Prüfung von Sammel- und Gemeinschaftseinrichtungen wird eine Zusatzgebühr zur jährlichen Aufsichtsgebühr gemäss Absatz 1 im Umfang von Fr. 1'500.– erhoben. \*
 
 <sup>4</sup> Als Sammel- oder Gemeinschaftseinrichtung gelten Vorsorgeeinrichtungen, denen gemäss Art. 56 Abs. 3 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^2] mehrere wirtschaftlich oder finanziell nicht eng miteinander verbundene Arbeitgebende oder mehrere Verbände angeschlossen sind. Massgeblich sind die Formulierung in der Stiftungsurkunde respektive die tatsächlichen Verhältnisse. \*
 
@@ -66,14 +66,14 @@ beschliesst:
 
 | Bruttovermögen in Franken | Gebühr in Franken |
 |---|---|
-| bis 100'000.– | 120.– \* |
-| 100'001.– bis 500'000.– | 240.– \* |
-| 501'000.– bis 1'000'000.– | 360.– \* |
-| 1'000'001.– bis 5'000'000.– | 600.– \* |
-| 5'000'001.– bis 10'000'000.– | 840.– \* |
-| 10'000'001.– bis 20'000'000.– | 1'200.– \* |
-| 20'000'001.– bis 50'000'000.– | 1'680.– \* |
-| über 50'000'000.– | 2'280.– \* |
+| bis 100'000.– | 150.– \* |
+| 100'001.– bis 500'000.– | 300.– \* |
+| 501'000.– bis 1'000'000.– | 450.– \* |
+| 1'000'001.– bis 5'000'000.– | 750.– \* |
+| 5'000'001.– bis 10'000'000.– | 1'050.– \* |
+| 10'000'001.– bis 20'000'000.– | 1'500.– \* |
+| 20'000'001.– bis 50'000'000.– | 2'100.– \* |
+| über 50'000'000.– | 2'850.– \* |
 
 <sup>2</sup> Als Bruttovermögen gilt die Bilanzsumme.
 
@@ -88,14 +88,14 @@ beschliesst:
 | Übernahme oder Abgabe der Aufsicht | 500.– bis 2'500.– | 500.– bis 2'500.– |
 | Registereinträge, -änderung und -löschung | 300.– bis 2'500.– | – |
 | Urkundenprüfung, -änderung und -genehmigung | 300.– bis 5'000.– | 300.– bis 5'000.– |
-| Reglementsprüfung, -änderung und -genehmigung | 300.– bis 10'000.– | 300.– bis 3'000.– |
-| Fusion, Aufhebung oder Gesamtliquidation | 900.– bis 20'000.– | 900.– bis 10'000.– |
+| Reglements- und Vertragsprüfung, -änderung und -genehmigung \* | 300.– bis 10'000.– | 300.– bis 3'000.– |
+| Neugründung, Fusion, Aufhebung oder Gesamtliquidation \* | 900.– bis 20'000.– | 900.– bis 10'000.– |
 | Bearbeitung von Aufsichtsbeschwerden oder Beschwerden Teilliquidation | 900.– bis 20'000.– | 300.– bis 5'000.– |
-| Genehmigung von Verteilplänen und/oder Übertragungsverträgen | 700.– bis 15'000.– | – |
+| Genehmigung von Verteilplänen und/oder Übertragungsverträgen | 700.– bis 15'000.– | 500.– bis 10'000.– \* |
 | Verhängung von aufsichtsrechtlichen Massnahmen, Erlass anderweitiger Verfügungen | 450.– bis 15'000.– | 450.– bis 5'000.– |
 | Vorprüfungen und Stellungnahmen zu Angelegenheiten der beruflichen Vorsorge | 500.– bis 10'000.– | – |
 | Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle | – | 200.– bis 1'000.– |
-| Registerauszug je Einrichtung | 50.– | – |
+| Registerauszug je Einrichtung \* | … | … |
 | Mahnung für die Einreichung von Unterlagen | 100.– | 100.– |
 
 <sup>3</sup> Hat die beaufsichtigte Institution Anlass zu einer ausserordentlichen Kontrolle oder Abklärung gegeben, die mit den Gebühren gemäss Absatz 2 nicht gedeckt werden können, kann die BVSA einen Zuschlag entsprechend ihrem Aufwand bis maximal Fr. 100'000.– erheben.
@@ -116,7 +116,7 @@ beschliesst:
 
 <sup>1</sup> Aufgehoben. \*
 
-<sup>2</sup> Die Änderungen vom 11. September 2017 sind erstmalig anwendbar für die jährlichen Aufsichtsgebühren, die anlässlich der Prüfung der Jahresrechnung 2017 der beaufsichtigten Rechtsträger erhoben werden. Für die vorhergehenden Rechnungsjahre ist das bisherige Recht anwendbar. \*
+<sup>2</sup> Die Änderungen vom 18. September 2020 sind erstmalig anwendbar für die jährlichen Aufsichtsgebühren, die anlässlich der Prüfung der Jahresrechnung 2020 der beaufsichtigten Rechtsträger erhoben werden. Für die vorhergehenden Rechnungsjahre ist das bisherige Recht anwendbar. \*
 
 ###### § 8 Inkrafttreten
 
@@ -197,6 +197,36 @@ Giger
 | 11.09.2017 | 01.03.2018 | § 3 Abs. 1, Tabelle, "20'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | geändert | 2018/1-03 |
 | 11.09.2017 | 01.03.2018 | § 3 Abs. 1, Tabelle, "über 50'000'000.–" / "Gebühr in Franken" | geändert | 2018/1-03 |
 | 11.09.2017 | 01.03.2018 | § 7 Abs. 2 | geändert | 2018/1-03 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "500'001.– bis 1’000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "1'000'001.– bis 2'500'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "2'500'001.– bis 5'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "5'000'001.– bis 7'500'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "7'500'001.– bis 10'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "10'000'001.– bis 15'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "15'000'001.– bis 25'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "25'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "50'000'001.– bis 100'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "100'000'001.– bis 250'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "250'000'001.– bis 500'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "500'000'001.– bis 1'000'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "1'000'000'001.– bis 5'000'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 1, Tabelle, "über 5'000'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 2 Abs. 3 | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "501'000.– bis 1'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "1'000'001.– bis 5'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "5'000'001.– bis 10'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "10'000'001.– bis 20'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "20'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 3 Abs. 1, Tabelle, "über 50'000'000.–" / "Gebühr in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 4 Abs. 2, Tabelle, "Reglements- und Vertragsprüfung, -änderung und -genehmigung" | umbenannt | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 4 Abs. 2, Tabelle, "Neugründung, Fusion, Aufhebung oder Gesamtliquidation" | umbenannt | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 4 Abs. 2, Tabelle, "Genehmigung von Verteilplänen und/oder Übertragungsverträgen" / "Gebührenrahmen für klassische Stiftungen in Franken" | geändert | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 4 Abs. 2, Tabelle, "Registerauszug je Einrichtung" | aufgehoben | AGS 2021/02-04 |
+| 18.09.2020 | 01.04.2021 | § 7 Abs. 2 | geändert | AGS 2021/02-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -207,60 +237,90 @@ Giger
 | Ingress | 22.04.2013 | 01.08.2013 | geändert | 2013/4-04 |
 | § 2 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "500'001.– bis 1’000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "500'001.– bis 1’000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "500'001.– bis 1’000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "1'000'001.– bis 2'500'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "1'000'001.– bis 2'500'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "1'000'001.– bis 2'500'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "2'500'001.– bis 5'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "2'500'001.– bis 5'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "2'500'001.– bis 5'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "5'000'001.– bis 7'500'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "5'000'001.– bis 7'500'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "5'000'001.– bis 7'500'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "7'500'001.– bis 10'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "7'500'001.– bis 10'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "7'500'001.– bis 10'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "10'000'001.– bis 15'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "10'000'001.– bis 15'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "10'000'001.– bis 15'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "15'000'001.– bis 25'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "15'000'001.– bis 25'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "15'000'001.– bis 25'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "25'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "25'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "25'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "50'000'001.– bis 100'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "50'000'001.– bis 100'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "50'000'001.– bis 100'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "100'000'001.– bis 250'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "100'000'001.– bis 250'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "100'000'001.– bis 250'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "250'000'001.– bis 500'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "250'000'001.– bis 500'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "250'000'001.– bis 500'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "500'000'001.– bis 1'000'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "500'000'001.– bis 1'000'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "500'000'001.– bis 1'000'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "1'000'000'001.– bis 5'000'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "1'000'000'001.– bis 5'000'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "1'000'000'001.– bis 5'000'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 1, Tabelle, "über 5'000'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 1, Tabelle, "über 5'000'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 1, Tabelle, "über 5'000'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 3 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-04 |
 | § 2 Abs. 3 | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 2 Abs. 3 | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 2 Abs. 3 | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 2 Abs. 4 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-04 |
 | § 3 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "bis 100'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 3 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "100'001.– bis 500'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 3 Abs. 1, Tabelle, "501'000.– bis 1'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "501'000.– bis 1'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "501'000.– bis 1'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 3 Abs. 1, Tabelle, "1'000'001.– bis 5'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "1'000'001.– bis 5'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "1'000'001.– bis 5'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 3 Abs. 1, Tabelle, "5'000'001.– bis 10'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "5'000'001.– bis 10'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "5'000'001.– bis 10'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 3 Abs. 1, Tabelle, "10'000'001.– bis 20'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "10'000'001.– bis 20'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "10'000'001.– bis 20'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 3 Abs. 1, Tabelle, "20'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "20'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "20'000'001.– bis 50'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 | § 3 Abs. 1, Tabelle, "über 50'000'000.–" / "Gebühr in Franken" | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 3 Abs. 1, Tabelle, "über 50'000'000.–" / "Gebühr in Franken" | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 3 Abs. 1, Tabelle, "über 50'000'000.–" / "Gebühr in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
+| § 4 Abs. 2, Tabelle, "Reglements- und Vertragsprüfung, -änderung und -genehmigung" | 18.09.2020 | 01.04.2021 | umbenannt | AGS 2021/02-04 |
+| § 4 Abs. 2, Tabelle, "Neugründung, Fusion, Aufhebung oder Gesamtliquidation" | 18.09.2020 | 01.04.2021 | umbenannt | AGS 2021/02-04 |
+| § 4 Abs. 2, Tabelle, "Genehmigung von Verteilplänen und/oder Übertragungsverträgen" / "Gebührenrahmen für klassische Stiftungen in Franken" | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
+| § 4 Abs. 2, Tabelle, "Registerauszug je Einrichtung" | 18.09.2020 | 01.04.2021 | aufgehoben | AGS 2021/02-04 |
 | § 4 Abs. 5 | 08.12.2015 | 01.03.2016 | eingefügt | 2016/1-06 |
 | § 7 Abs. 1 | 08.12.2015 | 01.03.2016 | geändert | 2016/1-06 |
 | § 7 Abs. 2 | 08.12.2015 | 01.03.2016 | eingefügt | 2016/1-06 |
 | § 7 Abs. 2 | 11.09.2017 | 01.03.2018 | geändert | 2018/1-03 |
+| § 7 Abs. 2 | 18.09.2020 | 01.04.2021 | geändert | AGS 2021/02-04 |
 
 [^1]: SAR 210.700
 [^2]: SR 831.40
