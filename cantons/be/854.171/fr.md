@@ -3,319 +3,158 @@ jurisdiction: "BE"
 number: "854.171"
 title: "Verordnung über die Wohnbau- und Eigentumsförderung"
 lang: "fr"
-version: "2003-05-01"
-source: "https://www.lexfind.ch/tolv/102927/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19894"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'encouragement à la construction et l'accession à la propriété de logements
 
-854.171
-
-Ordonnance
-sur l'encouragement à la construction et l'accession à la propriété de
-logements
-du 09.12.1992 (état au 01.05.2003)
+du 09.12.1992 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 6, 1er alinéa du décret du 10 septembre 1992 encourageant la
-construction et l'accession à la propriété de logements1),
+
+vu l'article 6, 1<sup>er</sup> alinéa du décret du 10 septembre 1992 encourageant la construction et l'accession à la propriété de logements[^1],
+
 sur proposition de la Direction de l'économie publique,
+
 arrête:
 
-1 Exigences relatives aux logements et aux occupants
-Art. 1
-Principes généraux
-1
-Les abaissements supplémentaires du canton sont destinés aux logements
-satisfaisant aux exigences de la loi du 4 octobre 1974 encourageant la
-construction et l'accession à la propriété de logements (LCAP) 2) et de ses
-ordonnances d'exécution.
-2
+# 1 Exigences relatives aux logements et aux occupants
 
-a
-b
-c
+###### Art. 1 Principes généraux
 
-Il convient de veiller en particulier à ce que
-les coûts de construction, de rénovation ou d'acquisition des logements
-donnent des loyers ou charges de propriétaire supportables;
-le coût global des projets de rénovation et d'acquisition ne dépasse pas le
-coût de logements neufs comparables, et que
-les projets de construction, de rénovation et d'acquisition correspondent
-aux besoins de logements.
+<sup>1</sup> Les abaissements supplémentaires du canton sont destinés aux logements satisfaisant aux exigences de la loi du 4 octobre 1974 encourageant la construction et l'accession à la propriété de logements (LCAP)[^2] et de ses ordonnances d'exécution.
 
-Art. 2
-Coûts des projets de construction
-1
-En règle générale, s'il s'agit de projets de construction,
-a
-b
+<sup>2</sup> Il convient de veiller en particulier à ce que
 
-1)
+- a les coûts de construction, de rénovation ou d'acquisition des logements donnent des loyers ou charges de propriétaire supportables;
+- b le coût global des projets de rénovation et d'acquisition ne dépasse pas le coût de logements neufs comparables, et que
+- c les projets de construction, de rénovation et d'acquisition correspondent aux besoins de logements.
 
-le coût du terrain ne doit pas dépasser 20 pour cent des frais
-d'investissement,
-le coût de la construction ne doit pas dépasser les limites de coûts fixées
-par la LCAP pour la valeur d'habitabilité correspondant à «bon».
+###### Art. 2 Coûts des projets de construction
 
-RSB 854.17
-RS 843
-* Tableaux des modifications à la fin du document
-1992 d 494 | f 515
-2)
+<sup>1</sup> En règle générale, s'il s'agit de projets de construction,
 
-854.171
+- a le coût du terrain ne doit pas dépasser 20 pour cent des frais d'investissement,
+- b le coût de la construction ne doit pas dépasser les limites de coûts fixées par la LCAP pour la valeur d'habitabilité correspondant à «bon».
 
-2
+###### Art. 3 Coût d'acquisition
 
-Art. 3
-Coût d'acquisition
-1
-Le coût d'acquisition de logements en location ne doit pas dépasser le loyer
-annuel capitalisé selon la LCAP.
-2
+<sup>1</sup> Le coût d'acquisition de logements en location ne doit pas dépasser le loyer annuel capitalisé selon la LCAP.
 
-Le taux de capitalisation est d'un pour cent supérieur à celui des loyers
-réduits par l'abaissement de base.
-3
+<sup>2</sup> Le taux de capitalisation est d'un pour cent supérieur à celui des loyers réduits par l'abaissement de base.
 
-L'Office de l'économie bernoise (beco) peut admettre des exceptions pour les
-communautés d'habitation coopératives. *
-Art. 4
-Revenu, fortune
-1
-Pour les logements d'une et deux pièces, les limites de revenu et de fortune
-sont inférieures de dix pour cent à celles de la LCAP.
-Art. 5
-Occupation des logements
-1
-Les logements comptent au maximum une pièce de plus que de personnes y
-habitant.
-2
+<sup>3</sup> L'Office de l’économie (OEC) peut admettre des exceptions pour les communautés d'habitation coopératives. \*
 
-S'il s'agit de projets de rénovation ou d'acquisition, il est possible de tenir
-compte de l'occupation existante.
+###### Art. 4 Revenu, fortune
 
-2 Prestations cantonales
-Art. 6
-Montant des abaissements supplémentaires du canton
-1
-Pour les logements en propriété ou en location réservés aux personnes
-âgées ou invalides, les abaissements supplémentaires sont de 0,6 pour cent
-des frais d'investissement de la première à la 25e année.
-2
+<sup>1</sup> Pour les logements d'une et deux pièces, les limites de revenu et de fortune sont inférieures de dix pour cent à celles de la LCAP.
 
-Pour tous les autres logements en propriété, les abaissements
-supplémentaires sont de 0,6 pour cent des frais d'investissement de la
-première à la dixième année. Ils doivent être investis à raison de la moitié dans
-l'amortissement supplémentaire des emprunts.
-3
+###### Art. 5 Occupation des logements
 
-Pour tous les autres logements en location, les abaissements
-supplémentaires sont de 0,3 pour cent des frais d'investissement de la
-première à la dixième année, et de 0,6 pour cent de la 11 e à la 15e année.
-Art. 7
-Adaptation des abaissements supplémentaires du canton
-1
-Si le canton a accordé un abaissement supplémentaire selon l'article 6, 3 e
-alinéa qui n'est pas aussi élevé que l'abaissement supplémentaire augmenté
-de la Confédération, la durée de la prestation cantonale est prolongée de cinq
-ans au plus. S'il existe encore une différence à la 20 e année, elle sert à
-reprendre une partie des avances constituant l'abaissement de base.
+<sup>1</sup> Les logements comptent au maximum une pièce de plus que de personnes y habitant.
 
-3
+<sup>2</sup> S'il s'agit de projets de rénovation ou d'acquisition, il est possible de tenir compte de l'occupation existante.
 
-854.171
+# 2 Prestations cantonales
 
-2
+###### Art. 6 Montant des abaissements supplémentaires du canton
 
-Si, pendant la durée des prestations, la Confédération modifie le modèle de la
-LCAP, il est possible de répartir sur d'autres années une partie des
-abaissements supplémentaires selon l'article 6, pour éviter des évolutions
-indésirables des loyers.
-Art. 8
-Priorités
-1
-Si le cadre du crédit prévu pour cette mesure s'avère insuffisant, la
-préférence sera donnée aux demandes concernant la construction et la
-rénovation de logements locatifs ou l'acquisition de logements locatifs par les
-communes.
-2
+<sup>1</sup> Pour les logements en propriété ou en location réservés aux personnes âgées ou invalides, les abaissements supplémentaires sont de 0,6 pour cent des frais d'investissement de la première à la 25<sup>e</sup> année.
 
-Les promesses de première priorité peuvent, dans un premier temps, être
-limitées à 80 pour cent selon les cas.
+<sup>2</sup> Pour tous les autres logements en propriété, les abaissements supplémentaires sont de 0,6 pour cent des frais d'investissement de la première à la dixième année. Ils doivent être investis à raison de la moitié dans l'amortissement supplémentaire des emprunts.
 
-3 Procédure
-Art. 9
-Demandes
-1
-Les demandes, décomptes et autres
-l'appréciation sont déposés au beco. *
+<sup>3</sup> Pour tous les autres logements en location, les abaissements supplémentaires sont de 0,3 pour cent des frais d'investissement de la première à la dixième année, et de 0,6 pour cent de la 11<sup>e</sup> à la 15<sup>e</sup> année.
 
-documents
+###### Art. 7 Adaptation des abaissements supplémentaires du canton
 
-nécessaires
+<sup>1</sup> Si le canton a accordé un abaissement supplémentaire selon l'article 6, 3<sup>e</sup> alinéa qui n'est pas aussi élevé que l'abaissement supplémentaire augmenté de la Confédération, la durée de la prestation cantonale est prolongée de cinq ans au plus. S'il existe encore une différence à la 20<sup>e</sup> année, elle sert à reprendre une partie des avances constituant l'abaissement de base.
 
-pour
+<sup>2</sup> Si, pendant la durée des prestations, la Confédération modifie le modèle de la LCAP, il est possible de répartir sur d'autres années une partie des abaissements supplémentaires selon l'article 6, pour éviter des évolutions indésirables des loyers.
 
-2
+###### Art. 8 Priorités
 
-Celui-ci vérifie les documents si nécessaire et les transmet à la
-Confédération.
-Art. 10
-Promesses de prestations
-1
-Une fois les prestations fédérales promises, l'organe compétent promet les
-prestations du canton pour les logements en location.
-2
+<sup>1</sup> Si le cadre du crédit prévu pour cette mesure s'avère insuffisant, la préférence sera donnée aux demandes concernant la construction et la rénovation de logements locatifs ou l'acquisition de logements locatifs par les communes.
 
-L'aide aux logements en propriété est promise lors de la fixation définitive de
-l'aide fédérale.
-Art. 11
-Fixation des loyers
-1
-Le beco fixe les loyers des logements au bénéfice de la prestation cantonale
-d'encouragement. *
-2
+<sup>2</sup> Les promesses de première priorité peuvent, dans un premier temps, être limitées à 80 pour cent selon les cas.
 
-Il peut exiger une copie de chaque contrat de bail.
+# 3 Procédure
 
-Art. 12
-Déclaration d'acceptation
-1
-Les requérants déclarent par écrit au beco accepter sans réserve les
-prestations du canton et les charges qui y sont liées, dans les 30 jours à
-compter de la notification de la promesse. *
-2
+###### Art. 9 Demandes
 
-Si l'acceptation n'est pas déclarée dans le délai, la promesse est annulée.
+<sup>1</sup> Les demandes, décomptes et autres documents nécessaires pour l'appréciation sont déposés à l'OEC. \*
 
-854.171
+<sup>2</sup> Celui-ci vérifie les documents si nécessaire et les transmet à la Confédération.
 
-4
+###### Art. 10 Promesses de prestations
 
-Art. 13
-Maintien de l'affectation
-1
-La vérification des conditions donnant droit aux prestations se fait tous les
-deux ans et à tout changement de situation.
-2
+<sup>1</sup> Une fois les prestations fédérales promises, l'organe compétent promet les prestations du canton pour les logements en location.
 
-Si les conditions donnant droit aux abaissements supplémentaires versés
-tous les ans ne sont plus remplies ou que le requérant ne fournisse pas les
-documents nécessaires à l'appréciation de la demande, les versements sont
-suspendus. Ceux-ci reprennent dès que les conditions sont à nouveau
-remplies.
-Art. 14
-Début du droit
-1
-Le droit aux prestations promises commence à la date moyenne
-d'emménagement s'il s'agit de logements construits ou rénovés, et au transfert
-des profits et risques s'il s'agit d'acquisition de logements.
-Art. 15
-Paiements
-1
-Les paiements coïncident avec ceux de la Confédération et se font en général
-en juin et en décembre.
+<sup>2</sup> L'aide aux logements en propriété est promise lors de la fixation définitive de l'aide fédérale.
 
-4 Entrée en vigueur
-Art. 16
-1
-La présente ordonnance entre en vigueur le 1er janvier 1993.
+###### Art. 11 Fixation des loyers
 
-Berne, le 9 décembre 1992
+<sup>1</sup> L'OEC fixe les loyers des logements au bénéfice de la prestation cantonale d'encouragement. \*
 
-Au nom du Conseil-exécutif,
-le président: Widmer
-le chancelier: Nuspliger
+<sup>2</sup> Il peut exiger une copie de chaque contrat de bail.
 
-5
+###### Art. 12 Déclaration d'acceptation
 
-854.171
+<sup>1</sup> Les requérants déclarent par écrit à l'OEC accepter sans réserve les prestations du canton et les charges qui y sont liées, dans les 30 jours à compter de la notification de la promesse. \*
+
+<sup>2</sup> Si l'acceptation n'est pas déclarée dans le délai, la promesse est annulée.
+
+###### Art. 13 Maintien de l'affectation
+
+<sup>1</sup> La vérification des conditions donnant droit aux prestations se fait tous les deux ans et à tout changement de situation.
+
+<sup>2</sup> Si les conditions donnant droit aux abaissements supplémentaires versés tous les ans ne sont plus remplies ou que le requérant ne fournisse pas les documents nécessaires à l'appréciation de la demande, les versements sont suspendus. Ceux-ci reprennent dès que les conditions sont à nouveau remplies.
+
+###### Art. 14 Début du droit
+
+<sup>1</sup> Le droit aux prestations promises commence à la date moyenne d'emménagement s'il s'agit de logements construits ou rénovés, et au transfert des profits et risques s'il s'agit d'acquisition de logements.
+
+###### Art. 15 Paiements
+
+<sup>1</sup> Les paiements coïncident avec ceux de la Confédération et se font en général en juin et en décembre.
+
+# 4 Entrée en vigueur
+
+###### Art. 16
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1993.
+
+Berne, le 9 décembre 1992 Au nom du Conseil-exécutif, le président: Widmer le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-09.12.1992
-26.02.2003
-26.02.2003
-26.02.2003
-26.02.2003
 
-Entrée en
-vigueur
-01.01.1993
-01.05.2003
-01.05.2003
-01.05.2003
-01.05.2003
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 3 al. 3
-Art. 9 al. 1
-Art. 11 al. 1
-Art. 12 al. 1
-
-première version
-modifié
-modifié
-modifié
-modifié
-
-1992 d 494 | f 515
-03-31
-03-31
-03-31
-03-31
-
-854.171
-
-6
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 09.12.1992 | 01.01.1993 | Texte législatif | première version | 1992 d 494 \| f 515 |
+| 26.02.2003 | 01.05.2003 | Art. 3 al. 3 | modifié | 03-31 |
+| 26.02.2003 | 01.05.2003 | Art. 9 al. 1 | modifié | 03-31 |
+| 26.02.2003 | 01.05.2003 | Art. 11 al. 1 | modifié | 03-31 |
+| 26.02.2003 | 01.05.2003 | Art. 12 al. 1 | modifié | 03-31 |
+| 17.02.2021 | 01.04.2021 | Art. 3 al. 3 | modifié | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 9 al. 1 | modifié | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 11 al. 1 | modifié | 21-016 |
+| 17.02.2021 | 01.04.2021 | Art. 12 al. 1 | modifié | 21-016 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 09.12.1992 | 01.01.1993 | première version | 1992 d 494 \| f 515 |
+| Art. 3 al. 3 | 26.02.2003 | 01.05.2003 | modifié | 03-31 |
+| Art. 3 al. 3 | 17.02.2021 | 01.04.2021 | modifié | 21-016 |
+| Art. 9 al. 1 | 26.02.2003 | 01.05.2003 | modifié | 03-31 |
+| Art. 9 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-016 |
+| Art. 11 al. 1 | 26.02.2003 | 01.05.2003 | modifié | 03-31 |
+| Art. 11 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-016 |
+| Art. 12 al. 1 | 26.02.2003 | 01.05.2003 | modifié | 03-31 |
+| Art. 12 al. 1 | 17.02.2021 | 01.04.2021 | modifié | 21-016 |
 
-Texte législatif
-Art. 3 al. 3
-Art. 9 al. 1
-Art. 11 al. 1
-Art. 12 al. 1
-
-09.12.1992
-26.02.2003
-26.02.2003
-26.02.2003
-26.02.2003
-
-Entrée en
-vigueur
-01.01.1993
-01.05.2003
-01.05.2003
-01.05.2003
-01.05.2003
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-modifié
-modifié
-modifié
-
-1992 d 494 | f 515
-03-31
-03-31
-03-31
-03-31
+[^1]: RSB 854.17
+[^2]: RS 843
