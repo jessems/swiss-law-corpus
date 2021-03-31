@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.100"
 title: "Reglement zur Kulturförderung"
 lang: "fr"
-version: "2010-11-19"
-source: "https://lex.vs.ch/api/fr/texts_of_law/440.100/versions/1784/show_as_json"
+version: "2021-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/440.100/versions/2882/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19253"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>sur la promotion de la culture
 
 (RPrC)
 
-du 10.11.2010 (état 19.11.2010)
+du 10.11.2010 (état 01.04.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -146,22 +146,26 @@ ordonne:
 
 <sup>3</sup> Le département décide de l'utilisation du fonds.
 
-###### Art. 11 Animation artistique des bâtiments (art. 15 LPrC)
+###### Art. 11 Intervention artistique sur les constructions (art. 15 LPrC) \*
 
-<sup>1</sup> Lorsque l'Etat fait construire un bâtiment ou fait procéder à des travaux de rénovation dont le montant est supérieur à un million de francs dans l'un de ses immeubles, il réserve de 0.5 à 2 pour cent du coût des travaux à l'animation artistique. Le devis général des travaux comporte un poste spécifique à cet effet
+<sup>1</sup> Pour toutes les constructions de bâtiments ou de travaux de génie civil édifiées ou rénovées par l’Etat dont les crédits doivent figurer au budget d’investissement, un montant proportionnel au coût de construction ou de rénovation proprement dit est réservé pour une Intervention Artistique sur la Construction (IAC). \*
 
-<sup>2</sup> Le département en charge des construction publiques, dans le respect des dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton, décide du choix de l'animation artistique sur la base du préavis d'un groupe d'experts ou d'un jury composé de professionnels des arts visuels, de l'architecte auteur du projet, d'un représentant du service ou de l'institution utilisatrice, d'un représentant de chacun des départements respectivement en charge des bâtiments et de la culture.
+<sup>2</sup> Une intervention artistique consiste dans l’intégration, à l’intérieur ou à l’extérieur de la construction, d’œuvres, de gestes, de marquages ou de toutes formes artistiques qui entrent en interaction avec son architecture, sa fonction, ses utilisateurs et le public en général. \*
 
-<sup>3</sup> Pour l'exécution des oeuvres, il peut être procédé par commande, par appel direct aux artistes, par concours restreint ou général. Les oeuvres d'art acquises font partie du Fonds cantonal de décoration.
+<sup>3</sup> Lorsque l’Etat fait construire un bâtiment ou ordonne un travail de génie civil ou fait procéder à des travaux de rénovation d’un coût supérieur à 500'000 francs, il réserve de 0,5 à 2 pour cent du coût des travaux à l’intervention artistique. Le plafond de la somme réservée à cette intervention est de 600'000 francs. Le devis général des travaux comporte un poste spécifique à cet effet. \*
 
-<sup>4</sup> Compte tenu de la localisation, de l'usage ou de la nature du bâtiment concerné, l'Etat peut renoncer à réaliser une animation artistique sur le bâtiment lui-même. Dans ce cas, une somme correspondant au 0.5 pour cent du coût des travaux est versé aux Fonds cantonal de la culture pour l'achat d'oeuvres d'art pour le Fonds cantonal de décoration
+<sup>4</sup> Les services en charge de la maîtrise d’ouvrage et le Service de la culture, dans le respect des dispositions de la loi sur la gestion et le contrôle administratifs et financiers du canton, définissent les procédures applicables à l’intervention artistique. \*
 
-<sup>5</sup> Dans le cadre de la construction ou de la rénovation d'un bâtiment communal ou intercommunal affecté à l'usage public et subventionné par l'Etat, les dépenses relatives à l'animation artistique sont subventionnées dans la mesure où:
+<sup>5</sup> Le Service de la culture, en collaboration avec les services en charge de la maîtrise d’ouvrage, tient à jour un inventaire des interventions artistiques. \*
 
-- a) le montant total des travaux subventionnés est supérieur à un million;
-- b) la somme réservée pour l'animation artistique se situe entre 0.5 et 2 pour cent du coût total subventionné;
-- c) l'oeuvre est réalisée par un artiste diplômé et/ou reconnu;
-- d) le maître d'ouvrage associe un délégué du département en charge des bâtiments au choix de l'oeuvre destiné à l'animation artistique.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+
+<sup>6</sup> Compte tenu de la localisation, de l’usage ou de la nature de la construction concernée, l’Etat peut renoncer à réaliser une intervention artistique sur la construction elle-même. Dans ce cas, une somme correspondant au 0,5 pour cent du coût des travaux est versé au Fonds cantonal de la culture pour l’achat d’œuvres d’art pour le Fonds cantonal d’art contemporain. De plus, si la somme prévue pour l’intervention artistique n’est pas utilisée dans sa totalité, le solde est transféré dans le Fonds cantonal de la culture. \*
+
+<sup>7</sup> Les dispositions ci-dessus s’appliquent aux institutions de droit public et aux communes qui bénéficient d’une subvention de l’Etat pour la construction ou la rénovation d’un bâtiment ou d’un ouvrage de génie civil d’utilité publique. \*
 
 ###### Art. 12 Institutions culturelles de formation (art. 22 LPrC)
 
@@ -378,9 +382,33 @@ RCV BO/Abl. 46/2010
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 10.11.2010 | 19.11.2010 | Acte législatif | première version | BO/Abl. 46/2010 |
+| 21.04.2021 | 01.04.2021 | Art. 11 | titre modifié | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 1 | modifié | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 2 | modifié | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 3 | modifié | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 4 | modifié | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 5 | modifié | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 5, a) | abrogé | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 5, b) | abrogé | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 5, c) | abrogé | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 5, d) | abrogé | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 6 | introduit | RO/AGS 2021-050 |
+| 21.04.2021 | 01.04.2021 | Art. 11 al. 7 | introduit | RO/AGS 2021-050 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 10.11.2010 | 19.11.2010 | première version | BO/Abl. 46/2010 |
+| Art. 11 | 21.04.2021 | 01.04.2021 | titre modifié | RO/AGS 2021-050 |
+| Art. 11 al. 1 | 21.04.2021 | 01.04.2021 | modifié | RO/AGS 2021-050 |
+| Art. 11 al. 2 | 21.04.2021 | 01.04.2021 | modifié | RO/AGS 2021-050 |
+| Art. 11 al. 3 | 21.04.2021 | 01.04.2021 | modifié | RO/AGS 2021-050 |
+| Art. 11 al. 4 | 21.04.2021 | 01.04.2021 | modifié | RO/AGS 2021-050 |
+| Art. 11 al. 5 | 21.04.2021 | 01.04.2021 | modifié | RO/AGS 2021-050 |
+| Art. 11 al. 5, a) | 21.04.2021 | 01.04.2021 | abrogé | RO/AGS 2021-050 |
+| Art. 11 al. 5, b) | 21.04.2021 | 01.04.2021 | abrogé | RO/AGS 2021-050 |
+| Art. 11 al. 5, c) | 21.04.2021 | 01.04.2021 | abrogé | RO/AGS 2021-050 |
+| Art. 11 al. 5, d) | 21.04.2021 | 01.04.2021 | abrogé | RO/AGS 2021-050 |
+| Art. 11 al. 6 | 21.04.2021 | 01.04.2021 | introduit | RO/AGS 2021-050 |
+| Art. 11 al. 7 | 21.04.2021 | 01.04.2021 | introduit | RO/AGS 2021-050 |
