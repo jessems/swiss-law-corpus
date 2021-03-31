@@ -4,8 +4,8 @@ sr: "235.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/21"
 title: "Ordinanza del 9 dicembre 2011 sul sistema d'informazione EDAssist+"
 lang: "it"
-version: "2016-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/21/20160901/it/xml/fedlex-data-admin-ch-eli-cc-2012-21-20160901-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/21/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2012-21-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul sistema d’informazione EDAssist+
 
-del 9 dicembre 2011 (Stato 1° settembre 2016)
+del 9 dicembre 2011 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale Svizzero,
 
@@ -141,7 +141,12 @@ EDAssist+ è composto dai seguenti ambiti:
 
 ###### Art. 16 Sicurezza dei dati e sicurezza informatica
 
-<sup>1</sup> La sicurezza dei dati e la sicurezza informatica sono rette dall’ordinanza del 14 giugno 1993[^8] relativa alla legge federale sulla protezione dei dati e dall’articolo 10 dell’ordinanza del 9 dicembre 2011[^9] sull’informatica nell’Amministrazione federale.
+<sup>1</sup>
+
+La sicurezza dei dati e la sicurezza informatica sono rette:
+
+- a. dall’ordinanza del 14 giugno 1993[^8] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^9] sui ciber-rischi.[^10]
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Quest’ultimo disciplina i provvedimenti organizzativi e tecnici tesi ad assicurare la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -161,7 +166,7 @@ Gli accessi e le modifiche in EDAssist+ sono costantemente verbalizzati. I verba
 
 ###### Art. 19 Modifica del diritto vigente
 
-…[^10]
+…[^11]
 
 ###### Art. 20 Entrata in vigore
 
@@ -200,7 +205,7 @@ Allegato 2
 - 7. Dati di contatto (telefono, fax, e-mail)
 - 8. Luoghi d’origine
 - 9. Nazionalità
-- 10. Numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^11] sull’assicurazione per la vecchiaia e per i superstiti <br> (numero d’assicurato AVS)
+- 10. Numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^12] sull’assicurazione per la vecchiaia e per i superstiti <br> (numero d’assicurato AVS)
 - 11. Evento
 - 12. Bisogno di aiuto
 - 13. Indicazioni sulla persona di contatto (cognomi, nomi, indirizzi, dati di contatto, lingue e sesso)
@@ -214,7 +219,7 @@ Allegato 3
 
 (art. 6 cpv. 3)
 
-# Dati nell’ambito «avvisi di ricerca e riscontri» riguardanti <br>persone che hanno formulato un avviso di ricerca
+# Dati nell’ambito «avvisi di ricerca e riscontri» riguardanti persone che hanno formulato un avviso di ricerca
 
 - 1. Cognomi
 - 2. Nomi
@@ -239,7 +244,7 @@ Allegato 4
 - 7. Dati di contatto (telefono, fax, e-mail)
 - 8. Luoghi d’origine
 - 9. Nazionalità
-- 10. Numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^12] sull’assicurazione per la vecchiaia e per i superstiti (numero d’assicurato AVS)
+- 10. Numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^13] sull’assicurazione per la vecchiaia e per i superstiti (numero d’assicurato AVS)
 - 11. Evento
 - 12. Bisogno di aiuto
 - 13. Indicazioni sulla persona di contatto (cognomi, nomi, indirizzi, dati di contatto, lingue e sesso)
@@ -280,7 +285,7 @@ Allegato 6
 - 7. Dati di contatto (telefono, fax, e-mail)
 - 8. Luoghi d’origine
 - 9. Nazionalità
-- 10. Numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^13] sull’assicurazione per la vecchiaia e per i superstiti (numero d’assicurato AVS)
+- 10. Numero d’assicurato secondo l’articolo 50*c* della legge federale del 20 dicembre 1946[^14] sull’assicurazione per la vecchiaia e per i superstiti (numero d’assicurato AVS)
 - 11. Evento
 - 12. Indicazioni sulla persona di contatto (cognomi, nomi, indirizzi, dati di contatto, lingue e sesso)
 - 13. Rapporti con la persona di contatto
@@ -299,8 +304,9 @@ Allegato 6
 [^6]: Introdotto dall’art.17 n. 1 dell’O E-VERA del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2933).
 [^7]: RS 235.1
 [^8]: RS 235.11
-[^9]: RS 172.010.58
-[^10]: Le mod. possono essere consultate alla RU 2012 337.
-[^11]: RS 831.10
+[^9]: RS 120.73
+[^10]: Nuovo testo giusta l’all. n. 13 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^11]: Le mod. possono essere consultate alla RU 2012 337.
 [^12]: RS 831.10
 [^13]: RS 831.10
+[^14]: RS 831.10
