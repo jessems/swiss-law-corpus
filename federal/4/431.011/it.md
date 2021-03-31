@@ -4,8 +4,8 @@ sr: "431.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093"
 title: "Ordinanza del 30 giugno 1993 sull'organizzazione della statistica federale"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20080801/it/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20080801-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2093_2093_2093/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1993-2093_2093_2093-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sull’organizzazione della statistica federale
 
-del 30 giugno 1993 (Stato 1° agosto 2008)
+del 30 giugno 1993 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -132,11 +132,11 @@ La Commissione della statistica federale (Commissione) presta consulenza al Cons
 
 <sup>5</sup> L’Ufficio federale coordina le relazioni della Confederazione con le organizzazioni internazionali nel settore della statistica. Inoltre, assicura lo scambio di dati tra la statistica federale e le organizzazioni internazionali competenti, a meno che ciò non sia garantito da altri produttori di statistiche della Confederazione. Lo scambio di dati via rete è effettuato in collaborazione con l’Ufficio federale dell’informatica e della telecomunicazione[^4].
 
-###### Art. 10 Protezione e sicurezza dei dati
+###### Art. 10[^5] Protezione e sicurezza dei dati
 
-<sup>1</sup> La protezione dei dati è assicurata dalle disposizioni della legge e dell’ordinanza del 30 giugno 1993[^5] sull’esecuzione di rilevazioni statistiche federali, nonché da quelle della legge federale del 19 giugno 1992[^6] sulla protezione dei dati e della relativa ordinanza del 14 giugno 1993[^7].
+<sup>1</sup> La protezione dei dati è assicurata dalle disposizioni della legge e dell’ordinanza del 30 giugno 1993[^6] sulle rilevazioni statistiche, nonché da quelle della legge del 19 giugno 1992[^7] sulla protezione dei dati e dell’ordinanza del 14 giugno 1993[^8] relativa alla legge federale sulla protezione dei dati.
 
-<sup>2</sup> La sicurezza dei dati è garantita dalle disposizioni della legge e da quelle dell’ordinanza del 26 settembre 2003[^8] sull’informatica nell’Amministrazione federale, nonché da quelle dell’ordinanza relativa alla legge federale sulla protezione dei dati.[^9]
+<sup>2</sup> La sicurezza dei dati è garantita dalle disposizioni della legge e da quelle dell’ordinanza del 27 maggio 2020[^9] sui ciber-rischi, nonché da quelle dell’ordinanza del 14 giugno 1993 relativa alla legge federale sulla protezione dei dati.
 
 ###### Art. 11 Diffusione
 
@@ -161,7 +161,7 @@ Allegato
 
 (art. 2 cpv. 1)
 
-# Istituzioni sottoposte alla legge sulla statistica federale ai sensi <br>dell’articolo 2 capoversi 2 e 3
+# Istituzioni sottoposte alla legge sulla statistica federale ai sensi dell’articolo 2 capoversi 2 e 3
 
 Politecnico federale di Zurigo (PFZ), Politecnico federale di Losanna (PFL), Segreteria generale del Consiglio dei PF e i seguenti istituti di ricerca:
 
@@ -184,11 +184,11 @@ Istituzione comune LAMal
 [^2]: [RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116, 1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510 581 all. n. 2, 1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486 1498 all. n. 1. RU 1997 2022 art. 63]. Vedi ora la L del 21 mar. 1997 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010).
 [^3]: [RU 1973 1559, 1989 50, 1996 518 art. 72 n. 2. RU 1996 1651 art. 21 lett. b]. Vedi ora «l’O del 12 dic. 1996 sulle diarie e indennità dei membri delle commissioni extraparlamentari» (RS 172.311).
 [^4]: Nuova denominazione giusta il DCF del 19 dic. 1997 (non pubblicato).
-[^5]: RS 431.012.1
-[^6]: RS 235.1
-[^7]: RS 235.11
-[^8]: RS 172.010.58
-[^9]: Nuovo testo giusta il n. II 2 dell’all. all’O del 26 set. 2003 sull’informatica nell’amministrazione federale (RS 172.010.58).
+[^5]: Nuovo testo giusta l’all. n. 10 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^6]: RS 431.012.1
+[^7]: RS 235.1
+[^8]: RS 235.11
+[^9]: RS 120.73
 [^10]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
 [^11]: Nuovo testo giusta il n. I dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
 [^12]: Introdotto dal n. II dell’O del 28 giu. 2006, in vigore dal 1° ago. 2006 (RU 2006 2799).
