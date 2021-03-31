@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "836.111"
 title: "Arbeitsmarktverordnung"
 lang: "de"
-version: "2019-05-01"
-source: "https://www.lexfind.ch/tolv/103887/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/201982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19979"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 836.111
 
 Arbeitsmarktverordnung (AMV)
-vom 29.10.2003 (Stand 01.05.2019)
+vom 29.10.2003 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41 Absatz 2 des Bundesgesetzes vom 6. Oktober 1989 über
@@ -45,8 +45,9 @@ b * Travail.Suisse/Bern,
 c
 angestellte bern.
 3
-Die betroffenen Direktionen sind je durch eine Mitarbeiterin oder einen Mitarbeiter der Volkswirtschaftsdirektion, der Gesundheits- und Fürsorgedirektion,
-der Polizei- und Militärdirektion, der Erziehungsdirektion sowie der Bau-, Verkehrs- und Energiedirektion vertreten. *
+Die betroffenen Direktionen sind je durch eine Mitarbeiterin oder einen Mitarbeiter der Wirtschafts-, Energie- und Umweltdirektion, der Gesundheits-,
+Sozial- und Integrationsdirektion, der Sicherheitsdirektion, der Bildungs- und
+Kulturdirektion sowie der Bau- und Verkehrsdirektion vertreten. *
 Art. 2
 Amtsdauer
 1
@@ -106,7 +107,7 @@ Organen der Nachbarkantone zusammenarbeiten.
 Art. 6
 Sekretariat
 1
-Das Amt für Berner Wirtschaft (beco) führt das Sekretariat.
+Das Amt für Wirtschaft (AWI) führt das Sekretariat. *
 2
 
 Das Sekretariat nimmt die Aufgaben gemäss Artikel 4 Absatz 1 Buchstabe d
@@ -129,7 +130,7 @@ Die Mitglieder der KAMKO werden gemäss der Verordnung vom 2. Juli 1980
 
 Expertinnen und Experten, beauftragte Personen sowie Vertreterinnen und
 Vertreter der Arbeitgeber- und Arbeitnehmerorganisationen in der KAMKO, die
-in gleicher Funktion tätig sind, erhalten eine mit der Auftragserteilung festgelegte Entschädigung.
+in gleicher Funktion tätig sind, erhalten eine mit der Auftragserteilung festgeleg te Entschädigung.
 3
 
 Diese Entschädigung wird auf Grund bundesrechtlich festgelegter oder für
@@ -145,65 +146,44 @@ Art. 9 *
 …
 
 1.3 … *
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-Art. 13 *
+Art. 10–13 *
 
 …
 
 1.4 Arbeitsmarktbeobachtung
 Art. 14
 1
-Das beco erfasst und wertet regelmässig aus:
+Das AWI erfasst und wertet regelmässig aus: *
 a
-b
-c
-d
-2)
 
 Lohnerhebungen, Beschäftigtenstatistiken und Betriebszählungen des
 Bundesamtes für Statistik,
+b
 Daten von Arbeitgeber- und Arbeitnehmerorganisationen zu den Lohnund Arbeitsbedingungen,
+c
 Statistiken der Arbeitslosenversicherung,
+d
 Daten über ausländische Erwerbstätige.
-BSG 152.256
-
-836.111
-
-4
-
 2
-
 Es dokumentiert Gesamtarbeitsverträge sowie Branchenvereinbarungen und
 -empfehlungen zu Lohn- und Arbeitsbedingungen.
 3
 
 Zur Beurteilung von Einzelfällen kann es Daten für einzelne Regionen,
 Wirtschaftssektoren oder Branchen erheben.
+2)
+
+BSG 152.256
+
+836.111
+
+4
 
 2 Arbeitsvermittlung
 2.1 … *
-Art. 15 *
+Art. 15–17 *
 
 …*
-
-Art. 16 *
-
-…
-
-Art. 17 *
-
-…
 
 2.1a Interinstitutionelle Zusammenarbeit (IIZ) *
 Art. 17a * Aufgaben und Zusammensetzung der Steuerungsgruppe
@@ -227,29 +207,21 @@ Die Beschlüsse der Steuerungsgruppe sind für die beteiligten Behörden verbind
 
 Die Steuerungsgruppe setzt sich aus den Leiterinnen und Leitern folgender
 Behörden zusammen:
-a
+a*
 b*
 c*
 d
-e
+e*
 f*
 g*
-1)
 
-beco,
+Amt für Arbeitslosenversicherung (AVA),
 Mittelschul- und Berufsbildungsamt (MBA),
-Berufs-, Studien- und Laufbahnberatung (BIZ) des Mittelschul- und
-Berufsbildungsamtes (MBA),
+Berufs-, Studien- und Laufbahnberatung (BIZ) des MBA,
 IV-Stelle Bern (IVB),
-Sozialamt (SOA),
+Amt für Integration und Soziales (AIS),
 Sozialamt der Stadt Bern,
-Amt für Migration und Personenstand (MIP).
-
-BSG 836.11
-
-5
-
-836.111
+Amt für Bevölkerungsdienste (ABEV).
 
 Art. 17b * Organisation der Steuerungsgruppe
 1
@@ -260,11 +232,19 @@ Sie kann ständige oder projektbezogene Arbeitsgruppen einsetzen.
 
 3
 
-Das beco führt das Sekretariat der Steuerungsgruppe.
+Das AVA führt das Sekretariat der Steuerungsgruppe. *
 
 Art. 17c *
 
+1)
+
+BSG 836.11
+
 …
+
+5
+
+836.111
 
 Art. 17d * Datenbearbeitung
 1
@@ -279,7 +259,7 @@ nur die Personendaten, die zur Beurteilung notwendig sind.
 Art. 18
 Abklärungen
 1
-Das beco ist insbesondere berechtigt,
+Das AWI ist insbesondere berechtigt, *
 a
 b
 c*
@@ -297,9 +277,9 @@ Die nach bundesrechtlichen Vorschriften zu leistende Kaution ist bei folgenden S
 a*
 b*
 
-in Form einer Bürgschaft, Garantieversicherung oder Kautionsversicherung beim beco,
+in Form einer Bürgschaft, Garantieversicherung oder Kautionsversicherung beim AWI,
 in Form von Kassenobligationen oder Bareinlagen bei einer in der
-Schweiz tätigen Bank unter Vorlage einer entsprechenden Bankbescheinigung beim beco.
+Schweiz tätigen Bank unter Vorlage einer entsprechenden Bankbescheinigung beim AWI.
 
 3 Kantonale arbeitsmarktliche Massnahmen
 Art. 20
@@ -307,11 +287,6 @@ Beiträge an Einzelpersonen
 1
 Mit Ausnahme der Taggelder sind zugunsten von Einzelpersonen die gleichen
 Massnahmen möglich, wie sie das Bundesrecht vorsieht.
-
-836.111
-
-6
-
 2
 
 Die bundesrechtlichen Bestimmungen über Kosten und Dauer arbeitsmarktlicher Massnahmen gelten grundsätzlich auch für kantonale Beiträge.
@@ -319,6 +294,11 @@ Die bundesrechtlichen Bestimmungen über Kosten und Dauer arbeitsmarktlicher Mas
 
 Ausnahmen sind zulässig, sofern sie für die berufliche Eingliederung nötig
 sind.
+
+836.111
+
+6
+
 Art. 21
 Beiträge an Organisationen und Firmen
 1
@@ -349,8 +329,7 @@ Art. 22 *
 Art. 23
 Abschluss von Zusammenarbeitsverträgen
 1
-Die Volkswirtschaftsdirektion ist befugt, Zusammenarbeitsverträge im Sinne
-von Artikel 32 Absatz 1 AMG1) abzuschliessen und die entsprechenden Beitragsverpflichtungen einzugehen.
+Die Wirtschafts-, Energie- und Umweltdirektion ist befugt, Zusammenarbeitsverträge im Sinne von Artikel 32 Absatz 1 AMG 1) abzuschliessen und die entsprechenden Beitragsverpflichtungen einzugehen. *
 Art. 24 *
 
 …
@@ -363,20 +342,24 @@ Bei Inkrafttreten dieser Verordnung hängige Verfahren sind nach neuem
 Recht zu beurteilen.
 2
 
-1)
-
 …*
-BSG 836.11
-
-7
-
-836.111
 
 3
 
 Die Aufgabendelegation gemäss Artikel 5 der Verordnung vom 3. März 1982
 über die Zulassung ausländischer Erwerbstätiger 2) an die Gemeinden Bern,
 Biel und Thun kann längstens bis zum 31.Dezember 2004 weitergeführt werden.
+
+1)
+2)
+
+BSG 836.11
+Aufgehoben, siehe Art. 26
+
+7
+
+836.111
+
 Art. 26
 Aufhebung von Erlassen
 1
@@ -402,10 +385,6 @@ Der Präsident: Gasche
 Der Staatsschreiber: Nuspliger
 
 Vom eidgenössischen Volkswirtschaftsdepartement genehmigt am 4. Dezember 2003
-
-2)
-
-Aufgehoben, siehe Art. 26
 
 836.111
 
@@ -453,6 +432,8 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.01.2004
@@ -495,6 +476,8 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.05.2019
+01.04.2021
+01.04.2021
 
 Element
 Erlass
@@ -537,6 +520,8 @@ Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 2, b
 Art. 1 Abs. 3
+Art. 1 Abs. 3
+Art. 6 Abs. 1
 
 Änderung
 Erstfassung
@@ -572,6 +557,8 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -621,10 +608,79 @@ BAG-Fundstelle
 19-016
 19-016
 19-016
+21-016
+21-016
 
 9
+Beschluss
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 836.111
+Inkrafttreten
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+
+Element
+Art. 14 Abs. 1
+Art. 17a Abs. 3, a
+Art. 17a Abs. 3, b
+Art. 17a Abs. 3, c
+Art. 17a Abs. 3, e
+Art. 17a Abs. 3, g
+Art. 17b Abs. 3
+Art. 18 Abs. 1
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
+Art. 23 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+
+836.111
+
+10
 
 Änderungstabelle - nach Artikel
 Element
@@ -634,8 +690,10 @@ Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 1 Abs. 2, b
 Art. 1 Abs. 3
+Art. 1 Abs. 3
 Art. 3 Abs. 1, e
 Art. 3 Abs. 2
+Art. 6 Abs. 1
 Art. 6 Abs. 2
 Titel 1.2
 Art. 9
@@ -644,6 +702,7 @@ Art. 10
 Art. 11
 Art. 12
 Art. 13
+Art. 14 Abs. 1
 Titel 2.1
 Art. 15
 Art. 15
@@ -652,22 +711,21 @@ Art. 16
 Art. 17
 Titel 2.1a
 Art. 17a
+Art. 17a Abs. 3, a
+Art. 17a Abs. 3, b
 Art. 17a Abs. 3, b
 Art. 17a Abs. 3, c
+Art. 17a Abs. 3, c
+Art. 17a Abs. 3, e
 Art. 17a Abs. 3, f
 Art. 17a Abs. 3, g
+Art. 17a Abs. 3, g
 Art. 17b
+Art. 17b Abs. 3
 Art. 17c
 Art. 17c
 Art. 17d
-Art. 18 Abs. 1, c
-Art. 18 Abs. 1, d
-Art. 19 Abs. 1, a
-Art. 19 Abs. 1, b
-Art. 22
-Art. 24
-Art. 25 Abs. 2
-Titel A1
+Art. 18 Abs. 1
 
 Beschluss
 29.10.2003
@@ -676,8 +734,10 @@ Beschluss
 20.03.2019
 20.03.2019
 20.03.2019
+17.02.2021
 12.09.2012
 26.10.2016
+17.02.2021
 26.10.2016
 26.10.2016
 26.10.2016
@@ -686,6 +746,7 @@ Beschluss
 26.10.2016
 26.10.2016
 26.10.2016
+17.02.2021
 26.10.2016
 12.09.2012
 12.09.2012
@@ -694,22 +755,21 @@ Beschluss
 12.09.2012
 19.09.2007
 19.09.2007
+17.02.2021
+26.10.2016
+17.02.2021
+26.10.2016
+17.02.2021
+17.02.2021
 26.10.2016
 26.10.2016
-26.10.2016
-26.10.2016
+17.02.2021
 19.09.2007
+17.02.2021
 19.09.2007
 26.10.2016
 26.10.2016
-14.10.2009
-26.10.2016
-26.10.2016
-26.10.2016
-12.09.2012
-12.09.2012
-19.09.2007
-12.09.2012
+17.02.2021
 
 Inkrafttreten
 01.01.2004
@@ -718,8 +778,10 @@ Inkrafttreten
 01.05.2019
 01.05.2019
 01.05.2019
+01.04.2021
 01.01.2013
 01.01.2017
+01.04.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -728,6 +790,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.04.2021
 01.01.2017
 01.01.2013
 01.01.2013
@@ -736,22 +799,21 @@ Inkrafttreten
 01.01.2013
 01.01.2008
 01.01.2008
+01.04.2021
+01.01.2017
+01.04.2021
+01.01.2017
+01.04.2021
+01.04.2021
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
+01.04.2021
 01.01.2008
+01.04.2021
 01.01.2008
 01.01.2017
 01.01.2017
-01.01.2010
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2013
-01.01.2013
-01.01.2008
-01.01.2013
+01.04.2021
 
 Änderung
 Erstfassung
@@ -760,7 +822,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -770,6 +834,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 aufgehoben
 geändert
 Titel geändert
@@ -781,19 +846,18 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+eingefügt
+geändert
 
 BAG-Fundstelle
 03-99
@@ -802,8 +866,10 @@ BAG-Fundstelle
 19-016
 19-016
 19-016
+21-016
 12-69
 16-069
+21-016
 16-069
 16-069
 16-069
@@ -812,6 +878,7 @@ BAG-Fundstelle
 16-069
 16-069
 16-069
+21-016
 16-069
 12-69
 12-69
@@ -820,19 +887,85 @@ BAG-Fundstelle
 12-69
 07-100
 07-100
+21-016
+16-069
+21-016
+16-069
+21-016
+21-016
 16-069
 16-069
-16-069
-16-069
+21-016
 07-100
+21-016
 07-100
 16-069
 16-069
+21-016
+
+11
+Element
+Art. 18 Abs. 1, c
+Art. 18 Abs. 1, d
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, a
+Art. 19 Abs. 1, b
+Art. 19 Abs. 1, b
+Art. 22
+Art. 23 Abs. 1
+Art. 24
+Art. 25 Abs. 2
+Titel A1
+
+836.111
+Beschluss
+14.10.2009
+26.10.2016
+26.10.2016
+17.02.2021
+26.10.2016
+17.02.2021
+12.09.2012
+17.02.2021
+12.09.2012
+19.09.2007
+12.09.2012
+
+Inkrafttreten
+01.01.2010
+01.01.2017
+01.01.2017
+01.04.2021
+01.01.2017
+01.04.2021
+01.01.2013
+01.04.2021
+01.01.2013
+01.01.2008
+01.01.2013
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+BAG-Fundstelle
 09-119
 16-069
 16-069
+21-016
 16-069
+21-016
 12-69
+21-016
 12-69
 07-100
 12-69
