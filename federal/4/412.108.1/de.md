@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Verordnung vom 15. September 2017 über die Informationssysteme im Berufsbildungs- und im Hochschulbereich (IBH-V)"
 short: "IBH-V"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2017-574-20200101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2017-574-20210401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Informationssysteme <br>im Berufsbildungs- und im Hochsc
 
 (IBH-V)
 
-vom 15. September 2017 (Stand am 1. Januar 2020)
+vom 15. September 2017 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -296,7 +296,12 @@ Die Rechte der betroffenen Personen, insbesondere das Auskunftsrecht und das Rec
 
 ###### Art. 21 Datensicherheit
 
-<sup>1</sup> Die Daten- und Informatiksicherheit richten sich nach dem Bundesgesetz vom 19. Juni 1992[^18] über den Datenschutz und seinen Ausführungsbestimmungen, der Bundesinformatikverordnung vom 9. Dezember 2011[^19] sowie den Weisungen des Bundesrates vom 1. Juli 2015[^20] über die IKT-Sicherheit in der Bundesverwaltung.
+<sup>1</sup>
+
+Die Daten- und die Informatiksicherheit richten sich nach:
+
+- a. dem Bundesgesetz vom 19. Juni 1992[^18] über den Datenschutz und seinen Ausführungsbestimmungen;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^19].[^20]
 
 <sup>2</sup> Das SBFI legt in einem Rollen- und Zugriffskonzept seine interne Organisation, das Datenbearbeitungs- und Kontrollverfahren sowie die einzelnen Sicherheitsmassnahmen fest.
 
@@ -330,5 +335,5 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^16]: Eingefügt durch Ziff. I der V vom 16. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3225).
 [^17]: SR 235.1
 [^18]: SR 235.1
-[^19]: SR 172.010.58
-[^20]: BBl 2015 5795
+[^19]: SR 120.73
+[^20]: Fassung gemäss Anhang Ziff. 24 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
