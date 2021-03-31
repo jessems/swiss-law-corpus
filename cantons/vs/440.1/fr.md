@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "440.1"
 title: "Kulturförderungsgesetz"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/97625/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/244610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19167"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 Loi
 sur la promotion de la culture
 (LPrC)
-du 15.11.1996 (état 01.01.2019)
+du 15.11.1996 (état 01.04.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 et 42 de la Constitution cantonale;
-sur la proposition du Conseil d'Etat,
+sur la proposition du Conseil d'Etat, *
 ordonne:
 Art. 1
 
@@ -97,7 +97,8 @@ d)
 e)
 
 attribue des aides financières et met en oeuvre tout autre moyen approprié de promotion;
-crée et gère des institutions publiques telles qu'archives, bibliothèques ou musées;
+crée et gère des institutions publiques telles qu'archives, bibliothèques
+ou musées;
 veille à ce que l'instruction et l'éducation dans les écoles à tous les niveaux favorisent la vie culturelle;
 soutient la formation dans le domaine culturel;
 peut accorder des aides financières pour des investissements à caractère culturel d'intérêt cantonal.
@@ -115,8 +116,7 @@ Lors de la réalisation de projets d'importance régionale, elles recherchent
 entre elles une étroite coopération.
 2
 
-Elles veillent à la sauvegarde et à la promotion du patrimoine culturel et
-assument en particulier le rôle que leur confie la législation spéciale. *
+Elles veillent à la sauvegarde et à la promotion du patrimoine culturel et assument en particulier le rôle que leur confie la législation spéciale. *
 3
 
 2
@@ -126,7 +126,8 @@ Art. 7
 
 Manifestations culturelles ayant un impact touristique notoire
 
-L'Etat crée un fonds spécial pour la promotion de manifestations culturelles ayant un impact touristique notoire.
+L'Etat crée un fonds spécial pour la promotion de manifestations culturelles
+ayant un impact touristique notoire.
 1
 
 Ce fonds peut être alimenté notamment par les recettes prévues par la loi
@@ -134,14 +135,15 @@ sur le tourisme.
 2
 
 Lorsqu'il est établi qu'une manifestation culturelle a un impact touristique
-notoire, il peut être fait appel aux aides publiques prévues à l'article 32 alinéa 2 de la loi sur le tourisme.
+notoire, il peut être fait appel aux aides publiques prévues à l'article 32 ali néa 2 de la loi sur le tourisme.
 3
 
 2 Promotion des activités culturelles par l'Etat
 2.1 Moyens
 Art. 8
-L'Etat contribue à la promotion des activités culturelles par des subventions périodiques ou uniques, bourses, achats, commandes, concours ou
-tout autre moyen approprié, ainsi que par les activités de ses institutions.
+L'Etat contribue à la promotion des activités culturelles par des subventions
+périodiques ou uniques, bourses, achats, commandes, concours ou tout
+autre moyen approprié, ainsi que par les activités de ses institutions.
 1
 
 Il peut aussi participer à l'organisation de manifestations et en organiser
@@ -180,8 +182,8 @@ Art. 11
 
 Révocation de la subvention
 
-La subvention est révoquée, en tout ou en partie, lorsque le projet pour lequel elle a été attribuée n'est pas réalisé ou ne l'est que partiellement, lorsqu'elle a été obtenue par fraude ou lorsqu'une condition ou une charge
-n'est pas respectée.
+La subvention est révoquée, en tout ou en partie, lorsque le projet pour lequel elle a été attribuée n'est pas réalisé ou ne l'est que partiellement, lors qu'elle a été obtenue par fraude ou lorsqu'une condition ou une charge n'est
+pas respectée.
 1
 
 Art. 12
@@ -193,7 +195,7 @@ réclamation auprès de l'organe qui a pris la décision.
 1
 
 Lorsqu'elle n'émane pas du Conseil d'Etat, la décision sur réclamation est
-sujette à recours, conformément à la loi sur la procédure et la juridiction administratives. L'examen de l'autorité est limité à la violation des règles de
+sujette à recours, conformément à la loi sur la procédure et la juridiction ad ministratives. L'examen de l'autorité est limité à la violation des règles de
 procédure et à l'arbitraire.
 2
 
@@ -225,24 +227,33 @@ affectées;
 b) * le produit de la fortune du fonds.
 Art. 15
 
-Animation artistique des bâtiments
+Intervention artistique sur les constructions *
 
-Les budgets de construction ou de rénovation importante de bâtiments de
-l'Etat ou de ses institutions comprennent un montant réservé à l'animation
-artistique.
+Lorsque l’Etat, ses institutions ou ses établissements en sont les maîtres
+d’ouvrage, les budgets de construction ou de restauration importante de bâtiments, d’ouvrages d’art ainsi que de constructions et aménagements de
+génie civil qui représentent un intérêt social, culturel ou touristique comprennent un montant réservé à l’intervention artistique. Ce montant représente un pourcentage de l’ensemble du budget dédié à la construction qui figure dans le règlement sur la promotion de la culture. La somme réservée à
+l'intervention artistique n'est cependant jamais supérieure à 600'000 francs
+(indice des prix à la consommation mai 2020 = 100). *
 1
-
-Le Conseil d'Etat édicte des dispositions sur le mode de calcul des montants à réserver, compte tenu de l'affectation du bâtiment ainsi que du
-genre et du coût des travaux.
-2
 
 4
 
 440.1
-Lorsque la construction ou la rénovation d'un bâtiment communal ou intercommunal affecté à l'usage public est subventionnée par l'Etat, les dépenses relatives à l'animation artistique sont subventionnées dans la même
-proportion que les autres dépenses et ce conformément aux dispositions
-de l'alinéa 2.
+Lorsque le maître d’ouvrage d’une construction ou d’une rénovation importante au sens de l’alinéa 1 est une commune, une association de communes
+ou une institution de droit public et que cette construction est subventionnée
+par l’Etat, le maître d’ouvrage peut prévoir une intervention artistique, le cas
+échéant, celle-ci est mise au bénéfice de la subvention cantonale au même
+titre que la construction elle-même. *
+2
+
+Le Conseil d’Etat édicte un règlement sur le mode de calcul des montants
+à réserver et sur les taux et la nature des constructions et travaux qui
+peuvent faire l’objet d’une subvention. *
 3
+
+Le Conseil d’Etat fixe dans le règlement les modalités de conservation des
+interventions artistiques. *
+4
 
 2.2 Organisation
 Art. 16
@@ -280,34 +291,34 @@ a)
 b)
 c)
 d)
-e)
 
 il traite, au sein de l'Etat, l'ensemble des questions qui relèvent de la
 promotion des activités culturelles;
 il met en oeuvre la politique générale de promotion des activités culturelles;
 il décide, dans le cadre de ses compétences financières, sur les propositions du Conseil de la culture;
 il peut en tout temps instituer des jurys ou faire appel à des spécialistes pour apprécier des cas particuliers;
+5
+
+440.1
+e)
+
 il exerce les attributions relatives à la promotion des activités culturelles qui ne sont pas confiées à un autre organe.
 
 Il peut déléguer sa compétence de décision, pour des objets particuliers,
 au Conseil de la culture ou à un jury.
 2
 
-5
-
-440.1
 Art. 18
 
 Le Conseil de la culture
 
-Le Conseil de la culture (ci-après: le conseil) est un organe consultatif rat taché administrativement au département.
+Le Conseil de la culture (ci-après: le conseil) est un organe consultatif rattaché administrativement au département.
 1
 
 Il est composé d'un président, d'un vice-président représentant chacune
 des deux langues officielles et de onze à treize autres membres. Le chef du
-département ou le représentant désigné par lui prend part aux séances
-avec voix consultative. La composition du Conseil de la culture respecte la
-diversité des identités culturelles du canton.
+département ou le représentant désigné par lui prend part aux séances avec
+voix consultative. La composition du Conseil de la culture respecte la diversité des identités culturelles du canton.
 2
 
 Il préavise à l'attention du département l'attribution des subventions, des
@@ -325,30 +336,31 @@ d)
 
 le projet de programme gouvernemental dans le domaine de la promotion des activités culturelles;
 le projet de budget relatif à la promotion des activités culturelles;
-les projets de lois et de règlements relatifs à la promotion de la
-culture;
-toute question culturelle de portée générale dont le Conseil d'Etat ou
-le département le saisissent.
+les projets de lois et de règlements relatifs à la promotion de la culture;
+toute question culturelle de portée générale dont le Conseil d'Etat ou le
+département le saisissent.
 
 3 Sauvegarde du patrimoine culturel *
 Art. 19
 
 Patrimoine culturel mobilier, documentaire, immatériel et linguistique *
 
-Le patrimoine culturel mobilier est constitué des objets ou groupes d'objets mobiliers qui présentent notamment un intérêt archéologique, historique, géologique, biologique, esthétique, scientifique, technique, ethnologique, anthropologique, artistique ou éducatif, à titre religieux ou profane,
-en tant qu'héritage du passé ou témoins du monde actuel. *
+Le patrimoine culturel mobilier est constitué des objets ou groupes d'objets
+mobiliers qui présentent notamment un intérêt archéologique, historique,
+géologique, biologique, esthétique, scientifique, technique, ethnologique, anthropologique, artistique ou éducatif, à titre religieux ou profane, en tant
+qu'héritage du passé ou témoins du monde actuel. *
 1
 
-Le patrimoine culturel documentaire est constitué des informations se rapportant à l’histoire du Valais et de sa population quels qu’en soient la date
-et le support: parchemin, papier, audiovisuel, numérique ou autres. *
+Le patrimoine culturel documentaire est constitué des informations se rapportant à l’histoire du Valais et de sa population quels qu’en soient la date et
+le support: parchemin, papier, audiovisuel, numérique ou autres. *
 2
 
 6
 
 440.1
-Le patrimoine culturel immatériel est constitué des pratiques, représenta tions, expressions, connaissances et savoir-faire - ainsi que les instruments, objets, artefacts et espaces culturels qui leur sont associés - que
-les communautés, les groupes et, le cas échéant, les individus reconnaissent comme faisant partie de leur patrimoine culturel depuis plusieurs
-générations. *
+Le patrimoine culturel immatériel est constitué des pratiques, représentations, expressions, connaissances et savoir-faire - ainsi que les instruments,
+objets, artefacts et espaces culturels qui leur sont associés - que les communautés, les groupes et, le cas échéant, les individus reconnaissent
+comme faisant partie de leur patrimoine culturel depuis plusieurs générations. *
 3
 
 Le patrimoine culturel linguistique est constitué des langues et dialectes
@@ -392,8 +404,8 @@ un droit de préemption dans l’éventualité d’un dessaisissement volontaire
 7
 
 440.1
-Après consultation et sur préavis de la Commission, l’Etat peut apporter
-un soutien financier ou son patronage à:
+Après consultation et sur préavis de la Commission, l’Etat peut apporter un
+soutien financier ou son patronage à:
 3
 
 a)
@@ -449,7 +461,8 @@ de contribuer à la sensibilisation, à l’information et à la formation du
 public.
 
 440.1
-Il collabore avec les services en charge de la législation traitant respectivement de la protection de la nature et des sites et de celle des biens culturels en cas de conflit armé, de catastrophe et de situation d’urgence.
+Il collabore avec les services en charge de la législation traitant respectivement de la protection de la nature et des sites et de celle des biens culturels
+en cas de conflit armé, de catastrophe et de situation d’urgence.
 3
 
 Il veille et contribue à la collaboration et à la mise en réseau des institutions concernées par le patrimoine culturel mobilier, documentaire, immatériel et linguistique et de celles-ci avec les institutions en charge du patrimoine bâti et enfoui.
@@ -476,9 +489,9 @@ culturel d’intérêt cantonal.
 1
 
 Les résultats du recensement sont répertoriés dans le cadre du système
-d’information du patrimoine culturel (ci-après: système d’information). Ils
-font l'objet, à intervalles réguliers, de travaux scientifiques et de communications à l’attention du public. Les conditions de consultation du système
-d’information par le public sont régies par le règlement.
+d’information du patrimoine culturel (ci-après: système d’information). Ils font
+l'objet, à intervalles réguliers, de travaux scientifiques et de communications
+à l’attention du public. Les conditions de consultation du système d’information par le public sont régies par le règlement.
 2
 
 Le département peut conduire lui-même ces travaux ou soutenir ceux de
@@ -486,15 +499,12 @@ tiers sous réserve que ceux-ci garantissent la rigueur scientifique requise
 ainsi que l’intégration de leurs résultats dans le système d’information.
 3
 
-Le référencement d’un élément du patrimoine culturel dans le système
-d’information n’implique aucune obligation pour le détenteur à l’égard de
-l’Etat, ni de ce dernier à l’égard du détenteur.
+Le référencement d’un élément du patrimoine culturel dans le système d’information n’implique aucune obligation pour le détenteur à l’égard de l’Etat,
+ni de ce dernier à l’égard du détenteur.
 4
 
-Le service en charge de la culture et les services mentionnés à l’article
-20c alinéa 3 collaborent dans l’établissement, la gestion et l’exploitation du
-système d’information notamment dans le but d’y intégrer l’ensemble des
-éléments concernant le patrimoine culturel.
+Le service en charge de la culture et les services mentionnés à l’article 20c
+alinéa 3 collaborent dans l’établissement, la gestion et l’exploitation du système d’information notamment dans le but d’y intégrer l’ensemble des éléments concernant le patrimoine culturel.
 5
 
 9
@@ -517,15 +527,15 @@ d)
 les Archives cantonales;
 la Bibliothèque cantonale;
 les Musées cantonaux;
-toute autre institution à laquelle le Conseil d'Etat confère le statut
-d'institution d'Etat.
+toute autre institution à laquelle le Conseil d'Etat confère le statut d'institution d'Etat.
 
 Art. 22
 
 Institutions de formation culturelle
 
-L'Etat participe au financement et à la gestion des institutions de forma tion culturelle reconnues par le Conseil d'Etat. Cette participation est réglée
-par voie de convention.
+L'Etat participe au financement et à la gestion des institutions de formation
+culturelle reconnues par le Conseil d'Etat. Cette participation est réglée par
+voie de convention.
 1
 
 Art. 23
@@ -540,12 +550,14 @@ Art. 24
 
 Service au public, animation culturelle et recherche
 
-En plus de leurs attributions spécifiques, les institutions culturelles de
-l'Etat remplissent un rôle de service au public.
+En plus de leurs attributions spécifiques, les institutions culturelles de l'Etat
+remplissent un rôle de service au public.
 1
 
-Elles contribuent également à la vie culturelle, chacune selon sa spécificité, par des expositions, visites, publications, conférences, cours de formation, concerts, manifestations ou tout autre moyen approprié correspondant
-aux buts de l'institution.
+Elles contribuent également à la vie culturelle, chacune selon sa spécificité,
+par des expositions, visites, publications, conférences, cours de formation,
+concerts, manifestations ou tout autre moyen approprié correspondant aux
+buts de l'institution.
 2
 
 Elles contribuent à la recherche concernant le patrimoine culturel et scientifique du Valais et collaborent à cet effet avec des institutions et des personnes poursuivant des buts analogues.
@@ -593,11 +605,12 @@ e)
 
 veille à ce que les activités des institutions soient conformes aux buts
 fixés par la loi;
-assure la coordination et encourage toute forme de collaboration
-entre les institutions;
+assure la coordination et encourage toute forme de collaboration entre
+les institutions;
 peut leur confier des tâches particulières en relation avec leurs buts
 spécifiques;
-peut autoriser l'utilisation de locaux et de terrains par des tiers lorsqu'il n'en résulte aucun préjudice pour l'institution;
+peut autoriser l'utilisation de locaux et de terrains par des tiers lorsqu'il
+n'en résulte aucun préjudice pour l'institution;
 accomplit les autres tâches que lui attribuent les lois et les règlements.
 
 Art. 27
@@ -640,7 +653,8 @@ Les Archives cantonales (ci-après: les Archives) prennent les mesures nécessai
 juridique, politique, économique, historique, sociale ou culturelle soient archivés.
 1
 
-L'archivage sert à assurer la sécurité du droit ainsi qu'une gestion administrative continue et rationnelle. Il doit permettre d'effectuer des recherches globales, notamment en histoire et en sciences sociales.
+L'archivage sert à assurer la sécurité du droit ainsi qu'une gestion administrative continue et rationnelle. Il doit permettre d'effectuer des recherches
+globales, notamment en histoire et en sciences sociales.
 2
 
 Art. 30
@@ -661,16 +675,16 @@ e)
 b) Buts
 
 rassembler, conserver, inventorier et rendre accessibles au public les
-documents d'archives appartenant à l'Etat, à ses institutions, à leur
-administration centrale et à leurs services décentralisés;
+documents d'archives appartenant à l'Etat, à ses institutions, à leur administration centrale et à leurs services décentralisés;
 veiller au préarchivage des documents par les institutions cantonales
 et les services de l'administration;
 conseiller les communes, les bourgeoisies, les paroisses, les autres
 personnes morales de droit public et les institutions reconnues d'utilité
 publique en matière d'archivage;
 exercer la surveillance des archives des communes et des bourgeoisies;
-prendre en charge des archives et documents provenant de personnes de droit privé ou public et qui revêtent une importance régionale ou cantonale et conclure des contrats réglant la reprise de tels
-fonds d'archives;
+prendre en charge des archives et documents provenant de personnes
+de droit privé ou public et qui revêtent une importance régionale ou
+cantonale et conclure des contrats réglant la reprise de tels fonds d'archives;
 
 440.1
 f)
@@ -697,7 +711,8 @@ a)
 b)
 
 conserve, met en valeur et rend accessibles les collections de documents dont elle a la charge;
-rend accessibles les sources d'information utiles aux activités du public et en facilite l'usage.
+rend accessibles les sources d'information utiles aux activités du public
+et en facilite l'usage.
 
 Art. 33
 1
@@ -716,16 +731,17 @@ e)
 f)
 g)
 
-rassembler, acquérir, répertorier, conserver, mettre en valeur et
-rendre accessibles les documents imprimés et audiovisuels, notamment les photographies, documents cinématographiques et enregistrements sonores, ainsi que les informations fixées sur d'autres supports, concernant le Valais;
+rassembler, acquérir, répertorier, conserver, mettre en valeur et rendre
+accessibles les documents imprimés et audiovisuels, notamment les
+photographies, documents cinématographiques et enregistrements sonores, ainsi que les informations fixées sur d'autres supports, concernant le Valais;
 rendre accessibles au public des collections de documents, d'autres
-sources d'information et un service de référence nécessaires à la for mation et à la culture générale;
+sources d'information et un service de référence nécessaires à la formation et à la culture générale;
 mettre en valeur ses collections par des publications, des expositions
 ou par tout autre moyen;
 contribuer à la promotion des productions littéraires et audiovisuelles
 du Valais;
-donner accès et participer aux réseaux d'échanges d'information et
-de coopération entre bibliothèques au niveau national et international;
+donner accès et participer aux réseaux d'échanges d'information et de
+coopération entre bibliothèques au niveau national et international;
 favoriser le développement et la coordination de la lecture publique
 dans le canton;
 assurer la coordination des bibliothèques, des centres de documentation et des fonds iconographiques relevant de l'Etat.
@@ -749,8 +765,9 @@ Art. 35
 Musées cantonaux
 a) Mission et organisation
 
-Les Musées cantonaux conservent, gèrent et mettent en valeur les collections de biens culturels meubles appartenant ou confiés à l'Etat, notamment dans les domaines de l'archéologie, des arts, de l'ethnographie, de
-l'histoire, de la numismatique et des sciences naturelles.
+Les Musées cantonaux conservent, gèrent et mettent en valeur les collections de biens culturels meubles appartenant ou confiés à l'Etat, notamment
+dans les domaines de l'archéologie, des arts, de l'ethnographie, de l'histoire,
+de la numismatique et des sciences naturelles.
 1
 
 Le Conseil d'Etat règle l'organisation et le fonctionnement de chaque musée cantonal.
@@ -778,9 +795,9 @@ public des collections de biens culturels, en particulier ceux qui appartiennent
 mettre en valeur leurs collections par des mesures de conservation et
 de restauration, des recherches et des publications, des expositions
 ou par tout autre moyen approprié;
-assurer l'inventaire des biens culturels meubles appartenant ou
-confiés à l'Etat et qui ne sont pas confiés à une autre institution, de
-veiller à leur sécurité, à leur entretien et le cas échéant à leur restau ration;
+assurer l'inventaire des biens culturels meubles appartenant ou confiés
+à l'Etat et qui ne sont pas confiés à une autre institution, de veiller à
+leur sécurité, à leur entretien et le cas échéant à leur restauration;
 favoriser la coopération entre les musées du canton ou d'autres institutions remplissant des buts analogues, notamment en matière de
 conservation et de mise en valeur des biens culturels dont ils ont la
 charge.
@@ -790,13 +807,14 @@ charge.
 Art. 36a * Reconnaissance
 L'Etat reconnaît, au sens de la présente loi, les écoles de musique ne délivrant pas de certification professionnelle (ci-après: les écoles de musique)
 qui remplissent les conditions et critères de reconnaissance fixés par voie
-conventionnelle entre l'Etat et l'Association des écoles de musique du Valais (ci-après: l'association).
+conventionnelle entre l'Etat et l'Association des écoles de musique du Valais
+(ci-après: l'association).
 1
 
-Pour être reconnue, une école de musique doit être en mesure de proposer un programme de formation large et diversifié au moins à l'échelle
-d'une région au sens de la législation sur la politique régionale, avec des
-points d'enseignement décentralisés. Dès sa reconnaissance par le Conseil
-d'Etat, l'école devient d'office membre de l'association.
+Pour être reconnue, une école de musique doit être en mesure de proposer un programme de formation large et diversifié au moins à l'échelle d'une
+région au sens de la législation sur la politique régionale, avec des points
+d'enseignement décentralisés. Dès sa reconnaissance par le Conseil d'Etat,
+l'école devient d'office membre de l'association.
 2
 
 Cette reconnaissance fait l'objet d'une convention entre l'Etat et l'école de
@@ -805,17 +823,15 @@ musique.
 
 Art. 36b * Commission consultative
 Il est institué une commission consultative au sein de laquelle l'Etat, les
-communes, l'association et les associations actives au niveau cantonal
-dans le domaine musical sont représentées. Celle-ci est consultée avant
-toute décision de reconnaissance prononcée par le Conseil d'Etat, ainsi
-que sur tout projet de convention entre l'Etat et l'association, et entre l'Etat
-et une école de musique. Elle est également consultée sur le mode de calcul des frais subventionnables par l'Etat et les communes. L'Etat peut enfin
-la consulter sur toute question relative à l'enseignement de la musique non
-professionnelle.
+communes, l'association et les associations actives au niveau cantonal dans
+le domaine musical sont représentées. Celle-ci est consultée avant toute décision de reconnaissance prononcée par le Conseil d'Etat, ainsi que sur tout
+projet de convention entre l'Etat et l'association, et entre l'Etat et une école
+de musique. Elle est également consultée sur le mode de calcul des frais
+subventionnables par l'Etat et les communes. L'Etat peut enfin la consulter
+sur toute question relative à l'enseignement de la musique non professionnelle.
 1
 
-Le mode de fonctionnement de la commission relève des dispositions
-d'application.
+Le mode de fonctionnement de la commission relève des dispositions d'application.
 2
 
 Art. 36c * Financement
@@ -830,10 +846,10 @@ compte au sens de l'alinéa 4 ci-après.
 15
 
 440.1
-Les communes contribuent volontairement selon un taux convenu avec
-les écoles de musique et calculé en fonction des frais pris en compte au
-sens de l'alinéa 4 ci-après. Leur contribution vient en déduction des taxes
-de cours des élèves domiciliés sur leur territoire.
+Les communes contribuent volontairement selon un taux convenu avec les
+écoles de musique et calculé en fonction des frais pris en compte au sens
+de l'alinéa 4 ci-après. Leur contribution vient en déduction des taxes de
+cours des élèves domiciliés sur leur territoire.
 3
 
 Après avoir pris l'avis de la commission consultative, le Conseil d'Etat détermine le mode de calcul des frais qui peuvent être subventionnés au sens
@@ -857,7 +873,7 @@ Les communes mettent à disposition les locaux nécessaires à l'enseignement. E
 1
 
 Art. 36e * Décentralisation de l'enseignement
-L'Etat, en concertation avec les communes, encourage les écoles de mu sique à créer des points d'enseignement décentralisés.
+L'Etat, en concertation avec les communes, encourage les écoles de musique à créer des points d'enseignement décentralisés.
 1
 
 5 Dispositions finales
@@ -868,12 +884,12 @@ La présente loi abroge:
 
 a)
 b)
+
 16
 
 Abrogations
 
-les articles 29 et 121 de la loi sur l'instruction publique du 4 juillet
-1962;
+les articles 29 et 121 de la loi sur l'instruction publique du 4 juillet 1962;
 toutes les autres dispositions contraires.
 
 440.1
@@ -894,340 +910,203 @@ La présente loi est soumise au référendum facultatif.
 440.1
 
 Tableau des modifications par date de décision
-Décision
-
-Elément
-
-Modification
-
-Source publication
-
-15.11.1996
-
-Entrée en
-vigueur
-01.07.1997
-
+Adoption
+Entrée en vigueur Elément
+15.11.1996 01.07.1997
 Acte législatif
-
 09.10.2008
 12.03.2014
 10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+15.06.2018
 
 01.01.2011
 01.01.2015
 01.01.2018
-
-Art. 31
-Art. 14 al. 1, b)
-Art. 14 al. 1, b)
-
-10.11.2016
-
 01.01.2018
-
-Titre 4.4
-
-première
-version
-abrogé
-abrogé
-remis en
-vigueur
-introduit
-
-10.11.2016
-
 01.01.2018
-
-Art. 36a
-
-introduit
-
-10.11.2016
-
 01.01.2018
-
-Art. 36b
-
-introduit
-
-10.11.2016
-
 01.07.2018
-
-Art. 36c
-
-introduit
-
-10.11.2016
-
 01.01.2018
-
-Art. 36d
-
-introduit
-
-10.11.2016
-
 01.01.2018
-
-Art. 36e
-
-introduit
-
-15.06.2018
-
 01.01.2019
 
-Art. 1 al. 2
-
-modifié
-
-15.06.2018
-
-01.01.2019
-
-Art. 1 al. 2, a)
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-Art. 1 al. 2, b)
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-Art. 3 al. 2
-
-modifié
-
-15.06.2018
-
-01.01.2019
-
-Art. 6 al. 3
-
-modifié
-
-15.06.2018
-
-01.01.2019
-
-Titre 3
-
-modifié
-
-15.06.2018
-
-01.01.2019
-
-Art. 19
-
-titre modifié
-
-15.06.2018
-
-01.01.2019
-
-Art. 19 al. 1
-
-modifié
-
-15.06.2018
-
-01.01.2019
-
-Art. 19 al. 2
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-Art. 19 al. 3
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-Art. 19 al. 4
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-Art. 20
-
-titre modifié
-
-15.06.2018
-
-01.01.2019
-
-Art. 20 al. 1
-
-modifié
-
-15.06.2018
-
-01.01.2019
-
-Art. 20 al. 2
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-Art. 20 al. 3
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-Art. 20 al. 4
-
-introduit
-
-RO/AGS 1997 f 43, 336
-| d 46, 345
-BO/Abl. 51/2010
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
+15.06.2018 01.01.2019
 
 18
 
-440.1
-Décision
-
-Elément
-
 Modification
-
 Source publication
-
-15.06.2018
-
-Entrée en
-vigueur
-01.01.2019
-
+première version RO/AGS 1997 f 43, 336 |
+d 46, 345
+Art. 31
+abrogé
+BO/Abl. 51/2010
+Art. 14 al. 1, b) abrogé
+BO/Abl. 15/2014
+Art. 14 al. 1, b) remis en vigueur BO/Abl. 49/2016, 34/2017
+Titre 4.4
+introduit
+BO/Abl. 49/2016, 34/2017
+Art. 36a
+introduit
+BO/Abl. 49/2016, 34/2017
+Art. 36b
+introduit
+BO/Abl. 49/2016, 34/2017
+Art. 36c
+introduit
+BO/Abl. 49/2016, 34/2017
+Art. 36d
+introduit
+BO/Abl. 49/2016, 34/2017
+Art. 36e
+introduit
+BO/Abl. 49/2016, 34/2017
+Art. 1 al. 2
+modifié
+RO/AGS 2019-006, 2019007
+Art. 1 al. 2, a)
+introduit
+RO/AGS 2019-006, 2019007
+Art. 1 al. 2, b)
+introduit
+RO/AGS 2019-006, 2019007
+Art. 3 al. 2
+modifié
+RO/AGS 2019-006, 2019007
+Art. 6 al. 3
+modifié
+RO/AGS 2019-006, 2019007
+Titre 3
+modifié
+RO/AGS 2019-006, 2019007
+Art. 19
+titre modifié
+RO/AGS 2019-006, 2019007
+Art. 19 al. 1
+modifié
+RO/AGS 2019-006, 2019007
+Art. 19 al. 2
+introduit
+RO/AGS 2019-006, 2019007
+Art. 19 al. 3
+introduit
+RO/AGS 2019-006, 2019007
+Art. 19 al. 4
+introduit
+RO/AGS 2019-006, 2019007
+Art. 20
+titre modifié
+RO/AGS 2019-006, 2019007
+Art. 20 al. 1
+modifié
+RO/AGS 2019-006, 2019007
+Art. 20 al. 2
+introduit
+RO/AGS 2019-006, 2019007
+Art. 20 al. 3
+introduit
+RO/AGS 2019-006, 2019007
+Art. 20 al. 4
+introduit
+RO/AGS 2019-006, 2019007
 Art. 20 al. 5
-
 introduit
-
-15.06.2018
-
-01.01.2019
-
+RO/AGS 2019-006, 2019007
 Art. 20a
-
 introduit
-
-15.06.2018
-
-01.01.2019
-
+RO/AGS 2019-006, 2019007
 Art. 20b
-
 introduit
-
-15.06.2018
-
-01.01.2019
-
+RO/AGS 2019-006, 2019007
 Art. 20c
-
 introduit
+RO/AGS 2019-006, 2019007
 
-15.06.2018
-
-01.01.2019
-
+440.1
+Adoption
+Entrée en vigueur Elément
+15.06.2018 01.01.2019
 Art. 20d
 
+Modification
 introduit
 
-15.06.2018
-
-01.01.2019
+15.06.2018 01.01.2019
 
 Art. 20e
 
 introduit
 
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
+15.06.2018 01.04.2021
+
+Préambule
+
+modifié
+
+15.06.2018 01.04.2021
+
+Art. 15
+
+titre modifié
+
+15.06.2018 01.04.2021
+
+Art. 15 al. 1
+
+modifié
+
+15.06.2018 01.04.2021
+
+Art. 15 al. 2
+
+modifié
+
+15.06.2018 01.04.2021
+
+Art. 15 al. 3
+
+modifié
+
+15.06.2018 01.04.2021
+
+Art. 15 al. 4
+
+introduit
+
+Source publication
+RO/AGS 2019-006, 2019007
+RO/AGS 2019-006, 2019007
+RO/AGS 2021-048, 2021049
+RO/AGS 2021-048, 2021049
+RO/AGS 2021-048, 2021049
+RO/AGS 2021-048, 2021049
+RO/AGS 2021-048, 2021049
+RO/AGS 2021-048, 2021049
 
 19
 
@@ -1235,341 +1114,189 @@ RO/AGS 2019-006,
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
 
-15.11.1996
-
-Entrée en
-vigueur
-01.07.1997
-
-Modification
-
+Adoption
+Entrée en vigueur Modification
 Source publication
-
-01.01.2019
-
-première
-version
+15.11.1996 01.07.1997
+première version RO/AGS 1997 f 43, 336 |
+d 46, 345
+Préambule
+15.06.2018 01.04.2021
 modifié
-
-01.01.2019
-
-introduit
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 3 al. 2
-
-15.06.2018
-
-01.01.2019
-
-modifié
-
-Art. 6 al. 3
-
-15.06.2018
-
-01.01.2019
-
-modifié
-
-Art. 14 al. 1, b)
-Art. 14 al. 1, b)
-
-12.03.2014
-10.11.2016
-
-01.01.2015
-01.01.2018
-
-Titre 3
-
-15.06.2018
-
-01.01.2019
-
-abrogé
-remis en
-vigueur
-modifié
-
-Art. 19
-
-15.06.2018
-
-01.01.2019
-
-titre modifié
-
-Art. 19 al. 1
-
-15.06.2018
-
-01.01.2019
-
-modifié
-
-Art. 19 al. 2
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 19 al. 3
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 19 al. 4
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20
-
-15.06.2018
-
-01.01.2019
-
-titre modifié
-
-Art. 20 al. 1
-
-15.06.2018
-
-01.01.2019
-
-modifié
-
-Art. 20 al. 2
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20 al. 3
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20 al. 4
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20 al. 5
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20a
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20b
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20c
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20d
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 20e
-
-15.06.2018
-
-01.01.2019
-
-introduit
-
-Art. 31
-
-09.10.2008
-
-01.01.2011
-
-abrogé
-
-RO/AGS 1997 f 43, 336
-| d 46, 345
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-RO/AGS 2019-006,
-2019-007
-BO/Abl. 51/2010
-
+RO/AGS 2021-048, 2021049
 Art. 1 al. 2
-
-15.06.2018
-
-Art. 1 al. 2, a)
-
-15.06.2018
-
-Art. 1 al. 2, b)
+15.06.2018 01.01.2019
+modifié
+RO/AGS 2019-006, 2019007
+Art. 1 al. 2, a) 15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 1 al. 2, b) 15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 3 al. 2
+15.06.2018 01.01.2019
+modifié
+RO/AGS 2019-006, 2019007
+Art. 6 al. 3
+15.06.2018 01.01.2019
+modifié
+RO/AGS 2019-006, 2019007
+Art. 14 al. 1, b) 12.03.2014 01.01.2015
+abrogé
+BO/Abl. 15/2014
+Art. 14 al. 1, b) 10.11.2016 01.01.2018
+remis en vigueur BO/Abl. 49/2016, 34/2017
+Art. 15
+15.06.2018 01.04.2021
+titre modifié
+RO/AGS 2021-048, 2021049
+Art. 15 al. 1
+15.06.2018 01.04.2021
+modifié
+RO/AGS 2021-048, 2021049
+Art. 15 al. 2
+15.06.2018 01.04.2021
+modifié
+RO/AGS 2021-048, 2021049
+Art. 15 al. 3
+15.06.2018 01.04.2021
+modifié
+RO/AGS 2021-048, 2021049
+Art. 15 al. 4
+15.06.2018 01.04.2021
+introduit
+RO/AGS 2021-048, 2021049
+Titre 3
+15.06.2018 01.01.2019
+modifié
+RO/AGS 2019-006, 2019007
+Art. 19
+15.06.2018 01.01.2019
+titre modifié
+RO/AGS 2019-006, 2019007
+Art. 19 al. 1
+15.06.2018 01.01.2019
+modifié
+RO/AGS 2019-006, 2019007
+Art. 19 al. 2
+15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 19 al. 3
+15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 19 al. 4
+15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 20
+15.06.2018 01.01.2019
+titre modifié
+RO/AGS 2019-006, 2019007
+Art. 20 al. 1
+15.06.2018 01.01.2019
+modifié
+RO/AGS 2019-006, 2019007
+Art. 20 al. 2
+15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 20 al. 3
+15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 20 al. 4
+15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
+Art. 20 al. 5
+15.06.2018 01.01.2019
+introduit
+RO/AGS 2019-006, 2019007
 
 20
 
 440.1
 Elément
+Art. 20a
 
-Décision
+Adoption
+Entrée en vigueur Modification
+15.06.2018 01.01.2019
+introduit
 
-Modification
+Art. 20b
 
-Source publication
+15.06.2018 01.01.2019
 
-10.11.2016
+introduit
 
-Entrée en
-vigueur
-01.01.2018
+Art. 20c
 
+15.06.2018 01.01.2019
+
+introduit
+
+Art. 20d
+
+15.06.2018 01.01.2019
+
+introduit
+
+Art. 20e
+
+15.06.2018 01.01.2019
+
+introduit
+
+Art. 31
 Titre 4.4
 Art. 36a
-
-introduit
-
-10.11.2016
-
-01.01.2018
-
-introduit
-
 Art. 36b
-
-10.11.2016
-
-01.01.2018
-
-introduit
-
 Art. 36c
-
-10.11.2016
-
-01.07.2018
-
-introduit
-
 Art. 36d
-
-10.11.2016
-
-01.01.2018
-
-introduit
-
 Art. 36e
 
+09.10.2008
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
+10.11.2016
 10.11.2016
 
-01.01.2018
-
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 49/2016,
-34/2017
+01.01.2011
+01.01.2018
+01.01.2018
+01.01.2018
+01.07.2018
+01.01.2018
+01.01.2018
+
+Source publication
+RO/AGS 2019-006, 2019007
+RO/AGS 2019-006, 2019007
+RO/AGS 2019-006, 2019007
+RO/AGS 2019-006, 2019007
+RO/AGS 2019-006, 2019007
+BO/Abl. 51/2010
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
+BO/Abl. 49/2016, 34/2017
 
 21
