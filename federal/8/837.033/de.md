@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Verordnung vom 20. März 2020 über Massnahmen im Bereich der Arbeitslosenversicherung im Zusammenhang mit dem Coronavirus (Covid-19) (Covid-19-Verordnung Arbeitslosenversicherung)"
 lang: "de"
-version: "2021-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210121/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210121-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über Massnahmen im Bereich der Arbeitslosenversicherung im Zusam
 
 (Covid-19-Verordnung Arbeitslosenversicherung)**[^1]**
 
-vom 20. März 2020 (Stand am 21. Januar 2021)
+vom 20. März 2020 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -113,11 +113,15 @@ In Abweichung von Artikel 38 Absatz 3 Buchstaben b und c AVIG[^11] reicht der Ar
 
 <sup>4bis</sup> Die Geltungsdauer nach Absatz 4 wird bis zum 31. März 2021 verlängert.[^35]
 
-<sup>5</sup> Artikel 8*f*gilt bis zum 30. Juni 2021.[^36]
+<sup>4</sup> <sup>ter</sup> Die Geltungsdauer nach den Absätzen 4 und 4<sup>bis</sup> wird bis zum 30. Juni 2021 verlängert.[^36]
 
-<sup>6</sup> Artikel 3 gilt bis zum 31. März 2021.[^37]
+<sup>5</sup> Artikel 8*f*gilt bis zum 30. Juni 2021.[^37]
 
-<sup>7</sup> Artikel 4 gilt bis zum 30. Juni 2021.[^38]
+<sup>6</sup> Artikel 3 gilt bis zum 31. März 2021.[^38]
+
+<sup>6bis</sup> Die Geltungsdauer nach Absatz 6 wird bis zum 30. Juni 2021 verlängert.[^39]
+
+<sup>7</sup> Artikel 4 gilt bis zum 30. Juni 2021.[^40]
 
 [^1]: Ausdruck gemäss Ziff. I 8 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 [^2]: SR 818.102
@@ -154,6 +158,8 @@ In Abweichung von Artikel 38 Absatz 3 Buchstaben b und c AVIG[^11] reicht der Ar
 [^33]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
 [^34]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3569).
 [^35]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6449).
-[^36]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 4517).
-[^37]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^36]: Eingefügt durch Ziff. I der V vom 19. März 2021 (Verlängerung des vereinfachten Verfahrens und der Aufhebung der Karenzzeit), in Kraft seit 1. April 2021 (AS 2021 169).
+[^37]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020, in Kraft seit 1. Sept. 2020 (AS 2020 4517).
 [^38]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).
+[^39]: Eingefügt durch Ziff. I der V vom 19. März 2021 (Verlängerung des vereinfachten Verfahrens und der Aufhebung der Karenzzeit), in Kraft seit 1. April 2021 (AS 2021 169).
+[^40]: Eingefügt durch Ziff. I der V vom 20. Jan. 2021, in Kraft seit 21. Jan. 2021 (AS 2021 16).

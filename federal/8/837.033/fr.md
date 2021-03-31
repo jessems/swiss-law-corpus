@@ -4,8 +4,8 @@ sr: "837.033"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/169"
 title: "Ordonnance du 20 mars 2020 sur les mesures dans le domaine de l'assurance-chômage en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 assurance-chômage)"
 lang: "fr"
-version: "2021-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210121/fr/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210121-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/169/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-169-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures dans le domaine de l’assurance-chômage <br>en 
 
 (Ordonnance COVID-19 assurance-chômage)
 
-du 20 mars 2020 (Etat le 21 janvier 2021)
+du 20 mars 2020 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -113,11 +113,15 @@ En dérogation à l’art. 38, al. 3, let. b et c, LACI[^10], l’employeur ne r
 
 <sup>4bis</sup> La durée de validité visée à l’al. 4 est prolongée jusqu'au 31 mars 2021.[^34]
 
-<sup>5</sup> L’article 8*f* a effet jusqu’au 30 juin 2021.[^35]
+<sup>4ter</sup> La durée de validité visée aux al. 4 et 4<sup>bis</sup> est prolongée jusqu’au 30 juin 2021.[^35]
 
-<sup>6</sup> L’art. 3 a effet jusqu’au 31 mars 2021.[^36]
+<sup>5</sup> L’article 8*f* a effet jusqu’au 30 juin 2021.[^36]
 
-<sup>7</sup> L’art. 4 a effet jusqu’au 30 juin 2021.[^37]
+<sup>6</sup> L’art. 3 a effet jusqu’au 31 mars 2021.[^37]
+
+<sup>6bis</sup> La durée de validité visée à l’al. 6 est prolongée jusqu’au 30 juin 2021.[^38]
+
+<sup>7</sup> L’art. 4 a effet jusqu’au 30 juin 2021.[^39]
 
 [^1]: RS 818.102
 [^2]: Nouvelle teneur selon le ch. I 8 de l’O du 7 oct. 2020 inscrivant les ordonnances COVID-19 dans le cadre légal de la loi COVID-19, en vigueur depuis le 8 oct. 2020 (RO 2020 3971).
@@ -153,6 +157,8 @@ En dérogation à l’art. 38, al. 3, let. b et c, LACI[^10], l’employeur ne r
 [^32]: Introduit par le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 21 janv. 2021 (RO 2021 16).
 [^33]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3569).
 [^34]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6449).
-[^35]: Introduit par le ch. I de l’O du 28 oct. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 4517).
-[^36]: Introduit par le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 21 janv. 2021 (RO 2021 16).
+[^35]: Introduit par le ch. I de l’O du 19 mars 2021 (Prolongation de la procédure simplifiée et de la suppression du délai d’attente), en vigueur depuis le 1er avr. 2021 (RO 2021 169).
+[^36]: Introduit par le ch. I de l’O du 28 oct. 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 4517).
 [^37]: Introduit par le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 21 janv. 2021 (RO 2021 16).
+[^38]: Introduit par le ch. I de l’O du 19 mars 2021 (Prolongation de la procédure simplifiée et de la suppression du délai d’attente), en vigueur depuis le 1er avr. 2021 (RO 2021 169).
+[^39]: Introduit par le ch. I de l’O du 20 janv. 2021, en vigueur depuis le 21 janv. 2021 (RO 2021 16).
