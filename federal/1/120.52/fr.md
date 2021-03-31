@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordonnance du 4 décembre 2009 sur les mesures de police administrative de l'Office fédéral de la police et sur le système d'information HOOGAN (OMAH)"
 short: "OMAH"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130201/fr/xml/fedlex-data-admin-ch-eli-cc-2009-847-20130201-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2009-847-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les mesures de police administrative de l’Office fédéral d
 
 (OMAH)**[^1]**
 
-du 4 décembre 2009 (Etat le 1<sup>er</sup> février 2013)
+du 4 décembre 2009 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -32,7 +32,7 @@ La présente ordonnance règle:
 
 - a. l’exécution de mesures de police administrative par l’Office fédéral de la police (fedpol) sur la base de la LMSI;
 - b. le système d’information HOOGAN de fedpol;
-- c.[^4] …
+- c.[^4] ...
 
 ###### Art. 2[^5]
 
@@ -228,7 +228,7 @@ Il signale au destinataire que:
 Pour garantir la sécurité des données, sont applicables:
 
 - a. l’art. 20 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD)[^25];
-- b. l’ordonnance du 26 septembre 2003 sur l’informatique et la télécommunication dans l’administration fédérale (OIAF)[^26].
+- b.[^26] l’ordonnance du 27 mai 2020 sur les cyberrisques.
 
 <sup>2</sup>
 
@@ -238,7 +238,7 @@ Fedpol précise dans un règlement de traitement:
 - b. les modalités de la journalisation automatique des données;
 - c. les exigences techniques auxquelles doivent satisfaire les terminaux des utilisateurs.
 
-# Section 5 …
+# Section 5 ...
 
 ###### Art. 14 à 28[^27]
 
@@ -287,7 +287,7 @@ R = Police cantonale
 |  |  | renvoyer | - | LM | - | - | - | - | LM | - | - |  |
 |  |  | effacer | - | LMS | - | - | - | - | - | - | - |  |
 |  |  | archiver | - | LMS | - | LMS | - | - | - | - | - |  |
-| Manifestations | Evénement | saisir | LMS | LMS | - | - | - | LMS | LMS | - | - |  |
+| Manifestations | Événement | saisir | LMS | LMS | - | - | - | LMS | LMS | - | - |  |
 |  |  | effacer | - | LMS | - | - | - | - | - | - | - |  |
 |  | Rapport relatif à une manifestation sportive | présaisir | - | - | - | - | - | LMS | LMS | - | - |  |
 |  |  | vérifier | - | LM | - | - | - | - | LM | - | - |  |
@@ -324,5 +324,5 @@ R = Police cantonale
 [^23]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^24]: Introduit par le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013 (RO 2013 1).
 [^25]: RS 235.11
-[^26]: RS 172.010.58
+[^26]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
 [^27]: Abrogé par le ch. 1 de l’appendice 2 à l’O du 21 nov. 2012, avec effet au 1er janv. 2013 (RO 2012 6781).

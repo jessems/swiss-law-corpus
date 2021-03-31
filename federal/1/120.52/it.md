@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/847"
 title: "Ordinanza del 4 dicembre 2009 sulle misure di polizia amministrativa dell'Ufficio federale di polizia e sul sistema d'informazione HOOGAN (OMPAH)"
 short: "OMPAH"
 lang: "it"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20130201/it/xml/fedlex-data-admin-ch-eli-cc-2009-847-20130201-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/847/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2009-847-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle misure di polizia amministrativa dell’Ufficio federale di 
 
 (OMPAH)**[^1]**
 
-del 4 dicembre 2009 (Stato 1° febbraio 2013) (Stato 1° febbraio 2013)
+del 4 dicembre 2009 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -228,7 +228,7 @@ Fedpol avverte il destinatario che:
 La sicurezza dei dati è retta:
 
 - a. dall’articolo 20 dell’ordinanza del 14 giugno 1993[^26] relativa alla legge federale sulla protezione dei dati (OLPD);
-- b. dall’ordinanza del 26 settembre 2003[^27] sull’informatica nell’Amministrazione federale (OIAF).
+- b.[^27] dall’ordinanza del 27 maggio 2020[^28] sui ciber-rischi.
 
 <sup>2</sup>
 
@@ -240,7 +240,7 @@ Fedpol disciplina in un regolamento sul trattamento dei dati:
 
 # Sezione 5: ...
 
-###### Art. 14 a28[^28]
+###### Art. 14 a28[^29]
 
 # Sezione 6: Entrata in vigore
 
@@ -279,8 +279,8 @@ R = Polizia cantonale
 |  |  |  |  | **Accesso integrale - HOOGAN Sistema operativo** | **Accesso limitato a HOOGAN via RIPOL** |  |  |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 |  |  |  | **Servizio** | fedpol STF | fedpol STF | AFD, Cantoni, SCTF | fedpol STF | fedpol STF, CSI | Cantoni, SCTF | SCTF | Unità <br> organizzative<br> E, F, R |  |
-|  |  |  | **Scopo trattame****n****to** | fedpol Analisi <br> preliminare − −> | fedpol Garanzia della qualità − −> | Utente − −> | Amminis tratore − −> | Amministra tore tecnico − −> | Collaboratore<br> responsabile − −> | Collaboratore <br> responsabile <br> SCTF − −> | Utente via RIPOL | Amministratore utenti RIPOL |
-| **Settore dei dati** | **Campi****di dati** | **Diritti di trattamento** |  |  |  |  |  |  |  |  |  |  |
+|  |  |  | **Scopo trattamento** | fedpol Analisi <br> preliminare − −> | fedpol Garanzia della qualità − −> | Utente − −> | Amminis tratore − −> | Amministra tore tecnico − −> | Collaboratore<br> responsabile − −> | Collaboratore <br> responsabile <br> SCTF − −> | Utente via RIPOL | Amministratore utenti RIPOL |
+| **Settore dei dati** | **Campi di dati** | **Diritti di trattamento** |  |  |  |  |  |  |  |  |  |  |
 | Persona | Generalità, indirizzo, misure, violazioni delle misure, evento legato alla persona, relazione | inserire provvisoriamente | LAE | - | - | - | - | LAE | LAE | - | - |  |
 |  |  | verificare | - | LA | - | - | - | - | LA | - | - |  |
 |  |  | inserire | - | LA | - | - | - | - | - | - | - |  |
@@ -299,11 +299,11 @@ R = Polizia cantonale
 |  | Gestione dei dati di base | - | - | - | LAE | LAE | - | - | - | - |  |  |
 |  | Amministrazione utenti | - | - | - | - | - | - | - | - | LAE |  |  |
 
-[^1]: Nuovo testo giusta il n. 1 dell’appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
+[^1]: Nuovo testo giusta l’appendice 2 n. 1 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6781).
 [^2]: RS 120
 [^3]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
-[^4]: Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
-[^5]: Abrogato dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
+[^4]: Abrogata dell’appendice 2 n. 1 dell’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
+[^5]: Abrogato dAll’appendice 2 n. 1 dell’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
 [^6]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^7]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^8]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
@@ -325,5 +325,6 @@ R = Polizia cantonale
 [^24]: Nuovo testo giusta il n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^25]: Introdotto dal n. I dell’O del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 1).
 [^26]: RS 235.11
-[^27]: RS 172.010.58
-[^28]: Abrogati dal n. 1 dell’appendice 2 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
+[^27]: Nuovo testo giusta l’all. n. 1 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^28]: RS 120.73
+[^29]: Abrogati dell’appendice 2 n. 1 all’O del 21 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6781).
