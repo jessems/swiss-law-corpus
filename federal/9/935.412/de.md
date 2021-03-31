@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/530"
 title: "Verordnung vom 12. August 2015 über das Datenbearbeitungssystem private Sicherheitsdienstleistungen (VDPS)"
 short: "VDPS"
 lang: "de"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20150901/de/xml/fedlex-data-admin-ch-eli-cc-2015-530-20150901-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2015-530-20210401-de-xml-7.xml"
 format: "akn"
 ---
 
 935.412
 
-Verordnung<br>über das Datenbearbeitungssystem private <br>Sicherheitsdienstleistungen
+Verordnung <br>über das Datenbearbeitungssystem private <br>Sicherheitsdienstleistungen
 
 (VDPS)
 
-vom 12. August 2015 (Stand am 1. September 2015)
+vom 12. August 2015 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h* Absatz 3 des Regierungs- und <br>Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] <br>und auf Artikel 38 des Bundesgesetzes vom 27. September 2013[^2] über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS),
+gestützt auf Artikel 57*h* Absatz 3 des Regierungs- <br>und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] <br>und auf Artikel 38 des Bundesgesetzes vom 27. September 2013[^2] <br>über die im Ausland erbrachten privaten Sicherheitsdienstleistungen (BPS),
 
 verordnet:
 
@@ -86,7 +86,12 @@ Im DPS können alle Dokumente zu elektronisch gespeicherten Geschäften erfasst 
 
 ###### Art. 9 Datensicherheit
 
-<sup>1</sup> Die Daten- und Informatiksicherheit richtet sich nach der Verordnung vom 14. Juni 1993[^4] zum Bundesgesetz über den Datenschutz, der Bundesinformatikverordnung vom 9. Dezember 2011[^5] und den Weisungen des Bundesrates vom 14. August 2013[^6] über die IKT-Sicherheit in der Bundesverwaltung.
+<sup>1</sup>
+
+Die Daten- und die Informatiksicherheit richten sich nach:
+
+- a. der Verordnung vom 14. Juni 1993[^4] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^5].[^6]
 
 <sup>2</sup> Die PD erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -167,5 +172,5 @@ Anhang 3
 [^2]: SR 935.41
 [^3]: SR 935.411
 [^4]: SR 235.11
-[^5]: SR 172.010.58
-[^6]: BBl 2013 6713
+[^5]: SR 120.73
+[^6]: Fassung gemäss Anhang Ziff. 36 der V vom 24. Februar 2021, in Kraft seit 1. April 2021 (AS 2021 132).
