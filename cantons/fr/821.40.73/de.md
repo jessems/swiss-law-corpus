@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6784/show_as_json"
+version: "2021-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6813/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 01.03.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 01.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -165,7 +165,7 @@ beschliesst:
 
 ###### Art. 14 Geltungsdauer
 
-<sup>1</sup> Diese Massnahmen gelten bis 31. März 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
+<sup>1</sup> Diese Massnahmen gelten bis 30. April 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
 
 <sup>2</sup> Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
 
@@ -274,6 +274,7 @@ beschliesst:
 | 02.03.2021 | Art. 12 | aufgehoben | 01.03.2021 | 2021_028 |
 | 02.03.2021 | Art. 13 | aufgehoben | 01.03.2021 | 2021_028 |
 | 02.03.2021 | Art. 14 Abs. 1 | geändert | 01.03.2021 | 2021_028 |
+| 22.03.2021 | Art. 14 Abs. 1 | geändert | 01.04.2021 | 2021_039 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -378,3 +379,4 @@ beschliesst:
 | Art. 14 Abs. 1 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 14 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 14 Abs. 1 | geändert | 02.03.2021 | 01.03.2021 | 2021_028 |
+| Art. 14 Abs. 1 | geändert | 22.03.2021 | 01.04.2021 | 2021_039 |
