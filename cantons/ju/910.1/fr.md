@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "910.1"
 title: "Loi sur le développement rural"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/47858/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/202102/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9013"
 format: "pdf"
 ---
@@ -237,27 +237,14 @@ dictées par l'expérience, les conditions de la technique et les circonstances.
 2 L'information relative à la prévention des accidents incombe au Département
 
 de l'Economie.
-Préposés à
-l'agriculture
-
-Art. 20 1 L'Etat désigne des préposés à l'agriculture dans les communes,
-après avoir consulté les conseils communaux concernés. Il détermine les
-tâches qui sont confiées aux préposés.
-2
-
-Le champ d'activité des préposés s'étend en principe au territoire de
-plusieurs communes.
+Art. 2012)
 Organisations
 agricoles
 
 Art. 21 L'Etat peut confier aux organisations agricoles l'exécution des tâches
 qui lui incombent en vertu de la présente loi.
-
-5
-
-910.1
-
 SECTION 12 : Mesures financières
+
 Crédits d'investissements, aide
 aux exploitations
 et prêts de
@@ -266,10 +253,15 @@ rural
 
 Art. 22 1 L'Etat contribue de manière suffisante à l'aide aux exploitations.
 2 …8)
+
+5
+
+910.1
+
 3
 
 Les crédits d'investissements, l'aide aux exploitations et les prêts de
-développement rural font l'objet d'une législation spéciale. 9)
+développement rural font l'objet d'une législation spéciale.9)
 Subventions
 
 Art. 23 1 L'Etat verse les subventions prévues par la présente loi et par la
@@ -306,17 +298,12 @@ diplôme décerné par une école d'agriculture.
 
 entreprise agricole peut être assimilée à une formation professionnelle
 appropriée.
-
-6
-
-910.1
-
 SECTION 13 : Voies de droit, dispositions pénales et finales
 Recours
 
 Art. 26 Les décisions du Département de l'Economie peuvent être portées
 par voie de recours dans les 30 jours devant la Cour administrative,
-conformément aux dispositions du Code de procédure administrative 5); les
+conformément aux dispositions du Code de procédure administrative5); les
 décisions de la Cour administrative peuvent, pour autant que le recours soit
 possible en application des articles 166 et 167 de la loi fédérale sur
 l'agriculture1), être portées dans les 30 jours devant les instances fédérales
@@ -328,6 +315,10 @@ pénales
 Art. 27 Les infractions à la présente loi ou aux dispositions d'exécution qui s'y
 rapportent sont punissables selon les articles 172 à 176 de la loi fédérale sur
 l'agriculture1).
+
+6
+
+910.1
 
 Législation
 d'application
@@ -365,10 +356,6 @@ Référendum
 
 Art. 31 La présente loi est soumise au référendum facultatif.
 
-7
-
-910.1
-
 Entrée en
 vigueur
 
@@ -379,6 +366,10 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : Marcel Hubleur
 Le vice-chancelier : Jean-Claude Montavon
+
+7
+
+910.1
 
 1)
 
@@ -397,7 +388,8 @@ le 1er août 2004
 10) Introduit par le ch. l de la loi du 17 décembre 2014 portant modification des actes législatifs
 liés à des mesures d'économie dans le domaine de l'agriculture, en vigueur depuis le
 1er janvier 2016
-11) Introduit par le ch. l de la loi du 30 septembre 2015, en vigueur depuis le 1er janvier 2016
+11) Introduit par le ch. l de la loi du 30 septembre 2015, en vigueur depuis le 1 er janvier 2016
+12) Abrogé par le ch. I de la loi du 19 novembre 2020, en vigueur depuis le 1 er avril 2021
 2)
 
 8
