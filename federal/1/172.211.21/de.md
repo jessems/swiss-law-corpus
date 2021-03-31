@@ -4,8 +4,8 @@ sr: "172.211.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/797"
 title: "Verordnung vom 18. November 2015 über das Informationssystem VIP-Service (IVIPS-Verordnung)"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2015-797-20160101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2015-797-20210401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem VIP-Service
 
 (IVIPS-Verordnung)
 
-vom 18. November 2015 (Stand am 1. Januar 2016)
+vom 18. November 2015 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -120,7 +120,12 @@ Die folgenden Stellen können für die nachstehenden Zwecke alle Daten im IVIPS 
 
 ###### Art. 11 Datensicherheit
 
-<sup>1</sup> Die Daten- und Informatiksicherheit richtet sich nach der Verordnung vom 14. Juni 1993[^2] zum Bundesgesetz über den Datenschutz, der Bundesinformatikverordnung vom 9. Dezember 2011[^3] sowie den Weisungen des Bundesrates vom 1. Juli 2015[^4] über die IKT-Sicherheit in der Bundesverwaltung.
+<sup>1</sup>
+
+Die Daten- und die Informatiksicherheit richten sich nach:
+
+- a. der Verordnung vom 14. Juni 1993[^2] zum Bundesgesetz über den Datenschutz;
+- b. der Cyberrisikenverordnung vom 27. Mai 2020[^3].[^4]
 
 <sup>2</sup> Das Protokoll EDA erlässt ein Bearbeitungsreglement. Dieses regelt die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie die Kontrolle der Datenbearbeitung.
 
@@ -207,5 +212,5 @@ Anhang
 
 [^1]: SR 172.010
 [^2]: SR 235.11
-[^3]: SR 172.010.58
-[^4]: BBl 2015 5795
+[^3]: SR 120.73
+[^4]: Fassung gemäss Anhang Ziff. 7 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).

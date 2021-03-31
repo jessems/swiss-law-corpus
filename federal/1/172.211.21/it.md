@@ -4,8 +4,8 @@ sr: "172.211.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/797"
 title: "Ordinanza del 18 novembre 2015 sul sistema d'informazione concernente il servizio VIP (Ordinanza SSVIP)"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20160101/it/xml/fedlex-data-admin-ch-eli-cc-2015-797-20160101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/797/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2015-797-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul sistema d’informazione concernente il servizio VIP
 
 (Ordinanza SSVIP)
 
-del 18 novembre 2015 (Stato 1° gennaio 2016)
+del 18 novembre 2015 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -120,7 +120,12 @@ I seguenti servizi possono consultare tutti i dati nel SSVIP per gli scopi indic
 
 ###### Art. 11 Sicurezza dei dati
 
-<sup>1</sup> La sicurezza dei dati e la sicurezza informatica sono rette dall’ordinanza del 14 giugno 1993[^2] relativa alla legge federale sulla protezione dei dati, dall’ordinanza del 9 dicembre 2011[^3] sull’informatica nell’Amministrazione federale e dalle istruzioni del Consiglio federale del 1º luglio 2015[^4] sulla sicurezza TIC nell’Amministrazione federale.
+<sup>1</sup>
+
+La sicurezza dei dati e la sicurezza informatica sono rette:
+
+- a. dall’ordinanza del 14 giugno 1993[^2] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^3] sui ciber-rischi.[^4]
 
 <sup>2</sup> Il Protocollo del DFAE emana un regolamento sul trattamento dei dati. Il regolamento disciplina le misure tecniche e organizzative volte ad assicurare la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -207,5 +212,5 @@ Allegato
 
 [^1]: RS 172.010
 [^2]: RS 235.11
-[^3]: RS 172.010.58
-[^4]: FF 2015 4787
+[^3]: RS 120.73
+[^4]: Nuovo testo giusta l’all. n. 7 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
