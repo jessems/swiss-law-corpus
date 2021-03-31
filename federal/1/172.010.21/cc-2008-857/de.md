@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Verordnung vom 5. Dezember 2008 über das Immobilienmanagement und die Logistik des Bundes (VILB)"
 short: "VILB"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20160101/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20160101-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2008-857-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über das Immobilienmanagement und <br>die Logistik des Bundes
 
 (VILB)
 
-vom 5. Dezember 2008 (Stand am 1. Januar 2016)
+vom 5. Dezember 2008 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -163,7 +163,7 @@ Im Bereich der strategischen Steuerung erfüllen die BLO insbesondere folgende A
 - c. *Immobilien-Portfolio-Management:* Sie definieren Strategien, Gesamtkonzepte, Vorgaben und das Controlling zur Kosten-Nutzen-Optimierung des Immobilien-Portfolios des Bundes.
 - d. *Schaffung von Kostentransparenz:* Sie schaffen Kostentransparenz durch den Ausweis der effektiven Kosten des Bundes als Liegenschaftseigentümer und -besitzer sowie als Bauherr, Liegenschaftsbewirtschafter und -betreiber.
 - e. *Mehrjahresplanung und Zielsetzung:*Im Rahmen einer rollenden Mehrjahresplanung erarbeiten sie strategische Ziele und legen, auf diese abgestimmt, jedes Jahr die operativen Ziele fest.
-- f.[^21] …
+- f.[^21] ...
 
 <sup>3</sup>
 
@@ -608,11 +608,16 @@ Vorbehalten bleiben abweichende Vermittlungs- und Schiedsverfahren bei Streitigk
 
 <sup>1</sup> Die BLO erlassen für ihren jeweiligen Zuständigkeitsbereich die zum Vollzug dieser Verordnung im Bereich des Immobilienmanagements notwendigen Weisungen. Die Artikel 8 und 27 bleiben vorbehalten.
 
-<sup>2</sup> Das BBL erlässt Weisungen für den Bereich Logistik. Vorbehalten bleibt die Bundesinformatikverordnung vom 26. September 2003[^44].
+<sup>2</sup>
+
+Das BBL erlässt Weisungen für den Bereich Logistik. Vorbehalten bleiben:
+
+- a. die Verordnung vom 25. November 2020[^44] über die digitale Transformation und die Informatik;
+- b. die Cyberrisikenverordnung vom 27. Mai 2020[^45].[^46]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 14. Dezember 1998[^45] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
+Die Verordnung vom 14. Dezember 1998[^47] über das Immobilienmanagement und die Logistik des Bundes wird aufgehoben.
 
 ###### Art. 43 Inkrafttreten
 
@@ -656,7 +661,7 @@ Legende:
 | 4.1 Baurechte an Dritte für Nutzungen ohne Bezug zum Leistungsauftrag ETH | bedarfsweise |  |  |  | G |  | D/E/A |
 | 4.2 Investorenmodelle für Nutzungen in Ergänzung des Leistungsauftrags, z.B. studentisches Wohnen, Hotel etc. (kein Eigenbedarf ETH, Betrieb und Unterhalt durch Dritte) | bedarfsweise |  |  |  | G |  | D/E/A |
 | 4.3 Leasing- und PPP-Geschäfte (Deckung des Eigenbedarfs zur Erfüllung des Leistungsauftrags der ETH, jeweils mit Rückmiete und/oder Amortisation); auch ohne Abgabe von Baurechten |  |  |  |  |  |  |  |
-| 4.3.1 Rückmiete / Operatives Leasing <br>(gemäss Finanzhaushaltgesetz vom 7. Okt. 2005[^46]) | bedarfsweise |  |  | E2 | E2 | i | D/E1/A |
+| 4.3.1 Rückmiete / Operatives Leasing <br>(gemäss Finanzhaushaltgesetz vom 7. Okt. 2005[^48]) | bedarfsweise |  |  | E2 | E2 | i | D/E1/A |
 | 4.3.2 Finanzierungsleasing (Bestandteil Bauprogramm) | bedarfsweise | G | E4 | K | E2 | E3 | D/E1/A |
 | 4.4 Abgeltung des damit verbundenen Aufwands <br>und Vereinnahmung des Ertrags | laufend |  |  |  |  |  | D |
 | 5. Mit-/Gesamteigentum | bedarfsweise |  |  | i | E2 | E2 | D/E1/A |
@@ -679,7 +684,7 @@ Legende:
 | 7. Weiterbelastung Unterbringung | quartalsweise |  |  |  | D | M | i |
 | E. Berichterstattung |  |  |  |  |  |  |  |
 | 1. Berichterstattung Stufe Gesamtportfolio <br>inkl. Kennzahlen | jährlich |  |  | i | K2 | i | D/K/E |
-| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^47] | jährlich |  |  | i | K2 | i | D/K/E |
+| 2. Nachweis der Wert- und Funktionserhaltung <br>Art. 35*b* ETH-Gesetz vom 4. Okt. 1991[^49] | jährlich |  |  | i | K2 | i | D/K/E |
 | 3. Quartalsreporting Wertveränderung Investitionsrechnung/Bilanz inkl. Eventualverbindlichkeiten/<br>Rückstellungen | quartalsweise |  |  | i | K2 |  | D/K/E |
 | 4. Stand der Verpflichtungs- und der Investitionskredite (Rechnung) | halbjährlich | i |  | i | K2 | i | D/K/E |
 | 5. Jahresabschluss: Angaben für Staatsrechnung/Bilanz | jährlich |  |  | i | K2 | i | D/K/E |
@@ -809,7 +814,9 @@ Aufgaben der Vertreterin oder des Vertreters der BO in Bauprojekten (bei grösse
 [^41]: Fassung gemäss Ziff. III 1 der V vom 18. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4873).
 [^42]: http://intranet.accounting.admin.ch (Intranet Bundesverwaltung)
 [^43]: Fassung gemäss Ziff. I der V vom 25. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5023).
-[^44]: [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011 (SR 172.010.58).
-[^45]: [AS 1999 1167, 2000 1227 Anhang Ziff. II 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1 5047 Anhang Ziff. II 1, 2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2 Ziff. 2, 2007 2819 5957 Anhang 4 Ziff. II 1]
-[^46]: SR 611.0
-[^47]: SR 414.110
+[^44]: SR 172.010.58
+[^45]: SR 120.73
+[^46]: Fassung gemäss Anhang Ziff. 6 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^47]: [AS 1999 1167, 2000 1227 Anhang Ziff. II 3, 2002 2047, 2003 4501 Anhang 2 Ziff. 1 5047 Anhang Ziff. II 1, 2004 305 Anhang Ziff. II 2, 2005 481, 2006 5613 Art. 30 Abs. 2 Ziff. 2, 2007 2819 5957 Anhang 4 Ziff. II 1]
+[^48]: SR 611.0
+[^49]: SR 414.110

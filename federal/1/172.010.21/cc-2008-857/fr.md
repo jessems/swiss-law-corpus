@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/857"
 title: "Ordonnance du 5 décembre 2008 concernant la gestion de l'immobilier et la logistique de la Confédération (OILC)"
 short: "OILC"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20160101-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/857/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-857-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant la gestion de l’immobilier et<br>la logistique de la 
 
 (OILC)
 
-du 5 décembre 2008 (Etat le 1<sup>er</sup> janvier 2016)
+du 5 décembre 2008 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -363,7 +363,7 @@ Des règles particulières s’appliquent à:
 
 ###### Art. 22[^34] Prestations logistiques lors d’occasions particulières
 
-L’OFCL fournit les prestations logistiques dont le Conseil fédéral, les chefs de département, le chancelier de la Confédération et les autres magistrats fédéraux du plus haut niveau ont besoin lors d’occasions particulières telles que la réception de Nouvel An, les visites d’Etat, les visites de travail, les honneurs militaires, l’excursion annuelle du Conseil fédéral et les conférences de presse.
+L’OFCL fournit les prestations logistiques dont le Conseil fédéral, les chefs de département, le chancelier de la Confédération et les autres magistrats fédéraux du plus haut niveau ont besoin lors d’occasions particulières telles que la réception de Nouvel An, les visites d’État, les visites de travail, les honneurs militaires, l’excursion annuelle du Conseil fédéral et les conférences de presse.
 
 ###### Art. 23 L’art dans la construction
 
@@ -608,11 +608,16 @@ Sont réservées les procédures de conciliation et d’arbitrage divergentes ap
 
 <sup>1</sup> Les SCI édictent pour leur domaine de compétence les instructions relatives à l’exécution de la présente ordonnance dans le domaine de la gestion de l’immobilier. Les art. 8 et 27 sont réservés.
 
-<sup>2</sup> L’OFCL édicte des instructions pour le domaine de la logistique. Est réservée l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^44].
+<sup>2</sup>
+
+L’OFCL édicte des instructions pour le domaine de la logistique. Sont réservées:
+
+- a. l’ordonnance du 25 novembre 2020 sur la transformation numérique et l’informatique[^44];
+- b. l’ordonnance du 27 mai 2020 sur les cyberrisques[^45].[^46]
 
 ###### Art. 42 Abrogation du droit en vigueur
 
-L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^45] est abrogée.
+L’ordonnance du 14 décembre 1998 concernant la gestion de l’immobilier et la logistique de la Confédération[^47] est abrogée.
 
 ###### Art. 43 Entrée en vigueur
 
@@ -656,7 +661,7 @@ Légende:
 | 4.1 Octroi de droits de superficie à des tiers pour des utilisations sans rapport avec le mandat de prestations du domaine des EPF | selon besoins |  |  |  | A |  | E/D/P |
 | 4.2 Modèles d’investissement pour les utilisations complémentaires par rapport au mandat de prestations, par exemple logements pour étudiants, hôtel, etc. (utilisations ne répondant pas aux besoins du domaine des EPF, exploitation et entretien assurés par des tiers) | selon besoins |  |  |  | A |  | E/D/P |
 | 4.3 Leasing et PPP (pour les surfaces nécessaires pour remplir le mandat de prestations du domaine des EPF, avec location et/ou amortissement); également sans cession de droits de superficie |  |  |  |  |  |  |  |
-| 4.3.1 Location/leasing d’exploitation (selon la loi du 7 octobre 2005 sur les finances[^46]) | selon besoins |  |  | D2 | D2 | i | E/D1/P |
+| 4.3.1 Location/leasing d’exploitation (selon la loi du 7 octobre 2005 sur les finances[^48]) | selon besoins |  |  | D2 | D2 | i | E/D1/P |
 | 4.3.2 Leasing financier (compris dans le programme des constructions) | selon besoins | A | D4 | K | D2 | D3 | E/D1/P |
 | 4.4 Paiement des charges liées aux opérations susmentionnées et encaissement des revenus | continue |  |  |  |  |  | E |
 | 5. Copropriété / propriété commune | selon besoins |  |  | i | D2 | D2 | E/D1/P |
@@ -681,8 +686,8 @@ Légende:
 | 1. Rapport concernant l’ensemble du portefeuille, chiffres-clés compris | annuelle |  |  | i | K2 | i | E/K/D |
 | 2. Preuve du maintien de la valeur et de la fonction (art. 35*b* de la loi du 4 octobre 1991 sur les EPF) | annuelle |  |  | i | K2 | i | E/K/D |
 | 3. Rapport trimestriel sur les modifications touchant le compte des investissements / bilan, engagements conditionnels et provisions y compris | trimestrielle |  |  | i | K2 |  | E/K/D |
-| 4. Etat des crédits d’engagement et des crédits d’investissement (compte) | semestrielle | i |  | i | K2 | i | E/K/D |
-| 5. Bouclement annuel: indications pour le compte d’Etat / bilan | annuelle |  |  | i | K2 | i | E/K/D |
+| 4. État des crédits d’engagement et des crédits d’investissement (compte) | semestrielle | i |  | i | K2 | i | E/K/D |
+| 5. Bouclement annuel: indications pour le compte d’État / bilan | annuelle |  |  | i | K2 | i | E/K/D |
 | 6. Statistique de la construction pour l’Office fédéral de la statistique | annuelle |  |  |  | i |  | E |
 
 Annexe 2
@@ -701,7 +706,7 @@ Abréviations:
 
 | Opération | OFCL | OU |
 |---|---|---|
-| Gestion de l’immobilier – Etudes stratégiques – Besoins immobiliers | Gestionnaire de portef. Gestionnaire de portef. | Dir. (LI OU) LI OU |
+| Gestion de l’immobilier – Études stratégiques – Besoins immobiliers | Gestionnaire de portef. Gestionnaire de portef. | Dir. (LI OU) LI OU |
 | Projets immobiliers – Projets de construction– Prise en location | CP maître d’ouvrage Gestionnaire immobilier | CP OU CP OU |
 | Gestion commerciale des bâtiments – Imputation de prestations | Gestionnaire grands comptes | LI OU |
 | Exploitation de l’immeuble – *Ligne directe* – Petits travaux– Entretien– Exploitation du bâtiment et nettoyage – Mobilier de remplacement | Centre d’appels RB RB Centre de services Logistique, distribution | *Tous* (utilisateurs de locaux) LI OU LI OU ou LI E LI OU ou LI E LI OU ou LI E |
@@ -804,6 +809,8 @@ Tâches du représentant de l’OU dans les projets de construction (pour les gr
 [^41]: Nouvelle teneur selon le ch. III 1 de l’O du 18 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4873).
 [^42]: http://intranet.accounting.admin.ch (Intranet de l’Administration fédérale)
 [^43]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 5023).
-[^44]: [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2. RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique et la télécommunication dans l’administration fédérale (RS 172.010.58).
-[^45]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]
-[^46]: RS 611.0
+[^44]: RS 172.010.58
+[^45]: RS 120.73
+[^46]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^47]: [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2, 2007 2819 5957 annexe 4 ch. II 1]
+[^48]: RS 611.0
