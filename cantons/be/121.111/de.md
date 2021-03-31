@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "121.111"
 title: "Verordnung über das Kantons- und Gemeindebürgerrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/129565/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200885/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23049"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ format: "pdf"
 Verordnung
 über das Kantons- und Gemeindebürgerrecht (Kantonale
 Bürgerrechtsverordnung, KBüV)
-vom 20.09.2017 (Stand 01.01.2018)
+vom 20.09.2017 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 22 Absatz 3 und Artikel 29 des Gesetzes vom 13. Juni 2017
 über das Kantons- und Gemeindebürgerrecht (Kantonales Bürgerrechtsgesetz,
 KBüG)1),
-auf Antrag der Polizei- und Militärdirektion
+auf Antrag der Polizei- und Militärdirektion, *
 beschliesst:
 
 1 Allgemeines
@@ -37,7 +37,7 @@ Voraussetzungen für den Erwerb und den Verlust des Kantons- und Gemeindebürger
 Art. 2
 Zuständigkeiten
 1
-Die Polizei- und Militärdirektion ist zuständig für
+Die Sicherheitsdirektion ist zuständig für *
 a
 b
 
@@ -45,7 +45,7 @@ die Erteilung des Kantonsbürgerrechts nach Artikel 22 Absatz 3 KBüG,
 die Nichtigerklärung der ordentlichen Einbürgerung (Art. 36 Abs. 3 des
 Bundesgesetzes vom 20. Juni 2014 über das Schweizer Bürgerrecht [Bürgerrechtsgesetz, BüG]2)).
 2
-Das Amt für Migration und Personenstand (MIP) ist zuständig für
+Das Amt für Bevölkerungsdienste (ABEV) ist zuständig für *
 a
 b
 c
@@ -95,7 +95,7 @@ Art. 3
 Bürgerrecht nach Gemeindezusammenschlüssen
 1
 Die Anträge nach Artikel 3 Absatz 2 KBüG und Artikel 31 KBüG sind auf dem
-amtlichen Formular unter Beilage einer Kopie des Reisepasses oder der Identitätskarte schriftlich beim MIP einzureichen.
+amtlichen Formular unter Beilage einer Kopie des Reisepasses oder der Identitätskarte schriftlich beim ABEV einzureichen. *
 2
 
 Personen, die miteinander verheiratet sind oder in eingetragener Partnerschaft leben, können bei gemeinsamem Heimatort den Antrag einzeln oder
@@ -128,7 +128,7 @@ Gemeinde einzureichen, um deren Bürgerrecht oder Burgerrecht ersucht wird.
 2
 
 Schweizerinnen und Schweizer sowie die Gemeinden sind verpflichtet, das
-vom MIP zur Verfügung gestellte amtliche Formular zu verwenden.
+vom ABEV zur Verfügung gestellte amtliche Formular zu verwenden. *
 3
 
 Dem Einbürgerungsgesuch oder Einburgerungsgesuch sind folgende Unterlagen beizulegen:
@@ -162,10 +162,11 @@ Die Gemeinden halten die für die Einbürgerung oder Einburgerung massgebenden S
 2
 
 Die Gemeinden sind verpflichtet, für den Entscheid über die Zusicherung des
-Gemeindebürgerrechts oder des Gemeindeburgerrechts das vom MIP zur Verfügung gestellte amtliche Formular zu verwenden.
+Gemeindebürgerrechts oder des Gemeindeburgerrechts das vom ABEV zur
+Verfügung gestellte amtliche Formular zu verwenden. *
 3
 
-Die Gemeinden leiten dem MIP sämtliche rechtskräftige verfahrensabschliessende Entscheide mit den vollständigen Verfahrensakten weiter.
+Die Gemeinden leiten dem ABEV sämtliche rechtskräftige verfahrensabschliessende Entscheide mit den vollständigen Verfahrensakten weiter. *
 
 121.111
 
@@ -236,9 +237,9 @@ Folgen des Bestehens oder Nichtbestehens des Einbürgerungstests
 2
 
 Der Nachweis des erfolgreich bestandenen Einbürgerungstests befreit die
-Gemeinden und das MIP nicht von der Überprüfung des Vertrautseins mit den
-schweizerischen und örtlichen Lebensverhältnissen nach Artikel 12 Absatz 1
-Buchstabe b KBüG.
+Gemeinden und das ABEV nicht von der Überprüfung des Vertrautseins mit
+den schweizerischen und örtlichen Lebensverhältnissen nach Artikel 12 Absatz
+1 Buchstabe b KBüG. *
 3
 
 Wird der Einbürgerungstest nicht bestanden, wird den Ausländerinnen und
@@ -283,9 +284,9 @@ des Voraktenverzeichnisses der Jugendanwaltschaft.
 4
 
 Die Gemeinden können unter Beilage einer Kopie des Einbürgerungsgesuchs
-und des eingereichten Strafregisterauszugs für Privatpersonen beim MIP
+und des eingereichten Strafregisterauszugs für Privatpersonen beim ABEV
 schriftlich Auskunft über allfällige Einträge im Strafregister-Informationssystem
-VOSTRA verlangen, die für das hängige Einbürgerungsverfahren von Bedeutung sein können.
+VOSTRA verlangen, die für das hängige Einbürgerungsverfahren von Bedeutung sein können. *
 Art. 12
 Sprachkenntnisse und -nachweis
 1
@@ -360,7 +361,7 @@ Das Einbürgerungsgesuch ist auf dem amtlichen Gesuchsformular zusammen mit den 
 2
 
 Ausländerinnen und Ausländer sowie die Gemeinden sind verpflichtet, das
-vom MIP zur Verfügung gestellte amtliche Formular zu verwenden.
+vom ABEV zur Verfügung gestellte amtliche Formular zu verwenden. *
 Art. 16
 Erforderliche Gesuchsunterlagen
 1
@@ -418,9 +419,9 @@ Die Gemeinden treffen die nach kantonalen Vorgaben für die Integrationsprüfung
 2
 
 Sie halten die für die Einbürgerung massgebenden Sachverhalte im amtlichen
-Erhebungsbericht fest. Dieser wird auf Verlangen des MIP aktualisiert. Die
+Erhebungsbericht fest. Dieser wird auf Verlangen des ABEV aktualisiert. Die
 massgebenden Sachverhalte sind bei minderjährigen Kindern dem Alter und
-Entwicklungsstand entsprechend im Erhebungsbericht festzuhalten.
+Entwicklungsstand entsprechend im Erhebungsbericht festzuhalten. *
 
 9
 
@@ -428,15 +429,16 @@ Entwicklungsstand entsprechend im Erhebungsbericht festzuhalten.
 
 3
 
-Sie leiten die rechtskräftigen Entscheide über die Zusicherung des Gemeindebürgerrechts oder deren Verweigerung mit den vollständigen Verfahrensakten an das MIP weiter.
+Sie leiten die rechtskräftigen Entscheide über die Zusicherung des Gemeindebürgerrechts oder deren Verweigerung mit den vollständigen Verfahrensakten an das ABEV weiter. *
 4
 
-Das MIP prüft das Gesuch nach kommunalen Zusicherungen, trifft allenfalls
+Das ABEV prüft das Gesuch nach kommunalen Zusicherungen, trifft allenfalls
 weitere Erhebungen und holt die eidgenössische Einbürgerungsbewilligung
-ein.
+ein. *
 5
 
-Die Gemeinden sind verpflichtet, für den Erhebungsbericht sowie den Entscheid über die Zusicherung des Gemeindebürgerrechts die vom MIP zur Verfügung gestellten amtlichen Formulare zu verwenden.
+Die Gemeinden sind verpflichtet, für den Erhebungsbericht sowie den Entscheid über die Zusicherung des Gemeindebürgerrechts die vom ABEV zur
+Verfügung gestellten amtlichen Formulare zu verwenden. *
 Art. 19
 Einbürgerungsgespräch
 1
@@ -492,7 +494,7 @@ Jahre sistieren, wenn ein anderes Verfahren Auswirkungen auf die Einbürgerungsv
 Art. 23
 Mitteilungen
 1
-Das MIP teilt mit
+Das ABEV teilt mit *
 a
 
 den Einbürgerungsgemeinden oder Einburgerungsgemeinden den
@@ -512,7 +514,7 @@ Art. 24
 Gesuch
 1
 Das Gesuch um Entlassung aus dem Bürgerrecht einer Einwohnergemeinde
-oder gemischten Gemeinde ist beim MIP einzureichen.
+oder gemischten Gemeinde ist beim ABEV einzureichen. *
 2
 
 Das Gesuch um Entlassung aus dem Burgerrecht ist bei der Burgergemeinde
@@ -520,12 +522,12 @@ einzureichen.
 Art. 25
 Mitteilungen
 1
-Die Burgergemeinde teilt dem MIP die rechtskräftige Entlassung aus dem
-Burgerrecht unter Beilage der vollständigen Verfahrensakten mit.
+Die Burgergemeinde teilt dem ABEV die rechtskräftige Entlassung aus dem
+Burgerrecht unter Beilage der vollständigen Verfahrensakten mit. *
 2
 
-Das MIP teilt dem für die Beurkundung zuständigen Zivilstandsamt die
-rechtskräftige Entlassung aus dem Bürgerrecht oder Burgerrecht mit.
+Das ABEV teilt dem für die Beurkundung zuständigen Zivilstandsamt die
+rechtskräftige Entlassung aus dem Bürgerrecht oder Burgerrecht mit. *
 
 11
 
@@ -535,7 +537,7 @@ rechtskräftige Entlassung aus dem Bürgerrecht oder Burgerrecht mit.
 Art. 26
 Aktenaufbewahrung und -einsicht
 1
-Die Akten von Einbürgerungs- und Einburgerungsverfahren sowie von Entlassungsverfahren werden durch das MIP aufbewahrt.
+Die Akten von Einbürgerungs- und Einburgerungsverfahren sowie von Entlassungsverfahren werden durch das ABEV aufbewahrt. *
 2
 
 Die Gemeinden können kostenfrei in die Akten Einsicht nehmen, die ihre
@@ -550,7 +552,7 @@ Gemeindebürgerrecht oder Gemeindeburgerrecht zugesichert worden ist.
 Das Einbürgerungsverfahren wird erst dann fortgesetzt, wenn die in Rechnung gestellten Gebühren bezahlt worden sind.
 3
 
-Das MIP fordert mindestens einmal jährlich die von den Gemeinden erhobenen kantonalen Gebühren bei den Gemeinden ein.
+Das ABEV fordert mindestens einmal jährlich die von den Gemeinden erhobenen kantonalen Gebühren bei den Gemeinden ein. *
 4
 
 Die kantonalen Gebührensätze richten sich nach der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung,
@@ -591,18 +593,118 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 20.09.2017
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Ingress
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3 Abs. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 9 Abs. 2
+Art. 11 Abs. 4
+Art. 15 Abs. 2
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18 Abs. 5
+Art. 23 Abs. 1
+Art. 24 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 27 Abs. 3
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 17-046
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 121.111
 
@@ -611,15 +713,115 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3 Abs. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 9 Abs. 2
+Art. 11 Abs. 4
+Art. 15 Abs. 2
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 18 Abs. 5
+Art. 23 Abs. 1
+Art. 24 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 26 Abs. 1
+Art. 27 Abs. 3
 
 Beschluss
 20.09.2017
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.01.2018
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 17-046
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
