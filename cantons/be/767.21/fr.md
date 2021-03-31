@@ -3,219 +3,131 @@ jurisdiction: "BE"
 number: "767.21"
 title: "Verordnung über die Ausnahmen in der Besteuerung der Schiffe"
 lang: "fr"
-version: "1991-01-01"
-source: "https://www.lexfind.ch/tolv/106113/fr"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/253540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20207"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance fixant les exonérations de l'impôt sur les bateaux (OEIB)
 
-767.21
-
-Ordonnance
-fixant les exonérations de l'impôt sur les bateaux (OEIB)
-du 24.10.1990 (état au 01.01.1991)
+du 24.10.1990 (état au 01.04.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu la loi du 19 février 1990 sur la navigation et l'imposition des bateaux (loi sur
-la navigation1)), ainsi que le décret du 19 février 1990 sur l'imposition des
-bateaux2),
-sur proposition de la Direction de la police,
+
+vu la loi du 19 février 1990 sur la navigation et l'imposition des bateaux (loi sur la navigation)[^1], ainsi que le décret du 19 février 1990 sur l'imposition des bateaux[^2],
+
+sur proposition de la Direction de la police, \*
+
 arrête:
-Art. 1
-But
-1
-La présente ordonnance règle l'exécution de l'article 19 de la loi du 19 février
-1990 sur la navigation et l'imposition des bateaux (loi sur la navigation 3)).
-Art. 2
-Exonérations d'office
-1
-Les exonérations de l'impôt au sens de l'article 19, lettres a et b de la loi sur
-la navigation4) sont déterminées d'office par l'Office de la circulation routière et
-de la navigation (ci-après: OCRN) lors de la procédure d'admission à la
-navigation.
-Art. 3
-Bateaux de la Confédération
-1
-Sont des bateaux de la Confédération
-a
-b
 
-les bateaux au sens de l'ordonnance fédérale du 6 décembre 1982 sur les
-bateaux de l'administration fédérale et leurs conducteurs (RS 747.201.2);
-les bateaux au sens de l'ordonnance fédérale du 20 octobre 1982 sur la
-navigation militaire (RS 510.755).
+###### Art. 1 But
 
-Art. 4
-Navigation soumise à concession
-1
-Les bateaux au bénéfice d'une concession au sens de l'ordonnance fédérale
-du 9 août 1972 sur la navigation soumise à concession et à autorisation (RS
-747.211.1) ne sont pas assujettis à l'impôt.
-1)
+<sup>1</sup> La présente ordonnance règle l'exécution de l'article 19 de la loi du 19 février 1990 sur la navigation et l'imposition des bateaux (loi sur la navigation[^3]). \*
 
-RSB 767.1
-RSB 767.2
-3)
-RSB 767.1
-4)
-RSB 767.1
-* Tableaux des modifications à la fin du document
-1990 d 453 | f 468
-2)
+###### Art. 2 Exonérations d'office
 
-767.21
+<sup>1</sup> Les exonérations de l'impôt au sens de l'article 19, lettres a et b de la loi sur la navigation[^4] sont déterminées d'office par l'Office de la circulation routière et de la navigation (ci-après: OCRN) lors de la procédure d'admission à la navigation. \*
 
-2
+###### Art. 3 Bateaux de la Confédération
 
-Art. 5
-Service de sauvetage
-1
-Sur requête, les détenteurs ou détentrices qui utilisent leur bateau
-exclusivement pour le service de sauvetage sont exonérés de l'impôt. C'est
-notamment le cas pour les bateaux qui sont utilisés, dans le cadre de
-conventions passées entre la police cantonale et le détenteur ou la détentrice
-du bateau ou une organisation de sauvetage, pour assurer le service des avis
-de tempête et de sauvetage sur les voies d'eau bernoises.
-Art. 6
-Pêche professionnelle
-1
-Sur requête, les détenteurs ou détentrices qui utilisent leurs bateaux
-exclusivement dans l'exercice de la pêche professionnelle sont exonérés de
-l'impôt. Exerce la pêche professionnellement toute personne qui est en
-possession d'une patente délivrée par l'Inspection de la pêche du canton de
-Berne.
-Art. 7
-Formation des pontonniers
-1
-Sur requête, les détenteurs ou détentrices qui utilisent leurs bateaux à rames
-exclusivement pour former des pontonniers sont exonérés de l'impôt.
-2
+<sup>1</sup> Sont des bateaux de la Confédération
 
-Est notamment considérée comme formation des pontonniers celle qui
-intervient avant et hors service, au sens de l'ordonnance fédérale du 20
-octobre 1982 sur la navigation militaire (RS 510.755), placée sous la
-surveillance de l'Office fédéral du génie et des fortifications (OFGF). La
-formation qui n'est pas placée sous la surveillance de l'OFGF est considérée
-comme équivalente lorsqu'elle est assurée selon les mêmes règles et vise le
-même but.
-Art. 8
-Inscription
-1
-L'affectation du bateau conformément aux articles 5, 6 ou 7 sera inscrite dans
-le permis de navigation.
-Art. 9
-Début de l'exonération
-1
-Les exonérations de l'impôt déterminées d'office déploient leurs effets dès
-l'immatriculation du bateau.
-2
+- a \* les bateaux au sens de l'ordonnance fédérale du 1<sup>er</sup> mars 2006 concernant la navigation civile de l'administration fédérale (ONCAF)[^5];
+- b \* les bateaux au sens de l'ordonnance fédérale du 1<sup>er</sup> mars 2006 concernant la navigation militaire (ONM)[^6].
 
-Les exonérations accordées sur requête déploient leurs effets au plus tôt dès
-le début de la période fiscale en cours.
-3
+###### Art. 4 Navigation soumise à concession \*
 
-Si les conditions de l'exonération n'interviennent qu'après le 1 er août,
-l'exonération ne déploie ses effets, dans la période fiscale en cours, que pour
-le second semestre.
+<sup>1</sup> Les bateaux au bénéfice d'une concession au sens de l'ordonnance fédérale du 4 novembre 2009 sur le transport de voyageurs (OTV)[^7] ne sont pas assujettis à l'impôt. \*
 
-3
+###### Art. 5 Service de sauvetage
 
-767.21
+<sup>1</sup> Sur requête, les détenteurs ou détentrices qui utilisent leur bateau exclusivement pour le service de sauvetage sont exonérés de l'impôt. C'est notamment le cas pour les bateaux qui sont utilisés, dans le cadre de conventions passées entre la police cantonale et le détenteur ou la détentrice du bateau ou une organisation de sauvetage, pour assurer le service des avis de tempête et de sauvetage sur les voies d'eau bernoises.
 
-Art. 10
-Contrôle
-1
-Les conditions d'exonération de limpôt sont, en règle générale, réexaminées
-tous les trois ans par l'OCRN.
-Art. 11
-Requêtes
-1
-Les requêtes selon l'article 19, lettres c, d et e sur la de la loi navigation 1),
-doivent contenir les données complètes se rapportant au détenteur ou à la
-détentrice du bateau ou au requérant ou à la requérante, ainsi qu'au bateau
-concerné. Les requêtes seront remises par écrit et renouvelées lors de chaque
-changement de bateau.
-Art. 12
-Moyens de preuve supplémentaires
-1
-L'OCRN est habilité à demander des renseignements et documents
-supplémentaires au requérant ou à la requérante lors de la procécure
-d'examen et de contrôle.
-Art. 13
-Obligation de renseigner
-1
-Les détenteurs ou détentrices de bateaux au bénéfice de l'exonération qui ne
-respectent pas l'obligation de renseigner prévue à l'article 4 du décret sur
-l'imposition des bateaux2) sont soumis aux prescriptions dudit article.
-Art. 14
-Concours des autorités
-1
-L'OCRN est habilité à demander aux Directions et offices compétents les
-documents nécessaires à l'exécution de la présente ordonnance.
-Art. 15
-Entrée en vigeur
-1
-La présente ordonnance entre en vigueur le 1er janvier 1991.
+###### Art. 6 Pêche professionnelle
 
-Berne, le 24 octobre 1990
+<sup>1</sup> Sur requête, les détenteurs ou détentrices qui utilisent leurs bateaux exclusivement dans l'exercice de la pêche professionnelle sont exonérés de l'impôt. Exerce la pêche professionnellement toute personne qui est en possession d'une patente délivrée par l'Inspection de la pêche du canton de Berne.
 
-1)
-2)
+###### Art. 7 Formation des pontonniers
 
-RSB 767.1
-RSB 767.2
+<sup>1</sup> Sur requête, les détenteurs ou détentrices qui utilisent leurs bateaux à rames exclusivement pour former des pontonniers sont exonérés de l'impôt.
 
-Au nom du Conseil-exécutif,
-le président: Schmid
-le chancelier: Nuspliger
+<sup>2</sup> Est notamment considérée comme formation des pontonniers celle qui intervient avant et hors service, au sens de l'ONM, placée sous la surveillance de la Formation d'application militaire du génie et du sauvetage. La formation qui n'est pas placée sous la surveillance de la Formation d'application du génie et du sauvetage est considérée comme équivalente lorsqu'elle est assurée selon les mêmes règles et vise le même but. \*
 
-767.21
+###### Art. 8 Inscription
 
-4
+<sup>1</sup> L'affectation du bateau conformément aux articles 5, 6 ou 7 sera inscrite dans le permis de navigation.
+
+###### Art. 9 Début de l'exonération
+
+<sup>1</sup> Les exonérations de l'impôt déterminées d'office déploient leurs effets dès l'immatriculation du bateau.
+
+<sup>2</sup> Les exonérations accordées sur requête déploient leurs effets au plus tôt dès le début de la période fiscale en cours.
+
+<sup>3</sup> Si les conditions de l'exonération n'interviennent qu'après le 1<sup>er</sup> août, l'exonération ne déploie ses effets, dans la période fiscale en cours, que pour le second semestre.
+
+###### Art. 10 Contrôle
+
+<sup>1</sup> Les conditions d'exonération de limpôt sont, en règle générale, réexaminées tous les trois ans par l'OCRN.
+
+###### Art. 11 Requêtes
+
+<sup>1</sup> Les requêtes selon l'article 19, lettres c, d et e de la loi sur la navigation[^8], doivent contenir les données complètes se rapportant au détenteur ou à la détentrice du bateau ou au requérant ou à la requérante, ainsi qu'au bateau concerné. Les requêtes seront remises par écrit et renouvelées lors de chaque changement de bateau. \*
+
+###### Art. 12 Moyens de preuve supplémentaires
+
+<sup>1</sup> L'OCRN est habilité à demander des renseignements et documents supplémentaires au requérant ou à la requérante lors de la procécure d'examen et de contrôle.
+
+###### Art. 13 Obligation de renseigner
+
+<sup>1</sup> Les détenteurs ou détentrices de bateaux au bénéfice de l'exonération qui ne respectent pas l'obligation de renseigner prévue à l'article 4 du décret sur l'imposition des bateaux[^9] sont soumis aux prescriptions dudit article.
+
+###### Art. 14 Concours des autorités
+
+<sup>1</sup> L'OCRN est habilité à demander aux Directions et offices compétents les documents nécessaires à l'exécution de la présente ordonnance.
+
+###### Art. 15 Entrée en vigeur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1991.
+
+Berne, le 24 octobre 1990 Au nom du Conseil-exécutif, le président: Schmid le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-24.10.1990
 
-Entrée en
-vigueur
-01.01.1991
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-1990 d 453 | f 468
-
-5
-
-767.21
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 24.10.1990 | 01.01.1991 | Texte législatif | première version | 1990 d 453 \| f 468 |
+| 24.02.2021 | 01.04.2021 | Préambule | modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 1 al. 1 | modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 2 al. 1 | modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 3 al. 1, a | modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 3 al. 1, b | modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 4 | titre modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 4 al. 1 | modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 7 al. 2 | modifié | 21-021 |
+| 24.02.2021 | 01.04.2021 | Art. 11 al. 1 | modifié | 21-021 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 24.10.1990 | 01.01.1991 | première version | 1990 d 453 \| f 468 |
+| Préambule | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
+| Art. 1 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
+| Art. 2 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
+| Art. 3 al. 1, a | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
+| Art. 3 al. 1, b | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
+| Art. 4 | 24.02.2021 | 01.04.2021 | titre modifié | 21-021 |
+| Art. 4 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
+| Art. 7 al. 2 | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
+| Art. 11 al. 1 | 24.02.2021 | 01.04.2021 | modifié | 21-021 |
 
-Texte législatif
-
-24.10.1990
-
-Entrée en
-vigueur
-01.01.1991
-
-Modification
-
-Référence ROB
-
-première version
-
-1990 d 453 | f 468
+[^1]: RSB 767.1
+[^2]: RSB 767.2
+[^3]: RSB 767.1
+[^4]: RSB 767.1
+[^5]: RS 747.201.2
+[^6]: RS 510.755
+[^7]: RS 745.11
+[^8]: RSB 767.1
+[^9]: RSB 767.2
