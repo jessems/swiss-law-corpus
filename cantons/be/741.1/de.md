@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "741.1"
 title: "Kantonales Energiegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107156/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200883/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20303"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ format: "pdf"
 741.1
 
 Kantonales Energiegesetz (KEnG)
-vom 15.05.2011 (Stand 01.01.2012)
+vom 15.05.2011 (Stand 01.04.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 89 Absatz 1 und 4 der Bundesverfassung (BV) 1) und
-Artikel 35 Absatz 2 und 3 der Kantonsverfassung2), gestützt auf Artikel 19 des
+Artikel 35 Absatz 2 und 3 der Kantonsverfassung 2), gestützt auf Artikel 19 des
 eidgenössischen Energiegesetzes vom 26. Juni 1998 (EnG)3), Artikel 30 Absatz
 1 des Bundesgesetzes vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)4) und Artikel 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)5),
 auf Antrag des Regierungsrates,
@@ -147,16 +147,16 @@ den Antrieb von Pumpen in Pumpspeicherkraftwerken.
 Art. 6
 Grundlagen
 1
-Die Bau-, Verkehrs- und Energiedirektion beschafft die Grundlagen für die Beurteilung des künftigen Bedarfs und Angebots an Energie im Kanton Bern und
-für die Berücksichtigung der bedeutsamen Umweltfolgen.
+Die Wirtschafts-, Energie- und Umweltdirektion beschafft die Grundlagen für
+die Beurteilung des künftigen Bedarfs und Angebots an Energie im Kanton und
+für die Berücksichtigung der bedeutsamen Umweltfolgen. *
 2
 
-Sie ist berechtigt, dazu von den öffentlichen Verwaltungen, den im Kanton
-Bern tätigen Energieversorgungsunternehmen und den Grossverbrauchern die
-erforderlichen Auskünfte und Unterlagen zu verlangen. Sie pflegt einen Informationsaustausch mit den Energieversorgungsunternehmen.
+Sie ist berechtigt, dazu von den öffentlichen Verwaltungen, den im Kanton tätigen Energieversorgungsunternehmen und den Grossverbrauchern die erforderlichen Auskünfte und Unterlagen zu verlangen. Sie pflegt einen Informationsaustausch mit den Energieversorgungsunternehmen. *
 3
 
-Die Bau-, Verkehrs- und Energiedirektion und die von ihr beigezogenen Personen wahren dabei die öffentlichen und privaten Geheimhaltungsinteressen.
+Sie und die von ihr beigezogenen Personen wahren dabei die öffentlichen
+und privaten Geheimhaltungsinteressen. *
 
 1)
 
@@ -185,7 +185,8 @@ Der Regierungsrat erarbeitet periodisch Massnahmenpläne zur Umsetzung
 der Energiestrategie.
 2
 
-Die Bau-, Verkehrs- und Energiedirektion kann zur Umsetzung der Energiestrategie Leistungsverträge mit Gemeinden, Planungsregionen Regionalkonferenzen, Energieversorgungsunternehmen oder Privaten abschliessen.
+Die Wirtschafts-, Energie- und Umweltdirektion kann zur Umsetzung der
+Energiestrategie Leistungsverträge mit Gemeinden, Planungsregionen, Regionalkonferenzen, Energieversorgungsunternehmen oder Privaten abschliessen. *
 Art. 9
 Kantonaler Richtplan
 1
@@ -207,14 +208,14 @@ Der kommunale Richtplan Energie stimmt die angestrebte räumliche Entwicklung un
 Der Regierungsrat bezeichnet im kantonalen Richtplan die grösseren
 Gemeinden, die einen kommunalen Richtplan Energie zu erlassen haben. Den
 übrigen Gemeinden ist der Erlass eines kommunalen Richtplans Energie freigestellt.
-3
-
-Benachbarte Gemeinden stimmen ihre kommunalen Richtpläne Energie aufeinander ab.
 
 5
 
 741.1
 
+3
+
+Benachbarte Gemeinden stimmen ihre kommunalen Richtpläne Energie aufeinander ab.
 Art. 11
 2. Regionaler Richtplan Energie
 1
@@ -251,17 +252,17 @@ Art. 14
 Die Gemeinden können in der baurechtlichen Grundordnung oder in Überbauungsordnungen einen Nutzungsbonus vorsehen, indem das vorgegebene
 Mass der baulichen Nutzung um bis zu zehn Prozent erhöht wird, wenn
 a
-b
 
 Gebäude gegenüber dem Minimalstandard der Energienutzung wesentlich erhöhte Anforderungen erfüllen und
-die Massstäblichkeit der Bebauung und die Qualität der Aussenräume dadurch nicht beeinträchtigt werden.
 
 741.1
 
 6
 
-2
+b
 
+die Massstäblichkeit der Bebauung und die Qualität der Aussenräume dadurch nicht beeinträchtigt werden.
+2
 Der Nutzungsbonus nach Absatz 1 ist nicht auf ein anderes Grundstück übertragbar und gilt, wenn mehrere Gebäude auf dem gleichen Grundstück erstellt
 werden, nur für die Gebäude, die die Anforderungen von Absatz 1 erfüllen.
 Art. 15
@@ -309,7 +310,7 @@ Planung, Bau, Unterhalt und Finanzierung des Energieverteilnetzes sind Sache der
 
 Diese berücksichtigen bei der Planung die Planungsgrundsätze des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung (Raumplanungsgesetz,
 RPG)1). Insbesondere stimmen sie die Planung auf die Raum- und die
-Erschliessungsplanung der Gemeinden ab, nehmen Rücksicht auf die Landschaft, das Ortsbild und, soweit möglich, auch auf die bestehende Grundstücksparzellierung.
+Erschliessungsplanung der Gemeinden ab, nehmen Rücksicht auf die Landschaft, das Ortsbild und, soweit möglich, auch auf die bestehende Grundstücksparzellierung. *
 3
 
 Soweit möglich und verhältnismässig, sind neue Leitungen in den Boden zu
@@ -344,7 +345,7 @@ Ist die Erschliessung mit Energie nicht bereits durch eine Überbauungsordnung d
 2
 
 Die Gemeinde ist für den Beschluss der Überbauungsordnung zuständig, die
-zuständige Stelle der Bau-, Verkehrs- und Energiedirektion für deren Genehmigung.
+zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion für deren Genehmigung. *
 1)
 
 SR 700
@@ -359,8 +360,10 @@ Im Übrigen richtet sich das Verfahren nach der Baugesetzgebung.
 Art. 22
 3. Kantonale Überbauungsordnung
 1
-Lehnt die Gemeinde den Beschluss der Überbauungsordnung ab oder können sich mehrere betroffene Gemeinden nicht einigen, erlässt die Bau-, Verkehrs- und Energiedirektion eine kantonale Überbauungsordnung, sofern dies
-zur Erfüllung eines Versorgungsauftrags oder zur Wahrung kantonaler oder gefährdeter regionaler Interessen erforderlich ist.
+Lehnt die Gemeinde den Beschluss der Überbauungsordnung ab oder können sich mehrere betroffene Gemeinden nicht einigen, erlässt die Wirtschafts-,
+Energie- und Umweltdirektion eine kantonale Überbauungsordnung, sofern
+dies zur Erfüllung eines Versorgungsauftrags oder zur Wahrung kantonaler
+oder gefährdeter regionaler Interessen erforderlich ist. *
 2
 
 Im Übrigen richtet sich das Verfahren nach der Baugesetzgebung.
@@ -411,8 +414,7 @@ Erschliessung und des Netzbetriebs sowie die Raum-, Erschliessungs- und
 Energieplanung der Gemeinden zu berücksichtigen.
 2
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion bezeichnet die
-Netzgebiete je für die Netzebenen 3, 5 und 7.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion bezeichnet die Netzgebiete je für die Netzebenen 3, 5 und 7. *
 3
 
 Sie teilt durch Verfügung ein neues Netzgebiet dem Netzbetreiber zu, der die
@@ -421,14 +423,14 @@ Netzbetriebs am besten gewährleisten kann.
 Art. 28
 Leistungsaufträge nach Artikel 5 Absatz 1 StromVG
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann den
-Netzbetreibern Leistungsaufträge erteilen,
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann
+den Netzbetreibern Leistungsaufträge erteilen *
 a
-b
+b*
 
 zur Stärkung der Grundversorgung,
 zur Sicherstellung der Versorgungssicherheit im Netzgebiet, insbesondere
-für die Bewältigung ausserordentlicher Lagen oder
+für die Bewältigung ausserordentlicher Lagen, oder
 c
 zur Steigerung der Energieeffizienz.
 2
@@ -436,7 +438,9 @@ Bei der Erteilung von Leistungsaufträgen sind Wettbewerbsverzerrungen zwischen 
 Art. 29
 Änderung der Verhältnisse
 1
-Ändern sich die Verhältnisse, passt die zuständige Stelle der Bau-, Verkehrsund Energiedirektion die Netzgebiete, die Zuteilungsverfügung und die Leistungsaufträge an.
+Ändern sich die Verhältnisse, passt die zuständige Stelle der Wirtschafts-,
+Energie- und Umweltdirektion die Netzgebiete, die Zuteilungsverfügung und die
+Leistungsaufträge an. *
 Art. 30
 Anschlusspflicht im Netzgebiet
 1
@@ -462,12 +466,17 @@ alle Elektrizitätserzeugerinnen und Elektrizitätserzeuger.
 
 2
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann auf Gesuch hin einen Netzbetreiber dazu verpflichten, Endverbraucherinnen und Endverbraucher ausserhalb der Bauzone, die nicht nach Absatz 1 angeschlossen
-werden müssen, an das Elektrizitätsnetz anzuschliessen, wenn deren Selbstversorgung technisch nicht möglich oder wirtschaftlich nicht tragbar ist.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann auf
+Gesuch hin einen Netzbetreiber dazu verpflichten, Endverbraucherinnen und
+Endverbraucher ausserhalb der Bauzone, die nicht nach Absatz 1 angeschlossen werden müssen, an das Elektrizitätsnetz anzuschliessen, wenn deren
+Selbstversorgung technisch nicht möglich oder wirtschaftlich nicht tragbar ist. *
 Art. 31
 Anschlusspflicht ausserhalb des Netzgebietes
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann auf Gesuch hin einen Netzbetreiber dazu verpflichten, Endverbraucherinnen und Endverbraucher sowie Elektrizitätserzeugerinnen und Elektrizitätserzeuger aus einem andern Netzgebiet an sein Netz anzuschliessen, wenn besondere Verhältnisse vorliegen.
+Die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion kann auf
+Gesuch hin einen Netzbetreiber dazu verpflichten, Endverbraucherinnen und
+Endverbraucher sowie Elektrizitätserzeugerinnen und Elektrizitätserzeuger aus
+einem andern Netzgebiet an sein Netz anzuschliessen, wenn besondere Verhältnisse vorliegen. *
 2
 
 Die Anschlusspflicht des Netzbetreibers des andern Netzgebiets fällt in diesem Umfang dahin.
@@ -537,7 +546,7 @@ Anpassungspflicht für bestehende Gebäude und Anlagen
 1
 Soweit nachfolgend nichts anderes bestimmt wird, sind Gebäude oder Teile
 davon, die den Minimalanforderungen für bestehende Gebäude beziehungsweise Gebäudeteile nicht entsprechen, spätestens dann an diese anzupassen,
-wenn sie so umgebaut oder umgenutzt werden, dass die Energienutzung be einflusst wird.
+wenn sie so umgebaut oder umgenutzt werden, dass die Energienutzung beeinflusst wird.
 2
 
 Soweit nachfolgend nichts anderes bestimmt wird, sind haustechnische Anlagen dann anzupassen, wenn sie erneuert, umgebaut oder geändert werden.
@@ -740,14 +749,14 @@ werden die Minimalanforderungen an die Energienutzung erhöht.
 Art. 53
 Grundsatz
 1
-Grossverbraucher können durch die Bau-, Verkehrs- und Energiedirektion
-verpflichtet werden, ihren Energieverbrauch zu analysieren und die zumutbaren Massnahmen zur Verbrauchsoptimierung sowie zur Verminderung der Umweltbelastung und der Treibhausgasemissionen zu treffen.
+Grossverbraucherinnen und Grossverbraucher können durch die Wirtschafts-,
+Energie- und Umweltdirektion verpflichtet werden, ihren Energieverbrauch zu
+analysieren und die zumutbaren Massnahmen zur Verbrauchsoptimierung sowie zur Verminderung der Umweltbelastung und der Treibhausgasemissionen
+zu treffen. *
 2
 
-Die Massnahmen sind für die Grossverbraucher zumutbar, wenn sie dem
-Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition
-wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden
-sind.
+Die Massnahmen sind für die Grossverbraucherinnen und Grossverbraucher
+zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind. *
 
 741.1
 
@@ -756,16 +765,18 @@ sind.
 Art. 54
 Vertragliche Regelung
 1
-Artikel 53 Absatz 1 ist nicht anwendbar für Grossverbraucher, die sich in einem Vertrag mit der Bau-, Verkehrs- und Energiedirektion verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten.
+Artikel 53 Absatz 1 ist nicht anwendbar für Grossverbraucherinnen und
+Grossverbraucher, die sich in einem Vertrag mit der Wirtschafts-, Energie- und
+Umweltdirektion verpflichten, individuell oder in einer Gruppe vom Regierungsrat vorgegebene Ziele für die Entwicklung des Energieverbrauchs einzuhalten. *
 2
 
-Überdies kann der Regierungsrat Grossverbraucher, die sich nach Absatz 1
-zur Einhaltung vorgegebener Ziele verpflichten, von der Einhaltung einzelner
-Minimalanforderungen (Art. 39 ff.) entbinden.
+Überdies kann der Regierungsrat Grossverbraucherinnen und Grossverbraucher, die sich nach Absatz 1 zur Einhaltung vorgegebener Ziele verpflichten,
+von der Einhaltung einzelner Minimalanforderungen (Art. 39 ff.) entbinden. *
 3
 
-Verträge, die Grossverbraucher zur Reduktion des Energieverbrauchs oder
-zur Reduktion der CO2-Emissionen mit dem Bund abschliessen, sind den Verträgen gemäss Absatz 1 gleichgestellt.
+Verträge, die Grossverbraucherinnen und Grossverbraucher zur Reduktion
+des Energieverbrauchs oder zur Reduktion der CO 2-Emissionen mit dem Bund
+abschliessen, sind den Verträgen gemäss Absatz 1 gleichgestellt. *
 
 5 Förderung
 Art. 55
@@ -789,7 +800,7 @@ Art. 57
 Energieplanung, Leistungsverträge
 1
 Soweit dieses Gesetz den Erlass eines Richtplans Energie vorschreibt, leistet
-der Kanton den Verpflichteten eine Abgeltung von 50 Prozent der anrechenbaren Kosten.
+der Kanton den Verpflichteten eine Abgeltung von 50 Prozent der anrechenbaren Kosten. *
 2
 
 a
@@ -895,7 +906,8 @@ Baubewilligungsverfahren geprüft. Die Baubewilligungsbehörden ohne entsprechen
 Bei Vorhaben, die einer Umweltverträglichkeitsprüfung nach dem USG unterliegen, ist die Einhaltung der Minimalanforderungen im Umweltverträglichkeitsbericht nachzuweisen.
 3
 
-Ausnahmebewilligungen nach Artikel 36, 38 und 48 erteilt die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion. Zu Ausnahmegesuchen nach Artikel 38 hört sie die kantonale Denkmalpflege an.
+Ausnahmebewilligungen nach Artikel 36, 38 und 48 erteilt die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion. Zu Ausnahmegesuchen
+nach Artikel 38 hört sie die kantonale Denkmalpflege an. *
 
 19
 
@@ -921,18 +933,18 @@ Baukontrolle und für die allfällige Anordnung von Wiederherstellungsmassnahmen
 Art. 65
 Unterstützung und Aufsicht
 1
-Die Bau-, Verkehrs- und Energiedirektion unterstützt die Baubewilligungs- und
-Baupolizeibehörden beim Vollzug.
+Die Wirtschafts-, Energie- und Umweltdirektion unterstützt die Baubewilligungs- und Baupolizeibehörden beim Vollzug. *
 2
 
-Vernachlässigen die Baubewilligungs- oder Baupolizeibehörden trotz Mahnung ihre Vollzugspflichten und werden dadurch öffentliche Interessen gefährdet, so kann an ihrer Stelle die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion die erforderlichen Massnahmen anordnen.
+Vernachlässigen die Baubewilligungs- oder Baupolizeibehörden trotz Mahnung ihre Vollzugspflichten und werden dadurch öffentliche Interessen gefährdet, so kann an ihrer Stelle die zuständige Stelle der Wirtschafts-, Energie- und
+Umweltdirektion die erforderlichen Massnahmen anordnen. *
 Art. 66
 Befugnisse der Baupolizei- und Aufsichtsbehörden
 1
-Die Baupolizeibehörden und die zuständige Stelle der Bau-, Verkehrs- und
-Energiedirektion sind befugt, von der Bauherrschaft, den Eigentümerinnen und
-Eigentümern, den Mieterinnen und Mietern oder Pächterinnen und Pächtern
-von Gebäuden, Anlagen und Einrichtungen alle zur Erfüllung ihrer Aufgaben erforderlichen Angaben und Unterlagen zu verlangen, Liegenschaften zu betreten und die zu kontrollierenden Gebäude, Anlagen und Einrichtungen zu prüfen.
+Die Baupolizeibehörden und die zuständige Stelle der Wirtschafts-, Energieund Umweltdirektion sind befugt, von der Bauherrschaft, den Eigentümerinnen
+und Eigentümern, den Mieterinnen und Mietern oder Pächterinnen und Pächtern von Gebäuden, Anlagen und Einrichtungen alle zur Erfüllung ihrer Aufgaben erforderlichen Angaben und Unterlagen zu verlangen, Liegenschaften zu
+betreten und die zu kontrollierenden Gebäude, Anlagen und Einrichtungen zu
+prüfen. *
 2
 
 Die in Absatz 1 genannten Personen sind verpflichtet, bei den Kontrollarbeiten soweit zumutbar mitzuwirken und diese zu erleichtern.
@@ -945,13 +957,15 @@ Art. 67
 Durchsetzung der Leistungsaufträge und der Anschlusspflicht
 1
 Kommt ein Netzbetreiber seinen Leistungsaufträgen gemäss Artikel 28 oder
-Anschlusspflichten gemäss Artikel 30 nicht nach, setzt ihm die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion eine angemessene Frist zur Erfüllung seiner Pflichten. Nötigenfalls ordnet die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion die Ersatzvornahme an.
+Anschlusspflichten gemäss Artikel 30 nicht nach, setzt ihm die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion eine angemessene Frist zur
+Erfüllung seiner Pflichten. Nötigenfalls ordnet die zuständige Stelle
+der Wirtschafts-, Energie- und Umweltdirektion die Ersatzvornahme an. *
 2
 
 Ist die Grundversorgung oder die Versorgungssicherheit in einem Netzgebiet
-gefährdet, kann die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion
-dem Netzbetreiber den Betrieb des betroffenen Netzgebiets entziehen und dieses nach Anhörung des Netzeigentümers und der Gemeinde einem andern
-Netzbetreiber zuteilen.
+gefährdet, kann die zuständige Stelle der Wirtschafts-, Energie- und Umweltdirektion dem Netzbetreiber den Betrieb des betroffenen Netzgebiets entziehen
+und dieses nach Anhörung des Netzeigentümers und der Gemeinde einem
+andern Netzbetreiber zuteilen. *
 Art. 68
 Strafbestimmungen
 1
@@ -960,21 +974,22 @@ Einrichtungsvorschriften des Gesetzes (Art. 39 bis 51), die zugehörigen Ausfüh
 Art. 69
 Rechtspflege
 1
-Verfügungen der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion, die gestützt auf die Artikel 10 bis 17 ergehen, sowie alle Verfügungen, die
-gestützt auf dieses Gesetz im Baubewilligungs- oder im Baupolizeiverfahren
-ergehen, sind nach den Vorschriften des Baugesetzes anfechtbar.
+Verfügungen der zuständigen Stelle der Direktion für Inneres und Justiz, die
+gestützt auf die Artikel 10 bis 17 ergehen, sowie alle Verfügungen, die gestützt
+auf dieses Gesetz im Baubewilligungs- oder im Baupolizeiverfahren ergehen,
+sind nach den Vorschriften des Baugesetzes anfechtbar. *
 2
 
-Verfügungen der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion
-nach Artikel 27 Absatz 1 und 2 sind mit Beschwerde bei der Bau-, Verkehrsund Energiedirektion anfechtbar. Deren Entscheid kann an den Regierungsrat
-weitergezogen werden. Der Regierungsrat entscheidet kantonal letztinstanzlich.
+Verfügungen der zuständigen Stelle der Wirtschafts-, Energie- und Umweltdirektion nach Artikel 27 Absatz 1 und 2 sind mit Beschwerde bei
+der Wirtschafts-, Energie- und Umweltdirektion anfechtbar. Deren Entscheid
+kann an den Regierungsrat weitergezogen werden. Der Regierungsrat entscheidet kantonal letztinstanzlich. *
 3
 
 Die Gemeinden sind beschwerdebefugt.
 
 4
 
-Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG) 1).
+Im Übrigen gilt das Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1). *
 
 1)
 
@@ -993,8 +1008,8 @@ Art. 70
 Die Gemeinden gemäss Artikel 10 Absatz 2 erlassen die kommunalen Richtpläne Energie innert zehn Jahren ab Inkrafttreten dieses Gesetzes.
 2
 
-Hält eine Gemeinde die Frist gemäss Absatz 1 nicht ein, kann der Regierungsrat die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion zur
-Ersatzvornahme ermächtigen. Deren Verfügungen betreffend die Ersatzvornahme können bei der Justiz-, Gemeinde- und Kirchendirektion angefochten werden. Diese entscheidet kantonal letztinstanzlich.
+Hält eine Gemeinde die Frist gemäss Absatz 1 nicht ein, kann der Regierungsrat die zuständige Stelle der Direktion für Inneres und Justiz zur Ersatzvornahme ermächtigen. Deren Verfügungen betreffend die Ersatzvornahme
+können bei der Direktion für Inneres und Justiz angefochten werden. Diese entscheidet kantonal letztinstanzlich. *
 3
 
 Gemeindevorschriften, die Grundeigentümerinnen und Grundeigentümer verpflichten, ihr Gebäude an ein Erdgasversorgungsnetz anzuschliessen, sind
@@ -1062,18 +1077,163 @@ Inkraftsetzung auf den 1. Januar 2012
 Änderungstabelle - nach Beschluss
 Beschluss
 15.05.2011
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.01.2012
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 8 Abs. 2
+Art. 18 Abs. 2
+Art. 21 Abs. 2
+Art. 22 Abs. 1
+Art. 27 Abs. 2
+Art. 28 Abs. 1
+Art. 28 Abs. 1, b
+Art. 29 Abs. 1
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 54 Abs. 3
+Art. 57 Abs. 1
+Art. 62 Abs. 3
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 66 Abs. 1
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 69 Abs. 1
+Art. 69 Abs. 2
+Art. 69 Abs. 4
+Art. 70 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-91
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
 
 741.1
 
@@ -1082,15 +1242,160 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 6 Abs. 3
+Art. 8 Abs. 2
+Art. 18 Abs. 2
+Art. 21 Abs. 2
+Art. 22 Abs. 1
+Art. 27 Abs. 2
+Art. 28 Abs. 1
+Art. 28 Abs. 1, b
+Art. 29 Abs. 1
+Art. 30 Abs. 2
+Art. 31 Abs. 1
+Art. 53 Abs. 1
+Art. 53 Abs. 2
+Art. 54 Abs. 1
+Art. 54 Abs. 2
+Art. 54 Abs. 3
+Art. 57 Abs. 1
+Art. 62 Abs. 3
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 66 Abs. 1
+Art. 67 Abs. 1
+Art. 67 Abs. 2
+Art. 69 Abs. 1
+Art. 69 Abs. 2
+Art. 69 Abs. 4
+Art. 70 Abs. 2
 
 Beschluss
 15.05.2011
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
+17.02.2021
 
 Inkrafttreten
 01.01.2012
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 11-91
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
+21-016
