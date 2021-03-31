@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "123.22"
 title: "Einführungsverordnung zum eidgenössischen Ausweisgesetz"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200142/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23609"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 123.22
 
 Einführungsverordnung zum eidgenössischen Ausweisgesetz (EV AwG)
-vom 23.12.2009 (Stand 01.03.2021)
+vom 23.12.2009 (Stand 01.04.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 4 Absatz 1, Artikel 5 Absatz 1 und Artikel 12 Absatz 3 des
@@ -28,18 +28,17 @@ beschliesst:
 Art. 1
 Zuständigkeit
 1
-Das Amt für Migration und Personenstand (Pass- und Identitätskartendienst)
-nimmt die Aufgaben als ausstellende Behörde für Ausweise für Schweizer
-Staatsangehörige mit Wohnsitz im Kanton Bern wahr.
+Das Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst) nimmt
+die Aufgaben als ausstellende Behörde für Ausweise für Schweizer Staatsangehörige mit Wohnsitz im Kanton Bern wahr. *
 2
 
-Es kann einzelne Aufgaben amtsintern einer anderen Abteilung übertragen.
+Es kann einzelne Aufgaben amtsintern einer anderen Abteilung übertragen. *
 
 Art. 2
 Ausweiszentren
 1
-Das Amt für Migration und Personenstand (Pass- und Identitätskartendienst)
-führt die im Anhang aufgeführten Ausweiszentren.
+Das Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst) führt die
+im Anhang 1 aufgeführten Ausweiszentren. *
 2
 
 Der Hauptstandort ist in Bern. Dieser gilt gegenüber den Bundesbehörden als
@@ -62,20 +61,17 @@ SR 143.11
 Art. 3
 Spezielle Aufgabenbereiche
 1
-Das Amt für Migration und Personenstand (Pass- und Identitätskartendienst)
-führt für die Ausstellung von provisorischen Pässen eine Notpassstelle am
-Hauptstandort Bern. Diese Aufgabe kann, wenn vertraglich vereinbart, auch für
-Bürgerinnen und Bürger mit Wohnsitz in einem anderen Kanton übernommen
-werden.
+Das Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst) führt für
+die Ausstellung von provisorischen Pässen eine Notpassstelle am Hauptstandort Bern. Diese Aufgabe kann, wenn vertraglich vereinbart, auch für Bürgerinnen und Bürger mit Wohnsitz in einem anderen Kanton übernommen werden. *
 2
 
-Das Amt für Migration und Personenstand (Pass- und Identitätskartendienst)
-erfasst die biometrischen Daten für Reisepapiere gemäss Artikel 59 AuG für im
-Kanton Bern wohnhafte Ausländerinnen und Ausländer.
+Das Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst) erfasst
+die biometrischen Daten für Reisepapiere gemäss Artikel 59 AuG für im Kanton
+Bern wohnhafte Ausländerinnen und Ausländer. *
 3
 
-Nach Inkrafttreten der entsprechenden bundesrechtlichen Bestimmungen erfasst das Amt für Migration und Personenstand (Pass- und Identitätskartendienst) auch die biometrischen Daten für Ausweispapiere der ausländischen
-Wohnbevölkerung des Kantons Bern, welche von Schweizer Behörden abgegeben werden.
+Nach Inkrafttreten der entsprechenden bundesrechtlichen Bestimmungen erfasst das Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst) auch
+die biometrischen Daten für Ausweispapiere der ausländischen Wohnbevölkerung des Kantons Bern, welche von Schweizer Behörden abgegeben werden. *
 Art. 4
 Amtssprachen
 1
@@ -101,17 +97,17 @@ Die Pflicht zur vorgängigen Terminreservation besteht ebenfalls für die Erfass
 
 Die Beantragung eines provisorischen Passes kann ohne vorgängige Terminreservation erfolgen. Wird der Antrag mit den vollständigen Unterlagen während den ordentlichen Öffnungszeiten gestellt, wird der provisorische Pass
 noch am selben Tag ausgestellt.
-
-3
-
-123.22
-
 Art. 6
 Ort der Vorsprache
 1
 Die antragstellenden Personen mit Wohnsitz im Kanton Bern können für die
 Beantragung eines ordentlichen Ausweises oder für die Erfassung von biometrischen Daten (Art. 3 Abs. 2 und 3) in einem Ausweiszentrum des Kantons
 Bern ihrer Wahl vorsprechen.
+
+3
+
+123.22
+
 2
 
 Provisorische Pässe können nur am Sitz der Notpassstelle im Hauptstandort
@@ -120,8 +116,8 @@ Art. 7
 Ausnahme von der persönlichen Erscheinungspflicht
 1
 Über das Absehen von der persönlichen Erscheinungspflicht gemäss Artikel
-12 Absatz 4 VAwG entscheidet das Amt für Migration und Personenstand
-(Pass- und Identitätskartendienst).
+12 Absatz 4 VAwG entscheidet das Amt für Bevölkerungsdienste (Pass- und
+Identitätskartendienst). *
 2
 
 Braucht die antragstellende Person nicht persönlich zu erscheinen, werden
@@ -134,39 +130,38 @@ Diese Möglichkeit besteht nur innerhalb des Kantons Bern.
 Art. 8
 Aufnahme des Gesichtsbildes
 1
-Die Aufnahme des Gesichtsbildes als Fotografie zur Ausstellung von sämtlichen Ausweisen erfolgt ausschliesslich durch das Amt für Migration und Personenstand (Pass- und Identitätskartendienst). Mitgebrachte Fotografien in Papierform oder in digitaler Form werden nicht akzeptiert.
+Die Aufnahme des Gesichtsbildes als Fotografie zur Ausstellung von sämtlichen Ausweisen erfolgt ausschliesslich durch das Amt für Bevölkerungsdienste
+(Pass- und Identitätskartendienst). Mitgebrachte Fotografien in Papierform oder
+in digitaler Form werden nicht akzeptiert. *
 Art. 9
 Bezug von Personendaten
 1
 Als Grundlage für die Ausstellung von Ausweisen für Schweizer Staatsangehörige dienen gemäss Artikel 10 Absatz 1 VAwG die Daten aus dem elektronischen Personenstandsregister (Infostar). Ergänzend kann das Amt für Bevölkerungsdienste Daten der Einwohnerkontrollregister gemäss der Verordnung vom
 20. Januar 2021 über die Gemeinderegistersysteme-Plattform (GERES V) 1) beziehen. *
-
-1)
-
-BSG 152.051
-
-123.22
-
-4
-
 Art. 10
 Beizubringende Dokumente
 1
-Das Amt für Migration und Personenstand kann von den antragstellenden
-Personen oder von der gesetzlichen Vertretung der antragstellenden Personen
-als weitere Dokumente insbesondere verlangen:
+Das Amt für Bevölkerungsdienste kann von den antragstellenden Personen
+oder von der gesetzlichen Vertretung der antragstellenden Personen als weitere Dokumente insbesondere verlangen: *
 a
 b
 c
 d
 e
-f
+1)
 
 Niederlassungsausweis,
 Ausweise zur Prüfung der Identität (Schweizer Pass oder Schweizer Identitätskarte; Ausländerausweis; Pass eines anderen Staates),
 Sorgerechtsentscheid,
 Familienausweis,
 Geburtsschein,
+BSG 152.051
+
+123.22
+f
+
+4
+
 Personenstandsausweis.
 
 Art. 11
@@ -183,8 +178,7 @@ mit Ausnahme der Erfassung und Speicherung der Fingerabdrücke.
 Art. 12
 1
 Die Verlustmeldung von Ausweisen richtet sich nach Artikel 23 VAwG. Die
-Meldung kann auch beim Amt für Migration und Personenstand (Pass- und
-Identitätskartendienst) erfolgen.
+Meldung kann auch beim Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst) erfolgen. *
 2
 
 Für den Eintrag in das automatisierte Polizeifahndungssystem RIPOL (Sachfahndung) ist ausschliesslich die Kantonspolizei Bern zuständig.
@@ -198,26 +192,29 @@ Gebühren
 Für die Ausstellung von Ausweisen und für weitere Dienstleistungen werden
 Gebühren sowie obligatorische und fakultative Zuschläge gemäss Artikel 47
 VAwG erhoben.
-
-5
-
-123.22
-
 Art. 14
 2. Bei Verlustmeldungen
 1
 Für die Aufnahme von Ausweisverlustmeldungen gilt der Gebührentarif der
 Kantonspolizei Bern gemäss Anhang VC Ziffer 5.1.2 der Verordnung vom 22.
-Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV1)).
+Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)1). *
 2
 
-Die Gebühr wird zwischen dem Amt für Migration und Personenstand und der
-Kantonspolizei Bern zu je 50 Prozent geteilt.
+Die Gebühr wird zwischen dem Amt für Bevölkerungsdienste und der
+Kantonspolizei Bern zu je 50 Prozent geteilt. *
 Art. 15 *
 3. In weiteren Fällen
 1
 Für das Anbringen einer Richtigkeitsbescheinigung auf der Kopie eines Ausweises und das Erstellen einer Kopie werden die Gebühren gemäss Anhang
 VA der Gebührenverordnung erhoben.
+1)
+
+BSG 154.21
+
+5
+
+123.22
+
 Art. 16
 
 Inkasso
@@ -226,8 +223,7 @@ Inkasso
 Sämtliche Gebühren und Auslagen sind bei der Antragstellung vor Ort zu bezahlen.
 2
 
-Über die Zulassung der Zahlungsmittel entscheidet das Amt für Migration und
-Personenstand (Pass- und Identitätskartendienst).
+Über die Zulassung der Zahlungsmittel entscheidet das Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst). *
 Art. 17
 2. Ausnahme
 1
@@ -238,19 +234,11 @@ Zuschläge, kann der Betrag in Rechnung gestellt werden.
 5 Öffnungszeiten der Ausweiszentren
 Art. 18
 1
-Das Amt für Migration und Personenstand (Pass- und Identitätskartendienst)
-bestimmt die Öffnungszeiten der Ausweiszentren.
+Das Amt für Bevölkerungsdienste (Pass- und Identitätskartendienst) bestimmt
+die Öffnungszeiten der Ausweiszentren. *
 2
 
 Es kann in den Ausweiszentren Öffnungszeiten von Montag bis Samstag vorsehen.
-
-1)
-
-BSG 154.21
-
-123.22
-
-6
 
 6 Schlussbestimmungen
 Art. 19
@@ -284,6 +272,16 @@ Bern-Mittelland
 Biel/Bienne
 
 Seeland
+
+123.22
+
+6
+
+Nr.
+
+Amtssitz
+
+Verwaltungsregion
 
 3
 
@@ -330,19 +328,75 @@ Beschluss
 23.12.2009
 23.05.2012
 20.01.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.03.2010
 01.08.2012
 01.03.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 
 Element
 Erlass
 Art. 15
 Art. 9 Abs. 1
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 7 Abs. 1
+Art. 8 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 16 Abs. 2
+Art. 18 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -350,6 +404,20 @@ BAG-Fundstelle
 10-11
 12-45
 21-006
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 
 123.22
 
@@ -358,25 +426,95 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 2
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 7 Abs. 1
+Art. 8 Abs. 1
 Art. 9 Abs. 1
+Art. 10 Abs. 1
+Art. 12 Abs. 1
+Art. 14 Abs. 1
+Art. 14 Abs. 2
 Art. 15
+Art. 16 Abs. 2
+Art. 18 Abs. 1
 
 Beschluss
 23.12.2009
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 20.01.2021
+24.02.2021
+24.02.2021
+24.02.2021
+24.02.2021
 23.05.2012
+24.02.2021
+24.02.2021
 
 Inkrafttreten
 01.03.2010
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.03.2021
+01.04.2021
+01.04.2021
+01.04.2021
+01.04.2021
 01.08.2012
+01.04.2021
+01.04.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 10-11
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
+21-020
 21-006
+21-020
+21-020
+21-020
+21-020
 12-45
+21-020
+21-020
