@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/574"
 title: "Ordinanza del 15 settembre 2017 concernente i sistemi d'informazione nella formazione professionale e nel settore universitario (O-SIFPU)"
 short: "O-SIFPU"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2017-574-20200101-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/574/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2017-574-20210401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i sistemi d’informazione<br>nella formazione professi
 
 (O-SIFPU)
 
-del 15 settembre 2017 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 15 settembre 2017 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -294,7 +294,12 @@ I diritti delle persone interessate, in particolare il diritto d’accesso e il 
 
 ###### Art. 21 Sicurezza dei dati
 
-<sup>1</sup> La sicurezza dei dati e la sicurezza informatica sono disciplinate dalla legge federale del 19 giugno 1992[^18] sulla protezione dei dati e le sue disposizioni esecutive, dall’ordinanza del 9 dicembre 2011[^19] sull’informatica nell’Amministrazione federale e dalle istruzioni del Consiglio federale del 1° luglio 2015[^20] sulla sicurezza TIC nell’Amministrazione federale.
+<sup>1</sup>
+
+La sicurezza dei dati e la sicurezza informatica sono disciplinate:
+
+- a. dalla legge federale del 19 giugno 1992[^18] sulla protezione dei dati e le sue disposizioni esecutive;
+- b. dall’ordinanza del 27 maggio 2020[^19] sui ciber-rischi.[^20]
 
 <sup>2</sup> La SEFRI stabilisce in un piano delle funzioni e degli accessi la propria organizzazione interna, le procedure di trattamento dei dati e di controllo e le misure di sicurezza.
 
@@ -328,5 +333,5 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^16]: Introdotta n. I dell’O del 16 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3225).
 [^17]: RS 235.1
 [^18]: RS 235.1
-[^19]: RS 172.010.58
-[^20]: FF 2015 4787
+[^19]: RS 120.73
+[^20]: Nuovo testo giusta l’all. n. 24 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
