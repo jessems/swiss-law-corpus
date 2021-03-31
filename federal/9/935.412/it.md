@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/530"
 title: "Ordinanza del 12 agosto 2015 sul sistema di trattamento dei dati concernenti le prestazioni di sicurezza private (ODPSP)"
 short: "ODPSP"
 lang: "it"
-version: "2015-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20150901/it/xml/fedlex-data-admin-ch-eli-cc-2015-530-20150901-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/530/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2015-530-20210401-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul sistema di trattamento dei dati concernenti <br>le prestazioni
 
 (ODPSP)
 
-del 12 agosto 2015 (Stato 1° settembre 2015)
+del 12 agosto 2015 (Stato 1° aprile 2021) (Stato 1° aprile 2021)
 
 Il Consiglio federale Svizzero,
 
@@ -86,7 +86,12 @@ Nel sistema di trattamento dei dati possono essere immessi tutti i documenti rel
 
 ###### Art. 9 Sicurezza dei dati
 
-<sup>1</sup> La sicurezza dei dati e la sicurezza informatica sono rette dall’ordinanza del 14 giugno 1993[^4] relativa alla legge federale sulla protezione dei dati, dall’ordinanza del 9 dicembre 2011[^5] sull’informatica nell’Amministrazione federale e dalle istruzioni del Consiglio federale del 14 agosto 2013[^6] sulla sicurezza TIC nell’Amministrazione federale.
+<sup>1</sup>
+
+La sicurezza dei dati e la sicurezza informatica sono rette:
+
+- a. dall’ordinanza del 14 giugno 1993[^4] relativa alla legge federale sulla protezione dei dati;
+- b. dall’ordinanza del 27 maggio 2020[^5] sui ciber-rischi.[^6]
 
 <sup>2</sup> La DP emana un regolamento sul trattamento dei dati. Il regolamento disciplina le misure organizzative e tecniche volte ad assicurare la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -138,7 +143,7 @@ Allegato 2
 
 (art. 4 cpv. 1 lett. b)
 
-# Dati concernenti il personale e i membri della <br>direzione o dell’organo di vigilanza
+# Dati concernenti il personale e i membri della direzione o dell’organo di vigilanza
 
 - 1. Cognome
 - 2. Nome
@@ -155,7 +160,7 @@ Allegato 3
 
 (art. 4 cpv. 1 lett. c)
 
-# Dati concernenti il mandante e il <br>destinatario delle prestazioni di sicurezza private
+# Dati concernenti il mandante e il destinatario delle prestazioni di sicurezza private
 
 - 1. Cognome o denominazione: persone fisiche o giuridiche, organizzazioni internazionali, Governi, gruppi ecc.
 - 2. Nel caso di persone fisiche: data di nascita
@@ -167,5 +172,5 @@ Allegato 3
 [^2]: RS 935.41
 [^3]: RS 935.411
 [^4]: RS 235.11
-[^5]: RS 172.010.58
-[^6]: FF 2013 5771
+[^5]: RS 120.73
+[^6]: Nuovo testo giusta l’all. n. 36 dell’O del 24 febbraio 2021, in vigore dal 1° aprile 2021 (RU 2021 132).
