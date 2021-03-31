@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordonnance du 1er septembre 2010 sur le système informatique relatif aux expériences sur animaux (Ordonnance animex-ch)"
 lang: "fr"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20140501/fr/xml/fedlex-data-admin-ch-eli-cc-2010-563-20140501-fr-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2010-563-20210401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système informatique de gestion des expériences sur anima
 
 (O-SIGEXPA)
 
-du 1<sup>er</sup> septembre 2010 (Etat le 1<sup>er</sup> mai 2014)
+du 1<sup>er</sup> septembre 2010 (Etat le 1<sup>er</sup> avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -160,14 +160,14 @@ Ont accès en ligne aux données fixes:
 
 Les chercheurs ont accès en ligne:
 
-- a. aux données qu’ils ont eux-mêmes saisies dans le système informatique; et
+- a. aux données qu’ils ont eux-mêmes saisies dans le système informatique, et
 - b. aux données qui leur sont adressées par les autorités et les commissions cantonales de l’expérimentation animale.
 
 <sup>2</sup>
 
 Les personnes chargées des questions de protection des animaux dans les instituts, les laboratoires et les animaleries ont accès en ligne:
 
-- a. aux données qu’elles ont elles-mêmes saisies dans le système; et
+- a. aux données qu’elles ont elles-mêmes saisies dans le système, et
 - b. aux données nécessaires à l’accomplissement de leurs tâches.
 
 <sup>3</sup>
@@ -175,7 +175,7 @@ Les personnes chargées des questions de protection des animaux dans les institu
 Les collaborateurs des autorités cantonales ont accès en ligne:
 
 - a. aux données qu’ils ont eux-mêmes saisies dans le système informatique;
-- b. aux données élaborées par leur unité administrative dans le cadre de l’exécution; et
+- b. aux données élaborées par leur unité administrative dans le cadre de l’exécution, et
 - c.
   aux données provenant d’une autre unité administrative que la leur:
   - 1. concernant des personnes, des instituts, des laboratoires ou des animaleries, ou
@@ -195,7 +195,7 @@ Les membres de la commission cantonale de l’expérimentation animale ont accè
 
 Les collaborateurs du service technique ont accès en ligne:
 
-- a. aux données qu’ils ont eux-mêmes saisies dans le système; et
+- a. aux données qu’ils ont eux-mêmes saisies dans le système, et
 - b. aux données tirées des décisions des autorités cantonales relatives aux expériences sur animaux et des décisions relatives aux animaleries.
 
 <sup>6</sup> Les administrateurs du système à l’OSAV ont accès en ligne à toutes les données nécessaires à l’accomplissement de leurs tâches, notamment aux données dont ils ont besoin pour fournir une assistance aux utilisateurs.
@@ -220,7 +220,7 @@ L’information du public en matière d’expérimentation animale visée à l�
 
 ###### Art. 17[^10] Protection des données
 
-L’OSAV et les autorités cantonales veillent au respect des dispositions sur la protection des données. A cette fin, l’OSAV édicte un règlement régissant le traitement des données qui définit les mesures organisationnelles et techniques nécessaires.
+L’OSAV et les autorités cantonales veillent au respect des dispositions sur la protection des données. À cette fin, l’OSAV édicte un règlement régissant le traitement des données qui définit les mesures organisationnelles et techniques nécessaires.
 
 ###### Art. 18 Droits des personnes concernées
 
@@ -236,7 +236,7 @@ L’institut, le laboratoire, l’animalerie ou l’autorité qui a saisi les do
 
 ###### Art. 20 Sécurité informatique
 
-<sup>1</sup> Les mesures garantissant la sécurité informatique sont régies par l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^12].
+<sup>1</sup> Les mesures pour garantir la sécurité informatique sont régies par l’ordonnance du 27 mai 2020 sur les cyberrisques[^12].[^13]
 
 <sup>2</sup> L’OSAV veille à ce que les dispositions régissant la sécurité informatique soient intégrées dans les conventions d’utilisation conclues avec les cantons, les instituts, les laboratoires et les animaleries et dans les conventions passées avec des fournisseurs de prestations.
 
@@ -244,13 +244,13 @@ L’institut, le laboratoire, l’animalerie ou l’autorité qui a saisi les do
 
 ###### Art. 21 Archivage et effacement des données
 
-<sup>1</sup> L’archivage des données est régi par les prescriptions de la loi fédérale du 26 juin 1998 sur l’archivage[^13].
+<sup>1</sup> L’archivage des données est régi par les prescriptions de la loi fédérale du 26 juin 1998 sur l’archivage[^14].
 
 <sup>2</sup> Les données sont effacées au plus tard 30 ans après leur saisie.
 
-# Section 7 Emoluments et frais
+# Section 7 Émoluments et frais
 
-###### Art. 22 Emoluments
+###### Art. 22 Émoluments
 
 Les émoluments pour l’utilisation du système informatique sont fixés à l’art. 24*b* de l’ordonnance du 30 octobre 1985 sur les émoluments de l’OSAV.
 
@@ -262,7 +262,7 @@ Les frais liés à des fonctionnalités spéciales du système informatique spé
 
 ###### Art. 24 Exécution
 
-Le Département fédéral de l’intérieur[^14] peut édicter des dispositions d’exécution.
+Le Département fédéral de l’intérieur[^15] peut édicter des dispositions d’exécution.
 
 ###### Art. 25 Modification du droit en vigueur
 
@@ -277,7 +277,7 @@ La modification du droit en vigueur est réglée à l’annexe 2.
 Les dispositions suivantes entrent en vigueur le 1<sup>er</sup> janvier 2012:
 
 - a. l’art. 22;
-- b. l’art. 24*b* de l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office vétérinaire fédéral**[^15]** dans la version figurant à l’annexe 2, ch. 2 de la présente ordonnance.
+- b. l’art. 24*b* de l’ordonnance du 30 octobre 1985 concernant les émoluments perçus par l’Office vétérinaire fédéral**[^16]** dans la version figurant à l’annexe 2, ch. 2 de la présente ordonnance.
 
 Annexe 1
 
@@ -364,52 +364,52 @@ Si, durant une étape du traitement des données, plusieurs personnes ont un dro
 | Objet | Provenance des données | Responsable de l’animalerie | Directeur du domaine d’expérimentation animale | Directeur de l’expérience | Expérimentateur | Personne chargée des aspects de la protection des animaux auprès d’un service central | Personne chargée des aspects de la protection des animaux au niveau local | Collaborateurs cantonaux | Membre de la commission de l’expérimentation animale | Collaborateurs de l’OSAV | Administrateur du système |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 5.1 Informations sur l’institut, le laboratoire ou l’animalerie (art. 10, al. 1, let. a) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.1.1 Nom, adresse, langue, téléphone, fax, courriel, n<sup>o</sup> REE conformément à l’art. 3, al. 2, let. c, de l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^16] | INST, A, VC | W | W | R | R | R | R | W | R | W | W |
+| 5.1.1 Nom, adresse, langue, téléphone, fax, courriel, n<sup>o</sup> REE conformément à l’art. 3, al. 2, let. c, de l’ordonnance du 30 juin 1993 sur le Registre des entreprises et des établissements[^17] | INST, A, VC | W | W | R | R | R | R | W | R | W | W |
 | 5.2 Informations sur les personnes (art. 10, al. 1, let. a) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.2.1 Nom, prénom, numéro du bureau, téléphone, fax, portable, courriel | INST, A, VC | W | W | R[^17] | R | R | W | W | R | W | W |
+| 5.2.1 Nom, prénom, numéro du bureau, téléphone, fax, portable, courriel | INST, A, VC | W | W | R[^18] | R | R | W | W | R | W | W |
 | 5.2.2 Rattachement à l’institut, au laboratoire ou à l’animalerie et rôle subordonné de collaborateurs dans le propre domaine | INST, A, VC | W | W | R | R | R | W | W | R | W | W |
 | 5.3 Données relatives aux autorisations de pratiquer des expériences sur animaux (art. 10, al. 1, let. b et 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.3.1 Etablissement de la demande d’autorisation (formulaire A et annexes) par l’institut ou le laboratoire | INST | – | W | W | W | R[^18] | W | – | – | – | – |
-| 5.3.2 Transmission de la demande d’autorisation à l’autorité cantonale | INST | – | W | – | – |  | W[^19] | – | – | – | – |
-| 5.3.3 Réception de la demande d’autorisation (formulaire A et annexes) par l’autorité cantonale | VC | – | R | R | R | R | R | W[^20] |  | – | – |
+| 5.3.1 Établissement de la demande d’autorisation (formulaire A et annexes) par l’institut ou le laboratoire | INST | – | W | W | W | R[^19] | W | – | – | – | – |
+| 5.3.2 Transmission de la demande d’autorisation à l’autorité cantonale | INST | – | W | – | – |  | W[^20] | – | – | – | – |
+| 5.3.3 Réception de la demande d’autorisation (formulaire A et annexes) par l’autorité cantonale | VC | – | R | R | R | R | R | W[^21] |  | – | – |
 | 5.3.4 Notes de travail du CC | VC | – | – | – | – | – | – | W | – | – | – |
-| 5.3.5 Questions relatives au formulaire A posées par l’autorité cantonale ou par la commission cantonale de l’expérimentation animale (ci-après commission) | VC, COM | – | – | – | – | – | – | W | W[^21] | – | – |
+| 5.3.5 Questions relatives au formulaire A posées par l’autorité cantonale ou par la commission cantonale de l’expérimentation animale (ci-après commission) | VC, COM | – | – | – | – | – | – | W | W[^22] | – | – |
 | 5.3.6 Réponses aux questions relatives au formulaire A données par l’institut ou par le laboratoire | INST | – | W | W | W | R | W | R | R | – | – |
 | 5.3.7 Demande adressée à la commission d’examiner la demande d’autorisation (y compris les annexes) | VC | – | – | – | – | – | – | W | R | – | – |
 | 5.3.8 Notes de travail du MCOM | COM | – | – | – | – | – | – | – | W | – | – |
 | 5.3.9 Préavis de décision (y compris les annexes) soumis par la commission à l’autorité cantonale | COM | – | – | – | – | – | – | R | W | – | – |
-| 5.3.10 Etablissement par l’autorité cantonale de la décision relative à l’expérience (formulaire B et annexes) | VC | – | – | – | – | – | – | W | – | – | – |
-| 5.3.11 Notification de la décision relative à l’expérience (formulaire B, annexes et préavis de la commission) | VC | R | R | R | R | R | R | W[^22] | R[^23] | R | – |
+| 5.3.10 Établissement par l’autorité cantonale de la décision relative à l’expérience (formulaire B et annexes) | VC | – | – | – | – | – | – | W | – | – | – |
+| 5.3.11 Notification de la décision relative à l’expérience (formulaire B, annexes et préavis de la commission) | VC | R | R | R | R | R | R | W[^23] | R[^24] | R | – |
 | 5.3.12 Notes de travail du C-OSAV | OSAV | – | – | – | – | – | – | – | – | W | – |
 | 5.4 Données relatives aux autorisations d’exploiter une animalerie (A) et autorisations simplifiées de produire des animaux génétiquement modifiés avec des méthodes reconnues (art. 10, al. 1, let. b, et 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.4.1 Etablissement de la demande d’autorisation (y compris les annexes) par l’animalerie | A | W | – | – | – | R | W | – | – | – | – |
-| 5.4.2 Transmission de la demande d’autorisation à l’autorité cantonale | A | W | – | – | – | – | W[^24] | – | – | – | – |
+| 5.4.1 Établissement de la demande d’autorisation (y compris les annexes) par l’animalerie | A | W | – | – | – | R | W | – | – | – | – |
+| 5.4.2 Transmission de la demande d’autorisation à l’autorité cantonale | A | W | – | – | – | – | W[^25] | – | – | – | – |
 | 5.4.3 Réception de la demande (y compris les annexes) par l’autorité cantonale | A | R | – | – | – | R | R | R | R | – | – |
 | 5.4.4 Notes de travail du CC | VC | – | – | – | – | – | – | W | – | – | – |
-| 5.4.5 Etablissement du projet de décision (y compris les annexes) par l’autorité cantonale à l’attention de l’animalerie | VC | – | – | – | – | – | – | W | – | – | – |
-| 5.4.6 Notification de la décision (y compris les annexes) à l’animalerie | VC | R | – | – | – | R | R | W[^25] | R[^26] | R | – |
+| 5.4.5 Établissement du projet de décision (y compris les annexes) par l’autorité cantonale à l’attention de l’animalerie | VC | – | – | – | – | – | – | W | – | – | – |
+| 5.4.6 Notification de la décision (y compris les annexes) à l’animalerie | VC | R | – | – | – | R | R | W[^26] | R[^27] | R | – |
 | 5.4.7 Notes de travail du C-OSAV | OSAV | – | – | – | – | – | – | – | – | W | – |
 | 5.5 Données relatives à la décision d’admissibilité des lignées ou souches présentant un phénotype invalidant (art. 10, al. 1, let. b, et 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.5.1 Etablissement d’une notification des lignées et des souches présentant un phénotype invalidant (y compris les annexes) par l’institut ou par le laboratoire | A, INST | W | W | W | W | – | W | – | – | – | – |
-| 5.5.2 Transmission de la notification des lignées et des souches présentant un phénotype invalidant à l’autorité cantonale | A | W | – | W | – | – | W[^27] | – | – | – | – |
+| 5.5.1 Établissement d’une notification des lignées et des souches présentant un phénotype invalidant (y compris les annexes) par l’institut ou par le laboratoire | A, INST | W | W | W | W | – | W | – | – | – | – |
+| 5.5.2 Transmission de la notification des lignées et des souches présentant un phénotype invalidant à l’autorité cantonale | A | W | – | W | – | – | W[^28] | – | – | – | – |
 | 5.5.3 Réception de la notification par l’autorité cantonale | A | R | R | R | R | R | R | R | – | – | – |
 | 5.5.4 Notes de travail du CC | VC | – | – | – | – | – | – | W | – | – | – |
-| 5.5.5 Questions relatives à la notification posées par l’autorité cantonale ou la commission | VC, COM | – | – | – | – | – | – | W | W[^28] | – | – |
+| 5.5.5 Questions relatives à la notification posées par l’autorité cantonale ou la commission | VC, COM | – | – | – | – | – | – | W | W[^29] | – | – |
 | 5.5.6 Transmission des questions pour réponse à l’institut, au laboratoire ou à l’animalerie | A, INST | W | W | W | W | R | W | R | R | – | – |
 | 5.5.7 Demande adressée à la commission d’examiner la demande d’autorisation (y compris les annexes) | VC | – | – | – | – | – | – | W | R | – | – |
 | 5.5.8 Préavis de décision (y compris les annexes) soumis par la commission à l’autorité cantonale | COM | – | – | – | – | – | – | R | W | – | – |
-| 5.5.9 Etablissement de la décision (y compris les annexes) relative aux lignées et aux souches présentant un phénotype invalidant par l’autorité cantonale | VC | – | – | – | – | – | – | W | – | – | – |
-| 5.5.10 Notification de la décision relative aux lignées et aux souches présentant un phénotype invalidant (y compris les annexes et le préavis de la commission) | VC | R | R | R | R | R | R | W[^29] | R[^30] | R | – |
+| 5.5.9 Établissement de la décision (y compris les annexes) relative aux lignées et aux souches présentant un phénotype invalidant par l’autorité cantonale | VC | – | – | – | – | – | – | W | – | – | – |
+| 5.5.10 Notification de la décision relative aux lignées et aux souches présentant un phénotype invalidant (y compris les annexes et le préavis de la commission) | VC | R | R | R | R | R | R | W[^30] | R[^31] | R | – |
 | 5.5.11 Notes de travail du C-OSAV | OSAV | – | – | – | – | – | – | – | – | W | – |
 | 5.6 Données concernant la surveillance des expériences sur des animaux et des animaleries (art. 10, al. 1, let. b, et 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.6.1 Planification de l’inspection (date, inspecteurs, établissements, etc.) | VC | – | – | – | – | – | – | W | R[^31] | – | – |
+| 5.6.1 Planification de l’inspection (date, inspecteurs, établissements, etc.) | VC | – | – | – | – | – | – | W | R[^32] | – | – |
 | 5.6.2 Rapport d’inspection avec mention des manquements constatés (y compris les annexes) | VC, COM | R | R | R | R | R | – | W | W | – | – |
 | 5.6.3 Notes de travail du CC | VC | – | – | – | – | – | – | W | – | – | – |
 | 5.6.4 Décision | VC | R | R | R | R | R | R | W | R | R | – |
 | 5.6.5 Informations sur les formations de base, les formations qualifiantes et les formations continues suivies (y compris les annexes) | INST, A, VC | W | W | W | W | R | W | W | R | W | R |
 | 5.6.6 Examen et acceptation des pièces justificatives des formations suivies | VC | R | R | R | R | R | R | W | R | R | – |
 | 5.7 Données tirées des rapports sur les expériences sur animaux (art. 10, al. 1, let. b, et 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.7.1 Etablissement d’un rapport (formulaire C et annexes) par l’institut ou par le laboratoire | INST | – | W | W | W | R | W | – | – | – | – |
+| 5.7.1 Établissement d’un rapport (formulaire C et annexes) par l’institut ou par le laboratoire | INST | – | W | W | W | R | W | – | – | – | – |
 | 5.7.2 Transmission du rapport à l’autorité cantonale | INST | – | W | – | – | – | W | – | – | – | – |
 | 5.7.3 Réception du rapport par l’autorité cantonale (formulaire C et annexes) | INST | – | R | R | R | R | R | R | R | – | – |
 | 5.7.4 Notes de travail du CC | VC | – | – | – | – | – | – | W | – | – | – |
@@ -420,7 +420,7 @@ Si, durant une étape du traitement des données, plusieurs personnes ont un dro
 | 5.7.9 Notes de travail du C-OSAV | OSAV | – | – | – | – | – | – | – | – | W | – |
 | 5.7.10 Rectification de la statistique par le C-OSAV | OSAV | R | R | R | R | R | R | R | R | W | – |
 | 5.8 Données tirées des rapports sur les animaleries (art. 10, al. 1, let. b, et 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.8.1 Etablissement du rapport (y compris les annexes) par l’animalerie | A | W | W | W | – | R | W | – | – | – | – |
+| 5.8.1 Établissement du rapport (y compris les annexes) par l’animalerie | A | W | W | W | – | R | W | – | – | – | – |
 | 5.8.2 Transmission du rapport à l’autorité cantonale | A | W | – | – | – | – | W | – | – | – | – |
 | 5.8.3 Réception du rapport par l’autorité cantonale (y compris les annexes) | A | R | R | R | – | R | R | R | R | – | – |
 | 5.8.4 Questions posées par l’autorité cantonale | VC | – | – | – | – | – | – | W | – | – | – |
@@ -429,7 +429,7 @@ Si, durant une étape du traitement des données, plusieurs personnes ont un dro
 | 5.8.7 Validation du rapport par l’autorité cantonale, après une éventuelle rectification | VC | R | R | R | R | R | R | W | R | R | – |
 | 5.8.8 Rectification de la statistique par le C-OSAV | OSAV | R | R | R | R | R | R | R | R | W | – |
 | 5.9 Fiche technique relative aux lignées génétiquement modifiées et aux souches présentant un phénotype invalidant (art. 10, al. 1, let. b) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.9.1 Etablissement de la fiche technique | A, INST | W | W | W | – | R | W | – | – | – | – |
+| 5.9.1 Établissement de la fiche technique | A, INST | W | W | W | – | R | W | – | – | – | – |
 | 5.9.2 Transmission d’une copie de la fiche technique avec la demande, le rapport ou la notification | A | W | W | R | R | R | W | R | R | R | – |
 | 5.10 Divers (art. 10, al. 1, let. c et d) |  |  |  |  |  |  |  |  |  |  |  |
 | 5.10.1 Compilations de données statistiques, interrogations préparées | OSAV, SYSTÈME | – | – | – | – | – | – | R | – | R | W |
@@ -451,7 +451,7 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-...[^32]
+...[^33]
 
 [^1]: RS 455
 [^2]: RS 455.1
@@ -464,24 +464,25 @@ Annexe 2
 [^9]: Nouvelle teneur selon le ch. I de l’O du 23 oct. 2013, en vigueur depuis le 1er mai 2014 (RO 2013 3789).
 [^10]: Erratum du 15 fév. 2011 (RO 2011 635)
 [^11]: RS 235.1
-[^12]: [RO 2003 3687, 2007 3401 art. 22 al. 2, 2010 635 annexe ch. 2, 2011 4491. RO 2011 6093 art. 29 al. 1]. Voir actuellement l’O du 9 déc. 2011 sur l’informatique dans l’administration fédérale (RS 172.010.58).
-[^13]: RS 152.1
-[^14]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-[^15]: RS 916.472
-[^16]: RS 431.903
-[^17]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable».
-[^18]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau central vérifie et commente obligatoirement ou facultativement les demandes d’autorisation de pratiquer des expériences sur des animaux.
-[^19]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau local peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
-[^20]: Le canton n’a un droit de modification et ne peut apporter des corrections, si nécessaire, que dans certains champs: type de demande, code de provenance des animaux, données statistiques (but de l’expérience, relation avec des maladies, relation avec des dispositions légales).
-[^21]: Dans certains cantons, les membres de la commission cantonale de l’expérimentation animale peuvent poser de leur propre chef des questions aux instituts ou aux laboratoires.
-[^22]: Tous les cantons ont un droit de lecture.
-[^23]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^24]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau local peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
-[^25]: Tous les cantons ont un droit de lecture.
-[^26]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^27]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau local peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
-[^28]: Dans certains cantons, les membres de la commission cantonale de l’expérimentation animale peuvent poser de leur propre chef des questions aux instituts ou aux laboratoires.
-[^29]: Tous les cantons ont un droit de lecture.
-[^30]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
-[^31]: Dans certains cantons, les membres de la commission cantonale de l’expérimentation animale ont le droit de lire les données issues de l’inspection.
-[^32]: Les mod. peuvent être consultées au RO 2010 3953.
+[^12]: RS 120.73
+[^13]: Nouvelle teneur selon l’annexe ch. 28 de l’O du 24 fév. 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 132).
+[^14]: RS 152.1
+[^15]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^16]: RS 916.472
+[^17]: RS 431.903
+[^18]: Droit de lecture des propres données, droit de modification des champs «numéro du bureau», «téléphone», «fax» et «portable».
+[^19]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau central vérifie et commente obligatoirement ou facultativement les demandes d’autorisation de pratiquer des expériences sur des animaux.
+[^20]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau local peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
+[^21]: Le canton n’a un droit de modification et ne peut apporter des corrections, si nécessaire, que dans certains champs: type de demande, code de provenance des animaux, données statistiques (but de l’expérience, relation avec des maladies, relation avec des dispositions légales).
+[^22]: Dans certains cantons, les membres de la commission cantonale de l’expérimentation animale peuvent poser de leur propre chef des questions aux instituts ou aux laboratoires.
+[^23]: Tous les cantons ont un droit de lecture.
+[^24]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^25]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau local peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
+[^26]: Tous les cantons ont un droit de lecture.
+[^27]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^28]: Dans certains instituts ou laboratoires, la personne chargée des aspects de la protection des animaux au niveau local peut aussi transmettre la demande d’autorisation à l’autorité cantonale.
+[^29]: Dans certains cantons, les membres de la commission cantonale de l’expérimentation animale peuvent poser de leur propre chef des questions aux instituts ou aux laboratoires.
+[^30]: Tous les cantons ont un droit de lecture.
+[^31]: Toutes les commissions cantonales de l’expérimentation animale ont un droit de lecture.
+[^32]: Dans certains cantons, les membres de la commission cantonale de l’expérimentation animale ont le droit de lire les données issues de l’inspection.
+[^33]: Les mod. peuvent être consultées au RO 2010 3953.
