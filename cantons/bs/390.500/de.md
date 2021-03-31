@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.500"
 title: "Verordnung über Gebühren im Bestattungswesen"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193595/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/240550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3084"
 format: "pdf"
 ---
@@ -14,99 +14,32 @@ Gebühren im Bestattungswesen: Verordnung
 390.500
 
 Verordnung über Gebühren im Bestattungswesen
-Vom 14. Dezember 2004 (Stand 1. Januar 2021)
+Vom 14. Dezember 2004 (Stand 1. April 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz betreffend die Bestattungen vom 9. Juli 1931 1) und auf das Gesetz über die
 Verwaltungsgebühren vom 9. März 1972 2),
 beschliesst:
 
 1. Geltungsbereich
-§ 1 3)
-Diese Verordnung regelt die Gebühren des Zivilstandsamtes, der Gesundheitsdienste 4) und der Stadtgärtnerei für den Vollzug der Gesetzgebung über die Bestattungen.
+§ 1*
+Diese Verordnung regelt die Gebühren des Zivilstandsamtes, der Gesundheitsdienste 3) und der Stadtgärtnerei für den Vollzug der Gesetzgebung über die Bestattungen.
 1
 
-1a. Unentgeltliche Bestattung 5)
-§ 1a 6)
+1a. Unentgeltliche Bestattung *
+§ 1a *
 
-Grundsatz
+…
 
-Im Rahmen des Anspruchs auf eine unentgeltliche Bestattung erfolgen grundsätzlich folgende Leistungen gebührenfrei:
-a)
-Die Lieferung eines einfachen Sarges inkl. Einsargung und eines einfachen Leichenhemds,
-b)
-die Überführung der verstorbenen Person auf einen Friedhof im Kanton Basel-Stadt,
-c)
-die Aufbahrung der verstorbenen Person in einem Aufbahrungsraum,
-d)
-die Zurverfügungstellung der Räume und Einrichtungen sowie einer Kapelle für die Abdankungsfeier mit Orgelbegleitung von 45 Min. inkl. Orgelspiel auf dem Friedhof am
-Hörnli oder dem Wolfgottesacker,
-e)
-die Benützung eines Erd-, Urnenreihengrabes oder eines Urnenplatzes im anonymen
-Gemeinschaftsgrab für die Dauer der gesetzlichen Ruhefrist von 20 Jahren,
-f)
-bei Erdbestattungen die Überführung der verstorbenen Person vom Friedhofgebäude bis
-zum Grabe und deren Beisetzung,
-g)
-bei Kremation die Einäscherung der verstorbenen Person und die Lieferung und Beisetzung der Urne im Grabe,
-h)
-Zurverfügungstellung eines Sargtuches.
-1
+§ 1b *
 
-Für sämtliche weiteren Leistungen, die nicht unter vom Anspruch auf unentgeltliche Bestattung abgedeckt sind, werden die ordentlichen Gebühren gemäss dieser Verordnung erhoben.
-2
+…
 
-§ 1b 7)
+§ 1c *
 
-Umfang des Anspruchs bei einer Beisetzung ausserhalb des Kantons
+…
 
-Wird die verstorbene Person nicht im Kanton Basel-Stadt beigesetzt, besteht lediglich ein Anspruch
-auf unentgeltliche Lieferung des einfachen Sarges inkl. Einsargung und eines einfachen Leichenhemds.
-1
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-
-SG 390.100.
-SG 153.800.
-§ 1 in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 1: Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
-Titel 1a eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 1a eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 1b eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-
-1
-
-Gebühren im Bestattungswesen: Verordnung
-
-390.500
-
-Wird ein privater Sarg gekauft, gehen dessen Kosten vollumfänglich zu Lasten der Hinterlassenschaft
-oder der Angehörigen.
-3
-Soll die verstorbene Person im Kanton Basel-Stadt kremiert, die Urne aber ausgeführt werden, so erfolgen alle Leistungen bis zur Übergabe der plombierten Urne im Krematorium unentgeltlich.
-2
-
-§ 1c 8)
-
-Umfang des Anspruchs bei Sterbeort ausserhalb des Kantons
-
-Ist die Person ausserhalb des Kantons Basel-Stadt verstorben, wird auf ein an die Stadtgärtnerei zu
-richtendes Gesuch hin ein Beitrag an einen einfachen Sarg ausgerichtet, der in der Höhe dem Preis des
-einfachen Basler Sarges entspricht. Die Kosten der Einsargung, des Leichenhemds und der Überfüh rung vom Sterbeort bis auf einen basel-städtischen Friedhof gehen zu Lasten der Hinterlassenschaft
-oder Angehörigen.
-2
-Wurde die verstorbene Person ausserhalb des Kantons Basel-Stadt kremiert und soll die Asche im
-Kanton beigesetzt werden, so erfolgt die Beisetzung der Urne kostenlos. Die Kosten aller Massnahmen bis zur Übergabe der plombierten Urne auf den basel-städtischen Friedhof gehen zu Lasten der
-Hinterlassenschaft oder der Angehörigen.
-1
-
-1b. Ein- und Ausfuhr von Leichen und Urnen 9)
-§ 1d 10)
+1b. Ein- und Ausfuhr von Leichen und Urnen *
+§ 1d *
 
 Gebühren für eingeführte Leichen und Urnen
 
@@ -123,57 +56,51 @@ Krematorium, wenn die Urne unmittelbar nachher auswärts beigesetzt wird.
 Für die Beisetzung eingeführter Urnen von Personen, denen kein Anspruch auf unentgeltliche Bestattung zusteht, ist eine Beisetzungsgebühr zu entrichten.
 2
 
-1c. Ausgrabungen und Verlegungen 11)
-§ 1e 12)
+1c. Ausgrabungen und Verlegungen *
+§ 1e *
 
 Gebühren und Kosten bei Ausgrabungen und Verlegungen
 
 Für die Vornahme der Ausgrabung und Verlegung von Urnen oder Gebeinen werden Gebühren erhoben.
 2
 Sollen ausgegrabene Gebeine nachträglich kremiert werden, so ist eine weitere Gebühr zu entrichten.
-3
-Die Kosten eines neuen Sarges und des Transportes der Gebeine oder Urne nach dem neuen Beisetzungsort sind in der Verlegungsgebühr nicht enthalten und gehen zu Lasten der Gesuchstellerin bzw.
-des Gesuchstellers.
 1
 
-2. Bemessungsregeln
-§ 2
+1)
+2)
+3)
 
-Im Allgemeinen 13)
+SG 390.100.
+SG 153.800.
+§ 1: Umbenennung «Gesundheitsdienste» in «Medizinische Dienste» gemäss RRB vom 22. 12. 2015.
 
-Die Höhe der Gebühren richtet sich in der Regel nach dem Gebührentarif im Anhang zu dieser Verordnung.
-2
-Für besonders umfangreiche und zeitraubende Tätigkeiten können Zuschläge zu den ordentlichen Gebühren nach der Gesetzgebung über die Verwaltungsgebühren erhoben werden.
 1
-
-8)
-9)
-10)
-11)
-12)
-13)
-
-§ 1c eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-Titel 1b eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 1d eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-Titel 1c eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 1e eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 2 Titel in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-
-2
 
 Gebühren im Bestattungswesen: Verordnung
 
 390.500
 
+Die Kosten eines neuen Sarges und des Transportes der Gebeine oder Urne nach dem neuen Beisetzungsort sind in der Verlegungsgebühr nicht enthalten und gehen zu Lasten der Gesuchstellerin bzw.
+des Gesuchstellers.
+3
+
+2. Bemessungsregeln
+§ 2
+
+Im Allgemeinen *
+
+Die Höhe der Gebühren richtet sich in der Regel nach dem Gebührentarif im Anhang zu dieser Verordnung.
+2
+Für besonders umfangreiche und zeitraubende Tätigkeiten können Zuschläge zu den ordentlichen Gebühren nach der Gesetzgebung über die Verwaltungsgebühren erhoben werden.
+3
 Für Arbeiten zwischen 20 Uhr und 6 Uhr sowie an Samstagen, Sonn- und Feiertagen wird ein Zuschlag von 50% erhoben.
 4
 Wird eine Bewilligung verweigert, können die Gebühren ermässigt werden, wenn der Aufwand we sentlich unter dem Durchschnitt liegt.
-3
+1
 
 § 3
 
-Gebühren für Leistungen Dritter 14)
+Gebühren für Leistungen Dritter *
 
 Wenn der Gebührentarif nichts anderes vorsieht, setzen sich die Gebühren für Leistungen bei Bestattungen, die von Dritten erbracht werden, zusammen aus:
 a)
@@ -185,11 +112,11 @@ der Differenz zum nächsten vollen Franken.
 1
 
 Die Gebühren werden für jede zu entschädigende Leistung einzeln berechnet.
-Die Stadtgärtnerei erstellt eine Liste der Gebühren für Leistungen Dritter. Die Liste kann bei der Verwaltung des Friedhofs am Hörnli eingesehen oder unentgeltlich bezogen werden. 15)
+Die Stadtgärtnerei erstellt eine Liste der Gebühren für Leistungen Dritter. Die Liste kann bei der Verwaltung des Friedhofs am Hörnli eingesehen oder unentgeltlich bezogen werden. *
 2
 3
 
-§ 3a 16)
+§ 3a *
 
 Gebühren für zusätzliche Leistungen
 
@@ -209,12 +136,20 @@ Die Gebühren werden von der zuständigen Amtsleitung oder den von ihnen ermäch
 Gegen Gebührenverfügungen nachgeordneter Verwaltungseinheiten kann bei der zuständigen Amtsleitung Einsprache erhoben werden.
 1
 
-5. Fälligkeit, Verzugszins, Mahngebühren 17)
+5. Fälligkeit, Verzugszins, Mahngebühren *
 § 6
+1
+2
+
 Die Zahlungsfrist für die Gebühren beträgt 30 Tage.
 Nach Ablauf der Zahlungsfrist kann ein Verzugszins von fünf Prozent erhoben werden.
-3
-Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen: 18)
+2
+
+Gebühren im Bestattungswesen: Verordnung
+
+390.500
+
+Für nicht rechtzeitig bezahlte Gebühren können Mahngebühren und Umtriebsgebühren für Inkassomassnahmen erhoben werden. Diese betragen: *
 a)
 erste Mahnung
 gratis
@@ -224,39 +159,413 @@ je CHF 40
 c)
 Umtriebsgebühr für Inkassomassnahmen
 CHF 50
-1
-2
-
-Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren. 19)
-4
-
-14)
-15)
-16)
-17)
-18)
-19)
-
-§ 3 Titel in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 3 Abs. 3 in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-§ 3a eingefügt durch § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013, SG 390.110).
-5. Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 6 Abs. 3 in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 6 Abs. 4 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-
 3
 
-Gebühren im Bestattungswesen: Verordnung
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren. *
+4
 
-390.500
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 4) Die Gebührenordnung zur Verordnung über das Bestattungs- und Friedhofwesen (Friedhofordnung) vom 8. September 1987 ist aufgehoben.
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 20) Die Gebührenordnung zur Verordnung über das Bestattungs- und Friedhofwesen (Friedhofordnung) vom 8. September 1987 ist aufgehoben.
-
-20)
+4)
 
 Wirksam seit 19. 12. 2004.
 
+3
+
+390.500
+
+Gebühren im Bestattungswesen: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+14.12.2004
+
+19.12.2004
+
+Erlass
+
+Erstfassung
+
+KB 18.12.2004
+
+05.12.2006
+
+14.12.2006
+
+Titel 5.
+
+geändert
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 6 Abs. 3
+
+geändert
+
+-
+
+05.12.2006
+
+14.12.2006
+
+§ 6 Abs. 4
+
+eingefügt
+
+-
+
+18.06.2013
+
+01.07.2013
+
+§1
+
+totalrevidiert
+
+-
+
+18.06.2013
+
+01.07.2013
+
+Titel 1a.
+
+eingefügt
+
+-
+
+18.06.2013
+
+01.07.2013
+
+Titel 1b.
+
+eingefügt
+
+-
+
+18.06.2013
+
+01.07.2013
+
+§ 1d
+
+eingefügt
+
+-
+
+18.06.2013
+
+01.07.2013
+
+Titel 1c.
+
+eingefügt
+
+-
+
+18.06.2013
+
+01.07.2013
+
+§ 1e
+
+eingefügt
+
+-
+
+18.06.2013
+
+01.07.2013
+
+§2
+
+Titel geändert
+
+-
+
+18.06.2013
+
+01.07.2013
+
+§3
+
+Titel geändert
+
+-
+
+18.06.2013
+
+01.07.2013
+
+§ 3 Abs. 3
+
+geändert
+
+-
+
+18.06.2013
+
+01.07.2013
+
+§ 3a
+
+eingefügt
+
+-
+
+02.03.2021
+
+01.04.2021
+
+§ 1a
+
+aufgehoben
+
+KB 06.03.2021
+
+02.03.2021
+
+01.04.2021
+
+§ 1b
+
+aufgehoben
+
+KB 06.03.2021
+
+02.03.2021
+
+01.04.2021
+
+§ 1c
+
+aufgehoben
+
+KB 06.03.2021
+
+02.03.2021
+
+01.04.2021
+
+Anhang 390.500 Anhang
+
+Inhalt geändert
+
+KB 06.03.2021
+
 4
+
+390.500
+
+Gebühren im Bestattungswesen: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+14.12.2004
+
+19.12.2004
+
+Erstfassung
+
+KB 18.12.2004
+
+§1
+
+18.06.2013
+
+01.07.2013
+
+totalrevidiert
+
+-
+
+Titel 1a.
+
+18.06.2013
+
+01.07.2013
+
+eingefügt
+
+-
+
+§ 1a
+
+02.03.2021
+
+01.04.2021
+
+aufgehoben
+
+KB 06.03.2021
+
+§ 1b
+
+02.03.2021
+
+01.04.2021
+
+aufgehoben
+
+KB 06.03.2021
+
+§ 1c
+
+02.03.2021
+
+01.04.2021
+
+aufgehoben
+
+KB 06.03.2021
+
+Titel 1b.
+
+18.06.2013
+
+01.07.2013
+
+eingefügt
+
+-
+
+§ 1d
+
+18.06.2013
+
+01.07.2013
+
+eingefügt
+
+-
+
+Titel 1c.
+
+18.06.2013
+
+01.07.2013
+
+eingefügt
+
+-
+
+§ 1e
+
+18.06.2013
+
+01.07.2013
+
+eingefügt
+
+-
+
+§2
+
+18.06.2013
+
+01.07.2013
+
+Titel geändert
+
+-
+
+§3
+
+18.06.2013
+
+01.07.2013
+
+Titel geändert
+
+-
+
+§ 3 Abs. 3
+
+18.06.2013
+
+01.07.2013
+
+geändert
+
+-
+
+§ 3a
+
+18.06.2013
+
+01.07.2013
+
+eingefügt
+
+-
+
+Titel 5.
+
+05.12.2006
+
+14.12.2006
+
+geändert
+
+-
+
+§ 6 Abs. 3
+
+05.12.2006
+
+14.12.2006
+
+geändert
+
+-
+
+§ 6 Abs. 4
+
+05.12.2006
+
+14.12.2006
+
+eingefügt
+
+-
+
+Anhang 390.500 Anhang
+
+02.03.2021
+
+01.04.2021
+
+Inhalt geändert
+
+KB 06.03.2021
+
+5
 
 Gebühren im Bestattungswesen: Verordnung
 
@@ -298,38 +607,12 @@ CHF
 
 e)
 
-Grabmalbewilligung inkl. Standfestigkeitsprüfung und vorgezogene
+Grabmahlbewilligung inkl. Standfestigkeitsprüfung und vorgezogene
 Grabmalentsorgungsgebühr pro 20 Nutzungsjahre
 
 CHF
 
 115
-
-Bewilligung zum gewerbsmässigen Stellen und Unterhalten von Grabmälern auf den Basler Friedhöfen
-
-CHF
-
-35
-
-Bewilligung zur Beisetzung einer Leiche oder einer Urne in bestehendes
-Familiengrab nach Ablauf der gesetzlichen Ruhefrist über die Zahl der
-zulässigen Leichen hinaus
-
-CHF
-
-35
-
-h)
-
-Übertragung eines Familiengrabes auf andere Verfügungsberechtigte
-
-CHF
-
-115
-
-i)
-
-Bewilligung zur Beisetzung einer Urne ausserhalb der Basler Friedhöfe
 
 CHF
 
@@ -405,7 +688,20 @@ CHF
 33
 
 f)
+
+(aufgehoben)
+
 g)
+
+(aufgehoben)
+
+h)
+
+Übertragung eines Familiengrabes auf andere Verfügungsberechtigte
+
+i)
+
+(aufgehoben)
 
 B. Dienstleistungen
 1. Vorbereitungshandlungen
@@ -434,14 +730,6 @@ CHF
 
 35
 
-Anhang in der Fassung von § 82 der Friedhofordnung vom 18. 6. 2013 (wirksam seit 1. 7. 2013) und geändert durch RRB vom 29. 11. 2016 (wirksam seit 18. 12. 2016; Rektifikation vom 17. 12. 2016). Ziffer 4 geändert durch RRB vom 10. 11. 2020 (in Kraft seit 1. 1. 2021).
-
-1
-
-Gebühren im Bestattungswesen: Verordnung
-
-Anhang 390.500
-
 c)
 
 Urnenbeisetzung (Erwachsene und Kinder)
@@ -457,6 +745,14 @@ Beisetzung in einem Gemeinschaftsgrab (ohne Namensnennung)
 CHF
 
 50
+
+Anhang in der Fassung von § 2 der Bestattungsverordnung vom 2. 3. 2021 (in Kraft seit 1. 4. 2021).
+
+1
+
+Gebühren im Bestattungswesen: Verordnung
+
+Anhang 390.500
 
 e)
 
