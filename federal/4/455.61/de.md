@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Verordnung vom 1. September 2010 über das Informationssystem im Bereich der Tierversuche (Animex-ch-Verordnung)"
 lang: "de"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20140501/de/xml/fedlex-data-admin-ch-eli-cc-2010-563-20140501-de-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2010-563-20210401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das elektronische Informationssystem<br>zur Verwaltung der T
 
 (VerTi-V)
 
-vom 1. September 2010 (Stand am 1. Mai 2014)
+vom 1. September 2010 (Stand am 1. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -236,7 +236,7 @@ Das Institut, das Laboratorium, die Versuchstierhaltung oder die Behörde, welch
 
 ###### Art. 20 Informatiksicherheit
 
-<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Bundesinformatikverordnung vom 26. September 2003[^11].
+<sup>1</sup> Die Massnahmen zur Gewährleistung der Informatiksicherheit richten sich nach der Cyberrisikenverordnung vom 27. Mai 2020[^11].[^12]
 
 <sup>2</sup> Das BLV sorgt dafür, dass die Bestimmungen über die Informatiksicherheit Teil der Nutzungsvereinbarungen mit den Kantonen und mit den Instituten, Laboratorien und Versuchstierhaltungen sowie Teil der Vereinbarungen mit den Leistungserbringern sind.
 
@@ -244,7 +244,7 @@ Das Institut, das Laboratorium, die Versuchstierhaltung oder die Behörde, welch
 
 ###### Art. 21 Archivierung und Löschung der Daten
 
-<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^12].
+<sup>1</sup> Die Archivierung der Daten richtet sich nach den Vorschriften des Archivierungsgesetzes vom 26. Juni 1998[^13].
 
 <sup>2</sup> Die Vernichtung der Daten erfolgt nach spätestens 30 Jahren.
 
@@ -252,7 +252,7 @@ Das Institut, das Laboratorium, die Versuchstierhaltung oder die Behörde, welch
 
 ###### Art. 22 Gebühren
 
-Die Gebühren für die Benützung des Informationssystems E-Tierversuche richten sich nach Artikel 24*b* der Gebührenverordnung BLV vom 30. Oktober 1985[^13].
+Die Gebühren für die Benützung des Informationssystems E-Tierversuche richten sich nach Artikel 24*b* der Gebührenverordnung BLV vom 30. Oktober 1985[^14].
 
 ###### Art. 23 Kosten für kantonsspezifische Funktionalitäten
 
@@ -262,7 +262,7 @@ Kosten für spezielle kantonsspezifische Funktionalitäten im Informationssystem
 
 ###### Art. 24 Vollzug
 
-Das Eidgenössische Departement des Innern[^14] kann Ausführungsvorschriften erlassen.
+Das Eidgenössische Departement des Innern[^15] kann Ausführungsvorschriften erlassen.
 
 ###### Art. 25 Änderung bisherigen Rechts
 
@@ -277,7 +277,7 @@ Die Änderung bisherigen Rechts wird in Anhang 2 geregelt.
 Es treten am 1. Januar 2012 in Kraft:
 
 - a. Artikel 22;
-- b. Artikel 24*b* der Verordnung vom 30. Oktober 1985[^15] über die Gebühren des Bundesamtes für Veterinärwesen in der Fassung von Anhang 2 Ziffer 2 der vorliegenden Verordnung.
+- b. Artikel 24*b* der Verordnung vom 30. Oktober 1985[^16] über die Gebühren des Bundesamtes für Veterinärwesen in der Fassung von Anhang 2 Ziffer 2 der vorliegenden Verordnung.
 
 Anhang 1
 
@@ -373,45 +373,45 @@ Haben während eines Bearbeitungsschrittes mehrere Personen ein Mutationsrecht, 
 | Objekt |  | Datenherkunft | Leiter/in Versuchstierhaltung | Bereichsleiter/in | Versuchsleiter/in | Versuchsdurchführende Person | Zentrale/r Tierschutzbeauftragte/r | Lokale/r Tierschutzbeauftragte/r | Mitarbeiter/in <br>Kanton | Mitglied Tierversuchskommission | Mitarbeiter/in <br>BLV | Systemadministrator/in |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 5.1 | Angaben zum Institut, Laboratorium oder zur Versuchstierhaltung (Art. 10 Abs. 1 Bst. a) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.1.1 | Name, Adresse, Sprache, Telefon, Fax, E-Mail, BUR-Nr. nach Art. 3 Abs. 2 Bst. c der Verordnung vom 30. Juni 1993[^16] über das Betriebs- und Unternehmensregister | INST, VH, KT | W | W | R | R | R | R | W | R | W | W |
+| 5.1.1 | Name, Adresse, Sprache, Telefon, Fax, E-Mail, BUR-Nr. nach Art. 3 Abs. 2 Bst. c der Verordnung vom 30. Juni 1993[^17] über das Betriebs- und Unternehmensregister | INST, VH, KT | W | W | R | R | R | R | W | R | W | W |
 | 5.2 | Angaben zur Person (Art. 10 Abs. 1 Bst. a) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.2.1 | Name, Vorname, Büro-Nr., Tel., <br>Fax, Mobiltelefon, E-Mail | INST, VH, KT | W | W | R[^17] | R | R | W | W | R | W | W |
+| 5.2.1 | Name, Vorname, Büro-Nr., Tel., <br>Fax, Mobiltelefon, E-Mail | INST, VH, KT | W | W | R[^18] | R | R | W | W | R | W | W |
 | 5.2.2 | Zugehörigkeit zum Institut, Laboratorium oder zur <br>Versuchstierhaltung und untergeordnete Rolle von Mitarbeitenden im eigenen Bereich | INST, VH, KT | W | W | R | R | R | W | W | R | W | W |
 | 5.3 | Daten betreffend Bewilligungen von Tierversuchen (Art. 10 Abs. 1 Bst. b und Abs. 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.3.1 | Gesuch (Form-A; inkl. Beilagen) während der Entwurfsphase beim Institut oder Laboratorium | INST | – | W | W | W | R[^18] | W | – | – | – | – |
-| 5.3.2 | Einreichen des Gesuchs bei der kantonalen Behörde | INST | – | W | – | – |  | W[^19] | – | – | – | – |
-| 5.3.3 | Eingereichtes Gesuch bei der kantonalen Behörde <br>(Form-A; inkl. Beilagen) | KT | – | R | R | R | R | R | W[^20] |  | – | – |
+| 5.3.1 | Gesuch (Form-A; inkl. Beilagen) während der Entwurfsphase beim Institut oder Laboratorium | INST | – | W | W | W | R[^19] | W | – | – | – | – |
+| 5.3.2 | Einreichen des Gesuchs bei der kantonalen Behörde | INST | – | W | – | – |  | W[^20] | – | – | – | – |
+| 5.3.3 | Eingereichtes Gesuch bei der kantonalen Behörde <br>(Form-A; inkl. Beilagen) | KT | – | R | R | R | R | R | W[^21] |  | – | – |
 | 5.3.4 | Arbeitsnotizen KT-MA | KT | – | – | – | – | – | – | W | – | – | – |
-| 5.3.5 | Rückfragen zu Form-A durch die kantonale Behörde oder <br>die kantonale Tierversuchskommission (Kommission) | KT, KOM | – | – | – | – | – | – | W | W[^21] | – | – |
+| 5.3.5 | Rückfragen zu Form-A durch die kantonale Behörde oder <br>die kantonale Tierversuchskommission (Kommission) | KT, KOM | – | – | – | – | – | – | W | W[^22] | – | – |
 | 5.3.6 | Rückfragen zu Form-A zur Beantwortung bei Institut oder Laboratorium | INST | – | W | W | W | R | W | R | R | – | – |
 | 5.3.7 | Prüfauftrag an die Kommission (inkl. Beilagen) | KT | – | – | – | – | – | – | W | R | – | – |
 | 5.3.8 | Arbeitsnotizen KOM-MA | KOM | – | – | – | – | – | – | – | W | – | – |
 | 5.3.9 | Entscheidantrag durch die Kommission an die kantonale Behörde (inkl. Beilagen) | KOM | – | – | – | – | – | – | R | W | – | – |
 | 5.3.10 | Bearbeitung Entscheid zu Tierversuch durch die kantonale Behörde (Form-B; inkl. Beilagen) | KT | – | – | – | – | – | – | W | – | – | – |
-| 5.3.11 | Eröffnung Entscheid zu Tierversuch (Form-B; inkl. <br>Beilagen und Antrag der Tierversuchskommission) | KT | R | R | R | R | R | R | W[^22] | R[^23] | R | – |
+| 5.3.11 | Eröffnung Entscheid zu Tierversuch (Form-B; inkl. <br>Beilagen und Antrag der Tierversuchskommission) | KT | R | R | R | R | R | R | W[^23] | R[^24] | R | – |
 | 5.3.12 | Arbeitsnotizen BLV-MA | BLV | – | – | – | – | – | – | – | – | W | – |
 | 5.4 | Daten betreffend Bewilligungen von Versuchstierhaltungen (VH) und vereinfachte Bewilligungen zum Erzeugen <br>von gentechnisch veränderten Tieren mit anerkannten Methoden (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |
 | 5.4.1 | Gesuch (inkl. Beilagen) während der Entwurfsphase <br>bei der VH | VH | W | – | – | – | R | W | – | – | – | – |
-| 5.4.2 | Einreichen des Gesuchs bei der kantonalen Behörde | VH | W | – | – | – | – | W[^24] | – | – | – | – |
+| 5.4.2 | Einreichen des Gesuchs bei der kantonalen Behörde | VH | W | – | – | – | – | W[^25] | – | – | – | – |
 | 5.4.3 | Eingereichtes Gesuch bei der kantonalen Behörde <br>(inkl. Beilagen) | VH | R | – | – | – | R | R | R | R | – | – |
 | 5.4.4 | Arbeitsnotizen KT-MA | KT | – | – | – | – | – | – | W | – | – | – |
 | 5.4.5 | Bearbeitung Entscheid zu VH durch die kantonale Behörde (inkl. Beilagen) | KT | – | – | – | – | – | – | W | – | – | – |
-| 5.4.6 | Eröffnung Entscheid zu VH (inkl. Beilagen) | KT | R | – | – | – | R | R | W[^25] | R[^26] | R | – |
+| 5.4.6 | Eröffnung Entscheid zu VH (inkl. Beilagen) | KT | R | – | – | – | R | R | W[^26] | R[^27] | R | – |
 | 5.4.7 | Arbeitsnotizen BLV-MA | BLV | – | – | – | – | – | – | – | – | W | – |
 | 5.5 | Daten betreffend Entscheid über die Zulässigkeit belasteter Linien und Stämme (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |
 | 5.5.1 | Meldung über belastete Tierlinien und -stämme während <br>der Entwurfsphase beim Institut oder Laboratorium <br>(inkl. Beilagen) | VH, INST | W | W | W | W | – | W | – | – | – | – |
-| 5.5.2 | Einreichen der Meldung über belastete Tierlinien und ‑stämme bei der kantonalen Behörde | VH | W | – | W | – | – | W[^27] | – | – | – | – |
+| 5.5.2 | Einreichen der Meldung über belastete Tierlinien und ‑stämme bei der kantonalen Behörde | VH | W | – | W | – | – | W[^28] | – | – | – | – |
 | 5.5.3 | Eingereichte Meldung über belastete Tierlinien und ‑stämme bei der kantonalen Behörde (inkl. Beilagen) | VH | R | R | R | R | R | R | R | – | – | – |
 | 5.5.4 | Arbeitsnotizen KT-MA | KT | – | – | – | – | – | – | W | - | – | – |
-| 5.5.5 | Rückfragen zur Meldung durch die kantonale Behörde <br>oder die Kommission | KT, KOM | – | – | – | – | – | – | W | W[^28] | – | – |
+| 5.5.5 | Rückfragen zur Meldung durch die kantonale Behörde <br>oder die Kommission | KT, KOM | – | – | – | – | – | – | W | W[^29] | – | – |
 | 5.5.6 | Rückfragen zur Beantwortung bei Institut, Laboratorium <br>oder Versuchstierhaltung | VH, INST | W | W | W | W | R | W | R | R | – | – |
 | 5.5.7 | Prüfauftrag an die Kommission (inkl. Beilagen) | KT | – | – | – | – | – | – | W | R | – | – |
 | 5.5.8 | Entscheidantrag durch die Kommission an die kantonale Behörde (inkl. Beilagen) | KOM | – | – | – | – | – | – | R | W | – | – |
 | 5.5.9 | Bearbeitung Entscheid zu belasteten Tierlinien und <br>-stämmen durch die kantonale Behörde (inkl. Beilagen) | KT | – | – | – | – | – | – | W | – | – | – |
-| 5.5.10 | Eröffnung Entscheid zu belasteten Tierlinien und -stämmen (inkl. Beilagen und Antrag der Tierversuchskommission) | KT | R | R | R | R | R | R | W[^29] | R[^30] | R | – |
+| 5.5.10 | Eröffnung Entscheid zu belasteten Tierlinien und -stämmen (inkl. Beilagen und Antrag der Tierversuchskommission) | KT | R | R | R | R | R | R | W[^30] | R[^31] | R | – |
 | 5.5.11 | Arbeitsnotizen BLV-MA | BLV | – | – | – | – | – | – | – | – | W | – |
 | 5.6 | Daten betreffend Überwachung von Tierversuchen und Versuchstierhaltungen (Art. 10 Abs. 1 Bst. b und 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.6.1 | Inspektionsplanung (Datum, Inspektorinnen/Inspektoren, Betriebe etc.) | KT | – | – | – | – | – | – | W | R[^31] | – | – |
+| 5.6.1 | Inspektionsplanung (Datum, Inspektorinnen/Inspektoren, Betriebe etc.) | KT | – | – | – | – | – | – | W | R[^32] | – | – |
 | 5.6.2 | Inspektionsbericht inkl. festgestellte Mängel (inkl. Beilagen) | KT, KOM | R | R | R | R | R | – | W | W | – | – |
 | 5.6.3 | Arbeitsnotizen KT-MA | KT | – | – | – | – | – | – | W | – | – | – |
 | 5.6.4 | Verfügung | KT | R | R | R | R | R | R | W | R | R | – |
@@ -462,7 +462,7 @@ Anhang 2
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^32]
+...[^33]
 
 [^1]: SR 455
 [^2]: SR 455.1
@@ -474,25 +474,26 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^8]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3789).
 [^9]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014 (AS 2013 3789).
 [^10]: SR 235.1
-[^11]: [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491. AS 2011 6093 Art. 29 Abs. 1]. Siehe heute: die Bundesinformatikverordnung vom 9. Dez. 2011 (SR 172.010.58).
-[^12]: SR 152.1
-[^13]: SR 916.472
-[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^15]: SR 916.472
-[^16]: SR 431.903
-[^17]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon.
-[^18]: Je nach Institut oder Laboratorium überprüft und kommentiert die oder der zentrale Tierschutzbeauftragte die Gesuche obligatorisch oder fakultativ.
-[^19]: Je nach Institut oder Laboratorium kann auch die oder der lokale Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde einreichen.
-[^20]: Der Kanton hat lediglich bei einigen Feldern technischen Inhalts ein Mutationsrecht, damit wenn nötig Korrekturen angebracht werden können: Gesuchstyp, Herkunftscode der Tiere, statistische Angaben (Versuchszweck, Zusammenhang mit Krankheiten, Zusammenhang mit gesetzlichen Bestimmungen).
-[^21]: Je nach Kanton können die Mitglieder der Tierversuchskommission selbstständig Fragen an die Institute oder Laboratorien senden.
-[^22]: Leserecht für alle Kantone.
-[^23]: Leserecht für alle Tierversuchskommissionen.
-[^24]: Je nach Institut oder Laboratorium kann auch die oder der lokale Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde einreichen.
-[^25]: Leserecht für alle Kantone.
-[^26]: Leserecht für alle Tierversuchskommissionen.
-[^27]: Je nach Institut oder Laboratorium kann auch die oder der lokale Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde einreichen.
-[^28]: Je nach Kanton können die Mitglieder der Tierversuchskommission selbstständig Fragen an die Institute oder Laboratorien senden.
-[^29]: Leserecht für alle Kantone.
-[^30]: Leserecht für alle Tierversuchskommissionen.
-[^31]: Je nach Kanton haben die Mitglieder der Tierversuchskommission ein Leserecht für die Inspektionsunterlagen.
-[^32]: Die Änderungen können unter AS 2010 3953 konsultiert werden.
+[^11]: SR 120.73
+[^12]: Fassung gemäss Anhang Ziff. 28 der V vom 24. Febr. 2021, in Kraft seit 1. April 2021 (AS 2021 132).
+[^13]: SR 152.1
+[^14]: SR 916.472
+[^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
+[^16]: SR 916.472
+[^17]: SR 431.903
+[^18]: Leserecht auf eigenen Daten, Mutationsrecht auf den Feldern Büro-Nr., Tel., Fax und Mobiltelefon.
+[^19]: Je nach Institut oder Laboratorium überprüft und kommentiert die oder der zentrale Tierschutzbeauftragte die Gesuche obligatorisch oder fakultativ.
+[^20]: Je nach Institut oder Laboratorium kann auch die oder der lokale Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde einreichen.
+[^21]: Der Kanton hat lediglich bei einigen Feldern technischen Inhalts ein Mutationsrecht, damit wenn nötig Korrekturen angebracht werden können: Gesuchstyp, Herkunftscode der Tiere, statistische Angaben (Versuchszweck, Zusammenhang mit Krankheiten, Zusammenhang mit gesetzlichen Bestimmungen).
+[^22]: Je nach Kanton können die Mitglieder der Tierversuchskommission selbstständig Fragen an die Institute oder Laboratorien senden.
+[^23]: Leserecht für alle Kantone.
+[^24]: Leserecht für alle Tierversuchskommissionen.
+[^25]: Je nach Institut oder Laboratorium kann auch die oder der lokale Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde einreichen.
+[^26]: Leserecht für alle Kantone.
+[^27]: Leserecht für alle Tierversuchskommissionen.
+[^28]: Je nach Institut oder Laboratorium kann auch die oder der lokale Tierschutzbeauftragte das Gesuch bei der kantonalen Behörde einreichen.
+[^29]: Je nach Kanton können die Mitglieder der Tierversuchskommission selbstständig Fragen an die Institute oder Laboratorien senden.
+[^30]: Leserecht für alle Kantone.
+[^31]: Leserecht für alle Tierversuchskommissionen.
+[^32]: Je nach Kanton haben die Mitglieder der Tierversuchskommission ein Leserecht für die Inspektionsunterlagen.
+[^33]: Die Änderungen können unter AS 2010 3953 konsultiert werden.

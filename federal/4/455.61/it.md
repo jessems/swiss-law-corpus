@@ -4,8 +4,8 @@ sr: "455.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/563"
 title: "Ordinanza del 1° settembre 2010 concernente il sistema di informazione nell’ambito della sperimentazione animale (Ordinanza animex-ch)"
 lang: "it"
-version: "2014-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20140501/it/xml/fedlex-data-admin-ch-eli-cc-2010-563-20140501-it-xml-1.xml"
+version: "2021-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/563/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2010-563-20210401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione elettronico<br>per la gesti
 
 (OGEA)
 
-del 1° settembre 2010 (Stato 1° maggio 2014)
+del 1° settembre 2010 (Stato 1° aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -236,7 +236,7 @@ L’istituto, il laboratorio, il centro di detenzione di animali da laboratorio 
 
 ###### Art. 20 Sicurezza informatica
 
-<sup>1</sup> Le misure per garantire la sicurezza informatica si basano sull’ordinanza del 26 settembre 2003[^11] sull’informatica nell’Amministrazione federale.
+<sup>1</sup> Le misure per garantire la sicurezza informatica si basano sull’ordinanza del 27 maggio 2020[^11] sui ciber-rischi.[^12]
 
 <sup>2</sup> L’USAV provvede affinché le disposizioni concernenti la sicurezza informatica siano integrate negli accordi di utilizzazione con i Cantoni e con gli istituti, i laboratori e i centri di detenzione degli animali da laboratorio nonché negli accordi con i fornitori di prestazioni.
 
@@ -244,7 +244,7 @@ L’istituto, il laboratorio, il centro di detenzione di animali da laboratorio 
 
 ###### Art. 21 Archiviazione e cancellazione dei dati
 
-<sup>1</sup> L’archiviazione dei dati si basa sulle prescrizioni della legge del 26 giugno 1998[^12] sull’archiviazione.
+<sup>1</sup> L’archiviazione dei dati si basa sulle prescrizioni della legge del 26 giugno 1998[^13] sull’archiviazione.
 
 <sup>2</sup> La distruzione dei dati avviene dopo al massimo 30 anni.
 
@@ -252,7 +252,7 @@ L’istituto, il laboratorio, il centro di detenzione di animali da laboratorio 
 
 ###### Art. 22 Tasse
 
-Le tasse per l’utilizzo del sistema d’informazione elettronico sono disciplinate dall’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^13] sulle tasse dell’Ufficio federale di veterinaria.
+Le tasse per l’utilizzo del sistema d’informazione elettronico sono disciplinate dall’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^14] sulle tasse dell’Ufficio federale di veterinaria.
 
 ###### Art. 23 Costi per funzionalità specifiche di un Cantone
 
@@ -262,7 +262,7 @@ I costi connessi con le funzionalità specifiche per un Cantone del sistema d’
 
 ###### Art. 24 Esecuzione
 
-Il Dipartimento federale dell’interno[^14] può emanare prescrizioni esecutive.
+Il Dipartimento federale dell’interno[^15] può emanare prescrizioni esecutive.
 
 ###### Art. 25 Modifica del diritto vigente
 
@@ -277,13 +277,13 @@ La modifica del diritto vigente è disciplinata nell’allegato 2.
 Entrano in vigore il 1° gennaio 2012:
 
 - a. l’articolo 22;
-- b. l’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^15] sulle tasse dell’Ufficio <br> federale di veterinaria nella versione dell’allegato 2 cifra 2 della presente <br> ordinanza.
+- b. l’articolo 24*b* dell’ordinanza del 30 ottobre 1985[^16] sulle tasse dell’Ufficio federale di veterinaria nella versione dell’allegato 2 cifra 2 della presente ordinanza.
 
 Allegato 1
 
 (art. 10 cpv. 3 e art. 11)
 
-# Contenuto del sistema d’informazione elettronico <br>e diritti di accesso
+# Contenuto del sistema d’informazione elettronico e diritti di accesso
 
 ## 1. Ruolo degli utenti
 
@@ -339,9 +339,6 @@ Allegato 1
 | ILPA | – le persone e gli esperimenti nell’istituto, nel laboratorio o nel centro di detenzione di animali da laboratorio |
 | CO-CT | – il proprio Cantone, eccetto i settori di competenza di istituti, laboratori e centri di detenzione di animali da laboratorio |
 |  | – le persone, gli istituti, i laboratori e i centri di detenzione di tutta la Svizzera |
-|  | [tab] |
-|  | [tab] |
-|  | [tab] |
 | CO-COM | – il proprio Cantone, eccetto i settori di competenza di istituti, laboratori, centri di detenzione di animali da laboratorio e dei Cantoni |
 |  | – settore della formazione, del perfezionamento e dell’aggiornamento se la commissione per gli esperimenti sugli animali partecipa alla sua gestione |
 | CO-USAV | – l’intera Svizzera, eccetto i settori di competenza di istituti, laboratori, centri di detenzione di animali da laboratorio e dei Cantoni |
@@ -368,7 +365,6 @@ Allegato 1
   - – elenchi di Paesi;
   - – lista di direttive;
   - – lista degli uffici veterinari cantonali, inclusi gli indirizzi e altri recapiti.
-  - [tab]
 
 ## 5. Diritti di accesso dei diversi utenti ai dati del sistema d’informazione elettronico
 
@@ -377,45 +373,45 @@ Le persone che hanno diritti di modifica durante una determinata fase di elabora
 | Oggetto |  | Provenienza dei dati | Direttore del centro di detenzione di animali da laboratorio | Capounità | Responsabile d’esperimento | Persona che esegue gli esperimenti su animali | Incaricato centrale della protezione degli animali | Incaricato locale della protezione degli animali | Collaboratore del Cantone | Membro della commissione per gli esperimenti sugli animali | Collaboratore USAV | Amministratore del sistema |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 5.1 | Dati relativi all’istituto, al laboratorio o al centro di detenzione di animali da laboratorio (art. 10 cpv. 1 lett. a) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.1.1 | Nome, indirizzo, lingua, telefono, fax, e-mail, n. RIS secondo l’articolo 3 capoverso 2 lettera c dell’ordinanza del 30 giugno 1993[^16] sul Registro delle imprese e degli stabilimenti | IST, CD, CT | W | W | R | R | R | R | W | R | W | W |
+| 5.1.1 | Nome, indirizzo, lingua, telefono, fax, e-mail, n. RIS secondo l’articolo 3 capoverso 2 lettera c dell’ordinanza del 30 giugno 1993[^17] sul Registro delle imprese e degli stabilimenti | IST, CD, CT | W | W | R | R | R | R | W | R | W | W |
 | 5.2 | Dati relativi a persone (art. 10 cpv. 1 lett. a) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.2.1 | Cognome, nome, numero dell’ufficio, tel., <br>fax, cellulare, e-mail | IST, CD, CT | W | W | R[^17] | R | R | W | W | R | W | W |
+| 5.2.1 | Cognome, nome, numero dell’ufficio, tel., <br>fax, cellulare, e-mail | IST, CD, CT | W | W | R[^18] | R | R | W | W | R | W | W |
 | 5.2.2 | Appartenenza all’istituto, al laboratorio o al centro di detenzione di animali da laboratorio e ruolo subordinato di collaboratori nel proprio settore di competenza | IST, CD, CT | W | W | R | R | R | W | W | R | W | W |
 | 5.3 | Dati relativi alle autorizzazioni di esperimenti sugli animali (art. 10 cpv. 1 lett. b e cpv. 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.3.1 | Allestimento della domanda (modulo A; allegati inclusi) <br>da parte dell’istituto o del laboratorio | IST | – | W | W | W | R[^18] | W | – | – | – | – |
-| 5.3.2 | Presentazione della domanda all’autorità cantonale | IST | – | W | – | – |  | W[^19] | – | – | – | – |
-| 5.3.3 | Domanda presentata all’autorità cantonale (modulo A; allegati inclusi) | CT | – | R | R | R | R | R | W[^20] |  | – | – |
+| 5.3.1 | Allestimento della domanda (modulo A; allegati inclusi) <br>da parte dell’istituto o del laboratorio | IST | – | W | W | W | R[^19] | W | – | – | – | – |
+| 5.3.2 | Presentazione della domanda all’autorità cantonale | IST | – | W | – | – |  | W[^20] | – | – | – | – |
+| 5.3.3 | Domanda presentata all’autorità cantonale (modulo A; allegati inclusi) | CT | – | R | R | R | R | R | W[^21] |  | – | – |
 | 5.3.4 | Inserimento di annotazioni del CO-CT | CT | – | – | – | – | – | – | W | – | – | – |
-| 5.3.5 | Domande dell’autorità cantonale o della commissione per gli esperimenti su animali (commissione) relative al <br>modulo A | CT, COM | – | – | – | – | – | – | W | W[^21] | – | – |
+| 5.3.5 | Domande dell’autorità cantonale o della commissione per gli esperimenti su animali (commissione) relative al <br>modulo A | CT, COM | – | – | – | – | – | – | W | W[^22] | – | – |
 | 5.3.6 | Risposte dell’istituto o del laboratorio alle domande sul modulo A | IST | – | W | W | W | R | W | R | R | – | – |
 | 5.3.7 | Esame della domanda da parte della commissione (allegati inclusi) | CT | – | – | – | – | – | – | W | R | – | – |
 | 5.3.8 | Inserimento di annotazioni del CO-COM | COM | – | – | – | – | – | – | – | W | – | – |
 | 5.3.9 | Proposta di decisione della commissione sottoposta all’autorità cantonale (allegati inclusi) | COM | – | – | – | – | – | – | R | W | – | – |
 | 5.3.10 | Redazione della decisione sull’esperimento su animali da parte dell’autorità cantonale (modulo B; allegati inclusi) | CT | – | – | – | – | – | – | W | – | – | – |
-| 5.3.11 | Notifica della decisione sull’esperimento su animali (modulo B; allegati inclusi e proposta della Commissione per gli esperimenti su animali) | CT | R | R | R | R | R | R | W[^22] | R[^23] | R | – |
+| 5.3.11 | Notifica della decisione sull’esperimento su animali (modulo B; allegati inclusi e proposta della Commissione per gli esperimenti su animali) | CT | R | R | R | R | R | R | W[^23] | R[^24] | R | – |
 | 5.3.12 | Inserimento di annotazioni del CO-USAV | USAV | – | – | – | – | – | – | – | – | W | – |
 | 5.4 | Dati relativi alle autorizzazioni di centri di detenzione di animali da laboratorio (CD) e alle autorizzazioni semplificate per la produzione di animali geneticamente modificati mediante metodi riconosciuti (art. 10 cpv. 1 lett. b e cpv. 2) |  |  |  |  |  |  |  |  |  |  |  |
 | 5.4.1 | Allestimento della domanda da parte del CD (allegati inclusi) | CD | W | – | – | – | R | W | – | – | – | – |
-| 5.4.2 | Presentazione della domanda all’autorità cantonale | CD | W | – | – | – | – | W[^24] | – | – | – | – |
+| 5.4.2 | Presentazione della domanda all’autorità cantonale | CD | W | – | – | – | – | W[^25] | – | – | – | – |
 | 5.4.3 | Domanda presentata all’autorità cantonale (allegati inclusi) | CD | R | – | – | – | R | R | R | R | – | – |
 | 5.4.4 | Inserimento di annotazioni del CO-CT | CT | – | – | – | – | – | – | W | – | – | – |
 | 5.4.5 | Redazione da parte dell’autorità cantonale della decisione concernente la domanda del CD (allegati inclusi) | CT | – | – | – | – | – | – | W | – | – | – |
-| 5.4.6 | Notifica da parte del CT della decisione sulla domanda del CD (allegati inclusi) | CT | R | – | – | – | R | R | W[^25] | R[^26] | R | – |
+| 5.4.6 | Notifica da parte del CT della decisione sulla domanda del CD (allegati inclusi) | CT | R | – | – | – | R | R | W[^26] | R[^27] | R | – |
 | 5.4.7 | Inserimento di annotazioni del CO-USAV | USAV | – | – | – | – | – | – | – | – | W | – |
 | 5.5 | Dati relativi alla decisione sull’ammissibilità di linee e ceppi con mutazioni patologiche (art. 10 cpv. 1 lett. b e cpv. 2) |  |  |  |  |  |  |  |  |  |  |  |
 | 5.5.1 | Allestimento della notifica delle linee e dei ceppi animali con mutazioni patologiche da parte dell’istituto o del laboratorio (allegati inclusi) | CD, IST | W | W | W | W | – | W | – | – | – | – |
-| 5.5.2 | Presentazione della notifica all’autorità cantonale | CD | W | – | W | – | – | W[^27] | – | – | – | – |
+| 5.5.2 | Presentazione della notifica all’autorità cantonale | CD | W | – | W | – | – | W[^28] | – | – | – | – |
 | 5.5.3 | Notifica presentata all’autorità cantonale (allegati inclusi) | CD | R | R | R | R | R | R | R | – | – | – |
 | 5.5.4 | Inserimento di annotazioni del CO-CT | CT | – | – | – | – | – | – | W | - | – | – |
-| 5.5.5 | Domande dell’autorità cantonale o della commissione<br>sulla notifica | CT, COM | – | – | – | – | – | – | W | W[^28] | – | – |
+| 5.5.5 | Domande dell’autorità cantonale o della commissione<br>sulla notifica | CT, COM | – | – | – | – | – | – | W | W[^29] | – | – |
 | 5.5.6 | Risposte dell’istituto, del laboratorio o del centro di detenzione di animali da laboratorio alle domande | CD, IST | W | W | W | W | R | W | R | R | – | – |
 | 5.5.7 | Esame della notifica da parte della commissione (allegati inclusi) | CT | – | – | – | – | – | – | W | R | – | – |
 | 5.5.8 | Proposta di decisione della commissione sottoposta all’autorità cantonale (allegati inclusi) | COM | – | – | – | – | – | – | R | W | – | – |
 | 5.5.9 | Redazione da parte dell’autorità cantonale della decisione sull’ammissibilità delle linee e ceppi animali con mutazioni patologiche (allegati inclusi) | CT | – | – | – | – | – | – | W | – | – | – |
-| 5.5.10 | Notifica della decisione (allegati inclusi e proposta della Commissione per gli esperimenti su animali) | CT | R | R | R | R | R | R | W[^29] | R[^30] | R | – |
+| 5.5.10 | Notifica della decisione (allegati inclusi e proposta della Commissione per gli esperimenti su animali) | CT | R | R | R | R | R | R | W[^30] | R[^31] | R | – |
 | 5.5.11 | Inserimento di annotazioni del CO-USAV | USAV | – | – | – | – | – | – | – | – | W | – |
 | 5.6 | Dati relativi alla sorveglianza degli esperimenti sugli animali e dei centri di detenzione degli animali da laboratorio (art. 10 cpv. 1 lett. b e cpv. 2) |  |  |  |  |  |  |  |  |  |  |  |
-| 5.6.1 | Pianificazione dell’ispezione (data, ispettori, aziende, ecc.) | CT | – | – | – | – | – | – | W | R[^31] | – | – |
+| 5.6.1 | Pianificazione dell’ispezione (data, ispettori, aziende, ecc.) | CT | – | – | – | – | – | – | W | R[^32] | – | – |
 | 5.6.2 | Rapporto d’ispezione con le lacune riscontrate (allegati inclusi) | CT, COM | R | R | R | R | R | – | W | W | – | – |
 | 5.6.3 | Inserimento di annotazioni del CO-CT | CT | – | – | – | – | – | – | W | – | – | – |
 | 5.6.4 | Decisione | CT | R | R | R | R | R | R | W | R | R | – |
@@ -466,7 +462,7 @@ Allegato 2
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^32]
+...[^33]
 
 [^1]: RS 455
 [^2]: RS 455.1
@@ -478,25 +474,26 @@ Le seguenti ordinanze sono modificate come segue:
 [^8]: Introdotta dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3789).
 [^9]: Nuovo testo giusta il n. I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014 (RU 2013 3789).
 [^10]: RS 235.1
-[^11]: [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 4491. RU 2011 6093 art. 29 cpv. 1]. Vedo ora l’O del 9 dic. 2011 (RS 172.010.58).
-[^12]: RS 152.1
-[^13]: RS 916.472
-[^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^15]: RS 916.472
-[^16]: RS 431.903
-[^17]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare.
-[^18]: A seconda dell’istituto o del laboratorio è obbligatorio o facoltativo che l’incaricato centrale della protezione degli animali controlli e commenti le domande di eseguire esperimenti sugli animali.
-[^19]: A seconda dell’istituto o del laboratorio, anche l’incaricato locale della protezione degli animali può presentare la domanda all’autorità cantonale.
-[^20]: Il Cantone ha un diritto di modifica soltanto in alcuni campi a contenuto tecnico, in modo da poter apportare le necessarie correzioni: tipo di domanda, codice di provenienza degli animali, dati statistici (scopo dellʼesperimento, correlazione con malattie, rapporto con le disposizioni legali).
-[^21]: A seconda del Cantone, i membri della commissione per gli esperimenti su animali possono inviare in maniera autonoma domande agli istituti o ai laboratori.
-[^22]: Diritto di lettura per tutti i Cantoni.
-[^23]: Diritto di lettura per tutte le commissioni per gli esperimenti su animali.
-[^24]: A seconda dell’istituto o del laboratorio, anche l’incaricato locale della protezione degli animali può presentare la domanda all’autorità cantonale.
-[^25]: Diritto di lettura per tutti i Cantoni.
-[^26]: Diritto di lettura per tutte le commissioni per gli esperimenti su animali.
-[^27]: A seconda dell’istituto o del laboratorio, anche l’incaricato locale della protezione degli animali può presentare la domanda all’autorità cantonale.
-[^28]: A seconda del Cantone, i membri della commissione per gli esperimenti su animali possono inviare in maniera autonoma domande agli istituti o ai laboratori.
-[^29]: Diritto di lettura per tutti i Cantoni.
-[^30]: Diritto di lettura per tutte le commissioni per gli esperimenti su animali.
-[^31]: A seconda del Cantone, i membri della commissione per gli esperimenti su animali hanno un diritto di lettura per i documenti dell’ispezione.
-[^32]: Le mod. possono essere consultate alla RU 2010 3953.
+[^11]: RS 120.73
+[^12]: Nuovo testo giusta l’all. n. 28 dell’O del 24 feb. 2021, in vigore dal 1° apr. 2021 (RU 2021 132).
+[^13]: RS 152.1
+[^14]: RS 916.472
+[^15]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
+[^16]: RS 916.472
+[^17]: RS 431.903
+[^18]: Diritto di lettura per i propri dati, diritto di modifica nei campi del numero dell’ufficio, del telefono, del fax e del cellulare.
+[^19]: A seconda dell’istituto o del laboratorio è obbligatorio o facoltativo che l’incaricato centrale della protezione degli animali controlli e commenti le domande di eseguire esperimenti sugli animali.
+[^20]: A seconda dell’istituto o del laboratorio, anche l’incaricato locale della protezione degli animali può presentare la domanda all’autorità cantonale.
+[^21]: Il Cantone ha un diritto di modifica soltanto in alcuni campi a contenuto tecnico, in modo da poter apportare le necessarie correzioni: tipo di domanda, codice di provenienza degli animali, dati statistici (scopo dellʼesperimento, correlazione con malattie, rapporto con le disposizioni legali).
+[^22]: A seconda del Cantone, i membri della commissione per gli esperimenti su animali possono inviare in maniera autonoma domande agli istituti o ai laboratori.
+[^23]: Diritto di lettura per tutti i Cantoni.
+[^24]: Diritto di lettura per tutte le commissioni per gli esperimenti su animali.
+[^25]: A seconda dell’istituto o del laboratorio, anche l’incaricato locale della protezione degli animali può presentare la domanda all’autorità cantonale.
+[^26]: Diritto di lettura per tutti i Cantoni.
+[^27]: Diritto di lettura per tutte le commissioni per gli esperimenti su animali.
+[^28]: A seconda dell’istituto o del laboratorio, anche l’incaricato locale della protezione degli animali può presentare la domanda all’autorità cantonale.
+[^29]: A seconda del Cantone, i membri della commissione per gli esperimenti su animali possono inviare in maniera autonoma domande agli istituti o ai laboratori.
+[^30]: Diritto di lettura per tutti i Cantoni.
+[^31]: Diritto di lettura per tutte le commissioni per gli esperimenti su animali.
+[^32]: A seconda del Cantone, i membri della commissione per gli esperimenti su animali hanno un diritto di lettura per i documenti dell’ispezione.
+[^33]: Le mod. possono essere consultate alla RU 2010 3953.
