@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.1"
 title: "Gesetz über die Spitalplanung und -finanzierung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.1/versions/2168/show_as_json"
+version: "2021-04-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/320.1/versions/3135/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17049"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Spitalplanung und -finanzierung
 
 (SPFG)
 
-vom 31.01.2012 (Stand 01.01.2017)
+vom 31.01.2012 (Stand 01.04.2021)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -219,12 +219,13 @@ als Gesetz:[^3]
 
 ###### Art. 24 Zusätzliche kantonale Beiträge
 
-<sup>1</sup> Wo kostendeckende Vergütungssysteme fehlen, können den Spitälern mit Standort im Kanton St.Gallen Beiträge an die ungedeckten Kosten gewährt werden für:
+<sup>1</sup> Wo kostendeckende Vergütungssysteme fehlen, können den Spitälern und weiteren Leistungserbringern mit Standort im Kanton St.Gallen Beiträge an die ungedeckten Kosten gewährt werden für:\*
 
-- a) versorgungspolitisch sinnvolle und notwendige ambulante Pflichtleistungen der obligatorischen Krankenpflegeversicherung;
-- b) versorgungspolitisch sinnvolle und notwendige ambulante oder stationäre Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
+- a)\* versorgungspolitisch notwendige ambulante Pflichtleistungen der obligatorischen Krankenpflegeversicherung;
+- b)\* versorgungspolitisch notwendige ambulante oder stationäre Pflichtleistungen der Unfall-, Invaliden- und Militärversicherung;
 - c) Leistungen innovativer Versorgungsmodelle der Psychiatrie;
-- d) Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden.
+- d)\* Nichtpflichtleistungen im Rahmen neuer Untersuchungs- und Behandlungsmethoden;
+- e)\* Sicherstellung der regionalen Notfallversorgung.
 
 <sup>2</sup> Beiträge können gewährt werden, wenn:
 
@@ -286,6 +287,11 @@ nGS 47–44
 | Art. 7, Abs. 2, a) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
 | Art. 7, Abs. 2, b) | geändert | 2016-091 | 28.06.2016 | 01.01.2017 |
 | Art. 7, Abs. 2, c) | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
+| Art. 24, Abs. 1 | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 24, Abs. 1, a) | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 24, Abs. 1, b) | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 24, Abs. 1, d) | geändert | 2021-026 | 02.02.2021 | 01.04.2021 |
+| Art. 24, Abs. 1, e) | eingefügt | 2021-026 | 02.02.2021 | 01.04.2021 |
 | Art. 35 | eingefügt | 2016-091 | 28.06.2016 | 01.01.2017 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -302,6 +308,11 @@ nGS 47–44
 | 28.06.2016 | 01.01.2017 | Art. 7, Abs. 2, b) | geändert | 2016-091 |
 | 28.06.2016 | 01.01.2017 | Art. 7, Abs. 2, c) | eingefügt | 2016-091 |
 | 28.06.2016 | 01.01.2017 | Art. 35 | eingefügt | 2016-091 |
+| 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1 | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1, a) | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1, b) | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1, d) | geändert | 2021-026 |
+| 02.02.2021 | 01.04.2021 | Art. 24, Abs. 1, e) | eingefügt | 2021-026 |
 
 [^1]: ABl 2011, 1519 ff.
 [^2]: SR 832.10.
