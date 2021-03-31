@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/3/1"
 title: "Verordnung über Berufe und Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/194178/de"
+version: "2021-04-01"
+source: "https://www.lexfind.ch/tolv/200790/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7542"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII A/3/1
 Verordnung über Berufe und Einrichtungen der
 Gesundheitsversorgung *
 (Gesundheitsberufeverordnung, GesBV)
-Vom 12. August 2008 (Stand 1. Februar 2020)
+Vom 12. August 2008 (Stand 1. April 2021)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1), Artikel 23, 24,
@@ -436,9 +436,9 @@ Apothekerin oder Apotheker: 1. eidg. Diplom oder ein von der Medizinalberufekomm
 ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von
 der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel. Mit Bewilligung der Hauptabteilung sind Apothekerinnen und Apotheker, die über eine genügende fachliche Ausund Weiterbildung verfügen, befugt, ohne ärztliche Verschreibung
 an gesunden Personen ab 16 Jahren Impfungen gegen Grippe,
-Impfungen gegen Frühsommer-Meningoenzephalitis (FSME) und
-Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B,
-wenn die erste Impfung durch einen Arzt erfolgt ist, vorzunehmen;
+Impfungen gegen Frühsommer-Meningoenzephalitis (FSME), Folgeimpfungen Hepatitis A, Hepatitis B und Hepatitis A und B, wenn
+die erste Impfung durch einen Arzt erfolgt ist, sowie Impfungen
+gegen Covid-19 vorzunehmen;
 b. *
 Ärztin oder Arzt: 1. eidg. Diplom oder ein von der MEBEKO als
 gleichwertig anerkanntes ausländisches Diplom und 2. eidg. Weiterbildungstitel oder ein von der MEBEKO als gleichwertig anerkannter ausländischer Weiterbildungstitel;
@@ -1899,6 +1899,16 @@ geändert
 
 SBE 2020 02
 
+16.03.2021
+
+01.04.2021
+
+Art. A1-1 Abs. 1, a.
+
+geändert
+
+SBE 2021 08
+
 17
 
 VIII A/3/1
@@ -2790,6 +2800,16 @@ geändert
 
 SBE 2020 02
 
+Art. A1-1 Abs. 1, a.
+
+16.03.2021
+
+01.04.2021
+
+geändert
+
+SBE 2021 08
+
 Art. A1-1 Abs. 1, b.
 
 19.12.2017
@@ -3120,16 +3140,6 @@ geändert
 
 SBE 2020 02
 
-Art. A1-1 Abs. 1, t.
-
-19.12.2017
-
-01.01.2018
-
-geändert
-
-SBE 2017 34
-
 20
 
 VIII A/3/1
@@ -3142,6 +3152,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A1-1 Abs. 1, t.
+
+19.12.2017
+
+01.01.2018
+
+geändert
+
+SBE 2017 34
 
 Art. A1-1 Abs. 1, t.
 
