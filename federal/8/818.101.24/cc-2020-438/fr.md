@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210401-fr-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210402/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210402-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 1<sup>er</sup> avril 2021)
+du 19 juin 2020 (Etat le 2 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1172,13 +1172,15 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 
 - – Patients ayant un indice de masse corporelle (IMC) dʼau moins 35 kg/m<sup>2</sup>
 
-### 8. Maladies hépatiques
+## 8. Maladies hépatiques
 
 - – Cirrhose du foie
 
-### 9. Maladies rénales
+## 9. Maladies rénales
 
 - – Insuffisance rénale chronique avec DFG < 60 ml/min
+
+### 10. Trisomie 21
 
 [^1]: RS 818.102
 [^2]: RS 812.21
