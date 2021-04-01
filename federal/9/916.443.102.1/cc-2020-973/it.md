@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/973"
 title: "Ordinanza dell'USAV che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2021-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210319/it/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210319-it-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210402/it/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210402-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce provvedimenti per evitare <br>l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall’Irlanda del Nord**[^1]**
 
-del 15 dicembre 2020 (Stato 19 marzo 2021) (Stato 19 marzo 2021)
+del 15 dicembre 2020 (Stato 2 aprile 2021)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -83,7 +83,7 @@ Gli Stati membri dell’Unione europea e altri territori interessati nonché le 
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2020/1809 | Decisione di esecuzione (UE) 2020/1809 della Commissione, del 30 novembre 2020, relativa ad alcune misure di protezione contro focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 402 dell’1.12.2020, pag. 144; modificata da ultimo dalla decisione di esecuzione (UE) 2021/450, GU L 88 del 15.3.2021, pag. 1. |
+| Decisione di esecuzione (UE) 2020/1809 | Decisione di esecuzione (UE) 2020/1809 della Commissione, del 30 novembre 2020, relativa ad alcune misure di protezione contro focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 402 dell’1.12.2020, pag. 144; modificata da ultimo dalla decisione di esecuzione (UE) 2021/489, GU L 101 del 23.3.2021, pag. 2 |
 
 Gli allegati della decisione di esecuzione elencano le zone di protezione e le zone di sorveglianza come segue:
 
@@ -96,21 +96,13 @@ Nei seguenti Stati membri dell’UE e nelle seguenti altre zone vi sono zone di 
 
 Danimarca
 
-Estonia
-
 Francia
 
 Germania
 
-Italia
-
-Paesi Bassi
-
 Polonia
 
 Repubblica Ceca
-
-Romania
 
 Svezia
 
@@ -120,6 +112,6 @@ Svezia
 [^4]: Direttiva 2002/99/CE del Consiglio, del 16 dicembre 2002, che stabilisce norme di polizia sanitaria per la produzione, la trasformazione, la distribuzione e l’introduzione di prodotti di origine animale destinati al consumo umano, GU L 18 del 23.1.2003, pag. 11; modificata da ultimo dalla direttiva 2013/20/UE, GU L 158 del 10.6.2013, pag. 234.
 [^5]: Direttiva 2005/94/CE del Consiglio, del 20 dicembre 2005, riguardante misure comunitarie di lotta contro l’influenza aviaria e che abroga la direttiva 92/40/CEE, GU L 10 del 14.1.2006, pag. 16; modificata da ultimo dalla decisione di esecuzione (UE) 2018/662, GU L 110 del 30.4.2018, pag. 134.
 [^6]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 2 lett. a.
-[^7]: Nuovo testo giusta il n. I dell’O dell’USAV del 17 mar. 2021, in vigore dal 19 mar. 2021 (RU 2021 149).
-[^8]: Decisione di esecuzione (UE) 2020/1809 della Commissione, del 30 novembre 2020, relativa ad alcune misure di protezione contro focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 402 dell’1.12.2020, pag. 144; modificata da ultimo dalla decisione di esecuzione (UE) 2021/450, GU L 88 del 15.3.2021, pag. 1.
+[^7]: Nuovo testo giusta il n. I dell’O dell’USAV del 31 mar. 2021, in vigore dal 2 apr. 2021 (RU 2021 190).
+[^8]: Decisione di esecuzione (UE) 2020/1809 della Commissione, del 30 novembre 2020, relativa ad alcune misure di protezione contro focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 402 dell’1.12.2020, pag. 144; modificata da ultimo dalla decisione di esecuzione (UE) 2021/489, GU L 101 del 23.3.2021, pag. 2.
 [^9]: [RU 2020 153 4929]

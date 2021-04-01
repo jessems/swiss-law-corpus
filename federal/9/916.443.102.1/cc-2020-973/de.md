@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/973"
 title: "Verordnung des BLV über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2021-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210319/de/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210319-de-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210402/de/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210402-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland[^1]
 
-vom 15. Dezember 2020 (Stand am 19. März 2021)
+vom 15. Dezember 2020 (Stand am 2. April 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -81,9 +81,9 @@ Anhang
 
 Die betroffenen Mitgliedstaaten der EU und weitere Gebiete sowie die dort festgelegten Schutz- und Überwachungszonen werden in folgendem Durchführungsbeschluss festgelegt:
 
-| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse<br>mit Publikationsdaten |
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2020/1809 | Durchführungsbeschluss (EU) 2020/1809 der Kommission vom 30. November 2020 betreffend bestimmte Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 402 vom 1.12.2020, S. 144; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/450, ABl. L 88 vom 15.3.2021, S. 1 |
+| Durchführungsbeschluss (EU) 2020/1809 | Durchführungsbeschluss (EU) 2020/1809 der Kommission vom 30. November 2020 betreffend bestimmte Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 402 vom 1.12.2020, S. 144; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/489, ABl. L 101 vom 23.3.2021, S. 2 |
 
 Der Durchführungsbeschluss listet im Anhang die Schutz- und Überwachungszonen folgendermassen auf:
 
@@ -98,17 +98,9 @@ Dänemark
 
 Deutschland
 
-Estland
-
 Frankreich
 
-Italien
-
-Niederlande
-
 Polen
-
-Rumänien
 
 Schweden
 
@@ -120,6 +112,6 @@ Tschechien
 [^4]: Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234.
 [^5]: Richtlinie 2005/94/EG des Rates vom 20. Dezember 2005 mit Gemeinschaftsmassnahmen zur Bekämpfung der Aviären Influenza und zur Aufhebung der Richtlinie 92/40/EWG, ABl. L 10 vom 14.1.2006, S. 16; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/662, ABl. L 110 vom 30.4.2018, S. 134.
 [^6]: Siehe Fussnote zu Art. 3 Abs. 2 Bst. a.
-[^7]: Fassung gemäss Ziff. I der V des BLV vom 17. März 2021, in Kraft seit 19. März 2021 (AS 2021 149).
-[^8]: Durchführungsbeschluss (EU) 2020/1809 der Kommission vom 30. November 2020 betreffend bestimmte Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 402 vom 1.12.2020, S. 144; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/450, ABl. L 88 vom 15.3.2021, S. 1.
+[^7]: Fassung gemäss Ziff. I der V des BLV vom 31. März 2021, in Kraft seit 2. April 2021 (AS 2021 190).
+[^8]: Durchführungsbeschluss (EU) 2020/1809 der Kommission vom 30. November 2020 betreffend bestimmte Massnahmen zum Schutz vor Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 402 vom 1.12.2020, S. 144; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/489, ABl. L 101 vom 23.3.2021, S. 2.
 [^9]: [AS 2020 153 4929]
