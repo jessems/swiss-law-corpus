@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210401-it-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210402/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210402-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 1° aprile 2021)
+del 19 giugno 2020 (Stato 2 aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -428,17 +428,48 @@ In caso di assemblee di società, l’organizzatore può disporre, a prescindere
 
 <sup>2</sup> L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al più tardi quattro giorni prima della manifestazione.[^62]
 
-# Capitolo 4a:[^63]
+# Capitolo 4a:[^63] Provvedimenti per proteggere i lavoratori particolarmente a rischio
 
 ###### Art. 27a
+
+<sup>1</sup> Il datore di lavoro permette ai lavoratori particolarmente a rischio di adempiere da casa i loro obblighi lavorativi. Adotta provvedimenti organizzativi e tecnici idonei a tal fine. Per l’adempimento da casa dei loro obblighi lavorativi disposto in virtù della presente disposizione, ai lavoratori non è dovuta alcuna indennità per spese.
+
+<sup>2</sup> Se non è possibile adempiere da casa gli obblighi lavorativi abituali, il datore di lavoro assegna al lavoratore interessato, in deroga al contratto di lavoro e senza modifica della retribuzione, un lavoro alternativo equivalente che può essere svolto da casa.
+
+<sup>3</sup>
+
+Se, per motivi aziendali, è indispensabile la totale o parziale presenza sul posto di lavoratori particolarmente a rischio, questi ultimi possono essere occupati nella loro attività abituale sul posto se sono adempiute le seguenti condizioni:
+
+- a. la postazione di lavoro è organizzata in modo da evitare qualsiasi contatto stretto con altre persone, in particolare mediante la messa a disposizione di uno spazio individuale o di uno spazio di lavoro chiaramente delimitato; oppure
+- b. nei casi in cui non è sempre possibile evitare un contatto stretto, sono adottati ulteriori provvedimenti di protezione secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale).
+
+<sup>4</sup> Se non è possibile occupare i lavoratori interessati secondo i capoversi 1–3, il datore di lavoro assegna loro, in deroga al contratto di lavoro e senza modifica della retribuzione, un lavoro alternativo equivalente sul posto per il quale sono adempiute le condizioni di cui al capoverso 3 lettere a e b.
+
+<sup>5</sup> Prima di adottare i provvedimenti previsti, il datore di lavoro sente i lavoratori interessati. Documenta per scritto i provvedimenti decisi e li comunica in modo adeguato ai lavoratori.
+
+<sup>6</sup> I lavoratori interessati possono rifiutare un lavoro assegnato loro se il datore di lavoro non adempie le condizioni di cui ai capoversi 1−4 o se, per motivi particolari, considerano troppo elevato il rischio di contagio da coronavirus per sé stessi malgrado i provvedimenti adottati dal datore di lavoro secondo i capoversi 3 e 4. Il datore di lavoro può esigere un certificato medico.
+
+<sup>7</sup> Se non è possibile occupare i lavoratori interessati secondo i capoversi 1−4 oppure se questi rifiutano il lavoro loro assegnato secondo il capoverso 6, il datore di lavoro li esenta dall’obbligo di lavorare con continuazione del pagamento dello stipendio.
+
+<sup>8</sup> I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
+
+<sup>9</sup> Al diritto all’indennità per perdita di guadagno per il coronavirus si applica l’articolo 2 capoverso 3<sup>quater</sup> dell’ordinanza COVID-19 perdita di guadagno del 20 marzo 2020[^64].
+
+<sup>10</sup> Sono considerate particolarmente a rischio le donne incinte e le persone non vaccinate contro il COVID-19 e che soffrono in particolare delle seguenti patologie: ipertensione arteriosa, diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, malattie o terapie che indeboliscono il sistema immunitario, cancro, obesità.
+
+<sup>11</sup> Le patologie di cui al capoverso 10 sono precisate nell’allegato 7 in base a criteri medici. L’elenco di questi criteri non è esaustivo. È fatta salva la valutazione clinica del rischio nel singolo caso.
+
+<sup>12</sup> L’UFSP aggiorna costantemente l’allegato 7.
+
+<sup>13</sup> Alla protezione generale dei lavoratori si applica l’articolo 10 dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^65].
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 28 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 2020[^64] è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 2020[^66] è abrogata.
 
-###### Art. 28a[^65] Disposizione transitoria della modifica dell’11 settembre 2020
+###### Art. 28a[^67] Disposizione transitoria della modifica dell’11 settembre 2020
 
 I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24 del diritto anteriore possono continuare a essere immessi in commercio fino al 30 giugno 2021.
 
@@ -446,11 +477,11 @@ I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24
 
 <sup>1</sup> La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
 
-<sup>2</sup> Si applica fino al 13 settembre 2020.[^66]
+<sup>2</sup> Si applica fino al 13 settembre 2020.[^68]
 
-<sup>3</sup> ...[^67]
+<sup>3</sup> ...[^69]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021.[^68]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021.[^70]
 
 Allegato 1
 
@@ -540,7 +571,7 @@ Allegato 4
 - 44. Immunoterapia contro il COVID-19
 - 45. Gas medicinali
 
-## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^69] <br>relativa ai dispositivi medici
+## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^71] <br>relativa ai dispositivi medici
 
 - 1. Respiratori
 - 2. Apparecchi di monitoraggio per la medicina intensiva
@@ -554,7 +585,7 @@ Allegato 4
 
 ## 3. Dispositivi di protezione individuale e altri dispositivi
 
-### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanza <br>del 25 ottobre 2017[^70] sui DPI
+### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanza <br>del 25 ottobre 2017[^72] sui DPI
 
 - 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 - 2. Camici protettivi
@@ -634,8 +665,8 @@ Allegato 6
   La Confederazione assume le spese per le analisi di biologia molecolare per il SARS-CoV-2 soltanto nei seguenti casi:
   - a. per le persone sintomatiche;
   - b. per i contatti in quarantena;
-  - c. per le persone che desiderano concludere anticipatamente la quarantena dei contatti secondo l’articolo 3*e* dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^71];
-  - d. per le persone che desiderano concludere anticipatamente la quarantena per le persone in entrata secondo l’articolo 7 capoverso 4 dell’ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori del 27 gennaio 2021[^72];
+  - c. per le persone che desiderano concludere anticipatamente la quarantena dei contatti secondo l’articolo 3*e* dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^73];
+  - d. per le persone che desiderano concludere anticipatamente la quarantena per le persone in entrata secondo l’articolo 7 capoverso 4 dell’ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori del 27 gennaio 2021[^74];
   - e. per le persone informate dall’app SwissCovid di essere potenzialmente entrate in contatto stretto con una persona infettata dal SARS-CoV-2; la Confederazione assume le spese per un singolo test, eseguito al più presto a partire dal quinto giorno dopo la segnalazione dell’app SwissCovid;
   - f. per le persone domiciliate all’estero che lavorano o seguono una formazione in Svizzera, se per entrare nello Stato estero di residenza è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
   - g. per le persone domiciliate in Svizzera che lavorano o seguono una formazione all’estero, se per entrare nello Stato estero è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
@@ -650,16 +681,16 @@ Allegato 6
   - a.
     per il prelievo del campione:
     - 1.
-      dai seguenti fornitori di prestazioni secondo la LAMal[^73]:
+      dai seguenti fornitori di prestazioni secondo la LAMal[^75]:
       - – medici
       - – farmacisti
       - – ospedali
-      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^74] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
+      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^76] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
       - – case di cura
       - – organizzazioni di cure e d’aiuto a domicilio,
     - 2. da centri di test gestiti dal Cantone o su suo incarico,
     - 3. da istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale,
-    - 4. da assistenti secondo la LAI[^75];
+    - 4. da assistenti secondo la LAI[^77];
   - b. per l’analisi, da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
 - 1.1.3
   Per le analisi di biologia molecolare per il SARS-CoV-2 assume al massimo 156 franchi. Questo importo comprende le prestazioni e i costi seguenti:
@@ -840,7 +871,7 @@ Allegato 6
 - 1.6.1 La Confederazione assume le spese per il sequenziamento diagnostico del SARS-CoV-2 solo in caso di sospetto fondato della presenza di una variante preoccupante per la quale non è stato ancora stabilito o disponibile alcun metodo di screening e solo su ordine specifico del servizio cantonale competente.
 - 1.6.2.
   Assume le spese soltanto se le prestazioni sono fornite da:
-  - a. laboratori di diagnostica microbiologica con un accreditamento in sequenziamento rilasciato dal Servizio di accreditamento svizzero (SAS)<sup>[^76]</sup>;
+  - a. laboratori di diagnostica microbiologica con un accreditamento in sequenziamento rilasciato dal Servizio di accreditamento svizzero (SAS)<sup>[^78]</sup>;
   - b. laboratori di riferimento che soddisfano i requisiti dell’articolo 17 LEp.
 - 1.6.3. Per il sequenziamento del SARS-CoV-2 assume al massimo 243.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
 
@@ -998,11 +1029,60 @@ Allegato 7
 
 Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio particolare soltanto per determinate categorie di persone adulte. I criteri seguenti si riferiscono pertanto unicamente a persone adulte.
 
-## 1. e 2. ...
+## 1. Ipertensione arteriosa
+
+- – Ipertensione arteriosa con danno agli organi bersaglio
+- – Ipertensione arteriosa resistente alla terapia
+
+## 2. Malattie cardiovascolari
+
+### 2.1 Criteri generali
+
+- – Pazienti con dispnea della classe funzionale NYHA II–IV e NT-pro BNP > 125 pg/ml
+- – Pazienti con almeno due fattori di rischio cardiovascolare (di cui uno è il diabete o l’ipertensione arteriosa)
+- – Ictus cerebrale pregresso e/o vascolopatia sintomatica
+- – Insufficienza renale cronica (stadio 3, GFR < 60 ml/min)
+
+### 2.2 Altri criteri
+
+#### 2.2.1 Cardiopatie coronariche
+
+- – Infarto miocardico (STEMI e NSTEMI) negli ultimi dodici mesi
+- – Sindrome coronarica cronica sintomatica, nonostante la terapia farmacologica (indipendentemente da un’eventuale precedente rivascolarizzazione)
+
+#### 2.2.2 Malattie delle valvole cardiache
+
+- – Stenosi da moderata a severa o severa e/o rigurgito valvolare, in aggiunta ad almeno un criterio generale
+- – Tutte le sostituzioni valvolari chirurgiche o percutanee, in aggiunta ad almeno un criterio generale
+
+#### 2.2.3 Insufficienza cardiaca
+
+- – Pazienti con dispnea della classe funzionale NYHA II–IV o NT-pro BNP > 125 pg/ml, nonostante la terapia farmacologica per tutti i valori LVEF (HFpEF, HFmrEF, HFrEF)
+- – Cardiomiopatie di tutte le eziologie
+- – Ipertensione arteriosa polmonare
+
+#### 2.2.4 Aritmie cardiache
+
+- – Fibrillazione atriale con un punteggio CHA2DS2-VASc pari ad almeno 2
+- – Precedente impianto di un pacemaker cardiaco (incl. ICD e/o CRT), in aggiunta a un criterio generale
+
+#### 2.2.5 Cardiopatie congenite dell’adulto
+
+- – Cardiopatia congenita dopo valutazione individuale da parte del cardiologo curante
 
 ## 3. Malattie croniche dei polmoni e delle vie respiratorie
 
+- – Malattie polmonari ostruttive croniche allo stadio GOLD II–IV
+- – Enfisema polmonare
+- – Forme di asma bronchiale particolarmente severe e non controllate
 - – Pneumopatie interstiziali / fibrosi polmonare
+- – Cancro attivo ai polmoni
+- – Ipertensione arteriosa polmonare
+- – Malattia vascolare polmonare
+- – Sarcoidosi attiva
+- – Fibrosi cistica
+- – Infezioni polmonari croniche (micobatteriosi atipiche, bronchiectasie ecc.)
+- – Pazienti sottoposti a respirazione artificiale
 - – Malattie che riducono gravemente la capacità polmonare
 
 ## 4. Diabete
@@ -1012,12 +1092,28 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 ## 5. Malattie o terapie che indeboliscono il sistema immunitario
 
 - – Immunosoppressione grave (p. es. infezione da HIV con un numero di linfociti T CD4+ < 200/µl)
+- – Neutropenia (< 1000 neutrofili/µl) durante ≥ 1 settimana
+- – Linfocitopenia (< 200 linfociti/µl)
+- – Immunodeficienze ereditarie
 - – Assunzione di medicamenti che sopprimono la risposta immunitaria (p. es. assunzione prolungata di glucocorticoidi (equivalente di prednisolone > 20 mg/giorno), anticorpi monoclonali, citostatici, terapie biologiche ecc.)
+- – Linfomi aggressivi (tutti i tipi)
+- – Leucemia linfatica acuta
+- – Leucemia mieloide acuta
+- – Leucemia promielocitica acuta
+- – Leucemia prolinfocitica a cellule T
+- – Linfomi primari del sistema nervoso centrale
+- – Trapianto di cellule staminali
+- – Amiloidosi (amiloidosi da catene leggere (AL))
+- – Leucemia linfatica cronica
+- – Mieloma multiplo
+- – Anemia falciforme
 - – Trapianto di midollo osseo
 - – Trapianto di organi
 - – Persone in lista d’attesa per un trapianto
 
-## 6. ...
+## 6. Cancro
+
+- – Malattie tumorali in corso di trattamento medico
 
 ## 7. Obesità
 
@@ -1030,6 +1126,8 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 ### 9. Nefropatia
 
 - – Insufficienza renale cronica, a partire da GFR < 60 ml/min
+
+### 10. Trisomia 21
 
 [^1]: RS 818.102
 [^2]: RS 812.21
@@ -1093,17 +1191,19 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^60]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^61]: RS 832.112.31
 [^62]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^63]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 apr. 2021 (RU 2021 5, 109, 167).
-[^64]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
-[^65]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
-[^66]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
-[^67]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-[^68]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^69]: RS 812.213
-[^70]: RS 930.115
-[^71]: RS 818.101.26
-[^72]: RS 818.101.27
-[^73]: RS 832.10
-[^74]: RS 832.102
-[^75]: RS 831.20
-[^76]: L’elenco del SAS dei laboratori di diagnostica accreditati in Svizzera con esperienza nel sequenziamento di campioni microbiologici è consultabile su www.sas.admin.ch.
+[^63]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 apr. 2021 (RU 2021 5, 109, 167).
+[^64]: RS 830.31
+[^65]: RS 818.101.26
+[^66]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
+[^67]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
+[^68]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
+[^69]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+[^70]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
+[^71]: RS 812.213
+[^72]: RS 930.115
+[^73]: RS 818.101.26
+[^74]: RS 818.101.27
+[^75]: RS 832.10
+[^76]: RS 832.102
+[^77]: RS 831.20
+[^78]: L’elenco del SAS dei laboratori di diagnostica accreditati in Svizzera con esperienza nel sequenziamento di campioni microbiologici è consultabile su www.sas.admin.ch.
