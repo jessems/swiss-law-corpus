@@ -1,16 +1,16 @@
 ---
 jurisdiction: "TI"
 number: "909.100"
-title: "Decreto legislativo urgente sullo stanziamento di un credito lordo di 75.6 milioni di franchi e netto di 24.52 milioni di franchi per l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura dei costi sostenuti dai beneficiari per i costi di revisione e per le prestazioni fornite dalla Cooperativa di fideiussione CFSud"
+title: "Legge sullo stanziamento di un credito lordo di 75.6 milioni di franchi e netto di 24.52 milioni di franchi per l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura dei costi sostenuti dai beneficiari per i costi di revisione e per le prestazioni fornite dalla Cooperativa di fideiussione CFSud"
 lang: "it"
-version: "2021-01-29"
-source: "https://www.lexfind.ch/tolv/195113/it"
+version: "2021-04-02"
+source: "https://www.lexfind.ch/tolv/200936/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33310"
 format: "pdf"
 ---
 
 909.100
-Decreto legislativo urgente
+Legge
 sullo stanziamento di un credito lordo di 75.6 milioni di franchi e netto di
 24.52 milioni di franchi per l’adozione di misure a favore dei casi di rigore ai
 sensi dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura
@@ -22,19 +22,19 @@ DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 23 dicembre 2020 n. 7948 del Consiglio di Stato,
 decreta:
 Scopo
-1Il presente decreto legislativo disciplina i finanziamenti concessi nei casi di rigore alle
+1La presente legge disciplina i finanziamenti concessi nei casi di rigore alle imprese che, a
 Art. 1
-imprese che, a causa della natura delle loro attività economiche, sono particolarmente colpite dalle
-conseguenze dell’epidemia di COVID-19.
-2Per quanto non regolato nel presente decreto legislativo vale quanto stabilito dall’art. 12 della legge
-federale sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all’epidemia di
-COVID-19 del 25 settembre 2020 (legge COVID-19) e dall’ordinanza sui provvedimenti per i casi di
-rigore concernenti le imprese in relazione all’epidemia di COVID-19 del 25 novembre 2020
-(ordinanza COVID-19 sui casi di rigore).
+causa della natura delle loro attività economiche, sono particolarmente colpite dalle conseguenze
+dell’epidemia di COVID-19.
+2Per quanto non regolato nella presente legge vale quanto stabilito dall’art. 12 della legge federale
+sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all’epidemia di COVID-19 del
+25 settembre 2020 (legge COVID-19) e dall’ordinanza sui provvedimenti per i casi di rigore concernenti
+le imprese in relazione all’epidemia di COVID-19 del 25 novembre 2020 (ordinanza COVID-19 sui casi
+di rigore).
 Competenze
 Art. 2
 Il Consiglio di Stato:
-a) emana le norme d’esecuzione e designa le autorità competenti per lo svolgimento dei compiti
+a) emana le norme di esecuzione e designa le autorità competenti per lo svolgimento dei compiti
 conferiti al Cantone dalle norme federali;
 b) stipula il contratto con la Segreteria di Stato dell’economia (SECO);
 c) stipula un accordo con la cooperativa di fideiussione CFSud per la gestione amministrativa
@@ -63,15 +63,15 @@ b) una fideiussione per una durata massima di 10 anni.
 Limitazione dell’impiego
 1L’impresa beneficiaria deve rispettare la limitazione dell’impiego di cui all’art. 6
 Art. 5
-dell’ordinanza COVID-19 sui casi di rigore.
+dell’ordinanza COVID-19 casi di rigore.
 2L’impresa beneficiaria è tenuta ad adottare tutte le misure atte a evitare un impiego dei fondi che
 possa mettere in pericolo la continuità aziendale.
 
 1
 
 909.100
-3Il divieto d’impiego decade dopo il rimborso integrale di mutui o di crediti garantiti, in caso di
-rimborso volontario di contributi a fondo perso o alla scadenza del periodo di monitoraggio.
+3Il divieto d’impiego decade dopo il rimborso integrale di mutui o di crediti garantiti, in caso di rimborso
+volontario di contributi a fondo perso o alla scadenza del periodo di monitoraggio.
 
 Contributo a fondo perso
 Art. 6
@@ -96,8 +96,9 @@ Art. 7
 a) attestare il rispetto dei requisiti di legge mediante la compilazione di un modulo elettronico di
 autovalutazione;
 b) rivolgersi, in caso di esito positivo del processo di autocertificazione e se così richiesto dalle
-norme d’esecuzione, a un’impresa di revisione con abilitazione dell’ASR che effettuerà le
-verifiche stabilite dal Consiglio di Stato e ne certificherà la correttezza;
+norme d’esecuzione, a un’impresa di revisione con abilitazione dell’ASR (Autorità federale di
+sorveglianza dei revisori), che effettuerà le verifiche stabilite dal Consiglio di Stato e ne
+certificherà la correttezza;
 c) inoltrare la propria richiesta di contributo o di fideiussione in via digitale, secondo le modalità
 definite dall’autorità preposta dal Consiglio di Stato.
 2In caso di dubbio in merito alla possibilità di rientrare tra i beneficiari degli aiuti di cui all’art. 3, l’impresa
@@ -120,13 +121,13 @@ fondi solo nella misura in cui fossero esclusivamente a carico della Confederazi
 i costi dell’impresa di revisione. Per le prestazioni della cooperativa di fideiussione CFSud è prevista
 la copertura delle spese effettive, secondo quanto stabilito nell’accordo di cui all’art. 2 lett. b.
 3Per i costi interni di gestione delle misure dei casi di rigore sono stanziati 1.2 milioni di franchi.
-4Le spese e i rimborsi di cui sopra sono registrati sul conto di gestione corrente del Dipartimento
-delle finanze e dell’economia.
+4Le spese e i rimborsi di cui sopra sono registrati sul conto di gestione corrente del Dipartimento delle
+finanze e dell’economia.
 Obbligo di informare e assistenza da altre autorità
 1Con l’inoltro della richiesta l’impresa richiedente autorizza l’autorità preposta, oltre a
 Art. 9
-quanto stabilito dall’art. 12a della legge COVID-19, a richiedere ai Comuni qualunque informazione
-e documento utile ai fini di valutare le richieste di sussidio e di effettuare le successive verifiche per
+quanto stabilito dall’art. 12a della legge COVID-19, a richiedere ai Comuni qualunque informazione e
+documento utile ai fini di valutare le richieste di sussidio e di effettuare le successive verifiche per
 prevenire, lottare e perseguire gli abusi.
 
 2
@@ -142,14 +143,14 @@ Art. 10
 all’impiego. Il Consiglio di Stato definisce i particolari.
 2L’autorità cantonale preposta può procedere a campione a una verifica del rispetto delle limitazioni.
 Restituzione
-1Chiunque viola le prescrizioni della legge o dell’ordinanza federale nonché del presente
+1Chiunque viola le prescrizioni della legge o dell’ordinanza federale nonché della presente
 Art. 11
-decreto o delle sue disposizioni esecutive è di principio tenuto alla restituzione del sussidio.
-2L’obbligo di restituzione e il termine per la comminatoria della sanzione si estingue dopo 5 anni
-dalla decisione di concessione del contributo a fondo perso o dopo 10 anni dalla decisione di
-concessione della fideiussione.
-Disposizioni penali
-1Chiunque:
+legge o delle sue disposizioni esecutive è di principio tenuto alla restituzione del sussidio.
+2L’obbligo di restituzione e il termine per la comminatoria della sanzione si estingue dopo 5 anni dalla
+decisione di concessione del contributo a fondo perso o dopo 10 anni dalla decisione di concessione
+della fideiussione.
+Disposizione penale
+1Chiunque
 Art. 12
 a) in violazione dell’obbligo di dare informazioni, rifiuta di darle o fornisce scientemente
 informazioni false o
@@ -158,20 +159,20 @@ b) si oppone al controllo dell’autorità competente o lo impedisce in altro mo
 delitto per il quale il Codice penale svizzero commina una pena più grave.
 2Alle disposizioni penali si applica la parte generale del Codice penale svizzero.
 3La procedura è regolata dalla legge di procedura per le contravvenzioni del 20 aprile 2010.
-Entrata in vigore
-1ll presente decreto legislativo, giudicato di natura urgente, è pubblicato nel Bollettino
+Abrogazione
 Art. 13
-ufficiale delle leggi.
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.1
-3Il presente decreto legislativo decade all’entrata in vigore della legge sullo stanziamento di un
-credito lordo di 75.6 milioni di franchi e netto di 24.52 milioni di franchi per l’adozione di misure a
-favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura
-dei costi sostenuti dai beneficiari per i costi di revisione e per le prestazioni fornite dalla Cooperativa
-di fideiussione CFSud o al più tardi il 31 dicembre 2021; esso non può essere rinnovato in via
-d’urgenza.
-Pubblicato nel BU 2021, 46.
+Il decreto legislativo urgente sullo stanziamento di un credito lordo di 75.6 milioni di
+franchi e netto di 24.52 milioni di franchi per l’adozione di misure a favore dei casi di rigore ai sensi
+dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura dei costi sostenuti dai
+beneficiari per i costi di revisione e per le prestazioni fornite dalla Cooperativa di fideiussione CFSud
+del 25 gennaio 2021 è abrogato e sostituito dalla presente legge.
+Entrata in vigore
+Art. 14
+Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
+nel Bollettino ufficiale delle leggi ed entra in vigore immediatamente.1
+Pubblicato nel BU 2021, 100.
 
 1
 
-Entrata in vigore: 29 gennaio 2021 - BU 2021, 46.
+Entrata in vigore: 2 aprile 2021 - BU 2021, 100.
 3
