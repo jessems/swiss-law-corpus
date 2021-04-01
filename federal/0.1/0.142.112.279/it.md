@@ -4,24 +4,26 @@ sr: "0.142.112.279"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/709"
 title: "Accordo del 26 settembre 2014 di cooperazione tra il Consiglio federale svizzero e il Governo della Repubblica del Camerun in materia di migrazione (con allegati)"
 lang: "it"
-version: "2014-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/709/20140926/it/xml/fedlex-data-admin-ch-eli-cc-2014-709-20140926-it-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/709/20210402/it/xml/fedlex-data-admin-ch-eli-cc-2014-709-20210402-it-xml-5.xml"
 format: "akn"
 ---
 
 0.142.112.279
 
-Traduzione*[^1]*
+Traduzione
 
-Accordo<br>di cooperazione tra il Consiglio federale svizzero<br>e il Governo della Repubblica del Camerun<br>in materia di migrazione
+Accordo<br>di cooperazione tra il Consiglio federale svizzero <br>e il Governo della Repubblica del Camerun <br>in materia di migrazione
 
 Concluso il 26 settembre 2014
 
 Applicato provvisoriamente dalla Svizzera dal 26 settembre 2014
 
-(Stato 26 settembre 2014)
+Entrato in vigore con scambio di note del 19 febbraio/3 marzo 2021 il 2 aprile 2021[^1]
 
-Il Consiglio federale Svizzero<br>e<br>il Governo della Repubblica del Camerun,
+(Stato 2 aprile 2021)
+
+Il Consiglio federale Svizzero <br>e <br>il Governo della Repubblica del Camerun,
 
 di seguito chiamati «Parti contraenti»;
 
@@ -71,7 +73,7 @@ Nell’ambito del presente Accordo, i termini e le espressioni menzionati qui di
 
 Nei limiti della propria legislazione nazionale, ciascuna Parte contraente agevola l’entrata sul proprio territorio dei cittadini dell’altra Parte contraente per soggiorni con o senza attività lucrativa.
 
-# Capitolo III: Riammissione dei cittadini delle Parti contraenti<br>in situazione irregolare
+# Capitolo III: Riammissione dei cittadini delle Parti contraenti in situazione irregolare
 
 ###### Art. 5 Riammissione dei rispettivi cittadini
 
@@ -261,9 +263,8 @@ Ogni controversia scaturita dall’interpretazione o dall’attuazione del prese
 
 Fatto a Yaoundé, il 26 settembre 2014 in due (2) esemplari originali nelle lingue francese e inglese, entrambi i testi facenti ugualmente fede.
 
-| Per il<br>Consiglio federale svizzero: | Per il<br>Governo della Repubblica del Camerun: |
+| Per il<br>Consiglio federale svizzero: Simonetta Sommaruga | Per il<br>Governo della Repubblica del Camerun: Adoum Gargoum |
 |---|---|
-| Simonetta Sommaruga | Adoum Gargoum |
 
 Allegato I
 
@@ -323,7 +324,7 @@ Il presente Allegato determina le misure d’aiuto al ritorno di cui nel present
 - – la perizia tecnica volta a garantire la sicurezza dei documenti nazionali di legittimazione;
 - – il consolidamento delle rispettive capacità di combattere la migrazione illegale e il traffico di esseri umani.
 
-[^1]: RU 2014 4313 Dal testo originale francese.
+[^1]: RU 2014 4313 RU 2021 241
 [^2]: RS 0.142.30
 [^3]: RS 0.142.301
 [^4]: RS 0.103.2

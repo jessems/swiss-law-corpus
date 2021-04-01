@@ -4,8 +4,8 @@ sr: "0.142.112.279"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/709"
 title: "Accord du 26 septembre 2014 de coopération entre le Conseil fédéral suisse et le Gouvernement de la République du Cameroun en matière de migration (avec annexes)"
 lang: "fr"
-version: "2014-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/709/20140926/fr/xml/fedlex-data-admin-ch-eli-cc-2014-709-20140926-fr-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/709/20210402/fr/xml/fedlex-data-admin-ch-eli-cc-2014-709-20210402-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -15,33 +15,35 @@ RO **2014**4313
 
 Texte original
 
-Accord<br>de coopération entre le Conseil fédéral suisse et<br>le Gouvernement de la République du Cameroun<br>en matière de migration
+Accord<br>de coopération entre le Conseil fédéral suisse et <br>le Gouvernement de la République du Cameroun <br>en matière de migration
 
 Conclu le 26 septembre 2014
 
 Appliqué provisoirement par la Suisse depuis le 26 septembre 2014
 
-(Etat le 26 septembre 2014)
+Entré en vigueur par échange de notes des 19 février et 3 mars 2021 le 2 avril 2021[^1]
 
-Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République du Cameroun,
+(État le 2 avril 2021)
+
+Le Conseil fédéral suisse <br>et <br>le Gouvernement de la République du Cameroun,
 
 ci-après dénommés «les Parties contractantes»;
 
-considérant les excellentes relations d’amitié et de coopération qui existent entre les deux pays;
+considérant les excellentes relations d’amitié et de coopération qui existent entre les deux pays,
 
-désireux de promouvoir un partenariat mutuellement avantageux pour le développement des deux pays;
+désireux de promouvoir un partenariat mutuellement avantageux pour le développement des deux pays,
 
-convaincus que les flux migratoires contribuent au rapprochement entre les peuples et que leur gestion concertée constitue un facteur de développement économique, social et culturel pour les pays concernés;
+convaincus que les flux migratoires contribuent au rapprochement entre les peuples et que leur gestion concertée constitue un facteur de développement économique, social et culturel pour les pays concernés,
 
-désireux d’encourager les relations entre les deux pays par le dialogue, facteur déterminant de prévention et de lutte contre la migration irrégulière et les activités criminelles connexes;
+désireux d’encourager les relations entre les deux pays par le dialogue, facteur déterminant de prévention et de lutte contre la migration irrégulière et les activités criminelles connexes,
 
-reconnaissant que la protection efficace des droits des migrants est l’une des principales composantes de la gestion de la migration, particulièrement la stricte application des dispositions pertinentes des instruments juridiques internationaux relatifs aux droits de l’homme;
+reconnaissant que la protection efficace des droits des migrants est l’une des principales composantes de la gestion de la migration, particulièrement la stricte application des dispositions pertinentes des instruments juridiques internationaux relatifs aux droits de l’homme,
 
-reconnaissant que la lutte contre la migration irrégulière et les retours des personnes ne doivent pas être abordés uniquement sous l’angle de la sécurité, mais qu’ils doivent également se baser sur l’intégration de la migration dans les stratégies de développement;
+reconnaissant que la lutte contre la migration irrégulière et les retours des personnes ne doivent pas être abordés uniquement sous l’angle de la sécurité, mais qu’ils doivent également se baser sur l’intégration de la migration dans les stratégies de développement,
 
-soucieux d’encourager le retour volontaire dans la dignité, de faciliter la réinstallation et la réintégration des ressortissants retournant volontairement dans leur pays d’origine;
+soucieux d’encourager le retour volontaire dans la dignité, de faciliter la réinstallation et la réintégration des ressortissants retournant volontairement dans leur pays d’origine,
 
-mus par la volonté d’appliquer, dans l’intérêt des migrants et dans l’intérêt commun, les règles régissant la circulation et le séjour des personnes entre les Parties contractantes;
+mus par la volonté d’appliquer, dans l’intérêt des migrants et dans l’intérêt commun, les règles régissant la circulation et le séjour des personnes entre les Parties contractantes,
 
 sont convenus de ce qui suit:
 
@@ -102,7 +104,7 @@ La demande de réadmission d’un ressortissant d’une Partie contractante, pr�
 
 <sup>2.</sup> Lorsque la nationalité de la personne concernée est présumée sur la base des éléments mentionnés au par. 2 de l’Annexe I du présent Accord, la représentation diplomatique ou consulaire de la Partie contractante requise procède à l’audition de la personne concernée, en collaboration avec les services compétents de la Partie contractante requérante, conformément aux dispositions de l’art. 6, par. 3 ci-dessus.
 
-<sup>3.</sup> A l’issue de l’audition, un procès-verbal est établi et signé par un représentant de la Partie contractante requise.
+<sup>3.</sup> À l’issue de l’audition, un procès-verbal est établi et signé par un représentant de la Partie contractante requise.
 
 <sup>4.</sup> S’il est établi que la personne concernée est de la nationalité de la Partie contractante requise, le document de voyage nécessaire (laissez-passer) est délivré dans les plus brefs délais possibles, sur demande de l’autorité compétente de la Partie contractante requérante, par la représentation diplomatique ou consulaire.
 
@@ -179,13 +181,13 @@ Les informations relatives aux données personnelles des ressortissants des Part
 
 <sup>2.</sup> Les données personnelles recueillies dans le cadre de la mise en œuvre du présent Accord sont protégées et leur usage est restreint à l’objet de cet Accord.
 
-###### Art. 16 Echange des données personnelles
+###### Art. 16 Échange des données personnelles
 
 Les données personnelles échangées en exécution du présent Accord sont traitées et protégées conformément notamment aux règles suivantes:
 
 - – la Partie contractante requise n’utilise les données personnelles communiquées qu’aux fins prévues par le présent Accord;
 - – chacune des Parties contractantes informe, à sa demande, l’autre Partie contractante sur l’utilisation des données personnelles communiquées;
-- – les données personnelles communiquées ne peuvent être traitées que par les Autorités compétentes pour l’exécution de l’Accord. Les données personnelles ne peuvent être transmises à d’autres Autorités de l’Etat ou à d’autres personnes qu’avec l’autorisation préalable écrite de la Partie contractante qui les a communiquées;
+- – les données personnelles communiquées ne peuvent être traitées que par les Autorités compétentes pour l’exécution de l’Accord. Les données personnelles ne peuvent être transmises à d’autres Autorités de l’État ou à d’autres personnes qu’avec l’autorisation préalable écrite de la Partie contractante qui les a communiquées;
 - – la Partie contractante requérante est tenue de s’assurer de l’exactitude des données à transmettre ainsi que de la nécessité et de l’adéquation au but poursuivi par la communication. S’il s’avère que des données inexactes ont été transmises ou que la transmission était indue, le destinataire doit en être avisé immédiatement. Il est tenu de procéder à la rectification ou à la destruction de ces données;
 - – à sa demande, la personne concernée sera renseignée sur les données personnelles existant à son sujet et sur le mode d’utilisation prévu, dans les conditions définies par le droit national de la Partie contractante saisie par la personne concernée;
 - – les données personnelles transmises ne sont conservées qu’aussi longtemps que l’exige le but dans lequel elles ont été communiquées. Le contrôle du traitement et de l’utilisation et de la destruction de ces données est assuré conformément à la législation nationale de chacune des Parties contractantes;
@@ -223,10 +225,10 @@ Le Comité est chargé de:
 
 Le présent Accord n’affecte pas les obligations des Parties contractantes découlant notamment:
 
-- – de l’application de la Convention de Genève du 28 juillet 1951 relative au statut des réfugiés[^1], telle qu’amendée par le Protocole de New York du 31 janvier 1967[^2];
-- – de l’application des accords souscrits par les Parties contractantes dans le domaine de la protection des droits humains, en particulier du Pacte international relatif aux droits civils et politiques, adopté à New York le 16 décembre 1966[^3];
-- – de l’application de la Convention des Nations-Unies du 15 novembre 2000 contre la criminalité transnationale organisée[^4], y compris les deux Protocoles additionnels, l’un contre le trafic illicite de migrants par terre, air et mer[^5], et l’autre visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants[^6];
-- – de l’application des Conventions de Vienne sur les relations diplomatiques et consulaires respectivement du 18 avril 1961[^7] et du 24 avril 1963[^8];
+- – de l’application de la Convention de Genève du 28 juillet 1951 relative au statut des réfugiés[^2], telle qu’amendée par le Protocole de New York du 31 janvier 1967[^3];
+- – de l’application des accords souscrits par les Parties contractantes dans le domaine de la protection des droits humains, en particulier du Pacte international relatif aux droits civils et politiques, adopté à New York le 16 décembre 1966[^4];
+- – de l’application de la Convention des Nations-Unies du 15 novembre 2000 contre la criminalité transnationale organisée[^5], y compris les deux Protocoles additionnels, l’un contre le trafic illicite de migrants par terre, air et mer[^6], et l’autre visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants[^7];
+- – de l’application des Conventions de Vienne sur les relations diplomatiques et consulaires respectivement du 18 avril 1961[^8] et du 24 avril 1963[^9];
 - – de l’application des conventions internationales relatives à l’extradition.
 
 ###### Art. 20 Entrée en vigueur, durée, amendement et dénonciation
@@ -263,13 +265,12 @@ Tout différend relatif à l’interprétation, à l’application ou à la mise
 
 Fait à Yaoundé, le 26 septembre 2014 en deux (2) exemplaires originaux en langues française et anglaise, les deux versions faisant également foi.
 
-| Pour le<br>Conseil fédéral suisse: | Pour le Gouvernement<br>de la Republique du Cameroun: |
+| Pour le <br>Conseil fédéral suisse: Simonetta Sommaruga | Pour le Gouvernement <br>de la Republique du Cameroun: Adoum Gargoum |
 |---|---|
-| Simonetta Sommaruga | Adoum Gargoum |
 
 Annexe I
 
-# Eléments d’établissement de la nationalité
+# Éléments d’établissement de la nationalité
 
 La présente Annexe précise les éléments documentaires sur la base desquels est constaté l’établissement de la nationalité, et ceux en vertu desquels ladite nationalité est présumée.
 
@@ -325,11 +326,12 @@ La présente Annexe qui détermine les mesures de l’aide au retour visé au pr
 - – l’expertise technique visant à garantir la sécurité des documents nationaux d’identité;
 - – le renforcement des capacités de lutte contre la migration irrégulière et le trafic de personnes.
 
-[^1]: RS 0.142.30
-[^2]: RS 0.142.301
-[^3]: RS 0.103.2
-[^4]: RS 0.311.54
-[^5]: RS 0.311.541
-[^6]: RS 0.311.542
-[^7]: RS 0.191.01
-[^8]: RS 0.191.02
+[^1]: RO 2021 241
+[^2]: RS 0.142.30
+[^3]: RS 0.142.301
+[^4]: RS 0.103.2
+[^5]: RS 0.311.54
+[^6]: RS 0.311.541
+[^7]: RS 0.311.542
+[^8]: RS 0.191.01
+[^9]: RS 0.191.02
