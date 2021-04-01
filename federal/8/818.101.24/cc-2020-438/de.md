@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210401-de-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210402/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210402-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 1. April 2021)
+vom 19. Juni 2020 (Stand am 2. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1129,6 +1129,8 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 ### 9. Nierenerkrankung
 
 - – chronische Niereninsuffizienz ab GFR < 60 ml/min
+
+### 10. Trisomie 21
 
 [^1]: SR 818.102
 [^2]: SR 812.21

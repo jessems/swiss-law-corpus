@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210401/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210401-en-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210402/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210402-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 1 April 2021)
+of 19 June 2020 (Status as of 2 April 2021)
 
 The Swiss Federal Council,
 
@@ -1183,6 +1183,8 @@ According to the current state of science, a high risk can only be assumed for c
 ### 9. Kidney disease
 
 - – Chronic renal insufficiency from GFR < 60 ml/min
+
+### 10. Trisomy 21
 
 [^1]: SR 818.102
 [^2]: SR 812.21
