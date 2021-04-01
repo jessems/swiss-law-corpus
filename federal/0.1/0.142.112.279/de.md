@@ -4,8 +4,8 @@ sr: "0.142.112.279"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/709"
 title: "Abkommen vom 26. September 2014 zwischen dem schweizerischen Bundesrat und der Regierung der Republik Kamerun über die Zusammenarbeit im Bereich der Migration (mit Anhängen)"
 lang: "de"
-version: "2014-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/709/20140926/de/xml/fedlex-data-admin-ch-eli-cc-2014-709-20140926-de-xml-1.xml"
+version: "2021-04-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/709/20210402/de/xml/fedlex-data-admin-ch-eli-cc-2014-709-20210402-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,17 @@ format: "akn"
 
 AS **2014** 4313
 
-Übersetzung*[^1]*
+Übersetzung
 
-Abkommen<br>zwischen dem Schweizerischen Bundesrat und<br>der Regierung der Republik Kamerun über<br>die Zusammenarbeit im Bereich der Migration
+Abkommen<br>zwischen dem Schweizerischen Bundesrat und <br>der Regierung der Republik Kamerun über <br>die Zusammenarbeit im Bereich der Migration
 
 Abgeschlossen am 26. September 2014
 
 Von der Schweiz provisorisch angewendet seit 26. September 2014
 
-(Stand am 26. September 2014)
+In Kraft getreten durch Notenaustausch vom 19. Febr. und 3. März 2021 am 2. April 2021[^1]
+
+(Stand am 2. April 2021)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Kamerun,
 
@@ -263,9 +265,8 @@ Sollten sich aus der Auslegung, Anwendung oder Umsetzung dieses Abkommens Meinun
 
 Ausgefertigt in Yaoundé am 26. September 2014 in zwei (2) Originalfassungen in französischer und englischer Sprache, wobei jeder Wortlaut in gleicher Weise massgebend ist.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die <br>Regierung der Republik Kamerun: |
+| Für den <br>Schweizerischen Bundesrat: Simonetta Sommaruga | Für die <br>Regierung der Republik Kamerun: Adoum Gargoum |
 |---|---|
-| Simonetta Sommaruga | Adoum Gargoum |
 
 Anhang I
 
@@ -325,7 +326,7 @@ Dieser Anhang, der die Massnahmen der Rückkehrhilfe gemäss dem vorliegenden Ab
 - – das fachtechnische Wissen zur Gewährleistung der Sicherheit nationaler Identitätsausweise;
 - – die Verbesserung der Fähigkeit, die irreguläre Migration und den Menschenschmuggel zu bekämpfen.
 
-[^1]: Übersetzung des französischen Originaltextes.
+[^1]: AS 2021 241
 [^2]: SR 0.142.30
 [^3]: SR 0.142.301
 [^4]: SR 0.103.2
