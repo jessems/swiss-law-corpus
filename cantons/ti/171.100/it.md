@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "171.100"
 title: "Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato"
 lang: "it"
-version: "2020-12-04"
-source: "https://www.lexfind.ch/tolv/192160/it"
+version: "2021-04-02"
+source: "https://www.lexfind.ch/tolv/200933/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20102"
 format: "pdf"
 ---
@@ -1348,14 +1348,14 @@ Cpv. modificato dalla L 7.11.2016; in vigore dal 30.12.2016 - BU 2016, 527.
 Emendamento
 Art. 136 1L’emendamento è la proposta, formulata da un deputato o dal Consiglio di Stato, intesa
 a modificare il progetto in discussione.
-2Gli emendamenti devono essere presentati per iscritto entro le ore 12:00 del primo giorno della
-seduta.
+2Gli emendamenti devono essere presentati per iscritto entro le ore 12:00 del venerdì mattina che
+precede il primo giorno della seduta.45
 3Non possono essere presentati emendamenti al testo di un’iniziativa elaborata; è invece consentito
 presentare emendamenti al testo di un controprogetto all’iniziativa.
 4Su decisione dell’Ufficio presidenziale ed eventualmente su richiesta della Commissione
-competente, gli emendamenti devono essere presentati 3 giorni prima dell’inizio della seduta. Gli
-stessi sono subito trasmessi alla Commissione competente e ai deputati. Il termine non vale per
-emendamenti derivanti da quelli presentati entro il suddetto termine.
+competente, gli emendamenti devono essere presentati almeno 7 giorni prima dell’inizio della
+seduta. Gli stessi sono subito trasmessi alla Commissione competente e ai deputati. Il termine non
+vale per emendamenti derivanti da quelli presentati entro il suddetto termine.46
 Proposta d’ordine
 Art. 137 1Una proposta d’ordine (eccezione di incompetenza, sospensione o rinvio a una
 Commissione, all’Ufficio presidenziale o al Consiglio di Stato) ha la precedenza nella discussione e
@@ -1399,12 +1399,18 @@ complesso del progetto come elaborato dal Gran Consiglio.
 3Il Gran Consiglio decide sulla proposta di riesame.
 4Chiusa la discussione, si vota sul complesso e l’oggetto è accolto o respinto nel testo uscito dalle
 deliberazioni.
-5Al termine della votazione sul complesso, il Presidente, quando occorre, domanda al Consiglio di
-Stato se intende chiedere una seconda lettura.
+45
+46
 
 22
 
+Cpv. modificato dalla L 25.1.2021; in vigore dal 2.4.2021 - BU 2021, 103.
+Cpv. modificato dalla L 25.1.2021; in vigore dal 2.4.2021 - BU 2021, 103.
+
 171.100
+5Al termine della votazione sul complesso, il Presidente, quando occorre, domanda al Consiglio di
+Stato se intende chiedere una seconda lettura.
+
 Commissione di redazione
 Art. 141 1Chiusa la discussione sul complesso e prima della votazione finale, salvo che il progetto
 iniziale non sia stato variato, oppure che il Gran Consiglio decida altrimenti, ogni disegno di riforma
@@ -1436,7 +1442,7 @@ Art. 144 1Il Gran Consiglio decide a maggioranza assoluta dei votanti, salvo dis
 contraria della Costituzione o della legge.
 2In caso di parità di voti, la votazione si ripete senza discussione all’inizio della seduta successiva;
 verificandosi nuovamente parità, la proposta è considerata respinta.
-3Il Presidente, o chi ne fa le veci, non prende parte alle votazioni palesi.45
+3Il Presidente, o chi ne fa le veci, non prende parte alle votazioni palesi.47
 2. Urgenza
 Art. 145
 
@@ -1445,7 +1451,7 @@ Ogni decisione sull’urgenza deve raccogliere il voto affermativo di almeno 2/3
 Modo di votazione, maggioranza assoluta, computo dei voti, pubblicazione dei risultati
 Art. 146 1La votazione avviene in modo manifesto, a meno che la legge preveda lo scrutinio
 segreto.
-2…46
+2…48
 3La maggioranza assoluta equivale alla metà più 1 dei membri del Gran Consiglio.
 4La maggioranza assoluta dei votanti equivale al numero di voti che, raddoppiato, dà un totale
 superiore di almeno un’unità a quello dei voti computabili.
@@ -1456,23 +1462,22 @@ e il risultato della votazione appaiono su tabelloni elettronici.
 7Il risultato della votazione è pubblicato sotto forma di elenco nominativo; in forma cartacea solo
 quello sul complesso.
 8In caso di difetto dei dispositivi elettronici, la votazione avviene per appello nominale.
-Votazione eventuale
-Art. 147 1Quando vi sono più proposte, si procede per votazione eventuale.
 
-45
-46
+47
+48
 
 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 Cpv. abrogato dalla L 10.10.2016; in vigore dal 2.12.2016 - BU 2016, 485.
 23
 
 171.100
+Votazione eventuale
+Art. 147 1Quando vi sono più proposte, si procede per votazione eventuale.
 2Si mettono in votazione globalmente tutte le proposte, eliminando, in ogni susseguente votazione,
 quella che ha raggiunto il minor numero di voti affermativi.
 3In caso di parità, per determinare l’esclusa, si procede contrapponendo in votazione le proposte
 interessate. In caso di ulteriore parità si procede col sorteggio.
 4La proposta che ha raggiunto il maggior numero di consensi va messa in votazione finale.
-
 TITOLO XIII
 Servizi del Gran Consiglio
 Organizzazione
@@ -1524,14 +1529,14 @@ presidenziale. Esso può avvalersi della collaborazione dei servizi dell’ammin
 4Le decisioni riguardanti la disdetta del rapporto d’impiego del Segretario generale del Gran
 Consiglio sono di competenza del Gran Consiglio, su proposta dell’Ufficio presidenziale. Il Gran
 Consiglio decide, a scrutinio segreto, a maggioranza assoluta dei presenti.
-5Contro le decisioni di cui al presente articolo è dato ricorso al Tribunale cantonale amministrativo.
-6Il ricorso contro la disdetta non ha effetto sospensivo.
 24
 
 171.100
+5Contro le decisioni di cui al presente articolo è dato ricorso al Tribunale cantonale amministrativo.
+6Il ricorso contro la disdetta non ha effetto sospensivo.
 7Rimane riservata l’applicazione dell’art. 91 della legge sulla procedura amministrativa del 24
-settembre 2013 in caso di disdetta ingiustificata.
 
+settembre 2013 in caso di disdetta ingiustificata.
 TITOLO XIV
 Documentazione e verbali del Gran Consiglio
 Gestione dei documenti e della corrispondenza
@@ -1583,10 +1588,11 @@ tutelano la confidenzialità e la protezione dei dati.
 sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011. Le domande di accesso devono
 essere inoltrate all’Ufficio presidenziale o, trattandosi di documenti commissionali, alla Commissione
 interessata.
-Altri diritti dei deputati
 25
 
 171.100
+
+Altri diritti dei deputati
 Art. 159 L’Ufficio presidenziale stabilisce per ordinanza la documentazione e il materiale che deve
 essere distribuito ai deputati.
 TITOLO XV
@@ -1600,52 +1606,53 @@ Art. 161 1I gruppi parlamentari ricevono un contributo annuo di fr. 40’000.–
 supplemento di fr. 3’000.– per ogni deputato, versati secondo le modalità indicate da ogni gruppo.
 2I deputati che non costituiscono gruppo ricevono l’indennità annua pari al supplemento previsto per
 ogni deputato.
-Indennità di seduta47
+Indennità di seduta49
 Art. 162 1Ai deputati è versata un’indennità di seduta di fr. 200.– per le riunioni del Gran Consiglio,
 delle Commissioni e dei gruppi parlamentari.
 2Per le riunioni commissionali di durata superiore alle 2 ore è dovuta un’indennità aggiuntiva pro
 rata.
-3…48
-4…49
-Indennità per rapporti e attività speciali al servizio di una Commissione50
-Art. 16351 1L’Ufficio presidenziale del Gran Consiglio stabilisce le modalità di calcolo delle indennità
+3…50
+4…51
+Indennità per rapporti e attività speciali al servizio di una Commissione52
+Art. 16353 1L’Ufficio presidenziale del Gran Consiglio stabilisce le modalità di calcolo delle indennità
 per l’allestimento di rapporti e per l’espletamento di attività speciali al servizio di una Commissione.
 2L’ammontare dell’indennità per un determinato rapporto o una determinata attività speciale
 dev’essere approvato dal Presidente della Commissione e dal Presidente del Gran Consiglio.
 Indennità per compiti istituzionali o di rappresentanza
 1Al Presidente del Gran Consiglio è riconosciuta un’indennità per l’assolvimento di
-Art. 163a52
+Art. 163a54
 singoli compiti istituzionali o di rappresentanza, entro i limiti stabiliti dall’Ufficio presidenziale.
 2L’indennità di cui al cpv. 1 è riconosciuta anche ad altri deputati per l’assolvimento di compiti
 istituzionali o di rappresentanza su incarico dell’Ufficio presidenziale del Gran Consiglio.
 Indennità per i Presidenti
-Art. 164 1Al Presidente del Gran Consiglio è dovuta un’indennità di fr. 10’000.- all’anno.53
+Art. 164 1Al Presidente del Gran Consiglio è dovuta un’indennità di fr. 10’000.- all’anno.55
 2Ai Presidenti delle Commissioni è dovuta un’indennità di fr. 1’000.– all’anno, aumentata a fr. 2’000.–
 se il numero di riunioni è superiore a 20 all’anno.
 Spese di trasferta
 1Ogni deputato ha diritto al rimborso delle spese di trasferta per la partecipazione
-Art. 164a54
+Art. 164a56
 alle sedute, nonché per l’assolvimento, su incarico dell’Ufficio presidenziale o di una Commissione,
 di compiti strettamente connessi all’attività parlamentare.
 2L’indennità di viaggio per gli spostamenti nel Cantone corrisponde a quella riconosciuta dalla
 legislazione fiscale per gli spostamenti in auto; essa si riferisce al tragitto dal luogo di dimora al
 luogo di destinazione, e ritorno.
 3Per i viaggi fuori Cantone l’indennità è pari al costo del biglietto di I classe in ferrovia.
-Rincaro
 Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-49 Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-50 Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-51 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-52 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-53 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+51 Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+52 Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+53 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 54 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-47
-48
+55 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+56 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+49
+50
 
 26
 
 171.100
+
+Rincaro
 Art. 165 I contributi e le indennità sono adeguati al rincaro nella medesima misura degli onorari
 dei Consiglieri di Stato.
 Disposizioni esecutive
@@ -1653,7 +1660,7 @@ Art. 166 L’Ufficio presidenziale stabilisce per ordinanza le norme di applicaz
 lavoro, le modalità di assegnazione delle diarie e delle indennità, stabilisce il numero delle riunioni
 di gruppo indennizzabili e vigila sulla corretta applicazione di queste norme.
 Resoconto finanziario
-Art. 166a55
+Art. 166a57
 L’Ufficio presidenziale pubblica ogni anno un resoconto finanziario in cui sono
 elencate, per ogni gruppo e per ogni deputato, le indennità percepite secondo gli articoli 161-164a.
 TITOLO XVI
@@ -1663,11 +1670,11 @@ Art. 167 È abrogata la legge sul Gran Consiglio e sui rapporti con il Consiglio
 dicembre 2002.
 Entrata in vigore
 Art. 168 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.56
+nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.58
 Pubblicata nel BU 2015, 101.
 
-55
-56
+57
+58
 
 Art. introdotto dalla L 14.10.2019; in vigore dal 20.12.2019 - BU 2019, 427.
 Entrata in vigore: 17 aprile 2015 - BU 2015, 101.
