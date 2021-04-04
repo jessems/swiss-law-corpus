@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210325/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210325-fr-xml-1.xml"
+version: "2021-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210405/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210405-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 25 mars 2021)
+du 27 janvier 2021 (Etat le 5 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -240,7 +240,7 @@ Annexe 1
 
 (art. 2, al. 2)
 
-# Liste des États et zones présentant un risque élevé d’infection[^13]
+# Liste des États et zones présentant un risque élevé d’infection<sup>[^13]</sup>
 
 ## 1. États et zones
 
@@ -254,6 +254,8 @@ Bahreïn
 
 Belgique
 
+Bosnie et Herzégovine
+
 Brésil
 
 Bulgarie
@@ -266,9 +268,13 @@ Chypre
 
 Estonie
 
+Grèce
+
 Hongrie
 
 Israël
+
+Jamaïque
 
 Jordanie
 
@@ -294,6 +300,8 @@ Monaco
 
 Monténégro
 
+Paraguay
+
 Pays-Bas (Royaume des)
 
 Pérou
@@ -314,9 +322,13 @@ Slovénie
 
 Suède
 
+Tanzanie
+
 Tchéquie
 
 Territoire palestinien (occupé)
+
+Ukraine
 
 Uruguay
 
