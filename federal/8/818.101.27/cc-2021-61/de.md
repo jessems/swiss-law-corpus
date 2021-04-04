@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210325/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210325-de-xml-1.xml"
+version: "2021-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210405/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210405-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 25. März 2021)
+vom 27. Januar 2021 (Stand am 5. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -240,7 +240,9 @@ Diese Verordnung tritt am 8. Februar 2021 in Kraft.
 
 Anhang 1
 
-# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko[^13]
+(Art. 2 Abs. 2)
+
+# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko<sup>[^13]</sup>
 
 ## 1. Staaten und Gebiete
 
@@ -252,6 +254,8 @@ Bahrain
 
 Belgien
 
+Bosnien und Herzegowina
+
 Brasilien
 
 Bulgarien
@@ -260,7 +264,11 @@ Chile
 
 Estland
 
+Griechenland
+
 Israel
+
+Jamaika
 
 Jordanien
 
@@ -290,6 +298,8 @@ Nordmazedonien
 
 Palästinensisches Gebiet (Besetztes)
 
+Paraguay
+
 Peru
 
 Polen
@@ -310,7 +320,11 @@ Slowenien
 
 Südafrika
 
+Tansania
+
 Tschechien
+
+Ukraine
 
 Ungarn
 
@@ -361,6 +375,7 @@ Gebiete in Österreich:
 - – Land Salzburg
 - – Land Steiermark
 - – Land Wien
+- [tab]
 
 Anhang 2
 
