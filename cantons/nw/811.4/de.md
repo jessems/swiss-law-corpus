@@ -3,87 +3,76 @@ jurisdiction: "NW"
 number: "811.4"
 title: "Notverordnung zur Zusatzfinanzierung von Härtefallmassnahmen für Unternehmen"
 lang: "de"
-version: "2021-02-24"
-source: "https://www.lexfind.ch/tolv/200527/de"
+version: "2021-04-06"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/811.4/versions/916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33359"
-format: "pdf"
+format: "lexwork"
 ---
 
 811.4
-Notverordnung
-zur Zusatzfinanzierung von Härtefallmassnahmen für
-Unternehmen
+
+Notverordnung<br>zur Zusatzfinanzierung von Härtefallmassnahmen für Unternehmen
+
 (Covid-19-Zusatzfinanzierungsnotverordnung)
-vom 23. Februar 20211
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
+vom 01.04.2021 (Stand 06.04.2021)
+
+Der Regierungsrat von Nidwalden,
+
 gestützt auf Art. 64 Abs. 2 der Kantonsverfassung,
-bes c h l ies s t:
-§1
 
-Zweck, Gegenstand
+beschliesst:
 
-1 Diese Notverordnung soll das Überleben der Unternehmen sichern,
-die von den Massnahmen des Bundes zur Bekämpfung der Verbreitung
-von Covid-19 betroffen sind.
-2 Sie regelt die Finanzierung von Härtefallmassnahmen für Unternehmen gemäss Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19Epidemie (Covid-19-Gesetz)2.
+###### § 1 Zweck, Gegenstand
 
-§2
+<sup>1</sup> Diese Notverordnung soll das Überleben der Unternehmen sichern, die von den Massnahmen des Bundes zur Bekämpfung der Verbreitung von Covid-19 betroffen sind.
 
-Verhältnis zum Rahmenkredit zur Finanzierung von
-Härtefallmassnahmen für Unternehmen
+<sup>2</sup> Sie regelt die Finanzierung von Härtefallmassnahmen für Unternehmen gemäss Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)[^1].
 
-1 Diese Notverordnung geht Ziff. 1 des Rahmenkredits vom 18. Dezember 2020 zur Finanzierung von Härtefallmassnahmen für Unternehmen3
-vor, soweit für diese Unternehmen zusätzliche Mittel für Härtefallmassnahmen zur Verfügung gestellt werden.
-2 Sie legt ein neues Verhältnis zwischen den finanziellen Mitteln für nicht
-rückzahlbare Beiträge (à-fonds-perdu) und Bürgschaften gemäss Ziff. 3
-und 4 des Rahmenkredits fest.
-3
+###### § 2 Verhältnis zum Rahmenkredit zur Finanzierung von Härtefallmassnahmen für Unternehmen
 
-Im Weiteren gelten die Bestimmungen des Rahmenkredits weiterhin.
+<sup>1</sup> Diese Notverordnung geht Ziff. 1 des Landratsbeschlusses über den Rahmenkredit vom 16. Dezember 2020 zur Finanzierung von Härtefallmassnahmen für Unternehmen[^2] vor, soweit für diese Unternehmen zusätzliche Mittel für Härtefallmassnahmen zur Verfügung gestellt werden.
 
-§3
+<sup>2</sup> Der Regierungsrat wird ermächtigt, vom Verhältnis zwischen den finanziellen Mitteln für nicht rückzahlbare Beiträge (à-fonds-perdu) und Bürgschaften gemäss Ziff. 3 und 4 des Landratsbeschlusses über den Rahmenkredit abzuweichen.
 
-Leistungen des Kantons
+<sup>3</sup> Im Weiteren gelten die Bestimmungen des Rahmenkredits weiterhin.
 
-1 Der Kanton leistet Härtefallmassnahmen, sofern sich der Bund zu mindestens 50 Prozent daran beteiligt.
+###### § 3 Leistungen des Kantons
 
-Stand: 24. Februar 2021
+<sup>1</sup> Der Kanton leistet Härtefallmassnahmen, sofern sich der Bund zu mindestens 50 Prozent daran beteiligt.
 
-1
+<sup>2</sup> Der kantonale Anteil an den Härtefallmassnahmen entspricht dem Mindestanteil gemäss Bundesrecht.
 
-811.4
+<sup>3</sup> Der Regierungsrat legt in einer Verordnung fest, bis zu welchem Betrag nicht rückzahlbare Beiträge ausgerichtet werden.
 
-Covid-19-Zusatzfinanzierungsnotverordnung
+###### § 4 Aufhebung bisherigen Rechts
 
-2 Der kantonale Anteil an den Härtefallmassnahmen entspricht dem
-Mindestanteil gemäss Bundesrecht.
-3 Der Kanton setzt die Mittel von Bund und Kanton, die in Nidwalden
-insgesamt für Härtefallmassnahmen zur Verfügung stehen, teilweise für
-nicht rückzahlbare Beiträge ein. Dieser Anteil entspricht dem Betrag, welcher der Bund insgesamt für Härtefallmassnahmen in Nidwalden einsetzt.
+<sup>1</sup> Die Notverordnung vom 23. Februar 2021 zur Zusatzfinanzierung von Härtefallmassnahmen für Unternehmen (Covid-19-Zusatzfinanzierungsnotverordnung)[^3] wird aufgehoben.
 
-§4
+###### § 5 Inkrafttreten, Befristung
 
-Inkrafttreten, Befristung
+<sup>1</sup> Diese Notverordnung tritt am 6. April 2021 in Kraft; sie wird zusätzlich ausserordentlich im Internet veröffentlicht.
 
-1 Diese Notverordnung tritt am 24. Februar 2021 in Kraft; sie wird am
-23. Februar 2021 zusätzlich ausserordentlich im Internet veröffentlicht.
-2
+<sup>2</sup> Die Notverordnung ist bis am 31. Dezember 2021 befristet.
 
-Die Notverordnung ist bis am 31. Dezember 2021 befristet.
+<sup>3</sup> Der Regierungsrat reicht diese Notverordnung dem Staatssekretariat für Wirtschaft (SECO) zur Prüfung ein.
 
-3 Der Regierungsrat reicht diese Notverordnung dem Staatssekretariat
-für Wirtschaft (SECO) zur Prüfung ein.
-4 Sie ist dem Landrat sobald als möglich zu unterbreiten; er hat über die
-weitere Geltung und Befristung zu entscheiden.
+<sup>4</sup> Sie ist dem Landrat sobald als möglich zu unterbreiten; er hat über die weitere Geltung und Befristung zu entscheiden.
 
-____________________
-1
+A 2021, 613
 
-A 2021, 396
-SR 818.102
-3
-NG 811.2
-2
+# Änderungstabelle - Nach Beschluss
 
-2
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 01.04.2021 | 06.04.2021 | Erlass | Erstfassung | A 2021, 613 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 01.04.2021 | 06.04.2021 | Erstfassung | A 2021, 613 |
+
+[^1]: SR 818.102
+[^2]: NG 811.2
+[^3]: A 2021, 396
