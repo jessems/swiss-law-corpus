@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210402/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210402-en-xml-1.xml"
+version: "2021-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210407/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210407-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 2 April 2021)
+of 19 June 2020 (Status as of 7 April 2021)
 
 The Swiss Federal Council,
 
@@ -399,15 +399,19 @@ Where the analysis for Sars-CoV-2 is conducted in accordance with Annex 6 Sectio
 
 <sup>6</sup> If the invoice for the service sent by the service provider is incorrect, the insurer may claim back any payments already made. Once the Confederation has paid for the service in accordance with paragraph 5, the right to reimbursement passes to the Confederation. The insurers shall provide the Confederation with the data required to exercise its right to reimbursement. The data may not include any sensitive personal data.
 
+<sup>6bis</sup> The insurer may recover directly from the insured person the costs of Sars-CoV-2 self-tests in accordance with Annex 6 number 3.3 which an insured person has obtained in excess of the maximum number specified in Annex 6 number 3.3.1. When issuing reminders in connection with the recovery of the costs of such Sars-CoV-2 self-tests, it may charge the Confederation a maximum of CHF 20 per insured person reminded.[^60]
+
+<sup>6ter</sup> On payment by the Confederation for the Sars-CoV-2 self-tests in accordance with paragraph 5 and payment by the Confederation of the costs of the reminder in accordance with paragraph 6bis, the right to claim repayment shall pass to the Confederation. The insurers shall provide the Confederation with the data required to exercise its right to claim repayment. The data may not contain sensitive personal data.[^61]
+
 <sup>7</sup> The joint institution shall invoice the FOPH every quarter on a time and material basis for the administrative costs of its activities as an insurer under Article 26*a* paragraphs 1 letter c and 3 letter a. The hourly rate shall be 95 francs and includes salary costs, social insurance payments and infrastructure costs. The actual costs of any expenditure on audits, system modifications and negative interest not included in the administrative costs shall be reimbursed.
 
 <sup>8</sup> Invoices for analyses for Sars-CoV-2 that meet the requirements of Annex 6 must be marked «Analysis for Sars-CoV-2 without meeting the testing criteria».
 
-###### Art. 26c[^60] Procedure where the canton is liable to pay for the service
+###### Art. 26c[^62] Procedure where the canton is liable to pay for the service
 
 <sup>1</sup> Where the canton is liable to pay for the service under Article 26*a* paragraphs 2, 3 letter b and 4, the service providers shall send a collective invoice on a quarterly basis to the canton concerned no later than nine months after the services were provided. The invoice may only cover services under Annex 6. The invoice shall preferably be sent electronically.
 
-<sup>2</sup> Service providers shall not charge for services under Annex 6 as Position 3186.00 of Annex 3 HIBO[^61].
+<sup>2</sup> Service providers shall not charge for services under Annex 6 as Position 3186.00 of Annex 3 HIBO[^63].
 
 <sup>3</sup> The cantons shall check the invoices and ascertain whether the service provider has charged correctly for the services under Annex 6. They shall comply with the relevant cantonal data protection provisions.
 
@@ -428,9 +432,9 @@ In the case of company meetings, the organiser may, regardless of the probable n
 - a. in writing or online; or
 - b. through an independent proxy appointed by the organiser.
 
-<sup>2</sup> The organiser shall decide within the period specified in Article 29 paragraph 4. Notification of the order must be given in writing or published online no later than four days before the event.[^62]
+<sup>2</sup> The organiser shall decide within the period specified in Article 29 paragraph 4. Notification of the order must be given in writing or published online no later than four days before the event.[^64]
 
-# Chapter 4a[^63] Measures to protect Employees at High Risk
+# Chapter 4a[^65] Measures to protect Employees at High Risk
 
 ###### Art. 27a
 
@@ -455,7 +459,7 @@ Where for operational reasons the presence of employees at high risk in the work
 
 <sup>8</sup> Employees shall give notice that they are at high risk by making a personal declaration. The employer may request a medical certificate.
 
-<sup>9</sup> Article 2 paragraph 3<sup>quater</sup> of the COVID-19 Loss of Earnings Ordinance of 20 March 2020[^64] governs claims for compensation for loss of earnings related to the corona pandemic.
+<sup>9</sup> Article 2 paragraph 3<sup>quater</sup> of the COVID-19 Loss of Earnings Ordinance of 20 March 2020[^66] governs claims for compensation for loss of earnings related to the corona pandemic.
 
 <sup>10</sup> Persons at high risk include pregnant women and persons who have not been vaccinated against COVID-19 and who suffer from the following conditions in particular: hypertension, diabetes, cardio-vascular diseases, chronic respiratory diseases, diseases and therapies that weaken the immune system, cancer, obesity.
 
@@ -463,15 +467,15 @@ Where for operational reasons the presence of employees at high risk in the work
 
 <sup>12</sup> The FOPH shall update Annex 7 regularly.
 
-<sup>13</sup> For the general protection of employees, Article 10 of the COVID-19 Special Situation Ordinance of 19 June 2020[^65] applies.
+<sup>13</sup> For the general protection of employees, Article 10 of the COVID-19 Special Situation Ordinance of 19 June 2020[^67] applies.
 
 # Chapter 5 Final Provisions
 
 ###### Art. 28 Repeal of another enactment
 
-The COVID-19 Ordinance 2 of 13 March 2020[^66] is repealed.
+The COVID-19 Ordinance 2 of 13 March 2020[^68] is repealed.
 
-###### Art. 28a[^67] Transitional provision to the Amendment of 11 September 2020
+###### Art. 28a[^69] Transitional provision to the Amendment of 11 September 2020
 
 Personal protective equipment that was permitted under Article 24 of the previous law may continue to be placed on the market until 30 June 2021.
 
@@ -479,11 +483,11 @@ Personal protective equipment that was permitted under Article 24 of the previou
 
 <sup>1</sup> This Ordinance comes into force on 22 June 2020 at 00.00.
 
-<sup>2</sup> It applies until 13 September 2020.[^68]
+<sup>2</sup> It applies until 13 September 2020.[^70]
 
-<sup>3</sup> ...[^69]
+<sup>3</sup> ...[^71]
 
-<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021.[^70]
+<sup>4</sup> The term of application of this Ordinance shall be extended to 31 December 2021.[^72]
 
 Annex 1
 
@@ -617,7 +621,7 @@ Annex 4
 
 45. Medical gases
 
-## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^71]
+## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^73]
 
 1. Ventilators
 
@@ -639,7 +643,7 @@ Annex 4
 
 ## 3. Personal protective equipment and other equipment
 
-### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^72]
+### 3.1 Personal protective equipment within the meaning of the PPE Ordinance of 25 October 2017[^74]
 
 1. Respirators (FFP2 and FFP3)
 
@@ -727,8 +731,8 @@ Annex 6
   The Confederation shall pay the costs of molecular-biological analyses for Sars-CoV-2 in following cases only:
   - a. persons who have symptoms;
   - b. contact persons who are in quarantine;
-  - c. persons who wish to leave contact quarantine under Article 3*e* of the COVID-19 Special Situation Ordinance of 19 June 2020[^73] within 10 days;
-  - d. persons who wish to leave quarantine on entry under Article 7 paragraph 4 of the COVID-19 Ordinance on International Passenger Transport Measures of 27 January 2021[^74] within 10 days;
+  - c. persons who wish to leave contact quarantine under Article 3*e* of the COVID-19 Special Situation Ordinance of 19 June 2020[^75] within 10 days;
+  - d. persons who wish to leave quarantine on entry under Article 7 paragraph 4 of the COVID-19 Ordinance on International Passenger Transport Measures of 27 January 2021[^76] within 10 days;
   - e. persons who have been notified by the SwissCovid app that they have potentially been in close contact with a person infected with Sars-CoV-2; the Confederation shall pay the costs of a single test that is carried out at the earliest on the fifth day following notification by the SwissCovid app;
   - f. persons resident abroad who work, study or train in Switzerland, in cases where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering their foreign country of residence and no other authority will cover the costs;
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;
@@ -743,16 +747,16 @@ Annex 6
   - a.
     when taking a sample, by:
     - 1.
-      the following service providers under the Health Insurance Act<sup>[^75]</sup>:
+      the following service providers under the Health Insurance Act<sup>[^77]</sup>:
       - – doctors
       - – pharmacists
       - – hospitals
-      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^76] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
+      - – laboratories under Article 54 paragraph 3 of the Ordinance of 27 June 1995[^78] on Health Insurance (HIO) and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA
       - – care homes
       - – organisations that provide nursing services and other assistance at home,
     - 2. test centres operated by or on behalf of a canton,
     - 3. socio-medical institutions that admit persons for treatment or care, for rehabilitation or for socio-professional rehabilitation or employment,
-    - 4. assistants as defined in the InvIA[^77];
+    - 4. assistants as defined in the InvIA[^79];
   - b. when an analysis is conducted, by laboratories under Article 54 paragraph 3 HIO and hospital laboratories under Article 54 paragraph 2 HIO that are licensed under Article 16 paragraph 1 EpidA.
 - 1.1.3
   It shall pay a maximum of 156 francs of the cost of molecular-biological analyses for Sars-CoV-2. This amount covers the following services and cost components:
@@ -875,7 +879,7 @@ Annex 6
   - g. persons resident in Switzerland who work, study or train abroad where they are required to produce a negative molecular-biological test result for Sars-CoV-2 when entering the foreign country concerned and no other authority will cover the costs;;
   - h. following a positive result from a pooled molecular-biological analysis in accordance with numbers 1.2, 2.2 or 3.2;
   - i. as part of outbreak investigation and control procedures ordered by a doctor;
-  - j.[^78] any persons who do not fall within letters a–i.
+  - j.[^80] any persons who do not fall within letters a–i.
 - 1.4.2 It shall also pay the costs of Sars-CoV-2 rapid tests for specialist use according to the screening standard in cases under number 1.4.1 letters f, g and j.
 - 1.4.3
   It shall pay the costs of immunological analyses for Sars-CoV-2 antigens and for Sars-CoV-2 rapid tests for specialist use according to the diagnostic standard and according to the screening standard only if the services are provided:
@@ -929,7 +933,7 @@ Annex 6
 - 1.6.1 The Confederation shall pay the costs of diagnostic sequencing for Sars-CoV-2 only in cases where there is reasonable suspicion of the presence of a variant of concern for which no screening method is established or available, and only on being specifically instructed to do so by the responsible cantonal body.
 - 1.6.2
   It shall pay the costs only if the services are provided by:
-  - a. micro-biological diagnostic laboratories with an accreditation in sequencing from the Swiss Accreditation Service (SAS)<sup>[^79]</sup>;
+  - a. micro-biological diagnostic laboratories with an accreditation in sequencing from the Swiss Accreditation Service (SAS)<sup>[^81]</sup>;
   - b. reference laboratories that meet the requirements of Article 17 EpidA.
 - 1.6.3 It shall pay a maximum of 243.50 francs for sequencing for Sars-CoV-2. The amount covers the following services and cost components:
 
@@ -1245,23 +1249,25 @@ According to the current state of science, a high risk can only be assumed for c
 [^57]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^58]: SR 832.112.31
 [^59]: SR 832.10
-[^60]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
-[^61]: SR 832.112.31
-[^62]: Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^63]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 30 April 2021 (AS 2021 5, 109, 167).
-[^64]: SR 830.31
-[^65]: SR 818.101.26
-[^66]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
-[^67]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
-[^68]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
-[^69]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
-[^70]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^71]: SR 812.213
-[^72]: SR 930.115
-[^73]: SR 818.101.26
-[^74]: SR 818.101.27
-[^75]: SR 832.10
-[^76]: SR 832.102
-[^77]: SR 831.20
-[^78]: In force until 31 Aug. 2021 (AS 2021 145).
-[^79]: The SAS list of accredited diagnostic laboratories in Switzerland with experience in sequencing of microbiological samples is available at www.sas.admin.ch.
+[^60]: Inserted by No I of the O of 12 May 2021, in force since 7 April 2021 (AS 2021 274).
+[^61]: Inserted by No I of the O of 12 May 2021, in force since 7 April 2021 (AS 2021 274).
+[^62]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
+[^63]: SR 832.112.31
+[^64]: Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
+[^65]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 30 April 2021 (AS 2021 5, 109, 167).
+[^66]: SR 830.31
+[^67]: SR 818.101.26
+[^68]: [AS 2020 773, 783, 841, 863, 867, 1059, 1065, 1101, 1131, 1137, 1155, 1199, 1245, 1249, 1333, 1401, 1501, 1505, 1585, 1751, 1815, 1823, 1835, 2097, 2099, 2213 art. 14 n. II]
+[^69]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 18 Sept. 2020 (AS 2020 3695).
+[^70]: Amended by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), in force since 15 Aug. 2020 (AS 2020 3547).
+[^71]: Repealed by No II of the O of 12 Aug. 2020 (Requirement to wear Masks in Aircraft; Large-scale Events), with effect from 15 Aug. 2020 (AS 2020 3547).
+[^72]: Inserted by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
+[^73]: SR 812.213
+[^74]: SR 930.115
+[^75]: SR 818.101.26
+[^76]: SR 818.101.27
+[^77]: SR 832.10
+[^78]: SR 832.102
+[^79]: SR 831.20
+[^80]: In force until 31 Aug. 2021 (AS 2021 145).
+[^81]: The SAS list of accredited diagnostic laboratories in Switzerland with experience in sequencing of microbiological samples is available at www.sas.admin.ch.
