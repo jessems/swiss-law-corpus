@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2021-02-04"
-source: "https://www.lexfind.ch/tolv/200693/de"
+version: "2021-04-08"
+source: "https://www.lexfind.ch/tolv/206559/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Denkmalverzeichnis
 497.300
 
 Denkmalverzeichnis
-Vom 23. Juni 1981 (Stand 4. Februar 2021)
+Vom 23. Juni 1981 (Stand 8. April 2021)
 Der Regierungsrat veröffentlicht, gestützt auf die §§ 14 und 15 des Denkmalschutzgesetzes vom
 20. März 1980 1), folgendes Denkmalverzeichnis: 2)
 
@@ -1623,8 +1623,7 @@ Hauptgebäude aufgenommen durch RRB vom 11. 10. 1983 (wirksam seit 19. 10. 1983)
 RRB vom 22. 2. 2011 (wirksam seit 27. 2. 2011).
 7)
 RRB vom 3. 12. 1991 (wirksam seit 19. 12. 1991).
-8)
-Schutzumfang gemäss Vertrag vom 22. 1. 2020 (einsehbar bei der Kantonalen Denkmalpflege).
+8) Schutzumfang gemäss Vertrag vom 22. 1. 2020 (einsehbar bei der Kantonalen Denkmalpflege).
 9)
 RRB vom 12. 1. 2021 (in Kraft seit 21. 1. 2021).
 10)
@@ -1635,8 +1634,7 @@ Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die 
 RRB vom 16. 2. 1993 (wirksam seit 21. 2. 1993).
 13)
 RRB vom 21. 12. 1993 (wirksam seit 30. 12. 1993).
-14)
-Gestützt auf § 41 der Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch sind die beiden zum Baudenkmal gehörenden
+14) Gestützt auf § 41 der Verordnung zum Einführungsgesetz zum Schweizerischen Zivilgesetzbuch sind die beiden zum Baudenkmal gehörenden
 Linden ausdrücklich geschützt. Diese sind zu erhalten und vor jeder Beschädigung zu schützen. Allfällige Massnahmen, welche den Bestand, die
 Gesundheit oder das Wachstum der beiden geschützten Bäume beeinträchtigen können, unterliegen der Bewilligung des Regierungsrates (Fussnote
 ist Bestandteil des Erlasses).
@@ -1644,8 +1642,7 @@ ist Bestandteil des Erlasses).
 Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
 16)
 Infolge Umnummerierung gelten heute anstelle der Adresse Erlensträsschen 9 die Adressen Kirchstrasse 20/Kirchplatz 5, 7.
-17)
-RRB vom 15. 10. 2019 (in Kraft seit 24.10.2019).
+17) RRB vom 15. 10. 2019 (in Kraft seit 24.10.2019).
 18)
 RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
 19)
@@ -1668,17 +1665,19 @@ Rössligasse 20 23)
 Rössligasse 67
 Sandreuterweg 44 24)
 Schlipfweg 22 25)
-Schnitterweg 40 26)
+Schlossgasse 23 26) 27)
+Schnitterweg 40 28)
 Schützengasse 51 (vormals:
 Oberdorfstrasse 20, 22)
-Vierjuchartenweg 24 27)
-Waltersgrabenweg 21 28)
-Wenkenstrasse 39 29)
-Wenkenstrasse 81 30)
+Vierjuchartenweg 24 29)
+Waltersgrabenweg 21 30)
+Wenkenstrasse 39 31)
+Wenkenstrasse 81 32)
 
 (Vorder-, Hinter-, Seitenfassaden, Dach)
 Le Grandsches Landgut
 (einschliesslich der in Naturstein ausgeführten Gartenstützmauern, Gartentreppen und Gartenwege)
+
 Diakonissenanstalt, Stamm- und Mutterhaus
 
 Mohrhalde
@@ -1691,19 +1690,22 @@ RRB vom 20. 3. 1990 (wirksam seit 25. 3. 1990).
 23)
 RRB vom 21. 10. 1986 (wirksam seit 26. 10. 1986).
 24)
-RRB vom 12. 7. 2005. Mit Appellationsgerichtsurteil vom 13. 6. 2006 wurde die Fussnote («Schutz des Äusseren und des Inneren mit der Massgabe, dass die Liegenschaft aus Sicht des Denkmalschutzes gemäss Baugesuch Nr. 9006629 vom 2. Juli 2004 des Bauinspektorats des Kantons
-Basel-Stadt erweitert werden darf») aufgehoben.
+RRB vom 12. 7. 2005. Mit Appellationsgerichtsurteil vom 13. 6. 2006 wurde die Fussnote («Schutz des Äusseren und des Inneren mit der Massgabe,
+dass die Liegenschaft aus Sicht des Denkmalschutzes gemäss Baugesuch Nr. 9006629 vom 2. Juli 2004 des Bauinspektorats des Kantons BaselStadt erweitert werden darf») aufgehoben.
 25)
 RRB vom 8. 1. 2002 (wirksam seit 24. 1. 2002).
 26)
-RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
+Schutzumfang gemäss Vertrag vom 29. 1. 2020 (einsehbar bei der Kantonalen Denkmalpflege).
 27)
-RRB vom 20. 1. 2009 (wirksam seit 29. 1. 2009).
+RRB vom 30. 3. 2021 (in Kraft seit 8. 4. 2021).
 28)
 RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
 29)
+RRB vom 20. 1. 2009 (wirksam seit 29. 1. 2009).
+30) RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
+31)
 RRB vom 11. 9. 1984 (rechtskräftig mit Appellationsgerichtsurteil vom 31. 5. 1985).
-30)
+32)
 RRB vom 12. 6. 2007 (wirksam seit 21. 6. 2007).
 21)
 22)
