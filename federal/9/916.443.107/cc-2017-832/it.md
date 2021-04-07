@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Ordinanza dell'USAV del 18 dicembre 2017 che istituisce provvedimenti contro la propagazione della peste suina africana nel traffico con Stati membri dell'Unione europea, Islanda et Norvegia"
 lang: "it"
-version: "2021-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20210219/it/xml/fedlex-data-admin-ch-eli-cc-2017-832-20210219-it-xml-1.xml"
+version: "2021-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20210408/it/xml/fedlex-data-admin-ch-eli-cc-2017-832-20210408-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce provvedimenti contro la <br>propagazione della peste suina africana nel traffico con Stati membri dell’Unione europea, Islanda e Norvegia**[^1]**
 
-del 18 dicembre 2017 (Stato 19 febbraio 2021) (Stato 19 febbraio 2021)
+del 18 dicembre 2017 (Stato 8 aprile 2021) (Stato 8 aprile 2021)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -97,7 +97,7 @@ Gli Stati membri dell’Unione europea e le zone con un rischio elevato di intro
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione 2014/709/UE | Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante misure di protezione contro la peste suina africana in taluni Stati membri e che abroga la decisione di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) 2021/175, GU L 52 del 15.2.2021, pag. 1 |
+| Decisione di esecuzione 2014/709/UE | Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante misure di protezione contro la peste suina africana in taluni Stati membri e che abroga la decisione di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) 2021/544, GU L 110 del 31.3.2021, pag. 1 |
 
 Nell’allegato della decisione di esecuzione sopra citata, determinate zone negli Stati membri interessati sono suddivise in base al rischio di introduzione della peste suina africana nelle quattro parti seguenti:
 
@@ -184,8 +184,8 @@ Non vi sono Stati membri dell’UE con zone di protezione e zone di sorveglianza
 [^6]: RS 817.190
 [^7]: Introdotto dal n. I dell’O dell’USAV del 13 giu. 2018, in vigore dal 15 giu. 2018 (RU 2018 2327).
 [^8]: Nuovo testo giusta il n. I dell’O dell’USAV del 17 ott. 2018, in vigore dal 19 ott. 2018 (RU 2018 3455).
-[^9]: Nuovo testo giusta il n. I dell’O dell’USAV del 17 feb. 2021, in vigore dal 19 feb. 2021 (RU 2021 98).
-[^10]: Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante misure di protezione contro la peste suina africana in taluni Stati membri e che abroga la decisione di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) ) 2021/175, GU L 52 del 15.2.2021, pag. 1.
+[^9]: Nuovo testo giusta il n. I dell’O dell’USAV del 6 apr. 2021, in vigore dall’8 apr. 2021 (RU 2021 200).
+[^10]: Decisione di esecuzione 2014/709/UE della Commissione, del 9 ottobre 2014, recante misure di protezione contro la peste suina africana in taluni Stati membri e che abroga la decisione di esecuzione 2014/178/UE, GU L 295 dell’11.10.2014, pag. 63; modificata da ultimo dalla decisione di esecuzione (UE) 2021/544, GU L 110 del 31.3.2021, pag. 1.
 [^11]: Direttiva 2002/60/CE del Consiglio, del 27 giugno 2002, recante disposizioni specifiche per la lotta contro la peste suina africana e recante modifica della direttiva 92/119/CEE per quanto riguarda la malattia di Teschen e la peste suina africana, GU L 192 del 20.7.2002, pag. 27; modificata da ultimo dalla direttiva 2008/73/CE, GU L 219 del 14.8.2008, pag. 40.
 [^12]: Nuovo testo giusta il n. I dell’O dell’USAV del 5 nov. 2018, in vigore dal 7 nov. 2018 (RU 2018 3901).
 [^13]: Nuovo testo giusta il n. I dell’O dell’USAV del 17 ott. 2018, in vigore dal 19 ott. 2018 (RU 2018 3455).

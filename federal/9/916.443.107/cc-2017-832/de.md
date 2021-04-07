@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/832"
 title: "Verordnung des BLV vom 18. Dezember 2017 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2021-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20210219/de/xml/fedlex-data-admin-ch-eli-cc-2017-832-20210219-de-xml-1.xml"
+version: "2021-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/832/20210408/de/xml/fedlex-data-admin-ch-eli-cc-2017-832-20210408-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen**<sup>[^1]</sup>**
 
-vom 18. Dezember 2017 (Stand am 19. Februar 2021)
+vom 18. Dezember 2017 (Stand am 8. April 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -95,9 +95,9 @@ Anhang
 
 Die Mitgliedstaaten der EU sowie die Gebiete mit erhöhtem Risiko betreffend Einschleppung der Afrikanischen Schweinepest sind in folgendem Durchführungsbeschluss festgelegt:
 
-| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss 2014/709/EU | Durchführungsbeschluss 2014/709/EU der Kommission <br>vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen <br>zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) ) 2021/175, ABl. L 52 vom 15.2.2021, S. 1. |
+| Durchführungsbeschluss 2014/709/EU | Durchführungsbeschluss 2014/709/EU der Kommission <br>vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen <br>zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/544, ABl. L 110 vom 31.3.2021, S. 1. |
 
 Im Anhang des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des Virus der Afrikanischen Schweinepest in die folgenden vier Teile eingeteilt:
 
@@ -184,8 +184,8 @@ Es gibt keine Mitgliedstaaten der EU mit Schutzzonen und Überwachungszonen nach
 [^6]: SR 817.190
 [^7]: Eingefügt durch Ziff. I der V des BLV vom 13. Juni 2018, in Kraft seit 15. Juni 2018 (AS 2018 2327).
 [^8]: Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018 (AS 2018 3455).
-[^9]: Fassung gemäss Ziff. I der V des BLV vom 17. Febr. 2021, in Kraft seit 19. Febr. 2021 (AS 2021 98).
-[^10]: Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/175, ABl. L 52 vom 15.2.2021, S. 1.
+[^9]: Fassung gemäss Ziff. I der V des BLV vom 6. April 2021, in Kraft seit 8. April 2021 (AS 2021 200).
+[^10]: Durchführungsbeschluss 2014/709/EU der Kommission vom 9. Oktober 2014 mit tierseuchenrechtlichen Massnahmen zur Bekämpfung der Afrikanischen Schweinepest in bestimmten Mitgliedstaaten und zur Aufhebung des Durchführungsbeschlusses 2014/178/EU, ABl. L 295 vom 11.10.2014, S. 63; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/544, ABl. L 110 vom 31.3.2021, S. 1.
 [^11]: Richtlinie 2002/60/EG des Rates vom 27. Juni 2002 zur Festlegung von besonderen Vorschriften für die Bekämpfung der Afrikanischen Schweinepest sowie zur Änderungen der Richtlinie 92/119/EWG hinsichtlich der Teschener Krankheit und der Afrikanischen Schweinepest, ABl. L 192 vom 20.7.2002, S. 27; zuletzt geändert durch Richtlinie 2008/73/EG, ABl. L 219 vom 14.8.2008, S. 40.
 [^12]: Fassung gemäss Ziff. I der V des BLV vom 5. Nov. 2018, in Kraft seit 7. Nov. 2018 (AS 2018 3901).
 [^13]: Fassung gemäss Ziff. I der V des BLV vom 17. Okt. 2018, in Kraft seit 19. Okt. 2018 (AS 2018 3455).
