@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210405/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210405-fr-xml-1.xml"
+version: "2021-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210408/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210408-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 5 avril 2021)
+du 27 janvier 2021 (Etat le 8 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -113,7 +113,7 @@ Dès qu’il a connaissance de l’entrée d’une personne infectée par le SAR
 
 <sup>5</sup> Les cantons détruisent les données un mois après les avoir reçues de l’OFSP.
 
-# Section 4 Obligation de test, de quarantaine et de déclaration<br>pour les personnes entrant en Suisse
+# Section 4 Obligation de test, de quarantaine et de déclaration pour les personnes entrant en Suisse
 
 ###### Art. 7 Obligation de test et de quarantaine
 
@@ -246,8 +246,6 @@ Annexe 1
 
 Afrique du Sud
 
-Albanie
-
 Andorre
 
 Bahreïn
@@ -264,17 +262,11 @@ Chili
 
 Chypre
 
-Émirats arabes unis
-
 Estonie
 
 Grèce
 
 Hongrie
-
-Israël
-
-Jamaïque
 
 Jordanie
 
@@ -341,7 +333,6 @@ Zones en Allemagne:
 Zones en France:
 
 - – Région Centre-Val de Loire
-- – Région Corse
 - – Région Hauts-de-France
 - – Région Île-de-France
 - – Région Normandie
@@ -351,17 +342,13 @@ Zones en France:
 
 Zones en Italie:
 
-- – Regione Abruzzo
-- – Regione Basilicata
 - – Regione Campania
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
 - – Regione Lazio
 - – Regione Liguria
 - – Regione Marche
-- – Regione Molise
 - – Regione Toscana
-- – Regione Umbria
 - – Regione Veneto
 
 Zones en Autriche:

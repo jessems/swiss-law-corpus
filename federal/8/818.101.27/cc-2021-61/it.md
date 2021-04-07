@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210405/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210405-it-xml-1.xml"
+version: "2021-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210408/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210408-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 5 aprile 2021)
+del 27 gennaio 2021 (Stato 8 aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -236,11 +236,9 @@ Allegato 1
 
 (art. 2 cpv. 2)
 
-# Elenchi degli Stati e delle regioni con rischio elevato di contagio[^13]
+# Elenchi degli Stati e delle regioni con rischio elevato di contagio<sup>[^13]</sup>
 
 ## 1. Stati e regioni
-
-Albania
 
 Andorra
 
@@ -258,17 +256,11 @@ Cile
 
 Cipro
 
-Emirati Arabi Uniti
-
 Estonia
-
-Giamaica
 
 Giordania
 
 Grecia
-
-Israele
 
 Kosovo
 
@@ -328,7 +320,7 @@ Ungheria
 
 Uruguay
 
-### 2. Regioni degli Stati limitrofi
+## 2. Regioni degli Stati limitrofi
 
 Regioni in Germania:
 
@@ -338,7 +330,6 @@ Regioni in Francia:
 
 - – Regione Alta Francia
 - – Regione Centro-Valle della Loira
-- – Regione Corsica
 - – Regione Isola di Francia
 - – Regione Normandia
 - – Regione Occitania
@@ -347,17 +338,13 @@ Regioni in Francia:
 
 Regioni in Italia:
 
-- – Regione Abruzzo
-- – Regione Basilicata
 - – Regione Campania
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
 - – Regione Lazio
 - – Regione Liguria
 - – Regione Marche
-- – Regione Molise
 - – Regione Toscana
-- – Regione Umbria
 - – Regione Veneto
 
 Regioni in Austria:

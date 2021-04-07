@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-04-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210405/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210405-de-xml-1.xml"
+version: "2021-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210408/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210408-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 5. April 2021)
+vom 27. Januar 2021 (Stand am 8. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -246,8 +246,6 @@ Anhang 1
 
 ## 1. Staaten und Gebiete
 
-Albanien
-
 Andorra
 
 Bahrain
@@ -265,10 +263,6 @@ Chile
 Estland
 
 Griechenland
-
-Israel
-
-Jamaika
 
 Jordanien
 
@@ -330,8 +324,6 @@ Ungarn
 
 Uruguay
 
-Vereinigte Arabische Emirate
-
 Zypern
 
 ## 2. Gebiete der Nachbarstaaten
@@ -345,25 +337,20 @@ Gebiete in Frankreich:
 - – Region Centre-Val de Loire
 - – Region Hauts-de-France
 - – Region Île-de-France
-- – Region Korsika
 - – Region Normandie
 - – Region Occitanie
 - – Region Pays de la Loire
-- – Region Provence-Alpes-Côte d’Azur
+- – Region Provence-Alpes-Côte d'Azur
 
 Gebiete in Italien:
 
-- – Region Abruzzen
-- – Region Basilikata
 - – Region Emilia Romagna
 - – Region Friaul / Julisch Venetien
 - – Region Kampanien
 - – Region Latium
 - – Region Ligurien
 - – Region Marken
-- – Region Molise
 - – Region Toskana
-- – Region Umbrien
 - – Region Venetien
 
 Gebiete in Österreich:
@@ -398,6 +385,6 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^9]: SR 192.12
 [^10]: Eingefügt durch Ziff. I der V vom 17. Febr. 2021 (Ausnahmen vom Erfordernis eines negativen Testergebnisses), in Kraft seit 22. Febr. 2021 (AS 2021 94).
 [^11]: Eingefügt durch Ziff. I der V vom 17. Febr. 2021 (Ausnahmen vom Erfordernis eines negativen Testergebnisses), in Kraft seit 22. Febr. 2021 (AS 2021 94).
-[^12]: [AS 2020 2737, 3549, 3699, 4513, 6399, 2021 43]
+[^12]: [AS 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
 [^13]: Steht ein Staat auf der Liste, so schliesst dies all seine Gebiete, Inseln und Überseegebiete ein, auch wenn diese nicht separat aufgeführt sind.
 [^14]: Die Änderungen können unter AS 2021 61 konsultiert werden.
