@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.100"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2020-02-27"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/4818/show_as_json"
+version: "2021-04-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/340.100/versions/5215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3601"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Heilmittelverordnung
 
-Vom 6. Dezember 2011 (Stand 27. Februar 2020)
+Vom 6. Dezember 2011 (Stand 8. April 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -136,18 +136,21 @@ beschliesst:
 
 - a) Impfung gegen Grippe;
 - b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
-- c) Impfungen gegen Hepatitis A, Hepatitis B sowie Hepatitis A + B.
+- c) \* Impfungen gegen Hepatitis A, Hepatitis B sowie Hepatitis A + B;
+- d) \* Impfung gegen Covid-19.
 
-<sup>2</sup> Apothekerinnen und Apotheker, die Impfungen durchführen:
+<sup>2</sup> Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über: \*
 
-- a) verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme und erfüllen die damit verbundenen Fortbildungspflichten;
-- b) melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker.
+- a) \* den Fähigkeitsausweis FPH Impfen und Blutentnahme und erfüllen die damit verbundenen Fortbildungspflichten;
+- b) \* geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern;
+- c) \* eine Notfallausrüstung;
+- d) \* ein angemessenes Qualitätssicherungssystem.
 
-<sup>3</sup> Die Apotheke, in der Impfungen durchgeführt werden, verfügt über:
+<sup>3</sup> Sie melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker. \*
 
-- a) geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern;
-- b) eine Notfallausrüstung;
-- c) ein angemessenes Qualitätssicherungssystem.
+- a) \* …
+- b) \* …
+- c) \* …
 
 <sup>4</sup> Das spezifische Risiko der Impftätigkeit ist durch eine Haftpflichtversicherung abgedeckt.
 
@@ -294,7 +297,7 @@ beschliesst:
 
 <sup>2</sup> Sie sind innert fünf Jahren nach Wirksamkeit dieser Verordnung deren Erfordernissen anzupassen.
 
-Schlussbestimmung
+*Schlussbestimmung*
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung über Arzneimittel (Arzneimittelverordnung) vom 7. September 2004 aufgehoben.
 
@@ -327,6 +330,17 @@ KB 10.12.2011
 | 18.02.2020 | 27.02.2020 | § 17 Abs. 2 | geändert | KB 22.02.2020 |
 | 18.02.2020 | 27.02.2020 | § 17 Abs. 3 | geändert | KB 22.02.2020 |
 | 18.02.2020 | 27.02.2020 | § 19 Abs. 2 | geändert | KB 22.02.2020 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 1, lit. c) | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 1, lit. d) | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 2 | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 2, lit. a) | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 2, lit. b) | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 2, lit. c) | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 2, lit. d) | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 3 | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 3, lit. a) | aufgehoben | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 3, lit. b) | aufgehoben | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 12a Abs. 3, lit. c) | aufgehoben | KB 03.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -344,6 +358,17 @@ KB 10.12.2011
 | § 12 Abs. 2, lit. e) | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
 | § 12 Abs. 3 | 24.04.2018 | 01.05.2018 | geändert | KB 28.04.2018 |
 | § 12a | 24.04.2018 | 01.05.2018 | eingefügt | KB 28.04.2018 |
+| § 12a Abs. 1, lit. c) | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 12a Abs. 1, lit. d) | 30.03.2021 | 08.04.2021 | eingefügt | KB 03.04.2021 |
+| § 12a Abs. 2 | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 12a Abs. 2, lit. a) | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 12a Abs. 2, lit. b) | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 12a Abs. 2, lit. c) | 30.03.2021 | 08.04.2021 | eingefügt | KB 03.04.2021 |
+| § 12a Abs. 2, lit. d) | 30.03.2021 | 08.04.2021 | eingefügt | KB 03.04.2021 |
+| § 12a Abs. 3 | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 12a Abs. 3, lit. a) | 30.03.2021 | 08.04.2021 | aufgehoben | KB 03.04.2021 |
+| § 12a Abs. 3, lit. b) | 30.03.2021 | 08.04.2021 | aufgehoben | KB 03.04.2021 |
+| § 12a Abs. 3, lit. c) | 30.03.2021 | 08.04.2021 | aufgehoben | KB 03.04.2021 |
 | § 13 Abs. 1 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
 | § 13 Abs. 2 | 18.02.2020 | 27.02.2020 | aufgehoben | KB 22.02.2020 |
 | § 15 Abs. 3 | 18.02.2020 | 27.02.2020 | geändert | KB 22.02.2020 |
