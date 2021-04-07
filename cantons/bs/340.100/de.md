@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "340.100"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2020-02-27"
-source: "https://www.lexfind.ch/tolv/186261/de"
+version: "2021-04-08"
+source: "https://www.lexfind.ch/tolv/201024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3601"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Heilmittelverordnung
 340.100
 
 Heilmittelverordnung
-Vom 6. Dezember 2011 (Stand 27. Februar 2020)
+Vom 6. Dezember 2011 (Stand 8. April 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 54 und 64 des Gesundheitsgesetzes (GesG) vom 21. September 2011 1) und Art.
 83 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000 2),
@@ -88,7 +88,8 @@ Heilmittelverordnung
 Die Herstellung von Arzneimitteln wird bewilligt, wenn:
 a)
 das erforderliche Fachpersonal verfügbar ist;
-b) die Räumlichkeiten, Einrichtungen und Ausrüstung eine fachgerechte Beschaffung, Herstellung, Abgabe sowie den fachgerechten Vertrieb der Arzneimittel gewährleisten;
+b)
+die Räumlichkeiten, Einrichtungen und Ausrüstung eine fachgerechte Beschaffung, Herstellung, Abgabe sowie den fachgerechten Vertrieb der Arzneimittel gewährleisten;
 c)
 ein angemessenes Qualitätssicherungssystem vorhanden ist.
 
@@ -134,14 +135,14 @@ IV. Rezept
 
 Ein Rezept für ein Heilmittel enthält folgende Angaben:
 a)
-Name der ausstellenden Person mit Praxisadresse in Druckschrift; eigenhändige Unterschrift
-der ausstellenden Person oder qualifizierte elektronische Signatur im Sinne von Art. 14 Abs.
-2 bis des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches
-(Fünfter Teil: Obligationenrecht) vom 30. März 1911;
-b) Name und Jahrgang der Patientin oder des Patienten;
+Name der ausstellenden Person mit Praxisadresse in Druckschrift; eigenhändige Unterschrift der ausstellenden Person oder qualifizierte elektronische Signatur im Sinne von
+Art. 14 Abs. 2 bis des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zi vilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911;
+b)
+Name und Jahrgang der Patientin oder des Patienten;
 c)
 Datum der Ausstellung;
-d) Art und Menge des abzugebenden Heilmittels.
+d)
+Art und Menge des abzugebenden Heilmittels.
 
 2
 
@@ -188,13 +189,21 @@ Zur Abgabe von verschreibungspflichtigen Arzneimitteln sind Fachpersonen im Gesu
 2
 Im Rahmen ihrer Berufsausübung ist es neben Medizinalpersonen folgenden Fachpersonen gestattet,
 verschreibungspflichtige Arzneimittel anzuwenden: 6)
-a) 7) Bachelor of Science FH in Hebamme;
-b) 8) diplomierten Dentalhygienikerinnen HF und Dentalhygienikern HF;
-c) 9) diplomierten Chiropraktorinnen und Chiropraktoren;
-d) 10) diplomierten Rettungssanitäterinnen HF und -sanitätern HF;
-e) 11) Fachpersonen im Gebiet der nicht ärztlichen alternativ- und komplementärmedizinischen
-Berufe und Tätigkeiten mit einer eidgenössisch anerkannten Ausbildung in einem Bereich der
-Komplementärmedizin (Art. 52 Abs. 2 Bst. e der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 21. September 2018).
+a) 7)
+Bachelor of Science FH in Hebamme;
+8)
+b)
+diplomierten Dentalhygienikerinnen HF und Dentalhygienikern HF;
+c) 9)
+diplomierten Chiropraktorinnen und Chiropraktoren;
+10)
+d)
+diplomierten Rettungssanitäterinnen HF und -sanitätern HF;
+e) 11)
+Fachpersonen im Gebiet der nicht ärztlichen alternativ- und komplementärmedizinischen
+Berufe und Tätigkeiten mit einer eidgenössisch anerkannten Ausbildung in einem Bereich
+der Komplementärmedizin (Art. 52 Abs. 2 Bst. e der Verordnung über die Arzneimittel
+(Arzneimittelverordnung, VAM) vom 21. September 2018).
 1
 
 Die Bewilligung zur Berufsausübung nach § 30 GesG oder die Betriebsbewilligung nach § 36 GesG
@@ -212,32 +221,27 @@ Impfungen durch Apothekerinnen und Apotheker
 Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen, die das 18. Altersjahr vollendet haben, vornehmen:
 a)
 Impfung gegen Grippe;
-b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
-c)
-Impfungen gegen Hepatitis A, Hepatitis B sowie Hepatitis A + B.
+b)
+Impfung gegen Frühsommer-Meningoenzephalitis (FSME);
+c) 14)
+Impfungen gegen Hepatitis A, Hepatitis B sowie Hepatitis A + B;
+15)
+d)
+Impfung gegen Covid-19.
 1
 
 2
 
-Apothekerinnen und Apotheker, die Impfungen durchführen:
-a)
-verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme und erfüllen die damit
-verbundenen Fortbildungspflichten;
-b) melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin
-oder dem Kantonsapotheker.
-
-3
-
-Die Apotheke, in der Impfungen durchgeführt werden, verfügt über:
-a)
-geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern;
-b) eine Notfallausrüstung;
+Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über: 16)
+a) 17)
+den Fähigkeitsausweis FPH Impfen und Blutentnahme und erfüllen die damit verbundenen Fortbildungspflichten;
+18)
+b)
+geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren
+Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern;
+19)
 c)
-ein angemessenes Qualitätssicherungssystem.
-
-4
-
-Das spezifische Risiko der Impftätigkeit ist durch eine Haftpflichtversicherung abgedeckt.
+eine Notfallausrüstung;
 
 4)
 5)
@@ -249,6 +253,12 @@ Das spezifische Risiko der Impftätigkeit ist durch eine Haftpflichtversicherung
 11)
 12)
 13)
+14)
+15)
+16)
+17)
+18)
+19)
 
 Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 Aufgehoben am 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
@@ -260,14 +270,38 @@ Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
 Eingefügt am 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
+Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Eingefügt am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Eingefügt am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
 
 3
 
 Heilmittelverordnung
-5
+
+d) 20)
 
 340.100
 
+ein angemessenes Qualitätssicherungssystem.
+
+Sie melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder
+dem Kantonsapotheker. 21)
+a) 22)
+…
+b) 23)
+…
+24)
+c)
+…
+3
+
+4
+5
+
+Das spezifische Risiko der Impftätigkeit ist durch eine Haftpflichtversicherung abgedeckt.
 Die Kantonsapothekerin oder der Kantonsapotheker kann ergänzende Weisungen erlassen.
 
 § 13
@@ -275,9 +309,9 @@ Die Kantonsapothekerin oder der Kantonsapotheker kann ergänzende Weisungen erla
 Nicht verschreibungspflichtige Arzneimittel
 
 Zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln sind Fachpersonen gemäss Art. 25
-Abs. 1 HMG und Art. 49 VAM im Rahmen ihrer Abgabekompetenz berechtigt. Das Selbstdispensationsverbot ist zu beachten. 14)
+Abs. 1 HMG und Art. 49 VAM im Rahmen ihrer Abgabekompetenz berechtigt. Das Selbstdispensationsverbot ist zu beachten. 25)
 2
-… 15)
+… 26)
 1
 
 § 14
@@ -288,13 +322,17 @@ Selbstdispensationsverbot
 Folgende Sachverhalte sind vom Verbot der Selbstdispensation gemäss § 54 GesG ausgenommen:
 a)
 die Abgabe von Arzneimitteln im Rahmen einer ambulanten Notfallbehandlung;
-b) die unmittelbare Anwendung von Arzneimitteln an der Patientin oder am Patienten im Rahmen der Behandlung;
+b)
+die unmittelbare Anwendung von Arzneimitteln an der Patientin oder am Patienten im
+Rahmen der Behandlung;
 c)
-die Lagerung von Arzneimitteln zur Sicherstellung einer zweckmässigen Behandlung im Sinne von Bst. a und b;
-d) die Lagerung und Abgabe von Tierarzneimitteln durch Tierärztinnen und Tierärzte, sofern
-diese über eine Detailhandelsbewilligung verfügen;
+die Lagerung von Arzneimitteln zur Sicherstellung einer zweckmässigen Behandlung im
+Sinne von Bst. a und b;
+d)
+die Lagerung und Abgabe von Tierarzneimitteln durch Tierärztinnen und Tierärzte, sofern diese über eine Detailhandelsbewilligung verfügen;
 e)
-die Abgabe von Arzneimitteln durch Versand- und Detailhandelsgeschäfte, welche die Bewilligungsanforderungen nach Art. 27 Abs. 2 oder 30 HMG und nach dieser Verordnung erfüllen.
+die Abgabe von Arzneimitteln durch Versand- und Detailhandelsgeschäfte, welche die
+Bewilligungsanforderungen nach Art. 27 Abs. 2 oder 30 HMG und nach dieser Verordnung erfüllen.
 
 VI. Lagerung und Aufbewahrung
 § 15
@@ -302,9 +340,9 @@ Arzneimittel sind getrennt von anderen Waren zu lagern.
 Fachpersonen und Betriebe lagern keine Arzneimittel, zu deren Abgabe oder Anwendung sie nicht
 berechtigt sind; ausgenommen ist die Rücknahme zur fachgeregten Entsorgung.
 3
-Arzneimittel der Abgabekategorien A bis D dürfen nicht frei zugänglich sein. 16)
+Arzneimittel der Abgabekategorien A bis D dürfen nicht frei zugänglich sein. 27)
 4
-… 17)
+… 28)
 1
 2
 
@@ -313,27 +351,25 @@ VII. Blut und Blutprodukte
 Die Bewilligung zur Lagerung von Blut- und Blutprodukten gemäss Art. 34 Abs. 4 HMG wird erteilt,
 wenn die Gesuchstellerin oder der Gesuchsteller nachweist, dass
 a)
-die für die Lagerung zuständige Fachperson über die notwendigen Fachkenntnisse und Erfahrung verfügt;
-b) die Räumlichkeiten, Einrichtungen und Ausrüstungen zweckentsprechend sind;
-c)
-ein angemessenes Qualitätssicherungssystem vorhanden ist.
+die für die Lagerung zuständige Fachperson über die notwendigen Fachkenntnisse und
+Erfahrung verfügt;
 1
 
-2
+20)
+21)
+22)
+23)
+24)
+25)
+26)
+27)
+28)
 
-Die Bewilligung wird auf längstens fünf Jahre befristet.
-
-VIII. Versandhandel
-§ 17
-1
-
-Der Versandhandel mit Arzneimitteln ist grundsätzlich untersagt (Art. 27 Abs. 1 HMG).
-
-14)
-15)
-16)
-17)
-
+Eingefügt am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Fassung vom 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Aufgehoben am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Aufgehoben am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
+Aufgehoben am 30. März 2021, in Kraft seit 8. April 2021 (KB 03.04.2021)
 Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 Aufgehoben am 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
@@ -343,14 +379,27 @@ Aufgehoben am 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 
 Heilmittelverordnung
 
+b)
+c)
+2
+
 340.100
 
+die Räumlichkeiten, Einrichtungen und Ausrüstungen zweckentsprechend sind;
+ein angemessenes Qualitätssicherungssystem vorhanden ist.
+
+Die Bewilligung wird auf längstens fünf Jahre befristet.
+
+VIII. Versandhandel
+§ 17
+Der Versandhandel mit Arzneimitteln ist grundsätzlich untersagt (Art. 27 Abs. 1 HMG).
 Die Bewilligungserteilung erfolgt nach den Voraussetzungen von Art. 27 Abs. 2 HMG und Art. 55
-VAM. 18)
+VAM. 29)
 3
-Das Gesuch für eine Bewilligung für den Versandhandel ist bei der zuständigen Behörde einzureichen. 19)
+Das Gesuch für eine Bewilligung für den Versandhandel ist bei der zuständigen Behörde einzureichen. 30)
 4
 Die Bewilligungserteilung für den Versandhandel mit Tierarzneimitteln beachtet zusätzlich die Anforderungen für die Verschreibung, Abgabe und Anwendung gemäss Verordnung über die Tierarzneimittel (Tierarzneimittelverordnung, TAMV) vom 18. August 2004.
+1
 2
 
 IX. Detailhandel
@@ -362,8 +411,8 @@ Voraussetzungen
 Der Detailhandel mit Arzneimitteln wird bewilligt, wenn:
 a)
 das erforderliche Fachpersonal verfügbar ist;
-b) Räumlichkeiten, Einrichtungen und Ausrüstung eine fachgerechte Beschaffung, Herstellung,
-Abgabe sowie den fachgerechten Vertrieb der Arzneimittel gewährleisten;
+b)
+Räumlichkeiten, Einrichtungen und Ausrüstung eine fachgerechte Beschaffung, Herstellung, Abgabe sowie den fachgerechten Vertrieb der Arzneimittel gewährleisten;
 c)
 ein angemessenes Qualitätssicherungssystem vorhanden ist.
 
@@ -381,7 +430,7 @@ Die Räumlichkeiten, Einrichtungen und Ausrüstung gewährleisten zusätzlich di
 Lagerung von Chemikalien und Heilmitteln.
 2
 Die Hygienevorschriften der Art. 6, 9, 10, 14 und 20 der Verordnung des EDI über die Hygiene beim
-Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV) vom 16. Dezember 2016 gelten sinngemäss. 20)
+Umgang mit Lebensmitteln (Hygieneverordnung EDI, HyV) vom 16. Dezember 2016 gelten sinngemäss. 31)
 3
 Die Anordnung der Räumlichkeiten und Einrichtungen gewährleistet die Aufsicht durch die fachliche
 Leitung oder eine Fachperson, welche dieselben Voraussetzungen wie die fachliche Leitung erfüllt.
@@ -399,26 +448,15 @@ Das Qualitätssicherungssystem hat das Risiko der jeweiligen Berufs- und Betrieb
 Apotheken und Drogerien
 
 Die Bewilligung zur Berufsausübung als Apothekerin oder Apotheker oder die Bewilligung zur Berufsausübung für Berufe und Tätigkeiten im Gebiet der Drogerie oder die Betriebsbewilligung einer
-Apotheke oder Drogerie, umfasst die Detailhandelsbewilligung. 21)
+Apotheke oder Drogerie, umfasst die Detailhandelsbewilligung. 32)
 2
 Apotheken in Spitälern oder Pflegeheimen erhalten die Detailhandelsbewilligung separat.
 1
 
-§ 22
-
-Andere Detailhandelsgeschäfte
-
-Der Detailhandel in anderen Detailhandelsgeschäften sowie die Abgabe von Tierarzneimitteln in tierärztlichen Privatapotheken oder in Zoo- und Imkerfachgeschäften setzen eine Bewilligung durch die
-zuständige Behörde voraus.
-2
-Die bewilligungserteilende Behörde beachtet bei der Erteilung der Detailhandelsbewilligung für Zoound Imkerfachgeschäfte zusätzlich die Erfüllung der Voraussetzungen nach Art. 9 Abs. 1 und 2
-TAMV.
-1
-
-18)
-19)
-20)
-21)
+29)
+30)
+31)
+32)
 
 Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
 Fassung vom 18. Februar 2020, in Kraft seit 27. Februar 2020 (KB 22.02.2020)
@@ -429,9 +467,20 @@ Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
 
 Heilmittelverordnung
 
-§ 23
+§ 22
 
 340.100
+
+Andere Detailhandelsgeschäfte
+
+Der Detailhandel in anderen Detailhandelsgeschäften sowie die Abgabe von Tierarzneimitteln in tierärztlichen Privatapotheken oder in Zoo- und Imkerfachgeschäften setzen eine Bewilligung durch die
+zuständige Behörde voraus.
+2
+Die bewilligungserteilende Behörde beachtet bei der Erteilung der Detailhandelsbewilligung für Zoound Imkerfachgeschäfte zusätzlich die Erfüllung der Voraussetzungen nach Art. 9 Abs. 1 und 2
+TAMV.
+1
+
+§ 23
 
 Abgabe an Ausstellungen und Messen
 
@@ -465,12 +514,13 @@ fachliche Beratung bieten.
 Pflichten der fachlichen Leitung
 
 Die Inhaberin oder der Inhaber der Bewilligung zur Berufsausübung als Apothekerin beziehungsweise Apotheker oder mindestens ein Mitglied der fachlichen Leitung der Apotheke übt die Aufsicht über
-das Personal aus. 22)
+das Personal aus. 33)
 2
 Sie oder er ist verantwortlich, dass
 a)
 die gebräuchlichen und im Notfall erforderlichen Heilmittel geführt werden;
-b) zweckmässig über den Notfalldienst informiert wird.
+b)
+zweckmässig über den Notfalldienst informiert wird.
 1
 
 XI. Erlöschen und Entzug von Bewilligungen
@@ -478,45 +528,48 @@ XI. Erlöschen und Entzug von Bewilligungen
 1
 
 Nach dieser Verordnung erteilte Bewilligungen erlöschen oder werden entzogen, wenn:
-a) 23) die Bewilligung zur Berufsausübung erlischt oder entzogen wird;
-b) die Betriebsbewilligung erlischt oder entzogen wird;
+a) 34)
+die Bewilligung zur Berufsausübung erlischt oder entzogen wird;
+b)
+die Betriebsbewilligung erlischt oder entzogen wird;
 c)
 die Bewilligungsinhaberin oder der Bewilligungsinhaber stirbt;
-d) die Bewilligungsinhaberin oder der Bewilligungsinhaber oder der Betrieb die Geschäftstätigkeit im Kanton Basel-Stadt aufgibt; oder
+d)
+die Bewilligungsinhaberin oder der Bewilligungsinhaber oder der Betrieb die Geschäftstätigkeit im Kanton Basel-Stadt aufgibt; oder
 e)
-ihre Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden,
-aufgrund derer die Bewilligung hätte verweigert werden müssen.
+ihre Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer die Bewilligung hätte verweigert werden müssen.
 
-XII. Gebühren
-§ 28 24)
-
-XIII. Übergangs- und Schlussbestimmungen
-§ 29
-1
-
-Übergangsbestimmung
-
-Vor Wirksamkeit dieser Verordnung erteilte Bewilligungen bleiben gültig.
-
-22)
-23)
-24)
+33)
+34)
 
 Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
 Fassung vom 24. April 2018, in Kraft seit 1. Mai 2018 (KB 28.04.2018)
-§ 28 aufgehoben durch § 17 Abs. 1 lit. b der Verordnung über die Gebühren im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
 
 6
 
 Heilmittelverordnung
-2
 
 340.100
 
+XII. Gebühren
+§ 28 35)
+
+XIII. Übergangs- und Schlussbestimmungen
+§ 29
+1
+2
+
+Übergangsbestimmung
+
+Vor Wirksamkeit dieser Verordnung erteilte Bewilligungen bleiben gültig.
 Sie sind innert fünf Jahren nach Wirksamkeit dieser Verordnung deren Erfordernissen anzupassen.
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt
 wird die Verordnung über Arzneimittel (Arzneimittelverordnung) vom 7. September 2004 aufgehoben.
+
+35)
+
+§ 28 aufgehoben durch § 17 Abs. 1 lit. b der Verordnung über die Gebühren im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
 
 7
