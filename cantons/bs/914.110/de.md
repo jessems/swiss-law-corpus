@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "914.110"
 title: "Verordnung zum Gesetz über öffentliche Beschaffungen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/914.110/versions/3522/show_as_json"
+version: "2021-04-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/914.110/versions/5216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3139"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über öffentliche Beschaffungen
 
 (Beschaffungsverordnung, VöB)
 
-Vom 11. April 2000 (Stand 1. Januar 2016)
+Vom 11. April 2000 (Stand 8. April 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -63,7 +63,7 @@ beschliesst:
 
 ###### § 4
 
-<sup>1</sup> Die Anbietenden haben auf Verlangen des Einigungsamtes nachzuweisen, dass bei Arbeitsleistungen in der Schweiz das Diskriminierungsverbot des Bundesgesetzes über die Gleichstellung von Frau und Mann beachtet wird.
+<sup>1</sup> Die Anbietenden haben auf Verlangen der Beschaffungsstelle nachzuweisen, dass bei Arbeitsleistungen in der Schweiz das Diskriminierungsverbot des Bundesgesetzes über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 beachtet wird. \*
 
 ## A.III. Kontrollen
 
@@ -71,17 +71,26 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Das Einigungsamt prüft von Amtes wegen oder auf Antrag, ob die Anbietenden die für öffentliche Beschaffungen verlangten Arbeitsbedingungen und das Diskriminierungsverbot gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann einhalten.
+<sup>1</sup> Das Einigungsamt prüft von Amtes wegen oder auf Antrag, ob die Anbietenden die für öffentliche Beschaffungen verlangten Arbeitsbedingungen einhalten. \*
 
 <sup>2</sup> Überprüfungsanträge von baselstädtischen Beschaffungsstellen sind für das Einigungsamt verbindlich.
+
+<sup>3</sup> Bei Beschaffungen der Departemente ist für die Kontrolle der Einhaltung der Lohngleichheit die Abteilung Gleichstellung von Frauen und Männer (GFM) zuständig. Sie kann Dritte mit der Durchführung von Kontrollen beauftragen. \*
+
+<sup>4</sup> Die anderen dem Beschaffungsrecht unterstellten Beschaffungsstellen sorgen selbst für die Einhaltung und Kontrolle der Lohngleichheit. Sie können Dritte mit der Durchführung von Kontrollen beauftragen. \*
 
 ## A.III.2. Verfahren
 
 ###### § 6
 
-<sup>1</sup> Das Einigungsamt stellt Verstösse gegen Arbeitsbedingungen und das Diskriminierungsverbot gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann, die zum Ausschluss von Vergabeverfahren führen können, durch Verfügung fest.
+<sup>1</sup> Die zuständige Stelle stellt Verstösse gegen Arbeitsbedingungen und das Diskriminierungsverbot gemäss Gleichstellungsgesetz, die zum Ausschluss von Vergabeverfahren führen können, durch Verfügung fest. \*
 
-<sup>2</sup> Es kann Firmen, die bei der Erfüllung öffentlicher Aufträge gegen Arbeitsbedingungen oder das Diskriminierungsverbot gemäss dem Bundesgesetz über die Gleichstellung von Frau und Mann verstossen haben, für eine dem Verschulden angemessene Dauer von der Teilnahme an Vergabeverfahren ausschliessen.
+<sup>1<sup>bis</sup></sup> Die zuständigen Stellen sind: \*
+
+- a) das Einigungsamt bei Verstössen gegen Arbeitsbedingungen;
+- b) die GFM beziehungsweise die Beschaffungsstelle bei Verstössen gegen das Diskriminierungsverbot gemäss Gleichstellungsgesetz.
+
+<sup>2</sup> Die zuständigen Stellen können Anbietende, die bei der Erfüllung öffentlicher Aufträge gegen Arbeitsbedingungen oder das Diskriminierungsverbot gemäss Gleichstellungsgesetz verstossen haben, für eine dem Verschulden angemessene Dauer von der Teilnahme an Vergabeverfahren ausschliessen. \*
 
 ## A.III.3. Kosten
 
@@ -352,6 +361,8 @@ beschliesst:
 
 <sup>2</sup> Gemeinden und andere Träger kantonaler oder kommunaler Aufgaben vollziehen die Vorschriften über öffentliche Beschaffungen nach den speziellen Zuständigkeitsregelungen.
 
+*Schlussbestimmung*
+
 Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4] Die Verordnung zum Gesetz betreffend die Vergabe von Arbeiten und Lieferungen durch die öffentliche Verwaltung (Submissionsverordnung) vom 19. April 1994 ist aufgehoben.
 
 KB 15.04.2000
@@ -366,12 +377,26 @@ KB 15.04.2000
 | 09.12.2008 | 01.01.2009 | § 16 Abs. 1 | geändert | - |
 | 18.05.2010 | 23.05.2010 | § 19 Abs. 1 | geändert | - |
 | 02.06.2015 | 01.01.2016 | § 32 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 30.03.2021 | 08.04.2021 | § 4 Abs. 1 | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 5 Abs. 1 | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 5 Abs. 3 | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 5 Abs. 4 | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 6 Abs. 1 | geändert | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 6 Abs. 1<sup>bis</sup> | eingefügt | KB 03.04.2021 |
+| 30.03.2021 | 08.04.2021 | § 6 Abs. 2 | geändert | KB 03.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.04.2000 | 16.04.2000 | Erstfassung | KB 15.04.2000 |
+| § 4 Abs. 1 | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 5 Abs. 1 | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 5 Abs. 3 | 30.03.2021 | 08.04.2021 | eingefügt | KB 03.04.2021 |
+| § 5 Abs. 4 | 30.03.2021 | 08.04.2021 | eingefügt | KB 03.04.2021 |
+| § 6 Abs. 1 | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
+| § 6 Abs. 1<sup>bis</sup> | 30.03.2021 | 08.04.2021 | eingefügt | KB 03.04.2021 |
+| § 6 Abs. 2 | 30.03.2021 | 08.04.2021 | geändert | KB 03.04.2021 |
 | § 11 | 22.10.2002 | 28.01.2003 | totalrevidiert | - |
 | § 16 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 19 Abs. 1 | 18.05.2010 | 23.05.2010 | geändert | - |
