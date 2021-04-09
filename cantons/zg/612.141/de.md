@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.141"
 title: "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)"
 lang: "de"
-version: "2021-02-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2214/show_as_json"
+version: "2021-04-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32620"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)
 
-Vom 18. Mai 2020 (Stand 6. Februar 2021)
+Vom 18. Mai 2020 (Stand 10. April 2021)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -40,7 +40,7 @@ beschliesst:
 
 ###### § 4 Gesuchseingabe
 
-<sup>1</sup> Gesuche um Soforthilfe können bis zum 31. Dezember 2021 eingereicht werden. Sie sind elektronisch mittels Formular, das auf der Website des Amtes für Sport aufgeschaltet ist, einzureichen. \*
+<sup>1</sup> Gesuche um Soforthilfe können bis zum 31. Dezember 2021 eingereicht werden. Sie sind elektronisch mittels Formular, das auf der Website des Amtes für Sport und Gesundheitsförderung aufgeschaltet ist, einzureichen. \*
 
 ###### § 5 Inhalt des Gesuchs
 
@@ -65,8 +65,8 @@ beschliesst:
 <sup>1</sup> Anspruchsberechtigt sind:
 
 - a) Sportvereine und Sportverbände mit Sitz und Tätigkeit im Kanton Zug; sofern
-- b) die Organisation einen finanziellen Schaden erlitten hat und glaubhaft machen kann, dass ein Kausalzusammenhang zwischen den fehlenden Mitteln und den Massnahmen des Bundes zur Bekämpfung des Coronavirus besteht;
-- c) \* die Organisation innerhalb der vergangenen fünf Jahre mindestens einmal einen Unterstützungsbeitrag der öffentlichen Hand erhalten hat (Sportfonds- bzw. Lotteriefondsbeiträge durch das Amt für Sport und Gesundheitsförderung); und
+- b) \* die Organisation einen finanziellen Schaden erlitten hat und glaubhaft machen kann, dass ein Kausalzusammenhang zwischen den fehlenden Mitteln und den Massnahmen des Bundes zur Bekämpfung des Coronavirus besteht; und
+- c) \* …
 - d) der Finanzbedarf mindestens 1000 Franken beträgt.
 
 <sup>2</sup> … \*
@@ -107,6 +107,9 @@ GS 2020/026
 | 01.02.2021 | 06.02.2021 | § 4 Abs. 1 | geändert | GS 2021/008 |
 | 01.02.2021 | 06.02.2021 | § 6 Abs. 5 | eingefügt | GS 2021/008 |
 | 01.02.2021 | 06.02.2021 | § 7 Abs. 2 | aufgehoben | GS 2021/008 |
+| 01.04.2021 | 10.04.2021 | § 4 Abs. 1 | geändert | GS 2021/016 |
+| 01.04.2021 | 10.04.2021 | § 7 Abs. 1, b) | geändert | GS 2021/016 |
+| 01.04.2021 | 10.04.2021 | § 7 Abs. 1, c) | aufgehoben | GS 2021/016 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -114,11 +117,14 @@ GS 2020/026
 |---|---|---|---|---|
 | Erlass | 18.05.2020 | 19.05.2020 | Erstfassung | GS 2020/026 |
 | § 4 Abs. 1 | 01.02.2021 | 06.02.2021 | geändert | GS 2021/008 |
+| § 4 Abs. 1 | 01.04.2021 | 10.04.2021 | geändert | GS 2021/016 |
 | § 5 Abs. 2 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 3 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 6 Abs. 5 | 01.02.2021 | 06.02.2021 | eingefügt | GS 2021/008 |
+| § 7 Abs. 1, b) | 01.04.2021 | 10.04.2021 | geändert | GS 2021/016 |
 | § 7 Abs. 1, c) | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 7 Abs. 1, c) | 01.04.2021 | 10.04.2021 | aufgehoben | GS 2021/016 |
 | § 7 Abs. 2 | 01.02.2021 | 06.02.2021 | aufgehoben | GS 2021/008 |
 | § 9 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 
