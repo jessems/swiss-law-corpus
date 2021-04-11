@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210407/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210407-de-xml-1.xml"
+version: "2021-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210412/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210412-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 7. April 2021)
+vom 19. Juni 2020 (Stand am 12. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -871,7 +871,11 @@ Anhang 6
 
 ### 1.6 Diagnostische Sequenzierung auf Sars-CoV-2
 
-- 1.6.1 Der Bund übernimmt die Kosten für die diagnostische Sequenzierung auf Sars-CoV-2 nur bei einem begründeten Verdacht auf das Vorliegen einer besorgniserregenden Variante, für die noch keine Screening-Methode etabliert oder verfügbar ist, und nur auf spezifische Anordnung der zuständigen kantonalen Stelle.
+- 1.6.1
+  Der Bund übernimmt die Kosten für die diagnostische Sequenzierung auf Sars-CoV-2 mittels vollständiger Genomsequenzierung nur auf Anordnung der zuständigen kantonalen Stelle und nur in den folgenden Fällen:
+  - a. bei begründetem Verdacht auf das Vorliegen einer besorgniserregenden Sars-CoV-2-Variante, insbesondere bei einer Infektion nach einer Impfung, einer Reinfektion nach vorangegangener Erkrankung oder bei der Rückkehr aus einem Staat oder Gebiet, in dem eine besorgniserregende Sars-CoV-2-Variante verbreitet ist;
+  - b. gezielt durchgeführte Sequenzierungen bei auffälligen Ausbrüchen;
+  - c. gezielt und stichprobenartig durchgeführte Sequenzierungen bei grösseren Ausbrüchen.
 - 1.6.2
   Er übernimmt die Kosten nur, wenn die Leistungen erbracht werden durch:
   - a. mikrobiologische diagnostische Laboratorien mit einer Akkreditierung der Schweizerischen Akkreditierungsstelle (SAS) in Sequenzierung<sup>[^81]</sup>;
