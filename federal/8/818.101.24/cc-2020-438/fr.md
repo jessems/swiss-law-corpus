@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210407/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210407-fr-xml-1.xml"
+version: "2021-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210412/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210412-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 7 avril 2021)
+du 19 juin 2020 (Etat le 12 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -925,7 +925,10 @@ Annexe 6
 
 ### 1.6 Séquençage diagnostique du SARS-CoV-2
 
-- 1.6.1 La Confédération prend en charge les coûts pour le séquençage diagnostique du SARS-CoV-2 uniquement en cas de suspicion justifiée de la présence d’un variant préoccupant pour lequel aucune méthode de dépistage par screening n’a encore été établie ou n’est disponible, et uniquement sur ordre spécifique du médecin cantonal compétent.
+- 1.6.1 La Confédération prend en charge les coûts pour le séquençage diagnostique du SARS-CoV-2 à l’aide d’un séquençage complet du génome uniquement sur ordre du service cantonal compétent et uniquement dans les cas suivants:
+- a. en cas de soupçon fondé concernant la présence d’un variant préoccupant du SARS-CoV-2, notamment en cas d’infection après une vaccination, de réinfection après avoir guéri de la maladie ou de retour depuis un pays ou une région où un variant préoccupant du SARS-CoV-2 est répandu;
+- b. séquençages ciblés en cas de flambées frappantes;
+- c. séquençages ciblés et par échantillonnage lors d’importantes flambées.
 - 1.6.2
   Elle prend en charge les coûts uniquement si les prestations sont fournies par:
   - a. des laboratoires de diagnostic microbiologique avec une accréditation du Service d’accréditation suisse (SAS) dans le domaine du séquençage<sup>[^81]</sup>;
