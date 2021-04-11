@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210407/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210407-en-xml-1.xml"
+version: "2021-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210412/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210412-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 7 April 2021)
+of 19 June 2020 (Status as of 12 April 2021)
 
 The Swiss Federal Council,
 
@@ -930,7 +930,11 @@ Annex 6
 
 ### 1.6 Diagnostic sequencing for Sars-CoV-2
 
-- 1.6.1 The Confederation shall pay the costs of diagnostic sequencing for Sars-CoV-2 only in cases where there is reasonable suspicion of the presence of a variant of concern for which no screening method is established or available, and only on being specifically instructed to do so by the responsible cantonal body.
+- 1.6.1
+  The Confederation shall pay the costs of diagnostic sequencing for Sars-CoV-2 2 by means of whole genome sequencing only if ordered by the competent cantonal authority and only in the following cases:
+  - a. in cases where there is reasonable suspicion of the presence of a Sars-CoV-2 variant, in particular in the case of infection following vaccination, reinfection following previous disease or return from a country or region where a Sars-CoV-2 variant of concern is prevalent;
+  - b. targeted sequencing in the case of conspicuous outbreaks;
+  - c. targeted and random sequencing in the event of major outbreaks.
 - 1.6.2
   It shall pay the costs only if the services are provided by:
   - a. micro-biological diagnostic laboratories with an accreditation in sequencing from the Swiss Accreditation Service (SAS)<sup>[^81]</sup>;

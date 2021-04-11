@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-04-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210407/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210407-it-xml-1.xml"
+version: "2021-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210412/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210412-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 7 aprile 2021) (Stato 7 aprile 2021)
+del 19 giugno 2020 (Stato 12 aprile 2021) (Stato 12 aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -872,7 +872,11 @@ Allegato 6
 
 ### 1.6 Sequenziamento diagnostico del SARS-CoV-2
 
-- 1.6.1 La Confederazione assume le spese per il sequenziamento diagnostico del SARS-CoV-2 solo in caso di sospetto fondato della presenza di una variante preoccupante per la quale non è stato ancora stabilito o disponibile alcun metodo di screening e solo su ordine specifico del servizio cantonale competente.
+- 1.6.1
+  La Confederazione assume le spese per il sequenziamento diagnostico del SARS-CoV-2 mediante sequenziamento completo del genoma solo su ordine del servizio cantonale competente e solo nei seguenti casi:
+  - a. in caso di sospetto fondato della presenza di una variante di SARS-CoV-2 preoccupante, in particolare in caso di infezione dopo una vaccinazione, reinfezione dopo una precedente malattia o ritorno da uno Stato o una regione in cui è diffusa una variante di SARS-CoV-2 preoccupante;
+  - b. sequenziamenti mirati in caso di focolai insoliti;
+  - c. sequenziamenti mirati eseguiti a campione in caso di focolai consistenti.
 - 1.6.2.
   Assume le spese soltanto se le prestazioni sono fornite da:
   - a. laboratori di diagnostica microbiologica con un accreditamento in sequenziamento rilasciato dal Servizio di accreditamento svizzero (SAS)<sup>[^80]</sup>;
