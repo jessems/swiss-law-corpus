@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111.1"
 title: "Arrêté déterminant les départements et l'attribution des unités administratives pour la législature 2021-2025"
 lang: "fr"
-version: "2020-12-18"
-source: "https://www.lexfind.ch/tolv/193561/fr"
+version: "2021-04-12"
+source: "https://www.lexfind.ch/tolv/202104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9421"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 déterminant les départements et l'attribution des unités
 administratives pour la législature 2021-2025
-du 18 décembre 2020
+du 16 mars 2021
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 29 et 30 de la loi d'organisation du Gouvernement et de
@@ -25,47 +25,33 @@ arrête :
 
 Article premier Les cinq départements et les unités administratives qui leur
 sont attribuées sont les suivants :
-1. Département de la cohésion sociale, de la justice et de la police
-Titulaire : Mme Nathalie Barthoulot;
-Suppléant : M. David Eray.
-Abréviation : DCSJP
-Unités administratives relevant du département :
-a) Service de l'action sociale;
-b) Autorité de protection de l'enfant et de l'adulte;
-c) Office des assurances sociales;
-d) Service de la population;
-e) Service juridique;
-f) Police cantonale.
-Le Département de la cohésion sociale, de la justice et de la police est
-également chargé des relations avec les autorités judiciaires.
-2. Département de l’économie, de la santé et de l’agriculture
+1. Département de l’économie et de la santé
 Titulaire : M. Jacques Gerber;
 Suppléante : Mme Nathalie Barthoulot.
-Abréviation : DESA
-
-1
-
-172.111.1
-
+Abréviation : DES
 Unités administratives relevant du département :
 a) Service de l'économie et de l'emploi;
 b) Service de la santé publique;
 c) Service de l'économie rurale;
 d) Service de la consommation et des affaires vétérinaires.
-3. Département du territoire, de l’environnement et des transports
+2. Département de l’environnement
 Titulaire : M. David Eray;
 Suppléant : M. Jacques Gerber.
-Abréviation : DTET
+Abréviation : DEN
 Unités administratives relevant du département :
 a) Service du développement territorial;
 b) Service des infrastructures;
 c) Office de l'environnement;
 d) Service de l’informatique.
-4. Département des finances, des ressources humaines et des
-communes
+
+1
+
+172.111.1
+
+3. Département des finances
 Titulaire : Mme Rosalie Beuret Siess;
 Suppléant : M. Martial Courtet.
-Abréviation : DFRHC
+Abréviation : DFI
 Unités administratives relevant du département :
 a) Trésorerie générale;
 b) Service des contributions;
@@ -76,15 +62,10 @@ f) Service du registre foncier et du registre du commerce;
 g) Délégué aux affaires communales.
 Le Département des finances est également chargé des relations avec le
 Contrôle des finances.
-5. Département de la formation, de l’égalité, de la culture et des sports
+4. Département de la formation, de la culture et des sports
 Titulaire : M. Martial Courtet;
 Suppléante : Mme Rosalie Beuret Siess.
-Abréviation : DFECS
-
-2
-
-172.111.1
-
+Abréviation : DFCS
 Unités administratives relevant du département :
 a) Service de l'enseignement;
 b) Service de la formation postobligatoire;
@@ -93,6 +74,22 @@ scolaire;
 d) Déléguée à l'égalité entre femmes et hommes;
 e) Office de la culture;
 f) Office des sports.
+5. Département de l’intérieur
+Titulaire : Mme Nathalie Barthoulot;
+Suppléant : M. David Eray.
+Abréviation : DIN
+Unités administratives relevant du département :
+a) Service de l'action sociale;
+b) Autorité de protection de l'enfant et de l'adulte;
+c) Office des assurances sociales;
+d) Service de la population;
+2
+
+172.111.1
+e) Service juridique;
+f) Police cantonale.
+Le Département de l’intérieur est également chargé des relations avec les
+autorités judiciaires.
 Art. 2 1 La Chancellerie d’Etat comprend les unités administratives suivantes :
 a) Secrétariat de la Chancellerie d'Etat;
 b) Secrétariat du Parlement;
@@ -103,8 +100,11 @@ e) Délégué à la coopération.
 
 à la protection des données et à la transparence qui exercent leur fonction en
 toute indépendance.
-Art. 3 Le présent arrêté entre en vigueur immédiatement.
-Delémont, 18 décembre 2020
+Art. 3 L'arrêté du 18 décembre 2020 déterminant les départements et
+l'attribution des unités administratives pour la législature 2021-2025 est
+abrogé.
+Art. 4 Le présent arrêté entre en vigueur le 12 avril 2021.
+Delémont, 16 mars 2021
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
