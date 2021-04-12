@@ -1,88 +1,48 @@
 ---
 jurisdiction: "SG"
 number: "217.8"
-title: "Grossratsbeschluss über den Beitritt zur Interkantonalen Universitätsvereinbarung"
+title: "Kantonsratsbeschluss über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Universitätsvereinbarung aus dem Jahr 2019"
 lang: "de"
-version: "1998-11-30"
-source: "https://www.lexfind.ch/tolv/184983/de"
+version: "2021-04-13"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/217.8/versions/3276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15293"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 217.8
 
-Grossratsbeschluss
-über den Beitritt zur Interkantonalen Universitätsvereinbarung
-vom 29. November 1998 (Stand 30. November 1998)
+Kantonsratsbeschluss<br>über die Genehmigung des Regierungsbeschlusses über den Beitritt zur Interkantonalen Universitätsvereinbarung aus dem Jahr 2019
 
-Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 18. November 19971 Kenntnis genommen und
+vom 13.04.2021 (Stand 13.04.2021)
+
+Der Kantonsrat des Kantons St.Gallen
+
+hat von der Botschaft der Regierung vom 30. Juni 2020[^1] Kenntnis genommen und
+
 erlässt
-gestützt auf Art. 10 und 55 Ziff. 6 der Kantonsverfassung vom 16. November 18902
-als Beschluss:3
-Art. 1
-Der Kanton St.Gallen tritt der Interkantonalen Universitätsvereinbarung vom 20.
-Februar 1997 bei.
-1
 
-2
+in Ausführung von Art. 65 Bst. c der Kantonsverfassung vom 10. Juni 2001[^2]
 
-Die Regierung wird ermächtigt, den Beitritt zu erklären.4
+als Beschluss:[^3]
 
-Art. 2
-Die Regierung erlässt die zum Vollzug von Art. 11 der Vereinbarung notwendigen Vorschriften durch Verordnung. Sie bestimmt insbesondere die Höhe der Gebühren für Studierende aus Kantonen, die der Vereinbarung nicht beigetreten
-sind.
-1
+###### Ziff. 1
 
-Art. 3
-1
+<sup>1</sup> Der Regierungsbeschluss vom 30. Juni 2020 über den Beitritt zur Interkantonalen Universitätsvereinbarung aus dem Jahr 2019 wird genehmigt.
 
-1
-2
-3
-4
-5
+nGS 2021-053
 
-Dieser Beschluss untersteht dem obligatorischen Finanzreferendum. 5
+# \* Änderungstabelle - Nach Bestimmung
 
-ABl 1997, 2591.
-sGS 111.1.
-Vom Grossen Rat erlassen am 23. September 1998; in der Volksabstimmung angenommen
-worden und rechtsgültig geworden am 29. November 1998; in Vollzug ab 30. November
-1998.
-Die Regierung erklärte am 22. Dezember 1998 den Beitritt.
-Art. 6RIG, sGS 125.1.
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2021-053 | 13.04.2021 | 13.04.2021 |
 
-nGS 34–7
+# \* Änderungstabelle - Nach Erlassdatum
 
-217.8
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 13.04.2021 | 13.04.2021 | Erlass | Grunderlass | 2021-053 |
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-34–7
-
-Erlassdatum Vollzugsbeginn
-29.11.1998
-30.11.1998
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-29.11.1998
-30.11.1998
-Erlass
-
-2
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-34–7
+[^1]: ABl 2020-00-029-824.
+[^2]: sGS 111.1; abgekürzt KV.
+[^3]: Vom Kantonsrat erlassen am 17. Februar 2021; nach unbenützter Referendumsfrist rechtsgültig geworden am 13. April 2021; in Vollzug ab 13. April 2021.
