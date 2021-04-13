@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/973"
 title: "Ordonnance de l'OSAV instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2021-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210402/fr/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210402-fr-xml-1.xml"
+version: "2021-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/973/20210414/fr/xml/fedlex-data-admin-ch-eli-cc-2020-973-20210414-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’OSAV<br>instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord[^1]
 
-du 15 décembre 2020 (Etat le 2 avril 2021)
+du 15 décembre 2020 (Etat le 14 avril 2021)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -83,7 +83,7 @@ Les États membres de l’UE et d’autres zones concernés ainsi que les zones 
 
 | Acte législatif de l’UE | Titre et date de publication du texte législatif et de l’acte modificateur |
 |---|---|
-| Décision d’exécution (UE) 2020/1809 | Décision d’exécution (UE) 2020/1809 de la Commission du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144; modifiée en dernier lieu par la décision d’exécution (UE) 2021/489, JO L 101 du 23.3.2021, p. 2 |
+| Décision d’exécution (UE) 2020/1809 | Décision d’exécution (UE) 2020/1809 de la Commission <br>du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144; modifiée en dernier lieu par la décision d’exécution (UE) 2021/562, JO L 119 du 7.4.2021, p. 3 |
 
 Dans son annexe, la décision d’exécution énumère les zones de protection et les zones de surveillance comme suit:
 
@@ -112,6 +112,6 @@ Tchéquie
 [^4]: Directive 2002/99/CE du Conseil du 16 décembre 2002 fixant les règles de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits d’origine animale destinés à la consommation humaine, JO L 18 du 23.1.2003, p. 11; modifiée en dernier lieu par la directive 2013/20/UE, JO L 158 du 10.6.2013, p. 234.
 [^5]: Directive 2005/94/CE du Conseil du 20 décembre 2005 concernant des mesures communautaires de lutte contre l’influenza aviaire et abrogeant la directive 92/40/CEE, JO L 10 du 14 janvier 2006, p. 16; modifiée en dernier lieu par la décision d’exécution (UE) 2018/662, JO L 110 du 30.4.2018, p. 134.
 [^6]: Voir note de bas de page relative à l’art. 3, al. 2, let. a.
-[^7]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 31 mars 2021, en vigueur depuis le 2 avr. 2021 (RO 2021 190).
-[^8]: Décision d’exécution (UE) 2020/1809 de la Commission du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144, modifiée en dernier lieu par la décision d’exécution (UE) 2021/489, JO L 101 du 23.3.2021, p. 2
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 12 avr. 2021, en vigueur depuis le 14 avr. 2021 (RO 2021 204).
+[^8]: Décision d’exécution (UE) 2020/1809 de la Commission du 30 novembre 2020 concernant certaines mesures de protection motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 402 du 1.12.2020, p. 144, modifiée en dernier lieu par la décision d’exécution (UE) 2021/562, JO L 119 du 7.4.2021, p. 3
 [^9]: [RO 2020 153 4929]
