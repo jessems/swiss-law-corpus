@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2020-11-28"
-source: "https://www.lexfind.ch/tolv/201798/fr"
+version: "2021-04-15"
+source: "https://www.lexfind.ch/tolv/206278/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 
 Texte en vigueur
-Dernières modifications au 28 novembre 2020
+Dernières modifications au 15 avril 2021
 
 Loi sur les constructions et les
 installations diverses
@@ -46,8 +46,7 @@ d) modifier la configuration du terrain;
 e) aménager des voies de circulation, des places de parcage ou une issue sur la voie publique;
 f) ouvrir un nouveau puits;
 g) abattre un arbre d’une essence protégée;
-h) [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif
-ACST/27/2020]
+h)(75)
 2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de
 construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les
 dispositions relatives à la protection du patrimoine.(31)
@@ -65,22 +64,22 @@ b) les pergolas non couvertes;
 c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et
 130 cm pour les installations collectives;
 d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(61)
-6 Dès que les conditions légales sont réunies, le département du territoire(71) (ci-après : département) est tenu
+6 Dès que les conditions légales sont réunies, le département du territoire (71) (ci-après : département) est tenu
 de délivrer l'autorisation de construire.(61)
 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une
-démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant. (61)
+démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
 8 (69)
 
 Art. 2
 Demande d’autorisation
 1 Les demandes d’autorisation sont adressées au département (37).
+2 Le règlement d’application détermine les pièces qui doivent être déposées par le demandeur et les indications
+que celui-ci doit fournir concernant les objets destinés à occuper le sous-sol de façon permanente.
 silgeneve, 1
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-2 Le règlement d’application détermine les pièces qui doivent être déposées par le demandeur et les indications
-
-que celui-ci doit fournir concernant les objets destinés à occuper le sous-sol de façon permanente.
 3 Les plans et autres documents joints à toute demande d’autorisation publiée dans la Feuille d’avis officielle
+
 doivent être établis et signés par une personne inscrite au tableau des mandataires professionnellement
 qualifiés dans la catégorie correspondant à la nature de l’ouvrage, au sens de la loi sur l’exercice des
 professions d’architecte et d’ingénieur, du 17 décembre 1982. Demeurent réservés les projets de construction
@@ -110,7 +109,7 @@ Autorisations
 dérogations accordées. Les personnes qui ont fait des observations en sont informées par simple avis. (17)
 Etendue de l’autorisation
 6 Restent réservées les dispositions légales et réglementaires édictées par la Confédération, le canton et les
-communes ainsi que les droits des tiers; aucune autorisation ne peut leur être opposée.(17)
+communes ainsi que les droits des tiers; aucune autorisation ne peut leur être opposée. (17)
 Procédure accélérée
 7 Le département peut traiter par une procédure accélérée les demandes d’autorisation relatives à des travaux
 soumis à l’article 1 :
@@ -134,16 +133,16 @@ toutefois, les départements consultés se déterminent, en règle générale, s
 réserve.(57)
 10 Les demandes de pièces complémentaires ou de projet modifié sont formulées dans les 5 jours dès réception
 du dossier par les entités consultées. Le requérant dispose d'un délai de 10 jours pour y répondre. Passé ce
-délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse. (57)
+délai et à défaut de justes motifs, le département renvoie la requête au requérant, le cas échéant, la refuse.(57)
 Procédure par annonce de travaux
 11 Lorsque des travaux décrits à l’alinéa 7 (72) ne nécessitent pas le préavis d’autres départements ou organismes
 intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un
-silgeneve, 2
-
-rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été
 déposé dans un délai de 30 jours compté à partir de la date de la publication, le requérant peut entreprendre
 les travaux. Son bénéficiaire est tenu, avant d’entreprendre les travaux, d’en informer par écrit, le cas échéant,
+silgeneve, 2
+
+rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
 les occupants de l’immeuble concerné. Une copie de l’annonce est envoyée par le département à la commune
 intéressée.
 Lorsque le requérant est au bénéfice d’une autorisation par annonce, il s’engage implicitement à respecter la
@@ -186,7 +185,7 @@ Prolongation
 le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la
 présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible. (7)
 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois. (42)
-9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle. (42)
+9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 Art. 5
 
 Demande préalable
@@ -200,13 +199,12 @@ Procédure ordinaire
 3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables,
 par analogie, à la demande préalable.(7)
 Demandes de renseignement
+4 Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins
+qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une
+publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour
 silgeneve, 3
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-4 Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins
-
-qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une
-publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour
 information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre
 pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un
 périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4,
@@ -237,7 +235,7 @@ c) la confection, le dépôt ou la vente de matières inflammables, explosives o
 cause,
 ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de
 plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement
-qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2 e phrase, et 6.
+qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6.
 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux
 conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation
 de construire.
@@ -263,13 +261,14 @@ ouvrir les locaux.
 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice
 de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai
 convenable à toute demande de renseignements qui leur est adressée.
+Art. 9(7)
+
+Etats étrangers et organisations intergouvernementales
 silgeneve, 4
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-
-Art. 9(7)
-Etats étrangers et organisations intergouvernementales
 1 Les requêtes déposées par des Etats étrangers ou des organisations intergouvernementales, au bénéfice
+
 d’un accord de siège, font l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne
 que chacun peut consulter la partie non confidentielle du dossier au département pendant un délai de 30 jours
 à compter de la publication et lui transmettre ses observations par une déclaration écrite. L’autorisation est
@@ -333,6 +332,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 des constructions dépassant la hauteur maximum du gabarit à condition :
 a) que ce supplément de hauteur n’excède pas 1 m;
 b) que les distances légales soient respectées.
+
 silgeneve, 5
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
@@ -389,7 +389,7 @@ dimensions, sa situation ou son aspect extérieur nuirait au caractère ou à l�
 d’un chemin, d’un site naturel ou de points de vue accessibles au public.
 2 La décision du département se fonde notamment sur le préavis de la commission d’architecture ou, pour les
 objets qui sont de son ressort, sur celui de la commission des monuments, de la nature et des sites. Elle tient
-compte également, le cas échéant, de ceux émis par la commune ou les services compétents du département. (3)
+compte également, le cas échéant, de ceux émis par la commune ou les services compétents du département.(3)
 3 Le département peut subordonner la délivrance d’une autorisation de démolir à la présentation préalable par
 le requérant d’un projet de nouvelle construction dont l’exécution soit assurée dans un délai maximum de 10
 ans. La loi sur les démolitions, transformations et rénovations de maisons d’habitation est réservée.
@@ -1291,9 +1291,9 @@ ou de transformation, les structures porteuses, de même que les autres élémen
 protection doivent, en règle générale, être sauvegardés. L’article 12 est en outre applicable.
 2 En cas de transformation ou de rénovation, des mesures de rationalisation énergétique doivent être
 entreprises. Des dérogations sont accordées lorsque le maintien d’éléments patrimoniaux de valeur l’exige. Des
-panneaux solaires thermiques ou photovoltaïques peuvent être autorisés en toiture.(53)
+panneaux solaires thermiques ou photovoltaïques peuvent être autorisés en toiture. (53)
 3 Le département peut aussi ouvrir la procédure d’adoption d’un plan de site des ensembles considérés comme
-dignes de protection en application de la loi sur la protection des monuments, de la nature et des sites.(53)
+dignes de protection en application de la loi sur la protection des monuments, de la nature et des sites. (53)
 4 Le département établit et publie sans tarder une liste indicative des ensembles visés à l’alinéa 1. (53)
 Art. 91
 Dispositions applicables
@@ -1420,7 +1420,7 @@ c) d'améliorer l'aménagement de cours et de jardins,
 le département peut, sur préavis de la commission des monuments, de la nature et des sites, subordonner la
 délivrance d'une autorisation de construire ou de transformer à certaines mesures, telles que le remaniement
 parcellaire ou la cession fiduciaire des droits à l'Etat, ainsi que la démolition partielle ou totale de bâtiments,
-l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures.(45)
+l'exécution de terrassements ou la suppression de murs de clôture, de dépôts ou de parcs à voitures. (45)
 2 L’aménagement de parcs à voitures en plein air ne peut être autorisé qu’à bien plaire et à la condition qu’ils
 ne nuisent pas à l’esthétique et à la salubrité.
 3 Des constructions basses peuvent être autorisées, dans les cours, lors d’une réalisation d’ensemble,
@@ -1436,7 +1436,7 @@ Villages protégés
 Art. 105 Limites de zone
 Sous réserve des dispositions de l’article 15 de la loi d’application de la loi fédérale sur l’aménagement du
 territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de
-détail adoptés par le Conseil d’Etat sur préavis du département(46), de la commune intéressée, de la commission
+détail adoptés par le Conseil d’Etat sur préavis du département (46), de la commune intéressée, de la commission
 d’urbanisme et de la commission des monuments, de la nature et des sites.
 Art. 106(67) Dispositions spéciales
 1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments,
@@ -1476,7 +1476,7 @@ aux exigences précitées.
 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la
 construction d’un immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une
 amélioration sensible de l’environnement ou de la circulation.
-Art. 109(9) Accessibilité des constructions et installations et adaptabilité des logements(70)
+Art. 109(9) Accessibilité des constructions et installations et adaptabilité des logements (70)
 1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à
 en permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter,
 à se mouvoir ou à communiquer.(49)
@@ -1490,7 +1490,7 @@ de son élaboration, le département consulte le département chargé de la poli
 intéressés, notamment les associations actives depuis plus de 3 ans dans la défense des intérêts des
 personnes en situation de handicap et des personnes âgées.(70)
 4 Les nouveaux logements doivent être adaptables aux personnes en situation de handicap et doivent permettre
-leur utilisation par tous les visiteurs, cas échéant avec l'aide de tiers. (70)
+leur utilisation par tous les visiteurs, cas échéant avec l'aide de tiers.(70)
 5 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus
 particulièrement ceux ouverts au public, lorsque les mesures ordonnées ne sont pas disproportionnées par
 rapport à leur coût ainsi que leur utilité et pour autant qu'elles n'altèrent pas de manière importante la qualité
@@ -1536,7 +1536,7 @@ utilisée économiquement et rationnellement.
 2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un
 standard de haute performance énergétique arrêté par le Conseil d’Etat. (40)
 Réduction des déperditions d’énergie
-3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d’énergie. (40)
+3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d’énergie.(40)
 Isolation thermique
 4 A cet effet, l’enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une
 isolation et une inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences
@@ -1590,8 +1590,8 @@ utilisée de telle sorte que :
 a) sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public :
 1° ni porter atteinte aux conditions exigibles de sécurité et de salubrité,
 2° ni être la cause d’inconvénients graves,
-3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que
-la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de
+3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait
+que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de
 protection;
 b) elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son exploitation,
 un danger ou une gêne pour la circulation.(21)
@@ -1806,7 +1806,7 @@ d’une autorisation.
 des associations
 3 Les associations d’importance cantonale ou actives depuis plus de 3 ans qui, aux termes de leurs statuts, se
 vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de
-l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26)
+l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir. (26)
 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui
 affecte un nombre important de personnes handicapées appartient, en outre, aux associations d'importance
 nationale d'aide aux personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le
@@ -1823,9 +1823,9 @@ ceux-ci.
 2 Lorsqu’il est dirigé contre une autorisation définitive précédée d’une autorisation préalable ou d’un plan localisé
 de quartier en force, le recours n’a pas d’effet suspensif à moins qu’il ne soit restitué sur requête du recourant.
 Art. 147(39) Publication des recours
-1 Le Tribunal administratif de première instance(48) publie dans la Feuille d'avis officielle tous les recours dont il
+1 Le Tribunal administratif de première instance (48) publie dans la Feuille d'avis officielle tous les recours dont il
 est saisi contre les autorisations délivrées par le département ou les refus.
-2 L'avis publié par le Tribunal administratif de première instance(48) mentionne que les tiers disposent d'un délai
+2 L'avis publié par le Tribunal administratif de première instance (48) mentionne que les tiers disposent d'un délai
 de 30 jours pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la
 silgeneve, 27
 
@@ -1898,8 +1898,8 @@ vigueur.(57)
 Modification du 1er novembre 2018
 3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après
 son entrée en vigueur.(70)
-4 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif
-ACST/27/2020]
+4 (75)
+
 Modification du 1er octobre 2020
 5 L’article 59, alinéas 3bis, 4 et 5, dans leur teneur du 1 er octobre 2020 s’applique aux demandes d’autorisation
 déposées après leur entrée en vigueur.(74)
@@ -1950,6 +1950,7 @@ n.t. : 113/3, 119
 25. n.t. : 128/1
 26. n.t. : section 1 du chap. III du titre VI,
 143/1, 145/3, 149/1
+27. a. : titre III A, 118A
 
 Date
 d'adoption
@@ -2024,10 +2025,13 @@ vigueur
 26.06.1999
 05.08.1999
 01.01.2000
+
+23.03.2001
+
+19.05.2001
 silgeneve, 29
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
-27. a. : titre III A, 118A
 28. n.t. : 118/1, 119B/4, 119/7
 29. n. : 3A
 30. n.t. : 4/6 phr. 2, 116, section 2 du chap.
@@ -2085,12 +2089,10 @@ n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1,
 55. n.t. : 80/1
 56. n.t. : 32/1, 32/2, 34/1, 34/2
 
-23.03.2001
 14.02.2001
 17.05.2001
 05.10.2001
 
-19.05.2001
 01.07.2001
 10.11.2001
 01.12.2001
@@ -2170,6 +2172,7 @@ n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1,
 
 23.03.2013
 01.02.2014
+
 silgeneve, 30
 
 rsGE L 5 05: Loi sur les constructions et les installations diverses (LCI)
@@ -2207,6 +2210,9 @@ ACST/27/2020]
 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter)
 59/4bis, 156/5;
 n.t. : 59/1, 59/4, 59/5
+75. a. : 1/1h, 156/4 (Arrêt de la chambre
+constitutionnelle de la Cour de justice
+ACST/11/2021)
 
 24.01.2014
 
@@ -2261,5 +2267,9 @@ n.t. : 59/1, 59/4, 59/5
 01.10.2020
 
 28.11.2020
+
+15.04.2021
+
+15.04.2021
 
 silgeneve, 31
