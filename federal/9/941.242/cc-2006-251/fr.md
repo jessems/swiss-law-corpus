@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Ordonnance du DFJP du 19 mars 2006 sur les instruments mesureurs des gaz d'échappement des moteurs à combustion (OIGE)"
 short: "OIGE"
 lang: "fr"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20181201/fr/xml/fedlex-data-admin-ch-eli-cc-2006-251-20181201-fr-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20210415/fr/xml/fedlex-data-admin-ch-eli-cc-2006-251-20210415-fr-xml-8.xml"
 format: "akn"
 ---
 
 941.242
 
-Ordonnance du DFJP<br>sur les instruments mesureurs des gaz d’échappement des moteurs à combustion**[^1]**
+Ordonnance du DFJP<br>sur les instruments mesureurs des gaz d’échappement des moteurs à combustion[^1]
 
 (OIGE)
 
-du 19 mars 2006 (Etat le 1<sup>er</sup> décembre 2018)
+du 19 mars 2006 (État le 15 avril 2021)
 
 Le Département fédéral de justice et police (DFJP),
 
@@ -91,23 +91,18 @@ Les instruments mesureurs de fumée de diesel sont soumis à une vérification u
 
 Les instruments mesureurs des nanoparticules des moteurs à combustion doivent répondre aux exigences essentielles fixées à l’annexe 1 de l’ordonnance sur les instruments de mesure et à l’annexe 4, let. B, ch. 1 à 5, de la présente ordonnance.
 
-###### Art. 9b Procédures de mise sur le marché
+###### Art. 9b[^19] Procédures de mise sur le marché
 
-La conformité des instruments mesureurs des nanoparticules des moteurs à combustion avec les exigences prévues à l’art. 9*a* est évaluée et certifiée à l’aide des procédures ci-après, conformément à l’annexe 2 de l’ordonnance sur les instruments de mesure:
-
-- a. examen de type (module B); et
-- b. déclaration de conformité au type sur la base d’une vérification du produit (module F).
+Les instruments mesureurs des nanoparticules des moteurs à combustion sont soumis à une approbation ordinaire et à une vérification initiale selon l’annexe 5 de l’ordonnance sur les instruments de mesure.
 
 ###### Art. 9c Procédures de maintien de la stabilité de mesure
 
 Les instruments mesureurs des nanoparticules des moteurs à combustion sont soumis aux procédures suivantes, destinées à assurer le maintien de la stabilité de mesure:
 
-- a. vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure et l’annexe 4, let. B, ch. 6, de la présente ordonnance, effectuée annuellement par l’Institut fédéral de métrologie ou par un laboratoire de vérification habilité; et
+- a. vérification ultérieure selon l’annexe 7, ch. 1, de l’ordonnance sur les instruments de mesure et l’annexe 4, let. B, ch. 6, de la présente ordonnance, effectuée annuellement par l’Institut fédéral de métrologie ou par un laboratoire de vérification habilité, et
 - b. entretien selon l’annexe 7, ch. 7, de l’ordonnance sur les instruments de mesure et l’annexe 4, let. B, ch. 6, de la présente ordonnance, effectué au minimum une fois par an par une personne compétente.
 
-###### Art. 9d Marquage
-
-Les instruments mesureurs des nanoparticules des moteurs à combustion doivent être munis de la marque de conformité et de la marque métrologique conformément à l’annexe 5.
+###### Art. 9d[^20]
 
 # Section 4 Obligations de l’utilisateur
 
@@ -122,19 +117,25 @@ L’utilisateur assume la responsabilité précisée à l’art. 21, al. 1, de l
 
 ###### Art. 11
 
-Pour les contestations au sens de l’art. 29, al. 1, de l’ordonnance sur les instruments de mesure ou pour les contrôles officiels d’instruments de mesure autres que la vérification, les erreurs maximales tolérées fixées aux annexes 1, 2 et 4 de la présente ordonnance sont applicables.[^19]
+Pour les contestations au sens de l’art. 29, al. 1, de l’ordonnance sur les instruments de mesure ou pour les contrôles officiels d’instruments de mesure autres que la vérification, les erreurs maximales tolérées fixées aux annexes 1, 2 et 4 de la présente ordonnance sont applicables.[^21]
 
 # Section 6 Dispositions finales
 
 ###### Art. 12 Abrogation du droit en vigueur
 
-L’ordonnance du 20 octobre 1993 sur les instruments mesureurs des gaz d’échappement des moteurs à combustion (OAGE)[^20] est abrogée.
+L’ordonnance du 20 octobre 1993 sur les instruments mesureurs des gaz d’échappement des moteurs à combustion (OAGE)[^22] est abrogée.
 
 ###### Art. 13 Dispositions transitoires
 
 <sup>1</sup> Les instruments mesureurs des composants gazeux et les instruments mesureurs de fumée de diesel vérifiés avant l’entrée en vigueur de la présente ordonnance peuvent continuer d’être vérifiés ultérieurement. Lors de la vérification ultérieure, les instruments doivent respecter les erreurs maximales tolérées conformément aux dispositions antérieures.
 
 <sup>2</sup> Les instruments mesureurs des composants gazeux et les instruments mesureurs de fumée de diesel approuvés selon le droit antérieur peuvent être mis sur le marché et vérifiés initialement selon l’annexe 5, ch. 2, de l’ordonnance sur les instruments de mesure pendant dix ans à partir de l’entrée en vigueur de la présente ordonnance. Après l’échéance de ces dix ans, ils pourront encore être vérifiés ultérieurement.
+
+###### Art. 13a[^23] Dispositions transitoires relatives à la modification du 4 mars 2021
+
+<sup>1</sup> Les attestations de conformité pour des instruments mesureurs des nanoparticules des moteurs à combustion délivrées selon les anciennes dispositions de la présente ordonnance restent valables jusqu’à leur expiration.
+
+<sup>2</sup> Après expiration de la validité des attestations de conformité visées à l’al. 1, les instruments mesureurs des nanoparticules des moteurs à combustion doivent être remis sur le marché conformément à l’art. 9*b*.
 
 ###### Art. 14 Entrée en vigueur
 
@@ -156,7 +157,7 @@ Ces composants gazeux sont le monoxyde de carbone (CO), le dioxyde de carbone (C
 
 La teneur en hydrocarbures doit être exprimée en équivalent n-hexane (C<sub>6</sub>H<sub>14</sub>), mesurée à l’aide de techniques d’absorption proches de l’infrarouge.
 
-Les titres volumiques des composants gazeux sont exprimés en % (% vol) pour le CO, le CO<sub>2</sub> et l’O<sub>2</sub> et en parties par million (ppm vol) pour les HC[^21].
+Les titres volumiques des composants gazeux sont exprimés en % (% vol) pour le CO, le CO<sub>2</sub> et l’O<sub>2</sub> et en parties par million (ppm vol) pour les HC[^24].
 
 Valeur lambda
 
@@ -169,9 +170,9 @@ La valeur lambda est déterminée par un instrument mesureur des composants gaze
 ### 1 Classes d’instrument
 
 - 1.1 Deux classes, 0 et I, sont définies pour les instruments mesureurs des composants gazeux. Les étendues de mesure minimales pertinentes pour ces classes sont indiquées au tableau 1.
-- Classes et étendues de mesure
 
-Tableau 1
+| Classes et étendues de mesure | *Tableau* *1* |
+|---|---|
 
 | Paramètre | Classes 0 et I |
 |---|---|
@@ -200,9 +201,9 @@ Tableau 1
 
 - Les EMT sont définies comme suit:
 - 3.1 Pour chacun des titres mesurés, la valeur de l’écart maximal toléré dans les conditions de fonctionnement nominales, conformément à l’annexe 1, ch. 1.1, de l’ordonnance sur les instruments de mesure, est la plus grande des deux valeurs indiquées au tableau 2. Les valeurs absolues sont exprimées en % vol ou en ppm vol; les valeurs en % sont des pourcentages de la valeur vraie.
-- Erreurs maximales tolérées
 
-Tableau 2
+| Erreurs maximales tolérées | *Tableau* *2* |
+|---|---|
 
 | Paramètre | Classe 0 | Classe I |
 |---|---|---|
@@ -211,7 +212,7 @@ Tableau 2
 | titre en HC | ± 10 ppm vol ± 5 % | ± 12 ppm vol ± 5 % |
 | titre en O<sub>2</sub> | ± 0,1 % vol ± 5 % | ± 0,1 % vol ± 5 % |
 
-- 3.2 L’erreur maximale tolérée pour le calcul de lambda est 0,3 %. La valeur réelle conventionnelle est calculée selon la formule énoncée au point 5.3.7.3 du règlement n<sup>o</sup> 83 de la Commission économique pour l’Europe des Nations unies (CEE-ONU)<sup>[^22]</sup>. À cette fin, les valeurs indiquées par l’instrument sont utilisées pour les calculs.
+- 3.2 L’erreur maximale tolérée pour le calcul de lambda est 0,3 %. La valeur réelle conventionnelle est calculée selon la formule énoncée au point 5.3.7.3 du règlement n<sup>o</sup> 83 de la Commission économique pour l’Europe des Nations unies (CEE-ONU)[^25]. À cette fin, les valeurs indiquées par l’instrument sont utilisées pour les calculs.
 
 ### 4 Effet toléré de perturbations
 
@@ -224,9 +225,9 @@ Tableau 2
 ### 5 Autres exigences
 
 - 5.1 La résolution doit être égale aux valeurs indiquées au tableau 3 ou meilleure d’un ordre de grandeur.
-- Résolution
 
-Tableau 3
+| Résolution | *Tableau* *3* |
+|---|---|
 
 |  | CO | CO<sub>2</sub> | O<sub>2</sub> | HC |
 |---|---|---|---|---|
@@ -259,8 +260,8 @@ Annexe 2
 
 ## 1 Exigences
 
-- 1.1 Les instruments mesureurs de fumée de diesel doivent permettre d’obtenir les mêmes résultats que ceux des opacimètres destinés à la mesure en accélération libre prévue par la directive 72/306/CEE[^23] et le règlement ECE n<sup>o</sup> 24[^24].
-- 1.2 Les exigences afférentes à la construction et aux caractéristiques métrologiques des instruments mesureurs de fumée de diesel mentionnées à l’art. 7 sont satisfaites si les instruments répondent aux exigences de la norme ISO 11614[^25] et aux dispositions suivantes.
+- 1.1 Les instruments mesureurs de fumée de diesel doivent permettre d’obtenir les mêmes résultats que ceux des opacimètres destinés à la mesure en accélération libre prévue par la directive 72/306/CEE[^26] et le règlement ECE n<sup>o</sup> 24[^27].
+- 1.2 Les exigences afférentes à la construction et aux caractéristiques métrologiques des instruments mesureurs de fumée de diesel mentionnées à l’art. 7 sont satisfaites si les instruments répondent aux exigences de la norme ISO 11614[^28] et aux dispositions suivantes.
 
 ## 2 Principe de construction
 
@@ -300,7 +301,7 @@ Annexe 2
 ## 5 Mesure officielle
 
 - 5.1 La procédure en mode «mesure officielle» doit se faire conformément à la norme ISO 11614, ch. 9.4, et 10.1.6, let. d. En plus, la condition suivante doit être remplie, tant pour le ralenti que pour le régime de régulation à vide: la différence entre le plus grand et le plus petit nombre de tours/min des quatre mesures considérées n’excède pas la plus grande valeur entre 100 min<sup>-1</sup> et 10 % de la valeur moyenne des quatre mesures.
-- 5.2 A la fin de la mesure officielle, l’instrument mesureur de fumée de diesel doit imprimer la pièce officielle selon la norme ISO 11614, ch. 10.1.6, let. f, complétée par les valeurs mesurées du régime.
+- 5.2 À la fin de la mesure officielle, l’instrument mesureur de fumée de diesel doit imprimer la pièce officielle selon la norme ISO 11614, ch. 10.1.6, let. f, complétée par les valeurs mesurées du régime.
 - 5.3 Si les mesures ne remplissent pas les conditions visées au ch. 5.1, la pièce officielle doit être clairement invalidée.
 
 ## 6 Données à inscrire sur les instruments mesureurs de fumée de diesel
@@ -316,7 +317,7 @@ En complément de l’annexe 1, ch. 9.1, de l’ordonnance sur les instruments d
 
 En complément de l’annexe 1, ch. 9.3, de l’ordonnance sur les instruments de mesure, le mode d’emploi et d’entretien doit également inclure:
 
-- – la procédure d’une mesure officielle; celle-ci se base en particulier sur la directive 72/306/CEE[^26] ou sur le règlement CEE n<sup>o</sup> 24[^27] et comprend en particulier le conditionnement du moteur, le nettoyage du système d’échappement et la manière de procéder pour une accélération libre;
+- – la procédure d’une mesure officielle; celle-ci se base en particulier sur la directive 72/306/CEE[^29] ou sur le règlement CEE n<sup>o</sup> 24[^30] et comprend en particulier le conditionnement du moteur, le nettoyage du système d’échappement et la manière de procéder pour une accélération libre;
 - – si nécessaire, les catégories de véhicules diesel qui peuvent être officiellement mesurées avec l’instrument mesureur de fumée de diesel;
 - – si plusieurs sondes existent, les conditions d’utilisation de chaque sonde.
 
@@ -339,7 +340,7 @@ Annexe 4
 
 Diamètre de mobilité
 
-Moyenne géométrique liée aux nombres d’une distribution unimodale de la taille avec un écart type géométrique entre 1.4 et 1.6 qui, lors du mesurage dans un analyseur de mobilité selon la norme ISO 15900:2009<sup>[^28]</sup>, présente la même mobilité électrique qu’une particule de forme sphérique dont le diamètre est connu.
+Moyenne géométrique liée aux nombres d’une distribution unimodale de la taille avec un écart type géométrique entre 1.4 et 1.6 qui, lors du mesurage dans un analyseur de mobilité selon la norme ISO 15900:2009<sup>[^31]</sup>, présente la même mobilité électrique qu’une particule de forme sphérique dont le diamètre est connu.
 
 Nanoparticules
 
@@ -359,7 +360,7 @@ Quotient de la concentration numérique de particules indiquée et de la concent
 
 ## B Exigences métrologiques
 
-### 1 Etendue de mesure
+### 1 Étendue de mesure
 
 - 1.1 L’étendue de mesure pour la concentration numérique de particules se situe au minimum entre 5 × 10<sup>4</sup> cm<sup>–3</sup> et 5 × 10<sup>6</sup> cm<sup>–3</sup>.
 - 1.2 Pour les valeurs de mesure situées en dehors de l’étendue de mesure, l’instrument mesureur doit indiquer si la valeur mesurée est inférieure ou supérieure à l’étendue de mesure. Si cela n’est pas possible, aucune valeur n’est indiquée.
@@ -382,9 +383,9 @@ Quotient de la concentration numérique de particules indiquée et de la concent
 
 - Les EMT sont définies comme suit:
 - Selon la taille et la composition des particules, l’instrument mesureur doit maintenir sur toute l’étendue de mesure une efficience *E* située à l’intérieur des limites prévues au tableau 1.
-- Efficience des instruments mesureurs des nanoparticules
 
-Tableau 1
+| Efficience des instruments mesureurs des nanoparticules | *Tableau* *1* |
+|---|---|
 
 | Diamètre de mobilité | Limites de l´efficience *E* |
 |---|---|
@@ -406,14 +407,14 @@ Tableau 1
   - – un dépôt de salissures sur les capteurs de l’instrument mesureur, notamment de la suie ou de la condensation.
 - 4.2
   Une perturbation ne peut influencer l’instrument mesureur que:
-  - – si la variation du résultat de la mesure ne dépasse pas la valeur limite fixée au ch. 3; ou
+  - – si la variation du résultat de la mesure ne dépasse pas la valeur limite fixée au ch. 3, ou
   - – si l’indication du résultat de la mesure ne peut pas être considérée comme valable.
 - 4.3 L’utilisateur doit être averti, et une mesure officielle doit être supprimée lorsque des perturbations provoquent une variation du résultat dépassant la valeur limite fixée au ch. 4.2.
 
 ### 5 Autres exigences
 
 - 5.1 Le processus de mesurage doit être automatisé afin que les influences subjectives de l’utilisateur puissent être éliminées.
-- 5.2 …
+- 5.2 ...
 - 5.3 La durée de l’entrée gazeuse lors du prélèvement de l’échantillon jusqu’à l’affichage de la concentration numérique doit être inférieure à 10 s (temps de retard).
 - 5.4 Pour l’examen de type, il convient de prévoir une émission électronique des données de mesure dans un fichier texte, avec indication de la date et de la concentration numérique et un taux d’enregistrement d’au moins 10 Hz. Le fichier doit pouvoir être téléchargé avec une interface sur un ordinateur disponible dans le commerce.
 - 5.5 L’instrument mesureur doit être conçu pour pouvoir fonctionner en plein air de manière portable.
@@ -440,47 +441,11 @@ Tableau 1
   - – déterminer la valeur moyenne à partir de trois valeurs mesurées établies de la manière suivante: 15 s attente, 5 s 1<sup>re</sup> mesure, 5 s pause, 5 s 2<sup>e</sup> mesure, 5 s pause, 5 s 3<sup>e</sup> mesure;
   - – indiquer au moins les valeurs suivantes: la valeur de mesure actuelle, la valeur moyenne ainsi que la durée de la mesure, en secondes, après l’enclenchement de la mesure officielle.
 - 7.3
-  A la fin de la mesure officielle, l’instrument mesureur doit enregistrer durablement les données suivantes:
+  À la fin de la mesure officielle, l’instrument mesureur doit enregistrer durablement les données suivantes:
   - – mention «mesure officielle»;
   - – date et heure de la mesure;
   - – valeur moyenne de la concentration numérique;
   - – durée de la mesure.
-
-Annexe 5
-
-(art. 9*d*)
-
-# Marques de conformité et indications supplémentaires nécessaires pour les instruments mesureurs des nanoparticules
-
-## Marques et inscriptions
-
-## 1 Symbole
-
-Les instruments mesureurs des nanoparticules doivent être munis:
-
-- a.
-  de la marque de conformité et du ou des numéros d’identification suivants:
-  - 1. la marque de conformité est constituée par le symbole suivant, d’une taille d’au moins 5 mm:
-
-[Bild]
-
-- 2. le ou les numéros d’identification du ou des organismes d’évaluation de la conformité qui ont effectué le contrôle du produit;
-
-- b. de la marque métrologique suivante: la marque est constituée par la lettre «M» et les deux derniers chiffres de l’année de son apposition, entourés d’un rectangle; la hauteur du rectangle est égale à la taille de la marque de conformité; la marque métrologique suit immédiatement la marque de conformité;
-- c.
-  des inscriptions suivantes:
-  - 1. le nom du fabricant,
-  - 2. le numéro du certificat d’examen de type,
-  - 3. le modèle et le numéro de série de l’instrument,
-  - 4. les températures maximale et minimale (annexe 1, ch. 1.3.1 de l’ordonnance sur les instruments de mesure).
-
-## 2 Aménagement permettant l’apposition de la marque de conformité
-
-Les instruments mesureurs des nanoparticules doivent être pourvus d’aménagements permettant l’apposition de la marque de conformité et des inscriptions. Les aménagements doivent être tels qu’il soit impossible d’enlever les marques et les inscriptions sans les endommager, et que les marques et les inscriptions soient visibles lorsque l’instrument de mesure se trouve en position de fonctionnement normal. La marque et les inscriptions doivent être apposées ensemble sur l’instrument de manière distincte.
-
-## 3 Utilisation d’une plaque de données
-
-Si l’on utilise une plaque de données, cette plaque doit pouvoir être scellée, à moins qu’il soit impossible de la retirer sans la détruire. Si la plaque de données est scellée, on doit pouvoir lui appliquer une marque de contrôle.
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5371).
 [^2]: RS 941.210
@@ -500,13 +465,16 @@ Si l’on utilise une plaque de données, cette plaque doit pouvoir être scell�
 [^16]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4551).
 [^17]: Nouvelle teneur selon le ch. I de l’O du DFJP du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4551).
 [^18]: Introduite le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5371).
-[^19]: Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5371).
-[^20]: [RO 1993 2985, 1998 1796 art. 1 ch. 23]
-[^21]: La fraction de quantité de matière (titre molaire) des composants des gaz d’échappement est considérée, dans la présente ordonnance, comme égale à leur fraction volumique (titre volumique).
-[^22]: Règlement no 83 de la Commission économique pour l’Europe des Nations unies (CEE-ONU) – Prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne l’émission de polluants selon les exigences du moteur en matière de carburant, JO L 42 du 15.2.2012, p. 1.
-[^23]: Directive no 72/306 du Conseil, du 2 août 1972, concernant le rapprochement des législations des Etats membres relatives aux mesures à prendre contre les émissions de polluants provenant des moteurs diesel destinés à la propulsion des véhicules à moteur; JO L 190 du 20.8.1972, p. 1, modifiée par les directives 89/491/CEE (JO L 238 du 15.8.1989, p. 43) et 97/20/CE (JO L 125 du 16.5.1997, p. 21).
-[^24]: Commission économique pour l’Europe (ECE): «Accord du 20 mars 1958 concernant l’adoption de conditions uniformes d’homologation et la reconnaissance réciproque de l’homologation des équipements et pièces de véhicules à moteurs», additif 23: R no 24 du 20 avril 1986 à annexer à l’Accord. Des renseignements sur le R ECE no 24 peuvent être obtenus auprès de l’Office fédéral de métrologie (METAS), 3003 Berne-Wabern.
-[^25]: Norme internationale ISO 11614, «Moteurs alternatifs à combustion interne à allumage par compression – Appareillage de mesure de l’opacité et du coefficient d’absorption de la lumière des gaz d’échappement», édition 1999-09-01.
+[^19]: Nouvelle teneur selon le ch. I de l’O du DFJP du 4 mars 2021, en vigueur depuis le 15 avr. 2021 (RO 2021 147).
+[^20]: Abrogé par le ch. I de l’O du DFJP du 4 mars 2021, avec effet au 15 avr. 2021 (RO 2021 147).
+[^21]: Nouvelle teneur selon le ch. I de l’O du DFJP du 22 août 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 5371).
+[^22]: [RO 1993 2985, 1998 1796 art. 1 ch. 23]
+[^23]: Introduit par le ch. I de l’O du DFJP du 4 mars 2021, en vigueur depuis le 15 avr. 2021 (RO 2021 147).
+[^24]: La fraction de quantité de matière (titre molaire) des composants des gaz d’échappement est considérée, dans la présente ordonnance, comme égale à leur fraction volumique (titre volumique).
+[^25]: Règlement no 83 de la Commission économique pour l’Europe des Nations unies (CEE-ONU) – Prescriptions uniformes relatives à l’homologation des véhicules en ce qui concerne l’émission de polluants selon les exigences du moteur en matière de carburant, JO L 42 du 15.2.2012, p. 1.
 [^26]: Directive no 72/306 du Conseil, du 2 août 1972, concernant le rapprochement des législations des Etats membres relatives aux mesures à prendre contre les émissions de polluants provenant des moteurs diesel destinés à la propulsion des véhicules à moteur; JO L 190 du 20.8.1972, p. 1, modifiée par les directives 89/491/CEE (JO L 238 du 15.8.1989, p. 43) et 97/20/CE (JO L 125 du 16.5.1997, p. 21).
-[^27]: Commission économique pour l’Europe (ECE): «Accord du 20 mars 1958 concernant l’adoption de conditions uniformes d’homologation et la reconnaissance réciproque de l’homologation des équipements et pièces de véhicules à moteurs», additif 23: R no 24 du 20 avril 1986 à annexer à l’Accord. Des renseignements sur le R ECE no 24 peuvent être obtenus auprès de l’Office fédéral de métrologie (METAS), 3003 Berne-Wabern.
-[^28]: Norme ISO 15900:2009, Determination of particle size distribution – Differential electrical mobility analysis for aerosol particles (Détermination de la distribution granulométrique – Analyse de mobilité électrique différentielle pour les particules d’aérosol). La norme peut être obtenue auprès de l’Association suisse de normalisation (SNV), 8400 Winterthour, www.snv.ch. La norme peut aussi être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne.
+[^27]: Commission économique pour l’Europe (ECE): «Accord du 20 mars 1958 concernant l’adoption de conditions uniformes d’homologation et la reconnaissance réciproque de l’homologation des équipements et pièces de véhicules à moteurs», additif 23: R no 24 du 20 avr. 1986 à annexer à l’Accord. Des renseignements sur le R ECE no 24 peuvent être obtenus auprès de l’Office fédéral de métrologie (METAS), 3003 Berne-Wabern.
+[^28]: Norme internationale ISO 11614, «Moteurs alternatifs à combustion interne à allumage par compression – Appareillage de mesure de l’opacité et du coefficient d’absorption de la lumière des gaz d’échappement», édition 1999-09-01.
+[^29]: Directive no 72/306 du Conseil, du 2 août 1972, concernant le rapprochement des législations des Etats membres relatives aux mesures à prendre contre les émissions de polluants provenant des moteurs diesel destinés à la propulsion des véhicules à moteur; JO L 190 du 20.8.1972, p. 1, modifiée par les directives 89/491/CEE (JO L 238 du 15.8.1989, p. 43) et 97/20/CE (JO L 125 du 16.5.1997, p. 21).
+[^30]: Commission économique pour l’Europe (ECE): «Accord du 20 mars 1958 concernant l’adoption de conditions uniformes d’homologation et la reconnaissance réciproque de l’homologation des équipements et pièces de véhicules à moteurs», additif 23: R no 24 du 20 avr. 1986 à annexer à l’Accord. Des renseignements sur le R ECE no 24 peuvent être obtenus auprès de l’Office fédéral de métrologie (METAS), 3003 Berne-Wabern.
+[^31]: Norme ISO 15900:2009, Determination of particle size distribution – Differential electrical mobility analysis for aerosol particles (Détermination de la distribution granulométrique – Analyse de mobilité électrique différentielle pour les particules d’aérosol). La norme peut être obtenue auprès de l’Association suisse de normalisation (SNV), 8400 Winterthour, www.snv.ch. La norme peut aussi être consultée gratuitement auprès de l’Institut fédéral de métrologie, 3003 Berne.
