@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Ordinanza del DFGP del 19 marzo 2006 sugli strumenti di misurazione dei gas di scarico dei motori a combustione (OSGS)"
 short: "OSGS"
 lang: "it"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20181201/it/xml/fedlex-data-admin-ch-eli-cc-2006-251-20181201-it-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20210415/it/xml/fedlex-data-admin-ch-eli-cc-2006-251-20210415-it-xml-8.xml"
 format: "akn"
 ---
 
 941.242
 
-Ordinanza del DFGP <br>sugli strumenti di misurazione dei gas di scarico<br>dei motori a combustione
+Ordinanza del DFGP <br>sugli strumenti di misurazione dei gas di scarico <br>dei motori a combustione
 
 (OSGS)
 
-del 19 marzo 2006 (Stato 1° dicembre 2018)
+del 19 marzo 2006 (Stato 15 aprile 2021)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 
@@ -91,12 +91,9 @@ Gli strumenti di misurazione del fumo diesel devono essere sottoposti ogni anno 
 
 Gli strumenti di misurazione delle nanoparticelle dei motori a combustione devono soddisfare i requisiti essenziali di cui all’allegato 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 4 lettera B numeri 1–5 della presente ordinanza.
 
-###### Art. 9b Procedure per l’immissione sul mercato
+###### Art. 9b[^17] Procedura per l’immissione sul mercato
 
-La conformità degli strumenti di misurazione delle nanoparticelle dei motori a combustione ai requisiti essenziali secondo l’articolo 9*a* è valutata e attestata secondo le seguenti procedure che figurano nell’allegato 2 dell’ordinanza sugli strumenti di misurazione:
-
-- a. esame del tipo (modulo B); e
-- b. dichiarazione di conformità al tipo basata sulla verifica del prodotto (modulo F).
+Per gli strumenti di misurazione delle nanoparticelle dei motori a combustione sono prescritte l’ammissione ordinaria e la verificazione iniziale conformemente all’allegato 5 dell’ordinanza sugli strumenti di misurazione.
 
 ###### Art. 9c Procedure per il mantenimento della stabilità di misurazione
 
@@ -105,9 +102,7 @@ Gli strumenti di misurazione delle nanoparticelle dei motori a combustione devon
 - a. la verificazione successiva conformemente all’allegato 7 numero 1 dell’ordinanza sugli strumenti di misurazione e all’allegato 4 lettera B numero 6 della presente ordinanza, eseguite ogni anno dall’Istituto federale di metrologia o da un laboratorio di verificazione legittimato; e
 - b. la manutenzione conformemente all’allegato 7 numero 7 dell’ordinanza sugli strumenti di misurazione e all’allegato 4 lettera B numero 6 della presente ordinanza, eseguita almeno una volta l’anno da una persona competente.
 
-###### Art. 9d Marcature
-
-Gli strumenti di misurazione delle nanoparticelle dei motori a combustione devono essere munite della marcatura di conformità e della marcatura metrologica prescritte nell’allegato 5.
+###### Art. 9d[^18]
 
 # Sezione 4: Obblighi dell’utilizzatore
 
@@ -120,7 +115,7 @@ Oltre alla responsabilità di cui all’articolo 21 capoverso 1 dell’ordinanza
 
 # Sezione 5: Errori massimi tollerati in caso di controlli
 
-###### Art. 11[^17]
+###### Art. 11[^19]
 
 In caso di contestazione ai sensi dell’articolo 29 capoverso 1 dell’ordinanza sugli strumenti di misurazione o in occasione dei controlli ufficiali fuori della verificazione, si applicano gli errori massimi tollerati di cui agli allegati 1, 2 e 4 della presente ordinanza.
 
@@ -128,13 +123,19 @@ In caso di contestazione ai sensi dell’articolo 29 capoverso 1 dell’ordinanz
 
 ###### Art. 12 Diritto previgente: abrogazione
 
-L’ordinanza del 20 ottobre 1993[^18] sugli strumenti di misura dei gas di scarico dei motori a combustione è abrogata.
+L’ordinanza del 20 ottobre 1993[^20] sugli strumenti di misura dei gas di scarico dei motori a combustione è abrogata.
 
 ###### Art. 13 Disposizioni transitorie
 
 <sup>1</sup> Gli strumenti di misurazione delle frazioni di gas di scarico e gli strumenti di misurazione del fumo diesel che sono stati sottoposti alla verificazione prima dell’entrata in vigore della presente ordinanza possono essere sottoposti alla verificazione successiva. In occasione della verificazione successiva tali strumenti devono rispettare gli errori massimi tollerati secondo le disposizioni previgenti.
 
 <sup>2</sup> Gli strumenti di misurazione delle frazioni di gas di scarico e gli strumenti di misurazione del fumo diesel che sono stati ammessi secondo il diritto previgente possono ancora essere immessi sul mercato e sottoposti alla verificazione iniziale conformemente all’allegato 5 numero 2 dell’ordinanza sugli strumenti di misurazione per dieci anni a decorrere dell’entrata in vigore della presente ordinanza. Possono essere sottoposti alla verificazione successiva anche dopo che sono trascorsi i dieci anni.
+
+###### Art. 13a[^21] Disposizioni transitorie della modifica del 4 marzo 2021
+
+<sup>1</sup> I certificati di conformità per gli strumenti di misurazione delle nanoparticelle dei motori a combustione rilasciati secondo la precedente regolamentazione della presente ordinanza rimangono validi fino alla loro scadenza.
+
+<sup>2</sup> Dopo la scadenza della validità dei certificati di conformità di cui al capoverso 1, gli strumenti di misurazione delle nanoparticelle dei motori a combustione devono essere reimmessi sul mercato conformemente all’articolo 9*b*.
 
 ###### Art. 14 Entrata in vigore
 
@@ -150,15 +151,19 @@ Allegato 1
 
 Strumento di misurazione delle frazioni di gas di scarico
 
-- [tab] Uno strumento di misurazione delle frazioni di gas di scarico serve a determinare le frazioni volumetriche di specifici componenti dei gas di scarico del motore ad accensione comandata di un autoveicolo, al livello di umidità del campione analizzato.
-- [tab] Detti componenti dei gas di scarico sono il monossido di carbonio (CO), il biossido di carbonio (CO<sub>2</sub>), l’ossigeno (O<sub>2</sub>) e gli idrocarburi (HC).
-- [tab] Il tenore in idrocarburi è espresso come concentrazione di n-esano (C<sub>6</sub>H<sub>14</sub>); la misurazione è eseguita con tecniche di assorbimento a infrarossi.
-- [tab] Le frazioni volumetriche del CO, del CO<sub>2</sub> e dell’O<sub>2</sub> sono espresse in percentuale (% vol), mentre la frazione volumetrica degli HC in parti per milione (ppm vol)[^19].
+Uno strumento di misurazione delle frazioni di gas di scarico serve a determinare le frazioni volumetriche di specifici componenti dei gas di scarico del motore ad accensione comandata di un autoveicolo, al livello di umidità del campione analizzato.
+
+Detti componenti dei gas di scarico sono il monossido di carbonio (CO), il biossido di carbonio (CO<sub>2</sub>), l’ossigeno (O<sub>2</sub>) e gli idrocarburi (HC).
+
+Il tenore in idrocarburi è espresso come concentrazione di n-esano (C<sub>6</sub>H<sub>14</sub>); la misurazione è eseguita con tecniche di assorbimento a infrarossi.
+
+Le frazioni volumetriche del CO, del CO<sub>2</sub> e dell’O<sub>2</sub> sono espresse in percentuale (% vol), mentre la frazione volumetrica degli HC in parti per milione (ppm vol)[^22].
 
 Parametro lambda
 
-- [tab] È un valore non dimensionale rappresentativo dell’efficienza di combustione in un motore in termini di rapporto aria/carburante nei gas di scarico. È determinato con una formula di riferimento standardizzata.
-- [tab] Il parametro lambda è calcolato da strumenti di misurazione delle frazioni di gas di scarico a partire dalle frazioni volumetriche dei componenti dei gas di scarico.
+È un valore non dimensionale rappresentativo dell’efficienza di combustione in un motore in termini di rapporto aria/carburante nei gas di scarico. È determinato con una formula di riferimento standardizzata.
+
+Il parametro lambda è calcolato da strumenti di misurazione delle frazioni di gas di scarico a partire dalle frazioni volumetriche dei componenti dei gas di scarico.
 
 ## B Requisiti metrologici
 
@@ -207,7 +212,7 @@ Parametro lambda
 | frazione di idrocarburi | ± 10 ppm vol<br>± 5 % | ± 12 ppm vol<br>± 5 % |
 | frazione di O<sub>2</sub> | ± 0,1 % vol<br>± 5 % | ± 0,1 % vol<br>± 5 % |
 
-- 3.2 Gli errori massimi tollerati nel calcolo del parametro lambda sono dello 0,3 %. Per il calcolo del valore reale convenzionale si ricorre alla formula che figura nella sezione 5.3.7.3 del Regolamento n. 83<sup>[^20]</sup> della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE). A tale scopo sono utilizzati i valori indicati dallo strumento di misurazione.
+- 3.2 Gli errori massimi tollerati nel calcolo del parametro lambda sono dello 0,3 %. Per il calcolo del valore reale convenzionale si ricorre alla formula che figura nella sezione 5.3.7.3 del Regolamento n. 83[^23] della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE). A tale scopo sono utilizzati i valori indicati dallo strumento di misurazione.
 
 ### 4 Effetti ammissibili di disturbi
 
@@ -255,8 +260,8 @@ Allegato 2
 
 ## 1 Requisiti
 
-- 1.1 Gli strumenti di misurazione del fumo diesel devono fornire gli stessi risultati degli opacimetri previsti per la misurazione secondo il metodo dell’accelerazione libera conformemente alla Direttiva 72/306/CEE[^21] e al Regolamento CEE numero 24[^22].
-- 1.2 I requisiti relativi alla costruzione e alle caratteristiche metrologiche di uno strumento di misurazione del fumo diesel ai sensi dell’articolo 7 sono considerati adempiuti se lo strumento soddisfa i requisiti della norma ISO 11614[^23] e delle disposizioni seguenti.
+- 1.1 Gli strumenti di misurazione del fumo diesel devono fornire gli stessi risultati degli opacimetri previsti per la misurazione secondo il metodo dell’accelerazione libera conformemente alla Direttiva 72/306/CEE[^24] e al Regolamento CEE numero 24[^25].
+- 1.2 I requisiti relativi alla costruzione e alle caratteristiche metrologiche di uno strumento di misurazione del fumo diesel ai sensi dell’articolo 7 sono considerati adempiuti se lo strumento soddisfa i requisiti della norma ISO 11614[^26] e delle disposizioni seguenti.
 
 ## 2 Tipo
 
@@ -301,20 +306,20 @@ Allegato 2
 
 ## 6 Indicazioni sullo strumento di misurazione del fumo diesel
 
--
-  A complemento dell’allegato 1 numero 9.1 dell’ordinanza sugli strumenti di misurazione, tutti i componenti dello strumento di misurazione devono recare le seguenti indicazioni supplementari:
-  - – l’anno di costruzione;
-  - – le marcature d’ammissione e il numero d’ordine;
-  - – il numero di serie dello strumento;
-  - – la lunghezza ottica effettiva *L* della cellula di misurazione.
+A complemento dell’allegato 1 numero 9.1 dell’ordinanza sugli strumenti di misurazione, tutti i componenti dello strumento di misurazione devono recare le seguenti indicazioni supplementari:
+
+- – l’anno di costruzione;
+- – le marcature d’ammissione e il numero d’ordine;
+- – il numero di serie dello strumento;
+- – la lunghezza ottica effettiva *L* della cellula di misurazione.
 
 ## 7 Istruzioni per l’uso e per la manutenzione
 
-- [tab]
-  A complemento dell’allegato 1 numero 9.3 dell’ordinanza sugli strumenti di misurazione, nelle istruzioni per l’uso devono figurare indicazioni:
-  - – sullo svolgimento di una misurazione ufficiale in conformità alla Direttiva 72/306/CEE[^24] o al Regolamento CEE numero 24[^25], in particolare sulla preparazione del motore, sulla pulizia del tubo di scarico e sulla procedura per la prova in accelerazione libera;
-  - – se necessario, sulle classi di veicoli diesel per le quali lo strumento di misurazione del fumo diesel può essere utilizzato per misurazioni ufficiali;
-  - – se disponibili, sulle condizioni d’uso di ogni sonda prevista.
+A complemento dell’allegato 1 numero 9.3 dell’ordinanza sugli strumenti di misurazione, nelle istruzioni per l’uso devono figurare indicazioni:
+
+- – sullo svolgimento di una misurazione ufficiale in conformità alla Direttiva 72/306/CEE[^27] o al Regolamento CEE numero 24[^28], in particolare sulla preparazione del motore, sulla pulizia del tubo di scarico e sulla procedura per la prova in accelerazione libera;
+- – se necessario, sulle classi di veicoli diesel per le quali lo strumento di misurazione del fumo diesel può essere utilizzato per misurazioni ufficiali;
+- – se disponibili, sulle condizioni d’uso di ogni sonda prevista.
 
 Allegato 3
 
@@ -335,7 +340,7 @@ Allegato 4
 
 Diametro di mobilità
 
-Media geometrica legata ai numeri di una distribuzione unimodale dei misurandi con uno scarto tipo geometrico tra 1.4 e 1.6 che, durante la misurazione eseguita in un analizzatore di mobilità secondo la norma ISO 15900:2009<sup>[^26]</sup>, presenta la stessa mobilità elettrica di particella di forma sferica il cui diametro è conosciuto.
+Media geometrica legata ai numeri di una distribuzione unimodale dei misurandi con uno scarto tipo geometrico tra 1.4 e 1.6 che, durante la misurazione eseguita in un analizzatore di mobilità secondo la norma ISO 15900:2009<sup>[^29]</sup>, presenta la stessa mobilità elettrica di particella di forma sferica il cui diametro è conosciuto.
 
 Nanoparticelle
 
@@ -378,9 +383,9 @@ Quoziente della concentrazione numerica di particelle indicata e della concentra
 
 - Gli errori massimi tollerati sono definiti come segue:
 - a seconda della dimensione e della composizione delle particelle, lo strumento di misurazione deve mantenere per tutto il campo di misurazione un’efficienza *E* entro i valori di variazione critici di cui alla tabella 1.
-- Efficienza degli strumenti di misurazione di nanoparticelle
 
-Tabella 1
+| Efficienza degli strumenti di misurazione di nanoparticelle | *Tabella 1* |
+|---|---|
 
 | Diametro di mobilità | Valori limite dell’efficienza *E* |
 |---|---|
@@ -424,7 +429,7 @@ Tabella 1
   - – all’occorrenza, la regolazione dei sensori importanti per la misurazione della concentrazione numerica di particelle.
 - 6.3 Lo strumento di misurazione deve essere concepito in modo tale che i lavori di manutenzione bastano per mantenere le caratteristiche metrologiche entro i limiti degli errori massimi tollerati durante il termine di verificazione.
 - 6.4 Se uno strumento di misurazione è sottoposto a una regolazione dopo la manutenzione, è necessario procedere anche a una verificazione successiva.
-- 6.5 L'Istituto federale di metrologia determina la procedura di verificazione successiva caso per caso, secondo il tipo di strumento di misurazione.
+- 6.5 L’Istituto federale di metrologia determina la procedura di verificazione successiva caso per caso, secondo il tipo di strumento di misurazione.
 
 ### 7 Misurazione ufficiale
 
@@ -442,64 +447,32 @@ Tabella 1
   - – il valore medio della concentrazione numerica;
   - – la durata della misurazione.
 
-Allegato 5
-
-(art. 9*d*)
-
-# Marcature di conformità e iscrizioni supplementari richiesti per gli strumenti di misurazione di nanoparticelle
-
-## Marchi e iscrizioni
-
-### 1 Simbolo
-
-- [tab] Gli strumenti di misurazione delle nanoparticelle devono essere muniti:
-- a.
-  del seguente marchio di conformità e del numero d’identificazione:
-  - 1. l’altezza del marchio rappresentato dal simbolo seguente non può essere inferiore a 5 mm:
-
-[Bild]
-
-- 2. il(i) numero(i) d’identificazione dello(degli) organismo(i) di valutazione della conformità che ha(hanno) effettuato la(le) operazione(i) di verifica;
-
-- b. della seguente marcatura metrologica: lettera «M» e ultime due cifre dell’anno di apposizione della marcatura, iscritti in un rettangolo dove l’altezza del rettangolo corrisponde all’altezza della marcatura di conformità; l’altezza del rettangolo corrisponde all’altezza della marcatura di conformità; la marcatura metrologica è posta immediatamente dopo la marcatura di conformità;
-- c.
-  delle seguenti iscrizioni:
-  - 1. il nome del fabbricante,
-  - 2. il numero del certificato di esame del tipo,
-  - 3. il modello e il numero di serie dello strumento di misurazione,
-  - 4. il limite superiore e inferiore di temperatura (allegato 1 n. 1.3.1 dell’ordinanza sugli strumenti di misurazione).
-
-### 2 Dispositivo per l’apposizione del marchio di conformità
-
-- [tab] Gli strumenti di misurazione devono essere muniti del marchio di conformità e delle iscrizioni. Il marchio di conformità e le iscrizioni devono essere apposti sullo strumento in modo che sia impossibile rimuoverli senza danneggiare lo stesso e devono essere chiaramente visibili quando lo strumento è installato nella sua posizione regolare di funzionamento. Il marchio di conformità e le iscrizioni devono essere apposti insieme sullo strumento ma in maniera distinta.
-
-### 3 Utilizzazione di una targhetta di supporto
-
-- [tab] Se si utilizza una targhetta di supporto, questa deve essere assicurata mediante sigillatura, a meno che la sua eventuale asportazione dello strumento comporti il danneggiamento della medesima. Se la targhetta di supporto va assicurata mediante sigillatura, deve essere possibile apporvi un sigillo di garanzia.
-
 [^1]: RS 941.210
-[^2]: Nuovo testo giusta il n. I 14 dell’O del DFGP del 7 dic. 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gen. 2013 (RU 2012 7183).
-[^3]: Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013 (RU 2012 5371).
-[^4]: Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013 (RU 2012 5371).
+[^2]: Nuovo testo giusta il n. I 14 dell’O del DFGP del 7 dicembre 2012 (nuove basi legali in materia di metrologia), in vigore dal 1° gennaio 2013 (RU 2012 7183).
+[^3]: Nuovo testo giusta il n. I dell’O del DFGP del 22 agosto 2012, in vigore dal 1° gennaio 2013 (RU 2012 5371).
+[^4]: Nuovo testo giusta il n. I dell’O del DFGP del 22 agosto 2012, in vigore dal 1° gennaio 2013 (RU 2012 5371).
 [^5]: RS 741.41
-[^6]: Nuovo testo giusta il n. I dell’O del DFGP del 15 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4071).
+[^6]: Nuovo testo giusta il n. I dell’O del DFGP del 15 ottobre 2018, in vigore dal 1° dicembre 2018 (RU 2018 4071).
 [^7]: RS 747.201.3
 [^8]: RS 747.201.31
 [^9]: RS 747.223.1
-[^10]: Nuovo testo giusta il n. I dell’O del DFGP del 15 ott. 2018, in vigore dal 1° dic. 2018 (RU 2018 4071).
+[^10]: Nuovo testo giusta il n. I dell’O del DFGP del 15 ottobre 2018, in vigore dal 1° dicembre 2018 (RU 2018 4071).
 [^11]: RS 814.318.142.1
-[^12]: Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013 (RU 2012 5371).
-[^13]: Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013 (RU 2012 5371).
-[^14]: Nuovo testo giusta il n. I dell’O del DFGP del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4551).
-[^15]: Nuovo testo giusta il n. I dell’O del DFGP del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4551).
-[^16]: Introdotta dal n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013 (RU 2012 5371).
-[^17]: Nuovo testo giusta il n. I dell’O del DFGP del 22 ago. 2012, in vigore dal 1° gen. 2013 (RU 2012 5371).
-[^18]: [RU 1993 2985, 1998 1796 art. 1 n. 23]
-[^19]: Nella presente O le quantità percentuali e le frazioni volumetriche di sostanze sono considerate equivalenti.
-[^20]: Regolamento n. 83 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) – Disposizioni uniformi relative all’omologazione dei veicoli per quanto riguarda le emissioni inquinanti in base al carburante utilizzato dal motore, GU L 42 del 15.2.2012, pag. 1.
-[^21]: Direttiva 72/306/CEE del Consiglio, del 2 agosto 1972, per il ravvicinamento delle legislazioni degli Stati membri relative alle misure da adottare contro l’ inquinamento prodotto dai motori diesel destinati alla propulsione dei veicoli; GUCE L 190 del 20.8.1972, pag. 1 modificata delle Direttive 89/491/CEE (GUCE. L 213 del 15.8.1989, pag. 43) e 97/20/CEE (GUCE. L 125 del 16.5.1997, pag. 21).
-[^22]: Commissione economica per l’Europa (CEE): «Accordo relativo all’adozione di prescrizioni tecniche uniformi applicabili ai veicoli a motore, agli accessori ed alle parti che possono essere installati o utilizzati sui veicoli a motore ed alle condizioni del riconoscimento reciproco delle omologazioni rilasciate sulla base di tali prescrizioni», appendice 23: Regolamento CEE n. 24 del 20 aprile 1986 relativo all’Accordo. Informazioni sul Regolamento CEE n. 24 possono essere richieste all’Istituto federale di metrologia (METAS), 3003 Berna-Wabern.
-[^23]: International Standard ISO 11614, «Reciprocating internal combustion compression-ignition engines – Apparatus for measurement of the opacity and for the determination of the light absorption coefficient of the exhaust gas», edizione 1999-09-01.
-[^24]: Direttiva 72/306/CEE del Consiglio, del 2 agosto 1972, per il ravvicinamento delle legislazioni degli Stati membri relative alle misure da adottare contro l’ inquinamento prodotto dai motori diesel destinati alla propulsione dei veicoli; GUCE L 190 del 20.8.1972, pag. 1 modificata delle Direttive 89/491/CEE (GUCE L 213 del 15.8.1989, pag. 43) e 97/20/CEE (GUCE L 125 del 16.5.1997, pag. 21).
+[^12]: Introdotta dal n. I dell’O del DFGP del 22 agosto 2012, in vigore dal 1° gennaio 2013 (RU 2012 5371).
+[^13]: Introdotta dal n. I dell’O del DFGP del 22 agosto 2012, in vigore dal 1° gennaio 2013 (RU 2012 5371).
+[^14]: Nuovo testo giusta il n. I dell’O del DFGP del 19 novembre 2014, in vigore dal 1° gennaio 2015 (RU 2014 4551).
+[^15]: Nuovo testo giusta il n. I dell’O del DFGP del 19 novembre 2014, in vigore dal 1° gennaio 2015 (RU 2014 4551).
+[^16]: Introdotta dal n. I dell’O del DFGP del 22 agosto 2012, in vigore dal 1° gennaio 2013 (RU 2012 5371).
+[^17]: Nuovo testo giusta il n. I dell’O del DFGP del 4 marzo 2021, in vigore dal 15 aprile 2021 (RU 2021 147).
+[^18]: Abrogato dal n. I dell’O del DFGP del 4 marzo 2021, con effetto dal 15 aprile 2021 (RU 2021 147).
+[^19]: Nuovo testo giusta il n. I dell’O del DFGP del 22 agosto 2012, in vigore dal 1° gennaio 2013 (RU 2012 5371).
+[^20]: [RU 1993 2985, 1998 1796 art. 1 n. 23]
+[^21]: Introdotto dal n. I dell’O del DFGP del 4 marzo 2021, in vigore dal 15 aprile 2021 (RU 2021 147).
+[^22]: Nella presente O le quantità percentuali e le frazioni volumetriche di sostanze sono considerate equivalenti.
+[^23]: Regolamento n. 83 della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) – Disposizioni uniformi relative all’omologazione dei veicoli per quanto riguarda le emissioni inquinanti in base al carburante utilizzato dal motore, GU L 42 del 15.2.2012, pag. 1.
+[^24]: Direttiva 72/306/CEE del Consiglio, del 2 agosto 1972, per il ravvicinamento delle legislazioni degli Stati membri relative alle misure da adottare contro l’ inquinamento prodotto dai motori diesel destinati alla propulsione dei veicoli; GUCE L 190 del 20.8.1972, pag. 1 modificata delle Direttive 89/491/CEE (GUCE. L 213 del 15.8.1989, pag. 43) e 97/20/CEE (GUCE. L 125 del 16.5.1997, pag. 21).
 [^25]: Commissione economica per l’Europa (CEE): «Accordo relativo all’adozione di prescrizioni tecniche uniformi applicabili ai veicoli a motore, agli accessori ed alle parti che possono essere installati o utilizzati sui veicoli a motore ed alle condizioni del riconoscimento reciproco delle omologazioni rilasciate sulla base di tali prescrizioni», appendice 23: Regolamento CEE n. 24 del 20 aprile 1986 relativo all’Accordo. Informazioni sul Regolamento CEE n. 24 possono essere richieste all’Istituto federale di metrologia (METAS), 3003 Berna-Wabern.
-[^26]: ISO 15900:2009, Determination of particle size distribution – Differential electrical mobility analysis for aerosol particles. Il testo della norma può essere ottenuto presso l’Associazione svizzera di normazione (SNV), 8400 Winterthur, www.snv.ch oppure consultato gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.
+[^26]: International Standard ISO 11614, «Reciprocating internal combustion compression-ignition engines – Apparatus for measurement of the opacity and for the determination of the light absorption coefficient of the exhaust gas», edizione 1999-09-01.
+[^27]: Direttiva 72/306/CEE del Consiglio, del 2 agosto 1972, per il ravvicinamento delle legislazioni degli Stati membri relative alle misure da adottare contro l’ inquinamento prodotto dai motori diesel destinati alla propulsione dei veicoli; GUCE L 190 del 20.8.1972, pag. 1 modificata delle Direttive 89/491/CEE (GUCE L 213 del 15.8.1989, pag. 43) e 97/20/CEE (GUCE L 125 del 16.5.1997, pag. 21).
+[^28]: Commissione economica per l’Europa (CEE): «Accordo relativo all’adozione di prescrizioni tecniche uniformi applicabili ai veicoli a motore, agli accessori ed alle parti che possono essere installati o utilizzati sui veicoli a motore ed alle condizioni del riconoscimento reciproco delle omologazioni rilasciate sulla base di tali prescrizioni», appendice 23: Regolamento CEE n. 24 del 20 aprile 1986 relativo all’Accordo. Informazioni sul Regolamento CEE n. 24 possono essere richieste all’Istituto federale di metrologia (METAS), 3003 Berna-Wabern.
+[^29]: ISO 15900:2009, Determination of particle size distribution – Differential electrical mobility analysis for aerosol particles. Il testo della norma può essere ottenuto presso l’Associazione svizzera di normazione (SNV), 8400 Winterthur, www.snv.ch oppure consultato gratuitamente presso l’Istituto federale di metrologia, 3003 Berna.

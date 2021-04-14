@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/251"
 title: "Verordnung des EJPD vom 19. März 2006 über Abgasmessmittel für Verbrennungsmotoren (VAMV)"
 short: "VAMV"
 lang: "de"
-version: "2018-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20181201/de/xml/fedlex-data-admin-ch-eli-cc-2006-251-20181201-de-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/251/20210415/de/xml/fedlex-data-admin-ch-eli-cc-2006-251-20210415-de-xml-8.xml"
 format: "akn"
 ---
 
 941.242
 
-Verordnung des EJPD<br>über Abgasmessmittel für Verbrennungsmotoren**<sup>[^1]</sup>**
+Verordnung des EJPD <br>über Abgasmessmittel für Verbrennungsmotoren<sup>[^1]</sup>
 
 (VAMV)
 
-vom 19. März 2006 (Stand am 1. Dezember 2018)
+vom 19. März 2006 (Stand am 15. April 2021)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -91,12 +91,9 @@ Messmittel für Dieselrauch müssen jährlich nach Anhang 7 Ziffer 1 der Messmit
 
 Messmittel für Nanopartikel aus Verbrennungsmotoren müssen die grundlegenden Anforderungen nach Anhang 1 der Messmittelverordnung und nach Anhang 4 Buchstabe B Ziffern 1–5 der vorliegenden Verordnung erfüllen.
 
-###### Art. 9b Verfahren für das Inverkehrbringen
+###### Art. 9b[^19] Verfahren für das Inverkehrbringen
 
-Die Konformität der Messmittel für Nanopartikel aus Verbrennungsmotoren mit den Anforderungen nach Artikel 9*a* wird nach folgenden Verfahren nach Anhang 2 der Messmittelverordnung bewertet und bescheinigt:
-
-- a. Bauartprüfung (Modul B); und
-- b. Erklärung der Konformität mit der Bauart auf der Grundlage einer Prüfung der Produkte (Modul F).
+Messmittel für Nanopartikel aus Verbrennungsmotoren bedürfen einer ordentlichen Zulassung und einer Ersteichung nach Anhang 5 der Messmittelverordnung.
 
 ###### Art. 9c Verfahren zur Erhaltung der Messbeständigkeit
 
@@ -105,9 +102,7 @@ Messmittel für Nanopartikel aus Verbrennungsmotoren müssen folgenden Verfahren
 - a. Nacheichung nach Anhang 7 Ziffer 1 der Messmittelverordnung und nach Anhang 4 Buchstabe B Ziffer 6 der vorliegenden Verordnung jährlich durch das Eidgenössische Institut für Metrologie oder eine ermächtigte Eichstelle; und
 - b. Instandhaltung nach Anhang 7 Ziffer 7 der Messmittelverordnung und nach Anhang 4 Buchstabe B Ziffer 6 der vorliegenden Verordnung mindestens jährlich durch eine fachkompetente Person.
 
-###### Art. 9d Kennzeichnung
-
-Messmittel für Nanopartikel aus Verbrennungsmotoren müssen mit dem Konformitätskennzeichen und dem Metrologie-Kennzeichen nach Anhang 5 versehen sein.
+###### Art. 9d[^20]
 
 # 4. Abschnitt: Pflichten der Verwenderin
 
@@ -120,7 +115,7 @@ Zusätzlich zur Verantwortung nach Artikel 21 Absatz 1 der Messmittelverordnung 
 
 # 5. Abschnitt: Fehlergrenzen bei Kontrollen
 
-###### Art. 11[^19]
+###### Art. 11[^21]
 
 Bei Beanstandungen im Sinne von Artikel 29 Absatz 1 der Messmittelverordnung oder bei der amtlichen Kontrolle von Messmitteln ausserhalb der Eichung gelten die in den Anhängen 1, 2 und 4 der vorliegenden Verordnung festgelegten Fehlergrenzen.
 
@@ -128,13 +123,19 @@ Bei Beanstandungen im Sinne von Artikel 29 Absatz 1 der Messmittelverordnung ode
 
 ###### Art. 12 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Oktober 1993[^20] über Abgasmessgeräte für Verbrennungsmotoren wird aufgehoben.
+Die Verordnung vom 20. Oktober 1993[^22] über Abgasmessgeräte für Verbrennungsmotoren wird aufgehoben.
 
 ###### Art. 13 Übergangsbestimmungen
 
 <sup>1</sup> Messmittel für Gasgemischanteile und Messmittel für Dieselrauch, die vor dem Inkrafttreten dieser Verordnung geeicht wurden, dürfen weiterhin der Nacheichung unterzogen werden. Die Messmittel müssen bei der Nacheichung die Fehlergrenzen nach den bisherigen Bestimmungen einhalten.
 
 <sup>2</sup> Messmittel für Gasgemischanteile und Messmittel für Dieselrauch, die nach bisherigem Recht zugelassen wurden, können noch während zehn Jahren nach dem Inkrafttreten dieser Verordnung in Verkehr gebracht und der Ersteichung nach Anhang 5 Ziffer 2 der Messmittelverordnung unterzogen werden. Sie dürfen auch nach Ablauf der zehn Jahre nachgeeicht werden.
+
+###### Art. 13a[^23] Übergangsbestimmungen zur Änderung vom 4. März 2021
+
+<sup>1</sup> Konformitätsbescheinigungen für Messmittel für Nanopartikel aus Verbrennungsmotoren, die nach der bisherigen Regelung dieser Verordnung ausgestellt wurden, bleiben bis zu ihrem Ablauf gültig.
+
+<sup>2</sup> Nach Ablauf der Gültigkeit der Konformitätsbescheinigungen nach Absatz 1 müssen die Messmittel für Nanopartikel aus Verbrennungsmotoren neu nach Artikel 9*b* in Verkehr gebracht werden.
 
 ###### Art. 14 Inkrafttreten
 
@@ -148,31 +149,38 @@ Anhang 1
 
 ## A Begriffsbestimmungen und Erläuterungen
 
-- *Messmittel für Gasgemischanteile*
-- Messmittel zur Ermittlung der Volumenanteile bestimmter Bestandteile des Abgases eines Motorfahrzeugmotors mit Fremdzündung bei vorhandener Feuchtigkeit der analysierten Probe.
-- Bei diesen Abgasbestandteilen handelt es sich um Kohlenmonoxid (CO), Kohlendioxid (CO<sub>2</sub>), Sauerstoff (O<sub>2</sub>) und Kohlenwasserstoffe (HC).
-- Der Kohlenwasserstoff-Anteil ist als äquivalente Konzentration von n‑Hexan (C<sub>6</sub>H<sub>14</sub>) anzugeben; die Messung erfolgt mit Nahinfrarot-Absorptionstechniken.
-- Die Volumenanteile der Abgasbestandteile CO, CO<sub>2</sub> und O<sub>2</sub> werden als Prozentsatz (% vol) ausgedrückt, die Volumenanteile der HC-Abgasbestandteile als Teile pro Million (ppm vol)[^21].
-- *Lambda-Wert*
-- Dimensionsloser Wert zur Darstellung des Verbrennungswirkungsgrades eines Motors als Luft/Treibstoff-Verhältnis in den Abgasen. Er wird mit einer genormten Referenzformel bestimmt.
-- Der Lambda-Wert wird vom Messmittel für Gasgemischanteile aus den Volumenanteilen der Abgasbestandteile errechnet.
+Messmittel für Gasgemischanteile
+
+Messmittel zur Ermittlung der Volumenanteile bestimmter Bestandteile des Abgases eines Motorfahrzeugmotors mit Fremdzündung bei vorhandener Feuchtigkeit der analysierten Probe.
+
+Bei diesen Abgasbestandteilen handelt es sich um Kohlenmonoxid (CO), Kohlendioxid (CO<sub>2</sub>), Sauerstoff (O<sub>2</sub>) und Kohlenwasserstoffe (HC).
+
+Der Kohlenwasserstoff-Anteil ist als äquivalente Konzentration von n‑Hexan (C<sub>6</sub>H<sub>14</sub>) anzugeben; die Messung erfolgt mit Nahinfrarot-Absorptionstechniken.
+
+Die Volumenanteile der Abgasbestandteile CO, CO<sub>2</sub> und O<sub>2</sub> werden als Prozentsatz (% vol) ausgedrückt, die Volumenanteile der HC-Abgasbestandteile als Teile pro Million (ppm vol)[^24].
+
+Lambda-Wert
+
+Dimensionsloser Wert zur Darstellung des Verbrennungswirkungsgrades eines Motors als Luft/Treibstoff-Verhältnis in den Abgasen. Er wird mit einer genormten Referenzformel bestimmt.
+
+Der Lambda-Wert wird vom Messmittel für Gasgemischanteile aus den Volumenanteilen der Abgasbestandteile errechnet.
 
 ## B Messtechnische Anforderungen
 
 ### 1 Geräteklassen
 
-- Für Messmittel für Gasgemischanteile sind zwei Geräteklassen (0 und I) definiert. Die jeweiligen Mindestmessbereiche für diese Klassen sind in Tabelle 1 angegeben.
+- 1.1 Für Messmittel für Gasgemischanteile sind zwei Geräteklassen (0 und I) definiert. Die jeweiligen Mindestmessbereiche für diese Klassen sind in Tabelle 1 angegeben.
 
-|  | Geräteklassen und Messbereiche | *Tabelle 1* |
-|---|---|---|
+| Geräteklassen und Messbereiche | *Tabelle 1* |
+|---|---|
 
-|  | Parameter | Klasse 0 und I |
-|---|---|---|
-|  | CO-Anteil | von 0 bis 5 % vol |
-|  | CO<sub>2</sub>-Anteil | von 0 bis 16 % vol |
-|  | Kohlenwasserstoff-Anteil | von 0 bis 2000 ppm vol |
-|  | O<sub>2</sub>-Anteil | von 0 bis 21 % vol |
-|  | λ | von 0,8 bis 1,2 |
+| Parameter | Klasse 0 und I |
+|---|---|
+| CO-Anteil | von 0 bis 5 % vol |
+| CO<sub>2</sub>-Anteil | von 0 bis 16 % vol |
+| Kohlenwasserstoff-Anteil | von 0 bis 2000 ppm vol |
+| O<sub>2</sub>-Anteil | von 0 bis 21 % vol |
+| λ | von 0,8 bis 1,2 |
 
 ### 2 Nennbetriebsbedingungen
 
@@ -204,7 +212,7 @@ Anhang 1
 | Kohlenwasserstoff-Anteil | ± 10 ppm vol<br>± 5 % | ± 12 ppm vol<br>± 5 % |
 | O<sub>2</sub>-Anteil | ± 0,1 % vol<br>± 5 % | ± 0,1 % vol<br>± 5 % |
 
-- 3.2 Die Fehlergrenze bei der Berechnung des Lambda-Werts beträgt 0,3 %. Die Berechnung des konventionellen wahren Werts erfolgt nach der Formel in Abschnitt 5.3.7.3 der Regelung Nr. 83<sup>[^22]</sup> der Wirtschaftskommission der Vereinten Nationen für Europa (UN/ECE). Die vom Messmittel angezeigten Werte werden zu diesem Zweck für die Berechnung verwendet.
+- 3.2 Die Fehlergrenze bei der Berechnung des Lambda-Werts beträgt 0,3 %. Die Berechnung des konventionellen wahren Werts erfolgt nach der Formel in Abschnitt 5.3.7.3 der Regelung Nr. 83[^25] der Wirtschaftskommission der Vereinten Nationen für Europa (UN/ECE). Die vom Messmittel angezeigten Werte werden zu diesem Zweck für die Berechnung verwendet.
 
 ### 4 Zulässige Auswirkung von Störgrössen
 
@@ -224,7 +232,7 @@ Anhang 1
 |  | CO | CO<sub>2</sub> | O<sub>2</sub> | HC |
 |---|---|---|---|---|
 | Klassen 0 und I | 0,01 % vol | 0,1 % vol | * | 1 ppm vol |
-| * | 0,01 % vol bei Messgrössenwerten kleiner oder gleich 4 % vol, sonst 0,1 % vol. |  |  |  |
+| * 0,01 % vol bei Messgrössenwerten kleiner oder gleich 4 % vol, sonst 0,1 % vol. |  |  |  |  |
 
 - Der Lambda-Wert ist mit einer Auflösung von 0,001 anzuzeigen.
 - 5.2 Die Standardabweichung von 20 Messungen darf einen Drittel der Fehlergrenze des jeweiligen Abgasvolumenanteils nicht überschreiten.
@@ -252,8 +260,8 @@ Anhang 2
 
 ## 1 Anforderungen
 
-- 1.1 Die Messmittel für Dieselrauch müssen die gleichen Resultate liefern wie die Trübungsmessgeräte, die für die Messung nach dem Verfahren der freien Beschleunigung nach EG-Richtlinie 72/306/EWG[^23] und ECE-Reglement Nr. 24[^24] vorgesehen sind.
-- 1.2 Die Anforderungen über den Aufbau und die messtechnischen Eigenschaften der Messmittel für Dieselrauch nach Artikel 7 gelten als erfüllt, wenn die Messmittel für Dieselrauch den Anforderungen der Norm ISO 11614[^25] und den folgenden Bestimmungen genügen.
+- 1.1 Die Messmittel für Dieselrauch müssen die gleichen Resultate liefern wie die Trübungsmessgeräte, die für die Messung nach dem Verfahren der freien Beschleunigung nach EG-Richtlinie 72/306/EWG[^26] und ECE-Reglement Nr. 24[^27] vorgesehen sind.
+- 1.2 Die Anforderungen über den Aufbau und die messtechnischen Eigenschaften der Messmittel für Dieselrauch nach Artikel 7 gelten als erfüllt, wenn die Messmittel für Dieselrauch den Anforderungen der Norm ISO 11614[^28] und den folgenden Bestimmungen genügen.
 
 ## 2 Bauart
 
@@ -298,20 +306,20 @@ Anhang 2
 
 ## 6 Angaben auf dem Messmittel für Dieselrauch
 
--
-  In Ergänzung zu Anhang 1 Ziffer 9.1 der Messmittelverordnung müssen auf allen Komponenten des Messmittels folgende zusätzlichen Angaben gemacht werden:
-  - – Baujahr;
-  - – Zulassungszeichen und Ordnungsnummer;
-  - – Seriennummer des Instruments;
-  - – effektive optische Länge *L* der Messzelle.
+In Ergänzung zu Anhang 1 Ziffer 9.1 der Messmittelverordnung müssen auf allen Komponenten des Messmittels folgende zusätzlichen Angaben gemacht werden:
+
+- – Baujahr;
+- – Zulassungszeichen und Ordnungsnummer;
+- – Seriennummer des Instruments;
+- – effektive optische Länge *L* der Messzelle.
 
 ## 7 Bedienungs- und Wartungsanleitung
 
--
-  In Ergänzung zu Anhang 1 Ziffer 9.3 der Messmittelverordnung müssen in der Bedienungsanleitung Angaben gemacht werden zu:
-  - – dem Ablauf einer offiziellen Messung nach der Richtlinie 72/306/EWG[^26] oder dem ECE-Reglement Nr. 24[^27], insbesondere zur Vorbereitung des Motors, zur Reinigung des Auspuffsystems und zum Verfahren der freien Beschleunigung;
-  - – falls nötig, den Klassen von Dieselfahrzeugen, an welchen das Messmittel für Dieselrauch für offizielle Messungen benutzt werden darf;
-  - – falls vorhanden, den Gebrauchsbedingungen für jede vorgesehene Sonde.
+In Ergänzung zu Anhang 1 Ziffer 9.3 der Messmittelverordnung müssen in der Bedienungsanleitung Angaben gemacht werden zu:
+
+- – dem Ablauf einer offiziellen Messung nach der Richtlinie 72/306/EWG[^29] oder dem ECE-Reglement Nr. 24[^30], insbesondere zur Vorbereitung des Motors, zur Reinigung des Auspuffsystems und zum Verfahren der freien Beschleunigung;
+- – falls nötig, den Klassen von Dieselfahrzeugen, an welchen das Messmittel für Dieselrauch für offizielle Messungen benutzt werden darf;
+- – falls vorhanden, den Gebrauchsbedingungen für jede vorgesehene Sonde.
 
 Anhang 3
 
@@ -330,16 +338,25 @@ Anhang 4
 
 ## A Begriffsbestimmungen und Erläuterungen
 
-- *Beweglichkeitsdurchmesser*
-- Anzahlbezogener geometrischer Mittelwert einer unimodalen Grössenverteilung mit einer geometrischen Standardabweichung zwischen 1.4 und 1.6, der bei der Messung in einem Beweglichkeitsanalysator gemäss ISO 15900:2009<sup>[^28]</sup> die gleiche elektrische Beweglichkeit aufweist wie ein kugelförmiges Partikel, dessen Durchmesser bekannt ist.
-- *Nanopartikel*
-- Feste, kohlenstoffhaltige Bestandteile des heissen Abgases im Auspuffendrohr von Verbrennungsmotoren.
-- Die Partikel weisen einen Beweglichkeitsdurchmesser im Bereich von 20 nm bis 300 nm auf.
-- Die kondensierenden Anteile werden nicht als Nanopartikel qualifiziert.
-- *Partikelanzahlkonzentration*
-- Anzahl Nanopartikel pro Volumeneinheit, angegeben pro Kubikzentimeter (cm<sup>3</sup>).
-- *Effizienz E*
-- Quotient aus der angezeigten Partikelanzahlkonzentration und der Partikelanzahlkonzentration beim Eintritt in das Messmittel.
+Beweglichkeitsdurchmesser
+
+Anzahlbezogener geometrischer Mittelwert einer unimodalen Grössenverteilung mit einer geometrischen Standardabweichung zwischen 1.4 und 1.6, der bei der Messung in einem Beweglichkeitsanalysator gemäss ISO 15900:2009<sup>[^31]</sup> die gleiche elektrische Beweglichkeit aufweist wie ein kugelförmiges Partikel, dessen Durchmesser bekannt ist.
+
+Nanopartikel
+
+Feste, kohlenstoffhaltige Bestandteile des heissen Abgases im Auspuffendrohr von Verbrennungsmotoren.
+
+Die Partikel weisen einen Beweglichkeitsdurchmesser im Bereich von 20 nm bis 300 nm auf.
+
+Die kondensierenden Anteile werden nicht als Nanopartikel qualifiziert.
+
+Partikelanzahlkonzentration
+
+Anzahl Nanopartikel pro Volumeneinheit, angegeben pro Kubikzentimeter (cm<sup>3</sup>).
+
+Effizienz E
+
+Quotient aus der angezeigten Partikelanzahlkonzentration und der Partikelanzahlkonzentration beim Eintritt in das Messmittel.
 
 ## B Messtechnische Anforderungen
 
@@ -397,7 +414,7 @@ Anhang 4
 ### 5 Sonstige Anforderungen
 
 - 5.1 Der Messprozess muss so automatisiert sein, dass die subjektiven Einflüsse der Verwenderin eliminiert werden.
-- 5.2 …
+- 5.2 ...
 - 5.3 Die Dauer des Abgaseintritts bei der Probenahme bis zur Anzeige der Anzahlkonzentration muss kleiner sein als 10 s (Verzögerungszeit).
 - 5.4 Für die Bauartprüfung ist eine elektronische Ausgabe der Messdaten in eine Textdatei mit Zeitstempel und Anzahlkonzentration und eine Erfassungsrate von mindestens 10 Hz vorzusehen. Die Datei muss via Schnittstelle an handelsübliche Computer herausgegeben werden können.
 - 5.5 Das Messmittel ist für den portablen Betrieb im Freien auszulegen.
@@ -430,68 +447,34 @@ Anhang 4
   - – Mittelwert der Anzahlkonzentration;
   - – Dauer der Messung.
 
-Anhang 5
-
-(Art. 9*d*)
-
-# Konformitätskennzeichen und zusätzliche erforderliche <br>Aufschriften für Messmittel für Nanopartikel
-
-## Kennzeichen und Aufschriften
-
-### 1 Symbol
-
--
-  Messmittel für Nanopartikel müssen versehen sein mit:
-  - a.
-    folgendem Konformitätskennzeichen und folgender Kennnummer:
-    - 1. Konformitätskennzeichen, dargestellt durch folgendes Symbol, mit einer Mindesthöhe von 5 mm:
-
-[Bild]
-
-- 2. Kennnummer(n) der Konformitätsbewertungsstelle(n), die die Produktprüfung(en) vorgenommen hat (haben);
-
-- b. folgendem Metrologie-Kennzeichen: Buchstabe «M» und die letzten beiden Ziffern des Jahres, in dem das Kennzeichen angebracht wurde, eingerahmt durch ein Rechteck, wobei die Höhe des Rechtecks der Höhe des Konformitätskennzeichens entspricht; das Metrologie-Kennzeichen steht unmittelbar hinter dem Konformitätskennzeichen;
-
-- c.
-  folgenden Aufschriften:
-  - 1. Name der Herstellerin,
-  - 2. Nummer des Bauartprüfzertifikats,
-  - 3. Modell und Seriennummer des Messmittels,
-  - 4. obere und untere Temperaturgrenze (Anhang 1 Ziff. 1.3.1 der Messmittelverordnung).
-
-### 2 Einrichtung zum Anbringen des Konformitätskennzeichens
-
-- Am Messmittel sind geeignete Einrichtungen zum Anbringen des Konformitätskennzeichens und der Aufschriften vorzusehen. Sie müssen so beschaffen sein, dass sich die Kennzeichen und Aufschriften nicht entfernen lassen, ohne beschädigt zu werden, und dass die Kennzeichen und Aufschriften bei normaler Gebrauchslage des Messmittels gut sichtbar sind. Das Kennzeichen und die Aufschriften sind einander deutlich zugeordnet am Messmittel anzubringen.
-
-### 3 Verwendung eines Kennzeichnungsschilds
-
-- Wird ein Kennzeichnungsschild verwendet, so muss es gesichert werden können, es sei denn, es lässt sich nicht entfernen, ohne zerstört zu werden. Ist das Kennzeichnungsschild zu sichern, so muss ein Sicherungsstempel angebracht werden können.
-
-[^1]: Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371).
+[^1]: Fassung gemäss Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371).
 [^2]: SR 941.210
-[^3]: Fassung gemäss Ziff. I 14 der V des EJPD vom 7. Dez. 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Jan. 2013 (AS 2012 7183).
-[^4]: Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371).
-[^5]: Ausdruck gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371). Die Anpassung wurde im ganzen Text vorgenommen.
-[^6]: Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371).
+[^3]: Fassung gemäss Ziff. I 14 der V des EJPD vom 7. Dezember 2012 (Neue gesetzliche Grundlagen im Messwesen), in Kraft seit 1. Januar 2013 (AS 2012 7183).
+[^4]: Fassung gemäss Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371).
+[^5]: Ausdruck gemäss Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371). Die Anpassung wurde im ganzen Text vorgenommen.
+[^6]: Fassung gemäss Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371).
 [^7]: SR 741.41
-[^8]: Fassung gemäss Ziff. I der V des EJPD vom 15. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4071).
+[^8]: Fassung gemäss Ziff. I der V des EJPD vom 15. Oktober 2018, in Kraft seit 1. Dezember 2018 (AS 2018 4071).
 [^9]: SR 747.201.3
 [^10]: SR 747.201.31
 [^11]: SR 747.223.1
-[^12]: Fassung gemäss Ziff. I der V des EJPD vom 15. Okt. 2018, in Kraft seit 1. Dez. 2018 (AS 2018 4071).
+[^12]: Fassung gemäss Ziff. I der V des EJPD vom 15. Oktober 2018, in Kraft seit 1. Dezember 2018 (AS 2018 4071).
 [^13]: SR 814.318.142.1
-[^14]: Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371).
-[^15]: Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371).
-[^16]: Fassung gemäss Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4551).
-[^17]: Fassung gemäss Ziff. I der V des EJPD vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4551).
-[^18]: Eingefügt durch Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371).
-[^19]: Fassung gemäss Ziff. I der V des EJPD vom 22. Aug. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 5371).
-[^20]: [AS 1993 2985, 1998 1796 Art. 1 Ziff. 23]
-[^21]: Stoffmengenanteile von Abgasbestandteilen sind in dieser Verordnung den Volumenanteilen gleichgesetzt.
-[^22]: Regelung Nr. 83 der Wirtschaftskommission der Vereinten Nationen für Europa (UN/ECE) – Einheitliche Bedingungen für die Genehmigung der Fahrzeuge hinsichtlich der Emission von Schadstoffen aus dem Motor entsprechend den Kraftstofferfordernissen des Motors, ABl. L 42 vom 15.2.2012, S. 1.
-[^23]: Richtlinie des Rates 72/306/EWG vom 2. Aug. 1972 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen; ABl. L 190 vom 20.8.1972, S. 1, geändert durch die Richtlinien 89/491/EWG (ABl. L 238 vom 15.8.1989, S. 43) und 97/20/EG (ABl. L 125 vom 16.5.1997, S. 21).
-[^24]: Wirtschaftskommission für Europa (ECE): «Übereinkommen über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Motorfahrzeugen und über die gegenseitige Anerkennung der Genehmigung», Anlage 23: ECE-Reglement Nr. 24 vom 20. April 1986 zum Übereinkommen. Auskunft über das ECE-Reglement Nr. 24 erteilt das Eidgenössische Institut für Metrologie (METAS), 3003 Bern-Wabern.
-[^25]: International Standard ISO 11614, «Reciprocating internal combustion compression-ignition engines – Apparatus for measurement of the opacity and for determination of the light absorption coefficient of exhaust gas», Ausgabe 1999-09-01.
-[^26]: Richtlinie des Rates 72/306/EWG vom 2. Aug. 1972 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen; ABl. L 190 vom 20.8.1972, S. 1, geändert durch die Richtlinien 89/491/EWG (ABl. L 238 vom 15.8.1989, S. 43) und 97/20/EG (ABl. L 125 vom 16.5.1997, S. 21).
-[^27]: Wirtschaftskommission für Europa (ECE): «Übereink. vom 20. März 1958 über die An- nahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Motorfahrzeugen und über die gegenseitige Anerkennung der Genehmigung», Anlage 23: ECE-Reglement Nr. 24 vom 20. April 1986 zum Übereink. Auskunft über das ECE-Reglement Nr. 24 erteilt das Eidgenössische Institut für Metrologie (METAS), 3003 Bern-Wabern.
-[^28]: ISO 15900:2009, Determination of particle size distribution – Differential electrical mobility analysis for aerosol particles. Der Text der Norm kann bei der Schweizerischen Normen-Vereinigung (SNV), 8400 Winterthur, www.snv.ch bezogen oder beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen werden.
+[^14]: Eingefügt durch Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371).
+[^15]: Eingefügt durch Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371).
+[^16]: Fassung gemäss Ziff. I der V des EJPD vom 19. November 2014, in Kraft seit 1. Januar 2015 (AS 2014 4551).
+[^17]: Fassung gemäss Ziff. I der V des EJPD vom 19. November. 2014, in Kraft seit 1. Januar 2015 (AS 2014 4551).
+[^18]: Eingefügt durch Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371).
+[^19]: Fassung gemäss Ziff. I der V des EJPD vom 4. März 2021, in Kraft seit 15. April 2021 (AS 2021 147).
+[^20]: Aufgehoben durch Ziff. I der V des EJPD vom 4. März 2021, mit Wirkung seit 15. April 2021 (AS 2021 147).
+[^21]: Fassung gemäss Ziff. I der V des EJPD vom 22. August 2012, in Kraft seit 1. Januar 2013 (AS 2012 5371).
+[^22]: [AS 1993 2985, 1998 1796 Art. 1 Ziff. 23]
+[^23]: Eingefügt durch Ziff. I der V des EJPD vom 4. März 2021, in Kraft seit 15. April 2021 (AS 2021 147).
+[^24]: Stoffmengenanteile von Abgasbestandteilen sind in dieser Verordnung den Volumenanteilen gleichgesetzt.
+[^25]: Regelung Nr. 83 der Wirtschaftskommission der Vereinten Nationen für Europa (UN/ECE) – Einheitliche Bedingungen für die Genehmigung der Fahrzeuge hinsichtlich der Emission von Schadstoffen aus dem Motor entsprechend den Kraftstofferfordernissen des Motors, ABl. L 42 vom 15.2.2012, S. 1.
+[^26]: Richtlinie des Rates 72/306/EWG vom 2. August 1972 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen; ABl. L 190 vom 20.8.1972, S. 1, geändert durch die Richtlinien 89/491/EWG (ABl. L 238 vom 15.8.1989, S. 43) und 97/20/EG (ABl. L 125 vom 16.5.1997, S. 21).
+[^27]: Wirtschaftskommission für Europa (ECE): «Übereinkommen über die Annahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Motorfahrzeugen und über die gegenseitige Anerkennung der Genehmigung», Anlage 23: ECE-Reglement Nr. 24 vom 20. April 1986 zum Übereinkommen. Auskunft über das ECE-Reglement Nr. 24 erteilt das Eidgenössische Institut für Metrologie (METAS), 3003 Bern-Wabern.
+[^28]: International Standard ISO 11614, «Reciprocating internal combustion compression-ignition engines – Apparatus for measurement of the opacity and for determination of the light absorption coefficient of exhaust gas», Ausgabe 1999-09-01.
+[^29]: Richtlinie des Rates 72/306/EWG vom 2. August 1972 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Massnahmen gegen die Emission verunreinigender Stoffe aus Dieselmotoren zum Antrieb von Fahrzeugen; ABl. L 190 vom 20.8.1972, S. 1, geändert durch die Richtlinien 89/491/EWG (ABl. L 238 vom 15.8.1989, S. 43) und 97/20/EG (ABl. L 125 vom 16.5.1997, S. 21).
+[^30]: Wirtschaftskommission für Europa (ECE): «Übereink. vom 20. März 1958 über die An- nahme einheitlicher Bedingungen für die Genehmigung der Ausrüstungsgegenstände und Teile von Motorfahrzeugen und über die gegenseitige Anerkennung der Genehmigung», Anlage 23: ECE-Reglement Nr. 24 vom 20. April 1986 zum Übereink. Auskunft über das ECE-Reglement Nr. 24 erteilt das Eidgenössische Institut für Metrologie (METAS), 3003 Bern-Wabern.
+[^31]: ISO 15900:2009, Determination of particle size distribution – Differential electrical mobility analysis for aerosol particles. Der Text der Norm kann bei der Schweizerischen Normen-Vereinigung (SNV), 8400 Winterthur, www.snv.ch bezogen oder beim Eidgenössischen Institut für Metrologie, 3003 Bern kostenlos eingesehen werden.
