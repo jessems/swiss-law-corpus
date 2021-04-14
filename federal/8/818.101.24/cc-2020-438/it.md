@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210412/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210412-it-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210415/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210415-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 12 aprile 2021) (Stato 12 aprile 2021)
+del 19 giugno 2020 (Stato 15 aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -572,8 +572,9 @@ Allegato 4
 - 41. Vaccini contro il COVID-19
 - 42. Vaccino antinfluenzale
 - 43. Vaccino contro la polmonite batterica (Prevenar 13)
-- 44. Immunoterapia contro il COVID-19
-- 45. Gas medicinali
+- 44. Gas medicinali
+- 45. Casirivimab/Imdevimab
+- 46. Bamlanivimab/Etesevimab
 
 ## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^73] <br>relativa ai dispositivi medici
 
@@ -610,8 +611,8 @@ Allegato 5
 
 # Elenco dei principi attivi per il trattamento del COVID-19
 
-- 1. Remdesivir
-- 2. Tocilizumab
+- 1. Casirivimab/Imdevimab
+- 2. Bamlanivimab/Etesevimab
 
 Allegato 5a
 
@@ -889,7 +890,7 @@ Allegato 6
 | – per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp | 219.50 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 24 fr. |
 
-## 2 Tariffe ridotte per i test mirati e ripetuti
+## Tariffe ridotte per i test mirati e ripetuti
 
 ### 2.1 Test rapidi SARS-CoV-2 per uso professionale secondo<br>lo standard diagnostico e lo standard di screening
 
