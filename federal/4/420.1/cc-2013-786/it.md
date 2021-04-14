@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione (LPRI)"
 short: "LPRI"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2013-786-20200101-it-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20210415/it/xml/fedlex-data-admin-ch-eli-cc-2013-786-20210415-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla promozione della ricerca e dell’innovazione
 
 (LPRI)
 
-del 14 dicembre 2012 (Stato 1° gennaio 2020) (Stato 1° gennaio 2020)
+del 14 dicembre 2012 (Stato 15 aprile 2021) (Stato 15 aprile 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -552,7 +552,7 @@ La Confederazione può sostenere il parco svizzero dell’innovazione mediante:
 - c. la cessione di fondi adeguati della Confederazione in diritto di superficie con rinuncia limitata nel tempo agli interessi sul diritto di superficie;
 - d. l’acquisto di fondi appartenenti a terzi;
 - e. una combinazione dei provvedimenti di cui alle lettere a–d;
-- f. altre misure indispensabili al successo dei parchi dell’innovazione che non possono essere realizzate attraverso la promozione ordinaria di cui all’articolo 7 capoverso 1, in particolare prestiti senza interessi limitati nel tempo o altre modalità di finanziamento appropriate.
+- f.[^37] altre misure indispensabili al successo dei parchi dell’innovazione che non possono essere realizzate attraverso la promozione ordinaria di cui all’articolo 7 capoverso 1, in particolare prestiti senza interessi limitati nel tempo, altre modalità di finanziamento appropriate o sussidi per le spese d’esercizio dell’istituzione responsabile di cui al capoverso 2 lettera b.
 
 <sup>2</sup>
 
@@ -600,8 +600,9 @@ L’Assemblea federale stabilisce per un periodo pluriennale, mediante decreto f
 
 - a. il limite di spesa per le istituzioni di promozione della ricerca;
 - b. il limite di spesa per i sussidi destinati alle strutture di ricerca d’importanza nazionale;
-- c.[^37] il limite di spesa per la promozione dell’innovazione da parte di Innosuisse;
-- d. i crediti d’impegno per i sussidi nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione.
+- c.[^38] il limite di spesa per la promozione dell’innovazione da parte di Innosuisse;
+- d. i crediti d’impegno per i sussidi nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione;
+- e.[^39] il limite di spesa per le spese d’esercizio dell’istituzione responsabile del parco svizzero dell’innovazione secondo l’articolo 33 capoverso 2 lettera b.
 
 ###### Art. 37 Liberazione e versamento dei mezzi finanziari
 
@@ -609,7 +610,7 @@ L’Assemblea federale stabilisce per un periodo pluriennale, mediante decreto f
 
 <sup>2</sup> I sussidi federali destinati alle strutture di ricerca d’importanza nazionale (art. 15) sono liberati conformemente a quanto disposto nelle relative decisioni e nelle convenzioni sulle prestazioni.
 
-<sup>3</sup> I sussidi federali liberati sono versati conformemente all’articolo 23 della legge del 5 ottobre 1990[^38] sui sussidi.
+<sup>3</sup> I sussidi federali liberati sono versati conformemente all’articolo 23 della legge del 5 ottobre 1990[^40] sui sussidi.
 
 <sup>4</sup>
 
@@ -624,9 +625,9 @@ I sussidi federali destinati alla cooperazione internazionale sono liberati e ve
 
 <sup>1</sup> Le istituzioni di promozione della ricerca esigono la restituzione dei mezzi da loro accordati se sono stati versati a torto o se il beneficiario, nonostante diffida, disattende gli obblighi imposti.
 
-<sup>2</sup> Il diritto alla restituzione si prescrive in tre anni dal momento in cui il finanziatore ne ha avuto conoscenza, ma in ogni caso in dieci anni dal momento in cui è sorto.[^39]
+<sup>2</sup> Il diritto alla restituzione si prescrive in tre anni dal momento in cui il finanziatore ne ha avuto conoscenza, ma in ogni caso in dieci anni dal momento in cui è sorto.[^41]
 
-<sup>2bis</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^40]
+<sup>2bis</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^42]
 
 <sup>3</sup> Le istituzioni di promozione della ricerca impiegano i mezzi restituiti per i compiti loro conferiti dalla Confederazione. Riferiscono in merito nei loro rapporti annuali.
 
@@ -651,7 +652,7 @@ Se i risultati della ricerca finanziata in tutto o in parte dalla Confederazione
 
 <sup>2</sup> Gli organi di ricerca coordinano le attività tra di loro informandosi reciprocamente e tempestivamente.
 
-<sup>3</sup> Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione federale, per quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le loro attività armonizzando i provvedimenti di promozione e collaborando nell’ambito delle rispettive attività di promozione. Nei loro sforzi di coordinamento, tengono conto delle esigenze dell’insegnamento, della ricerca svolta senza l’aiuto della Confederazione, della ricerca condotta all’estero e del coordinamento secondo la LPSU[^41].
+<sup>3</sup> Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione federale, per quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le loro attività armonizzando i provvedimenti di promozione e collaborando nell’ambito delle rispettive attività di promozione. Nei loro sforzi di coordinamento, tengono conto delle esigenze dell’insegnamento, della ricerca svolta senza l’aiuto della Confederazione, della ricerca condotta all’estero e del coordinamento secondo la LPSU[^43].
 
 ## Sezione 2: Coordinamento da parte del Consiglio federale
 
@@ -708,7 +709,7 @@ Gli strumenti di pianificazione della politica della ricerca e dell’innovazion
 
 <sup>1</sup> Il DEFR incarica commissioni composte di esperti nazionali o internazionali di verificare periodicamente la politica svizzera di promozione della ricerca e dell’innovazione o parti di essa.
 
-<sup>2</sup> Chiede al Consiglio svizzero della scienza[^42] un parere sui risultati.
+<sup>2</sup> Chiede al Consiglio svizzero della scienza[^44] un parere sui risultati.
 
 <sup>3</sup> In casi specifici può incaricare il Consiglio svizzero della scienza di effettuare o di coordinare le verifiche di cui al capoverso 1.
 
@@ -737,9 +738,9 @@ Devono elaborare programmi pluriennali:
 - c. le strutture di ricerca d’importanza nazionale sostenute secondo la presente legge;
 - d. i servizi dell’Amministrazione federale designati dal Consiglio federale.
 
-<sup>2</sup> Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU[^43] forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla LPSU.
+<sup>2</sup> Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU[^45] forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla LPSU.
 
-<sup>3</sup> I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre 1991[^44] sui PF.
+<sup>3</sup> I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre 1991[^46] sui PF.
 
 ###### Art. 47 Procedura
 
@@ -799,7 +800,7 @@ Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione fed
 
 <sup>1</sup> Il Consiglio federale dispone le rilevazioni statistiche necessarie all’applicazione della presente legge.
 
-<sup>2</sup> Sente dapprima gli organi di ricerca interessati e, se le rilevazioni concernono i beneficiari dei sussidi secondo la LPSU[^45] o la legge del 4 ottobre 1991[^46] sui PF, la Conferenza svizzera delle scuole universitarie o il Consiglio dei PF.
+<sup>2</sup> Sente dapprima gli organi di ricerca interessati e, se le rilevazioni concernono i beneficiari dei sussidi secondo la LPSU[^47] o la legge del 4 ottobre 1991[^48] sui PF, la Conferenza svizzera delle scuole universitarie o il Consiglio dei PF.
 
 <sup>3</sup> Nei limiti previsti dall’articolo 50, assicura l’informazione sui progetti di ricerca e d’innovazione dell’Amministrazione federale e del settore dei PF.
 
@@ -809,7 +810,7 @@ Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione fed
 
 ###### Art. 54 Compiti
 
-<sup>1</sup> Il Consiglio svizzero della scienza (CSS[^47]) è una commissione extraparlamentare ai sensi dell’articolo 57*a* capoverso 1 della legge del 21 marzo 1997[^48] sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza al Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del DEFR, in tutte le questioni relative alla politica della ricerca e dell’innovazione.
+<sup>1</sup> Il Consiglio svizzero della scienza (CSS[^49]) è una commissione extraparlamentare ai sensi dell’articolo 57*a* capoverso 1 della legge del 21 marzo 1997[^50] sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza al Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del DEFR, in tutte le questioni relative alla politica della ricerca e dell’innovazione.
 
 <sup>2</sup>
 
@@ -841,15 +842,15 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 ###### Art. 57 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> Fatto salvo il capoverso 2, la legge federale del 7 ottobre 1983[^49] sulla promozione della ricerca e dell’innovazione è abrogata.
+<sup>1</sup> Fatto salvo il capoverso 2, la legge federale del 7 ottobre 1983[^51] sulla promozione della ricerca e dell’innovazione è abrogata.
 
-<sup>2</sup> Gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell’innovazione restano applicabili fino all’entrata in vigore della LPSU[^50].
+<sup>2</sup> Gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell’innovazione restano applicabili fino all’entrata in vigore della LPSU[^52].
 
 <sup>3</sup> La LPSU è modificata come segue:
 
-…[^51]
+…[^53]
 
-###### Art. 57a[^52] Disposizione transitoria della modifica del 17 giugno 2016
+###### Art. 57a[^54] Disposizione transitoria della modifica del 17 giugno 2016
 
 I consulenti che al momento dell’entrata in vigore della modifica del 17 giugno 2016 esercitano una delle attività di cui all’articolo 20 capoversi 2 lettera a e 3 sono considerati qualificati ai sensi dell’articolo 21 nel quadro del contratto in corso.
 
@@ -861,45 +862,45 @@ I consulenti che al momento dell’entrata in vigore della modifica del 17 giugn
 
 <sup>3</sup>
 
-Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU[^53]:
+Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU[^55]:
 
 - a. articolo 4 lettera c numero 2;
 - b. articolo 7 capoverso 1 lettera b;
 - c. articolo 46 capoverso 2.
 
-<sup>4</sup> All’entrata in vigore della LPSU, gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983[^54] sulla promozione della ricerca e dell’innovazione sono abrogati.
+<sup>4</sup> All’entrata in vigore della LPSU, gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983[^56] sulla promozione della ricerca e dell’innovazione sono abrogati.
 
-Data dell’entrata in vigore: 1° gennaio 2014[^55] <br>Art. 4 lett. c n. 2, 7 cpv. 1 lett. b e 46 cpv. 2 entrano in vigore simultaneamente alla LPSU <br>(art. 58 cpv. 3).[^56]
+Data dell’entrata in vigore: 1° gennaio 2014[^57] <br>Art. 4 lett. c n. 2, 7 cpv. 1 lett. b e 46 cpv. 2 entrano in vigore simultaneamente alla LPSU <br>(art. 58 cpv. 3).[^58]
 
 [^1]: RS 101
 [^2]: FF 2011 7811
-[^3]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^3]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^4]: RS 420.2
 [^5]: RS 414.20
 [^6]: RS 414.20
-[^7]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^8]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^7]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^8]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^9]: Nuovo testo giusta il n. II della LF del 30 set. 2016, in vigore dal 1° feb. 2018 (RU 2017 163; FF 2016 2701).
-[^10]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^10]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^11]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 163; FF 2016 2701).
 [^12]: RS 616.1
 [^13]: RS 313.0
 [^14]: RS 172.021
-[^15]: Nuova espr. giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^16]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^17]: Introdotto dal n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^18]: Introdotta dal n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^15]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^16]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^17]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^18]: Introdotta dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^19]: RS 420.2
-[^20]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^21]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^22]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^23]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^24]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^25]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^26]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^27]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018, cpv. 5 in vigore dal 1° gen. 2017 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^28]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^29]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^20]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^21]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^22]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^23]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^24]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^25]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^26]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^27]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018, cpv. 5 in vigore dal 1° gen. 2017 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^28]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^29]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^30]: RS 616.1
 [^31]: RS 616.1
 [^32]: RS 313.0
@@ -907,23 +908,25 @@ Data dell’entrata in vigore: 1° gennaio 2014[^55] <br>Art. 4 lett. c n. 2, 7 
 [^34]: Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
 [^35]: Originaria lett. d. Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
 [^36]: Originaria lett. e. Abrogata dal n. I della LF del 30 set. 2016, con effetto dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
-[^37]: Nuovo testo giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^38]: RS 616.1
-[^39]: Nuovo testo giusta il n. 5 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^40]: Introdotto dal n. 5 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^41]: RS 414.20
-[^42]: Nuova espr. giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^37]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
+[^38]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^39]: Introdotta dal n. I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
+[^40]: RS 616.1
+[^41]: Nuovo testo giusta l’all. n. 5 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^42]: Introdotto dall’all. n. 5 della LF del 15 giu. (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^43]: RS 414.20
-[^44]: RS 414.110
+[^44]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
 [^45]: RS 414.20
 [^46]: RS 414.110
-[^47]: Nuova espr. giusta il n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^48]: RS 172.010
-[^49]: [RU 1984 28, 1992 1027 art. 19, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 n. I 1, 2012 3655 n. I 13, 2013 2639]
-[^50]: RS 414.20
-[^51]: La mod. può essere consultata alla RU 2013 4425.
-[^52]: Introdotto dal n. 2 dell’all. alla L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^53]: RS 414.20
-[^54]: [RU 1984 28, 2008 433]
-[^55]: DCF del 29 nov. 2013.
-[^56]: RS 414.20; in vigore dal 1° gen. 2015 (RU 2014 4103).
+[^47]: RS 414.20
+[^48]: RS 414.110
+[^49]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^50]: RS 172.010
+[^51]: [RU 1984 28, 1992 1027 art. 19, 1993 901 all. 3 n. 3 2080 all. n. 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 all. n. 39, 2008 433, 2010 651, 2011 4497 n. I 1, 2012 3655 n. I 13, 2013 2639]
+[^52]: RS 414.20
+[^53]: La mod. può essere consultata alla RU 2013 4425.
+[^54]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^55]: RS 414.20
+[^56]: [RU 1984 28, 2008 433]
+[^57]: DCF del 29 nov. 2013.
+[^58]: RS 414.20; in vigore dal 1° gen. 2015 (RU 2014 4103).
