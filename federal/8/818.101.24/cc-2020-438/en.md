@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210412/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210412-en-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210415/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210415-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 12 April 2021)
+of 19 June 2020 (Status as of 15 April 2021)
 
 The Swiss Federal Council,
 
@@ -617,9 +617,11 @@ Annex 4
 
 43. Vaccines against bacterial pneumonia (Prevnar 13)
 
-44. COVID-19 immunotherapeutics
+44. Medical gases
 
-45. Medical gases
+- 45. Casirivimab/imdevimab
+
+46. Bamlanivimab/etesevimab
 
 ## 2. Medical devices within the meaning of the Medical Devices Ordinance of 17 October 2001[^73]
 
@@ -671,9 +673,8 @@ Annex 5
 
 # List of active substances for the treatment of COVID-19
 
-1. Remdesivir
-
-2. Tocilizumab
+- [tab] 1. Casirivimab/imdevimab
+- 2. Bamlanivimab/etesevimab
 
 Annex 5a
 
