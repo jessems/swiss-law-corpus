@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210412/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210412-de-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210415/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210415-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 12. April 2021)
+vom 19. Juni 2020 (Stand am 15. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -572,8 +572,9 @@ Anhang 4
 - 41. Covid-19-Impfstoffe
 - 42. Impfstoffe gegen Influenza
 - 43. Impfstoff gegen bakterielle Pneumonie (Prevenar 13)
-- 44. Covid-19-Immun-Therapeutika
-- 45. Medizinalgase
+- 44. Medizinalgase
+- 45. Casirivimab/Imdevimab
+- 46. Bamlanivimab/Etesevimab
 
 ## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^73]
 
@@ -611,8 +612,8 @@ Anhang 5
 
 # Liste der Wirkstoffe für die Behandlung von Covid-19
 
-- 1. Remdesivir
-- 2. Tocilizumab
+- 1. Casirivimab/Imdevimab
+- 2. Bamlanivimab/Etesevimab
 
 Anhang 5a
 
@@ -655,6 +656,7 @@ Anhang 5a
 - 3.2.2 Die Spezifität des Tests muss bei mindestens 97 Prozent liegen.
 - 3.3 Kreuzreaktivität: Untersuchung auch von Proben mit hoher Konzentration an verwandten Humanen Coronaviren, darunter mindestens das Humane Coronavirus 229E, das Humane Coronavirus OC43, das Humane Coronavirus NL63 oder das Humane Coronavirus HKU1.
 - 3.4 Interferenz: Untersuchung auch von Pathogen-positiven Proben, bei denen das Pathogen eine analoge Symptomatik hervorrufen kann (Influenza A, B; RSV) oder mit dem Testprinzip interferieren könnte (Protein-A-positive *Staphylococcus aureus* bei Nasenabstrichen als Probenmatrix).
+- [tab]
 
 Anhang 6
 
