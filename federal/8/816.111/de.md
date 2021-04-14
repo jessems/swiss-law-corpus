@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Verordnung des EDI vom 22. März 2017 über das elektronische Patientendossier (EPDV-EDI)"
 short: "EPDV-EDI"
 lang: "de"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20200415/de/xml/fedlex-data-admin-ch-eli-cc-2017-205-20200415-de-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20210415/de/xml/fedlex-data-admin-ch-eli-cc-2017-205-20210415-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über das elektronische Patientendossier
 
 (EPDV-EDI)
 
-vom 22. März 2017 (Stand am 15. April 2020)
+vom 22. März 2017 (Stand am 15. April 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -158,38 +158,38 @@ Anhang 5
 
 (Art. 5)
 
-# Integrationsprofile<sup>[^12]</sup>
+# Integrationsprofile[^12]
 
-## 1 IHE<sup>[^13]</sup> Integrationsprofile
+## 1 IHE[^13] Integrationsprofile
 
-| Integrationsprofil | Technisches Dokument | Transaktionen | Nationale Anpassungen |
+| Integrationsprofil | Technisches Dokument | Transaktionen | Nationale<br>Anpassungen |
 |---|---|---|---|
-| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Authenticate Node [ITI‑19] Record Audit Event [ITI‑20] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| CT | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Maintain Time [ITI-1] | Nein |
-| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.7, July 24, 2018 | Provider Information Query [ITI-58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| PDQv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Demographics Query HL7 V3 [ITI-47] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| PIXv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Identity Feed HL7 V3 [ITI-44] PIXV3 Query [ITI-45] | Ergänzung 1 <br>zu Anhang 5 <br>der EPDV-EDI, Ausgabe 3 |
-| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update, Revision 1.0, May 23, 2018 | Restricted Update Document Set [ITI‑92] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| SVS | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Retrieve Value Set [ITI‑48] | Nein |
-| XCA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Query [ITI-38] Cross Gateway Retrieve [ITI-39] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, July 27, 2018 | Cross Gateway Retrieve Image Document Set [RAD-75] | Nein |
-| XCPD | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Patient Discovery [ITI-55] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| XDM | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Distribute Document Set on Media [ITI-32] | Nein |
-| XDS | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Registry Stored Query [ITI-18] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-|  | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] |  |
-| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, July 27, 2018 | Provide & Register Imaging Document <br>Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.10, July 24, 2018 | Update Document Set [ITI-57] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
-| XUA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, Ausgabe 3 |
+| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a <br>(ITI TF-2a), <br>Revision 15.0,<br>July 24, 2018 | Authenticate Node <br>[ITI-19] Record Audit Event <br>[ITI-20] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| CT | IHE IT Infrastructure Technical Framework, Volume 2a <br>(ITI TF-2a), <br>Revision 15.0,<br>July 24, 2018 | Maintain Time [ITI-1] | Nein |
+| HPD | IHE IT Infrastructure Technical Framework, Supplement <br>Healthcare Provider Directory (HPD), <br>Revision 1.7,<br>July 24, 2018 | Provider Information <br>Query [ITI-58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| PDQv3 | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Patient Demographics Query HL7 V3 [ITI-47] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| PIXv3 | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Patient Identity Feed HL7 V3 [ITI-44] PIXV3 Query [ITI-45] PIXV3 Update Notification [ITI-46] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update, Revision 1.0,<br>May 23, 2018 | Restricted Update Document Set [ITI‑92] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| SVS | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Retrieve Value Set <br>[ITI-48] | Nein |
+| XCA | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Cross Gateway Query <br>[ITI-38] Cross Gateway Retrieve [ITI-39] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| XCA-I | IHE Radiology Technical Framework, <br>Volume 3 <br>(RAD-TF-3), <br>Revision 17.0,<br>July 27, 2018 | Cross Gateway Retrieve Image Document Set [RAD-75] | Nein |
+| XCPD | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Cross Gateway Patient Discovery [ITI-55] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| XDM | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Distribute Document Set on Media [ITI-32] | Nein |
+| XDS | IHE IT Infrastructure Technical Framework, Volume 2a <br>(ITI TF-2a), <br>Revision 15.0,<br>July 24, 2018 | Registry Stored Query <br>[ITI-18] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+|  | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] |  |
+| XDS-I.b | IHE Radiology Technical Framework, Volume 3 <br>(RAD-TF-3), <br>Revision 17.0,<br>July 27, 2018 | Provide & Register <br>Imaging Document <br>Set – MTOM/XOP <br>[RAD-68] Retrieve Imaging Document Set [RAD-69] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.10,<br>July 24, 2018 | Update Document Set <br>[ITI-57] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
+| XUA | IHE IT Infrastructure Technical Framework, Volume 2b <br>(ITI TF-2b), <br>Revision 15.0,<br>July 24, 2018 | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Ergänzung 1 zu Anhang 5 der EPDV-EDI, <br>Ausgabe 4 |
 
 ## 2 Nationale Integrationsprofile
 
 | Integrationsprofil | Technisches Dokument | Transaktionen |
 |---|---|---|
-| CH:ADR | Ergänzung 2.1 zu Anhang 5 EPDV-EDI, Integrationsprofil Authorization Decision Request (CH:ADR), Ausgabe 3 | Authorization Decision Request (CH:ADR) |
-| CH:ATC | Ergänzung 2.2 zu Anhang 5 EPDV-EDI, Integrationsprofil Audit Trail Consumption (CH:ATC), Ausgabe 3 | Retrieve ATNA Audit Event [ITI‑81] |
-|  | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), August 31, 2015 | Incorporate Authorization Token [ITI-72] |
-| CH:CPI | Ergänzung 2.3 zu Anhang 5 EPDV-EDI, Integrationsprofil Community Portal Index (CH:CPI), Ausgabe 3 | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
-| CH:PPQ | Ergänzung 2.1 zu Anhang 5 EPDV-EDI, Integrationsprofil Privacy Policy Query (CH:PPQ), Ausgabe 3 | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve (CH:PPQ-2) |
+| CH:ADR | Ergänzung 2.1 zu Anhang 5 EPDV-EDI, Integrationsprofil Authorization Decision Request (CH:ADR), Ausgabe 4 | Authorization Decision Request (CH:ADR) |
+| CH:ATC | Ergänzung 2.2 zu Anhang 5 EPDV-EDI, Integrationsprofil Audit Trail Consumption (CH:ATC), Ausgabe 3 | Retrieve ATNA Audit<br>Event [ITI-81] |
+|  | IHE IT Infrastructure Technical Framework, Supplement <br>Internet User Authorization (IUA), August 31, 2015 | Incorporate Authorization Token [ITI-72] |
+| CH:CPI | Ergänzung 2.3 zu Anhang 5 EPDV-EDI, Integrationsprofil Community Portal Index (CH:CPI), Ausgabe 4 | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
+| CH:PPQ | Ergänzung 2.1 zu Anhang 5 EPDV-EDI, Integrationsprofil Privacy Policy Query (CH:PPQ), Ausgabe 4 | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve <br>(CH:PPQ-2) |
 
 Anhang 6
 
@@ -302,7 +302,7 @@ Anhang 9
 [^9]: Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden.
 [^10]: Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
 [^11]: Dieser Text wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden.
-[^12]: Die aufgeführten Integrationsprofile können kostenlos eingesehen werden beim BAG, Schwarzenburgstrasse 157, 3003 Bern, www.ehealth.admin.ch oder bei IHE Suisse, Oberstrasse 222, 9014 St. Gallen, www.ihe-suisse.ch. Der Text der nationalen Anpassungen der Integrationsprofile und der nationalen Integrationsprofile wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
+[^12]: Die aufgeführten Integrationsprofile können kostenlos eingesehen werden beim BAG, Schwarzenburgstrasse 157, 3003 Bern, www.ehealth.admin.ch oder bei IHE Suisse, Oberstrasse 222, 9014 St. Gallen, www.ihe-suisse.ch. Der Text der nationalen Anpassungen der Integrationsprofile und der nationalen Integrationsprofile wird in der AS nicht publiziert. Er kann beim BAG, Schwarzenburgstrasse 157, 3003 Bern, bezogen oder im Internet unter www.ehealth.admin.ch abgerufen werden. Auf eine Übersetzung in die Amtssprachen wird verzichtet.
 [^13]: Integrating the Healthcare Enterprise
 [^14]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur, www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
 [^15]: Die aufgeführte Norm kann bei der Schweizerischen Normen-Vereinigung, Sulzerallee 70, 8400 Winterthur www.snv.ch gegen Verrechnung bezogen oder beim BAG, Schwarzenburgstrasse 157, 3003 Bern kostenlos eingesehen werden.
