@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordinanza del DFI del 22 marzo 2017 sulla cartella informatizzata del paziente (OCIP-DFI)"
 short: "OCIP-DFI"
 lang: "it"
-version: "2020-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20200415/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20200415-it-xml-1.xml"
+version: "2021-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20210415/it/xml/fedlex-data-admin-ch-eli-cc-2017-205-20210415-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sulla cartella informatizzata del paziente
 
 (OCIP-DFI)
 
-del 22 marzo 2017 (Stato 15 aprile 2020) (Stato 15 aprile 2020)
+del 22 marzo 2017 (Stato 15 aprile 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -136,7 +136,7 @@ Allegato 2
 
 (art. 2)
 
-# Condizioni tecniche e organizzative di certificazione <br>per le comunità e le comunità di riferimento[^9]
+# Condizioni tecniche e organizzative di certificazione per le comunità e le comunità di riferimento[^9]
 
 Allegato 3
 
@@ -160,32 +160,32 @@ Allegato 5
 
 | Profili d’integrazione | Documento tecnico | Transazioni | Adeguamenti nazionali |
 |---|---|---|---|
-| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Authenticate Node [ITI‑19] Record Audit Event [ITI‑20] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
+| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Authenticate Node [ITI‑19] Record Audit Event [ITI‑20] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
 | CT | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Maintain Time [ITI-1] | No |
-| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.7, July 24, 2018 | Provider Information Query [ITI-58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
-| PDQv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Demographics Query HL7 V3 [ITI-47] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
-| PIXv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Identity Feed HL7 V3 [ITI-44] PIXV3 Query [ITI-45] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
-| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update, Revision 1.0, May 23, 2018 | Restricted Update Document Set [ITI‑92] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
+| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.7, July 24, 2018 | Provider Information Query [ITI-58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
+| PDQv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Demographics Query HL7 V3 [ITI-47] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
+| PIXv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Patient Identity Feed HL7 V3 [ITI-44] PIXV3 Query [ITI-45] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
+| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update, Revision 1.0, <br>May 23, 2018 | Restricted Update Document Set [ITI‑92] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
 | SVS | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Retrieve Value Set [ITI‑48] | No |
-| XCA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Query [ITI-38] Cross Gateway Retrieve [ITI-39] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
+| XCA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Query [ITI-38] Cross Gateway Retrieve [ITI-39] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
 | XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, July 27, 2018 | Cross Gateway Retrieve Image Document Set [RAD-75] | No |
-| XCPD | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Patient Discovery [ITI-55] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
+| XCPD | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Cross Gateway Patient Discovery [ITI-55] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
 | XDM | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Distribute Document Set on Media [ITI-32] | No |
-| XDS | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Registry Stored Query [ITI-18] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
+| XDS | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Registry Stored Query [ITI-18] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
 |  | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] |  |
-| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, July 27, 2018 | Provide & Register Imaging Document <br>Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
-| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.10, July 24, 2018 | Update Document Set [ITI-57] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
-| XUA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Allegato 5 complemento 1 OCIP-DFI, edizione 3 |
+| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, July 27, 2018 | Provide & Register Imaging Document <br>Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
+| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.10, July 24, 2018 | Update Document Set [ITI-57] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
+| XUA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, July 24, 2018 | Authenticate User Get X-User Assertion Provide X-User <br>Assertion [ITI-40] | Allegato 5 complemento 1 OCIP-DFI, edizione 4 |
 
 ## 2 Profili d’integrazione nazionali
 
 | Profili d’integrazione | Documento tecnico | Transazioni |
 |---|---|---|
-| CH:ADR | Allegato 5 complemento 2.1 OCIP-DFI, profilo d’integrazione Authorization Decision Request (CH:ADR), edizione 3 | Authorization Decision Request (CH:ADR) |
+| CH:ADR | Allegato 5 complemento 2.1 OCIP-DFI, profilo d’integrazione Authorization Decision Request (CH:ADR), edizione 4 | Authorization Decision Request (CH:ADR) |
 | CH:ATC | Allegato 5 complemento 2.2 OCIP-DFI, profilo d’integrazione Audit Trail Consumption (CH:ATC), edizione 3 | Retrieve ATNA Audit Event [ITI‑81] |
 |  | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), August 31, 2015 | Incorporate Authorization Token [ITI-72] |
-| CH:CPI | Allegato 5 complemento 2.3 OCIP-DFI, profilo d’integrazione Community Portal Index (CH:CPI), edizione 3 | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
-| CH:PPQ | Allegato 5 complemento 2.1 OCIP-DFI, profilo d’integrazione Privacy Policy Query (CH:PPQ), edizione 3 | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve (CH:PPQ-2) |
+| CH:CPI | Allegato 5 complemento 2.3 OCIP-DFI, profilo d’integrazione Community Portal Index (CH:CPI), edizione 4 | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
+| CH:PPQ | Allegato 5 complemento 2.1 OCIP-DFI, profilo d’integrazione Privacy Policy Query (CH:PPQ), edizione 4 | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve (CH:PPQ-2) |
 
 Allegato 6
 
