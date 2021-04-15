@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "414.110"
 title: "Regolamento delle scuole medie superiori"
 lang: "it"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189660/it"
+version: "2021-04-16"
+source: "https://www.lexfind.ch/tolv/206164/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22386"
 format: "pdf"
 ---
@@ -1621,10 +1621,6 @@ F.
 G.
 H.
 
-75
-
-24
-
 IV
 4
 3
@@ -1667,18 +1663,20 @@ Il laboratorio di informatica e di geografia è integrato nella
 disciplina e si svolge di regola con metà classe; il totale delle
 ore di laboratorio per disciplina deve essere equivalente a 1
 ora settimanale per un anno scolastico.
-I laboratori nelle discipline fondamentali delle scienze
-sperimentali sono integrati nella disciplina e si svolgono, di
-regola, con metà classe; il totale delle ore di laboratorio per
-disciplina deve essere equivalente a 1 ora settimanale per un
-anno scolastico.
+Nella dotazione oraria della disciplina è compresa un’ora di
+laboratorio che si svolge, di regola, con metà classe. L’ora di
+laboratorio può essere svolta concentrata su un anno
+d’insegnamento o distribuita sul biennio.
 Scelta opzionale.
 Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
 
-Allegato modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
+75 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+2020, 88.
+
+24
 
 414.110
 Allegato B76
@@ -1841,20 +1839,19 @@ D. Il laboratorio di informatica e di geografia è integrato nella
 disciplina e si svolge di regola con metà classe; il totale delle
 ore di laboratorio per disciplina deve essere equivalente a 1
 ora settimanale per un anno scolastico.
-E. I laboratori nelle discipline fondamentali delle scienze
-sperimentali sono integrati nella disciplina e si svolgono, di
-regola, con metà classe; il totale delle ore di laboratorio per
-disciplina deve essere equivalente a 1 ora settimanale per un
-anno scolastico.
+E. Nella dotazione oraria della disciplina è compresa un’ora di
+laboratorio che si svolge, di regola, con metà classe. L’ora di
+laboratorio può essere svolta concentrata su un anno
+d’insegnamento o distribuita sul biennio.
 F. Scelta opzionale.
 G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 H. Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
 
-76
+76 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+2020, 88.
 
-Allegato modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 25
 
 414.110
@@ -2019,21 +2016,19 @@ D. Il laboratorio di informatica e di geografia è integrato nella
 disciplina e si svolge di regola con metà classe; il totale delle
 ore di laboratorio per disciplina deve essere equivalente a 1
 ora settimanale per un anno scolastico.
-E. I laboratori nelle discipline fondamentali delle scienze
-sperimentali sono integrati nella disciplina e si svolgono, di
-regola, con metà classe; il totale delle ore di laboratorio per
-disciplina deve essere equivalente a 1 ora settimanale per un
-anno scolastico.
+E. Nella dotazione oraria della disciplina è compresa un’ora di
+laboratorio che si svolge, di regola, con metà classe. L’ora di
+laboratorio può essere svolta concentrata su un anno
+d’insegnamento o distribuita sul biennio.
 F. Scelta opzionale.
 G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 H. Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
-77
+77 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+2020, 88.
 
 26
-
-Allegato modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 
 414.110
 Allegato D78
@@ -2196,20 +2191,19 @@ D. Il laboratorio di informatica e di geografia è integrato nella
 disciplina e si svolge di regola con metà classe; il totale delle
 ore di laboratorio per disciplina deve essere equivalente a 1
 ora settimanale per un anno scolastico.
-E. I laboratori nelle discipline fondamentali delle scienze
-sperimentali sono integrati nella disciplina e si svolgono, di
-regola, con metà classe; il totale delle ore di laboratorio per
-disciplina deve essere equivalente a 1 ora settimanale per un
-anno scolastico.
+E. Nella dotazione oraria della disciplina è compresa un’ora di
+laboratorio che si svolge, di regola, con metà classe. L’ora di
+laboratorio può essere svolta concentrata su un anno
+d’insegnamento o distribuita sul biennio.
 F. Scelta opzionale.
 G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 H. Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
 
-78
+78 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+2020, 88.
 
-Allegato modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 27
 
 414.110
@@ -2372,19 +2366,19 @@ D. Il laboratorio di informatica e di geografia è integrato nella
 disciplina e si svolge di regola con metà classe; il totale delle
 ore di laboratorio per disciplina deve essere equivalente a 1
 ora settimanale per un anno scolastico.
-E. I laboratori nelle discipline fondamentali delle scienze
-sperimentali sono integrati nella disciplina e si svolgono, di
-regola, con metà classe; il totale delle ore di laboratorio per
-disciplina deve essere equivalente a 1 ora settimanale per un
-anno scolastico.
+E. Nella dotazione oraria della disciplina è compresa un’ora di
+laboratorio che si svolge, di regola, con metà classe. L’ora di
+laboratorio può essere svolta concentrata su un anno
+d’insegnamento o distribuita sul biennio.
 F. Scelta opzionale.
 G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 H. Una parte della dotazione oraria può essere dedicata alle
 attività di laboratorio.
 I. Obbligatorio un corso di musica strumentale.
-Allegato modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU
-2018, 243.
+
+Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedenti modifiche: BU
+2018, 243; BU 2020, 88.
 
 79
 
@@ -2439,11 +2433,10 @@ Quarta lingua: latino
 –
 –
 C
-C
 Matematica
-5
-5
 4
+5
+5
 4
 E
 E
@@ -2543,24 +2536,23 @@ semestre di IV classe.
 B. Il laboratorio di francese, 1 ora in I classe, e di tedesco, 1 ora
 in II classe, sono integrati nella disciplina e si svolgono di
 regola con metà classe.
-C. Il laboratorio di italiano e matematica, 1 ora in I e II classe, è
-integrato nella disciplina e si svolge di regola con metà
-classe.
+C. Il laboratorio di italiano, 1 ora in I e II classe e il laboratorio di
+matematica, 1 ora in I classe, è integrato nella disciplina e si
+svolge di regola con metà classe.
 D. Il laboratorio di informatica e di geografia è integrato nella
 disciplina e si svolge di regola con metà classe; il totale delle
 ore di laboratorio per disciplina deve essere equivalente a 1
 ora settimanale per un anno scolastico.
-E. I laboratori nelle discipline fondamentali delle scienze
-sperimentali sono integrati nella disciplina e si svolgono, di
-regola, con metà classe; il totale delle ore di laboratorio per
-disciplina deve essere equivalente a 1 ora settimanale per un
-anno scolastico.
+E. Nella dotazione oraria della disciplina è compresa un’ora di
+laboratorio che si svolge, di regola, con metà classe. L’ora di
+laboratorio può essere svolta concentrata su un anno
+d’insegnamento o distribuita sul biennio.
 F. Scelta opzionale.
 G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 
-Allegato modificato dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88; precedente modifica: BU
-2018, 243.
+Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedenti modifiche: BU
+2018, 243; BU 2020, 88.
 
 80
 
@@ -2615,11 +2607,10 @@ Quarta lingua: latino
 –
 –
 C
-C
 Matematica
-5
-5
 4
+5
+5
 4
 E
 E
@@ -2719,27 +2710,25 @@ semestre di IV classe.
 B. Il laboratorio di francese, 1 ora in I classe, e di tedesco, 1 ora
 in II classe, sono integrati nella disciplina e si svolgono di
 regola con metà classe.
-C. Il laboratorio di italiano e matematica, 1 ora in I e II classe, è
-integrato nella disciplina e si svolge di regola con metà
-classe.
+C. Il laboratorio di italiano, 1 ora in I e II classe e il laboratorio di
+matematica, 1 ora in I classe, è integrato nella disciplina e si
+svolge di regola con metà classe.
 D. Il laboratorio di informatica e di geografia è integrato nella
 disciplina e si svolge di regola con metà classe; il totale delle
 ore di laboratorio per disciplina deve essere equivalente a 1
 ora settimanale per un anno scolastico.
-E. I laboratori nelle discipline fondamentali delle scienze
-sperimentali sono integrati nella disciplina e si svolgono, di
-regola, con metà classe; il totale delle ore di laboratorio per
-disciplina deve essere equivalente a 1 ora settimanale per un
-anno scolastico.
+E. Nella dotazione oraria della disciplina è compresa un’ora di
+laboratorio che si svolge, di regola, con metà classe. L’ora di
+laboratorio può essere svolta concentrata su un anno
+d’insegnamento o distribuita sul biennio.
 F. Scelta opzionale.
 G. Disciplina di riferimento per la nota di educazione civica, alla
 cittadinanza e alla democrazia.
 
-81
+81 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+2020, 88.
 
 30
-
-Allegato introdotto dal R 18.3.2020; in vigore dal 1.8.2020 - BU 2020, 88.
 
 414.110
 Allegato H82
@@ -2864,8 +2853,20 @@ B. Fa parte dell’area ICA.
 C. Fanno parte dell’area economia e società.
 D. Comprende un corso di 4 ore tenuto a classe intera e un
 corso tematico di due ore per ciascun semestre.
+E. Le esercitazioni pratiche di laboratorio di scienze naturali
+sono integrate nella disciplina e si svolgono di regola con
+metà classe; il totale delle ore deve essere equivalente a 1
+ora settimanale per un anno scolastico.
+F. Riunisce le discipline diritto, economia aziendale, economia
+politica, geografia e storia. Il lavoro autonomo e l’unità di
+formazione vengono svolte nell’ambito del progetto
+interdisciplinare.
+G. Comprende le parti pratiche integrate (PPI).
+H. L’insegnamento dell’opzione comunicazione, dell’opzione
+matematica applicata all’economia e dell’opzione scienze
+umane può essere organizzato per blocchi tematici.
 
-82
+82 Allegato modificato dal R 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 131; precedente modifica: BU
+2018, 243.
 
-Allegato introdotto dal R 30.5.2018; in vigore dal 1.8.2018 - BU 2018, 243.
 31
