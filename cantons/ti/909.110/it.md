@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "909.110"
 title: "Decreto esecutivo concernente l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore"
 lang: "it"
-version: "2021-03-12"
-source: "https://www.lexfind.ch/tolv/200580/it"
+version: "2021-04-16"
+source: "https://www.lexfind.ch/tolv/206165/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33311"
 format: "pdf"
 ---
@@ -116,37 +116,47 @@ Le informazioni sulla procedura relativa ai casi di rigore sono pubblicate nel s
 del Cantone.
 Procedura agevolata
 Art. 9
-Le imprese che sono state chiuse per ordine dell’autorità federale o cantonale per
-almeno 40 giorni a partire dal 1° novembre 2020 e che dispongono di un rendiconto dell’imposta sul
-valore aggiunto relativo all’anno 2018 e/o 2019, beneficiano di una procedura agevolata, che
-prevede:
+Le imprese con una cifra d’affari inferiore a 5 milioni di franchi che sono state chiuse per
+ordine dell’autorità federale o cantonale per almeno 40 giorni a partire dal 1° novembre 2020 e che
+dispongono di un rendiconto dell’imposta sul valore aggiunto relativo all’anno 2018 e/o 2019,
+beneficiano di una procedura agevolata, che prevede:4
 a) l’attestazione del rispetto dei requisiti di legge mediante la compilazione di un modulo
 elettronico di autocertificazione;
 b) l’inoltro, in caso di esito positivo del processo di autocertificazione, della richiesta di contributo
 o di fideiussione tramite il sito internet dedicato.
 Procedura ordinaria
 Art. 10
-Le altre imprese di cui all’art. 4, devono:
+Le imprese con una cifra d’affari inferiore a 5 milioni di franchi di cui all’art. 4, devono:5
 a) attestare il rispetto dei requisiti di legge mediante la compilazione di un modulo elettronico di
 autocertificazione;
 b) rivolgersi, in caso di esito positivo del processo di autocertificazione, a un’impresa di revisione
 con abilitazione dell’ASR che effettuerà le verifiche secondo le direttive emanate dalla Divisione
 dell’economia;
 c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato.
-Entrata in vigore
+Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
+Cpv. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
+4 Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
+5 Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
 2
 3
 
-Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
-Cpv. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
 2
 
 909.110
+Procedura per imprese con cifra d’affari superiore a 5 milioni di franchi
+Art. 10a6 Le imprese con una cifra d’affari superiore a 5 milioni di franchi devono:
+a) attestare il rispetto dei requisiti di legge mediante la compilazione di un modulo di
+autocertificazione;
+b) rivolgersi, in caso di esito positivo del processo di autocertificazione, a un’impresa di revisione
+con abilitazione dell’ASR, che effettuerà le verifiche previste dall’ordinanza federale secondo
+le direttive emanate dalla Divisione dell’economia;
+c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato.
+Entrata in vigore
 Art. 11
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
-vigore immediatamente.4
+vigore immediatamente.7
 Pubblicato nel BU 2021, 49.
-Allegato5
+Allegato8
 (art. 6)
 Percentuale della cifra d’affari considerata per il sostegno e importo massimo
 Contributi a fondo perso
@@ -163,9 +173,13 @@ Trasporti terrestri non regolari
 Servizi di alloggio (turismo degli affari e
 strutture senza ristorazione)
 Lavanderie
-
-4
-5
+Fornitori I
+(servizi di catering, fornitura e noleggio
+di infrastrutture / materiale / macchinari,
+produzione di bevande, altre attività
+professionali)
+Fornitori II
+(commercio interaziendale)
 
 Fideiussione
 
@@ -241,6 +255,27 @@ in franchi
 
 650’000
 
+10
+
+450’000
+
+15
+
+650’000
+
+6
+
+320’000
+
+11
+
+520’000
+
+Art. introdotto dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
 Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
-Allegato modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
+8 Allegato modificato dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123; precedente modifica: BU
+2021, 87.
+6
+7
+
 3
