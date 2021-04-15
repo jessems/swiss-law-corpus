@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210408/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210408-de-xml-1.xml"
+version: "2021-04-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210416/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210416-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 8. April 2021)
+vom 27. Januar 2021 (Stand am 16. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -265,6 +265,8 @@ Estland
 Griechenland
 
 Jordanien
+
+Kanada
 
 Kosovo
 
