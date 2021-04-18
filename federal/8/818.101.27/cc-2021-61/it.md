@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210416/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210416-it-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210419/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210419-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 16 aprile 2021)
+del 27 gennaio 2021 (Stato 19 aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -236,11 +236,13 @@ Allegato 1
 
 (art. 2 cpv. 2)
 
-# Elenchi degli Stati e delle regioni con rischio elevato di contagio<sup>[^13]</sup>
+# Elenchi degli Stati e delle regioni con rischio elevato di contagio[^13]
 
 ## 1. Stati e regioni
 
 Andorra
+
+Armenia
 
 Bahrein
 
@@ -258,6 +260,8 @@ Cile
 
 Cipro
 
+Croazia
+
 Estonia
 
 Giordania
@@ -271,6 +275,8 @@ Kuwait
 Lettonia
 
 Libano
+
+Lituania
 
 Lussemburgo
 
@@ -316,24 +322,27 @@ Tanzania
 
 Territorio palestinese (occupato)
 
+Turchia
+
 Ucraina
 
 Ungheria
 
 Uruguay
 
-## 2. Regioni degli Stati limitrofi
+### 2. Regioni degli Stati limitrofi
 
 Regioni in Germania:
 
+- – Land Sassonia
 - – Land Turingia
-
-Regioni in Francia:
-
+- [tab] Regioni in Francia:
 - – Regione Alta Francia
+- – Regione Bretagna
 - – Regione Centro-Valle della Loira
 - – Regione Isola di Francia
 - – Regione Normandia
+- – Regione Nuova Aquitania
 - – Regione Occitania
 - – Regione Paesi della Loira
 - – Regione Provenza-Alpi-Costa Azzurra
@@ -346,6 +355,7 @@ Regioni in Italia:
 - – Regione Lazio
 - – Regione Liguria
 - – Regione Marche
+- – Regione Puglia
 - – Regione Toscana
 - – Regione Veneto
 

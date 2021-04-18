@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210416/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210416-fr-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210419/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210419-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 16 avril 2021)
+du 27 janvier 2021 (Etat le 19 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -248,6 +248,8 @@ Afrique du Sud
 
 Andorre
 
+Arménie
+
 Bahreïn
 
 Belgique
@@ -264,6 +266,8 @@ Chili
 
 Chypre
 
+Croatie
+
 Estonie
 
 Grèce
@@ -279,6 +283,8 @@ Koweït
 Lettonie
 
 Liban
+
+Lituanie
 
 Luxembourg
 
@@ -322,6 +328,8 @@ Tchéquie
 
 Territoire palestinien (occupé)
 
+Turquie
+
 Ukraine
 
 Uruguay
@@ -330,14 +338,17 @@ Uruguay
 
 Zones en Allemagne:
 
+- – Land Sachsen
 - – Land Thüringen
 
 Zones en France:
 
+- – Région Bretagne
 - – Région Centre-Val de Loire
 - – Région Hauts-de-France
 - – Région Île-de-France
 - – Région Normandie
+- – Région Nouvelle-Aquitaine
 - – Région Occitanie
 - – Région Pays de la Loire
 - – Région Provence-Alpes-Côte d’Azur
@@ -350,6 +361,7 @@ Zones en Italie:
 - – Regione Lazio
 - – Regione Liguria
 - – Regione Marche
+- – Regione Puglia
 - – Regione Toscana
 - – Regione Veneto
 

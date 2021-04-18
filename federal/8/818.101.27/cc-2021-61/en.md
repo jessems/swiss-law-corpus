@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210416/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210416-en-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210419/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210419-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 16 April 2021)
+of 27 January 2021 (Status as of 19 April 2021)
 
 The Swiss Federal Council,
 
@@ -248,6 +248,8 @@ Annex 1
 
 Andorra
 
+Armenia
+
 Bahrain
 
 Belgium
@@ -262,9 +264,11 @@ Canada
 
 Chile
 
-Czech Republic
+Croatia
 
 Cyprus
+
+Czech Republic
 
 Estonia
 
@@ -281,6 +285,8 @@ Kuwait
 Latvia
 
 Lebanon
+
+Lithuania
 
 Luxembourg
 
@@ -324,6 +330,8 @@ Sweden
 
 Tanzania
 
+Turkey
+
 Ukraine
 
 Uruguay
@@ -332,20 +340,24 @@ Uruguay
 
 Regions in Germany:
 
+- – State of Saxony
 - – State of Thüringen
 
 Regions in France:
 
+- – Brittany Region
 - – Centre-Val de Loire Region
 - – Hauts-de-France Region
 - – Île de France Region
 - – Normandy Region
+- – Nouvelle-Aquitaine Region
 - – Occitanie Region
 - – Pays de la Loire Region
 - – Provence-Alpes-Côte d’Azur Region
 
 Regions in Italy:
 
+- – Apulia Region
 - – Emilia Romagna Region
 - – Friuli Venezia Giulia Region
 - – Campania Region
