@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.22"
 title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
 lang: "fr"
-version: "2021-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.22/versions/6814/show_as_json"
+version: "2021-04-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.22/versions/6819/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance déclarant la situation extraordinaire à l'échelon cantonal
 
-du 28.10.2020 (version entrée en vigueur le 01.04.2021)
+du 28.10.2020 (version entrée en vigueur le 19.04.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -72,7 +72,7 @@ Arrête:
 
 ###### Art. 5
 
-<sup>1</sup> Sous réserve de l'article 117 Cst., la présente ordonnance reste en vigueur jusqu'au 30 avril 2021, à minuit.
+<sup>1</sup> Sous réserve de l'article 117 Cst., la présente ordonnance reste en vigueur jusqu'au 31 mai 2021, à minuit.
 
 <sup>2</sup> Si la situation sanitaire l'exige, sa durée de validité peut être prolongée.
 
@@ -87,6 +87,7 @@ Arrête:
 | 19.01.2021 | Art. 5 al. 1 | modifié | 19.01.2021 | 2021_006 |
 | 02.03.2021 | Art. 5 al. 1 | modifié | 01.03.2021 | 2021_028 |
 | 22.03.2021 | Art. 5 al. 1 | modifié | 01.04.2021 | 2021_039 |
+| 15.04.2021 | Art. 5 al. 1 | modifié | 19.04.2021 | 2021_046 |
 
 # Tableau des modifications – Par article
 
@@ -97,3 +98,4 @@ Arrête:
 | Art. 5 al. 1 | modifié | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 5 al. 1 | modifié | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 5 al. 1 | modifié | 22.03.2021 | 01.04.2021 | 2021_039 |
+| Art. 5 al. 1 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
