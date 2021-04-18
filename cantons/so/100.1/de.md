@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "100.1"
 title: "Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-18"
-source: "https://www.lexfind.ch/tolv/200057/de"
+version: "2021-04-19"
+source: "https://www.lexfind.ch/tolv/206174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33010"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Massnahmen des
 Kantons Solothurn zur Bekämpfung der
 Covid-19-Epidemie (V Covid-19)
-Vom 21. Oktober 2020 (Stand 18. Januar 2021)
+Vom 21. Oktober 2020 (Stand 19. April 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn
@@ -39,71 +39,11 @@ nicht im gleichen Haushalt leben.
 
 …
 
-§ 2*
-
-…
-
-§ 2bis*
-
-Schliessung von Einrichtungen und Betrieben in den Bereichen
-Unterhaltung und Freizeit*
+§ 1quater* Erhebung von Kontaktdaten
 1
-Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das
-Publikum geschlossen:
-a)*
-…
-b)* Shishabars;
-bbis)* …
-bter)* …
-bquater)*
-…
-c)
-Erotik- und Sexbetriebe.
-1)
-
-BGS 111.1.
-
-GS 2020, 60
-
-1
-
-100.1
-§ 2ter*
-
-…
-
-§ 3*
-
-…*
-
-§ 4
-Veranstaltungen*
-1
-Personen, welche im Rahmen ihrer beruflichen Tätigkeit mitwirken, und
-Personen, die bei der Durchführung der Veranstaltung mithelfen, werden
-nicht mitgezählt.*
-a)*
-…
-b)*
-…
-bbis)* …
-bter)* …
-c)*
-…
-1bis
-…*
-2
-…*
-3
-…*
-3bis
-…*
-4
-…*
-4bis
-Die Organisatorinnen und Organisatoren von Veranstaltungen haben
-pro Teilnehmergruppe von mindestens einer Person sowie von Einzelpersonen folgende, durch geeignete Vorkehrungen auf deren Korrektheit hin
-zu überprüfende Kontaktdaten zu erheben:*
+Betreiber und Betreiberinnen von Restaurations-, Bar- und Clubbetrieben
+sowie Organisatoren und Organisatorinnen von Veranstaltungen haben,
+abgesehen von Kindern, die mit ihren Eltern anwesend sind, von allen Gästen und Teilnehmenden folgende, durch geeignete Vorkehrungen auf deren Korrektheit hin zu überprüfende Kontaktdaten zu erheben:
 a)
 Name, Vorname und vollständige Adresse;
 b)
@@ -113,35 +53,73 @@ Mobiltelefonnummer;
 d)
 E-Mail-Adresse;
 e)
-bei Veranstaltungen mit Sitzplätzen die Tisch- oder Sitzplatznummer.
-4ter
-Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen
-sortierten, elektronischen Teilnehmerliste zu erheben und aufzubewahren.
-Letztere ist dem Gesundheitsamt auf Anfrage hin innerhalb von höchstens
-zwei Stunden zu übermitteln. Das Gesundheitsamt kann Vorgaben in Bezug auf die Erhebung, Aufbewahrung und Übermittlung der elektronischen Teilnehmerliste machen und die technischen Voraussetzungen dafür
-schaffen, damit es auf die Kontaktdaten im Rahmen eines elektronischen
-Abrufverfahrens zugreifen kann.*
-4quater
-Die Absätze 4bis und 4ter sind sinngemäss auf Personen, welche im Rahmen der beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen, anwendbar.*
-4quinquies
-Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 der Verordnung über Massnahmen
-in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19Verordnung besondere Lage) vom 19. Juni 2020 1).*
-§ 4bis*
+bei Restaurations-, Bar- und Clubbetrieben sowie bei Veranstaltungen mit Sitzplätzen die entsprechende Tisch- oder Sitzplatznummer.
 
 1)
 
+BGS 111.1.
+
+GS 2020, 60
+
+1
+
+100.1
+Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen sortierten, elektronischen Gäste- oder Teilnehmerliste zu erheben und aufzubewahren. Letztere ist dem Gesundheitsamt auf Anfrage hin innerhalb von
+höchstens zwei Stunden zu übermitteln.
+3
+Die Absätze 1 und 2 sind sinngemäss anwendbar auf:
+a)
+Personen, die im Restaurations-, Bar- oder Clubbetrieb arbeiten;
+b)
+Personen, die im Rahmen ihrer beruflichen Tätigkeit an einer Veranstaltung mitwirken, und Personen, die bei einer Veranstaltung mithelfen.
+4
+Das Gesundheitsamt kann den Betreibern und Betreiberinnen von Restaurations-, Bar- und Clubbetrieben, den Organisatoren und Organisatorinnen
+von Veranstaltungen, den Betreibern und Betreiberinnen von Eventplattformen sowie den Anbietern und Anbieterinnen von technischen Lösungen zur Erhebung von Kontaktdaten Vorgaben in Bezug auf die Erhebung,
+Aufbewahrung und Übermittlung der elektronischen Gäste- oder Teilnehmerliste machen und die technischen Voraussetzungen dafür schaffen, damit es auf die Kontaktdaten im Rahmen eines elektronischen Abrufverfahrens zugreifen kann.
+5
+Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 der Verordnung über Massnahmen in der
+besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom 19. Juni 20201).
 2
+
+§ 2*
 
 …
 
-SR 818.101.26.
+§ 2bis*
 
-100.1
+…*
+
+§ 2ter*
+
+…
+
+§ 3*
+
+…*
+
+§ 4*
+
+…*
+
+§ 4bis*
+
+…
+
 § 5
 Strafbestimmung
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung werden gemäss Artikel 83 Absatz 1 Buchstabe j und Absatz 2 des Bundesgesetzes
 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 20122) mit Busse bestraft.
+
+1)
+2)
+
+2
+
+SR 818.101.26.
+SR 818.101.
+
+100.1
 RRB Nr. 2020/1474 vom 21. Oktober 2020.
 Inkrafttreten am 22. Oktober 2020.
 Die Notverordnung gilt längstens bis zum 31. Januar 2021.
@@ -149,13 +127,11 @@ Mit RRB Nr. 2021/34 wurde die Geltungsdauer der Verordnung bis zum
 28. Februar 2021 verlängert.
 Mit RRB Nr. 2021/234 wurde die Geltungsdauer der Verordnung bis zum
 30. April 2021 verlängert.
+Mit RRB Nr. 2021/513 wurde die Geltungsdauer der Verordnung bis zum
+31. Juli 2021 verlängert.
 Publiziert im Amtsblatt vom 23. Oktober 2020.
 Vom Kantonsrat genehmigt am 11. November 2020 (KRB Nr. RG 0192/2020,
 RG 0193/2020, RG 0196/2020).
-
-2)
-
-SR 818.101.
 
 3
 
@@ -544,6 +520,9 @@ bquater)
 14.01.2021
 14.01.2021
 14.01.2021
+16.04.2021
+16.04.2021
+16.04.2021
 
 23.12.2020
 18.01.2021
@@ -551,6 +530,9 @@ bquater)
 18.01.2021
 18.01.2021
 18.01.2021
+19.04.2021
+19.04.2021
+19.04.2021
 
 Änderung
 geändert
@@ -635,6 +617,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
 
 GS 2020, 93
 GS 2021, 1
@@ -642,6 +627,9 @@ GS 2021, 1
 GS 2021, 1
 GS 2021, 1
 GS 2021, 1
+GS 2021, 13
+GS 2021, 13
+GS 2021, 13
 
 quies
 
@@ -656,6 +644,9 @@ quies
 § 4 Abs. 1bis
 § 4 Abs. 3bis
 § 4bis
+§ 1quater
+§ 2bis
+§4
 
 5
 
@@ -665,6 +656,7 @@ Element
 § 1bis
 § 1ter
 § 1ter
+§ 1quater
 §2
 § 2 Abs. 1
 § 2 Abs. 1, a)
@@ -680,6 +672,7 @@ Beschluss
 26.10.2020
 26.10.2020
 14.01.2021
+16.04.2021
 08.12.2020
 30.10.2020
 30.10.2020
@@ -695,6 +688,7 @@ Inkrafttreten
 27.10.2020
 27.10.2020
 18.01.2021
+19.04.2021
 11.12.2020
 30.10.2020
 30.10.2020
@@ -710,6 +704,7 @@ GS Fundstelle
 GS 2020, 61
 GS 2020, 61
 GS 2021, 1
+GS 2021, 13
 GS 2020, 80
 GS 2020, 68
 GS 2020, 68
@@ -721,6 +716,7 @@ GS 2020, 68
 GS 2020, 68
 GS 2020, 93
 
+19.04.2021
 11.12.2020
 11.12.2020
 23.12.2020
@@ -730,6 +726,7 @@ GS 2020, 93
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -742,10 +739,12 @@ eingefügt
 Sachüberschrift
 geändert
 aufgehoben
+aufgehoben
 geändert
 geändert
 eingefügt
 
+§ 2bis
 § 2bis Abs. 1, a)
 § 2bis Abs. 1, b)
 § 2bis Abs. 1, b)
@@ -765,6 +764,7 @@ bquater)
 § 2ter
 §3
 
+16.04.2021
 08.12.2020
 08.12.2020
 22.12.2020
@@ -839,8 +839,6 @@ GS 2020, 68
 § 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 3, a)
-§ 3 Abs. 3, b)
-§ 3 Abs. 3, c)
 
 22.12.2020
 26.10.2020
@@ -852,8 +850,6 @@ GS 2020, 68
 30.10.2020
 08.12.2020
 30.10.2020
-08.12.2020
-08.12.2020
 08.12.2020
 08.12.2020
 
@@ -869,8 +865,6 @@ GS 2020, 68
 30.10.2020
 11.12.2020
 11.12.2020
-11.12.2020
-11.12.2020
 
 eingefügt
 aufgehoben
@@ -889,12 +883,11 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 6
 
+GS 2021, 13
 GS 2020, 80
 GS 2020, 80
 GS 2020, 93
@@ -911,13 +904,13 @@ GS 2020, 80
 GS 2020, 68
 GS 2020, 80
 GS 2020, 68
-GS 2020, 80
-GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 
 100.1
 Element
+§ 3 Abs. 3, b)
+§ 3 Abs. 3, c)
 § 3 Abs. 3, d)
 § 3 Abs. 3, e)
 § 3 Abs. 3bis
@@ -932,8 +925,12 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
+08.12.2020
+08.12.2020
 
 Inkrafttreten
+11.12.2020
+11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -948,8 +945,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2020, 80
+GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
@@ -973,6 +974,7 @@ GS 2020, 68
 GS 2020, 80
 GS 2020, 61
 
+§4
 § 4 Abs. 1
 § 4 Abs. 1
 § 4 Abs. 1
@@ -1005,6 +1007,7 @@ GS 2020, 61
 § 4 Abs. 4quater
 § 4 Abs. 4quin-
 
+16.04.2021
 26.10.2020
 08.12.2020
 22.12.2020
@@ -1037,6 +1040,7 @@ GS 2020, 61
 22.12.2020
 22.12.2020
 
+19.04.2021
 27.10.2020
 11.12.2020
 23.12.2020
@@ -1073,6 +1077,7 @@ geändert
 geändert
 Sachüberschrift
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1119,6 +1124,7 @@ GS 2021, 1
 
 quies
 
+GS 2021, 13
 GS 2020, 61
 GS 2020, 80
 GS 2020, 93
