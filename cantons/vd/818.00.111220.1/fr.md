@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.111220.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2021-03-23"
-source: "https://www.lexfind.ch/tolv/206269/fr"
+version: "2021-04-19"
+source: "https://www.lexfind.ch/tolv/206270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33088"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 23.03.2021 (Actuelle)
-Document généré le : 22.04.2021
+Entrée en vigueur dès le 19.04.2021 (Actuelle)
+Document généré le : 25.04.2021
 
 ARRÊTÉ
 818.00.111220.1
@@ -70,6 +70,24 @@ santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'aut
 dispenses.
 [C] Loi du 23.11.2004 sur la protection de la population (BLV 510.11)
 
+Art. 2a
+
+Exemption du port du masque dans les institutions médico-sociales 5
+
+1 Les institutions médico-sociales qui envisagent une exemption à l'obligation de porter le masque au
+
+sens de l'article 3b, alinéa 3 de l'ordonnance COVID-19 situation particulière doivent consulter
+préalablement l'office du Médecin cantonal.
+
+Art. 2b
+
+Quarantaine-contact 5
+
+1 L'office du Médecin cantonal est compétent pour autoriser des dérogations à la quarantaine-contact
+
+et pour prévoir une quarantaine-contact conformément à l'article 3d, alinéa 4 de l'ordonnance COVID-19
+situation particulière.
+
 Art. 3
 
 Établissements de restauration 1, 2
@@ -117,7 +135,17 @@ i.
 
 -
 
+5
+1
+2
+
 ...
+
+Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+2
 
 -
 
@@ -127,30 +155,25 @@ i.
 
 Art. 3a
 
-Restaurants pour collaborateurs travaillant à l'extérieur 3
+Restaurants pour collaborateurs travaillant à l'extérieur 3, 5
 
-1 Les restaurants peuvent fonctionner comme restaurants d'entreprise au sens de l'article 5a , alinéa 2,
+1 ...
+2 ...
+3 L'annonce prévue par l'article 5, alinéa 2, lettre d, chiffre 1 de l'ordonnance COVID-19 situation
 
-lettre b, de l'ordonnance COVID -19 situation particulière[B] pour les employés travaillant à l'extérieur.
-2 Le Département de l'économie, de l'innovation et du sport
+particulière doit être faite à l'EMCC.
 
-d'application de l'alinéa 1er.
+Art. 3b
 
-1
-2
-3
+Terrasses d'établissements de restauration 5
 
-fixe les conditions et les modalités
+1 En dérogation à l'article 51 du règlement d'application de la loi du 16 mai 2006 sur l'énergie, les
 
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+chauffages électriques en plein air sont admis à titre exceptionnel dans les espaces extérieurs au sens
+de l'article 5a, alinéa 2, lettre b de l'ordonnance COVID-19 Situation particulière.
+2 Leur installation n'est pas soumise à autorisation communale mais à une annonce auprès de la
 
-2
-
-[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
-
-situation particulière (RS 818.101.26)
+municipalité au moyen d'un formulaire mis à disposition par le service en charge de l'énergie.
 
 Art. 4
 
@@ -193,16 +216,21 @@ h.
 2 ...
 3 ...
 
+3
+5
+2
+
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+3
+
 Art. 5
 
-Marchés 2, 3
+Marchés 2, 3, 5
 
-1 Les marchés en milieu ouvert qui demeurent possibles selon l'ordonnance COVID-19 Situation
-
-particulière[B] peuvent être organisés aux conditions suivantes.
-
-2
-3
+1 Les marchés en milieu ouvert et fermé peuvent être organisés aux conditions suivantes.
 
 a.
 
@@ -238,11 +266,6 @@ h.
 les normes sanitaires applicables, et notamment l'obligation du port du masque dans tout le secteur,
 doivent être dûment signalées.
 
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-
-3
-
 2 Afin de pouvoir exploiter un marché, l'organisateur du marché doit fournir, au minimum, les éléments
 
 suivants à l'autorité communale compétente :
@@ -270,10 +293,6 @@ toute personne, y compris les passants, et les horaires auxquels cette obligatio
 
 5 Les communes sont responsables du contrôle et du respect de l'application du présent article.
 
-[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
-
-situation particulière (RS 818.101.26)
-
 Art. 6
 
 Domaines skiables 1, 3
@@ -285,36 +304,32 @@ préalablement le Médecin cantonal.
 1bis ...
 2 ...
 
+2
+3
+5
+1
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+4
+
 [B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
 situation particulière (RS 818.101.26)
 
 Art. 7
 
-Manifestations 2, 3
+Manifestations 2, 3, 5
 
-1 Les manifestations politiques ou de la société civile au sens de l'article 6c, alinéa 2 de l'ordonnance
+1 L'EMCC, en collaboration avec l'office du Médecin cantonal, peut ordonner que des manifestations
 
-COVID-19 Situation particulière[B] sont autorisées jusqu'à 15 personnes.
+comportant des risques de transmission particuliers se dotent de plans de protection prévoyant des
+mesures de précaution renforcées.
 2 ...
-
-3 Les manifestations visant à la libre formation de l'opinion politique organisées à l'extérieur (stands
-
-d'information et de campagne) sont limitées à 20 personnes.
-
-[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
-
-situation particulière (RS 818.101.26)
-
-1
-3
-2
-
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-
-4
+3 ...
 
 Art. 8
 
@@ -340,12 +355,10 @@ c.
 
 Art. 9
 
-Activités et établissements culturels 1, 2, 3
+... 1, 2, 3, 5
 
-1 Les institutions culturelles fermées au public en vertu de l'ordonnance COVID-19 Situation
+1 ...
 
-particulière[B] demeurent accessibles aux classes d'école visées par l'article 6d, alinéa 1, lettre a de
-ladite ordonnance.
 a.
 
 ...
@@ -358,20 +371,26 @@ c.
 
 ...
 
-2 Les cinémas et théâtres sont accessibles pour des représentations données aux classes d'école
-
-visées par l'article 6d, alinéa 1 lettre a dans le cadre de leurs cours.
+2 ...
 3 ...
-
-[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
-
-situation particulière (RS 818.101.26)
 
 Art. 10
 
 Rassemblements dans l'espace public 2
 
 1 ...
+
+2
+3
+5
+1
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+5
 
 Art. 11
 
@@ -384,15 +403,6 @@ que les horaires auxquels cette obligation s'applique.
 2 L'entrée de ces zones, ainsi que l'obligation du port du masque qui y est imposée, doivent être dûment
 
 signalées.
-1
-2
-3
-
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-
-5
 
 [B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
@@ -400,14 +410,14 @@ situation particulière (RS 818.101.26)
 
 Art. 12
 
-Mesures dans le cadre professionnel 2, 3
+Mesures dans le cadre professionnel 2, 3, 5
 
 1 ...
 2 Les réunions professionnelles doivent dans toute la mesure du possible avoir lieu par
 
 visioconférence.
 
-3 Elles sont autorisées en présentiel jusqu'à 20 personnes moyennant :
+3 Elles sont autorisées en présentiel jusqu'à 50 personnes moyennant :
 
 a.
 
@@ -423,8 +433,7 @@ l'aération régulière des locaux.
 
 4 Sont considérées comme réunions professionnelles celles qui s'inscrivent dans le cadre ordinaire du
 
-travail et qui sont nécessaires à l'accomplissement des missions de l'entité considérée. En sont
-notamment exclus les séminaires et formations.
+travail et qui sont nécessaires à l'accomplissement des missions de l'entité considérée.
 
 5 Le Chef de l'EMCC est compétent pour octroyer des dérogations au nombre limite fixé à l'alinéa 3 si la
 
@@ -446,6 +455,16 @@ Véhicules
 personne, sauf si tous les occupants font partie d'une même cellule familiale ou s'il existe une
 séparation étanche entre les occupants.
 
+2
+3
+5
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
+
+6
+
 Art. 14
 
 Allégements ponctuels
@@ -457,14 +476,6 @@ au sens de l'article 7, alinéa 1er de l'Ordonnance COVID-19 situation particuli
 [B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
 situation particulière (RS 818.101.26)
-
-2
-3
-
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-
-6
 
 Art. 14a
 
@@ -521,6 +532,15 @@ Art. 18
 Dispositions transitoires 2
 
 1 ...
+
+4
+2
+
+Modifié par le arrêté du 17.03.2021 entré en vigueur le 23.03.2021
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+
+7
+
 2 ...
 
 Art. 19
@@ -531,14 +551,6 @@ Abrogation
 
 contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales
 complémentaires est abrogé.
-
-4
-2
-
-Modifié par le arrêté du 17.03.2021 entré en vigueur le 23.03.2021
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-
-7
 
 Art. 20
 
