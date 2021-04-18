@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200530/fr"
+version: "2021-04-19"
+source: "https://www.lexfind.ch/tolv/206261/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -94,37 +94,95 @@ compétentes
 Art. 5 1 Les autorités cantonales compétentes au sens des dispositions
 suivantes de l'ordonnance fédérale sur les mesures destinées à lutter contre
 l’épidémie de COVID-19 en situation particulière2) sont définies comme il suit :
-a)
+a)10) articles 3d à 3f et 5, alinéa 2 : Service de la santé publique;
 b)
-c)
-
-article 5, alinéa 2 : Service de la santé publique;
 articles 7 et 8 : Gouvernement;
-article 9, alinéa 2 : Département de l'économie et de la santé.
-
+10)
+c)
+articles 3b, alinéa 3 (institutions médico-sociales dans le domaine de la
+santé), et 9, alinéa 2 : Département de l'économie et de la santé;
+11)
+d)
+article 3b, alinéa 3 (institutions médico-sociales dans le domaine de
+l’action sociale) : Département de l’intérieur.
 2 Pour le surplus, le Département de l’économie et de la santé est compétent
 
 pour prendre les autres décisions et délivrer les autorisations prévues par
 l’ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière2).
-Mesures
+Règles
 cantonales
-supplémentaires
-a) …
+a) Etablissements publics
 
-Art. 69)
+Art. 69)11) 1 En complément aux dispositions figurant dans l’ordonnance
+fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+situation particulière2) (notamment art. 5a, al. 3), les établissements de
+restauration et les bars doivent prévoir un dispositif d’identification permettant,
+de manière électronique :
+a) d’identifier formellement les clients;
+2
 
-b) …
+818.101.26
+b) de vérifier l’exactitude des numéros de téléphone portable, ou à défaut des
+numéros de téléphone fixe, donnés par les clients;
+c) de collecter les heures d’arrivée et de départ des clients, ainsi que le numéro
+de table.
+2
 
-Art. 77)
+Les coordonnées vérifiées et les autres données collectées doivent être
+regroupées par jour, conservées sous format électronique, traitées et détruites
+conformément à l’article 5, alinéa 3, de l’ordonnance fédérale sur les mesures
+destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
+3 Les exploitants doivent veiller à ce qu'une personne de contact soit joignable
+
+chaque jour entre 8h00 à 20h00.
+4 Ils doivent être en mesure de transmettre les listes de coordonnées au Service
+
+de la santé publique deux heures au plus tard après une demande de sa part,
+de manière regroupée par jour sous forme électronique.
+b) Manifestations
+réunissant un
+public de plus de
+30 personnes
+
+Art. 77)11) 1 En complément aux dispositions figurant dans l’ordonnance
+fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+situation particulière2) (notamment art. 6, al. 1bis, et annexe 1, ch. 4), les règles
+supplémentaires suivantes s’appliquent aux manifestions réunissant un public
+de plus de 30 personnes (les artistes, les sportifs et les personnes faisant partie
+de l’encadrement ou de l’organisation n’étant pas comptabilisés) :
+a) elles doivent être annoncées par écrit à la cellule de coordination et de suivi
+au moins 5 jours avant leur tenue; un formulaire est disponible sur le site
+internet de la République et canton du Jura;
+b) l’organisateur est tenu de collecter les coordonnées de tous les participants
+ou spectateurs, à l’exception des enfants accompagnés de leurs parents.
+2
+
+Les coordonnées collectées doivent être regroupées par jour, traitées et
+détruites conformément à l’article 5, alinéa 3, de l’ordonnance fédérale sur les
+mesures destinées à lutter contre l’épidémie de COVID-19 en situation
+particulière2).
+Lors de l’annonce de la manifestation, l’organisateur doit communiquer
+l’adresse de courrier électronique et le numéro de téléphone portable d’au
+moins une personne de contact.
+3
+
+4 Il doit veiller à ce que la personne de contact selon l’alinéa 3 soit joignable
+
+chaque jour entre 8h00 et 20h00 durant les 14 jours suivant la fin de la
+manifestation.
+5 Il doit être en mesure de transmettre les listes de coordonnées au Service de
+
+la santé publique deux heures au plus tard après une demande de sa part, de
+manière regroupée par jour sous forme électronique.
+
+3
+
+818.101.26
 
 c) …
 
 Art. 89)
-
-2
-
-818.101.26
 
 d) …
 
@@ -175,7 +233,7 @@ L’ordonnance du 25 novembre 2020 portant introduction de
 l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière est abrogée.
 
-3
+4
 
 818.101.26
 
@@ -197,28 +255,27 @@ La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
 
 1)
-2)
-3)
-4)
-5)
-6)
-
-7)
-8)
-
-9)
 
 RS 818.101
 RS 818.101.26
-RSJU 101
-RSJU 521.1
-RSJU 810.01
-Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le
+3) RSJU 101
+4) RSJU 521.1
+5) RSJU 810.01
+6) Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le
 22 janvier 2021
-Abrogé par le ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le 22 janvier 2021
-Cette disposition est prorogée jusqu’au 28 février 2021 à minuit selon le ch. II de
+7) Abrogé par le ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le 22 janvier 2021
+8) Cette disposition est prorogée jusqu’au 28 février 2021 à minuit selon le ch. II de
 l’ordonnance du 19 janvier 2021. Cette disposition est prorogée jusqu’au 18 avril 2021 à
-minuit selon le ch. II de l’ordonnance du 25 février 2021
-Abrogé(e) par le ch. I de l’ordonnance du 25 février 2021, en vigueur depuis le 1er mars 2021
+minuit selon le ch. II de l’ordonnance du 25 février 2021. Cette disposition est prorogée
+jusqu’au 30 mai 2021 à minuit selon le ch. II de l’ordonnance du 15 avril 2021
+9) Abrogé(e) par le ch. I de l’ordonnance du 25 février 2021, en vigueur depuis le 1er mars 2021
+10) Nouvelle teneur selon ch. I de l’ordonnance du 15 avril 2021, en vigueur depuis le 19 avril
+2021
+11) Introduit(e) par le ch. I de l’ordonnance du 15 avril 2021, en vigueur depuis le 19 avril 2021
+2)
 
-4
+5
+
+818.101.26
+
+6
