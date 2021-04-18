@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/203"
 title: "Verordnung des BLV vom 9. April 2021 über Massnahmen zum Schutz der Hausgeflügelpopulation vor der Aviären Influenza und zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2021-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/203/20210415/de/xml/fedlex-data-admin-ch-eli-cc-2021-203-20210415-de-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/203/20210419/de/xml/fedlex-data-admin-ch-eli-cc-2021-203-20210419-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zum Schutz der Hausgeflügelpopulation vor der Aviären Influenza und zur Verhinderung <br>der Weiterverbreitung der Aviären Influenza
 
-vom 9. April 2021 (Stand am 15. April 2021)
+vom 9. April 2021 (Stand am 19. April 2021)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -62,24 +62,7 @@ In den geregelten Gebieten müssen Geflügelhalterinnen und ‑halter mit 100 Ti
 
 Auf Anordnung des BLV führt die Kantonstierärztin oder der Kantonstierarzt in den Geflügelhaltungen in den geregelten Gebieten stichprobenweise Untersuchungen auf Influenza-A-Viren durch.
 
-###### Art. 6 Ausfuhr von lebendem Hausgeflügel, Junglegehennen, Eintagsküken und Bruteiern
-
-<sup>1</sup> Die Ausfuhr von lebendem Hausgeflügel, Junglegehennen, Eintagsküken und Bruteiern aus der Schweiz ist verboten.
-
-<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt kann die Ausfuhr von lebendem Hausgeflügel zur direkten Schlachtung bewilligen, sofern die Zustimmung der Behörde am Bestimmungsort vorliegt.
-
-###### Art. 7 Ausfuhr von Geflügelfleisch, von Konsum- und Verarbeitungseiern sowie von tierischen Nebenprodukten
-
-<sup>1</sup> Die Ausfuhr von Geflügelfleisch aus der Schweiz ist verboten, ausser wenn es einer der Hitzebehandlungen nach Anhang III der Richtlinie 2002/99/EG[^3] unterzogen wird, welche den Erreger der Aviären Influenza abtöten.
-
-<sup>2</sup> Die Ausfuhr von Konsum- und Verarbeitungseiern sowie von tierischen Nebenprodukten von Hausgeflügel, einschliesslich Mist und Gülle, aus der Schweiz ist verboten.
-
-<sup>3</sup>
-
-In Abweichung von Absatz 2 ist die Ausfuhr von tierischen Nebenprodukten von Hausgeflügel aus der Schweiz erlaubt, wenn:
-
-- a. sie einer zugelassenen Verarbeitungsmethode nach Anhang IV Kapitel III der Verordnung (EU) Nr. 142/2011[^4] oder einer anderen validierten Hitzebehandlung unterzogen werden, welche den Erreger der Aviären Influenza abtöten; und
-- b. die Zustimmung der Behörde am Bestimmungsort vorliegt.[^5]
+###### Art. 6 und 7[^3]
 
 ###### Art. 8 Inkrafttreten
 
@@ -237,6 +220,4 @@ Siblingen
 
 [^1]: SR 916.40
 [^2]: SR 916.443.11
-[^3]: Richtlinie 2002/99/EG des Rates vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs, ABl. L 18 vom 23.1.2003, S. 11; zuletzt geändert durch Richtlinie 2013/20/EU, ABl. L 158 vom 10.6.2013, S. 234.
-[^4]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1720, ABl. L 386 vom 18.11.2020, S. 6.
-[^5]: Eingefügt durch Ziff. I der V des BLV vom 14. April 2021, in Kraft seit 15. April 2021 (AS 2021 208).
+[^3]: In Kraft bis zum 18. April 2021 (AS 2021 203).
