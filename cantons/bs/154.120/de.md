@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.120"
 title: "Reglement über das Dolmetscherwesen an den Gerichten"
 lang: "de"
-version: "2020-07-02"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.120/versions/4945/show_as_json"
+version: "2021-04-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/154.120/versions/5857/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5245"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über das Dolmetscherwesen an den Gerichten
 
-Vom 1. November 2016 (Stand 2. Juli 2020)
+Vom 1. November 2016 (Stand 19. April 2021)
 
 Der Gerichtsrat des Kantons Basel-Stadt,
 
@@ -58,7 +58,7 @@ beschliesst:
 - b) eine Fremdsprache zumindest mündlich beherrscht,
 - c) korrekt, vollständig und rasch mündlich oder schriftlich übersetzen kann.
 
-<sup>2</sup> In fachlicher Hinsicht wird zudem vorausgesetzt, dass die Bewerberin oder der Bewerber den Einführungskurs für Gerichtsdolmetschende und die anschliessende Prüfung erfolgreich absolviert hat oder einen gleichwertigen Abschluss vorweist.
+<sup>2</sup> In fachlicher Hinsicht wird zudem vorausgesetzt, dass die Bewerberin oder der Bewerber den Zulassungskurs «Behörden- und Gerichtsdolmetschen» und die anschliessende Prüfung erfolgreich absolviert hat oder einen gleichwertigen Abschluss vorweist. \*
 
 <sup>3</sup> In persönlicher Hinsicht wird vorausgesetzt, dass die Bewerberin oder der Bewerber
 
@@ -80,7 +80,7 @@ beschliesst:
 
 <sup>1</sup> Das Verzeichnis der Gerichtsdolmetschenden wird vom Appellationsgericht geführt.
 
-<sup>2</sup> Die Einzelheiten des Aufnahmeverfahrens, des Einführungskurses sowie der Bewirtschaftung des Verzeichnisses werden durch eine Fachgruppe festgelegt, welcher je eine Vertretung des Appellationsgerichts, des Sozialversicherungsgerichts, des Strafgerichts und des Zivilgerichts sowie je eine Vertretung der Fachstelle Diversität und Integration und der Personalabteilung des Präsidialdepartements angehören. Die Vertretung des Strafgerichts nimmt auch die Interessen des Jugendgerichts wahr und die Vertretung des Appellationsgerichts jene des Gerichts für fürsorgerische Unterbringungen.
+<sup>2</sup> Die Einzelheiten des Aufnahmeverfahrens, des Zulassungskurses sowie der Bewirtschaftung des Verzeichnisses werden durch eine Fachgruppe festgelegt, welcher je eine Vertretung des Appellationsgerichts, des Sozialversicherungsgerichts, des Strafgerichts und des Zivilgerichts sowie je eine Vertretung der Fachstelle Diversität und Integration[^3] und der Personalabteilung des Präsidialdepartements angehören. Die Vertretung des Strafgerichts nimmt auch die Interessen des Jugendgerichts wahr und die Vertretung des Appellationsgerichts jene des Gerichts für fürsorgerische Unterbringungen. \*
 
 <sup>3</sup> Für die Teilnahme am Kurs einschliesslich Prüfung wird eine Gebühr erhoben. Diese liegt zwischen Fr. 400 und Fr. 600 und richtet sich nach den dem Appellationsgericht von der externen Kursanbieterin oder vom externen Kursanbieter in Rechnung gestellten Kosten. \*
 
@@ -100,7 +100,7 @@ beschliesst:
 
 <sup>1</sup> Die Gerichtsdolmetschenden übertragen die Aussagen und Texte vollständig und möglichst wortgetreu in der direkten Rede. Sie enthalten sich dabei jeglicher eigenen Deutung und Parteinahme.
 
-<sup>2</sup> Die Gerichtsdolmetschenden sind zur wahrheitsgemässen Übersetzung (Art. 307 des Schweizerischen Strafgesetzbuches StGB)[^3] und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB) verpflichtet. Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängiger Zustimmung des auftraggebenden Gerichts zulässig.
+<sup>2</sup> Die Gerichtsdolmetschenden sind zur wahrheitsgemässen Übersetzung (Art. 307 des Schweizerischen Strafgesetzbuches StGB)[^4] und zur Wahrung des Amtsgeheimnisses (Art. 320 StGB) verpflichtet. Sie haben ihren Auftrag persönlich auszuführen. Die Übertragung auf Dritte ist nur mit vorgängiger Zustimmung des auftraggebenden Gerichts zulässig.
 
 <sup>3</sup> Die Gerichtsdolmetschenden informieren das auftraggebende Gericht unaufgefordert, wenn Ausschluss-, Ablehnungs- oder Ausstandsgründe im Sinne der einschlägigen Prozessordnungen oder Verfahrensgesetze vorliegen oder neu entstehen können.
 
@@ -108,7 +108,7 @@ beschliesst:
 
 ###### § 10 Vergütung und Auslagenersatz
 
-<sup>1</sup> Die Entschädigung für Übersetzungseinsätze richtet sich nach den Richtlinien betreffend Entschädigung der Übersetzungsdienste in der Verwaltung und an den Gerichten des Kantons Basel-Stadt vom 13. Mai 2003[^4].
+<sup>1</sup> Die Entschädigung für Übersetzungseinsätze richtet sich nach den Richtlinien betreffend Entschädigung der Übersetzungsdienste in der Verwaltung und an den Gerichten des Kantons Basel-Stadt vom 13. Mai 2003[^5].
 
 <sup>2</sup> Wird ein Dolmetschereinsatz von einem Gericht mindestens 24 Stunden vor Beginn des Einsatzes abgesagt, ist keine Entschädigung geschuldet. Bei späterer Absage sowie vorzeitiger Entlassung der Dolmetscherin bzw. des Dolmetschers aus dem Einsatz ist die Entschädigung für die vereinbarte Einsatzdauer geschuldet, jedoch
 
@@ -133,7 +133,9 @@ beschliesst:
 
 <sup>1</sup> Dolmetscherinnen und Dolmetscher, welche bereits vor Inkrafttreten des Reglements für die Gerichte des Kantons Basel-Stadt vom 16. März 2015 als Gerichtsdolmetschende tätig waren, werden in das neue Verzeichnis der Gerichtsdolmetschenden übernommen, sofern sie an der Umfrage vom 18. August 2014 betreffend Überführung aller an den Gerichten des Kantons Basel-Stadt tätigen Dolmetscherinnen und Dolmetscher in ein zentrales Verzeichnis teilgenommen haben.
 
-Schlussbestimmung
+<sup>2</sup> Im Verzeichnis der Gerichtsdolmetschenden ohne erfolgreiche Absolvierung des Zulassungskurses «Behörden- und Gerichtsdolmetschen» und der anschliessenden Prüfung aufgeführte Dolmetscherinnen und Dolmetscher werden aus dem Verzeichnis gestrichen, wenn sie nicht bis am 31. Dezember 2024 den Zulassungskurs und die anschliessende Prüfung erfolgreich absolvieren. Ausgenommen sind die eingetragenen Dolmetscherinnen und Dolmetscher, die den basel-städtischen Einführungskurs und die anschliessende Prüfung erfolgreich absolviert haben. \*
+
+*Schlussbestimmung*
 
 Diese Änderung ist zu publizieren; sie tritt am fünften Tag nach der Publikation in Kraft.
 
@@ -149,6 +151,9 @@ KB 11.01.2017
 | 16.06.2020 | 02.07.2020 | § 2 Abs. 1 | geändert | KB 27.06.2020 |
 | 16.06.2020 | 02.07.2020 | § 2 Abs. 2 | geändert | KB 27.06.2020 |
 | 16.06.2020 | 02.07.2020 | § 5 Abs. 1, lit. a) | geändert | KB 27.06.2020 |
+| 22.03.2021 | 19.04.2021 | § 4 Abs. 2 | geändert | KB 14.04.2021 |
+| 22.03.2021 | 19.04.2021 | § 6 Abs. 2 | geändert | KB 14.04.2021 |
+| 22.03.2021 | 19.04.2021 | § 11 Abs. 2 | eingefügt | KB 14.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -157,11 +162,15 @@ KB 11.01.2017
 | Erlass | 01.11.2016 | 12.01.2017 | Erstfassung | KB 11.01.2017 |
 | § 2 Abs. 1 | 16.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
 | § 2 Abs. 2 | 16.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
+| § 4 Abs. 2 | 22.03.2021 | 19.04.2021 | geändert | KB 14.04.2021 |
 | § 5 Abs. 1, lit. a) | 16.06.2020 | 02.07.2020 | geändert | KB 27.06.2020 |
+| § 6 Abs. 2 | 22.03.2021 | 19.04.2021 | geändert | KB 14.04.2021 |
 | § 6 Abs. 3 | 16.04.2018 | 24.05.2018 | geändert | KB 19.05.2018 |
 | § 10 Abs. 4<sup>bis</sup> | 16.04.2018 | 24.05.2018 | eingefügt | KB 19.05.2018 |
+| § 11 Abs. 2 | 22.03.2021 | 19.04.2021 | eingefügt | KB 14.04.2021 |
 
 [^1]: SG 154.100
 [^2]: § 5 Abs. 1 lit. b: Umbenennung des Zentralen Personaldienstes gemäss RRB vom 16. 10. 2018 in «HR Basel-Stadt».
-[^3]: SR 311.0
-[^4]: Diese Richtlinien können auf der Webseite des Appellationsgerichts eingesehen werden.
+[^3]: Statt «Fachstelle Diversität und Integration» neu: Fachstelle Integration und Antirassismus (Entscheid des Präsidialdepartements vom März 2023).
+[^4]: SR 311.0
+[^5]: Diese Richtlinien können auf der Webseite des Appellationsgerichts eingesehen werden.
