@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.18"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200896/de"
+version: "2021-04-19"
+source: "https://www.lexfind.ch/tolv/206176/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32851"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ betrieben
 2 Erhoben werden Name, Vorname, Strasse und Hausnummer, Postleitzahl, Mobiltelefonnummer, E-Mail-Adresse und die Zeit des Eintritts in den und des Austritts aus dem Gastronomiebetrieb.
 3 Für die Verwendung der Kontaktdaten gelten die Bestimmungen
 von Art. 5 der Covid-19-Verordnung besondere Lage.
-4 Die Personen einer Gästegruppe dürfen aus höchstens zwei verschiedenen Haushalten stammen.
+4 . . .11
 § 2.6
 § 3.9
 § 4.6
@@ -44,14 +44,15 @@ von Erotikwerden, müssen geschlossen bleiben.
 betrieben und
 Casinos
 
-§ 6.7 1 Öffentlich zugängliche Einrichtungen, namentlich Einkaufs- Öffnungszeiten
-läden, Tankstellenshops, 24h-Shops und Märkte, Restauration- und Bar- von öffentlich
-und Clubbetriebe sowie Take-aways, Unterhaltungs-, Sport- und Frei- zugänglichen
-Einrichtungen
-zeitbetriebe sowie Betriebe mit personenbezogenen Dienstleistungen,
-müssen zwischen 22.00 und 06.00 Uhr geschlossen bleiben.
+§ 6.11
 
-1. 4. 21 - 112
+§ 7.10 Politische und zivilgesellschaftliche Kundgebungen und Un- Kundgebungen
+terschriftensammlungen mit mehr als 100 Personen im öffentlichen und UnterschriftenRaum sind verboten.
+sammlung
+im öffentlichen
+Raum
+
+1. 7. 21 - 113
 
 1
 
@@ -59,38 +60,14 @@ müssen zwischen 22.00 und 06.00 Uhr geschlossen bleiben.
 
 V Covid-19
 
-2 Davon ausgenommen sind Apotheken, Tankstellen (ohne Shops),
-Bahnhöfe und andere Einrichtungen des öffentlichen Verkehrs (ohne
-dortige Einkaufsläden), soziale Einrichtungen, Gesundheitseinrichtungen wie Spitäler, Kliniken und Arztpraxen sowie Hotels für Übernachtungsgäste.
-
-Menschenansammlungen
-im öffentlichen
-Raum
-
-§ 7.10 Menschenansammlungen sowie politische und zivilgesellschaftliche Kundgebungen und Unterschriftensammlungen mit mehr
-als fünfzehn Personen im öffentlichen Raum, namentlich auf Strassen,
-auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind verboten.
-
-Verbot von
-Sonntagsund Feiertagsverkauf
-
-§ 8.7 Das Offenhalten von Läden an öffentlichen Ruhetagen nach
-§ 5 Abs. 3 des Ruhetags- und Ladenöffnungsgesetzes vom 26. Juni 20003
-ist vom 24. Dezember 2020 bis zum 10. Januar 2021 verboten.
-
-Verbot von
-öffentlichen
-Darbietungen
-
-§ 9.7 Öffentliche Darbietungen wie Aufführungen, Feuerwerke und
-vergleichbare Darbietungen, die im öffentlichen Raum Menschenansammlungen verursachen, sind verboten.
+§§ 8 und 9.11
 
 1
 
 OS 75, 403; Begründung siehe ABl 2020-08-26.
-Inkrafttreten: 27. August 2020. Die Verordnung gilt bis zum 30. April 2021
-(ABl 2021-03-23).
-3 LS 822.4.
+Inkrafttreten: 27. August 2020. Die Verordnung gilt bis zum 31. Mai 2021 (ABl
+2021-04-16).
+3 Obsolet.
 4 SR 818.101.
 5 SR 818.101.26.
 6 Aufgehoben durch RRB vom 21. Oktober 2020 (OS 75, 467; ABl 2020-10-23).
@@ -101,8 +78,10 @@ In Kraft seit 10. Dezember 2020.
 Kraft seit 10. Dezember 2020.
 9 Aufgehoben durch RRB vom 8. Dezember 2020 (OS 75, 547; ABl 2020-12-09).
 In Kraft seit 10. Dezember 2020.
-10 Fassung gemäss RRB vom 24. Februar 2021 (OS 76, 64; ABl 2021-02-26). In
-Kraft seit 1. März 2021.
+10 Fassung gemäss RRB vom 15. April 2021 (OS 76, 113; ABl 2021-04-16). In
+Kraft seit 19. April 2021.
+11 Aufgehoben durch RRB vom 15. April 2021 (OS 76, 113; ABl 2021-04-16).
+In Kraft seit 19. April 2021.
 2
 
 2
