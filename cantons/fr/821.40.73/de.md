@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6813/show_as_json"
+version: "2021-04-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6818/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 01.04.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 19.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu:
 
-- a) die Zahl der Neuansteckungen mit dem Coronavirus (COVID-19) zu verringern;
+- a) die Zahl der Neuansteckungen mit dem Coronavirus (COVID-19) zu begrenzen;
 - b) den am stärksten gefährdeten Teil der Bevölkerung zu schützen;
 - c) eine Überlastung des Gesundheitssystems zu verhindern;
 - d) die Ausbreitung des Coronavirus (COVID-19) zu verhindern und die Übertragungsketten zu unterbrechen.
@@ -62,7 +62,7 @@ beschliesst:
 
 <sup>3</sup> Die gemäss Artikel 6 der COVID-19-Verordnung besondere Lage des Bundes erlaubten Veranstaltungen müssen über ein von der Oberamtsperson genehmigtes Schutzkonzept verfügen, das namentlich das ständige Tragen einer Gesichtsmaske, die durchgehende Einhaltung des Abstands zwischen den Teilnehmenden und die obligatorische Händedesinfektion vorsieht. Die Organisatorin oder der Organisator stellt die Ausarbeitung und Umsetzung des Schutzkonzepts sicher und kann vorsehen, die Kontaktdaten der Teilnehmenden elektronisch zu erfassen, sie 14 Tage aufzubewahren und sie dann zu vernichten.
 
-<sup>3a</sup> An Veranstaltungen zur politischen Meinungsbildung nach Artikel 6 Abs. 1 Bst. b der COVID-19-Verordnung besondere Lage des Bundes, die im Freien stattfinden, einschliesslich Informationsstände, dürfen höchstens 20 Personen teilnehmen.
+<sup>3a</sup> …
 
 <sup>4</sup> In Ausnahmefällen kann die Oberamtsperson in Absprache mit dem Kantonsarztamt eine Abweichung von dem im Bundesrecht vorgesehenen Veranstaltungsverbot bewilligen, namentlich wenn es absolut unmöglich ist, eine Veranstaltung zu verschieben oder sie nicht im Präsenzmodus abzuhalten und unter der Bedingung, dass die Veranstaltung einem überwiegenden Interesse entspricht.
 
@@ -79,21 +79,19 @@ beschliesst:
 
 ###### Art. 3a Öffentliche Gaststätten
 
-<sup>1</sup> Der Betrieb von öffentlichen Gaststätten ist verboten; die Ausnahmen nach Artikel 5a Abs. 2 und 3 der COVID-19-Verordnung besondere Lage des Bundes bleiben vorbehalten.
+<sup>1</sup> Der Betrieb von öffentlichen Gaststätten ist verboten; die Ausnahmen und Vorschriften gemäss Artikel 5a Abs. 2–4 der COVID-19-Verordnung besondere Lage des Bundes bleiben vorbehalten.
 
-<sup>2</sup> In öffentlichen Gaststätten (Restaurants und Bars) nach Artikel 5a Abs. 2 Bst. d der COVID-19-Verordnung besondere Lage des Bundes, die lediglich für Hotelgäste zur Verfügung stehen, dürfen nur Personen, die im selben Zimmer übernachten, an einem Tisch sitzen. Die betreffenden Gaststätten dürfen Ihre Gäste nur bedienen, wenn sie an einem Tisch sitzen, beschränken die Zahl der Sitzplätze auf 4 Personen pro Tisch und gewährleisten den Abstand von 1,5 Metern zwischen den Tischen oder ergreifen andere effiziente Schutzmassnahmen (zum Beispiel geeignete Abschrankungen). Ein Schutzkonzept im Sinne von Artikel 4 der COVID-19-Verordnung besondere Lage des Bundes ist obligatorisch.
+<sup>2</sup> …
 
-<sup>3</sup> Die Verantwortlichen der nach Artikel 5a Abs. 2 Bst. b, c und d der COVID-19-Verordnung besondere Lage des Bundes autorisierten öffentlichen Gaststätten (Restaurants und Bars) sorgen für eine individuelle Rückverfolgbarkeit der Anwesenden. Zu diesem Zweck verwenden sie ein einfaches und sicheres Tracing-System, das an einem einzigen, kontrollierten Durchgang zusätzlich zu den im Bundesrecht vorgesehenen Daten für jede Person die Zeit des Ein- und des Austritts elektronisch erfasst. Für Personen, die nicht über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird eine Alternativlösung angeboten.
+<sup>3</sup> Die Verantwortlichen der nach Artikel 5a Abs. 2 Bst. b, c, d und f der COVID-19-Verordnung besondere Lage des Bundes autorisierten öffentlichen Gaststätten (Restaurants und Bars) sorgen für eine individuelle Rückverfolgbarkeit der Anwesenden; davon ausgenommen sind Kinder in Begleitung ihrer Eltern. Zu diesem Zweck verwenden sie ein einfaches und sicheres Tracing-System, das an einem einzigen, kontrollierten Durchgang zusätzlich zu den im Bundesrecht vorgesehenen Daten für jede Person die Zeit des Ein- und des Austritts elektronisch erfasst. Für Personen, die nicht über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird eine Alternativlösung angeboten.
 
-<sup>4</sup> Für Kantinen von Unternehmen, Orientierungsschulen und Bildungseinrichtungen der Sekundarstufe II gelten die Regeln der Absätze 2 und 3.
+<sup>4</sup> Für Kantinen von Unternehmen, Orientierungsschulen und Bildungseinrichtungen der Sekundarstufe II gelten zusätzlich zu den Vorschriften gemäss der COVID-19-Verordnung besondere Lage des Bundes die Regeln nach Absatz 3.
 
 <sup>5</sup> Die Einzelheiten für die Umsetzung der Datenerhebung können gemäss Artikel 5 Abs. 2 des Gesetzes über die Organisation des Staatsrates und der Verwaltung vom 16. Oktober 2001 von der Direktion für Gesundheit und Soziales oder von der Sicherheits- und Justizdirektion auf dem Verordnungsweg ausgeführt werden.
 
 ###### Art. 3b …
 
-###### Art. 3c Prostitution
-
-<sup>1</sup> Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist im Rahmen der Öffnungszeiten nach Artikel 5f der COVID-19-Verordnung besondere Lage des Bundes erlaubt.
+###### Art. 3c …
 
 ###### Art. 4 Einrichtungen des Gesundheitswesens
 
@@ -145,11 +143,11 @@ beschliesst:
 
 ###### Art. 11 Andere Bildungsgänge und Kurse
 
-<sup>1</sup> Gemäss der COVID-19-Verordnung besondere Lage des Bundes ist Präsenzunterricht für Personen mit Jahrgang 2000 oder älter verboten, auch im Freizeitbereich. Fernunterricht ist möglich.
+<sup>1</sup> Bei den übrigen Bildungsgängen, insbesondere im Freizeitbereich, richtet sich der Unterricht nach den Bestimmungen von Artikel 6d der COVID-19-Verordnung besondere Lage des Bundes. Fernunterricht ist möglich.
 
-<sup>2</sup> Wenn der Fernunterricht nicht möglich ist und die Unterrichtsaktivitäten notwendiger Bestandteil eines zertifizierenden Bildungsgangs sind und als grundlegend erachtet werden (Sicherheit und Hilfeleistungen, Gesundheit, Soziales und Integration), darf der Unterricht mit bis zu 30 Teilnehmenden im Präsenzmodus abgehalten werden, sofern Gesichtsmasken getragen werden und der Abstand zwischen den Personen eingehalten wird.
+<sup>2</sup> …
 
-<sup>3</sup> Privat- und Einzellektionen sind weiterhin erlaubt.
+<sup>3</sup> …
 
 <sup>4</sup> In Anwendung von Artikel 7 der COVID-19-Verordnung besondere Lage des Bundes können Ausnahmen bewilligt werden.
 
@@ -165,7 +163,7 @@ beschliesst:
 
 ###### Art. 14 Geltungsdauer
 
-<sup>1</sup> Diese Massnahmen gelten bis 30. April 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
+<sup>1</sup> Diese Massnahmen gelten bis 31. Mai 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
 
 <sup>2</sup> Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
 
@@ -275,6 +273,17 @@ beschliesst:
 | 02.03.2021 | Art. 13 | aufgehoben | 01.03.2021 | 2021_028 |
 | 02.03.2021 | Art. 14 Abs. 1 | geändert | 01.03.2021 | 2021_028 |
 | 22.03.2021 | Art. 14 Abs. 1 | geändert | 01.04.2021 | 2021_039 |
+| 15.04.2021 | Art. 1 Abs. 2, a) | geändert | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 2 Abs. 3a | aufgehoben | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 3a Abs. 1 | geändert | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 3a Abs. 2 | aufgehoben | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 3a Abs. 3 | geändert | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 3a Abs. 4 | geändert | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 3c | aufgehoben | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 11 Abs. 1 | geändert | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 11 Abs. 2 | aufgehoben | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 11 Abs. 3 | aufgehoben | 19.04.2021 | 2021_046 |
+| 15.04.2021 | Art. 14 Abs. 1 | geändert | 19.04.2021 | 2021_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -282,6 +291,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.11.2020 | 10.11.2020 | 2020_145 |
 | Art. 1 Abs. 2, a) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 1 Abs. 2, a) | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 2 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 Abs. 1 | aufgehoben | 19.01.2021 | 19.01.2021 | 2021_006 |
@@ -296,16 +306,21 @@ beschliesst:
 | Art. 2 Abs. 2, g) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 3 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 2 Abs. 3a | eingefügt | 19.01.2021 | 19.01.2021 | 2021_006 |
+| Art. 2 Abs. 3a | aufgehoben | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 2 Abs. 4 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 2a | eingefügt | 14.12.2020 | 12.12.2020 | 2020_180 |
 | Art. 2a | aufgehoben | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3 | aufgehoben | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a Abs. 1 | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
+| Art. 3a Abs. 1 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 3a Abs. 2 | geändert | 14.12.2020 | 12.12.2020 | 2020_180 |
 | Art. 3a Abs. 2 | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
+| Art. 3a Abs. 2 | aufgehoben | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 3a Abs. 3 | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
+| Art. 3a Abs. 3 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 3a Abs. 4 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
+| Art. 3a Abs. 4 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 3b | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3b | aufgehoben | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 3b Abs. 1, a) | geändert | 22.12.2020 | 27.12.2020 | 2020_186 |
@@ -339,12 +354,16 @@ beschliesst:
 | Art. 3b Abs. 4 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 3b Abs. 4 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 3c | eingefügt | 19.01.2021 | 19.01.2021 | 2021_006 |
+| Art. 3c | aufgehoben | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 6 Abs. 1 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 7 Abs. 3 | geändert | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 11 Abs. 1 | geändert | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 11 Abs. 1 | geändert | 02.03.2021 | 01.03.2021 | 2021_028 |
+| Art. 11 Abs. 1 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 11 Abs. 2 | aufgehoben | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 11 Abs. 3 | aufgehoben | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 12 | aufgehoben | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 12 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 12 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
@@ -380,3 +399,4 @@ beschliesst:
 | Art. 14 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 14 Abs. 1 | geändert | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 14 Abs. 1 | geändert | 22.03.2021 | 01.04.2021 | 2021_039 |
+| Art. 14 Abs. 1 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
