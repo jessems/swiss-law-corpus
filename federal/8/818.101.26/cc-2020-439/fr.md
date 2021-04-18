@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210401-fr-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210419/fr/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210419-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre l’épidémie de COVI
 
 (Ordonnance COVID-19 situation particulière)
 
-du 19 juin 2020 (Etat le 1<sup>er</sup> avril 2021)
+du 19 juin 2020 (Etat le 19 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -68,24 +68,31 @@ Les personnes suivantes sont exemptées de cette obligation:
 - a. les enfants de moins de 12 ans;
 - b.[^13] les personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales; l’art. 3*a*, al. 1, let. b, s’applique à l’attestation médicale;
 - c. les personnes dans les structures d’accueil extrafamilial, dans la mesure où le port d’un masque facial complique considérablement la prise en charge;
-- d. les clients dans les établissements de restauration, les bars et les boîtes de nuit s’ils sont assis à table;
+- d.[^14] les clients dans les établissements de restauration, les bars et les boîtes de nuit lorsqu’ils consomment de la nourriture ou des boissons à table;
 - e. les personnes faisant l’objet d’une prestation médicale ou cosmétique au visage;
 - f. les personnes qui se produisent devant un public, notamment les orateurs, ainsi que les sportifs et les artistes conformément aux art. 6*e* et 6*f*.
 
-###### Art. 3c[^14] Mesures dans l’espace public[^15]
+<sup>3</sup>
 
-<sup>1</sup> Les rassemblements de plus de 15 personnes dans l’espace public, en particulier sur les places publiques, sur les promenades et dans les parcs, sont interdits.[^16]
+Les institutions médico-sociales peuvent, après consultation de l’autorité cantonale compétente, prévoir dans leur plan de protection une exemption à l’obligation de porter le masque dans les espaces accessibles au public pour leurs résidents:
+
+- a. qui ont été vaccinés selon les recommandations de vaccination de l’OFSP avec des vaccins à ARNm contre le COVID-19: durant 6 mois à compter du 14<sup>e</sup> jour qui suit cette vaccination;
+- b. qui sont en mesure de prouver qu’ils ont contracté le SARS-CoV-2 et sont considérés comme guéris: durant 3 mois à compter de la levée de leur isolement par l’autorité compétente.[^15]
+
+###### Art. 3c[^16] Mesures dans l’espace public[^17]
+
+<sup>1</sup> Les rassemblements de plus de 15 personnes dans l’espace public, en particulier sur les places publiques, sur les promenades et dans les parcs, sont interdits.[^18]
 
 <sup>2</sup>
 
 Toute personne est tenue de porter un masque dans les domaines suivants de l’espace public:
 
-- a.[^17] les zones animées des centres urbains, des villages et des stations de sports d’hiver dans lesquelles des piétons circulent;
-- b. les autres domaines de l’espace public, dès que la concentration de personnes présentes ne permet pas de respecter la distance requise.[^18]
+- a.[^19] les zones animées des centres urbains, des villages et des stations de sports d’hiver dans lesquelles des piétons circulent;
+- b. les autres domaines de l’espace public, dès que la concentration de personnes présentes ne permet pas de respecter la distance requise.[^20]
 
-<sup>3</sup> Les exceptions prévues à l’art. 3*b*, al. 2, let. a et b, s’appliquent à l’obligation visée à l’al. 2.[^19]
+<sup>3</sup> Les exceptions prévues à l’art. 3*b*, al. 2, let. a et b, s’appliquent à l’obligation visée à l’al. 2.[^21]
 
-# Section 2a[^20] Mesures de quarantaine-contact et d’isolement
+# Section 2a[^22] Mesures de quarantaine-contact et d’isolement
 
 ###### Art. 3d Ordre de quarantaine-contact
 
@@ -103,7 +110,22 @@ Sont exemptées de la quarantaine-contact les personnes:
 - a. qui ont contracté le SARS-CoV-2 au cours des trois derniers mois avant d’avoir eu un contact étroit avec une personne au sens de l’al. 1 et sont considérées comme guéries, et pour lesquelles l’autorité cantonale compétente a levé l’isolement;
 - b. dont l’activité revêt une grande importance pour la société, et ce dans un secteur marqué par une grave pénurie de personnel.
 
-<sup>3</sup> L’autorité cantonale compétente peut, dans des cas justifiés, autoriser d’autres dérogations à la quarantaine-contact ou décider d’autres allègements pour certaines personnes. Elle en informe l’OFSP.
+<sup>3</sup>
+
+Les personnes qui travaillent dans des entreprises qui testent leur personnel de manière ciblée et à réitérées reprises sont exemptées de la quarantaine-contact pour se rendre au travail et exercer leur activité professionnelle si les conditions suivantes sont remplies:
+
+- a. l’entreprise dispose d’un plan permettant à son personnel de se faire tester facilement sur place; le personnel doit pouvoir se faire tester au minimum une fois par semaine;
+- b. les conditions pour la prise en charge des tests par la Confédération au sens de l’annexe 6, ch. 3.1 et 3.2, de l’ordonnance 3 COVID-19 du 19 juin 2020[^23] sont remplies;
+- c. en dehors de leur activité professionnelle et du chemin pour se rendre au travail, les personnes concernées respectent la quarantaine-contact.[^24]
+
+<sup>4</sup>
+
+L’autorité cantonale compétente peut, pour certaines personnes ou catégories de personne et dans des cas justifiés:
+
+- a. autoriser d’autres dérogations à la quarantaine-contact ou décider d’autres allègements;
+- b. prévoir une quarantaine-contact dans d’autres cas que ceux visés à l’al. 1, voire lorsque les conditions prévues à l’al. 3 sont remplies, lorsque cela s’avère nécessaire pour éviter la propagation du COVID-19.[^25]
+
+<sup>5</sup> Elle informe l’OFSP des mesures prises pour certaines catégories de personnes en vertu de l’al. 4.[^26]
 
 ###### Art. 3e Durée et fin anticipée de la quarantaine-contact
 
@@ -113,13 +135,13 @@ Sont exemptées de la quarantaine-contact les personnes:
 
 Les personnes en quarantaine-contact peuvent mettre fin à leur quarantaine de manière anticipée si:
 
-- a.[^21]
+- a.[^27]
   elles présentent à l’autorité cantonale compétente le résultat négatif d’une des analyses suivantes, l’analyse pouvant avoir lieu au plus tôt le 7e jour de la quarantaine:
   - 1. analyse de biologie moléculaire pour le SARS-CoV-2,
   - 2. test rapide SARS-CoV-2 selon le «standard diagnostic», et que
 - b. l’autorité cantonale compétente donne son accord à la fin anticipée de la quarantaine.
 
-<sup>3</sup> Les personnes dès l’âge de 12 ans qui mettent fin à leur quarantaine de manière anticipée en vertu de l’al. 2 doivent, jusqu’à la date à laquelle la quarantaine était fixée, porter un masque facial à l’extérieur de leur logement ou de leur lieu d’hébergement et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.[^22]
+<sup>3</sup> Les personnes dès l’âge de 12 ans qui mettent fin à leur quarantaine de manière anticipée en vertu de l’al. 2 doivent, jusqu’à la date à laquelle la quarantaine était fixée, porter un masque facial à l’extérieur de leur logement ou de leur lieu d’hébergement et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.[^28]
 
 ###### Art. 3f Isolement
 
@@ -154,7 +176,7 @@ Le plan de protection est soumis aux règles suivantes:
 - a. il doit prévoir, pour l’installation, l’établissement ou la manifestation, des mesures en matière d’hygiène et de distance;
 - b. il doit prévoir des mesures garantissant le respect de l’obligation de porter un masque facial conformément à l’art. 3*b*;
 - c. il doit prévoir des mesures limitant l’accès à l’installation, à l’établissement ou à la manifestation de manière à ce que la distance requise soit respectée; cela ne s’applique pas à l’accès aux véhicules des transports publics;
-- d. en présence de personnes exemptées de l’obligation de porter un masque facial en vertu de l’art. 3*b,* al. 2, 6*e* ou 6*f*, il est impératif de respecter la distance requise ou de prendre d’autres mesures de protection efficaces, comme l’installation de séparations adéquates; si cela n’est pas possible en raison du type d’activité ou des particularités des lieux, la collecte des coordonnées des personnes présentes au sens de l’art. 5 doit être prévue.[^23]
+- d. en présence de personnes exemptées de l’obligation de porter un masque facial en vertu de l’art. 3*b,* al. 2, 6*e* ou 6*f*, il est impératif de respecter la distance requise ou de prendre d’autres mesures de protection efficaces, comme l’installation de séparations adéquates; si cela n’est pas possible en raison du type d’activité ou des particularités des lieux, la collecte des coordonnées des personnes présentes au sens de l’art. 5 doit être prévue.[^29]
 
 <sup>3</sup> Les prescriptions visées à l’al. 2 sont détaillées à l’annexe 1. En accord avec le Département fédéral de l’économie, de la formation et de la recherche (DEFR), le Département fédéral de l’intérieur (DFI) met à jour l’annexe en fonction de l’état actuel des connaissances scientifiques.
 
@@ -164,11 +186,11 @@ Le plan de protection est soumis aux règles suivantes:
 
 <sup>1</sup> Si les coordonnées des participants ou des visiteurs sont collectées au sens de l’annexe 1, ch. 4, les personnes concernées doivent être informées de cette collecte et du but de l’utilisation des données. Si les coordonnées visées sont déjà connues, notamment dans un établissement de formation ou une manifestation privée, l’information porte uniquement sur le but de l’utilisation des données.
 
-<sup>2</sup> Les coordonnées doivent être immédiatement transmises par voie élecronique au service cantonal compétent qui en fait la demande, aux fins d’identification et d’information des personnes présumées infectées au sens de l’art. 33 LEp.[^24]
+<sup>2</sup> Les coordonnées doivent être immédiatement transmises par voie élecronique au service cantonal compétent qui en fait la demande, aux fins d’identification et d’information des personnes présumées infectées au sens de l’art. 33 LEp.[^30]
 
 <sup>3</sup> Les coordonnées collectées ne peuvent pas être utilisées à d’autres fins; elles sont conservées durant les 14 jours suivant la manifestation ou la visite de l’installation ou de l’établissement puis sont immédiatement détruites.
 
-###### Art. 5a[^25] Dispositions particulières pour les établissements de restauration, les bars, les boîtes de nuit, les discothèques et les salles de danse
+###### Art. 5a[^31] Dispositions particulières pour les établissements de restauration, les bars, les boîtes de nuit, les discothèques et les salles de danse
 
 <sup>1</sup> L’exploitation des établissements de restauration, des bars, des boîtes de nuit, des discothèques et des salles de danse est interdite.
 
@@ -178,22 +200,40 @@ L’interdiction ne s’applique pas aux établissements suivants:
 
 - a. les établissements qui proposent de la nourriture et des boissons à l’emporter ou qui livrent des repas à domicile;
 - b.
+  les établissements de restauration, les bars et les boîtes de nuit, y compris les établissements de restauration à l’emporter, pour autant qu’ils proposent des places assises pour la consommation de nourriture et de boissons exclusivement à l’extérieur; sont réputés espaces extérieurs les terrasses et les autres endroits à l’extérieur d’un bâtiment qui, pour être suffisamment aérés:
+  - 1. ne sont pas couverts, ou
+  - 2. sont couverts, mais ouverts sur au moins la moitié de leurs côtés;
+- c.
   les restaurants d’entreprise qui servent exclusivement le personnel travaillant dans l’entreprise concernée et dont le plan de protection prévoit les mesures suivantes pour la distribution et la consommation de nourriture et de boissons:
   - 1. obligation de consommer assis,
-  - 2. obligation de respecter la distance requise entre chaque personne qui consomme;
-- c. les cantines et les structures de jour des écoles obligatoires qui servent exclusivement les élèves, les membres du corps enseignant et les employés de l’école;
+  - 2. obligation de respecter la distance requise entre chaque personne ou installation de séparations efficaces;
 - d.
-  les établissements de restauration et les bars réservés aux clients des hôtels; pour ceux-ci les règles suivantes s’appliquent:
-  - 1. chaque table ne peut accueillir que 4 personnes au maximum, à l’exception des familles avec enfants,
-  - 2. les clients sont tenus de s’asseoir, en particulier, ils ne peuvent consommer nourriture et boissons qu’assis,
-  - 3. la distance requise entre les groupes doit être respectée ou des séparations efficaces doivent être installées,
-  - 4. l’exploitant est tenu de collecter les coordonnées d’au moins 1 client par groupe.
+  les établissements de restauration qui accueillent à l’intérieur uniquement les chauffeurs professionnels, les professionnels qui travaillent à l’extérieur, notamment dans l’agriculture et la construction, ainsi que les artisans et les employés de service de montage; outre les mesures de protection visées à la let. c, ces établissements doivent respecter les règles suivantes:
+  - 1. ils doivent annoncer à l’autorité cantonale compétente qu’ils proposent le service mentionné,
+  - 2. ils peuvent servir uniquement les clients qui ont réservé leur place; font exception les chauffeurs professionnels,
+  - 3. ils doivent collecter les coordonnées de tous les clients;
+- e. les cantines et les structures de jour des écoles obligatoires qui servent exclusivement les élèves, les membres du corps enseignant et les employés de l’école;
+- f. les établissements de restauration et les bars réservés aux clients des hôtels.
 
-<sup>3</sup> Les établissements visés à l’al. 2, let. a et d, peuvent rester ouverts entre 6 h 00 et 23 h 00.
+<sup>3</sup>
 
-###### Art. 5a<sup>bis</sup>[^26]
+Les établissements visés à l’al. 2, let. b et f, sont soumis aux règles suivantes:
 
-###### Art. 5b[^27] Dispositions particulières pour les stations de sports d’hiver
+- a. chaque table ne peut accueillir que 4 personnes au maximum, à l’exception des familles avec enfants;
+- b. les clients sont tenus de s’asseoir; en particulier, ils ne peuvent consommer nourriture et boissons qu’assis;
+- c. la distance requise entre les groupes doit être respectée ou des séparations efficaces doivent être installées;
+- d. l’exploitant est tenu de collecter les coordonnées de tous les clients; font exception les coordonnées des enfants accompagnés de leurs parents.
+
+<sup>4</sup>
+
+Les horaires d’ouverture suivants s’appliquent:
+
+- a. les établissements visés à l’al. 2, let. a, b et f, doivent rester fermés entre 23 h et 6 h;
+- b. les établissements visés à l’al. 2, let. c et d, ne peuvent rester ouverts que pendant les heures usuelles des repas et doivent dans tous les cas rester fermés entre 22 h et 6 h; font exception les établissements de restauration des entreprises qui pratiquent le travail en équipes 24 heures sur 24.
+
+###### Art. 5a<sup>bis</sup>[^32]
+
+###### Art. 5b[^33] Dispositions particulières pour les stations de sports d’hiver
 
 <sup>1</sup> Les communes qui disposent de domaines skiables et qui sont très fréquentées (stations de sports d’hiver) doivent élaborer et mettre en œuvre un plan de protection qui prévoit des mesures visant à garantir le respect des règles en matière de distance et à éviter les rassemblements dans l’espace public.
 
@@ -206,7 +246,7 @@ Le plan de protection doit prévoir notamment les éléments suivants:
 - c. l’adresse des locaux où les tests COVID-19 peuvent être effectués;
 - d. le déploiement de personnel qui surveille le respect des mesures.
 
-###### Art. 5c[^28] Dispositions particulières pour les exploitants de domaines skiables
+###### Art. 5c[^34] Dispositions particulières pour les exploitants de domaines skiables
 
 <sup>1</sup> Par domaine skiable, on entend l’ensemble des installations de transport d’un exploitant, y compris les pistes de ski, les pistes de luge et les autres installations de sports de neige qui en font partie.
 
@@ -241,44 +281,52 @@ Les cantons contrôlent régulièrement si le plan de protection est mis en œuv
 - a. l’exploitant ne met pas correctement en œuvre le plan de protection après un premier avertissement;
 - b. l’une des conditions visées à l’al. 3, let. a à d, n’est plus remplie.
 
-###### Art. 5d[^29] Dispositions particulières pour les installations et les établissements des domaines de la culture, du divertissement, des loisirs et du sport
+###### Art. 5d[^35] Dispositions particulières pour les installations et les établissements des domaines de la culture, du divertissement, des loisirs et du sport
 
 <sup>1</sup>
 
-Les espaces intérieurs accessibles au public des installations et des établissements des domaines de la culture, du divertissement, des loisirs et du sport sont fermés au public; font exception:
+Les espaces intérieurs accessibles au public des installations et des établissements des domaines de la culture, du divertissement, des loisirs et du sport peuvent être ouverts au public à condition que le port obligatoire du masque conformément à l’art. 3*b* et le respect de la distance requise puissent être garantis. Font exception:
 
-- a. les musées, les bibliothèques et les archives;
-- b. les installations d’équitation;
-- c. les installations dans les hôtels, pour autant qu’elles soient réservées aux clients des hôtels;
-- d. les installations utilisées pour les manifestations et activités autorisées en vertu des art. 6, al. 1, et 6*e* à 6*g*.
+- a. les installations utilisées pour des activités dans les domaines de la formation, du sport et de la culture ainsi que pour l’animation socioculturelle enfance et jeunesse, à condition qu’il ne soit pas obligatoire de porter un masque ou de respecter la distance requise en vertu des art. 6*e* à 6*g*;
+- b. les installations dans les hôtels, pour autant qu’elles soient réservées aux clients des hôtels.
 
-<sup>2</sup> Les espaces intérieurs des installations et des établissements qui sont nécessaires à l’utilisation des espaces extérieurs, tels que entrées, installations sanitaires et vestiaires, peuvent demeurer ouverts.
+<sup>2</sup> Peuvent demeurer ouverts les espaces intérieurs, tels que les entrées, les installations sanitaires et les vestiaires, des installations et des établissements fermés au public en vertu de l’al. 1, lorsqu’ils sont nécessaires à l’utilisation des espaces extérieurs.
 
-###### Art. 5e et 5f[^30]
+###### Art. 5e et 5f[^36]
 
-###### Art. 6[^31] Dispositions particulières pour les manifestations et les foires
+###### Art. 6[^37] Dispositions particulières pour les manifestations et les foires
 
 <sup>1</sup>
 
-Les manifestations sont interdites. Sont exceptées:
+Les manifestations de plus de 15 personnes sont interdites. Cette limite ne s’applique pas:[^38]
 
-- a. les manifestations prévues à l’art. 6*c*;
-- b. les manifestations visant la libre formation de l’opinion politique jusqu’à 50 personnes;
-- c. les procédures des autorités judiciaires et des autorités de conciliation;
-- d. les manifestations religieuses jusqu’à 50 personnes;
-- e. les funérailles dans le cercle familial et dans le cercle amical restreint;
-- f. les manifestations dans le domaine de la formation autorisées en vertu de l’art 6*d*;
-- g. les manifestations sans public dans les domaines du sport et de la culture au sens des art. 6*e* et 6*f*, al. 2 et 3;
-- h. les manifestations dans le cercle familial et entre amis au sens de l’al. 2;
-- i. les réunions de groupes d’entraide établis dans les domaines de la lutte contre la dépendance et de la santé psychique jusqu’à 10 personnes.
+- a. aux manifestations prévues à l’art. 6*c*;
+- b. aux manifestations visant la libre formation de l’opinion politique jusqu’à 50 personnes;
+- c. aux procédures des autorités judiciaires et des autorités de conciliation;
+- d. aux manifestations religieuses jusqu’à 50 personnes;
+- e. aux funérailles dans le cercle familial et dans le cercle amical restreint;
+- f. aux manifestations dans le domaine de la formation autorisées en vertu de l’art 6*d*;
+- g.[^39] aux manifestations dans les domaines du sport et de la culture au sens des art. 6*e*, al. 1, et 6*f*, al. 2 et 3;
+- h.[^40] aux manifestations organisées dans le cadre des activités autorisées en vertu de l’art. 6*g*;
+- i.[^41] aux manifestations organisées avec du public visées à l’al. 1<sup>bis</sup>.
 
-<sup>2</sup> Les manifestations organisées dans le cercle familial et entre amis (manifestations privées) sont limitées à 10 personnes à l’intérieur et à 15 personnes à l’extérieur.[^32] L’obligation d’élaborer et de mettre en œuvre un plan de protection ne s’applique pas.
+<sup>1bis</sup>
+
+Les manifestations organisées avec du public sont soumises aux règles suivantes:
+
+- a. les manifestations organisées à l’intérieur sont limitées à un public de 50 personnes et celles organisées à l’extérieur à un public de 100 personnes;
+- b. un tiers au maximum des places assises disponibles peuvent être occupées par le public;
+- c. les personnes doivent rester assises pour toute la durée de la manifestation, y compris durant les pauses, à moins qu’elles aient des raisons impérieuses de se lever; un siège doit être attribué à chaque personne;
+- d. l’exploitation des établissements de restauration, y compris des établissements de restauration à l’emporter, est interdite;
+- e. la consommation de nourriture et de boissons est interdite.[^42]
+
+<sup>2</sup> Les manifestations organisées dans le cercle familial et entre amis (manifestations privées) qui n’ont pas lieu dans des installations ou des établissements accessibles au public sont limitées à 10 personnes à l’intérieur et à 15 personnes à l’extérieur. Seul l’art. 3 s’applique; l’obligation d’élaborer et de mettre en œuvre un plan de protection ne s’applique pas.[^43]
 
 <sup>3</sup> L’organisation de foires dans des espaces clos est interdite.
 
-###### Art. 6a et 6b[^33]
+###### Art. 6a et 6b[^44]
 
-###### Art. 6c[^34] Dispositions particulières pour les assemblées de corporations politiques, les manifestations politiques ou de la société civile et les récoltes de signatures
+###### Art. 6c[^45] Dispositions particulières pour les assemblées de corporations politiques, les manifestations politiques ou de la société civile et les récoltes de signatures
 
 <sup>1</sup>
 
@@ -286,73 +334,80 @@ Le nombre de personnes n’est pas limité pour les manifestations suivantes:
 
 - a. les assemblées législatives aux niveaux fédéral, cantonal et communal;
 - b. les assemblées de corporation de droit public ne pouvant être reportées;
-- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^35].
+- c. les assemblées nécessaires à l’accomplissement des fonctions officielles des bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^46].
 
 <sup>2</sup> Les art. 4 à 6 ne s’appliquent ni aux manifestations politiques ou de la société civile ni aux récoltes de signatures. Les participants sont tenus de porter un masque facial; les exceptions prévues à l’art. 3*b*, al. 2, let. a et b, s’appliquent toutefois.
 
-###### Art. 6d[^36] Dispositions particulières pour les établissements de formation
+###### Art. 6d[^47] Dispositions particulières pour les établissements de formation
 
 <sup>1</sup>
 
-Les activités présentielles sont interdites dans les établissements de formation. Sont exemptés de cette règle:
+Les activités organisées dans les établissements de formation sont soumises aux règles suivantes:
 
-- a. les écoles obligatoires et les écoles du niveau secondaire II, y compris les examens y relatifs;
-- b. les cours particuliers;
-- c.
-  les activités suivantes si la présence sur place est nécessaire:
-  - 1. les activités didactiques qui sont indispensables pour la filière de formation,
-  - 2. les examens en lien avec les filières de formation, dans le domaine de la formation professionnelle supérieure ou pour l’obtention d’un certificat officiel.[^37]
-
-<sup>1bis</sup> Dans des cas dûment fondés, le nombre des participants aux examens visés l’al. 1 peut être supérieur à 50.[^38]
-
-<sup>2</sup> Les enfants et les adolescents du degré secondaire II ainsi que le corps enseignant et les autres membres du personnel de ces écoles sont tenus de porter un masque facial lors d’activités présentielles. Font exception les situations où le port du masque compliquerait considérablement l’enseignement.
-
-<sup>3</sup> ...[^39]
-
-<sup>4</sup> ...[^40]
-
-###### Art. 6e[^41] Dispositions particulières pour le domaine du sport
-
-<sup>1</sup>
-
-Dans le domaine du sport, les activités sportives suivantes sont autorisées:
-
-- a. les activités sportives d’enfants et d’adolescents nés en 2001 ou après, y compris les compétitions sans public;
-- b. les activités sportives qui n’impliquent pas de contact physique et qui sont pratiquées en plein air à titre individuel ou en groupes d’au maximum 15 personnes, pour les personnes nées en 2000 ou avant, si les personnes concernées portent un masque facial ou respectent la distance requise; les compétitions sont interdites;
-- c. les activités d’entraînement et les compétitions de sportifs d’élite qui détiennent un passeport de performance national ou régional de Swiss Olympic (*Swiss Olympic Card*) ou qui font partie d’un cadre national d’une fédération sportive nationale et qui s’entraînent seuls, en groupes de 15 personnes au plus ou dans des équipes de compétition fixes;
-- d. les activités d’entraînement et les matches d’équipes appartenant à une ligue professionnelle ou semi-professionnelle ou à une ligue nationale espoir; si les matches ont lieu au niveau professionnel ou semi-profesionnel dans une ligue dʼun seul des deux sexes, les activités dʼentraînement et les matches sont également autorisés dans la ligue correspondante de lʼautre sexe.
-
-<sup>2</sup> Pour les activités sportives en groupes d’au maximum 5 personnes au sens de l’al. 1, let. a et b, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas obligatoire.
-
-###### Art. 6f[^42] Dispositions particulières pour le domaine de la culture
-
-<sup>1</sup> Pour l’exploitation des musées, des bibliothèques et d’autres institutions culturelles comparables, seule s’applique l’obligation d’un plan de protection au sens de l’art. 4.
+- a. les activités présentielles réunissant plus de 50 personnes sont interdites;
+- b. les locaux où se déroulent les activités ne doivent pas être remplis à plus de 1/3 de leur capacité.
 
 <sup>2</sup>
 
-Dans le domaine de la culture, les activités suivantes, y compris les représentations sans public et l’utilisation des installations et établissements nécessaires aux activités, sont autorisées:
+Sont exemptées des restrictions visées à l’al. 1:
 
-- a.
-  dans le domaine non professionnel:
-  - 1. les activités d’enfants et d’adolescents nés en 2001 ou après,
-  - 2. les activités exercées à titre individuel de personnes nées en 2000 ou avant,
-  - 3. les activités exercées dans des espaces clos en groupes d’au maximum 5 personnes nées en 2000 ou avant, si celles-ci portent un masque facial et respectent la distance requise; elles peuvent renoncer au masque dans de grands locaux, pour autant que des règles supplémentaires en matière de distance et la limitation des capacités soient appliquées,
-  - 4. les activités en plein air en groupes d’au maximum 15 personnes nées en 2000 ou avant, si celles-ci portent un masque facial ou respectent la distance requise;
-- b. dans le domaine professionnel: les activités d’artistes ou d’ensembles.
+- a. les écoles obligatoires et les écoles du degré secondaire II, y compris les examens qui s’y déroulent;
+- b.
+  les activités suivantes si la présence sur place est nécessaire:
+  - 1. les activités didactiques qui sont indispensables pour la filière de formation,
+  - 2. les examens en lien avec les filières de formation, dans le domaine de la formation professionnelle supérieure ou pour l’obtention d’un certificat officiel.
 
 <sup>3</sup>
 
-Les activités de chant sont soumises aux règles suivantes:
+Exception faite de l’école obligatoire, le port du masque est obligatoire lors d’activités présentielles. Cette obligation ne s’applique pas:
 
-- a. dans le domaine non professionnel, il est interdit de chanter en groupe en dehors du cercle familial ou d’avoir des activités de chœurs ou impliquant des chanteurs; font exception le chant d’enfants et d’adolescents nés en 2001 ou après et le chant dans le cadre de cours individuels; les représentations en public sont interdites;
+- a. aux personnes visées à l’art. 3*b*, al. 2, let. b;
+- b. aux situations dans lesquelles le port du masque compliquerait considérablement l’enseignement.
+
+###### Art. 6e[^48] Dispositions particulières pour le domaine du sport
+
+<sup>1</sup>
+
+Les activités sportives suivantes sont autorisées:
+
+- a. les activités sportives d’enfants et d’adolescents nés en 2001 ou après, y compris les compétitions sans public;
 - b.
-  dans le domaine professionnel:
-  - 1. l’organisation de représentations en public impliquant des chœurs est interdite,
-  - 2. l’organisation de répétitions et de représentations impliquant des chanteurs n’est admise que si le plan de protection prévoit des mesures de protection spécifiques.
+  les activités sportives, y compris les compétitions sans public, qui sont pratiquées à titre individuel ou en groupes de 15 au plus par des personnes nées en 2000 ou avant:
+  - 1. en plein air: à condition de porter un masque facial ou de respecter la distance requise,
+  - 2. à l’intérieur: à condition de respecter tant les limites de capacité fixées à l’annexe 1, ch. 3.1<sup>bis</sup>, let. f, que le port du masque et la distance requise; il est possible de renoncer au port du masque lorsque cela est nécessaire pour exercer l’activité, que les espaces disponibles satisfont aux exigences plus élevées fixées à l’annexe 1, ch. 3.1<sup>quater</sup>, et que les coordonnées sont collectées conformément à l’art. 5;
+- c.
+  les activités d’entraînement et les compétitions de sportifs d’élite:
+  - 1. qui détiennent un passeport de performance national ou régional de Swiss Olympic (*Swiss Olympic Card*) ou font partie d’un cadre national d’une fédération sportive nationale, et
+  - 2. qui s’entraînent seuls, en groupes de 15 personnes au plus ou dans des équipes de compétition fixes;
+- d. les activités d’entraînement et les matches d’équipes appartenant à une ligue professionnelle ou semi-professionnelle ou à une ligue nationale espoir; si les matches ont lieu au niveau professionnel ou semi-professionnel dans une ligue d’un seul des deux sexes, les activités d’entraînement et les matches sont également autorisés dans la ligue correspondante de l’autre sexe.
 
-<sup>4</sup> Pour les manifestations visées à l’al. 2, let. a, regroupant au maximum 5 personnes, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas obligatoire.
+<sup>2</sup> Pour les activités sportives en groupes de 5 personnes au plus au sens de l’al. 1, let. a et b, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas obligatoire.
 
-###### Art. 6g[^43] Dispositions particulières pour l’animation socioculturelle enfance et jeunesse
+###### Art. 6f[^49] Dispositions particulières pour le domaine de la culture
+
+<sup>1</sup> Pour l’exploitation des musées, des bibliothèques et d’autres institutions culturelles comparables, seules s’appliquent l’obligation d’un plan de protection au sens de l’art. 4 et les dispositions de l’art. 5*d*, al. 1.
+
+<sup>2</sup>
+
+Dans le domaine non professionnel de la culture, les activités suivantes sont autorisées, à l’exception des représentations avec du public:
+
+- a. les activités d’enfants et d’adolescents nés en 2001 ou après;
+- b. les activités exercées à titre individuel par des personnes nées en 2000 ou avant;
+- c. les activités exercées à l’intérieur en groupes de 15 personnes au plus nées en 2000 ou avant, à condition de respecter tant les limites de capacité fixées à l’annexe 1, ch. 3.1<sup>bis</sup>, let. f, que le port du masque facial et la distance requise; il est possible de renoncer au masque lorsque cela est nécessaire pour exercer l’activité, que les espaces disponibles satisfont aux exigences plus élevées fixées à l’annexe 1, ch. 3.1<sup>ter</sup>, et que les coordonnées sont collectées conformément à l’art. 5;
+- d. les activités en plein air en groupes de 15 personnes au plus nées en 2000 ou avant, si celles-ci portent un masque facial ou respectent la distance requise.
+
+<sup>3</sup>
+
+Dans le domaine professionnel de la culture, toutes les activités d’artistes ou d’ensembles sont autorisées. Les activités de chant sont soumises aux règles suivantes:
+
+- a. les représentations de chœurs avec du public sont interdites;
+- b. les répétitions et les représentations impliquant des chanteurs ne sont admises que si le plan de protection prévoit des mesures de protection spécifiques.
+
+<sup>4</sup> Pour les manifestations visées à l’al. 2, let. a, c et d, regroupant 5 personnes au plus, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas obligatoire.
+
+###### Art. 6g[^50] Dispositions particulières pour l’animation socioculturelle enfance et jeunesse
+
+<sup>1</sup>
 
 Les activités des organisations et des institutions de l’animation socioculturelle enfance et jeunesse sont autorisées lorsqu’elles remplissent les conditions suivantes:
 
@@ -360,24 +415,26 @@ Les activités des organisations et des institutions de l’animation sociocultu
 - b. un professionnel accompagne les activités des enfants et des adolescents;
 - c.
   le plan de protection mentionne:
-  - 1. les activités autorisées; sont de toute façon exclus les fêtes, les manifestations de danse et la distribution de nourriture et de boissons,
+  - 1. les activités autorisées;
   - 2. le nombre maximal autorisé des enfants et des adolescents.
+
+<sup>2</sup> Sont de toute façon interdites les manifestations de danse et la distribution de nourriture et de boissons à l’intérieur.
 
 ###### Art. 7 Allégements accordés par les cantons
 
 <sup>1</sup>
 
-L’autorité cantonale compétente peut autoriser des allègements par rapport aux règles visées à l’art. 4, al. 2 à 4, et aux art. 6 à 6*f* si:[^44]
+L’autorité cantonale compétente peut autoriser des allègements par rapport aux règles visées à l’art. 4, al. 2 à 4, et aux art. 6 à 6*f* si:[^51]
 
 - a. des intérêts publics prépondérants l’exigent;
-- a<sup>bis</sup>.[^45] la situation épidémiologique dans le canton ou la région concernée le permet, en fonction des indicateurs visés à l’art. 8, al. 1, let. a, et que
-- b.[^46] l’organisateur ou l’exploitant présente un plan de protection au sens de l’art. 4 qui comprend des mesures spécifiques permettant d’empêcher la propagation du COVID-19 et de casser les chaînes de transmission.
+- a<sup>bis</sup>.[^52] la situation épidémiologique dans le canton ou la région concernée le permet, en fonction des indicateurs visés à l’art. 8, al. 1, let. a, et que
+- b.[^53] l’organisateur ou l’exploitant présente un plan de protection au sens de l’art. 4 qui comprend des mesures spécifiques permettant d’empêcher la propagation du COVID-19 et de casser les chaînes de transmission.
 
-<sup>2</sup> à <sup>5</sup> ...[^47]
+<sup>2</sup> à <sup>5</sup> ...[^54]
 
-<sup>6</sup> ...[^48]
+<sup>6</sup> ...[^55]
 
-###### Art. 8[^49] Mesures supplémentaires des cantons
+###### Art. 8[^56] Mesures supplémentaires des cantons
 
 <sup>1</sup>
 
@@ -406,11 +463,11 @@ Les exploitants et les organisateurs doivent:
 - a. présenter leur plan de protection aux autorités cantonales compétentes qui en font la demande;
 - b. garantir aux autorités cantonales compétentes l’accès aux installations, établissements et manifestations.
 
-<sup>1bis</sup> Les autorités cantonales compétentes vérifient régulièrement si les plans de protection sont respectés, notamment dans les stations de sports d’hiver et les domaines skiables.[^50]
+<sup>1bis</sup> Les autorités cantonales compétentes vérifient régulièrement si les plans de protection sont respectés, notamment dans les stations de sports d’hiver et les domaines skiables.[^57]
 
-<sup>2</sup> Si elles constatent qu’il n’y a pas de plan de protection suffisant ou que ce plan n’est pas ou pas complètement mis en œuvre, elles prennent immédiatement les mesures appropriées. Elles peuvent émettre un avertissement, fermer des installations ou des exploitations et interdire des manifestations ou y mettre fin.[^51]
+<sup>2</sup> Si elles constatent qu’il n’y a pas de plan de protection suffisant ou que ce plan n’est pas ou pas complètement mis en œuvre, elles prennent immédiatement les mesures appropriées. Elles peuvent émettre un avertissement, fermer des installations ou des exploitations et interdire des manifestations ou y mettre fin.[^58]
 
-<sup>3</sup> Les al. 1, let. a, et 2, 1<sup>re</sup> phrase, s’appliquenr aussi aux plans de protection des stations de sports d’hiver.[^52]
+<sup>3</sup> Les al. 1, let. a, et 2, 1<sup>re</sup> phrase, s’appliquenr aussi aux plans de protection des stations de sports d’hiver.[^59]
 
 # Section 4 Mesures de protection des employés
 
@@ -420,21 +477,21 @@ Les exploitants et les organisateurs doivent:
 
 <sup>1bis</sup>
 
-Dans les espaces clos, y compris les véhicules, où se tiennent plus d’une personne, toutes les personnes doivent porter un masque facial; cette obligation ne s’applique pas:[^53]
+Dans les espaces clos, y compris les véhicules, où se tiennent plus d’une personne, toutes les personnes doivent porter un masque facial; cette obligation ne s’applique pas:[^60]
 
-- a.[^54] ...
+- a.[^61] ...
 - b. aux activités pour lesquelles le port d’un masque est impossible pour des raisons de sécurité ou à cause du type d’activité concerné;
-- c.[^55] aux personnes exemptées du port du masque facial en vertu de l’art. 3*b*, al. 2.[^56]
+- c.[^62] aux personnes exemptées du port du masque facial en vertu de l’art. 3*b*, al. 2.[^63]
 
-<sup>2</sup> L’employeur prend d’autres mesures en vertu du principe STOP (substitution, technique, organisation, personnel), notamment la mise en place de séparations physiques, la séparation des équipes ou le port d’un masque facial dans les espaces extérieurs.[^57]
+<sup>2</sup> L’employeur prend d’autres mesures en vertu du principe STOP (substitution, technique, organisation, personnel), notamment la mise en place de séparations physiques, la séparation des équipes ou le port d’un masque facial dans les espaces extérieurs.[^64]
 
-<sup>3</sup> Lorsque la nature de l’activité le rend possible et réalisable sans efforts disproportionnés, l’employeur veille à ce que les employés remplissent leurs obligations professionnelles depuis leur domicile. Il prend les mesures organisationnelles et techniques appropriées à cette fin. Les employés n’ont droit à aucun remboursement de frais pour remplir leurs obligations professionnelles depuis leur domicile en vertu de la présente disposition.[^58]
+<sup>3</sup> Lorsque la nature de l’activité le rend possible et réalisable sans efforts disproportionnés, l’employeur veille à ce que les employés remplissent leurs obligations professionnelles depuis leur domicile. Il prend les mesures organisationnelles et techniques appropriées à cette fin. Les employés n’ont droit à aucun remboursement de frais pour remplir leurs obligations professionnelles depuis leur domicile en vertu de la présente disposition.[^65]
 
-<sup>4</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^59] s’applique en sus à la protection des employés vulnérables.[^60]
+<sup>4</sup> L’art. 27*a* de l’ordonnance 3 COVID-19 du 19 juin 2020[^66] s’applique en sus à la protection des employés vulnérables.[^67]
 
 ###### Art. 11 Exécution, contrôles et obligations de collaborer
 
-<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^61], l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^62].
+<sup>1</sup> En application des dispositions relatives à la protection de la santé fixées à l’art. 6 de la loi du 13 mars 1964 sur le travail[^68], l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur l’assurance-accidents[^69].
 
 <sup>2</sup> Les autorités d’exécution peuvent en tout temps effectuer des contrôles sans préavis dans les établissements et dans des lieux.
 
@@ -457,18 +514,18 @@ Les cantons ont l’obligation de communiquer régulièrement au Service sanitai
 
 # Section 6 Dispositions pénales
 
-###### Art. 13[^63]
+###### Art. 13[^70]
 
 Est puni de l’amende quiconque:
 
-- a.[^64] en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence les obligations qui lui incombent en vertu des art. 4, al. 1 et 2, 5*a*, 5*d*, al. 1, et 6*d* à 6*g*;
+- a.[^71] en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence les obligations qui lui incombent en vertu des art. 4, al. 1 et 2, 5*a*, 5*d*, al. 1, 6, al. 1<sup>bis</sup>, let. a à d, et 6*d* à 6*g*;
 - b. en tant qu’exploitant ou organisateur enfreint intentionnellement ou par négligence l’art. 5, al. 3, en utilisant les coordonnées collectées en vertu de l’art. 5 à d’autres fins ou en les conservant pendant plus de 14 jours suivant la manifestation ou la visite de l’installation ou de l’établissement;
 - c. exploite intentionnellement un domaine skiable sans l’autorisation requise en vertu de l’art. 5*c*, al. 2, ou en dérogeant au plan de protection approuvé;
-- d. organise intentionnellement une manifestation interdite en vertu de l’art. 6, al. 1 et 2, ou y participe;
-- e.[^65] organise intentionnellement une foire interdite en vertu de l’art. 6, al. 3;
+- d.[^72] organise intentionnellement une manifestation rassemblant plus de personnes que le nombre autorisé en vertu de l’art. 6, al. 1, 1<sup>bis</sup> ou 2, ou y participe intentionnellement;
+- e.[^73] organise intentionnellement une foire interdite en vertu de l’art. 6, al. 3;
 - f. enfreint intentionnellement ou par négligence l’art. 3*a* ou 3*b*, al. 1, en ne portant pas de masque facial dans les véhicules des transports publics, dans les espaces clos et extérieurs accessibles au public des installations et des établissements, y compris les marchés, ainsi que dans les zones d’attente des gares, des arrêts de bus et de tram et des remontées mécaniques, dans les gares, les aéroports ou d’autres zones d’accès aux transports publics, à moins qu’une exemption ne soit applicable en vertu de l’art. 3*a*, al. 1, ou 3*b*, al. 2;
 - g. enfreint intentionnellement l’interdiction de rassemblements dans l’espace public au sens de l’art. 3*c*, al. 1, ou une disposition cantonale plus stricte;
-- h.[^66] enfreint intentionnellement l’obligation de consommer assis dans un établissement de restauration ou un bar réservé aux clients d’un hôtel en vertu de l’art. 5*a*, al. 2, let. d, ch. 2;
+- h.[^74] enfreint intentionnellement l’obligation de rester assis dans un établissement de restauration ou un bar ou lors d’une manifestation en vertu de l’art. 5*a*, al. 3, let. b, ou 6, al. 1<sup>bis</sup>, let. c;
 - i. ne porte pas de masque facial intentionnellement ou par négligence en participant à une manifestation politique ou de la société civile ou à une récolte de signatures, à moins qu’une exemption ne soit applicable en vertu de l’art. 6*c*, al. 2, 2<sup>e</sup> phrase.
 
 # Section 7 Dispositions finales
@@ -477,9 +534,9 @@ Est puni de l’amende quiconque:
 
 Les ordonnances suivantes sont modifiées comme suit:
 
-...[^67]
+...[^75]
 
-###### Art. 14a[^68] Dispositions transitoires de la modification du 4 décembre 2020
+###### Art. 14a[^76] Dispositions transitoires de la modification du 4 décembre 2020
 
 <sup>1</sup> Les exploitants de domaines skiables qui ont commencé leur activité avant le 9 décembre 2020 et qui souhaitent la poursuivre ou qui souhaitent commencer leur activité avant le 22 décembre 2020 doivent déposer le plan de protection visé à l’art. 5*c*, al. 4, auprès de l’autorité cantonale compétente jusqu’au 11 décembre 2020.
 
@@ -495,15 +552,15 @@ Les ordonnances suivantes sont modifiées comme suit:
 
 <sup>2</sup> Les art. 6, al. 4, et 14, ch. 2, entrent en vigueur le 20 juin 2020 à 0 h 00.
 
-<sup>3</sup> ...[^69]
+<sup>3</sup> ...[^77]
 
-<sup>4</sup> ...[^70]
+<sup>4</sup> ...[^78]
 
-<sup>5</sup> ..*.*[^71]
+<sup>5</sup> ..*.*[^79]
 
 Annexe 1
 
-(art. 4, al. 3, et 5, al. 1)
+(art. 4, al. 3, 5, al. 1, 6*e*, al. 1, let. b, ch. 2, et 6*f*, al. 2, let. c)
 
 # Prescriptions pour les plans de protection
 
@@ -550,13 +607,25 @@ Annexe 1
       - – 25 mètres carrés par client,
       - – mais 100 clients autorisés au minimum;
   - d. dans les installations où se trouvent plusieurs magasins dont la surface totale de vente dépasse 10 000 mètres carrés (centres commerciaux), le nombre total de clients présents dans le centre commercial ne peut pas dépasser la somme du nombre de clients autorisés dans les différents magasins ouverts;
-  - e. dans les musées, les limitations visées aux let. a et c s’appliquent par analogie;
-  - f. dans les installations et établissements autres que les magasins et les musées, chaque personne doit disposer d’au moins 10 mètres carrés lorsque plusieurs personnes sont présentes dans les espaces où elles peuvent se déplacer librement; mais 5 personnes au moins sont autorisées; dans les installations et établissements d’une surface d’au maximum 30 mètres carrés, chaque personne doit disposer d’au moins 6 mètres carrés; ces exigences ne s’appliquent pas aux activités impliquant des enfants et des adolescents nés en 2001 ou après, que ce soit dans les domaines de la culture et du sport ou dans les organisations et institutions de l’animation socioculturelle enfance et jeunesse;
+  - e. ...
+  - f.
+    dans les installations et établissements autres que les magasins les règles suivantes s’appliquent:
+    - 1. chaque personne doit disposer d’au moins 10 mètres carrés lorsque plusieurs personnes sont présentes dans les espaces où elles peuvent se déplacer librement; mais 5 personnes au moins sont autorisées,
+    - 2. dans les installations et établissements d’une surface de 30 mètres carrés au plus, chaque personne doit disposer d’au moins 6 mètres carrés,
+    - 3. les règles fixées aux ch. 1 et 2 ne s’appliquent pas aux activités pratiquées par des enfants et des adolescents nés en 2001 ou après dans les domaines de la culture et du sport ou dans le cadre des organisations et institutions de l’animation socioculturelle enfance et jeunesse;
   - g. dans le cas de sièges disposés en rangées ou de manière similaire, seuls peuvent être occupés 1 siège sur 2 ou les sièges présentant un espacement équivalent.
 - 3.1<sup>ter</sup>
-  Les activités culturelles au sens de l’art. 6*f*, al. 2, let. a, ch. 3, sont soumises aux règles suivantes:
-  - a. l’espace doit être aménagé de telle sorte que chaque personne dispose d’une surface d’au moins 15 mètres carrés pour son usage exclusif ou que des séparations efficaces soient installées entre les différentes personnes;
-  - b. le local doit disposer d’une aération efficace.
+  Les activités culturelles au sens de l’art. 6*f*, al. 2, let. c, pratiquées sans masque à l’intérieur sont soumises aux règles suivantes:
+  - a. chaque personne doit disposer d’une surface d’au moins 25 mètres carrés pour son usage exclusif ou des séparations efficaces doivent être installées entre les différentes personnes;
+  - b. pour les activités qui n’impliquent ni chant, ni instruments à vent, ni efforts physiques importants et qui n’exigent pas de changer de place, la surface minimale est de 15 mètres carrés par personne;
+  - c. le local doit disposer d’une aération efficace.
+- [tab]
+  3.1<sup>quater</sup> Les activités sportives au sens de l’art. 6*e*, al. 1, let. b, ch. 2, pratiquées sans masque à l’intérieur sont soumises aux règles suivantes:
+  - a. chaque personne doit disposer d’une surface d’au moins 25 mètres carrés pour son usage exclusif ou des séparations efficaces doivent être installées entre les différentes personnes;
+  - b. pour les sports qui n’impliquent pas d’efforts physiques importants et qui n’exigent pas de changer de place, la surface minimale est de 15 mètres carrés par personne;
+  - c. dans les piscines couvertes, chaque personne doit disposer d’une surface d’eau de 25 mètres carrés;
+  - d. il ne doit pas y avoir plus de 15 personnes à la fois dans un local;
+  - e. le local doit disposer d’une aération efficace.
 - 3.2 En dérogation au ch. 3.1, dans les espaces assis, les sièges doivent être occupés ou disposés de façon à maintenir au moins une place vide ou une distance équivalente entre les sièges.
 - 3.3 Dans les établissements de restauration, les bars et les boîtes de nuit, les groupes doivent être placés aux tables de façon à ce que la distance requise entre chacun d’entre eux soit respectée.
 - 3.4 Les flux de personnes doivent être gérés de manière à pouvoir maintenir la distance requise entre toutes les personnes.
@@ -593,61 +662,69 @@ Annexe 2
 [^11]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^14]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^17]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^18]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^19]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^20]: Introduite par le ch. I de l’O du 27 janv. 2021 (Quarantaine-contact et isolement), en vigueur depuis le 8 fév. 2021 (RO 2021 60).
-[^21]: Nouvelle teneur selon le ch. II 2 de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^22]: Nouvelle teneur selon le ch. II 2 de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^23]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^25]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur du 1er mars au 30 avr. 2021 (RO 2021 110, 157).
-[^26]: Introduit par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public) (RO 2020 5377). Abrogé par le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), avec effet au 1er mars 2021 (RO 2021 110).
-[^27]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^28]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^29]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre) (RO 2020 5813). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur du 1er mars au 30 avr. 2021 (RO 2021 110, 157).
-[^30]: Introduits par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2021 (Assouplissements pour les manifestations privées, prolongation des mesures limitées dans le temps), en vigueur du 22 mars 2021 (RO 2021 157).
-[^33]: Introduits par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogés par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
-[^34]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^35]: RS 192.12
-[^36]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 2 nov. 2020 (RO 2020 4503).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^38]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^39]: Abrogé par le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), avec effet au 1er mars 2021 (RO 2021 110).
-[^40]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre), en vigueur du 22 déc. 2020 au 28 fév. 2021 (RO 2020 5813, 2021 6).
-[^41]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés) (RO 2020 4503). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur du 1er mars au 30 avr. 2021 (RO 2021 110, 157).
-[^42]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés) (RO 2020 4503). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur du 1er mars au 30 avr. 2021 (RO 2021 110, 157).
-[^43]: Introduit par le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur du 1er mars au 30 avr. 2021 (RO 2021 110, 157).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^45]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^47]: Introduits par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public) (RO 2020 5377). Abrogés par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
-[^48]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre) (RO 2020 5813). Abrogé par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^50]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^15]: Introduit par le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^16]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^20]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^21]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^22]: Introduite par le ch. I de l’O du 27 janv. 2021 (Quarantaine-contact et isolement), en vigueur depuis le 8 fév. 2021 (RO 2021 60).
+[^23]: RS 818.101.24
+[^24]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^25]: Introduit par le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^26]: Introduit par le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^27]: Nouvelle teneur selon le ch. II 2 de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^28]: Nouvelle teneur selon le ch. II 2 de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^31]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur du 19 avr. 2021 au 31 mai 2021 (RO 2021 213).
+[^32]: Introduit par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public) (RO 2020 5377). Abrogé par le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), avec effet au 1er mars 2021 (RO 2021 110).
+[^33]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^34]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^35]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre) (RO 2020 5813). Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur du 19 avr. 2021 au 31 mai 2021 (RO 2021 213).
+[^36]: Introduits par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures), en vigueur du 18 janv. au 28 fév. 2021 (RO 2021 7).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^42]: Introduit par le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^44]: Introduits par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogés par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+[^45]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+[^46]: RS 192.12
+[^47]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés) (RO 2020 4503). Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^48]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés) (RO 2020 4503). Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur du 19 avr. 2021 au 31 mai 2021 (RO 2021 213).
+[^49]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés) (RO 2020 4503). Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur du 19 avr. 2021 au 31 mai 2021 (RO 2021 213).
+[^50]: Introduit par le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins) (RO 2021 110, 157). Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur du 19 avr. 2021 au 31 mai 2021 (RO 2021 213).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^52]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^53]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^54]: Abrogée par le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), avec effet au 1er mars 2021 (RO 2021 110).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^56]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^58]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^59]: RS 818.101.24
-[^60]: Introduit par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures) (RO 2021 7). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^61]: RS 822.11
-[^62]: RS 832.20
-[^63]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Extension des dispositions pénales et introduction de la procédure de l’amende d’ordre), en vigueur du 1er fév. au 31 déc. 2021.
+[^52]: Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^54]: Introduits par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public) (RO 2020 5377). Abrogés par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
+[^55]: Introduit par le ch. I de l’O du 18 déc. 2020 (Renforcement des mesures, décembre) (RO 2020 5813). Abrogé par le ch. I de l’O du 6 janv. 2021 (Abrogation de certaines possibilités d’allégements cantonaux), avec effet au 9 janv. 2021 (RO 2021 2).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^57]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^59]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
+[^61]: Abrogée par le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), avec effet au 1er mars 2021 (RO 2021 110).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
+[^63]: Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^65]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^66]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
-[^67]: Les mod. peuvent être consultées au RO 2020 2213.
-[^68]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
-[^69]: Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
-[^70]: Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations) (RO 2020 3547). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
-[^71]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+[^65]: Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
+[^66]: RS 818.101.24
+[^67]: Introduit par le ch. I de l’O du 13 janv. 2021 (Renforcement supplémentaire des mesures) (RO 2021 7). Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
+[^68]: RS 822.11
+[^69]: RS 832.20
+[^70]: Nouvelle teneur selon le ch. I de l’O du 27 janv. 2021 (Extension des dispositions pénales et introduction de la procédure de l’amende d’ordre), en vigueur du 1er fév. au 31 déc. 2021 (RO 2021 52).
+[^71]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^72]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213, 222).
+[^73]: Nouvelle teneur selon le ch. I de l’O du 24 fév. 2021 (Prolongation des mesures limitées dans le temps et assouplissements dans les domaines des loisirs, de la culture et du sport ainsi que dans les magasins), en vigueur depuis le 1er mars 2021 (RO 2021 110).
+[^74]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021 (Assouplissements: institutions médico-sociales, établissements de restauration, manifestations, accès aux espaces intérieurs des installations des domaines de la culture, du divertissement, des loisirs et du sport), en vigueur depuis le 19 avr. 2021 (RO 2021 213).
+[^75]: Les mod. peuvent être consultées au RO 2020 2213.
+[^76]: Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020 (RO 2020 5189).
+[^77]: Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
+[^78]: Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations) (RO 2020 3547). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+[^79]: Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679). Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
