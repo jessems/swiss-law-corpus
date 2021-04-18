@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2021-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/6815/show_as_json"
+version: "2021-04-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/6820/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheits
 
 (VMWKG)
 
-vom 28.10.2020 (Fassung in Kraft getreten am 01.04.2021)
+vom 28.10.2020 (Fassung in Kraft getreten am 19.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### Art. 6 Geltungsdauer
 
-<sup>1</sup> Diese Verordnung bleibt bis 30. April 2021 um Mitternacht in Kraft; Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
+<sup>1</sup> Diese Verordnung bleibt bis 31. Mai 2021 um Mitternacht in Kraft; Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
 
 <sup>2</sup> Sollte die gesundheitliche Lage dies erfordern, kann die Geltungsdauer verlängert werden.
 
@@ -84,6 +84,7 @@ beschliesst:
 | 19.01.2021 | Art. 6 Abs. 1 | geändert | 19.01.2021 | 2021_006 |
 | 02.03.2021 | Art. 6 Abs. 1 | geändert | 01.03.2021 | 2021_028 |
 | 22.03.2021 | Art. 6 Abs. 1 | geändert | 01.04.2021 | 2021_039 |
+| 15.04.2021 | Art. 6 Abs. 1 | geändert | 19.04.2021 | 2021_046 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -96,3 +97,4 @@ beschliesst:
 | Art. 6 Abs. 1 | geändert | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 6 Abs. 1 | geändert | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 6 Abs. 1 | geändert | 22.03.2021 | 01.04.2021 | 2021_039 |
+| Art. 6 Abs. 1 | geändert | 15.04.2021 | 19.04.2021 | 2021_046 |
