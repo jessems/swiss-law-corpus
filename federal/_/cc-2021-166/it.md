@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/166"
 title: "Ordinanza del 12 marzo 2021 sulle procedure di qualificazione per la formazione professionale di base nel 2021 in relazione all’epidemia di COVID-19 (Ordinanza COVID-19 procedure di qualificazione per la formazione professionale di base 2021)"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/166/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2021-166-20210401-it-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/166/20210419/it/xml/fedlex-data-admin-ch-eli-cc-2021-166-20210419-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>sulle procedure di qualificazione <br>per la formazione professiona
 
 (Ordinanza COVID-19 procedure di qualificazione<br>per la formazione professionale di base 2021)
 
-del 12 marzo 2021 (Stato 1° aprile 2021)
+del 12 marzo 2021 (Stato 19 aprile 2021) (Stato 19 aprile 2021)
 
 La Segreteria di Stato per la formazione, la ricerca e l’innovazione (SEFRI),
 
@@ -120,7 +120,7 @@ Qualora si decida di non svolgere l’esame finale, il giudizio del campo di qua
 
 <sup>1</sup>
 
-Qualora si decida di non svolgere l’esame finale, nelle formazioni professionali di base qui di seguito la nota del campo di qualificazione «lavoro pratico» è data, in deroga alle disposizioni delle ordinanze in materia di formazione, dalla media della somma delle note della formazione professionale pratica, della conoscenza generale del ramo e dei corsi interaziendali:
+Qualora si decida di non svolgere l’esame finale, nelle formazioni professionali di base qui di seguito la nota del campo di qualificazione «lavoro pratico» è data, in deroga alle disposizioni delle ordinanze in materia di formazione, dalla media della somma delle note della formazione professionale pratica, della conoscenza generale del ramo e dei corsi interaziendali:[^5]
 
 - a. impiegato del commercio al dettaglio AFC;
 - b. assistente del commercio al dettaglio CFP.
@@ -220,3 +220,4 @@ Se nella procedura di qualificazione 2021 non si svolgono esami nei campi di qua
 [^2]: RS 412.101
 [^3]: RS 412.101.241
 [^4]: RS 412.101.241
+[^5]: La correzione del 19 apr. 2021 concerne soltanto il testo francese (RU 2021 221).

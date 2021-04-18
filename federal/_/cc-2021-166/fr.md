@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/166"
 title: "Ordonnance du 12 mars 2021relative aux procédures de qualification de la formation professionnelle initiale en 2021 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 procédures de qualification formation professionnelle initiale 2021)"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/166/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-166-20210401-fr-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/166/20210419/fr/xml/fedlex-data-admin-ch-eli-cc-2021-166-20210419-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>relative aux procédures de qualification<br>de la formation profe
 
 (Ordonnance COVID-19 procédures de qualification formation professionnelle initiale 2021)
 
-du 12 mars 2021 (Etat le 1<sup>er</sup> avril 2021)
+du 12 mars 2021 (Etat le 19 avril 2021)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
@@ -118,7 +118,7 @@ En dérogation aux dispositions de l’ordonnance sur la formation , la mention 
 
 ###### Art. 9 Calcul de la note du domaine de qualification «travaux pratiques» des formations du commerce de détail
 
-<sup>1</sup> En dérogation aux dispositions des ordonnances sur la formation pour les formations professionnelles initiales ci-après, la note du domaine du domaine de qualification «travaux pratiques» correspond, en cas de renonciation à l’examen final, à la moyenne des notes ci-après: note de la formation à la pratique professionnelle, note de connaissance générale de la branche, note de connaissance spécifique de la branche et note des cours interentreprises:
+<sup>1</sup> En dérogation aux dispositions des ordonnances sur la formation pour les formations professionnelles initiales ci-après, la note du domaine de qualification «travaux pratiques» correspond, en cas de renonciation à l’examen final, à la moyenne de la note de formation à la pratique professionnelle, note de connaissance générale de la branche et note des cours interentreprises:[^5]
 
 gestionnaire du commerce de détail CFC;
 
@@ -219,3 +219,4 @@ Si, sur décision cantonale, aucun examen n’a lieu dans les domaines de qualif
 [^2]: RS 412.101
 [^3]: RS 412.101.241
 [^4]: RS 412.101.241
+[^5]: Erratum du 19 avr. 2021 (RO 2021 221).
