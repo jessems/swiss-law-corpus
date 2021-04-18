@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.22"
 title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200938/fr"
+version: "2021-04-19"
+source: "https://www.lexfind.ch/tolv/206196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.22
 Ordonnance déclarant la situation extraordinaire à l'échelon
 cantonal
-du 28.10.2020 (version entrée en vigueur le 01.04.2021)
+du 28.10.2020 (version entrée en vigueur le 19.04.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -74,7 +74,7 @@ autres organes impliqués dans la gestion de l'épidémie et y précise, pour au
 Art. 5
 1
 Sous réserve de l'article 117 Cst., la présente ordonnance reste en vigueur
-jusqu'au 30 avril 2021, à minuit.
+jusqu'au 31 mai 2021, à minuit.
 2
 Si la situation sanitaire l'exige, sa durée de validité peut être prolongée.
 
@@ -93,8 +93,10 @@ Elément touché
 19.01.2021
 02.03.2021
 22.03.2021
+15.04.2021
 
 Acte
+Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 1
@@ -107,6 +109,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 Entrée en
 vigueur
@@ -115,6 +118,7 @@ vigueur
 19.01.2021
 01.03.2021
 01.04.2021
+19.04.2021
 
 Source (ROF depuis 2002)
 
@@ -125,6 +129,7 @@ vigueur
 19.01.2021
 01.03.2021
 01.04.2021
+19.04.2021
 
 Source (ROF depuis 2002)
 
@@ -133,6 +138,7 @@ Source (ROF depuis 2002)
 2021_006
 2021_028
 2021_039
+2021_046
 
 Tableau des modifications – Par article
 Elément touché
@@ -141,10 +147,12 @@ Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 1
 Art. 5 al. 1
+Art. 5 al. 1
 
 Type de
 modification
 acte de base
+modifié
 modifié
 modifié
 modifié
@@ -156,6 +164,7 @@ Adoption
 19.01.2021
 02.03.2021
 22.03.2021
+15.04.2021
 
 3
 
@@ -164,3 +173,4 @@ Adoption
 2021_006
 2021_028
 2021_039
+2021_046

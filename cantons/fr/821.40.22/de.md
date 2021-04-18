@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.22"
 title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200938/de"
+version: "2021-04-19"
+source: "https://www.lexfind.ch/tolv/206196/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.22
 Verordnung über die Erklärung der ausserordentlichen
 Lage auf kantonaler Ebene
-vom 28.10.2020 (Fassung in Kraft getreten am 01.04.2021)
+vom 28.10.2020 (Fassung in Kraft getreten am 19.04.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -80,7 +80,7 @@ die bei der Bewältigung der Epidemie mitwirken, in einem Beschluss fest
 und hält darin soweit nötig ihre Arbeitsweise und ihre Kompetenzen fest.
 Art. 5
 1
-Diese Verordnung bleibt bis 30. April 2021 um Mitternacht in Kraft; Artikel
+Diese Verordnung bleibt bis 31. Mai 2021 um Mitternacht in Kraft; Artikel
 117 KV bleibt vorbehalten.
 2
 Wenn es die gesundheitliche Lage erfordert, kann ihre Geltungsdauer verlängert werden.
@@ -98,9 +98,11 @@ Beschluss
 19.01.2021
 02.03.2021
 22.03.2021
+15.04.2021
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
@@ -112,6 +114,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 Inkrafttreten
 30.10.2020
@@ -119,6 +122,7 @@ Inkrafttreten
 19.01.2021
 01.03.2021
 01.04.2021
+19.04.2021
 
 Quelle (ASF seit 2002)
 2020_135
@@ -126,6 +130,7 @@ Quelle (ASF seit 2002)
 2021_006
 2021_028
 2021_039
+2021_046
 
 Inkrafttreten
 30.10.2020
@@ -133,6 +138,7 @@ Inkrafttreten
 19.01.2021
 01.03.2021
 01.04.2021
+19.04.2021
 
 Quelle (ASF seit 2002)
 2020_135
@@ -140,6 +146,7 @@ Quelle (ASF seit 2002)
 2021_006
 2021_028
 2021_039
+2021_046
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -148,9 +155,11 @@ Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
 Art. 5 Abs. 1
+Art. 5 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 geändert
@@ -162,5 +171,6 @@ Beschluss
 19.01.2021
 02.03.2021
 22.03.2021
+15.04.2021
 
 3
