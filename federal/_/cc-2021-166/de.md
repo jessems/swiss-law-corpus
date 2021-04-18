@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/166"
 title: "Verordnung vom 12. März 2021 über die Qualifikationsverfahren 2021 in den beruflichen Grundbildungen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Verordnung Qualifikationsverfahren berufliche Grundbildung 2021)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/166/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2021-166-20210401-de-xml-1.xml"
+version: "2021-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/166/20210419/de/xml/fedlex-data-admin-ch-eli-cc-2021-166-20210419-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über die Qualifikationsverfahren 2021<br>in den beruflichen Grund
 
 (Covid-19-Verordnung Qualifikationsverfahren berufliche Grundbildung 2021)
 
-vom 12. März 2021 (Stand am 1. April 2021)
+vom 12. März 2021 (Stand am 19. April 2021)
 
 Das Staatsekretariat für Bildung, Forschung und Innovation (SBFI),
 
@@ -120,7 +120,7 @@ In Abweichung von den Bestimmungen der Bildungsverordnung ergibt sich das Prädi
 
 <sup>1</sup>
 
-In Abweichung von den Bestimmungen der Bildungsverordnungen ergibt sich die Note des Qualifikationsbereichs praktische Arbeiten in den folgenden beruflichen Grundbildungen beim Absehen von der Durchführung der Abschlussprüfung aus dem Mittel der Summe der Noten für die Bildung in beruflicher Praxis, für die allgemeine Branchenkunde und für die überbetrieblichen Kurse:
+In Abweichung von den Bestimmungen der Bildungsverordnungen ergibt sich die Note des Qualifikationsbereichs praktische Arbeiten in den folgenden beruflichen Grundbildungen beim Absehen von der Durchführung der Abschlussprüfung aus dem Mittel der Summe der Noten für die Bildung in beruflicher Praxis, für die allgemeine Branchenkunde und für die überbetrieblichen Kurse:[^5]
 
 - a. Detailhandelsfachfrau/mann EFZ;
 - b. Detailhandelsassistent/in EBA.
@@ -220,3 +220,4 @@ Wird in den schulischen Qualifikationsbereichen keine Prüfung und im Qualifikat
 [^2]: SR 412.101
 [^3]: SR 412.101.241
 [^4]: SR 412.101.241
+[^5]: Die Berichtigung vom 19. April 2021 betrifft nur den französischen Text (AS 2021 221).
