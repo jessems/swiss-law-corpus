@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5212/show_as_json"
+version: "2021-04-19"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 1. April 2021)
+Vom 3. November 2020 (Stand 19. April 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -46,6 +46,10 @@ beschliesst:
 ###### § 3b \* …
 
 ###### § 3c \* …
+
+###### § 3d \* Zusätzliche Massnahmen
+
+<sup>1</sup> Der Kantonsarzt kann zur Verhinderung einer Verbreitung übertragbarer Krankheiten in der Bevölkerung eine örtlich und zeitlich begrenzte allgemeine Maskentragpflicht und/oder ein Konsumationsverbot auf öffentlichem Grund erlassen. \*
 
 ###### § 4 Maskenpflicht in Bildungseinrichtungen
 
@@ -95,6 +99,8 @@ KB 04.11.2020
 | 30.03.2021 | 01.04.2021 | § 3 | aufgehoben | KB 31.03.2021 |
 | 30.03.2021 | 01.04.2021 | § 3b | aufgehoben | KB 31.03.2021 |
 | 30.03.2021 | 01.04.2021 | § 5 | aufgehoben | KB 31.03.2021 |
+| 14.04.2021 | 19.04.2021 | § 3d | eingefügt | KB 17.04.2021 |
+| 14.04.2021 | 19.04.2021 | § 3d Abs. 1 | eingefügt | KB 17.04.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -120,6 +126,8 @@ KB 04.11.2020
 | § 3b Abs. 1, lit. b ) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 3b Abs. 1, lit. c) | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
 | § 3c | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
+| § 3d | 14.04.2021 | 19.04.2021 | eingefügt | KB 17.04.2021 |
+| § 3d Abs. 1 | 14.04.2021 | 19.04.2021 | eingefügt | KB 17.04.2021 |
 | § 4 Abs. 2, lit. a) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 4 Abs. 2, lit. b) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 4 Abs. 3 | 24.02.2021 | 01.03.2021 | eingefügt | KB 27.02.2021 |
