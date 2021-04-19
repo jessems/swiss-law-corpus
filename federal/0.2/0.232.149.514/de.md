@@ -4,8 +4,8 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Vertrag vom 22. Dezember 1978 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein über den Schutz der Erfindungspatente (Patentschutzvertrag) (mit Anlagen)"
 lang: "de"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20201006/de/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20201006-de-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20210420/de/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20210420-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,11 +19,11 @@ Vertrag zwischen der Schweizerischen <br>Eidgenossenschaft und dem Fürstentum L
 
 (Patentschutzvertrag)
 
-Abgeschlossen am 22. Dezember 1978<br>Von der Bundesversammlung genehmigt am 4. Dezember 1979[^1]<br>Ratifikationsurkunden ausgetauscht am 24. Januar 1980<br>In Kraft getreten am 1. April 1980
+Abgeschlossen am 22. Dezember 1978 <br>Von der Bundesversammlung genehmigt am 4. Dezember 1979[^1] <br>Ratifikationsurkunden ausgetauscht am 24. Januar 1980 <br>In Kraft getreten am 1. April 1980
 
-(Stand am 6. Oktober 2020)
+(Stand am 20. April 2021)
 
-Der Schweizerische Bundesrat<br>und<br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
+Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
 vom Wunsche geleitet, einen einheitlichen Schutz für Erfindungspatente in ihren beiden Ländern zu gewährleisten,
 
@@ -194,7 +194,7 @@ Dieser Vertrag ist auch anwendbar auf die vor seinem Inkrafttreten mit Wirkung f
 
 Geschehen in Vaduz in doppelter Ausfertigung in deutscher Sprache am 22. Dezember 1978.
 
-| Für die<br>Schweizerische Eidgenossenschaft: Paul Braendli | Für das<br>Fürstentum Liechtenstein: Hans Brunhart |
+| Für die <br>Schweizerische Eidgenossenschaft: Paul Braendli | Für das <br>Fürstentum Liechtenstein: Hans Brunhart |
 |---|---|
 
 Anlagen
@@ -208,6 +208,6 @@ Anlagen
 [^2]: SR 0.631.112.514
 [^3]: SR 0.232.142.2
 [^4]: SR 0.232.141.1
-[^5]: SR 0.232.01/.02/.03/.04
+[^5]: SR 0.232.01, 0.232.02, 0.232.03, 0.232.04
 [^6]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^7]: SR 0.232.149.514.1
