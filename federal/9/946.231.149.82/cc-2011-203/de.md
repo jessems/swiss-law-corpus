@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2020-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20201028/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20201028-de-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20210420/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20210420-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Libyen
 
-vom 30. März 2011 (Stand am 28. Oktober 2020)
+vom 30. März 2011 (Stand am 20. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -244,13 +244,13 @@ Anhang 5
 [^3]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^5]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011 (AS 2011 4857).
-[^6]: [AS 2011 869 961 1195]
+[^6]: [AS 2011 869, 961, 1195]
 [^7]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011 (AS 2011 4857).
 [^8]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
 [^9]: Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
 [^10]: Eingefügt durch Ziff. I 16 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 13 der V vom 4. März 2016, in Kraft seit 4. März 2016 (AS 2016 671).
 [^11]: Eingefügt durch Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^12]: [AS 2011 869 961 1195]
+[^12]: [AS 2011 869, 961, 1195]
 [^13]: AS 2011 869
 [^14]: SR 514.511
 [^15]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
