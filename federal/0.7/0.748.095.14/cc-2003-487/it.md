@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Scambio di note del 27 gennaio 2003 tra la Svizzera e il Liechtenstein relativo alla collaborazione tra le autorità svizzere e liechtensteinensi in materia di aviazione civile (con allegati)"
 lang: "it"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20201006/it/xml/fedlex-data-admin-ch-eli-cc-2003-487-20201006-it-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20210420/it/xml/fedlex-data-admin-ch-eli-cc-2003-487-20210420-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Scambio di note del 27 gennaio 2003<br>tra la Svizzera e il Liechtenstein relati
 
 Entrato in vigore il 27 gennaio 2003
 
-(Stato 6 ottobre 2020)
+(Stato 20 aprile 2021)
 
 Traduzione
 
@@ -43,7 +43,7 @@ I compiti riservati a un’autorità federale in virtù del diritto svizzero app
 - 4.[^4] la regolamentazione e la vigilanza dei servizi di sicurezza aerea, inclusi l’organizzazione dello spazio aereo, la denominazione dei fornitori del servizio, l’allestimento di carte aeronautiche, la preparazione di dati aeronautici, nonché la gestione delle frequenze di navigazione aerea conformemente alla legislazione nazionale e internazionale vigente in Svizzera;
 - 5.[^5] la definizione di misure amministrative concernenti la polizia aerea e il controllo di polizia aerea dell’aviazione liechtensteinense in connessione con gli organi di polizia aerea locali;
 - 6. la denuncia alle autorità liechtensteinensi ai fini del perseguimento delle infrazioni alle norme di polizia aerea; per quanto concerne la procedura vigono i disposti degli articoli 27–32 del Trattato di unione doganale del 29 marzo 1923 tra la Svizzera e il Liechtenstein;
-- 1. l’inchiesta amministrativa e l’interpretazione tecnica degli infortuni e inconvenienti aerei.
+- l’inchiesta amministrativa e l’interpretazione tecnica degli infortuni e inconvenienti aerei.
 
 II
 
@@ -76,14 +76,12 @@ L’Ambasciata del Principato del Liechtenstein coglie questa occasione per rinn
 
 Allegati
 
-# Elenco
-
-| **Allegato I** | – Elenco degli atti normativi federali applicabili al Principato <br>del Liechtenstein |
+| Allegato I | – Elenco degli atti normativi federali applicabili al Principato del Liechtenstein |
 |---|---|
-| **Allegato II** | – Elenco dei trattati internazionali applicabili al Principato <br>del Liechtenstein |
+| Allegato II | – Elenco dei trattati internazionali applicabili al Principato del Liechtenstein |
 
 [^1]: RU 2003 3431 FF 1992 IV 1
-[^2]: [RU 1973 973, 1998 2532, 2001 2895]
+[^2]: [RU 1973 973; 1998 2532; 2001 2895]
 [^3]: RS 0.631.112.514
 [^4]: Nuovo testo giusta il dello scambio di note del 22 dic. 2010, in vigore dal 22 dic. 2010 (RU 2011 1221).
 [^5]: Nuovo testo giusta il dello scambio di note del 22 dic. 2010, in vigore dal 22 dic. 2010 (RU 2011 1221).
