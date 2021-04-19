@@ -4,8 +4,8 @@ sr: "0.951.951.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715"
 title: "Währungsvertrag vom 19. Juni 1980 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein (mit Anlage und Briefwechsel)"
 lang: "de"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20201006/de/xml/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20201006-de-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1715_1715_1715/20210420/de/xml/fedlex-data-admin-ch-eli-cc-1981-1715_1715_1715-20210420-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Ratifikationsurkunden ausgetauscht am 26. Oktober 1981
 
 In Kraft getreten am 25. November 1981
 
-(Stand am 6. Oktober 2020)
+(Stand am 20. April 2021)
 
-Der Schweizerische Bundesrat<br>und<br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein
+Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein
 
 in Würdigung des Umstandes, dass das Fürstentum Liechtenstein den Schweizerfranken als seine Währung gesetzlich eingeführt hat, vom Wunsche getragen, einen einheitlichen Schutz des Schweizerfrankens in beiden Staaten zu gewährleisten und die währungspolitische Zusammenarbeit enger zu gestalten, haben zu ihren Bevollmächtigten ernannt:
 
@@ -161,7 +161,7 @@ Die Regierung des Fürstentums Liechtenstein und das Direktorium der Nationalban
 
 Geschehen in Bern am 19. Juni 1980 in zwei Urschriften in deutscher Sprache.
 
-| Für die<br>Schweizerische Eidgenossenschaft: E. Diez | Für das<br>Fürstentum Liechtenstein: W. Kleber |
+| Für die <br>Schweizerische Eidgenossenschaft: E. Diez | Für das <br>Fürstentum Liechtenstein: W. Kleber |
 |---|---|
 
 Briefwechsel
