@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2005-811-20191201-it-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20210420/it/xml/fedlex-data-admin-ch-eli-cc-2005-811-20210420-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI <br>sugli oggetti che vengono a contatto con le mucose, la pel
 
 (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)**[^1]**
 
-del 23 novembre 2005 (Stato 1° dicembre 2019)
+del 23 novembre 2005 (Stato 20 aprile 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -451,7 +451,7 @@ Allegato 1a
 | 95-53-4 | 612-091-00-X | 202-429-0 | o-toluidina<br>2-amminotoluene |
 | 95-80-7 | 612-099-00-3 | 202-453-1 | 4-metil-m-fenilendiammina |
 | 137-17-7 |  | 205-282-0 | 2,4,5-trimetilanilina |
-| 90-04-4 | 612-035-00-4 | 201-963-1 | o-anisidina |
+| 90-04-0 | 612-035-00-4 | 201-963-1 | o-anisidina |
 | 60-09-3 |  |  | 4-amminoazobenzene |
 | 399-95-1 | 604-028-00-X | 402-230-0 | 4-ammino-3-fluorofenolo |
 |  |  |  | 4-ammino-3-fluorofenolo |
