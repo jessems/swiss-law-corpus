@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20191201/de/xml/fedlex-data-admin-ch-eli-cc-2005-811-20191201-de-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20210420/de/xml/fedlex-data-admin-ch-eli-cc-2005-811-20210420-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über Gegenstände für den Schleimhaut-, <br>Haut- und Ha
 
 (Verordnung über Gegenstände für den Humankontakt)**<sup>[^1]</sup>**
 
-vom 23. November 2005 (Stand am 1. Dezember 2019)
+vom 23. November 2005 (Stand am 20. April 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -453,7 +453,7 @@ Anhang 1a
 | 95-53-4 | 612-091-00-X | 202-429-0 | o-Toluidin |
 | 95-80-7 | 612-099-00-3 | 202-453-1 | 4-Methyl-m-phenylendiamin |
 | 137-17-7 |  | 205-282-0 | 2,4,5-Trimethylanilin |
-| 90-04-4 | 612-035-00-4 | 201-963-1 | o-Anisidin |
+| 90-04-0 | 612-035-00-4 | 201-963-1 | o-Anisidin |
 | 60-09-3 |  |  | 4-Aminoazobenzol |
 | 399-95-1 | 604-028-00-X | 402-230-0 | 4-Amino-3-flurophenol |
 | 95-68-1 |  |  | 2,4’-Xylidin |

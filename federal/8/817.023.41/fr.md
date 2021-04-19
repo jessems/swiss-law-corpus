@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20191201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-811-20191201-fr-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20210420/fr/xml/fedlex-data-admin-ch-eli-cc-2005-811-20210420-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes
 
-(Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)**[^1]**
+(Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)[^1]
 
-du 23 novembre 2005 (Etat le 1<sup>er</sup> décembre 2019)
+du 23 novembre 2005 (Etat le 20 avril 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -342,7 +342,7 @@ Les articles de farces et attrapes et les objets analogues ne peuvent contenir d
 - a. parties métalliques;
 - b. poudre de Panama *(Quillaja saponaria)*et ses dérivés contenant des saponines;
 - c. poudre de racine de l’ellébore vert *(Helleborus viridis)*et de l’ellébore noir *(Helleborus niger);*
-- d. poudre de racine du vératre blanc *(Veratrum album)*et du vératre noir *(Ver**a**trum nigrum);*
+- d. poudre de racine du vératre blanc *(Veratrum album)*et du vératre noir *(Vera**trum nigrum);*
 - e. benzidine et ses dérivés;
 - f. o-nitrobenzaldéhyde;
 - g. sulfure d’ammonium, hydrogénosulfure d’ammonium et polysulfure d’ammonium;
@@ -453,7 +453,7 @@ Annexe 1a
 | 95-53-4 | 612-091-00-X | 202-429-0 | o-toluidine |
 | 95-80-7 | 612-099-00-3 | 202-453-1 | 4-méthyl-m-phénylènediamine |
 | 137-17-7 |  | 205-282-0 | 2,4,5-triméthylaniline |
-| 90-04-4 | 612-035-00-4 | 201-963-1 | o-anisidine |
+| 90-04-0 | 612-035-00-4 | 201-963-1 | o-anisidine |
 | 60-09-3 |  |  | 4-aminoazobenzène |
 | 399-95-1 | 604-028-00-X | 402-230-0 | 4-amino-3-fluorophénol |
 | 95-68-1 |  |  | 2,4’-xylidine |
