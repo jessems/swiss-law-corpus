@@ -4,12 +4,10 @@ sr: "0.232.149.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/284_285_285"
 title: "Trattato del 22 dicembre 1978 tra la Confederazione Svizzera e il Principato del Liechtenstein sulla protezione conferita dai brevetti d'invenzione (Trattato sui brevetti) (con All.)"
 lang: "it"
-version: "2020-10-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20201006/it/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20201006-it-xml-1.xml"
+version: "2021-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/284_285_285/20210420/it/xml/fedlex-data-admin-ch-eli-cc-1980-284_285_285-20210420-it-xml-1.xml"
 format: "akn"
 ---
-
-0.232.149.514 (Stato 6 ottobre 2020)N
 
 0.232.149.514
 
@@ -27,7 +25,7 @@ Strumenti di ratificazione scambiati il 24 gennaio 1980
 
 Entrato in vigore il 1° aprile 1980
 
-(Stato 6 ottobre 2020)
+(Stato 20 aprile 2021)
 
 Il Consiglio federale svizzero <br>e <br>Sua Altezza il Principe regnante del Liechtenstein,
 
@@ -215,6 +213,6 @@ Allegati
 [^2]: RS 0.631.112.514
 [^3]: RS 0.232.142.2
 [^4]: RS 0.232.141.1
-[^5]: RS 0.232.01¸0.232.02, 0.232.03, 0.232.04
+[^5]: RS 0.232.01,0.232.02,0.232.03,0.232.04
 [^6]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è stato tenuto conto in tutto il presente testo.
 [^7]: RS 232.149.514.1
