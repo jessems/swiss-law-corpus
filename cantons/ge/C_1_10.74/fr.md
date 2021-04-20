@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.74"
 title: "Règlement relatif à la maturité professionnelle"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201186/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/247155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31551"
 format: "pdf"
 ---
 
 rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 
-Texte en vigueur
-Dernières modifications au 4 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement relatif à la maturité
 professionnelle
@@ -69,14 +70,13 @@ Terminologie
 indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
 légal.
-Art. 4
-
-Contenus
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
-1 La maturité professionnelle comporte :
 
+Art. 4
+Contenus
+1 La maturité professionnelle comporte :
 a) une formation professionnelle initiale sanctionnée par un certificat fédéral de capacité;
 b) une formation générale approfondie qui complète la formation professionnelle initiale sanctionnée par un
 certificat de maturité professionnelle.
@@ -133,52 +133,14 @@ Les centres peuvent, avec l’approbation de l’office fédéral compétent, in
 professionnelle dans une formation menant au certificat fédéral de capacité dont la durée est réduite d’une
 année, sous réserve de conditions d’admission particulières approuvées par le conseiller d’Etat chargé du
 département.
-Art. 10
-
-Admission en maturité professionnelle pendant la formation professionnelle initiale en
-école
-1 Sont admis en maturité professionnelle les élèves issus de 11 e année du cycle d'orientation :
-a) promus de section littéraire et scientifique;
-silgeneve, 2
+Art. 10(3) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
-b) promus de section langues vivantes et communication avec une moyenne des branches principales égale
-ou supérieure à 4,5, une moyenne générale égale ou supérieure à 5,0 et une seule moyenne insuffisante
-à l'exception des mathématiques et du français.
-2 Les conditions et modalités d'admission en filière maturité professionnelle pour les élèves provenant d'un autre
-canton sont régies selon les règles d'admission prévalant dans le canton de provenance de l'élève et selon les
-accords intercantonaux.(1)
-3 Les élèves qui ne sont pas issus d'une école publique suisse ou d'une école privée membre de l'Association
-genevoise des écoles privées appliquant l'accord HarmoS peuvent être admis sous réserve de la réussite de 3
-des 4 examens suivants : français, allemand, anglais et mathématiques.(1)
-4 L'inscription aux examens d'admission en maturité professionnelle pendant la formation professionnelle
-initiale, hors apprentissage d'employé de commerce, est conditionnée par la réussite préalable d'un concours
-d'admission organisé par le centre de formation professionnelle concerné. (1)
-Art. 11
 
-Admission en filière maturité professionnelle après la formation professionnelle initiale en
-école
-1 L’admission en maturité professionnelle après la formation professionnelle initiale en école est subordonnée
-à l’obtention du certificat fédéral de capacité et aux niveaux de compétences exigés en fin de 11e année du
-cycle d'orientation, niveau littéraire et scientifique, en français, en allemand ou en italien, en anglais, en
-mathématiques et, pour la filière économie et services – type économie –, avoir obtenu un certificat fédéral de
-capacité d'employé de commerce profil E avec une moyenne générale supérieure ou égale à 4,4 ou un certificat
-fédéral de capacité de gestionnaire de commerce de détail avec 4,8 de moyenne générale et 4,0 dans les
-options économie et 2e langue étrangère.
-2 Le cas échéant, la réussite d’examens d'admission dans les différentes disciplines citées à l'alinéa 1 tient lieu
-d'équivalence au niveau de compétences exigées à l'admission.
-3 Certains acquis peuvent être reconnus selon les normes établies par le département en vue d'une dispense
-de tout ou partie des examens d'admission.
-Art. 12
-
-Admission en cours de formation en filière maturité professionnelle pendant la formation
-professionnelle initiale
-1 L'admission en cours de formation en filière maturité professionnelle pendant la formation professionnelle
-initiale est possible par prise en compte des acquis aux conditions définies dans les dispositions internes
-relatives aux transferts publiées chaque année par la direction générale de l’enseignement secondaire II.(1)
-2 Lorsque les connaissances dans une branche donnée sont attestées par un certificat ou par la direction
-générale de l'enseignement secondaire II, une dispense d'enseignement de la branche concernée peut être
-accordée sur demande.
+[Art. 11, 12](3)
 
 Chapitre III
 
@@ -208,10 +170,6 @@ en fonction des domaines d’études HES.
 3 L'ouverture des cours d'italien est subordonnée aux nombres de demandes et de places disponibles ainsi qu'à
 une attestation en principe de niveau A2, respectivement B1 en maturité professionnelle après la formation
 initiale économie et services – type économie –, selon le cadre européen commun de référence (CECR).
-silgeneve, 3
-
-rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
-
 Art. 15
 Le domaine spécifique
 1 Le domaine spécifique de maturité professionnelle comprend par orientation 2 branches dépendant des
@@ -245,6 +203,9 @@ b) pour l'orientation nature, paysage et alimentation :
 1° histoire et institutions politiques,
 2° économie et droit;
 c) pour l'orientation économie et services – type services :
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 1° histoire et institutions politiques,
 2° économie et droit;
 d) pour l'orientation économie et services – type économie :
@@ -274,9 +235,6 @@ d'études cantonal spécifique regroupant l’ensemble des orientations de matur
 a) la grille horaire de référence pour la filière;
 b) les objectifs et contenus de chaque domaine d’étude et de chaque discipline répartis par semestre de
 formation;
-silgeneve, 4
-
-rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 c) les caractéristiques du travail interdisciplinaire centré sur un projet ainsi que les conditions de mise en
 œuvre du travail interdisciplinaire dans les branches;
 d) la forme des examens finaux de la filière.
@@ -308,8 +266,12 @@ a) la note globale – moyenne arrondie à la première décimale de toutes les 
 ou supérieure à 4,0;
 b) pas plus de 2 notes de branches sont inférieures à 4,0;
 c) la somme des écarts entre les notes de branches insuffisantes et la note 4,0 est inférieure ou égale à 2,0.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 2 La note du travail interdisciplinaire ne compte pas dans la promotion semestrielle.
 3 L’élève qui ne remplit pas les conditions de promotion fixées à l’alinéa 1 :
+
 a) en filière maturité professionnelle pendant la formation professionnelle initiale, est promu provisoirement,
 par dérogation au semestre suivant. S'il ne remplit pas une seconde fois les conditions de promotion, il est
 exclu de l’enseignement menant à la maturité professionnelle;
@@ -340,9 +302,6 @@ secondaire II d’entente avec les directions d’écoles professionnelles conce
 4 Le département fixe par directive les modalités d'examens finaux communes à tous les centres, le rôle du juré
 ou d’expert aux examens de maturité professionnelle ainsi que les modalités de confection, de passation et
 d’évaluation des examens de maturité professionnelle.
-silgeneve, 5
-
-rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 Art. 21
 Rôle de la direction des centres
 1 Les directions des centres sont chargées de l’organisation et du contrôle des conditions de passation et
@@ -375,6 +334,9 @@ examen est prise en compte à part égale avec la nouvelle note d'école pour co
 branche du domaine fondamental et du domaine spécifique;
 b) si la note du travail interdisciplinaire est insuffisante, les règles suivantes s’appliquent lors de la répétition :
 1° le travail interdisciplinaire centré sur un projet doit être remanié s’il est jugé insuffisant,
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 2° si la note du travail interdisciplinaire dans les branches est inférieure à 4,0 la note d'un examen oral
 remplacera cette note d’école.
 5 L'élève peut être admis, selon les places disponibles, en tant qu'auditeur et ne refaire que les examens de
@@ -403,9 +365,6 @@ Certificat de capacité dans le domaine du commerce
 4 L’élève de formation d'employé de commerce qui a échoué à l’examen de maturité professionnelle peut obtenir
 le certificat fédéral de capacité. Les notes de maturité sont converties en notes de certificat fédéral de capacité
 selon les modalités suivantes :
-silgeneve, 6
-
-rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 a) la note de français de maturité professionnelle pour la note de langue standard du certificat fédéral de
 capacité;
 b) la note d’allemand/d’italien de maturité professionnelle pour la note de 2 e langue nationale du certificat
@@ -441,6 +400,9 @@ examinateurs, sur la base de critères préétablis.
 3 Avant de fixer la note, chaque travail doit être vu par 2 examinateurs au moins dont l’un est le maître ayant
 préparé l’élève, ou son remplaçant.
 4 Les examens écrits sont organisés dans les branches suivantes :
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 a) pour les disciplines du domaine fondamental :
 1° français,
 2° allemand/italien,
@@ -470,9 +432,6 @@ a) pour les disciplines du domaine fondamental :
 2° allemand/italien,
 3° anglais;
 b) pour les branches spécifiques suivantes :
-silgeneve, 7
-
-rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 1° pour l'orientation arts visuels et arts appliqués, la branche arts appliqués, art et culture,
 2° pour l'orientation santé et social, la branche sciences sociales (sociologie, psychologie et philosophie).
 2 Ils sont organisés et élaborés selon les prescriptions de la directive départementale.
@@ -504,7 +463,11 @@ d) la note obtenue pour le travail interdisciplinaire.
 toutes les notes listées à l'alinéa 2.
 4 Dans les branches où des examens finaux ont lieu, la note de branche, arrondie à la demi-note, se compose
 à part égale de la note d’examen et de la note d’école établie à la demi-note.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 5 La note d'examen correspond à la prestation notée ou à la moyenne des prestations d’examen dans la branche
+
 concernée, arrondie à la demi-note.
 6 Pour les branches qui ne font pas l’objet d’un examen, la note d’école arrondie à la demi-note tient lieu de
 note de branche.
@@ -538,11 +501,7 @@ Règlement de l'enseignement secondaire II et tertiaire B
 Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
 pour toute problématique non traitée par le présent règlement.
 Art. 35
-
 Clause abrogatoire
-silgeneve, 8
-
-rsGE C 1 10.74: Règlement relatif à la maturité professionnelle (RMatuPro)
 Le règlement relatif à la maturité professionnelle, du 11 janvier 1995, est abrogé.
 Art. 36
 Entrée en vigueur
@@ -557,6 +516,7 @@ professionnelle
 Modifications :
 1. n.t. : 10/2, 10/3, 10/4, 12/1
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+3. n.t. : 10; a. : 11, 12
 
 Date
 d'adoption
@@ -570,8 +530,10 @@ vigueur
 
 26.07.2017
 04.09.2018
+14.04.2021
 
 28.08.2017
 04.09.2018
+21.04.2021
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 8
