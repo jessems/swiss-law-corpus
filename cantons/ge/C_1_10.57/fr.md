@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.57"
 title: "Règlement du centre de formation professionnelle arts"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201180/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218294/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32032"
 format: "pdf"
 ---
 
 rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 
-Texte en vigueur
-Dernières modifications au 4 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation professionnelle arts
@@ -68,14 +69,17 @@ décembre 2002, qui transmet à ses étudiants les compétences dont ils ont bes
 manière autonome des responsabilités dans le secteur de la communication visuelle.
 3 Le centre est rattaché au pôle de formation arts.
 Art. 2
+
 Terminologie
-1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
+sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
 indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
 légal.
-silgeneve, 1
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
+1 Au
 
 Art. 3
 Assistance pédagogique et cours facultatifs
@@ -138,18 +142,18 @@ c) arts vivants.
 et une école supérieure.
 
 Chapitre IV
+Art. 11
 
 Coordination interne et liens avec l'extérieur
 
-Art. 11
 Coordination interne
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 La coordination interne est assurée par la direction du centre (ci-après : la direction) en collaboration avec :
 a) les doyens et/ou les maîtres adjoints;
 b) les maîtres de classe;
 c) les présidents de filière et de groupe;
-silgeneve, 2
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 d) le conseil de classe comprenant l’ensemble des maîtres enseignant dans une classe qui arrête notamment
 les résultats relatifs à la promotion et à l’obtention du certificat;
 e) les conférences partielles, par niveau, par branche ou discipline;
@@ -191,74 +195,10 @@ Chapitre I
 
 Admission
 
-Art. 14
-Classes préparatoires
-Dans la limite des places disponibles, sont admissibles en classe préparatoire les élèves issus de 11 e année
-du cycle d'orientation mentionnés aux articles 81 et 82 de la loi sur l'instruction publique, du 17 septembre 2015,
-qui, malgré un projet professionnel, n'ont pas trouvé de place d'apprentissage et n'ont pas été retenus en
-formation professionnelle initiale plein temps selon les prescriptions de l'article 16 du présent règlement.
-Art. 15
-Formation professionnelle initiale en voie duale
-Toute personne en possession d'un contrat d'apprentissage, approuvé par l'office pour l'orientation, la formation
-professionnelle et continue, d'une profession apparentée au pôle arts et dont l'enseignement est dispensé au
-centre est soumise à l'enseignement professionnel, conformément à la législation fédérale sur la formation
-professionnelle.
-Art. 16
-Formation professionnelle initiale en voie plein temps
-1 Sont admissibles en formation professionnelle initiale en école les élèves issus de 11 e année du cycle
-d'orientation.
-2 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les
-dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
-3 L'admission des élèves qui ne sont pas issus d'une école publique suisse est régie par les articles 22 à 22H
-du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
-4 Pour être admis dans les sections 2D ou 3D, tout élève doit en outre réussir le concours d'entrée. Le concours
-se déroule en plusieurs parties sur un thème imposé dans le domaine des arts. La première partie se déroule
-à domicile, la suite du concours se déroule en école.
-
-silgeneve, 3
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
-5 Le jury est composé d'enseignants du centre nommés par la direction et d'un ou plusieurs représentants de
-
-maîtres d'arts visuels du cycle d'orientation et d'autres écoles genevoises.
-6 Pour être admis dans la section arts vivants, tout élève doit en outre réussir le concours d'entrée. Le concours
-est constitué de plusieurs phases, dont une audition et un entretien.
-7 Le jury est composé d'enseignants du centre nommés par la direction. Des représentants des milieux
-professionnels peuvent être invités par la direction.
-8 Le candidat peut se présenter au maximum trois fois au concours d'entrée.
-Art. 17
-Période d'essai et prolongation
-1 Les élèves en voie plein temps ne sont admis définitivement qu’après un temps d’essai de 3 mois.
-2 La direction peut exceptionnellement prolonger le temps d'essai jusqu'à 6 mois.
-3 L'élève qui ne remplit pas les conditions de promotion au terme du temps d'essai peut être renvoyé du centre
-par la direction, sur préavis des doyens, des maîtres adjoints ou du conseil de classe. Le contrat d'apprentissage
-est alors résilié.
-4 L'élève dont le contrat est résilié à l'issue du temps d'essai, mais dont le comportement est satisfaisant, sera
-considéré comme auditeur pour l'année scolaire en cours. A ce titre, il pourra continuer à suivre les cours
-théoriques et à bénéficier des mesures de réorientation et d'accompagnement mises en place par l'école en
-collaboration avec l'office pour l'orientation, la formation professionnelle et continue.
-Art. 18
-Stagiaires
-1 Dans la mesure des places disponibles dans ses ateliers, l'école peut accepter, pour une brève période, des
-stagiaires souhaitant recevoir une information en prévision de leur orientation professionnelle. Il en va de même
-s'agissant de stagiaires souhaitant suivre temporairement un ou plusieurs cours afin d'obtenir un complément
-de formation professionnelle. Les demandes de stages sont examinées par le conseil de direction qui décide
-de leur admission.
-2 Dans la mesure des places disponibles et après examen de la demande par le conseil de direction, le centre
-peut accepter que d’anciens élèves suivent certains cours afin de maintenir une pratique professionnelle.
-Art. 19
-Maturité professionnelle
-Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la
-maturité professionnelle, du 29 juin 2016.
-Art. 20
-Formation complémentaire à un titre du degré secondaire II
-1 Est admissible en formation complémentaire à un titre du degré secondaire II l'élève en possession d'un
-certificat de maturité gymnasiale ou d'un titre jugé équivalent ou l'élève titulaire d'un certificat arts visuels de
-l'école de culture générale inscrit en maturité spécialisée arts visuels.
-2 Pour être admis, tout élève doit en outre réussir le concours d'entrée. Il consiste à la défense devant un jury
-d'un dossier préparé à domicile et d'un entretien d'admission.
-3 Le jury est composé d'enseignants du centre nommés par la direction et d'un ou plusieurs représentants de
-la Haute école d'art et de design.
+Art. 14(2) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 15, 16, 17, 18, 19, 20](2)
 
 Chapitre II
 
@@ -277,17 +217,17 @@ Art. 23
 Bulletin
 1 Au moins deux fois par année, un bulletin renseigne l’élève, ses parents et le cas échéant son employeur sur
 la qualité de son travail.
-2 Le bulletin doit être signé par les parents de l’élève mineur ou par l’élève majeur, et en voie duale par
-l'employeur.
-Art. 24
-
-Admission en 1re année des élèves en classe préparatoire
-silgeneve, 4
+Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
-1 Pour être
+2 Le bulletin doit
 
-admis en 1re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des
+être signé par les parents de l’élève mineur ou par l’élève majeur, et en voie duale par
+
+l'employeur.
+Art. 24
+Admission en 1re année des élèves en classe préparatoire
+1 Pour être admis en 1re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des
 résultats suffisants au terme de l'année scolaire. Ils doivent en outre réussir le concours d'entrée.
 2 Est promu de classe préparatoire l'élève dont :
 a) la moyenne générale est égale ou supérieure à 4,0;
@@ -349,14 +289,13 @@ formation professionnelle, du 13 décembre 2002, aux ordonnances fédérales de 
 métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
 2 Un certificat de fin d'études professionnelles théoriques est délivré à l'apprenti en entreprise qui obtient la
 moyenne générale de 4,5 au moins, moyenne constituée des notes générales annuelles obtenues durant toute
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 la formation professionnelle initiale. En cas de redoublement, seules les notes obtenues durant l'année répétée
 sont prises en considération.
 Art. 31
-
 Echec au certificat fédéral de capacité
-silgeneve, 5
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
 être admis à suivre des cours en qualité d'auditeur l'année suivante, dans la limite des places disponibles et
 pour autant qu'il ait adopté un comportement adéquat pendant sa formation et qu'il respecte le statut d'auditeur.
@@ -421,15 +360,13 @@ artistiques particulièrement remarquables peuvent être autorisés, exceptionne
 Art. 38
 Nombre de candidats
 Le nombre de places étant limité, les candidats sont départagés en fonction des résultats au test d'aptitudes.
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 Art. 39
 Organe d’admission
 1 Les membres de la commission d’admission sont désignés annuellement par la direction.
-
-silgeneve, 6
-
-rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
 2 La commission d’admission est composée d'au moins 2 enseignants du centre nommés par la direction et
-
 d’un représentant de la Haute école d’art et de design. Des artistes reconnus dans les domaines de la bande
 dessinée, de l’illustration ou du dessin de presse peuvent être invités. La commission d’admission est présidée
 par le directeur du centre, ou un membre du conseil de direction désigné par lui. La direction prend la décision
@@ -496,12 +433,12 @@ de 4,0, pas plus de 2 notes insuffisantes et pas plus de 2 points d'écart à la
 2 L’étudiant qui ne satisfait pas aux conditions d’admission au travail de diplôme peut se voir proposer un plan
 personnalisé de remédiation dont les modalités sont précisées dans les dispositions internes. Son travail de
 diplôme sera, le cas échéant, différé.
-Art. 46
-
-Durée
-silgeneve, 7
+Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
+
+Art. 46
+Durée
 Le travail de diplôme dure 1 semestre.
 Art. 47
 Enoncé du travail de diplôme
@@ -562,12 +499,14 @@ Mention
 moins.
 3 La mention est indiquée sur le complément au diplôme.
 Art. 54
+
 Délivrance du titre de designer ES
-1 Le titre de designer diplômé ES est délivré par le centre, en application de l’article 15 de l’ordonnance du
-Département fédéral de l’économie, de la formation et de la recherche concernant les conditions minimales de
-silgeneve, 8
+Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10.57: Règlement du centre de formation professionnelle arts (RCFPA)
+1 Le titre de designer diplômé ES est délivré par le centre, en application de l’article 15 de l’ordonnance du
+
+Département fédéral de l’économie, de la formation et de la recherche concernant les conditions minimales de
 reconnaissance des filières de formation et des études postdiplômes des écoles supérieures, du 11 mars 2005.
 Ce diplôme est reconnu par la Confédération.
 2 Le détenteur du diplôme est autorisé à porter le titre protégé de « designer diplômé ES », complété par
@@ -579,19 +518,20 @@ Titre IV
 
 Travaux des élèves
 
-Art. 55
-Mandats et prestation à des tiers réalisés par des élèves
+Art. 55(2) Mandats et prestation à des tiers réalisés par des élèves
 1 Les mandats, les œuvres littéraires et artistiques, les inventions et les dessins et modèles industriels réalisés
-par les élèves ou étudiants dans le cadre de l'enseignement ou d'un mandat de recherche confié au centre
-restent propriété du canton; sont réservés les droits des tiers en cas de participation de l'école à des
-programmes communs de recherche et de développement avec d'autres écoles ou avec des entreprises.
-2 Les ressources perçues en relation avec les travaux d’étudiants ou d’élèves entrent dans les ressources de
+par les élèves ou les étudiants dans le cadre de l'enseignement sont propriété de l'élève ou de l'étudiant.
+2 Les mandats, les œuvres littéraires et artistiques, les inventions et les dessins et modèles industriels réalisés
+par les élèves ou les étudiants dans le cadre d'un mandat confié au centre restent propriété du canton; sont
+réservés les droits des tiers en cas de participation de l'école à des programmes communs de recherche et de
+développement avec d'autres écoles ou avec des entreprises.
+3 Les ressources perçues en relation avec les travaux d’étudiants ou d’élèves entrent dans les ressources de
 l’école concernée.
-3 L'utilisation et la publication des travaux d'élèves, et notamment des travaux de certificat, sont subordonnés à
+4 L'utilisation et la publication des travaux d'élèves, et notamment des travaux de certificat, sont subordonnés à
 l'accord de la direction.
-4 Lorsqu’une invention faite par un étudiant dans le cadre de l’enseignement ou d’un mandat de recherche
-confié à son école présente une réelle importance économique, le département de l’instruction publique, de la
-formation et de la jeunesse(1) détermine dans quelle mesure une indemnité spéciale peut lui être allouée.
+5 Lorsqu’une invention faite par un étudiant dans le cadre de l’enseignement ou d’un mandat confié à son école
+présente une réelle importance économique, le département de l’instruction publique, de la formation et de la
+jeunesse détermine dans quelle mesure une indemnité spéciale peut lui être allouée.
 
 Titre V
 
@@ -618,9 +558,10 @@ Intitulé
 
 C 1 10.57 R du centre de formation
 professionnelle arts
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (55/4)
+2. n.t. : 14, 55; a. : 15, 16, 17, 18, 19, 20
 
 Date
 d'adoption
@@ -636,4 +577,8 @@ vigueur
 
 04.09.2018
 
-silgeneve, 9
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 8
