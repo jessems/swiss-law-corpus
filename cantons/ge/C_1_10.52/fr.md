@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.52"
 title: "Règlement du centre de formation professionnelle technique"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201177/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32012"
 format: "pdf"
 ---
 
 rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 
-Texte en vigueur
-Dernières modifications au 4 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation professionnelle
@@ -69,15 +70,17 @@ manière autonome dans leur secteur d'activités des responsabilités techniques
 matière de gestion.
 3 Le centre est rattaché au pôle de formation technique.
 Art. 2
+
 Terminologie
-1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
-indifféremment aux femmes et aux hommes.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
+sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
+indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
-
 légal.
+1 Au
+
 Art. 3
 Assistance pédagogique et cours facultatif
 1 Le centre développe des mesures d'assistance pédagogique, notamment des cours d'appui.
@@ -141,13 +144,13 @@ b) électronique;
 c) mécatronique industrielle;
 d) métiers de l'automobile;
 e) informatique.
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 
 Chapitre IV
 
 Coordination interne et liens avec l'extérieur
-silgeneve, 2
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 
 Art. 11
 Coordination interne
@@ -198,66 +201,10 @@ Chapitre I
 
 Admission
 
-Art. 15
-Préparatoire
-1 Sont admissibles en classe préparatoire les élèves issus de 11 e année du cycle d’orientation qui, malgré un
-projet professionnel, n'ont pas trouvé une place d'apprentissage.
-2 Les élèves souhaitant être admis en classe préparatoire doivent rédiger une lettre de motivation et se
-soumettre à un test d'aptitude et à un entretien.
-3 La direction de l'école du métier concerné statue sur les dossiers de candidature.
-Art. 16
-Formation professionnelle initiale en voie duale
-Toute personne en possession d'un contrat d'apprentissage, approuvé par l'office pour l'orientation, la formation
-professionnelle et continue, d'une profession apparentée au pôle technique et dont l'enseignement est dispensé
-au centre est soumise à l'enseignement professionnel conformément à la législation fédérale sur la formation
-professionnelle.
-Art. 17
-Formation professionnelle initiale en voie plein temps
-1 Sont en principe admis en 1re année de la formation en école à plein temps les élèves promus de 11 e année
-du cycle d'orientation.
-silgeneve, 3
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
-2 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les
-
-dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
-3 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par les articles 22 à 22H
-du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (1)
-4 Un test d'entrée est organisé. Dans le cas où le nombre de candidatures dépasse celui des places disponibles,
-le test se déroule sous la forme d'un concours.
-5 La procédure d'admission comporte un test d'entrée, un test d'aptitude et un entretien de motivation. Il est
-également tenu compte des résultats scolaires.
-6 La décision d'admission est rendue par la direction de l'école.
-Art. 18
-Formation en école : période d'essai et prolongation
-1 Les nouveaux élèves de la filière plein temps sont définitivement admis après un temps d'essai de 3 mois,
-moyennant l’approbation du contrat d'apprentissage par l'office pour l'orientation, la formation professionnelle
-et continue.
-2 La direction peut exceptionnellement prolonger le temps d'essai jusqu'à 6 mois.
-3 L'élève qui ne remplit pas les conditions de promotion au terme du temps d'essai peut être renvoyé du centre
-par la direction, sur préavis des doyens ou des maîtres adjoints, de la conférence des maîtres ou du médecinconseil. Le contrat d'apprentissage est alors résilié.
-4 L'élève dont le contrat est résilié à l'issue du temps d'essai, mais dont le comportement est satisfaisant, sera
-considéré comme auditeur pour l'année scolaire en cours. A ce titre, il pourra continuer à suivre les cours
-théoriques et à bénéficier des mesures de réorientation et d'accompagnement mises en place par l'école en
-collaboration avec l'office pour l'orientation, la formation professionnelle et continue.
-Art. 19
-Contrat d'auditeur
-1 Dans la mesure des places disponibles dans ses ateliers et en cours théorique, l'école peut accepter aux
-conditions des articles 18, alinéa 4, et 31, pour une période déterminée, des auditeurs souhaitant suivre
-temporairement un ou plusieurs cours afin d'obtenir un complément de formation professionnelle. Les
-demandes de stages sont examinées par le conseil de direction qui décide de l’admission.
-2 Un contrat d'auditeur est signé par la direction de l'école et le candidat. Il précise la durée et les cours
-hebdomadaires suivis par le candidat.
-Art. 20
-Maturité professionnelle
-Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la
-maturité professionnelle, du 29 juin 2016.
-Art. 21
-Formation complémentaire à un titre du degré secondaire II(1)
-1 Sont admissibles en formation complémentaire à un titre du degré secondaire II (1) les élèves en possession
-d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
-2 Un test d'entrée est organisé dans le cas où le nombre de candidatures dépasse celui des places disponibles,
-la priorité étant donnée aux porteurs d'une maturité gymnasiale.
+Art. 15(3) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 16, 17, 18, 19, 20, 21](3)
 
 Chapitre II
 
@@ -271,7 +218,11 @@ entreprise organisés par le centre.
 apprentis.
 3 Les stages font partie intégrante de la formation professionnelle initiale, au même titre que les cours théoriques
 dont ils sont le complément pratique.
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 4 Les stages doivent répondre aux exigences fixées par les ordonnances fédérales de formation propres à
+
 chaque métier ou par la direction d’école.
 Art. 23
 Coefficients et regroupement de branches
@@ -279,13 +230,8 @@ Pour le calcul de la moyenne générale, des coefficients sont attribués aux mo
 Ces coefficients sont définis dans les règlements internes propres à chaque établissement. Il en va de même
 de la classification des disciplines ou des regroupements de branches.
 Art. 24
-
 Bulletin
-silgeneve, 4
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 1 Au moins deux fois par année, un bulletin renseigne l’élève, ses parents et l'employeur pour la voie duale sur
-
 la qualité de son travail.
 2 Le bulletin doit être signé par les parents de l’élève mineur ou par l’élève majeur, et en voie duale par
 l'employeur.
@@ -303,7 +249,9 @@ Voie plein temps
 a) une moyenne générale égale ou supérieure à 4,0;
 b) une moyenne de pratique et de théorie égale ou supérieure à 4,0;
 c) aucun regroupement des branches inférieur à 4,0;
-d) au maximum une note inférieure à 3,0.
+d) au maximum une note inférieure à 3,0;
+e) une note égale ou supérieure à 4,0 dans les branches théoriques ou pratiques précisées dans les
+dispositions internes.(3)
 Art. 26
 Mention annuelle
 Un certificat annuel est décerné aux conditions suivantes :
@@ -340,29 +288,30 @@ Titre de fin d'études théoriques
 a) obtenir le certificat fédéral de capacité durant la dernière année de formation;
 b) réaliser une moyenne des branches théoriques des 2 dernières années d'études de 4,8 au minimum;
 c) atteindre une moyenne de comportement pour les 2 dernières années d'études de 4,5 au minimum.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 Titre de fin d'études théoriques et pratiques
 2 Le titre de fin d'études théoriques et pratiques est décerné aux élèves de la filière plein temps s'ils remplissent
+
 les conditions de l'alinéa 1 et s'ils obtiennent une moyenne de pratique pour les 2 dernières années d'études
 de 4,8 au minimum. Dans ce cas, ce titre remplace celui attribué selon l'alinéa 1.
 Redoublement
 3 En cas de redoublement, sous réserve des notes acquises préalablement, seules les notes obtenues durant
 l'année répétée sont prises en considération.
-Art. 31
-
 Echec au certificat fédéral de capacité ou à l’attestation fédérale de formation
 professionnelle
-silgeneve, 5
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
 être admis à suivre les cours en qualité d'auditeur l'année suivante dans la limite des places disponibles et pour
 autant qu'il ait adopté un comportement adéquat durant sa formation.
+Art. 31
+
 Art. 32
 Maturité professionnelle
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
 professionnelle, du 29 juin 2016.
 Art. 33
-Attestation de formation complémentaire à un titre du degré secondaire II(1)
+Attestation de formation complémentaire à un titre du degré secondaire II (1)
 L'attestation de formation complémentaire à un titre du degré secondaire II (1) est délivrée aux conditions
 suivantes :
 a) la moyenne générale est de 4,0 au minimum;
@@ -390,7 +339,7 @@ Art. 36
 Conditions d’admission
 1 Les candidats doivent avoir terminé avec succès un apprentissage dans une des professions correspondantes
 ou justifier d’une formation équivalente.
-2 En fonction des filières CFC, les apprentis de 3 e année au bénéfice de bons résultats scolaires peuvent
+2 En fonction des filières CFC, les apprentis de 3e année au bénéfice de bons résultats scolaires peuvent
 rejoindre la formation de technicien.
 3 Un concours d’entrée est organisé.
 Art. 37
@@ -407,7 +356,11 @@ Nombre de candidats
 Le nombre de candidats admis est limité. Il est fixé au début de chaque session, notamment en fonction des
 possibilités d'accueil de l'école.
 Art. 39
+
 Refus
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 En cas de refus, le candidat peut se présenter pour une autre session. Dans ce cas, la procédure d'admission
 est, en principe, à refaire entièrement. La direction peut toutefois exempter des candidats d'une partie des
 épreuves de la procédure.
@@ -421,11 +374,7 @@ Evaluation et calcul des moyennes
 1 L’évaluation est effectuée en appliquant le barème fédéral [Note obtenue = (nombre de points obtenus x 5 /
 nombre points total) +1].
 2 Les disciplines sont réparties dans plusieurs groupes de disciplines.
-silgeneve, 6
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 3 La moyenne générale annuelle est calculée au dixième sur la base des moyennes annuelles des groupes de
-
 disciplines, compte tenu de leurs coefficients respectifs.
 4 Les moyennes de disciplines sont calculées au dixième sur la base des notes de périodes obtenues en cours
 d’année, y compris les notes des examens récapitulatifs.
@@ -480,8 +429,13 @@ Art. 48
 Durée
 A dater de la remise de l’énoncé, la durée du travail de diplôme est fixée à 9 semaines.
 Art. 49
+
 Enoncé du travail de diplôme
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 1 L’énoncé du travail de diplôme est établi par le maître de diplôme, éventuellement en collaboration avec un
+
 collègue ou un spécialiste extérieur à l’école.
 2 Des directives spécifiques sur la conduite du travail sont jointes à l'énoncé du travail de diplôme.
 Art. 50
@@ -490,9 +444,6 @@ Défense de diplôme
 d’experts désigné par la direction du centre.
 2 Les experts sont choisis parmi les spécialistes du secteur professionnel. Le maître de diplôme et les experts
 forment le collège d’experts.
-silgeneve, 7
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 Art. 51
 Evaluation du travail de diplôme
 1 Le travail de diplôme est évalué en appliquant le barème fédéral.
@@ -546,8 +497,13 @@ a) terminé et réussi les 2 années de formation;
 b) effectué et réussi le stage;
 c) réussi le travail de diplôme.
 Art. 57
+
 Délivrance du titre de technicien ES
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 1 Le titre de technicien diplômé ES est délivré par le centre, en application de l’article 15 de l'ordonnance du
+
 Département fédéral de l’économie, de la formation et de la recherche concernant les conditions minimales de
 reconnaissance des filières de formation et des études postdiplômes des écoles supérieures, du 11 mars 2005.
 Ce diplôme est reconnu par la Confédération.
@@ -556,17 +512,13 @@ l’orientation et la spécialisation éventuelle.
 Art. 58
 Mention
 1 La mention « bien » est décernée à tout lauréat qui obtient la moyenne générale de diplôme de 5,0 au moins.
-silgeneve, 8
-
-rsGE C 1 10.52: Règlement du centre de formation professionnelle technique (RCFPT)
 2 La mention « très bien » est décernée à tout lauréat qui obtient la moyenne générale de diplôme de 5,5 au
-
 moins.
 3 Seules ces mentions peuvent être décernées. Elles sont portées systématiquement sur le diplôme.
 
 Titre IV
 
-Disposition finales et transitoires
+Dispositions finales et transitoires
 
 Art. 59
 Règlement de l'enseignement secondaire II et tertiaire B
@@ -591,6 +543,7 @@ phr. 1;
 n.t. : 17/3
 2. n.t. : rectification selon 7C/1, B 2 05
 (52/3)
+3. n.t. : 15, 25/2; a. : 16, 17, 18, 19, 20, 21
 
 Date
 d'adoption
@@ -610,4 +563,8 @@ vigueur
 
 04.09.2018
 
-silgeneve, 9
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 8
