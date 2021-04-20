@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.71"
 title: "Règlement relatif à la formation gymnasiale au collège de Genève"
 lang: "fr"
-version: "2017-08-28"
-source: "https://www.lexfind.ch/tolv/201184/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31457"
 format: "pdf"
 ---
 
 rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 
-Texte en vigueur
-Dernières modifications au 28 août 2017
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement relatif à la formation
 gymnasiale au collège de Genève
@@ -68,14 +69,14 @@ options spécifiques, options complémentaires et disciplines particulières.
 2 Les disciplines fondamentales proposées sont les suivantes : français, allemand, italien, anglais, latin,
 mathématiques (niveau normal et avancé), physique (niveau normal et avancé), biologie, chimie, histoire,
 géographie, philosophie, arts visuels, musique.
-3 Les options spécifiques pouvant être proposées sont les suivantes : grec, latin, allemand, italien, anglais,
-espagnol, physique et applications des mathématiques, biologie et chimie, économie et droit, arts visuels,
-musique.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
-4 Les options complémentaires pouvant être proposées sont les suivantes : application des mathématiques,
+3 Les options spécifiques pouvant être proposées sont les suivantes : grec, latin, allemand, italien, anglais,
 
+espagnol, physique et applications des mathématiques, biologie et chimie, économie et droit, arts visuels,
+musique.
+4 Les options complémentaires pouvant être proposées sont les suivantes : application des mathématiques,
 physique, biologie, chimie, histoire, géographie, économie et droit, philosophie, musique, arts visuels, sports,
 informatique.
 5 En raison des effectifs, un établissement du collège de Genève peut renoncer à proposer l'enseignement de
@@ -127,62 +128,20 @@ retard sur l’âge de référence pour l’année scolaire concernée.
 
 Chapitre II
 
-Conditions d’admission
+(2)
 
-Art. 12
-Admission en 12e année pour les élèves provenant du cycle d'orientation
-Sont admis en 12e année les élèves issus de 11e année du cycle d'orientation :
-a) promus de section littéraire et scientifique;
-b) promus de la section langues vivantes et communication avec une moyenne générale de 5,0, une moyenne
-des disciplines principales de 4,5 et une seule moyenne, hormis les mathématiques et le français, inférieure
-à 4,0.
-Art. 13
+Admission
 
-Admission en maturité « mention bilingue »
-silgeneve, 2
+Art. 12(2) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 13, 14, 15](2)
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
-1 Le parcours en maturité mention bilingue est destiné en priorité aux élèves non allophones qui – lors de
 
-l’admission en 12e année – satisfont aux conditions suivantes :
-Par enseignement
-a) être admissible au collège de Genève, selon les normes d’admission en vigueur;
-b) avoir obtenu une note supérieure ou égale à 4,8 en français ainsi qu'en allemand ou en anglais, en fonction
-de la langue choisie, au terme du 2e trimestre de 11e année;
-c) obtenir la note de 4,8 en français ainsi qu’en allemand ou en anglais au terme de la 11 e année.
-Par séjour
-a) être admissible au collège de Genève, selon les normes d’admission en vigueur;
-b) avoir obtenu une note supérieure ou égale à 4,5 en français ainsi qu'en allemand ou en anglais, en fonction
-de la langue choisie, au terme du 2e trimestre de 11e année;
-c) obtenir la note de 4,8 en français et en allemand ou en anglais au terme de la 11e année.
-2 Aucune dérogation n'est accordée pour l'admission en maturité mention bilingue.
-Art. 14(1) Autres cas d’admission dans les classes de 12e année
-1 Les élèves qui ne sont pas issus d'une école publique suisse ou d'une école privée membre de l'Association
-genevoise des écoles privées appliquant l'accord HarmoS sont soumis à un examen dans les disciplines
-suivantes : français, anglais et mathématiques, ainsi qu’allemand ou latin s'ils ont préalablement étudié ces
-langues.
-2 L'élève doit réussir 3 examens pour être admis.
-3 Demeurent réservées les dispositions concernant les élèves non francophones.
-Art. 15(1) Admission dans les classes de 13e, 14e et 15e années
-1 Pour être admis dans les classes de 13e, 14e et 15e années du collège de Genève, les élèves qui n'y ont pas
-accompli l'année précédente doivent :
-a) satisfaire aux conditions de transfert prévues à l'article 33 du règlement de l’enseignement secondaire II
-et tertiaire B, du 29 juin 2016;
-b) être promus d'une école de même type, reconnue par la Conférence suisse des directeurs cantonaux de
-l'instruction publique.
-2 Peuvent également être admis en 13e ou 14e année les élèves d'une autre provenance. Ils sont soumis aux 5
-examens suivants : français, mathématiques, deuxième langue nationale (allemand ou italien), troisième langue
-(allemand, italien, anglais ou latin) et, le cas échéant, l'option spécifique. Une insuffisance à l'examen d'option
-spécifique entraîne la non-admission du candidat.
-3 Sont admis les élèves qui réussissent au moins 4 examens.
-4 Un élève ne peut pas entrer en classe terminale par le biais d'un examen d'admission.
-5 Un élève exclu d'une école privée dispensant un enseignement en vue de l'obtention d'une maturité
-gymnasiale reconnue par le canton, suite à un refus de redoublement ou de dérogation, ne peut prétendre à
-l'admission au collège de Genève.
 Art. 16(1)
-Art. 17
-Appréciation des examens
-Les examens d'admission sont évalués par des appréciations (suffisant, insuffisant).
+Art. 17(2)
 
 Chapitre III
 
@@ -202,12 +161,7 @@ Art. 19
 Types de modification
 Modifications de niveaux
 1 Une modification de niveaux ne change en rien les conditions de promotion définies dans le présent règlement.
-
-silgeneve, 3
-
-rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 2 Les modifications de niveaux en mathématiques et en physique s’effectuent sans examen, à l’exception du
-
 passage de 3e mathématiques 1 (niveau normal) en 4e mathématiques 2 (niveau avancé), passage qui est
 subordonné à la présentation d’un dossier.
 Abandon de disciplines
@@ -233,10 +187,9 @@ promotion restent valables.
 du présent règlement.
 11 Une dérogation au sens de l’article 30, alinéa 1, du règlement de l’enseignement secondaire II et tertiaire B
 peut être accordée à l'élève.
-Art. 20
-Examen d'admission
+Art. 20(2) Test d'admission
 A la suite d'une modification de profil, l'élève qui choisit une discipline qu'il n'a pas étudiée l'année précédente,
-ou qu’il n’a pas étudiée dans l’option adéquate, est soumis à l'examen d'admission attestant qu'il est apte à
+ou qu’il n’a pas étudiée dans l’option adéquate, peut être soumis au test d'admission attestant qu'il est apte à
 suivre ce nouvel enseignement.
 Art. 21
 Modification de profil au terme de la 3e année
@@ -244,12 +197,17 @@ Sous réserve d'un changement de niveau en mathématiques et/ou de l’abandon d
 supplémentaire, aucune modification de profil n'est possible entre la 3 e et la 4e année.
 
 Chapitre IV
+Art. 22
 
 Conditions de promotion et d’obtention du certificat annuel
 
-Art. 22
 Notes
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 1 Toutes les disciplines d’enseignement énumérées à l’article 4 font l’objet d’une évaluation fondée sur l’échelle
+
 de notes définie dans le règlement de l’enseignement secondaire II et tertiaire B.
 2 L’année scolaire étant divisée en périodes, la note pour une période d’enseignement est établie au dixième et
 représente une moyenne des travaux effectués durant cette période.
@@ -265,25 +223,17 @@ La note annuelle pour les disciplines fondamentales est déterminée de la mani�
 Français / diction
 a) en 1re année, la note annuelle de français peut englober une note de diction. Si l’évaluation en diction n’est
 pas chiffrée, il est possible de mentionner une appréciation dans le bulletin scolaire;
-Introduction à la démarche scientifique et physique
-b) en 1re année, la note annuelle d'introduction à la démarche scientifique et de physique est la moyenne
-arithmétique des notes annuelles obtenues aux cours d'introduction à la démarche scientifique et de
-physique;
-silgeneve, 4
-
-rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 Introduction à l'économie et au droit
-c) la note annuelle est la moyenne arithmétique des notes annuelles obtenues aux cours d'introduction à
-l'économie et d'introduction au droit;
+b) la note annuelle est la moyenne arithmétique des notes annuelles obtenues aux cours d'introduction à
+l'économie et d'introduction au droit;(2)
 Arts visuels
-d) la note annuelle est constituée de la note d'arts plastiques pour deux tiers et de la note d'histoire de l'art
-pour un tiers;
+c) la note annuelle est constituée de la note d'arts plastiques pour deux tiers et de la note d'histoire de l'art
+pour un tiers;(2)
 Musique
-e) en 1re et 2e années, la note annuelle de musique est composée exclusivement de la note obtenue au cours
-de musique.
-Art. 24
-Options spécifiques composites – 2e année
-La note annuelle pour les options spécifiques composites en 2e année se calcule de la manière suivante :
+d) en 1re et 2e années, la note annuelle de musique est composée exclusivement de la note obtenue au cours
+de musique.(2)
+Art. 23A(2) Options spécifiques composites – 1re année
+La note annuelle pour les options spécifiques composites en 1re année se calcule de la manière suivante :
 Physique et application des mathématiques
 Physique
 100%
@@ -323,12 +273,58 @@ Musique
 
 2/3
 
-Instrument
+Pratique instrumentale
 
 1/3
 
-Art. 25
-Options spécifiques composites – 3e année
+Art. 24(2) Options spécifiques composites – 2e année
+La note annuelle pour les options spécifiques composites en 2 e année se calcule de la manière suivante :
+Physique et application des mathématiques
+Physique
+100%
+Application des mathématiques
+
+-----
+
+Biologie et chimie
+Biologie
+
+50%
+
+Chimie
+
+50%
+
+Economie et droit
+Economie
+
+50%
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
+Droit
+
+50%
+
+Arts visuels
+Arts plastiques
+
+2/3
+
+Histoire de l'art
+
+1/3
+
+Musique
+Musique
+
+2/3
+
+Pratique instrumentale
+
+1/3
+
+Art. 25(2) Options spécifiques composites – 3e année
 La note annuelle pour les options spécifiques composites en 3 e année se calcule de la manière suivante :
 Physique et application des mathématiques
 Physique
@@ -369,12 +365,11 @@ Musique
 
 2/3
 
-Instrument
+Pratique instrumentale
 
 1/3
 
-Art. 26
-Options spécifiques composites – 4e année
+Art. 26(2) Options spécifiques composites – 4e année
 La note annuelle pour les options spécifiques composites en 4 e année se calcule de la manière suivante :
 Physique et application des mathématiques
 Physique
@@ -384,9 +379,6 @@ Application des mathématiques
 1/3
 
 Biologie et chimie
-silgeneve, 5
-
-rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 Biologie
 
 50%
@@ -418,7 +410,7 @@ Musique
 
 2/3
 
-Instrument
+Pratique instrumentale
 
 1/3
 
@@ -429,7 +421,13 @@ suivies.
 2 Est promu par tolérance l’élève dont les résultats satisfont aux conditions suivantes :
 a) la moyenne générale est égale ou supérieure à 4,0;
 b) la somme des écarts à 4,0 des notes insuffisantes (au maximum 3 notes) ne dépasse pas 1,0.
-3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
+3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le
+
+règlement de
+
 l’enseignement secondaire II et tertiaire B.
 Art. 28
 Conditions de promotion de la 2e à la 3e année et de la 3e à la 4e année
@@ -454,7 +452,7 @@ certains enseignements à la condition d’avoir obtenu 5,0 de moyenne annuelle 
 2 Ne peuvent faire l’objet d’une dispense : les langues, les mathématiques, l’éducation physique, l’option
 spécifique et l’option complémentaire.
 3 Si toutefois la note annuelle de l’option complémentaire est supérieure ou égale à un « 5 arrondi », l’élève
-peut demander de poursuivre son option et la terminer tout en redoublant sa 3e année.
+peut demander de poursuivre son option et la terminer tout en redoublant sa 3 e année.
 4 Demeurent réservées les dispositions prévues par les articles 37 et 38 du règlement de l’enseignement
 secondaire II et tertiaire B concernant l’obtention du titre.
 5 Dans les disciplines composites, chaque note est prise en compte. Une dispense peut donc être accordée
@@ -470,15 +468,11 @@ Le collège de Genève peut délivrer des certificats de maturité mention bilin
 anglais aux élèves qui au terme de leur parcours satisfont aux conditions définies par le canton et reconnues
 par les instances fédérales.
 Art. 32
-
 Maturité mention bilingue allemand ou anglais au collège de Genève
-silgeneve, 6
-
-rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
-1 L’élève qui remplit les conditions d’admission spécifiques à la maturité mention bilingue définie à l'article 13
-
-peut demander à suivre un parcours d’enseignement bilingue en allemand ou en anglais au terme duquel il
-peut obtenir, si les conditions de réussite sont remplies, une maturité mention bilingue.
+1 L’élève qui remplit les conditions d’admission spécifiques à la maturité mention bilingue définies dans le
+règlement relatif aux admissions dans l’enseignement secondaire II, du 14 avril 2021, peut demander à suivre
+un parcours d’enseignement bilingue en allemand ou en anglais au terme duquel il peut obtenir, si les conditions
+de réussite sont remplies, une maturité mention bilingue.(2)
 2 Les parcours bilingues proposent le suivi de certains cours en allemand ou en anglais, selon le choix de la
 langue d'immersion, pour un total d'au moins 800 heures, dans les domaines scientifique et des sciences
 humaines. Les élèves ont également la possibilité d'effectuer un séjour d'une durée de 20 semaines (un
@@ -494,7 +488,12 @@ notamment par des cours en immersion, l’initiation au lexique de certaines dis
 d'immersion dans le contexte scolaire.
 2 Pour poursuivre son parcours en 2e année dans la filière bilingue, l’élève doit obtenir, à l’issue de la 1 re année,
 des moyennes supérieures ou égales à 4,5 en français et en langue d'immersion.
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 3 Pour poursuivre son parcours en 3e, puis en 4e année, l’élève doit obtenir une note supérieure ou égale à 4,5
+
 dans la langue d’immersion choisie en discipline fondamentale, ou 4,0 en option spécifique, respectivement en
 option spécifique supplémentaire.
 4 Pour les cours donnés dans la langue d'immersion, l’évaluation orale ou écrite se fait dans cette langue.
@@ -516,9 +515,24 @@ encouragé à rédiger et à présenter son travail de maturité dans la langue 
 6 Si l'élève a effectué un séjour linguistique d'une durée de 20 semaines, il suit en langue d'immersion 2
 disciplines dans le collège genevois, dont l'une en dernière année, et doit rédiger et présenter son travail de
 maturité dans la langue d'immersion.
-7 En fonction des effectifs, le séminaire de préparation au séjour de 1 re année ainsi que les cours de 3 e et 4e
+7 En fonction des effectifs, le séminaire de préparation au séjour de 1 re année ainsi que les cours de 3e et 4e
 années dans la langue d'immersion peuvent éventuellement être organisés en dehors de l'horaire scolaire, et
 conjointement par plusieurs établissements.
+Art. 34A(2) Retour de séjour
+Séjour de 20 semaines
+1 Au retour d'un séjour de 20 semaines, ayant eu lieu au 1 er semestre, l'élève est évalué uniquement sur le 2 e
+semestre, sauf pour les disciplines dont la note compose la note de maturité, pour lesquelles un examen portant
+sur le champ du 1er semestre est organisé.
+Séjour d'une année scolaire
+2 Pour le parcours avec un séjour d'une année scolaire, l'élève intègre la 3e année à son retour s'il a obtenu,
+avant son départ, une moyenne générale égale ou supérieure à 5,0 ou 19,0 de total cumulé des disciplines
+suivantes : français, mathématiques, langue 2 et langue 3. Au cours du 1er semestre de la 3e année du collège,
+l’élève est évalué dans les disciplines de 2e année dont la note constitue la note de maturité.
+3 Lorsque le séjour d'une durée d'une année scolaire a lieu en Suisse alémanique, l'élève qui n'avait pas obtenu
+avant son départ les résultats fixés à l'alinéa 2 peut être intégré en 3e année à son retour, s'il a obtenu la
+promotion dans l’établissement d’accueil, sous réserve que le programme suivi corresponde au programme de
+la 2e année au collège de Genève. Le cas échéant, les notes acquises en Suisse alémanique dans les
+disciplines correspondantes sont validées pour la maturité gymnasiale.
 Art. 35
 Dérogation
 Aucune dérogation n'est accordée pour la continuation du parcours en filière bilingue.
@@ -536,15 +550,16 @@ travail de maturité en allemand ou en anglais, ou l'élève doit avoir effectu�
 d'une année scolaire et suivi au minimum 1 discipline en langue d'immersion.
 
 Chapitre VI
+Art. 37
 
 Travail de maturité
-silgeneve, 7
+
+Travail de maturité
+Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
-
-Art. 37
-Travail de maturité
 1 Dans le courant des 2 années terminales, chaque élève doit effectuer, seul ou en équipe, un travail autonome
+
 d’une certaine importance. Ce travail fait l’objet d’un texte ou d’un commentaire rédigé et d’une présentation
 orale.
 2 Dans le cas d'un travail d'équipe, la note de chaque élève rend compte de son apport personnel.
@@ -553,10 +568,8 @@ Art. 38
 Evaluation
 1 Le travail de maturité est noté. La note vaut comme note acquise au 1 er semestre de la 4e année et entre en
 considération pour l'obtention du certificat de maturité gymnasiale.
-2 L'évaluation du travail de maturité tient compte à parts égales de la démarche de l'élève, du document écrit et
-de la présentation orale.
-3 Un travail de maturité rendu hors délai est pénalisé. Il sera considéré comme non exécuté au-delà de 24
-heures de retard.
+2 Un travail de maturité rendu hors délai est pénalisé. Il sera considéré comme non exécuté au-delà de 24
+heures de retard.(2)
 Art. 39
 Travail de maturité non exécuté
 1 En cas de travail non exécuté, la direction exige un nouveau travail de maturité, qui doit être effectué selon le
@@ -604,15 +617,15 @@ n) le travail de maturité.
 2 Dans les choix de l’option spécifique et de l’option complémentaire, certaines combinaisons sont exclues par
 l’article 9 de l’ordonnance/règlement sur la maturité gymnasiale et l'article 5 du présent règlement.
 Art. 43
-
 Session
-silgeneve, 8
-
-rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 La session d’examens de maturité a lieu chaque année au cours du mois de juin. En cas de nécessité, elle peut
 débuter à la fin du mois de mai.
 Art. 44
+
 Portée des examens
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 En référence aux dispositions fédérales et intercantonales sur la reconnaissance des certificats de maturité
 gymnasiale et à la loi sur l’instruction publique, les examens de maturité tiennent compte de l’étendue des
 connaissances des candidats, tout en intégrant la maturité d’esprit et la liberté de jugement de ces derniers.
@@ -669,16 +682,16 @@ a) pour la chimie, la note de maturité discipline fondamentale est la note annu
 discipline fondamentale ou en option spécifique;
 b) pour la physique, la note de maturité de discipline fondamentale est la note obtenue en 2 e option spécifique
 ou en 3e discipline fondamentale;
-silgeneve, 9
+c) pour la biologie, la note de maturité discipline fondamentale est la note annuelle obtenue en 3 e année, en
+discipline fondamentale ou en option spécifique;
+d) pour les arts visuels, la note de maturité discipline fondamentale est la note annuelle obtenue en 2e année,
+en discipline fondamentale ou en option spécifique;
+Source SILGENEVE PUBLIC, 9
 
 rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
-c) pour la biologie, la note de maturité discipline fondamentale est la note annuelle obtenue en 3e année, en
-discipline fondamentale ou en option spécifique;
-d) pour les arts visuels, la note de maturité discipline fondamentale est la note annuelle obtenue en 2 e année,
-en discipline fondamentale ou en option spécifique;
-e) pour la musique, la note de maturité discipline fondamentale est composée de la note annuelle obtenue
-en 2e année, en discipline fondamentale ou en option spécifique, pour deux tiers, ainsi que de la note
-d’instrument attribuée en 2e année, pour un tiers;
+e) pour la musique, la note de maturité en discipline fondamentale est composée de la note annuelle obtenue
+en 2e année, pour trois quarts, ainsi que de la note d’instrument pour un quart; la note de maturité en option
+spécifique est la note annuelle de 2e année;(2)
 f) pour l’option complémentaire, la note de maturité est la note annuelle obtenue durant la dernière année du
 cursus.
 4 La moyenne générale est la moyenne arithmétique, établie au dixième, des notes des 14 disciplines de
@@ -735,24 +748,29 @@ Règlement de l'enseignement secondaire II et tertiaire B
 Le règlement de l'enseignement secondaire II et tertiaire B est applicable à titre subsidiaire pour toute
 problématique non traitée par le présent règlement.
 Art. 57
-
 Clause abrogatoire
-silgeneve, 10
-
-rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 Le règlement relatif à la formation gymnasiale au collège de Genève, du 14 octobre 1998, est abrogé.
 Art. 58
 Entrée en vigueur
 Le présent règlement entre en vigueur le 29 août 2016.
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10.71: Règlement relatif à la formation gymnasiale au collège de Genève (RGymCG)
 
 RSG
 
 Intitulé
 
-C 1 10.71 R relatif à la formation gymnasiale
-au collège de Genève
+C 1 10.71 R relatif à la formation
+gymnasiale au collège de
+Genève
 Modifications :
 1. n.t. : 14, 15; a. : 16
+2. n. : 23A, 34A;
+n.t. : chap. II, 12, 20, 24, 25, 26, 32/1,
+51/3e;
+a. : 13, 14, 15, 17, 23/b (d. : 23/c-e >>
+23/b-d), 38/2 (d. : 38/3 >> 38/2)
 
 Date
 d'adoption
@@ -765,7 +783,9 @@ vigueur
 29.08.2016
 
 28.06.2017
+14.04.2021
 
 28.08.2017
+21.04.2021
 
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
