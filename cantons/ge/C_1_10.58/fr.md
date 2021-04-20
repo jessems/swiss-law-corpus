@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.58"
 title: "Règlement du centre de formation professionnelle commerce"
 lang: "fr"
-version: "2020-09-02"
-source: "https://www.lexfind.ch/tolv/201181/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218295/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32033"
 format: "pdf"
 ---
 
 rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 
-Texte en vigueur
-Dernières modifications au 2 septembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation professionnelle
@@ -69,15 +70,14 @@ décembre 2002, qui transmet à ses étudiants les compétences dont ils ont bes
 manière autonome dans leur secteur d'activités des responsabilités techniques et des responsabilités en
 matière de gestion.
 3 Le centre est rattaché au pôle de formation commerce.
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Art. 2
 Terminologie
 1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
 indifféremment aux femmes et aux hommes.
-silgeneve, 1
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
-
 légal.
 Art. 3
 Assistance pédagogique et cours facultatif
@@ -136,16 +136,16 @@ c) diplôme cantonal d'assistant en gestion et en administration;
 d) certificat de maturité professionnelle;
 e) attestation cantonale de formation complémentaire à un titre du degré secondaire II;
 f) diplôme d'une école supérieure.
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 
 Chapitre III
-Art. 12
 
 Coordination interne et liens avec l'extérieur
 
+Art. 12
 Coordination interne
-silgeneve, 2
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 La direction de chaque établissement accomplit son mandat en liaison avec les différents organes de
 participation du corps enseignant. Il s'agit notamment :
 a) de la conférence générale des maîtres;
@@ -174,11 +174,11 @@ m) l’Institut universitaire de formation des enseignants;
 n) l'Institut fédéral des hautes études en formation professionnelle;
 o) les conférences latine et suisse des directeurs des écoles professionnelles commerciales;
 p) les conférences latine et suisse des directeurs des écoles de commerce;
-q) l'Union du corps enseignant secondaire genevois.
+q) les partenaires sociaux.(3)
 Art. 14
 Commission de formation professionnelle
 1 Le centre participe à la commission de formation professionnelle commerce, régie par le règlement
-d’application de la loi sur la formation professionnelle, du, 17 mars 2008.
+d’application de la loi sur la formation professionnelle, du 17 mars 2008.
 2 Cette commission est composée, en plus du représentant de l'office pour l'orientation, la formation
 professionnelle et continue, de représentants de la direction du centre et de membres du corps enseignant.
 
@@ -192,113 +192,10 @@ Chapitre I
 
 Admission
 
-Art. 15
-Préparatoire
-Sont admissibles en année préparatoire, sous réserve des places disponibles, les élèves issus de 11 e année
-du cycle d'orientation :
-a) non promus de section littéraire et scientifique;
-b) non promus de section langues vivantes et communication avec une moyenne des disciplines principales
-égale ou supérieure à 3,5;
-c) promus de section communication et technologie.
-Art. 16
-Formation professionnelle initiale en voie duale
-Toute personne en possession d'un contrat d'apprentissage, approuvé par l'office pour l'orientation, la formation
-professionnelle et continue, d'une profession apparentée au pôle commerce et dont l'enseignement est
-dispensé au centre est admise à l'enseignement professionnel conformément à la législation fédérale sur la
-formation professionnelle.
-Art. 17
-Formation professionnelle initiale d'assistant de bureau en voie plein temps
-Sont admissibles en 1re année de formation professionnelle initiale d'assistant de bureau en voie plein temps,
-après avoir suivi une procédure d'admission (dossier à présenter et entretien) et selon les places disponibles,
-les élèves issus des classes du centre de formation pré-professionnelle et du service de l'accueil de
-l’enseignement secondaire II et les élèves issus de 11 e année du cycle d'orientation :(2)
-silgeneve, 3
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-a) non promus de section langues vivantes et communication;
-b) promus de section communication et technologie.
-Art. 18
-Formation professionnelle initiale d'employé de commerce en voie plein temps
-1 En principe, pour entrer en formation professionnelle initiale d'employé de commerce en voie plein temps, un
-élève ne peut avoir plus de 2 années d’avance ou de retard sur l’âge de référence pour le degré scolaire
-concerné.
-Profil de base (profil B)
-2 Sont admis au 1er semestre de formation professionnelle initiale d'employé de commerce en voie plein temps,
-profil B, les élèves issus de 11e année du cycle d'orientation :
-a) non promus de section littéraire et scientifique avec un total français, mathématiques, allemand ou anglais
-égal ou supérieur à 9,0;
-b) promus de section langues vivantes et communication;
-c) promus de section communication et technologie avec une moyenne générale égale ou supérieure à 5,0,
-une moyenne des branches principales égale ou supérieure à 4,5, au maximum une discipline inférieure à
-4,0, à l'exception du français et des mathématiques.
-Profil élargi (profil E)
-3 Sont admis au 1er semestre de formation professionnelle initiale d'employé de commerce en voie plein temps,
-profil E, les élèves issus de 11e année du cycle d'orientation :
-a) promus de section littéraire et scientifique;
-b) non promus de section littéraire et scientifique avec un total français, mathématique allemand ou anglais
-égal ou supérieur à 10,5;
-c) promus de section langues vivantes et communication avec un total allemand et anglais supérieur à 8,0.
-Art. 19
-
-Formation professionnelle initiale d'employé de commerce en voie plein temps – Autres cas
-d’admission au 1er semestre
-1 Les élèves qui ne sont pas issus d'une école publique suisse ou d'une école privée membre de l'Association
-genevoise des écoles privées appliquant l'accord HarmoS sont admis au 1 er semestre, s'ils réussissent au
-moins 3 des examens suivants : français, anglais et mathématiques, voire allemand s'ils ont préalablement
-étudié cette langue.
-2 Pour une admission en apprentissage d'employé de commerce, profil E, les élèves doivent obtenir le seuil fixé
-pour une entrée en filière maturité à au moins un des examens de langues étrangères (allemand ou anglais).
-3 Demeurent réservées les dispositions concernant les élèves non francophones.
-Art. 20
-
-Formation professionnelle initiale d'employé de commerce en voie plein temps – Admission
-au 3e semestre et au 5e semestre
-1 Pour être admis dans les classes du 3 e et du 5e semestre, l’élève qui n'y a pas accompli l'année précédente
-doit :
-a) satisfaire aux conditions de transfert prévues à l'article 33 du règlement de l’enseignement secondaire II
-et tertiaire B, du 29 juin 2016;
-b) être promu d'une école de même type, reconnue par le Secrétariat d’Etat à la formation, à la recherche et
-à l’innovation.
-2 Peuvent également être admis en 13e année les élèves d'une autre provenance réussissant au moins 4 des
-5 examens d'admission en français, allemand ou italien, anglais, économie et société (E&S) et information,
-communication et administration (ICA).
-3 Un élève ne peut pas entrer en classe terminale par le biais d'un examen d'admission.
-Art. 21
-Formation professionnelle initiale plein temps – contrat d'apprentissage
-Un élève admis en formation professionnelle initiale plein temps signe avec l'école un contrat d'apprentissage
-approuvé par l'office pour l'orientation, la formation professionnelle et continue.
-Art. 22
-
-Formation professionnelle initiale plein temps – période d'essai et prolongation, formation
-en école
-1 Les nouveaux élèves de la voie plein temps sont définitivement admis après un temps d'essai de 3 mois
-moyennant l'approbation du contrat d'apprentissage par l'office pour l'orientation, la formation professionnelle
-et continue.
-2 La direction peut exceptionnellement prolonger le temps d'essai jusqu'à 6 mois.
-3 L'élève qui ne remplit pas les conditions de promotion au terme du temps d'essai peut être renvoyé de l'école
-par la direction de l’établissement (ci-après : la direction), sur préavis des doyens, de la conférence des maîtres
-ou du médecin-conseil. Le contrat d'apprentissage est alors résilié.
-silgeneve, 4
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-4 L'élève sera alors considéré comme auditeur par l'institution pour l'année scolaire en cours, pour autant que
-
-son comportement soit satisfaisant.
-Art. 23
-Maturité professionnelle
-Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la
-maturité professionnelle, du 29 juin 2016.
-Art. 24
-
-Formations complémentaires à un titre du degré secondaire II
-Economie d'entreprise
-1 Est admissible, sur dossier, en formation complémentaire à un titre du degré secondaire II, orientation
-économie d'entreprise, toute personne en possession d'un certificat de maturité gymnasiale ou d'un titre jugé
-équivalent.
-Informatique de gestion
-2 Est admissible, sur dossier, en formation complémentaire à un titre du degré secondaire II, orientation
-informatique de gestion, toute personne en possession d'un certificat fédéral de capacité d'employé de
-commerce, d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
+Art. 15(3) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 16, 17, 18, 19, 20, 21, 22, 23, 24](3)
 
 Chapitre II
 
@@ -311,7 +208,11 @@ prévu à cet effet.
 2 Dans ce cadre, il peut être placé en stage dans une administration externe sous la responsabilité d'un
 formateur du lieu de pratique professionnelle concerné.
 Art. 26
+
 Stage en entreprise
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Les personnes formées au centre à plein temps peuvent être tenues, durant la formation, d'effectuer un ou des
 stages en entreprise organisés par le centre conformément au plan d'études.
 Art. 27(1)
@@ -325,7 +226,7 @@ de compétences et en faisant des bilans réguliers avec l'apprenti.
 3 Au terme des 2 ans les apprentis obtiennent un nombre de points qui sont comptabilisés pour l'établissement
 de la note de la partie « entreprise » de l'attestation fédérale de formation professionnelle.
 Art. 27A(1) Evaluation du travail en pratique professionnelle pour les apprentis employés de commerce
-1 Les apprentis employés de commerce effectuent un semestre de pratique professionnelle en 2 e année et un
+1 Les apprentis employés de commerce effectuent un semestre de pratique professionnelle en 2e année et un
 mois en 3e année.
 2 La pratique se découpe en plusieurs stages.
 3 Chaque stage donne lieu à des évaluations :
@@ -348,10 +249,6 @@ Bulletin
 1 Au moins deux fois par année, un bulletin renseigne l’élève et ses parents sur la qualité de son travail.
 2 Le bulletin doit être signé par les parents de l’élève mineur ou par l’élève majeur, et en voie duale par
 l'employeur.
-silgeneve, 5
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-
 Art. 31
 Conditions de promotion en année préparatoire
 Est promu en 1re année de formation professionnelle initiale d'employé de commerce, profil B, l'élève qui obtient
@@ -381,6 +278,9 @@ b) au maximum 2 disciplines inférieures à 4,0;
 c) une moyenne de connaissances générales de la branche et de connaissance du commerce de détail égale
 ou supérieure à 4,0;
 d) au minimum 8 points sur 20 pour l'évaluation en entreprise.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 De 2e en 3e année
 2 Est promu l’élève qui obtient les résultats suivants :
 a) une moyenne générale d'école égale ou supérieure à 4,0;
@@ -420,9 +320,6 @@ profil E, voie plein temps
 suivantes :
 a) une moyenne, arrondie à la première décimale, égale ou supérieure à 4,0;
 b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale ou inférieure à 2,0 points;
-silgeneve, 6
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 c) au maximum 2 branches inférieures à 4,0;
 d) un total de 16,0 au minimum pour les 4 branches d'enseignement scolaire suivantes : français, anglais,
 économie et société (E&S) et information, communication et administration (ICA).
@@ -450,6 +347,9 @@ d) un total de 16,0 au minimum pour les 4 branches d'enseignement scolaire suiva
 Pour la partie scolaire
 a) une moyenne, arrondie à la première décimale, égale ou supérieure à 4,0;
 b) une somme des écarts négatifs pondérés par rapport à la note 4,0 égale ou inférieure à 2,0 points;
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 c) au maximum 2 branches inférieures à 4,0 dans les disciplines spécifiques à la voie plein temps;
 d) un total de 16,0 au minimum pour les 4 branches d'enseignement scolaire suivantes : français, anglais,
 économie et société (E&S) et information, communication et administration (ICA);
@@ -485,14 +385,10 @@ Art. 43
 Conditions de promotion en maturité professionnelle
 Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la
 maturité professionnelle, du 29 juin 2016.
-
-silgeneve, 7
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-Art. 43A(1) Changement de profil en formation professionnelle initiale d'employé de commerce, voie
+Art. 43A(3) Changement de profil en formation professionnelle initiale d'employé de commerce, voie
 plein temps
-Les conditions de changement entre le profil E et le profil B de la filière maturité professionnelle sont réglées
-par des dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
+Les conditions de changement entre le profil B, le profil E et la filière maturité professionnelle sont réglées par
+des dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
 
 Chapitre IV
 
@@ -510,7 +406,7 @@ plein temps
 1 Un relevé complémentaire des notes des branches spécifiques à la voie plein temps est établi et communiqué
 à titre indicatif en complément du relevé des notes de certificat.
 2 Un examen cantonal est organisé en mathématiques et en histoire et institutions politiques.
-3 L'examen de mathématiques est anticipé à la fin du 4e semestre.
+3 L'examen de mathématiques est anticipé à la fin du 4 e semestre.
 4 Pour les mathématiques et l'histoire et institutions politiques, la note de branche, arrondie à la première
 décimale est composée à parts égales de la note d'examen et de la note d'école.
 5 Pour la géographie économique et l'éducation physique, la note de branche correspond à la note d'école.
@@ -521,6 +417,10 @@ professionnelle
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
 être admis à suivre les cours en qualité d'auditeur l'année suivante dans la limite des places disponibles et pour
 autant qu'il ait adopté un comportement adéquat durant sa formation.
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
+
 Art. 47
 Maturité professionnelle
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
@@ -558,11 +458,7 @@ La filière de formation se déroule :
 a) sur 4 semestres au moins pour la formation à plein temps;
 b) sur 6 semestres au moins pour la formation en emploi.
 Art. 50
-
 Titre décerné
-silgeneve, 8
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Le titre décerné, reconnu et protégé par la Confédération, est « Informaticienne de gestion diplômée ES /
 Informaticien de gestion diplômé ES ».
 
@@ -595,7 +491,11 @@ de son importance dans la formation.
 3 Le projet informatique en équipe porte sur la modélisation et la réalisation d'une application informatique. En
 principe, il est réalisé en groupe de 3 étudiants.
 Art. 54
+
 Principes généraux
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 Les prestations des étudiants et leur progression dans la formation scolaire font l'objet d'évaluations
 périodiques.
 Art. 55
@@ -632,11 +532,7 @@ Art. 61
 
 Déroulement de la procédure de qualification
 Examens finaux
-silgeneve, 9
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
-1 Les examens finaux portent sur tous les modules théoriques et pratiques de 2 e année et se déroulent avant
-
+1 Les examens finaux portent sur tous les modules théoriques et pratiques de 2e année et se déroulent avant
 le travail de diplôme.
 2 La moyenne finale de l'unité de cours est composée pour 50% de la moyenne annuelle et pour 50% de la
 moyenne de l'examen final.
@@ -664,6 +560,9 @@ inférieure à 3,0.
 Art. 62
 Réussite de la procédure de qualification
 La procédure de qualification est réussie si l'étudiant a :
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 a) réussi les 2 années de formation;
 b) réussi le travail de diplôme, composé d'un stage, d'un rapport de stage et d'une soutenance orale,
 conformément à l'article 61;
@@ -699,14 +598,6 @@ RSG
 
 Intitulé
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-silgeneve, 10
-
-rsGE C 1 10.58: Règlement du centre de formation professionnelle commerce (RCFPCom)
 C 1 10.58 R du centre de formation
 professionnelle commerce
 Modifications :
@@ -714,6 +605,14 @@ Modifications :
 n.t. : 25 (note), 27, 38, 39, 40, 42;
 a. : 28
 2. n.t. : 17 phr. 1
+3. n.t. : 13/q, 15, 43A;
+a. : 16, 17, 18, 19, 20, 21, 22, 23, 24
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 28.06.2017
 
@@ -724,7 +623,9 @@ a. : 28
 27.08.2018
 
 26.08.2020
+14.04.2021
 
 02.09.2020
+21.04.2021
 
-silgeneve, 11
+Source SILGENEVE PUBLIC, 9
