@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3726/show_as_json"
+version: "2021-04-21"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 01.04.2021)
+vom 13.10.2020 (Stand 21.04.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -37,19 +37,7 @@ beschliesst:
 
 ###### § 2 \* …
 
-###### § 2a \* Für das Publikum geschlossene Einrichtungen und Betriebe
-
-<sup>1</sup> Für das Publikum geschlossen sind: \*
-
-- a. \* …
-- b. \* …
-- c. \* …
-- d. \* …
-- e. \* Erotik- und Sexbetriebe; Angebote von Sexarbeit, einschliesslich solcher in privaten Räumlichkeiten und auf der Strasse, sind verboten.
-
-<sup>2</sup> … \*
-
-<sup>3</sup> … \*
+###### § 2a \* …
 
 ###### § 2b \* …
 
@@ -73,6 +61,12 @@ beschliesst:
 <sup>4</sup> Die Betriebe dürfen die erhobenen Kontaktdaten zu keinem andern Zweck verwenden. Sie stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
 
 <sup>5</sup> Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
+
+###### § 3<sup>bis</sup> \* Betriebskantinen für Berufstätige im Ausseneinsatz
+
+<sup>1</sup> Restaurationsbetriebe, die in Innenbereichen Berufschauffeurinnen und -chauffeuren, Berufsleuten, die im Freien arbeiten müssen, namentlich in der Landwirtschaft und im Bausektor, sowie Handwerkerinnen und Handwerkern und Berufstätigen auf Montage offenstehen, melden ihr diesbezügliches Angebot vorgängig der Luzerner Polizei (Abteilung Gastgewerbe und Gewerbepolizei).
+
+<sup>2</sup> Die Betriebe verwalten die von ihnen pro Tag erhobenen Kontaktdaten so, dass sie der Dienststelle Gesundheit und Sport auf Verlangen innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können. Die Kontaktdaten dürfen zu keinem andern Zweck verwendet werden. Die Betriebe stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
 
 ###### § 3a \* Spitäler, Alters- und Pflegeheime und Kurhäuser \*
 
@@ -126,7 +120,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>2<sup>bis</sup></sup> Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 30. April 2021. \*
+<sup>2<sup>bis</sup></sup> Die §§ 3<sup>bis</sup>, 3a, 4a, 5 und 5b gelten bis 31. Mai 2021. \*
 
 K 2020 3305 | G 2020-074
 
@@ -139,6 +133,7 @@ K 2020 3305 | G 2020-074
 | Titel 2 | 23.10.2020 | 24.10.2020 | geändert | G 2020-076 |
 | § 2 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 2a | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
+| § 2a | 20.04.2021 | 21.04.2021 | aufgehoben | G 2021-032 |
 | § 2a Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 | § 2a Abs. 1, a. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 2a Abs. 1, a. | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
@@ -158,6 +153,7 @@ K 2020 3305 | G 2020-074
 | § 3 | 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 |
 | § 3 Abs. 1 | 20.10.2020 | 21.10.2020 | geändert | G 2020-075 |
 | § 3 Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
+| § 3<sup>bis</sup> | 20.04.2021 | 21.04.2021 | eingefügt | G 2021-032 |
 | § 3a | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 3a | 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 |
 | § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
@@ -186,6 +182,7 @@ K 2020 3305 | G 2020-074
 | § 10 Abs. 2<sup>bis</sup> | 19.01.2021 | 23.01.2021 | geändert | G 2021-009 |
 | § 10 Abs. 2<sup>bis</sup> | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
 | § 10 Abs. 2<sup>bis</sup> | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
+| § 10 Abs. 2<sup>bis</sup> | 20.04.2021 | 21.04.2021 | geändert | G 2021-032 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -243,6 +240,9 @@ K 2020 3305 | G 2020-074
 | 19.01.2021 | 23.01.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-009 |
 | 25.02.2021 | 01.03.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-012 |
 | 30.03.2021 | 01.04.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-019 |
+| 20.04.2021 | 21.04.2021 | § 2a | aufgehoben | G 2021-032 |
+| 20.04.2021 | 21.04.2021 | § 3<sup>bis</sup> | eingefügt | G 2021-032 |
+| 20.04.2021 | 21.04.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-032 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
