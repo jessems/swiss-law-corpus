@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.70"
 title: "Règlement relatif à l’école de culture générale"
 lang: "fr"
-version: "2019-06-05"
-source: "https://www.lexfind.ch/tolv/201183/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31404"
 format: "pdf"
 ---
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
-Texte en vigueur
-Dernières modifications au 5 juin 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement relatif à l’école de
 culture générale
@@ -72,16 +73,12 @@ Ecole de culture générale à plein temps
 Chapitre I
 
 Organisation des formations
-
-Art. 4
-
-Durée des formations
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
+Art. 4
+Durée des formations
 1 La formation à l’école de culture générale fait suite à la 11 e année de la scolarité obligatoire et dure 3 ans
-
 jusqu’à l’obtention du certificat de culture générale.
 2 La formation menant au certificat de maturité spécialisée dure, en fonction des orientations, de 20 à 40
 semaines. Celle-ci s'accomplit après l'obtention du certificat de culture générale.
@@ -123,65 +120,15 @@ envisagé.
 
 Chapitre II
 
-Conditions d’admission
+(5)
 
-Art. 8
-Limite d'âge
-En principe, pour entrer en formation à l'école de culture générale, un élève ne peut avoir plus de 2 années
-d’avance ou de retard sur l’âge de référence pour le degré scolaire concerné.
-Art. 9
-Admission en année préparatoire des élèves provenant de 11e année du cycle d'orientation
-1 Sont admis en année préparatoire les élèves issus de 11 e année du cycle d'orientation :
-a) non promus de section littéraire et scientifique;
-b) non promus de section langues vivantes et communication et qui obtiennent une moyenne des disciplines
-principales égale ou supérieure à 3,5;
-c) promus de section communication et technologie.
-2 Les élèves non francophones n'ont pas accès à l'année préparatoire.
-Art. 10
-Admission en 12e année des élèves provenant de 11e année du cycle d'orientation(1)
-Sont admis en 12e année les élèves issus de 11e année du cycle d'orientation :(1)
-a) promus de section littéraire et scientifique;
-b) non promus de section littéraire et scientifique avec un total en français, mathématiques et allemand ou
-anglais supérieur ou égal à 9,0;
-c) promus de section langues vivantes et communication;
-silgeneve, 2
+Admission
 
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-d) promus de section communication et technologie avec une moyenne générale de 5,0, une moyenne des
-disciplines principales égale ou supérieure à 4,5, une moyenne insuffisante hormis les mathématiques et
-le français.(1)
-Art. 11(1) Autres cas d’admission dans les classes de 12e année
-1 Les élèves qui ne sont pas issus d'une école publique suisse ou d'une école privée membre de l'Association
-genevoise des écoles privées appliquant l'accord HarmoS sont admis en 12 e année pour autant qu'ils
-réussissent au moins 3 examens parmi les disciplines suivantes : français, anglais, allemand et mathématiques.
-2 Demeurent réservées les dispositions concernant les élèves non francophones.
-Art. 12(1) Admission dans les classes de 13e et 14e années
-1 Pour être admis dans les classes de 13e et 14e années d'un établissement de l'école de culture générale, les
-élèves qui n'y ont pas accompli l'année précédente doivent :
-a) satisfaire aux conditions de transfert prévues à l'article 33 du règlement de l’enseignement secondaire II
-et tertiaire B, du 29 juin 2016;
-b) être promus d'une école de même type, reconnue par la Conférence suisse des directeurs cantonaux de
-l'instruction publique.
-2 Peuvent être admis en 13e année les élèves issus de 11e année du cycle d'orientation promus de section
-littéraire et scientifique avec une moyenne générale et une moyenne de français et de mathématiques égale ou
-supérieure à 5,0, et :
-a) une moyenne en arts visuels égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle arts et
-design;
-b) une moyenne en musique égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle artsmusique;
-c) une pratique de théâtre d'au moins 1 an pour l'option spécifique préprofessionnelle arts-théâtre;
-d) une moyenne en allemand et en anglais égale ou supérieure à 4,0 pour l'option spécifique
-préprofessionnelle communication et information;
-e) une moyenne en physique égale ou supérieure à 4,0 pour l'option spécifique préprofessionnelle santé;
-f) une moyenne en géographie et en histoire égale ou supérieure à 4,0 pour l'option spécifique
-préprofessionnelle socio-éducative.
-3 Peuvent également être admis en 13e année les élèves d'une autre provenance, qui réussissent 3 des 4
-examens suivants : français, mathématiques et 2 des langues suivantes : allemand, italien ou anglais.
-4 Un élève ne peut pas entrer en classe terminale par le biais d’un examen d’admission.
-Art. 13
-Admission d’élèves suisses de retour de l’étranger
-La direction générale de l'enseignement secondaire II, sur préavis de la conférence des directeurs de l’école
-de culture générale, peut accorder des dispenses pour les examens d’admission aux élèves suisses rentrés de
-l'étranger s'ils possèdent les connaissances suffisantes pour suivre l'enseignement.
+Art. 8(5)
+Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 9, 10, 11, 12, 13](5)
 
 Chapitre III
 
@@ -190,13 +137,16 @@ Essai
 Art. 14
 Essai
 1 Un élève peut être soumis à un essai d'une durée d'un semestre lors d’une admission en 1 re et en 2e années,
-lors d’une promotion par dérogation ou lors d’un redoublement. (1)
+lors d’une promotion par dérogation ou lors d’un redoublement.(1)
 2 La situation de l’élève au bénéfice d’un essai est examinée par la direction de l’établissement et les maîtres
 qui enseignent à cet élève à la fin de la période.
 3 En cas de non-promotion, la direction peut imposer une réorientation de l’élève.
 4 La période d'essai peut exceptionnellement être prolongée d'un semestre. En cas de non-promotion au terme
 de cette seconde période d'essai, l'élève ne peut pas prétendre à l'octroi d'une dérogation ou d'un
 redoublement.
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
 Chapitre IV
 
@@ -211,18 +161,14 @@ représente une moyenne de plusieurs travaux significatifs effectués durant cet
 3 Pour chaque discipline d’enseignement, la note annuelle est la moyenne arithmétique, établie au dixième, des
 notes de chacune des périodes d’enseignement et des épreuves de fin d'année dans les disciplines concernées
 en 1re et 2e années.
-silgeneve, 3
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 4 La moyenne générale est la moyenne arithmétique, établie au dixième, de l’ensemble des notes annuelles.
-
 Art. 16
 Disciplines d’enseignement en préparatoire
 Les disciplines ou domaines d’enseignement en année préparatoire sont les suivants :
 a) français;
 b) mathématiques;
-c) langue seconde 1 : allemand ou anglais;
-d) langue seconde 2 : allemand ou anglais;
+c) langue seconde anglais;(5)
+d) communication et expression;(5)
 e) sciences expérimentales;
 f) sciences humaines;
 g) arts et informatique;
@@ -235,8 +181,7 @@ annuelle de 4,0 au moins pour chacune des 8 disciplines d’enseignement.
 a) une moyenne générale égale ou supérieure à 4,0;
 b) au maximum 2 notes inférieures à 4,0;
 c) la moyenne de français ou la moyenne de mathématiques égale ou supérieure à 4,0;
-d) un total de 16,0 pour les quatre disciplines suivantes : français, mathématiques, allemand et anglais (12,0
-pour les élèves sans allemand).
+d) un total de 12,0 pour les trois disciplines suivantes : français, mathématiques et anglais.(5)
 3 Demeurent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du
 règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Art. 18
@@ -266,7 +211,11 @@ a) une moyenne générale égale ou supérieure à 4,0 pour les disciplines déc
 b) au maximum 2 notes inférieures à 4,0 parmi les disciplines décrites à l'article 18;
 c) la somme des écarts à 4,0 des notes insuffisantes, parmi les notes de disciplines décrites à l'article 18 ne
 doit pas dépasser 1,5.
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 3 Restent réservées les dispositions concernant la promotion par dérogation, définies à l'article 30 du règlement
+
 de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
 Art. 21
 Disciplines communes d’enseignement en 2e année
@@ -276,12 +225,8 @@ a) français;
 b) mathématiques;
 c) langue seconde 1 : allemand ou italien ou anglais;
 d) langue seconde 2 : allemand, italien ou anglais;
-silgeneve, 4
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 e) sport.
 2 L'élève choisit, de plus, une discipline à option en lien avec son domaine d'étude.
-
 Disciplines d’enseignement relatives aux options spécifiques préprofessionnelles arts et
 design, arts-musique et arts-théâtre(1)
 1 Les disciplines fondamentales supplémentaires sont les suivantes :
@@ -333,6 +278,9 @@ Art. 26
 Disciplines faisant l'objet d'une épreuve de fin d'année
 1 Les disciplines faisant l'objet d'une épreuve écrite ou orale de fin d'année en 2 e année sont les suivantes :
 a) français;
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 b) mathématiques;
 c) langue seconde 1 : allemand, italien ou anglais;
 d) langue seconde 2 : allemand, italien ou anglais;
@@ -343,11 +291,7 @@ Conditions de promotion de 2e année en 3e année
 1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des disciplines communes
 d’enseignement décrites à l'article 21 et pour chacune des disciplines de l'option spécifique préprofessionnelle
 choisie décrites aux articles 22 à 25.
-silgeneve, 5
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 2 Est promu par tolérance l’élève dont les résultats satisfont aux conditions suivantes :
-
 a) une moyenne générale égale ou supérieure à 4,0 pour l'ensemble des disciplines décrites aux articles 21
 à 25;
 b) au maximum 3 notes inférieures à 4,0;
@@ -402,22 +346,20 @@ b) sciences expérimentales (note moyenne de 2e);
 c) arts (note de 2e).
 2 Les disciplines spécifiques dont les notes comptent pour le certificat de l'école de culture générale sont les
 suivantes :
+Art. 31
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 a) économie II (gestion et comptabilité);
 b) langue seconde 2 : allemand, italien ou anglais;
 c) atelier langue seconde 2 : allemand, italien ou anglais;
 d) système d'information II (multimédia);
 e) sociologie des médias.
-Art. 31
-
 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle santé
 comptant pour le certificat de l’école de culture générale
 1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les
 suivantes :
-Art. 32
-
-silgeneve, 6
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 a) langue seconde 2 : allemand, italien ou anglais (note de 2e);
 b) sciences humaines (note moyenne de 2e);
 c) arts (note de 2e).
@@ -427,6 +369,8 @@ a) biologie;
 b) chimie;
 c) physique;
 d) psychologie ou santé.
+Art. 32
+
 Disciplines d'enseignement relatives à l’option spécifique préprofessionnelle socioéducative comptant pour le certificat de l'école de culture générale
 1 Les disciplines générales dont les notes comptent pour le certificat de l’école de culture générale sont les
 suivantes :
@@ -456,7 +400,7 @@ d) philosophie (oral).
 Options spécifiques préprofessionnelles arts et design, arts-musique et arts-théâtre(1)
 a) atelier 1 (pratique);
 b) atelier 2 (écrit ou oral);
-c) histoire de l’art, histoire de la musique ou histoire du théâtre (écrit). (1)
+c) histoire de l’art, histoire de la musique ou histoire du théâtre (écrit).(1)
 Option spécifique préprofessionnelle communication et information
 a) langue seconde 2 (oral);
 b) économie II : gestion et comptabilité (écrit);
@@ -469,7 +413,11 @@ Option spécifique préprofessionnelle socio-éducative
 a) économie politique (écrit);
 b) géographie ou histoire (écrit);
 c) psychologie (écrit).
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 4 Les directives internes précisent les modalités des examens, en particulier en définissant leur date, leur nature,
+
 leur forme, leur durée et leur objet, ainsi que le rôle des jurés d’examens.
 Art. 34A(1) Fraude ou plagiat dans le cadre du travail personnel
 1 Toute fraude ou tentative de fraude, tout plagiat ou tentative de plagiat entraîne l'annulation du travail
@@ -477,9 +425,6 @@ personnel.
 2 La direction de l'établissement impose un nouveau travail personnel, qui doit être effectué selon le calendrier
 de la volée suivante. Après avoir rendu et soutenu le nouveau travail et en cas de réussite de la session
 d'examens, l'élève obtient le certificat au plus tôt au mois de juin de l'année suivante.
-silgeneve, 7
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 Art. 35
 Session d’examens
 1 La session d’examens finaux se déroule en fin d'année terminale.
@@ -530,6 +475,9 @@ certificats de l’école de culture générale.
 2 Participent à la conférence les maîtres qui ont attribué une note prise en compte pour l'obtention du certificat
 de l’école de culture générale.
 3 Le certificat de l'école de culture générale ne peut être délivré par dérogation.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 
 Titre III
 
@@ -545,9 +493,6 @@ Le département de l’instruction publique, de la formation et de la jeunesse (
 spécialisée dans les orientations suivantes :
 a) arts et design;
 b) communication et information;
-silgeneve, 8
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 c) musique;
 d) pédagogie;
 e) santé;
@@ -587,7 +532,7 @@ un niveau B1 certifié selon le cadre européen commun de référence (CECR) :
 a) en anglais pour l'informatique de gestion;
 b) en allemand, anglais ou italien pour l'information documentaire;
 c) en allemand et en anglais pour l'orientation tourisme. La seconde certification peut être remplacée, pour
-l'une des langues, par l'obtention de la note de 4,0 à l'examen écrit et à l'examen oral de certificat.(1)
+l'une des langues, par l'obtention de la note de 4,0 à l'examen écrit et à l'examen oral de certificat. (1)
 Maturité spécialisée musique
 4 Pour être admis en maturité spécialisée musique, l’élève doit préalablement :
 a) attester d’une pratique musicale de 5 à 10 ans;
@@ -601,22 +546,20 @@ a) avoir atteint une moyenne annuelle égale ou supérieure à 4,0 dans chacune 
 – travail personnel,
 – allemand et anglais, ou avoir attesté un niveau B1 certifié selon le cadre européen commun de référence
 (CECR);(1)
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 b) avoir validé un séjour linguistique dans un pays germanophone d'une durée d'au moins 6 semaines
 consécutives. Le séjour est obligatoirement effectué après l'obtention du certificat de l'école de culture
 générale;(4)
-c) avoir réussi le concours mis en place si le nombre de candidats dépasse le nombre de places disponibles.(4)
+c) avoir réussi le concours mis en place si le nombre de candidats dépasse le nombre de places disponibles. (4)
 Maturité spécialisée santé
 6 Pour être admis en maturité spécialisée santé, l'élève doit préalablement :
 a) avoir accompli 4 semaines de stage dans le domaine des soins réalisées après l'obtention du certificat de
 l'école de culture générale et validées par les écoles de culture générale; (4)
 b) rédiger un rapport de stage évalué suffisant par la commission ad hoc des écoles de culture générale.
 Maturité spécialisée théâtre
-silgeneve, 9
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-7 Pour
-
-être admis en maturité spécialisée théâtre, l’élève doit préalablement réussir l'épreuve d'admission
+7 Pour être admis en maturité spécialisée théâtre, l’élève doit préalablement réussir l'épreuve d'admission
 composée de l'interprétation d'une scène théâtrale et d'un monologue ainsi que d'un entretien portant sur
 l'expérience du théâtre et le projet de formation. Cette épreuve d'admission est organisée en collaboration avec
 la filière préprofessionnelle du Conservatoire de musique de Genève et de La Manufacture – Haute école des
@@ -670,6 +613,9 @@ semaines, réparti comme suit :
 – mathématiques,
 – sciences expérimentales (biologie, chimie, physique),
 – sciences humaines (histoire, géographie);
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 b) un cours d'anglais inclus dans le cours préparatoire à titre de discipline cantonale;
 c) pour le 25% du temps d'étude hebdomadaire, des activités d'autoapprentissage, le 25% restant étant
 consacré au travail à domicile.
@@ -681,21 +627,17 @@ a) 14 semaines de bases théoriques et de préparation aux stages, dont 10 semai
 b) 8 semaines de stage spécifique encadré de pratique professionnelle et d'approche du monde du travail
 dans des organisations et institutions socio-sanitaires;
 c) 6 semaines d'activité professionnelle dans le monde du travail.
-silgeneve, 10
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 Maturité spécialisée théâtre
 6 Les prestations complémentaires comprennent :
-
 a) des cours théoriques et ateliers de pratique professionnelle, spécifiques à la pratique théâtrale, notamment
 les différents aspects de l’interprétation, dispensés par la filière préprofessionnelle du Conservatoire de
 musique de Genève, d’une durée de 15 heures au minimum;
-b) un stage intensif de 6 semaines dans le cadre de la filière préprofessionnelle. (1)
+b) un stage intensif de 6 semaines dans le cadre de la filière préprofessionnelle.(1)
 Maturité spécialisée travail social
 7 Les prestations complémentaires comprennent des stages d'une durée totale de 32 semaines dont :
 a) 20 semaines de stage spécifique accompli dans le domaine social, placé sous la responsabilité de l'école
 de culture générale, encadré par l'école de culture générale et la Haute école de travail social;
-b) 12 semaines d'activité professionnelle dans le monde du travail.(1)
+b) 12 semaines d'activité professionnelle dans le monde du travail. (1)
 Art. 47
 Participation aux prestations complémentaires
 1 La participation aux prestations complémentaires est obligatoire.
@@ -709,7 +651,7 @@ document écrit et/ou une démonstration pratique et est défendu oralement.
 3 Les modalités de réalisation du travail de maturité spécialisée sont spécifiques à chaque orientation de
 maturité spécialisée et précisées dans les plaquettes annuelles de présentation de chacune des orientations
 de maturité spécialisée : arts et design, communication et information (information documentaire, informatique
-de gestion ou tourisme), musique, pédagogie, santé, théâtre et travail social.(1)
+de gestion ou tourisme), musique, pédagogie, santé, théâtre et travail social. (1)
 Art. 49
 Fraude ou plagiat dans le cadre du travail de maturité spécialisée
 1 Toute fraude ou tentative de fraude, tout plagiat ou tentative de plagiat est passible d'une sanction qui va de
@@ -734,6 +676,9 @@ Maturité spécialisée arts et design
 a) le centre de formation professionnelle arts en collaboration avec la filière correspondante de la Haute école
 d'art et de design de Genève;
 Maturité spécialisée communication et information
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 b) l'école de culture générale, en collaboration avec la filière correspondante de la Haute école de gestion de
 Genève, pour la filière information documentaire;
 c) l'école supérieure d'informatique de gestion et la filière correspondante de la Haute école de gestion de
@@ -746,9 +691,6 @@ Maturité spécialisée pédagogie
 f) l'école de culture générale;
 Maturité spécialisée santé
 g) la Haute école de santé de Genève;
-silgeneve, 11
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 Maturité spécialisée théâtre
 h) la filière préprofessionnelle du Conservatoire de musique de Genève;
 Maturité spécialisée travail social
@@ -796,8 +738,13 @@ Maturité spécialisée travail social
 a) validation du stage de 40 semaines;
 b) validation des cours de méthodologie.
 Art. 51
+
 Le travail de maturité spécialisée
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 1 Le travail de maturité spécialisée est évalué par l'école de culture générale, en collaboration avec la haute
+
 école correspondante.
 2 Un référent de la haute école du domaine d'orientation de la maturité spécialisée est membre du jury
 d'évaluation du travail de maturité spécialisée.
@@ -808,9 +755,6 @@ professionnelle arts.(4)
 école pédagogique, cas échéant, un enseignant d'une autre filière de l'enseignement secondaire II. (4)
 5 Pour l'évaluation du travail de maturité spécialisée théâtre, le jury comprend en plus un représentant de la
 filière préprofessionnelle du Conservatoire de musique de Genève.(4)
-silgeneve, 12
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 Art. 52
 Obtention du titre
 La maturité spécialisée est réussie si les prestations complémentaires définies à l'article 46 ont été validées et
@@ -828,8 +772,7 @@ Art. 55
 Echec au travail de maturité spécialisée
 1 L’élève qui n’obtient pas au moins la mention « suffisant » ou la note de 4,0 à la partie écrite de son travail de
 maturité spécialisée a la possibilité dans un délai de 2 semaines à compter de la notification de le compléter
-avant de le soutenir oralement. Dans ce cas, la meilleure mention possible pour la partie écrite est
-« suffisant ».(1)
+avant de le soutenir oralement. Dans ce cas, la meilleure mention possible pour la partie écrite est « suffisant ».(1)
 2 Dans les maturités spécialisées communication et information, pédagogie, santé, théâtre et travail social, la
 remédiation ne peut porter que sur la partie écrite du travail de maturité spécialisée. Dans les maturités
 spécialisées arts et design et musique, la remédiation peut porter sur la partie écrite et/ou la partie orale. En
@@ -861,7 +804,12 @@ Titre IV
 Dispositions finales et transitoires
 
 Art. 58
+
 Règlement de l'enseignement secondaire II et tertiaire B
+
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
 Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
 pour toute problématique non traitée par le présent règlement.
 Art. 59
@@ -876,33 +824,34 @@ RSG
 
 Intitulé
 
+C 1 10.70 R relatif à l'école de culture
+générale
+Modifications :
+1. n. : (d. : 5/3f >> 5/3g) 5/3f, 34A, (d. : 42/f
+>> 42/g) 42/f, (d. : 45/7 >> 45/8) 45/7,
+(d. : 46/6 >> 46/7) 46/6, 49A, (d. : 55/2
+>> 55/3) 55/2;
+n.t. : 1/3b, 5/3c, 10 (note), 10 phr. 1,
+10/d, 11, 12, 14/1, 22 (note), 22/2a, 30
+(note), 30/2c, 34/1, 34/3 (1re sous-note),
+34/3c de la 1re sous-note, 45/3c, 45/5a,
+48/3, 50/1, 50/2, 51/6, 55/1
+2. n.t. : 53
+3. n.t. : rectification selon 7C/1, B 2 05 (42
+phr. 1)
+4. n. : 45/5c, 49A/2;
+n.t. : 45/5b, 45/6a, 45/7, 46/1, 46/2c 1°,
+50, 51/3;
+a. : 51/4 (d. : 51/5-6 >> 51/4-5)
+5. n.t. : chap. II du titre II, 8, 16/c, 16/d,
+17/2d;
+a. : 9, 10, 11, 12, 13
+
 Date
 d'adoption
 
 Entrée en
 vigueur
-
-silgeneve, 13
-
-rsGE C 1 10.70: Règlement relatif à l’école de culture générale (RECG)
-C 1 10.70 R relatif à l'école de culture
-générale
-Modifications :
-1. n. : (d. : 5/3f >> 5/3g) 5/3f, 34A, (d. : 42/f >>
-42/g) 42/f, (d. : 45/7 >> 45/8) 45/7, (d. : 46/6
->> 46/7) 46/6, 49A, (d. : 55/2 >> 55/3) 55/2;
-n.t. : 1/3b, 5/3c, 10 (note), 10 phr. 1, 10/d, 11,
-12, 14/1, 22 (note), 22/2a, 30 (note), 30/2c,
-34/1, 34/3 (1re sous-note), 34/3c de la 1re
-sous-note, 45/3c, 45/5a, 48/3, 50/1, 50/2,
-51/6, 55/1
-2. n.t. : 53
-3. n.t. : rectification selon 7C/1, B 2 05 (42 phr.
-1)
-4. n. : 45/5c, 49A/2;
-n.t. : 45/5b, 45/6a, 45/7, 46/1, 46/2c 1°, 50,
-51/3;
-a. : 51/4 (d. : 51/5-6 >> 51/4-5)
 
 29.06.2016
 
@@ -922,4 +871,8 @@ a. : 51/4 (d. : 51/5-6 >> 51/4-5)
 
 05.06.2019
 
-silgeneve, 14
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 13
