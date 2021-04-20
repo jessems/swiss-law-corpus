@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.69"
 title: "Règlement relatif à l'école de culture générale pour adultes"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/201182/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32008"
 format: "pdf"
 ---
 
 rsGE C 1 10.69: Règlement relatif à l'école de culture générale pour adultes (RECGAd)
 
-Texte en vigueur
-Nouveau règlement
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement relatif à l'école de
 culture générale pour adultes
@@ -68,25 +69,23 @@ Art. 4
 Organisation et durée des études
 1 L'organisation de la formation est de type modulaire.
 2 Chaque module correspond à une discipline.
-3 L'enseignement de chaque discipline du plan d'études de référence fait l'objet d'un nombre de crédits
-équivalent au nombre d'heures d'enseignement de la discipline.
-4 La formation dure en principe 2 ans, équivalant à 36 crédits, et s'étend au maximum sur une durée de 5 ans.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.69: Règlement relatif à l'école de culture générale pour adultes (RECGAd)
+3 L'enseignement
+
+de chaque discipline du plan d'études de référence fait l'objet d'un nombre de crédits
+équivalent au nombre d'heures d'enseignement de la discipline.
+4 La formation dure en principe 2 ans, équivalant à 36 crédits, et s'étend au maximum sur une durée de 5 ans.
 
 Chapitre II
 
 Admission, enseignement, crédits et évaluation
 
-Art. 5
-Conditions d’admission
-1 Le niveau scolaire à l’admission doit être équivalent à celui de la fin de la scolarité obligatoire du système
-genevois, par analogie aux exigences fixées à l'admission à l'école de culture générale.
-2 L’âge minimum requis est en principe de 20 ans.
-3 Les étudiants qui ont quitté une autre école de l'enseignement secondaire II sont admis au minimum 1 an
-après l'interruption de ladite formation et après 1 an d'expérience professionnelle ou d'une expérience jugée
-similaire.
+Art. 5(1)
+Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
 Art. 6
 Regroupement de l'enseignement
 Les disciplines d'enseignement sont regroupées selon :
@@ -138,16 +137,14 @@ scolaire concernée.
 3 La direction peut autoriser, sur la base d’une demande écrite de l’intéressé, un report de l’examen à la session
 de septembre.
 Art. 10
-
 Répétition d’examen, échec éliminatoire
-
-silgeneve, 2
+1 En cas d'obtention d'un non acquis à un examen, l'étudiant a le droit de se présenter une deuxième fois à
+l'examen pour une même discipline à la session suivante ou à la fin de l'année scolaire suivante.
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.69: Règlement relatif à l'école de culture générale pour adultes (RECGAd)
-1 En cas d'obtention d'un non acquis à un examen, l'étudiant a le droit de se présenter une deuxième fois à
-
-l'examen pour une même discipline à la session suivante ou à la fin de l'année scolaire suivante.
 2 Un deuxième non acquis dans une discipline est éliminatoire.
+
 Art. 11
 Réinscription à un cours
 Lorsque des circonstances exceptionnelles le justifient et sur demande expresse de l’intéressé, la direction peut
@@ -214,7 +211,8 @@ pour toute problématique non traitée par le présent règlement.
 Art. 18
 Entrée en vigueur
 Le présent règlement entre en vigueur le 29 août 2016.
-silgeneve, 3
+
+Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.69: Règlement relatif à l'école de culture générale pour adultes (RECGAd)
 
@@ -224,7 +222,8 @@ Intitulé
 
 C 1 10.69 R relatif à l'école de culture
 générale pour adultes
-Modification : néant
+Modification :
+1. n.t. : 5
 
 Date
 d'adoption
@@ -236,4 +235,8 @@ vigueur
 
 29.08.2016
 
-silgeneve, 4
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 4
