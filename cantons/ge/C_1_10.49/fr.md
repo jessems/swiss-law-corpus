@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.49"
 title: "Règlement du centre de formation pré-professionnelle"
 lang: "fr"
-version: "2020-09-02"
-source: "https://www.lexfind.ch/tolv/201174/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/234655/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32009"
 format: "pdf"
 ---
 
 rsGE C 1 10.49: Règlement du centre de formation pré-professionnelle(1) (RCFPP)
 
-Texte en vigueur
-Dernières modifications au 2 septembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation pré-professionnelle
@@ -69,16 +70,14 @@ d) le service de protection des mineurs.
 social, médical et psychologique.
 
 Chapitre II
-Art. 4
 
 Offre de formation
-
-Transition professionnelle
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.49: Règlement du centre de formation pré-professionnelle(1) (RCFPP)
+Art. 4
+Transition professionnelle
 1 Le centre propose des cours en ateliers, un enseignement de culture générale, de français, de mathématiques,
-
 de sciences humaines, d'éducation physique, ainsi que diverses options. Le centre organise également des
 stages en entreprise.
 Transition professionnelle plein temps
@@ -143,14 +142,13 @@ o) l’office de l’enfance et de la jeunesse;
 p) le service de protection des mineurs.
 
 Chapitre V
-Art. 9
 
 Stages
-
-Stages
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.49: Règlement du centre de formation pré-professionnelle(1) (RCFPP)
+Art. 9
+Stages
 Les élèves du centre sont tenus de faire un ou des stages en entreprise conformément à l’objectif d’orientation
 et d'insertion professionnelles du centre.
 
@@ -158,28 +156,10 @@ Chapitre VI
 
 Admission
 
-Art. 10
-
-Conditions d’admission
-Voie plein temps
-1 Est admissible tout élève libéré de la scolarité obligatoire, âgé de 19 ans au maximum, n'ayant pas défini de
-projet professionnel.
-Voie duale
-2 Est admissible tout élève libéré de la scolarité obligatoire ayant déterminé un projet professionnel, âgé de 19
-ans au maximum et étant au bénéfice d'un statut valable autorisant 1 année de stage en entreprise.
-3 L'intégration définitive dans une classe de la voie duale est conditionnée à la signature d'un contrat de stage
-de 10 mois avec une entreprise.
-Art. 11
-Public cible
-1 Le centre est destiné aux élèves :
-a) issus des classes atelier du cycle d'orientation;
-b) issus des classes communication et technologie du cycle d'orientation;
-c) non promus des classes langues vivantes et communication du cycle d'orientation;
-d) issus des classes de l'office médico-pédagogique et du centre éducatif de formation initiale.
-2 La direction peut, sur préavis de la direction générale de l'enseignement secondaire II, admettre d'autres
-élèves que ceux visés à l'alinéa 1.
-3 En principe, les élèves ayant déjà effectué une année préparatoire ou de transition scolaire ou professionnelle
-ne peuvent pas prétendre à une admission au centre.
+[Art. 10](2)
+Art. 11(2) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
 Art. 12
 Transferts au sein des structures de formation entre les secteurs du centre
 Durant l'année scolaire, l’élève peut être transféré d’une structure de formation du centre à une autre sur préavis
@@ -218,13 +198,7 @@ Art. 16
 Obtention du certificat
 1 Sur préavis du conseil de classe, le centre délivre un certificat attestant de la régularité aux cours, de l'assiduité
 dans le travail scolaire et de la bonne conduite de l'élève.
-silgeneve, 3
-
-rsGE C 1 10.49: Règlement du centre de formation pré-professionnelle(1) (RCFPP)
-2 Un élève ayant été suspendu des cours en raison de son comportement ne peut prétendre
-
-à l'octroi du
-
+2 Un élève ayant été suspendu des cours en raison de son comportement ne peut prétendre à l'octroi du
 certificat.
 Art. 17
 Lettre de recommandation
@@ -241,6 +215,9 @@ Art. 18
 Règlement de l'enseignement secondaire II et tertiaire B
 Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
 pour toute problématique non traitée par le présent règlement.
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.49: Règlement du centre de formation pré-professionnelle(1) (RCFPP)
 Art. 19
 Entrée en vigueur
 Le présent règlement entre en vigueur le 29 août 2016.
@@ -254,6 +231,7 @@ pré-professionnelle
 Modifications :
 1. n.t. : intitulé du règlement, 1 (note), 1/1,
 15/2c
+2. n.t. : 11; a. : 10
 
 Date
 d'adoption
@@ -269,4 +247,8 @@ vigueur
 
 02.09.2020
 
-silgeneve, 4
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 4
