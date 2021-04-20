@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.54"
 title: "Règlement du centre de formation professionnelle services et hôtellerie / restauration"
 lang: "fr"
-version: "2016-08-29"
-source: "https://www.lexfind.ch/tolv/201178/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32010"
 format: "pdf"
 ---
 
 rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
 
-Texte en vigueur
-Nouveau règlement
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation professionnelle
@@ -69,15 +70,13 @@ Cours facultatifs
 Chapitre II
 
 Offre de formation et titre délivré
+Source SILGENEVE PUBLIC, 1
 
+rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
 Art. 4
 Préparatoire
 Le centre peut ouvrir des classes préparatoires pour les élèves n'ayant pas atteint le niveau suffisant pour entrer
 en formation professionnelle initiale.
-silgeneve, 1
-
-rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
-
 Art. 5
 Formation initiale
 Le centre dispense, en voie duale ou plein temps, l'enseignement professionnel obligatoire relatif aux
@@ -142,15 +141,13 @@ g) la Conférence suisse des directrices et directeurs d'écoles professionnelle
 h) les organes représentatifs du monde du travail local, régional, cantonal et fédéral;
 i) le Secrétariat d’Etat à la formation, à la recherche et à l'innovation;
 j) l'Institut universitaire de formation des enseignants;
-k) l'Institut fédéral des hautes études en formation professionnelle.
-Art. 11
-
-Commission de formation professionnelle
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
+k) l'Institut fédéral des hautes études en formation professionnelle.
+Art. 11
+Commission de formation professionnelle
 1 Le centre participe à la commission de formation professionnelle services et hôtellerie / restauration, régie par
-
 le règlement d'application de la loi sur la formation professionnelle, du 17 mars 2008.
 2 Cette commission est composée, en plus du représentant de l'office pour l'orientation, la formation
 professionnelle et continue, d'un nombre égal de représentants de la direction du centre et de membres du
@@ -160,27 +157,10 @@ Chapitre V
 
 Admission
 
-Art. 12
-Préparatoire
-1 Sont admissibles en classe préparatoire les élèves issus de 11 e année du cycle d'orientation qui, malgré un
-projet professionnel, n'ont pas trouvé une place d'apprentissage.
-2 Les élèves souhaitant être admis en classe préparatoire doivent rédiger une lettre de motivation et se
-soumettre à un test d'aptitude et à un entretien.
-3 Le conseil de direction, composé du directeur, des doyens, des maîtres adjoints et du coordinateur du métier
-concerné, statue sur les dossiers de candidature.
-Art. 13
-Formation initiale en voie duale
-Toute personne en possession d'un contrat d'apprentissage, approuvé par l'office pour l'orientation, la formation
-professionnelle et continue, d'une profession apparentée au pôle services et hôtellerie / restauration et dont
-l'enseignement est dispensé au centre est soumise à l'enseignement professionnel, conformément à la
-législation fédérale sur la formation professionnelle.
-Art. 14
-Stagiaires
-Dans la mesure des places disponibles dans ses ateliers, l'école peut accepter, pour une brève période, des
-stagiaires souhaitant recevoir une information en prévision de leur orientation professionnelle. Il en va de même
-s'agissant de stagiaires souhaitant suivre temporairement un ou plusieurs cours afin d'obtenir un complément
-de formation professionnelle. Les demandes de stage sont examinées par le conseil de direction qui décide de
-l’admission.
+Art. 12(1) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 13, 14](1)
 
 Chapitre VI
 
@@ -221,12 +201,8 @@ métier, ainsi qu'à la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 21
 
 Titre de fin d'études
-silgeneve, 3
-
-rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
 Titre de fin d'études théoriques
 1 L'obtention du titre de fin d'études théoriques est subordonnée aux conditions suivantes :
-
 a) obtenir le certificat fédéral de capacité durant la dernière année de formation;
 b) réaliser une moyenne des branches théoriques des 2 dernières années d'études de 4,8 au minimum;
 c) atteindre une moyenne de comportement pour les 2 dernières années d'études de 4,5 au minimum.
@@ -236,6 +212,10 @@ Art. 22
 
 Echec au certificat fédéral de capacité ou à l'attestation fédérale de formation
 professionnelle
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.54: Règlement du centre de formation professionnelle services et hôtellerie ...
 L'élève ayant échoué aux examens finaux et dont le contrat d'apprentissage a été résilié par l'employeur peut
 être admis à suivre les cours en qualité d'auditeur l'année suivante dans la limite des places disponibles et pour
 autant qu'il ait adopté un comportement adéquat durant sa formation.
@@ -263,7 +243,8 @@ Intitulé
 C 1 10.54 R du centre de formation
 professionnelle services et
 hôtellerie / restauration
-Modification : néant
+Modifications :
+1. n.t. : 12; a. : 13, 14
 
 Date
 d'adoption
@@ -275,4 +256,8 @@ vigueur
 
 29.08.2016
 
-silgeneve, 4
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 4
