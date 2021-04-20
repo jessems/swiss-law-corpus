@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé et social"
 lang: "fr"
-version: "2017-08-28"
-source: "https://www.lexfind.ch/tolv/201175/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
 
 rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 
-Texte en vigueur
-Refonte
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation professionnelle santé
@@ -68,16 +69,17 @@ décembre 2002, qui transmet à ses étudiants les qualifications indispensables
 professionnelle complexe ou impliquant des responsabilités élevées.
 3 Le centre est rattaché au pôle de formation santé et social.
 Art. 2
-Terminologie
-1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
-indifféremment aux femmes et aux hommes.
 
-silgeneve, 1
+Terminologie
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
+indifféremment aux femmes et aux hommes.
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
-
 légal.
+1 Au
+
 Art. 3
 Assistance pédagogique et cours facultatifs
 1 Le centre développe des mesures d'assistance pédagogique, notamment des cours d'appui.
@@ -124,7 +126,7 @@ Organisation
 Art. 9
 Structure du centre
 Le centre est composé de :
-a) l'école d'assistants de médecin;
+a) l'école d'assistants médicaux;(1)
 b) l'école d'assistants socio-éducatifs;
 c) l'école d'assistants en soins et santé communautaire;
 d) les écoles du domaine dentaire;
@@ -139,16 +141,16 @@ La formation peut être placée sous la surveillance d’un responsable scientif
 la qualité de la formation dispensée.
 
 Chapitre IV
+Art. 11
 
 Coordination interne et liens avec l'extérieur
 
-Art. 11
 Coordination interne
-La coordination interne du centre est assumée par la direction du centre (ci-après : la direction) en collaboration,
-notamment, avec :
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
+La coordination interne du centre est assumée par la direction du centre (ci-après : la direction) en collaboration,
+notamment, avec :
 a) les directeurs d'école;
 b) les doyens;
 c) les maîtres principaux;
@@ -206,55 +208,22 @@ Chapitre I
 
 Admission
 
-Art. 16
-Préparatoire
-Dans la limite des places disponibles et sur dossier, sont admissibles en classe préparatoire les élèves issus
-de 11e année du cycle d'orientation mentionnés aux articles 81 et 82 de la loi sur l'instruction publique, du
-17 septembre 2015, ou d’une 12e année non validée qui, malgré un projet professionnel, n'ont pas trouvé de
-place d'apprentissage et n'ont pas été retenus en formation professionnelle initiale à plein temps.
-Art. 17
-Formation initiale en voie duale
-Toute personne en possession d’un contrat d’apprentissage, approuvé par l'office pour l'orientation, la formation
-professionnelle et continue, d'une profession apparentée au pôle santé et social et dont l'enseignement est
-dispensé au centre est admise à suivre l’enseignement professionnel conformément à la législation fédérale
-sur la formation professionnelle.
-silgeneve, 3
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
-
-Art. 18
-Formation initiale en voie plein temps
-1 Sont admissibles en 1re année de la formation, en école à plein temps, les élèves issus de 11 e du cycle
-d’orientation.
-2 Selon les filières, l'entrée en formation peut être conditionnée à un âge minimal d'entrée en stage fixé par les
-milieux professionnels.
-3 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les
-dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
-4 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par les articles 22 à 22H
-du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016.
-5 Un test d'entrée est organisé. Dans le cas où le nombre de candidatures dépasse celui des places disponibles,
-le test se déroule sous la forme d'un concours.
-6 La procédure d'admission comporte notamment la rédaction d'une lettre de motivation, un test d'aptitude, un
-entretien, la remise d'un dossier médical attestant d'une condition physique et de santé compatible avec la
-formation envisagée et la remise d'un extrait de casier judiciaire datant de moins de 3 mois et du certificat de
-bonne vie et mœurs, voire d'un extrait du casier judiciaire spécial.
-7 La décision d'admission est rendue par la direction de l'école.
-Art. 19
-Stages d’observation
-Dans la limite des places disponibles, l'école peut accepter, pour une brève période, des stagiaires souhaitant
-recevoir une information en prévision de leur orientation professionnelle.
-Art. 20
-Maturité professionnelle
-Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la
-maturité professionnelle, du 29 juin 2016.
+Art. 16(1) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 17, 18, 19, 20](1)
 
 Chapitre II
+Art. 21
 
 Stages en institution
 
-Art. 21
 Définition et but
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 1 Les élèves en voie plein temps sont tenus d'effectuer durant la formation un ou plusieurs stages en institution
+
 organisés par l’école.
 2 Les stages font partie intégrante de la formation professionnelle initiale, au même titre que les cours théoriques
 dont ils sont le complément pratique ou clinique.
@@ -280,17 +249,12 @@ information porte, en particulier, sur les objectifs, l’organisation et l’é
 en compte pour le passage d’une année à l’autre, et finalement pour l’obtention du diplôme.
 
 Chapitre III
-Art. 24
 
 Promotion
 
+Art. 24
 Coefficients et notes éliminatoires
-
-silgeneve, 4
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 1 Pour le calcul de la moyenne générale, des coefficients peuvent être attribués aux moyennes des diverses
-
 branches et matières. Ces coefficients sont définis dans les dispositions internes validées et publiées par la
 direction.
 2 Les dispositions internes précisent, pour chaque formation, les notes éliminatoires.
@@ -322,10 +286,12 @@ d) 1 note égale ou supérieure à 4,0 dans les branches théoriques ou pratique
 internes.
 e) au maximum 2 branches pratiques ou théoriques inférieures à 4,0;
 f) la somme des écarts à 4,0 des notes insuffisantes égale ou inférieure à 1,0.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 Art. 27
 
-Conditions de promotion en formation professionnelle initiale (certificat fédéral de
-capacité)
+Conditions de promotion en formation professionnelle initiale (certificat fédéral de capacité)
 Voie duale
 1 Est promu dans l'année supérieure l'élève qui obtient les résultats suivants :
 a) une moyenne des branches de culture générale égale ou supérieure à 4,0;
@@ -353,10 +319,6 @@ la profession, la direction de l’école peut résilier le contrat avec l’acc
 immédiatement l'office pour l'orientation, la formation professionnelle et continue.
 2 Toute résiliation pour inaptitude doit reposer sur une évaluation régulière des notes et/ou des rapports
 circonstanciés. Cette résiliation entraîne l'exclusion de la formation considérée.
-silgeneve, 5
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
-
 Art. 30
 Condition de promotion en maturité professionnelle
 Les conditions de promotion pour la filière maturité professionnelle sont régies par le règlement relatif à la
@@ -398,6 +360,9 @@ fonction des places disponibles, et en particulier celles sur les lieux de stage
 2 L’ouverture de l’inscription et l’effectif des contingents sont annoncés pour chaque école du centre dans la
 Feuille d’avis officielle, en principe au mois de février pour des études commençant au début de l’année scolaire
 suivante.
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 Art. 35
 Conditions
 1 Sous réserve des conditions énoncées aux alinéas 2 et 3, peut s’inscrire dans une école de la santé ou du
@@ -426,11 +391,7 @@ Inscriptions
 Pièces à déposer
 1 Les demandes d'inscription doivent être adressées à l'école concernée dans les délais fixés par le centre et
 publiés dans la Feuille d'avis officielle.
-silgeneve, 6
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 2 Le conseil de direction peut prolonger le délai d'inscription. Cette décision fait alors l’objet d’un communiqué
-
 officiel.
 3 Les demandes d’inscription doivent être accompagnées :
 a) de la copie d’une pièce d'identité;
@@ -466,6 +427,9 @@ Organisation
 envisagée. Dans le cas où le nombre de candidatures dépasse celui des places disponibles, les tests se
 déroulent sous la forme d'un concours.
 2 L’étendue et le contenu des tests d’admission sont réglés par les dispositions internes.
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 Art. 40
 Commission d’admission
 1 Pour chaque école, une commission d’admission est constituée.
@@ -493,11 +457,7 @@ Art. 43
 Refus d’admission
 1 Le candidat refusé peut consulter ses résultats dans le mois qui suit la décision de non-admission. Il peut se
 renseigner auprès de la direction sur ses résultats ainsi que sur sa position dans le classement final.
-silgeneve, 7
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 2 Dans la limite des places disponibles, les membres de la commission d’admission énumérés à l’article 40,
-
 alinéa 3, peuvent, le cas échéant, reconsidérer une décision de non-admission en cas de fait nouveau présenté
 avant le début de la formation.
 Art. 44
@@ -530,12 +490,17 @@ Absence
 Un élève absent de son lieu de stage doit en informer sans délai l'école et le lieu de stage.
 
 Chapitre IV
+Art. 48
 
 Evaluation du travail
 
-Art. 48
 Contrôle périodique des connaissances
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 1 Des épreuves périodiques portant sur les enseignements théoriques, pratiques ou cliniques peuvent être
+
 organisées au cours de toute l’année scolaire.
 2 En principe, les stages font l’objet d’une évaluation et d’un rapport du responsable du stage. Lorsque les
 objectifs du stage ne sont pas atteints, le responsable du stage en précise les insuffisances constatées.
@@ -570,9 +535,6 @@ c) les personnes justifiant d'au moins 5 ans d'expérience dans le domaine d'act
 Section 2
 
 Formation d'ambulancier
-silgeneve, 8
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 
 Art. 52
 Evaluation
@@ -605,7 +567,11 @@ peut décider si un étudiant refait un des deux stages préhospitaliers notés 
 décision se prend sur la base des résultats obtenus durant l'année scolaire.
 5 Un deuxième échec est éliminatoire.
 Art. 56
+
 Procédure de qualification
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 La procédure de qualification comprend :
 a) un travail écrit portant sur un thème professionnel et sa défense orale (travail de diplôme);
 b) une épreuve pratique de soins préhospitaliers comportant la prise en charge d'une ou de plusieurs
@@ -636,11 +602,7 @@ Procédure de qualification
 a) un travail de diplôme;
 b) un examen professionnel pratique comprenant une évaluation de la pratique professionnelle;
 c) un entretien professionnel.
-silgeneve, 9
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 2 L'évaluation finale de la pratique professionnelle (examen professionnel pratique) se déroule sous le contrôle
-
 d'un jury, sur le lieu où l'étudiant effectue sa pratique d'année terminale.
 3 Le jury est composé :
 a) d'un expert qui n'est pas employé par l'institution dans laquelle se déroule l'examen;
@@ -678,7 +640,11 @@ Art. 66
 
 Non-promotion
 Examens de rattrapage
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 1 Un module dont la note est inférieure à 4,0 peut faire l'objet d'un examen de rattrapage à une date fixée par
+
 la direction de l'école.
 2 Un module éliminatoire ne peut faire l'objet d'un examen de rattrapage durant l'année scolaire en cours.
 L'étudiant peut alors répéter l'année pour autant qu'il remplisse les conditions de l'article 31 du règlement de
@@ -703,11 +669,7 @@ c) une qualification de stage qui a lieu en fin de formation;
 d) un entretien professionnel qui sert à une auto-évaluation d’une situation professionnelle concrète.
 2 L'évaluation des parties de l'examen décrites à l'alinéa 1, lettres a, b et d, est effectuée par un enseignant de
 l'école supérieure et un expert désigné par l'organisation du monde du travail.
-silgeneve, 10
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 3 L’évaluation de la partie décrite à l'alinéa 1, lettre c, est effectuée par le responsable de stage de fin de
-
 formation.
 Art. 69
 Obtention du diplôme
@@ -745,6 +707,9 @@ insuffisantes.
 Redoublement
 4 L’étudiant qui n’est pas promu peut suivre une deuxième fois son année aux conditions définies à l'article 31
 du règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 Art. 74
 Procédure de qualification
 La procédure de qualification comprend :
@@ -774,9 +739,6 @@ Conditions de promotion
 Modules non professionnels
 a) une moyenne égale ou supérieure à 4,0 pour chaque module;
 b) au maximum une note de branche par module inférieure à 4,0 et égale ou supérieure à 3,5;
-silgeneve, 11
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 Modules professionnels
 c) une moyenne égale ou supérieure à 4,0 pour chaque module;
 d) aucune note de branche pratique inférieure à 4,0;
@@ -812,7 +774,11 @@ a) les qualifications de stage;
 b) les examens finaux dans chacun des domaines professionnels;
 c) le travail de diplôme ou de projet orienté sur la pratique, réalisé pendant l'un des 2 stages;
 c) l'entretien d'examen.
+Source SILGENEVE PUBLIC, 11
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 3 Les qualifications de stage sont vérifiées au moyen d'épreuves théoriques et/ou pratiques, sous forme écrite
+
 et/ou orale. Elles peuvent également être validées par un rapport.
 4 Les détails et modalités d’examens, d’évaluation de stages et de travail de diplôme sont précisés dans les
 dispositions internes.
@@ -837,9 +803,6 @@ Art. 82
 Travail de diplôme
 1 Le travail de diplôme consiste en l'étude approfondie et orientée compétences d'un thème important pour le
 champ professionnel des analyses biomédicales. Le sujet doit se référer particulièrement aux processus de
-silgeneve, 12
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 développement et d’innovation, de gestion des connaissances et du développement de la profession ou à des
 aspects méthodologiques; il présente un caractère de recherche.
 2 Le travail de diplôme est suivi et évalué par un expert du lieu de stage, ou externe, ainsi que par un enseignant
@@ -877,7 +840,11 @@ de ce qui figure dans les dispositions internes, l'étudiant ne peut être dispe
 pratiques.
 4 Sur la base des conditions fixées dans les articles 86 à 89, l'étudiant peut être tenu de ne refaire que les
 parties de la procédure de qualification dans lesquelles il a échoué.
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 5 Les directives internes des écoles peuvent également préciser que l'étudiant a la possibilité de suivre les cours
+
 des années inférieures pour se préparer aux examens finaux auxquels il a obtenu une moyenne insuffisante.
 6 Une seconde insuffisance à l'une des parties de la procédure de qualification entraîne un échec définitif au
 titre.
@@ -901,13 +868,8 @@ Formation d'hygiéniste dentaire
 La commission de validation de l'examen de diplôme définit les modalités de répétition et une éventuelle
 prolongation de la durée de formation.
 Art. 89
-
 Formation de podologue
-silgeneve, 13
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 1 L'étudiant qui a obtenu une note insuffisante au travail de diplôme doit le compléter ou le refaire dans le délai
-
 fixé par la direction.
 2 L'étudiant qui a obtenu une note insuffisante à un ou plusieurs examens doit compléter sa formation et se
 présenter à un examen de rattrapage.
@@ -944,7 +906,11 @@ c) d'une évaluation pratique de stage.
 3 La note de diplôme est la moyenne pondérée des notes obtenues aux examens durant la formation et en fin
 de formation selon les modalités indiquées dans les dispositions internes.
 Art. 92
+
 Obtention du diplôme
+Source SILGENEVE PUBLIC, 13
+
+rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 L'élève dont la moyenne générale est supérieure ou égale à 4,0 obtient le diplôme.
 Art. 93
 Echec au diplôme
@@ -971,11 +937,7 @@ Art. 95
 Clause abrogatoire
 Le règlement du centre de formation professionnelle santé-social, du 9 août 1989, est abrogé.
 Art. 96
-
 Entrée en vigueur
-silgeneve, 14
-
-rsGE C 1 10.50: Règlement du centre de formation professionnelle santé et social (RCFPS)
 Le présent règlement entre en vigueur le 28 août 2017.
 Art. 97
 Dispositions transitoires
@@ -988,7 +950,8 @@ Intitulé
 
 C 1 10.50 R du centre de formation
 professionnelle santé et social
-Modification : néant
+Modifications :
+1. n.t. : 9/a, 16; a. : 17, 18, 19, 20
 
 Date
 d'adoption
@@ -1000,4 +963,8 @@ vigueur
 
 28.08.2017
 
-silgeneve, 15
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 14
