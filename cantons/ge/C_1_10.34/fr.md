@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.34"
 title: "Règlement relatif au service de l'accueil de l'enseignement secondaire II"
 lang: "fr"
-version: "2020-09-02"
-source: "https://www.lexfind.ch/tolv/201171/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/241728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32013"
 format: "pdf"
 ---
 
-rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire ...
+rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire II (RSAES-II)
 
-Texte en vigueur
-Dernières modifications au 2 septembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement relatif au service de
 l'accueil de l'enseignement
@@ -70,12 +71,13 @@ Les classes d’insertion scolaire sont des classes qui reçoivent des élèves 
 scolaire suffisant, en particulier en français, pour envisager directement une intégration dans une école de leur
 choix.
 Art. 5
+
 Classes d'insertion professionnelle
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire II (RSAES-II)
 Les classes d'insertion professionnelle reçoivent des élèves allophones qui n’ont pas un niveau scolaire
 suffisant pour une intégration dans une formation professionnelle.
-silgeneve, 1
-
-rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire ...
 Art. 6
 Accueil scolaire
 L'accueil scolaire est une structure offerte à mi-temps à des jeunes francophones (jusqu'aux vacances
@@ -129,38 +131,26 @@ Chapitre V
 
 Admission
 
-Art. 10
-Conditions d’admission
-1 Le service accueille des élèves de 15 ans à 19 ans pour autant qu'ils n’aient pas atteint 20 ans révolus le 30
-juin.
-2 Dans la limite des places disponibles, des élèves peuvent être intégrés en cours d'année scolaire.
-Classes d'accueil
-3 Les classes d’accueil n'exigent aucun prérequis scolaire.
-Classes d'insertion scolaire
-4 Les élèves issus des classes d'accueil sont admis en classe d'insertion scolaire pour autant qu'ils obtiennent
-une lettre de recommandation sur préavis du conseil de classe et qu'ils n'aient pas effectué plus de 2 années
-en classe d'accueil.
-Classes d'insertion professionnelle
-5 Les élèves issus des classes d'accueil sont admis en classe d'insertion professionnelle pour autant qu'ils aient
-adopté un comportement adéquat et fait preuve de motivation en classe d'accueil.
+Art. 10(2) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
 
 Chapitre VI
-Art. 11
 
 Evaluation du travail, certificat et lettre de recommandation
 
+Art. 11
 Evaluation du travail
-silgeneve, 2
-
-rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire ...
 1 Les modalités d'évaluation du travail sont les suivantes :
-
 a) les travaux sont établis sous la forme de récitations, d'épreuves ou de rapports;
 b) la récitation ne porte que sur un champ restreint et récent. Elle ne doit pas être obligatoirement annoncée;
 c) l'épreuve est de plus grande envergure et doit obligatoirement être annoncée. Elle a une pondération plus
 élevée qu'une récitation;
 d) le rapport ou dossier est un travail non ponctuel exécuté par l'élève pour une échéance fixée par
 l'enseignant;
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.34: Règlement relatif au service de l'accueil de l'enseignement secondaire II (RSAES-II)
 e) les épreuves et récitations sont corrigées au plus vite et restituées aux élèves avec le corrigé et les critères
 de correction.
 2 L'appréciation de comportement est remise trimestriellement et prend en compte les arrivées tardives, les
@@ -206,8 +196,9 @@ Intitulé
 
 C 1 10.34 R relatif au service de l'accueil
 de l'enseignement secondaire II
-Modification :
+Modifications :
 1. n.t. : 8/a
+2. n.t. : 10
 
 Date
 d'adoption
@@ -220,7 +211,9 @@ vigueur
 29.08.2016
 
 26.08.2020
+14.04.2021
 
 02.09.2020
+21.04.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
