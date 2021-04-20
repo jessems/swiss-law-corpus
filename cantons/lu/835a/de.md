@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200788/de"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/206214/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 13. Oktober 2020 (Stand 1. April 2021)
+vom 13. Oktober 2020 (Stand 21. April 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 8 der
@@ -56,25 +56,13 @@ Einrichtungen und Betriebe *
 
 § 2a *
 
-Für das Publikum geschlossene Einrichtungen und Betriebe
-Für das Publikum geschlossen sind: *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * Erotik- und Sexbetriebe; Angebote von Sexarbeit, einschliesslich solcher in privaten Räumlichkeiten und auf der Strasse, sind verboten.
-2
-…*
-1
-
-3
-
-…*
+…
 
 § 2b *
-§ 3
 
 …
+
+§ 3
 
 Erhebung und Meldung von Kontaktdaten in Restaurations-, Bar- und
 Clubbetrieben *
@@ -100,17 +88,7 @@ c.
 E-Mail-Adresse,
 d.
 Zeit des Eintritts und des Austritts aus dem Betrieb.
-
-4
-
-SR 818.101.26
-
-Nr. 835a
-
 3
-
-3
-
 Die Betriebe sind bei der Erhebung der Kontaktdaten verpflichtet, die Gäste vor deren
 Einlass zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Sie müssen die
 Telefonnummer mindestens stichprobeweise bei 20 Prozent der Gäste auf ihre Richtigkeit überprüfen und die von ihnen geprüften Nummern bei den Kontaktangaben markieren. Die erhobenen Kontaktdaten pro Tag sind so zu verwalten, dass sie auf Verlangen
@@ -122,7 +100,31 @@ Die Betriebe dürfen die erhobenen Kontaktdaten zu keinem andern Zweck verwenden
 Sie stellen sicher, dass die Daten vierzehn Tage nach der Erhebung vernichtet werden.
 5
 
+4
+
 Die Absätze 2–4 gelten sinngemäss auch für das Personal der Betriebe.
+
+SR 818.101.26
+
+Nr. 835a
+
+3
+
+§ 3bis *
+
+Betriebskantinen für Berufstätige im Ausseneinsatz
+Restaurationsbetriebe, die in Innenbereichen Berufschauffeurinnen und -chauffeuren,
+Berufsleuten, die im Freien arbeiten müssen, namentlich in der Landwirtschaft und im
+Bausektor, sowie Handwerkerinnen und Handwerkern und Berufstätigen auf Montage
+offenstehen, melden ihr diesbezügliches Angebot vorgängig der Luzerner Polizei (Abteilung Gastgewerbe und Gewerbepolizei).
+1
+
+2
+
+Die Betriebe verwalten die von ihnen pro Tag erhobenen Kontaktdaten so, dass sie der
+Dienststelle Gesundheit und Sport auf Verlangen innert zwei Stunden elektronisch in gegliederter Form übermittelt werden können. Die Kontaktdaten dürfen zu keinem andern
+Zweck verwendet werden. Die Betriebe stellen sicher, dass die Daten vierzehn Tage
+nach der Erhebung vernichtet werden.
 
 § 3a *
 
@@ -229,7 +231,7 @@ Nr. 835a
 
 2bis
 
-Die §§ 2a, 3a, 4a, 5 und 5b gelten bis 30. April 2021. *
+Die §§ 3bis, 3a, 4a, 5 und 5b gelten bis 31. Mai 2021. *
 
 5
 
@@ -254,6 +256,7 @@ Titel 2
 Titel 2
 §2
 § 2a
+§ 2a
 § 2a Abs. 1
 § 2a Abs. 1, a.
 § 2a Abs. 1, a.
@@ -273,6 +276,7 @@ Titel 2
 §3
 § 3 Abs. 1
 § 3 Abs. 1
+§ 3bis
 § 3a
 § 3a
 § 3a Abs. 1
@@ -301,11 +305,13 @@ Titel 3a
 § 10 Abs. 2bis
 § 10 Abs. 2bis
 § 10 Abs. 2bis
+§ 10 Abs. 2bis
 
 20.10.2020
 23.10.2020
 20.10.2020
 23.10.2020
+20.04.2021
 11.12.2020
 11.12.2020
 21.12.2020
@@ -325,6 +331,7 @@ Titel 3a
 29.10.2020
 20.10.2020
 29.10.2020
+20.04.2021
 23.10.2020
 29.10.2020
 29.10.2020
@@ -353,11 +360,13 @@ Titel 3a
 19.01.2021
 25.02.2021
 30.03.2021
+20.04.2021
 
 21.10.2020
 24.10.2020
 21.10.2020
 24.10.2020
+21.04.2021
 12.12.2020
 12.12.2020
 22.12.2020
@@ -377,6 +386,7 @@ Titel 3a
 31.10.2020
 21.10.2020
 31.10.2020
+21.04.2021
 24.10.2020
 31.10.2020
 31.10.2020
@@ -405,11 +415,13 @@ Titel 3a
 23.01.2021
 01.03.2021
 01.04.2021
+21.04.2021
 
 geändert
 geändert
 aufgehoben
 eingefügt
+aufgehoben
 geändert
 eingefügt
 aufgehoben
@@ -430,6 +442,7 @@ Titel geändert
 geändert
 geändert
 eingefügt
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -454,6 +467,7 @@ geändert
 eingefügt
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -464,6 +478,7 @@ G 2020-075
 G 2020-076
 G 2020-075
 G 2020-076
+G 2021-032
 G 2020-098
 G 2020-098
 G 2021-001
@@ -483,6 +498,7 @@ G 2020-080
 G 2020-080
 G 2020-075
 G 2020-080
+G 2021-032
 G 2020-076
 G 2020-080
 G 2020-080
@@ -511,6 +527,7 @@ G 2020-098
 G 2021-009
 G 2021-012
 G 2021-019
+G 2021-032
 
 Nr. 835a
 
@@ -580,6 +597,9 @@ Erstfassung
 19.01.2021
 25.02.2021
 30.03.2021
+20.04.2021
+20.04.2021
+20.04.2021
 
 21.10.2020
 21.10.2020
@@ -632,6 +652,9 @@ Erstfassung
 23.01.2021
 01.03.2021
 01.04.2021
+21.04.2021
+21.04.2021
+21.04.2021
 
 Titel 2
 §2
@@ -684,6 +707,9 @@ Titel 3a
 § 10 Abs. 2bis
 § 10 Abs. 2bis
 § 10 Abs. 2bis
+§ 2a
+§ 3bis
+§ 10 Abs. 2bis
 
 geändert
 aufgehoben
@@ -735,6 +761,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 
 Fundstelle G
@@ -790,3 +819,6 @@ G 2021-009
 G 2021-009
 G 2021-012
 G 2021-019
+G 2021-032
+G 2021-032
+G 2021-032
