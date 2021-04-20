@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.31"
 title: "Règlement de l'enseignement secondaire II et tertiaire B"
 lang: "fr"
-version: "2020-09-02"
-source: "https://www.lexfind.ch/tolv/201169/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/206218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32006"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Texte en vigueur
-Dernières modifications au 2 septembre 2020
+Dernières modifications au 21 avril 2021
 
 Règlement de l'enseignement
 secondaire II et tertiaire B
@@ -62,10 +62,10 @@ spécifique.
 
 Chapitre II
 
-(4)
+(7)
 
-Formation obligatoire, orientation, suivi de l'élève et effectifs des
-classes
+Formation obligatoire, orientation, suivi de l'élève, effectifs des
+classes et dispense d'éducation physique
 
 Art. 2A(4) Formation obligatoire – Principes
 1 La formation obligatoire jusqu'à 18 ans s'inscrit dans l'objectif de certification du plus grand nombre, en luttant
@@ -176,6 +176,22 @@ Etablissement Lullin
 éducatif, social, psychologique ou médical visant à la consolidation d'un projet de formation.
 2 Cet établissement s’adresse aux élèves qui, pour diverses raisons, connaissent des difficultés temporaires ou
 durables à engager ou poursuivre, leur parcours de formation au sein de l'enseignement secondaire II.
+Art. 7A(7) Dispense du cours d'éducation physique
+1 La dispense du cours d'éducation physique peut être octroyée aux élèves pratiquant une discipline artistique
+ou sportive à haute intensité physique, participant régulièrement à des compétitions ou concours de niveau
+régional ou national qui impliquent une charge importante d'entraînement.
+2 Les critères sportifs ou artistiques permettant l'octroi d'une dispense du cours d'éducation physique sont
+publiés chaque année sur le site Internet du département.
+3 L'élève remplissant les critères de l'alinéa 2 peut déposer chaque année une demande de dispense du cours
+d'éducation physique auprès du service écoles et sport, art, citoyenneté dans le délai fixé et publié annuellement
+sur le site Internet du département.
+4 L'élève dispensé du cours d'éducation physique n’est pas soumis aux évaluations et cette discipline n’est pas
+prise en compte pour le calcul de sa promotion annuelle ou de sa certification.
+5 Les élèves inscrits en option complémentaire sport au collège de Genève ne peuvent obtenir de dispense que
+pour les cours d'éducation physique dispensés en discipline fondamentale.
+6 L'élève qui cesse sa pratique artistique ou sportive de haut niveau doit en informer immédiatement le service
+écoles et sport, art, citoyenneté. La dispense est alors annulée et l'élève est tenu de réintégrer le cours
+d'éducation physique.
 
 Chapitre III
 
@@ -188,7 +204,11 @@ nécessaires à l'enseignement et à la formation, aux procédures de qualificat
 secondaire II et du tertiaire B, à l'orientation, aux transferts, à l'assistance, à l'accompagnement et au soutien
 des élèves.
 2 Il veille à la cohérence globale de la formation entre les filières et les conférences des directeurs.
+silgeneve, 3
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 3 Il conduit sa mission en lien avec les autres directions générales et services du département pour assurer le
+
 développement harmonieux de tous les projets qui favorisent l'évolution de l'enseignement secondaire II et
 tertiaire B.(4)
 4 Selon les besoins, il associe les représentants du corps enseignant – notamment ceux des associations
@@ -207,12 +227,8 @@ générales ou sectorielles présidées par le directeur général de l’enseig
 représentant.
 2 Cette conférence préavise sur toutes les questions concernant l’enseignement, l’administration et, de façon
 générale, toute question pédagogique importante.
-silgeneve, 3
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 Conférences de coordination des établissements
 3 Chaque conférence de coordination réunissant les directeurs des établissements secondaire II et tertiaire B
-
 harmonise les pratiques en vigueur afin d'assurer l'égalité de traitement entre les élèves. Elle préavise
 notamment sur toutes les questions relatives aux programmes, aux plans d'études, aux modes et critères
 d'évaluation, aux examens finaux ou aux projets pilotes d'établissement.
@@ -255,6 +271,9 @@ que les questions d’enseignement interdisciplinaire. L’animateur du groupe e
 Conseil paritaire
 5 Dans les établissements, un conseil paritaire peut réunir, sous la présidence du directeur, les représentants
 du conseil de direction et les représentants élus du corps enseignant, en nombre égal, le directeur non compris.
+silgeneve, 4
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 Le conseil paritaire est une commission consultative permanente d’étude de tous les problèmes que la direction,
 d’une part, et le corps enseignant, d’autre part, désirent aborder en commun.
 Associations des maîtres
@@ -274,11 +293,7 @@ a) en liaison régulière avec la direction, ses collègues, les parents de ses 
 b) en collaboration avec les spécialistes attachés à l’établissement scolaire et, dans les écoles
 professionnelles, avec les maîtres d’apprentissage.
 3 Des dispositions particulières figurent dans les règlements des écoles et dans le cahier des charges.
-silgeneve, 4
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 4 Le maître de classe ou de groupe est toujours informé des décisions relatives à ses élèves. Il est consulté
-
 préalablement lorsqu’il s’agit de décisions importantes.
 
 Chapitre V
@@ -320,185 +335,78 @@ aux parents, sauf stipulation écrite des élèves concernés.
 pour l'orientation, la formation professionnelle et continue, l'employeur et le commissaire d'apprentissage ou
 d'autres personnes prévues par la loi.
 
+silgeneve, 5
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
+
 Titre II
+Chapitre I
 
 Parcours scolaire de l'élève – Dispositions générales communes aux
 degrés secondaire II et tertiaire B
+Admission et lieu de scolarisation
 
-Chapitre I
-
-Admission
+(7)
 
 Art. 18
 Mobilité des élèves
 Dans le cadre des conditions d'admission aux formations des degrés secondaire II et tertiaire B, le département
 veille à assurer la mobilité des élèves, entre les écoles publiques et privées du canton, de la Confédération,
 voire de l'étranger, notamment en leur facilitant le changement de filières.
-Art. 19
-Conditions de domicile
-1 Sont admis dans l'enseignement secondaire II et tertiaire B :
-a) les élèves mineurs dont les parents sont domiciliés dans le canton;
-b) les élèves genevois, quel que soit leur domicile ou celui de leurs parents;
-c) les élèves majeurs domiciliés dans le canton et dont l'un des parents, domiciliés dans le canton, pourvoient
-à leur entretien selon la loi;
-d) les élèves majeurs économiquement indépendants. Sont considérés comme économiquement
-indépendants :
-1° les élèves qui ont résidé en permanence dans le canton pendant 2 ans au moins et où ils ont exercé –
-sans être simultanément en formation et au moins à mi-temps – une activité lucrative leur permettant
-silgeneve, 5
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-de subvenir seuls à leur entretien; l'accomplissement de tâches éducatives et du service militaire sont
-considérés comme des activités lucratives,
-2° les élèves, au bénéfice d'un permis de frontalier, et qui ont été assujettis à Genève à l'impôt sur le
-revenu de l'activité qu'ils ont exercé – au moins à mi-temps et sans interruption – pendant les 2 ans
-précédant leur admission;
-e) les apprentis au bénéfice d’un contrat d’apprentissage dans une entreprise qui ont l’obligation de fréquenter
-l’enseignement professionnel obligatoire;
-f) les élèves dont le canton de domicile s'engage à payer les contributions prévues dans les conventions
-intercantonales;
-g) les élèves dont l’un des parents au moins jouit du statut de frontalier, assujetti à Genève à l’impôt sur le
-revenu de l’activité rémunérée qu’il exerce de manière permanente dans le canton;
-h) les enfants de fonctionnaires internationaux.
-Exception
-2 La direction générale de l'enseignement secondaire II peut admettre exceptionnellement dans l’enseignement
-secondaire II ou tertiaire B des élèves ne remplissant pas les conditions de l'alinéa 1, et ce pour autant qu’ils
-s’acquittent préalablement du coût de leur formation.
-3 Les élèves qui en cours de formation, ne remplissent plus les conditions de domicile de l'alinéa 1 sont
-autorisés, sur demande de leurs parents ou sur leur demande s'ils sont majeurs, à achever leur formation dans
-le canton où ils l'ont entamée pour autant qu'ils soient arrivés à 2 ans au moins de l'obtention du titre.
-Art. 19A(4) Formation obligatoire
-Seuls les élèves visés à l'article 19, alinéa 1, lettre a, peuvent bénéficier des mesures relatives à la formation
-obligatoire jusqu'à 18 ans.
-Art. 20
-Formation hors canton
-1 Les conditions de prise en charge par le département des frais d'une formation effectuée en dehors du canton
-de Genève sont réglées exclusivement par les conventions intercantonales.
-2 Le département peut refuser de prendre en charge lesdits frais si la formation est dispensée dans le canton
-de Genève.
-Art. 21
-Admission des élèves du cycle d'orientation en 12e année
-1 Les conditions d'admission en 12e année des élèves issus du cycle d'orientation sont fixées :
-a) dans la loi sur l'instruction publique et le règlement du cycle d'orientation, du 9 juin 2010;
-b) dans les règlements ad hoc propres à chaque filière.
-2 Durant la période qui s'étend des pré-inscriptions aux confirmations d'inscription, les élèves sont invités à
-réajuster leur projet pour la 12e année en fonction de l'évolution de leurs résultats scolaires, en concertation
-avec les écoles concernées.
-3 Lors des confirmations des inscriptions en fin d'année scolaire, ces élèves s'inscrivent dans les filières pour
-lesquelles ils ont atteint les normes d'admission.
-Art. 22(2) Admission des élèves qui ne sont pas issus d’une école publique suisse
-1 En principe, les élèves qui ne sont pas issus d’une école publique suisse sont astreints à des examens
-d’admission ou à un concours d'entrée.
-Collège de Genève, école de culture générale, apprentissage d'employé de commerce, voie
-plein temps, et maturité professionnelle
-2 Sous réserve des principes énoncés aux articles 22A à 22H, l'admission au collège de Genève, à l'école de
-culture générale, en apprentissage d'employé de commerce, voie plein temps, et en maturité professionnelle
-des élèves non issus d'une école publique suisse est régie par les règlements ad hoc propres à chaque filière.
-3 Les élèves issus de 11e année du cycle d'orientation, mais n'ayant pas effectué la dernière année de scolarité
-dans une école publique suisse, ne peuvent en principe prétendre à une intégration sur examens d'admission
-que dans une filière à laquelle ils avaient accès au terme de leur scolarité obligatoire.
-4 Un élève exclu d'une filière, suite à un refus de redoublement ou de dérogation, ne peut prétendre à une
-réadmission dans cette même filière par le biais d'un examen d'admission.
-5 La direction générale de l'enseignement secondaire II, sur préavis de la conférence des directeurs concernés,
-peut accorder des dispenses pour les examens d’admission aux élèves issus du système public suisse rentrés
-de l'étranger s'ils possèdent les connaissances suffisantes pour suivre l'enseignement.
-Formation professionnelle initiale hors apprentissage d'employé de commerce, voie plein
-temps
-6 L'admission en formation professionnelle initiale hors apprentissage d'employé de commerce, voie plein
-temps, est régie par les règlements ad hoc propres à chaque filière.
-silgeneve, 6
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-Admission des adultes
-7 Sous réserve des conditions d'admission propres à chaque filière, les directions des écoles de l’enseignement
-
-secondaire II peuvent accepter l’inscription d’adultes afin de contribuer à la formation continue.
-Art. 22A(2) Inscriptions
-1 Les élèves non issus d'une école publique suisse doivent se présenter à la session d'inscription organisée
-chaque année par la direction générale de l'enseignement secondaire II et dont les modalités font l'objet d'une
-publication.
-2 Les élèves dont l'admission est conditionnée par des examens doivent construire un second projet de
-formation en cas d'échec aux examens de la filière visée.
-Art. 22B(2) Inscription hors délai
-1 Les élèves ne s'étant pas présentés à la séance d'inscription visée à l'article 22A peuvent envoyer leur dossier
-à la conférence des directeurs de la filière visée jusqu'au 7 juillet.
-2 Les élèves arrivant dans le canton au-delà du 7 juillet ne peuvent prétendre à la mise en place d'une session
-de rattrapage.
-3 Dans des cas exceptionnels et pour autant qu'ils ne puissent pas réintégrer leur scolarité de provenance, leur
-niveau scolaire est évalué par :
-a) le service de l'accueil de l'enseignement secondaire II pour une intégration en 12 e année;
-b) la direction générale de l'enseignement secondaire II pour une intégration en 13 e et 14e années.
-4 Le service de l'accueil de l’enseignement secondaire II et la direction générale de l'enseignement secondaire
-II déterminent l'année de scolarité et la filière de formation la plus adaptée aux capacités de l'élève.
-Art. 22C(2) Admission des élèves issus d'une école privée membre de l'Association genevoise des
-écoles privées appliquant l'accord HarmoS
-1 Les élèves issus de 11e année HarmoS d'une école privée membre de l'Association genevoise des écoles
-privées sont admissibles en 12e année s'ils remplissent les normes d'entrée mises à jour chaque année par
-l'école de provenance et la direction générale de l'enseignement secondaire II. Ils ne peuvent pas prétendre à
-une admission sur examens.
-2 Ces élèves sont admissibles en 13 e et 14e années pour autant qu'ils réussissent les examens d'admission et
-qu'ils aient pu prétendre à une admission dans l'enseignement secondaire II au terme de la 11e année HarmoS.
-Art. 22D(2) Examens à seuil
-Les élèves non issus d'une école privée membre de l'Association genevoise des écoles privées appliquant
-l'accord HarmoS visant une admission en 12e année sont soumis à des examens à seuil permettant de
-différencier leur admissibilité dans les filières suivantes, classées par ordre décroissant d'exigences :
-a) en filière gymnasiale ou en filière maturité professionnelle pendant la formation professionnelle initiale;
-b) en apprentissage d'employé de commerce, voie plein temps, profil E;
-c) à l'école de culture générale ou en apprentissage d'employé de commerce, voie plein temps, profil B.
-Art. 22E(2) Absence aux examens
-1 Les élèves ne se présentant pas ou ne se présentant que partiellement aux examens ne peuvent prétendre à
-la mise en place d'une session de rattrapage.
-2 Le niveau scolaire des élèves au bénéfice d'un certificat médical est évalué par le service de l'accueil de
-l'enseignement secondaire II pour la 12e année et par la direction générale de l'enseignement secondaire II
-pour les 13e et 14e années, qui déterminent l'année de scolarité et la filière de formation la plus adaptée aux
-capacités de l'élève.
-3 Si un certificat médical intervient en cours de session, l'évaluation par le service de l'accueil de l'enseignement
-secondaire II ou la direction générale de l'enseignement secondaire II est conditionnée par les résultats obtenus
-aux examens déjà effectués.
-4 Les élèves absents sans juste motif ne peuvent pas prétendre à l'évaluation.
-Art. 22F(2) Echec aux examens de 12e année
-1 Les élèves en échec pour une entrée en 12 e année peuvent prétendre à l'admission dans la même année de
-scolarité et dans une filière pour laquelle ils ont atteints le seuil requis au sens de l'article 22D.
-2 L'intégration d'un élève échouant aux examens d'admission en maturité professionnelle dans un
-apprentissage, voie plein temps, hors apprentissage d'employé de commerce, est conditionnée par la réussite
-préalable du concours d'admission organisé par le centre de formation professionnelle concerné.
-Art. 22G(2) Echec aux examens d’admission en 13e ou 14e année
-silgeneve, 7
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-1 L'élève échouant aux examens d'admission en 13 e ou 14e année ne peut pas prétendre à une intégration dans
-
-l'année de scolarité inférieure de la filière visée.
-2 Font exception les élèves issus d'une école membre de l'Association genevoise des écoles privées appliquant
-l'accord HarmoS échouant aux examens d'admission en 13e année. Ceux-ci peuvent être admis en 12e année,
-pour autant qu'ils aient été admissibles au terme de la 11e année HarmoS.
-3 La situation des élèves ne pouvant pas réintégrer leur scolarité de provenance et échouant aux examens
-d'admission en 13e ou 14e année est soumise à l'évaluation de la direction générale de l'enseignement
-secondaire II.
-Art. 22H(2) Tentative supplémentaire
-Les élèves échouant aux examens d'admission peuvent se représenter une seconde et dernière fois l'année
-suivante.
+Art. 19(7) Admission dans l'enseignement secondaire II
+Les conditions d'admission dans une filière de l'enseignement secondaire II sont régies par le règlement relatif
+à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
+[Art. 19A, 20, 21, 22, 22A, 22B, 22C, 22D, 22E, 22F, 22G, 22H](7)
 Art. 23(2)
-Art. 24
-Admission en formation professionnelle
-1 Pour l'intégration en formation professionnelle plein temps, la priorité est donnée aux élèves mineurs.
-2 Pour la formation professionnelle duale, l'admission est conditionnée à la conclusion d'un contrat
-d'apprentissage.
-Art. 25
-Admission en formation complémentaire à un titre du degré secondaire II
-Les conditions d'admission en formation complémentaire à un titre du degré secondaire II sont fixées dans les
-règlements ad hoc propres à chaque filière.
-Art. 26
-Admission au degré tertiaire B
-Les conditions d'admission au degré tertiaire B sont fixées par :
+[Art. 24, 25](7)
+Art. 26(7) Admission au degré tertiaire B
+1 Pour être admis dans une filière du degré tertiaire B, les élèves doivent remplir les conditions de domicile
+fixées à l'article 3 du règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
+2 Les conditions d'admission au degré tertiaire B sont fixées par :
 a) l'ordonnance du Département fédéral de l’économie, de la formation et de la recherche concernant les
 conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles
-supérieures, du 11 mars 2005;
+supérieures, du 11 septembre 2017;
 b) les règlements ad hoc propres à chaque filière.
+3 Les conditions de prise en charge par le département des frais d'une formation effectuée en dehors du canton
+de Genève sont réglées par l'article 6 du règlement relatif à l'admission dans l'enseignement secondaire II, du
+14 avril 2021.
+Art. 26A(7) Lieu de scolarisation
+1 Sous réserve des alinéas 2 et 4 et de l'article 26B, les élèves sont scolarisés dans l'établissement
+correspondant à la carte scolaire définie par la direction générale de l'enseignement secondaire II en fonction
+du lieu de domicile, ou à défaut du lieu de résidence, des parents ou de l'élève majeur, du profil scolaire de
+l'élève et des places disponibles.
+2 Les élèves dont les parents ne partagent pas le même lieu de domicile ou de résidence sont scolarisés en
+fonction de leur lieu de domicile ou de résidence principale.
+3 L'attribution à un établissement est une mesure organisationnelle et n’est pas sujette à recours.
+4 La direction de l’établissement peut accorder une dérogation en cas de changement de domicile ou de profil,
+de manière à permettre à l'élève de terminer sa formation au sein de l'établissement où il l'a commencée.
+
+Chapitre IA
+
+(7)
+
+Contrat d'apprentissage
+
+Art. 26B(7) Formation professionnelle initiale en voie plein temps – Contrat d'apprentissage
+1 Un élève admis en formation professionnelle initiale plein temps signe avec l'école un contrat d'apprentissage
+approuvé par l'office pour l'orientation, la formation professionnelle et continue.
+2 Les nouveaux élèves de la filière plein temps sont soumis à une période d'essai prenant échéance à la remise
+des notes indicatives et provisoires.
+3 La direction du centre peut exceptionnellement prolonger le temps d'essai jusqu'au terme du premier semestre
+pour de justes motifs.
+4 L'élève qui ne remplit pas les conditions de promotion au terme d'un semestre peut être renvoyé de l'école
+par la direction de l’établissement, sur préavis des doyens, de la conférence des maîtres ou du médecin-conseil.
+Le contrat d'apprentissage est alors résilié.
+5°L'élève est alors considéré comme auditeur par l'institution pour l'année scolaire en cours, pour autant que
+son comportement soit satisfaisant.
+6 Le contrat ne peut pas être résilié en année terminale.
 
 Chapitre II
 
 Evaluation du travail
+silgeneve, 6
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Art. 27
 Evaluation
@@ -524,14 +432,8 @@ et visé par les parents des élèves mineurs, par les élèves majeurs et, le c
 7 Les établissements peuvent décerner un certificat aux élèves qui en remplissent les conditions déterminées
 par les règlements ad hoc propres à chaque filière.
 Art. 28
-
 Fraude et plagiat
-
-silgeneve, 8
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 1 Toute fraude ou tentative de fraude, tout plagiat ou toute tentative de plagiat entraîne l'annulation du travail
-
 au cours duquel il a lieu (note 1) et, le cas échéant, une intervention pédagogique et/ou une sanction
 disciplinaire.
 2 Sont notamment considérées comme de la fraude la violation des consignes ou encore la détention d'un
@@ -566,9 +468,14 @@ Voies de formation générale
 Voies de formation professionnelle
 4 Un élève ne peut bénéficier de cette mesure 2 années consécutives.
 Art. 31
+
 Redoublement d’une année(4)
+silgeneve, 7
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 1 L'octroi d'un redoublement n'est pas un droit.
 2 La direction d’un établissement, sur proposition de la conférence des maîtres de la classe ou du groupe ou,
+
 dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève non promu à redoubler l’année. (4)
 3 Dans les voies de formation générale, cette mesure ne peut être accordée qu'une seule fois par filière.
 4 Un élève ayant bénéficié d’un redoublement ne peut prétendre ni à un triplement de l’année ni à un
@@ -582,38 +489,16 @@ de justes motifs, tels que des problèmes de santé ou un accident.(4)
 
 Chapitre IV
 
-Essai, transfert ou interruption de l'année scolaire
+(7)
+
+Essai
 
 Art. 32
 Essai
 Aux conditions fixées dans les règlements ad hoc propres à chaque filière, un élève peut être soumis à une
 mesure d'essai lors de son admission dans une filière, lors d'une promotion par dérogation à l’année supérieure
 ou lors d'un redoublement.
-Art. 33
-Transfert
-1 Sous réserve des places disponibles, un transfert d’une filière à l’autre est possible.
-2 Les conditions de transfert, basées sur la prise en compte des acquis de formation, sont réglées par des
-dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
-3 Un transfert peut entraîner des examens et/ou un rattrapage spécifique à la charge de l'élève.
-silgeneve, 9
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-4 Un seul transfert est autorisé entre la filière gymnasiale, la filière de l'école de culture générale et les filières
-
-de formation professionnelle plein temps dont l'admission n'est pas conditionnée à un concours d'entrée.
-5 L'élève transféré dans la même année d’études est considéré comme redoublant dans sa nouvelle filière de
-formation.
-Art. 34
-Elèves quittant l’école
-1 L’établissement offre aide et conseil à l’élève qui interrompt ses études et quitte l’école dans sa recherche
-d’une nouvelle intégration scolaire ou professionnelle en collaboration avec les services compétents.
-2 L'année scolaire de l'élève qui a quitté l'école avant le 30 septembre n'est pas prise en considération dans
-l'application de l'article 31.(1)
-3 L'élève mineur ne peut être désinscrit conformément à l'alinéa 2 que pour autant qu'il prouve être inscrit dans
-une formation répondant aux critères de l’article 2C.(4)
-4 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 qu'une seule fois durant la scolarité
-aux degrés secondaire II ou tertiaire B.(4)
-5 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 en classe préparatoire. (4)
+[Art. 33, 34](7)
 
 Chapitre V
 
@@ -622,6 +507,10 @@ Obtention du certificat ou diplôme final
 Art. 35
 Candidat aux examens finaux
 Les conditions d'admission aux examens finaux sont régies dans les règlements ad hoc propres à chaque filière.
+Art. 35A(7) Admission à la procédure de qualification en formation professionnelle initiale
+La direction d’un établissement, sur proposition de la conférence des maîtres de la classe ou du groupe, peut
+refuser d'inscrire à la procédure de qualification un élève qui cumule un trop grand nombre d'absences non
+excusées.
 Art. 36
 Certificat ou diplôme final
 1 Sous réserve des principes énoncés ci-après, les conditions d’obtention du certificat ou du diplôme final sont
@@ -651,7 +540,12 @@ Art. 38
 
 Tentative supplémentaire d’obtention du titre
 Formations générales
-1 Sauf disposition contraire des règlements ad hoc propres à chaque filière, la direction générale de
+silgeneve, 8
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
+1 Sauf
+
+disposition contraire des règlements ad hoc propres à chaque filière, la direction générale de
 l’enseignement secondaire II peut autoriser pour juste motif un candidat à se présenter une troisième et dernière
 fois.
 2 Les notes obtenues dans les 2 premières sessions sont alors annulées et le candidat doit refaire l’année
@@ -660,9 +554,6 @@ Formations professionnelles
 3 Sauf prescription fédérale contraire, l'apprenti peut se présenter une troisième fois aux examens finaux.
 4 L'apprenti répétant une seconde fois son année terminale conserve les notes égales ou supérieures à 4,0
 obtenues préalablement.
-silgeneve, 10
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 
 Chapitre VI
 
@@ -718,7 +609,12 @@ assurent le contrôle de la fréquentation scolaire.
 2 Toute absence doit être immédiatement annoncée à l'établissement et faire l'objet, dès le retour à l'école,
 d'une demande d'excuse écrite par le parent de l'élève mineur, par l'élève majeur ou par l'employeur dans la
 voie duale.
+
+silgeneve, 9
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 3 Il appartient au responsable de groupe ou au maître de classe d'apprécier le motif invoqué pour excuser
+
 l'absence.
 4 Pour toute absence prévisible, l’autorisation doit être demandée suffisamment à l’avance à la direction de
 l’école, qui décide si le congé est accordé conformément à la directive « congés spéciaux » publiée par le
@@ -729,9 +625,6 @@ b) une obligation familiale (décès, mariage, maladie ou accident d'un membre d
 c) une convocation officielle;
 d) un stage professionnel.
 6 En principe, un certificat médical est exigé :
-silgeneve, 11
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 a) lorsqu'une absence pour raison de maladie dure plus de 3 jours en formation généraliste et plein temps et
 1 semaine en formation duale;
 b) lors d'une absence à un examen;
@@ -774,6 +667,17 @@ Ponctualité
 1 Les élèves sont tenus de se présenter aux cours et aux examens à l'heure.
 2 Le retard injustifié à un examen ou à une évaluation peut être considéré comme une absence non justifiée et
 entraîner la note de 1.
+Art. 46A(7) Changement d'établissement pour des questions disciplinaires
+1 Pour des questions disciplinaires, la direction de l’établissement peut décider de placer un élève dans une
+autre classe, en cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents ou l'élève
+majeur, lorsque le bon fonctionnement de la classe le commande.
+2 Pour des questions disciplinaires et sur demande de la direction de l’établissement, la direction générale de
+l'enseignement secondaire II peut décider, à titre exceptionnel, de placer un élève dans un autre établissement,
+silgeneve, 10
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
+en cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents concernés ou l'élève
+majeur, lorsque le bon fonctionnement de l'établissement le commande.
 Art. 47
 Interventions pédagogiques et sanctions disciplinaires
 Sous réserve de l'article 28, alinéa 1, une faute disciplinaire ne peut entraîner que les interventions
@@ -790,13 +694,8 @@ d) la remise en état des lieux, des locaux et du matériel.
 la direction de l'établissement, de l'école ou du centre ou par le conseil de discipline.
 4 Même cumulées, les interventions pédagogiques ne sont pas sujettes à recours.
 Art. 49
-
 Sanctions disciplinaires
-silgeneve, 12
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 1 Sont de la compétence de la direction d'un établissement ou d'un centre de formation professionnelle les
-
 sanctions suivantes :
 a) une retenue dans l'établissement ou le centre de formation professionnelle, d’une durée maximum de 4
 heures;
@@ -829,14 +728,18 @@ sollicités à cet effet.
 6 Une exclusion d'un élève mineur de plus de 10 jours scolaires d'affilée pour la voie plein temps et de 2
 semaines scolaires d'affilée pour la voie duale doit obligatoirement être assortie d'une mesure visée à l'alinéa
 5.(4)
-7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève. (4)
+7 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.(4)
 Art. 50
 Conseil de discipline
 1 Le conseil de discipline est saisi par le secrétaire général du département ou par son représentant, au plus
 tard 10 jours scolaires après la commission des faits ou la prise de connaissance de ceux-ci par la direction de
 l'établissement ou du centre de formation professionnelle.
 2 Le conseil de discipline statue dans les 30 jours dès sa saisine.
+silgeneve, 11
+
+rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 3 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du
+
 conseil et de remboursement de leurs frais sont fixées par un arrêté du Conseil d'Etat.
 Art. 51
 Suspension provisoire
@@ -847,6 +750,7 @@ sanction disciplinaire.
 d'une mesure d'accompagnement éducatif ou de soutien psychologique, après consultation des parents. Les
 services de l’office de l'enfance et de la jeunesse, l'office médico-pédagogique ou d'autres institutions peuvent
 être sollicités à cet effet par la direction.
+3 Lorsque le conseil de discipline est saisi, l'élève peut être suspendu jusqu'au prononcé de la sanction. (7)
 Art. 52
 
 Voies de droit
@@ -856,11 +760,7 @@ prises en application des articles 49 et 51 peuvent faire l’objet d’un recou
 direction générale de l'enseignement secondaire II, dans un délai de 10 jours dès leur communication.
 2 La direction générale de l'office pour l'orientation, la formation professionnelle et continue est l'autorité de
 recours compétente en cas de sanctions prises dans le cadre de la procédure de qualification des apprentis.
-silgeneve, 13
-
-rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
 3 La direction générale de l'enseignement secondaire II ou la direction générale de l'office pour l'orientation, la
-
 formation professionnelle et continue statue en principe dans un délai de 10 jours dès réception du recours.
 4 L'autorité qui a pris la décision doit la reconsidérer dans les cas visés par la loi sur la procédure administrative,
 du 12 septembre 1985.
@@ -880,35 +780,10 @@ Taxe de formation
 1 Une taxe de formation de 500 francs par semestre est perçue par le département.
 2 Sont exonérés du paiement de la taxe de formation les élèves remplissant les conditions posées aux articles
 54 à 56.
-Art. 54
-Elèves de l’enseignement secondaire II – Formation générale
-Sont exonérés du paiement de la taxe de formation les élèves suivants de l’enseignement secondaire II
-poursuivant une formation générale :
-a) l'élève genevois, quel que soit le lieu de son domicile ou celui de ses parents;
-b) l'élève non genevois dont les parents sont domiciliés dans le canton;
-c) l'élève non genevois et non domicilié dans le canton, mais dont le canton de domicile accorde la réciprocité
-aux élèves domiciliés sur le territoire genevois;
-d) l'élève majeur confédéré ou visé par les accords de libre circulation des personnes, domicilié sur le territoire
-genevois et économiquement indépendant, au sens de l'article 19, alinéa 1, lettre d, depuis au moins 2 ans,
-sans interruption, avant qu'il n'entreprenne la formation;
-e) l'élève confédéré ou visé par les accords de libre circulation domicilié sur le territoire genevois, lorsqu'il est
-orphelin de père et de mère;
-f) l'élève étranger non visé par les accords de libre circulation des personnes, qui, après l'âge de 18 ans, a
-été domicilié en Suisse et indépendant économiquement, au sens de l'article 19, alinéa 1, lettre d, pendant
-5 ans au moins, dont les 2 dernières années passées sans interruption dans le canton avant qu'il
-n'entreprenne la formation;
-g) l'élève jouissant du statut de frontalier assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée
-qu'il exerce de manière permanente dans le canton ou dont l’un des parents jouit dudit statut;
-h) l'élève domicilié dans le canton qui jouit du statut de réfugié après avoir été demandeur d'asile dans le
-canton, ou au bénéfice d'un permis N ou F, et dont les parents ne sont pas domiciliés en Suisse;
-i) l'élève qui exerce une fonction permanente au service de la Confédération, à l'Etat de Genève, dans une
-commune genevoise ou dans une institution genevoise de droit public;
-j) l'élève boursier de la Confédération ou assistant à l'université;
-k) l’élève dont les parents sont domiciliés dans un autre canton suisse, dont le canton de résidence paie un
-écolage en vertu des accords intercantonaux;
-l) l’élève dont le parent ou son conjoint bénéficie de l’immunité fiscale en matière internationale, pour autant
-que l’administration fiscale genevoise perçoive un impôt sur la part des revenus du parent ou du couple
-qui provient d’une activité rémunérée imposable, exercée de manière permanente dans le canton.
+Art. 54(7) Elèves de l’enseignement secondaire II – Formation générale
+Sont exonérés du paiement de la taxe de formation les élèves remplissant les conditions de domiciliation au
+sens de l'article 3, alinéa 1, du règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril
+2021.
 Art. 55
 Elèves de l’enseignement secondaire II – Formation professionnelle initiale
 Sont exonérés du paiement de la taxe de formation les élèves admis aux filières professionnelles initiales au
@@ -925,12 +800,11 @@ Art. 58
 
 Assurance-accidents
 Formation professionnelle initiale, voie plein temps
-silgeneve, 14
+1 En application de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, les élèves au bénéfice d'un
+contrat d'apprentissage, en filière plein temps, sont assurés auprès de la caisse nationale suisse d'assurance
+silgeneve, 12
 
 rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-1 En application de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, les élèves au bénéfice d'un
-
-contrat d'apprentissage, en filière plein temps, sont assurés auprès de la caisse nationale suisse d'assurance
 en cas d'accidents, contre les risques d'accidents professionnels et non professionnels, et de maladie
 professionnelle.
 2 La prime afférente aux accidents et maladies professionnels est entièrement à la charge de l'Etat.
@@ -988,13 +862,11 @@ Art. 64
 Prix occasionnels
 1 Ces dispositions ne concernent pas les sociétés ou entreprises qui offrent occasionnellement un livre, un
 objet, un bon d’achat ou un prix en espèces attribués selon les dispositions du règlement interne de l’école.
-silgeneve, 15
+2 La direction de l’école est autorisée à accepter ces prix occasionnels, sous réserve d’en référer au
+département dans des cas spéciaux.
+silgeneve, 13
 
 rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-2 La
-
-direction de l’école est autorisée à accepter ces prix occasionnels, sous réserve d’en référer au
-département dans des cas spéciaux.
 
 Titre V
 
@@ -1055,16 +927,22 @@ RSG
 
 Intitulé
 
+C 1 10.31 R de l'enseignement secondaire
+II et tertiaire B
+
 Date
 d'adoption
 
 Entrée en
 vigueur
-silgeneve, 16
+
+29.06.2016
+
+29.08.2016
+
+silgeneve, 14
 
 rsGE C 1 10.31: Règlement de l'enseignement secondaire II et tertiaire B (REST)
-C 1 10.31 R de l'enseignement secondaire
-II et tertiaire B
 Modifications :
 1. n.t. : 34/2
 2. n. : 22A, 22B, 22C, 22D, 22E, 22F, 22G,
@@ -1080,10 +958,12 @@ n.t. : titre I, chap. II du titre I, 8/3,
 5. n.t. : rectification selon 7C/1, B 2 05
 (6/3a, 62/a)
 6. n.t. : 6/3a, 66/2
-
-29.06.2016
-
-29.08.2016
+7. n. : 7A, 26A, chap. IA du titre II, 26B,
+35A, 46A, 51/3;
+n.t. : chap. II du titre I, chap. I du titre II,
+19, 26, chap. IV du titre II, 54;
+a. : 19A, 20, 21, 22, 22A, 22B, 22C, 22D,
+22E, 22F, 22G, 22H, 24, 25, 33, 34
 
 24.08.2016
 28.06.2017
@@ -1102,7 +982,9 @@ n.t. : titre I, chap. II du titre I, 8/3,
 04.09.2018
 
 26.08.2020
+14.04.2021
 
 02.09.2020
+21.04.2021
 
-silgeneve, 17
+silgeneve, 15
