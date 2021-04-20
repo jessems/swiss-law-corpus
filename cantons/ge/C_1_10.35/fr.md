@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.35"
 title: "Règlement relatif à la formation complémentaire à un titre du degré secondaire II dans le domaine de la santé"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201172/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32036"
 format: "pdf"
 ---
 
 rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
 
-Texte en vigueur
-Dernières modifications au 4 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement relatif à la formation
 complémentaire à un titre du
@@ -71,22 +72,21 @@ b) d'une maturité spécialisée dans une autre orientation que celle de la sant
 c) d’une maturité gymnasiale ou fédérale;
 d) d'un certificat de l'école de culture générale complété d'un certificat fédéral de capacité dans une profession
 non apparentée au domaine de la santé;
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
 e) d'un titre étranger d'études secondaires jugé équivalent, reconnu d'après la liste établie par le centre suisse
 d'information sur les questions de reconnaissance (Swiss ENIC) et en conformité avec les décisions du
 rectorat de la HES-SO.
-silgeneve, 1
-
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
 2 Sont par ailleurs admissibles les candidats ayant 25 ans révolus ne détenant pas l’un des titres mentionnés à
-
 l'alinéa 1 mais se trouvant au bénéfice d'une expérience professionnelle qui pourrait être jugée équivalente
 conformément aux critères cumulatifs suivants :
 a) avoir suivi au moins 3 ans de formation initiale et/ou de formation continue après la scolarité obligatoire,
 et/ou obtenu un diplôme d'études supérieures de niveau tertiaire A ou B;
 b) avoir accompli au moins 5 ans d'activité professionnelle ou d'expérience de vie avec une charge de travail
 d'au moins 50%.
-3 Les candidats doivent en outre remplir les conditions de domiciliation prévues à l'article 19 du règlement de
-l'enseignement secondaire II et tertiaire B, du 29 juin 2016.
+3 Les candidats doivent en outre remplir les conditions de domiciliation prévues à l'article 3 du règlement relatif
+à l'admission dans l'enseignement secondaire II, du 14 avril 2021. (2)
 4 Les candidats genevois domiciliés dans un autre canton ne sont admis que pour autant que leur canton de
 domicile n'ait pas accepté leur inscription au sein d'une école dispensant une formation équivalente à celle
 dispensée dans le cadre des modules complémentaires santé.
@@ -140,13 +140,12 @@ Déroulement de la formation
 1 Les modules complémentaires santé sont constitués de :
 a) 14 semaines de cours (théoriques et pratiques);
 b) 8 semaines de stage spécifique au domaine de la santé dans une organisation socio-sanitaire;
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
 c) 6 semaines de stage dans le monde du travail au sens large;
 d) 4 semaines consacrées à la réalisation d'un projet personnel.
 2 L'organisation du stage dans le monde du travail au sens large est de la responsabilité de l'élève.
-silgeneve, 2
-
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
-
 Art. 8
 Visites et déplacements
 Les visites et déplacements qui font partie intégrante de la formation sont aux frais des élèves.
@@ -205,12 +204,13 @@ Art. 13
 Taxe de formation et contribution aux frais d'études
 1 Les élèves remplissant les conditions de l'article 54 du règlement de l'enseignement secondaire II et tertiaire
 B, du 29 juin 2016, sont exonérés du paiement de la taxe de formation prévue à l'article 53 du même règlement.
-2 La Haute école de santé de Genève peut prélever auprès de tous les élèves des contributions aux frais
-d’études pour les moyens d’enseignement mis à disposition.
-3 Le montant de ces contributions est fixé par directive de la Haute école de santé de Genève.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
+2 La Haute école de santé de Genève peut prélever auprès de tous les élèves des contributions aux frais
+
+d’études pour les moyens d’enseignement mis à disposition.
+3 Le montant de ces contributions est fixé par directive de la Haute école de santé de Genève.
 Art. 14
 Dépôt de garantie
 1 Un dépôt de garantie peut être demandé à l'élève en contrepartie de la mise à disposition par l'école du
@@ -269,15 +269,16 @@ insuffisantes.
 dans le calcul de la moyenne finale du module de cours théoriques et pratiques.
 3 Lorsque plus de 2 unités de cours sont insuffisantes, l'élève ne peut pas bénéficier d'une remédiation, ce qui
 entraîne un échec aux modules complémentaires santé.
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
 4 L'élève obtenant une note insuffisante au projet personnel peut bénéficier d'une remédiation à la condition
+
 que sa note soit comprise entre 3,5 et 3,9.
 5 Si le projet personnel remédié est jugé suffisant, la note de 4,0 lui est attribuée.
 6 L'élève obtenant une note insuffisante pour le stage dans le domaine de la santé peut réaliser un nouveau
 stage de 4 semaines. La nouvelle note remplace l'ancienne.
-silgeneve, 4
-
-rsGE C 1 10.35: Règlement relatif à la formation complémentaire à un titre du degré ...
-
 Art. 20
 Echec et répétition des modules complémentaires santé
 1 L'élève qui, après remédiation ou lorsque celle-ci n'est pas possible, ne valide pas l’un des 4 modules définis
@@ -326,8 +327,9 @@ C 1 10.35 R relatif à la formation
 complémentaire à un titre du
 degré secondaire II dans le
 domaine de la santé
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+2. n.t. : 4/3
 
 Date
 d'adoption
@@ -340,7 +342,9 @@ vigueur
 20.12.2017
 
 04.09.2018
+14.04.2021
 
 04.09.2018
+21.04.2021
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
