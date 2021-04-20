@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.55"
 title: "Règlement du centre de formation professionnelle nature et environnement"
 lang: "fr"
-version: "2017-08-28"
-source: "https://www.lexfind.ch/tolv/201179/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32007"
 format: "pdf"
 ---
 
 rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
 
-Texte en vigueur
-Dernières modifications au 28 août 2017
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation professionnelle nature
@@ -68,10 +69,10 @@ Assistance pédagogique et cours facultatif
 Assistance pédagogique
 1 Le centre développe des mesures d'assistance pédagogique, tels que des cours d'appui.
 Cours facultatifs
-2 Il peut organiser des cours facultatifs en complément au programme obligatoire.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+2 Il peut organiser des cours facultatifs en complément au programme obligatoire.
 
 Chapitre II
 
@@ -141,11 +142,11 @@ Le centre assure la coordination externe en collaboration avec :
 a) la conférence des directeurs des centres de formation professionnelle;
 b) la direction générale de l'enseignement secondaire II;
 c) l'office pour l'orientation, la formation professionnelle et continue;
-d) la Haute école spécialisée de Suisse occidentale;
-e) la Conférence suisse des directeurs cantonaux de l’instruction publique;
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+d) la Haute école spécialisée de Suisse occidentale;
+e) la Conférence suisse des directeurs cantonaux de l’instruction publique;
 f) la Conférence intercantonale de l’instruction publique de la Suisse romande et du Tessin;
 g) la Conférence suisse des directrices et directeurs d'écoles professionnelles;
 h) la Conférence suisse des écoles supérieures;
@@ -164,56 +165,10 @@ Chapitre V
 
 Admission
 
-Art. 14
-Préparatoire
-Sont admissibles en classe préparatoire les élèves issus prioritairement de 11 e année du cycle d’orientation
-qui, malgré un projet professionnel, n'ont pas trouvé une place d'apprentissage ou sont dans une démarche de
-réorientation.
-Art. 15
-Formation professionnelle initiale en voie duale
-Toute personne en possession d'un contrat d'apprentissage, approuvé par l'office pour l'orientation, la formation
-professionnelle et continue, d'une profession apparentée au pôle nature et environnement et dont
-l'enseignement est dispensé au centre est soumise à l'enseignement professionnel, conformément à la
-législation fédérale sur la formation professionnelle.
-Art. 16
-Certificat médical pour élèves
-1 Les candidats doivent présenter un certificat médical attestant qu’ils ont subi une visite médicale dans les 6
-mois qui précèdent le début des études.
-2 Ce certificat médical doit en outre préciser que l’élève a été reconnu apte à exercer le métier d’horticulteur ou
-de fleuriste.
-Art. 17
-Formation professionnelle initiale en voie plein temps
-1 Sont admissibles en 1re année de la formation en école à plein temps les élèves issus de 11 e année du cycle
-d'orientation.
-2 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les
-dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
-3 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par les articles 22 à 22H
-du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (1)
-4 Un concours d'entrée, comprenant des tests écrits et des tests pratiques, est organisé.
-Art. 18
-Formation en école : période d'essai et prolongation
-1 Les nouveaux élèves de la filière plein temps sont définitivement admis après un temps d'essai de 3 mois,
-moyennant l’approbation du contrat d'apprentissage par l'office pour l'orientation, la formation professionnelle
-et continue.
-2 La direction peut prolonger le temps d'essai jusqu'à 6 mois.
-3 L'élève qui ne remplit pas les conditions de promotion au terme du temps d'essai peut être renvoyé du centre
-par la direction, sur préavis des doyens ou des maîtres adjoints, de la conférence des maîtres ou du médecinconseil. Le contrat d'apprentissage est alors résilié.
-4 L'élève dont le contrat est résilié à l'issue du temps d'essai, mais dont le comportement est satisfaisant, sera
-considéré comme auditeur pour l'année scolaire en cours, dans la perspective d'une réorientation
-professionnelle.
-Art. 19
-Stagiaires
-Dans la mesure des places disponibles, l'école peut accepter, pour une brève période, des stagiaires souhaitant
-recevoir une information en prévision de leur orientation professionnelle. Les demandes de stage sont
-examinées par la direction qui décide de leur admission.
-Art. 20
-
-Maturité professionnelle
-silgeneve, 3
-
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
-Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la
-maturité professionnelle, du 29 juin 2016.
+Art. 14(2) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 15, 16, 17, 18, 19, 20](2)
 
 Chapitre VI
 
@@ -256,8 +211,14 @@ Bulletin
 2 Le bulletin doit être signé par les parents de l’élève mineur ou par l’élève majeur, et en voie duale par
 l'employeur.
 Art. 25
+
 Admission en 1re année des élèves en classe préparatoire
-1 Pour être admis en 1re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+1 Pour être
+
+admis en 1re année, les élèves ayant suivi les classes préparatoires doivent avoir obtenu des
 résultats suffisants au terme de l'année scolaire. Ils doivent en outre réussir le concours d'entrée.
 2 Valide son année préparatoire l'élève dont :
 a) la moyenne générale est égale ou supérieure à 4,0;
@@ -276,12 +237,7 @@ Conditions de promotion à l’école d’horticulture, voie plein temps
 des branches d'enseignement suivies.
 2 Est promu à l'issue du stage en entreprise l'élève dont le stage a été validé.
 Attestation de formation professionnelle
-
-silgeneve, 4
-
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
 3 Est promu par tolérance, à l’issue de chaque semestre, l'élève dont les résultats satisfont aux conditions
-
 suivantes :
 a) une moyenne générale égale ou supérieure à 4,0;
 b) au maximum 1 regroupement de cours professionnel et général compris entre 3,5 et 3,9;
@@ -321,7 +277,12 @@ Résiliation du contrat d'apprentissage
 1 Lorsque la personne en formation ne fait pas preuve des aptitudes physiques et intellectuelles indispensables
 à l'exercice de la profession, la direction du centre peut résilier le contrat en avertissant immédiatement l'office
 pour l'orientation, la formation professionnelle et continue.
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
 2 Toute résiliation doit reposer sur une évaluation régulière des notes et/ou des rapports circonstanciés du
+
 centre. Cette résiliation entraîne l'exclusion de la formation considérée.
 
 Chapitre VIII
@@ -346,9 +307,6 @@ a) 1 examen pratique et théorique en horticulture;
 b) 2 examens pratiques et théoriques en agriculture.
 2 Le diplôme est obtenu si l'élève obtient :
 a) 2 certificats fédéraux de capacité;
-silgeneve, 5
-
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
 b) une moyenne égale ou supérieure à 4,0 en théorie et en pratique pour chacune des 3 procédures
 d'examens.
 Art. 34
@@ -377,7 +335,9 @@ Certificat de spécialisation
 4 A la fin des études, les élèves reçoivent un certificat de spécialisation décerné par le département, sous
 réserve d’avoir subi avec succès les examens de la branche considérée.
 
-Chapitre X(1)
+Chapitre X
+
+(1)
 
 Internat
 
@@ -392,8 +352,12 @@ priorité est donnée aux élèves mineurs de 1re année.
 2 Par ailleurs, les critères suivants sont pris en compte dans l'attribution des chambres :
 a) la domiciliation hors canton de l'élève;
 b) l'âge de l'élève;
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
 c) l'éloignement du domicile familial dans le canton de Genève.
 3 Les élèves de plus de 21 ans ne sont pas garantis de pouvoir disposer d'une chambre jusqu'à la fin de leur
+
 formation.
 4 En principe, durant la 1re année, les élèves mineurs sont logés dans des chambres collectives.
 5 Dès la 2e année, des chambres individuelles sont attribuées en fonction des disponibilités et de l'âge.
@@ -408,11 +372,7 @@ Art. 37E(1) Pension
 a) forfait pension complète du lundi au jeudi (repas matin, midi et soir) : 29 francs par jour;
 b) forfait pension complète du vendredi (repas matin et midi) : 16 francs.
 Art. 37F(1) Cas particuliers
-silgeneve, 6
-
-rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
 1 Toute absence prévisible doit être annoncée à l'exploitant au moins 5 jours à l'avance par la direction de
-
 l'internat.
 2 Lors des périodes de stages ou de service militaire annoncés à l'avance, la pension complète n’est pas due.
 3 Lors d'une absence d’une durée inférieure ou égale à 2 jours, pour un motif prévisible, pour cause de maladie,
@@ -431,7 +391,9 @@ de la cafétéria aux parents de l'élève.
 3 L'élève peut se voir exclure de la cafétéria en cas de non-paiement de la pension après la seconde lettre de
 rappel.
 
-Chapitre XI(1)
+Chapitre XI
+
+(1)
 
 Dispositions finales et transitoires
 
@@ -453,11 +415,6 @@ Intitulé
 C 1 10.55 R du centre de formation
 professionnelle nature et
 environnement
-Modifications :
-1. n. : (d. : chap. X >> chap. XI) chap. X, 37A,
-37B, 37C, 37D, 37E, 37F, 37G, 37H;
-n.t. : 17/3;
-a. : 2
 
 Date
 d'adoption
@@ -469,8 +426,23 @@ vigueur
 
 29.08.2016
 
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.55: Règlement du centre de formation professionnelle nature et environnement ...
+Modifications :
+1. n. : (d. : chap. X >> chap. XI) chap. X,
+37A, 37B, 37C, 37D, 37E, 37F, 37G,
+37H;
+n.t. : 17/3;
+a. : 2
+2. n.t. : 14; a. : 15, 16, 17, 18, 19, 20
+
 28.06.2017
 
 28.08.2017
 
-silgeneve, 7
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 7
