@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.72"
 title: "Règlement relatif à la formation au collège pour adultes Alice-Rivaz"
 lang: "fr"
-version: "2017-08-28"
-source: "https://www.lexfind.ch/tolv/201185/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218299/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31671"
 format: "pdf"
 ---
 
 rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 
-Texte en vigueur
-Dernières modifications au 28 août 2017
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement relatif à la formation
 au collège pour adultes AliceRivaz
@@ -71,13 +72,11 @@ Equivalence de la formation gymnasiale dans l'enseignement secondaire II
 qu’elle délivre avec celui remis par le collège de Genève.
 2 A cet effet, la direction établit des contacts étroits, en particulier avec la conférence des directeurs du collège
 de Genève, et participe aux séances.
-Art. 5
-
-Organisation de la formation gymnasiale
-
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
+Art. 5
+Organisation de la formation gymnasiale
 La formation gymnasiale au collège pour adultes Alice-Rivaz comprend 1 année propédeutique et 3 années
 gymnasiales.
 Art. 6
@@ -113,38 +112,15 @@ Deux disciplines distinctes peuvent être regroupées pour former une seule disc
 
 Chapitre II
 
-Conditions d'admission
+(2)
 
-Art. 9
-Admission – âge, activité parallèle, prérequis scolaire et délai
-1 L’âge minimum requis est de 20 ans. Pour le niveau propédeutique, l’âge de 19 ans peut être admis. Toutefois,
-les titulaires d’un certificat de l'école de culture générale, d’un certificat fédéral de capacité, d'une maturité
-professionnelle ou d’un titre jugé équivalent peuvent être admis dès leurs 18 ans révolus.
-2 A l'inscription, l'élève doit en principe avoir une expérience professionnelle certifiée d'une année ou une
-expérience jugée équivalente. En outre, il doit exercer parallèlement à ses études une activité professionnelle
-ou une activité jugée similaire.
-3 Pour entrer au niveau propédeutique, l’élève doit répondre aux exigences d’entrée en 1 re année du collège de
-Genève.
-4 Pour l’élève qui ne remplit pas ces conditions en raison d'une seule discipline insuffisante, une admission sur
-dossier est possible avec obligation pour l’élève concerné de suivre un cours avec une dotation horaire
-supérieure dans ladite discipline.
-5 Pour entrer en 1re année, l’élève doit avoir le niveau de fin de 1re année du collège de Genève.
-6 Pour les élèves issus d’une filière autre que la filière gymnasiale, filière de culture générale, et en particulier
-pour les titulaires d'un certificat fédéral de capacité, une procédure permettant de reconnaître des équivalences
-est mise en place par l’école.
-7 Lorsque le niveau ne peut être établi sur dossier, le candidat est soumis à des examens d’admission ou
-d’orientation.
-8 Le candidat issu d’une école publique préparant à la maturité gymnasiale ou ayant fréquenté cette dernière
-ne peut être admis en principe au collège pour adultes Alice-Rivaz qu’après un délai de 2 ans.
-Art. 10
-Appréciation des examens
-En propédeutique, 1re et 2e années, les examens d’admission portent sur les disciplines suivantes : français,
-mathématiques, langues et, suivant les cas, sur l’option spécifique. Ils sont appréciés par des notes exprimées
-silgeneve, 2
+Admission
 
-rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
-à l’entier ou à la demie selon l’échelle de notes définie dans le règlement de l’enseignement secondaire II et
-tertiaire B.
+Art. 9(2)
+Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 10](2)
 
 Chapitre III
 
@@ -167,8 +143,12 @@ Modifications de niveaux
 1 Une modification de niveaux ne change en rien les conditions de promotion définies dans le présent règlement.
 2 La modification de niveau en mathématiques du niveau normal vers le niveau avancé de 1 re en 2e année
 s'effectue sans examen, sur préavis de l'enseignant de mathématiques.
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 Abandon de disciplines
 3 La note annuelle obtenue dans la discipline que l’élève désire abandonner reste prise en compte dans les
+
 conditions de promotion.
 4 La redéfinition du profil gymnasial de l’élève reste subordonnée aux règles générales définies à l'article 11.
 5 Une dérogation au sens de l’article 30, alinéa 1, du règlement de l’enseignement secondaire II et tertiaire B
@@ -207,10 +187,6 @@ b) la note annuelle est composée exclusivement de la note obtenue dans le cours
 Musique (musique (1re année) et histoire de la musique (2e année))
 c) la note annuelle est composée exclusivement de la note obtenue dans le cours concerné. La pratique d'un
 instrument n'est pas obligatoire en discipline fondamentale;
-
-silgeneve, 3
-
-rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 d) en cas de pratique privée d'un instrument, un examen est organisé par le maître de musique et la note
 instrumentale est incluse dans la note de musique de 1 re année au deuxième semestre (50% cours, 50%
 instrument);
@@ -219,20 +195,23 @@ l'examen se fait dans ces écoles et la note instrumentale est prise en compte c
 2 Dans le cadre des conditions d'obtention du certificat de maturité gymnasiale, la note de discipline pour les
 disciplines fondamentales est déterminée de la manière suivante :
 Arts visuels (discipline fondamentale)
-a) la note de maturité d’arts visuels est constituée de la note annuelle obtenue en 1 re année en arts plastiques,
+a) la note de maturité d’arts visuels est constituée de la note annuelle obtenue en 1re année en arts plastiques,
 pour deux tiers, et de la note annuelle obtenue en 2e année en histoire de l'art, pour un tiers;
 Musique (discipline fondamentale)
-b) la note de maturité de musique est constituée de la note annuelle obtenue en 1 re année en musique, pour
+b) la note de maturité de musique est constituée de la note annuelle obtenue en 1re année en musique, pour
 deux tiers, et de la note annuelle obtenue en 2e année en histoire de la musique discipline fondamentale,
 pour un tiers;
 Sciences expérimentales (discipline fondamentale)
-c) pour la biologie et la chimie, la note de maturité est la note annuelle obtenue en 2e année en discipline
+c) pour la biologie et la chimie, la note de maturité est la note annuelle obtenue en 2 e année en discipline
 fondamentale ou en option spécifique;
 d) pour la physique, la note de maturité est la note annuelle obtenue en 3e année en discipline fondamentale
 ou la note annuelle obtenue en 2e année en option spécifique;
 Sciences humaines (discipline fondamentale)
 e) pour la géographie, la note de maturité est la note annuelle obtenue en 2e année. Pour l'histoire et la
 philosophie, la note de maturité est la note annuelle obtenue en 3e année.
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 Art. 16
 Options spécifiques composites – 1re année
 La note annuelle pour les options spécifiques composites de la 1re année se calcule de la manière suivante :
@@ -303,9 +282,7 @@ Economie et droit
 Economie
 
 50%
-silgeneve, 4
 
-rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 Droit
 
 50%
@@ -337,6 +314,9 @@ a) la moyenne générale est égale ou supérieure à 4,0;
 b) la somme des écarts à 4,0 des notes insuffisantes (au maximum 3 notes) ne dépasse pas 1,0.
 3 Restent réservées les dispositions concernant la promotion par dérogation définies dans le règlement de
 l’enseignement secondaire II et tertiaire B.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 Art. 21
 Conditions de promotion de 2e en 3e année
 1 Est promu l’élève qui obtient la note annuelle de 4,0 au moins pour chacune des disciplines d’enseignement
@@ -376,11 +356,7 @@ Art. 24
 Evaluation
 1 Le travail de maturité est noté. La note vaut comme note acquise et entre en considération pour l'obtention du
 certificat de maturité gymnasiale.
-silgeneve, 5
-
-rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 2 L'évaluation du travail de maturité tient compte à parts égales de la démarche de l'élève, du document écrit et
-
 de la présentation orale.
 3 Un travail de maturité rendu hors délai est pénalisé. Il sera considéré comme non exécuté au-delà de 24
 heures de retard.
@@ -404,7 +380,11 @@ peut proposer et dont la désignation est validée par la direction. Le directeu
 de direction fait partie de droit de ce jury.
 2 Le juré a pour mission de s’assurer du niveau atteint par le travail du candidat ainsi que du bon déroulement
 de la présentation orale.
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 3 Des directives concernant la réalisation et l’accompagnement des travaux de maturité sont édictées par la
+
 conférence des directeurs du collège de Genève.
 
 Chapitre VI
@@ -444,9 +424,6 @@ Art. 32
 Disciplines faisant l’objet d’un examen de maturité
 1 Les examens de maturité comportent un examen écrit et un examen oral dans les disciplines suivantes :
 a) le français;
-silgeneve, 6
-
-rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 b) la deuxième langue nationale (allemand ou italien);
 c) la troisième langue (anglais);
 d) les mathématiques;
@@ -469,8 +446,13 @@ examinateurs.
 2 Chaque candidat tire au sort une question parmi les 3 au moins qui lui sont proposées; il est interrogé sur
 cette question et éventuellement sur d’autres parties du programme.
 Art. 35
+
 Notes d'examen
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 1 Les notes des maîtres et du juré sont établies à la demie, conformément à l’échelle de notes définie dans le
+
 règlement de l’enseignement secondaire II et tertiaire B.
 2 La note d’un examen écrit ou oral est la moyenne arithmétique, établie au dixième, des notes du maître et du
 juré.
@@ -505,14 +487,9 @@ certificats.
 2 Font partie de droit de la conférence de maturité tous les maîtres qui ont attribué au moins une note prise en
 compte pour l’obtention du certificat.
 3 En cas de vote, toutes les disciplines d’enseignement ont le même poids.
-Art. 39
-
-Absence et fraude lors des examens
-silgeneve, 7
-
-rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
+Art. 39(2) Absence et fraude lors des examens
 Toute absence sans motif reconnu valable, toute fraude ou tentative de fraude lors des examens de maturité
-entraîne l’échec à la session de maturité.
+peut entraîner l’échec à la session de maturité.
 Art. 40
 Libellé du certificat
 Le certificat de maturité porte :
@@ -529,13 +506,20 @@ h) le titre du travail de maturité;
 i) les signatures du conseiller d’Etat chargé du département et du directeur de l’établissement visé sous lettre
 d.
 
-Titre III(1)
+Titre III
+
+(1)
+
+Art. 41(1)
 
 Passerelle maturité professionnelle et maturité spécialisée – hautes
 écoles universitaires (passerelle DUBS)
+Principe
+Source SILGENEVE PUBLIC, 7
 
-Art. 41(1) Principe
+rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 1 La passerelle DUBS prépare les candidats à l'examen complémentaire permettant aux titulaires d'une maturité
+
 professionnelle fédérale ou d'une maturité spécialisée d'être admis aux hautes écoles universitaires.
 2 Cet examen a pour but de conférer aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un
 certificat de maturité spécialisée l’aptitude générale aux études supérieures.
@@ -573,9 +557,6 @@ suivantes :
 a) une épreuve écrite et une épreuve orale en français, en allemand ou en anglais, et en mathématiques;
 b) une épreuve écrite dans le domaine des sciences expérimentales, subdivisée en 3 parties : biologie,
 physique et chimie;
-silgeneve, 8
-
-rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 c) une épreuve écrite dans le domaine des sciences humaines subdivisées en 2 parties : histoire et
 géographie.
 Art. 46
@@ -600,6 +581,9 @@ comme acquises.
 Titre IV
 
 Dispositions finales et transitoires
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.72: Règlement relatif à la formation au collège pour adultes Alice-Rivaz ...
 
 Art. 49
 Règlement de l'enseignement secondaire II et tertiaire B
@@ -616,10 +600,11 @@ RSG
 
 Intitulé
 
-C 1 10.72 R relatif à la formation au collège
-pour adultes Alice-Rivaz
+C 1 10.72 R relatif à la formation au
+collège pour adultes Alice-Rivaz
 Modifications :
 1. n.t. : titre III, 41
+2. n.t. : chap. II du titre II, 9, 39; a. : 10
 
 Date
 d'adoption
@@ -632,7 +617,9 @@ vigueur
 29.08.2016
 
 28.06.2017
+14.04.2021
 
 28.08.2017
+21.04.2021
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
