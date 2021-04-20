@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.40"
 title: "Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201173/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31295"
 format: "pdf"
 ---
 
 rsGE C 1 10.40: Règlement concernant les prestations fournies à des tiers, les ventes ...
 
-Texte en vigueur
-Dernières modifications au 4 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement concernant les
 prestations fournies à des tiers,
@@ -40,11 +41,12 @@ Prestations et ventes
 Art. 1
 Prestations à des tiers, ventes de produits
 1 Les écoles de métiers et les écoles supérieures au sens de la loi fédérale sur la formation professionnelle, du
-13 décembre 2002, et faisant partie du département de l’instruction publique, de la formation et de la jeunesse (6)
+13 décembre 2002, et faisant partie du département de l’instruction publique, de la formation et de la jeunesse
 (ci-après : département), dispensant une formation professionnelle initiale en voie plein temps ou une formation
-professionnelle supérieure (ci-après : écoles professionnelles), sont autorisées à faire effectuer par leurs
-élèves, à des fins pédagogiques, des prestations en faveur de tiers ou à vendre les produits issus de leur
-exploitation.(5)
+professionnelle supérieure (ci-après : écoles professionnelles), ainsi que les classes de préparation à la
+formation professionnelles dispensées par les centres de formation professionnelle, le centre de formation préprofessionnelle et le service de l'accueil de l'enseignement secondaire II, sont autorisées à faire effectuer par
+leurs élèves, à des fins pédagogiques, des prestations en faveur de tiers ou à vendre les produits issus de leur
+exploitation.(7)
 2 Toute prestation effectuée par les élèves en faveur de tiers doit répondre à un besoin de pratique
 professionnelle, que l’enseignement régulier de l’école ne permet pas d’exercer. (5)
 3 Sont exclues de ce règlement les prestations effectuées par les élèves au cours des stages qu’ils
@@ -66,15 +68,14 @@ est défini pour déterminer le montant du bénéfice à répartir selon l'alin�
 d'application validée par la direction générale de l'enseignement secondaire II et par la direction des finances
 du département.(5)
 5 Le résultat annuel des prestations pour tiers est réparti comme suit :
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.40: Règlement concernant les prestations fournies à des tiers, les ventes ...
 a) en cas de bénéfice, un tiers est versé dans les recettes de l’Etat, le solde est versé à parts égales au fonds
 de rééquipement et au fonds de course de l’école;
 b) s’il n’y a pas de fonds de course, ce solde est entièrement versé au fonds de rééquipement;
 c) en cas de déficit, celui-ci est totalement couvert par le fonds de rééquipement de l’école. (5)
-silgeneve, 1
-
-rsGE C 1 10.40: Règlement concernant les prestations fournies à des tiers, les ventes ...
 6 Aucune prime ni aucune rétribution n’est versée aux élèves du fait des prestations effectuées ou des ventes.
-
 Il en va de même pour le personnel d’encadrement.(5)
 Art. 4
 Fonds de rééquipement
@@ -95,6 +96,17 @@ Conseil d’Etat.
 II et par la direction des finances du département, précisent les sources de financement ainsi que les modalités
 d’utilisation des fonds de course des écoles concernées.(5)
 
+Chapitre IA
+
+(7)
+
+Concours
+
+Art. 5A(7) Concours
+1 Dans le cadre d'un mandat confié par un tiers à une école de métiers et/ou une école supérieure, un concours
+peut être organisé pour sélectionner un ou plusieurs projets.
+2 Le tiers peut attribuer un prix en nature et/ou en espèces aux élèves auteurs du ou des meilleurs projets.
+
 Chapitre II
 
 Dons et prestations gratuites
@@ -103,7 +115,7 @@ Art. 6
 Dons et prestations gratuites
 1 L’école d’horticulture et l’école pour fleuriste du centre de formation professionnelle nature et environnement
 sont autorisées à faire don de leurs produits ou à accomplir gratuitement certaines prestations à l’occasion de
-circonstances particulières ou lorsqu’il s’agit de produits invendus. (5)
+circonstances particulières ou lorsqu’il s’agit de produits invendus.(5)
 2 Des dispositions internes, approuvées préalablement par la direction générale de l’enseignement secondaire
 II et par la direction des finances du département, précisent les circonstances particulières et les destinataires
 de ces dons.(5)
@@ -120,16 +132,28 @@ Le règlement concernant les ventes de l’école d’horticulture, du 25 juin 1
 Art. 8
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+C 1 10.40 R concernant les prestations
+27.07.2005
+fournies à des tiers, les ventes
+et l’octroi de dons par les écoles
+professionnelles
+Modifications :
+
+06.08.2005
 
 RSG
 
 Intitulé
 
-C 1 10.40 R concernant les prestations
-fournies à des tiers, les ventes
-et l’octroi de dons par les écoles
-professionnelles
-Modifications :
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.40: Règlement concernant les prestations fournies à des tiers, les ventes ...
 1. n.t. : 4°cons.
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 4/3, 5/3, 6/2)
@@ -138,16 +162,7 @@ Modifications :
 5. n. : (d. : 3/4-5 >> 3/5-6) 3/4;
 n.t. : 1/1, 1/2, 3/1, 3/6, 4/3, 5/3, 6/1, 6/2
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-27.07.2005
-
-06.08.2005
+7. n. : chap. IA, 5A; n.t. : 1/1
 
 17.03.2008
 18.05.2010
@@ -164,7 +179,9 @@ vigueur
 29.08.2016
 
 04.09.2018
+14.04.2021
 
 04.09.2018
+21.04.2021
 
-silgeneve, 2
+Source SILGENEVE PUBLIC, 3
