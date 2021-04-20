@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 10.51"
 title: "Règlement du centre de formation professionnelle construction"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/201176/fr"
+version: "2021-04-21"
+source: "https://www.lexfind.ch/tolv/218290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32011"
 format: "pdf"
 ---
 
 rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 
-Texte en vigueur
-Dernières modifications au 4 septembre 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 21 avril 2021
 
 Règlement du centre de
 formation professionnelle
@@ -69,15 +70,14 @@ décembre 2002, qui transmet à ses étudiants les compétences dont ils ont bes
 manière autonome dans leur secteur d'activités des responsabilités techniques et des responsabilités en
 matière de gestion.
 3 Le centre est rattaché au pôle de formation construction.
+Source SILGENEVE PUBLIC, 1
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Art. 2
 Terminologie
 1 Au sens du présent règlement, toute désignation de fonction, de statut, de grade ou de titre s’applique
 indifféremment aux femmes et aux hommes.
-silgeneve, 1
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 2 Sont considérées comme parents les personnes qui détiennent l’autorité parentale, à défaut le représentant
-
 légal.
 Art. 3
 Assistance pédagogique et cours facultatifs
@@ -130,26 +130,24 @@ Chapitre III
 
 Organisation
 
-Art. 10
-Organisation
-Le centre comprend 7 sections : 1 section d'enseignement général et 6 sections d'enseignement professionnel
+Art. 10(3) Organisation
+Le centre comprend 6 sections : 1 section d'enseignement général et 5 sections d'enseignement professionnel
 qui sont les suivantes :
 a) bois;
-b) électricité du bâtiment;
-c) finitions et revêtements;
+b) conception et planification;
+c) électricité du bâtiment;
 d) métallurgie du bâtiment;
-e) pierre;
-f) planification et conception.
+e) structure et finitions.
 
 Chapitre IV
-Art. 11
 
 Coordination interne et liens avec l'extérieur
-
-Coordination interne
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
+
+Art. 11
+Coordination interne
 La direction accomplit son mandat en liaison avec les différents organes de participation du corps enseignant.
 Il s'agit notamment :
 a) de la conférence générale des maîtres;
@@ -190,54 +188,10 @@ Chapitre I
 
 Admission
 
-Art. 14
-Formation professionnelle initiale en voie duale
-Toute personne en possession d'un contrat d'apprentissage, approuvé par l'office pour l'orientation, la formation
-professionnelle et continue, d'une profession apparentée au pôle construction et dont l'enseignement est
-dispensé au centre est soumise à l'enseignement professionnel, conformément à la législation fédérale sur la
-formation professionnelle.
-Art. 15
-Formation professionnelle initiale en voie plein temps
-1 Sont admissibles en 1re année de la formation, en école à plein temps, les élèves issus de 11e année du cycle
-d’orientation.
-2 Les élèves issus d'une autre filière du degré secondaire II sont admissibles aux conditions édictées dans les
-dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II.
-3 L’admission des élèves qui ne sont pas issus d’une école publique suisse est régie par les articles 22 à 22H
-du règlement de l’enseignement secondaire II et tertiaire B, du 29 juin 2016. (1)
-4 Un test d'aptitude, voire un test d'entrée, est organisé. Dans le cas où le nombre de candidatures dépasse
-celui des places disponibles, le test se déroule sous la forme d'un concours.
-5 La décision d'admission est rendue par la direction de l'école.
-Art. 16
-Formation en école : période d’essai et prolongation
-1 Les nouveaux élèves de la filière plein temps sont définitivement admis après un temps d'essai de 3 mois
-moyennant l'approbation du contrat d'apprentissage par l'office pour l'orientation, la formation professionnelle
-et continue.
-2 La direction peut exceptionnellement prolonger le temps d'essai jusqu'à 6 mois.
-3 L'élève qui ne remplit pas les conditions de promotion au terme du temps d'essai peut être renvoyé de l'école
-par la direction, sur préavis des doyens, de la conférence des maîtres ou du médecin-conseil. Le contrat
-d'apprentissage est alors résilié.
-silgeneve, 3
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
-4 L'élève dont le contrat est résilié à l'issue du temps d'essai, mais dont le comportement est satisfaisant, sera
-
-considéré comme auditeur pour l'année scolaire en cours. A ce titre, il pourra continuer à suivre les cours
-théoriques et à bénéficier des mesures de réorientation et d'accompagnement mises en place par l'école en
-collaboration avec l'office pour l'orientation, la formation professionnelle et continue.
-Art. 17
-Stagiaires
-Dans la mesure des places disponibles dans ses ateliers, l'école peut accepter, pour une brève période, des
-stagiaires, inscrits à l'office pour l'orientation, la formation professionnelle et continue, souhaitant recevoir une
-information en prévision de leur orientation professionnelle.
-Art. 18
-Maturité professionnelle
-Les conditions d'admission pour la filière maturité professionnelle sont régies par le règlement relatif à la
-maturité professionnelle, du 29 juin 2016.
-Art. 19
-Formation complémentaire à un titre du degré secondaire II(1)
-1 Est admise en formation complémentaire à un titre du degré secondaire II (1) toute personne en possession
-d'un certificat de maturité gymnasiale ou d'un titre jugé équivalent.
-2 Les admissions se font sur dossier.
+Art. 14(3) Admission
+Les conditions d'admission sont régies par le règlement relatif à l'admission dans l'enseignement secondaire II,
+du 14 avril 2021.
+[Art. 15, 16, 17, 18, 19](3)
 
 Chapitre II
 
@@ -259,7 +213,11 @@ Pour le calcul de la moyenne générale, des coefficients sont attribués aux mo
 Ces coefficients sont définis par des dispositions internes de l'école. Il en va de même de la classification des
 cours pour les cours d'atelier, généraux et théoriques.
 Art. 22
+
 Bulletin
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Au moins deux fois par année, un bulletin renseigne l’élève, ses parents et son formateur en entreprise sur la
 qualité de son travail.
 Art. 23
@@ -283,13 +241,8 @@ b) moyenne de pratique : 5,0 au minimum pour la filière plein temps;
 c) pas de moyenne de branches inférieure à 4,0;
 d) note annuelle de comportement de 4,5 au minimum.
 Art. 25
-
 Résiliation du contrat d'apprentissage
-silgeneve, 4
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 1 Lorsque la personne en formation ne fait pas preuve des aptitudes physiques et intellectuelles indispensables
-
 à l'exercice de la profession, la direction du centre peut résilier le contrat en avertissant immédiatement l'office
 pour l'orientation, la formation professionnelle et continue.
 2 Toute résiliation pour inaptitude doit reposer sur une évaluation régulière des notes et/ou des rapports
@@ -330,11 +283,15 @@ autant qu'il ait adopté un comportement adéquat durant sa formation.
 Art. 29
 
 Art. 30
+
 Maturité professionnelle
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 L'examen de maturité professionnelle et les conditions de réussite sont fixés par le règlement relatif à la maturité
 professionnelle, du 29 juin 2016.
 Art. 31
-Attestation de formation complémentaire à un titre du degré secondaire II(1)
+Attestation de formation complémentaire à un titre du degré secondaire II (1)
 L'attestation de formation complémentaire à un titre du degré secondaire II (1) est délivrée aux conditions
 suivantes :
 a) la moyenne générale est de 4,0 au minimum;
@@ -357,17 +314,12 @@ Titre décerné
 Le détenteur du diplôme est autorisé à porter le titre de « technicien diplômé ES » en technique du bois.
 
 Chapitre II
-Art. 34
 
 Admission
 
+Art. 34
 Conditions d’admission
-silgeneve, 5
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
-1 L'admission
-
-dans cette filière de formation présuppose un diplôme du degré secondaire II (CFC) en
+1 L'admission dans cette filière de formation présuppose un diplôme du degré secondaire II (CFC) en
 menuiserie / ébénisterie ou dans toute autre formation équivalente.
 2 Tous les candidats souhaitant intégrer la filière de formation doivent fournir un dossier d'inscription.
 3 Une sélection des dossiers est effectuée en fonction des critères propres à l'orientation.
@@ -406,6 +358,9 @@ obtenues en cours d’année, y compris la note de l’examen récapitulatif fin
 semestre.
 4 Les moyennes de semestres sont calculées à la demi-note sauf pour les disciplines enseignées sur un seul
 semestre et les disciplines enseignées sous forme de module, qui sont calculées au dixième.
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Art. 39
 Bulletins scolaires
 Les bulletins scolaires sont édités semestriellement.
@@ -429,9 +384,6 @@ Mention
 Au passage en 2e année, l’étudiant obtient une mention du centre aux conditions suivantes :
 a) la moyenne générale annuelle est au minimum de 5,0;
 b) la moyenne annuelle de comportement est au minimum de 5,0.
-silgeneve, 6
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 
 Chapitre IV
 
@@ -475,6 +427,9 @@ Défense de diplôme
 d’experts désigné par la direction du centre.
 2 Les experts sont choisis parmi les spécialistes du secteur industriel ou artisanal. Le maître de diplôme et les
 experts forment le collège d’experts.
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Art. 50
 Evaluation du travail de diplôme
 1 Le travail de diplôme est évalué en appliquant le barème fédéral.
@@ -496,13 +451,7 @@ Art. 51
 Echec au travail de diplôme
 1 L'étudiant en échec au travail de diplôme a le droit de se présenter une seconde et dernière fois, en principe
 à la session suivante. Il reçoit un nouveau thème de travail.
-
-silgeneve, 7
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
-2 En
-
-cas de fraude manifeste, le conseiller d’Etat chargé du département de l’instruction publique, de la
+2 En cas de fraude manifeste, le conseiller d’Etat chargé du département de l’instruction publique, de la
 formation et de la jeunesse(2), sur proposition de la direction, peut prononcer le renvoi définitif d’un étudiant
 fraudeur, ce qui ne l’autorise pas à se représenter à une autre session.
 Art. 52
@@ -547,7 +496,11 @@ Titre IV
 Disposition finales et transitoires
 
 Art. 58
+
 Règlement de l'enseignement secondaire II et tertiaire B
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
 Le règlement de l'enseignement secondaire II et tertiaire B, du 29 juin 2016, est applicable à titre subsidiaire
 pour toute problématique non traitée par le présent règlement.
 Art. 59
@@ -567,6 +520,9 @@ du degré secondaire II » : 7 (note), 7/1,
 9/e, titre II, 19 (note), 19/1, 31 (note), 31
 phr. 1;
 n.t. : 15/3
+2. n.t. : rectification selon 7C/1, B 2 05
+(51/2)
+3. n.t. : 10, 14; a. : 15, 16, 17, 18, 19
 
 Date
 d'adoption
@@ -582,14 +538,12 @@ vigueur
 
 28.08.2017
 
-silgeneve, 8
-
-rsGE C 1 10.51: Règlement du centre de formation professionnelle construction (RCFPC)
-2. n.t. : rectification selon 7C/1, B 2 05
-(51/2)
-
 04.09.2018
 
 04.09.2018
 
-silgeneve, 9
+14.04.2021
+
+21.04.2021
+
+Source SILGENEVE PUBLIC, 8
