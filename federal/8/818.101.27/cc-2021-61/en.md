@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210419/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210419-en-xml-1.xml"
+version: "2021-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210422/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210422-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 19 April 2021)
+of 27 January 2021 (Status as of 22 April 2021)
 
 The Swiss Federal Council,
 
@@ -282,21 +282,11 @@ Kosovo
 
 Kuwait
 
-Latvia
-
 Lebanon
 
 Lithuania
 
 Luxembourg
-
-Maldives
-
-Malta
-
-Moldova
-
-Monaco
 
 Montenegro
 
@@ -308,19 +298,13 @@ Palestinian Territory (Occupied)
 
 Paraguay
 
-Peru
-
 Poland
-
-Romania
 
 San Marino
 
 Serbia
 
 Seychelles
-
-Slovakia
 
 Slovenia
 
@@ -361,11 +345,7 @@ Regions in Italy:
 - – Emilia Romagna Region
 - – Friuli Venezia Giulia Region
 - – Campania Region
-- – Lazio Region
-- – Liguria Region
-- – Marche Region
 - – Tuscany Region
-- – Veneto Region
 
 Regions in Austria:
 
@@ -374,7 +354,6 @@ Regions in Austria:
 - – State of Lower Austria
 - – State of Upper Austria
 - – State of Salzburg
-- – State of Styria
 - – State of Vienna
 
 Annex 2
