@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210419/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210419-fr-xml-1.xml"
+version: "2021-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210422/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210422-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 19 avril 2021)
+du 27 janvier 2021 (Etat le 22 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -240,7 +240,7 @@ Annexe 1
 
 (art. 2, al. 2)
 
-# Liste des États et zones présentant un risque élevé d’infection<sup>[^13]</sup>
+# Liste des États et zones présentant un risque élevé d’infection[^13]
 
 ## 1. États et zones
 
@@ -280,8 +280,6 @@ Kosovo
 
 Koweït
 
-Lettonie
-
 Liban
 
 Lituanie
@@ -290,33 +288,19 @@ Luxembourg
 
 Macédoine du Nord
 
-Maldives
-
-Malte
-
-Moldova
-
-Monaco
-
 Monténégro
 
 Paraguay
 
 Pays-Bas (Royaume des)
 
-Pérou
-
 Pologne
-
-Roumanie
 
 Saint-Marin
 
 Serbie
 
 Seychelles
-
-Slovaquie
 
 Slovénie
 
@@ -358,12 +342,8 @@ Zones en Italie:
 - – Regione Campania
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
-- – Regione Lazio
-- – Regione Liguria
-- – Regione Marche
 - – Regione Puglia
 - – Regione Toscana
-- – Regione Veneto
 
 Zones en Autriche:
 
@@ -372,7 +352,6 @@ Zones en Autriche:
 - – Land Niederösterreich
 - – Land Oberösterreich
 - – Land Salzburg
-- – Land Steiermark
 - – Land Wien
 
 Annexe 2

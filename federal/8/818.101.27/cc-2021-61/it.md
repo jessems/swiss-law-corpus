@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210419/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210419-it-xml-1.xml"
+version: "2021-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210422/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210422-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 19 aprile 2021)
+del 27 gennaio 2021 (Stato 22 aprile 2021)
 
 Il Consiglio federale svizzero,
 
@@ -272,8 +272,6 @@ Kosovo
 
 Kuwait
 
-Lettonia
-
 Libano
 
 Lituania
@@ -282,35 +280,21 @@ Lussemburgo
 
 Macedonia del Nord
 
-Maldive
-
-Malta
-
-Moldova
-
-Monaco
-
 Montenegro
 
 Paesi Bassi (Regno dei)
 
 Paraguay
 
-Perù
-
 Polonia
 
 Repubblica Ceca
-
-Romania
 
 San Marino
 
 Seicelle
 
 Serbia
-
-Slovacchia
 
 Slovenia
 
@@ -352,12 +336,8 @@ Regioni in Italia:
 - – Regione Campania
 - – Regione Emilia Romagna
 - – Regione Friuli Venezia Giulia
-- – Regione Lazio
-- – Regione Liguria
-- – Regione Marche
 - – Regione Puglia
 - – Regione Toscana
-- – Regione Veneto
 
 Regioni in Austria:
 
@@ -366,7 +346,6 @@ Regioni in Austria:
 - – Land Burgenland
 - – Land Carinzia
 - – Land Salisburgo
-- – Land Stiria
 - – Land Vienna
 
 Allegato 2
