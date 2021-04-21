@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210419/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210419-de-xml-1.xml"
+version: "2021-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210422/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210422-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 19. April 2021)
+vom 27. Januar 2021 (Stand am 22. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -276,21 +276,11 @@ Kroatien
 
 Kuwait
 
-Lettland
-
 Libanon
 
 Litauen
 
 Luxemburg
-
-Malediven
-
-Malta
-
-Moldova
-
-Monaco
 
 Montenegro
 
@@ -302,11 +292,7 @@ Palästinensisches Gebiet (Besetztes)
 
 Paraguay
 
-Peru
-
 Polen
-
-Rumänien
 
 San Marino
 
@@ -315,8 +301,6 @@ Schweden
 Serbien
 
 Seychellen
-
-Slowakei
 
 Slowenien
 
@@ -361,11 +345,7 @@ Gebiete in Italien:
 - – Region Emilia Romagna
 - – Region Friaul / Julisch Venetien
 - – Region Kampanien
-- – Region Latium
-- – Region Ligurien
-- – Region Marken
 - – Region Toskana
-- – Region Venetien
 
 Gebiete in Österreich:
 
@@ -374,7 +354,6 @@ Gebiete in Österreich:
 - – Land Niederösterreich
 - – Land Oberösterreich
 - – Land Salzburg
-- – Land Steiermark
 - – Land Wien
 - [tab]
 
