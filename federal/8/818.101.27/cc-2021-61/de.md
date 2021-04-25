@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210422/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210422-de-xml-1.xml"
+version: "2021-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210426/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210426-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 22. April 2021)
+vom 27. Januar 2021 (Stand am 26. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -266,6 +266,8 @@ Estland
 
 Griechenland
 
+Indien
+
 Jordanien
 
 Kanada
@@ -355,7 +357,6 @@ Gebiete in Österreich:
 - – Land Oberösterreich
 - – Land Salzburg
 - – Land Wien
-- [tab]
 
 Anhang 2
 
