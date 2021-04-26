@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordinanza dell'UFAG del 26 novembre 2003 concernente gli aiuti agli investimenti e le misure sociali collaterali nell'agricoltura (OIMSC)"
 short: "OIMSC"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2003-782-20210101-it-xml-1.xml"
+version: "2021-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20210427/it/xml/fedlex-data-admin-ch-eli-cc-2003-782-20210427-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFAG<br>concernente gli aiuti agli investimenti e le misure soc
 
 (OIMSC)
 
-del 26 novembre 2003 (Stato 1° gennaio 2021)
+del 26 novembre 2003 (Stato 27 aprile 2021)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -392,7 +392,7 @@ Disposizioni comuni per i contributi e i crediti d’investimento
 | Mangiatoie rialzate per UBG | franchi | 70 | 70 |
 | Impianti di depurazione dell’aria di scarico | per cento | 25 | 50 |
 | Impianti di acidificazione del liquame | per cento | 25 | 50 |
-| Copertura di fosse per liquame esistenti | franchi | 30 | – |
+| Copertura di fosse per liquame esistenti per m<sup>2</sup> | franchi | 30 | – |
 
 I requisiti per la realizzazione tecnico-edilizia e per il funzionamento degli impianti vanno applicati secondo le indicazioni del servizio cantonale specializzato per la protezione dell’aria.
 
