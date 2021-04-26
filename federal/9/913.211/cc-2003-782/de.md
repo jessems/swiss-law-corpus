@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Verordnung des BLW vom 26. November 2003 über Investitionshilfen und soziale Begleitmassnahmen in der Landwirtschaft (IBLV)"
 short: "IBLV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2003-782-20210101-de-xml-1.xml"
+version: "2021-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20210427/de/xml/fedlex-data-admin-ch-eli-cc-2003-782-20210427-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BLW <br>über Investitionshilfen und soziale Begleitmassnahmen <b
 
 (IBLV)
 
-vom 26. November 2003 (Stand am 1. Januar 2021)
+vom 26. November 2003 (Stand am 27. April 2021)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -125,7 +125,7 @@ Beiträge werden insbesondere gewährt an die Kosten für:
 
 # 3b. Abschnitt:[^16] Projekte zur regionalen Entwicklung
 
-**Art. 7**c
+###### Art. 7c
 
 In Anhang 4*a* sind festgelegt:
 
