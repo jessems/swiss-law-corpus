@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP)"
 short: "OIP"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210101-fr-xml-1.xml"
+version: "2021-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210427/fr/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210427-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’indication des prix
 
 (OIP)**[^1]**
 
-du 11 décembre 1978 (Etat le 1<sup>er</sup> janvier 2021)
+du 11 décembre 1978 (Etat le 27 avril 2021)
 
 Le Conseil fédéral suisse,
 
@@ -398,7 +398,7 @@ Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,[^68] les contributions a
 [^54]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
 [^55]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988 (RO 1988 241).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999 (RO 1999 1637).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959). Erratum le 27 avr. 2021, ne concerne que le texte italien (RO 2021 245).
 [^58]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
 [^59]: Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988 (RO 1988 241).
 [^60]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999 (RO 1999 1637).
@@ -406,7 +406,7 @@ Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,[^68] les contributions a
 [^62]: Abrogé par le ch. I de l’O du 23 août 1995, avec effet au 1er nov. 1995 (RO 1995 4186).
 [^63]: Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
 [^64]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
-[^65]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+[^65]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
 [^66]: Les mod. peuvent être consultées au RO 1978 2081.
 [^67]: RO 2004 827
 [^68]: Le 1er juin 2005.
