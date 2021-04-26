@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/782"
 title: "Ordonnance de l'OFAG du 26 novembre 2003 sur les aides à l'investissement et les mesures d'accompagnement social dans l'agriculture (OIMAS)"
 short: "OIMAS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-782-20210101-fr-xml-1.xml"
+version: "2021-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/782/20210427/fr/xml/fedlex-data-admin-ch-eli-cc-2003-782-20210427-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFAG <br>sur les aides à l’investissement et les mesures d�
 
 (OIMAS)
 
-du 26 novembre 2003 (Etat le 1<sup>er</sup> janvier 2021)
+du 26 novembre 2003 (Etat le 27 avril 2021)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -61,7 +61,7 @@ En ce qui concerne les mesures individuelles, lorsque la surface agricole utile 
 
 <sup>2</sup> La surface agricole utile des exploitations comprenant traditionnellement plusieurs échelons d’exploitation, située à plus 15 km de distance par la route du centre d’exploitation, ne peut être prise en compte que dans les régions où l’exploitation à plusieurs échelons est traditionnellement pratiquée.[^5]
 
-**Art. 5***[^6]* Échelonnement des aides à l’investissement et mesures à soutenir
+###### Art. 5[^6] Échelonnement des aides à l’investissement et mesures à soutenir
 
 L’annexe 4 définit:
 
@@ -125,7 +125,7 @@ Des contributions sont octroyées notamment pour les frais liés:
 
 # Section 3b[^16] Projets de développement régional
 
-**Art. 7**c
+###### Art. 7c
 
 L’annexe 4*a* définit:
 
@@ -392,7 +392,7 @@ Construction de l’étable, des locaux destinés au stockage des fourrages, de 
 | Stalles d’alimentation surélevées par UGB | Francs | 70 | 70 |
 | Installations d’épuration des effluents gazeux | Pour-cent | 25 | 50 |
 | Installations d’acidification du lisier | Pour-cent | 25 | 50 |
-| Couverture des fosses à purin existantes | m<sup>2</sup> | 30 | – |
+| Couverture des fosses à purin existantes par m<sup>2</sup> | Francs | 30 | – |
 
 Les exigences en matière de technique de construction et d’exploitation des installations doivent être remplies conformément aux indications du service cantonal de protection de l’air.
 
