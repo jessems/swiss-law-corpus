@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Verordnung vom 11. Dezember 1978 über die Bekanntgabe von Preisen (Preisbekanntgabeverordnung, PBV)"
 short: "PBV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210101-de-xml-1.xml"
+version: "2021-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210427/de/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210427-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Bekanntgabe von Preisen
 
 (Preisbekanntgabeverordnung, PBV)**<sup>[^1]</sup>**
 
-vom 11. Dezember 1978 (Stand am 1. Januar 2021)
+vom 11. Dezember 1978 (Stand am 27. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -156,7 +156,7 @@ Für Dienstleistungen in den folgenden Bereichen sind die tatsächlich zu bezahl
 
 <sup>1</sup> Preisanschläge, Preislisten, Kataloge usw. müssen leicht zugänglich und gut lesbar sein.
 
-<sup>1bis</sup> …[^36]
+<sup>1bis</sup> ...[^36]
 
 <sup>2</sup> Aus der Bekanntgabe muss hervorgehen, auf welche Art und Einheit der Dienstleistung oder auf welche Verrechnungssätze sich der Preis bezieht.
 
@@ -238,7 +238,7 @@ Neben dem tatsächlich zu bezahlenden Preis ist mindestens der eigentliche Flugp
 
 <sup>1</sup> Werden in der Werbung Preise aufgeführt oder bezifferte Hinweise auf Preisrahmen oder Preisgrenzen gemacht, so sind die tatsächlich zu bezahlenden Preise bekanntzugeben.
 
-<sup>1bis</sup> …[^49]
+<sup>1bis</sup> ...[^49]
 
 <sup>2</sup> Hersteller, Importeure und Grossisten können Richtpreise bekanntgeben.[^50]
 
@@ -250,7 +250,7 @@ Neben dem tatsächlich zu bezahlenden Preis ist mindestens der eigentliche Flugp
 
 <sup>3</sup> Die Preisinformationen müssen mindestens in der Schriftgrösse der beworbenen Nummer, gut sichtbar und deutlich lesbar in unmittelbarer Nähe der beworbenen Nummer angegeben werden.[^52]
 
-<sup>4</sup> …[^53]
+<sup>4</sup> ...[^53]
 
 ###### Art. 14 Spezifizierung
 
@@ -332,7 +332,7 @@ Widerhandlungen gegen diese Verordnung werden nach den Bestimmungen des Bundesge
 
 ###### Art. 24 Änderung bisherigen Rechts
 
-…[^67]
+...[^67]
 
 ###### Art. 25 Inkrafttreten
 
@@ -398,7 +398,7 @@ Bis zum Inkrafttreten von Artikel 4 Absatz 1 sind vorgezogene Entsorgungsbeiträ
 [^54]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
 [^55]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
 [^56]: Fassung gemäss Ziff. I der V vom 28. April 1999, in Kraft seit 1. Nov. 1999 (AS 1999 1637).
-[^57]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 49591).
+[^57]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959). Die Berichtigung vom 27. April 2021 betrifft nur den italienischen Text (AS 2021 245).
 [^58]: Fassung gemäss Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
 [^59]: Fassung gemäss Ziff. I der V vom 12. Okt. 2011, in Kraft seit 1. April 2012 (AS 2011 4959).
 [^60]: Eingefügt durch Ziff. I der V vom 14. Dez. 1987, in Kraft seit 1. März 1988 (AS 1988 241).
