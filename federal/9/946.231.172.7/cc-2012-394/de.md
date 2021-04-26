@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2021-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20210203/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20210203-de-xml-1.xml"
+version: "2021-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20210427/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20210427-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 3. Februar 2021)
+vom 8. Juni 2012 (Stand am 27. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -446,7 +446,7 @@ Anhang 1a
 | I.C.A.003 | Chemikalien in einer Konzentration von mindestens 95 Gewichtsprozent: Aluminiumchlorid (CAS 7446-70-0) Arsen (CAS 7440-38-2) Arsentrioxid (CAS 1327-53-3) Bis(2-chloroethyl)ethylaminhydrochlorid (CAS 3590‑07‑6) Bis(2-chloroethyl)methylaminhydrochlorid (CAS 55-86-7) Tris(2-chloroethyl)aminhydrochlorid (CAS 817-09-4) |  |
 | IX.A1.001 | Chemikalien in einer Konzentration von mindestens 95 Gewichtsprozent: Tributylphosphit (CAS 102-85-2) Methylisocyanat (CAS 624-83-9) Chinaldinblau (CAS 91-63-4) 1-Brom-2-chlorethan (CAS-Nr. 107-04-0) |  |
 | IX.A1.002 | Chemikalien in einer Konzentration von mindestens 95 Gewichtsprozent: Benzil (CAS 134-81-6) Diethylamin (CAS 109-89-7) Diethylether (CAS 60-29-7) Dimethylether (CAS 115-10-6) 2-Dimethylaminoethanol (CAS 108-01-0) |  |
-| IX.A1.003 | Chemikalien in einer Konzentration von mindestens 95 Gewichtsprozent: 2-Methoxyethanol (CAS 109-86-4) Pseudocholinesterase (PCHE) 2,2’-Iminodi(ethylamin) (CAS 111-40-0) Dichlormethan (CAS 75-09-3) N,N-Dimethylanilin (CAS 121-69-7) Bromethan (CAS 74-96-4) Chlorethan (CAS 75-00-3) Ethylamin (CAS 75-04-7) Methenamin (CAS 100-97-0) 2-Brompropan (CAS 75-26-3) Diisopropylether (CAS 108-20-3) Methylamin (CAS 74-89-5) Brommethan (CAS 74-83-9) Isopropylamin (CAS 75-31-0) Obidoximchlorid (CAS 114-90-9) Kaliumbromid (CAS 7758-02-3) Pyridin (CAS 110-86-1) Pyridostigminbromid (CAS 101-26-8) Natriumbromid (CAS 7647-15-6) Natrium (CAS 7440-23-5) Tributylamin (CAS 102-82-9) Triethylamin (CAS 121-44-8) Trimethylamin (CAS 75-50-3) |  |
+| IX.A1.003 | Chemikalien in einer Konzentration von mindestens 95 Gewichtsprozent: 2-Methoxyethanol (CAS 109-86-4) Pseudocholinesterase (PCHE) 2,2’-Iminodi(ethylamin) (CAS 111-40-0) Dichlormethan (CAS 75-09-2) N,N-Dimethylanilin (CAS 121-69-7) Bromethan (CAS 74-96-4) Chlorethan (CAS 75-00-3) Ethylamin (CAS 75-04-7) Methenamin (CAS 100-97-0) 2-Brompropan (CAS 75-26-3) Diisopropylether (CAS 108-20-3) Methylamin (CAS 74-89-5) Brommethan (CAS 74-83-9) Isopropylamin (CAS 75-31-0) Obidoximchlorid (CAS 114-90-9) Kaliumbromid (CAS 7758-02-3) Pyridin (CAS 110-86-1) Pyridostigminbromid (CAS 101-26-8) Natriumbromid (CAS 7647-15-6) Natrium (CAS 7440-23-5) Tributylamin (CAS 102-82-9) Triethylamin (CAS 121-44-8) Trimethylamin (CAS 75-50-3) |  |
 | IX.A1.004 | Isolierte, chemisch einheitliche Verbindungen in einer Konzentration von mindestens 90 Gewichtsprozent, sofern nicht anders angegeben: Aceton (CAS 67-64-1) (KN-Code 2914 11 00) Acetylen (CAS 74-86-2) (KN-Code 2901 29 00) Ammoniak (CAS 7664-41-7) (KN-Code 2814 10 00) Antimon (CAS 7440-36-0) (Rubrik 8110) Benzaldehyd (CAS 100-52-7) (KN-Code 2912 21 00) Benzoin (CAS 119-53-9) (KN-Code 2914 40 90) 1-Butanol (CAS 71-36-3) (KN-Code 2905 13 00) 2-Butanol (CAS 78-92-2) (KN-Code 2905 14 90) Isobutanol (CAS 78-83-1) (KN-Code 2905 14 90) tert-Butylalkohol (2-Methyl-2-propanol) (CAS 75-65-0) (KN‑Code 2905 14 10) Calciumkarbid (CAS 75-20-7) (KN-Code 2849 10 00) Kohlenmonoxid (CAS 630-08-0) (KN-Code 2811 29 90) Chlor (CAS 7782-50-5) (KN-Code 2801 10 00) Cyclohexanol (CAS 108-93-0) (KN-Code 2906 12 00) Dicyclohexylamin (CAS 101-83-7) (KN-Code 2921 30 99) Ethanol (CAS 64-17-5) (KN-Code 2207 10 00) Ethylen (CAS 74-85-1) (KN-Code 2901 21 00) Ethylenoxid (CAS 75-21-8) (KN-Code 2910 10 00) Fluor-Apatit (CAS 1306-05-4) (KN-Code 2835 39 00) Chlorwasserstoff (CAS 7647-01-0) (KN-Code 2806 10 00) Hydrogensulfid (CAS 7783-06-4) (KN-Code 2811 19 80) Isopropanol in einer Konzentration von mindestens 95 Gewichtsprozent (CAS 67-63-0) (KN-Code 2905 12 00) Mandelsäure (CAS 90-64-2) (KN-Code 2918 19 98) Methanol (CAS 67-56-1) (KN-Code 2905 11 00) Chlormethan (Methylchlorid) (CAS 74-87-3) (KN‑Code 2903 11 00) Iodmethan (Methyliodid) (CAS 74-88-4) (KN‑Code 2903 39 90) Methanthiol (Methylmercaptan) (CAS 74-93-1) (KN‑Code 2930 90 99) Monoethylenglykol (CAS 107-21-1) (KN‑Code 2905 31 00) Oxalylchlorid (CAS 79-37-8) (KN-Code 2917 19 90) Kaliumsulfid (CAS 1312-73-8) (KN-Code 2830 90 85) Kaliumthiocyanat (CAS 333-20-0) (KN-Code 2842 90 80) Natriumhypochlorid (CAS 7681-52-9) (KN Code 2828 90 00) Schwefel (CAS 7704-34-9) (KN-Code 2802 00 00) Schwefeldioxid (CAS 7446-09-5) (KN-Code 2811 29 05) Schwefeltrioxid (CAS 7446-11-9) (KN-Code 2811 29 10) Thiophosphorylchlorid (CAS 3982-91-0) (KN‑Code 2853 00 90) Triisobutylphosphit (CAS 1606-96-8) (KN‑Code 2920 90 85) Weisser/gelber Phosphor (CAS 12185-10-3, 7723-14-0) (KN‑Code 2804 70 00) |  |
 
 ## 2. Werkstoffbearbeitung
@@ -524,9 +524,9 @@ Anmerkung: Bei der Beurteilung der Frage, ob der (die) verbotene(n) Bestandteil(
 
 Technische Anmerkungen:
 
-- *a)* *Ein «Blowout-Preventer» ist ein Gerät, das in der Regel während der Bo**h**rungen in Bodennähe eingesetzt wird (bzw. bei Unterwasserbohrungen auf dem Meeresboden), um das unkontrollierte Ausströmen von Erdöl und/oder Erdgas aus dem Bohrloch zu verhindern.*
-- *b)* *Ein «Eruptionskreuz» ist ein Gerät, das in der Regel eingesetzt wird, um den Ausfluss der Flüssigkeiten aus dem Bohrloch nach dessen Fertigste**l**lung und nach dem Beginn der Erdöl- und/oder Erdgasförderung zu kontro**l**lieren.*
-- *c)* *Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des American Petroleum I**n**stitute und/oder die ISO-Normen 10423 und 13533 für Blowout-Preventer, Bohrlochkopf- und Eruptions* *kreuz-Ausrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.*
+- *a)* *Ein «Blowout-Preventer» ist ein Gerät, das in der Regel während der Bohrungen in Bodennähe eingesetzt wird (bzw. bei Unterwasserbohrungen auf dem Meeresboden), um das unkontrollierte Ausströmen von Erdöl und/oder Erdgas aus dem Bohrloch zu verhindern.*
+- *b)* *Ein «Eruptionskreuz» ist ein Gerät, das in der Regel eingesetzt wird, um den Ausfluss der Flüssigkeiten aus dem Bohrloch nach dessen Fertigstellung und nach dem Beginn der Erdöl- und/oder Erdgasförderung zu kontrollieren.*
+- *c)* Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des American Petroleum Institute und/oder die ISO-Normen 10423 und 13533 für Blowout-Preventer, Bohrlochkopf- und Eruptions *kreuz-Ausrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.*
 
 6. Bohr- und Förderinseln für Erdöl und Erdgas.
 
