@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2020-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20201127/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20201127-de-xml-1.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20210428/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20210428-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der <br>Islamischen Republik Iran
 
-vom 11. November 2015 (Stand am 27. November 2020)
+vom 11. November 2015 (Stand am 28. April 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -30,7 +30,7 @@ In dieser Verordnung bedeuten:
 - a.[^2] *Gelder:*finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel, Guthaben, Schulden und Schuldverpflichtungen, Wertpapieren und Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern*: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung von Geldern ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 - c.
-  *iranische Person oder Organ**i**sation*:
+  *iranische Person oder Organisation*:
   - 1. der iranische Staat sowie jede Behörde dieses Staates,
   - 2. jede natürliche Person mit Aufenthaltsort oder Wohnsitz im Iran, ausgenommen diplomatisches Personal der Schweiz und von Drittstaaten, das in offizieller Funktion im Iran tätig ist,
   - 3. jede juristische Person oder Organisation mit Sitz im Iran,
@@ -478,9 +478,9 @@ Anhang 5
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.*[^29]*
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^29]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.*[^30]*
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^30]
 
 Anhang 6
 
