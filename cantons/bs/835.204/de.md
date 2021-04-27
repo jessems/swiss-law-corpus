@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.204"
 title: "Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung von Kulturschaffenden"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/199315/de"
+version: "2021-04-28"
+source: "https://www.lexfind.ch/tolv/209839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33347"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Existenzsicherung von Kulturschaffenden: Covid-19-Verordnung
 Verordnung betreffend Ausrichtung von Taggeldern zur Existenzsicherung
 von Kulturschaffenden
 (Covid-19-Verordnung Kulturschaffende)
-Vom 9. Februar 2021 (Stand 1. November 2020)
+Vom 9. Februar 2021 (Stand 28. April 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 Abs. 1 lit. c und d des Gesetzes betreffend den Fonds zur Bekämpfung der Arbeitslosigkeit vom 6. Dezember 1995 1), unter Verweis auf seine Erläuterungen Nr. P200528,
 beschliesst:
@@ -35,8 +35,8 @@ Diese Verordnung regelt die Voraussetzungen für die Ausrichtung von Taggeldern 
 
 Finanzierung
 
-Die Finanzierung erfolgt über den Fonds zur Bekämpfung der Arbeitslosigkeit und ist auf Fr. 6 Mio.
-begrenzt.
+Die Finanzierung erfolgt über den Fonds zur Bekämpfung der Arbeitslosigkeit und ist auf
+Fr. 11.8 Mio. begrenzt. 2)
 1
 
 § 3
@@ -55,6 +55,10 @@ Zum Kulturbereich zählen die Bereiche darstellende Künste, Design, Film, visue
 Musik, und Museen, inkl. Kunst- und Kulturvermittlung.
 5
 Ausgeschlossen vom Anwendungsbereich dieser Verordnung ist der Bildungsbereich in allen Disziplinen.
+6
+Nicht beitragsberechtigt sind Kulturschaffende, welche Ausfallentschädigungen gemäss Art. 3 Abs. 1
+lit. a sowie Art. 4 ff. der Verordnung über Massnahmen im Kulturbereich gemäss Covid-19-Gesetz
+(Covid-19-Kulturverordnung) vom 14. Oktober 2020 erhalten. 3)
 1
 
 § 4
@@ -62,24 +66,33 @@ Ausgeschlossen vom Anwendungsbereich dieser Verordnung ist der Bildungsbereich i
 Umfang und Berechnung
 
 Die Beitragsberechtigung beschränkt sich auf ein Taggeld von Fr. 98 für die Monate November 2020
-bis April 2021.
-2
-Nettoeinkommen oder Ersatzeinkommen werden vom Taggeld abgezogen. Kulturschaffende, welche
-gemeinsam in einem Haushalt mit unterhaltspflichtigen Kindern leben, erhalten einen Freibetrag von
-Fr. 1250 pro unterhaltspflichtiges Kind und Monat, sofern dies für dessen Existenzsicherung notwendig ist.
+bis August 2021. 4)
 1
 
 1)
+2)
+3)
+4)
 
 SG 835.200
+Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
+Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
+Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
 
 1
 
 Existenzsicherung von Kulturschaffenden: Covid-19-Verordnung
 
-§ 5
-
 835.204
+
+Für den Zeitraum von November 2020 bis April 2021 werden Nettoeinkommen oder Ersatzeinkommen vom Taggeld vollumfänglich abgezogen. Kulturschaffende, welche gemeinsam in einem Haushalt mit unterhaltspflichtigen Kindern leben, erhalten einen Freibetrag von Fr. 1'250 pro unterhaltspflichtiges Kind und Monat, sofern dies für dessen Existenzsicherung notwendig ist. 5)
+3
+Für den Zeitraum von Mai 2021 bis August 2021 wird auf Nettoeinkommen ein Freibetrag von
+Fr. 1'000 pro Monat gewährt. Alle weiteren Nettoeinkommen oder Ersatzeinkommen werden vom
+Taggeld vollumfänglich abgezogen. Kulturschaffende, welche gemeinsam in einem Haushalt mit ei nem unterhaltspflichtigen Kind leben, erhalten den Freibetrag gemäss Abs. 2. 6)
+2
+
+§ 5
 
 Einreichen des Gesuchs
 
@@ -87,7 +100,8 @@ Das Präsidialdepartement ist für die Abwicklung und Prüfung der Gesuche zust�
 Die Kulturschaffenden reichen das Gesuch mit den notwendigen Unterlagen ein. Mit dem Gesuchsformular ermächtigen sie das Präsidialdepartement, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- oder
 Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
 3
-Das Gesuch ist bis am 31. Mai 2021einzureichen.
+Gesuche für den Zeitraum November 2020 bis April 2021 sind bis am 31. Mai 2021 einzureichen.
+Gesuche für den Zeitraum Mai 2021 bis August 2021 sind bis am 30. September 2021 einzureichen. 7)
 1
 2
 
@@ -119,6 +133,16 @@ werden. Strafrechtliche Massnahmen bleiben vorbehalten.
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt rückwirkend am 1. November 2020 in Kraft und gilt bis
-zum 31. Dezember 2021.
+zum 31. Dezember 2021. 8)
+
+5)
+6)
+7)
+8)
+
+Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
+Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
+Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (befristet bis 31. Januar 2022. KB 15.05.2021)
+Die Befristung der Verordnung wird neu bis 31. Januar 2022 festgelegt (RRB vom 20. 4. 2021, KB 15. 5. 2021).
 
 2
