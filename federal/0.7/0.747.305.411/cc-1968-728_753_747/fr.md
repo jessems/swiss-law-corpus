@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convention internationale du 5 avril 1966 sur les lignes de charge (avec annexes)"
 lang: "fr"
-version: "2018-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20180228/fr/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20180228-fr-xml.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20210428/fr/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20210428-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>internationale de 1966 sur les lignes de charge
 
 Conclue à Londres le 5 avril 1966<br>Approuvée par l’Assemblée fédérale le 12 mars 1968[^1]<br>Instrument d’approbation déposé par la Suisse le 23 avril 1968<br>Entrée en vigueur pour la Suisse le 23 juillet 1968[^2]
 
-(État le 28 février 2018)
+(État le 28 avril 2021)
 
 Les Gouvernements contractants,
 
@@ -374,7 +374,7 @@ Fait à Londres, ce cinq avril 1966.
 
 Annexes I à III
 
-Champ d’application le 27 septembre 2012
+Champ d’application le 28 avril 2021
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -491,12 +491,14 @@ Champ d’application le 27 septembre 2012
 | Mozambique | 30 octobre | 1991 A | 30 janvier | 1992 |
 | Myanmar | 11 novembre | 1987 A | 11 février | 1988 |
 | Namibie | 22 février | 2002 A | 22 mai | 2002 |
+| Nauru | 7 juin | 2018 A | 7 septembre | 2018 |
 | Nicaragua | 2 février | 1994 A | 2 mai | 1994 |
 | Nigéria | 14 novembre | 1968 A | 14 février | 1969 |
 | Nioué | 27 juin | 2012 A | 27 septembre | 2012 |
 | Norvège | 18 mars | 1968 | 21 juillet | 1968 |
 | Nouvelle-Zélande | 5 février | 1970 | 5 mai | 1970 |
 | Oman | 20 août | 1975 A | 20 novembre | 1975 |
+| Ouganda | 10 octobre | 2019 A | 10 janvier | 2020 |
 | Pakistan | 5 décembre | 1968 | 5 mars | 1969 |
 | Palaos | 29 septembre | 2011 A | 29 décembre | 2011 |
 | Panama <sup>c</sup> | 13 mai | 1966 Si | 21 juillet | 1968 |
@@ -527,6 +529,7 @@ Champ d’application le 27 septembre 2012
 | Russie | 4 juillet | 1966 Si | 21 juillet | 1968 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 septembre | 2004 |
+| Saint-Marin | 19 avril | 2021 A | 19 juillet | 2021 |
 | Saint-Vincent-et-les Grenadines | 29 avril | 1986 A | 29 juillet | 1986 |
 | Samoa | 23 octobre | 1979 A | 23 janvier | 1980 |
 | Sao Tomé-et-Principe | 29 octobre | 1998 A | 29 janvier | 1999 |

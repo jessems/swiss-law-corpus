@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Convenzione internazionale del 5 aprile 1966 sulle linee di carico (con All.)"
 lang: "it"
-version: "2018-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20180228/it/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20180228-it-xml.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20210428/it/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20210428-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 1966<br>sulle linee di carico
 
 Conchiusa a Londra il 5 aprile 1966<br>Accettata dall’Assemblea federale il 12 marzo 1968[^1]<br>Approvata dalla Svizzera con strumento depositato il 23 aprile 1958<br>Entrata in vigore per la Svizzera il 23 luglio 1968
 
-(Stato 28 febbraio 2018)
+(Stato 28 aprile 2021)
 
 I Governi contraenti,
 
@@ -369,7 +369,7 @@ Allegato I a
 
 III
 
-# Campo d’applicazione il 27 settembre 2012[^4]
+Campo d’applicazione il 28 aprile 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -409,7 +409,7 @@ III
 | Congo (Kinshasa) | 20 maggio | 1968 A | 20 agosto | 1968 |
 | Corea (Nord) | 18 ottobre | 1989 A | 18 gennaio | 1990 |
 | Corea (Sud) | 10 luglio | 1969 | 10 ottobre | 1969 |
-| Côte d'Ivoire | 19 luglio | 1971 | 19 ottobre | 1971 |
+| Côte d’Ivoire | 19 luglio | 1971 | 19 ottobre | 1971 |
 | Croazia | 27 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba | 6 febbraio | 1969 A | 6 maggio | 1969 |
 | Danimarca | 28 giugno | 1967 | 21 luglio | 1968 |
@@ -477,6 +477,7 @@ III
 | Mozambico | 30 ottobre | 1991 A | 30 gennaio | 1992 |
 | Myanmar | 11 novembre | 1987 A | 11 febbraio | 1988 |
 | Namibia | 22 febbraio | 2002 A | 22 maggio | 2002 |
+| Nauru | 7 giugno | 2018 A | 7 settembre | 2018 |
 | Nicaragua | 2 febbraio | 1994 A | 2 maggio | 1994 |
 | Nigeria | 14 novembre | 1968 A | 14 febbraio | 1969 |
 | Niue | 27 giugno | 2012 A | 27 settembre | 2012 |
@@ -486,7 +487,7 @@ III
 | Paesi Bassi | 21 luglio | 1967 | 21 luglio | 1968 |
 | Aruba | 24 dicembre | 1985 | 1° gennaio | 1986 |
 | Curaçao | 21 luglio | 1967 | 21 luglio | 1968 |
-| Parte caraibica Bonaire,<br> (Sant’Eustachio e Saba) | 21 luglio | 1967 | 21 luglio | 1968 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 21 luglio | 1967 | 21 luglio | 1968 |
 | Sint Maarten | 21 luglio | 1967 | 21 luglio | 1968 |
 | Pakistan | 5 dicembre | 1968 | 5 marzo | 1969 |
 | Palau | 29 settembre | 2011 A | 29 dicembre | 2011 |
@@ -507,12 +508,13 @@ III
 | Jersey | 19 maggio | 2004 | 19 maggio | 2004 |
 | Sant'Elena | 10 giugno | 2004 | 10 giugno | 2004 |
 | Romania | 3 giugno | 1971 A | 3 settembre | 1971 |
-| Russia<sup>c</sup> | 4 luglio | 1966 F | 21 luglio | 1968 |
+| Russia <sup>c</sup> | 4 luglio | 1966 F | 21 luglio | 1968 |
 | Saint Kitts e Nevis | 11 giugno | 2004 A | 11 settembre | 2004 |
 | Saint Lucia | 20 maggio | 2004 A | 20 agosto | 2004 |
 | Saint Vincent e Grenadine | 29 aprile | 1986 A | 29 luglio | 1986 |
 | Salomone, Isole | 30 giugno | 2004 A | 30 settembre | 2004 |
 | Samoa | 23 ottobre | 1979 A | 23 gennaio | 1980 |
+| San Marino | 19 aprile | 2021 A | 19 luglio | 2021 |
 | São Tomé e Príncipe | 29 ottobre | 1998 A | 29 gennaio | 1999 |
 | Seicelle | 1° ottobre | 1976 A | 1° gennaio | 1977 |
 | Senegal | 18 agosto | 1977 A | 18 novembre | 1977 |
@@ -546,6 +548,7 @@ III
 | Turkmenistan | 4 febbraio | 2009 A | 4 maggio | 2009 |
 | Tuvalu | 22 agosto | 1985 A | 22 novembre | 1985 |
 | Ucraina | 25 ottobre | 1993 A | 25 gennaio | 1994 |
+| Uganda | 10 ottobre | 2019 A | 10 gennaio | 2020 |
 | Ungheria | 25 settembre | 1973 A | 25 dicembre | 1973 |
 | Uruguay | 18 aprile | 1977 A | 18 luglio | 1977 |
 | Vanuatu | 28 luglio | 1982 A | 28 ottobre | 1982 |
@@ -562,7 +565,6 @@ III
 
 - [tab]
 
-[^1]: N. 1 lett. b del DF del 12 mar. 1968 (RU 1968 725)
+[^1]: No 1 lett. b del DF del 12 mar. 1968 (RU 1968 725).
 [^2]: RS 0.193.501
 [^3]: RS 0.120
-[^4]: RU 2004 111; 2005 1851; 2008 669; 2012 5789. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
