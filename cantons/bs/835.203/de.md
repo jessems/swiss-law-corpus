@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "835.203"
 title: "Verordnung zur Umsetzung von Massnahmen im Kulturbereich gemäss Covid-19-Gesetz des Bundes"
 lang: "de"
-version: "2020-09-26"
-source: "https://www.lexfind.ch/tolv/191960/de"
+version: "2021-04-28"
+source: "https://www.lexfind.ch/tolv/206557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33038"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ COVID-19 Unterstützung Kultur: Verordnung
 Verordnung zur Umsetzung von Massnahmen im Kulturbereich gemäss
 Covid-19-Gesetz des Bundes
 (Verordnung Kulturbereich gemäss Covid-19-Gesetz)
-Vom 10. November 2020 (Stand 26. September 2020)
+Vom 10. November 2020 (Stand 28. April 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 11 Abs. 3 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen
 des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September
@@ -41,9 +41,9 @@ Soweit Art. 11 Abs. 3 Covid-19-Gesetz eine ergänzende Finanzierung durch den Ka
 
 Zuständigkeit
 
-Das Präsidialdepartement ist für die Prüfung der Gesuche um Ausfallentschädigungen für Kulturunternehmen (Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung) sowie um Beiträge an
-Transformationsprojekte (Art. 3 Abs. 1 lit. b sowie Art. 7 ff. Covid-19-Kulturverordnung) zuständig.
-Es richtet dazu ein Sekretariat ein und macht die notwendigen Formulare im Internet zugänglich.
+Das Präsidialdepartement ist für die Prüfung der Gesuche um Ausfallentschädigungen für Kulturunternehmen und für Kulturschaffende (Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung)
+sowie um Beiträge an Transformationsprojekte (Art. 3 Abs. 1 lit. b sowie Art. 7 ff. Covid-19-Kulturverordnung) zuständig. Es richtet dazu ein Sekretariat ein und macht die notwendigen Formulare im
+Internet zugänglich. 4)
 2
 Über ordnungsgemäss und vollständig eingereichte Gesuche entscheidet ein vom Regierungsrat eingesetztes Gremium von drei bis fünf Personen unter dem Vorsitz einer Vertreterin oder eines Vertreters des Präsidialdepartements. Mindestens drei Vertreterinnen bzw. Vertreter in diesem Gremium gehören der öffentlichen Verwaltung des Kantons Basel-Stadt an.
 1
@@ -58,18 +58,18 @@ Unterlagen setzt es eine Frist zur Nachreichung der fehlenden Angaben. Werden di
 Das Präsidialdepartement unterzieht vollständig eingereichte Gesuche einer materiellen Vorprüfung
 und formuliert eine Empfehlung zu Handen des Entscheidgremiums gemäss § 3 Abs. 2. Es kann für
 die materielle Vorprüfung verwaltungsexterne Fachpersonen beiziehen.
-3
-Das Gremium entscheidet über die Gesuche, die Höhe der Beiträge und die Auszahlungsmodalitäten.
-Das Gremium ist ab drei Mitgliedern beschlussfähig. Für Beschlüsse ist eine Zweidrittelmehrheit notwendig. Einsitz und Stimmrecht können nicht delegiert werden.
 1
 
 1)
 2)
 3)
+4)
 
 SR 818.102
 SR 442.15
 SG 835.200
+Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
+des Bundesrates. KB 15.05.2021)
 
 1
 
@@ -77,32 +77,84 @@ COVID-19 Unterstützung Kultur: Verordnung
 
 835.203
 
+Das Gremium entscheidet über die Gesuche, die Höhe der Beiträge und die Auszahlungsmodalitäten.
+Das Gremium ist ab drei Mitgliedern beschlussfähig. Für Beschlüsse ist eine Zweidrittelmehrheit notwendig. Einsitz und Stimmrecht können nicht delegiert werden.
+4
 Auf diese Verordnung gestützte Verfügungen können gemäss den Bestimmungen des Gesetzes
 betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt vom
 22. April 1976 mit Rekurs beim Regierungsrat angefochten werden.
-4
+3
 
 § 5
 
 Höchstbetrag
 
 Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für
-kommerzielle Kulturunternehmen werden nur bis zu einem Höchstbetrag von Fr. 500'000 je Gesuchstellerin oder Gesuchsteller zugesprochen.
+Kulturunternehmen werden nur bis zu einem Höchstbetrag von Fr. 1'000'000 je Gesuchstellerin oder
+Gesuchsteller zugesprochen. 5)
+2
+Ausfallentschädigungen gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für
+Kulturschaffende werden nur bis zu einem Höchstbetrag von Fr. 100'000 je Gesuchstellerin oder Gesuchsteller zugesprochen. 6)
 1
 
 § 6
 
 Abgrenzung
 
-Unterstützungsleistungen gemäss dieser Verordnung schliessen die Ausrichtung von Unterstützungsleistungen gemäss Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und
-Gastronomie (COVID-19-Verordnung Unterstützung Hotellerie Gastronomie) aus.
+Unterstützungsleistungen gemäss dieser Verordnung schliessen die Ausrichtung von Unterstützungsleistungen gemäss Verordnung betreffend Härtefallprogramm für Unternehmen im Zusammenhang
+mit der Covid-19-Pandemie (Covid-19-Verordnung Härtefallprogramm) vom 20. April 2021 aus. Ausgenommen sind Unterstützungsleistungen für Unternehmen, deren Tätigkeitsbereiche mittels Spartenrechnung klar abgegrenzt werden. 7)
+2
+Ausfallentschädigungen für Kulturschaffende gemäss Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19Kulturverordnung werden für den Schadenszeitraum ab Mai 2021 ausgerichtet. Entschädigungen für
+frühere Zeiträume sind gemäss der Covid-19-Verordnung Kulturschaffende geltend zu machen. 8)
+3
+Der Erhalt von Taggeldern zur Existenzsicherung von Kulturschaffenden gemäss betreffendem
+kantonalem Unterstützungsprogramm schliesst den Anspruch auf Ausfallentschädigungen gemäss
+Art. 3 Abs. 1 lit. a sowie Art. 4 ff. Covid-19-Kulturverordnung für denselben Zeitraum aus. 9)
 1
 
-Im Namen des Regierungsrates
-Die Präsidentin: Elisabeth Ackermann
-Die Staatsschreiberin: Barbara Schüpbach-Guggenbühl
+§ 7 10)
 
-Diese Verordnung ist zu publizieren; sie tritt rückwirkend am 26. September 2020 in Kraft und hat
-dieselbe Geltungsdauer wie die COVID-19-Kulturverordnung des Bundesrates.
+Erweiterung des Begriffs Kulturbereich
+
+Der Begriff des Kulturbereichs nach Art. 2 lit. a Covid-19-Kulturverordnung wird wie folgt erwei tert:
+a)
+Darstellende Künste und Musik: Erfasst ist auch das Verlegen von bespielten Tonträgern
+und Musikalien (Musiklabels);
+b)
+Visuelle Kunst: Erfasst sind auch Vermittlungsprojekte und -veranstaltungen von Kunstgalerien;
+c)
+Literatur: Erfasst sind auch Buchprojekte von Verlagen, wenn diese Buchprojekte den
+Kulturbereich betreffen, sowie Vermittlungsprojekte und -veranstaltungen von Buchhandlungen und Bibliotheken.
+1
+
+5)
+6)
+7)
+8)
+9)
+10)
+
+Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
+des Bundesrates. KB 15.05.2021)
+Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
+des Bundesrates. KB 15.05.2021)
+Fassung vom 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
+des Bundesrates. KB 15.05.2021)
+Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
+des Bundesrates. KB 15.05.2021)
+Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
+des Bundesrates. KB 15.05.2021)
+Eingefügt am 27. April 2021, in Kraft seit 28. April 2021 (Diese Bestimmung hat dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung
+des Bundesrates. KB 15.05.2021)
 
 2
+
+COVID-19 Unterstützung Kultur: Verordnung
+
+835.203
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie tritt rückwirkend am 26. September 2020 in Kraft und hat
+dieselbe Geltungsdauer wie die Covid-19-Kulturverordnung des Bundesrates.
+
+3
