@@ -4,8 +4,8 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Convention du 9 avril 1965 visant à faciliter le trafic maritime international (avec annexe)"
 lang: "fr"
-version: "2018-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20180821/fr/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20180821-fr-xml-1.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20210428/fr/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20210428-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Convention<br>visant à faciliter le trafic maritime international
 
 Signée à Londres le 9 avril 1965<br>Approuvée par l’Assemblée fédérale le 12 mars 1968[^1]<br>Entrée en vigueur le 5 mars 1967<br>Entrée en vigueur pour la Suisse le 22 juin 1968
 
-(Etat le 21 août 2018)
+(Etat le 28 avril 2021)
 
 Les Gouvernements contractants,
 
@@ -274,7 +274,7 @@ Les documents visés sont:
 
 2.3.4 *Norme.* Les pouvoirs publics acceptent, en lieu et place de la déclaration de la cargaison, un exemplaire du manifeste du navire à la condition qu’il contienne au moins les renseignements visés à la pratique recommandée 2.3.1 et à la norme 2.3.2 et qu’il soit signé ou authentifié et daté comme prévu à la norme 2.3.3.
 
-2.3.4.1 *Pratique recomman**dée.* A titre de variante de la norme 2.3.4, les pouvoirs publics peuvent accepter un exemplaire du document de transport signé ou authentifié comme prévu à la norme 2.3.3 ou une copie certifiée conforme, si la variété et le nombre des marchandises énumérées le permettent et si les renseignements visés dans la pratique recommandée 2.3.1 et la norme 2.3.2 qui ne figurent pas sur lesdites copies sont fournis par ailleurs et dûment certifiés.
+2.3.4.1 *Pratique recommandée.* A titre de variante de la norme 2.3.4, les pouvoirs publics peuvent accepter un exemplaire du document de transport signé ou authentifié comme prévu à la norme 2.3.3 ou une copie certifiée conforme, si la variété et le nombre des marchandises énumérées le permettent et si les renseignements visés dans la pratique recommandée 2.3.1 et la norme 2.3.2 qui ne figurent pas sur lesdites copies sont fournis par ailleurs et dûment certifiés.
 
 2.3.5 *Pratique recommandée.* Les pouvoirs publics devraient admettre que les colis non portés au manifeste, en possession du capitaine, ne figurent pas sur la déclaration de la cargaison, à condition que les renseignements s’y rapportant leur soient fournis séparément.
 
@@ -284,7 +284,7 @@ Les documents visés sont:
 
 2.5 *Norme.* La déclaration des effets et marchandises de l’équipage est le document de base sur lequel figurent les renseignements exigés par les pouvoirs publics touchant les effets et marchandises de l’équipage. Elle n’est pas exigée à la sortie.
 
-2.5.1 *Norme**.* Les pouvoirs publics acceptent la déclaration des effets et marchandises de l’équipage, soit datée et signée par le capitaine du navire ou par un autre officier de bord dûment autorisé par le capitaine, soit authentifiée d’une manière jugée acceptable par le pouvoir public concerné. Les pouvoirs publics peuvent également exiger que chaque membre de l’équipage appose sa signature ou, s’il ne le peut, une marque distinctive en face de la déclaration relative à ses effets et marchandises.
+2.5.1 *Norme.* Les pouvoirs publics acceptent la déclaration des effets et marchandises de l’équipage, soit datée et signée par le capitaine du navire ou par un autre officier de bord dûment autorisé par le capitaine, soit authentifiée d’une manière jugée acceptable par le pouvoir public concerné. Les pouvoirs publics peuvent également exiger que chaque membre de l’équipage appose sa signature ou, s’il ne le peut, une marque distinctive en face de la déclaration relative à ses effets et marchandises.
 
 2.5.2 *Pratique recommandée.* Les pouvoirs publics ne devraient normalement exiger de renseignements pour les effets et marchandises de l’équipage que s’ils sont possibles de droits ou soumis à des prohibitions ou à des restrictions.
 
@@ -304,7 +304,7 @@ Les documents visés sont:
 
 2.6.2 *Norme.* Les pouvoirs publics acceptent la liste de l’équipage, soit datée et signée par le capitaine ou un autre officier de bord dûment autorisé par le capitaine, soit authentifiée d’une manière jugée acceptable par le pouvoir public concerné.
 
-2.6.3 *Norme**.*Les pouvoirs publics n’exigent normalement pas que la liste de l’équipage soit présentée à chaque escale lorsque le navire assure une ligne régulière et refait escale dans le même port au moins une fois dans la quinzaine et que la composition de l’équipage n’a pas été modifiée. Dans ce cas, une déclaration attestant qu’il n’y a pas eu de modification est présentée d’une manière jugée acceptable par les pouvoirs publics concernés.
+2.6.3 *Norme.*Les pouvoirs publics n’exigent normalement pas que la liste de l’équipage soit présentée à chaque escale lorsque le navire assure une ligne régulière et refait escale dans le même port au moins une fois dans la quinzaine et que la composition de l’équipage n’a pas été modifiée. Dans ce cas, une déclaration attestant qu’il n’y a pas eu de modification est présentée d’une manière jugée acceptable par les pouvoirs publics concernés.
 
 2.6.4 *Pratique recommandée.* Dans les circonstances prévues dans la norme 2.6.3 mais lorsque la composition de l’équipage a subi de légères modifications, les pouvoirs publics ne devraient pas normalement exiger qu’une nouvelle liste complète de l’équipage soit présentée, mais devraient accepter une liste sur laquelle les modifications intervenues seraient indiquées.
 
@@ -688,7 +688,7 @@ Note:
 
 Lors de la création d’une Commission nationale de simplification des formalités du transport maritime ou d’un organisme de coordination national analogue, les Gouvernements contractants sont invités à tenir compte des directives énoncées dans la circulaire FAL.5/Circ. 2.
 
-Champ d’application le 21 août 2018
+Champ d’application le 21 avril 2021
 
 | Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -722,6 +722,7 @@ Champ d’application le 21 août 2018
 | Congo (Brazzaville) | 7 août | 2002 A | 6 octobre | 2002 |
 | Corée (Nord) | 24 avril | 1992 A | 23 juin | 1992 |
 | Corée (Sud) | 6 mars | 2001 | 5 mai | 2001 |
+| Costa Rica* | 12 février | 2019 A | 13 avril | 2019 |
 | Côte d'Ivoire | 16 février | 1967 | 5 mars | 1967 |
 | Croatie | 27 juillet | 1992 S | 8 octobre | 1991 |
 | Cuba<sup>*</sup> | 27 novembre | 1984 A | 26 janvier | 1985 |
@@ -770,6 +771,7 @@ Champ d’application le 21 août 2018
 | Lituanie | 25 janvier | 2000 A | 25 mars | 2000 |
 | Luxembourg | 14 février | 1991 A | 15 avril | 1991 |
 | Madagascar | 8 juillet | 1970 | 6 septembre | 1970 |
+| Malaisie | 10 avril | 2019 | 9 avril | 2019 |
 | Mali | 12 octobre | 2004 A | 11 décembre | 2004 |
 | Malte<sup>*</sup> | 24 septembre | 2002 A | 23 novembre | 2002 |
 | Maurice | 18 juin | 1990 A | 17 août | 1990 |
@@ -780,6 +782,7 @@ Champ d’application le 21 août 2018
 | Nigéria | 24 janvier | 1967 A | 5 mars | 1967 |
 | Norvège | 8 septembre | 1966 | 5 mars | 1967 |
 | Nouvelle-Zélande | 27 juillet | 1973 A | 25 septembre | 1973 |
+| Ouganda | 3 avril | 2019 A | 2 juin | 2019 |
 | Palaos | 29 septembre | 2011 A | 28 novembre | 2011 |
 | Panama | 1<sup>er</sup> septembre | 2008 A | 13 octobre | 2008 |
 | Pays-Bas<sup>*</sup> | 21 septembre | 1967 | 20 novembre | 1967 |
@@ -797,6 +800,7 @@ Champ d’application le 21 août 2018
 | Russie<sup>*</sup> | 25 octobre | 1966 | 5 mars | 1967 |
 | Sainte-Lucie | 20 mai | 2004 A | 19 juillet | 2004 |
 | Saint-Kitts-et-Nevis | 4 octobre | 2004 A | 6 décembre | 2004 |
+| Saint-Vincent-et-les Grenadines | 2 juillet | 2020 A | 30 septembre | 2020 |
 | Samoa | 18 mai | 2004 A | 17 juillet | 2004 |
 | Sénégal | 17 octobre | 1980 | 16 décembre | 1980 |
 | Serbie | 27 avril | 1992 S | 27 avril | 1992 |
@@ -823,8 +827,8 @@ Champ d’application le 21 août 2018
 | Vietnam | 23 janvier | 2006 A | 24 mars | 2006 |
 | Yémen | 6 mars | 1979 A | 5 mai | 1979 |
 | Zambie | 14 décembre | 1965 A | 5 mars | 1967 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org/OurWork/Facilitation ou à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Du 5 mars 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI) (www.imo.org) ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org/OurWork/Facilitation ou à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>a</sup> Du 5 mars 1967 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 [^1]: RO 1968 730 Ch. 1 let. a de l’AF du 12 mars 1968 (RO 1968 729).
 [^2]: Nouvelle teneur adaptée le 19 nov. 1973, approuvée par l’Ass. féd. le 24 sept. 1975 et en vigueur pour la Suisse depuis le 2 juin 1984 (RO 1984 423; FF 1975 I 937).
