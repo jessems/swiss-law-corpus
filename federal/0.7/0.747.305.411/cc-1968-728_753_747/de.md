@@ -4,8 +4,8 @@ sr: "0.747.305.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/728_753_747"
 title: "Internationales Freibord-Übereinkommen vom 5. April 1966 (mit Anlagen)"
 lang: "de"
-version: "2018-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20180228/de/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20180228-de-xml.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/728_753_747/20210428/de/xml/fedlex-data-admin-ch-eli-cc-1968-728_753_747-20210428-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Freibord-Übereinkommen <br>von 1966
 
 Abgeschlossen in London am 5. April 1966 <br>Von der Bundesversammlung genehmigt am 12. März 1968[^1] <br>Schweizerische Annahme‑Urkunde hinterlegt am 23. April 1968 <br>In Kraft getreten für die Schweiz am 23. Juli 1968[^2]
 
-(Stand am 28. Februar 2018)
+(Stand am 28. April 2021)
 
 Die Vertragsregierungen
 
@@ -334,9 +334,9 @@ Dieses Übereinkommen kann auf Vorschlag einer Vertragsregierung durch eines der
 
 ###### Art. 32 Hoheitsgebiete
 
-- (1)a) Die Vereinten Nationen, soweit sie Verwaltungsmacht eines Hoheitsgebiets sind, oder jede für die internationalen Beziehungen eines Hoheitsgebiets verantwortliche Vertragsregierung treten mit diesem Hoheitsgebiet so bald wie möglich in Konsultationen ein mit dem Ziel, dieses Übereinkommen auf das betreffende Hoheitsgebiet zu erstrecken; sie können jederzeit durch eine an die Organisation gerichtete schriftliche Notifikation erklären, dass das Übereinkommen auf das betreffende Hoheitsgebiet erstreckt wird.
+- (1) a) Die Vereinten Nationen, soweit sie Verwaltungsmacht eines Hoheitsgebiets sind, oder jede für die internationalen Beziehungen eines Hoheitsgebiets verantwortliche Vertragsregierung treten mit diesem Hoheitsgebiet so bald wie möglich in Konsultationen ein mit dem Ziel, dieses Übereinkommen auf das betreffende Hoheitsgebiet zu erstrecken; sie können jederzeit durch eine an die Organisation gerichtete schriftliche Notifikation erklären, dass das Übereinkommen auf das betreffende Hoheitsgebiet erstreckt wird.
 - b) Dieses Übereinkommen wird auf das in der Notifikation bezeichnete Hoheitsgebiet vom Tag des Eingangs dieser Notifikation oder von einem anderen darin angegebenen Tag an erstreckt.
-- (2)a) Die Vereinten Nationen oder eine Vertragsregierung, die eine Erklärung nach Absatz 1, Buchstabe a abgegeben haben, können jederzeit nach Ablauf von fünf Jahren nach dem Zeitpunkt, zu dem dieses Übereinkommen auf ein Hoheitsgebiet erstreckt wurde, durch eine an die Organisation gerichtete schriftliche Notifikation erklären, dass das Übereinkommen auf das in der Notifikation bezeichnete Hoheitsgebiet nicht mehr erstreckt wird.
+- (2) a) Die Vereinten Nationen oder eine Vertragsregierung, die eine Erklärung nach Absatz 1, Buchstabe a abgegeben haben, können jederzeit nach Ablauf von fünf Jahren nach dem Zeitpunkt, zu dem dieses Übereinkommen auf ein Hoheitsgebiet erstreckt wurde, durch eine an die Organisation gerichtete schriftliche Notifikation erklären, dass das Übereinkommen auf das in der Notifikation bezeichnete Hoheitsgebiet nicht mehr erstreckt wird.
 - b) Dieses Übereinkommen wird nach Ablauf eines Jahres, nachdem die Notifikation der Organisation zugegangen ist, oder nach einem längeren, in der Notifikation angegebenen Zeitabschnitt nicht mehr auf das in der Notifikation bezeichnete Hoheitsgebiet erstreckt.
 
 <sup>(3)</sup> Die Organisation setzt alle Vertragsregierungen von der Erstreckung dieses Übereinkommens auf ein Hoheitsgebiet gemäss Absatz 1 sowie von der Beendigung einer solchen Erstreckung gemäss Absatz 2 in Kenntnis; hierbei gibt sie jeweils den Zeitpunkt an, zu dem die Erstreckung beginnt oder endet.
@@ -359,7 +359,7 @@ Geschehen zu London am 5. April 1966.
 
 Anlagen I–III
 
-Geltungsbereich am 27. September 2012
+Geltungsbereich am 28. April 2021
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -463,6 +463,7 @@ Geltungsbereich am 27. September 2012
 | Mosambik | 30. Oktober | 1991 B | 30. Januar | 1992 |
 | Myanmar | 11. November | 1987 B | 11. Februar | 1988 |
 | Namibia | 22. Februar | 2002 B | 22. Mai | 2002 |
+| Nauru | 7. Juni | 2018 B | 7. September | 2018 |
 | Neuseeland | 5. Februar | 1970 | 5. Mai | 1970 |
 | Nicaragua | 2. Februar | 1994 B | 2. Mai | 1994 |
 | Niederlande | 21. Juli | 1967 | 21. Juli | 1968 |
@@ -488,6 +489,7 @@ Geltungsbereich am 27. September 2012
 | Salomoninseln | 30. Juni | 2004 B | 30. September | 2004 |
 | Sambia | 2. September | 1970 B | 2. Dezember | 1970 |
 | Samoa | 23. Oktober | 1979 B | 23. Januar | 1980 |
+| San Marino | 19. April | 2021 B | 19. Juli | 2021 |
 | São Tomé und Príncipe | 29. Oktober | 1998 B | 29. Januar | 1999 |
 | Saudi-Arabien | 5. September | 1975 B | 5. Dezember | 1975 |
 | Schweden | 28. Juli | 1967 B | 21. Juli | 1968 |
@@ -520,6 +522,7 @@ Geltungsbereich am 27. September 2012
 | Türkei | 5. August | 1968 B | 5. November | 1968 |
 | Turkmenistan | 4. Februar | 2009 B | 4. Mai | 2009 |
 | Tuvalu | 22. August | 1985 B | 22. November | 1985 |
+| Uganda | 10. Oktober | 2019 B | 10. Januar | 2020 |
 | Ukraine | 25. Oktober | 1993 B | 25. Januar | 1994 |
 | Ungarn | 25. September | 1973 B | 25. Dezember | 1973 |
 | Uruguay | 18. April | 1977 B | 18. Juli | 1977 |
