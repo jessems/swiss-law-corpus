@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Costituzione del 19 ottobre 1953 dell'Organizzazione internazionale per le migrazioni"
 lang: "it"
-version: "2020-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20201028/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20201028-it-xml-1.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20210428/it/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20210428-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RU **1989**2488; FF **1988** I 1237
 
 Traduzione
 
-Costituzione<br>dell’Organizzazione internazionale<br>per le migrazioni**<sup>[^1]</sup>**
+Costituzione<br>dell’Organizzazione internazionale<br>per le migrazioni<sup>[^1]</sup>
 
 Accettata il 19 ottobre 1953[^2] ed emendata il 20 maggio 1987
 
@@ -23,7 +23,7 @@ Emendamenti approvati dall’Assemblea federale il 29 settembre 1988[^3]
 
 accettati dalla Svizzera il 2 dicembre 1988 ed entrati in vigore il 14 novembre 1989
 
-(Stato 28 ottobre 2020)
+(Stato 28 aprile 2021)
 
 *Preambolo*
 
@@ -277,7 +277,7 @@ I Governi membri del comitato intergovernativo per le migrazioni europee i quali
 
 I testi francese, inglese e spagnolo della presente Costituzione sono considerati come ugualmente autentici.
 
-Campo d’applicazione il 5 giugno 2018
+Campo d’applicazione il 28 aprile 2021
 
 | Stati partecipanti | Accettazione Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -332,6 +332,7 @@ Campo d’applicazione il 5 giugno 2018
 | El Salvador | 25 novembre | 1968 | 25 novembre | 1968 |
 | Eritrea | 24 novembre | 2015 | 24 novembre | 2015 |
 | Estonia | 30 novembre | 2004 | 30 novembre | 2004 |
+| Eswatini | 29 novembre | 2010 | 29 novembre | 2010 |
 | Etiopia | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | Figi | 26 novembre | 2013 | 26 novembre | 2013 |
 | Filippine | 29 novembre | 1988 | 29 novembre | 1988 |
@@ -347,6 +348,7 @@ Campo d’applicazione il 5 giugno 2018
 | Gibuti | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | Giordania | 30 novembre | 1999 | 30 novembre | 1999 |
 | Grecia | 8 luglio | 1954 | 30 novembre | 1954 |
+| Grenada | 28 giugno | 2018 | 28 giugno | 2018 |
 | Guatemala | 25 novembre | 1986 | 25 novembre | 1986 |
 | Guinea | 7 giugno | 2000 | 7 giugno | 2000 |
 | Guinea-Bissau | 23 novembre | 1998 | 23 novembre | 1998 |
@@ -363,13 +365,14 @@ Campo d’applicazione il 5 giugno 2018
 | Kenya | 24 maggio | 1985 | 24 maggio | 1985 |
 | Kirghizistan | 28 novembre | 2000 | 28 novembre | 2000 |
 | Kiribati | 24 novembre | 2015 | 24 novembre | 2015 |
+| Laos | 29 giugno | 2018 | 29 giugno | 2018 |
 | Lesotho | 29 novembre | 2010 | 29 novembre | 2010 |
 | Lettonia | 30 novembre | 1999 | 30 novembre | 1999 |
 | Liberia | 28 novembre | 1995 | 28 novembre | 1995 |
 | Libia | 4 giugno | 2004 | 4 giugno | 2004 |
 | Lituania | 23 novembre | 1998 | 23 novembre | 1998 |
 | Lussemburgo | 18 luglio | 1956 | 18 luglio | 1956 |
-| Macedonia | 19 giugno | 2014 | 19 giugno | 2014 |
+| Macedonia del Nord | 19 giugno | 2014 | 19 giugno | 2014 |
 | Madagascar | 27 novembre | 2001 | 27 novembre | 2001 |
 | Malawi | 14 giugno | 2013 A | 14 giugno | 2013 |
 | Maldive | 5 dicembre | 2011 | 5 dicembre | 2011 |
@@ -396,6 +399,7 @@ Campo d’applicazione il 5 giugno 2018
 | Nuova Zelanda | 13 giugno | 2003 | 13 giugno | 2003 |
 | Paesi Bassi | 12 aprile | 1954 | 30 novembre | 1954 |
 | Pakistan | 24 novembre | 1992 | 24 novembre | 1992 |
+| Palau | 29 giugno | 2018 | 29 giugno | 2018 |
 | Panama | 13 novembre | 1958 | 13 novembre | 1958 |
 | Papua Nuova Guinea | 30 novembre | 2012 | 30 novembre | 2012 |
 | Paraguay | 29 aprile | 1954 | 30 novembre | 1954 |
@@ -427,7 +431,6 @@ Campo d’applicazione il 5 giugno 2018
 | Suriname | 14 giugno | 2013 | 14 giugno | 2013 |
 | Svezia | 27 novembre | 1990 | 1° luglio | 1991 |
 | Svizzera | 7 aprile | 1954 | 30 novembre | 1954 |
-| Swaziland | 29 novembre | 2010 | 29 novembre | 2010 |
 | Tagikistan | 29 novembre | 1994 | 29 novembre | 1994 |
 | Tanzania | 23 novembre | 1998 | 23 novembre | 1998 |
 | Thailandia | 28 maggio | 1986 | 28 maggio | 1986 |
@@ -442,6 +445,7 @@ Campo d’applicazione il 5 giugno 2018
 | Uganda | 27 maggio | 1992 | 27 maggio | 1992 |
 | Ungheria | 26 novembre | 1991 | 26 novembre | 1991 |
 | Uruguay | 3 maggio | 1965 | 3 maggio | 1965 |
+| Uzbekistan | 27 novembre | 2018 | 1° gennaio | 2019 |
 | Vanuatu | 5 dicembre | 2011 | 5 dicembre | 2011 |
 | Venezuela | 4 dicembre | 1973 | 4 dicembre | 1973 |
 | Vietnam | 27 novembre | 2007 | 27 novembre | 2007 |

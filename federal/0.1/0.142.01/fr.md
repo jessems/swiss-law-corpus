@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Constitution du 19 octobre 1953 de l'Organisation internationale pour les migrations"
 lang: "fr"
-version: "2020-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20201028/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20201028-fr-xml-1.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20210428/fr/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20210428-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Amendements approuvés par l’Assemblée fédérale le 29 septembre 1988[^3]
 
 Acceptés par la Suisse le 2 décembre 1988 et entrés en vigueur le 14 novembre 1989
 
-(Etat le 28 octobre 2020)
+(Etat le 28 avril 2021)
 
 *Préambule*
 
@@ -275,7 +275,7 @@ Les gouvernements membres du Comité intergouvernemental pour les migrations eur
 
 Les textes français, anglais et espagnol de la présente Constitution sont considérés comme également authentiques.
 
-Champ d’application le 5 juin 2018
+Champ d’application le 28 avril 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -330,6 +330,7 @@ Champ d’application le 5 juin 2018
 | Érythrée | 24 novembre | 2015 | 24 novembre | 2015 |
 | Espagne | 8 juin | 2006 | 8 juin | 2006 |
 | Estonie | 30 novembre | 2004 | 30 novembre | 2004 |
+| Eswatini | 29 novembre | 2010 | 29 novembre | 2010 |
 | États-Unis | 21 septembre | 1954 | 30 novembre | 1954 |
 | Éthiopie | 5 décembre | 2011 | 5 décembre | 2011 |
 | Fidji | 26 novembre | 2013 | 26 novembre | 2013 |
@@ -340,6 +341,7 @@ Champ d’application le 5 juin 2018
 | Géorgie | 7 juin | 2001 | 7 juin | 2001 |
 | Ghana | 29 novembre | 2005 | 29 novembre | 2005 |
 | Grèce | 8 juillet | 1954 | 30 novembre | 1954 |
+| Grenade | 28 juin | 2018 | 28 juin | 2018 |
 | Guatemala | 25 novembre | 1986 | 25 novembre | 1986 |
 | Guinée | 7 juin | 2000 | 7 juin | 2000 |
 | Guinée-Bissau | 23 novembre | 1998 | 23 novembre | 1998 |
@@ -363,13 +365,14 @@ Champ d’application le 5 juin 2018
 | Kenya | 24 mai | 1985 | 24 mai | 1985 |
 | Kirghizistan | 28 novembre | 2000 | 28 novembre | 2000 |
 | Kiribati | 24 novembre | 2015 | 24 novembre | 2015 |
+| Laos | 29 juin | 2018 | 29 juin | 2018 |
 | Lesotho | 29 novembre | 2010 | 29 novembre | 2010 |
 | Lettonie | 30 novembre | 1999 | 30 novembre | 1999 |
 | Libye | 4 juin | 2004 | 4 juin | 2004 |
 | Libéria | 28 novembre | 1995 | 28 novembre | 1995 |
 | Lituanie | 23 novembre | 1998 | 23 novembre | 1998 |
 | Luxembourg | 18 juillet | 1956 | 18 juillet | 1956 |
-| Macédoine | 19 juin | 2014 | 19 juin | 2014 |
+| Macédoine du Nord | 19 juin | 2014 | 19 juin | 2014 |
 | Madagascar | 27 novembre | 2001 | 27 novembre | 2001 |
 | Malawi | 14 juin | 2013 A | 14 juin | 2013 |
 | Maldives | 5 décembre | 2011 | 5 décembre | 2011 |
@@ -394,7 +397,9 @@ Champ d’application le 5 juin 2018
 | Norvège | 26 novembre | 1954 | 30 novembre | 1954 |
 | Nouvelle-Zélande | 13 juin | 2003 | 13 juin | 2003 |
 | Ouganda | 27 mai | 1992 | 27 mai | 1992 |
+| Ouzbékistan | 27 novembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Pakistan | 24 novembre | 1992 | 24 novembre | 1992 |
+| Palaos | 29 juin | 2018 | 29 juin | 2018 |
 | Panama | 13 novembre | 1958 | 13 novembre | 1958 |
 | Papouasie-Nouvelle-Guinée | 30 novembre | 2012 | 30 novembre | 2012 |
 | Paraguay | 29 avril | 1954 | 30 novembre | 1954 |
@@ -426,7 +431,6 @@ Champ d’application le 5 juin 2018
 | Suède | 27 novembre | 1990 | 1<sup>er</sup> juillet | 1991 |
 | Suisse | 7 avril | 1954 | 30 novembre | 1954 |
 | Suriname | 14 juin | 2013 | 14 juin | 2013 |
-| Swaziland | 29 novembre | 2010 | 29 novembre | 2010 |
 | Tadjikistan | 29 novembre | 1994 | 29 novembre | 1994 |
 | Tanzanie | 23 novembre | 1998 | 23 novembre | 1998 |
 | Tchad | 5 décembre | 2011 | 5 décembre | 2011 |

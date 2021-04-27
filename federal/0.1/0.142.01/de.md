@@ -4,8 +4,8 @@ sr: "0.142.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/166_171_171"
 title: "Satzung vom 19. Oktober 1953 der Internationalen Organisation für Migrationen"
 lang: "de"
-version: "2020-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20201028/de/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20201028-de-xml-1.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/166_171_171/20210428/de/xml/fedlex-data-admin-ch-eli-cc-1972-166_171_171-20210428-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1989** 2488; BBl **1988** I 1489
 
 Übersetzung
 
-Satzung <br>der Internationalen Organisation für Migrationen**<sup>[^1]</sup>**
+Satzung <br>der Internationalen Organisation für Migrationen<sup>[^1]</sup>
 
 Angenommen am 19. Oktober 1953[^2] und geändert am 20. Mai 1987 <br>Änderungen genehmigt von der Bundesversammlung am 29. September 1988[^3], <br>angenommen von der Schweiz am 2. Dezember 1988 und <br>in Kraft getreten am 14. November 1989
 
-(Stand am 28. Oktober 2020)
+(Stand am 28. April 2021)
 
 *Präambel*
 
@@ -271,7 +271,7 @@ Die Mitgliedsregierungen des Zwischenstaatlichen Komitees für Europäische Ausw
 
 Der französische, englische und spanische Wortlaut dieser Satzung ist gleichermassen verbindlich.
 
-Geltungsbereich am 5. Juni 2018
+Geltungsbereich am 28. April 2021
 
 | Vertragsstaaten | Annahme Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -321,6 +321,7 @@ Geltungsbereich am 5. Juni 2018
 | Gambia | 7. Juni | 2001 | 7. Juni | 2001 |
 | Georgien | 7. Juni | 2001 | 7. Juni | 2001 |
 | Ghana | 29. November | 2005 | 29. November | 2005 |
+| Grenada | 28. Juni | 2018 | 28. Juni | 2018 |
 | Griechenland | 8. Juli | 1954 | 30. November | 1954 |
 | Guatemala | 25. November | 1986 | 25. November | 1986 |
 | Guinea | 7. Juni | 2000 | 7. Juni | 2000 |
@@ -353,6 +354,7 @@ Geltungsbereich am 5. Juni 2018
 | Korea (Süd-) | 29. November | 1988 | 29. November | 1988 |
 | Kroatien | 23. November | 1993 | 23. November | 1993 |
 | Kuba | 28. November | 2017 | 28. November | 2017 |
+| Laos | 29. Juni | 2018 | 29. Juni | 2018 |
 | Lesotho | 29. November | 2010 | 29. November | 2010 |
 | Lettland | 30. November | 1999 | 30. November | 1999 |
 | Liberia | 28. November | 1995 | 28. November | 1995 |
@@ -387,6 +389,7 @@ Geltungsbereich am 5. Juni 2018
 | Norwegen | 26. November | 1954 | 30. November | 1954 |
 | Österreich | 25. Juni | 1954 | 30. November | 1954 |
 | Pakistan | 24. November | 1992 | 24. November | 1992 |
+| Palau | 29. Juni | 2018 | 29. Juni | 2018 |
 | Panama | 13. November | 1958 | 13. November | 1958 |
 | Papua-Neuguinea | 30. November | 2012 | 30. November | 2012 |
 | Paraguay | 29. April | 1954 | 30. November | 1954 |
@@ -435,6 +438,7 @@ Geltungsbereich am 5. Juni 2018
 | Ukraine | 27. November | 2001 | 27. November | 2001 |
 | Ungarn | 26. November | 1991 | 26. November | 1991 |
 | Uruguay | 3. Mai | 1965 | 3. Mai | 1965 |
+| Usbekistan | 27. November | 2018 | 1. Januar | 2019 |
 | Vanuatu | 5. Dezember | 2011 | 5. Dezember | 2011 |
 | Venezuela | 4. Dezember | 1973 | 4. Dezember | 1973 |
 | Vereinigtes Königreich | 7. Juni | 2001 | 7. Juni | 2001 |
