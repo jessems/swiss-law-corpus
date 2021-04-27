@@ -4,8 +4,8 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Übereinkommen vom 9. April 1965 zur Erleichterung des internationalen Seeverkehrs (mit Anlage)"
 lang: "de"
-version: "2018-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20180821/de/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20180821-de-xml-1.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20210428/de/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20210428-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1968**706; BBl **1967**II 1197
 
 Abgeschlossen in London am 9. April 1965 <br>Von der Bundesversammlung genehmigt am 12. März 1968[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. April 1968 <br>In Kraft getreten für die Schweiz am 22. Juni 1968
 
-(Stand am 21. August 2018)
+(Stand am 28. April 2021)
 
 Die Vertragsregierungen –
 
@@ -673,7 +673,7 @@ Anmerkung:
 
 Die Vertragsregierung werden aufgefordert, bei der Einsetzung eines nationalen Ausschusses zur Erleichterung des Seeverkehrs oder eines ähnlichen nationalen Koordinierungsgremiums die in FAL.5/Circ.2 enthaltenen Richtlinien zu berücksichtigen.
 
-Geltungsbereich am 21. August 2018
+Geltungsbereich am 28. April 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -697,6 +697,7 @@ Geltungsbereich am 21. August 2018
 | China | 16. Januar | 1995 B | 17. März | 1995 |
 | Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
 | Macau | 24. Juni | 2005 | 24. Juni | 2005 |
+| Costa Rica* | 12. Februar | 2019 B | 13. April | 2019 |
 | Côte d’Ivoire | 16. Februar | 1967 | 5. März | 1967 |
 | Dänemark | 9. Januar | 1968 | 9. März | 1968 |
 | Deutschland* | 26. Juli | 1967 | 24. September | 1967 |
@@ -744,6 +745,7 @@ Geltungsbereich am 21. August 2018
 | Litauen | 25. Januar | 2000 B | 25. März | 2000 |
 | Luxemburg | 14. Februar | 1991 B | 15. April | 1991 |
 | Madagaskar | 8. Juli | 1970 | 6. September | 1970 |
+| Malaysia | 10. April | 2019 | 9. April | 2019 |
 | Mali | 12. Oktober | 2004 B | 11. Dezember | 2004 |
 | Malta* | 24. September | 2002 B | 23. November | 2002 |
 | Marshallinseln | 29. November | 1994 B | 28. Januar | 1995 |
@@ -784,6 +786,7 @@ Geltungsbereich am 21. August 2018
 | Sri Lanka | 6. März | 1998 B | 5. Mai | 1998 |
 | St. Kitts und Nevis | 4. Oktober | 2004 B | 6. Dezember | 2004 |
 | St. Lucia | 20. Mai | 2004 B | 19. Juli | 2004 |
+| St. Vincent und die Grenadinen | 2. Juli | 2020 B | 30. September | 2020 |
 | Suriname | 29. November | 1975 N | 25. November | 1975 |
 | Syrien* | 6. Februar | 1975 B | 7. April | 1975 |
 | Tansania | 23. Juli | 2008 B | 21. September | 2008 |
@@ -793,6 +796,7 @@ Geltungsbereich am 21. August 2018
 | Tschechische Republik* | 19. Oktober | 1993 N | 1. Januar | 1993 |
 | Tunesien | 27. Januar | 1969 B | 28. März | 1969 |
 | Türkei | 13. Mai | 2016 B | 12. Juli | 2016 |
+| Uganda | 3. April | 2019 B | 2. Juni | 2019 |
 | Ukraine | 25. Oktober | 1993 | 24. Dezember | 1993 |
 | Ungarn* | 15. Dezember | 1976 | 13. Februar | 1977 |
 | Uruguay* | 2. Dezember | 1992 B | 31. Januar | 1993 |
@@ -810,7 +814,7 @@ Geltungsbereich am 21. August 2018
 | Zypern | 9. März | 2004 B | 8. Mai | 2004 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
 | ** Einwendungen. |  |  |  |  |
-| Die Vorbehalte, Erklärungen und die Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/OurWork/facilitation eingesehen oder bei der <br>Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte, Erklärungen und die Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup>Vom 5. März 1967 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem <br>1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
 [^1]: Ziff. 1 Bst. a des BB vom 12. März 1968 (AS 1968 705).

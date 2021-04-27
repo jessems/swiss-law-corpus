@@ -4,8 +4,8 @@ sr: "0.747.305.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/706_730_726"
 title: "Convenzione del 9 aprile 1965 intesa ad agevolare il traffico marittimo internazionale (con All.)"
 lang: "it"
-version: "2018-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20180821/it/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20180821-it-xml-1.xml"
+version: "2021-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/706_730_726/20210428/it/xml/fedlex-data-admin-ch-eli-cc-1968-706_730_726-20210428-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 23 aprile 1968
 
 Entrata in vigore il 5 marzo 1967 e, per la Svizzera, il 22 giugno 1968
 
-(Stato 21 agosto 2018)
+(Stato 28 aprile 2021)
 
 I Governi contraenti,
 
@@ -182,6 +182,7 @@ Per l’applicazione delle disposizioni del presente allegato alle espressioni c
 
 *«Nave in crociera».*Nave effettuante un viaggio internazionale e che alloggia a bordo dei passeggeri partecipanti ad un programma collettivo e facente degli scali turistici temporanei, conformemente ad un determinato piano, in uno o più porti. Durante il viaggio la nave non deve per principio:
 
+- [tab]
 - a. né imbarcare o sbarcare altri passeggeri;
 - b. né caricare o scaricare delle merci.
 
@@ -693,7 +694,7 @@ Nota:
 
 Al momento dell’istituzione di una Commissione nazionale di semplificazione delle formalità di trasporto marittimo o di un organismo di coordinamento nazionale analogo, i Governi contraenti sono pregati di tenere conto delle direttive contenute nella circolare FAL. 5/Circ. 2.
 
-Campo d’applicazione il 21 agosto 2018
+Campo d’applicazione il 28 aprile 2021
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -727,6 +728,8 @@ Campo d’applicazione il 21 agosto 2018
 | Congo (Brazzaville) | 7 agosto | 2002 A | 6 ottobre | 2002 |
 | Corea (Nord) | 24 aprile | 1992 A | 23 giugno | 1992 |
 | Corea (Sud) | 6 marzo | 2001 | 5 maggio | 2001 |
+| Costa Rica* | 12 febbraio | 2019 A | 13 aprile | 2019 |
+| 2019 A |  |  |  |  |
 | Côte d’Ivoire | 16 febbraio | 1967 | 5 marzo | 1967 |
 | Croazia | 27 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba<sup>*</sup> | 27 novembre | 1984 A | 26 gennaio | 1985 |
@@ -769,6 +772,8 @@ Campo d’applicazione il 21 agosto 2018
 | Lituania | 25 gennaio | 2000 A | 25 marzo | 2000 |
 | Lussemburgo | 14 febbraio | 1991 A | 15 aprile | 1991 |
 | Madagascar | 8 luglio | 1970 | 6 settembre | 1970 |
+| Malaysia | 10 aprile | 2019 | 9 aprile | 2019 |
+| 9 aprile |  |  |  |  |
 | Mali | 12 ottobre | 2004 A | 11 dicembre | 2004 |
 | Malta<sup>*</sup> | 24 settembre | 2002 A | 23 novembre | 2002 |
 | Maurizio | 18 giugno | 1990 A | 17 agosto | 1990 |
@@ -794,6 +799,9 @@ Campo d’applicazione il 21 agosto 2018
 | Russia<sup>*</sup> | 25 ottobre | 1966 | 5 marzo | 1967 |
 | Saint Kitts e Nevis | 4 ottobre | 2004 A | 6 dicembre | 2004 |
 | Saint Lucia | 20 maggio | 2004 A | 19 luglio | 2004 |
+| Saint Vincent e Grenadine | 2 luglio | 2020 A | 30 settembre | 2020 |
+| 2 luglio |  |  |  |  |
+| 30 settembre |  |  |  |  |
 | Samoa | 18 maggio | 2004 A | 17 luglio | 2004 |
 | Seicelle | 13 dicembre | 1989 A | 11 febbraio | 1990 |
 | Senegal | 17 ottobre | 1980 | 16 dicembre | 1980 |
@@ -821,6 +829,7 @@ Campo d’applicazione il 21 agosto 2018
 | Tunisia | 27 gennaio | 1969 A | 28 marzo | 1969 |
 | Turchia | 13 maggio | 2016 A | 12 luglio | 2016 |
 | Ucraina | 25 ottobre | 1993 | 24 dicembre | 1993 |
+| Uganda | 3 aprile | 2019 A | 2 giugno | 2019 |
 | Ungheria<sup>*</sup> | 15 dicembre | 1976 | 13 febbraio | 1977 |
 | Uruguay<sup>*</sup> | 2 dicembre | 1992 A | 31 gennaio | 1993 |
 | Vanuatu | 13 gennaio | 1989 A | 14 marzo | 1989 |
@@ -828,8 +837,8 @@ Campo d’applicazione il 21 agosto 2018
 | Vietnam | 23 gennaio | 2006 A | 24 marzo | 2006 |
 | Yemen | 6 marzo | 1979 A | 5 maggio | 1979 |
 | Zambia | 14 dicembre | 1965 A | 5 marzo | 1967 |
-| * Riserve e dichiarazioni.Obiezioni.<br>Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi inglesi si possono ottener sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/OurWork/Facilitation od presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Dal 5 mar. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (OMI) (www.imo.org) oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] <sup>a</sup> Dal 5 mar. 1967 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (OMI) (www.imo.org) oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: Cpv. 1 lett. a del DF del 12 mar. 1968 (RU 1968 725).
 [^2]: Nuovo testo del 19 nov. 1973, approvato dall’AF il 24 set. 1975, in vigore dal 2 lug. 1984 (RU 1984 423; FF 1975 I 929).
