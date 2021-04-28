@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200525/de"
+version: "2021-04-29"
+source: "https://www.lexfind.ch/tolv/206554/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ diesen Schulen tätiges Personal müssen bei Präsenzunterricht eine Gesichtsmas
 2 Für Aktivitäten in den Bereichen Sport und Kultur in Klassen der Sekundarstufe I gelten die Vorgaben für den nichtprofessionellen Bereich
 der Art. 6e und 6f der Covid-19-Verordnung besondere Lage3 mit Ausnahme der Beschränkung der Gruppengrösse.
 
-Stand: 23. Februar 2021
+Stand: 29. April 2021
 
 1
 
@@ -63,9 +63,8 @@ Aufgehoben8
 
 §4
 
-Für das Publikum geschlossene Einrichtungen
-und Betriebe
-Erotik- und Sexbetriebe sind für das Publikum geschlossen.
+Aufgehoben10
+
 § 4a
 
 Covid-19-Impfungen durch Apothekerinnen und Apotheker8
@@ -119,8 +118,11 @@ Fassung gemäss Regierungsratsbeschluss vom 23. Februar 2021, A 2021, 394; in Kr
 seit 1. März 2021
 9
 SR 818.101.1
+10
+Fassung gemäss Regierungsratsbeschluss vom 27. April 2021, A 2021, 825; in Kraft
+seit 29. April 2021
 2
 
-Stand: 23. Februar 2021
+Stand: 29. April 2021
 
 3
