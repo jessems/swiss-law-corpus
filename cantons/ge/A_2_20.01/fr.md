@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201053/fr"
+version: "2021-04-30"
+source: "https://www.lexfind.ch/tolv/206355/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Texte en vigueur
-Dernières modifications au 27 mars 2021
+Dernières modifications au 30 avril 2021
 
 Règlement sur les commissions
 officielles
@@ -64,8 +64,8 @@ j) la commission de formation professionnelle nature et environnement;
 k) la commission de formation professionnelle santé et social;
 l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc.
-Art. 4(49) Département de la sécurité, de l’emploi et de la santé
-Dépendent du département de la sécurité, de l’emploi et de la santé :
+Art. 4(49) Département de la sécurité, de la population et de la santé(58)
+Dépendent du département de la sécurité, de la population et de la santé :(58)
 a) le conseil consultatif de sécurité;
 b) la commission consultative de sécurité municipale;
 c) la commission d'évaluation de la dangerosité;
@@ -90,34 +90,22 @@ q) la commission de surveillance des agents d'affaires;
 r) la commission de taxation des agents d'affaires;
 s) la commission de taxation des agents intermédiaires;
 t) la commission de surveillance des agents en fonds de commerce;
-u) le conseil de surveillance du marché de l'emploi;
-v) la commission tripartite pour l'économie;
-w) la commission de réinsertion professionnelle;
-x) la commission des mesures d'accompagnement;
-y) la commission pour la surveillance des marchés publics;
-z) l’inspection paritaire des entreprises;
-aa) la commission consultative tripartite instituée par le règlement d’exécution de la loi sur la restauration, le
-débit de boissons, l’hébergement et le divertissement;
-bb) la commission d'examens instituée par le règlement d’exécution de la loi sur la restauration, le débit de
-boissons, l’hébergement et le divertissement;
-cc) la commission d’examens instituée par le règlement d'exécution de la loi sur les taxis et les voitures de
-transport avec chauffeur;
-dd) la commission consultative en matière de planification hospitalière;
-ee) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;(56)
-ff) la commission de coordination du réseau de soins;(57)
-gg) la commission consultative en matière d'addictions;
-hh) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
-prestations à pratiquer à la charge de l'assurance-maladie obligatoire;
-ii) la commission consultative chargée d’évaluer les formations des psychologues;
-jj) la commission de surveillance des professions de la santé et des droits des patients;
-kk) la commission chargée de statuer sur les demandes de levée du secret professionnel;
-ll) la commission de surveillance en matière d’assistance au suicide;
-mm) la commission cantonale d’éthique de la recherche;
-nn) la commission de contrôle du fonds des épizooties;
-oo) la commission consultative en matière de gestion des chiens;
-pp) la commission cantonale pour la protection des animaux;
-qq) la commission cantonale pour les expériences sur les animaux;
-rr) la commission cantonale d’évaluation des équipements médico-techniques lourds.(51)
+u) la commission consultative en matière de planification hospitalière; (58)
+v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée; (58)
+w) la commission de coordination du réseau de soins;(58)
+x) la commission consultative en matière d'addictions;(58)
+y) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
+prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(58)
+z) la commission consultative chargée d’évaluer les formations des psychologues; (58)
+aa) la commission de surveillance des professions de la santé et des droits des patients; (58)
+bb) la commission chargée de statuer sur les demandes de levée du secret professionnel; (58)
+cc) la commission de surveillance en matière d’assistance au suicide;(58)
+dd) la commission cantonale d’éthique de la recherche;(58)
+ee) la commission de contrôle du fonds des épizooties;(58)
+ff) la commission consultative en matière de gestion des chiens;(58)
+gg) la commission cantonale pour la protection des animaux;(58)
+hh) la commission cantonale pour les expériences sur les animaux;(58)
+ii) la commission cantonale d’évaluation des équipements médico-techniques lourds.(58)
 Art. 5(44) Département du territoire
 Dépendent du département du territoire :
 a) le conseil du développement durable;
@@ -133,9 +121,6 @@ h) la commission consultative tripartite chargée d'établir des recommandations
 admissible dans les plans financiers des opérations de logement soumis à la LGZD, à la LGL ou à la LUP;
 i) la commission consultative sur les questions énergétiques;
 j) la commission du standard énergétique;
-silgeneve, 2
-
-rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 k) la commission d’attribution des deux fonds pour le développement des énergies renouvelables et les
 économies d’énergie;
 l) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
@@ -148,6 +133,9 @@ r) la commission de suivi des projets d'assainissement du bruit des routes;
 s) la commission consultative pour la gestion du Rhône et de l’Arve;
 t) la commission des ports;
 u) la commission de la pêche;
+silgeneve, 2
+
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 v) la commission foncière agricole;
 w) la commission d'affermage agricole;
 x) la commission d'attribution du fonds de promotion agricole;
@@ -163,10 +151,22 @@ Dépendent du département des infrastructures :
 a) le conseil des déplacements;
 b) le conseil du transport privé professionnel de marchandises;
 c) la commission consultative instituée par le règlement sur la passation des marchés publics.
-Art. 7(49) Département du développement économique
-Dépendent du département du développement économique :
+Art. 7(49) Département de l’économie et de l’emploi(58)
+Dépendent du département de l’économie et de l’emploi :(58)
 a) le conseil stratégique de la promotion économique;
-b) la commission consultative du tourisme.
+b) la commission consultative du tourisme;
+c) le conseil de surveillance du marché de l'emploi;(58)
+d) la commission tripartite pour l'économie;(58)
+e) la commission de réinsertion professionnelle;(58)
+f) la commission des mesures d'accompagnement;(58)
+g) la commission pour la surveillance des marchés publics;(58)
+h) l’inspection paritaire des entreprises;(58)
+i) la commission consultative tripartite instituée par le règlement d’exécution de la loi sur la restauration, le
+débit de boissons, l’hébergement et le divertissement;(58)
+j) la commission d'examens instituée par le règlement d’exécution de la loi sur la restauration, le débit de
+boissons, l’hébergement et le divertissement;(58)
+k) la commission d’examens instituée par le règlement d'exécution de la loi sur les taxis et les voitures de
+transport avec chauffeur.(58)
 Art. 8(44) Département de la cohésion sociale
 Dépendent du département de la cohésion sociale :
 a) la commission cantonale de la famille;
@@ -320,7 +320,7 @@ b) pour les membres, à raison de 65 francs par heure.
 par heure :
 a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
 b) chambre des architectes et des ingénieurs;(36)
-c) commission de surveillance des professions de la santé et des droits des patients.(36)
+c) commission de surveillance des professions de la santé et des droits des patients. (36)
 4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
 5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
@@ -340,7 +340,7 @@ sur la base d'un mandat.(21)
 9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité
 sont rémunérés à raison de 200 francs par heure.(25)
 10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de
-65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent.(37)
+65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent. (37)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
 12 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
@@ -556,6 +556,10 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 55. n.t. : 8/k
 56. n.t. : 4/ee
 57. n.t. : 4/ff
+58. n. : 7/c, 7/d, 7/e, 7/f, 7/g, 7/h, 7/i, 7/j, 7/k;
+n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
+a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
+4/cc (d. : 4/dd-rr >> 4/u-ii)
 
 20.03.2013
 26.06.2013
@@ -640,6 +644,7 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 03.03.2021
 10.03.2021
 10.03.2021
+30.04.2021
 
 11.05.2019
 28.08.2019
@@ -650,5 +655,6 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 10.03.2021
 17.03.2021
 27.03.2021
+30.04.2021
 
 silgeneve, 8
