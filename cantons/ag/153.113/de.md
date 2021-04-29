@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2020-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2941/show_as_json"
+version: "2021-04-30"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/3027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.04.2020)
+Vom 10.04.2013 (Stand 30.04.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -123,12 +123,12 @@ beschliesst:
 
 - a) Verwaltungs- und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^15],
 - b) Beschwerden gegen die von den Gemeinden festgelegten Gebühren gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975[^16],
-- c) Beschwerden gegen Verfügungen der Grundbuchämter,
-- d) Beschwerden gegen Verfügungen des Strassenverkehrsamts,
+- c) \* Beschwerden gegen Entscheide der Grundbuchämter,
+- d) \* Beschwerden gegen Entscheide des Strassenverkehrsamts,
 - e) \* …
 - f) Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden gemäss § 71 Abs. 2 GPR,
-- g) Beschwerden gegen Verfügungen und erstinstanzliche Entscheide des Amts für Justizvollzug sowie der Jugendanwaltschaft als Vollzugsbehörde gemäss § 102 Abs. 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 9. Juli 2003[^17],
-- h) Beschwerden gegen Verfügungen des Amts für Wirtschaft und Arbeit (AWA) im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallversicherungsgesetzgebung ergangen sind.
+- g) \* Beschwerden gegen erstinstanzliche Entscheide des Amts für Justizvollzug gemäss § 3 Abs. 1 und 2 der Verordnung über den Vollzug von Strafen und Massnahmen (Strafvollzugsverordnung, SMV) vom 23. September 2020[^17],
+- h) \* Beschwerden gegen Entscheide des Amts für Wirtschaft und Arbeit (AWA) im Bereich Industrie- und Gewerbeaufsicht, die nicht gestützt auf die Unfallversicherungsgesetzgebung ergangen sind.
 
 ###### § 11 Zuständigkeit des Departements Bildung, Kultur und Sport
 
@@ -136,19 +136,19 @@ beschliesst:
 
 - a) \* Beschwerden gegen Entscheide der Schulleitungen der Mittelschulen sowie der Aargauischen Maturitätsschule für Erwachsene und der Promotionskonferenzen der Mittelschulen,
 - b) \* …
-- c) \* Beschwerden gegen Verfügungen und Entscheide der Leistungserbringenden gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai 2017[^18].
+- c) \* Beschwerden gegen Entscheide der Leistungserbringenden gemäss § 17 Abs. 2 der Verordnung über die Schuldienste (V Schuldienste) vom 3. Mai 2017[^18].
 
 ###### § 12 Zuständigkeit des Departements Gesundheit und Soziales
 
 <sup>1</sup> Das Departement Gesundheit und Soziales ist zuständig für
 
-- a) Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung,
-- b) Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
+- a) \* Beschwerden gegen Entscheide der Gemeindebehörden, der Amtsärztinnen und -ärzte und Amtstierärztinnen und -ärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung,
+- b) \* Beschwerden gegen Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung,
 - c) \* …
-- d) Beschwerden gegen Verfügungen des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^19],
+- d) \* Beschwerden gegen Entscheide des Kantonalen Sozialdienstes gemäss § 39 Abs. 1 lit. a–f der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^19],
 - e) Beschwerden gegen Entscheide des kantonalen Veterinärdienstes im Vollzugsbereich der Tierschutzgesetzgebung,
 - f) \* Beschwerden gegen Entscheide der Gemeinden in nicht vermögensrechtlichen Streitigkeiten im Bereich der Bevölkerungs- und Zivilschutzgesetzgebung,
-- g) \* Beschwerden gegen Verfügungen und Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete,
+- g) \* Beschwerden gegen Entscheide der Kantonschemikerin beziehungsweise des Kantonschemikers und der Kantonstierärztin beziehungsweise des Kantonstierarztes im Vollzugsbereich der Gesetzgebung betreffend Lebensmittel und Gebrauchsgegenstände und damit zusammenhängender Rechtsgebiete,
 - h) \* Beschwerden gegen Entscheide letztinstanzlicher kommunaler Behörden, der Wirteprüfungskommission und des Amts für Verbraucherschutz (AVS) im Vollzugsbereich der kantonalen Gesetzgebung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken.
 
 ###### § 13 Zuständigkeit des Departements Bau, Verkehr und Umwelt
@@ -161,7 +161,7 @@ beschliesst:
   -  über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^20],
   -  über Verkehrsbeschränkungen und -anordnungen,
 - b) den Entscheid über Einwendungen und bereinigte Strassenbauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 1 Mio. sowie den Entscheid über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1 Mio.; der Regierungsrat bleibt zuständig, sofern in Fällen der gleichzeitigen Erteilung des Enteignungsrechts die betroffenen Grundeigentümerinnen und Grundeigentümer Einwendungen gegen die Enteignung vorgebracht haben,
-- c) Beschwerden gegen Verfügungen der Kreisforstämter im Vollzugsbereich der Waldgesetzgebung über
+- c) \* Beschwerden gegen Entscheide der Kreisforstämter im Vollzugsbereich der Waldgesetzgebung über
   -  Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer Bewilligung,
   -  Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
 
@@ -192,9 +192,9 @@ beschliesst:
 
 <sup>2</sup> § 15 Abs. 1 gilt sinngemäss.
 
-###### § 16a \* Verfahrensbeteiligung
+###### § 16a \* Mehrwertabgabeverfahren gemäss Baugesetz \*
 
-<sup>1</sup> Das Departement Bau, Verkehr und Umwelt vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetzgebung.
+<sup>1</sup> Das Departement Bau, Verkehr und Umwelt, oder nach Rücksprache mit diesem das Departement Finanzen und Ressourcen, vertritt den Regierungsrat in Verfahren betreffend die Mehrwertabgabe gemäss Baugesetz. Beide Departemente sind namentlich ermächtigt, in diesen Verfahren Rechtsmittel zu ergreifen, sie zurückzuziehen und Vergleiche abzuschliessen. \*
 
 # 4. Übergangs- und Schlussbestimmungen
 
@@ -249,7 +249,19 @@ Grünenfelder
 | 26.06.2019 | 01.04.2020 | § 1 Abs. 1, lit. f) | aufgehoben | 2020/1-03 |
 | 15.01.2020 | 01.03.2020 | § 5 Abs. 1, lit. j) | geändert | 2020/1-10 |
 | 15.01.2020 | 01.03.2020 | § 5 Abs. 1, lit. k) | eingefügt | 2020/1-10 |
+| 23.09.2020 | 01.01.2021 | § 10 Abs. 1, lit. c) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 10 Abs. 1, lit. d) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 10 Abs. 1, lit. g) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 10 Abs. 1, lit. h) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 11 Abs. 1, lit. c) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 12 Abs. 1, lit. a) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 12 Abs. 1, lit. b) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 12 Abs. 1, lit. d) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 12 Abs. 1, lit. g) | geändert | 2020/15-13 |
+| 23.09.2020 | 01.01.2021 | § 13 Abs. 1, lit. c) | geändert | 2020/15-13 |
 | 11.11.2020 | 01.01.2019 | § 2 Abs. 1, lit. d<sup>bis</sup>) | eingefügt | 2020/15-24 |
+| 17.03.2021 | 30.04.2021 | § 16a | Titel geändert | 2021/04-06 |
+| 17.03.2021 | 30.04.2021 | § 16a Abs. 1 | geändert | 2021/04-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -266,7 +278,11 @@ Grünenfelder
 | § 5 Abs. 1, lit. h) | 29.08.2018 | 01.11.2018 | geändert | 2018/6-06 |
 | § 5 Abs. 1, lit. j) | 15.01.2020 | 01.03.2020 | geändert | 2020/1-10 |
 | § 5 Abs. 1, lit. k) | 15.01.2020 | 01.03.2020 | eingefügt | 2020/1-10 |
+| § 10 Abs. 1, lit. c) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
+| § 10 Abs. 1, lit. d) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 10 Abs. 1, lit. e) | 17.01.2018 | 01.03.2018 | aufgehoben | 2018/1-11 |
+| § 10 Abs. 1, lit. g) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
+| § 10 Abs. 1, lit. h) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 11 Abs. 1 | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 11 Abs. 1, lit. a) | 15.05.2019 | 01.02.2020 | geändert | 2019/3-16 |
@@ -274,13 +290,21 @@ Grünenfelder
 | § 11 Abs. 1, lit. b) | 03.05.2017 | 01.01.2018 | geändert | 2017/8-03 |
 | § 11 Abs. 1, lit. b) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
 | § 11 Abs. 1, lit. c) | 03.05.2017 | 01.01.2018 | eingefügt | 2017/8-03 |
+| § 11 Abs. 1, lit. c) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
+| § 12 Abs. 1, lit. a) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
+| § 12 Abs. 1, lit. b) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 12 Abs. 1, lit. c) | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
 | § 12 Abs. 1, lit. c) | 27.09.2017 | 01.01.2018 | aufgehoben | 2017/9-15 |
+| § 12 Abs. 1, lit. d) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 12 Abs. 1, lit. f) | 17.05.2017 | 01.07.2017 | geändert | 2017/5-29 |
 | § 12 Abs. 1, lit. g) | 17.05.2017 | 01.07.2017 | eingefügt | 2017/5-29 |
 | § 12 Abs. 1, lit. g) | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 12 Abs. 1, lit. g) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 12 Abs. 1, lit. h) | 17.01.2018 | 01.03.2018 | eingefügt | 2018/1-11 |
+| § 13 Abs. 1, lit. c) | 23.09.2020 | 01.01.2021 | geändert | 2020/15-13 |
 | § 16a | 15.03.2017 | 01.05.2017 | eingefügt | 2017/4-09 |
+| § 16a | 17.03.2021 | 30.04.2021 | Titel geändert | 2021/04-06 |
+| § 16a Abs. 1 | 17.03.2021 | 30.04.2021 | geändert | 2021/04-06 |
 
 [^1]: SAR 153.100
 [^2]: SAR 271.200
@@ -298,7 +322,7 @@ Grünenfelder
 [^14]: SAR 131.100
 [^15]: SAR 171.100
 [^16]: SAR 661.710
-[^17]: SAR 253.111
+[^17]: SAR 253.112
 [^18]: SAR 405.112
 [^19]: SAR 851.211
 [^20]: SAR 991.100
