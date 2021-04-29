@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2020-10-23"
-source: "https://www.lexfind.ch/tolv/191617/de"
+version: "2021-04-30"
+source: "https://www.lexfind.ch/tolv/206317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2339"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 490.11
 
 Energieverordnung (EnV BL)
-Vom 20. Dezember 2016 (Stand 23. Oktober 2020)
+Vom 20. Dezember 2016 (Stand 30. April 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -549,7 +549,7 @@ Heizung und Kühlung im Freien
 Heizungen im Freien zur Erwärmung von Weichen öffentlicher Verkehrsmittel
 benötigen keine Bewilligung.
 2
-Elektrisch betriebene Heizstrahler sind für Betriebe der Gastro- und EventBranche befristet bis zum 30. April 2021 ohne Bewilligung zugelassen. *
+Elektrisch betriebene Heizstrahler sind für Betriebe der Gastro- und EventBranche befristet bis zum 30. Juni 2021 ohne Bewilligung zugelassen. *
 § 33
 Heizbare Freiluftbäder
 1
@@ -696,6 +696,16 @@ eingefügt
 
 GS 2020.078
 
+20.04.2021
+
+30.04.2021
+
+§ 32 Abs. 2
+
+geändert
+
+GS 2021.042
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
@@ -734,6 +744,16 @@ GS 2016.085
 eingefügt
 
 GS 2020.078
+
+§ 32 Abs. 2
+
+20.04.2021
+
+30.04.2021
+
+geändert
+
+GS 2021.042
 
 * Änderungstabellen am Schluss des Erlasses
 
