@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "171.100"
 title: "Legge sul Gran Consiglio e sui rapporti con il Consiglio di Stato"
 lang: "it"
-version: "2021-04-02"
-source: "https://www.lexfind.ch/tolv/200933/it"
+version: "2021-04-30"
+source: "https://www.lexfind.ch/tolv/206340/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20102"
 format: "pdf"
 ---
@@ -195,30 +195,30 @@ dell’Ufficio presidenziale.
 vigilanza dell’Ufficio presidenziale.
 Capitolo secondo
 Commissioni parlamentari
-Commissioni generali9
-Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-9 Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+Commissioni generali
+
 7
 8
 
+Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 3
 
 171.100
-Art. 2110 Nella seduta costitutiva e per l’intero quadriennio il Gran Consiglio compone le seguenti
+Art. 219 Nella seduta costitutiva e per l’intero quadriennio il Gran Consiglio compone le seguenti
 Commissioni generali di 17 membri:
 a) Commissione Costituzione e leggi;
 b) Commissione giustizia e diritti;
 c) Commissione gestione e finanze.
-Commissione Costituzione e leggi11
-Art. 2212 La Commissione Costituzione e leggi:
+Commissione Costituzione e leggi
+Art. 2210 La Commissione Costituzione e leggi:
 a) esamina e preavvisa i disegni di modifica costituzionale;
 b) esamina e preavvisa, sia nel loro contenuto sia nella loro forma, verificandone in particolare la
 costituzionalità e vigilando sul loro coordinamento, i disegni di legge non assegnati ad altre
 Commissioni;
 c) provvede alla redazione di disegni di legge, su incarico del Gran Consiglio.
-Commissione giustizia e diritti13
-Art. 2314 La Commissione giustizia e diritti esamina e preavvisa:
+Commissione giustizia e diritti
+Art. 2311 La Commissione giustizia e diritti esamina e preavvisa:
 a) le questioni inerenti all’alta vigilanza sulle autorità giudiziarie, curando altresì le relazioni con il
 Consiglio della magistratura;
 b) l’elezione dei magistrati, secondo quanto disposto dalla legge sull’organizzazione giudiziaria,
@@ -230,8 +230,8 @@ d) le petizioni indirizzate al Gran Consiglio relative a oggetti non assegnati a
 e) le domande di naturalizzazione;
 f) le domande di grazia;
 g) i ricorsi interposti al Gran Consiglio non assegnati ad altre Commissioni.
-Commissione gestione e finanze15
-Art. 2416 1La Commissione gestione e finanze esamina e preavvisa:
+Commissione gestione e finanze
+Art. 2412 1La Commissione gestione e finanze esamina e preavvisa:
 a) il rapporto sugli indirizzi di sviluppo socio-economico, di politica finanziaria e di organizzazione
 del territorio;
 b) le linee direttive e il piano finanziario quadriennali;
@@ -249,36 +249,36 @@ finanziario di oggetti loro assegnati.
 un oggetto assegnato ad altra Commissione. Il preavviso dev’essere allegato al rapporto
 commissionale.
 Commissioni tematiche
-Art. 24a17 1Per l’esame di oggetti afferenti a determinati ambiti o materie, il Gran Consiglio può
+Art. 24a13 1Per l’esame di oggetti afferenti a determinati ambiti o materie, il Gran Consiglio può
 istituire, tramite regolamento, Commissioni tematiche.
 2Il regolamento contiene l’elenco delle Commissioni tematiche e ne definisce il numero di membri e
 le competenze.
+Commissioni speciali
+
 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+11 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 12 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-13 Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-14 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-15 Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-16 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-17 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+13 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+9
+
 10
-11
 
 4
 
 171.100
-Commissioni speciali
 1Il Gran Consiglio può designare, per l’esame di specifici oggetti, Commissioni speciali,
 Art. 25
-stabilendone composizione e mandato.18
+stabilendone composizione e mandato.14
 2Una Commissione speciale può essere incaricata di esaminare più oggetti connessi.
 3Evaso l’oggetto per l’esame del quale la Commissione speciale è stata costituita, la stessa è
 automaticamente sciolta.
+
 Commissioni di controllo
 1Il Gran Consiglio designa le Commissioni di controllo previste dalla presente e da altre
 Art. 26
 leggi, stabilendone la composizione e definendone i compiti per quanto non già disposto da norme
-specifiche.19
+specifiche.15
 2Le Commissioni di controllo sono tenute al riserbo sui loro lavori e si esprimono unicamente tramite
 i loro rapporti.
 Commissione di sorveglianza delle condizioni di detenzione
@@ -296,14 +296,14 @@ del Dipartimento competente su eventuali irregolarità constatate.
 Sottocommissioni
 1Le Commissioni possono formare delle sottocommissioni al loro interno.
 Art. 28
-2Due o più Commissioni possono accordarsi per la costituzione di sottocommissioni miste.20
+2Due o più Commissioni possono accordarsi per la costituzione di sottocommissioni miste.16
 Rappresentanza nelle Commissioni
 1I seggi nelle Commissioni sono ripartiti proporzionalmente tra i gruppi nel medesimo
 Art. 29
 modo in cui sono ripartiti i seggi in Gran Consiglio tra le diverse liste, ritenuto che ogni gruppo
 parlamentare ha diritto ad almeno 1 rappresentante in ogni Commissione.
 2Il Gran Consiglio può decidere di assegnare in una o più Commissioni tematiche o speciali un
-seggio supplementare a deputati non appartenenti a un gruppo parlamentare.21
+seggio supplementare a deputati non appartenenti a un gruppo parlamentare.17
 3Ogni gruppo designa i commissari ai quali ha diritto, anche tra i deputati non appartenenti al gruppo,
 e procede a eventuali sostituzioni durante il quadriennio.
 4Le sostituzioni sono operative con la comunicazione all’Ufficio presidenziale, che ne informa il Gran
@@ -314,36 +314,36 @@ di una sostituzione. Contro la decisione dell’Ufficio presidenziale del Gran C
 al plenum del Gran Consiglio nel termine di 15 giorni sia alla Commissione che al membro per il
 quale è proposta la sospensione. La decisione sulla sospensione deve essere presa dalla
 maggioranza assoluta dei membri dell’Ufficio presidenziale, rispettivamente del Gran Consiglio.
-6...22
+6...18
 Seduta costitutiva
 1Ogni Commissione è convocata per la seduta costitutiva dal Segretario generale del
 Art. 30
 Gran Consiglio entro 1 mese dalla sua designazione.
 2La seduta costitutiva è aperta dal più anziano dei commissari presenti.
 Ufficio presidenziale delle Commissioni
-
+1La Commissione nomina ogni anno un Presidente e due vicepresidenti e fissa il
+Art. 31
+programma dei propri lavori.
 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-20 Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-21 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-22 Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-18
-19
+16 Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+17 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+18 Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+14
+15
 
 5
 
 171.100
-1La Commissione nomina ogni anno un Presidente e due vicepresidenti e fissa il
-Art. 31
-programma dei propri lavori.
 2Nelle Commissioni generali l’avvicendamento delle presidenze avviene, di regola, come per la
-presidenza del Gran Consiglio.23
+
+presidenza del Gran Consiglio.19
 3Ogni Commissione è convocata e diretta dal suo Presidente, che fissa l’ordine del giorno.
 4In caso d’impedimento del Presidente e dei vicepresidenti, la seduta è diretta dal deputato più
-anziano presente.
 
+anziano presente.
 Compiti delle Commissioni
-Art. 3224 1Le Commissioni preparano la discussione su tutti gli oggetti di loro competenza,
+Art. 3220 1Le Commissioni preparano la discussione su tutti gli oggetti di loro competenza,
 presentando i relativi rapporti. L’esame commissionale considera ogni oggetto nel suo complesso,
 valutandone anche gli aspetti tecnici, giuridici e finanziari. Sono fatte salve le competenze della
 Commissione della gestione e delle finanze di cui all’art. 24 cpv. 3 e 4.
@@ -356,12 +356,12 @@ Art. 33
 cantonale.
 2Le Commissioni possono far capo a mandati esterni.
 Sedute delle Commissioni
-Art. 3425 1Le Commissioni possono discutere e decidere solo se è presente la maggioranza
+Art. 3421 1Le Commissioni possono discutere e decidere solo se è presente la maggioranza
 assoluta dei loro membri.
 2Le sedute delle Commissioni non sono pubbliche.
 3I Presidenti delle Commissioni e delle Sottocommissioni decidono la forma in cui si svolgono le
 riunioni. Le Commissioni e le Sottocommissioni possono riunirsi in presenza presso la Residenza
-governativa a Bellinzona, in un altro luogo oppure virtualmente in videoconferenza.26
+governativa a Bellinzona, in un altro luogo oppure virtualmente in videoconferenza.22
 Votazioni
 1Le decisioni sono prese a maggioranza assoluta dei presenti.
 Art. 35
@@ -378,7 +378,7 @@ Presidente.
 4I rapporti devono essere trasmessi al Gran Consiglio almeno 12 giorni prima della deliberazione,
 riservato il caso di urgenza.
 4aUn rapporto commissionale è qualificato di maggioranza o di minoranza in funzione del numero
-di deputati firmatari al momento della sua trasmissione al Gran Consiglio.27
+di deputati firmatari al momento della sua trasmissione al Gran Consiglio.23
 5I commissari dissenzienti su taluni punti delle motivazioni o delle conclusioni commissionali
 possono firmare il rapporto con riserva.
 2. Termini di consegna
@@ -387,19 +387,19 @@ Art. 37
 presentazione del loro rapporto.
 2I Presidenti delle Commissioni devono comunicare al Presidente del Gran Consiglio i motivi di
 eventuali ritardi.
+Norme sussidiarie
 
 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-25 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-26 Cpv. introdotto dalla L 24.9.2020; in vigore dal 4.12.2020 - BU 2020, 351.
-27 Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-23
-24
+21 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+22 Cpv. introdotto dalla L 24.9.2020; in vigore dal 4.12.2020 - BU 2020, 351.
+23 Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+19
+20
 
 6
 
 171.100
-Norme sussidiarie
 Art. 38
 Il funzionamento delle Commissioni è per il resto disciplinato, per analogia, dalle norme
 concernenti il funzionamento del Gran Consiglio.
@@ -466,6 +466,7 @@ a suo carico, di esserne informata, nonché di proporre le proprie osservazioni 
 4La Commissione parlamentare d’inchiesta ha l’obbligo di informare gli interessati del tenore del
 presente articolo, così come di quello degli art. 292 e 307 del Codice penale svizzero.
 Collaborazione del Consiglio di Stato
+
 7
 
 171.100
@@ -661,10 +662,10 @@ Stato.
 
 171.100
 
-Capitolo terzo28
+Capitolo terzo24
 Evasione e attuazione degli atti parlamentari
 Rendiconto
-Art. 61a29 Almeno una volta all’anno è pubblicato in internet, a cura dei Servizi del Gran Consiglio,
+Art. 61a25 Almeno una volta all’anno è pubblicato in internet, a cura dei Servizi del Gran Consiglio,
 un rendiconto aggiornato degli atti parlamentari non ancora evasi o attuati. Il Consiglio di Stato è
 tenuto a fornire le opportune spiegazioni.
 TITOLO VI
@@ -679,7 +680,7 @@ a) il regolamento;
 b) il decreto esecutivo.
 3Il Gran Consiglio può decidere, a maggioranza assoluta dei suoi membri, di esercitare il diritto di
 veto sugli atti del Consiglio di Stato e dei suoi Dipartimenti che comportano aggravi fiscali, su
-richiesta scritta di almeno un terzo dei deputati.30
+richiesta scritta di almeno un terzo dei deputati.26
 Legge
 1La legge è l’atto normativo di durata indeterminata contenente norme di carattere
 Art. 63
@@ -717,9 +718,9 @@ e sull’evoluzione delle trattative. Essa può formulare raccomandazioni all’
 Stato, tramite l’Ufficio presidenziale.
 Capitolo introdotto dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
 Art. introdotto dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
-30 Cpv. introdotto dalla L 12.3.2019; in vigore dal 24.5.2019 - BU 2019, 153.
-28
-29
+26 Cpv. introdotto dalla L 12.3.2019; in vigore dal 24.5.2019 - BU 2019, 153.
+24
+25
 
 11
 
@@ -734,7 +735,7 @@ indeterminata e contenente norme di diritto di carattere generale e astratto.
 2Il regolamento disciplina l’applicazione di una legge; non può tuttavia regolare questioni estranee
 alla stessa.
 Decreto esecutivo
-Art. 6831 Il decreto esecutivo è l’atto di competenza del Consiglio di Stato di durata determinata
+Art. 6827 Il decreto esecutivo è l’atto di competenza del Consiglio di Stato di durata determinata
 contenente norme di diritto o, anche senza limiti di durata, disciplinante questioni particolari.
 Modifica di atti
 Art. 69
@@ -771,7 +772,7 @@ I regolamenti e i decreti esecutivi emanati dal Consiglio di Stato entrano in vi
 pubblicazione sul Bollettino ufficiale delle leggi, a meno che il Consiglio di Stato non stabilisca altra
 data.
 5. Atti soggetti al diritto di veto del Gran Consiglio
-Art. 73a32 Gli atti del Consiglio di Stato e dei suoi Dipartimenti soggetti al diritto di veto del Gran
+Art. 73a28 Gli atti del Consiglio di Stato e dei suoi Dipartimenti soggetti al diritto di veto del Gran
 Consiglio di cui all’art. 62 cpv. 3 sono pubblicati nel Foglio ufficiale e possono essere messi in vigore
 soltanto se su di essi il Gran Consiglio non ha esercitato il diritto di veto entro il termine di 60 giorni
 da detta pubblicazione, sospesi nel periodo di cui all’art. 114 cpv. 1 LGC.
@@ -780,8 +781,8 @@ Art. 74
 Le leggi e i decreti adottati dal Gran Consiglio sono firmati dal Presidente e dal Segretario
 generale.
 TITOLO VII
-31
-32
+27
+28
 
 12
 
@@ -817,7 +818,7 @@ Art. 79
 L’alta sorveglianza in materia finanziaria è organizzata secondo le norme previste dalla
 legislazione sulla gestione finanziaria dello Stato.
 Pianificazione quadriennale e verifica
-Art. 79a33 1Nell’ambito dell’alta vigilanza esercitata dal Gran Consiglio è prevista una pianificazione
+Art. 79a29 1Nell’ambito dell’alta vigilanza esercitata dal Gran Consiglio è prevista una pianificazione
 quadriennale avente quale obiettivo la verifica finanziaria e procedurale di un settore amministrativo
 a rotazione o, in alternativa, di un progetto di rilevanza particolare.
 2La scelta del settore amministrativo o del progetto da esaminare spetta alla Commissione gestione
@@ -847,7 +848,7 @@ Art. 81
 veridica e completa, nonché a indicare qualsiasi documento utile.
 2Alle persone al servizio del Cantone non può derivare alcun pregiudizio da quanto abbiano
 veridicamente dichiarato a una Commissione.
-33
+29
 
 Art. introdotto dalla L 23.1.2017; in vigore dal 17.3.2017 - BU 2017, 40.
 13
@@ -863,7 +864,7 @@ Art. 82
 All’autorità interessata è data la possibilità di esprimersi prima che la Commissione
 riferisca su lacune nella gestione generale o finanziaria.
 Raccomandazioni all’autorità responsabile
-Art. 8334 1Le Commissioni investite di compiti di alta vigilanza possono rivolgere raccomandazioni
+Art. 8330 1Le Commissioni investite di compiti di alta vigilanza possono rivolgere raccomandazioni
 all’autorità responsabile.
 2L’autorità responsabile informa sulla realizzazione di tali raccomandazioni, nel termine fissato dalle
 Commissioni.
@@ -872,7 +873,7 @@ oppongono interessi degni di protezione.
 TITOLO VIII
 Petizioni, diritto di grazia e ricorsi
 Petizioni
-Art. 8435 1Ogni petizione è comunicata al plenum dal Presidente del Gran Consiglio; in seguito
+Art. 8431 1Ogni petizione è comunicata al plenum dal Presidente del Gran Consiglio; in seguito
 essa è trasmessa senza discussione alla Commissione giustizia e diritti.
 2La Commissione riferisce al Gran Consiglio proponendo:
 a) di entrare nel merito della petizione, di esaminarla o di rinviarla all’esame di una Commissione
@@ -908,8 +909,8 @@ Art. 88
 2Il voto si fa per scheda, a scrutinio segreto, a maggioranza assoluta dei presenti. Per il computo
 dei presenti fa stato il numero di schede rientrate.
 
-34
-35
+30
+31
 
 14
 
@@ -994,25 +995,20 @@ Strumenti parlamentari
 Capitolo primo
 Interpellanze e interrogazioni
 Interpellanza
-1L’interpellanza è la domanda formulata per iscritto da uno o più deputati, rivolta al
-Art. 97
-Consiglio di Stato, su un oggetto d’interesse pubblico generale, che deve essere indicato nel testo.
-1bisL’Ufficio presidenziale stabilisce per ogni seduta parlamentare, secondo necessità e tenuto conto
-delle esigenze dell’ordine del giorno e della presenza dei Consiglieri di Stato e degli interpellanti,
-una fascia oraria dedicata alle risposte alle interpellanze. Essa è parte integrante dei lavori
-parlamentari.36
-1terL’elenco delle interpellanze alle quali verrà data risposta è trasmesso dal Consiglio di Stato
-all’Ufficio presidenziale almeno tre giorni prima della seduta.37
-2L’interpellante può sviluppare oralmente la sua domanda per un massimo di 5 minuti.
-3Il Consiglio di Stato risponde pubblicamente per un massimo di 10 minuti, seduta stante o nella
-seduta successiva.
-4Se l’interpellanza è presentata almeno 10 giorni prima della seduta, è tenuto a rispondere nella
-seduta stessa.
-5Con il consenso dell’interpellante, il Consiglio di Stato può presentare una risposta scritta,
-distribuita in aula ai deputati presenti, o trasformare l’interpellanza in interrogazione.
-6L’interpellante si dichiara soddisfatto o non soddisfatto; sono consentite una breve replica
+Art. 9732 1L’interpellanza è la domanda formulata per iscritto, per il tramite dell’apposito formulario,
+da uno o più deputati, rivolta al Consiglio di Stato, su un oggetto d’interesse pubblico generale e che
+richiede una risposta urgente: interesse pubblico e urgenza devono essere motivati nel testo.
+2L’interpellanza non può contenere affermazioni lesive delle istituzioni, deve mantenere toni
+adeguati e riguardare un unico specifico oggetto di interesse pubblico generale.
+3L’Ufficio presidenziale, esaminata l’interpellanza, decide se la stessa richieda una risposta urgente
+e comunica all’interpellante la propria decisione; le interpellanze dichiarate non urgenti vengono
+trasformate d’ufficio in interrogazioni.
+4Se l’interpellanza è presentata almeno 10 giorni prima della seduta e a condizione che ne sia
+riconosciuta l’urgenza, il Consiglio di Stato risponde pubblicamente per un massimo di 10 minuti
+nella seduta stessa.
+5L’interpellante si dichiara soddisfatto o non soddisfatto; sono consentite una breve replica
 dell’interpellante e la breve duplica del rappresentante del Consiglio di Stato.
-7Dopo la risposta a un’interpellanza, vi può essere una discussione generale, se il Gran Consiglio
+6Dopo la risposta a un’interpellanza, vi può essere una discussione generale, se il Gran Consiglio
 lo decide.
 Interrogazione
 1L’interrogazione è la domanda formulata per iscritto, da uno o più deputati, rivolta al
@@ -1031,25 +1027,24 @@ comunicazione trasparente: esso informa in modo proporzionato, oggettivo e compl
 distinguendo chiaramente tra dati e valutazioni, indicando le fonti, senza tralasciare elementi
 essenziali o tacere aspetti negativi. Qualora una disposizione di legge o un interesse pubblico
 superiore gli impediscano di rispondere a determinate domande, il Consiglio di Stato indica
-espressamente l’esistenza di tale impedimento.38
+espressamente l’esistenza di tale impedimento.33
 3Le interpellanze e le interrogazioni i cui firmatari non sono più membri del Gran Consiglio sono
 stralciate, salvo che esse siano riprese da altri deputati.
 4I Servizi del Gran Consiglio informano il Gran Consiglio dell’avvenuto stralcio.
 Capitolo secondo
 Iniziative, mozioni e risoluzioni
 Iniziativa per la revisione totale della Costituzione cantonale
-Cpv. introdotto dalla L 17.9.2018; in vigore dal 9.11.2018 - BU 2018, 403.
-Cpv. introdotto dalla L 17.9.2018; in vigore dal 9.11.2018 - BU 2018, 403.
-38 Cpv. modificato dalla L 23.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
-36
-37
+Art. 100 1La proposta di revisione totale della Costituzione deve essere sottoscritta dalla
+maggioranza dei membri del Gran Consiglio.
+2La proposta viene direttamente sottoposta al voto popolare preliminare.
+
+32 Art. modificato dalla L 22.2.2021; in vigore dal 30.4.2021 - BU 2021, 137; precedente modifica: BU
+2018, 403.
+33 Cpv. modificato dalla L 23.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
 
 16
 
 171.100
-Art. 100 1La proposta di revisione totale della Costituzione deve essere sottoscritta dalla
-maggioranza dei membri del Gran Consiglio.
-2La proposta viene direttamente sottoposta al voto popolare preliminare.
 Iniziativa per la revisione parziale della Costituzione cantonale e iniziativa in materia legislativa
 Art. 101 I membri del Gran Consiglio esercitano il diritto di iniziativa in materia di revisione parziale
 della Costituzione cantonale e legislativa:
@@ -1067,7 +1062,7 @@ termine massimo di 9 mesi dalla presentazione dell’iniziativa.
 dell’iniziativa.
 5Se la Commissione non riferisce al Gran Consiglio con un rapporto in tempo utile per una decisione
 entro il termine indicato al capoverso precedente, l’iniziativa viene direttamente discussa dal
-plenum.39
+plenum.34
 Iniziativa in forma generica
 Art. 103 1L’iniziativa in forma generica deve essere presentata per iscritto.
 2L’iniziativa è inviata a tutti i deputati e assegnata a una Commissione, la quale, sentito il Consiglio
@@ -1085,7 +1080,7 @@ Controprogetto
 Art. 104 Il Consiglio di Stato o la Commissione incaricata possono opporre un controprogetto a
 un’iniziativa parlamentare.
 Mozione
-Art. 10540 1La mozione è la proposta scritta fatta da uno o più deputati al Consiglio di Stato di
+Art. 10535 1La mozione è la proposta scritta fatta da uno o più deputati al Consiglio di Stato di
 prendere un provvedimento di interesse generale.
 2Essa è trasmessa direttamente al Consiglio di Stato.
 3È data facoltà al Consiglio di Stato di accettare integralmente la mozione, indicandone i tempi di
@@ -1099,27 +1094,27 @@ siano trasmessi a una Commissione.
 del messaggio, la mozione è trasmessa automaticamente a una Commissione, a meno che l’Ufficio
 presidenziale del Gran Consiglio conceda una proroga per la presentazione del messaggio, dietro
 richiesta motivata del Consiglio di Stato formulata prima della scadenza del suddetto termine.
+7La Commissione riferisce al Gran Consiglio con un rapporto sulla mozione entro 1 anno. Il rapporto
+firmato viene preventivamente trasmesso al Consiglio di Stato, il quale ha 30 giorni di tempo per
+accettarlo. In caso di accettazione, le conclusioni del rapporto diventano vincolanti, a meno che il
+mozionante chieda che esso venga sottoposto al Gran Consiglio.
 
-39
-40
+34
+35
 
 Cpv. introdotto dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
 Art. modificato dalla L 24.1.2017; in vigore dal 17.3.2017 - BU 2017, 41.
 17
 
 171.100
-7La Commissione riferisce al Gran Consiglio con un rapporto sulla mozione entro 1 anno. Il rapporto
-firmato viene preventivamente trasmesso al Consiglio di Stato, il quale ha 30 giorni di tempo per
-accettarlo. In caso di accettazione, le conclusioni del rapporto diventano vincolanti, a meno che il
-mozionante chieda che esso venga sottoposto al Gran Consiglio.
 8Un eventuale ritiro, da parte del Consiglio di Stato, del suo messaggio sulla mozione non sospende
+
 il prosieguo delle deliberazioni parlamentari, salvo diversa decisione della commissione incaricata,
 rispettivamente del Gran Consiglio.
 9Nella misura in cui il Gran Consiglio approva la mozione, essa diventa vincolante per il Consiglio
 di Stato, salvo le competenze costituzionali. Il Gran Consiglio può stabilire i tempi di attuazione della
 mozione o stabilire delle scadenze per la presentazione di un rendiconto del Consiglio di Stato sulle
 misure adottate.
-
 Esercizio dei diritti di iniziativa e di referendum cantonali
 Art. 106 1I singoli deputati e il Consiglio di Stato possono proporre al Gran Consiglio di esercitare
 i diritti di iniziativa e di referendum che la Costituzione federale attribuisce al Cantone.
@@ -1133,7 +1128,7 @@ Proponenti
 Art. 108 Se un’iniziativa o una mozione sono firmate da più deputati, il primo di essi è considerato
 come unico proponente ai fini procedurali.
 Diritto di essere sentiti
-Art. 10941 Il firmatario di un atto parlamentare deve essere sentito dalla Commissione cui l’oggetto
+Art. 10936 Il firmatario di un atto parlamentare deve essere sentito dalla Commissione cui l’oggetto
 è trasmesso, anche tramite uno o più commissari da essa designati, a meno che rinunci a tale diritto.
 Stralcio
 Art. 110 1Le iniziative e le mozioni i cui firmatari non sono più membri del Gran Consiglio sono
@@ -1158,20 +1153,21 @@ ufficiale.
 Giorni di seduta
 Art. 114 1Le sedute sono tenute in giorni feriali, escluso il periodo dal 15 luglio al 15 agosto.
 2L’Ufficio presidenziale elabora un programma annuale, sentito il Consiglio di Stato.
-41
+Termini di convocazione
+Art. 115 1Gli avvisi di convocazione con l’ordine del giorno e gli atti devono essere trasmessi ai
+deputati almeno 12 giorni prima della seduta.
+36
 
 18
 
 Art. modificato dalla L 29.5.2017; in vigore dal 21.7.2017 - BU 2017, 227.
 
 171.100
-
-Termini di convocazione
-Art. 115 1Gli avvisi di convocazione con l’ordine del giorno e gli atti devono essere trasmessi ai
-deputati almeno 12 giorni prima della seduta.
 2Se tale termine non è osservato, in caso di opposizione da parte di almeno 3 deputati, il Gran
+
 Consiglio può deliberare solo con il voto d’urgenza.
 3Le norme del primo e del secondo capoverso non sono applicabili alla seduta costitutiva.
+
 Ordine del giorno
 Art. 116 1Nell’ordine del giorno devono essere elencati separatamente e secondo priorità tutti gli
 oggetti sui quali le Commissioni sono pronte a riferire per il giorno della seduta e quelli di cui è
@@ -1217,14 +1213,14 @@ Capitolo secondo
 Pubblicità e ordine delle sedute
 Pubblicità delle sedute
 Art. 122 Le sedute del Gran Consiglio sono pubbliche.
-
-19
-
-171.100
 Presenza del pubblico
 Art. 123 1Il pubblico non è ammesso in aula; assiste alle sedute dalle tribune che gli sono
 riservate, in silenzio, astenendosi da manifestazioni di approvazione o di dissenso.
 2Chi contravviene a queste disposizioni può essere allontanato o espulso per ordine del Presidente.
+19
+
+171.100
+
 Mantenimento dell’ordine
 Art. 124 1Il Presidente vigila al mantenimento dell’ordine nell’aula parlamentare, nella sua
 prossimità e nelle tribune del pubblico e della stampa. A tale scopo dispone degli uscieri e, se del
@@ -1254,12 +1250,12 @@ primo la parola.
 2aIn caso di discussione di iniziative popolari, il deputato designato a tal fine dal rappresentante dei
 promotori, rispettivamente dal primo firmatario, prende per primo la parola. La designazione del
 deputato è comunicata per iscritto, dal rappresentante dei promotori o dal primo firmatario, all’Ufficio
-presidenziale.42
+presidenziale.37
 3Il Presidente non può partecipare alle discussioni del Gran Consiglio.
 Diritto di parola e durata degli interventi
 Art. 128 1Salvo disposizione contraria, la durata di un intervento non deve eccedere i 5 minuti.
 1aL’intervento introduttivo riguardante iniziative parlamentari, mozioni e risoluzioni nonché iniziative
-popolari non deve eccedere i 10 minuti.43
+popolari non deve eccedere i 10 minuti.38
 2Nella misura in cui gli è consentito dalla forma stabilita per la deliberazione dell’oggetto, un deputato
 può parlare al massimo 2 volte sulla stessa questione. Questa limitazione non si applica ai
 Consiglieri di Stato, ai relatori e all’autore di una proposta.
@@ -1270,22 +1266,20 @@ di un’interpellanza o di una mozione possono chiedere la parola sull’oggetto
 indipendentemente dalla forma di deliberazione stabilita per lo stesso.
 5È sempre permesso chiedere la parola per richiamare l’osservanza delle norme procedurali, per
 presentare una proposta d’ordine o per fatto personale.
-
-Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-Cpv. modificato dalla L 9.12.2019; in vigore dal 14.2.2020 - BU 2020, 33; precedente modifica: BU
-2018, 195.
-42
-43
-
-20
-
-171.100
 6È considerato fatto personale ogni attacco alla persona del deputato, come pure la circostanza che
 un deputato si veda attribuire durante le deliberazioni giudizi od opinioni manifestamente diversi o
 contrari ai propri.
 7Le dichiarazioni di voto sono limitate a 1 minuto.
-
 Modalità dell’intervento
+Cpv. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+Cpv. modificato dalla L 9.12.2019; in vigore dal 14.2.2020 - BU 2020, 33; precedente modifica: BU
+2018, 195.
+37
+38
+
+20
+
+171.100
 Art. 129 1L’oratore deve attenersi all’argomento in discussione e astenersi da manifeste
 ripetizioni.
 2In caso di inosservanza di questa norma, il Presidente lo richiama all’ordine. Se il deputato non vi
@@ -1303,7 +1297,7 @@ dibattito ridotto;
 –
 procedura scritta.
 2La forma di deliberazione è decisa dall’Ufficio presidenziale, su proposta motivata della
-Commissione interessata ed è indicata nell’ordine del giorno.44
+Commissione interessata ed è indicata nell’ordine del giorno.39
 Dibattito libero
 Art. 131 1Nel dibattito libero ogni intervento, riservato il caso delle interpellanze, è limitato a un
 massimo di:
@@ -1338,24 +1332,29 @@ Art. 135 1Il Gran Consiglio non può deliberare su un oggetto, tranne nei casi e
 stabiliti dalla presente legge, se non sulla base di un rapporto scritto della Commissione designata.
 2Si può prescindere dall’esame commissionale su decisione dell’Ufficio presidenziale o quando sia
 decisa l’urgenza: in tal caso il Gran Consiglio può deliberare immediatamente sull’oggetto.
-
-44
-
-Cpv. modificato dalla L 7.11.2016; in vigore dal 30.12.2016 - BU 2016, 527.
-21
-
-171.100
 Emendamento
 Art. 136 1L’emendamento è la proposta, formulata da un deputato o dal Consiglio di Stato, intesa
 a modificare il progetto in discussione.
 2Gli emendamenti devono essere presentati per iscritto entro le ore 12:00 del venerdì mattina che
-precede il primo giorno della seduta.45
+precede il primo giorno della seduta.40
+39
+40
+
+Cpv. modificato dalla L 7.11.2016; in vigore dal 30.12.2016 - BU 2016, 527.
+Cpv. modificato dalla L 25.1.2021; in vigore dal 2.4.2021 - BU 2021, 103.
+21
+
+171.100
 3Non possono essere presentati emendamenti al testo di un’iniziativa elaborata; è invece consentito
+
 presentare emendamenti al testo di un controprogetto all’iniziativa.
-4Su decisione dell’Ufficio presidenziale ed eventualmente su richiesta della Commissione
+decisione dell’Ufficio presidenziale ed eventualmente su richiesta della Commissione
 competente, gli emendamenti devono essere presentati almeno 7 giorni prima dell’inizio della
 seduta. Gli stessi sono subito trasmessi alla Commissione competente e ai deputati. Il termine non
-vale per emendamenti derivanti da quelli presentati entro il suddetto termine.46
+vale per emendamenti derivanti da quelli presentati entro il suddetto termine.41
+
+4Su
+
 Proposta d’ordine
 Art. 137 1Una proposta d’ordine (eccezione di incompetenza, sospensione o rinvio a una
 Commissione, all’Ufficio presidenziale o al Consiglio di Stato) ha la precedenza nella discussione e
@@ -1399,21 +1398,18 @@ complesso del progetto come elaborato dal Gran Consiglio.
 3Il Gran Consiglio decide sulla proposta di riesame.
 4Chiusa la discussione, si vota sul complesso e l’oggetto è accolto o respinto nel testo uscito dalle
 deliberazioni.
-45
-46
+5Al termine della votazione sul complesso, il Presidente, quando occorre, domanda al Consiglio di
+Stato se intende chiedere una seconda lettura.
+Commissione di redazione
+Art. 141 1Chiusa la discussione sul complesso e prima della votazione finale, salvo che il progetto
+iniziale non sia stato variato, oppure che il Gran Consiglio decida altrimenti, ogni disegno di riforma
+41
 
 22
 
 Cpv. modificato dalla L 25.1.2021; in vigore dal 2.4.2021 - BU 2021, 103.
-Cpv. modificato dalla L 25.1.2021; in vigore dal 2.4.2021 - BU 2021, 103.
 
 171.100
-5Al termine della votazione sul complesso, il Presidente, quando occorre, domanda al Consiglio di
-Stato se intende chiedere una seconda lettura.
-
-Commissione di redazione
-Art. 141 1Chiusa la discussione sul complesso e prima della votazione finale, salvo che il progetto
-iniziale non sia stato variato, oppure che il Gran Consiglio decida altrimenti, ogni disegno di riforma
 costituzionale, di legge o di decreto legislativo di carattere obbligatorio generale può essere
 sottoposto a una Commissione di redazione perché sia riveduto o coordinato.
 2La Commissione di redazione si compone del relatore della Commissione e di almeno 2 deputati.
@@ -1442,7 +1438,7 @@ Art. 144 1Il Gran Consiglio decide a maggioranza assoluta dei votanti, salvo dis
 contraria della Costituzione o della legge.
 2In caso di parità di voti, la votazione si ripete senza discussione all’inizio della seduta successiva;
 verificandosi nuovamente parità, la proposta è considerata respinta.
-3Il Presidente, o chi ne fa le veci, non prende parte alle votazioni palesi.47
+3Il Presidente, o chi ne fa le veci, non prende parte alle votazioni palesi.42
 2. Urgenza
 Art. 145
 
@@ -1451,7 +1447,7 @@ Ogni decisione sull’urgenza deve raccogliere il voto affermativo di almeno 2/3
 Modo di votazione, maggioranza assoluta, computo dei voti, pubblicazione dei risultati
 Art. 146 1La votazione avviene in modo manifesto, a meno che la legge preveda lo scrutinio
 segreto.
-2…48
+2…43
 3La maggioranza assoluta equivale alla metà più 1 dei membri del Gran Consiglio.
 4La maggioranza assoluta dei votanti equivale al numero di voti che, raddoppiato, dà un totale
 superiore di almeno un’unità a quello dei voti computabili.
@@ -1462,22 +1458,22 @@ e il risultato della votazione appaiono su tabelloni elettronici.
 7Il risultato della votazione è pubblicato sotto forma di elenco nominativo; in forma cartacea solo
 quello sul complesso.
 8In caso di difetto dei dispositivi elettronici, la votazione avviene per appello nominale.
-
-47
-48
-
-Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-Cpv. abrogato dalla L 10.10.2016; in vigore dal 2.12.2016 - BU 2016, 485.
-23
-
-171.100
 Votazione eventuale
 Art. 147 1Quando vi sono più proposte, si procede per votazione eventuale.
 2Si mettono in votazione globalmente tutte le proposte, eliminando, in ogni susseguente votazione,
 quella che ha raggiunto il minor numero di voti affermativi.
 3In caso di parità, per determinare l’esclusa, si procede contrapponendo in votazione le proposte
 interessate. In caso di ulteriore parità si procede col sorteggio.
+42
+43
+
+Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+Cpv. abrogato dalla L 10.10.2016; in vigore dal 2.12.2016 - BU 2016, 485.
+23
+
+171.100
 4La proposta che ha raggiunto il maggior numero di consensi va messa in votazione finale.
+
 TITOLO XIII
 Servizi del Gran Consiglio
 Organizzazione
@@ -1529,15 +1525,14 @@ presidenziale. Esso può avvalersi della collaborazione dei servizi dell’ammin
 4Le decisioni riguardanti la disdetta del rapporto d’impiego del Segretario generale del Gran
 Consiglio sono di competenza del Gran Consiglio, su proposta dell’Ufficio presidenziale. Il Gran
 Consiglio decide, a scrutinio segreto, a maggioranza assoluta dei presenti.
-24
-
-171.100
 5Contro le decisioni di cui al presente articolo è dato ricorso al Tribunale cantonale amministrativo.
 6Il ricorso contro la disdetta non ha effetto sospensivo.
 7Rimane riservata l’applicazione dell’art. 91 della legge sulla procedura amministrativa del 24
-
 settembre 2013 in caso di disdetta ingiustificata.
 TITOLO XIV
+24
+
+171.100
 Documentazione e verbali del Gran Consiglio
 Gestione dei documenti e della corrispondenza
 Art. 154 Devono essere tenuti:
@@ -1588,14 +1583,13 @@ tutelano la confidenzialità e la protezione dei dati.
 sull’informazione e sulla trasparenza dello Stato del 15 marzo 2011. Le domande di accesso devono
 essere inoltrate all’Ufficio presidenziale o, trattandosi di documenti commissionali, alla Commissione
 interessata.
-25
-
-171.100
-
 Altri diritti dei deputati
 Art. 159 L’Ufficio presidenziale stabilisce per ordinanza la documentazione e il materiale che deve
 essere distribuito ai deputati.
 TITOLO XV
+25
+
+171.100
 Finanziamento del Gran Consiglio, dei gruppi parlamentari e indennità ai deputati
 Finanziamento del Gran Consiglio
 Art. 160 L’Ufficio presidenziale, su proposta del Segretario generale, allestisce il progetto di
@@ -1606,61 +1600,60 @@ Art. 161 1I gruppi parlamentari ricevono un contributo annuo di fr. 40’000.–
 supplemento di fr. 3’000.– per ogni deputato, versati secondo le modalità indicate da ogni gruppo.
 2I deputati che non costituiscono gruppo ricevono l’indennità annua pari al supplemento previsto per
 ogni deputato.
-Indennità di seduta49
+Indennità di seduta44
 Art. 162 1Ai deputati è versata un’indennità di seduta di fr. 200.– per le riunioni del Gran Consiglio,
 delle Commissioni e dei gruppi parlamentari.
 2Per le riunioni commissionali di durata superiore alle 2 ore è dovuta un’indennità aggiuntiva pro
 rata.
-3…50
-4…51
-Indennità per rapporti e attività speciali al servizio di una Commissione52
-Art. 16353 1L’Ufficio presidenziale del Gran Consiglio stabilisce le modalità di calcolo delle indennità
+3…45
+4…46
+Indennità per rapporti e attività speciali al servizio di una Commissione
+Art. 16347 1L’Ufficio presidenziale del Gran Consiglio stabilisce le modalità di calcolo delle indennità
 per l’allestimento di rapporti e per l’espletamento di attività speciali al servizio di una Commissione.
 2L’ammontare dell’indennità per un determinato rapporto o una determinata attività speciale
 dev’essere approvato dal Presidente della Commissione e dal Presidente del Gran Consiglio.
 Indennità per compiti istituzionali o di rappresentanza
 1Al Presidente del Gran Consiglio è riconosciuta un’indennità per l’assolvimento di
-Art. 163a54
+Art. 163a48
 singoli compiti istituzionali o di rappresentanza, entro i limiti stabiliti dall’Ufficio presidenziale.
 2L’indennità di cui al cpv. 1 è riconosciuta anche ad altri deputati per l’assolvimento di compiti
 istituzionali o di rappresentanza su incarico dell’Ufficio presidenziale del Gran Consiglio.
 Indennità per i Presidenti
-Art. 164 1Al Presidente del Gran Consiglio è dovuta un’indennità di fr. 10’000.- all’anno.55
+Art. 164 1Al Presidente del Gran Consiglio è dovuta un’indennità di fr. 10’000.- all’anno.49
 2Ai Presidenti delle Commissioni è dovuta un’indennità di fr. 1’000.– all’anno, aumentata a fr. 2’000.–
 se il numero di riunioni è superiore a 20 all’anno.
 Spese di trasferta
 1Ogni deputato ha diritto al rimborso delle spese di trasferta per la partecipazione
-Art. 164a56
+Art. 164a50
 alle sedute, nonché per l’assolvimento, su incarico dell’Ufficio presidenziale o di una Commissione,
 di compiti strettamente connessi all’attività parlamentare.
 2L’indennità di viaggio per gli spostamenti nel Cantone corrisponde a quella riconosciuta dalla
 legislazione fiscale per gli spostamenti in auto; essa si riferisce al tragitto dal luogo di dimora al
 luogo di destinazione, e ritorno.
 3Per i viaggi fuori Cantone l’indennità è pari al costo del biglietto di I classe in ferrovia.
-Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-51 Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-52 Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-53 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-54 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-55 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-56 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
-49
-50
-
-26
-
-171.100
-
 Rincaro
 Art. 165 I contributi e le indennità sono adeguati al rincaro nella medesima misura degli onorari
 dei Consiglieri di Stato.
 Disposizioni esecutive
+
+Nota marginale modificata dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+46 Cpv. abrogato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+47 Art. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+48 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+49 Cpv. modificato dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+50 Art. introdotto dalla L 9.4.2018; in vigore dal 1.5.2019 - BU 2018, 195.
+44
+45
+
+26
+
+171.100
 Art. 166 L’Ufficio presidenziale stabilisce per ordinanza le norme di applicazione circa gli orari di
 lavoro, le modalità di assegnazione delle diarie e delle indennità, stabilisce il numero delle riunioni
 di gruppo indennizzabili e vigila sulla corretta applicazione di queste norme.
 Resoconto finanziario
-Art. 166a57
+Art. 166a51
 L’Ufficio presidenziale pubblica ogni anno un resoconto finanziario in cui sono
 elencate, per ogni gruppo e per ogni deputato, le indennità percepite secondo gli articoli 161-164a.
 TITOLO XVI
@@ -1670,11 +1663,11 @@ Art. 167 È abrogata la legge sul Gran Consiglio e sui rapporti con il Consiglio
 dicembre 2002.
 Entrata in vigore
 Art. 168 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.58
+nel Bollettino ufficiale delle leggi ed entra immediatamente in vigore.52
 Pubblicata nel BU 2015, 101.
 
-57
-58
+51
+52
 
 Art. introdotto dalla L 14.10.2019; in vigore dal 20.12.2019 - BU 2019, 427.
 Entrata in vigore: 17 aprile 2015 - BU 2015, 101.
