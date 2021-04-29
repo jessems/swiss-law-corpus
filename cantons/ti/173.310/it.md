@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2021-04-02"
-source: "https://www.lexfind.ch/tolv/200934/it"
+version: "2021-04-30"
+source: "https://www.lexfind.ch/tolv/206341/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -204,7 +204,7 @@ Giurista sostituto/a capo ufficio
 Collaboratore/trice scientifico/a I
 Giurista I
 Collaboratore/trice scientifico/a II
-Aggiunto/a al capo ufficio
+Aggiunto/a al capo ufficio II
 Giurista II
 Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
@@ -349,7 +349,7 @@ Supplente ufficiale (Ufficio di esecuzione Ufficio dei fallimenti)
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico-amministrativo/a
 Capo servizio II
-Capo Servizio III
+Capo servizio III
 Cursore
 Gestore/trice fallimentare I
 Segretario/a II
@@ -475,7 +475,7 @@ Capo ufficio III
 Capo servizio II
 Operatore/trice sociale I
 Operatore/trice sociale II
-Segretario/a
+Segretario/a I
 Segretario/a II
 POLIZIA CANTONALE
 Stato Maggiore
@@ -776,7 +776,7 @@ Addetto/a agli assicurati o agli affiliati II
 Addetto/a agli assicurati o agli affiliati III
 DIVISIONE DELLA SALUTE PUBBLICA
 Direttore/trice Divisione della salute pubblica
-Aggiunto/a al direttore/trice II
+Aggiunto/a al/alla direttore/trice II
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Segretario/a II
@@ -859,7 +859,7 @@ FD *
 
 FD
 
-Contratto speciale
+contratto speciale
 contratto speciale
 contratto speciale
 contratto speciale
@@ -1756,7 +1756,7 @@ Restauratore/trice
 Operaio/a
 Gestore/trice dell’informazione e della documentazione
 Archivio di Stato
-Direttore/trice Archivio diStato
+Direttore/trice Archivio di Stato
 Responsabile di settore
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
@@ -2338,12 +2338,13 @@ Disegnatore/trice
 Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
-Area operativa del Sopraceneri
+Area operativa
 Ufficio della progettazione del Sopraceneri
+Ufficio della progettazione del Sottoceneri
 Ufficio della direzione lavori del Sopraceneri
+Ufficio della direzione lavori del Sottoceneri
 Capo area II
 Capo ufficio III
-Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
@@ -2356,15 +2357,10 @@ Tecnico/a disegnatore/trice
 Segretario/a II
 Assistente
 Disegnatore/trice
-Area operativa del Sottoceneri
-Ufficio della progettazione del Sottoceneri
-Ufficio della direzione lavori del Sottoceneri
+Area opere strategiche
 Capo area II
-Capo ufficio III
-Capo ufficio V
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico/a
+Capo progetto I
+Capo progetto II
 Direttore/trice dei lavori Divisione delle costruzioni
 Assistente di progetto
 Collaboratore/trice tecnico-amministrativo/a
@@ -2400,6 +2396,9 @@ Capo meccanici/che
 Assistente
 Capo operai/e
 Operaio/a specialista
+Sostituto/a capo operai/e
+Operaio/a
+DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
 
 16
 
@@ -2418,11 +2417,9 @@ Operaio/a specialista
 
 FD
 FD
-FD
 
 14
 12
-10
 10
 9
 9
@@ -2437,14 +2434,9 @@ FD
 3
 
 FD
-FD
-FD
 
 14
-12
 10
-10
-9
 9
 8
 8
@@ -2484,11 +2476,10 @@ FD
 4
 4
 3
+3
+2
 
 173.310
-Sostituto/a capo operai/e
-Operaio/a
-DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
 Direzione e Segreteria
 Coordinatore/trice dipartimentale
 Collaboratore/trice personale
@@ -2557,9 +2548,10 @@ Consulente informatico/a II
 Informatico/a aziendale II
 Pianificatore/trice di architetture II
 Progettista II
-
-3
-2
+Relationship manager II
+Sistemista II
+Perito/a organizzatore/trice II
+Collaboratore/trice scientifico/a II
 
 FD *
 
@@ -2636,14 +2628,14 @@ FD
 9
 9
 9
+9
+9
+9
+9
 
 17
 
 173.310
-Relationship manager II
-Sistemista II
-Perito/a organizzatore/trice II
-Collaboratore/trice scientifico/a II
 Capo progetto II
 Service owner I
 Informatico/a capo servizio
@@ -2711,17 +2703,17 @@ Pianificatore/trice in logistica II
 Direttore/trice dei lavori
 Specialista in sicurezza
 Collaboratore/trice tecnico/a
-Consulente informatico II
+Consulente informatico/a II
 Giurista II
 Gestore/trice immobiliare
 Programmatore/trice in logistica
+Tecnico/a di manutenzione
+Capo servizio I
+Consulente informatico/a III
+Collaboratore/trice tecnico-amministrativo/a
 
 18
 
-9
-9
-9
-9
 9
 9
 8
@@ -2793,12 +2785,12 @@ FD
 9
 8
 8
+8
+8
+7
+7
 
 173.310
-Tecnico/a di manutenzione
-Caposervizio I
-Consulente informatico/a III
-Collaboratore/trice tecnico amministrativo/a
 Capo servizio II
 Acquisitore/trice
 Capo servizio III
@@ -2868,11 +2860,9 @@ Economista I
 Economista II
 Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice amministrazione e controlling
+Segretario/a I
+Segretario/a II
 
-8
-8
-7
-7
 7
 6
 6
@@ -2945,13 +2935,14 @@ FD
 9
 7
 6
+5
+4
+
+Ufficio per la sorveglianza del mercato del lavoro
 
 19
 
 173.310
-Segretario/a I
-Segretario/a II
-Ufficio per la sorveglianza del mercato del lavoro
 Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
@@ -3020,11 +3011,13 @@ Collaboratore/trice scientifico/a II
 Giurista II
 Aggiunto/a al capo ufficio III
 Capo gruppo consulenti del personale
+Collaboratore/trice tecnico-amministrativo/a
+Capo servizio II
+Consulente del personale
+Ispettore/trice cantonale del lavoro II
 
 20
 
-5
-4
 FD
 
 12
@@ -3101,12 +3094,12 @@ FD
 9
 8
 8
+7
+7
+6
+6
 
 173.310
-Collaboratore/trice tecnico-amministrativo/a
-Capo servizio II
-Consulente del personale
-Ispettore/trice cantonale del lavoro II
 Tecnico/a informatico/a
 Segretario/a II
 CONTROLLO CANTONALE DELLE FINANZE
@@ -3129,10 +3122,6 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
-7
-7
-6
-6
 5
 4
 FD *
@@ -3248,14 +3237,14 @@ PRETURE
 Mendrisio-Nord
 Mendrisio-Sud
 Lugano
-
-21
-
-173.310
 Locarno-Città
 Locarno-Campagna
 Bellinzona
 Vallemaggia
+
+21
+
+173.310
 Riviera
 Blenio
 Leventina
@@ -3309,6 +3298,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 1° gennaio 2018.
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66,
-142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115.
+142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115 e 143.
 
 22
