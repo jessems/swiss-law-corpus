@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2021-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210331/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210331-it-xml-1.xml"
+version: "2021-04-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210430/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210430-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti del Myanmar
 
-del 17 ottobre 2018 (Stato 31 marzo 2021)
+del 17 ottobre 2018 (Stato 30 aprile 2021)
 
 Il Consiglio federale svizzero,
 
