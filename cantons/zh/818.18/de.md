@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.18"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-19"
-source: "https://www.lexfind.ch/tolv/206176/de"
+version: "2021-04-30"
+source: "https://www.lexfind.ch/tolv/206324/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32851"
 format: "pdf"
 ---
@@ -37,12 +37,9 @@ von Art. 5 der Covid-19-Verordnung besondere Lage.
 § 5.8 1 Prostitution ist verboten. Bordell- und Erotikbetriebe, Caba- Verbot des
 Prostitutionsrets und ähnliche Lokale müssen geschlossen bleiben.
 gewerbes;
-2 Casinos und andere Lokalitäten, in denen Geldspiele durchgeführt
-Schliessung
-von Erotikwerden, müssen geschlossen bleiben.
-
-betrieben und
-Casinos
+2 . . .12
+Schliessung von
+Erotikbetrieben
 
 § 6.11
 
@@ -82,6 +79,8 @@ In Kraft seit 10. Dezember 2020.
 Kraft seit 19. April 2021.
 11 Aufgehoben durch RRB vom 15. April 2021 (OS 76, 113; ABl 2021-04-16).
 In Kraft seit 19. April 2021.
+12 Aufgehoben durch RRB vom 27. April 2021 (OS 76, 163; ABl 2021-04-30). In
+Kraft seit 30. April 2021.
 2
 
 2
