@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.100"
 title: "Legge sulle commesse pubbliche"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189432/it"
+version: "2021-04-30"
+source: "https://www.lexfind.ch/tolv/206338/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21793"
 format: "pdf"
 ---
@@ -295,7 +295,7 @@ e per il rispetto dei requisiti di legge e di contratto.
 Subappalto
 Art. 2421 1È considerata subappalto ogni forma di esecuzione di parte della prestazione oggetto
 di una commessa edile, di servizio o di fornitura, ivi compreso l’impiego di lavoratori indipendenti o
-autonomi e/o l’impiego di personale fornito da terzi.22
+autonomi.22
 2Il subappalto è di principio vietato.
 3Gli atti di gara possono ammettere il subappalto a un solo livello e alle seguenti condizioni minime:
 a) il subappaltatore deve rispettare tutti i requisiti di legge, in particolare di sede o domicilio;
@@ -328,11 +328,11 @@ g) hanno i medesimi titolari o sono controllati dalle stesse persone riferibili 
 per sanzione.28
 CAPITOLO VI
 Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
-22 Entrata in vigore del periodo “e/o l’impiego di personale fornito da terzi” sospesa dal Presidente della II
-Corte di diritto pubblico del Tribunale federale per decreto 12 agosto 2019 - BU 2019, 377.
-23 Entrata in vigore sospesa dal Presidente della II Corte di diritto pubblico del Tribunale federale per
-decreto 12 agosto 2019 - BU 2019, 377.
+Art. modificato dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211 e 377, BU 2021, 142.
+22 Cpv. modificato dalla sentenza del 17 marzo 2021 del Tribunale federale; in vigore dal 30.4.2021 - BU
+2019, 377 e BU 2021, 142.
+23 Cpv. la cui entrata in vigore è stata sospesa dal Tribunale federale fino al giudizio di merito; in vigore
+dal 30.4.2021 - BU 2019, 377 e BU 2021, 142.
 24 Nota marginale modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 25 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
 26 Lett. modificata dalla L 10.4.2017; in vigore dal 1.1.2020 - BU 2019, 211.
