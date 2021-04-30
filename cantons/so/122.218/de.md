@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2020-10-19"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5009/show_as_json"
+version: "2021-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5078/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 19.10.2020)
+Vom 25.05.2004 (Stand 01.05.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -296,7 +296,7 @@ beschliesst:
 - g) vom Chef oder von der Chefin des Amtes für Gemeinden: Verfügungen und Anordnungen nach der Gesetzgebung über
   -  die Gemeinden;
   -  das Bürgerrecht; diese Verrichtungen können auch vom Leiter oder von der Leiterin Bürgerrecht unterzeichnet werden;
-  -  den Zivilstand und das Zivilstandswesen; diese Verrichtungen können auch vom Leiter oder von der Leiterin Zivilstand unterzeichnet werden.
+  -  den Zivilstand und das Zivilstandswesen; diese Verrichtungen können auch vom Leiter oder von der Leiterin Zivilstand oder dem Zivilstandsinspektor oder der Zivilstandsinspektorin unterzeichnet werden.
   -  Bestattungswesen; diese Verrichtungen können auch vom Leiter oder der Leiterin Gemeindeorganisation unterzeichnet werden.
 
 ### 2.2.6. Geschäftskreis der Staatskanzlei\*
@@ -553,6 +553,7 @@ GS 99, 156
 | 30.04.2019 | 01.09.2019 | § 4 Abs. 1, d<sup>ter</sup>), 1<sup>bis</sup>. | eingefügt | GS 2019, 8 |
 | 30.04.2019 | 01.07.2019 | § 6 Abs. 1, g) | eingefügt | GS 2019, 13 |
 | 19.10.2020 | 19.10.2020 | § 4 Abs. 1, c), 2. | geändert | GS 2020, 59 |
+| 23.02.2021 | 01.05.2021 | § 7 Abs. 1, g), 3. | geändert | GS 2021, 9 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -772,6 +773,7 @@ GS 99, 156
 | § 7 Abs. 1, f), 2. | 19.12.2017 | 01.01.2018 | aufgehoben | GS 2017, 59 |
 | § 7 Abs. 1, g), 2. | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, g), 3. | 06.06.2006 | 01.08.2006 | eingefügt | - |
+| § 7 Abs. 1, g), 3. | 23.02.2021 | 01.05.2021 | geändert | GS 2021, 9 |
 | § 7 Abs. 1, g), 4. | 22.12.2015 | 01.03.2016 | eingefügt | GS 2015, 61 |
 | Titel 2.2.6. | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 7<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
