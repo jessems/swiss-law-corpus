@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.22"
 title: "Verordnung über die Organisation des öffentlichen Beschaffungswesens"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133772/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206381/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23870"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)
-vom 05.11.2014 (Stand 01.01.2015)
+vom 05.11.2014 (Stand 01.05.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 20 Absatz 4 und Artikel 21 Absatz 1 des Gesetzes vom 20.
@@ -164,10 +164,10 @@ Grundsatz
 1
 Beschaffungen von Gütern und Dienstleistungen erfolgen
 a
-b
+b*
 
 zentral durch die ZBS, soweit der Anhang dies vorsieht,
-bei Bauleistungen gemäss den dafür geltenden Vorschriften durch die zuständigen Ämter der Bau-, Verkehrs- und Energiedirektion (BVE),
+bei Bauleistungen gemäss den dafür geltenden Vorschriften durch die zuständigen Ämter der Bau- und Verkehrsdirektion (BVD),
 c
 ansonsten dezentral durch die Bedarfsstellen.
 2
@@ -336,7 +336,7 @@ b
 die Kantonspolizei (KAPO) für Mobilitätsdienstleistungen, Fahrzeuge und
 Treibstoff,
 c
-das Amt für Grundstücke und Gebäude (AGG) für Facility Management-Leistungen für den Gebäudebetrieb sowie für Büromobiliar,
+das Amt für Grundstücke und Gebäude (AGG) für Facility ManagementLeistungen für den Gebäudebetrieb sowie für Büromobiliar,
 d
 das KAIO für Informations- und Kommunikationstechnologie (ICT),
 e
@@ -456,18 +456,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 05.11.2014
+10.03.2021
 
 Inkrafttreten
 01.01.2015
+01.05.2021
 
 Element
 Erlass
+Art. 13 Abs. 1, b
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 14-109
+21-026
 
 11
 
@@ -476,18 +481,23 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 13 Abs. 1, b
 
 Beschluss
 05.11.2014
+10.03.2021
 
 Inkrafttreten
 01.01.2015
+01.05.2021
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 14-109
+21-026
 
 1
 
