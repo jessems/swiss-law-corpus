@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2020-10-19"
-source: "https://www.lexfind.ch/tolv/192402/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Delegation der
 Unterschriftsberechtigung in den
 Departementen
-Vom 25. Mai 2004 (Stand 19. Oktober 2020)
+Vom 25. Mai 2004 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 81 Absatz 1 der Kantonsverfassung vom 8. Juni 19861)
@@ -650,7 +650,8 @@ das Bürgerrecht; diese Verrichtungen können auch vom Leiter
 oder von der Leiterin Bürgerrecht unterzeichnet werden;
 3.*
 den Zivilstand und das Zivilstandswesen; diese Verrichtungen
-können auch vom Leiter oder von der Leiterin Zivilstand unterzeichnet werden.
+können auch vom Leiter oder von der Leiterin Zivilstand oder
+dem Zivilstandsinspektor oder der Zivilstandsinspektorin unterzeichnet werden.
 4.*
 Bestattungswesen; diese Verrichtungen können auch vom Leiter oder der Leiterin Gemeindeorganisation unterzeichnet
 werden.
@@ -2362,9 +2363,11 @@ Inkrafttreten
 
 30.04.2019
 19.10.2020
+23.02.2021
 
 01.07.2019
 19.10.2020
+01.05.2021
 
 18
 
@@ -2394,6 +2397,8 @@ Element
 1bis.
 § 6 Abs. 1, g)
 § 4 Abs. 1, c), 2.
+§ 7 Abs. 1, g),
+3.
 
 Änderung
 geändert
@@ -2445,9 +2450,11 @@ GS 2019, 8
 
 eingefügt
 geändert
+geändert
 
 GS 2019, 13
 GS 2020, 59
+GS 2021, 9
 
 122.218
 * Änderungstabelle - Nach Artikel
@@ -4075,6 +4082,8 @@ Element
 § 7 Abs. 1, g),
 3.
 § 7 Abs. 1, g),
+3.
+§ 7 Abs. 1, g),
 4.
 Titel 2.2.6.
 § 7bis
@@ -4162,6 +4171,14 @@ GS 2017, 59
 eingefügt
 
 -
+
+23.02.2021
+
+01.05.2021
+
+geändert
+
+GS 2021, 9
 
 22.12.2015
 
