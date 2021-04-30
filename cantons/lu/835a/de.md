@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/206214/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 13. Oktober 2020 (Stand 21. April 2021)
+vom 13. Oktober 2020 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 8 der
@@ -140,16 +140,35 @@ Krisen und bei palliativen Situationen. *
 Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des
 massgebenden Schutzkonzeptes. *
 
+§ 3b *
+
+Bildungseinrichtungen
+Die kommunalen Sekundarschulen, die kantonalen Gymnasien und Fachmittelschulen
+sowie das Fach- und Wirtschaftsmittelschulzentrum Luzern sind verpflichtet, für Lernende und Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2
+durchzuführen.
+1
+
+2
+
+Die Teilnahme an den Tests ist für die Lernenden und die Lehrpersonen freiwillig.
+
+3
+
+Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
+
 § 4*
+§ 4a *
 
 …
-
-§ 4a *
 
 Öffentlicher Verkehr
 Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien des
 öffentlichen Personenverkehrs ist einzustellen.
 1
+
+4
+
+Nr. 835a
 
 3 Massnahmen gegenüber Personen *
 § 5
@@ -167,10 +186,6 @@ Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien d
 
 Pflichten der Betreiberinnen und Betreiber von Einrichtungen und
 Betrieben mit Maskenpflicht *
-
-4
-
-Nr. 835a
 
 4
 
@@ -206,7 +221,13 @@ In geschlossenen Privat- und Transportfahrzeugen gilt eine Maskenpflicht, wenn P
 und Arbeitnehmern *
 § 8a *
 
+5
+
+SR 818.101.26
+
 …
+
+Nr. 835a
 
 4 Schlussbestimmungen
 § 9
@@ -217,21 +238,19 @@ Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
 
 § 10
 1
-
-5
+2
 
 Inkrafttreten und Geltungsdauer
 Die Verordnung tritt am 17. Oktober 2020 in Kraft. *
-SR 818.101.26
-
-Nr. 835a
-2
-
 …*
 
 2bis
 
 Die §§ 3bis, 3a, 4a, 5 und 5b gelten bis 31. Mai 2021. *
+
+2ter
+
+Der § 3b gilt bis 10. Juli 2021. *
 
 5
 
@@ -281,6 +300,7 @@ Titel 2
 § 3a
 § 3a Abs. 1
 § 3a Abs. 2
+§ 3b
 §4
 § 4a
 Titel 3
@@ -306,6 +326,7 @@ Titel 3a
 § 10 Abs. 2bis
 § 10 Abs. 2bis
 § 10 Abs. 2bis
+§ 10 Abs. 2ter
 
 20.10.2020
 23.10.2020
@@ -336,6 +357,7 @@ Titel 3a
 29.10.2020
 29.10.2020
 29.10.2020
+15.04.2021
 20.10.2020
 11.12.2020
 11.12.2020
@@ -361,6 +383,7 @@ Titel 3a
 25.02.2021
 30.03.2021
 20.04.2021
+15.04.2021
 
 21.10.2020
 24.10.2020
@@ -391,6 +414,7 @@ Titel 3a
 31.10.2020
 31.10.2020
 31.10.2020
+01.05.2021
 21.10.2020
 12.12.2020
 12.12.2020
@@ -416,6 +440,7 @@ Titel 3a
 01.03.2021
 01.04.2021
 21.04.2021
+01.05.2021
 
 geändert
 geändert
@@ -446,6 +471,7 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -471,6 +497,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 
 Fundstelle G
 K 2020 3305 | G 2020074
@@ -503,6 +530,7 @@ G 2020-076
 G 2020-080
 G 2020-080
 G 2020-080
+G 2021-030
 G 2020-075
 G 2020-098
 G 2020-098
@@ -528,6 +556,7 @@ G 2021-009
 G 2021-012
 G 2021-019
 G 2021-032
+G 2021-030
 
 Nr. 835a
 
@@ -597,6 +626,8 @@ Erstfassung
 19.01.2021
 25.02.2021
 30.03.2021
+15.04.2021
+15.04.2021
 20.04.2021
 20.04.2021
 20.04.2021
@@ -652,6 +683,8 @@ Erstfassung
 23.01.2021
 01.03.2021
 01.04.2021
+01.05.2021
+01.05.2021
 21.04.2021
 21.04.2021
 21.04.2021
@@ -707,6 +740,8 @@ Titel 3a
 § 10 Abs. 2bis
 § 10 Abs. 2bis
 § 10 Abs. 2bis
+§ 3b
+§ 10 Abs. 2ter
 § 2a
 § 3bis
 § 10 Abs. 2bis
@@ -762,6 +797,8 @@ aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -819,6 +856,8 @@ G 2021-009
 G 2021-009
 G 2021-012
 G 2021-019
+G 2021-030
+G 2021-030
 G 2021-032
 G 2021-032
 G 2021-032
