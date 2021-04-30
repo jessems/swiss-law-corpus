@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "823.100"
 title: "Verordnung zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit"
 lang: "fr"
-version: "2016-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/823.100/versions/1451/show_as_json"
+version: "2021-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/823.100/versions/2876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19381"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>de la loi d'application de la loi fédérale sur les travailleurs détachés et de la loi fédérale sur le travail au noir
 
-du 14.09.2016 (état 01.10.2016)
+du 14.09.2016 (état 01.05.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -98,7 +98,11 @@ arrête:[^1]
 
 <sup>2</sup> Il mène, pour le compte de la Commission, lorsque des abus au sens de l'article 360a alinéa 1 CO sont constatés, les procédures de conciliation avec les employeurs concernés conformément aux dispositions de l'article 360b alinéa 3 CO.
 
-<sup>3</sup> Il veille à ce que les personnes chargées des contrôles disposent des connaissances et des compétences en matière de contrôle du marché du travail.
+<sup>3</sup> Il veille à ce que les personnes chargées des enquêtes et des contrôles disposent d’une formation certifiée et d’une expérience professionnelle suffisantes en matière: \*
+
+- a) \* d’enquête judiciaire ou administrative;
+- b) \* de droit des étrangers et des assurances sociales;
+- c) \* de contrôle des conditions de travail et de salaire.
 
 <sup>4</sup> Hormis celles liées aux contrôles et aux sanctions, il assume notamment les autres tâches énoncées ci-après:
 
@@ -150,6 +154,17 @@ arrête:[^1]
 - h) la Commission prend ses décisions sur la base des rapports transmis par l'OVE, lesquels auront été préalablement anonymisés.
 
 <sup>2</sup> En cas de difficultés à obtenir les informations nécessaires, le président de la Commission peut requérir du service qu'il procède à des investigations directement auprès des entreprises.
+
+###### Art. 11a \* Suspension immédiate des travaux
+
+<sup>1</sup> Au sens de l’article 15a alinéa 1 de la loi, il y a:
+
+- a) opposition au contrôle lorsque l'entreprise ou la personne contrôlées refuse à un inspecteur chargé des contrôles l'accès à tout ou partie du chantier ou des locaux considérés;
+- b) refus de collaborer lorsque l'entreprise ou la personne contrôlées ne fournit pas les documents et informations nécessaires à l'établissement des faits.
+
+<sup>2</sup> On entend par suspension immédiate l'arrêt sans délai de l'activité de l'entreprise ou de la personne sur le lieu de travail contrôlé.
+
+<sup>3</sup> La levée de la suspension intervient au plus tard dans la décision de sanction.
 
 # 4 Frais de contrôle et émoluments
 
@@ -204,12 +219,22 @@ RCV BO/Abl. 39/2016
 |---|---|---|---|---|
 | 14.09.2016 | 01.10.2016 | Acte législatif | première version | BO/Abl. 39/2016 |
 | 12.10.2016 | 01.10.2016 | Art. 10 al. 2 | modifié | BO/Abl. 43/2016 |
+| 14.04.2021 | 01.05.2021 | Art. 7 al. 3 | modifié | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 7 al. 3, a) | introduit | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 7 al. 3, b) | introduit | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 7 al. 3, c) | introduit | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 11a | introduit | RO/AGS 2021-039 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 14.09.2016 | 01.10.2016 | première version | BO/Abl. 39/2016 |
+| Art. 7 al. 3 | 14.04.2021 | 01.05.2021 | modifié | RO/AGS 2021-039 |
+| Art. 7 al. 3, a) | 14.04.2021 | 01.05.2021 | introduit | RO/AGS 2021-039 |
+| Art. 7 al. 3, b) | 14.04.2021 | 01.05.2021 | introduit | RO/AGS 2021-039 |
+| Art. 7 al. 3, c) | 14.04.2021 | 01.05.2021 | introduit | RO/AGS 2021-039 |
 | Art. 10 al. 2 | 12.10.2016 | 01.10.2016 | modifié | BO/Abl. 43/2016 |
+| Art. 11a | 14.04.2021 | 01.05.2021 | introduit | RO/AGS 2021-039 |
 
 [^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
