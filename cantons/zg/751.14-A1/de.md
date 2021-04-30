@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2021-02-13"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/2215/show_as_json"
+version: "2021-05-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/2229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gem
 
 (GSW)
 
-Vom 30. Mai 1996 (Stand 13. Februar 2021)
+Vom 30. Mai 1996 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,11 +29,11 @@ beschliesst:
 
 | Nummer | Beschrieb |
 |---|---|
-| A4a | Anschluss Baar (A4a) – Walterswil |
-| 4 | Grenze ZG/ZH (Sihlbrugg) – Walterswil – Ziegelbrücke – Kreuzplatz – Weststrasse – Nordstrasse – Abachstrasse (Gubelstrasse) und Chamerstrasse (Letzistrasse) – Alpenblick – Zythus – Holzhäusern – Lindenplatz – Grenze ZG/LU (bei Honau) |
+| A4a \* | … |
+| 4 | Walterswil – Ziegelbrücke – Kreuzplatz – Weststrasse – Nordstrasse – Aabachstrasse (Gubelstrasse) und Chamerstrasse (Letzistrasse) – Alpenblick – Zythus – Holzhäusern – Lindenplatz – Grenze ZG/LU (bei Honau) \* |
 | 4b | Zugerstrasse (Neufeld, Strasse M) – Baarerstrasse (Bundesplatz, Strasse 25) |
 | 25 | Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse (Strasse 4) und Chamerstrasse (Letzistrasse, Strasse 4) – Erlenplatz – Bundesplatz – Postplatz – Oberwil –Walchwil – Grenze ZG/SZ (bei St. Adrian) und Erlenplatz – Vorstadt – Postplatz |
-| 338 | Sihlbrugg (Strasse 4) – Grenze ZG/ZH (Sihlbrücke) |
+| 338 \* | … |
 | 368 | Zollweid (Strasse 25) – Hünenberg – Holzhäusern – Buonas – Risch – Oberrisch – Grenze ZG/SZ (bei Fänn) |
 | 381 | Kolinplatz (Strasse 25) – Talacher – Nidfuren – Schmittli – Unterägeri – Oberägeri – Morgarten – Grenze ZG/SZ (bei Schornen) |
 | 382 | Cham (Strasse 4) – Pfad – Oberwil bei Cham – Grenze ZG/ZH (bei Knonau) |
@@ -87,6 +87,9 @@ GS 25, 319
 | 02.12.2014 | 06.12.2014 | § 2 Abs. 2, a) | geändert | GS 2014/064 |
 | 19.06.2018 | 13.02.2021 | Ingress | geändert | GS 2021/009 |
 | 19.06.2018 | 13.02.2021 | § 2 Abs. 1, d) | aufgehoben | GS 2021/009 |
+| 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "A4a" | aufgehoben | GS 2021/021 |
+| 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "4" / "Beschrieb" | geändert | GS 2021/021 |
+| 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "338" | aufgehoben | GS 2021/021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -94,6 +97,9 @@ GS 25, 319
 |---|---|---|---|---|
 | Erlass | 30.05.1996 | 05.02.2010 | Erstfassung | GS 25, 319 |
 | Ingress | 19.06.2018 | 13.02.2021 | geändert | GS 2021/009 |
+| § 1 Abs. 1, Tabelle, "A4a" | 23.12.2019 | 01.05.2021 | aufgehoben | GS 2021/021 |
+| § 1 Abs. 1, Tabelle, "4" / "Beschrieb" | 23.12.2019 | 01.05.2021 | geändert | GS 2021/021 |
+| § 1 Abs. 1, Tabelle, "338" | 23.12.2019 | 01.05.2021 | aufgehoben | GS 2021/021 |
 | § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
 | § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
 | § 2 Abs. 1, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
