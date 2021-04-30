@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.246"
 title: "Règlement de l'informatique scolaire dans l'enseignement obligatoire et postobligatoire"
 lang: "fr"
-version: "2016-06-20"
-source: "https://www.lexfind.ch/tolv/61829/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/207725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11682"
 format: "pdf"
 ---
@@ -19,22 +19,22 @@ de l'informatique scolaire dans l'enseignement obligatoire
 et postobligatoire (RISE)
 
 État au
-20 juin 2016
+1er mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire (LOS), du 28 mars 19841) ;
 vu la loi sur l’enseignement secondaire supérieur, du 19 décembre 19842) ;
 vu le règlement général des établissements de la formation professionnelle, du
 5 juillet 20073) ;
-sur la proposition de la conseillère d'État, cheffe du Département de
-l'éducation et de la famille,
+sur la proposition de la conseillère d'État, cheffe du Département de l'éducation
+et de la famille,
 arrête :
 
 Objet
 
-Article premier Le présent règlement précise les modalités de déploiement
-du réseau pédagogique neuchâtelois et de l'informatique scolaire au niveau de
-la scolarité obligatoire et du secondaire 2 dans les écoles postobligatoires.
+Article premier Le présent règlement précise les modalités de déploiement du
+réseau pédagogique neuchâtelois et de l'informatique scolaire au niveau de la
+scolarité obligatoire et du secondaire 2 dans les écoles postobligatoires.
 
 Ondes électromagnétiques
 
@@ -52,36 +52,37 @@ CHAPITRE PREMIER
 Équipement cantonal
 Principe général
 
-Art. 3 1Les écoles de la scolarité obligatoire, les écoles spécialisées et les
+Art. 34) 1Les écoles de la scolarité obligatoire, les écoles spécialisées et les
 institutions avec classes internes (ci-après : les écoles) bénéficient des
 équipements et des prestations informatiques du réseau pédagogique
 neuchâtelois (ci-après : RPN).
 2
 
-Le département de l'éducation et de la famille (ci-après : le département) peut
-autoriser d'autres entités à bénéficier des prestations du RPN.
-Définition
+Le département de la formation, de la digitalisation et des sports (ci-après : le
+département) peut autoriser d'autres entités à bénéficier des prestations du
+RPN.
 
-Art. 4 1Le département agrée l'équipement informatique qui peut être
-connecté au réseau RPN.
-2
-
-Le département détermine la dotation en appareils numériques attribués aux
-écoles au titre d'équipement cantonal.
-
-o
-
-FO 2016 N 25
-1)
-RSN 410.10
-2)
-RSN 410.131
-3)
-RSN 414.110.01
+FO 2016 No 25
+1) RSN 410.10
+2) RSN 410.131
+3) RSN 414.110.01
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat
 
 1
 
 410.246
+Définition
+
+Art. 4 1Le département agrée l'équipement informatique qui peut être connecté
+au réseau RPN.
+2
+
+Le département détermine la dotation en appareils numériques attribués aux
+écoles au titre d'équipement cantonal.
 3
 
 Les postes de travail sont configurés et livrés aux établissements, prêts à
@@ -111,8 +112,8 @@ scolaire et de l'organisation (ci-après : l'OISO).
 Prestations
 cantonales
 
-Art. 8 Le département détermine les prestations informatiques qu'il fournit
-aux établissements, telles que notamment :
+Art. 8 Le département détermine les prestations informatiques qu'il fournit aux
+établissements, telles que notamment :
 -
 
 le filtrage de l'accès à Internet ;
@@ -132,9 +133,8 @@ Art. 9 1Lorsque l'organisation de l'enseignement le justifie, les écoles peuven
 commander, auprès de l'OISO, des appareils supplémentaires.
 2
 
-Le matériel supplémentaire, les logiciels et les coûts d'installation sont
-facturés à l'autorité scolaire communale et intercommunale concernée au prix
-coûtant.
+Le matériel supplémentaire, les logiciels et les coûts d'installation sont facturés
+à l'autorité scolaire communale et intercommunale concernée au prix coûtant.
 Redevance liée
 aux appareils
 supplémentaires
@@ -162,8 +162,7 @@ Animation MITIC
 
 Art. 13 1Les autorités scolaires communales et intercommunales désignent
 des membres du personnel enseignant afin d'intégrer le dispositif d'animation
-MITIC (Médias, Images, Technologies de l’Information et de la
-Communication).
+MITIC (Médias, Images, Technologies de l’Information et de la Communication).
 2
 
 Elles s'assurent que les tâches précisées dans les cahiers des charges des
@@ -190,8 +189,8 @@ communale et intercommunale et agréés par le département tels que les
 imprimantes multifonctions et le matériel de projection ;
 d) la maintenance et le développement technologique du RPN ainsi que les
 prestations qui lui sont liées ;
-e) le suivi des contrats d’achat et de garantie avec les fournisseurs de
-matériels et de logiciels informatiques.
+e) le suivi des contrats d’achat et de garantie avec les fournisseurs de matériels
+et de logiciels informatiques.
 2
 
 Des prestations supplémentaires liées à l'exploitation de matériel connecté au
@@ -199,18 +198,13 @@ réseau RPN peuvent être facturées au prix coûtant.
 Conditions
 d'utilisation
 
-Art. 15 1Le département détermine les conditions
-l'informatique scolaire et charge l'OISO de les préciser.
-
-d'utilisation
-
-de
-
+Art. 15 1Le département détermine les conditions d'utilisation de l'informatique
+scolaire et charge l'OISO de les préciser.
 2
 
 Les règlements et directives régissant l'usage de l'informatique au sein de
-l'administration cantonale sont en outre applicables par analogie à l'utilisation
-de l'informatique scolaire.
+l'administration cantonale sont en outre applicables par analogie à l'utilisation de
+l'informatique scolaire.
 Responsabilité des Art. 16 Les autorités scolaires
 autorités scolaires notamment responsables :
 
@@ -305,8 +299,7 @@ Les coûts d'exploitation du réseau RPN sont à la charge de l'État.
 4
 
 Pour les équipements de télécommunication centraux, seuls les coûts
-financiers correspondant aux standards en vigueur sont pris en charge par
-l'État.
+financiers correspondant aux standards en vigueur sont pris en charge par l'État.
 5
 
 Dans la limite de ses disponibilités budgétaires et dans un but incitatif, l'État
@@ -314,23 +307,23 @@ peut décider d'une participation, d'au maximum 50%, à la prise en charge des
 frais d'investissement décrits à l'alinéa 2. Il prend en compte l'importance des
 bâtiments scolaires concernés, l'amélioration attendue à la garantie de service
 et l'économie pouvant résulter d'autres travaux prévus sur les bâtiments.
-
-4
-
-410.246
 Réseau local
 interne aux
 bâtiments
 scolaires
 
+4
+
 Art. 23 1Les autorités scolaires communales et intercommunales sont
 responsables de la mise en place et de la maintenance du réseau câblé local
 interne aux bâtiments scolaires selon les normes techniques établies par le
 SIEN.
+
+410.246
 2
 
-Les autorités scolaires communales et intercommunales en assument les
-coûts financiers.
+Les autorités scolaires communales et intercommunales en assument les coûts
+financiers.
 Prise en charge
 des prestations
 supplémentaires
@@ -358,13 +351,13 @@ Pour répondre à des besoins de mobilité, l'usage de réseaux sans fil dans de
 salles de classe peut être autorisé par l'OISO.
 3
 
-Les espaces partagés peuvent être équipés de réseaux sans fil pour autant
-que les limites de l’intensité du champ électrique et de la densité de la
-puissance moyenne de standards reconnus soient respectées.
+Les espaces partagés peuvent être équipés de réseaux sans fil pour autant que
+les limites de l’intensité du champ électrique et de la densité de la puissance
+moyenne de standards reconnus soient respectées.
 4
 
-Les antennes de ces réseaux doivent être placées en hauteur afin d'obtenir
-une distance suffisante entre elles et les utilisateurs exposés au rayonnement.
+Les antennes de ces réseaux doivent être placées en hauteur afin d'obtenir une
+distance suffisante entre elles et les utilisateurs exposés au rayonnement.
 5
 
 Le SIEN peut autoriser des dérogations à titre exceptionnel sur préavis de
@@ -386,23 +379,25 @@ a) les lycées cantonaux :
 - Lycée Jean-Piaget et ;
 - Lycée Denis-de-Rougemont ;
 b) et les établissements de la formation professionnelle :
-- Centre interrégional de formation des montagnes neuchâteloises
-(CIFOM) ;
+- Centre interrégional de formation des montagnes neuchâteloises (CIFOM)
+;
 - Centre cantonal de formation professionnelle du littoral neuchâtelois
 (CPLN) et ;
 - Centre cantonal de formation professionnelle des métiers du bâtiment
 (CPMB).
 
-5
-
-410.246
 Normes
 Art. 27 1Le département, s'appuyant sur les standards techniques retenus par
 techniques et
-le SIEN, et en collaboration avec le service technique du secondaire 2 (ciprincipe applicable
+le SIEN, et en collaboration avec le service technique du secondaire 2 (ci-après
+principe applicable
 
-après : SiS2) définit les normes applicables au réseau RPN2 et aux matériels
-le constituant.
+: SiS2) définit les normes applicables au réseau RPN2 et aux matériels le
+constituant.
+
+5
+
+410.246
 2
 
 Sauf exception dûment répertoriée et autorisée par le département, seules les
@@ -421,43 +416,34 @@ de l'entité responsable.
 Connexion au
 réseau RPN2
 
-Art. 29 Les connexions des bâtiments scolaires au réseau RPN2, leur mise
-en exploitation et leur maintenance sont du ressort du SiS2 et du SIEN.
+Art. 29 Les connexions des bâtiments scolaires au réseau RPN2, leur mise en
+exploitation et leur maintenance sont du ressort du SiS2 et du SIEN.
 
 Réseaux filaires
-et sans fil
 
-Art. 30 1En principe, seuls les réseaux filaires sont installés dans les classes
-des écoles du secondaire 2.
+Art. 305) En principe, les réseaux filaires sont privilégiés dans les classes du
+secondaire 2 pour le raccordement d’installations et de postes fixes.
+
+Réseaux sans fil
+
+Art. 30a6) 1L’installation de réseaux sans fil est mise à disposition pour les
+besoins de connexion des périphériques mobiles ainsi que des appareils fixes
+n’offrant pas le mode de connexion filaire.
+Le SiS2 s’assure que l’installation respecte les limites de l’intensité du champ
+électrique et de la densité de la puissance moyenne des standards reconnus au
+moment de sa mise en service et que les antennes sont placées de sorte que
+les normes sur le rayonnement soient respectées.
 2
-
-L’installation de réseaux sans fil est soumise à autorisation de la direction,
-ainsi qu'à l'avis du SiS2, et dépend principalement des possibilités de
-raccordement et des besoins de mobilité.
-3
-
-Les espaces partagés ainsi que certains laboratoires pédagogiques peuvent
-être équipés de réseaux sans fil pour autant que les limites de l’intensité du
-champ électrique et de la densité de la puissance moyenne de de standards
-reconnus soient respectées.
-4
-
-Les antennes doivent être placées en hauteur de sorte que les normes sur le
-rayonnement soient respectées.
-5
-
-Le SIEN peut autoriser des dérogations à titre exceptionnel sur préavis du
-SiS2.
 
 TITRE III
 Dispositions finales
 Abrogation
 
-Art. 31 Le règlement concernant l’utilisation du crédit d’impulsion en faveur
-de l’intégration des technologies de l’information et de la communication dans
-les écoles neuchâteloises, du 7 juillet 20034), et l'arrêté concernant le
-déploiement du réseau pédagogique neuchâtelois dans les écoles, du 1er
-novembre 20105), sont abrogés.
+Art. 31 Le règlement concernant l’utilisation du crédit d’impulsion en faveur de
+l’intégration des technologies de l’information et de la communication dans les
+écoles neuchâteloises, du 7 juillet 20037), et l'arrêté concernant le déploiement
+du réseau pédagogique neuchâtelois dans les écoles, du 1er novembre 20108),
+sont abrogés.
 
 Entrée en vigueur
 et publication
@@ -473,10 +459,14 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
 5)
+6)
+7)
+8)
 
 6
 
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1er mai 2021
+Introduit par A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1er mai 2021
 FO 2003 N° 52
 FO 2010 N° 44
