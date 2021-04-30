@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210426/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210426-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 26. April 2021)
+vom 19. Juni 2020 (Stand am 1. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -512,6 +512,7 @@ Alle Staaten ausserhalb des Schengen-Raums, mit Ausnahme von:
 - – Singapur
 - – Thailand
 - – Zypern
+- [tab]
 
 Anhang 2
 
@@ -658,6 +659,7 @@ Anhang 5a
 - 3.2.2 Die Spezifität des Tests muss bei mindestens 97 Prozent liegen.
 - 3.3 Kreuzreaktivität: Untersuchung auch von Proben mit hoher Konzentration an verwandten Humanen Coronaviren, darunter mindestens das Humane Coronavirus 229E, das Humane Coronavirus OC43, das Humane Coronavirus NL63 oder das Humane Coronavirus HKU1.
 - 3.4 Interferenz: Untersuchung auch von Pathogen-positiven Proben, bei denen das Pathogen eine analoge Symptomatik hervorrufen kann (Influenza A, B; RSV) oder mit dem Testprinzip interferieren könnte (Protein-A-positive *Staphylococcus aureus* bei Nasenabstrichen als Probenmatrix).
+- [tab]
 
 Anhang 6
 
@@ -861,9 +863,13 @@ Anhang 6
 
 ### 1.5 Molekularbiologischer Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten
 
-- 1.5.1 Der Bund übernimmt die Kosten für den molekularbiologischen Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten («Variant of Concern», VOC) nur nach einem positiven Ergebnis einer molekularbiologischen Analyse.
+- 1.5.1 Der Bund übernimmt die Kosten für den molekularbiologischen Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten («Variant of Concern», VOC) nur nach einem positiven Ergebnis einer molekularbiologischen Analyse, auf Anordnung der zuständigen kantonalen Stelle und sofern die Ergebnisse zu spezifischen Massnahmen des Kantons führen.
 - 1.5.2 Er übernimmt die Kosten nur, wenn die Leistungen erbracht werden durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG verfügen.
-- 1.5.3 Für den molekularbiologischen Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten übernimmt er 106 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
+- 1.5.3
+  Der molekularbiologische Nachweis kann auf Anordnung der zuständigen kantonalen Stelle mittels eines der folgenden Verfahren erfolgen:
+  - a. mutationsspezifische PCR;
+  - b. partielle Genomsequenzierung.
+- 1.5.4 Für den molekularbiologischen Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten übernimmt er 106 Franken. Im Betrag sind folgende Leistungen und Kostenanteile enthalten:
 
 | Leistung | Höchstbetrag |
 |---|---|
@@ -1030,6 +1036,8 @@ Anhang 6
 - 4.2 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine immunologische Analyse auf Sars-CoV-2-Antigene oder ein Sars-CoV-2-Schnelltest zur Fachanwendung gemäss diagnostischem Standard oder gemäss Screening-Standard nach Ziffer 1.4 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.1.3 Buchstabe a und 1.4.4 Buchstabe a nur einmal.
 - 4.3 Werden bei einer Person sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch ein molekularbiologischer Nachweis einer oder mehrerer besorgniserregender Sars-CoV-2-Varianten nach Ziffer 1.5 oder eine Sequenzierung auf Sars-CoV-2 nach Ziffer 1.6 vom selben Leistungserbringer durchgeführt, so übernimmt der Bund den Kostenanteil für die Auftragsabwicklung und die Overheadkosten nach den Ziffern 1.1.3 Buchstabe b und 1.5.3 beziehungsweise 1.6.3 nur einmal.
 - 4.4 Bei Analysen auf Sars-CoV-2, bei denen die Probenentnahme durch die getestete Person selbst durchgeführt werden kann, darf die Probenentnahme nicht verrechnet werden.
+- [tab]
+- [tab]
 
 Anhang 7
 
@@ -1206,7 +1214,7 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^65]: Eingefügt durch Ziff. I der V vom 27. Jan. 2021 (Tests auf Sars-CoV-2 und Atemschutzmasken) (AS 2021 54). Fassung gemäss Ziff. I der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^66]: SR 832.112.31
 [^67]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
-[^68]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 30. April 2021 (AS 2021 5, 109, 167).
+[^68]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Besonders gefährdete Arbeitnehmerinnen und Arbeitnehmer), in Kraft vom 18. Jan. 2021 bis zum 31. Mai 2021 (AS 2021 5, 109, 167, 218).
 [^69]: SR 830.31
 [^70]: SR 818.101.26
 [^71]: [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
