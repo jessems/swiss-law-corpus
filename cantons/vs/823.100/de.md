@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "823.100"
 title: "Verordnung zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit"
 lang: "de"
-version: "2016-10-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/823.100/versions/1451/show_as_json"
+version: "2021-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/823.100/versions/2876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19381"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Ausführungsgesetz zum Entsendegesetz und zum Bundesgesetz gegen die Schwarzarbeit
 
-vom 14.09.2016 (Stand 01.10.2016)
+vom 14.09.2016 (Stand 01.05.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -98,7 +98,11 @@ verordnet:[^1]
 
 <sup>2</sup> Werden Missbräuche im Sinne von Artikel 360a Absatz 1 OR festgestellt, so führt sie auf Rechnung der Kommission gemäss Artikel 360b Absatz 3 OR die Schlichtungsverfahren mit den betroffenen Arbeitgebern durch.
 
-<sup>3</sup> Sie achtet darauf, dass die mit den Kontrollen betrauten Personen über Kenntnisse und Kompetenzen im Bereich der Arbeitsmarktkontrollen verfügen.
+<sup>3</sup> Sie achtet darauf, dass die mit den Kontrollen betrauten Personen über eine zertifizierte Ausbildung und über ausreichende Berufserfahrung auf folgenden Gebieten verfügen: \*
+
+- a) \* gerichtliche oder administrative Untersuchungen;
+- b) \* Ausländer- und Sozialversicherungsrecht;
+- c) \* Überwachung der Lohn- und Arbeitsbedingungen.
 
 <sup>4</sup> Nebst den Aufgaben im Zusammenhang mit den Kontrollen und Sanktionen erfüllt sie die folgenden weiteren Aufgaben:
 
@@ -150,6 +154,17 @@ verordnet:[^1]
 - h) die Kommission fällt ihre Entscheide auf der Grundlage der ihr von der ABW, in anonymisierter Form, übermittelten Berichte.
 
 <sup>2</sup> Bei Schwierigkeiten, die notwendigen Informationen zu erhalten, kann der Kommissionspräsident von der Dienststelle verlangen, dass sie direkt bei den Unternehmen Nachforschungen anstellt.
+
+###### Art. 11a \* sofortiger Arbeitsunterbruch
+
+<sup>1</sup> Im Sinne von Artikel 15a Absatz 1 des Gesetzes sind:
+
+- a) eine Kontrollverweigerung, wenn der Betrieb oder die zu kontrollierende Person einem beauftragten Kontrollinspektor den Zugang zur Baustelle oder Teile der Baustelle oder zu den entsprechenden Räumlichkeiten verweigert;
+- b) eine Verweigerung der Mitwirkungspflicht, wenn der Betrieb oder die zu kontrollierende Person die für die Ermittlung des Sachverhalts notwendigen Dokumente und Informationen nicht zur Verfügung stellt.
+
+<sup>2</sup> Unter sofortigem Unterbruch versteht man die unmittelbare Einstellung der Tätigkeiten des Betriebes oder der Person am kontrollierten Arbeitsort.
+
+<sup>3</sup> Die Aufhebung des Unterbruchs erfolgt spätestens mit dem Sanktionsentscheid.
 
 # 4 Kontrollkosten und Gebühren
 
@@ -204,12 +219,22 @@ CSW BO/Abl. 39/2016
 |---|---|---|---|---|
 | 14.09.2016 | 01.10.2016 | Erlass | Erstfassung | BO/Abl. 39/2016 |
 | 12.10.2016 | 01.10.2016 | Art. 10 Abs. 2 | geändert | BO/Abl. 43/2016 |
+| 14.04.2021 | 01.05.2021 | Art. 7 Abs. 3 | geändert | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 7 Abs. 3, a) | eingefügt | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 7 Abs. 3, b) | eingefügt | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 7 Abs. 3, c) | eingefügt | RO/AGS 2021-039 |
+| 14.04.2021 | 01.05.2021 | Art. 11a | eingefügt | RO/AGS 2021-039 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.09.2016 | 01.10.2016 | Erstfassung | BO/Abl. 39/2016 |
+| Art. 7 Abs. 3 | 14.04.2021 | 01.05.2021 | geändert | RO/AGS 2021-039 |
+| Art. 7 Abs. 3, a) | 14.04.2021 | 01.05.2021 | eingefügt | RO/AGS 2021-039 |
+| Art. 7 Abs. 3, b) | 14.04.2021 | 01.05.2021 | eingefügt | RO/AGS 2021-039 |
+| Art. 7 Abs. 3, c) | 14.04.2021 | 01.05.2021 | eingefügt | RO/AGS 2021-039 |
 | Art. 10 Abs. 2 | 12.10.2016 | 01.10.2016 | geändert | BO/Abl. 43/2016 |
+| Art. 11a | 14.04.2021 | 01.05.2021 | eingefügt | RO/AGS 2021-039 |
 
 [^1]: In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
