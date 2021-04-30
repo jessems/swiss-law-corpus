@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/202037/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la péréquation financière et la compensation des charges (OPFC)
-du 22.08.2001 (état au 01.01.2019)
+du 22.08.2001 (état au 01.05.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 52 de la loi du 27 novembre 2000 sur la péréquation financière et la
@@ -80,8 +80,8 @@ population au dernier jour de chaque mois et en divisant la somme ainsi obtenue 
 Art. 6
 Nombre d'élèves et nombre de classes *
 1
-L'Office des services centralisés de la Direction de l'instruction publique relève auprès des écoles le nombre d'élèves déterminants pour l'exécution. Il
-édicte des directives concernant ce recensement. *
+L'Office des services centralisés de la Direction de l'instruction publique et de
+la culture relève auprès des écoles le nombre d'élèves déterminants pour l'exécution. Il édicte des directives concernant ce recensement. *
 Art. 7
 Offre de transports
 1
@@ -251,9 +251,10 @@ Art. 16
 Détermination des parts des communes
 1
 L'Office des transports publics et de la coordination des transports, l'Office
-des services centralisés de la Direction de l'instruction publique , l'Office des affaires sociales et l'Office des assurances sociales fournissent à l'Administration
-des finances les bases de calcul nécessaires à la détermination des parts des
-communes. *
+des services centralisés de la Direction de l'instruction publique et de la culture,
+l'Office de l'intégration et de l'action sociale et l'Office des assurances sociales
+fournissent à l'Administration des finances les bases de calcul nécessaires à la
+détermination des parts des communes. *
 2
 
 Les parts des communes sont calculées *
@@ -263,9 +264,10 @@ b*
 c*
 d*
 
-par l’Office des services centralisés de la Direction de l’instruction publique pour la compensation des charges des traitements du corps enseignant,
-par l’Office des affaires sociales pour la compensation des charges de
-l’aide sociale,
+par l'Office des services centralisés de la Direction de l'instruction publique et de la culture pour la compensation des charges des traitements
+du corps enseignant,
+par l'Office de l'intégration et de l'action sociale pour la compensation des
+charges de l'aide sociale,
 par l’Office des transports publics et de la coordination des transports
 pour la compensation des charges des transports publics,
 par l’Administration des finances pour les compensations de charges liées
@@ -291,16 +293,19 @@ acomptes versés et le montant effectivement dû selon le décompte final est
 compensée avec le deuxième acompte de l’année suivante. *
 2
 
-L’Office des services centralisés de la Direction de l’instruction publique arrête
-les parts des communes pour la compensation des charges des traitements du
-corps enseignant au plus tard à la fin du mois d’octobre de l’année durant laquelle prend fin l’année scolaire considérée.1) *
+L'Office des services centralisés de la Direction de l'instruction publique et de
+la culture arrête les parts des communes pour la compensation des charges
+des traitements du corps enseignant au plus tard à la fin du mois d’octobre de
+l’année durant laquelle prend fin l’année scolaire considérée. 1) *
 3
 
 L’Office des assurances sociales arrête les parts des communes pour la compensation des charges des prestations complémentaires et des allocations familiales en faveur des personnes sans activité lucrative au plus tard à la fin du
 mois de mai de l’année suivante. *
 4
 
-L’Office des affaires sociales arrête les parts des communes pour la compensation des charges de l’aide sociale au plus tard à la fin du mois de mai de l’année suivante. *
+L'Office de l'intégration et de l'action sociale arrête les parts des communes
+pour la compensation des charges de l’aide sociale au plus tard à la fin du
+mois de mai de l’année suivante. *
 5
 
 L’Administration des finances arrête les parts des communes pour la compensation des charges liées à la nouvelle répartition des tâches au plus tard à la
@@ -365,7 +370,7 @@ Art. 17d * d Réglementation dérogatoire
 1
 Si les coûts imputables à une commune au sens de l’article 24, alinéa 6 LPFC
 excèdent 400 francs par habitant en incluant les participations aux frais de traitement conformément aux articles 24b et 24e LPFC, la Direction de l’instruction
-publique peut augmenter la participation cantonale.
+publique et de la culture peut augmenter la participation cantonale. *
 2
 
 L’augmentation de la participation cantonale peut être autorisée, en particulier, si
@@ -394,13 +399,13 @@ Budgétisation et paiement des acomptes
 1
 Des acomptes mensuels sont versés pendant l'année en cours sur la part des
 communes dans la compensation des charges des traitements du personnel
-enseignant. La facturation incombe à l'Office des services centralisés de la Direction de l'instruction publique. *
+enseignant. La facturation incombe à l'Office des services centralisés de la Direction de l’instruction publique et de la culture. *
 2
 
 Des acomptes sont versés, à la fin du mois de juin au plus tard, sur les avoirs
 prévisionnels des communes ou les créances prévisionnelles du canton résultant du décompte de la compensation des charges de l'aide sociale pour l'année en cours. Ils représentent au maximum deux tiers du dernier avoir ou de la
-dernière créance. Le calcul de l'avoir ou de la créance incombe à l'Office des
-affaires sociales.
+dernière créance. Le calcul de l'avoir ou de la créance incombe à l'Office de
+l'intégration et de l'action sociale. *
 3
 
 Les communes versent un acompte de 50 pour cent de leur part prévisionnelle dans la compensation des charges des transports publics à fin février et à
@@ -459,7 +464,8 @@ des charges particulièrement lourdes, peuvent bénéficier d’une compensation
 de la différence pendant une période transitoire. *
 2
 
-Le Conseil-exécutif fixe, sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, et de la Direction des finances
+Le Conseil-exécutif fixe, sur proposition de la Direction de l’intérieur et de la
+justice et de la Direction des finances *
 a*
 
 la compensation des pertes financières résultant d’une fusion sur la dotation minimale et sur la prestation complémentaire géo-topographique;
@@ -506,10 +512,6 @@ Si des modifications par rapport aux données fournies interviennent lors de
 l'approbation des comptes annuels, les communes doivent les communiquer à
 l'Administration des finances.
 
-11
-
-631.111
-
 7 Dispositions transitoires et finales
 Art. 27
 Transfert de la charge fiscale
@@ -528,6 +530,14 @@ Les versements et les perceptions des prestations relevant de la réglementation
 le 30 novembre de la première année d'application de la LPFC, une fois pour
 toutes pour la durée de validité totale de cette réglementation, sous réserve de
 l'alinéa 2.
+1)
+
+RSB 631.1
+
+11
+
+631.111
+
 2
 
 Les bonifications et les paiements sont redéfinis pendant la durée de validité
@@ -551,17 +561,7 @@ des routes cantonales. *
 Art. 29
 Impôts annuels résultant du passage à la taxation fiscale annuelle
 1
-Les impôts annuels visés à l'article 273 de la loi du 21 mai 2000 sur les impôts (LI)2) , qui résultent du passage à la taxation fiscale annuelle, sont considérés comme des impôts communaux ordinaires au sens de l'article 2.
-1)
-2)
-
-RSB 631.1
-RSB 661.11
-
-631.111
-
-12
-
+Les impôts annuels visés à l'article 273 de la loi du 21 mai 2000 sur les impôts (LI)1) , qui résultent du passage à la taxation fiscale annuelle, sont considérés comme des impôts communaux ordinaires au sens de l'article 2.
 Art. 30
 Détermination de la population résidante pour l'année 2001
 1
@@ -576,12 +576,28 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 
+1)
+2)
+3)
+4)
+5)
+
 Ordonnance du 29 juin 1983 sur les rives des lacs et des rivières: 2)
 Ordonnance du 15 novembre 1989 sur l'aménagement des eaux: 3)
 Ordonnance du 23 août 1995 sur la participation des communes aux
 coûts des transports publics (OPCTP):4)
 Ordonnance cantonale du 24 mars 1999 sur la protection des eaux
 (OPE):5)
+
+RSB 661.11
+RSB 704.111
+RSB 751.111.1
+RSB 762.415
+RSB 821.1
+
+631.111
+
+12
 
 Art. 32
 Abrogation d'un acte législatif
@@ -602,20 +618,6 @@ un décompte supplémentaire au 31 juillet 2012 pour la compensation des
 charges des traitements du corps enseignant, en vue du passage au décompte
 sur l'année scolaire.
 
-2)
-3)
-4)
-5)
-
-RSB 704.111
-RSB 751.111.1
-RSB 762.415
-RSB 821.1
-
-13
-
-631.111
-
 T2 Dispositions transitoires de la modification du 02.04.2014 *
 Art. T2-1 *
 1
@@ -633,6 +635,10 @@ L'état au 30 juin 2013 des routes communales des classes 1 à 3, selon la
 classification de l'Office fédéral de la topographie fondée sur les données de
 2008 concernant les routes, est déterminant pour la longueur des routes des
 communes selon l'ancienne classification.
+
+13
+
+631.111
 
 T3 Dispositions transitoires de la modification du 26.10.2016 *
 Art. T3-1 *
@@ -961,8 +967,8 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
-01.08.2012
 01.01.2012
+01.08.2012
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1127,6 +1133,17 @@ Décision
 24.10.2018
 24.10.2018
 24.10.2018
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
 
 16
 Entrée en vigueur
@@ -1140,6 +1157,17 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 
 Elément
 
@@ -1157,6 +1185,17 @@ Art. 15 al. 3, c
 Art. 15 al. 3, d
 Art. 17b al. 2
 Annexe 1
+Art. 6 al. 1
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 16 al. 2, a
+Art. 16 al. 2, b
+Art. 17 al. 2
+Art. 17 al. 4
+Art. 17d al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 24 al. 2
 
 modifié
 introduit
@@ -1168,6 +1207,17 @@ modifié
 introduit
 abrogé
 Contenu modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 14-100
 16-067
@@ -1179,6 +1229,17 @@ Contenu modifié
 18-071
 18-071
 18-071
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
 
 17
 
@@ -1192,6 +1253,7 @@ Décision
 Texte législatif
 Art. 4
 Art. 6
+Art. 6 al. 1
 Art. 6 al. 1
 Art. 6 al. 1
 Art. 8 al. 1
@@ -1229,13 +1291,13 @@ Art. 15 al. 6
 Art. 15 al. 6
 Titre 4.1
 Art. 16 al. 1
-Art. 16 al. 1
 
 22.08.2001
 26.10.2011
 26.10.2011
 27.11.2002
 26.10.2011
+10.03.2021
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1271,7 +1333,6 @@ Art. 16 al. 1
 25.04.2012
 26.10.2011
 27.11.2002
-26.10.2011
 
 Entrée en vigueur
 01.10.2001
@@ -1279,6 +1340,7 @@ Entrée en vigueur
 01.08.2012
 01.01.2003
 01.08.2012
+01.05.2021
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1314,7 +1376,6 @@ Entrée en vigueur
 01.08.2012
 01.01.2012
 01.01.2003
-01.01.2012
 
 Modification
 
@@ -1327,19 +1388,20 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-titre modifié
 modifié
 modifié
 modifié
 modifié
 titre modifié
 modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
 introduit
 introduit
 modifié
@@ -1359,7 +1421,6 @@ introduit
 introduit
 modifié
 introduit
-modifié
 modifié
 
 01-60
@@ -1367,6 +1428,7 @@ modifié
 11-123 | 12-12
 03-5
 11-123 | 12-12
+21-026
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1402,7 +1464,6 @@ modifié
 12-39
 11-123 | 12-12
 03-5
-11-129
 
 631.111
 
@@ -1413,8 +1474,13 @@ Elément
 Décision
 
 Art. 16 al. 1
+Art. 16 al. 1
+Art. 16 al. 1
+Art. 16 al. 2
 Art. 16 al. 2
 Art. 16 al. 2, a
+Art. 16 al. 2, a
+Art. 16 al. 2, b
 Art. 16 al. 2, b
 Art. 16 al. 2, c
 Art. 16 al. 2, c
@@ -1423,8 +1489,10 @@ Art. 17 al. 1
 Art. 17 al. 1
 Art. 17 al. 2
 Art. 17 al. 2
+Art. 17 al. 2
 Art. 17 al. 3
 Art. 17 al. 3
+Art. 17 al. 4
 Art. 17 al. 4
 Art. 17 al. 5
 Titre 4.2
@@ -1433,8 +1501,11 @@ Art. 17b
 Art. 17b al. 2
 Art. 17c
 Art. 17d
+Art. 17d al. 1
 Art. 18 al. 1
 Art. 18 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
 Art. 18 al. 3
 Art. 19
 Art. 19 al. 1
@@ -1446,21 +1517,16 @@ Art. 19 al. 2
 Art. 19 al. 3
 Art. 19 al. 4
 Art. 20
-Art. 20 al. 1
-Art. 20 al. 2
-Art. 21
-Art. 22
-Art. 23
-Art. 24 al. 1
-Art. 24 al. 2, a
-Art. 24 al. 3
-Art. 26 al. 1
-Art. 28 al. 3
 
+26.10.2011
 29.10.2014
+10.03.2021
 26.10.2011
+10.03.2021
 26.10.2011
+10.03.2021
 26.10.2011
+10.03.2021
 26.10.2011
 29.10.2014
 26.10.2011
@@ -1468,9 +1534,11 @@ Art. 28 al. 3
 29.10.2014
 27.11.2002
 26.10.2011
+10.03.2021
 26.10.2011
 26.10.2011
 26.10.2011
+10.03.2021
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1478,19 +1546,12 @@ Art. 28 al. 3
 24.10.2018
 26.10.2011
 26.10.2011
+10.03.2021
 27.11.2002
 26.10.2011
+10.03.2021
+10.03.2021
 29.10.2014
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1503,10 +1564,15 @@ Art. 28 al. 3
 26.10.2011
 
 Entrée en vigueur
+01.01.2012
 01.01.2015
+01.05.2021
 01.01.2012
+01.05.2021
 01.01.2012
+01.05.2021
 01.01.2012
+01.05.2021
 01.01.2012
 01.01.2015
 01.01.2012
@@ -1514,9 +1580,11 @@ Entrée en vigueur
 01.01.2015
 01.01.2003
 01.08.2012
+01.05.2021
 01.01.2012
 01.01.2012
 01.01.2012
+01.05.2021
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1524,19 +1592,12 @@ Entrée en vigueur
 01.01.2019
 01.08.2012
 01.08.2012
+01.05.2021
 01.01.2003
 01.01.2012
+01.05.2021
+01.05.2021
 01.01.2015
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1554,11 +1615,7 @@ Référence ROB
 
 modifié
 modifié
-introduit
-introduit
-introduit
 modifié
-introduit
 modifié
 modifié
 introduit
@@ -1566,6 +1623,17 @@ modifié
 introduit
 modifié
 introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
 introduit
 introduit
 introduit
@@ -1573,6 +1641,9 @@ introduit
 abrogé
 introduit
 introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1586,21 +1657,16 @@ introduit
 introduit
 introduit
 titre modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-introduit
-modifié
-introduit
-modifié
-introduit
 
+11-129
 14-100
+21-026
 11-123 | 12-12
+21-026
 11-123 | 12-12
+21-026
 11-123 | 12-12
+21-026
 11-123 | 12-12
 14-100
 11-123 | 12-12
@@ -1608,9 +1674,11 @@ introduit
 14-100
 03-5
 11-123 | 12-12
+21-026
 11-123 | 12-12
 11-129
 11-123 | 12-12
+21-026
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1618,19 +1686,12 @@ introduit
 18-071
 11-123 | 12-12
 11-123 | 12-12
+21-026
 03-5
 11-123 | 12-12
+21-026
+21-026
 14-100
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1650,6 +1711,17 @@ Elément
 
 Décision
 
+Art. 20 al. 1
+Art. 20 al. 2
+Art. 21
+Art. 22
+Art. 23
+Art. 24 al. 1
+Art. 24 al. 2
+Art. 24 al. 2, a
+Art. 24 al. 3
+Art. 26 al. 1
+Art. 28 al. 3
 Titre T1
 Art. T1-1
 Titre T2
@@ -1663,6 +1735,17 @@ Annexe 1
 
 26.10.2011
 26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+10.03.2021
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
 02.04.2014
 02.04.2014
 26.10.2016
@@ -1673,6 +1756,17 @@ Annexe 1
 24.10.2018
 
 Entrée en vigueur
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.05.2021
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2012
 01.01.2012
 01.01.2015
@@ -1688,6 +1782,17 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
 introduit
 introduit
 introduit
@@ -1699,6 +1804,17 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+21-026
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
 14-37
