@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2970/show_as_json"
+version: "2021-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.04.2021)
+Vom 04.01.2000 (Stand 01.05.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -68,15 +68,19 @@ beschliesst:
 
 ###### § 6 \* Telearbeit
 
-<sup>1</sup> Telearbeit ermöglicht den Mitarbeiterinnen und Mitarbeitern, unter Berücksichtigung der betrieblichen Anforderungen, einen Teil ihrer Arbeitszeit an einem Telearbeitsplatz zu erbringen.
+<sup>1</sup> Telearbeit ermöglicht den Mitarbeiterinnen und Mitarbeitern, einen Teil ihrer Arbeitszeit an einem Telearbeitsplatz zu erbringen. \*
+
+<sup>1<sup>bis</sup></sup> Telearbeit darf die Aufgabenerfüllung nicht beeinträchtigen. Eine Beeinträchtigung der Aufgabenerfüllung kann betrieblich begründet sein oder in der Person der Mitarbeiterin oder des Mitarbeiters liegen. \*
 
 <sup>2</sup> Telearbeit umfasst sämtliche Tätigkeiten, die regelmässig räumlich entfernt vom ordentlichen dienstlichen Arbeitsplatz in der kantonalen Verwaltung ausgeführt werden. Die Telearbeit wird dabei in der Regel durch Informations- und Kommunikationstechnik unterstützt.
 
 <sup>3</sup> Nicht als Telearbeit gelten der gelegentliche Fernzugriff auf die Informatiksysteme und das Datennetz der Kantonsverwaltung sowie Tätigkeiten, die sporadisch räumlich entfernt vom ordentlichen dienstlichen Arbeitsplatz in der kantonalen Verwaltung ausgeführt werden.
 
-<sup>4</sup> Es besteht kein Rechtsanspruch auf Telearbeit noch kann diese angeordnet werden.
+<sup>4</sup> Die Mitarbeiterinnen und Mitarbeiter können Arbeitszeit im Umfang von bis zu 20 % ihres Beschäftigungsgrads an einem Telearbeitsplatz erbringen, sofern die Voraussetzungen von Abs. 1<sup>bis</sup> erfüllt sind. Die Genehmigung von Telearbeit im Umfang von mehr als 20 % des Beschäftigungsgrads liegt im Ermessen der zuständigen Stelle. \*
 
-<sup>5</sup> Die Anstellungsbehörde entscheidet über den Antrag auf Telearbeit.
+<sup>5</sup> Sofern die Anstellungsbehörde keine abweichende Regelung trifft, entscheidet die vorgesetzte Person über den Antrag auf Telearbeit und über die damit verbundenen Bedingungen. \*
+
+<sup>5<sup>bis</sup></sup> Telearbeit kann nicht angeordnet werden. \*
 
 <sup>6</sup> Die Telearbeitenden haben dafür Gewähr zu bieten, dass auch am Telearbeitsplatz das Dienstgeheimnis sowie die datenschutzrechtlichen Bestimmungen jederzeit eingehalten werden.
 
@@ -527,6 +531,11 @@ GS 33.1033
 | 08.12.2020 | 01.04.2021 | § 23 Abs. 1, Bst. b. | geändert | GS 2021.034 |
 | 08.12.2020 | 01.04.2021 | § 23 Abs. 1, Bst. c. | geändert | GS 2021.034 |
 | 08.12.2020 | 01.04.2021 | § 23 Abs. 1, Bst. d. | eingefügt | GS 2021.034 |
+| 20.04.2021 | 01.05.2021 | § 6 Abs. 1 | geändert | GS 2021.040 |
+| 20.04.2021 | 01.05.2021 | § 6 Abs. 1<sup>bis</sup> | eingefügt | GS 2021.040 |
+| 20.04.2021 | 01.05.2021 | § 6 Abs. 4 | geändert | GS 2021.040 |
+| 20.04.2021 | 01.05.2021 | § 6 Abs. 5 | geändert | GS 2021.040 |
+| 20.04.2021 | 01.05.2021 | § 6 Abs. 5<sup>bis</sup> | eingefügt | GS 2021.040 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -543,6 +552,11 @@ GS 33.1033
 | § 5 Abs. 1 | 08.12.2020 | 01.04.2021 | geändert | GS 2021.034 |
 | § 5 Abs. 4 | 08.12.2020 | 01.04.2021 | aufgehoben | GS 2021.034 |
 | § 6 | 18.09.2012 | 01.01.2013 | totalrevidiert | GS 37.1039 |
+| § 6 Abs. 1 | 20.04.2021 | 01.05.2021 | geändert | GS 2021.040 |
+| § 6 Abs. 1<sup>bis</sup> | 20.04.2021 | 01.05.2021 | eingefügt | GS 2021.040 |
+| § 6 Abs. 4 | 20.04.2021 | 01.05.2021 | geändert | GS 2021.040 |
+| § 6 Abs. 5 | 20.04.2021 | 01.05.2021 | geändert | GS 2021.040 |
+| § 6 Abs. 5<sup>bis</sup> | 20.04.2021 | 01.05.2021 | eingefügt | GS 2021.040 |
 | § 6a | 18.09.2012 | 01.01.2013 | aufgehoben | GS 37.1039 |
 | § 7 | 25.10.2011 | 01.01.2012 | totalrevidiert | GS 37.664 |
 | § 7 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
