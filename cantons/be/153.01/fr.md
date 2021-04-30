@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.01"
 title: "Personalgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/201958/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/221233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22583"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur le personnel (LPers)
-du 16.09.2004 (état au 01.01.2020)
+du 16.09.2004 (état au 01.05.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -47,11 +47,11 @@ concernant en particulier les membres du corps enseignant, les collaborateurs
 et les collaboratrices de l’Université, de la Haute école spécialisée bernoise et
 de la Haute école pédagogique, les juges, les membres de la Police cantonale,
 les médecins hospitaliers et les membres des autorités de protection de l’enfant et de l’adulte. *
-3
-
 Seules les dispositions concernant la période de fonction, la progression générale des traitements, le secret de fonction, la récusation, l’interdiction d’accepter des dons, les activités annexes et la responsabilité s’appliquent aux
 prestataires de services à titre accessoire. Seules les dispositions concernant
 la responsabilité s’appliquent aux membres du Grand Conseil.
+3
+
 * Tableaux des modifications à la fin du document
 05-45
 
@@ -59,10 +59,10 @@ la responsabilité s’appliquent aux membres du Grand Conseil.
 
 2
 
-4
-
 Le Conseil-exécutif peut édicter d’autres prescriptions pour les prestataires de
 services à titre accessoire.
+4
+
 Art. 3
 Définitions
 1
@@ -79,17 +79,17 @@ Les employés et employées sont des agents et des agentes qui ont été engagé
 
 Les membres d’autorité à titre principal sont des agents et des agentes qui
 ont été élus pour une période de fonction. *
-5
-
 Les prestataires de services à titre accessoire sont des personnes qui
 exercent une fonction pour le canton mais qui ne se trouvent pas dans des rapports de travail avec le canton.
+5
+
 6
 
 Les membres d’autorité à titre accessoire sont des prestataires de services à
 titre accessoire qui ont été élus pour une période de fonction.
+Les membres de commission sont des prestataires de services à titre accessoire qui ont été élus pour une période de fonction.
 7
 
-Les membres de commission sont des prestataires de services à titre accessoire qui ont été élus pour une période de fonction.
 8
 
 …*
@@ -145,9 +145,9 @@ Consultation
 Le Conseil-exécutif ou sa délégation organise, si besoin est et sous la forme
 appropriée, une consultation des organisations de l’économie et des communes intéressées portant sur les valeurs-repère applicables aux conditions
 d’engagement du canton.
+Ont le droit d’être consultées les associations représentatives au niveau cantonal. Le Conseil-exécutif tranche en cas de doute.
 2
 
-Ont le droit d’être consultées les associations représentatives au niveau cantonal. Le Conseil-exécutif tranche en cas de doute.
 3
 
 Les consultations se déroulent en règle générale au moins une fois par an,
@@ -159,10 +159,10 @@ Le Conseil-exécutif définit la politique du personnel du canton en vertu des
 principes de l’article 4. Il crée des instruments permettant de la mettre en
 œuvre, en particulier des instruments de gestion et d’encouragement des
 agents et des agentes.
-2
-
 La Direction des finances élabore la politique du personnel à l’intention du
 Conseil-exécutif et surveille l’application de la législation sur le personnel.
+2
+
 3
 
 La Direction des finances assure la coordination des mesures relevant de la
@@ -175,10 +175,10 @@ concerne les questions de personnel.
 
 4
 
-4
-
 Les Directions, la Chancellerie d’Etat, la Cour suprême, le Tribunal administratif et le Parquet général exécutent dans leur domaine de compétence la politique du personnel édictée par le Conseil-exécutif. Ils appuient et surveillent en
 particulier l’emploi approprié du personnel ainsi que le perfectionnement de celui-ci. *
+4
+
 5
 
 La hiérarchie a la responsabilité d’attribuer les tâches au personnel de façon
@@ -193,13 +193,13 @@ Planification des postes et rapport sur les ressources humaines
 1
 Un état des postes est tenu pour piloter et surveiller les effectifs et les
 charges de personnel dans les Directions et à la Chancellerie d‘Etat.
+Il est porté chaque année à la connaissance du Grand Conseil par le Conseilexécutif, en même temps que le budget.
 2
 
-Il est porté chaque année à la connaissance du Grand Conseil par le Conseilexécutif, en même temps que le budget.
 3
 
 Dans le cadre du rapport annuel sur les ressources humaines, le service
-compétent de la Direction des finances publie des indicateurs statistiques détaillés sur le personnel jusqu’au niveau des offices et des classes de traitement.
+compétent de la Direction des finances publie des indicateurs statistiques détaillés sur le personnel jusqu’au niveau des offices et des classes de traite ment.
 
 1.3 Participation et partenariat social
 Art. 8
@@ -208,11 +208,11 @@ Associations de personnel
 Le Conseil-exécutif ou les unités administratives par lui désignées ainsi que la
 Direction de la magistrature informent en temps utile les associations de personnel de toutes les questions importantes en matière de personnel, en particulier des projets de réorganisations globales et de suppressions de postes de
 grande ampleur. *
-2
-
 Le Conseil-exécutif ou sa délégation consulte les associations de personnel
 avant d’édicter, de modifier ou d’abroger des dispositions importantes sur les
 rapports de travail, et avant d’arrêter les mesures salariales annuelles.
+2
+
 3
 
 Une délégation du Conseil-exécutif ou de la Direction de la magistrature entretient, en fonction des besoins, un dialogue avec les associations de personnel. *
@@ -237,11 +237,11 @@ Règlement des conflits collectifs de travail
 1
 Le canton, les associations de personnel, ainsi que les agents et les agentes
 cantonaux s’efforcent de résoudre les conflits du travail par la négociation.
-2
-
 Toute grève doit obligatoirement être précédée d’une procédure de conciliation dirigée par un médiateur ou une médiatrice. Si au bout de dix jours les parties n’ont pas réussi à s’accorder sur une personne, celle-ci est désignée par le
 président ou la présidente de la Cour suprême. Une représentation du Conseilexécutif et des représentants et représentantes des associations de personnel
 prennent part à la procédure de conciliation.
+2
+
 Art. 12
 Grève et lock-out
 1
@@ -349,11 +349,11 @@ Toutes les données, y compris le contenu du courrier électronique, peuvent
 Art. 12d * Evaluation de données personnelles
 1
 Les données enregistrées en vertu de l’article 12c peuvent faire l'objet d'évaluations ne se rapportant pas aux personnes.
-2
-
 Les données enregistrées en vertu de l'article 12c ne peuvent, par sondage,
 faire l'objet d'évaluations non nominales se rapportant aux personnes que dans
 les buts suivants:
+2
+
 a
 b
 
@@ -381,9 +381,9 @@ pour contrôler les temps de travail individuels.
 
 8
 
+Les agents et agentes doivent être informés au préalable des évaluations réalisées en vertu de l'alinéa 3, lettre a.
 4
 
-Les agents et agentes doivent être informés au préalable des évaluations réalisées en vertu de l'alinéa 3, lettre a.
 Art. 12e * Dispositions d'exécution
 1
 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance, en
@@ -415,11 +415,11 @@ Les rapports de travail des agents et des agentes s’achèvent au plus tard à 
 fin du mois au cours duquel la personne concernée atteint l’âge de 65 ans. Le
 Conseil-exécutif désigne les catégories professionnelles pour lesquelles ils
 s’achèvent à un autre moment de l’année.
-2
-
 Des agents et des agentes dont les rapports de travail se sont achevés
 conformément à l’alinéa 1 peuvent être réengagés d’année en année, au plus
 tard cependant jusqu’à ce qu’ils atteignent l’âge de 70 ans. *
+2
+
 3–4
 
 …*
@@ -449,17 +449,16 @@ La suspension provisoire incombe aux organes de surveillance. La suspension des 
 
 La disparition des motifs justifiant la suspension provisoire entraîne la fin de la
 suspension.
+La procédure de résiliation des rapports de travail doit le cas échéant être ouverte dans un délai raisonnable.
 4
 
-La procédure de résiliation des rapports de travail doit le cas échéant être ouverte dans un délai raisonnable.
 5
 
 La suspension ne peut durer que le temps nécessaire à l’exécution rapide de
 la procédure de résiliation des rapports de travail.
-6
-
 Les conditions d’assurance auprès de la Caisse de pension bernoise (CPB)
 et de la Caisse d’assurance du corps enseignant bernois (CACEB) ne sont touchées ni par la réduction ni par la suppression du traitement. Le canton continue de payer les cotisations de l’employeur et de l’employé correspondantes.
+6
 
 2.2 Rapports de travail des employés et employées *
 2.2.1 Création et durée des rapports de travail *
@@ -475,10 +474,9 @@ Art. 16a * Durée du contrat
 1
 Les rapports de travail sont en règle générale à durée indéterminée. Dans
 des cas exceptionnels, le contrat de travail peut stipuler une échéance.
-2
-
 Les rapports de travail à durée déterminée sont conclus pour cinq ans au
 maximum. Des rapports de travail à durée déterminée se succédant sans interruption pendant plus de cinq ans sont considérés comme conclus pour une durée indéterminée.
+2
 
 153.01
 
@@ -499,13 +497,14 @@ travail dérogeant ponctuellement aux dispositions de la législation sur le per
 
 Des dérogations sont notamment autorisées en ce qui concerne les délais et
 les motifs de résiliation, les conséquences de la résiliation, le calcul du traitement, la réglementation des activités accessoires, les vacances et les congés.
-3
-
 A moins que le Conseil-exécutif ne soit, en qualité d’autorité d’engagement,
 compétent pour conclure le contrat de travail, la compétence en incombe aux
 Directions ou à la Chancellerie d’Etat ainsi qu’aux établissements dotés de la
 personnalité juridique soumis à la présente loi, d’entente avec le service compétent de la Direction des finances. Le contrat de travail est conclu d’entente
-avec la Direction de la justice, des affaires communales et des affaires ecclésiastiques lorsque la Direction des finances est concernée. *
+avec la Direction de l’intérieur et de la justice lorsque la Direction des finances
+est concernée. *
+3
+
 4
 
 La Direction de la magistrature, la Cour suprême, le Tribunal administratif, les
@@ -519,27 +518,26 @@ Autorité d’engagement *
 Le Conseil-exécutif, la Direction de la magistrature, la Cour suprême, le Tribunal administratif, les autres autorités de justice administrative indépendantes
 de l’administration et le Parquet général ainsi que les établissements dotés de
 la personnalité juridique régis par la présente loi sont des autorités d’engagement. *
-2
-
 Le Conseil-exécutif peut déléguer sa compétence aux Directions et à la
 Chancellerie d’Etat. Celles-ci peuvent, par voie d’ordonnance, déléguer cette
 compétence aux unités administratives qui leur sont subordonnées.
+2
 
 11
 
 153.01
 
-2a
-
 La Direction de la magistrature peut déléguer sa compétence à l'état-major
 des ressources. *
+2a
+
 3
 
 La Cour suprême peut déléguer sa compétence aux autorités judiciaires de
 première instance. *
+Le Parquet général peut déléguer sa compétence aux procureurs et procureures en chef ainsi qu’au procureur ou à la procureure des mineurs en chef. *
 4
 
-Le Parquet général peut déléguer sa compétence aux procureurs et procureures en chef ainsi qu’au procureur ou à la procureure des mineurs en chef. *
 Art. 20
 Autorité de surveillance
 1
@@ -549,10 +547,10 @@ L’autorité de surveillance est en règle générale l’autorité d’engagem
 Les autorités de surveillance sont toutefois les Directions ou la Chancellerie
 d’Etat lorsque l’autorité d’engagement est une unité administrative qui leur est
 subordonnée. *
-3
-
 L’article 13 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires
 et du Ministère public (LOJM) 1) désigne les autorités de surveillance des autorités judiciaires et du Ministère public. *
+3
+
 Art. 21
 Recrutement
 1
@@ -565,21 +563,20 @@ Art. 22
 Période probatoire
 1
 Sous réserve d’une réglementation dérogatoire applicable de cas en cas, l’autorité d’engagement engage les employés et employées à l’essai. *
-2
-
 Pendant la période probatoire, les parties peuvent en tout temps résilier les
 rapports de travail pour la fin d’un mois. Le délai de préavis est de sept jours
 durant le premier mois et d’un mois durant le reste de la période probatoire.
+2
+
 3
 
 La période probatoire dure six mois au plus, sous réserve de l’alinéa 4. Si la
 résiliation n’a pas été prononcée pendant la période probatoire, les rapports de
 travail sont définitifs.
-4
-
 Si la durée de la période d’évaluation est raccourcie à cause d’une absence
 du poste de travail, l’autorité d'engagement peut prolonger d’autant la période
 probatoire. *
+4
 
 1)
 
@@ -614,7 +611,8 @@ pour la fin d’un mois moyennant un préavis de trois mois. *
 Art. 25
 Résiliation par l’autorité d’engagement *
 1
-L’autorité d’engagement peut, par voie de décision, résilier les rapports de travail pour la fin d’un mois moyennant un délai de préavis de trois mois. Le
+L’autorité d’engagement peut, par voie de décision, résilier les rapports de
+travail pour la fin d’un mois moyennant un délai de préavis de trois mois. Le
 Conseil-exécutif peut, par voie d’ordonnance, fixer des délais et des termes de
 résiliation différents pour des catégories de personnel particulières. *
 2
@@ -658,35 +656,33 @@ Des dérogations à la présente loi sont admises quant au délai de préavis (a
 par ailleurs pas excéder le maximum prévu par la loi. Des contributions
 peuvent en outre être octroyées au coût d’une aide extérieure à la réorientation
 professionnelle.
-3
-
 A moins que le Conseil-exécutif ne soit, en qualité d’autorité d’engagement,
 compétent pour conclure la convention de départ, la compétence en incombe
 aux Directions ou à la Chancellerie d’Etat ainsi que, pour leurs domaines respectifs, aux établissements dotés de la personnalité juridique soumis à la présente loi, d’entente avec le service compétent de la Direction des finances. La
-convention de départ est conclue d’entente avec la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques lorsque la Direction des finances est concernée. *
+convention de départ est conclue d’entente avec la Direction de l’intérieur et de
+la justice lorsque la Direction des finances est concernée. *
+3
+
 4
 
 La Direction de la magistrature, la Cour suprême, le Tribunal administratif, les
 autres autorités de justice administrative indépendantes de l’administration et
 le Parquet général sont compétents pour conclure les conventions de départ
 dans leurs domaines respectifs. Le service compétent de la Direction des finances prend position au préalable. *
-
-153.01
-
-14
-
 Art. 28
 Résiliation en temps inopportun
 1
 Après l’échéance de la période probatoire, l’autorité d’engagement ne peut
 résilier les rapports de travail *
-a*
-
-pendant que l’employé ou l’employée accomplit un service militaire
+a * pendant que l’employé ou l’employée accomplit un service militaire
 suisse, un service civil, un service de protection civile ou un service de la
 Croix-Rouge ainsi que pendant les quatre semaines qui précèdent et qui
 suivent ce service pour autant qu’il ait duré plus de douze jours;
+
+153.01
+
+14
+
 b * pendant une incapacité de travail partielle ou totale résultant d’une maladie ou d’un accident non imputables à la faute de l’employé ou de l’employée, et cela durant 60 jours à compter du début de l’incapacité de travail à partir de la deuxième et jusqu’à la cinquième année de service, durant 150 jours à partir de la sixième et jusqu’à la neuvième année de service et durant 180 jours à partir de la dixième année de service;
 c * pendant que l’employé ou l’employée participe, avec l’accord de l’autorité,
 à un service d’aide à l’étranger ordonné par l’autorité fédérale compétente;
@@ -709,17 +705,8 @@ période.
 
 Si le terme de résiliation des rapports de travail ne coïncide pas avec la fin
 d’un mois parce que le délai de résiliation a été suspendu, les rapports de tra vail se poursuivent jusqu’à la fin du mois suivant.
-4
-
 Les périodes prévues à l’alinéa 1 ne s’appliquent pas en cas de résiliation immédiate des rapports de travail pour de justes motifs.
-
-1)
-
-RS 151.1
-
-15
-
-153.01
+4
 
 Art. 29
 Conséquences d’une résiliation non motivée
@@ -729,6 +716,15 @@ Si les rapports de travail sont résiliés par voie de décision sans motifs per
 2
 
 Si l’autorité d'engagement constate qu’il est impossible de continuer d’employer la personne concernée pour des raisons dont celle-ci n’est pas responsable, celle-ci bénéficie d’un droit au sens de l’article 32 ou 33. *
+
+1)
+
+RS 151.1
+
+15
+
+153.01
+
 Art. 30
 Résiliation à la suite de la suppression d’un poste
 1
@@ -738,10 +734,10 @@ au sens de l’article 23. *
 2
 
 L’autorité s’efforce de proposer un poste acceptable aux personnes concernées.
-3
-
 Le Conseil-exécutif prend par voie d’ordonnance des mesures visant à faciliter le placement du personnel et à éviter dans la mesure du possible des licenciements faisant suite à des suppressions de postes ou à les accompagner
 d’un volet social par le biais du financement de mesures de soutien.
+3
+
 Art. 31
 Poste acceptable
 1
@@ -762,11 +758,6 @@ plus de 25 pour cent.
 Le Conseil-exécutif précise par voie d’ordonnance dans quelle mesure la réduction du traitement ou du degré d’occupation conformément à l’alinéa 1,
 lettre c, est acceptable sans rigueur particulière. Il règle en particulier le maintien de l’assurance de l’ancien traitement avec la participation de l’employeur
 au financement des primes, lorsque le nouveau traitement est inférieur à l’ancien.
-
-153.01
-
-16
-
 Art. 32
 Indemnité de départ
 1
@@ -774,20 +765,24 @@ Si les rapports de travail sont résiliés en vertu de l’article 25, alinéa 2
 ou de l’article 30, alinéa 1 sans qu’une faute puisse être imputée à la personne
 concernée et qu’aucun poste acceptable ne puisse lui être proposé au sein du
 canton, une indemnité de départ lui est versée. L'alinéa 4 est réservé. *
-2
+
+153.01
+
+16
 
 Le Conseil-exécutif fixe, par voie d’ordonnance, le montant de l’indemnité en
 l’échelonnant en fonction de l’âge et de l’ancienneté de service. L’indemnité ne
 doit pas dépasser le montant correspondant à 18 mois de traitement de la personne concernée.
+2
+
 3
 
 Si la personne concernée remplit les conditions pour bénéficier d’une rente
 conformément à l’article 33, le versement d’une indemnité de départ est exclu.
-4
-
 Si la personne concernée trouve, dans les 18 mois suivant la résiliation de
 ses rapports de travail, un poste acceptable au sein du canton ou chez un
 autre employeur, l’indemnité de départ est réduite ou supprimée. Le Conseilexécutif règle les modalités de détail par voie d’ordonnance. *
+4
 
 2.2.4 Conséquences en matière de prévoyance
 Art. 33
@@ -803,24 +798,23 @@ ont atteint l’âge de 56 ans et font état d’au moins 16 années de cotisati
 
 La rente spéciale est versée jusqu’à ce que le droit réglementaire complet à
 la rente de vieillesse soit atteint. *
+Quiconque a droit à une rente spéciale a également droit à une rente de raccordement de la part de l’institution de prévoyance.
 3
 
-Quiconque a droit à une rente spéciale a également droit à une rente de raccordement de la part de l’institution de prévoyance.
 4
 
 La rente pour enfant et la rente de raccordement obéissent aux principes régissant les prestations de l’institution de prévoyance compétente. Le cas
 échéant, la prestation de sortie versée et les éventuelles prestations reçues
 d’autres assurances sociales sont déduites du droit à la rente spéciale en cas
 de résiliation non fautive des rapports de travail.
+Si le ou la bénéficiaire d’une rente spéciale reprend une activité lucrative, les
+dispositions en matière de révision d’une rente d’invalidité et en matière de assurance de l’institution de prévoyance s’appliquent par analogie.
+5
 
 17
 
 153.01
 
-5
-
-Si le ou la bénéficiaire d’une rente spéciale reprend une activité lucrative, les
-dispositions en matière de révision d’une rente d’invalidité et en matière de assurance de l’institution de prévoyance s’appliquent par analogie.
 Art. 34
 Licenciement non fautif
 1
@@ -836,13 +830,12 @@ professionnelle vieillesse, survivants et invalidité (LPP). *
 2
 
 La détermination de la faute incombe à la Direction concernée ou la Chancellerie d’Etat d’entente avec la Direction des finances lorsque l’autorité d'engagement est la Direction elle-même ou l’une des unités administratives qui lui sont
-subordonnées. La détermination de la faute intervient d’entente avec la Direction de la justice, des affaires communales et des affaires ecclésiastiques
-lorsque la Direction des finances est concernée. *
-3
-
+subordonnées. La détermination de la faute intervient d’entente avec la Direction de l’intérieur et de la justice lorsque la Direction des finances est concernée. *
 La détermination de la faute incombe au Conseil-exécutif lorsqu’il est luimême l’autorité d'engagement. L’autorité compétente conformément à l’alinéa
 2 peut déférer la détermination de la faute au Conseil-exécutif si la faute prête
 à contestation à l’intérieur de l’administration. *
+3
+
 4
 
 Les établissements dotés de la personnalité juridique soumis à la présente loi
@@ -850,17 +843,16 @@ qui ont le statut d’autorité d’engagement au sens de l’article 19 déterm
 faute d’entente avec la Direction des finances. La Direction de la magistrature,
 la Cour suprême, le Tribunal administratif, les autres autorités de justice administrative indépendantes de l’administration et le Parquet général, dans la mesure où ils sont l’autorité d’engagement au sens de l’article 19, sollicitent une
 prise de position du service compétent de la Direction des finances avant la détermination de la faute en matière de prévoyance. *
-
-153.01
-
-18
-
 Art. 36
 Financement des frais
 1
 Le canton indemnise la CPB et la CACEB pour les prestations supplémentaires et les pertes de recettes résultant des droits à des rentes particulières en
 vertu de l’article 33, ainsi que les charges administratives supplémentaires qui
 leur ont été occasionnées.
+
+153.01
+
+18
 
 2.3 Rapports de travail des membres d’autorité à titre principal *
 Art. 37
@@ -881,49 +873,44 @@ La surveillance des membres d’autorité à titre principal est réglementée
 comme suit:
 a
 
-b
-
-c
-d*
-
-e*
-f
-g
-
 les membres de la Cour suprême et du Tribunal administratif, ainsi que le
 procureur général ou la procureure générale et les procureurs généraux
 suppléants ou les procureures générales suppléantes sont soumis à la
 surveillance de la Commission de justice du Grand Conseil;
+b
 les membres d’autorité à titre principal du Tribunal cantonal des mesures
 de contrainte, du Tribunal pénal économique, du Tribunal des mineurs et
 des autorités judiciaires régionales sont soumis à la surveillance de la
 Cour suprême;
+c
 les membres des autres autorités de justice administrative indépendantes
 de l’administration sont soumis à la surveillance du Tribunal administratif;
-le chancelier ou la chancelière d’Etat, le secrétaire général ou la secrétaire générale du Grand Conseil ainsi que le délégué ou la déléguée à la
+d * le chancelier ou la chancelière d’Etat, le secrétaire général ou la secrétaire générale du Grand Conseil ainsi que le délégué ou la déléguée à la
 protection des données sont soumis à la surveillance de la Commission
 de gestion du Grand Conseil;
-le chef ou la cheffe du Contrôle des finances est soumise à la surveillance
+e * le chef ou la cheffe du Contrôle des finances est soumise à la surveillance
 de la Commission des finances;
+f
 les autres personnes élues par le peuple sont soumises à la surveillance
 du Conseil-exécutif;
+g
 la législation spéciale désigne au surplus les autorités compétentes.
-
-19
-
-153.01
-
 Art. 39
 Résiliation *
 1
 Les rapports de travail s’achèvent à la fin de la période de fonction. L'article
 14 est réservé. *
-2
+
+19
+
+153.01
 
 Lorsque la Commission de justice du Grand Conseil envisage de proposer au
 Grand Conseil la non-réélection d’un membre d’autorité à titre principal, elle en
 informe la personne concernée avant l’échéance de la période de fonction en
 lui indiquant les motifs de son intention. *
+2
+
 2a
 
 a
@@ -947,29 +934,28 @@ Révocation de membres d’autorité
 1
 La résiliation des rapports de travail en cours de période de fonction est prononcée par jugement du tribunal de révocation, sur proposition de l’autorité
 compétente.
-2
-
 La Cour suprême fait office de tribunal de révocation pour les membres du
 Tribunal administratif, du Tribunal cantonal des mesures de contrainte, du Tribunal pénal économique, du Tribunal des mineurs ainsi que des autorités judiciaires régionales. Le Tribunal administratif est compétent dans tous les autres
 cas. *
+2
+
 3
 
 L’autorité conformément à l’alinéa 4 propose la révocation si, pour cause d’incapacité, de performances durablement insuffisantes, de manquement grave
 ou répété aux obligations professionnelles ou pour un autre juste motif, il paraît
 inacceptable que la personne concernée continue d’exercer ses fonctions.
-
-153.01
 4
-
-20
 
 Sont compétents pour proposer la révocation
 
-a*
-
-la Commission de justice du Grand Conseil en ce qui concerne les
+a * la Commission de justice du Grand Conseil en ce qui concerne les
 membres des autorités judiciaires et du Ministère public au sens de la loi
 sur l’organisation des autorités judiciaires et du Ministère public;
+
+153.01
+
+20
+
 b * la Commission de gestion du Grand Conseil pour ce qui concerne le
 chancelier ou la chancelière d’Etat, le secrétaire général ou la secrétaire
 générale du Grand Conseil ainsi que le délégué ou la déléguée à la protection des données;
@@ -1007,19 +993,19 @@ Les agents et les agentes peuvent choisir librement leur lieu de domicile.
 
 Lorsque des intérêts publics prépondérants l’exigent, le Conseil-exécutif peut,
 par voie d’ordonnance, instituer une obligation de résidence pour certaines catégories professionnelles.
-3
-
 Lorsque la fonction l’exige, les agents et les agentes peuvent être contraints
 par l’autorité d'engagement d’élire domicile dans un lieu ou une région déterminés. Un logement de service peut en outre leur être attribué. *
-
-21
-
-153.01
+3
 
 Art. 46
 Données personnelles
 1
 Les agents et les agentes ont le droit de consulter leurs données personnelles.
+
+21
+
+153.01
+
 Art. 47
 Information de la part de la hiérarchie
 1
@@ -1035,10 +1021,10 @@ l’ambiance de travail ainsi que l’évolution et les perspectives professionn
 2
 
 Les employés et employées peuvent à tout moment exiger un entretien portant sur un ou plusieurs des points essentiels cités à l’alinéa 1. *
-3
-
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il
 peut édicter des réglementations dérogatoires pour des catégories professionnelles déterminées.
+3
+
 Art. 49
 Evaluation de la hiérarchie
 1
@@ -1074,9 +1060,9 @@ Remboursement des frais
 Lorsque, dans l’exercice de leurs fonctions, des agents ou des agentes font
 l’objet d’une poursuite dirigée contre eux par un tiers, leur employeur leur rembourse, sur requête, tout ou partie des frais de justice et d’avocat, en fonction
 de leur degré de responsabilité.
+Les frais de justice ou d’avocat peuvent être avancés à la personne concernée.
 2
 
-Les frais de justice ou d’avocat peuvent être avancés à la personne concernée.
 Art. 52
 Exercice d’une charge publique
 1
@@ -1108,11 +1094,11 @@ commissions de surveillance, exercent ces mandats pendant le temps de travail.
 2
 
 Toutes les rémunérations obtenues dans l’exercice de tels mandats reviennent au canton.
-3
-
 Le Conseil-exécutif peut octroyer à un agent ou à une agente une allocation
 de fonction conformément à l’article 87 pour la durée de l’exercice d’un mandat
 au sens de l’alinéa 1. Ce faisant, il prend en compte en particulier les responsabilités liées à ce mandat.
+3
+
 4
 
 Les alinéas 1 à 3 ne s’appliquent pas aux représentants des employés et des
@@ -1124,17 +1110,16 @@ Activités annexes
 Seules sont autorisées les activités annexes qui ne portent pas préjudice à
 l’accomplissement des tâches et qui sont compatibles avec l’exercice de la
 fonction.
+Une autorisation de l’autorité de surveillance est nécessaire si l’activité annexe est exercée pendant les heures de travail. L’autorisation peut être assortie de charges concernant la compensation du temps de travail utilisé et le versement d’une contribution sur les recettes annexes.
 2
 
-Une autorisation de l’autorité de surveillance est nécessaire si l’activité annexe est exercée pendant les heures de travail. L’autorisation peut être assortie de charges concernant la compensation du temps de travail utilisé et le versement d’une contribution sur les recettes annexes.
 3
 
 Quiconque utilise des équipements cantonaux à des fins privées, notamment
 dans le but d’obtenir un revenu en exerçant une activité annexe, verse une in demnité couvrant les frais.
-4
-
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il
 peut décider que des activités annexes déterminées sont autorisées d’une manière générale ou les interdire.
+4
 
 153.01
 
@@ -1208,19 +1193,19 @@ Secret de fonction, déposition en justice
 Les agents et les agentes sont tenus de taire les faits dont ils ont eu connais sance dans l’exercice de leurs fonctions et qui, de par leur nature même ou en
 vertu de prescriptions particulières, doivent être tenus secrets. Cette obligation
 demeure après la résiliation des rapports de travail.
-2
-
 Les agents et les agentes ne peuvent déposer sur ces faits devant les tribunaux, devant d’autres autorités de justice indépendantes de l’administration, en
 première instance en procédure administrative ou en procédure de recours administratif qu’avec l’autorisation de l’autorité compétente. Une habilitation générale s’applique aux organes de la police judiciaire. *
+2
+
 3
 
 L’octroi de l’autorisation de déposer incombe à l’autorité de surveillance. Si
 celle-ci est le Conseil-exécutif, l’octroi de l’autorisation de déposer incombe à la
 Direction concernée ou à la Chancellerie d’Etat. *
-4
-
 Cette autorisation ne peut être refusée que si des intérêts publics ou privés
 prépondérants l’exigent.
+4
+
 5
 
 Les droits et les obligations de renseigner et d’annoncer fixés par la législation spéciale sont réservés.
@@ -1266,9 +1251,9 @@ sont considérés comme ayant été cédés à l’employeur sans autre formalit
 Les résultats immatériels du travail créés dans l’exercice de la fonction mais
 en dehors de l’exécution des obligations de service doivent être communiqués
 à l’employeur; celui-ci peut les acquérir moyennant une indemnisation équitable dans les six mois suivant cette communication.
+L’autorité d'engagement peut, par décision ou par contrat, renoncer totalement ou partiellement aux droits de l’employeur. *
 3
 
-L’autorité d'engagement peut, par décision ou par contrat, renoncer totalement ou partiellement aux droits de l’employeur. *
 Art. 61
 Interdiction d’accepter des dons
 1
@@ -1325,10 +1310,10 @@ Remboursement, compensation
 1
 Si des prestations pécuniaires sont versées à tort dans le cadre des rapports
 de travail, l’employeur réclame le montant payé indûment ou le compense.
-2
-
 Il est interdit aux agents et aux agentes de compenser eux-mêmes leurs
 créances.
+2
+
 3
 
 Lorsqu’une unité administrative a commis une erreur que la personne concernée n’a pas pu déceler ou lorsque les personnes redevables établissent de
@@ -1361,14 +1346,13 @@ Poursuite du versement du traitement aux membres de la famille
 En cas de décès d’un agent ou d’une agente, les membres de sa famille ou
 d’autres personnes qui étaient à sa charge ont le droit de percevoir son traitement depuis la date du décès jusqu’à la fin du mois courant ainsi que les trois
 mois suivants.
-2
-
 Au cas où la poursuite du versement du traitement est répartie entre plusieurs
 ayants droit, la prestation totale versée ne peut pas excéder le montant défini à
 l’alinéa 1. Si les ayants droit ont perçu des prestations d’entretien fondées sur
 un contrat ou sur un jugement, lesdites prestations continuent d’être versées
 au maximum à concurrence du montant versé jusque-là et au plus pendant
 trois mois. *
+2
 
 4.1.2 Système salarial
 Art. 68
@@ -1378,10 +1362,10 @@ Le traitement se compose du traitement de base et d’une composante déterminé
 2
 
 Le montant du traitement de base se calcule selon la classe de traitement déterminante pour la fonction.
-3
-
 La composante individuelle du traitement représente au maximum 60 pour
 cent du traitement de base.
+3
+
 Art. 69
 Classes de traitement
 1
@@ -1391,11 +1375,11 @@ Le nombre de classes de traitement et les traitements de base correspondants son
 
 153.01
 
-2
-
 Les montants indiqués sont des traitements annuels pour un travail à temps
 plein, 13ème mois de traitement compris. Ils sont adaptés en fonction de la
 progression générale des traitements octroyée.
+2
+
 Art. 70
 Classification des fonctions
 1
@@ -1427,10 +1411,10 @@ l’échelon par voie d’ordonnance.
 La progression du traitement se fonde sur l’évaluation des performances et
 du comportement conformément à l’article 48. Un perfectionnement professionnel utile à l’exercice de la fonction peut être pris en compte pour la progression
 du traitement.
-3
-
 Une progression de traitement peut exceptionnellement être accordée à un
 agent, à une agente ou à une catégorie professionnelle lorsque les circonstances particulières l’exigent.
+3
+
 4
 
 Il n’existe pas de droit à la progression du traitement.
@@ -1463,18 +1447,18 @@ Financement de la progression des traitements
 1
 Le Conseil-exécutif fixe chaque année la part de la masse salariale qui peut
 être affectée à la progression générale et la progression individuelle des traitements.
+La part affectée à la progression individuelle des traitements est fixée de
+sorte que les objectifs du système salarial puissent être atteints. *
 2
 
-La part affectée à la progression individuelle des traitements est fixée de sorte
-que les objectifs du système salarial puissent être atteints. *
 3
 
 En cas de situation financière exceptionnelle, cette part peut être réduite. Les
 moyens correspondant au minimum à la progression salariale pouvant être financée dans le cadre de la masse salariale inscrite au budget approuvé sont
 toutefois garantis. *
+Le Conseil-exécutif peut en outre réserver des moyens dans le but de combler des retards salariaux. *
 4
 
-Le Conseil-exécutif peut en outre réserver des moyens dans le but de combler des retards salariaux. *
 5
 
 Il rend périodiquement compte au Grand Conseil de la façon dont elle a été
@@ -1538,10 +1522,9 @@ Autorités de justice *
 Les membres de la Cour suprême et du Tribunal administratif, le président ou
 la présidente et le vice-président ou la vice-présidente de la Commission des
 recours en matière fiscale ainsi que le procureur général ou la procureure générale sont placés dans la classe de traitement la plus élevée. *
-2
-
 Les membres de la Direction de la magistrature touchent un supplément annuel de 4000 francs. Le Conseil-exécutif peut adapter ce montant en fonction
 du renchérissement. *
+2
 
 153.01
 
@@ -1556,9 +1539,8 @@ Le chancelier ou la chancelière est placée dans la classe de traitement la plu
 
 Il ou elle reçoit une indemnité personnelle de représentation de 5000 francs
 par an. Le Conseil-exécutif peut adapter ce montant en fonction du renchéris sement.
-3
-
 Au surplus, le système d’indemnisation des frais des membres du Conseilexécutif s’applique par analogie.
+3
 
 4.2 Allocations
 4.2.1 Allocations familiales *
@@ -1625,10 +1607,10 @@ le père et la mère perçoivent tous les deux l’allocation d’entretien pré
 présente loi ou des allocations analogues versées par d’autres employeurs, le
 montant total qu’ils perçoivent à eux deux ne peut être supérieur au montant
 maximal fixé à l’alinéa 1.
-4
-
 Les agents et les agentes travaillant à temps partiel ont droit à l’allocation
 d’entretien proportionnellement à leur degré d’occupation.
+4
+
 5
 
 Le Conseil-exécutif adapte périodiquement l’allocation d’entretien au renchérissement conformément au taux déterminant pour les traitements de base (art.
@@ -1639,10 +1621,9 @@ Art. 87
 1
 Pour l’attribution de tâches supplémentaires ou la suppléance de longue durée, les agents et les agentes peuvent être indemnisés par le versement d’une
 allocation de fonction. *
-2
-
 Le Conseil-exécutif fixe par voie d’ordonnance le montant et les conditions
 d’octroi de l’allocation.
+2
 
 4.2.4 Allocation liée au marché de l’emploi
 Art. 88
@@ -1655,12 +1636,12 @@ allocation aux personnes concernées.
 
 34
 
-2
-
 L’allocation liée au marché de l’emploi est versée pendant une durée limitée.
 Elle représente au maximum 20 pour cent du traitement de base normalement
 déterminant. Le Conseil-exécutif vérifie périodiquement si les conditions préalables au versement de l’allocation liée au marché de l’emploi sont toujours
 remplies.
+2
+
 3
 
 Le Conseil-exécutif règle les modalités de détail par voie d’ordonnance. Il détermine en particulier si l’allocation doit ou non être prise en compte dans la
@@ -1672,9 +1653,9 @@ Primes de performance
 1
 Les agents et les agentes dont les performances sont exceptionnelles
 peuvent se voir attribuer des primes uniques.
+La prime de performance s’élève au plus au treizième de la moyenne des traitements de base de toutes les classes de traitement par an et par personne.
 2
 
-La prime de performance s’élève au plus au treizième de la moyenne des traitements de base de toutes les classes de traitement par an et par personne.
 3
 
 Le Conseil-exécutif règle les détails par voie d’ordonnance.
@@ -1697,9 +1678,9 @@ membres du Conseil-exécutif. *
 
 La prime consiste en un congé payé d’une durée maximale d’un mois civil ou
 d’une indemnité en espèces équivalente. *
+Le Conseil-exécutif fixe, par voie d’ordonnance, le montant de la prime de fidélité en fonction de la durée des rapports de travail.
 2
 
-Le Conseil-exécutif fixe, par voie d’ordonnance, le montant de la prime de fidélité en fonction de la durée des rapports de travail.
 Art. 92
 Autres systèmes d’incitation
 1
@@ -1722,18 +1703,17 @@ rembourser la totalité ou une partie lorsque les rapports de travail sont rési
 dans des délais déterminés ou lorsque la formation, le perfectionnement ou la
 formation continue est interrompue pour des raisons inhérentes à la personne
 concernée elle-même.
-3
-
 Pour régler le financement et le remboursement de contributions aux frais de
 perfectionnement ou de formation continue, l’autorité compétente peut conclure
 des contrats de droit public au cas par cas.
+3
+
 4
 
 Les obligations de remboursement de contributions aux frais de formation envers d’autres employeurs peuvent être assumées par l’employeur s’il est prouvé que cela présente un intérêt pour lui.
-5
-
 Le Conseil-exécutif règle les détails par voie d’ordonnance, notamment les
 compétences ainsi que la forme et les modalités de l’obligation de remboursement.
+5
 
 4.5 Avantages et autres prestations *
 Art. 93a * Avantages
@@ -1758,11 +1738,11 @@ quatre semaines au moins.
 
 36
 
-2
-
 Si le travail est interrompu pour des raisons étrangères au service pendant
 plus de deux mois au cours d’une année civile, la durée des vacances est ré duite proportionnellement. Le congé payé de maternité n’est pas pris en
 compte.
+2
+
 3
 
 Le Conseil-exécutif règle le droit aux vacances et le montant de la réduction
@@ -1777,10 +1757,9 @@ Congés
 Sont considérées comme congés toutes les absences autorisées, qu’elles
 soient payées ou non, qui ne sont pas des vacances, des jours fériés ou des
 jours chômés.
-2
-
 Le Conseil-exécutif règle par voie d’ordonnance l’octroi de congés payés et
 de congés non payés.
+2
 
 4.6 Prescription
 Art. 97
@@ -1799,11 +1778,11 @@ loi fédérale du 20 mars 1981 sur l’assurance-accidents (LAA)1).
 Le Conseil-exécutif peut souscrire des assurances supplémentaires LAA et
 déterminer les modalités de la participation du canton au paiement des primes
 en sa qualité d’employeur.
-3
-
 Il peut en outre souscrire des assurances d’indemnités journalières en cas de
 maladie. Le canton participe en tant qu’employeur en payant la moitié des
 primes. *
+3
+
 1)
 
 RS 832.20
@@ -1829,11 +1808,11 @@ Responsabilité du canton
 Le canton répond du dommage que les agents, les agentes et les prestataires
 de services à titre accessoire ont causé à des tiers en raison d’un acte illicite
 commis dans l’exercice de leurs fonctions.
-2
-
 Il répond également du dommage résultant d’un acte licite de sa part si des
 particuliers ont subi un préjudice excessivement grave et qu’il ne puisse être
 exigé d’eux qu’ils le supportent seuls.
+2
+
 3
 
 La personne qui a subi une atteinte à son intégrité corporelle ou une atteinte
@@ -1847,11 +1826,11 @@ Les organisations publiques soumises au droit cantonal et les organisations
 privées ou les personnes qui sont directement chargées d’accomplir des
 tâches cantonales publiques répondent du dommage causé à des tiers par
 leurs organes ou leurs employés en raison d’un acte illicite commis dans l’exécution de ces tâches.
-2
-
 Si le dommage dont répond une organisation ou une personne conformément
 à l’alinéa 1 n’est pas couvert, le canton en répond. La créance de la personne
 lésée est cédée au canton pour ce montant.
+2
+
 Art. 102
 Prétention récursoire
 1
@@ -1865,10 +1844,10 @@ Le canton ou les organisations publiques qui ont réparé le dommage disposent d
 
 38
 
-3
-
 Lorsque plusieurs personnes responsables ont causé ensemble le dommage,
 elles répondent proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
+3
+
 4
 
 Le canton ou l’organisation publique concernée peut renoncer totalement ou
@@ -1882,10 +1861,10 @@ Responsabilité
 1
 Les personnes responsables répondent du dommage qu’elles causent intentionnellement ou par négligence grave vis-à-vis du canton ou de l’organisation
 publique qui les emploie.
-2
-
 Lorsque plusieurs personnes responsables ont causé ensemble le dommage,
 elles répondent proportionnellement à leur faute vis-à-vis du canton ou de l’organisation publique.
+2
+
 3
 
 Le canton ou l’organisation publique concernée peut renoncer totalement ou
@@ -1901,15 +1880,14 @@ Procédure
 1
 La Direction chargée du domaine dont relèvent les faits motivant les prétentions statue par voie de décision sur les prétentions contestées qui sont dirigées contre le canton et concernent des dommages-intérêts ou une indemnité
 à titre de réparation morale.
-2
-
 La demande de dommages-intérêts ou d’indemnité à titre de réparation morale dûment motivée doit être adressée par écrit et en double exemplaire à la
 Direction compétente.
+2
+
 3
 
 Au surplus, la procédure et les voies de droit sont régies par les dispositions
 de la loi sur la procédure et la juridiction administratives (LPJA) 1).
-
 1)
 
 RSB 155.21
@@ -1926,12 +1904,12 @@ statue par voie de décision.
 2
 
 La décision est susceptible de recours devant le Tribunal administratif conformément aux prescriptions de la loi sur la procédure et la juridiction administra tives.
-3
-
 Les prétentions concernant des dommages-intérêts ou une indemnité à titre
 de réparation morale qui sont dirigées contre les hôpitaux et les maisons de
 naissance répertoriés situés dans le canton ou contre les services de sauvetage autorisés à pratiquer dans le canton font l’objet d’une action devant le tribunal régional. La procédure est régie par le code de procédure civile du 19
 décembre 2008 (CPC)1). *
+3
+
 Art. 104b * 3. en cas de prétentions contre le canton résultant de l’activité officielle de membres d’autorité à titre principal
 1
 L’action portant sur des prétentions qui sont élevées contre le canton et
@@ -1970,9 +1948,9 @@ manière illicite ou inconvenante.
 
 Avant de déposer sa dénonciation, la personne concernée sollicite en règle
 générale un entretien personnel avec son supérieur ou sa supérieure hiérarchique. La dénonciation doit être adressée par écrit et motivée.
+La suite donnée à la dénonciation doit être motivée. La procédure est gratuite. Il n’est pas alloué de dépens.
 3
 
-La suite donnée à la dénonciation doit être motivée. La procédure est gratuite. Il n’est pas alloué de dépens.
 Art. 107
 Décision
 1
@@ -1982,15 +1960,15 @@ spéciale, l’employeur rend une décision en cas de litiges découlant des rap
 
 A moins que la présente loi n’en dispose autrement, l’autorité de l’employeur
 habilitée à prononcer la décision est
-a*
-
-le service compétent de la Direction des finances lorsque le litige porte
+a * le service compétent de la Direction des finances lorsque le litige porte
 sur des prétentions salariales;
 b * le service compétent de la Direction des finances ou la Direction de la magistrature lorsque le litige porte sur des prétentions récursoires en vertu
 de l’article 102 ou des prétentions en responsabilité en vertu de l’article
 103;
-c * l’autorité d'engagement, le service compétent de la Direction de la justice,
-des affaires communales et des affaires ecclésiastique ou l’unité administrative qui est partie au contrat pour le canton dans les autres cas de litiges, y compris les litiges portant sur la progression du traitement conformément à l’article 72.
+c * l’autorité d'engagement, le service compétent de la Direction de l'intérieur
+et de la justice ou l’unité administrative qui est partie au contrat pour le
+canton dans les autres cas de litiges, y compris les litiges portant sur la
+progression du traitement conformément à l’article 72.
 3
 La procédure est gratuite.
 Art. 108
@@ -1998,19 +1976,18 @@ Voies de droit *
 1
 Pour autant que la présente loi n’en dispose autrement, la LPJA s’applique à
 la procédure.
+2
+
+Les recours déposés contre la résiliation de rapports de travail ou prononçant
+la suspension provisoire n’ont pas d’effet suspensif à moins que l’autorité d’instruction ne l’ordonne.
 
 41
 
 153.01
 
-2
-
-Les recours déposés contre la résiliation de rapports de travail ou prononçant
-la suspension provisoire n’ont pas d’effet suspensif à moins que l’autorité d’instruction ne l’ordonne.
-3
-
 Dans la mesure où la Cour suprême et le Parquet général ont délégué leur
 compétence en vertu de l’article 19, ils statuent sur les recours contre les décisions des autorités par eux habilitées. *
+3
 
 8 Exécution
 Art. 109
@@ -2028,10 +2005,10 @@ Convention collective de travail
 1
 Au lieu d’édicter une ordonnance, le Conseil-exécutif peut conclure une
 convention collective de travail de droit public.
-2
-
 La convention collective de travail peut avoir pour objet tout ce qui relève de
 la compétence législative du Conseil-exécutif.
+2
+
 3
 
 a
@@ -2065,10 +2042,10 @@ L’entrée en vigueur de la présente loi n’interrompt pas les périodes de f
 
 Les rapports de travail à durée indéterminée existants à la date d’entrée en
 vigueur de la présente loi se poursuivent conformément au nouveau droit.
-3
-
 Les rapports de travail à durée déterminée se poursuivent jusqu’à l’échéance
 de la durée d’engagement convenue en vertu de l’ancien droit.
+3
+
 Art. 112
 Anciennes prestations spéciales de la CPB
 1
@@ -2119,14 +2096,14 @@ agent, à une agente ou à une catégorie professionnelle lorsque les circonstan
 progression individuelle des traitements à la prise en compte équilibrée de l’expérience et de la performance, après avoir entendu les associations de personnel.
 5 Le Conseil-exécutif règle les détails par voie d’ordonnance. Il édicte en particulier les règles régissant la prise en compte de l’expérience et l’évaluation
 systématique des performances des agents et des agentes.
-2
-
 Si le «Projet populaire pour un système de salaires équitable» déposé le 16
 avril 2004 est rejeté et que la modification de la loi du 5 novembre 1992 sur le
 statut général de la fonction publique (loi sur le personnel, LPers) adoptée le
 20 novembre 2003 par le Grand Conseil soit adoptée en votation populaire,
 l’article 72 entre en vigueur avec le libellé suivant (formulation conforme au
 projet vert, renonciation à la progression à l’expérience):
+2
+
 1 La progression depuis le traitement de base jusqu’au traitement maximal découle de l’octroi d’échelons de traitement. Le Conseil-exécutif fixe la valeur de
 l’échelon par voie d’ordonnance.
 2 La progression du traitement se fonde sur l’évaluation des performances et
@@ -2142,13 +2119,13 @@ lorsque les circonstances particulières l’exigent.
 
 44
 
-3
-
 Si le «Projet populaire pour un système de salaires équitable» déposé le 16
 avril 2004 et la modification de la loi du 5 novembre 1992 sur le statut général
 de la fonction publique (loi sur le personnel, LPers) adoptée le 20 novembre
 2003 par le Grand Conseil sont rejetés en votation populaire, l’article 72 entre
 en vigueur avec le libellé adopté en seconde lecture par le Grand Conseil.
+3
+
 Art. 116
 Remplacement de l’allocation d’entretien
 1
@@ -2258,20 +2235,20 @@ Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
 
 46
 
-2
-
 Les collaborateurs et collaboratrices à qui l'entrée en vigueur de la nouvelle
 loi au 1er janvier 2009 vaut une situation moins bonne en ce qui concerne les
 allocations pour enfants et les allocations d'entretien ont droit aux prestations
 selon l'ancien régime pour les enfants nés avant le 1er janvier 2009.
+2
+
 3
 
 Ils peuvent demander la totalité de la différence auprès du service compétent
 de la Direction des finances dès que l'obligation du canton de verser les prestations prend fin.
-4
-
 Les dispositions transitoires des chiffres 2 et 3 sont applicables pendant dix
 ans.
+4
+
 5
 
 Mise au net de lois et de décrets: Le Conseil-exécutif est habilité à apporter
@@ -2597,13 +2574,13 @@ modifié
 abrogé
 modifié
 modifié
-modifié
 titre modifié
+modifié
 introduit
-modifié
 titre modifié
 modifié
 titre modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -2834,8 +2811,8 @@ abrogé
 modifié
 titre modifié
 modifié
-modifié
 titre modifié
+modifié
 abrogé
 modifié
 modifié
@@ -2845,8 +2822,8 @@ introduit
 modifié
 introduit
 introduit
-modifié
 titre modifié
+modifié
 introduit
 introduit
 abrogé
@@ -3170,6 +3147,10 @@ Décision
 07.03.2019
 07.03.2019
 07.03.2019
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
 
 52
 Entrée en vigueur
@@ -3206,6 +3187,10 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 
 Elément
 
@@ -3246,6 +3231,10 @@ Art. 91 al. 1
 Art. 91 al. 1a
 Titre T3
 Art. T3-1
+Art. 18 al. 3
+Art. 27a al. 3
+Art. 35 al. 2
+Art. 107 al. 2, c
 
 introduit
 introduit
@@ -3280,6 +3269,10 @@ modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 
 14-24
 14-24
@@ -3314,6 +3307,10 @@ introduit
 19-049
 19-049
 19-049
+21-026
+21-026
+21-026
+21-026
 
 53
 
@@ -3358,13 +3355,13 @@ Art. 17
 Art. 18
 Art. 18
 Art. 18 al. 3
+Art. 18 al. 3
 Art. 18 al. 4
 Art. 18 al. 4
 Art. 19
 Art. 19 al. 1
 Art. 19 al. 1
 Art. 19 al. 2a
-Art. 19 al. 3
 
 16.09.2004
 01.02.2012
@@ -3400,13 +3397,13 @@ Art. 19 al. 3
 02.04.2008
 02.04.2008
 20.11.2012
+10.03.2021
 11.06.2009
 20.11.2012
 02.04.2008
 02.04.2008
 11.06.2009
 07.03.2019
-11.06.2009
 
 Entrée en vigueur
 01.07.2005
@@ -3443,13 +3440,13 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.06.2013
+01.05.2021
 01.01.2011
 01.06.2013
 01.01.2009
 01.01.2009
 01.01.2011
 01.01.2020
-01.01.2011
 
 Modification
 
@@ -3491,11 +3488,11 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
 titre modifié
 modifié
 modifié
 introduit
-modifié
 
 05-45
 12-47
@@ -3531,13 +3528,13 @@ modifié
 08-108
 08-108
 13-23
+21-026
 09-147 | 10-44
 13-23
 08-108
 08-108
 09-147 | 10-44
 19-049
-09-147 | 10-44
 
 153.01
 
@@ -3547,6 +3544,7 @@ Elément
 
 Décision
 
+Art. 19 al. 3
 Art. 19 al. 3
 Art. 19 al. 4
 Art. 20 al. 1
@@ -3567,6 +3565,7 @@ Art. 25 al. 3
 Art. 27a
 Art. 27a al. 3
 Art. 27a al. 3
+Art. 27a al. 3
 Art. 27a al. 4
 Art. 28 al. 1
 Art. 28 al. 1, a
@@ -3582,16 +3581,15 @@ Art. 33 al. 1
 Art. 33 al. 2
 Art. 35 al. 1
 Art. 35 al. 2
+Art. 35 al. 2
 Art. 35 al. 3
 Art. 35 al. 4
 Art. 35 al. 4
 Titre 2.3
 Art. 37 al. 1
 Art. 37 al. 1
-Art. 38
-Art. 38
-Art. 38
 
+11.06.2009
 07.03.2019
 20.11.2012
 02.04.2008
@@ -3612,6 +3610,7 @@ Art. 38
 02.04.2008
 11.06.2009
 20.11.2012
+10.03.2021
 20.11.2012
 02.04.2008
 02.04.2008
@@ -3627,17 +3626,16 @@ Art. 38
 02.04.2008
 02.04.2008
 02.04.2008
+10.03.2021
 02.04.2008
 11.06.2009
 20.11.2012
 05.04.2011
 11.06.2009
 05.04.2011
-31.03.2008
-11.06.2009
-05.04.2011
 
 Entrée en vigueur
+01.01.2011
 01.01.2020
 01.06.2013
 01.01.2009
@@ -3658,6 +3656,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2011
 01.06.2013
+01.05.2021
 01.06.2013
 01.01.2009
 01.01.2009
@@ -3673,13 +3672,11 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
+01.05.2021
 01.01.2009
 01.01.2011
 01.06.2013
 01.01.2012
-01.01.2011
-01.01.2012
-01.12.2008
 01.01.2011
 01.01.2012
 
@@ -3688,6 +3685,7 @@ Modification
 Référence ROB
 
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -3707,15 +3705,6 @@ modifié
 introduit
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 modifié
@@ -3723,15 +3712,24 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
 modifié
 
+09-147 | 10-44
 19-049
 13-23
 08-108
@@ -3752,6 +3750,7 @@ modifié
 08-108
 09-147 | 10-44
 13-23
+21-026
 13-23
 08-108
 08-108
@@ -3767,13 +3766,11 @@ modifié
 08-108
 08-108
 08-108
+21-026
 08-108
 09-147 | 10-44
 13-23
 11-95
-09-147 | 10-44
-11-95
-08-102
 09-147 | 10-44
 11-95
 
@@ -3785,6 +3782,9 @@ Elément
 
 Décision
 
+Art. 38
+Art. 38
+Art. 38
 Art. 38 al. 1, d
 Art. 38 al. 1, e
 Art. 39
@@ -3826,10 +3826,10 @@ Art. 79
 Art. 79 al. 1, d
 Art. 81
 Art. 81 al. 1
-Art. 81 al. 1
-Art. 81 al. 2
-Titre 4.2.1
 
+31.03.2008
+11.06.2009
+05.04.2011
 04.06.2013
 19.01.2009
 07.03.2019
@@ -3871,11 +3871,11 @@ Titre 4.2.1
 02.04.2008
 20.11.2012
 22.11.2007
-11.06.2009
-20.11.2012
-02.04.2008
 
 Entrée en vigueur
+01.12.2008
+01.01.2011
+01.01.2012
 01.06.2014
 01.06.2010
 01.01.2020
@@ -3917,9 +3917,6 @@ Entrée en vigueur
 01.01.2009
 01.06.2013
 01.01.2009
-01.01.2011
-01.06.2013
-01.01.2009
 
 Modification
 
@@ -3927,6 +3924,9 @@ Référence ROB
 
 modifié
 modifié
+modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -3965,11 +3965,11 @@ modifié
 titre modifié
 abrogé
 titre modifié
-modifié
-modifié
-modifié
 modifié
 
+08-102
+09-147 | 10-44
+11-95
 13-86
 09-86
 19-049
@@ -4011,9 +4011,6 @@ modifié
 08-108
 13-23
 08-49
-09-147 | 10-44
-13-23
-08-108
 
 153.01
 
@@ -4023,6 +4020,9 @@ Elément
 
 Décision
 
+Art. 81 al. 1
+Art. 81 al. 2
+Titre 4.2.1
 Art. 83
 Art. 83 al. 1
 Art. 84
@@ -4047,6 +4047,7 @@ Art. 104b al. 4
 Art. 107 al. 2, a
 Art. 107 al. 2, b
 Art. 107 al. 2, c
+Art. 107 al. 2, c
 Art. 108
 Art. 108 al. 3
 Art. 108 al. 3
@@ -4057,6 +4058,9 @@ Art. T2-1
 Titre T3
 Art. T3-1
 
+11.06.2009
+20.11.2012
+02.04.2008
 02.04.2008
 02.04.2008
 08.09.2005
@@ -4081,6 +4085,7 @@ Art. T3-1
 20.11.2012
 20.11.2012
 02.04.2008
+10.03.2021
 20.11.2012
 10.04.2008
 20.11.2012
@@ -4092,6 +4097,9 @@ Art. T3-1
 07.03.2019
 
 Entrée en vigueur
+01.01.2011
+01.06.2013
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2007
@@ -4116,6 +4124,7 @@ Entrée en vigueur
 01.06.2013
 01.06.2013
 01.01.2009
+01.05.2021
 01.06.2013
 01.01.2009
 01.06.2013
@@ -4130,6 +4139,9 @@ Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
 titre modifié
 modifié
 modifié
@@ -4144,8 +4156,8 @@ modifié
 introduit
 titre modifié
 introduit
-modifié
 titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -4153,6 +4165,7 @@ abrogé
 abrogé
 modifié
 introduit
+modifié
 modifié
 titre modifié
 abrogé
@@ -4164,6 +4177,9 @@ introduit
 introduit
 introduit
 
+09-147 | 10-44
+13-23
+08-108
 08-108
 08-108
 06-39
@@ -4188,6 +4204,7 @@ introduit
 13-23
 13-23
 08-108
+21-026
 13-23
 08-109
 13-23
