@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "539c"
 title: "Statut der Universität Luzern"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191908/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9909"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 539c
 Statut
 der Universität Luzern
-vom 12. Dezember 2001 (Stand 1. November 2020)
+vom 12. Dezember 2001 (Stand 1. Mai 2021)
 
 Der Universitätsrat der Universität Luzern,
 gestützt auf § 16 Absatz 1d des Universitätsgesetzes vom 17. Januar 2000 1,
@@ -244,7 +244,8 @@ bezeichnen und erledigt alle gesamtuniversitären Geschäfte, soweit die Univers
 t. * kann nach Voranmeldung an Sitzungen der Fakultäten und ihrer Organisationseinheiten sowie von Kommissionen teilnehmen.
 3
 Prorektorinnen und Prorektoren werden vom Universitätsrat auf Antrag der Rektorin
-oder des Rektors gewählt, nachdem sie oder er dazu den Senat angehört hat. *
+oder des Rektors gewählt, nachdem sie oder er dazu die Erweiterte Universitätsleitung
+und den Senat angehört hat. *
 4
 
 Prorektorinnen und Prorektoren sind Mitglieder der Universitätsleitung. *
@@ -262,6 +263,10 @@ c. * Prorektorat Universitätsentwicklung: Universitätsverein, Alumni-Organisat
 Forschungsinformationssystem, Qualitätsmanagement, Universitätsarchiv,
 d. * Prorektorat Personal und Professuren: Personaldienst, Chancengleichheit, Gleichstellungskommission.
 6
+Die Rektorin oder der Rektor kann die Zuständigkeiten der Prorektorinnen und Prorektoren nach Anhören der Erweiterten Universitätsleitung anpassen beziehungsweise ihnen
+weitere Aufgaben zur selbständigen Erledigung übertragen. *
+7
+
 Die Rektorin oder der Rektor regelt ihre beziehungsweise seine Stellvertretung. *
 
 § 12a *
@@ -270,10 +275,9 @@ Universitätsleitung
 Die Universitätsleitung umfasst die Rektorin oder den Rektor und die Leitungspersonen der Stabs- und Diensteinrichtungen:
 a.
 die Prorektorinnen und Prorektoren,
-b.
-die Verwaltungsdirektorin oder den Verwaltungsdirektor,
-c.
-die Generalsekretärin oder den Generalsekretär.
+b. * die Universitätsmanagerin oder der Universitätsmanager,
+c. * in beratender Funktion die Leitungspersonen der Universitätskommunikation, des
+Fundraising und des Rechtsdienstes.
 2
 Die Mitglieder der Universitätsleitung
 a.
@@ -288,20 +292,21 @@ e.
 erfüllen weitere Aufgaben.
 1
 
-§ 12b *
-
-Erweiterte Universitätsleitung
-Die erweiterte Universitätsleitung umfasst die Universitätsleitung gemäss § 12a, die
-Dekaninnen und Dekane sowie Leitungspersonen der direkt unterstellten Departemente.
-1
-
 6
 
 Nr. 539c
 
+§ 12b *
+
+Erweiterte Universitätsleitung
+Die Erweiterte Universitätsleitung befasst sich mit gesamtorganisatorischen Fragen des
+Universitätsbetriebs und bereitet Geschäfte des Senats vor. *
+1
+
 2
 
-Die Rektorin oder der Rektor beruft die erweiterte Universitätsleitung ein, um Informationsflüsse in alle Richtungen sicherzustellen und jene Instanzen in Entscheidungsprozesse einzubeziehen, welche die Beschlüsse später umsetzen werden.
+Sie setzt sich zusammen aus den Mitgliedern der Universitätsleitung gemäss § 12a, den
+Dekaninnen und Dekanen sowie den Leitungspersonen der Departemente. *
 
 § 13
 1
@@ -348,65 +353,36 @@ Der Senat erlässt ein Organisationsreglement.
 
 § 14
 
-Verwaltungsdirektorin oder Verwaltungsdirektor
-Der Universitätsrat wählt auf Antrag der Rektorin oder des Rektors eine Verwaltungsdirektorin oder einen Verwaltungsdirektor.
+Universitätsmanagerin oder Universitätsmanager *
+Der Universitätsrat wählt auf Antrag der Rektorin oder des Rektors eine Universitätsmanagerin oder einen Universitätsmanager. *
 1
-
-2
-
-Die Verwaltungsdirektorin oder der Verwaltungsdirektor ist der Rektorin oder dem
-Rektor unterstellt und unterstützt sie oder ihn in der betrieblichen Leitung der Universität Luzern.
 
 Nr. 539c
 
 7
 
+2
+
+Die Universitätsmanagerin oder der Universitätsmanager ist Stabschefin oder Stabschef der Universität und ist der Rektorin oder dem Rektor unterstellt. *
 3
 
-Sie oder er trägt die Verantwortung für das Finanz- und Rechnungswesen, das Personalmanagement, die Infrastruktur und das Beschaffungswesen der Universität Luzern.
-Insbesondere *
-a. * erbringt sie oder er im Auftrag der Rektorin oder des Rektors zentrale Dienstleistungen für die Gesamtuniversität sowie für die Fakultäten und weitere Organisationseinheiten der Universität Luzern,
-b.
-stellt sie oder er den Führungsinstanzen der Universität Luzern Informationen, Instrumente und Dienstleistungen, die für die Führung und Entwicklung der Universität erforderlich sind, stufengerecht zur Verfügung,
-c. * leitet sie oder er die Administration der Universität Luzern,
-d.
-führt sie oder er das zentrale Verwaltungspersonal sowie das technische Personal,
-e.
-ist sie oder er weisungsberechtigt hinsichtlich der Verwaltungsabläufe der Universität,
-f.
-stellt sie oder er das Instrumentarium für die sinnvolle und effiziente Nutzung der
-Universitätsmittel im Rahmen von Zielsetzung und Leistungsauftrag der Universität Luzern zur Verfügung,
-g.
-ist sie oder er zuhanden der Rektorin oder des Rektors für die Erstellung und den
-Vollzug des Budgets verantwortlich.
+Sie oder er *
+a. * koordiniert die Stabsaufgaben in der Universitätsleitung und stellt die notwendigen Instrumente bereit,
+b. * ist verantwortlich für die ihr oder ihm unterstellten Einrichtungen: Finanz- und
+Rechnungswesen, Facility Management, Informatikdienste, Bibliothek und Campusorganisationen,
+c. * ist zuständig für die Beziehungen zu Hochschulnetzwerken und Partnerinstitutionen.
+d. * …
+e. * …
+f. * …
+g. * …
 4
-Die Rektorin oder der Rektor kann der Verwaltungsdirektorin oder dem Verwaltungsdirektor weitere Aufgaben zur selbständigen Erledigung übertragen.
+Die Rektorin oder der Rektor kann die Zuständigkeiten der Universitätsmanagerin oder
+des Universitätsmanagers nach Anhören der Erweiterten Universitätsleitung anpassen
+beziehungsweise ihr oder ihm weitere Aufgaben zur selbständigen Erledigung übertragen. *
 
 § 14a *
 
-Generalsekretärin oder Generalsekretär *
-Die Generalsekretärin oder der Generalsekretär wird vom Universitätsrat auf Antrag
-der Rektorin oder des Rektors gewählt und ist ihr oder ihm unterstellt. *
-1
-
-2
-
-Die Generalsekretärin oder der Generalsekretär *
-a. * ist Mitglied der Universitätsleitung,
-b. * koordiniert die Stabsaufgaben in der Universitätsleitung und stellt die notwendigen Instrumente bereit,
-c. * ist zuständig für die Beziehungen zu Hochschulnetzwerken und Partnerinstitutionen,
-d. * ist verantwortlich für die ihr oder ihm unterstellten Einrichtungen, Kommissionen
-und Arbeitsgruppen: Qualitätssicherung, Rechtsdienst, Bibliothek, Universitätsarchiv und Campusorganisationen.
-3
 …*
-4
-
-Die Rektorin oder der Rektor kann der Generalsekretärin oder dem Generalsekretär
-weitere Aufgaben übertragen. *
-
-8
-
-Nr. 539c
 
 2.2 Organisation und Aufgaben der Fakultäten und
 weiteren Organisationseinheiten *
@@ -426,18 +402,26 @@ d.
 für die Verleihung akademischer Titel und Ehrungen,
 e.
 für die Koordination von Dienstleistungen in ihren Wissenschaftsbereichen,
-f.
-für die Organisation der Weiterbildung und für das Angebot an Nachdiplomstudien in ihren Wissenschaftsbereichen,
-g.
-für die Pflege der Beziehungen zu anderen Forschungs- und Bildungseinrichtungen.
 1
+
+8
+
+Nr. 539c
+
+f.
+
+für die Organisation der Weiterbildung und für das Angebot an Nachdiplomstudien in ihren Wissenschaftsbereichen,
+für die Pflege der Beziehungen zu anderen Forschungs- und Bildungseinrichtungen.
+
+g.
 
 § 16 *
 1
-2
 
 Dekanin oder Dekan
 Die Dekanin oder der Dekan hat die operative Leitung der Fakultät inne.
+
+2
 
 Sie oder er führt die Geschäfte der Fakultät. Sie oder er
 a.
@@ -456,15 +440,11 @@ f.
 kann in den Gremien der Fakultät, der Institute und Seminare mit beratender Stimme Einsitz nehmen,
 g.
 ist für den Studienbetrieb verantwortlich,
-h.
-ist im Rahmen der Vorgaben der Verwaltungsdirektion zuständig für die Durchführung der Anstellungsverfahren des wissenschaftlichen sowie des administrativen und technischen Personals,
+h. * ist im Rahmen der personalrechtlichen Vorgaben zuständig für die Durchführung
+der Anstellungsverfahren des wissenschaftlichen sowie des administrativen und
+technischen Personals,
 i.
 wirkt mit bei Berufungen,
-
-Nr. 539c
-
-9
-
 k.
 kann für bestimmte Aufgaben Delegierte bezeichnen,
 l.
@@ -494,6 +474,12 @@ den hauptamtlichen Professorinnen und Professoren,
 b.
 den nebenamtlichen Professorinnen und Professoren, den Gastprofessorinnen und
 -professoren, den Privatdozentinnen und -dozenten und den Lehr- und Forschungsbeauftragten,
+1
+
+Nr. 539c
+
+9
+
 c.
 den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern,
 d.
@@ -504,8 +490,6 @@ Das Nähere über die Zusammensetzung der Fakultätsversammlung wird im Fakultä
 achten. Anträge für die Berufung von Professorinnen und Professoren bedürfen neben
 der Mehrheit der Fakultätsmitglieder auch der Mehrheit der Inhaberinnen und Inhaber
 ordentlicher und ausserordentlicher Professuren.
-1
-
 2
 
 Die Fakultätsversammlung hat insbesondere die Aufgaben
@@ -529,10 +513,6 @@ Kommissionen zu wählen.
 3
 Im Fakultätsreglement können der Fakultätsversammlung weitere Aufgaben übertragen
 werden.
-
-10
-
-Nr. 539c
 
 § 19
 
@@ -564,6 +544,10 @@ Wahl der Leitung bedürfen der Genehmigung durch die Rektorin oder den Rektor.
 
 Den Departementen obliegen die Aufgaben gemäss § 15.
 
+10
+
+Nr. 539c
+
 2.2.2 Seminare
 § 20
 
@@ -587,10 +571,6 @@ Organisation und Aufgaben
 Die Institute regeln ihre Organisation und die Wahl der Institutsleitung in einem Reglement. Reglement und Wahl der Leitung bedürfen der Genehmigung durch die Dekanin
 oder den Dekan. *
 1
-
-Nr. 539c
-
-11
 
 2
 
@@ -625,6 +605,11 @@ d.
 das Reglement des Instituts,
 e.
 die Zusammenarbeit,
+
+Nr. 539c
+
+11
+
 f.
 den Auftritt des Instituts,
 g.
@@ -652,11 +637,7 @@ Der Senat kann zur Wahrnehmung bestimmter Aufgaben und zur Bearbeitung besondere
 2
 
 Insbesondere besteht eine Forschungs-, eine Lehr- und eine Gleichstellungskommission.
-
-12
 3
-
-Nr. 539c
 
 Er kann für einzelne Aufgaben weitere ständige Kommissionen schaffen.
 
@@ -674,14 +655,16 @@ den Schweizerischen Nationalfonds und an andere Institutionen der Forschungsför
 
 2
 
-Die Forschungskommission besteht aus mindestens 13 Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten und Departemente mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter
-sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der
-zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
+Die Forschungskommission besteht aus mindestens zwölf Mitgliedern, wobei die Fakultäten und Departemente mit je zwei Professorinnen oder Professoren, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
 3
 
 Der Senat wählt die Mitglieder der Forschungskommission auf Vorschlag der Fakultäten, der Departemente und der Rektorin oder des Rektors beziehungsweise der einzelnen
 Gruppierungen für eine Amtsdauer von zwei Jahren. Wiederwahl ist möglich. Die gesamte Amtszeit eines Mitgliedes der Forschungskommission darf die Dauer von zwölf
 Jahren nicht überschreiten. *
+
+12
+
+Nr. 539c
 
 § 23a *
 
@@ -708,10 +691,6 @@ Jahren nicht überschreiten. *
 Die zuständige Prorektorin oder der zuständige Prorektor leitet die Forschungskommission SNF. Vorbehalten bleibt die Bestätigung durch den Nationalen Forschungsrat des
 Schweizerischen Nationalfonds. *
 
-Nr. 539c
-
-13
-
 § 24
 
 Lehrkommission
@@ -721,9 +700,10 @@ Technologien für die Lehre. Sie erarbeitet insbesondere Grundsätze für gute L
 
 2
 
-Die Lehrkommission besteht aus mindestens acht Mitgliedern, wobei die Generalsekretärin oder der Generalsekretär, die Fakultäten und Departemente mit je einer Professorin
-oder einem Professor, die wissenschaftlichen Mitarbeiterinnen und Mitarbeiter sowie die
-Studierenden mit je einer Person vertreten sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
+Die Lehrkommission besteht aus mindestens sieben Mitgliedern, wobei die Fakultäten
+und Departemente mit je einer Professorin oder einem Professor, die wissenschaftlichen
+Mitarbeiterinnen und Mitarbeiter sowie die Studierenden mit je einer Person vertreten
+sind. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
 3
 
 Der Senat wählt die Mitglieder der Lehrkommission auf Vorschlag der Fakultäten und
@@ -738,12 +718,17 @@ Chancengleichheit als Querschnittaufgabe im Sinne der Qualitätsentwicklung in a
 Aufgabenbereichen der Universität. *
 1
 
+Nr. 539c
+
+13
+
 2
 
-Die Gleichstellungskommission besteht aus mindestens acht Mitgliedern, wobei die
+Die Gleichstellungskommission besteht aus mindestens sechs Mitgliedern, wobei die
 Fakultäten, die Departemente, das wissenschaftliche Personal, die Studierenden und das
-übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte, die Generalsekretärin oder der Generalsekretär und die Leiterin
-oder der Leiter des Personaldienstes Einsitz nehmen. Weitere Personen können auf Antrag der Rektorin oder des Rektors zur Wahl vorgeschlagen werden. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten. Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor geleitet. *
+übrige Universitätspersonal mit je einer Person vertreten sind sowie die oder der Gleichstellungsbeauftragte und die Leiterin oder der Leiter des Personaldienstes Einsitz nehmen. Weitere Personen können auf Antrag der Rektorin oder des Rektors zur Wahl vorgeschlagen werden. Es ist auf eine ausgewogene Vertretung der Geschlechter zu achten.
+Die Kommission wird von der zuständigen Prorektorin oder dem zuständigen Prorektor
+geleitet. *
 3
 
 Der Senat wählt die Mitglieder der Gleichstellungskommission auf Vorschlag der Fakultäten, der Departemente, der einzelnen Gruppierungen und der Rektorin oder des
@@ -752,16 +737,11 @@ Amtszeit eines Mitglieds der Gleichstellungskommission darf die Dauer von acht J
 nicht überschreiten. Für die Mitglieder von Amtes wegen gemäss Absatz 2 gilt keine
 Amtszeitbeschränkung. *
 
-2.3a Ombudsstelle *
+2.3a Ombuds- und Meldestelle *
 § 25a *
 1
 
 Die Universität unterhält eine Ombudsstelle, die von einer oder mehreren Vertrauenspersonen geführt wird.
-
-14
-
-Nr. 539c
-
 1 bis
 
 Die Ombudsstelle wird vom Universitätsrat auf Antrag der Präsidentin oder des Präsidenten gewählt. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. *
@@ -777,6 +757,36 @@ strebt eine einvernehmliche Regelung an.
 
 Die Ombudsstelle legt der Präsidentin oder dem Präsidenten des Universitätsrates jährlich einen schriftlichen Tätigkeitsbericht vor. *
 
+§ 25b *
+1
+
+Die Universität unterhält eine zentrale, von der Universität unabhängige Meldestelle
+für Hinweise betreffend vermutete oder tatsächliche Regelverstösse und Unregelmässigkeiten, die die Universität oder Universitätsangehörige betreffen.
+2
+
+Die Meldestelle wird vom Universitätsrat auf Antrag der Präsidentin oder des Präsidenten gewählt. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
+
+14
+
+Nr. 539c
+
+3
+
+Meldungen können schriftlich, telefonisch oder in elektronischer Form unterbreitet
+werden. Das System gewährleistet die vollständige Anonymität der Hinweisgebenden,
+sofern dies gewünscht ist.
+4
+
+Eingehende Meldungen werden durch die Meldestelle an die zuständige Stelle der Universität zur Behandlung weitergeleitet, sofern kein offensichtlicher Interessenkonflikt
+besteht. In letzterem Fall erfolgt eine Weiterleitung an die Präsidentin oder den Präsidenten des Universitätsrates.
+5
+
+Die Meldestelle legt der Präsidentin oder dem Präsidenten des Universitätsrates jährlich einen schriftlichen Bericht vor.
+6
+
+Einzelheiten zu den Zuständigkeiten und zum Verfahren regelt die Rektorin oder der
+Rektor in einer Richtlinie.
+
 2.4 Bibliothek *
 § 26
 1
@@ -786,7 +796,8 @@ Die Zentral- und Hochschulbibliothek Luzern ist zugleich Universitätsbibliothek
 
 2
 
-Die Generalsekretärin oder der Generalsekretär ist verantwortlich für die Zusammenarbeit, einschliesslich der Leistungserbringung, der Qualitätskontrolle und der Abgeltung. *
+Die Universitätsmanagerin oder der Universitätsmanager ist verantwortlich für die Zusammenarbeit, einschliesslich der Leistungserbringung, der Qualitätskontrolle und der
+Abgeltung. *
 
 3 Angehörige der Universität
 3.1 Wissenschaftliches Universitätspersonal
@@ -1350,24 +1361,36 @@ Aufhebung eines Erlasses
 
 Die Statuten der Hochschule Luzern vom 27. September 19964 werden aufgehoben.
 
+§ 59a *
+
+Übergangsbestimmungen zur Änderung vom 22. Oktober 2020
+Die Änderung vom 22. Oktober 2020 betreffend die Prorektorate (§ 12 Absatz 5) tritt
+per sofort in Kraft, die Änderung zu den extern getragenen Instituten (§ 21a) am 1. November 2020 und die anderen Änderungen am Tag des Stellenantritts der Universitätsmanagerin oder des Universitätsmanagers.
+1
+
+3
+4
+
+SRL Nr. 539
+G 1996 210 (SRL Nr. 540)
+
+Nr. 539c
+
 § 60
 
+25
 Inkrafttreten
 
 Das Statut tritt rückwirkend auf den 1. Oktober 2001 in Kraft. 5 Es ist zu veröffentlichen.
 1
 
-3
-4
 5
 
-SRL Nr. 539
-G 1996 210 (SRL Nr. 540)
 Vom Senat genehmigt am 28. Oktober 2002.
 
-Nr. 539c
+26
 
-25
+Nr. 539c
 
 Änderungstabelle - nach Paragraf
 Element
@@ -1381,23 +1404,43 @@ Erlass
 § 12 Abs. 2, t.
 § 12 Abs. 3
 § 12 Abs. 3
+§ 12 Abs. 3
 § 12 Abs. 4
 § 12 Abs. 5
 § 12 Abs. 5, b.
 § 12 Abs. 5, c.
 § 12 Abs. 5, d.
 § 12 Abs. 6
+§ 12 Abs. 6
+§ 12 Abs. 7
 § 12a
+§ 12a Abs. 1, b.
+§ 12a Abs. 1, c.
 § 12b
+§ 12b Abs. 1
+§ 12b Abs. 2
 § 13 Abs. 1
 § 13 Abs. 2, e.
 § 13 Abs. 2, m.
 § 13 Abs. 2, n.
 § 13 Abs. 2, o.
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
 § 14 Abs. 3
 § 14 Abs. 3
 § 14 Abs. 3, a.
+§ 14 Abs. 3, a.
+§ 14 Abs. 3, b.
 § 14 Abs. 3, c.
+§ 14 Abs. 3, c.
+§ 14 Abs. 3, d.
+§ 14 Abs. 3, e.
+§ 14 Abs. 3, f.
+§ 14 Abs. 3, g.
+§ 14 Abs. 4
+§ 14a
 § 14a
 § 14a
 § 14a Abs. 1
@@ -1410,27 +1453,7 @@ Erlass
 § 14a Abs. 4
 Titel 2.2
 § 16
-§ 18
-Titel 2.2.1a
-§ 19a
-§ 20 Abs. 3
-§ 21 Abs. 1
-§ 21 Abs. 3
-§ 21a
-§ 23
-§ 23 Abs. 2
-§ 23 Abs. 2
-§ 23 Abs. 2
-§ 23 Abs. 3
-§ 23 Abs. 3
-§ 23a
-§ 23a Abs. 3
-§ 23a Abs. 3
-§ 23a Abs. 4
-§ 23a Abs. 5
-§ 24 Abs. 1
-§ 24 Abs. 2
-§ 24 Abs. 2
+§ 16 Abs. 2, h.
 
 Beschlussdatum
 12.12.2001
@@ -1443,25 +1466,45 @@ Beschlussdatum
 22.02.2013
 22.02.2013
 18.01.2017
+22.10.2020
 18.01.2017
 18.01.2017
 22.10.2020
 22.10.2020
 22.10.2020
 18.01.2017
+22.10.2020
+22.10.2020
 18.01.2017
+22.10.2020
+22.10.2020
 18.01.2017
+22.10.2020
+22.10.2020
 22.02.2013
 22.02.2013
 22.02.2013
 27.03.2019
 27.06.2007
+22.10.2020
+22.10.2020
+22.10.2020
 22.02.2013
 06.07.2020
+22.10.2020
 22.02.2013
+22.10.2020
+22.10.2020
 22.02.2013
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
 22.02.2013
 18.01.2017
+22.10.2020
 18.01.2017
 18.01.2017
 18.01.2017
@@ -1469,30 +1512,10 @@ Beschlussdatum
 18.01.2017
 18.01.2017
 18.01.2017
-18.01.2017
-22.02.2013
-22.02.2013
-22.02.2013
-27.03.2019
-27.03.2019
 18.01.2017
 22.02.2013
 22.02.2013
 22.10.2020
-21.09.2005
-22.02.2013
-18.01.2017
-27.03.2019
-18.01.2017
-27.03.2019
-21.09.2005
-22.02.2013
-18.01.2017
-18.01.2017
-22.02.2013
-22.02.2013
-22.02.2013
-18.01.2017
 
 Inkrafttreten
 01.10.2001
@@ -1505,25 +1528,45 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.03.2017
+01.05.2021
 01.03.2017
 01.03.2017
 22.10.2020
 22.10.2020
 22.10.2020
 01.03.2017
+01.05.2021
+01.05.2021
 01.03.2017
+01.05.2021
+01.05.2021
 01.03.2017
+01.05.2021
+01.05.2021
 01.08.2013
 01.08.2013
 01.08.2013
 01.08.2019
 01.07.2007
+01.05.2021
+01.05.2021
+01.05.2021
 01.08.2013
 01.08.2020
+01.05.2021
 01.08.2013
+01.05.2021
+01.05.2021
 01.08.2013
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 30.11.2014
 01.03.2017
+01.05.2021
 01.03.2017
 01.03.2017
 01.03.2017
@@ -1534,27 +1577,7 @@ Inkrafttreten
 01.03.2017
 01.08.2013
 30.11.2014
-01.08.2013
-01.08.2019
-01.08.2019
-01.03.2017
-01.08.2013
-01.08.2013
-01.11.2020
-01.10.2005
-01.08.2013
-01.03.2017
-01.08.2019
-01.03.2017
-01.08.2019
-01.10.2005
-01.08.2013
-01.03.2017
-01.03.2017
-01.08.2013
-01.08.2013
-01.08.2013
-01.03.2017
+01.05.2021
 
 Änderung
 Erstfassung
@@ -1568,51 +1591,51 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
 geändert
 geändert
 eingefügt
 Titel geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+Titel geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 aufgehoben
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1629,59 +1652,82 @@ G 2013 196
 G 2013 196
 G 2013 196
 G 2017-015
+G 2020-081
 G 2017-015
 G 2017-015
 G 2020-081
 G 2020-081
 G 2020-081
 G 2017-015
+G 2020-081
+G 2020-081
 G 2017-015
+G 2020-081
+G 2020-081
 G 2017-015
+G 2020-081
+G 2020-081
 G 2013 196
 G 2013 196
 G 2013 196
 G 2019-013
 G 2007 215
+G 2020-081
+G 2020-081
+G 2020-081
 G 2013 196
 G 2020-062
-G 2013 196
-G 2013 196
-G 2014 403
-G 2017-015
-G 2017-015
-G 2017-015
-G 2017-015
-G 2017-015
-G 2017-015
-G 2017-015
-G 2017-015
-G 2017-015
-G 2013 196
-G 2014 403
-G 2013 196
-G 2019-013
-G 2019-013
-G 2017-015
-G 2013 196
+G 2020-081
 G 2013 196
 G 2020-081
-G 2005 319
+G 2020-081
 G 2013 196
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2014 403
 G 2017-015
-G 2019-013
+G 2020-081
 G 2017-015
-G 2019-013
-G 2005 319
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
+G 2017-015
 G 2013 196
-G 2017-015
-G 2017-015
-G 2013 196
-G 2013 196
-G 2013 196
-G 2017-015
+G 2014 403
+G 2020-081
 
-26
+Nr. 539c
 Element
+§ 18
+Titel 2.2.1a
+§ 19a
+§ 20 Abs. 3
+§ 21 Abs. 1
+§ 21 Abs. 3
+§ 21a
+§ 23
+§ 23 Abs. 2
+§ 23 Abs. 2
+§ 23 Abs. 2
+§ 23 Abs. 2
+§ 23 Abs. 3
+§ 23 Abs. 3
+§ 23a
+§ 23a Abs. 3
+§ 23a Abs. 3
+§ 23a Abs. 4
+§ 23a Abs. 5
+§ 24 Abs. 1
+§ 24 Abs. 2
+§ 24 Abs. 2
+§ 24 Abs. 2
 § 24 Abs. 2
 § 24 Abs. 3
 § 25 Abs. 1
@@ -1689,15 +1735,19 @@ Element
 § 25 Abs. 2
 § 25 Abs. 2
 § 25 Abs. 2
+§ 25 Abs. 2
 § 25 Abs. 3
 § 25 Abs. 3
+Titel 2.3a
 Titel 2.3a
 § 25a
 § 25a Abs. 1 bis
 § 25a Abs. 4
+§ 25b
 Titel 2.4
 § 26
 § 26 Abs. 1
+§ 26 Abs. 2
 § 26 Abs. 2
 § 27
 § 29
@@ -1715,26 +1765,54 @@ Titel 2.4
 § 43 Abs. 3
 § 48 Abs. 1
 § 50 Abs. 1
+§ 59a
 
-Nr. 539c
+27
 Beschlussdatum
+22.02.2013
 27.03.2019
+27.03.2019
+18.01.2017
+22.02.2013
+22.02.2013
+22.10.2020
+21.09.2005
+22.02.2013
+18.01.2017
+27.03.2019
+22.10.2020
+18.01.2017
+27.03.2019
+21.09.2005
+22.02.2013
+18.01.2017
+18.01.2017
+22.02.2013
+22.02.2013
+22.02.2013
+18.01.2017
+27.03.2019
+22.10.2020
 27.03.2019
 22.02.2013
 15.12.2017
 18.01.2017
 15.12.2017
 27.03.2019
+22.10.2020
 15.12.2017
 27.03.2019
 22.02.2013
+24.03.2021
 22.02.2013
 25.03.2020
 25.03.2020
+24.03.2021
 18.01.2017
 18.01.2017
 18.01.2017
 18.01.2017
+22.10.2020
 22.02.2013
 22.02.2013
 22.02.2013
@@ -1751,25 +1829,53 @@ Beschlussdatum
 22.02.2013
 22.02.2013
 22.02.2013
+22.10.2020
 
 Inkrafttreten
+01.08.2013
 01.08.2019
+01.08.2019
+01.03.2017
+01.08.2013
+01.08.2013
+01.11.2020
+01.10.2005
+01.08.2013
+01.03.2017
+01.08.2019
+01.05.2021
+01.03.2017
+01.08.2019
+01.10.2005
+01.08.2013
+01.03.2017
+01.03.2017
+01.08.2013
+01.08.2013
+01.08.2013
+01.03.2017
+01.08.2019
+01.05.2021
 01.08.2019
 30.11.2014
 01.01.2018
 01.03.2017
 01.01.2018
 01.08.2019
+01.05.2021
 01.01.2018
 01.08.2019
 01.08.2013
+01.05.2021
 01.08.2013
 01.04.2020
 01.04.2020
+01.05.2021
 01.03.2017
 01.03.2017
 01.03.2017
 01.03.2017
+01.05.2021
 01.08.2013
 01.08.2013
 01.08.2013
@@ -1786,9 +1892,16 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.05.2021
 
 Änderung
 geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -1796,6 +1909,26 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1811,35 +1944,64 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
 eingefügt
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 Fundstelle G
+G 2013 196
 G 2019-013
+G 2019-013
+G 2017-015
+G 2013 196
+G 2013 196
+G 2020-081
+G 2005 319
+G 2013 196
+G 2017-015
+G 2019-013
+G 2020-081
+G 2017-015
+G 2019-013
+G 2005 319
+G 2013 196
+G 2017-015
+G 2017-015
+G 2013 196
+G 2013 196
+G 2013 196
+G 2017-015
+G 2019-013
+G 2020-081
 G 2019-013
 G 2014 403
 G 2017-120
 G 2017-015
 G 2017-120
 G 2019-013
+G 2020-081
 G 2017-120
 G 2019-013
 G 2013 196
+G 2021-029
 G 2013 196
 G 2020-023
 G 2020-023
+G 2021-029
 G 2017-015
 G 2017-015
 G 2017-015
 G 2017-015
+G 2020-081
 G 2013 196
 G 2013 196
 G 2013 196
@@ -1856,10 +2018,11 @@ G 2014 403
 G 2013 196
 G 2013 196
 G 2013 196
+G 2020-081
+
+28
 
 Nr. 539c
-
-27
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -2172,7 +2335,7 @@ G 2017-015
 G 2017-015
 G 2017-015
 
-28
+Nr. 539c
 Beschlussdatum
 18.01.2017
 18.01.2017
@@ -2207,8 +2370,36 @@ Beschlussdatum
 22.10.2020
 22.10.2020
 22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+22.10.2020
+24.03.2021
+24.03.2021
 
-Nr. 539c
+29
 Inkrafttreten
 01.03.2017
 01.03.2017
@@ -2239,10 +2430,38 @@ Inkrafttreten
 01.04.2020
 01.08.2020
 01.08.2020
+01.05.2021
 22.10.2020
 22.10.2020
 22.10.2020
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 01.11.2020
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 
 Element
 § 14a Abs. 3
@@ -2274,10 +2493,38 @@ Titel 2.2.1a
 § 25a Abs. 4
 § 10 Abs. 2
 § 14 Abs. 3
+§ 12 Abs. 3
 § 12 Abs. 5, b.
 § 12 Abs. 5, c.
 § 12 Abs. 5, d.
+§ 12 Abs. 6
+§ 12 Abs. 7
+§ 12a Abs. 1, b.
+§ 12a Abs. 1, c.
+§ 12b Abs. 1
+§ 12b Abs. 2
+§ 14
+§ 14 Abs. 1
+§ 14 Abs. 2
+§ 14 Abs. 3
+§ 14 Abs. 3, a.
+§ 14 Abs. 3, b.
+§ 14 Abs. 3, c.
+§ 14 Abs. 3, d.
+§ 14 Abs. 3, e.
+§ 14 Abs. 3, f.
+§ 14 Abs. 3, g.
+§ 14 Abs. 4
+§ 14a
+§ 16 Abs. 2, h.
 § 21a
+§ 23 Abs. 2
+§ 24 Abs. 2
+§ 25 Abs. 2
+§ 26 Abs. 2
+§ 59a
+Titel 2.3a
+§ 25b
 
 Änderung
 aufgehoben
@@ -2311,7 +2558,35 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 
 Fundstelle G
@@ -2348,3 +2623,31 @@ G 2020-081
 G 2020-081
 G 2020-081
 G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2020-081
+G 2021-029
+G 2021-029
