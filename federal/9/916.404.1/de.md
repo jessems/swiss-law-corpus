@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Verordnung vom 26. Oktober 2011 über die Tierverkehrsdatenbank (TVD-Verordnung)"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2011-775-20200701-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2011-775-20210501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Tierverkehrsdatenbank
 
 (TVD-Verordnung)
 
-vom 26. Oktober 2011 (Stand am 1. Juli 2020)
+vom 26. Oktober 2011 (Stand am 1. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -195,9 +195,11 @@ Für Tierhaltungen mit Hausgeflügel mit mehr als 250 Plätzen für Zuchttiere, 
 
 <sup>2</sup> Bei der Einstallung einer neuen Herde müssen Tierhalterinnen und Tierhalter von Tierhaltungen nach Absatz 1 der Betreiberin die Daten nach Anhang 1 Ziffer 5 melden.
 
+<sup>3</sup> Die Tierhalterinnen und Tierhalter können bei ihren Meldungen zusätzlich Angaben zum Stallgebäude machen.[^44]
+
 ###### Art. 9 Meldung durch Dritte
 
-<sup>1</sup> Meldepflichtige Personen nach den Artikeln 5–8 und 8*b* können Dritte mit den Meldungen beauftragen, mit Ausnahme der Meldung der Änderung des Verwendungszwecks bei Equiden nach Anhang 1 Ziffer 3 Buchstabe f.[^44]
+<sup>1</sup> Meldepflichtige Personen nach den Artikeln 5–8 und 8*b* können Dritte mit den Meldungen beauftragen, mit Ausnahme der Meldung der Änderung des Verwendungszwecks bei Equiden nach Anhang 1 Ziffer 3 Buchstabe f.[^45]
 
 <sup>2</sup> Die meldepflichtige Person muss einen solchen Auftrag der Betreiberin selber melden. Dazu muss sie ihm die Agate-Nummern der beauftragten Personen melden.
 
@@ -205,31 +207,31 @@ Für Tierhaltungen mit Hausgeflügel mit mehr als 250 Plätzen für Zuchttiere, 
 
 <sup>4</sup> Die mit den Meldungen beauftragte Person muss der Betreiberin ihren Namen, ihre Adresse, ihre E-Mail-Adresse, ihre Telefonnummer und ihre Korrespondenzsprache sowie Änderungen dieser Daten melden.
 
-###### Art. 10 Daten zum Vollzug der Landwirtschaftsgesetzgebung[^45]
+###### Art. 10 Daten zum Vollzug der Landwirtschaftsgesetzgebung[^46]
 
 <sup>1</sup>
 
 Die Betreiberin muss aus den Daten nach Artikel 5 jährlich nach den Vorgaben des BLW die folgenden Daten berechnen oder ermitteln und in der Datenbank speichern:
 
 - a.
-  den nach den Artikeln 36 und 37 der Direktzahlungsverordnung vom 23. Oktober 2013[^46] (DZV) berechneten Bestand an folgenden Tieren nach Tierkategorien:
+  den nach den Artikeln 36 und 37 der Direktzahlungsverordnung vom 23. Oktober 2013[^47] (DZV) berechneten Bestand an folgenden Tieren nach Tierkategorien:
   - 1. Tiere der Rindergattung, Wasserbüffel und Equiden pro Tierhaltung auf Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetrieben, mit Auflistung aller Einzeltiere,
   - 2. Bisons pro Tierhaltung auf Ganzjahresbetrieben, mit Auflistung aller Einzeltiere;
 - b. den Bestand an Tieren der Rindergattung, Wasserbüffeln, Bisons und Equiden nach Tierkategorien pro Tierhaltung auf Ganzjahresbetrieben am 1. Januar (Stichtag Ganzjahresbetriebe);
 - c. den Bestand an Tieren der Rindergattung, Wasserbüffeln und Equiden nach Tierkategorien pro Tierhaltung auf Sömmerungs- und Gemeinschaftsweidebetrieben am 25. Juli (Sömmerungsstichtag);
-- d. die Entwicklung des Bestands an Tieren der Rindergattung, Wasserbüffeln, Bisons und Equiden in den Bemessungsperioden nach Artikel 36 DZV nach Tierkategorien pro Tierhaltung auf Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetrieben.[^47]
+- d. die Entwicklung des Bestands an Tieren der Rindergattung, Wasserbüffeln, Bisons und Equiden in den Bemessungsperioden nach Artikel 36 DZV nach Tierkategorien pro Tierhaltung auf Ganzjahres-, Sömmerungs- und Gemeinschaftsweidebetrieben.[^48]
 
-<sup>2</sup> Als Ganzjahresbetriebe gelten Betriebe nach Artikel 6 LBV[^48].[^49]
+<sup>2</sup> Als Ganzjahresbetriebe gelten Betriebe nach Artikel 6 LBV[^49].[^50]
 
 ###### Art. 11 Berichtigung von Daten
 
-<sup>1</sup> Die meldepflichtigen Personen nach den Artikeln 5–8 und 8*b* und die beauftragten Personen nach Artikel 9 können bei der Betreiberin bis 1 Jahr nach dem Tod eines Tiers eine Berichtigung der von ihnen gemeldeten Daten beantragen.[^50]
+<sup>1</sup> Die meldepflichtigen Personen nach den Artikeln 5–8 und 8*b* und die beauftragten Personen nach Artikel 9 können bei der Betreiberin bis 1 Jahr nach dem Tod eines Tiers eine Berichtigung der von ihnen gemeldeten Daten beantragen.[^51]
 
-<sup>2</sup> ...[^51]
+<sup>2</sup> ...[^52]
 
-<sup>3</sup> Den Gesuchen zur Berichtigung von Daten nach Anhang 1 Ziffer 1 Buchsta-<br>ben c–e und Ziffer 2 Buchstaben b und c sind die Begleitdokumente nach Artikel 12 TSV[^52] beizulegen.
+<sup>3</sup> Den Gesuchen zur Berichtigung von Daten nach Anhang 1 Ziffer 1 Buchsta-<br>ben c–e und Ziffer 2 Buchstaben b und c sind die Begleitdokumente nach Artikel 12 TSV[^53] beizulegen.
 
-# 3. Abschnitt: Zugriffsberechtigungen und Verknüpfung mit anderen Informationssystemen[^53]
+# 3. Abschnitt: Zugriffsberechtigungen und Verknüpfung mit anderen Informationssystemen[^54]
 
 ###### Art. 12 Allgemeine Berechtigung
 
@@ -239,31 +241,31 @@ Jede Person kann Einsicht nehmen in die Daten zu ihrer eigenen Person sowie in:
 
 - a. die Tiergeschichte eines einzelnen Tiers;
 - b. das Tierdetail eines einzelnen Tiers;
-- c.[^54] bei Tieren der Rindergattung, Büffeln und Bisons: den BVD-Status, den Tiergeschichtenstatus und das Geburtsdatum eines einzelnen Tiers;
-- c<sup>bis</sup>.[^55] bei Equiden: den Verwendungszweck nach Artikel 15 TAMV[^56];
-- c<sup>ter</sup>.[^57] bei Tieren der Schaf- und Ziegengattung: den Tiergeschichtenstatus und das Geburtsdatum eines einzelnen Tiers;
-- d.[^58] bei Tierhaltungen mit Tieren der Rindergattung, Büffeln oder Bisons: den BVD-Status einer Tierhaltung;
-- e.[^59] bei landwirtschaftlichen Tierhaltungen nach Artikel 11 LBV[^60]: die Gebietszugehörigkeit.
+- c.[^55] bei Tieren der Rindergattung, Büffeln und Bisons: den BVD-Status, den Tiergeschichtenstatus und das Geburtsdatum eines einzelnen Tiers;
+- c<sup>bis</sup>.[^56] bei Equiden: den Verwendungszweck nach Artikel 15 TAMV[^57];
+- c<sup>ter</sup>.[^58] bei Tieren der Schaf- und Ziegengattung: den Tiergeschichtenstatus und das Geburtsdatum eines einzelnen Tiers;
+- d.[^59] bei Tierhaltungen mit Tieren der Rindergattung, Büffeln oder Bisons: den BVD-Status einer Tierhaltung;
+- e.[^60] bei landwirtschaftlichen Tierhaltungen nach Artikel 11 LBV[^61]: die Gebietszugehörigkeit.
 
-<sup>2</sup> ...[^61]
+<sup>2</sup> ...[^62]
 
-<sup>2bis</sup> ...[^62]
+<sup>2bis</sup> ...[^63]
 
-<sup>3</sup> Die TVD-Nummer der Tierhaltung dient als Schlüssel für die Einsichtnahme in die Daten nach Absatz 1 Buchstabe d. Die Identifikationsnummer des Tiers oder die Mikrochipnummer des Tiers dienen als Schlüssel für die Einsichtnahme in die übrigen Daten nach Absatz 1. Die Anwenderin oder der Anwender beschafft die Schlüssel selber.[^63]
+<sup>3</sup> Die TVD-Nummer der Tierhaltung dient als Schlüssel für die Einsichtnahme in die Daten nach Absatz 1 Buchstabe d. Die Identifikationsnummer des Tiers oder die Mikrochipnummer des Tiers dienen als Schlüssel für die Einsichtnahme in die übrigen Daten nach Absatz 1. Die Anwenderin oder der Anwender beschafft die Schlüssel selber.[^64]
 
-###### Art. 12a[^64] Meldepflichtige und beauftragte Personen
+###### Art. 12a[^65] Meldepflichtige und beauftragte Personen
 
-<sup>1</sup> Die meldepflichtigen Personen nach den Artikeln 5–8 und 8*b* und die beauftragten Personen nach Artikel 9 können die von ihnen zu meldenden Daten online in der Datenbank erfassen. Für Meldungen zu Equiden gilt Artikel 15*e* Absatz 7 TSV[^65].
+<sup>1</sup> Die meldepflichtigen Personen nach den Artikeln 5–8 und 8*b* und die beauftragten Personen nach Artikel 9 können die von ihnen zu meldenden Daten online in der Datenbank erfassen. Für Meldungen zu Equiden gilt Artikel 15*e* Absatz 7 TSV[^66].
 
 <sup>2</sup> Sie können die von ihnen gemeldeten Daten innerhalb von 10 Tagen online löschen, mit Ausnahme der Meldung der Änderung des Verwendungszwecks bei Equiden nach Anhang 1 Ziffer 3 Buchstabe f.
 
 <sup>3</sup> Schlachtbetriebe können die TVD-Nummer der Gesuchstellerin nach Anhang 1 Ziffer 1 Buchstabe e Ziffer 7, Ziffer 3 Buchstabe j Ziffer 5 oder Ziffer 4 Buchstabe g bis 30 Tage nach der Schlachtung online ändern.
 
-###### Art. 13[^66] Amtsstellen sowie beigezogene Firmen, Organisationen und Kontrollorgane
+###### Art. 13[^67] Amtsstellen sowie beigezogene Firmen, Organisationen und Kontrollorgane
 
 <sup>1</sup>
 
-Zur Erfüllung ihrer Aufgaben haben die nachfolgenden Stellen wie folgt Zugriff auf die Daten nach den Artikeln 4–8 und 8*b* sowie die Daten, die gestützt auf die Gesuche nach Artikel 2 Absatz 4 der Verordnung vom 10. November 2004[^67] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten in der Datenbank erfasst sind:
+Zur Erfüllung ihrer Aufgaben haben die nachfolgenden Stellen wie folgt Zugriff auf die Daten nach den Artikeln 4–8 und 8*b* sowie die Daten, die gestützt auf die Gesuche nach Artikel 2 Absatz 4 der Verordnung vom 10. November 2004[^68] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten in der Datenbank erfasst sind:
 
 - a. Das BLW kann die Daten bearbeiten.
 - b. Die Bundesämter für Lebensmittelsicherheit und Veterinärwesen, für Statistik, für wirtschaftliche Landesversorgung, das Eidgenössische Büro für Konsumentenfragen, die Eidgenössische Zollverwaltung und das Schweizerische Heilmittelinstitut können die Daten bei der Betreiberin beschaffen und verwenden.
@@ -277,48 +279,48 @@ Zur Erfüllung ihrer Aufgaben haben die nachfolgenden Stellen wie folgt Zugriff 
 
 Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste können folgende Daten ihrer Mitglieder bei der Betreiberin beschaffen und verwenden:
 
-- a.[^68] TVD-Nummer, Standortadresse und Koordinaten von Tierhaltungen, Gemeindenummer sowie Tierhaltungstyp nach Artikel 6 Buchstabe o TSV[^69];
-- a<sup>bis</sup>.[^70] Auflistung der Identifikationsnummern der Tiere, die in einer Tierhaltung stehen oder gestanden sind;
-- b.[^71] Name, Adresse und kantonale Identifikationsnummer von Tierhalterinnen und Tierhaltern;
+- a.[^69] TVD-Nummer, Standortadresse und Koordinaten von Tierhaltungen, Gemeindenummer sowie Tierhaltungstyp nach Artikel 6 Buchstabe o TSV[^70];
+- a<sup>bis</sup>.[^71] Auflistung der Identifikationsnummern der Tiere, die in einer Tierhaltung stehen oder gestanden sind;
+- b.[^72] Name, Adresse und kantonale Identifikationsnummer von Tierhalterinnen und Tierhaltern;
 - c. Ohrmarkennummern, die von der Betreiberin an die Mitglieder der betreffenden Organisation geliefert worden sind;
-- d.[^72] für Tiere der Rinder-, Schaf- und Ziegengattung, Büffel und Bisons: Tiergeschichte und Tierdetail sämtlicher Tiere, die in den Tierhaltungen der Mitglieder stehen oder gestanden sind;
-- e.[^73] für Tiere der Schweinegattung: Daten nach Anhang 1 Ziffer 2 zu den Tiergruppen, die in den Tierhaltungen der Mitglieder stehen oder gestanden sind;
+- d.[^73] für Tiere der Rinder-, Schaf- und Ziegengattung, Büffel und Bisons: Tiergeschichte und Tierdetail sämtlicher Tiere, die in den Tierhaltungen der Mitglieder stehen oder gestanden sind;
+- e.[^74] für Tiere der Schweinegattung: Daten nach Anhang 1 Ziffer 2 zu den Tiergruppen, die in den Tierhaltungen der Mitglieder stehen oder gestanden sind;
 - f. für Equiden: Name und Adresse der Eigentümerin oder des Eigentümers;
-- g.[^74] für Equiden: Tierdetail, Tiergeschichte sowie Daten nach Anhang 1 Ziffer 3 sämtlicher Equiden, die bei der betreffenden Organisation eingetragen sind;
-- h.[^75] ...
+- g.[^75] für Equiden: Tierdetail, Tiergeschichte sowie Daten nach Anhang 1 Ziffer 3 sämtlicher Equiden, die bei der betreffenden Organisation eingetragen sind;
+- h.[^76] ...
 
 <sup>2</sup> Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste können die Daten betreffend Post- oder Bankverbindung ihrer Mitglieder bei der Betreiberin beschaffen und verwenden, sofern diese ihre schriftliche Zustimmung gegeben haben.
 
-<sup>3</sup> Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste können die übrigen Daten nach den Artikeln 4–8 und 8*b* ihrer Mitglieder bei der Betreiberin beschaffen und verwenden, sofern diese das nicht schriftlich verboten haben.[^76]
+<sup>3</sup> Die Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste können die übrigen Daten nach den Artikeln 4–8 und 8*b* ihrer Mitglieder bei der Betreiberin beschaffen und verwenden, sofern diese das nicht schriftlich verboten haben.[^77]
 
-###### Art. 15[^77]
+###### Art. 15[^78]
 
 ###### Art. 16 Einsichtsberechtigte Personen
 
 <sup>1</sup>
 
-Tierhalterinnen und Tierhalter, einschliesslich Schlachtbetrieben, können in folgende Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden:[^78]
+Tierhalterinnen und Tierhalter, einschliesslich Schlachtbetrieben, können in folgende Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden:[^79]
 
 - a. Daten über die eigene Tierhaltung;
 - b. Auflistung des eigenen Tierbestands zum aktuellen oder zu einem früheren Zeitpunkt;
 - c.
-  folgende Daten über die Tiere, die in ihrer Tierhaltung stehen oder gestanden sind:[^79]
+  folgende Daten über die Tiere, die in ihrer Tierhaltung stehen oder gestanden sind:[^80]
   - 1. Tiergeschichte,
   - 2. Tierdetail,
-  - 3.[^80] bei Tieren der Rindergattung, Büffeln und Bisons: BVD-Status,
-  - 4.[^81] ...
+  - 3.[^81] bei Tieren der Rindergattung, Büffeln und Bisons: BVD-Status,
+  - 4.[^82] ...
 
 <sup>1bis</sup>
 
-Tierhalterinnen und Tierhalter, bei denen ein Tier gestanden ist, der Schlachtbetrieb sowie eine allfällige Abtretungsempfängerin oder ein allfälliger Abtretungsempfänger nach Artikel 24 der Schlachtviehverordnung vom 26. November 2003[^82] (SV) können in die folgenden Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden:
+Tierhalterinnen und Tierhalter, bei denen ein Tier gestanden ist, der Schlachtbetrieb sowie eine allfällige Abtretungsempfängerin oder ein allfälliger Abtretungsempfänger nach Artikel 24 der Schlachtviehverordnung vom 26. November 2003[^83] (SV) können in die folgenden Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden:
 
 - a. Ergebnisse der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV;
 - b. Schlachtgewicht und L*-Wert;
-- c.[^83] Ergebnisse der Schlachttieruntersuchung und Ergebnisse der Fleischuntersuchung, die die Genusstauglichkeit betreffen.[^84]
+- c.[^84] Ergebnisse der Schlachttieruntersuchung und Ergebnisse der Fleischuntersuchung, die die Genusstauglichkeit betreffen.[^85]
 
 <sup>2</sup>
 
-Eigentümerinnen und Eigentümer von Equiden können in folgende Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden:[^85]
+Eigentümerinnen und Eigentümer von Equiden können in folgende Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden:[^86]
 
 - a. Auflistung des eigenen Tierbestands zum aktuellen oder zu einem früheren Zeitpunkt;
 - b.
@@ -326,23 +328,23 @@ Eigentümerinnen und Eigentümer von Equiden können in folgende Daten Einsicht 
   - 1. Tiergeschichte,
   - 2. Tierdetail.
 
-<sup>3</sup> Personen, die Equiden kennzeichnen, sowie passausstellende Stellen können ins Tierdetail von Equiden Einsicht nehmen, es bei der Betreiberin beschaffen und verwenden.[^86]
+<sup>3</sup> Personen, die Equiden kennzeichnen, sowie passausstellende Stellen können ins Tierdetail von Equiden Einsicht nehmen, es bei der Betreiberin beschaffen und verwenden.[^87]
 
 ###### Art. 17 Beauftragte
 
 <sup>1</sup> Die beauftragten Personen nach Artikel 9 können in die gleichen Daten Einsicht nehmen, sie bei der Betreiberin beschaffen und verwenden wie die Personen nach Artikel 16.
 
-<sup>2</sup> ...[^87]
+<sup>2</sup> ...[^88]
 
-###### Art. 18[^88] Einsichtnahme für Zuchtzwecke oder wissenschaftliche Untersuchungszwecke
+###### Art. 18[^89] Einsichtnahme für Zuchtzwecke oder wissenschaftliche Untersuchungszwecke
 
 Das BLW kann auf Gesuch hin Dritten erlauben, für Zuchtzwecke oder wissenschaftliche Untersuchungszwecke in Daten Einsicht zu nehmen, sofern die Abnehmerin oder der Abnehmer sich schriftlich zur Einhaltung der Datenschutzbestimmungen verpflichtet.
 
-###### Art. 18a[^89] Verknüpfung mit dem Informationssystem Antibiotika in der Veterinärmedizin
+###### Art. 18a[^90] Verknüpfung mit dem Informationssystem Antibiotika in der Veterinärmedizin
 
-Das Informationssystem Antibiotika in der Veterinärmedizin nach der Verordnung vom 31. Oktober 2018[^90] über das Informationssystem Antibiotika in der Veterinärmedizin kann Daten über Tierhaltungen und über Tiere aus der Datenbank beziehen.
+Das Informationssystem Antibiotika in der Veterinärmedizin nach der Verordnung vom 31. Oktober 2018[^91] über das Informationssystem Antibiotika in der Veterinärmedizin kann Daten über Tierhaltungen und über Tiere aus der Datenbank beziehen.
 
-###### Art. 18b[^91] Verknüpfung mit dem Informationssystem über die Ergebnisse der Schlachttier- und Fleischuntersuchungen
+###### Art. 18b[^92] Verknüpfung mit dem Informationssystem über die Ergebnisse der Schlachttier- und Fleischuntersuchungen
 
 Fleko kann Daten über Personen, Tierhaltungen und Tiere sowie die Schlachtungsmeldungen aus der Datenbank beziehen.
 
@@ -360,31 +362,31 @@ Fleko kann Daten über Personen, Tierhaltungen und Tiere sowie die Schlachtungsm
 
 <sup>2</sup> Die Betreiberin teilt jeder Tierhaltung eine TVD-Nummer zu.
 
-<sup>2bis</sup> Sie teilt jeder landwirtschaftlichen Tierhaltung nach Artikel 11 LBV[^92] die Gebietszugehörigkeit des Betriebs zu, zu dem die Tierhaltung gehört.[^93]
+<sup>2bis</sup> Sie teilt jeder landwirtschaftlichen Tierhaltung nach Artikel 11 LBV[^93] die Gebietszugehörigkeit des Betriebs zu, zu dem die Tierhaltung gehört.[^94]
 
-<sup>3</sup> Sie prüft die Daten nach den Artikeln 5–8 und 8*b* sowie die Gesuche nach Artikel 2 Absatz 4 der Verordnung vom 10. November 2004[^94] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten auf ihre Vollständigkeit und Plausibilität hin. Über unvollständige und nicht plausible Daten informiert sie die Person, die die Daten gemeldet hat, und räumt ihr die Möglichkeit ein, die Daten zu ergänzen beziehungsweise klarzustellen.[^95]
+<sup>3</sup> Sie prüft die Daten nach den Artikeln 5–8 und 8*b* sowie die Gesuche nach Artikel 2 Absatz 4 der Verordnung vom 10. November 2004[^95] über die Ausrichtung von Beiträgen an die Kosten der Entsorgung von tierischen Nebenprodukten auf ihre Vollständigkeit und Plausibilität hin. Über unvollständige und nicht plausible Daten informiert sie die Person, die die Daten gemeldet hat, und räumt ihr die Möglichkeit ein, die Daten zu ergänzen beziehungsweise klarzustellen.[^96]
 
-<sup>4</sup> Sie unterhält ein Helpdesk für die Tierhalterinnen und Tierhalter, insbesondere zur Auskunftserteilung über den Tierverkehr, zur Datenberichtigung und zur Beratung.[^96]
+<sup>4</sup> Sie unterhält ein Helpdesk für die Tierhalterinnen und Tierhalter, insbesondere zur Auskunftserteilung über den Tierverkehr, zur Datenberichtigung und zur Beratung.[^97]
 
 <sup>5</sup> Sie veröffentlicht Auswertungen über die in der Datenbank registrierten Tiere. Dabei sind die Daten so darzustellen, dass keine Rückschlüsse auf einzelne Tierhaltungen, Zucht-, Produzenten- und Labelorganisationen sowie Tiergesundheitsdienste möglich sind. Entsprechende Publikationen müssen allgemein zugänglich sein.
 
-<sup>6</sup> Sie aktualisiert nach jeder Meldung zu einem Tier der Rinder-, Schaf- und Ziegengattung, einem Büffel oder einem Bison den Tiergeschichtenstatus.[^97]
+<sup>6</sup> Sie aktualisiert nach jeder Meldung zu einem Tier der Rinder-, Schaf- und Ziegengattung, einem Büffel oder einem Bison den Tiergeschichtenstatus.[^98]
 
 ###### Art. 21 Aufgaben der Betreiberin zum Vollzug <br>der Landwirtschaftsgesetzgebung
 
 <sup>1</sup>
 
-Die Betreiberin stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^98] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden zur Verfügung. Dieses Verzeichnis muss enthalten:
+Die Betreiberin stellt den Tierhalterinnen und Tierhaltern jeweils bis spätestens 15 Tage nach Ablauf der Bemessungsperioden nach Artikel 36 DZV[^99] auf elektronischem Weg ein Verzeichnis ihrer Tiere der Rindergattung, Wasserbüffel, Bisons und Equiden zur Verfügung. Dieses Verzeichnis muss enthalten:
 
 - a. die Angaben nach Artikel 10 Absatz 1 Buchstaben a und b;
 - b. für Tiere der Rindergattung, Wasserbüffel und Bisons die Angaben zur Nutzungsart nach Absatz 3;
-- c. für Equiden die Angaben zum Verwendungszweck nach Artikel 15 TAMV[^99].[^100]
+- c. für Equiden die Angaben zum Verwendungszweck nach Artikel 15 TAMV[^100].[^101]
 
 <sup>2</sup> Sie stellt den zuständigen kantonalen Stellen, dem BLW und dem Bundesamt für Statistik die Daten nach Artikel 10 gemäss den Vorgaben des BLW zur Verfügung.
 
 <sup>3</sup>
 
-Sie bestimmt für Tiere der Rindergattung, Wasserbüffel und Bisons die Nutzungsart der Muttertiere:[^101]
+Sie bestimmt für Tiere der Rindergattung, Wasserbüffel und Bisons die Nutzungsart der Muttertiere:[^102]
 
 - a. bei der ersten Abkalbung und bei der Einfuhr aufgrund der Nutzungsart der Tierhaltung;
 - b. beim Zugang aufgrund der bisherigen Nutzungsart des Tiers.
@@ -394,24 +396,24 @@ Sie bestimmt für Tiere der Rindergattung, Wasserbüffel und Bisons die Nutzungs
 Sie stellt den Tierhalterinnen und Tierhaltern sowie den Amtsstellen und beigezogenen Firmen, Organisationen und Kontrollorganen nach Artikel 13 ein Instrument zur Verfügung, mit dem sie, für einen wählbaren Zeitraum von maximal einem Jahr, Folgendes berechnen können:
 
 - a. den Bestand an Tieren der Rindergattung, Wasserbüffeln, Bisons und Equiden nach Tierkategorien in Grossvieheinheiten; und
-- b. für die Alpung und Sömmerung den Bestand an Tieren der Rindergattung, Wasserbüffeln und Equiden nach Tierkategorien in Normalstössen.[^102]
+- b. für die Alpung und Sömmerung den Bestand an Tieren der Rindergattung, Wasserbüffeln und Equiden nach Tierkategorien in Normalstössen.[^103]
 
-<sup>5</sup> Sie stellt sicher, dass Fleischverarbeitungs- und Fleischhandelsbetriebe, die ein Gesuch um die Zuteilung der Kontingentsanteile nach Artikel 24*b* SV[^103] stellen wollen, sich in der TVD registrieren können, und teilt ihnen eine TVD-Nummer zu. Mit dem Gesuch müssen der Name, die Adresse, die Telefonnummer und die Korrespondenzsprache gemeldet werden.[^104]
+<sup>5</sup> Sie stellt sicher, dass Fleischverarbeitungs- und Fleischhandelsbetriebe, die ein Gesuch um die Zuteilung der Kontingentsanteile nach Artikel 24*b* SV[^104] stellen wollen, sich in der TVD registrieren können, und teilt ihnen eine TVD-Nummer zu. Mit dem Gesuch müssen der Name, die Adresse, die Telefonnummer und die Korrespondenzsprache gemeldet werden.[^105]
 
-<sup>6</sup> Sie stellt sicher, dass Gesuche für Kontingentsanteile nach Artikel 24*b* SV über das Internetportal Agate in der TVD eingereicht werden können.[^105]
+<sup>6</sup> Sie stellt sicher, dass Gesuche für Kontingentsanteile nach Artikel 24*b* SV über das Internetportal Agate in der TVD eingereicht werden können.[^106]
 
 <sup>7</sup>
 
 Sie ermittelt für jede Bemessungsperiode pro Generaleinfuhrbewilligung (GEB) die folgenden Daten und übermittelt sie dem BLW bis zum 7. September vor Beginn der Kontingentsperiode:
 
 - a. die Zahl der geschlachteten Tiere nach Artikel 24*a* SV;
-- b. die GEB eines allfälligen Kontingentsanteilsberechtigten nach Artikel 14 der Agrareinfuhrverordnung vom 26. Oktober 2011[^106].[^107]
+- b. die GEB eines allfälligen Kontingentsanteilsberechtigten nach Artikel 14 der Agrareinfuhrverordnung vom 26. Oktober 2011[^107].[^108]
 
-<sup>8</sup> Sie stellt der mit der neutralen Qualitätseinstufung nach Artikel 3 SV beauftragten Organisation die Ergebnisse dieser Qualitätseinstufung zur Verfügung.[^108]
+<sup>8</sup> Sie stellt der mit der neutralen Qualitätseinstufung nach Artikel 3 SV beauftragten Organisation die Ergebnisse dieser Qualitätseinstufung zur Verfügung.[^109]
 
 ###### Art. 22 Aufgaben der Betreiberin im Bereich Equiden
 
-<sup>1</sup> Die Betreiberin teilt jedem Equiden die UELN aufgrund der Geburtsmeldung zu. Ausnahmen für im Ausland anerkannte Organisationen sind in Artikel 15*f* TSV[^109] geregelt.[^110]
+<sup>1</sup> Die Betreiberin teilt jedem Equiden die UELN aufgrund der Geburtsmeldung zu. Ausnahmen für im Ausland anerkannte Organisationen sind in Artikel 15*f* TSV[^110] geregelt.[^111]
 
 <sup>2</sup>
 
@@ -419,8 +421,8 @@ Die Betreiberin stellt der Eigentümerin oder dem Eigentümer und der Tierhalter
 
 - a. der dem Tier zugeteilten UELN;
 - b. den nach Anhang 1 Ziffer 3 Buchstabe a erfassten Daten;
-- c.[^111] einem Hinweis auf das weitere Vorgehen in Bezug auf Kennzeichnung (Art. 15*a*Abs. 1 TSV) und Passausstellung (Art. 15*c*Abs. 1 TSV);
-- d.[^112] einem Abschnitt zur Erfüllung der Mitteilungspflicht bei Halterwechsel nach Artikel 23 TAMV[^113] und der Gesundheitsmeldung nach Artikel 24 VSFK[^114].
+- c.[^112] einem Hinweis auf das weitere Vorgehen in Bezug auf Kennzeichnung (Art. 15*a*Abs. 1 TSV) und Passausstellung (Art. 15*c*Abs. 1 TSV);
+- d.[^113] einem Abschnitt zur Erfüllung der Mitteilungspflicht bei Halterwechsel nach Artikel 23 TAMV[^114] und der Gesundheitsmeldung nach Artikel 24 VSFK[^115].
 
 <sup>3</sup>
 
@@ -430,7 +432,7 @@ Sie übermittelt der Organisation der Arbeitswelt Pferdeberufe für die Erhebung
 - b. Name, Adresse, E-Mail-Adresse und Telefonnummer der Tierhalterin oder des Tierhalters;
 - c. die Anzahl Equiden, die in der Tierhaltung stehen;
 - d. die Anzahl Equiden mit einem Alter über 195 Tage, die in der Tierhaltung stehen;
-- e. die Anzahl Equiden, bei denen die Eigentümerin oder der Eigentümer den Wechsel der Tierhaltung nicht gemeldet hat.[^115]
+- e. die Anzahl Equiden, bei denen die Eigentümerin oder der Eigentümer den Wechsel der Tierhaltung nicht gemeldet hat.[^116]
 
 ###### Art. 23 Meldung bei Verdacht auf Widerhandlungen
 
@@ -452,9 +454,9 @@ Sie übermittelt der Organisation der Arbeitswelt Pferdeberufe für die Erhebung
 
 <sup>1</sup> Die Betreiberin nimmt die Bestellungen von Ohrmarken entgegen und beliefert die Tierhalterinnen und Tierhalter mit Ohrmarken.
 
-<sup>2</sup> Sie bereitet Tierpässe für Tiere der Rindergattung, Büffel und Bisons vor, die für die Ausfuhr bestimmt sind.[^116]
+<sup>2</sup> Sie bereitet Tierpässe für Tiere der Rindergattung, Büffel und Bisons vor, die für die Ausfuhr bestimmt sind.[^117]
 
-<sup>3</sup> Sie stellt Grundpässe für Equiden aus und stellt diese den passausstellenden Stellen nach Artikel 15*d*<sup>bis</sup> Absatz 2 TSV[^117] auf Gesuch hin zur Verfügung.[^118]
+<sup>3</sup> Sie stellt Grundpässe für Equiden aus und stellt diese den passausstellenden Stellen nach Artikel 15*d*<sup>bis</sup> Absatz 2 TSV[^118] auf Gesuch hin zur Verfügung.[^119]
 
 <sup>4</sup> Beim Wechsel des Verwendungszwecks eines Equiden von Nutztier zu Heimtier stellt sie der Eigentümerin oder dem Eigentümer den entsprechenden Kleber für den Pass zu.
 
@@ -469,7 +471,7 @@ Die Betreiberin kann ausser den Daten nach den Artikeln 4–11 weitere Daten, in
 - c. Produktionsart;
 - d. Gesundheitsstatus der Tierhaltung und Gesundheitszustand der Tiere;
 - e. Verabreichung von Arzneimitteln;
-- f.[^119] neutrale Qualitätseinstufung, Schlachtgewicht und L*-Wert des Schlachttierkörpers.
+- f.[^120] neutrale Qualitätseinstufung, Schlachtgewicht und L*-Wert des Schlachttierkörpers.
 
 <sup>2</sup> Die Betreiberin hat für das Bearbeiten von Daten nach Absatz 1 einen Vertrag mit der Drittperson zu schliessen. Die Verträge sind vor der Unterzeichnung dem BLW zur Genehmigung vorzulegen.
 
@@ -483,13 +485,13 @@ Die Betreiberin kann ausser den Daten nach den Artikeln 4–11 weitere Daten, in
 
 <sup>2</sup> Es kann bei der Betreiberin ohne Voranmeldung Kontrollen durchführen.
 
-<sup>3</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen legt die Art der Kontrollen bei den Tierhaltungen durch die Vollzugsorgane der Tierseuchengesetzgebung fest.[^120]
+<sup>3</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen legt die Art der Kontrollen bei den Tierhaltungen durch die Vollzugsorgane der Tierseuchengesetzgebung fest.[^121]
 
-<sup>4</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^121] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^122]
+<sup>4</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^122] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^123]
 
-<sup>4bis</sup> ...[^123]
+<sup>4bis</sup> ...[^124]
 
-<sup>5</sup> ...[^124]
+<sup>5</sup> ...[^125]
 
 ###### Art. 28 Aufhebung und Änderung bisherigen Rechts
 
@@ -497,11 +499,11 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 2 geregelt.
 
 ###### Art. 29 Übergangsbestimmung
 
-<sup>1</sup> Ist die Eigentümerin oder der Eigentümer am 30. November 2013 im Besitz von lebenden Equiden und ist sie oder er noch nicht in der Datenbank registriert, so muss sie oder er sich nach Artikel 8 Absatz 1 bei der Betreiberin registrieren lassen.[^125]
+<sup>1</sup> Ist die Eigentümerin oder der Eigentümer am 30. November 2013 im Besitz von lebenden Equiden und ist sie oder er noch nicht in der Datenbank registriert, so muss sie oder er sich nach Artikel 8 Absatz 1 bei der Betreiberin registrieren lassen.[^126]
 
 <sup>2</sup>
 
-Für die am 30. November 2013 lebenden Equiden, die noch nicht in der Datenbank registriert sind, muss die Eigentümerin oder der Eigentümer der Betreiberin bis zum 30. November 2013 folgende Daten melden:[^126]
+Für die am 30. November 2013 lebenden Equiden, die noch nicht in der Datenbank registriert sind, muss die Eigentümerin oder der Eigentümer der Betreiberin bis zum 30. November 2013 folgende Daten melden:[^127]
 
 - a. die Agate-Nummer der Eigentümerin oder des Eigentümers;
 - b. die TVD-Nummer der Tierhaltung;
@@ -510,17 +512,17 @@ Für die am 30. November 2013 lebenden Equiden, die noch nicht in der Datenbank 
 - e. wenn vorhanden, die UELN des Tiers;
 - f. wenn vorhanden, die Mikrochipnummer;
 - g. die Rasse und Farbe sowie das Geschlecht des Tiers;
-- h.[^127] den Verwendungszweck (Nutztier, Heimtier) nach Artikel 15 TAMV[^128];
+- h.[^128] den Verwendungszweck (Nutztier, Heimtier) nach Artikel 15 TAMV[^129];
 - i. die Art (Pferd, Esel, Maultier, Maulesel);
 - j. ob für den Equiden bereits ein Equidenpass ausgestellt wurde.
 
 <sup>3</sup> Muss ein Ereignis nach Anhang 1 Ziffer 3 gemeldet werden, so ist dieser Equide vorgängig zu registrieren.
 
-###### Art. 29a[^129] Übergangsbestimmung zur Änderung vom 23. Oktober 2013
+###### Art. 29a[^130] Übergangsbestimmung zur Änderung vom 23. Oktober 2013
 
 Für die Ermittlung der Tierdaten von Ganzjahresbetrieben für das Jahr 2014 ist die Bemessungsperiode vom 1. Mai 2013 bis zum 30. April 2014 massgebend. Stichtag ist der 2. Mai 2014.
 
-###### Art. 29b[^130] Übergangsbestimmung zur Änderung vom 25. April 2018
+###### Art. 29b[^131] Übergangsbestimmung zur Änderung vom 25. April 2018
 
 <sup>1</sup>
 
@@ -531,9 +533,9 @@ Für die am 1. Januar 2020 lebenden Tiere der Schaf- oder Ziegengattung, die noc
 - c. die Rasse und das Geschlecht des Tiers;
 - d. das Datum der Meldung.
 
-<sup>1bis</sup> Die Tiere müssen bis zum 31. Dezember 2022 mit einer zweiten Ohrmarke nachgekennzeichnet werden.[^131]
+<sup>1bis</sup> Die Tiere müssen bis zum 31. Dezember 2022 mit einer zweiten Ohrmarke nachgekennzeichnet werden.[^132]
 
-<sup>2</sup> Muss ein Ereignis nach Anhang 1 Ziffer 4 gemeldet werden, so sind die Tiere vorgängig zu registrieren. Tiere der Schafgattung müssen zudem vorgängig mit einer zweiten Ohrmarke nachgekennzeichnet werden.[^132]
+<sup>2</sup> Muss ein Ereignis nach Anhang 1 Ziffer 4 gemeldet werden, so sind die Tiere vorgängig zu registrieren. Tiere der Schafgattung müssen zudem vorgängig mit einer zweiten Ohrmarke nachgekennzeichnet werden.[^133]
 
 ###### Art. 30 Inkrafttreten
 
@@ -587,7 +589,7 @@ Zu den Tieren der Rindergattung, Büffeln und Bisons sind folgende Daten zu meld
   - 3. die Identifikationsnummer des Tiers,
   - 4. das Schlachtdatum,
   - 5. das Datum der Meldung,
-  - 6. das Ergebnis der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV[^133], sofern erhoben,
+  - 6. das Ergebnis der neutralen Qualitätseinstufung nach Artikel 3 Absatz 1 SV[^134], sofern erhoben,
   - 7. die TVD-Nummer der Gesuchstellerin, sofern die Schlachtung bei einem Gesuch um Kontingentsanteile nach Artikel 24*b* SV geltend gemacht werden soll;
 - f.
   bei der Verendung eines Tiers:
@@ -674,7 +676,7 @@ Zu Equiden sind folgende Daten zu melden:
   - 7. eine allfällige Kastration gemäss Equidenpass,
   - 8. das Einfuhrdatum,
   - 9.
-    den Verwendungszweck nach Artikel 15 TAMV[^134]:
+    den Verwendungszweck nach Artikel 15 TAMV[^135]:
     - – Nutztier
     - – Heimtier, gemäss Equidenpass,
   - 10. die Art (Pferd, Esel, Maultier, Maulesel),
@@ -801,11 +803,12 @@ Zu den Tieren der Schaf- und Ziegengattung sind folgende Daten zu melden:
 Zu Hausgeflügel sind folgende Daten zu melden:
 
 - a. die TVD-Nummer der Tierhaltung;
-- b. die TVD-Nummer der Herkunftstierhaltung, sofern vorhanden;
-- c. die Nutzungsrichtung (Zuchttiere Legelinien, Zuchttiere Mastlinien, Legehennen, Mastpoulets, Masttruten);
-- d. die Anzahl der eingestallten Tiere;
-- e. das Datum der Einstallung;
+- b. die Nutzungsrichtung (Zuchttiere Legelinien, Zuchttiere Mastlinien, Legehennen, Mastpoulets, Masttruten);
+- c. die Anzahl der eingestallten Tiere;
+- d. das Datum der Einstallung;
+- e. das Alter in Lebenswochen bei der Einstallung;
 - f. das Datum der Meldung.
+- [tab]
 
 Anhang 2
 
@@ -815,13 +818,13 @@ Anhang 2
 
 I
 
-Die Verordnung vom 23. November 2005[^135] über die Tierverkehr-Datenbank (TVD-Verordnung) wird aufgehoben.
+Die Verordnung vom 23. November 2005[^136] über die Tierverkehr-Datenbank (TVD-Verordnung) wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^136]
+...[^137]
 
 [^1]: SR 916.40
 [^2]: SR 910.1
@@ -866,96 +869,97 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^41]: Eingefügt durch Anhang Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
 [^42]: Eingefügt durch Anhang Ziff. 2 der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4255).
 [^43]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Juni 2018 (AS 2018 2085).
-[^44]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^44]: Eingefügt durch Anhang Ziff. 1 der V vom 31. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 219).
 [^45]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^46]: SR 910.13
-[^47]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^48]: SR 910.91
-[^49]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^50]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^51]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3999).
-[^52]: SR 916.401
-[^53]: Fassung gemäss Art. 20 Ziff. 2 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
-[^54]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^55]: Eingefügt gemäss Anhang Ziff. 2 der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^56]: SR 812.212.27
-[^57]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
-[^58]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^59]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^60]: SR 910.91
-[^61]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4573).
-[^62]: Eingefügt durch Ziff. I der V vom 15. Mai 2013 (AS 2013 1753). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4573).
-[^63]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^64]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^65]: SR 916.401
-[^66]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^67]: SR 916.407
-[^68]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^69]: SR 916.401
-[^70]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^71]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^72]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
-[^73]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^46]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^47]: SR 910.13
+[^48]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^49]: SR 910.91
+[^50]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^51]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^52]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2013, mit Wirkung seit 1. Jan. 2014 (AS 2013 3999).
+[^53]: SR 916.401
+[^54]: Fassung gemäss Art. 20 Ziff. 2 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
+[^55]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^56]: Eingefügt gemäss Anhang Ziff. 2 der V vom 20. Juni 2014 (AS 2014 2243). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^57]: SR 812.212.27
+[^58]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
+[^59]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^60]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^61]: SR 910.91
+[^62]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4573).
+[^63]: Eingefügt durch Ziff. I der V vom 15. Mai 2013 (AS 2013 1753). Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4573).
+[^64]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^65]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^66]: SR 916.401
+[^67]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^68]: SR 916.407
+[^69]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^70]: SR 916.401
+[^71]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^72]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^73]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
 [^74]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^75]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015 (AS 2015 4573). Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 2085).
-[^76]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^77]: Aufgehoben durch Anhang Ziff. 2 der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
-[^78]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^79]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^80]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^81]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6145).
-[^82]: SR 916.341
-[^83]: Eingefügt durch Ziff. II 1 der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
-[^84]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6145). Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4275).
-[^85]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^86]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^87]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4573).
-[^88]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
-[^89]: Eingefügt durch Art. 20 Ziff. 2 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
-[^90]: SR 812.214.4
-[^91]: Eingefügt durch Anhang Ziff. 2 der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
-[^92]: SR 910.91
-[^93]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^94]: SR 916.407
-[^95]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^96]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^97]: Eingefügt durch Ziff. I der V vom 15. Mai 2013 (AS 2013 1753). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
-[^98]: SR 910.13
-[^99]: SR 812.212.27
-[^100]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^75]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^76]: Eingefügt durch Ziff. I der V vom 28. Okt. 2015 (AS 2015 4573). Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 1. Jan. 2020 (AS 2018 2085).
+[^77]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^78]: Aufgehoben durch Anhang Ziff. 2 der V vom 20. Juni 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 2243).
+[^79]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^80]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^81]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^82]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 6145).
+[^83]: SR 916.341
+[^84]: Eingefügt durch Ziff. II 1 der V vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2521).
+[^85]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 6145). Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4275).
+[^86]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^87]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^88]: Aufgehoben durch Ziff. I der V vom 28. Okt. 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 4573).
+[^89]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 4573).
+[^90]: Eingefügt durch Art. 20 Ziff. 2 der V vom 31. Okt. 2018 über das Informationssystem Antibiotika in der Veterinärmedizin, in Kraft seit 1. Jan. 2019 (AS 2018 4353).
+[^91]: SR 812.214.4
+[^92]: Eingefügt durch Anhang Ziff. 2 der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4543).
+[^93]: SR 910.91
+[^94]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^95]: SR 916.407
+[^96]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^97]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^98]: Eingefügt durch Ziff. I der V vom 15. Mai 2013 (AS 2013 1753). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
+[^99]: SR 910.13
+[^100]: SR 812.212.27
 [^101]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
 [^102]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^103]: SR 916.341
-[^104]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3999). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^105]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3999).
-[^106]: SR 916.01
-[^107]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3999).
-[^108]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^109]: SR 916.401
-[^110]: Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
-[^111]: Fassung gemäss Anhang Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^112]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^113]: SR 812.212.27
-[^114]: SR 817.190
-[^115]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^116]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
-[^117]: SR 916.401
-[^118]: Fassung gemäss Anhang Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
-[^119]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4275).
-[^120]: Fassung gemäss Ziff. I 13 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
-[^121]: SR 817.032
-[^122]: Fassung gemäss Anhang 4 Ziff. 9 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^123]: Eingefügt durch Anhang 3 Ziff. 6 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 9 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^124]: Aufgehoben durch Anhang 4 Ziff. 9 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^125]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1753). Berichtigung vom 11. Juni 2014 (AS 2014 1389).
+[^103]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^104]: SR 916.341
+[^105]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3999). Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^106]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3999).
+[^107]: SR 916.01
+[^108]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3999).
+[^109]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^110]: SR 916.401
+[^111]: Fassung gemäss Anhang Ziff. 1 der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6859).
+[^112]: Fassung gemäss Anhang Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^113]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^114]: SR 812.212.27
+[^115]: SR 817.190
+[^116]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^117]: Fassung gemäss Ziff. I der V vom 16. Sept. 2016, in Kraft seit 1. Nov. 2016 (AS 2016 3401).
+[^118]: SR 916.401
+[^119]: Fassung gemäss Anhang Ziff. 2 der V vom 20. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2243).
+[^120]: Fassung gemäss Ziff. I der V vom 31. Okt. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4275).
+[^121]: Fassung gemäss Ziff. I 13 der V vom 4. Sept. 2013 (Reorganisation im Bereich Lebensmittelsicherheit und Veterinärwesen), in Kraft seit 1. Jan. 2014 (AS 2013 3041).
+[^122]: SR 817.032
+[^123]: Fassung gemäss Anhang 4 Ziff. 9 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^124]: Eingefügt durch Anhang 3 Ziff. 6 der V vom 23. Okt. 2013 über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (AS 2013 3867). Aufgehoben durch Anhang 4 Ziff. 9 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^125]: Aufgehoben durch Anhang 4 Ziff. 9 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
 [^126]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1753). Berichtigung vom 11. Juni 2014 (AS 2014 1389).
-[^127]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
-[^128]: SR 812.212.27
-[^129]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3999).
-[^130]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
-[^131]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3673).
-[^132]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3673).
-[^133]: SR 916.341
-[^134]: SR 812.212.27
-[^135]: [AS 2005 5573, 2007 4477 Ziff. IV 75 4659 6167 Anhang Ziff. 3, 2008 2275 Ziff. II 2 3579 5879, 2009 4255 Anhang Ziff. I, 2010 2531]
-[^136]: Die Änderungen können unter AS 2011 5453 konsultiert werden.
+[^127]: Fassung gemäss Ziff. I der V vom 15. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1753). Berichtigung vom 11. Juni 2014 (AS 2014 1389).
+[^128]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6145).
+[^129]: SR 812.212.27
+[^130]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3999).
+[^131]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 1. Jan. 2020 (AS 2018 2085).
+[^132]: Eingefügt durch Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3673).
+[^133]: Fassung gemäss Ziff. I der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 3673).
+[^134]: SR 916.341
+[^135]: SR 812.212.27
+[^136]: [AS 2005 5573, 2007 4477 Ziff. IV 75 4659 6167 Anhang Ziff. 3, 2008 2275 Ziff. II 2 3579 5879, 2009 4255 Anhang Ziff. I, 2010 2531]
+[^137]: Die Änderungen können unter AS 2011 5453 konsultiert werden.
