@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210401-fr-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (Etat le 1<sup>er</sup> avril 2021)
+du 4 avril 2007 (Etat le 1<sup>er</sup> mai 2021)
 
 Le Département fédéral des finances (DFF),
 
@@ -379,10 +379,10 @@ Annexe 1
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | 2.–– |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.50 |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.50 |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.– |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.– |
 | 1008. 60 39 | Triticale | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 4.50 |
-| 1008. 90 27 | Autres céréales | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 3.50 |
+| 1008. 90 27 | Autres céréales | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 1008. 90 27 |
 | 1102. 20 10 | Farine de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 51 | Farine de riz | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 61 | Farines d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
@@ -411,7 +411,7 @@ Annexe 1
 | 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.85 |
 | 1104. 29 22 | Autres grains travaillés de millet | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 9.–– |
-| 1104. 29 32 | Autres grains travaillés d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
+| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 7.80 |
 | 1104. 29 99 | Autres grains travaillés d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 30 89 | Germes de froment (blé) | pour dégraissage partiel pour l’alimentation humaine | 28.80 |
 | 1104. 30 89 | Germes de froment (blé) | pour l’alimentation humaine, mais pas pour dégraissage partiel | 26.13 |
@@ -438,6 +438,7 @@ Annexe 1
 | 1501. 10 9110 9920 9120 9990 9190 99 | Graisses de porc (y compris le saindoux) et graisses de volailles | pour usages techniques | 1.— |
 | 1501. 10 99 | Saindoux | auxiliaire pour la production de jambon | 13.15 |
 | 1502. 10 9110 9990 9190 99 | Graisses des animaux des espèces bovine, ovine ou caprine | pour la fabrication de graisses alimentaires | 8.15 |
+| 1502. 10 9110 9990 9190 99 | Graisses des animaux des espèces bovine, ovine ou caprine | pour usages techniques | 1.— |
 | 1503. 00 9100 99 | Stéarine solaire, huile de saindoux, oléo‑stéarine, oléo-margarine et huile de suif, non émulsionnées, ni mélangées ni autrement préparées | pour usages techniques | 1.— |
 | 1504. 10 9810 9920 9120 9930 9130 99 | Graisses et huiles et leurs fractions, de poissons ou de mammifères marins, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
 | 1506. 00 9100 99 | Autres graisses et huiles animales et leurs fractions, même raffinées, mais non chimiquement modifiées | pour usages techniques | 1.— |
