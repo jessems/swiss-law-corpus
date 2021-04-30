@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Bundesgesetz vom 20. Juni 2014 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20170501/de/xml/fedlex-data-admin-ch-eli-cc-2017-62-20170501-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über Lebensmittel und Gebrauchsgegenstände
 
 (Lebensmittelgesetz, LMG)
 
-vom 20. Juni 2014 (Stand am 1. Mai 2017)
+vom 20. Juni 2014 (Stand am 1. Mai 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 97 Absatz 1, 105 und 118 Absatz 2 Buchstabe a <br>der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 25. Mai 2011[^2],
+gestützt auf die Artikel 97 Absatz 1, 105 und 118 Absatz 2 Buchstabe a <br>der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 25. Mai 2011[^2],
 
 beschliesst:
 
@@ -709,7 +709,7 @@ Die Kantone setzen als Vollzugsorgane ein:
 
 <sup>2</sup> Sie bringen ihre Ausführungsbestimmungen den Bundesbehörden zur Kenntnis.
 
-###### Art. 51 Koordination, Leitung und Zusammenarbeit<br>mit den Bundesbehörden
+###### Art. 51 Koordination, Leitung und Zusammenarbeit <br>mit den Bundesbehörden
 
 <sup>1</sup> Jeder Kanton koordiniert auf seinem Gebiet den Vollzug der Gesetzgebung über Lebensmittel und Gebrauchsgegenstände von der Herstellung bis zur Abgabe an die Konsumentinnen und Konsumenten.
 
@@ -844,7 +844,7 @@ Der Bundesrat regelt:
 - c. den Datenaustausch mit Dritten, denen nach Artikel 55 öffentliche Aufgaben übertragen sind;
 - d. den Datenaustausch mit Dritten, die mit Aufgaben nach den Artikeln 14–16, 18, 64 und 180 des Landwirtschaftsgesetzes vom 29. April 1998[^15] betraut sind.
 
-###### Art. 61 Datenaustausch mit dem Ausland und<br>mit internationalen Organisationen
+###### Art. 61 Datenaustausch mit dem Ausland und <br>mit internationalen Organisationen
 
 <sup>1</sup> Der Bundesrat regelt Zuständigkeiten und Verfahren für den Austausch von Personendaten mit ausländischen Behörden und Institutionen sowie mit internationalen Organisationen.
 
@@ -1005,7 +1005,9 @@ Die Aufhebung und Änderung anderer Erlasse werden im Anhang geregelt.
 
 ###### Art. 73 Übergangsbestimmung
 
-Für Tabak und andere Raucherwaren sowie für Tabakerzeugnisse gelten bis zum Erlass eines entsprechenden besonderen Bundesgesetzes, jedoch längstens vier Jahre nach Inkrafttreten dieses Gesetzes, die Artikel 2–4, 6, 10, 12, 13, 15, 18, 20–25, <br>27–34, 36–43, 44, 45 und 47–57 des Lebensmittelgesetzes vom 9. Oktober 1992[^18] in der Fassung vor dem Inkrafttreten dieses Gesetzes.
+<sup>1</sup> Für Tabak und andere Raucherwaren sowie für Tabakerzeugnisse gelten bis zum Erlass eines entsprechenden besonderen Bundesgesetzes, jedoch längstens vier Jahre nach Inkrafttreten dieses Gesetzes, die Artikel 2–4, 6, 10, 12, 13, 15, 18, 20–25, <br>27–34, 36–43, 44, 45 und 47–57 des Lebensmittelgesetzes vom 9. Oktober 1992[^18] in der Fassung vor dem Inkrafttreten dieses Gesetzes.
+
+<sup>2</sup> Die Geltungsdauer nach Absatz 1 wird bis zum 30. April 2025 verlängert.[^19]
 
 ###### Art. 74 Referendum und Inkrafttreten
 
@@ -1013,7 +1015,7 @@ Für Tabak und andere Raucherwaren sowie für Tabakerzeugnisse gelten bis zum Er
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Mai 2017[^19]
+Inkrafttreten: 1. Mai 2017[^20]
 
 Anhang
 
@@ -1023,13 +1025,13 @@ Anhang
 
 I
 
-Das Lebensmittelgesetz vom 9. Oktober 1992[^20] wird unter Vorbehalt von Artikel 73 aufgehoben.
+Das Lebensmittelgesetz vom 9. Oktober 1992[^21] wird unter Vorbehalt von Artikel 73 aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^21]
+...[^22]
 
 [^1]: SR 101
 [^2]: BBl 2011 5571
@@ -1043,12 +1045,13 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^10]: SR 818.101
 [^11]: SR 910.1
 [^12]: SR 916.40
-[^13]: SR 172.056.1
+[^13]: [AS 1996 508; 1997 2465 Anhang Ziff. 3; 2006 2197 Anhang Ziff. 11; 2007 5635 Art. 25 Ziff. 1; 2011 5659 Anhang Ziff. 1, 6515 Art. 26 Ziff. 1; 2012 3655 Ziff. I 2; 2015 773; 2017 7563 Anhang Ziff. II 1; 2019 4101 Art. 1. AS 2020 641 Anhang 7 Ziff. I]. Siehe heute: das BG vom 21. Juni 2019 (SR 172.056.1).
 [^14]: SR 946.51
 [^15]: SR 910.1
 [^16]: SR 910.1
 [^17]: SR 313.0
-[^18]: [AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94 2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3]
-[^19]: BRB vom 16. Dez. 2016
-[^20]: [AS 1995 1469, 1996 1725 Anhang Ziff. 3, 1998 3033 Anhang Ziff. 5, 2001 2790 Anhang Ziff. 5, 2002 775, 2003 4803 Anhang Ziff. 6, 2005 971, 2006 2197 Anhang Ziff. 94 2363 Ziff. II, 2008 785, 2011 5227 Ziff. I 2.8, 2013 3095 Anhang 1 Ziff. 3]
-[^21]: Die Änderungen können unter AS 2017 249 konsultiert werden.
+[^18]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3]
+[^19]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Verlängerung der Übergangsregelung für Tabakprodukte), in Kraft seit 1. Mai 2021 (AS 2021 240; BBl 2020 8765, 9317).
+[^20]: BRB vom 16. Dez. 2016
+[^21]: [AS 1995 1469; 1996 1725 Anhang Ziff. 3; 1998 3033 Anhang Ziff. 5; 2001 2790 Anhang Ziff. 5; 2002 775; 2003 4803 Anhang Ziff. 6; 2005 971; 2006 2197 Anhang Ziff. 94, 2363 Ziff. II; 2008 785; 2011 5227 Ziff. I 2.8; 2013 3095 Anhang 1 Ziff. 3]
+[^22]: Die Änderungen können unter AS 2017 249 konsultiert werden.
