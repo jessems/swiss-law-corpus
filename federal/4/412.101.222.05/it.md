@@ -4,8 +4,8 @@ sr: "412.101.222.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/103"
 title: "Ordinanza della SEFRI del 4 febbraio 2014 sulla formazione professionale di base Autista di veicoli leggeri con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2014-103-20180101-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2014-103-20210501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Autista di veicoli leggeri <br>con certificato federale di formazione pratica (CFP)
 
-del 4 febbraio 2014 (Stato 1° gennaio 2018)
+del 4 febbraio 2014 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
 
 | 73305 | Autista di veicoli leggeri CFP Strassentransportpraktikerin EBA/ Strassentransportpraktiker EBA Conductrice de véhicules légers AFP/ Conducteur de véhicules légers AFP |
 |---|---|
@@ -151,14 +151,9 @@ I requisiti professionali minimi ai sensi dell’articolo 44 capoverso 1 lettere
 
 <sup>1</sup> L’azienda di tirocinio è responsabile delle lezioni di guida della persona in formazione.
 
-<sup>2</sup>
+<sup>2</sup> ...[^7]
 
-L’azienda affida tale compito a:
-
-- a. un suo dipendente titolare di un permesso di formazione ai sensi dell’ordinanza del 27 ottobre 1976[^7] sull’ammissione alla circolazione (OAC); o
-- b. un maestro conducente.
-
-<sup>3</sup> Le corse di scuola guida sono disciplinate dall’OAC.
+<sup>3</sup> Le lezioni di guida si svolgono conformemente all’articolo 15 della legge federale del 19 dicembre 1958[^8] sulla circolazione stradale.[^9]
 
 <sup>4</sup> I costi per le lezioni di guida e per il primo esame pratico per conducente di ogni categoria sono a carico dell’azienda di tirocinio.
 
@@ -223,7 +218,7 @@ Nella procedura di qualificazione con esame finale vengono esaminati i campi di 
 
 - a. «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata da sei a otto ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
 - b. «conoscenze professionali», della durata da due a tre ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di mezz’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -323,5 +318,7 @@ Essa svolge in particolare i seguenti compiti:
 [^4]: Nuovo testo giusta il n. I 152 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^5]: Nuovo testo giusta il n. II 152 dell’O della SEFRI del 24 nov. 2017 concernente la modifica delle ordinanze sulla formazione professionale in merito al divieto di svolgere lavori pericolosi, in vigore dal 1° gen. 2018 (RU 2017 7331).
 [^6]: RS 412.101.241
-[^7]: RS 741.51
-[^8]: RS 412.101.241
+[^7]: Abrogato dal n. I dell’O della SEFRI del 26 mar. 2021, con effetto dal 1° mag. 2021 (RU 2021 180).
+[^8]: RS 741.01
+[^9]: Nuovo testo giusta il n. I dell’O della SEFRI del 26 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 180).
+[^10]: RS 412.101.241
