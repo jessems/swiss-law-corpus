@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/202066/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206385/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les marchés publics (OCMP)
-du 16.10.2002 (état au 01.01.2015)
+du 16.10.2002 (état au 01.05.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 15, alinéa 1 de la loi du 11 juin 2002 sur les marchés publics
@@ -311,8 +311,8 @@ de consortiums.
 
 2
 
-Ils mentionnent en outre que le beco Economie bernoise et du travail fournit
-des renseignements sur les dispositions de la protection des travailleurs applicables sur le lieu d'exécution des travaux. *
+Ils mentionnent en outre que l'Office de l'économie fournit des renseignements sur les dispositions de la protection des travailleurs applicables sur le
+lieu d'exécution des travaux. *
 Art. 12
 Spécifications techniques
 1
@@ -833,6 +833,7 @@ Décision
 05.11.2014
 05.11.2014
 05.11.2014
+10.03.2021
 
 Entrée en vigueur
 01.01.2003
@@ -864,6 +865,7 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
+01.05.2021
 
 Elément
 
@@ -900,6 +902,7 @@ Art. 40
 Art. 41
 Art. 42
 Art. 43
+Art. 11 al. 2
 
 première version
 modifié
@@ -930,6 +933,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 
 02-72
 04-39
@@ -960,6 +964,7 @@ abrogé
 14-109
 14-109
 14-109
+21-026
 
 731.21
 
@@ -976,6 +981,7 @@ Art. 7 al. 4
 Art. 8
 Art. 9 al. 1
 Art. 9 al. 2
+Art. 11 al. 2
 Art. 11 al. 2
 Art. 15 al. 2
 Art. 16 al. 4
@@ -1007,6 +1013,7 @@ Art. 43
 26.10.2011
 02.07.2014
 02.07.2014
+10.03.2021
 26.10.2011
 02.07.2014
 12.05.2004
@@ -1038,6 +1045,7 @@ Entrée en vigueur
 01.01.2012
 01.10.2014
 01.10.2014
+01.05.2021
 01.01.2012
 01.10.2014
 01.08.2004
@@ -1066,6 +1074,7 @@ Modification
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -1102,6 +1111,7 @@ abrogé
 11-125
 14-68
 14-68
+21-026
 11-125
 14-68
 04-39
