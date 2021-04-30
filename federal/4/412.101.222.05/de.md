@@ -4,8 +4,8 @@ sr: "412.101.222.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/103"
 title: "Verordnung des SBFI vom 4. Februar 2014 über die berufliche Grundbildung Strassentransportpraktikerin/Strassentransportpraktiker mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2014-103-20180101-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/103/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2014-103-20210501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Strassentransportpraktikerin/Strassentransportpraktiker <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 4. Februar 2014 (Stand am 1. Januar 2018)
+vom 4. Februar 2014 (Stand am 1. Mai 2021)
 
 | 73305 | Strassentransportpraktikerin EBA/ Strassentransportpraktiker EBA Conductrice de véhicules légers AFP/ Conducteur de véhicules légers AFP Autista di veicoli leggeri CFP |
 |---|---|
@@ -153,14 +153,9 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 
 <sup>1</sup> Der Lehrbetrieb ist für den Fahrunterricht der Lernenden verantwortlich.
 
-<sup>2</sup>
+<sup>2</sup> ...[^7]
 
-Er betraut mit dem Fahrunterricht:
-
-- a. eine Betriebsangehörige oder einen Betriebsangehörigen mit Ausbildungsbewilligung nach der Verkehrszulassungsverordnung vom 27. Oktober 1976 (VZV)[^7]; oder
-- b. eine Fahrlehrerin oder einen Fahrlehrer.
-
-<sup>3</sup> Lernfahrten richten sich nach der VZV.
+<sup>3</sup> Lernfahrten richten sich nach Artikel 15 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^8].[^9]
 
 <sup>4</sup> Die Kosten für den Fahrunterricht sowie die erste Führerprüfung jeder Kategorie übernimmt der Lehrbetrieb.
 
@@ -225,7 +220,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 6–8 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 2–3 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens ½ Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -325,5 +320,7 @@ Sie hat insbesondere folgende Aufgaben:
 [^4]: Fassung gemäss Ziff. I 152 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^5]: Fassung gemäss Ziff. II 152 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: SR 741.51
-[^8]: SR 412.101.241
+[^7]: Aufgehoben durch Ziff. I der V des SBFI vom 26. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 180).
+[^8]: SR 741.01
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 26. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 180).
+[^10]: SR 412.101.241
