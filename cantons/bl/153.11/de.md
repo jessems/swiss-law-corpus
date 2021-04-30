@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200836/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. April 2021)
+Vom 4. Januar 2000 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 19971) über die
@@ -95,16 +95,17 @@ einzelne feste Arbeitseinsätze angeordnet werden.
 § 6*
 Telearbeit
 1
-Telearbeit ermöglicht den Mitarbeiterinnen und Mitarbeitern, unter Berücksichtigung der betrieblichen Anforderungen, einen Teil ihrer Arbeitszeit an einem Telearbeitsplatz zu erbringen.
+Telearbeit ermöglicht den Mitarbeiterinnen und Mitarbeitern, einen Teil ihrer
+Arbeitszeit an einem Telearbeitsplatz zu erbringen. *
+1bis
+Telearbeit darf die Aufgabenerfüllung nicht beeinträchtigen. Eine Beeinträchtigung der Aufgabenerfüllung kann betrieblich begründet sein oder in der
+Person der Mitarbeiterin oder des Mitarbeiters liegen. *
 2
 Telearbeit umfasst sämtliche Tätigkeiten, die regelmässig räumlich entfernt
 vom ordentlichen dienstlichen Arbeitsplatz in der kantonalen Verwaltung ausgeführt werden. Die Telearbeit wird dabei in der Regel durch Informations- und
 Kommunikationstechnik unterstützt.
 3
 Nicht als Telearbeit gelten der gelegentliche Fernzugriff auf die Informatiksysteme und das Datennetz der Kantonsverwaltung sowie Tätigkeiten, die sporadisch räumlich entfernt vom ordentlichen dienstlichen Arbeitsplatz in der kantonalen Verwaltung ausgeführt werden.
-4
-Es besteht kein Rechtsanspruch auf Telearbeit noch kann diese angeordnet
-werden.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -112,14 +113,21 @@ GS 33.1033
 153.11
 
 3
-5
+4
 
-Die Anstellungsbehörde entscheidet über den Antrag auf Telearbeit.
+Die Mitarbeiterinnen und Mitarbeiter können Arbeitszeit im Umfang von bis zu
+20 % ihres Beschäftigungsgrads an einem Telearbeitsplatz erbringen, sofern
+die Voraussetzungen von Abs. 1bis erfüllt sind. Die Genehmigung von Telearbeit im Umfang von mehr als 20 % des Beschäftigungsgrads liegt im Ermessen
+der zuständigen Stelle. *
+5
+Sofern die Anstellungsbehörde keine abweichende Regelung trifft, entscheidet die vorgesetzte Person über den Antrag auf Telearbeit und über die damit
+verbundenen Bedingungen. *
+5bis
+Telearbeit kann nicht angeordnet werden. *
+6
 Die Telearbeitenden haben dafür Gewähr zu bieten, dass auch am Telearbeitsplatz das Dienstgeheimnis sowie die datenschutzrechtlichen Bestimmungen jederzeit eingehalten werden.
 7
 Das Nähere regelt das Personalamt in einer Richtlinie.
-6
-
 § 6a *
 
 …
@@ -151,14 +159,6 @@ Ein verbleibender, negativer Saldo wird bei Auflösung des Arbeitsverhältnisses
 Berichterstattung
 1
 Das Personalamt erstattet dem Regierungsrat jährlich Bericht über die Zeitguthaben.
-2
-Die Anstellungsbehörden stellen dem Personalamt die kommentierten Angaben aus ihrem Bereich für den Bericht zur Verfügung. *
-§ 7b *
-Ampelsteuerung
-1
-Während des Jahres erfolgt die Bewirtschaftung des Zeitkontos mit dem System der Ampelsteuerung.
-2
-Das Nähere regelt das Personalamt in einer Richtlinie.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -168,6 +168,15 @@ GS 33.1033
 
 153.11
 
+2
+
+Die Anstellungsbehörden stellen dem Personalamt die kommentierten Angaben aus ihrem Bereich für den Bericht zur Verfügung. *
+§ 7b *
+Ampelsteuerung
+1
+Während des Jahres erfolgt die Bewirtschaftung des Zeitkontos mit dem System der Ampelsteuerung.
+2
+Das Nähere regelt das Personalamt in einer Richtlinie.
 § 7c *
 Kompensation Zeitsaldo
 1
@@ -201,15 +210,6 @@ Diese Tage bewirken keine Reduktion der Sollarbeitszeit. Die an diesen Tagen nic
 3
 Die Anstellungsbehörde kann die Kompensationstage für obligatorisch erklären. *
 
-2 Tages-, Wochenarbeitszeiten und Feiertage
-§ 10
-Tägliche Höchstarbeitszeit
-1
-Die tägliche Höchstarbeitszeit, inklusive angeordneter Überzeit, beträgt
-12 Stunden.
-2
-Sie darf nur in Ausnahmefällen bzw. Notfällen überschritten werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -218,8 +218,15 @@ GS 33.1033
 
 153.11
 
+2 Tages-, Wochenarbeitszeiten und Feiertage
+§ 10
+Tägliche Höchstarbeitszeit
+1
+Die tägliche Höchstarbeitszeit, inklusive angeordneter Überzeit, beträgt
+12 Stunden.
+2
+Sie darf nur in Ausnahmefällen bzw. Notfällen überschritten werden.
 3
-
 Für Auszubildende und Mitarbeiterinnen und Mitarbeiter, die das 20. Lebensjahr nicht vollendet haben, beträgt die tägliche Höchstarbeitszeit 9 Stunden.
 4
 Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende
@@ -264,13 +271,6 @@ Sie darf nur in Ausnahmefällen bzw. Notfällen überschritten werden.
 3
 Für Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende
 Ärzte besteht keine wöchentliche Höchstarbeitszeit. *
-§ 15 *
-Urlaub, Unfall, Krankheit, Öffentliche Dienstleistung
-1
-Die in die Zeit von bezahltem oder unbezahltem Urlaub, von öffentlicher
-Dienstleistung (wie Militär-, Zivil-, Zivilschutz- oder Feuerwehrdienst), von Unfall oder Krankheit fallenden Feiertage oder weiteren, bezahlten, arbeitsfreien
-Tage oder Halbtage können nicht nachbezogen werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -278,6 +278,13 @@ GS 33.1033
 6
 
 153.11
+
+§ 15 *
+Urlaub, Unfall, Krankheit, Öffentliche Dienstleistung
+1
+Die in die Zeit von bezahltem oder unbezahltem Urlaub, von öffentlicher
+Dienstleistung (wie Militär-, Zivil-, Zivilschutz- oder Feuerwehrdienst), von Unfall oder Krankheit fallenden Feiertage oder weiteren, bezahlten, arbeitsfreien
+Tage oder Halbtage können nicht nachbezogen werden.
 
 3 Absenzen
 § 16
@@ -313,7 +320,16 @@ Für Vollzeitarbeitende gilt in jedem Fall die Sollarbeitszeit des jeweiligen Ta
 Teilzeitarbeitenden im Gleitzeitmodell wird bei Absenzen infolge Krankheit,
 Unfalls, Ferien, öffentlicher Dienstleistung oder bezahlten Kurzurlaubs die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit
 der Arbeitszeit angerechnet.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+7
 4
+
 Teilzeitarbeitenden im Fixzeitenmodell wird bei Absenzen infolge:
 a.
 öffentlicher Dienstleistungen oder nicht planbarer bezahlter Kurzurlaube
@@ -324,14 +340,6 @@ dem 15. Tag der Arbeitsunfähigkeit die ihrem vertraglichen Beschäftigungsgrad 
 c.
 Ferien oder planbarer bezahlter Kurzurlaube die ihrem vertraglichen Beschäftigungsgrad entsprechende tägliche Sollarbeitszeit der Arbeitszeit
 angerechnet.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-7
-
 § 17
 Arztbesuche, Therapien
 1
@@ -365,8 +373,17 @@ Gewalt.
 3
 Bei einer verspäteten Rückkehr von einer betrieblich bedingten Abwesenheit
 trägt der Arbeitgeber das Risiko.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+8
 4
+
 Über Ausnahmen entscheidet die Anstellungsbehörde.
+
 § 21
 Unbezahlte Kurzabsenzen
 1
@@ -374,14 +391,6 @@ Für unaufschiebbare private Verpflichtungen ist unbezahlter Kurzurlaub zu
 gewähren. *
 2
 Die benötigte Arbeitszeit ist zu kompensieren.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-8
-
-153.11
 
 4 Zeiterfassung
 § 22
@@ -416,21 +425,22 @@ Im Zeiterfassungsbogen erfolgt die Eintragung in Zehntelstunden. Bei der
 elektronischen Erfassung werden Minuten erfasst.
 3
 Beginnt oder endet die Arbeitszeit nicht am Arbeitsplatz, sind die Eintragungen spätestens am folgenden Arbeitstag nachzuholen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+9
+
+153.11
+
 § 24
 Falsche Eintragungen
 1
 Vorsätzlich falsche Eintragungen des Beginnes oder des Endes der Arbeitszeit oder die wahrheitswidrige Begründung von Absenzen können im Wiederholungsfall Grund zur fristlosen Auflösung des Arbeitsverhältnisses gemäss
 § 20 des Personalgesetzes sein.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-9
 5 Überzeit
-
 § 25 *
 Definition
 1
@@ -467,7 +477,16 @@ kompensiert werden. In derselben Woche darf Gleitzeit nur stundenweise kompensie
 Barvergütung
 1
 Die Barvergütung ist die Ausnahme und nur in den Lohnbändern 8–28 möglich. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+10
 2
+
 Die Ausrichtung einer Barvergütung ist von der oder dem Vorgesetzten
 schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 3
@@ -475,14 +494,6 @@ schriftlich zu beantragen. Die Anstellungsbehörde entscheidet.
 § 30 *
 
 …
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-10
-
-153.11
 
 6 Nacht-, Samstags-, Sonntags- und Feiertagsarbeit *
 § 31 *
@@ -517,13 +528,6 @@ Einsatz nicht übertreffen.
 6
 Für dauerhaft und regelmässig bezogene Inkonvenienzzulagen besteht während der Ferien ein Anspruch ab dem 1. Tag. *
 
-7 Pikett- und Bereitschaftsdienst *
-§ 34
-Begriff Pikettdienst *
-1
-Als Pikettdienst gilt die angeordnete und auf die sofortige Abrufmöglichkeit
-beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeitszeit geleistet wird.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -532,8 +536,13 @@ GS 33.1033
 
 153.11
 
+7 Pikett- und Bereitschaftsdienst *
+§ 34
+Begriff Pikettdienst *
+1
+Als Pikettdienst gilt die angeordnete und auf die sofortige Abrufmöglichkeit
+beschränkte Einsatzbereitschaft, die ausserhalb des angestammten Arbeitsortes und ausserhalb der vereinbarten Sollarbeitszeit geleistet wird.
 2
-
 Die grundsätzlich dauernd bestehende Einsatzbereitschaft von Mitarbeiterinnen und Mitarbeitern für den Einsatz zur Bewältigung ausserordentlicher Ereignisse (wie Katastrophen, Behebung schwerwiegender technischer Pannen) gilt
 nicht als Pikettdienst im Sinne von Abs. 1. *
 3
@@ -568,6 +577,14 @@ Zuständigkeit
 1
 Die von der Anstellungsbehörde bezeichnete Stelle ordnet den Pikettdienst
 schriftlich an.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+12
+
+153.11
+
 § 36
 Höhe der Zulage
 1
@@ -577,14 +594,6 @@ Lohnbändern 28 bis und mit 11 pro Stunde CHF 2.–. *
 Sie ist für die Dauer des Pikettdienstes bis zu einem allfälligen Einsatz geschuldet.
 3
 ... *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-12
-
-153.11
-
 § 37
 Auszahlung
 1
@@ -616,6 +625,15 @@ In den Lohnklassen 1-7 bereits angeordnete Überzeit ist zu kompensieren
 und darf nicht vergütet werden. *
 2
 Bei Auflösung des Arbeitsverhältnisses kann der Regierungsrat, resp. die Geschäftsleitung der Gerichte, im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+13
+
 § 40
 Aufhebung bisherigen Rechts
 1
@@ -624,27 +642,16 @@ a.
 Verordnung vom 22. Januar 19801) über die Einteilung der Arbeitszeit;
 b.
 Verordnung vom 21. Dezember 19732) über die Zulagen für unregelmässige Arbeitszeit;
-1) GS 27.360
-2) GS 25.348
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-13
-
-153.11
-
 c.
-
 Verordnung vom 27. Januar 19703) über die arbeitsfreien Tage des
 Staatspersonals.
-
 § 41
 Inkrafttreten
 1
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2000 in Kraft.
 
+1) GS 27.360
+2) GS 25.348
 3) GS 24.223
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1630,6 +1637,56 @@ eingefügt
 
 GS 2021.034
 
+20.04.2021
+
+01.05.2021
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2021.040
+
+20.04.2021
+
+01.05.2021
+
+§ 6 Abs. 1bis
+
+eingefügt
+
+GS 2021.040
+
+20.04.2021
+
+01.05.2021
+
+§ 6 Abs. 4
+
+geändert
+
+GS 2021.040
+
+20.04.2021
+
+01.05.2021
+
+§ 6 Abs. 5
+
+geändert
+
+GS 2021.040
+
+20.04.2021
+
+01.05.2021
+
+§ 6 Abs. 5bis
+
+eingefügt
+
+GS 2021.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -1758,6 +1815,56 @@ GS 2021.034
 totalrevidiert
 
 GS 37.1039
+
+§ 6 Abs. 1
+
+20.04.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.040
+
+§ 6 Abs. 1bis
+
+20.04.2021
+
+01.05.2021
+
+eingefügt
+
+GS 2021.040
+
+§ 6 Abs. 4
+
+20.04.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.040
+
+§ 6 Abs. 5
+
+20.04.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.040
+
+§ 6 Abs. 5bis
+
+20.04.2021
+
+01.05.2021
+
+eingefügt
+
+GS 2021.040
 
 § 6a
 
@@ -1979,6 +2086,23 @@ eingefügt
 
 GS 36.94
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 15
 
 18.09.2012
@@ -2028,23 +2152,6 @@ GS 37.369
 eingefügt
 
 GS 2016.062
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-18
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 17 Abs. 2
 
@@ -2406,6 +2513,23 @@ aufgehoben
 
 GS 37.1039
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+19
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Titel 6
 
 18.09.2012
@@ -2455,23 +2579,6 @@ GS 2020.087
 geändert
 
 GS 37.1039
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-19
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 33 Abs. 6
 
