@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordinanza dell'UFCOM sugli impianti di telecomunicazione (OOIT)"
 short: "OOIT"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210101-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sugli impianti di telecomunicazione
 
 (OOIT)
 
-del 26 maggio 2016 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 26 maggio 2016 (Stato 1° maggio 2021)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -132,13 +132,13 @@ Allegato 2
 
 (art. 2 cpv. 1)
 
-# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT<sup>[^13]</sup>
+# Prescrizioni tecniche applicabili alle interfacce di cui all’articolo 3 capoverso 1 OIT[^13]
 
 | N. | Titolo del documento | Edizione |
 |---|---|---|
 | RIR0000 | Prescrizioni tecniche d’interfacce: documento di base | 10 |
-| RIR0101 | Comunicazione aeronautica | 9 |
-| RIR0102 | Navigazione aeronautica | 9 |
+| RIR0101 | Comunicazione aeronautica | 10 |
+| RIR0102 | Navigazione aeronautica | 10 |
 | RIR0103 | Sorveglianza aeronautica | 8 |
 | RIR0104 | Sistemi d’emergenza aeronautica | 4 |
 | RIR0105 | Telemetria/telecomando aeronautica | 3 |
@@ -154,7 +154,7 @@ Allegato 2
 | RIR0510 | Sistemi intelligenti di trasporto (ITS) | 7 |
 | RIR0601 | Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare | 9 |
 | RIR0603 | Comunicazione marittima | 9 |
-| RIR0604 | Radionavigazione marittima | 10 |
+| RIR0604 | Radionavigazione marittima | 11 |
 | RIR0702 | Sonde meteorologiche | 7 |
 | RIR0703 | Radar meteorologici | 8 |
 | RIR0705 | Wind-Profiler | 6 |
@@ -168,7 +168,7 @@ Allegato 2
 | RIR1005 | Applicazioni induttive | 13 |
 | RIR1006 | Applicazioni senza filo nel settore sanitario | 18 |
 | RIR1007 | Telecomandi di modelli ridotti | 9 |
-| RIR1008 | Applicazioni non specifiche a corta portata | 21 |
+| RIR1008 | Applicazioni non specifiche a corta portata | 22 |
 | RIR1009 | Microfoni senza filo | 25 |
 | RIR1010 | Sistemi di trasmissione dati a banda larga | 17 |
 | RIR1011 | Identificazione tramite radiofrequenza (RFID) | 12 |
