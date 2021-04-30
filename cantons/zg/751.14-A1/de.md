@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2021-02-13"
-source: "https://www.lexfind.ch/tolv/199209/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über Strassen und Wege (Anhang 1: Verzeichnis der
 Kantonsstrassen gemäss § 5 GSW)
 (GSW)
-Vom 30. Mai 1996 (Stand 13. Februar 2021)
+Vom 30. Mai 1996 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 5 Abs. 1 und § 9 Abs. 1 und 2 des Gesetzes über Strassen und
@@ -27,14 +27,16 @@ beschliesst:
 1
 Strassen (Strassennummer und Beschrieb des Strassenverlaufs)
 Nummer Beschrieb
-A4a
+A4a *
 
-Anschluss Baar (A4a) – Walterswil
+…
 
 4
 
-Grenze ZG/ZH (Sihlbrugg) – Walterswil – Ziegelbrücke – Kreuzplatz –
-Weststrasse – Nordstrasse – Abachstrasse (Gubelstrasse) und Chamerstrasse (Letzistrasse) – Alpenblick – Zythus – Holzhäusern – Lindenplatz – Grenze ZG/LU (bei Honau)
+Walterswil – Ziegelbrücke – Kreuzplatz – Weststrasse – Nordstrasse –
+Aabachstrasse (Gubelstrasse) und Chamerstrasse (Letzistrasse) –
+Alpenblick – Zythus – Holzhäusern – Lindenplatz – Grenze ZG/LU
+(bei Honau) *
 
 4b
 
@@ -48,9 +50,9 @@ Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse
 Bundesplatz – Postplatz – Oberwil –Walchwil – Grenze ZG/SZ (bei St.
 Adrian) und Erlenplatz – Vorstadt – Postplatz
 
-338
+338 *
 
-Sihlbrugg (Strasse 4) – Grenze ZG/ZH (Sihlbrücke)
+…
 
 1)
 
@@ -207,6 +209,12 @@ Erlass
 Ingress
 19.06.2018 13.02.2021
 § 2 Abs. 1, d)
+23.12.2019 01.05.2021
+§ 1 Abs. 1, Tabelle, "A4a"
+23.12.2019 01.05.2021
+§ 1 Abs. 1, Tabelle, "4" / "Beschrieb"
+23.12.2019 01.05.2021
+§ 1 Abs. 1, Tabelle, "338"
 
 4
 
@@ -225,6 +233,8 @@ eingefügt
 geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
 
 GS 2014/064
 GS 2014/064
@@ -233,6 +243,10 @@ GS 2014/064
 GS 2014/064
 GS 2021/009
 GS 2021/009
+GS 2021/021
+GS 2021/021
+
+aufgehoben GS 2021/021
 
 751.14-A1
 
@@ -240,6 +254,9 @@ GS 2021/009
 Element
 Erlass
 Ingress
+§ 1 Abs. 1, Tabelle, "A4a"
+§ 1 Abs. 1, Tabelle, "4" / "Beschrieb"
+§ 1 Abs. 1, Tabelle, "338"
 § 1 Abs. 1, Tabelle, "G" / "Beschrieb"
 § 1 Abs. 1, Tabelle, "H" / "Beschrieb"
 § 2 Abs. 1, a)
@@ -252,21 +269,32 @@ Ingress
 Beschluss
 30.05.1996
 19.06.2018
-14.07.2009
+23.12.2019
+23.12.2019
 
 Inkrafttreten
 05.02.2010
 13.02.2021
-13.11.2013
+01.05.2021
+01.05.2021
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
 geändert
 
 GS Fundstelle
 GS 25, 319
 GS 2021/009
+GS 2021/021
+GS 2021/021
+
+23.12.2019 01.05.2021
+14.07.2009 13.11.2013
+
+aufgehoben GS 2021/021
+geändert
 GS 2014/014
 
 14.07.2009 13.11.2013
