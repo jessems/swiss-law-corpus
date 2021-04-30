@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-21"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3738/show_as_json"
+version: "2021-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3741/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 21.04.2021)
+vom 13.10.2020 (Stand 01.05.2021)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -74,6 +74,14 @@ beschliesst:
 
 <sup>2</sup> Die Leitung der Einrichtung regelt die Einzelheiten unter Berücksichtigung des massgebenden Schutzkonzeptes. \*
 
+###### § 3b \* Bildungseinrichtungen
+
+<sup>1</sup> Die kommunalen Sekundarschulen, die kantonalen Gymnasien und Fachmittelschulen sowie das Fach- und Wirtschaftsmittelschulzentrum Luzern sind verpflichtet, für Lernende und Lehrpersonen mindestens einmal pro Woche einen Test auf SARS-CoV-2 durchzuführen.
+
+<sup>2</sup> Die Teilnahme an den Tests ist für die Lernenden und die Lehrpersonen freiwillig.
+
+<sup>3</sup> Das Bildungs- und Kulturdepartement kann organisatorische Vorschriften erlassen.
+
 ###### § 4 \* …
 
 ###### § 4a \* Öffentlicher Verkehr
@@ -122,6 +130,8 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Die §§ 3<sup>bis</sup>, 3a, 4a, 5 und 5b gelten bis 31. Mai 2021. \*
 
+<sup>2<sup>ter</sup></sup> Der § 3b gilt bis 10. Juli 2021. \*
+
 K 2020 3305 | G 2020-074
 
 # Änderungstabelle - nach Paragraf
@@ -158,6 +168,7 @@ K 2020 3305 | G 2020-074
 | § 3a | 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 |
 | § 3a Abs. 1 | 29.10.2020 | 31.10.2020 | geändert | G 2020-080 |
 | § 3a Abs. 2 | 29.10.2020 | 31.10.2020 | eingefügt | G 2020-080 |
+| § 3b | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 | § 4 | 20.10.2020 | 21.10.2020 | aufgehoben | G 2020-075 |
 | § 4a | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | Titel 3 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
@@ -183,6 +194,7 @@ K 2020 3305 | G 2020-074
 | § 10 Abs. 2<sup>bis</sup> | 25.02.2021 | 01.03.2021 | geändert | G 2021-012 |
 | § 10 Abs. 2<sup>bis</sup> | 30.03.2021 | 01.04.2021 | geändert | G 2021-019 |
 | § 10 Abs. 2<sup>bis</sup> | 20.04.2021 | 21.04.2021 | geändert | G 2021-032 |
+| § 10 Abs. 2<sup>ter</sup> | 15.04.2021 | 01.05.2021 | eingefügt | G 2021-030 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -240,6 +252,8 @@ K 2020 3305 | G 2020-074
 | 19.01.2021 | 23.01.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-009 |
 | 25.02.2021 | 01.03.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-012 |
 | 30.03.2021 | 01.04.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-019 |
+| 15.04.2021 | 01.05.2021 | § 3b | eingefügt | G 2021-030 |
+| 15.04.2021 | 01.05.2021 | § 10 Abs. 2<sup>ter</sup> | eingefügt | G 2021-030 |
 | 20.04.2021 | 21.04.2021 | § 2a | aufgehoben | G 2021-032 |
 | 20.04.2021 | 21.04.2021 | § 3<sup>bis</sup> | eingefügt | G 2021-032 |
 | 20.04.2021 | 21.04.2021 | § 10 Abs. 2<sup>bis</sup> | geändert | G 2021-032 |
