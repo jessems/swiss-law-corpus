@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "de"
-version: "2020-11-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6647/show_as_json"
+version: "2021-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6826/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels
 
-vom 16.11.2020 (Fassung in Kraft getreten am 24.11.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.05.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -73,14 +73,14 @@ beschliesst:
 
 ###### Art. 5 Gutscheine – Dauer und Beschränkungen
 
-<sup>1</sup> Die Gutscheine sind gültig bis am 30. Juni 2021.
+<sup>1</sup> Die Gutscheine sind gültig bis am 31. Dezember 2021.
 
 <sup>2</sup> Sie gelten nicht für:
 
 - a) Online-Einkäufe;
 - b) Leistungen auf ärztliche Verordnung, die von der Krankenversicherung rückerstattet werden.
 
-<sup>3</sup> Der Staatsrat kann beschliessen, die Gültigkeitsdauer der Gutscheine bis längstens am 31. Dezember 2021 zu verlängern.
+<sup>3</sup> …
 
 ###### Art. 6 Betreiben der Online-Plattform
 
@@ -94,7 +94,7 @@ beschliesst:
 
 ###### Art. 8 Übergangsbestimmungen
 
-<sup>1</sup> Die Gutscheine, die auf der Online-Plattform vor dem 30. September 2020 mit einem Rabatt von 20 % erworben wurden, bleiben bis 30. Juni 2021 gültig.
+<sup>1</sup> Die Gutscheine, die auf der Online-Plattform vor dem 30. September 2020 mit einem Rabatt von 20 % erworben wurden, bleiben bis 31. Dezember 2021 gültig.
 
 ###### Art. 9 Geltungsdauer
 
@@ -107,9 +107,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 16.11.2020 | Erlass | Grunderlass | 24.11.2020 | 2020_158 |
+| 20.04.2021 | Art. 5 Abs. 1 | geändert | 01.05.2021 | 2021_047 |
+| 20.04.2021 | Art. 5 Abs. 3 | aufgehoben | 01.05.2021 | 2021_047 |
+| 20.04.2021 | Art. 8 Abs. 1 | geändert | 01.05.2021 | 2021_047 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.11.2020 | 24.11.2020 | 2020_158 |
+| Art. 5 Abs. 1 | geändert | 20.04.2021 | 01.05.2021 | 2021_047 |
+| Art. 5 Abs. 3 | aufgehoben | 20.04.2021 | 01.05.2021 | 2021_047 |
+| Art. 8 Abs. 1 | geändert | 20.04.2021 | 01.05.2021 | 2021_047 |

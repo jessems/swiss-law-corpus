@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "fr"
-version: "2020-11-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6647/show_as_json"
+version: "2021-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6826/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance pour le soutien à la relance du commerce local
 
-du 16.11.2020 (version entrée en vigueur le 24.11.2020)
+du 16.11.2020 (version entrée en vigueur le 01.05.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -73,14 +73,14 @@ Arrête:
 
 ###### Art. 5 Bons d'achat – Durée et limitation
 
-<sup>1</sup> Les bons d'achat sont valables jusqu'au 30 juin 2021.
+<sup>1</sup> Les bons d'achat sont valables jusqu'au 31 décembre 2021.
 
 <sup>2</sup> Ils ne sont pas valables:
 
 - a) pour les achats effectués en ligne;
 - b) pour les prestations prescrites sur ordonnance médicale et remboursées par l'assurance-maladie.
 
-<sup>3</sup> Le Conseil d'Etat peut décider de prolonger la durée de validité des bons d'achat, au maximum jusqu'au 31 décembre 2021.
+<sup>3</sup> …
 
 ###### Art. 6 Gestion de la plate-forme en ligne
 
@@ -94,7 +94,7 @@ Arrête:
 
 ###### Art. 8 Dispositions transitoires
 
-<sup>1</sup> Les bons d'achat acquis sur la plate-forme en ligne avant le 30 septembre 2020 et avec 20 % de rabais demeurent valables jusqu'au 30 juin 2021.
+<sup>1</sup> Les bons d'achat acquis sur la plate-forme en ligne avant le 30 septembre 2020 et avec 20 % de rabais demeurent valables jusqu'au 31 décembre 2021.
 
 ###### Art. 9 Durée de validité
 
@@ -107,9 +107,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 16.11.2020 | Acte | acte de base | 24.11.2020 | 2020_158 |
+| 20.04.2021 | Art. 5 al. 1 | modifié | 01.05.2021 | 2021_047 |
+| 20.04.2021 | Art. 5 al. 3 | abrogé | 01.05.2021 | 2021_047 |
+| 20.04.2021 | Art. 8 al. 1 | modifié | 01.05.2021 | 2021_047 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.11.2020 | 24.11.2020 | 2020_158 |
+| Art. 5 al. 1 | modifié | 20.04.2021 | 01.05.2021 | 2021_047 |
+| Art. 5 al. 3 | abrogé | 20.04.2021 | 01.05.2021 | 2021_047 |
+| Art. 8 al. 1 | modifié | 20.04.2021 | 01.05.2021 | 2021_047 |
