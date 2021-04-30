@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2020-04-10"
-source: "https://www.lexfind.ch/tolv/185811/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206828/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 10. April 2020)
+vom 2. Juli 2019 (Stand 1. Mai 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -247,6 +247,16 @@ Inhalt geändert
 
 2020-9
 
+13.04.2021
+
+01.05.2021
+
+Anhang 741.012A1
+
+Inhalt geändert
+
+2021-8
+
 4
 
 741.012
@@ -304,6 +314,16 @@ Inhalt geändert
 
 2020-9
 
+Anhang 741.012A1
+
+13.04.2021
+
+01.05.2021
+
+Inhalt geändert
+
+2021-8
+
 5
 
 Kanton Appenzell Innerrhoden
@@ -311,25 +331,26 @@ Kanton Appenzell Innerrhoden
 741.012-A1
 
 Anhang
-(Stand 31. März 2020)
+(Stand 1. Mai 2021)
 
 Parkplätze A
 Zielparkplatz, Parzelle Nr. 221, Bezirk Appenzell
 Brauereiparkplatz, Parzellen Nr. 203, Bezirk Appenzell, und Nr. 25, Bezirk
 Rüte
-Hallenbadparkplatz, Parzellen Nr. 1489, Bezirk Appenzell, und Nr. 1982,
-Bezirk Rüte
+Hallenbadparkplatz, Parzellen Nr. 1489, Bezirk Appenzell, und Nr. 1982, Bezirk Rüte
 Parkplätze zwischen Wühre- und Jakob Signer-Strasse auf der Parzelle
 Nr. 1859, Bezirk Appenzell
 Spitalparkplätze auf der Parzelle Nr. 1144, Bezirk Appenzell
-
 Parkplätze B
 Parkplatz auf der Parzelle Nr. 377, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 488, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 1296, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 1297, Bezirk Schwende
 Parkplatz auf der Parzelle Nr. 232, Bezirk Gonten
-Parkplatz auf der Parzelle Nr. 233, Bezirk Gonten
+Parkplatz auf der Parzelle Nr. 1256, Bezirk Gonten
 Parkplatz auf der Parzelle Nr. 1012, Bezirk Gonten
+Parkplatz auf der Parzelle Nr. 576, Bezirk Schwende
+Parkplatz auf der Parzelle Nr. 577, Bezirk Schwende
+Parkplatz auf der Parzelle Nr. 327, Bezirk Schwende
 
 1
