@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2020-12-05"
-source: "https://www.lexfind.ch/tolv/192201/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20745"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Energiegesetz
-Vom 12. Juli 2005 (Stand 5. Dezember 2020)
+Vom 12. Juli 2005 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 2 des Energiegesetzes vom 1. Juni 20041),
@@ -80,7 +80,7 @@ Die Beheizung von Anlagen im Freien ist nur dann gestattet, wenn wenigstens zwei
 und die Energieverwendung bedarfsabhängig gesteuert ist.
 1a
 Die Branchen Gastronomie, Hotellerie, Kultur, Detailhandel und ähnliche
-sind befristet bis Ende April 2021 von den Vorgaben gemäss Abs. 1 befreit. *
+sind befristet bis Ende Mai 2021 von den Vorgaben gemäss Abs. 1 befreit. *
 2
 Vorbehalten bleiben Erleichterungen aus Sicherheitsgründen.
 § 3
@@ -90,6 +90,7 @@ Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen
 und industriellen Prozessen, ist zu nutzen, soweit dies technisch und
 betrieblich möglich und unter Berücksichtigung eines kalkulatorischen
 Energiepreiszuschlages von mindestens 5 Rp./kWh (Erdöl, Erdgas, Elektrizität) wirtschaftlich tragbar ist.
+
 2
 
 740.11
@@ -238,6 +239,7 @@ Beschluss
 19.06.2012
 19.06.2012
 01.12.2020
+22.04.2021
 
 6
 
@@ -251,6 +253,7 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 05.12.2020
+01.05.2021
 
 Element
 Erlass
@@ -261,6 +264,7 @@ Erlass
 § 12
 §1
 § 1a
+§ 2 Abs. 1a
 § 2 Abs. 1a
 
 Änderung
@@ -273,6 +277,7 @@ eingefügt
 Titel geändert
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 28, 383
@@ -284,6 +289,7 @@ GS 29, 967
 GS 29, 539
 GS 29, 539
 GS 2020/085
+GS 2021/020
 
 740.11
 
@@ -293,6 +299,7 @@ Erlass
 §1
 §1
 § 1a
+§ 2 Abs. 1a
 § 2 Abs. 1a
 §5
 § 5 Abs. 2
@@ -305,6 +312,7 @@ Beschluss
 19.06.2012
 19.06.2012
 01.12.2020
+22.04.2021
 11.11.2008
 11.11.2008
 11.11.2008
@@ -316,6 +324,7 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 05.12.2020
+01.05.2021
 01.01.2009
 01.01.2009
 01.01.2009
@@ -327,6 +336,7 @@ totalrevidiert
 Titel geändert
 eingefügt
 eingefügt
+geändert
 Titel geändert
 geändert
 totalrevidiert
@@ -338,6 +348,7 @@ GS 29, 967
 GS 29, 539
 GS 29, 539
 GS 2020/085
+GS 2021/020
 GS 29, 967
 GS 29, 967
 GS 29, 967
