@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Federal Act of 20 June 2014 on Foodstuffs and Utility Articles (Foodstuffs Act, FSA)"
 short: "FSA"
 lang: "en"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20170501/en/xml/fedlex-data-admin-ch-eli-cc-2017-62-20170501-en-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/en/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act<br>on Foodstuffs and Utility Articles
 
 (Foodstuffs Act, FSA)
 
-of 20 June 2014 (Status as of 1 May 2017)
+of 20 June 2014 (Status as of 1 May 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of Article 97 paragraph 1, 105 and 118 paragraph 2 letter a of the Federal Constitution [^1],<br>and having considered the dispatch of the Federal Council dated 25 May 2011[^2],
+on the basis of Articles 97 paragraph 1, 105 and 118 paragraph 2 letter a of the Federal Constitution [^1],<br>and having considered the dispatch of the Federal Council dated 25 May 2011[^2],
 
 decrees:
 
@@ -953,7 +953,7 @@ Any person who wilfully:
 - j. contravenes the regulations on the labelling, presentation or advertising of foodstuffs or utility articles;
 - k. contravenes the regulations on self-supervision under Article 26, the obligation to notify under Article 27, traceability under Article 28 or the licensing and the reporting requirements;
 
-shall be liable to a fine not exceeding 40,000 francs
+shall be liable to a fine not exceeding 40,000 francs.
 
 <sup>2</sup> If the offender acts on a commercial basis or for financial gain, the penalty shall be a fine not exceeding 80 000 francs.
 
@@ -1011,7 +1011,9 @@ The repeal and amendment of other legislation is regulated in the Annex.
 
 ###### Art. 73 Transitional commission
 
-Articles 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 and 47–57 of the Foodstuffs Act of 9 October 1992[^18] as worded prior to the commencement of this Act apply for a maximum of four years from the commencement of this Act to tobacco and other smoking products and to tobacco products until a corresponding special federal act is enacted.
+<sup>1</sup> Articles 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 and 47–57 of the Foodstuffs Act of 9 October 1992[^18] as worded prior to the commencement of this Act apply for a maximum of four years from the commencement of this Act to tobacco and other smoking products and to tobacco products until a corresponding special federal act is enacted.
+
+<sup>2</sup> The period of validity in accordance with paragraph 1 shall be extended until 30 April 2025.[^19]
 
 ###### Art. 74 Referendum and commencement
 
@@ -1019,7 +1021,7 @@ Articles 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 and 47�
 
 <sup>2</sup> The Federal Council shall specify the date on which this Act comes into force.
 
-Commencement date: 1 May 2017[^19]
+Commencement date: 1 May 2017[^20]
 
 Annex
 
@@ -1029,13 +1031,13 @@ Annex
 
 I
 
-The Foodstuffs Act of 9 October 1992[^20], subject to Article 73 hereof, is repealed.
+The Foodstuffs Act of 9 October 1992[^21], subject to Article 73 hereof, is repealed.
 
 II
 
 The enactments below are amended as follows:
 
-…[^21]
+…[^22]
 
 [^1]: SR 101
 [^2]: BBl 2011 5571
@@ -1049,12 +1051,13 @@ The enactments below are amended as follows:
 [^10]: SR 818.101
 [^11]: SR 910.1
 [^12]: SR 916.40
-[^13]: SR 172.056.1
+[^13]: [AS 1996 508; 1997 2465 Annex No 3; 2006 2197 Annex No 11; 2007 5635 Art. 25 para. 1; 2011 5659 Annex No 1, 6515 Art. 26 para. 1; 2012 3655 No I 2; 2015 773; 2017 7563 Annex No II 1; 2019 4101 Art. 1. AS 2020 641 Annex 7 No I]. See now: the FA of 21 June 2019 (SR 172.056.1).
 [^14]: SR 946.51
 [^15]: SR 910.1
 [^16]: SR 910.1
 [^17]: SR 313.0
 [^18]: [AS 1995 1469, 1996 1725 Annex No 3, 1998 3033 Annex No 5, 2001 2790 Annex No 5, 2002 775, 2003 4803 Annex No 6, 2005 971, 2006 2197 Annex No 94 2363 No II, 2008 785, 2011 5227 No I 2.8, 2013 3095 Annex 1 No 3]
-[^19]: Federal Council Decree of 16 Dec. 2016
-[^20]: [AS 1995 1469, 1996 1725 Annex No 3, 1998 3033 Annex No 5, 2001 2790 Annex No 5, 2002 775, 2003 4803 Annex No 6, 2005 971, 2006 2197 Annex No 94 2363 No II, 2008 785, 2011 5227 No I 2.8, 2013 3095 Annex 1 No 3]
-[^21]: The amendments may be consulted under AS 2017 249.
+[^19]: Inserted by No I of the FA of 18 Dec. 2020 (Extension of the Transitional Arrangement for Tobacco Products), in force since 1 May 2021 (AS 2021 240; BBl 2020 8765, 9317).
+[^20]: FCD of 16 Dec. 2016.
+[^21]: [AS 1995 1469, 1996 1725 Annex No 3, 1998 3033 Annex No 5, 2001 2790 Annex No 5, 2002 775, 2003 4803 Annex No 6, 2005 971, 2006 2197 Annex No 94 2363 No II, 2008 785, 2011 5227 No I 2.8, 2013 3095 Annex 1 No 3]
+[^22]: The amendments may be consulted under AS 2017 249.

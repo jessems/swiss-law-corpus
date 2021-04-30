@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Loi fédérale du 20 juin 2014 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAl)"
 short: "LDAl"
 lang: "fr"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20170501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-62-20170501-fr-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les denrées alimentaires et les objets usuels
 
 (Loi sur les denrées alimentaires, LDAl)**[^1]**
 
-du 20 juin 2014 (Etat le 1<sup>er</sup> mai 2017)
+du 20 juin 2014 (Etat le 1<sup>er</sup> mai 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -218,7 +218,7 @@ Quiconque met sur le marché des denrées alimentaires préemballées est tenu d
 
 <sup>5</sup> Les indications exigées pour les denrées alimentaires préemballées doivent pouvoir être fournies également, sur demande, pour les denrées alimentaires mises en vrac sur le marché.
 
-###### Art. 13 Etiquetage particulier
+###### Art. 13 Étiquetage particulier
 
 <sup>1</sup>
 
@@ -292,7 +292,7 @@ Pour garantir la sécurité des objets usuels, le Conseil fédéral peut en outr
 - e. fixer des exigences en matière d’hygiène pour les objets usuels;
 - f. fixer les exigences auxquelles les personnes manipulant des objets usuels doivent satisfaire en termes de connaissances professionnelles.
 
-###### Art. 16 Etiquetage et publicité
+###### Art. 16 Étiquetage et publicité
 
 <sup>1</sup> Les objets usuels doivent être étiquetés de manière à garantir la protection de la santé du consommateur et la protection contre la tromperie visée à l’art. 18.
 
@@ -792,7 +792,7 @@ Toute personne chargée de l’exécution de la présente loi est soumise au dev
 
 <sup>2</sup> Les cantons veillent à libérer des ressources financières adéquates pour les contrôles officiels.
 
-###### Art. 58 Emoluments
+###### Art. 58 Émoluments
 
 <sup>1</sup> Le contrôle des denrées alimentaires est exempt d’émoluments, à moins que la présente loi n’en dispose autrement.
 
@@ -826,7 +826,7 @@ Des émoluments sont perçus pour:
 
 <sup>2</sup> Le Conseil fédéral définit la forme du traitement des données personnelles et la nature des données traitées; il fixe les délais de conservation et de destruction de ces données.
 
-###### Art. 60 Echange de données nécessaires à l’exécution
+###### Art. 60 Échange de données nécessaires à l’exécution
 
 <sup>1</sup>
 
@@ -844,7 +844,7 @@ Le Conseil fédéral règle:
 - c. l’échange de données avec les tiers auxquels des tâches officielles sont confiées en vertu de l’art. 55;
 - d. l’échange de données avec les tiers chargés des tâches visées aux art. 14 à 16, 18, 64 et 180 de la loi du 29 avril 1998 sur l’agriculture[^16].
 
-###### Art. 61 Echange de données avec des autorités ou des institutions étrangères et avec des organisations internationales
+###### Art. 61 Échange de données avec des autorités ou des institutions étrangères et avec des organisations internationales
 
 <sup>1</sup> Le Conseil fédéral règle les compétences et les procédures régissant les échanges de données personnelles avec des autorités ou des institutions étrangères et avec des organisations internationales.
 
@@ -1004,7 +1004,9 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 ###### Art. 73 Disposition transitoire
 
-Tant qu’aucune loi particulière régissant le tabac, les autres produits destinés à être fumés et les produits du tabac n’est édictée, les art. 2 à 4, 6, 10, 12, 13, 15, 18, 20 à 25, 27 à 34, 36 à 43, 44, 45 et 47 à 57 de la loi du 9 octobre 1992 sur les denrées alimentaires[^19] dans sa version antérieure à la présente loi sont applicables dans un délai de quatre ans au plus suivant l’entrée en vigueur de la présente loi.
+<sup>1</sup> Tant qu’aucune loi particulière régissant le tabac, les autres produits destinés à être fumés et les produits du tabac n’est édictée, les art. 2 à 4, 6, 10, 12, 13, 15, 18, 20 à 25, 27 à 34, 36 à 43, 44, 45 et 47 à 57 de la loi du 9 octobre 1992 sur les denrées alimentaires[^19] dans sa version antérieure à la présente loi sont applicables dans un délai de quatre ans au plus suivant l’entrée en vigueur de la présente loi.
+
+<sup>2</sup> Le délai fixé à l’al. 1 est prolongé jusqu’au 30 avril 2025.[^20]
 
 ###### Art. 74 Référendum et entrée en vigueur
 
@@ -1012,7 +1014,7 @@ Tant qu’aucune loi particulière régissant le tabac, les autres produits dest
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Entrée en vigueur : 1<sup>er</sup> mai 2017[^20]
+Entrée en vigueur : 1<sup>er</sup> mai 2017[^21]
 
 Annexe
 
@@ -1022,13 +1024,13 @@ Annexe
 
 I
 
-La loi du 9 octobre 1992 sur les denrées alimentaires[^21] est abrogée, sous réserve de l’art. 73 de la loi du 20 juin 2014 sur les denrées alimentaires.
+La loi du 9 octobre 1992 sur les denrées alimentaires[^22] est abrogée, sous réserve de l’art. 73 de la loi du 20 juin 2014 sur les denrées alimentaires.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^22]
+…[^23]
 
 [^1]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 [^2]: RS 101
@@ -1043,12 +1045,13 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^11]: RS 818.101
 [^12]: RS 910.1
 [^13]: RS 916.40
-[^14]: RS 172.056.1
+[^14]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1. RO 2020 641 annexe 7 ch. I]. Voir actuellement la LF du 21 juin 2019 (RS 172.056.1).
 [^15]: RS 946.51
 [^16]: RS 910.1
 [^17]: RS 910.1
 [^18]: RS 313.0
 [^19]: RO 1995 1469, 1996 1725, 1998 3033, 2001 2790, 2002 775, 2003 4803, 2005 971, 2006 2197 2363, 2008 785, 2011 5227, 2013 3095
-[^20]: ACF du 16 déc. 2016
-[^21]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3]
-[^22]: La mod peut être consultée au RO 2017 249.
+[^20]: Introduit par le ch. I de la LF du 18 déc. 2020 (Prolongation de la réglementation provisoire sur les produits du tabac), en vigueur depuis le 1er mai 2021 (RO 2021 240; FF 2020 8441, 9011).
+[^21]: ACF du 16 déc. 2016
+[^22]: [RO 1995 1469, 1996 1725 annexe ch. 3, 1998 3033 annexe ch. 5, 2001 2790 annexe ch. 5, 2002 775, 2003 4803 annexe ch. 6, 2005 971, 2006 2197 annexe ch. 94 2363 ch. II, 2008 785, 2011 5227 ch. I 2.8, 2013 3095 annexe 1 ch. 3]
+[^23]: La mod peut être consultée au RO 2017 249.

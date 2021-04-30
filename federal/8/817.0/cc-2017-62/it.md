@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/62"
 title: "Legge federale del 20 giugno 2014 sulle derrate alimentari e gli oggetti d'uso (Legge sulle derrate alimentari, LDerr)"
 short: "LDerr"
 lang: "it"
-version: "2017-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20170501/it/xml/fedlex-data-admin-ch-eli-cc-2017-62-20170501-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/62/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2017-62-20210501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulle derrate alimentari e gli oggetti d’uso
 
 (Legge sulle derrate alimentari, LDerr)
 
-del 20 giugno 2014 (Stato 1° maggio 2017)
+del 20 giugno 2014 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1005,7 +1005,9 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 ###### Art. 73 Disposizione transitoria
 
-Fino all’emanazione di una legge federale specifica, ma al più tardi fino a quattro anni dopo l’entrata in vigore della presente legge, al tabacco e agli altri articoli per fumatori, nonché ai prodotti del tabacco, si applicano gli articoli 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 e 47–57 della legge del 9 ottobre 1992[^18] sulle derrate alimentari nella versione precedente all’entrata in vigore della presente legge.
+<sup>1</sup> Fino all’emanazione di una legge federale specifica, ma al più tardi fino a quattro anni dopo l’entrata in vigore della presente legge, al tabacco e agli altri articoli per fumatori, nonché ai prodotti del tabacco, si applicano gli articoli 2–4, 6, 10, 12, 13, 15, 18, 20–25, 27–34, 36–43, 44, 45 e 47–57 della legge del 9 ottobre 1992[^18] sulle derrate alimentari nella versione precedente all’entrata in vigore della presente legge.
+
+<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 30 aprile 2025.[^19]
 
 ###### Art. 74 Referendum ed entrata in vigore
 
@@ -1013,7 +1015,7 @@ Fino all’emanazione di una legge federale specifica, ma al più tardi fino a q
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 2017[^19]
+Data dell’entrata in vigore: 1° maggio 2017[^20]
 
 Allegato
 
@@ -1023,13 +1025,13 @@ Allegato
 
 I
 
-La legge del 9 ottobre 1992[^20] sulle derrate alimentari è abrogata, fatto salvo l’articolo 73 della legge del 20 giugno 2014 sulle derrate alimentari.
+La legge del 9 ottobre 1992[^21] sulle derrate alimentari è abrogata, fatto salvo l’articolo 73 della legge del 20 giugno 2014 sulle derrate alimentari.
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^21]
+...[^22]
 
 [^1]: RS 101
 [^2]: FF 2011 5017
@@ -1043,12 +1045,13 @@ Le leggi federali qui appresso sono modificate come segue:
 [^10]: RS 818.101
 [^11]: RS 910.1
 [^12]: RS 916.40
-[^13]: RS 172.056.1
+[^13]: [RU 1996 508, 1997 2465 all. n. 3, 2006 2197 all. n. 11, 2007 5635 art. 25 n. 1, 2011 5659 all. n. 1 6515 art. 26 n. 1, 2012 3655 n. I 2, 2015 773, 2017 7563 all. n. II 1, 2019 4101 art. 1. RU 2020 641 all. 7 n. I]. Vedi ora la LF del 21 giu. 2019 sugli appalti pubblici (RS 172.056.1).
 [^14]: RS 946.51
 [^15]: RS 910.1
 [^16]: RS 910.1
 [^17]: RS 313.0
 [^18]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3.]
-[^19]: DCF del 16 dic. 2016.
-[^20]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3.]
-[^21]: Le mod. possono essere consultate alla RU 2017 249.
+[^19]: Introdotto dal n. I della LF del 18 dic. 2020 (Proroga della disposizione transitoria sui prodotti del tabacco), in vigore dal 1° mag. 2021 (RU 2021 240; FF 2020 7669, 8159).
+[^20]: DCF del 16 dic. 2016.
+[^21]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3.]
+[^22]: Le mod. possono essere consultate alla RU 2017 249.
