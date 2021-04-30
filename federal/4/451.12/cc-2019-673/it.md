@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Ordinanza del 13 novembre 2019 riguardante l'inventario federale degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20200101/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20200101-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2019-673-20210501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>riguardante l’inventario federale degli <br>insediamenti svizzer
 
 (OISOS)
 
-del 13 novembre 2019 (Stato 1° gennaio 2020)
+del 13 novembre 2019 (Stato 1° maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -532,28 +532,23 @@ Allegato 1
 | FR | 1648 | Vuippens (Marsens) | cas particulier |
 | FR | 1589 | Vuissens | village |
 | GE | 1802 | Avully | village |
-| GE | 1809 | Bourdigny (Satigny) | village |
 | GE | 1812 | Carouge | ville |
-| GE | 1813 | Carre (Meinier) | hameau |
+| GE | 1813 | Carre, Le (Meinier, Choulex) | hameau |
 | GE | 1814 | Cartigny | village |
 | GE | 1815 | Céligny | village |
-| GE | 1824 | Choully (Satigny) | village |
 | GE | 1828 | Compesières (Bardonnex) | cas particulier |
 | GE | 1834 | Dardagny | village |
 | GE | 1840 | Genève | ville |
 | GE | 1841 | Genthod | village |
 | GE | 1845 | Hermance | petite ville/bourg |
-| GE | 1846 | Jussy | village |
+| GE | 1846 | Jussy (Jussy, Gy, Meinier) | village |
 | GE | 1848 | Landecy (Bardonnex) | village |
+| GE | 6282 | Lignon, Le (Vernier) | cas particulier |
 | GE | 1852 | Malval (Dardagny) | hameau |
-| GE | 1857 | Onex | village |
-| GE | 1858 | Peissy (Satigny) | village |
-| GE | 1874 | Satigny-dessus (Satigny) | cas particulier |
-| GE | 1875 | Sézegnin (Avusy) | village |
+| GE | 6280 | Mandement, Coteau du (Satigny) | cas particulier |
+| GE | 1870 | Russin | village |
 | GE | 1877 | Sierne (Veyrier) | hameau |
-| GE | 1878 | Sionnet (Jussy) | hameau |
-| GE | 1879 | Soral | village |
-| GE | 1888 | Veyrier | village urbanisé |
+| GE | 1878 | Sionnet (Jussy, Meinier) | hameau |
 | GL | 1890 | Adlenbach (Luchsingen) | Weiler |
 | GL | 1896 | Diesbach | Dorf |
 | GL | 1897 | Elm | Dorf |
@@ -564,13 +559,12 @@ Allegato 1
 | GL | 1921 | Rüti | Dorf |
 | GL | 1925 | Steinibach (Elm) | Weiler |
 | GL | 1928 | Ziegelbrücke (Niederurnen) | Spezialfall |
-| GR | 1934 | Almens | Dorf |
+| GR | 1934 | Almens (Domleschg) | Dorf |
 | GR | 1935 | Alvaneu | vitg |
 | GR | 1937 | Alvaschein | vitg |
 | GR | 1938 | Andeer | vitg |
 | GR | 1943 | Ardez | vitg |
 | GR | 1946 | Augio (Rossa) | villaggio |
-| GR | 1948 | Averser Hofweiler (Avers) | Spezialfall |
 | GR | 1950 | Bergün/Bravuogn | vitg |
 | GR | 1951 | Bever | vitg |
 | GR | 1953 | Bodio/Cauco (Cauco) | villaggio |
@@ -580,24 +574,24 @@ Allegato 1
 | GR | 1956 | Braggio con Aira, Mezzana, Miaddi, Oer, Refontana, Stabbio (Braggio) | villaggio |
 | GR | 1959 | Brienz | vitg |
 | GR | 1960 | Brün (Valendas) | Weiler |
-| GR | 1966 | Calfreisen | Dorf |
-| GR | 1972 | Campi (Sils im Domleschg) | Spezialfall |
+| GR | 1934 | Calfreisen (Arosa) | Weiler |
 | GR | 1977 | Cantone (Poschiavo) | casale/piccolo villaggio |
 | GR | 2322 | Castasegna | villaggio |
 | GR | 1983 | Castrisch | vitg |
 | GR | 1984 | Cavaione (Brusio) | casale/piccolo villaggio |
 | GR | 1985 | Cavardiras (Disentis/Mustér) | fracziun |
 | GR | 1991 | Chur | Stadt |
+| GR | 1993 | Cinuos-chel (S-chanf) | fracziun |
 | GR | 2323 | Coltura (Stampa) | villaggio |
 | GR | 2008 | Curaglia (Medel (Lucmagn)) | vitg |
 | GR | 2019 | Degen/Igels | vitg |
 | GR | 2023 | Disla (Disentis/Mustér) | fracziun |
+| GR | 2204 | Dörfji/Schmitten (Arosa (Sapün)) | Spezialfall |
+| GR | 6284 | Dusch (Domleschg) | Spezialfall |
 | GR | 2026 | Duvin | vitg |
-| GR | 2033 | Felsberg | Dorf |
 | GR | 2036 | Fideris | Dorf |
 | GR | 2037 | Filisur | vitg |
 | GR | 2038 | Fläsch | Dorf |
-| GR | 2041 | Flims-Waldhaus (Flims) | Spezialfall |
 | GR | 2049 | Fürstenau | Kleinstadt/Flecken |
 | GR | 2057 | Grono con Pont del Ram e San Clemente (Grono) | villaggio |
 | GR | 2058 | Grüsch/Schmitten (Grüsch, Seewis im Prättigau) | vitg |
@@ -615,20 +609,19 @@ Allegato 1
 | GR | 2094 | Luzein | Dorf |
 | GR | 2096 | Maienfeld | Kleinstadt/Flecken |
 | GR | 2099 | Malans | Dorf |
-| GR | 2108 | Medergen (Langwies) | Weiler |
+| GR | 2108 | Medergen (Arosa) | Spezialfall |
 | GR | 2110 | Mesocco | villaggio |
 | GR | 2119 | Monstein (Davos) | Dorf |
 | GR | 2125 | Müstair | vitg urban |
-| GR | 2130 | Obermutten (Mutten) | Weiler |
-| GR | 2139 | Paspels | cas spezial |
-| GR | 2146 | Pignia | vitg |
-| GR | 2153 | Pontresina | vitg urban |
+| GR | 2130 | Obermutten (Thusis) | Weiler |
+| GR | 2146 | Pignia (Andeer) | vitg |
+| GR | 2153 | Pontresina | cas spezial |
 | GR | 2155 | Poschiavo | cittadina/borgo |
 | GR | 2156 | Prada (Poschiavo) | villaggio |
-| GR | 2159 | Präz | Dorf |
+| GR | 2159 | Präz (Cazis) | Dorf |
 | GR | 2326 | Promontogno (Bondo) | villaggio |
 | GR | 5958 | Pulvermühle, Eidgenössische (Chur) | Spezialfall |
-| GR | 2161 | Punt, La (La Punt-Chamues-ch) | vitg |
+| GR | 2161 | Punt, La (La Punt Chamues-ch) | cas spezial |
 | GR | 2163 | Putz (Luzein) | Weiler |
 | GR | 2171 | Reichenau (Tamins) | Spezialfall |
 | GR | 2172 | Reischen (Zillis-Reischen) | fracziun |
@@ -642,23 +635,22 @@ Allegato 1
 | GR | 2199 | San Vittore | villaggio |
 | GR | 2203 | Santa Maria in Calanca | villaggio |
 | GR | 2202 | Santa Maria | vitg |
-| GR | 2204 | Sapün (Langwies) | Weiler |
-| GR | 2205 | Sarn | Dorf |
 | GR | 2188 | S-chanf | vitg |
 | GR | 2209 | Scharans | Dorf |
 | GR | 2213 | Schlans | vitg |
+| GR | 6285 | Schloss Sins (Domleschg) | Spezialfall |
 | GR | 2218 | Scuol | vitg urban |
 | GR | 2220 | Seewis im Prättigau | Dorf |
 | GR | 2221 | Segnes (Disentis/Mustér) | vitg |
 | GR | 2225 | Sent | vitg |
-| GR | 2231 | Sils im Domleschg | Spezialfall |
+| GR | 2231 | Sils im Domleschg | Verstädtertes Dorf |
 | GR | 2234 | Soazza | villaggio |
 | GR | 2328 | Soglio | villaggio |
-| GR | 2237 | Splügen | Dorf |
+| GR | 2237 | Splügen (Rheinwald) | Dorf |
 | GR | 2240 | St. Luzisteig (Maienfeld) | Spezialfall |
 | GR | 2330 | Stampa | villaggio |
 | GR | 2244 | Stierva | vitg |
-| GR | 2248 | Strassberg (Langwies) | Weiler |
+| GR | 2248 | Strassberg (Arosa) | Spezialfall |
 | GR | 2249 | Stugl (Bergün/Bravuogn) | fracziun |
 | GR | 2251 | Somvix | vitg |
 | GR | 2253 | Sur En (Ardez) | fracziun |
@@ -667,7 +659,6 @@ Allegato 1
 | GR | 2269 | Tersnaus | vitg |
 | GR | 2277 | Trun | vitg urban |
 | GR | 2283 | Tschlin | vitg |
-| GR | 2284 | Tumegl/Tomils/Ortenstein (Tumegl/Tomils) | cas spezial |
 | GR | 2295 | Valendas | Dorf |
 | GR | 2300 | Villa | vitg |
 | GR | 2331 | Vicosoprano | villaggio |
