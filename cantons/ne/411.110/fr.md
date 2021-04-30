@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.110"
 title: "Règlement des études des lycées cantonaux (admission, promotion et examens)"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200552/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/207711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11286"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des études des lycées cantonaux (admission, promotion
 et examens)
 
 Etat au
-1er mars 2021
+1er mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -64,7 +64,7 @@ FO 1997 No 36
 2) RS 413.11
 3) Teneur selon A 3 juillet 2019 (FO 2019 N° 27) avec effet au 1er janvier 2021
 4) Teneur selon A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat, A du 3 juillet 2019 avec
-effet au 1er janvier 2021 et A du 22 février 2021 (FO 2021 N° 8) avec effet au 1er mars 2021
+effet au 1er janvier 2021 et A du 22 février 2021 (FO 2021 N° 8) avec effet au 1 er mars 2021
 
 1
 
@@ -199,9 +199,10 @@ Inscription et
 admission tardive
 
 Art. 3b9) 1L’élève qui ne remplissait pas les conditions d’inscription au
-semestre (art. 2, al. 1) mais qui remplit celles fixées en fin de 11ème année (art.
-2, al. 2) peut déposer une demande d’admission tardive; l’admission tardive ne
-peut être demandée qu’une fois.
+semestre (art. 2, al. 1) mais remplirait celles fixées en fin de 11e année (art. 2,
+al. 2), sous la seule réserve qu’il ou elle n’a suivi 3 disciplines en niveau 2 qu’au
+second semestre, peut déposer une demande d’admission tardive; l’admission
+tardive ne peut être demandée qu’une fois.
 Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire. Si
 le nombre de demandes est supérieur à la capacité d’accueil, la sélection se fait
 selon le critère suivant: nombre de points obtenus en fin de 11e année dans les
@@ -233,21 +234,23 @@ c) qui participent à un échange dans le cadre d'un organisme reconnu.
 Les auditeurs participent aux leçons et travaux de toutes les disciplines définies
 dans leur programme. Les notes obtenues sont indicatives et ne peuvent justifier
 une modification de statut en cours d'année.
-3
 
-Le directeur est juge de chaque cas particulier dans l'attribution du statut et la
-définition du programme. Il peut en tout temps retirer le droit d'assister aux
 8)
 
 9)
 
 Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat et modifié par A du 22
 février 2021 (FO 2021 N° 8) avec effet au 1er mars 2021
-Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet au 1 er mars 2021
+Introduit par A du 22 février 2021 (FO 2021 N° 8) avec effet au 1 er mars 2021 et modifié par A
+du 19 mai 2021 (FO 2021 N° 20) avec effet au 1er mai 2021
 
 3
 
 411.110
+3
+
+Le directeur est juge de chaque cas particulier dans l'attribution du statut et la
+définition du programme. Il peut en tout temps retirer le droit d'assister aux
 leçons à un auditeur dont le comportement ou le travail ne donneraient pas
 satisfaction.
 4
@@ -309,8 +312,6 @@ les arts visuels ou la musique;
 b) l'option spécifique, soit l'une des disciplines suivantes: latin, italien, espagnol,
 physique et applications des mathématiques, biologie et chimie, économie et
 droit, philosophie, arts visuels, musique;
-c) l'option complémentaire, soit l'une des disciplines suivantes: physique,
-chimie, biologie, applications des mathématiques, informatique, histoire,
 10)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat.
@@ -321,6 +322,8 @@ effet au début de l'année scolaire 2008-2009
 4
 
 411.110
+c) l'option complémentaire, soit l'une des disciplines suivantes: physique,
+chimie, biologie, applications des mathématiques, informatique, histoire,
 géographie, philosophie, économie et droit, sport. D'autres options
 complémentaires peuvent être offertes selon la liste de l'ORM (art. 9, al. 4);
 d) l'introduction à l'économie et au droit.
@@ -383,18 +386,17 @@ c) aucune note n'est inférieure à 3.
 Pouvoir de
 décision
 
-Art. 1216) La conférence décide de la promotion ou de la non-promotion en se
-référant au présent règlement.
 13)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 14) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
 15) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 26 mai 2015 (FO 2015 N° 21) avec effet au début de l'année scolaire 2015-2016
-16) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 5
 
 411.110
+Art. 1216) La conférence décide de la promotion ou de la non-promotion en se
+référant au présent règlement.
 Exception
 
 Art. 1317) 1La conférence peut accorder la promotion lorsque, pour cause de
@@ -452,23 +454,21 @@ de maturité s’il le désire.
 
 Changement
 d'orientation
+16)
 
-Art. 1721) 1L'élève qui désire changer d'option spécifique, de branche dans les
-disciplines fondamentales ou de niveau de mathématiques ne peut le faire qu'au
-terme de la première année. A la fin du premier semestre de cette année-là, les
-
-17)
-
-Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 22 février 2021 (FO 2021 N° 8) avec effet au 1er mars 2021
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+17) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 22 février 2021 (FO 2021 N° 8) avec effet au 1er mars 2021
 18) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009, A du 26 mai 2015 (FO 2015 N° 21) avec effet au début de l'année scolaire 2015-2016
 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
 19) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 20) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-21) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 6
 
 411.110
+Art. 1721) 1L'élève qui désire changer d'option spécifique, de branche dans les
+disciplines fondamentales ou de niveau de mathématiques ne peut le faire qu'au
+terme de la première année. A la fin du premier semestre de cette année-là, les
 changements sont possibles si les effectifs le permettent. L'autorisation du
 directeur est requise dans chaque cas.
 2
@@ -528,22 +528,26 @@ Fraude
 
 Art. 2224) 1Le candidat qui a recours à des moyens frauduleux est renvoyé de
 la session. Ce renvoi est considéré comme un échec.
-2
 
-La fraude, notamment le plagiat, portant sur le travail de maturité entraîne aussi
-l’échec du, de la candidat-e à la session d’examens.
-Travail de maturité
+21)
 
-22)
-
-Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
+Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+22) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
 23) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 24) Teneur selon A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er juillet 2020
 
 7
 
 411.110
-Art. 2325) 1Dans le courant des deux années qui précèdent l'examen, chaque
+2
+
+La fraude, notamment le plagiat, portant sur le travail de maturité entraîne aussi
+l’échec du, de la candidat-e à la session d’examens.
+Travail de maturité Art. 2325)
+
+1
+
+Dans le courant des deux années qui précèdent l'examen, chaque
 élève doit effectuer, seul ou en équipe, un travail autonome d'une certaine
 importance. Ce travail fait l'objet d'un texte ou d'un commentaire rédigé et d'une
 présentation orale devant un jury de deux membres.
@@ -609,18 +613,16 @@ peuvent prendre des formes adaptées au plan d'étude de ces disciplines.
 Notes de maturité
 et d'examen
 
-Art. 2728) Les notes sont données:
-
 25)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009 et A du 11 décembre 2019 (FO 2019 N° 50) avec effet au 1 er juillet 2020
 26) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 27) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-28) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 8
 
 411.110
+Art. 2728) Les notes sont données:
 a) dans les disciplines qui font l'objet d'un examen, sur la base des résultats de
 la dernière année enseignée et des résultats obtenus à l'examen. Ces deux
 éléments ont le même poids;
@@ -672,20 +674,20 @@ la réussite ou l'échec des candidats.
 
 Mention
 
-Art. 3233) La mention "Très bien" est décernée aux candidats obtenant le
-certificat avec une moyenne exacte d'au moins 5,5 dans les quatorze disciplines
-de maturité et la mention "Bien" à ceux dont la moyenne exacte est de 5 au
-29)
+28)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+29) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 30) Teneur selon A du 20 septembre 2006 (FO 2006 N° 72) avec effet rétroactif au 21 août 2006
 31) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 32) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-33) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 9
 
 411.110
+Art. 3233) La mention "Très bien" est décernée aux candidats obtenant le
+certificat avec une moyenne exacte d'au moins 5,5 dans les quatorze disciplines
+de maturité et la mention "Bien" à ceux dont la moyenne exacte est de 5 au
 moins, mais inférieure à 5,5. La mention fait l'objet d'une attestation jointe au
 certificat de maturité.
 Notes de maturité
@@ -738,11 +740,11 @@ Dernières
 maturités à types
 
 Art. 3739)
-Art. 3840)
 
-34)
+33)
 
 Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+34) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 35) Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 9 avril 2008 (FO 2008 N° 21) avec effet
 au début de l'année scolaire 2008-2009 et A du 22 décembre 2010 (FO 2010 N° 51) avec effet
 au 1er janvier 2011
@@ -750,11 +752,11 @@ au 1er janvier 2011
 37) Teneur selon A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 38) Introduit par A du 20 juin 2018 (FO 2018 N° 25) avec effet immédiat
 39) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
-40) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 
 10
 
 411.110
+Art. 3840)
 Cas du type E
 
 Art. 3941)
@@ -786,9 +788,10 @@ mars 199646);
 Neuchâtel, du 24 février 198948);
 – règlement du Gymnase du Val-de-Travers, du 7 novembre 198949).
 
-41)
+40)
 
 Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
+41) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 42) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 43) Abrogé par A du 9 avril 2008 (FO 2008 N° 21) avec effet au début de l'année scolaire 20082009
 44) RLN XIV 282
