@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201963/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/211122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur l'organisation et les tâches de la Direction des finances (Ordonnance
 d'organisation FIN, OO FIN)
-du 18.10.1995 (état au 01.03.2021)
+du 18.10.1995 (état au 01.05.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 21, 25, 31 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
@@ -28,30 +28,22 @@ Art. 1
 1
 La Direction des finances
 a
-b*
-
-c
-d*
-
-e*
-f*
-g*
-
-1)
-
 dirige et coordonne les finances cantonales;
-élabore, à l’intention du Conseil-exécutif, les principes régissant la politique financière, la politique fiscale, la politique du personnel, le développement de l'organisation, l'informatique et les télécommunications ainsi
+b * élabore, à l’intention du Conseil-exécutif, les principes régissant la politique financière, la politique fiscale, la politique du personnel, le développement de l'organisation, l'informatique et les télécommunications ainsi
 que les subventions cantonales;
+c
 prépare la législation qui concerne l'ensemble de son champ d'activité;
-conseille et seconde les services spécialisés des Directions et de la
+d * conseille et seconde les services spécialisés des Directions et de la
 Chancellerie d’Etat pour les questions de finances, de personnel, d’organisation, d’informatique, de télécommunications et de statistique ainsi que
 de subventions cantonales, élabore des mesures interdirectionnelles et dirige les organes de coordination interdirectionnels correspondants;
-donne, en tenant compte de la législation sur le pilotage des finances et
+e * donne, en tenant compte de la législation sur le pilotage des finances et
 des prestations, son préavis en procédure de corapport sur les affaires du
 Conseil-exécutif qui concernent les finances;
-élabore le budget et le plan intégré «mission-financement»;
-est responsable des aspects matériels et techniques de la gestion financière, et établit le rapport de gestion, les comptes du groupe ainsi que
+f * élabore le budget et le plan intégré «mission-financement»;
+g * est responsable des aspects matériels et techniques de la gestion financière, et établit le rapport de gestion, les comptes du groupe ainsi que
 l’extrapolation correspondante;
+
+1)
 
 RSB 152.01
 * Tableaux des modifications à la fin du document
@@ -61,9 +53,7 @@ RSB 152.01
 
 2
 
-h*
-
-assure l’exécution de la péréquation financière ainsi que le calcul et la coordination de la compensation des charges;
+h * assure l’exécution de la péréquation financière ainsi que le calcul et la coordination de la compensation des charges;
 i * gère la trésorerie et assure la gestion des assurances du canton;
 k
 s'occupe des impôts;
@@ -98,10 +88,8 @@ administratives (sections, etc.). *
 
 Des agences décentralisées sont constituées pour accomplir les tâches relevant des domaines suivants:
 a
-b*
-
 taxation fiscale,
-encaissement des impôts.
+b * encaissement des impôts.
 
 3
 
@@ -142,19 +130,15 @@ pas été déléguée au Secrétariat général, à un office ou à une autre un
 2
 
 Il ou elle édicte le règlement de la Direction et y règle les détails de l'organisation de celle-ci, en particulier *
-a*
-b*
+a * la subdivision du Secrétariat général et des offices en autres unités administratives (sections, etc.),
+b * l’attribution des tâches aux unités administratives,
 c
-d
-e
-f*
-
-la subdivision du Secrétariat général et des offices en autres unités administratives (sections, etc.),
-l’attribution des tâches aux unités administratives,
 les pouvoirs de représentation et le droit de signature,
+d
 l'information interne,
+e
 l'information du public,
-les autres questions concernant l’organisation structurelle et fonctionnelle
+f * les autres questions concernant l’organisation structurelle et fonctionnelle
 de la Direction.
 
 152.221.171
@@ -297,7 +281,8 @@ matérielles et techniques concernant la gestion financière;
 o
 assure, aux plans matériel et technique, la formation et le perfectionnement des collaborateurs et collaboratrices des services financiers et des
 responsables de ligne dans le domaine de la gestion financière;
-p * est responsable de la gestion des assurances du canton;
+p * est responsable de la gestion des assurances du canton et des achats
+centralisés de prestations d’assurance;
 q
 assure l’exécution de la péréquation financière ainsi que le calcul et la coordination de la compensation des charges;
 r
@@ -320,46 +305,39 @@ Intendance des impôts (ICI)
 1
 L'intendance des impôts
 a
-b*
-c*
-d
-e
-f
-g
-h
-i
-k*
-l
-m
-n*
-
-o*
 
 traite toutes les questions fiscales relevant du domaine d'activité de la Direction;
-est compétente pour le service juridique et la préparation de la législation
+b * est compétente pour le service juridique et la préparation de la législation
 dans son domaine d’attribution;
-procède à la taxation et à la perception des impôts directs du canton et
+c * procède à la taxation et à la perception des impôts directs du canton et
 des communes, y compris les impôts paroissiaux, ainsi que des impôts
 sur les successions et les donations;
+d
 procède, sur mandat de la Confédération, à la taxation et à la perception
 de l'impôt fédéral direct;
+e
 assure l'exécution des dispositions relatives à l'impôt anticipé;
+f
 procède à la perception des autres recettes du canton pour autant que
 cette perception ne soit pas attribuée à d'autres Directions ou offices;
+g
 représente le canton dans les procédures de poursuite pour dettes et de
 faillite;
+h
 représente le canton dans les procédures de taxation, de recours et de
 perception;
+i
 dresse la statistique fiscale en collaboration avec l'Administration des finances;
-est compétente pour les systèmes de registres d’impôts, de taxation et de
+k * est compétente pour les systèmes de registres d’impôts, de taxation et de
 perception du canton, et coordonne les sous-systèmes;
+l
 est responsable de la formation spécialisée des membres des commissions d'estimation des lettres de rente et émet des propositions quant à la
 nomination des membres desdites commissions;
-traite les cas de succession en déshérence;
-est compétente pour la coordination des communes dans le domaine fiscal et peut, d’entente avec les communes, offrir des services tels que la
+m traite les cas de succession en déshérence;
+n * est compétente pour la coordination des communes dans le domaine fiscal et peut, d’entente avec les communes, offrir des services tels que la
 gestion des registres des impôts et des taxes ainsi que la perception de
 taxes communales;
-met à la disposition des autorités cantonales compétentes les données
+o * met à la disposition des autorités cantonales compétentes les données
 fiscales qui leur sont nécessaires pour exécuter la législation fédérale et
 la législation spéciale, pour autant que ces dernières contiennent la base
 légale autorisant le transfert des données;
@@ -368,9 +346,7 @@ légale autorisant le transfert des données;
 
 8
 
-p*
-
-s’occupe, dans son domaine d’activité, de la planification des tâches et
+p * s’occupe, dans son domaine d’activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs ainsi que de la
 gestion des risques.
 2
@@ -400,7 +376,7 @@ g
 traite toutes les questions interdirectionnelles concernant le personnel;
 h * assure le paiement centralisé des traitements du personnel de l'administration cantonale et du personnel enseignant au moyen du système informatique du personnel, dans la mesure où les traitements du personnel
 enseignant ne sont pas gérés par le service compétent de la Direction de
-l'instruction publique;
+l’instruction publique et de la culture;
 i
 fait valoir les droits à remboursement qui relèvent de son domaine de
 compétence et les droits de recours;
@@ -420,9 +396,7 @@ assure la liaison entre le canton et la Caisse de pension bernoise;
 
 152.221.171
 
-p*
-
-prépare les affaires de la commission d'évaluation et en exécute les décisions;
+p * prépare les affaires de la commission d'évaluation et en exécute les décisions;
 q * s’occupe, dans son domaine d’activité, de la planification des tâches et
 des ressources, de leur exécution et des rapports y relatifs ainsi que de la
 gestion des risques;
@@ -777,6 +751,7 @@ Décision
 23.01.2019
 20.11.2019
 20.01.2021
+10.03.2021
 
 12
 Entrée en vigueur
@@ -823,6 +798,7 @@ Entrée en vigueur
 01.03.2019
 01.01.2020
 01.03.2021
+01.05.2021
 
 Elément
 
@@ -873,6 +849,7 @@ Art. 11 al. 3
 Art. 1 al. 1, o
 Art. 11 al. 1, b
 Art. 11 al. 2, c
+Art. 10 al. 1, h
 
 modifié
 modifié
@@ -914,6 +891,7 @@ abrogé
 abrogé
 introduit
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -961,6 +939,7 @@ modifié
 19-004
 19-080
 21-006
+21-026
 
 13
 
@@ -1202,6 +1181,7 @@ Art. 9 al. 1, p
 Art. 10 al. 1, c
 Art. 10 al. 1, f
 Art. 10 al. 1, h
+Art. 10 al. 1, h
 Art. 10 al. 1, k
 Art. 10 al. 1, m
 Art. 10 al. 1, m
@@ -1246,6 +1226,7 @@ Annexe 1
 27.04.2005
 16.12.2009
 29.10.1997
+10.03.2021
 16.12.2009
 27.04.2005
 24.01.2018
@@ -1291,6 +1272,7 @@ Entrée en vigueur
 01.07.2005
 01.03.2010
 01.01.1998
+01.05.2021
 01.03.2010
 01.07.2005
 01.03.2018
@@ -1351,6 +1333,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 abrogé
 abrogé
@@ -1383,6 +1366,7 @@ Contenu modifié
 05-35
 10-8
 97-98
+21-026
 10-8
 05-35
 18-012
@@ -1418,6 +1402,10 @@ Contenu modifié
 00-116
 04-86
 05-35
+
+15
+
+152.221.171
 
 1
 

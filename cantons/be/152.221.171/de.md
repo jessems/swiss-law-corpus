@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.171"
 title: "Verordnung über die Organisation und die Aufgaben der Finanzdirektion"
 lang: "de"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/201963/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/211122/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22689"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Verordnung
 über die Organisation und die Aufgaben der Finanzdirektion
 (Organisationsverordnung FIN; OrV FIN)
-vom 18.10.1995 (Stand 01.03.2021)
+vom 18.10.1995 (Stand 01.05.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Ge setzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
+gestützt auf Artikel 21, Artikel 25, Artikel 31 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
 Verwaltung1) (Organisationsgesetz, OrG),
 auf Antrag der Finanzdirektion,
 beschliesst:
@@ -29,28 +29,19 @@ Art. 1
 1
 Die Finanzdirektion
 a
-b*
-
-c
-d*
-
-e*
-f*
-g*
-
-1)
-
 leitet und koordiniert den Finanzhaushalt des Kantons;
-erarbeitet zuhanden des Regierungsrates die Grundsätze für die Finanzpolitik, die Steuerpolitik, die Personalpolitik, die Organisationsentwicklung,
+b * erarbeitet zuhanden des Regierungsrates die Grundsätze für die Finanzpolitik, die Steuerpolitik, die Personalpolitik, die Organisationsentwicklung,
 den Informatik- und Telekommunikationseinsatz und das Staatsbeitragswesen;
+c
 bereitet die Gesetzgebung im gesamten Gebiet ihrer Aufgaben vor;
-berät und unterstützt die Fachdienste der Direktionen und der Staatskanzlei in Finanz-, Personal-, Organisations-, Informatik-, Telekommunikationsund Statistikfragen sowie im Staatsbeitragswesen, erarbeitet direktionsübergreifende Massnahmen und leitet entsprechende direktionsübergreifende Koordinationsgremien;
-gibt zu den Geschäften des Regierungsrates, die den Finanzhaushalt
+d * berät und unterstützt die Fachdienste der Direktionen und der Staatskanzlei in Finanz-, Personal-, Organisations-, Informatik-, Telekommunikations- und Statistikfragen sowie im Staatsbeitragswesen, erarbeitet direktionsübergreifende Massnahmen und leitet entsprechende direktionsübergreifende Koordinationsgremien;
+e * gibt zu den Geschäften des Regierungsrates, die den Finanzhaushalt
 betreffen, vorgängig den Mitbericht nach Massgabe der Gesetzgebung
 über die Steuerung von Finanzen und Leistungen ab;
-erarbeitet den Voranschlag sowie den Aufgaben- und Finanzplan;
-ist verantwortlich für die fachliche und systemtechnische Haushaltsführung und erarbeitet den Geschäftsbericht, die Konzernrechnung sowie die
+f * erarbeitet den Voranschlag sowie den Aufgaben- und Finanzplan;
+g * ist verantwortlich für die fachliche und systemtechnische Haushaltsführung und erarbeitet den Geschäftsbericht, die Konzernrechnung sowie die
 entsprechende Hochrechnung;
+1)
 
 BSG 152.01
 * Änderungstabellen am Schluss des Erlasses
@@ -60,9 +51,7 @@ BSG 152.01
 
 2
 
-h*
-
-vollzieht den Finanzausgleich und berechnet und koordiniert den Lastenausgleich;
+h * vollzieht den Finanzausgleich und berechnet und koordiniert den Lastenausgleich;
 i * führt die Tresorerie und das Versicherungsmanagement des Kantons;
 k
 besorgt das Steuerwesen;
@@ -99,11 +88,8 @@ Organisationseinheiten (Abteilungen usw.). *
 Für die folgenden Sachgebiete werden dezentralisierte Zweigstellen der
 Zentralverwaltung gebildet:
 a
-b*
-
 Steuerveranlagung,
-Steuerinkasso.
-
+b * Steuerinkasso.
 Art. 3
 Unternehmen und Institutionen
 1
@@ -147,9 +133,7 @@ Fragen im Aufgabengebiet der Finanzdirektion, soweit die Entscheidungsbefugnis n
 
 Sie oder er erlässt eine Geschäftsordnung und regelt darin die Organisation
 der Finanzdirektion im Einzelnen, insbesondere *
-a*
-
-die Gliederung des Generalsekretariates und der Ämter in weitere Organisationseinheiten (Abteilungen usw.),
+a * die Gliederung des Generalsekretariates und der Ämter in weitere Organisationseinheiten (Abteilungen usw.),
 b * die Zuweisung der einzelnen Aufgaben an die Organisationseinheiten,
 c
 die Vertretungsbefugnisse und die Unterschriftenberechtigung,
@@ -251,8 +235,8 @@ e
 
 ist das Dienstleistungs- und Kompetenzzentrum für alle fachlichen und
 systemtechnischen Fragen der Haushaltsführung;
-unterstützt das Generalsekretariat bei der Vorbereitung der Gesetzgebung
-in den Bereichen der Steuerung von Finanzen und Leistungen und des Finanzausgleichs und erlässt die notwendigen fachlichen und organisatorischen Weisungen;
+unterstützt das Generalsekretariat bei der Vorbereitung der Gesetzgebung in den Bereichen der Steuerung von Finanzen und Leistungen und
+des Finanzausgleichs und erlässt die notwendigen fachlichen und organisatorischen Weisungen;
 erarbeitet und koordiniert direktionsübergreifende Massnahmen im Bereich der fachlichen und systemtechnischen Haushaltsführung;
 leitet direktionsübergreifende und direktionsinterne Koordinationsgremien
 im Konzernrechnungswesen;
@@ -280,7 +264,9 @@ führt die Konzernleistungsrechnung, bestehend aus den Produkten und
 den Produktgruppen, der Leistungserfassung und -zurechnung sowie der
 Leistungsverrechnung;
 l
-ist verantwortlich für die Tresorerie, den Vollzug des Zahlungsverkehrs sowie die Zahlungsbereitschaft und vollzieht die An- und Verkäufe von Beteiligungen;
+ist verantwortlich für die Tresorerie, den Vollzug des Zahlungsverkehrs
+sowie die Zahlungsbereitschaft und vollzieht die An- und Verkäufe von
+Beteiligungen;
 m * ist zuständig für das Finanzinformationssystem des Kantons und koordiniert die Subsysteme;
 n
 betreibt einen Beratungs- und Unterstützungsdienst für alle fachlichen und
@@ -308,9 +294,7 @@ bearbeitet alle in den Bereich der Finanzdirektion fallenden Steuerfragen;
 
 152.221.171
 
-b*
-
-ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in ihrem Geschäftskreis;
+b * ist zuständig für den Rechtsdienst und die Vorbereitung der Gesetzgebung in ihrem Geschäftskreis;
 c * veranlagt und bezieht die direkten Kantons- und Gemeindesteuern unter
 Einschluss der Kirchensteuern sowie die Erbschafts- und Schenkungssteuern;
 d
@@ -367,7 +351,7 @@ g
 bearbeitet alle direktionsübergreifenden Fragen im Personalwesen;
 h * stellt die zentrale Auszahlung der Gehälter des Personals der kantonalen
 Verwaltung und der Lehrkräfte, soweit diese nicht durch die zuständige
-Stelle der Erziehungsdirektion betreut werden, über das Personalinformationssystem sicher;
+Stelle der Bildungs- und Kulturdirektion betreut werden, über das Personalinformationssystem sicher;
 i
 macht die in seinem Verantwortungsbereich liegenden Rückerstattungsansprüche geltend und übt Regressrechte aus;
 k * überwacht den Personal- und Stellenetat des Kantons;
@@ -407,7 +391,8 @@ Es erfüllt die ihm in der besonderen Gesetzgebung zugewiesenen Aufgaben,
 namentlich *
 a
 
-im Bereich ICT: gemäss der Verordnung vom 24. Januar 2018 über die Informations-und Telekommunikationstechnik der Verwaltung (ICTV)1),
+im Bereich ICT: gemäss der Verordnung vom 24. Januar 2018 über die
+Informations-und Telekommunikationstechnik der Verwaltung (ICTV)1),
 b
 im Bereich des öffentlichen Beschaffungswesens: gemäss der Verordnung vom 5. November 2014 über die Organisation des öffentlichen Beschaffungswesens (OÖBV)2),
 c * im Bereich der amtlichen Register: gemäss dem Gesetz vom 10. März
@@ -736,6 +721,7 @@ Beschluss
 23.01.2019
 20.11.2019
 20.01.2021
+10.03.2021
 
 12
 Inkrafttreten
@@ -781,6 +767,7 @@ Inkrafttreten
 01.03.2019
 01.01.2020
 01.03.2021
+01.05.2021
 
 Element
 Art. 10 Abs. 1, q
@@ -825,6 +812,7 @@ Art. 11 Abs. 3
 Art. 1 Abs. 1, o
 Art. 11 Abs. 1, b
 Art. 11 Abs. 2, c
+Art. 10 Abs. 1, h
 
 Änderung
 geändert
@@ -866,6 +854,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -913,6 +902,7 @@ BAG-Fundstelle
 19-004
 19-080
 21-006
+21-026
 
 13
 
@@ -1148,6 +1138,7 @@ Art. 9 Abs. 1, p
 Art. 10 Abs. 1, c
 Art. 10 Abs. 1, f
 Art. 10 Abs. 1, h
+Art. 10 Abs. 1, h
 Art. 10 Abs. 1, k
 Art. 10 Abs. 1, m
 Art. 10 Abs. 1, m
@@ -1193,6 +1184,7 @@ Beschluss
 27.04.2005
 16.12.2009
 29.10.1997
+10.03.2021
 16.12.2009
 27.04.2005
 24.01.2018
@@ -1237,6 +1229,7 @@ Inkrafttreten
 01.07.2005
 01.03.2010
 01.01.1998
+01.05.2021
 01.03.2010
 01.07.2005
 01.03.2018
@@ -1293,6 +1286,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1325,6 +1319,7 @@ BAG-Fundstelle
 05-35
 10-8
 97-98
+21-026
 10-8
 05-35
 18-012
