@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordonnance de l'OFCOM du 18 novembre 2020 sur l'utilisation du spectre des fréquences de radiocommunication (OOUS)"
 short: "OOUS"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210101-fr-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM <br>sur l’utilisation du spectre des fréquences <br>d
 
 (OOUS)
 
-du 18 novembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
+du 18 novembre 2020 (Etat le 1<sup>er</sup> mai 2021)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -141,6 +141,8 @@ Annexe 1
 (art. 1, al. 1)
 
 # Utilisations de fréquences qui, en vertu de l’art. 8, al. 2, let. a, b et d, OUS, ne requièrent aucune concession, ni annonce préalable, ni certificat de capacité[^6]
+
+Version 2 du 23 mars 2021
 
 Annexe 2
 
@@ -269,5 +271,5 @@ Annexe 5
 [^3]: RS 784.10
 [^4]: RS 784.104
 [^5]: [RO 2007 1023 7087, 2009 1089 4231, 2011 5267, 2012 6573, 2015 2775 4979, 2016 1685, 2017 3203 7145, 2018 2689, 2019 989 2573 4247, 2020 1223 3565]
-[^6]: Le texte de l’annexe 1 n’est publié ni dans le RO ni dans le RS. Il peut être commandé gratuitement auprès de l’Office fédéral de la communication (OFCOM), section KF-FK, rue de l’Avenir 44, case postale 256, 2501 Bienne, ou être consulté à l’adresse www.ofcom.admin.ch > Fréquences et antennes > Utilisation des fréquences avec ou sans concessions.
+[^6]: Le texte de l’annexe 1 est publié dans le RO et dans le RS sous la forme d’un renvoi (art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles [RS 170.512]). Il peut être commandé gratuitement auprès de l’Office fédéral de la communication (OFCOM), section KF-FK, rue de l’Avenir 44, case postale 256, 2501 Bienne, ou être consulté à l’adresse www.ofcom.admin.ch > Fréquences et antennes > Utilisation des fréquences avec ou sans concessions.
 [^7]: Le texte des prescriptions d’examen peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne, ou à l’adresse Internet www.ofcom.admin.ch > Fréquences et antennes > Examens de radiocommunication.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Ordinanza dell'UFCOM del 18 novembre 2020 sull'utilizzazione dello spettro delle radiofrequenze (OUUS)"
 short: "OUUS"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210101-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFCOM<br>sull’utilizzazione dello spettro delle radiofrequenz
 
 (OUUS)
 
-del 18 novembre 2020 (Stato 1° gennaio 2021)
+del 18 novembre 2020 (Stato 1° maggio 2021)
 
 L’Ufficio federale delle comunicazioni (UFCOM),
 
@@ -142,6 +142,8 @@ Allegato 1
 
 # Utilizzazioni di frequenze che non richiedono né una concessione, né una notifica preliminare, né un certificato di capacità conformemente all’articolo 8 capoverso 2 lettere a, b e d OUS[^6]
 
+Edizione 2 del 23 marzo 2021
+
 Allegato 2
 
 (art. 4)
@@ -167,7 +169,7 @@ Allegato 3
 
 (art. 5)
 
-# Gamme di frequenze per la partecipazione alla radiocomunicazione <br>su imbarcazioni d’alto mare e su vie navigabili internazionali (navigazione sul Reno)
+# Gamme di frequenze per la partecipazione alla radiocomunicazione su imbarcazioni d’alto mare e su vie navigabili internazionali (navigazione sul Reno)
 
 | Destinazione d’uso | Gamma di frequenze | RIR |
 |---|---|---|
@@ -259,7 +261,7 @@ Allegato 5
 
 |  | Certificato di capacità | Edizione delle prescrizioni per l’esame |
 |---|---|---|
-| 1 | Certificato limitato per la navigazione da diporto<br>(*Short Range* *Certif**i**cate*) | 2 |
+| 1 | Certificato limitato per la navigazione da diporto<br>(*Short Range* *Certificate*) | 2 |
 | 2 | Certificato generale per la navigazione da diporto<br>(*Long Range* *Certificate*) | 3 |
 | 3 | Certificato di radiotelefonista OUC per le radiocomunicazioni della navigazione interna | 2 |
 | 4 | Certificato di capacità per radioamatori e certificato <br>per radioamatori principianti | 3 |
@@ -269,5 +271,5 @@ Allegato 5
 [^3]: RS 784.10
 [^4]: RS 784.104
 [^5]: [RU 2007 1023 7087, 2009 1089 4231, 2011 5267, 2012 6573, 2015 2775 4979, 2016 1685, 2017 3203 7145, 2018 2689, 2019 989 2573 4247, 2020 1223 3565]
-[^6]: Il testo dell’allegato 1 non è pubblicato né nella RU né nella RS. Può essere ordinato gratuitamente presso l’Ufficio federale delle comunicazioni (UFCOM), Sezione KF-FK, rue de l’Avenir 44, casella postale 256, 2501 Bienne oppure consultato all’indirizzo www.ufcom.admin.ch > Frequenze & antenne > Utilizzo delle frequenze con o senza concessioni.
+[^6]: Il testo dell’allegato 1 è pubblicato nella RU e nella RS mediante rimando (art. 5 cpv. 1 della legge del 18 giugno 2004 sulle pubblicazioni ufficiali [RS 170.512]). Può essere ordinato gratuitamente presso l’Ufficio federale delle comunicazioni (UFCOM), Sezione KF-FK, rue de l’Avenir 44, casella postale 256, 2501 Bienne oppure consultato all’indirizzo www.ufcom.admin.ch > Frequenze & antenne > Utilizzo delle frequenze con o senza concessioni.
 [^7]: Il testo delle prescrizioni d’esame è ottenibile presso l’UFCOM, Rue de l’Avenir 44, casella postale, 2501 Bienne, oppure all’indirizzo www.ufcom.admin.ch > Frequenze e antenne > Esami di radiocomunicazione.
