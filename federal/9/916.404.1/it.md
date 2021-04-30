@@ -4,8 +4,8 @@ sr: "916.404.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/775"
 title: "Ordinanza del 26 ottobre 2011 concernente la banca dati sul traffico di animali (Ordinanza BDTA)"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2011-775-20200701-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/775/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2011-775-20210501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Ordinanza<br>concernente la banca dati sul traffico di animali
 
 (Ordinanza BDTA)
 
-del 26 ottobre 2011 (Stato 1° luglio 2020)
+del 26 ottobre 2011 (Stato 1° maggio 2021)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 15*a* capoverso 4, 16 e 53 capoverso 1 della legge del 1° luglio 1966[^1] sulle epizoozie (LFE);<br>visti gli articoli 177 capoverso 1 e 185 capoversi 2 e 3 della legge del 29 aprile 1998[^2] sull’agricoltura (LAgr),[^3]
+visti gli articoli 15*a* capoverso 4, 16 e 53 capoverso 1 della legge del 1° luglio 1966[^1] sulle epizoozie (LFE);<br>visti gli articoli 177 capoverso 1 e 185 capoversi 2 e 3 della legge del <br>29 aprile 1998[^2] sull’agricoltura (LAgr),[^3]
 
 ordina:
 
@@ -195,9 +195,11 @@ Per le aziende detentrici di pollame da cortile con oltre 250 posti per gli anim
 
 <sup>2</sup> Per la stabulazione di un nuovo effettivo, i detentori di animali delle aziende detentrici di cui al capoverso 1 devono notificare al gestore i dati di cui all’allegato 1 numero 5.
 
+<sup>3</sup> Nelle loro notifiche i detentori di animali possono fornire anche indicazioni sugli edifici di stabulazione.[^44]
+
 ###### Art. 9 Notifica da parte di terzi
 
-<sup>1</sup> Le persone soggette all’obbligo di notifica ai sensi degli articoli 5–8 e 8*b* possono incaricare terzi di effettuare le notifiche, fatta eccezione per la notifica del cambiamento dello scopo d’utilizzo negli equidi di cui all’allegato 1 numero 3 lettera f.[^44]
+<sup>1</sup> Le persone soggette all’obbligo di notifica ai sensi degli articoli 5–8 e 8*b* possono incaricare terzi di effettuare le notifiche, fatta eccezione per la notifica del cambiamento dello scopo d’utilizzo negli equidi di cui all’allegato 1 numero 3 lettera f.[^45]
 
 <sup>2</sup> La persona soggetta all’obbligo di notifica deve notificare personalmente tale incarico al gestore. A tal fine, essa deve comunicargli il numero Agate delle persone incaricate.
 
@@ -205,31 +207,31 @@ Per le aziende detentrici di pollame da cortile con oltre 250 posti per gli anim
 
 <sup>4</sup> La persona incaricata di effettuare le notifiche deve notificare al gestore il proprio nome, indirizzo postale, indirizzo di posta elettronica, numero di telefono e la lingua per la corrispondenza, nonché le mutazioni di tali dati.
 
-###### Art. 10 Dati per l’esecuzione della legislazione sull’agricoltura[^45]
+###### Art. 10 Dati per l’esecuzione della legislazione sull’agricoltura[^46]
 
 <sup>1</sup>
 
 Ogni anno il gestore deve calcolare o determinare i dati seguenti secondo le indicazioni dell’UFAG sulla base dei dati di cui all’articolo 5 e salvarli nella banca dati:
 
 - a.
-  l’effettivo dei seguenti animali per categoria di animali calcolato secondo gli articoli 36 e 37 dell’ordinanza del 23 ottobre 2013[^46] sui pagamenti diretti (OPD):
+  l’effettivo dei seguenti animali per categoria di animali calcolato secondo gli articoli 36 e 37 dell’ordinanza del 23 ottobre 2013[^47] sui pagamenti diretti (OPD):
   - 1. animali della specie bovina, bufali ed equidi per azienda detentrice di animali in aziende annuali, d’estivazione e con pascoli comunitari, con un elenco di tutti i singoli animali,
   - 2. bisonti per azienda detentrice di animali in aziende annuali, con un elenco di tutti i singoli animali;
 - b. l’effettivo di animali della specie bovina, di bufali, bisonti ed equidi per categoria e azienda detentrice di animali il 1° gennaio (giorno di riferimento delle aziende annuali) in aziende annuali;
 - c. l’effettivo di animali della specie bovina, di bufali ed equidi per categoria e azienda detentrice di animali il 25 luglio (giorno di riferimento dell’estivazione) in aziende d’estivazione e con pascoli comunitari;
-- d. l’evoluzione dell’effettivo di animali della specie bovina, di bufali, bisonti ed equidi per categoria e azienda detentrice di animali durante i periodi di calcolo di cui all’articolo 36 OPD in aziende annuali, d’estivazione e con pascoli comunitari.[^47]
+- d. l’evoluzione dell’effettivo di animali della specie bovina, di bufali, bisonti ed equidi per categoria e azienda detentrice di animali durante i periodi di calcolo di cui all’articolo 36 OPD in aziende annuali, d’estivazione e con pascoli comunitari.[^48]
 
-<sup>2</sup> Per aziende annuali si intendono le aziende di cui all’articolo 6 OTerm[^48].[^49]
+<sup>2</sup> Per aziende annuali si intendono le aziende di cui all’articolo 6 OTerm[^49].[^50]
 
 ###### Art. 11 Rettifica di dati
 
-<sup>1</sup> Le persone soggette all’obbligo di notifica ai sensi degli articoli 5–8 e 8*b* e le persone incaricate ai sensi dell’articolo 9 possono chiedere al gestore, entro un anno dalla morte dell’animale, la rettifica dei dati che hanno notificato.[^50]
+<sup>1</sup> Le persone soggette all’obbligo di notifica ai sensi degli articoli 5–8 e 8*b* e le persone incaricate ai sensi dell’articolo 9 possono chiedere al gestore, entro un anno dalla morte dell’animale, la rettifica dei dati che hanno notificato.[^51]
 
-<sup>2</sup> ...[^51]
+<sup>2</sup> ...[^52]
 
-<sup>3</sup> Le domande di rettifica di dati di cui all’allegato 1 numero 1 lettere c–e, nonché numero 2 lettere b e c devono essere corredate dei certificati di accompagnamento di cui all’articolo 12 OFE[^52].
+<sup>3</sup> Le domande di rettifica di dati di cui all’allegato 1 numero 1 lettere c–e, nonché numero 2 lettere b e c devono essere corredate dei certificati di accompagnamento di cui all’articolo 12 OFE[^53].
 
-# Sezione 3: Diritti di accesso e collegamento con altri sistemi d’informazione[^53]
+# Sezione 3: Diritti di accesso e collegamento con altri sistemi d’informazione[^54]
 
 ###### Art. 12 Diritto generale
 
@@ -239,31 +241,31 @@ Chiunque può consultare i dati concernenti la propria persona nonché:
 
 - a. la storia di ogni singolo animale;
 - b. le informazioni dettagliate relative a ogni singolo animale;
-- c.[^54] per animali della specie bovina, bufali e bisonti: lo stato sanitario riguardo alla BVD, lo stato della storia dell’animale e la data di nascita di ogni singolo animale;
-- c<sup>bis</sup>.[^55] per gli equidi: scopo d’utilizzo giusta l’articolo 15 OMVet[^56];
-- c<sup>ter</sup>.[^57] per gli animali delle specie ovina e caprina: lo stato della storia dell’animale e la data di nascita di ogni singolo animale;
-- d.[^58] per aziende detentrici di animali della specie bovina, bufali o bisonti: lo stato sanitario riguardo alla BVD di un’azienda detentrice;
-- e.[^59] per le aziende agricole detentrici di animali di cui all’articolo 11 OTerm[^60]: l’appartenenza territoriale.
+- c.[^55] per animali della specie bovina, bufali e bisonti: lo stato sanitario riguardo alla BVD, lo stato della storia dell’animale e la data di nascita di ogni singolo animale;
+- c<sup>bis</sup>.[^56] per gli equidi: scopo d’utilizzo giusta l’articolo 15 OMVet[^57];
+- c<sup>ter</sup>.[^58] per gli animali delle specie ovina e caprina: lo stato della storia dell’animale e la data di nascita di ogni singolo animale;
+- d.[^59] per aziende detentrici di animali della specie bovina, bufali o bisonti: lo stato sanitario riguardo alla BVD di un’azienda detentrice;
+- e.[^60] per le aziende agricole detentrici di animali di cui all’articolo 11 OTerm[^61]: l’appartenenza territoriale.
 
-<sup>2</sup> ...[^61]
+<sup>2</sup> ...[^62]
 
-<sup>2bis</sup> ...[^62]
+<sup>2bis</sup> ...[^63]
 
-<sup>3</sup> Il numero BDTA dell’azienda detentrice di animali funge da codice per la consultazione dei dati di cui al capoverso 1 lettera d. Il numero d’identificazione dell’animale o il numero del microchip dell’animale funge da codice per la consultazione degli altri dati di cui al capoverso 1. L’utente si procura autonomamente tali codici.[^63]
+<sup>3</sup> Il numero BDTA dell’azienda detentrice di animali funge da codice per la consultazione dei dati di cui al capoverso 1 lettera d. Il numero d’identificazione dell’animale o il numero del microchip dell’animale funge da codice per la consultazione degli altri dati di cui al capoverso 1. L’utente si procura autonomamente tali codici.[^64]
 
-###### Art. 12a[^64] Persone soggette all’obbligo di notifica e incaricate
+###### Art. 12a[^65] Persone soggette all’obbligo di notifica e incaricate
 
-<sup>1</sup> Le persone soggette all’obbligo di notifica ai sensi degli articoli 5–8 e 8*b* e le persone incaricate ai sensi dell’articolo 9 possono registrare online i dati che sono tenute a notificare nella banca dati. Per le notifiche concernenti gli equidi si applica l’articolo 15*e* capoverso 7 OFE[^65].
+<sup>1</sup> Le persone soggette all’obbligo di notifica ai sensi degli articoli 5–8 e 8*b* e le persone incaricate ai sensi dell’articolo 9 possono registrare online i dati che sono tenute a notificare nella banca dati. Per le notifiche concernenti gli equidi si applica l’articolo 15*e* capoverso 7 OFE[^66].
 
 <sup>2</sup> Essi possono cancellare online entro 10 giorni i dati che hanno notificato, fatta eccezione per la notifica del cambiamento dello scopo di utilizzo negli equidi di cui all’allegato 1 numero 3 lettera f.
 
 <sup>3</sup> I macelli possono modificare online entro 30 giorni dalla macellazione il numero BDTA del richiedente di cui all’allegato 1 numero 1 lettera e punto 7, numero 3 lettera j punto 5 o numero 4 lettera g.
 
-###### Art. 13[^66] Organi competenti nonché aziende, organizzazioni e organi di controllo coinvolti
+###### Art. 13[^67] Organi competenti nonché aziende, organizzazioni e organi di controllo coinvolti
 
 <sup>1</sup>
 
-Per svolgere i loro compiti, gli organi sottoelencati hanno accesso come segue ai dati di cui agli articoli 4–8 e 8*b* nonché a quelli registrati nella banca dati in base alle domande ai sensi dell’articolo 2 capoverso 4 dell’ordinanza del 10 novembre 2004[^67] concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale:
+Per svolgere i loro compiti, gli organi sottoelencati hanno accesso come segue ai dati di cui agli articoli 4–8 e 8*b* nonché a quelli registrati nella banca dati in base alle domande ai sensi dell’articolo 2 capoverso 4 dell’ordinanza del 10 novembre 2004[^68] concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale:
 
 - a. l’UFAG può trattare i dati;
 - b. l’Ufficio federale della sicurezza alimentare e di veterinaria, l’Ufficio federale di statistica, l’Ufficio federale per l’approvvigionamento economico del Paese, l’Ufficio federale del consumo, lʼAmministrazione federale delle dogane e lʼIstituto svizzero per gli agenti terapeutici possono acquisire i dati presso il gestore e utilizzarli;
@@ -277,49 +279,48 @@ Per svolgere i loro compiti, gli organi sottoelencati hanno accesso come segue a
 
 Le organizzazioni di allevamento, di produttori e di produzione con label, nonché i servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare i seguenti dati concernenti i loro affiliati:
 
-- a.[^68] numero BDTA, ubicazione e coordinate geografiche delle aziende detentrici di animali, numero del Comune nonché tipo di azienda detentrice di animali secondo l’articolo 6 lettera o OFE[^69];
-- a<sup>bis</sup>.[^70] elenco dei numeri d’identificazione degli animali che si trovano o si sono trovati in un’azienda detentrice di animali;
-- b.[^71] nome, indirizzo e numero cantonale d’identificazione dei detentori di animali;
+- a.[^69] numero BDTA, ubicazione e coordinate geografiche delle aziende detentrici di animali, numero del Comune nonché tipo di azienda detentrice di animali secondo l’articolo 6 lettera o OFE[^70];
+- a<sup>bis</sup>.[^71] elenco dei numeri d’identificazione degli animali che si trovano o si sono trovati in un’azienda detentrice di animali;
+- b.[^72] nome, indirizzo e numero cantonale d’identificazione dei detentori di animali;
 - c. numeri di marche auricolari fornite dal gestore agli affiliati dell’organizzazione interessata;
-- d.[^72] per animali delle specie bovina, ovina e caprina, bufali e bisonti: storia e informazioni dettagliate riguardanti tutti gli animali che si trovano o si sono trovati nelle aziende detentrici di animali dei loro affiliati;
-- e.[^73] per animali della specie suina: dati di cui all’allegato 1 numero 2 riguardanti i gruppi di animali che si trovano o si sono trovati nelle aziende detentrici di animali dei loro affiliati;
+- d.[^73] per animali delle specie bovina, ovina e caprina, bufali e bisonti: storia e informazioni dettagliate riguardanti tutti gli animali che si trovano o si sono trovati nelle aziende detentrici di animali dei loro affiliati;
+- e.[^74] per animali della specie suina: dati di cui all’allegato 1 numero 2 riguardanti i gruppi di animali che si trovano o si sono trovati nelle aziende detentrici di animali dei loro affiliati;
 - f. per equidi: nome e indirizzo del proprietario;
-- g.[^74] per gli equidi: informazioni dettagliate, storia dell’animale e dati di cui all’allegato 1 numero 3 riguardanti tutti gli equidi registrati presso l’organizzazione interessata;
-- h.[^75] ...
+- g.[^75] per gli equidi: informazioni dettagliate, storia dell’animale e dati di cui all’allegato 1 numero 3 riguardanti tutti gli equidi registrati presso l’organizzazione interessata;
+- h.[^76] ...
 
 <sup>2</sup> Le organizzazioni di allevamento, di produttori e di produzione con label, nonché i servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare i dati concernenti le relazioni postali o bancarie dei loro affiliati, purché questi ultimi abbiano dato il loro consenso scritto.
 
-<sup>3</sup> Le organizzazioni di allevamento, di produttori e di produzione con label, nonché i servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare gli altri dati di cui agli articoli 4–8 e 8*b* concernenti i loro affiliati, purché questi ultimi non lo abbiano vietato per scritto.[^76]
+<sup>3</sup> Le organizzazioni di allevamento, di produttori e di produzione con label, nonché i servizi d’igiene veterinaria possono acquisire presso il gestore e utilizzare gli altri dati di cui agli articoli 4–8 e 8*b* concernenti i loro affiliati, purché questi ultimi non lo abbiano vietato per scritto.[^77]
 
-###### Art. 15[^77]
+###### Art. 15[^78]
 
 ###### Art. 16 Persone autorizzate a consultare i dati
 
 <sup>1</sup>
 
-I detentori di animali, inclusi i macelli, possono ottenere dal gestore, consultare e utilizzare i seguenti dati:[^78]
+I detentori di animali, inclusi i macelli, possono ottenere dal gestore, consultare e utilizzare i seguenti dati:[^79]
 
 - a. dati riguardanti la propria azienda detentrice di animali;
 - b. elenco del proprio effettivo di animali allo stato attuale o anteriore;
 - c.
-  i seguenti dati riguardanti gli animali che si trovano o si sono trovati nella loro azienda detentrice di animali:[^79]
+  i seguenti dati riguardanti gli animali che si trovano o si sono trovati nella loro azienda detentrice di animali:[^80]
   - 1. storia dell’animale,
   - 2. informazioni dettagliate sull’animale,
-  - 3.[^80] per animali della specie bovina, bufali e bisonti: lo stato sanitario riguardo alla BVD,
-  - 4.[^81] ...
+  - 3.[^81] per animali della specie bovina, bufali e bisonti: lo stato sanitario riguardo alla BVD,
+  - 4.[^82] ...
 
 <sup>1bis</sup>
 
-I detentori presso i quali si è trovato l’animale, il macello nonché un eventuale beneficiario di cessione ai sensi dell’articolo 24 dell’ordinanza del 26 novembre 2003[^82] sul bestiame da macello (OBM) possono consultare, ottenere dal gestore e utilizzare i seguenti dati:
+I detentori presso i quali si è trovato l’animale, il macello nonché un eventuale beneficiario di cessione ai sensi dell’articolo 24 dell’ordinanza del 26 novembre 2003[^83] sul bestiame da macello (OBM) possono consultare, ottenere dal gestore e utilizzare i seguenti dati:
 
 - a. i risultati della classificazione neutrale della qualità di cui all’articolo 3 capoverso 1 OBM;
 - b. il peso alla macellazione e il valore L*;
-- c.[^83] i risultati del controllo degli animali da macello e del controllo delle carni in riferimento alla loro commestibilità.[^84]
-- [tab]
+- c.[^84] i risultati del controllo degli animali da macello e del controllo delle carni in riferimento alla loro commestibilità.[^85]
 
 <sup>2</sup>
 
-I proprietari di equidi possono ottenere dal gestore, consultare e utilizzare i seguenti dati:[^85]
+I proprietari di equidi possono ottenere dal gestore, consultare e utilizzare i seguenti dati:[^86]
 
 - a. elenco del proprio effettivo di animali allo stato attuale o anteriore;
 - b.
@@ -327,23 +328,23 @@ I proprietari di equidi possono ottenere dal gestore, consultare e utilizzare i 
   - 1. storia dell’animale,
   - 2. informazioni dettagliate sull’animale.
 
-<sup>3</sup> Le persone che effettuano l’identificazione di equidi nonché i servizi preposti al rilascio del passaporto possono ottenere dal gestore, consultare e utilizzare le informazioni dettagliate riguardanti gli equidi.[^86]
+<sup>3</sup> Le persone che effettuano l’identificazione di equidi nonché i servizi preposti al rilascio del passaporto possono ottenere dal gestore, consultare e utilizzare le informazioni dettagliate riguardanti gli equidi.[^87]
 
 ###### Art. 17 Persone incaricate
 
 <sup>1</sup> Le persone incaricate di cui all’articolo 9 possono consultare gli stessi dati, acquisirli presso lo stesso gestore e utilizzarli come le persone di cui all’articolo 16.
 
-<sup>2</sup> ...[^87]
+<sup>2</sup> ...[^88]
 
-###### Art. 18[^88] Consultazione a fini zootecnici o di ricerca scientifica
+###### Art. 18[^89] Consultazione a fini zootecnici o di ricerca scientifica
 
 Su richiesta, l’UFAG può autorizzare terzi a consultare dati, a fini zootecnici o di ricerca scientifica, sempre che l’utente si impegni per scritto a osservare le disposizioni sulla protezione dei dati.
 
-###### Art. 18a[^89] Collegamento con il sistema d’informazione sugli antibiotici nella medicina veterinaria
+###### Art. 18a[^90] Collegamento con il sistema d’informazione sugli antibiotici nella medicina veterinaria
 
-Il sistema d’informazione sugli antibiotici nella medicina veterinaria secondo l’ordinanza del 31 ottobre 2018[^90] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria può accedere ai dati sulle aziende di detenzione e sugli animali contenuti nella banca dati.
+Il sistema d’informazione sugli antibiotici nella medicina veterinaria secondo l’ordinanza del 31 ottobre 2018[^91] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria può accedere ai dati sulle aziende di detenzione e sugli animali contenuti nella banca dati.
 
-###### Art. 18b[^91] Collegamento con il sistema d’informazione sui risultati del controllo degli animali da macello e del controllo delle carni
+###### Art. 18b[^92] Collegamento con il sistema d’informazione sui risultati del controllo degli animali da macello e del controllo delle carni
 
 Fleko può accedere dalla banca dati ai dati sulle persone, sulle aziende detentrici di animali e sugli animali nonché sulle notifiche di macellazione.
 
@@ -361,31 +362,31 @@ Fleko può accedere dalla banca dati ai dati sulle persone, sulle aziende detent
 
 <sup>2</sup> Il gestore assegna a ogni azienda detentrice di animali un numero BDTA.
 
-<sup>2bis</sup> Assegna a ogni azienda agricola detentrice di animali secondo l’articolo 11 OTerm[^92] l’appartenenza territoriale dell’azienda detentrice di animali.[^93]
+<sup>2bis</sup> Assegna a ogni azienda agricola detentrice di animali secondo l’articolo 11 OTerm[^93] l’appartenenza territoriale dell’azienda detentrice di animali.[^94]
 
-<sup>3</sup> Verifica la completezza e la plausibilità dei dati di cui agli articoli 5–8 e 8*b* nonché delle domande di cui all’articolo 2 capoverso 4 dell’ordinanza del 10 novembre 2004<sup>[^94]</sup> concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale. Informa la persona che ha notificato i dati incompleti e non plausibili, dandole la possibilità di completarli o di chiarirli.[^95]
+<sup>3</sup> Verifica la completezza e la plausibilità dei dati di cui agli articoli 5–8 e 8*b* nonché delle domande di cui all’articolo 2 capoverso 4 dell’ordinanza del 10 novembre 2004<sup>[^95]</sup> concernente l’assegnazione di contributi ai costi per l’eliminazione dei sottoprodotti di origine animale. Informa la persona che ha notificato i dati incompleti e non plausibili, dandole la possibilità di completarli o di chiarirli.[^96]
 
-<sup>4</sup> Gestisce un help-desk per i detentori di animali, in particolare allo scopo di fornire informazioni sul traffico di animali, assistenza per la correzione dei dati e consulenza.[^96]
+<sup>4</sup> Gestisce un help-desk per i detentori di animali, in particolare allo scopo di fornire informazioni sul traffico di animali, assistenza per la correzione dei dati e consulenza.[^97]
 
 <sup>5</sup> Pubblica analisi dei dati sugli animali registrati nella banca dati. In tale ambito, i dati devono essere presentati in modo da evitare che si possa risalire alle singole aziende detentrici di animali, alle organizzazioni di allevamento, di produttori o di produzione con label, nonché ai servizi d’igiene veterinaria. Le pubblicazioni corrispondenti devono essere accessibili al pubblico.
 
-<sup>6</sup> Dopo ogni notifica relativa a un animale delle specie bovina, ovina e caprina, a un bufalo o a un bisonte il gestore aggiorna lo stato della storia dell’animale in questione.[^97]
+<sup>6</sup> Dopo ogni notifica relativa a un animale delle specie bovina, ovina e caprina, a un bufalo o a un bisonte il gestore aggiorna lo stato della storia dell’animale in questione.[^98]
 
 ###### Art. 21 Compiti del gestore per l’esecuzione della legislazione sull’agricoltura
 
 <sup>1</sup>
 
-Entro 15 giorni dal termine dei periodi di calcolo di cui all’articolo 36 OPD[^98], il gestore mette a disposizione dei detentori di animali per via elettronica un elenco degli animali della specie bovina, dei bufali, dei bisonti e degli equidi in loro possesso. Tale elenco deve contenere:
+Entro 15 giorni dal termine dei periodi di calcolo di cui all’articolo 36 OPD[^99], il gestore mette a disposizione dei detentori di animali per via elettronica un elenco degli animali della specie bovina, dei bufali, dei bisonti e degli equidi in loro possesso. Tale elenco deve contenere:
 
 - a. i dati di cui all’articolo 10 capoverso 1 lettere a e b;
 - b. per gli animali della specie bovina, i bufali e i bisonti i dati sul tipo di utilizzazione ai sensi del capoverso 3;
-- c. per gli equidi i dati sullo scopo di utilizzo in virtù dell’articolo 15 OMVet[^99].[^100]
+- c. per gli equidi i dati sullo scopo di utilizzo in virtù dell’articolo 15 OMVet[^100].[^101]
 
 <sup>2</sup> Mette a disposizione degli organi cantonali competenti, dell’UFAG e dell’Ufficio federale di statistica i dati di cui all’articolo 10 conformemente alle indicazioni dell’UFAG.
 
 <sup>3</sup>
 
-Per gli animali della specie bovina, i bufali e i bisonti, egli determina il tipo di utilizzazione della madre:[^101]
+Per gli animali della specie bovina, i bufali e i bisonti, egli determina il tipo di utilizzazione della madre:[^102]
 
 - a. al primo parto e all’importazione a seconda del tipo di utilizzazione dell’azienda detentrice di animali;
 - b. all’entrata a seconda del precedente tipo di utilizzazione dell’animale.
@@ -395,24 +396,24 @@ Per gli animali della specie bovina, i bufali e i bisonti, egli determina il tip
 Il gestore mette a disposizione dei detentori di animali, degli organi competenti nonché di aziende, organizzazioni e organi di controllo coinvolti di cui all’articolo 13 uno strumento con cui, per un periodo a loro scelta di un anno al massimo, possono determinare:
 
 - a. l’effettivo di animali della specie bovina, di bufali, bisonti ed equidi per categoria di animali in unità di bestiame grosso; e
-- b. per l’alpeggio e l’estivazione, l’effettivo di animali della specie bovina, di bufali ed equidi per categoria di animali in carichi normali.[^102]
+- b. per l’alpeggio e l’estivazione, l’effettivo di animali della specie bovina, di bufali ed equidi per categoria di animali in carichi normali.[^103]
 
-<sup>5</sup> Garantisce che le aziende dedite alla trasformazione e al commercio della carne intenzionate a presentare una domanda di attribuzione di quote del contingente secondo l’articolo 24*b* OBM[^103] possano registrarsi nella BDTA e assegna loro un numero BDTA. Con la domanda devono essere notificati il nome, l’indirizzo, il numero di telefono e la lingua per la corrispondenza.[^104]
+<sup>5</sup> Garantisce che le aziende dedite alla trasformazione e al commercio della carne intenzionate a presentare una domanda di attribuzione di quote del contingente secondo l’articolo 24*b* OBM[^104] possano registrarsi nella BDTA e assegna loro un numero BDTA. Con la domanda devono essere notificati il nome, l’indirizzo, il numero di telefono e la lingua per la corrispondenza.[^105]
 
-<sup>6</sup> Garantisce che le domande per l’ottenimento di quote del contingente secondo l’articolo 24*b* OBM possano essere presentate alla BDTA mediante il portale Internet di Agate.[^105]
+<sup>6</sup> Garantisce che le domande per l’ottenimento di quote del contingente secondo l’articolo 24*b* OBM possano essere presentate alla BDTA mediante il portale Internet di Agate.[^106]
 
 <sup>7</sup>
 
 Per ciascun periodo di calcolo, per permesso generale d’importazione (PGI), rileva i seguenti dati e li trasmette all’UFAG entro il 7 settembre precedente l’inizio del periodo di contingentamento:
 
 - a. il numero di animali macellati secondo l’articolo 24*a* OBM;
-- b. il PGI dell’avente diritto a una quota di contingente secondo l’articolo 14 dell’ordinanza del 26 ottobre 2011[^106] sulle importazioni agricole.[^107]
+- b. il PGI dell’avente diritto a una quota di contingente secondo l’articolo 14 dell’ordinanza del 26 ottobre 2011[^107] sulle importazioni agricole.[^108]
 
-<sup>8</sup> Mette a disposizione dell’organizzazione incaricata della classificazione neutrale della qualità di cui all’articolo 3 OBM i risultati di tale classificazione della qualità.[^108]
+<sup>8</sup> Mette a disposizione dell’organizzazione incaricata della classificazione neutrale della qualità di cui all’articolo 3 OBM i risultati di tale classificazione della qualità.[^109]
 
 ###### Art. 22 Compiti del gestore nel settore degli equidi
 
-<sup>1</sup> Il gestore attribuisce ad ogni equide un codice UELN in base alla notifica di nascita. Le deroghe per le organizzazioni riconosciute all’estero sono disciplinate dall’articolo 15*f* OFE[^109].[^110]
+<sup>1</sup> Il gestore attribuisce ad ogni equide un codice UELN in base alla notifica di nascita. Le deroghe per le organizzazioni riconosciute all’estero sono disciplinate dall’articolo 15*f* OFE[^110].[^111]
 
 <sup>2</sup>
 
@@ -420,8 +421,8 @@ Trasmette al proprietario e al detentore di animali, in seguito alla notifica di
 
 - a. l’UELN attribuito all’animale;
 - b. i dati registrati di cui all’allegato 1 numero 3 lettera a;
-- c.[^111] unʼindicazione sullʼulteriore modo di procedere riguardante lʼidentificazione (art. 15*a* cpv. 1 OFE) e il rilascio del passaporto (art. 15*c* cpv. 1 OFE);
-- d.[^112] una sezione per l’adempimento dell’obbligo di comunicazione in caso di cambiamento del detentore di cui all’articolo 23 OMVet[^113] e della dichiarazione sanitaria di cui all’articolo 24 OMCC[^114].
+- c.[^112] unʼindicazione sullʼulteriore modo di procedere riguardante lʼidentificazione (art. 15*a* cpv. 1 OFE) e il rilascio del passaporto (art. 15*c* cpv. 1 OFE);
+- d.[^113] una sezione per l’adempimento dell’obbligo di comunicazione in caso di cambiamento del detentore di cui all’articolo 23 OMVet[^114] e della dichiarazione sanitaria di cui all’articolo 24 OMCC[^115].
 
 <sup>3</sup>
 
@@ -431,7 +432,7 @@ Trasmette all’Organizzazione del lavoro Mestieri legati al cavallo i seguenti 
 - b. il nome, l’indirizzo, il numero di telefono e l’indirizzo e-mail del detentore di animali;
 - c. il numero di equidi presenti nell’azienda detentrice di animali;
 - d. il numero di equidi di età superiore a 195 giorni che si trovano nell’azienda detentrice di animali;
-- e. il numero di equidi per i quali il proprietario non ha notificato il cambio di azienda detentrice di animali.[^115]
+- e. il numero di equidi per i quali il proprietario non ha notificato il cambio di azienda detentrice di animali.[^116]
 
 ###### Art. 23 Notifica in caso di sospetto di infrazione
 
@@ -453,9 +454,9 @@ Trasmette all’Organizzazione del lavoro Mestieri legati al cavallo i seguenti 
 
 <sup>1</sup> Il gestore raccoglie le ordinazioni di marche auricolari che poi consegna ai detentori di animali.
 
-<sup>2</sup> Prepara i passaporti per gli animali della specie bovina, i bufali e i bisonti destinati all’esportazione.[^116]
+<sup>2</sup> Prepara i passaporti per gli animali della specie bovina, i bufali e i bisonti destinati all’esportazione.[^117]
 
-<sup>3</sup> Rilascia i passaporti di base per equidi e, su richiesta, li mette a disposizione dei servizi preposti al rilascio di passaporti di cui allʼarticolo 15*d*<sup>bis</sup> capoverso 2 OFE[^117].[^118]
+<sup>3</sup> Rilascia i passaporti di base per equidi e, su richiesta, li mette a disposizione dei servizi preposti al rilascio di passaporti di cui allʼarticolo 15*d*<sup>bis</sup> capoverso 2 OFE[^118].[^119]
 
 <sup>4</sup> In caso di cambiamento dello scopo d’utilizzo di un equide da animale da reddito ad animale domestico, recapita al proprietario il corrispondente autoadesivo da incollare sul passaporto.
 
@@ -470,7 +471,7 @@ Oltre ai dati di cui agli articoli 4–11 il gestore può trattare ulteriori dat
 - c. tipo di produzione;
 - d. stato sanitario dell’azienda detentrice e stato di salute degli animali;
 - e. somministrazione di medicamenti;
-- f.[^119] classificazione neutrale della qualità, peso alla macellazione e valore L* delle carcasse di animali.
+- f.[^120] classificazione neutrale della qualità, peso alla macellazione e valore L* delle carcasse di animali.
 
 <sup>2</sup> Per il trattamento di dati di cui al capoverso 1 il gestore conclude un contratto con terzi. Il contratto deve essere sottoposto per approvazione all’UFAG prima della firma.
 
@@ -484,13 +485,13 @@ Oltre ai dati di cui agli articoli 4–11 il gestore può trattare ulteriori dat
 
 <sup>2</sup> Può eseguire controlli presso il gestore senza preavviso.
 
-<sup>3</sup> LʼUfficio federale della sicurezza alimentare e di veterinaria stabilisce il genere di controlli che gli organi incaricati dellʼesecuzione della legislazione sulle epizoozie sono tenuti a effettuare presso le aziende detentrici di animali.[^120]
+<sup>3</sup> LʼUfficio federale della sicurezza alimentare e di veterinaria stabilisce il genere di controlli che gli organi incaricati dellʼesecuzione della legislazione sulle epizoozie sono tenuti a effettuare presso le aziende detentrici di animali.[^121]
 
-<sup>4</sup> I controlli si basano sull’ordinanza del 27 maggio 2020<sup>[^121]</sup> sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^122]
+<sup>4</sup> I controlli si basano sull’ordinanza del 27 maggio 2020<sup>[^122]</sup> sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^123]
 
-<sup>4bis</sup> ...[^123]
+<sup>4bis</sup> ...[^124]
 
-<sup>5</sup> ...[^124]
+<sup>5</sup> ...[^125]
 
 ###### Art. 28 Abrogazione e modifica del diritto vigente
 
@@ -498,11 +499,11 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 ###### Art. 29 Disposizione transitoria
 
-<sup>1</sup> Il proprietario di equidi vivi che al 30 novembre 2013 non è ancora registrato nella banca dati deve farsi registrare presso il gestore della banca dati secondo l’articolo 8 capoverso 1.[^125]
+<sup>1</sup> Il proprietario di equidi vivi che al 30 novembre 2013 non è ancora registrato nella banca dati deve farsi registrare presso il gestore della banca dati secondo l’articolo 8 capoverso 1.[^126]
 
 <sup>2</sup>
 
-Per gli equidi in vita al 30 novembre 2013 che non sono ancora registrati nella banca dati il proprietario deve notificare al gestore, entro il 30 novembre 2013, i seguenti dati:[^126]
+Per gli equidi in vita al 30 novembre 2013 che non sono ancora registrati nella banca dati il proprietario deve notificare al gestore, entro il 30 novembre 2013, i seguenti dati:[^127]
 
 - a. numero Agate del proprietario;
 - b. numero BDTA dell’azienda detentrice di animali;
@@ -511,17 +512,17 @@ Per gli equidi in vita al 30 novembre 2013 che non sono ancora registrati nella 
 - e. se disponibile, UELN dell’animale;
 - f. se disponibile, numero di microchip;
 - g. razza, colore e sesso dell’animale;
-- h.[^127] scopo d’utilizzo (animale da reddito, animale domestico) di cui all’articolo 15 OMVet[^128];
+- h.[^128] scopo d’utilizzo (animale da reddito, animale domestico) di cui all’articolo 15 OMVet[^129];
 - i. specie (cavallo, asino, mulo, bardotto);
 - j. se per l’equide è già stato rilasciato un passaporto per equide.
 
 <sup>3</sup> Se dev’essere notificato un evento secondo l’allegato 1 numero 3, questo equide va registrato preliminarmente.
 
-###### Art. 29a[^129] Disposizione transitoria della modifica del 23 ottobre 2013
+###### Art. 29a[^130] Disposizione transitoria della modifica del 23 ottobre 2013
 
 Per la determinazione dei dati sugli animali di aziende annuali per il 2014 è determinante il periodo di calcolo dal 1° maggio 2013 al 30 aprile 2014. Il giorno di riferimento è il 2 maggio 2014.
 
-###### Art. 29b[^130] Disposizione transitoria della modifica del 25 aprile 2018
+###### Art. 29b[^131] Disposizione transitoria della modifica del 25 aprile 2018
 
 <sup>1</sup>
 
@@ -532,9 +533,9 @@ Per gli animali delle specie ovina o caprina in vita al 1° gennaio 2020 che non
 - c. razza e sesso dell’animale;
 - d. data della notifica.
 
-<sup>1bis</sup> Gli animali devono essere marchiati a posteriori entro il 31 dicembre 2022 con una seconda marca auricolare.[^131]
+<sup>1bis</sup> Gli animali devono essere marchiati a posteriori entro il 31 dicembre 2022 con una seconda marca auricolare.[^132]
 
-<sup>2</sup> Se dev’essere notificato un evento secondo l’allegato 1 numero 4, gli animali vanno registrati preliminarmente. Inoltre, gli animali della specie ovina devono preliminarmente essere marchiati a posteriori con una seconda marca auricolare.[^132]
+<sup>2</sup> Se dev’essere notificato un evento secondo l’allegato 1 numero 4, gli animali vanno registrati preliminarmente. Inoltre, gli animali della specie ovina devono preliminarmente essere marchiati a posteriori con una seconda marca auricolare.[^133]
 
 ###### Art. 30 Entrata in vigore
 
@@ -588,7 +589,7 @@ Per animali della specie bovina, bufali e bisonti devono essere notificati i seg
   - 3. numero d’identificazione dell’animale,
   - 4. data di macellazione,
   - 5. data della notifica,
-  - 6. esito della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM[^133], se rilevato,
+  - 6. esito della classificazione neutrale della qualità ai sensi dell’articolo 3 capoverso 1 OBM[^134], se rilevato,
   - 7. numero BDTA del richiedente, se la macellazione deve essere fatta valere nell’ambito di una domanda per l’ottenimento di quote del contingente di cui all’articolo 24*b* OBM;
 - f.
   alla morte di un animale:
@@ -675,7 +676,7 @@ Per gli equidi devono essere notificati i seguenti dati:
   - 7. eventuale castrazione conformemente al passaporto per equide,
   - 8. data d’importazione,
   - 9.
-    scopo di utilizzo di cui all’articolo 15 OMVet[^134]:
+    scopo di utilizzo di cui all’articolo 15 OMVet[^135]:
     - – animale da reddito
     - – animale domestico conformemente al passaporto per equide,
   - 10. specie (cavallo, asino, mulo, bardotto),
@@ -801,11 +802,11 @@ Per animali delle specie ovina e caprina devono essere notificati i seguenti dat
 
 Per il pollame da cortile devono essere notificati i seguenti dati:
 
-- a. il numero BDTA dell’azienda detentrice;
-- b. il numero BDTA dell’azienda di provenienza, se ne è stato attribuito uno;
-- c. il tipo di utilizzo (animali da allevamento delle razze ovaiole, animali da allevamento delle razze da ingrasso, galline ovaiole, polli da ingrasso, tacchini da ingrasso);
-- d. il numero degli animali stabulati;
-- e. la data della stabulazione;
+- a. il numero BDTA dell’azienda detentrice di animali;
+- b. il tipo di utilizzo (animali da allevamento delle razze ovaiole, animali da allevamento delle razze da ingrasso, galline ovaiole, polli da ingrasso, tacchini da ingrasso);
+- c. il numero degli animali stabulati;
+- d. la data della stabulazione;
+- e. l’età in settimane di vita al momento della stabulazione;
 - f. la data della notifica.
 
 Allegato 2
@@ -816,13 +817,13 @@ Allegato 2
 
 I
 
-L’ordinanza del 23 novembre 2005[^135] concernente la banca dati sul traffico di animali (Ordinanza BDTA) è abrogata.
+L’ordinanza del 23 novembre 2005[^136] concernente la banca dati sul traffico di animali (Ordinanza BDTA) è abrogata.
 
 II
 
 Le ordinanze qui appresso sono modificate come segue:
 
-...[^136]
+...[^137]
 
 [^1]: RS 916.40
 [^2]: RS 910.1
@@ -867,96 +868,97 @@ Le ordinanze qui appresso sono modificate come segue:
 [^41]: Introdotto dall’all. n. 2 dell’O del 20 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2243).
 [^42]: Introdotto dall’all. n. 2 dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4255).
 [^43]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° giu. 2018 (RU 2018 2085).
-[^44]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^44]: Introdotto dall’all. n. 1 dell’O del 31 mar. 2021, in vigore dal 1° mag. 2021 (RU 2021 219).
 [^45]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^46]: RS 910.13
-[^47]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^48]: RS 910.91
-[^49]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^50]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^51]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3999).
-[^52]: RS 916.401
-[^53]: Nuovo testo giusta il n. 2 dell’art. 20 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
-[^54]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^55]: Introdotta dall’all. n. 2 dell’O del 20 giu. 2014 (RU 2014 2243). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^56]: RS 812.212.27
-[^57]: Introdotta dal n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
-[^58]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^59]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^60]: RS 910.91
-[^61]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4573).
-[^62]: Introdotto dal n. I dell’O del 15 mag. 2013 (RU 2013 1753). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4573).
-[^63]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^64]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^65]: RS 916.401
-[^66]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^67]: RS 916.407
-[^68]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^69]: RS 916.401
-[^70]: Introdotta dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^71]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^72]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
-[^73]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^46]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^47]: RS 910.13
+[^48]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^49]: RS 910.91
+[^50]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^51]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^52]: Abrogato dal n. I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 3999).
+[^53]: RS 916.401
+[^54]: Nuovo testo giusta il n. 2 dell’art. 20 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
+[^55]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^56]: Introdotta dall’all. n. 2 dell’O del 20 giu. 2014 (RU 2014 2243). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^57]: RS 812.212.27
+[^58]: Introdotta dal n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
+[^59]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^60]: Introdotta dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^61]: RS 910.91
+[^62]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4573).
+[^63]: Introdotto dal n. I dell’O del 15 mag. 2013 (RU 2013 1753). Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4573).
+[^64]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^65]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^66]: RS 916.401
+[^67]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^68]: RS 916.407
+[^69]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^70]: RS 916.401
+[^71]: Introdotta dal n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^72]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^73]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
 [^74]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^75]: Introdotta dal n. I dell’O del 28 ott. 2015 (RU 2015 4573). Abrogata dal n. I dell’O del 25 apr. 2018, con effetto dal 1° gen. 2020 (RU 2018 2085).
-[^76]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^77]: Abrogato dall’all. n. 2 dell’O del 20 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2243).
-[^78]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^79]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^80]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^81]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6145).
-[^82]: RS 916.341
-[^83]: Introdotta dal n. II 1 dell'O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
-[^84]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6145). Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4275).
-[^85]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^86]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^87]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4573).
-[^88]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
-[^89]: Introdotto dal n. 2 dell’art. 20 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
-[^90]: RS 812.214.4
-[^91]: Introdotto dall’all. n. 2 dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
-[^92]: RS 910.91
-[^93]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^94]: RS 916.407
-[^95]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^96]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^97]: Introdotto dal n. I dell’O del 15 mag. 2013 (RU 2013 1753). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
-[^98]: RS 910.13
-[^99]: RS 812.212.27
-[^100]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^75]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^76]: Introdotta dal n. I dell’O del 28 ott. 2015 (RU 2015 4573). Abrogata dal n. I dell’O del 25 apr. 2018, con effetto dal 1° gen. 2020 (RU 2018 2085).
+[^77]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^78]: Abrogato dall’all. n. 2 dell’O del 20 giu. 2014, con effetto dal 1° gen. 2015 (RU 2014 2243).
+[^79]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^80]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^81]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^82]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dal 1° gen. 2018 (RU 2017 6145).
+[^83]: RS 916.341
+[^84]: Introdotta dal n. II 1 dell'O del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2521).
+[^85]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 6145). Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4275).
+[^86]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^87]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^88]: Abrogato dal n. I dell’O del 28 ott. 2015, con effetto dal 1° gen. 2016 (RU 2015 4573).
+[^89]: Nuovo testo giusta il n. I dell’O del 28 ott. 2015, in vigore dal 1° gen. 2016 (RU 2015 4573).
+[^90]: Introdotto dal n. 2 dell’art. 20 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
+[^91]: RS 812.214.4
+[^92]: Introdotto dall’all. n. 2 dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4543).
+[^93]: RS 910.91
+[^94]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^95]: RS 916.407
+[^96]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^97]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^98]: Introdotto dal n. I dell’O del 15 mag. 2013 (RU 2013 1753). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
+[^99]: RS 910.13
+[^100]: RS 812.212.27
 [^101]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
 [^102]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^103]: RS 916.341
-[^104]: Introdotto dal n. I dell’O del 23 ott. 2013 (RU 2013 3999). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^105]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
-[^106]: RS 916.01
-[^107]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
-[^108]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^109]: RS 916.401
-[^110]: Nuovo testo giusta l’all. n. 1 dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
-[^111]: Nuovo testo giusta l’all. n. 2 dell’O del 20 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2243).
-[^112]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^113]: RS 812.212.27
-[^114]: RS 817.190
-[^115]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^116]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
-[^117]: RS 916.401
-[^118]: Nuovo testo giusta l’all. n. 2 dell’O del 20 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2243).
-[^119]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4275).
-[^120]: Nuovo testo giusta il n. I 13 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
-[^121]: RS 817.032
-[^122]: Nuovo testo giusta l’all. 4 n. 9 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^123]: Introdotto dall’all. 3 n. 6 dell’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867). Abrogato dall’all. 4 n. 9 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^124]: Abrogato dall’all. 4 n. 9 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^125]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1753). Correzione dell’11 giu. 2014 (RU 2014 1389).
+[^103]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^104]: RS 916.341
+[^105]: Introdotto dal n. I dell’O del 23 ott. 2013 (RU 2013 3999). Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^106]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
+[^107]: RS 916.01
+[^108]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
+[^109]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^110]: RS 916.401
+[^111]: Nuovo testo giusta l’all. n. 1 dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6859).
+[^112]: Nuovo testo giusta l’all. n. 2 dell’O del 20 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2243).
+[^113]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^114]: RS 812.212.27
+[^115]: RS 817.190
+[^116]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^117]: Nuovo testo giusta il n. I dell’O del 16 set. 2016, in vigore dal 1° nov. 2016 (RU 2016 3401).
+[^118]: RS 916.401
+[^119]: Nuovo testo giusta l’all. n. 2 dell’O del 20 giu. 2014, in vigore dal 1° gen. 2015 (RU 2014 2243).
+[^120]: Nuovo testo giusta il n. I dell’O del 31 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4275).
+[^121]: Nuovo testo giusta il n. I 13 dell’O del 4 set. 2013 (Riorganizzazione del settore della sicurezza alimentare e della veterinaria), in vigore dal 1° gen. 2014 (RU 2013 3041).
+[^122]: RS 817.032
+[^123]: Nuovo testo giusta l’all. 4 n. 9 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^124]: Introdotto dall’all. 3 n. 6 dell’O del 23 ott. 2013 sul coordinamento dei controlli delle aziende agricole (RU 2013 3867). Abrogato dall’all. 4 n. 9 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^125]: Abrogato dall’all. 4 n. 9 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
 [^126]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1753). Correzione dell’11 giu. 2014 (RU 2014 1389).
-[^127]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
-[^128]: RS 812.212.27
-[^129]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
-[^130]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
-[^131]: Introdotto dal n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3673).
-[^132]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3673).
-[^133]: RS 916.341
-[^134]: RS 812.212.27
-[^135]: [RU 2005 5573, 2007 4477 n. IV 75 4659 6167 all. n. 3, 2008 2275 n. II 2 3579 5879, 2009 4255 all. n. I, 2010 2531]
-[^136]: Le mod. possono essere consultate alla RU 2011 5453.
+[^127]: Nuovo testo giusta il n. I dell’O del 15 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1753). Correzione dell’11 giu. 2014 (RU 2014 1389).
+[^128]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6145).
+[^129]: RS 812.212.27
+[^130]: Introdotto dal n. I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3999).
+[^131]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dal 1° gen. 2020 (RU 2018 2085).
+[^132]: Introdotto dal n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3673).
+[^133]: Nuovo testo giusta il n. I dell’O del 23 ott. 2019, in vigore dal 1° gen. 2020 (RU 2019 3673).
+[^134]: RS 916.341
+[^135]: RS 812.212.27
+[^136]: [RU 2005 5573, 2007 4477 n. IV 75 4659 6167 all. n. 3, 2008 2275 n. II 2 3579 5879, 2009 4255 all. n. I, 2010 2531]
+[^137]: Le mod. possono essere consultate alla RU 2011 5453.
