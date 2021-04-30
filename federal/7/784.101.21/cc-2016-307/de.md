@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Verordnung des BAKOM vom 26. Mai 2016 über Fernmeldeanlagen (VFAV)"
 short: "VFAV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210101-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über Fernmeldeanlagen
 
 (VFAV)
 
-vom 26. Mai 2016 (Stand am 1. Januar 2021)
+vom 26. Mai 2016 (Stand am 1. Mai 2021)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -138,8 +138,8 @@ Anhang 2
 | Nr. | Titel der technischen Anforderung | Ausgabe |
 |---|---|---|
 | RIR0000 | Schnittstellen-Anforderungen: Basisdokument | 10 |
-| RIR0101 | Flugfunk | 9 |
-| RIR0102 | Flugnavigation | 9 |
+| RIR0101 | Flugfunk | 10 |
+| RIR0102 | Flugnavigation | 10 |
 | RIR0103 | Überwachungssysteme Luftverkehr | 8 |
 | RIR0104 | Alarmsysteme Luftverkehr | 4 |
 | RIR0105 | Flugtelemetrie/Flugfernwirken | 3 |
@@ -155,7 +155,7 @@ Anhang 2
 | RIR0510 | Intelligente Transportsysteme (ITS) | 7 |
 | RIR0601 | Endgeräte für das weltweite Seenot- und Sicherheitsfunksystem | 9 |
 | RIR0603 | Maritime Kommunikation | 9 |
-| RIR0604 | Maritime Radionavigation | 10 |
+| RIR0604 | Maritime Radionavigation | 11 |
 | RIR0702 | Wettersonden | 7 |
 | RIR0703 | Wetterradar | 8 |
 | RIR0705 | Wind-Profiler | 6 |
@@ -169,7 +169,7 @@ Anhang 2
 | RIR1005 | Induktive Anwendungen | 13 |
 | RIR1006 | Drahtlose Anwendungen im Gesundheitswesen | 18 |
 | RIR1007 | Modell-Fernsteuerungen | 9 |
-| RIR1008 | Allgemeiner Kurzstreckenfunk | 21 |
+| RIR1008 | Allgemeiner Kurzstreckenfunk | 22 |
 | RIR1009 | Drahtlose Mikrofonanlagen | 25 |
 | RIR1010 | Breitband-Datenübertragungssysteme | 17 |
 | RIR1011 | Hochfrequenz-Identifikationsanlagen (RFID) | 12 |
@@ -286,7 +286,7 @@ Anhang 6
 [^7]: SR 784.102.1
 [^8]: Fassung gemäss Ziff. I der V des BAKOM vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5277).
 [^9]: SR 784.102.1
-[^10]: [AS 2002 2111, 2005 2219 5139, 2007 1001 7081, 2008 1907 6471, 2009 4229 5839 6543, 2010 959 3549 5067, 2011 1391 4339 5265, 2012 1921 4337 6565, 2013 2649 4129, 2014 919 4357, 2015 2771 4977]
+[^10]: [AS 2002 2111; 2005 2219, 5139; 2007 1001, 7081; 2008 1907, 6471; 2009 4229, 5839, 6543; 2010 959, 3549, 5067; 2011 1391, 4339, 5265; 2012 1921, 4337, 6565; 2013 2649, 4129; 2014 919, 4357; 2015 2771, 4977]
 [^11]: Eingefügt durch Ziff. I der V des BAKOM vom 12. Nov. 2019 (AS 2019 4241). Fassung gemäss Ziff. I der V des BAKOM vom 27. Juli 2020, in Kraft seit 1. Sept. 2020 (AS 2020 3563).
 [^12]: SR 0.747.363.33
 [^13]: Die anwendbaren Vorschriften für Schnittstellen können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen werden und sind im Internet unter folgender Adresse abrufbar: www.bakom.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Geräte und Anlagen > Technische Schnittstellenanforderungen (RIR).

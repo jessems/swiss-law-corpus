@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/307"
 title: "Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT)"
 short: "OOIT"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210101-fr-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/307/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2016-307-20210501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFCOM<br>sur les installations de télécommunication
 
 (OOIT)
 
-du 26 mai 2016 (Etat le 1<sup>er</sup> janvier 2021)
+du 26 mai 2016 (Etat le 1<sup>er</sup> mai 2021)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -133,13 +133,13 @@ Annexe 2
 
 (art. 2, al. 1)
 
-# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT<sup>[^13]</sup>
+# Prescriptions techniques applicables aux interfaces, conformément à l’art. 3, al. 1, OIT[^13]
 
 | N<sup>o</sup> | Titre du document | Édition |
 |---|---|---|
 | RIR0000 | Prescription technique d’interface: document de base | 10 |
-| RIR0101 | Communication aéronautique | 9 |
-| RIR0102 | Navigation aéronautique | 9 |
+| RIR0101 | Communication aéronautique | 10 |
+| RIR0102 | Navigation aéronautique | 10 |
 | RIR0103 | Surveillance aéronautique | 8 |
 | RIR0104 | Systèmes de détresse aéronautique | 4 |
 | RIR0105 | Télémétrie/télécommandes aéronautiques | 3 |
@@ -155,7 +155,7 @@ Annexe 2
 | RIR0510 | Systèmes intelligents de transport (ITS) | 7 |
 | RIR0601 | Terminaux pour le système global de détresse et de sûreté maritime | 9 |
 | RIR0603 | Communication maritime | 9 |
-| RIR0604 | Radionavigation maritime | 10 |
+| RIR0604 | Radionavigation maritime | 11 |
 | RIR0702 | Sondes météorologiques | 7 |
 | RIR0703 | Radars météorologiques | 8 |
 | RIR0705 | Wind-Profiler | 6 |
@@ -169,7 +169,7 @@ Annexe 2
 | RIR1005 | Applications inductives | 13 |
 | RIR1006 | Applications sans fil dans le domaine de la santé | 18 |
 | RIR1007 | Télécommandes de modèles réduits | 9 |
-| RIR1008 | Applications à courte portée non spécifiques | 21 |
+| RIR1008 | Applications à courte portée non spécifiques | 22 |
 | RIR1009 | Microphones sans fil | 25 |
 | RIR1010 | Systèmes de transmission de données à large bande | 17 |
 | RIR1011 | Identification par fréquence radio (RFID) | 12 |
