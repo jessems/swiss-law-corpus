@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/202038/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/213472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur le pilotage des finances et des prestations (OFP)
-du 03.12.2003 (état au 01.01.2019)
+du 03.12.2003 (état au 01.05.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 77 de la loi du 26 mars 2002 sur le pilotage des finances et des
@@ -44,12 +44,10 @@ Dérogations aux IPSAS
 1
 Les principales dérogations au MCH2 et aux IPSAS ainsi qu'aux principes de
 présentation des comptes fixés à l'article 5, alinéa 2 LFP sont *
-a*
+a * la régularisation des recettes fiscales selon les droits constatés définie
+comme norme minimale [IPSAS 23],
 
 1)
-
-la régularisation des recettes fiscales selon les droits constatés définie
-comme norme minimale [IPSAS 23],
 
 RSB 620.0
 RSB 152.01
@@ -63,9 +61,7 @@ RSB 620.0
 
 2
 
-b*
-
-la renonciation à la consolidation globale des participations majoritaires et
+b * la renonciation à la consolidation globale des participations majoritaires et
 de la caisse de chômage, ainsi que du service de l'emploi (ORP et CCh)
 [IPSAS 6, MCH2 n° 13],
 c * l'évaluation des participations, non pas à leur valeur au capital propre,
@@ -92,47 +88,33 @@ i * la renonciation à publier des indications sur les relations avec des person
 2
 Constituent également des dérogations au MCH2 et aux IPSAS ainsi qu'aux
 principes fixés à l'article 5, alinéa 2 LFP *
-a*
-b*
-c*
-
-…
-l'évaluation des engagements financiers non pas selon la méthode du
+a* …
+b * l'évaluation des engagements financiers non pas selon la méthode du
 taux d'intérêt effectif mais à la valeur nominale ou à la valeur actuelle [IPSAS 29],
-l'application de la méthode de la valeur réelle lors de la première évaluation des actifs pour les subventions d'investissement et les biens-fonds
+c * l'application de la méthode de la valeur réelle lors de la première évaluation des actifs pour les subventions d'investissement et les biens-fonds
 [IPSAS 17],
 
 3
 
 621.1
 
-d*
-
-l'application du principe de retraitement lors de la première estimation du
+d * l'application du principe de retraitement lors de la première estimation du
 terrain dans le patrimoine administratif [IPSAS 17],
-la renonciation à appliquer rétrospectivement les méthodes d'évaluation et
+e * la renonciation à appliquer rétrospectivement les méthodes d'évaluation et
 d'établissement du bilan lors de la mise en place de la norme de présentation des comptes [IPSAS 3],
-l'inscription au bilan de la part cantonale aux routes nationales sous forme
+f * l'inscription au bilan de la part cantonale aux routes nationales sous forme
 de provision et la renonciation à l'inscrire à l'actif sous forme de subvention d'investissement [IPSAS 19],
-la constitution et la dissolution de réserves de retraitement sans effet sur
+g * la constitution et la dissolution de réserves de retraitement sans effet sur
 le résultat lors de fluctuations de la valeur vénale des placements du patrimoine financier, aussi longtemps qu'une dépréciation de valeur peut être
 couverte via la réserve de retraitement du placement correspondant
 [MCH2 n° 12],
-l'inscription au bilan d'immeubles destinés à la vente comme immobilisations corporelles et non pas comme stocks dans le patrimoine financier
+h * l'inscription au bilan d'immeubles destinés à la vente comme immobilisations corporelles et non pas comme stocks dans le patrimoine financier
 [IPSAS 12],
-l’inscription au bilan du Fonds de loterie, du Fonds du sport et du Fonds
+i * l’inscription au bilan du Fonds de loterie, du Fonds du sport et du Fonds
 d’encouragement des activités culturelles en tant que capitaux de tiers et
-leur gestion séparée conformément à l‘article 126, alinéa 1 de la loi fédérale du 29 septembre 2017 sur les jeux d‘argent (LJAr)1). L’affectation des
+leur gestion séparée conformément à l‘article 126, alinéa 1 de la loi fédérale du 29 septembre 2017 sur les jeux d‘argent (LJAr) 1). L’affectation des
 fonds n’est pas comptabilisée sur les postes du compte de résultats des
 comptes annuels [IPSAS 1, MCH2 n° 08].
-
-e*
-f*
-g*
-
-h*
-i*
-
 Art. 1c *
 Calcul de l'autofinancement
 1
@@ -355,8 +337,7 @@ manière uniforme sur la base du catalogue cantonal des prestations. *
 
 Les imputations assorties de flux monétaires ne sont pas autorisées. *
 
-L’Administration des finances peut, dans certains cas, prévoir des dérogations
-à cet article ou en autoriser à la demande d’une unité administrative. *
+L’Administration des finances peut, dans certains cas, prévoir des dérogations à cet article ou en autoriser à la demande d’une unité administrative. *
 
 621.1
 
@@ -373,9 +354,7 @@ Définitions
 
 Les charges regroupent *
 
-a*
-
-les charges de personnel ainsi que les charges de biens et services et
+a * les charges de personnel ainsi que les charges de biens et services et
 autres charges d'exploitation,
 b * les amortissements,
 c * les charges financières,
@@ -475,7 +454,7 @@ entre divisions administratives. Ils sont enregistrés dans la comptabilité fin
 2
 
 Sous réserve de l’alinéa 3, le taux des intérêts internes correspond à celui
-qu’accorde la Banque Cantonale Bernoise sur les comptes courants au 1 er janvier et au 1er juillet de l’année en cours, augmenté d’un quart de pour-cent. *
+qu’accorde la Banque Cantonale Bernoise sur les comptes courants au 1 er janvier et au 1er juillet de l’année en cours, augmenté d’un quart de pour cent. *
 3
 
 Le service compétent de la Direction des finances peut convenir de rémunérer des fonds de tiers, des legs et des fondations non autonomes à des taux
@@ -580,9 +559,7 @@ l * les participations et le capital social,
 m * les subventions d’investissement.
 3
 Les passifs comprennent *
-a*
-
-les engagements courants,
+a * les engagements courants,
 
 621.1
 
@@ -658,14 +635,9 @@ Structure
 1
 Le tableau des flux de trésorerie présente les entrées et sorties de trésorerie
 relatives *
-a*
-b*
-c*
-
-aux activités opérationnelles,
-aux investissements,
-aux activités financières.
-
+a * aux activités opérationnelles,
+b * aux investissements,
+c * aux activités financières.
 Art. 38
 Flux de trésorerie relatifs aux activités opérationnelles *
 1
@@ -1518,10 +1490,10 @@ RSB 620.0
 Le taux de l'intérêt moratoire correspond au taux en vigueur conformément à
 l’ordonnance du 18 octobre 2000 sur la perception des redevances et autres
 créances transmises à l'encaissement, sur les facilités de paiement, sur la remise, sur les éliminations de créances irrécouvrables ainsi que sur les intérêts
-que portent les créances à recouvrer (ordonnance sur la perception, OPER) 1). *
+que portent les créances à recouvrer (ordonnance sur la perception, OPER) 2). *
 3
 
-L’article 74 LFP2) s’applique aux émoluments. Les dispositions complémentaires de la législation spéciale sont réservées.
+L’article 74 LFP3) s’applique aux émoluments. Les dispositions complémentaires de la législation spéciale sont réservées.
 Art. 115
 Instructions
 1
@@ -1555,8 +1527,8 @@ Cartes de crédit ou de débit
 L'Administration des finances autorise une unité comptable à accepter les
 paiements par carte de crédit ou de débit, à la demande de celle-ci et avec l'accord de la Direction compétente, de la Chancellerie d'Etat, des autorités judiciaires ou du Ministère public. *
 
-1)
 2)
+3)
 
 RSB 661.733
 RSB 620.0
@@ -1628,9 +1600,7 @@ Art. 127
 Legs et fondations non autonomes
 1
 La prise en charge des legs et fondations non autonomes incombe
-a*
-
-au Conseil-exécutif ou à la Direction de la magistrature, pour autant que
+a * au Conseil-exécutif ou à la Direction de la magistrature, pour autant que
 la libéralité soit supérieure à 200'000 francs ou que le canton doive
 contracter des engagements suite à la prise en charge ou à l'acceptation
 de telles libéralités,
@@ -1863,17 +1833,16 @@ s'entendre avec la Direction des finances, le Conseil-exécutif tranche.
 Lors de la préparation de textes législatifs et d'affaires de crédit ayant des
 conséquences importantes sur les finances, la Direction des finances est
 consultée avant l'ouverture de la procédure de corapport proprement dite.
-Art. 138a * Accord de la Direction des travaux publics, des transports et de
-l'énergie
+Art. 138a * Accord de la Direction des travaux publics et des transports *
 1
-L'accord de la Direction des travaux publics, des transports et de l'énergie est
-requis pour toutes les affaires immobilières telles que l'achat, la vente, l'affermage ou la création de droits réels sur des immeubles, ainsi que la conclusion
-de contrats de bail à ferme ou à loyer.
+L'accord de la Direction des travaux publics et des transports est requis pour
+toutes les affaires immobilières telles que l'achat, la vente, l'affermage ou la
+création de droits réels sur des immeubles, ainsi que la conclusion de contrats
+de bail à ferme ou à loyer. *
 2
 
 Si les Directions concernées ou la Chancellerie d'Etat ne parviennent pas à
-s'entendre avec la Direction des travaux publics, des transports et de l'énergie,
-le Conseil-exécutif tranche.
+s'entendre avec la Direction des travaux publics et des transports, le Conseilexécutif tranche. *
 
 2.1.2 Autorisation de dépenses
 Art. 139
@@ -2051,7 +2020,7 @@ en compte pour déterminer la compétence en matière d’autorisation de dépen
 Art. 146
 Dépenses périodiques
 1
-Les dépenses servant à l’exécution d’une tâche permanente au sens de l’article 47 LFP1) ne sont pas clairement délimitées dans le temps. Il s’agit par
+Les dépenses servant à l’exécution d’une tâche permanente au sens de l’article 47 LFP2) ne sont pas clairement délimitées dans le temps. Il s’agit par
 exemple du financement des frais d’exploitation des unités cantonales ou des
 contributions régulièrement versées aux institutions subventionnées.
 2
@@ -2081,7 +2050,7 @@ Crédit d’objet
 1
 L’approbation d’un crédit d’objet autorise à la fois le projet concerné et le crédit correspondant pour engager des dépenses jusqu’à concurrence du montant
 demandé.
-1)
+2)
 
 RSB 620.0
 
@@ -2234,7 +2203,7 @@ Les arrêtés de compte concernant des constructions subventionnées par le
 canton doivent être vérifiés par un organe de l’administration expert en matière
 de construction avant le paiement définitif. Les unités administratives qui ne
 disposent pas de leurs propres experts confient cette vérification à la Direction
-des travaux publics, des transports et de l’énergie.
+des travaux publics et des transports. *
 
 2.5 Crédit budgétaire, report de crédit et crédit supplémentaire
 Art. 158
@@ -2331,7 +2300,7 @@ n’aient pas été expressément confiées à d’autres personnes, elle vérif
 éventuels.
 2
 
-Pour les paiements ne comportant pas de contre-prestation (p. ex. les subventions), l'examen matériel est effectué à partir des bases légales ou de l'autorisation de dépenses et, le cas échéant, des arrêtés de compte.
+Pour les paiements ne comportant pas de contre-prestation (p. ex. les subventions), l'examen matériel est effectué à partir des bases légales ou de l'au torisation de dépenses et, le cas échéant, des arrêtés de compte.
 Art. 163
 Vérification des factures
 1
@@ -2621,7 +2590,7 @@ Sondages du personnel
 1
 Les sondages d’ordre général sont réalisés auprès du personnel par l’Office
 du personnel ou, pour ce qui concerne le corps enseignant, par la Direction de
-l’instruction publique.
+l’instruction publique et de la culture. *
 2
 
 Dans les différentes unités administratives, les sondages du personnel sont
@@ -2632,15 +2601,13 @@ Anonymat des sondages
 Les sondages sont en principe réalisés de façon anonyme.
 2
 
-Des exceptions au principe de l’anonymat peuvent être autorisées
-
 a
+b
 
+Des exceptions au principe de l’anonymat peuvent être autorisées
 lorsqu’il existe une base légale suffisante pour permettre le traitement des
 données personnelles concernées et
 lorsqu’un sondage anonyme ne fournirait pas systématiquement les résultats souhaités.
-
-b
 
 4 Dispositions transitoires
 4.1 Suivi des bonus et malus accumulés
@@ -2658,19 +2625,16 @@ Sous réserve des utilisations expressément interdites à l’alinéa 4, un bon
 peut être utilisé aux fins suivantes:
 a
 b
-c*
-d*
-
-1)
 
 pour compléter le budget de produit,
 pour des mesures visant à renforcer l’efficience et l’efficacité de la fourniture des prestations,
-pour le développement du personnel, notamment pour la formation et le
+c * pour le développement du personnel, notamment pour la formation et le
 perfectionnement au sens de l'article 170 de l’ordonnance du 18 mai 2005
 sur le personnel,
-pour des mesures de formation ou de perfectionnement externe d’agents
+d * pour des mesures de formation ou de perfectionnement externe d’agents
 ou d’agentes publics (art. 172 OPers), dans la mesure où elles servent
 essentiellement les intérêts de l’exploitation,
+1)
 
 RSB 620.0
 
@@ -2755,7 +2719,7 @@ fixant les émoluments de l’administration cantonale (Ordonnance sur les émol
 Art. 198
 Abrogation d’un acte législatif
 1
-L’ordonnance du 24 août 1994 sur les finances (OF) (RSB 621.1) est abrogée.
+L’ordonnance du 24 août 1994 sur les finances (OF) (RSB 621.1) est abro gée.
 Art. 199
 Entrée en vigueur
 1
@@ -2957,7 +2921,7 @@ abrogé
 abrogé
 modifié
 introduit
-modifié
+titre modifié
 
 04-33
 04-86
@@ -3146,7 +3110,7 @@ Art. 133 al. 2, e
 Art. 133 al. 2, f
 Art. 133 al. 3
 
-titre modifié
+modifié
 modifié
 modifié
 modifié
@@ -3978,6 +3942,11 @@ Décision
 21.11.2018
 21.11.2018
 21.11.2018
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
 
 621.1
 Entrée en vigueur
@@ -4015,6 +3984,11 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 
 Elément
 
@@ -4056,6 +4030,11 @@ Art. 59 al. 1
 Art. 59 al. 2
 Art. 108 al. 1
 Art. 108 al. 2
+Art. 138a
+Art. 138a al. 1
+Art. 138a al. 2
+Art. 157 al. 5
+Art. 190 al. 1
 
 abrogé
 modifié
@@ -4091,6 +4070,11 @@ modifié
 introduit
 modifié
 introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
 
 16-076
 16-076
@@ -4126,6 +4110,11 @@ introduit
 18-095
 18-095
 18-095
+21-026
+21-026
+21-026
+21-026
+21-026
 
 621.1
 
@@ -5111,12 +5100,12 @@ Art. 133 al. 2, f
 Art. 133 al. 3
 Art. 138 al. 1, c
 Art. 138a
+Art. 138a
+Art. 138a al. 1
+Art. 138a al. 2
 Art. 139 al. 3
 Art. 140 al. 1, e
 Art. 140 al. 1, i
-Art. 147 al. 1
-Art. 147 al. 3
-Art. 152 al. 2
 
 09.11.2016
 09.11.2016
@@ -5156,12 +5145,12 @@ Art. 152 al. 2
 11.11.2015
 21.12.2005
 21.12.2005
+10.03.2021
+10.03.2021
+10.03.2021
 10.12.2014
 10.12.2014
 20.02.2013
-10.12.2014
-10.12.2014
-27.10.2010
 
 Entrée en vigueur
 01.01.2017
@@ -5202,12 +5191,12 @@ Entrée en vigueur
 01.01.2016
 01.01.2006
 01.01.2006
+01.05.2021
+01.05.2021
+01.05.2021
 01.01.2015
 01.01.2015
 01.05.2013
-01.01.2015
-01.01.2015
-01.01.2011
 
 Modification
 
@@ -5251,11 +5240,11 @@ abrogé
 abrogé
 abrogé
 introduit
+titre modifié
+modifié
+modifié
 introduit
 modifié
-modifié
-modifié
-introduit
 modifié
 
 16-076
@@ -5296,12 +5285,12 @@ modifié
 15-98
 06-15
 06-15
+21-026
+21-026
+21-026
 15-7
 15-7
 13-16
-15-7
-15-7
-10-108
 
 63
 
@@ -5311,10 +5300,14 @@ Elément
 
 Décision
 
+Art. 147 al. 1
+Art. 147 al. 3
+Art. 152 al. 2
 Art. 152 al. 2
 Art. 152 al. 3
 Art. 152 al. 4
 Art. 154a
+Art. 157 al. 5
 Art. 160 al. 4
 Art. 161 al. 1, f
 Art. 161 al. 1, g
@@ -5338,6 +5331,7 @@ Art. 181 al. 1
 Art. 182 al. 1
 Art. 185
 Art. 186
+Art. 190 al. 1
 Art. 192 al. 3, c
 Art. 192 al. 3, d
 Annexe 1
@@ -5345,8 +5339,12 @@ Annexe 2
 
 10.12.2014
 10.12.2014
+27.10.2010
 10.12.2014
 10.12.2014
+10.12.2014
+10.12.2014
+10.03.2021
 10.12.2014
 11.11.2015
 11.11.2015
@@ -5370,6 +5368,7 @@ Annexe 2
 10.12.2014
 09.11.2016
 09.11.2016
+10.03.2021
 15.10.2008
 15.10.2008
 09.11.2016
@@ -5378,8 +5377,12 @@ Annexe 2
 Entrée en vigueur
 01.01.2015
 01.01.2015
+01.01.2011
 01.01.2015
 01.01.2015
+01.01.2015
+01.01.2015
+01.05.2021
 01.01.2015
 01.01.2016
 01.01.2016
@@ -5403,6 +5406,7 @@ Entrée en vigueur
 01.01.2015
 01.01.2017
 01.01.2017
+01.05.2021
 01.01.2009
 01.01.2009
 01.01.2017
@@ -5422,14 +5426,18 @@ Modification
 Référence ROB
 
 modifié
-modifié
-modifié
-introduit
 introduit
 modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5448,6 +5456,7 @@ modifié
 modifié
 abrogé
 abrogé
+modifié
 modifié
 modifié
 Contenu modifié
@@ -5458,8 +5467,12 @@ Contenu modifié
 
 15-7
 15-7
+10-108
 15-7
 15-7
+15-7
+15-7
+21-026
 15-7
 15-98
 15-98
@@ -5483,6 +5496,7 @@ Contenu modifié
 15-7
 16-076
 16-076
+21-026
 08-114
 08-114
 16-076
