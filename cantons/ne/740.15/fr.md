@@ -1,261 +1,98 @@
 ---
 jurisdiction: "NE"
 number: "740.15"
-title: "Arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d'énergie"
+title: "Arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d’énergie"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/188105/fr"
+version: "2021-05-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/740.15.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10516"
-format: "pdf"
+format: "portal-html"
 ---
 
-740.15
-18
-décembre
-2002
+12 mai 2021
 
-Arrêté
-concernant les émoluments de décisions perçus
-par les autorités compétentes en matière d'énergie
-(AMOL)
+Arrêté<br>concernant les émoluments de décisions perçus par les autorités compétentes en matière d’énergie (AMOL)
 
-Etat au
-1er avril 2020
+[^1]
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981), et son ordonnance
-(OEne), du 7 décembre 19982);
-vu la loi cantonale sur l'énergie (LCEn), du 18 juin 20013), et son règlement
-d'exécution (RELCEn), du 19 novembre 20024);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
-arrête:
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Principe
+vu la loi fédérale sur l'énergie (LEne), du 30 septembre 2016[^2], et son ordonnance (OEne), du 1<sup>er</sup> novembre 2017[^3] ;
 
-Article premier5) Les décisions d'octroi ou de refus d'autorisations,
-respectivement de dérogations prises par les autorités compétentes en matière
-d'énergie, à savoir par le Département du développement territorial et de
-l'environnement (ci-après: le département), le service de l'énergie et de
-l'environnement ou les communes auxquelles certaines compétences du
-service cantonal de l'énergie ont été déléguées par le Conseil d'Etat, donnent
-lieu à la perception des émoluments suivants:
-Décisions spéciales concernant:
-Fr.
+vu la loi cantonale sur l’énergie (LCEn), du 1<sup>er</sup> septembre 2020[^4], et son règlement d’exécution (RELCEn), du 17 mars 2021[^5] ;
 
-Fr.
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l’environnement,
 
-de
+arrête :
 
-100.– à
+###### Article premier Principe
 
-2000.–
+<sup>1</sup> Les décisions d’octroi ou de refus d’autorisations, respectivement de dérogations prises par les autorités compétentes en matière d’énergie, à savoir par le Département du développement territorial et de l’environnement (ci-après : le département), le service de l’énergie et de l’environnement ou les communes auxquelles certaines compétences en matière d’énergie ont été déléguées par le Conseil d’État, donnent lieu à la perception des émoluments suivants :
 
-b) couplage chaleur-force ...................................
-(art. 34 LCEn; art. 10 RELCEn)
+Décisions spéciales concernant :
 
-de
+|  |  | *Fr.* |  | *Fr.* |
+|---|---|---|---|---|
+| *a)* Spas et piscines chauffées .............................. (art. 57 LCEn ; art. 70 à 74 RELCEn) | de | 100.– | à | 1’000.– |
+| *b)* Chaleur renouvelable lors du remplacement<br> de l’installation de chauffage ........................... (art. 53 LCEn; art. 3710 RELCEn) | de | 100.– | à | 1’500.– |
 
-50.– à
+Dérogations aux exigences concernant :
 
-500.–
+|  |  | *Fr.* |  | *Fr.* |  |  |  |
+|---|---|---|---|---|---|---|---|
+| *c)* Stations d’épuration........................................... (art. 39 LCEn) | de | 300.– | à | 1’500.– |  |  |  |
+| *d)* Couplage chaleur-force ................................... (art. 38 LCEn ; art. 14 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *e)* Isolation thermique des constructions ............. (art. 44 et 50 LCEn ; art. 15 à 24 RELCEn) | de | 100.– | à | 1’000.– |  |  |  |
+| *f)* Besoins d’énergie annuels ............................... (art. 43 LCEn ; art. 27 à 30 et 32 RELCEn) | de | 50.– | à | 1’000.– |  |  |  |
+| *g)* Production propre d’électricité ......................... (art. 43 LCEn ; art. 27 à 30 et 32 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *h)* Chauffage à énergie fossile ............................. (art. 56 LCEn ; art. 33 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *i)* Pré-équipement pour bornes de recharge ....... (art. 43 LCEn ; art. 34 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *j)* Chauffage et eau chaude ................................. (art. 52 LCEn ; art. 36, 38 et 40 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *k)* Utilisation des rejets thermiques ...................... (art. 51 LCEn ; art. 41 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *l)* Aération et ventilation ...................................... (art. 51 et 58 LCEn ; art. 26 et 42 RELCEn) | de | 100.– | à | 1’000.– |  |  |  |
+| *m)* Rafraîchissement, humidification<br> et déshumidification ......................................... (art. 51 LCEn ; art. 43 RELCEn) | de | 100.– | à | 1’000.– |  |  |  |
+| *n)* Part d’énergie renouvelable pour<br> la production de froid de confort ...................... (art. 59 LCEn ; art. 43 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *o)* Énergie électrique dans les grands<br> bâtiments .......................................................... (art. 51 LCEn ; art. 47 RELCEn) | de | 100.– | à | 1’000.– |  |  |  |
+| *p)* Décompte individuel des frais de chauffage<br> et d’eau chaude ................................................ (art. 52 LCEn ; art. 52 à 56 RELCEn) | de | 100.– | à | 500.– |  |  |  |
+| *q)* Exemplarité des bâtiments publics .................. (art. 5 et 6 LCEn ; art. 62 et 67 RELCEn) | de | 100.– | à | 1’000.– |  |  |  |
+| *r)* Bornes de recharge électrique ......................... (art. 6 LCEn ; art. 69 RELCEn) | de | 100.– | à | 500.– |  |  |  |
 
-c) stations d'épuration ........................................
-(art. 35 LCEn)
+###### Art. 2 Calcul de l’émolument
 
-de
+L’émolument est calculé selon le temps consacré, conformément à l’arrêté relatif au tarif horaire des émoluments[^6].
 
-300.– à
+###### Art. 3 Réduction et exonération
 
-2000.–
+<sup>1</sup> Lorsqu’une autorisation ou dérogation est sollicitée par une commune ou par l’État de Neuchâtel, l’émolument peut être réduit.
 
-d) raccordement des producteurs indépendants .
-(art. 7 LEne; art. 2 à 6 OEne; art. 33 LCEn)
+<sup>2</sup> Aucun émolument n’est perçu lorsqu’il est à la charge des autorités qui ont pris la décision.
 
-de
+###### Art. 4 Augmentation de l’émolument
 
-50.– à
+L’émolument maximum peut être augmenté jusqu’au double lorsque le dossier présente des difficultés particulières ou nécessite un travail important pour l’autorité compétente.
 
-2000.–
+###### Art. 5 Débiteur
 
-e) réfrigération et humidification ..........................
-(art. 44 LCEn; art. 27 RELCEn)
+L’émolument est dû par le destinataire de la décision.
 
-de
+###### Art. 6 Expertise
 
-50.– à
+Lorsque l’autorité compétente est sollicitée pour une expertise énergétique, elle peut facturer ses prestations selon la méthode prévue à l’article 2.
 
-2000.–
+###### Art. 7
 
-a) installations productrices d'électricité
-alimentées aux combustibles fossiles .............
-(art. 6 LEne; art. 32 LCEn, art. 10 RELCEn)
+L’arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d’énergie, du 18 décembre 2002[^7], est abrogé dès l’entrée en vigueur du présent arrêté.
 
-FO 2002 No 97
-1) RS 730.0
-2) RS 730.01
-3) RSN 740.1
-4) RSN 740.10
-5) Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
-département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-31), avec effet au 1er août 2013.
+###### Art. 8 Abrogation – Exécution, – entrée en vigueur et promulgation
 
-1
+<sup>1</sup> Le département est chargé de l’application du présent arrêté qui entre en vigueur le 1<sup>er</sup> mai 2021.
 
-740.15
-f) chauffage électrique .......................................
-(art. 47 LCEn; art. 29 RELCEn)
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-de
-
-50.– à
-
-300.–
-
-g) piscines chauffées ..........................................
-(art. 48 LCEn; art. 39 à 42 RELCEn)
-
-de
-
-50.– à
-
-1000.–
-
-h) isolation thermique des constructions .............
-(art. 40 LCEn; art. 11 à 15 RELCEn)
-
-de
-
-50.– à
-
-300.–
-
-i) part maximale d'énergies non renouvelables ..
-(art. 38 LCEn; art. 18 à 21 RELCEn)
-
-de
-
-50.– à
-
-300.–
-
-j) chauffage et eau chaude ................................
-(art. 41 LCEn; art. 23 et 24 RELCEn)
-
-de
-
-50.– à
-
-300.–
-
-k) aération et ventilation .....................................
-(art. 42 et 43 LCEn; art. 17 et 26 RELCEn)
-
-de
-
-50.– à
-
-400.–
-
-l) récupération de chaleur ..................................
-(art. 45 LCEn; art. 25 RELCEn)
-
-de
-
-50.– à
-
-500.–
-
-m) installations électriques ..................................
-(art. 46 LCEn; art. 30 RELCEn)
-
-de
-
-50.– à
-
-1000.–
-
-de
-
-50.– à
-
-500.–
-
-de
-
-50.– à
-
-500.–
-
-Dérogations aux exigences concernant:
-
-n) décompte individuel des frais de chauffage et
-d'eau chaude ..................................................
-(art. 41 LCEn; art. 31 à 33 RELCEn)
-o) exemplarité des bâtiments publics ..................
-(art. 4 et 5 LCEn; art. 34 à 38 RELCEn)
-Calcul de
-l'émolument
-
-Art. 26) L’émolument est calculé selon le temps consacré, conformément à
-l’arrêté relatif au tarif horaire des émoluments.
-
-Réduction et
-exonération
-
-Art. 3 1Lorsqu'une autorisation ou dérogation est sollicitée par une commune
-ou par l'Etat de Neuchâtel, l'émolument peut être réduit.
-2
-
-Aucun émolument n'est perçu lorsqu'il est à la charge des autorités qui ont
-pris la décision.
-Augmentation de
-l'émolument
-
-Art. 4 L'émolument maximum peut être augmenté jusqu'au double lorsque le
-dossier présente des difficultés particulières ou nécessite un travail important
-pour l'autorité compétente.
-
-Débiteur
-
-Art. 5 L'émolument est dû par le destinataire de la décision.
-
-Expertises
-
-Art. 5a7) Lorsque l’autorité compétente est sollicitée pour une expertise
-énergétique, elle peut facturer ses prestations selon la méthode prévue à
-l’article 2.
-
-Abrogation
-
-Art. 6 L'arrêté concernant les émoluments de décisions perçus par les
-autorités compétentes en matière d'énergie, du 14 avril 19998), est abrogé dès
-l'entrée en vigueur du présent arrêté.
-6)
-
-7)
-
-2
-
-Teneur selon A du 8 novembre 2006 (FO 2006 N° 86) et A du 1er avril 2020 (FO 2020 N° 14)
-avec effet au 1er avril 2020
-Introduit par A du 8 novembre 2006 (FO 2006 N° 86)
-
-740.15
-Exécution, entrée
-en vigueur et
-promulgation
-
-Art. 7 1Le département est chargé de l'application du présent arrêté qui entre
-en vigueur le 1er janvier 2003.
-2
-
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
-Recueil de la législation neuchâteloise.
-
-8)
-
-FO 1999 N° 30
-
-3
+[^1]: FO 2021 No 20
+[^2]: RS 730.0
+[^3]: RS 730.01
+[^4]: RSN 740.1
+[^5]: RSN 740.10
+[^6]: RSN 152.100.30
+[^7]: FO 2002 N° 97
