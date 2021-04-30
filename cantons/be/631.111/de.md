@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "631.111"
 title: "Verordnung über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/202037/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206387/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Finanz- und Lastenausgleich (FILAV)
-vom 22.08.2001 (Stand 01.01.2019)
+vom 22.08.2001 (Stand 01.05.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 des Gesetzes vom 27. November 2000 über den Finanzund Lastenausgleich (FILAG1)),
@@ -77,8 +77,8 @@ Art. 6
 Schülerzahlen *
 1
 Die für den Vollzug massgebenden Schülerzahlen werden durch das Amt für
-zentrale Dienste der Erziehungsdirektion bei den Schulen erhoben. Es erlässt
-Weisungen bezüglich der Erfassung. *
+zentrale Dienste der Bildungs- und Kulturdirektion bei den Schulen erhoben. Es
+erlässt Weisungen bezüglich der Erfassung. *
 Art. 7
 Verkehrsangebot
 1
@@ -231,15 +231,18 @@ Art. 16
 Ermittlung der Gemeindeanteile
 1
 Das Amt für öffentlichen Verkehr und Verkehrskoordination, das Amt für
-zentrale Dienste der Erziehungsdirektion , das Sozialamt und Amt für Sozialversicherungen teilen der Finanzverwaltung die für die Ermittlung der Gemeindeanteile erforderlichen Berechnungsgrundlagen mit. *
+zentrale Dienste der Bildungs- und Kulturdirektion, das Amt für Integration und
+Soziales sowie das Amt für Sozialversicherungen teilen der Finanzverwaltung
+die für die Ermittlung der Gemeindeanteile erforderlichen Berechnungsgrundlagen mit. *
 2
 
-Die Gemeindeanteile werden berechnet: *
+Die Gemeindeanteile werden berechnet *
 
 a*
 
-durch das Amt für zentrale Dienste der Erziehungsdirektion für den Lastenausgleich Lehrergehälter,
-b * durch das Sozialamt für den Lastenausgleich Sozialhilfe,
+durch das Amt für zentrale Dienste der Bildungs- und Kulturdirektion für
+den Lastenausgleich Lehrergehälter,
+b * durch das Amt für Integration und Soziales für den Lastenausgleich Sozialhilfe,
 c * durch das Amt für öffentlichen Verkehr und Verkehrskoordination für den
 Lastenausgleich Öffentlicher Verkehr,
 d * durch die Finanzverwaltung für die Lastenausgleiche neue Aufgabenteilung, Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige.
@@ -255,13 +258,13 @@ Ende August des Folgejahres. Die Verrechnung der Differenz zwischen den geleiste
 Schlussabrechnung erfolgt mit der zweiten Akontozahlung des Folgejahres. *
 2
 
-Das Amt für zentrale Dienste der Erziehungsdirektion verfügt die Gemeindeanteile für den Lastenausgleich Lehrergehälter bis spätestens Ende Oktober
-des Jahres, in dem das abzurechnende Schuljahr zu Ende geht. 1) *
+Das Amt für zentrale Dienste der Bildungs- und Kulturdirektion verfügt die
+Gemeindeanteile für den Lastenausgleich Lehrergehälter bis spätestens Ende
+Oktober des Jahres, in dem das abzurechnende Schuljahr zu Ende geht. 1) *
 3
 
 Das Amt für Sozialversicherungen verfügt die Gemeindeanteile für die Lastenausgleiche Ergänzungsleistungen und Familienzulagen für Nichterwerbstätige
 bis spätestens Ende Mai des Folgejahres. *
-
 1)
 
 In Kraft am 1.8.2012
@@ -272,7 +275,8 @@ In Kraft am 1.8.2012
 
 4
 
-Das Sozialamt verfügt die Gemeindeanteile für den Lastenausgleich Sozialhilfe bis spätestens Ende Mai des Folgejahres. *
+Das Amt für Integration und Soziales verfügt die Gemeindeanteile für den
+Lastenausgleich Sozialhilfe bis spätestens Ende Mai des Folgejahres. *
 5
 
 Die Finanzverwaltung verfügt die Gemeindeanteile für den Lastenausgleich
@@ -334,8 +338,7 @@ BSG 432.271.1
 
 Art. 17d * Ausnahmeregelung
 1
-Betragen die Aufwendungen einer Gemeinde gemäss Artikel 24 Absatz 6 FILAG unter Einschluss der Gehaltskostenanteile gemäss Artikel 24b und 24e FILAG mehr als 400 Franken pro Einwohner, kann die Erziehungsdirektion den
-Kantonsanteil erhöhen.
+Betragen die Aufwendungen einer Gemeinde gemäss Artikel 24 Absatz 6 FILAG unter Einschluss der Gehaltskostenanteile gemäss Artikel 24b und 24e FILAG mehr als 400 Franken pro Einwohner, kann die Bildungs- und Kulturdirektion den Kantonsanteil erhöhen. *
 2
 
 Ein höherer Kantonsanteil kann insbesondere bewilligt werden, wenn
@@ -360,12 +363,12 @@ Budgetierung und Akontozahlungen
 1
 Für die Gemeindeanteile beim Lastenausgleich Lehrergehälter sind für das
 laufende Jahr monatliche Akontozahlungen zu leisten. Die Rechnungsstellung
-erfolgt durch das Amt für zentrale Dienste der Erziehungsdirektion. *
+erfolgt durch das Amt für zentrale Dienste der Bildungs- und Kulturdirektion. *
 2
 
 Für die sich im laufenden Jahr aus der Abrechnung des Lastenausgleichs
 Fürsorge voraussichtlich ergebenden Guthaben der Gemeinden bzw. Forderungen des Kantons sind bis Ende Juni Akontozahlungen zu leisten. Diese betragen maximal zwei Drittel des letzten Guthabens bzw. der letzten Forderung.
-Die Ermittlung des Guthabens bzw. der Forderung erfolgt durch das Sozialamt.
+Die Ermittlung des Guthabens bzw. der Forderung erfolgt durch das Amt für Integration und Soziales. *
 3
 
 Vom voraussichtlichen Gemeindeanteil beim Lastenausgleich öffentlicher Verkehr leisten die Gemeinden per Ende Februar und per Ende August des laufenden Jahres eine Akontozahlung im Umfang von je 50 Prozent. Die Rechnungsstellung erfolgt durch das Amt für öffentlichen Verkehr und Verkehrskoordination. *
@@ -422,7 +425,8 @@ oder bei den Massnahmen für besonders belastete Gemeinden finanzielle Einbussen
 
 2
 
-Der Regierungsrat legt auf Antrag der Justiz-, Gemeinde- und Kirchendirektion und der Finanzdirektion fest:
+Der Regierungsrat legt auf Antrag der Direktion für Inneres und Justiz und der
+Finanzdirektion fest: *
 a*
 
 den Ausgleich von finanziellen Einbussen infolge einer Zusammenlegung
@@ -534,11 +538,11 @@ Folgende Erlasse werden geändert:
 3.
 4.
 
-Verordnung vom 29. Juni 1983 über See- und Flussufer1):
-Wasserbauverordnung vom 15. November 19892):
+Verordnung vom 29. Juni 1983 über See- und Flussufer2):
+Wasserbauverordnung vom 15. November 19893):
 Verordnung vom 23. August 1995 über die Beiträge der Gemeinden an
-die Kosten des öffentlichen Verkehrs3):
-Kantonale Gewässerschutzverordnung vom 24. März 19994):
+die Kosten des öffentlichen Verkehrs4):
+Kantonale Gewässerschutzverordnung vom 24. März 19995):
 
 Art. 32
 Aufhebung eines Erlasses
@@ -556,10 +560,10 @@ Art. T1-1 *
 Zur Umstellung der Abrechnungsperiode auf das Schuljahr erstellt das Amt für
 zentrale Dienste der Erziehungsdirektion für den Lastenausgleich Lehrergehälter eine zusätzliche Abrechnung per 31. Juli 2012.
 
-1)
 2)
 3)
 4)
+5)
 
 BSG 704.111
 BSG 751.111.1
@@ -915,8 +919,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
-01.08.2012
 01.01.2012
+01.08.2012
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1081,6 +1085,17 @@ Beschluss
 24.10.2018
 24.10.2018
 24.10.2018
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
+10.03.2021
 
 631.111
 Inkrafttreten
@@ -1092,6 +1107,17 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 
 Element
 Art. T3-1
@@ -1102,6 +1128,17 @@ Art. 15 Abs. 3, c
 Art. 15 Abs. 3, d
 Art. 17b Abs. 2
 Anhang 1
+Art. 6 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
+Art. 17 Abs. 2
+Art. 17 Abs. 4
+Art. 17d Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 24 Abs. 2
 
 Änderung
 eingefügt
@@ -1112,6 +1149,17 @@ geändert
 eingefügt
 aufgehoben
 Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-067
@@ -1122,6 +1170,17 @@ BAG-Fundstelle
 18-071
 18-071
 18-071
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
+21-026
 
 631.111
 
@@ -1132,6 +1191,7 @@ Element
 Erlass
 Art. 4
 Art. 6
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 8 Abs. 1
@@ -1170,7 +1230,6 @@ Art. 15 Abs. 6
 Titel 4.1
 Art. 16 Abs. 1
 Art. 16 Abs. 1
-Art. 16 Abs. 1
 
 Beschluss
 22.08.2001
@@ -1178,6 +1237,7 @@ Beschluss
 26.10.2011
 27.11.2002
 26.10.2011
+10.03.2021
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1214,7 +1274,6 @@ Beschluss
 26.10.2011
 27.11.2002
 26.10.2011
-29.10.2014
 
 Inkrafttreten
 01.10.2001
@@ -1222,6 +1281,7 @@ Inkrafttreten
 01.08.2012
 01.01.2003
 01.08.2012
+01.05.2021
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1258,7 +1318,6 @@ Inkrafttreten
 01.01.2012
 01.01.2003
 01.01.2012
-01.01.2015
 
 Änderung
 Erstfassung
@@ -1268,19 +1327,20 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
 geändert
 geändert
 geändert
 geändert
 Titel geändert
 geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1300,7 +1360,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-geändert
 geändert
 geändert
 
@@ -1310,6 +1369,7 @@ BAG-Fundstelle
 11-123 | 12-12
 03-5
 11-123 | 12-12
+21-026
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1346,12 +1406,16 @@ BAG-Fundstelle
 11-123 | 12-12
 03-5
 11-129
-14-100
 
 17
 Element
+Art. 16 Abs. 1
+Art. 16 Abs. 1
+Art. 16 Abs. 2
 Art. 16 Abs. 2
 Art. 16 Abs. 2, a
+Art. 16 Abs. 2, a
+Art. 16 Abs. 2, b
 Art. 16 Abs. 2, b
 Art. 16 Abs. 2, c
 Art. 16 Abs. 2, c
@@ -1360,8 +1424,10 @@ Art. 17 Abs. 1
 Art. 17 Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 2
+Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 3
+Art. 17 Abs. 4
 Art. 17 Abs. 4
 Art. 17 Abs. 5
 Titel 4.2
@@ -1370,8 +1436,11 @@ Art. 17b
 Art. 17b Abs. 2
 Art. 17c
 Art. 17d
+Art. 17d Abs. 1
 Art. 18 Abs. 1
 Art. 18 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 19
 Art. 19 Abs. 1
@@ -1385,22 +1454,17 @@ Art. 19 Abs. 4
 Art. 20
 Art. 20 Abs. 1
 Art. 20 Abs. 2
-Art. 21
-Art. 22
-Art. 23
-Art. 24 Abs. 1
-Art. 24 Abs. 2, a
-Art. 24 Abs. 3
-Art. 26 Abs. 1
-Art. 28 Abs. 3
-Titel T1
-Art. T1-1
 
 631.111
 Beschluss
+29.10.2014
+10.03.2021
 26.10.2011
+10.03.2021
 26.10.2011
+10.03.2021
 26.10.2011
+10.03.2021
 26.10.2011
 29.10.2014
 26.10.2011
@@ -1408,9 +1472,11 @@ Beschluss
 29.10.2014
 27.11.2002
 26.10.2011
+10.03.2021
 26.10.2011
 26.10.2011
 26.10.2011
+10.03.2021
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1418,19 +1484,12 @@ Beschluss
 24.10.2018
 26.10.2011
 26.10.2011
+10.03.2021
 27.11.2002
 26.10.2011
+10.03.2021
+10.03.2021
 29.10.2014
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
 26.10.2011
 26.10.2011
 26.10.2011
@@ -1445,9 +1504,14 @@ Beschluss
 26.10.2011
 
 Inkrafttreten
+01.01.2015
+01.05.2021
 01.01.2012
+01.05.2021
 01.01.2012
+01.05.2021
 01.01.2012
+01.05.2021
 01.01.2012
 01.01.2015
 01.01.2012
@@ -1455,9 +1519,11 @@ Inkrafttreten
 01.01.2015
 01.01.2003
 01.08.2012
+01.05.2021
 01.01.2012
 01.01.2012
 01.01.2012
+01.05.2021
 01.01.2012
 01.01.2012
 01.08.2012
@@ -1465,19 +1531,12 @@ Inkrafttreten
 01.01.2019
 01.08.2012
 01.08.2012
+01.05.2021
 01.01.2003
 01.01.2012
+01.05.2021
+01.05.2021
 01.01.2015
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1493,11 +1552,7 @@ Inkrafttreten
 
 Änderung
 geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
-eingefügt
 geändert
 geändert
 eingefügt
@@ -1505,6 +1560,17 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -1512,6 +1578,9 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1527,21 +1596,16 @@ eingefügt
 Titel geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
+14-100
+21-026
 11-123 | 12-12
+21-026
 11-123 | 12-12
+21-026
 11-123 | 12-12
+21-026
 11-123 | 12-12
 14-100
 11-123 | 12-12
@@ -1549,9 +1613,11 @@ BAG-Fundstelle
 14-100
 03-5
 11-123 | 12-12
+21-026
 11-123 | 12-12
 11-129
 11-123 | 12-12
+21-026
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1559,19 +1625,12 @@ BAG-Fundstelle
 18-071
 11-123 | 12-12
 11-123 | 12-12
+21-026
 03-5
 11-123 | 12-12
+21-026
+21-026
 14-100
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
-11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
 11-123 | 12-12
@@ -1587,6 +1646,17 @@ BAG-Fundstelle
 
 631.111
 Element
+Art. 21
+Art. 22
+Art. 23
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 2, a
+Art. 24 Abs. 3
+Art. 26 Abs. 1
+Art. 28 Abs. 3
+Titel T1
+Art. T1-1
 Titel T2
 Art. T2-1
 Titel T3
@@ -1598,6 +1668,17 @@ Anhang 1
 
 18
 Beschluss
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+10.03.2021
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
+26.10.2011
 02.04.2014
 02.04.2014
 26.10.2016
@@ -1608,6 +1689,17 @@ Beschluss
 24.10.2018
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.05.2021
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.01.2015
 01.01.2015
 01.01.2017
@@ -1618,6 +1710,17 @@ Inkrafttreten
 01.01.2019
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1628,6 +1731,17 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+21-026
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
+11-123 | 12-12
 14-37
 14-37
 16-067
