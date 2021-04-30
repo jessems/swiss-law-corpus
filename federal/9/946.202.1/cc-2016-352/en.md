@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinance of 3 June 2016 on the Export, Import and Transit of Dual Use Goods, Specific Military Goods and Strategic Goods (Goods Control Ordinance, GCO)"
 short: "GCO"
 lang: "en"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20200101/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20200101-en-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20210501/en/xml/fedlex-data-admin-ch-eli-cc-2016-352-20210501-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance <br>on the Export, Import and Transit of Dual Use Goods, Specific Mili
 
 (Goods Control Ordinance, GCO)
 
-of 3 June 2016 (Status as of 1 January 2020)
+of 3 June 2016 (Status as of 1 May 2021)
 
 The Swiss Federal Council,
 
@@ -495,7 +495,7 @@ The legislation below is amended as follows:
 [^9]: Customs Tariff Act of 9 Oct. 1986 (SR 632.10). Annex 1 and 2 of the Customs Tariff Act can be viewed free of charges at www.ezv.admin.ch > Zolltarif - Tares.
 [^10]: The correction of 23 Aug. 2016 relates to the Italian text only (AS 2016 2969).
 [^11]: SR 311.0
-[^12]: [AS 1997 1704, 1999 2471, 2000 187 Art. 21 No 11, 2002 349 No II, 2005 601 Annex 7 No 4 3537, 2007 1469 Annex 4 No 63, 2008 5525 Annex 4 No II 3, 2009 6937 Annex 4 No II 22, 2011 3981, 2012 1703 Annex 6 No II 1 1773 6781 Attachment 2 No 4, 2014 2507 4553, 2016 493]
+[^12]: [AS 1997 1704; 1999 2471; 2000 187 Art. 21 No 11; 2002 349 No II; 2005 601 Annex 7 No 4 3537; 2007 1469 Annex 4 No 63; 2008 5525 Annex 4 No II 3; 2009 6937 Annex 4 No II 22; 2011 3981; 2012 1703 Annex 6 No II 1 1773 6781 Attachment 2 No 4; 2014 2507 4553; 2016 493]
 [^13]: SR 514.541
 [^14]: SR 941.41
 [^15]: The amendments may be consulted under AS 2016 2195.
