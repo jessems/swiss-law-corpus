@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "751.01"
 title: "Règlement d'exécution de la loi cantonale sur la géoinformation"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/64761/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/207729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12472"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juillet
 Règlement
 d'exécution de la loi cantonale sur la géoinformation
 (RLCGéo)
+
+État au
+1er mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la géoinformation (LGéo), du 5 octobre 20071) et ses
@@ -101,18 +104,17 @@ Art. 8 1Un modèle de géodonnées est au moins associé aux géodonnées de
 base de droit cantonal ou communal.
 2
 
-Le modèle de géodonnées de base doit être en trois dimensions si
-nécessaire.
-Le modèle de géodonnées doit être conçu pour permettre l’historisation si
-celle-ci est nécessaire. L’article 19 ci-dessous est réservé.
+Le modèle de géodonnées de base doit être en trois dimensions si nécessaire.
+
+Le modèle de géodonnées doit être conçu pour permettre l’historisation si celleci est nécessaire. L’article 19 ci-dessous est réservé.
 3
 
 Contenu
 
 Art. 9 1Le service partenaire du canton pour les géodonnées de base de droit
 cantonal respectivement la commune pour les géodonnées de droit communal
-prescrit un modèle de géodonnées et fixe la structure et le degré de
-spécification du contenu.
+prescrit un modèle de géodonnées et fixe la structure et le degré de spécification
+du contenu.
 2
 
 La structure des modèles de géodonnées doit au possible être harmonisée
@@ -163,49 +165,73 @@ dans les limites définies par la loi et le présent règlement.
 
 Niveau d'accès
 
-Art. 14 1Chaque géodonnée de base dispose d’un des niveaux d’accès (A.
+Art. 144) 1Chaque géodonnée de base dispose d’un des niveaux d’accès (A.
 public, B. partiellement public et C. verrouillé), prévu par le droit fédéral.
 Les niveaux d’accès sont définis par le Conseil d’État pour les géodonnées
 cantonales, et par la commune pour les géodonnées communales, avant la
 publication aux catalogues.
 2
 
+3
+
+Le préposé à la protection des données et à la transparence (PPDT) est
+consulté avant la publication.
 Autorisation
 d’accès
 
-Art. 15 1Le requérant à un accès pour une géodonnée partiellement public
-adresse sa demande écrite:
+Art. 155) 1La procédure d’accès à un document officiel définie par la législation
+sur la protection des données et la transparence est applicable à l’accès aux
+géodonnées de base.
+La personne requérant l’accès à une géodonnée de base adresse sa demande
+écrite :
+2
+
 a) au service partenaire pour les géodonnées de base cantonales ;
 b) à la commune ou à son service spécialisé pour les géodonnées de base
 communales.
-2
-
-Le service partenaire, respectivement la commune, statue soit en octroyant
-l’autorisation, le cas échéant avec des conditions, soit en délivrant une
-décision de refus sur la base des éléments mentionnés à l’article 16
-sommairement motivée.
-L’autorisation est retirée notamment lorsque :
-
 3
+
+Lorsque le service partenaire, respectivement la commune, entend refuser,
+restreindre, différer ou assortir de charges l’accès à une géodonnée de base, il
+en informe par écrit la personne concernée. Sa prise de position brièvement
+motivée indique la possibilité de saisir le PPDT pour conciliation (art. 43) et
+demande à la personne requérante cas échéant une confirmation de
+l’acceptation des motifs.
+Refus d'accès
+
+Art. 166) 1Le service partenaire, respectivement la commune, refuse l'accès
+aux géodonnées de base lorsque :
+a) le niveau C est attribué aux géodonnées concernées ;
+b) le niveau B est attribué aux géodonnées concernées et que le requérant ne
+se prévaut d’aucun intérêt public pour y accéder ou ;
+c) l'accès risque de compromettre la sécurité ou l'ordre publics.
+Le service partenaire, respectivement la commune retire l’autorisation
+notamment lorsque :
+2
 
 a) la sécurité ou l'ordre publics l'exigent ;
 b) les conditions d'octroi de l'autorisation ne sont plus remplies ;
 c) le titulaire de l'autorisation ne s'acquitte plus des émoluments dus ;
 d) le titulaire de l'autorisation contrevient à ses obligations.
-Refus d'accès
+Décisions
 
-Art. 16 Le service partenaire, respectivement la commune, refuse l'accès aux
-géodonnées de base lorsque :
-a) le niveau C est attribué aux géodonnées concernées ;
-b) le niveau B est attribué aux géodonnées concernées et que le requérant ne
-se prévaut d’aucun intérêt public pour y accéder ou ;
-c) l'accès risque de compromettre la sécurité ou l'ordre publics.
+Art. 177) Une fois les questions d’accès définitivement réglées, le service
+partenaire, respectivement la commune rend les éventuelles décisions formelles
+relatives aux conditions financières, émoluments et frais.
 
-Procédure
+4)
+5)
+6)
+7)
 
-Art. 17 La procédure d’accès à un document officiel définie par la législation
-sur la protection des données et la transparence s'applique par analogie.
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
 
+3
+
+751.01
 CHAPITRE 5
 Archivage et historisation
 Archivage
@@ -220,15 +246,13 @@ d) la méthode, le format et la périodicité de sauvegarde des données ;
 e) leur transfert périodique vers des formats de données appropriés ;
 f) les droits d'utilisation et d'exploitation attachés aux données ;
 g) les modalités de suppression et de destruction de données.
-3
 
-751.01
 Historisation
 
 Art. 19 L'historique des géodonnées de base de droit cantonal ou communal
 qui reproduisent des décisions liant des propriétaires ou des autorités est établi
-de façon à pouvoir reconstruire dans un délai raisonnable tout état de droit
-avec une sécurité suffisante, moyennant une charge de travail acceptable.
+de façon à pouvoir reconstruire dans un délai raisonnable tout état de droit avec
+une sécurité suffisante, moyennant une charge de travail acceptable.
 
 CHAPITRE 6
 Échange de géodonnées entre autorités
@@ -272,6 +296,9 @@ Cadastre des restrictions de droit public à la propriété foncière
 (cadastre RDPPF)
 Nature et objet
 
+4
+
+751.01
 Art. 23 1Le cadastre RDPPF doit proposer, au sens de la législation fédérale
 sur la géoinformation un service de recherche, de consultation et de
 téléchargement.
@@ -293,10 +320,6 @@ de pilotage siège au moins une fois par année.
 
 Le service compétent assume l'organisation technique du cadastre RDPPF et
 sa gestion.
-
-4
-
-751.01
 Contenu
 
 Art. 24 1En plus des restrictions définies par le Conseil fédéral, le cadastre
@@ -304,21 +327,22 @@ RDPPF contient les restrictions désignées dans le catalogue des géodonnées
 de base du canton.
 2
 
-Les communes peuvent désigner des restrictions supplémentaires fondées
-sur leur réglementation communale à faire parties du cadastre RDPPF.
+Les communes peuvent désigner des restrictions supplémentaires fondées sur
+leur réglementation communale à faire parties du cadastre RDPPF.
 Effet
 
-Art. 25 Les restrictions reproduites au cadastre RDPPF sont réputées
-connues de tous et opposables à chacun.
+Art. 25 Les restrictions reproduites au cadastre RDPPF sont réputées connues
+de tous et opposables à chacun.
 
-Publication et mise Art. 26 1Le cadastre RDPPF peut servir à la mise à l’enquête et à la
+Publication et mise Art. 26 1Le cadastre RDPPF peut servir à la mise à l’enquête et à la publication
 à l’enquête
-publication des informations d’une restriction dans la structure du modèlepublique
+des informations d’une restriction dans la structure du modèle-cadre définie à
+publique
 
-cadre définie à l’article 4 de l’OCRDP, pour autant que la loi ne l’interdise pas.
+l’article 4 de l’OCRDP, pour autant que la loi ne l’interdise pas.
 
-L’annonce de la mise à l’enquête et de l’approbation doit être faite par la
-Feuille officielle.
+L’annonce de la mise à l’enquête et de l’approbation doit être faite par la Feuille
+officielle.
 2
 
 L’autorité de laquelle émane la restriction définit les modalités.
@@ -340,13 +364,11 @@ d’inscription
 Art. 28 1L'autorité de laquelle émane une restriction ou le représentant
 désigné :
 a) est responsable de requérir son inscription au cadastre RDPPF ;
-b) met à disposition du service compétent les données numériques
-nécessaires.
+b) met à disposition du service compétent les données numériques nécessaires.
 2
 
-Ces données portent notamment sur le bien-fonds touché par la restriction,
-les dispositions juridiques qui la décrivent et le renvoi aux bases légales
-topiques.
+Ces données portent notamment sur le bien-fonds touché par la restriction, les
+dispositions juridiques qui la décrivent et le renvoi aux bases légales topiques.
 3
 
 L'autorité confirme au service compétent que les données transmises :
@@ -356,13 +378,15 @@ force, dans le respect des procédures prescrites ;
 b) sont en vigueur ;
 c) ont fait l'objet d'un examen de conformité avec la décision prise, sous sa
 responsabilité.
+5
+
+751.01
 Tâches du service
 compétent
 
 Art. 29 1À réception de la réquisition, le service compétent vérifie que le
-requérant a mis à disposition des données conformes à l'article précédent et
-que leur format est compatible avec le modèle-cadre défini par la
-Confédération.
+requérant a mis à disposition des données conformes à l'article précédent et que
+leur format est compatible avec le modèle-cadre défini par la Confédération.
 2
 
 À défaut, il ne procède pas à l'inscription et interpelle le requérant.
@@ -375,10 +399,6 @@ Mise à jour
 
 Art. 30 1La mise à jour de données incombe à l'autorité de laquelle émane la
 restriction.
-
-5
-
-751.01
 2
 
 La procédure d'inscription est applicable.
@@ -393,8 +413,8 @@ L'accès au cadastre se fait par le géoportail RDPPF du canton.
 
 2
 
-Durant ses heures d'ouverture, le service compétent met à disposition du
-public l’infrastructure pour accéder au géoportail RDPPF.
+Durant ses heures d'ouverture, le service compétent met à disposition du public
+l’infrastructure pour accéder au géoportail RDPPF.
 3
 
 Chacun peut librement et gratuitement consulter, télécharger et imprimer un
@@ -431,18 +451,25 @@ Il est de nature informative et ne remplace pas les inscriptions de servitude au
 niveau du registre foncier.
 3
 
-La mensuration officielle constitue la géodonnée de référence pour le
-cadastre des conduites.
+La mensuration officielle constitue la géodonnée de référence pour le cadastre
+des conduites.
 Contenu
 
-Art. 34 1Figurent notamment au cadastre des conduites les éléments
-suivants :
+Art. 34
+
+1
+
+Figurent notamment au cadastre des conduites les éléments suivants :
+
 a) de distribution d'eau ;
 b) d'évacuation des eaux usées (séparées, claires ou mixtes) ;
 c) d'électricité ;
 d) de gaz ;
 e) de chauffage à distance ;
 f) de communication (téléphone, fibre optique, réseaux Internet, câble, etc.) ;
+6
+
+751.01
 g) de transport de matière combustible ;
 h) de transport de matériaux.
 2
@@ -452,24 +479,21 @@ sportives se trouvant sur une surface délimitée et fermée ne font pas partie 
 cadastre des conduites.
 Responsable
 
-6
-
 Art. 35 Chaque propriétaire d’un réseau de conduites (ci-après : propriétaire
 de réseau) est responsable de la tenue et de la mise à jour du cadastre de ses
 conduites.
 
-751.01
 Rôle du service
 compétent
 
 Art. 36 Le service compétent se limite à :
 a) définir un modèle harmonisé pour la consultation basée sur les normes
-appliquées du secteur en collaboration avec les responsables de la tenue
-du cadastre des différentes conduites ;
-b) mettre en place les services de recherche et de consultation du cadastre
-des conduites pour l'ensemble du territoire neuchâtelois ;
-c) permettre, en accord avec le propriétaire des données, le téléchargement
-du cadastre des conduites.
+appliquées du secteur en collaboration avec les responsables de la tenue du
+cadastre des différentes conduites ;
+b) mettre en place les services de recherche et de consultation du cadastre des
+conduites pour l'ensemble du territoire neuchâtelois ;
+c) permettre, en accord avec le propriétaire des données, le téléchargement du
+cadastre des conduites.
 
 Transmission des
 données au
@@ -505,8 +529,8 @@ conduite existante, le propriétaire du réseau doit déterminer la position
 planimétrique et altimétrique de celle-ci à fouille ouverte.
 2
 
-Les personnes visées à l'article 38 ci-dessus doivent informer le propriétaire
-du réseau de conduites.
+Les personnes visées à l'article 38 ci-dessus doivent informer le propriétaire du
+réseau de conduites.
 Consultation
 
 Art. 40 1La consultation du cadastre des conduites se fait par le géoportail du
@@ -516,60 +540,41 @@ communales responsables pour la gestion du cadastre des conduites est
 attribuée d’office.
 2
 
+7
+
+751.01
 CHAPITRE 10
 Rues et adresses de bâtiments
 Principes
 
 Art. 41 Les communes informent le service compétent des attributions et
 changements de noms de rue ou de lieu dénommé.
-Art. 42 1Le service compétent
-d’attribution de numéro d’adresse.
+Art. 42 1Le service compétent conseille les communes en matière d’attribution
+de numéro d’adresse.
 2
 
-conseille
-
-Les communes informent le service
-changements des adresses de bâtiments.
-
-les
-
-communes
-
-compétent
-
-des
-
-en
-
-matière
-
-attributions
-
-et
-
-7
-
-751.01
+Les communes informent le service compétent des attributions et changements
+des adresses de bâtiments.
 3
 
-Les nouvelles adresses de bâtiment sont attribuées lors de la procédure
-d'octroi du permis de construire et sont communiquées au service compétent
-avec le projet de bâtiment.
+Les nouvelles adresses de bâtiment sont attribuées lors de la procédure d'octroi
+du permis de construire et sont communiquées au service compétent avec le
+projet de bâtiment.
 
 CHAPITRE 11
 Dispositions finales
 Protection des
 données
 
-Art. 43 Les décisions prise en application des articles 15 à 17 ci-dessus
-indiquent la possibilité de soumettre le cas et de saisir le préposé à la
-protection des données et à la transparence (PPDT).
+Art. 438) Les prises de positions des autorités compétentes relatives aux
+articles 15 à 16 ci-dessus indiquent la possibilité de saisir le PPDT pour
+conciliation.
 
 Recours
 
-Art. 44 1Les décisions prises par le service compétent, les services
-partenaires et le Conseil communal en matière de géoinformation peuvent faire
-l'objet d'un recours auprès du département.
+Art. 44 1Les décisions prises par le service compétent, les services partenaires
+et le Conseil communal en matière de géoinformation peuvent faire l'objet d'un
+recours auprès du département.
 Les décisions du département peuvent faire l’objet d’un recours auprès du
 Tribunal cantonal.
 2
@@ -577,20 +582,20 @@ Tribunal cantonal.
 3
 
 Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19794), sont applicables.
+(LPJA), du 27 juin 19799), sont applicables.
 Modification
 
 Art. 45 Le règlement d’exécution de la loi cantonale sur la mensuration
-officielle (RLCMO), du 18 décembre 19955), est modifié comme suit :
+officielle (RLCMO), du 18 décembre 199510), est modifié comme suit :
 Art. 15, al. 2 (nouveau)
 2
 
-Les prises de vues aériennes ou terrestres sont autorisées pour
-effectuer les travaux de mises à jour.
+Les prises de vues aériennes ou terrestres sont autorisées pour effectuer
+les travaux de mises à jour.
 Abrogation
 
 Art. 46 L'arrêté relatif aux systèmes et aux cadres de référence géodésiques,
-du 30 novembre 20166), est abrogé.
+du 30 novembre 201611), est abrogé.
 
 Entrée en vigueur
 
@@ -606,12 +611,12 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er juillet
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-5)
-6)
+8)
+
+Teneur selon A du 5 mai 2021 (FO 2021 N° 18) avec effet au 1 er mai 2021
+RSN 152.130
+10) RSN 215.421
+11) FO 2016 N° 48
+9)
 
 8
-
-RSN 152.130
-RSN 215.421
-FO 2016 N° 48
