@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.5"
 title: "Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation"
 lang: "de"
-version: "2011-04-01"
-source: "https://zh.odat.ch/cc/172.5-072.html"
+version: "2021-05-01"
+source: "https://zh.odat.ch/cc/172.5-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21703"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -33,21 +33,30 @@ Diese Verordnung regelt
 
 ###### § 2 KFO – a. Einsatz
 
-Neben dem Einsatz in ausserordentlichen Lagen dient die KFO
+<sup>1</sup> Neben dem Einsatz in ausserordentlichen Lagen dient die KFO
 
 - a. für Einsätze im Rahmen des Bevölkerungsschutzes bei bewaffneten Konflikten,
 - b. zur Bewältigung von Ereignissen anderer Lagen.
 
+<sup>2</sup> Die Direktionen können beim Regierungsrat die Unterstützung der KFO beantragen. Deren Einsatz erfolgt in Absprache mit der Sicherheitsdirektion.[^4]
+
+<sup>3</sup> Der Regierungsrat entscheidet über den Einsatz der KFO ausserhalb von ausserordentlichen Lagen.[^4]
+
 ###### § 3 b. Fachstab
 
-<sup>1</sup> Ständige Mitglieder des Fachstabs der KFO sind die Chefinnen oder die Chefs bzw. die von ihnen bezeichneten Stellvertreterinnen oder Stellvertreter folgender Verwaltungseinheiten:
+<sup>1</sup> Ständige Mitglieder des Fachstabs der KFO sind die Chefinnen oder die Chefs bzw. die von ihnen bezeichneten Vertreterinnen oder Vertreter folgender Verwaltungseinheiten:[^5]
 
 - a. der Kantonspolizei,
 - b. des Amtes für Militär und Zivilschutz,
 - c. der Kantonalen Feuerwehr,
 - d. des Amtes für Abfall, Wasser, Energie und Luft,
 - e. des Kantonsärztlichen Dienstes,
-- f. der Kommunikationsabteilung des Regierungsrates.
+- f. des Amtes für Wirtschaft und Arbeit,
+- g. der Kommunikationsabteilung des Regierungsrates,
+- h. der Staatskanzlei,
+- i. der für das integrale Risikomanagement zuständigen Stelle,
+- j. der Stadträte der Städte Zürich und Winterthur,
+- k. des Verbandes der Gemeindepräsidien.
 
 <sup>2</sup> Der Regierungsrat kann bei der Bewältigung von ausserordentlichen Lagen weitere Mitglieder beiziehen.
 
@@ -106,10 +115,7 @@ Die Vorsteherin oder der Vorsteher der Sicherheitsdirektion
 
 ###### § 9 Aufgaben des Regierungsrates – a. Allgemeines
 
-<sup>1</sup> Im Rahmen seiner Aufgaben gemäss § 10 BSG[^3] entscheidet der Regierungsrat insbesondere über
-
-- a. Anträge des Fachstabes,
-- b. zusätzliche Aufträge an die Leitung der KFO.
+<sup>1</sup> Im Rahmen seiner Aufgaben gemäss § 10 BSG[^3] entscheidet der Regierungsrat insbesondere über zusätzliche Aufträge an die Leitung der KFO.[^5]
 
 <sup>2</sup> Er kann ereignisbezogen einen Ausschuss einsetzen. Diesem gehören die Regierungspräsidentin oder der Regierungspräsident, die Vorsteherin oder der Vorsteher der Sicherheitsdirektion und ein weiteres Regierungsmitglied an.
 
@@ -135,13 +141,12 @@ Ist rechtzeitiges Handeln des Regierungsrates nicht möglich, trifft an dessen S
 
 ###### § 14 Aufgaben des Fachstabs
 
-<sup>1</sup> Der Fachstab
+<sup>1</sup> Der Fachstab[^5]
 
 - a. beobachtet und beurteilt die Lage und analysiert die Bedrohung,
 - b. trifft Sofortmassnahmen,
 - c. erarbeitet Massnahmenpläne für mögliche Situationen,
-- d. beantragt dem Regierungsrat die strategischen Massnahmen,
-- e. gibt fachlich erforderliche Empfehlungen zuhanden Dritter ab.
+- d. gibt fachlich erforderliche Empfehlungen zuhanden Dritter ab.
 
 <sup>2</sup> Der Regierungsrat kann ihm im Einzelfall weitere Aufgaben zur selbstständigen Erledigung übertragen.
 
@@ -162,3 +167,5 @@ Besteht bei einer ausserordentlichen Lage in den Städten Zürich oder Winterthu
 [^1]: OS 66, 249; Begründung siehe ABl 2011, 93.
 [^2]: Inkrafttreten: 1. April 2011.
 [^3]: LS 520.
+[^4]: Eingefügt durch RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In Kraft seit 1. Mai 2021.
+[^5]: Fassung gemäss RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In Kraft seit 1. Mai 2021.
