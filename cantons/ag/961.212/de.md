@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200833/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206390/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 1. April 2021)
+Vom 15. April 2020 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung und Art. 6 Abs. 1 der Verordnung
@@ -102,9 +102,10 @@ Fr. 100'000.– werden ausschliesslich nicht rückzahlbare Beiträge in der Höh
 1quater Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem
 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war. Es muss zudem
 den Nachweis der Überlebensfähigkeit erbringen, der glaubhaft aufzeigt, dass die Finanzierung des Unternehmens mit der Härtefallmassnahme gesichert werden kann. *
-1quinquies Bringen Eigentümer frisches Eigenkapital in das Unternehmen ein oder verzichten Fremdkapitalgeber auf ihre Forderungen, können nicht rückzahlbare Beiträge
-in der Höhe bis höchstens Fr. 1.5 Mio. ausgerichtet werden. Das zusätzliche Eigenkapital oder der Forderungsverzicht müssen insgesamt mindestens dem vom Kanton zusätzlich gewährten Beitrag entsprechen.
-*
+1quinquies … *
+1sexies Ist das Unternehmen zwischen dem 1. Januar 2020 und dem 31. Dezember 2020
+überschuldet, kann für die Gewährung einer Härtefallmassnahme gemäss § 7a verlangt werden, dass Eigentümer frisches Eigenkapital in das Unternehmen einbringen
+oder Fremdkapitalgeber auf ihre Forderungen verzichten. *
 2 Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. Oktober 2020
 gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden
 haben und Sitz im Kanton Aargau haben. *
@@ -113,13 +114,23 @@ einzureichen. *
 3bis Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 bis Fr. 200'000.– können
 im vereinfachten Verfahren ohne Einzelfallprüfung nicht rückzahlbare Beiträge in der
 Höhe von 10 % des Umsatzes, maximal Fr. 20'000.–, ausgerichtet werden. *
-4 Für die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19-Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons zu berücksichtigen.
+3ter Kann das Unternehmen bei einem normalen Geschäftsgang nach der Covid-19Pandemie einen Kredit innerhalb von fünf bis sieben Jahren, im Ausnahmefall bis zu
+zehn Jahren, amortisieren, wird der Liquiditätsbedarf mit einem Kredit gedeckt. Die
+Möglichkeit der Amortisation wird anhand der Einnahmen und Ausgaben der Jahre
+2017 bis 2019 und der aktuellen Verschuldungssituation geprüft. Ist eine Amortisation innerhalb von fünf bis sieben Jahren, im Ausnahmefall bis zu zehn Jahren, nicht
+möglich, wird der Liquiditätsbedarf mit einem nicht rückzahlbaren Beitrag gedeckt.
+Eine Kombination von Kredit und nicht rückzahlbarem Beitrag ist möglich, wobei der
+Kreditanteil so hoch ist, dass dieser innerhalb von fünf bis sieben Jahren, im Ausnahmefall bis zu zehn Jahren, amortisiert werden kann. *
+4…*
 5 Die Kreditausfallgarantien des Kantons zugunsten der Geschäftsbanken von aargauischen Unternehmen betragen 100 % des Kredits.
-6 In den Garantieverträgen beziehungsweise Verfügungen über die nicht rückzahlbaren Beiträge werden geeignete Bedingungen und Auflagen zur Missbrauchsbekämpfung, namentlich Rückforderungsvorbehalte, Meldepflichten und Sicherheiten, festgelegt. *
 
 3
 
 961.212
+6 In den Garantieverträgen beziehungsweise Verfügungen über die nicht rückzahlba-
+
+ren Beiträge werden geeignete Bedingungen und Auflagen zur Missbrauchsbekämpfung, namentlich Rückforderungsvorbehalte, Meldepflichten und Sicherheiten, festgelegt. *
+7 Der Kanton kann gewährte Härtefallmassnahmen zurückfordern, wenn das Unternehmen die Geschäftstätigkeit innerhalb eines Jahres nach Gewährung der Härtefallmassnahmen aufgibt. *
 § 7b * Härtefallmassnahmen bei behördlich angeordneten Betriebsschliessungen
 (Fixkostenbeiträge)
 1 Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19Härtefallverordnung erfüllen, werden Fixkostenbeiträge in Form von nicht rückzahlbaren Beiträgen ausgerichtet, wenn der ganze Betrieb oder ein wesentlicher Betriebsteil vom 1. November 2020 bis 30. Juni 2021 während insgesamt mindestens 40 Tagen
@@ -132,22 +143,27 @@ gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befund
 haben und Sitz im Kanton Aargau haben. Pro Unternehmen kann ein Gesuch für alle
 betroffenen Betriebsteile eingereicht werden. *
 4 Die Fixkostenbeiträge werden für die Dauer der behördlich angeordneten Schliessung ausgerichtet. Der Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesenen Gesamtaufwand 2019 und beträgt pro Monat maximal
-Fr. 50'000.-.
+Fr. 50'000.–.
 5 Das Unternehmen hat gegenüber dem Kanton zu bestätigen, dass es zwischen dem
 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
+5bis Ist das Unternehmen zwischen dem 1. Januar 2020 und dem 31. Dezember 2020
+überschuldet, kann für die Gewährung einer Härtefallmassnahme gemäss § 7b verlangt werden, dass Eigentümer frisches Eigenkapital in das Unternehmen einbringen
+oder Fremdkapitalgeber auf ihre Forderungen verzichten. *
 6 Das Unternehmen muss gegenüber dem Kanton bestätigen, dass es beabsichtigt,
 nach der behördlich angeordneten Schliessung wieder zu öffnen. Der Kanton kann
 Fixkostenbeiträge zurückverlangen, wenn das Unternehmen nach der behördlich angeordneten Schliessung nicht weitergeführt wird.
-7 Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a und 7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung nicht überschritten werden dürfen. *
-7bis Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7b erhalten haben,
-können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die
-Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung dürfen nicht überschritten werden. *
-8 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
-einzureichen. *
+7 Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a und 7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19Härtefallverordnung nicht überschritten werden dürfen. *
 
 4
 
 961.212
+7bis Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7b erhalten haben,
+
+können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die
+Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung dürfen nicht
+überschritten werden. *
+8 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
+einzureichen. *
 § 7c *
 
 Härtefallmassnahmen für von geschlossenen Betrieben stark abhängige
@@ -165,19 +181,24 @@ Beitrag pro Tag bemisst sich am branchenüblichen Fixkostenanteil am ausgewiesen
 Gesamtaufwand 2019 und beträgt höchstens 20 % des durchschnittlichen Jahresumsatzes 2018 und 2019, pro Monat maximal Fr. 50'000.–.
 4 Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem
 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
+4bis Ist das Unternehmen zwischen dem 1. Januar 2020 und dem 31. Dezember 2020
+überschuldet, kann für die Gewährung einer Härtefallmassnahme gemäss § 7c verlangt werden, dass Eigentümer frisches Eigenkapital in das Unternehmen einbringen
+oder Fremdkapitalgeber auf ihre Forderungen verzichten. *
 5 Das Unternehmen muss gegenüber dem Kanton bestätigen, dass es beabsichtigt, seinen Betrieb nach der behördlich angeordneten Schliessung der belieferten Betriebe
 weiterzuführen. Der Kanton kann Fixkostenbeiträge zurückverlangen, wenn das Unternehmen nach der behördlich angeordneten Schliessung der belieferten Betriebe
 nicht weitergeführt wird.
-6 Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a und 7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung nicht überschritten werden dürfen.
-7 Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7c erhalten haben,
-können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die
-Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung dürfen nicht überschritten werden.
-8 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
-einzureichen.
+6 Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a und 7d werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19Härtefallverordnung nicht überschritten werden dürfen. *
 
 5
 
 961.212
+7 Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7c erhalten haben,
+
+können einen nicht rückzahlbaren Beitrag gemäss § 7d sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die jeweiligen Voraussetzungen erfüllen. Die
+Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung dürfen nicht
+überschritten werden. *
+8 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
+einzureichen.
 § 7d * Härtefallmassnahmen für Unternehmen mit Umsatzeinbussen ab 40 %
 1 Unternehmen, welche die Anforderungen des 1. und 2. Abschnitts der Covid-19Härtefallverordnung erfüllen und deren Umsatzeinbusse im Jahr 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019
 40 % oder mehr beträgt, können auf Gesuch hin nicht rückzahlbare Beiträge ausgerichtet werden. Bei Umsatzrückgängen in den Monaten Januar 2021 bis Juni 2021
@@ -186,23 +207,53 @@ kann das Unternehmen für die Berechnung des Umsatzrückgangs anstelle des Jahre
 gegründet wurden oder sich zu diesem Zeitpunkt nachweislich in Gründung befunden
 haben und Sitz im Kanton Aargau haben.
 3 Die nicht rückzahlbaren Beiträge berechnen sich anhand eines branchenüblichen
-Fixkostenanteils am Gesamtumsatz 2019 zuzüglich Abschreibungen und anhand der
-Umsatzeinbusse im Jahr 2020 respektive der letzten 12 Monate gegenüber den Jahren
-2018 und 2019. Im Zusammenhang mit besonderem Personalaufwand kann das Departement Volkswirtschaft und Inneres (DVI) den Fixkostenansatz erhöhen. Eine Abgeltung wird für die Monate November 2020 bis Juni 2021 gewährt.
+Anteils an den Fixkosten samt Abschreibungen und anhand der Umsatzeinbusse im
+Jahr 2020 respektive der letzten 12 Monate gegenüber den Jahren 2018 und 2019. Im
+Zusammenhang mit besonderen Aufwandpositionen kann das Departement Volkswirtschaft und Inneres (DVI) den Fixkostenansatz erhöhen. *
 4 Das Unternehmen hat gegenüber dem Kanton zu belegen, dass es zwischen dem
 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war.
-5 Bringen Eigentümer frisches Eigenkapital in das Unternehmen ein oder verzichten
-Fremdkapitalgeber auf ihre Forderungen, können nicht rückzahlbare Beiträge in der
-Höhe bis höchstens Fr. 1.5 Mio. ausgerichtet werden. Das zusätzliche Eigenkapital
-oder der Forderungsverzicht müssen insgesamt mindestens dem vom Kanton zusätzlich gewährten Beitrag entsprechen.
+4bis Ist das Unternehmen zwischen dem 1. Januar 2020 und dem 31. Dezember 2020
+überschuldet, kann für die Gewährung einer Härtefallmassnahme gemäss § 7a verlangt werden, dass Eigentümer frisches Eigenkapital in das Unternehmen einbringen
+oder Fremdkapitalgeber auf ihre Forderungen verzichten. *
+5…*
 6 Für die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19-Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons zu berücksichtigen.
-7 Bereits gewährte nicht rückzahlbare Beiträge gemäss §§ den 7a–7c werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss Art. 8 Covid-19-Härtefallverordnung nicht überschritten werden dürfen.
-8 Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7d erhalten haben,
-können einen nicht rückzahlbaren Beitrag gemäss den §§ 7b und 7c sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die Voraussetzungen erfüllen.
-9 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
-einzureichen.
+7
+Bereits gewährte nicht rückzahlbare Beiträge gemäss den §§ 7a–7c werden angerechnet, wobei gesamthaft die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19Härtefallverordnung nicht überschritten werden dürfen. *
 
 6
+
+961.212
+8 Unternehmen, die einen nicht rückzahlbaren Beitrag gemäss § 7d erhalten haben,
+
+können einen nicht rückzahlbaren Beitrag gemäss den §§ 7b und 7c sowie eine Kreditausfallgarantie gemäss § 7a beantragen, wenn sie die Voraussetzungen erfüllen.
+Die Höchstgrenzen gemäss den Art. 8 und 8a Covid-19-Härtefallverordnung dürfen
+nicht überschritten werden. *
+9 Gesuche sind bis spätestens 30. Juni 2021 über das elektronische Behördenportal
+einzureichen.
+10 Der Kanton kann gewährte Härtefallmassnahmen zurückfordern, wenn das Unternehmen die Geschäftstätigkeit innerhalb eines Jahres nach Gewährung der Härtefallmassnahmen aufgibt. *
+§ 7e *
+
+Härtefallmassnahmen für Unternehmen mit einem Jahresumsatz über
+5 Millionen Franken
+1 Für Unternehmen mit einem Jahresumsatz über Fr. 5 Mio. richten sich die Anforderungen an die Unternehmen und die Anforderungen an die Ausgestaltung der Härtefallmassnahmen nach der Covid-19-Härtefallverordnung.
+2 Unternehmen mit einem Jahresumsatz über Fr. 5 Mio. und einer Umsatzeinbusse
+zwischen 25 % und 40 % können eine Härtefallmassnahme gemäss § 7a beantragen,
+wenn sie nicht behördlich geschlossen sind.
+§ 7f * Unternehmen mit klar abgrenzbaren Tätigkeitsbereichen
+1 Die Berücksichtigung einer Spartenrechnung gemäss Art. 2a Covid-19-Härtefallverordnung kann für die Härtefallmassnahme gemäss § 7d beantragt werden. Voraussetzung ist ein Gesamtumsatz im Durchschnitt der Jahre 2018 und 2019 von mindestens
+Fr. 200'000.–.
+2 Der Nachweis der Spartenrechnung ist mittels den Jahresabschlüssen oder der spartenweise geführten Buchhaltung der Jahre 2018 bis 2020 zu erbringen.
+§ 7g * Unternehmensgründungen zwischen März und September 2020
+1 Unternehmen, die zwischen dem 1. März 2020 und dem 1. Oktober 2020 gegründet
+worden sind, können Massnahmen gemäss den §§ 7a–7d beantragen, wenn sie folgende Zusatzvoraussetzungen erfüllen:
+a)
+das Unternehmen darf sich am 15. Dezember 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden haben, es sei denn, dass
+zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung
+vorliegt oder das Verfahren durch Zahlung abgeschlossen ist,
+b)
+das Unternehmen darf zwischen dem Gründungszeitpunkt und dem 31. Dezember 2020 nicht überschuldet sein.
+
+7
 
 961.212
 2.5 Vollzug
@@ -240,7 +291,7 @@ gemäss § 7a. *
 Zinszahlungsrückstände der gemäss § 7a gewährten Kredite. *
 4 Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen Kreditausfallgarantievertrag.
 
-7
+8
 
 961.212
 § 11
@@ -277,9 +328,9 @@ Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10 der Ve
 § 13a * …
 1)
 
-8
-
 SR 442.15
+
+9
 
 961.212
 3ter. Entschädigungen im freiwilligen Schulsport *
@@ -316,9 +367,9 @@ Jahre.
 
 1)
 
-SR 415.022
+10
 
-9
+SR 415.022
 
 961.212
 4. Schlussbestimmungen
@@ -334,7 +385,7 @@ Dieth
 Staatsschreiberin
 Trivigno
 
-10
+11
 
 961.212
 Änderungstabelle - Nach Beschluss
@@ -404,6 +455,8 @@ Beschluss
 23.12.2020
 23.12.2020
 
+12
+
 Inkrafttreten
 11.05.2020
 11.05.2020
@@ -668,8 +721,6 @@ AGS Fundstelle
 2020/16-01
 2020/16-01
 
-11
-
 961.212
 Beschluss
 23.12.2020
@@ -700,8 +751,26 @@ Beschluss
 24.03.2021
 24.03.2021
 24.03.2021
-
-12
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
 
 Inkrafttreten
 24.12.2020
@@ -732,6 +801,26 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
 
 Element
 Titel 3.
@@ -762,6 +851,26 @@ Titel 3.
 § 8 Abs. 3
 § 9 Abs. 3
 § 11 Abs. 1
+§ 7a Abs. 1quinquies
+§ 7a Abs. 1sexies
+§ 7a Abs. 3ter
+§ 7a Abs. 4
+§ 7a Abs. 7
+§ 7b Abs. 5bis
+§ 7b Abs. 7
+§ 7b Abs. 7bis
+§ 7c Abs. 4bis
+§ 7c Abs. 6
+§ 7c Abs. 7
+§ 7d Abs. 3
+§ 7d Abs. 4bis
+§ 7d Abs. 5
+§ 7d Abs. 7
+§ 7d Abs. 8
+§ 7d Abs. 10
+§ 7e
+§ 7f
+§ 7g
 
 Änderung
 geändert
@@ -792,6 +901,26 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 AGS Fundstelle
 2020/16-01
@@ -822,6 +951,28 @@ AGS 2021/03-01
 AGS 2021/03-01
 AGS 2021/03-01
 AGS 2021/03-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+
+13
 
 961.212
 Änderungstabelle - Nach Paragraph
@@ -872,24 +1023,26 @@ Titel 2.3
 § 7a Abs. 1ter
 § 7a Abs. 1quater
 § 7a Abs. 1quinquies
+§ 7a Abs. 1quinquies
+§ 7a Abs. 1sexies
 § 7a Abs. 2
 § 7a Abs. 3
 § 7a Abs. 3bis
+§ 7a Abs. 3ter
+§ 7a Abs. 4
 § 7a Abs. 6
+§ 7a Abs. 7
 § 7b
 § 7b Abs. 1
 § 7b Abs. 3
+§ 7b Abs. 5bis
+§ 7b Abs. 7
 § 7b Abs. 7
 § 7b Abs. 7bis
+§ 7b Abs. 7bis
 § 7b Abs. 8
-§ 7c
-§ 7d
-§ 8 Abs. 1
-§ 8 Abs. 1
-§ 8 Abs. 1
-§ 8 Abs. 3
-§ 8 Abs. 3
-§ 8 Abs. 3
+
+14
 
 Beschluss
 16.12.2020
@@ -938,23 +1091,23 @@ Beschluss
 20.01.2021
 20.01.2021
 20.01.2021
+28.04.2021
+28.04.2021
 24.03.2021
 24.03.2021
 24.03.2021
+28.04.2021
+28.04.2021
 24.03.2021
+28.04.2021
 20.01.2021
 24.03.2021
 24.03.2021
+28.04.2021
 24.03.2021
+28.04.2021
 24.03.2021
-24.03.2021
-24.03.2021
-24.03.2021
-16.12.2020
-20.01.2021
-24.03.2021
-16.12.2020
-20.01.2021
+28.04.2021
 24.03.2021
 
 Inkrafttreten
@@ -1004,23 +1157,23 @@ Inkrafttreten
 14.01.2021
 14.01.2021
 14.01.2021
+01.05.2021
+01.05.2021
 01.04.2021
 01.04.2021
 01.04.2021
+01.05.2021
+01.05.2021
 01.04.2021
+01.05.2021
 14.01.2021
 01.04.2021
 01.04.2021
+01.05.2021
 01.04.2021
+01.05.2021
 01.04.2021
-01.04.2021
-01.04.2021
-01.04.2021
-01.12.2020
-14.01.2021
-01.04.2021
-01.12.2020
-14.01.2021
+01.05.2021
 01.04.2021
 
 Änderung
@@ -1070,22 +1223,22 @@ eingefügt
 geändert
 eingefügt
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
+aufgehoben
 eingefügt
 geändert
 geändert
-geändert
 eingefügt
+eingefügt
+aufgehoben
 geändert
 eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
+eingefügt
 geändert
 geändert
 
@@ -1136,29 +1289,47 @@ AGS 2021/03-01
 AGS 2021/01-01
 AGS 2021/01-01
 AGS 2021/01-01
+2021/05-01
+2021/05-01
 AGS 2021/03-01
 AGS 2021/03-01
 AGS 2021/03-01
+2021/05-01
+2021/05-01
 AGS 2021/03-01
+2021/05-01
 AGS 2021/01-01
 AGS 2021/03-01
 AGS 2021/03-01
+2021/05-01
 AGS 2021/03-01
+2021/05-01
 AGS 2021/03-01
+2021/05-01
 AGS 2021/03-01
-AGS 2021/03-01
-AGS 2021/03-01
-2020/15-26
-AGS 2021/01-01
-AGS 2021/03-01
-2020/15-26
-AGS 2021/01-01
-AGS 2021/03-01
-
-13
 
 961.212
 Element
+§ 7c
+§ 7c Abs. 4bis
+§ 7c Abs. 6
+§ 7c Abs. 7
+§ 7d
+§ 7d Abs. 3
+§ 7d Abs. 4bis
+§ 7d Abs. 5
+§ 7d Abs. 7
+§ 7d Abs. 8
+§ 7d Abs. 10
+§ 7e
+§ 7f
+§ 7g
+§ 8 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 3
+§ 8 Abs. 3
 § 9 Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
@@ -1188,9 +1359,27 @@ Titel 3quinquies.
 Anhang 01
 Anhang 01
 
-14
-
 Beschluss
+24.03.2021
+28.04.2021
+28.04.2021
+28.04.2021
+24.03.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+16.12.2020
+20.01.2021
+24.03.2021
+16.12.2020
+20.01.2021
+24.03.2021
 16.12.2020
 16.12.2020
 16.12.2020
@@ -1221,6 +1410,26 @@ Beschluss
 16.12.2020
 
 Inkrafttreten
+01.04.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.04.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.12.2020
+14.01.2021
+01.04.2021
+01.12.2020
+14.01.2021
+01.04.2021
 01.12.2020
 01.12.2020
 01.12.2020
@@ -1251,6 +1460,26 @@ Inkrafttreten
 01.12.2020
 
 Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1281,6 +1510,26 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+AGS 2021/03-01
+2021/05-01
+2021/05-01
+2021/05-01
+AGS 2021/03-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2021/05-01
+2020/15-26
+AGS 2021/01-01
+AGS 2021/03-01
+2020/15-26
+AGS 2021/01-01
+AGS 2021/03-01
 2020/15-26
 2020/15-26
 2020/15-26
@@ -1309,3 +1558,5 @@ AGS 2021/03-01
 2020/15-26
 2020/7-01
 2020/15-26
+
+15
