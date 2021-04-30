@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/98119/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206328/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur les communes
 (LCo)
-du 05.02.2004 (état 01.01.2012)
+du 05.02.2004 (état 01.05.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 lettre a, 42 alinéa 1 et 75 alinéas 3 et 4 de la
@@ -184,8 +184,8 @@ habiles à voter dans la commune peuvent provoquer la réunion de l'assemblée p
 1
 
 La requête du cinquième du corps électoral est déposée par écrit, avec
-mention des objets à traiter. Le retrait des signatures est inopérant, une
-fois la requête déposée.
+mention de l’objet à traiter. Le retrait des signatures est inopérant, une fois
+la requête déposée. *
 2
 
 Par la voie du règlement d'organisation, les communes peuvent abaisser
@@ -200,7 +200,7 @@ Les assemblées primaires sont convoquées par affichage au pilier public
 20 jours au moins avant la date de la séance.
 1
 
-Le règlement communal d'organisation peut prévoir des moyens complémentaires de publication.
+Le conseil communal ou le règlement communal d'organisation peut prévoir des moyens complémentaires de publication. *
 2
 
 Art. 10
@@ -215,8 +215,7 @@ L'assemblée ne peut se prononcer valablement que sur les objets prévus
 d'une discussion, si l'assemblée la juge opportune.
 2
 
-Les objets prévus dans la requête ayant provoqué la convocation d'une
-assemblée primaire extraordinaire doivent être traités en priorité.
+L’objet prévu dans la requête ayant provoqué la convocation d'une assemblée primaire extraordinaire doit être traité en priorité. *
 3
 
 Avec l'accord de l'assemblée, le conseil municipal peut retirer un objet de
@@ -241,6 +240,18 @@ la municipalité. Un reçu peut être exigé par celui qui dépose la requête.
 4
 
 175.1
+Art. 11a * Publicité
+Les séances de l’assemblée primaire sont publiques. L'assemblée peut
+toutefois décider le huis clos si un intérêt prépondérant public ou privé
+l'exige.
+1
+
+Les tiers qui assistent à l’assemblée primaire sont placés de manière à ne
+pas gêner le déroulement régulier des délibérations, notamment la constatation exacte du résultat des votes. Ils ne sont pas autorisés à prendre la
+parole et doivent se comporter de manière convenable sous peine d'être
+exclus de la salle.
+2
+
 Art. 12
 
 Quorum
@@ -266,16 +277,26 @@ municipal.
 
 Art. 14
 
-Mise à disposition des règlements
+Mise à disposition des règlements et d'autres documents *
 
 Les règlements soumis à l'assentiment de l'assemblée primaire doivent
 être mis à la disposition du public, gratuitement, auprès du secrétariat municipal.
 1
 
-Le conseil municipal peut décider en outre l'envoi à chaque ménage de citoyens ou à chaque électeur d'un exemplaire du projet de règlement en
-question.
+Le conseil municipal peut décider la publication du projet de règlement sur
+le site internet de la commune ou son envoi à chaque ménage de citoyens
+ou à chaque électeur. *
 2
 
+Pour chaque objet soumis à l’approbation de l’assemblée primaire, le
+conseil municipal met à la disposition du public, gratuitement, les informa tions et documents utiles, auprès du secrétariat municipal et, dans la mesure du possible, sur le site internet de la commune. A défaut de publication
+sur le site, un citoyen peut obtenir les informations et documents utiles par
+voie électronique. *
+2bis
+
+5
+
+175.1
 Cette mise à disposition doit intervenir simultanément avec la convocation
 de l'assemblée primaire.
 3
@@ -293,13 +314,10 @@ montrer les pièces à l'appui des comptes communaux, à l'exception des
 dossiers fiscaux et dans le respect des dispositions de la loi sur la protec tion des données.
 2
 
-Les comptes et le budget sont transmis, en deux exemplaires, au département chargé de la surveillance des finances communales dans les 60
-jours dès l'expiration du délai de dépôt.
+Les comptes et le budget sont transmis, en deux exemplaires ou par voie
+numérique au département chargé de la surveillance des finances communales dans les 60 jours dès leur approbation par l’assemblée primaire. *
 3
 
-5
-
-175.1
 Art. 16
 
 Mode de délibérations
@@ -325,6 +343,9 @@ Les règlements sont soumis au vote article par article ou, si la majorité de
 l'assemblée le décide, chapitre par chapitre ou en bloc.
 4
 
+6
+
+175.1
 Dans les délibérations article par article, un vote de l'assemblée n'intervient que s'il y a plusieurs propositions en présence. Dans ce cas, le texte
 initial est opposé en premier lieu à la proposition présentée au cours de
 l'assemblée, puis, le cas échéant, à la contreproposition du conseil municipal. Si plusieurs propositions de modification sont présentées, celles-ci sont
@@ -350,18 +371,14 @@ les cinq jours qui précèdent l'assemblée.
 Art. 17
 1
 
+Compétences inaliénables
+
 L'assemblée primaire délibère et décide:
 
 a)
 
-6
-
-Compétences inaliénables
-
 de l'adoption et de la modification de tous les règlements municipaux,
 à l'exception de ceux qui ont une portée purement interne;
-
-175.1
 b) * de l'adoption du budget et des comptes;
 c)
 de la conclusion d'une nouvelle dépense à caractère non obligatoire
@@ -370,27 +387,36 @@ dernier exercice, mais au moins 10'000 francs;
 d)
 d'une nouvelle dépense annuelle et périodique non liée lorsque le
 montant dépasse 1 pour cent des recettes brutes du dernier exercice;
-e)
-des emprunts liés à un nouvel investissement, dont le montant dépasse 10 pour cent des recettes brutes du dernier exercice; des emprunts en compte courant pour le financement des dépenses de fonctionnement, dont les limites maximales cumulées sont supérieures à
-25 pour cent des recettes brutes du dernier exercice;
+e) * des emprunts liés à une nouvelle dépense, dont le montant dépasse
+10 pour cent des recettes brutes du dernier exercice; des emprunts
+en compte courant pour le financement des charges de fonctionnement, dont les limites maximales cumulées sont supérieures à 25
+pour cent des recettes brutes du dernier exercice;
 f)
 de l'octroi de prêts, des cautionnements et des garanties analogues à
 charge de la commune et dont le montant dépasse 5 pour cent des
 recettes brutes du dernier exercice;
+
+7
+
+175.1
 g)
+
+h)
+
+i)
+j)
+k)
+
 des ventes, des échanges, des partages d'immeubles, de l'octroi de
 droits réels restreints, de la location de biens, de l'aliénation de capitaux, dont la valeur dépasse 5 pour cent des recettes brutes du dernier exercice;
-h)
 de la fusion ou de la scission des communes et de la rectification des
 limites municipales, sous réserve des compétences du Grand
 Conseil;
-i)
 de l'adhésion à une association de communes et de la délégation de
 tâches publiques à des organisations mixtes ou privées;
-j)
 de l'octroi et du transfert de concessions hydrauliques;
-k)
 des affaires qui lui sont attribuées par les prescriptions légales spéciales.
+
 Par la voie du règlement d'organisation, les communes peuvent réduire
 au maximum de 50 pour cent les taux prévus à l'alinéa 1 lettres c, d, e, f et
 g, et déléguer à l'assemblée primaire d'autres attributions dans le cadre de
@@ -404,9 +430,6 @@ affaires importantes relevant de la compétence de l'assemblée primaire.
 L'ordonnance définit les notions de "recettes brutes", de "dépenses nouvelles à caractère non obligatoire" et de "dépenses liées".
 4
 
-7
-
-175.1
 Art. 18
 
 Entrée en force des décisions de l'assemblée primaire
@@ -430,6 +453,9 @@ empêche la convocation de l'assemblée primaire, le conseil municipal est
 compétent pour décider des affaires qu'il n'est pas possible de différer.
 1
 
+8
+
+175.1
 1.1.2.2 Conseil général
 Art. 20
 
@@ -470,14 +496,15 @@ convoqué. Il se réunit au moins deux fois par an, pour l'adoption du budget
 et des comptes.
 1
 
-8
-
-175.1
 Il se réunit en outre chaque fois que le conseil municipal le juge nécessaire ou à la demande du cinquième au moins des conseillers généraux.
 2
 
 La convocation doit contenir l'ordre du jour et être accompagnée des documents concernant les objets à traiter.
 3
+
+La convocation et les documents qui l'accompagnent sont mis à la disposition du public, gratuitement, auprès du secrétariat municipal, et, dans la
+mesure du possible, sur le site internet de la commune. *
+4
 
 Art. 23
 
@@ -490,6 +517,9 @@ L'ordre du jour est établi par le bureau du conseil général, le conseil munic
 
 L'ordre du jour de la séance constitutive est fixé par le conseil municipal.
 
+9
+
+175.1
 La séance constitutive est convoquée par le conseil municipal et présidée
 par le doyen de fonction, subsidiairement d'âge, jusqu'à l'élection du président du conseil général.
 3
@@ -531,9 +561,6 @@ clos, toute personne qui n'occupe pas une fonction officielle dans la salle
 doit se retirer.
 1
 
-9
-
-175.1
 Art. 27
 
 Participation du conseil municipal
@@ -550,6 +577,9 @@ et est appuyée par le dixième des membres présents, le vote a lieu au
 scrutin secret.
 1
 
+10
+
+175.1
 2
 
 Les élections se font au scrutin secret.
@@ -597,9 +627,6 @@ Le conseil général a les mêmes compétences que celles dévolues à l'assembl
 spéciales.
 1
 
-10
-
-175.1
 De plus, il est compétent pour approuver le coefficient d'impôt et les crédits supplémentaires pour autant que ces derniers dépassent de 10 pour
 cent la dépense prévue à la rubrique budgétée. *
 2
@@ -615,6 +642,9 @@ sont renvoyés au conseil municipal pour un nouvel examen.
 
 Après un deuxième refus, le Conseil d'Etat tranche.
 
+11
+
+175.1
 Art. 32
 
 Interventions
@@ -628,7 +658,8 @@ conseil municipal à présenter les propositions réglementaires correspondantes
 
 En outre, chaque membre du conseil général peut interpeller le conseil
 municipal sur son administration et présenter des postulats. Ces derniers,
-s'ils sont admis par le conseil général, obligent le conseil municipal à étudier une question déterminée et à déposer un rapport avec des conclusions.
+s'ils sont admis par le conseil général, obligent le conseil municipal à étudier une question déterminée et à déposer un rapport avec des conclusions. Le vote sur le rapport et les conclusions peut être demandé par leurs
+auteurs. *
 2
 
 1.1.2.3 Conseil municipal
@@ -652,9 +683,6 @@ Le conseil municipal se compose de trois membres au moins et de 15
 membres au plus, ce nombre étant toujours impair.
 1
 
-11
-
-175.1
 Art. 35
 
 Compétences
@@ -668,12 +696,16 @@ Elles concernent notamment:
 
 a)
 b)
+c)
+
+12
 
 l'administration des services publics;
 l'administration des biens communaux, celle du domaine public et des
 biens affectés aux services publics;
-c)
 la nomination des fonctionnaires et employés de la commune, la fixation de leur statut et l'exercice du pouvoir disciplinaire;
+
+175.1
 d) * l'élaboration du budget, la gestion financière et l'établissement des
 comptes;
 e)
@@ -712,9 +744,6 @@ moins cinq jours avant la date de la séance. Entre deux séances hebdomadaires,
 conseil municipal, ces délais peuvent être réduits.
 4
 
-12
-
-175.1
 Art. 38
 
 Ordre du jour
@@ -731,6 +760,9 @@ Aucun vote ou aucune décision ne peuvent avoir lieu sur un objet non porté à 
 donnent leur accord. Les cas d'urgence sont réservés.
 3
 
+13
+
+175.1
 Art. 39
 1
 
@@ -781,9 +813,6 @@ caissier municipal.
 Pour le surplus, sont applicables les articles 87 à 90 et 94 à 96 de la présente loi.
 2
 
-13
-
-175.1
 1.1.2.4 Président
 Art. 43
 1
@@ -800,6 +829,11 @@ D'une manière générale, il représente la commune et il a le droit de sur vei
 Il est notamment compétent dans les cas suivants:
 
 a)
+14
+
+il préside le conseil municipal et l'assemblée primaire;
+
+175.1
 b)
 c)
 d)
@@ -809,7 +843,6 @@ g)
 
 h)
 
-il préside le conseil municipal et l'assemblée primaire;
 il ordonne l'exécution des décisions du conseil municipal;
 il gère le courrier de la municipalité;
 il surveille la rédaction et la tenue du procès-verbal;
@@ -838,9 +871,6 @@ conseil municipal que sur l'ordre du président ou, le cas échéant, du
 Conseil d'Etat.
 3
 
-14
-
-175.1
 1.1.2.5 Commissions
 Art. 45
 
@@ -862,6 +892,9 @@ Chaque commission doit comprendre pour le moins un membre du
 conseil municipal. Toute personne capable de discernement peut être appelée à y siéger.
 2
 
+15
+
+175.1
 Le conseil municipal fixe les attributions, le nombre des membres, la durée des fonctions et l'organisation de la commission.
 3
 
@@ -890,17 +923,12 @@ La commune bourgeoisiale est organisée de la même façon que la commune munici
 de l'accomplissement des tâches prévues à l'article suivant.
 1
 
-15
-
-175.1
 Les dispositions de la présente loi sont applicables aux communes bourgeoisiales à l'exception des articles 20 à 32 (conseil général), 69 et 70 (référendum facultatif) et 129 à 135 (mesures d'encouragement aux fusions et
 concept de fusion).
 2
 
 Art. 49
 1
-
-Attributions
 
 Les attributions de la commune bourgeoisiale sont les suivantes:
 
@@ -911,6 +939,10 @@ d)
 e)
 f)
 
+16
+
+Attributions
+
 l'octroi du droit de bourgeoisie;
 l'octroi de la bourgeoisie d'honneur;
 la tenue du rôle des bourgeois;
@@ -919,6 +951,7 @@ l'accomplissement des services et la prestation des contributions
 fixées par les lois spéciales;
 la réalisation, dans la mesure de ses moyens, d'oeuvres d'intérêt public.
 
+175.1
 Les principes de la gestion et de la jouissance des biens bourgeoisiaux
 sont fixés par la loi.
 2
@@ -953,19 +986,16 @@ Dans ce cas, l'assemblée bourgeoisiale nomme au début de la période
 administrative une commission composée de bourgeois.
 2
 
-16
-
-175.1
 Art. 52
 
 Conseil bourgeoisial séparé
 
 Dans l'année de renouvellement des autorités communales, mais au plus
-tard le 1er mai de l'année électorale, le cinquième des citoyens habiles à
-voter en matière bourgeoisiale peut déposer, au greffe municipal, une requête demandant la création d'un conseil bourgeoisial séparé. Le conseil
-municipal fait établir la liste électorale des bourgeois et prépare la votation
-et les élections subséquentes, conformément à la législation régissant les
-élections et les votations. *
+tard le 1er mai de l'année électorale, le cinquième des citoyens habiles à voter en matière bourgeoisiale peut déposer, au greffe municipal, une requête
+demandant la création d'un conseil bourgeoisial séparé. La demande doit
+mentionner le nombre de conseillers bourgeoisiaux souhaité. Le conseil
+municipal organise la votation et les élections subséquentes, conformément
+à la législation régissant les élections et les votations. *
 1
 
 Art. 53
@@ -976,6 +1006,9 @@ Deux ou plusieurs communes bourgeoisiales peuvent fusionner même si
 les communes municipales correspondantes ne fusionnent pas.
 1
 
+17
+
+175.1
 Art. 54
 
 Coexistence de plusieurs communes bourgeoisiales sur le territoire d'une seule commune municipale
@@ -1014,9 +1047,6 @@ Les communes bourgeoisiales ont droit à une représentation équitable au
 sein des organismes régionaux, dans la mesure où elles démontrent un intérêt.
 1
 
-17
-
-175.1
 Art. 58
 
 Avoirs bourgeoisiaux
@@ -1026,6 +1056,9 @@ propriété ou en jouissance à la commune municipale, sont déterminés par
 les lois spéciales.
 1
 
+18
+
+175.1
 2 Droits politiques
 2.1 Initiative
 Art. 59
@@ -1074,9 +1107,6 @@ Une fois introduit, le droit d'initiative demeure jusqu'à son abolition. La dem
 et 61 de la présente loi.
 1
 
-18
-
-175.1
 Art. 63
 
 Forme de l'initiative
@@ -1084,6 +1114,9 @@ Forme de l'initiative
 L'initiative doit être conçue en termes généraux. Elle peut demander l'élaboration d'un nouveau règlement, l'abrogation ou la modification d'un règlement en vigueur depuis quatre ans au moins.
 1
 
+19
+
+175.1
 Lorsqu'une initiative doit entraîner de nouvelles dépenses qui ne peuvent
 être couvertes par les recettes ordinaires ou supprimer des recettes existantes, le conseil municipal peut soumettre en même temps au peuple des
 propositions de compensation.
@@ -1137,13 +1170,13 @@ Si, au contraire, il n'approuve pas l'initiative, il en propose le rejet, motifs
 l'appui, à l'assemblée primaire, le cas échéant au conseil général.
 4
 
-19
-
-175.1
 Au cas où le conseil général rejette l'initiative, celle-ci est soumise au vote
 populaire.
 5
 
+20
+
+175.1
 Art. 67
 
 Vote
@@ -1196,9 +1229,6 @@ La demande de référendum ne peut concerner que des objets approuvés
 par le conseil général.
 3
 
-20
-
-175.1
 Art. 70
 
 Procédure
@@ -1208,6 +1238,9 @@ sujettes à référendum soient soumises à la votation populaire dans les
 formes prévues par la législation régissant les élections et les votations.
 1
 
+21
+
+175.1
 La décision du conseil général demandant le vote du peuple sur un acte
 soumis au référendum facultatif doit être prise, au plus tard, à la fin de la
 séance au cours de laquelle cet acte a été adopté.
@@ -1257,9 +1290,6 @@ Les signataires doivent indiquer leurs nom, prénom, année de naissance
 et domicile.
 3
 
-21
-
-175.1
 Art. 72
 
 Forme et contenu
@@ -1271,6 +1301,9 @@ ses réclamations.
 La pétition doit désigner l'autorité à laquelle elle s'adresse ainsi que la personne habilitée à recevoir les communications.
 2
 
+22
+
+175.1
 Les pétitions anonymes ou contenant des expressions injurieuses sont
 déclarées irrecevables.
 3
@@ -1313,9 +1346,6 @@ planification financière, le budget, le compte comprenant le bilan, le compte
 administratif et les engagements conditionnels hors bilan.
 1
 
-22
-
-175.1
 Par voie d'ordonnance, le Conseil d'Etat fixe les principes régissant la
 comptabilité.
 2
@@ -1324,6 +1354,9 @@ Les comptes des collectivités publiques sont établis sur la base du plan
 comptable harmonisé.
 3
 
+23
+
+175.1
 Les documents doivent être adaptés à la nature et à l'importance des collectivités publiques.
 4
 
@@ -1373,9 +1406,6 @@ doit s'assurer que les procédures mises en oeuvre assurent une vérification
 adéquate des recettes et des dépenses.
 1
 
-23
-
-175.1
 Art. 79
 
 Planification financière
@@ -1385,6 +1415,9 @@ planification financière qu'il porte à la connaissance de l'assemblée primair
 ou du conseil général.
 1
 
+24
+
+175.1
 Cette planification financière donne une vue d'ensemble sur l'évolution
 prévisible des recettes et des dépenses courantes, des investissements,
 ainsi que de la fortune et de l'endettement.
@@ -1433,11 +1466,8 @@ pour quatre ans sur proposition du conseil municipal. Ils sont rééligibles.
 
 3
 
-24
-
 Les réviseurs sont indépendants des autorités municipales.
 
-175.1
 4
 
 L'ordonnance définit les qualifications exigées pour les réviseurs.
@@ -1446,6 +1476,9 @@ Les réviseurs répondent envers la commune des dommages résultant de
 la violation intentionnelle ou par négligence de leur devoir.
 5
 
+25
+
+175.1
 Art. 84
 
 Tâches des réviseurs
@@ -1493,6 +1526,10 @@ b)
 c)
 d)
 e)
+f)
+g)
+
+26
 
 le département chargé de la surveillance des finances communales;
 les prescriptions relatives à la gestion financière des communes, à la
@@ -1502,15 +1539,12 @@ règles d'évaluation des actifs;
 les recettes brutes, les dépenses nouvelles à caractère non obligatoire et les dépenses liées;
 la formation et l'information à donner aux personnes chargées de la
 gestion financière et aux réviseurs;
-25
-
-175.1
-f)
-g)
-h)
-
 la manière de publier les résultats de ses activités en matière de surveillance des communes;
 la publication des statistiques des finances communales;
+
+175.1
+h)
+
 les prescriptions concernant les mesures à prendre par l'autorité de
 surveillance lorsque l'équilibre des finances est compromis ou lorsque
 des manquements apparaissent dans la tenue de la comptabilité.
@@ -1559,22 +1593,19 @@ rendre ou à préparer une décision doivent se récuser:
 1
 
 a)
-
-26
-
-s'ils ont un intérêt personnel dans l'affaire;
-
-175.1
 b)
 
 c)
 
+s'ils ont un intérêt personnel dans l'affaire;
 s'ils sont parents ou alliés d'une partie, en ligne directe, ou jusqu'au
 troisième degré en ligne collatérale, ou s'ils sont unis par mariage,
 fiançailles ou adoption;
 s'ils représentent une partie ou ont agi dans la même affaire pour une
 partie.
+27
 
+175.1
 Ces personnes doivent se récuser et quitter la salle. Elles peuvent cependant être appelées à fournir des renseignements.
 2
 
@@ -1620,9 +1651,6 @@ concours. L'autorité de nomination ne peut s'écarter des conditions de mise
 au concours, sans répéter cette dernière avec les nouvelles exigences.
 2
 
-27
-
-175.1
 Art. 95
 
 Statut
@@ -1632,6 +1660,9 @@ règlement n'est pas soumis à l'homologation. A défaut de règlement, les
 dispositions arrêtées sur le plan cantonal sont applicables par analogie.
 1
 
+28
+
+175.1
 Par la voie du règlement communal d'organisation, le statut des fonctionnaires et des employés peut être soumis à l'approbation de l'assemblée primaire ou, le cas échéant, du conseil général.
 2
 
@@ -1668,25 +1699,24 @@ Les délibérations des organes des collectivités de droit public sont consign�
 Art. 99
 1
 
+Contenu
+
 Ce procès-verbal doit mentionner au moins:
 
 a)
 b)
 c)
-28
-
-Contenu
+d)
 
 le nombre des personnes présentes et, pour les organes exécutifs, le
 nom des membres présents;
 l'ordre du jour;
 les propositions présentées;
-
-175.1
-d)
-
 les décisions prises.
 
+29
+
+175.1
 Art. 100
 
 Approbation
@@ -1704,7 +1734,8 @@ Art. 101
 Publicité des procès-verbaux et décisions
 
 Les procès-verbaux de l'organe législatif d'une collectivité de droit public
-peuvent être consultés auprès du bureau communal.
+peuvent être consultés auprès du bureau communal, et dans la mesure du
+possible sur le site internet de la commune. *
 1
 
 2
@@ -1744,7 +1775,7 @@ Le délai de référendum, la validité juridique et la date d'entrée en vigueu
 des objets soumis au référendum doivent être rendus publics, avec mention de l'endroit où ils peuvent être consultés.
 1
 
-29
+30
 
 175.1
 Art. 104
@@ -1806,7 +1837,7 @@ Elles peuvent les assumer par leurs propres moyens, par délégation ou
 par collaboration.
 2
 
-30
+31
 
 175.1
 Les communes exercent librement leur activité dans les limites des législations cantonale et fédérale. Elles surveillent les personnes ou entités à
@@ -1868,10 +1899,11 @@ La collaboration peut revêtir les formes suivantes:
 
 a)
 
+32
+
 une convention ou un contrat passé avec une autre commune, avec
 une association de communes de droit public ou de droit privé ou
 avec des tiers;
-31
 
 175.1
 b)
@@ -1930,7 +1962,7 @@ dernière permet une efficacité accrue ou des économies et qu'elle est dans
 l'intérêt public.
 3
 
-32
+33
 
 175.1
 Art. 112
@@ -1982,7 +2014,7 @@ par l'assemblée primaire dans la mesure des compétences fixées à l'article
 17 de la présente loi. *
 2
 
-33
+34
 
 175.1
 Art. 115
@@ -2043,12 +2075,12 @@ b)
 c)
 d)
 
-34
-
 les communes membres de l'association;
 le nom de l'association et le ou les buts poursuivis;
 le siège de l'association;
 les obligations et participations de chacune des communes membres;
+
+35
 
 175.1
 e)
@@ -2060,7 +2092,7 @@ i)
 j)
 
 k)
-l)
+l) *
 
 m)
 
@@ -2079,7 +2111,8 @@ cas où cette répartition se fait d'une manière différente de celle des
 bénéfices;
 les conditions d'adhésion d'une nouvelle commune;
 les modalités d'information des communes membres et des citoyens:
-budget, rapport annuel, publication des décisions, publicité des procès-verbaux de l'organe législatif de l'association;
+budget, comptes, rapport annuel, publication des décisions, publicité
+des procès-verbaux de l'organe législatif de l'association;
 les règles essentielles ainsi que le montant à partir duquel les dépenses sont soumises au référendum facultatif.
 
 La modification des statuts relève de la compétence de l'assemblée des
@@ -2101,18 +2134,18 @@ L'approbation du Conseil d'Etat confère à l'association la personnalité moral
 Art. 119
 1
 
-Organes
-
 Les organes de l'association sont:
 
 a)
 b)
 c)
+36
+
+Organes
 
 l'assemblée des délégués;
 le comité de direction;
 les réviseurs.
-35
 
 175.1
 Art. 120
@@ -2178,7 +2211,7 @@ L'objet soumis au vote n'est accepté que s'il est approuvé par la majorité
 des citoyens votants et des communes.
 4
 
-36
+37
 
 175.1
 Art. 124
@@ -2237,7 +2270,7 @@ Sauf disposition contraire des statuts, l'association est dissoute par la volont
 de dissolution est soumise à l'approbation du Conseil d'Etat.
 1
 
-37
+38
 
 175.1
 Au cas où une seule commune manifeste une volonté contraire, la décision de dissolution est soumise à l'arbitrage du Conseil d'Etat.
@@ -2294,7 +2327,7 @@ Le canton accorde, sur demande, un soutien administratif et juridique à
 tout projet de fusion de communes. A cet effet, le Conseil d'Etat peut désigner un groupe de travail interdépartemental chargé de les seconder.
 2
 
-38
+39
 
 175.1
 4.3.2 Concept de fusion
@@ -2352,9 +2385,9 @@ Le Grand Conseil peut contraindre deux ou plusieurs communes à fusionner dans l
 1
 
 a)
+40
 
 une décision négative à un projet de fusion met en danger leur pérennité financière;
-39
 
 175.1
 b)
@@ -2413,7 +2446,7 @@ Les communes bourgeoisiales sont averties immédiatement par les
 conseils municipaux des pourparlers entrepris en vue d'une éventuelle fusion.
 1
 
-40
+41
 
 175.1
 Les assemblées bourgeoisiales sont consultées à la même date que les
@@ -2468,12 +2501,12 @@ a)
 b)
 c)
 d)
+42
 
 le calendrier;
 le nom et les armoiries;
 le transfert des organes et du personnel;
 le transfert du patrimoine, des charges et des engagements;
-41
 
 175.1
 e)
@@ -2530,14 +2563,14 @@ d'Etat lui-même, par les instances désignées par lui ou par la loi.
 Art. 146
 1
 
+Objets soumis à approbation
+
 Doivent être soumis à l'approbation du Conseil d'Etat:
 
 a)
-42
-
-Objets soumis à approbation
 
 tous les règlements à l'exception de ceux qui ont une portée purement interne;
+43
 
 175.1
 b) *
@@ -2564,7 +2597,58 @@ Dans les cas où le contrôle s'étend à l'opportunité, l'autorité de surveil
 L'autorité de surveillance ne peut modifier une disposition que si la commune, dans un délai raisonnable, n'a pas élaboré elle-même une disposition recevable.
 3
 
+Les communes peuvent soumettre leur projet de règlement au département compétent, pour examen préalable, avant l’approbation de l’assemblée primaire. *
+4
+
 Art. 148 * …
+Art. 148a * Enquête officielle
+Le Conseil d’Etat peut ordonner au service cantonal compétent ou à un
+groupe de travail ad hoc qu’il désigne d’ouvrir une enquête officielle sur une
+collectivité de droit public lorsqu’il existe un soupçon fondé que la bonne
+administration de celle-ci est sérieusement menacée ou compromise par
+des actes illicites d’un de ses organes ou d'une autre manière.
+1
+
+2
+
+L’organe chargé de l’enquête peut notamment:
+
+a)
+b)
+c)
+d)
+3
+
+Le Conseil d’Etat peut notamment:
+
+a)
+
+44
+
+demander la mise à disposition de tous documents officiels;
+procéder à l’audition des membres des organes de la collectivité de
+droit public et du personnel de celle-ci;
+requérir la collaboration de la police cantonale;
+prendre toute autre mesure pour établir les faits.
+en cas d’urgence, prendre toutes les mesures provisoires utiles;
+
+175.1
+b)
+
+c)
+d)
+
+donner à la collectivité de droit public des instructions visant à mettre
+fin à une situation illicite ou propres à rétablir le bon fonctionnement
+de ses organes et/ou de son administration;
+prendre toute mesure nécessaire pour rétablir un état de fait
+conforme au droit;
+ouvrir les procédures prévues par la loi, notamment adresser une
+sommation (art. 150 al. 1) ou un avertissement (art. 151 al. 1) aux organes de la collectivité de droit public.
+
+Les frais d’intervention du Conseil d’Etat et de l’organe chargé de l’enquête peuvent être mis totalement ou partiellement à la charge de la collectivité de droit public.
+4
+
 Art. 149
 
 Assistance d'un expert
@@ -2585,9 +2669,6 @@ Conseil d'Etat, après une sommation au moins, prend les mesures nécessaires ou
 frais de la collectivité défaillante.
 1
 
-43
-
-175.1
 Art. 151
 
 Mise sous régie
@@ -2605,6 +2686,9 @@ leurs compétences et les autres conditions d'engagement par voie d'arrêté.
 Le Conseil d'Etat notifie sa décision à la collectivité de droit public, la publie dans le Bulletin officiel et en informe sans délai le Grand Conseil.
 3
 
+45
+
+175.1
 La régie est levée par le Conseil d'Etat, d'office ou sur requête des inté ressés, aussitôt qu'elle n'est plus nécessaire. Cette décision est notifiée
 aux intéressés et communiquée au Grand Conseil. Elle est susceptible de
 recours dans les 30 jours auprès du Tribunal cantonal.
@@ -2644,9 +2728,6 @@ Sauf disposition contraire, les décisions rendues, en vertu de leur compétence
 décision peuvent être attaquées devant l'autorité de nomination.
 2
 
-44
-
-175.1
 Art. 155
 
 Recours en matière de votation et d'élection
@@ -2663,6 +2744,9 @@ Protection des collectivités de droit public
 Les collectivités de droit public et leurs associations ont qualité pour recourir auprès du Tribunal cantonal lorsqu'elles sont atteintes par une décision et qu'elles possèdent un intérêt digne de protection à ce que cette décision soit annulée ou modifiée.
 1
 
+46
+
+175.1
 En outre, les dispositions et les décisions des autorités de surveillance,
 prises en violation de l'autonomie communale, peuvent être déférées au
 Tribunal cantonal.
@@ -2705,9 +2789,6 @@ En cas de découvert au bilan lors de l'entrée en vigueur de la présente loi,
 la commune adopte un plan financier prévoyant des mesures d'assainissement ainsi que l'amortissement du découvert dans un délai de dix ans.
 1
 
-45
-
-175.1
 Ce plan est porté à la connaissance de l'assemblée primaire ou du conseil
 général et du département cantonal compétent dans les six mois dès l'entrée en vigueur de la présente loi.
 2
@@ -2719,6 +2800,9 @@ Les communes ayant un découvert au bilan lors de l'entrée en vigueur de
 la présente loi sont admises à réévaluer les actifs du patrimoine administratif jusqu'à concurrence de ce découvert sur la base d'un rapport circonstan cié d'un réviseur particulièrement qualifié au sens du Code des obligations.
 4
 
+47
+
+175.1
 Art. 160
 
 Modèle de règlement
@@ -2739,7 +2823,7 @@ La présente loi est soumise au référendum facultatif.
 
 Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
-46
+48
 
 175.1
 
@@ -2914,6 +2998,46 @@ Art. 130 al. 1
 
 modifié
 
+15.09.2011
+
+01.05.2021
+
+Art. 8 al. 2
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 9 al. 2
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 10 al. 3
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 11a
+
+introduit
+
+15.09.2011
+
+01.05.2021
+
+Art. 14
+
+titre modifié
+
 BO/Abl. 10/2004,
 26/2004
 BO/Abl. 39/2005,
@@ -2954,8 +3078,142 @@ BO/Abl. 38/2011,
 52/2011
 BO/Abl. 38/2011,
 52/2011
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
 
-47
+49
+
+175.1
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+15.09.2011
+
+Entrée en
+vigueur
+01.05.2021
+
+Art. 14 al. 2
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 14 al. 2bis
+
+introduit
+
+15.09.2011
+
+01.05.2021
+
+Art. 15 al. 3
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 17 al. 1, e)
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 22 al. 4
+
+introduit
+
+15.09.2011
+
+01.05.2021
+
+Art. 32 al. 2
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 52 al. 1
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 101 al. 1
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 117 al. 2, l)
+
+modifié
+
+15.09.2011
+
+01.05.2021
+
+Art. 147 al. 4
+
+introduit
+
+15.09.2011
+
+01.05.2021
+
+Art. 148a
+
+introduit
+
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+
+50
 
 175.1
 
@@ -3000,6 +3258,70 @@ Art. 7 al. 3
 
 modifié
 
+Art. 8 al. 2
+
+15.09.2011
+
+01.05.2021
+
+modifié
+
+Art. 9 al. 2
+
+15.09.2011
+
+01.05.2021
+
+modifié
+
+Art. 10 al. 3
+
+15.09.2011
+
+01.05.2021
+
+modifié
+
+Art. 11a
+
+15.09.2011
+
+01.05.2021
+
+introduit
+
+Art. 14
+
+15.09.2011
+
+01.05.2021
+
+titre modifié
+
+Art. 14 al. 2
+
+15.09.2011
+
+01.05.2021
+
+modifié
+
+Art. 14 al. 2bis
+
+15.09.2011
+
+01.05.2021
+
+introduit
+
+Art. 15 al. 3
+
+15.09.2011
+
+01.05.2021
+
+modifié
+
 Art. 17 al. 1, b)
 
 14.09.2005
@@ -3008,11 +3330,35 @@ Art. 17 al. 1, b)
 
 modifié
 
+Art. 17 al. 1, e)
+
+15.09.2011
+
+01.05.2021
+
+modifié
+
+Art. 22 al. 4
+
+15.09.2011
+
+01.05.2021
+
+introduit
+
 Art. 31 al. 2
 
 14.09.2005
 
 01.02.2006
+
+modifié
+
+Art. 32 al. 2
+
+15.09.2011
+
+01.05.2021
 
 modifié
 
@@ -3040,11 +3386,27 @@ Art. 52 al. 1
 
 modifié
 
+Art. 52 al. 1
+
+15.09.2011
+
+01.05.2021
+
+modifié
+
 Art. 68 al. 2
 
 14.09.2005
 
 01.02.2006
+
+modifié
+
+Art. 101 al. 1
+
+15.09.2011
+
+01.05.2021
 
 modifié
 
@@ -3056,19 +3418,100 @@ Art. 112 al. 3
 
 modifié
 
-Art. 112 al. 4
+BO/Abl. 10/2004,
+26/2004
+BO/Abl. 39/2010,
+12/2011
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 51/2007,
+13/2008
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 13/2009,
+26/2010
+
+Art. 6 al. 1, f)
+
+10.09.2010
+
+Art. 7 al. 1
+
+14.09.2005
+
+Art. 7 al. 2
+
+51
+
+175.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 11.02.2009
 
+Entrée en
+vigueur
 01.01.2011
 
-abrogé
-
+Art. 112 al. 4
 Art. 114 al. 2
+
+abrogé
 
 14.09.2005
 
 01.02.2006
+
+modifié
+
+Art. 117 al. 2, l)
+
+15.09.2011
+
+01.05.2021
 
 modifié
 
@@ -3112,6 +3555,14 @@ Art. 146 al. 1, d)
 
 abrogé
 
+Art. 147 al. 4
+
+15.09.2011
+
+01.05.2021
+
+introduit
+
 Art. 148
 
 14.09.2005
@@ -3120,34 +3571,20 @@ Art. 148
 
 abrogé
 
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 39/2010,
-12/2011
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 51/2007,
-13/2008
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 13/2009,
-26/2010
+Art. 148a
+
+15.09.2011
+
+01.05.2021
+
+introduit
+
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 39/2005,
 3/2006
+RO/AGS 2021-025,
+2021-026
 BO/Abl. 38/2011,
 52/2011
 BO/Abl. 38/2011,
@@ -3158,17 +3595,11 @@ BO/Abl. 39/2005,
 3/2006
 BO/Abl. 39/2005,
 3/2006
+RO/AGS 2021-025,
+2021-026
 BO/Abl. 39/2005,
 3/2006
+RO/AGS 2021-025,
+2021-026
 
-Art. 6 al. 1, f)
-
-10.09.2010
-
-Art. 7 al. 1
-
-14.09.2005
-
-Art. 7 al. 2
-
-48
+52

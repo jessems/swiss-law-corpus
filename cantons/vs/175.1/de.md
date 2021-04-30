@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/98119/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gemeindegesetz
 (GemG)
-vom 05.02.2004 (Stand 01.01.2012)
+vom 05.02.2004 (Stand 01.05.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a, 42 Absatz 1 und 75 Absätze 3 und 4 der Kantonsverfassung;
@@ -180,8 +180,8 @@ Der Präsident, der Gemeinderat oder wenigstens ein Fünftel der in der
 Gemeinde stimmfähigen Bürger können die Einberufung der Urversammlung verlangen, um einen Gegenstand zu prüfen, für den sie zuständig ist.
 1
 
-Das Begehren von einem Fünftel der Wähler wird schriftlich mit der Erwähnung der zu behandelnden Gegenstände eingereicht. Der Rückzug von
-Unterschriften ist unerheblich, wenn das Begehren einmal eingereicht ist.
+Das Begehren von einem Fünftel der Wähler wird schriftlich mit der Erwähnung des zu behandelnden Gegenstands eingereicht. Der Rückzug von
+Unterschriften ist unerheblich, wenn das Begehren einmal eingereicht ist. *
 2
 
 Die Gemeinden können diesen Ansatz mittels eines Organisationsreglements bis auf einen Zehntel herabsetzen.
@@ -194,7 +194,7 @@ Form der Einberufung
 Die Urversammlungen werden mindestens 20 Tage vor dem Sitzungsdatum durch öffentlichen Anschlag einberufen.
 1
 
-Das kommunale Organisationsreglement kann zusätzliche Arten der Bekanntmachung vorsehen.
+Der Gemeinderat oder das kommunale Organisationsreglement kann ergänzende Arten der Bekanntmachung vorsehen. *
 2
 
 Art. 10
@@ -209,7 +209,8 @@ Fragen kann nur beraten werden, sofern die Versammlung es für zweckmässig erac
 2
 
 In einer auf Begehren einberufenen ausserordentlichen Urversammlung
-müssen die in diesem Begehren erwähnten Gegenstände vorrangig behandelt werden.
+muss der in diesem Begehren erwähnte Gegenstand vorrangig behandelt
+werden. *
 3
 
 Mit Zustimmung der Versammlung kann der Gemeinderat einen Gegenstand von der Tagesordnung zurückziehen.
@@ -229,6 +230,18 @@ Stunden einberufen. Keine Versammlung kann jedoch nach 21 Uhr einberufen werden,
 Das Datum einer ausserordentlichen, auf Begehren einberufenen Urversammlung muss spätestens innert 30 Tagen vom Tag an gerechnet, an
 dem dieses Begehren gültig beim Präsidenten oder bei der Gemeindekanzlei eingereicht wurde, festgesetzt werden. Der Gesuchsteller kann eine
 Empfangsbescheinigung verlangen.
+2
+
+Art. 11a * Öffentlichkeit
+Die Sitzungen der Urversammlung sind öffentlich. Die Versammlung kann
+den Ausschluss der Öffentlichkeit beschliessen, wenn ein überwiegendes
+öffentliches oder privates Interesse es verlangt.
+1
+
+Dritte, die der Urversammlung beiwohnen, sind so zu platzieren, dass sie
+den ordnungsgemässen Ablauf der Beratungen, insbesondere die genaue
+Feststellung des Abstimmungsergebnisses, nicht behindern. Sie sind nicht
+berechtigt, das Wort zu ergreifen, und haben sich angemessen zu verhalten. Widrigenfalls können sie des Saals verwiesen werden.
 2
 
 Art. 12
@@ -254,15 +267,23 @@ aufgenommen.
 
 Art. 14
 
-Auflage von Reglementen
+Bereitstellung von Reglementen und anderen Dokumenten *
 
 Die Reglemente, die der Urversammlung zur Zustimmung unterbreitet
 werden, müssen der Öffentlichkeit auf der Gemeindekanzlei unentgeltlich
 zur Verfügung stehen.
 1
 
-Der Gemeinderat kann überdies die Zustellung eines Exemplars des Reglements an jede Haushaltung der Stimmbürger oder an jeden Stimmberechtigten beschliessen.
+Der Gemeinderat kann die Veröffentlichung des Reglementsentwurfs auf
+der Website der Gemeinde oder dessen Zustellung an jeden Haushalt der
+Stimmbürger oder an jeden Stimmberechtigten beschliessen. *
 2
+
+5
+
+175.1
+Für jeden Gegenstand, der der Urversammlung zur Genehmigung unterbreitet wird, stellt der Gemeinderat der Öffentlichkeit die nützlichen Informationen und Dokumente auf der Gemeindekanzlei und nach Möglichkeit auf der Website der Gemeinde unentgeltlich zur Verfügung. Erfolgt keine Veröffentlichung auf der Website, können die Bürger die nützlichen Informationen und Dokumente auf elektronischem Weg erhalten. *
+2bis
 
 Die Auflage muss gleichzeitig mit der Einberufung zur Urversammlung erfolgen.
 3
@@ -275,13 +296,12 @@ Während der Einberufungsdauer der Urversammlung und des Generalrats liegen der 
 und stehen den Stimmbürgern bis zum Tag der Versammlung zur Verfügung.
 1
 
-5
-
-175.1
 Während der Auflagedauer der Rechnung hat jeder Stimmbürger Anspruch darauf, die Belege der Gemeinderechnung, mit Ausnahme der Steuerdossiers und unter Berücksichtigung der Bestimmungen des Datenschutzgesetzes, einzusehen.
 2
 
-Die Rechnung und der Voranschlag sind in zwei Exemplaren innert 60 Tagen nach Ablauf der Auflagefrist an das mit der Aufsicht über die Gemeindefinanzen beauftragte Departement zu überweisen.
+Die Rechnung und der Voranschlag sind in zwei Exemplaren oder auf
+elektronischem Weg innert 60 Tagen nach deren Genehmigung durch die
+Urversammlung an das mit der Aufsicht über die Gemeindefinanzen beauftragte Departement zu überweisen. *
 3
 
 Art. 16
@@ -300,6 +320,9 @@ entscheidet dann, ob die Abstimmung auf ein späteres Datum zu verschieben oder 
 sind die Bestimmungen der Gesetzgebung über die Wahlen und Abstimmungen betreffend die Eröffnung und Dauer der Abstimmung nicht anwendbar.
 2
 
+6
+
+175.1
 In allen Fällen kann der Gemeinderat die geheime Abstimmung in der von
 der Gesetzgebung über die Wahlen und Abstimmungen vorgesehenen
 Form beschliessen.
@@ -320,9 +343,6 @@ statt. Die Schlussabstimmung findet gemäss den Absätzen 2 und 3 dieses
 Artikels statt.
 6
 
-6
-
-175.1
 Für die in Artikel 68 des vorliegenden Gesetzes sowie in andern im kommunalen Organisationsreglement vorgesehenen Fällen ist die geheime Urnenabstimmung gemäss der Gesetzgebung über die Wahlen und Abstimmungen obligatorisch.
 7
 
@@ -349,9 +369,12 @@ d)
 eine neue jährlich wiederkehrende, jedoch nicht gebundene Ausgabe,
 deren Betrag höher als 1 Prozent der Bruttoeinnahmen des letzten
 Verwaltungsjahres ist;
-e)
-die Aufnahme der an eine Neuinvestition gebundenen Darlehen, deren Betrag 10 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt; die Kontokorrentdarlehen für die Finanzierung der
-Ausgaben der laufenden Rechnung, deren kumulierter Höchstbetrag
+
+7
+
+175.1
+e) * die Aufnahme der an eine neue Ausgabe gebundenen Darlehen, deren Betrag 10 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt; die Kontokorrentdarlehen für die Finanzierung des
+Aufwandes der laufenden Rechnung, deren kumulierter Höchstbetrag
 25 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt;
 f)
 die Gewährung von Darlehen, Bürgschaften und analogen Garantien
@@ -366,16 +389,11 @@ Grenzbereinigungen, unter Vorbehalt der Befugnisse des Grossen
 Rates;
 i)
 den Beitritt zu einem Gemeindeverband und die Übertragung öffentlicher Aufgaben an gemischtwirtschaftliche oder private Organisationen;
-7
-
-175.1
 j)
-k)
-
 die Verleihung oder die Übertragung von Wasserkraftkonzessionen;
+k)
 Geschäfte, die ihr durch gesetzliche Sondervorschriften zugewiesen
 werden.
-
 Die Gemeinden können über das Organisationsreglement die im Absatz 1
 Buchstaben c, d, e, f und g vorgesehenen Ansätze um höchstens 50% reduzieren und der Urversammlung im Rahmen der Gemeindeautonomie
 weitere Befugnisse übertragen.
@@ -395,6 +413,9 @@ Die dem Staatsrat zur Homologation unterbreiteten Urversammlungsbeschlüsse tret
 Kraft, die sich in der Regel in den sechs Monaten nach Erhalt des Homologationsgesuches ausspricht.
 1
 
+8
+
+175.1
 In den dem fakultativen Referendum unterliegenden Fällen erfolgt der Homologationsbeschluss erst nach Ablauf der Frist, sofern das Referendum
 nicht verlangt wurde und nach der Volksabstimmung, wenn es verlangt und
 der Gegenstand angenommen wurde.
@@ -418,9 +439,6 @@ Alle Gemeinden, deren Bevölkerung 700 Einwohner übersteigt, können
 einen Generalrat wählen.
 1
 
-8
-
-175.1
 Art. 21
 
 Anzahl Mitglieder
@@ -454,9 +472,16 @@ die Annahme des Voranschlages und der Rechnung.
 Er versammelt sich überdies jedes Mal, wenn es der Gemeinderat als notwendig erachtet oder auf Begehren von wenigstens einem Fünftel der Generalräte.
 2
 
+9
+
+175.1
 Die Einladung muss die Tagesordnung und die Dokumente betreffend die
 zu behandelnden Gegenstände enthalten.
 3
+
+Die Einladung und die dazugehörigen Dokumente werden der Öffentlichkeit auf der Gemeindekanzlei und nach Möglichkeit auf der Website der
+Gemeinde unentgeltlich zur Verfügung gestellt. *
+4
 
 Art. 23
 
@@ -487,9 +512,6 @@ Im Einvernehmen mit dem Gemeinderat kann die Tagesordnung bis zur
 Eröffnung der Vollversammlung abgeändert werden.
 2
 
-9
-
-175.1
 Art. 25
 
 Quorum und Beratungen
@@ -507,6 +529,9 @@ Der Präsident nimmt an der Abstimmung nur teil bei Stimmengleichheit
 anlässlich einer Abstimmung mit Handaufheben und bei einer geheimen Abstimmung.
 3
 
+10
+
+175.1
 Art. 26
 
 Öffentlichkeit
@@ -546,15 +571,11 @@ Der Generalrat beschliesst ein Reglement, das namentlich folgende Gegenstände r
 a)
 b)
 c)
-10
+d)
 
 die Zusammensetzung des Büros;
 das Verfahren der Verhandlungen;
 die Kommissionen und ihren Status;
-
-175.1
-d)
-
 die Entschädigungen.
 
 Art. 30
@@ -575,6 +596,9 @@ Die Kommission erstattet dem Generalrat anlässlich der Budget- und
 Rechnungsversammlungen sowie der zur Gewährung von Nachtragskrediten einberufenen Versammlungen Bericht.
 2
 
+11
+
+175.1
 Art. 31
 
 Befugnisse
@@ -609,11 +633,9 @@ muss den Anforderungen entsprechen, welche das Initiativrecht auf
 Gemeindeebene regeln. Im Falle der Annahme durch den Generalrat verpflichtet die Motion den Gemeinderat, die entsprechenden reglementarischen Vorschläge zu unterbreiten.
 1
 
-11
-
-175.1
-Überdies kann jedes Mitglied des Generalrats den Gemeinderat über seine Verwaltung befragen und Postulate einreichen. Werden diese letzteren
-vom Generalrat angenommen, verpflichten sie den Gemeinderat, eine bestimmte Frage zu prüfen und einen Bericht mit Schlussfolgerungen zu erstatten.
+Überdies kann jedes Mitglied des Generalrats den Gemeinderat über seine Verwaltung befragen und Postulate einreichen. Werden letztere vom
+Generalrat angenommen, verpflichten sie den Gemeinderat, eine bestimmte Frage zu prüfen und einen Bericht mit Schlussfolgerungen zu erstatten.
+Die Abstimmung über den Bericht und die Schlussfolgerungen kann von ihren Verfassern verlangt werden. *
 2
 
 1.1.2.3 Gemeinderat
@@ -628,6 +650,9 @@ Er übt alle Befugnisse aus, die nicht durch Gesetz oder Reglement einem
 andern Gemeindeorgan übertragen sind.
 2
 
+12
+
+175.1
 Art. 34
 
 Anzahl Mitglieder
@@ -662,10 +687,6 @@ e)
 die Führung der laufenden Geschäfte;
 f)
 die ihm durch das Gesetz direkt übertragenen Befugnisse.
-
-12
-
-175.1
 Art. 36
 
 Vollamtlichkeit
@@ -690,6 +711,9 @@ die Beteiligten an das mit der Aufsicht über die Gemeinden betraute Departement
 keine gültige Sitzung abhalten.
 3
 
+13
+
+175.1
 Ausser in Dringlichkeitsfällen wird der Gemeinderat wenigstens fünf Tage
 vor dem Sitzungsdatum einberufen. Zwischen wöchentlich wiederkehrenden Sitzungen kann diese Frist drei Tage betragen. Durch einstimmigen
 Beschluss des Gemeinderats können diese Fristen herabgesetzt werden.
@@ -723,9 +747,6 @@ Sofern die Gesetzgebung nicht anders bestimmt, kann der Gemeinderat
 auf dem Reglementswege gewisse Befugnisse delegieren.
 2
 
-13
-
-175.1
 Art. 40
 
 Quorum
@@ -750,6 +771,9 @@ neuen Sitzung gesetzt. Bei erneuter Stimmengleichheit gilt das Geschäft
 als abgelehnt ausser bei Ernennungen, wo die Stimme des Gemeindepräsidenten den Ausschlag gibt.
 3
 
+14
+
+175.1
 Die Beratungen des Gemeinderats finden unter Ausschluss der Öffentlichkeit statt.
 4
 
@@ -783,21 +807,16 @@ a)
 b)
 c)
 d)
-
-14
-
-er präsidiert den Gemeinderat und die Urversammlung;
-er ordnet den Vollzug der Beschlüsse des Gemeinderats an;
-er bewirtschaftet die Post der Gemeinde;
-er überwacht die Redaktion und Führung des Protokolls;
-
-175.1
 e)
 f)
 g)
 
 h)
 
+er präsidiert den Gemeinderat und die Urversammlung;
+er ordnet den Vollzug der Beschlüsse des Gemeinderats an;
+er bewirtschaftet die Post der Gemeinde;
+er überwacht die Redaktion und Führung des Protokolls;
 er wacht über die Vollziehung der kantonalen und eidgenössischen
 Gesetzgebung und der Gemeindereglemente;
 er ist für die Ordnung in der Gemeinde besorgt;
@@ -814,6 +833,9 @@ Im Falle von Verhinderung oder Ausstand wird der Präsident durch den Vizepräsi
 bezeichnetes Ratsmitglied vertreten.
 1
 
+15
+
+175.1
 Weigert sich der Gemeindepräsident, die Beschlüsse des Gemeinderats
 zu vollziehen, kann dieser den Vizepräsidenten oder ein Ratsmitglied beauftragen, an Stelle des Präsidenten zu handeln.
 2
@@ -844,9 +866,6 @@ Der Gemeinderat setzt die Befugnisse, die Mitgliederzahl, die Amtsdauer
 und die Organisation der Kommission fest.
 3
 
-15
-
-175.1
 Die Kommissionen geben dem Gemeinderat einen Bericht ab. Dieser Bericht hat keine verpflichtende Tragweite.
 4
 
@@ -863,6 +882,9 @@ Die Revisionsinstanzen sind diejenigen, die in Artikel 83 des vorliegenden
 Gesetzes vorgesehen sind.
 1
 
+16
+
+175.1
 1.2 Burgergemeinden
 Art. 48
 
@@ -881,6 +903,8 @@ Fusionskonzept).
 Art. 49
 1
 
+Befugnisse
+
 Die Befugnisse der Burgergemeinde sind folgende:
 
 a)
@@ -889,10 +913,6 @@ c)
 d)
 e)
 f)
-
-16
-
-Befugnisse
 
 die Verleihung des Burgerrechts im Sinne der Gesetzgebung über
 das Burgerrecht;
@@ -903,7 +923,6 @@ die Erbringung von Dienstleistungen und die Entrichtung der von den
 Spezialgesetzen festgesetzten Beiträge;
 die Verwirklichung, im Rahmen ihrer Möglichkeiten, von Werken öffentlichen Nutzens.
 
-175.1
 Die Grundsätze der Verwaltung und Nutzung des Burgervermögens werden durch das Gesetz festgesetzt.
 2
 
@@ -926,6 +945,9 @@ Versammlung erfolgen, die aber vor dem 31. März abgehalten werden
 muss. *
 2
 
+17
+
+175.1
 Art. 51
 
 Fehlen eines Burgerrates
@@ -942,10 +964,10 @@ Art. 52
 Getrennter Burgerrat
 
 Im Jahre der Erneuerung der Gemeindebehörden, spätestens aber am 1.
-Mai des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten Stimmberechtigten bei der Gemeindekanzlei ein Begehren einreichen, welches
-die Bildung eines getrennten Burgerrates verlangt. Der Gemeinderat lässt
-die Stimmliste der Burger erstellen und bereitet gemäss der Gesetzgebung
-über die Wahlen und Abstimmungen die Abstimmung und die darauf folgenden Wahlen vor. *
+Mai des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten Stimmberechtigten bei der Gemeindekanzlei ein Begehren einreichen, das die Bildung eines getrennten Burgerrates verlangt. Das Gesuch muss die
+gewünschte Zahl der Burgerräte nennen. Der Gemeinderat organisiert die
+Abstimmung und die darauffolgenden Wahlen gemäss der Gesetzgebung
+über die Wahlen und Abstimmungen. *
 1
 
 Art. 53
@@ -956,9 +978,6 @@ Zwei oder mehrere Burgergemeinden können fusionieren, selbst wenn die
 betreffenden Einwohnergemeinden nicht fusionieren.
 1
 
-17
-
-175.1
 Art. 54
 
 Mehrheit von Burgergemeinden auf dem Gebiet einer einzigen
@@ -988,6 +1007,9 @@ Erfüllung gesetzlicher Verpflichtungen
 Den Burgergemeinden steht es frei, mit den Einwohnergemeinden Vereinbarungen abzuschliessen, um ihre gesetzlichen Verpflichtungen zu regeln.
 1
 
+18
+
+175.1
 Art. 57
 
 Vertretung in den regionalen Organisationen
@@ -1005,9 +1027,6 @@ oder das Nutzungsrecht der Einwohnergemeinde überging, wird durch die
 Spezialgesetzgebung bestimmt.
 1
 
-18
-
-175.1
 2 Politische Rechte
 2.1 Initiative
 Art. 59
@@ -1041,6 +1060,9 @@ Der Gemeinderat organisiert gemäss den Bestimmungen der Gesetzgebung über die 
 der Hinterlegung des Begehrens eine Abstimmung.
 2
 
+19
+
+175.1
 Das Initiativrecht ist eingeführt, wenn die Mehrheit der Stimmenden es beschliesst.
 3
 
@@ -1059,9 +1081,6 @@ Die Initiative muss in allgemeiner Form abgefasst sein. Sie kann die Ausarbeitun
 seit wenigstens vier Jahren in Kraft stehenden Reglements verlangen.
 1
 
-19
-
-175.1
 Wenn eine Initiative neue Ausgaben zur Folge hat, die nicht durch die ordentlichen Einnahmen gedeckt werden oder wenn sie bestehende Einnahmen aufhebt, kann der Gemeinderat der Urversammlung gleichzeitig Vorschläge zum Kostenausgleich unterbreiten.
 2
 
@@ -1093,6 +1112,9 @@ zum Tage, an dem der Gemeinderat die Volksabstimmung festsetzt, zurückgezogen w
 Nach Hinterlegung der Initiative ist ein Rückzug von Unterschriften unerheblich.
 2
 
+20
+
+175.1
 Art. 66
 
 Zulässigkeit und Behandlung
@@ -1116,9 +1138,6 @@ oder gegebenenfalls dem Generalrat, mit Angabe der Gründe, deren Verwerfung vor
 Verwirft der Generalrat die Initiative, ist sein Beschluss der Volksabstimmung unterworfen.
 5
 
-20
-
-175.1
 Art. 67
 
 Abstimmung
@@ -1153,6 +1172,9 @@ die Abänderung des Namens und des Wappens der Gemeinden.
 Das kommunale Organisationsreglement kann weitere in Artikel 17 vorgesehene Geschäfte dem obligatorischen Referendum unterstellen, mit Ausnahme des Voranschlags und der Rechnung. *
 2
 
+21
+
+175.1
 Art. 69
 
 Fakultatives Referendum
@@ -1177,9 +1199,6 @@ Zwei Fünftel des Generalrats können verlangen, dass die dem Referendum unterwo
 Wahlen und Abstimmung vorgesehenen Form der Volksabstimmung unterstellt werden.
 1
 
-21
-
-175.1
 Der Beschluss des Generalrats, womit die Volksabstimmung über ein dem
 fakultativen Referendum unterliegenden Geschäft verlangt wird, muss spätestens Ende der Sitzung, an der dieses Geschäft angenommen wurde, gefasst werden.
 2
@@ -1213,6 +1232,9 @@ werden kann.
 Der Stimmbürger muss auf der Liste seinen Namen, Vornamen, Geburtsjahr und Adresse, sowie seine Unterschrift handschriftlich und leserlich anbringen.
 7
 
+22
+
+175.1
 2.3 Petition
 Art. 71
 1
@@ -1238,9 +1260,6 @@ Der Bittsteller kann den Behörden schriftlich seine Wünsche, Vorschläge
 oder seine Einwendungen unterbreiten.
 1
 
-22
-
-175.1
 Die Petition muss die Behörde, an die sie sich richtet, sowie die zur Entgegennahme der Mitteilungen befugte Person bezeichnen.
 2
 
@@ -1264,6 +1283,9 @@ werden. Vorbehalten bleiben die Bestimmungen der Sondergesetzgebung
 und die staatsrechtliche Beschwerde an das Bundesgericht.
 3
 
+23
+
+175.1
 3 Finanzen und Rechnungswesen
 3.1 Begriffsbestimmungen und Finanzgrundsätze
 Art. 74
@@ -1285,9 +1307,6 @@ Die Rechnungsführung muss eine klare, vollständige und wahrheitsgetreue Übers
 die Schulden geben. Zu diesem Zweck sind zu erstellen: die Finanzplanung, der Voranschlag, die Rechnung beinhaltend die Bilanz, die Verwaltungsrechnung sowie die Ausserbilanzgeschäfte, namentlich Eventualverpflichtungen.
 1
 
-23
-
-175.1
 Der Staatsrat bestimmt auf dem Verordnungsweg die Grundsätze betreffend die Finanzhaushaltsführung.
 2
 
@@ -1314,6 +1333,9 @@ ihm durch die allgemeinen Bestimmungen dieses Gesetzes übertragen
 werden.
 3
 
+24
+
+175.1
 Art. 77
 
 Kreditarten
@@ -1343,9 +1365,6 @@ ausgeübt, der sich vergewissern muss, dass die bereitgestellten Verfahren
 eine zweckmässige Prüfung der Einnahmen und Ausgaben sicherstellen.
 1
 
-24
-
-175.1
 Art. 79
 
 Finanzplanung
@@ -1368,6 +1387,9 @@ Im Hinblick auf die Sicherstellung des Gleichgewichts der Gemeindefinanzen, ist 
 Der Staatsrat erlässt Vorschriften über die buchmässigen Mindestabschreibungen.
 2
 
+25
+
+175.1
 Art. 81
 
 Bilanzfehlbetrag
@@ -1397,9 +1419,6 @@ Die Revisoren werden auf Vorschlag des Gemeinderates von der Urversammlung oder 
 wählbar.
 2
 
-25
-
-175.1
 3
 
 Die Revisoren sind von den Gemeindebehörden unabhängig.
@@ -1426,6 +1445,9 @@ Die Revisoren kontrollieren die Bewertung von Beteiligungen an anderen
 öffentlichrechtlichen oder privatrechtlichen Gesellschaften, sowie von anderen Teilen des Finanzvermögens und ihren Ertrag.
 2
 
+26
+
+175.1
 Die Revisoren beurteilen die Verschuldung der Gemeinde und ihre Fähigkeit, den Verpflichtungen nachzukommen.
 3
 
@@ -1459,15 +1481,6 @@ a)
 b)
 
 c)
-26
-
-das mit der Aufsicht über die Gemeindefinanzen beauftragte Departement;
-die Vorschriften bezüglich der Finanzhaushaltsführung der Gemeinden, die Rechnungsführung, die Aufgaben und Voraussetzungen der
-Befähigung der Revisoren;
-die Vorschriften über die Mindestabschreibungen und die Regeln für
-die Bewertung der Vermögenswerte;
-
-175.1
 d)
 e)
 
@@ -1475,6 +1488,11 @@ f)
 g)
 h)
 
+das mit der Aufsicht über die Gemeindefinanzen beauftragte Departement;
+die Vorschriften bezüglich der Finanzhaushaltsführung der Gemeinden, die Rechnungsführung, die Aufgaben und Voraussetzungen der
+Befähigung der Revisoren;
+die Vorschriften über die Mindestabschreibungen und die Regeln für
+die Bewertung der Vermögenswerte;
 die Bruttoeinnahmen, die neuen nichtgebundenen Ausgaben und die
 gebundenen Ausgaben;
 die Ausbildung und die Information, welche an die Revisoren und an
@@ -1485,6 +1503,9 @@ die Veröffentlichung der Statistik der Gemeindefinanzen;
 die Vorschriften bezüglich der von der Aufsichtsbehörde zu treffenden
 Massnahmen, falls das Finanzgleichgewicht gefährdet ist oder Versäumnisse in der Führung der Buchhaltung auftreten.
 
+27
+
+175.1
 3.3 Amtspflichten
 Art. 87
 
@@ -1516,9 +1537,6 @@ Die öffentlichrechtliche Körperschaft haftet für den Dritten gegenüber zugef
 Die in Artikel 87 erwähnten Organe sind zivil-, straf- und disziplinarrechtlich nach der Spezialgesetzgebung verantwortlich.
 2
 
-27
-
-175.1
 Art. 90
 
 Ausstand
@@ -1532,6 +1550,8 @@ b)
 
 c)
 
+28
+
 in der Sache ein persönliches Interesse haben;
 mit einer Partei in gerader Linie oder in der Seitenlinie bis zum dritten
 Grad verwandt oder verschwägert oder durch Ehe, Verlobung oder
@@ -1539,6 +1559,7 @@ Kindesannahme verbunden sind;
 Vertreter einer Partei sind oder für eine Partei in der gleichen Sache
 tätig waren.
 
+175.1
 Diese Personen müssen sich in Ausstand begeben und das Sitzungszimmer verlassen. Sie können jedoch zur Erteilung von Auskünften herbeigerufen werden.
 2
 
@@ -1567,9 +1588,6 @@ geahndet, welches dem Fehlbaren eine Busse von 100 bis 5'000 Franken
 auferlegen kann.
 1
 
-28
-
-175.1
 3.4 Beamte und Angestellte
 Art. 94
 
@@ -1584,6 +1602,9 @@ jeder Ernennung oder Wahl eine öffentliche Ausschreibung der zu besetzenden Ste
 neuen Anforderungen zu wiederholen.
 2
 
+29
+
+175.1
 Art. 95
 
 Statut
@@ -1621,9 +1642,6 @@ Die auf Grund einer Kompetenzdelegation abgefassten Urkunden müssen
 die Unterschriften derjenigen Personen tragen, denen die Kompetenz übertragen wurde.
 3
 
-29
-
-175.1
 Art. 98
 
 Protokolle
@@ -1635,17 +1653,22 @@ wird ein Protokoll geführt, das vom Präsidenten und vom Sekretär zu unterzeic
 Art. 99
 1
 
-Inhalt
-
 Dieses Protokoll muss mindestens enthalten:
 
 a)
+
+30
+
+Inhalt
+
+die Zahl der anwesenden Personen und für die Vollzugsorgane, die
+Namen der anwesenden Mitglieder;
+
+175.1
 b)
 c)
 d)
 
-die Zahl der anwesenden Personen und für die Vollzugsorgane, die
-Namen der anwesenden Mitglieder;
 die Tagesordnung;
 die gestellten Anträge;
 die gefassten Beschlüsse.
@@ -1666,7 +1689,8 @@ Art. 101
 Öffentlichkeit der Protokolle und Beschlüsse
 
 Die Protokolle des gesetzgebenden Organs einer öffentlichrechtlichen
-Körperschaft können beim Gemeindebüro eingesehen werden.
+Körperschaft können auf der Website der betroffenen Körperschaft beziehungsweise beim Gemeindebüro und nach Möglichkeit auf der Website der
+Gemeinde eingesehen werden. *
 1
 
 2
@@ -1689,9 +1713,6 @@ und, sofern es das Gesetz vorschreibt, durch Veröffentlichung im amtlichen
 Publikationsorgan.
 1
 
-30
-
-175.1
 Überdies kann das kommunale Organisationsreglement andere Publikationsarten vorsehen.
 2
 
@@ -1699,6 +1720,9 @@ Falls die öffentliche Vernehmlassung vorgeschrieben ist, müssen zumindest der 
 Rechtsmittelbelehrung veröffentlicht werden.
 3
 
+31
+
+175.1
 Art. 103
 
 Referendumspflichtige Gegenstände
@@ -1749,7 +1773,7 @@ In einem entsprechenden Reglement werden zumindest ihr Höchstbetrag,
 die Erhebungsart sowie die gebührenpflichtigen Personen festgesetzt.
 2
 
-31
+32
 
 175.1
 4 Aufgabenerfüllung, Zusammenarbeit und Fusion oder
@@ -1801,14 +1825,14 @@ b)
 c)
 d)
 
-32
-
 die Natur und den Umfang der zu erbringenden Leistung;
 die Finanzierungsmittel;
 die Feststellung, dass die Übertragung von der zuständigen Behörde
 genehmigt wurde;
 die Verpflichtungen des Beauftragten bezüglich der zu erbringenden
 Auskünfte;
+
+33
 
 175.1
 e)
@@ -1862,7 +1886,7 @@ Zur Förderung der interkommunalen Zusammenarbeit werden Gemeindepräsidentenkon
 Die Konferenzen können sich nach Bedarf in Untergruppen aufteilen entsprechend den vorliegenden Interessen oder den geografischen Umständen.
 2
 
-33
+34
 
 175.1
 Haben die Konferenzen selbst keine Bestimmungen erlassen, so werden
@@ -1918,7 +1942,7 @@ Art. 113
 Der Staatsrat fördert die interkommunale Zusammenarbeit mit Gemeinden anderer Kantone oder Länder.
 1
 
-34
+35
 
 175.1
 Er vereinbart mit den interessierten Kantonen oder Ländern die Anwendungsbestimmungen und genehmigt die Zusammenarbeitsvereinbarungen.
@@ -1968,7 +1992,7 @@ Aufgabe offenkundig nicht selbst erfüllen kann.
 Der Gemeindeverband erfüllt die Aufgaben, die ihm an Stelle der Mitgliedergemeinden übertragen wurden. Er verfügt bei der Erfüllung dieser Aufgaben über die gleiche Autonomie wie diese Gemeinden selbst.
 3
 
-35
+36
 
 175.1
 Die Bestimmungen des 3. Titels finden sinngemäss für die Gemeindeverbände Anwendung.
@@ -1997,7 +2021,7 @@ h)
 i)
 j)
 k)
-l)
+l) *
 
 m)
 
@@ -2017,15 +2041,14 @@ beachtenden Bedingungen;
 die Vermögensaufteilung bei Auflösung des Verbandes für den Fall,
 dass diese von der Verteilung des Reingewinnes verschieden ist;
 die Beitrittsbedingungen einer neuen Gemeinde;
-die Art der Information der Mitgliedergemeinden und der Bürger: Voranschlag, jährlicher Bericht, Veröffentlichung der Beschlüsse, öffentlicher Zugang zu den Protokollen des gesetzgebenden Organs des
-Gemeindeverbandes;
+die Art der Information der Mitgliedergemeinden und der Bürger: Voranschlag, Rechnung, jährlicher Bericht, Veröffentlichung der Beschlüsse, öffentlicher Zugang zu den Protokollen des gesetzgebenden Organs des Gemeindeverbandes;
 die wesentlichen Vorschriften und den Betrag, ab welchem eine Ausgabe dem fakultativen Referendum untersteht.
 
 Die Statutenänderung fällt in die Zuständigkeit der Delegiertenversammlung. Vorbehalten bleibt das fakultative Referendum gegen die Änderung
 von wesentlichen Vorschriften, die von den Statuten bestimmt werden.
 3
 
-36
+37
 
 175.1
 Art. 118
@@ -2084,19 +2107,19 @@ werden.
 Art. 122
 1
 
-Fakultatives Referendum
-
 Dem fakultativen Referendum unterliegen die Beschlüsse betreffend:
 
 a)
 b)
 
+38
+
+Fakultatives Referendum
+
 die wesentlichen Änderungen der Statuten, die von den Statuten
 selbst als solche definiert sind;
 die Nettoausgaben, die den in den Statuten festgesetzten Betrag
 übersteigen.
-
-37
 
 175.1
 Die dem Referendum unterworfenen Rechtsgeschäfte werden durch öffentlichen Anschlag in den betroffenen Gemeinden, mit Angabe der Referendumsfrist sowie der Angabe des Ortes der Hinterlegung des Gesuchs
@@ -2151,7 +2174,7 @@ den Mitgliedergemeinden und, sofern es die Statuten vorsehen, von den
 Benützern der von ihr geführten Dienste Beiträge erheben.
 1
 
-38
+39
 
 175.1
 Die Lasten werden entsprechend den in den Statuten festgesetzten Bestimmungen aufgeteilt.
@@ -2199,7 +2222,7 @@ Der Kanton fördert die Fusion von Gemeinden. Er kann insbesondere die
 hierfür erforderlichen Finanzmittel aus einem zweckbestimmten und namentlich über den ordentlichen Voranschlag geäufneten Spezialfonds verwenden. *
 1
 
-39
+40
 
 175.1
 Art. 130
@@ -2254,7 +2277,7 @@ Vereinigung sich aufdrängt aus Gründen der Entwicklung, der guten Verwaltung, 
 vom Gesetz vorgeschriebenen Behörden zu ernennen.
 2
 
-40
+41
 
 175.1
 Das Fusionskonzept muss innert drei Jahren nach Inkrafttreten des vorliegenden Gesetzes dem Staatsrat zur Genehmigung vorgelegt werden.
@@ -2311,7 +2334,7 @@ Grundsatz
 Der Grosse Rat kann nach Anhören der Beteiligten die Zahl und die Grenzen der Gemeinden durch einen Beschluss verändern.
 1
 
-41
+42
 
 175.1
 Der Grosse Rat beschliesst auf Antrag des Staatsrates, im Anschluss an
@@ -2369,7 +2392,7 @@ indem er namentlich vorsieht, dass die neuen Gemeinwesen alle Rechte
 und Pflichten der früheren übernehmen.
 1
 
-42
+43
 
 175.1
 2
@@ -2429,7 +2452,7 @@ Grundsätzlich wird die Fusion am Ende einer Verwaltungsperiode wirksam, in eine
 Gemeinde- oder Burgerbehörden wie üblich zu konstituieren.
 2
 
-43
+44
 
 175.1
 Art. 143
@@ -2491,7 +2514,7 @@ Unter Vorbehalt gegenteiliger Vorschriften der Spezialgesetzgebung beschränkt s
 In den Fällen, in denen sich die Aufsicht auf die Zweckmässigkeit erstreckt, macht die Aufsichtsbehörde ihre Genehmigung von gewissen Bedingungen abhängig.
 2
 
-44
+45
 
 175.1
 Die Aufsichtsbehörde kann eine Bestimmung nur abändern, wenn die
@@ -2499,7 +2522,56 @@ Gemeinde nicht selber innert angemessener Frist eine gesetzeskonforme
 oder zweckmässige Bestimmung erlassen hat.
 3
 
+Die Gemeinden können ihre Reglementsentwürfe vor der Genehmigung
+durch die Urversammlung dem zuständigen Departement zur Vorprüfung
+unterbreiten. *
+4
+
 Art. 148 * …
+Art. 148a * Amtliche Untersuchung
+Der Staatsrat kann die zuständige kantonale Dienststelle oder eine von
+ihm eingesetzte Ad-hoc-Arbeitsgruppe anweisen, eine amtliche Untersuchung gegen eine öffentlichrechtliche Körperschaft zu eröffnen, wenn
+der begründete Verdacht besteht, dass deren ordnungsgemässe Verwaltung durch rechtswidriges Handeln von einem ihrer Organe oder auf andere Weise ernsthaft gefährdet oder gestört wird.
+1
+
+2
+
+Das mit der Untersuchung betraute Organ kann insbesondere:
+
+a)
+b)
+c)
+d)
+3
+
+die Edition aller amtlichen Dokumente verlangen;
+die Mitglieder der Organe der öffentlich-rechtlichen Körperschaft sowie deren Personal anhören;
+die Mitarbeit der Kantonspolizei anfordern;
+jede andere Massnahme ergreifen, um den Sachverhalt zu ermitteln.
+
+Der Staatsrat kann insbesondere:
+
+a)
+b)
+
+c)
+d)
+
+im Notfall alle zweckdienlichen vorsorglichen Massnahmen treffen;
+der öffentlichrechtlichen Körperschaft Anweisungen erteilen, die darauf abzielen, eine rechtswidrige Situation zu beenden oder das ordnungsgemässe Funktionieren ihrer Organe und/oder ihrer Verwaltung
+wiederherzustellen;
+alle notwendigen Massnahmen zur Wiederherstellung eines rechtmässigen Zustandes ergreifen;
+die gesetzlich vorgesehenen Verfahren eröffnen, insbesondere eine
+Mahnung (Art. 150 Abs. 1) oder eine Verwarnung (Art. 151 Abs. 1)
+gegenüber den Organen der öffentlichrechtlichen Körperschaft aussprechen.
+
+Die Interventionskosten des Staatsrates und des mit der Untersuchung
+betrauten Organs können ganz oder teilweise der öffentlichrechtlichen Körperschaft auferlegt werden.
+4
+
+46
+
+175.1
 Art. 149
 
 Unterstützung durch einen Experten
@@ -2542,9 +2614,6 @@ angezeigt. Er kann innert 30 Tagen beim Kantonsgericht mit Beschwerde
 angefochten werden.
 4
 
-45
-
-175.1
 Art. 152
 
 Beschwerde
@@ -2553,6 +2622,9 @@ Die öffentlichrechtliche Körperschaft kann gegen die Beschlüsse des
 Staatsrates im Sinne der Artikel 150 und 151 beim Kantonsgericht Beschwerde einreichen. Diese Beschwerde hat keine aufschiebende Wirkung.
 1
 
+47
+
+175.1
 Art. 153
 
 Aufsichtsbeschwerde
@@ -2596,23 +2668,24 @@ Gemeindeautonomie verletzen, mit Beschwerde an das Kantonsgericht
 angefochten werden.
 2
 
-46
-
-175.1
 6 Schluss- und Übergangsbestimmungen
 Art. 157
 1
 
-Aufhebung
-
 Sind aufgehoben:
 
 a)
-b)
-c)
+48
+
+Aufhebung
 
 Alle diesem Gesetz widersprechenden Bestimmungen, namentlich
 das Gesetz über die Gemeindeordnung vom 13. November 1980;
+
+175.1
+b)
+c)
+
 Die Artikel 228, 230, 231, 233 und 234 des Steuergesetzes vom 10.
 März 1976;
 Artikel 105 des Gesetzes über die Wahlen und Abstimmungen vom
@@ -2649,9 +2722,6 @@ einhalten kann, muss ein Finanzplan mit durchführbaren Sanierungsmassnahmen dem
 Die Gemeinden, die im Zeitpunkt des Inkrafttretens des vorliegenden Gesetzes einen Bilanzfehlbetrag aufweisen, dürfen die Aktiven des Verwaltungsvermögens bis zu dieser Unterdeckung auf der Grundlage eines einlässlichen Berichts eines besonders befähigten Revisors im Sinne des Obligationenrechts aufwerten.
 4
 
-47
-
-175.1
 Art. 160
 
 Musterreglement
@@ -2671,7 +2741,7 @@ Der Staatsrat bestimmt das Datum des Inkrafttretens des vorliegenden
 Gesetzes.
 2
 
-48
+49
 
 175.1
 
@@ -2840,6 +2910,56 @@ Art. 130 Abs. 1
 
 geändert
 
+15.09.2011
+
+01.05.2021
+
+Art. 8 Abs. 2
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 9 Abs. 2
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 10 Abs. 3
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 11a
+
+eingefügt
+
+15.09.2011
+
+01.05.2021
+
+Art. 14
+
+Titel geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 14 Abs. 2
+
+geändert
+
+50
+
 Quelle Publikation
 BO/Abl. 10/2004,
 26/2004
@@ -2881,8 +3001,127 @@ BO/Abl. 38/2011,
 52/2011
 BO/Abl. 38/2011,
 52/2011
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
 
-49
+175.1
+Beschluss
+15.09.2011
+
+Inkrafttreten
+01.05.2021
+
+Element
+Art. 14 Abs. 2bis
+
+Änderung
+eingefügt
+
+15.09.2011
+
+01.05.2021
+
+Art. 15 Abs. 3
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 17 Abs. 1, e)
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 22 Abs. 4
+
+eingefügt
+
+15.09.2011
+
+01.05.2021
+
+Art. 32 Abs. 2
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 52 Abs. 1
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 101 Abs. 1
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 117 Abs. 2, l)
+
+geändert
+
+15.09.2011
+
+01.05.2021
+
+Art. 147 Abs. 4
+
+eingefügt
+
+15.09.2011
+
+01.05.2021
+
+Art. 148a
+
+eingefügt
+
+Quelle Publikation
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+
+51
 
 175.1
 
@@ -2931,6 +3170,70 @@ Art. 7 Abs. 3
 
 geändert
 
+Art. 8 Abs. 2
+
+15.09.2011
+
+01.05.2021
+
+geändert
+
+Art. 9 Abs. 2
+
+15.09.2011
+
+01.05.2021
+
+geändert
+
+Art. 10 Abs. 3
+
+15.09.2011
+
+01.05.2021
+
+geändert
+
+Art. 11a
+
+15.09.2011
+
+01.05.2021
+
+eingefügt
+
+Art. 14
+
+15.09.2011
+
+01.05.2021
+
+Titel geändert
+
+Art. 14 Abs. 2
+
+15.09.2011
+
+01.05.2021
+
+geändert
+
+Art. 14 Abs. 2bis
+
+15.09.2011
+
+01.05.2021
+
+eingefügt
+
+Art. 15 Abs. 3
+
+15.09.2011
+
+01.05.2021
+
+geändert
+
 Art. 17 Abs. 1, b)
 
 14.09.2005
@@ -2939,11 +3242,35 @@ Art. 17 Abs. 1, b)
 
 geändert
 
+Art. 17 Abs. 1, e)
+
+15.09.2011
+
+01.05.2021
+
+geändert
+
+Art. 22 Abs. 4
+
+15.09.2011
+
+01.05.2021
+
+eingefügt
+
 Art. 31 Abs. 2
 
 14.09.2005
 
 01.02.2006
+
+geändert
+
+Art. 32 Abs. 2
+
+15.09.2011
+
+01.05.2021
 
 geändert
 
@@ -2971,11 +3298,27 @@ Art. 52 Abs. 1
 
 geändert
 
+Art. 52 Abs. 1
+
+15.09.2011
+
+01.05.2021
+
+geändert
+
 Art. 68 Abs. 2
 
 14.09.2005
 
 01.02.2006
+
+geändert
+
+Art. 101 Abs. 1
+
+15.09.2011
+
+01.05.2021
 
 geändert
 
@@ -2995,11 +3338,80 @@ Art. 112 Abs. 4
 
 aufgehoben
 
+52
+
+Quelle Publikation
+BO/Abl. 10/2004,
+26/2004
+BO/Abl. 39/2010,
+12/2011
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 39/2005,
+3/2006
+BO/Abl. 51/2007,
+13/2008
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 39/2005,
+3/2006
+RO/AGS 2021-025,
+2021-026
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 13/2009,
+26/2010
+
+175.1
+Element
 Art. 114 Abs. 2
 
+Beschluss
 14.09.2005
 
+Inkrafttreten
 01.02.2006
+
+Änderung
+geändert
+
+Art. 117 Abs. 2, l)
+
+15.09.2011
+
+01.05.2021
 
 geändert
 
@@ -3043,6 +3455,14 @@ Art. 146 Abs. 1, d)
 
 aufgehoben
 
+Art. 147 Abs. 4
+
+15.09.2011
+
+01.05.2021
+
+eingefügt
+
 Art. 148
 
 14.09.2005
@@ -3051,37 +3471,19 @@ Art. 148
 
 aufgehoben
 
-50
+Art. 148a
+
+15.09.2011
+
+01.05.2021
+
+eingefügt
 
 Quelle Publikation
-BO/Abl. 10/2004,
-26/2004
-BO/Abl. 39/2010,
-12/2011
 BO/Abl. 39/2005,
 3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 51/2007,
-13/2008
-BO/Abl. 39/2005,
-3/2006
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 39/2005,
-3/2006
+RO/AGS 2021-025,
+2021-026
 BO/Abl. 38/2011,
 52/2011
 BO/Abl. 38/2011,
@@ -3092,5 +3494,11 @@ BO/Abl. 39/2005,
 3/2006
 BO/Abl. 39/2005,
 3/2006
+RO/AGS 2021-025,
+2021-026
 BO/Abl. 39/2005,
 3/2006
+RO/AGS 2021-025,
+2021-026
+
+53
