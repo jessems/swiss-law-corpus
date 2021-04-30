@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210426/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210426-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 26 aprile 2021)
+del 19 giugno 2020 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -862,9 +862,13 @@ Allegato 6
 
 ### 1.5 Rilevamento di biologia molecolare di una o più varianti di SARS-CoV-2 preoccupanti
 
-- 1.5.1 La Confederazione assume le spese per il rilevamento di biologia molecolare di una o più varianti di SARS-CoV-2 preoccupanti (*Variant of Concern*, VOC) solo dopo il risultato positivo di un’analisi di biologia molecolare.
+- 1.5.1 La Confederazione assume le spese per il rilevamento di biologia molecolare di una o più varianti di SARS-CoV-2 preoccupanti (*Variant of Concern*, VOC) solo dopo il risultato positivo di un’analisi di biologia molecolare, su ordine del servizio cantonale competente e se i risultati portano a provvedimenti specifici da parte del Cantone.
 - 1.5.2 Assume le spese soltanto se le prestazioni sono fornite da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
-- 1.5.3 Per il rilevamento di biologia molecolare di una o più varianti di SARS-CoV-2 preoccupanti assume 106 franchi. Questo importo comprende le prestazioni e i costi seguenti:
+- 1.5.3
+  Il rilevamento di biologia molecolare può essere eseguito, su ordine del servizio cantonale competente, mediante una delle seguenti procedure:
+  - a. PCR specifica per la mutazione;
+  - b. sequenziamento parziale del genoma.
+- 1.5.4 Per il rilevamento di biologia molecolare di una o più varianti di SARS-CoV-2 preoccupanti assume 106 franchi. Questo importo comprende le prestazioni e i costi seguenti:
 
 | Prestazione | Importo massimo |
 |---|---|
@@ -892,7 +896,7 @@ Allegato 6
 | – per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp | 219.50 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 24 fr. |
 
-## Tariffe ridotte per i test mirati e ripetuti
+## 2 Tariffe ridotte per i test mirati e ripetuti
 
 ### 2.1 Test rapidi SARS-CoV-2 per uso professionale secondo<br>lo standard diagnostico e lo standard di screening
 
@@ -1207,7 +1211,7 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^65]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^66]: RS 832.112.31
 [^67]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^68]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 apr. 2021 (RU 2021 5, 109, 167).
+[^68]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
 [^69]: RS 830.31
 [^70]: RS 818.101.26
 [^71]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
