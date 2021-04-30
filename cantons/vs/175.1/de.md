@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/1664/show_as_json"
+version: "2021-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/2863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GemG)
 
-vom 05.02.2004 (Stand 01.01.2012)
+vom 05.02.2004 (Stand 01.05.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -105,7 +105,7 @@ verordnet:
 
 <sup>1</sup> Der Präsident, der Gemeinderat oder wenigstens ein Fünftel der in der Gemeinde stimmfähigen Bürger können die Einberufung der Urversammlung verlangen, um einen Gegenstand zu prüfen, für den sie zuständig ist.
 
-<sup>2</sup> Das Begehren von einem Fünftel der Wähler wird schriftlich mit der Erwähnung der zu behandelnden Gegenstände eingereicht. Der Rückzug von Unterschriften ist unerheblich, wenn das Begehren einmal eingereicht ist.
+<sup>2</sup> Das Begehren von einem Fünftel der Wähler wird schriftlich mit der Erwähnung des zu behandelnden Gegenstands eingereicht. Der Rückzug von Unterschriften ist unerheblich, wenn das Begehren einmal eingereicht ist. \*
 
 <sup>3</sup> Die Gemeinden können diesen Ansatz mittels eines Organisationsreglements bis auf einen Zehntel herabsetzen.
 
@@ -113,7 +113,7 @@ verordnet:
 
 <sup>1</sup> Die Urversammlungen werden mindestens 20 Tage vor dem Sitzungsdatum durch öffentlichen Anschlag einberufen.
 
-<sup>2</sup> Das kommunale Organisationsreglement kann zusätzliche Arten der Bekanntmachung vorsehen.
+<sup>2</sup> Der Gemeinderat oder das kommunale Organisationsreglement kann ergänzende Arten der Bekanntmachung vorsehen. \*
 
 ###### Art. 10 Tagesordnung
 
@@ -121,7 +121,7 @@ verordnet:
 
 <sup>2</sup> Die Versammlung kann sich nur über die in der Tagesordnung vorgesehenen Gegenstände gültig aussprechen. Über die anderen aufgeworfenen Fragen kann nur beraten werden, sofern die Versammlung es für zweckmässig erachtet.
 
-<sup>3</sup> In einer auf Begehren einberufenen ausserordentlichen Urversammlung müssen die in diesem Begehren erwähnten Gegenstände vorrangig behandelt werden.
+<sup>3</sup> In einer auf Begehren einberufenen ausserordentlichen Urversammlung muss der in diesem Begehren erwähnte Gegenstand vorrangig behandelt werden. \*
 
 <sup>4</sup> Mit Zustimmung der Versammlung kann der Gemeinderat einen Gegenstand von der Tagesordnung zurückziehen.
 
@@ -130,6 +130,12 @@ verordnet:
 <sup>1</sup> Die Urversammlung wird zu den in der Gemeinde üblichen Tagen und Stunden einberufen. Keine Versammlung kann jedoch nach 21 Uhr einberufen werden, mit Ausnahme der Burgerversammlungen, die auf die Urversammlungen folgen.
 
 <sup>2</sup> Das Datum einer ausserordentlichen, auf Begehren einberufenen Urversammlung muss spätestens innert 30 Tagen vom Tag an gerechnet, an dem dieses Begehren gültig beim Präsidenten oder bei der Gemeindekanzlei eingereicht wurde, festgesetzt werden. Der Gesuchsteller kann eine Empfangsbescheinigung verlangen.
+
+###### Art. 11a \* Öffentlichkeit
+
+<sup>1</sup> Die Sitzungen der Urversammlung sind öffentlich. Die Versammlung kann den Ausschluss der Öffentlichkeit beschliessen, wenn ein überwiegendes öffentliches oder privates Interesse es verlangt.
+
+<sup>2</sup> Dritte, die der Urversammlung beiwohnen, sind so zu platzieren, dass sie den ordnungsgemässen Ablauf der Beratungen, insbesondere die genaue Feststellung des Abstimmungsergebnisses, nicht behindern. Sie sind nicht berechtigt, das Wort zu ergreifen, und haben sich angemessen zu verhalten. Widrigenfalls können sie des Saals verwiesen werden.
 
 ###### Art. 12 Quorum
 
@@ -141,11 +147,13 @@ verordnet:
 
 <sup>2</sup> Der Gemeindeschreiber führt das Protokoll. Im Verhinderungsfalle wird das Protokoll von einer anderen vom Gemeinderat bezeichneten Person aufgenommen.
 
-###### Art. 14 Auflage von Reglementen
+###### Art. 14 Bereitstellung von Reglementen und anderen Dokumenten \*
 
 <sup>1</sup> Die Reglemente, die der Urversammlung zur Zustimmung unterbreitet werden, müssen der Öffentlichkeit auf der Gemeindekanzlei unentgeltlich zur Verfügung stehen.
 
-<sup>2</sup> Der Gemeinderat kann überdies die Zustellung eines Exemplars des Reglements an jede Haushaltung der Stimmbürger oder an jeden Stimmberechtigten beschliessen.
+<sup>2</sup> Der Gemeinderat kann die Veröffentlichung des Reglementsentwurfs auf der Website der Gemeinde oder dessen Zustellung an jeden Haushalt der Stimmbürger oder an jeden Stimmberechtigten beschliessen. \*
+
+<sup>2<sup>bis</sup></sup> Für jeden Gegenstand, der der Urversammlung zur Genehmigung unterbreitet wird, stellt der Gemeinderat der Öffentlichkeit die nützlichen Informationen und Dokumente auf der Gemeindekanzlei und nach Möglichkeit auf der Website der Gemeinde unentgeltlich zur Verfügung. Erfolgt keine Veröffentlichung auf der Website, können die Bürger die nützlichen Informationen und Dokumente auf elektronischem Weg erhalten. \*
 
 <sup>3</sup> Die Auflage muss gleichzeitig mit der Einberufung zur Urversammlung erfolgen.
 
@@ -155,7 +163,7 @@ verordnet:
 
 <sup>2</sup> Während der Auflagedauer der Rechnung hat jeder Stimmbürger Anspruch darauf, die Belege der Gemeinderechnung, mit Ausnahme der Steuerdossiers und unter Berücksichtigung der Bestimmungen des Datenschutzgesetzes, einzusehen.
 
-<sup>3</sup> Die Rechnung und der Voranschlag sind in zwei Exemplaren innert 60 Tagen nach Ablauf der Auflagefrist an das mit der Aufsicht über die Gemeindefinanzen beauftragte Departement zu überweisen.
+<sup>3</sup> Die Rechnung und der Voranschlag sind in zwei Exemplaren oder auf elektronischem Weg innert 60 Tagen nach deren Genehmigung durch die Urversammlung an das mit der Aufsicht über die Gemeindefinanzen beauftragte Departement zu überweisen. \*
 
 ###### Art. 16 Art der Beratungen
 
@@ -183,7 +191,7 @@ verordnet:
 - b) \* die Annahme des Voranschlags und der Rechnung;
 - c) den Beschluss einer neuen nichtgebundenen Ausgabe, deren Betrag höher ist als 5 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres, mindestens aber 10'000 Franken beträgt;
 - d) eine neue jährlich wiederkehrende, jedoch nicht gebundene Ausgabe, deren Betrag höher als 1 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres ist;
-- e) die Aufnahme der an eine Neuinvestition gebundenen Darlehen, deren Betrag 10 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt; die Kontokorrentdarlehen für die Finanzierung der Ausgaben der laufenden Rechnung, deren kumulierter Höchstbetrag 25 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt;
+- e) \* die Aufnahme der an eine neue Ausgabe gebundenen Darlehen, deren Betrag 10 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt; die Kontokorrentdarlehen für die Finanzierung des Aufwandes der laufenden Rechnung, deren kumulierter Höchstbetrag 25 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt;
 - f) die Gewährung von Darlehen, Bürgschaften und analogen Garantien zu Lasten der Gemeinde, deren Betrag 5 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt;
 - g) den Verkauf, Tausch, die Teilung von Immobilien, die Gewährung von beschränkten dinglichen Rechten, die Vermietung von Gütern, die Veräusserung von Kapitalien, deren Wert 5 Prozent der Bruttoeinnahmen des letzten Verwaltungsjahres übersteigt;
 - h) die Fusion oder Trennung von Gemeinden und die kommunalen Grenzbereinigungen, unter Vorbehalt der Befugnisse des Grossen Rates;
@@ -231,6 +239,8 @@ verordnet:
 <sup>2</sup> Er versammelt sich überdies jedes Mal, wenn es der Gemeinderat als notwendig erachtet oder auf Begehren von wenigstens einem Fünftel der Generalräte.
 
 <sup>3</sup> Die Einladung muss die Tagesordnung und die Dokumente betreffend die zu behandelnden Gegenstände enthalten.
+
+<sup>4</sup> Die Einladung und die dazugehörigen Dokumente werden der Öffentlichkeit auf der Gemeindekanzlei und nach Möglichkeit auf der Website der Gemeinde unentgeltlich zur Verfügung gestellt. \*
 
 ###### Art. 23 Tagesordnung
 
@@ -302,7 +312,7 @@ verordnet:
 
 <sup>1</sup> Jedes Generalratsmitglied kann eine Motion einreichen. Diese muss von wenigstens zwei Mitunterzeichnern unterstützt werden. Der Vorschlag muss den Anforderungen entsprechen, welche das Initiativrecht auf Gemeindeebene regeln. Im Falle der Annahme durch den Generalrat verpflichtet die Motion den Gemeinderat, die entsprechenden reglementarischen Vorschläge zu unterbreiten.
 
-<sup>2</sup> Überdies kann jedes Mitglied des Generalrats den Gemeinderat über seine Verwaltung befragen und Postulate einreichen. Werden diese letzteren vom Generalrat angenommen, verpflichten sie den Gemeinderat, eine bestimmte Frage zu prüfen und einen Bericht mit Schlussfolgerungen zu erstatten.
+<sup>2</sup> Überdies kann jedes Mitglied des Generalrats den Gemeinderat über seine Verwaltung befragen und Postulate einreichen. Werden letztere vom Generalrat angenommen, verpflichten sie den Gemeinderat, eine bestimmte Frage zu prüfen und einen Bericht mit Schlussfolgerungen zu erstatten. Die Abstimmung über den Bericht und die Schlussfolgerungen kann von ihren Verfassern verlangt werden. \*
 
 #### 1.1.2.3 Gemeinderat
 
@@ -466,7 +476,7 @@ verordnet:
 
 ###### Art. 52 Getrennter Burgerrat
 
-<sup>1</sup> Im Jahre der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten Stimmberechtigten bei der Gemeindekanzlei ein Begehren einreichen, welches die Bildung eines getrennten Burgerrates verlangt. Der Gemeinderat lässt die Stimmliste der Burger erstellen und bereitet gemäss der Gesetzgebung über die Wahlen und Abstimmungen die Abstimmung und die darauf folgenden Wahlen vor. \*
+<sup>1</sup> Im Jahre der Erneuerung der Gemeindebehörden, spätestens aber am 1. Mai des Wahljahres, kann ein Fünftel der in Burgerangelegenheiten Stimmberechtigten bei der Gemeindekanzlei ein Begehren einreichen, das die Bildung eines getrennten Burgerrates verlangt. Das Gesuch muss die gewünschte Zahl der Burgerräte nennen. Der Gemeinderat organisiert die Abstimmung und die darauffolgenden Wahlen gemäss der Gesetzgebung über die Wahlen und Abstimmungen. \*
 
 ###### Art. 53 Fusion
 
@@ -816,7 +826,7 @@ verordnet:
 
 ###### Art. 101 Öffentlichkeit der Protokolle und Beschlüsse
 
-<sup>1</sup> Die Protokolle des gesetzgebenden Organs einer öffentlichrechtlichen Körperschaft können beim Gemeindebüro eingesehen werden.
+<sup>1</sup> Die Protokolle des gesetzgebenden Organs einer öffentlichrechtlichen Körperschaft können auf der Website der betroffenen Körperschaft beziehungsweise beim Gemeindebüro und nach Möglichkeit auf der Website der Gemeinde eingesehen werden. \*
 
 <sup>2</sup> Die Protokolle der Vollziehungsorgane sind nicht öffentlich.
 
@@ -985,7 +995,7 @@ verordnet:
 - i) das Auflösungsverfahren sowie die beim Austritt eines Mitgliedes zu beachtenden Bedingungen;
 - j) die Vermögensaufteilung bei Auflösung des Verbandes für den Fall, dass diese von der Verteilung des Reingewinnes verschieden ist;
 - k) die Beitrittsbedingungen einer neuen Gemeinde;
-- l) die Art der Information der Mitgliedergemeinden und der Bürger: Voranschlag, jährlicher Bericht, Veröffentlichung der Beschlüsse, öffentlicher Zugang zu den Protokollen des gesetzgebenden Organs des Gemeindeverbandes;
+- l) \* die Art der Information der Mitgliedergemeinden und der Bürger: Voranschlag, Rechnung, jährlicher Bericht, Veröffentlichung der Beschlüsse, öffentlicher Zugang zu den Protokollen des gesetzgebenden Organs des Gemeindeverbandes;
 - m) die wesentlichen Vorschriften und den Betrag, ab welchem eine Ausgabe dem fakultativen Referendum untersteht.
 
 <sup>3</sup> Die Statutenänderung fällt in die Zuständigkeit der Delegiertenversammlung. Vorbehalten bleibt das fakultative Referendum gegen die Änderung von wesentlichen Vorschriften, die von den Statuten bestimmt werden.
@@ -1215,7 +1225,29 @@ verordnet:
 
 <sup>3</sup> Die Aufsichtsbehörde kann eine Bestimmung nur abändern, wenn die Gemeinde nicht selber innert angemessener Frist eine gesetzeskonforme oder zweckmässige Bestimmung erlassen hat.
 
+<sup>4</sup> Die Gemeinden können ihre Reglementsentwürfe vor der Genehmigung durch die Urversammlung dem zuständigen Departement zur Vorprüfung unterbreiten. \*
+
 ###### Art. 148 \* …
+
+###### Art. 148a \* Amtliche Untersuchung
+
+<sup>1</sup> Der Staatsrat kann die zuständige kantonale Dienststelle oder eine von ihm eingesetzte Ad-hoc-Arbeitsgruppe anweisen, eine amtliche Untersuchung gegen eine öffentlichrechtliche Körperschaft zu eröffnen, wenn der begründete Verdacht besteht, dass deren ordnungsgemässe Verwaltung durch rechtswidriges Handeln von einem ihrer Organe oder auf andere Weise ernsthaft gefährdet oder gestört wird.
+
+<sup>2</sup> Das mit der Untersuchung betraute Organ kann insbesondere:
+
+- a) die Edition aller amtlichen Dokumente verlangen;
+- b) die Mitglieder der Organe der öffentlich-rechtlichen Körperschaft sowie deren Personal anhören;
+- c) die Mitarbeit der Kantonspolizei anfordern;
+- d) jede andere Massnahme ergreifen, um den Sachverhalt zu ermitteln.
+
+<sup>3</sup> Der Staatsrat kann insbesondere:
+
+- a) im Notfall alle zweckdienlichen vorsorglichen Massnahmen treffen;
+- b) der öffentlichrechtlichen Körperschaft Anweisungen erteilen, die darauf abzielen, eine rechtswidrige Situation zu beenden oder das ordnungsgemässe Funktionieren ihrer Organe und/oder ihrer Verwaltung wiederherzustellen;
+- c) alle notwendigen Massnahmen zur Wiederherstellung eines rechtmässigen Zustandes ergreifen;
+- d) die gesetzlich vorgesehenen Verfahren eröffnen, insbesondere eine Mahnung (Art. 150 Abs. 1) oder eine Verwarnung (Art. 151 Abs. 1) gegenüber den Organen der öffentlichrechtlichen Körperschaft aussprechen.
+
+<sup>4</sup> Die Interventionskosten des Staatsrates und des mit der Untersuchung betrauten Organs können ganz oder teilweise der öffentlichrechtlichen Körperschaft auferlegt werden.
 
 ###### Art. 149 Unterstützung durch einen Experten
 
@@ -1323,6 +1355,22 @@ CSW BO/Abl. 10/2004, 26/2004
 | 10.09.2010 | 01.01.2012 | Art. 6 Abs. 1, f) | geändert | BO/Abl. 39/2010, 12/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 129 Abs. 1 | geändert | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 130 Abs. 1 | geändert | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.05.2021 | Art. 8 Abs. 2 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 9 Abs. 2 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 10 Abs. 3 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 11a | eingefügt | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 14 | Titel geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 14 Abs. 2 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 14 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 15 Abs. 3 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 17 Abs. 1, e) | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 22 Abs. 4 | eingefügt | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 32 Abs. 2 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 52 Abs. 1 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 101 Abs. 1 | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 117 Abs. 2, l) | geändert | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 147 Abs. 4 | eingefügt | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 148a | eingefügt | RO/AGS 2021-025, 2021-026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1333,18 +1381,34 @@ CSW BO/Abl. 10/2004, 26/2004
 | Art. 7 Abs. 1 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 Abs. 2 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 Abs. 3 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
+| Art. 8 Abs. 2 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
+| Art. 9 Abs. 2 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
+| Art. 10 Abs. 3 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
+| Art. 11a | 15.09.2011 | 01.05.2021 | eingefügt | RO/AGS 2021-025, 2021-026 |
+| Art. 14 | 15.09.2011 | 01.05.2021 | Titel geändert | RO/AGS 2021-025, 2021-026 |
+| Art. 14 Abs. 2 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
+| Art. 14 Abs. 2<sup>bis</sup> | 15.09.2011 | 01.05.2021 | eingefügt | RO/AGS 2021-025, 2021-026 |
+| Art. 15 Abs. 3 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
 | Art. 17 Abs. 1, b) | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
+| Art. 17 Abs. 1, e) | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
+| Art. 22 Abs. 4 | 15.09.2011 | 01.05.2021 | eingefügt | RO/AGS 2021-025, 2021-026 |
 | Art. 31 Abs. 2 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
+| Art. 32 Abs. 2 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
 | Art. 35 Abs. 2, d) | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
 | Art. 50 Abs. 2 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
 | Art. 52 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 52 Abs. 1 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
 | Art. 68 Abs. 2 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
+| Art. 101 Abs. 1 | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
 | Art. 112 Abs. 3 | 11.02.2009 | 01.01.2011 | geändert | BO/Abl. 13/2009, 26/2010 |
 | Art. 112 Abs. 4 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | Art. 114 Abs. 2 | 14.09.2005 | 01.02.2006 | geändert | BO/Abl. 39/2005, 3/2006 |
+| Art. 117 Abs. 2, l) | 15.09.2011 | 01.05.2021 | geändert | RO/AGS 2021-025, 2021-026 |
 | Art. 129 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 130 Abs. 1 | 15.09.2011 | 01.01.2012 | geändert | BO/Abl. 38/2011, 52/2011 |
 | Art. 146 Abs. 1, b) | 14.09.2005 | 01.02.2006 | aufgehoben | BO/Abl. 39/2005, 3/2006 |
 | Art. 146 Abs. 1, c) | 14.09.2005 | 01.02.2006 | aufgehoben | BO/Abl. 39/2005, 3/2006 |
 | Art. 146 Abs. 1, d) | 14.09.2005 | 01.02.2006 | aufgehoben | BO/Abl. 39/2005, 3/2006 |
+| Art. 147 Abs. 4 | 15.09.2011 | 01.05.2021 | eingefügt | RO/AGS 2021-025, 2021-026 |
 | Art. 148 | 14.09.2005 | 01.02.2006 | aufgehoben | BO/Abl. 39/2005, 3/2006 |
+| Art. 148a | 15.09.2011 | 01.05.2021 | eingefügt | RO/AGS 2021-025, 2021-026 |

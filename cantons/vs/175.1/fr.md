@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "175.1"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/1664/show_as_json"
+version: "2021-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/175.1/versions/2863/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les communes
 
 (LCo)
 
-du 05.02.2004 (état 01.01.2012)
+du 05.02.2004 (état 01.05.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -105,7 +105,7 @@ ordonne:
 
 <sup>1</sup> Le président, le conseil municipal ou le cinquième au moins des citoyens habiles à voter dans la commune peuvent provoquer la réunion de l'assemblée primaire, pour l'examen d'un objet qui relève de ses compétences.
 
-<sup>2</sup> La requête du cinquième du corps électoral est déposée par écrit, avec mention des objets à traiter. Le retrait des signatures est inopérant, une fois la requête déposée.
+<sup>2</sup> La requête du cinquième du corps électoral est déposée par écrit, avec mention de l’objet à traiter. Le retrait des signatures est inopérant, une fois la requête déposée. \*
 
 <sup>3</sup> Par la voie du règlement d'organisation, les communes peuvent abaisser cette quote-part jusqu'à un dixième.
 
@@ -113,7 +113,7 @@ ordonne:
 
 <sup>1</sup> Les assemblées primaires sont convoquées par affichage au pilier public 20 jours au moins avant la date de la séance.
 
-<sup>2</sup> Le règlement communal d'organisation peut prévoir des moyens complémentaires de publication.
+<sup>2</sup> Le conseil communal ou le règlement communal d'organisation peut prévoir des moyens complémentaires de publication. \*
 
 ###### Art. 10 Ordre du jour
 
@@ -121,7 +121,7 @@ ordonne:
 
 <sup>2</sup> L'assemblée ne peut se prononcer valablement que sur les objets prévus à l'ordre du jour. Les autres sujets évoqués ne peuvent faire l'objet que d'une discussion, si l'assemblée la juge opportune.
 
-<sup>3</sup> Les objets prévus dans la requête ayant provoqué la convocation d'une assemblée primaire extraordinaire doivent être traités en priorité.
+<sup>3</sup> L’objet prévu dans la requête ayant provoqué la convocation d'une assemblée primaire extraordinaire doit être traité en priorité. \*
 
 <sup>4</sup> Avec l'accord de l'assemblée, le conseil municipal peut retirer un objet de l'ordre du jour.
 
@@ -130,6 +130,12 @@ ordonne:
 <sup>1</sup> L'assemblée primaire est convoquée aux jours et aux heures en usage dans la commune. Toutefois, aucune assemblée ne peut être convoquée après 21 heures, à l'exception des assemblées bourgeoisiales qui suivent les assemblées primaires municipales.
 
 <sup>2</sup> La date d'une assemblée primaire extraordinaire, convoquée par requête, doit être fixée dans les 30 jours au plus tard, à compter du jour où la requête a été valablement déposée auprès du président ou du secrétariat de la municipalité. Un reçu peut être exigé par celui qui dépose la requête.
+
+###### Art. 11a \* Publicité
+
+<sup>1</sup> Les séances de l’assemblée primaire sont publiques. L'assemblée peut toutefois décider le huis clos si un intérêt prépondérant public ou privé l'exige.
+
+<sup>2</sup> Les tiers qui assistent à l’assemblée primaire sont placés de manière à ne pas gêner le déroulement régulier des délibérations, notamment la constatation exacte du résultat des votes. Ils ne sont pas autorisés à prendre la parole et doivent se comporter de manière convenable sous peine d'être exclus de la salle.
 
 ###### Art. 12 Quorum
 
@@ -141,11 +147,13 @@ ordonne:
 
 <sup>2</sup> Le secrétaire municipal tient le procès-verbal. En cas d'empêchement, le procès-verbal est rédigé par une autre personne désignée par le conseil municipal.
 
-###### Art. 14 Mise à disposition des règlements
+###### Art. 14 Mise à disposition des règlements et d'autres documents \*
 
 <sup>1</sup> Les règlements soumis à l'assentiment de l'assemblée primaire doivent être mis à la disposition du public, gratuitement, auprès du secrétariat municipal.
 
-<sup>2</sup> Le conseil municipal peut décider en outre l'envoi à chaque ménage de citoyens ou à chaque électeur d'un exemplaire du projet de règlement en question.
+<sup>2</sup> Le conseil municipal peut décider la publication du projet de règlement sur le site internet de la commune ou son envoi à chaque ménage de citoyens ou à chaque électeur. \*
+
+<sup>2<sup>bis</sup></sup> Pour chaque objet soumis à l’approbation de l’assemblée primaire, le conseil municipal met à la disposition du public, gratuitement, les informations et documents utiles, auprès du secrétariat municipal et, dans la mesure du possible, sur le site internet de la commune. A défaut de publication sur le site, un citoyen peut obtenir les informations et documents utiles par voie électronique. \*
 
 <sup>3</sup> Cette mise à disposition doit intervenir simultanément avec la convocation de l'assemblée primaire.
 
@@ -155,7 +163,7 @@ ordonne:
 
 <sup>2</sup> Pendant le délai de dépôt des comptes, tout citoyen a le droit de se faire montrer les pièces à l'appui des comptes communaux, à l'exception des dossiers fiscaux et dans le respect des dispositions de la loi sur la protection des données.
 
-<sup>3</sup> Les comptes et le budget sont transmis, en deux exemplaires, au département chargé de la surveillance des finances communales dans les 60 jours dès l'expiration du délai de dépôt.
+<sup>3</sup> Les comptes et le budget sont transmis, en deux exemplaires ou par voie numérique au département chargé de la surveillance des finances communales dans les 60 jours dès leur approbation par l’assemblée primaire. \*
 
 ###### Art. 16 Mode de délibérations
 
@@ -183,7 +191,7 @@ ordonne:
 - b) \* de l'adoption du budget et des comptes;
 - c) de la conclusion d'une nouvelle dépense à caractère non obligatoire dont le montant est supérieur à 5 pour cent des recettes brutes du dernier exercice, mais au moins 10'000 francs;
 - d) d'une nouvelle dépense annuelle et périodique non liée lorsque le montant dépasse 1 pour cent des recettes brutes du dernier exercice;
-- e) des emprunts liés à un nouvel investissement, dont le montant dépasse 10 pour cent des recettes brutes du dernier exercice; des emprunts en compte courant pour le financement des dépenses de fonctionnement, dont les limites maximales cumulées sont supérieures à 25 pour cent des recettes brutes du dernier exercice;
+- e) \* des emprunts liés à une nouvelle dépense, dont le montant dépasse 10 pour cent des recettes brutes du dernier exercice; des emprunts en compte courant pour le financement des charges de fonctionnement, dont les limites maximales cumulées sont supérieures à 25 pour cent des recettes brutes du dernier exercice;
 - f) de l'octroi de prêts, des cautionnements et des garanties analogues à charge de la commune et dont le montant dépasse 5 pour cent des recettes brutes du dernier exercice;
 - g) des ventes, des échanges, des partages d'immeubles, de l'octroi de droits réels restreints, de la location de biens, de l'aliénation de capitaux, dont la valeur dépasse 5 pour cent des recettes brutes du dernier exercice;
 - h) de la fusion ou de la scission des communes et de la rectification des limites municipales, sous réserve des compétences du Grand Conseil;
@@ -231,6 +239,8 @@ ordonne:
 <sup>2</sup> Il se réunit en outre chaque fois que le conseil municipal le juge nécessaire ou à la demande du cinquième au moins des conseillers généraux.
 
 <sup>3</sup> La convocation doit contenir l'ordre du jour et être accompagnée des documents concernant les objets à traiter.
+
+<sup>4</sup> La convocation et les documents qui l'accompagnent sont mis à la disposition du public, gratuitement, auprès du secrétariat municipal, et, dans la mesure du possible, sur le site internet de la commune. \*
 
 ###### Art. 23 Ordre du jour
 
@@ -302,7 +312,7 @@ ordonne:
 
 <sup>1</sup> Chaque membre du conseil général peut déposer une motion. Celle-ci doit être appuyée par deux cosignataires au moins. La proposition doit être conforme aux exigences qui règlent le droit d'initiative populaire sur le plan municipal. En cas d'acceptation par le conseil général, la motion oblige le conseil municipal à présenter les propositions réglementaires correspondantes.
 
-<sup>2</sup> En outre, chaque membre du conseil général peut interpeller le conseil municipal sur son administration et présenter des postulats. Ces derniers, s'ils sont admis par le conseil général, obligent le conseil municipal à étudier une question déterminée et à déposer un rapport avec des conclusions.
+<sup>2</sup> En outre, chaque membre du conseil général peut interpeller le conseil municipal sur son administration et présenter des postulats. Ces derniers, s'ils sont admis par le conseil général, obligent le conseil municipal à étudier une question déterminée et à déposer un rapport avec des conclusions. Le vote sur le rapport et les conclusions peut être demandé par leurs auteurs. \*
 
 #### 1.1.2.3 Conseil municipal
 
@@ -466,7 +476,7 @@ ordonne:
 
 ###### Art. 52 Conseil bourgeoisial séparé
 
-<sup>1</sup> Dans l'année de renouvellement des autorités communales, mais au plus tard le 1er mai de l'année électorale, le cinquième des citoyens habiles à voter en matière bourgeoisiale peut déposer, au greffe municipal, une requête demandant la création d'un conseil bourgeoisial séparé. Le conseil municipal fait établir la liste électorale des bourgeois et prépare la votation et les élections subséquentes, conformément à la législation régissant les élections et les votations. \*
+<sup>1</sup> Dans l'année de renouvellement des autorités communales, mais au plus tard le 1<sup>er</sup> mai de l'année électorale, le cinquième des citoyens habiles à voter en matière bourgeoisiale peut déposer, au greffe municipal, une requête demandant la création d'un conseil bourgeoisial séparé. La demande doit mentionner le nombre de conseillers bourgeoisiaux souhaité. Le conseil municipal organise la votation et les élections subséquentes, conformément à la législation régissant les élections et les votations. \*
 
 ###### Art. 53 Fusion
 
@@ -816,7 +826,7 @@ ordonne:
 
 ###### Art. 101 Publicité des procès-verbaux et décisions
 
-<sup>1</sup> Les procès-verbaux de l'organe législatif d'une collectivité de droit public peuvent être consultés auprès du bureau communal.
+<sup>1</sup> Les procès-verbaux de l'organe législatif d'une collectivité de droit public peuvent être consultés auprès du bureau communal, et dans la mesure du possible sur le site internet de la commune. \*
 
 <sup>2</sup> Les procès-verbaux des organes exécutifs ne sont pas publics.
 
@@ -985,7 +995,7 @@ ordonne:
 - i) la procédure de dissolution, ainsi que les conditions à observer pour le retrait d'un membre;
 - j) la répartition du patrimoine de l'association lors de sa dissolution, au cas où cette répartition se fait d'une manière différente de celle des bénéfices;
 - k) les conditions d'adhésion d'une nouvelle commune;
-- l) les modalités d'information des communes membres et des citoyens: budget, rapport annuel, publication des décisions, publicité des procès-verbaux de l'organe législatif de l'association;
+- l) \* les modalités d'information des communes membres et des citoyens: budget, comptes, rapport annuel, publication des décisions, publicité des procès-verbaux de l'organe législatif de l'association;
 - m) les règles essentielles ainsi que le montant à partir duquel les dépenses sont soumises au référendum facultatif.
 
 <sup>3</sup> La modification des statuts relève de la compétence de l'assemblée des délégués. Demeure réservé le référendum facultatif à l'encontre de la modification des règles essentielles définies par les statuts.
@@ -1215,7 +1225,29 @@ ordonne:
 
 <sup>3</sup> L'autorité de surveillance ne peut modifier une disposition que si la commune, dans un délai raisonnable, n'a pas élaboré elle-même une disposition recevable.
 
+<sup>4</sup> Les communes peuvent soumettre leur projet de règlement au département compétent, pour examen préalable, avant l’approbation de l’assemblée primaire. \*
+
 ###### Art. 148 \* …
+
+###### Art. 148a \* Enquête officielle
+
+<sup>1</sup> Le Conseil d’Etat peut ordonner au service cantonal compétent ou à un groupe de travail ad hoc qu’il désigne d’ouvrir une enquête officielle sur une collectivité de droit public lorsqu’il existe un soupçon fondé que la bonne administration de celle-ci est sérieusement menacée ou compromise par des actes illicites d’un de ses organes ou d'une autre manière.
+
+<sup>2</sup> L’organe chargé de l’enquête peut notamment:
+
+- a) demander la mise à disposition de tous documents officiels;
+- b) procéder à l’audition des membres des organes de la collectivité de droit public et du personnel de celle-ci;
+- c) requérir la collaboration de la police cantonale;
+- d) prendre toute autre mesure pour établir les faits.
+
+<sup>3</sup> Le Conseil d’Etat peut notamment:
+
+- a) en cas d’urgence, prendre toutes les mesures provisoires utiles;
+- b) donner à la collectivité de droit public des instructions visant à mettre fin à une situation illicite ou propres à rétablir le bon fonctionnement de ses organes et/ou de son administration;
+- c) prendre toute mesure nécessaire pour rétablir un état de fait conforme au droit;
+- d) ouvrir les procédures prévues par la loi, notamment adresser une sommation (art. 150 al. 1) ou un avertissement (art. 151 al. 1) aux organes de la collectivité de droit public.
+
+<sup>4</sup> Les frais d’intervention du Conseil d’Etat et de l’organe chargé de l’enquête peuvent être mis totalement ou partiellement à la charge de la collectivité de droit public.
 
 ###### Art. 149 Assistance d'un expert
 
@@ -1323,6 +1355,22 @@ RCV BO/Abl. 10/2004, 26/2004
 | 10.09.2010 | 01.01.2012 | Art. 6 al. 1, f) | modifié | BO/Abl. 39/2010, 12/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 129 al. 1 | modifié | BO/Abl. 38/2011, 52/2011 |
 | 15.09.2011 | 01.01.2012 | Art. 130 al. 1 | modifié | BO/Abl. 38/2011, 52/2011 |
+| 15.09.2011 | 01.05.2021 | Art. 8 al. 2 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 9 al. 2 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 10 al. 3 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 11a | introduit | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 14 | titre modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 14 al. 2 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 14 al. 2<sup>bis</sup> | introduit | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 15 al. 3 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 17 al. 1, e) | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 22 al. 4 | introduit | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 32 al. 2 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 52 al. 1 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 101 al. 1 | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 117 al. 2, l) | modifié | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 147 al. 4 | introduit | RO/AGS 2021-025, 2021-026 |
+| 15.09.2011 | 01.05.2021 | Art. 148a | introduit | RO/AGS 2021-025, 2021-026 |
 
 # Tableau des modifications par disposition
 
@@ -1333,18 +1381,34 @@ RCV BO/Abl. 10/2004, 26/2004
 | Art. 7 al. 1 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 al. 2 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
 | Art. 7 al. 3 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
+| Art. 8 al. 2 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
+| Art. 9 al. 2 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
+| Art. 10 al. 3 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
+| Art. 11a | 15.09.2011 | 01.05.2021 | introduit | RO/AGS 2021-025, 2021-026 |
+| Art. 14 | 15.09.2011 | 01.05.2021 | titre modifié | RO/AGS 2021-025, 2021-026 |
+| Art. 14 al. 2 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
+| Art. 14 al. 2<sup>bis</sup> | 15.09.2011 | 01.05.2021 | introduit | RO/AGS 2021-025, 2021-026 |
+| Art. 15 al. 3 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
 | Art. 17 al. 1, b) | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
+| Art. 17 al. 1, e) | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
+| Art. 22 al. 4 | 15.09.2011 | 01.05.2021 | introduit | RO/AGS 2021-025, 2021-026 |
 | Art. 31 al. 2 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
+| Art. 32 al. 2 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
 | Art. 35 al. 2, d) | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
 | Art. 50 al. 2 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
 | Art. 52 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 52 al. 1 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
 | Art. 68 al. 2 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
+| Art. 101 al. 1 | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
 | Art. 112 al. 3 | 11.02.2009 | 01.01.2011 | modifié | BO/Abl. 13/2009, 26/2010 |
 | Art. 112 al. 4 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | Art. 114 al. 2 | 14.09.2005 | 01.02.2006 | modifié | BO/Abl. 39/2005, 3/2006 |
+| Art. 117 al. 2, l) | 15.09.2011 | 01.05.2021 | modifié | RO/AGS 2021-025, 2021-026 |
 | Art. 129 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 130 al. 1 | 15.09.2011 | 01.01.2012 | modifié | BO/Abl. 38/2011, 52/2011 |
 | Art. 146 al. 1, b) | 14.09.2005 | 01.02.2006 | abrogé | BO/Abl. 39/2005, 3/2006 |
 | Art. 146 al. 1, c) | 14.09.2005 | 01.02.2006 | abrogé | BO/Abl. 39/2005, 3/2006 |
 | Art. 146 al. 1, d) | 14.09.2005 | 01.02.2006 | abrogé | BO/Abl. 39/2005, 3/2006 |
+| Art. 147 al. 4 | 15.09.2011 | 01.05.2021 | introduit | RO/AGS 2021-025, 2021-026 |
 | Art. 148 | 14.09.2005 | 01.02.2006 | abrogé | BO/Abl. 39/2005, 3/2006 |
+| Art. 148a | 15.09.2011 | 01.05.2021 | introduit | RO/AGS 2021-025, 2021-026 |
