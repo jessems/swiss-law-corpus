@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "30.2217"
 title: "REGLEMENT zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-04-19"
-source: "https://www.lexfind.ch/tolv/206178/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33082"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 30.2217
 REGLEMENT
 zur Bekämpfung der Verbreitung des Coronavirus (Kantonales Covid19-Reglement)
-(vom 26. März 20211; Stand am 19. April 2021)
+(vom 26. März 20211; Stand am 1. Mai 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz [EpG]) vom
@@ -41,7 +41,7 @@ weiteren Personal wöchentlich einen Speicheltest auf SARS-CoV-2 an. 6
 
 Primarstufe eine Infektion mit SARS-CoV-2 festgestellt, dann ordnet der
 
-AB vom 16. April 2021
+AB vom 30. April 2021
 SR 818.101
 3
 SR 818.101.1
@@ -91,10 +91,9 @@ Artikel 4
 Inkrafttreten und Geltungsdauer
 
 Dieses Reglement tritt am 1. April 2021 in Kraft. Es gilt bis zum
-30. April 2021.
+30. Mai 2021.11
 Im Auftrag des Regierungsrats
 Der Landammann: Urban Camenzind
-Der Kanzleidirektor: Roman Balli
 
 Eingefügt durch RRB vom 11. April 2020, in Kraft gesetzt auf den 19. April 2021 (AB vom
 16. April 2021).
@@ -106,6 +105,14 @@ Eingefügt durch RRB vom 11. April 2020, in Kraft gesetzt auf den 19. April 2021
 16. April 2021).
 10
 SR 818.101.26
+11
+Fassung gemäss RRB vom 27. April 2021, in Kraft gesetzt auf den 1. Mai 2021 (AB vom
+30. April 2021).
 7
 
 2
+
+30.2217
+Der Kanzleidirektor: Roman Balli
+
+3
