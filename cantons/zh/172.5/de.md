@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.5"
 title: "Verordnung über die strategische Führung und den Einsatz der kantonalen Führungsorganisation"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/119774/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21703"
 format: "pdf"
 ---
@@ -28,21 +28,22 @@ a. die Organisation und den Betrieb der Kantonalen Führungsorganisation (KFO),
 b. die Ausbildung und Vorbereitung für die Bewältigung von ausserordentlichen Lagen,
 c. das Aufgebot der KFO,
 d. die Information.
-§ 2. Neben dem Einsatz in ausserordentlichen Lagen dient die KFO
+§ 2. 1 Neben dem Einsatz in ausserordentlichen Lagen dient die KFO
 KFO
 a. Einsatz
 a. für Einsätze im Rahmen des Bevölkerungsschutzes bei bewaffneten Konflikten,
 b. zur Bewältigung von Ereignissen anderer Lagen.
-§ 3. 1 Ständige Mitglieder des Fachstabs der KFO sind die Chefin- b. Fachstab
-nen oder die Chefs bzw. die von ihnen bezeichneten Stellvertreterinnen oder Stellvertreter folgender Verwaltungseinheiten:
+2 Die Direktionen können beim Regierungsrat die Unterstützung der
+KFO beantragen. Deren Einsatz erfolgt in Absprache mit der Sicherheitsdirektion.4
+3 Der Regierungsrat entscheidet über den Einsatz der KFO ausserhalb von ausserordentlichen Lagen.4
+§ 3. 1 Ständige Mitglieder des Fachstabs der KFO sind die Che- b. Fachstab
+finnen oder die Chefs bzw. die von ihnen bezeichneten Vertreterinnen
+oder Vertreter folgender Verwaltungseinheiten:5
 a. der Kantonspolizei,
 b. des Amtes für Militär und Zivilschutz,
 c. der Kantonalen Feuerwehr,
 d. des Amtes für Abfall, Wasser, Energie und Luft,
-e. des Kantonsärztlichen Dienstes,
-f. der Kommunikationsabteilung des Regierungsrates.
-
-1. 4. 11 - 72
+1. 7. 21 - 113
 
 1
 
@@ -50,9 +51,23 @@ f. der Kommunikationsabteilung des Regierungsrates.
 
 KFOV
 
+e.
+f.
+g.
+h.
+i.
+j.
+k.
+
+des Kantonsärztlichen Dienstes,
+des Amtes für Wirtschaft und Arbeit,
+der Kommunikationsabteilung des Regierungsrates,
+der Staatskanzlei,
+der für das integrale Risikomanagement zuständigen Stelle,
+der Stadträte der Städte Zürich und Winterthur,
+des Verbandes der Gemeindepräsidien.
 2 Der Regierungsrat kann bei der Bewältigung von ausserordentlichen Lagen weitere Mitglieder beiziehen.
 3 Der Fachstab kann zusätzliche Fachleute beiziehen.
-
 c. Führungsunterstützung
 
 § 4. 1 Die Kantonspolizei stellt die personellen Mittel sowie die
@@ -63,9 +78,8 @@ B. Vorsorge für ausserordentliche Lagen
 Sicherheitsdirektion
 
 § 5. Die Vorsteherin oder der Vorsteher der Sicherheitsdirektion
-a. lässt sich in regelmässigen Abständen durch die Kommandantin
-oder den Kommandanten der Kantonspolizei über den Vorbereitungsstand der KFO orientieren und informiert bei Bedarf den
-Regierungsrat,
+a. lässt sich in regelmässigen Abständen durch die Kommandantin oder
+den Kommandanten der Kantonspolizei über den Vorbereitungsstand der KFO orientieren und informiert bei Bedarf den Regierungsrat,
 b. schafft die organisatorischen Voraussetzungen dafür, dass der Regierungsrat oder ein Ausschuss jederzeit die strategische Führung in
 ausserordentlichen Lagen wahrnehmen kann,
 c. informiert den Regierungsrat über bevorstehende ausserordentliche Lagen,
@@ -77,7 +91,16 @@ Fachstab
 § 6. 1 Der Fachstab und seine Mitglieder beurteilen regelmässig
 die Lage. Sie sorgen für die notwendigen Vorbereitungsmassnahmen
 zur Bewältigung von möglichen ausserordentlichen Lagen.
-2 Die Vorbereitungsmassnahmen umfassen insbesondere
+
+2
+
+KFOV
+
+172.5
+
+2
+
+Die Vorbereitungsmassnahmen umfassen insbesondere
 a. die Ausbildung,
 b. die Festlegung von Führungs- und Arbeitsprozessen,
 c. die Bereitstellung der notwendigen Infrastruktur.
@@ -85,12 +108,6 @@ c. die Bereitstellung der notwendigen Infrastruktur.
 Aufgabenerfüllung notwendigen Mittel zur Verfügung.
 4 Droht eine ausserordentliche Lage, kann jedes Mitglied des Fachstabes bei der Kommandantin oder dem Kommandanten der Kantonspolizei die Einberufung der KFO beantragen.
 5 Die Mitglieder des Fachstabes orientieren ihre politischen Vorgesetzten.
-2
-
-KFOV
-
-172.5
-
 § 7. 1 Die Kantonspolizei
 Ausbildung
 a. leitet die Ausbildung der Mitglieder der KFO,
@@ -105,27 +122,13 @@ den Vorsteher der Sicherheitsdirektion über Aufgebot und Tätigkeit
 der KFO.
 2 Die Vorsteherin oder der Vorsteher der Sicherheitsdirektion informiert den Regierungsrat.
 § 9. 1 Im Rahmen seiner Aufgaben gemäss § 10 BSG3 entscheidet Aufgaben des
-Regierungsrates
-der Regierungsrat insbesondere über
+der Regierungsrat insbesondere über zusätzliche Aufträge an die Lei- Regierungsrates
 a. Allgemeines
-a. Anträge des Fachstabes,
-b. zusätzliche Aufträge an die Leitung der KFO.
+tung der KFO.5
 2 Er kann ereignisbezogen einen Ausschuss einsetzen. Diesem gehören die Regierungspräsidentin oder der Regierungspräsident, die Vorsteherin oder der Vorsteher der Sicherheitsdirektion und ein weiteres
 Regierungsmitglied an.
-§ 10. 1 Der Regierungsrat entscheidet über Unterstützungsbegeh- b. Verkehr mit
-ren des Bundes, anderer Kantone und des benachbarten Auslands. Er ausserkantonalen Behörden
-koordiniert gemeinsame Einsätze mit ausserkantonalen Behörden.
-2 Ausserkantonale Unterstützungskräfte sind der KFO zur Zusammenarbeit zugewiesen.
-§ 11. Der Regierungsrat setzt bei der Informationsführung die c. Informationsführung
-eigene Kommunikationsabteilung und die Kantonspolizei ein.
-§ 12. 1 Die Staatskanzlei berät und unterstützt den Regierungsrat Aufgaben der
-Staatskanzlei
-bei der Wahrnehmung der strategischen Führung.
-und der
-2 Der Regierungsrat kann als zusätzliche Unterstützung die GeneralGeneralsekretärensekretärenkonferenz beiziehen.
-konferenz
 
-1. 4. 11 - 72
+1. 7. 21 - 113
 
 3
 
@@ -133,42 +136,70 @@ konferenz
 
 KFOV
 
+b. Verkehr mit
+ausserkantonalen Behörden
+
+§ 10. 1 Der Regierungsrat entscheidet über Unterstützungsbegehren des Bundes, anderer Kantone und des benachbarten Auslands. Er
+koordiniert gemeinsame Einsätze mit ausserkantonalen Behörden.
+2 Ausserkantonale Unterstützungskräfte sind der KFO zur Zusammenarbeit zugewiesen.
+
+c. Informationsführung
+
+§ 11. Der Regierungsrat setzt bei der Informationsführung die
+eigene Kommunikationsabteilung und die Kantonspolizei ein.
+
+Aufgaben der
+Staatskanzlei
+und der
+Generalsekretärenkonferenz
+
+§ 12. 1 Die Staatskanzlei berät und unterstützt den Regierungsrat
+bei der Wahrnehmung der strategischen Führung.
+2 Der Regierungsrat kann als zusätzliche Unterstützung die Generalsekretärenkonferenz beiziehen.
+
 Handeln bei
 Gefahr
 
-§ 13. Ist rechtzeitiges Handeln des Regierungsrates nicht möglich, trifft an dessen Stelle die Kommandantin oder der Kommandant
-der Kantonspolizei die erforderlichen Massnahmen. Sie oder er informiert den Regierungsrat unverzüglich.
+§ 13. Ist rechtzeitiges Handeln des Regierungsrates nicht möglich,
+trifft an dessen Stelle die Kommandantin oder der Kommandant der
+Kantonspolizei die erforderlichen Massnahmen. Sie oder er informiert
+den Regierungsrat unverzüglich.
 
 Aufgaben des
 Fachstabs
-
-§ 14. 1 Der Fachstab
-beobachtet und beurteilt die Lage und analysiert die Bedrohung,
-trifft Sofortmassnahmen,
-erarbeitet Massnahmenpläne für mögliche Situationen,
-beantragt dem Regierungsrat die strategischen Massnahmen,
-gibt fachlich erforderliche Empfehlungen zuhanden Dritter ab.
-2 Der Regierungsrat kann ihm im Einzelfall weitere Aufgaben zur
-selbstständigen Erledigung übertragen.
 
 Einsatzleitung
 in Zürich und
 Winterthur
 
-§ 15. Besteht bei einer ausserordentlichen Lage in den Städten
-Zürich oder Winterthur ein über deren Gebiet hinausreichendes Schadensrisiko, entscheidet der Regierungsrat, ob die Gesamtleitung der
-Einsätze auch in den Städten beim Kanton liegt.
+§ 14. 1 Der Fachstab5
+beobachtet und beurteilt die Lage und analysiert die Bedrohung,
+trifft Sofortmassnahmen,
+erarbeitet Massnahmenpläne für mögliche Situationen,
+gibt fachlich erforderliche Empfehlungen zuhanden Dritter ab.
+2 Der Regierungsrat kann ihm im Einzelfall weitere Aufgaben zur
+selbstständigen Erledigung übertragen.
 
 a.
 b.
 c.
 d.
-e.
+
+§ 15. Besteht bei einer ausserordentlichen Lage in den Städten
+Zürich oder Winterthur ein über deren Gebiet hinausreichendes Schadensrisiko, entscheidet der Regierungsrat, ob die Gesamtleitung der
+Einsätze auch in den Städten beim Kanton liegt.
 
 D. Andere Lagen
 § 16. 1 Die Gemeinden melden der Kantonspolizei ihre Führungsorgane.
 2 Schliessen sich mehrere Gemeinden zu einem Sicherheitsverbund
 zusammen, bilden sie eine gemeinsame Führungsorganisation.
+
+4
+
+KFOV
+
+172.5
+
 3 Unterstützt die Kantonspolizei eine Gemeinde bei der Bewältigung eines Ereignisses, übernimmt sie die Gesamtleitung.
 
 1
@@ -176,6 +207,12 @@ zusammen, bilden sie eine gemeinsame Führungsorganisation.
 OS 66, 249; Begründung siehe ABl 2011, 93.
 Inkrafttreten: 1. April 2011.
 3 LS 520.
+4 Eingefügt durch RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In
+Kraft seit 1. Mai 2021.
+5 Fassung gemäss RRB vom 17. März 2021 (OS 76, 116; ABl 2021-03-26). In
+Kraft seit 1. Mai 2021.
 2
 
-4
+1. 7. 21 - 113
+
+5
