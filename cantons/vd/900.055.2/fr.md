@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "900.055.2"
 title: "RÈGLEMENT sur l'emploi du fonds de soutien à l'industrie dans le contexte de la pandémie de coronavirus (COVID-19)"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200764/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/210488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33182"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2021 (Actuelle)
-Document généré le : 30.03.2021
+Entrée en vigueur dès le 01.05.2021 (Actuelle)
+Document généré le : 11.11.2021
 
 RÈGLEMENT
 900.055.2
@@ -37,21 +37,17 @@ Chapitre I
 Art. 1
 
 Principe
-Principes
+Objet 2
 
-1 En application de l'arrêté du 25 novembre 2020 visant la réactivation du fonds de soutien en faveur
+1 Le présent règlement précise les conditions et la procédure d'octroi d'aides financières au moyen du
 
-des PME industrielles vaudoises, en lien avec la pandémie de coronavirus (COVID-19)[B], le présent
-arrêté fixe des règles temporaires d'emploi de ce fonds, afin de renforcer immédiatement le soutien aux
-entreprises souffrant des conséquences économiques de la pandémie de coronavirus (COVID-19).
-2 Pendant sa période de validité, le présent arrêté déroge en conséquence au règlement du 25
+fonds de soutien à l'industrie, en faveur des entreprises souffrant des conséquences économiques de
+la pandémie de coronavirus (COVID-19).
+2 ...
 
-novembre 2015 sur le fonds de soutien à l'industrie[C].
+2
 
-[B] Arrêté du 25.11.2020 visant la réactivation du fonds de soutien à l'industrie, en lien avec la
-
-pandémie de coronavirus (COVID-19) et ses conséquences économiques (BLV 900.05.251120.3)
-[C] Règlement du 25.11.2015 sur le fonds de soutien à l'industrie (BLV 900.055.1)
+Modifié par le règlement du 26.05.2021 entré en vigueur le 01.05.2021
 
 1
 
@@ -65,7 +61,7 @@ Généralités
 
 Art. 2
 
-Bénéficiaires 1
+Bénéficiaires 1, 2
 
 1 Peuvent bénéficier des aides du fonds de soutien à l'industrie les entreprises classifiées dans la
 
@@ -87,7 +83,7 @@ production en série et et volume important de pièces produites.
 
 2 Le recours à une aide financière doit être justifié et documenté par un recul avéré de la marche des
 
-affaires de l'entreprise.
+affaires de l'entreprise, lié à la pandémie de coronavirus (COVID-19).
 
 3 Sauf exception décidée par le Conseil d'Etat, les entreprises en procédure d'assainissement ou
 
@@ -134,14 +130,17 @@ Types d'aides
 
 1 Les aides suivantes peuvent être allouées au moyen du fonds :
 
-a.
 1
-
-aide à fonds perdu ;
+2
 
 Modifié par le règlement du 10.03.2021 entré en vigueur le 01.03.2021
+Modifié par le règlement du 26.05.2021 entré en vigueur le 01.05.2021
 
 2
+
+a.
+
+aide à fonds perdu ;
 
 b.
 
@@ -164,9 +163,9 @@ et arrière-cautionnements en cours ainsi que des éventuelles pertes encourues.
 
 coopérative, n'entre pas en matière sur une demande dans le cadre de la loi fédérale du 6 octobre 2006
 sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes
-entreprises[D], ou dans le cas où le montant du crédit bancaire dépasse le montant maximum
+entreprises[C], ou dans le cas où le montant du crédit bancaire dépasse le montant maximum
 d'intervention de Cautionnement romand.
-[D] Loi fédérale d 06.10.2006 sur les aides financières aux organisations de cautionnement en
+[C] Loi fédérale d 06.10.2006 sur les aides financières aux organisations de cautionnement en
 
 faveur des petites et moyennes entreprises (RS 951.25)
 
@@ -190,9 +189,9 @@ Art. 6
 Tâches et procédure
 Tâches et délégation
 
-1 Le service en charge de la promotion économique (ci-après le Service)[E] a la responsabilité des tâches
+1 Le service en charge de la promotion économique (ci-après le Service)[D] a la responsabilité des
 
-suivantes :
+tâches suivantes :
 a.
 
 gérer le fonds ;
@@ -217,15 +216,15 @@ f.
 
 statuer sur les demandes manifestement irrecevables ou infondées ;
 
+3
+
 g.
 
 établir un rapport sur les aides octroyées ;
 
-3
-
 h.
 
-informer semestriellement le département en charge des finances[E] de l'état de situation des aides
+informer semestriellement le département en charge des finances[D] de l'état de situation des aides
 octroyées et des montants engagés, y compris le suivi des risques et du contentieux ;
 
 i.
@@ -239,7 +238,7 @@ tiers.
 
 3 Le fonds est utilisé pour les dépenses de fonctionnement liées à sa propre gestion.
 
-[E] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[D] Voir l'organigramme de l'Etat de Vaud
 
 Art. 7
 
@@ -302,19 +301,19 @@ e.
 l'attestation d'octroi d'un crédit transitoire COVID-19 garanti par la Confédération ou d'un
 cautionnement de Cautionnement Romand dans le cadre de la loi fédérale du 6 octobre 2006 sur les
 aides financières aux organisations de cautionnement en faveur des petites et moyennes
-entreprises[D].
+entreprises[C].
 
 3 Des listes indiquant les pièces requises pour l'examen de la demande sont mises à disposition du
 
 demandeur, en fonction du type d'aide.
 
+4
+
 4 Tout document ou information complémentaire utile à l'examen de la demande peut être demandé à
 
 l'entreprise requérante.
 
-4
-
-[D] Loi fédérale d 06.10.2006 sur les aides financières aux organisations de cautionnement en
+[C] Loi fédérale d 06.10.2006 sur les aides financières aux organisations de cautionnement en
 
 faveur des petites et moyennes entreprises (RS 951.25)
 
@@ -410,11 +409,10 @@ Art. 13
 
 Acte de cautionnement
 
-1 Un acte de cautionnement solidaire au sens de l'article 496 CO[F] est établi en lien avec l'octroi du
+1 Un acte de cautionnement solidaire au sens de l'article 496 CO[E] est établi en lien avec l'octroi du
 
 crédit mais seulement après qu'une décision d'octroi ait été rendue.
-
-[F] Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[E] Code des obligations du 30 mars 1911, RS 220
 
 Art. 14
 
@@ -422,9 +420,9 @@ Condition
 
 1 Un cautionnement ou un arrière-cautionnement est octroyé lorsque le crédit est mis à disposition par
 
-un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[G], une caisse de
+un établissement soumis à la loi fédérale sur les banques et les caisses d'épargne[F], une caisse de
 pension, une coopérative de droit public ou une compagnie d'assurance ayant son siège en Suisse.
-[G] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
+[F] Loi fédérale du 08.11.1934 sur les banques et les caisses d'épargne (RS 952.0)
 
 Chapitre III
 Art. 15
@@ -463,10 +461,14 @@ Art. 18
 
 Dispositions finales
 
-Entrée en vigueur et échéance
+Entrée en vigueur et échéance 2
 
 1 Le Département de l'économie, de l'innovation et du sport est chargé de l'exécution du présent
 
-règlement qui entre en vigueur le 1er janvier 2021 et échoit le 31 mai 2021.
+règlement, qui entre en vigueur le 1er janvier 2021.
+
+2
+
+Modifié par le règlement du 26.05.2021 entré en vigueur le 01.05.2021
 
 7
