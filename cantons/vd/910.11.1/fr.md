@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "910.11.1"
 title: "RÈGLEMENT sur la promotion de l'économie agricole"
 lang: "fr"
-version: "2016-10-01"
-source: "https://www.lexfind.ch/tolv/206288/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/246983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18729"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.10.2016 jusqu'au 30.04.2021 (Actuelle)
-Document généré le : 27.04.2021
+Entrée en vigueur dès le 01.05.2021 (Actuelle)
+Document généré le : 11.10.2024
 
 RÈGLEMENT
 sur la promotion de l'économie agricole
@@ -22,19 +22,20 @@ du 15 décembre 2010
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu la loi du 7 septembre 2010 sur l'agriculture vaudoise (LVLAgr) [A]
 vu la loi du 29 novembre 1961 sur les améliorations foncières (LAF) [B]
-vu la loi du 12 juin 2007 sur l'appui au développement économique (LADE) [C]
+vu la loi du 12 juin 2007 sur l'appui au développement économique (LADE)
 vu l'ordonnance fédérale du 9 juin 2006 sur la promotion des ventes de produits agricoles
-(OPVA) [D]
-vu l'ordonnance fédérale du 26 novembre 2003 sur le bétail de boucherie (OBB) [E]
+(OPVA) [C]
+vu l'ordonnance fédérale du 26 novembre 2003 sur le bétail de boucherie (OBB) [D]
+vu l'ordonnance fédérale du 27 juin 1995 sur les épizooties (OFE) [E]
 vu le préavis du Département de l'économie
 arrête
 [A] Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
 [B] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
-[C] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
-[D] Ordonnance du 09.06.2006 sur l’aide à la promotion des ventes de produits agricoles
+[C] Ordonnance du 09.06.2006 sur l’aide à la promotion des ventes de produits agricoles
 
 (RS 916.010)
-[E] Ordonnance du 26.11.2003 sur les marchés du bétail de boucherie et de la viande (RS 916.341)
+[D] Ordonnance du 26.11.2003 sur les marchés du bétail de boucherie et de la viande (RS 916.341)
+[E] Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
 
 Chapitre I
 
@@ -63,8 +64,7 @@ Compétences du chef de département
 1 Le chef du département en charge de l'agriculture[F] est compétent pour les décisions de
 
 subventionnement supérieures ou égales à 50'000 francs.
-
-[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[F] Voir l'organigramme de l'Etat de Vaud
 
 Art. 3
 
@@ -107,7 +107,7 @@ contrôler que les objectifs des projets sont atteints.
 
 présent règlement.
 
-[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[F] Voir l'organigramme de l'Etat de Vaud
 [G] Disponible auprès du Service de l'agriculture et consultable sur le site www.vd.ch/agriculture.
 
 Section II
@@ -306,16 +306,38 @@ sens de l'ordonnance fédérale sur la terminologie agricole [I] , dont le domic
 sont situés dans le Canton de Vaud.
 [I] Ordonnance du 07.12.1998 sur la terminologie agricole et la reconnaissance des formes
 
-d’exploitation (RS 910.91)
+d'exploitation, RS 910.91
 
 Art. 13
 
-Demande d'octroi
+Demande d'octroi 5
 
 1 Les demandes d'octroi d'aide individuelle sont adressées par écrit au service.
 2 Les demandes d'aides individuelles octroyées dans le cadre des marchés publics surveillés de bétail
 
 sont effectuées lors de la présentation et de la commercialisation de l'animal sur le marché.
+
+3 Les aides individuelles peuvent également être octroyées sans présentation de l'animal sur un
+
+marché public surveillé pour les bovins provenant d'exploitations non reconnues indemnes de diarrhée
+virale bovine (BVD) au sens de l'art. 174f de l'ordonnance fédérale sur les épizooties (OFE)[E].
+4 Les aides individuelles pouvant être obtenues sans présentation sont limitées au nombre
+
+annuel le
+plus élevé de bovins ayant bénéficié d'une telle aide au cours de l'une des deux années précédant la
+demande.
+5 Les détenteurs de bétail au sens de l'article 40, alinéa 3, qui n'ont pas obtenu le paiement d'aides
+
+individuelles durant les deux années précédant la demande peuvent joindre à leur demande toute pièce
+démontrant leur statut de nouvel exploitant. Le nombre de bovins pouvant prétendre à l'aide
+individuelle sans présentation est dans ce cas limité à 10 % du cheptel mais au maximum à 5 bovins.
+6 Pour bénéficier des aides conformément à l'alinéa 3, l'exploitant joint à sa demande une attestation
+
+de l'abattoir confirmant l'abattage et sa date ainsi que toute pièce démontrant qu'il a obtenu le
+paiement d'aides individuelles durant les deux années précédant la demande. La demande est
+adressée à l'organisation mentionnée à l'article 40, alinéa 1, qui se chargera d'obtenir du service
+vétérinaire l'attestation du séquestre.
+[E] Ordonnance du 27.06.1995 sur les épizooties (RS 916.401)
 
 Art. 14
 
@@ -326,6 +348,12 @@ Octroi
 modalités d'inscription et de versement sont celles prévues par le règlement d'application de la loi sur
 l'agriculture vaudoise[J] en matière de contributions fédérales dans l'agriculture.
 [J] Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
+
+5
+
+Modifié par le règlement du 21.04.2021 entré en vigueur le 01.05.2021
+
+5
 
 Art. 15
 
@@ -365,8 +393,6 @@ a.
 des campagnes d'information établies en collaboration avec les associations de consommateurs ou
 de producteurs, ou avec les milieux de la santé et de l'instruction publiques ;
 
-5
-
 b.
 
 une communication ciblée sur les politiques publiques en matière de produits agricoles.
@@ -402,6 +428,13 @@ Vente directe et circuits courts (art. 21 al. 2 LVLAgr) 1
 1 Les projets collectifs de vente directe ou en circuits courts visés consistent à mettre en place des
 
 modes de commercialisation des produits agricoles sous forme de :
+
+1
+
+Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
+
+6
+
 a.
 
 vente directe du producteur au consommateur ;
@@ -440,11 +473,6 @@ financiers.
 3 Les exploitants agricoles peuvent obtenir une aide financière pour l'ensemble des frais reconnus pour
 
 leurs prestations directes réalisées dans le cadre de projets pédagogiques.
-1
-
-Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
-
-6
 
 Section III
 Art. 21
@@ -476,6 +504,9 @@ jusqu'à concurrence de 35'000 francs par manifestation.
 2 Les organisations agricoles vaudoises peuvent bénéficier d'une aide financière pour leur participation
 
 à des manifestations de promotion à hauteur de :
+
+7
+
 a.
 
 30% des frais reconnus, jusqu'à concurrence de 35'000 francs par manifestation, lorsque la
@@ -512,8 +543,6 @@ b.
 50% des frais reconnus, lorsqu'au moins trois branches de production agricole et au moins trois
 autres partenaires, secteurs économiques ou régions de production, participent conjointement à
 l'action de promotion.
-
-7
 
 Section IV
 Art. 24
@@ -552,6 +581,8 @@ a.
 
 les groupements de producteurs constitués d'exploitants agricoles ;
 
+8
+
 b.
 
 les interprofessions, soit les organisations fondées par des producteurs d'un produit ou groupe de
@@ -570,7 +601,7 @@ ce taux est réduit à 30%.
 2 Les campagnes de promotion spécifiques pour les produits agricoles peuvent faire l'objet d'une aide
 
 financière, déterminée en fonction du nombre de catégories de produits, définies par l'ordonnance
-fédérale sur la promotion des ventes de produits agricoles[D], et de l'aire géographique visée,
+fédérale sur la promotion des ventes de produits agricoles[C], et de l'aire géographique visée,
 comme suit :
 a.
 
@@ -587,13 +618,11 @@ c.
 50% des frais reconnus pour les campagnes de promotion à l'étranger ou concernant plus de cinq
 catégories de produits.
 
-8
-
 3 La participation active sur des points de vente peut faire l'objet d'une aide financière à hauteur de 25%
 
 des frais reconnus, y compris les prestations propres non facturées des producteurs.
 
-[D] Ordonnance du 09.06.2006 sur l’aide à la promotion des ventes de produits agricoles
+[C] Ordonnance du 09.06.2006 sur l’aide à la promotion des ventes de produits agricoles
 
 (RS 916.010)
 
@@ -619,6 +648,8 @@ détiennent la majorité des parts sociales, respectivement des voix.
 contractuel des producteurs agricoles peut permettre l'octroi d'une aide financière à la condition
 d'apporter la preuve matérielle d'un partage durable de la plus-value obtenue entre transformateurs et
 producteurs.
+
+9
 
 Section II
 Art. 29
@@ -660,8 +691,6 @@ Démarches de reconnaissance AOC et IGP
 Contrôlée (AOC) ou par une Indication Géographique Protégée (IGP) peuvent faire l'objet d'une aide
 financière à hauteur de 50% des frais reconnus.
 
-9
-
 2 L'aide financière est octroyée uniquement aux démarches IGP dont le cahier des charges garantit que
 
 tout ou majeure partie de la matière première provient du canton.
@@ -690,6 +719,9 @@ Promotion de l'élevage
 
 peuvent obtenir, sur la base d'une convention faîtière, une aide financière à hauteur de 30% des frais
 reconnus pour :
+
+10
+
 a.
 
 l'organisation de concours et de marchés-concours dans le canton, par elles-mêmes ou leurs
@@ -733,8 +765,6 @@ a.
 
 30% des frais reconnus pour les points de vente collectifs détenus par des producteurs ;
 
-10
-
 b.
 
 40% des frais reconnus pour l'agriculture contractuelle de proximité et l'organisation collective de
@@ -762,6 +792,8 @@ Label du Pays de Vaud (art. 26 LVLAgr)
 
 qualité des produits, ainsi que les conditions d'utilisation et de certification de toute marque dont l'Etat
 est titulaire.
+
+11
 
 Chapitre IV
 
@@ -798,7 +830,7 @@ Etudes économiques
 l'économie agricole, la prospection de nouveaux marchés, la recherche de l'efficacité des systèmes de
 commercialisation, l'élaboration de plans stratégiques régionaux ou la planification de projets au
 niveau interprofessionnel.
-2 Sous déduction des aides octroyées en vertu de la loi sur l'appui au développement économique [C] ,
+2 Sous déduction des aides octroyées en vertu de la loi sur l'appui au développement économique [M] ,
 
 les études économiques peuvent faire l'objet d'une aide financière comme suit :
 a.
@@ -811,8 +843,6 @@ b.
 70% des frais reconnus pour la recherche de nouveaux débouchés pour les produits et services de
 l'agriculture vaudoise ;
 
-11
-
 c.
 
 85% des frais reconnus pour l'amélioration de la valeur ajoutée au profit de l'économie agricole à un
@@ -822,7 +852,7 @@ d.
 
 100% des frais reconnus pour l'analyse prospective des filières agroalimentaires à l'échelon
 cantonal.
-[C] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
+[M] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
 
 Art. 38
 
@@ -840,6 +870,9 @@ d'une aide financière jusqu'à 30% des frais reconnus.
 3 L'aide financière peut atteindre 40% des frais reconnus lorsque le produit, le procédé ou la technologie
 
 permet :
+
+12
+
 a.
 
 l'augmentation de la valeur ajoutée au produit de base de plus de 30%,
@@ -869,10 +902,10 @@ Projets de développement régional agricole
 1 Les projets de développement régional agricole, dont le soutien est prévu par la législation fédérale,
 
 peuvent bénéficier de toutes les mesures prévues par le présent règlement en complément des
-dispositions prévues par la loi sur les améliorations foncières [M] ou par celles de la loi sur l'appui au
-développement économique [C] .
-[C] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
-[M] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+dispositions prévues par la loi sur les améliorations foncières [B] ou par celles de la loi sur l'appui au
+développement économique [M] .
+[B] Loi du 29.11.1961 sur les améliorations foncières (BLV 913.11)
+[M] Loi du 12.06.2007 sur l'appui au développement économique ( BLV 900.05)
 
 Section III
 Art. 39a
@@ -884,13 +917,6 @@ Principe 3
 
 conversion de leur verger commercial aux conditions du marché et à l'évolution des conditions de
 production et environnementales.
-
-3
-
-Modifié par le règlement du 11.03.2015 entré en vigueur le 12.03.2015
-
-12
-
 2 La production de fraises est assimilée à de l'arboriculture.
 
 Art. 39b
@@ -912,6 +938,12 @@ Espèces soutenues 3
 1 Une liste annexée au présent règlement détermine les espèces dont la culture est soutenue ainsi que
 
 le montant de l'aide pouvant être accordé, en francs par mètre carré, relativement à chacune d'elles.
+
+3
+
+Modifié par le règlement du 11.03.2015 entré en vigueur le 12.03.2015
+
+13
 
 Art. 39d
 
@@ -974,12 +1006,6 @@ substrat.
 
 plantation nouvelle.
 
-3
-
-Modifié par le règlement du 11.03.2015 entré en vigueur le 12.03.2015
-
-13
-
 Art. 39f
 
 Montant maximal de l'aide 3
@@ -999,6 +1025,12 @@ l'organisation représentative avant le 31 mars de l'année précédant l'exerci
 2 L'organisation représentative préavise les demandes et les transmet au service au plus tard 10 jours
 
 après leur réception, avec copie au requérant.
+
+3
+
+Modifié par le règlement du 11.03.2015 entré en vigueur le 12.03.2015
+
+14
 
 3 En cas de préavis négatif de l'organisation représentative, l'exploitant a la possibilité de se déterminer
 
@@ -1035,7 +1067,7 @@ Organisation des marchés publics surveillés (art. 30 al. 1 et 2 LVLAgr) 1, 2
 
 1 Le chef du département en charge de l'agriculture[F], en accord avec l'organisation mandatée en vertu
 
-de l'ordonnance fédérale sur le bétail de boucherie [E] , désigne l'organisation de producteurs chargée de
+de l'ordonnance fédérale sur le bétail de boucherie [D] , désigne l'organisation de producteurs chargée de
 mettre sur pied des marchés publics surveillés.
 2 Les modalités de soutien et de collaboration à l'organisation des marchés publics surveillés font
 
@@ -1044,16 +1076,6 @@ l'objet d'une convention entre le service et l'organisation désignée.
 3 Les marchés publics surveillés sont ouverts à tous les détenteurs de bétail des régions de montagne
 
 et de plaine du canton et des cantons limitrophes.
-
-3
-1
-2
-
-Modifié par le règlement du 11.03.2015 entré en vigueur le 12.03.2015
-Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
-Modifié par le règlement du 04.03.2015 entré en vigueur le 01.01.2015
-
-14
 
 4 L'organisation désignée bénéficie d'une aide financière destinée à couvrir une part des frais
 
@@ -1066,17 +1088,31 @@ trimestre de l'année.
 amenée sur le marché public surveillé. Elle est de 19.50 francs par tête pour la catégorie veaux
 d'engrais. Le nombre maximum de têtes de bétail est fixé chaque année par le service, dans la limite
 des disponibilités budgétaires.
-[E] Ordonnance du 26.11.2003 sur les marchés du bétail de boucherie et de la viande (RS 916.341)
-[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[D] Ordonnance du 26.11.2003 sur les marchés du bétail de boucherie et de la viande (RS 916.341)
+[F] Voir l'organigramme de l'Etat de Vaud
+
+3
+1
+2
+
+Modifié par le règlement du 11.03.2015 entré en vigueur le 12.03.2015
+Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
+Modifié par le règlement du 04.03.2015 entré en vigueur le 01.01.2015
+
+15
 
 Art. 41
 
-Aides individuelles aux détenteurs de bétail (art. 30 al. 3 LVLAgr) 1, 2
+Aides individuelles aux détenteurs de bétail (art. 30 al. 3 LVLAgr) 1, 2, 5
 
 1 Les détenteurs de bétail dont l'exploitation est située dans la région de montagne du territoire
 
 cantonal reçoivent une aide individuelle unique maximale de 350 francs par bête conduite et
 commercialisée sur un marché public surveillé.
+
+1bis L'aide individuelle prévue à l'alinéa 1 peut également être octroyée sans présentation de l'animal sur
+
+un marché public surveillé, aux conditions énoncées à l'article 13, alinéas 3 à 6.
 
 2 Dans cette limite et sur proposition de l'organisation désignée, le service peut adapter le montant de
 
@@ -1109,14 +1145,6 @@ la production primaire.
 
 les frais d'exploitation de la mise en marché pendant une durée maximale de 3 ans.
 
-1
-2
-
-Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
-Modifié par le règlement du 04.03.2015 entré en vigueur le 01.01.2015
-
-15
-
 Art. 43
 
 Observation des marchés (art. 32 al. 2 LVLAgr)
@@ -1131,6 +1159,16 @@ ou viticoles vaudois.
 de l'intérêt des observations menées pour l'agriculture vaudoise, du contexte de concurrence dans le
 marché concerné et de l'importance relative de la branche de production observée par rapport à la
 valeur ajoutée globale de l'agriculture vaudoise.
+
+1
+2
+5
+
+Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
+Modifié par le règlement du 04.03.2015 entré en vigueur le 01.01.2015
+Modifié par le règlement du 21.04.2021 entré en vigueur le 01.05.2021
+
+16
 
 Chapitre VI
 
@@ -1188,11 +1226,6 @@ d'éleveurs.
 2 L'exploitant qui reprend une bête n'ayant pas été effectivement vendue ne touche aucune aide
 
 individuelle.
-1
-
-Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
-
-16
 
 Art. 48
 
@@ -1201,9 +1234,13 @@ Aides individuelles aux exploitants d'alpages 2
 1 Une aide individuelle forfaitaire par pâquier normal (ci-après : PN), d'un montant maximum
 
 de 1'000 francs par année et par alpage, peut être octroyée aux exploitants d'alpages pour :
+
+1
+2
+
 a.
 
-l'élaboration d'un plan d'exploitation au sens de l'ordonnance fédérale sur les paiements directs,
+l'élaboration d'un plan d'exploitation au sens de l'ordonnance fédérale sur les paiements directs[O],
 20 francs par PN ;
 
 b.
@@ -1211,10 +1248,17 @@ b.
 les frais de contrôle et d'entretien des installations spécifiques aux alpages, destinées à la protection
 ou à l'amélioration de la qualité des eaux, 20 francs par PN.
 
+Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
+Modifié par le règlement du 04.03.2015 entré en vigueur le 01.01.2015
+
+17
+
 2 Un PN correspond à l'estivage pendant 100 jours d'une UGB consommant des fourrages grossiers.
 3 En dérogation à l'article 12 du présent règlement, les exploitants d'alpages sis sur territoire vaudois
 
 mais dont le domicile se situe en dehors du canton peuvent également bénéficier de cette aide.
+
+[O] Ordonnance du 23.10.2013 sur les paiements directs versés dans l’agriculture (RS 910.13)
 
 Section II
 Art. 49
@@ -1260,18 +1304,13 @@ Requête d'extension 1
 1 Les requêtes d'extension pour des contributions professionnelles perçues par les organisations
 
 comprennent :
-a.
 
-2
 1
+
+a.
 
 les statuts de l'organisation requérante et les données statistiques relatives à son activité, ainsi que
 la désignation nominative de ses organes ;
-
-Modifié par le règlement du 04.03.2015 entré en vigueur le 01.01.2015
-Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
-
-17
 
 b.
 
@@ -1285,6 +1324,10 @@ objectifs ;
 d.
 
 un argumentaire détaillé concernant la nécessité de l'extension et l'intérêt public de la mesure ;
+
+Modifié par le règlement du 05.06.2013 entré en vigueur le 01.07.2013
+
+18
 
 e.
 
@@ -1349,9 +1392,7 @@ d'impossibilité non fautive d'utilisation des contributions.
 
 de leurs obligatoires sociétaires.
 
-[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
-
-18
+[F] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre VIII
 Art. 56
@@ -1365,6 +1406,8 @@ Abrogations
 a.
 
 le règlement du 22 janvier 1997 pour la promotion des produits agricoles vaudois (RPPAV) ;
+
+19
 
 b.
 
@@ -1416,7 +1459,7 @@ Annexes 3
 
 Modifié par le règlement du 11.03.2015 entré en vigueur le 12.03.2015
 
-19
+20
 
 Espèces soutenues
 
