@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/372"
 title: "Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)"
 short: "OSPA"
 lang: "fr"
-version: "2018-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20180601/fr/xml/fedlex-data-admin-ch-eli-cc-2011-372-20180601-fr-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/372/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2011-372-20210501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les sous-produits animaux
 
 (OSPA)**[^1]**
 
-du 25 mai 2011 (Etat le 1<sup>er</sup> juin 2018)
+du 25 mai 2011 (Etat le 1<sup>er</sup> mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -221,7 +221,7 @@ Une communication n’est pas requise pour:
 
 <sup>4</sup> L’autorisation reste valable même en cas de changement d’exploitant.
 
-<sup>5</sup> L’autorisation est renouvelée sur demande, si l’inspection permet de conclure que les exigences relatives à la construction et à l’exploitation formulées dans la présente ordonnance sont remplies.
+<sup>5</sup> L’autorisation est renouvelée sur demande, si la vérification permet de conclure que les exigences relatives à la construction et à l’exploitation formulées dans la présente ordonnance sont remplies.
 
 ###### Art. 13[^36] Communication des établissements enregistrés et des autorisations à l’OSAV
 
@@ -307,7 +307,7 @@ Les exigences des al. 1 et 2 s’appliquent aux produits dérivés:
 
 <sup>3</sup> …[^48]
 
-###### Art. 22 Elimination des sous-produits animaux de catégorie 1
+###### Art. 22 Élimination des sous-produits animaux de catégorie 1
 
 <sup>1</sup>
 
@@ -331,7 +331,7 @@ Les cadavres d’animaux et les parties de cadavres d’animaux peuvent être ut
 
 <sup>3</sup> Le vétérinaire officiel peut autoriser l’utilisation de sous-produits animaux de catégorie 1 pour des activités artistiques ou à des fins de diagnostic, d’enseignement et de recherche, de taxidermie ou de fabrication de trophées, à condition qu’il n’y ait pas de risque pour la santé humaine ou animale.
 
-###### Art. 23 Elimination des sous-produits animaux de catégorie 2
+###### Art. 23 Élimination des sous-produits animaux de catégorie 2
 
 <sup>1</sup>
 
@@ -348,7 +348,7 @@ Les sous-produits animaux de catégorie 2 doivent être éliminés:
 
 <sup>3</sup> Les sous-produits animaux contenant des résidus ou qui sont positifs au test de détection de substances inhibitrices visé à l’art. 6, let. f, peuvent être éliminés également dans une station d’épuration ou, s’il s’agit de lait ou de colostrum, être déversés dans une fosse à purin. S’il n’est pas possible de les éliminer d’une autre façon, le vétérinaire cantonal peut autoriser l’épandage du lait et du colostrum sur des surfaces agricoles après dilution de ces liquides d’un facteur quatre au minimum, à condition que cet épandage ne présente pas de risque démesuré pour la santé humaine ou animale.[^54]
 
-###### Art. 24 Elimination des sous-produits animaux de catégorie 3
+###### Art. 24 Élimination des sous-produits animaux de catégorie 3
 
 <sup>1</sup>
 
@@ -374,7 +374,7 @@ Peuvent être enfouis:
 
 <sup>2</sup> Les exigences applicables aux sites prévus pour l’enfouissement des cadavres d’animaux visés à l’al. 1, let. b, c et e, et les mesures de précaution à respecter lors de l’enfouissement sur ces sites sont fixées à l’annexe 7.
 
-###### Art. 26 Elimination des résidus de l’incinération et de la fermentation
+###### Art. 26 Élimination des résidus de l’incinération et de la fermentation
 
 L’élimination ou la valorisation des résidus produits par les usines d’incinération et par les usines de production de biogaz ou de compostage sont régies par la législation sur la protection de l’environnement et par la législation sur l’agriculture, notamment par l’ordonnance du 4 décembre 2015 sur les déchets (OLED)[^58], par l’ordonnance du 22 juin 2005 sur les mouvements de déchets[^59], par l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^60] et par l’ordonnance du 10 janvier 2001 sur les engrais[^61].
 
@@ -460,13 +460,14 @@ En dérogation à l’art. 27, al. 3, les protéines animales transformées dér
   - 3. le petit ténébrion mat *(Alphitobius diaperinus)*,
   - 4. le grillon domestique (*Acheta domesticus*),
   - 5. le grillon domestique tropical (*Gryllodes sigillatus*),
-  - 6. le grillon des steppes (*Gryllus assimilis*);
+  - 6. le grillon des steppes (*Gryllus assimilis*),
+  - 7.[^72] la mouche domestique *(Musca domestica)*;
 - c. que les larves d’insectes aient été exclusivement nourries avec des produits visés à l’al. 2;
 - d. qu’elles aient été fabriquées conformément à l’annexe 5, ch. 30, et que le respect des normes microbiologiques visées à l’annexe 5, ch. 38, soit établi;
 - e. qu’à tous les stades, depuis la production jusqu’à l’utilisation dans l’alimentation animale, elles aient été collectées, entreposées, transformées et transportées dans des équipements, des usines ou des installations non utilisés pour les aliments destinés aux ruminants;
 - f. que l’établissement de fabrication de l’aliment ait été annoncé au service d’Agroscope chargé du contrôle officiel des aliments pour animaux;
 - g. que l’établissement de fabrication tienne un registre des protéines animales transformées utilisées;
-- h. que les aliments pour animaux ne soient pas entreposés et affourragés dans d’autres unités d’élevage que les exploitations aquacoles enregistrées visées l’art. 6, let. o<sup>bis</sup>, OFE[^72], et
+- h. que les aliments pour animaux ne soient pas entreposés et affourragés dans d’autres unités d’élevage que les exploitations aquacoles enregistrées visées l’art. 6, let. o<sup>bis</sup>, OFE[^73], et
 - i. que les autres animaux de rente détenus sur le site de l’exploitation aquacole n’entrent pas en contact direct ou indirect avec les aliments destinés aux animaux aquatiques.
 
 <sup>2</sup>
@@ -478,7 +479,7 @@ Les larves d’insectes peuvent être nourries avec des substrats végétaux et 
 - c. les phosphates dicalcique et tricalcique;
 - d. les farines de poisson.
 
-###### Art. 32[^73] Utilisation des phosphates dicalcique et tricalcique dans l’alimentation des non-ruminants
+###### Art. 32[^74] Utilisation des phosphates dicalcique et tricalcique dans l’alimentation des non-ruminants
 
 En dérogation à l’art. 27, al. 3, les phosphates dicalcique et tricalcique peuvent être utilisés comme composant d’aliments pour des non-ruminants, à condition:
 
@@ -490,15 +491,15 @@ En dérogation à l’art. 27, al. 3, les phosphates dicalcique et tricalcique p
 - f. que la proportion de phosphore dans les aliments pour animaux qui en contiennent soit inférieure à 10 %, et
 - g. que les aliments soient entreposés uniquement dans des unités d’élevage qui ne détiennent pas de ruminants.
 
-###### Art. 32a[^74] Exigences applicables à la séparation des chaînes de production d’aliments pour différentes espèces animales
+###### Art. 32a[^75] Exigences applicables à la séparation des chaînes de production d’aliments pour différentes espèces animales
 
-<sup>1</sup> Les exigences en matière de séparation des chaînes de production d’aliments pour animaux visées aux art. 29, let. b, c et f, 30, let b, e et h, 31, let. c, f et g, 31*a*, let. e, h et i, et 32, let. c et g, sont fixées à l’annexe IV, chap. III et IV, et au chap. V, sections B et C du règlement (CE) n<sup>o</sup> 999/2001[^75].
+<sup>1</sup> Les exigences en matière de séparation des chaînes de production d’aliments pour animaux visées aux art. 29, let. b, c et f, 30, let b, e et h, 31, let. c, f et g, 31*a*, let. e, h et i, et 32, let. c et g, sont fixées à l’annexe IV, chap. III et IV, et au chap. V, sections B et C du règlement (CE) n<sup>o</sup> 999/2001[^76].
 
 <sup>2</sup> Pour prévenir une contamination croisée des aliments pour animaux, l’OSAV peut fixer dans une ordonnance des mesures de caractère technique prévues par le règlement (CE) n<sup>o</sup> 999/2001.
 
 ## Section 3 Alimentation des autres animaux
 
-###### Art. 33[^76] Fabrication d’aliments pour animaux de compagnie
+###### Art. 33[^77] Fabrication d’aliments pour animaux de compagnie
 
 <sup>1</sup> Les aliments crus destinés à des animaux de compagnie doivent être fabriqués exclusivement à partir de sous-produits visés à l’art. 7, let. a, et doivent satisfaire aux exigences microbiologiques définies à l’annexe 5, ch. 38.
 
@@ -521,7 +522,7 @@ Les produits dérivés peuvent être utilisés pour la fabrication d’aliments 
 
 <sup>5</sup> Les sous-produits animaux utilisés pour la fabrication d’aliments pour animaux de compagnie peuvent être entreposés en vrac uniquement dans des locaux séparés et être transportés dans des conteneurs prévus exclusivement à cet effet.
 
-###### Art. 34[^77] Cession directe à des fins d’alimentation de carnivores et d’oiseaux charognards
+###### Art. 34[^78] Cession directe à des fins d’alimentation de carnivores et d’oiseaux charognards
 
 <sup>1</sup>
 
@@ -532,25 +533,25 @@ Est admise, pour alimenter des animaux de compagnie, d’autres carnivores déte
 
 <sup>2</sup> L’établissement dont la production occasionne ces sous-produits animaux doit les remettre directement au détenteur d’animaux. Celui-ci ne peut les utiliser que pour alimenter ses propres animaux.
 
-<sup>3</sup> Les sous-produits animaux visés à l’art. 7, let. a, ch. 2, soumis au contrôle des viandes par l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes[^78], doivent être accompagnés d’une décision émise par les organes du contrôle des viandes portant la mention «impropre à la consommation, sans signe d’une maladie transmissible à l’homme ou aux animaux».
+<sup>3</sup> Les sous-produits animaux visés à l’art. 7, let. a, ch. 2, soumis au contrôle des viandes par l’ordonnance du 16 décembre 2016 concernant l’abattage d’animaux et le contrôle des viandes[^79], doivent être accompagnés d’une décision émise par les organes du contrôle des viandes portant la mention «impropre à la consommation, sans signe d’une maladie transmissible à l’homme ou aux animaux».
 
-## Section 4 Fabrication d’engrais et de produits techniques[^79]
+## Section 4 Fabrication d’engrais et de produits techniques[^80]
 
-###### Art. 34a[^80] Fabrication d’engrais
+###### Art. 34a[^81] Fabrication d’engrais
 
 La fabrication d’engrais est soumise aux exigences fixées à l’annexe 5, ch. 39.
 
-###### Art. 35 Fabrication de produits techniques[^81]
+###### Art. 35 Fabrication de produits techniques[^82]
 
 Les sous-produits animaux de catégorie 3 peuvent être utilisés pour la fabrication de produits pharmaceutiques, cosmétiques ou thérapeutiques et d’autres produits techniques pour lesquels il existe des normes fixées dans d’autres textes juridiques, à condition:
 
-- a.[^82] que les sous-produits animaux subissent une transformation définie à l’annexe 5, ch. 5;
+- a.[^83] que les sous-produits animaux subissent une transformation définie à l’annexe 5, ch. 5;
 - b. que les produits répondent aux normes spécifiques prévues dans les autres textes juridiques spécifiques, et
-- c.[^83] que les sous-produits animaux résultant de la fabrication soient éliminés conformément aux exigences de la présente ordonnance.
+- c.[^84] que les sous-produits animaux résultant de la fabrication soient éliminés conformément aux exigences de la présente ordonnance.
 
 # Chapitre 5 Responsabilité de l’élimination
 
-###### Art. 36 Elimination par le détenteur
+###### Art. 36 Élimination par le détenteur
 
 <sup>1</sup> Quiconque produit ou transforme des produits d’origine animale à titre d’activité professionnelle est tenu d’éliminer ou de faire éliminer les sous-produits animaux résultant de cette production ou transformation.
 
@@ -558,7 +559,7 @@ Les sous-produits animaux de catégorie 3 peuvent être utilisés pour la fabric
 
 <sup>3</sup> Tous les autres détenteurs de sous-produits animaux doivent livrer leurs sous-produits animaux au centre de collecte désigné par le canton s’ils ne sont pas en mesure de les éliminer eux-mêmes.
 
-###### Art. 37 Elimination par le canton
+###### Art. 37 Élimination par le canton
 
 <sup>1</sup> Le canton est responsable de l’élimination des sous-produits animaux qui n’ont pas été produits dans le cadre de la production ou de la transformation de produits d’origine animale exercée à titre d’activité professionnelle; les restes d’aliments ne sont pas concernés.
 
@@ -583,11 +584,11 @@ Chaque canton veille:
 
 <sup>2</sup> La preuve que les sous-produits animaux pourront être éliminés en Suisse en cas de restrictions d’importation sera apportée sous la forme d’une garantie écrite de prise en charge. Cette garantie ne peut être délivrée que si et aussi longtemps que l’usine ou l’installation a des capacités d’élimination non utilisées. Pour calculer ces dernières, il convient de soustraire des capacités de transformation fixées dans l’autorisation d’exploitation la quantité totale effectivement éliminée durant l’année.
 
-<sup>3</sup> Une garantie de prise en charge n’est pas nécessaire si les sous-produits animaux exportés sont des peaux, des restes d’aliments ou des produits au sens de l’art. 7, let. d, ou des produits dérivés qui peuvent être entreposés à température ambiante, ou si la quantité totale exportée est inférieure à 1000 kg par année.[^84]
+<sup>3</sup> Une garantie de prise en charge n’est pas nécessaire si les sous-produits animaux exportés sont des peaux, des restes d’aliments ou des produits au sens de l’art. 7, let. d, ou des produits dérivés qui peuvent être entreposés à température ambiante, ou si la quantité totale exportée est inférieure à 1000 kg par année.[^85]
 
 <sup>4</sup> Les quantités de sous-produits animaux exportées doivent être communiquées tous les mois à l’OSAV.
 
-<sup>5</sup> Pour le reste, l’exportation des sous-produits animaux est régie par les art. 27, al. 1, de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande et la Norvège[^85] et 52, al. 1, de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^86].[^87]
+<sup>5</sup> Pour le reste, l’exportation des sous-produits animaux est régie par les art. 27, al. 1, de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les États membres de l’UE, l’Islande et la Norvège[^86] et 52, al. 1, de l’ordonnance du 18 novembre 2015 réglant les échanges d’importation, de transit et d’exportation d’animaux et de produits animaux avec les pays tiers[^87].[^88]
 
 ###### Art. 40 Prise en charge des coûts d’élimination
 
@@ -617,7 +618,7 @@ L’entreprise d’élimination doit:
 
 # Chapitre 6 Mesures en cas d’épizootie
 
-###### Art. 42[^88] Principe
+###### Art. 42[^89] Principe
 
 Il est interdit de sortir des sous-produits animaux des régions ou des exploitations soumises à des restrictions de police des épizooties en raison d’une épizootie hautement contagieuse. Dans ce cas, il est également interdit de les utiliser comme aliments pour animaux ou dans la fabrication d’engrais ou de produits techniques. Les art. 43 et 44 sont réservés.
 
@@ -649,7 +650,7 @@ Les cantons exécutent la présente ordonnance.
 
 <sup>1</sup> Les cantons surveillent l’élimination des sous-produits animaux. Ils inspectent les usines ou les installations au moins une fois par an et les autres établissements autorisés ou enregistrés périodiquement, en fonction du type et de l’ampleur de leur activité.
 
-<sup>2</sup> Le contrôle de la production et de la mise sur le marché des aliments pour animaux est régi, au surplus, par l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^89].[^90]
+<sup>2</sup> Le contrôle de la production et de la mise sur le marché des aliments pour animaux est régi, au surplus, par l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^90].[^91]
 
 # Chapitre 8 Dispositions finales
 
@@ -674,7 +675,7 @@ Annexe 1a
 # Produits dérivés qui ont atteint le point final
 
 - 1 Biodiesel et résidus du processus de distillation, biogaz et autres carburants obtenus à partir de produits dérivés.
-- 2 Aliments pour animaux de compagnie et articles à mâcher en confectionnement fini, prêts à l’emploi, dans des récipients ou emballages étiquetés conformément à l’art. 15 de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^91].
+- 2 Aliments pour animaux de compagnie et articles à mâcher en confectionnement fini, prêts à l’emploi, dans des récipients ou emballages étiquetés conformément à l’art. 15 de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^92].
 - 3
   Peaux d’animaux à onglons qui:
   - a. peuvent être utilisées pour la fabrication de denrées alimentaires mais qui sont utilisées à d’autres fins;
@@ -696,7 +697,7 @@ Annexe 1b
 # Usines, installations ou établissements soumis à autorisation
 
 - 1 Établissements qui transforment des sous-produits animaux en utilisant les méthodes définies à l’annexe 5 ou à l’art. 21, al. 2.
-- 2 Etablissements qui incinèrent des sous-produits animaux, à l’exception des entreprises titulaires d’une autorisation d’exploitation exigée par le droit sur la protection de l’environnement.
+- 2 Établissements qui incinèrent des sous-produits animaux, à l’exception des entreprises titulaires d’une autorisation d’exploitation exigée par le droit sur la protection de l’environnement.
 - 3 Établissements qui produisent des combustibles ou du carburant à partir de sous-produits animaux ou qui utilisent ces combustibles.
 - 4 Établissements qui fabriquent des aliments pour animaux de compagnie.
 - 5 Usines et installations de production de biogaz ou de compostage.
@@ -705,11 +706,11 @@ Annexe 1b
 - 8
   Établissements qui entreposent des sous-produits animaux; les établissements qui entreposent des produits dérivés ne sont soumis à autorisation que si ces derniers:
   - a. sont éliminés par incinération;
-  - b. sont utilisés comme aliments pour animaux et que l’établissement n’est pas enregistré ou autorisé en application des art. 46 à 54 de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^92];
+  - b. sont utilisés comme aliments pour animaux et que l’établissement n’est pas enregistré ou autorisé en application des art. 46 à 54 de l’ordonnance du 26 octobre 2011 sur les aliments pour animaux[^93];
   - c. sont destinés à la fabrication d’engrais organiques ou d’amendements.
 - 9 Établissements qui transforment les sous-produits animaux collectés, notamment les entreprises qui trient, découpent, soumettent à un traitement thermique, réfrigèrent, congèlent, salent des sous-produits animaux ou qui dépouillent des animaux ou retirent le matériel à risque spécifié.
 - 10
-  Établissements du secteur alimentaire, de la transformation et de la fabrication d’aliments pour animaux visés à l’annexe IV, chap. V, section A, du règlement (CE) n<sup>o</sup> 999/2001[^93] dans lesquels:
+  Établissements du secteur alimentaire, de la transformation et de la fabrication d’aliments pour animaux visés à l’annexe IV, chap. V, section A, du règlement (CE) n<sup>o</sup> 999/2001[^94] dans lesquels:
   - a. des sous-produits animaux destinés à la fabrication d’aliments pour animaux sont obtenus, transformés et utilisés;
   - b. des sous-produits animaux destinés à la production de protéines animales transformées pour l’exportation vers des pays tiers sont obtenus, transformés et entreposés avant d’être exportés.
 
@@ -746,7 +747,7 @@ Annexe 3
 - 113 La partie sale des usines ou installations comprend le point de déchargement des sous-produits animaux et les secteurs où une propagation d’agents pathogènes est possible. La partie sale doit constituer un espace fermé.
 - 114 Les usines ou installations doivent disposer d’une aire couverte pour la réception des sous-produits animaux.
 
-### 12 Equipement des locaux
+### 12 Équipement des locaux
 
 - 121 Les usines ou installations doivent être construites de manière à pouvoir être aisément nettoyées et désinfectées. Les sols doivent être conçus de manière à faciliter l’écoulement des liquides.
 - 122 Les usines ou installations doivent être dotées d’une installation de réfrigération qui permette de réfrigérer, à une température de +4 °C au maximum, les sous-produits animaux qui ne sont pas transformés dans les 24 heures après leur réception.
@@ -782,14 +783,14 @@ Annexe 3
 ### 22 Exigences applicables aux usines ou installations d’incinération
 
 - 221 Les sous-produits animaux doivent être entreposés dans des récipients fermés avant d’être incinérés.
-- 222 Les usines ou installations doivent être construites, équipées et exploitées de façon à ce qu’il n’y ait pas de propagation d’agents pathogènes; pour le reste, les art. 26 à 28 ainsi que 31 et 32 de l’OLED[^94] et l’ordonnance du 16 décembre 1985 sur la protection de l’air[^95] sont applicables.
-- 223 Les sous-produits animaux doivent être incinérés de manière que les résidus puissent être éliminés conformément à l’OLED[^96].
+- 222 Les usines ou installations doivent être construites, équipées et exploitées de façon à ce qu’il n’y ait pas de propagation d’agents pathogènes; pour le reste, les art. 26 à 28 ainsi que 31 et 32 de l’OLED[^95] et l’ordonnance du 16 décembre 1985 sur la protection de l’air[^96] sont applicables.
+- 223 Les sous-produits animaux doivent être incinérés de manière que les résidus puissent être éliminés conformément à l’OLED[^97].
 - 224 Les paramètres importants de l’incinération, notamment la température et la durée, doivent être mesurés et enregistrés en continu.
 - 225 Le montage et le fonctionnement corrects des appareils de surveillance automatiques doivent être contrôlés, et un test de surveillance doit être effectué tous les ans. Le calibrage doit être effectué au moins tous les trois ans selon les méthodes de référence à l’aide de mesures parallèles.
 
 ### 23 Exigences applicables aux usines ou installations de production de biogaz et de compostage
 
-- 231 Les exigences visées aux art. 26 à 28 ainsi que 33 et 34 de l’OLED[^97] et à l’annexe 2.6 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^98] doivent être satisfaites.
+- 231 Les exigences visées aux art. 26 à 28 ainsi que 33 et 34 de l’OLED[^98] et à l’annexe 2.6 de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^99] doivent être satisfaites.
 - 232 L’usine ou installation et son exploitation doivent garantir que toutes les matières crues contenant des sous-produits animaux seront soumises au traitement visé à l’annexe 5, ch. 4. Le traitement peut être effectué dans l’usine ou par un établissement qui collecte et prétraite ces matières crues.
 - 233 Le stade de l’hygiénisation doit être incontournable et suivi au moyen d’appareils de surveillance et d’enregistrement des paramètres du processus.
 - 234 L’entreposage et la transformation doivent être effectués de façon à garantir autant que possible que des animaux sauvages, y compris les rongeurs et les oiseaux, ne puissent accéder aux sous-produits animaux crus.
@@ -867,7 +868,7 @@ Annexe 4
 - 411 Les centres de collecte doivent être clôturés ou empêcher d’une autre manière l’accès des animaux et des personnes non autorisées.
 - 412 Les centres de collecte doivent disposer d’une aire couverte pour la réception des sous-produits animaux.
 
-### 42 Equipement des locaux
+### 42 Équipement des locaux
 
 - 421 Les centres de collecte doivent être conçus de manière à pouvoir être aisément nettoyés et désinfectés. Les sols doivent être conçus de manière à faciliter l’écoulement des liquides.
 - 422 Les centres de collecte doivent être dotés d’une installation de réfrigération qui permette de réfrigérer, à une température de +4 °C au maximum, les sous-produits animaux qui ne sont pas ramassés dans les 24 heures.
@@ -905,7 +906,7 @@ Annexe 5
 
 - 301
   Les protéines animales transformées dérivées de mammifères qui sont utilisées pour la fabrication d’aliments pour animaux doivent être soumises à une stérilisation sous pression conforme au ch. 1. Par dérogation:
-  - a. le sang de porcins ou les composants de ce sang destinés à la production de farines de sang peuvent être soumis à un traitement au moyen de l’une des méthodes de transformation 2 à 5 ou 7 décrites à l’annexe IV, chapitre III, du règlement (UE) n<sup>o</sup>142/2011[^99]; en cas de recours à la méthode de transformation 7, il faut avoir procédé à un traitement thermique à une température à cœur de 80 °C;
+  - a. le sang de porcins ou les composants de ce sang destinés à la production de farines de sang peuvent être soumis à un traitement au moyen de l’une des méthodes de transformation 2 à 5 ou 7 décrites à l’annexe IV, chapitre III, du règlement (UE) n<sup>o</sup>142/2011[^100]; en cas de recours à la méthode de transformation 7, il faut avoir procédé à un traitement thermique à une température à cœur de 80 °C;
   - b.
     les protéines animales transformées peuvent être soumises à un traitement par une des méthodes 2 à 5 ou 7 décrites à l’annexe IV, chap. III, du règlement (UE) n<sup>o</sup> 142/2011, aux conditions suivantes:
     - 1. elles sont exclusivement utilisées dans la fabrication d’aliments pour animaux de compagnie,
@@ -1021,8 +1022,6 @@ Annexe 5
 
 Annexe 6
 
-- [tab]
-
 Annexe 7
 
 (art. 25, al. 2)
@@ -1031,7 +1030,7 @@ Annexe 7
 
 ## 1 Emplacement
 
-- 11 Les sites destinés à l’enfouissement des cadavres d’animaux ne doivent se trouver ni dans des zones de protection des eaux souterraines, ni dans les périmètres de protection des eaux souterraines. En cas d’enfouissement de grandes quantités de cadavres d’animaux, le site d’enfouissement ne doit pas se situer dans les secteurs particulièrement menacés visés à l’art. 29, al. 1, de l’ordonnance du 28 octobre 1998 sur la protection des eaux[^100].
+- 11 Les sites destinés à l’enfouissement des cadavres d’animaux ne doivent se trouver ni dans des zones de protection des eaux souterraines, ni dans les périmètres de protection des eaux souterraines. En cas d’enfouissement de grandes quantités de cadavres d’animaux, le site d’enfouissement ne doit pas se situer dans les secteurs particulièrement menacés visés à l’art. 29, al. 1, de l’ordonnance du 28 octobre 1998 sur la protection des eaux[^101].
 - 12 Ils ne doivent se trouver ni dans des régions de saturation du sol par l’eau, ni dans des régions menacées d’inondations, de chutes de pierres, de glissements de terrain ou particulièrement exposées à l’érosion.
 - 13 Les cadavres d’animaux ne doivent être enfouis ni dans une zone de captage de sources, ni dans des régions d’importance pour l’obtention d’eau potable.
 
@@ -1049,13 +1048,13 @@ Annexe 8
 
 I
 
-L’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux[^101] est abrogée.
+L’ordonnance du 23 juin 2004 concernant l’élimination des sous-produits animaux[^102] est abrogée.
 
 II
 
 Les ordonnances suivantes sont modifiées comme il suit:
 
-… [^102]
+… [^103]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^2]: RS 916.40
@@ -1066,7 +1065,7 @@ Les ordonnances suivantes sont modifiées comme il suit:
 [^7]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^8]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4271).
 [^9]: RS 814.912
-[^10]: Nouvelle teneur selon le ch. 14 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
+[^10]: Nouvelle teneur selon l’annexe 5 ch. 14 de l’O du 9 mai 2012 sur l’utilisation confinée, en vigueur depuis le 1er juin 2012 (RO 2012 2777).
 [^11]: Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^12]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4271).
@@ -1128,34 +1127,35 @@ Les ordonnances suivantes sont modifiées comme il suit:
 [^69]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^70]: RS 916.401
 [^71]: Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^72]: RS 916.401
-[^73]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^74]: Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^75]: Règlement (CE) no 999/2001 du Parlement européen et du Conseil du 22 mai 2001 fixant des règles pour la prévention, le contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le règlement (UE) 2017/894 du 24 mai 2017, JO L 138 du 25.5.2017, p. 117.
-[^76]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^72]: Introduit par le ch. II de l’O du 31 mars 2021, en vigueur depuis le 1 er mai 2021 (RO 2021 219).
+[^73]: RS 916.401
+[^74]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^75]: Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^76]: Règlement (CE) no 999/2001 du Parlement européen et du Conseil du 22 mai 2001 fixant des règles pour la prévention, le contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le règlement (UE) 2017/894 du 24 mai 2017, JO L 138 du 25.5.2017, p. 117.
 [^77]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^78]: RS 817.190
-[^79]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^80]: Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^79]: RS 817.190
+[^80]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^81]: Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^82]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^82]: Introduit par le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^83]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^84]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4271).
-[^85]: RS 916.443.11
-[^86]: RS 916.443.10
-[^87]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^84]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^85]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er déc. 2015 (RO 2015 4271).
+[^86]: RS 916.443.11
+[^87]: RS 916.443.10
 [^88]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^89]: RS 916.307
-[^90]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
-[^91]: RS 916.307
+[^89]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
+[^90]: RS 916.307
+[^91]: Nouvelle teneur selon le ch. I de l’O du 25 avr. 2018, en vigueur depuis le 1er juin 2018 (RO 2018 2097).
 [^92]: RS 916.307
-[^93]: Voir note de bas de page concernant l’art 32a.
-[^94]: RS 814.600. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^95]: RS 814.318.142.1
-[^96]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^93]: RS 916.307
+[^94]: Voir note de bas de page concernant l’art 32a.
+[^95]: RS 814.600. Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^96]: RS 814.318.142.1
 [^97]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^98]: RS 814.81
-[^99]: Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le règlement (UE) 2017/893, JO L 138 du 25. 5.2017, p. 92.
-[^100]: RS 814.201
-[^101]: [RO 2004 3079, 2005 4199 annexe 3 ch. II 9, 2006 5217 annexe ch. 6, 2007 2711 ch. II 2, 2008 1189]
-[^102]: Les mod. peuvent être consultées au RO 2011 2699.
+[^98]: Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^99]: RS 814.81
+[^100]: Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le règlement (UE) 2017/893, JO L 138 du 25. 5.2017, p. 92.
+[^101]: RS 814.201
+[^102]: [RO 2004 3079, 2005 4199 annexe 3 ch. II 9, 2006 5217 annexe ch. 6, 2007 2711 ch. II 2, 2008 1189]
+[^103]: Les mod. peuvent être consultées au RO 2011 2699.
