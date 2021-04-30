@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.0"
 title: "Loi d’introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182370/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/225841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11037"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d’introduction du Code de procédure pénale suisse
 (LI-CPP)
 
 Etat au
-1er janvier 2020
+1er mai 2021
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code de procédure pénale suisse (code de procédure pénale, CPP), du 5
@@ -103,16 +103,8 @@ Abrogé.
 
 3
 
-Sont réservées les compétences des
-administratives prévues par la loi (17 CPP).
-
-autorités
-
-et
-
-des
-
-fonctions
+Sont réservées les compétences des autorités et des fonctions administratives
+prévues par la loi (17 CPP).
 
 CHAPITRE 2A8)
 Procureures et procureurs assistants
@@ -140,21 +132,21 @@ d'enquête accomplis gardent leur validité.
 Compétences
 
 Art. 6c11)
-pour:
 
 1
 
-Les procureures et les procureurs assistants sont compétents
+Les procureures et les procureurs assistants sont compétents pour:
 
 a) ouvrir une instruction (art. 309, al. 1 CPP);
 b) rendre une ordonnance de non-entrée en matière (art. 310 CPP);
 c) ordonner la suspension et la reprise de l'instruction (art. 314 et 315 CPP);
 d) ordonner le classement de la procédure (art. 319 CPP);
 e) rendre une ordonnance pénale (art. 352 CPP);
+
 6)
 
 Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
 8) Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
 9) Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
 10) Introduit par L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
@@ -168,9 +160,9 @@ f) engager l'accusation devant le tribunal compétent (art. 324 CPP);
 g) présenter des propositions écrites au tribunal ou comparaître en personne
 (art. 337 CPP);
 h) rendre les décisions judiciaires ultérieures indépendantes (art. 363 CPP);
-i) statuer en matière de défense d'office ou de conseil juridique gratuit (art.
-132 à 134 et 137 CPP) ainsi qu'en matière d'indemnisation du défenseur
-d'office ou du conseil juridique gratuit (art. 135 et 138 CPP).
+i) statuer en matière de défense d'office ou de conseil juridique gratuit (art. 132
+à 134 et 137 CPP) ainsi qu'en matière d'indemnisation du défenseur d'office
+ou du conseil juridique gratuit (art. 135 et 138 CPP).
 2
 
 Les procureures et les procureurs assistants peuvent ordonner tous actes
@@ -186,8 +178,8 @@ cantonal (art. 43 à
 53 CPP)
 
 Art. 7 1Le ministère public est compétent pour se saisir des demandes
-d'entraide émanant d'autres cantons dans des affaires pénales relevant du
-droit cantonal.
+d'entraide émanant d'autres cantons dans des affaires pénales relevant du droit
+cantonal.
 2
 
 Cette entraide n'est accordée que sous réserve de réciprocité.
@@ -198,14 +190,14 @@ Les frais de la procédure sont mis à la charge du canton requérant.
 
 4
 
-Pour le surplus, les dispositions du CPP relatives à l'entraide judiciaire
-nationale (art. 43 à 53 CPP) ainsi qu'aux règles générales de procédure sont
-applicables par analogie.
+Pour le surplus, les dispositions du CPP relatives à l'entraide judiciaire nationale
+(art. 43 à 53 CPP) ainsi qu'aux règles générales de procédure sont applicables
+par analogie.
 Délégation
 
-Art. 812) Le ministère public peut déléguer l'exécution des demandes
-d'entraide judiciaire aux greffières ou aux greffiers rédacteurs, aux procureures
-ou aux procureurs assistants ainsi qu'à la police.
+Art. 812) Le ministère public peut déléguer l'exécution des demandes d'entraide
+judiciaire aux greffières ou aux greffiers rédacteurs, aux procureures ou aux
+procureurs assistants ainsi qu'à la police.
 
 CHAPITRE 4
 Règles générales de procédure
@@ -220,8 +212,7 @@ Jours fériés (art.
 90 CPP)
 
 Art. 9a13) Sont considérés comme fériés dans le canton, les jours où les
-bureaux de l’administration cantonale sont fermés à raison d’au moins une
-demi-journée.
+bureaux de l’administration cantonale sont fermés à raison d’au moins une demijournée.
 
 Chronique
 judiciaire (art. 72
@@ -235,13 +226,13 @@ Casier judiciaire
 Art. 10a14)
 (art. 84, al. 6 CPP)
 
-Le Conseil d'Etat désigne l'autorité compétente en matière de
-casier judiciaire et édicte les dispositions d'exécution nécessaires
+Le Conseil d'Etat désigne l'autorité compétente en matière de casier
+judiciaire et édicte les dispositions d'exécution nécessaires
 
 12)
 
-Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
-Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1er avril 2015
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1er janvier 2015
+Introduit par L du 20 janvier 2015 (FO 2015 N° 5) avec effet au 1 er avril 2015
 14) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 13)
 
@@ -256,8 +247,8 @@ officielle (art. 88,
 al.1 CPP)
 
 Art. 11 Le Conseil d’Etat règle la notification par voie électronique.
-Art. 12 La notification par publication officielle a lieu dans la Feuille officielle
-de la République et Canton de Neuchâtel (ci-après: la Feuille officielle).
+Art. 12 La notification par publication officielle a lieu dans la Feuille officielle de
+la République et Canton de Neuchâtel (ci-après: la Feuille officielle).
 
 Collaboration avec Art. 12a15) Sur requête motivée, les autorités judiciaires transmettent aux
 les autorités
@@ -268,10 +259,10 @@ tout ou partie des dossiers pénaux, nécessaires à l'accomplissement de leurs
 missions.
 
 Consultation des Art. 13 1La consultation du dossier d'une procédure pénale définitivement
-dossiers en dehors terminée doit, si le dossier n'a pas encore été versé aux archives de l'Etat,
+dossiers en dehors terminée doit, si le dossier n'a pas encore été versé aux archives de l'Etat, faire
 de la procédure
 
-faire l'objet d'une demande écrite et motivée adressée au ministère public.
+l'objet d'une demande écrite et motivée adressée au ministère public.
 2
 
 Pour le surplus, la procédure est régie par la législation en matière de
@@ -283,8 +274,8 @@ Qualité de partie
 (art. 104, al. 2
 CPP)
 
-Art. 14 1L'autorité ou le pouvoir exécutif des collectivités publiques a qualité
-de partie, avec tous les droits rattachés à cette qualité, dans toute affaire où la
+Art. 14 1L'autorité ou le pouvoir exécutif des collectivités publiques a qualité de
+partie, avec tous les droits rattachés à cette qualité, dans toute affaire où la
 responsabilité de dite collectivité publique ou de ses agents est en cause.
 2
 
@@ -333,16 +324,16 @@ dehors de la
 procédure (art.
 156 CPP)
 
-Art. 27 1La direction de la procédure peut en tout temps ordonner les
-mesures qui lui paraissent adéquates pour la protection d'une personne en
-dehors de la procédure.
+Art. 27 1La direction de la procédure peut en tout temps ordonner les mesures
+qui lui paraissent adéquates pour la protection d'une personne en dehors de la
+procédure.
 
 Experts (art. 183,
 al. 2 CPP)
 
-Art. 28 1La commission administrative des autorités judiciaires peut établir
-une liste d'experts officiels auxquels les autorités chargées de l'instruction et
-les tribunaux peuvent faire appel.
+Art. 28 1La commission administrative des autorités judiciaires peut établir une
+liste d'experts officiels auxquels les autorités chargées de l'instruction et les
+tribunaux peuvent faire appel.
 
 2
 
@@ -400,8 +391,8 @@ appliquée par la
 police (art. 219, al.
 5 CPP)
 
-Art. 31 Seuls les officiers de la police judiciaire sont compétents pour
-ordonner la prolongation de la garde au poste au-delà de trois heures.
+Art. 31 Seuls les officiers de la police judiciaire sont compétents pour ordonner
+la prolongation de la garde au poste au-delà de trois heures.
 
 Mort suspecte (art. Art. 32 Les professionnels de la santé sont tenus d'annoncer immédiatement
 253, al. 4 CPP)
@@ -431,8 +422,8 @@ l’instruction (art.
 
 Art. 3419) 1Hormis les mesures de contrainte qui doivent être soumises au
 tribunal des mesures de contrainte, les procureurs peuvent confier tous actes
-d'instruction aux greffières ou aux greffiers rédacteurs du ministère public ou
-aux procureures ou procureurs assistants.
+d'instruction aux greffières ou aux greffiers rédacteurs du ministère public ou aux
+procureures ou procureurs assistants.
 2
 
 Ils doivent cependant accomplir eux-mêmes les actes essentiels de
@@ -458,16 +449,81 @@ procureur assistant, la qualité pour recourir appartient au procureur général
 au procureur que ce dernier désigne.
 
 CHAPITRE 11
-Frais
+Frais et indemnités21)
 Calcul et
 émoluments (art.
 424 CPP)
 
-Art. 3621) 1Le Grand Conseil fixe le tarif des frais de procédure et des
+Art. 3622) 1Le Grand Conseil fixe le tarif des frais de procédure et des
 émoluments, sur proposition du Conseil d'Etat.
 2
 
-Ce tarif est établi par une loi22).
+Ce tarif est établi par une loi23).
+
+Indemnités (art.
+429 CPP)
+
+Art. 36a24) 1L’indemnité pour frais de défense du-de la prévenu-e est fixée sur
+la base d’un tarif horaire, TVA non comprise, de 240 francs pour un-e avocat-e
+et de 130 francs, pour un-e stagiaire.
+L’autorité peut retenir un tarif horaire supérieur, jusqu’à un maximum de 300
+francs, TVA non comprise, lorsque le tarif prévu à l’alinéa 1 paraît inéquitable au
+2
+
+18)
+
+Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1er janvier 2020
+Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1er janvier 2015
+20) Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
+21) Teneur selon L du 23 février 2021 (FO 2021 N° 10) avec effet au 1er mai 2021
+22) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
+23) RSN 164.1
+24) Introduit par L du 23 février 2021 (FO 2021 N° 10) avec effet au 1 er mai 2021
+19)
+
+6
+
+322.0
+vu de l’importance exceptionnelle de la cause ou des compétences spécifiques
+qu’elle exige.
+3
+
+Les temps et frais de déplacements sont indemnisés comme suit:
+
+a) au tarif forfaitaire de 3 fr. 80 par kilomètre, TVA non comprise, pour un-e
+avocat-e;
+b) au tarif forfaitaire de 2 fr. 30 par kilomètre, TVA non comprise, pour un-e
+avocat-e- stagiaire;
+c) au tarif des transports publics en première classe, pour les déplacements
+hors canton.
+Débours
+
+Art. 36b25) Les frais de ports, de copies et de téléphone sont calculés selon les
+frais effectifs ou forfaitairement à raison de 5% du montant de l’indemnité, à
+l’exception des déplacements.
+
+Avocat-e de la
+première heure
+
+Art. 36c26) 1L’Etat garantit à l’avocat-e de la première heure le paiement de ses
+honoraires au tarif de l’assistance judiciaire, pour sa première intervention dans
+le cadre de la permanence, si la personne assistée se révèle insolvable ou a
+disparu.
+L’alinéa 1 ne s’applique pas lorsqu’au moment de l’audition, l’intervention d’une
+ou d’un mandataire apparaît manifestement déraisonnable.
+2
+
+La direction de la procédure, ou le Ministère public lorsque l’instruction n’a pas
+été ouverte, fixe le montant des honoraires.
+3
+
+Les voies de recours prévues en matière d’assistance judiciaire sont
+applicables.
+4
+
+L’indemnité versée par l’Etat est remboursable aux mêmes conditions que
+l’assistance judiciaire.
+5
 
 CHAPITRE 12
 Exécution des décisions pénales
@@ -478,31 +534,30 @@ CPP)
 Art. 37 Chaque autorité pénale se charge des publications que son activité
 nécessite dans la Feuille officielle.
 
-18)
-
-Teneur selon L du 6 novembre 2019 (FO 2019 N° 47) avec effet au 1 er janvier 2020
-Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1er janvier 2015
-20) Teneur selon L du 30 septembre 2014 (FO 2014 N° 42) avec effet au 1 er janvier 2015
-21) Teneur selon L du 24 avril 2018 (FO 2018 N° 20) avec effet au 15 juin 2018
-22) RSN 164.1
-19)
-
-6
-
-322.0
-CHAPITRE 12A23)
+CHAPITRE 12A27)
 Allocation au lésé après le jugement pénal
 Allocation au lésé
 (art. 73, al.3 CP)
 
-Art. 37a24) 1Le Ministère public ou le tribunal qui a prononcé le jugement en
-première instance statue sur les demandes du lésé portant sur l’allocation en
-sa faveur des objets et des valeurs patrimoniales confisqués.
+Art. 37a28) 1Le Ministère public ou le tribunal qui a prononcé le jugement en
+première instance statue sur les demandes du lésé portant sur l’allocation en sa
+faveur des objets et des valeurs patrimoniales confisqués.
 2
 
 La procédure est celle applicable en cas de décisions judiciaires ultérieures
 indépendantes.
 
+25)
+
+Introduit par L du 23 février 2021 (FO 2021 N° 10) avec effet au 1er mai 2021
+Introduit par L du 23 février 2021 (FO 2021 N° 10) avec effet au 1 er mai 2021
+27) Introduit par L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017
+28) Introduit par L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1 er janvier 2017
+26)
+
+7
+
+322.0
 CHAPITRE 13
 Disposition finale
 Abrogation du droit Art. 38
@@ -510,22 +565,20 @@ en vigueur
 
 Les textes législatifs suivants sont abrogés:
 
-a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194525);
+a) code de procédure pénale neuchâtelois (CPPN), du 19 avril 194529);
 b) loi portant adhésion au concordat sur l'entraide judiciaire et la coopération
-intercantonale en matière pénale, du 1er février 199426).
+intercantonale en matière pénale, du 1er février 199430).
 
-Entrée en vigueur: 1er janvier 201127).
+Entrée en vigueur: 1er janvier 201131).
 Loi promulguée par le Conseil d'Etat le 21 mai 2010.
 
-23)
+29)
 
-Introduit par L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
-Introduit par L du 26 avril 2016 (FO 2016 N° 19) avec effet au 1er janvier 2017
-25) RLN II 3
-26) FO 1994 N° 12
-27) Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
+RLN II 3
+FO 1994 N° 12
+31) Chiffre III de la L portant adoption d'une nouvelle organisation judiciaire neuchâteloise et
 adaptation (première partie) de la législation cantonale à la réforme de la justice fédérale, du
 27 janvier 2010 (FO 2010 N° 5).
-24)
+30)
 
-7
+8
