@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.22"
 title: "Verordnung über die Organisation des öffentlichen Beschaffungswesens"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/133772/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206381/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23870"
 format: "pdf"
 ---
@@ -15,11 +15,10 @@ format: "pdf"
 
 Ordonnance
 sur l’organisation des marchés publics (OOMP)
-du 05.11.2014 (état au 01.01.2015)
+du 05.11.2014 (état au 01.05.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 20, alinéa 4 et l'article 21, alinéa 1 de la loi du 20 juin 1995 sur
-l'organisation du Conseil-exécutif et de l'administration (loi d'organisation,
+vu l'article 20, alinéa 4 et l'article 21, alinéa 1 de la loi du 20 juin 1995 sur l'or ganisation du Conseil-exécutif et de l'administration (loi d'organisation,
 LOCA)1),
 sur proposition de la Direction des finances,
 arrête:
@@ -47,13 +46,11 @@ Champ d'application
 1
 La présente ordonnance s'applique aux Directions et à la Chancellerie d'Etat
 ainsi qu'aux unités administratives centralisées, régionales ou décentralisées
-qui leur sont subordonnées, à l'exception de celles qui se gèrent de façon
-autonome.
+qui leur sont subordonnées, à l'exception de celles qui se gèrent de façon autonome.
 2
 
 Elle s'applique aussi à d'autres organisations cantonales chargées de tâches
-publiques, dans la mesure où celles-ci participent à des marchés de
-l'administration cantonale.
+publiques, dans la mesure où celles-ci participent à des marchés de l'administration cantonale.
 
 1)
 
@@ -68,8 +65,7 @@ RSB 152.01
 3
 
 Elle ne s'applique pas à d'autres organisations chargées de tâches publiques,
-dont notamment les communes et les autres collectivités qui relèvent de la
-législation sur les communes, ainsi que les organisations privées chargées de
+dont notamment les communes et les autres collectivités qui relèvent de la législation sur les communes, ainsi que les organisations privées chargées de
 tâches publiques. L'offre de conseils est aussi réservée pour ces entités.
 Art. 4
 Définitions
@@ -89,34 +85,27 @@ des prestations pour l'ensemble de l'administration cantonale.
 Art. 5
 Légalité
 1
-Les achats sont réalisés conformément à la législation sur les marchés
-publics.
+Les achats sont réalisés conformément à la législation sur les marchés publics.
 2
 
 Les services d'achat respectent les principes de ladite législation, notamment
-les principes de rentabilité, de transparence, d'égalité de traitement des
-soumissionnaires et de libre accès au marché public.
+les principes de rentabilité, de transparence, d'égalité de traitement des soumissionnaires et de libre accès au marché public.
 Art. 6
 Standardisation
 1
-Les achats sont réalisés autant que possible suivant des procédures
-uniformes, ainsi qu'en vertu de spécifications fonctionnelles et de normes
-techniques uniformes.
+Les achats sont réalisés autant que possible suivant des procédures uniformes, ainsi qu'en vertu de spécifications fonctionnelles et de normes techniques uniformes.
 Art. 7
 Coopération
 1
 Dans la mesure du possible et lorsque le droit de la concurrence l'autorise,
-les achats sont groupés avec ceux d'autres services d'achat publics assez
-importants, comme par exemple ceux de la Confédération, d'autres cantons,
-de communes relativement grandes ou d'établissements cantonaux
-autonomes.
+les achats sont groupés avec ceux d'autres services d'achat publics assez importants, comme par exemple ceux de la Confédération, d'autres cantons, de
+communes relativement grandes ou d'établissements cantonaux autonomes.
 2
 
 Les services d'achat peuvent faire participer des organisations cantonales
 chargées de tâches publiques qui ne relèvent pas de la présente ordonnance à
-des achats de l'administration cantonale, si le montant des charges
-supplémentaires qui en résulte pour l'administration cantonale est inférieur à
-celui des économies qu'elle réalise grâce à cette participation.
+des achats de l'administration cantonale, si le montant des charges supplémentaires qui en résulte pour l'administration cantonale est inférieur à celui des
+économies qu'elle réalise grâce à cette participation.
 
 3
 
@@ -141,13 +130,11 @@ Art. 10
 Professionnalisme
 1
 Les achats importants ou réguliers sont en principe confiés à des personnes
-employées à cet effet, qui bénéficient d'une formation reconnue dans le
-domaine des achats.
+employées à cet effet, qui bénéficient d'une formation reconnue dans le domaine des achats.
 2
 
-Les autres personnes qui participent à des achats possèdent les
-connaissances requises sur les principes et les processus des marchés publics
-ainsi que sur les règles de conduite à observer.
+Les autres personnes qui participent à des achats possèdent les connaissances requises sur les principes et les processus des marchés publics ainsi
+que sur les règles de conduite à observer.
 3
 
 Les services d'achat veillent au perfectionnement de leur personnel.
@@ -162,20 +149,17 @@ a
 b
 
 La justification des décisions d'adjudication comprend au minimum les
-éléments suivants: soumissionnaires, prix offerts et le cas échéant
-montants finaux corrigés, ainsi que nombre de points par critère selon
-l'appel d'offres ou l'invitation.
+éléments suivants: soumissionnaires, prix offerts et le cas échéant montants finaux corrigés, ainsi que nombre de points par critère selon l'appel
+d'offres ou l'invitation.
 Les décisions suivantes sont confirmées par la signature électronique ou
 manuscrite d'au moins deux personnes lorsque le seuil de la procédure
-sur invitation est atteint: définition des exigences, adjudication,
-conclusion, modification ou résiliation du contrat.
+sur invitation est atteint: définition des exigences, adjudication, conclusion, modification ou résiliation du contrat.
 
 Art. 12
 Surveillance
 1
 Les Directions et la Chancellerie d'Etat s'assurent que les services d'achat qui
-leur sont subordonnés respectent les prescriptions relatives aux marchés
-publics.
+leur sont subordonnés respectent les prescriptions relatives aux marchés publics.
 
 731.22
 
@@ -188,19 +172,16 @@ Principe
 1
 Les achats de biens et de services sont réalisés,
 a
-b
+b*
 
 lorsque l'annexe le prévoit, de manière centralisée par la CAC;
-pour les prestations de construction, par les offices compétents de la
-Direction des travaux publics, des transports et de l'énergie (TTE) selon
-les prescriptions applicables;
+pour les prestations de construction, par les offices compétents de la Direction des travaux publics et des transports (DTT) selon les prescriptions
+applicables;
 c
-dans les autres cas, de manière décentralisée par les services
-demandeurs.
+dans les autres cas, de manière décentralisée par les services demandeurs.
 2
-Lorsque la présente ordonnance prévoit la compétence des services
-demandeurs, leurs services supérieurs peuvent transférer celle-ci à une autre
-unité administrative subordonnée.
+Lorsque la présente ordonnance prévoit la compétence des services demandeurs, leurs services supérieurs peuvent transférer celle-ci à une autre unité
+administrative subordonnée.
 Art. 14
 Compétences pour les achats centralisés
 1
@@ -215,15 +196,12 @@ b
 Les services demandeurs inscrivent les ressources financières dans leur
 budget et leur planification financière.
 c
-Les services demandeurs ou, selon les prescriptions relatives aux
-compétences en matière d'autorisation de dépenses, les services qui leur
-sont supérieurs autorisent les dépenses et commandent les différentes
-prestations. Ils supportent les risques correspondants.
+Les services demandeurs ou, selon les prescriptions relatives aux compétences en matière d'autorisation de dépenses, les services qui leur sont
+supérieurs autorisent les dépenses et commandent les différentes prestations. Ils supportent les risques correspondants.
 2
 Dans la mesure où elle est compétente, la CAC peut, avec le concours de la
 CCA, réimputer les coûts externes aux services demandeurs ou leur déléguer
-la planification et l'utilisation des ressources financières dans certains
-domaines partiels.
+la planification et l'utilisation des ressources financières dans certains domaines partiels.
 
 5
 
@@ -231,8 +209,7 @@ domaines partiels.
 
 Art. 15
 
-Détermination des besoins et des exigences en cas d'achat
-centralisé
+Détermination des besoins et des exigences en cas d'achat centralisé
 1
 En cas d'achat centralisé, les services demandeurs annoncent suffisamment
 tôt leurs besoins à la CAC, en règle générale par Direction et dans le cadre du
@@ -251,9 +228,8 @@ Elle informe sur les services qu'elle fournit.
 
 4
 
-Elle permet aux personnes compétentes des services demandeurs de
-commander les prestations de manière aussi simple et dénuée de bureaucratie
-que possible.
+Elle permet aux personnes compétentes des services demandeurs de commander les prestations de manière aussi simple et dénuée de bureaucratie que
+possible.
 5
 
 Elle édicte, avec le concours des services demandeurs, des instructions sur
@@ -270,8 +246,7 @@ b
 c
 
 s'il est nécessaire, pour couvrir des besoins spéciaux, d'acquérir des
-prestations qui ne correspondent probablement pas à un besoin de
-plusieurs unités administratives;
+prestations qui ne correspondent probablement pas à un besoin de plusieurs unités administratives;
 si la faible demande ne justifie pas un achat groupé, ou
 si la CAC ne peut pas elle-même satisfaire les besoins ou y répondre en
 temps utile.
@@ -280,11 +255,8 @@ Art. 17
 Contrats
 1
 Les services d'achat appliquent les conditions générales et les modèles de
-contrat prescrits par la CAC pour son domaine de compétence ou par le
-Bureau central de coordination des achats (BCCA), à moins que l'affaire ne
-nécessite de par sa nature la négociation de conditions spéciales. Les normes
-et standards usuels de la branche s'appliquent dans le domaine des
-constructions.
+contrat prescrits par la CAC pour son domaine de compétence ou par le Bu reau central de coordination des achats (BCCA), à moins que l'affaire ne nécessite de par sa nature la négociation de conditions spéciales. Les normes et
+standards usuels de la branche s'appliquent dans le domaine des constructions.
 
 731.22
 
@@ -305,8 +277,7 @@ Conférence cantonale des achats (CCA)
 La CCA assume en particulier les tâches suivantes:
 a
 
-Elle élabore des stratégies et d'autres principes relatifs aux marchés
-publics.
+Elle élabore des stratégies et d'autres principes relatifs aux marchés publics.
 b
 Elle contribue à l'élaboration de la législation sur les marchés publics et
 prend position sur des questions de politique et de stratégie des achats.
@@ -314,22 +285,17 @@ c
 Elle soutient l'échange d'informations et la coordination entre les services
 demandeurs, les CAC et le BCCA.
 d
-Elle édicte des instructions techniques sur l'organisation des marchés
-publics.
+Elle édicte des instructions techniques sur l'organisation des marchés publics.
 e
-Elle sert d'intermédiaire dans les conflits de compétences au sein de
-l'administration.
+Elle sert d'intermédiaire dans les conflits de compétences au sein de l'administration.
 2
-Elle se compose des responsables des CAC et du BCCA, ainsi que d'une
-représentation de chaque Direction et de la Chancellerie d'Etat.
+Elle se compose des responsables des CAC et du BCCA, ainsi que d'une représentation de chaque Direction et de la Chancellerie d'Etat.
 3
 
-Elle peut se faire assister de tiers ou de représentations d'autorités de
-surveillance, de services d'achat ou de services demandeurs.
+Elle peut se faire assister de tiers ou de représentations d'autorités de surveillance, de services d'achat ou de services demandeurs.
 4
 
-Elle peut désigner des groupes de spécialistes et leur déléguer des tâches
-relevant de son domaine.
+Elle peut désigner des groupes de spécialistes et leur déléguer des tâches relevant de son domaine.
 5
 
 La direction de la CCA incombe à l'Office d'informatique et d'organisation
@@ -343,9 +309,7 @@ a
 b
 c
 
-Il conseille les services d'achat de l'administration cantonale, d'autres
-autorités cantonales et des communes pour les questions relatives à la
-législation sur les achats et au droit des contrats dans la préparation et
+Il conseille les services d'achat de l'administration cantonale, d'autres autorités cantonales et des communes pour les questions relatives à la législation sur les achats et au droit des contrats dans la préparation et
 l'exécution de procédures d'achat.
 Il met à cet effet à disposition des modèles de document, des outils ainsi
 que des offres de formation et de perfectionnement.
@@ -362,8 +326,7 @@ des achats.
 e
 Il prépare, avec le concours de la CCA, les prises de position du canton et
 les réponses aux interventions parlementaires dans le domaine des
-achats lorsqu'elles concernent les tâches des services d'achat de
-plusieurs Directions.
+achats lorsqu'elles concernent les tâches des services d'achat de plusieurs Directions.
 f
 Il assure le secrétariat de la CCA.
 g
@@ -373,14 +336,10 @@ h
 Il informe sur son offre de prestations et sur ses activités.
 i
 Il peut exploiter, pour les services d'achat et les services demandeurs et
-avec leur concours, des systèmes d'information pour l'exécution,
-l'administration et le contrôle des achats de l'administration cantonale.
+avec leur concours, des systèmes d'information pour l'exécution, l'administration et le contrôle des achats de l'administration cantonale.
 k
-Il peut conclure des contrats avec des services d'achat extérieurs à
-l'administration cantonale pour régler l'utilisation commune de systèmes
-d'information et le traitement commun de données relatives à l'identité (p.
-ex. noms, données de contact et numéros d'identification) et aux pièces
-justificatives fournies par les soumissionnaires.
+Il peut conclure des contrats avec des services d'achat extérieurs à l'administration cantonale pour régler l'utilisation commune de systèmes d'information et le traitement commun de données relatives à l'identité (p. ex.
+noms, données de contact et numéros d'identification) et aux pièces justificatives fournies par les soumissionnaires.
 l
 Il collecte et publie des informations statistiques sur les marchés publics.
 m Il reçoit les requêtes des organisations des employeurs et des employés
@@ -438,31 +397,25 @@ leur domaine de compétence.
 Art. 21
 Collaboration et procédure en cas de désaccord
 1
-Les organes chargés des achats travaillent en partenariat dans
-l'accomplissement de leurs tâches. Ils correspondent directement entre eux.
+Les organes chargés des achats travaillent en partenariat dans l'accomplissement de leurs tâches. Ils correspondent directement entre eux.
 2
 
 Les instances de recours internes à l'administration communiquent au BCCA
 les décisions sur recours dans le domaine des achats.
 3
 
-Les CAC et le BCCA accèdent aux données du système d'informations
-financières et de simap.ch pour analyser les achats.
+Les CAC et le BCCA accèdent aux données du système d'informations financières et de simap.ch pour analyser les achats.
 
 4 Dispositions finales
 Art. 22
 Exécution
 1
-Les organes chargés des achats et les services qui leur sont supérieurs
-exécutent la présente ordonnance.
+Les organes chargés des achats et les services qui leur sont supérieurs exécutent la présente ordonnance.
 2
 
-La mise en œuvre des méthodes d'achat prévues dans la présente
-ordonnance et l'introduction des instructions, outils, processus et moyens
-informatiques correspondants s'effectuent progressivement et en fonction de la
-durée des contrats et des cycles de vie des prestations déjà achetées.
-L'ancienne répartition des compétences est maintenue tant que la mise en
-œuvre n'est pas encore intervenue.
+La mise en œuvre des méthodes d'achat prévues dans la présente ordonnance et l'introduction des instructions, outils, processus et moyens informatiques correspondants s'effectuent progressivement et en fonction de la durée
+des contrats et des cycles de vie des prestations déjà achetées. L'ancienne ré partition des compétences est maintenue tant que la mise en œuvre n'est pas
+encore intervenue.
 3
 
 Les services d'achat ont jusqu'au 1er janvier 2019 pour mettre les contrats
@@ -485,17 +438,13 @@ RSB 152.211
 
 2.
 
-Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la
-Direction de la police et des affaires militaires (Ordonnance d'organisation
+Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la police et des affaires militaires (Ordonnance d'organisation
 POM, OO POM):1)
-Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la
-Direction des finances (Ordonnance d'organisation FIN, OO FIN): 2)
-Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la
-Direction des travaux publics, des transports et de l'énergie (Ordonnance
+Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des finances (Ordonnance d'organisation FIN, OO FIN): 2)
+Ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (Ordonnance
 d'organisation TTE, OO TTE):3)
 Ordonnance du 18 mai 2005 sur le personnel (OPers): 4)
-Ordonnance fixant les émoluments de l'administration cantonale
-(Ordonnance sur les émoluments; OEmo):5)
+Ordonnance fixant les émoluments de l'administration cantonale (Ordonnance sur les émoluments; OEmo):5)
 Ordonnance du 16 octobre 2002 sur les marchés publics (OCMP): 6)
 
 3.
@@ -536,10 +485,11 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 05.11.2014
+10.03.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
+01.05.2021
 
 Elément
 
@@ -548,10 +498,13 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 13 al. 1, b
 
 première version
+modifié
 
 14-109
+21-026
 
 11
 
@@ -563,20 +516,24 @@ Elément
 Décision
 
 Texte législatif
+Art. 13 al. 1, b
 
 05.11.2014
+10.03.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2015
+01.05.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 
 14-109
+21-026
 
 1
 
