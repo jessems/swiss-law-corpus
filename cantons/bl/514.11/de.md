@@ -3,60 +3,55 @@ jurisdiction: "BL"
 number: "514.11"
 title: "Verordnung über die Investitionshilfen in der Landwirtschaft"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/8330/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/221700/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2297"
 format: "pdf"
 ---
 
-1
-
 514.11
+
+1
 
 Verordnung
 über die Investitionshilfen in der Landwirtschaft
-Vom 26. Januar 1999 (Stand 1. Januar 2014)
-
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 46 des Landwirtschaftsgesetzes vom 8. Januar 19981), beschliesst:
+Vom 26. Januar 1999 (Stand 1. Mai 2021)
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 46 des Landwirtschaftsgesetzes vom 8. Januar 19981),
+beschliesst:
 
 1 Allgemeines
 § 1
 Geltungsbereich
 1
 Diese Verordnung regelt den Vollzug des folgenden eidgenössischen und
-kantonalen Rechtes:
+kantonalen Rechts:
 a.
-Beiträge an landwirtschaftliche Gebäude
+Beiträge an landwirtschaftliche Gebäude;
 b.
-Investitionskredite
+Investitionskredite;
 c.
-Betriebshilfedarlehen
-d. * Beiträge an Projekte zur Regionalentwicklung, Vermarktung und Verarbeitung
-e. * Beiträge an Bauten gewerblicher Kleinbetriebe im Berggebiet
+Betriebshilfedarlehen;
+d. * Beiträge an Projekte zur Regionalentwicklung, Vermarktung und Verarbeitung;
+*
+e.
+Beiträge an Bauten gewerblicher Kleinbetriebe im Berggebiet.
 § 2
 Zuständigkeit und Verfahren
 1
-Das Landwirtschaftliche Zentrum Ebenrain (kurz: LZE) ist für die Durchführung zuständig, soweit die Kompetenzen nicht bei der Kommission gemäss § 3
-liegen.
+Das Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung («Der Ebenrain») ist für die Durchführung zuständig, soweit die Kompetenzen nicht bei der
+Kommission gemäss § 3 liegen. *
 2
-Gesuche um Unterstützung nach § 1 sind schriftlich an das LZE zu richten.
+Gesuche um Unterstützung nach § 1 sind schriftlich an den Ebenrain zu richten. *
 3
-Das LZE bereitet die Entscheide der Kommission vor.
+Der Ebenrain bereitet die Entscheide der Kommission vor. *
 § 3
 Investitionshilfekommission
 1
 Der Regierungsrat wählt eine Investitionshilfekommission und bestimmt die
 Präsidentin oder den Präsidenten.
-2
-Die Kommission besteht aus sieben Mitgliedern und setzt sich zusammen
-aus mindestens je
-a.
-zwei Vertreterinnen oder Vertretern der Landwirtschaft,
-b.
-eine Vertreterin oder einem Vertreter der Banken,
-c.
-einer Vertreterin oder einem Vertreter des Kantons.
-1) GS 33.73, SGS 510
+
+1) SGS 510
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -66,22 +61,31 @@ GS 33.0578
 
 514.11
 
+Die Kommission besteht aus 7 Mitgliedern und setzt sich zusammen aus mindestens je:
+a.
+2 Vertreterinnen oder Vertretern der Landwirtschaft,
+b.
+1 Vertreterin oder 1 Vertreter der Banken,
+c.
+1 Vertreterin oder 1 Vertreter des Kantons.
 3
-
-Die Kommission ist beschlussfähig, wenn mindestens vier Mitglieder anwesend sind.
+Die Kommission ist beschlussfähig, wenn mindestens 4 Mitglieder anwesend
+sind.
 4
 Mitglieder treten in den Ausstand, wenn Gesuche von Personen oder Betrieben behandelt werden, mit denen sie persönlich oder wirtschaftlich direkt verbunden sind.
+2
+
 § 4
 Zuständigkeit der Kommission
 1
 Die Kommission ist zuständig für die Gewährung von Kantonsbeiträgen sowie
-Investitionskrediten und Betriebshilfedarlehen, die zusammen und unter Berücksichtigung bestehender Kreditsalden sowie von Bundesbeiträgen 50'000
-Franken pro Fall übersteigen. *
+Investitionskrediten und Betriebshilfedarlehen, die zusammen und unter Berücksichtigung bestehender Kreditsalden sowie von Bundesbeiträgen
+CHF 50'000.– pro Fall übersteigen. *
 2
 Die Kommission entscheidet über Rückerstattungen in Zusammenhang mit
 der Zweckentfremdung landwirtschaftlicher Gebäude.
 3
-Für die Gewährung von Kantons- und Bundesbeiträgen an Bodenverbesserungen ohne wesentlichen Eingriff ins Grundbuch gilt Absatz 1 analog. *
+Für die Gewährung von Kantons- und Bundesbeiträgen an Bodenverbesserungen ohne wesentlichen Eingriff ins Grundbuch gilt Abs. 1 analog. *
 
 2 Beiträge an landwirtschaftliche Gebäude
 § 5
@@ -92,21 +96,17 @@ Recht gewährt.
 § 6
 Kantonale Leistung
 1
-Die Höhe der kantonalen Beiträge wird vom LZE jährlich aufgrund der Bedürfnisse und der finanziellen Möglichkeiten des Kantons festgelegt.
+Die Höhe der kantonalen Beiträge wird vom Ebenrain jährlich aufgrund der
+Bedürfnisse und der finanziellen Möglichkeiten des Kantons festgelegt. *
 2
-Für Remisen und Heu-/ Siloraum als Einzelelemente werden keine Beiträge
-gewährt.
+…*
 3
 Gebäude, welche die Bedingungen für besonders tierfreundliche Stallhaltungssysteme erfüllen, werden mit einem kantonalen Zusatzbeitrag in Höhe
-von 10% des entsprechenden Investitionskredites gefördert. *
-§ 7
-Publikation
-1
-Auf Grundlage von Art. 97 Absatz 3 des eidgenössischen Landwirtschaftsgesetzes vom 29. April 19981) werden Bauvorhaben für beitragsberechtigte landwirtschaftliche Gebäude im Amtsblatt veröffentlicht.
-2
-Das LZE ist zuständig für die Durchführung der Auflage und des Einspracheverfahrens.
-
-1) SR 910.1
+von 10 % des entsprechenden Investitionskredites gefördert. *
+4
+Bauliche Massnahmen und Einrichtungen zur Verwirklichung ökologischer
+Ziele im Bereich der Minderung von Ammoniakemissionen werden mit einem
+kantonalen Zusatzbeitrag in Höhe von 25 % des entsprechenden Bundesbeitrags gefördert. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -116,13 +116,20 @@ GS 33.0578
 
 514.11
 
+§ 7
+Publikation
+1
+Auf Grundlage von Art. 97 Abs. 3 des eidgenössischen Landwirtschaftsgesetzes vom 29. April 19982) werden Bauvorhaben für beitragsberechtigte landwirtschaftliche Gebäude im Amtsblatt veröffentlicht.
+2
+Der Ebenrain ist zuständig für die Durchführung der Auflage und des Einspracheverfahrens. *
 § 8
 Baubeginn
 1
-Mit den Bauarbeiten darf erst begonnen werden, wenn das LZE die schriftliche Bewilligung zum Baubeginn erteilt hat.
+Mit den Bauarbeiten darf erst begonnen werden, wenn der Ebenrain die
+schriftliche Bewilligung zum Baubeginn erteilt hat. *
 2
 An ausgeführte oder in Ausführung befindliche Bauten werden keine Beiträge
-ausgerichtet, sofern das LZE nicht eine vorgängige Bewilligung erteilt hat.
+ausgerichtet, sofern der Ebenrain nicht eine vorgängige Bewilligung erteilt hat. *
 
 3 Investitionskredite und Betriebshilfedarlehen
 § 9
@@ -139,8 +146,19 @@ Kontrollstelle ist die Kantonale Finanzkontrolle.
 4 Bodenverbesserungen ohne wesentlichen Eingriff ins Grundeigentum *
 § 10a * Grundsatz
 1
-Der Einsatz der Mittel erfolgt gemäss Verordnung vom 15. Juni 2010 1) über
+Der Einsatz der Mittel erfolgt gemäss Verordnung vom 15. Juni 20103) über
 die Durchführung von Bodenverbesserungen.
+
+2) SR 910.1
+3) SGS 515.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0578
+
+4
+
+514.11
 
 5 Projekte zur regionalen Entwicklung und gewerbliche Kleinbetriebe im
 Berggebiet *
@@ -153,17 +171,7 @@ Der Kanton gewährt die für den Bundesbeitrag erforderliche kantonale Gegenleis
 2
 An Bauten gewerblicher Kleinbetriebe im Berggebiet werden keine Beiträge
 gewährt.
-1) GS 37.133, SGS 515.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0578
-
-514.11
-
-4
 3
-
 Liegt eine Programmvereinbarung vor, sind deren Bestimmungen massgebend.
 
 6 Gemeinsame Bestimmungen *
@@ -172,9 +180,8 @@ Auszahlung Beiträge und Darlehen
 1
 Je nach Bau- oder Projektfortschritt und verfügbaren Mitteln sind Teilzahlungen möglich. *
 2
-Teilzahlungen von Beiträgen werden bis zu höchstens 80 Prozent getätigt, die
-Restzahlung erfolgt nach Abnahme des fertig gestellten Bauwerkes oder der
-Beendigung des Projektes und aufgrund der vollständigen, vom LZE genehmigten Bau- oder Projektabrechnung. *
+Teilzahlungen von Beiträgen werden bis zu höchstens 80 % getätigt. Die
+Restzahlung erfolgt nach Abnahme des fertiggestellten Bauwerks oder der Beendigung des Projekts und aufgrund der vollständigen, vom Ebenrain genehmigten Bau- oder Projektabrechnung. *
 3
 Zugesicherte Beiträge und Darlehen werden entsprechend den verfügbaren
 Mitteln ausbezahlt.
@@ -183,15 +190,22 @@ Grundbucheintrag
 1
 Im Grundbuch werden durch eine Anmerkung die Unterhalts- und Bewirtschaftungspflicht sowie die Rückerstattungspflicht sichergestellt.
 2
-Die Grundbuchämter und Fertigungsbehörden melden dem LZE vor dem
+Die Grundbuchämter und Fertigungsbehörden melden dem Ebenrain vor dem
 Grundbucheintrag Rechtsgeschäfte wie Kauf, Tausch, Schenkung, Erbteilung
-über Grundstücke, die mit einer Grundbuchanmerkung belastet sind.
+über Grundstücke, die mit einer Grundbuchanmerkung belastet sind. *
 3
-Das LZE erteilt die Bewilligung zum Grundbucheintrag des Rechtsgeschäftes.
+Der Ebenrain erteilt die Bewilligung zum Grundbucheintrag des Rechtsgeschäfts. *
 4
 Nach Ablauf der Rückerstattungsfrist löscht das Grundbuchamt die Anmerkungen von Amtes wegen.
 5
 Investitionskredite und Betriebshilfedarlehen werden soweit möglich grundpfändlich sichergestellt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0578
+
+514.11
+
+5
 § 13 *
 
 …
@@ -212,20 +226,12 @@ Investitionskredite und Betriebshilfedarlehen werden soweit möglich grundpfänd
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0578
-
-5
-
-514.11
-
 7 Schlussbestimmungen
 § 18
 Rechtsschutz
 1
 Der Rechtsschutz richtet sich nach dem Verwaltungsverfahrensgesetz vom
-13. Juni 19881).
+13. Juni 19884).
 § 19
 Übergangsbestimmungen
 1
@@ -234,12 +240,12 @@ alten Recht unterstellt.
 § 20
 Schlussbestimmungen
 1
-Die Verordnung vom 9. Juni 19982) über die Investitionshilfen in der Landwirtschaft wird aufgehoben.
+Die Verordnung vom 9. Juni 19985) über die Investitionshilfen in der Landwirtschaft wird aufgehoben.
 2
 Diese Verordnung tritt am 1. Februar 1999 in Kraft.
 
-1) GS 29.677, SGS 175
-2) GS 33.0179, SGS 514.11
+4) SGS 175
+5) GS 33.0179
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -249,8 +255,8 @@ GS 33.0578
 
 6
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -460,6 +466,126 @@ geändert
 
 GS 38.347
 
+16.03.2021
+
+01.05.2021
+
+§ 2 Abs. 1
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 2 Abs. 2
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 2 Abs. 3
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 6 Abs. 1
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 6 Abs. 2
+
+aufgehoben
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 6 Abs. 4
+
+eingefügt
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 7 Abs. 2
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 8 Abs. 1
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 8 Abs. 2
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 11 Abs. 2
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 12 Abs. 2
+
+geändert
+
+GS 2021.031
+
+16.03.2021
+
+01.05.2021
+
+§ 12 Abs. 3
+
+geändert
+
+GS 2021.031
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0578
@@ -471,7 +597,7 @@ GS 33.0578
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -509,6 +635,36 @@ eingefügt
 
 GS 37.162
 
+§ 2 Abs. 1
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
+§ 2 Abs. 2
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
+§ 2 Abs. 3
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
 § 4 Abs. 1
 
 17.12.2013
@@ -529,6 +685,26 @@ eingefügt
 
 GS 37.162
 
+§ 6 Abs. 1
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
+§ 6 Abs. 2
+
+16.03.2021
+
+01.05.2021
+
+aufgehoben
+
+GS 2021.031
+
 § 6 Abs. 3
 
 18.10.2005
@@ -538,6 +714,46 @@ GS 37.162
 geändert
 
 GS 35.704
+
+§ 6 Abs. 4
+
+16.03.2021
+
+01.05.2021
+
+eingefügt
+
+GS 2021.031
+
+§ 7 Abs. 2
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
+§ 8 Abs. 1
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
+§ 8 Abs. 2
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
 
 § 10 Abs. 1
 
@@ -628,6 +844,36 @@ GS 37.162
 geändert
 
 GS 37.162
+
+§ 11 Abs. 2
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
+§ 12 Abs. 2
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
+
+§ 12 Abs. 3
+
+16.03.2021
+
+01.05.2021
+
+geändert
+
+GS 2021.031
 
 § 13
 
