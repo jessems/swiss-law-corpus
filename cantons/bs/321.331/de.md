@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-19"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5229/show_as_json"
+version: "2021-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5265/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 19. April 2021)
+Vom 3. November 2020 (Stand 1. Mai 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -33,15 +33,7 @@ beschliesst:
 
 ###### § 3 \* …
 
-###### § 3a Einrichtungen im Sportbereich \*
-
-<sup>1</sup> … \*
-
-<sup>2</sup> Die Nutzung von Turnhallen ist für Schülerinnen und Schüler der Sekundarstufe im Rahmen des Schulsports nur für alternativen Unterricht zulässig. \*
-
-<sup>2<sup>bis</sup></sup> … \*
-
-<sup>3</sup> Die Nutzung von Turnhallen und Hallenbädern sowie Innenräumen von sonstigen Sportanlagen und Sportstadien ist für Prüfungen zur Erlangung eines Studien- oder Lehrabschlusses bei Bildungsgängen im Bereich Sport, Tanz, Bewegung und Gesundheit zulässig. \*
+###### § 3a \* …
 
 ###### § 3b \* …
 
@@ -86,7 +78,6 @@ KB 04.11.2020
 | 15.12.2020 | 21.12.2020 | § 3b Abs. 1, lit. c) | geändert | KB 19.12.2020 |
 | 15.12.2020 | 21.12.2020 | § 3c | aufgehoben | KB 19.12.2020 |
 | 19.01.2021 | 23.01.2021 | § 5 Abs. 1 | geändert | KB 20.01.2021 |
-| 24.02.2021 | 01.03.2021 | § 3a | Titel geändert | KB 27.02.2021 |
 | 24.02.2021 | 01.03.2021 | § 3a Abs. 1 | aufgehoben | KB 27.02.2021 |
 | 24.02.2021 | 01.03.2021 | § 3a Abs. 2 | geändert | KB 27.02.2021 |
 | 24.02.2021 | 01.03.2021 | § 3a Abs. 2<sup>bis</sup> | aufgehoben | KB 27.02.2021 |
@@ -99,8 +90,9 @@ KB 04.11.2020
 | 30.03.2021 | 01.04.2021 | § 3 | aufgehoben | KB 31.03.2021 |
 | 30.03.2021 | 01.04.2021 | § 3b | aufgehoben | KB 31.03.2021 |
 | 30.03.2021 | 01.04.2021 | § 5 | aufgehoben | KB 31.03.2021 |
-| 14.04.2021 | 19.04.2021 | § 3d | eingefügt | KB 17.04.2021 |
-| 14.04.2021 | 19.04.2021 | § 3d Abs. 1 | eingefügt | KB 17.04.2021 |
+| 14.04.2021 | 19.04.2021 | § 3d | eingefügt | KB 17.04.2021, KB 29.05.2021 |
+| 14.04.2021 | 19.04.2021 | § 3d Abs. 1 | geändert | KB 17.04.2021, KB 29.05.2021 |
+| 27.04.2021 | 01.05.2021 | § 3a | aufgehoben | KB 05.05.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -117,7 +109,7 @@ KB 04.11.2020
 | § 3 Abs. 2, lit. d) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
 | § 3 Abs. 2, lit. e) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
 | § 3 Abs. 3 | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
-| § 3a | 24.02.2021 | 01.03.2021 | Titel geändert | KB 27.02.2021 |
+| § 3a | 27.04.2021 | 01.05.2021 | aufgehoben | KB 05.05.2021 |
 | § 3a Abs. 1 | 24.02.2021 | 01.03.2021 | aufgehoben | KB 27.02.2021 |
 | § 3a Abs. 2 | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 3a Abs. 2<sup>bis</sup> | 24.02.2021 | 01.03.2021 | aufgehoben | KB 27.02.2021 |
@@ -126,8 +118,8 @@ KB 04.11.2020
 | § 3b Abs. 1, lit. b ) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 3b Abs. 1, lit. c) | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
 | § 3c | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
-| § 3d | 14.04.2021 | 19.04.2021 | eingefügt | KB 17.04.2021 |
-| § 3d Abs. 1 | 14.04.2021 | 19.04.2021 | eingefügt | KB 17.04.2021 |
+| § 3d | 14.04.2021 | 19.04.2021 | eingefügt | KB 17.04.2021, KB 29.05.2021 |
+| § 3d Abs. 1 | 14.04.2021 | 19.04.2021 | geändert | KB 17.04.2021, KB 29.05.2021 |
 | § 4 Abs. 2, lit. a) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 4 Abs. 2, lit. b) | 24.02.2021 | 01.03.2021 | geändert | KB 27.02.2021 |
 | § 4 Abs. 3 | 24.02.2021 | 01.03.2021 | eingefügt | KB 27.02.2021 |
@@ -138,4 +130,4 @@ KB 04.11.2020
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
-[^5]: Die Befristung für die §§ 3a - 4 wird neu bis 30. April 2021 festgelegt (RRB vom 30. 03.2021, KB 31.03.2021)
+[^5]: Die Befristung von § 4 wird neu bis 3. Juli 2021 festgelegt. (RRB vom 25.05.2021, KB 29.05.2021)
