@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210101-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210501/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 1. Januar 2021)
+vom 11. August 1999 (Stand am 1. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -709,19 +709,18 @@ Anhang 2
 | Benin | Norwegen |
 | Bosnien und Herzegowina | Österreich |
 | Bulgarien | Polen |
-| Burkina Faso | Portugal |
-| Dänemark | Rumänien |
-| Deutschland | Schweden |
-| Estland | Senegal |
-| Finnland | Serbien |
-| Frankreich | Slowakei |
-| Georgien | Slowenien |
-| Ghana | Spanien |
-| Griechenland | Tschechien |
-| Indien | Ungarn |
-| Irland | Vereinigtes Königreich |
-| Island | Zypern |
-| Italien |  |
+| Dänemark | Portugal |
+| Deutschland | Rumänien |
+| Estland | Schweden |
+| Finnland | Senegal |
+| Frankreich | Serbien |
+| Georgien | Slowakei |
+| Ghana | Slowenien |
+| Griechenland | Spanien |
+| Indien | Tschechien |
+| Irland | Ungarn |
+| Island | Vereinigtes Königreich |
+| Italien | Zypern |
 | Kosovo |  |
 | Kroatien |  |
 | Lettland |  |
@@ -729,7 +728,7 @@ Anhang 2
 | Litauen |  |
 | Luxemburg |  |
 | Malta |  |
-| Moldau (ohne Transnistrien) |  |
+| Moldova (ohne Transnistrien) |  |
 | Mongolei |  |
 | Montenegro |  |
 

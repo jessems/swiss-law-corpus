@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210101-it-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210501/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210501-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+dell’11 agosto 1999 (Stato 1° maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -712,19 +712,18 @@ Allegato 2
 | Benin | Montenegro |
 | Bosnia ed Erzegovina | Norvegia |
 | Bulgaria | Paesi Bassi |
-| Burkina Faso | Polonia |
-| Cipro | Portogallo |
-| Croazia | Regno Unito |
-| Danimarca | Repubblica Ceca |
-| Estonia | Romania |
-| Finlandia | Senegal |
-| Francia | Serbia |
-| Georgia | Slovacchia |
-| Germania | Slovenia |
-| Ghana | Spagna |
-| Grecia | Svezia |
-| India | Ungheria |
-| Irlanda |  |
+| Cipro | Polonia |
+| Croazia | Portogallo |
+| Danimarca | Regno Unito |
+| Estonia | Repubblica Ceca |
+| Finlandia | Romania |
+| Francia | Senegal |
+| Georgia | Serbia |
+| Germania | Slovacchia |
+| Ghana | Slovenia |
+| Grecia | Spagna |
+| India | Svezia |
+| Irlanda | Ungheria |
 | Islanda |  |
 | Italia |  |
 | Kosovo |  |

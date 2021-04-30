@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210101-fr-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20210501-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (Etat le 1<sup>er</sup> janvier 2021)
+du 11 août 1999 (Etat le 1<sup>er</sup> mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -699,7 +699,7 @@ Annexe 2
 
 (art. 2)
 
-# États d’origine ou de provenance exempts de persécutions
+# Etats d’origine ou de provenance exempts de persécutions
 
 | Albanie | Macédoine du Nord |
 |---|---|
@@ -709,17 +709,16 @@ Annexe 2
 | Bénin | Monténégro |
 | Bosnie et Herzégovine | Norvège |
 | Bulgarie | Pays-Bas |
-| Burkina Faso | Pologne |
-| Chypre | Portugal |
-| Croatie | Roumanie |
-| Danemark | Royaume-Uni |
-| Espagne | Sénégal |
-| Estonie | Serbie |
-| Finlande | Slovaquie |
-| France | Slovénie |
-| Géorgie | Suède |
-| Ghana | Tchéquie |
-| Grèce |  |
+| Chypre | Pologne |
+| Croatie | Portugal |
+| Danemark | Roumanie |
+| Espagne | Royaume-Uni |
+| Estonie | Sénégal |
+| Finlande | Serbie |
+| France | Slovaquie |
+| Géorgie | Slovénie |
+| Ghana | Suède |
+| Grèce | Tchéquie |
 | Hongrie |  |
 | Inde |  |
 | Irlande |  |
