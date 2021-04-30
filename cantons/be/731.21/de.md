@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "731.21"
 title: "Verordnung über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/202066/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das öffentliche Beschaffungswesen (ÖBV)
-vom 16.10.2002 (Stand 01.01.2015)
+vom 16.10.2002 (Stand 01.05.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 15 Absatz 1 des Gesetzes vom 11. Juni 2002 über das öffentliche Beschaffungswesen (ÖBG1)),
@@ -306,8 +306,8 @@ Formular für die Selbstdeklaration und weitere Nachweise nach Artikel 20,
 den allfälligen Ausschluss oder die Einschränkung von Angeboten von
 Arbeitsgemeinschaften.
 2
-Sie enthalten zudem den Hinweis, dass das kantonale beco Berner Wirtschaft
-über die am Ort der Ausführung geltenden Arbeitsschutzbestimmungen Auskunft erteilt. *
+Sie enthalten zudem den Hinweis, dass das kantonale Amt für Wirtschaft über
+die am Ort der Ausführung geltenden Arbeitsschutzbestimmungen Auskunft erteilt. *
 Art. 12
 Technische Spezifikationen
 1
@@ -847,6 +847,7 @@ Beschluss
 05.11.2014
 05.11.2014
 05.11.2014
+10.03.2021
 
 Inkrafttreten
 01.01.2003
@@ -878,6 +879,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.05.2021
 
 Element
 Erlass
@@ -909,6 +911,7 @@ Art. 40
 Art. 41
 Art. 42
 Art. 43
+Art. 11 Abs. 2
 
 Änderung
 Erstfassung
@@ -940,6 +943,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 BAG-Fundstelle
 02-72
@@ -971,6 +975,7 @@ BAG-Fundstelle
 14-109
 14-109
 14-109
+21-026
 
 17
 
@@ -984,6 +989,7 @@ Art. 7 Abs. 4
 Art. 8
 Art. 9 Abs. 1
 Art. 9 Abs. 2
+Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 15 Abs. 2
 Art. 16 Abs. 4
@@ -1016,6 +1022,7 @@ Beschluss
 26.10.2011
 02.07.2014
 02.07.2014
+10.03.2021
 26.10.2011
 02.07.2014
 12.05.2004
@@ -1047,6 +1054,7 @@ Inkrafttreten
 01.01.2012
 01.10.2014
 01.10.2014
+01.05.2021
 01.01.2012
 01.10.2014
 01.08.2004
@@ -1072,6 +1080,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -1109,6 +1118,7 @@ BAG-Fundstelle
 11-125
 14-68
 14-68
+21-026
 11-125
 14-68
 04-39
