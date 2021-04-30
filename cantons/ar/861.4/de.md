@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "861.4"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/6581/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1775"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 861.4
 
 Kaminfegertarif
-vom 23. Januar 2007 (Stand 1. April 2013)
+vom 23. Januar 2007 (Stand 1. Mai 2021)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 17 Abs. 2 der Verordnung vom 23. Oktober 1995 über den
@@ -262,20 +262,25 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.03.2013
+27.04.2021
 
 6
 
 Inkrafttreten
 01.04.2013
+01.05.2021
 
 Element
+Anhang 1
 Anhang 1
 
 Änderung
 Inhalt geändert
+Inhalt geändert
 
 Lf. Nr. / Abl.
 1250 / 2013, S. 404
+1430 / 30.04.2021
 
 Ausserrhodische Gesetzessammlung
 
@@ -284,26 +289,31 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Artikel
 Element
 Anhang 1
+Anhang 1
 
 Beschluss
 26.03.2013
+27.04.2021
 
 Inkrafttreten
 01.04.2013
+01.05.2021
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 
 Lf. Nr. / Abl.
 1250 / 2013, S. 404
+1430 / 30.04.2021
 
 7
-
-Anhang
 
 861.4
 
 Anhang: Richtzeiten
+(Stand 01.05.2021)
+
 1. Zentralheizungen
 (inkl. Abgasanlage und Verbindungswege bis zu 3 m Länge)
 Heizkessel-Leistung in kW
@@ -542,14 +552,24 @@ nach Aufwand
 Die Mehrkosten dürfen ca. 50 % der Kosten der mechanischen Reinigung
 ohne Grundtaxe betragen. In den Kosten sind der zeitliche Mehraufwand
 und das Material eingeschlossen.
-14. Stundenansatz (ohne Mehrwertsteuer)
+14. Entsorgung von Feststoffen
+–
+–
+
+bis 5 kg
+ab 5 kg
+
+4
+nach Aufwand
+
+15. Stundenansatz (ohne Mehrwertsteuer)
 Meister/Facharbeiter
 Lehrling
 
 4
 
-Fr. 78.00
-Fr. 30.80
+Fr. 81.60
+Fr. 32.20
 
-Fr. 1.30/min
-Fr. 0.51/min
+Fr. 1.36/min
+Fr. 0.53/min
