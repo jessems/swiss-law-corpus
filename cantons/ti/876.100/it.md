@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "876.100"
 title: "Decreto legislativo urgente concernente la prestazione ponte COVID"
 lang: "it"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200201/it"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206782/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33386"
 format: "pdf"
 ---
@@ -25,76 +25,88 @@ conseguenze della pandemia di coronavirus si trovano in difficoltà finanziaria 
 alle prestazioni assistenziali.
 3La prestazione ha carattere straordinario e temporaneo.
 Unità di riferimento
+1L’unità di riferimento è costituita da tutte le persone che compongono l’economia
 Art. 2
-L’unità di riferimento è costituita da tutte le persone che compongono l’economia
 domestica.
+2Dall’unità di riferimento del richiedente sono escluse tutte le persone che beneficiano di prestazioni
+sociali a copertura del fabbisogno nella misura in cui il richiedente è escluso da tale calcolo e se chi
+ne beneficia non ha un obbligo di mantenimento nei confronti del richiedente.1
 Condizioni materiali
-Art. 3
+Art. 32
 Il diritto è dato se:
 a) il richiedente e i membri dell’unità di riferimento sono domiciliati nel Cantone al momento della
 richiesta;
-b) il richiedente e i membri dell’unità di riferimento sono stati domiciliati ed effettivamente dimoranti
-nel Cantone nei tre anni precedenti alla richiesta;
-c) il richiedente è dipendente oppure indipendente e non ha ancora raggiunto l’età ordinaria di
-pensionamento;
-d) il richiedente e i membri dell’unità di riferimento non beneficiano di altre prestazioni a copertura
-del fabbisogno, e meglio indennità straordinarie di disoccupazione, assegno di prima infanzia,
-prestazione assistenziale e prestazioni complementari all’AVS/AI rispettivamente non
-beneficiano di ogni genere di indennità ai sensi della legge sull’assicurazione contro la
+b) il richiedente è domiciliato ed effettivamente dimorante nel Cantone nei tre anni precedenti alla
+richiesta;
+c) il richiedente è dipendente oppure indipendente ai sensi della legge federale su l’assicurazione
+per la vecchiaia e per i superstiti del 20 dicembre 1946 (LAVS);
+d) il richiedente e i membri dell’unità di riferimento non beneficiano di altre prestazioni a copertura del
+fabbisogno, e meglio indennità straordinarie di disoccupazione, assegno di prima infanzia,
+prestazione assistenziale e prestazioni complementari all’AVS/AI;
+e) il richiedente non beneficia di indennità ai sensi della legge sull’assicurazione contro la
 disoccupazione del 25 giugno 1982 (LADI);
-e) il reddito da lavoro lordo del richiedente è inferiore rispetto a quello del mese di febbraio 2020.
-Per le persone con attività lucrativa indipendente, è determinante l’importo del fatturato;
-f) il richiedente e i membri dell’unità di riferimento hanno un reddito disponibile inferiore ai
+f) il richiedente ha subìto una riduzione del reddito o del fatturato a causa della pandemia; per le
+persone con attività lucrativa indipendente, è determinante l’importo del fatturato;
+g) gli indipendenti devono essere attivi come tali da almeno 3 mesi rispetto alla data della richiesta;
+h) il richiedente e i membri dell’unità di riferimento hanno un reddito disponibile inferiore ai
 parametri di cui all’art. 4.
 Condizioni economiche
 1Il diritto è dato se il reddito disponibile del richiedente e dei membri dell’unità di
-Art. 4
-riferimento è inferiore a:
-a) 17’000 franchi se l’unità di riferimento è composta da 1 persona;
-b) 25’000 franchi se l’unità di riferimento è composta da 2 persone;
-c) 30’000 franchi se l’unità di riferimento è composta da 3 persone;
-d) 35’000 franchi se l’unità di riferimento è composta da 4 persone;
-e) 40’000 franchi se l’unità di riferimento è composta da 5 persone;
-f) 4’000 franchi per ogni persona supplementare dell’unità di riferimento.
+Art. 43
+riferimento è inferiore alle soglie stabilite dalla legge sull’armonizzazione e il coordinamento delle
+prestazioni sociali del 5 giugno 2000 (LAPS):
+a) 17’739 franchi se l’unità di riferimento è composta da 1 persona;
+b) 26’476 franchi se l’unità di riferimento è composta da 2 persone;
+c) 32’988 franchi se l’unità di riferimento è composta da 3 persone;
+d) 37’967 franchi se l’unità di riferimento è composta da 4 persone;
+e) 42’930 franchi se l’unità di riferimento è composta da 5 persone;
+f) 4’962 franchi per ogni persona supplementare dell’unità di riferimento.
 2Il reddito disponibile risulta dalla somma dei redditi del richiedente e dei membri dell’unità di
 riferimento (redditi computabili) dedotta la somma delle spese del richiedente e dei membri dell’unità
-di riferimento (spese riconosciute) al momento della richiesta. Per la sostanza immobiliare è
-applicabile l’ultima notifica di tassazione cresciuta in giudicato.
-3Quali redditi computabili si considerano:
-a) il reddito lordo da lavoro;
-b) ogni altra entrata compresi gli alimenti percepiti, o prestazione sostitutiva di reddito compresi i
-contributi o gli aiuti erogati da enti, associazioni o fondazioni;
-c) al reddito è aggiunta la sostanza netta (senza considerare un’eventuale sostanza netta
-dell’abitazione primaria), dedotti 20’000 franchi per ogni persona che compone l’unità di
-riferimento.
-4Sono riconosciute le seguenti spese:
+di riferimento (spese riconosciute) al momento della richiesta.
+Cpv. introdotto dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
+Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
+3 Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
+1
+2
+
 1
 
 876.100
+3Quali redditi computabili si considerano:
+
 a)
 b)
-c)
-d)
 
-gli oneri sociali dovuti;
-la spesa per l’alloggio (pigione e spese accessorie mensili);
-i premi per l’assicurazione contro le malattie;
-gli alimenti dovuti ed effettivamente pagati.
-
+il reddito lordo da lavoro;
+ogni altra entrata compresi gli alimenti percepiti, o prestazione sostitutiva di reddito compresi i
+contributi o gli aiuti erogati da enti, associazioni o fondazioni;
+c) al reddito è aggiunta la sostanza netta nella misura di 1/15. Da questo importo viene dedotto,
+a titolo di franchigia, un importo di 10’000 franchi per le unità di riferimento composte da una
+sola persona e di 15’000 franchi per le unità di riferimento composte da più persone. La
+sostanza netta viene calcolata sulla base di quella indicata nell’ultima notifica di tassazione
+cresciuta in giudicato.
+4Sono riconosciute le seguenti spese:
+a) gli oneri sociali dovuti;
+b) la spesa per l’alloggio (per gli inquilini la pigione e le spese accessorie mensili; per i proprietari
+gli interessi ipotecari sull’abitazione primaria);
+c) i premi per l’assicurazione contro le malattie al netto della Riduzione individuale dei premi
+dell’assicurazione malattie (RIPAM);
+d) gli alimenti dovuti ed effettivamente pagati.
 Organo di esecuzione e procedura
-1La persona che rivendica la prestazione presenta mensilmente una richiesta scritta al
+1La persona che richiede la prestazione presenta mensilmente una richiesta scritta al
 Art. 5
-suo Comune di domicilio. Il Comune si pronuncia sulla richiesta mediante decisione.
+suo Comune di domicilio, al più tardi entro il termine perentorio della fine del mese successivo. Il
+Comune si pronuncia sulla richiesta mediante decisione.4
 2Il richiedente e i membri dell’unità di riferimento sono tenuti a collaborare all’accertamento della
 situazione e a fornire la documentazione richiesta.
 3La prestazione è versata al richiedente su conto postale o bancario.
 Importo massimo e durata massima
 1L’importo della prestazione corrisponde alla lacuna di reddito annua, convertita in
-Art. 6
-mensilità, ma al massimo a 1’000 franchi al mese per il primo componente dell’unità di riferimento
-e 500 franchi al mese per ogni ulteriore componente.
-2La prestazione, a carattere mensile, può essere concessa al massimo tre volte nel periodo di durata
-del presente decreto legislativo.
+Art. 65
+mensilità, ma al massimo a 2’000 franchi al mese per il primo componente dell’unità di riferimento
+e 800 franchi al mese per ogni ulteriore componente.
+2La prestazione può essere concessa mensilmente.
 Imposizione fiscale
 Art. 7
 La prestazione di fabbisogno non è soggetta all’imposta sul reddito.
@@ -123,29 +135,35 @@ Rimedi giuridici
 Art. 11
 resa dal Comune. Il reclamo è da inoltrare entro 30 giorni dall’intimazione al Comune che ha
 pronunciato la decisione.
+4
+5
+
+2
+
+Cpv. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
+Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
+
+876.100
 2Contro la decisione su reclamo pronunciata dal Comune è data facoltà di ricorso al Tribunale
 cantonale delle assicurazioni entro il termine di 30 giorni dall’intimazione.
 3È applicabile la legge di procedura per le cause davanti al Tribunale cantonale delle assicurazioni
 del 23 giugno 2008 (Lptca).
+
 Diritto suppletorio
-Art. 12
-Per quanto non disposto nel presente decreto legislativo, sono applicabili le disposizioni
-della legge sull’armonizzazione e il coordinamento delle prestazioni sociali del 5 giugno 2000 (Laps)
-e del relativo regolamento.
+Art. 126 Per quanto non disposto nel presente decreto legislativo, sono applicabili le disposizioni
+della LAPS e del relativo regolamento.
 Entrata in vigore
 1Il presente decreto legislativo, giudicato di natura urgente, è pubblicato nel Bollettino
 Art. 13
 ufficiale delle leggi.
-
-2
-
-876.100
-2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.1
-3Il presente decreto legislativo decade quattro mesi dopo l’entrata in vigore.
-
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore.7
+3Il presente decreto legislativo decade il 31 dicembre 2021.8
 Pubblicato nel BU 2021, 66.
 
-1
-
+Art. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
 Entrata in vigore: 1 marzo 2021 - BU 2021, 66.
+8 Cpv. modificato dal DL 31.5.2021; in vigore dal 1.5.2021 - BU 2021, 179.
+6
+7
+
 3
