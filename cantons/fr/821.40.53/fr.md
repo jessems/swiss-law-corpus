@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "fr"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192071/fr"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
 
 821.40.53
 Ordonnance pour le soutien à la relance du commerce local
-du 16.11.2020 (version entrée en vigueur le 24.11.2020)
+du 16.11.2020 (version entrée en vigueur le 01.05.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 14 octobre 2020 approuvant les mesures urgentes du Conseil
@@ -107,15 +107,14 @@ Il n'existe pas de droit à l'obtention de bons d'achat.
 Art. 5
 Bons d'achat – Durée et limitation
 1
-Les bons d'achat sont valables jusqu'au 30 juin 2021.
+Les bons d'achat sont valables jusqu'au 31 décembre 2021.
 2
 Ils ne sont pas valables:
 a) pour les achats effectués en ligne;
 b) pour les prestations prescrites sur ordonnance médicale et remboursées
 par l'assurance-maladie.
 3
-Le Conseil d'Etat peut décider de prolonger la durée de validité des bons
-d'achat, au maximum jusqu'au 31 décembre 2021.
+…
 Art. 6
 Gestion de la plate-forme en ligne
 1
@@ -133,7 +132,7 @@ Art. 8
 Dispositions transitoires
 1
 Les bons d'achat acquis sur la plate-forme en ligne avant le 30 septembre
-2020 et avec 20 % de rabais demeurent valables jusqu'au 30 juin 2021.
+2020 et avec 20 % de rabais demeurent valables jusqu'au 31 décembre 2021.
 Art. 9
 Durée de validité
 1
@@ -150,38 +149,68 @@ Adoption
 Elément touché
 
 16.11.2020
+20.04.2021
+20.04.2021
+20.04.2021
 
 Acte
+Art. 5 al. 1
+Art. 5 al. 3
+Art. 8 al. 1
 
 Type de
 modification
 acte de base
+modifié
+abrogé
+modifié
 
 Entrée en
 vigueur
 24.11.2020
+01.05.2021
+01.05.2021
+01.05.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.11.2020
+01.05.2021
+01.05.2021
+01.05.2021
 
 Source (ROF depuis 2002)
 
 2020_158
+2021_047
+2021_047
+2021_047
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 1
+Art. 5 al. 3
+Art. 8 al. 1
 
 Type de
 modification
 acte de base
+modifié
+abrogé
+modifié
 
 Adoption
 16.11.2020
+20.04.2021
+20.04.2021
+20.04.2021
 
 4
 
 2020_158
+2021_047
+2021_047
+2021_047

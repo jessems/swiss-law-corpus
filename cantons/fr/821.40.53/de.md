@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.53"
 title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "de"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192071/de"
+version: "2021-05-01"
+source: "https://www.lexfind.ch/tolv/206392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.53
 Verordnung zur Unterstützung der Wiederankurbelung des
 lokalen Handels
-vom 16.11.2020 (Fassung in Kraft getreten am 24.11.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.05.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie;
@@ -107,15 +107,14 @@ Es besteht kein Anspruch auf Gutscheine.
 Art. 5
 Gutscheine – Dauer und Beschränkungen
 1
-Die Gutscheine sind gültig bis am 30. Juni 2021.
+Die Gutscheine sind gültig bis am 31. Dezember 2021.
 2
 Sie gelten nicht für:
 a) Online-Einkäufe;
 b) Leistungen auf ärztliche Verordnung, die von der Krankenversicherung
 rückerstattet werden.
 3
-Der Staatsrat kann beschliessen, die Gültigkeitsdauer der Gutscheine bis
-längstens am 31. Dezember 2021 zu verlängern.
+…
 Art. 6
 Betreiben der Online-Plattform
 1
@@ -140,7 +139,8 @@ Art. 8
 Übergangsbestimmungen
 1
 Die Gutscheine, die auf der Online-Plattform vor dem 30. September 2020
-mit einem Rabatt von 20 % erworben wurden, bleiben bis 30. Juni 2021 gültig.
+mit einem Rabatt von 20 % erworben wurden, bleiben bis 31. Dezember
+2021 gültig.
 Art. 9
 Geltungsdauer
 1
@@ -155,29 +155,63 @@ COVID-19, Unterstützung der Wiederankurbelung des lokalen Handels – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 16.11.2020
+20.04.2021
+20.04.2021
+20.04.2021
 
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
+Art. 5 Abs. 3
+Art. 8 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+geändert
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 24.11.2020
+01.05.2021
+01.05.2021
+01.05.2021
+
+Quelle (ASF seit 2002)
 2020_158
+2021_047
+2021_047
+2021_047
+
+Inkrafttreten
+24.11.2020
+01.05.2021
+01.05.2021
+01.05.2021
+
+Quelle (ASF seit 2002)
+2020_158
+2021_047
+2021_047
+2021_047
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 1
+Art. 5 Abs. 3
+Art. 8 Abs. 1
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+geändert
 
 Beschluss
 16.11.2020
+20.04.2021
+20.04.2021
+20.04.2021
 
 5
-
-Inkrafttreten Quelle (ASF seit 2002)
-24.11.2020
-2020_158
