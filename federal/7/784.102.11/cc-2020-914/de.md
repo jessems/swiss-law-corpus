@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/914"
 title: "Verordnung des BAKOM vom 18. November 2020 über die Nutzung des Funkfrequenzspektrums (VVNF)"
 short: "VVNF"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210101-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/914/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2020-914-20210501-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAKOM<br>über die Nutzung des Funkfrequenzspektrums
 
 (VVNF)
 
-vom 18. November 2020 (Stand am 1. Januar 2021)
+vom 18. November 2020 (Stand am 1. Mai 2021)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -140,7 +140,9 @@ Anhang 1
 
 (Art. 1 Abs. 1)
 
-# Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind[^6]
+# Frequenznutzungen, für die keine Konzession, keine vorgängige Meldung und kein Fähigkeitszeugnis nach Artikel 8 Absatz 2 Buchstaben a, b und d VNF erforderlich sind<sup>[^6]</sup>
+
+Fassung 2 vom 23. März 2021
 
 Anhang 2
 
@@ -268,6 +270,6 @@ Anhang 5
 [^2]: SR 784.106
 [^3]: SR 784.10
 [^4]: SR 784.104
-[^5]: [AS 2007 1023 7087, 2009 1089 4231, 2011 5267, 2012 6573, 2015 2775 4979, 2016 1685, 2017 3203 7145, 2018 2689, 2019 989 2573 4247, 2020 1223 3565]
-[^6]: Der Text von Anhang 1 wird weder in der AS noch in der SR publiziert. Er kann beim Bundesamt für Kommunikation (BAKOM), Sektion KF-FK, Zukunftstrasse 44, Postfach 256, 2501 Biel kostenlos bestellt oder unter www.bakom.admin.ch > Frequenzen und Antennen > Frequenznutzung mit oder ohne Konzessionen eingesehen werden.
+[^5]: [AS 2007 1023, 7087; 2009 1089, 4231; 2011 5267; 2012 6573; 2015 2775, 4979; 2016 1685; 2017 3203, 7145; 2018 2689; 2019 989, 2573, 4247; 2020 1223, 3565]
+[^6]: Der Text von Anhang 1 wird in der AS und in der SR per Verwies publiziert (Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 – SR 170.512). Er kann beim Bundesamt für Kommunikation (BAKOM), Sektion KF-FK, Zukunftstrasse 44, Postfach 256, 2501 Biel kostenlos bestellt oder unter www.bakom.admin.ch > Frequenzen und Antennen > Frequenznutzung mit oder ohne Konzessionen eingesehen werden.
 [^7]: Der Text der Prüfungsvorschriften kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel oder unter www.bakom.admin.ch > Frequenzen und Antennen > Funkerprüfungen bezogen werden.
