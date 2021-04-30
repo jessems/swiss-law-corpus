@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.112"
 title: "Finanzreglement der Universität Zürich"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/415.112-067.html"
+version: "2021-05-01"
+source: "https://zh.odat.ch/cc/415.112-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23202"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,9 +26,16 @@ Für die Haushaltsführung der Universität gelten die Vorschriften des Gesetzes
 
 Universitätsrat und Universitätsleitung können im Rahmen des Gesetzes ihre Zuständigkeiten ganz oder teilweise an ihnen nachgeordnete Stellen delegieren.
 
-###### § 3 Genehmigung
+###### § 3[^3] Ausführungsreglement
 
-Der Universitätsrat genehmigt die durch die Universitätsleitung erlassenden Regelungen, soweit das Finanzreglement nichts anderes vorsieht.
+<sup>1</sup> Die Universitätsleitung erlässt ein Reglement mit Ausführungsvorschriften zum Finanzrecht der Universität. Dieses regelt insbesondere:
+
+- a. die Planung und Berichterstattung,
+- b. die Finanzkompetenzen,
+- c. die Verwertung von geistigem Eigentum,
+- d. die Beteiligungen.
+
+<sup>2</sup> Das Ausführungsreglement untersteht der Genehmigung durch den Universitätsrat.
 
 # 2. Abschnitt: Rechnungswesen
 
@@ -115,19 +122,22 @@ Die Einnahmen der Universität setzen sich insbesondere zusammen aus:
 
 <sup>3</sup> Erbschaften können von der Universität als eingesetzter Erbin angenommen werden.
 
-<sup>4</sup> Forschungs- und Lehrbeiträge, Zuwendungen und Erbschaften sowie Einnahmen aus Forschungskooperationen werden in der separaten Rechnung geführt. Eine allfällige Verzinsung erfolgt gemäss § 28 der Finanzcontrollingverordnung vom 5. März 2008 (FCV)[^3] oder gestützt auf eine Vereinbarung zwischen Universität und Finanzdirektion des Kantons Zürich.
+<sup>4</sup> Forschungs- und Lehrbeiträge, Zuwendungen und Erbschaften sowie Einnahmen aus Forschungskooperationen werden in der separaten Rechnung geführt. Eine allfällige Verzinsung erfolgt gemäss § 28 der Finanzcontrollingverordnung vom 5. März 2008 (FCV)[^4] oder gestützt auf eine Vereinbarung zwischen Universität und Finanzdirektion des Kantons Zürich.
 
 <sup>5</sup> Die Universitätsleitung regelt die Einzelheiten.
 
 ## B. Zuständigkeiten, Kalkulation und Eigentumsverhältnisse
 
-###### § 14 Genehmigungs- und Meldepflicht
+###### § 14[^3] Genehmigungs- und Meldepflicht
 
-<sup>1</sup> Der Universitätsrat genehmigt die Rechtsgeschäfte, die jährliche Einnahmen von mehr als Fr. 1 000 000 zur Folge haben oder besondere Bedingungen oder Auflagen vorsehen.
+<sup>1</sup> Der Universitätsrat genehmigt Rechtsgeschäfte
+
+- a. mit Einnahmen von insgesamt mehr als Fr. 3 000 000,
+- b. mit besonderen Bedingungen und Auflagen.
 
 <sup>2</sup> Die Universitätsleitung genehmigt die übrigen Rechtsgeschäfte, die den Einnahmen gemäss § 10 lit. d–f zugrunde liegen.
 
-<sup>3</sup> Forschungsbeiträge von Institutionen der Forschungsförderung, die vom Universitätsrat anerkannt sind und keine Rechte an den Forschungsergebnissen beanspruchen, unterliegen nicht der Genehmigungspflicht. Sie sind bei Einnahmen von jährlich mehr als Fr. 1 000 000 dem Universitätsrat zur Kenntnisnahme zu unterbreiten.
+<sup>3</sup> Forschungsbeiträge von Institutionen der Forschungsförderung, die vom Universitätsrat anerkannt sind und keine Rechte an den Forschungsergebnissen beanspruchen, unterstehen nicht der Genehmigungspflicht. Sie sind bei Einnahmen von insgesamt mehr als Fr. 3 000 000 dem Universitätsrat zur Kenntnisnahme zu unterbreiten.
 
 <sup>4</sup> Betrifft die Zuwendung oder Erbschaft eine Liegenschaft, so holt die Universität vor deren Annahme eine Stellungnahme der Finanzdirektion ein.
 
@@ -150,7 +160,7 @@ Die Einnahmen der Universität setzen sich insbesondere zusammen aus:
 
 <sup>1</sup> Güter, die durch Einnahmen gemäss § 10 lit. a–f finanziert werden, sind Eigentum der Universität, soweit gesetzlich oder vertraglich nichts anderes vorgesehen ist.
 
-<sup>2</sup> Für Erfindungen und urheberrechtlich geschützte Werke gelten die Bestimmungen der Personalverordnung der Universität vom 5. November 1999[^4].
+<sup>2</sup> Für Erfindungen und urheberrechtlich geschützte Werke gelten die Bestimmungen der Personalverordnung der Universität vom 5. November 1999[^5].
 
 # 4. Abschnitt: Ausgaben
 
@@ -158,15 +168,15 @@ Die Einnahmen der Universität setzen sich insbesondere zusammen aus:
 
 ###### § 17 Ausgabenkompetenzen
 
-<sup>1</sup> Die Ausgabenkompetenz des Universitätsrats entspricht jener des Regierungsrates, die der Universitätsleitung jener der Direktionen.
+<sup>1</sup> Die Ausgabenkompetenz des Universitätsrates entspricht jener des Regierungsrates, die der Universitätsleitung jener der Direktionen.
 
-<sup>2</sup> Die Ausgabenkompetenz der Universitätsleitung richtet sich nach § 39 FCV[^3].
+<sup>2</sup> Die Ausgabenkompetenz der Universitätsleitung richtet sich nach § 39 FCV[^4].
 
 ## B. Beteiligungen
 
 ###### § 18 Arten
 
-Beteiligungen der Universität an juristischen Personen des öffentlichen und privaten Rechts und an Gesellschaften gemäss § 6a des Universitätsgesetzes vom 15. März 1998 (UniG)[^5] können unmittelbar am Eigenkapital oder mittelbar durch Optionsrechte auf Anteile am Eigenkapital erfolgen.
+Beteiligungen der Universität an juristischen Personen des öffentlichen und privaten Rechts und an Gesellschaften gemäss § 6 a des Universitätsgesetzes vom 15. März 1998 (UniG)[^6] können unmittelbar am Eigenkapital oder mittelbar durch Optionsrechte auf Anteile am Eigenkapital erfolgen.
 
 ###### § 19 Zuständigkeit
 
@@ -194,7 +204,7 @@ Beteiligungen der Universität an juristischen Personen des öffentlichen und pr
 
 <sup>3</sup> Als zweckgebundene Reserven gelten Mittel, die nur für bestimmte Projekte oder Ziele ausgegeben werden können.
 
-<sup>4</sup> Als freie Reserven gelten Mittel, die für Ausgaben zu universitären Zwecken im Sinne von § 2 UniG[^5] oder zur Verlustdeckung eingesetzt werden können.
+<sup>4</sup> Als freie Reserven gelten Mittel, die für Ausgaben zu universitären Zwecken im Sinne von § 2 UniG[^6] oder zur Verlustdeckung eingesetzt werden können.
 
 ## B. Gewinnverwendung und Verlustdeckung im Bereich der strategischen Forschungsförderung und der separaten Rechnung
 
@@ -212,7 +222,7 @@ Beteiligungen der Universität an juristischen Personen des öffentlichen und pr
 
 <sup>1</sup> Verbleibt bei Projekten der separaten Rechnung nach deren Beendigung ein Überschuss, wird dieser zur Deckung allfälliger Verluste anderer Vorhaben der Projektleitung verwendet. Vorbehalten bleiben anderslautende vertragliche Vereinbarungen.
 
-<sup>2</sup> Ein darüber hinaus verbleibender Überschuss kann von der Projektleitung im Rahmen der Gewinnverwendung oder Verlustdeckung gemäss § 21 für universitäre Zwecke im Sinne von § 2 UniG[^5] verwendet oder als Reserve für zukünftige Projekte zugewiesen werden. Die Universitätsleitung legt fest, ab welcher Höhe die Verwendung des Überschusses ihrer Genehmigung bedarf.
+<sup>2</sup> Ein darüber hinaus verbleibender Überschuss kann von der Projektleitung im Rahmen der Gewinnverwendung oder Verlustdeckung gemäss § 21 für universitäre Zwecke im Sinne von § 2 UniG[^6] verwendet oder als Reserve für zukünftige Projekte zugewiesen werden. Die Universitätsleitung legt fest, ab welcher Höhe die Verwendung des Überschusses ihrer Genehmigung bedarf.
 
 <sup>3</sup> Die Projektrechnung darf zum Projektabschluss nur in Ausnahmefällen einen negativen Saldo aufweisen. Wenn dieser nicht von der Projektleitung gedeckt werden kann, unterbreitet sie der Universitätsleitung einen mit den zuständigen Organisationseinheiten ausgearbeiteten Antrag zur Verlustdeckung zur Genehmigung.
 
@@ -238,11 +248,12 @@ Einnahmen sowie allfällige Überschüsse und Verluste aus laufenden Dienstleist
 
 ###### § 27 Inkrafttreten
 
-Dieses Reglement tritt nach der Genehmigung durch den Regierungsrat[^6] auf den 1. Januar 2010 in Kraft.
+Dieses Reglement tritt nach der Genehmigung durch den Regierungsrat[^7] auf den 1. Januar 2010 in Kraft.
 
 [^1]: OS 64, 875.
 [^2]: LS 611.
-[^3]: LS 611.2.
-[^4]: LS 415.21.
-[^5]: LS 415.11.
-[^6]: Vom Regierungsrat genehmigt am 9. Dezember 2009.
+[^3]: Fassung gemäss URB vom 21. Januar 2021 (OS 76, 174; ABl 2021-03-05). In Kraft seit 1. Mai 2021.
+[^4]: LS 611.2.
+[^5]: LS 415.21.
+[^6]: LS 415.11.
+[^7]: Vom Regierungsrat genehmigt am 9. Dezember 2009.
