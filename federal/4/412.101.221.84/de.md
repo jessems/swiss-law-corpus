@@ -4,8 +4,8 @@ sr: "412.101.221.84"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/658"
 title: "Verordnung des SBFI vom 23. August 2012 über die berufliche Grundbildung Strassentransportfachfrau/Strassentransportfachmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2012-658-20180101-de-xml-1.xml"
+version: "2021-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/658/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2012-658-20210501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,14 +13,14 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Strassentransportfachfrau/Strassentransportfachmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 23. August 2012 (Stand am 1. Januar 2018)
+vom 23. August 2012 (Stand am 1. Mai 2021)
 
 | 73304 | Strassentransportfachfrau EFZ/ Strassentransportfachmann EFZ Conductrice de véhicules lourds CFC/ Conducteur de véhicules lourds CFC Autista di veicoli pesanti AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4 Absatz 4 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
 verordnet:*[^4]*
 
@@ -151,20 +151,15 @@ Die fachlichen Mindestanforderungen im Sinne von Artikel 44 Absatz 1 Buchstaben 
 - a. Strassentransportfachfrau EFZ/Strassentransportfachmann EFZ mit mindestens drei Jahren beruflicher Praxis;
 - b. gelernte Lastwagenführerin/gelernter Lastwagenführer mit mindestens drei Jahren beruflicher Praxis;
 - c. eidgenössisches Fähigkeitszeugnis eines Berufs mit den notwendigen Berufskenntnissen und mit mindestens vier Jahren beruflicher Praxis im Bereich des Transports;
-- d. Abschluss einer Tertiärbildung und mindestens drei Jahren beruflicher Praxis im Bereich des Transports
+- d. Abschluss einer Tertiärbildung und mindestens drei Jahren beruflicher Praxis im Bereich des Transports.
 
 ###### Art. 11 Fahrunterricht
 
 <sup>1</sup> Der Lehrbetrieb ist für den Fahrunterricht der Lernenden verantwortlich.
 
-<sup>2</sup>
+<sup>2</sup> ...[^7]
 
-Er betraut mit dem Fahrunterricht:
-
-- a. eine Betriebsangehörige oder einen Betriebsangehörigen mit Ausbildungsbewilligung nach der Verkehrszulassungsverordnung vom 27. Oktober 1976 (VZV)[^7]; oder
-- b. eine Fahrlehrerin oder einen Fahrlehrer.
-
-<sup>3</sup> Lernfahrten richten sich nach der VZV.
+<sup>3</sup> Lernfahrten richten sich nach Artikel 15 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^8] und Artikel 150 Absatz 6 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^9].[^10]
 
 <sup>4</sup> Die Kosten für den Fahrunterricht sowie die erste Führerprüfung jeder Kategorie übernimmt der Lehrbetrieb.
 
@@ -223,8 +218,8 @@ Eine lernende Person muss zudem vor dem 15. April im Jahr des Qualifikationsverf
 - b. die Staplerprüfung;
 - c.
   die Prüfungen über die Beförderung gefährlicher Güter nach:
-  - 1. der Verordnung vom 29. November 2002[^8] über die Beförderung gefährlicher Güter auf der Strasse (SDR),
-  - 2. dem Europäischen Übereinkommen vom 30. September 1957<sup>[^9]</sup> über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR).
+  - 1. der Verordnung vom 29. November 2002[^11] über die Beförderung gefährlicher Güter auf der Strasse (SDR),
+  - 2. dem Europäischen Übereinkommen vom 30. September 1957<sup>[^12]</sup> über die internationale Beförderung gefährlicher Güter auf der Strasse (ADR).
 
 ###### Art. 16 Gegenstand der Qualifikationsverfahren
 
@@ -238,7 +233,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualif
 
 - a. Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 12–16 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
 - b. Berufskenntnisse, im Umfang von 5 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^13] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -272,7 +267,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 ###### Art. 20 Spezialfall
 
-<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote. Personen mit einem Fähigkeitsausweis gemäss der Chauffeurzulassungsverordnung vom 15. Juni 2007 (CZV)[^11] haben das Qualifikationsverfahren vollständig abzulegen.
+<sup>1</sup> Hat eine lernende Person die Vorbildung ausserhalb der geregelten beruflichen Grundbildung erworben und die Abschlussprüfung nach dieser Verordnung absolviert, so entfällt die Erfahrungsnote. Personen mit einem Fähigkeitsausweis gemäss der Chauffeurzulassungsverordnung vom 15. Juni 2007 (CZV)[^14] haben das Qualifikationsverfahren vollständig abzulegen.
 
 <sup>2</sup>
 
@@ -329,8 +324,8 @@ Sie hat folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 17. September 2003[^12] über die Ausbildung und die Lehrabschlussprüfung gelernte Lastwagenführerin/gelernter Lastwagenführer;
-- b. der Lehrplan vom 17. September 2003[^13] für den beruflichen Unterricht gelernte Lastwagenführerin/gelernter Lastwagenführer.
+- a. das Reglement vom 17. September 2003[^15] über die Ausbildung und die Lehrabschlussprüfung gelernte Lastwagenführerin/gelernter Lastwagenführer;
+- b. der Lehrplan vom 17. September 2003[^16] für den beruflichen Unterricht gelernte Lastwagenführerin/gelernter Lastwagenführer.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 12. Januar 1995 über die Einführungskurse für gelernte Lastwagenführerin/gelernter Lastwagenführer wird widerrufen.
 
@@ -352,10 +347,13 @@ Es werden aufgehoben:
 [^4]: Fassung gemäss Ziff. I 133 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^5]: Fassung gemäss Ziff. II 133 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^6]: SR 412.101.241
-[^7]: SR 741.51
-[^8]: SR 741.621
-[^9]: SR 0.741.621
-[^10]: SR 412.101.241
-[^11]: SR 741.521
-[^12]: BBl 2003 7079
-[^13]: BBl 2003 7079
+[^7]: Aufgehoben durch Ziff. I der V des SBFI vom 26. März 2021, mit Wirkung seit 1. Mai 2021 (AS 2021 179).
+[^8]: SR 741.01
+[^9]: SR 741.51
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 26. März 2021, in Kraft seit 1. Mai 2021 (AS 2021 179).
+[^11]: SR 741.621
+[^12]: SR 0.741.621
+[^13]: SR 412.101.241
+[^14]: SR 741.521
+[^15]: BBl 2003 7079
+[^16]: BBl 2003 7079
