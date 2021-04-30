@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.21"
 title: "Geschäftsordnung des Synodalrates der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2019-07-01"
-source: "https://zh.odat.ch/cc/182.21-106.html"
+version: "2021-05-01"
+source: "https://zh.odat.ch/cc/182.21-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22249"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,11 +54,11 @@ Der Synodalrat beschliesst:
 
 <sup>3</sup> Ein Funktionendiagramm zeigt die Zuständigkeiten und Aufgaben von Personen und Gremien im Rahmen der internen Zusammenarbeit mit dem Generalvikariat (Anhang 3).
 
-<sup>4</sup> Über Änderungen in den Zuständigkeiten gemäss den Organigrammen und dem Funktionendiagramm (Anhänge 1–3) entscheidet der Synodalrat auf Antrag einer Ressortleiterin oder eines Ressortleiters halbjährlich.
+<sup>4</sup> Über Änderungen in den Zuständigkeiten gemäss den Organigrammen und dem Funktionendiagramm (Anhänge 1 bis 3) entscheidet der Synodalrat auf Antrag einer Ressortleiterin oder eines Ressortleiters.[^2]
 
-###### § 4 Strategische und operative Führung in den Bereichen
+###### § 4 Strategische, fachliche und personelle Führung in den Bereichen
 
-<sup>1</sup> Die strategische Führung wird in jedem Bereich von einem Leitungsgremium wahrgenommen, dessen Vorsitz jeweils die zuständige Ressortleiterin oder der zuständige Ressortleiter innehat. Im Übrigen konstituiert sich das Leitungsgremium selbst. Die operative Führung in den Bereichen obliegt den Bereichsleitenden des Synodalrates oder des Generalvikariats. \*Die Anhänge 1–3 werden nicht in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie sind erhältlich bei: Katholische Kirche im Kanton Zürich, Synodalrat, Hirschengraben 66, 8001 Zürich, Telefon 044 266 12 12, E-Mail synodalrat@zhkath.ch
+<sup>1</sup> Die strategische Führung wird in jedem Bereich von einem Leitungsgremium wahrgenommen, dessen Vorsitz jeweils die zuständige Ressortleiterin oder der zuständige Ressortleiter innehat. Im Übrigen konstituiert sich das Leitungsgremium selbst. Die fachliche und personelle Führung in den Bereichen obliegt den Bereichsleitenden des Synodalrates oder des Generalvikariats.[^2] \*Die Anhänge 1–3 werden nicht in die Zürcher Loseblattsammlung (LS) aufgenommen. Sie sind erhältlich bei: Katholische Kirche im Kanton Zürich, Synodalrat, Hirschengraben 66, 8001 Zürich, Telefon 044 266 12 12, E-Mail synodalrat@zhkath.ch
 
 <sup>2</sup> Ständigen Einsitz in die Leitungsgremien nehmen die jeweils zuständigen Ressortleiterinnen und Ressortleiter des Synodalrates, die Bereichsleitenden des Synodalrates und, bei Bereichen mit Fachverantwortung beim Generalvikar, der Generalvikar oder die zuständigen Bereichsleitenden des Generalvikariats. Letztere sind berechtigt, bei Bereichen mit Fachverantwortung beim Generalvikar Themen auf die Traktandenliste des Leitungsgremiums zu setzen. Bei Themen der Dienststellen nehmen zudem die zuständigen Dienststellenleitenden Einsitz.
 
@@ -233,7 +233,7 @@ Eine Minderheit des Synodalrates ist berechtigt, ihre Stimmabgabe unter Anführu
 
 ###### § 31 Öffentlichkeitsprinzip
 
-Die Generalsekretärin oder der Generalsekretär veröffentlicht die Beschlüsse gemäss dem kantonalen Gesetz über die Information und den Datenschutz[^2].
+Die Generalsekretärin oder der Generalsekretär veröffentlicht die Beschlüsse gemäss dem kantonalen Gesetz über die Information und den Datenschutz[^3].
 
 # 3. Abschnitt: Kommissionen, Dienststellen und Vertretungen des Synodalrates
 
@@ -289,7 +289,7 @@ Die Generalsekretärin oder der Generalsekretär führt eine aktuelle Liste säm
 
 ###### § 38 Finanzkompetenzen
 
-<sup>1</sup> Die Finanzkompetenzen des Synodalrates bestimmen sich nach der Kirchenordnung[^3] und der Finanzordnung über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft[^4]. Für im Budget enthaltene neue einmalige Ausgaben bis Fr. 50 000 für einen bestimmten Zweck werden die Finanzkompetenzen des Synodalrates unter Vorbehalt von § 18 Abs. 2 und 3 wie folgt delegiert:
+<sup>1</sup> Die Finanzkompetenzen des Synodalrates bestimmen sich nach der Kirchenordnung[^4] und der Finanzordnung über den Finanzhaushalt und den Finanzausgleich der Römisch-katholischen Körperschaft[^5]. Für im Budget enthaltene neue einmalige Ausgaben bis Fr. 50 000 für einen bestimmten Zweck werden die Finanzkompetenzen des Synodalrates unter Vorbehalt von § 18 Abs. 2 und 3 wie folgt delegiert:
 
 | Ressortleiterinnen und Ressortleiter / Generalsekretärin oder Generalsekretär | Bereichsleiterinnen und Bereichsleiter des Synodalrates | Dienststellenleiterinnen und Dienststellenleiter |
 |---|---|---|
@@ -300,6 +300,16 @@ Die Generalsekretärin oder der Generalsekretär führt eine aktuelle Liste säm
 <sup>3</sup> Die Bereichsleiterinnen oder Bereichsleiter des Synodalrates können ihre Finanzkompetenzen an Angestellte delegieren.
 
 <sup>4</sup> Vorbehalten bleiben die Bestimmungen zu Zuständigkeiten und Finanzkompetenzen von Kommissionen mit Entscheidungsbefugnissen.
+
+###### § 38a[^6] Ressortentscheide betreffend Gesuche Dritter
+
+<sup>1</sup> Entscheide, die auf ein Gesuch von Dritten hin im Rahmen der delegierten Finanzkompetenzen gemäss § 38 Abs. 1 in einem Ressort getroffen werden, sind schriftlich zu begründen. Die Mitteilung der Entscheide erfolgt gemäss § 37 Abs. 3. Sie werden im Protokoll der nächsten Sitzung des Synodalrates vermerkt.
+
+<sup>2</sup> Wird betreffend ein Gesuch von Dritten ein ablehnender Ressortentscheid getroffen, ist dieser im Protokoll der nächsten Sitzung des Synodalrates ebenfalls festzuhalten.
+
+###### § 38b[^6] Ressortentscheide unabhängig von Gesuchen Dritter
+
+Entscheide ab Fr. 10 000, die im Rahmen der delegierten Finanzkompetenzen gemäss § 38 Abs. 1 in einem Ressort getroffen werden, sind im Protokoll der nächsten Sitzung des Synodalrates zu vermerken.
 
 # 5. Abschnitt: Schlussbestimmungen
 
@@ -322,6 +332,8 @@ Dieser Erlass ersetzt die Geschäftsordnung des Synodalrates der Römisch-kathol
 <sup>3</sup> Die Richtlinien für die Organisation der kantonalen Fremdsprachigenmissionen vom 19. März 2001 werden aufgehoben.
 
 [^1]: OS 74, 443; Begründung siehe ABl 2019-07-19.
-[^2]: LS 170.4.
-[^3]: LS 182.10.
-[^4]: LS 182.25.
+[^2]: Fassung gemäss B vom 8. März 2021 (OS 76, 172; ABl 2021-03-19). In Kraft seit 1. Mai 2021.
+[^3]: LS 170.4.
+[^4]: LS 182.10.
+[^5]: LS 182.25.
+[^6]: Eingefügt durch B vom 8. März 2021 (OS 76, 172; ABl 2021-03-19). In Kraft seit 1. Mai 2021.
