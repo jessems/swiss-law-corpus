@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210426/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210426-fr-xml-1.xml"
+version: "2021-05-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210503/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210503-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 26 avril 2021)
+du 27 janvier 2021 (Etat le 3 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -248,6 +248,8 @@ Afrique du Sud
 
 Andorre
 
+Argentine
+
 Arménie
 
 Bahreïn
@@ -260,6 +262,8 @@ Brésil
 
 Bulgarie
 
+Cabo verde
+
 Canada
 
 Chili
@@ -267,6 +271,8 @@ Chili
 Chypre
 
 Croatie
+
+Egypte
 
 Estonie
 
@@ -290,13 +296,19 @@ Luxembourg
 
 Macédoine du Nord
 
+Mexique
+
 Monténégro
+
+Népal
 
 Paraguay
 
 Pays-Bas (Royaume des)
 
 Pologne
+
+Qatar
 
 Saint-Marin
 
