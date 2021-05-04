@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 51.03"
 title: "Règlement sur la brigade de sécurité et des audiences"
 lang: "fr"
-version: "2018-04-25"
-source: "https://www.lexfind.ch/tolv/201422/fr"
+version: "2021-05-05"
+source: "https://www.lexfind.ch/tolv/247167/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32049"
 format: "pdf"
 ---
 
 rsGE F 1 51.03: Règlement sur la brigade de sécurité et des audiences (RBSA)
 
-Texte en vigueur
-Nouveau règlement
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 5 mai 2021
 
 Règlement sur la brigade de
 sécurité et des audiences
@@ -67,12 +68,11 @@ d'application.
 4 Les assistants de sécurité publique de la brigade peuvent bénéficier, s’ils le souhaitent, d’une mobilité
 professionnelle entre l’office cantonal de la détention et la police, en fonction de leurs compétences et
 connaissances spécifiques et des besoins des services, et sous réserve de l'accord des hiérarchies concernées.
-Si nécessaire, ils doivent suivre des modules de spécialisation pour garantir une mise à niveau des
-compétences que requiert la nouvelle affectation.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 51.03: Règlement sur la brigade de sécurité et des audiences (RBSA)
-
+Si nécessaire, ils doivent suivre des modules de spécialisation pour garantir une mise à niveau des
+compétences que requiert la nouvelle affectation.
 Art. 5
 Serment
 Les membres du personnel prêtent serment devant le chef du département chargé de la sécurité, conformément
@@ -122,24 +122,34 @@ Recours aux armes
 suivants :
 a) lorsque le personnel de la brigade est attaqué ou menacé d'une attaque imminente;
 b) lorsqu'en présence du personnel de la brigade, un tiers est attaqué ou menacé d'une attaque imminente.
-3 Si les circonstances le permettent, l'usage d'une arme à feu est précédé d'une sommation.
+3 Si les circonstances le permettent, l'usage d'une arme à feu est précédé d'une sommation verbale. (1)
 4 La formation continue en matière de tir est obligatoire pour les assistants de sécurité publique de la brigade
 et a lieu au moins deux fois par an. La réussite lors de l'évaluation périodique de tir conditionne le port de l'arme.
 En cas d'insuffisance, des mesures sont proposées. Si l’insuffisance persiste, l’arme de service est retirée et
 l’aptitude à exercer la fonction est évaluée par le service de santé du personnel de l’Etat.
-5 Pour le surplus, un ordre de service de la brigade précise les conditions de l’usage de l’arme à feu et la
+5 En cas de doute sur l'aptitude psychologique ou physique d'un assistant de sécurité publique de la brigade à
+porter l'arme de service, celle-ci lui est retirée immédiatement. Elle ne peut lui être restituée qu'après une
+évaluation médicale.(1)
+6 Pour le surplus, un ordre de service de la brigade précise les conditions de l’usage de l’arme à feu et la
 procédure à suivre lorsque celle-ci a été engagée. L’ordre de service est coordonné avec les directives
-existantes en la matière.
+existantes en la matière.(1)
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 1 51.03: Règlement sur la brigade de sécurité et des audiences (RBSA)
+Art. 9A(1) Inventaire et stockage des armes à feu
+1 Un inventaire des armes de service et des munitions est tenu par la brigade, qui le communique à la direction
+générale.
+2 Les armes de service et les munitions sont stockées de manière sécurisée, dans des coffres fermés.
+3 Les armes sont remises au début du service armé et déposées à la fin de celui-ci, sous la responsabilité d'un
+cadre.
+Art. 9B(1) Propriété des armes à feu
+Les armes de service et les munitions sont propriété de l'Etat et le restent en tout temps.
 Art. 10
 Fouilles de personnes
 1 Dans l’exercice de leurs fonctions, les assistants de sécurité publique de la brigade peuvent procéder à la
 fouille des personnes qui se trouvent sous leur autorité, lorsque des raisons de sécurité le justifient, au sens de
 l’article 85 du code pénal suisse, du 21 décembre 1937.
-silgeneve, 2
-
-rsGE F 1 51.03: Règlement sur la brigade de sécurité et des audiences (RBSA)
 2 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et doit respecter la dignité de la
-
 personne fouillée.
 3 L'examen de l'intérieur du corps doit être effectué par un médecin ou un autre professionnel de la santé.
 4 Les personnes fouillées ne peuvent l’être que par des assistants de sécurité publique de la brigade du même
@@ -186,6 +196,9 @@ conservation des images enregistrées, en particulier :
 a) lorsqu’un membre du personnel de la brigade est victime de violences;
 b) lors d’usage de la force par le personnel de la brigade;
 c) sur requête du Ministère public ou de la police;
+Source SILGENEVE PUBLIC, 3
+
+rsGE F 1 51.03: Règlement sur la brigade de sécurité et des audiences (RBSA)
 d) lorsqu’une allégation de mauvais traitement parvient à leur connaissance, notamment sous la forme d’un
 constat de lésions traumatiques ou d’un signalement par le lésé, par un membre du personnel de la brigade
 ou par un tiers;
@@ -202,11 +215,7 @@ enregistrements sauvegardés, des visionnements effectués, de l'identité des p
 que des remises d’images aux autorités compétentes. Ces informations sont protégées par des moyens
 appropriés assurant leur confidentialité. La direction générale peut accéder à ces informations en cas de
 nécessité.
-silgeneve, 3
-
-rsGE F 1 51.03: Règlement sur la brigade de sécurité et des audiences (RBSA)
 7 Les enregistrements sont identifiés par date et événement et sont mentionnés dans le rapport afférent à
-
 l’incident.
 
 Chapitre IV
@@ -237,9 +246,10 @@ RSG
 
 Intitulé
 
-F 1 51.03 R sur la brigade de sécurité et des
-audiences
-Modification : néant
+F 1 51.03 R sur la brigade de sécurité et
+des audiences
+Modifications :
+1. n. : (d. : 9/5 >> 9/6) 9/5, 9A, 9B; n.t. : 9/3
 
 Date
 d'adoption
@@ -251,4 +261,8 @@ vigueur
 
 25.04.2018
 
-silgeneve, 4
+28.04.2021
+
+05.05.2021
+
+Source SILGENEVE PUBLIC, 4
