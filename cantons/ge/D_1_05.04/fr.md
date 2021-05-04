@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2020-08-26"
-source: "https://www.lexfind.ch/tolv/201238/fr"
+version: "2021-05-05"
+source: "https://www.lexfind.ch/tolv/206430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire ...
 
 Texte en vigueur
-Dernières modifications au 26 août 2020
+Dernières modifications au 5 mai 2021
 
 Règlement sur la planification
 financière et le contrôle
@@ -274,7 +274,7 @@ a) le Conseil d’Etat, pour :
 1° les types de charges mentionnées à l’article 33, alinéa 3, de la loi, quel que soit leur montant,
 2° les autres charges, lorsqu’elles sont inférieures au seuil de matérialité fixé par l’article 34, alinéa 2, de
 la loi;
-b) le département des finances et des ressources humaines(6), pour les charges inférieures à 20 000 francs.
+b) le département des finances et des ressources humaines (6), pour les charges inférieures à 20 000 francs.
 En cas de désaccord, le Conseil d'Etat tranche;(4)
 silgeneve, 4
 
@@ -329,7 +329,7 @@ financière de l’Etat ne sont pas inclus dans cette partie analytique. (5)
 3 La ventilation de ces programmes se base en principe sur la consommation effective des prestations de
 moyens valorisées sur la base de coût moyen ou sur des clés de répartition dont les règles sont décrites dans
 le budget et les comptes. La définition des clés de répartition doit rester stable dans le temps.
-4 Les directions générales et les offices cantonaux(7) mentionnés à l’article 37 sont responsables de l’inventaire,
+4 Les directions générales et les offices cantonaux (7) mentionnés à l’article 37 sont responsables de l’inventaire,
 de la qualité et de l’exactitude de l’information financière sur leurs prestations. Ils fournissent aux départements,
 à fin de validation, toutes les informations nécessaires sur la quantité de prestations de moyens consommées
 par les entités qui leur sont rattachées ou qui sont sous leur surveillance. La direction générale des finances de
@@ -357,7 +357,7 @@ d) les provisions, les dépréciations d’actifs et les amortissements;
 e) les intérêts financiers;
 f) les autres charges découlant de l’application des normes comptables.
 3 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits
-accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application.(2)
+accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application. (2)
 4 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat.
 Art. 26
 Exécution budgétaire sous le régime des douzièmes provisoires
@@ -452,7 +452,7 @@ l’information financière et extra-financière s’appliquant aux département
 Art. 34
 Compétences en matière de système de contrôle interne transversal
 La compétence de définir les systèmes de contrôle interne transversaux mentionnés à l’article 52 de la loi est
-déléguée aux directions générales et aux offices cantonaux (7) mentionnés à l’article 37 du présent règlement,
+déléguée aux directions générales et aux offices cantonaux(7) mentionnés à l’article 37 du présent règlement,
 chacun dans leur domaine de compétences.
 
 Chapitre VIII
@@ -506,9 +506,9 @@ humaines(6);
 b) la direction générale de l’office du personnel de l’Etat, dépendant du département des finances et des
 ressources humaines(6);
 c) l’office cantonal des bâtiments(7), dépendant du département des infrastructures(6);
-d) l’office cantonal des systèmes d’information et du numérique(7), dépendant du département des
+d) l’office cantonal des systèmes d’information et du numérique (7), dépendant du département des
 infrastructures(6).
-2 Les directions générales et les offices cantonaux (7) mentionnés à l’alinéa 1 doivent communiquer aux
+2 Les directions générales et les offices cantonaux(7) mentionnés à l’alinéa 1 doivent communiquer aux
 départements et autres entités les décisions relatives aux mécanismes financiers transversaux.
 Art. 38
 Direction générale des finances de l’Etat
@@ -636,7 +636,7 @@ Département des infrastructures(6)
 3 Le département des infrastructures (6), soit pour lui l’office cantonal du génie civil(7), est notamment responsable :
 a) de l’évaluation financière des ouvrages et infrastructures de génie civil pour les comptes et la planification
 financière. Dans ce cadre, il peut recourir à des experts externes;
-b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments (7) et
+b) de la communication à la direction générale des finances de l’Etat, à l’office cantonal des bâtiments(7) et
 aux autres départements concernés des opérations liées aux ouvrages et infrastructures de génie civil
 susceptibles d’avoir des conséquences financières sur les comptes et la planification financière;
 c) de l’inventaire des ouvrages et infrastructures de génie civil;
@@ -659,13 +659,13 @@ ANNEXE
 (5)
 
 Arborescence 2018-2023 des politiques publiques et des programmes arrêtée en application de
-l’article 12, alinéa 1
-A Autorités et gouvernance
+l’article 12, alinéa 1, et modifiée suite à la réorganisation administrative du 30 avril 2021 dans le
+respect des principes de cohérence et de comparabilité du budget de l'Etat (10)
+A Autorités et gouvernance(10)
 A01 Grand Conseil
 A02 Conseil d'Etat
 A03 Exercice des droits politiques
-A04 Développement et innovation du canton et de la région
-A05 Audit interne, transparence de l'information et égalité
+A05 Audit interne, transparence de l'information, égalité et Genève internationale
 A06 Cour des comptes
 B Etats-majors et prestations transversales
 B01 Etats-majors départementaux
@@ -711,20 +711,21 @@ H01 Sécurité publique
 H02 Privation de liberté et mesures d'encadrement
 H03 Population, droit de cité et migration
 H04 Sécurité civile et armée
-I Impôts et finances
+I Impôts et finances(10)
 I01 Impôts, taxes et droits
 I02 Production et perception des impôts
 I03 Administration de la fortune, de la dette et de la RPT
+I04 Exécution des poursuites et faillites
 J Justice
 J01 Pouvoir judiciaire
 K Santé
 K01 Réseau de soins et actions en faveur des personnes âgées
 K02 Régulation et planification sanitaire
 K03 Sécurité sanitaire, promotion de la santé et prévention
-L Marché du travail et commerce
+L Economie et emploi(10)
 L01 Réinsertion des demandeurs d'emploi
 L02 Surveillance du marché du travail et régulation du commerce
-L03 Exécution des poursuites et faillites
+L04 Promotion économique et tourisme
 M Mobilité
 M01 Transport et mobilité
 M02 Infrastructures routières et de transports publics
@@ -757,6 +758,7 @@ Modifications :
 43/2b, 43/3 phr. 1, 43/3b)
 8. a. : 27A
 9. n.t. : 5
+10. n.t. : annexe (sous-titre, lettres A, I, L)
 
 Date
 d'adoption
@@ -788,8 +790,10 @@ vigueur
 
 18.12.2019
 19.08.2020
+30.04.2021
 
 21.12.2019
 26.08.2020
+05.05.2021
 
 silgeneve, 12
