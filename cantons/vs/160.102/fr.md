@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.102"
 title: "Verordnung über die briefliche Stimmabgabe"
 lang: "fr"
-version: "2012-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.102/versions/1583/show_as_json"
+version: "2021-05-05"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.102/versions/2892/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18724"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>sur le vote par correspondance
 
-du 12.03.2008 (état 01.01.2012)
+du 12.03.2008 (état 05.05.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -67,28 +67,38 @@ arrête:
 
 <sup>1</sup> La commune fait en sorte que chaque électeur reçoit le matériel de vote dans les délais suivants:
 
-- a) pour les votations fédérales, au plus tôt quatre semaines avant le jour de la votation mais au plus tard trois semaines avant cette date;
-- b) pour l'élection du Conseil National, au plus tard dix jours avant le dimanche du scrutin;
+- a) \* pour les votations fédérales et pour l’élection du Conseil national, au plus tôt quatre semaines avant le jour de la votation mais au plus tard trois semaines avant cette date;
+- b) \* …
 - c) pour les votations et élections cantonales et communales, quinze jours au moins avant le scrutin; pour les élections au second tour et pour les élections communales de remplacement, ce délai est réduit à cinq jours.
 
 ###### Art. 7 Envoi simultané
 
-<sup>1</sup> Lorsqu'une votation fédérale et une votation cantonale ont lieu le même jour, l'envoi du matériel de vote aux citoyens est effectué simultanément, selon les délais prévus par le droit fédéral.
+<sup>1</sup> Lorsqu'un scrutin fédéral et un scrutin cantonal ou communal ont lieu le même jour, l'envoi du matériel de vote aux citoyens est effectué simultanément, selon les délais prévus par le droit fédéral. \*
 
 ###### Art. 8 Enveloppe de transmission
 
 <sup>1</sup> L'enveloppe de transmission se présente sous la forme d'une enveloppe-réponse. Elle comprend les indications suivantes:
 
-- a) le texte de l'article 282<sup>bis</sup> du Code pénal suisse, aux termes duquel "celui qui recueille, remplit ou modifie systématiquement des bulletins de vote ou qui distribue des bulletins ainsi remplis ou modifiés sera puni des arrêts ou de l'amende";
+- a) \* le texte de l'article 282<sup>bis</sup> du Code pénal suisse, aux termes duquel "celui qui recueille, remplit ou modifie systématiquement des bulletins de vote ou qui distribue des bulletins ainsi remplis ou modifiés sera puni d'une amende";
 - b) la mention selon laquelle les enveloppes de transmission non affranchies ou insuffisamment affranchies doivent être refusées par la commune;
 - c) la mention que, si l'enveloppe de transmission est postée, elle doit parvenir à la commune au plus tard le vendredi précédant le jour du scrutin;
-- d) la mention que le dépôt de l'enveloppe de transmission à la commune doit être effectué aux heures indiquées par la commune, mais au plus tard le vendredi qui précède le scrutin à 17 heures.
+- d) \* la mention que le dépôt de l'enveloppe de transmission à la commune doit être effectué aux heures indiquées par la commune, mais au plus tard le vendredi qui précède le scrutin.
 
 ###### Art. 9 Feuille de réexpédition
 
-<sup>1</sup> La feuille de réexpédition est préétablie par le canton et complétée par la commune. Outre le nom ou l'armoirie de la commune, la date et le genre du scrutin, elle doit comporter toutes les indications qui permettent d'identifier l'électeur (nom, prénom, sexe, année de naissance et adresse). Elle doit également mentionner que l'électeur doit apposer sa signature sous peine de nullité.
+<sup>1</sup> La feuille de réexpédition est préétablie par le canton et complétée par la commune. Outre le nom ou l'armoirie de la commune, la date et le genre du scrutin, elle doit comporter toutes les indications qui permettent d'identifier l'électeur (nom, prénom, sexe, année de naissance et adresse). Elle doit également mentionner que l'électeur doit apposer sa signature et coller son étiquette autocollante personnelle sous peine de nullité. Demeure réservé l’article 9a alinéa 4. \*
 
 <sup>2</sup> Une nouvelle feuille de réexpédition est établie chaque fois que le corps électoral est convoqué pour un scrutin aux urnes.
+
+###### Art. 9a \* Etiquette autocollante
+
+<sup>1</sup> Au début de la période administrative, la commune adresse à chaque citoyen des étiquettes autocollantes comprenant les données personnelles de celui-ci (nom, prénom, mention géographique). Il en va notamment de même lors de toute nouvelle inscription d'un citoyen dans le registre électoral.
+
+<sup>2</sup> Le citoyen qui vote par correspondance doit coller son étiquette autocollante personnelle sur la feuille de réexpédition, dans la case prévue à cet effet, sous peine de nullité.
+
+<sup>3</sup> Le citoyen qui a perdu ses étiquettes autocollantes personnelles peut demander, par écrit, un nouveau jeu à l'administration communale. Celle-ci peut exiger le remboursement des frais.
+
+<sup>4</sup> L’exigence de l’étiquette autocollante ne s’applique pas aux citoyens inscrits dans le registre électoral central des Suisses de l’étranger.
 
 ###### Art. 10 Carte civique
 
@@ -112,7 +122,7 @@ arrête:
 
 <sup>2</sup> Il introduit ensuite la ou les enveloppes de vote dans l'enveloppe de transmission avec, le cas échéant, la carte civique.
 
-<sup>3</sup> Il appose sa signature sur la feuille de réexpédition et, en l'absence de texte pré-imprimé, y inscrit l'adresse de l'administration communale destinataire.
+<sup>3</sup> Il appose sa signature et colle son étiquette autocollante personnelle sur la feuille de réexpédition et, en l'absence de texte pré-imprimé, y inscrit l'adresse de l'administration communale destinataire. \*
 
 <sup>4</sup> Il introduit la feuille de réexpédition dans l'enveloppe de transmission de façon à ce que l'adresse de la commune destinataire apparaisse dans la fenêtre transparente. Enfin, il ferme l'enveloppe de transmission.
 
@@ -126,7 +136,7 @@ arrête:
 
 ###### Art. 15 Dépôt à la commune
 
-<sup>1</sup> L'électeur peut exercer son vote en déposant l'enveloppe de transmission fermée directement auprès du secrétariat communal, dans l'urne scellée prévue à cet effet. Ce dépôt peut intervenir dès que le citoyen a reçu le matériel de vote et jusqu'au vendredi qui précède le scrutin, à 17 heures.
+<sup>1</sup> L'électeur peut exercer son vote en déposant l'enveloppe de transmission fermée directement auprès du secrétariat communal, dans l'urne scellée prévue à cet effet. Ce dépôt peut intervenir dès que le citoyen a reçu le matériel de vote et jusqu'au vendredi qui précède le scrutin. \*
 
 <sup>2</sup> La commune mentionne dans l'avis de convocation de l'assemblée primaire les jours et les heures durant lesquels ce dépôt peut être effectué. Ce dépôt doit être rendu possible au minimum pendant deux heures les jeudi et vendredi qui précèdent le scrutin.
 
@@ -136,7 +146,7 @@ arrête:
 
 <sup>1</sup> Les communes prévoient deux urnes, l'une destinée aux votes par correspondance, l'autre aux votes par dépôt.
 
-<sup>2</sup> Les deux urnes doivent être scellées en présence d'au moins trois membres du bureau de dépouillement avant la date prévue pour la réception des votes. Les scellés ne peuvent être levés, en cours de scrutin, qu'en présence de trois membres du bureau de dépouillement. Ceux-ci prennent les mesures utiles pour assurer l'intangibilité du matériel de vote.
+<sup>2</sup> Les deux urnes doivent être scellées en présence d'au moins trois membres du bureau de dépouillement dès l’envoi du matériel de vote aux citoyens. Les scellés ne peuvent être levés, en cours de scrutin, qu'en présence de trois membres du bureau de dépouillement. Ceux-ci prennent les mesures utiles pour assurer l'intangibilité du matériel de vote. \*
 
 <sup>3</sup> L'urne destinée à recevoir les votes par dépôt doit, pendant les heures d'ouverture de ce mode de scrutin, rester sous la surveillance constante d'une personne de l'administration communale. En dehors de ces heures, elle est conservée en lieu sûr.
 
@@ -156,7 +166,7 @@ arrête:
 
 <sup>1</sup> Pour le vote par correspondance, le président de la commune s'assure que le courrier postal est relevé par l'administration communale une dernière fois le vendredi qui précède le scrutin, après 17 heures.
 
-<sup>2</sup> Les urnes ayant servi au vote par correspondance et par dépôt à la commune sont relevées par le bureau de dépouillement avant l'ouverture du scrutin du samedi. Les urnes ne peuvent être ouvertes avant cette échéance qu'en présence de trois membres au moins du bureau de dépouillement. Le contenu de l'urne est alors mis sous pli cacheté et signé par les personnes présentes.
+<sup>2</sup> Les urnes ayant servi au vote par correspondance et par dépôt à la commune sont relevées par le bureau de dépouillement avant l'ouverture du scrutin. Les urnes ne peuvent être ouvertes avant cette échéance qu'en présence de trois membres au moins du bureau de dépouillement. Le contenu de l'urne est alors mis sous pli cacheté et signé par les personnes présentes. \*
 
 ###### Art. 19 Dépouillement partiel
 
@@ -164,7 +174,7 @@ arrête:
 
 <sup>2</sup> Les noms des citoyens ayant voté par correspondance ou par dépôt sont inscrits au registre des votants avec mention du mode de vote.
 
-<sup>3</sup> Le bureau de dépouillement est convoqué suffisamment tôt pour permettre d'achever ces opérations (dépouillement partiel) avant l'ouverture officielle du scrutin du samedi.
+<sup>3</sup> Le bureau de dépouillement est convoqué suffisamment tôt pour permettre d'achever ces opérations (dépouillement partiel) avant l'ouverture officielle du scrutin. \*
 
 <sup>4</sup> Dans les communes qui votent par sections, ces opérations sont effectuées par le bureau principal.
 
@@ -173,7 +183,7 @@ arrête:
 <sup>1</sup> Le vote par correspondance ou par dépôt à la commune est nul si:
 
 - a) l'électeur n'a pas utilisé les enveloppes de transmission et de vote officielles;
-- b) la carte civique fait défaut ou la feuille de réexpédition ne porte pas la signature manuscrite de l'électeur;
+- b) \* la carte civique fait défaut ou la feuille de réexpédition ne porte pas la signature manuscrite de l'électeur ou l’électeur n’a pas collé son étiquette autocollante personnelle sur la feuille de réexpédition. Demeure réservé l’article 9a alinéa 4;
 - c) l'enveloppe de transmission n'a pas été transmise par la poste ou n'a pas été déposée dans l'urne scellée prévue à cet effet par l'administration communale (p.ex. dépôt de l'enveloppe de transmission dans la boîte aux lettres de l'administration communale);
 - d) une enveloppe de transmission comprend le matériel de vote de plusieurs électeurs (envoi groupé);
 - e) les enveloppes de vote renferment des indications en révélant la provenance; celles-ci ne sont pas ouvertes.
@@ -188,7 +198,7 @@ arrête:
 
 <sup>1</sup> Les communes adressent à l'Economat de l'Etat leurs commandes d'enveloppes de transmission, d'enveloppes de vote et de feuilles de réexpédition.
 
-<sup>2</sup> Le canton fournit gratuitement aux communes les enveloppes de transmission et de vote ainsi que la feuille de réexpédition pour les scrutins fédéraux, cantonaux et communaux. \*
+<sup>2</sup> Le canton fournit gratuitement aux communes les enveloppes de transmission et de vote, les feuilles de réexpédition pour les scrutins fédéraux, cantonaux et communaux ainsi que les étiquettes autocollantes personnelles vierges. \*
 
 <sup>3</sup> Les feuilles de réexpédition sont préétablies par le canton et complétées par les communes. Les communes sont autorisées à établir elles-mêmes les feuilles de réexpédition en y mentionnant les indications qui figurent à l'article 9 alinéa 1.
 
@@ -210,10 +220,38 @@ RCV BO/Abl. 13/2008
 |---|---|---|---|---|
 | 12.03.2008 | 28.03.2008 | Acte législatif | première version | BO/Abl. 13/2008 |
 | 21.12.2011 | 01.01.2012 | Art. 22 al. 2 | modifié | BO/Abl. 52/2011 |
+| 10.03.2021 | 05.05.2021 | Art. 6 al. 1, a) | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 6 al. 1, b) | abrogé | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 7 al. 1 | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 8 al. 1, a) | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 8 al. 1, d) | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 9 al. 1 | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 9a | introduit | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 13 al. 3 | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 15 al. 1 | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 16 al. 2 | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 18 al. 2 | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 19 al. 3 | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 20 al. 1, b) | modifié | RO/AGS 2021-057, 2021-058 |
+| 10.03.2021 | 05.05.2021 | Art. 22 al. 2 | modifié | RO/AGS 2021-057, 2021-058 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 12.03.2008 | 28.03.2008 | première version | BO/Abl. 13/2008 |
+| Art. 6 al. 1, a) | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 6 al. 1, b) | 10.03.2021 | 05.05.2021 | abrogé | RO/AGS 2021-057, 2021-058 |
+| Art. 7 al. 1 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 8 al. 1, a) | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 8 al. 1, d) | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 9 al. 1 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 9a | 10.03.2021 | 05.05.2021 | introduit | RO/AGS 2021-057, 2021-058 |
+| Art. 13 al. 3 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 15 al. 1 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 16 al. 2 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 18 al. 2 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 19 al. 3 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
+| Art. 20 al. 1, b) | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
 | Art. 22 al. 2 | 21.12.2011 | 01.01.2012 | modifié | BO/Abl. 52/2011 |
+| Art. 22 al. 2 | 10.03.2021 | 05.05.2021 | modifié | RO/AGS 2021-057, 2021-058 |
