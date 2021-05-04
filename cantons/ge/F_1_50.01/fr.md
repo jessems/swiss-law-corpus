@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 50.01"
 title: "Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2019-07-24"
-source: "https://www.lexfind.ch/tolv/201414/fr"
+version: "2021-05-05"
+source: "https://www.lexfind.ch/tolv/218521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31492"
 format: "pdf"
 ---
 
 rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 
-Texte en vigueur
-Dernières modifications au 24 juillet 2019
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 5 mai 2021
 
 Règlement sur l'organisation des
 établissements et le statut du
@@ -68,14 +69,14 @@ Art. 3
 Personnel administratif non soumis à la loi
 1 Le personnel administratif au sens de l’article 2, alinéas 2 et 3, de la loi, est rattaché aux établissements, mais
 n’est composé ni d’agents de détention, ni du directeur de l’établissement, ni de son suppléant.
-2 Le personnel actif dans les établissements, mais non rattaché à ceux-ci, n’est pas visé par le présent
-règlement.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
+personnel actif dans les établissements, mais non rattaché à ceux-ci, n’est pas visé par le présent
+règlement.
 3 Le personnel administratif respecte les directives de sécurité déterminées par la direction de l'établissement
-
 et les obligations y afférentes.
+2 Le
 
 Chapitre II
 
@@ -136,14 +137,15 @@ règlement.
 du personnel, ainsi que les modalités de celles-ci.
 3 La direction générale détient tous les dossiers du personnel.
 Art. 9
+
 Réglementation interne des établissements
-1 La direction de l'établissement adopte, conformément aux modalités de validation et d'émission fixées par la
-direction générale, les directives, les règlements internes, les ordres de service ou les procédures de travail.
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
-2 La direction de l’établissement communique la réglementation interne à son personnel. La direction générale
+1 La direction de l'établissement adopte, conformément aux modalités de validation et d'émission fixées par la
 
+direction générale, les directives, les règlements internes, les ordres de service ou les procédures de travail.
+2 La direction de l’établissement communique la réglementation interne à son personnel. La direction générale
 vérifie que cette communication soit effective.
 Art. 10
 Conventions de collaboration et contrats de prestation de services
@@ -204,16 +206,16 @@ Principes régissant la structure interne des établissements
 1 Le directeur de l’établissement élabore l’organisation fonctionnelle et hiérarchique de l’établissement, dans
 une optique d’efficience et dans le respect des processus étatiques, des budgets alloués et des taux
 d’encadrement définis à l'article 47.
-2 Il soumet sa proposition à la direction générale, accompagnée d’un organigramme et de tout autre document
-définissant l’organisation de l’établissement, pour validation.
-Art. 17
 
-Compétences de la direction de l’établissement
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
+2 Il soumet sa proposition à la direction générale, accompagnée d’un organigramme et de tout autre document
+
+définissant l’organisation de l’établissement, pour validation.
+Compétences de la direction de l’établissement
 Compétences du directeur de l’établissement
-directeur de l’établissement est chargé de la direction et de l'administration de l’établissement,
+1 Le directeur de l’établissement est chargé de la direction et de l'administration de l’établissement,
 conformément à la loi, au présent règlement et aux instructions du département et de la direction générale.
 2 En particulier, le directeur de l’établissement :
 a) veille à l’exécution des ordres et mandats émis, dans le respect des normes en vigueur;
@@ -227,7 +229,7 @@ e) requiert, en cas d’événement grave, l’assistance de la police et des se
 Compétences du suppléant du directeur de l’établissement
 3 Le suppléant du directeur de l’établissement assiste ce dernier dans toutes les tâches qui lui incombent et le
 remplace en cas d’absence ou à sa demande.
-1 Le
+Art. 17
 
 Art. 18
 Composition et tâches du conseil de direction de l’établissement
@@ -243,9 +245,11 @@ de l’établissement.
 se réunir de manière extraordinaire, sur demande du directeur de l’établissement ou de son suppléant.
 Art. 19
 Tâches et missions du personnel pénitentiaire
-1 Le personnel pénitentiaire est chargé de la surveillance interne du bâtiment occupé par l’établissement, ainsi
-que de la surveillance externe, qui couvre l’extérieur du bâtiment occupé par l’établissement jusqu’à l’enceinte,
-y compris les cours de promenade et les chemins de ronde intérieurs et extérieurs.
+1 Le personnel pénitentiaire est chargé de :
+a) la surveillance interne du bâtiment occupé par l’établissement;
+b) la surveillance externe, qui couvre :
+1° l’extérieur du bâtiment occupé par l’établissement jusqu’à l’enceinte, y compris les cours de promenade,
+2° le chemin de ronde extérieur, l’entrée de l’établissement et la zone située devant l’entrée. (5)
 2 Le personnel pénitentiaire maintient l’ordre et la sécurité intérieure au sein de l’établissement. Il assure le
 fonctionnement quotidien de l’établissement et veille au respect des ordres de la hiérarchie.
 3 Le personnel pénitentiaire accompagne et encadre les personnes détenues dans le respect des droits
@@ -271,16 +275,15 @@ Vidéosurveillance
 Art. 21
 Principe
 Les établissements exploitent le dispositif de vidéosurveillance mis à leur disposition.
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
+
 Art. 22
 Conditions et restrictions
 1 L'utilisation d'un dispositif de vidéosurveillance est clairement signalée.
 2 L’utilisation de la vidéosurveillance pour le contrôle en temps réel des activités du personnel est interdite.
-
-silgeneve, 4
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 3 Les locaux strictement réservés au personnel, tels les bureaux, la centrale, la cafétéria, les vestiaires, les
-
 salles de repos, les locaux sanitaires ou les couloirs administratifs sans accès direct sur une zone de détention,
 ne peuvent pas être dotés de caméras de vidéosurveillance.
 4 Toutes les dispositions nécessaires sont prises afin que, dans l'accomplissement de leurs activités à leur poste
@@ -341,18 +344,17 @@ Interdiction d'accepter des avantages personnels
 1 Il est interdit aux membres du personnel pénitentiaire d'accepter pour eux-mêmes, pour autrui ou pour
 l'établissement tout avantage personnel, pour l’exécution ou l’omission d’un acte en relation avec leur activité
 professionnelle et qui est contraire à leurs devoirs ou dépend de leur pouvoir d’appréciation.
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 2 Ne constituent pas des avantages personnels :
+
 a) les avantages autorisés par le règlement de l'établissement ou convenus par contrat;
 b) les avantages de faible importance qui sont conformes aux usages sociaux.
 Art. 26
-
 Comportement à l’égard des personnes détenues
-silgeneve, 5
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 1 Le personnel pénitentiaire observe à l’égard des personnes détenues une attitude courtoise et exemplaire.
 2 Il est notamment interdit au personnel pénitentiaire :
-
 a) de vendre ou de remettre à titre personnel des produits ou objets quelconques à une personne détenue;
 b) de transmettre de la correspondance, des colis, des produits ou objets quelconques, de l’extérieur à
 l’intérieur et inversement, sans l’autorisation de la direction de l'établissement;
@@ -384,6 +386,45 @@ au sens de la disposition légale précitée.
 ce dernier, dans les cas prévus par l'article 33 de la loi d'application du code pénal suisse et d'autres lois
 fédérales en matière pénale, du 27 août 2009, l'application de l'article 305 du code pénal suisse, du 21
 décembre 1937, est réservée.
+Art. 27A(5) Port des armes à feu
+Personnel autorisé
+1 Les agents de détention dont les fonctions le nécessitent, à savoir ceux chargés de la surveillance externe
+des établissements au sens de l'article 19, alinéa 1, lettre b, chiffre 2, sont autorisés à porter des armes à feu
+pour leur service.
+2 Ils ne sont pas autorisés à porter des armes à feu dans l'établissement, ainsi que dans les espaces mentionnés
+à l'article 19, alinéa 1, lettre b, chiffre 1.
+3 Les chargés de formation au tir, ainsi que les formateurs et moniteurs de tir désignés par la direction générale,
+sont armés pour leur service lors des formations qu'ils dispensent ou qu'ils reçoivent dans l'exercice de leur
+fonction.
+Aptitude à porter l'arme à feu et formation continue
+4 Aucun membre du personnel n'est autorisé à utiliser une arme à feu pendant son service sans avoir été formé
+à son maniement.
+5 La formation continue en matière de tir est obligatoire pour le personnel mentionné aux alinéas 1 et 2 et sa
+réussite conditionne le port de l'arme.
+6 En cas de doute sur l'aptitude psychologique ou physique d'un membre du personnel à porter l'arme de
+service, celle-ci lui est retirée immédiatement. Elle ne peut lui être restituée qu'après une évaluation médicale.
+Inventaire
+7 Un inventaire des armes de service et des munitions est tenu par les officiers désignés à cet effet par les
+établissements pénitentiaires, pour les armes se trouvant dans ceux-ci. Il est communiqué à la direction
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
+générale, qui tient également un tel inventaire pour les armes de service et les munitions des chargés de
+formation au tir.
+Propriété
+8 Les armes de service et les munitions sont propriété de l'Etat et le restent en tout temps.
+Remise et dépôt de l'arme
+9 Les armes sont remises au début du service armé et déposées à la fin de celui-ci, sous la responsabilité d'un
+cadre.
+Art. 27B(5) Usage des armes à feu
+1 L'usage de l'arme à feu, proportionné aux circonstances, est autorisé comme ultime moyen dans les cas
+suivants :
+a) lorsque le membre du personnel est attaqué ou menacé d'une attaque imminente contre sa vie ou son
+intégrité physique;
+b) lorsque, en sa présence, un tiers est attaqué ou menacé d'une attaque imminente contre sa vie ou son
+intégrité physique.
+2 L'usage de l'arme à feu est toujours précédé d'une sommation verbale¸ sauf si les circonstances ne le
+permettent pas.
 Art. 28
 Activité hors service
 En cas de doute sur la compatibilité d'une activité non rémunérée envisagée par un membre du personnel
@@ -410,11 +451,7 @@ Art. 31
 Relation entre les catégories de personnel intervenant dans un établissement
 1 Les différentes catégories de personnel intervenant dans un établissement travaillent en étroite collaboration
 en privilégiant l'interdisciplinarité.
-silgeneve, 6
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 2 Cette collaboration se fait dans le respect de l’article 5A de la loi d’application du code pénal suisse et d’autres
-
 lois fédérales en matière pénale, du 27 août 2009, de la réglementation interne de l’établissement, notamment
 des directives de sécurité émises par celui-ci, ainsi que du secret professionnel du personnel soignant et de
 l'autonomie de la prise en charge thérapeutique.
@@ -431,7 +468,12 @@ peuvent notamment porter sur le résultat de l'enquête de moralité, sur les an
 sur la formation, sur les connaissances générales, sur les aptitudes physiques et psychologiques que requiert
 la profession d'agent de détention, ainsi que sur l’âge des candidats. Ces conditions sont détaillées par voie de
 directive.
+
+Source SILGENEVE PUBLIC, 7
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 2 Des agents de détention brevetés, provenant notamment d'autres cantons, peuvent se porter candidats. S'ils
+
 sont engagés, ils ont un statut d'employé, mais peuvent être amenés à suivre une partie de la formation
 cantonale en cours d’emploi.
 3 L’engagement des agents de détention est de la compétence de la direction générale, qui règle la procédure
@@ -477,12 +519,8 @@ b) en cas de manque de places disponibles au sein du centre de formation.
 5 Pour le surplus, l'article 5A du règlement d'application de la loi concernant le traitement et les diverses
 prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers,
 du 17 octobre 1979, est applicable.
-silgeneve, 7
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 Affectation des employés
 6 Les agents de détention sont affectés à un établissement, selon l’attribution décidée par la direction générale,
-
 en fonction des taux d'encadrement définis à l’article 47 et en tenant compte notamment des résultats des
 agents de détention aux examens de la formation initiale et de leur souhait. Ils y exercent leur activité, sous
 réserve des cours de formation auprès du centre de formation.
@@ -494,7 +532,11 @@ formation initiale.
 sens de l’article 18, alinéa 5, de la loi, existent notamment si l’agent de détention est devenu inapte au service
 en raison d’un comportement fautif ou d’une négligence grave ou si la fin des rapports de service a été causée
 par un comportement fautif ou par une négligence grave de sa part.
+Source SILGENEVE PUBLIC, 8
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 3 Le remboursement partiel porte sur les frais de la formation initiale et sur ceux de la formation de base, ainsi
+
 que sur d’éventuels frais de formation continue.
 Art. 38
 Formation continue
@@ -544,11 +586,7 @@ g) officiers supérieurs :
 2 Le gardien-chef principal est le répondant métier de la direction générale. A ce titre, il est subordonné
 hiérarchiquement au directeur général. Il est affecté à l'ensemble des établissements, dans lesquels il exerce
 les compétences transversales qui lui sont attribuées par la direction générale.
-silgeneve, 8
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 3 Les compétences et prérequis de chaque fonction sont déterminés par voie de directive interne, émise par la
-
 direction générale.
 4 Un établissement peut comporter moins de niveaux hiérarchiques.
 Art. 41
@@ -561,7 +599,11 @@ Gardien principal adjoint
 2 Après 12 années de service accomplies à compter de l'obtention du statut d'employé, un agent de détention
 dont les états de service ont donné satisfaction est promu gardien principal adjoint.
 Gardien principal
+Source SILGENEVE PUBLIC, 9
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 3 Après 12 années de service accomplies à compter de l'obtention du statut d'employé, un agent de détention
+
 dont les états de service ont donné satisfaction peut postuler au grade de gardien principal, sous réserve d'une
 évaluation des compétences réussie.
 Sous-chef et gardien-chef adjoint
@@ -607,11 +649,7 @@ indépendamment du grade ou de la fonction de celui-ci, si le membre concerné f
 pénale ou administrative.
 2 Dans une telle hypothèse, le chef du département peut aussi, en lieu et place de la suspension de toute
 promotion à un grade supérieur, prononcer la promotion sous condition.
-silgeneve, 9
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 3 La promotion sous condition est effective dès la date indiquée par le chef du département. Elle cesse de
-
 déployer des effets dès connaissance, par le chef du département, des éléments qui auraient dû l’amener à y
 renoncer. Le membre du personnel concerné en est immédiatement informé et une décision est rendue.
 Art. 46
@@ -625,7 +663,9 @@ des indemnités prévues aux articles 51 à 54 du présent règlement.
 Section 4
 
 Affectation du personnel pénitentiaire et contingent de personnel gradé
+Source SILGENEVE PUBLIC, 10
 
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 Art. 47
 Effectif des établissements
 1 La direction générale fixe les taux d'encadrement des personnes détenues nécessaires au bon
@@ -655,10 +695,8 @@ Section 5
 
 Droits et devoirs spécifiques du personnel pénitentiaire
 
-Art. 50
-Equipement
-1 Seuls les agents de détention dont les fonctions le nécessitent sont armés.
-2 Les cas dans lesquels les agents de détention ne doivent pas porter l’uniforme dans le cadre de
+Art. 50(5) Uniformes
+Les cas dans lesquels les agents de détention ne doivent pas porter l’uniforme dans le cadre de
 l’accomplissement de leur travail sont définis par la direction de l’établissement, en fonction des besoins du
 service et dans le respect de la directive prévue à l’article 6, alinéa 3.
 Art. 51(4) Indemnité pour service de nuit
@@ -676,10 +714,6 @@ du département. La liste est revue au minimum une fois par année civile.
 3 Le montant de cette indemnité, versée mensuellement, est fixé à 300 francs, au prorata du taux d’activité.
 4 Le versement de cette indemnité cesse après 60 jours d’absence consécutifs, sauf si l'absence résulte d'un
 congé maternité.
-silgeneve, 10
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
-
 Art. 53
 Indemnité pour surpopulation carcérale
 1 En cas de surpopulation carcérale, les agents de détention reçoivent une indemnité, basée sur la pénibilité du
@@ -691,8 +725,15 @@ d’encadrement définis à l’article 47.
 congé maternité.
 5 Les modalités liées à cette indemnité sont fixées par voie de directive, émise par la direction générale.
 Art. 54
+
 Indemnité pour utilisation du téléphone portable privé
-1 Les membres du personnel pénitentiaire qui sont astreints au service de piquet reçoivent à cette fin une
+
+Source SILGENEVE PUBLIC, 11
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
+1 Les membres du personnel pénitentiaire qui sont astreints au service de piquet reçoivent à cette fin
+
+une
 indemnité pour l’utilisation de leur téléphone portable privé, dont le montant est déterminé par le Conseil d'Etat.
 2 La liste des bénéficiaires de cette indemnité est approuvée par la direction générale. La liste est revue au
 minimum une fois par année civile.
@@ -707,6 +748,8 @@ Section 6
 
 Heures supplémentaires et service de piquet
 
+Art. 56
+
 Heures supplémentaires du personnel pénitentiaire soumis à l'horaire irrégulier(4)
 Cas d’heures supplémentaires
 1 Constitue une heure supplémentaire une heure exigée par la hiérarchie effectuée en dépassement de l'horaire
@@ -718,8 +761,6 @@ Barème de majoration
 3 Chaque heure supplémentaire est majorée de 25%.
 4 Chaque heure supplémentaire effectuée pendant un jour de repos ou de congé est majorée de 100%.
 5 Les établissements tiennent à jour les décomptes d'heures supplémentaires.
-Art. 56
-
 Art. 56A(4) Heures supplémentaires du personnel pénitentiaire non soumis à l'horaire irrégulier
 L'article 8A du règlement d’application de la loi générale relative au personnel de l’administration cantonale, du
 pouvoir judiciaire et des établissements publics médicaux, du 24 février 1999, s’applique.
@@ -740,11 +781,7 @@ Service de piquet
 4 Le chef du département peut décider de compenser par paiement les heures de piquet. Il peut déléguer cette
 compétence à la direction générale.(4)
 Art. 59
-
 Cadres supérieurs membres du personnel pénitentiaire
-silgeneve, 11
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 La présente section ne s’applique pas aux cadres supérieurs membres du personnel pénitentiaire, qui sont
 soumis au règlement sur les cadres supérieurs de l’administration cantonale, du 22 décembre 1975.
 
@@ -765,8 +802,12 @@ négligence, peuvent faire l'objet, selon la gravité de la faute, des sanctions
 a) le blâme;
 b) les services supplémentaires;
 c) la réduction du traitement.
+Source SILGENEVE PUBLIC, 12
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 Agents de détention fonctionnaires
 2 Les agents de détention fonctionnaires qui enfreignent leurs devoirs de service, soit intentionnellement soit
+
 par négligence, peuvent faire l'objet, selon la gravité de la faute, des sanctions disciplinaires suivantes :
 a) le blâme;
 b) les services supplémentaires;
@@ -817,9 +858,6 @@ Sont abrogés :
 a) le règlement sur l’organisation et le personnel de la prison, du 30 septembre 1985;
 b) le règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison, du 27
 octobre 1982.
-silgeneve, 12
-
-rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 Art. 66
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er mars 2017.
@@ -835,7 +873,11 @@ intégré l’effectif de relève visé par l’article 43, alinéa 4, durant le
 postes de gardien principal même après la fin de ce délai.
 3 Le processus d’évaluation spécifique de compétences prévu à l’article 43 devient effectif au plus tard dans un
 délai d’une année dès l’entrée en vigueur du présent règlement.
+Source SILGENEVE PUBLIC, 13
+
+rsGE F 1 50.01: Règlement sur l'organisation des établissements et le statut du personnel ...
 4 Le versement de l’indemnité prévue par l’article 52 du présent règlement débute une fois que la liste des
+
 bénéficiaires a été validée par l’office du personnel de l’Etat, mais au plus tard dans le délai d'une année à
 compter de l'entrée en vigueur du présent règlement. Dans l'intervalle, l'indemnité basée sur l'article 28, alinéa
 3, du règlement sur l’organisation et le personnel de la prison, du 30 septembre 1985, continue à être versée.
@@ -877,6 +919,7 @@ Modifications :
 4. n. : 56A;
 n.t. : 30, 51, 56 (note), 56/1;
 a. : 57, 58/4 (d. : 58/5 >> 58/4)
+5. n. : 27A, 27B; n.t. : 19/1, 50
 
 Date
 d'adoption
@@ -898,4 +941,8 @@ vigueur
 23.05.2018
 24.07.2019
 
-silgeneve, 13
+28.04.2021
+
+05.05.2021
+
+Source SILGENEVE PUBLIC, 14
