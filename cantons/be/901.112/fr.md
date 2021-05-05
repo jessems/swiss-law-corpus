@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "901.112"
 title: "Kantonale Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-04-08"
-source: "https://www.lexfind.ch/tolv/202096/fr"
+version: "2021-05-06"
+source: "https://www.lexfind.ch/tolv/206505/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33096"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 cantonale concernant les mesures destinées aux entreprises pour les cas
 de rigueur en lien avec l'épidémie de COVID-19 (Ordonnance cantonale
 sur les cas de rigueur)
-du 18.12.2020 (état au 08.04.2021)
+du 18.12.2020 (état au 06.05.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
@@ -66,13 +66,13 @@ Comptabilité par secteur
 1
 Les entreprises dont les domaines d'activité sont clairement délimités au
 moyen d'une comptabilité par secteur peuvent demander que le respect des
-exigences énoncées aux articles 3, 4, 6, alinéa 1, lettres a et b, 7, alinéa 1,
-lettre a, 9, alinéa 2, lettres b et c, 10, alinéa 1, lettre d ainsi que 12, alinéas 1 et
-1a soit vérifié séparément pour certains ou plusieurs de leurs secteurs, pour
+exigences énoncées aux articles 4, 6, alinéa 1, lettres a et b, 7, alinéa 1, lettre
+a, 9, alinéa 2, lettres b et c, 10, alinéa 1, lettre d, 12, alinéas 1 et 1a ainsi que
+12a soit vérifié séparément pour certains ou plusieurs de leurs secteurs, pour
 autant que les secteurs concernés pris ensemble représentent plus de 25 pour
 cent du chiffre d'affaires de l'entreprise calculé conformément à l'article 3. *
 Art. 3
-Chiffre d’affaires déterminant
+Chiffre d’affaires déterminant et taille des entreprises *
 1
 Est considéré comme chiffre d’affaires déterminant au sens de la présente ordonnance le chiffre d’affaires moyen des années 2018 et 2019.
 1a
@@ -82,42 +82,51 @@ considéré comme déterminant le chiffre d'affaires moyen des deux derniers
 exercices ayant pris fin avant le 1er mars 2020. *
 2
 
-Si l’entreprise a débuté son activité commerciale après le 1er janvier 2018, est
-considéré comme déterminant le chiffre d’affaires, calculé sur douze mois, qui
-a été réalisé entre le 1er janvier 2018 et le 29 février 2020.
+Si l’entreprise a été créée entre le 31 décembre 2017 et le 29 février 2020, le
+chiffre d’affaires déterminant est calculé comme suit: *
+a*
+
+chiffre d'affaires réalisé entre la création de l'entreprise et le 29 février
+2020, calculé sur douze mois ou
+b * chiffre d'affaires réalisé entre la création de l'entreprise et le 31 décembre
+2020, calculé sur douze mois.
+3
+Pour une entreprise créée entre le 29 février 2020 et le 30 septembre 2020,
+est considéré comme déterminant l'ensemble du chiffre d'affaires réalisé entre
+la création de l'entreprise et le 31 décembre 2020, calculé sur douze mois. *
+4
+
+Sont considérées comme petites entreprises les entreprises réalisant un
+chiffre d'affaires déterminant allant jusqu'à cinq millions de francs. *
+5
+
+Sont considérées comme grandes entreprises les entreprises réalisant un
+chiffre d'affaires déterminant de plus de cinq millions de francs. *
+
+3
+
+901.112
+
 Art. 4
 Coûts fixes *
 1
-Sont considérés comme coûts fixes pour le calcul du soutien immédiat et des
-cautionnements tous les coûts indépendants du chiffre d'affaires, sans les
-amortissements comptables, les salaires et les cotisations à l'AVS, à l'AI, aux
-APG et à l'AC, en particulier *
+Sont considérés comme coûts fixes pour le calcul du soutien immédiat alloué
+aux petites et aux grandes entreprises tous les coûts indépendants du chiffre
+d'affaires, sans les amortissements comptables, les salaires et les cotisations à
+l'AVS, à l'AI, aux APG et à l'AC, en particulier *
 a*
-b*
-c*
-d*
-e*
-f*
-g*
-h*
-i*
 
 les cotisations de l'employeur pour la prévoyance professionnelle, les allocations familiales, l'assurance d'indemnités journalières en cas de maladie et l'assurance-accidents,
-les loyers, fermages et échéances de leasing,
-les taxes,
-les coûts d'entretien,
-les frais d'assurance,
-les frais administratifs,
-les coûts de publicité et de marketing,
-les charges financières,
-les amortissements financiers.
-
-3
+b * les loyers, fermages et échéances de leasing,
+c * les taxes,
+d * les coûts d'entretien,
+e * les frais d'assurance,
+f * les frais administratifs,
+g * les coûts de publicité et de marketing,
+h * les charges financières,
+i * les amortissements financiers.
 2
-
-901.112
 Sont déduites des coûts fixes énumérés à l'alinéa 1 *
-
 a
 b
 
@@ -140,6 +149,11 @@ l'épidémie de COVID-19, ont dû ou doivent cesser leur activité pour au moins
 Si une entreprise exploite plusieurs établissements, ceux qui sont concernés
 par la cessation d'activité doivent avoir généré au moins 25 pour cent du chiffre
 d'affaires de l'entreprise calculé conformément à l'article 3. L'article 2a s'applique par analogie. *
+
+901.112
+
+4
+
 Art. 5
 Conditions formelles
 1
@@ -150,25 +164,21 @@ revêt la forme juridique d’une entreprise individuelle, d’une société de 
 a1 * avait son siège principal dans le canton de Berne au 1 er octobre 2020;
 b
 dispose d’un numéro d’identification des entreprises (IDE);
-c * a été créée avant le 1er mars 2020 et est inscrite au registre du commerce, pour autant que l'inscription soit juridiquement autorisée.
+c * a été créée avant le 1er octobre 2020 et est inscrite au registre du commerce, pour autant que l'inscription soit juridiquement autorisée.
 Art. 6
 Conditions générales
 1
 L'entreprise doit prouver
 a
-b
+b*
 c
 
 qu'elle paie la plus grande partie de ses charges salariales en Suisse;
-qu'elle exerce une activité commerciale dans le canton ou y emploie son
+qu'elle exerce une activité commerciale en Suisse ou y emploie son
 propre personnel comptant au moins un poste à plein temps;
 que la Confédération, des cantons ou des communes de plus de
 12'000 habitants et habitantes ne détiennent pas au total plus de dix pour
 cent de son capital.
-
-901.112
-
-4
 
 Art. 7
 Conditions d'octroi d'un soutien immédiat
@@ -204,8 +214,10 @@ Art. 9
 
 Subsidiarité des mesures pour les cas de rigueur
 
+5
 2
 
+901.112
 L'entreprise doit prouver *
 
 a*
@@ -219,25 +231,20 @@ c * que son chiffre d'affaires sur douze mois consécutifs entre le 1 er janvier
 2020 et le dépôt de la demande est inférieur à 60 pour cent du chiffre d'affaires au sens de l'article 3 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l’épidémie de COVID-19.
 2a
 Les entreprises particulièrement touchées au sens de l'article 4a ne sont pas
-tenues d'apporter les preuves exigées à l'alinéa 2, lettres a et c. *
+tenues d'apporter les preuves suivantes: *
+a * petites entreprises: alinéa 2, lettres a et c,
+b * grandes entreprises: alinéa 2, lettre c.
 3
-
 Parmi les mesures au sens de l'alinéa 2, lettre a figure en particulier la renonciation aux décisions suivantes à compter du 1er juillet 2020:
 a
 b
 c
+d
+e
 
 distribution de dividendes ou de tantièmes,
 restitution volontaire de prêts contractés par la société auprès d'associés,
 octroi de prêts à des associés,
-
-5
-
-901.112
-
-d
-e
-
 réduction du capital de la société,
 programmes de rachat d'actions.
 
@@ -247,20 +254,28 @@ Garantie
 L'entreprise requérante doit garantir
 a*
 
+b
+c
+
 que, durant l'exercice au cours duquel un soutien immédiat lui est versé
 ainsi que durant les trois années suivantes ou jusqu'à la restitution volontaire du montant reçu, elle décide de ne distribuer ou ne distribue aucun
 dividende ou tantième, ne rembourse pas d’apports de capital et n’octroie
 pas de prêts à ses propriétaires;
-b
 qu'elle n'a entrepris aucune action ayant réduit ses liquidités au sens de
 l'article 9, alinéa 3;
-c
 qu'elle ne transfère pas les fonds qui lui sont accordés à une société du
 même groupe qui lui est liée directement ou indirectement et n’a pas son
 siège en Suisse; il lui est toutefois permis en particulier de s’acquitter
 d’obligations préexistantes de paiement d’intérêts et d’amortissements à
 l’intérieur d’un groupe;
-d * que le recul du chiffre d'affaires a entraîné des coûts fixes non couverts
+
+901.112
+
+6
+
+d*
+
+que le recul du chiffre d'affaires a entraîné des coûts fixes non couverts
 considérables.
 2
 Les entreprises particulièrement touchées au sens de l'article 4a ne sont pas
@@ -281,42 +296,113 @@ procédure et la juridiction administratives (LPJA)1) sont réservées. *
 2
 
 Au surplus, les dispositions de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu)2) s'appliquent.
+Art. 12
+Soutien immédiat pour les petites entreprises *
+1
+Plafonné à 20 pour cent du chiffre d'affaires au sens de l'article 3 et à un mil lion de francs par entreprise, le soutien immédiat accordé aux petites entreprises dont les pertes de chiffre d'affaires au cours de la période retenue
+conformément à l'article 9, alinéa 2, lettre c dépassent les 40 pour cent est calculé selon les coûts fixes visés à l'article 4 échus durant la même période ainsi
+que selon la perte de chiffre d'affaires exprimée en pourcentage. *
+1a
+
+Plafonné à 20 pour cent du chiffre d'affaires au sens de l'article 3 et à un mil lion de francs par entreprise, le soutien immédiat accordé aux petites entreprises particulièrement touchées est calculé selon les coûts fixes visés à l'article 4 échus durant la période de douze mois consécutifs comprise entre le 1 er
+janvier 2020 et le dépôt de la demande ainsi que selon la durée de la cessation
+d'activité imposée visée à l'article 4a. *
+1b
+
+Les petites entreprises qui demandent un soutien immédiat en vertu à la fois
+de l'alinéa 1 et de l'alinéa 1a doivent retenir comme période au sens de l'article
+9, alinéa 2, lettre c celle allant du 1 er janvier 2020 au 31 décembre 2020 et faire
+valoir les coûts fixes visés à l'alinéa 1a échus durant cette période. *
+2
 
 1)
 2)
 
+Le soutien immédiat peut être versé en plusieurs tranches. *
+
 RSB 155.21
 RSB 641.1
 
+7
+
 901.112
-
-6
-
-Art. 12
-Soutien immédiat
-1
-Plafonné à 20 pour cent du chiffre d'affaires au sens de l'article 3 et à un mil lion de francs par entreprise, le soutien immédiat accordé aux entreprises dont
-les pertes de chiffre d'affaires au cours de la période retenue conformément à
-l'article 9, alinéa 2, lettre c dépassent les 40 pour cent est calculé selon les
-coûts fixes visés à l'article 4 échus durant la même période ainsi que selon la
-perte de chiffre d'affaires exprimée en pourcentage. *
-1a
-
-Plafonné à 20 pour cent du chiffre d'affaires au sens de l'article 3 et à un mil lion de francs par entreprise, le soutien immédiat accordé aux entreprises particulièrement touchées est calculé selon les coûts fixes visés à l'article 4 échus
-durant la période de douze mois consécutifs comprise entre le 1 er janvier 2020
-et le dépôt de la demande ainsi que selon la durée de la cessation d'activité imposée visée à l'article 4a. *
-1b
-
-Les entreprises qui demandent un soutien immédiat à la fois en vertu de l'ali néa 1 et de l'alinéa 1a doivent retenir comme période au sens de l'article 9, alinéa 2, lettre c celle allant du 1 er janvier 2020 au 31 décembre 2020 et faire valoir les coûts fixes visés à l'alinéa 1a échus durant cette période. *
-2
-
-Il peut être versé en plusieurs tranches.
 
 3
 
 Si les coûts fixes échus visés aux alinéas 1 à 1b ne peuvent être établis par
 une comptabilité en partie double ou un autre moyen, le soutien immédiat peut
 être versé sous forme de forfait. *
+Art. 12a * Soutien immédiat pour les grandes entreprises
+1
+Le soutien immédiat accordé aux grandes entreprises
+a
+
+est calculé selon les pertes de chiffre d'affaires déterminées en vertu de
+l'article 9, alinéa 2, lettre c ainsi que selon d'autres pertes de chiffre d'affaires imputables en vertu de l'alinéa 2, multipliées par la part de coûts
+fixes au sens de l'alinéa 3;
+b
+ne doit pas dépasser les plafonds visés aux alinéas 4 et 5.
+2
+Les grandes entreprises qui ont enregistré un recul du chiffre d'affaires pendant plus de douze mois peuvent ajouter le recul du chiffre d'affaires pour les
+mois de janvier à juin 2021 si ceux-ci ne sont pas déjà pris en compte dans le
+calcul visé à l'article 9, alinéa 2, lettre c; le recul du chiffre d'affaires est alors
+calculé par rapport aux périodes correspondantes du chiffre d'affaires déterminant.
+3
+
+La part de coûts fixes est calculée selon la formule suivante: coûts fixes imputables divisés par le chiffre d'affaires déterminant. Elle n'excédera toutefois pas
+les parts de coûts fixes forfaitaires visées à l'article 8b, alinéas 3 et 5 de l'or donnance fédérale du 25 novembre 2020 concernant les mesures pour les cas
+de rigueur destinées aux entreprises en lien avec l’épidémie de COVID-19 (ordonnance COVID-19 cas de rigueur)1).
+4
+
+Le soutien immédiat est plafonné à 20 pour cent du chiffre d'affaires déterminant au sens de l'article 3 et à cinq millions de francs.
+5
+
+Il est plafonné à 30 pour cent du chiffre d'affaires déterminant au sens de l'article 3 et à dix millions de francs
+a
+b
+
+1)
+
+si le chiffre d’affaires de l’entreprise a reculé de plus de 70 pour cent par
+rapport au chiffre d’affaires déterminant ou
+si, depuis le 1er mars 2020, de nouveaux fonds propres ayant une incidence sur les liquidités sont apportés à l’entreprise sous forme d’espèces
+à hauteur d’au moins 40 pour cent de la contribution dépassant cinq millions de francs.
+
+RS 951.262
+
+901.112
+
+8
+
+Art. 12b *
+
+Base déterminante pour la participation conditionnelle aux bénéfices pour les grandes entreprises
+1
+Le bénéfice annuel imposable de 2021 avant compensation des pertes au
+sens des articles 58 à 67 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct (LIFD)2) est déterminant pour calculer la participation conditionnelle
+aux bénéfices visée à l’article 12, alinéa 1 septies de la loi COVID-19. Seule une
+perte subie au cours de l’exercice 2020 déterminante sur le plan fiscal peut
+être déduite du bénéfice annuel imposable.
+Art. 12c * Justificatifs à fournir par les grandes entreprises
+1
+Les grandes entreprises doivent fournir les justificatifs suivants:
+a
+b
+c
+
+extrait du registre du commerce;
+extrait du registre des poursuites;
+comptes annuels (bilan, compte de résultats et annexe) 2018 et 2019 ainsi que, s’ils sont disponibles, comptes annuels 2020;
+d
+ventilation complète par secteur si une demande est présentée en vertu
+de l’article 2a;
+e
+décomptes trimestriels de la TVA pour les exercices 2018, 2019, 2020 et
+2021 ou, à défaut, autre justificatif concernant le recul allégué du chiffre
+d’affaires.
+2
+Les entreprises assujetties à l'obligation de révision doivent fournir les
+comptes annuels révisés.
 Art. 13 *
 
 …
@@ -336,15 +422,18 @@ Dépôt des demandes
 1
 L'entreprise requérante doit déposer sa demande par voie électronique selon
 la procédure définie par le service compétent.
-2
+2)
 
-Les demandes de soutien immédiat doivent être déposées d'ici au 31 juillet
-2021. La date de l'accusé de réception électronique fait foi. *
+RS 642.11
 
-7
+9
 
 901.112
 
+2
+
+Les demandes de soutien immédiat doivent être déposées d'ici au 31 août
+2021. La date de l'accusé de réception électronique fait foi. *
 3
 
 …*
@@ -388,19 +477,15 @@ La présente ordonnance entre en vigueur le 18 décembre 2020.
 
 La validité de la présente ordonnance est limitée au 31 décembre 2021.
 
+901.112
+
+10
+
 Art. 19
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
 du 18 janvier 1993 sur les publications officielles (LPO) 1) (publication extraordinaire).
-
-1)
-
-RSB 103.1
-
-901.112
-
-8
 
 T1 Disposition transitoire de la modification du 15.01.2021 *
 Art. T1-1 *
@@ -426,15 +511,27 @@ Art. T4-1 *
 Les demandes pendantes à l'entrée en vigueur de la présente modification
 sont traitées selon le nouveau droit.
 
+T5 Disposition transitoire de la modification du 05.05.2021 *
+Art. T5-1 *
+1
+Les demandes pendantes à l'entrée en vigueur de la présente modification
+sont traitées selon le nouveau droit.
+
+1)
+
+RSB 103.1
+
+11
 Berne, le 18 décembre 2020
 
+901.112
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-9
-
 901.112
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -655,7 +752,7 @@ modifié
 21-003
 21-011
 
-901.112
+13
 Décision
 03.02.2021
 03.02.2021
@@ -691,8 +788,18 @@ Décision
 07.04.2021
 07.04.2021
 07.04.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
 
-10
+901.112
 Entrée en vigueur
 04.02.2021
 04.02.2021
@@ -728,6 +835,16 @@ Entrée en vigueur
 08.04.2021
 08.04.2021
 08.04.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
 
 Elément
 
@@ -769,6 +886,16 @@ Art. 13
 Art. 15 al. 3
 Titre T4
 Art. T4-1
+Art. 2a al. 1
+Art. 3
+Art. 3 al. 2
+Art. 3 al. 2, a
+Art. 3 al. 2, b
+Art. 3 al. 3
+Art. 3 al. 4
+Art. 3 al. 5
+Art. 4 al. 1
+Art. 5 al. 1, c
 
 modifié
 modifié
@@ -804,6 +931,16 @@ abrogé
 abrogé
 introduit
 introduit
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
 
 21-011
 21-011
@@ -839,8 +976,108 @@ introduit
 21-031
 21-031
 21-031
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
 
-11
+901.112
+Décision
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+
+14
+Entrée en vigueur
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 6 al. 1, b
+Art. 9 al. 2a
+Art. 9 al. 2a, a
+Art. 9 al. 2a, b
+Art. 12
+Art. 12 al. 1
+Art. 12 al. 1a
+Art. 12 al. 1b
+Art. 12 al. 2
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 15 al. 2
+Titre T5
+Art. T5-1
+
+modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
+
+15
 
 901.112
 
@@ -854,8 +1091,17 @@ Art. 2 al. 2
 Art. 2a
 Art. 2a al. 1
 Art. 2a al. 1
+Art. 2a al. 1
+Art. 3
 Art. 3 al. 1a
+Art. 3 al. 2
+Art. 3 al. 2, a
+Art. 3 al. 2, b
+Art. 3 al. 3
+Art. 3 al. 4
+Art. 3 al. 5
 Art. 4
+Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 1
 Art. 4 al. 1, a
@@ -876,30 +1122,30 @@ Art. 4a al. 2
 Art. 5 al. 1, a
 Art. 5 al. 1, a1
 Art. 5 al. 1, c
+Art. 5 al. 1, c
+Art. 6 al. 1, b
 Art. 7 al. 1
 Art. 7 al. 1, a
 Art. 7 al. 2, a
-Art. 7 al. 2, c
-Art. 7 al. 2, d
-Art. 8
-Art. 8 al. 2, a
-Art. 8 al. 2, c
-Art. 8 al. 2, d
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 2, a
-Art. 9 al. 2, b
-Art. 9 al. 2, c
 
 18.12.2020
 15.01.2021
 15.01.2021
 03.02.2021
 07.04.2021
+05.05.2021
+05.05.2021
 15.01.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
+05.05.2021
 15.01.2021
 15.01.2021
 24.02.2021
+05.05.2021
 15.01.2021
 24.02.2021
 15.01.2021
@@ -918,19 +1164,10 @@ Art. 9 al. 2, c
 24.02.2021
 24.02.2021
 07.04.2021
+05.05.2021
+05.05.2021
 07.04.2021
 07.04.2021
-15.01.2021
-15.01.2021
-15.01.2021
-07.04.2021
-15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
-15.01.2021
 15.01.2021
 
 Entrée en vigueur
@@ -939,10 +1176,19 @@ Entrée en vigueur
 18.01.2021
 04.02.2021
 08.04.2021
+06.05.2021
+06.05.2021
 18.01.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
+06.05.2021
 18.01.2021
 18.01.2021
 25.02.2021
+06.05.2021
 18.01.2021
 25.02.2021
 18.01.2021
@@ -961,19 +1207,10 @@ Entrée en vigueur
 25.02.2021
 25.02.2021
 08.04.2021
+06.05.2021
+06.05.2021
 08.04.2021
 08.04.2021
-18.01.2021
-18.01.2021
-18.01.2021
-08.04.2021
-18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
-18.01.2021
 18.01.2021
 
 Modification
@@ -985,6 +1222,14 @@ abrogé
 introduit
 modifié
 modifié
+modifié
+titre modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
 introduit
 titre modifié
 modifié
@@ -995,6 +1240,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 introduit
@@ -1006,31 +1252,31 @@ introduit
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
 abrogé
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
 
 20-139
 21-003
 21-003
 21-011
 21-031
+21-041
+21-041
 21-003
+21-041
+21-041
+21-041
+21-041
+21-041
+21-041
 21-003
 21-003
 21-014
+21-041
 21-003
 21-014
 21-003
@@ -1049,30 +1295,35 @@ modifié
 21-014
 21-014
 21-031
+21-041
+21-041
 21-031
 21-031
-21-003
-21-003
-21-003
-21-031
-21-003
-21-003
-21-003
-21-003
-21-003
-21-003
-21-003
 21-003
 
 901.112
 
-12
+16
 
 Elément
 
 Décision
 
+Art. 7 al. 2, c
+Art. 7 al. 2, d
+Art. 8
+Art. 8 al. 2, a
+Art. 8 al. 2, c
+Art. 8 al. 2, d
+Art. 9 al. 1
+Art. 9 al. 2
+Art. 9 al. 2, a
+Art. 9 al. 2, b
+Art. 9 al. 2, c
 Art. 9 al. 2a
+Art. 9 al. 2a
+Art. 9 al. 2a, a
+Art. 9 al. 2a, b
 Art. 10 al. 1, a
 Art. 10 al. 1, a, 1.
 Art. 10 al. 1, a, 2.
@@ -1085,14 +1336,217 @@ Art. 11 al. 1
 Art. 11 al. 1
 Art. 11 al. 1a
 Art. 11 al. 1a
+Art. 12
 Art. 12 al. 1
 Art. 12 al. 1
+Art. 12 al. 1
+Art. 12 al. 1a
 Art. 12 al. 1a
 Art. 12 al. 1a
 Art. 12 al. 1b
+Art. 12 al. 1b
+Art. 12 al. 2
 Art. 12 al. 3
+Art. 12a
+Art. 12b
+Art. 12c
 Art. 13
 Art. 13 al. 1
+Art. 15 al. 2
+
+15.01.2021
+15.01.2021
+07.04.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+15.01.2021
+05.05.2021
+05.05.2021
+05.05.2021
+07.04.2021
+07.04.2021
+15.01.2021
+07.04.2021
+15.01.2021
+15.01.2021
+03.02.2021
+15.01.2021
+03.02.2021
+07.04.2021
+03.02.2021
+07.04.2021
+05.05.2021
+15.01.2021
+07.04.2021
+05.05.2021
+15.01.2021
+07.04.2021
+05.05.2021
+15.01.2021
+05.05.2021
+05.05.2021
+07.04.2021
+05.05.2021
+05.05.2021
+05.05.2021
+07.04.2021
+15.01.2021
+15.01.2021
+
+Entrée en vigueur
+18.01.2021
+18.01.2021
+08.04.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+18.01.2021
+06.05.2021
+06.05.2021
+06.05.2021
+08.04.2021
+08.04.2021
+18.01.2021
+08.04.2021
+18.01.2021
+18.01.2021
+04.02.2021
+18.01.2021
+04.02.2021
+08.04.2021
+04.02.2021
+08.04.2021
+06.05.2021
+18.01.2021
+08.04.2021
+06.05.2021
+18.01.2021
+08.04.2021
+06.05.2021
+18.01.2021
+06.05.2021
+06.05.2021
+08.04.2021
+06.05.2021
+06.05.2021
+06.05.2021
+08.04.2021
+18.01.2021
+18.01.2021
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+abrogé
+modifié
+modifié
+
+21-003
+21-003
+21-031
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-003
+21-041
+21-041
+21-041
+21-031
+21-031
+21-003
+21-031
+21-003
+21-003
+21-011
+21-003
+21-011
+21-031
+21-011
+21-031
+21-041
+21-003
+21-031
+21-041
+21-003
+21-031
+21-041
+21-003
+21-041
+21-041
+21-031
+21-041
+21-041
+21-041
+21-031
+21-003
+21-003
+
+17
+
+901.112
+
+Elément
+
+Décision
+
 Art. 15 al. 2
 Art. 15 al. 3
 Art. 15 al. 3
@@ -1106,29 +1560,10 @@ Titre T3
 Art. T3-1
 Titre T4
 Art. T4-1
+Titre T5
+Art. T5-1
 
-15.01.2021
-07.04.2021
-07.04.2021
-15.01.2021
-07.04.2021
-15.01.2021
-15.01.2021
-03.02.2021
-15.01.2021
-03.02.2021
-07.04.2021
-03.02.2021
-07.04.2021
-15.01.2021
-07.04.2021
-15.01.2021
-07.04.2021
-15.01.2021
-07.04.2021
-07.04.2021
-15.01.2021
-15.01.2021
+05.05.2021
 15.01.2021
 07.04.2021
 03.02.2021
@@ -1141,30 +1576,11 @@ Art. T4-1
 24.02.2021
 07.04.2021
 07.04.2021
+05.05.2021
+05.05.2021
 
 Entrée en vigueur
-18.01.2021
-08.04.2021
-08.04.2021
-18.01.2021
-08.04.2021
-18.01.2021
-18.01.2021
-04.02.2021
-18.01.2021
-04.02.2021
-08.04.2021
-04.02.2021
-08.04.2021
-18.01.2021
-08.04.2021
-18.01.2021
-08.04.2021
-18.01.2021
-08.04.2021
-08.04.2021
-18.01.2021
-18.01.2021
+06.05.2021
 18.01.2021
 08.04.2021
 04.02.2021
@@ -1177,36 +1593,19 @@ Entrée en vigueur
 25.02.2021
 08.04.2021
 08.04.2021
+06.05.2021
+06.05.2021
 
 Modification
 
 Référence ROB
 
-introduit
-modifié
-abrogé
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-abrogé
-modifié
 modifié
 modifié
 abrogé
 modifié
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -1217,28 +1616,7 @@ introduit
 introduit
 introduit
 
-21-003
-21-031
-21-031
-21-003
-21-031
-21-003
-21-003
-21-011
-21-003
-21-011
-21-031
-21-011
-21-031
-21-003
-21-031
-21-003
-21-031
-21-003
-21-031
-21-031
-21-003
-21-003
+21-041
 21-003
 21-031
 21-011
@@ -1251,3 +1629,5 @@ introduit
 21-014
 21-031
 21-031
+21-041
+21-041
