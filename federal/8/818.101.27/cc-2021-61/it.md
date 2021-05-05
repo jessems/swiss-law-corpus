@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210503/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210503-it-xml-1.xml"
+version: "2021-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210506/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210506-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 3 maggio 2021)
+del 27 gennaio 2021 (Stato 6 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -178,16 +178,20 @@ Chi è sottoposto alla quarantena per le persone in entrata secondo la presente 
 
 # Sezione 4a:[^11] Obblighi particolari per le imprese di trasporto aereo
 
-**Art. 9**a
+###### Art. 9a
 
 <sup>1</sup> Le imprese di trasporto aereo devono informare i passeggeri che, prima della partenza, devono sottoporsi a un test per il SARS-CoV-2 e che sono ammessi sul velivolo soltanto se possono presentare un risultato negativo del test.
 
-<sup>2</sup> Prima della partenza, devono verificare l’esistenza di un risultato negativo del test effettuato in base a una procedura che corrisponda allo stato attuale della scienza e della tecnica. Vige il principio che il prelievo dei campioni per:
+<sup>2</sup>
+
+Prima della partenza, devono verificare l’esistenza di un risultato negativo del test effettuato in base a una procedura che corrisponda allo stato attuale della scienza e della tecnica. Vige il principio che il prelievo dei campioni per:
 
 - a. un’analisi di biologia molecolare per il SARS-CoV-2 sia stato effettuato non più di 72 ore prima;
 - b. un test rapido immunologico per il SARS-CoV-2 sia stato effettuato non più di 24 ore prima.
 
-<sup>3</sup> Sul documento con il risultato del test devono essere riportati i dati seguenti:
+<sup>3</sup>
+
+Sul documento con il risultato del test devono essere riportati i dati seguenti:
 
 - a. il cognome, il nome e la data di nascita della persona testata;
 - b. la data e l’ora del prelievo dei campioni;
@@ -196,7 +200,9 @@ Chi è sottoposto alla quarantena per le persone in entrata secondo la presente 
 
 <sup>4</sup> Le imprese di trasporto aereo devono negare l’accesso al velivolo ai passeggeri che non possono presentare un risultato negativo del test secondo il capoverso 2.
 
-<sup>5</sup> Le imprese di trasporto aereo possono trasportare i seguenti passeggeri in assenza di un risultato negativo del test:
+<sup>5</sup>
+
+Le imprese di trasporto aereo possono trasportare i seguenti passeggeri in assenza di un risultato negativo del test:
 
 - a. bambini sotto i 12 anni;
 - b. persone che possono provare mediante un attestato medico che, per motivi medici, devono essere urgentemente trasportate in Svizzera;
@@ -238,21 +244,17 @@ Allegato 1
 
 # Elenchi degli Stati e delle regioni con rischio elevato di contagio[^13]
 
+## 1. Stati e regioni
+
 Andorra
 
 Argentina
-
-Armenia
 
 Bahrein
 
 Belgio
 
-Bosnia e Erzegovina
-
 Brasile
-
-Bulgaria
 
 Capo Verde
 
@@ -268,27 +270,15 @@ Egitto
 
 Estonia
 
-Giordania
-
-Grecia
-
 India
 
-Kosovo
-
 Kuwait
-
-Libano
 
 Lituania
 
 Lussemburgo
 
-Macedonia del Nord
-
 Messico
-
-Montenegro
 
 Nepal
 
@@ -299,10 +289,6 @@ Paraguay
 Polonia
 
 Qatar
-
-Repubblica Ceca
-
-San Marino
 
 Seicelle
 
@@ -320,21 +306,17 @@ Territorio palestinese (occupato)
 
 Turchia
 
-Ucraina
-
 Ungheria
 
 Uruguay
 
-## 2. Regioni degli Stati limitrofi
+### 2. Regioni degli Stati limitrofi
 
 Regioni in Germania:
 
 - – Land Sassonia
 - – Land Turingia
-
-Regioni in Francia:
-
+- [tab] Regioni in Francia:
 - – Regione Alta Francia
 - – Regione Bretagna
 - – Regione Centro-Valle della Loira
@@ -348,19 +330,12 @@ Regioni in Francia:
 Regioni in Italia:
 
 - – Regione Campania
-- – Regione Emilia Romagna
-- – Regione Friuli Venezia Giulia
 - – Regione Puglia
-- – Regione Toscana
 
 Regioni in Austria:
 
 - – Land Alta Austria
-- – Land Bassa Austria
-- – Land Burgenland
-- – Land Carinzia
 - – Land Salisburgo
-- – Land Vienna
 
 Allegato 2
 
