@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210503/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210503-en-xml-1.xml"
+version: "2021-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210506/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210506-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 3 May 2021)
+of 27 January 2021 (Status as of 6 May 2021)
 
 The Swiss Federal Council,
 
@@ -250,17 +250,11 @@ Andorra
 
 Argentina
 
-Armenia
-
 Bahrain
 
 Belgium
 
-Bosnia and Herzegovina
-
 Brazil
-
-Bulgaria
 
 Canada
 
@@ -272,25 +266,15 @@ Croatia
 
 Cyprus
 
-Czech Republic
-
 Egypt
 
 Estonia
-
-Greece
 
 Hungary
 
 India
 
-Jordan
-
-Kosovo
-
 Kuwait
-
-Lebanon
 
 Lithuania
 
@@ -298,13 +282,9 @@ Luxembourg
 
 Mexico
 
-Montenegro
-
 Nepal
 
 Netherlands
-
-North Macedonia
 
 Palestinian Territory (Occupied)
 
@@ -313,8 +293,6 @@ Paraguay
 Poland
 
 Qatar
-
-San Marino
 
 Serbia
 
@@ -329,8 +307,6 @@ Sweden
 Tanzania
 
 Turkey
-
-Ukraine
 
 Uruguay
 
@@ -356,19 +332,12 @@ Regions in France:
 Regions in Italy:
 
 - – Apulia Region
-- – Emilia Romagna Region
-- – Friuli Venezia Giulia Region
 - – Campania Region
-- – Tuscany Region
 
 Regions in Austria:
 
-- – State of Burgenland
-- – State of Carinthia
-- – State of Lower Austria
 - – State of Upper Austria
 - – State of Salzburg
-- – State of Vienna
 
 Annex 2
 
