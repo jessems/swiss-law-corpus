@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "189.150"
 title: "Decreto esecutivo concernente il funzionamento delle Autorità comunali, consortili e patriziali in tempo di emergenza epidemiologica da COVID-19"
 lang: "it"
-version: "2020-10-23"
-source: "https://www.lexfind.ch/tolv/191621/it"
+version: "2021-05-07"
+source: "https://www.lexfind.ch/tolv/206477/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32353"
 format: "pdf"
 ---
@@ -110,7 +110,7 @@ Art. 7
 
 Art. 811
 Il presente decreto esecutivo è pubblicato nel sito del Cantone (pubblicazione
-straordinaria ex art. 9 LPU), entra in vigore immediatamente e ha effetto fino al 30 giugno 2021.
+straordinaria ex art. 9 LPU), entra in vigore immediatamente e ha effetto fino al 31 dicembre 2021.
 Pubblicato straordinariamente nel sito internet del Cantone il 20 marzo 2020 e ordinariamente nel
 BU 2020, 85.
 
@@ -119,8 +119,8 @@ Art. modificato dal DE 21.10.2020; in vigore dal 23.10.2020 - BU 2020, 308; prec
 2020, 161.
 9 Art. modificato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211.
 10 Art. abrogato dal DE 17.6.2020; in vigore dal 19.6.2020 - BU 2020, 211.
-11 Art. modificato dal DE 21.10.2020; in vigore dal 23.10.2020 - BU 2020, 308; precedenti modifiche: BU
-2020, 141 e 211.
+11 Art. modificato dal DE 5.5.2021; in vigore dal 7.5.2021 - BU 2021, 151; precedenti modifiche: BU 2020,
+141 e 211; BU 2020, 308.
 7
 8
 
