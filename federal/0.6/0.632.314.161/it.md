@@ -4,8 +4,8 @@ sr: "0.632.314.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/597"
 title: "Accordo del 21 giugno 2011 di libero scambio tra gli Stati dell'AELS e Hong Kong, Cina (con all.)"
 lang: "it"
-version: "2017-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20171031/it/xml/fedlex-data-admin-ch-eli-cc-2012-597-20171031-it-xml-1.xml"
+version: "2021-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20210507/it/xml/fedlex-data-admin-ch-eli-cc-2012-597-20210507-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Strumento di ratifica depositato dalla Svizzera il 17 luglio 2012
 
 Entrato in vigore per la Svizzera il 1° ottobre 2012
 
-(Stato 31 ottobre 2017)
+(Stato 7 maggio 2021)
 
 Preambolo
 
@@ -886,6 +886,7 @@ Lista degli Allegati
 | Annex XII | Referred to in Article 5 (Protection of Intellectual Property Rights) |  |
 | Joint <br>Committee Decisions |  |  |
 | No 7/2017 | Amendments to Appendix 1 and 5 to Annex X "Lists of Reservations and Commitments" |  |
+| No 4/2017 | Amendments to Annex VII "Disciplines on Domestic Regulation" |  |
 
 # Campo d’applicazione il 1° ottobre 2012
 
