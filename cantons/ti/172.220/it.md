@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2020-12-18"
-source: "https://www.lexfind.ch/tolv/192319/it"
+version: "2021-05-07"
+source: "https://www.lexfind.ch/tolv/206476/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -611,7 +611,7 @@ giustizia
 
 no
 
-no
+No
 
 R
 
@@ -620,14 +620,10 @@ R
 2
 
 concessione di sussidi a favore di progetti di
-integrazione, di prevenzione della discriminazione e di
+integrazione, di prevenzione delle discriminazioni e di
 lotta al razzismo
 
 CdS
-
-fino a fr. 30’000: Dipartimento
-
-no
 
 R
 
@@ -636,10 +632,6 @@ R
 47 cpv. 2
 
 CdS
-
-fino a fr. 300: Direttore SCC
-
-no
 
 L
 
@@ -724,6 +716,18 @@ Sezione degli enti locali
 
 no
 
+8
+
+- fino a fr. 5’000: Delegato cantonale no
+all’integrazione degli stranieri
+- fino a fr. 10’000: Segreteria
+generale
+- fino a fr. 30’000:Dipartimento delle
+istituzioni
+fino a fr. 300: Direttore SCC
+no
+
+172.220
 L
 
 181.100
@@ -739,9 +743,6 @@ Sezione degli enti locali
 
 no
 
-8
-
-172.220
 L
 
 181.100
@@ -921,6 +922,9 @@ Sezione degli enti locali
 
 no
 
+9
+
+172.220
 L
 
 183.100
@@ -936,9 +940,6 @@ Sezione degli enti locali
 
 no
 
-9
-
-172.220
 R
 
 183.110
@@ -1115,6 +1116,9 @@ Sezione degli enti locali
 
 no
 
+10
+
+172.220
 L
 
 211.100
@@ -1130,9 +1134,6 @@ Sezione della popolazione
 
 no
 
-10
-
-172.220
 L
 
 216.100
@@ -1303,8 +1304,6 @@ R
 ogni spesa concernente la ricezione di programmi
 televisivi e radiofonici
 
-CdS
-
 - fino a fr. 10’000: Strutture
 carcerarie
 - fino a fr. 30’000: Divisione della
@@ -1312,6 +1311,11 @@ giustizia
 
 no
 
+CdS
+
+11
+
+172.220
 L
 
 520.100
@@ -1331,17 +1335,14 @@ L
 
 10 cpv. 4
 
+istituzione delle formazioni specialistiche
+
 CdS
 
 SMPP
 
 no
 
-istituzione delle formazioni specialistiche
-
-11
-
-172.220
 L
 
 520.100
@@ -1579,6 +1580,9 @@ CdS
 
 no
 
+12
+
+172.220
 L
 
 520.100
@@ -1597,20 +1601,11 @@ generale
 
 sì
 
-12
-
-172.220
 L
 
 520.100
 
 53 lett. a
-
-R
-
-520.110
-
-R
 
 perseguimento delle infrazioni alla legislazione sulla
 protezione civile
@@ -1621,6 +1616,10 @@ SMPP
 
 sì
 
+R
+
+520.110
+
 2 cpv. 2 lett. organizzazione e coordinamento degli enti che
 a
 applicano la legislazione in materia di protezione civile
@@ -1630,6 +1629,8 @@ DI
 SMPP
 
 no
+
+R
 
 520.110
 
@@ -1780,6 +1781,9 @@ SMPP
 
 no
 
+13
+
+172.220
 R
 
 520.110
@@ -1798,17 +1802,14 @@ R
 
 16 cpv. 3
 
+decisioni sull’alienazione di materiale
+
 DI
 
 SMPP
 
 no
 
-decisioni sull’alienazione di materiale
-
-13
-
-172.220
 R
 
 520.110
@@ -1965,6 +1966,9 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
+14
+
+172.220
 R
 
 561.110
@@ -1982,9 +1986,6 @@ CdS
 - fino a fr. 30’000: Comandante
 - fino a fr. 100’000: Dipartimento
 
-14
-
-172.220
 R
 
 561.360
@@ -2071,17 +2072,25 @@ DL
 DI
 
 DIPARTIMENTO DELLA SANITÀ E DELLA SOCIALITÀ (DSS)
+
+15
+
+172.220
 Atto N.
 
 Art.
 
 L
 
+173.170
+
 4
+
+L
 
 173.170
 
-Oggetto
+L
 
 Competenza
 originaria
@@ -2098,13 +2107,6 @@ Sezione delle risorse umane
 
 no
 
-15
-
-172.220
-L
-
-173.170
-
 4
 
 la responsabilità per l’assunzione, la gestione e la firma di SRU
@@ -2115,8 +2117,6 @@ Organizzazione sociopsichiatrica
 cantonale
 
 no
-
-L
 
 482.100
 
@@ -2202,6 +2202,11 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+16
+
+Oggetto
+
+172.220
 L
 
 801.100
@@ -2227,9 +2232,18 @@ Medico cantonale, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
-16
+L
 
-172.220
+801.100
+
+CdS
+
+Ufficio di sanità coadiuvato dal
+no
+Medico cantonale, salvo i casi di
+particolare gravità, di competenza del
+Ministero pubblico
+
 L
 
 801.100
@@ -2250,18 +2264,6 @@ ne
 nulla osta per il rilascio del numero RCC per la
 fatturazione LAMal in ambito di moratoria (art. 55a
 LAMal)
-
-CdS
-
-Ufficio di sanità coadiuvato dal
-no
-Medico cantonale, salvo i casi di
-particolare gravità, di competenza del
-Ministero pubblico
-
-L
-
-801.100
 
 DSS
 
@@ -2308,6 +2310,9 @@ Commissione di vigilanza sanitaria
 
 no
 
+17
+
+172.220
 L
 
 801.100
@@ -2342,9 +2347,6 @@ Ufficio di sanità
 
 no
 
-17
-
-172.220
 L
 
 801.100
@@ -2362,6 +2364,8 @@ DSS
 
 DSS, sentito il preavviso della
 Commissione di vigilanza sanitaria
+
+no
 
 L
 
@@ -2428,6 +2432,9 @@ competenza del Ministero pubblico
 
 no
 
+18
+
+172.220
 L
 
 801.100
@@ -2441,22 +2448,17 @@ ne con
 35 cpv. 3
 LPMed
 
+nulla osta al libero esercizio di una professione medica
+universitaria da parte di cittadini esteri che, in virtù di un
+trattato internazionale, possono esercitare
+liberamente per un periodo non superiore ai 90 giorni
+
 DSS
 
 Ufficio di sanità
 
 no
 
-18
-
-nulla osta al libero esercizio di una professione medica
-universitaria da parte di cittadini esteri che, in virtù di un
-trattato internazionale, possono esercitare
-liberamente per un periodo non superiore ai 90 giorni
-
-no
-
-172.220
 L
 
 801.100
@@ -2481,8 +2483,8 @@ L
 801.100
 
 23 cpv. 1, vigilanza sulle persone che esercitano una professione
-26 legge
 medica universitaria
+26 legge
 sanitaria in
 combinazio
 ne con 41
@@ -2539,6 +2541,9 @@ Veterinario cantonali, salvo i casi di
 particolare gravità, di competenza del
 Ministero pubblico
 
+19
+
+172.220
 L
 
 801.100
@@ -2552,15 +2557,6 @@ combinazio
 ne con 22
 LPPsi
 
-DSS
-
-Ufficio di sanità
-
-no
-
-19
-
-172.220
 L
 
 801.100
@@ -2592,9 +2588,15 @@ L
 
 L
 
-L
+801.100
 
 20
+
+DSS
+
+Ufficio di sanità
+
+no
 
 nulla osta al libero esercizio della professione di
 DSS
@@ -2626,8 +2628,6 @@ Medico cantonale e Ufficio di sanità
 
 no
 
-801.100
-
 23 cpv. 1, misure disciplinari per violazione degli obblighi
 59 cpv. 2 e professionali da parte di un operatore esercitante
 4 legge
@@ -2650,6 +2650,9 @@ esercizio abusivo
 
 no
 
+172.220
+L
+
 801.100
 
 23 cpv. 1
@@ -2668,7 +2671,6 @@ Medico cantonale, salvo i casi di
 particolare gravità,
 di competenza del Ministero pubblico
 
-172.220
 L
 
 801.100
@@ -2786,6 +2788,9 @@ cantonale
 
 no
 
+21
+
+172.220
 L
 
 801.100
@@ -2794,28 +2799,12 @@ L
 
 promozione dell’informazione sugli effetti nocivi del fumo
 
-CdS
-
-Ufficio del medico cantonale
-
-no
-
 L
 
 801.100
 
 53 cpv. 3
 
-applicazione delle leggi federali concernenti le professioni CdS
-sanitarie
-
-Ufficio di sanità
-
-no
-
-21
-
-172.220
 L
 
 801.100
@@ -2825,6 +2814,25 @@ L
 L
 
 801.100
+
+L
+
+Ufficio del medico cantonale
+
+no
+
+applicazione delle leggi federali concernenti le professioni CdS
+sanitarie
+
+Ufficio di sanità
+
+no
+
+DSS
+
+Ufficio di sanità
+
+no
 
 53b
 
@@ -2838,14 +2846,6 @@ DSS
 Ufficio di sanità
 
 no
-
-DSS
-
-Ufficio di sanità
-
-no
-
-L
 
 801.100
 
@@ -3001,14 +3001,20 @@ Ufficio di sanità
 
 sì
 
+22
+
+verifica e ordine di modifica contratti associativi e di
+lavoro
+
+CdS
+
+172.220
 L
 
 801.100
 
 68a cpv. 2
 
-verifica e ordine di modifica contratti associativi e di
-lavoro
 ricezione notifica Direzioni sanitarie e amministrative
 
 DSS
@@ -3031,9 +3037,6 @@ Ufficio di sanità
 
 no
 
-22
-
-172.220
 L
 
 801.100
@@ -6178,19 +6181,19 @@ no
 Pubblicato nel BU 2000, 167.
 Precedenti modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997,
 164; BU 1997, 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU
-1999, 65; BU 1999, 151; BU 1999, 271; BU 2000:, 5; BU 2000:, 9; BU 2000:, 29; BU 2000:, 67; BU 2000:, 96.
-Successive modifiche: BU 2000:, 209; BU 2000:, 219; BU 2000:, 352; BU 2000:, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU
-2001, 319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003,
-112; BU 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005,
-45; BU 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005, 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211;
-BU 2006, 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; BU 2007, 616; BU 2008, 205; BU
-2008, 703; BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU 2009, 377; BU 2009, 459; BU 2010, 21; BU 2010, 155;
-BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011, 285; BU
-2011, 461; BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU 2013, 117; BU
-2013, 138; BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU
-2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016,
-54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017,
-337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453;
-BU 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396.
+1999, 65; BU 1999, 151; BU 1999, 271; BU 2000, 5; BU 2000, 9; BU 2000, 29; BU 2000, 67; BU 2000, 96.
+Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU 2001, 103; BU 2001, 208; BU 2001, 209; BU 2001, 215; BU 2001,
+319; BU 2002, 20; BU 2002, 59; BU 2002, 77; BU 2002, 110; BU 2002, 264; BU 2002, 363; BU 2002, 395; BU 2003, 3; BU 2003, 10; BU 2003, 112; BU
+2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005, 45; BU
+2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005, 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006,
+259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; BU 2007, 616; BU 2008, 205; BU 2008, 703;
+BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU 2009, 377; BU 2009, 459; BU 2010, 21; BU 2010, 155; BU 2010,
+187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011, 285; BU 2011, 461;
+BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU 2013, 117; BU 2013, 138;
+BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU 2014, 440;
+BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
+BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
+BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
+2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153.
 
 41
