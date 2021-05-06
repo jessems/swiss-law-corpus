@@ -1,21 +1,17 @@
 ---
 jurisdiction: "TI"
 number: "909.100"
-title: "Legge sullo stanziamento di un credito lordo di 75.6 milioni di franchi e netto di 24.52 milioni di franchi per l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura dei costi sostenuti dai beneficiari per i costi di revisione e per le prestazioni fornite dalla Cooperativa di fideiussione CFSud"
+title: "Legge di applicazione per i casi di rigore della legge COVID-19"
 lang: "it"
-version: "2021-04-02"
-source: "https://www.lexfind.ch/tolv/200936/it"
+version: "2021-05-07"
+source: "https://www.lexfind.ch/tolv/206480/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33310"
 format: "pdf"
 ---
 
 909.100
 Legge
-sullo stanziamento di un credito lordo di 75.6 milioni di franchi e netto di
-24.52 milioni di franchi per l’adozione di misure a favore dei casi di rigore ai
-sensi dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura
-dei costi sostenuti dai beneficiari per i costi di revisione e per le prestazioni
-fornite dalla Cooperativa di fideiussione CFSud
+di applicazione per i casi di rigore della legge COVID-191
 (del 25 gennaio 2021)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -66,24 +62,24 @@ Art. 5
 dell’ordinanza COVID-19 casi di rigore.
 2L’impresa beneficiaria è tenuta ad adottare tutte le misure atte a evitare un impiego dei fondi che
 possa mettere in pericolo la continuità aziendale.
+3Il divieto d’impiego decade dopo il rimborso integrale di mutui o di crediti garantiti, in caso di rimborso
+volontario di contributi a fondo perso o alla scadenza del periodo di monitoraggio.
+Contributo a fondo perso
+1
 
+Titolo modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
 1
 
 909.100
-3Il divieto d’impiego decade dopo il rimborso integrale di mutui o di crediti garantiti, in caso di rimborso
-volontario di contributi a fondo perso o alla scadenza del periodo di monitoraggio.
-
-Contributo a fondo perso
-Art. 6
+Art. 62
 Il Consiglio di Stato definisce, per settore, la percentuale massima del contributo a fondo
-perso conformemente ai criteri espressi nell’ordinanza COVID-19 casi di rigore. Le percentuali sono
-comprese tra un minimo del 5 per cento della cifra d’affari annua computabile e un massimo del 20
-per cento e l’ammontare massimo è compreso tra i 250’000 franchi e i 750’000 franchi.
+perso conformemente ai criteri espressi nell’ordinanza COVID-19 casi di rigore. Le percentuali
+possono raggiungere un massimo del 20 per cento della cifra d’affari annua computabile.
 Fideiussione
-Art. 6bis Il Consiglio di Stato definisce, per settore, la percentuale massima della fideiussione
-conformemente ai criteri espressi nell’ordinanza COVID-19 casi di rigore. La fideiussione è
-compresa tra un minimo del 10 per cento della cifra d’affari annua computabile e un massimo del
-25 per cento e l’ammontare massimo è compreso tra 500’000 franchi e 1’000’000 franchi.
+Art. 6bis3 Il Consiglio di Stato definisce, per settore, la percentuale massima della fideiussione
+conformemente ai criteri espressi nell’ordinanza COVID-19 casi di rigore. La fideiussione può
+raggiungere al massimo il 25 per cento della cifra d’affari annua computabile e un ammontare
+massimo di 1'000'000 di franchi.
 Calcolo della cifra d’affari
 Art. 6ter La cifra d’affari è calcolata in base al valore dei beni venduti e dei servizi forniti, a cui si
 sommano eventuali aiuti pubblici diretti comunali, cantonali o federali in relazione alla pandemia
@@ -114,13 +110,13 @@ massimo di 2’500 franchi (IVA inclusa).
 Finanziamento
 1Per il finanziamento delle misure a favore dei casi di rigore è autorizzata l’erogazione di
 Art. 8
-aiuti finanziari stabiliti secondo l’art. 4 fino ad un importo massimo di 75.6 milioni di franchi, di cui 51.08
-milioni di franchi coperti dalla Confederazione. È data facoltà al Consiglio di Stato di erogare ulteriori
-fondi solo nella misura in cui fossero esclusivamente a carico della Confederazione.
+aiuti finanziari stabiliti secondo l’art. 4 fino ad un importo massimo di 125 milioni di franchi, di cui
+87.5 milioni di franchi coperti dalla Confederazione. È data facoltà al Consiglio di Stato di erogare
+ulteriori fondi solo nella misura in cui fossero esclusivamente a carico della Confederazione.4
 2Per ogni caso con esito positivo è stanziato un contributo massimo di 2’500 franchi (IVA inclusa) per
 i costi dell’impresa di revisione. Per le prestazioni della cooperativa di fideiussione CFSud è prevista
 la copertura delle spese effettive, secondo quanto stabilito nell’accordo di cui all’art. 2 lett. b.
-3Per i costi interni di gestione delle misure dei casi di rigore sono stanziati 1.2 milioni di franchi.
+3Per i costi interni di gestione delle misure dei casi di rigore sono stanziati 1.6 milioni di franchi.5
 4Le spese e i rimborsi di cui sopra sono registrati sul conto di gestione corrente del Dipartimento delle
 finanze e dell’economia.
 Obbligo di informare e assistenza da altre autorità
@@ -129,6 +125,13 @@ Art. 9
 quanto stabilito dall’art. 12a della legge COVID-19, a richiedere ai Comuni qualunque informazione e
 documento utile ai fini di valutare le richieste di sussidio e di effettuare le successive verifiche per
 prevenire, lottare e perseguire gli abusi.
+
+Art. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
+Art. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
+4 Cpv. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
+5 Cpv. modificato dal DL 3.5.2021; in vigore dal 7.5.2021 - BU 2021, 149.
+2
+3
 
 2
 
@@ -169,10 +172,10 @@ del 25 gennaio 2021 è abrogato e sostituito dalla presente legge.
 Entrata in vigore
 Art. 14
 Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-nel Bollettino ufficiale delle leggi ed entra in vigore immediatamente.1
+nel Bollettino ufficiale delle leggi ed entra in vigore immediatamente.6
 Pubblicato nel BU 2021, 100.
 
-1
+6
 
 Entrata in vigore: 2 aprile 2021 - BU 2021, 100.
 3
