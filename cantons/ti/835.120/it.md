@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "835.120"
 title: "Decreto esecutivo che stabilisce le indennità ai corpi pompieri"
 lang: "it"
-version: "2019-10-04"
-source: "https://www.lexfind.ch/tolv/113635/it"
+version: "2021-05-07"
+source: "https://www.lexfind.ch/tolv/206479/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20967"
 format: "pdf"
 ---
@@ -51,7 +51,8 @@ Interventi
 1Le prestazioni dei membri dei corpi pompieri per lo spegnimento di incendi, allagamenti,
 Art. 23
 incidenti, sinistri vari e per l’intervento in caso di inquinamento per fuoriuscita di liquidi nocivi o
-prevenzione sono retribuite con il soldo seguente:
+nell’ambito della prevenzione, compresi interventi per sopralluoghi e collaudi di impianti di
+rilevazione d’incendio, sono retribuite con il soldo seguente:
 a) fr. 84.–
 all’ora agli ufficiali con il grado di tenente colonnello;4
 b) fr. 81.–
@@ -60,14 +61,12 @@ c) fr. 77.–
 all’ora agli ufficiali con il grado di capitano, I ten, tenente e quartiermastro;6
 d) fr. 42.–
 all’ora ai suff;
-e) fr. 35.–
-all’ora agli appuntati;
 Ingresso modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; precedente modifica: BU
 2003, 328.
 2 Art. modificato dal DE 16.5.2017; in vigore dal 19.5.2017 - BU 2017, 135; precedenti modifiche: BU 2003,
-328; BU 2008, 235; BU 2008, 679.
-3 Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; precedenti modifiche: BU 2003,
-328; BU 2008, 235.
+328; BU 2008, 235 e 679.
+3 Art. modificato dal DE 5.5.2021; in vigore dal 7.5.2021 - BU 2021, 151; precedenti modifiche: BU 2003,
+328; BU 2008, 235 e 679.
 4 Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
 5 Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
 6 Lett. modificata dal R 8.7.2014; in vigore dal 1.1.2015 - BU 2014, 385.
@@ -76,11 +75,14 @@ Ingresso modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679; pr
 1
 
 835.120
+e)
 f)
 g)
 h)
 i)
 
+fr. 35.–
+all’ora agli appuntati;
 fr. 32.–
 all’ora ai pompieri;
 fr. 19.–
@@ -133,8 +135,7 @@ m) fr. 16.–
 per tubo, per la riparazione e l’adattamento del raccordo.7
 2Per quanto non previsto dal seguente decreto, per prestazioni speciali, valgono le tariffe riconosciute
 dalla Società svizzera impresari costruttori, Sezione Ticino.
-Manutenzione automezzi e
-attrezzature antincendio
+Manutenzione automezzi e attrezzature antincendio
 a) per incendi
 Art. 48
 Per la manutenzione del perfetto stato d’esercizio degli automezzi e delle attrezzature di
@@ -207,7 +208,7 @@ Pubblicato nel BU 1994, 654.
 Art. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
 Cpv. modificato dal DE 25.11.2008; in vigore dal 1.1.2009 - BU 2008, 679.
 11 Art. modificato dal DE 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
-12 Nota marginale modificata dal DE 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
+12 Nota marginale introdotta dal DE 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
 9
 
 10
