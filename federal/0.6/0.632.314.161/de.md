@@ -4,8 +4,8 @@ sr: "0.632.314.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/597"
 title: "Freihandelsabkommen vom 21. Juni 2011 zwischen den EFTA-Staaten und Hongkong, China (mit Anhängen)"
 lang: "de"
-version: "2017-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20171031/de/xml/fedlex-data-admin-ch-eli-cc-2012-597-20171031-de-xml-1.xml"
+version: "2021-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20210507/de/xml/fedlex-data-admin-ch-eli-cc-2012-597-20210507-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 17. Juli 2012
 
 In Kraft getreten für die Schweiz am 1. Oktober 2012
 
-(Stand am 31. Oktober 2017)
+(Stand am 7. Mai 2021)
 
 Präambel
 
@@ -886,8 +886,9 @@ Liste der Anhänge
 |  | Appendix 5 to Annex X | List of Reservations of Switzerland |
 | Annex XI | Referred to in Subparagraph 1 (a) of Article 4.4 (Reservations) regarding Investment Reservations |  |
 | Annex XII | Referred to in Article 5 (Protection of Intellectual Property Rights) |  |
-| Joint Committee Decisions |  |  |
+| Joint <br>Committee Decisions |  |  |
 | No 7/2017 | Amendments to Appendix 1 and 5 to Annex X "Lists of Reservations and Commitments" |  |
+| No 4/2017 | Amendments to Annex VII "Disciplines on Domestic Regulation" |  |
 
 Geltungsbereich am 1. Oktober 2012
 

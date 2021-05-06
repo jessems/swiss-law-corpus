@@ -4,8 +4,8 @@ sr: "0.632.314.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/597"
 title: "Accord du 21 juin 2011 de libre-échange entre les Etats de l'AELE et Hong Kong, Chine (avec annexes)"
 lang: "fr"
-version: "2017-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20171031/fr/xml/fedlex-data-admin-ch-eli-cc-2012-597-20171031-fr-xml-1.xml"
+version: "2021-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/597/20210507/fr/xml/fedlex-data-admin-ch-eli-cc-2012-597-20210507-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 17 juillet 2012
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> octobre 2012
 
-(Etat le 31 octobre 2017)
+(Etat le 7 mai 2021)
 
 Préambule
 
@@ -886,6 +886,7 @@ Liste des annexes
 | Annex XII | Referred to in Article 5 (Protection of Intellectual Property Rights) |  |
 | Joint Committee Decisions |  |  |
 | No 7/2017 | Amendments to Appendix 1 and 5 to Annex X "Lists of Reservations and Commitments" |  |
+| No 4/2017 | Amendments to Annex VII "Disciplines on Domestic Regulation" |  |
 
 # Champ d’application le 1<sup>er</sup> octobre 2012
 
