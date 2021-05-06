@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "751.120"
 title: "Regolamento sull’organizzazione ed il funzionamento delle Commissioni regionali dei trasporti"
 lang: "it"
-version: "2018-05-11"
-source: "https://www.lexfind.ch/tolv/100738/it"
+version: "2021-05-07"
+source: "https://www.lexfind.ch/tolv/206478/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19637"
 format: "pdf"
 ---
@@ -17,15 +17,14 @@ regionali dei trasporti
 (del 10 luglio 2001)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 2 della Legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e
-di servizi di trasporto del 12 marzo 1997,
+visto l’art. 2 della legge sul coordinamento pianificatorio e finanziario in materia di infrastrutture e di
+servizi di trasporto del 12 marzo 1997,
 decreta:
 Comprensori e settori
 1Il territorio del Cantone è organizzato secondo i seguenti 5 comprensori in cui operano
 Art. 1
 altrettante Commissioni regionali dei trasporti (CRT):
-a) Mendrisiotto: distretto di Mendrisio e Comuni del distretto di Lugano sino al ponte diga di
-Melide;
+a) Mendrisiotto: distretto di Mendrisio e Comuni del distretto di Lugano sino al ponte diga di Melide;
 b) Luganese: distretto di Lugano, esclusi i Comuni a sud del ponte diga di Melide e compreso
 quello di Isone;
 c) Locarnese: distretti di Locarno e Vallemaggia;
@@ -36,7 +35,7 @@ vengono costituiti i Settori di trasporto (Settore), formati dai rispettivi Comu
 Comuni (Associazione) e dagli Enti regionali per lo sviluppo (ERS).2
 3Ogni Settore costituisce di regola una propria Assemblea ed è rappresentato nella CRT con un
 numero proporzionale di membri.
-4E’ data facoltà ai diversi Settori di costituire un’unica Assemblea.
+4È data facoltà ai diversi Settori di costituire un’unica Assemblea.
 Assemblea del settore
 a) composizione e funzionamento
 1L’Assemblea è costituita da un rappresentante di ciascun Comune del Settore,
@@ -56,10 +55,12 @@ b) designare i suoi rappresentanti nella CRT;
 c) individuare i problemi connessi alla mobilità del Settore e proporre la priorità degli interventi;
 d) esaminare i rapporti sottoposti dalla CRT;
 e) provvedere al consolidamento delle proposte della CRT presso i Municipi dei Comuni membri.
+Associazione dei Comuni come Settore
+a) funzionamento
 
-Cpv. modificato dal R 24.5.2017; in vigore dal 30.5.2017 - BU 2017, 137; precedente modifica: BU
-2016, 421.
-2 Cpv. modificato dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
+Cpv. modificato dal R 24.5.2017; in vigore dal 30.5.2017 - BU 2017, 137; precedente modifica: BU 2016,
+421.
+2 Cpv. modificato dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
 3 Cpv. modificato dal R 11.5.2004; in vigore dal 14.5.2004 - BU 2004, 217.
 4 Cpv. introdotto dal R 11.5.2004; in vigore dal 14.5.2004 - BU 2004, 217.
 1
@@ -67,106 +68,87 @@ Cpv. modificato dal R 24.5.2017; in vigore dal 30.5.2017 - BU 2017, 137; precede
 1
 
 751.120
-
-Associazione dei Comuni come Settore
-a) funzionamento5
 1Se il comprensorio dell’Associazione dei Comuni coincide con quello del Settore,
-Art. 46
+Art. 45
 l’Associazione può assumere i compiti e le funzioni dell’Assemblea del Settore per i Comuni che la
 costituiscono.
 2Gli organi dell’Associazione deliberano secondo i propri statuti.
+
 b) compiti
 Art. 5
-L’Associazione ha il compito di:7
-a) designare i suoi rappresentanti nella CRT entro due mesi dal rinnovo dei propri organi;8
+L’Associazione ha il compito di:6
+a) designare i suoi rappresentanti nella CRT entro due mesi dal rinnovo dei propri organi;7
 b) individuare i problemi connessi alla mobilità del Settore e proporre le priorità degli interventi;
 c) esaminare i rapporti sottoposti dalla CRT;
 d) provvedere al consolidamento delle proposte della CRT presso i Municipi dei Comuni membri.
 Commissioni regionali dei trasporti
 a) composizione
-Art. 69
+Art. 68
 1CRT del Mendrisiotto composta da 15 membri, in rappresentanza di 3 Settori di
 trasporto e dell’Ente regionale per lo sviluppo del Mendrisiotto e Basso Ceresio (ERS-MB):
-a) Ceresio Sud: Arogno, Bissone, Maroggia, Melano e Rovio: (2 membri)
-b) Frontiera Ovest: Brusino Arsizio, Coldrerio, Mendrisio, Riva San Vitale e Stabio: (5 membri)
+a) Ceresio Sud: Arogno, Bissone, Maroggia, Melano e Rovio: 2 membri
+b) Frontiera Ovest: Brusino Arsizio, Coldrerio, Mendrisio, Riva San Vitale e Stabio: 5 membri
 c) Frontiera Est: Balerna, Breggia, Castel San Pietro, Chiasso, Morbio Inferiore, Novazzano e
-Vacallo: (7 membri)
-d) Ente regionale per lo sviluppo del Mendrisiotto e Basso Ceresio (ERS-MB): (1 membro).
+Vacallo: 7 membri
+d) Ente regionale per lo sviluppo del Mendrisiotto e Basso Ceresio (ERS-MB): 1 membro
 2CRT del Luganese composta da 15 membri, in rappresentanza di 5 Settori di trasporto:
-a) Lugano: Lugano
-(3 membri)
-b) Ceresio Centrale: Muzzano, Collina d’Oro, Grancia, Melide, Morcote, Paradiso, Sorengo e
-Vico Morcote:
-(3 membri)
+a) Lugano: 3 membri
+b) Ceresio Centrale: Muzzano, Collina d’Oro, Grancia, Melide, Morcote, Paradiso, Sorengo e Vico
+Morcote: 3 membri
 c) Ceresio Nord: Cadempino, Canobbio, Comano, Cureglia, Lamone, Massagno, Savosa, Porza
-e Vezia:
-(3 membri)
-d) Malcantone: Agno, Aranno, Alto Malcantone, Astano, Bedigliora, Bioggio, Cademario,
-Caslano, Croglio, Curio, Magliaso, Manno, Miglieglia, Monteggio, Neggio, Novaggio, Ponte
-Tresa, Pura, Sessa e Vernate:
-(3 membri)
+e Vezia: 3 membri
+d) Malcantone: Agno, Aranno, Alto Malcantone, Astano, Bedigliora, Bioggio, Cademario, Caslano,
+Curio, Magliaso, Manno, Miglieglia, Neggio, Novaggio, Pura, Tresa e Vernate: 3 membri9
 e) Valli di Lugano: Bedano, Capriasca, Gravesano, Isone, Mezzovico-Vira, Monteceneri, Origlio,
-Ponte Capriasca e Torricella-Taverne:
-(3 membri)10
-3CRT del Locarnese composta da 17 membri, in rappresentanza di 9 Settori di trasporto e
-dell’Ente regionale per lo sviluppo del Locarnese e Vallemaggia (ERS-LVM):
-a) Città di Locarno:
-(3 membri)
-b) Verbano Est: Cugnasco-Gerra, Gordola, Lavertezzo Piano, Mergoscia e Tenero-Contra:
-(2 membri)
-c) Verbano Centro: Brione s/Minusio, Minusio, Muralto e Orselina:
-(3 membri)
-d) Valle Verzasca: Brione Verzasca, Corippo, Frasco, Gerra Verzasca Valle, Lavertezzo Valle,
-Sonogno e Vogorno:
-(1 membro)
-e) Associazione dei Comuni e Patriziati dell’Onsernone: Isorno, Gresso, Mosogno, Onsernone e
-Vergeletto:
-(1 membro)
-Nota marginale modificata dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
-Art. modificato dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
-7 Frase modificata dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
-8 Lett. modificata dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
-9 Art. modificato dal R 12.10.2016; in vigore dal 14.10.2016 - BU 2016, 421; precedenti modifiche: BU
+Ponte Capriasca e Torricella-Taverne: 3 membri10
+3CRT del Locarnese composta da 17 membri, in rappresentanza di 9 Settori di trasporto e dell’Ente
+regionale per lo sviluppo del Locarnese e Vallemaggia (ERS-LVM):
+a) Locarno: 3 membri
+b) Verbano Est: Cugnasco-Gerra, Gordola, Lavertezzo, Mergoscia e Tenero-Contra: 2 membri11
+c) Verbano Centro: Brione s/Minusio, Minusio, Muralto e Orselina: 3 membri
+d) Comune di Verzasca: 1 membro12
+e) Comune di Onsernone: 1 membro13
+f) Associazione dei Comuni della Vallemaggia: Avegno Gordevio, Bosco Gurin, Campo
+Vallemaggia, Cerentino, Cevio, Lavizzara, Linescio e Maggia: 1 membro
+g) Circolo della Melezza: Centovalli e Terre di Pedemonte: 1 membro
+h) Verbano Ovest: Ascona, Brissago, Losone e Ronco s/Ascona: 3 membri
+i)
+Gambarogno: 1 membro
+l)
+Ente regionale per lo sviluppo del Locarnese e Vallemaggia (ERS-LVM): 1 membro
+4CRT del Bellinzonese composta da 9 membri, in rappresentanza dei Comuni sottoelencati:
+–
+Bellinzona: 5 membri
+–
+Arbedo-Castione: 1 membro
+–
+Lumino: 1 membro
+–
+S. Antonino: 1 membro
+
+Art. modificato dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
+Frase modificata dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
+7 Lett. modificata dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
+8 Art. modificato dal R 12.10.2016; in vigore dal 14.10.2016 - BU 2016, 421; precedenti modifiche: BU
 2004, 217; BU 2010, 181; BU 2014, 184.
-10 Cpv. modificato dal R 8.5.2018; in vigore dall’11.5.2018 - BU 2018, 175.
+9 Lett. modificata dal R 5.5.2021; in vigore dal 7.5.2021 - BU 2021, 153.
+10 Cpv. modificato dal R 8.5.2018; in vigore dal 11.5.2018 - BU 2018, 175.
+11 Lett. modificata dal R 5.5.2021; in vigore dal 7.5.2021 - BU 2021, 153.
+12 Lett. modificata dal R 5.5.2021; in vigore dal 7.5.2021 - BU 2021, 153.
+13 Lett. modificata dal R 5.5.2021; in vigore dal 7.5.2021 - BU 2021, 153.
 5
 6
 
 2
 
 751.120
-f)
-
-Associazione dei Comuni della Vallemaggia: Avegno-Gordevio, Bosco Gurin, Campo
-Vallemaggia, Cerentino, Cevio, Lavizzara, Linescio e Maggia:
-(1 membro)
-g) Circolo della Melezza: Centovalli e Terre di Pedemonte
-(1 membro)
-h) Verbano Ovest: Ascona, Brissago, Losone e Ronco s/Ascona:
-(3 membri)
-i)
-Comune di Gambarogno:
-(1 membro)
-l)
-Ente regionale per lo sviluppo del Locarnese e Vallemaggia (ERS-LVM):
-(1 membro).
-4CRT del Bellinzonese composta da 9 membri, in rappresentanza dei Comuni sottoelencati:
 –
-Bellinzona: (5 membri)
-–
-Arbedo Castione: (1 membro)
-–
-Lumino: (1 membro)
-–
-S. Antonino: (1 membro)
-–
-Cadenazzo: (1 membro).11
+Cadenazzo: 1 membro.14
 5CRT delle Tre Valli composta da quattro membri, di cui almeno tre dell’Ente regionale per lo
-sviluppo Bellinzona e Valli (ERS-BV), in rappresentanza dei distretti di Leventina, Blenio e
-Riviera.12
+sviluppo Bellinzona e Valli (ERS-BV), in rappresentanza dei distretti di Leventina, Blenio e Riviera.15
 b) designazione dei rappresentanti nella CRT
 1I Municipi dei Comuni con più rappresentanti nella CRT designano almeno uno di essi
-Art. 713
+Art. 716
 tra i propri membri.
 2I delegati dei Settori di trasporto formati da due Comuni sono scelti di regola tra i Municipali dei
 Comuni che ne fanno parte e rappresentano l’intero Settore.
@@ -174,7 +156,7 @@ Comuni che ne fanno parte e rappresentano l’intero Settore.
 ne fanno parte e rappresentano l’intero Settore.
 4I delegati delle Associazioni dei Comuni devono di regola far parte di un esecutivo comunale.
 5I Consigli direttivi degli Enti regionali per lo sviluppo designano i loro rappresentanti, delegando
-almeno un membro che, di regola, deve far parte di un esecutivo comunale.14
+almeno un membro che, di regola, deve far parte di un esecutivo comunale.17
 c) funzionamento
 1La CRT si costituisce entro tre mesi dal rinnovo dei poteri comunali.
 Art. 8
@@ -188,10 +170,10 @@ b) allestire il progetto di Piano cantonale dei trasporti (PCT) relativo agli as
 (compresa la valutazione dei costi, le priorità e la chiave di riparto intercomunale);
 c) allestire, se incaricata dal Dipartimento del territorio, il progetto di PCT relativo agli aspetti
 interregionali;
-d) proporre al Consiglio di Stato l’offerta di trasporto, conformemente all’art. 10 della Legge sui
+d) proporre al Consiglio di Stato l’offerta di trasporto, conformemente all’art. 10 della legge sui
 trasporti pubblici;
 e) formulare i preavvisi per i contributi ai servizi integrativi d’importanza cantonale (art. 37 cpv. 1
-Legge sui trasporti pubblici);
+legge sui trasporti pubblici);
 f) preventivare una valutazione dei costi necessari all’attuazione delle opere previste dal PCT e
 la cronologia temporale degli interventi;
 g) definire l’organizzazione interna e le modalità d’informazione;
@@ -202,33 +184,33 @@ l)
 rappresentare tutti i Comuni della CRT verso l’esterno per tutti i temi concernenti il suo campo
 d’attività.
 2A tal fine la CRT deve preventivamente:
-Cpv. modificato dal R 24.5.2017; in vigore dal 30.5.2017 - BU 2017, 137.
-Cpv. modificato dal R 24.5.2017; in vigore dal 30.5.2017 - BU 2017, 137.
-13 Art. modificato dal R 11.5.2004; in vigore dal 14.5.2004 - BU 2004, 217.
-14 Cpv. modificato dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
-11
-12
-
-3
-
-751.120
-a)
-
-individuare i problemi, stabilire le priorità ed allestire un programma di lavoro e relativo
+a) individuare i problemi, stabilire le priorità ed allestire un programma di lavoro e relativo
 preventivo, secondo modalità e procedure proprie;
 b) valutare, sentita l’Autorità cantonale, l’opportunità di formare uno o più gruppi tecnici composti
 da:
 1. operatori incaricati di elaborare gli studi pianificatori necessari;
 2. rappresentanti dei Servizi competenti dell’Amministrazione cantonale, della
 Confederazione, dei Comuni, degli Enti regionali per lo sviluppo (ERS), delle Imprese di
-trasporto ed altri Enti interessati;15
+trasporto ed altri Enti interessati;18
 c) controllare e coordinare l’avanzamento dei lavori degli operatori;
-d) verificare la fattibilità delle proposte elaborate, ricercando l’adesione dei Comuni e del
-Cantone e consultando Enti e Associazioni;
+d) verificare la fattibilità delle proposte elaborate, ricercando l’adesione dei Comuni e del Cantone
+e consultando Enti e Associazioni;
 e) elaborare ed adottare i preventivi ed i consuntivi per le spese di funzionamento della CRT e
 trasmetterli ai Municipi dei singoli Comuni per esame ed approvazione;
 f) curare e coordinare l’informazione dell’opinione pubblica.
 3La CRT designa un organo incaricato della revisione dei conti.
+
+Cpv. modificato dal R 24.5.2017; in vigore dal 30.5.2017 - BU 2017, 137.
+Cpv. modificato dal R 24.5.2017; in vigore dal 30.5.2017 - BU 2017, 137.
+16 Art. modificato dal R 11.5.2004; in vigore dal 14.5.2004 - BU 2004, 217.
+17 Cpv. modificato dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
+18 Lett. modificata dal R 9.4.2014; in vigore dal 11.4.2014 - BU 2014, 184.
+14
+15
+
+3
+
+751.120
 Ruolo dell’Autorità cantonale
 Art. 10
 Il Consiglio di Stato, tramite i propri Servizi competenti:
@@ -254,18 +236,15 @@ Art. 13
 Le convenzioni già sottoscritte per la costituzione delle Commissioni intercomunali dei
 trasporti sono abrogate e vengono sostituite dal presente regolamento.
 Entrata in vigore
+1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 Art. 14
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi del Cantone Ticino ed entra immediatamente in vigore.16
-E’ abrogato il Regolamento sull’organizzazione ed il funzionamento delle Commissioni regionali dei
+esecutivi del Cantone Ticino ed entra immediatamente in vigore.19
+2È abrogato il regolamento sull’organizzazione ed il funzionamento delle Commissioni regionali dei
 trasporti del 12 giugno 2001.
-
 Pubblicato nel BU 2001, 210.
 
-15
-16
+19
 
 4
 
-Lett. modificata dal R 9.4.2014; in vigore dall’11.4.2014 - BU 2014, 184.
 Entrata in vigore: 13 luglio 2001 - BU 2001, 210.
