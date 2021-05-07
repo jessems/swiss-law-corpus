@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2021-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210424/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210424-it-xml-1.xml"
+version: "2021-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210508/it/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210508-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente l’importazione, il transito e l’esportazion
 
 (OITE-PT-DFI)
 
-del 18 novembre 2015 (Stato 24 aprile 2021) (Stato 24 aprile 2021)
+del 18 novembre 2015 (Stato 8 maggio 2021) (Stato 8 maggio 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -157,12 +157,13 @@ Allegato 1
 | 57. Direttiva 2009/158/CE | Direttiva 2009/158/CE del Consiglio, del 30 novembre 2009, relativa alle norme di polizia sanitaria per gli scambi intracomunitari e le importazioni in provenienza dai paesi terzi di pollame e uova da cova, GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011, pag. 105. |
 | 58. ... |  |
 | 59. Regolamento (UE) n. 206/2010 | Regolamento (UE) n. 206/2010 della Commissione, del 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2020/2204, GU L 438 del 28.12.2020, pag. 7. |
-| 60. Regolamento (UE) n. 605/2010 | Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010, che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte crudo e prodotti a base di latte destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2020/2207, GU L 438 del 28.12.2020, pag. 18. |
+| 60. Regolamento (UE) n. 605/2010Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010, che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte crudo e prodotti a base di latte destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2021/645, GU L 133 del 20.4.2021, pag. 29. [tab] |  |
+| 60. Regolamento (UE) n. 605/2010 | Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010, che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte crudo e prodotti a base di latte destinati al consumo umano, GU L 175 del 10.7.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2021/645, GU L 133 del 20.4.2021, pag. 29. |
 | 61. Decisione 2010/381/UE | Decisione 2010/381/UE della Commissione, dell’8 luglio 2010, relativa a misure urgenti da applicare alle partite di prodotti dell’acquicoltura importati dall’India e destinati al consumo umano, GU L 174 del 9.7.2010, pag. 51; modificata da ultimo dalla decisione di esecuzione (UE) 2016/1774, GU L 271 del 6.10.2016, pag. 7. |
 | 62. ... |  |
 | 63. Decisione 2010/472/UE | Decisione 2010/472/UE della Commissione, del 26 agosto 2010, relativa all’importazione di sperma, ovuli ed embrioni di animali delle specie ovina e caprina nell’Unione, GU L 228 del 31.8.2010, pag. 74; modificata da ultimo dalla decisione di esecuzione (UE) 2020/2217, GU L 438 del 28.12.2020, pag. 60. |
 | 64. Regolamento (UE) n. 142/2011 | Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L 54 del 26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE) 2020/1720, GU L 386 del 18.11.2020, pag. 6 |
-| 65. Decisione 2011/163/UE | Decisione 2011/163/UE della Commissione, del 16 marzo 2011, relativa all’approvazione dei piani presentati da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione (UE) 2020/2218, GU L 438 del 28.12.2020, pag. 63. |
+| 65. Decisione 2011/163/UE | Decisione 2011/163/UE della Commissione, del 16 marzo 2011, relativa all’approvazione dei piani presentati da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE del Consiglio, GU L 70 del 17.3.2011, pag. 40; modificata da ultimo dalla decisione di esecuzione (UE) 2021/653, GU L 138 del 22.4.2021, pag. 1. |
 | 66. Decisione di esecuzione 2011/630/UE | Decisione di esecuzione 2011/630/UE della Commissione, del 20 settembre 2011, relativa alle importazioni nell’Unione di sperma di animali della specie bovina, GU L 247 del 24.9.2011, pag. 32; modificata da ultimo dalla decisione di esecuzione (UE) 2020/2215, GU L 438 del 28.12.2020, pag. 54. |
 | 67. Regolamento (UE) n. 28/2012 | Regolamento (UE) n. 28/2012 della Commissione, dell’11 gennaio 2012, che fissa requisiti per importare nell’Unione e per consentire il transito attraverso di essa di alcuni prodotti composti e che modifica la decisione 2007/275/CE nonché il regolamento (CE) n. 1162/2009, GU L 12 del 14.1.2012, pag. 1; modificato da ultimo dal regolamento (UE) 2019/2124, GU L 321 del 12.12.2019, pag. 73. |
 | 68. Decisione di esecuzione 2012/137/UE | Decisione di esecuzione 2012/137/UE della Commissione, del 1° marzo 2012, relativa alle importazioni nell’Unione di sperma di animali domestici della specie suina, versione della GU L 64 del 3.3.2012, pag. 29; modificata dalla decisione di esecuzione (UE) 2020/2214, GU L 438 del 28.12.2020, pag 51. |
