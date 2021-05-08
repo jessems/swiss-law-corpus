@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "730.000"
 title: "Energiegesetz"
 lang: "de"
-version: "2020-04-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/730.000/versions/1777/show_as_json"
+version: "2021-05-09"
+source: "https://ai.clex.ch/api/de/texts_of_law/730.000/versions/2082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/672"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnerG)
 
-vom 29.04.2001 (Stand 01.04.2020)
+vom 29.04.2001 (Stand 09.05.2021)
 
 Die Landsgemeinde des Kantons Appenzell I.Rh.,
 
@@ -186,6 +186,18 @@ beschliesst:
 
 <sup>1</sup> Der Grosse Rat kann auf dem Verordnungsweg eine kantonale Energieplanung einführen.
 
+###### Art. 14b \* Erneuerbare Energie
+
+<sup>1</sup> Der Kanton leistet einen Beitrag zur Versorgungssicherheit durch die Schaffung günstiger Rahmenbedingungen für die Erzeugung von erneuerbarer Energie.
+
+###### Art. 14c \* Windkraft
+
+<sup>1</sup> Der Kanton setzt sich dafür ein, rechtliche und planerische Voraussetzungen zu schaffen, damit mindestens 10GWh/Jahr elektrische Energie aus Windkraftanlagen erzeugt werden können.
+
+<sup>2</sup> Dieses Ziel ist in erster Linie am Standort Honegg, Bezirk Oberegg, zu erreichen.
+
+<sup>3</sup> Für die definitive Festsetzung des Standorts Honegg im Richtplan ist der Grosse Rat zuständig. In der dafür vorzunehmenden Interessenabwägung ist das Interesse an der Versorungssicherheit mit elektrischer Energie mindestens gleich stark zu gewichten wie das Interesse des Landschaftsschutzes.
+
 # IV. Bestimmungen zur Stromversorgung \*
 
 ###### Art. 15 Versorgungssicherung
@@ -303,6 +315,8 @@ cGS -
 | 28.04.2019 | 01.04.2020 | Art. 11c | eingefügt | 2020-1 |
 | 28.04.2019 | 01.04.2020 | Art. 12a | Titel geändert | 2020-1 |
 | 28.04.2019 | 01.04.2020 | Art. 12a Abs. 1 | geändert | 2020-1 |
+| 09.05.2021 | 09.05.2021 | Art. 14b | eingefügt | 2021-21 |
+| 09.05.2021 | 09.05.2021 | Art. 14c | eingefügt | 2021-21 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -350,6 +364,8 @@ cGS -
 | Art. 12a | 28.04.2019 | 01.04.2020 | Titel geändert | 2020-1 |
 | Art. 12a Abs. 1 | 28.04.2019 | 01.04.2020 | geändert | 2020-1 |
 | Art. 14a | 26.04.2009 | 01.01.2010 | eingefügt | - |
+| Art. 14b | 09.05.2021 | 09.05.2021 | eingefügt | 2021-21 |
+| Art. 14c | 09.05.2021 | 09.05.2021 | eingefügt | 2021-21 |
 | Titel IV. | 26.04.2009 | 01.01.2010 | geändert | - |
 | Art. 17 Abs. 4 | 25.04.2004 | 25.04.2004 | geändert | - |
 | Art. 19 Abs. 1 | 24.04.2005 | 01.01.2007 | geändert | - |
