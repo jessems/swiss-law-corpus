@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "175.11.230420.1"
 title: "ARRÊTÉ relatif à l'adaptation de certaines règles en matière communale dans le cadre de la lutte contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-12-03"
-source: "https://www.lexfind.ch/tolv/192177/fr"
+version: "2021-05-11"
+source: "https://www.lexfind.ch/tolv/206498/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32504"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 03.12.2020 (Actuelle)
-Document généré le : 04.12.2020
+Entrée en vigueur dès le 11.05.2021 (Actuelle)
+Document généré le : 11.05.2021
 
 ARRÊTÉ
 175.11.230420.1
@@ -68,19 +68,15 @@ Modifié par le arrêté du 28.10.2020 entré en vigueur le 28.10.2020
 
 Art. 5
 
-Transmission aux préfets
+Transmission aux préfets 3
 
-1 En dérogation aux articles 93g LC et 38 RCCom, le délai de transmission des comptes et du rapport de
-
-gestion 2019 aux préfets est fixé au 15 octobre 2020.
+1 ...
 
 Art. 6
 
-Transmission au département
+Transmission au département 3
 
-1 En dérogation à l'article 41 RCCom, le délai pour transmettre le résumé des comptes 2019 au
-
-département est fixé au 15 novembre 2020.
+1 ...
 
 Art. 7
 
@@ -98,18 +94,20 @@ Section II
 Art. 9
 
 Autorités communales
-Séances des conseils généraux et communaux 1, 2
+Séances des conseils généraux et communaux 1, 2, 3
 
 1 Les conseils généraux et communaux sont autorisés à se réunir, pour autant que les
 
 recommandations de l'Office fédéral de la santé publique (OFSP) en matière de distance sociale et
 d'hygiène soient respectées. Le port du masque est obligatoire durant toute la séance, hormis pour
 l'orateur, si celui-ci se trouve à plus d'1.5 mètre des autres personnes présentes. Les séances sont
-accessibles à la presse, mais pas au public.
+accessibles à la presse et au public, aux conditions posées par l'article 6, alinéa 1bis de l'ordonnance
+fédérale du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation
+particulière (ordonnance COVID-19 Situation particulière).
 2 Les conseils généraux ou communaux qui entendent se réunir en informent le préfet qui examine si
 
-les recommandations de l'OFSP sont respectées. Si tel n'est pas le cas, il peut interdire la tenue de la
-séance.
+les conditions posées à l'article 1er, y compris s'agissant du public, sont respectées. Si tel n'est pas le
+cas, il peut interdire la tenue de la séance ou en interdire l'accès au public.
 3 Si un conseil général ou communal ne peut se réunir en raison du non-respect des recommandations
 
 de l'OFSP, il peut requérir du Département des institutions et du territoire qu'il l'autorise à prendre des
@@ -127,9 +125,11 @@ directive les conditions de cette autorisation.
 respect des recommandations de l'OFSP en matière de distance sociale et d'hygiène. Le port du
 masque est obligatoire pour toute la séance.
 
+3
 1
 2
 
+Modifié par le arrêté du 05.05.2021 entré en vigueur le 11.05.2021
 Modifié par le arrêté du 28.10.2020 entré en vigueur le 28.10.2020
 Modifié par le arrêté du 02.12.2020 entré en vigueur le 03.12.2020
 
