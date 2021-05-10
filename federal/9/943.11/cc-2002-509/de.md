@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Verordnung vom 4. September 2002 über das Gewerbe der Reisenden (RGV)"
 lang: "de"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20200511/de/xml/fedlex-data-admin-ch-eli-cc-2002-509-20200511-de-xml-1.xml"
+version: "2021-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20210511/de/xml/fedlex-data-admin-ch-eli-cc-2002-509-20210511-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Gewerbe der Reisenden
 
 (RGV)**<sup>[^1]</sup>**
 
-vom 4. September 2002 (Stand am 11. Mai 2020)
+vom 4. September 2002 (Stand am 11. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -487,10 +487,10 @@ Anhang 3
 [^12]: Fassung gemäss Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 [^13]: SR 631.0
 [^14]: Fassung gemäss Anhang 3 Ziff. 3 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^15]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft vom 11. Mai 2020 bis zum 10. Mai 2021 (AS 2020 1509).
+[^15]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft seit 11. Mai 2020 (AS 2020 1509; 2021 249).
 [^16]: Eingefügt durch Ziff. I der V vom 8. Dez. 2017, in Kraft seit 1. Juli 2018 (AS 2018 853).
 [^17]: SR 946.512
-[^18]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft vom 11. Mai 2020 bis zum 10. Mai 2021 (AS 2020 1509).
+[^18]: Eingefügt durch Ziff. I der V vom 8. Mai 2020, in Kraft seit 11. Mai 2020 (AS 2020 1509; 2021 249).
 [^19]: Steht für: Deutsche Akkreditierungsstelle
 [^20]: Steht für: Comité français d’accréditation
 [^21]: Steht für: Akkreditierung Austria
