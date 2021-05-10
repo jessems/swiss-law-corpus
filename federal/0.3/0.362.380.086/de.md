@@ -4,8 +4,8 @@ sr: "0.362.380.086"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/602"
 title: "Notenaustausch vom 20. Dezember 2018 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2018/1862 über die Einrichtung, den Betrieb und die Nutzung des SIS im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 und des Beschlusses 2010/261/EU (Weiterentwicklung des Schengen-Besitzstands)"
 lang: "de"
-version: "2019-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/602/20191228/de/xml/fedlex-data-admin-ch-eli-cc-2019-602-20191228-de-xml-1.xml"
+version: "2021-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/602/20210511/de/xml/fedlex-data-admin-ch-eli-cc-2019-602-20210511-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,22 +17,22 @@ Notenaustausch vom 20. Dezember 2018<br>zwischen der Schweiz und der Europäisch
 
 (Weiterentwicklung des Schengen-Besitzstands)
 
-Von der Schweiz vorläufig angewendet ab 28. Dezember 2019[^1]
+Von der Schweiz vorläufig angewendet ab 28. Dezember 2019[^1]<br>In Kraft getreten am 11. Mai 2021[^2]
 
-(Stand am 28. Dezember 2019)
+(Stand am 11. Mai 2021)
 
 Übersetzung
 
 | Mission der Schweiz bei der Europäischen Union | Brüssel, den 20. Dezember 2018 Generalsekretariat des Rates der Europäischen Union Generaldirektion D Justiz und Inneres Brüssel |
 |---|---|
 
-Die Mission der Schweiz bei der Europäischen Union entbietet dem Generalsekretariat des Rates der Europäischen Union ihre Empfehlung und beehrt sich, mit Bezug auf die Notifikation des Rates vom 20. November 2018, die erstellt worden ist gestützt auf Artikel 7 Absatz 2 Buchstabe a erster Satz des Abkommens zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (nachfolgend: Assoziierungsabkommen), das am 26. Oktober 2004[^2] in Luxemburg unterzeichnet worden ist, den Empfang dieser Notifikation zu bestätigen. Letztere hat folgenden Inhalt:
+Die Mission der Schweiz bei der Europäischen Union entbietet dem Generalsekretariat des Rates der Europäischen Union ihre Empfehlung und beehrt sich, mit Bezug auf die Notifikation des Rates vom 20. November 2018, die erstellt worden ist gestützt auf Artikel 7 Absatz 2 Buchstabe a erster Satz des Abkommens zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (nachfolgend: Assoziierungsabkommen), das am 26. Oktober 2004[^3] in Luxemburg unterzeichnet worden ist, den Empfang dieser Notifikation zu bestätigen. Letztere hat folgenden Inhalt:
 
 «In Übereinstimmung mit Artikel 7 Absatz 2 Buchstabe a erster Satz in Verbindung mit Artikel 14 Absatz 1 des Abkommens, welches die Schweiz an den Schengen-Besitzstand assoziiert, wird der Schweiz hiermit die Verabschiedung des folgenden Rechtsakts notifiziert:
 
 - Verordnung des Europäischen Parlaments und des Rates über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission
 - Dokument des Rates: PE-CONS 36/18
-- Datum der Annahme: 19. November 2018»[^3]
+- Datum der Annahme: 19. November 2018»[^4]
 
 Gemäss Artikel 7 Absatz 2 Buchstabe a zweiter Satz des Assoziierungsabkommens und unter Vorbehalt der Erfüllung der verfassungsrechtlichen Voraussetzungen der Schweiz informiert die Mission der Schweiz bei der Europäischen Union das Generalsekretariat des Rates der Europäischen Union, dass die Schweiz den Inhalt des Rechtsakts, welcher der Notifikation des Rates beigelegt und Teil dieser Antwortnote ist, akzeptiert und in ihre innerstaatliche Rechtsordnung umsetzen wird.
 
@@ -44,15 +44,16 @@ Dieses Abkommen wird zum Zeitpunkt der Notifikation durch die Schweiz über die 
 
 Zu dem von der Europäischen Kommission im Einklang mit Artikel 79 Absatz 2 der oben genannten Verordnung festzulegenden Zeitpunkt, ab dem das angepasste Schengener Informationssystem seinen Betrieb aufnehmen wird, werden folgende Notenaustausche beendet:
 
-- – Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006[^4] über den Zugang von für die Ausstellung von Kfz-Zulassungsbescheinigungen zuständigen Dienststellen der Mitgliedstaaten zum SIS II;
-- – Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses 2007/533/JI des Rates vom 12. Juni 2007[^5] über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems der zweiten Generation (SIS II).
+- – Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Gemeinschaft betreffend die Übernahme der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates vom 20. Dezember 2006[^5] über den Zugang von für die Ausstellung von Kfz-Zulassungsbescheinigungen zuständigen Dienststellen der Mitgliedstaaten zum SIS II;
+- – Notenaustausch vom 28. März 2008 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme des Beschlusses 2007/533/JI des Rates vom 12. Juni 2007[^6] über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems der zweiten Generation (SIS II).
 
 Eine Kopie dieser Note wird der Europäischen Kommission, Generalsekretariat, SG.A.3, Brüssel, übermittelt.
 
 Die Mission der Schweiz bei der Europäischen Union benützt die Gelegenheit, um das Generalsekretariat des Rates der Europäischen Union ihrer ausgezeichneten Hochachtung zu versichern.
 
 [^1]: Folgende Bestimmungen der Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission, werden von der Schweiz vorläufig angewendet: Art. 77 Nr. 7 und 8.
-[^2]: SR 0.362.31
-[^3]: Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission, Fassung gemäss ABl. L 312 vom 7.12.2018, S. 56.
-[^4]: SR 0.362.380.009
-[^5]: SR 0.362.380.007
+[^2]: AS 2021 367
+[^3]: SR 0.362.31
+[^4]: Verordnung (EU) 2018/1862 des Europäischen Parlaments und des Rates vom 28. November 2018 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI des Rates und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 des Europäischen Parlaments und des Rates und des Beschlusses 2010/261/EU der Kommission, Fassung gemäss ABl. L 312 vom 7.12.2018, S. 56.
+[^5]: SR 0.362.380.009
+[^6]: SR 0.362.380.007
