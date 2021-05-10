@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordonnance du 4 septembre 2002 sur le commerce itinérant (OCi)"
 lang: "fr"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20200511/fr/xml/fedlex-data-admin-ch-eli-cc-2002-509-20200511-fr-xml-1.xml"
+version: "2021-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20210511/fr/xml/fedlex-data-admin-ch-eli-cc-2002-509-20210511-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le commerce itinérant
 
 (OCI)**[^1]**
 
-du 4 septembre 2002 (Etat le 11 mai 2020)
+du 4 septembre 2002 (Etat le 11 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -488,10 +488,10 @@ Annexe 3
 [^12]: Nouvelle teneur selon le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
 [^13]: RS 631.0
 [^14]: Nouvelle teneur selon l’annexe 3 ch. 3 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^15]: Introduit par le ch. I de l’O du 8 mai 2020, en vigueur du 11 mai 2020 au 10 mai 2021 (RO 2020 1509).
+[^15]: Introduit par le ch. I de l’O du 8 mai 2020, en vigueur depuis le 11 mai 2020 (RO 2020 1509; 2021 249).
 [^16]: Introduite par le ch. I de l’O du 8 déc. 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 853).
 [^17]: RS 946.512
-[^18]: Introduite par le ch. I de l’O du 8 mai 2020, en vigueur du 11 mai 2020 au 10 mai 2021 (RO 2020 1509).
+[^18]: Introduite par le ch. I de l’O du 8 mai 2020, en vigueur depuis le 11 mai 2020 (RO 2020 1509; 2021 249).
 [^19]: Acronyme de: Deutsche Akkreditierungsstelle
 [^20]: Acronyme de: Comité français d’accréditation
 [^21]: Acronyme de: Akkreditierung Austria

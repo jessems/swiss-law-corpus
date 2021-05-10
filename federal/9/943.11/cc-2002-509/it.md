@@ -4,8 +4,8 @@ sr: "943.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/509"
 title: "Ordinanza del 4 settembre 2002 sul commercio ambulante (OCAmb)"
 lang: "it"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20200511/it/xml/fedlex-data-admin-ch-eli-cc-2002-509-20200511-it-xml-1.xml"
+version: "2021-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/509/20210511/it/xml/fedlex-data-admin-ch-eli-cc-2002-509-20210511-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul commercio ambulante
 
 (OCAmb)**[^1]**
 
-del 4 settembre 2002 (Stato 11 maggio 2020)
+del 4 settembre 2002 (Stato 11 maggio 2021) (Stato 11 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -38,7 +38,7 @@ Ai sensi della presente ordinanza si intende per:
 - c.[^6] *baracconisti:* persone fisiche o giuridiche che, a titolo professionale e in luoghi non fissi, intrattengono il pubblico mettendo a sua disposizione impianti;
 - d.[^7] *impresari circensi:* persone fisiche o giuridiche che, a titolo professionale e in luoghi non fissi, intrattengono il pubblico in o su impianti offrendogli spettacoli;
 - e. *impianti:*macchine o strutture mobili, destinate o idonee ad essere montate e smontate ripetutamente per gli scopi descritti nelle lettere c-d;
-- f.[^8] *registro di controllo:* registro valutato e allestito da un organo indipendente di valutazione della conformità, svizzero o estero, contenente tutti i dati necessari sul funzionamento e la storia dell’impianto, come piani di costruzione, attestati del produttore, calcoli, documenti tecnici, procedure di <br> controllo da parte di un organismo d’ispezione e autorizzazione valida;
+- f.[^8] *registro di controllo:* registro valutato e allestito da un organo indipendente di valutazione della conformità, svizzero o estero, contenente tutti i dati necessari sul funzionamento e la storia dell’impianto, come piani di costruzione, attestati del produttore, calcoli, documenti tecnici, procedure di controllo da parte di un organismo d’ispezione e autorizzazione valida;
 - g. *registro d’ispezione:* documentazione tecnica allestita da un organismo d’ispezione (art. 22) su mandato del baracconista o dell’impresario circense sulla base di un controllo a vista, per gli impianti che non dispongono di un registro di controllo.
 
 # Sezione 2: Autorizzazione per i commercianti ambulanti
@@ -198,7 +198,7 @@ Entro sette giorni dalla consegna o dal rinnovo della tessera di legittimazione,
 
 <sup>2</sup> Può revocare direttamente la tessera di legittimazione a singoli commercianti ambulanti, se le condizioni di cui all’articolo 10 della legge federale sono adempiute.
 
-###### Art. 18 Revoca dell’abilitazione al rilascio delle tessere<br>di legittimazione
+###### Art. 18 Revoca dell’abilitazione al rilascio delle tessere di legittimazione
 
 <sup>1</sup> Se constata che un’impresa o un’associazione di categoria abilitata a rilasciare tessere di legittimazione non garantisce più il rispetto delle prescrizioni legali, l’autorità cantonale competente le revoca l’abilitazione. Può impartirle un termine per ritirare le tessere di legittimazione dei dipendenti, soci o dipendenti di questi ultimi.
 
@@ -489,10 +489,10 @@ Allegato 3
 [^13]: Nuovo testo giusta il n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 [^14]: RS 631.0
 [^15]: Nuovo testo giusta l’all. 3 n. 3 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^16]: Introdotto dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 al 10 mag. 2021 (RU 2020 1509).
+[^16]: Introdotto dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
 [^17]: Introdotta dal n. I dell’O dell’8 dic. 2017, in vigore dal 1° lug. 2018 (RU 2018 853).
 [^18]: RS 946.512
-[^19]: Introdotta dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 al 10 mag. 2021 (RU 2020 1509).
+[^19]: Introdotta dal n. I dell’O dell’8 mag. 2020, in vigore dall’11 mag. 2020 (RU 2020 1509; 2021 249).
 [^20]: Deutsche Akkreditierungsstelle
 [^21]: Comité français d’accréditation
 [^22]: Akkreditierung Austria
