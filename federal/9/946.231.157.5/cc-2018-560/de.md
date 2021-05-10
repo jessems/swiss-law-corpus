@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2021-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210430/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210430-de-xml-1.xml"
+version: "2021-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210511/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210511-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Myanmar
 
-vom 17. Oktober 2018 (Stand am 30. April 2021)
+vom 17. Oktober 2018 (Stand am 11. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
