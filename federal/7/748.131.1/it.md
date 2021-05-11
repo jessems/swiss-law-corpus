@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050"
 title: "Ordinanza del 23 novembre 1994 sull'infrastruttura aeronautica (OSIA)"
 short: "OSIA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20210101-it-xml-2.xml"
+version: "2021-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3050_3050_3050/20210512/it/xml/fedlex-data-admin-ch-eli-cc-1994-3050_3050_3050-20210512-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’infrastruttura aeronautica
 
 (OSIA)
 
-del 23 novembre 1994 (Stato 1° gennaio 2021)
+del 23 novembre 1994 (Stato 12 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -418,7 +418,7 @@ L’autorità incaricata di approvare i piani valuta i pareri di Cantoni e servi
 
 <sup>1</sup> Un progetto di costruzione si considera iniziato con la modinatura o, in assenza della modinatura, con l’inizio dei lavori o con l’avvio di altre misure che necessitano singolarmente di un’approvazione dei piani.
 
-<sup>2</sup> La validità di un progetto iniziato entro i termini previsti e interrotto per oltre un anno deve essere prolungata se sono trascorsi oltre cinque anni dalla decisione di approvazione dei piani.
+<sup>2</sup> La validità di un progetto iniziato entro i termini previsti e interrotto per oltre un anno deve essere prolungata se sono trascorsi oltre cinque anni dalla decisione di approvazione dei piani passata in giudicato.[^57]
 
 <sup>3</sup> Le domande di prolungamento devono essere presentate all’autorità incaricata di approvare i piani al più tardi tre mesi prima della scadenza della validità specificando i motivi. L’autorità decide entro un mese.
 
@@ -440,7 +440,7 @@ Le domande intese a stabilire zone riservate devono:
 
 <sup>2</sup> Le zone riservate sono stabilite se soddisfano gli obiettivi e le esigenze del PSIA e se l’interesse di lasciar libero un fondo per installarvi un aerodromo prevale su tutti gli altri interessi.
 
-### Sezione 6: Progetti di costruzione non soggetti ad approvazione e impianti accessori[^57]
+### Sezione 6: Progetti di costruzione non soggetti ad approvazione e impianti accessori[^58]
 
 ###### Art. 28 Progetti di costruzione
 
@@ -462,45 +462,45 @@ Non necessitano di un’approvazione dei piani:
 Il capoverso 1 non si applica ai progetti di costruzione:
 
 - a. che, secondo le disposizioni del rimanente diritto federale, richiedono un’autorizzazione o un’approvazione; o
-- b. per i quali l’UFAC effettua un esame specifico dal profilo della navigazione aerea secondo l’articolo 9.[^58]
+- b. per i quali l’UFAC effettua un esame specifico dal profilo della navigazione aerea secondo l’articolo 9.[^59]
 
-<sup>3</sup> Tutti i progetti di costruzione devono essere portati a conoscenza dell’UFAC almeno dieci giorni lavorativi prima dell’inizio dei relativi lavori.[^59]
+<sup>3</sup> Tutti i progetti di costruzione devono essere portati a conoscenza dell’UFAC almeno dieci giorni lavorativi prima dell’inizio dei relativi lavori.[^60]
 
-<sup>4</sup> L’UFAC comunica all’esercente dell’aerodromo, entro dieci giorni lavorativi, se intende sottoporre il progetto a un esame specifico dal profilo della navigazione aerea. Se tale esame viene effettuato, si applicano le disposizioni sulla procedura semplificata di approvazione dei piani (art. 37*i* LNA).[^60]
+<sup>4</sup> L’UFAC comunica all’esercente dell’aerodromo, entro dieci giorni lavorativi, se intende sottoporre il progetto a un esame specifico dal profilo della navigazione aerea. Se tale esame viene effettuato, si applicano le disposizioni sulla procedura semplificata di approvazione dei piani (art. 37*i* LNA).[^61]
 
-<sup>5</sup> Per il resto l’esercente dell’aerodromo è responsabile del rispetto delle disposizioni del diritto federale.[^61]
+<sup>5</sup> Per il resto l’esercente dell’aerodromo è responsabile del rispetto delle disposizioni del diritto federale.[^62]
 
-<sup>6</sup> Non sono necessarie autorizzazioni e piani cantonali. L’esercente dell’aerodromo tiene conto del diritto cantonale nella misura in cui esso non limita in maniera sproporzionata la costruzione e l’esercizio dell’aerodromo.[^62]
+<sup>6</sup> Non sono necessarie autorizzazioni e piani cantonali. L’esercente dell’aerodromo tiene conto del diritto cantonale nella misura in cui esso non limita in maniera sproporzionata la costruzione e l’esercizio dell’aerodromo.[^63]
 
-###### Art. 29[^63] Impianti accessori
+###### Art. 29[^64] Impianti accessori
 
-<sup>1</sup> Agli impianti accessori si applica la procedura cantonale di autorizzazione di costruzione oppure, se del caso, la procedura di approvazione dei piani della Confederazione prevista per l’impianto interessato.[^64]
+<sup>1</sup> Agli impianti accessori si applica la procedura cantonale di autorizzazione di costruzione oppure, se del caso, la procedura di approvazione dei piani della Confederazione prevista per l’impianto interessato.[^65]
 
 <sup>2</sup> Il servizio cantonale competente porta la domanda di costruzione a conoscenza dell’UFAC.
 
 <sup>3</sup> L’UFAC controlla se si tratta di un impianto d’aerodromo o di un impianto accessorio, e comunica all’autorità cantonale, entro dieci giorni lavorativi dopo aver ricevuto la documentazione completa, se intende sottoporre il progetto a un esame specifico della navigazione aerea. In questo caso, la licenza edilizia può essere rilasciata solo dopo la conclusione di tale esame da parte dell’UFAC.
 
-### Sezione 7:[^65] Servizi di assistenza a terra
+### Sezione 7:[^66] Servizi di assistenza a terra
 
-###### Art. 29a[^66] Disposizioni applicabili
+###### Art. 29a[^67] Disposizioni applicabili
 
-Per l’organizzazione e l’esercizio dei servizi di assistenza a terra vale la Direttiva 96/67/CE[^67].
+Per l’organizzazione e l’esercizio dei servizi di assistenza a terra vale la Direttiva 96/67/CE[^68].
 
 ###### Art. 29b Regolamentazione dell’accesso al mercato
 
-<sup>1</sup> L’esercente dell’aeroporto disciplina nel regolamento d’esercizio l’accesso al mercato dei servizi di assistenza a terra secondo la Direttiva 96/67/CE[^68] e l’allegato 1 della presente ordinanza concernente i servizi summenzionati.[^69]
+<sup>1</sup> L’esercente dell’aeroporto disciplina nel regolamento d’esercizio l’accesso al mercato dei servizi di assistenza a terra secondo la Direttiva 96/67/CE[^69] e l’allegato 1 della presente ordinanza concernente i servizi summenzionati.[^70]
 
 <sup>2</sup> Esso comunica all’UFAC i nomi dei prestatori di servizio e degli utenti che effettuano l’autoassistenza, precisando quali categorie di assistenza praticano. Devono inoltre essere comunicate eventuali modifiche dei rapporti.
 
 <sup>3</sup> Il DATEC può sottoporre l’attività di un prestatore di servizio o di un utente che pratica l’autoassistenza all’obbligo di autorizzazione ai sensi dell’articolo 14 della Direttiva 96/67/CE del Consiglio del 15 ottobre 1996.
 
-### Sezione 8:[^70] Capo d’aerodromo
+### Sezione 8:[^71] Capo d’aerodromo
 
 ###### Art. 29c Nomina, autorizzazione e revoca
 
 <sup>1</sup> L’esercente dell’aerodromo nomina un capo d’aerodromo. Successivamente, comunica la persona nominata all’UFAC.
 
-<sup>2</sup> L’UFAC rilascia l’autorizzazione se la persona in questione dispone delle capacità e della formazione necessarie allo svolgimento dei suoi compiti.[^71]
+<sup>2</sup> L’UFAC rilascia l’autorizzazione se la persona in questione dispone delle capacità e della formazione necessarie allo svolgimento dei suoi compiti.[^72]
 
 <sup>3</sup> L’UFAC può revocare l’autorizzazione se la persona in questione viola ripetutamente i suoi obblighi.
 
@@ -552,23 +552,23 @@ Per l’organizzazione e l’esercizio dei servizi di assistenza a terra vale la
 
 <sup>1</sup> Il capo d’aerodromo esamina le domande di rinnovo delle licenze per il personale di volo e di terra e ne attesta la correttezza sulla base delle direttive dell’UFAC.
 
-<sup>2</sup> Riscuote le tasse conformemente all’ordinanza del 28 settembre 2007[^72] sugli emolumenti dell’Ufficio federale dell’aviazione civile.
+<sup>2</sup> Riscuote le tasse conformemente all’ordinanza del 28 settembre 2007[^73] sugli emolumenti dell’Ufficio federale dell’aviazione civile.
 
-## Capitolo 2:[^73] Uso civile di aerodromi militari
+## Capitolo 2:[^74] Uso civile di aerodromi militari
 
-###### Art. 30[^74] Categorie della coutenza di un aerodromo militare a fini civili
+###### Art. 30[^75] Categorie della coutenza di un aerodromo militare a fini civili
 
 <sup>1</sup> La coutenza di un aerodromo militare a fini civili è da ritenersi regolare se i movimenti di volo civili superano il dieci per cento di quelli militari oppure i 1000 movimenti di volo a motore l’anno. Determinante per il calcolo è la media del numero di movimenti effettuati negli ultimi tre anni civili.
 
 <sup>2</sup> I restanti casi sono da ritenersi coutenza occasionale a fini civili.
 
-###### Art. 30a[^75] Costruzioni per la coutenza di aerodromi militari a fini civili
+###### Art. 30a[^76] Costruzioni per la coutenza di aerodromi militari a fini civili
 
 <sup>1</sup> Per le costruzioni che, in tutto o in parte preponderante, sono state realizzate, modificate o per le quali è stata cambiata la destinazione d’uso ai fini di un uso civile di un aerodromo militare si applicano le disposizioni relative agli aerodromi civili.
 
 <sup>2</sup> L’approvazione dei piani viene rilasciata d’intesa con il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS).
 
-###### Art. 30b[^76] Coutenza regolare di un aerodromo militare a scopi civili
+###### Art. 30b[^77] Coutenza regolare di un aerodromo militare a scopi civili
 
 <sup>1</sup> L’uso regolare di un aerodromo militare a fini civili richiede un accordo tra la Confederazione, rappresentata dal DDPS, e il coutente dell’aerodromo a fini civili (esercente civile).
 
@@ -578,7 +578,7 @@ Per l’organizzazione e l’esercizio dei servizi di assistenza a terra vale la
 
 <sup>4</sup> Nella domanda di autorizzazione del regolamento d’esercizio l’esercente civile dell’aerodromo illustra all’UFAC in che misura l’infrastruttura militare deroga alle prescrizioni sull’infrastruttura civile. In caso di deroghe l’esercente civile dell’aerodromo dimostra che la sicurezza dell’esercizio civile è comunque garantita.
 
-###### Art. 30c[^77] Coutenza occasionale di un aerodromo militare a fini civili
+###### Art. 30c[^78] Coutenza occasionale di un aerodromo militare a fini civili
 
 <sup>1</sup> I voli civili occasionali devono essere autorizzati dal comando dell’aerodromo interessato.
 
@@ -588,7 +588,7 @@ Per l’organizzazione e l’esercizio dei servizi di assistenza a terra vale la
 
 <sup>4</sup> Le Forze aeree comunicano ogni anno i movimenti di volo civili e militari dell’anno precedente.
 
-###### Art. 31[^78] Cambiamento d’uso di aerodromi militari in aerodromi civili
+###### Art. 31[^79] Cambiamento d’uso di aerodromi militari in aerodromi civili
 
 <sup>1</sup> L’uso a fini civili degli impianti di un ex aerodromo militare o di una parte di esso necessita di un’autorizzazione o di una concessione d’esercizio.
 
@@ -600,7 +600,7 @@ Per l’organizzazione e l’esercizio dei servizi di assistenza a terra vale la
 
 ## Capitolo 3: ...
 
-###### Art. 32 a 35[^79]
+###### Art. 32 a 35[^80]
 
 ## Capitolo 4: Lotta contro il rumore
 
@@ -622,7 +622,7 @@ Il regolamento d’esercizio può prevedere restrizioni applicabili ai voli di c
 
 ### Sezione 2: Regolamentazione applicabile ai voli notturni
 
-###### Art. 39[^80] Principi
+###### Art. 39[^81] Principi
 
 <sup>1</sup> I decolli e gli atterraggi di voli non commerciali sono vietati fra le ore 22 e le ore 6.
 
@@ -632,7 +632,7 @@ Il regolamento d’esercizio può prevedere restrizioni applicabili ai voli di c
 
 <sup>4</sup> Il numero dei decolli e degli atterraggi fra le ore 22 e le ore 6, nonché i tipi di aeromobili impiegati, devono figurare nella statistica degli aerodromi.
 
-###### Art. 39a[^81] Limitazioni relative ai voli commerciali sugli aeroporti nazionali di Ginevra e Zurigo
+###### Art. 39a[^82] Limitazioni relative ai voli commerciali sugli aeroporti nazionali di Ginevra e Zurigo
 
 <sup>1</sup>
 
@@ -653,7 +653,7 @@ Gli atterraggi di voli commerciali sugli aeroporti nazionali di Ginevra e Zurigo
 
 <sup>3</sup> I decolli o gli atterraggi in ritardo rispetto al piano di volo sono consentiti al massimo sino alle ore 00.30.
 
-###### Art. 39b[^82] Limitazioni relative ai voli commerciali sugli altri aerodromi
+###### Art. 39b[^83] Limitazioni relative ai voli commerciali sugli altri aerodromi
 
 <sup>1</sup>
 
@@ -664,11 +664,11 @@ I decolli e gli atterraggi di voli commerciali dagli altri aeroporti sono:
 
 <sup>2</sup> I decolli e gli atterraggi di voli commerciali sui campi d’aviazione sono vietati fra le ore 22 e le ore 6.
 
-###### Art. 39c[^83] Emissione fonica determinante
+###### Art. 39c[^84] Emissione fonica determinante
 
-L’indice di rumore determinante è la media aritmetica dei due valori d’ammissione misurati lateralmente e flyover di un tipo di aeromobile, calcolata secondo la norma dell’Organizzazione dell’aviazione civile internazionale ICAO, allegato 16, volume 1, capitolo 3[^84].
+L’indice di rumore determinante è la media aritmetica dei due valori d’ammissione misurati lateralmente e flyover di un tipo di aeromobile, calcolata secondo la norma dell’Organizzazione dell’aviazione civile internazionale ICAO, allegato 16, volume 1, capitolo 3[^85].
 
-###### Art. 39d[^85] Eccezioni
+###### Art. 39d[^86] Eccezioni
 
 <sup>1</sup>
 
@@ -681,58 +681,58 @@ Non sottostanno a limitazioni:
 
 <sup>2</sup> In caso di eventi straordinari non previsti, l’esercente dell’aerodromo può concedere deroghe alle disposizioni di cui all’articolo 39 capoversi 1 e 2. Egli comunica queste deroghe all’UFAC.
 
-<sup>2bis</sup> ...[^86]
+<sup>2bis</sup> ...[^87]
 
 <sup>3</sup>
 
 L’UFAC può autorizzare temporaneamente decolli e atterraggi di aeromobili fra le ore 22 e le ore 6:
 
 - a. per salvaguardare interessi pubblici significativi, per esempio in caso di catastrofi naturali o per evitare tumulti, dopo aver sentito i Cantoni e gli aerodromi interessati;
-- b. per voli di misurazione sugli aeroporti di Ginevra e Zurigo, nella misura in cui non possano essere svolti regolarmente durante le ore di esercizio diurno.[^87]
+- b. per voli di misurazione sugli aeroporti di Ginevra e Zurigo, nella misura in cui non possano essere svolti regolarmente durante le ore di esercizio diurno.[^88]
 
-<sup>4</sup> L’UFAC informa il pubblico e l’Ufficio federale dell'ambiente in merito ai voli notturni autorizzati conformemente al capoverso 3.[^88]
+<sup>4</sup> L’UFAC informa il pubblico e l’Ufficio federale dell'ambiente in merito ai voli notturni autorizzati conformemente al capoverso 3.[^89]
 
 ### Sezione 3: ...
 
-###### Art. 40 a 47[^89]
+###### Art. 40 a 47[^90]
 
 # Titolo terzo:...
 
-###### Art. 48 e 49[^90]
+###### Art. 48 e 49[^91]
 
 # Titolo quarto: Atterraggi esterni
 
-###### Art. 50[^91] Applicabilità dell’ordinanza sugli atterraggi esterni
+###### Art. 50[^92] Applicabilità dell’ordinanza sugli atterraggi esterni
 
-Agli atterraggi esterni si applica l’ordinanza del 14 maggio 2014[^92] sugli atterraggi esterni.
+Agli atterraggi esterni si applica l’ordinanza del 14 maggio 2014[^93] sugli atterraggi esterni.
 
-###### Art. 51 a 53[^93]
+###### Art. 51 a 53[^94]
 
-###### Art. 54 Aree d’atterraggio in montagna[^94]
+###### Art. 54 Aree d’atterraggio in montagna[^95]
 
-<sup>1</sup> Le aree d’atterraggio situate a un’altitudine superiore a 1100 metri, impiegate a scopo d’istruzione, d’esercizio o di sport o per il trasporto di persone a scopi turistici, sono designate come tali dal DATEC, d’intesa con il DDPS e le autorità cantonali competenti.[^95]
+<sup>1</sup> Le aree d’atterraggio situate a un’altitudine superiore a 1100 metri, impiegate a scopo d’istruzione, d’esercizio o di sport o per il trasporto di persone a scopi turistici, sono designate come tali dal DATEC, d’intesa con il DDPS e le autorità cantonali competenti.[^96]
 
 <sup>2</sup> Prima di designare tali aree, occorre consultare la Commissione federale per la protezione della natura e del paesaggio, il Club alpino svizzero e gli enti turistici interessati.
 
-<sup>3</sup> Il numero massimo delle aree d’atterraggio in montagna è fissato a 40.[^96]
+<sup>3</sup> Il numero massimo delle aree d’atterraggio in montagna è fissato a 40.[^97]
 
-###### Art. 55[^97]
+###### Art. 55[^98]
 
-###### Art. 56[^98] Aree d’atterraggio degli ospedali
+###### Art. 56[^99] Aree d’atterraggio degli ospedali
 
 Le aree d’atterraggio in prossimità degli ospedali nonché le altre aree d’atterraggio destinate esclusivamente alle operazioni di soccorso, segnatamente di salvataggio e ricerca, possono essere sistemate ed utilizzate senza autorizzazione dell’Ufficio federale.
 
-###### Art. 57 e 58[^99]
+###### Art. 57 e 58[^100]
 
-# Titolo quinto: Ostacoli alla navigazione aerea e zone di sicurezza[^100]
+# Titolo quinto: Ostacoli alla navigazione aerea e zone di sicurezza[^101]
 
-## Capitolo 1:[^101] Disposizioni generali
+## Capitolo 1:[^102] Disposizioni generali
 
 ###### Art. 58a Priorità della legislazione sulla geoinformazione
 
 Le disposizioni del presente titolo si applicano nella misura in cui la legislazione sulla geoinformazione non dispone diversamente.
 
-###### Art. 58b[^102] Competenze
+###### Art. 58b[^103] Competenze
 
 <sup>1</sup> L’UFAC è responsabile della gestione dell’interfaccia nazionale di registrazione dei dati e della banca dati degli ostacoli alla navigazione aerea.
 
@@ -740,11 +740,11 @@ Le disposizioni del presente titolo si applicano nella misura in cui la legislaz
 
 <sup>3</sup> L’UFAC può prendere accordi con autorità estere in merito al rilevamento e alla misurazione del terreno e degli ostacoli alla navigazione aerea, nonché all’aggiornamento e all’amministrazione dei relativi dati. L’Ufficio federale di topografia viene coinvolto nelle trattative sugli accordi.
 
-###### Art. 59[^103] Servizi di contatto cantonali
+###### Art. 59[^104] Servizi di contatto cantonali
 
 I Cantoni designano servizi di contatto che forniscono supporto all’UFAC per il rilevamento e l’esame dei dati sugli ostacoli alla navigazione aerea.
 
-###### Art. 59a[^104] Esonero dall’obbligo di misurazione
+###### Art. 59a[^105] Esonero dall’obbligo di misurazione
 
 I proprietari di ostacoli alla navigazione aerea con un’altezza compresa tra 25 m e 100 m non devono eseguire nessuna misurazione. Sono fatti salvi i casi di cui all’articolo 65 capoverso 1 lettera b.
 
@@ -754,11 +754,11 @@ Le autorità cantonali e comunali nonché i proprietari di ostacoli e gli eserce
 
 ###### Art. 61 Pubblicazione
 
-<sup>1</sup> L’UFAC può pubblicare dati e informazioni concernenti gli ostacoli alla navigazione aerea.[^105]
+<sup>1</sup> L’UFAC può pubblicare dati e informazioni concernenti gli ostacoli alla navigazione aerea.[^106]
 
 <sup>2</sup> Esso può incaricare terzi della pubblicazione; in tal caso sorveglia lo svolgimento di queste attività.
 
-###### Art. 62[^106] Catasto delle superfici di limitazione degli ostacoli
+###### Art. 62[^107] Catasto delle superfici di limitazione degli ostacoli
 
 <sup>1</sup> L’esercente dell’aerodromo allestisce il catasto delle superfici di limitazione degli ostacoli e lo trasmette all’UFAC; questo non vale per gli idroscali secondo il PSIA.
 
@@ -772,15 +772,15 @@ Le autorità cantonali e comunali nonché i proprietari di ostacoli e gli eserce
 
 <sup>6</sup> Il DATEC può disciplinare i dettagli.
 
-###### Art. 62a[^107]
+###### Art. 62a[^108]
 
-## Capitolo 2: Obblighi di autorizzazione e di registrazione[^108]
+## Capitolo 2: Obblighi di autorizzazione e di registrazione[^109]
 
-### Sezione 1: Ostacoli alla navigazione aerea sottoposti all’obbligo di autorizzazione[^109]
+### Sezione 1: Ostacoli alla navigazione aerea sottoposti all’obbligo di autorizzazione[^110]
 
-###### Art. 62b[^110]
+###### Art. 62b[^111]
 
-###### Art. 63[^111] Obbligo di autorizzazione
+###### Art. 63[^112] Obbligo di autorizzazione
 
 Per la costruzione o la modifica delle seguenti categorie di oggetti il proprietario deve chiedere l’autorizzazione all’UFAC:
 
@@ -788,11 +788,11 @@ Per la costruzione o la modifica delle seguenti categorie di oggetti il propriet
 - b. altre costruzioni e impianti nonché oggetti temporanei quali piloni di misurazione, gru a fune e gru mobili, se raggiungono o superano un’altezza di 100 m;
 - c. costruzioni e impianti nonché vegetazione che attraversano una superficie registrata in un catasto delle superfici di limitazione degli ostacoli o di un piano delle zone di sicurezza. Nel caso di oggetti temporanei, quali in particolare le gru mobili, che attraversano per un massimo di 15 metri una superficie orizzontale o conica registrata in un catasto delle superfici di limitazione degli ostacoli o di un piano delle zone di sicurezza vale solo l’obbligo di registrazione di cui agli articoli 65*a* e 65*b*.
 
-###### Art. 64[^112] Domanda
+###### Art. 64[^113] Domanda
 
 <sup>1</sup>
 
-Il proprietario invia la sua domanda di autorizzazione all’UFAC. Alla domanda devono essere allegati almeno i seguenti dati e documenti:[^113]
+Il proprietario invia la sua domanda di autorizzazione all’UFAC. Alla domanda devono essere allegati almeno i seguenti dati e documenti:[^114]
 
 - a. dati del proprietario;
 - b. descrizione dell’oggetto;
@@ -809,7 +809,7 @@ Il proprietario invia la sua domanda di autorizzazione all’UFAC. Alla domanda 
 
 <sup>3</sup> Può allestire una piattaforma elettronica per la presentazione delle domande.
 
-###### Art. 65[^114] Decisione
+###### Art. 65[^115] Decisione
 
 <sup>1</sup>
 
@@ -829,7 +829,7 @@ L’UFAC, d’intesa con il DDPS, stabilisce, mediante una decisione:
 
 <sup>6</sup> Se nella sua decisione l’UFAC ordina l’adozione di misure di sicurezza, il proprietario deve inoltrare all’Ufficio entro quattro giorni feriali dopo la costruzione dell’ostacolo alla navigazione aerea le foto necessarie per dimostrare l’attuazione di tali misure.
 
-### Sezione 2:[^115] Ostacoli alla navigazione aerea sottoposti all’obbligo di registrazione
+### Sezione 2:[^116] Ostacoli alla navigazione aerea sottoposti all’obbligo di registrazione
 
 ###### Art. 65a Obbligo di registrazione
 
@@ -859,37 +859,37 @@ L’UFAC può esigere che il proprietario, in aggiunta all’articolo 65*a*, eff
 
 <sup>2</sup> Nei casi di cui al capoverso 1 l’UFAC può, per ragioni di sicurezza e in deroga all’articolo 65*b*, disporre misure di sicurezza diverse o supplementari.
 
-## Capitolo 3: Ulteriori obblighi dei proprietari di ostacoli alla navigazione aerea[^116]
+## Capitolo 3: Ulteriori obblighi dei proprietari di ostacoli alla navigazione aerea[^117]
 
-###### Art. 66[^117] Manutenzione
+###### Art. 66[^118] Manutenzione
 
 Il proprietario di un ostacolo è responsabile dello stato impeccabile della marcatura prescritta e del buon funzionamento dei segnali luminosi nonché delle ulteriori misure di sicurezza disposte.
 
-###### Art. 66a e 66b[^118]
+###### Art. 66a e 66b[^119]
 
 ###### Art. 67 Adeguamento degli impianti
 
-<sup>1</sup> Se risulta successivamente che una costruzione, un impianto o della vegetazione esistenti rappresentano un ostacolo alla navigazione aerea o necessitano di nuove o supplementari misure di sicurezza oppure di una misurazione, l’UFAC emana le disposizioni del caso.[^119]
+<sup>1</sup> Se risulta successivamente che una costruzione, un impianto o della vegetazione esistenti rappresentano un ostacolo alla navigazione aerea o necessitano di nuove o supplementari misure di sicurezza oppure di una misurazione, l’UFAC emana le disposizioni del caso.[^120]
 
 <sup>2</sup> Se si rivela necessario sopprimere del tutto o in parte un impianto, il DATEC può far uso del diritto di espropriazione o trasferirlo a terzi.
 
-###### Art. 68[^120] Rimozione di ostacoli alla navigazione aerea e relativa notifica
+###### Art. 68[^121] Rimozione di ostacoli alla navigazione aerea e relativa notifica
 
 <sup>1</sup> Gli ostacoli che non sono più necessari vanno rimossi entro un anno dalla disattivazione e la rimozione deve essere notificata dal proprietario per scritto all’UFAC o attraverso l’interfaccia nazionale di registrazione dei dati.
 
 <sup>2</sup> Gli ostacoli eretti per un periodo determinato vanno rimossi entro il termine prescritto e la rimozione va notificata all’UFAC.
 
-###### Art. 69[^121] Alienazione o soppressione di ostacoli
+###### Art. 69[^122] Alienazione o soppressione di ostacoli
 
 Il proprietario di un ostacolo alla navigazione aerea deve informare l’UFAC dell’alienazione o della soppressione di tale ostacolo.
 
-###### Art. 70[^122] Costi
+###### Art. 70[^123] Costi
 
 Le spese di misurazione, marcatura, segnalazione luminosa e manutenzione nonché le spese per la rimozione degli impianti fuori servizio sono a carico del proprietario.
 
 ## Capitolo 4: Zone di sicurezza
 
-###### Art. 71[^123] Determinazione
+###### Art. 71[^124] Determinazione
 
 <sup>1</sup> Per ogni aeroporto deve essere fissata una zona di sicurezza. Per gli impianti della navigazione aerea e le traiettorie di volo l’UFAC decide caso per caso, su richiesta del fornitore dei servizi della navigazione aerea, se è necessario fissare una zona di sicurezza.
 
@@ -902,7 +902,7 @@ Il piano delle zone di sicurezza è stabilito:
 - c. per le traiettorie di volo, dai fornitori dei servizi della navigazione aerea;
 - d. per aeroporti o impianti della navigazione aerea situati all’estero in territorio svizzero, l’UFAC.
 
-###### Art. 72[^124] Piano delle zone di sicurezza
+###### Art. 72[^125] Piano delle zone di sicurezza
 
 <sup>1</sup> La zona di sicurezza dev’essere rappresentata in un piano di zona che indichi le limitazioni della proprietà secondo il tipo, la superficie e l’altezza.
 
@@ -917,7 +917,7 @@ Il piano delle zone di sicurezza mostra in particolare:
 - c. se e a che condizioni sono ammesse attività, costruzioni e impianti che possono provocare accecamento, in particolare attraverso raggi laser o costruzioni con grosse superfici riflettenti;
 - d. se e in quale forma i cambiamenti di utilizzo delle superfici che possono aumentare il rischio d’impatto con volatili richiedono l’approvazione dell’esercente dell’aeroporto; in singoli casi in cui l’approvazione è controversa, la decisione spetta all’UFAC dopo aver sentito l’Ufficio federale dell’ambiente e i servizi specializzati cantonali.
 
-###### Art. 73[^125] Procedura
+###### Art. 73[^126] Procedura
 
 <sup>1</sup>
 
@@ -930,13 +930,13 @@ Il piano delle zone di sicurezza deve essere pubblicato dal Cantone interessato 
 
 <sup>3</sup> I piani delle zone di sicurezza approvati entrano in vigore non appena pubblicati negli organi ufficiali cantonali.
 
-# Titolo quinto a:[^126] Disposizioni penali
+# Titolo quinto a:[^127] Disposizioni penali
 
 ###### Art. 73a
 
 In virtù dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
 
-- a.[^127] viola uno degli obblighi secondo le seguenti disposizioni: articolo 28 capoverso 3, 29*f*, 29*g* capoversi 3 e 5 secondo periodo*,* 31 capoverso 1, 39 capoversi 1 e 2, 39*a*, 39*b*, 39*d*capoverso 2 secondo periodo, 63, 65 capoversi <br> 4–6, 65*a* capoverso 1, 68 e 69;
+- a.[^128] viola uno degli obblighi secondo le seguenti disposizioni: articolo 28 capoverso 3, 29*f*, 29*g* capoversi 3 e 5 secondo periodo*,* 31 capoverso 1, 39 capoversi 1 e 2, 39*a*, 39*b*, 39*d*capoverso 2 secondo periodo, 63, 65 capoversi <br> 4–6, 65*a* capoverso 1, 68 e 69;
 - b. in qualità di collaboratore del servizio del controllo della circolazione aerea o di capo dell’aerodromo, prescrive deroghe alle procedure operative pubblicate, senza che circostanze particolari lo esigano (art. 27);
 - c. in qualità di capo dell’aerodromo, non mette in atto tutti i provvedimenti ragionevolmente esigibili per garantire il rispetto delle disposizioni di cui all’articolo 29*d* capoverso 1;
 - d. in qualità di collaboratore del servizio del controllo della circolazione aerea o di capo dell’aerodromo, consente operazioni di volo non ammesse dal regolamento d’esercizio applicabile in virtù dell’articolo 23;
@@ -947,17 +947,17 @@ In virtù dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
 
 ###### Art. 74 Diritto vigente: modificazione
 
-... [^128]
+... [^129]
 
-###### Art. 74a[^129] Disposizioni transitorie
+###### Art. 74a[^130] Disposizioni transitorie
 
 <sup>1</sup> Le procedure di autorizzazione, approvazione e concessione pendenti al momento dell’entrata in vigore della modifica sono rette dal nuovo diritto.
 
 <sup>2</sup> In occasione del primo rinnovo della concessione d’esercizio degli aeroporti nazionali (Ginevra e Zurigo) nel 2001 devono essere riesaminati tutti i disciplinamenti del regolamento d’esercizio. Dev’essere effettuato uno studio d’impatto sull’ambiente.
 
-###### Art. 74b[^130] Disposizioni transitorie della modifica del 13 febbraio 2008
+###### Art. 74b[^131] Disposizioni transitorie della modifica del 13 febbraio 2008
 
-<sup>1</sup> Gli aerodromi di Zurigo, Ginevra, Berna, San Gallo-Altenrhein, Sion e Lugano devono soddisfare le condizioni di cui al punto 1.4 dell’allegato 14 OACI[^131] al più tardi entro il 31 dicembre 2009. Gli altri aeroporti devono soddisfare tali condizioni al più tardi entro il 31 dicembre 2012.
+<sup>1</sup> Gli aerodromi di Zurigo, Ginevra, Berna, San Gallo-Altenrhein, Sion e Lugano devono soddisfare le condizioni di cui al punto 1.4 dell’allegato 14 OACI[^132] al più tardi entro il 31 dicembre 2009. Gli altri aeroporti devono soddisfare tali condizioni al più tardi entro il 31 dicembre 2012.
 
 <sup>2</sup> L’obbligo di notifica e di misurazione cui sono soggetti gli esercenti di aerodromi IFR conformemente all’articolo 62*b* vale per l’Area 4 secondo l’allegato 15 OACI dal 1° novembre 2008 e, per l’Area 3, dal 1° novembre 2010.
 
@@ -965,17 +965,17 @@ In virtù dell’articolo 91 capoverso 1 lettera i LNA, è punito chiunque:
 
 <sup>4</sup> L’obbligo di misurazione di cui all’articolo 66*b,* a cui è soggetto l’esercente dell’aerodromo per la costruzione e la modifica di ostacoli alla navigazione aerea nelle vicinanze delle piste di decollo/atterraggio e di rullaggio (Area 3 secondo l’allegato 15 OACI), vale dal 1° novembre 2010. Gli ostacoli eretti prima di tale data devono essere misurati secondo le nuove esigenze entro la data medesima.
 
-###### Art. 74c[^132] Disposizioni transitorie concernenti la modifica del 4 marzo 2011
+###### Art. 74c[^133] Disposizioni transitorie concernenti la modifica del 4 marzo 2011
 
 <sup>1</sup> Le procedure pendenti al momento dell’entrata in vigore della modifica del 4 marzo 2011 della presente ordinanza sono rette dal nuovo diritto.
 
 <sup>2</sup> Nell’ambito delle procedure di cambiamento d’uso degli ex aerodromi militari occorre in ogni caso chiedere i pareri del Cantone e dei servizi federali interessati, nonché effettuare il deposito pubblico.
 
-###### Art. 74d[^133] Disposizione transitoria della modifica del 21 ottobre 2015
+###### Art. 74d[^134] Disposizione transitoria della modifica del 21 ottobre 2015
 
 Le autorità competenti emanano, entro due anni dall’entrata in vigore della modifica del 21 ottobre 2015, le decisioni necessarie affinché la limitazione del numero delle aree d’atterraggio in montagna (art. 54 cpv. 3) possa essere rispettata.
 
-###### Art. 74e[^134] Disposizione transitoria della modifica del 17 ottobre 2018
+###### Art. 74e[^135] Disposizione transitoria della modifica del 17 ottobre 2018
 
 <sup>1</sup> Per gli aeroporti militari che sono usati anche a fini civili e che dispongono di un regolamento di esercizio di cui all’articolo 30*b* capoverso 3, l’analisi delle deroghe di cui all’articolo 30*b* capoverso 4 deve essere effettuata e sottoposta all’approvazione dell’UFAC entro un anno dall’entrata in vigore della modifica del 17 ottobre 2018.
 
@@ -985,7 +985,7 @@ Le autorità competenti emanano, entro due anni dall’entrata in vigore della m
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-# Disposizione finale della modifica del 12 aprile 2000[^135]
+# Disposizione finale della modifica del 12 aprile 2000[^136]
 
 Allegato 1
 
@@ -1083,82 +1083,83 @@ Allegato 2
 [^54]: Nuovo testo giusta il n. I 6 dell’O del 19 ago. 2020 che adegua ordinanze a seguito della modifica della legge federale sull’espropriazione, in vigore dal 1° gen. 2021 (RU 2020 3995).
 [^55]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^56]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^57]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^58]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^59]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^60]: Introdotto dal n. I dell’O del 13 feb. 2008 2008 (RU 2008 595). Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^61]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[^57]: Correzione del 12 mag. 2021 (RU 2021 269).
+[^58]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^59]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+[^60]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[^61]: Introdotto dal n. I dell’O del 13 feb. 2008 2008 (RU 2008 595). Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 [^62]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^63]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^64]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^65]: Introdotta dal n. I dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1186).
-[^66]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^67]: Direttiva 96/67/CE, del 15 ottobre 1996, relativa all’accesso al mercato dei servizi di assistenza a terra negli aeroporti della Comunità, nella versione vincolante per la Svizzera conformemente al numero 1 dell’allegato dell’Accordo sul trasporto aereo (RS 0.748.127.192.68).
-[^68]: Vedi nota a piè di pagina all’art. 29a.
-[^69]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^70]: Introdotta dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^71]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^72]: RS 748.112.11
-[^73]: Originariamente avanti l’art. 29. Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^74]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^75]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^63]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[^64]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[^65]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^66]: Introdotta dal n. I dell’O del 30 gen. 2002, in vigore dal 1° giu. 2002 (RU 2002 1186).
+[^67]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^68]: Direttiva 96/67/CE, del 15 ottobre 1996, relativa all’accesso al mercato dei servizi di assistenza a terra negli aeroporti della Comunità, nella versione vincolante per la Svizzera conformemente al numero 1 dell’allegato dell’Accordo sul trasporto aereo (RS 0.748.127.192.68).
+[^69]: Vedi nota a piè di pagina all’art. 29a.
+[^70]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^71]: Introdotta dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[^72]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^73]: RS 748.112.11
+[^74]: Originariamente avanti l’art. 29. Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla LF sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^75]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^76]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^77]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^78]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^79]: Abrogati dall’art 50 dell’O del 25 apr. 2012 sulle tasse aeroportuali, con effetto dal 1° giu. 2012 (RU 2012 2753).
-[^80]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^81]: Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
+[^78]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^79]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+[^80]: Abrogati dall’art 50 dell’O del 25 apr. 2012 sulle tasse aeroportuali, con effetto dal 1° giu. 2012 (RU 2012 2753).
+[^81]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
 [^82]: Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
 [^83]: Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
-[^84]: Ottenibile presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
-[^85]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^86]: Introdotto dal n. I dell’O del 22 apr. 2020, in vigore dal 23 apr. al 22 ott. 2020 (RU 2020 1331).
-[^87]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^88]: Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^89]: Abrogati dal n. 2 dell’annesso dell’O del 12 apr. 2000, con effetto dal 1° mag. 2000 (RU 2000 1388).
-[^90]: Abrogati dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
-[^91]: Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
-[^92]: RS 748.132.3
-[^93]: Abrogati dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal 1° set. 2014 (RU 2014 1339).
-[^94]: Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
-[^95]: Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^96]: Nuovo testo giusta il n. I dell’O del 21 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4423).
-[^97]: Abrogato dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal 1° set. 2014 (RU 2014 1339).
-[^98]: Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
-[^99]: Abrogati dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal 1° set. 2014 (RU 2014 1339).
-[^100]: Originario avanti l’art. 59. Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^101]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^102]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^84]: Introdotto dal n. 2 dell’annesso dell’O del 12 apr. 2000, in vigore dal 1° mag. 2000 (RU 2000 1388).
+[^85]: Ottenibile presso l’UFAC, 3003 Berna (www.bazl.admin.ch).
+[^86]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[^87]: Introdotto dal n. I dell’O del 22 apr. 2020, in vigore dal 23 apr. al 22 ott. 2020 (RU 2020 1331).
+[^88]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+[^89]: Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+[^90]: Abrogati dal n. 2 dell’annesso dell’O del 12 apr. 2000, con effetto dal 1° mag. 2000 (RU 2000 1388).
+[^91]: Abrogati dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar. 2000 (RU 2000 703).
+[^92]: Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
+[^93]: RS 748.132.3
+[^94]: Abrogati dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal 1° set. 2014 (RU 2014 1339).
+[^95]: Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
+[^96]: Nuovo testo giusta il n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^97]: Nuovo testo giusta il n. I dell’O del 21 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4423).
+[^98]: Abrogato dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal 1° set. 2014 (RU 2014 1339).
+[^99]: Nuovo testo giusta l’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, in vigore dal 1° set. 2014 (RU 2014 1339).
+[^100]: Abrogati dall’all. n. 5 dell’O del 14 mag. 2014 sugli atterraggi esterni, con effetto dal 1° set. 2014 (RU 2014 1339).
+[^101]: Originario avanti l’art. 59. Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^102]: Nuovo testo giusta il n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
 [^103]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^104]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^105]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^104]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^105]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^106]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^107]: Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3849).
-[^108]: Originario avanti l’art. 63. Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^109]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^110]: Introdotto dal n. I dell’O del 13 feb. 2008 (RU 2008 595). Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3849).
-[^111]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^112]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^113]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^107]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^108]: Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3849).
+[^109]: Originario avanti l’art. 63. Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^110]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^111]: Introdotto dal n. I dell’O del 13 feb. 2008 (RU 2008 595). Abrogato dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3849).
+[^112]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^113]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
 [^114]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^115]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^116]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^115]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^116]: Introdotta dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^117]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^118]: Introdotti dal n. I dell’O del 13 feb. 2008 (RU 2008 595). Abrogati dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3849).
-[^119]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^118]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^119]: Introdotti dal n. I dell’O del 13 feb. 2008 (RU 2008 595). Abrogati dal n. I dell’O del 17 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 3849).
 [^120]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^121]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^122]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^123]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^124]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
 [^125]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^126]: Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^127]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^128]: La mod. può essere consultata alla RU 1994 3050.
-[^129]: Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
-[^130]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
-[^131]: RS 0.748.0
-[^132]: Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
-[^133]: Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4423).
-[^134]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
-[^135]: RU 2000 1388. Abrogata dal n. I 2 dell’O del 4 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1139).
+[^126]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^127]: Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+[^128]: Nuovo testo giusta il n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^129]: La mod. può essere consultata alla RU 1994 3050.
+[^130]: Introdotto dal n. II 6 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000 (RU 2000 703).
+[^131]: Introdotto dal n. I dell’O del 13 feb. 2008, in vigore dal 15 mar. 2008 (RU 2008 595).
+[^132]: RS 0.748.0
+[^133]: Introdotto dal n. I 2 dell’O del 4 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1139).
+[^134]: Introdotto dal n. I dell’O del 21 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4423).
+[^135]: Introdotto dal n. I dell’O del 17 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 3849).
+[^136]: RU 2000 1388. Abrogata dal n. I 2 dell’O del 4 mar. 2011, con effetto dal 1° apr. 2011 (RU 2011 1139).
