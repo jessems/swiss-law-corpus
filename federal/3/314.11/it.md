@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2021-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210419/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210419-it-xml-1.xml"
+version: "2021-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210513/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210513-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 19 aprile 2021)
+del 16 gennaio 2019 (Stato 13 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -691,7 +691,7 @@ Allegato 2
 | XVI. Ordinanza COVID-19 situazione particolare del <br>19 giugno 2020**[^38]** | [tab] |
 | [tab]16001. Svolgimento di una manifestazione privata non consentita (art. 13 lett. d in combinato disposto con l’art. 6 cpv. 2 ordinanza COVID-19 situazione particolare) | [tab]200 |
 | 16002. Partecipazione a una manifestazione non consentita (art. 13 lett. d in combinato disposto con l’art. 6 cpv. 1, 1<sup>bis</sup> o 2 dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
-| 16003. Omissione di portare una mascherina facciale sui veicoli del trasporto pubblico, in luoghi chiusi e aree esterne accessibili al pubblico di strutture, compresi i mercati, nonché in aree di attesa delle ferrovie, delle linee di autobus e tram e degli impianti a fune, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici (art. 13 lett. f in combinato disposto con l’art. 3*a* cpv. 1 e 3*b* cpv. 1 e 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
+| 16003. Omissione di portare una mascherina facciale sui veicoli del trasporto pubblico, in luoghi chiusi e aree esterne accessibili al pubblico di strutture, compresi i mercati, nonché in aree di attesa delle ferrovie, delle linee di autobus e tram e degli impianti a fune, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici (art. 13 lett. f in combinato disposto con l’art. 3*a* cpv. 1 e 3*b* cpv. 1, 2 e 2<sup>bis</sup> dell’ordinanza COVID-19 situazione particolare) | [tab]100 |
 | 16004. Partecipazione a un assembramento nello spazio pubblico con più di 15 persone o con un numero di persone superiore a quello massimo stabilito a livello cantonale (art. 13 lett. g in combinato disposto con l’art. 3*c* cpv. 1 e l’art. 8 cpv. 1 ordinanza COVID-19 situazione particolare) | [tab]50 |
 | 16005. Violazione, in qualità di ospite, dell’obbligo di stare seduti nelle strutture della ristorazione e nei bar (art. 13 lett. h in combinato disposto con l’art. 5*a* cpv. 3 lett. b dell’ordinanza COVID-19 situazione particolare) | 100 |
 | 16006. Omissione di portare una mascherina facciale a una manifestazione politica o a una raccolta di firme (art. 13 lett. i in combinato disposto con l’art. 6*c* cpv. 2 ordinanza COVID-19 situazione particolare) | [tab]100 |
