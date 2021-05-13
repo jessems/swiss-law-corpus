@@ -1,35 +1,31 @@
 ---
 jurisdiction: "TI"
 number: "909.110"
-title: "Decreto esecutivo concernente l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore"
+title: "Regolamento concernente l’adozione di misure a favore dei casi di rigore ai sensi dell’ordinanza COVID-19 sui casi di rigore"
 lang: "it"
-version: "2021-04-16"
-source: "https://www.lexfind.ch/tolv/206165/it"
+version: "2021-05-14"
+source: "https://www.lexfind.ch/tolv/206514/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33311"
 format: "pdf"
 ---
 
 909.110
-Decreto esecutivo
+Regolamento
 concernente l’adozione di misure a favore dei casi di rigore ai sensi
-dell’ordinanza COVID-19 sui casi di rigore
+dell’ordinanza COVID-19 sui casi di rigore1
 (del 27 gennaio 2021)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il decreto legislativo urgente sullo stanziamento di un credito lordo di 75.6 milioni di franchi e
-netto di 24.52 milioni di franchi per l’adozione di misure a favore dei casi di rigore ai sensi
-dell’ordinanza COVID-19 sui casi di rigore, sul contributo a copertura dei costi sostenuti dai
-beneficiari per i costi di revisione e per le prestazioni fornite dalla Cooperativa di fideiussione CFSud
-del 25 gennaio 2021 (di seguito decreto legislativo),
+vista la legge di applicazione per i casi di rigore della legge COVID-19 del 25 gennaio 2021 (di
+seguito legge),2
 decreta:
 Competenze del Consiglio di Stato
 Art. 1
 I seguenti compiti sono di competenza del Consiglio di Stato:
 a) stipulare il contratto con la Segreteria di Stato dell’economia (SECO);
-b) nominare un gruppo consultivo per i compiti di cui all’art. 7 del decreto legislativo;
+b) nominare un gruppo consultivo per i compiti di cui all’art. 7 della legge;3
 c) aggiornare i settori beneficiari;
-d) definire le percentuali d’aiuto e i contributi massimi ai sensi dell’art. 6 e 6bis del decreto
-legislativo.
+d) definire le percentuali d’aiuto e i contributi massimi ai sensi dell’art. 6 e 6bis della legge.4
 Competenze della Divisione dell’economia
 Art. 2
 I seguenti compiti sono delegati alla Divisione dell’economia:
@@ -50,48 +46,57 @@ c) inoltrare le decisioni concernenti le fideiussioni alla CFSud per la loro ges
 d) erogare i fondi per le misure a favore dei casi di rigore;
 e) gestire una banca dati delle imprese sostenute;
 f) monitorare il rispetto delle limitazioni di impiego tramite autocertificazioni e controlli a campione;
-g) comminare le sanzioni previste per infrazioni all’art. 12 cpv. 1 del decreto legislativo.
+g) comminare le sanzioni previste per infrazioni all’art. 12 cpv. 1 della legge.5
 Criteri e condizioni
-Art. 3a1 1I criteri da rispettare e le condizioni di sostegno per i casi di rigore finanziati da
+Art. 3a6 1I criteri da rispettare e le condizioni di sostegno per i casi di rigore finanziati da
 Confederazione e Cantone, per quanto non stabilito a livello federale, sono regolati dal presente
-decreto esecutivo.
+regolamento.7
 2I criteri da rispettare e le condizioni di sostegno per i casi di rigore finanziati interamente dalla
 Confederazione sono regolati dalle norme federali.
 Settori beneficiari
-(art. 3 cpv. 1 lett. a decreto legislativo)
-1Possono beneficiare dell’aiuto per i casi di rigore ai sensi dell’art. 3 cpv. 1 lett. a del
-Art. 4
-decreto legislativo le imprese che non sono state oggetto di una decisione di chiusura a partire dal
-1° novembre 2020 e che sono attive in uno dei seguenti settori:
+(art. 3 cpv. 1 lett. a legge)8
+
+Titolo modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+Ingresso modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+3 Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+4 Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+5 Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+6 Art. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
+7 Cpv. modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+8 Nota marginale modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+1
+2
+
+1
+
+909.110
+1Possono beneficiare dell’aiuto per i casi di rigore ai sensi dell’art. 3 cpv. 1 lett. a della
+Art. 49
+legge le imprese che non sono state oggetto di una decisione di chiusura a partire dal 1° novembre
+2020 e che sono attive in uno dei seguenti settori:
 –
 eventi, manifestazioni e intrattenimento;
 –
 viaggi, trasporti terrestri non regolari;
-1
-
-Art. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
-1
-
-909.110
 –
-
 servizi di alloggio, limitatamente al turismo degli affari e alle strutture senza servizi di
 ristorazione;
 –
 organizzazione di convegni e fiere;
 –
-lavanderie.2
-2Per essere considerate casi di rigore ai sensi dell’art. 3 cpv. 1 lett. a del decreto legislativo, le
-imprese devono generare almeno il 66% della loro cifra d’affari annuale in relazione ai settori
-elencati al cpv. 1 o in relazione ai settori oggetto di chiusura.
+lavanderie.10
+2Per essere considerate casi di rigore ai sensi dell’art. 3 cpv. 1 lett. a della legge, le imprese devono
+generare almeno il 66% della loro cifra d’affari annuale in relazione ai settori elencati al cpv. 1 o in
+relazione ai settori oggetto di chiusura.11
 3I settori di un’impresa, chiaramente delimitati mediante una contabilità per settore, che
 corrispondono a un settore chiuso per ordine delle autorità a partire dal 1° novembre 2020 per
 almeno 40 giorni e che dimostrano, in 12 mesi consecutivi tra gennaio 2020 e giugno 2021, d’aver
 perso nei settori chiusi almeno il 40% della cifra d’affari rispetto alla media degli anni 2018 e 2019,
-possono beneficiare dell’aiuto ai sensi dell’art. 3 lett. a del decreto legislativo limitatamente ai settori
-chiusi, a condizione che l’impresa non sia stata in grado di coprire i costi fissi dei settori chiusi.3
+possono beneficiare dell’aiuto ai sensi dell’art. 3 lett. a della legge limitatamente ai settori chiusi, a
+condizione che l’impresa non sia stata in grado di coprire i costi fissi dei settori chiusi.12
+
 Chiusura per ordine dell’autorità
-(art. 3 cpv. 1 lett. b decreto legislativo)
+(art. 3 cpv. 1 lett. b legge)13
 1Non è considerata chiusa per ordine dell’autorità l’impresa che prima di marzo 2020
 Art. 5
 generava oltre il 66% della cifra d’affari con il commercio online o l’impresa che nel periodo di
@@ -99,14 +104,17 @@ chiusura ordinata è stata in grado di coprire i costi fissi con i ricavi proven
 forme alternative di vendita o da altri ricavi, al netto dei costi variabili effettivi.
 2La verifica di cui al cpv. 1 è attestata dall’impresa tramite autocertificazione.
 Percentuali d’aiuto e cifre massime
-1Le percentuali e le soglie di cui agli art. 6 e 6bis del decreto legislativo sono determinate
+1Le percentuali e le soglie di cui agli art. 6 e 6bis della legge sono determinate nell’allegato
 Art. 6
-nell’allegato.
+1.14
 2Le imprese attive contemporaneamente in più settori beneficiano delle rispettive percentuali. La
 somma degli aiuti per i singoli settori non può superare il contributo massimo previsto dal settore
 beneficiario con il limite più alto.
 3Per essere considerati singoli settori ai sensi del cpv. 2 essi devono generare ciascuno almeno il
 20% della cifra d’affari complessiva.
+4Percentuali aggiuntive per settori specifici sono determinate nell’allegato 2. Le imprese dei settori
+elencati nell’allegato 2 sono tenute a comprovare, tramite un’autocertificazione specifica, la
+necessità di un contributo supplementare.15
 Gruppo consultivo
 Art. 7
 Il gruppo consultivo è composto al massimo da 7 membri, incluso il presidente.
@@ -119,44 +127,54 @@ Art. 9
 Le imprese con una cifra d’affari inferiore a 5 milioni di franchi che sono state chiuse per
 ordine dell’autorità federale o cantonale per almeno 40 giorni a partire dal 1° novembre 2020 e che
 dispongono di un rendiconto dell’imposta sul valore aggiunto relativo all’anno 2018 e/o 2019,
-beneficiano di una procedura agevolata, che prevede:4
+beneficiano di una procedura agevolata, che prevede:16
 a) l’attestazione del rispetto dei requisiti di legge mediante la compilazione di un modulo
 elettronico di autocertificazione;
-b) l’inoltro, in caso di esito positivo del processo di autocertificazione, della richiesta di contributo
-o di fideiussione tramite il sito internet dedicato.
+Art. modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
+11 Cpv. modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+12 Cpv. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
+13 Nota marginale modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+14 Cpv. modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+15 Cpv. introdotto dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+16 Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
+9
+
+10
+
+2
+
+909.110
+b)
+
+l’inoltro, in caso di esito positivo del processo di autocertificazione, della richiesta di contributo
+o di fideiussione tramite il sito internet dedicato entro il 31 agosto 2021.17
+
 Procedura ordinaria
 Art. 10
-Le imprese con una cifra d’affari inferiore a 5 milioni di franchi di cui all’art. 4, devono:5
+Le imprese con una cifra d’affari inferiore a 5 milioni di franchi di cui all’art. 4, devono:18
 a) attestare il rispetto dei requisiti di legge mediante la compilazione di un modulo elettronico di
 autocertificazione;
 b) rivolgersi, in caso di esito positivo del processo di autocertificazione, a un’impresa di revisione
 con abilitazione dell’ASR che effettuerà le verifiche secondo le direttive emanate dalla Divisione
 dell’economia;
-c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato.
-Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 87.
-Cpv. introdotto dal DE 3.3.2021; in vigore dal 5.3.2021 - BU 2021, 83.
-4 Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
-5 Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
-2
-3
-
-2
-
-909.110
+c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato entro il 31
+agosto 2021.19
 Procedura per imprese con cifra d’affari superiore a 5 milioni di franchi
-Art. 10a6 Le imprese con una cifra d’affari superiore a 5 milioni di franchi devono:
+Art. 10a20 Le imprese con una cifra d’affari superiore a 5 milioni di franchi devono:
 a) attestare il rispetto dei requisiti di legge mediante la compilazione di un modulo di
 autocertificazione;
 b) rivolgersi, in caso di esito positivo del processo di autocertificazione, a un’impresa di revisione
 con abilitazione dell’ASR, che effettuerà le verifiche previste dall’ordinanza federale secondo
 le direttive emanate dalla Divisione dell’economia;
-c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato.
+c) inoltrare la richiesta di contributo o di fideiussione tramite il sito internet dedicato entro il 31
+agosto 2021.21
 Entrata in vigore
 Art. 11
 Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra in
-vigore immediatamente.7
+vigore immediatamente.22
 Pubblicato nel BU 2021, 49.
-Allegato8
+Allegato 123
 (art. 6)
 Percentuale della cifra d’affari considerata per il sostegno e importo massimo
 Contributi a fondo perso
@@ -176,10 +194,6 @@ Lavanderie
 Fornitori I
 (servizi di catering, fornitura e noleggio
 di infrastrutture / materiale / macchinari,
-produzione di bevande, altre attività
-professionali)
-Fornitori II
-(commercio interaziendale)
 
 Fideiussione
 
@@ -249,33 +263,87 @@ in franchi
 
 10
 
-450’000
+450'000
 
 15
 
-650’000
+650'000
 
 10
 
-450’000
+450'000
 
 15
 
-650’000
+650'000
+
+Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+Frase modificata dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
+19 Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+20 Art. introdotto dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
+21 Lett. modificata dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
+22 Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
+23 Allegato modificato dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155; precedenti modifiche:
+BU 2021, 87 e 123.
+17
+18
+
+3
+
+909.110
+produzione di bevande, altre attività
+professionali)
+Fornitori II
+(commercio interaziendale)
+Ristoranti e bar che
+raggiungono i 40 giorni
+di chiusura ordinata dal
+1° novembre 2020 solo a partire dal 19
+aprile 2021
+Commercio al dettaglio
+di autoveicoli e motocicli
 
 6
 
-320’000
+320'000
 
 11
 
-520’000
+520'000
 
-Art. introdotto dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123.
-Entrata in vigore: 29 gennaio 2021 - BU 2021, 49.
-8 Allegato modificato dal DE 14.4.2021; in vigore dal 16.4.2021 - BU 2021, 123; precedente modifica: BU
-2021, 87.
-6
-7
+5
 
+250'000
+
+10
+
+500'000
+
+1
+
+50'000
+
+5
+
+250'000
+
+Allegato 224
+(art. 6)
+Percentuale aggiuntiva
+Settore
+Ristorazione e bar senza chiusura
+stagionale, discoteche e sale da ballo
+
+24
+
+4
+
+Contributi a fondo perso
+% supplementare
+Nuovo limite
+rispetto all’allegato massimo in franchi
+1
 3
+550'000
+
+Allegato introdotto dal DE 12.5.2021; in vigore dal 14.5.2021 - BU 2021, 155.
