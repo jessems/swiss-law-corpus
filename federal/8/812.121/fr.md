@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (Loi sur les stupéfiants, LStup)"
 short: "LStup"
 lang: "fr"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20200201/fr/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20200201-fr-xml-4.xml"
+version: "2021-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20210515/fr/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20210515-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les stupéfiants et les substances psychotropes
 
 (Loi sur les stupéfiants, LStup)**[^1]**
 
-du 3 octobre 1951 (Etat le 1<sup>er</sup> février 2020)
+du 3 octobre 1951 (Etat le 15 mai 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -255,19 +255,32 @@ Les stupéfiants indiqués ci-après ne peuvent être ni cultivés, ni importés
 
 <sup>8</sup> L’Office fédéral de la santé publique peut accorder des autorisations exceptionnelles pour l’utilisation des substances visées aux al. 1 et 3 dans le cadre de mesures de lutte contre les abus.[^44]
 
-###### Art. 8a[^45]
+###### Art. 8a[^45] Essais pilotes
+
+<sup>1</sup>
+
+Après audition des cantons et des communes concernés, l’Office fédéral de la santé publique peut autoriser des essais pilotes scientifiques impliquant des stupéfiants ayant des effets de type cannabique, qui:
+
+- a. sont limités dans l’espace, dans le temps et dans leur objet;
+- b. permettent d’acquérir des connaissances concernant l’effet de nouvelles réglementations sur l’utilisation de ces stupéfiants à des fins non médicales et concernant la façon dont évolue l’état de santé des participants;
+- c. sont menés de manière à assurer la protection de la santé et de la jeunesse, la protection de l’ordre public et la sécurité publique, et
+- d. concernent si possible des produits cannabiques d’origine suisse et correspondant aux normes de l’agriculture biologique suisse.
+
+<sup>2</sup> Le Conseil fédéral fixe les conditions de la réalisation des essais pilotes. Dans ce cadre, il peut déroger aux art. 8, al. 1, let. d, et 5, 11, 13, 19, al. 1, let. f, et 20, al. 1, let. d et e.
+
+<sup>3</sup> Les stupéfiants ayant des effets de type cannabique qui sont remis dans le cadre des essais pilotes ne sont pas soumis à l’impôt sur le tabac tel qu’il est défini à l’art. 4 de la loi fédérale du 21 mars 1969 sur l’imposition du tabac[^46].
 
 ## Section 2 Professions médicales
 
 ###### Art. 9
 
-<sup>1</sup> Les professionnels de la santé au sens de la législation sur les produits thérapeutiques[^46] qui exercent leur profession à titre d’activité économique privée, sous leur propre responsabilité professionnelle, selon la loi du 23 juin 2006 sur les professions médicales[^47], ou qui exercent leur profession au service de cantons ou de communes sous leur propre responsabilité professionnelle et qui sont titulaires d’une autorisation cantonale correspondante, ainsi que les dirigeants responsables d’une pharmacie publique ou d’une pharmacie d’hôpital peuvent se procurer, détenir, utiliser et remettre des stupéfiants sans autorisation, sous réserve des autorisations exceptionnelles visées à l’art. 8. Les dispositions cantonales réglant la remise directe par les médecins, les médecins-dentistes et les médecins-vétérinaires sont réservées.[^48]
+<sup>1</sup> Les professionnels de la santé au sens de la législation sur les produits thérapeutiques[^47] qui exercent leur profession à titre d’activité économique privée, sous leur propre responsabilité professionnelle, selon la loi du 23 juin 2006 sur les professions médicales[^48], ou qui exercent leur profession au service de cantons ou de communes sous leur propre responsabilité professionnelle et qui sont titulaires d’une autorisation cantonale correspondante, ainsi que les dirigeants responsables d’une pharmacie publique ou d’une pharmacie d’hôpital peuvent se procurer, détenir, utiliser et remettre des stupéfiants sans autorisation, sous réserve des autorisations exceptionnelles visées à l’art. 8. Les dispositions cantonales réglant la remise directe par les médecins, les médecins-dentistes et les médecins-vétérinaires sont réservées.[^49]
 
-<sup>2</sup> La compétence visée à l’al. 1 s’étend aux professionnels de la santé et aux étudiants des professions médicales universitaires qui sont autorisés par l’autorité cantonale à remplacer un professionnel de la santé dans une profession médicale universitaire.[^49]
+<sup>2</sup> La compétence visée à l’al. 1 s’étend aux professionnels de la santé et aux étudiants des professions médicales universitaires qui sont autorisés par l’autorité cantonale à remplacer un professionnel de la santé dans une profession médicale universitaire.[^50]
 
-<sup>2</sup> *<sup>a</sup>* …[^50]
+<sup>2</sup> *<sup>a</sup>* …[^51]
 
-<sup>3</sup> …[^51]
+<sup>3</sup> …[^52]
 
 <sup>4</sup> Les cantons peuvent limiter les droits des médecins-dentistes à certains stupéfiants.
 
@@ -275,27 +288,27 @@ Les stupéfiants indiqués ci-après ne peuvent être ni cultivés, ni importés
 
 ###### Art. 10
 
-<sup>1</sup> Les médecins et les médecins-vétérinaires qui exercent leur profession sous leur propre responsabilité professionnelle au sens de la loi du 23 juin 2006 sur les professions médicales[^52] sont autorisés à prescrire des stupéfiants.[^53]
+<sup>1</sup> Les médecins et les médecins-vétérinaires qui exercent leur profession sous leur propre responsabilité professionnelle au sens de la loi du 23 juin 2006 sur les professions médicales[^53] sont autorisés à prescrire des stupéfiants.[^54]
 
-<sup>2</sup> Les médecins et les médecins-vétérinaires étrangers autorisés à pratiquer dans les zones frontières suisses, en vertu d’un arrangement international, peuvent utiliser et prescrire les stupéfiants qui leur sont nécessaires dans l’exercice de leur profession en Suisse. Leurs ordonnances doivent être exécutées par une pharmacie de la zone frontière.[^54]
+<sup>2</sup> Les médecins et les médecins-vétérinaires étrangers autorisés à pratiquer dans les zones frontières suisses, en vertu d’un arrangement international, peuvent utiliser et prescrire les stupéfiants qui leur sont nécessaires dans l’exercice de leur profession en Suisse. Leurs ordonnances doivent être exécutées par une pharmacie de la zone frontière.[^55]
 
 <sup>3</sup> Le Conseil fédéral édicte les prescriptions complémentaires selon lesquelles une ordonnance établie par un médecin ou un médecin-vétérinaire étranger peut être exécutée en Suisse.
 
 ###### Art. 11
 
-<sup>1</sup> Les médecins et les médecins-vétérinaires sont tenus de n’employer, remettre[^55] ou prescrire les stupéfiants que dans la mesure admise par la science.
+<sup>1</sup> Les médecins et les médecins-vétérinaires sont tenus de n’employer, remettre[^56] ou prescrire les stupéfiants que dans la mesure admise par la science.
 
-<sup>1bis</sup> Les médecins et les médecins-vétérinaires qui remettent ou prescrivent des stupéfiants autorisés en tant que médicaments pour une indication autre que celle qui est admise, doivent le notifier dans un délai de 30 jours aux autorités cantonales compétentes. Sur demande des autorités précitées, ils doivent fournir toutes les informations nécessaires sur la nature et le but du traitement.[^56]
+<sup>1bis</sup> Les médecins et les médecins-vétérinaires qui remettent ou prescrivent des stupéfiants autorisés en tant que médicaments pour une indication autre que celle qui est admise, doivent le notifier dans un délai de 30 jours aux autorités cantonales compétentes. Sur demande des autorités précitées, ils doivent fournir toutes les informations nécessaires sur la nature et le but du traitement.[^57]
 
-<sup>2</sup> Les al. 1 et 1<sup>bis</sup> s’appliquent également aux médecins-dentistes en ce qui concerne l’emploi et la remise de stupéfiants.[^57]
+<sup>2</sup> Les al. 1 et 1<sup>bis</sup> s’appliquent également aux médecins-dentistes en ce qui concerne l’emploi et la remise de stupéfiants.[^58]
 
 ###### Art. 12
 
-<sup>1</sup> Les cantons peuvent, pour un temps déterminé ou à titre définitif, priver les professionnels de la santé[^58] qui deviennent dépendants (toxicomanes) ou qui contreviennent aux art. 19 à 22 des droits que confère l’art. 9.[^59]
+<sup>1</sup> Les cantons peuvent, pour un temps déterminé ou à titre définitif, priver les professionnels de la santé[^59] qui deviennent dépendants (toxicomanes) ou qui contreviennent aux art. 19 à 22 des droits que confère l’art. 9.[^60]
 
 <sup>2</sup> Une telle mesure déploie ses effets sur tout le territoire de la Confédération.
 
-<sup>3</sup> L’art. 54 du code pénal suisse[^60] est réservé.
+<sup>3</sup> L’art. 54 du code pénal suisse[^61] est réservé.
 
 ###### Art. 13
 
@@ -307,11 +320,11 @@ Les pharmaciens ne peuvent remettre des stupéfiants au public que sur présenta
 
 <sup>1</sup> Tout établissement hospitalier peut être autorisé par l’autorité cantonale compétente à se procurer, à détenir et à utiliser des stupéfiants dans les limites de ses besoins, si une des personnes visées par l’art. 9 assume la responsabilité de la détention et de l’utilisation.
 
-<sup>2</sup> L’autorité cantonale compétente peut autoriser les instituts de recherche scientifique à cultiver, à se procurer, à détenir et à utiliser des stupéfiants dans les limites de leurs propres besoins.[^61]
+<sup>2</sup> L’autorité cantonale compétente peut autoriser les instituts de recherche scientifique à cultiver, à se procurer, à détenir et à utiliser des stupéfiants dans les limites de leurs propres besoins.[^62]
 
-<sup>3</sup> L’art. 8 est réservé.[^62]
+<sup>3</sup> L’art. 8 est réservé.[^63]
 
-## Section 3a[^63] Organisations et autorités
+## Section 3a[^64] Organisations et autorités
 
 ###### Art. 14a
 
@@ -321,55 +334,55 @@ Les pharmaciens ne peuvent remettre des stupéfiants au public que sur présenta
 
 <sup>2</sup> Le Conseil fédéral et les cantons peuvent retirer l’autorisation pour un temps déterminé ou à titre définitif, si des circonstances spéciales l’exigent.
 
-## Section 4 …[^64]
+## Section 4 …[^65]
 
-###### Art. 15[^65]
+###### Art. 15[^66]
 
-###### Art. 15a à 15c[^66]
+###### Art. 15a à 15c[^67]
 
 # Chapitre 3 Contrôle
 
-###### Art. 16[^67]
+###### Art. 16[^68]
 
-Pour toute livraison de stupéfiants, un bulletin doit être établi et remis au destinataire avec la marchandise. La livraison doit être annoncée à l’institut au moyen d’une notification séparée. Cette disposition n’est pas applicable aux professionnels de la santé[^68] qui remettent des stupéfiants destinés au traitement de personnes ou d’animaux ou qui en livrent aux médecins pratiquant dans leur canton qui ne remettent pas eux-mêmes des stupéfiants.
+Pour toute livraison de stupéfiants, un bulletin doit être établi et remis au destinataire avec la marchandise. La livraison doit être annoncée à l’institut au moyen d’une notification séparée. Cette disposition n’est pas applicable aux professionnels de la santé[^69] qui remettent des stupéfiants destinés au traitement de personnes ou d’animaux ou qui en livrent aux médecins pratiquant dans leur canton qui ne remettent pas eux-mêmes des stupéfiants.
 
 ###### Art. 17
 
-<sup>1</sup> Les maisons, personnes et instituts en possession d’une autorisation en vertu des art. 4 et 14, al. 2, doivent tenir à jour une comptabilité de toutes les opérations qu’ils effectuent avec des stupéfiants.[^69]
+<sup>1</sup> Les maisons, personnes et instituts en possession d’une autorisation en vertu des art. 4 et 14, al. 2, doivent tenir à jour une comptabilité de toutes les opérations qu’ils effectuent avec des stupéfiants.[^70]
 
-<sup>2</sup> Les maisons et personnes visées à l’art. 4 doivent renseigner l’institut à la fin de chaque année sur leur commerce et leurs stocks de stupéfiants.[^70]
+<sup>2</sup> Les maisons et personnes visées à l’art. 4 doivent renseigner l’institut à la fin de chaque année sur leur commerce et leurs stocks de stupéfiants.[^71]
 
-<sup>3</sup> Les maisons et personnes autorisées à cultiver, à fabriquer et à préparer des stupéfiants doivent en outre, chaque année, informer l’institut de l’étendue de leurs cultures et de la nature et des quantités de stupéfiants qu’elles ont extraites, fabriquées et préparées.[^71]
+<sup>3</sup> Les maisons et personnes autorisées à cultiver, à fabriquer et à préparer des stupéfiants doivent en outre, chaque année, informer l’institut de l’étendue de leurs cultures et de la nature et des quantités de stupéfiants qu’elles ont extraites, fabriquées et préparées.[^72]
 
 <sup>4</sup> Les personnes autorisées aux termes de l’art. 9 à acquérir, à employer et à remettre des stupéfiants ou qui sont responsables, au sens de l’art. 14, al. 1 doivent en justifier l’emploi.
 
-<sup>5</sup> Le Conseil fédéral édicte des dispositions sur la détention et la désignation des stupéfiants ainsi que sur la réclame faite à leur sujet et les indications figurant dans les prospectus d’emballage.[^72]
+<sup>5</sup> Le Conseil fédéral édicte des dispositions sur la détention et la désignation des stupéfiants ainsi que sur la réclame faite à leur sujet et les indications figurant dans les prospectus d’emballage.[^73]
 
 ###### Art. 18
 
-<sup>1</sup> Les maisons, personnes, établissements et instituts soumis au contrôle officiel sont tenus de rendre leurs cultures, leurs locaux de fabrication, magasins et entrepôts accessibles aux organes de surveillance, de leur présenter leurs stocks de stupéfiants et de leur soumettre toutes les pièces justificatives. Ils doivent, sur leur demande, renseigner en tout temps les autorités.[^73]
+<sup>1</sup> Les maisons, personnes, établissements et instituts soumis au contrôle officiel sont tenus de rendre leurs cultures, leurs locaux de fabrication, magasins et entrepôts accessibles aux organes de surveillance, de leur présenter leurs stocks de stupéfiants et de leur soumettre toutes les pièces justificatives. Ils doivent, sur leur demande, renseigner en tout temps les autorités.[^74]
 
-<sup>2</sup> Les fonctionnaires de la Confédération et des cantons chargés de la surveillance du trafic des stupéfiants sont astreints au secret, sans limite de temps, au sens de l’art. 320 du code pénal suisse[^74].
+<sup>2</sup> Les fonctionnaires de la Confédération et des cantons chargés de la surveillance du trafic des stupéfiants sont astreints au secret, sans limite de temps, au sens de l’art. 320 du code pénal suisse[^75].
 
-# Chapitre 3a[^75] Traitement de données dans le cadre des accords d’association à Schengen
+# Chapitre 3a[^76] Traitement de données dans le cadre des accords d’association à Schengen
 
 ###### Art. 18a Communication de données personnelles à un état lié par un des accords d’association à Schengen
 
-La communication de données personnelles à des autorités compétentes des États liés par un des accords d’association à Schengen[^76] est assimilée à une communication entre organes fédéraux.
+La communication de données personnelles à des autorités compétentes des États liés par un des accords d’association à Schengen[^77] est assimilée à une communication entre organes fédéraux.
 
-###### Art. 18b[^77]
+###### Art. 18b[^78]
 
 ###### Art. 18c Droit d’accès
 
-Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection des données.[^78] En outre, le maître du fichier fournit les informations dont il dispose concernant l’origine des données.
+Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection des données.[^79] En outre, le maître du fichier fournit les informations dont il dispose concernant l’origine des données.
 
-###### Art. 18d et 18e[^79]
+###### Art. 18d et 18e[^80]
 
 # Chapitre 4 Dispositions pénales
 
-## Section 1 Actes punissables[^80]
+## Section 1 Actes punissables[^81]
 
-###### Art. 19[^81]
+###### Art. 19[^82]
 
 <sup>1</sup>
 
@@ -387,7 +400,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 L’auteur de l’infraction est puni d’une peine privative de liberté d’un an au moins, cette sanction pouvant être cumulée avec une peine pécuniaire:
 
-- a.[^82] s’il sait ou ne peut ignorer que l’infraction peut directement ou indirectement mettre en danger la santé de nombreuses personnes;
+- a.[^83] s’il sait ou ne peut ignorer que l’infraction peut directement ou indirectement mettre en danger la santé de nombreuses personnes;
 - b. s’il agit comme membre d’une bande formée pour se livrer de manière systématique au trafic illicite de stupéfiants;
 - c. s’il se livre au trafic par métier et réalise ainsi un chiffre d’affaires ou un gain important;
 - d. si, par métier, il propose, cède ou permet de toute autre manière à des tiers d’avoir accès à des stupéfiants dans les lieux de formation principalement réservés aux mineurs ou dans leur périmètre immédiat.
@@ -399,33 +412,33 @@ Le tribunal peut atténuer librement la peine:
 - a. dans le cas d’une infraction visée à l’al. 1, let. g;
 - b. dans le cas d’une infraction visée à l’al. 2, si l’auteur est dépendant et que cette infraction aurait dû servir au financement de sa propre consommation de stupéfiants.
 
-<sup>4</sup> Est également punissable en vertu des al. 1 et 2 celui qui commet l’acte à l’étranger, se trouve en Suisse et n’est pas extradé, pour autant que l’acte soit également punissable dans le pays où il a été commis. La législation de ce dernier est applicable si elle est plus favorable à l’auteur. L’art. 6 du code pénal[^83] est applicable.
+<sup>4</sup> Est également punissable en vertu des al. 1 et 2 celui qui commet l’acte à l’étranger, se trouve en Suisse et n’est pas extradé, pour autant que l’acte soit également punissable dans le pays où il a été commis. La législation de ce dernier est applicable si elle est plus favorable à l’auteur. L’art. 6 du code pénal[^84] est applicable.
 
-###### Art. 19<sup>bis</sup>[^84]
+###### Art. 19<sup>bis</sup>[^85]
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, sans indication médicale, propose, remet ou rend accessible de toute autre manière des stupéfiants à une personne de moins de 18 ans.
 
-###### Art. 19a[^85]
+###### Art. 19a[^86]
 
-<sup>1.</sup> Celui qui, sans droit, aura consommé intentionnellement des stupéfiants ou celui qui aura commis une infraction à l’art. 19 pour assurer sa propre consommation est passible de l’amende[^86].
+<sup>1.</sup> Celui qui, sans droit, aura consommé intentionnellement des stupéfiants ou celui qui aura commis une infraction à l’art. 19 pour assurer sa propre consommation est passible de l’amende[^87].
 
 <sup>2.</sup> Dans les cas bénins, l’autorité compétente pourra suspendre la procédure ou renoncer à infliger une peine. Une réprimande peut être prononcée.
 
 <sup>3.</sup> Il est possible de renoncer à la poursuite pénale lorsque l’auteur de l’infraction est déjà soumis, pour avoir consommé des stupéfiants, à des mesures de protection, contrôlées par un médecin, ou s’il accepte de s’y soumettre. La poursuite pénale sera engagée, s’il se soustrait à ces mesures.
 
-<sup>4.</sup> Lorsque l’auteur sera victime d’une dépendance aux stupéfiants, le juge pourra ordonner son renvoi dans une maison de santé. L’art. 44 du code pénal suisse[^87] est applicable par analogie.
+<sup>4.</sup> Lorsque l’auteur sera victime d’une dépendance aux stupéfiants, le juge pourra ordonner son renvoi dans une maison de santé. L’art. 44 du code pénal suisse[^88] est applicable par analogie.
 
-###### Art. 19b[^88]
+###### Art. 19b[^89]
 
 <sup>1</sup> Celui qui se borne à préparer des stupéfiants en quantités minimes, pour sa propre consommation ou pour permettre à des tiers de plus de 18 ans d’en consommer simultanément en commun après leur en avoir fourni gratuitement, n’est pas punissable.
 
-<sup>2</sup> Dix grammes de stupéfiants ayant des effets de type cannabique sont considérés comme une quantité minime.[^89]
+<sup>2</sup> Dix grammes de stupéfiants ayant des effets de type cannabique sont considérés comme une quantité minime.[^90]
 
-###### Art. 19c[^90]
+###### Art. 19c[^91]
 
 Celui qui, intentionnellement, décide ou tente de décider quelqu’un à consommer sans droit des stupéfiants est passible de l’amende.
 
-###### Art. 20[^91]
+###### Art. 20[^92]
 
 <sup>1</sup>
 
@@ -434,12 +447,12 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 - a. celui qui présente une demande contenant de fausses indications pour se procurer ou procurer à autrui une autorisation d’importation, de transit ou d’exportation;
 - b. celui qui, à l’intérieur du pays ou à l’étranger, détourne de leur lieu de destination des stupéfiants ou des substances relevant de l’art. 3, al. 1, pour lesquels il possède une autorisation suisse d’exportation;
 - c. celui qui cultive, fabrique, importe, exporte, entrepose, utilise ou met dans le commerce sans autorisation des substances ou des préparations relevant de l’art. 7;
-- d. les professionnels de la santé[^92] qui utilisent ou remettent des stupéfiants en dehors des cas prévus aux art. 11 ou 13;
+- d. les professionnels de la santé[^93] qui utilisent ou remettent des stupéfiants en dehors des cas prévus aux art. 11 ou 13;
 - e. le médecin ou le médecin-vétérinaire qui prescrit des stupéfiants en dehors des cas prévus à l’art. 11.
 
 <sup>2</sup> L’auteur de l’infraction est puni d’une peine privative de liberté d’un an au moins s’il se livre au trafic par métier et qu’il réalise ainsi un chiffre d’affaires élevé ou un gain important. La peine privative de liberté peut être cumulée avec une peine pécuniaire.
 
-###### Art. 21[^93]
+###### Art. 21[^94]
 
 <sup>1</sup>
 
@@ -450,7 +463,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende.
 
-###### Art. 22[^94]
+###### Art. 22[^95]
 
 Est puni d’une amende celui qui, intentionnellement ou par négligence:
 
@@ -459,53 +472,53 @@ Est puni d’une amende celui qui, intentionnellement ou par négligence:
 - c. viole l’obligation d’entreposer et de conserver;
 - d. enfreint une disposition d’exécution du Conseil fédéral ou du département compétent dont la violation est déclarée punissable, ou contrevient à une décision mentionnant la peine prévue dans le présent article.
 
-###### Art. 23[^95]
+###### Art. 23[^96]
 
 <sup>1</sup> Si un fonctionnaire chargé de l’exécution de cette loi commet intentionnellement une infraction au sens des art. 19 à 22, les pénalités sont aggravées de manière adéquate.
 
-<sup>2</sup> Le fonctionnaire chargé de combattre le trafic illicite de stupéfiants qui, à des fins d’enquête, accepte une offre de stupéfiants n’est pas punissable même s’il ne dévoile pas son identité et sa fonction.[^96]
+<sup>2</sup> Le fonctionnaire chargé de combattre le trafic illicite de stupéfiants qui, à des fins d’enquête, accepte une offre de stupéfiants n’est pas punissable même s’il ne dévoile pas son identité et sa fonction.[^97]
 
-###### Art. 24[^97]
+###### Art. 24[^98]
 
-<sup>1</sup> Les avantages pécuniaires illicites qui se trouvent en Suisse seront également acquis à l’État lorsque l’infraction aura été commise à l’étranger. À défaut de for au sens de l’art. 32 du code de procédure pénale du 5 octobre 2007 (CPP)[^98], le canton dans lequel se trouvent les biens est compétent pour la confiscation.[^99]
+<sup>1</sup> Les avantages pécuniaires illicites qui se trouvent en Suisse seront également acquis à l’État lorsque l’infraction aura été commise à l’étranger. À défaut de for au sens de l’art. 32 du code de procédure pénale du 5 octobre 2007 (CPP)[^99], le canton dans lequel se trouvent les biens est compétent pour la confiscation.[^100]
 
-<sup>2</sup> Les autorités compétentes mettent en sûreté les stupéfiants qui leur sont confiés en exécution de la présente loi et pourvoient à leur valorisation ou à leur destruction.[^100]
+<sup>2</sup> Les autorités compétentes mettent en sûreté les stupéfiants qui leur sont confiés en exécution de la présente loi et pourvoient à leur valorisation ou à leur destruction.[^101]
 
-###### Art. 25[^101]
+###### Art. 25[^102]
 
 ###### Art. 26
 
-À défaut de prescriptions de la présente loi, sont applicables les dispositions générales du code pénal suisse[^102].
+À défaut de prescriptions de la présente loi, sont applicables les dispositions générales du code pénal suisse[^103].
 
-###### Art. 27[^103]
+###### Art. 27[^104]
 
-<sup>1</sup> Les dispositions spéciales du code pénal[^104] et les dispositions de la loi du 20 juin 2014 sur les denrées alimentaires[^105] sont réservées.[^106]
+<sup>1</sup> Les dispositions spéciales du code pénal[^105] et les dispositions de la loi du 20 juin 2014 sur les denrées alimentaires[^106] sont réservées.[^107]
 
-<sup>2</sup> Les dispositions pénales de la loi du 18 mars 2005 sur les douanes[^107] et de l’ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée[^108] ne sont pas applicables en cas d’importation, d’exportation ou de transit de stupéfiants non autorisés selon l’art. 19.
+<sup>2</sup> Les dispositions pénales de la loi du 18 mars 2005 sur les douanes[^108] et de l’ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée[^109] ne sont pas applicables en cas d’importation, d’exportation ou de transit de stupéfiants non autorisés selon l’art. 19.
 
-## Section 2 Poursuite pénale [^109]
+## Section 2 Poursuite pénale [^110]
 
-###### Art. 28[^110]
+###### Art. 28[^111]
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^111] sont également applicables en cas de poursuite pénale par les autorités cantonales.
+<sup>2</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^112] sont également applicables en cas de poursuite pénale par les autorités cantonales.
 
 <sup>3</sup> Les jugements, mandats de répression et ordonnances de classement rendus dans les cas visés à l’art. 19, al. 2, doivent être communiqués immédiatement, en expédition complète, à l’Office fédéral de la police, dans la mesure où l’accusation a demandé une peine privative de liberté sans sursis.
 
-###### Art. 28a[^112]
+###### Art. 28a[^113]
 
-Les infractions visées aux art. 20 à 22 qui sont constatées dans le domaine d’exécution de la Confédération par les autorités fédérales compétentes sont poursuivies et jugées par celles-ci. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^113].
+Les infractions visées aux art. 20 à 22 qui sont constatées dans le domaine d’exécution de la Confédération par les autorités fédérales compétentes sont poursuivies et jugées par celles-ci. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^114].
 
-###### Art. 28b à 28l[^114]
+###### Art. 28b à 28l[^115]
 
-# Chapitre 5[^115] Tâches des cantons et de la Confédération
+# Chapitre 5[^116] Tâches des cantons et de la Confédération
 
 ## Section 1 Tâches de la Confédération
 
 ###### Art. 29
 
-<sup>1</sup> La Confédération exerce la haute surveillance sur l’exécution de la loi.[^116]
+<sup>1</sup> La Confédération exerce la haute surveillance sur l’exécution de la loi.[^117]
 
 <sup>2</sup> La Confédération exerce le contrôle prévu par la présente loi aux frontières du pays (importation, exportation et transit) et dans les douanes (entrepôts fédéraux et ports-francs).
 
@@ -525,7 +538,7 @@ Les infractions visées aux art. 20 à 22 qui sont constatées dans le domaine d
 
 ###### Art. 29b
 
-<sup>1</sup> En matière de lutte contre le trafic illicite de stupéfiants, l’Office fédéral de la police remplit les tâches d’un centre national d’analyse, de coordination et d’investigation conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^117].
+<sup>1</sup> En matière de lutte contre le trafic illicite de stupéfiants, l’Office fédéral de la police remplit les tâches d’un centre national d’analyse, de coordination et d’investigation conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^118].
 
 <sup>2</sup>
 
@@ -536,7 +549,7 @@ Les tâches de l’Office fédéral de la police sont les suivantes:
 - c.
   établir des contacts avec:
   - 1. les offices intéressés de l’administration fédérale (Office de la santé publique, Direction générale des douanes),
-  - 2.[^118] La Poste Suisse,
+  - 2.[^119] La Poste Suisse,
   - 3. le Service des tâches spéciales (DFJP),
   - 4. les autorités cantonales de police,
   - 5. les offices centraux des autres pays,
@@ -544,7 +557,7 @@ Les tâches de l’Office fédéral de la police sont les suivantes:
 
 <sup>3</sup> Les organes des douanes et des garde-frontières signalent les infractions à la présente loi à l’Office fédéral de la police afin qu’elles soient communiquées aux autorités étrangères et internationales; ils informent également les cantons.
 
-<sup>4</sup> En matière d’entraide judiciaire internationale, les dispositions du code de procédure pénale du 5 octobre 2007[^119] relatives à l’administration des preuves s’appliquent aux affaires pénales concernant des stupéfiants.
+<sup>4</sup> En matière d’entraide judiciaire internationale, les dispositions du code de procédure pénale du 5 octobre 2007[^120] relatives à l’administration des preuves s’appliquent aux affaires pénales concernant des stupéfiants.
 
 ###### Art. 29c
 
@@ -577,11 +590,11 @@ Les cantons édictent les dispositions nécessaires à l’exécution de la lég
 
 <sup>1</sup> Les gouvernements cantonaux adressent régulièrement au Conseil fédéral un rapport sur l’exécution de la présente loi; ils mettent les données requises à disposition (art. 29*c*, al. 2).
 
-<sup>2</sup> Les cantons communiquent en temps utile à l’Office fédéral de la police, conformément aux dispositions de la loi du 7 octobre 1994 sur les offices centraux de police criminelle de la Confédération[^120], toute poursuite pénale engagée en raison d’une infraction à la présente loi. En règle générale, ces informations sont transmises par voie électronique ou directement introduites dans les systèmes de traitement des données de l’Office fédéral de la police. Le Conseil fédéral règle les modalités.
+<sup>2</sup> Les cantons communiquent en temps utile à l’Office fédéral de la police, conformément aux dispositions de la loi du 7 octobre 1994 sur les offices centraux de police criminelle de la Confédération[^121], toute poursuite pénale engagée en raison d’une infraction à la présente loi. En règle générale, ces informations sont transmises par voie électronique ou directement introduites dans les systèmes de traitement des données de l’Office fédéral de la police. Le Conseil fédéral règle les modalités.
 
 # Chapitre 6 Dispositions finales
 
-###### Art. 30[^121]
+###### Art. 30[^122]
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions nécessaires à l’exécution de la présente loi.
 
@@ -589,19 +602,19 @@ Les cantons édictent les dispositions nécessaires à l’exécution de la lég
 
 <sup>3</sup> Lors de l’octroi d’autorisations aux organisations, institutions et autorités visées à l’art. 14*a*, le Conseil fédéral arrête les attributions des titulaires, les conditions de leur exercice et les modalités des contrôles. Il peut au besoin édicter des dispositions dérogeant à la présente loi en ce qui concerne la réglementation des contrôles.
 
-###### Art. 31 à 34[^122]
+###### Art. 31 à 34[^123]
 
-###### Art. 35[^123]
+###### Art. 35[^124]
 
-###### Art. 36[^124]
+###### Art. 36[^125]
 
 ###### Art. 37
 
 <sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Dès l’entrée en vigueur de la présente loi, sont abrogées la loi fédérale du 2 octobre 1924 sur les stupéfiants[^125], ainsi que les dispositions contraires des lois et ordonnances fédérales et cantonales.
+<sup>2</sup> Dès l’entrée en vigueur de la présente loi, sont abrogées la loi fédérale du 2 octobre 1924 sur les stupéfiants[^126], ainsi que les dispositions contraires des lois et ordonnances fédérales et cantonales.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 1952[^126]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 1952[^127]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er juil. 1996 (RO 1996 1677; FF 1994 III 1249).
 [^2]: [RS 1 3; RO 1985 659]. Aux disp. mentionnées correspondent actuellement les art. 118 et 123 de la Cst. du 18 avr. 1999 (RS 101).
@@ -644,88 +657,89 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juin 1952[^126]
 [^39]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
 [^40]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
 [^41]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^42]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 1321). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^43]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 1321). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^44]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 1321). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^45]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 1321). Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^46]: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^47]: RS 811.11
-[^48]: Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^49]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^50]: Introduit par le ch. I de la LF du 18 déc. 1968 (RO 1970 9; FF 1968 I 784). Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^51]: Abrogé par le ch. II 1 de la LF du 20 mars 2015, avec effet au 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
-[^52]: RS 811.11
-[^53]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
-[^54]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^55]: Nouvelle expression selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211). Il a été tenu compte de cette modification dans tout le présent texte.
-[^56]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^57]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^58]: Définition: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^59]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^60]: RS 311.0. Actuellement "les art. 67 et 67a".
-[^61]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^62]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^63]: Introduite par le ch. I de la LF du 18 déc. 1968 (RO 1970 9; FF 1968 I 784). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^64]: Abrogée par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^65]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^66]: Introduits par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303). Abrogés par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^67]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^68]: Définition: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^69]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1970 (RO 1970 9; FF 1968 I 784).
-[^70]: Nouvelle teneur selon l’annexe ch. II 3 de la loi du 15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
-[^71]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^72]: Introduit par le ch. I de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1970 (RO 1970 9; FF 1968 I 784).
-[^73]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1970 (RO 1970 9; FF 1968 I 784).
-[^74]: RS 311.0
-[^75]: Introduit par l’art. 3 ch. 9 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. f; FF 2004 5593).
-[^76]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces États dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32) ; Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
-[^77]: Abrogé par le ch. 7 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, avec effet au 1er déc. 2010 (RO 2010 3387; FF 2009 6091).
-[^78]: Nouvelle teneur selon le ch. 7 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387; FF 2009 6091).
-[^79]: Abrogés par le ch. 7 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, avec effet au 1er déc. 2010 (RO 2010 3387; FF 2009 6091).
-[^80]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er oct. 2013 (RO 2013 1451; FF 2011 7523 7549).
-[^81]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^82]: RO 2011 3147
-[^83]: RS 311.0
-[^84]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^85]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^86]: Nouvelle expression selon l’annexe ch. 3 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787). Il a été tenu compte de cette mod. dans tout le texte.
-[^87]: RS 311.0. Actuellement "les art. 60 et 63".
-[^88]: Introduit par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^89]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er oct. 2013 (RO 2013 1451; FF 2011 7523 7549).
-[^90]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^91]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^92]: Définition: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^93]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^42]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 II 1321). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^43]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 II 1321). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^44]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 II 1321). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^45]: Introduit par le ch. I de l’AF du 9 oct. 1998 sur la prescription médicale d’héroïne (RO 1998 2293; FF 1998 II 1321). Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur du 15 mai 2021 au 14 mai 2031 (RO 2021 216; FF 2019 2497).
+[^46]: RS 641.31
+[^47]: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^48]: RS 811.11
+[^49]: Nouvelle teneur selon le ch. II 1 de la LF du 20 mars 2015, en vigueur depuis le 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^50]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^51]: Introduit par le ch. I de la LF du 18 déc. 1968 (RO 1970 9; FF 1968 I 784). Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^52]: Abrogé par le ch. II 1 de la LF du 20 mars 2015, avec effet au 1er janv. 2018 (RO 2015 5081, 2017 2703; FF 2013 5583).
+[^53]: RS 811.11
+[^54]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 30 sept. 2016 sur les professions de la santé, en vigueur depuis le 1er fév. 2020 (RO 2020 57; FF 2015 7925).
+[^55]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^56]: Nouvelle expression selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211). Il a été tenu compte de cette modification dans tout le présent texte.
+[^57]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^58]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^59]: Définition: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^60]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^61]: RS 311.0. Actuellement "les art. 67 et 67a".
+[^62]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^63]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^64]: Introduite par le ch. I de la LF du 18 déc. 1968 (RO 1970 9; FF 1968 I 784). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^65]: Abrogée par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^66]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^67]: Introduits par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303). Abrogés par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^68]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^69]: Définition: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
+[^70]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1970 (RO 1970 9; FF 1968 I 784).
+[^71]: Nouvelle teneur selon l’annexe ch. II 3 de la loi du 15 déc. 2000 sur les produits thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 III 3151).
+[^72]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^73]: Introduit par le ch. I de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1970 (RO 1970 9; FF 1968 I 784).
+[^74]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 1968, en vigueur depuis le 1er janv. 1970 (RO 1970 9; FF 1968 I 784).
+[^75]: RS 311.0
+[^76]: Introduit par l’art. 3 ch. 9 de l’AF du 17 déc. 2004 portant approbation et mise en oeuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin, en vigueur depuis le 12 déc. 2008 (RO 2008 447 5405 art. 1 let. f; FF 2004 5593).
+[^77]: Ac. du 26 oct. 2004 entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.31); Ac. du 28 avr. 2005 entre la Suisse et le Danemark portant sur la création de droits et d’obligations entre ces États dans le domaine de la coopération Schengen (RS 0.362.33); Ac. du 17 déc. 2004 entre la Suisse, l’Islande et la Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège (RS 0.362.32) ; Prot. du 28 fév. 2008 entre la Suisse, l’UE, la CE et le Liechtenstein sur l’adhésion du Liechtenstein à l’Ac. entre la Suisse, l’UE et la CE sur l’association de la Suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen (RS 0.362.311).
+[^78]: Abrogé par le ch. 7 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, avec effet au 1er déc. 2010 (RO 2010 3387; FF 2009 6091).
+[^79]: Nouvelle teneur selon le ch. 7 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387; FF 2009 6091).
+[^80]: Abrogés par le ch. 7 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel traitées dans le cadre de la coopération policière et judiciaire en matière pénale, avec effet au 1er déc. 2010 (RO 2010 3387; FF 2009 6091).
+[^81]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er oct. 2013 (RO 2013 1451; FF 2011 7523 7549).
+[^82]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^83]: RO 2011 3147
+[^84]: RS 311.0
+[^85]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^86]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^87]: Nouvelle expression selon l’annexe ch. 3 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 II 1787). Il a été tenu compte de cette mod. dans tout le texte.
+[^88]: RS 311.0. Actuellement "les art. 60 et 63".
+[^89]: Introduit par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^90]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er oct. 2013 (RO 2013 1451; FF 2011 7523 7549).
+[^91]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^92]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^93]: Définition: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
 [^94]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^95]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^96]: Nouvelle teneur selon l’art. 24 ch. 2 de la LF du 20 juin 2003 sur l’investigation secrète, en vigueur depuis le 1er janv. 2005 (RO 2004 1409; FF 1998 3689).
-[^97]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^98]: RS 312.0
-[^99]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 27 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^100]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^101]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^102]: RS 311.0
-[^103]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^104]: RS 311.0
-[^105]: RS 817.0
-[^106]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^107]: RS 631.0
-[^108]: [RO 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 ch. II 45, 2007 1469 annexe 4 ch. 24 6657 annexe ch. 9. RO 2009 6743 art. 163]. Voir actuellement l’O du 27 nov. 2009 (RS 641.201).
-[^109]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Nouvelle teneur selon l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^110]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^111]: RS 313.0
-[^112]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^113]: RS 313.0
-[^114]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Abrogés par l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^115]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^116]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
-[^117]: RS 360
-[^118]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
-[^119]: RS 312.0
-[^120]: RS 360
-[^121]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^122]: Abrogés par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^123]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^124]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^125]: [RS 4 449]
-[^126]: ACF du 4 mars 1952
+[^95]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^96]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^97]: Nouvelle teneur selon l’art. 24 ch. 2 de la LF du 20 juin 2003 sur l’investigation secrète, en vigueur depuis le 1er janv. 2005 (RO 2004 1409; FF 1998 IV 3689).
+[^98]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^99]: RS 312.0
+[^100]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 27 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^101]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^102]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^103]: RS 311.0
+[^104]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^105]: RS 311.0
+[^106]: RS 817.0
+[^107]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^108]: RS 631.0
+[^109]: [RO 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 ch. II 45, 2007 1469 annexe 4 ch. 24 6657 annexe ch. 9. RO 2009 6743 art. 163]. Voir actuellement l’O du 27 nov. 2009 (RS 641.201).
+[^110]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Nouvelle teneur selon l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^111]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^112]: RS 313.0
+[^113]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^114]: RS 313.0
+[^115]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Abrogés par l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^116]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^117]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
+[^118]: RS 360
+[^119]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
+[^120]: RS 312.0
+[^121]: RS 360
+[^122]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^123]: Abrogés par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^124]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^125]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^126]: [RS 4 449]
+[^127]: ACF du 4 mars 1952

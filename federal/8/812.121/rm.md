@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Lescha federala dals 3 d'october 1951 davart ils narcotics e las substanzas psicotropas (Lescha da narcotics, LNarc)"
 short: "LNarc"
 lang: "rm"
-version: "2020-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20200201/rm/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20200201-rm-xml-4.xml"
+version: "2021-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20210515/rm/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20210515-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart ils narcotics e las substanzas psicotropas
 
 (Lescha da narcotics, LNarc)**[^1]**
 
-dals 3 d’october 1951 (versiun dal 1. da favrer 2020)
+dals 3 d’october 1951 (versiun dals 15 da matg 2021)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -257,19 +257,32 @@ Ils suandants narcotics na dastgan betg vegnir cultivads, importads, producids u
 
 <sup>8</sup> L’Uffizi federal da sanadad publica po conceder permissiuns excepziunalas, sche las substanzas tenor ils alineas 1 e 3 vegnan utilisadas per mesiras da cumbat.[^43]
 
-###### Art. 8a[^44]
+###### Art. 8a[^44] Projects da pilot
+
+<sup>1</sup>
+
+Suenter avair tadlà ils chantuns pertutgads e las vischnancas pertutgadas po l’Uffizi federal da sanadad publica permetter projects da pilot scientifics cun narcotics che han effects dal tip da cannabis, sche quests projects da pilot:
+
+- a. èn limitads areguard il lieu, areguard il temp ed areguard la materia;
+- b. permettan da survegnir enconuschientschas davart ils effects da novas regulaziuns sin il diever da quests narcotics per intents betg medicinals e davart il svilup dal stadi da sanadad dals participants;
+- c. vegnan realisads uschia, che la protecziun da la sanadad, da la giuventetgna e da l’urden public sco er la segirezza publica èn garantidas; e
+- d. dovran sche pussaivel products da cannabis che derivan da la Svizra e che correspundan a las reglas da l’agricultura biologica svizra.
+
+<sup>2</sup> Il Cussegl federal regla las premissas per realisar ils projects da pilot. Per quest intent po el divergiar dals artitgels 8 alinea 1 litera d, 5, 11, 13, 19 alinea 1 litera f e 20 alinea 1 literas d ed e.
+
+<sup>3</sup> Narcotics che han effects dal tip da cannabis e che vegnan consegnads en il rom dals projects da pilot èn liberads da la taglia sin il tubac tenor l’artitgel 4 da la Lescha dals 21 da mars 1969[^45] davart l’imposiziun da taglia sin il tubac.
 
 ## 2. secziun Persunas medicinalas
 
 ###### Art. 9
 
-<sup>1</sup> Persunas medicinalas en il senn da la legislaziun davart ils products terapeutics[^45] che pratitgeschan lur activitad sco activitad economica privata en atgna responsabladad professiunala tenor la Lescha dals 23 da zercladur 2006[^46] davart las professiuns medicalas u che pratitgeschan lur activitad en atgna responsabladad professiunala en il servetsch da chantuns u da vischnancas e che possedan in’autorisaziun chantunala correspundenta sco er ils manaders responsabels d’apotecas publicas u d’apotecas d’ospital pon retrair, depositar, utilisar e consegnar narcotics senza permissiuns; exceptadas èn permissiuns excepziunalas tenor l’artitgel 8. Las disposiziuns chantunalas davart la dispensaziun directa tras ils medis, tras ils dentists sco er tras ils veterinaris restan resalvadas.[^47]
+<sup>1</sup> Persunas medicinalas en il senn da la legislaziun davart ils products terapeutics[^46] che pratitgeschan lur activitad sco activitad economica privata en atgna responsabladad professiunala tenor la Lescha dals 23 da zercladur 2006[^47] davart las professiuns medicalas u che pratitgeschan lur activitad en atgna responsabladad professiunala en il servetsch da chantuns u da vischnancas e che possedan in’autorisaziun chantunala correspundenta sco er ils manaders responsabels d’apotecas publicas u d’apotecas d’ospital pon retrair, depositar, utilisar e consegnar narcotics senza permissiuns; exceptadas èn permissiuns excepziunalas tenor l’artitgel 8. Las disposiziuns chantunalas davart la dispensaziun directa tras ils medis, tras ils dentists sco er tras ils veterinaris restan resalvadas.[^48]
 
-<sup>2</sup> La cumpetenza tenor l’alinea 1 vala er per persunas medicinalas sco er per students da professiuns medicinalas universitaras che substitueschan – cun la permissiun da l’autoritad chantunala cumpetenta – ina persuna medicinala d’ina professiun medicinala universitara.[^48]
+<sup>2</sup> La cumpetenza tenor l’alinea 1 vala er per persunas medicinalas sco er per students da professiuns medicinalas universitaras che substitueschan – cun la permissiun da l’autoritad chantunala cumpetenta – ina persuna medicinala d’ina professiun medicinala universitara.[^49]
 
-<sup>2</sup> *<sup>a</sup>* …[^49]
+<sup>2</sup> *<sup>a</sup>* …[^50]
 
-<sup>3</sup> …[^50]
+<sup>3</sup> …[^51]
 
 <sup>4</sup> Ils chantuns pon restrenscher la cumpetenza dals dentists sin tscherts narcotics.
 
@@ -277,7 +290,7 @@ Ils suandants narcotics na dastgan betg vegnir cultivads, importads, producids u
 
 ###### Art. 10
 
-<sup>1</sup> Ils medis ed ils veterinaris che pratitgeschan lur professiun en atgna responsabladad professiunala en il senn da la Lescha dals 23 da zercladur 2006[^51] davart las professiuns medicalas han il dretg da prescriver narcotics.[^52]
+<sup>1</sup> Ils medis ed ils veterinaris che pratitgeschan lur professiun en atgna responsabladad professiunala en il senn da la Lescha dals 23 da zercladur 2006[^52] davart las professiuns medicalas han il dretg da prescriver narcotics.[^53]
 
 <sup>2</sup> Ils medis ed ils veterinaris esters ch’èn autorisads – sin basa da cunvegnas internaziunalas – da pratitgar lur professiun en ils territoris da cunfin da la Svizra pon utilisar e prescriver narcotics necessaris; ils recepts correspundents ston vegnir ademplids d’ina apoteca dal territori da cunfin respectiv.
 
@@ -287,17 +300,17 @@ Ils suandants narcotics na dastgan betg vegnir cultivads, importads, producids u
 
 <sup>1</sup> Ils medis ed ils veterinaris èn obligads d’utilisar, da consegnar e da prescriver narcotics mo en la dimensiun ch’è necessaria tenor las reglas renconuschidas da las scienzas medicinalas.
 
-<sup>1bis</sup> Ils medis ed ils veterinaris che consegnan u che prescrivan narcotics, ch’èn permess sco medicaments, per autras indicaziuns che las indicaziuns permessas, ston annunziar quai entaifer 30 dis a las autoritads chantunalas cumpetentas. Sin dumonda da las autoritads chantunalas cumpetentas ston els furnir tut las indicaziuns necessarias davart la moda e maniera sco er davart l’intent dal tractament.[^53]
+<sup>1bis</sup> Ils medis ed ils veterinaris che consegnan u che prescrivan narcotics, ch’èn permess sco medicaments, per autras indicaziuns che las indicaziuns permessas, ston annunziar quai entaifer 30 dis a las autoritads chantunalas cumpetentas. Sin dumonda da las autoritads chantunalas cumpetentas ston els furnir tut las indicaziuns necessarias davart la moda e maniera sco er davart l’intent dal tractament.[^54]
 
-<sup>2</sup> Ils alineas 1 ed 1<sup>bis</sup> valan er per l’utilisaziun e per la consegna da narcotics tras dentists.[^54]
+<sup>2</sup> Ils alineas 1 ed 1<sup>bis</sup> valan er per l’utilisaziun e per la consegna da narcotics tras dentists.[^55]
 
 ###### Art. 12
 
-<sup>1</sup> Sche persunas medicinalas[^55] autorisadas èn dependentas da narcotics u han commess cuntravenziuns tenor ils artitgels 19 fin 22, las pon ils chantuns privar da las cumpetenzas tenor l’artitgel 9, e quai per in tschert temp u definitivamain.[^56]
+<sup>1</sup> Sche persunas medicinalas[^56] autorisadas èn dependentas da narcotics u han commess cuntravenziuns tenor ils artitgels 19 fin 22, las pon ils chantuns privar da las cumpetenzas tenor l’artitgel 9, e quai per in tschert temp u definitivamain.[^57]
 
 <sup>2</sup> Talas disposiziuns valan per tut il territori da la Confederaziun svizra.
 
-<sup>3</sup> L’artitgel 54 dal Cudesch penal svizzer[^57] resta resalvà.
+<sup>3</sup> L’artitgel 54 dal Cudesch penal svizzer[^58] resta resalvà.
 
 ###### Art. 13
 
@@ -309,11 +322,11 @@ En las apotecas dastgan narcotics vegnir consegnads al public mo sin prescripziu
 
 <sup>1</sup> Ils stabiliments per persunas malsaunas pon survegnir da l’autoritad chantunala cumpetenta la permissiun da retrair, da depositar e d’utilisar narcotics a norma dal basegn da lur manaschi, sch’ina persuna designada en l’artitgel 9 è responsabla per il deposit e per l’utilisaziun.
 
-<sup>2</sup> Als instituts da la perscrutaziun scientifica po l’autoritad chantunala cumpetenta conceder la permissiun da cultivar, da retrair, da depositar e d’utilisar narcotics a norma da l’agen basegn.[^58]
+<sup>2</sup> Als instituts da la perscrutaziun scientifica po l’autoritad chantunala cumpetenta conceder la permissiun da cultivar, da retrair, da depositar e d’utilisar narcotics a norma da l’agen basegn.[^59]
 
-<sup>3</sup> L’artitgel 8 resta resalvà.[^59]
+<sup>3</sup> L’artitgel 8 resta resalvà.[^60]
 
-## 3a. secziun[^60] Organisaziuns ed autoritads
+## 3a. secziun[^61] Organisaziuns ed autoritads
 
 ###### Art. 14a
 
@@ -323,55 +336,55 @@ En las apotecas dastgan narcotics vegnir consegnads al public mo sin prescripziu
 
 <sup>2</sup> Il Cussegl federal ed ils chantuns pon retrair per in tschert temp u definitivamain las permissiuns ch’els han concedì, sche circumstanzas spezialas pretendan quai.
 
-## 4. secziun …[^61]
+## 4. secziun …[^62]
 
-###### Art. 15[^62]
+###### Art. 15[^63]
 
-###### Art. 15a–15c[^63]
+###### Art. 15a–15c[^64]
 
 # 3. chapitel Controlla
 
-###### Art. 16[^64]
+###### Art. 16[^65]
 
-Per mintga furniziun da narcotics sto vegnir emessa ina quittanza che vegn surdada al retschavider ensemen cun la rauba. La furniziun sto vegnir communitgada a l’institut tras in’annunzia separada. Exceptadas da quai èn las persunas medicinalas[^65] autorisadas, las qualas consegnan narcotics per il tractament da persunas e d’animals u las qualas furneschan narcotics als medis che pratitgeschan en l’agen chantun e che na dispenseschan betg sezs.
+Per mintga furniziun da narcotics sto vegnir emessa ina quittanza che vegn surdada al retschavider ensemen cun la rauba. La furniziun sto vegnir communitgada a l’institut tras in’annunzia separada. Exceptadas da quai èn las persunas medicinalas[^66] autorisadas, las qualas consegnan narcotics per il tractament da persunas e d’animals u las qualas furneschan narcotics als medis che pratitgeschan en l’agen chantun e che na dispenseschan betg sezs.
 
 ###### Art. 17
 
-<sup>1</sup> Las firmas, las persunas ed ils instituts ch’èn en possess d’ina permissiun tenor ils artitgels 4 e 14 alinea 2 èn obligads da registrar permanentamain tut lur traffic cun narcotics.[^66]
+<sup>1</sup> Las firmas, las persunas ed ils instituts ch’èn en possess d’ina permissiun tenor ils artitgels 4 e 14 alinea 2 èn obligads da registrar permanentamain tut lur traffic cun narcotics.[^67]
 
-<sup>2</sup> Las firmas e las persunas ch’èn menziunadas en l’artitgel 4 ston infurmar mintgamai la fin da l’onn l’institut[^67] davart lur traffic cun narcotics e lur reservas.[^68]
+<sup>2</sup> Las firmas e las persunas ch’èn menziunadas en l’artitgel 4 ston infurmar mintgamai la fin da l’onn l’institut[^68] davart lur traffic cun narcotics e lur reservas.[^69]
 
-<sup>3</sup> Las firmas e las persunas che han ina permissiun da cultivar, da producir e d’elavurar narcotics ston plinavant infurmar mintga onn l’institut davart la dimensiun da la surfatscha cultivada sco er davart il gener e davart las quantitads dals narcotics gudagnads, producids ed elavurads.[^69]
+<sup>3</sup> Las firmas e las persunas che han ina permissiun da cultivar, da producir e d’elavurar narcotics ston plinavant infurmar mintga onn l’institut davart la dimensiun da la surfatscha cultivada sco er davart il gener e davart las quantitads dals narcotics gudagnads, producids ed elavurads.[^70]
 
 <sup>4</sup> Las persunas ch’èn autorisadas tenor l’artitgel 9 da retrair, d’utilisar e da consegnar narcotics u ch’èn responsablas en chaussa tenor l’artitgel 14 alinea 1 ston sa legitimar davart l’utilisaziun dals narcotics retratgs.
 
-<sup>5</sup> Il Cussegl federal decretescha disposiziuns davart il deposit, davart la designaziun e davart la reclama da narcotics sco er davart las indicaziuns sin prospects d’emballadi.[^70]
+<sup>5</sup> Il Cussegl federal decretescha disposiziuns davart il deposit, davart la designaziun e davart la reclama da narcotics sco er davart las indicaziuns sin prospects d’emballadi.[^71]
 
 ###### Art. 18
 
-<sup>1</sup> Las firmas, las persunas, ils stabiliments ed ils instituts ch’èn suttamess a la controlla uffiziala ston render accessibels las surfatschas cultivadas sco er ils locals da producziun, da vendita e da deposit als organs da controlla e ston preschentar a quels ils effectivs da narcotics sco er ils mussaments respectivs. Els ston dar da tut temp a las autoritads las infurmaziuns dumandadas.[^71]
+<sup>1</sup> Las firmas, las persunas, ils stabiliments ed ils instituts ch’èn suttamess a la controlla uffiziala ston render accessibels las surfatschas cultivadas sco er ils locals da producziun, da vendita e da deposit als organs da controlla e ston preschentar a quels ils effectivs da narcotics sco er ils mussaments respectivs. Els ston dar da tut temp a las autoritads las infurmaziuns dumandadas.[^72]
 
-<sup>2</sup> Ils funcziunaris da la Confederaziun e dals chantuns, ch’èn incumbensads da controllar il traffic cun narcotics, èn obligads da tegnair secret las enconuschientschas ch’els han obtegnì en chaussa. L’obligaziun da secretezza en il senn da l’artitgel 320 dal Cudesch penal svizzer[^72] è illimitada areguard il temp.
+<sup>2</sup> Ils funcziunaris da la Confederaziun e dals chantuns, ch’èn incumbensads da controllar il traffic cun narcotics, èn obligads da tegnair secret las enconuschientschas ch’els han obtegnì en chaussa. L’obligaziun da secretezza en il senn da l’artitgel 320 dal Cudesch penal svizzer[^73] è illimitada areguard il temp.
 
-# 3a. chapitel[^73] Protecziun da datas en il rom da la cunvegna d’associaziun a la reglamentaziun da Schengen
+# 3a. chapitel[^74] Protecziun da datas en il rom da la cunvegna d’associaziun a la reglamentaziun da Schengen
 
 ###### Art. 18a Communicaziun da datas da persunas ad in stadi ch’è lià cun ina da las cunvegnas d’associaziun a la reglamentaziun da Schengen
 
-La communicaziun da datas da persunas a las autoritads cumpetentas da stadis ch’èn liads tras ina da las cunvegnas d’associaziun a la reglamentaziun da Schengen[^74] ha il medem status giuridic sco la communicaziun da datas da persunas tranter organs federals.
+La communicaziun da datas da persunas a las autoritads cumpetentas da stadis ch’èn liads tras ina da las cunvegnas d’associaziun a la reglamentaziun da Schengen[^75] ha il medem status giuridic sco la communicaziun da datas da persunas tranter organs federals.
 
-###### Art. 18b[^75]
+###### Art. 18b[^76]
 
 ###### Art. 18c Dretg da survegnir infurmaziuns
 
-Il dretg da survegnir infurmaziuns sa drizza tenor las disposiziuns davart la protecziun da datas da la Confederaziun u dals chantuns.[^76] Il possessur da la collecziun da datas dat er infurmaziuns davart las indicaziuns disponiblas da la derivanza da las datas.
+Il dretg da survegnir infurmaziuns sa drizza tenor las disposiziuns davart la protecziun da datas da la Confederaziun u dals chantuns.[^77] Il possessur da la collecziun da datas dat er infurmaziuns davart las indicaziuns disponiblas da la derivanza da las datas.
 
-###### Art. 18d e 18e[^77]
+###### Art. 18d e 18e[^78]
 
 # 4. chapitel Disposiziuns penalas
 
-## 1. secziun Acts chastiabels[^78]
+## 1. secziun Acts chastiabels[^79]
 
-###### Art. 19[^79]
+###### Art. 19[^80]
 
 <sup>1</sup>
 
@@ -401,33 +414,33 @@ En ils suandants cas po la dretgira reducir il chasti tenor liber appreziar:
 - a. en cas d’ina cuntravenziun tenor l’alinea 1 litera g;
 - b. en cas d’ina cuntravenziun tenor l’alinea 2, sch’il delinquent è dependent da narcotics e sche questa cuntravenziun dueva gidar a finanziar l’agen consum da narcotics.
 
-<sup>4</sup> Tenor las disposiziuns dals alineas 1 e 2 è er chastiabla quella persuna che ha commess l’act a l’exteriur, che sa chatta en Svizra e che na vegn betg extradida, uschenavant che l’act è chastiabel er al lieu, nua ch’el è vegnì commess. La lescha dal lieu, nua che l’act è vegnì commess, sto vegnir applitgada, sche quella è pli miaivla per il delinquent. L’artitgel 6 dal Cudesch penal[^80] è applitgabel.
+<sup>4</sup> Tenor las disposiziuns dals alineas 1 e 2 è er chastiabla quella persuna che ha commess l’act a l’exteriur, che sa chatta en Svizra e che na vegn betg extradida, uschenavant che l’act è chastiabel er al lieu, nua ch’el è vegnì commess. La lescha dal lieu, nua che l’act è vegnì commess, sto vegnir applitgada, sche quella è pli miaivla per il delinquent. L’artitgel 6 dal Cudesch penal[^81] è applitgabel.
 
-###### Art. 19<sup>bis</sup>[^81]
+###### Art. 19<sup>bis</sup>[^82]
 
 Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià, tgi che fa amogna, consegna u renda accessibels en autra moda e maniera narcotics ad ina persuna sut 18 onns, e quai senza indicaziun medicinala.
 
-###### Art. 19a[^82]
+###### Art. 19a[^83]
 
-<sup>1.</sup> Tgi che consumescha illegalmain ed intenziunadamain narcotics u tgi che commetta ina cuntravenziun en il senn da l’artitgel 19 per l’agen consum, vegn chastià cun ina multa[^83].
+<sup>1.</sup> Tgi che consumescha illegalmain ed intenziunadamain narcotics u tgi che commetta ina cuntravenziun en il senn da l’artitgel 19 per l’agen consum, vegn chastià cun ina multa[^84].
 
 <sup>2.</sup> En cas levs po la procedura vegnir suspendida u poi vegnir desistì d’in chasti. I po vegnir pronunzià in avertiment.
 
 <sup>3.</sup> Sch’il delinquent suttastat u sa suttametta ad ina tgira medicala pervia dal consum da narcotics, poi vegnir desistì d’ina persecuziun penala. La procedura penala vegn realisada, sch’il delinquent sa retira dal tractament.
 
-<sup>4.</sup> Sch’il delinquent è dependent da narcotics, al po il derschader trametter en in institut da cura. L’artitgel 44 dal Cudesch penal[^84] vala tenor il senn.
+<sup>4.</sup> Sch’il delinquent è dependent da narcotics, al po il derschader trametter en in institut da cura. L’artitgel 44 dal Cudesch penal[^85] vala tenor il senn.
 
-###### Art. 19b[^85]
+###### Art. 19b[^86]
 
 <sup>1</sup> Tgi che prepara mo ina pitschna quantitad d’in narcotic per l’agen consum u tgi che consegna gratuitamain mo ina pitschna quantitad d’in narcotic ad ina persuna da passa 18 onns per pussibilitar il consum communabel a medem temp, n’è betg chastiabel.
 
-<sup>2</sup> 10 grams d’in narcotic che ha effects dal tip da cannabis valan sco pitschna quantitad.[^86]
+<sup>2</sup> 10 grams d’in narcotic che ha effects dal tip da cannabis valan sco pitschna quantitad.[^87]
 
-###### Art. 19c[^87]
+###### Art. 19c[^88]
 
 Tgi che instighescha u emprova d’instigar da consumar illegalmain narcotics, vegn chastià cun ina multa.
 
-###### Art. 20[^88]
+###### Art. 20[^89]
 
 <sup>1</sup>
 
@@ -436,12 +449,12 @@ Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià 
 - a. fa ina dumonda cun indicaziuns faussas per procurar a sasez u ad in’autra persuna ina permissiun d’import, da transit u d’export;
 - b. deviescha senza permissiun narcotics e substanzas tenor l’artitgel 3 alinea 1, per ils quals e per las qualas el ha ina permissiun svizra d’export, en in auter lieu da destinaziun en Svizra u a l’exteriur;
 - c. cultivescha, producescha, importescha, exportescha, depositescha, utilisescha u metta en circulaziun senza permissiun substanzas e preparats tenor l’artitgel 7;
-- d. utilisescha u consegna sco persuna medicinala[^89] narcotics en autra moda e maniera che tenor l’artitgel 11 u 13;
+- d. utilisescha u consegna sco persuna medicinala[^90] narcotics en autra moda e maniera che tenor l’artitgel 11 u 13;
 - e. prescriva sco media u sco medi narcotics en autra moda e maniera che tenor l’artitgel 11.
 
 <sup>2</sup> Il delinquent vegn chastià cun in chasti da detenziun d’almain 1 onn, sch’el fa – tras commerzi professiunal – ina gronda svieuta u in gudogn considerabel. Il chasti da detenziun po vegnir collià cun in chasti pecuniar.
 
-###### Art. 21[^90]
+###### Art. 21[^91]
 
 <sup>1</sup>
 
@@ -452,7 +465,7 @@ Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià,
 
 <sup>2</sup> Il delinquent vegn chastià cun ina multa, sch’el agescha per negligientscha.
 
-###### Art. 22[^91]
+###### Art. 22[^92]
 
 Cun ina multa vegn chastià, tgi che violescha intenziunadamain u per negligientscha:
 
@@ -461,47 +474,47 @@ Cun ina multa vegn chastià, tgi che violescha intenziunadamain u per negligient
 - c. las obligaziuns da deposit e da conservaziun;
 - d. ina prescripziun executiva dal Cussegl federal u dal departament cumpetent, sche la violaziun da tala vegn declerada sco chastiabla, u ina disposiziun ch’è drizzada cunter el, inditgond la smanatscha dal chasti ch’è previs en quest artitgel.
 
-###### Art. 23[^92]
+###### Art. 23[^93]
 
 <sup>1</sup> Sch’in funcziunari ch’è incumbensà d’exequir questa lescha commetta intenziunadamain ina cuntravenziun tenor ils artitgels 19 fin 22, vegn il chasti augmentà commensuradamain.
 
-<sup>2</sup> Il funcziunari ch’è incumbensà da cumbatter cunter il commerzi illegal cun narcotics e che accepta sez ina purschida da narcotics, na vegn betg chastià, er sch’el na communitgescha betg sia identitad e sia funcziun.[^93]
+<sup>2</sup> Il funcziunari ch’è incumbensà da cumbatter cunter il commerzi illegal cun narcotics e che accepta sez ina purschida da narcotics, na vegn betg chastià, er sch’el na communitgescha betg sia identitad e sia funcziun.[^94]
 
-###### Art. 24[^94]
+###### Art. 24[^95]
 
-<sup>1</sup> Avantatgs da facultad illegals situads en Svizra van er a favur dal stadi, sch’il malfatg è vegnì commess a l’exteriur. Sch’i n’exista betg ina cumpetenza locala tenor l’artitgel 32 dal Cudesch da procedura penala dals 5 d’october 2007[^95] (CPP), è quel chantun responsabel da confiscar ils avantatgs da facultad, en il qual quels èn situads.[^96]
+<sup>1</sup> Avantatgs da facultad illegals situads en Svizra van er a favur dal stadi, sch’il malfatg è vegnì commess a l’exteriur. Sch’i n’exista betg ina cumpetenza locala tenor l’artitgel 32 dal Cudesch da procedura penala dals 5 d’october 2007[^96] (CPP), è quel chantun responsabel da confiscar ils avantatgs da facultad, en il qual quels èn situads.[^97]
 
-<sup>2</sup> Las autoritads cumpetentas conservan ils narcotics che las vegnan affidads tras l’execuziun da questa lescha e procuran che quels vegnian utilisads u destruids.[^97]
+<sup>2</sup> Las autoritads cumpetentas conservan ils narcotics che las vegnan affidads tras l’execuziun da questa lescha e procuran che quels vegnian utilisads u destruids.[^98]
 
-###### Art. 25[^98]
+###### Art. 25[^99]
 
 ###### Art. 26
 
-Las disposiziuns generalas dal Cudesch penal[^99] vegnan applitgadas per quant che questa lescha na fixescha betg sezza disposiziuns.
+Las disposiziuns generalas dal Cudesch penal[^100] vegnan applitgadas per quant che questa lescha na fixescha betg sezza disposiziuns.
 
-###### Art. 27[^100]
+###### Art. 27[^101]
 
-<sup>1</sup> Las disposiziuns spezialas dal Cudesch penal[^101] e las disposiziuns da la Lescha da victualias dals 20 da zercladur 2014[^102] restan resalvadas.[^103]
+<sup>1</sup> Las disposiziuns spezialas dal Cudesch penal[^102] e las disposiziuns da la Lescha da victualias dals 20 da zercladur 2014[^103] restan resalvadas.[^104]
 
-<sup>2</sup> Las disposiziuns penalas da la Lescha da dazi dals 18 da mars 2005[^104] e da l’Ordinaziun dals 29 da mars 2000[^105] tar la Lescha federala davart la taglia sin la plivalur na vegnan betg applitgadas en cas d’import, d’export u da transit nunautorisà da narcotics tenor l’artitgel 19.
+<sup>2</sup> Las disposiziuns penalas da la Lescha da dazi dals 18 da mars 2005[^105] e da l’Ordinaziun dals 29 da mars 2000[^106] tar la Lescha federala davart la taglia sin la plivalur na vegnan betg applitgadas en cas d’import, d’export u da transit nunautorisà da narcotics tenor l’artitgel 19.
 
-## 2. secziun Persecuziun penala[^106]
+## 2. secziun Persecuziun penala[^107]
 
-###### Art. 28[^107]
+###### Art. 28[^108]
 
 <sup>1</sup> La persecuziun penala è chaussa dals chantuns.
 
-<sup>2</sup> Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^108] davart il dretg penal administrativ valan er per la persecuziun penala tras las autoritads chantunalas.
+<sup>2</sup> Ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^109] davart il dretg penal administrativ valan er per la persecuziun penala tras las autoritads chantunalas.
 
 <sup>3</sup> Las sentenzias, las decisiuns penalas ed ils conclus da sistida en ils cas tenor l’artitgel 19 alinea 2 ston vegnir communitgads immediatamain e cumplettamain a l’Uffizi federal da polizia, sche l’accusaziun ha proponì in chasti nuncundiziunà da detenziun.
 
-###### Art. 28a[^109]
+###### Art. 28a[^110]
 
-Cuntravenziuns tenor ils artitgels 20 fin 22, che vegnan constatadas da l’autoritad federala cumpetenta en il sectur executiv da la Confederaziun, vegnan persequitadas e giuditgadas da l’autoritad federala. Per la procedura vala la Lescha federala dals 22 da mars 1974[^110] davart il dretg penal administrativ.
+Cuntravenziuns tenor ils artitgels 20 fin 22, che vegnan constatadas da l’autoritad federala cumpetenta en il sectur executiv da la Confederaziun, vegnan persequitadas e giuditgadas da l’autoritad federala. Per la procedura vala la Lescha federala dals 22 da mars 1974[^111] davart il dretg penal administrativ.
 
-###### Art. 28b–28l[^111]
+###### Art. 28b–28l[^112]
 
-# 5. chapitel[^112] Incumbensas dals chantuns e da la Confederaziun
+# 5. chapitel[^113] Incumbensas dals chantuns e da la Confederaziun
 
 ## 1. secziun Incumbensas da la Confederaziun
 
@@ -513,7 +526,7 @@ Cuntravenziuns tenor ils artitgels 20 fin 22, che vegnan constatadas da l’auto
 
 <sup>3</sup> La Confederaziun ed ils chantuns collavuran per ademplir lur incumbensas tenor questa lescha, coordinond lur mesiras. Ella ed els pon integrar ulteriuras organisaziuns pertutgadas.
 
-<sup>4</sup> Il Cussegl federal nominescha ina cumissiun spezialisada[^113] che al cusseglia en dumondas da la problematica da la dependenza.
+<sup>4</sup> Il Cussegl federal nominescha ina cumissiun spezialisada[^114] che al cusseglia en dumondas da la problematica da la dependenza.
 
 ###### Art. 29a
 
@@ -527,7 +540,7 @@ Cuntravenziuns tenor ils artitgels 20 fin 22, che vegnan constatadas da l’auto
 
 ###### Art. 29b
 
-<sup>1</sup> En il sectur dal cumbat cunter il commerzi illegal cun narcotics ademplescha l’Uffizi federal da polizia las incumbensas d’in center naziunal d’analisa, da coordinaziun e d’inquisiziun tenor la Lescha federala dals 7 d’october 1994[^114] davart ils Posts centrals da Polizia criminala federala.
+<sup>1</sup> En il sectur dal cumbat cunter il commerzi illegal cun narcotics ademplescha l’Uffizi federal da polizia las incumbensas d’in center naziunal d’analisa, da coordinaziun e d’inquisiziun tenor la Lescha federala dals 7 d’october 1994[^115] davart ils Posts centrals da Polizia criminala federala.
 
 <sup>2</sup>
 
@@ -538,7 +551,7 @@ El ha las suandantas incumbensas:
 - c.
   procurar per il contact cun:
   - 1. ils posts da servetsch correspundents da l’administraziun federala (Uffizi federal da sanadad publica, Direcziun generala da duana);
-  - 2.[^115] la Posta svizra,
+  - 2.[^116] la Posta svizra,
   - 3. il Servetsch per incumbensas spezialas (DFGP);
   - 4. las autoritads da polizia dals chantuns;
   - 5. ils posts centrals dals auters pajais;
@@ -546,7 +559,7 @@ El ha las suandantas incumbensas:
 
 <sup>3</sup> Ils organs da duana ed il corp da guardias da cunfin annunzian cuntravenziuns cunter questa lescha a l’Uffizi federal da polizia, per che quel infurmeschia las autoritads estras ed internaziunalas; els infurmeschan er ils chantuns.
 
-<sup>4</sup> Per la retschertga da cumprovas en connex cun l’assistenza giudiziala internaziunala en chaussas penalas concernent ils narcotics èn applitgablas las disposiziuns correspundentas dal Cudesch da procedura penala dals 5 d’october 2007[^116].
+<sup>4</sup> Per la retschertga da cumprovas en connex cun l’assistenza giudiziala internaziunala en chaussas penalas concernent ils narcotics èn applitgablas las disposiziuns correspundentas dal Cudesch da procedura penala dals 5 d’october 2007[^117].
 
 ###### Art. 29c
 
@@ -579,11 +592,11 @@ Ils chantuns decreteschan las prescripziuns ch’èn necessarias per exequir il 
 
 <sup>1</sup> Las regenzas chantunalas infurmeschan regularmain il Cussegl federal davart l’execuziun da questa lescha e davart las observaziuns ch’ellas han fatg en quest connex e mettan a disposiziun las datas necessarias (art. 29*c* al. 2).
 
-<sup>2</sup> Tenor las disposiziuns da la Lescha federala dals 7 d’october 1994[^117] davart ils Posts centrals da polizia criminala federala han ils chantuns da communitgar a temp a l’Uffizi federal da polizia mintga persecuziun penala ch’è vegnida introducida pervia d’ina cuntravenziun cunter questa lescha. Las infurmaziuns correspundentas vegnan da princip tramessas sin via electronica u endatadas directamain en ils sistems d’elavuraziun da datas da l’Uffizi federal da polizia. Il Cussegl federal regla ils detagls.
+<sup>2</sup> Tenor las disposiziuns da la Lescha federala dals 7 d’october 1994[^118] davart ils Posts centrals da polizia criminala federala han ils chantuns da communitgar a temp a l’Uffizi federal da polizia mintga persecuziun penala ch’è vegnida introducida pervia d’ina cuntravenziun cunter questa lescha. Las infurmaziuns correspundentas vegnan da princip tramessas sin via electronica u endatadas directamain en ils sistems d’elavuraziun da datas da l’Uffizi federal da polizia. Il Cussegl federal regla ils detagls.
 
 # 6. chapitel Disposiziuns finalas
 
-###### Art. 30[^118]
+###### Art. 30[^119]
 
 <sup>1</sup> Il Cussegl federal decretescha las disposiziuns executivas ch’èn necessarias per l’execuziun.
 
@@ -591,19 +604,19 @@ Ils chantuns decreteschan las prescripziuns ch’èn necessarias per exequir il 
 
 <sup>3</sup> Concedind permissiuns ad organisaziuns, ad instituziuns ed ad autoritads en il senn da l’artitgel 14*a* fixescha el – en il cas singul – las cumpetenzas, las premissas pli detagliadas per exequir quellas sco er la moda e maniera da las controllas. Sche necessari, po el decretar prescripziuns che divergeschan da la lescha, cur ch’el regla las controllas.
 
-###### Art. 31–34[^119]
+###### Art. 31–34[^120]
 
-###### Art. 35[^120]
+###### Art. 35[^121]
 
-###### Art. 36[^121]
+###### Art. 36[^122]
 
 ###### Art. 37
 
 <sup>1</sup> Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-<sup>2</sup> Sin quest termin vegnan abolidas la Lescha federala dals 2 october 1924[^122] concernent ils narcotics sco er las disposiziuns da leschas e d’ordinaziuns federalas e chantunalas che stattan en cuntradicziun cun questa lescha.
+<sup>2</sup> Sin quest termin vegnan abolidas la Lescha federala dals 2 october 1924[^123] concernent ils narcotics sco er las disposiziuns da leschas e d’ordinaziuns federalas e chantunalas che stattan en cuntradicziun cun questa lescha.
 
-Data da l’entrada en vigur: 1. da zercladur 1952[^123]
+Data da l’entrada en vigur: 1. da zercladur 1952[^124]
 
 [^1]: Versiun dal titel tenor la cifra I da la LF dals 24 da mars 1995, en vigur dapi il 1. da fan. 1996 (AS 1996 1677; BBl 1994 III 1273).
 [^2]: SR 101
@@ -626,8 +639,8 @@ Data da l’entrada en vigur: 1. da zercladur 1952[^123]
 [^19]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^20]: SR 311.0
 [^21]: Rectifitgà da la Cumissiun da redacziun da l’AF ils 20 da favr. 2013, publitgà ils 4 d’avr. 2013 (AS 2013 973).
-[^22]: En vigur dapi il 1. da schan. 2010.
-[^23]: En vigur dapi il 1. da schan. 2010.
+[^22]: En vigur dapi il 1. da schan. 2010 (AS 2009 2623).
+[^23]: En vigur dapi il 1. da schan. 2010 (AS 2009 2623).
 [^24]: [AS 1984 28, 1992 1027 art. 19, 1993 901 agiunta cifra 4 2080 agiunta cifra 9, 1996 99, 2000 1858, 2003 4265, 2004 4261, 2006 2197 agiunta cifra 39, 2008 433, 2010 651, 2011 4497 cifra I 1, 2012 3655 cifra I 13, 2013 2639. AS 2013 4425 art. 57 al. 1]. Guardar ussa: LF dals 14 da dec. 2012 davart la promoziun da la perscrutaziun e da l’innovaziun (SR 420.1).
 [^25]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^26]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
@@ -648,83 +661,84 @@ Data da l’entrada en vigur: 1. da zercladur 1952[^123]
 [^41]: Integrà tras la cifra I dal COF davart la prescripziun medicala da heroin dals 9 d’oct. 1998 (AS 1998 2293; BBl 1998 1607). Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^42]: Integrà tras la cifra I dal COF davart la prescripziun medicala da heroin dals 9 d’oct. 1998 (AS 1998 2293; BBl 1998 1607). Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^43]: Integrà tras la cifra I dal COF davart la prescripziun medicala da heroin dals 9 d’oct. 1998 (AS 1998 2293; BBl 1998 1607). Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^44]: Integrà tras la cifra I dal COF davart la prescripziun medicala da heroin dals 9 d’oct. 1998 (AS 1998 2293; BBl 1998 1607). Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^45]: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
-[^46]: SR 811.11
-[^47]: Versiun tenor la cifra II 1 da la LF dals 20 da mars 2015, en vigur dapi il 1. da schan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^48]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^49]: Integrà tras la cifra I da la LF dals 18 da dec. 1968 (AS 1970 9 13; BBl 1968 I 737). Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^50]: Abolì tras la cifra II 1 da la LF dals 20 da mars 2015, cun effect dapi il 1. da schan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
-[^51]: SR 811.11
-[^52]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 30 da sett. 2016 davart las professiuns da sanadad, en vigur dapi il 1. da favr. 2020 (AS 2020 57; BBl 2015 8715).
-[^53]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^54]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^55]: Noziun: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
-[^56]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^57]: SR 311.0
-[^58]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^59]: Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^60]: Integrà tras la cifra I da la LF dals 18 da dec. 1968 (AS 1970 9; BBl 1968 I 737). Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^61]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^44]: Integrà tras la cifra I dal COF davart la prescripziun medicala da heroin dals 9 d’oct. 1998 (AS 1998 2293; BBl 1998 1607). Versiun tenor la cifra I da la LF dals 25 da sett. 2020, en vigur dals 15 da matg 2021 fin ils 14 da matg 2031 (AS 2021 216; BBl 2019 2529).
+[^45]: SR 641.31
+[^46]: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
+[^47]: SR 811.11
+[^48]: Versiun tenor la cifra II 1 da la LF dals 20 da mars 2015, en vigur dapi il 1. da schan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^49]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^50]: Integrà tras la cifra I da la LF dals 18 da dec. 1968 (AS 1970 9 13; BBl 1968 I 737). Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^51]: Abolì tras la cifra II 1 da la LF dals 20 da mars 2015, cun effect dapi il 1. da schan. 2018 (AS 2015 5081, 2017 2703; BBl 2013 6205).
+[^52]: SR 811.11
+[^53]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 30 da sett. 2016 davart las professiuns da sanadad, en vigur dapi il 1. da favr. 2020 (AS 2020 57; BBl 2015 8715).
+[^54]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^55]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^56]: Noziun: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
+[^57]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^58]: SR 311.0
+[^59]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^60]: Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^61]: Integrà tras la cifra I da la LF dals 18 da dec. 1968 (AS 1970 9; BBl 1968 I 737). Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
 [^62]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^63]: Integrà tras la cifra I da la LF dals 20 da mars 1975 (AS 1975 1220; BBl 1973 I 1348). Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^64]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^65]: Noziun: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
-[^66]: Versiun tenor la cifra I da la LF dals 18 da dec. 1968, en vigur dapi il 1. da schan. 1970 (AS 1970 9 13; BBl 1968 I 737).
-[^67]: Rectifitgà da la Cumissiun da redacziun da l’AF [art. 33 LRC – AS 1974 1051].
-[^68]: Versiun tenor la cifra II 3 da l’agiunta da la LF dals 15 da dec. 2000 davart ils medicaments ed ils products medicinals, en vigur dapi il 1. da schan. 2002 (AS 2001 2790; BBl 1999 3453).
-[^69]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^70]: Integrà tras la cifra I da la LF dals 18 da dec. 1968, en vigur dapi il 1. da schan. 1970 (AS 1970 9 13; BBl 1968 I 737).
-[^71]: Versiun tenor la cifra I da la LF dals 18 da dec. 1968, en vigur dapi il 1. da schan. 1970 (AS 1970 9 13; BBl 1968 I 737).
-[^72]: SR 311.0
-[^73]: Integrà tras l’art. 3 cifra 9 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. f; BBl 2004 5965).
-[^74]: Cunvegna dals 26 d’oct. 2004 tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da quest stadi a la realisaziun, a l’applicaziun ed al svilup da l’acquist a Schengen (SR 0.362.31); Cunvegna dals 28 d’avr. 2005 tranter la Confederaziun svizra ed il Reginavel dal Danemarc davart la constituziun da dretgs e d’obligaziuns tranter quests dus stadis areguard la collavuraziun tenor Schengen (SR 0.362.33); Cunvegna dals 17 da dec. 2004 tranter la Confederaziun svizra, la Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun, l’applicaziun ed il svilup da l’acquist a Schengen e davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en Svizra, en Islanda u en Norvegia (SR 0.362.32); Protocol dals 28 da favr. 2008 tranter la Confederaziun svizra, l’Uniun europeica, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun dal Principadi da Liechtenstein a la Cunvegna tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da la Confederaziun svizra a la realisaziun, a l’applicaziun ed al svilup da l’acquist da Schengen (SR 0.362.311).
-[^75]: Abolì tras la cifra 7 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, cun effect dapi il 1. da dec. 2010 (AS 2010 3387; BBl 2009 6749).
-[^76]: Versiun tenor la cifra 7 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387; BBl 2009 6749).
-[^77]: Abolì tras la cifra 7 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, cun effect dapi il 1. da dec. 2010 (AS 2010 3387; BBl 2009 6749).
-[^78]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^79]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^80]: SR 311.0
-[^81]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^82]: Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^83]: Noziun tenor la cifra 3 da l’agiunta da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). Questa midada è resguardada en l’entir decret.
-[^84]: SR 311.0. Oz art. 60 e 63.
-[^85]: Integrà tras la cifra I da la LF dals 20 da mars 1975 (AS 1975 1220; BBl 1973 I 1348). Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^86]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
-[^87]: Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^88]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^89]: Noziun: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
-[^90]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^63]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^64]: Integrà tras la cifra I da la LF dals 20 da mars 1975 (AS 1975 1220; BBl 1973 I 1348). Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^65]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^66]: Noziun: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
+[^67]: Versiun tenor la cifra I da la LF dals 18 da dec. 1968, en vigur dapi il 1. da schan. 1970 (AS 1970 9 13; BBl 1968 I 737).
+[^68]: Rectifitgà da la Cumissiun da redacziun da l’AF [art. 33 LRC – AS 1974 1051].
+[^69]: Versiun tenor la cifra II 3 da l’agiunta da la LF dals 15 da dec. 2000 davart ils medicaments ed ils products medicinals, en vigur dapi il 1. da schan. 2002 (AS 2001 2790; BBl 1999 3453).
+[^70]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^71]: Integrà tras la cifra I da la LF dals 18 da dec. 1968, en vigur dapi il 1. da schan. 1970 (AS 1970 9 13; BBl 1968 I 737).
+[^72]: Versiun tenor la cifra I da la LF dals 18 da dec. 1968, en vigur dapi il 1. da schan. 1970 (AS 1970 9 13; BBl 1968 I 737).
+[^73]: SR 311.0
+[^74]: Integrà tras l’art. 3 cifra 9 dal COF dals 17 da dec. 2004 davart l’approvaziun e la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da dec. 2008 (AS 2008 447 5405 art. 1 lit. f; BBl 2004 5965).
+[^75]: Cunvegna dals 26 d’oct. 2004 tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da quest stadi a la realisaziun, a l’applicaziun ed al svilup da l’acquist a Schengen (SR 0.362.31); Cunvegna dals 28 d’avr. 2005 tranter la Confederaziun svizra ed il Reginavel dal Danemarc davart la constituziun da dretgs e d’obligaziuns tranter quests dus stadis areguard la collavuraziun tenor Schengen (SR 0.362.33); Cunvegna dals 17 da dec. 2004 tranter la Confederaziun svizra, la Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun, l’applicaziun ed il svilup da l’acquist a Schengen e davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en Svizra, en Islanda u en Norvegia (SR 0.362.32); Protocol dals 28 da favr. 2008 tranter la Confederaziun svizra, l’Uniun europeica, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun dal Principadi da Liechtenstein a la Cunvegna tranter la Confederaziun svizra, l’Uniun europeica e la Communitad europeica davart l’associaziun da la Confederaziun svizra a la realisaziun, a l’applicaziun ed al svilup da l’acquist da Schengen (SR 0.362.311).
+[^76]: Abolì tras la cifra 7 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, cun effect dapi il 1. da dec. 2010 (AS 2010 3387; BBl 2009 6749).
+[^77]: Versiun tenor la cifra 7 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da dec. 2010 (AS 2010 3387; BBl 2009 6749).
+[^78]: Abolì tras la cifra 7 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da basa 2008/977/JI davart la protecziun da datas da persunas en il rom da la collavuraziun poliziala e giudiziala en chaussas penalas, cun effect dapi il 1. da dec. 2010 (AS 2010 3387; BBl 2009 6749).
+[^79]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
+[^80]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^81]: SR 311.0
+[^82]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^83]: Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^84]: Noziun tenor la cifra 3 da l’agiunta da la LF dals 13 da dec. 2002, en vigur dapi il 1. da schan. 2007 (AS 2006 3459; BBl 1999 1979). Questa midada è resguardada en l’entir decret.
+[^85]: SR 311.0. Oz art. 60 e 63.
+[^86]: Integrà tras la cifra I da la LF dals 20 da mars 1975 (AS 1975 1220; BBl 1973 I 1348). Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^87]: Integrà tras la cifra I da la LF dals 28 da sett. 2012, en vigur dapi il 1. d’oct. 2013 (AS 2013 1451; BBl 2011 8195 8221).
+[^88]: Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^89]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^90]: Noziun: O dals 14 da nov. 2018 davart la permissiun da medicaments (SR 812.212.1). Il renviament è vegnì adattà per il 1. da schan. 2019 applitgond l’art. 12 al. 2 da la LF dals 18 da zer. 2004 davart las publicaziuns uffizialas (SR 170.512).
 [^91]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^92]: Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^93]: Versiun tenor l’art. 24 cifra 2 da la LF dals 20 da zer. 2003 davart l’investigaziun secreta, en vigur dapi il 1. da schan. 2005 (AS 2004 1409; BBl 1998 4241).
-[^94]: Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^95]: SR 312.0
-[^96]: Versiun da la segunda frasa tenor la cifra II 27 da l’agiunta 1 dal CPP dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^97]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^98]: Abolì tras la cifra I da la LF dals 20 da mars 1975, cun effect dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 1348).
-[^99]: SR 311.0
-[^100]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^101]: SR 311.0
-[^102]: SR 817.0
-[^103]: Versiun tenor la cifra II 4 da l’agiunta da la L da victualias dals 20 da zer. 2014, en vigur dapi il 1. da matg 2017 (AS 2017 249; BBl 2011 5571).
-[^104]: SR 631.0
-[^105]: [AS 2000 1347, 2001 3294 cifra II 4, 2004 5387, 2006 2353 4705 cifra II 45, 2007 1469 agiunta 4 cifra 24 6657 agiunta cifra 9. AS 2009 6743 art. 163]. Guardar oz L dals 27 da nov. 2009 davart la taglia sin la plivalur (SR 641.201).
-[^106]: Integrà tras la cifra I da la LF dals 28 da sett. 2012 (AS 2013 1451; BBl 2011 8195 8221). Versiun tenor la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart las multas disciplinaras, en vigur dapi il 1. da schan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^107]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^108]: SR 313.0
-[^109]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^110]: SR 313.0
-[^111]: Integrà tras la cifra I da la LF dals 28 da sett. 2012 (AS 2013 1451; BBl 2011 8195 8221). Abolì tras la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart las multas disciplinaras, cun effect dapi il 1. da schan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
-[^112]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^113]: La designaziun da la cumissiun è vegnida adattada per il 1. da favr. 2019 applitgond l’art. 20 al. 2 da l’O dals 7 d’oct. 2015 davart las publicaziuns uffizialas (SR 170.512.1).
-[^114]: SR 360
-[^115]: Versiun tenor la cifra II 5 da l’agiunta da la L da posta dals 17 da dec. 2010, en vigur dapi il 1. d’oct. 2012 (AS 2012 4993; BBl 2009 5181).
-[^116]: SR 312.0
-[^117]: SR 360
-[^118]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^119]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^120]: Abolì tras la cifra I da la LF dals 20 da mars 1975, cun effect dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
-[^121]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
-[^122]: [BS 4 434]
-[^123]: COCF dals 4 da mars 1952.
+[^92]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^93]: Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^94]: Versiun tenor l’art. 24 cifra 2 da la LF dals 20 da zer. 2003 davart l’investigaziun secreta, en vigur dapi il 1. da schan. 2005 (AS 2004 1409; BBl 1998 4241).
+[^95]: Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^96]: SR 312.0
+[^97]: Versiun da la segunda frasa tenor la cifra II 27 da l’agiunta 1 dal CPP dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^98]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^99]: Abolì tras la cifra I da la LF dals 20 da mars 1975, cun effect dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 1348).
+[^100]: SR 311.0
+[^101]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^102]: SR 311.0
+[^103]: SR 817.0
+[^104]: Versiun tenor la cifra II 4 da l’agiunta da la L da victualias dals 20 da zer. 2014, en vigur dapi il 1. da matg 2017 (AS 2017 249; BBl 2011 5571).
+[^105]: SR 631.0
+[^106]: [AS 2000 1347, 2001 3294 cifra II 4, 2004 5387, 2006 2353 4705 cifra II 45, 2007 1469 agiunta 4 cifra 24 6657 agiunta cifra 9. AS 2009 6743 art. 163]. Guardar oz L dals 27 da nov. 2009 davart la taglia sin la plivalur (SR 641.201).
+[^107]: Integrà tras la cifra I da la LF dals 28 da sett. 2012 (AS 2013 1451; BBl 2011 8195 8221). Versiun tenor la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart las multas disciplinaras, en vigur dapi il 1. da schan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^108]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^109]: SR 313.0
+[^110]: Integrà tras la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^111]: SR 313.0
+[^112]: Integrà tras la cifra I da la LF dals 28 da sett. 2012 (AS 2013 1451; BBl 2011 8195 8221). Abolì tras la cifra II 3 da l’agiunta da la LF dals 18 da mars 2016 davart las multas disciplinaras, cun effect dapi il 1. da schan. 2020 (AS 2017 6559, 2019 527; BBl 2015 959).
+[^113]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^114]: La designaziun da la cumissiun è vegnida adattada per il 1. da favr. 2019 applitgond l’art. 20 al. 2 da l’O dals 7 d’oct. 2015 davart las publicaziuns uffizialas (SR 170.512.1).
+[^115]: SR 360
+[^116]: Versiun tenor la cifra II 5 da l’agiunta da la L da posta dals 17 da dec. 2010, en vigur dapi il 1. d’oct. 2012 (AS 2012 4993; BBl 2009 5181).
+[^117]: SR 312.0
+[^118]: SR 360
+[^119]: Versiun tenor la cifra I da la LF dals 20 da mars 2008, en vigur dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^120]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^121]: Abolì tras la cifra I da la LF dals 20 da mars 1975, cun effect dapi il 1. d’avust 1975 (AS 1975 1220; BBl 1973 I 1348).
+[^122]: Abolì tras la cifra I da la LF dals 20 da mars 2008, cun effect dapi il 1. da fan. 2011 (AS 2009 2623, 2011 2559; BBl 2006 8573 8645).
+[^123]: [BS 4 434]
+[^124]: COCF dals 4 da mars 1952.
