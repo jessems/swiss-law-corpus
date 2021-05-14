@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "825.31"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2020-12-24"
-source: "https://www.lexfind.ch/tolv/192425/de"
+version: "2021-05-15"
+source: "https://www.lexfind.ch/tolv/243562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19952"
 format: "pdf"
 ---
@@ -15,14 +15,16 @@ Kanton Zug
 
 Vollziehungsverordnung zum Bundesgesetz über die
 Bekämpfung übertragbarer Krankheiten des Menschen
-Vom 8. Juli 1980 (Stand 24. Dezember 2020)
+Vom 8. Juli 1980 (Stand 15. Mai 2021)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Bundesgesetzes über die Bekämpfung übertragbarer
 Krankheiten des Menschen vom 18. Dezember 19701) (nachfolgend Epidemiengesetz genannt) sowie der bundesrätlichen Verordnungen, von Art. 6
 und Art. 10 Bst. b des Bundesgesetzes betreffend Massnahmen gegen die
 Tuberkulose vom 13. Juni 19282) (nachfolgend Tuberkulosegesetz genannt)
-und von § 5 Abs. 3 Bst. c – e sowie §§ 55 – 59 des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 20083),
+und von § 5 Abs. 3 Bst. c – e sowie §§ 55 – 59 und § 62 Abs. 2 Bst. a des
+Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober
+20083), *
 beschliesst:
 
 1. Zuständigkeit
@@ -37,9 +39,6 @@ Er ist für die Schliessung der kantonalen Schulen zuständig, sofern eine
 Gesundheitsdirektion *
 1
 Die Gesundheitsdirektion übt die Aufsicht über den Kantonsarzt, den Kantonschemiker, die Gemeinderäte sowie die Schul- und Heimärzte aus, soweit sie für die Bekämpfung übertragbarer Krankheiten zuständig sind. *
-2
-Der Gesundheitsdirektion stehen alle Befugnisse zu, die nicht ausdrücklich
-andern Organen übertragen sind. *
 1)
 2)
 3)
@@ -53,8 +52,11 @@ GS 21, 477
 1
 
 825.31
-3
+2
 
+Der Gesundheitsdirektion stehen alle Befugnisse zu, die nicht ausdrücklich
+andern Organen übertragen sind. *
+3
 Der Gesundheitsdirektion obliegen namentlich folgende Aufgaben: *
 a) Sie schliesst mit Laboratorien Verträge über die Durchführung mikrobiologischer und serologischer Untersuchungen ab (Art. 13 Abs. 1 des
 Epidemiengesetzes);
@@ -89,18 +91,18 @@ e) er ordnet eine ärztliche Untersuchung von Personen an, die Berufe
 oder Tätigkeiten gemäss § 8 dieser Verordnung ausüben, sofern der
 Verdacht auf einen übertragbaren Krankheitserreger besteht
 (Art. 19 Abs. 1 des Epidemiengesetzes);
-
 2
 
 825.31
 f)
 
-er nimmt Anzeigen eines Beschäftigungs- oder Wohnortswechsels von
-den in Art. 15 Abs. 2 genannten Personen entgegen, die Berufe oder
-Tätigkeiten gemäss § 8 dieser Verordnung nicht ausüben dürfen. Er
-meldet deren Wegzug aus dem Kantonsgebiet dem Bundesamt für Gesundheitswesen (Art. 19 Abs. 2 des Epidemiengesetzes);
-g) er ordnet die notwendigen epidemiologischen Abklärungen an (Art. 22
-des Epidemiengesetzes);
+er nimmt Anzeigen eines Beschäftigungs- oder Wohnortswechsels
+von den in Art. 15 Abs. 2 genannten Personen entgegen, die Berufe
+oder Tätigkeiten gemäss § 8 dieser Verordnung nicht ausüben dürfen.
+Er meldet deren Wegzug aus dem Kantonsgebiet dem Bundesamt für
+Gesundheitswesen (Art. 19 Abs. 2 des Epidemiengesetzes);
+g) er ordnet die notwendigen epidemiologischen Abklärungen an
+(Art. 22 des Epidemiengesetzes);
 h) er nimmt Meldungen der Ärzte und Spitäler über Erkrankungen, Verdachtfälle und Ausscheider entgegen. Er leitet die Meldungen an das
 Bundesamt für Gesundheitswesen weiter (Art. 27 Abs. 1 des Epidemiengesetzes);
 i)
@@ -110,7 +112,7 @@ k) * …
 l)
 er stellt Leichenpässe aus (Art. 16 Abs. 3 der bundesrätlichen Verordnung über Transport und Beisetzung ansteckungsgefährlicher Leichen
 sowie Transport von Leichen von und ins Ausland vom 17. Juni
-19741)).
+19744)).
 § 4
 Kantonschemiker
 1
@@ -120,16 +122,15 @@ b) * …
 c) * er nimmt Anerkennungsgesuche von Laboratorien im Kanton Zug entgegen und stellt der Gesundheitsdirektion zuhanden des Bundesamtes
 für Gesundheit Antrag (Art. 8 der bundesrätlichen Verordnung über
 mikrobiologische und serologischen Laboratorien vom 26. Juni
-19962)).
+19965)).
 § 5
 Gemeinderat
 1
-Der Gemeinderat ordnet auf Antrag des Kantonsarztes, des Kantonstierarztes oder des Kantonschemikers Massnahmen gegenüber der Allgemeinheit
-gemäss Art. 21 des Epidemiengesetzes an, um zu verhindern, dass sich
+Der Gemeinderat ordnet auf Antrag des Kantonsarztes, des Kantonstierarztes oder des Kantonschemikers Massnahmen gegenüber der Allgemeinheit gemäss Art. 21 des Epidemiengesetzes an, um zu verhindern, dass sich
 übertragbare Krankheiten weiterverbreiten.
 
-1)
-2)
+4)
+5)
 
 SR 818.61
 SR 818.123.1
@@ -159,7 +160,8 @@ Der Schul- oder Heimarzt kann ferner den Ausschluss von Kontaktpersonen in der F
 § 7
 Absonderungs- und Pflegeeinrichtungen
 1
-Das Bürgerspital Zug und die Tuberkuloseabteilung des Sanatoriums Adelheid, Unterägeri, haben im Bedarfsfall geeignete Räume für die Absonderung und Pflege Erkrankter zur Verfügung zu stellen (Art. 14 des Epidemiengesetzes).
+Das Bürgerspital Zug und die Tuberkuloseabteilung des Sanatoriums
+Adelheid, Unterägeri, haben im Bedarfsfall geeignete Räume für die Absonderung und Pflege Erkrankter zur Verfügung zu stellen (Art. 14 des Epidemiengesetzes).
 2
 Die Gesundheitsdirektion kann auf Antrag des Kantonsarztes andere geeignete Räumlichkeiten bezeichnen. *
 § 8
@@ -183,6 +185,9 @@ Allen Kantonseinwohnern werden die in der bundesrätlichen Verordnung
 (Art. 23 Abs. 1 des Epidemiengesetzes).
 2
 Die Impfungen sind freiwillig (Art. 23 Abs. 2 des Epidemiengesetzes).
+3
+Apothekerinnen und Apotheker mit Bewilligung nach § 15 Abs. 2 der Verordnung über das Gesundheitswesen im Kanton Zug (Gesundheitsverordnung, GesV)6) können Teilschritte von COVID-19-Impfungen an PharmaAssistentinnen und Pharma-Assistenten delegieren, sofern diese über eine
+anerkannte Impfausbildung verfügen. Die Delegation hat patientenspezifisch und schriftlich zu erfolgen. Die Indikationsstellung und die Aufklärung sind nicht delegierbar. *
 § 10
 Tuberkulosefürsorge
 1
@@ -202,13 +207,21 @@ Tuberkuloseuntersuchungen
 1
 Die Gesundheitsdirektion kann im Bedarfsfall Tuberkulintests, Schirmbilduntersuchungen und Thoraxaufnahmen anordnen. *
 2
-In den Schulen wird der Tuberkulintest in regelmässigen Abständen durchgeführt.
+In den Schulen wird der Tuberkulintest in regelmässigen Abständen
+durchgeführt.
 
 3. Entschädigung und Beiträge
 § 12 *
 
+6)
+
 …
 
+BGS 821.11
+
+5
+
+825.31
 § 13
 Kosten für Umgebungsuntersuchungen
 1
@@ -217,9 +230,6 @@ bei übertragbaren Krankheiten, sofern sie vom Kantonsarzt angeordnet worden sin
 a) Kosten für Untersuchungen an hygienisch-mikrobiologischen Vertragsinstituten;
 b) Kosten für Röntgenuntersuchungen;
 c) Kosten für den behandelnden Arzt gemäss Krankenkassentarif.
-5
-
-825.31
 § 14 *
 Kosten für Tuberkuloseuntersuchungen
 1
@@ -233,45 +243,54 @@ Kanton.
 § 16
 Aufhebung bisherigen Rechts
 1
-Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden alle mit ihr
-in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
+Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden alle mit
+ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 a) die Vollziehungsverordnung über die Bekämpfung übertragbarer
-Krankheiten vom 25. Januar 1949 / 22. August 19521);
-b) das Reglement über den Schulausschluss bei übertragbaren Krankheiten vom 11. Dezember 19692);
+Krankheiten vom 25. Januar 1949 / 22. August 19527);
+b) das Reglement über den Schulausschluss bei übertragbaren Krankheiten vom 11. Dezember 19698);
 c) das Reglement für die Desinfektion bei ansteckenden Krankheiten
-vom 24. September 19083);
-d) das Reglement über den kantonalen Desinfektionsdienst vom 31. Dezember 19704);
+vom 24. September 19089);
+d) das Reglement über den kantonalen Desinfektionsdienst vom 31. Dezember 197010);
 e) die Verordnung über die Durchführung der freiwilligen, unentgeltlichen Pockenschutzimpfung vom 22. April 1950 / 24. November
-19595);
+195911);
 f)
 der Regierungsratsbeschluss über die Beitragsleistung an die Kosten
-der Schirmbildaktionen der Gemeinden vom 9. Juni 19506);
-g) der Regierungsratsbeschluss betreffend Beitragsleistung an die in den
-Gemeinden erfolgenden Schutzimpfungen gegen die Tuberkulose vom
-28. November 19527).
-§ 17
-Inkrafttreten
-1
-Diese Verordnung tritt nach der Genehmigung durch den Bundesrat 8) sofort in Kraft.
-1)
-2)
-3)
-4)
-5)
-6)
+der Schirmbildaktionen der Gemeinden vom 9. Juni 195012);
 7)
+
+GS 16, 257, 16, 581
+GS 19, 619
+9)
+GS 9, Anh.
+10)
+GS 19, 823
+11)
+GS 16, 383, 17, 560
+12)
+GS 16, 399
 8)
 
 6
 
-GS 16, 257, 16, 581
-GS 19, 619
-GS 9, Anh.
-GS 19, 823
-GS 16, 383, 17, 560
-GS 16, 399
+825.31
+g)
+
+der Regierungsratsbeschluss betreffend Beitragsleistung an die in den
+Gemeinden erfolgenden Schutzimpfungen gegen die Tuberkulose vom
+28. November 195213).
+
+§ 17
+Inkrafttreten
+1
+Diese Verordnung tritt nach der Genehmigung durch den Bundesrat 14) sofort in Kraft.
+
+13)
+14)
+
 GS 16, 609
 Vom Bundesrat genehmigt am 14. Aug. 1980 (GS 21, 484).
+
+7
 
 825.31
 
@@ -297,6 +316,10 @@ Beschluss
 15.09.2009
 15.09.2009
 23.12.2020
+11.05.2021
+11.05.2021
+
+8
 
 Inkrafttreten
 14.08.1980
@@ -319,6 +342,8 @@ Inkrafttreten
 01.10.2009
 01.10.2009
 24.12.2020
+15.05.2021
+15.05.2021
 
 Element
 Erlass
@@ -341,6 +366,8 @@ Erlass
 § 4 Abs. 1, b)
 § 4 Abs. 1, c)
 § 8 Abs. 2
+Ingress
+§ 9 Abs. 3
 
 Änderung
 Erstfassung
@@ -361,6 +388,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -385,14 +414,15 @@ GS 30, 257
 GS 30, 257
 GS 30, 257
 GS 2020/098
-
-7
+GS 2021/025
+GS 2021/025
 
 825.31
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 §2
 § 2 Abs. 1
 § 2 Abs. 2
@@ -407,16 +437,16 @@ Erlass
 § 7 Abs. 2
 § 8 Abs. 2
 §9
+§ 9 Abs. 3
 § 11
 § 11 Abs. 1
 § 12
 § 14
 § 15
 
-8
-
 Beschluss
 08.07.1980
+11.05.2021
 22.12.1998
 22.12.1998
 22.12.1998
@@ -431,6 +461,7 @@ Beschluss
 22.12.1998
 23.12.2020
 20.01.1987
+11.05.2021
 08.11.1988
 22.12.1998
 12.12.1995
@@ -439,6 +470,7 @@ Beschluss
 
 Inkrafttreten
 14.08.1980
+15.05.2021
 01.01.1999
 01.01.1998
 01.01.1999
@@ -453,6 +485,7 @@ Inkrafttreten
 01.01.1999
 24.12.2020
 06.03.1987
+15.05.2021
 14.02.1989
 01.01.1999
 01.01.1996
@@ -461,6 +494,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 Titel geändert
 geändert
 geändert
@@ -475,6 +509,7 @@ geändert
 geändert
 eingefügt
 totalrevidiert
+eingefügt
 totalrevidiert
 geändert
 aufgehoben
@@ -483,6 +518,7 @@ aufgehoben
 
 GS Fundstelle
 GS 21, 477
+GS 2021/025
 GS 26, 191
 GS 26, 191
 GS 26, 191
@@ -497,8 +533,11 @@ GS 30, 257
 GS 26, 191
 GS 2020/098
 GS 23, 3
+GS 2021/025
 GS 23, 271
 GS 26, 191
 GS 25, 187
 GS 23, 271
 GS 28, 333
+
+9
