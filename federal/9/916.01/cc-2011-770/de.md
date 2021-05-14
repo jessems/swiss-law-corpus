@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210501-de-xml-1.xml"
+version: "2021-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210515/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210515-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. Mai 2021)
+vom 26. Oktober 2011 (Stand am 15. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -2754,14 +2754,11 @@ Anhang 3
 | **[1]** | **[1]** | **[1]** |
 | 14 | Kartoffeln und Kartoffelprodukte, davon: | **23 750** |
 | 14.1 | Saatkartoffeln | **4 000** |
-| 14.1.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2020: ab 1. März bis 31. Dezember 2020 | 2 500 |
 | 14.2 | Veredelungskartoffeln | **9 250** |
-| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2020: 1. Februar bis 30. Juni 2020 | **18 000** |
 | 14.3 | Speisekartoffeln | **6 500** |
-| 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2020: ab 1. April bis 15. Juni 2020 | 8 000 |
-| 14.3.2 | Vorübergehende Erhöhung des Teilzollkontingents für 2020: ab 1. Mai bis 15. Juli 2020 | 9500 |
+| 14.3.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2021: 15. Mai bis 30. Juni 2021 | 5 000 |
 | 14.4 | Kartoffelprodukte | **4 000** |
-| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Frei****zonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz** (SR *0.631.256.934.953*) **werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
+| **[1]****Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Frei****zonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR** *0.631.256.934.953***) werden nicht an die zu verteilende Kontingentsmenge angerechnet.** |  |  |
 
 ## 8. Marktordnung Frisches Gemüse
 
