@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210501-fr-xml-1.xml"
+version: "2021-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20210515/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20210515-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (Etat le 1<sup>er</sup> mai 2021)
+du 26 octobre 2011 (Etat le 15 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -2674,8 +2674,8 @@ Annexe 3
 | 06.3 | Produits de charcuterie, y compris coppa, jambon en vessie et jambon saumoné | **3148** |
 |  | Compris dans le contingent préférentiel 301 de 3715 t net selon l’ordonnance du 18 juin 2008 sur le libre échange 1 |  |
 | 06.4 | Autre viande d’animaux, nourris principalement à base d’aliments concentrés: | **48 681** |
-|  | de volaille, y compris volaille en conserves et abats de volaille | **42 200****<br>[2]** |
-|  | de porc, y compris pâté, granulés pour la fabrication de soupes et porcs de boucherie provenant des zones franches | **6481****<br>[2]** |
+|  | de volaille, y compris volaille en conserves et abats de volaille | **42 200<br>[2]** |
+|  | de porc, y compris pâté, granulés pour la fabrication de soupes et porcs de boucherie provenant des zones franches | **6481<br>[2]** |
 | **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras. L’importation à partir de zones franches conformément au règlement du 22 décembre 1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
 | **[2]****Quantité indicative** |  |  |
 
@@ -2685,13 +2685,13 @@ Annexe 3
 |---|---|---|
 | 07 | Lait et produits laitiers des sous-chapitres 0401 à 0406 du tarif général [2], en équivalents lait dont: | 527 000 |
 |  |  | (litres par jour) |
-| 07.1 | Lait provenant des zones franches | **62 128****<br>**[3] |
+| 07.1 | Lait provenant des zones franches | **62 128<br>**[3] |
 |  |  | (tonnes) |
 | 07.2 | Poudre de lait | **300** |
 | 07.3 | Divers produits laitiers | **210** |
 | 07.4 | Beurre et autres matières grasses du lait | **100** |
 | 07.4.1 | Augmentation temporaire du contingent tarifaire partiel pour 2021: dès le 1<sup>er</sup> mars et jusqu’au 31 décembre | <br>1500 |
-| 07.5 | «Contingent de fontal» | **2624****<br>**[4] |
+| 07.5 | «Contingent de fontal» | **2624<br>**[4] |
 | 07.6 | Autres produits laitiers | **[5]** |
 | 08 | Caséine | 697<br>**[5]** |
 | **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras.** |  |  |
@@ -2721,19 +2721,16 @@ Annexe 3
 
 ## 7. Marché des pommes de terre et produits à base de pommes de terre
 
-| Numéro du contingent tarifaire | Désignation de la marchandise | Contingent tarifaire (en tonnes) |
+| Numéro du <br>contingent tarifaire | Désignation de la marchandise | Contingent tarifaire (en tonnes) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| 14 | Pommes de terre et produits à base de pommes de terre, dont | **23 750** |
+| 14 | Pommes de terre et produits à base de pommes de terre, dont: | <br>23 750 |
 | 14.1 | Pommes de terre de semence | **4 000** |
-| 14.1.1 | Augmentation temporaire du contingent tarifaire partiel pour 2020: dès le 1<sup>er</sup> mars et jusqu’au 31 décembre | <br><br>2 500 |
 | 14.2 | Pommes de terre destinées à la transformation | **9 250** |
-| 14.2.1 | Augmentation temporaire du contingent tarifaire partiel pour 2020: dès le 1<sup>er</sup> février et jusqu’au 30 juin | **18 000** |
 | 14.3 | Pommes de terre de table | **6 500** |
-| 14.3.1 | Augmentation temporaire du contingent tarifaire partiel pour 2020: dès le 1<sup>er</sup> avril et jusqu’au 15 juin | <br>8000 |
-| 14.3.2 | Augmentation temporaire du contingent tarifaire partiel pour 2020: dès le 1<sup>er</sup> mai et jusqu’au 15 juillet | <br>9500 |
-| 14.4 | Produits de pommes de terre | **4 000** |
-| **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras. L’importation à partir de zones franches conformément au règlement du 22 déc. 1933 concernant les importations en Suisse des produits des zones franches**(RS *0.631.256.934.953*)**n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
+| 14.3.1 | Augmentation temporaire du contingent tarifaire <br>partiel pour 2021: dès le 15 mai jusqu’au 30 juin | 5 000 |
+| 14.4 | Produits de pommes de terre | 4 000 |
+| **[1]****Les indications qui dérogent au tarif général sont imprimées en caractères gras. L’importation à partir de zones franches conformément au règlement****22 décembre****1933 concernant les importations en Suisse des produits des zones franches (RS***0.631.256.934.953***) n’est pas imputée au contingent tarifaire à attribuer.** |  |  |
 
 ## 8. Marché des légumes frais
 
