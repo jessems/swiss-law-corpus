@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "825.31"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2020-12-24"
-source: "https://bgs.zg.ch/api/de/texts_of_law/825.31/versions/2203/show_as_json"
+version: "2021-05-15"
+source: "https://bgs.zg.ch/api/de/texts_of_law/825.31/versions/2233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19952"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen
 
-Vom 8. Juli 1980 (Stand 24. Dezember 2020)
+Vom 8. Juli 1980 (Stand 15. Mai 2021)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^1] (nachfolgend Epidemiengesetz genannt) sowie der bundesrätlichen Verordnungen, von Art. 6 und Art. 10 Bst. b des Bundesgesetzes betreffend Massnahmen gegen die Tuberkulose vom 13. Juni 1928[^2] (nachfolgend Tuberkulosegesetz genannt) und von § 5 Abs. 3 Bst. c – e sowie §§ 55 – 59 des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008[^3],
+in Vollziehung des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 1970[^1] (nachfolgend Epidemiengesetz genannt) sowie der bundesrätlichen Verordnungen, von Art. 6 und Art. 10 Bst. b des Bundesgesetzes betreffend Massnahmen gegen die Tuberkulose vom 13. Juni 1928[^2] (nachfolgend Tuberkulosegesetz genannt) und von § 5 Abs. 3 Bst. c – e sowie §§ 55 – 59 und § 62 Abs. 2 Bst. a des Gesetzes über das Gesundheitswesen im Kanton Zug vom 30. Oktober 2008[^3], \*
 
 beschliesst:
 
@@ -107,6 +107,8 @@ beschliesst:
 
 <sup>2</sup> Die Impfungen sind freiwillig (Art. 23 Abs. 2 des Epidemiengesetzes).
 
+<sup>3</sup> Apothekerinnen und Apotheker mit Bewilligung nach § 15 Abs. 2 der Verordnung über das Gesundheitswesen im Kanton Zug (Gesundheitsverordnung, GesV)[^6] können Teilschritte von COVID-19-Impfungen an Pharma-Assistentinnen und Pharma-Assistenten delegieren, sofern diese über eine anerkannte Impfausbildung verfügen. Die Delegation hat patientenspezifisch und schriftlich zu erfolgen. Die Indikationsstellung und die Aufklärung sind nicht delegierbar. \*
+
 ###### § 10 Tuberkulosefürsorge
 
 <sup>1</sup> Die Tuberkulosefürsorge gemäss Art. 10 Bst. b des Tuberkulosegesetzes wird der Beratungs- und Fürsorgestelle für Lungenkrankheiten und Tuberkulose der Gemeinnützigen Gesellschaft des Kantons Zug übertragen.
@@ -149,17 +151,17 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden alle mit ihr in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 
-- a) die Vollziehungsverordnung über die Bekämpfung übertragbarer Krankheiten vom 25. Januar 1949 / 22. August 1952[^6];
-- b) das Reglement über den Schulausschluss bei übertragbaren Krankheiten vom 11. Dezember 1969[^7];
-- c) das Reglement für die Desinfektion bei ansteckenden Krankheiten vom 24. September 1908[^8];
-- d) das Reglement über den kantonalen Desinfektionsdienst vom 31. Dezember 1970[^9];
-- e) die Verordnung über die Durchführung der freiwilligen, unentgeltlichen Pockenschutzimpfung vom 22. April 1950 / 24. November 1959[^10];
-- f) der Regierungsratsbeschluss über die Beitragsleistung an die Kosten der Schirmbildaktionen der Gemeinden vom 9. Juni 1950[^11];
-- g) der Regierungsratsbeschluss betreffend Beitragsleistung an die in den Gemeinden erfolgenden Schutzimpfungen gegen die Tuberkulose vom 28. November 1952[^12].
+- a) die Vollziehungsverordnung über die Bekämpfung übertragbarer Krankheiten vom 25. Januar 1949 / 22. August 1952[^7];
+- b) das Reglement über den Schulausschluss bei übertragbaren Krankheiten vom 11. Dezember 1969[^8];
+- c) das Reglement für die Desinfektion bei ansteckenden Krankheiten vom 24. September 1908[^9];
+- d) das Reglement über den kantonalen Desinfektionsdienst vom 31. Dezember 1970[^10];
+- e) die Verordnung über die Durchführung der freiwilligen, unentgeltlichen Pockenschutzimpfung vom 22. April 1950 / 24. November 1959[^11];
+- f) der Regierungsratsbeschluss über die Beitragsleistung an die Kosten der Schirmbildaktionen der Gemeinden vom 9. Juni 1950[^12];
+- g) der Regierungsratsbeschluss betreffend Beitragsleistung an die in den Gemeinden erfolgenden Schutzimpfungen gegen die Tuberkulose vom 28. November 1952[^13].
 
 ###### § 17 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bundesrat[^13] sofort in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Bundesrat[^14] sofort in Kraft.
 
 GS 21, 477
 
@@ -187,12 +189,15 @@ GS 21, 477
 | 15.09.2009 | 01.10.2009 | § 4 Abs. 1, b) | aufgehoben | GS 30, 257 |
 | 15.09.2009 | 01.10.2009 | § 4 Abs. 1, c) | geändert | GS 30, 257 |
 | 23.12.2020 | 24.12.2020 | § 8 Abs. 2 | eingefügt | GS 2020/098 |
+| 11.05.2021 | 15.05.2021 | Ingress | geändert | GS 2021/025 |
+| 11.05.2021 | 15.05.2021 | § 9 Abs. 3 | eingefügt | GS 2021/025 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.07.1980 | 14.08.1980 | Erstfassung | GS 21, 477 |
+| Ingress | 11.05.2021 | 15.05.2021 | geändert | GS 2021/025 |
 | § 2 | 22.12.1998 | 01.01.1999 | Titel geändert | GS 26, 191 |
 | § 2 Abs. 1 | 22.12.1998 | 01.01.1998 | geändert | GS 26, 191 |
 | § 2 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
@@ -207,6 +212,7 @@ GS 21, 477
 | § 7 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 8 Abs. 2 | 23.12.2020 | 24.12.2020 | eingefügt | GS 2020/098 |
 | § 9 | 20.01.1987 | 06.03.1987 | totalrevidiert | GS 23, 3 |
+| § 9 Abs. 3 | 11.05.2021 | 15.05.2021 | eingefügt | GS 2021/025 |
 | § 11 | 08.11.1988 | 14.02.1989 | totalrevidiert | GS 23, 271 |
 | § 11 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 12 | 12.12.1995 | 01.01.1996 | aufgehoben | GS 25, 187 |
@@ -218,11 +224,12 @@ GS 21, 477
 [^3]: BGS 821.1
 [^4]: SR 818.61
 [^5]: SR 818.123.1
-[^6]: GS 16, 257, 16, 581
-[^7]: GS 19, 619
-[^8]: GS 9, Anh.
-[^9]: GS 19, 823
-[^10]: GS 16, 383, 17, 560
-[^11]: GS 16, 399
-[^12]: GS 16, 609
-[^13]: Vom Bundesrat genehmigt am 14. Aug. 1980 (GS 21, 484).
+[^6]: BGS 821.11
+[^7]: GS 16, 257, 16, 581
+[^8]: GS 19, 619
+[^9]: GS 9, Anh.
+[^10]: GS 19, 823
+[^11]: GS 16, 383, 17, 560
+[^12]: GS 16, 399
+[^13]: GS 16, 609
+[^14]: Vom Bundesrat genehmigt am 14. Aug. 1980 (GS 21, 484).
