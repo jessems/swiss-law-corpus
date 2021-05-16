@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210501-it-xml-1.xml"
+version: "2021-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210517/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210517-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 1° maggio 2021) (Stato 1° maggio 2021)
+del 19 giugno 2020 (Stato 17 maggio 2021) (Stato 17 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -120,7 +120,7 @@ Il Gruppo di lavoro interdipartimentale materiale medico è costituito da rappre
 - f. Farmacia dell’esercito;
 - g. Servizio sanitario coordinato (SSC).
 
-<sup>2</sup> Il gruppo di lavoro è diretto dal delegato del Consiglio federale per il SSC.
+<sup>2</sup> Il gruppo di lavoro è diretto dall’incaricato del Consiglio federale per il SSC.[^20]
 
 ###### Art. 13 Obbligo di notifica
 
@@ -140,13 +140,13 @@ Il Gruppo di lavoro interdipartimentale materiale medico è costituito da rappre
 
 <sup>4</sup> Le autorità competenti possono incaricare terzi dell’acquisto di materiale medico importante.
 
-<sup>5</sup> Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assumere rischi calcolabili e derogare alle istruzioni vigenti e alla legge federale del 7 ottobre 2005[^20] sulle finanze della Confederazione per quanto riguarda i rischi, concedendo per esempio acconti senza garanzie o copertura dei rischi valutari.
+<sup>5</sup> Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assumere rischi calcolabili e derogare alle istruzioni vigenti e alla legge federale del 7 ottobre 2005[^21] sulle finanze della Confederazione per quanto riguarda i rischi, concedendo per esempio acconti senza garanzie o copertura dei rischi valutari.
 
 <sup>6</sup> La Farmacia dell’esercito gestisce, su incarico del Gruppo di lavoro interdipartimentale materiale medico, il materiale medico importante acquistato.
 
 ###### Art. 15 Attribuzione di materiale medico importante
 
-<sup>1</sup> Se necessario, i Cantoni presentano una domanda di attribuzione al SSC.
+<sup>1</sup> Se necessario, i Cantoni presentano una domanda di attribuzione alla ResMaB.[^22]
 
 <sup>2</sup> L’attribuzione è continua ed è determinata in base alla situazione di approvvigionamento e al numero di casi aggiornato nei singoli Cantoni.
 
@@ -176,6 +176,8 @@ La Confederazione può distribuire il materiale medico importante contro pagamen
 
 <sup>4</sup> I Cantoni assumono le spese per l’ulteriore distribuzione sul loro territorio del materiale medico importante.
 
+<sup>5</sup> Se il materiale acquistato è di nuovo liberamente disponibile sul mercato, la Confederazione può cedere le sue scorte a prezzi di mercato.[^23]
+
 ###### Art. 19 Confisca
 
 <sup>1</sup> Se l’approvvigionamento di materiale medico importante non può essere garantito, il DFI può, su proposta del Gruppo di lavoro interdipartimentale materiale medico, obbligare singoli Cantoni o strutture sanitarie pubbliche che dispongono di sufficienti scorte di medicamenti secondo l’allegato 4 numero 1 a fornire ad altri Cantoni o ad altre strutture sanitarie una parte delle loro scorte. Le spese per la fornitura e il materiale sono fatturate, al prezzo d’acquisto, dai Cantoni o dalle strutture sanitarie direttamente ai beneficiari.
@@ -192,27 +194,27 @@ La Confederazione può distribuire il materiale medico importante contro pagamen
 
 <sup>1</sup> I medicamenti contenenti i principi attivi elencati nell’allegato 5 fabbricati per il trattamento dei pazienti affetti da COVID-19 possono, dopo che è stata presentata una domanda di omologazione per un medicamento contenente uno di questi principi attivi, essere immessi in commercio senza omologazione finché Swissmedic non ha emanato una decisione in merito al rilascio dell’omologazione. Nel quadro dell’esame delle domande di omologazione, sulla base di un’analisi dei rischi e dei benefici Swissmedic può, per questi medicamenti, autorizzare deroghe alle vigenti disposizioni del diritto in materia di agenti terapeutici.
 
-<sup>2</sup> Le modifiche all’omologazione di un medicamento omologato in Svizzera, contenente uno dei principi attivi elencati nell’allegato 4 numero 1, impiegato in Svizzera per prevenire e combattere il coronavirus, possono essere attuate immediatamente dopo che è stata presentata una corrispondente domanda. Sulla base di un’analisi dei rischi e dei benefici Swissmedic può, per queste modifiche, autorizzare deroghe alle vigenti disposizioni del diritto in materia di agenti terapeutici.
+<sup>2</sup> Le modifiche all’omologazione di un medicamento omologato in Svizzera contenente un principio attivo elencato nell’allegato 4 numero 1, in virtù del quale il medicamento può essere impiegato in Svizzera per il trattamento dei pazienti affetti da COVID-19, possono essere attuate immediatamente dopo che è stata presentata una corrispondente domanda, in attesa della decisione di Swissmedic. Per le modifiche all’omologazione di medicamenti contenenti un principio attivo elencato nell’allegato 4 numero 1, Swissmedic può, sulla base di un’analisi dei rischi e dei benefici, autorizzare deroghe alle vigenti disposizioni del diritto in materia di agenti terapeutici.[^24]
 
-<sup>3</sup> Il DFI aggiorna costantemente l’elenco di cui all’allegato 5.[^21]
+<sup>3</sup> Il DFI aggiorna costantemente l’elenco di cui all’allegato 5.[^25]
 
 <sup>4</sup> Sulla base di un’analisi dei rischi e dei benefici Swissmedic può, per i medicamenti impiegati in Svizzera per prevenire e combattere il coronavirus, autorizzare deroghe al processo di fabbricazione approvato nel quadro del rilascio dell’omologazione. Fissa i criteri in base ai quali il responsabile tecnico può emanare la decisione di liberazione sul mercato anticipata dei medicamenti impiegati in Svizzera per prevenire e combattere il coronavirus.
 
 ###### Art. 22 Deroghe alle disposizioni sull’importazione di medicamenti
 
-<sup>1</sup> Dopo la presentazione di una domanda di omologazione per un medicamento contenente principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19, il richiedente può già importare il medicamento prima dell’omologazione o conferire l’incarico di importarlo a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^22]
+<sup>1</sup> Dopo la presentazione di una domanda di omologazione per un medicamento contenente principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19, il richiedente può già importare il medicamento prima dell’omologazione o conferire l’incarico di importarlo a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^26]
 
-<sup>1bis</sup> I farmacisti a cui incombe la responsabilità farmaceutica di una farmacia ospedaliera possono importare medicamenti non omologati contenenti i principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19. L’incarico di importare tali medicamenti può essere conferito a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^23]
+<sup>1bis</sup> I farmacisti a cui incombe la responsabilità farmaceutica di una farmacia ospedaliera possono importare medicamenti non omologati contenenti i principi attivi elencati nell’allegato 5 per il trattamento dei pazienti affetti da COVID-19. L’incarico di importare tali medicamenti può essere conferito a un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione.[^27]
 
-<sup>2</sup> Ogni importazione secondo il capoverso 1<sup>bis</sup> deve essere notificata a Swissmedic entro 10 giorni dalla ricezione delle merci.[^24]
+<sup>2</sup> Ogni importazione secondo il capoverso 1<sup>bis</sup> deve essere notificata a Swissmedic entro 10 giorni dalla ricezione delle merci.[^28]
 
 <sup>3</sup> Per prevenire e combattere il coronavirus in Svizzera Swissmedic può autorizzare, per un periodo limitato, l’immissione in commercio di un medicamento per supplire a una temporanea indisponibilità di un medicamento identico omologato in Svizzera, a condizione che in Svizzera non sia disponibile e omologato nessun medicamento sostanzialmente equivalente.
 
-<sup>4</sup> Dopo la presentazione di una domanda di omologazione per un vaccino contro il COVID-19 e di una domanda per il rilascio di un’autorizzazione d’esercizio secondo l’articolo 10 capoverso 1 lettera b della legge del 15 dicembre 2000 sugli agenti terapeutici, il richiedente può incaricare un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione di importare il vaccino contro il COVID-19 prima ancora che sia stato omologato e di stoccarlo sino alla sua omologazione. L’azienda incaricata deve rispettare le norme internazionali della Buona prassi di distribuzione conformemente all’allegato 4 dell’ordinanza del 14 novembre 2018[^25] sull’autorizzazione dei medicamenti.[^26]
+<sup>4</sup> Dopo la presentazione di una domanda di omologazione per un vaccino contro il COVID-19 e di una domanda per il rilascio di un’autorizzazione d’esercizio secondo l’articolo 10 capoverso 1 lettera b della legge del 15 dicembre 2000 sugli agenti terapeutici, il richiedente può incaricare un’azienda titolare di un’autorizzazione di commercio all’ingrosso o d’importazione di importare il vaccino contro il COVID-19 prima ancora che sia stato omologato e di stoccarlo sino alla sua omologazione. L’azienda incaricata deve rispettare le norme internazionali della Buona prassi di distribuzione conformemente all’allegato 4 dell’ordinanza del 14 novembre 2018[^29] sull’autorizzazione dei medicamenti.[^30]
 
-###### Art. 23 Deroghe per i dispositivi medici: in generale[^27]
+###### Art. 23 Deroghe per i dispositivi medici: in generale[^31]
 
-<sup>1</sup> Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in esercizio di dispositivi medici non sottoposti a una procedura di valutazione della conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 2001[^28] relativa ai dispositivi medici (ODmed) se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti e se, tenendo conto dello scopo a cui sono destinati, ne sono dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché l’efficacia e la prestazione.
+<sup>1</sup> Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in esercizio di dispositivi medici non sottoposti a una procedura di valutazione della conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 2001[^32] relativa ai dispositivi medici (ODmed) se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della salute dei pazienti e se, tenendo conto dello scopo a cui sono destinati, ne sono dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché l’efficacia e la prestazione.
 
 <sup>2</sup> Nel quadro della ponderazione dei rischi secondo il capoverso 1, Swissmedic tiene conto in particolare del fabbisogno d’acquisto stabilito dall’UFSP per prevenire e combattere il coronavirus in Svizzera.
 
@@ -229,9 +231,9 @@ Le mascherine facciali che non sono state sottoposte a una procedura di valutazi
 
 <sup>6</sup> Restano in vigore gli obblighi di sorveglianza sui dispositivi secondo l’ODmed, in particolare gli obblighi di raccolta e di notifica degli eventi gravi.
 
-###### Art. 23a[^29] Deroghe per i dispositivi medici: test autodiagnostici SARS-CoV-2
+###### Art. 23a[^33] Deroghe per i dispositivi medici: test autodiagnostici SARS-CoV-2
 
-<sup>1</sup> Swissmedic può, su richiesta, autorizzare l’immissione in commercio di test rapidi non automatizzati per il rilevamento diretto del SARS-CoV-2 sul singolo paziente (test rapidi SARS-CoV-2), destinati dal fabbricante a essere utilizzati dal pubblico per l’autodiagnosi (test autodiagnostici SARS-CoV-2) e non sottoposti a una procedura di valutazione della conformità secondo l’articolo 10 ODmed[^30].
+<sup>1</sup> Swissmedic può, su richiesta, autorizzare l’immissione in commercio di test rapidi non automatizzati per il rilevamento diretto del SARS-CoV-2 sul singolo paziente (test rapidi SARS-CoV-2), destinati dal fabbricante a essere utilizzati dal pubblico per l’autodiagnosi (test autodiagnostici SARS-CoV-2) e non sottoposti a una procedura di valutazione della conformità secondo l’articolo 10 ODmed[^34].
 
 <sup>2</sup>
 
@@ -243,15 +245,15 @@ La richiesta deve contenere i seguenti dati:
 - d. marcatura CE del test rapido SARS-CoV-2 per uso professionale sul quale si basa il test autodiagnostico SARS-CoV-2;
 - e. prova dell’adempimento dei requisiti di cui all’articolo 24*a* e dei criteri minimi secondo l’allegato 5*a* numero 3;
 - f. prova dell’idoneità all’uso del prodotto quale test autodiagnostico;
-- g. prova dell’adempimento dei requisiti essenziali per i dispositivi per test autodiagnostici secondo l’allegato I della direttiva 98/79/CE[^31];
+- g. prova dell’adempimento dei requisiti essenziali per i dispositivi per test autodiagnostici secondo l’allegato I della direttiva 98/79/CE[^35];
 - h. analisi attuale dei rischi che tenga conto dei rischi legati all’uso per l’autodiagnosi;
 - i. etichetta del dispositivo e istruzioni per l’uso nelle tre lingue ufficiali.
 
 <sup>3</sup> L’autorizzazione è concessa al fabbricante o al suo rappresentante svizzero. Può essere concessa a tempo determinato e subordinata a oneri o condizioni.
 
-###### Art. 23b[^32] Deroga per le mascherine di protezione delle vie respiratorie
+###### Art. 23b[^36] Deroga per le mascherine di protezione delle vie respiratorie
 
-<sup>1</sup> Le mascherine di protezione delle vie respiratorie che non corrispondono ai principi e alle procedure per la valutazione della conformità di cui all’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 2017[^33] sui DPI (ODPI) e la cui deroga a questi principi e procedure non è stata autorizzata in base all’articolo 24 capoverso 3 nella versione del 22 giugno 2020[^34] non possono essere messe a disposizione sul mercato.
+<sup>1</sup> Le mascherine di protezione delle vie respiratorie che non corrispondono ai principi e alle procedure per la valutazione della conformità di cui all’articolo 3 capoverso 2 dell’ordinanza del 25 ottobre 2017[^37] sui DPI (ODPI) e la cui deroga a questi principi e procedure non è stata autorizzata in base all’articolo 24 capoverso 3 nella versione del 22 giugno 2020[^38] non possono essere messe a disposizione sul mercato.
 
 <sup>2</sup>
 
@@ -262,16 +264,16 @@ Le mascherine di protezione delle vie respiratorie di cui al capoverso 1 present
 
 <sup>3</sup> L’informazione sui dispositivi deve essere disponibile al momento della distribuzione e redatta almeno in una lingua ufficiale o in inglese. Deve essere garantito che gli utilizzatori siano in possesso dei presupposti necessari per utilizzare il dispositivo conformemente alle prescrizioni.
 
-###### Art. 24[^35] Esecuzione di test rapidi SARS-CoV-2 per uso professionale nonché dispensazione e impiego di test autodiagnostici SARS-CoV-2[^36]
+###### Art. 24[^39] Esecuzione di test rapidi SARS-CoV-2 per uso professionale nonché dispensazione e impiego di test autodiagnostici SARS-CoV-2[^40]
 
 <sup>1</sup>
 
-I test rapidi SARS-CoV-2 per uso professionale possono essere eseguiti unicamente nelle seguenti strutture:[^37]
+I test rapidi SARS-CoV-2 per uso professionale possono essere eseguiti unicamente nelle seguenti strutture:[^41]
 
-- a. laboratori autorizzati secondo l’articolo 16 della legge del 28 settembre 2012[^38] sulle epidemie (LEp) e centri di prelievo di campioni da essi gestiti;
-- b.[^39] studi medici, farmacie e ospedali, case di riposo e di cura, istituti medico-sociali, nonché centri di test gestiti dal Cantone o su suo incarico.
+- a. laboratori autorizzati secondo l’articolo 16 della legge del 28 settembre 2012[^42] sulle epidemie (LEp) e centri di prelievo di campioni da essi gestiti;
+- b.[^43] studi medici, farmacie e ospedali, case di riposo e di cura, istituti medico-sociali, nonché centri di test gestiti dal Cantone o su suo incarico.
 
-<sup>1bis</sup> Possono essere eseguiti anche in e da organizzazioni di cure e d’aiuto a domicilio nonché da assistenti secondo la legge federale del 19 giugno 1959[^40] su l’assicurazione per l’invalidità (LAI).[^41]
+<sup>1bis</sup> Possono essere eseguiti anche in e da organizzazioni di cure e d’aiuto a domicilio nonché da assistenti secondo la legge federale del 19 giugno 1959[^44] su l’assicurazione per l’invalidità (LAI).[^45]
 
 <sup>2</sup> I test rapidi SARS-CoV-2 possono essere eseguiti anche al di fuori delle strutture di cui al capoverso 1, a condizione che un dirigente di laboratorio, un medico o un farmacista si assuma la responsabilità del rispetto dei requisiti di cui agli articoli 24–24*b*.
 
@@ -284,10 +286,10 @@ I test rapidi SARS-CoV-2 basati su procedure di rilevamento di biologia molecola
 
 <sup>4</sup>
 
-Le strutture di cui ai capoversi 1 lettera b e 1<sup>bis</sup> possono eseguire test rapidi SARS-CoV-2 per uso professionale senza l’autorizzazione di cui all’articolo 16 LEp e al di fuori di sistemi chiusi se soddisfano i requisiti seguenti:[^42]
+Le strutture di cui ai capoversi 1 lettera b e 1<sup>bis</sup> possono eseguire test rapidi SARS-CoV-2 per uso professionale senza l’autorizzazione di cui all’articolo 16 LEp e al di fuori di sistemi chiusi se soddisfano i requisiti seguenti:[^46]
 
 - a. sono previsti e rispettati provvedimenti di sicurezza e piani di protezione adeguati per la protezione delle persone, degli animali, dell’ambiente e della diversità biologica;
-- b.[^43] i test sono eseguiti soltanto da persone appositamente formate e secondo le istruzioni del fabbricante del test;
+- b.[^47] i test sono eseguiti soltanto da persone appositamente formate e secondo le istruzioni del fabbricante del test;
 - c. i risultati dei test sono interpretati sotto la sorveglianza di persone con le conoscenze tecniche specifiche necessarie; a tal fine è anche possibile rivolgersi a specialisti esterni;
 - d. le strutture tengono una documentazione che dimostri la tracciabilità e la qualità dei sistemi di test impiegati. La documentazione deve essere conservata;
 - e. le strutture sono autorizzate dal Cantone a eseguire i test.
@@ -298,15 +300,15 @@ I test autodiagnostici SARS-CoV-2 possono essere dispensati e impiegati se:
 
 - a. sono destinati, secondo le indicazioni del fabbricante, a essere utilizzati dal pubblico per l’autodiagnosi e certificati di conseguenza o autorizzati da Swissmedic secondo l’articolo 23*a*;
 - b. soddisfano i requisiti dell’articolo 24*a* e i criteri minimi secondo l’allegato 5*a* numero 3;
-- c. sono dispensati al pubblico da farmacie.[^44]
+- c. sono dispensati al pubblico da farmacie.[^48]
 
 <sup>5</sup> Sono considerati test rapidi SARS-CoV-2 i metodi che permettono di rilevare direttamente la presenza degli antigeni o dell’acido ribonucleico del SARS-CoV-2. I test non sono automatizzati e richiedono uno strumentario minimo; è automatizzata tutt’al più la lettura dei risultati.
 
-###### Art. 24a[^45] Test rapidi SARS-CoV-2 ammessi[^46]
+###### Art. 24a[^49] Test rapidi SARS-CoV-2 ammessi[^50]
 
-<sup>1</sup> Per i test rapidi per il SARS-CoV-2 possono essere impiegati soltanto sistemi di test per i quali una validazione indipendente effettuata da un laboratorio autorizzato secondo l’articolo 16 LEp ha dimostrato che l’affidabilità e la prestazione soddisfano i criteri minimi secondo l’allegato 5*a*.[^47]
+<sup>1</sup> Per i test rapidi per il SARS-CoV-2 possono essere impiegati soltanto sistemi di test per i quali una validazione indipendente effettuata da un laboratorio autorizzato secondo l’articolo 16 LEp ha dimostrato che l’affidabilità e la prestazione soddisfano i criteri minimi secondo l’allegato 5*a*.[^51]
 
-<sup>2</sup> Al posto dei sistemi di test di cui al capoverso 1, in casi specifici possono essere impiegati anche sistemi di test che sono stati validati da un laboratorio europeo riconosciuto o da una struttura europea riconosciuta, a condizione che l’UFSP riconosca questa validazione.[^48]
+<sup>2</sup> Al posto dei sistemi di test di cui al capoverso 1, in casi specifici possono essere impiegati anche sistemi di test che sono stati validati da un laboratorio europeo riconosciuto o da una struttura europea riconosciuta, a condizione che l’UFSP riconosca questa validazione.[^52]
 
 <sup>3</sup> I sistemi di test di cui ai capoversi 1 e 2 possono essere impiegati soltanto se ciò non mette in pericolo l’approvvigionamento sufficiente di materiale per i test dei laboratori di cui all’articolo 24 capoverso 1 lettera a.
 
@@ -317,23 +319,23 @@ I test autodiagnostici SARS-CoV-2 possono essere dispensati e impiegati se:
 I capoversi 1–4 non si applicano ai test rapidi per il SARS-CoV-2 eseguiti:
 
 - a. dai laboratori autorizzati secondo l’articolo 16 LEp e dai centri di prelievo di campioni da essi gestiti;
-- b. da strutture che non sono laboratori, nelle quali però un contratto disciplina la vigilanza e la responsabilità diretta e attiva di un laboratorio autorizzato e l’attività è gestita da quest’ultimo.[^49]
+- b. da strutture che non sono laboratori, nelle quali però un contratto disciplina la vigilanza e la responsabilità diretta e attiva di un laboratorio autorizzato e l’attività è gestita da quest’ultimo.[^53]
 
-###### Art. 24b[^50] Comunicazione del risultato positivo del test al Cantone<br>in assenza di un test diagnostico di conferma
+###### Art. 24b[^54] Comunicazione del risultato positivo del test al Cantone<br>in assenza di un test diagnostico di conferma
 
-Se dopo il risultato positivo di un test rapido SARS-CoV-2 non è eseguito un test diagnostico di conferma e il DFI non ha stabilito la dichiarazione dei risultati dei test rapidi SARS-CoV-2 secondo l’articolo 19 dell’ordinanza del 29 aprile 2015[^51] sulle epidemie, la struttura o la persona responsabile dell’esecuzione del test deve comunicare il risultato positivo al servizio cantonale competente in materia di tracciamento dei contatti.
+Se dopo il risultato positivo di un test rapido SARS-CoV-2 non è eseguito un test diagnostico di conferma e il DFI non ha stabilito la dichiarazione dei risultati dei test rapidi SARS-CoV-2 secondo l’articolo 19 dell’ordinanza del 29 aprile 2015[^55] sulle epidemie, la struttura o la persona responsabile dell’esecuzione del test deve comunicare il risultato positivo al servizio cantonale competente in materia di tracciamento dei contatti.
 
-###### Art. 24c[^52] Elenco dei test rapidi SARS-CoV-2
+###### Art. 24c[^56] Elenco dei test rapidi SARS-CoV-2
 
 <sup>1</sup> L’UFSP pubblica un elenco dei test rapidi SARS-CoV-2 che possono essere impiegati.
 
 <sup>2</sup> Pubblica l’elenco sul proprio sito Internet e lo tiene aggiornato.
 
-###### Art. 24d[^53] Competenza dei Cantoni nell’esecuzione dei test rapidi per il SARS-CoV-2
+###### Art. 24d[^57] Competenza dei Cantoni nell’esecuzione dei test rapidi per il SARS-CoV-2
 
 I Cantoni sono competenti per i controlli del rispetto e l’applicazione dei requisiti di cui agli articoli 24–24*b* in relazione ai test rapidi per il SARS-CoV-2 non eseguiti nelle strutture di cui all’articolo 24 capoverso 1 lettera a.
 
-###### Art. 24e[^54] Comunicazione di dati
+###### Art. 24e[^58] Comunicazione di dati
 
 Swissmedic può comunicare alle unità amministrative di cui all’articolo 12 capoverso 1 dati su materiale medico importante, nella misura in cui ciò sia necessario per l’esecuzione della presente ordinanza. Questi dati non possono contenere dati personali degni di particolare protezione.
 
@@ -352,7 +354,7 @@ Possono a tal fine obbligare gli ospedali e le cliniche a:
 
 <sup>3</sup> Gli ospedali e le cliniche devono provvedere affinché nei settori ambulatoriale e stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti affetti da COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.
 
-###### Art. 26[^55] Assunzione delle spese per le analisi per il SARS-CoV-2
+###### Art. 26[^59] Assunzione delle spese per le analisi per il SARS-CoV-2
 
 <sup>1</sup> La Confederazione assume le spese per le analisi per il SARS-CoV-2 alle condizioni di cui all’allegato 6 e fino agli importi massimi fissati nell’allegato 6.
 
@@ -360,17 +362,17 @@ Possono a tal fine obbligare gli ospedali e le cliniche a:
 
 <sup>3</sup> Per le analisi per il SARS-CoV-2 secondo l’allegato 6, sul mandato indirizzato al laboratorio devono figurare i dati necessari per la fatturazione elettronica, in particolare il numero di assicurato o di cliente dell’assicuratore della persona testata.
 
-<sup>4</sup> Per le prestazioni secondo l’allegato 6 non è dovuta nessuna partecipazione ai costi secondo l’articolo 64 della legge federale del 18 marzo 1994[^56] sull’assicurazione malattie (LAMal).
+<sup>4</sup> Per le prestazioni secondo l’allegato 6 non è dovuta nessuna partecipazione ai costi secondo l’articolo 64 della legge federale del 18 marzo 1994[^60] sull’assicurazione malattie (LAMal).
 
 <sup>5</sup> Nel quadro delle prestazioni secondo l’allegato 6, i fornitori di prestazioni non possono fatturare ulteriori spese alle persone sottoposte al test. Devono inoltre far usufruire al debitore della rimunerazione gli sconti diretti o indiretti sugli importi secondo l’allegato 6.
 
-###### Art. 26a[^57] Debitori della rimunerazione delle prestazioni
+###### Art. 26a[^61] Debitori della rimunerazione delle prestazioni
 
 <sup>1</sup>
 
-Se la prestazione nell’ambito di un’analisi per il SARS-CoV-2 secondo l’allegato 6 numero 1 è eseguita da un fornitore di prestazioni in possesso di un numero di registro dei codici creditori (numero RCC) o se il test autodiagnostico SARS-CoV-2 secondo l’allegato 6 numero 3.3 è dispensato da un fornitore di prestazioni in possesso di un numero RCC, sono debitori della rimunerazione delle prestazioni secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal[^58] i seguenti assicuratori:
+Se la prestazione nell’ambito di un’analisi per il SARS-CoV-2 secondo l’allegato 6 numero 1 è eseguita da un fornitore di prestazioni in possesso di un numero di registro dei codici creditori (numero RCC) o se il test autodiagnostico SARS-CoV-2 secondo l’allegato 6 numero 3.3 è dispensato da un fornitore di prestazioni in possesso di un numero RCC, sono debitori della rimunerazione delle prestazioni secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal[^62] i seguenti assicuratori:
 
-- a. per le persone che dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal: la cassa malati secondo l’articolo 2 della legge del 26 settembre 2014[^59] sulla vigilanza sull’assicurazione malattie presso la quale è assicurata la persona testata;
+- a. per le persone che dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal: la cassa malati secondo l’articolo 2 della legge del 26 settembre 2014[^63] sulla vigilanza sull’assicurazione malattie presso la quale è assicurata la persona testata;
 - b. per le persone coperte contro malattia dall’assicurazione militare: l’assicurazione militare;
 - c. per le persone che non dispongono di un’assicurazione obbligatoria delle cure medico-sanitarie secondo la LAMal: l’istituzione comune di cui all’articolo 18 LAMal.
 
@@ -378,20 +380,20 @@ Se la prestazione nell’ambito di un’analisi per il SARS-CoV-2 secondo l’al
 
 <sup>3</sup>
 
-Se l’analisi per il SARS-CoV-2 è eseguita secondo l’allegato 6 numeri 1.1.1 lettere i e j, 1.4.1 lettere h e i e 3.1.1 lettera a, i fornitori di prestazioni possono scegliere quale debitore della rimunerazione delle prestazioni:
+Se l’analisi per il SARS-CoV-2 è eseguita secondo l’allegato 6 numeri 1.1.1 lettere i e j, 1.4.1 lettere h e i, 3.1.1 lettera a e 3.2.1 lettera a, i fornitori di prestazioni possono scegliere quale debitore della rimunerazione delle prestazioni:[^64]
 
 - a. l’assicuratore di cui al capoverso 1 che è debitore della rimunerazione delle prestazioni secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal; o
 - b. il Cantone in cui è eseguito il prelievo del campione per il SARS-CoV-2.
 
 <sup>4</sup> Se l’analisi per il SARS-CoV-2 è eseguita secondo l’allegato 6 numeri 2, 3.1.1 lettere b e c e 3.2.1 lettere b e c, è debitore della rimunerazione delle prestazioni il Cantone in cui è eseguito il prelievo del campione per il SARS-CoV-2.
 
-###### Art. 26b[^60] Procedura se le prestazioni sono a carico dell’assicuratore
+###### Art. 26b[^65] Procedura se le prestazioni sono a carico dell’assicuratore
 
 <sup>1</sup> Se secondo l’articolo 26*a*capoversi 1 e 3 lettera a il debitore della rimunerazione delle prestazioni è l’assicuratore, i fornitori di prestazioni inviano all’assicuratore competente la fattura per le prestazioni secondo l’allegato 6 per persona testata di volta in volta o cumulando le prestazioni trimestralmente, al più tardi nove mesi dopo la fornitura delle prestazioni. La fattura può comprendere soltanto le prestazioni di cui all’allegato 6. L’invio avviene preferibilmente per via elettronica.
 
-<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando la posizione 3186.00 dell’allegato 3 dell’ordinanza del 29 settembre 1995[^61] sulle prestazioni (OPre).
+<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando la posizione 3186.00 dell’allegato 3 dell’ordinanza del 29 settembre 1995[^66] sulle prestazioni (OPre).
 
-<sup>3</sup> Gli assicuratori controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni secondo l’allegato 6. Nell’elaborazione dei dati osservano gli articoli 84–84*b* LAMal[^62].
+<sup>3</sup> Gli assicuratori controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni secondo l’allegato 6. Nell’elaborazione dei dati osservano gli articoli 84–84*b* LAMal[^67].
 
 <sup>4</sup> All’inizio di gennaio, aprile, luglio e ottobre comunicano all’UFSP il numero di analisi che hanno rimunerato ai fornitori di prestazioni e l’importo rimunerato. Annualmente, gli uffici esterni di revisione degli assicuratori esaminano le dichiarazioni e l’esistenza di opportuni controlli ai sensi del capoverso 3 e fanno rapporto all’UFSP. L’UFSP può esigere dagli assicuratori informazioni supplementari sugli importi rimunerati per fornitore di prestazioni.
 
@@ -399,19 +401,19 @@ Se l’analisi per il SARS-CoV-2 è eseguita secondo l’allegato 6 numeri 1.1.1
 
 <sup>6</sup> Se la prestazione è stata fatturata indebitamente dal fornitore di prestazioni, l’assicuratore può esigere la restituzione delle rimunerazioni già versate. Con il pagamento della prestazione da parte della Confederazione secondo il capoverso 5, un eventuale diritto alla restituzione passa alla Confederazione. Gli assicuratori comunicano alla Confederazione i dati necessari per esercitare il diritto alla restituzione. I dati non possono contenere dati personali degni di particolare protezione.
 
-<sup>6bis</sup> L’assicuratore può esigere da un assicurato la restituzione delle spese per i test autodiagnostici SARS-CoV-2 secondo l’allegato 6 numero 3.3 ritirati dall’assicurato stesso oltre la quantità massima di cui all’allegato 6 numero 3.3.1. Per lo svolgimento di procedure di diffida per la restituzione delle spese per tali test autodiagnostici SARS-CoV-2 può fatturare alla Confederazione al massimo 20 franchi per assicurato diffidato.[^63]
+<sup>6bis</sup> L’assicuratore può esigere da un assicurato la restituzione delle spese per i test autodiagnostici SARS-CoV-2 secondo l’allegato 6 numero 3.3 ritirati dall’assicurato stesso oltre la quantità massima di cui all’allegato 6 numero 3.3.1. Per lo svolgimento di procedure di diffida per la restituzione delle spese per tali test autodiagnostici SARS-CoV-2 può fatturare alla Confederazione al massimo 20 franchi per assicurato diffidato.[^68]
 
-<sup>6ter</sup> Con il pagamento, da parte della Confederazione, della prestazione per i test autodiagnostici SARS-CoV-2 secondo il capoverso 5 e delle spese per la procedura di diffida secondo il capoverso 6<sup>bis</sup>, un eventuale diritto alla restituzione passa alla Confederazione. Gli assicuratori comunicano alla Confederazione i dati necessari per esercitare il diritto alla restituzione. I dati non possono contenere dati personali degni di particolare protezione.[^64]
+<sup>6ter</sup> Con il pagamento, da parte della Confederazione, della prestazione per i test autodiagnostici SARS-CoV-2 secondo il capoverso 5 e delle spese per la procedura di diffida secondo il capoverso 6<sup>bis</sup>, un eventuale diritto alla restituzione passa alla Confederazione. Gli assicuratori comunicano alla Confederazione i dati necessari per esercitare il diritto alla restituzione. I dati non possono contenere dati personali degni di particolare protezione.[^69]
 
 <sup>7</sup> L’istituzione comune fattura trimestralmente all’UFSP le spese amministrative per la sua attività di assicuratore secondo l’articolo 26*a* capoversi 1 lettera c e 3 lettera a secondo l’onere. La tariffa oraria ammonta a 95 franchi e comprende le spese salariali, i contributi sociali e le spese infrastrutturali. Per le spese non incluse nelle spese amministrative per eventuali revisioni, adattamenti dei sistemi e interessi negativi sono rimunerati i costi effettivi.
 
 <sup>8</sup> Le fatture relative alle analisi per il SARS-CoV-2 che non soddisfano le condizioni di cui all’allegato 6 devono recare la menzione «Analisi per il SARS-CoV-2 su persone che non soddisfano i criteri di prelievo di campioni».
 
-###### Art. 26c[^65] Procedura se le prestazioni sono a carico del Cantone
+###### Art. 26c[^70] Procedura se le prestazioni sono a carico del Cantone
 
 <sup>1</sup> Se secondo l’articolo 26*a*capoversi 2, 3 lettera b e 4 il debitore della rimunerazione delle prestazioni è il Cantone, i fornitori di prestazioni inviano al Cantone competente la fattura cumulando le prestazioni trimestralmente, al più tardi nove mesi dopo la fornitura delle prestazioni. La fattura può comprendere soltanto le prestazioni di cui all’allegato 6. L’invio avviene preferibilmente per via elettronica.
 
-<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando la posizione 3186.00 dell’allegato 3 OPre[^66].
+<sup>2</sup> I fornitori di prestazioni non possono fatturare le prestazioni secondo l’allegato 6 applicando la posizione 3186.00 dell’allegato 3 OPre[^71].
 
 <sup>3</sup> I Cantoni controllano le fatture e verificano se il fornitore di prestazioni ha fatturato correttamente le prestazioni secondo l’allegato 6. Devono rispettare le disposizioni cantonali sulla protezione dei dati.
 
@@ -432,9 +434,9 @@ In caso di assemblee di società, l’organizzatore può disporre, a prescindere
 - a. per scritto o in forma elettronica; o
 - b. mediante un rappresentante indipendente designato dall’organizzatore.
 
-<sup>2</sup> L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al più tardi quattro giorni prima della manifestazione.[^67]
+<sup>2</sup> L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al più tardi quattro giorni prima della manifestazione.[^72]
 
-# Capitolo 4a:[^68] Provvedimenti per proteggere i lavoratori particolarmente a rischio
+# Capitolo 4a:[^73] Provvedimenti per proteggere i lavoratori particolarmente a rischio
 
 ###### Art. 27a
 
@@ -459,23 +461,35 @@ Se, per motivi aziendali, è indispensabile la totale o parziale presenza sul po
 
 <sup>8</sup> I lavoratori attestano la loro condizione di persone particolarmente a rischio mediante un’autodichiarazione. Il datore di lavoro può esigere un certificato medico.
 
-<sup>9</sup> Al diritto all’indennità per perdita di guadagno per il coronavirus si applica l’articolo 2 capoverso 3<sup>quater</sup> dell’ordinanza COVID-19 perdita di guadagno del 20 marzo 2020[^69].
+<sup>9</sup> Al diritto all’indennità per perdita di guadagno per il coronavirus si applica l’articolo 2 capoverso 3<sup>quater</sup> dell’ordinanza COVID-19 perdita di guadagno del 20 marzo 2020[^74].
 
-<sup>10</sup> Sono considerate particolarmente a rischio le donne incinte e le persone non vaccinate contro il COVID-19 e che soffrono in particolare delle seguenti patologie: ipertensione arteriosa, diabete, malattie cardiovascolari, malattie croniche delle vie respiratorie, malattie o terapie che indeboliscono il sistema immunitario, cancro, obesità.
+<sup>10</sup>
 
-<sup>11</sup> Le patologie di cui al capoverso 10 sono precisate nell’allegato 7 in base a criteri medici. L’elenco di questi criteri non è esaustivo. È fatta salva la valutazione clinica del rischio nel singolo caso.
+Sono considerate particolarmente a rischio:
 
-<sup>12</sup> L’UFSP aggiorna costantemente l’allegato 7.
+- a. le donne incinte;
+- b. le persone che soffrono delle patologie o anomalie genetiche elencate nell’allegato 7.[^75]
 
-<sup>13</sup> Alla protezione generale dei lavoratori si applica l’articolo 10 dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^70].
+<sup>10bis</sup>
+
+Non rientrano nel capoverso 10 le persone:
+
+- a. vaccinate contro il COVID-19;
+- b. che sono state contagiate dal SARS-CoV-2 e sono considerate guarite, durante sei mesi a partire dalla revoca dell’isolamento disposta dall’autorità competente.[^76]
+
+<sup>11</sup> Le patologie e anomalie genetiche di cui al capoverso 10 lettera b sono precisate nell’allegato 7 in base a criteri medici. L’elenco di questi criteri non è esaustivo. È fatta salva una valutazione clinica del rischio nel singolo caso, che può portare a classificare anche persone di cui al capoverso 10<sup>bis</sup> tra quelle particolarmente a rischio.[^77]
+
+<sup>12</sup> L’EDI aggiorna costantemente l’allegato 7 in base allo stato delle conoscenze scientifiche.[^78]
+
+<sup>13</sup> Alla protezione generale dei lavoratori si applica l’articolo 10 dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^79].
 
 # Capitolo 5: Disposizioni finali
 
 ###### Art. 28 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 2020[^71] è abrogata.
+L’ordinanza 2 COVID-19 del 13 marzo 2020[^80] è abrogata.
 
-###### Art. 28a[^72] Disposizione transitoria della modifica dell’11 settembre 2020
+###### Art. 28a[^81] Disposizione transitoria della modifica dell’11 settembre 2020
 
 I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24 del diritto anteriore possono continuare a essere immessi in commercio fino al 30 giugno 2021.
 
@@ -483,11 +497,11 @@ I dispositivi di protezione individuale autorizzati in virtù dell’articolo 24
 
 <sup>1</sup> La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
 
-<sup>2</sup> Si applica fino al 13 settembre 2020.[^73]
+<sup>2</sup> Si applica fino al 13 settembre 2020.[^82]
 
-<sup>3</sup> ...[^74]
+<sup>3</sup> ...[^83]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021.[^75]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 31 dicembre 2021.[^84]
 
 Allegato 1
 
@@ -577,22 +591,25 @@ Allegato 4
 - 44. Gas medicinali
 - 45. Casirivimab/Imdevimab
 - 46. Bamlanivimab/Etesevimab
+- 47. Ossigeno medicinale
+- 48. Soluzioni per infusioni
 
-## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^76] <br>relativa ai dispositivi medici
+## 2. Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 2001[^85] <br>relativa ai dispositivi medici
 
 - 1. Respiratori
 - 2. Apparecchi di monitoraggio per la medicina intensiva
 - 3. Dispositivi medico-diagnostici in vitro («test COVID-19», inclusi i componenti preanalitici e gli strumenti)
 - 4. Mascherine chirurgiche / Mascherine da sala operatoria (Mascherine igieniche)
 - 5. Guanti chirurgici / Guanti per visita medica
-- 6. Ossigeno medicinale
-- 7. Soluzioni per infusioni
+- 6. Deflussori
+- 7. Puntali per pipette con filtro
 - 8. Set per i prelievi (tubi e tamponi)
 - 9. Siringhe monouso e aghi monouso
+- 10. Siringhe per emogasanalisi
 
 ## 3. Dispositivi di protezione individuale e altri dispositivi
 
-### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanza <br>del 25 ottobre 2017[^77] sui DPI
+### 3.1 Dispositivi di protezione individuale ai sensi dell’ordinanza <br>del 25 ottobre 2017[^86] sui DPI
 
 - 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 - 2. Camici protettivi
@@ -672,8 +689,8 @@ Allegato 6
   La Confederazione assume le spese per le analisi di biologia molecolare per il SARS-CoV-2 soltanto nei seguenti casi:
   - a. per le persone sintomatiche;
   - b. per i contatti in quarantena;
-  - c. per le persone che desiderano concludere anticipatamente la quarantena dei contatti secondo l’articolo 3*e* dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^78];
-  - d. per le persone che desiderano concludere anticipatamente la quarantena per le persone in entrata secondo l’articolo 7 capoverso 4 dell’ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori del 27 gennaio 2021[^79];
+  - c. per le persone che desiderano concludere anticipatamente la quarantena dei contatti secondo l’articolo 3*e* dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020[^87];
+  - d. per le persone che desiderano concludere anticipatamente la quarantena per le persone in entrata secondo l’articolo 7 capoverso 4 dell’ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori del 27 gennaio 2021[^88];
   - e. per le persone informate dall’app SwissCovid di essere potenzialmente entrate in contatto stretto con una persona infettata dal SARS-CoV-2; la Confederazione assume le spese per un singolo test, eseguito al più presto a partire dal quinto giorno dopo la segnalazione dell’app SwissCovid;
   - f. per le persone domiciliate all’estero che lavorano o seguono una formazione in Svizzera, se per entrare nello Stato estero di residenza è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
   - g. per le persone domiciliate in Svizzera che lavorano o seguono una formazione all’estero, se per entrare nello Stato estero è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
@@ -688,16 +705,16 @@ Allegato 6
   - a.
     per il prelievo del campione:
     - 1.
-      dai seguenti fornitori di prestazioni secondo la LAMal[^80]:
+      dai seguenti fornitori di prestazioni secondo la LAMal[^89]:
       - – medici
       - – farmacisti
       - – ospedali
-      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^81] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
+      - – laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 1995[^90] sull’assicurazione malattie (OAMal) e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp
       - – case di cura
       - – organizzazioni di cure e d’aiuto a domicilio,
     - 2. da centri di test gestiti dal Cantone o su suo incarico,
     - 3. da istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale,
-    - 4. da assistenti secondo la LAI[^82];
+    - 4. da assistenti secondo la LAI[^91];
   - b. per l’analisi, da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
 - 1.1.3
   Per le analisi di biologia molecolare per il SARS-CoV-2 assume al massimo 156 franchi. Questo importo comprende le prestazioni e i costi seguenti:
@@ -748,7 +765,7 @@ Allegato 6
     - 4. da assistenti secondo la LAI;
   - b. per l’analisi, da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
 - 1.2.3
-  Per le analisi di biologia molecolare aggregate per il SARS-CoV-2 assume al massimo 279.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
+  Per le analisi di biologia molecolare aggregate per il SARS-CoV-2 assume al massimo 321.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
   - a. per il prelievo del campione:
 
 | Prestazione | Importo massimo |
@@ -760,14 +777,14 @@ Allegato 6
 
 | Prestazione | Importo massimo |
 |---|---|
-| Se eseguita su incarico di un altro fornitore di <br>prestazioni, di cui: | 232 fr. |
+| Se eseguita su incarico di un altro fornitore di <br>prestazioni, di cui: | 274 fr. |
 | – per l’analisi in caso di dimensione minima del campione aggregato pari a 4 | 82 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 24 fr. |
-| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 6 fr. |
-| Se eseguita senza incarico di un altro fornitore<br>di prestazioni, di cui: | 213 fr. |
-| – per l’analisi in caso di dimensione minima<br>del campione aggregato pari a 4 | 82 fr. |
+| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 8 fr. |
+| Se eseguita senza incarico di un altro fornitore di prestazioni, di cui: | 255 fr. |
+| – per l’analisi in caso di dimensione minima del campione aggregato pari a 4 | 82 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 5 fr. |
-| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 6 fr. |
+| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 8 fr. |
 
 ### 1.3 Analisi per gli anticorpi contro il SARS-CoV-2
 
@@ -886,14 +903,14 @@ Allegato 6
   - c. sequenziamenti mirati eseguiti a campione in caso di focolai consistenti.
 - 1.6.2.
   Assume le spese soltanto se le prestazioni sono fornite da:
-  - a. laboratori di diagnostica microbiologica con un accreditamento in sequenziamento rilasciato dal Servizio di accreditamento svizzero (SAS)<sup>[^83]</sup>;
+  - a. laboratori di diagnostica microbiologica con un accreditamento in sequenziamento rilasciato dal Servizio di accreditamento svizzero (SAS)<sup>[^92]</sup>;
   - b. laboratori di riferimento che soddisfano i requisiti dell’articolo 17 LEp.
-- 1.6.3. Per il sequenziamento del SARS-CoV-2 assume al massimo 243.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
+- 1.6.3 Per il sequenziamento del SARS-CoV-2 assume al massimo 221 franchi. Questo importo comprende le prestazioni e i costi seguenti:
 
 | Prestazione | Importo massimo |
 |---|---|
-| Per l’analisi, di cui: | 243.50 fr. |
-| – per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp | 219.50 fr. |
+| Per l’analisi, di cui: | 221 fr. |
+| – per l’analisi e la dichiarazione alle autorità secondo l’articolo 12 capoverso 2 LEp | 197 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 24 fr. |
 
 ## 2 Tariffe ridotte per i test mirati e ripetuti
@@ -920,11 +937,12 @@ Allegato 6
     - 2. da centri di test gestiti dal Cantone o su suo incarico,
     - 3. da istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale,
     - 4. da assistenti secondo la LAI.
-- 2.1.3 Per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico e lo standard di screening assume al massimo 34 franchi. Questo importo comprende le prestazioni e i costi seguenti:
+- 2.1.3 Per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico o lo standard di screening assume al massimo 34 franchi. Questo importo comprende le prestazioni e i costi seguenti:
 
 | Prestazione | Importo massimo |
 |---|---|
-| Prelievo del campione ed esecuzione del test, <br>compresi il materiale necessario per il test, il materiale <br>di protezione e il tempo di lavoro, nonché analisi <br>e disbrigo dell’incarico | 34 fr. |
+| Se il campione non è prelevato dalla persona testata stessa: per il prelievo del campione e l’esecuzione del test, compresi il materiale necessario per il test, il materiale di protezione e il tempo di lavoro, nonché l’analisi e il disbrigo dell’incarico | 34 fr. |
+| Se il campione è prelevato dalla persona testata stessa: per l’esecuzione del test, compresi il materiale necessario per il test, il materiale di protezione e il tempo di lavoro, nonché l’analisi e il disbrigo dell’incarico | 15.50 fr. |
 
 ### 2.2 Analisi di biologia molecolare aggregate per il SARS-CoV-2
 
@@ -950,25 +968,31 @@ Allegato 6
     - 4. da assistenti secondo la LAI;
   - b. per l’analisi, da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
 - 2.2.3
-  Per le analisi di biologia molecolare aggregate per il SARS-CoV-2 assume al massimo 250.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
+  Per le analisi di biologia molecolare aggregate per il SARS-CoV-2 assume al massimo 311 franchi. Questo importo comprende le prestazioni e i costi seguenti:
   - a. per il prelievo del campione:
 
 | Prestazione | Importo massimo |
 |---|---|
-| Prelievo del campione, compresi il materiale di protezione e il tempo di lavoro, e disbrigo dell’incarico | 18.50 fr. |
+| Prelievo del campione, compresi il materiale di <br>protezione e il tempo di lavoro, e disbrigo <br>dell’incarico | 18.50 fr. |
 
 - b. per l’analisi di biologia molecolare aggregata:
 
 | Prestazione | Importo massimo |
 |---|---|
-| Se eseguita su incarico di un altro fornitore di<br>prestazioni, di cui: | 232 fr. |
+| Se eseguita su incarico di un altro fornitore di <br>prestazioni, di cui: | 274 fr. |
 | – per l’analisi in caso di dimensione minima del campione aggregato pari a 4 | 82 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 24 fr. |
-| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 6 fr |
-| Se eseguita senza incarico di un altro fornitore <br>di prestazioni, di cui: | 213 fr. |
+| – supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 8 fr. |
+| Se eseguita su incarico di un altro fornitore di <br>prestazioni, di cui: | 255 fr. |
 | – per l’analisi in caso di dimensione minima del campione aggregato pari a 4 | 82 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 5 fr. |
-| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 6 fr. |
+| – supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 8 fr. |
+
+- c. per l’aggregazione centralizzata:
+
+| Prestazione | Importo massimo |
+|---|---|
+| Esecuzione nell’ambito della scuola dell’obbligo e del livello secondario II, per ogni campione aggregato formato | 18.50 fr. |
 
 ## 3 Tariffe di base per i test mirati e ripetuti
 
@@ -978,7 +1002,7 @@ Allegato 6
   La Confederazione assume le spese per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico solo nei seguenti casi:
   - a. per test mirati e ripetuti in ospedali, case di riposo e di cura nonché in istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale;
   - b. per test mirati e ripetuti in aziende e associazioni, se il servizio cantonale competente presenta una strategia all’UFSP;
-  - c. per un contatto in quarantena, se sull’80 per cento del personale dell’azienda in cui lavora sono eseguiti test mirati e ripetuti.
+  - c. per un contatto in quarantena, se nell’azienda in cui lavora sono eseguiti test mirati e ripetuti con almeno un test alla settimana.
 - 3.1.2 Assume inoltre le spese per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard di screening nei casi di cui al numero 3.1.1 lettera b.
 - 3.1.3
   Assume le spese per i test rapidi SARS-CoV-2 per uso professionale secondo i numeri 3.1.1 e 3.1.2 soltanto se le prestazioni sono fornite:
@@ -1005,20 +1029,22 @@ Allegato 6
   La Confederazione assume le spese per le analisi di biologia molecolare aggregate per il SARS-CoV-2 solo nei seguenti casi:
   - a. per test mirati e ripetuti in ospedali, case di riposo e di cura nonché in altri istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale;
   - b. per test mirati e ripetuti nelle aziende, se il servizio cantonale competente presenta una strategia all’UFSP;
-  - c. per un contatto in quarantena, se sull’80 per cento del personale dell’azienda in cui lavora sono eseguiti test mirati e ripetuti.
+  - c. per un contatto in quarantena, se tra il personale dell’azienda in cui lavora sono eseguiti test mirati e ripetuti con almeno un test alla settimana.
 - 3.2.2 Assume le spese soltanto se le prestazioni sono fornite da laboratori di cui all’articolo 54 capoverso 3 OAMal e laboratori d’ospedale di cui all’articolo 54 capoverso 2 OAMal che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp.
-- 3.2.3 Per le analisi di biologia molecolare aggregate per il SARS-CoV-2 assume al massimo 232 franchi. Questo importo comprende le prestazioni e i costi seguenti:
+- 3.2.3 Per le analisi di biologia molecolare aggregate per il SARS-CoV-2 assume al massimo 292.50 franchi. Questo importo comprende le prestazioni e i costi seguenti:
 
 | Prestazione | Importo massimo |
 |---|---|
-| Se eseguita su incarico di un altro fornitore <br>di prestazioni, di cui: | 232 fr. |
-| – per l’analisi in caso di dimensione minima <br>del campione aggregato pari a 4 | 82 fr. |
-| – per il disbrigo dell’incarico, i costi generali e <br>il materiale necessario per il prelievo del campione | 24 fr. |
-| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 6 fr. |
-| Se eseguita senza incarico di un altro fornitore<br>di prestazioni, di cui: | 213 fr. |
-| – per l’analisi in caso di dimensione minima<br>del campione aggregato pari a 4 | 82 fr. |
+| Se eseguita su incarico di un altro fornitore <br>di prestazioni, di cui: | 274 fr. |
+| – per l’analisi in caso di dimensione minima del campione aggregato pari a 4 | 82 fr. |
+| – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 24 fr. |
+| – supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 8 fr. |
+| – per l’esecuzione di un’aggregazione centralizzata nei casi di cui al numero 3.2.1 lett. b e c, per ogni campione aggregato formato | 18.50 fr. |
+| Se eseguita senza incarico di un altro fornitore <br>di prestazioni, di cui: | 255 fr. |
+| – per l’analisi in caso di dimensione minima del campione aggregato pari a 4 | 82 fr. |
 | – per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione | 5 fr. |
-| – Supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 6 fr. |
+| – supplemento per ogni altro campione prelevato fino alla dimensione massima del campione (25) | 8 fr. |
+| – per l’esecuzione di un’aggregazione centralizzata nei casi di cui al numero 3.2.1 lett. b e c, per ogni campione aggregato formato | 18.50 fr. |
 
 ### 3.3 Test autodiagnostici SARS-CoV-2
 
@@ -1032,15 +1058,15 @@ Allegato 6
 ## 4 Limitazioni
 
 - 4.1 Se su una persona sono eseguite lo stesso giorno un’analisi di biologia molecolare per il SARS-CoV-2 secondo il numero 1.1 e un’analisi per gli anticorpi contro il SARS-CoV-2 secondo il numero 1.3, la Confederazione assume *una tantum* l’importo per il prelievo del campione secondo i numeri 1.1.3 lettera a e 1.3.3 lettera a, nonché quello per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione secondo i numeri 1.1.3 lettera b e 1.3.3 lettera b.
-- 4.2 Se su una persona sono eseguite lo stesso giorno un’analisi di biologia molecolare per il SARS-CoV-2 secondo il numero 1.1 e un’analisi immunologica degli antigeni SARS-CoV-2 o un test rapido SARS-CoV-2 per uso professionale secondo lo standard diagnostico o lo standard di screening, la Confederazione assume *una tantum* l’importo per il prelievo del campione secondo i numeri 1.1.3 lettera a e 1.4.4 lettera a.
+- 4.2 ...
 - 4.3 Se su una persona sono eseguite dallo stesso fornitore di prestazioni un’analisi di biologia molecolare per il SARS-CoV-2 secondo il numero 1.1 e un rilevamento di biologia molecolare di una o più varianti di SARS-CoV-2 preoccupanti secondo il numero 1.5 o un sequenziamento del SARS-CoV-2 secondo il numero 1.6, la Confederazione assume *una tantum* l’importo per il disbrigo dell’incarico e i costi generali secondo i numeri 1.1.3 lettera b, 1.5.3 o 1.6.3.
 - 4.4 Per le analisi per il SARS-CoV-2 nelle quali il campione è prelevato dalla persona testata stessa, il prelievo del campione non può essere fatturato.
 
 Allegato 7
 
-(art. 27*a* cpv. 11)
+(art. 27*a* cpv. 10 e 11)
 
-# Precisazioni mediche sulle malattie che rendono le persone interessate particolarmente a rischio
+# Malattie e anomalie genetiche <br>che rendono le persone interessate particolarmente a rischio
 
 Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio particolare soltanto per determinate categorie di persone adulte. I criteri seguenti si riferiscono pertanto unicamente a persone adulte.
 
@@ -1163,67 +1189,76 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^17]: RS 142.20
 [^18]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
 [^19]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^20]: RS 611.0
-[^21]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^22]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
-[^23]: Originario cpv. 1.
-[^24]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
-[^25]: RS 812.212.1
-[^26]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^27]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^28]: RS 812.213
-[^29]: Introdotto dal n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^30]: RS 812.813
-[^31]: Direttiva 98/79/CE del Parlamento europeo e del Consiglio del 27 ottobre 1998 relativa ai dispositivi medico-diagnostici in vitro, GU L 331 del 7.12.1998, pag. 1; modificata da ultimo dalla direttiva 2011/100/UE, GU L 341 del 22.12.2011, pag. 50.
-[^32]: Originario art. 23a. Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^33]: RS 930.115
-[^34]: RU 2020 2195
-[^35]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^36]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^37]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^38]: RS 818.101
-[^39]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^40]: RS 831.20
-[^41]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^42]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^43]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^44]: Introdotto dal n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^45]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^20]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^21]: RS 611.0
+[^22]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^23]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^24]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^25]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^26]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
+[^27]: Originario cpv. 1.
+[^28]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 26 apr. 2021 (RU 2021 274).
+[^29]: RS 812.212.1
+[^30]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^31]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^32]: RS 812.213
+[^33]: Introdotto dal n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^34]: RS 812.813
+[^35]: Direttiva 98/79/CE del Parlamento europeo e del Consiglio del 27 ottobre 1998 relativa ai dispositivi medico-diagnostici in vitro, GU L 331 del 7.12.1998, pag. 1; modificata da ultimo dalla direttiva 2011/100/UE, GU L 341 del 22.12.2011, pag. 50.
+[^36]: Originario art. 23a. Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^37]: RS 930.115
+[^38]: RU 2020 2195
+[^39]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^40]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^41]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^42]: RS 818.101
+[^43]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^44]: RS 831.20
+[^45]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^46]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^47]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^48]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^49]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^50]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^51]: RS 818.101.1
-[^52]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^53]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
-[^54]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
-[^55]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^56]: RS 832.10
-[^57]: Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^58]: RS 832.10
-[^59]: RS 832.12
-[^60]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^61]: RS 832.112.31
+[^47]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^48]: Introdotto dal n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^49]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^50]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^51]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^52]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^53]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^54]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^55]: RS 818.101.1
+[^56]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^57]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2) (RU 2020 5801). Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie), in vigore dal 28 gen. 2021 (RU 2021 54).
+[^58]: Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
+[^59]: Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^60]: RS 832.10
+[^61]: Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^62]: RS 832.10
-[^63]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 7 apr. 2021 (RU 2021 274).
-[^64]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 7 apr. 2021 (RU 2021 274).
+[^63]: RS 832.12
+[^64]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
 [^65]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^66]: RS 832.112.31
-[^67]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^68]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
-[^69]: RS 830.31
-[^70]: RS 818.101.26
-[^71]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
-[^72]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
-[^73]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
-[^74]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-[^75]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^76]: RS 812.213
-[^77]: RS 930.115
-[^78]: RS 818.101.26
-[^79]: RS 818.101.27
-[^80]: RS 832.10
-[^81]: RS 832.102
-[^82]: RS 831.20
-[^83]: L’elenco del SAS dei laboratori di diagnostica accreditati in Svizzera con esperienza nel sequenziamento di campioni microbiologici è consultabile su www.sas.admin.ch.
+[^67]: RS 832.10
+[^68]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 7 apr. 2021 (RU 2021 274).
+[^69]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 7 apr. 2021 (RU 2021 274).
+[^70]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
+[^71]: RS 832.112.31
+[^72]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
+[^73]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
+[^74]: RS 830.31
+[^75]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
+[^76]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
+[^77]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
+[^78]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
+[^79]: RS 818.101.26
+[^80]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
+[^81]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
+[^82]: Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in vigore dal 15 ago. 2020 (RU 2020 3547).
+[^83]: Abrogato dal n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+[^84]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
+[^85]: RS 812.213
+[^86]: RS 930.115
+[^87]: RS 818.101.26
+[^88]: RS 818.101.27
+[^89]: RS 832.10
+[^90]: RS 832.102
+[^91]: RS 831.20
+[^92]: L’elenco del SAS dei laboratori di diagnostica accreditati in Svizzera con esperienza nel sequenziamento di campioni microbiologici è consultabile su www.sas.admin.ch.
