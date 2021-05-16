@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210506/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210506-it-xml-1.xml"
+version: "2021-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210517/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210517-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 6 maggio 2021)
+del 27 gennaio 2021 (Stato 17 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -50,7 +50,7 @@ Uno Stato o una regione presentano un rischio elevato di contagio con il SARS-Co
 - a. nello Stato o nella regione in questione è stata rilevata una mutazione del SARS-CoV-2 che presenta un rischio di contagio più elevato o un decorso più grave della malattia rispetto alla forma del virus diffusa in Svizzera;
 - b. nello Stato o nella regione in questione, negli ultimi 14 giorni il numero dei nuovi contagi per 100 000 persone è più alto di almeno 60 rispetto a quello registrato in Svizzera e questo numero non è riconducibile a singoli eventi o casi localmente circoscritti;
 - c. le informazioni disponibili provenienti dallo Stato o dalla regione in questione non permettono una valutazione attendibile della situazione di rischio e vi sono indizi che lasciano supporre un rischio elevato di contagio in questo Stato o in questa regione;
-- d. nelle ultime quattro settimane sono entrate in Svizzera a più riprese persone contagiate che hanno soggiornato nello Stato o nella regione in questione.
+- d.[^2] negli ultimi sette giorni sono entrate in Svizzera a più riprese persone contagiate che hanno soggiornato nello Stato o nella regione in questione.
 
 <sup>2</sup> Gli elenchi degli Stati e delle regioni con rischio elevato di contagio sono riportati nell’allegato 1.
 
@@ -64,12 +64,12 @@ Uno Stato o una regione presentano un rischio elevato di contagio con il SARS-Co
 
 <sup>1</sup>
 
-Le persone che entrano in Svizzera da uno Stato o una regione con rischio elevato di contagio devono, prima dell’entrata, registrare i loro dati di contatto di cui all’articolo 49 dell’ordinanza del 29 aprile 2015[^2] sulle epidemie (dati di contatto) come segue:
+Le persone che entrano in Svizzera da uno Stato o una regione con rischio elevato di contagio devono, prima dell’entrata, registrare i loro dati di contatto di cui all’articolo 49 dell’ordinanza del 29 aprile 2015[^3] sulle epidemie (dati di contatto) come segue:
 
-- a. elettronicamente tramite la piattaforma per la registrazione dei dati di contatto delle persone in entrata[^3], messa a disposizione dall’Ufficio federale della sanità pubblica (UFSP); oppure
+- a. elettronicamente tramite la piattaforma per la registrazione dei dati di contatto delle persone in entrata[^4], messa a disposizione dall’Ufficio federale della sanità pubblica (UFSP); oppure
 - b. su carta tramite le schede di contatto messe a disposizione dall’UFSP.
 
-<sup>1bis</sup> Le persone che entrano in Svizzera senza utilizzare un’impresa che trasporta persone secondo l’articolo 4 e che registrano i loro dati di contatto mediante schede di contatto devono conservare queste ultime per 14 giorni.[^4]
+<sup>1bis</sup> Le persone che entrano in Svizzera senza utilizzare un’impresa che trasporta persone secondo l’articolo 4 e che registrano i loro dati di contatto mediante schede di contatto devono conservare queste ultime per 14 giorni.[^5]
 
 <sup>2</sup> Le persone che entrano in Svizzera da Stati o regioni senza rischio elevato di contagio devono registrare i loro dati di contatto elettronicamente o su carta solo se l’entrata avviene in treno, autobus, nave o aereo.
 
@@ -79,7 +79,8 @@ Sono esentate dagli obblighi di cui ai capoversi 1 e 2 le persone che:
 
 - a. entrano in Svizzera da regioni confinanti con la Svizzera con le quali esiste uno stretto scambio economico, sociale e culturale;
 - b. nell’ambito della loro attività professionale effettuano il trasporto transfrontaliero di merci o persone;
-- c. entrano in Svizzera unicamente a fini di transito, con l’intenzione e la possibilità di recarsi direttamente in un altro Paese.[^5]
+- c.[^6] entrano in Svizzera unicamente a fini di transito, con l’intenzione e la possibilità di recarsi direttamente in un altro Paese; questa deroga non si applica alle persone che transitano attraverso la Svizzera con un’impresa che trasporta persone secondo l’articolo 4 e che fanno una sosta;
+- d.[^7] che transitano attraverso la Svizzera senza alcuna sosta intermedia con un’impresa che trasporta persone secondo l’articolo 4.[^8]
 
 ###### Art. 4 Obblighi delle imprese che trasportano persone
 
@@ -91,9 +92,9 @@ Sono esentate dagli obblighi di cui ai capoversi 1 e 2 le persone che:
 
 <sup>4</sup> Su richiesta, forniscono all’UFSP entro 48 ore gli elenchi di tutti i viaggi transfrontalieri in treno, autobus, nave o aereo programmati per il mese successivo.
 
-<sup>5</sup> Trasmettono i dati di contatto di cui all’articolo 3 capoverso 1 lettera b nonché gli elenchi di cui al capoverso 4 tramite la piattaforma[^6] messa a disposizione dall’UFSP per le imprese che trasportano persone.
+<sup>5</sup> Trasmettono i dati di contatto di cui all’articolo 3 capoverso 1 lettera b nonché gli elenchi di cui al capoverso 4 tramite la piattaforma[^9] messa a disposizione dall’UFSP per le imprese che trasportano persone.
 
-###### Art. 5[^7]
+###### Art. 5[^10]
 
 ###### Art. 6 Compiti dell’UFSP e dei Cantoni
 
@@ -128,12 +129,12 @@ Le seguenti persone devono attestare di essersi sottoposte nelle ultime 72 ore a
 
 <sup>3</sup>
 
-Le persone di cui al capoverso 1 che all’entrata in Svizzera non possono presentare un test con risultato negativo devono, immediatamente dopo l’entrata in Svizzera e d’intesa con l’autorità cantonale competente, sottoporsi a proprie spese:
+Le persone di cui al capoverso 1 che all’entrata in Svizzera non possono presentare un test con risultato negativo devono, immediatamente dopo l’entrata in Svizzera, sottoporsi:[^11]
 
 - a. a un’analisi di biologia molecolare per il SARS-CoV-2; oppure
-- b. a un test rapido per il SARS-CoV-2.
+- b.[^12] a un test rapido per il SARS-CoV-2 secondo lo standard diagnostico.
 
-<sup>4</sup> Le persone sottoposte alla quarantena per le persone in entrata possono concluderla anticipatamente se si sottopongono a un’analisi di biologia molecolare o a un test rapido per il SARS-CoV-2 secondo lo standard diagnostico e se il risultato è negativo. Il test può essere effettuato non prima del settimo giorno di quarantena.[^8]
+<sup>4</sup> Le persone sottoposte alla quarantena per le persone in entrata possono concluderla anticipatamente se si sottopongono a un’analisi di biologia molecolare o a un test rapido per il SARS-CoV-2 secondo lo standard diagnostico e se il risultato è negativo. Il test può essere effettuato non prima del settimo giorno di quarantena. In casi motivati l’autorità cantonale competente può escludere le persone che entrano in Svizzera da Stati o regioni di cui all’allegato 1 numero 2 dalla conclusione anticipata della quarantena.[^13]
 
 <sup>5</sup> Le persone che concludono anticipatamente la quarantena per le persone in entrata secondo il capoverso 4 devono portare una mascherina facciale e tenersi a una distanza di almeno 1,5 metri da altre persone al di fuori del proprio domicilio o del proprio alloggio sino al giorno in cui sarebbe dovuta durare la quarantena secondo il capoverso 2.
 
@@ -149,7 +150,7 @@ Sono esentate dall’obbligo di test e di quarantena di cui all’articolo 7 le 
   svolgono un’attività assolutamente necessaria in Svizzera per mantenere:
   - 1. il funzionamento del settore sanitario,
   - 2. l’ordine e la sicurezza pubblici,
-  - 3. il funzionamento dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 2007[^9] sullo Stato ospite,
+  - 3. il funzionamento dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 2007[^14] sullo Stato ospite,
   - 4. le relazioni diplomatiche e consolari della Svizzera;
 - b. effettuano il trasporto transfrontaliero di persone o merci nell’ambito della loro attività professionale;
 - c. entrano in Svizzera per motivi professionali o medici importanti e improrogabili;
@@ -157,14 +158,16 @@ Sono esentate dall’obbligo di test e di quarantena di cui all’articolo 7 le 
 - e. hanno soggiornato in uno Stato o in una regione con rischio elevato di contagio per meno di 24 ore come passeggeri in transito;
 - f. entrano in Svizzera esclusivamente per il transito con l’intenzione e la possibilità di recarsi direttamente in un altro Paese;
 - g. rientrano in Svizzera dopo aver partecipato a una manifestazione svoltasi in un Paese o una regione con rischio elevato di contagio, se attestano che per la partecipazione e il soggiorno è stato rispettato un piano di protezione specifico; per partecipazione a una manifestazione si intende segnatamente la partecipazione, generalmente per motivi professionali, a una competizione sportiva, a un evento culturale o a un congresso per professionisti;
-- h. attestano che nei tre mesi precedenti l’entrata in Svizzera erano già state contagiate dal SARS-CoV-2 e sono considerate guarite.
+- h.[^15] possono provare che, nei sei mesi precedenti l’entrata in Svizzera, sono state contagiate dal SARS-CoV-2 e sono considerate guarite.
 
 <sup>1bis</sup>
 
 Sono inoltre esentati dall’obbligo di test di cui all’articolo 7:
 
 - a. i bambini sotto i 12 anni;
-- b. le persone che possono provare mediante un attestato medico che, per motivi medici, non posso sottoporsi allo striscio nasofaringeo necessario per il test per il SARS-CoV-2.[^10]
+- b. le persone che possono provare mediante un attestato medico che, per motivi medici, non posso sottoporsi allo striscio nasofaringeo necessario per il test per il SARS-CoV-2.[^16]
+
+<sup>1ter</sup> Le deroghe all’obbligo di quarantena di cui al capoverso 1 lettere c, d, g e h non si applicano in caso di entrata in Svizzera da Stati o regioni di cui all’allegato 1 numero 2.[^17]
 
 <sup>2</sup> Il capoverso 1 non si applica alle persone che presentano sintomi di COVID-19, a meno che non possano attestare con un certificato medico che i sintomi sono riconducibili a altra causa.
 
@@ -176,7 +179,7 @@ Sono inoltre esentati dall’obbligo di test di cui all’articolo 7:
 
 Chi è sottoposto alla quarantena per le persone in entrata secondo la presente ordinanza deve notificare l’entrata entro due giorni all’autorità cantonale competente e seguirne le istruzioni.
 
-# Sezione 4a:[^11] Obblighi particolari per le imprese di trasporto aereo
+# Sezione 4a:[^18] Obblighi particolari per le imprese di trasporto aereo
 
 ###### Art. 9a
 
@@ -208,7 +211,7 @@ Le imprese di trasporto aereo possono trasportare i seguenti passeggeri in assen
 - b. persone che possono provare mediante un attestato medico che, per motivi medici, devono essere urgentemente trasportate in Svizzera;
 - c. persone che hanno la cittadinanza svizzera o un titolo di soggiorno rilasciato dalla Svizzera e che non hanno la possibilità di sottoporsi al test per il SARS-CoV-2 entro un termine utile o a spese ragionevoli; l’impossibilità di sottoporsi al test deve essere attestata mediante un’autodichiarazione;
 - d. persone in transito in un aeroporto svizzero che non escono dall’area di transito prima di proseguire il viaggio;
-- e. persone che possono provare mediante un attestato medico che, nei tre mesi precedenti l’entrata in Svizzera, erano già state contagiate dal SARS-CoV-2 e sono considerate guarite;
+- e.[^19] persone che possono provare che, nei sei mesi precedenti l’entrata in Svizzera, sono state contagiate dal SARS-CoV-2 e sono considerate guarite;
 - f. persone che possono provare mediante un attestato medico che, per motivi medici, non posso sottoporsi allo striscio nasofaringeo necessario per il test per il SARS-CoV-2.
 
 # Sezione 5: Controlli e notifiche da parte dell’Amministrazione federale<br>delle dogane
@@ -230,7 +233,7 @@ Le autorità di controllo alla frontiera possono controllare in funzione del ris
 
 ###### Art. 11 Abrogazione e modifica di un altro atto normativo
 
-<sup>1</sup> L’ordinanza COVID-19 del 2 luglio 2020[^12] provvedimenti nel settore del traffico internazionale viaggiatori è abrogata.
+<sup>1</sup> L’ordinanza COVID-19 del 2 luglio 2020[^20] provvedimenti nel settore del traffico internazionale viaggiatori è abrogata.
 
 <sup>2</sup> La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
@@ -242,9 +245,9 @@ Allegato 1
 
 (art. 2 cpv. 2)
 
-# Elenchi degli Stati e delle regioni con rischio elevato di contagio[^13]
+# Elenchi degli Stati e delle regioni con rischio elevato di contagio[^21]
 
-## 1. Stati e regioni
+## 1. Stati e regioni (art. 2 cpv. 1 lett. b–d)
 
 Andorra
 
@@ -254,15 +257,15 @@ Bahrein
 
 Belgio
 
-Brasile
-
 Capo Verde
-
-Canada
 
 Cile
 
 Cipro
+
+Colombia
+
+Costa Rica
 
 Croazia
 
@@ -270,17 +273,23 @@ Egitto
 
 Estonia
 
-India
+Georgia
+
+Iran
 
 Kuwait
+
+Lettonia
 
 Lituania
 
 Lussemburgo
 
+Maldive
+
 Messico
 
-Nepal
+Mongolia
 
 Paesi Bassi (Regno dei)
 
@@ -296,8 +305,6 @@ Serbia
 
 Slovenia
 
-Sudafrica
-
 Svezia
 
 Tanzania
@@ -310,13 +317,27 @@ Ungheria
 
 Uruguay
 
-### 2. Regioni degli Stati limitrofi
+## 2. Stati e regioni con una mutazione del SARS-CoV-2, che presenta un rischio maggiore di infezione o di decorso grave della malattia (art. 2 cpv. 1 lett. a)
+
+Brasile
+
+Canada
+
+India
+
+Nepal
+
+Sudafrica
+
+## 3. Regioni degli Stati limitrofi
 
 Regioni in Germania:
 
 - – Land Sassonia
 - – Land Turingia
-- [tab] Regioni in Francia:
+
+Regioni in Francia:
+
 - – Regione Alta Francia
 - – Regione Bretagna
 - – Regione Centro-Valle della Loira
@@ -329,6 +350,7 @@ Regioni in Germania:
 
 Regioni in Italia:
 
+- – Regione Basilicata
 - – Regione Campania
 - – Regione Puglia
 
@@ -345,19 +367,27 @@ Allegato 2
 
 Gli atti normativi seguenti sono modificati come segue:
 
-...[^14]
+...[^22]
 
 [^1]: RS 818.101
-[^2]: RS 818.101.1
-[^3]: La piattaforma per la registrazione dei dati di contatto delle persone in entrata è accessibile all’indirizzo https://swissplf.admin.ch
-[^4]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^5]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^6]: La piattaforma per le imprese che trasportano persone è accessibile all’indirizzo https://swissplf.admin.ch
-[^7]: Abrogato dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), con effetto dal 22 feb. 2021 (RU 2021 94).
-[^8]: Nuovo testo giusta il n. II 3 dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
-[^9]: RS 192.12
-[^10]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^11]: Introdotta dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^12]: [RU 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
-[^13]: Uno Stato che figura nell’elenco comprende tutte le sue regioni, isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
-[^14]: Le mod. possono essere consultate alla RU 2021 61.
+[^2]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^3]: RS 818.101.1
+[^4]: La piattaforma per la registrazione dei dati di contatto delle persone in entrata è accessibile all’indirizzo https://swissplf.admin.ch
+[^5]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
+[^6]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^7]: Introdotta dal n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^8]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
+[^9]: La piattaforma per le imprese che trasportano persone è accessibile all’indirizzo https://swissplf.admin.ch
+[^10]: Abrogato dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), con effetto dal 22 feb. 2021 (RU 2021 94).
+[^11]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^12]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^13]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^14]: RS 192.12
+[^15]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^16]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
+[^17]: Introdotto dal n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^18]: Introdotta dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
+[^19]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^20]: [RU 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
+[^21]: Uno Stato che figura nell’elenco comprende tutte le sue regioni, isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
+[^22]: Le mod. possono essere consultate alla RU 2021 61.
