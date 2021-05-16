@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210506/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210506-fr-xml-1.xml"
+version: "2021-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210517/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210517-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 6 mai 2021)
+du 27 janvier 2021 (Etat le 17 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -50,7 +50,7 @@ Un État ou une zone présentent un risque élevé d’infection au SARS-CoV-2 l
 - a. une mutation du coronavirus SARS-CoV-2 présentant un risque d’infection plus important ou provoquant une évolution plus grave de la maladie que la forme du virus qui prévaut en Suisse a été détectée dans le pays ou la zone concernés;
 - b. pendant les 14 derniers jours, l’État ou la zone concernés comptent plus de 60 nouvelles infections de plus que la Suisse pour 100 000 personnes et ce nombre ne peut pas être attribué à des événements particuliers ou à des cas très localisés;
 - c. les informations disponibles en provenance de l’État ou de la zone concernés ne permettent pas d’estimer la situation de manière fiable, et des indices laissent supposer que le risque d’infection dans l’État ou la zone concernés est élevé;
-- d. à plusieurs reprises au cours des 4 dernières semaines, des personnes infectées sont entrées en Suisse après avoir séjourné dans l’État ou la zone concernés.
+- d. [^2] à plusieurs reprises au cours des 7 derniers jours, des personnes infectées sont entrées en Suisse après avoir séjourné dans l’État ou la zone concernés.
 
 <sup>2</sup> Les listes des États et des zones présentant un risque élevé d’infection figurent à l’annexe 1.
 
@@ -64,12 +64,12 @@ Un État ou une zone présentent un risque élevé d’infection au SARS-CoV-2 l
 
 <sup>1</sup>
 
-Les personnes entrant en Suisse en provenance d’un État ou d’une zone présentant un risque élevé d’infection doivent, avant leur entrée, enregistrer leurs coordonnées au sens de l’art. 49 de l’ordonnance du 29 avril 2015 sur les épidémies[^2] (coordonnées):
+Les personnes entrant en Suisse en provenance d’un État ou d’une zone présentant un risque élevé d’infection doivent, avant leur entrée, enregistrer leurs coordonnées au sens de l’art. 49 de l’ordonnance du 29 avril 2015 sur les épidémies[^3] (coordonnées):
 
-- a. sous forme électronique via la plateforme d’enregistrement des coordonnées des voyageurs mise à disposition par l’Office fédéral de la santé publique (OFSP)[^3], ou
+- a. sous forme électronique via la plateforme d’enregistrement des coordonnées des voyageurs mise à disposition par l’Office fédéral de la santé publique (OFSP)[^4], ou
 - b. sur papier sur les cartes de contact fournies par l’OFSP.
 
-<sup>1bis</sup> Les personnes qui n’entrent pas en Suisse avec une entreprise de transport visée à l’art. 4 et qui enregistrent leurs coordonnées sur une carte de contact doivent conserver cette carte pendant 14 jours.[^4]
+<sup>1bis</sup> Les personnes qui n’entrent pas en Suisse avec une entreprise de transport visée à l’art. 4 et qui enregistrent leurs coordonnées sur une carte de contact doivent conserver cette carte pendant 14 jours.[^5]
 
 <sup>2</sup> Les personnes entrant en Suisse en provenance d’un État ou d’une zone ne présentant pas un risque élevé d’infection ne sont tenues d’enregistrer leurs coordonnées sous forme électronique ou sur papier que si leur arrivée en Suisse a lieu en train, en bus, en bateau ou en avion.
 
@@ -79,7 +79,8 @@ Sont exemptées des obligations prévues aux al. 1 et 2 les personnes:
 
 - a. qui entrent en Suisse en provenance de zones frontalières qui entretiennent des liens économiques, sociaux et culturels étroits avec la Suisse;
 - b. qui transportent des voyageurs ou des biens dans le cadre de leur activité professionnelle en traversant la frontière;
-- c. qui n’entrent en Suisse que pour la traverser, avec l’intention et la possibilité de continuer directement leur voyage vers un autre pays.[^5]
+- c. [^6] qui n’entrent en Suisse que pour la traverser, avec l’intention et la possibilité de continuer directement leur voyage vers un autre pays; cette exception ne s’applique pas aux personnes qui traversent la Suisse avec une entreprise de transport de personnes visée à l’art. 4 et qui font une halte;
+- d. [^7] qui traversent la Suisse avec une entreprise de transport de personnes visée à l’art. 4 sans faire de halte.[^8]
 
 ###### Art. 4 Obligations des entreprises de transport de personnes
 
@@ -91,9 +92,9 @@ Sont exemptées des obligations prévues aux al. 1 et 2 les personnes:
 
 <sup>4</sup> Sur demande, elles fournissent à l’OFSP, dans les 48 heures, les listes de tous les voyages transfrontaliers en train, en bus, en bateau ou en avion prévus pour le mois suivant.
 
-<sup>5</sup> Elles transmettent les coordonnées visées à l’art. 3, al. 1, let. b, et les listes visées à l’al. 4 via la plateforme mise à leur disposition par l’OFSP[^6].
+<sup>5</sup> Elles transmettent les coordonnées visées à l’art. 3, al. 1, let. b, et les listes visées à l’al. 4 via la plateforme mise à leur disposition par l’OFSP[^9].
 
-###### Art. 5[^7]
+###### Art. 5[^10]
 
 ###### Art. 6 Tâches de l’OFSP et des cantons
 
@@ -128,12 +129,12 @@ Les personnes suivantes doivent prouver qu’elles se sont fait tester dans les 
 
 <sup>3</sup>
 
-Les personnes visées à l’al. 1 qui ne peuvent pas présenter de résultat de test négatif lorsqu’elles entrent en Suisse doivent, immédiatement après leur arrivée et en accord avec l’autorité cantonale compétente, se faire tester à leurs propres frais:
+Les personnes visées à l’al. 1 qui ne peuvent pas présenter de résultat de test négatif lorsqu’elles entrent en Suisse doivent se faire tester immédiatement après leur arrivée:[^11]
 
 - a. par une analyse de biologie moléculaire pour le SARS-CoV-2, ou
-- b. par un test rapide pour le SARS-CoV-2.
+- b.[^12] par un test rapide pour le SARS-CoV-2 selon le «standard diagnostic».
 
-<sup>4</sup> Les personnes en quarantaine-voyage peuvent mettre fin à leur quarantaine de manière anticipée si elles font faire une analyse de biologie moléculaire ou un test rapide pour le SARS-CoV-2 selon le «standard diagnostic», et que le résultat est négatif. Le test peut être effectué au plus tôt le 7<sup>e</sup> jour de la quarantaine.[^8]
+<sup>4</sup> Les personnes en quarantaine-voyage peuvent mettre fin à leur quarantaine de manière anticipée si elles font faire une analyse de biologie moléculaire ou un test rapide pour le SARS-CoV-2 selon le «standard diagnostic», et que le résultat est négatif. Le test peut être effectué au plus tôt le 7<sup>e</sup> jour de la quarantaine. L’autorité cantonale compétente peut, dans des cas justifiés, suspendre la levée anticipée de la quarantaine pour les personnes en provenance d’un pays ou d’une zone visés à l’annexe 1, ch. 2.[^13]
 
 <sup>5</sup> Les personnes qui mettent fin à la quarantaine-voyage de manière anticipée en vertu de l’al. 4 doivent, jusqu’à la date à laquelle la quarantaine était fixée en vertu de l’al. 2, porter un masque facial à l’extérieur de leur logement ou de leur lieu d’hébergement et garder une distance d’au moins 1,5 mètre par rapport aux autres personnes.
 
@@ -149,7 +150,7 @@ Sont exemptées de l’obligation de test et de quarantaine visée à l’art. 7
   dont l’activité en Suisse est absolument nécessaire au maintien:
   - 1. des capacités du système de santé,
   - 2. de la sécurité et de l’ordre publics,
-  - 3. du fonctionnement des bénéficiaires institutionnels au sens de l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^9],
+  - 3. du fonctionnement des bénéficiaires institutionnels au sens de l’art. 2, al. 1, de la loi du 22 juin 2007 sur l’État hôte[^14],
   - 4. des relations diplomatiques et consulaires de la Suisse;
 - b. qui, dans le cadre de leur activité professionnelle, transportent des voyageurs ou des biens en traversant la frontière;
 - c. qui entrent en Suisse pour des motifs professionnels ou médicaux impérieux sans possibilité d’ajournement;
@@ -157,14 +158,16 @@ Sont exemptées de l’obligation de test et de quarantaine visée à l’art. 7
 - e. qui ont séjourné dans un État ou une zone présentant un risque élevé d’infection pendant moins de 24 heures en tant que passagers en transit;
 - f. qui n’entrent en Suisse que pour la traverser, avec l’intention et la possibilité de continuer directement leur voyage vers un autre pays;
 - g. qui reviennent en Suisse après avoir participé à une manifestation dans un État ou une zone présentant un risque élevé d’infection, pour autant que la preuve soit fournie que la participation et le séjour se sont déroulés dans le respect d’un plan de protection spécifique; est notamment considérée comme participation à une manifestation la participation en règle générale professionnelle à une compétition sportive ou à une manifestation culturelle, ainsi qu’à un congrès spécialisé pour professionnels;
-- h. qui peuvent fournir la preuve qu’elles ont déjà contracté le SARS-CoV-2 au cours des trois derniers mois précédant leur entrée en Suisse et qu’elles sont considérées comme guéries.
+- h.[^15] qui peuvent fournir la preuve qu’elles ont déjà contracté le SARS-CoV-2 au cours des six derniers mois précédant leur entrée en Suisse et qu’elles sont considérées comme guéries.
 
 <sup>1bis</sup>
 
 Sont également exemptés de l’obligation de test visée à l’art. 7:
 
 - a. les enfants de moins de douze ans;
-- b. les personnes munies d’une attestation médicale prouvant que, pour des raisons médicales, elles ne peuvent pas subir le frottis nasopharyngé nécessaire au dépistage du SARS-CoV-2.[^10]
+- b. les personnes munies d’une attestation médicale prouvant que, pour des raisons médicales, elles ne peuvent pas subir le frottis nasopharyngé nécessaire au dépistage du SARS-CoV-2.[^16]
+
+<sup>1ter</sup> L’exemption de l’obligation de quarantaine prévue à l’al. 1, let. c, d, g et h, n’est pas applicable aux personnes en provenance d’un pays ou d’une zone visés à l’annexe 1, ch. 2.[^17]
 
 <sup>2</sup> L’al. 1 ne s’applique pas aux personnes qui présentent des symptômes du COVID-19 à moins que celles-ci puissent prouver, attestation médicale à l’appui, que les symptômes peuvent être attribués à une autre cause.
 
@@ -176,7 +179,7 @@ Sont également exemptés de l’obligation de test visée à l’art. 7:
 
 Toute personne obligée de se mettre en quarantaine-voyage en vertu de la présente ordonnance doit déclarer son entrée en Suisse à l’autorité cantonale compétente dans un délai de 2 jours et suivre ses instructions.
 
-# Section 4a[^11] <br>Obligations particulières des entreprises de transport aérien
+# Section 4a[^18] <br>Obligations particulières des entreprises de transport aérien
 
 ###### Art. 9a
 
@@ -208,14 +211,16 @@ Elles peuvent transporter les passagers suivants en l’absence d’un résultat
 - b. les personnes munies d’une attestation médicale prouvant qu’elles doivent être transportées d’urgence en Suisse pour des raisons médicales;
 - c. les personnes de nationalité suisse ou titulaires d’un titre de séjour délivré par la Suisse qui n’ont pas la possibilité de se faire tester pour le SARS-CoV-2 en temps utile ou sans efforts disproportionnés; ces personnes doivent remplir une déclaration confirmant cette impossibilité;
 - d. les personnes qui transitent par un aéroport suisse et ne le quittent pas avant de poursuivre leur voyage;
-- e. les personnes munies d’une attestation médicale prouvant qu’elles ont déjà contracté le SARS-CoV-2 au cours des trois derniers mois précédant leur entrée en Suisse et qu’elles sont considérées comme guéries;
+- e. [^19] les personnes qui peuvent fournir la preuve qu’elles ont déjà contracté le SARS-CoV-2 au cours des six derniers mois précédant leur entrée en Suisse et qu’elles sont considérées comme guéries;
 - f. les personnes munies d’une attestation médicale prouvant que, pour des raisons médicales, elles ne peuvent pas subir le frottis nasopharyngé nécessaire au dépistage du SARS-CoV-2.
 
 # Section 5 <br>Contrôles et signalements des autorités chargées des contrôle à la frontière
 
-**Art. 10**
+###### Art. 10
 
-<sup>1</sup> Les autorités chargées des contrôles à la frontière peuvent effectuer des contrôles basés sur les risques sur les personnes entrant dans le pays en provenance d’un État ou d’une zone présentant un risque élevé d’infection. Dans ce cas, elles vérifient:
+<sup>1</sup>
+
+Les autorités chargées des contrôles à la frontière peuvent effectuer des contrôles basés sur les risques sur les personnes entrant dans le pays en provenance d’un État ou d’une zone présentant un risque élevé d’infection. Dans ce cas, elles vérifient:
 
 - a. l’existence d’un résultat de test négatif conformément à l’art. 7, al. 1;
 - b. l’enregistrement des coordonnées conformément à l’art. 3, al. 1.
@@ -228,7 +233,7 @@ Elles peuvent transporter les passagers suivants en l’absence d’un résultat
 
 ###### Art. 11 Abrogation et modification d’autres actes
 
-<sup>1</sup> L’ordonnance COVID-19 du 2 juillet 2020 mesures dans le domaine du transport international de voyageurs[^12] est abrogée.
+<sup>1</sup> L’ordonnance COVID-19 du 2 juillet 2020 mesures dans le domaine du transport international de voyageurs[^20] est abrogée.
 
 <sup>2</sup> La modification d’autres actes est réglée à l’annexe 2.
 
@@ -240,11 +245,9 @@ Annexe 1
 
 (art. 2, al. 2)
 
-# Liste des États et zones présentant un risque élevé d’infection[^13]
+# Liste des États et zones présentant un risque élevé d’infection[^21]
 
 ## 1. États et zones
-
-Afrique du Sud
 
 Andorre
 
@@ -254,15 +257,15 @@ Bahreïn
 
 Belgique
 
-Brésil
-
 Cabo Verde
-
-Canada
 
 Chili
 
 Chypre
+
+Colombie
+
+Costa Rica
 
 Croatie
 
@@ -270,19 +273,25 @@ Croatie
 
 Estonie
 
+Géorgie
+
 Hongrie
 
-Inde
+Iran
 
 Koweït
+
+Lettonie
 
 Lituanie
 
 Luxembourg
 
+Maldives
+
 Mexique
 
-Népal
+Mongolie
 
 Paraguay
 
@@ -308,7 +317,19 @@ Turquie
 
 Uruguay
 
-## 2. Zones des pays voisins
+## 2. États et zones présentant un risque d’infection plus important ou provoquant une évolution plus grave de la maladie en raison d’une mutation du SARS-CoV-2
+
+Afrique du Sud
+
+Brésil
+
+Canada
+
+Inde
+
+Népal
+
+## 3. Zones des pays voisins
 
 Zones en Allemagne:
 
@@ -329,6 +350,7 @@ Zones en France:
 
 Zones en Italie:
 
+- – Regione Basilicata
 - – Regione Campania
 - – Regione Puglia
 
@@ -345,19 +367,27 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^14]
+...[^22]
 
 [^1]: RS 818.101
-[^2]: RS 818.101.1
-[^3]: La plateforme d’enregistrement des coordonnées des voyageurs est accessible à l’adresse https://swissplf.admin.ch
-[^4]: Introduit par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
-[^6]: La plateforme pour les entreprises de transport de personnes est accessible à l’adresse https://swissplf.admin.ch
-[^7]: Abrogé par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), avec effet au 22 fév. 2021 (RO 2021 94).
-[^8]: Nouvelle teneur selon le ch. II 3 de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
-[^9]: RS 192.12
-[^10]: Introduit par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
-[^11]: Introduite par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
-[^12]: [RO 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
-[^13]: Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont concernés, même s’ils n’y sont pas nommés séparément.
-[^14]: Les mod. peuvent être consultées au RO 2021 61.
+[^2]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021 (États et zones présentant des mutations du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^3]: RS 818.101.1
+[^4]: La plateforme d’enregistrement des coordonnées des voyageurs est accessible à l’adresse https://swissplf.admin.ch
+[^5]: Introduit par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^7]: Introduite par le ch. I de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine),en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
+[^9]: La plateforme pour les entreprises de transport de personnes est accessible à l’adresse https://swissplf.admin.ch
+[^10]: Abrogé par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), avec effet au 22 fév. 2021 (RO 2021 94).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^14]: RS 192.12
+[^15]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^16]: Introduit par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
+[^17]: Introduit par le ch. I de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^18]: Introduite par le ch. I de l’O du 17 fév. 2021 (Exceptions à l’obligation de présenter un résultat de test négatif), en vigueur depuis le 22 fév. 2021 (RO 2021 94).
+[^19]: Nouvelle teneur selon le ch. II de l’O du 12 mai 2021 (États et zones présentant des muta-tions du virus dangereuses et précisions concernant l’obligation de test et de quarantaine), en vigueur depuis le 17 mai 2021 (RO 2021 276).
+[^20]: [RO 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
+[^21]: Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont concernés, même s’ils n’y sont pas nommés séparément.
+[^22]: Les mod. peuvent être consultées au RO 2021 61.
