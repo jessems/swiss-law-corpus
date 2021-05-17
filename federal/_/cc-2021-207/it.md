@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Ordinanza del DFI del 24 marzo 2021 sugli attestati di competenza per trattamenti estetici con radiazioni non ionizzanti e stimoli sonori"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210501-it-xml-1.xml"
+version: "2021-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210518/it/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210518-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI <br>sugli attestati di competenza per trattamenti estetici con radiazioni non ionizzanti e stimoli sonori
 
-del 24 marzo 2021 (Stato 1° maggio 2021)
+del 24 marzo 2021 (Stato 18 maggio 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -20,7 +20,7 @@ in virtù dell’articolo 9 capoverso 2 dell’ordinanza del 27 febbraio 2019[^1
 
 ordina:
 
-###### Art. 1 Attestati di competenza
+###### Art. 1 Attestati dicompetenza
 
 Gli attestati di competenza che autorizzano l’esecuzione di trattamenti secondo l’allegato 2 numero 1 O-LRNIS sono elencati nell’allegato.
 
@@ -62,7 +62,7 @@ Allegato
 
 - 1. Gli attestati di competenza seguenti autorizzano l’esecuzione dei trattamenti di cui all’allegato 2 numero 1 O-LRNIS
 
-| Designazione dell’attestato <br>di competenza (AC) | Trattamenti autorizzati secondo l’allegato 2 numero <br>1 O-LRNIS | Organi d’esame |
+| Designazione dell’attestato di competenza (AC) | Trattamenti autorizzati secondo l’allegato 2 numero 1 O-LRNIS | Organi d’esame |
 |---|---|---|
 | AC agopuntura laser | Agopuntura mediante laser |  |
 | AC rimozione di peli laser | Rimozione di peli mediante laser |  |

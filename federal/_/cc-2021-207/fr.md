@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Ordonnance du DFI du 24 mars 2021 sur les attestations de compétences pour les traitements à visées esthétiques à l’aide de rayonnement non ionisant et de son"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210501-fr-xml-1.xml"
+version: "2021-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210518/fr/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210518-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI <br>sur les attestations de compétences <br>pour les traitements à visées esthétiques à l’aide <br>de rayonnement non ionisant et de son
 
-du 24 mars 2021 (Etat le 1<sup>er</sup> mai 2021)
+du 24 mars 2021 (Etat le 18 mai 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -56,7 +56,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup>mai 2021.
 
 Annexe
 
-(Art. 1)
+(art. 1)
 
 # Attestations de compétences
 
@@ -67,7 +67,7 @@ Annexe
 | AC Acupuncture au moyen d’un laser | Acupuncture au moyen d’un laser |  |
 | AC Élimination du système pileux <br>au moyen d’un laser | Élimination du système pileux au moyen d’un laser |  |
 | AC Élimination du système pileux au moyen de sources de lumière pulsées <br>et non cohérentes de forte puissance (IPL) | Élimination du système pileux au moyen de sources de <br>lumière pulsées et non cohérentes de forte puissance (IPL) |  |
-| AC Maquillage permanent et tatouage | Élimination du maquillage permanent et des tatouages <br>au moyen |  |
+| AC Maquillage permanent et tatouage | Élimination du maquillage permanent <br>et des tatouages au moyen d’un laser sous réserve de l’annexe 2, ch. 2.2, O-LRNIS |  |
 | AC Peau et pigmentation | Traitement de l’acnée, de rides, de cicatrices, de l’hyperpigmentation post-inflammatoire, de striæ ainsi que de couperose, de lésions vasculaires bénignes et de nævi non néo-<br>plasiques d’une taille inférieure ou égale à 3 mm, sous <br>réserve de l’annexe 2, ch. 2.2, O-LRNIS |  |
 | AC Cellulite et capitons | Traitement de la cellulite et des capitons |  |
 | AC Onychomycose | Traitement de l’onychomycose |  |
