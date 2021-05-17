@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Verordnung des EDI vom 24. März 2021 über die Sachkundenachweise für Behandlungen zu kosmetischen Zwecken mit nichtionisierender Strahlung und Schall"
 lang: "de"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210501-de-xml-1.xml"
+version: "2021-05-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20210518/de/xml/fedlex-data-admin-ch-eli-cc-2021-207-20210518-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI <br>über die Sachkundenachweise <br>für Behandlungen zu kosmetischen Zwecken <br>mit nichtionisierender Strahlung und Schall
 
-vom 24. März 2021 (Stand am 1. Mai 2021)
+vom 24. März 2021 (Stand am 18. Mai 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
