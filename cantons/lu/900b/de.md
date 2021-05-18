@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-21"
-source: "https://www.lexfind.ch/tolv/206250/de"
+version: "2021-05-19"
+source: "https://www.lexfind.ch/tolv/206542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 über Härtefallmassnahmen für Luzerner
 Unternehmen im Zusammenhang mit der Covid-19Epidemie *
 (Kantonale Härtefallverordnung Covid-19)
-vom 9. Dezember 2020 (Stand 21. April 2021)
+vom 9. Dezember 2020 (Stand 19. Mai 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 12 Absatz 1 des Covid-19-Gesetzes vom 25. September 2020 1, Artikel 12 Absatz 1 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 20202 und § 9 Absatz 1a des
@@ -221,8 +221,7 @@ der Einreichung des Gesuchs liegt eine vereinbarte Zahlungsplanung vor oder das
 Verfahren ist durch Zahlung abgeschlossen.
 i. * …
 4
-Die Unternehmen bestätigen im Gesuch, dass sie keines der Ausschlusskriterien erfüllen, andernfalls wird das Gesuch nicht weiterbearbeitet. Ausgeschlossene Unternehmen
-werden durch das Finanzdepartement informiert.
+Die Unternehmen bestätigen im Gesuch, dass sie keines der Ausschlusskriterien erfüllen, andernfalls wird das Gesuch nicht weiterbearbeitet. Ein Ausschluss wird den Unternehmen mit summarisch begründetem Entscheid durch das Finanzdepartement eröffnet. *
 5
 
 Für Unternehmen, die auf Anordnung des Bundes oder des Kantons ihren Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage schliessen
@@ -253,30 +252,28 @@ Bei der fachlichen Prüfung werden die eingereichten Unterlagen insbesondere hin
 Das externe Wirtschaftsprüfungsunternehmen übermittelt die geprüften Härtefallgesuche der Expertengruppe mit einem Antrag zum Entscheid.
 
 § 9
+1
+2
 
 Entscheid
-Der Regierungsrat setzt für den Entscheid über die Gesuche eine Expertengruppe ein.
-Diese entscheidet mit Mehrheitsentscheid endgültig über die Gewährung von Unterstützungen.
-1
+Der Regierungsrat setzt für den Entscheid über die Gesuche eine Expertengruppe ein. *
+
+Die Expertengruppe besteht aus je einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft und aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, einem unabhängigen externen Juristen oder einer unabhängigen externen Juristin, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen hat als Beisitzerin beratende Funktion.
 
 6
 
 Nr. 900b
 
-2
-
-Die Expertengruppe besteht aus je einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft und aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, einem unabhängigen externen Juristen oder einer unabhängigen externen Juristin, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen hat als Beisitzerin beratende Funktion.
 3
 
 Die Expertengruppe entscheidet gestützt auf den Antrag des externen Wirtschaftsprüfungsunternehmens frei.
 4
 
-Auf die Gewährung von Unterstützungen im Rahmen der Härtefallmassnahmen besteht
-kein Rechtsanspruch.
+…*
+
 5
 
-Die Entscheide der Expertengruppe werden durch das Finanzdepartement eröffnet.
-
+Die Entscheide der Expertengruppe werden summarisch begründet und durch das Finanzdepartement eröffnet. *
 6
 
 Die Garantien und nicht rückzahlbaren Beiträge werden zwischen dem 25. Januar 2021
@@ -312,14 +309,6 @@ Kanton durch das Finanzdepartement unterzeichnet.
 
 Die Kreditsicherungsgarantien sind auf 100 Prozent des von der Luzerner Kantonalbank gewährten Kreditbetrages begrenzt.
 
-7
-
-SR 951.261
-
-Nr. 900b
-
-7
-
 § 12
 
 Entbindung von Geheimhaltungsvorschriften
@@ -331,6 +320,14 @@ Damit die Angaben für die Kreditgewährung und für die Kreditsicherungsgaranti
 
 Zur Erfüllung der Aufgaben nach dieser Verordnung können die Luzerner Kantonalbank, das externe Wirtschaftsprüfungsunternehmen, die zuständigen kantonalen Stellen
 und die Expertengruppe die notwendigen Daten untereinander austauschen. Das gesuchstellende Unternehmen hat diesem Datenaustausch zuzustimmen.
+7
+
+SR 951.261
+
+Nr. 900b
+
+7
+
 3
 
 Im Übrigen gilt Artikel 12a des Covid-19-Gesetzes und Artikel 9 der Covid-19-Härtefallverordnung.
@@ -366,21 +363,20 @@ Krediten.
 Nach Eintritt eines Garantieverlustes wird das übliche Inkassoverfahren des Kantons
 eingeleitet.
 
-8
-
-Nr. 900b
-
 5 Schlussbestimmungen
 § 15
 
 Rechtsmittel
-Gegen Entscheide der Expertengruppe, die gestützt auf diese Verordnung ergehen,
-kann kein Rechtsmittel ergriffen werden.
+Entscheide, die gestützt auf diese Verordnung ergehen, können mit Verwaltungsgerichtsbeschwerde beim Kantonsgericht angefochten werden. *
 1
 
 § 16
 
 Strafbestimmung
+
+8
+
+Nr. 900b
 
 Gestützt auf § 36 des Staatsbeitragsgesetzes8 wird mit Busse bis zu 20 000 Franken bestraft,
 a.
@@ -428,18 +424,7 @@ Die Gewinnbeteiligung gemäss § 3b gilt für Unternehmen, denen ab dem 21. Apri
 2021 Härtefallhilfen zugesichert werden.
 1
 
-8
-9
-10
-
-SRL Nr. 601
-SRL Nr. 52
-SRL Nr. 73a
-
-Nr. 900b
 2
-
-9
 
 Die Änderung von § 7 Absatz 3b, f und h vom 20. April 2021 ist auf alle hängigen Gesuche anwendbar.
 
@@ -450,9 +435,17 @@ Die Verordnung tritt rückwirkend auf den 1. Dezember 2020 in Kraft und gilt bis
 31. Dezember 2021. Sie ist zu veröffentlichen.
 1
 
+8
+9
 10
 
+SRL Nr. 601
+SRL Nr. 52
+SRL Nr. 73a
+
 Nr. 900b
+
+9
 
 Änderungstabelle - nach Paragraf
 Element
@@ -485,6 +478,7 @@ Erlasstitel
 § 7 Abs. 3, h.
 § 7 Abs. 3, i.
 § 7 Abs. 3, i.
+§ 7 Abs. 4
 § 7 Abs. 5
 § 7 Abs. 6
 §8
@@ -494,9 +488,13 @@ Erlasstitel
 § 8 Abs. 3
 § 8 Abs. 3bis
 § 8 Abs. 3bis
+§ 9 Abs. 1
+§ 9 Abs. 4
+§ 9 Abs. 5
 § 9 Abs. 6
 § 13 Abs. 1
 § 13 Abs. 1
+§ 15 Abs. 1
 § 18a
 § 18b
 
@@ -530,6 +528,7 @@ Beschlussdatum
 20.04.2021
 12.03.2021
 20.04.2021
+18.05.2021
 19.01.2021
 20.04.2021
 19.01.2021
@@ -539,9 +538,13 @@ Beschlussdatum
 20.04.2021
 19.01.2021
 20.04.2021
+18.05.2021
+18.05.2021
+18.05.2021
 19.01.2021
 19.01.2021
 12.03.2021
+18.05.2021
 12.03.2021
 20.04.2021
 
@@ -575,6 +578,7 @@ Inkrafttreten
 21.04.2021
 13.03.2021
 21.04.2021
+19.05.2021
 20.01.2021
 21.04.2021
 20.01.2021
@@ -584,9 +588,13 @@ Inkrafttreten
 21.04.2021
 20.01.2021
 21.04.2021
+19.05.2021
+19.05.2021
+19.05.2021
 20.01.2021
 20.01.2021
 13.03.2021
+19.05.2021
 13.03.2021
 21.04.2021
 
@@ -620,6 +628,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
 eingefügt
 eingefügt
 Titel geändert
@@ -629,6 +638,10 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -665,6 +678,7 @@ G 2021-016
 G 2021-033
 G 2021-016
 G 2021-033
+G 2021-034
 G 2021-008
 G 2021-033
 G 2021-008
@@ -674,15 +688,19 @@ G 2021-033
 G 2021-033
 G 2021-008
 G 2021-033
+G 2021-034
+G 2021-034
+G 2021-034
 G 2021-008
 G 2021-008
 G 2021-016
+G 2021-034
 G 2021-016
 G 2021-033
+
+10
 
 Nr. 900b
-
-11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -729,6 +747,11 @@ Beschlussdatum
 20.04.2021
 20.04.2021
 20.04.2021
+18.05.2021
+18.05.2021
+18.05.2021
+18.05.2021
+18.05.2021
 
 Inkrafttreten
 01.12.2020
@@ -774,6 +797,11 @@ Inkrafttreten
 21.04.2021
 21.04.2021
 21.04.2021
+19.05.2021
+19.05.2021
+19.05.2021
+19.05.2021
+19.05.2021
 
 Element
 Erlass
@@ -819,6 +847,11 @@ Erlasstitel
 § 8 Abs. 3
 § 8 Abs. 3bis
 § 18b
+§ 7 Abs. 4
+§ 9 Abs. 1
+§ 9 Abs. 4
+§ 9 Abs. 5
+§ 15 Abs. 1
 
 Änderung
 Erstfassung
@@ -864,6 +897,11 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 
 Fundstelle G
 G 2020-097
@@ -909,3 +947,8 @@ G 2021-033
 G 2021-033
 G 2021-033
 G 2021-033
+G 2021-034
+G 2021-034
+G 2021-034
+G 2021-034
+G 2021-034
