@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210517/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210517-it-xml-1.xml"
+version: "2021-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210520/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210520-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 17 maggio 2021)
+del 27 gennaio 2021 (Stato 20 maggio 2021) (Stato 20 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -245,7 +245,7 @@ Allegato 1
 
 (art. 2 cpv. 2)
 
-# Elenchi degli Stati e delle regioni con rischio elevato di contagio[^21]
+# Elenchi degli Stati e delle regioni con rischio elevato di contagio<sup>[^21]</sup>
 
 ## 1. Stati e regioni (art. 2 cpv. 1 lett. b–d)
 
@@ -295,13 +295,7 @@ Paesi Bassi (Regno dei)
 
 Paraguay
 
-Polonia
-
-Qatar
-
 Seicelle
-
-Serbia
 
 Slovenia
 
@@ -309,11 +303,7 @@ Svezia
 
 Tanzania
 
-Territorio palestinese (occupato)
-
 Turchia
-
-Ungheria
 
 Uruguay
 
@@ -329,7 +319,7 @@ Nepal
 
 Sudafrica
 
-## 3. Regioni degli Stati limitrofi
+## 3. Regioni degli Stati limitrofi (art. 2 cpv. 1 lett. b–d e cpv. 4)
 
 Regioni in Germania:
 
@@ -339,25 +329,17 @@ Regioni in Germania:
 Regioni in Francia:
 
 - – Regione Alta Francia
-- – Regione Bretagna
 - – Regione Centro-Valle della Loira
 - – Regione Isola di Francia
 - – Regione Normandia
-- – Regione Nuova Aquitania
 - – Regione Occitania
 - – Regione Paesi della Loira
 - – Regione Provenza-Alpi-Costa Azzurra
 
 Regioni in Italia:
 
-- – Regione Basilicata
 - – Regione Campania
 - – Regione Puglia
-
-Regioni in Austria:
-
-- – Land Alta Austria
-- – Land Salisburgo
 
 Allegato 2
 

@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210517/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210517-de-xml-1.xml"
+version: "2021-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210520/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210520-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 17. Mai 2021)
+vom 27. Januar 2021 (Stand am 20. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -245,7 +245,7 @@ Anhang 1
 
 (Art. 2 Abs. 2)
 
-# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko[^21]
+# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko<sup>[^21]</sup>
 
 ## 1. Staaten und Gebiete (Art. 2 Abs. 1 Bst. b–d)
 
@@ -271,8 +271,6 @@ Georgien
 
 Iran
 
-Katar
-
 Kolumbien
 
 Kroatien
@@ -293,15 +291,9 @@ Mongolei
 
 Niederlande (Königreich der)
 
-Palästinensisches Gebiet (Besetztes)
-
 Paraguay
 
-Polen
-
 Schweden
-
-Serbien
 
 Seychellen
 
@@ -310,8 +302,6 @@ Slowenien
 Tansania
 
 Türkei
-
-Ungarn
 
 Uruguay
 
@@ -329,7 +319,7 @@ Nepal
 
 Südafrika
 
-## 3. Gebiete der Nachbarstaaten
+## 3. Gebiete der Nachbarstaaten (Art. 2 Abs. 1 Bst. b–d und Abs. 4)
 
 Gebiete in Deutschland:
 
@@ -338,12 +328,10 @@ Gebiete in Deutschland:
 
 Gebiete in Frankreich:
 
-- – Region Bretagne
 - – Region Centre-Val de Loire
 - – Region Hauts-de-France
 - – Region Île-de-France
 - – Region Normandie
-- – Region Nouvelle-Aquitaine
 - – Region Occitanie
 - – Region Pays de la Loire
 - – Region Provence-Alpes-Côte d’Azur
@@ -351,13 +339,7 @@ Gebiete in Frankreich:
 Gebiete in Italien:
 
 - – Region Apulien
-- – Region Basilikata
 - – Region Kampanien
-
-Gebiete in Österreich:
-
-- – Land Oberösterreich
-- – Land Salzburg
 
 Anhang 2
 
