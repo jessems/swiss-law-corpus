@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Verkehrsregelnverordnung vom 13. November 1962 (VRV)"
 short: "VRV"
 lang: "de"
-version: "2021-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210209/de/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210209-de-xml-1.xml"
+version: "2021-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210520/de/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210520-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verkehrsregelnverordnung
 
 (VRV)**[^1]**
 
-vom 13. November 1962 (Stand am 9. Februar 2021)
+vom 13. November 1962 (Stand am 20. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -48,7 +48,7 @@ verordnet:
 
 <sup>10</sup> Fahrzeugähnliche Geräte sind Rollschuhe, Inline-Skates, Trottinette oder ähnliche mit Rädern oder Rollen ausgestattete Fortbewegungsmittel, welche ausschliesslich durch die Körperkraft des Benützers angetrieben werden. Kinderräder sind den fahrzeugähnlichen Geräten gleichgestellt.[^11]
 
-<sup>*</sup> Vgl. z.B. die Art. 6 Abs. 1 und 2, 47 Abs. 2 und 6.
+<sup>*</sup> Vgl. z.B. die Art. 6 Abs. 1 und 2, 47 Abs. 2.
 
 ###### Art. 1a[^12] Ziffern bei Bezeichnungen von Signalen und Markierungen
 
@@ -1934,7 +1934,7 @@ Anhang II
 [^337]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 243).
 [^338]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 243).
 [^339]: Aufgehoben durch Ziff. I der V vom 21. Nov. 2018, mit Wirkung seit 1. Febr. 2019 (AS 2019 243).
-[^340]: Fassung gemäss Ziff. I der V vom 22. Okt. 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2404).
+[^340]: Fassung gemäss Ziff. I der V vom 22. Okt. 1997, in Kraft seit 1. Nov. 1997 (AS 1997 2404). Die Berichtigung vom 20. Mai 2021 betrifft nur den italienischen Text (AS 2021 284).
 [^341]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 243).
 [^342]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 243).
 [^343]: Fassung gemäss Ziff. I der V vom 21. Nov. 2018, in Kraft seit 1. Febr. 2019 (AS 2019 243).

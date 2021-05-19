@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordinanza del 13 novembre 1962 sulle norme della circolazione stradale (ONC)"
 short: "ONC"
 lang: "it"
-version: "2021-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210209/it/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210209-it-xml-1.xml"
+version: "2021-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20210520/it/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20210520-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sulle norme della circolazione stradale
 
-(ONC)[^1]
+(ONC)**[^1]**
 
-del 13 novembre 1962 (Stato 9 febbraio 2021)
+del 13 novembre 1962 (Stato 20 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -48,7 +48,7 @@ ordina:
 
 <sup>10</sup> I mezzi simili a veicoli sono pattini a rotelle, pattini in linea, monopattini o mezzi di spostamento analoghi muniti di ruote o rotelle che vengono azionati dalla sola forza fisica dell’utente. I velocipedi per bambini sono equiparati ai mezzi simili a veicoli.[^12]
 
-* Cfr. art. 6 cpv. 1 e 2, e art. 47 cpv. 2 e 6
+* Cfr. art. 6 cpv. 1 e 2, e art. 47 cpv. 2
 
 ###### Art. 1a[^13] Numeri dopo la designazione di segnali e demarcazioni
 
@@ -1334,45 +1334,45 @@ I veicoli a motore agricoli e forestali e i loro rimorchi (veicoli agricoli e fo
 Sono equiparate alle aziende agricole e forestali:[^338]
 
 - a.[^339] ...
-- b. le aziende ortofrutticole e vitivinicole;
-- c. le aziende orticole[^340];
-- d. le aziende di apicoltura.[^341]
+- b. le aziende ortofrutticole, vitivinicole e simili;
+- c. le aziende vivaistiche;
+- d. le aziende di apicoltura.[^340]
 
-<sup>3</sup> I veicoli agricoli e forestali possono essere parimenti adoperati per trasporti agricoli e forestali per conto di terzi, anche dietro compenso. Le persone e le aziende che non operano nel settore agricolo o forestale possono tenere veicoli agricoli e forestali, a condizione che se ne servano soltanto per effettuare lavori e trasporti agricoli e forestali per conto di terzi.[^342]
+<sup>3</sup> I veicoli agricoli e forestali possono essere parimenti adoperati per trasporti agricoli e forestali per conto di terzi, anche dietro compenso. Le persone e le aziende che non operano nel settore agricolo o forestale possono tenere veicoli agricoli e forestali, a condizione che se ne servano soltanto per effettuare lavori e trasporti agricoli e forestali per conto di terzi.[^341]
 
-###### Art. 87 Trasporti per l’esercizio di un’azienda agricola e forestale[^343]
+###### Art. 87 Trasporti per l’esercizio di un’azienda agricola e forestale[^342]
 
-<sup>1</sup> Sono considerati in relazione con l’esercizio di un’azienda agricola e forestale i trasporti fra le diverse parti dell’azienda, segnatamente fra la sede e il luogo di svolgimento dell’attività.[^344]
+<sup>1</sup> Sono considerati in relazione con l’esercizio di un’azienda agricola e forestale i trasporti fra le diverse parti dell’azienda, segnatamente fra la sede e il luogo di svolgimento dell’attività.[^343]
 
 <sup>2</sup>
 
-Sono parimenti considerati in relazione con l’esercizio di un’azienda agricola e forestale i seguenti trasporti, se non sono effettuati per fornitori o acquirenti che commerciano, producono o trasformano a titolo professionale le merci trasportate:[^345]
+Sono parimenti considerati in relazione con l’esercizio di un’azienda agricola e forestale i seguenti trasporti, se non sono effettuati per fornitori o acquirenti che commerciano, producono o trasformano a titolo professionale le merci trasportate:[^344]
 
-- a.[^346] il carico e lo scarico di beni dell’azienda come foraggi, strame, concimi, sementi, di macchine e apparecchi agricoli, forestali o domestici, di mobili e materiali da costruzione;
+- a.[^345] il carico e lo scarico di beni dell’azienda come foraggi, strame, concimi, sementi, di macchine e apparecchi agricoli, forestali o domestici, di mobili e materiali da costruzione;
 - b. i trasporti di bestiame, ad esempio in relazione con l’alpeggio, i mercati e le esposizioni;
 - c. le consegne al primo acquirente dei prodotti dell’azienda per la trasformazione o l’utilizzazione;
-- d.[^347] i trasporti per una cava, una torbiera o un allevamento di maiali, volatili o api che fa parte di un’azienda agricola o forestale quale azienda accessoria.
+- d.[^346] i trasporti per una cava, una torbiera o un allevamento di maiali, volatili o api che fa parte di un’azienda agricola o forestale quale azienda accessoria.
 
 <sup>3</sup>
 
-Sono equiparati ai trasporti per l’esercizio di un’azienda agricola o forestale:[^348]
+Sono equiparati ai trasporti per l’esercizio di un’azienda agricola o forestale:[^347]
 
 - a. i trasporti in relazione con lavori di bonifica, di formazione di nuove terre, di raggruppamento parcellare e di dissodamento eseguiti per poter sfruttare il suolo a scopo agricolo e forestale;
 - b. i trasporti in relazione con lavori di arginatura e di protezione, ai quali il detentore del veicolo partecipa direttamente;
 - c. i trasporti in relazione con lavori comunali e altri che il detentore del veicolo è tenuto a eseguire per la comunità;
-- d.[^349] i trasporti di legna da ardere e di quella proveniente dalle foreste patriziali effettuati tra la foresta e il primo destinatario;
-- e.[^350] le corse per il servizio antincendio e per la protezione civile;
-- f.[^351] le corse gratuite per scopi di pubblica utilità o per la conservazione di vecchi veicoli agricoli e forestali che servono come beni culturali tecnici.
+- d.[^348] i trasporti di legna da ardere e di quella proveniente dalle foreste patriziali effettuati tra la foresta e il primo destinatario;
+- e.[^349] le corse per il servizio antincendio e per la protezione civile;
+- f.[^350] le corse gratuite per scopi di pubblica utilità o per la conservazione di vecchi veicoli agricoli e forestali che servono come beni culturali tecnici.
 
 ###### Art. 88 Trasporti vietati
 
-È vietato l’impiego di veicoli agricoli e forestali per trasporti diversi da quelli agricoli e forestali, segnatamente:[^352]
+È vietato l’impiego di veicoli agricoli e forestali per trasporti diversi da quelli agricoli e forestali, segnatamente:[^351]
 
 - a. i trasporti per un’azienda accessoria non designata nell’articolo 87 capoverso 2 lettera d, come fabbrica di sidro, segherie, commercio di foraggi o di bestiame;
-- b.[^353] i trasporti per aziende attive nel settore agricolo o forestale, come la raccolta del latte o di altri prodotti agricoli per un centro di raccolta e il trasporto dei prodotti a partire dal centro, il trasporto di legna per segherie o altri commercianti, il trasporto di cereali dal cliente al mulino e la riconsegna dei prodotti macinati;
+- b.[^352] i trasporti per aziende attive nel settore agricolo o forestale, come la raccolta del latte o di altri prodotti agricoli per un centro di raccolta e il trasporto dei prodotti a partire dal centro, il trasporto di legna per segherie o altri commercianti, il trasporto di cereali dal cliente al mulino e la riconsegna dei prodotti macinati;
 - c. i trasporti eseguiti per aggiudicazione o in relazione con compiti industriali spettanti alle amministrazioni pubbliche, eccettuati i casi previsti nell’articolo 87 capoverso 3.
 
-###### Art. 89[^354] Cooperative
+###### Art. 89[^353] Cooperative
 
 Le cooperative agricole e forestali possono tenere veicoli agricoli e forestali ed effettuare con essi trasporti e lavori agricoli e forestali per i membri della cooperativa o altre aziende attive nel settore agricolo o forestale. È invece vietato utilizzare i veicoli al servizio di un’azienda commerciale o industriale appartenente alla cooperativa.
 
@@ -1382,20 +1382,20 @@ Le cooperative agricole e forestali possono tenere veicoli agricoli e forestali 
 
 L’autorità cantonale può permettere l’uso industriale di un veicolo agricolo e forestale:
 
-- a.[^355] per le corse al servizio dello Stato o di un Comune, specialmente in relazione con la costruzione e la manutenzione di strade o sentieri, per il trasporto delle immondizie e per lo sgombero della neve;
+- a.[^354] per le corse al servizio dello Stato o di un Comune, specialmente in relazione con la costruzione e la manutenzione di strade o sentieri, per il trasporto delle immondizie e per lo sgombero della neve;
 - b. per gli altri trasporti conformi a un bisogno generale, come la raccolta del latte, il trasporto di esso dal centro di raccolta alle stazioni ferroviarie, il servizio di camionaggio della ferrovia per i Comuni isolati.
 
 <sup>2</sup> Questi permessi sono concessi soltanto per motivi impellenti e solo nelle località ove non esistono veicoli industriali atti a effettuare in modo adeguato tali trasporti. I trasporti permessi devono essere poco importanti e l’uso agricolo e forestale deve restare predominante. I permessi possono essere revocati in qualsiasi momento.
 
-<sup>3</sup> L’autorità cantonale può permettere l’uso di veicoli agricoli e forestali per cortei ecc.; essa ordina, all’occorrenza, le necessarie misure di sicurezza. Circa l’assicurazione è applicabile per analogia l’articolo 3 capoverso 2 dell’ordinanza del 20 novembre 1959[^356] sull’assicurazione dei veicoli.[^357]
+<sup>3</sup> L’autorità cantonale può permettere l’uso di veicoli agricoli e forestali per cortei ecc.; essa ordina, all’occorrenza, le necessarie misure di sicurezza. Circa l’assicurazione è applicabile per analogia l’articolo 3 capoverso 2 dell’ordinanza del 20 novembre 1959[^355] sull’assicurazione dei veicoli.[^356]
 
 <sup>4</sup> Una copia di ogni permesso deve essere inviata all’assicuratore del veicolo e all’Ufficio federale per gli uffici federali interessati.
 
 # Parte quinta: Disposizioni varie
 
-## Capo primo: Divieto di circolare la notte e la domenica (art. 2 cpv. 1 lett. b e 2 LCStr) [^358]
+## Capo primo: Divieto di circolare la notte e la domenica (art. 2 cpv. 1 lett. b e 2 LCStr) [^357]
 
-###### Art. 91[^359] Norma
+###### Art. 91[^358] Norma
 
 <sup>1</sup> È vietato circolare la domenica e i seguenti giorni festivi: Capodanno, Venerdì Santo, Lunedì di Pasqua, Ascensione, Lunedì di Pentecoste, 1° agosto, Natale e il 26 di dicembre, se Natale non cade di lunedì o venerdì. Se in un Cantone, o in una parte di esso, una di queste feste non è osservata, il divieto di circolare non è applicabile.
 
@@ -1405,12 +1405,12 @@ L’autorità cantonale può permettere l’uso industriale di un veicolo agrico
 
 Sono assoggettati al divieto di circolare la notte e la domenica:
 
-- a. gli autoveicoli pesanti (art. 10 cpv. 2 OETV[^360]);
+- a. gli autoveicoli pesanti (art. 10 cpv. 2 OETV[^359]);
 - b. i trattori industriali e gli autoveicoli di lavoro;
 - c. gli autoarticolati con un peso autorizzato del convoglio (art. 7 cpv. 6 OETV) superiore a 5 t;
 - d. i veicoli che trainano un rimorchio con un peso totale autorizzato (art. 7 cpv. 4 OETV) superiore a 3,5 t.
 
-###### Art. 91a[^361] Eccezioni al divieto
+###### Art. 91a[^360] Eccezioni al divieto
 
 <sup>1</sup>
 
@@ -1421,23 +1421,23 @@ Non sono assoggettati al divieto di circolare la notte e la domenica:
 - c. i veicoli che trainano un semirimorchio il cui interno è adibito ad abitazione;
 - d. i viaggi effettuati dal servizio antincendio, dai servizi della protezione civile, dal servizio sanitario, dalla polizia e dall’esercito, nonché i viaggi per azioni di soccorso in caso di catastrofe;
 - e. i trattori industriali, i carri con motore e i carri di lavoro, come anche i loro rimorchi, nella misura in cui i veicoli siano utilizzati esclusivamente per trasporti agricoli (art. 86–90) durante le ore di divieto di circolare;
-- f.[^362] i viaggi effettuati dalla Posta Svizzera SA e dalle società del gruppo Posta secondo l’articolo 1 lettera e dell’ordinanza del 29 agosto 2012[^363] sulle poste (OPO) nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^364] sulle poste);
-- g.[^365] i trasporti di derrate alimentari (art. 4 della legge del 24 giugno 2014[^366] sulle derrate alimentari, LDerr) che non sono surgelate, riscaldate a temperatura ultra alta o sterilizzate e la cui data di consumo non supera i 30 giorni;
+- f.[^361] i viaggi effettuati dalla Posta Svizzera SA e dalle società del gruppo Posta secondo l’articolo 1 lettera e dell’ordinanza del 29 agosto 2012[^362] sulle poste (OPO) nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^363] sulle poste);
+- g.[^364] i trasporti di derrate alimentari (art. 4 della legge del 24 giugno 2014[^365] sulle derrate alimentari, LDerr) che non sono surgelate, riscaldate a temperatura ultra alta o sterilizzate e la cui data di consumo non supera i 30 giorni;
 - h. i trasporti di animali da macello e cavalli da competizione;
 - i. i trasporti di fiori recisi;
 - j. i trasporti di quotidiani con contenuto redazionale e i viaggi riguardanti servizi televisivi d’attualità;
-- k.[^367] i veicoli cingolati impiegati per la preparazione delle piste da sci;
-- l.[^368] i veicoli il cui interno è adibito a locale appositamente attrezzato per donazioni di sangue.
+- k.[^366] i veicoli cingolati impiegati per la preparazione delle piste da sci;
+- l.[^367] i veicoli il cui interno è adibito a locale appositamente attrezzato per donazioni di sangue.
 
 <sup>2</sup> Sono inoltre esclusi dal divieto di circolare la notte e la domenica i viaggi per soccorso in caso di infortuni o panne di veicoli o in caso di guasti d’esercizio, segnatamente nelle aziende pubbliche di trasporto e nel traffico aereo, nonché i viaggi per interventi del servizio invernale.
 
-<sup>2bis</sup> Non sono assoggettati al divieto di circolare la domenica i veicoli d’epoca designati come tali nella licenza di circolazione.[^369]
+<sup>2bis</sup> Non sono assoggettati al divieto di circolare la domenica i veicoli d’epoca designati come tali nella licenza di circolazione.[^368]
 
 <sup>3</sup> Nel caso dei viaggi di cui al capoverso 1 lettere f–j, un quarto del volume di carico del veicolo può essere occupato da altre merci. Il trasporto può essere preceduto o seguito da un viaggio a vuoto della durata di 30 minuti al massimo. Per viaggi a vuoto più lunghi e indispensabili è necessario un permesso conformemente all’articolo 92 capoverso 1.
 
 <sup>4</sup> Nel caso dei viaggi effettuati durante il divieto di circolare la notte o la domenica è necessario evitare qualsiasi turbamento del riposo.
 
-###### Art. 92[^370] Trasporti con permessi
+###### Art. 92[^369] Trasporti con permessi
 
 <sup>1</sup> Per viaggi notturni o domenicali urgenti che non possono essere evitati mediante altri provvedimenti organizzativi o altri mezzi di locomozione sono rilasciati permessi di circolare la notte e la domenica. Il permesso è rilasciato per il trasporto lungo la via più corta e per un viaggio a vuoto, se questo è indispensabile.
 
@@ -1445,8 +1445,8 @@ Non sono assoggettati al divieto di circolare la notte e la domenica:
 
 I permessi sono rilasciati per le seguenti corse:
 
-- a.[^371] per il trasporto di invii postali da parte di subappaltatori secondo l’articolo 1 lettera b OPO[^372] nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali;
-- a<sup>bis</sup>.[^373] per il trasporto di invii postali da parte di fornitori secondo gli articoli 3 capoverso 1 e 8 capoverso 1 OPO oppure di subappaltatori secondo l’articolo 1 lettera b OPO, in quanto tale trasporto sia incluso nell’offerta del servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^374] sulle poste);
+- a.[^370] per il trasporto di invii postali da parte di subappaltatori secondo l’articolo 1 lettera b OPO[^371] nell’ambito dell’obbligo a carico della Posta Svizzera SA di fornire il servizio universale nel settore dei servizi postali;
+- a<sup>bis</sup>.[^372] per il trasporto di invii postali da parte di fornitori secondo gli articoli 3 capoverso 1 e 8 capoverso 1 OPO oppure di subappaltatori secondo l’articolo 1 lettera b OPO, in quanto tale trasporto sia incluso nell’offerta del servizio universale nel settore dei servizi postali (art. 13 della L del 17 dic. 2010[^373] sulle poste);
 - b. per il trasporto di materiale da circo, materiale per fiere e mercati, strumenti d’orchestra, scenari di teatro e simili;
 - c. per corse destinate a lavori di costruzione e manutenzione di strade e ferrovie, come pure di linee industriali come linee elettriche, idriche, di telecomunicazione;
 - d. per spostamenti di veicoli speciali e trasporti speciali che ostacolano la circolazione;
@@ -1454,22 +1454,22 @@ I permessi sono rilasciati per le seguenti corse:
 
 <sup>3</sup> Per altri viaggi oltre a quelli di cui al capoverso 2, i permessi sono rilasciati solamente con il consenso dell’USTRA. Se vi è urgenza, il Cantone può permettere, da sé, un viaggio indispensabile, informandone l’USTRA.
 
-<sup>4</sup> Il Cantone di stanza oppure quello nel quale inizia il viaggio assoggettato al permesso rilascia il permesso, che è valido in tutta la Svizzera. La competenza del Cantone di stanza decade se il viaggio non tocca il suo territorio. Per i veicoli della Confederazione e per le corse di cui al capoverso 2 lettera a<sup>bis</sup> il permesso è rilasciato dall’USTRA.[^375]
+<sup>4</sup> Il Cantone di stanza oppure quello nel quale inizia il viaggio assoggettato al permesso rilascia il permesso, che è valido in tutta la Svizzera. La competenza del Cantone di stanza decade se il viaggio non tocca il suo territorio. Per i veicoli della Confederazione e per le corse di cui al capoverso 2 lettera a<sup>bis</sup> il permesso è rilasciato dall’USTRA.[^374]
 
 <sup>5</sup> Per ciascun trasporto autorizzato, un quarto del volume di carico del veicolo può essere occupato da altre merci.
 
 ###### Art. 93 Procedura
 
-<sup>1</sup> Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi duraturi per un numero indeterminato di viaggi. I permessi duraturi devono essere limitati al massimo a 12 mesi.[^376]
+<sup>1</sup> Possono essere rilasciati permessi unici per uno o più viaggi determinati e permessi duraturi per un numero indeterminato di viaggi. I permessi duraturi devono essere limitati al massimo a 12 mesi.[^375]
 
 <sup>2</sup>
 
 Il permesso deve contenere le seguenti indicazioni:
 
 - a. nel caso dei permessi unici: la natura della merce trasportata, il giorno del trasporto e l’itinerario;
-- b. nel caso dei permessi duraturi: la natura della merce trasportata, la regione interessata e i giorni dei trasporti.[^377]
+- b. nel caso dei permessi duraturi: la natura della merce trasportata, la regione interessata e i giorni dei trasporti.[^376]
 
-<sup>3</sup> ...[^378]
+<sup>3</sup> ...[^377]
 
 <sup>4</sup> Il permesso può essere revocato in ogni momento, segnatamente in caso di abuso o se il motivo, per il quale è stato rilasciato, decade.
 
@@ -1491,7 +1491,7 @@ L’autorità cantonale può, tuttavia, permettere:
 - b. gare di abilità su terreno accidentato;
 - c. gare di velocità con veicoli speciali di cilindrata massima di 250 cm<sup>3</sup>;
 - d. slalom automobilistici;
-- e. gare di velocità nell’ambito dei campionati di formula E.[^379]
+- e. gare di velocità nell’ambito dei campionati di formula E.[^378]
 
 ###### Art. 95 Permessi
 
@@ -1503,7 +1503,7 @@ L’autorità cantonale può, tuttavia, permettere:
 
 <sup>4</sup> Se il regolamento di gara prevede delle velocità medie, gli organizzatori devono approntare controlli segreti; eccessi di velocità devono essere adeguatamente considerati nella classificazione.
 
-<sup>5</sup> Per le gare nell’ambito dei campionati di formula E l’autorità cantonale definisce nell’autorizzazione una velocità massima adeguata al circuito e ai veicoli. L’autorità cantonale garantisce il controllo e il rispetto della velocità massima.[^380]
+<sup>5</sup> Per le gare nell’ambito dei campionati di formula E l’autorità cantonale definisce nell’autorizzazione una velocità massima adeguata al circuito e ai veicoli. L’autorità cantonale garantisce il controllo e il rispetto della velocità massima.[^379]
 
 * Circa l’attestato di assicurazione, cfr. art. 30 e 31 dell’O del 20 nov. 1959 sull’assicurazione dei veicoli (RS **741.31**).
 
@@ -1513,17 +1513,17 @@ L’autorità cantonale può, tuttavia, permettere:
 
 ###### Art. 96
 
-Chiunque viola le disposizioni della presente ordinanza è punito con la multa[^381], se non è applicabile alcun’altra disposizione penale.
+Chiunque viola le disposizioni della presente ordinanza è punito con la multa[^380], se non è applicabile alcun’altra disposizione penale.
 
 ## Capo quarto: Disposizioni transitorie e finali
 
 ###### Art. 97 Permessi (art. 106 cpv. 1 LCStr)
 
-<sup>1</sup> L’USTRA può regolamentare dettagli tecnici ed emanare istruzioni concernenti l’esecuzione della presente ordinanza. In singoli casi può concedere deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.[^382]
+<sup>1</sup> L’USTRA può regolamentare dettagli tecnici ed emanare istruzioni concernenti l’esecuzione della presente ordinanza. In singoli casi può concedere deroghe alle singole disposizioni, segnatamente circa l’uso dei veicoli.[^381]
 
 <sup>2</sup> Sono riservate le prescrizioni speciali concernenti la circolazione dei veicoli militari.
 
-###### Art. 97a[^383] Sistemi d’informazione delle autorità di rilascio dei permessi
+###### Art. 97a[^382] Sistemi d’informazione delle autorità di rilascio dei permessi
 
 <sup>1</sup>
 
@@ -1550,13 +1550,13 @@ Detti sistemi d’informazione contengono in particolare i seguenti dati:
 
 <sup>6</sup> Per verificare i dati dei richiedenti, l’USTRA può accedere, mediante un’interfaccia, ai dati del veicolo necessari a tal fine contenuti nel sistema d’informazione sull’ammissione alla circolazione.
 
-###### Art. 98[^384] Disposizione transitoria della modifica del 15 maggio 2002
+###### Art. 98[^383] Disposizione transitoria della modifica del 15 maggio 2002
 
-I veicoli già in circolazione che corrispondono alla definizione vigente prima del 1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV[^385] e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
+I veicoli già in circolazione che corrispondono alla definizione vigente prima del 1° agosto 2002 di velocipede secondo l’articolo 24 capoverso 1 OETV[^384] e adempiono tutte le esigenze tecniche dei velocipedi possono essere utilizzati come tali fino al 31 dicembre 2003 se provvisti di un contrassegno per velocipedi.
 
-###### Art. 98a[^386] Disposizione transitoria della modifica del 24 giugno 2015
+###### Art. 98a[^385] Disposizione transitoria della modifica del 24 giugno 2015
 
-<sup>1</sup> I caschi di protezione per conducenti di ciclomotori che erano ammessi secondo il diritto previgente possono essere ancora impiegati fino al 31 dicembre 2020.[^387]
+<sup>1</sup> I caschi di protezione per conducenti di ciclomotori che erano ammessi secondo il diritto previgente possono essere ancora impiegati fino al 31 dicembre 2020.[^386]
 
 <sup>2</sup> Per i veicoli a motore immatricolati per la prima volta prima del 1° ottobre 1997 il carico per asse di cui all’articolo 67 capoverso 2 lettere b e c può raggiungere fino al 31 dicembre 2022 al massimo 12,00 t, purché non vengano superati i valori massimi indicati nella licenza di circolazione.
 
@@ -1566,13 +1566,13 @@ I veicoli già in circolazione che corrispondono alla definizione vigente prima 
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1963.
 
-<sup>2</sup> Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr e la legge federale del 23 giugno 1961[^388] che modifica quella sulla circolazione stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie prescrizioni esecutive.
+<sup>2</sup> Alla stessa data entrano in vigore le disposizioni non ancora applicabili della LCStr e la legge federale del 23 giugno 1961[^387] che modifica quella sulla circolazione stradale. L’articolo 12 della LCStr, è, tuttavia, applicabile ai veicoli a motore e ai rimorchi solamente da quando il Consiglio federale avrà emanato le necessarie prescrizioni esecutive.
 
-<sup>3</sup> Sono abrogati: la legge federale del 15 marzo 1932[^389] sulla circolazione degli autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il decreto del Consiglio federale del 14 febbraio 1939[^390] concernente gli autoveicoli impiegati pel trasporto di animali vivi.
+<sup>3</sup> Sono abrogati: la legge federale del 15 marzo 1932[^388] sulla circolazione degli autoveicoli e dei velocipedi, tutte le norme della circolazione sinora vigenti e il decreto del Consiglio federale del 14 febbraio 1939[^389] concernente gli autoveicoli impiegati pel trasporto di animali vivi.
 
-<sup>4</sup> Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge federale del 15 marzo 1932[^391] sulla circolazione degli autoveicoli e dei velocipedi restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un elenco delle disposizioni ancora in vigore.
+<sup>4</sup> Le ordinanze ed i decreti emanati dal Consiglio federale in esecuzione della legge federale del 15 marzo 1932[^390] sulla circolazione degli autoveicoli e dei velocipedi restano in vigore, eccettuate le norme di circolazione ivi contenute, se non sono contrarie alla LCStr o alle sue prescrizioni d’esecuzione. Il DATEC allestisce un elenco delle disposizioni ancora in vigore.
 
-# Disposizioni finali della modifica del 25 gennaio 1989[^392]
+# Disposizioni finali della modifica del 25 gennaio 1989[^391]
 
 Ad art. 3b cpv. 3
 
@@ -1582,7 +1582,7 @@ Ad art. 41 cpv. 1 e 1<sup>bis</sup>
 
 L’articolo 41 capoversi 1 e 1<sup>bis</sup> è applicabile dal 1° luglio 1989
 
-# Disposizioni finali della modifica del 22 dicembre 1993[^393]
+# Disposizioni finali della modifica del 22 dicembre 1993[^392]
 
 Ad art. 59a
 
@@ -1590,11 +1590,11 @@ Ad art. 59a
 
 <sup>2</sup> Il detentore di ogni autoveicolo di lavoro o autoveicolo agricolo immatricolato innanzi il 1° luglio 1994 ed equipaggiato di un motore ad accensione per compressione deve procurarsi un documento di manutenzione del sistema antinquinamento e fare effettuare il primo servizio di manutenzione del sistema antinquinamento entro il 1° luglio 1995.
 
-<sup>3</sup> Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995 in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e l’equipaggiamento dei veicoli stradali[^394] previgente.
+<sup>3</sup> Per i veicoli esonerati dall’omologazione e immatricolati innanzi il 1° marzo 1995 in virtù dell’esame singolo, la misurazione del fumo può essere effettuata conformemente all’allegato 3 dell’O del 27 agosto 1969 concernente la costruzione e l’equipaggiamento dei veicoli stradali[^393] previgente.
 
 <sup>4</sup> Per i veicoli messi in circolazione la prima volta tra il 1° luglio 1994 e il 28 febbraio 1995 è possibile rinunciare a una misurazione del fumo in occasione dei controlli successivi dei gas di scarico innanzi la prima messa in circolazione.
 
-# Disposizione finale della modifica del 22 ottobre 1997[^395]
+# Disposizione finale della modifica del 22 ottobre 1997[^394]
 
 Gli abiti, giusta l’articolo 48 capoverso 3 ONC, che non sono conformi alla norma svizzera SN 640 710 possono ancora essere usati fino al 31 dicembre 2000.
 
@@ -1941,59 +1941,58 @@ Allegato II
 [^337]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^338]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^339]: Abrogata dal n. I dell’O del 21 nov. 2018, con effetto dal 1° feb. 2019 (RU 2019 243).
-[^340]: Leggere: «le aziende di giardinaggio».
-[^341]: Nuovo testo giusta il n. I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404).
+[^340]: Nuovo testo giusta il n. I dell’O del 22 ott. 1997, in vigore dal 1° nov. 1997 (RU 1997 2404). Correzione delle lett. b e c del 20 mag. 2021 (RU 2021 284).
+[^341]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^342]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^343]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^344]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^345]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^346]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^347]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^348]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^349]: Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
-[^350]: Introdotta dal n. I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
-[^351]: Introdotta dal n. I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^348]: Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^349]: Introdotta dal n. I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
+[^350]: Introdotta dal n. I dell’O del 7 mar. 1994 (RU 1994 816). Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 2883).
+[^351]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^352]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
 [^353]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^354]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^355]: Nuovo testo giusta il n. I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
-[^356]: RS 741.31
-[^357]: Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
-[^358]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^359]: Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
-[^360]: RS 741.41
-[^361]: Introdotto dal n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
-[^362]: Nuovo testo giusta l’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
-[^363]: RS 783.01
-[^364]: RS 783.0
-[^365]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^366]: RS 817.0
-[^367]: Introdotta dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
-[^368]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^369]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^370]: Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
-[^371]: Nuovo testo giusta l’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
-[^372]: RS 783.01
-[^373]: Introdotta dall’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
-[^374]: RS 783.0
-[^375]: Nuovo testo giusta l’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^354]: Nuovo testo giusta il n. I dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982 (RU 1982 531).
+[^355]: RS 741.31
+[^356]: Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006 (RU 2005 4487).
+[^357]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^358]: Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
+[^359]: RS 741.41
+[^360]: Introdotto dal n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
+[^361]: Nuovo testo giusta l’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^362]: RS 783.01
+[^363]: RS 783.0
+[^364]: Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^365]: RS 817.0
+[^366]: Introdotta dal n. I dell’O del 21 nov. 2018, in vigore dal 1° feb. 2019 (RU 2019 243).
+[^367]: Introdotta dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^368]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^369]: Nuovo testo giusta il n. I dell’O del 1° ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 4569).
+[^370]: Nuovo testo giusta l’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^371]: RS 783.01
+[^372]: Introdotta dall’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^373]: RS 783.0
+[^374]: Nuovo testo giusta l’all. 2 n. II 4 dell’O del 29 ago. 2012 sulle poste, in vigore dal 1° ott. 2012 (RU 2012 5009).
+[^375]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
 [^376]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
-[^377]: Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
-[^378]: Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^379]: Nuovo testo giusta il n. I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016, la lett. e si applica fino al 31 mar. 2026 (RU 2016 403, 2020 2139).
-[^380]: Introdotto dal n. I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016 al 31 mar. 2026 (RU 2016 403, 2020 2139).
-[^381]: Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
-[^382]: Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^383]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
-[^384]: Nuovo testo giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
-[^385]: RS 741.41
-[^386]: Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
-[^387]: La correzione del 15 set. 2015 concerne solo il testo francese (RU 2015 3145).
-[^388]: RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
-[^389]: [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3, 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
-[^390]: [CS 9 363]
-[^391]: [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3, 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
-[^392]: RU 1989 410
-[^393]: RU 1994 167
-[^394]: [RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922, 1981 572 art. 72 n. 3, 1982 495 531 n. II 1107, 1983 627 art. 88 n. 1, 1984 1338, 1985 608 620 art. 36 cpv. 1, 1986 1833, 1988 876, 1989 410 n. II 2 1195, 1991 78 n. III, 1992 536, 1993 2062, 1994 167 n. II 214 n. I, II 816 n. II 3 1326. RU 1995 4425 all. 1 n. I lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
-[^395]: RU 1997 2404
+[^377]: Abrogato dal n. II 62 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^378]: Nuovo testo giusta il n. I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016, la lett. e si applica fino al 31 mar. 2026 (RU 2016 403, 2020 2139).
+[^379]: Introdotto dal n. I dell’O del 18 dic. 2015, in vigore dal 1° apr. 2016 al 31 mar. 2026 (RU 2016 403, 2020 2139).
+[^380]: Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° lug. 2007 (RU 2007 2101).
+[^381]: Nuovo testo giusta il n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^382]: Introdotto dal n. I dell’O del 20 mag. 2020, in vigore dal 1° gen. 2021 (RU 2020 2139).
+[^383]: Nuovo testo giusta il n. I dell’O del 15 mag. 2002, in vigore dal 1° ago. 2002 (RU 2002 1931).
+[^384]: RS 741.41
+[^385]: Introdotto dal n. I dell’O del 24 giu. 2015, in vigore dal 1° gen. 2016 (RU 2015 2451).
+[^386]: La correzione del 15 set. 2015 concerne solo il testo francese (RU 2015 3145).
+[^387]: RS 741.01 art. 33 cpv. 1. e 2 e 49 cpv. 2.
+[^388]: [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3, 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
+[^389]: [CS 9 363]
+[^390]: [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1959 685 art. 107 cpv. 3, 1960 1205 art. 28 cpv. 1 n. 1 1365 art. 4 cpv. 6.]
+[^391]: RU 1989 410
+[^392]: RU 1994 167
+[^393]: [RU 1969 839, 1972 1781, 1975 541 n. II 2, 1976 2611 2867, 1979 1922, 1981 572 art. 72 n. 3, 1982 495 531 n. II 1107, 1983 627 art. 88 n. 1, 1984 1338, 1985 608 620 art. 36 cpv. 1, 1986 1833, 1988 876, 1989 410 n. II 2 1195, 1991 78 n. III, 1992 536, 1993 2062, 1994 167 n. II 214 n. I, II 816 n. II 3 1326. RU 1995 4425 all. 1 n. I lett. a]. Vedi ora l’O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
+[^394]: RU 1997 2404
