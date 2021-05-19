@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210517/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210517-fr-xml-1.xml"
+version: "2021-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210520/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210520-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 17 mai 2021)
+du 27 janvier 2021 (Etat le 20 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -245,9 +245,9 @@ Annexe 1
 
 (art. 2, al. 2)
 
-# Liste des États et zones présentant un risque élevé d’infection[^21]
+# Liste des États et zones présentant un risque élevé d’infection<sup>[^21]</sup>
 
-## 1. États et zones
+## 1. États et zones (art. 2, al. 1, let. b à d)
 
 Andorre
 
@@ -275,8 +275,6 @@ Estonie
 
 Géorgie
 
-Hongrie
-
 Iran
 
 Koweït
@@ -297,12 +295,6 @@ Paraguay
 
 Pays-Bas (Royaume des)
 
-Pologne
-
-Qatar
-
-Serbie
-
 Seychelles
 
 Slovénie
@@ -311,13 +303,11 @@ Suède
 
 Tanzanie
 
-Territoire palestinien (occupé)
-
 Turquie
 
 Uruguay
 
-## 2. États et zones présentant un risque d’infection plus important ou provoquant une évolution plus grave de la maladie en raison d’une mutation du SARS-CoV-2
+## 2. États et zones présentant un risque d’infection plus important ou provoquant une évolution plus grave de la maladie en raison d’une mutation du SARS-CoV-2 (art. 2, al. 1, let. a)
 
 Afrique du Sud
 
@@ -329,7 +319,7 @@ Inde
 
 Népal
 
-## 3. Zones des pays voisins
+## 3. Zones des pays voisins (art. 2, al. 1, let. b à d, et al. 4)
 
 Zones en Allemagne:
 
@@ -338,26 +328,18 @@ Zones en Allemagne:
 
 Zones en France:
 
-- – Région Bretagne
 - – Région Centre-Val de Loire
 - – Région Hauts-de-France
 - – Région Île-de-France
 - – Région Normandie
-- – Région Nouvelle-Aquitaine
 - – Région Occitanie
 - – Région Pays de la Loire
 - – Région Provence-Alpes-Côte d’Azur
 
 Zones en Italie:
 
-- – Regione Basilicata
 - – Regione Campania
 - – Regione Puglia
-
-Zones en Autriche:
-
-- – Land Oberösterreich
-- – Land Salzburg
 
 Annexe 2
 
