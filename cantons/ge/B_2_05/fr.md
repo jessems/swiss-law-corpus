@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2016-11-05"
-source: "https://www.lexfind.ch/tolv/201087/fr"
+version: "2021-05-22"
+source: "https://www.lexfind.ch/tolv/218202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31612"
 format: "pdf"
 ---
 
 rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 
-Texte en vigueur
-Dernières modifications au 5 novembre 2016
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 22 mai 2021
 
 Loi sur la forme, la publication et
 la promulgation des actes
@@ -29,7 +30,7 @@ décrète ce qui suit :
 Art. 1(7)
 Date
 1 Les lois constitutionnelles et les lois obligatoirement soumises en votation populaire portent la date de leur
-acceptation par le peuple.
+acceptation par le corps électoral.(16)
 2 Les autres lois portent la date de leur adoption par le Grand Conseil.
 Art. 2(5)
 Art. 3
@@ -39,42 +40,40 @@ Lois constitutionnelles
 1 Les lois constitutionnelles n’émanant pas de l’initiative populaire sont ainsi conçues :
 LOI CONSTITUTIONNELLE
 (intitulé)
-du .............
-LE GRAND CONSEIL(2)
-vu ............ (considérants éventuels),
+du …………
+LE GRAND CONSEIL
+vu ………… (considérants éventuels),
 Décrète ce qui suit :
 (texte)
 Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
-Fait et donné à Genève, le ............., sous le sceau de la République et les signatures du président et du membre du
-bureau(12) du Grand Conseil.
-(Loi constitutionnelle acceptée par le corps électoral (11) le ...............)
+Fait et donné à Genève, le ………… sous le sceau de la République et les signatures du président ou de la présidente et
+du ou de la membre du bureau du Grand Conseil.
+(Loi constitutionnelle acceptée par le corps électoral le ……………) (16)
+2 Les lois constitutionnelles adoptées par le corps électoral en tant qu’initiatives ou contreprojets comportent
 
-lois constitutionnelles adoptées par le peuple en tant qu’initiatives ou contreprojets comportent
-uniquement :
+uniquement :(16)
 a) un intitulé dans lequel figure la mention : « émanant de l’initiative populaire » ou « contreprojet à l’initiative
 populaire »;
 b) le texte proprement dit;
 c) les mots « (Loi constitutionnelle acceptée par le corps électoral(11) le ...) ».(7)
-2 Les
-
 Art. 4
 Lois
-1 Les lois(2) n’émanant pas de l’initiative populaire sont ainsi conçues :
+1 Les lois n’émanant pas de l’initiative populaire sont ainsi conçues :
 LOI
 (intitulé)
-du .............
-LE GRAND CONSEIL(1)
-vu ............ (considérants éventuels),
+du …………
+LE GRAND CONSEIL
+vu ………… (considérants éventuels),
 Décrète ce qui suit :
 (texte)
-Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
 
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
-Fait et donné à Genève, le ............., sous le sceau de la République et les signatures du président et du membre du
-bureau(12) du Grand Conseil.
-2 Les lois adoptées par le peuple en tant qu’initiatives ou contreprojets comportent uniquement :
+Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
+Fait et donné à Genève, le ………… sous le sceau de la République et les signatures du président ou de la présidente et
+du ou de la membre du bureau du Grand Conseil.(16)
+2 Les lois adoptées par le corps électoral en tant qu’initiatives ou contreprojets comportent uniquement :(16)
 
 a) un intitulé dans lequel figure la mention « émanant de l’initiative populaire » ou « contreprojet à l’initiative
 populaire »;
@@ -97,46 +96,50 @@ Initiative non formulée
 précisions ci-après :
 a) le Grand Conseil, dans sa séance du ..., a refusé d’entrer en matière sur cette initiative;
 b) cette initiative doit être soumise au vote du corps électoral;
-c) l’électeur qui l’accepte doit voter « oui »; celui qui la rejette doit voter « non ».
+c) les titulaires des droits politiques qui l’acceptent doivent voter « oui »; celles et ceux qui la rejettent doivent
+voter « non ».(16)
 2 Si le Grand Conseil adopte un contreprojet, le texte de l’initiative et du contreprojet sont publiés suivis des
 précisions ci-après :
 a) le Grand Conseil, dans sa séance du ..., a refusé d’entrer en matière sur cette initiative et, dans sa séance
 du ..., a adopté un contreprojet;
 b) l’initiative et le contreprojet doivent être soumis au vote du corps électoral;
-c) pour chacun des textes, l’électeur qui l’accepte doit voter « oui », celui qui le rejette doit voter « non »;
-l’électeur indique ensuite sa préférence en répondant à une question subsidiaire.
+c) pour chacun des textes, les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et
+ceux qui le rejettent doivent voter « non »; les titulaires des droits politiques indiquent ensuite leur
+préférence en répondant à une question subsidiaire.(16)
 Art. 6A(7) Initiative constitutionnelle
 1 Si le Grand Conseil n’adopte pas de contreprojet à une initiative constitutionnelle, le texte de celle-ci est publié
 suivi des précisions ci-après :
 a) le Grand Conseil, dans sa séance du ..., a pris position pour / contre cette initiative;
 b) cette initiative doit être soumise au vote du corps électoral;
-c) l’électeur qui l’accepte doit voter « oui », celui qui la rejette doit voter « non ».
+c) les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et ceux qui la rejettent doivent
+voter « non ».(16)
 2 Si le Grand Conseil adopte un contreprojet, le texte de l’initiative et du contreprojet sont publiés suivis des
 précisions ci-après :
 a) le Grand Conseil, dans sa séance du ..., a refusé cette initiative et, dans sa séance du ..., a adopté un
 contreprojet;
 b) l’initiative et le contreprojet doivent être soumis au vote du corps électoral;
-c) pour chacun des textes, l’électeur qui l’accepte doit voter « oui », celui qui le rejette doit voter « non »;
-l’électeur indique ensuite sa préférence en répondant à une question subsidiaire.
+c) pour chacun des textes, les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et
+ceux qui le rejettent doivent voter « non »; les titulaires des droits politiques indiquent ensuite leur
+préférence en répondant à une question subsidiaire.(16)
 Art. 6B(7) Initiative législative
 1 Si le Grand Conseil refuse une initiative législative sans contreprojet, le texte en est publié suivi des précisions
 ci-après :
 a) le Grand Conseil, dans sa séance du ..., a refusé cette initiative;
 b) cette initiative doit être soumise au vote du corps électoral;
-c) l’électeur qui l’accepte doit voter « oui »; celui qui la rejette doit voter « non ».
+c) les titulaires des droits politiques qui l’acceptent doivent voter « oui »; celles et ceux qui la rejettent doivent
+voter « non ».(16)
 2 Si le Grand Conseil adopte un contreprojet, le texte de l’initiative et du contreprojet sont publiés suivis des
 précisions ci-après :
+Source SILGENEVE PUBLIC, 2
+
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 a) le Grand Conseil, dans sa séance du ..., a refusé d’entrer en matière sur cette initiative et, dans sa séance
 du ..., a adopté un contreprojet;
 b) l’initiative et le contreprojet doivent être soumis au vote du corps électoral;
-c) pour chacun des textes, l’électeur qui l’accepte doit voter « oui », celui qui le rejette doit voter « non »;
-l’électeur indique ensuite sa préférence en répondant à une question subsidiaire.
-
-silgeneve, 2
-
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
+c) pour chacun des textes, les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et
+ceux qui le rejettent doivent voter « non »; les titulaires des droits politiques indiquent ensuite leur
+préférence en répondant à une question subsidiaire.(16)
 3 Si l’initiative est retirée dans le délai imparti par l’article 93, alinéa 1, de la loi sur l’exercice des droits politiques,
-
 du 15 octobre 1982, le contreprojet est à nouveau publié muni de la clause référendaire.
 Art. 7
 Dispositions générales
@@ -145,7 +148,7 @@ a) des notes marginales;
 b) la numérotation des articles et des alinéas.
 Art. 7A(8) Vérification
 La chancellerie d'Etat et le secrétariat général du Grand Conseil vérifient les textes de lois à l'occasion de leur
-dépôt, puis lorsque le Grand Conseil est saisi du rapport recommandant leur adoption. (9) Ils saisissent le bureau
+dépôt, puis lorsque le Grand Conseil est saisi du rapport recommandant leur adoption.(9) Ils saisissent le bureau
 du Grand Conseil de leurs propositions éventuelles de rectification.
 Art. 7B(8) Rectifications formelles
 1 Après l’adoption d’une loi et avant la publication de l’acte législatif, au sens de l’article 8 de la présente loi, le
@@ -174,10 +177,12 @@ législatif cantonal ou fédéral ou d'une abréviation.
 Art. 7D(8) Rectifications matérielles
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, définit
 la procédure concernant la rectification matérielle apportée à des lois.
+Art. 8
+
 Publication(14)
 En général
-1 Les initiatives populaires, les contreprojets, les lois constitutionnelles et les lois sont transmis par le président
-du Grand Conseil au Conseil d’Etat pour être publiés.(4)
+1 Les initiatives populaires, les contreprojets, les lois constitutionnelles et les lois sont transmis par la présidence
+du Grand Conseil au Conseil d’Etat pour être publiés.(16)
 2 La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié. (5)
 3 Lors de la publication de la loi, le Conseil d'Etat détermine le type de référendum applicable au sens de l'article
 67 de la constitution de la République et canton de Genève, du 14 octobre 2012, en se fondant cas échéant
@@ -185,20 +190,16 @@ sur les critères figurant à l'article 85A, alinéas 2 et 3, de la loi sur l'ex
 1982.(15)
 4 S’il scinde une loi lors de sa publication en application de l’article 85A, alinéa 3, de la loi sur l'exercice des
 droits politiques, du 15 octobre 1982, le Conseil d’Etat soumet chacune des parties scindées au type de
+Source SILGENEVE PUBLIC, 3
+
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 référendum correspondant, prévu soit par l’article 67, alinéa 1, soit par l'article 67, alinéa 2, de la constitution
 de la République et canton de Genève, du 14 octobre 2012.(15)
 5 Une affiche indique les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé
 et la date de leur publication dans la Feuille d’avis officielle, ainsi que l’expiration du délai de référendum. (15)
-Art. 8
-
-silgeneve, 3
-
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
-6 Les
-
-lois constitutionnelles et les lois que le Grand Conseil décide de soumettre au corps électoral en
+6 Les lois constitutionnelles et les lois que le Grand Conseil décide de soumettre au corps électoral en
 application de l’article 67, alinéa 3, de la constitution de la République et canton de Genève, du 14 octobre
-2012, font l’objet, sur décision du Conseil d’Etat, d’une publication particulière.(15)
+2012, font l’objet, sur décision du Conseil d’Etat, d’une publication particulière. (15)
 7 Sous réserve de l’article 9, ces actes ne peuvent être promulgués qu’après avoir été publiés. (15)
 Art. 9
 Clause d’urgence
@@ -249,12 +250,12 @@ canton de Genève.
 Art. 17
 Contenu
 Le recueil contient :
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 a) les lois constitutionnelles et les lois;(2)
 b) les règlements édictés par le Conseil d’Etat;
 c) les autres actes dont le Conseil d’Etat ordonne l’insertion en raison de l’intérêt qu’ils présentent.
-silgeneve, 4
-
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 Art. 18
 Recueil systématique
 Il est publié un Recueil officiel systématique de la législation genevoise.
@@ -276,9 +277,19 @@ Tenue à jour
 1 Le Conseil d’Etat tient le recueil systématique de la législation genevoise constamment à jour.
 2 Les modifications apportées aux dispositions publiées dans le recueil systématique de la législation genevoise
 sont incorporées au texte originel.
-Art. 20A(6) Egalité entre hommes et femmes
-Dans la législation genevoise, toute désignation de personne, de statut ou de fonction vise indifféremment
-l’homme ou la femme, sous réserve des domaines liés aux différences biologiques des sexes.
+Art. 20A(16) Rédaction inclusive
+1 La rédaction des actes publiés au recueil officiel systématique de la législation genevoise et adoptés par les
+autorités compétentes genevoises seules prend en compte la diversité des réalités, notamment en termes de
+genre, d’état civil et de modèles familiaux (rédaction inclusive).
+2 A cette fin, la rédaction fondée sur des termes neutres (rédaction épicène) est utilisée en premier lieu, pour
+les actes visés à l’alinéa 1.
+3 Lorsque la rédaction épicène n’est pas possible, les formulations utilisées ne portent pas atteinte à la lisibilité
+des actes visés à l’alinéa 1. En particulier, le recours à des pratiques rédactionnelles ou typographiques au
+moyen notamment de barres obliques, de parenthèses, de points médians ou de tirets est proscrit.
+Art. 20B(16) Compétence de la chancellerie d’Etat
+1 La chancellerie d’Etat peut procéder aux rectifications nécessaires à la poursuite des objectifs visés à l’article
+20A, alinéa 1, de la présente loi.
+2 Les rectifications suivent les procédures prévues à l’article 7B de la présente loi.
 Art. 21
 Exécution
 Le Conseil d’Etat est chargé de prendre les dispositions nécessaires à l’exécution de la présente loi.
@@ -287,37 +298,20 @@ Clause abrogatoire
 Sont abrogés :
 a) la loi, du 17 août 1815, sur la promulgation des lois et autres actes du Conseil représentatif;
 b) l’article 115 de la loi sur les votations et élections, du 29 avril 1950.
+Art. 23(16) Dispositions transitoires
+Modifications du 26 mars 2021
+Les règles de l’article 20A s’appliquent aux textes adoptés après l’entrée en vigueur de la modification du 26
+mars 2021, sous réserve des compétences de rectification de la chancellerie d’Etat.
 
 RSG
 B 2 05
 
 Intitulé
 
-L sur la forme, la publication et la
-promulgation des actes officiels
+L sur la forme, la publication et
+la promulgation des actes
+officiels
 Modifications :
-1. n.t. : 4/1 préambule
-Création du rs/GE
-2. n.t. : 3/1 préambule, 4/1, 11, 12/1-3, 14/1,
-17/a
-3. n. : (d. : 8/3 >> 8/4) 8/3; n.t. : 13/1
-4. n.t. : 5-6, 8/1
-5. n. : 14A; n.t. : 8/2; a. : 2
-6. n. : 20A
-7. n. : 6A-6B; n.t. : 1, 3/2, 4/2, 5-6
-8. n. : 7A-7D, (d. : 8/4 >> 8/5) 8/4
-9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1
-10. n.t. : 19/1 phr. 1
-11. n.t. : Remplacement de « en Conseil
-général » par « par le corps électoral » : 3/1,
-3/2, 4/2c;
-n.t. : 5, 8/4, 11, 12
-12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/1)
-13. n.t. : rectification selon 7C/1, B 2 05 (19/1 phr.
-1)
-14. n.t. : 7B/1 phr. 1, 7B/2, 7B/3 phr. 1, 8 (note),
-13 (note), 13/3
-15. n. : (d. : 8/3-5 >> 8/5-7) 8/3, 8/4
 
 Date
 d'adoption
@@ -328,6 +322,37 @@ vigueur
 08.12.1956
 
 20.01.1957
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
+1. n.t. : 4/1 préambule
+Création du rs/GE
+2. n.t. : 3/1 préambule, 4/1, 11, 12/1-3,
+14/1, 17/a
+3. n. : (d. : 8/3 >> 8/4) 8/3; n.t. : 13/1
+4. n.t. : 5-6, 8/1
+5. n. : 14A; n.t. : 8/2; a. : 2
+6. n. : 20A
+7. n. : 6A-6B; n.t. : 1, 3/2, 4/2, 5-6
+8. n. : 7A-7D, (d. : 8/4 >> 8/5) 8/4
+9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1
+10. n.t. : 19/1 phr. 1
+11. n.t. : Remplacement de « en Conseil
+général » par « par le corps électoral » :
+3/1, 3/2, 4/2c;
+n.t. : 5, 8/4, 11, 12
+12. n.t. : rectification selon 7C/1, B 2 05 (3/1,
+4/1)
+13. n.t. : rectification selon 7C/1, B 2 05
+(19/1 phr. 1)
+14. n.t. : 7B/1 phr. 1, 7B/2, 7B/3 phr. 1,
+8 (note), 13 (note), 13/3
+15. n. : (d. : 8/3-5 >> 8/5-7) 8/3, 8/4
+16. n. : 20B, 23;
+n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1,
+6/1c, 6/2c, 6A/1c, 6A/2c, 6B/1c, 6B/2c,
+8/1, 20A
 
 15.11.1958
 
@@ -358,9 +383,11 @@ vigueur
 21.03.2015
 
 21.03.2015
-01.09.2015
 
 21.03.2015
+
+01.09.2015
+
 01.09.2015
 
 29.01.2016
@@ -368,11 +395,9 @@ vigueur
 01.05.2016
 
 01.09.2016
+26.03.2021
 
 05.11.2016
+22.05.2021
 
-silgeneve, 5
-
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
-
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
