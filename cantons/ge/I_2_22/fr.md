@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 lang: "fr"
-version: "2021-03-04"
-source: "https://www.lexfind.ch/tolv/201528/fr"
+version: "2021-05-22"
+source: "https://www.lexfind.ch/tolv/206598/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31996"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
 
 Texte en vigueur
-Dernières modifications au 4 mars 2021
+Dernières modifications au 22 mai 2021
 
 Loi sur la restauration, le débit de
 boissons, l’hébergement et le
@@ -70,8 +70,8 @@ handicapées, du 16 mai 2003;
 f) les établissements médico-sociaux soumis à la loi sur la gestion des établissements pour personnes âgées,
 du 4 décembre 2009, ainsi que les immeubles avec encadrement médico-social destinés aux personnes
 âgées.
-2 Les producteurs du canton qui vendent exclusivement les boissons fermentées ou non alcooliques issues de
-leur propre récolte ne sont pas soumis à la présente loi.
+2 Les producteurs du canton qui vendent exclusivement leur production de boissons fermentées ou non
+alcooliques issues de récoltes genevoises ne sont pas soumis à la présente loi.(9)
 silgeneve, 1
 
 rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement ...
@@ -495,7 +495,7 @@ quantité égale, à celui de la boisson alcoolique la moins chère.
 2 L’attention des consommateurs doit être attirée sur cette offre de boissons sans alcool.
 Art. 31
 Boissons alcooliques
-1 La remise à titre gratuit et la vente de boissons distillées à des mineurs sont strictement interdites. (6)
+1 La remise à titre gratuit et la vente de boissons distillées à des mineurs sont strictement interdites.(6)
 2 La remise à titre gratuit et la vente de boissons fermentées à des mineurs de moins de 16 ans sont strictement
 interdites.(6)
 3 Il est interdit de servir des boissons alcooliques aux personnes en état d’ébriété.
@@ -516,7 +516,7 @@ certaines heures.
 9 Lorsqu’elles sont vendues par des établissements au sens de la présente loi, les boissons alcooliques doivent
 être consommées uniquement dans l’établissement, cas échéant dans le périmètre de la terrasse de ce dernier,
 sous réserve d’une autorisation au sens de l’article 7 de la loi sur la remise à titre gratuit et la vente à l’emporter
-de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020.(6)
+de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020. (6)
 10 Le département peut organiser des achats-tests afin de vérifier le respect de la législation sur la vente d’alcool
 et de prévenir tout comportement délictuel. Les modalités de ces achats-tests, prévues par loi sur la remise à
 titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au
@@ -1076,13 +1076,16 @@ rsGE I 2 22: Loi sur la restauration, le débit de boissons, l’hébergement et
 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46
 7. n. : 71
 8. n. : 71/3
+9. n.t. : 2/2
 
 17.01.2020
 05.06.2020
 04.03.2021
+26.03.2021
 
 04.07.2020
 05.06.2020
 04.03.2021
+22.05.2021
 
 silgeneve, 16
