@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.132.1"
 title: "Arrêté concernant les grilles horaires de la maturité gymnasiale"
 lang: "fr"
-version: "2018-08-20"
-source: "https://www.lexfind.ch/tolv/62854/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222531/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11929"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ avril
 Arrêté
 concernant les grilles horaires de la maturité gymnasiale
 
-Etat
-en août 2018
+Etat au
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -31,8 +31,8 @@ vu le règlement de reconnaissance des certificats de maturités cantonaux de la
 Conférence suisse des directeurs cantonaux de l'instruction publique, du 16
 janvier 1995, modifié le 14 juin 2007;
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19844);
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation, de la culture et des sports,
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation,
+de la culture et des sports,
 arrête:
 
 Article premier5) La grille horaire harmonisée des lycées cantonaux est
@@ -45,38 +45,29 @@ scolaire 2008–2009 aux degrés 11 et 12 de la scolarité. Elles entrent
 progressivement en vigueur les années suivantes.
 Art. 47) 1Le présent arrêté abroge l'arrêté concernant les grilles horaires de la
 nouvelle maturité gymnasiale, du 2 juillet 19978).
-2
 
-Le Département de l'éducation et de la famille est chargé de l'application du
-présent arrêté.
-o
-
-FO 2008 N 21
-1)
-RSN 411.11
-2)
-RSN 411.110
-3)
-RS 413.11
-4)
-RSN 410.131
-5)
-FO 1997 N° 36
-6)
-er
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-7)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 2008 No 21
+1) RSN 411.11
+2) RSN 411.110
+3) RS 413.11
+4) RSN 410.131
+5) FO 1997 N° 36
+6) Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
+7) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-8)
-Teneur selon A du 17 octobre 2018 (FO 2018 N° 42) avec effet rétroactif au début de l’année
+(FO 2013 N° 31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO
+2021 N° 21), avec effet immédiat
+8) Teneur selon A du 17 octobre 2018 (FO 2018 N° 42) avec effet rétroactif au début de l’année
 scolaire 2018-2019
 
 1
 
 410.132.1
+2
+
+Le Département de la formation, de la digitalisation et des sports est chargé de
+l'application du présent arrêté.
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -94,15 +85,15 @@ Commentaires et explications
 1. La modification des grilles horaires des trois lycées s'inscrit dans une
 démarche visant une grille harmonisée, destinée à garantir le déroulement
 similaire du cursus dans chaque établissement.
-2. Conformément au règlement de la CDIP sur la reconnaissance des
-certificats de maturité gymnasiale (RRM), ces grilles portent sur les quatre
-années de programme qui précèdent l’examen de maturité gymnasiale
-(degré 11, intégré au cycle 3 de l’école obligatoire, et degrés 12, 13, 14
-subséquents sous la responsabilité du lycée).
+2. Conformément au règlement de la CDIP sur la reconnaissance des certificats
+de maturité gymnasiale (RRM), ces grilles portent sur les quatre années de
+programme qui précèdent l’examen de maturité gymnasiale (degré 11,
+intégré au cycle 3 de l’école obligatoire, et degrés 12, 13, 14 subséquents
+sous la responsabilité du lycée).
 3. Dès la 11e, l’élève peut choisir, sous certaines conditions, des options
 académiques.
-4. Dans le cursus du degré 12 au degré 14, l'élève compose son programme
-en suivant :
+4. Dans le cursus du degré 12 au degré 14, l'élève compose son programme en
+suivant :
  les 11 disciplines fondamentales (DF):
 a. français;
 b. allemand ou italien;
@@ -132,9 +123,7 @@ c. biologie;
 d. applications des mathématiques;
 9)
 
-er
-
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011, A
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011, A
 du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année scolaire 2012-2013 et A
 du 17 octobre 2018 (FO 2018 N° 42) avec effet rétroactif au début de l’année scolaire 20182019
 
@@ -156,9 +145,9 @@ dispositions du RRM.
 mathématiques. Le niveau Mathématiques 2 est plus exigeant que le niveau
 Mathématiques 1. La dotation horaire pour l’élève qui suit Mathématiques 2
 est plus élevée que celle de Mathématique 1. Le choix de Mathématiques 2
-est obligatoire pour suivre l’OS Physique et applications des
-mathématiques. Il est recommandé pour le suivi de l’OS Chimie – biologie.
-L’examen de maturité est différencié selon le niveau.
+est obligatoire pour suivre l’OS Physique et applications des mathématiques.
+Il est recommandé pour le suivi de l’OS Chimie – biologie. L’examen de
+maturité est différencié selon le niveau.
 6. Les lycées dispensent également un cursus bilingue sur 3 ans en françaisallemand et français-anglais. Certaines disciplines sont dispensées dans la
 langue étrangère. Elles suivent le même programme et visent les mêmes
 exigences que pour la filière purement francophone. Elles sont dispensées
@@ -255,12 +244,8 @@ scolaire 2018-2019
 GRILLES HORAIRES DES LYCEES11)
 
 LBC
-
-LDR
-
-LJP
-
-11
+1
+1
 L1 Français
 L2 Allemand
 Italien
@@ -268,27 +253,40 @@ Italien
 6
 1
 
-12
+LDR
 
-13
+LJP
 
-14
+1
+2
+
+1
+3
+
+1
+4
 
 Total
 
-12
+1
+2
 
-13
+1
+3
 
-14
+1
+4
 
 Total
 
-12
+1
+2
 
-13
+1
+3
 
-14
+1
+4
 
 Total
 
@@ -480,17 +478,15 @@ Physique
 Histoire
 Géographie
 
-1
+12
 
 2
-
-2
-
-1
 
 2
 
 3
+
+1
 
 2
 
@@ -513,6 +509,8 @@ Musique
 2
 /
 
+2
+
 43
 
 4
@@ -523,6 +521,8 @@ Musique
 
 4
 
+4
+
 2
 
 2
@@ -552,6 +552,8 @@ Musique
 3
 
 3
+
+2
 
 2
 
@@ -675,7 +677,17 @@ Biologie – Chimie
 
 45
 
+Physique
+et
+application
+des
+mathématiques
+
+45
+
 Economie et droit
+
+46
 
 OC
 
@@ -687,23 +699,6 @@ TM
 Travail de maturité
 Intro. économie et
 droit
-Education
-physique
-
-Interdisciplinarité
-1
-
-2
-
-4
-
-2
-
-Physique
-et
-application
-des
-mathématiques
 
 Branches
 obligatoires
@@ -724,41 +719,14 @@ OS
 
 2
 
-4
-
-2
-
-2
-
-4
-
-4
-
-4
-
-4
-
-12
-
-4
-
-4
-
-4
-
-12
-
-5
-
-46
-
 1
 
-4
-
 2
 
-2
+Education
+physique
+
+Interdisciplinarité
 
 2
 2
@@ -788,7 +756,33 @@ OS
 
 2
 
+4
+
 6
+
+2
+
+2
+
+2
+
+4
+
+4
+
+4
+
+4
+
+12
+
+4
+
+4
+
+4
+
+12
 
 12
 
@@ -831,19 +825,15 @@ OS
 
 1
 
-e
-
-En 11 , uniquement allemand
-MCC: monde contemporain et citoyenneté
+1En 11e, uniquement allemand
+2MCC: monde contemporain et citoyenneté
 3
+
 Option langues anciennes
-4
-Option langues modernes
-5
-Option sciences expérimentales
-6
-Option sciences humaines
-2
+
+4Option langues modernes
+5Option sciences expérimentales
+6Option sciences humaines
 
 11)
 
