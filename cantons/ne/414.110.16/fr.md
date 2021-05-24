@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.16"
 title: "Règlement de la filière de culture générale et maturité spécialisée"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/206474/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10149"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 de la filière de culture générale et maturité spécialisée
 
 État au
-1er mars 2021
+25 mai 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu le règlement de la Conférence suisse des Directeurs cantonaux de
@@ -76,11 +76,11 @@ générale.
 Autorité de
 surveillance
 
-Art. 4 1Sous réserve des compétences du Conseil d'État, le Département de
-l'éducation et de la famille (ci-après : le Département) exerce les attributions
-concernant le certificat de culture générale et le certificat de maturité spécialisée
-par l'intermédiaire du service des formations postobligatoires et de l'orientation
-(ci-après : le service).
+Art. 41) 1Sous réserve des compétences du Conseil d'État, le Département de
+la formation, de la digitalisation et des sports (ci-après : le Département) exerce
+les attributions concernant le certificat de culture générale et le certificat de
+maturité spécialisée par l'intermédiaire du service des formations
+postobligatoires et de l'orientation (ci-après : le service).
 2
 
 Demeurent également réservées les compétences de la commission cantonale
@@ -131,6 +131,18 @@ Taxe forfaitaire
 Art. 8 1Une taxe forfaitaire annuelle est facturée à tous les élèves en guise de
 participation financière à des manifestations culturelles, à des frais de
 photocopies ou de matériel scolaire.
+
+1)
+
+2
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+
+414.110.16
 2
 
 Cette taxe est facturée à l'inscription ou en début d'année scolaire.
@@ -143,10 +155,6 @@ En cas de retrait avant le début du cours, elle n'est pas remboursée.
 
 La taxe peut être supprimée ou son montant réduit pour une filière particulière,
 sur décision du service.
-
-2
-
-414.110.16
 Déroulement
 
 Art. 9 1Le déroulement de la formation en vue du certificat de culture générale
@@ -161,11 +169,11 @@ TITRE 2
 Certificat de culture générale
 CHAPITRE 3
 Inscription et admission à la filière menant au certificat de culture
-générale1)
+générale2)
 Conditions
 d'admission
 
-Art. 102) 1Peuvent s’inscrire les élèves qui remplissent, pendant l’année civile
+Art. 103) 1Peuvent s’inscrire les élèves qui remplissent, pendant l’année civile
 en cours ou précédente, les exigences suivantes à la fin du premier semestre
 de 11e:
 a) avoir suivi l’anglais ;
@@ -192,9 +200,29 @@ terme du premier et du second semestre de 11e année avec un total de 18 points
 au moins en français, allemand, anglais ou italien et mathématiques.
 Pondération
 
-Art. 113) Pour calculer le nombre de points requis, à l’exception des résultats
+Art. 114) Pour calculer le nombre de points requis, à l’exception des résultats
 des élèves concernés par l’article 10, alinéa 4, les moyennes du premier
 semestre et de fin d’année sont pondérées comme suit :
+
+2)
+3)
+
+4)
+
+Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10) avec effet
+au 1er mars 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
+
+3
+
+414.110.16
+
+Inscription et
+admission tardive
+
 Niveau
 
 Facteur de pondération
@@ -207,24 +235,7 @@ Facteur de pondération
 
 1,5
 
-Inscription et
-admission tardive
-1)
-2)
-
-3)
-
-Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
-(FO 2020 N° 33) avec effet au 1er janvier 2021 et A du 4 mars 2021 (FO 2021 N° 10) avec effet
-au 1er mars 2021
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
-(FO 2020 N° 33) avec effet au 1er janvier 2021
-
-3
-
-414.110.16
-Art. 124) 1L’élève qui ne remplissait pas les conditions d’inscription au semestre
+Art. 125) 1L’élève qui ne remplissait pas les conditions d’inscription au semestre
 (art. 10, al. 1) mais qui remplit celles fixées en fin de 11ème année (art. 10, al. 2)
 peut déposer une demande d’admission tardive.
 Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire ;
@@ -239,7 +250,7 @@ l'élève doit quitter l'école.
 
 Cas particuliers
 
-Art. 135) 1Les élèves d’autres cantons issus de l’école publique sont admis
+Art. 136) 1Les élèves d’autres cantons issus de l’école publique sont admis
 comme élèves réguliers s’ils remplissent les conditions d’admission de leur
 canton pour la filière visée. Les conditions particulières fixées dans les accords
 intercantonaux restent réservées.
@@ -277,7 +288,7 @@ reconnue pour un degré scolaire déterminé.
 
 Capacité d'accueil
 
-Art. 156)
+Art. 157)
 
 Le nombre d’élèves à plein temps est fixé par le département.
 
@@ -288,18 +299,10 @@ critères de sélection édictés par la direction.
 2
 
 Auditeurs
-
-Art. 16 1Dans la mesure des places disponibles, la direction de l'école peut
-admettre des élèves en qualité d'auditeurs.
-2
-
-Les auditeurs peuvent être soumis à une taxe d'auditeur. La direction de l'école
-décide de l'éventuelle exemption.
-
-4)
 5)
-
 6)
+
+7)
 
 4
 
@@ -309,10 +312,16 @@ Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 13 
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 
 414.110.16
+Art. 16 1Dans la mesure des places disponibles, la direction de l'école peut
+admettre des élèves en qualité d'auditeurs.
+2
+
+Les auditeurs peuvent être soumis à une taxe d'auditeur. La direction de l'école
+décide de l'éventuelle exemption.
 Admissibilité en 2e
 année
 
-Art. 177) 1La direction de l'école peut décider d'admettre un élève en 2e année
+Art. 178) 1La direction de l'école peut décider d'admettre un élève en 2e année
 du certificat de culture générale sur dossier. Elle se prononce si nécessaire sur
 le rattrapage de certaines évaluations ou travaux effectués en principe en
 première année.
@@ -367,14 +376,15 @@ Regroupement de
 disciplines
 
 Art. 21
+2
 
 1
 
 Les domaines sont des regroupements de disciplines spécifiques.
 
-2
+ère
 
-En 1ère année du certificat de culture générale, la biologie, la chimie et la
+En 1 année du certificat de culture générale, la biologie, la chimie et la
 physique sont considérées comme une seule discipline.
 Calcul des
 moyennes
@@ -382,20 +392,19 @@ moyennes
 Art. 22 1Les moyennes des disciplines se calculent au centième de point et
 sont arrondies, au demi-point supérieur à partir de vingt-cinq centièmes ou à
 l'entier supérieur à partir de septante-cinq centièmes.
-2
-
-L'enseignant peut tenir compte, dans l'établissement des moyennes, de
-l'évolution des résultats de l'élève, de son aptitude à suivre l'enseignement de
-la classe supérieure et du travail accompli en classe au cours de l'année. Cette
-modification peut porter au maximum sur un quart de point.
-
-7)
+8)
 
 Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
 
 5
 
 414.110.16
+2
+
+L'enseignant peut tenir compte, dans l'établissement des moyennes, de
+l'évolution des résultats de l'élève, de son aptitude à suivre l'enseignement de
+la classe supérieure et du travail accompli en classe au cours de l'année. Cette
+modification peut porter au maximum sur un quart de point.
 3
 
 La moyenne d'un domaine est la combinaison des moyennes des disciplines
@@ -450,7 +459,7 @@ Conditions
 d'admission pour
 l'option pédagogie
 
-Art. 268) 1En sus des conditions de promotion, les personnes en formation
+Art. 269) 1En sus des conditions de promotion, les personnes en formation
 doivent satisfaire aux conditions cumulatives suivantes en fin de 1ère année du
 certificat de culture générale :
 a) une moyenne de français égale ou supérieure à 4.5 ;
@@ -463,24 +472,25 @@ d) avoir suivi l’allemand en langue 2 dès la 1ère année.
 
 Les admissions sont limitées à la capacité d’accueil d’une classe ; une
 éventuelle régulation s’effectue sur la base du nombre de points obtenus en
+
+9)
+
+6
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1er février 2017 et A
+du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
+
+414.110.16
 cumulant les moyennes de français, d’allemand et de mathématiques ou, en cas
 d’égalité, avec la moyenne générale au centième.
 En dérogation à l’article 17, alinéa 2, les élèves non promu-e-s de 1ère année
 de maturité gymnasiale qui souhaitent entrer en 2ème année en option pédagogie
 sont admis-es, pour autant que toutes les places n’aient pas été pourvues au
 sens de l’alinéa 2, s’ils ou elles ont au minimum 12,5 points (mathématiques,
-3
-
-8)
-
-6
-
-Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017 et A
-du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
-
-414.110.16
 français, allemand) ; si besoin, les places sont attribuées sur la base du nombre
 de points obtenus calculés au centième.
+3
+
 Conditions
 d'admission pour
 l'option santé
@@ -543,6 +553,9 @@ Retrait
 Art. 32 Tout retrait pendant la formation est considéré comme un échec de
 l'année en cours.
 
+7
+
+414.110.16
 CHAPITRE 5
 Examens et conditions de réussite du certificat de culture générale
 Admission aux
@@ -556,10 +569,6 @@ en situation d'échec.
 
 Si un élève est empêché de se présenter aux examens pour raison de force
 majeure dûment justifiée, la direction peut décider d'organiser une session
-
-7
-
-414.110.16
 spéciale. Les raisons de maladie doivent être justifiées dûment par un certificat
 médical.
 Jury d'examen
@@ -630,6 +639,7 @@ d) en sus pour l'option travail social :
 –
 –
 –
+8
 
 psychologie ;
 philosophie, éthique ;
@@ -638,6 +648,7 @@ créativité ;
 domaine "dessin / histoire de l'art / éducation musicale" ;
 domaine "expression / éducation physique et sportive".
 
+414.110.16
 e) en sus pour l'option arts visuels :
 –
 –
@@ -647,8 +658,6 @@ e) en sus pour l'option arts visuels :
 –
 –
 
-8
-
 psychologie ;
 philosophie, éthique ;
 biologie ;
@@ -657,7 +666,6 @@ dessin ;
 histoire de l’art ;
 ateliers d’arts visuels.
 
-414.110.16
 f) en sus pour l'option musique :
 –
 –
@@ -705,12 +713,21 @@ du nombre d'heures enseignées.
 Restent réservées les conditions particulières relatives aux dispenses
 d'examen.
 Examens du
-Art. 369) 1Les disciplines ou domaines suivants sont soumis à un examen final :
-certificat de culture
+Art. 3610)
+certificat de culture final :
 générale
+
+1
+
+Les disciplines ou domaines suivants sont soumis à un examen
+
 Disciplines ou domaines
 
+10)
+
 Genre d'examens
+écrit
+
 oral
 
 x
@@ -738,32 +755,11 @@ ou
 "histoire,
 géographie,
 civisme"
-- mathématiques
-- biologie
-- chimie
-ou
-physique
-- psychologie
-ou
-"histoire,
-géographie,
-civisme"
 
 x
-
-Option santé
-
-9)
-
-écrit
 
 pratique
 
-x
-x
-
-x
-x
 x
 x
 
@@ -773,6 +769,8 @@ du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
 9
 
 414.110.16
+Option santé
+
 Option travail
 social
 
@@ -784,6 +782,16 @@ musique
 
 Option sport
 
+- mathématiques
+- biologie
+- chimie
+ou
+physique
+- psychologie
+ou
+"histoire,
+géographie,
+civisme"
 - mathématiques
 - psychologie
 - "philosophie,
@@ -823,6 +831,11 @@ civisme"
 
 x
 x
+x
+x
+
+x
+x
 
 x
 
@@ -856,6 +869,10 @@ Chaque note est exprimée au demi-point ou à l’entier.
 Quand l'examen est composé d'un écrit et d'un oral, la note d'examen est la
 moyenne arithmétique des deux examens arrondie à la demie ou à l'entier
 supérieur.
+
+10
+
+414.110.16
 Fraude durant les
 examens
 
@@ -871,10 +888,6 @@ Art. 38 1La moyenne finale de chaque discipline inscrite dans le certificat de
 culture générale correspond à :
 a) la moyenne des notes de la dernière année enseignée de la discipline
 considérée si celle-ci n'est pas soumise à examen. Elle est arrondie au demipoint ou à l'entier ;
-
-10
-
-414.110.16
 b) la moyenne à parts égales de la note de la dernière année enseignée et de
 la note obtenue à l'examen dans la discipline considérée. Elle est arrondie au
 demi-point ou à l'entier, de telle façon que, sur l'ensemble des disciplines
@@ -925,6 +938,9 @@ au minimum a été obtenue. La note est reprise pour établir le nouveau bulleti
 de certificat. L'éducation physique est obligatoire et ne peut faire l'objet d'une
 dispense pendant la répétition de l'année.
 
+11
+
+414.110.16
 TITRE 3
 Maturité spécialisée
 CHAPITRE 6
@@ -932,16 +948,9 @@ Admission à la filière menant au certificat de maturité spécialisée
 Conditions
 d'admission
 
-Art. 4210) 1Pour être admis en filière de maturité spécialisée de la même option
+Art. 4211) 1Pour être admis en filière de maturité spécialisée de la même option
 que celle de leur certificat de culture générale, les élèves doivent remplir les
 conditions cumulatives suivantes :
-10)
-
-Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
-
-11
-
-414.110.16
 a) être titulaire d’un certificat de culture générale obtenu dans les 2 ans
 précédant l’inscription à la maturité spécialisée ;
 b) répondre aux conditions d'admission de l'option choisie, conditions fixées par
@@ -996,6 +1005,14 @@ La maturité spécialisée travail social comprend :
 a) le certificat de culture générale ;
 b) des stages pratiques validés selon les critères définis par une directive
 séparée ;
+
+11)
+
+12
+
+Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
+
+414.110.16
 c) un travail de maturité en lien avec le domaine social, selon les critères définis
 dans une directive séparée.
 Admission à
@@ -1011,10 +1028,6 @@ Obtention du titre
 
 Art. 45 1La maturité spécialisée option pédagogie est obtenue si les conditions
 cumulatives suivantes sont remplies :
-
-12
-
-414.110.16
 a) le total des points de français, allemand, mathématiques, sciences
 expérimentales, sciences humaines et du travail de maturité est égal au
 moins à 24 ;
@@ -1038,7 +1051,7 @@ a) les stages pratiques ont été réussis et validés ;
 b) le travail de maturité a obtenu au moins la mention « suffisant ».
 Échec
 
-Art. 4611) 1Tout retrait pendant la formation est considéré comme un échec de
+Art. 4612) 1Tout retrait pendant la formation est considéré comme un échec de
 l’année en cours.
 En cas d’échec en maturité spécialisée option pédagogie, il n'est possible de
 se représenter qu'une seule fois à l'examen. Tous les examens des disciplines
@@ -1065,6 +1078,14 @@ sur le certificat
 Le certificat de maturité spécialisée mentionne :
 
 - les données personnelles du ou de la titulaire ;
+
+12)
+
+Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017
+
+13
+
+414.110.16
 - le nom de l’école et du canton siège de l’école ;
 - l’option choisie ;
 - la reconnaissance au niveau national ;
@@ -1073,13 +1094,6 @@ générale ;
 - le sujet et l’appréciation du travail de maturité ;
 - selon l'option, la validation des stages pratiques et/ou des cours théoriques
 ou les résultats d'examen ;
-11)
-
-Teneur selon A du 15 février 2017 (FO 2017 N° 9) avec effet rétroactif au 1 er février 2017
-
-13
-
-414.110.16
 - la signature de la direction de l’école et du département, ainsi que le lieu et
 la date.
 
@@ -1088,24 +1102,24 @@ Dispositions finales
 CHAPITRE 8
 Abrogation
 
-Art. 4812) 1Le présent règlement abroge le règlement des études, admission,
+Art. 4813) 1Le présent règlement abroge le règlement des études, admission,
 promotion, examens, option santé, option socio-pédagogique de l'École du
 secteur tertiaire du Centre interrégional de formation des Montagnes
-neuchâteloise, du 16 janvier 200613).
+neuchâteloise, du 16 janvier 200614).
 2
 
 Le présent règlement abroge le règlement de la filière du certificat de culture
 générale de l'École supérieure Numa-Droz du Lycée Jean-Piaget, du 16 janvier
-200614).
+200615).
 Recours
 
 Art. 49 1Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
-Château, 2001 Neuchâtel.
+faire l'objet d'un recours auprès du Département de la formation, de la
+digitalisation et des sports, Château, 2001 Neuchâtel.
 2
 
 Le recours doit être adressé par écrit conformément à la loi sur la procédure et
-la juridiction administratives (LPJA), du 27 juin 197915).
+la juridiction administratives (LPJA), du 27 juin 197916).
 Entrée en vigueur
 
 Art. 50 1Le présent règlement entre en vigueur au début de l'année scolaire
@@ -1119,12 +1133,12 @@ générale avant 2016, des dispositions transitoires sont fixées par directive.
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la législation
 neuchâteloise.
 
-12)
-
-Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1 er juin 2019
-FO 2006 N° 6
-14) FO 2006 N° 6
-15) RSN 152.130
 13)
+
+Teneur selon A du 13 mai 2019 (FO 2019 N° 21) avec effet au 1er juin 2019
+FO 2006 N° 6
+15) FO 2006 N° 6
+16) RSN 152.130
+14)
 
 14
