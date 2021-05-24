@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.03"
 title: "Règlement concernant la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/57823/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226147/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10943"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la perception de l'impôt cantonal direct, de
 l'impôt communal direct et de leurs contributions annexes
 
 Etat au
-5 mai 2018
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -65,14 +65,9 @@ des personnes physiques ainsi que de l'impôt sur le bénéfice et le capital de
 personnes morales est fixé au 31 mars de l'année civile qui suit la période
 fiscale.
 
-o
-
-FO 2000 N 85
-1)
-RSN 631.0
-2)
-er
-Teneur selon A du 17 avril 2002 (FO 2002 N° 30), avec effet au 1 janvier 2003
+FO 2000 No 85
+1) RSN 631.0
+2) Teneur selon A du 17 avril 2002 (FO 2002 N° 30), avec effet au 1 er janvier 2003
 
 1
 
@@ -317,13 +312,11 @@ dans le système de perception.
 Teneur selon A du 12 septembre 2001 (FO 2001 N° 69) et A du 2 mai 2018 (FO 2018 N° 18)
 avec effet au lendemain de sa publication dans la FO, soit le 5 mai 2018
 Teneur selon A du 26 novembre 2003 (FO 2003 N° 92), A du 20 février 2006 (FO 2006 N°
-er
-15) avec effet rétroactif au 1 janvier 2006 et A du 2 mai 2018 (FO 2018 N° 18) avec effet au
+15) avec effet rétroactif au 1er janvier 2006 et A du 2 mai 2018 (FO 2018 N° 18) avec effet au
 lendemain de sa publication dans la FO, soit le 5 mai 2018.
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013.
 
 631.03
 1
@@ -459,12 +452,9 @@ communes après l'entrée en vigueur de l'arrêté.
 
 RLN X 448
 RLN XI 191
-12)
-RLN XI 194
-13)
-FO 1994 N° 100
-14)
-RLN XI 308
+12) RLN XI 194
+13) FO 1994 N° 100
+14) RLN XI 308
 RLN XII 178
 RLN XIII 212
 RLN XIV 65
@@ -480,9 +470,7 @@ FO 1997 N° 4
 FO 1998 N° 6
 FO 1998 N° 28
 FO 1999 N° 9
-15)
-er
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006
+15) Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006
 11)
 
 6
