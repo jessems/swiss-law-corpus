@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.101"
 title: "Arrêté fixant les conditions et les modalités de remplacement de personnel et de création de nouveaux postes au sein de l'Etat"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62899/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208761/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11950"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ mars
 2006
 
 Arrêté
-fixant les conditions et les modalités
-de remplacement de personnel et de création
-de nouveaux postes au sein de l'Etat
+fixant les conditions et les modalités de remplacement de
+personnel et de création de nouveaux postes au sein de
+l'Etat
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le programme de législature et le plan financier 2006-2009;
@@ -54,16 +53,15 @@ Exceptions
 Art. 22) Le Conseil d'Etat peut autoriser de nouveaux engagements, des
 remplacements ou des compensations de la diminution de taux d'activité du
 personnel lorsque l'une au moins des conditions suivantes est remplie:
-a) la création d'un nouveau poste découle obligatoirement d'une
-réorganisation ou d'une restructuration préalablement approuvée par le
-Conseil d'Etat;
+a) la création d'un nouveau poste découle obligatoirement d'une réorganisation
+ou d'une restructuration préalablement approuvée par le Conseil d'Etat;
 b) abrogé
 c) l'engagement, le remplacement ou la compensation de la diminution de taux
 d'activité sont à charge de tiers, à hauteur de 75% au moins;
 d) l'activité de l'entité est gravement compromise en raison de sa taille et de
 l'impossibilité démontrée d'une restructuration ou d'une réorganisation;
-e) l'entité s'est engagée à diminuer son effectif global dans le cadre des
-objectifs définis d'un commun accord avec le département dont elle relève.
+e) l'entité s'est engagée à diminuer son effectif global dans le cadre des objectifs
+définis d'un commun accord avec le département dont elle relève.
 
 Modalités de
 remplacement
@@ -73,13 +71,9 @@ a) la mobilité professionnelle;
 b) les mesures d'insertion professionnelle;
 c) la voie de mise au concours ordinaire.
 
-o
-
-FO 2006 N 19
-1)
-RSN 152.510
-2)
-Teneur selon A du 13 juin 2007 (FO 2007 N° 44)
+FO 2006 No 19
+1) RSN 152.510
+2) Teneur selon A du 13 juin 2007 (FO 2007 N° 44)
 
 1
 
@@ -90,8 +84,8 @@ Art. 4 1Un délai de carence de trois mois est appliqué uniquement lorsque la
 voie de mise au concours ordinaire est appliquée.
 2
 
-Sur demande du département concerné, le Conseil d'Etat peut déroger au
-délai de carence lorsque:
+Sur demande du département concerné, le Conseil d'Etat peut déroger au délai
+de carence lorsque:
 a) l'activité de l'entité est gravement compromise en raison de sa taille et de
 l'impossibilité démontrée d'une restructuration ou d'une réorganisation;
 b) des impératifs de santé et de sécurité publiques sont compromis.
@@ -118,25 +112,25 @@ Consultation des
 associations du
 personnel
 
-Art. 63) 1En application de la convention emplois, les départements
-consultent les associations du personnel pour les projets de réorganisation ou
-de restructuration qui occasionnent des suppressions de postes ou qui
-concernent des modifications des conditions de travail.
+Art. 63) 1En application de la convention emplois, les départements consultent
+les associations du personnel pour les projets de réorganisation ou de
+restructuration qui occasionnent des suppressions de postes ou qui concernent
+des modifications des conditions de travail.
 2
 
-Le Département de la justice, de la sécurité et de la culture édicte les
+Le Département de l’économie, de la sécurité et de la culture édicte les
 directives utiles à cet effet.
 Prescriptions
 particulières
 
-Art. 7 1Le Département de l'éducation et de la famille (DEF) est chargé de
-régler le remplacement du personnel enseignant des écoles cantonales en
-s'inspirant du présent arrêté.
-2
-
-Le Département de la santé et des affaires sociales (DSAS) est chargé de
+Art. 7 1Le Département de la formation, de la digitalisation et des sports
+(DFDS) est chargé de régler le remplacement du personnel enseignant des
+écoles cantonales en s'inspirant du présent arrêté.
+Le Département de l’emploi et de la cohésion sociale (DECS) est chargé de
 régler le remplacement du personnel de l'Hôpital psychiatrique cantonal de
 Perreux sur Boudry en s'inspirant du présent arrêté.
+2
+
 Entrée en vigueur
 et exécution
 
@@ -155,7 +149,8 @@ neuchâteloise.
 
 2
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
