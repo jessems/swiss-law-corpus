@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15"
 title: "Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/59725/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208652/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11303"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 concernant la filière CFC de commerce modèle i (intégré)
 en école à plein temps
 
-Etat en
-août 2015
+Etat au
+25 mai 2021
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -71,8 +71,7 @@ en fin de 11e année;
 RS 412.10
 RSN 414.10
 RSN 414.110
-er
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
 
 1
 
@@ -92,7 +91,7 @@ français, l'allemand, l'anglais ou l'italien et les mathématiques, les élève
 provenant:
 – de la section moderne qui au terme du premier semestre de 11e année ne
 remplissent pas les conditions énumérées à l'article 2;
-– de la section préprofessionnelle qui au terme du premier semestre de 11e
+– de la section préprofessionnelle qui au terme du premier semestre de 11 e
 année ont un total de 20 points en français, allemand, anglais et
 mathématiques, pour autant qu'ils remplissent les conditions de promotion.
 
@@ -149,11 +148,8 @@ Les auditeurs doivent en principe s'acquitter d'une taxe.
 
 2
 
-er
-
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-er
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
 
 414.110.15
 Clause d'âge
@@ -169,9 +165,9 @@ formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du Département de l'éducation et de la
-famille8) (ci-après: le département) et du service des formations
-postobligatoires et de l'orientation (ci-après: le service).
+qu'elles respectent les directives du Département de la formation, de la
+digitalisation et des sports8) (ci-après: le département) et du service des
+formations postobligatoires et de l'orientation (ci-après: le service).
 3
 
 Tout passage doit recevoir l'aval de la direction et du service. La mise à
@@ -231,20 +227,17 @@ aux épreuves d'évaluation.
 
 Le service, sur préavis de l'école, peut accorder une dispense d'enseignement
 et d'examen aux élèves ayant un titre reconnu ou un cursus scolaire attesté.
-
 7)
 
 8)
 
-er
-
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et
-er
-A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011 et
+A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 er décembre 2013
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
 
@@ -727,9 +720,7 @@ b) pour la partie scolaire:
 
 8
 
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1er décembre 2013
 
 414.110.15
 Moyenne générale Art. 3411) La moyenne générale est calculée
@@ -815,12 +806,9 @@ interrégional de formation des Montagnes neuchâteloises, du 16 janvier
 
 11)
 
-er
-
-Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 décembre 2013
+Teneur selon A du 20 novembre 2013 (FO 2013 N° 49) avec effet au 1 er décembre 2013
 RSN 152.130
-13)
-FO 2006 N° 6
+13) FO 2006 N° 6
 12)
 
 9
@@ -896,27 +884,16 @@ par la direction d'école.
 14)
 
 FO 2010 N° 27
-er
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-16)
-er
-Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011
+16) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
 2015-2016
-17)
-er
-Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+17) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
 2015-2016
-18)
-er
-Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+18) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
 2015-2016
-19)
-er
-Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+19) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
 2015-2016
-20)
-er
-Introduit par A du 1 juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
+20) Introduit par A du 1er juillet 2015 (FO 2015 N° 34) avec effet au début de l'année scolaire
 2015-2016
 15)
 
