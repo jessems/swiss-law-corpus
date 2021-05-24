@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.610.0"
 title: "Arrêté concernant les écolages perçus pour la fréquentation du Séminaire pédagogique de l'enseignement secondaire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56274/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10592"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les écolages perçus pour la fréquentation
 du Séminaire pédagogique de l'enseignement secondaire
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -71,30 +70,24 @@ ayant obtenu leur licence à l'Université de Neuchâtel .......
 Les montants arrêtés ci-devant seront modifiés lorsque l'indice suisse des prix
 à la consommation établi par le Département fédéral de l'économie aura varié
 de 10 points par rapport à l'indice de fin août 1996.
-Art. 35) Le Département de l'éducation et de la famille (ci-après: le
-département) statue sur les cas spéciaux.
-Art. 46) 1Le département est chargé de l'application du présent arrêté qui
-abroge celui, du 25 octobre 1995.
-o
+Art. 35) Le Département de la formation, de la digitalisation et des sports (ciaprès: le département) statue sur les cas spéciaux.
 
-FO 1999 N 49
-1)
-RSN 410.10
-2)
-RSN 410.131
-3)
-RSN 416.612
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 1999 No 49
+1) RSN 410.10
+2) RSN 410.131
+3) RSN 416.612
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 410.610.0
+Art. 46) 1Le département est chargé de l'application du présent arrêté qui
+abroge celui, du 25 octobre 1995.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
