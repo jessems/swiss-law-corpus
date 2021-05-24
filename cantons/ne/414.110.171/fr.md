@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.171"
 title: "Règlement portant sur le cours préparatoire et l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires"
 lang: "fr"
-version: "2020-08-17"
-source: "https://www.lexfind.ch/tolv/190934/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12534"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ maturité spécialisée reconnu au niveau suisse d’être
 admis aux hautes écoles universitaires
 
 État en
-août 2020
+25 mai 2021
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu l’ordonnance relative à l’examen complémentaire permettant aux titulaires
@@ -486,14 +486,14 @@ examens doivent être répétés.
 
 Certificat
 
-Art. 27 1Le ou la directeur-trice reçoit, contrôle et prend acte des résultats. Il
+Art. 278) 1Le ou la directeur-trice reçoit, contrôle et prend acte des résultats. Il
 ou elle entérine la réussite ou l'échec de tous les élèves.
 2
 
 Le certificat porte les indications suivantes :
 
-a) la dénomination du canton soit : « Département de l’éducation et de la
-famille » ;
+a) la dénomination du canton soit : « Département de la formation, de la
+digitalisation et des sports » ;
 b) la dénomination de l'école soit : « Lycée Jean-Piaget » ;
 c) les données personnelles de la personne certifiée, soit ses nom(s),
 prénom(s), date de naissance et lieu d'origine ;
@@ -514,24 +514,34 @@ Dispositions finales
 Recours
 
 Art. 28 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours dans les 30 jours auprès du Département de l'éducation
-et de la famille, Château, 2001 Neuchâtel, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19798).
+faire l'objet d'un recours dans les 30 jours auprès du Département de la
+formation, de la digitalisation et des sports, Château, 2001 Neuchâtel,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 19799).
+8)
 
+9)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+RSN 152.130
+
+7
+
+414.110.171
 Entrée en vigueur
 
 Art. 29
+2
 
 1
 
 Le présent règlement entre en vigueur le 31 janvier 2019.
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-8)
 
-RSN 152.130
-
-7
+8
