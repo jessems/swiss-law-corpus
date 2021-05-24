@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.22"
 title: "Arrêté versant définitivement le double du fichier du ministère public au service des archives de l'Etat"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53711/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10100"
 format: "pdf"
 ---
@@ -19,19 +19,17 @@ versant définitivement le double du fichier du ministère
 public au service des archives de l'Etat
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'arrêté du Conseil d'Etat, du 5 septembre 1990, décidant le dépôt
-temporaire, sans consultation possible, du double du fichier du Ministère public
-de la Confédération auprès du service des archives de l'Etat jusqu'à nouvel
-ordre;
+vu l'arrêté du Conseil d'Etat, du 5 septembre 1990, décidant le dépôt temporaire,
+sans consultation possible, du double du fichier du Ministère public de la
+Confédération auprès du service des archives de l'Etat jusqu'à nouvel ordre;
 vu l'arrêté, du 29 mai 1991, de la 2e Cour de droit public du Tribunal fédéral
 statuant sur la réclamation de droit public formée par la République et Canton
-de Genève contre la Confédération, qui confirme la maîtrise de la
-Confédération sur les documents établis par les services des polices
-cantonales pour le compte du Ministère public de la confédération;
+de Genève contre la Confédération, qui confirme la maîtrise de la Confédération
+sur les documents établis par les services des polices cantonales pour le compte
+du Ministère public de la confédération;
 vu la lettre, du 21 novembre 1991, du préposé spécial au traitement des
 documents établis pour assurer la sécurité de l'Etat, autorisant – au nom de M.
 le conseiller fédéral Arnold Koller, chef du Département fédéral de justice et
@@ -42,13 +40,13 @@ d'archivage, ces documents restent inaccessibles pendant au moins 50 ans;
 vu l'information faite au Grand Conseil par le chef du département de Police le
 11 février 1992 quant à ses intentions qui n'ont pas suscité de réaction
 particulière;
-sur la proposition des conseillers d'Etat, chefs des départements de Police et
-de l'Instruction publique,
+sur la proposition des conseillers d'Etat, chefs des départements de Police et de
+l'Instruction publique,
 arrête:
 
-Article premier Le double des documents établis par la Police cantonale
-pour le compte du ministère public de la Confédération sont définitivement
-versés aux archives de l'Etat.
+Article premier Le double des documents établis par la Police cantonale pour
+le compte du ministère public de la Confédération sont définitivement versés aux
+archives de l'Etat.
 Art. 2 Un délai absolu de 50 ans est fixé, pendant lequel l'accès à ces
 documents est refusé, aussi bien à l'Etat, à ses services, qu'aux personnes
 privées. Ce délai commence à courir dès ce jour.
@@ -61,7 +59,7 @@ RLN XVI 262
 1
 
 442.22
-Art. 41) 1Le Département de la justice, de la sécurité et de la culture est
+Art. 41) 1Le Département de l’économie, de la sécurité et de la culture est
 chargé de l'exécution du présent arrêté, qui entre immédiatement en vigueur.
 2
 
@@ -73,6 +71,7 @@ neuchâteloise.
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
