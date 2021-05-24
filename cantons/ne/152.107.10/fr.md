@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.107.10"
 title: "Arrêté concernant le service juridique de l'Etat"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57143/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208665/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10818"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant le service juridique de l'Etat
 
 Etat au
-1er août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat, du 23 juin 19241);
@@ -26,13 +26,13 @@ sur la proposition du conseiller d'Etat, chef du département des Finances,
 arrête:
 
 Article premier2) 1Le service juridique de l'Etat a pour mission d'étudier
-l'ensemble des problèmes de droit qui se posent à l'Etat et à ses
-établissements, à l'exception des problèmes confiés à l'un des juristes
-spécialisés travaillant dans un autre service de l'administration cantonale.
+l'ensemble des problèmes de droit qui se posent à l'Etat et à ses établissements,
+à l'exception des problèmes confiés à l'un des juristes spécialisés travaillant
+dans un autre service de l'administration cantonale.
+Il est placé sous l'autorité du chef du Département de l’économie, de la sécurité
+et de la culture.
 2
 
-Il est placé sous l'autorité du chef du Département de la justice, de la sécurité
-et de la culture.
 3
 
 Il travaille en étroite collaboration avec l'ensemble des départements de
@@ -43,11 +43,11 @@ b) d'un adjoint;
 c) d'un certain nombre de juristes;
 d) du personnel administratif nécessaire.
 Art. 33) 1Le Conseil d'Etat, les chefs de départements de l'administration
-cantonale et les directions des établissements de l'Etat soumettent pour
-examen au service juridique, en s'adressant en principe à son chef, tous les
-problèmes de droit importants qui se posent à l'Etat et qui ne sont pas confiés
-à l'un des juristes spécialisés travaillant dans un autre service de
-l'administration cantonale.
+cantonale et les directions des établissements de l'Etat soumettent pour examen
+au service juridique, en s'adressant en principe à son chef, tous les problèmes
+de droit importants qui se posent à l'Etat et qui ne sont pas confiés à l'un des
+juristes spécialisés travaillant dans un autre service de l'administration
+cantonale.
 2
 
 Cette procédure est suivie notamment dans les cas suivants:
@@ -60,8 +60,10 @@ c) élaboration ou révision de textes légaux ou réglementaires.
 RLN VII 1153
 1) RSN 152.100; actuellement L du 22 mars 1983
 2) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
 3) Teneur selon A du 15 septembre 1982 (RLN IX 53)
 
 1
@@ -72,33 +74,33 @@ de l'A fixant les attributions et l'organisation des départements et de la chan
 A la demande du Conseil d'Etat, des départements de l'administration
 cantonale et des établissements de l'Etat, le service juridique peut agir dans
 toutes causes de droit civil, pénal ou administratif qui les concerne.
-Art. 4 1Le chef du service juridique répartit l'examen des problèmes qui lui
-sont soumis entre ses collaborateurs.
+Art. 4 1Le chef du service juridique répartit l'examen des problèmes qui lui sont
+soumis entre ses collaborateurs.
 2
 
 Il veille à ce qu'une certaine spécialisation s'établisse entre les intéressés.
 
 3
 
-En cas de besoin, et après s'être assuré l'accord de l'autorité qui l'a saisi, il
-peut confier l'étude d'un problème déterminé à un juriste ou à plusieurs juristes
-qui ne sont pas rattachés à l'administration cantonale.
-Art. 5 1Chaque juriste examine de manière indépendante les problèmes qui
-lui sont soumis et il prend en particulier librement les contacts nécessaires
-avec les services de l'administration cantonale et avec toute autre autorité ou
-personne intéressée.
+En cas de besoin, et après s'être assuré l'accord de l'autorité qui l'a saisi, il peut
+confier l'étude d'un problème déterminé à un juriste ou à plusieurs juristes qui
+ne sont pas rattachés à l'administration cantonale.
+Art. 5 1Chaque juriste examine de manière indépendante les problèmes qui lui
+sont soumis et il prend en particulier librement les contacts nécessaires avec les
+services de l'administration cantonale et avec toute autre autorité ou personne
+intéressée.
 2
 
 Si un juriste éprouve des doutes quant à la solution d'un problème qui lui est
 posé, il les communique au chef du service juridique qui, en cas de besoin, les
-soumet pour appréciation aux autres juristes du service ou, le cas échéant, à
-la conférence instituée à l'article 6 du présent arrêté.
+soumet pour appréciation aux autres juristes du service ou, le cas échéant, à la
+conférence instituée à l'article 6 du présent arrêté.
 3
 
 Dans les autres cas, les conclusions auxquelles aboutit un juriste sont
-communiquées directement, sous la forme appropriée, à l'autorité, au service
-ou à la personne requérant avec un double au chef du service juridique, à
-moins que ce dernier n'ait donné pour instruction qu'elles lui soient remises au
+communiquées directement, sous la forme appropriée, à l'autorité, au service ou
+à la personne requérant avec un double au chef du service juridique, à moins
+que ce dernier n'ait donné pour instruction qu'elles lui soient remises au
 préalable pour approbation.
 4
 
@@ -148,14 +150,14 @@ accès.
 3
 
 Les autres fonctionnaires de l'Etat et des établissements de l'Etat y ont accès
-aux conditions fixées par le Département de la justice, de la sécurité et de la
+aux conditions fixées par le Département de l’économie, de la sécurité et de la
 culture.
 Art. 95) La conférence instituée à l'article 6 du présent arrêté choisit au début
-de chaque année civile les décisions de principe rendues l'année précédente
-en matière de droit constitutionnel, public ou administratif par le Conseil d'Etat
-ou par une autorité cantonale autre que le Tribunal cantonal et destinées à être
+de chaque année civile les décisions de principe rendues l'année précédente en
+matière de droit constitutionnel, public ou administratif par le Conseil d'Etat ou
+par une autorité cantonale autre que le Tribunal cantonal et destinées à être
 publiées dans le Recueil de jurisprudence neuchâteloise.
-Art. 10 Le Département de la justice, de la sécurité et de la culture est chargé
+Art. 10 Le Département de l’économie, de la sécurité et de la culture est chargé
 de l'application du présent arrêté, qui entre immédiatement en vigueur. Il sera
 publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
