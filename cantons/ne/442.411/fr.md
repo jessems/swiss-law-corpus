@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.411"
 title: "Règlement concernant l'octroi de subventions en faveur des bibliothèques communales"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/53558/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226109/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10079"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'octroi de subventions en faveur des
 bibliothèques communales
 
 Etat au
-27 novembre 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant l'aide à la lecture publique et aux bibliothèques, du 15
@@ -33,8 +33,8 @@ arrête:
 Principe
 
 Article premier En vertu de l'article 5 de la loi concernant l'aide à la lecture
-publique et aux bibliothèques, du 15 décembre 1981, des subsides peuvent
-être accordés aux communes qui assument le financement et la gestion de
+publique et aux bibliothèques, du 15 décembre 1981, des subsides peuvent être
+accordés aux communes qui assument le financement et la gestion de
 bibliothèques communales.
 
 Attribution des
@@ -62,15 +62,14 @@ façon suivante:
 2 jours par semaine à raison de 2 heures
 chaque fois
 3 jours par semaine à raison de 2 heures
-chaque fois ou 2 jours à raison de 3 heures
-chaque fois
+chaque fois ou 2 jours à raison de 3
+heures chaque fois
 4 jours par semaine à raison de 2 heures
-chaque fois ou 3 jours à raison de 3 heures
-chaque fois
+chaque fois ou 3 jours à raison de 3
+heures chaque fois
 
 RLN VIII 323
-1)
-RSN 442.41
+1) RSN 442.41
 
 1
 
@@ -80,14 +79,14 @@ RSN 442.41
 – au-delà de 5000 habitants
 
 5 jours par semaine à raison de 2 heures
-chaque fois ou 4 jours à raison de 3 heures
-chaque fois
+chaque fois ou 4 jours à raison de 3
+heures chaque fois
 5 jours par semaine à raison de 4 heures
 chaque fois.
 
 d) Organisation de la Bibliothèque:
-– libre accès, classement et catalogues répondant aux normes de
-l'association des bibliothécaires suisses;
+– libre accès, classement et catalogues répondant aux normes de l'association
+des bibliothécaires suisses;
 – livres pour enfants et adultes;
 – gratuité du service de prêt;
 – personnel suffisamment préparé.
@@ -98,10 +97,10 @@ Présentation de la
 demande de
 subside
 
-Art. 42) La demande de subside doit être présentée au Département de la
-justice, de la sécurité et de la culture (ci-après: le département), service de la
-culture, jusqu'au 30 juin de chaque année, au plus tard, pour l'exercice suivant.
-La requête doit être accompagnée d'un budget et de renseignements
+Art. 42) La demande de subside doit être présentée au Département de
+l’économie, de la sécurité et de la culture (ci-après: le département), service de
+la culture, jusqu'au 30 juin de chaque année, au plus tard, pour l'exercice
+suivant. La requête doit être accompagnée d'un budget et de renseignements
 permettant de déterminer si les critères d'octroi du subside cantonal sont
 remplis.
 
@@ -130,8 +129,8 @@ inséré au Recueil de la législation neuchâteloise.
 
 2
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013. Teneur selon A du 27 novembre
-2013 (FO 2013 N° 48) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
