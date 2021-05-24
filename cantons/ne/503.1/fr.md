@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "503.1"
 title: "Règlement d'administration des établissements et installations militaires du canton de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58430/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11048"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'administration des établissements et installations
 militaires du canton de Neuchâtel
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat, du 23 juin 19241);
@@ -37,7 +36,7 @@ b) les magasins de munitions et d'explosifs;
 c) les casernes et leurs dépendances;
 d) les places d'exercice et de tir.
 Art. 23) Placés sous le contrôle et la haute surveillance du chef du
-Département de la justice, de la sécurité et de la culture (ci-après: le
+Département de l’économie, de la sécurité et de la culture (ci-après: le
 département), les établissements et installations militaires du canton de
 Neuchâtel sont administrés par l'intendant des établissements et installations
 militaires de Colombier.
@@ -51,27 +50,25 @@ militaires du canton de Neuchâtel.
 Il est responsable de la bonne marche des divers services qui lui sont confiés
 et en exerce la surveillance générale ainsi que celle du personnel placé sous
 ses ordres.
+
+RLN IX 8
+1) RSN 152.100; actuellement L du 22 mars 1983
+2) RSN 152.510; actuellement L du 28 juin 1995
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+1
+
+503.1
 3
 
 En ce qui concerne la place d'armes de Colombier et tout ce qui en dépend, il
 représente l'autorité cantonale dans ses relations avec les autorités militaires
 de la Confédération ou avec des tiers.
-RLN IX 8
-1)
-RSN 152.100; actuellement L du 22 mars 1983
-2)
-RSN 152.510; actuellement L du 28 juin 1995
-3)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-1
-
-503.1
 4
 
 Il exécute ou fait exécuter tous les travaux incombant à l'intendance de
@@ -125,12 +122,7 @@ au tarif horaire augmenté de 25%.
 
 Les heures de travail supplémentaires accomplies le dimanche, un jour ou un
 demi-jour férié légal sont rétribuées au tarif horaire augmenté de 50%.
-Art. 8 1En cas de déplacement de service à l'intérieur du canton, le personnel
-a droit aux indemnités prévues pour le personnel de l'Etat.
-2
 
-En cas de déplacement de service à l'extérieur du canton, le personnel a droit
-aux indemnités fixées par le tarif fédéral.
 5)
 6)
 
@@ -140,6 +132,12 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RSN 152.511; actuellement R du 15 janvier 1996
 
 503.1
+Art. 8 1En cas de déplacement de service à l'intérieur du canton, le personnel
+a droit aux indemnités prévues pour le personnel de l'Etat.
+2
+
+En cas de déplacement de service à l'extérieur du canton, le personnel a droit
+aux indemnités fixées par le tarif fédéral.
 Art. 97) Le personnel d'exploitation peut être appelé par l'intendant des
 établissements et installations militaires de Colombier à effectuer n'importe
 quel travail découlant de l'administration des établissements et installations
@@ -166,10 +164,8 @@ Feuille officielle et sera inséré au Recueil de la législation neuchâteloise
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
-RLN II 614
-10)
-Abrogée par A du 24 mai 2006 (FO 2006 N° 39)
+9) RLN II 614
+10) Abrogée par A du 24 mai 2006 (FO 2006 N° 39)
 8)
 
 3
