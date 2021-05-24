@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.21"
 title: "Arrêté d'exécution concernant les ordonnances fédérales sur les chauffeurs OTR 1 et OTR 2"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/54259/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10198"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution concernant les ordonnances fédérales
 sur les chauffeurs OTR 1 et OTR 2
 
 Etat au
-er
-1 mai 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’ordonnance fédérale sur la durée du travail et du repos des conducteurs
@@ -35,9 +34,9 @@ l’économie publique et de la justice, de la santé et de la sécurité,
 arrête:
 
 Article premier4) Les autorités cantonales d’exécution des ordonnances
-fédérales sur les chauffeurs OTR 1 et OTR 2 sont le Département de la justice,
-de la sécurité et de la culture et le Département de l’économie et de l'action
-sociale (ci-après: DEAS).
+fédérales sur les chauffeurs OTR 1 et OTR 2 sont le Département de
+l’économie, de la sécurité et de la culture et le Département de l’emploi et de la
+cohésion sociale (ci-après: DECS).
 Art. 25) 1La police neuchâteloise est compétente pour procéder aux contrôles
 sur route (art. 23, al. 2 OTR 1 et art. 31, al. 2 OTR 2) en collaboration avec
 l'office des relations et des conditions de travail (ci-après: ORCT), rattaché au
@@ -51,32 +50,19 @@ a) contrôler l’installation des tachygraphes sur les véhicules décrits à l
 100 de l’ordonnance fédérale concernant les exigences techniques requises
 pour les véhicules routiers (OETV), du 19 juin 19957);
 
-o
-
-FO 1995 N 98
-1)
-RS 822.221
-2)
-RS 822.22
-3)
-RSN 152.100
-4)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+FO 1995 No 98
+1) RS 822.221
+2) RS 822.22
+3) RSN 152.100
+4) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-5)
-er
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006.
-Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-er
-1 août 2013 et modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017.
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-7)
-RS 741.41
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013 et de l’A portant modification de
+l’A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 25
+mai 2021 (FO 2021 N° 21), avec effet immédiat.
+5) Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006 et
+A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017
+6) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+7) RS 741.41
 
 1
 
@@ -84,7 +70,7 @@ RS 741.41
 b) prendre les mesures administratives nécessaires (art. 23/5 OTR 1 et 30
 OTR 2).
 Art. 48) 1L’exécution des autres dispositions des ordonnances fédérales sur
-les chauffeurs OTR 1 et OTR 2 incombe au DEAS par l'ORCT.
+les chauffeurs OTR 1 et OTR 2 incombe au DECS par l'ORCT.
 2
 
 L'ORCT est notamment chargé de:
@@ -102,7 +88,7 @@ OTR 2);
 d) faire des contrôles dans les entreprises occupant des conducteurs de
 véhicules mentionnés aux articles 3 OTR 1 et OTR 2 et s’il y a lieu de
 prendre les mesures nécessaires;
-e) présenter au DEAS (chaque année) et au Département fédéral de
+e) présenter au DECS (chaque année) et au Département fédéral de
 l’environnement, des transports, de l’énergie et de la communication (tous
 les deux ans) un rapport sur l’exécution des ordonnances OTR 1 et OTR 2.
 Art. 59) Sont portés à la connaissance de l'ORCT:
@@ -113,46 +99,31 @@ les poursuites pénales pour violation des dispositions des ordonnances
 OTR 1 et OTR 2 et pour violation des articles 100 et 219 OETV.
 Art. 610) Les communes ont la faculté d’édicter des prescriptions visant les
 conducteurs de taxis, conformément à l’article 25 OTR 2, sous réserve de
-l’approbation du DEAS et de l’Office fédéral des routes.
+l’approbation du DECS et de l’Office fédéral des routes.
 Art. 711) Les émoluments suivants sont perçus:
 Fr.
 
 a) vente d’un livret de travail .................................................................... 10.–
 b) attestation de dispense de remplir le registre de la durée du
 travail .................................................................................................. 30.–
-
-8)
-
-er
-
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006.
-Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-er
-1 août 2013 et modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-9)
-Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-er
-1 août 2013 et modifié par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-11)
-er
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006
-
-2
-
-811.21
 c) expertises, enquêtes et analyses au moyen d’instruments
 spéciaux à l’encontre de contrevenants ou lorsque des
 démarches rendues nécessaires par l’attitude du chauffeur ou
 de l’entreprise entraînent des travaux supplémentaires, par
+8)
+
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 er janvier 2006 et
+A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017
+9) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+10) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+11) Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 er janvier 2006
+
+2
+
+811.21
 heure de travail ................................................................................... 50.–
 Art. 812) 1Le chef de l'ORCT et l’inspecteur responsable des contrôles OTR
-sont assermentés par le chef du DEAS lors de leur entrée en fonction.
+sont assermentés par le chef du DECS lors de leur entrée en fonction.
 2
 
 Ils prêtent le serment suivant: « Je jure (ou je promets) de remplir fidèlement
@@ -177,18 +148,9 @@ neuchâteloise.
 12)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 3 mai 2017 (FO 2017 N° 18) avec
-er
-effet au 1 mai 2017
-13)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011.
-Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
-14)
-RSN 152.130
-15)
-RLN XI 341
+effet au 1er mai 2017
+13) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+14) RSN 152.130
+15) RLN XI 341
 
 3
