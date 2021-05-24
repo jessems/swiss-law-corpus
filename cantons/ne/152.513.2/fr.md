@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.2"
 title: "Arrêté concernant les obligations horaires liées à la fonction de chef de laboratoire, de chef de bureau de construction ou de bureau de calcul à la division supérieure de l'Ecole d'ingénieurs du canton de Neuchâtel ETS"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54544/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10247"
 format: "pdf"
 ---
@@ -17,12 +17,11 @@ novembre
 Arrêté
 concernant les obligations horaires liées à la fonction
 de chef de laboratoire, de chef de bureau de construction
-ou de bureau de calcul à la division supérieure
-de l'Ecole d'ingénieurs du canton de Neuchâtel ETS
+ou de bureau de calcul à la division supérieure de l'Ecole
+d'ingénieurs du canton de Neuchâtel ETS
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -54,16 +53,14 @@ l'enseignant;
 développement de l'école.
 
 RLN IX 87
-1)
-RSN 152.510; actuellement L du 28 juin 1995
-2)
-RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
+1) RSN 152.510; actuellement L du 28 juin 1995
+2) RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
 
 1
 
 152.513.2
-Art. 3 1L'enseignant se trouve dans l'établissement pour exercer l'ensemble
-de ces activités, à l'exception de préparation ou de correction de cours et
+Art. 3 1L'enseignant se trouve dans l'établissement pour exercer l'ensemble de
+ces activités, à l'exception de préparation ou de correction de cours et
 d'épreuves écrites pour lesquelles il peut choisir son lieu de travail.
 2
 
@@ -101,15 +98,15 @@ semestre d'été et de celui d'hiver, la moyenne entre ces deux nombres ne peut
 pas être inférieure à 15.
 3
 
-Le nombre des périodes d'enseignement n'excédera pas 23 dont, dans la
-règle, 10 périodes de laboratoire ou de construction.
-Art. 7 Un supplément de traitement équivalent à 4 heures annuelles (calculé
-à l'indice 23) est versé aux enseignants mentionnés à l'article premier.
+Le nombre des périodes d'enseignement n'excédera pas 23 dont, dans la règle,
+10 périodes de laboratoire ou de construction.
+Art. 7 Un supplément de traitement équivalent à 4 heures annuelles (calculé à
+l'indice 23) est versé aux enseignants mentionnés à l'article premier.
 Art. 8 Le présent arrêté entre en vigueur le 1er septembre 1982. Il abroge:
 a) l'arrêté du département de l'Instruction publique concernant les obligations
 horaires liées à la fonction de chef de laboratoire, de chef de bureau de
-construction ou de bureau de calcul à l'Ecole technique supérieure, du 4
-juillet 1972;
+construction ou de bureau de calcul à l'Ecole technique supérieure, du 4 juillet
+1972;
 b) l'arrêté du département de l'Instruction publique concernant les obligations
 horaires liées à la fonction de chef de laboratoire ou de chef de bureau de
 construction pour les professeurs de la division supérieure de l'Ecole
@@ -121,17 +118,18 @@ construction pour les professeurs de la division supérieure de l'Ecole
 Teneur selon A du 14 novembre 1984 (RLN X 401)
 
 152.513.2
-technique supérieure titulaires d'un diplôme d'ingénieur-technicien ETS, du
-6 février 1976.
-Art. 94) Le Département de l'éducation et de la famille est chargé de
-l'application du présent arrêté, qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+technique supérieure titulaires d'un diplôme d'ingénieur-technicien ETS, du 6
+février 1976.
+Art. 94) Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent arrêté, qui sera publié dans la Feuille officielle
+et inséré au Recueil de la législation neuchâteloise.
 
 4)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
