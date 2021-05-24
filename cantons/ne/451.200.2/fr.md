@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.2"
 title: "Règlement des études et des examens du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63390/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225871/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12078"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ des études et des examens du Conservatoire de musique
 neuchâtelois1)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20062);
@@ -62,9 +61,9 @@ Immatriculation
 
 Art. 4
 
-1
-
 L’immatriculation est unique et résulte de la première inscription.
+
+1
 
 2
 
@@ -75,12 +74,9 @@ semestres.
 
 Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
 2012-2013
-o
-FO 2007 N 97
-2)
-RSN 451.20
-3)
-Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
+FO 2007 No 97
+2) RSN 451.20
+3) Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
 2011-2012
 
 1
@@ -97,16 +93,16 @@ d'immatriculation.
 
 Elles sont prises en considération par la direction dans l'ordre de leur dépôt
 en fonction des places disponibles et du budget de l'établissement.
-3
-
 En déposant son inscription, l'élève peut émettre un vœu relatif au professeur
 dont il désire suivre les cours. La direction en tient compte dans la mesure du
 possible et communique sa décision à l'élève oralement ou par écrit.
-4
+3
 
 Lorsqu'une disposition du présent règlement fixe un âge limite, la condition est
 considérée comme remplie si l'élève atteint cet âge durant l'année scolaire
 pendant laquelle l’inscription a lieu. Il en va de même pour l’obtention d'un titre.
+4
+
 5
 
 Si la situation le permet, la direction peut accepter des inscriptions en cours
@@ -128,17 +124,17 @@ l'écolage pour toute l’année scolaire.
 S'il est empêché sans faute de sa part de suivre les cours pendant plus de
 trois semaines, la direction décide si et dans quelle mesure l'écolage peut être
 réduit.
-3
-
 Lorsque l'inscription est acceptée en cours d’année, la direction réduit
 équitablement le montant de l'écolage.
-4
+3
 
 L'inscription se renouvelle automatiquement d’année en année jusqu'à la fin
 des études de la section dans laquelle l'élève est inscrit. Si l'élève décide
 d'interrompre ses études avant l'obtention d'un titre final, il doit en aviser le
 secrétariat par écrit au plus tard le 15 juin. A défaut, il est tenu de payer
 l'écolage de l’année scolaire suivante.
+4
+
 5
 
 Abrogé.
@@ -189,10 +185,10 @@ d'examens font l'objet d'un règlement séparé.
 
 L'écolage est annuel; il est exigible en deux fois, au début de chaque
 semestre.
-3
-
 Le tarif AVS/AI, respectivement "chômeur", n’est applicable que sur remise
 d’une attestation authentifiée.
+3
+
 Equivalences
 
 Art. 11 1Sous réserve d'accords intercantonaux ou internationaux, la direction
@@ -204,7 +200,7 @@ Elle peut subordonner la reconnaissance d'un titre à la réussite d'un examen
 dont elle détermine le contenu et les modalités.
 Examens
 
-Art. 12)7 1Les sessions d'examen ont lieu selon un calendrier établi par la
+Art. 127) 1Les sessions d'examen ont lieu selon un calendrier établi par la
 direction.
 2
 
@@ -230,22 +226,17 @@ La direction décide si et dans quel délai le programme des examens doit lui
 être soumis.
 7
 
-Le Département de l'éducation et de la famille (ci-après: le département) peut
-déléguer un expert à n'importe quel examen, afin de s'assurer que celui-ci se
-déroule conformément au règlement. Cet expert a une voix consultative, à
-moins qu'il ne fasse partie du jury à un autre titre également.
+Le Département de la formation, de la digitalisation et des sports (ci-après: le
+département) peut déléguer un expert à n'importe quel examen, afin de
+s'assurer que celui-ci se déroule conformément au règlement. Cet expert a une
+voix consultative, à moins qu'il ne fasse partie du jury à un autre titre
+également.
 Présence de tiers
 aux leçons
 
 Art. 13 Les cours et les leçons ne sont pas publics; les parents et les tiers
 peuvent cependant y assister avec l'autorisation du professeur.
 
-Circonstances
-particulières
-
-Art. 14 Pour tenir équitablement compte de circonstances particulières, la
-direction peut déroger aux dispositions du présent règlement après avoir
-consulté le professeur concerné. En cas d'urgence, elle statue seule et informe
 6)
 
 7)
@@ -253,13 +244,20 @@ consulté le professeur concerné. En cas d'urgence, elle statue seule et inform
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
 
 451.200.2
+Circonstances
+particulières
+
+Art. 14 Pour tenir équitablement compte de circonstances particulières, la
+direction peut déroger aux dispositions du présent règlement après avoir
+consulté le professeur concerné. En cas d'urgence, elle statue seule et informe
 la commission du Conservatoire de musique neuchâtelois et le professeur
 concerné de sa décision dans les meilleurs délais.
 
@@ -328,28 +326,27 @@ interne ou externe au Conservatoire.
 Un élève ne peut être admis en degré supérieur que s'il est porteur d'un
 certificat de fin d'études non professionnelles ou s'il a réussi un examen
 d'entrée dans une haute école de musique.
-b) Limites d'âge
-
-Art. 1711)
 
 8)
 
-1
-
-Les limites d’âge pour être admis sont fixées à:
-
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
-9)
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
+9) Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
 2012-2013
-10)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
+10) Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
 N° 15) avec effet au début de l'année scolaire 2012-2013
 
 4
 
 451.200.2
+b) Limites d'âge
+
+Art. 1711)
+
+Les limites d’âge pour être admis sont fixées à:
+
+1
+
 a) 17 ans en degré élémentaire;
 b) 20 ans en degré moyen;
 c) 23 ans en degré secondaire I;
@@ -406,26 +403,22 @@ pause du degré élémentaire au degré secondaire 2.
 La direction peut organiser à chaque changement de degré des contrôles de
 langage musical à l'intention des élèves qui ont été dispensés de suivre le
 cours.
-5
-
 En degré terminal, l’élève suit encore un cours de deux ans.
 
+5
 6
 
 En degré préprofessionnel, le cursus complet de langage musical comprend 6
 semestres de solfège, 4 semestres d'harmonie ainsi qu’un cours de
 déchiffrage de 2 semestres.
-
 11)
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
-12)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19), A du 27 juin 2011 (FO 2011 N° 26) avec
+12) Teneur selon A du 13 mai 2009 (FO 2009 N° 19), A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012 et teneur selon A du 4 avril 2012 (FO 2012 N°
 15) avec effet au début de l'année scolaire 2012-2013
-13)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
+13) Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
 N° 15) avec effet au début de l'année scolaire 2012-2013
 
 5
@@ -436,9 +429,9 @@ N° 15) avec effet au début de l'année scolaire 2012-2013
 Les élèves qui ont déjà suivi une formation en langage musical sont évalués
 en début d’année et classés de manière adéquate selon entente entre
 professeur et direction.
-8
-
 Il n’y a pas de langage musical imposé en degré supérieur.
+
+8
 
 Examens de
 passage
@@ -492,12 +485,12 @@ jury composé conformément à l'article 20, alinéa 3.
 
 Si l'élève échoue à l'examen intermédiaire, il peut se représenter l'année
 suivante. Dans ce cas, il doit réussir l'examen final au premier essai.
-3
-
 Une année après la réussite de cet examen, l’élève se présente à un examen
 final qui se déroule devant un jury composé de deux experts étrangers au
 Conservatoire et du directeur ou de son remplaçant. Le professeur assiste
 avec voix consultative.
+3
+
 4
 
 Lorsque l'élève a réussi l'examen final, il reçoit un certificat supérieur d'études
@@ -511,6 +504,7 @@ préprofessionnelles
 
 Art. 2317)
 examen.
+
 14)
 
 1
@@ -519,10 +513,8 @@ A son entrée en degré préprofessionnel, l'élève est soumis à un
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
-15)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
-16)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+15) Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+16) Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 
 6
 
@@ -610,10 +602,8 @@ leçon
 Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
 N° 15) avec effet au début de l'année scolaire 2012-2013
-19)
-Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
-20)
-Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
+19) Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
+20) Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
 2011-2012
 18)
 
@@ -674,11 +664,8 @@ neuchâtelois, du 26 juin 200323).
 21)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°
-er
-51) avec effet au 1 janvier 2011
-22)
-RSN 152.130
-23)
-FO 2003 N° 50
+51) avec effet au 1er janvier 2011
+22) RSN 152.130
+23) FO 2003 N° 50
 
 8
