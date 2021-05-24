@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.111"
 title: "Règlement d'organisation de la commission tripartite chargée de l'observation du marché du travail"
 lang: "fr"
-version: "2017-11-01"
-source: "https://www.lexfind.ch/tolv/57887/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10954"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la commission tripartite chargée de l'observation du
 marché du travail
 
 Etat au
-1er novembre 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'accord entre, d'une part, la Confédération suisse et, d'autre part, la
@@ -57,24 +57,14 @@ et de douze membres.
 Elle peut inviter d'autres personnes à participer aux séances en fonction de
 l'ordre du jour.
 
-o
-
-FO 2004 N 43
-1)
-RS 0.142.112.681
-2)
-RS 0.632.31
-3)
-RS 823.20
-4)
-RS 210
-5)
-RS 221.215.311
-6)
-RSN 813.10
-7)
-er
-Teneur selon A du 25 octobre 2017 (RSN 813.100.0; FO 2017 N° 43) avec effet au 1
+FO 2004 No 43
+1) RS 0.142.112.681
+2) RS 0.632.31
+3) RS 823.20
+4) RS 210
+5) RS 221.215.311
+6) RSN 813.10
+7) Teneur selon A du 25 octobre 2017 (RSN 813.100.0; FO 2017 N° 43) avec effet au 1 er
 novembre 2017
 
 1
@@ -228,9 +218,7 @@ et d'autres sources.
 8)
 9)
 
-er
-
-Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 novembre 2013
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 er novembre 2013
 RSN 152.72
 
 3
@@ -275,7 +263,7 @@ Le secrétaire et un représentant du service juridique assistent aux séances.
 Financement
 
 Art. 1810) 1Le financement de la commission est assuré par le Conseil d'Etat,
-sur la base d'un budget annuel du Département de l'économie et de l'action
+sur la base d'un budget annuel du Département de l’emploi et de la cohésion
 sociale (ci-après: le département).
 2
 
@@ -299,7 +287,8 @@ neuchâteloise.
 
 4
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
