@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.103"
 title: "Arrêté relatif aux programmes Sports-Arts-Etudes et Sport-Elite dans l'enseignement postobligatoire (SAE-PO)"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/64661/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12434"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux programmes Sports-Arts-Etudes et Sport-Elite
 dans l'enseignement postobligatoire (SAE-PO)1)
 
 Etat au
-17 août 2015
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19842);
@@ -66,14 +66,10 @@ sur la base des préavis des directions.
 1)
 
 Rectification du titre dans FO 2015 N° 16
-o
-FO 2015 N 15
-2)
-RSN 410.131
-3)
-RSN 414.10
-4)
-RSN 417.10
+FO 2015 No 15
+2) RSN 410.131
+3) RSN 414.10
+4) RSN 417.10
 
 1
 
@@ -88,9 +84,9 @@ Elle se prononce également sur les questions particulières, que lui soumet le
 service des formations postobligatoires et de l'orientation (ci-après: le service).
 Organisation
 
-Art. 3 1Les membres de la commission d'évaluation sont désignés par le
-Département de l'éducation et de la famille (ci-après: le département) au début
-de chaque période administrative.
+Art. 35) 1Les membres de la commission d'évaluation sont désignés par le
+Département de la formation, de la digitalisation et des sports (ci-après: le
+département) au début de chaque période administrative.
 2
 
 Le service confie en alternance à chaque établissement la convocation et le
@@ -142,16 +138,22 @@ d) des mesures d'information générale sur la pratique sportive et artistique.
 Un membre de direction est délégué à la coordination, à l'organisation ainsi
 qu'au suivi pédagogique.
 Conditions-cadres
+5)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
+417.103
 Art. 7 1Le service édicte des conditions-cadres du SAE et du SE, portant
 notamment sur les conditions d'admission, sur les droits en matière
 d'aménagements horaires et de dispenses, ainsi que sur les obligations
-particulières des personnes en formation bénéficiaires, cas échéant de leur
+particulières des personnes en formation bénéficiaires, cas échéant de leurs
 représentants légaux.
-
-417.103
 2
 
 Les directions des écoles concernées réglementent les conditions de retrait
@@ -216,13 +218,14 @@ Lorsque leur niveau sportif et/ou leur discipline l'exigent, ils peuvent être
 autorisés par le service à suivre leur formation SAE ou SE dans un autre
 canton conformément aux conventions intercantonales en vigueur, sur préavis
 du service cantonal des sports.
-Conditions
-
-Art. 13 Les critères sportifs sont définis par le service cantonal des sports.
 
 3
 
 417.103
+Conditions
+
+Art. 13 Les critères sportifs sont définis par le service cantonal des sports.
+
 Admission
 
 Art. 14 1La décision d'admission prend en compte les résultats scolaires, le
@@ -236,14 +239,14 @@ Recours
 
 Art. 15 Les décisions de la commission d'évaluation sont susceptibles de
 recours au département. La procédure est régie par la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19795).
+juridiction administratives (LPJA), du 27 juin 19796).
 
 CHAPITRE 6
 Entrée en vigueur
 Art. 16 Le présent arrêté entre en vigueur au 17 août 2015. Il est publié dans
 la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-5)
+6)
 
 4
 
