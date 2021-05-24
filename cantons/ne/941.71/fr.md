@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.71"
 title: "Règlement d'exécution de la loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/63007/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11981"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution de la loi sur la prostitution et la pornographie
 (RELProst)
 
 État au
-er
-1 mai 2017
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la prostitution et la pornographie (LProst), du 30 août 20161) ;
@@ -32,7 +31,7 @@ CHAPITRE PREMIER
 Organisation
 Organisation
 
-Article premier2) 1Le Département de l'économie et de l'action sociale (ciaprès : le département) est chargé de l'application de la loi.
+Article premier2) 1Le Département de l’emploi et de la cohésion sociale (ciaprès : le département) est chargé de l'application de la loi.
 2
 
 L'office des relations et des conditions de travail, rattaché au service de
@@ -60,26 +59,25 @@ Ses membres sont indemnisés conformément à l'arrêté concernant les
 indemnités de présence et de déplacement des membres des commissions
 administratives, consultatives, d'examens ou d'experts, du 26 décembre
 19723).
+
+FO 2016 No 50
+1) RSN 941.70
+2) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017. La désignation
+du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N°
+31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+3) RSN 152.72
+
+1
+
+941.71
 3
 
 Elle peut faire appel à des représentants d'autres services ou entités
 administratives, voire à des personnes externes pour l'étude de questions
 particulières.
-
-o
-
-FO 2016 N 50
-1)
-RSN 941.70
-2)
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-3)
-RSN 152.72
-
-1
-
-941.71
 2. fonctionnement
 
 Art. 34) 1La cellule de coordination est présidée par le chef de l’office et son
@@ -108,8 +106,7 @@ visible. L’ORCT établit la liste du matériel devant être mis à disposition
 
 Établissements
 Art. 6 Le fait qu'une activité de prostitution est exercée dans les locaux d’un
-publics spécialisés
-établissement public spécialisé doit être clairement reconnaissable depuis
+publics spécialisés établissement public spécialisé doit être clairement reconnaissable depuis
 1. signalisation
 l'extérieur du bâtiment. L'indication que l'accès est interdit aux mineurs doit
 des
@@ -162,14 +159,10 @@ après la cessation de l'activité. Elles doivent ensuite être détruites.
 
 2
 
-er
-
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017
 RSN 941.01
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
 
 941.70
 CHAPITRE 3
@@ -244,23 +237,13 @@ Le montant des émoluments fait l'objet d'un arrêté spécial.
 Les émoluments perçus par le service de la consommation et des affaires
 vétérinaires dans le cadre de la procédure d'octroi des autorisations des
 établissements publics sont réservés.
-
 8)
 
-er
-
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-10)
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-11)
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-12)
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017
+10) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+11) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+12) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
 9)
 
 3
