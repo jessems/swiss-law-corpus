@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.104"
 title: "Règlement de la Caisse cantonale de compensation"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64726/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12457"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 de la Caisse cantonale de compensation
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre
@@ -48,38 +47,22 @@ sur la proposition du conseiller d'Etat, chef du département de l'Industrie,
 arrête:
 
 RLN IV 628
-1)
-RS 831.10
-2)
-RS 831.101
-3)
-RS 831.20
-4)
-RS 831.201
-5)
-RS 834.1
-6)
-RS 834.11
-7)
-RS 836.1
-8)
-RS 836.11
-9)
-Actuellement L du 6 octobre 1993 (RSN 820.10)
-10)
-RLN IV 523; actuellement L du 10 novembre 1999 (RSN 820.301)
-11)
-RLN IV 523; actuellement R du 13 décembre 2000 (RSN 820.301)
-12)
-RLN IV 453
-13)
-RLN IV 538
-14)
-RLN III 265; actuellement L du 23 juin 1997 (RSN 910.1)
-15)
-RLN III 295; actuellement R du 17 décembre 1997 (RSN 822.201)
-16)
-RLN IV 633; actuellement R du 21 décembre 1988 (RSN 822.31)
+1) RS 831.10
+2) RS 831.101
+3) RS 831.20
+4) RS 831.201
+5) RS 834.1
+6) RS 834.11
+7) RS 836.1
+8) RS 836.11
+9) Actuellement L du 6 octobre 1993 (RSN 820.10)
+10) RLN IV 523; actuellement L du 10 novembre 1999 (RSN 820.301)
+11) RLN IV 523; actuellement R du 13 décembre 2000 (RSN 820.301)
+12) RLN IV 453
+13) RLN IV 538
+14) RLN III 265; actuellement L du 23 juin 1997 (RSN 910.1)
+15) RLN III 295; actuellement R du 17 décembre 1997 (RSN 822.201)
+16) RLN IV 633; actuellement R du 21 décembre 1988 (RSN 822.31)
 
 1
 
@@ -92,7 +75,7 @@ son siège à Neuchâtel.
 2
 
 La Caisse est placée sous la surveillance du Conseil d'Etat, au nom duquel
-agit le Département de l'économie et de l'action sociale (ci-après: le
+agit le Département de l’emploi et de la cohésion sociale (ci-après: le
 département).
 3
 
@@ -122,33 +105,25 @@ la centrale de compensation.
 
 Le directeur est chargé de l'administration de la Caisse.
 
-3
-
 Il la représente auprès de l’administration fédérale, des agences et des tiers.
 En son absence, la caisse est représentée par son remplaçant, membre de la
 direction. Le directeur peut conférer par délégation de compétence le droit de
 signature aux collaborateurs qu’il désigne.
+3
 
 17)
 
-er
-
-Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009. Dans tout le
-texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant
-les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet
-er
-2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-18)
-Teneur selon A du 19 décembre 1972 (RLN V 216) et A du 27 août 2008 (FO 2008 N° 41)
-er
-avec effet au 1 janvier 2009
-19)
-FO 1999 N° 89; actuellement L du 6 novembre 2007 (RSN 820.30)
-20)
-RSN 822.10
-21)
-er
-Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009 et A du 12
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+18) Teneur selon A du 19 décembre 1972 (RLN V 216) et A du 27 août 2008 (FO 2008 N° 41)
+avec effet au 1er janvier 2009
+19) FO 1999 N° 89; actuellement L du 6 novembre 2007 (RSN 820.30)
+20) RSN 822.10
+21) Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009 et A du 12
 mai 2010 (FO 2010 N° 20)
 
 2
@@ -206,14 +181,9 @@ indépendante et personnes n'exerçant aucune activité lucrative, sont tenus de
 participer aux frais d'administration par le paiement d'une cotisation spéciale,
 22)
 
-er
-
-Introduit par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-er
-Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-24)
-er
-Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
+Introduit par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1er janvier 2009
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009
+24) Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009
 23)
 
 3
@@ -250,15 +220,10 @@ mai 201028), a été approuvé par le Département fédéral de l'intérieur le 
 
 25)
 
-er
-
-Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-er
-Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
-27)
-FO 2008 N° 41
-28)
-FO 2010 N° 20
+Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009
+Abrogé par A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 er janvier 2009
+27) FO 2008 N° 41
+28) FO 2010 N° 20
 26)
 
 4
