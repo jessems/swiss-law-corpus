@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.3"
 title: "Arrêté concernant l'intervention artistique pour les bâtiments édifiés ou rénovés par l'Etat"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/60196/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11387"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ juillet
 Arrêté
 concernant l'intervention artistique pour les bâtiments
 édifiés ou rénovés par l'Etat
+
+Etat au
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'encouragement des activités culturelles, du 25 juin 19911);
@@ -80,12 +83,8 @@ L'éventuel surplus reste dans la caisse générale de l'Etat.
 
 La sous-commission d'intervention artistique est chargée de veiller au respect
 du présent arrêté.
-
-o
-
-FO 2015 N 27
-1)
-RSN 451.01
+FO 2015 No 27
+1) RSN 451.01
 
 1
 
@@ -142,10 +141,10 @@ Entretien des
 
 Art. 9 1Le Département des finances et de la santé est responsable de
 l'entretien des œuvres d'art relevant du patrimoine immobilier.
+Le Département de l’économie, de la sécurité et de la culture3) est
+responsable de l'entretien des œuvres d'art relevant du patrimoine mobilier.
 2
 
-Le Département de la justice, de la sécurité et de la culture est responsable
-de l'entretien des œuvres d'art relevant du patrimoine mobilier.
 Pérennité des
 œuvres d'art
 
@@ -153,33 +152,37 @@ Art. 10 1Si les circonstances l'exigent, notamment lorsque le bâtiment qui a
 donné lieu à une intervention artistique est vendu, détruit ou transformé de
 telle manière que l'œuvre n'y trouve plus sa place, l'œuvre peut être déplacée
 ou détruite.
-2
-
-La loi fédérale sur le droit d'auteur et les droits voisins (LDA), du 9 octobre
-19923), est réservée.
 2)
 3)
 
 2
 
 RSN 152.72
-RS 231.1
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat
 
 720.3
-3
+2
 
+La loi fédérale sur le droit d'auteur et les droits voisins (LDA), du 9 octobre
+19924), est réservée.
 Une documentation sur l'œuvre sera constituée et conservée par le service de
 la culture.
+3
+
 Abrogation
 
 Art. 11 L'arrêté concernant la décoration artistique de bâtiments officiels, du 5
-septembre 19784), est abrogé.
+septembre 19785), est abrogé.
 
 Autorité
 compétente
 
 Art. 12 Le Département des finances et de la santé ainsi que le Département
-de la justice, de la sécurité et de la culture sont chargés de l'application du
+de l’économie, de la sécurité et de la culture sont chargés de l'application du
 présent arrêté.
 
 Entrée en vigueur
@@ -197,7 +200,9 @@ Il sera publié dans la Feuille officielle et inséré au Recueil systématique 
 législation neuchâteloise.
 
 4)
+5)
 
+RS 231.1
 RLN VII 93
 
 3
