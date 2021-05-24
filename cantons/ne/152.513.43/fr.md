@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.43"
 title: "Arrêté concernant la détermination de la charge de travail des enseignants de l'école santé-social Pierre-Coullery"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/61513/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11626"
 format: "pdf"
 ---
@@ -18,13 +18,16 @@ Arrêté
 concernant la détermination de la charge de travail des
 enseignants de l'école santé-social Pierre-Coullery
 
+Etat au
+25 mai 2021
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20051);
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19952);
-vu le règlement général d'application de la loi sur le statut de la fonction
-publique dans l'enseignement (RSten), du 21 décembre 20053);
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation et de la famille,
+vu le règlement général d'application de la loi sur le statut de la fonction publique
+dans l'enseignement (RSten), du 21 décembre 20053);
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation
+et de la famille,
 arrête:
 
 Champ
@@ -37,21 +40,21 @@ Charge annualisée Art. 2
 
 1
 
-Les obligations des enseignants s'inscrivent dans le cadre d'une
-charge annualisée et sont précisées dans une feuille de charge annuelle.
+Les obligations des enseignants s'inscrivent dans le cadre d'une charge
+annualisée et sont précisées dans une feuille de charge annuelle.
 2
 
-La charge annualisée des membres du corps enseignant à plein-temps
-s'élève à 2150 périodes.
+La charge annualisée des membres du corps enseignant à plein-temps s'élève
+à 2150 périodes.
 3
 
 Une différence de plus ou moins 100 périodes peut être reportée à l'année
 suivante.
 Feuille de charge
 
-Art. 3 Une feuille de charge annuelle est établie pour chaque membre du
-corps enseignant; elle regroupe les différentes tâches et missions dans les
-catégories suivantes:
+Art. 3 Une feuille de charge annuelle est établie pour chaque membre du corps
+enseignant; elle regroupe les différentes tâches et missions dans les catégories
+suivantes:
 a) Enseignement;
 b) Enseignement expérientiel;
 c) Tâches d'encadrement;
@@ -67,22 +70,17 @@ a) Enseignement
 
 Coefficient 2
 
-Pour l'enseignement frontal, une période de
-préparation/corrections est ajoutée à chaque période de
-cours dispensée.
-o
-
-FO 2015 N 20
-1)
-RSN 414.10
-2)
-RSN 152.510
-3)
-RSN 152.513
+FO 2015 No 20
+1) RSN 414.10
+2) RSN 152.510
+3) RSN 152.513
 
 1
 
 152.513.43
+Pour l'enseignement frontal, une période de
+préparation/corrections est ajoutée à chaque période de
+cours dispensée.
 b) Enseignement expérientiel
 
 Coefficient 1
@@ -135,8 +133,8 @@ travail déposé
 
 14 périodes
 
-Procédures de qualification – Entretien professionnel,
-par étudiant
+Procédures de qualification – Entretien professionnel, par
+étudiant
 
 2 périodes
 
@@ -163,26 +161,34 @@ d'enseignement expérientiel sont attribuées au cas par
 cas par la direction.
 Décharges
 
-Art. 5 1Le personnel enseignant est déchargé par l'autorité scolaire
+Art. 54) 1Le personnel enseignant est déchargé par l'autorité scolaire
 compétente de 2 centièmes de la charge annuelle globale dès l'âge de 55 ans
+
+4)
+
+2
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+
+152.513.43
 révolus et de 10 centièmes de la charge annuelle globale dès l'âge de 60 ans
 révolus.
 2
 
-Les décharges en lien avec la formation pédagogique sont octroyées selon
-les directives du Département de l'éducation et de la famille.
+Les décharges en lien avec la formation pédagogique sont octroyées selon les
+directives du Département de la formation, de la digitalisation et des sports.
 3
 
 Les dispositions du RSten concernant les décharges demeurent applicables.
 
-2
-
-152.513.43
 Enseignement
 dans les filières
 
 Art. 6 Le personnel enseignant peut être tenu de donner une part
-d'enseignement dans les différentes filières de formation de l'école santésocial Pierre-Coullery.
+d'enseignement dans les différentes filières de formation de l'école santé-social
+Pierre-Coullery.
 
 Droit applicable
 
@@ -192,7 +198,7 @@ fonction publique et des enseignants sont pour le surplus applicables.
 Abrogation
 
 Art. 8 Le présent arrêté remplace et abroge l'arrêté concernant l'engagement
-des enseignants du Centre Pierre-Coullery, du 9 juin 20044).
+des enseignants du Centre Pierre-Coullery, du 9 juin 20045).
 
 Entrée en vigueur
 
@@ -209,11 +215,13 @@ Il fera l'objet d'une publication dans la Feuille officielle.
 
 3
 
-Le Département de l'éducation et de la famille, par le service des formations
-postobligatoires et de l'orientation, est chargé de son application.
+Le Département de la formation, de la digitalisation et des sports, par le service
+des formations postobligatoires et de l'orientation, est chargé de son application.
 
-4)
+5)
 
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
 FO 2004 N° 50
 
 3
