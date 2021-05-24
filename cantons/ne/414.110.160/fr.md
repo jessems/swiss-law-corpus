@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.160"
 title: "Règlement de la filière de formation post-diplôme ES Formation à la direction d'institution de l'enfance"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64296/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208645/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12310"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la filière de formation post-diplôme ES Formation à la
 direction d'institution de l'enfance
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le conseiller d'Etat chef du Département de l'éducation de la culture et des
 sports,
@@ -67,15 +66,10 @@ formation
 Art. 4 1L'intégration à la formation est possible après un entretien individuel
 du responsable de la formation avec le candidat ou la candidate portant sur:
 
-o
-
-FO 2011 N 36
-1)
-RS 412.10
-2)
-RSN 414.10
-3)
-RS 412.101.61
+FO 2011 No 36
+1) RS 412.10
+2) RSN 414.10
+3) RS 412.101.61
 
 1
 
@@ -398,8 +392,8 @@ Voies de recours
 
 Art. 274) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours,
-auprès du Département de l'éducation et de la famille, puis auprès du Tribunal
-cantonal, Cour de droit public.
+auprès du Département de la formation, de la digitalisation et des sports, puis
+auprès du Tribunal cantonal, Cour de droit public.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -424,7 +418,8 @@ systématique de la législation neuchâteloise.
 6
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RSN 152.130
