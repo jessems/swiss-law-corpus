@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.12"
 title: "Arrêté concernant l'enseignement à temps partiel au cours des sept premières années de la scolarité obligatoire"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/55226/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10397"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'enseignement à temps partiel au cours des
 sept premières années de la scolarité obligatoire1)
 
 Etat au
-er
-1 août 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -51,40 +50,29 @@ Procédure d'engagement
 Bénéficiaires
 
 Art. 25) Peut solliciter un enseignement à temps partiel toute personne
-porteuse des titres exigés par la loi sur l'organisation scolaire (LOS), du 28
-mars 19846).
+porteuse des titres exigés par la loi sur l'organisation scolaire (LOS), du 28 mars
+19846).
 
 Décision de
 l'autorité
 
-Art. 37) 1La décision d'octroi du statut d'enseignant à temps partiel relève de
-la compétence de l'autorité d'engagement.
+Art. 37) 1La décision d'octroi du statut d'enseignant à temps partiel relève de la
+compétence de l'autorité d'engagement.
 2
 
-Dans chaque cas, la direction d'école, où à défaut le service de
-l'enseignement obligatoire, donne son préavis.
+Dans chaque cas, la direction d'école, où à défaut le service de l'enseignement
+obligatoire, donne son préavis.
 
 1)
 
-er
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 RLN XIV 386
-2)
-RSN 152.510; actuellement L du 28 juin 1995
-3)
-RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
-4)
-er
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
-5)
-er
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
-6)
-RSN 410.10
-7)
-er
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
+2) RSN 152.510; actuellement L du 28 juin 1995
+3) RSN 152.513.0; actuellement R du 21 décembre 2005 (RSN 152.513)
+4) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
+5) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
+6) RSN 410.10
+7) Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
 
 1
 
@@ -94,8 +82,8 @@ Conditions
 Conditions
 générales
 
-Art. 4 1L'autorisation d'enseigner à temps partiel ne doit porter aucun
-préjudice aux élèves.
+Art. 4 1L'autorisation d'enseigner à temps partiel ne doit porter aucun préjudice
+aux élèves.
 2
 
 Elle est subordonnée au maintien d'une unité d'action pédagogique.
@@ -106,8 +94,8 @@ semblables.
 2
 
 Cet engagement porte notamment sur les objectifs et l'organisation du travail,
-l'appréciation du travail scolaire des élèves, la communication des résultats
-aux parents, la responsabilité à l'égard des autorités scolaires.
+l'appréciation du travail scolaire des élèves, la communication des résultats aux
+parents, la responsabilité à l'égard des autorités scolaires.
 
 CHAPITRE 4
 Statut des enseignants à temps partiel
@@ -158,14 +146,9 @@ caisse de pensions sont applicables au personnel enseignant à temps partiel.
 
 8)
 
-er
-
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
-er
-Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
-10)
-er
-Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 er août 2011
+10) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
 9)
 
 2
@@ -181,9 +164,9 @@ remplace l'arrêté concernant l'enseignement à mi-temps, du 19 décembre
 
 Application
 
-Art. 1212) Le Département de l'éducation et de la famille est chargé de son
-application. Les enseignants nommés à mi-temps demeurent au bénéfice de la
-situation acquise.
+Art. 1212) Le Département de la formation, de la digitalisation et des sports est
+chargé de son application. Les enseignants nommés à mi-temps demeurent au
+bénéfice de la situation acquise.
 
 Publication
 
@@ -196,7 +179,8 @@ Recueil de la législation neuchâteloise.
 RLN X 71
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+(FO 2013 N° 31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO
+2021 N° 21), avec effet immédiat.
 
 3
