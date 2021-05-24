@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.5"
 title: "Règlement relatif à l'interdiction de fumer dans les locaux de l'administration de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/191991/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12032"
 format: "pdf"
 ---
@@ -19,22 +19,21 @@ relatif à l'interdiction de fumer dans les locaux de
 l'administration de la République et Canton de Neuchâtel
 
 Etat au
-1er octobre 2020
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (loi
-sur le travail), du 13 mars 19641);
+vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (loi sur
+le travail), du 13 mars 19641);
 vu l'article 19 de l'ordonnance fédérale 3 relative à la loi sur le travail (OLT 3),
 du 18 août 19932);
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
 (LCE), du 22 mars 19833);
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19954);
 vu la loi de santé (LS), du 6 février 19955);
-vu les motions déposées par des députés au Grand Conseil visant à protéger
-la population de la fumée passive (04.178; 05.157; 05.158) et l'initiative
-populaire déposée le 13 décembre 2006, intitulée "Fumée passive et santé";
-vu les connaissances actuelles sur la nocivité de l'exposition à la fumée
-passive;
+vu les motions déposées par des députés au Grand Conseil visant à protéger la
+population de la fumée passive (04.178; 05.157; 05.158) et l'initiative populaire
+déposée le 13 décembre 2006, intitulée "Fumée passive et santé";
+vu les connaissances actuelles sur la nocivité de l'exposition à la fumée passive;
 sur la proposition des conseillers d'Etat, chefs du Département de la santé et
 des affaires sociales et du Département de la justice, de la sécurité et des
 finances,
@@ -48,8 +47,8 @@ personnel de l'Etat défini par la loi sur le statut de la fonction publique (LS
 nocives de la fumée passive.
 2
 
-Il tend également à permettre une cohabitation harmonieuse entre le
-personnel fumeur et non fumeur.
+Il tend également à permettre une cohabitation harmonieuse entre le personnel
+fumeur et non fumeur.
 3
 
 Dans ce cadre, il est fait appel à la responsabilité individuelle et collective.
@@ -65,6 +64,8 @@ L’interdiction de fumer concerne:
 
 2
 
+- les produits du tabac et produits contenant des succédanés de tabac destinés
+à être fumés, tels que définis par la législation fédérale sur le tabac;
 FO 2007 No 47
 1) RS 822.11
 2) RS 822.113
@@ -76,9 +77,6 @@ FO 2007 No 47
 1
 
 152.511.5
-- les produits du tabac et produits contenant des succédanés de tabac
-destinés à être fumés, tels que définis par la législation fédérale sur le
-tabac;
 - les cigarettes électroniques (e-cigarettes) et les produits similaires.
 3
 
@@ -93,14 +91,11 @@ d'hébergement de longue durée, en ce qui concerne les espaces à caractère
 privatif (cellule ou chambre individuelle).
 
 Utilisation des
-Art. 4
-pauses pour fumer
+Art. 4 Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à
+pauses pour fumer l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités
 
-Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à
-l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités
 administratives et les directeurs des établissements cantonaux d'enseignement
 public peuvent décider des modalités.
-
 Mesures
 d'accompagnement
 
@@ -118,11 +113,10 @@ Encouragement
 
 Art. 7 L'Etat encourage notamment les communes, les établissements et
 autres institutions de droit public ou reconnus d'utilité publique, et plus
-généralement toutes les entreprises qui occupent du personnel et accueillent
-du public, à le suivre dans la démarche prévue dans le cadre du présent
-règlement.
+généralement toutes les entreprises qui occupent du personnel et accueillent du
+public, à le suivre dans la démarche prévue dans le cadre du présent règlement.
 Art. 87) Le Département des finances et de la santé ainsi que le Département
-de la justice, de la sécurité et de la culture sont chargés de l'exécution du
+de l’économie, de la sécurité et de la culture sont chargés de l'exécution du
 présent arrêté et de veiller en particulier à son respect.
 
 Entrée en vigueur
@@ -143,5 +137,7 @@ neuchâteloise.
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
