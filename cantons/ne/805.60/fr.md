@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.60"
 title: "Règlement d'exécution de la législation fédérale sur la protection contre les substances et les préparations dangereuses"
 lang: "fr"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/188096/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226208/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12106"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ de la législation fédérale sur la protection contre
 les substances et les préparations dangereuses (RChim)
 
 Etat au
-1er avril 2020
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection contre les substances et les préparations
 dangereuses (loi sur les produits chimiques, LChim), du 15 décembre 20001),
-et ses ordonnances d’application, notamment l’ordonnance sur les produites
+et ses ordonnances d’application, notamment l’ordonnance sur les produits
 chimiques (OChim), du 18 mai 20052), et l’ordonnance concernant la mise sur
 le marché et l’utilisation des produits biocides (OPBio), du 18 mai 20053);
 vu la loi fédérale sur la protection de l’environnement (LPE), du 7 octobre
@@ -93,13 +93,13 @@ Art. 310) 1Le Département du développement territorial et de l'environnement
 (DDTE) est compétent, par l’office phytosanitaire (OPHY) de son service de
 l’agriculture (SAGR), pour le contrôle des dispositions relatives à l’application
 des produits phytosanitaires en agriculture et horticulture productive;
-2
-
-Le Département de l'économie et de l'action sociale (DEAS) est compétent,
+Le Département de l’emploi et de la cohésion sociale (DECS) est compétent,
 par son service de l'emploi, pour le contrôle des dispositions relatives à la
 sécurité et à la santé des travailleurs découlant de la législation fédérale sur le
 travail dans l’industrie, l’artisanat et le commerce, d’une part, sur l’assuranceaccident, d’autre part, dans les entreprises et les établissements
 d’enseignement lors de l’utilisation de substances ou préparations.
+2
+
 Coordination
 
 Art. 411) 1Le SENE est l’organe cantonal de coordination, y compris dans les
@@ -134,21 +134,24 @@ Recours
 Art. 613) Les décisions des services et offices peuvent faire l’objet d’un
 recours hiérarchique au département et les décisions de ce dernier au Tribunal
 cantonal conformément à la loi sur l’organisation du Conseil d’Etat et de
-l’administration cantonale (LCE), du 22 mars 1983, et à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197914).
 10)
 
 Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-1er août 2013.
+1er août 2013. La désignation du département a été adaptée en application de l'article 12 de
+l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
+juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
 11) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 12) Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1 er avril 2020
-13) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
-14) RSN 152.130
+13) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 
 2
 
 805.60
+l’administration cantonale (LCE), du 22 mars 1983, et à la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 197914).
 Entrée en vigueur
 et publication
 
@@ -162,5 +165,9 @@ Le présent règlement entre en vigueur le 1er mars 2008.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
+
+14)
+
+RSN 152.130
 
 3
