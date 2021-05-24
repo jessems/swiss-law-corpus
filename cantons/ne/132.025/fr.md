@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.025"
 title: "Arrêté d'application de la loi d'introduction de la loi fédérale sur le séjour et l'établissement des étrangers"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55259/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10405"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ janvier
 2008
 
 Arrêté d'application
-de la loi d'introduction de la loi fédérale sur le séjour
-et l'établissement des étrangers
+de la loi d'introduction de la loi fédérale sur le séjour et
+l'établissement des étrangers
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la loi fédérale sur le séjour et l'établissement des
@@ -30,9 +29,9 @@ arrête:
 
 Département
 
-Article premier2) Le Département de l'économie et de l'action sociale est le
-département compétent au sens de l'article premier de la loi d'introduction de
-la loi fédérale sur le séjour et l'établissement des étrangers (LILSEE), du 12
+Article premier2) Le Département de l'emploi et de la cohésion sociale est le
+département compétent au sens de l'article premier de la loi d'introduction de la
+loi fédérale sur le séjour et l'établissement des étrangers (LILSEE), du 12
 novembre 1996.
 
 Autorité
@@ -59,17 +58,13 @@ Le présent arrêté entre en vigueur immédiatement.
 
 Il sera publié dans la Feuille officielle.
 
-o
-
-FO 2008 N 9
-1)
-RSN 132.02
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 2008 No 9
+1) RSN 132.02
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-3)
-FO 1998 N° 42
+(FO 2013 N° 31), avec effet au 1er août 2013 et de l’A portant modification de l’A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO
+2021 N° 21), avec effet immédiat.
+3) FO 1998 N° 42
 
 1
