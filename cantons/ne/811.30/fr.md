@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.30"
 title: "Règlement d'exécution de la loi fédérale sur le travail à domicile"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/60777/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11502"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'exécution
 de la loi fédérale sur le travail à domicile
 
 Etat au
-er
-1 mai 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail à domicile, du 20 mars 19811) et l'ordonnance
@@ -30,7 +29,7 @@ sur la proposition du conseiller d'Etat, chef du département de l'Economie
 publique,
 arrête:
 
-Article premier4) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de veiller à l'application de la loi fédérale sur
+Article premier4) 1Le Département de l’emploi et de la cohésion sociale (ciaprès: le département) est chargé de veiller à l'application de la loi fédérale sur
 le travail à domicile.
 2
 
@@ -49,29 +48,18 @@ employeur peut donner ou peut se faire livrer de l'ouvrage à domicile,
 lorsque des conditions particulières l'exigent;
 3. de tenir le registre des employeurs donnant du travail à domicile, et de le
 mettre à jour une fois par année au moins;
-
 RLN IX 285
-1)
-RS 822.31
-2)
-RS 822.311
-3)
-RSN 152.100; actuellement L du 22 mars 1983
-4)
-Dans tout le texte, la désignation du département et du service a été adaptée en application
-de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
-er
-chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013 et modifié
-er
-par A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017.
-5)
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-7)
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+1) RS 822.31
+2) RS 822.311
+3) RSN 152.100; actuellement L du 22 mars 1983
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+5) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
+6) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+7) Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
 
 1
 
@@ -100,14 +88,9 @@ neuchâteloise.
 
 8)
 
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011 et A du
-er
-3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
-9)
-RSN 152.130
-10)
-RLN I 779
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 er janvier 2011 et A du
+3 mai 2017 (FO 2017 N° 18) avec effet au 1er mai 2017
+9) RSN 152.130
+10) RLN I 779
 
 2
