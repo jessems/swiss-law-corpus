@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.123"
 title: "Règlement interne du Lycée Denis-de-Rougemont"
 lang: "fr"
-version: "2019-08-19"
-source: "https://www.lexfind.ch/tolv/53114/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9989"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ décembre
 Règlement interne
 du Lycée Denis-de-Rougemont
 
-État en
-août 2019
+État au
+25 mai 2021
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu la loi sur l’enseignement secondaire supérieur, du 19 décembre 19841) ;
@@ -291,21 +291,28 @@ semaines et l'interdiction de se présenter aux examens de maturité.
 
 Recours
 
-Art. 20 Les décisions rendues en application du présent règlement peuvent
-faire l’objet d’un recours dans les 30 jours auprès du Département de
-l’éducation et de la famille, conformément à la loi sur la procédure et la
-juridiction administratives, du 27 juin 19794).
+Art. 204) Les décisions rendues en application du présent règlement peuvent
+faire l’objet d’un recours dans les 30 jours auprès du Département de la
+formation, de la digitalisation et des sports, conformément à la loi sur la
+procédure et la juridiction administratives, du 27 juin 19795).
 
 CHAPITRE 6
 Dispositions finales
 Art. 21 Le présent règlement abroge et remplace le règlement interne du
-Lycée Denis-de-Rougemont, Neuchâtel et Fleurier, du 17 février 19995).
+Lycée Denis-de-Rougemont, Neuchâtel et Fleurier, du 17 février 19996).
 Art. 22 Le présent règlement entre en vigueur à la rentrée scolaire 20192020. Il fait l’objet d’une publication dans la Feuille officielle et est inséré au
 Recueil de la législation neuchâteloise.
 
 4)
-5)
 
+5)
+6)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RSN 152.130
 FO 1999 N° 36
 
