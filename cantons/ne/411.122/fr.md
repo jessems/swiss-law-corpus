@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122"
 title: "Règlement interne du Lycée Jean-Piaget, Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56984/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10789"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ février
 Règlement
 interne du Lycée Jean-Piaget, Neuchâtel
 
-Etat en
-août 2013
+Etat au
+25 mai 2021
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -70,13 +70,9 @@ Abrogé.
 
 Abrogé.
 
-o
-
-FO 2012 N 11
-1)
-RS 411.11
-2)
-Teneur selon A du 17 juin 2013 (FO 2013 N° 41) avec effet à la rentrée scolaire 2013-2014
+FO 2012 No 11
+1) RS 411.11
+2) Teneur selon A du 17 juin 2013 (FO 2013 N° 41) avec effet à la rentrée scolaire 2013-2014
 
 1
 
@@ -357,9 +353,9 @@ de la direction.
 Recours
 
 Art. 234) Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours dans les 30 jours auprès du Département de
-l'éducation et de la famille, conformément à la loi sur la procédure et la
-juridiction administratives, du 27 juin 19795).
+faire l'objet d'un recours dans les 30 jours auprès du Département de la
+formation, de la digitalisation et des sports, conformément à la loi sur la
+procédure et la juridiction administratives, du 27 juin 19795).
 
 CHAPITRE 6
 Dispositions finales
@@ -390,8 +386,9 @@ systématique de la législation neuchâteloise.
 6
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RSN 152.130
 FO 1999 N° 36
