@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "766.100"
 title: "Arrêté désignant les départements chargés de l'application de la loi d'introduction de la législation fédérale en matière de navigation intérieure"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/62885/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11945"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ loi d'introduction de la législation fédérale en matière de
 navigation intérieure
 
 Etat au
-er
-1 janvier 2014
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la législation fédérale en matière de navigation
@@ -31,9 +30,9 @@ territorial et de l'environnement et du conseiller d'Etat, chef du Département 
 la justice, de la sécurité et de la culture,
 arrête:
 
-Article premier 1Le Département du développement territorial et de
-l'environnement (ci-après: DDTE) et le Département de la justice, de la
-sécurité et de la culture (ci-après: DJSC) sont chargés de l'application de la loi
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: DDTE) et le Département de l’économie, de la
+sécurité et de la culture (ci-après: DESC) sont chargés de l'application de la loi
 d'introduction de la législation fédérale en matière de navigation intérieure, du
 14 octobre 1986.
 2Le
@@ -43,7 +42,7 @@ d'exécution du DDTE. Il exerce notamment les tâches prévues à l'article 5 de
 la loi, à l'exception des tâches de police (art. 5, let. c).
 3
 
-La Police neuchâteloise est l'organe d'exécution du DJSC. Elle exerce ou fait
+La Police neuchâteloise est l'organe d'exécution du DESC. Elle exerce ou fait
 exercer les tâches de police prévues par la législation sur la navigation
 intérieure.
 Art. 2 1Le service de l’aménagement du territoire est l’organe d’exécution du
@@ -56,22 +55,28 @@ DDTE pour l'usage particulier des grèves des lacs et des cours d'eau faisant
 partie du domaine public de l'Etat.
 Art. 3 L'arrêté désignant les départements chargés de l'application de la loi
 d'introduction de la législation fédérale en matière de navigation intérieure, du
-22 juin 19982), est abrogé.
+22 juin 19983), est abrogé.
+
+FO 2014 No 2
+1) RSN 766.10
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+3) FO 1998 N° 47
+
+1
+
+766.100
 Art. 4
 
 1Le présent arrêté entre en vigueur le 1er janvier 2014.
 
 2Il sera publié
 
-dans la Feuille officielle et inséré au Recueil de la législation
-
 neuchâteloise.
-o
 
-FO 2014 N 2
-1)
-RSN 766.10
-2)
-FO 1998 N° 47
+2
 
-1
+dans la Feuille officielle et inséré au Recueil de la législation
