@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.11"
 title: "Règlement de l'unité neuchâteloise d'intervention psychosociale UNIP"
 lang: "fr"
-version: "2013-10-23"
-source: "https://www.lexfind.ch/tolv/64486/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12361"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ octobre
 
 Règlement de l'unité
 neuchâteloise d'intervention psychosociale UNIP
+
+Etat au
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la population et sur la protection civile
@@ -64,17 +67,11 @@ L'UNIP intervient, sur demande spécifique de la centrale d'alarme et
 d'engagement officielle désignée par le conseil d'Etat, lors d'incidents critiques
 micro ou sur demande spécifique des autorités compétentes lors d'incidents
 critiques macro. Par incident, on entend notamment:
-o
-
-FO 2013 N 43
-1)
-RS 520.1
-2)
-RS 520.15
-3)
-RSN 521.1
-4)
-RSN 521.10
+FO 2013 No 43
+1) RS 520.1
+2) RS 520.15
+3) RSN 521.1
+4) RSN 521.10
 
 1
 
@@ -135,11 +132,9 @@ c) le coordinateur ou la coordinatrice de l'UNIP;
 d) le médecin cantonal;
 e) un représentant ou la représentante de la police neuchâteloise;
 
-5)
+5) Comme défini par les standards du RNAPU
 
 2
-
-Comme défini par les standards du RNAPU
 
 521.11
 f) 2 intervenants ou intervenantes expérimenté-e-s de l'UNIP.
@@ -430,21 +425,33 @@ le plus court chemin. Les dispositions d'assurance et le tarif d'indemnisation
 sont définis par les règlements de l'administration cantonale neuchâteloise.
 Directives
 
-Art. 26 Le Département de la justice, de la sécurité et de la culture, règle les
-questions de détails par voie de directives.
+Art. 267) Le Département de l’économie, de la sécurité et de la culture, règle
+les questions de détails par voie de directives.
 
 Entrée en vigueur
 et publication
 
 Art. 27
 d'Etat.
-2
+
+7)
+
+6
 
 1
 
 Le présent règlement entre en vigueur dès la signature par le Conseil
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
+521.11
+2
+
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-6
+7
