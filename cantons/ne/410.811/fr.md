@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.811"
 title: "Arrêté concernant les stages d'information professionnelle"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55175/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10388"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant les stages d'information professionnelle
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -65,25 +64,24 @@ Art. 6 Le présent arrêté abroge l'arrêté, du 20 décembre 19683), concernan
 les stages préprofessionnels.
 
 RLN XII 115
-1)
-RS 412.10
-2)
-RSN 410.10
-3)
-Non publié
+1) RS 412.10
+2) RSN 410.10
+3) Non publié
 
 1
 
 410.811
-Art. 74) Le Département de l'éducation et de la famille est chargé de
-l'application du présent arrêté, qui entre immédiatement en vigueur, est publié
-dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 74) Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent arrêté, qui entre immédiatement en vigueur,
+est publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 4)
 
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
