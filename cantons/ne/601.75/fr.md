@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.75"
 title: "Arrêté désignant l'autorité compétente pour prononcer une sanction selon l'article 13 de la loi sur le travail au noir (LTN)"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/64725/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/221293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12456"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ désignant l'autorité compétente pour prononcer une
 sanction selon l'article 13 de la loi sur le travail au noir
 (LTN)
 
+Etat au
+25 mai 2021
+
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale concernant des mesures en matière de lutte contre le travail
 au noir (LTN), du 17 juin 20051) ;
@@ -29,8 +32,8 @@ arrête :
 Autorité
 compétente
 
-Article premier Le Département de l'économie et de l'action sociale (DEAS)
-est l'autorité compétente pour prononcer les sanctions en matière de marchés
+Article premier2) Le Département de l’emploi et de la cohésion sociale est
+l'autorité compétente pour prononcer les sanctions en matière de marchés
 publics et d'aides financières conformément à l'article 13 LTN.
 
 Entrée en vigueur
@@ -47,10 +50,12 @@ Le présent arrêté entre en vigueur le 1er juillet 2016.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 2016 N 24
-1)
-RS 822.41
+FO 2016 No 24
+1) RS 822.41
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
