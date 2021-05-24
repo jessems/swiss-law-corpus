@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.13"
 title: "Règlement d'application des prescriptions fédérales sur la lutte contre la tuberculose"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58281/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226212/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11022"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ des prescriptions fédérales sur la lutte contre la
 tuberculose
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 19281), (désignée
@@ -53,7 +52,7 @@ Ce dernier approuve les statuts de la Ligue cantonale neuchâteloise contre la
 tuberculose et les maladies pulmonaires.
 Organes
 
-Art. 3
+Art. 35)
 
 1
 
@@ -62,30 +61,30 @@ Les organes d'exécution sont:
 a) le service de la santé publique;
 b) la Ligue cantonale neuchâteloise contre la tuberculose et les maladies
 pulmonaires et ses branches (désignée ci-après: LNT);
-c) les commissions locales de salubrité publique.
-2
 
-Pour l'exécution des mesures à prendre dans les écoles, la collaboration du
-Département de l'éducation et de la famille peut être requise.
-
-o
-
-FO 1995 N 52
-1)
-RS 818.102
-2)
-RS 818.102.1
-3)
-RSN 800.1
-4)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+FO 1995 No 52
+1) RS 818.102
+2) RS 818.102.1
+3) RSN 800.1
+4) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat
 
 1
 
 807.13
+c) les commissions locales de salubrité publique.
+2
+
+Pour l'exécution des mesures à prendre dans les écoles, la collaboration du
+Département de la formation, de la digitalisation et des sports peut être
+requise.
+
 II. Service de la santé publique
 Compétence
 
@@ -144,13 +143,12 @@ b) d'une structure qui procède aux tests tuberculiniques, en fonction des
 mandats.
 2
 
+807.13
+2
+
 Elle signale au service les personnes qui refusent les contrôles obligatoires,
 soit à l'entrée en fonction pour les professions à risque, soit pour la répétition
 du contrôle ou lors de contrôle d'entourage.
-
-2
-
-807.13
 Art. 8
 
 1
@@ -201,7 +199,7 @@ protection de
 l'adulte et de la
 jeunesse
 
-Art. 135) Les obligations et mesures prescrites aux articles 40 et 41, alinéa 2,
+Art. 136) Les obligations et mesures prescrites aux articles 40 et 41, alinéa 2,
 de l'ordonnance, incombent au service de protection de l'adulte et de la
 jeunesse.
 
@@ -214,21 +212,20 @@ Art. 14
 La surveillance médicale:
 
 1. est exercée:
+
+6)
+
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 er juillet 2011
+
+3
+
+807.13
 a) pour les écoles et établissements définis aux articles 28, alinéa 1, et 29,
 alinéa 1, de l'ordonnance, par le médecin des écoles ou le médecin
 désigné par l'organe de direction;
 b) pour les écoles et établissements définis aux articles 11 et 12 du présent
 règlement, par un médecin responsable désigné par l'école ou
 l'établissement, autorisé à pratiquer dans le canton.
-5)
-
-er
-
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-
-3
-
-807.13
 2. s'adresse:
 à certains élèves, enfants, provenant de pays à haute endémie
 tuberculeuse dont la liste est établie par le service.
@@ -280,15 +277,15 @@ Contrôles
 Art. 17 Les organes responsables du contrôle sont:
 1. le service médical pour le personnel de l'hôpital;
 2. le médecin scolaire pour les élèves des écoles dont il a charge;
+
+4
+
+807.13
 3. la LNT pour toutes les autres personnes visées aux articles 15 et 16. Sur
 demande, la LNT peut être sollicitée pour l'un ou l'autre des contrôles.
 Art. 18 1Les directives du service peuvent, en outre, soumettre d'autres
 groupes de personnes en cas d'apparition de nouveaux risques
 épidémiologiques, aux dispositions des articles 15 et 16.
-
-4
-
-807.13
 2
 
 Le service est habilité à imposer les examens ou les mesures nécessaires
@@ -335,19 +332,19 @@ prévues à l'article 31 du code pénal neuchâtelois.
 Abrogation
 
 Art. 25 Le règlement d'application des prescriptions fédérales sur la lutte
-contre la tuberculose, du 17 mai 19896), est abrogé.
+contre la tuberculose, du 17 mai 19897), est abrogé.
 
 Exécution
 
-Art. 267) 1Le département est chargé de l'exécution du présent règlement qui
+Art. 268) 1Le département est chargé de l'exécution du présent règlement qui
 entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
 7)
+8)
 
 RLN XIV 238
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
