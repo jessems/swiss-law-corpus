@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.1"
 title: "Règlement d'application de la loi sur le Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2019-06-01"
-source: "https://www.lexfind.ch/tolv/63376/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226113/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12077"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'application
 de la loi sur le Conservatoire de musique neuchâtelois1)
 
 Etat au
-1er juin 2019
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20062);
@@ -42,10 +42,10 @@ CHAPITRE 2
 Organes d'exécution et compétences
 Département
 
-Art. 23) Le Département de l'éducation et de la famille (ci-après: le
-département) est chargé de veiller à la bonne marche du Conservatoire de
-musique neuchâtelois (ci-après: le Conservatoire ou l'établissement). Il en
-assume le contrôle par le biais du service de l’enseignement obligatoire.
+Art. 23) Le Département de la formation, de la digitalisation et des sports (ciaprès: le département) est chargé de veiller à la bonne marche du
+Conservatoire de musique neuchâtelois (ci-après: le Conservatoire ou
+l'établissement). Il en assume le contrôle par le biais du service de
+l’enseignement obligatoire.
 
 Commission du
 Conservatoire de
@@ -56,6 +56,23 @@ Art. 3 1Le représentant du corps enseignant et celui des élèves n'assistent
 pas aux débats concernant les préavis de nomination ou lorsque la
 commission traite de questions relatives à des membres du personnel
 enseignant du Conservatoire.
+
+1)
+
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
+2012-2013
+FO 2007 No 97
+2) RSN 451.20
+3) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019. La désignation
+du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N°
+31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
+1
+
+451.200.1
 2
 
 Le directeur participe aux séances de la commission avec voix consultative.
@@ -66,18 +83,6 @@ voix consultative.
 En plus des membres nommés par le Conseil d'Etat, le département désigne
 les fonctionnaires appelés à collaborer aux travaux de la commission avec voix
 consultative.
-
-1)
-
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
-2012-2013
-FO 2007 No 97
-2) RSN 451.20
-3) Teneur selon A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
-
-1
-
-451.200.1
 Fonctionnement
 de la commission
 
@@ -147,6 +152,16 @@ mission peuvent être engagés par le département.
 Le directeur peut déléguer ou confier certaines tâches à des professeurs de
 l'établissement, sous sa propre responsabilité, et avec l'accord du
 département, qui en fixe les conditions.
+
+4)
+5)
+
+2
+
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+
+451.200.1
 Délégué-e-s de
 domaine
 1. Désignation et
@@ -156,25 +171,16 @@ mandat
 Art. 7a6) 1Le directeur ou la directrice peut désigner un-e délégué-e, pour
 chaque domaine d’enseignement musical, au sein des enseignant-e-s
 concerné-e-s et après les avoir consulté-e-s.
-Le mandat du ou de la délégué-e est d’une durée de quatre ans, renouvelable
-deux fois.
-2
 
-4)
-5)
-6)
-
-2
-
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
-
-451.200.1
 2. Tâches
 
 Art. 7b7) 1Le ou la délégué-e assiste le directeur ou la directrice adjoint-e,
 dont dépend le domaine concerné, dans sa gestion.
+
+Le mandat du ou de la délégué-e est d’une durée de quatre ans, renouvelable
+deux fois.
+2
+
 2
 
 Pour le domaine concerné, le ou la délégué-e est notamment responsable:
@@ -225,6 +231,19 @@ fonction publique (LSt), du 28 juin 19959), est délégué au directeur.
 
 Pour bénéficier d'une nomination ou d'un engagement provisoire, le
 professeur doit avoir un taux d'activité correspondant à un tiers de poste au
+6)
+7)
+8)
+9)
+
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
+RSN 152.510
+
+3
+
+451.200.1
 minimum.
 Professeurs invités Art. 11
 
@@ -240,17 +259,6 @@ conservatoire ou à une personnalité du monde musical.
 
 Il s'agit d'un poste partiel, durable ou temporaire.
 
-7)
-8)
-9)
-
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
-Introduit par A du 10 avril 2019 (FO 2019 N° 15) avec effet au 1er juin 2019
-RSN 152.510
-
-3
-
-451.200.1
 Chargés de cours
 
 Art. 12 1Les chargés de cours sont engagés par le directeur, sur la base d'un
@@ -317,11 +325,16 @@ avantages
 Art. 18 Les membres du corps enseignant ne peuvent prendre un intérêt
 pécuniaire direct ou indirect aux achats qui intéressent le Conservatoire.
 
-Congés individuels Art. 19
+Congés individuels
 
-1
+10)
 
-Le directeur est compétent pour accorder des congés individuels
+4
+
+RSN 451.200.2
+
+451.200.1
+Art. 19 1Le directeur est compétent pour accorder des congés individuels
 d'une durée de deux mois au maximum, pour de justes motifs et pour autant
 que la bonne marche de l'établissement ne s'y oppose pas.
 2
@@ -337,13 +350,6 @@ directeur.
 
 La conférence élit son vice-président et son secrétaire.
 
-10)
-
-4
-
-RSN 451.200.2
-
-451.200.1
 Organisation de la
 conférence
 
@@ -361,7 +367,7 @@ Compétences de
 la conférence
 
 Art. 22 La conférence des professeurs donne son préavis sur l'organisation
-des études, notamment::
+des études, notamment:
 a) sur les plans d'études et programmes d'examens;
 b) sur les questions qui lui sont soumises par le département ou le directeur;
 c) sur les propositions individuelles de ses membres.
@@ -405,7 +411,6 @@ Le présent règlement entre en vigueur avec effet rétroactif au 27 août
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
-
 11)
 12)
 
