@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.03"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle versée aux requérants d'asile et personnes admises provisoirement"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/53720/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10103"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ aux requérants d'asile et personnes admises
 provisoirement
 
 Etat au
-er
-1 janvier 2015
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -37,8 +36,7 @@ matérielle versée aux requérants d'asile et personnes admises provisoirement.
 
 Prestations versées dans les centres de premier accueil
 Entretien du
-er
-1 accueil
+1er accueil
 
 Art. 2 1Les montants forfaitaires mensuels pour l'entretien des personnes
 hébergées en centre de premier accueil sont de:
@@ -73,18 +71,11 @@ c) pour une personne placée, de 16 ans à 17 ans révolus ..............
 305.—
 425.—
 
-o
-
-FO 2007 N 9
-1)
-RSN 831.0
-2)
-er
-RSN 132.09. Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier
+FO 2007 No 9
+1) RSN 831.0
+2) RSN 132.09. Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier
 2015
-3)
-er
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+3) Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
 
 1
 
@@ -157,7 +148,7 @@ Art. 8 Le présent arrêté entre en vigueur le 1er février 2007.
 Exécution et
 publication
 
-Art. 96) Le Département de l'économie et de l'action sociale est chargé de
+Art. 96) Le Département de l’emploi et de la cohésion sociale est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
@@ -167,11 +158,13 @@ au Recueil de la législation neuchâteloise.
 
 2
 
-er
-
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 janvier 2015
+Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1 er janvier 2015
 FO 2006 N° 4
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
+3
