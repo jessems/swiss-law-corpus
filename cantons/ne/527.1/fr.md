@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "527.1"
 title: "Arrêté concernant le service sanitaire coordonné"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53913/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222536/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10138"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant le service sanitaire coordonné
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection civile, du 23 mars 19621);
@@ -68,20 +67,13 @@ Art. 57) Font partie intégrante du SSC:
 a) les hôpitaux de droit public ou de droit privé;
 b) les centres opératoires protégés (ci-après: COP);
 RLN VII 547
-1)
-RS 520.1
-2)
-RS 520.2
-3)
-RLN III 727 et 730; actuellement L du 28 septembre 2004 (RSN 521.1)
-4)
-RLN III 869; actuellement L du 25 mars 1996 (RSN 802.10)
-5)
-RLN VI 482
-6)
-Teneur selon A du 19 juin 1995 (FO 1995 N° 47)
-7)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
+1) RS 520.1
+2) RS 520.2
+3) RLN III 727 et 730; actuellement L du 28 septembre 2004 (RSN 521.1)
+4) RLN III 869; actuellement L du 25 mars 1996 (RSN 802.10)
+5) RLN VI 482
+6) Teneur selon A du 19 juin 1995 (FO 1995 N° 47)
+7) Teneur selon A du 13 mai 1981 (RLN VII 1156)
 
 1
 
@@ -157,16 +149,11 @@ conduite en matière de service sanitaire coordonné.
 
 Teneur selon A du 13 mai 1981 (RLN VII 1156)
 Teneur selon A du 13 mai 1981 (RLN VII 1156)
-10)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
-11)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
-12)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
-13)
-Teneur selon A du 4 novembre 1987 (RLN XIII 91)
-14)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
+10) Teneur selon A du 13 mai 1981 (RLN VII 1156)
+11) Teneur selon A du 13 mai 1981 (RLN VII 1156)
+12) Teneur selon A du 13 mai 1981 (RLN VII 1156)
+13) Teneur selon A du 4 novembre 1987 (RLN XIII 91)
+14) Teneur selon A du 13 mai 1981 (RLN VII 1156)
 9)
 
 2
@@ -217,9 +204,9 @@ intercantonale.
 
 Entrée en vigueur
 
-Art. 1921) Le Département des finances et de la santé et le Département de la
-justice, de la sécurité et de la culture sont chargés de l'application du présent
-arrêté.
+Art. 1921) Le Département des finances et de la santé et le Département de
+l’économie, de la sécurité et de la culture sont chargés de l'application du
+présent arrêté.
 
 d'Etat
 
@@ -237,20 +224,15 @@ l'entraide
 
 Teneur selon A du 13 mai 1981 (RLN VII 1156)
 Teneur selon A du 13 mai 1981 (RLN VII 1156)
-17)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
-18)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
-19)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
-20)
-Teneur selon A du 13 mai 1981 (RLN VII 1156)
-21)
-Teneur selon A du 13 mai 1981 (RLN VII 1156). La désignation du département a été
+17) Teneur selon A du 13 mai 1981 (RLN VII 1156)
+18) Teneur selon A du 13 mai 1981 (RLN VII 1156)
+19) Teneur selon A du 13 mai 1981 (RLN VII 1156)
+20) Teneur selon A du 13 mai 1981 (RLN VII 1156)
+21) Teneur selon A du 13 mai 1981 (RLN VII 1156). La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
+départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
+modification de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
 16)
 
 3
