@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.301"
 title: "Arrêté relatif à la reconnaissance des titres délivrés par la Haute école pédagogique BEJUNE"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55423/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10435"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif à la reconnaissance des titres délivrés par la Haute
 école pédagogique BEJUNE
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le concordat intercantonal créant une Haute école pédagogique commune
@@ -38,24 +37,20 @@ sont reconnus pour l'enseignement dans le canton de Neuchâtel.
 Art. 2 Les porteurs de tels titres sont autorisés à participer de plein droit aux
 procédures d'offre publique d'emploi relatives à des postes d'enseignement
 dans une école neuchâteloise.
-Art. 33) 1Le Département de l'éducation et de la famille est chargé de
-l'exécution du présent arrêté qui entre en vigueur immédiatement.
+Art. 33) 1Le Département de la formation, de la digitalisation et des sports est
+chargé de l'exécution du présent arrêté qui entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 2003 N 24
-1)
-RSN 410.10
-2)
-RSN 416.633.3
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2003 No 24
+1) RSN 410.10
+2) RSN 416.633.3
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
