@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "503.5"
 title: "Arrêté relatif à l'installation de places de tir"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59754/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11308"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 relatif à l'installation de places de tir
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 31 et 32 de la loi fédérale sur l'organisation militaire de la
@@ -42,7 +41,7 @@ Art. 3 On distingue les places de tir à l'air libre et les places de tir en loc
 fermé.
 Art. 44) Toute demande d'autorisation pour l'ouverture d'une ligne de tir aux
 armes d'ordonnance et autre place de tir à l'air libre doit être adressée par écrit
-au Département de la justice, de la sécurité et de la culture (ci-après: le
+au Département de l’économie, de la sécurité et de la culture (ci-après: le
 département) et être accompagnée des pièces suivantes, en deux
 exemplaires:
 a) une feuille de l'atlas topographique suisse au 1:25.000 indiquant l'axe de la
@@ -52,17 +51,14 @@ articles du cadastre et les noms des propriétaires des immeubles situés sur
 le parcours et à proximité immédiate de la ligne de tir;
 
 RLN VII 1056
-1)
-RS 510.10
-2)
-RS 512.31
-3)
-RSN 735.10
-4)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+1) RS 510.10
+2) RS 512.31
+3) RSN 735.10
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
