@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.15"
 title: "Arrêté concernant le recensement cantonal annuel de la population"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62841/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222560/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11926"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant le recensement cantonal annuel de la
 population
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
@@ -73,19 +72,12 @@ fédéral de la statistique.
 
 Ces données sont traitées de manière informatique et sécurisée.
 
-o
-
-FO 2012 N 7
-1)
-RS 431.02
-2)
-RSN 150.6
-3)
-RSN 132.0
-4)
-RSN 442.100
-5)
-RSN 141
+FO 2012 No 7
+1) RS 431.02
+2) RSN 150.6
+3) RSN 132.0
+4) RSN 442.100
+5) RSN 141
 
 1
 
@@ -187,8 +179,8 @@ l'homologation du Conseil d'Etat, pour autant qu'elles mentionnent qu'il s'agit
 de chiffres provisoires.
 Exécution
 
-Art. 77) Le Département de l'économie et de l'action sociale est chargé de
-veiller à l'application du présent arrêté.
+Art. 77) Le Département des finances et de la santé est chargé de veiller à
+l'application du présent arrêté.
 
 Abrogation
 
@@ -213,10 +205,11 @@ neuchâteloise.
 
 8)
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+La compétence du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RLN XVI 598
 
 3
