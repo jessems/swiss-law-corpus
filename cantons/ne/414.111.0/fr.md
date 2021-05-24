@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/60018/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi concernant la création d'un fonds pour la
 formation et le perfectionnement professionnels
 
 Etat au
-er
-1 janvier 2016
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -60,8 +59,7 @@ fixation de la cotisation est taxé d'office par les caisses.
 Perception des
 Art. 35) 1Les caisses facturent la contribution durant toute l'année.
 contributions et
-2
-transferts au fonds Les montants perçus sont transférés régulièrement à l'administration
+transferts au fonds 2Les montants perçus sont transférés régulièrement à l'administration
 
 du
 fonds, en principe dans le mois qui suit l'encaissement, déduction faite des
@@ -76,24 +74,14 @@ volume du contentieux.
 Les caisses délivrent aux entreprises qui le sollicitent une attestation du
 paiement des contributions.
 
-o
-
-FO 2000 N 35
-1)
-RS 412.10
-2)
-RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
-3)
-RSN 414.111
-4)
-er
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13) avec effet rétroactif au 1 janvier 2009, A
-er
-du 21 mai 2010 (FO 2010 N° 21) et A du 5 décembre 2011 avec effet au 1 janvier 2012
-5)
-Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
-6)
-Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
+FO 2000 No 35
+1) RS 412.10
+2) RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
+3) RSN 414.111
+4) Teneur selon A du 30 mars 2009 (FO 2009 N° 13) avec effet rétroactif au 1 er janvier 2009, A
+du 21 mai 2010 (FO 2010 N° 21) et A du 5 décembre 2011 avec effet au 1er janvier 2012
+5) Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
+6) Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 
 1
 
@@ -159,23 +147,14 @@ a) les nom et adresse du requérant;
 7)
 
 Teneur selon A du 22 décembre 2004 (FO 2004 N° 101), A du 21 mai 2010 (FO 2010 N°
-er
-21) et A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-8)
-Abrogés par A du 21 mai 2010 (FO 2010 N° 21)
-9)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 21 mai 2010 (FO 2010 N° 21) et A
-er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-10)
-RSN 152.130
-11)
-Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
-12)
-er
-Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
-13)
-Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
+21) et A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
+8) Abrogés par A du 21 mai 2010 (FO 2010 N° 21)
+9) Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 21 mai 2010 (FO 2010 N° 21) et A
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+10) RSN 152.130
+11) Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
+12) Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
+13) Abrogé par A du 21 mai 2010 (FO 2010 N° 21)
 
 2
 
@@ -247,8 +226,7 @@ de formation.
 15)
 
 Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
-er
-Introduit par A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+Introduit par A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016
 
 3
 
@@ -274,7 +252,8 @@ d'Etat pour une période législative, renouvelable, à savoir:
 a) deux représentants de l'Etat:
 – un représentant, chargé au sein de l'Etat de questions de formation
 professionnelle;
-– un représentant du Département de l'éducation et de la famille17) (ciaprès: le département);
+– un représentant du Département de la formation, de la digitalisation et
+des sports17) (ci-après: le département);
 b) deux représentants des associations patronales;
 c) deux représentants des syndicats.
 2
@@ -312,13 +291,12 @@ Deux de ses membres peuvent en demander la convocation.
 
 4
 
-er
-
-Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
 Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
 
 414.111.0
 Procédure de vote
@@ -397,7 +375,6 @@ potentiels
 
 Art. 29 L'administrateur assure le lien avec les bénéficiaires potentiels. Il les
 conseille et les assiste en vue de la préparation de leurs requêtes.
-
 18)
 
 Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
@@ -422,8 +399,8 @@ financement du dispositif et la prise en charge d'actions.
 Recours
 
 Art. 3219) Les décisions du conseil peuvent faire l'objet d'un recours au
-Département de l'éducation et de la famille, dans les trente jours dès leur
-communication.
+Département de la formation, de la digitalisation et des sports, dans les trente
+jours dès leur communication.
 
 Entrée en vigueur
 
@@ -441,7 +418,5 @@ neuchâteloise.
 
 6
 
-er
-
-Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 janvier 2016
+Teneur selon A du 16 décembre 2015 (FO 2015 N° 50) avec effet au 1 er janvier 2016
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
