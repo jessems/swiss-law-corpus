@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.561"
 title: "Règlement concernant les vacances dans les écoles primaires, secondaires et professionnelles"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/52955/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208783/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9959"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les vacances dans les écoles primaires,
 secondaires et professionnelles
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081);
@@ -87,12 +86,9 @@ b) cinq autres jours au maximum à choisir par l'autorité scolaire compétente
 parmi les jours fériés non légaux mais néanmoins observés dans le canton,
 la commune ou l'école, tels que le 2 janvier s'il n'est pas déjà pour férié
 RLN II 780
-1)
-RSN 410.10; actuellement L du 28 mars 1984
-2)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-3)
-RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
+1) RSN 410.10; actuellement L du 28 mars 1984
+2) RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+3) RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
 
 1
 
@@ -109,9 +105,9 @@ de l'article 2:
 a) le matin ou le jour de repos suivant la course scolaire annuelle;
 b) le matin de la journée consacrée à leur assemblée annuelle par les
 associations professionnelles du corps enseignant;
-c) les jours des conférences officielles organisées par le Département de
-l'éducation et de la famille (ci-après: le département) et auxquelles les
-membres du corps enseignant sont tenus d'assister.
+c) les jours des conférences officielles organisées par le Département de la
+formation, de la digitalisation et des sports (ci-après: le département) et
+auxquelles les membres du corps enseignant sont tenus d'assister.
 Art. 5 Les jours de congé accordés par l'autorité scolaire compétente en sus
 des normes énoncées aux articles 3 et 4 sont inclus dans le décompte des
 jours de vacances.
@@ -146,8 +142,9 @@ législation neuchâteloise.
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
