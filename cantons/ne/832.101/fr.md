@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d’exécution de la loi sur l’aide financière aux établissements spécialisés pour enfants et adolescent du canton"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/61093/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ d’exécution de la loi sur l’aide financière aux
 canton (RELESEA)
 
 État au
-er
-1 juin 2017
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -56,35 +55,30 @@ Art. 2
 
 La décision de reconnaissance est rendue par le Conseil d'État.
 
-2
-
 L’IES ou le service d'action éducative en milieu ouvert dépose sa demande de
 reconnaissance auprès du service de protection de l'adulte et de la jeunesse
 (ci-après : le service).
+2
+
 3
 
 L'ES dépose sa demande de reconnaissance auprès de l'office
 d'enseignement spécialisé (ci-après : l’office) qui instruit le dossier et donne
 son préavis au Conseil d’État.
 
-o
-
-FO 2017 N 48
-1)
-RSN 832.10
-2)
-RLN VI 265
-3)
-RLN XIII 35
+FO 2017 No 48
+1) RSN 832.10
+2) RLN VI 265
+3) RLN XIII 35
 
 1
 
 832.101
-4
-
 Le service instruit le dossier et donne son préavis au Conseil d’État
 accompagné de celui de la commission cantonale des établissements
 spécialisés pour enfants et adolescents.
+4
+
 Chambre
 d'isolement
 
@@ -93,17 +87,16 @@ d'isolement dans les IES.
 
 Aide financière
 
-Art. 4 1L'aide financière aux IES, aux services d'action éducative en milieu
+Art. 44) 1L'aide financière aux IES, aux services d'action éducative en milieu
 ouvert et aux ES est fixée :
 a) conformément à la loi et au présent règlement, s'il s'agit de coûts de
 construction, d'agrandissement ou de rénovation ;
 b) conformément à la loi, au présent règlement et aux directives du
-Département de l'éducation et de la famille et du service ou de l’office, s'il
-s'agit de charges d'exploitation.
-2
-
+Département de la formation, de la digitalisation et des sports et du service
+ou de l’office, s'il s'agit de charges d'exploitation.
 L’aide financière s’étend également aux placements ordonnés par voie
 judiciaire.
+2
 
 TITRE II
 Personnel
@@ -120,12 +113,12 @@ si l'établissement dispense à ses pensionnaires un enseignement assimilé à
 celui qu'ils recevraient dans une école publique ;
 b) du Bachelor en travail social option éducation sociale ou d'enseignant-e, si
 l'établissement ne dispense pas ledit enseignement.
-3
-
 En cas de nécessité, le service, respectivement l’office, peut déroger
 exceptionnellement aux dispositions du présent article ; il peut subordonner sa
 décision à l'accomplissement de certaines conditions, notamment à la
 fréquentation de cours.
+3
+
 Enseignant-e-s
 
 Art. 6 Si l'établissement dispense à ses pensionnaires un enseignement
@@ -143,12 +136,19 @@ Sont considérées comme possédant la formation nécessaire :
 
 a) les personnes détentrices d'un Bachelor en travail social, option éducation
 sociale ;
-b) les personnes détentrices d'un Bachelor ou d'un Certificat de pédagogie
-délivré par une école spécialisée ;
+4)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
 832.101
+b) les personnes détentrices d'un Bachelor ou d'un Certificat de pédagogie
+délivré par une école spécialisée ;
 c) les personnes dotées d'une formation en travail social, de maître
 socioprofessionnel ou d'une formation reconnue équivalente par le service
 ou l’office, après consultation des organes paritaires compétents.
@@ -167,7 +167,7 @@ ou de transmettre des documents en original ou en copie.
 
 La Convention intercantonale relative à la protection des données et à la
 transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9
-mai 20124), s'applique pour le surplus.
+mai 20125), s'applique pour le surplus.
 4
 
 Ces obligations subsistent après la cessation des fonctions.
@@ -197,7 +197,7 @@ Les demandes d'admission dans les ES se font conformément au règlement
 transitoire d'exécution de la loi fédérale concernant l'adoption et la modification
 d'actes dans le cadre de la réforme de la péréquation financière et de la
 répartition des tâches entre la Confédération et les cantons (RPT) en matière
-de formation scolaire spéciale (REFOSCOS), du 19 décembre 20075).
+de formation scolaire spéciale (REFOSCOS), du 19 décembre 20076).
 
 TITRE IV
 Gestion
@@ -207,11 +207,9 @@ Art. 11 1Les IES, les services d'action éducative en milieu ouvert et les ES
 doivent établir chaque année :
 a) un budget, lequel fait l'objet d'un examen par le service ou l’office et est
 dûment approuvé par le Département ;
-b) des comptes, selon les plans comptables élaborés par le Conseil d'État
-respectivement pour les IES, les services d'action éducative en milieu
-ouvert et les ES ;
-4)
+
 5)
+6)
 
 RSN 150.30
 RSN 410.131.6
@@ -219,6 +217,9 @@ RSN 410.131.6
 3
 
 832.101
+b) des comptes, selon les plans comptables élaborés par le Conseil d'État
+respectivement pour les IES, les services d'action éducative en milieu
+ouvert et les ES ;
 c) la liste des enfants, adolescents, mentionnant expressément les noms,
 prénoms, date de naissance, commune de domicile légal, dates du début et
 de la fin de la prise en charge et nombre de journées correspondant ;
@@ -293,13 +294,14 @@ couvertes par l'établissement lui-même ou par un fonds qui en dépend.
 Sont notamment pris en considération :
 
 a) les salaires versés au personnel :
+
+4
+
+832.101
 – en totalité, s'ils sont fixés par l'État ou en fonction d'une convention
 collective de travail dûment approuvée par lui ;
 – jusqu'à concurrence de la rétribution accordée par l'État, à qualifications
 égales, à son personnel pour les mêmes fonctions, dans les autres cas.
-4
-
-832.101
 b) les prestations ordinaires versées à des institutions d'assurance ou de
 prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
 de 20% des salaires pris en considération ; exceptionnellement, le service
@@ -343,14 +345,14 @@ l’office ;
 k) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret ;
-l) les frais d'acquisition de biens mobiliers autres que les véhicules à moteur,
-dans la mesure où ils n'ont pas entraîné une augmentation de la valeur au
-bilan ;
-m) les frais effectifs d'entretien et de réparation des biens mobiliers ;
 
 5
 
 832.101
+l) les frais d'acquisition de biens mobiliers autres que les véhicules à moteur,
+dans la mesure où ils n'ont pas entraîné une augmentation de la valeur au
+bilan ;
+m) les frais effectifs d'entretien et de réparation des biens mobiliers ;
 n) les intérêts versés effectivement à des tiers ;
 o) le solde des frais de l'aumônerie spécialisée organisée dans certaines
 institutions, après versement de la contribution des églises.
@@ -377,12 +379,8 @@ j) les sommes dont est débité le compte d'exploitation pour la constitution de
 fonds de réserve, en dehors des cas prévus à l'article 18 du présent
 règlement.
 
-Recettes prises en Art. 17
+Recettes prises en Art. 17 1En principe, toutes les recettes sont prises en considération, qu'elles
 considération
-
-1
-
-En principe, toutes les recettes sont prises en considération, qu'elles
 soient réalisées par l'établissement lui-même ou par un fonds qui en dépend.
 2
 
@@ -406,15 +404,15 @@ Recettes non
 prises en
 considération
 
+6
+
 Art. 18 Ne sont pas pris en considération :
 a) les bénéfices réalisés lors de la vente de titres ;
+
+832.101
 b) le capital et le revenu des fonds spéciaux constitués par les libéralités de
 tiers et affectés à des buts déterminés ;
 c) le produit des collectes et autres recettes de même nature ;
-
-6
-
-832.101
 d) les dons et legs.
 Exploitations
 annexes
@@ -484,15 +482,15 @@ Art. 24 1Les IES, les services d'action éducative en milieu ouvert et les ES ne
 peuvent prétendre à une participation aux frais d'exploitation enregistrés
 pendant un exercice déterminé que s'ils adressent à cet effet une requête au
 service ou à l’office dans les six mois qui suivent la clôture de cet exercice.
+
+7
+
+832.101
 2
 
 La demande de participation doit être rédigée sur une formule spéciale
 délivrée par le service respectivement l'office et être accompagnée de toutes
 les pièces justificatives exigées.
-
-7
-
-832.101
 b) acomptes
 provisoires
 
@@ -505,8 +503,8 @@ Recours
 Art. 26 Les décisions du service respectivement de l'office peuvent faire
 l'objet d'un recours au Département, puis au Tribunal cantonal, conformément
 à la loi sur l'organisation du Conseil d'État et de l'administration cantonale, du
-22 mars 19836) et à la loi sur la procédure et la juridiction administratives, du
-27 juin 19797).
+22 mars 19837) et à la loi sur la procédure et la juridiction administratives, du
+27 juin 19798).
 
 TITRE VII
 Octroi de subsides en cas de placement dans des établissements
@@ -516,7 +514,7 @@ canton
 
 Art. 27 1Les placements hors canton sont régis par la CIIS ainsi que par le
 concordat sur l’exécution de la détention pénale des personnes mineures des
-cantons romands (et partiellement du Tessin), du 24 mars 20058), (ci-après : le
+cantons romands (et partiellement du Tessin), du 24 mars 20059), (ci-après : le
 concordat) en cas de placement ordonné par voie judiciaire.
 2
 
@@ -527,13 +525,12 @@ lequel se trouve l’établissement.
 
 Les dispositions des articles 13, 14, 20 et 22 sont applicables.
 
-4
-
 Le Conseil d’État peut reconnaître par voie d’arrêté des IES, des services
 d’action éducative en milieu ouvert et des ES sis hors du canton pour lesquels
 un subside cantonal doit être versé en cas de placement ou de prise en charge
 d’enfants ou d’adolescents domiciliés dans le canton, agréé(e) au préalable
 par le service ou l’office.
+4
 
 TITRE VIII
 Coûts de construction
@@ -549,16 +546,10 @@ b) l'acquisition et l'équipement d'immeubles ;
 c) les travaux préparatoires et les aménagements extérieurs ;
 d) les installations sportives et de loisirs ;
 e) l'acquisition initiale des équipements d'exploitation et de l'ameublement.
-2
 
-Sont en outre applicables, par analogie et lorsque les projets sont également
-subventionnés par la Confédération, les directives de l'Office des constructions
-fédérales concernant le calcul de la part du coût de construction à considérer
-dans l'octroi des subventions fédérales.
-
-6)
 7)
 8)
+9)
 
 8
 
@@ -567,14 +558,20 @@ RSN 152.130
 RSN 323.1
 
 832.101
+2
+
+Sont en outre applicables, par analogie et lorsque les projets sont également
+subventionnés par la Confédération, les directives de l'Office des constructions
+fédérales concernant le calcul de la part du coût de construction à considérer
+dans l'octroi des subventions fédérales.
 Procédure
 
 Art. 29 1Les demandes de subventions à la construction doivent parvenir au
 service ou à l’office, avant d'engager les dépenses.
-2
-
 L’IES, le service d'action éducative en milieu ouvert ou l'ES doivent, dans ce
 but, constituer un dossier complet comprenant :
+2
+
 a) un rapport à l'appui des motifs justifiant la nécessité du projet ;
 b) un descriptif détaillé du projet architectural et pédagogique ;
 c) un plan de situation (1:500 ou 1:1000) avec indication des constructions et
@@ -610,7 +607,7 @@ Abrogation du droit Art. 32 Le présent règlement abroge et remplace le règlem
 antérieur
 la loi sur l'aide financière aux établissements spécialisés pour enfants et
 
-adolescents du canton, du 29 mars 19899).
+adolescents du canton, du 29 mars 198910).
 Exécution
 
 Art. 33 Le département est chargé de veiller à l'exécution du présent
@@ -620,13 +617,16 @@ Entrée en vigueur
 
 Art. 34 Le présent règlement entre en vigueur le 1er juin 2017.
 
-Publication
-
-Art. 35 Le présent règlement sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
-
-9)
+10)
 
 RLN XIV 113
 
 9
+
+832.101
+Publication
+
+10
+
+Art. 35 Le présent règlement sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
