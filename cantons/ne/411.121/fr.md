@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.121"
 title: "Règlement interne du Lycée Blaise-Cendrars, La Chaux-de-Fonds"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58755/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208717/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11107"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement interne
 du Lycée Blaise-Cendrars, La Chaux-de-Fonds
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 (Tous les termes masculins désignant une fonction s'entendent également au
 féminin)
@@ -66,9 +65,7 @@ d) il sanctionne les modalités d'application des règlements et les fait consig
 au recueil de procédure internes;
 e) il se prononce sur la nature et les formes de la participation des élèves à la
 vie de l'école;
-o
-
-FO 1999 N 36
+FO 1999 No 36
 
 1
 
@@ -206,7 +203,6 @@ Art. 14 1La fréquentation des leçons est obligatoire conformément à l'horair
 établi ou selon les indications fournies par la direction ou les maîtres. La
 ponctualité est une exigence.
 2
-
 Des manifestations scolaires telles que journées hors cadre, conférences,
 récitals, spectacles, concerts, visites, séminaires, cérémonies peuvent être
 
@@ -237,15 +233,14 @@ adressent à l'avance une demande de congé à la direction pour toute absence
 dont la maladie n'est pas le motif. Si la demande n'a pu être présentée à
 temps, ils aviseront la direction. Dans tous les cas une justification est exigée.
 2
-
 Aucun congé n'est accordé en prolongation des vacances. Le directeur peut
 déroger à cette règle lors de séjours linguistiques, de regroupement familial à
 l'étranger ou, à titre exceptionnel, une fois durant la scolarité de l'élève au
 lycée.
 3
-
 En cas d'absence suite à une demande de congé refusée, l'élève encourt les
 sanctions prévues par le présent règlement.
+
 Elèves majeurs
 
 Art. 17 1L'élève ayant atteint la majorité civile s'engage à respecter les règles
@@ -294,8 +289,8 @@ c) par la commission du lycée:
 Recours
 
 Art. 211) Toute décision relative à la suspension ou à l'exclusion peut faire
-l'objet d'un recours dans les vingt jours auprès du Département de l'éducation
-et de la famille.
+l'objet d'un recours dans les vingt jours auprès du Département de la
+formation, de la digitalisation et des sports.
 
 G. Dispositions finales
 Art. 22 Le présent règlement entre en vigueur le 16 août 1999. Il fera l'objet
@@ -308,8 +303,9 @@ culturelles le 17 février 1999.
 1)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 5
