@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.101"
 title: "Règlement d'exécution de la loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/56384/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10609"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution de la loi sur la profession d'avocat ou
 d'avocate (RLAv)
 
 Etat au
-er
-1 janvier 2015
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -34,15 +33,15 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier3) Le Département de la justice, de la sécurité et de la culture
+Article premier3) Le Département de l’économie, de la sécurité et de la culture
 (ci-après: le département) est l'autorité compétente pour assurer les tâches
 dévolues à l'Etat par la loi sur la profession d'avocat ou d'avocate (LAv), du 19
 juin 2002, et ses dispositions d'exécution.
 
 Service
 
-Art. 2 Le service de la justice (ci-après: le service) exécute les tâches
-confiées au département.
+Art. 2 Le service cantonal de la population4) (ci-après: le service) exécute les
+tâches confiées au département.
 
 Autorité de
 surveillance
@@ -60,26 +59,22 @@ Les membres de l'autorité de surveillance reçoivent pour chaque demi-jour de
 séance, l'indemnité de présence et de déplacement prévue par l'arrêté
 concernant les indemnités de présence et de déplacement des membres des
 commissions administratives, consultatives, d'examens ou d'experts, du 26
-décembre 19724).
+décembre 19725).
 4
 
-Les membres de l'autorité de surveillance reçoivent en outre les indemnités
-de subsistance prévues pour les titulaires de fonctions publiques.
+Les membres de l'autorité de surveillance reçoivent en outre les indemnités de
+subsistance prévues pour les titulaires de fonctions publiques.
 
-o
-
-FO 2003 N 40
-1)
-RS 935.61
-2)
-RSN 165.10
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-4)
-RSN 152.72
+FO 2003 No 40
+1) RS 935.61
+2) RSN 165.10
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+4) Anciennement service de la justice
+5) RSN 152.72
 
 1
 
@@ -90,7 +85,7 @@ Demande
 d'autorisation de
 stage
 
-Art. 45) 1La personne qui entend accomplir un stage d'avocat-e en fait la
+Art. 46) 1La personne qui entend accomplir un stage d'avocat-e en fait la
 demande écrite au service en justifiant qu'elle remplit les conditions légales.
 2
 
@@ -103,16 +98,15 @@ mutuelle des diplômes;
 b) d'une déclaration du demandeur ou de la demanderesse attestant qu'il ou
 qu'elle n'a pas échoué de manière définitive à l'examen du barreau dans un
 autre canton, dans un autre Etat membre de l'Union européenne (ci-après:
-UE) ou de l'Association européenne de libre-échange (Convention AELE;
-ci-après: AELE) ou dans un autre Etat;
+UE) ou de l'Association européenne de libre-échange (Convention AELE; ciaprès: AELE) ou dans un autre Etat;
 c) d'une attestation de l'autorité compétente de son lieu de domicile relative à
 l'exercice de ses droits civils;
 d) d'un extrait du casier judiciaire ou un extrait du registre équivalent de l'Etat
 de provenance du demandeur ou de la demanderesse;
 e) d'attestations des offices des poursuites et des faillites ou de l'autorité
 compétente de l'Etat de provenance selon laquelle la demanderesse ou le
-demandeur ne se trouve ni en faillite, ni en sursis concordataire et ne fait
-pas l'objet d'un acte de défaut de biens, depuis sa majorité;
+demandeur ne se trouve ni en faillite, ni en sursis concordataire et ne fait pas
+l'objet d'un acte de défaut de biens, depuis sa majorité;
 f) d'une ou de plusieurs attestations d'engagement auprès de maîtres ou de
 maîtresses de stage.
 3
@@ -146,24 +140,23 @@ stage en cas
 d'interruption
 involontaire
 
-Art. 7a6) 1Lorsqu'une ou un stagiaire est, pour des motifs personnels,
-empêché de poursuivre son stage pendant une durée supérieure à l'équivalent
-de trente jours ouvrables, consécutifs ou non, il en informe l'autorité de
-surveillance, qui décide dans quelle mesure le stage doit être prolongé.
+Art. 7a7) 1Lorsqu'une ou un stagiaire est, pour des motifs personnels, empêché
+de poursuivre son stage pendant une durée supérieure à l'équivalent de trente
 
 a) si les conditions de son octroi ne sont plus remplies;
 b) si le ou la stagiaire contrevient gravement aux règles professionnelles.
 
-5)
 6)
+7)
 
 2
 
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-er
-Introduit par A du 10 décembre 2014 (FO 2014 N° 50) avec effet au 1 janvier 2015
+Introduit par A du 10 décembre 2014 (FO 2014 N° 50) avec effet au 1 er janvier 2015
 
 165.101
+jours ouvrables, consécutifs ou non, il en informe l'autorité de surveillance, qui
+décide dans quelle mesure le stage doit être prolongé.
 2
 
 Les motifs à prendre en considération sont notamment:
@@ -180,7 +173,7 @@ Places de stage
 auprès des
 magistrat-e-s
 
-Art. 87) La secrétaire ou le secrétaire général des autorités judiciaires tient à
+Art. 88) La secrétaire ou le secrétaire général des autorités judiciaires tient à
 jour et à la disposition des intéressés la liste des places de stage disponibles
 auprès des membres de la magistrature de l'ordre judiciaire.
 
@@ -213,7 +206,7 @@ Art. 12 Le secrétariat de la commission est assuré par le service.
 
 c) indemnités
 
-Art. 138)
+Art. 139)
 
 1
 
@@ -228,59 +221,54 @@ préparation des thèmes ..................... Fr. 400.– par thème
 Organisation
 a) sessions
 
-Art. 149) 1En principe, la commission organise les sessions d'examen en
+Art. 1410) 1En principe, la commission organise les sessions d'examen en
 mars, juin, septembre et novembre.
 2
 
 Selon les besoins, la commission a le choix de fixer une cinquième session
 facultative.
-3
 
-Elle en arrête les dates.
-
-7)
 8)
+
+Teneur selon A du 18 janvier 2012 (FO 2012 N° 3) avec effet au 1er février 2012
+Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 er juillet 2012
+10) Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 25 juin 2012 (FO 2012 N° 26) avec
+effet au 1er juillet 2012
 9)
-
-er
-
-Teneur selon A du 18 janvier 2012 (FO 2012 N° 3) avec effet au 1 février 2012
-er
-Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 juillet 2012
-Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 25 juin 2012 (FO 2012 N° 26) avec
-er
-effet au 1 juillet 2012
 
 3
 
 165.101
+3
+
+Elle en arrête les dates.
+
 b) formalités
 d'inscription
 
-Art. 1510) 1Le candidat ou la candidate qui entend se présenter à l'examen en
-fait la demande écrite deux mois au plus avant la fin de son stage au service
-en justifiant qu'il ou elle remplit les conditions légales.
+Art. 1511) 1Le candidat ou la candidate qui entend se présenter à l'examen en
+fait la demande écrite deux mois au plus avant la fin de son stage au service en
+justifiant qu'il ou elle remplit les conditions légales.
 2
 
 La demande doit être accompagnée:
 
 a) des attestations de participation prévues à l'article 20;
-b) des attestations prévues à l'article 4, alinéa 2, lettres c, d et e, si la
-demande est faite plus de trois mois après la fin du stage.
+b) des attestations prévues à l'article 4, alinéa 2, lettres c, d et e, si la demande
+est faite plus de trois mois après la fin du stage.
 3
 
-A l'issue de son stage mais au plus tard avant le début de la session
-d'examen, le candidat ou la candidate doit faire parvenir au service les
-certificats des maîtres ou maîtresses de stage attestant la durée légale.
+A l'issue de son stage mais au plus tard avant le début de la session d'examen,
+le candidat ou la candidate doit faire parvenir au service les certificats des
+maîtres ou maîtresses de stage attestant la durée légale.
 c) délai
 d'inscription
 
-Art. 1611) 1La demande est adressée au service deux mois au moins avant le
+Art. 1612) 1La demande est adressée au service deux mois au moins avant le
 début de la session choisie.
 2
 
-La commission peut limiter à onze le nombre de candidats et candidates
-admis-es à la session.
+La commission peut limiter à onze le nombre de candidats et candidates admises à la session.
 3
 
 L'admission est alors opérée en fonction de l'ordre d'inscription.
@@ -291,10 +279,10 @@ a) généralités
 b) épreuves
 écrites
 
-Art. 1712) L'examen comporte trois épreuves écrites et une épreuve orale.
-Art. 1813) 1L'examen comporte trois épreuves écrites, soit la rédaction d'un
-acte de procédure, d'un recours et d'une consultation, dans tout domaine du
-droit mais en tous les cas un en droit privé et un en droit public ou pénal.
+Art. 1713) L'examen comporte trois épreuves écrites et une épreuve orale.
+Art. 1814) 1L'examen comporte trois épreuves écrites, soit la rédaction d'un acte
+de procédure, d'un recours et d'une consultation, dans tout domaine du droit
+mais en tous les cas un en droit privé et un en droit public ou pénal.
 2
 
 La commission taxe chacun des travaux de l'appréciation réussi ou non réussi
@@ -313,7 +301,7 @@ Les épreuves se déroulent chacune sur une journée, selon un horaire fixé par
 la commission d'examen.
 c) épreuve orale
 
-Art. 1914) 1L'examen oral débute par une plaidoirie d’une durée maximale de
+Art. 1915) 1L'examen oral débute par une plaidoirie d’une durée maximale de
 15 minutes, prononcée devant la commission sur la base d'un dossier mis à
 disposition pendant deux heures.
 2
@@ -322,6 +310,19 @@ L'examen oral comprend en outre une épreuve en trois parties équivalentes
 (réflexion sur une question juridique de tout ordre; règles de procédure civile,
 pénale ou administrative; normes applicables à la profession d'avocat-e) d'une
 durée de 30 minutes au moins.
+
+11)
+
+Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 3 décembre 2007 (FO 2007 N° 92)
+Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 er juillet 2012
+13) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+14) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+15) Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+12)
+
+4
+
+165.101
 3
 
 La commission apprécie globalement l'examen oral, qu'elle qualifie de réussi
@@ -330,32 +331,16 @@ ou de non réussi.
 
 En cas d'échec à l'examen oral, la réussite des écrits demeure acquise.
 
-10)
-
-Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 3 décembre 2007 (FO 2007 N° 92)
-er
-Teneur selon A du 25 juin 2012 (FO 2012 N° 26) avec effet au 1 juillet 2012
-12)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-13)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-14)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-11)
-
-4
-
-165.101
 Attestations de
 participation
 
-Art. 2015) 1Le candidat ou la candidate doit obtenir, durant son stage, six
+Art. 2016) 1Le candidat ou la candidate doit obtenir, durant son stage, six
 attestations de participation, comme mandataire d’une partie ou comme
-assistant-e de son maître de stage, à une audience où il ou elle s'est exprimée ou pouvait être amené-e à le faire.
-2
-
+assistant-e de son maître de stage, à une audience où il ou elle s'est exprimé-e
+ou pouvait être amené-e à le faire.
 L’une au moins de ces attestations doit porter sur une plaidoirie.
 
+2
 3
 
 Les attestations ne portent pas sur la qualité de l'intervention. Elles doivent
@@ -372,7 +357,7 @@ déroulement de l'examen.
 
 Tricherie
 
-Art. 2316) Le candidat ou la candidate surpris-e à tricher est réputé-e avoir
+Art. 2317) Le candidat ou la candidate surpris-e à tricher est réputé-e avoir
 échoué à la session.
 
 Communication
@@ -398,8 +383,8 @@ En cas d'échec, il ou elle doit se réinscrire dans les six mois qui suivent.
 
 3
 
-Le candidat ou la candidate qui ne s'est pas inscrit-e ou réinscrit-e dans le
-délai fixé, ou qui a échoué trois fois, n'est plus admis-e à l'examen.
+Le candidat ou la candidate qui ne s'est pas inscrit-e ou réinscrit-e dans le délai
+fixé, ou qui a échoué trois fois, n'est plus admis-e à l'examen.
 4
 
 Les délais fixés pour s'inscrire ou se réinscrire à l'examen peuvent être
@@ -417,8 +402,8 @@ ou surveillantes.
 Les candidats et les candidates se munissent de la documentation et des
 ouvrages indiqués par la commission.
 
-15)
 16)
+17)
 
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
@@ -428,21 +413,7 @@ Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
 165.101
 
 CHAPITRE 4
-Liste des avocates
-neuchâtelois
-
-et
-
-des
-
-avocats
-
-titulaires
-
-d'un
-
-brevet
-
+Liste des avocates et des avocats titulaires d'un brevet neuchâtelois
 Compétence
 
 Art. 27 Le service gère la liste des avocates et des avocats titulaires d'un
@@ -477,18 +448,18 @@ titulaires d'un
 brevet d'avocat- b) des attestions prévues à l'article 4, alinéa 2, lettres a, c, d et e;
 e cantonal
 
-c) des pièces nécessaires à établir qu'il ou elle pratique en toute
-indépendance; une déclaration aux termes de laquelle il ou elle a une étude
-ouverte au public ou est employé par des personnes elles-mêmes inscrites
-au rôle officiel du barreau neuchâtelois est réputée suffisante;
-d) le cas échéant, d'une déclaration aux termes de laquelle il ressort qu'il ou
-elle est employé-e d'une organisation reconnue d'utilité publique et qu'il ou
-elle entend limiter son activité à des mandats concernant exclusivement le
-but visé par cette organisation.
+c) des pièces nécessaires à établir qu'il ou elle pratique en toute indépendance;
+une déclaration aux termes de laquelle il ou elle a une étude ouverte au public
+ou est employé par des personnes elles-mêmes inscrites au rôle officiel du
+barreau neuchâtelois est réputée suffisante;
+d) le cas échéant, d'une déclaration aux termes de laquelle il ressort qu'il ou elle
+est employé-e d'une organisation reconnue d'utilité publique et qu'il ou elle
+entend limiter son activité à des mandats concernant exclusivement le but
+visé par cette organisation.
 2
 
-L'avocat-e peut être invité-e par le service à fournir d'autres renseignements
-ou à produire d'autres pièces.
+L'avocat-e peut être invité-e par le service à fournir d'autres renseignements ou
+à produire d'autres pièces.
 b) pour les avocat- Art. 31 Hormis les pièces justificatives mentionnées à l'article 30, alinéa 1,
 e-s ressortisl'avocat-e ressortissant-e d'un Etat membre de l'UE ou de l'AELE doit déposer
 sant-e-s d'un
@@ -502,12 +473,12 @@ inscrit-e pendant trois ans au moins au tableau des avocats ou avocates
 pratiquant sous leur titre professionnel d'origine, accompagnée soit des
 justificatifs nécessaires à la constatation que, durant cette période, il ou elle
 a exercé une activité effective et régulière en droit suisse, soit d'une
+attestation de l'autorité de surveillance démontrant qu'il ou elle a passé avec
+succès un entretien de vérification de ses compétences professionnelles.
 
 6
 
 165.101
-attestation de l'autorité de surveillance démontrant qu'il ou elle a passé avec
-succès un entretien de vérification de ses compétences professionnelles.
 Décision
 
 Art. 32
@@ -588,13 +559,13 @@ compétente de son Etat de provenance.
 
 Le service gère le tableau.
 
-7
-
-165.101
 Publication
 
 Art. 40 L'inscription au tableau public est publiée dans la Feuille officielle.
 
+7
+
+165.101
 CHAPITRE 7
 Epreuve d'aptitude
 Requête
@@ -613,8 +584,8 @@ b) d'une copie certifiée conforme du diplôme lui permettant l'exercice de la
 profession d'avocat-e dans un Etat membre de l'UE ou de l'AELE.
 3
 
-L'avocat-e peut être invité-e par le service à fournir d'autres renseignements
-ou à produire d'autres pièces.
+L'avocat-e peut être invité-e par le service à fournir d'autres renseignements ou
+à produire d'autres pièces.
 Transmission
 
 Art. 42 Le service transmet au département, qui statue, et, cas échéant, saisit
@@ -622,8 +593,7 @@ la commission d'examen.
 
 Commission
 
-Art. 43 La commission arrête sa composition, conformément à l'article 22
-LAv.
+Art. 43 La commission arrête sa composition, conformément à l'article 22 LAv.
 
 Contenu de
 l'épreuve
@@ -653,8 +623,8 @@ de l'épreuve et l'intendance.
 Appréciation de
 l'épreuve
 
-Art. 4817) Les articles 18 et 19 sont applicables par analogie à l'appréciation
-de l'épreuve.
+Art. 4818) Les articles 18 et 19 sont applicables par analogie à l'appréciation de
+l'épreuve.
 
 Communication
 des résultats
@@ -669,7 +639,7 @@ membre de la commission, est transmise au service.
 
 Une expédition en est remise séance tenante à l'avocat-e.
 
-17)
+18)
 
 8
 
@@ -694,8 +664,8 @@ b) des justificatifs démontrant que l'avocat-e a exercé une activité effectiv
 régulière mais d'une durée inférieure à trois ans en droit suisse.
 3
 
-L'avocat-e peut être invité-e par le service à fournir d'autres renseignements
-ou à produire d'autres pièces.
+L'avocat-e peut être invité-e par le service à fournir d'autres renseignements ou
+à produire d'autres pièces.
 Transmission
 
 Art. 51 Le service transmet la requête au département, qui statue et, cas
@@ -703,8 +673,7 @@ Art. 51 Le service transmet la requête au département, qui statue et, cas
 
 Commission
 
-Art. 52 La commission arrête sa composition, conformément à l'article 22
-LAv.
+Art. 52 La commission arrête sa composition, conformément à l'article 22 LAv.
 
 Entretien
 a) convocation
@@ -747,9 +716,9 @@ CHAPITRE 9
 Assurance responsabilité civile
 Couverture exigée
 
-Art. 5918)
+Art. 5919)
 
-18)
+19)
 
 Abrogé par A du 3 décembre 2007 (FO 2007 N° 92)
 
@@ -763,9 +732,9 @@ droit antérieur
 
 Art. 60 Sont abrogés:
 a) le règlement d'exécution de la loi sur la profession d'avocat (RELAv), du 23
-décembre 199819);
+décembre 199820);
 b) l'arrêté d'exécution provisoire de la loi fédérale sur la libre circulation des
-avocats (loi sur les avocats; LLCA), du 8 juillet 200220).
+avocats (loi sur les avocats; LLCA), du 8 juillet 200221).
 
 Entrée en vigueur
 et publication
@@ -781,22 +750,19 @@ Le présent règlement entre en vigueur le 1er juin 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 3 décembre 200721)
+Disposition transitoire à la modification du 3 décembre 200722)
 Le candidat ou la candidate qui, au moment de l’entrée en vigueur du présent
 arrêté, a commencé un stage peut, pour accéder à l’examen, présenter à son
 gré trois attestations de plaidoiries ou six attestations de participation. Il ou elle
-est au surplus tenu(e) de plaider devant la commission, conformément à
-l'article 19, alinéa 1, du présent arrêté.
+est au surplus tenu(e) de plaider devant la commission, conformément à l'article
+19, alinéa 1, du présent arrêté.
 
-19)
-
-o
-
-FO 1999 N 1
-Non publié
-21)
-FO 2007 N° 92
 20)
+
+FO 1999 No 1
+Non publié
+22) FO 2007 N° 92
+21)
 
 10
 
@@ -820,12 +786,12 @@ Stage
 
 Demande d'autorisation de stage ........................................................
 Retrait de l'autorisation de stage .........................................................
-Début du stage ....................................................................................
+Début du stage ...................................................................................
 Interruption du stage ...........................................................................
-Prolongation du stage en cas d'interruption involontaire.......................
+Prolongation du stage en cas d'interruption involontaire ......................
 Places de stage auprès des magistrat-e-s ..........................................
 Stage dans un service public: statut ....................................................
-Formation ............................................................................................
+Formation ...........................................................................................
 
 CHAPITRE 3
 
@@ -900,9 +866,9 @@ neuchâtelois
 
 Requête ..............................................................................................
 Pièces justificatives:
-a) pour les titulaires d'un brevet d'avocat-e cantonal ...........................
-b) pour les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou de
-l'AELE ............................................................................................
+a) pour les titulaires d'un brevet d'avocat-e cantonal ..........................
+b) pour les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou
+de l'AELE .......................................................................................
 Décision ..............................................................................................
 
 29
@@ -977,7 +943,7 @@ b) contenu .....................................................................
 Publicité ..............................................................................................
 Modalités de l'épreuve et intendance ..................................................
 Appréciation de l'entretien ...................................................................
-Communication du résultat ..................................................................
+Communication du résultat .................................................................
 
 CHAPITRE 9
 
