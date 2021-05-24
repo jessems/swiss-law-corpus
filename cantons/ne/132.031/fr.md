@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.031"
 title: "Arrêté instituant le prix interculturel neuchâtelois « Salut l'étranger »"
 lang: "fr"
-version: "2018-08-22"
-source: "https://www.lexfind.ch/tolv/60742/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11495"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ instituant le prix interculturel neuchâtelois « Salut
 l’étranger »
 
 État au
-22 août 2018
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’État et de l’administration cantonale
@@ -27,8 +27,8 @@ vu la loi sur l’organisation du Conseil d’État et de l’administration can
 vu la loi sur l’intégration et la cohésion multiculturelle, du 26 août 19962) ;
 vu le règlement sur l’intégration et la cohésion multiculturelle, du 14 novembre
 20173) ;
-sur la proposition du conseiller d'État, chef du Département de l’économie et
-de l’action sociale,
+sur la proposition du conseiller d'État, chef du Département de l’économie et de
+l’action sociale,
 arrête :
 
 Création du prix
@@ -40,14 +40,14 @@ But
 
 Art. 2 Le prix interculturel neuchâtelois « Salut l’étranger » est destiné à
 récompenser, reconnaître et faire connaître une personne ou un groupe de
-personnes, de tous âges et de toutes nationalités, qui par une œuvre, un
-projet, un parcours de vie, un acte, voire une parole ou une attitude, aura
-favorisé sur le territoire cantonal :
+personnes, de tous âges et de toutes nationalités, qui par une œuvre, un projet,
+un parcours de vie, un acte, voire une parole ou une attitude, aura favorisé sur
+le territoire cantonal :
 a) le dialogue interculturel et interconvictionnel ;
-b) le respect de l’autre, le vivre ensemble et les interactions entre personnes
-de différentes appartenances culturelles ;
-c) la reconnaissance pour chacune et chacun, sans discriminations, de sa
-place dans la société neuchâteloise.
+b) le respect de l’autre, le vivre ensemble et les interactions entre personnes de
+différentes appartenances culturelles ;
+c) la reconnaissance pour chacune et chacun, sans discriminations, de sa place
+dans la société neuchâteloise.
 
 Dotation et
 lauréat-e-s
@@ -62,21 +62,15 @@ Concours
 
 Art. 4 1Le prix fait l’objet d’un concours annuel, ouvert à chacun et chacune. Il
 reçoit la publicité nécessaire.
-2
-
 Les propositions sont adressées à la Communauté pour l’intégration et la
 cohésion multiculturelle (CICM), ci-après désignée la communauté, ou au
 service de la cohésion multiculturelle (COSM), qui les transmet au jury.
+2
 
-o
-
-FO 2018 N 34
-1)
-RSN 152.100
-2)
-RSN 132.04
-3)
-RSN 132.041
+FO 2018 No 34
+1) RSN 152.100
+2) RSN 132.04
+3) RSN 132.041
 
 1
 
@@ -93,22 +87,22 @@ Attribution du prix
 
 Art. 6
 
-1
-
 Le jury statue en fin d’année.
 
-2
+1
 
 Il est libre de sa décision et peut même renoncer à l’attribution du prix.
 
+2
+
 Exécution
 
-Art. 7 Le Département de l’économie et de l’action sociale est chargé de
+Art. 74) Le Département de l’emploi et de la cohésion sociale est chargé de
 l’exécution du présent arrêté.
 
 Abrogation
 
-Art. 8 L’arrêté instituant le prix « Salut l’étranger ! », du 20 mars 19954), est
+Art. 8 L’arrêté instituant le prix « Salut l’étranger ! », du 20 mars 19955), est
 abrogé.
 
 Entrée en vigueur
@@ -127,8 +121,13 @@ neuchâteloise.
 
 4)
 
+5)
+
 2
 
-o
-
-FO 1995 N 28
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+FO 1995 No 28
