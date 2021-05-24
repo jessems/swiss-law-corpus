@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "212.120"
 title: "Règlement sur l'état civil"
 lang: "fr"
-version: "2021-01-25"
-source: "https://www.lexfind.ch/tolv/200556/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11181"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 sur l'état civil (REC)
 
 Etat au
-25 janvier 2021
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 39 à 49 et 97 à 103 du code civil suisse1), ainsi que 52 et 54 de
@@ -60,7 +60,7 @@ Section 1 – Autorités cantonales
 Autorité de
 surveillance
 
-Art. 55) 1Le Département de la justice, de la sécurité et de la culture (ci-après:
+Art. 55) 1Le Département de l’économie, de la sécurité et de la culture (ci-après:
 le département) est l'autorité cantonale de surveillance. Ses tâches découlent
 de la législation fédérale.
 FO 2000 No 52
@@ -68,10 +68,10 @@ FO 2000 No 52
 2) RS 211.112.1
 3) RS 172.042.110
 4) RS 143.12
-5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011. La
+5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011. La
 désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
 
 1
 
@@ -140,21 +140,26 @@ b) Conditions
 Art. 12 Les conditions pour être nommé en qualité d'officier de l'état civil ou de
 suppléant sont régies par la législation fédérale.
 
-Formation de base
-
 6)
 7)
 
 2
 
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RSN 322.0
 Teneur selon A du 16 mai 2001 (FO 2001 N° 37), A du 22 décembre 2008 (FO 2008 N° 58),
 A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat et A du 25 janvier 2021 (FO 2021 N°
 4) avec effet immédiat
 
 212.120
-Art. 13 1L'entrée en fonction d'un nouvel officier d'état civil ou d'un suppléant
+Formation de base Art. 13
+
+1
+
+L'entrée en fonction d'un nouvel officier d'état civil ou d'un suppléant
 ne peut intervenir qu'après une formation arrêtée par l'autorité de surveillance.
+
 Financement
 
 2
@@ -215,9 +220,7 @@ domicile, mais qui sont décédées en dehors du canton ou à l'étranger.
 2. Au préposé au contrôle des habitants, toutes les inscriptions se rapportant
 à des personnes domiciliées dans la commune.
 B. Entre le 1er et le 10 de chaque mois:
-3. Au service de la santé publique, le tableau statistique mensuel des
-naissances, mariages et décès, ainsi que les certificats de décès du mois
-précédent.
+
 8)
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011. La
@@ -228,6 +231,9 @@ attributions et l'organisation des départements et de la chancellerie d'Etat, d
 3
 
 212.120
+3. Au service de la santé publique, le tableau statistique mensuel des
+naissances, mariages et décès, ainsi que les certificats de décès du mois
+précédent.
 C. Selon les besoins:
 4. Au service des archives de l’Etat de Neuchâtel, les communications des
 mentions marginales à porter sur les duplicatas des registres déjà
@@ -296,16 +302,16 @@ Acte d'origine
 Autorité
 compétente
 
+4
+
 Art. 26 L'acte d'origine est délivré par l'officier de l'état civil du lieu d'origine.
 
+212.120
 Forme
 
 Art. 27 Il est établi sur la formule imprimée aux frais des communes par la
 chancellerie d'Etat selon le modèle fixé par le Conseil fédéral.
 
-4
-
-212.120
 Répertoire
 
 Art. 28 Chaque arrondissement d'état civil tient un répertoire des actes
