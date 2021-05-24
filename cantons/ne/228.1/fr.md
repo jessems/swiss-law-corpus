@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "228.1"
 title: "Arrêté concernant l'organisation du registre du commerce"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55054/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10359"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant l'organisation du registre du commerce
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 927 du code des obligations1);
@@ -31,14 +30,14 @@ sur la proposition du conseiller d'Etat, chef du Département de la justice, de 
 santé et de la sécurité,
 arrête:
 
-Article premier 1Le registre du commerce est organisé de manière
-centralisée pour l'ensemble du canton.
+Article premier 1Le registre du commerce est organisé de manière centralisée
+pour l'ensemble du canton.
 2
 
 Il est tenu conformément aux dispositions du droit fédéral.
 
-Art. 25) 1Le Département de l’économie et de l'action sociale est l'autorité
-cantonale de surveillance.
+Art. 25) 1Le Département de l’économie, de la sécurité et de la culture est
+l'autorité cantonale de surveillance.
 2
 
 Ses décisions peuvent faire l'objet d'un recours au Tribunal cantonal.
@@ -46,9 +45,8 @@ Ses décisions peuvent faire l'objet d'un recours au Tribunal cantonal.
 Art. 36) L'office du registre du commerce relève administrativement du service
 de l'économie.
 Art. 4 1Le préposé au registre du commerce est responsable de la
-conservation du registre des régimes matrimoniaux et des déclarations
-prévues aux articles 9e, alinéa 1, et 10b, alinéa 1, du titre final du code civil
-suisse.
+conservation du registre des régimes matrimoniaux et des déclarations prévues
+aux articles 9e, alinéa 1, et 10b, alinéa 1, du titre final du code civil suisse.
 2
 
 Il en assure la consultation.
@@ -56,35 +54,24 @@ Il en assure la consultation.
 Art. 5 Le préposé au registre du commerce est compétent pour prononcer les
 amendes d'ordre prévues à l'article 943 du code des obligations.
 
-o
-
-FO 1996 N 51
-1)
-RS 220
-2)
-RS 221.411
-3)
-RS 210
-4)
-RSN 152.100
-5)
-er
-o
-Teneur selon A du 1 juillet 1998 (FO 1998 N 50) et A du 22 décembre 2010 (FO 2010 N°
-er
-51) avec effet au 1 janvier 2011. La désignation du département a été adaptée en
-application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
-er
-la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-6)
-er
-Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) avec effet rétroactif au 1 janvier 2008
+FO 1996 No 51
+1) RS 220
+2) RS 221.411
+3) RS 210
+4) RSN 152.100
+5) Teneur selon A du 1er juillet 1998 (FO 1998 No 50) et A du 22 décembre 2010 (FO 2010 N°
+51) avec effet au 1er janvier 2011. La désignation du département a été adaptée en application
+de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 25 mai
+2021 (FO 2021 N° 21), avec effet immédiat.
+6) Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) avec effet rétroactif au 1 er janvier 2008
 
 1
 
 228.1
-Art. 6 L'arrêté concernant le registre du commerce, du 5 décembre 19947),
-est abrogé.
+Art. 6 L'arrêté concernant le registre du commerce, du 5 décembre 19947), est
+abrogé.
 Art. 7
 
 1
@@ -100,6 +87,4 @@ neuchâteloise.
 
 2
 
-o
-
-FO 1994 N 96
+FO 1994 No 96
