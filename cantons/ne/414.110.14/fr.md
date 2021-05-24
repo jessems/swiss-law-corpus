@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14"
 title: "Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM)"
 lang: "fr"
-version: "2020-04-27"
-source: "https://www.lexfind.ch/tolv/189145/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208731/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du Centre interrégional de formation des Montagnes
 neuchâteloises (CIFOM)
 
 Etat au
-27 avril 2020
+25 mai 2021
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -310,8 +310,8 @@ l'objet d'un recours auprès de la direction générale dans un délai de 30 jou
 2
 
 Les décisions rendues par la direction générale peuvent faire l'objet d'un
-recours auprès du Département de l'éducation et de la famille dans un délai de
-30 jours.
+recours auprès du Département de la formation, de la digitalisation et des
+sports dans un délai de 30 jours.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -321,15 +321,20 @@ TITRE V
 Dispositions finales
 Entrée en vigueur
 
-Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008.
 6)
 
 7)
 
 4
 
-Teneur selon A du 29 septembre 2010 (FO 2010 N° 40). La désignation du département a
-été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-1er août 2013.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RSN 152.130
+
+414.110.14
+Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008.
+
+5
