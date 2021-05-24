@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.17"
 title: "Règlement concernant le Cours de maturité et de sensibilisation à la profession de l’Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/206452/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33304"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ interrégional de formation des Montagnes neuchâteloises
 (Ester-CIFOM)
 
 Etat au
-1er mars 2021
+25 mai 2021
 
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
 vu l'ordonnance sur la formation professionnelle, du 19 novembre 20032);
@@ -279,26 +279,32 @@ CHAPITRE 6
 Dispositions finales
 Voie de recours
 
-Art. 19 1Les décisions rendues en application du présent règlement peuvent
+Art. 1911) 1Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès de la direction générale du CIFOM, puis du
-Département de l'éducation, de la culture et des sports.
+Département de la formation, de la digitalisation et des sports.
 2
 
 Les recours doivent être adressés par écrit, dans les 30 jours dès la
 communication de la décision, selon la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 197911).
+administratives (LPJA), du 27 juin 197912).
+
+11)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+12) RSN 152.130
+
+4
+
+414.110.17
 Durée du projet
 
 Art. 20 Le CMS est prévu pour une durée d'un an. Il débute à la rentrée scolaire
 2012-2013.
 
-11)
-
-4
-
-RSN 152.130
-
-414.110.17
 Entrée en vigueur
 
 Art. 21
