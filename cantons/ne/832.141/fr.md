@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.141"
 title: "Arrêté approuvant la convention collective neuchâteloise de travail pour le personnel éducatif et socio-professionnel et ses avenants Nos 2, 3, 4 et 5"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57071/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225624/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10802"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ de travail pour le personnel éducatif et
 socio-professionnel et ses avenants Nos 2, 3, 4 et 5
 
 Etat au
-e
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés, du 22 novembre
@@ -54,23 +53,19 @@ convention collective de travail neuchâteloise pour le personnel éducatif et
 socio-professionnel passée entre l'Association neuchâteloise des maisons
 pour enfants et adolescents et l'Association neuchâteloise des travailleurs de
 RLN XVI 632
-1)
-RSN 832.10
-2)
-RSN 832.101
-3)
-RSN 820.22
-4)
-RSN 820.221
+1) RSN 832.10
+2) RSN 832.101
+3) RSN 820.22
+4) RSN 820.221
 
 1
 
 832.141
 l'éducation spécialisée, des 4 juillet 19785), 2 juillet 19866) et 11 janvier 19847),
 qui sont abrogés.
-Art. 58) Le Département de la justice, de la sécurité et de la culture est chargé
-de l'application du présent arrêté qui entre en vigueur immédiatement, sera
-publié dans la Feuille officielle et inséré au Recueil de la législation
+Art. 58) Le Département de l’économie, de la sécurité et de la culture est
+chargé de l'application du présent arrêté qui entre en vigueur immédiatement,
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 5)
@@ -83,7 +78,8 @@ neuchâteloise.
 RLN VII 62
 RLN XII 3
 RLN X 106
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
