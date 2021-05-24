@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.501"
 title: "Règlement d’exécution de la loi sur la base de données des établissements, entreprises et entités du Canton de Neuchâtel"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/64829/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12502"
 format: "pdf"
 ---
@@ -20,14 +20,13 @@ d’exécution de la loi sur la base de données des
 Neuchâtel (RELBDEEE)
 
 État au
-er
-1 janvier 2018
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la base de données des établissements, entreprises et entités du
 Canton de Neuchâtel (LBDEEE), du 26 septembre 20171) ;
-sur la proposition du conseiller d'État, chef du Département de l’économie et
-de l’action sociale,
+sur la proposition du conseiller d'État, chef du Département de l’économie et de
+l’action sociale,
 arrête :
 
 Données
@@ -49,8 +48,8 @@ l) numéro de téléphone (si disponible) ;
 m) adresse Internet (si disponible).
 2
 
-La base de données peut contenir des adresses additionnelles à celles
-figurant au REE.
+La base de données peut contenir des adresses additionnelles à celles figurant
+au REE.
 3
 
 Les données concernant les entreprises et établissements ne figurant pas au
@@ -68,31 +67,28 @@ b) les personnes physiques et morales et le groupement de personnes de droit
 privé qui accomplissent des tâches d'intérêt public ou déléguées par une
 entité au sens de l'alinéa premier ;
 
-o
-
-FO 2017 N 46
-1)
-RSN 150.50
+FO 2017 No 46
+1) RSN 150.50
 
 1
 
 150.501
 c) les institutions, établissements ou société de droit privé ou de droit public
 cantonal dans lesquels un ou plusieurs entités au sens de l'alinéa premier
-disposent ensemble au moins d'une participation majoritaire, dans la
-mesure où ils accomplissent des tâches d'intérêt public.
+disposent ensemble au moins d'une participation majoritaire, dans la mesure
+où ils accomplissent des tâches d'intérêt public.
 3
 
 Les entités mentionnées à l'alinéa 2 ne peuvent obtenir d'accès à la BDEEE
-que dans la mesure où elles sont déjà reliées au réseau informatique de
-l'entité neuchâteloise.
+que dans la mesure où elles sont déjà reliées au réseau informatique de l'entité
+neuchâteloise.
 Modalités d'accès
 
 Art. 3
 
-1
-
 La BDEEE est accessible par le nœud cantonal.
+
+1
 
 2
 
@@ -100,23 +96,23 @@ Toutes les demandes d'accès doivent être adressées au service informatique
 de l’entité neuchâteloise (SIEN).
 3
 
-Il incombe à l'entité requérant l'accès de démontrer que ceux de ses
-employés qui bénéficieront de l'accès à la BDEEE sont soumis au secret de
-fonction.
+Il incombe à l'entité requérant l'accès de démontrer que ceux de ses employés
+qui bénéficieront de l'accès à la BDEEE sont soumis au secret de fonction.
 4
 
-L'accès aux entités mentionnées à l'article 2, alinéa 2 peut faire l'objet de
-limites temporelles.
+L'accès aux entités mentionnées à l'article 2, alinéa 2 peut faire l'objet de limites
+temporelles.
 Émolument dû
 Art. 4 1Chaque extraction donne lieu à un émolument 400 francs.
 pour l'extraction de
 2
 données
 Le SIEN facture et encaisse l’émolument.
-3
 
 Il n'est pas perçu d'émolument auprès des entités mentionnées à l’article 2,
 alinéa 1.
+3
+
 Procédure de
 mise à jour
 pour les
@@ -128,8 +124,8 @@ au REE et modifier les données issues du REE qui lui paraissent erronées.
 2
 
 Le SIEN est immédiatement informé de toute introduction de nouvelles
-données et de toute modification de données existantes opérées
-conformément à l'alinéa 1.
+données et de toute modification de données existantes opérées conformément
+à l'alinéa 1.
 3
 
 Il transmet à l'OFS les données introduites ou modifiées par les utilisateurs
@@ -140,30 +136,30 @@ Il conserve un historique des modifications apportées par les utilisateurs.
 
 5
 
-Il veille à la mise à jour des données de la BDEEE sur la base des données
-du REE.
+Il veille à la mise à jour des données de la BDEEE sur la base des données du
+REE.
 Procédure de
 mise à jour
 pour les
 données nonissues du REE
 
-Art. 6 1L'utilisateur peut introduire dans la BDEEE des données ne figurant
-pas au REE et dont le Conseil d'État dresse la liste.
+Art. 6 1L'utilisateur peut introduire dans la BDEEE des données ne figurant pas
+au REE et dont le Conseil d'État dresse la liste.
 2
 
 Le SIEN vérifie la plausibilité des données introduites conformément à l'alinéa
 1.
-3
-
 L’utilisateur est seul responsable de l’introduction des données mentionnées à
 l'alinéa 1. Il lui incombe en particulier de s'assurer qu'il est en droit de divulguer
 aux autres utilisateurs les données ainsi introduites.
+3
+
 Maître du fichier
 
-Art. 7 1Le service de l’économie est maître du fichier au sens de la
-convention intercantonale relative à la protection des données et à la
-transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9
-mai 20122).
+Art. 7 1Le service de l’économie est maître du fichier au sens de la convention
+intercantonale relative à la protection des données et à la transparence dans les
+cantons du Jura et de Neuchâtel (CPDT-JUNE), du 9 mai 20122).
+
 2)
 
 2
@@ -187,7 +183,16 @@ Le présent règlement entre en vigueur au 1er janvier 2018.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-Art. 9 Le Département de l'économie et de l'action sociale et le Département
-des finances et de la santé sont chargés de l'exécution du présent arrêté.
+Art. 93) Le Département de l'économie, de la sécurité et de la culture et le
+Département des finances et de la santé sont chargés de l'exécution du présent
+arrêté.
+
+3)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
