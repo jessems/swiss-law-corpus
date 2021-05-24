@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.6"
 title: "Arrêté relatif à la surveillance et au financement des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins"
 lang: "fr"
-version: "2017-06-01"
-source: "https://www.lexfind.ch/tolv/62627/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11849"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ prenant en charge des personnes sujettes à des
 conduites addictives et tributaires de soins1)
 
 Etat au
-er
-1 juin 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 79 de la loi de santé, du 6 février 19952);
@@ -66,24 +65,13 @@ et d’hébergement de l’adulte (SAHA, ci-après: le service).
 
 1)
 
-er
-
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
-o
-FO 1999 N 64
-2)
-RSN 800.1
-3)
-er
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
-4)
-er
-Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 22 juin 2011 (FO 2011 N° 27) avec
-er
-er
-effet au 1 juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1
+Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+FO 1999 No 64
+2) RSN 800.1
+3) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+4) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
+5) Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 22 juin 2011 (FO 2011 N° 27) avec
+effet au 1er juillet 2011 et A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er
 juin 2017
 
 1
@@ -217,38 +205,34 @@ d'exécution de la loi sur les mesures en faveur des invalides, du 29 mars
 Recours
 
 Art. 168) Les décisions du service peuvent faire l'objet d'un recours au
-Département de justice, de la sécurité et de la culture9) (ci-après: le
+Département de l’économie, de la sécurité et de la culture (ci-après: le
 département), puis du Tribunal cantonal.
 
 6)
 7)
 8)
 
-9)
-
-er
-
-Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
+Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 RSN 820.221
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011 et A du
-er
-22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 juin 2017
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011 et A du
+22 novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017. L
+désignations du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
 
 802.6
+
 Exécution
 
-Art. 1710) Le département est chargé de l'exécution du présent arrêté, qui
+Art. 179) Le département est chargé de l'exécution du présent arrêté, qui
 entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
-10)
+9)
 
 4
 
