@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/200558/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-1er janvier 2021
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -41,9 +41,9 @@ Autorités
 compétentes
 
 Art. 24) 1Sous réserve des compétences du Conseil d'Etat, le Département de
-l'éducation et de la famille (ci-après: le département) est chargé de l'application
-des dispositions fédérales et cantonales en matière de formation professionnelle
-et continue.
+la formation, de la digitalisation et des sports (ci-après: le département) est
+chargé de l'application des dispositions fédérales et cantonales en matière de
+formation professionnelle et continue.
 2
 
 Le service des formations postobligatoires et de l'orientation (ci-après: le
@@ -56,21 +56,22 @@ fixées au titre VI du présent règlement.
 TITRE II
 Voies de formation, certifications et validations
 CHAPITRE PREMIER
-Voies de formation
 
 FO 2006 No 63
 1) RS 412.10
 2) RS 412.101
 3) RSN 414.10
-4) Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1er janvier 2010
+4) Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier 2010
 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011. La désignation
 du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
-l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-31), avec effet au 1er août 2013.
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
 
 1
 
 414.110
+Voies de formation
 Formation
 professionnelle
 initiale
@@ -149,6 +150,14 @@ acquis auprès du département.
 
 La procédure de validation qui intervient dans un délai de cinq ans dès le début
 des mesures préparatoires est gratuite.
+
+5)
+
+2
+
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+
+414.110
 4. Formation
 professionnelle
 initiale de trois
@@ -157,16 +166,6 @@ a) passerelles
 
 Art. 76) 1Les ordonnances sur la formation professionnelle initiale de trois ou
 quatre ans définissent les conditions d'accès en deuxième année pour les
-
-5)
-6)
-
-2
-
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-
-414.110
 personnes titulaires d'une attestation fédérale de formation professionnelle
 initiale de deux ans (AFP).
 2
@@ -246,13 +245,8 @@ canton.
 
 Il octroie des mandats de prestations aux lycées d'enseignement professionnel
 pour la mise à disposition de l'offre.
-6. Formation
-professionnelle
-supérieure
 
-Art. 12 1Par formation professionnelle supérieure on entend une formation
-tertiaire non universitaire (art. 15 LFP).
-
+6)
 7)
 8)
 9)
@@ -260,10 +254,17 @@ tertiaire non universitaire (art. 15 LFP).
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
+Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 
 3
 
 414.110
+6. Formation
+professionnelle
+supérieure
+
+Art. 12 1Par formation professionnelle supérieure on entend une formation
+tertiaire non universitaire (art. 15 LFP).
 2
 
 Le Conseil d'Etat est compétent pour définir l'offre dispensée par les écoles
@@ -339,12 +340,8 @@ procédure de qualification, sauf demande expresse du-de la candidat-e pour
 répéter l’entier de l'examen.
 b)
 
-admission à la Art. 15 Les candidats doivent avoir accompli la durée légale de la formation
+admission à la
 procédure
-professionnelle initiale pour se présenter à la procédure finale de qualification,
-
-sous réserve de l'octroi d'une réduction de la durée de formation par le service.
-
 10)
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
@@ -355,6 +352,9 @@ Introduit par A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 4
 
 414.110
+Art. 15 Les candidats doivent avoir accompli la durée légale de la formation
+professionnelle initiale pour se présenter à la procédure finale de qualification,
+sous réserve de l'octroi d'une réduction de la durée de formation par le service.
 c)
 
 manquements
@@ -424,8 +424,6 @@ matériel dus
 par
 l’entreprise
 
-b)
-
 Art. 2015) 1L'entreprise formatrice prend en charge les frais de matériel générés
 par les procédures de qualification subies par l'apprenti-e.
 2
@@ -437,20 +435,22 @@ Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partiel
 L'entreprise formatrice peut présenter une demande d'aide financière auprès
 du Fonds pour la formation et le perfectionnement professionnels (ci-après: le
 FFPP).
-
-taxes et frais
-dus par les
-candidats
 13)
 
 Teneur selon A du 23 mars 2011 (FO 2011 N° 12) et A du 11 janvier 2021 (FO 2021 N° 2)
 avec effet rétroactif au 1er janvier 2021
 14) Teneur selon A du 2 juillet 2014 (FO 2014 N° 27) avec effet à la rentrée scolaire 2014-2015
-15) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
+15) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 
 5
 
 414.110
+b)
+
+taxes et frais
+dus par les
+candidats
+
 Art. 21 1Les candidats à une procédure de qualification selon les articles 31 et
 32 OFPr s’acquittent des frais de matériel dont le montant est fixé par le
 département.
@@ -530,8 +530,6 @@ c)
 
 compétences
 
-Art. 26 1Le service est responsable de l'organisation et de la surveillance des
-procédures de qualification.
 16)
 17)
 
@@ -541,6 +539,8 @@ Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 
 414.110
+Art. 26 1Le service est responsable de l'organisation et de la surveillance des
+procédures de qualification.
 2
 
 Le matériel et les fournitures d'examen sont commandés par le service ou par
@@ -610,10 +610,6 @@ professionnel, les compétences identifiées et les preuves de celles-ci.
 Art. 3021) 1Ce bilan est évalué selon les modalités de la profession par des
 experts du métier concerné et de culture générale. Les experts relèvent les
 lacunes constatées.
-2
-
-La commission de validation signale aux candidats les compléments de
-formation qui peuvent être suivis.
 
 18)
 
@@ -626,6 +622,10 @@ Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
 7
 
 414.110
+2
+
+La commission de validation signale aux candidats les compléments de
+formation qui peuvent être suivis.
 3
 
 Ces compléments peuvent prendre différentes formes (notamment stages en
@@ -696,9 +696,6 @@ L’établissement scolaire qui dispense la formation à la pratique professionn
 perçoit un écolage de l’entreprise ou institution formatrice qui la lui a déléguée.
 6
 
-Formation à plein
-temps
-
 22)
 
 Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
@@ -710,6 +707,9 @@ Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
 8
 
 414.110
+Formation à plein
+temps
+
 Art. 3525) 1Les élèves des écoles dont les parents sont domiciliés dans le
 canton bénéficient de cours professionnels gratuits.
 2
@@ -789,7 +789,7 @@ formation professionnelle.
 
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
-27) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
+27) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 26)
 
 9
@@ -952,7 +952,7 @@ de l'école et des experts.
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 32) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
-33) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
+33) Teneur selon A du 19 février 2018 (FO 2018 N° 11) avec effet au 1er mai 2018
 31)
 
 11
@@ -1840,7 +1840,7 @@ b) les directeurs ou directrices d'établissements;
 
 22
 
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1er août 2011 et
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011 et
 A du 19 février 2018 (FO 2018 N° 11) avec effet au 1 er mai 2018
 
 414.110
