@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "414.680"
-title: "Arrêté fixant les émoluments perçus par le Département de l’éducation et de la famille pour l'établissement de documents et de l'offre de prestations relatifs à la formation professionnelle"
+title: "Arrêté fixant les émoluments perçus par le Département de la formation, de la digitalisation et des sports pour l'établissement de documents et de l'offre de prestations relatifs à la formation professionnelle"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/53495/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10062"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ juin
 2008
 
 Arrêté
-fixant les émoluments perçus par le Département de
-l’éducation et de la famille pour l'établissement de
-documents et de l'offre de prestations relatifs à la
-formation professionnelle1)
+fixant les émoluments perçus par le Département de la
+formation, de la digitalisation et des sports pour
+l'établissement de documents et de l'offre de prestations
+relatifs à la formation professionnelle1)
 
 Etat au
-6 juin 2018
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19202);
@@ -48,30 +48,27 @@ f) taxe d'auditeur à la période ..............................................
 
 7.40
 
-2
-
 Les auditrices et auditeurs, non titulaires d’un titre du secondaire 2 reconnu,
 répétant-e-s leur procédure de qualification sans contrat d’apprentissage
 (candidat-e-s libre-s) et souhaitant suivre des cours auprès d’un établissement
 scolaire de la formation professionnelle du canton s’acquittent d’un émolument
 à la période de 7 fr. 40 mais au maximum de 1'000 francs par année scolaire.
+2
 
 1)
 
 Teneur selon A du 11 septembre (FO 2013 N° 37) avec effet au début de l'année scolaire
-2013-2014
-o
-FO 2008 N 29
-2)
-RSN 152.150
-3)
-RSN 414.10
-4)
-Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
-5)
-Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet au début de l'année scolaire 20122013, A du 11 septembre (FO 2013 N° 37) avec effet au début de l'année scolaire 20132014 et A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
-6)
-RS 412.101
+2013-2014. Dans tout le texte, la désignation du département a été adaptée en application
+de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 25
+mai 2021 (FO 2021 N° 21), avec effet immédiat.
+FO 2008 No 29
+2) RSN 152.150
+3) RSN 414.10
+4) Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+5) Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet au début de l'année scolaire 20122013, A du 11 septembre (FO 2013 N° 37) avec effet au début de l'année scolaire 20132014 et A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
+6) RS 412.101
 
 1
 
@@ -79,20 +76,15 @@ RS 412.101
 Art. 2 Le présent arrêté abroge l'arrêté fixant les émoluments perçus par le
 Département de l'instruction publique pour l'établissement de documents
 relatifs à la formation professionnelle, du 30 novembre 19927).
-Art. 38) 1Le Département de l'éducation et de la famille est chargé de
-l'exécution du présent arrêté qui entrera en vigueur le 1er août 2008.
+Art. 3 1Le Département de la formation, de la digitalisation et des sports est
+chargé de l'exécution du présent arrêté qui entrera en vigueur le 1er août 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 7)
-8)
 
 2
 
 RLN XVI 628
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
