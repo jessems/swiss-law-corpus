@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "832.105"
-title: "Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de l'éducation et de la famille"
+title: "Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de la formation, de la digitalisation et des sports"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63720/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12163"
 format: "pdf"
 ---
@@ -17,11 +17,10 @@ octobre
 Arrêté
 fixant les modalités pour les organes de contrôle
 des écoles spécialisées relevant du Département de
-l'éducation et de la famille1)
+la formation, de la digitalisation et des sports1)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -43,8 +42,8 @@ But et champ
 d’application
 
 Article premier Le présent arrêté règle les exigences en matière de révision
-comptable des écoles spécialisées relevant du Département de l’éducation et
-de la famille (ci-après: le département).
+comptable des écoles spécialisées relevant du Département de la formation,
+de la digitalisation et des sports (ci-après: le département).
 
 Principe
 
@@ -62,29 +61,21 @@ L'organe de révision s'assure du respect:
 
 a) des lois en vigueur et de leurs dispositions d'exécution, ainsi que de toutes
 les directives émises par le département;
-
 1)
 
-Dans tout le texte y compris dans le titre, la désignation du département a été adaptée en
-application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
-er
-la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-o
-FO 2008 N 49
-2)
-RS 221.302
-3)
-RSN 601.8
-4)
-RSN 832.10
-5)
-RSN 832.101
-6)
-RSN 820.22
-7)
-RSN 820.221
-8)
-RSN 601.80
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
+FO 2008 No 49
+2) RS 221.302
+3) RSN 601.8
+4) RSN 832.10
+5) RSN 832.101
+6) RSN 820.22
+7) RSN 820.221
+8) RSN 601.80
 
 1
 
