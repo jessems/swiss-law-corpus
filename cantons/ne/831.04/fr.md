@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.04"
 title: "Directive aux organismes privés de l'action sociale ambulatoire du canton de Neuchâtel concernant leurs organes de contrôle"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64193/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12281"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ canton de Neuchâtel concernant leurs organes de
 contrôle
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 La conseillère d'Etat, cheffe du Département de la santé et des affaires
 sociales,
@@ -61,28 +60,23 @@ Légalité
 
 Art. 45) 1L'organe de révision s'assure du respect des lois en vigueur et de
 leurs dispositions d'exécution, ainsi que de toutes les directives émises par le
-Département de l'économie et de l'action sociale et par le service de l’action
-sociale.
-o
 
-FO 2013 N 8
-1)
-RS 221.302
-2)
-RSN 601.80
-3)
-RSN 831.0
-4)
-RS 220
-5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2013 No 8
+1) RS 221.302
+2) RSN 601.80
+3) RSN 831.0
+4) RS 220
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 831.04
+Département de l’emploi et de la cohésion sociale et par le service de l’action
+sociale.
 2
 
 Il contrôle la conformité de l'utilisation des dons, legs et autres fonds avec les
