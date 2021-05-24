@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.3"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/206461/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/207724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12438"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ maturité professionnelle orientation Economie et services,
 type Economie, modèle i (intégré) en école à plein temps
 
 Etat au
-1er mars 2021
+25 mai 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -114,9 +114,10 @@ Facteur de pondération
 
 1,5
 
-Art. 3b5) 1L’élève qui ne remplissait pas les conditions d’inscription (art. 3, al.
-1) mais qui remplit celles fixées en fin de 11e année (art. 3, al. 2) peut déposer
-une demande d’admission tardive.
+Art. 3b5) 1L’élève qui ne remplissait pas les conditions d’inscription au
+semestre (art. 3, al. 1) mais remplirait celles fixées en fin de 11e année (art. 3,
+al. 2), sous la seule réserve qu’il ou elle n’a suivi 3 disciplines en niveau 2 qu’au
+second semestre, peut déposer une demande d’admission tardive.
 Si la capacité d’accueil le permet, l’admission est accordée à titre provisoire et
 l’article 4, alinéa 3 est applicable; l’admission tardive ne peut être demandée
 qu’une seule fois.
@@ -129,15 +130,13 @@ Art. 46) 1Les élèves d’autres cantons issus de l’école publique sont admi
 comme élèves réguliers s’ils remplissent les conditions d’admission de leur
 canton pour la filière visée. Les conditions particulières fixées dans les accords
 intercantonaux restent réservées.
-Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
-dossier par la direction de l’école sous un statut provisoire. La direction peut
-2
 
 3)
 
 4)
 
 5)
+
 6)
 
 2
@@ -147,12 +146,17 @@ Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat, A du 24 ju
 1er mars 2021
 Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et modifié par A du 24
 juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
-Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021
+Introduit par A du 4 mars 2021 (FO 2021 N° 10) avec effet au 1 er mars 2021 et modifié par A
+du 25 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
 Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
 
 414.110.15.3
+Les élèves issus d’une école publique ou privée de l’étranger sont admis sur
+dossier par la direction de l’école sous un statut provisoire. La direction peut
 décider de prolonger le statut provisoire de 6 mois si les conditions ne sont pas
 atteintes pour des raisons de maîtrise de la langue d’enseignement.
+2
+
 3
 
 Le statut provisoire implique que les conditions de promotion doivent être
@@ -226,7 +230,6 @@ contrat de formation).
 3
 
 Le contrat doit être validé par le service.
-
 3
 
 414.110.15.3
@@ -313,11 +316,10 @@ de moyennes
 
 4
 
+414.110.15.3
 Art. 16 Quand la note semestrielle est une combinaison de moyennes de
 plusieurs disciplines, la moyenne des disciplines correspond à la moyenne
 arithmétique simple.
-
-414.110.15.3
 Moyenne générale Art. 17
 
 1
@@ -378,17 +380,17 @@ Art. 21 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) Branches CFC:
 – une moyenne générale de 4.0 au moins;
-– une somme des écarts entre les moyennes de branches insuffisantes et
-4.0 inférieure ou égale à 1.0.
-b) Branches MP:
+
 5
 
 414.110.15.3
+– une somme des écarts entre les moyennes de branches insuffisantes et
+4.0 inférieure ou égale à 1.0.
+b) Branches MP:
 – moyenne générale de 4.0 au moins;
 – pas plus de 2 moyennes de branche inférieures à 4.0;
 – une somme des écarts entre les moyennes de branches insuffisantes et
 4.0 inférieure ou égale à 2.0.
-
 Décision
 
 Art. 22 Sur la base du bulletin semestriel et du préavis du conseil de classe, la
@@ -412,7 +414,7 @@ le cursus de formation à la maturité.
 Répétition d'une
 année
 
-Art. 24 1La répétition d'une année ne peut intervenir qu'une seule fois durant
+Art. 247) 1La répétition d'une année ne peut intervenir qu'une seule fois durant
 le cursus de formation, à l'exception de l'année terminale qui peut être répétée
 une fois.
 2
@@ -424,8 +426,12 @@ classe, se prononce sur chaque cas.
 3
 
 La répétition porte sur deux semestres minimum et il n'est tenu compte d'aucun
-acquis, à l'exception des notes d'examen et des notes suffisantes de branche
-dont l'enseignement est terminé.
+acquis.
+4
+
+Les notes des examens anticipés, celles attribuées au travail interdisciplinaire
+centré sur un projet (TIP) et les notes de branches dont l’enseignement s’est
+terminé, restent acquises, même si elles sont insuffisantes.
 Exclusion de la
 filière
 
@@ -446,6 +452,14 @@ de courte durée
 Art. 27 1Un stage en entreprise d'une durée de quatre semaines consécutives,
 sauf circonstances particulières, doit être effectué avant le début de la 3e année
 et en-dehors des périodes de cours.
+
+7)
+
+6
+
+Teneur selon A du 25 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
+
+414.110.15.3
 2
 
 Le stage de courte durée a pour objectif de permettre d'acquérir des
@@ -463,9 +477,6 @@ dans une entreprise.
 
 Il peut se dérouler dans un autre canton, voire à l'étranger, sous certaines
 conditions.
-6
-
-414.110.15.3
 Contrat de stage
 de courte durée
 
@@ -568,6 +579,10 @@ et du TIP
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
+
+7
+
+414.110.15.3
 - Français
 
 note d'examen et note d'école
@@ -591,9 +606,7 @@ note d'examen et note d'école
 - Economie et droit
 
 note d'examen et note d'école
-7
 
-414.110.15.3
 - Histoire et institutions politiques
 
 note d'école
@@ -608,7 +621,7 @@ interdisciplinaire
 
 note d'école (TIB) et note du TIP
 
-Art. 337) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 338) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
@@ -622,13 +635,17 @@ dossier et de sa présentation orale.
 4
 
 La note du TIB correspond à la moyenne de deux semestres comprenant
-chacun deux travaux en filière maturité intégrée et la moyenne de trois travaux
-sur l'année en filière maturité post-CFC.
+chacun deux travaux en filière maturité intégrée, la moyenne de trois travaux en
+filière maturité post-CFC en un an et de quatre travaux en filière maturité postCFC en deux ans.
+Si le dossier relatif au TIP n’est pas remis, ne l’est qu’après le délai imparti ou
+est entaché de manquements, l'accès à l'examen oral est refusé et le TIP est
+sanctionné par la note 1.0.
 5
 
-Le dossier relatif au TIP remis après le délai imparti est sanctionné par la note
-1.0. S'il n'est pas du tout rendu, l'accès à l'examen oral est refusé et le TIP est
-sanctionné par la note 1.0.
+En cas de retard ou d’absence injustifiée à la soutenance orale, il est attribué
+zéro point à cette partie de l’examen.
+6
+
 Note d'école
 
 Art. 34 1Les notes d'école CFC et MP correspondent à la moyenne de toutes
@@ -659,6 +676,15 @@ Seuls les élèves sous contrat de formation sont admis aux examens.
 
 Tout retrait avant ou pendant la session d'examens est considéré comme un
 échec.
+
+8)
+
+8
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016 et A du 25 mai
+2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
+
+414.110.15.3
 3
 
 En cas d'empêchement dû à la maladie ou à un accident, un certificat médical
@@ -670,7 +696,7 @@ Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
 Manquements
 
-Art. 378) 1En cas d'indiscipline ou de manquement grave durant un examen
+Art. 379) 1En cas d'indiscipline ou de manquement grave durant un examen
 (telles que fraude ou tentative de fraude), dans des branches menant au CFC
 et à la maturité professionnelle, les candidat-e-s sont exclu-e-s des procédures
 de qualification menant aux deux titres. Le renvoi est considéré comme un échec
@@ -679,19 +705,10 @@ En cas d’absence ou de retard injustifié à un examen comptant dans la
 procédure de qualification, la note de 1.0 est attribuée à l’épreuve concernée.
 2
 
-7)
-8)
-
-8
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
-Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1er janvier 2021
-
-414.110.15.3
 Note de CFC et
 MP
 
-Art. 389)
+Art. 3810)
 suit:
 
 1
@@ -773,6 +790,10 @@ l'entier
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
+
+9)
+10)
+
 Français
 
 moyenne arrondie au demi ou à l'entier
@@ -789,6 +810,12 @@ Mathématiques
 
 moyenne arrondie au demi ou à l'entier
 
+Teneur selon A du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1er janvier 2021
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+
+9
+
+414.110.15.3
 Finance et comptabilité
 
 moyenne arrondie au demi ou à l'entier
@@ -821,14 +848,6 @@ réussite du CFC
 
 Art. 40 Pour obtenir le CFC, les candidats doivent remplir les conditions
 cumulatives suivantes:
-
-9)
-
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
-
-9
-
-414.110.15.3
 a) pour la partie entreprise:
 - une moyenne générale de 4.0 au moins;
 - une seule insuffisance, mais pas inférieure à 3.0.
@@ -837,6 +856,7 @@ b) pour la partie scolaire:
 - la somme des écarts entre les notes pondérées de branches insuffisantes
 et la note 4.0 est inférieure ou égale à 2.0;
 - pas plus de deux moyennes de branches insuffisantes.
+
 Moyenne générale Art. 41 La moyenne générale est calculée pour la MP sur toutes les branches
 du certificat de
 de maturité.
@@ -861,12 +881,8 @@ Art. 43 La mention "Très bien" est décernée aux candidats obtenant le
 certificat de maturité avec une moyenne générale de 5.5 au moins et la mention
 "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
 
-Articulation CFC et Art. 44
+Articulation CFC et Art. 44 1La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 MP
-
-1
-
-La personne qui échoue à l'examen de MP reçoit le CFC pour autant
 qu'elle remplisse les conditions requises pour l'obtenir.
 2
 
@@ -875,12 +891,15 @@ est remis au moment où le CFC est acquis.
 Répétition de
 l'examen CFC
 
+10
+
 Art. 45
 
 1
 
 L'examen final de CFC peut être répété deux fois.
 
+414.110.15.3
 2
 
 Seules les branches du CFC insuffisantes doivent être répétées.
@@ -900,10 +919,6 @@ Pour le calcul de la note de branche, seule la nouvelle note compte.
 Pour les élèves qui ne fréquentent plus l'école et/ou la pratique professionnelle
 intégrée, les anciennes notes et les notes de Travaux de projet sont prises en
 compte.
-
-10
-
-414.110.15.3
 5
 
 Pour les personnes qui suivent à nouveau la formation à la pratique
@@ -955,11 +970,20 @@ CHAPITRE 7
 Dispositions finales
 Recours
 
-Art. 48 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
-selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197910).
+Art. 4811) Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de la formation, de la
 
+11)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+
+11
+
+414.110.15.3
+digitalisation et des sports, selon la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197912).
 Entrée en vigueur
 
 Art. 49 1Le présent règlement entre en vigueur dès l'année scolaire 20152016. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
@@ -973,8 +997,8 @@ règlement.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
 de la législation neuchâteloise.
 
-10)
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+12) RSN 152.130
 
-RSN 152.130
-
-11
+12
