@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.110"
 title: "Règlement d'exécution de la législation en matière de licenciements collectifs, de licenciements importants, de placement privé et de location de services"
 lang: "fr"
-version: "2017-05-01"
-source: "https://www.lexfind.ch/tolv/57257/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10832"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ collectifs, de licenciements importants, de placement
 privé et de location de services (RELILOC)
 
 État au
-er
-1 mai 2017
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le service de l’emploi et la location de services (LSE), du
@@ -42,7 +41,7 @@ licenciements importants, de placement privé et de location de services.
 
 Organisation
 
-Art. 2 1Le Département de l'économie et de l'action sociale (ci-après : le
+Art. 24) 1Le Département de l’emploi et de la cohésion sociale (ci-après : le
 département) est chargé de l'application des dispositions fédérales et
 cantonales dans les domaines visés à l'article premier.
 2
@@ -60,34 +59,34 @@ collectifs
 Art. 3 1Le service est l’autorité compétente pour recevoir la communication
 prévue à l’article 335f CO et la notification des projets de licenciements
 collectifs au sens de l’article 335g CO.
+
+FO 2017 No 18
+1) RS 823.11
+2) RS 220
+3) RSN 813.10
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
+1
+
+813.100
 2
 
 Il reçoit également les observations de la représentation des travailleurs et
 travailleuses ou, à défaut, des travailleurs et travailleuses, au sens de l'article
 335g, alinéa 3 CO.
-
-o
-
-FO 2017 N 18
-1)
-RS 823.11
-2)
-RS 220
-3)
-RSN 813.10
-
-1
-
-813.100
 2. information et
 Art. 4 1Le service veille à ce que les travailleurs et travailleuses et les
 renseignements employeurs soient informés sur leurs droits et leurs obligations résultant du
 
 licenciement collectif.
-2
-
 Il coordonne l’activité des différents intervenants afin de tenter de trouver des
 solutions aux problèmes posés par le licenciement collectif projeté.
+2
+
 Licenciements
 importants
 1. obligation
@@ -95,10 +94,10 @@ d'annonce
 
 Art. 5 1L’employeur est tenu d’annoncer au service les licenciements et les
 fermetures d’entreprises qui touchent au moins six travailleurs et travailleuses.
-2
-
 Les modalités de l’annonce sont définies dans la législation fédérale (art. 29
 LSE et 53 OSE).
+2
+
 3
 
 Le service renseigne les travailleurs et travailleuses et les employeurs sur la
@@ -116,11 +115,11 @@ Compétence
 
 Art. 7 1L'ORCT exerce les compétences dévolues par la LSE à l’office
 cantonal du travail en matière de placement privé et de location de services.
-2
-
 L’ORCT se prononce sur l’octroi, le refus, la modification, la suppression ou le
 retrait de l’autorisation cantonale de pratiquer le placement privé et la location
 de services.
+2
+
 3
 
 Il instruit les demandes d'autorisation d'exercer une activité de placement et
@@ -130,37 +129,37 @@ et émet un préavis à l'attention de l'autorité fédérale compétente.
 
 Il reçoit les déclarations prévues aux articles 2, alinéa 5, et 12, alinéa 3 LSE
 pour les succursales établies dans le même canton que la maison mère.
-5
-
 Il vérifie périodiquement que les entreprises bénéficiant de l’autorisation de
 pratiquer le placement privé ou la location de services remplissent toujours les
 conditions d’octroi et qu’elles exercent leur activité en conformité avec la
 législation applicable.
+5
+
 6
 
 Il tient le registre des sociétés autorisées, conformément à l'article 49, alinéa 2
 LEmpl.
-7
-
 Dans le cadre de son activité, l’ORCT peut exiger du placeur et du bailleur de
 services tous les renseignements nécessaires et les documents requis.
+7
+
 Émoluments
+
+2
 
 Art. 8 Les émoluments perçus conformément à la LSE et ses ordonnances
 sont fixés dans un arrêté spécial.
 
+813.110
 CHAPITRE 4
 Dispositions finales
 Abrogation
 
-2
-
 Art. 9 Les articles 1 à 10 et 16 du règlement d'exécution de la législation
 fédérale et cantonale en matière de licenciements collectifs, de placement
-
-813.110
-public et privé et de location de services (RSE), du 30 août 20044), sont
+public et privé et de location de services (RSE), du 30 août 20045), sont
 abrogés.
+
 Entrée en vigueur
 et publication
 
@@ -174,7 +173,7 @@ neuchâteloise.
 Arrêté approuvé par le Département fédéral de l'économie, de l’environnement,
 de la formation et de la recherche, le 28 septembre 2017.
 
-4)
+5)
 
 FO 2004 N° 68
 
