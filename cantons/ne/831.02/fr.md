@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/206464/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 (ANCAM)1)
 
 Etat au
-1er avril 2021
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19962);
@@ -540,7 +540,7 @@ Art. 26 Le présent arrêté entre en vigueur le 1er janvier 1999.
 
 Publication
 
-Art. 2729) Le Département de l'économie et de l'action sociale est chargé de
+Art. 2729) Le Département de l’emploi et de la cohésion sociale est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
@@ -550,7 +550,8 @@ au Recueil de la législation neuchâteloise.
 FO 1996 No 91
 Teneur selon A du 31 octobre 2005 (FO 2005 N° 85). La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er
-août 2013.
+départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
+modification de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
 
 7
