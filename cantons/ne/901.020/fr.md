@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "901.020"
 title: "Règlement d'application de la loi d'exécution de la loi fédérale sur la politique régionale"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/63949/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12222"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'application de la loi d'exécution de la loi fédérale sur la
 politique régionale (RALELPR)
 
 Etat au
-er
-1 mai 2014
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'exécution de la loi fédérale sur la politique régionale (LELPR), du 23
@@ -32,7 +31,8 @@ Autorités
 compétentes
 1. en général
 
-Article premier2) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi.
+Article premier2) 1Le Département de l’économie, de la sécurité et de la
+culture (ci-après: le département) est chargé de l'application de la loi.
 2
 
 Le service de l'économie (ci-après: le service) est l'organe d'exécution du
@@ -76,23 +76,20 @@ l'organisme de développement régional désigné conformément à l'article 3.
 
 Art. 5 1L'examen des demandes et l'établissement de préavis sont effectués
 par le service pour les dossiers visés par l'article 4, alinéa 1, et par les
-organismes de développement régional pour les dossiers visés par l'article 4,
-alinéa 2.
 
-o
-
-FO 2012 N 48
-1)
-RSN 901.02
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2012 No 48
+1) RSN 901.02
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 901.020
+organismes de développement régional pour les dossiers visés par l'article 4,
+alinéa 2.
 2
 
 Si nécessaire, les communes ou autres entités concernées peuvent être
@@ -150,7 +147,5 @@ neuchâteloise.
 
 2
 
-er
-
-Teneur selon A du 2 avril 2014 (FO 2014 N° 14) avec effet au 1 mai 2014
+Teneur selon A du 2 avril 2014 (FO 2014 N° 14) avec effet au 1er mai 2014
 FO 2009 N° 38
