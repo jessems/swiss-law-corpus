@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.176"
 title: "Arrêté ratifiant la révision partielle de l'accord intercantonal sur la reconnaissance des diplômes de fin d'études"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/64793/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12486"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ avril
 Arrêté
 ratifiant la révision partielle de l'accord intercantonal sur
 la reconnaissance des diplômes de fin d'études
+
+Etat au
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire, du 28 mars 1984;
@@ -38,18 +41,21 @@ arrête:
 
 Article premier La révision partielle de l’accord intercantonal sur la
 reconnaissance des diplômes de fin d’études est ratifiée.
-Art. 2 1Le présent arrêté entrera en vigueur lorsque tous les cantons
+Art. 21) 1Le présent arrêté entrera en vigueur lorsque tous les cantons
 signataires de l’accord de 1993 auront ratifié la révision dont il est fait état à
 l'article premier.
 2
 
-Le Département de l’éducation et de la famille est chargé d’arrêter les
-modalités d’application.
+Le Département de la formation, de la digitalisation et des sports est chargé
+d’arrêter les modalités d’application.
 Art. 3 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-o
-
-FO 2015 N 15
+FO 2015 No 15
+1) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
