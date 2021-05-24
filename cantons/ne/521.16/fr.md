@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.16"
 title: "Arrêté concernant l'organisation de gestion de crise et de catastrophe du canton de Neuchâtel"
 lang: "fr"
-version: "2015-09-01"
-source: "https://www.lexfind.ch/tolv/64509/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12369"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l’organisation de gestion de crise et de
 catastrophe du canton de Neuchâtel (ORCCAN)
 
 Etat au
-er
-1 septembre 2015
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la législation fédérale sur la protection de la population
@@ -40,9 +39,8 @@ catastrophe à gérer.
 
 Département
 
-Art. 2 Le Département de la justice, de la sécurité et de la culture (ci-après: le
-département) est chargé de la mise en œuvre et de la coordination de la
-politique cantonale en matière de protection de la population.
+Art. 22) Le Département de l’économie, de la sécurité et de la culture (ciaprès: le département) est chargé de la mise en œuvre et de la coordination
+de la politique cantonale en matière de protection de la population.
 
 Service
 
@@ -52,10 +50,10 @@ l'organe d'exécution du département.
 
 Il exerce toutes les compétences et prend toutes les décisions qui ne sont pas
 expressément réservées à une autre autorité.
-3
-
 Il est responsable d’organiser et de gérer les cellules cantonales d’intervention
 formées de spécialistes de domaines particuliers.
+3
+
 État-major
 cantonal de
 conduite
@@ -71,11 +69,13 @@ population
 Art. 5 Le Conseil de la protection de la population peut être consulté par
 l'EMCC sur des questions générales relatives à la protection de la population.
 
-o
-
-FO 2014 N 8
-1)
-RSN 521.1
+FO 2014 No 8
+1) RSN 521.1
+2) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
 
 1
 
@@ -141,19 +141,19 @@ besoins.
 Le SSCM établit les cahiers des charges des fonctions ainsi que les
 procédures de travail et d’exploitation de l'EMCC et en assume la gestion
 administrative.
-4
-
 En situation normale, l’EMCC fonctionne comme structure ponctuelle
 d'analyse et de planification. Il peut être engagé par le département comme
 organe consultatif pour procéder à l’étude de problèmes d’organisation, de
 coordination et d’instruction.
+4
+
+Missions
 
 2
 
-521.16
-Missions
-
 Art. 13 Les missions de l’EMCC sont principalement les suivantes:
+
+521.16
 a) identifier et analyser les dangers et les risques;
 b) détecter les dangers pouvant menacer la population;
 c) former et exercer les membres de l'EMCC et des organes de conduite
@@ -167,14 +167,13 @@ g) maintenir le fonctionnement de l'Etat en toute situation y compris en cas de
 conflit armé;
 h) assurer un retour d'expérience et les mesures de pilotage et de corrections
 y relatives.
-
 Etat-major réduit
 
-Art. 142)
-
-1
+Art. 143)
 
 L’EMR est composé comme suit:
+
+1
 
 - le chef de l’EMCC, en la personne du chef du SSCM;
 - le remplaçant du chef de l'EMCC, en la personne du commandant de la
@@ -208,23 +207,20 @@ l’organisation de gestion de crise et de catastrophe du canton de Neuchâtel.
 
 Il établit, en collaboration avec les services concernés, les plans généraux
 d'alerte, d'alarme et de coordination.
-6
-
 Il établit un rapport annuel de ses activités à l’intention du Conseil d’Etat.
 
-2)
-
-er
-
-Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
-
-3
-
-521.16
+6
 7
 
 Il fonctionne comme groupe de travail en collaboration avec le Conseil de la
 protection de la population afin d'assurer le traitement continu de la préparation
+3)
+
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 er septembre 2015
+
+3
+
+521.16
 aux situations d'urgence ainsi que l'analyse et l'actualisation permanentes des
 risques. A cet effet, il est appuyé par des sous-groupes techniques, des
 représentants des organisations partenaires de la protection de la population,
@@ -259,11 +255,11 @@ Art. 16 1Les 4 régions de défense et de secours constituent chacune un
 organe de conduite régional (ci-après: OCRg) pour assister les autorités
 communales dans la préparation et la mise en œuvre des mesures de
 protection, de secours et d’assistance.
-2
-
 Dès la mise sur pied de tout ou partie de l’EMCC, les OCRg sont placés sous
 son autorité afin de permettre la conduite et la coordination de tous les moyens
 engagés.
+2
+
 3
 
 Ils peuvent être requis par le chef de l'EMCC pour exécuter des mesures
@@ -279,11 +275,11 @@ Art. 17 1Tous les partenaires de la protection de la population sont tenus de
 collaborer avec l’EMCC. A cet effet, chaque acteur de la protection de la
 population est notamment tenu d'informer et d'orienter l'EMR sur les exercices
 inter-partenaires.
-2
-
 Dès la mise sur pied de tout ou partie de l’EMCC, ce dernier coordonne
 l’engagement des moyens de tous les partenaires de la protection de la
 population.
+2
+
 3
 
 Chaque entité conserve la responsabilité et la direction de ses propres forces
@@ -292,46 +288,46 @@ d’intervention pour les actions menées sur le terrain.
 Section 3: Infrastructures de conduite
 Salle de conduite
 
-4
-
 Art. 18 1Une salle de conduite permanente, exploitée et entretenue par le
 SSCM, est mise à disposition de l’EMCC.
-
-521.16
 2
 
 Elle est équipée de mobilier, de moyens télématiques, audiovisuels et
 didactiques nécessaires à l’accomplissement de ses missions.
+
+4
+
+521.16
 Documentation
 
 Art. 19 1Le SSCM est responsable d’établir et d'archiver la documentation
 nécessaire au bon fonctionnement d'ORCCAN. Un site extranet, géré par le
 SSCM et accessible à tout le personnel autorisé de l’EMCC, complète la
 documentation.
-2
-
 Le manuel pour les membres des organes civils de conduite, édité par l’Office
 fédéral de la protection de la population, est le document de référence
 concernant les activités de conduite et le travail d’état-major. Des instructions
 complémentaires dans ce domaine peuvent être établies par l’EMR.
+2
+
 Aide à la conduite
 
 Art. 20 1Les tâches principales de l’aide à la conduite sont: le suivi de la
 situation, la télématique, la logistique et l’exploitation du poste de
 commandement.
-2
-
 Le personnel d’aide à la conduite est constitué principalement de spécialistes
 professionnels et au besoin d’astreints à la protection civile formés dans ce
 domaine.
-3
+2
 
 Après avoir suivi le cours de base de collaborateurs d’état-major, les astreints
 à la protection civile nécessaires sont attribués à l’EMCC.
-4
+3
 
 Ils effectuent leurs cours de répétitions obligatoires dans le cadre d’exercices
 mis sur pied par l’EMCC.
+4
+
 5
 
 En cas de mise sur pied de l'EMCC, ils sont alarmés par les organes
@@ -369,13 +365,13 @@ a) les membres des autorités exécutives cantonales et communales aux
 activités de conduite;
 b) les membres de l’EMCC, les membres des OCRg aux activités de conduites
 et au travail d’état-major.
+L’organisation et la direction de ces cours sont confiées à l'EMR.
+
+2
+
 5
 
 521.16
-2
-
-L’organisation et la direction de ces cours sont confiées à l'EMR.
-
 Séminaires
 
 Art. 24 1L’EMR organise des séminaires en relation avec les dangers et les
@@ -403,10 +399,10 @@ Il peut être mis sur pied de manière réduite, partielle ou totale.
 Le service de piquet de l'EMCC est informé, voire alerté, par la Centrale
 d'engagement et de transmission (ci-après: CET) lors de tout événement d'une
 certaine importance. La procédure et les seuils d'alerte sont définis par l'EMR.
-4
-
 Le Conseil d’Etat, le chef ou le piquet de l’EMCC se réservent le droit de
 mettre sur pied tout ou partie de l’EMCC si d’autres circonstances l’exigent.
+4
+
 5
 
 Dès la mise sur pied de l'EMCC, les personnes nécessaires qui y sont
@@ -416,8 +412,6 @@ Déclenchement
 
 Art. 27 1Pour les événements planifiés, le chef de l’EMCC ou son remplaçant
 désigné est compétent pour mettre sur pied tout ou partie de l'EMCC.
-2
-
 Lorsqu’un événement ordinaire gagne en intensité et que la conduite et les
 moyens usuels ne font plus face à l'événement (situation infra-ORCCAN) ou
 en cas d'événement de grande ampleur, l’officier de service ou le piquet du
@@ -425,15 +419,17 @@ comité de direction de la police neuchâteloise, le chef d’intervention ou le
 du service concerné alarme le service de piquet de l’EMCC qui prend les
 mesures nécessaires pour la mise sur pied de la structure de conduite
 cantonale.
+2
+
 Alarme des
 membres de
 l'EMCC
 
 Art. 28 1L’alarme des membres de l’EMCC est transmise par la CET au
 moyen du système d’alarme et de mobilisation reconnu dans le canton.
-2
-
 La procédure d’alarme des membres de l’EMCC est établie par le SSCM.
+
+2
 
 Information des
 Autorités
@@ -454,11 +450,11 @@ des opérations
 Art. 31 1Dès la mise sur pied de l’EMCC, le poste de commandement des
 opérations (ci-après: PCO), composé des membres de l’EMR et des
 spécialistes nécessaires à remplir les missions qui leur sont attribuées dans le
+cadre de l’événement est constitué. Sauf indication contraire en relation avec
 
 6
 
 521.16
-cadre de l’événement est constitué. Sauf indication contraire en relation avec
 l’événement, le PCO est établi dans la salle de conduite définie à l’art. 18 du
 présent arrêté.
 2
@@ -496,11 +492,11 @@ Il est composé des responsables de chaque organisation partenaire de la
 protection de la population engagée et placée sous l’autorité d’un chef
 d’intervention générale (ci-après: CIG) qui est défini dans les plans de
 coordination ou en fonction de l'événement.
-3
-
 Dans des cas particuliers ou à un stade plus avancé de l’intervention, le chef
 des opérations peut désigner comme CIG le responsable d’un autre partenaire
 de la protection de la population.
+3
+
 4
 
 Les tâches des personnes engagées au PCE sont principalement les
@@ -511,9 +507,9 @@ b) solliciter auprès du PCO les moyens supplémentaires dont elles ont besoin;
 c) renseigner régulièrement le PCO de l’évolution de la situation;
 d) mettre en œuvre les consignes du PCO et les directives de l’autorité
 politique relatives à la conduite des opérations.
-5
-
 Les formations d’intervention restent conduites par leurs cadres organiques.
+
+5
 
 7
 
@@ -523,9 +519,9 @@ Demande d’aide
 Art. 33 1Le chef des opérations est compétent pour demander de l’aide à la
 Confédération, aux autres cantons ainsi qu’à l’armée. Il ou elle applique les
 procédures mises en place à cet effet.
-2
-
 Les compétences de l’autorité politique demeurent réservées.
+
+2
 
 Réquisition
 
@@ -549,11 +545,11 @@ par le chef communication de la police neuchâteloise.
 
 Dès la mise sur pied de l'EMCC, elle est à disposition du chef des opérations.
 
-3
-
 Le bureau de la communication de la chancellerie d’Etat collabore étroitement
 avec cette cellule. Il garde ses prérogatives pour tout ce qui concerne la
 communication en relation avec les autorités cantonales.
+3
+
 Missions
 
 Art. 36 Les missions de la cellule de communication de crise et de
@@ -606,7 +602,7 @@ atteintes, l'EMR et les services concernés prennent les mesures commandées
 par les circonstances; ils les informent sans délai.
 Rôle de la CET
 
-Art. 393) 1La CET est l’organe responsable pour la réception des messages
+Art. 394) 1La CET est l’organe responsable pour la réception des messages
 d’alerte de la Confédération. Elle doit en tout temps être en mesure de recevoir
 des annonces de la CENAL et de les diffuser dans les plus brefs délais aux
 organes compétents du canton.
@@ -625,13 +621,13 @@ responsables
 
 du
 
-Art. 404) 1L’alarme à la population est transmise au moyen de sirènes fixes et
+Art. 405) 1L’alarme à la population est transmise au moyen de sirènes fixes et
 de sirènes mobiles.
 2
 
 Pour les bâtiments habités isolés qui ne sont pas desservis par les sirènes,
 l’alarme est transmise par téléphone ou tout autre moyen à disposition.
-Déclenchement de Art. 415)
+Déclenchement de Art. 416)
 l’alarme
 
 1
@@ -662,17 +658,13 @@ Châtelot
 Art. 43 Le SSCM informe à titre préventif la population résidant dans la zone
 d’inondation du barrage du Châtelot sur le comportement à adopter en cas
 d’alarme-eau.
-3)
 4)
 5)
+6)
 
-er
-
-Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
-er
-Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
-er
-Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 septembre 2015
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1er septembre 2015
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 er septembre 2015
+Teneur selon A du 31 août 2015 (FO 2015 N° 35) avec effet au 1 er septembre 2015
 
 9
 
@@ -701,14 +693,13 @@ Intervention
 Art. 46
 l’Etat.
 
-1
-
 Les frais résultant de la mise sur pied de l’EMCC sont supportés par
 
-2
+1
 
 Chaque entité engagée dans l’intervention assume ses propres frais.
 
+2
 3
 
 Est réservé le droit de recours de l'Etat contre les tiers civilement
@@ -721,8 +712,8 @@ abrogées
 
 Art. 47 Les articles 3 à 23 du règlement d’exécution de la loi d’application de
 la législation fédérale sur la protection de la population et sur la protection
-civile, du 25 mai 20056) sont abrogés.
-Art. 48 1Le Département de la justice, de la sécurité et de la culture est
+civile, du 25 mai 20057) sont abrogés.
+Art. 48 1Le Département de l’économie, de la sécurité et de la culture est
 chargé de l'application du présent arrêté, qui entre en vigueur dès sa signature
 par le Conseil d'Etat.
 2
@@ -730,7 +721,7 @@ par le Conseil d'Etat.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
+7)
 
 10
 
