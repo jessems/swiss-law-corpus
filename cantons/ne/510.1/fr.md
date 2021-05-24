@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "510.1"
 title: "Arrêté chargeant les communes de désigner des spécialistes de la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61005/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11543"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ chargeant les communes de désigner des spécialistes de
 la protection des biens culturels en cas de conflit armé
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection civile, du 23 mars 19621), et son ordonnance
@@ -53,18 +52,12 @@ personnes astreintes à la protection civile ou des personnes employées par
 l'autorité qui les désigne.
 
 RLN XIII 456
-1)
-RS 520.1
-2)
-RS 520.11
-3)
-RS 520.3
-4)
-RS 520.31
-5)
-RLN III 730; actuellement L du 28 septembre 2004 (RSN 521.1)
-6)
-RLN VII 1034
+1) RS 520.1
+2) RS 520.11
+3) RS 520.3
+4) RS 520.31
+5) RLN III 730; actuellement L du 28 septembre 2004 (RSN 521.1)
+6) RLN VII 1034
 
 1
 
@@ -91,8 +84,7 @@ h) planifier avec le chef local l'utilisation des abris de fortune;
 i) inventorier en collaboration avec le canton les biens culturels d'importance
 locale;
 j) inciter le canton à réaliser les documentations de sécurité.
-Art. 77) Le Département de la justice, de la sécurité et de la culture (ci-après:
-le département) désigne les instructeurs cantonaux de la PBC.
+Art. 77) Le Département de l’économie, de la sécurité et de la culture (ciaprès: le département) désigne les instructeurs cantonaux de la PBC.
 Art. 88) 1Le service de la sécurité civile et militaire assure l'organisation des
 cours d'introduction à la protection civile et, avec les instructeurs cantonaux de
 la PBC, les cours d'introduction à la PBC.
@@ -100,8 +92,8 @@ la PBC, les cours d'introduction à la PBC.
 
 Les frais des cours sont pris en charge par le budget du service de la sécurité
 civile et militaire en ce qui concerne les cours d'introduction à la PC et par le
-budget du service de la protection des monuments et des sites en ce qui
-concerne les cours d'introduction à la PBC.
+budget du service de la culture en ce qui concerne les cours d'introduction à la
+PBC.
 Art. 9
 
 1
@@ -114,17 +106,17 @@ Elle réunit le conservateur cantonal des monuments et des sites désigné
 comme chef cantonal de la PBC, un responsable délégué par l'office de la
 protection civile, ainsi qu'un responsable de l'instruction du personnel de la
 PBC.
-
 7)
 
 8)
 
 2
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 510.1
