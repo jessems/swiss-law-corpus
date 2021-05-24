@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen)"
 lang: "de"
-version: "2019-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20190203/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20190203-de-xml-1.xml"
+version: "2021-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20210525/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20210525-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Zollabkommen über den internationalen <br>Warentransport mit Carnets TIR
 
 Abgeschlossen in Genf am 14. November 1975 <br>Von der Bundesversammlung genehmigt am 27. September 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Februar 1978 <br>In Kraft getreten für die Schweiz am 3. August 1978
 
-(Stand am 3. Februar 2019)
+(Stand am 25. Mai 2021)
 
 Die Vertragsparteien,
 
@@ -63,7 +63,8 @@ Im Sinne dieses Abkommens bedeutet der Begriff
 - o)[^15] «Inhaber» eines Carnet TIR diejenige Person, für die ein Carnet TIR gemäss den einschlägigen Bestimmungen des Abkommens ausgestellt und in deren Namen eine Zollanmeldung in Form eines Carnet TIR vorgenommen worden ist, wodurch die Absicht zum Ausdruck gebracht wurde, Waren an dem Abgangszollamt dem TIR-Verfahren zuzuführen. Der Inhaber ist verantwortlich für die Vorführung des Strassenfahrzeugs, des Lastzugs oder des Behälters zusammen mit der Ladung und dem zugehörigen Carnet TIR bei dem Abgangszollamt, dem Durchgangszollamt und dem Bestimmungszollamt sowie für die ordnungsgemässe Einhaltung der anderen einschlägigen Bestimmungen des Abkommens;
 - p)[^16] «aussergewöhnlich schwere oder sperrige Waren» alle schweren oder sperrigen Waren, die wegen ihres Gewichts, ihrer Ausmasse oder ihrer Beschaffenheit gewöhnlich nicht in einem geschlossenen Strassenfahrzeug oder Behälter befördert werden;
 - q)[^17] «bürgender Verband» einen Verband, der von den Zollbehörden oder anderen zuständigen Behörden[^18] einer Vertragspartei zugelassen ist, um für die Benutzer des TIR-Verfahrens die Bürgschaft zu übernehmen;
-- r)[^19] «internationale Organisation» eine vom Verwaltungsausschuss zugelassene Organisation, die die Verantwortlichkeit für die wirksame Gestaltung und Funktionsweise eines internationalen Bürgschaftssystems übernimmt.
+- r)[^19] «internationale Organisation» eine vom Verwaltungsausschuss zugelassene Organisation, die die Verantwortlichkeit für die wirksame Gestaltung und Funktionsweise eines internationalen Bürgschaftssystems übernimmt;
+- s)[^20] «eTIR-Verfahren» das TIR-Verfahren, das mittels eines elektronischen Datenaustauschs durchgeführt wird und die funktionale Entsprechung des Carnet TIR ist. Es finden die Bestimmungen des TIR-Abkommens Anwendung, die Einzelheiten des eTIR-Verfahrens sind jedoch in der Anlage 11 festgelegt.
 
 ## b) Geltungsbereich
 
@@ -71,7 +72,7 @@ Im Sinne dieses Abkommens bedeutet der Begriff
 
 Dieses Abkommen gilt für Warentransporte, bei denen die Waren ohne Umladung über eine oder mehrere Grenzen von einem Abgangszollamt einer Vertragspartei bis zu einem Bestimmungszollamt einer anderen oder derselben Vertragspartei in Strassenfahrzeugen, Lastzügen oder Behältern befördert werden, wenn auf einem Teil der Strecke zwischen Beginn und Ende des TIR-Transports die Beförderung im Strassenverkehr erfolgt.
 
-###### Art. 3[^20]
+###### Art. 3[^21]
 
 Voraussetzung für die Anwendung dieses Abkommens ist:
 
@@ -79,7 +80,7 @@ Voraussetzung für die Anwendung dieses Abkommens ist:
   - i) mit Strassenfahrzeugen, Lastzügen oder Behältern, die vorher nach den in Kapitel III a) festgelegten Bedingungen zugelassen worden sind, oder
   - ii) mit anderen Strassenfahrzeugen, Lastzügen oder Behältern, sofern die in Kapitel III c) festgelegten Bedingungen beachtet werden, oder
   - iii) mit Strassenfahrzeugen oder Spezialfahrzeugen wie Bussen, Kränen, Kehrmaschinen, Betonmischmaschinen usw., die ausgeführt werden und daher selbst als Waren gelten und die unter den in Kapitel III c) festgelegten Bedingungen selbständig von einem Abgangszollamt zu einem Bestimmungszollamt gelangen. Transportieren solche Fahrzeuge andere Waren, so finden die unter Ziffer i) oder ii) genannten Bedingungen entsprechend Anwendung;
-- b) dass für den Warentransport eine Bürgschaft von Verbänden geleistet wird, die nach Artikel 6 zugelassen worden sind, und der Transport unter Verwendung eines Carnet TIR durchgeführt wird, das dem in Anlage 1 wiedergegebenen Muster entspricht.
+- b)[^22] dass für den Warentransport eine Bürgschaft von Verbänden geleistet wird, die nach Artikel 6 zugelassen worden sind, und der Transport unter Verwendung eines Carnet TIR, das dem in Anlage 1 dieses Abkommens wiedergegebenen Muster entspricht, oder unter Verwendung des eTIR-Verfahrens durchgeführt wird.
 
 ## c) Grundsätzliche Bestimmungen
 
@@ -99,17 +100,17 @@ Für Waren, die im TIR-Verfahren befördert werden, wird eine Entrichtung oder H
 
 ###### Art. 6
 
-<sup>1.</sup> Jede Vertragspartei kann Verbänden die Bewilligung erteilen, entweder selbst oder durch die mit ihnen in Verbindung stehenden Verbände Carnets TIR auszugeben und die Bürgschaft zu übernehmen, solange die in Anlage 9 Teil I niedergelegten Mindestvoraussetzungen und -erfordernisse erfüllt werden. Die Bewilligung wird widerrufen, wenn die in Anlage 9 Teil I aufgeführten Mindestvoraussetzungen und -erfordernisse nicht mehr erfüllt werden.[^21]
+<sup>1.</sup> Jede Vertragspartei kann Verbänden die Bewilligung erteilen, entweder selbst oder durch die mit ihnen in Verbindung stehenden Verbände Carnets TIR auszugeben und die Bürgschaft zu übernehmen, solange die in Anlage 9 Teil I niedergelegten Mindestvoraussetzungen und -erfordernisse erfüllt werden. Die Bewilligung wird widerrufen, wenn die in Anlage 9 Teil I aufgeführten Mindestvoraussetzungen und -erfordernisse nicht mehr erfüllt werden.[^23]
 
 <sup>2.</sup> Ein Verband wird in einem Land nur zugelassen, wenn seine Bürgschaft sich auch auf die in diesem Lande entstehenden Verbindlichkeiten aus Warentransporten mit Carnets TIR erstreckt, die von ausländischen Verbänden ausgegeben worden sind, die derselben internationalen Organisation wie der bürgende Verband angehören.
 
-2<sup>bis</sup>. Der Verwaltungsausschuss lässt eine internationale Organisation zur Übernahme der Verantwortlichkeit für die wirksame Gestaltung und Funktionsweise eines internationalen Bürgschaftssystems zu. Die Zulassung wird erteilt, solange die Organisation die in Anlage 9 Teil III niedergelegten Mindestvoraussetzungen und ‑erfordernisse erfüllt. Der Verwaltungsausschuss kann die Zulassung widerrufen, wenn diese Mindestvoraussetzungen und -erfordernisse nicht mehr gegeben sind.[^22]
+2<sup>bis</sup>. Der Verwaltungsausschuss lässt eine internationale Organisation zur Übernahme der Verantwortlichkeit für die wirksame Gestaltung und Funktionsweise eines internationalen Bürgschaftssystems zu. Die Zulassung wird erteilt, solange die Organisation die in Anlage 9 Teil III niedergelegten Mindestvoraussetzungen und ‑erfordernisse erfüllt. Der Verwaltungsausschuss kann die Zulassung widerrufen, wenn diese Mindestvoraussetzungen und -erfordernisse nicht mehr gegeben sind.[^24]
 
-<sup>3.</sup> Ein Verband gibt Carnets TIR nur an Personen aus, denen die Zulassung zum TIR-Verfahren von den zuständigen Behörden der Vertragsparteien, in deren Hoheitsgebiet sie ihren Wohnsitz oder Geschäftssitz haben, nicht verweigert worden ist.[^23]
+<sup>3.</sup> Ein Verband gibt Carnets TIR nur an Personen aus, denen die Zulassung zum TIR-Verfahren von den zuständigen Behörden der Vertragsparteien, in deren Hoheitsgebiet sie ihren Wohnsitz oder Geschäftssitz haben, nicht verweigert worden ist.[^25]
 
-<sup>4.</sup> Zum TIR-Verfahren können nur Personen zugelassen werden, die die in Anlage 9 Teil II festgelegten Mindestvoraussetzungen und -erfordernisse erfüllen. Die Zulassung wird unbeschadet des Artikels 38 widerrufen, wenn die Erfüllung dieser Kriterien nicht mehr sichergestellt ist.[^24]
+<sup>4.</sup> Zum TIR-Verfahren können nur Personen zugelassen werden, die die in Anlage 9 Teil II festgelegten Mindestvoraussetzungen und -erfordernisse erfüllen. Die Zulassung wird unbeschadet des Artikels 38 widerrufen, wenn die Erfüllung dieser Kriterien nicht mehr sichergestellt ist.[^26]
 
-<sup>5.</sup> Die Zulassung zum TIR-Verfahren erfolgt nach dem in Anlage 9 Teil II festgelegten Verfahren.[^25]
+<sup>5.</sup> Die Zulassung zum TIR-Verfahren erfolgt nach dem in Anlage 9 Teil II festgelegten Verfahren.[^27]
 
 ###### Art. 7
 
@@ -117,19 +118,19 @@ Carnet TIR-Formulare, die den bürgenden Verbänden von den mit ihnen in Verbind
 
 ###### Art. 8
 
-<sup>1.</sup> Der bürgende Verband verpflichtet sich, bis zum Höchstbetrag der übernommenen Bürgschaft die fälligen Eingangs- oder Ausgangsabgaben und Steuern zuzüglich etwaiger Verzugszinsen zu entrichten, die nach den Zollgesetzen oder sonstigen Zollvorschriften der Vertragspartei zu entrichten sind, in der eine Unregelmässigkeit im Zusammenhang mit einem TIR-Versand festgestellt worden ist. Der bürgende Verband haftet mit den Personen, die die vorgenannten Beträge schulden, solidarisch für die Entrichtung dieser Beträge.[^26]
+<sup>1.</sup> Der bürgende Verband verpflichtet sich, bis zum Höchstbetrag der übernommenen Bürgschaft die fälligen Eingangs- oder Ausgangsabgaben und Steuern zuzüglich etwaiger Verzugszinsen zu entrichten, die nach den Zollgesetzen oder sonstigen Zollvorschriften der Vertragspartei zu entrichten sind, in der eine Unregelmässigkeit im Zusammenhang mit einem TIR-Versand festgestellt worden ist. Der bürgende Verband haftet mit den Personen, die die vorgenannten Beträge schulden, solidarisch für die Entrichtung dieser Beträge.[^28]
 
 <sup>2.</sup> Sehen die Gesetze und anderen Vorschriften einer Vertragspartei die Entrichtung der Eingangs- oder Ausgangsabgaben in den in Absatz 1 genannten Fällen nicht vor, so hat sich der bürgende Verband zu verpflichten, unter den gleichen Bedingungen eine Zahlung in Höhe der Eingangs- oder Ausgangsabgaben zuzüglich etwaiger Verzugszinsen zu leisten.
 
 <sup>3.</sup> Jede Vertragspartei setzt den Höchstbetrag fest, der nach den Absätzen 1 und 2 vom bürgenden Verband für jedes Carnet TIR gegebenenfalls gefordert werden kann.
 
-<sup>4.</sup> Die Haftung des bürgenden Verbandes gegenüber den Behörden des Landes, in dem sich das Abgangszollamt befindet, beginnt, wenn das Carnet TIR von dem Zollamt angenommen worden ist. In den weiteren Ländern, durch die die Waren im TIR-Verfahren noch befördert werden, beginnt die Haftung mit dem Verbringen der Waren in diese Länder oder mit der Annahme des Carnet TIR durch das Zollamt, bei dem der TIR-Transport wiederaufgenommen wird, wenn er gemäss Artikel 26 Absätze 1 und 2 ausgesetzt worden ist.[^27]
+<sup>4.</sup> Die Haftung des bürgenden Verbandes gegenüber den Behörden des Landes, in dem sich das Abgangszollamt befindet, beginnt, wenn das Carnet TIR von dem Zollamt angenommen worden ist. In den weiteren Ländern, durch die die Waren im TIR-Verfahren noch befördert werden, beginnt die Haftung mit dem Verbringen der Waren in diese Länder oder mit der Annahme des Carnet TIR durch das Zollamt, bei dem der TIR-Transport wiederaufgenommen wird, wenn er gemäss Artikel 26 Absätze 1 und 2 ausgesetzt worden ist.[^29]
 
 <sup>5.</sup> Die Haftung des bürgenden Verbandes erstreckt sich nicht nur auf die im Carnet TIR angeführten Waren, sondern auch auf Waren, die zwar im Carnet TIR nicht angeführt sind, sich aber unter Zollverschluss in einem Teil des Fahrzeugs oder einem Behälter befinden; sie erstreckt sich nicht auf andere Waren.
 
 <sup>6.</sup> Die im Carnet TIR über die Waren enthaltenen Angaben gelten für die Festsetzung der in den Absätzen 1 und 2 genannten Abgaben bis zum Beweise des Gegenteils als richtig.
 
-<sup>7.</sup> …[^28]
+<sup>7.</sup> …[^30]
 
 ###### Art. 9
 
@@ -137,11 +138,11 @@ Carnet TIR-Formulare, die den bürgenden Verbänden von den mit ihnen in Verbind
 
 <sup>2.</sup> Sofern das Carnet gemäss Absatz 1 bis spätestens zum letzten Gültigkeitstag von dem Abgangszollamt angenommen worden ist, bleibt es bis zur Beendigung des TIR-Versands bei dem Bestimmungszollamt gültig.
 
-###### Art. 10[^29]
+###### Art. 10[^31]
 
 <sup>1.</sup> Die Erledigung eines TIR‑Versands hat unverzüglich zu erfolgen.
 
-<sup>2.</sup> Haben die Zollbehörden einer Vertragspartei[^30] einen TIR‑Versand erledigt, so können sie vom bürgenden Verband die Entrichtung der in Artikel 8 Absätze 1 und 2 genannten Beträge nicht mehr verlangen, es sei denn, dass die Bescheinigung über die Beendigung des TIR‑Versands missbräuchlich oder betrügerisch erwirkt worden oder keine Beendigung erfolgt ist.
+<sup>2.</sup> Haben die Zollbehörden einer Vertragspartei[^32] einen TIR‑Versand erledigt, so können sie vom bürgenden Verband die Entrichtung der in Artikel 8 Absätze 1 und 2 genannten Beträge nicht mehr verlangen, es sei denn, dass die Bescheinigung über die Beendigung des TIR‑Versands missbräuchlich oder betrügerisch erwirkt worden oder keine Beendigung erfolgt ist.
 
 ###### Art. 11
 
@@ -152,15 +153,15 @@ Bei Nichterledigung eines TIR-Versands unterrichten die zuständigen Behörden h
 - a) den Inhaber des Carnet TIR an seiner im Carnet TIR angegebenen Anschrift;
 - b) den bürgenden Verband.
 
-Die zuständigen Behörden, die das Carnet TIR angenommen haben, teilen dem bürgenden Verband die Nichterledigung innerhalb eines Jahres nach der Annahme mit, doch innerhalb von zwei Jahren, wenn die Bescheinigung über die Beendigung des TIR-Versands gefälscht oder missbräuchlich oder betrügerisch erwirkt worden ist.[^31]
+Die zuständigen Behörden, die das Carnet TIR angenommen haben, teilen dem bürgenden Verband die Nichterledigung innerhalb eines Jahres nach der Annahme mit, doch innerhalb von zwei Jahren, wenn die Bescheinigung über die Beendigung des TIR-Versands gefälscht oder missbräuchlich oder betrügerisch erwirkt worden ist.[^33]
 
-<sup>2.</sup> Die zuständigen Behörden haben soweit möglich bei Fälligkeit der in Artikel 8 Absätze 1 und 2 genannten Beträge deren Entrichtung zunächst von der Person oder den Personen zu verlangen, die sie schulden, bevor der bürgende Verband zur Entrichtung dieser Beträge aufgefordert wird.[^32]
+<sup>2.</sup> Die zuständigen Behörden haben soweit möglich bei Fälligkeit der in Artikel 8 Absätze 1 und 2 genannten Beträge deren Entrichtung zunächst von der Person oder den Personen zu verlangen, die sie schulden, bevor der bürgende Verband zur Entrichtung dieser Beträge aufgefordert wird.[^34]
 
-<sup>3.</sup> Die Aufforderung zur Entrichtung der in Artikel 8 Absätze 1 und 2 genannten Beträge ist an den bürgenden Verband frühestens einen Monat[^33] und spätestens zwei Jahre nach dem Tage der Mitteilung an den Verband zu richten, dass der TIR-Versand nicht erledigt oder die Bescheinigung über die Beendigung des TIR-Versands gefälscht oder missbräuchlich oder betrügerisch erwirkt worden ist. Ist jedoch innerhalb der genannten Frist von zwei Jahren der TIR-Versand zum Gegenstand eines Verwaltungs- oder Gerichtsverfahrens in Bezug auf die Zahlungsverpflichtung der in Absatz 2 genannten Person oder Personen gemacht worden, so muss die Zahlungsaufforderung binnen einem Jahr nach dem Tage ergehen, an dem die Entscheidung der zuständigen Behörden oder Gerichte rechtskräftig geworden ist.[^34]
+<sup>3.</sup> Die Aufforderung zur Entrichtung der in Artikel 8 Absätze 1 und 2 genannten Beträge ist an den bürgenden Verband frühestens einen Monat[^35] und spätestens zwei Jahre nach dem Tage der Mitteilung an den Verband zu richten, dass der TIR-Versand nicht erledigt oder die Bescheinigung über die Beendigung des TIR-Versands gefälscht oder missbräuchlich oder betrügerisch erwirkt worden ist. Ist jedoch innerhalb der genannten Frist von zwei Jahren der TIR-Versand zum Gegenstand eines Verwaltungs- oder Gerichtsverfahrens in Bezug auf die Zahlungsverpflichtung der in Absatz 2 genannten Person oder Personen gemacht worden, so muss die Zahlungsaufforderung binnen einem Jahr nach dem Tage ergehen, an dem die Entscheidung der zuständigen Behörden oder Gerichte rechtskräftig geworden ist.[^36]
 
-<sup>4.</sup> Der bürgende Verband hat die geforderten Beträge binnen drei Monaten nach dem Tage der Zahlungsaufforderung zu entrichten.[^35]
+<sup>4.</sup> Der bürgende Verband hat die geforderten Beträge binnen drei Monaten nach dem Tage der Zahlungsaufforderung zu entrichten.[^37]
 
-<sup>5.</sup> Die entrichteten Beträge werden dem bürgenden Verband erstattet, wenn innerhalb von zwei Jahren nach dem Tage der Zahlungsaufforderung ein die Zollbehörden zufriedenstellender Nachweis darüber erbracht worden ist, dass bei dem betreffenden TIR-Versand eine Unregelmässigkeit nicht begangen wurde. Die Zweijahresfrist kann in Übereinstimmung mit den innerstaatlichen Rechtsvorschriften verlängert werden.[^36]
+<sup>5.</sup> Die entrichteten Beträge werden dem bürgenden Verband erstattet, wenn innerhalb von zwei Jahren nach dem Tage der Zahlungsaufforderung ein die Zollbehörden zufriedenstellender Nachweis darüber erbracht worden ist, dass bei dem betreffenden TIR-Versand eine Unregelmässigkeit nicht begangen wurde. Die Zweijahresfrist kann in Übereinstimmung mit den innerstaatlichen Rechtsvorschriften verlängert werden.[^38]
 
 # Kapitel III Warentransport mit Carnets TIR
 
@@ -174,7 +175,7 @@ Die Abschnitte a) und b) dieses Kapitels gelten nur dann, wenn jedes Strassenfah
 
 <sup>1.</sup> Die Abschnitte a) und b) dieses Kapitels gelten nur dann, wenn die Behälter nach den in Anlage 7 Teil I festgelegten Bedingungen gebaut und nach dem in Teil II der genannten Anlage festgelegten Verfahren zugelassen worden sind.
 
-<sup>2.</sup> Bei Behältern, die zum Warentransport unter Zollverschluss zugelassen worden sind in Übereinstimmung mit dem Zollabkommen über Behälter 1956, den im Zusammenhang damit im Rahmen der Vereinten Nationen getroffenen Übereinkünften, dem Zollabkommen über Behälter von 1972[^37] oder den gegebenenfalls dieses Abkommen ersetzenden oder ändernden internationalen Vertragswerken, ist davon auszugehen, dass sie den Vorschriften des Absatzes 1 entsprechen; sie sind ohne erneute Zulassung für den Transport im TIR-Verfahren anzuerkennen.
+<sup>2.</sup> Bei Behältern, die zum Warentransport unter Zollverschluss zugelassen worden sind in Übereinstimmung mit dem Zollabkommen über Behälter 1956, den im Zusammenhang damit im Rahmen der Vereinten Nationen getroffenen Übereinkünften, dem Zollabkommen über Behälter von 1972[^39] oder den gegebenenfalls dieses Abkommen ersetzenden oder ändernden internationalen Vertragswerken, ist davon auszugehen, dass sie den Vorschriften des Absatzes 1 entsprechen; sie sind ohne erneute Zulassung für den Transport im TIR-Verfahren anzuerkennen.
 
 ###### Art. 14
 
@@ -192,7 +193,7 @@ Die Abschnitte a) und b) dieses Kapitels gelten nur dann, wenn jedes Strassenfah
 
 ###### Art. 16
 
-Strassenfahrzeuge oder Lastzüge, die einen TIR-Transport durchführen, müssen vorn und hinten eine rechteckige, den Merkmalen der Anlage 5 entsprechende Tafel mit der Aufschrift «TIR» tragen. Diese Tafeln müssen so angebracht sein, dass sie gut sichtbar sind. Sie müssen abnehmbar sein oder so angebracht oder gestaltet sein, dass sie umgedreht, abgedeckt oder zusammengeklappt werden können oder auf andere Weise erkennen lassen , dass kein TIR-Transport durchgeführt wird.[^38]
+Strassenfahrzeuge oder Lastzüge, die einen TIR-Transport durchführen, müssen vorn und hinten eine rechteckige, den Merkmalen der Anlage 5 entsprechende Tafel mit der Aufschrift «TIR» tragen. Diese Tafeln müssen so angebracht sein, dass sie gut sichtbar sind. Sie müssen abnehmbar sein oder so angebracht oder gestaltet sein, dass sie umgedreht, abgedeckt oder zusammengeklappt werden können oder auf andere Weise erkennen lassen , dass kein TIR-Transport durchgeführt wird.[^40]
 
 ###### Art. 17
 
@@ -200,7 +201,7 @@ Strassenfahrzeuge oder Lastzüge, die einen TIR-Transport durchführen, müssen 
 
 <sup>2.</sup> Das Carnet TIR gilt nur für eine Fahrt. Es muss mindestens so viele abtrennbare Annahme- und Erledigungsabschnitte enthalten, wie für den betreffenden Transport erforderlich sind.
 
-###### Art. 18[^39]
+###### Art. 18[^41]
 
 Ein TIR-Transport darf über mehrere Abgangs- und Bestimmungszollstellen durchgeführt werden; die Gesamtzahl der Abgangs- und Bestimmungszollstellen darf jedoch vier nicht überschreiten. Das Carnet TIR darf bei den Bestimmungszollstellen erst vorgelegt werden, wenn es von allen Abgangszollstellen angenommen worden ist.
 
@@ -239,7 +240,7 @@ Werden Zollverschlüsse in anderen als den in den Artikeln 24 und 35 genannten f
 
 ###### Art. 26
 
-<sup>1.</sup> Berührt ein Transport mit Carnet TIR auf einer Teilstrecke das Gebiet eines Staates, der nicht Vertragspartei dieses Abkommens ist, so wird der TIR-Transport während der Durchfahrt durch dieses Gebiet ausgesetzt. In einem solchen Fall erkennen die Zollbehörden der Vertragsparteien, durch deren Gebiet die Waren anschliessend befördert werden, für die Fortsetzung des TIR-Transports das Carnet TIR an, sofern die Zollverschlüsse und/oder die Nämlichkeitszeichen unversehrt geblieben sind. Sind die Zollverschlüsse nicht unversehrt geblieben, so können die Zollbehörden das Carnet TIR für die Fortsetzung des TIR-Transports nach Artikel 25 anerkennen.[^40]
+<sup>1.</sup> Berührt ein Transport mit Carnet TIR auf einer Teilstrecke das Gebiet eines Staates, der nicht Vertragspartei dieses Abkommens ist, so wird der TIR-Transport während der Durchfahrt durch dieses Gebiet ausgesetzt. In einem solchen Fall erkennen die Zollbehörden der Vertragsparteien, durch deren Gebiet die Waren anschliessend befördert werden, für die Fortsetzung des TIR-Transports das Carnet TIR an, sofern die Zollverschlüsse und/oder die Nämlichkeitszeichen unversehrt geblieben sind. Sind die Zollverschlüsse nicht unversehrt geblieben, so können die Zollbehörden das Carnet TIR für die Fortsetzung des TIR-Transports nach Artikel 25 anerkennen.[^42]
 
 <sup>2.</sup> Das gleiche gilt für den Teil der Strecke, auf dem der Inhaber des Carnet TIR im Gebiet einer Vertragspartei das Carnet nicht verwendet, weil sich einfachere Verfahren für die Transitabfertigung anbieten oder die Inanspruchnahme eines solchen Verfahrens nicht erforderlich ist.
 
@@ -249,7 +250,7 @@ Werden Zollverschlüsse in anderen als den in den Artikeln 24 und 35 genannten f
 
 Vorbehaltlich der Bestimmungen dieses Abkommens, insbesondere des Artikels 18, kann das ursprünglich angegebene Bestimmungszollamt durch ein anderes Bestimmungszollamt ersetzt werden.
 
-###### Art. 28[^41]
+###### Art. 28[^43]
 
 <sup>1.</sup> Die Beendigung eines TIR‑Versands ist unverzüglich durch die Zollbehörden zu bescheinigen. Die Beendigung eines TIR‑Versands kann unter Vorbehalt oder ohne Vorbehalt bescheinigt werden; wird die Beendigung unter Vorbehalt bescheinigt, so muss der Vorbehalt sich auf Tatsachen beziehen, die den TIR‑Versand selbst betreffen. Diese Tatsachen sind auf dem Carnet TIR deutlich zu vermerken.
 
@@ -259,7 +260,7 @@ Vorbehaltlich der Bestimmungen dieses Abkommens, insbesondere des Artikels 18, k
 
 ###### Art. 29
 
-<sup>1.</sup> Dieser Abschnitt gilt nur für den Transport von aussergewöhnlich schweren oder sperrigen Waren im Sinne des Artikels 1 Buchstabe p)[^42].
+<sup>1.</sup> Dieser Abschnitt gilt nur für den Transport von aussergewöhnlich schweren oder sperrigen Waren im Sinne des Artikels 1 Buchstabe p)[^44].
 
 <sup>2.</sup> Bei Anwendung dieses Abschnitts können aussergewöhnlich schwere oder sperrige Waren je nach der Entscheidung des Abgangszollamtes mit Fahrzeugen oder Behältern ohne Zollverschluss befördert werden.
 
@@ -301,13 +302,13 @@ Kann nicht ermittelt werden, wo die Unregelmässigkeit begangen worden ist, so g
 
 ###### Art. 38
 
-<sup>1.</sup> Jede Vertragspartei ist berechtigt, eine Person, die sich einer schweren oder wiederholten Zuwiderhandlung gegen die für den internationalen Warentransport geltenden Zollgesetze oder sonstigen Zollvorschriften schuldig gemacht hat, vorübergehend oder dauernd von den Erleichterungen dieses Übereinkommens auszuschliessen. Die Voraussetzungen, unter denen die Zuwiderhandlung gegen die Zollgesetze oder Zollvorschriften als schwer anzusehen ist, werden von der Vertragspartei festgelegt.[^43]
+<sup>1.</sup> Jede Vertragspartei ist berechtigt, eine Person, die sich einer schweren oder wiederholten Zuwiderhandlung gegen die für den internationalen Warentransport geltenden Zollgesetze oder sonstigen Zollvorschriften schuldig gemacht hat, vorübergehend oder dauernd von den Erleichterungen dieses Übereinkommens auszuschliessen. Die Voraussetzungen, unter denen die Zuwiderhandlung gegen die Zollgesetze oder Zollvorschriften als schwer anzusehen ist, werden von der Vertragspartei festgelegt.[^45]
 
-<sup>2.</sup> Dieser Ausschluss ist innerhalb einer Woche den zuständigen Behörden der Vertragspartei, in deren Hoheitsgebiet die betreffende Person ihren Wohnsitz oder Geschäftssitz hat, dem (den) Verband (Verbänden) des Landes oder des Zollgebietes, in dem die Zuwiderhandlung begangen worden ist, und der TIR-Kontrollkommission mitzuteilen.[^44]
+<sup>2.</sup> Dieser Ausschluss ist innerhalb einer Woche den zuständigen Behörden der Vertragspartei, in deren Hoheitsgebiet die betreffende Person ihren Wohnsitz oder Geschäftssitz hat, dem (den) Verband (Verbänden) des Landes oder des Zollgebietes, in dem die Zuwiderhandlung begangen worden ist, und der TIR-Kontrollkommission mitzuteilen.[^46]
 
 ###### Art. 39
 
-Wird die Durchführung der Versandverfahren mit Carnets TIR[^45] im Übrigen als vorschriftsmässig anerkannt, so gilt folgendes:
+Wird die Durchführung der Versandverfahren mit Carnets TIR[^47] im Übrigen als vorschriftsmässig anerkannt, so gilt folgendes:
 
 <sup>1.</sup> Die Vertragsparteien lassen geringfügige Abweichungen bei der Erfüllung der mit der Frist und der Fahrtstrecke zusammenhängenden Verpflichtungen unberücksichtigt.
 
@@ -315,7 +316,7 @@ Wird die Durchführung der Versandverfahren mit Carnets TIR[^45] im Übrigen als
 
 ###### Art. 40
 
-Die Zollverwaltungen der Abgangs- und Bestimmungsländer lasten gegebenenfalls dort festgestellte Abweichungen dem Carnet TIR-Inhaber nicht an, wenn diese Abweichungen Zollverfahren betreffen, die vor oder nach einem TIR-Transport[^46] stattgefunden haben und an denen der Inhaber des Carnet nicht beteiligt war.
+Die Zollverwaltungen der Abgangs- und Bestimmungsländer lasten gegebenenfalls dort festgestellte Abweichungen dem Carnet TIR-Inhaber nicht an, wenn diese Abweichungen Zollverfahren betreffen, die vor oder nach einem TIR-Transport[^48] stattgefunden haben und an denen der Inhaber des Carnet nicht beteiligt war.
 
 ###### Art. 41
 
@@ -325,11 +326,11 @@ Ist ein die Zollbehörden zufrieden stellender Nachweis erbracht worden, dass di
 
 Auf begründeten Antrag einer Vertragspartei hin erteilen ihr die zuständigen Behörden der Vertragsparteien, die durch einen TIR-Transport berührt sind, alle verfügbaren, für die Anwendung der Artikel 39, 40 und 41 erforderlichen Auskünfte.
 
-###### Art. 42a[^47]
+###### Art. 42a[^49]
 
 Die zuständigen Behörden treffen in enger Zusammenarbeit mit den Verbänden alle erforderlichen Massnahmen, um die ordnungsgemässe Verwendung der Carnets TIR sicherzustellen. Zu diesem Zweck können sie geeignete nationale und internationale Kontrollmassnahmen treffen. Die von den zuständigen Behörden in diesem Zusammenhang getroffenen nationalen Kontrollmassnahmen sind umgehend der TIR-Kontrollkommission mitzuteilen, die ihre Übereinstimmung mit dem Abkommen prüft. Internationale Kontrollmassnahmen werden vom Verwaltungsausschuss beschlossen.
 
-###### Art. 42b[^48]
+###### Art. 42b[^50]
 
 <sup>1.</sup> Die zuständigen Behörden der Vertragsparteien erteilen den zugelassenen Verbänden gegebenenfalls die Auskünfte, die sie benötigen, um ihrer nach Anlage 9 Teil I Absatz 1 Buchstabe f Ziffer iii eingegangenen Verpflichtung nachkommen zu können.
 
@@ -337,9 +338,9 @@ Die zuständigen Behörden treffen in enger Zusammenarbeit mit den Verbänden al
 
 # Kapitel V Erläuterungen
 
-###### Art. 43
+###### Art. 43[^51]
 
-Die Erläuterungen in Anlage 6 und Anlage 7 Teil III enthalten Auslegungen einiger Bestimmungen dieses Abkommens und seiner Anlagen. Sie geben auch einige empfohlene Praktiken wieder.
+Die Erläuterungen in Anlage 6, Anlage 7 Teil III und Anlage 11 Teil II enthalten Auslegungen einiger Bestimmungen dieses Abkommens und seiner Anlagen. Sie geben auch einige empfohlene Praktiken wieder.
 
 # Kapitel VI Verschiedenes
 
@@ -422,7 +423,7 @@ Beträgt die Zahl der Staaten, die Vertragsparteien sind, nach Inkrafttreten die
 
 ###### Art. 56 Ausserkraftsetzung des TIR-Abkommens von 1959
 
-<sup>1.</sup> Dieses Abkommen setzt mit seinem Inkrafttreten das TIR-Abkommen von 1959[^49] in den Beziehungen zwischen den Vertragsparteien ausser Kraft und tritt an dessen Stelle.
+<sup>1.</sup> Dieses Abkommen setzt mit seinem Inkrafttreten das TIR-Abkommen von 1959[^52] in den Beziehungen zwischen den Vertragsparteien ausser Kraft und tritt an dessen Stelle.
 
 <sup>2.</sup> Die nach den Bedingungen des TIR-Abkommens von 1959 für Strassenfahrzeuge und Behälter ausgestellten Zulassungsbescheinigungen Verschlussanerkenntnisse) werden von den Vertragsparteien dieses Abkommens für den Warentransport unter Zollverschluss innerhalb ihrer Gültigkeitsdauer oder unter Vorbehalt der Erneuerung anerkannt, sofern die Fahrzeuge und Behälter nach wie vor den Bedingungen entsprechen, unter denen sie ursprünglich zugelassen worden sind.
 
@@ -448,33 +449,51 @@ Beträgt die Zahl der Staaten, die Vertragsparteien sind, nach Inkrafttreten die
 
 <sup>3.</sup> Von den in Absatz 1 vorgesehenen Vorbehalten abgesehen ist gegenüber diesem Abkommen kein Vorbehalt zulässig.
 
-###### Art. 58a[^50] Verwaltungsausschuss
+###### Art. 58a[^53] Verwaltungsausschuss
 
 Es wird ein aus allen Vertragsparteien bestehender Verwaltungsausschuss eingerichtet. Seine Zusammensetzung, seine Aufgaben und seine Geschäftsordnung sind in Anlage 8 aufgeführt.
 
-###### Art. 58b[^51] TIR-Kontrollkommission
+###### Art. 58b[^54] TIR-Kontrollkommission
 
 Der Verwaltungsausschuss richtet als nachgeordnetes Organ eine TIR-Kontrollkommission ein, die in seinem Namen die ihr durch das Abkommen und den Ausschuss übertragenen Aufgaben erfüllt. Ihre Zusammensetzung, ihre Aufgaben und ihre Geschäftsordnung sind in Anlage 8 aufgeführt.
 
-###### Art. 59 Verfahren zur Änderung dieses Abkommens
+###### Art. 58c[^55] Gremium für die technische Durchführung
+
+Es wird ein Gremium für die technische Durchführung eingesetzt. Seine Zusammensetzung, seine Aufgaben und seine Geschäftsordnung sind in Anlage 11 festgelegt.
+
+###### Art. 59[^56] Verfahren zur Änderung dieses Abkommens
 
 <sup>1.</sup> Dieses Abkommen kann mit seinen Anlagen auf Vorschlag einer Vertragspartei nach dem in diesem Artikel vorgesehenen Verfahren geändert werden.
 
-<sup>2.</sup> Jeder Vorschlag einer Änderung dieses Abkommens wird vom Verwaltungsausschuss geprüft, der sich gemäss der Geschäftsordnung in Anlage 8 aus allen Vertragsparteien zusammensetzt.[^52] Jeder derartige auf der Sitzung des Verwaltungsausschusses geprüfte oder ausgearbeitete und vom Ausschuss mit einer Zweidrittelmehrheit seiner anwesenden und abstimmenden Mitglieder angenommene Änderungsvorschlag wird den Vertragsparteien durch den Generalsekretär der Vereinten Nationen zur Annahme mitgeteilt.
+<sup>2.</sup> Soweit Artikel 60*a* nichts anderes bestimmt, wird jeder Vorschlag einer Änderung dieses Abkommens vom Verwaltungsausschuss geprüft, der sich gemäss der Geschäftsordnung in Anlage 8 aus allen Vertragsparteien zusammensetzt. Jeder derartige auf der Sitzung des Verwaltungsausschusses geprüfte oder ausgearbeitete und vom Ausschuss mit einer Zweidrittelmehrheit seiner anwesenden und abstimmenden Mitglieder angenommene Änderungsvorschlag wird den Vertragsparteien durch den Generalsekretär der Vereinten Nationen zur Annahme mitgeteilt.
 
-<sup>3.</sup> Jeder nach den vorstehenden Absatz mitgeteilte Änderungsvorschlag tritt vorbehaltlich der Bestimmungen von Artikel 60 für alle Vertragsparteien drei Monate nach Ablauf einer Frist von zwölf Monaten nach dem Datum der Mitteilung in Kraft, wenn während dieser Frist kein Staat, der Vertragspartei ist, beim Generalsekretär der Vereinten Nationen Einwendungen gegen den Änderungsvorschlag erhoben hat.
+<sup>3.</sup> Jeder nach dem vorstehenden Absatz mitgeteilte Änderungsvorschlag tritt vorbehaltlich der Bestimmungen der Artikel 60 und 60*a*für alle Vertragsparteien drei Monate nach Ablauf einer Frist von zwölf Monaten nach dem Datum der Mitteilung der vorgeschlagenen Änderung in Kraft, wenn während dieser Frist kein Staat, der Vertragspartei ist, beim Generalsekretär der Vereinten Nationen Einwendungen gegen den Änderungsvorschlag erhoben hat.
 
 <sup>4.</sup> Sind gemäss Absatz 3 Einwendungen gegen einen Änderungsvorschlag notifiziert worden, so gilt die Änderung als nicht angenommen und bleibt ohne jede Wirkung.
 
-###### Art. 60 Sonderverfahren zur Änderung der Anlagen 1, 2, 3, 4, 5, 6, 7, 8, <br>9 und 10[^53]
+###### Art. 60 Sonderverfahren zur Änderung der Anlagen 1, 2, 3, 4, 5, 6, 7, 8, <br>9 und 10[^57]
 
-<sup>1.</sup> Jeder nach Artikel 59 Absätze 1 und 2 geprüfte Vorschlag einer Änderung der Anlagen 1, 2, 3, 4, 5, 6, 7, 8, 9 und 10[^54] tritt an dem Tag in Kraft, den der Verwaltungsausschuss bei Annahme des Vorschlages festsetzt, es sei denn, dass zu einem früheren Zeitpunkt, den der Verwaltungsausschuss bei gleicher Gelegenheit festsetzt, ein Fünftel der Staaten, die Vertragsparteien sind, oder fünf dieser Staaten – je nachdem, welche Zahl geringer ist – dem Generalsekretär der Vereinten Nationen notifizieren, dass sie Einwendungen gegen die Änderung erheben.[^55] Die in diesem Absatz erwähnten Daten setzt der Verwaltungsausschuss mit einer Zweidrittelmehrheit seiner anwesenden und abstimmenden Mitglieder fest.
+<sup>1.</sup> Jeder nach Artikel 59 Absätze 1 und 2 geprüfte Vorschlag einer Änderung der Anlagen 1, 2, 3, 4, 5, 6, 7, 8, 9 und 10[^58] tritt an dem Tag in Kraft, den der Verwaltungsausschuss bei Annahme des Vorschlages festsetzt, es sei denn, dass zu einem früheren Zeitpunkt, den der Verwaltungsausschuss bei gleicher Gelegenheit festsetzt, ein Fünftel der Staaten, die Vertragsparteien sind, oder fünf dieser Staaten – je nachdem, welche Zahl geringer ist – dem Generalsekretär der Vereinten Nationen notifizieren, dass sie Einwendungen gegen die Änderung erheben.[^59] Die in diesem Absatz erwähnten Daten setzt der Verwaltungsausschuss mit einer Zweidrittelmehrheit seiner anwesenden und abstimmenden Mitglieder fest.
 
 <sup>2.</sup> Die gemäss Absatz 1 angenommene Änderung tritt bei ihrem Inkrafttreten für alle Vertragsparteien an die Stelle aller bisherigen Bestimmungen, auf die sie sich bezieht.
 
-###### Art. 61 Ersuchen, Mitteilungen und Einwendungen
+###### Art. 60a[^60] Sonderverfahren für das Inkrafttreten <br>und zur Änderung von Anlage 11
 
-Der Generalsekretär der Vereinten Nationen unterrichtet alle Vertragsparteien und alle in Artikel 52 Absatz 1 bezeichneten Staaten von allen Ersuchen, Mitteilungen und Einwendungen auf Grund der Artikel 59 und 60 und vom Datum des Inkrafttretens einer Änderung.
+<sup>1.</sup> Die nach Artikel 59 Absätze 1 und 2 geprüfte Anlage 11 tritt für alle Vertragsparteien drei Monate nach Ablauf einer Frist von zwölf Monaten nach dem Tag der Mitteilung durch den Generalsekretär der Vereinten Nationen an die Vertragsparteien in Kraft, mit Ausnahme der Vertragsparteien, die dem Generalsekretär innerhalb der oben genannten Frist von drei Monaten schriftlich mitgeteilt haben, dass sie Anlage 11 nicht annehmen. Anlage 11 tritt für die Vertragsparteien, die ihre Mitteilung über die Nichtannahme zurückziehen, sechs Monate nach dem Tag in Kraft, an dem die Rücknahme dieser Mitteilung beim Verwahrer eingegangen ist.
+
+<sup>2.</sup> Jeder Vorschlag für eine Änderung von Anlage 11 wird vom Verwaltungsausschuss geprüft. Diese Änderungen werden von der Mehrheit der durch Anlage 11 gebundenen anwesenden und abstimmenden Vertragsparteien angenommen.
+
+<sup>3.</sup> Die gemäss Absatz 2 geprüften und angenommenen Änderungen von Anlage 11 werden den Vertragsparteien durch den Generalsekretär der Vereinten Nationen zur Information oder, für die durch Anlage 11 gebundenen Vertragsparteien, zur Annahme mitgeteilt.
+
+<sup>4.</sup> Der Tag des Inkrafttretens dieser Änderungen wird zum Zeitpunkt ihrer Annahme von der Mehrheit der anwesenden und abstimmenden Vertragsparteien, die durch Anlage 11 gebunden sind, festgelegt.
+
+<sup>5.</sup> Änderungen treten gemäss Absatz 4 in Kraft, es sei denn, dass zu einem früheren Zeitpunkt, der bei der Annahme festgelegt wurde, ein Fünftel der Staaten, die durch Anlage 11 gebundene Vertragsparteien sind, oder fünf dieser Staaten – je nachdem, welche Zahl geringer ist –, dem Generalsekretär der Vereinten Nationen notifizieren, dass sie Einwendungen gegen die Änderungen erheben.
+
+<sup>6.</sup> Die gemäss den Absätzen 2–5 angenommenen Änderungen treten bei ihrem Inkrafttreten für alle durch Anlage 11 gebundenen Vertragsparteien an die Stelle aller bisherigen Bestimmungen, auf die sie sich beziehen.»
+
+###### Art. 61[^61] Ersuchen, Mitteilungen und Einwendungen
+
+Der Generalsekretär der Vereinten Nationen unterrichtet alle Vertragsparteien und alle in Artikel 52 Absatz 1 bezeichneten Staaten von allen Ersuchen, Mitteilungen und Einwendungen aufgrund der Artikel 59, 60 und 60a und vom Datum des Inkrafttretens einer Änderung.
 
 ###### Art. 62 Revisionskonferenz
 
@@ -508,7 +527,7 @@ Geschehen zu Genf, am vierzehnten November neunzehnhundertfünfundsiebzig in ein
 
 Anlage 1
 
-# Muster des Carnet TIR[^56]
+# Muster des Carnet TIR[^62]
 
 ## Muster 1
 
@@ -797,7 +816,7 @@ Verfahren für das Anbringen von Anmerkungen auf der Zulassungsbescheinigung (Ve
 
 Anlage 4
 
-# Muster der Zulassungsbescheinigung (Verschlussanerkenntnis) <br>für Strassenfahrzeuge[^57]
+# Muster der Zulassungsbescheinigung (Verschlussanerkenntnis) <br>für Strassenfahrzeuge[^63]
 
 Anlage 5
 
@@ -995,7 +1014,7 @@ Regel Nr. 10 Buchstabe c der Anleitung für die Verwendung des Carnet TIR gestat
   - Sie muss ferner
   - iii) Öffnungen von mindestens 11 mm Durchmesser oder Schlitze von mindestens 11 mm Länge und 3 mm Breite besitzen und
   - iv) bei jeder Art Zollverschluss, die verwendet wird, gleichermassen sicher sein.
-- [tab] b) Scharniere, Türbänder, Angeln und andere Vorrichtungen zum Anschlagen von Türen usw. müssen nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung angebracht sein. Ausserdem müssen die Beschlagteile (z.B. Platten, Stifte, Angeln) so gesichert sein, dass sie, nachdem der Laderaum geschlossen und mit einem Zollverschluss versehen worden ist, nicht entfernt oder ausgebaut werden können, ohne sichtbare Spuren zu hinterlassen. Ausserdem müssen die Beschlagteile (z.B. Platten, Stifte, Angeln), falls sie zur Sicherung des Laderaums erforderlich sind, so gesichert sein, dass sie, nachdem der Laderaum geschlossen und mit einem Zollverschluss versehen worden ist, nicht entfernt oder ausgebaut werden können, ohne sichtbare Spuren zu hinterlassen.[^58] Besitzt eine Tür oder Abschlusseinrichtung mehr als zwei Angeln, so müssen nur die beiden Angeln, die den Türenden am nächsten sind, nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung befestigt sein.
+- [tab] b) Scharniere, Türbänder, Angeln und andere Vorrichtungen zum Anschlagen von Türen usw. müssen nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung angebracht sein. Ausserdem müssen die Beschlagteile (z.B. Platten, Stifte, Angeln) so gesichert sein, dass sie, nachdem der Laderaum geschlossen und mit einem Zollverschluss versehen worden ist, nicht entfernt oder ausgebaut werden können, ohne sichtbare Spuren zu hinterlassen. Ausserdem müssen die Beschlagteile (z.B. Platten, Stifte, Angeln), falls sie zur Sicherung des Laderaums erforderlich sind, so gesichert sein, dass sie, nachdem der Laderaum geschlossen und mit einem Zollverschluss versehen worden ist, nicht entfernt oder ausgebaut werden können, ohne sichtbare Spuren zu hinterlassen.[^64] Besitzt eine Tür oder Abschlusseinrichtung mehr als zwei Angeln, so müssen nur die beiden Angeln, die den Türenden am nächsten sind, nach den Vorschriften des Buchstabens a) Ziffern i) und ii) dieser Erläuterung befestigt sein.
 - [tab]
   c) Bei Fahrzeugen mit wärmeisoliertem Laderaum können ausnahmsweise das Zollverschlusssystem, die Scharniere und die anderen Teile, deren Entfernung den Zugang zum Inneren des Laderaums oder zu etwaigen Verstecken gestatten würde, an den Türen des Laderaums mit nachstehenden Einrichtungen befestigt sein:
   - i) mit Bolzen oder Schrauben, die von aussen angebracht werden, aber sonst den Bedingungen das Buchstabens a) der Erläuterung 2.2.1 a) nicht entsprechen, vorausgesetzt, dass das Ende des Bolzens oder Schrauben in einer mit Gewinden versehenen Platte oder einer ähnlichen hinter der Aussenwand der Tür befestigten Vorrichtung verankert ist und die Köpfe dieser Bolzen oder Schrauben in ausreichender Zahl mit dem Zollverschlusssystem, den Scharnieren usw. so verschweisst sind, dass sie vollständig verformt sind und die Bolzen oder Schrauben nicht entfernt werden können, ohne sichtbare Spuren zu hinterlassen (siehe Zeichnung 1 dieser Anlage).
@@ -1456,7 +1475,7 @@ Muster II
 
 | Bescheinigung über die Zulassung nach dem Konstruktionstyp |  |  |  |
 |---|---|---|---|
-| 1. | Bescheinigung Nummer[^59] |  |  |
+| 1. | Bescheinigung Nummer[^65] |  |  |
 | 2. | Es wird bescheinigt, dass der nachstehend beschriebene Behältertyp zugelassen worden ist und dass die nach diesem Typ hergestellten Behälter zum Warentransport unter Zollverschluss zugelassen werden können. |  |  |
 | 3. | Art des Behälters |  |  |
 | 4. | Erkennungsnummer oder -buchstaben des Konstruktionstyps |  |  |
@@ -1491,7 +1510,7 @@ Muster III
 
 | Bescheinigung über die Zulassung auf einer späteren Stufe als der der Herstellung |  |  |
 |---|---|---|
-| 1. | Bescheinigung Nummer[^60] |  |
+| 1. | Bescheinigung Nummer[^66] |  |
 | 2. | Es wird bescheinigt, dass der (die) nachstehend bezeichnete(n) Behälter zum Warentransport unter Zollverschluss zugelassen worden ist (sind). |  |
 | 3. | Art des (der) Behälter(s) |  |
 | 4. | Laufende Fabrikationsnummer(n) des (der) Behälter(s) |  |
@@ -1664,7 +1683,8 @@ Anlage 9
 - (vii) den zuständigen Behörden zu gestatten, alle Aufzeichnungen und Abrechnungen im Zusammenhang mit der Verwaltung des TIR-Verfahrens zu prüfen;
 - (viii) ein möglichst aussergerichtliches Verfahren zur wirksamen Beilegung von Streitigkeiten aufgrund nicht ordnungsgemässer oder betrügerischer Verwendung von Carnets TIR anzuerkennen;
 - (ix) den von den zuständigen Behörden der Vertragspartei, in deren Hoheitsgebiet er seinen Geschäftssitz hat, getroffenen Entscheidungen über den Widerruf der Bewilligung oder den Ausschluss von Personen nach Artikel 6 bzw. Artikel 38 des Übereinkommens und Teil II dieser Anlage strikt Folge zu leisten;
-- (x) alle vom Verwaltungsausschuss und der TIR-Kontrollkommission getroffenen Entscheidungen gewissenhaft umzusetzen, soweit die zuständigen Behörden der Vertragspartei, in deren Hoheitsgebiet der Verband seinen Geschäftssitz hat, ihnen zugestimmt haben.
+- (x) alle vom Verwaltungsausschuss und der TIR-Kontrollkommission getroffenen Entscheidungen gewissenhaft umzusetzen, soweit die zuständigen Behörden der Vertragspartei, in deren Hoheitsgebiet der Verband seinen Geschäftssitz hat, ihnen zugestimmt haben;
+- (xi) den durch Anlage 11 gebundenen Vertragsparteien und auf Verlangen der zuständigen Behörden zu bestätigen, dass im Falle eines Ausweichverfahrens gemäss Anlage 11 Artikel 10 Absatz 2 die Bürgschaft gültig ist und ein TIR‐Transport im eTIR‐Verfahren durchgeführt wird, und sonstige für den TIR‐Transport relevante Informationen bereitzustellen.
 
 (4) Wird ein bürgender Verband nach den Verfahren des Artikels 11 aufgefordert, die in Artikel 8 Absätze 1 und 2 genannten Beträge zu entrichten, so unterrichtet er im Einklang mit der schriftlichen Vereinbarung gemäss Erläuterung 0.6.2<sup>bis-1</sup> zu Artikel 6 Absatz 2<sup>bis</sup> die internationale Organisation über den Eingang der Zahlungsaufforderung.
 
@@ -1784,6 +1804,121 @@ Im Rahmen ihrer Verantwortlichkeiten als nach Artikel 6 Absatz 2<sup>bis</sup> z
 - 3) Die Zollbehörden und die nationalen bürgenden Verbände schließen über den oben beschriebenen Datenaustausch eine Vereinbarung im Einklang mit ihrem innerstaatlichen Recht.
 - 4) Eine internationale Organisation gewährt den Zollbehörden Zugang zur Datenbank der erledigten Carnets TIR und zur Datenbank der für ungültig erklärten Carnets TIR.
 
+Anlage 11
+
+# eTIR-Verfahren
+
+## Teil I
+
+###### Art. 1 Geltungsbereich
+
+<sup>(1)</sup> Diese Anlage regelt die Durchführung des eTIR‐Verfahrens gemäss der Definition in Artikel 1 Buchstabe s des Abkommens und gilt im Verhältnis zwischen den Vertragsparteien, die gemäss Artikel 60*a* Absatz 1 durch diese Anlage gebunden sind.
+
+<sup>(2)</sup> Das eTIR‐Verfahren kann nicht für Transporte verwendet werden, die teilweise im Hoheitsgebiet einer Vertragspartei stattfinden, welche nicht durch diese Anlage gebunden und Mitgliedstaat einer Zoll- oder Wirtschaftsunion mit einem einheitlichen Zollgebiet ist.
+
+###### Art. 2 Begriffsbestimmungen
+
+Im Sinne dieser Anlage bedeutet der Begriff:
+
+- a) «internationales eTIR‐System» das für den Austausch elektronischer Informationen zwischen den am eTIR-Verfahren Beteiligten entwickelte Informatiksystem;
+- b) «eTIR‐Spezifikationen» die gemäss Artikel 5 dieser Anlage angenommenen und geänderten konzeptionellen, funktionalen und technischen Spezifikationen des eTIR‐Verfahrens;
+- c) «Vorab‐TIR‐Daten» die den zuständigen Behörden des Abgangslandes übermittelten Daten gemäss den eTIR‐Spezifikationen, mit denen der Inhaber seine Absicht mitteilt, Waren in das eTIR‐Verfahren zu überführen;
+- d) «Vorab‐Änderung» die Angaben, die den zuständigen Behörden des Landes, in dem eine Änderung der Anmeldung beantragt wurde, gemäss den eTIR‐Spezifikationen übermittelt werden und mit denen der Inhaber seine Absicht mitteilt, seine Anmeldung zu ändern;
+- e) «Daten der Anmeldung» die Vorab‐TIR‐Daten und die Vorab‐Änderungen, die von den zuständigen Behörden angenommen wurden;
+- f) «Anmeldung» den Vorgang, mit dem der Inhaber oder dessen Vertreter gemäss den eTIR‐Spezifikationen angibt, dass er Waren in das eTIR‐Verfahren zu überführen beabsichtigt. Sobald die Anmeldung von den zuständigen Behörden auf der Grundlage der Vorab‐TIR‐Daten oder der Vorab‐Änderung angenommen und die Daten der Anmeldung an das internationale eTIR‐System übermittelt wurden, gilt diese Anmeldung als rechtliche Entsprechung eines angenommenen Carnet‐TIR;
+- g) «Begleitdokument» einen Ausdruck des Dokuments, das nach der Annahme der Anmeldung gemäss den Leitlinien der technischen eTIR‐Spezifikationen vom Zollsystem elektronisch erstellt wurde. Das Begleitdokument kann anstelle des Protokolls gemäss Artikel 25 dieses Abkommens für die Aufzeichnung von Ereignissen während der Beförderung verwendet werden. Es wird auch für das Ausweichverfahren verwendet;
+- h) «Authentifizierung» einen elektronischen Vorgang, der die elektronische Identifizierung einer natürlichen oder juristischen Person oder die Bestätigung des Ursprungs und der Unversehrtheit von Daten in elektronischer Form ermöglicht.
+
+###### Art. 3 Durchführung des eTIR-Verfahrens
+
+<sup>(1)</sup> Die durch Anlage 11 gebundenen Vertragsparteien verbinden ihre Zollsysteme gemäss den eTIR‐Spezifikationen mit dem internationalen eTIR‐System.
+
+<sup>(2)</sup> Es steht jeder Vertragspartei frei festzulegen, zu welchem Zeitpunkt sie ihre Zollsysteme mit dem internationalen eTIR‐ System verbindet. Das Datum der Verbindung wird allen durch Anlage 11 gebundenen Vertragsparteien mindestens sechs Monate vor dem Tag der tatsächlichen Verbindung mitgeteilt.
+
+###### Art. 4 Zusammensetzung, Aufgaben und Geschäftsordnung des Gremiums für die technische Durchführung
+
+<sup>(1)</sup> Die durch Anlage 11 gebundenen Vertragsparteien sind Mitglieder des Gremiums für die technische Durchführung. Das Gremium tritt in regelmässigen Abständen oder auf Ersuchen des Verwaltungsausschusses zusammen, um die Fortschreibung der eTIR‐Spezifikationen zu gewährleisten. Der Verwaltungsausschuss wird regelmässig über die Aktivitäten und Erwägungen des Gremiums für die technische Durchführung unterrichtet.
+
+<sup>(2)</sup> Die Vertragsparteien, die Anlage 11 nicht gemäss Artikel 60*a* Absatz 1 angenommen haben, sowie Vertreterinnen und Vertreter internationaler Organisationen können als Beobachter an den Sitzungen des Gremiums für die technische Durchführung teilnehmen.
+
+<sup>(3)</sup> Das Gremium für die technische Durchführung überwacht die technischen und funktionalen Aspekte der Durchführung des eTIR‐Verfahrens und koordiniert und fördert den Informationsaustausch über Fragen, die in seine Zuständigkeit fallen.
+
+<sup>(4)</sup> Bei seiner ersten Tagung gibt sich das Gremium für die technische Durchführung seine Geschäftsordnung und legt sie dem Verwaltungsausschuss zur Billigung durch die durch Anlage 11 gebundenen Vertragsparteien vor.
+
+###### Art. 5 Verfahren zur Annahme und zu Änderung <br>der eTIR-Spezifikationen
+
+Das Gremium für die technische Durchführung:
+
+- a) nimmt die technischen Spezifikationen des eTIR‐Verfahrens und deren Änderungen an, um deren Übereinstimmung mit den funktionalen Spezifikationen des eTIR‐Verfahrens zu gewährleisten. Zum Zeitpunkt der Annahme entscheidet es über eine angemessene Übergangsfrist für deren Umsetzung;
+- b) bereitet die funktionalen Spezifikationen des eTIR‐Verfahrens und deren Änderungen vor, um die Übereinstimmung mit den konzeptuellen Spezifikationen des eTIR‐Verfahrens zu gewährleisten. Diese funktionalen Spezifikationen werden dem Verwaltungsausschuss zur Annahme mit der Mehrheit der anwesenden und abstimmenden Vertragsparteien, die durch Anlage 11 gebunden sind, übermittelt, umgesetzt und erforderlichenfalls zu einem bei der Annahme festzulegenden Zeitpunkt in technische Spezifikationen übersetzt;
+- c) prüft auf Aufforderung des Verwaltungsausschusses Änderungen der konzeptuellen Spezifikationen des eTIR‐Verfahrens. Die konzeptuellen Spezifikationen des eTIR‐Verfahrens und ihre Änderungen werden von der Mehrheit der anwesenden und abstimmenden Vertragsparteien, die durch Anlage 11 gebunden sind, angenommen, umgesetzt und erforderlichenfalls zu einem bei der Annahme festzulegenden Zeitpunkt in funktionale Spezifikationen übersetzt.
+
+###### Art. 6 Übermittlung von Vorab-TIR-Daten und Vorab-Änderungen
+
+<sup>(1)</sup> Vorab‐TIR‐Daten und Vorab‐Änderungen werden vom Inhaber oder seinem Vertreter an die zuständigen Behörden des Abgangslandes und des Landes übermittelt, in dem die Änderung der Daten der Anmeldung beantragt wird. Sobald die Anmeldung oder die Änderung gemäss dem nationalen Recht angenommen wurde, übermitteln die zuständigen Behörden die Daten der Anmeldung oder deren Änderung an das internationale eTIR‐System.
+
+<sup>(2)</sup> Die in Absatz 1 genannten Vorab‐TIR‐Daten und Vorab‐Änderungen können direkt an die zuständigen Behörden oder über das internationale eTIR‐System übermittelt werden.
+
+<sup>(3)</sup> Die durch Anlage 11 gebundenen Vertragsparteien nehmen die Übermittlung von Vorab‐TIR‐Daten und Vorab‐Änderungen über das internationale eTIR‐System an.
+
+<sup>(4)</sup> Die zuständigen Behörden veröffentlichen die Liste aller elektronischen Verfahren, die für die Übermittlung von Vorab‐TIR‐Daten und Vorab‐Änderungen genutzt werden dürfen.
+
+###### Art. 7 Authentifizierung
+
+<sup>(1)</sup> Nehmen die zuständigen Behörden im Abgangsland eine Anmeldung oder in einem Land entlang des Transportwegs eine Änderung von Daten der Anmeldung an, so authentifizieren sie die Vorab‐TIR‐Daten oder die Vorab‐Änderungen sowie den Inhaber gemäss ihrem nationalen Recht.
+
+<sup>(2)</sup> Die Vertragsparteien, die durch Anlage 11 gebunden sind, akzeptieren die Authentifizierung des Inhabers durch das internationale eTIR‐System.
+
+<sup>(3)</sup> Die zuständigen Behörden veröffentlichen eine Liste von anderen als den in Absatz 2 genannten Authentifizierungsmechanismen, die zur Authentifizierung verwendet werden dürfen.
+
+<sup>(4)</sup> Die durch Anlage 11 gebundenen Vertragsparteien nehmen die von den zuständigen Behörden des Abgangslandes und des Landes, in dem eine Änderung der Daten der Anmeldung beantragt wurde, erhaltenen Daten als rechtliche Entsprechung eines angenommenen Carnet TIR an, wenn die Daten über das internationale eTIR‐ System übermittelt wurden.
+
+###### Art. 8 Gegenseitige Anerkennung der Authentifizierung des Inhabers
+
+Die Authentifizierung des Inhabers durch die zuständigen Behörden der durch Anlage 11 gebundenen Vertragsparteien, die die Anmeldung oder die Änderung von Daten der Anmeldung annehmen, werden von den zuständigen Behörden aller nachfolgenden durch Anlage 11 gebundenen Vertragsparteien während des gesamten TIR‐Transports anerkannt.
+
+###### Art. 9 Einfordern zusätzlicher Daten
+
+<sup>(1)</sup> Zusätzlich zu den in den funktionalen und technischen Spezifikationen genannten Daten können die zuständigen Behörden weitere, nach nationalem Recht vorgeschriebene Daten einfordern.
+
+<sup>(2)</sup> Die zuständigen Behörden sollten die Anforderungen an die Daten auf die in den funktionalen und technischen Spezifikationen enthaltenen Anforderungen beschränken und sich bemühen, die Einreichung zusätzlicher Daten zu erleichtern, damit die gemäss diesem Anhang durchgeführten TIR‐Transporte nicht behindert werden.
+
+###### Art. 10 Ausweichverfahren
+
+<sup>(1)</sup> Kann das eTIR‐Verfahren bei der Abgangszollstelle aus technischen Gründen nicht eingeleitet werden, so kann der Inhaber des Carnet TIR auf das TIR‐Verfahren zurückgreifen.
+
+<sup>(2)</sup> Wurde ein eTIR‐Verfahren begonnen, kann es aber aus technischen Gründen nicht fortgesetzt werden, so akzeptieren die zuständigen Behörden das Begleitdokument und bearbeiten es gemäss dem in den eTIR‐Spezifikationen beschriebenen Verfahren, wenn zusätzliche Informationen aus anderen elektronischen Systemen zur Verfügung stehen, die in den funktionalen und technischen Spezifikationen beschrieben sind.
+
+<sup>(3)</sup> Die zuständigen Behörden der Vertragsparteien sind auch berechtigt, die nationalen bürgenden Verbände aufzufordern, die Gültigkeit der Bürgschaft sowie die Durchführung eines TIR‐Transports im eTIR‐Verfahren zu bestätigen und andere relevante Informationen zum TIR‐Transport zu übermitteln.
+
+<sup>(4)</sup> Das in Absatz 3 beschriebene Verfahren wird in Abstimmung zwischen den zuständigen Behörden und dem nationalen bürgenden Verband gemäss Anlage 9 Teil I Absatz 1 Buchstabe d festgelegt.
+
+###### Art. 11 Einrichtung des internationalen eTIR-Systems
+
+<sup>(1)</sup> Das internationale eTIR‐System wird unter der Federführung der Wirtschaftskommission für Europa der Vereinten Nationen (UNECE) eingerichtet und verwaltet.
+
+<sup>(2)</sup> Die UNECE unterstützt die Länder bei der Anbindung ihrer Zollsysteme an das internationale eTIR‐System, unter anderem durch Konformitätsprüfungen, um vor der Inbetriebnahme der Verbindung deren ordnungsgemässes Funktionieren zu gewährleisten.
+
+<sup>(3)</sup> Der UNECE werden die erforderlichen Mittel für die Erfüllung der Verpflichtungen gemäss den Absätzen 1 und 2 bereitgestellt. Wird das internationale eTIR‐System nicht aus Mitteln des regulären Haushalts der Vereinten Nationen finanziert, so fallen die erforderlichen Mittel unter die Finanzvorschriften und ‐regelungen der Vereinten Nationen für ausserbudgetäre Fonds und Projekte. Der Finanzierungsmechanismus für den Betrieb des internationalen eTIR‐Systems bei der UNECE wird vom Verwaltungsausschuss beschlossen und genehmigt.
+
+###### Art. 12 Verwaltung des internationalen eTIR-Systems
+
+<sup>(1)</sup> Die UNECE trifft geeignete Vorkehrungen für die Speicherung und Archivierung der Daten im internationalen eTIR‐System für einen Zeitraum von mindestens 10 Jahren.
+
+<sup>(2)</sup> Alle im internationalen eTIR‐System gespeicherten Daten können von der UNECE im Namen der zuständigen Stellen dieses Abkommens für die Zwecke der Erstellung aggregierter Statistiken verwendet werden.
+
+<sup>(3)</sup> Die zuständigen Behörden der Vertragsparteien, in deren Hoheitsgebiet ein TIR‐Transport im eTIR‐Verfahren durchgeführt wird, der zum Gegenstand eines Verwaltungs- oder Gerichtsverfahrens im Zusammenhang mit der Zahlungsverpflichtung der unmittelbar haftbaren Person oder Personen oder des nationalen bürgenden Verbands gemacht wird, kann bei der UNECE einen Antrag stellen und die im internationalen eTIR‐System gespeicherten Informationen über die strittige Forderung zu Überprüfungszwecken einholen. Diese Informationen können in nationalen Verwaltungs- und Gerichtsverfahren als Beweismittel dienen.
+
+<sup>(4)</sup> In anderen als den in diesem Artikel genannten Fällen ist es verboten, im internationalen eTIR‐System gespeicherte Informationen zu verbreiten oder gegenüber nicht befugten Personen oder Stellen offenzulegen.
+
+###### Art. 13 Veröffentlichung der für das eTIR-System zugelassenen Zollbehörden
+
+Die zuständigen Behörden stellen sicher, dass die Liste der Abgangszollstellen, der Durchgangszollstellen und der Bestimmungszollstellen, die für die Abwicklung eines TIR‐Versands im eTIR‐Verfahren zugelassen sind, jederzeit zutreffend ist und in der elektronischen Datenbank für zugelassene Zollstellen, die von der TIR‐Kontrollkommission entwickelt und geführt wird, aktualisiert wird.
+
+###### Art. 14 Rechtliche Anforderungen an die Übermittlung von Daten gemäss Anlage 10 des TIR-Abkommens
+
+Die rechtlichen Anforderungen an die Übermittlung von Daten gemäss den Absätzen 1, 3 und 4 von Anlage 10 dieses Abkommens gelten mit der Durchführung des eTIR‐Verfahrens als erfüllt.
+
 Anhang
 
 # Musterformular für Klärungsanfragen (MFK)
@@ -1880,7 +2015,7 @@ Geltungsbereich am 8. Januar 2019
 | Russland* | 8. Juni | 1982 B | 8. Dezember | 1982 |
 | Saudi-Arabien | 17. Mai | 2018 B | 17. November | 2018 |
 | Schweden | 17. Dezember | 1976 U | 20. März | 1978 |
-| Schweiz | 3. Februar | 1978 | 3. August | 1978 |
+| Schweiz* | 3. Februar | 1978 | 3. August | 1978 |
 | Serbien | 12. März | 2001 N | 27. April | 1992 |
 | Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
 | Slowenien | 6. Juli | 1992 N | 25. Juni | 1991 |
@@ -1903,7 +2038,13 @@ Geltungsbereich am 8. Januar 2019
 | Insel Man | 8. Oktober | 1982 | 8. April | 1983 |
 | Jersey | 8. Oktober | 1982 | 8. April | 1983 |
 | Zypern | 7. August | 1981 B | 7. Februar | 1982 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong und Macao. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. <br>Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Hong Kong und Macao. |  |  |  |  |
+
+Erklärung
+
+**Schweiz**
+
+Gemäss Artikel 60*a* Absatz 1 des TIR-Abkommens erklärt die Schweiz, dass sie die Anlage 11 zur Zeit nicht akzeptiert.
 
 [^1]: AS 1978 1280
 [^2]: Ausdruck gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
@@ -1924,44 +2065,50 @@ Geltungsbereich am 8. Januar 2019
 [^17]: Ursprünglich Bst. l.
 [^18]: Wörter gemäss der Änd. vom 12. Okt. 2017, in Kraft getreten für die Schweiz am 3. Febr. 2019 (AS 2019 375).
 [^19]: Eingefügt durch die vom BR am 8. Juni 2012 genehmigte Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^20]: Fassung gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
-[^21]: Fassung gemäss der Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^22]: Eingefügt durch die vom BR am 8. März 2002 genehmigte Änd. (AS 2003 915). Fassung gemäss der vom BR am 26. Juni 2013 genehmigten Änderung, in Kraft getreten für die Schweiz am 10. Okt. 2013 (AS 2013 2787).
-[^23]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^24]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^20]: Eingefügt durch Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
+[^21]: Fassung gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
+[^22]: Fassung gemäss Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
+[^23]: Fassung gemäss der Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^24]: Eingefügt durch die vom BR am 8. März 2002 genehmigte Änd. (AS 2003 915). Fassung gemäss der vom BR am 26. Juni 2013 genehmigten Änderung, in Kraft getreten für die Schweiz am 10. Okt. 2013 (AS 2013 2787).
 [^25]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^26]: Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^27]: Fassung des zweiten Satzes gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
-[^28]: Aufgehoben durch die vom BR am 8. Juni 2012 genehmigte Änd., mit Wirkung für die Schweiz seit 13. Sept. 2012 (AS 2012 4503).
-[^29]: Fassung gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
-[^30]: Ausdruck gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^31]: Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^32]: Eingefügt durch die vom BR am 8. Juni 2012 genehmigte Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^33]: Wörter gemäss der Änd. vom 12. Okt. 2017, in Kraft getreten für die Schweiz am 3. Febr. 2019 (AS 2019 375).
-[^34]: Ursprünglich Abs. 2. Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^35]: Ursprünglich Abs. 3. Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^36]: Eingefügt durch die vom BR am 8. Juni 2012 genehmigte Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
-[^37]: SR 0.631.250.112
-[^38]: Fassung der zwei letzten Sätze gemäss der vom BR am 14. März 1994 genehmigten Änd., in Kraft getreten für die Schweiz am 24. Juni 1994 (AS 1994 1161).
-[^39]: Fassung gemäss der vom BR am 20. Juni 1988 genehmigten Änd., in Kraft getreten für die Schweiz seit am 1. Aug. 1988 (AS 1988 1304).
-[^40]: Letzter Satz eingefügt durch die vom BR am 26. Mai 2004 genehmigte Änd., in Kraft für die Schweiz am 19. Sept. 2004 (AS 2005 703).
-[^41]: Fassung gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
-[^42]: Worte gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
-[^43]: Fassung gemäss der Änd. vom 12. Okt. 2017, in Kraft getreten für die Schweiz am 3. Febr. 2019 (AS 2019 375).
-[^44]: Fassung gemäss der Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^45]: Worte gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^46]: Worte gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
-[^47]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^48]: Eingefügt durch die vom BR am 3. Mai 2006 genehmigte Änd., in Kraft getreten für die Schweiz am 12. Aug. 2006 (AS 2007 1187).
-[^49]: SR 0.631.252.511
-[^50]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^51]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^52]: Fassung gemäss der Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^53]: Fassung gemäss der vom BR am 3. Mai 2006 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Aug. 2006 (AS 2007 1187).
-[^54]: Fassung des Satzteils gemäss der vom BR am 3. Mai 2006 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Aug. 2006 (AS 2007 1187).
-[^55]: Fassung gemäss der Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
-[^56]: In der SR nicht publiziert. Siehe für seine Fassung die in der vorangehenden Fussn. 46 erwähnten Publikationen in der AS. Das Muster kann bei der Oberzolldirektion, Sektion Zollbefreiung und Transite, 3003 Bern bezogen werden.
-[^57]: In der SR nicht veröffentlicht (siehe AS 1997 881). Das Muster kann bezogen werden bei der Oberzolldirektion, Sektion Zollbefreiung und Transite, 3003 Bern.
-[^58]: Siehe Zeichnung 1 dieser Anlage.
-[^59]: Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den internationalen Warentransport mit Carnets TIR von 1975).
-[^60]: Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den internationalen Warentransport mit Carnets TIR von 1975).
+[^26]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^27]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^28]: Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
+[^29]: Fassung des zweiten Satzes gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
+[^30]: Aufgehoben durch die vom BR am 8. Juni 2012 genehmigte Änd., mit Wirkung für die Schweiz seit 13. Sept. 2012 (AS 2012 4503).
+[^31]: Fassung gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
+[^32]: Ausdruck gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
+[^33]: Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
+[^34]: Eingefügt durch die vom BR am 8. Juni 2012 genehmigte Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
+[^35]: Wörter gemäss der Änd. vom 12. Okt. 2017, in Kraft getreten für die Schweiz am 3. Febr. 2019 (AS 2019 375).
+[^36]: Ursprünglich Abs. 2. Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
+[^37]: Ursprünglich Abs. 3. Fassung gemäss der vom BR am 8. Juni 2012 genehmigten Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
+[^38]: Eingefügt durch die vom BR am 8. Juni 2012 genehmigte Änd., in Kraft getreten für die Schweiz am 13. Sept. 2012 (AS 2012 4503).
+[^39]: SR 0.631.250.112
+[^40]: Fassung der zwei letzten Sätze gemäss der vom BR am 14. März 1994 genehmigten Änd., in Kraft getreten für die Schweiz am 24. Juni 1994 (AS 1994 1161).
+[^41]: Fassung gemäss der vom BR am 20. Juni 1988 genehmigten Änd., in Kraft getreten für die Schweiz seit am 1. Aug. 1988 (AS 1988 1304).
+[^42]: Letzter Satz eingefügt durch die vom BR am 26. Mai 2004 genehmigte Änd., in Kraft für die Schweiz am 19. Sept. 2004 (AS 2005 703).
+[^43]: Fassung gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
+[^44]: Worte gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
+[^45]: Fassung gemäss der Änd. vom 12. Okt. 2017, in Kraft getreten für die Schweiz am 3. Febr. 2019 (AS 2019 375).
+[^46]: Fassung gemäss der Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^47]: Worte gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^48]: Worte gemäss der vom BR am 8. März 2002 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Mai 2002 (AS 2003 915).
+[^49]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^50]: Eingefügt durch die vom BR am 3. Mai 2006 genehmigte Änd., in Kraft getreten für die Schweiz am 12. Aug. 2006 (AS 2007 1187).
+[^51]: Fassung gemäss Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
+[^52]: SR 0.631.252.511
+[^53]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^54]: Eingefügt durch die Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^55]: Eingefügt durch Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
+[^56]: Fassung gemäss Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
+[^57]: Fassung gemäss der vom BR am 3. Mai 2006 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Aug. 2006 (AS 2007 1187).
+[^58]: Fassung des Satzteils gemäss der vom BR am 3. Mai 2006 genehmigten Änd., in Kraft getreten für die Schweiz am 12. Aug. 2006 (AS 2007 1187).
+[^59]: Fassung gemäss der Änd. vom 27. Juni 1997, von der BVers genehmigt am 24. Sept. 1998 und in Kraft getreten für die Schweiz am 17. Febr. 1999 (AS 2003 664 663; BBl 1998 3770).
+[^60]: Eingefügt durch Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
+[^61]: Fassung gemäss Änd. vom 6. Febr. 2020, in Kraft getreten für die Schweiz am 25. Mai 2021 (AS 2021 328).
+[^62]: In der SR nicht publiziert. Siehe für seine Fassung die in der vorangehenden Fussn. 46 erwähnten Publikationen in der AS. Das Muster kann bei der Oberzolldirektion, Sektion Zollbefreiung und Transite, 3003 Bern bezogen werden.
+[^63]: In der SR nicht veröffentlicht (siehe AS 1997 881). Das Muster kann bezogen werden bei der Oberzolldirektion, Sektion Zollbefreiung und Transite, 3003 Bern.
+[^64]: Siehe Zeichnung 1 dieser Anlage.
+[^65]: Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den internationalen Warentransport mit Carnets TIR von 1975).
+[^66]: Hier sind die Buchstaben und Ziffern einzusetzen, die auf der Zulassungstafel anzubringen sind (siehe Anlage 7 Teil II Abs. 5 Bst. b zum Zollabkommen über den internationalen Warentransport mit Carnets TIR von 1975).
