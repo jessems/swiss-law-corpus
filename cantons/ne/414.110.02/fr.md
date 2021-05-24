@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.02"
 title: "Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton"
 lang: "fr"
-version: "2020-08-17"
-source: "https://www.lexfind.ch/tolv/200563/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10906"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif au subventionnement des cours interentreprises
 dans le canton et hors du canton
 
 État en
-août 2020
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 22 février 20051) ;
@@ -93,7 +93,7 @@ organisés par
 les centres
 professionnels
 
-Art. 3 1Les centres professionnels adressent une demande de subvention,
+Art. 35) 1Les centres professionnels adressent une demande de subvention,
 pour les apprenti-e-s sous contrat neuchâtelois, au service en utilisant la
 plateforme dédiée à cet effet.
 2
@@ -107,7 +107,7 @@ Le FFPP verse une contribution pour la partie non-couverte par le canton pour
 les apprenti-e-s sous contrat neuchâtelois, mais au maximum du coût moyen
 suisse de l’article 2, alinéa 2. Le pourcentage de cette couverture est défini pour
 chaque année scolaire par le FFPP et validé par voie d’arrêté par le
-Département de l’éducation et de la famille.
+Département de la formation, de la digitalisation et des sports.
 4
 
 Le montant non couvert par le canton et le FFPP est à charge des centres
@@ -148,13 +148,21 @@ conformément au règlement relatif au subventionnement des cours
 interentreprises de la CSFP.
 Après préavis favorable d’une association professionnelle, le service peut
 autoriser un centre de formation dans une entreprise ou un groupement
-d’entreprises à dispenser des cours interentreprises. Le subventionnement est
-celui applicable à l’association professionnelle.
 6
+
+5)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
 414.110.02
+d’entreprises à dispenser des cours interentreprises. Le subventionnement est
+celui applicable à l’association professionnelle.
 C. Cours
 Art. 6 1Les prestataires hors canton adressent une demande de subvention,
 organisés hors pour les apprenti-e-s sous contrat neuchâtelois, au service en utilisant la
@@ -189,7 +197,7 @@ concernée.
 Abrogation
 
 Art. 8 Le présent arrêté abroge l’arrêté relatif au subventionnement des cours
-interentreprises dans le canton et hors du canton, du 28 janvier 20085).
+interentreprises dans le canton et hors du canton, du 28 janvier 20086).
 
 Droit transitoire
 
@@ -213,7 +221,7 @@ scolaire 2020-2021.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-5)
+6)
 
 FO 2008 N° 9
 
