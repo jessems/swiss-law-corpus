@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194330/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant le recouvrement et l'avance des contributions
 d'entretien (ARACE)
 
 Etat au
-1er janvier 2021
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
@@ -275,7 +275,7 @@ N° 8) avec effet immédiat et A du 9 décembre 2020 (FO 2020 N° 50) avec effet
 2021
 10) Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
 11) Teneur selon A du 19 décembre 2007 (FO 2007 N° 97), A du 12 décembre 2018 (FO 2018 N°
-50) avec effet au 1er janvier 2019 et A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1er
+50) avec effet au 1er janvier 2019 et A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1 er
 janvier 2021
 
 3
@@ -287,7 +287,7 @@ Exécution,
 publication, entrée
 en vigueur
 
-Art. 1513) Le Département de l'économie et de l'action sociale est chargé de
+Art. 1513) Le Département de l'emploi et de la cohésion sociale est chargé de
 l'exécution du présent arrêté, qui entre en vigueur le 1er juillet 1998, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
@@ -298,5 +298,7 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 
 FO 1996 No 95
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
