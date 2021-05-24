@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.240"
 title: "Arrêté concernant la fréquentation de l'école obligatoire"
 lang: "fr"
-version: "2019-01-25"
-source: "https://www.lexfind.ch/tolv/56904/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208710/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10772"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant la fréquentation de l'école obligatoire
 
 Etat au
-25 janvier 2019
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -40,9 +40,10 @@ Art. 3 Des retards répétés peuvent être considérés comme des absences
 injustifiées.
 Art. 45) L’autorité scolaire communale ou intercommunale dénonce les
 absences injustifiées au ministère public.
-Art. 56) Le Département de l’éducation et de la famille est chargé de
-l'application du présent arrêté qui entre immédiatement en vigueur, est publié
-dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 56) Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent arrêté qui entre immédiatement en vigueur,
+est publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 RLN XI 350
 1) RSN 410.10
@@ -51,7 +52,9 @@ RLN XI 350
 4) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
 5) Teneur selon A du 21 janvier 2019 (FO 2019 N° 4) avec effet au 25 janvier 2019
 6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
