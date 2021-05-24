@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.402.1"
 title: "Arrêté relatif à la création d'un fonds pour l'encouragement de la culture cinématographique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61116/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11559"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif à la création d'un fonds pour l'encouragement de la
 culture cinématographique
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret autorisant les communes à percevoir une taxe spéciale du public
@@ -48,9 +47,9 @@ Contribution
 cantonale
 
 Art. 2 La contribution cantonale au fonds pour l'encouragement de la culture
-cinématographique figure au budget annuel du Service des affaires culturelles.
-Elle est au moins équivalente à la contribution de l'ensemble des communes
-concernées. Elle est virée au fonds en début d'année.
+cinématographique figure au budget annuel du service de la culture. Elle est au
+moins équivalente à la contribution de l'ensemble des communes concernées.
+Elle est virée au fonds en début d'année.
 
 Contribution des
 communes Taux de la
@@ -64,16 +63,15 @@ premier du présent arrêté.
 Mode de calcul
 
 Art. 4 Le montant de la rétrocession communale annuelle au fonds est
-déterminé sur la base des taxes perçues par les communes l'année
-précédente auprès des propriétaires de salles de cinéma.
+déterminé sur la base des taxes perçues par les communes l'année précédente
+auprès des propriétaires de salles de cinéma.
 
 Versement au
 fonds
 
-Art. 5 La rétrocession communale au fonds intervient en juin de chaque
-année, pour la première fois en juin 2004, en tenant compte des taxes perçues
-par les communes durant l'année 2003 auprès des propriétaires de salles de
-cinéma.
+Art. 5 La rétrocession communale au fonds intervient en juin de chaque année,
+pour la première fois en juin 2004, en tenant compte des taxes perçues par les
+communes durant l'année 2003 auprès des propriétaires de salles de cinéma.
 
 Entrée en vigueur
 
@@ -81,22 +79,17 @@ Art. 6 Le présent arrêté entre en vigueur avec effet au 1er janvier 2004. Il 
 publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 2004 N 11
-1)
-RSN 636.10
-2)
-RSN 933.40
-3)
-Teneur selon A du 31 août 2009 (FO 2009 N° 35)
+FO 2004 No 11
+1) RSN 636.10
+2) RSN 933.40
+3) Teneur selon A du 31 août 2009 (FO 2009 N° 35)
 
 1
 
 933.402.1
 Exécution
 
-Art. 74) Le Département de la justice, de la sécurité et de la culture est chargé
+Art. 74) Le Département de l’économie, de la sécurité et de la culture est chargé
 de l'application du présent arrêté.
 
 4)
@@ -104,6 +97,7 @@ de l'application du présent arrêté.
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
