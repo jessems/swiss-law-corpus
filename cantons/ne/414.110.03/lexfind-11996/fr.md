@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.03"
 title: "Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel"
 lang: "fr"
-version: "2018-06-06"
-source: "https://www.lexfind.ch/tolv/63075/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208778/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11996"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif au subventionnement de la formation des adultes
 dans le canton de Neuchâtel
 
 Etat au
-6 juin 2018
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -74,21 +74,12 @@ ceux qui:
 – sont destinés à des personnes faiblement qualifiées;
 – visent au maintien ou à l'acquisition d'un savoir-faire utile aux industries de
 la région.
-o
-
-FO 2008 N 33
-1)
-RSN 414.10
-2)
-RSN 414.110
-3)
-er
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-er
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-4)
-er
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+FO 2008 No 33
+1) RSN 414.10
+2) RSN 414.110
+3) Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
+4) Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
 
 1
 
@@ -139,9 +130,9 @@ du total des traitements de formateurs engagés.
 4. Subventions
 particulières
 
-Art. 7a5) 1Le Département de l'éducation et de la famille peut reconnaître une
-association ou une institution privée comme d'utilité publique aux conditions
-suivantes:
+Art. 7a5) 1Le Département de la formation, de la digitalisation et des sports
+peut reconnaître une association ou une institution privée comme d'utilité
+publique aux conditions suivantes:
 – elle est implantée dans le canton;
 – elle collabore depuis plusieurs années aux activités du canton;
 – les prestations qu'elle propose concernent un public défavorisé et
@@ -170,9 +161,9 @@ juillet 2017 sont subventionnés par le canton selon les anciennes dispositions.
 
 Introduit par A du 22 décembre 2009 (FO 2009 N° 51). La désignation du département a été
 adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
+départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
+modification de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
 Abrogé par A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
 
 414.110.03
@@ -197,9 +188,7 @@ législation neuchâteloise.
 8)
 
 Teneur selon A du 6 juin 2018 (FO 2018 N° 23) avec effet immédiat
-er
-Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-er
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 er janvier
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
 
 3
