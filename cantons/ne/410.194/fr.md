@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.194"
 title: "Arrêté concernant l'accès aux prestations du Service de l'enseignement obligatoire et du Service des formations postobligatoires et de l'orientation"
 lang: "fr"
-version: "2013-11-01"
-source: "https://www.lexfind.ch/tolv/64164/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12274"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ l'enseignement obligatoire et du Service des formations
 postobligatoires et de l'orientation
 
 Etat au
-er
-1 novembre 2013
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
@@ -35,8 +34,8 @@ sections de maturités, moderne et préprofessionnelle), du 9 février 20016);
 vu le règlement d’application de la loi sur la formation professionnelle, du 16
 août 20067);
 vu le règlement général des lycées cantonaux, du 13 mai 19978);
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation et de la famille,
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation
+et de la famille,
 arrête:
 
 CHAPITRE PREMIER
@@ -58,25 +57,15 @@ sécurisé unique:
 a) la consultation et l’impression de diverses attestations;
 b) la consultation et l’impression de bulletins et de listes de notes;
 c) la consultation et l’impression d'horaires;
-o
-
-FO 2013 N 44
-1)
-RSN 150.40
-2)
-RSN 410.10
-3)
-RSN 410.23
-4)
-RSN 410.131
-5)
-RSN 414.10
-6)
-RSN 410.515.1
-7)
-RSN 410.110
-8)
-RSN 411.11
+FO 2013 No 44
+1) RSN 150.40
+2) RSN 410.10
+3) RSN 410.23
+4) RSN 410.131
+5) RSN 414.10
+6) RSN 410.515.1
+7) RSN 410.110
+8) RSN 411.11
 
 1
 
@@ -130,8 +119,8 @@ d'apprentissage. Toutes les données relatives sont alors rendues indisponibles
 au formateur.
 Garantie
 
-Art. 7 En cas de divergence entre les données fournies par le guichet
-sécurisé unique et celles des écoles, ces dernières font foi.
+Art. 7 En cas de divergence entre les données fournies par le guichet sécurisé
+unique et celles des écoles, ces dernières font foi.
 
 Exactitude des
 données
@@ -145,40 +134,44 @@ Renvoi
 Art. 9 Au surplus, les conditions d'utilisation du guichet sécurisé unique sont
 régies par la législation cantonale applicable en la matière.
 
-2
-
-410.194
-
 CHAPITRE 2
 Dispositions finales
-1
-
-Le présent arrêté entre en vigueur dès le 1er novembre 2013.
-
 Entrée en vigueur
 et abrogation du
 droit antérieur
 
+2
+
 Art. 10
 
+1
+
+Le présent arrêté entre en vigueur dès le 1er novembre 2013.
+
+410.194
+2
+
+Il abroge l'arrêté concernant l'accès aux prestations du Service de
+l'enseignement obligatoire et du Service de la formation professionnelle et des
+lycées par le guichet sécurisé unique, du 30 août 20099).
 Exécution
 
-Art. 11 Le département de l'éducation et de la famille est chargé de
-l’application du présent arrêté.
+Art. 1110) Le Département de la formation, de la digitalisation et des sports est
+chargé de l’application du présent arrêté.
 
 Publication
 
 Art. 12 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-2
-
-Il abroge l'arrêté concernant l'accès aux prestations du Service de
-l'enseignement obligatoire et du Service de la formation professionnelle et des
-lycées par le guichet sécurisé unique, du 30 août 20099).
-
 9)
+10)
 
 FO 2009 N° 35
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
