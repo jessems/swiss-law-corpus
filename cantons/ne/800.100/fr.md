@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100"
 title: "Règlement provisoire d'exécution de la loi de santé"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60487/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226200/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11445"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 provisoire d'exécution de la loi de santé
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -61,26 +60,18 @@ g) pour exploiter une pharmacie ou une droguerie (art. 109, al. 3)
 
 Il est l'autorité compétente pour délier du secret professionnel les personnes
 qui y sont tenues (art. 63).
-b) de l'éducation et Article 1a4)
+b) de l'éducation et Article 1a4) Le Département de la formation, de la digitalisation et des sports
 de la famille
-compétente
+est l'autorité compétente pour délivrer l'autorisation requise pour tout
 
-Le Département de l'éducation et de la famille est l'autorité
-pour délivrer l'autorisation requise pour tout établissement
-préparant à une profession du domaine de la santé (art. 76).
-o
-
-FO 2010 N
-1)
-RSN 800.1
-2)
-Teneur selon A du 28 août 2002 (FO 2002 N° 65). Dans tout le texte, la désignation du
+établissement préparant à une profession du domaine de la santé (art. 76).
+FO 2010 No
+1) RSN 800.1
+2) Teneur selon A du 28 août 2002 (FO 2002 N° 65). Dans tout le texte, la désignation du
 département a été adaptée en application de l'article 12 de l'A fixant les attributions et
 l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
-er
-31), avec effet au 1 août 2013.
-3)
-RSN 800.1
+31), avec effet au 1er août 2013.
+3) RSN 800.1
 
 1
 
@@ -109,8 +100,9 @@ et stimulants (art. 116).
 b) de la formation
 professionnelle
 
-Art. 2a6) 1Le service de la formation professionnelle est l'organe d'exécution
-du Département de l'éducation et de la famille.
+Art. 2a6) 1Le service des formations postobligatoires et de l’orientation est
+l'organe d'exécution du Département de la formation, de la digitalisation et des
+sports.
 2
 
 Il accomplit les tâches que lui confient la loi et les règlements. Il est chargé de
@@ -157,16 +149,23 @@ Si la conciliation n'aboutit pas, l'autorité transmet le dossier au départemen
 avec son préavis.
 
 4)
+
 5)
 6)
 
 2
 
-Introduit par A du 28 août 2002 (FO 2002 N° 65)
+Introduit par A du 28 août 2002 (FO 2002 N° 65). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N°
+31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 Teneur selon A du 28 août 2002 (FO 2002 N° 65) et A du 24 mai 2006 (FO 2006 N° 39)
 Introduit par A du 28 août 2002 (FO 2002 N° 65)
 
 800.100
+
 CHAPITRE 2
 
 Obligation de se soumettre à un traitement
@@ -221,24 +220,18 @@ demeurent en vigueur.
 7)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011
-8)
-RSN 807.301
-9)
-Abrogé par R du 26 novembre 1997 (RSN 807.401)
-10)
-Abrogés par R du 2 mars 1998 (FO 1998 N° 18)
-11)
-Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
-12)
-RLN III 144
-13)
-RSN 801.20
+N° 51) avec effet au 1er janvier 2011
+8) RSN 807.301
+9) Abrogé par R du 26 novembre 1997 (RSN 807.401)
+10) Abrogés par R du 2 mars 1998 (FO 1998 N° 18)
+11) Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
+12) RLN III 144
+13) RSN 801.20
 
 3
 
 800.100
+
 Entrée en vigueur
 
 Art. 13
