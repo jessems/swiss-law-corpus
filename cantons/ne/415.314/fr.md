@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.314"
 title: "Arrêté concernant la formation des enseignants d'information-communication et administration (ICA)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60547/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11456"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant la formation des enseignants d'informationcommunication et administration (ICA)1)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19842);
@@ -53,23 +52,18 @@ d'assistant ou d'assistante de direction;
 
 Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012
-o
-FO 1995 N 63
-2)
-RSN 410.131
-3)
-RSN 414.10
-4)
-RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
-5)
-Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+FO 1995 No 63
+2) RSN 410.131
+3) RSN 414.10
+4) RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
+5) Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012
-6)
-Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+6) Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012. La désignation du département a été adaptée en application de l'article 12 de l'A
-fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
-er
-juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
+juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
 
 1
 
@@ -79,8 +73,8 @@ certificats de maturité gymnasiale) et le certificat cantonal d'assistant ou
 d'assistante en gestion;
 - soit un bachelor HES en économie;
 - soit toute autre formation professionnelle reconnue équivalente dans le
-domaine par le Département de l'éducation et de la famille (ci-après: le
-département).
+domaine par le Département de la formation, de la digitalisation et des
+sports (ci-après: le département).
 2. Qualification professionnelle spécialisée
 a) le certificat JOB ict User Certificate U-CH (troisième niveau);
 b) toute formation professionnelle reconnue équivalente dans le domaine par
@@ -127,14 +121,10 @@ législation neuchâteloise.
 
 Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012
-8)
-er
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005
-9)
-Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+8) Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 er janvier 2005
+9) Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012
-10)
-Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
+10) Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012
 
 2
