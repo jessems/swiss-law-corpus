@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.501"
 title: "Arrêté d'exécution des prescriptions fédérales sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60528/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/221283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11453"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution des prescriptions fédérales sur la taxe
 d'exemption de l'obligation de servir (TEO)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
@@ -35,7 +34,8 @@ arrête :
 
 Article premier4) Toutes les opérations relatives à la taxe d'exemption de
 l'obligation de servir sont effectuées sous la direction et la surveillance du chef
-ou de la cheffe du Département de la justice, de la sécurité et de la culture (ciaprès: le département).
+ou de la cheffe du Département de l’économie, de la sécurité et de la culture
+(ci-après: le département).
 Art. 2 1Le service de la sécurité civile et militaire est désigné comme
 administration cantonale de la taxe d'exemption de l'obligation de servir.
 2Ses tâches et ses compétences sont fixées par la législation fédérale et par le
@@ -50,25 +50,21 @@ al. 2 LTEO).
 Art. 5 1Le service des contributions tient ses dossiers fiscaux cantonaux et
 fédéraux à la disposition des autorités de la taxe d'exemption de l'obligation de
 servir.
-2Il leur communique d'office:
-o
-
-FO 2013 N 24
-1)
-RS 661
-2)
-RS 661.1
-3)
-RSN 637.50
-4)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2103 N° 31) avec effet au 1 août 2013
+FO 2013 No 24
+1) RS 661
+2) RS 661.1
+3) RSN 637.50
+4) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
 
 1
 
 637.501
+2Il leur communique d'office:
+
 a) toutes les informations nécessaires à la taxation y compris toutes les
 modifications d'une taxation;
 b) toute imposition d'une prestation en capital traitée de manière séparée (art.
@@ -112,7 +108,6 @@ contributions.
 La décision sur les demandes de remise de l'administration cantonale de la
 taxe d'exemption de l'obligation de servir peut faire l'objet d'un recours au
 département, puis à la Cour de droit public du Tribunal cantonal,
-conformément à la loi sur l'organisation du Conseil d'Etat et de l'administration
 5)
 
 2
@@ -120,6 +115,7 @@ conformément à la loi sur l'organisation du Conseil d'Etat et de l'administrat
 RSN 152.130
 
 637.501
+conformément à la loi sur l'organisation du Conseil d'Etat et de l'administration
 cantonale (LCE), du 22 mars 19836) et à la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 1979.
 3
@@ -151,8 +147,9 @@ Art. 15 1Lorsque l'administration cantonale de la taxe d'exemption de
 l'obligation de servir estime que les conditions requises pour prononcer une
 peine privative de liberté sont remplies, elle transmet le dossier au ministère
 public, qui est chargé de la poursuite pénale (art. 40 LTEO).
-2Dans les autres cas, la décision incombe à l'administration cantonale de la
+2Dans
 
+les autres cas, la décision incombe à l'administration cantonale de la
 taxe d'exemption de l'obligation de servir, qui dispose des moyens
 d'investigation attribués aux autorités de taxation.
 3Lorsque l'assujetti qui a fait l'objet d'un prononcé administratif demande à être
@@ -182,7 +179,7 @@ RS 312.0
 2Cette
 
 administration soumet à l'approbation du chef ou de la cheffe du
-Département de la justice, de la sécurité et des finances toutes les décisions
+Département de l’économie, de la sécurité et de la culture toutes les décisions
 qu'elle prend en vertu des articles 15 et 16.
 3Elle pourvoit elle-même à leur exécution.
 4Cette administration peut également prononcer une amende maximum de 200
