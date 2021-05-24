@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.40"
 title: "Arrêté concernant les conditions d'engagement ainsi que la fixation du nombre par établissement des danseuses de cabaret"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55154/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222548/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10383"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ fixation du nombre par établissement des danseuses de
 cabaret
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le séjour et l'établissement des étrangers (LSEE), du 26
@@ -51,11 +50,11 @@ Art. 24) 1Le service des migrations (ci-après: le service) est l'autorité
 compétente pour fixer le nombre de danseuses de cabaret de nationalité
 étrangère pouvant être occupées en même temps par établissement et pour
 vérifier leurs conditions d’engagement.
-2
-
 Il peut requérir des employeurs et des agences de placement d’artistes tous
 les documents nécessaires au bon déroulement des contrôles effectués en
 application de l’OLE et du présent arrêté.
+2
+
 Demandes
 d'autorisation
 
@@ -69,17 +68,11 @@ Contrat de travail
 
 Art. 4 1Le contrat de travail doit comporter tous les éléments figurant dans le
 modèle élaboré par l'Association suisse des cafés-concerts, cabarets,
-o
-
-FO 2004 N 49
-1)
-RS 142.20
-2)
-RS 823.21
-3)
-RS 822.11
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+FO 2004 No 49
+1) RS 142.20
+2) RS 823.21
+3) RS 822.11
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
@@ -91,13 +84,13 @@ l'économie (seco).
 La nature exacte de la prestation à fournir par les danseuses doit être
 mentionnée avec précision. Aucune autre activité que celle inscrite sur le
 contrat de travail ne sera autorisée.
-3
-
 Toutes les clauses du modèle de contrat de travail élaboré par l’ASCO doivent
 être rigoureusement respectées, en particulier celles concernant les
 déductions de salaire. Aucune autre clause que celles expressément prévues
 à cette fin ne peut être ajoutée ou remplie en vue d'opérer des retenues
 supplémentaires sur le salaire.
+3
+
 Nombre de jours
 Art. 5
 de travail et salaire
@@ -220,11 +213,11 @@ au service ou lorsqu'il apparaît que les montants prélevés sur les salaires d
 danseuses au titre de l'impôt à la source ou des déductions sociales
 obligatoires ne sont pas reversés aux instances ou institutions concernées.
 Les dispositions pénales sont en outre réservées.
-3
-
 Les demandes d’autorisation de travail sont renvoyées à leur expéditeur sans
 être traitées lorsque les formules et les contrats d’engagement ne sont pas
 dûment remplis.
+3
+
 Sanctions
 administratives
 
@@ -238,12 +231,9 @@ menace d'application de sanctions.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
 départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
-9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1er août 2013.
+9) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+10) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 8)
 
 3
@@ -268,14 +258,14 @@ L'employeur qui n'aura pas pris toutes les mesures nécessaires en vue
 d’éviter que les danseuses qu'il emploie ne se livrent à la prostitution dans
 l'établissement où elles se produisent ou dans les locaux qu'il met à leur
 disposition se verra refuser totalement ses nouvelles demandes de maind’œuvre étrangère durant 3 mois au minimum.
-5
-
 Les sanctions prévues par la loi fédérale sur le séjour et l’établissement des
 étrangers ainsi que les dispositions pénales sont réservées.
+5
+
 Recours
 
 Art. 1211) Les décisions du service peuvent faire l'objet d'un recours au
-Département de l'économie et de l'action sociale (ci-après: le département),
+Département de l’emploi et de la cohésion sociale (ci-après: le département),
 puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
 juridiction administratives (LPJA), du 27 juin 197912).
 
@@ -291,11 +281,11 @@ Art. 14
 
 Le présent arrêté entre en vigueur immédiatement.
 
-2
-
 Il annule et remplace l’arrêté du Conseil d’Etat concernant les conditions
 d’engagement ainsi que la fixation du nombre par établissement de danseuses
 de cabaret, du 27 novembre 199613).
+2
+
 Publication
 
 Art. 15 Le présent arrêté sera publié dans la Feuille officielle et inséré au
@@ -304,14 +294,12 @@ Recueil de la législation neuchâteloise.
 11)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°
-er
-51) avec effet au 1 janvier 2011. La désignation du département a été adaptée en
+51) avec effet au 1er janvier 2011. La désignation du département a été adaptée en
 application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
-er
-la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-12)
-RSN 152.130
-13)
-FO 1996 N° 91
+la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A
+fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 25
+mai 2021 (FO 2021 N° 21), avec effet immédiat.
+12) RSN 152.130
+13) FO 1996 N° 91
 
 4
