@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.102"
 title: "Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64085/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12252"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ réglant les modalités de validation et de rémunération du
 service de piquet dans l'administration cantonale
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -34,8 +33,7 @@ But
 
 Article premier Le présent arrêté a pour but:
 a) de définir la notion de service de piquet mentionnée à l'article 40a du
-règlement concernant les traitements de la fonction publique, du 9 mars
-2005;
+règlement concernant les traitements de la fonction publique, du 9 mars 2005;
 b) de définir les critères permettant de reconnaître la nécessité de la mise en
 place d'un service de piquet dans les services de l'administration cantonale;
 c) de définir les critères permettant l'indemnisation du service de piquet
@@ -48,37 +46,30 @@ d'application
 
 Art. 23) Le présent arrêté s'applique aux services et offices de l'administration
 cantonale, à l'exception des titulaires de fonctions publiques concernés par le
-règlement concernant les conditions de travail du personnel du garage de
-l'Etat, du personnel du garage du centre d'entretien routier N 5 et des
-cantonniers de l'Etat, du 14 juillet 1982.
+règlement concernant les conditions de travail du personnel du garage de l'Etat,
+du personnel du garage du centre d'entretien routier N 5 et des cantonniers de
+l'Etat, du 14 juillet 1982.
 
 Définition
 
 Art. 3 1Lorsque l'organisation du service ou des évènements particuliers
-l'exigent, des membres du personnel de l’administration cantonale peuvent
-être astreints à accomplir un service de piquet en dehors des horaires de
-service normaux de l'administration et être atteignables et disponibles pour
-intervenir en cas de besoin.
-2
-
+l'exigent, des membres du personnel de l’administration cantonale peuvent être
+astreints à accomplir un service de piquet en dehors des horaires de service
+normaux de l'administration et être atteignables et disponibles pour intervenir en
+cas de besoin.
 L’introduction d'un service de piquet dépend des résultats d'une analyse de
 risques identifiant un indice de gravité conformément au tableau I annexé.
-3
+2
 
 Un service de piquet peut être organisé dès que l’indice de gravité mentionné
 à l’alinéa 2 atteint 10 points.
-o
+3
 
-FO 2010 N 27
-1)
-RSN 152.510
-2)
-RSN 152.511.10
-3)
-er
-Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011 et A du
-er
-14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
+FO 2010 No 27
+1) RSN 152.510
+2) RSN 152.511.10
+3) Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1er octobre 2011 et A du
+14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
 
 1
 
@@ -87,8 +78,8 @@ Indemnisation du
 service de piquet
 
 Art. 4 1L'indemnisation des membres du personnel de l’administration
-cantonale astreints à un service de piquet est fonction de sa valorisation en
-point conformément au tableau II annexé.
+cantonale astreints à un service de piquet est fonction de sa valorisation en point
+conformément au tableau II annexé.
 2
 
 La valeur du point est fixée à 25 francs.
@@ -105,8 +96,8 @@ Art. 5 1En cas de sollicitation durant un service de piquet, le temps
 d'intervention est comptabilisé comme temps de travail.
 2
 
-Il est octroyé un supplément de traitement de 5 francs par heure
-d'intervention.
+Il est octroyé un supplément de traitement de 5 francs par heure d'intervention.
+
 3
 
 Un éventuel déplacement pendant le service de piquet sera indemnisé.
@@ -130,19 +121,19 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 
 Il sera publié dans la feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-3
-
-Le Département de la justice, de la sécurité et de la culture est chargé de
+Le Département de l’économie, de la sécurité et de la culture est chargé de
 l'application du présent arrêté.
+3
 
 4)
 
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 152.511.102
 ANNEXE
