@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.128"
 title: "Règlement concernant la maturité spécialisée santé de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64279/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226069/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12306"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la maturité spécialisée santé de l'Ecole
 supérieure Numa-Droz du Lycée Jean-Piaget1)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel,
@@ -34,10 +33,11 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier2) 1Le Département de l'éducation et de la famille (ci-après: le
-département) délivre un certificat de maturité spécialisée santé (ci-après:
-MSSA) aux candidats qui ont suivi et réussi l'ensemble des cours théoriques et
-pratiques, les stages pratiques et le travail de maturité spécialisée.
+Article premier2) 1Le Département de la formation, de la digitalisation et des
+sports (ci-après: le département) délivre un certificat de maturité spécialisée
+santé (ci-après: MSSA) aux candidats qui ont suivi et réussi l'ensemble des
+cours théoriques et pratiques, les stages pratiques et le travail de maturité
+spécialisée.
 2
 
 La MSSA est une formation d'une année destinée aux étudiants certifiés d'une
@@ -61,27 +61,22 @@ Art. 3 La MSSA comprend:
 – le certificat de culture générale (CECG) en option santé;
 – des cours théoriques et pratiques validés selon les critères définis par une
 directive séparée;
-– des stages pratiques validés selon les critères définis par des directives
-séparées;
-
 1)
 
-er
-
-Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 janvier 2013
-o
-FO 2011 N 32
-2)
-er
-Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 janvier 2013. Dans
-tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
-fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
-er
-juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 er janvier 2013
+FO 2011 No 32
+2) Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1er janvier 2013. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 411.128
+– des stages pratiques validés selon les critères définis par des directives
+séparées;
 – un travail de maturité (TMS) en lien avec le domaine santé, selon les
 critères définis dans une directive séparée.
 
@@ -148,24 +143,21 @@ stages
 Art. 10 Les modalités des stages pratiques sont précisées dans des
 directives séparées.
 
+3)
+4)
+
+2
+
+Introduit par A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 er janvier 2013
+Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 er janvier 2013
+
+411.128
 Travail de maturité Art. 11
 
 1
 
 Le travail de maturité est réalisé dans le domaine socio-sanitaire et
 approfondit une problématique en lien avec le stage spécifique.
-3)
-4)
-
-2
-
-er
-
-Introduit par A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 janvier 2013
-er
-Teneur selon A du 21 novembre 2012 (FO 2012 N° 48) avec effet au 1 janvier 2013
-
-411.128
 2
 
 Il se compose de deux parties:
