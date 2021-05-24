@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.11"
 title: "Règlement général des lycées cantonaux"
 lang: "fr"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/56344/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10602"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 général des lycées cantonaux
 
 Etat au
-1er juillet 2019
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -100,8 +100,8 @@ Chaque lycée est soumis à un règlement interne.
 
 3
 
-Les règlements internes sont édictés par le Département de l'éducation et de
-la famille (ci-après: le département).
+Les règlements internes sont édictés par le Département de la formation, de
+la digitalisation et des sports (ci-après: le département).
 
 CHAPITRE 2
 Autorités de surveillance
@@ -133,9 +133,6 @@ La commission cantonale est composée de cinq membres de chacune des
 commissions de lycée désignées par le Conseil d'Etat.
 Organisation
 
-Art. 88) 1La commission cantonale est présidée par le conseiller d'Etat, chef
-du département.
-
 5)
 6)
 
@@ -145,12 +142,16 @@ du département.
 
 Teneur selon A du 3 juillet 2019 (FO 2019 N° 27) avec effet au 1et juillet 2019
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 
 411.11
+Art. 88) 1La commission cantonale est présidée par le conseiller d'Etat, chef
+du département.
 2
 
 Font en outre partie de la commission cantonale, avec voix consultative, un
@@ -210,11 +211,6 @@ touchant les préavis de nomination ou les questions personnelles.
 
 Le procès-verbal des séances est tenu par le secrétariat du directeur du
 lycée.
-4
-
-Les commissions de lycée siègent séparément et tiennent séance chaque fois
-que les circonstances l'exigent, mais au moins une fois par an avant la réunion
-de la commission cantonale.
 
 8)
 
@@ -228,6 +224,11 @@ Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année
 3
 
 411.11
+4
+
+Les commissions de lycée siègent séparément et tiennent séance chaque fois
+que les circonstances l'exigent, mais au moins une fois par an avant la réunion
+de la commission cantonale.
 Compétences des
 commissions de
 lycée
@@ -283,21 +284,21 @@ Art. 1713) Le directeur a également les attributions suivantes:
 a) il réunit en conseil du lycée ou en conférence de maîtres tout ou partie du
 corps enseignant du lycée ou de l'école pour discuter de l'enseignement
 ainsi que de la formation et de la promotion des élèves;
-b) il organise les sessions d'examens pour l'obtention des certificats de
-maturité;
-c) il veille au contrôle de la fréquentation des cours et au maintien de l'ordre et
-de la discipline;
 11)
 
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 12) Teneur selon A du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
-13) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 20172018 pour le personnel enseignant des lycées et dès le 1 er janvier 2018 pour le personnel
+13) Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet dès la rentrée scolaire 20172018 pour le personnel enseignant des lycées et dès le 1er janvier 2018 pour le personnel
 enseignant des établissements de formation professionnelle
 
 4
 
 411.11
+b) il organise les sessions d'examens pour l'obtention des certificats de
+maturité;
+c) il veille au contrôle de la fréquentation des cours et au maintien de l'ordre et
+de la discipline;
 d) il dirige les services et assure la gestion des ressources humaines mises à
 disposition sous réserve des compétences attribuées au SRHE;
 e) il est responsable de la conservation des locaux et du matériel;
@@ -364,11 +365,6 @@ assistent aux séances avec voix consultative.
 
 Le directeur préside le conseil du lycée dont il est le répondant. Chaque
 conseil élit son vice-président et son secrétaire.
-Bureau du conseil
-
-Art. 19 Dans chaque lycée existe un bureau du conseil chargé de préparer
-les séances du conseil. Il est composé des membres de la direction et de
-représentants du corps enseignant des écoles concernées; le règlement
 14)
 
 Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
@@ -378,8 +374,14 @@ Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée 
 5
 
 411.11
+Bureau du conseil
+
+Art. 19 Dans chaque lycée existe un bureau du conseil chargé de préparer
+les séances du conseil. Il est composé des membres de la direction et de
+représentants du corps enseignant des écoles concernées; le règlement
 interne précise le nombre des membres, le mode de désignation et le
 fonctionnement de cet organe.
+
 Organisation
 
 Art. 20 1Le conseil se réunit sur convocation de son président ou à la
@@ -444,12 +446,6 @@ département sur préavis de la commission de lycée.
 
 Les maîtres peuvent être chargés de mandats particuliers.
 
-Devoirs généraux
-
-Art. 26 1L'enseignement doit être donné aussi objectivement que possible et
-dans le respect des institutions et de la personnalité de l'élève. Les élèves sont
-traités avec équité.
-
 17)
 
 6
@@ -458,6 +454,11 @@ Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 er ja
 du 14 mai 2014 (FO 2014 N° 20) avec effet au 16 mai 2014
 
 411.11
+Devoirs généraux
+
+Art. 26 1L'enseignement doit être donné aussi objectivement que possible et
+dans le respect des institutions et de la personnalité de l'élève. Les élèves sont
+traités avec équité.
 2
 
 Les maîtres assurent un enseignement de qualité et exercent sur leurs élèves
@@ -525,6 +526,9 @@ Art. 34 Dans le cadre de l'organisation interne de chaque école, la direction
 s'efforce d'intéresser régulièrement les parents et le public en général aux
 divers aspects de la formation supérieure et de la vie du lycée.
 
+7
+
+411.11
 CHAPITRE 7
 Dispositions financières
 Ecolages
@@ -532,9 +536,6 @@ Ecolages
 Art. 35 1Les élèves et auditeurs domiciliés dans le canton ne paient pas
 d'écolage. Il en va de même pour les élèves d'un autre canton ou d'un autre
 pays qui participent à un échange patronné par un organisme reconnu.
-7
-
-411.11
 2
 
 Les élèves et auditeurs domiciliés dans un autre canton ou à l'étranger paient
