@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.03"
 title: "Règlement du fonds pour l'encouragement des activités culturelles et artistiques"
 lang: "fr"
-version: "2013-11-27"
-source: "https://www.lexfind.ch/tolv/56167/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10574"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du fonds pour l'encouragement des activités culturelles et
 artistiques
 
 Etat au
-27 novembre 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi portant suppression de divers fonds appartenant à l'Etat, du 22 mai
@@ -48,7 +48,7 @@ Art. 23) Les demandes de subvention, de subside ou de garantie de déficit
 présentées pour des créations, des actions et des manifestations culturelles
 ponctuelles ou pour l'organisation de manifestations ayant un caractère unique
 ou dont l'inscription budgétaire n'a pu être prévue, doivent être déposées au
-service de la culture du Département de la justice, de la sécurité et de la
+service de la culture du Département de l’économie, de la sécurité et de la
 culture (ci-après: le département) avant la date à laquelle l'événement a lieu.
 
 Requête
@@ -64,20 +64,14 @@ un budget détaillé;
 un plan de financement;
 la liste des institutions et entreprises sollicitées.
 
-o
-
-FO 1996 N 63
-1)
-o
-FO 1996 N 39
-2)
-RSN 451.01
-3)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013. Teneur selon A du 27 novembre
-2013 (FO 2013 N° 48) avec effet immédiat
+FO 1996 No 63
+1) FO 1996 No 39
+2) RSN 451.01
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
@@ -90,10 +84,10 @@ pièces d'importance cantonale
 a) Acquisition par
 l'Etat
 
-Art. 4 Afin d'assurer le maintien et l'accroissement du patrimoine
-neuchâtelois dans le canton, l'Etat de Neuchâtel achète des pièces de
-collection d'importance cantonale qui peuvent être mises en dépôt dans l'un ou
-l'autre des musées du canton.
+Art. 4 Afin d'assurer le maintien et l'accroissement du patrimoine neuchâtelois
+dans le canton, l'Etat de Neuchâtel achète des pièces de collection d'importance
+cantonale qui peuvent être mises en dépôt dans l'un ou l'autre des musées du
+canton.
 
 b) Acquisition par
 les musées et
@@ -101,9 +95,8 @@ institutions
 reconnus
 
 Art. 5 En cas de dépense exceptionnelle, une aide financière peut être
-accordée aux musées et institutions reconnus du canton qui font l'acquisition
-de pièces de collection d'importance cantonale et dont ils acquièrent la
-propriété.
+accordée aux musées et institutions reconnus du canton qui font l'acquisition de
+pièces de collection d'importance cantonale et dont ils acquièrent la propriété.
 
 Modalités de
 présentation des
@@ -158,8 +151,8 @@ les commissions cantonales.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 27 novembre 2013 (FO 2013
-N° 48) avec effet immédiat
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 27 novembre 2013 (FO 2013 N° 48)
+avec effet immédiat
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 451.03
@@ -169,9 +162,9 @@ promotion des arts plastiques
 Art. 9 Par l'intermédiaire du fonds pour l'encouragement des activités
 culturelles et artistiques, l'Etat de Neuchâtel:
 Acquisition
-d'oeuvres
+d'œuvres
 
-a) procède à l'achat ou à la commande d'oeuvres créées par des artistes
+a) procède à l'achat ou à la commande d'œuvres créées par des artistes
 contemporains d'origine neuchâteloise, domiciliés dans le canton ou en
 dehors de celui-ci, ou par des artistes contemporains suisses ou étrangers
 habitant le canton depuis 5 ans au moins et y exerçant une activité;
@@ -190,14 +183,14 @@ Commission
 
 Art. 10 Au début de chaque période administrative, le Conseil d'Etat nomme
 une commission de sept membres chargée notamment de présenter des
-propositions d'achats ou de commandes d'oeuvres d'art et d'organiser des
+propositions d'achats ou de commandes d'œuvres d'art et d'organiser des
 concours de décoration artistique de bâtiments officiels.
 
 Indemnités
 
-Art. 11 Les membres de la commission ont droit, cas échéant, aux
-indemnités de séance et de déplacement conformément aux dispositions en
-vigueur pour les commissions cantonales.
+Art. 11 Les membres de la commission ont droit, cas échéant, aux indemnités
+de séance et de déplacement conformément aux dispositions en vigueur pour
+les commissions cantonales.
 
 CHAPITRE 5
 Soutien à la création, à l'édition et à la diffusion littéraires6)
@@ -208,16 +201,16 @@ Création littéraire
 a) l'octroi de subsides d'aide à la création littéraire, après consultation de la
 sous-commission littéraire neuchâteloise, aux auteurs de langue française,
 d'origine neuchâteloise, domiciliés dans le canton ou en dehors de celui-ci,
-ou aux auteurs suisses ou étrangers, de langue française, habitant le
-canton depuis 5 ans au moins et y exerçant une activité;
+ou aux auteurs suisses ou étrangers, de langue française, habitant le canton
+depuis 5 ans au moins et y exerçant une activité;
 
 Editions
 
 b) l'octroi de subsides d'aide à l'édition, après consultation de la souscommission littéraire neuchâteloise, aux éditeurs publiant des ouvrages
 d'écrivains de langue française, d'origine neuchâteloise domiciliés dans le
 canton de Neuchâtel ou en dehors de celui-ci ou d'auteurs suisses ou
-étrangers de langue française, habitant le canton de Neuchâtel depuis 5
-ans au moins et y exerçant une activité;
+étrangers de langue française, habitant le canton de Neuchâtel depuis 5 ans
+au moins et y exerçant une activité;
 
 Diffusion
 
@@ -259,24 +252,24 @@ de perfectionnement dans le but d'acquérir une compétence supplémentaire
 pour la gestion du patrimoine cantonal.
 2
 
-Les requêtes sont soumises à la commission mentionnée à l'article 7 du
-présent règlement.
+Les requêtes sont soumises à la commission mentionnée à l'article 7 du présent
+règlement.
 
 CHAPITRE 7
 Dispositions finales
 Abrogation
 
 Art. 15 Sont abrogés, à partir du 1er janvier 1996:
-– le règlement du fonds destiné à favoriser l'achat et le rapatriement de
-pièces de collection, du 28 octobre 19858);
+– le règlement du fonds destiné à favoriser l'achat et le rapatriement de pièces
+de collection, du 28 octobre 19858);
 – le règlement du fonds pour l'encouragement des arts et des lettres, du 8
 janvier 19869).
 
 Entrée en vigueur
 et publication
 
-Art. 16 Le présent règlement entre en vigueur avec effet au 1er janvier 1996.
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Art. 16 Le présent règlement entre en vigueur avec effet au 1er janvier 1996. Il
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 Exécution
