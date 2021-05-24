@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.541"
 title: "Arrêté concernant l'éducation routière"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62319/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208628/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11777"
 format: "pdf"
 ---
@@ -18,16 +18,15 @@ Arrêté
 concernant l'éducation routière
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière1);
 vu la loi sur l'enseignement primaire, du 18 novembre 19082);
 vu la loi sur l'enseignement secondaire, du 22 avril 19193);
 vu la loi sur la formation professionnelle, du 17 mai 19384);
-sur la proposition des conseillers d'Etat, chefs des départements de Police et
-de l'Instruction publique,
+sur la proposition des conseillers d'Etat, chefs des départements de Police et de
+l'Instruction publique,
 arrête:
 
 But
@@ -37,9 +36,9 @@ assure les mesures de coordination nécessaires.
 
 Définition
 
-Art. 2 1L'éducation routière comprend l'ensemble des mesures visant à
-donner aux enfants une instruction théorique et pratique destinée à les
-protéger contre les dangers de la route.
+Art. 2 1L'éducation routière comprend l'ensemble des mesures visant à donner
+aux enfants une instruction théorique et pratique destinée à les protéger contre
+les dangers de la route.
 2
 
 L'éducation routière complète les programmes d'enseignement des écoles
@@ -47,14 +46,13 @@ publiques.
 Champ
 d'application
 
-Art. 3 L'éducation routière concerne les écoles enfantines, les écoles
-primaires et secondaires et, cas échéant, les écoles suivant la scolarité
-obligatoire.
+Art. 3 L'éducation routière concerne les écoles enfantines, les écoles primaires
+et secondaires et, cas échéant, les écoles suivant la scolarité obligatoire.
 
 Responsabilité
 
-Art. 45) 1Le Département de l'éducation et de la famille (ci-après: le
-département) est chargé de la responsabilité générale de l'éducation routière.
+Art. 45) 1Le Département de la formation, de la digitalisation et des sports (ciaprès: le département) est chargé de la responsabilité générale de l'éducation
+routière.
 2
 
 A cet effet, il collabore avec:
@@ -67,19 +65,15 @@ A cet effet, il collabore avec:
 Il prend les mesures de coordination qui s'imposent.
 
 RLN VII 1088
-1)
-RS 741
-2)
-RSN 410.10; actuellement L du 28 mars 1984
-3)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-4)
-RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
-5)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+1) RS 741
+2) RSN 410.10; actuellement L du 28 mars 1984
+3) RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
+4) RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
+5) Dans tout le texte, désignation du département a été adaptée en application de l'article 12 de
+l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du 26
+juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
 
 1
 
@@ -125,8 +119,8 @@ d'enseignement à utiliser.
 Commission
 technique
 
-Art. 8 Au début de chaque période administrative, le département nomme
-une commission technique relevant de la commission cantonale d'éducation
+Art. 8 Au début de chaque période administrative, le département nomme une
+commission technique relevant de la commission cantonale d'éducation
 routière.
 
 Composition
@@ -143,14 +137,14 @@ routière et met en application les décisions prises.
 
 Indemnités
 
-Art. 11 Les membres des commissions ont droit, cas échéant, aux
-indemnités de séance et de déplacement conformément aux dispositions en
-vigueur pour les commissions cantonales.
+Art. 11 Les membres des commissions ont droit, cas échéant, aux indemnités
+de séance et de déplacement conformément aux dispositions en vigueur pour
+les commissions cantonales.
 
 Moniteurs
 
-Art. 12 Les moniteurs d'éducation routière restent organiquement rattachés
-au corps de police dont ils relèvent.
+Art. 12 Les moniteurs d'éducation routière restent organiquement rattachés au
+corps de police dont ils relèvent.
 
 Finances
 
@@ -158,7 +152,7 @@ Art. 13 1Une rubrique particulière pour l'éducation routière est ouverte au
 budget du département.
 2
 
-Le montant budgeté sert notamment à financer les frais de campagnes de la
+Le montant budgété sert notamment à financer les frais de campagnes de la
 brigade scolaire de la gendarmerie et les frais généraux de matériel didactique.
 3
 
@@ -169,9 +163,9 @@ auxquels ils appartiennent.
 410.541
 Application
 
-Art. 146) Le Département de la justice, de la sécurité et de la culture et le
-Département de l'éducation et de la famille sont chargés de l'application du
-présent arrêté qui entre en vigueur le 1er juillet 1981.
+Art. 146) Le Département de l’économie, de la sécurité et de la culture et le
+Département de la formation, de la digitalisation et des sports sont chargés de
+l'application du présent arrêté qui entre en vigueur le 1er juillet 1981.
 
 Publication
 
@@ -181,8 +175,9 @@ Recueil de la législation neuchâteloise.
 6)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
