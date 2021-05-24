@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.111.1"
 title: "Règlement d'application de la loi sur la politique familiale et l'égalité entre hommes et femmes"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62782/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208739/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11903"
 format: "pdf"
 ---
@@ -15,17 +15,16 @@ février
 2006
 
 Règlement d'application
-de la loi sur la politique familiale et l'égalité entre
-hommes et femmes
+de la loi sur la politique familiale et l'égalité entre hommes
+et femmes
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 19951);
-vu la loi cantonale sur la politique familiale et l'égalité entre hommes et
-femmes, du 5 septembre 19952);
+vu la loi cantonale sur la politique familiale et l'égalité entre hommes et femmes,
+du 5 septembre 19952);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et des finances,
 arrête:
@@ -38,9 +37,9 @@ vie familiale et de l'égalité des chances entre hommes et femmes au sein de
 l'administration cantonale.
 2
 
-Dans ce but, le Conseil d'Etat s'appuie sur l'office de la politique familiale et
-de l'égalité (ci-après: OPFE), rattaché au Département de l'éducation et de la
-famille (ci-après: DEF).
+Dans ce but, le Conseil d'Etat s'appuie sur l'office de la politique familiale et de
+l'égalité (ci-après: OPFE), rattaché au Département de l'emploi et de la cohésion
+sociale (ci-après: DECS).
 Tâches
 
 Art. 2 Les tâches de l'OPFE sont les suivantes:
@@ -57,33 +56,28 @@ d) dispenser une information et encourager une formation spécifiques;
 e) représenter l'Etat auprès des groupes, associations et entités qui œuvrent
 dans le domaine de la politique familiale et de l'égalité.
 
-Collaboration
-
-Art. 3 1Pour atteindre les objectifs fixés par le Conseil d'Etat en matière de
-politique familiale et d'égalité, l'OPFE collabore avec le service des ressources
-o
-
-FO 2006 N 17
-1)
-RS 151.1
-2)
-RSN 152.111
-3)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2006 No 17
+1) RS 151.1
+2) RSN 152.111
+3) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
 
 1
 
 152.111.1
-humaines (ci-après: SRH), qui est en charge de la mise en œuvre des
-mesures et doit rassembler l'information pour l'élaboration des tableaux de
-bord.
-2
+Collaboration
 
+Art. 3 1Pour atteindre les objectifs fixés par le Conseil d'Etat en matière de
+politique familiale et d'égalité, l'OPFE collabore avec le service des ressources
+humaines (ci-après: SRH), qui est en charge de la mise en œuvre des mesures
+et doit rassembler l'information pour l'élaboration des tableaux de bord.
 L'OPFE s’appuie sur un groupe de travail interdépartemental, composé
 notamment d'un-e représentant-e:
+2
+
 –
 –
 –
@@ -91,7 +85,7 @@ notamment d'un-e représentant-e:
 
 du SRH;
 du service juridique de l'Etat;
-du secrétariat général d'un autre département que le DEF;
+du secrétariat général d'un autre département que le DECS;
 des associations du personnel.
 
 3
@@ -108,15 +102,16 @@ secrétaires généraux-ales.
 L'OPFE est l'organe de consultation des autres services et offices de
 l'administration pour tout projet initié au sein de l'administration cantonale en
 matière de politique familiale et d'égalité, en particulier en matière d'accueil
-extra-familial. Il est associé à tout groupe de travail de l’administration
-cantonale dont la réflexion concerne la politique familiale et l’égalité entre
-hommes et femmes.
+extra-familial. Il est associé à tout groupe de travail de l’administration cantonale
+dont la réflexion concerne la politique familiale et l’égalité entre hommes et
+femmes.
 Relations avec les
 unités
 administratives
 
 Art. 4 L'OPFE émet un préavis pour toute question ou requête du personnel
-administratif de l'administration cantonale relative à la conciliation familletravail et/ou à l'égalité entre hommes et femmes.
+administratif de l'administration cantonale relative à la conciliation famille-travail
+et/ou à l'égalité entre hommes et femmes.
 
 Information
 
