@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.73"
 title: "Règlement interne de la Haute école de gestion de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61736/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11663"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement interne
 de la Haute école de gestion de Neuchâtel
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
@@ -63,17 +62,11 @@ Art. 3 1Les missions de formation, de recherche appliquée et de transfert de
 connaissances de la HEG s'exercent dans le domaine de l'économie et des
 services.
 
-o
-
-FO 2001 N 21
-1)
-RS 414.71
-2)
-RSN 416.634.1
-3)
-RSN 416.636
-4)
-RSN 416.636.10
+FO 2001 No 21
+1) RS 414.71
+2) RSN 416.634.1
+3) RSN 416.636
+4) RSN 416.636.10
 
 1
 
@@ -328,17 +321,17 @@ Recours
 
 Art. 245) 1Les décisions prises par la direction peuvent faire l'objet d'un
 recours au comité de direction de la HEN; celles prises par le comité de
-direction de la HEN, d'un recours au Département de l'éducation et de la
-famille.
-
+direction de la HEN, d'un recours au Département de la formation, de la
+digitalisation et des sports.
 5)
 
 4
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 416.73
 2
