@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.220"
 title: "Arrêté instituant le Tribunal arbitral cantonal prévu par la loi fédérale sur l'assurance-invalidité"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63564/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12121"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ instituant le Tribunal arbitral cantonal prévu par la loi
 fédérale sur l'assurance-invalidité
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-invalidité (LAI), du 19 juin 19591);
@@ -69,21 +68,12 @@ pour le faire.
 Si elle n'agit pas dans le délai fixé, l'arbitre est désigné par la Cour de droit
 public.
 
-o
-
-FO 2008 N 16
-1)
-RS 831.20
-2)
-RSN 820.10
-3)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-4)
-RSN 152.130
-5)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+FO 2008 No 16
+1) RS 831.20
+2) RSN 820.10
+3) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+4) RSN 152.130
+5) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
 
 1
 
@@ -102,7 +92,7 @@ présent arrêté sont transmises au Tribunal arbitral.
 
 Exécution
 
-Art. 76) 1Le Département de l’économie et de l'action sociale est chargé de
+Art. 76) 1Le Département de l’emploi et de la cohésion sociale est chargé de
 l’application du présent arrêté, qui entre en vigueur le 15 mars 2008.
 2
 
@@ -114,6 +104,7 @@ neuchâteloise.
 2
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
