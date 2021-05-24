@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.31"
 title: "Règlement relatif à la Caisse cantonale neuchâteloise d'assurance-chômage"
 lang: "fr"
-version: "2018-06-01"
-source: "https://www.lexfind.ch/tolv/60508/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11450"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif à la Caisse cantonale neuchâteloise
 d'assurance-chômage (RCCNAC)
 
 Etat au
-er
-1 juin 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
@@ -45,10 +44,10 @@ Statut
 Art. 24) 1La CCNAC est un établissement autonome de droit public sans
 personnalité juridique. Elle traite cependant à l’extérieur en son propre nom et
 a qualité pour agir en justice, conformément à l’article 79, alinéa 2 LACI.
+Le Département de l’emploi et de la cohésion sociale5) (ci-après: le
+département) est chargé des relations avec la CCNAC.
 2
 
-Le Département de l’économie et de l’action sociale5) (ci-après: le
-département) est chargé des relations avec la CCNAC.
 3
 
 L'administration de la CCNAC est séparée de celle de l'Etat. Elle possède sa
@@ -58,34 +57,26 @@ Champ d'activité
 
 Art. 36) La CCNAC est accessible à:
 a) tous les assurés en principe domiciliés dans le canton;
-b) tous les frontaliers assurés;
-c) toutes les entreprises sises en principe dans le canton.
-o
-
-FO 2008 N 51
-1)
-RS 837.0
-2)
-RS 837.02
-3)
-RSN 813.10
-4)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+FO 2008 No 51
+1) RS 837.0
+2) RS 837.02
+3) RSN 813.10
+4) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-6)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+6) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
 
 1
 
 823.31
+b) tous les frontaliers assurés;
+c) toutes les entreprises sises en principe dans le canton.
+
 CHAPITRE 2
 Organisation et compétences
 CCNAC
@@ -152,52 +143,41 @@ directeur
 
 Art. 812)
 
+7)
+
 1
 
 Le directeur est compétent pour:
 
-a) diriger la CCNAC dans les limites fixées par la législation fédérale et
-cantonale et ses dispositions d’exécution, ainsi que dans le cadre des
-instructions et directives édictées par le SECO;
-b) abrogée;
-7)
-
-er
-
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-8)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+8) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-9)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+9) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-10)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+10) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-11)
-RSN 152.510
-12)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+11) RSN 152.510
+12) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
 
 2
 
 823.31
+a) diriger la CCNAC dans les limites fixées par la législation fédérale et
+cantonale et ses dispositions d’exécution, ainsi que dans le cadre des
+instructions et directives édictées par le SECO;
+b) abrogée;
 c) représenter la CCNAC envers les tiers et ordonner toutes les mesures
 qu'exige l'accomplissement des tâches de cette dernière;
 d) désigner les collaborateurs de la CCNAC qui ont droit de signature
 individuelle ou collective à deux, déterminer leur sphère de compétence et
 informer le département des modalités retenues;
 e) défendre les intérêts du fondateur.
-2
-
 En cas d’absence du directeur, les compétences prévues à l’alinéa 1, lettres a
 à c sont dévolues à son suppléant.
+2
+
 Personnel
 
 Art. 913) 1Le personnel de la CCNAC est engagé par le directeur sur la base
@@ -250,32 +230,23 @@ Fonds de réserve
 
 Art. 1315) 1Un fonds de réserve est constitué et géré de manière autonome
 par la CCNAC.
-2
-
-Il ne peut en principe être utilisé que pour la prise en charge des montants
-contestés par le SECO ainsi que pour des actions en faveur du personnel.
 13)
 
-er
-
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-14)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
-approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-15)
-er
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 juin 2017,
+14) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
 
 3
 
 823.31
-3
+2
 
+Il ne peut en principe être utilisé que pour la prise en charge des montants
+contestés par le SECO ainsi que pour des actions en faveur du personnel.
 Son utilisation et les comptes y relatifs font l’objet d’un contrôle et sont soumis
 au département pour approbation.
+3
 
 CHAPITRE 4
 Dispositions finales
@@ -305,15 +276,12 @@ neuchâteloise.
 
 Règlement approuvé par le Secrétariat à l'économie le 20 novembre 2008.
 
-16)
+15)
 
-Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1
+Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1er juin 2017,
 approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
-17)
-FO 1997 N° 22
+16) Teneur selon A du 14 mars 2018 (FO 2018 N° 11) avec effet rétroactif au 1 er juin 2017,
+approuvé par le Secrétariat à l’économie SECO le 26 avril 2018
+17) FO 1997 N° 22
 
 4
-
-er
-
-juin 2017,
