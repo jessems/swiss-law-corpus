@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.05"
 title: "Règlement régissant les formations de rattrapage (art. 32 OFPr)"
 lang: "fr"
-version: "2015-05-06"
-source: "https://www.lexfind.ch/tolv/62362/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208635/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11786"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ mai
 
 Règlement
 régissant les formations de rattrapage (art. 32 OFPr)
+
+Etat au
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle (LFP), du 22 février 20051);
@@ -68,18 +71,14 @@ l'écolage
 
 Art. 6 1Le montant de l'écolage est fonction du domicile du candidat ou de la
 candidate, ainsi que du lieu de formation.
-
-o
-
-FO 2015 N 18
-1)
-RSN 414.10
-2)
-RS 412.101
+FO 2015 No 18
+1) RSN 414.10
+2) RS 412.101
 
 1
 
 414.110.05
+
 Candidat et
 formation dans le
 canton
@@ -138,10 +137,11 @@ A défaut d'autorisation, le montant est facturé au candidat ou à la candidate
 
 Autres frais
 
-Art. 10 Le SFPO peut, outre les écolages susmentionnés, facturer les frais et
-émoluments fixés par l'arrêté fixant les émoluments perçus par le Département
-de l'éducation et de la famille pour l'établissement de documents et de l'offre
-de prestations relatives à la formation professionnelle, du 2 juin 20083).
+Art. 103) Le SFPO peut, outre les écolages susmentionnés, facturer les frais
+et émoluments fixés par l'arrêté fixant les émoluments perçus par le
+Département de la formation, de la digitalisation et des sports pour
+l'établissement de documents et de l'offre de prestations relatives à la
+formation professionnelle, du 2 juin 20084).
 
 CHAPITRE 3
 Dispositions finales
@@ -160,6 +160,13 @@ neuchâteloise.
 
 3)
 
+4)
+
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RSN 414.680
