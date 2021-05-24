@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.106"
 title: "Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54443/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10234"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ fixant les modalités de subventionnement des dépenses
 scolaires (scolarité obligatoire)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841), révisée les 20 et 21 juin
@@ -46,8 +45,8 @@ Art. 2 1Par traitement, il faut entendre le salaire brut, y compris l'allocation
 complémentaire.
 2
 
-Les allocations pour enfants et de formation professionnelle n'entrent pas
-dans le calcul de subventionnement.
+Les allocations pour enfants et de formation professionnelle n'entrent pas dans
+le calcul de subventionnement.
 Charges sociales
 
 Art. 3 1Par charges sociales, il faut entendre celles relatives à l'AVS/ALFA, au
@@ -64,26 +63,22 @@ sociales additionnelles fait l'objet:
 a) du versement trimestriel d'un acompte provisoire;
 b) d'un ajustement définitif différé établi sur la base des comptes scolaires
 annuels qui doivent être adressés sur formule adéquate au Département de
-l’éducation et de la famille (ci-après: le département) jusqu'au 31 mars au
-plus tard.
-o
 
-FO 2000 N 99
-1)
-RSN 410.10
-2)
-RSN 417.10
-3)
-RSN 419.10
-4)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2000 No 99
+1) RSN 410.10
+2) RSN 417.10
+3) RSN 419.10
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 410.106
+la formation, de la digitalisation et des sports (ci-après: le département)
+jusqu'au 31 mars au plus tard.
 2
 
 Seuls sont subventionnés les traitements relatifs à des enseignements
@@ -140,23 +135,15 @@ Location de locaux Art. 97)
 
 1
 
-Les communes autorisées par le département à louer
-temporairement des locaux à des fins scolaires peuvent être mises au bénéfice
-d'une subvention annuelle dont le montant est arrêté par le Conseil d'Etat.
+Les communes autorisées par le département à louer temporairement
+des locaux à des fins scolaires peuvent être mises au bénéfice d'une subvention
+annuelle dont le montant est arrêté par le Conseil d'Etat.
 2
 
 Le montant de la subvention annuelle accordée pour la location temporaire de
 locaux à des fins scolaires est calculé en tenant compte du loyer (sans les
 charges) payé par la commune.
-Transports
-d'élèves de
-l'enseignement
-primaire
 
-Art. 10 1Les frais de transports d'élèves primaires pris en charge par les
-communes sont subventionnés par l'Etat lorsqu'ils découlent des mesures
-d'organisation suivantes:
-a) fermeture d'un collège d'environs;
 5)
 
 6)
@@ -170,6 +157,15 @@ Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 410.106
+Transports
+d'élèves de
+l'enseignement
+primaire
+
+Art. 10 1Les frais de transports d'élèves primaires pris en charge par les
+communes sont subventionnés par l'Etat lorsqu'ils découlent des mesures
+d'organisation suivantes:
+a) fermeture d'un collège d'environs;
 b) regroupement intercommunal faisant l'objet d'une convention ou
 fréquentation d'une classe intercommunale du degré primaire (classe
 spéciale);
@@ -187,8 +183,8 @@ Art. 118)
 
 Entrée en vigueur
 
-Art. 129) 1Le département est chargé de l'exécution du présent arrêté qui
-entre en vigueur avec effet au 1er janvier 2001.
+Art. 129) 1Le département est chargé de l'exécution du présent arrêté qui entre
+en vigueur avec effet au 1er janvier 2001.
 2
 
 Il abroge l'arrêté fixant les modalités de subventionnement des dépenses
@@ -197,19 +193,15 @@ fixant les modalités de subventionnement des dépenses scolaires (scolarité
 obligatoire), du 22 août 200011).
 3
 
-Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de
-la législation neuchâteloise.
+Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
+législation neuchâteloise.
 
 8)
 
-er
-
-Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec effet rétroactif au 1 janvier 2005
+Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec effet rétroactif au 1 er janvier 2005
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10)
-RLN XI 324
-11)
-FO 2000 N° 64
+10) RLN XI 324
+11) FO 2000 N° 64
 9)
 
 3
