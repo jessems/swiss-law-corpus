@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.860.14"
 title: "Arrêté concernant la santé scolaire durant la scolarité"
 lang: "fr"
-version: "2015-08-17"
-source: "https://www.lexfind.ch/tolv/64645/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208742/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12428"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant la santé scolaire durant la scolarité
 
 Etat au
-17 août 2015
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi de santé (LS), du 6 février 19951);
@@ -69,15 +69,11 @@ que les écoles privées.
 3
 
 La santé scolaire porte principalement sur:
-o
 
-FO 2015 N 18
-1)
-RSN 800.1
-2)
-RSN 410.10
-3)
-RSN 410.23
+FO 2015 No 18
+1) RSN 800.1
+2) RSN 410.10
+3) RSN 410.23
 
 1
 
@@ -88,24 +84,24 @@ c) la médecine dentaire;
 d) l'accompagnement des élèves en difficulté sur le plan de la santé.
 Responsabilités
 
+Art. 3 1En collaboration avec le département en charge de la formation et sur
+préavis de la commission de santé scolaire, le département en charge de la
+santé (ci-après: le département) édicte des directives de santé scolaire (ciaprès: les directives).
+
 a) Autorités
 cantonales
 
-Art. 3 1En collaboration avec le département en charge de l'éducation et de la
-famille et sur préavis de la commission de santé scolaire, le département en
-charge de la santé (ci-après: le département) édicte des directives de santé
-scolaire (ci-après: les directives).
 2
 
 Les directives définissent les prestations de la santé scolaire, les tâches,
 compétences et obligations des intervenants médicaux, ainsi que l'effectif
 recommandé par catégorie de personnel conformément aux standards
 professionnels reconnus.
-3
-
 Le médecin cantonal surveille la mise en œuvre du dispositif de santé
 scolaire. Il s'appuie, pour ce faire, sur la personne responsable du dispositif de
 santé scolaire désignée par le service de la santé publique.
+3
+
 b) Conseils
 communaux,
 comités
@@ -157,7 +153,7 @@ pilotage
 2
 
 Le comité de pilotage est institué par les départements en charge de la santé
-et de l'éducation. Il est présidé par le médecin cantonal.
+et de la formation. Il est présidé par le médecin cantonal.
 3
 
 Il se réunit au moins une fois par an. Son secrétariat est assumé par la
@@ -250,10 +246,10 @@ alinéa 3 et de représentant-e-s de l'école en relation avec la santé des él
 3
 
 410.860.14
-3
-
 Le groupe de santé scolaire est chargé de la mise en œuvre coordonnée des
 activités de santé scolaire dans les établissements.
+3
+
 4
 
 Dans les établissements publics de scolarité obligatoire, le groupe est
@@ -322,7 +318,7 @@ Principes
 Art. 13 1Les frais inhérents à la gestion du dispositif au niveau cantonal
 incombent à l'Etat. Ils sont imputés au budget du service de la santé publique,
 sous réserve des dépenses qui relèvent directement du département en
-charge de l'éducation et de la famille.
+charge de la formation.
 2
 
 Les frais inhérents à la santé scolaire dans les établissements publics sont
