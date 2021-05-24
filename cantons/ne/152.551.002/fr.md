@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.551.002"
 title: "Arrêté sur l'encouragement à la propriété du logement au moyen des prestations de prévoyance de la Caisse de pensions de l'Etat de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59816/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11323"
 format: "pdf"
 ---
@@ -15,21 +15,20 @@ décembre
 1995
 
 Arrêté
-sur l'encouragement à la propriété du logement
-au moyen des prestations de prévoyance
-de la Caisse de pensions de l'Etat de Neuchâtel (AEPL)
+sur l'encouragement à la propriété du logement au moyen
+des prestations de prévoyance de la Caisse de pensions
+de l'Etat de Neuchâtel (AEPL)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant la Caisse de pensions de l'Etat de Neuchâtel (LCP), du 19
 mars 19901);
 vu le préavis du conseil d'administration de la Caisse de pensions de l'Etat de
 Neuchâtel;
-sur la proposition du conseiller d'Etat, chef du Département des finances et
-des affaires sociales,
+sur la proposition du conseiller d'Etat, chef du Département des finances et des
+affaires sociales,
 arrête:
 
 CHAPITRE PREMIER
@@ -48,8 +47,8 @@ b) acquérir des participations à la propriété d'un logement;
 c) rembourser des prêts hypothécaires.
 2
 
-La personne assurée ne peut utiliser les fonds de la prévoyance
-professionnelle que pour un seul objet à la fois.
+La personne assurée ne peut utiliser les fonds de la prévoyance professionnelle
+que pour un seul objet à la fois.
 Propriété du
 logement
 
@@ -75,16 +74,14 @@ Art. 3 Les participations autorisées sont:
 a) l'acquisition de parts sociales d'une coopérative de construction et
 d'habitation;
 b) l'acquisition d'actions d'une société anonyme de locataires;
-c) l'octroi de prêts paritaires à un organisme de construction d'utilité publique.
-o
 
-FO 1995 N 98
-1)
-RSN 152.551
+FO 1995 No 98
+1) RSN 152.551
 
 1
 
 152.551.002
+c) l'octroi de prêts paritaires à un organisme de construction d'utilité publique.
 Propres besoins
 
 Art. 4 1Par propres besoins, on entend l'utilisation par la personne assurée
@@ -106,9 +103,8 @@ Le montant minimal du versement anticipé est de 20.000 francs.
 
 2
 
-Cette limite ne s'applique pas à l'acquisition de parts sociales d'une
-coopérative de construction et d'habitation et de formes similaires de
-participation.
+Cette limite ne s'applique pas à l'acquisition de parts sociales d'une coopérative
+de construction et d'habitation et de formes similaires de participation.
 3
 
 Un versement anticipé ne peut être demandé que tous les cinq ans.
@@ -119,8 +115,8 @@ Lorsque la personne assurée est âgée de plus de 50 ans, elle peut obtenir au
 maximum le plus élevé des deux montants suivants:
 a) le montant de la prestation de libre passage dont elle disposait à l'âge de 50
 ans, augmenté des remboursements effectués après l'âge de 50 ans et
-diminué du montant des versements anticipés reçus ou du produit des
-gages réalisés après l'âge de 50 ans;
+diminué du montant des versements anticipés reçus ou du produit des gages
+réalisés après l'âge de 50 ans;
 b) la moitié de la différence entre la prestation de libre passage au moment du
 versement anticipé et la prestation de libre passage déjà utilisée à ce
 moment-là pour la propriété du logement.
@@ -130,10 +126,10 @@ Art. 6 1La Caisse de pensions paie le montant du versement anticipé au plus
 tard six mois après que la personne assurée a fait valoir son droit.
 2
 
-La Caisse de pensions paie le montant du versement anticipé après
-production des pièces justificatives idoines et avec l'accord de la personne
-assurée, directement au vendeur, à l'entrepreneur, au prêteur ou aux
-bénéficiaires selon l'article premier, alinéa 1, lettre b.
+La Caisse de pensions paie le montant du versement anticipé après production
+des pièces justificatives idoines et avec l'accord de la personne assurée,
+directement au vendeur, à l'entrepreneur, au prêteur ou aux bénéficiaires selon
+l'article premier, alinéa 1, lettre b.
 3
 
 L'alinéa 2 s'applique par analogie en cas de paiement à effectuer en raison de
@@ -161,9 +157,9 @@ Limitation
 
 2
 
-Art. 8 1Le droit de la personne assurée âgée de moins de 50 ans de mettre
-en gage un montant maximal à concurrence de la prestation de libre passage
-est limité à la prestation de libre passage au moment de la réalisation du gage.
+Art. 8 1Le droit de la personne assurée âgée de moins de 50 ans de mettre en
+gage un montant maximal à concurrence de la prestation de libre passage est
+limité à la prestation de libre passage au moment de la réalisation du gage.
 
 152.551.002
 2
@@ -173,8 +169,8 @@ L'article 5, alinéa 4, s'applique par analogie au droit de la personne assurée
 Consentement du
 créancier gagiste
 
-Art. 9 1Le consentement écrit du créancier gagiste est nécessaire pour
-affecter le montant mis en gage:
+Art. 9 1Le consentement écrit du créancier gagiste est nécessaire pour affecter
+le montant mis en gage:
 a) au paiement en espèce de la prestation de libre passage;
 b) au paiement de la prestation de prévoyance;
 c) au transfert, à la suite d'un divorce, d'une partie de la prestation de libre
@@ -192,17 +188,16 @@ concurrence de quel montant.
 Section 3: Preuve et information
 Preuve
 
-Art. 10 Lorsque la personne assurée fait valoir son droit au versement
-anticipé ou à la mise en gage, elle doit fournir à la Caisse de pensions la
-preuve que les conditions de leur réalisation sont remplies.
+Art. 10 Lorsque la personne assurée fait valoir son droit au versement anticipé
+ou à la mise en gage, elle doit fournir à la Caisse de pensions la preuve que les
+conditions de leur réalisation sont remplies.
 
 Informations à
 fournir à la
 personne assurée
 
-Art. 11 La Caisse de pensions donne à la personne assurée lors du
-versement anticipé, de la mise en gage ou sur sa demande écrite, des
-informations sur:
+Art. 11 La Caisse de pensions donne à la personne assurée lors du versement
+anticipé, de la mise en gage ou sur sa demande écrite, des informations sur:
 a) le capital de prévoyance dont elle dispose pour la propriété du logement;
 b) les réductions de prestations consécutives au versement anticipé ou à la
 réalisation du gage;
@@ -236,15 +231,15 @@ l'Administration fédérale des contributions, au moyen du formulaire ad hoc, le
 versement anticipé ou la réalisation du gage grevant la prestation de libre
 passage, ainsi que le remboursement dudit versement ou du montant du gage
 réalisé.
+
 3
 
 152.551.002
 2
 
 Sur demande écrite de la personne assurée, l'Administration fédérale des
-contributions lui atteste l'état des versements anticipés investis dans le
-logement et lui indique les autorités chargées de restituer le montant des
-impôts payés.
+contributions lui atteste l'état des versements anticipés investis dans le logement
+et lui indique les autorités chargées de restituer le montant des impôts payés.
 Traitement fiscal
 
 Art. 14 1Les rachats d'années de cotisation peuvent être déduits du revenu
@@ -252,20 +247,20 @@ imposable dans la mesure où, ajoutés aux versements anticipés, ils ne
 dépassent pas les prestations de prévoyance maximales prévues par la loi.
 2
 
-En cas de remboursement du versement anticipé, le montant des impôts
-payés est restitué sans intérêts. Lorsque plusieurs versements anticipés ont
-été demandés puis remboursés, les montants des impôts payés sont restitués
-dans l'ordre où les versements anticipés ont été payés. Lorsque plusieurs
-cantons sont concernés, le même principe est applicable.
+En cas de remboursement du versement anticipé, le montant des impôts payés
+est restitué sans intérêts. Lorsque plusieurs versements anticipés ont été
+demandés puis remboursés, les montants des impôts payés sont restitués dans
+l'ordre où les versements anticipés ont été payés. Lorsque plusieurs cantons
+sont concernés, le même principe est applicable.
 3
 
-Pour obtenir le remboursement du montant des impôts payés, il est
-nécessaire d'adresser une demande écrite à l'autorité qui a prélevé ce
-montant. L'intéressé doit présenter une attestation concernant:
+Pour obtenir le remboursement du montant des impôts payés, il est nécessaire
+d'adresser une demande écrite à l'autorité qui a prélevé ce montant. L'intéressé
+doit présenter une attestation concernant:
 a) le remboursement;
 b) le capital de prévoyance investi dans la propriété du logement;
-c) le montant des impôts payés à la Confédération, au canton et à la
-commune en raison du versement anticipé ou de la réalisation du gage.
+c) le montant des impôts payés à la Confédération, au canton et à la commune
+en raison du versement anticipé ou de la réalisation du gage.
 
 CHAPITRE 4
 Dispositions spéciales
@@ -290,8 +285,8 @@ Art. 16 1Le règlement de la coopérative de construction et d'habitation doit
 prévoir que si la personne assurée quitte la coopérative, les fonds de
 prévoyance qu'elle a versés pour acquérir des parts sociales seront transférés
 soit à une autre coopérative, soit à un autre organisme de logement ou de
-construction dont elle utilise personnellement un logement, soit à une
-institution de prévoyance professionnelle.
+construction dont elle utilise personnellement un logement, soit à une institution
+de prévoyance professionnelle.
 2
 
 L'alinéa 1 s'applique par analogie aux formes de participation visées à l'article
@@ -305,19 +300,18 @@ Frais de
 l'assurance
 complémentaire
 
-4
-
 Art. 17 Les frais occasionnés par l'assurance complémentaire visée à l'article
 73d, alinéa 4, LCP sont à la charge de la personne assurée.
 
-152.551.002
 CHAPITRE 5
 Dispositions finales
 Exécution
 
-Art. 182) Le Département de la justice, de la sécurité et de la culture est
-chargé de l'exécution du présent arrêté.
+4
 
+152.551.002
+Art. 182) Le Département de l’économie, de la sécurité et de la culture est
+chargé de l'exécution du présent arrêté.
 Entrée en vigueur
 et publication
 
@@ -335,8 +329,9 @@ neuchâteloise.
 2)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 5
