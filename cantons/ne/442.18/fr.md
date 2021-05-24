@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.18"
 title: "Arrêté concernant l'établissement d'une statistique cantonale des locaux industriels ou commerciaux vacants"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/53351/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222589/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10036"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'établissement d'une statistique cantonale des
 locaux industriels ou commerciaux vacants
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 7b de la loi sur la promotion de l'économie cantonale, du 10 octobre
@@ -61,25 +60,25 @@ d'un degré d'achèvement suffisant;
 Organe
 d'exécution
 
-Art. 3 1L'office de statistique (ci-après l'office) est chargé de l'organisation de
-la statistique cantonale des locaux industriels ou commerciaux vacants.
+Art. 3 1Le service de statistique (ci-après le service) est chargé de
+l'organisation de la statistique cantonale des locaux industriels ou
+commerciaux vacants.
 2
 
 Il élabore des instructions à l'intention des communes et des personnes
 tenues de fournir les renseignements.
-Obligation de
-renseigner
-o
 
-FO 1999 N 22
-1)
-RSN 900.1
+FO 1999 No 22
+1) RSN 900.1
 
 1
 
 442.18
+Obligation de
+renseigner
+
 Art. 4 1Les documents d'enquête doivent être remplis de façon complète et
-véridique, puis retournés à l'office compétent.
+véridique, puis retournés au service compétent.
 2
 
 Sont tenues de fournir les renseignements requis:
@@ -110,7 +109,7 @@ Art. 6 Le jour de référence de l'enquête est fixé au 1er juin.
 Rôle des
 communes
 
-Art. 7 1A réception des formulaires d'enquête, l'office procède à une
+Art. 7 1A réception des formulaires d'enquête, le service procède à une
 exploitation provisoire des résultats par commune. Il adresse à chacune d'elles
 les listes la concernant.
 2
@@ -131,9 +130,10 @@ Elles désignent une personne responsable de l'enquête au niveau communal.
 Registre des
 destinataires
 
-Art. 8 1L'office est autorisé à constituer et à gérer un registre des personnes
-interrogées. Les communes sont tenues de collaborer à sa mise à jour en lui
-fournissant les références des personnes susceptibles d'y être intégrées.
+Art. 8 1Le service est autorisé à constituer et à gérer un registre des
+personnes interrogées. Les communes sont tenues de collaborer à sa mise à
+jour en lui fournissant les références des personnes susceptibles d'y être
+intégrées.
 2
 
 Les communes sont autorisées à constituer un registre des personnes
@@ -142,16 +142,17 @@ physiques ou morales mandatées par les propriétaires).
 Utilisation des
 données
 
+2
+
 Art. 9 1Les données recueillies dans le cadre de l'enquête sont destinées à
 un but statistique.
+
+442.18
 2
 
 Avec l'accord des propriétaires ou gérances concernés, elles peuvent être
 transmises à des tiers à la recherche de surfaces vacantes pour exercer une
 activité économique, industrielle ou artisanale.
-2
-
-442.18
 
 Frais
 
@@ -177,7 +178,7 @@ locaux industriels et commerciaux vacants, du 20 avril 19942), est abrogé.
 
 Disposition finale
 
-Art. 133) Le Département de l'économie et de l'action sociale est chargé de
+Art. 133) Le Département des finances et de la santé est chargé de
 l'exécution du présent arrêté, qui entre en vigueur immédiatement, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
@@ -185,9 +186,10 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 3)
 
 FO 1994 N° 31
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+La compétence du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
