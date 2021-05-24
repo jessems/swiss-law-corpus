@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.31"
 title: "Règlement de la Caisse cantonale de compensation pour allocations familiales"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54462/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10236"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la Caisse cantonale de compensation pour allocations
 familiales
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -38,7 +37,7 @@ Organisation
 Article premier5) 1La Caisse cantonale de compensation pour allocations
 familiales (ci-après: la caisse), au sens de l'article 20 LILAFam, est placée
 sous la surveillance du Conseil d'Etat, au nom duquel agit le Département de
-l'économie et de l'action sociale (ci-après: le département).
+l’emploi et de la cohésion sociale (ci-après: le département).
 2
 
 La gestion de la caisse est assurée par la Caisse cantonale neuchâteloise de
@@ -64,25 +63,17 @@ a) composition
 Art. 3 1Le Conseil d'Etat désigne au début de chaque législature les membres
 d'une commission consultative de la caisse sur proposition du département.
 
-o
-
-FO 2009 N 39
-1)
-RS 836.2
-2)
-RS 836.21
-3)
-RSN 822.10
-4)
-RSN 822.101
-5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-6)
-er
-Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 janvier 2013
+FO 2009 No 39
+1) RS 836.2
+2) RS 836.21
+3) RSN 822.10
+4) RSN 822.101
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+6) Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 er janvier 2013
 
 1
 
@@ -170,9 +161,7 @@ révision; elle y joint ses observations s'il y a lieu.
 
 2
 
-er
-
-Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 janvier 2013
+Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 er janvier 2013
 
 822.31
 Contrôle des
