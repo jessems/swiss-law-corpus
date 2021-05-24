@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.17"
 title: "Arrêté concernant l'établissement d'une statistique cantonale des logements vacants"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55193/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222534/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10392"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'établissement d'une statistique cantonale des
 logements vacants
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 6a de la loi sur l'aide au logement, du 17 décembre 19851);
@@ -45,10 +44,10 @@ Définitions
 Art. 3 1Par logement, on entend l'ensemble des pièces qui, en tant qu'unité
 construite, sont destinées à être habitées par un ou plusieurs ménage(s) et
 qui, à la date de l'enquête, servent exclusivement à l'usage d'habitation.
-2
-
 Par logement vacant, on entend tout logement ou toute maison individuelle –
 meublé(e) ou non – qui est:
+2
+
 – habitable;
 – destiné(e) à la location durable (trois mois au moins) ou à la vente;
 – inoccupé(e) à la date de l'enquête, que la location ou la vente en soit
@@ -71,13 +70,9 @@ Sont tenues de fournir les renseignements requis:
 a) toute personne, physique ou morale, propriétaire d'immeubles sis sur le
 territoire du canton et comprenant au moins un logement au sens de l'article
 3 ci-devant, ou son représentant;
-o
-
-FO 1994 N 31
-1)
-RSN 841.0
-2)
-RS 431.011
+FO 1994 No 31
+1) RSN 841.0
+2) RS 431.011
 
 1
 
@@ -195,16 +190,16 @@ sera puni de l'amende jusqu'à 5000 francs.
 
 Disposition finale
 
-Art. 143) Le Département de l'économie et de l'action sociale et le
-Département des finances et de la santé sont chargés de l'exécution du
-présent arrêté, qui entre en vigueur immédiatement, sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 143) Le Département des finances et de la santé est chargé de
+l'exécution du présent arrêté, qui entre en vigueur immédiatement, sera publié
+dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 3)
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+La compétence du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 3
