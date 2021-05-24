@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.512.3"
 title: "Arrêté relatif aux mesures d'adaptation et de compensation destinées aux élèves de la scolarité obligatoire ayant des besoins éducatifs particuliers"
 lang: "fr"
-version: "2017-08-14"
-source: "https://www.lexfind.ch/tolv/56715/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208789/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10739"
 format: "pdf"
 ---
@@ -19,8 +19,8 @@ relatif aux mesures d'adaptation et de compensation
 destinées aux élèves de la scolarité obligatoire ayant des
 besoins éducatifs particuliers
 
-Etat en
-août 2017
+Etat au
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 20 de la loi fédérale du 13 décembre 2002 sur l’élimination des
@@ -33,8 +33,8 @@ NE), du 24 septembre 20003);
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19834);
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19845);
 vu le rapport 12.041 du Conseil d’Etat au Grand Conseil, du 15 août 2012;
-sur la proposition de la conseillère d'Etat, cheffe du Département de
-l'éducation et de la famille,
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation
+et de la famille,
 arrête:
 
 CHAPITRE PREMIER
@@ -53,30 +53,26 @@ b) se présenter dans des conditions optimales aux évaluations au niveau de la
 classe et aux épreuves communes.
 Définitions
 
-Art. 2 Au sens du présent arrêté, on entend par:
-a) élèves ayant des besoins éducatifs particuliers: les élèves qui rencontrent
-de grandes difficultés en matière de facultés d'apprentissage ou de
-réalisation, de compétences sociales ou de comportement et qui ne peuvent
-
-o
-
-FO 2014 N 27
-1)
-RS 151.3
-2)
-RSN 410.102
-3)
-RSN 101
-4)
-RSN 410.23
-5)
-RSN 410.10
+Art. 26) Au sens du présent arrêté, on entend par:
+FO 2014 No 27
+1) RS 151.3
+2) RSN 410.102
+3) RSN 101
+4) RSN 410.23
+5) RSN 410.10
+6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 410.512.3
-pas, plus, ou seulement partiellement suivre le programme de l'école
-ordinaire;
+a) élèves ayant des besoins éducatifs particuliers: les élèves qui rencontrent de
+grandes difficultés en matière de facultés d'apprentissage ou de réalisation,
+de compétences sociales ou de comportement et qui ne peuvent pas, plus,
+ou seulement partiellement suivre le programme de l'école ordinaire;
 b) mesures d'adaptation: les mesures d'aménagement, les mesures de soutien
 et les mesures techniques;
 c) mesures d'aménagement: les mesures qui consistent en l'adaptation du
@@ -87,8 +83,8 @@ d) mesures de soutien: les mesures qui consistent en un soutien pédagogique
 ordinaire ou spécialisé, un soutien à l’intégration, un soutien par le
 mouvement ou un soutien langagier;
 e) mesures techniques: les mesures qui consistent à admettre l'usage d'outils
-spécifiques ou de mobiliers adaptés, dans le cadre défini par le
-Département de l'éducation et de la famille (ci-après: le département);
+spécifiques ou de mobiliers adaptés, dans le cadre défini par le Département
+de la formation, de la digitalisation et des sports (ci-après: le département);
 f) partenaires concernés: notamment les enseignant-e-s, les services socioéducatifs, la direction d’école, les détenteurs de l’autorité parentale, les
 thérapeutes, les médecins, les services sociaux, les offices de protection de
 l'enfance, l'office cantonal de l'orientation scolaire et professionnelle.
@@ -131,15 +127,15 @@ pédagogique
 individualisé
 
 Art. 7 1En collaboration avec les autres partenaires concernés, la direction
-d’école élabore un projet visant à mettre en place des mesures d’adaptation
-qui tiennent compte des besoins éducatifs particuliers de l'élève.
-2
-
+d’école élabore un projet visant à mettre en place des mesures d’adaptation qui
+tiennent compte des besoins éducatifs particuliers de l'élève.
 Le projet décrit les mesures d’adaptation et leurs modalités de mise en œuvre
 dans le respect du cadre financier défini.
-3
+2
 
 La direction d'école s'assure de la mise en œuvre et du suivi du projet.
+
+3
 
 2
 
@@ -150,12 +146,12 @@ Art. 8 1L'école consigne le projet dans un livret de suivi pour chaque élève
 ayant des besoins éducatifs particuliers.
 2
 
-Les partenaires concernés fournissent à l'école les informations utiles à sa
-mise à jour.
-3
-
+Les partenaires concernés fournissent à l'école les informations utiles à sa mise
+à jour.
 La direction d’école s'assure de sa mise à jour, de la communication de son
 contenu aux détenteurs de l'autorité parentale et de sa transmission.
+3
+
 Sortie de l'école
 obligatoire
 
@@ -167,14 +163,20 @@ CHAPITRE 3
 Professionnel-le-s de l'école
 Formation
 
-Art. 10 1Les mesures de soutien sont en principe dispensées par du
-personnel enseignant spécifiquement formé.
-2
-
+Art. 10 1Les mesures de soutien sont en principe dispensées par du personnel
+enseignant spécifiquement formé.
 Le département veille à la mise en place de formations à l’intention des
 professionnel-le-s de l'école afin qu’ils-elles puissent mettre en œuvre les
 mesures d'adaptation dans leur pratique.
-Art. 116)
+2
+
+Remboursement
+des frais de
+déplacement
+
+Art. 11 Les frais de déplacement du personnel enseignant de soutien qui
+occupe une fonction itinérante sont remboursés dans les limites fixées par le
+département.
 
 CHAPITRE 4
 Dispositions finales
@@ -189,11 +191,8 @@ Art. 13 Le présent arrêté entre en vigueur dès la rentrée scolaire 2014-201
 est publié dans la Feuille officielle et inséré au recueil de la législation
 neuchâteloise.
 
-6)
-
 7)
 
-Abrogé par A du 21 juin 2017 (FO 2017 N° 25) avec effet au début de l’année scolaire 20172018
 FO 1997 N° 35
 
 3
