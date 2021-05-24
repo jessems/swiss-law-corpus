@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.101"
 title: "Règlement d'exécution de la loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants et de la loi fédérale sur l'assurance-invalidité"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58476/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11054"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi d'application de la loi fédérale sur l'assurancevieillesse et surviv
 l'assurance-invalidité
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-vieillesse et survivants (LAVS), du 20
@@ -32,8 +31,9 @@ arrête:
 
 Département
 
-Article premier4) Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application des dispositions fédérales et
-cantonales relatives à l'assurance-vieillesse et survivants.
+Article premier4) Le Département de l’emploi et de la cohésion sociale
+sociale (ci-après: le département) est chargé de l'application des dispositions
+fédérales et cantonales relatives à l'assurance-vieillesse et survivants.
 
 Remise de
 cotisations
@@ -64,21 +64,15 @@ Le présent règlement entre en vigueur le 1er janvier 2009.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-o
-
-FO 2008 N 41
-1)
-RS 831.10
-2)
-RS 831.101
-3)
-RSN 820.10
-4)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-5)
-RLN II 133
+FO 2008 No 41
+1) RS 831.10
+2) RS 831.101
+3) RSN 820.10
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+5) RLN II 133
 
 1
