@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.13"
 title: "Arrêté concernant les dispositifs d'alarmes"
 lang: "fr"
-version: "2018-05-05"
-source: "https://www.lexfind.ch/tolv/59230/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11209"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 concernant les dispositifs d'alarmes
 
 État au
-5 mai 2018
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur la police (LPol), du 4 novembre 20141) ;
@@ -70,11 +70,8 @@ techniques
 Art. 4 1Les dispositifs d'alarmes doivent être conçus de manière à éviter toute
 fausse alarme. Ils doivent être insensibles aux perturbations de
 
-o
-
-FO 2016 N 23
-1)
-RSN 561.1
+FO 2016 No 23
+1) RSN 561.1
 
 1
 
@@ -213,12 +210,14 @@ Autorisation
 1. Avertisseur
 sonore
 extérieur
+
+Art. 17 Les avertisseurs sonores extérieurs ainsi que leur modification,
+doivent faire l'objet d'une autorisation de la police neuchâteloise.
+
 2. Raccordement
 à la police
 neuchâteloise
 
-Art. 17 Les avertisseurs sonores extérieurs ainsi que leur modification,
-doivent faire l'objet d'une autorisation de la police neuchâteloise.
 Art. 18 1Le raccordement à la centrale de la police neuchâteloise fait l'objet
 d'une autorisation de la police neuchâteloise.
 2
@@ -318,12 +317,12 @@ c) la disposition d'un système de réception d'images confirmant la réalité d
 l'alarme ;
 d) une personne physique se trouvant sur place constate des signes évidents
 d'effraction ou d'agression ;
-2
-
 Lorsqu'un doute subsiste malgré la mise en œuvre de tels moyens, il doit être
 procédé à une reconnaissance humaine et visuelle par l'intermédiaire d'une
 personne intervenant sur place pouvant constater des signes évidents
 d'effraction.
+2
+
 Levée du doute
 par la police
 neuchâteloise
@@ -500,12 +499,10 @@ Art. 36
 Les émoluments applicables en matière d'alarmes sont les suivants :
 
 a) plan d'intervention (selon importance)
-
-200 à 1'500 francs
-
 b) autres décisions prises en application du présent
 arrêté
 
+200 à 1'500 francs
 100 à 300 francs
 
 2
@@ -526,9 +523,9 @@ En cas d'alarme, la police neuchâteloise intervient dans la mesure de ses
 possibilités.
 Recours
 
-Art. 38 1Les décisions prises en application du présent arrêté peuvent faire
-l'objet d'un recours auprès du département de la justice, de la sécurité et de la
-culture (ci-après : le département).
+Art. 386) 1Les décisions prises en application du présent arrêté peuvent faire
+l'objet d'un recours auprès du Département de l’économie, de la sécurité et de
+la culture (ci-après : le département).
 2
 
 Les décisions du département peuvent faire l'objet d'un recours auprès du
@@ -536,7 +533,7 @@ Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19796) est applicable aux décisions rendues en application du présent arrêté.
+19797) est applicable aux décisions rendues en application du présent arrêté.
 
 CHAPITRE 9
 Dispositions finales
@@ -547,25 +544,35 @@ Art. 39 La police neuchâteloise est chargée de l'application du présent arrê
 Abrogation
 
 Art. 40 L'arrêté concernant les dispositifs d'alarme contre les agressions,
-l'effraction et le vol, du 15 janvier 20147), est abrogé.
+l'effraction et le vol, du 15 janvier 20148), est abrogé.
 
+6)
+
+7)
+8)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+RSN 152.130
+FO 2014 N° 3
+
+7
+
+561.13
 Entrée en vigueur
 et publication
 
 Art. 41
+2
 
 1
 
 Le présent arrêté entre en vigueur le 1er juillet 2016.
 
-2
-
 Il sera publié dans la feuille officielle et inséré au recueil de la législation
 neuchâteloise.
-6)
-7)
 
-RSN 152.130
-FO 2014 N° 3
-
-7
+8
