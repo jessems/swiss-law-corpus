@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.30"
 title: "Règlement d'application de la loi fédérale sur les stupéfiants"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62774/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11899"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'application
 de la loi fédérale sur les stupéfiants
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les stupéfiants et les substances psychotropes (LStup),
@@ -43,8 +42,8 @@ Organes d'application
 Autorités
 cantonales
 
-Article premier6) Le Département de la justice, de la sécurité et de la culture
-ainsi que le Département des finances et de la santé sont chargés de
+Article premier6) Le Département de l’économie, de la sécurité et de la
+culture ainsi que le Département des finances et de la santé sont chargés de
 l'application de la loi fédérale sur les stupéfiants, du 3 octobre 1951, et de ses
 ordonnances d'exécution.
 
@@ -56,37 +55,31 @@ Art. 2 Les titres et fonctions cités dans le présent règlement concernent
 indifféremment les femmes et les hommes.
 
 FO 2001 N° 73
-1)
-RS 812.121
-2)
-RSN 800.1
-3)
-RSN 832.10
-4)
-RSN 820.22
-5)
-RSN 354.1
-6)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+1) RS 812.121
+2) RSN 800.1
+3) RSN 832.10
+4) RSN 820.22
+5) RSN 354.1
+6) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
 
 1
 
 804.30
 TITRE II
-Département de la justice, de la sécurité et de la culture
+Département de l’économie, de la sécurité et de la culture
 CHAPITRE PREMIER
 Organisation et compétences
-Département de la
-justice, de la
+Département de
+l’économie, de la
 sécurité et de la
 culture
 
-Art. 3 1Le Département de la justice, de la sécurité et de la culture (ci-après:
-le DJSC) exerce les attributions qui lui sont conférées par l'article 8, alinéas 1
-et 2, de la loi de santé.
+Art. 3 1Le Département de l’économie, de la sécurité et de la culture (ciaprès: le DESC) exerce les attributions qui lui sont conférées par l'article 8,
+alinéas 1 et 2, de la loi de santé.
 2
 
 Il délivre les autorisations prévues aux articles 4 et 14 LStup.
@@ -179,9 +172,9 @@ Utilisation et
 inventaire
 
 Art. 10 1Les médecins-vétérinaires autorisés à tenir une pharmacie privée ont
-l'obligation d'inscrire dans un journal toute quantité de stupéfiants utilisée. Il y
-indiqueront également la quantité administrée ou dispensée dans chaque cas
-ainsi que le nom du propriétaire et de son animal.
+l'obligation d'inscrire dans un journal toute quantité de stupéfiants utilisée. Ils
+y indiqueront également la quantité administrée ou dispensée dans chaque
+cas ainsi que le nom du propriétaire et de son animal.
 2
 
 Ils sont tenus d'établir, au 31 décembre de chaque année, le relevé des
@@ -331,15 +324,6 @@ psychotropes.
 
 Son président est nommé par le Conseil d'Etat.
 
-9)
-10)
-
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-
-5
-
-804.30
 Réunions et
 convocations
 
@@ -349,6 +333,16 @@ Art. 2211)
 
 La commission addictions se réunit, en principe, six fois par an.
 
+9)
+
+Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
+Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
+11) Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
+10)
+
+5
+
+804.30
 2
 
 Elle est également convoquée par son président chaque fois que les
@@ -408,26 +402,23 @@ Contraventions
 Art. 27 Les infractions au présent règlement sont punies des arrêts ou de
 l'amende conformément à l'article 22 LStup.
 
-11)
-
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-13)
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-14)
-RSN 152.150.10
-12)
-
-6
-
-804.30
 Abrogation
 
 Art. 28 Le présent règlement abroge le règlement d'application de la loi
 fédérale sur les stupéfiants, du 6 novembre 198515), ainsi que les directives du
+12)
+
+Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
+Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
+14) RSN 152.150.10
+15) RLN XI 260
+13)
+
+6
+
+804.30
 12 mai 198916) concernant la dispensation de la méthadone dans le traitement
 des personnes dépendantes de la drogue.
-
 Entrée en vigueur
 et publication
 
@@ -442,10 +433,8 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-15)
 16)
 
-RLN XI 260
 Non publié
 
 7
