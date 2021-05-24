@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.621"
 title: "Arrêté concernant l'indemnisation des délégué-e-s chargé-e-s de la surveillance des apprentissages"
 lang: "fr"
-version: "2020-02-27"
-source: "https://www.lexfind.ch/tolv/188082/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222565/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11368"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'indemnisation des délégué-e-s chargé-e-s de
 la surveillance des apprentissages1)
 
 Etat au
-27 mars 2020
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19812);
@@ -116,8 +116,8 @@ objet11).
 Dispositions
 finales
 
-Art. 612) 1Le Département de l'éducation et de la famille est chargé de
-l'application du présent arrêté qui entre en vigueur au 1er mai 2001.
+Art. 612) 1Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent arrêté qui entre en vigueur au 1er mai 2001.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -131,7 +131,9 @@ avec effet au 27 mars 2020
 10) RSN 152.72
 11) RLN XIV 327
 12) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 2
