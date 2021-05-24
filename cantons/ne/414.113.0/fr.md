@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.113.0"
 title: "Règlement d’application de la loi instituant un fonds d’encouragement à la formation professionnelle initiale en mode dual"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182427/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32213"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d’encouragement à la formation professionnelle initiale en
 mode dual (RFFD)
 
 État au
-1er janvier 2020
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -386,9 +386,10 @@ CHAPITRE 4
 Dispositions finales et transitoire
 Exécution
 
-Art. 26 1Le Département de l’éducation et de la famille (ci-après : le
-département) est chargé de l'exécution du présent règlement. Il est l’autorité
-de recours contre les décisions du service, au sens de l’article 24 LFFD.
+Art. 265) 1Le Département de la formation, de la digitalisation et des sports
+(ci-après : le département) est chargé de l'exécution du présent règlement. Il
+est l’autorité de recours contre les décisions du service, au sens de l’article 24
+LFFD.
 Le service des formations postobligatoires et de l’orientation est l’organe
 d’exécution du département.
 2
@@ -399,15 +400,22 @@ transitoire
 Art. 27 1Pour l’année scolaire 2019-2020, les prestations s’élèvent à la moitié
 de celles prévues dans l’annexe 5 du rapport du Conseil d’État au Grand
 Conseil (18.044) à l'appui d’un projet de loi portant modification de la loi sur les
+5)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+
+5
+
+414.113.0
 contributions directes (LCDIR) et d’un projet de loi instituant un fonds
 d’encouragement à la formation professionnelle initiale en mode dual (LFFD),
 du 21 novembre 2018, afin de tenir compte de l’entrée en vigueur de la LFFD
 en cours d’année scolaire, soit :
 a) pour les formations techniques CFC : 2'800 francs ;
-
-5
-
-414.113.0
 b) pour les formations d’employé-e de commerce CFC et d’assistant-e de
 bureau AFP : 1'300 francs ;
 c) pour toutes les professions autres que celle d’employé-e de commerce et
