@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.104"
 title: "Arrêté concernant la reconnaissance des institutions pour enfants atteints de déficience physique ou mentale ou de troubles du comportement"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/58267/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/215590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11019"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ mai
 1982
 
 Arrêté
-concernant la reconnaissance des institutions pour
-enfants atteints de déficience physique ou mentale ou de
-troubles du comportement
+concernant la reconnaissance
+des institutions pour enfants
+atteints de déficience physique ou mentale
+ou de troubles du comportement
 
 Etat au
-er
-1 août 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081), révisée
@@ -40,11 +40,11 @@ déficiences physiques, mentales ou de troubles du comportement et qui leur
 assurent un enseignement en raison de leur impossibilité de fréquenter une
 école publique sont reconnues de plein droit pour l'attribution des subventions
 de l'Etat, au titre de l'instruction publique.
-Art. 2 Les institutions ainsi reconnues au sens de la loi sur l'aide financière
-aux établissements spécialisés pour enfants et adolescents, du 22 novembre
-1967, et du règlement d'exécution de ladite loi, du 1er novembre 1968, ainsi
-que de la loi sur les mesures en faveur des invalides, du 11 décembre 1972, et
-du règlement d'exécution de ladite loi, du 30 avril 1974, sont:
+Art. 2 Les institutions ainsi reconnues au sens de la loi sur l'aide financière aux
+établissements spécialisés pour enfants et adolescents, du 22 novembre 1967,
+et du règlement d'exécution de ladite loi, du 1er novembre 1968, ainsi que de la
+loi sur les mesures en faveur des invalides, du 11 décembre 1972, et du
+règlement d'exécution de ladite loi, du 30 avril 1974, sont:
 a) le Centre pédagogique de Malvilliers;
 b) le Centre pédagogique de Dombresson;
 c) le Centre pédagogique "Les Billodes", au Locle;
@@ -52,30 +52,22 @@ d) la Fondation J. et M. Sandoz, au Locle;
 e) le Centre IMC, à La Chaux-de-Fonds;
 f) l'Institution "Les Pipolets", à Lignières;
 g) les Centres éducatifs "Les Perce-Neige", à Neuchâtel et à La Chaux-deFonds.
-
 RLN VIII 287
-1)
-RSN 410.10; actuellement L du 23 mars 1984
-2)
-RSN 832.10
-3)
-RSN 832.101; actuellement R du 29 mars 1989 (RLN XIV 135)
-4)
-RSN 820.22
-5)
-RSN 820.221; actuellement R du 29 mars 1989 (RLN XIV 148)
+1) RSN 410.10; actuellement L du 23 mars 1984
+2) RSN 832.10
+3) RSN 832.101; actuellement R du 29 mars 1989 (RLN XIV 135)
+4) RSN 820.22
+5) RSN 820.221; actuellement R du 29 mars 1989 (RLN XIV 148)
 
 1
 
 832.104
-Art. 36) 1Le Département de l'éducation et de la famille (ci-après: le
-département) détermine, en vue de chaque année scolaire, le nombre de
-classes desdites institutions et l'état nominatif des titulaires de ces classes qu'il
-prend en considération.
+Art. 36) 1Le Département de la formation, de la digitalisation et des sports (ciaprès: le département) détermine, en vue de chaque année scolaire, le nombre
+de classes desdites institutions et l'état nominatif des titulaires de ces classes
+qu'il prend en considération.
 2
-
-Il fixe les exigences relatives aux titres légaux requis pour l'enseignement
-dans les institutions.
+Il fixe les exigences relatives aux titres légaux requis pour l'enseignement dans
+les institutions.
 Art. 47) La subvention de l'Etat, au taux de 50%, est accordée sur les
 prestations suivantes servies par les institutions précitées en faveur de leur
 personnel enseignant:
@@ -87,8 +79,7 @@ Art. 58)
 Art. 6 Ces institutions sont également mises au bénéfice des dispositions de
 la loi sur l'enseignement primaire concernant le matériel d'enseignement.
 Art. 7 Le département est chargé de l'application du présent arrêté qui entre
-immédiatement en vigueur et abroge toutes dispositions contraires,
-notamment:
+immédiatement en vigueur et abroge toutes dispositions contraires, notamment:
 – l'arrêté du Conseil d'Etat relatif à la reconnaissance des classes du Centre
 pédagogique du Malvilliers, du 16 juillet 1968;
 – l'arrêté du Conseil d'Etat relatif à la reconnaissance des classes du Centre
@@ -111,11 +102,10 @@ législation neuchâteloise.
 
 2
 
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
-er
-Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
-er
-Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 août 2017
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
+Teneur selon A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 er août 2017
+Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1 er août 2017
