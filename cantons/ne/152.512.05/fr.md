@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.512.05"
 title: "Arrêté concernant le groupe de confiance de l'Etat de Neuchâtel"
 lang: "fr"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/58747/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11106"
 format: "pdf"
 ---
@@ -18,14 +18,13 @@ Arrêté
 concernant le groupe de confiance de l'Etat de Neuchâtel
 
 Etat au
-er
-1 août 2017
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'égalité entre femmes et hommes (loi sur l'égalité, LEG),
 du 24 mars 19951);
-vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce (loi
-sur le travail, LTr), du 13 mars 19642);
+vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce (loi sur
+le travail, LTr), du 13 mars 19642);
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19953);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 sécurité et de la culture,
@@ -72,27 +71,24 @@ Le groupe de confiance travaille en toute indépendance.
 
 Il décide de son organisation interne.
 
-3
-
-Fonctionnellement, il est rattaché au chef ou à la cheffe du Département de la
-justice, de la sécurité et de la culture. Administrativement, il est rattaché au
-Service des ressources humaines.
-o
-
-FO 2014 N 14
-1)
-RS 151.1
-2)
-RS 822.11
-3)
-RSN 152.510
-4)
-er
-Teneur selon A du 3 juillet 2017 (FO 2017 N° 27) avec effet au 1 août 2017
+FO 2014 No 14
+1) RS 151.1
+2) RS 822.11
+3) RSN 152.510
+4) Teneur selon A du 3 juillet 2017 (FO 2017 N° 27) avec effet au 1 er août2017. La désignation
+du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31)
+et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et
+de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat.
 
 1
 
 152.512.05
+3
+
+Fonctionnellement, il est rattaché au chef ou à la cheffe du Département de
+l’économie, de la sécurité et de la culture. Administrativement, il est rattaché au
+Service des ressources humaines.
 4
 
 Les titulaires de fonctions publiques qui composent le groupe de confiance
