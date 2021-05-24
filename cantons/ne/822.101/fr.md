@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2016-12-01"
-source: "https://www.lexfind.ch/tolv/57374/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/225954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10857"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi d'introduction de la loi fédérale
 sur les allocations familiales (RELILAFam)
 
 Etat au
-er
-1 décembre 2016
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -35,14 +34,14 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier4) Le Département de l'économie et de l'action sociale est
+Article premier4) Le Département de l’emploi et de la cohésion sociale est
 chargé de l'application de la législation fédérale et cantonale en matière
 d'allocations familiales.
 
 Autorité de
 surveillance
 
-Art. 25) Le secrétariat général du Département de l’économie et de l’action
+Art. 25) Le secrétariat général du Département de l’emploi et de la cohésion
 sociale est chargé de la surveillance des caisses d’allocations familiales
 déployant une activité dans le canton (art. 11 LILAfam).
 
@@ -60,26 +59,17 @@ activité lucrative
 Art. 4 La personne sans activité lucrative au sens de l'article 19 LAFam
 intéressée doit faire valoir son droit auprès de la Caisse cantonale de
 compensation pour allocations familiales.
-
-o
-
-FO 2008 N 57
-1)
-RS 836.2
-2)
-RS 836.21
-3)
-RSN 822.10
-4)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-5)
-er
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013 et A du 23
-er
-novembre 2016 (FO 2016 N° 47) avec effet au 1 décembre 2016
+FO 2008 No 57
+1) RS 836.2
+2) RS 836.21
+3) RSN 822.10
+4) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
+5) Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013 et A du 23
+novembre 2016 (FO 2016 N° 47) avec effet au 1 er décembre 2016
 
 1
 
@@ -158,11 +148,8 @@ laquelle l'employeur ou l'indépendant est affilié le résultat du contrôle de
 
 2
 
-er
-
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-er
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
 
 822.101
 3
@@ -234,14 +221,9 @@ Elles transmettent à la Caisse cantonale de compensation toutes les
 modifications se rapportant à l'affiliation et à la radiation.
 8)
 
-er
-
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-er
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-10)
-er
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
+10) Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
 9)
 
 3
@@ -295,17 +277,11 @@ neuchâteloise.
 
 11)
 
-er
-
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-er
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-13)
-FO 1997 N° 96
-14)
-RLN IX 287
-15)
-FO 1997 N° 98
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 er janvier 2013
+13) FO 1997 N° 96
+14) RLN IX 287
+15) FO 1997 N° 98
 12)
 
 4
