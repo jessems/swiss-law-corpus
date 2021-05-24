@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.4"
 title: "Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/206467/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/207723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12432"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ type Economie, modèle 3+1 (concentré) en école à plein
 temps
 
 Etat au
-1er mars 2021
+25 mai 2021
 
 La cheffe du Département de l'éducation et de la famille,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
@@ -420,7 +420,7 @@ le cursus de formation à la maturité.
 Répétition
 d'une année
 
-Art. 26 1La répétition d'une année ne peut intervenir qu'une seule fois durant
+Art. 267) 1La répétition d'une année ne peut intervenir qu'une seule fois durant
 le cursus de formation, à l'exception de la troisième année qui peut être répétée
 une fois.
 2
@@ -431,9 +431,13 @@ des résultats très nettement insuffisants. La direction, sur préavis du conse
 classe, se prononce sur chaque cas.
 3
 
-La répétition porte sur deux semestre au minimum et il n'est tenu compte
-d'aucun acquis, à l'exception des notes d'examen et des notes suffisantes de
-branches dont l'enseignement est terminé.
+La répétition porte sur deux semestres minimum et il n'est tenu compte d'aucun
+acquis.
+4
+
+Les notes des examens anticipés, celles attribuées au travail interdisciplinaire
+centré sur un projet (TIP) et les notes de branches dont l’enseignement s’est
+terminé, restent acquises, même si elles sont insuffisantes.
 Exclusion
 de la filière
 
@@ -457,15 +461,19 @@ de longue durée) en entreprise doit être effectué.
 
 Le stage de longue durée a pour objectif de permettre d'acquérir les
 compétences pratiques liées à l'obtention du CFC.
-Lieu de stage de
-longue durée
+
+7)
 
 6
 
-Art. 30 1Le stage de longue durée se déroule dans une entreprise au bénéfice
-d'une autorisation de former au sens de la loi sur la formation professionnelle.
+Teneur selon A du 21 mai 2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
 
 414.110.15.4
+Lieu de stage de
+longue durée
+
+Art. 30 1Le stage de longue durée se déroule dans une entreprise au bénéfice
+d'une autorisation de former au sens de la loi sur la formation professionnelle.
 2
 
 Il peut se dérouler dans un autre canton, voire à l'étranger, sous certaines
@@ -553,6 +561,9 @@ Français
 
 note d'examen et note d'école
 
+7
+
+414.110.15.4
 - branche 2
 
 Allemand ou
@@ -566,9 +577,6 @@ Anglais
 
 note d'examen et note d'école
 
-7
-
-414.110.15.4
 - branche 4
 
 ICA
@@ -635,7 +643,7 @@ interdisciplinaire
 
 note d'école (TIB) et note du TIP
 
-Art. 377) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 378) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
 2
 
@@ -649,13 +657,17 @@ dossier et de sa présentation orale.
 4
 
 La note du TIB correspond à la moyenne de deux semestres comprenant
-chacun deux travaux en filière maturité intégrée et la moyenne des travaux sur
-l'année en filière maturité post-CFC.
+chacun deux travaux en filière maturité intégrée, la moyenne de trois travaux en
+filière maturité post-CFC en un an et de quatre travaux en filière maturité postCFC en deux ans.
+Si le dossier relatif au TIP n’est pas remis, ne l’est qu’après le délai imparti ou
+est entaché de manquements, l'accès à l'examen oral est refusé et le TIP est
+sanctionné par la note 1.0.
 5
 
-Le dossier relatif au TIP remis après le délai imparti est sanctionné par la note
-1.0. S'il n'est pas du tout rendu, l'accès à l'examen oral est refusé et le TIP est
-sanctionné par la note 1.0.
+En cas de retard ou d’absence injustifiée à la soutenance orale, il est attribué
+zéro point à cette partie de l’examen.
+6
+
 Note d'école
 
 Art. 38 1Les notes d'école CFC et MP correspondent à la moyenne de toutes
@@ -664,6 +676,14 @@ les moyennes semestrielles obtenues dans chaque branche.
 
 Elles sont arrondies au demi-point ou à l'entier.
 
+8)
+
+8
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016 et A du 21 mai
+2021 (FO 2021 N° 21 et FO 2021 N° 22) avec effet au 1er mai 2021
+
+414.110.15.4
 Note d'examen
 
 Art. 39 1La note d'examen dans les branches CFC est arrondie au demi-point
@@ -673,14 +693,6 @@ ou à l'entier.
 La note d'examen dans les branches MP est arrondie pour l'examen oral et écrit
 au demi-point ou à l'entier. La moyenne d'examen est également arrondie au
 demi-point ou à l'entier.
-
-7)
-
-8
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
-
-414.110.15.4
 Admission à
 l'examen
 
@@ -705,7 +717,7 @@ Les élèves qui se présentent pour la 3e fois au CFC sont admis en tant que
 candidats libres. Ils sont soumis à une taxe d'examen.
 Manquements
 
-Art. 418) 1En cas d'indiscipline ou de manquement grave durant un examen
+Art. 419) 1En cas d'indiscipline ou de manquement grave durant un examen
 (telles que fraude ou tentative de fraude), dans des branches menant au CFC
 et à la maturité professionnelle, les candidat-e-s sont exclu-e-s des procédures
 de qualification menant aux deux titres. Le renvoi est considéré comme un échec
@@ -717,7 +729,7 @@ procédure de qualification, la note de 1.0 est attribuée à l’épreuve conce
 Notes de CFC et
 MP
 
-Art. 429)
+Art. 4210)
 suit:
 
 1
@@ -746,6 +758,10 @@ pondérée 2 fois arrondie
 au demi-point ou à l'entier
 
 b) partie scolaire:
+
+9)
+10)
+
 - branche 1
 
 Français
@@ -773,6 +789,12 @@ ICA
 
 moyenne arrondie au dixième
 
+Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+
+9
+
+414.110.15.4
 - branche 5
 
 E&S1
@@ -795,16 +817,6 @@ moyenne arrondie au dixième
 3
 
 Pour la MP, les branches suivantes sont prises en compte:
-
-8)
-9)
-
-Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
-
-9
-
-414.110.15.4
 - Français
 - Allemand ou Italien
 - Anglais
@@ -869,19 +881,20 @@ Art. 46 Pour obtenir la MP, les candidats doivent remplir les conditions
 cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) obtenir dans les branches de MP:
-– une moyenne générale égale ou supérieure à 4.0;
-– pas plus de deux moyennes de branches inférieures à 4.0;
-– une somme des écarts entre les moyennes de branche insuffisantes et la
-note 4.0 inférieure ou égale à 2.0.
-
-Mention
 
 10
 
 414.110.15.4
+– une moyenne générale égale ou supérieure à 4.0;
+– pas plus de deux moyennes de branches inférieures à 4.0;
+– une somme des écarts entre les moyennes de branche insuffisantes et la
+note 4.0 inférieure ou égale à 2.0.
+Mention
+
 Art. 47 La mention "Très bien" est décernée aux candidats obtenant le
 certificat de maturité avec une moyenne générale de 5.5 au moins et la mention
 "Bien" à ceux dont la moyenne générale est de 5.0 au moins.
+
 Articulation CFC
 et MP
 
@@ -954,15 +967,14 @@ c) la note d'école (TIB) est prise en compte si elle est suffisante.
 Si une personne suit l'enseignement pendant au moins deux semestres en vue
 de répéter l'examen final, seules les nouvelles notes d'école comptent dans le
 calcul des notes.
+11
+
+414.110.15.4
 5
 
 Lorsque la personne ne suit pas d'enseignement, seule compte la note
 d'examen. Dans les branches du domaine complémentaire, un examen
 particulier doit être passé.
-
-11
-
-414.110.15.4
 Diplôme
 international de
 langue
@@ -975,10 +987,10 @@ CHAPITRE 7
 Dispositions finales
 Recours
 
-Art. 52 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
-selon la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197910).
+Art. 5211) Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de la formation, de la
+digitalisation et des sports, selon la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 197912).
 
 Entrée en vigueur
 
@@ -993,8 +1005,13 @@ règlement. Ils seront considérés comme répétants.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
 de la législation neuchâteloise.
 
-10)
+11)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21),
+avec effet immédiat.
+12) RSN 152.130
 
 12
-
-RSN 152.130
