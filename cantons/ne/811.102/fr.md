@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.102"
 title: "Arrêté concernant la durée hebdomadaire du travail des apprentis"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/55963/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10538"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la durée hebdomadaire du travail
 des apprentis
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 considérant le fait que dans certaines entreprises du canton les apprentis sont
@@ -43,8 +42,8 @@ fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 ma
 Art. 2 Les clauses des contrats d'apprentissage qui mentionnent une durée
 hebdomadaire du travail supérieure à celle fixée à l'article premier sont sans
 effet.
-Art. 32) Le Département de l'éducation et de la famille est chargé de
-l'application du présent arrêté.
+Art. 32) Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent arrêté.
 Art. 4
 
 1
@@ -57,12 +56,11 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 RLN XIV 210
-1)
-RS 822.11
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+1) RS 822.11
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
