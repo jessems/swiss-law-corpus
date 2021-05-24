@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "810.40"
 title: "Règlement concernant l'office cantonal de conciliation en matière de conflits collectifs du travail"
 lang: "fr"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/57059/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226214/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10799"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'office cantonal de conciliation
 en matière de conflits collectifs du travail
 
 Etat au
-er
-1 octobre 2014
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 30, 31, 33, 34 et 35 de la loi fédérale sur le travail dans les
@@ -50,11 +49,11 @@ plusieurs employeurs ou leurs associations d’une part et les syndicats ou des
 groupes de travailleurs d’autre part concernant les conditions de travail, les
 licenciements collectifs, l'élaboration, l'application et l'interprétation d'une
 convention collective de travail.
+Le Département de l’emploi et de la cohésion sociale (ci-après: le
+département) peut, dans le même domaine d’activité, charger l’office de
+conciliation d’autres tâches.
 3
 
-Le Département de l’économie et de l'action sociale (ci-après: le département)
-peut, dans le même domaine d’activité, charger l’office de conciliation d’autres
-tâches.
 Exceptions
 a) organes privés
 de conciliation
@@ -68,19 +67,14 @@ b) droit public
 
 Art. 4 Le présent règlement n'est pas applicable lorsque les rapports de
 travail relèvent du droit public.
-
-o
-
-FO 2010 N
-1)
-RS 821.41
-2)
-RSN 813.10
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2010 No
+1) RS 821.41
+2) RSN 813.10
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
@@ -156,7 +150,6 @@ permanents, soit le président ou le vice-président et deux membres;
 b) lorsque plus de dix travailleurs sont intéressés: les membres permanents,
 deux assesseurs employeurs et deux assesseurs travailleurs; dans les cas
 importants, à la demande des intéressés, des assesseurs non permanents
-peuvent être désignés;
 4)
 5)
 
@@ -166,6 +159,7 @@ RS 821.42
 RS 822.14
 
 810.40
+peuvent être désignés;
 c) en matière de conciliation, le président peut, selon l'opportunité, réduire
 l'effectif de l'office de conciliation qui doit cependant comporter au minimum
 trois membres permanents; avec l'accord des parties, il en va de même en
@@ -203,18 +197,17 @@ Art. 17 1Le secrétariat de l'office de conciliation est assuré par le secréta
 général du département. En particulier, un membre dudit secrétariat assume
 les tâches administratives lors des séances de l’office de conciliation et en vue
 de la préparation de celles-ci.
-2
-
 En outre, le secrétariat réunit et met à la disposition de l’office de conciliation
 tous renseignements et documentations nécessaires à sa tâche.
+2
+
 Locaux
 
 Art. 18 1Le département met à disposition de l’office de conciliation les locaux
 nécessaires.
-2
-
 Lorsqu’elles en sont requises, les communes mettent à disposition de l’office
 de conciliation les locaux nécessaires.
+2
 
 CHAPITRE 3
 Procédure
@@ -225,14 +218,11 @@ Art. 19 1L'office de conciliation, respectivement son secrétariat, doit être a
 sans délai de tout conflit déclaré ou imminent. Cette obligation incombe à
 quiconque est concerné par un conflit collectif de travail. L’office de conciliation
 peut également intervenir à la demande du département ou encore d’office. Le
-
 6)
 7)
 8)
 
-er
-
-Teneur selon A du 15 août 2014 (FO 2014 N° 34) avec effet au 1 octobre 2014
+Teneur selon A du 15 août 2014 (FO 2014 N° 34) avec effet au 1 er octobre 2014
 RSN 151.10
 RSN 161.1
 
@@ -241,17 +231,17 @@ RSN 161.1
 810.40
 cas échéant, l’office de conciliation peut fixer un délai aux parties pour prendre
 position.
-2
-
 La saisine s’opère par une requête écrite et motivée de l’une des parties
 intéressée à un conflit collectif ou de leurs associations. La requête contient
 des conclusions.
-3
+2
 
 Le président peut, seul dans un premier temps, tenter d’obtenir un accord
 entre les parties. A cet effet, il les convoque à un entretien informel. En cas
 d’accord, un procès-verbal est signé par les parties et le président. En cas
 d’échec, les parties sont convoquées devant l’office de conciliation.
+3
+
 Prise de position
 
 Art. 20 Lorsque l’office de conciliation est saisi d’une requête, le président en
@@ -282,11 +272,11 @@ dispose de deux tours de paroles.
 Il peut procéder à toutes mesures d'instruction utiles. Au besoin, une nouvelle
 séance est fixée, à brève échéance. En tous les cas, l’instruction doit être
 simple et rapide.
-3
-
 La conciliation est tentée une fois l’instruction menée. Au préalable, l’office de
 conciliation peut se retirer pour délibérer, après avoir entendu les parties. Ses
 décisions sont prises à huis clos, à la majorité des voix.
+3
+
 En cas d'accord
 
 Art. 24 Si un accord intervient, son contenu est consigné dans un procèsverbal signé par l'office de conciliation et par les parties.
@@ -312,9 +302,7 @@ constatant qu'elles se soumettent à l'arbitrage de l'office, spécifiant les
 
 4
 
-er
-
-Teneur selon A du 15 août 2014 (FO 2014 N° 34) avec effet au 1 octobre 2014
+Teneur selon A du 15 août 2014 (FO 2014 N° 34) avec effet au 1 er octobre 2014
 RS 272
 
 810.40
@@ -348,14 +336,14 @@ pour présenter un exposé succinct de leurs motifs et pour produire à l'appui
 tous actes, documents et pièces utiles. Les parties sont entendues. L’office
 peut procéder à toutes mesures d’instruction nécessaires à la vérification des
 faits et circonstances du litige.
-2
-
 L’instruction terminée, chacune des parties peut développer sa position
 oralement, éventuellement par écrit si l’importance de la cause le justifie. Dans
 ce dernier cas, un délai est fixé par l’office de conciliation.
-3
+2
 
 L’office de conciliation siège et délibère en présence de tous ses membres.
+
+3
 
 Sentence
 
@@ -414,10 +402,10 @@ sociale
 ont l’obligation de sauvegarder la paix du travail et de s’abstenir de toute
 
 mesure de coercition ou de rétorsion.
-2
-
 L’office de conciliation prend acte des violations de la paix du travail et peut
 les rendre publiques si la partie fautive ne renonce pas à son comportement.
+2
+
 Obligation de
 garder le secret
 
@@ -436,10 +424,9 @@ procédure
 
 Art. 38 1La conciliation, l'arbitrage et les propositions d'arrangement sont
 sans frais à l'égard des parties. Il n’est pas alloué de dépens.
-2
-
 Toutefois, en cas de témérité ou d’usage de procédés de mauvaise foi, des
 frais et des dépens peuvent être mis à la charge de la partie fautive.
+2
 
 CHAPITRE 4
 Pénalités et dispositions finales
@@ -450,11 +437,11 @@ Art. 39 1Celui qui ne respecte pas une décision de l’office de conciliation o
 viole une prescription du présent règlement, notamment en cas de retard,
 défaut de comparution ou de méconduite à une séance, est passible de
 l'amende jusqu'à 3.000 francs.
-2
-
 La sanction est prononcée par l’office de conciliation en ce qui concerne les
 parties et par le président en ce qui concerne ses membres. Les voies de
 recours sont celles prévues par le code de procédure civile.
+2
+
 Abrogation
 
 Art. 40 L'arrêté concernant l'institution d'un office cantonal de conciliation en
