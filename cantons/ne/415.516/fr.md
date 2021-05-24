@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.516"
 title: "Arrêté concernant les formatrices et formateurs d'adultes des établissements scolaires et institutions formatrices actifs dans la formation professionnelle"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/194338/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10985"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant les formatrices et formateurs d'adultes des
 dans la formation professionnelle
 
 Etat au
-1er janvier 2021
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle (LFP), du 22 février 20051);
@@ -154,10 +154,10 @@ peut être appliquée.
 
 2
 
-Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 Teneur selon A du 30 novembre 2016 (FO 2016 N° 48) avec effet au 1 er janvier 2017
 Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1 er janvier 2021
-Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1er janvier 2021
+Teneur selon A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1 er janvier 2021
 Teneur selon A du 5 décembre 2016 (FO 2016 N° 50) avec effet au 1 er janvier 2017
 
 415.516
@@ -167,12 +167,7 @@ professionnelle
 Art. 10 Le FA est assuré contre les conséquences économiques de la retraite,
 du décès et de l'invalidité par l'institution de prévoyance qui couvre le personnel
 de la fonction publique.
-
-Frais de
-remplacement
-
-Art. 11 Le FA fait d'office partie de la Caisse cantonale de remplacement du
-personnel des établissements d'enseignement public, du 2 octobre 196810).
+Art. 1110)
 
 Renvoi à d’autres
 dispositions
@@ -208,8 +203,8 @@ Exécution, entrée
 en vigueur et
 publication
 
-Art. 1512) 1Le Département de l'éducation et de la famille est chargé de
-l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
+Art. 1512) 1Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -217,11 +212,13 @@ neuchâteloise.
 
 10)
 
-RSN 410.423.1
+Abrogé par A du 26 juin 2017 (FO 2017 N° 26) avec effet au 1er août 2017
 FO 1999 N° 95
 12) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 11)
 
 3
