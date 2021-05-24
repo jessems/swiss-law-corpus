@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "542.1"
 title: "Arrêté sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/56220/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10582"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 sur l'approvisionnement économique du pays
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'approvisionnement économique du pays (LAP), du 8
@@ -60,21 +59,13 @@ c) instruire les cadres des administrations cantonale et communales;
 d) proposer au Conseil d’Etat les mesures propres à améliorer
 l’approvisionnement économique du canton en biens d’importance vitale et
 les conditions d’application sur les plans social, administratif et financier;
-o
-
-FO 2002 N 95
-1)
-RS 531
-2)
-RS 531.02
-3)
-RSN 152.100
-4)
-Teneur selon A du 5 décembre 2005 (FO 2005 N° 95)
-5)
-RSN 521.1
-6)
-Teneur selon A du 5 décembre 2005 (FO 2005 N° 95)
+FO 2002 No 95
+1) RS 531
+2) RS 531.02
+3) RSN 152.100
+4) Teneur selon A du 5 décembre 2005 (FO 2005 N° 95)
+5) RSN 521.1
+6) Teneur selon A du 5 décembre 2005 (FO 2005 N° 95)
 
 1
 
@@ -119,12 +110,12 @@ délégué cantonal à l’approvisionnement économique du pays.
 
 Il coordonne les activités des différents responsables de domaine et convoque
 l’OCAE au moins une fois par année ou selon les besoins.
-3
-
 Il est membre de l’état-major civil de conduite (EMCD) de l’organisation
 d’intervention et de conduite en cas de catastrophe et dans des situations
 extraordinaires pouvant aller jusqu’à l’état de nécessité (ORCAN) et assure
 l’échange de renseignements.
+3
+
 Responsables de
 domaine
 
@@ -187,11 +178,11 @@ Communes
 
 Art. 12 1L’organisation de l’approvisionnement économique du pays au
 niveau communal relève de la compétence des communes.
-2
-
 Les communes informent l’OCAE de la forme d’organisation donnée à leur
 office communal de l’approvisionnement économique du pays et des
 changements intervenus.
+2
+
 2. Exécution des
 tâches
 
@@ -242,8 +233,8 @@ Art. 13, al. 210)
 Exécution et
 entrée en vigueur
 
-Art. 1911) Le Département de l’économie et de l'action sociale est chargé de
-l’exécution du présent arrêté qui entre en vigueur le 1er janvier 2003.
+Art. 1911) Le Département de l’économie, de la sécurité et de la culture est
+chargé de l’exécution du présent arrêté qui entre en vigueur le 1er janvier 2003.
 
 Publication
 
@@ -254,11 +245,11 @@ Recueil systématique de la législation neuchâteloise.
 
 RSN 561.20
 Texte inséré dans ledit A
-11)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+11) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 10)
 
 4
