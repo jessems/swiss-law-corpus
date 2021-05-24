@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.1"
 title: "Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel"
 lang: "fr"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/54486/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/218958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10239"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant le montant de la finance d'inscription perçue
 par l'Université de Neuchâtel
 
 Etat au
-er
-1 août 2014
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 65, alinéa 6, de la loi sur l'Université, du 5 novembre 20021);
@@ -64,24 +63,21 @@ diplômes ou certificats de 3e cycle.
 
 Les taxes de cours pour les étudiants en formation continue ou permanente
 font l'objet d'une réglementation particulière adoptée par le rectorat et
-sanctionnée par le Département de l'éducation et de la famille.
 
-o
-
-FO 2004 N 15
-1)
-RSN 416.10
-2)
-RSN 416.101
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2004 No 15
+1) RSN 416.10
+2) RSN 416.101
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 416.101.1
+sanctionnée par le Département de la formation, de la digitalisation et des
+sports.
 Taxe d'auditeur
 
 Art. 4 Les étudiants auditeurs s'acquittent d'une taxe annuelle de 100 francs
@@ -128,7 +124,5 @@ neuchâteloise.
 
 2
 
-er
-
-Introduit par A du 27 novembre 2013 (FO 2013 N° 48) avec effet au 1 août 2014
+Introduit par A du 27 novembre 2013 (FO 2013 N° 48) avec effet au 1 er août 2014
 FO 1998 N° 72
