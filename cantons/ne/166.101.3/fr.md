@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101.3"
 title: "Règlement organique du Conseil notarial"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54205/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10190"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 organique du Conseil notarial
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil notarial,
 vu l'article 2 du règlement d'exécution de la loi sur le notariat, du 22 décembre
@@ -35,7 +34,7 @@ Article premier2) 1Le président étant désigné par le Conseil d'Etat, le Cons
 notarial (ci-après: le Conseil) nomme son vice-président et son secrétaire.
 2
 
-Avec l'accord du Département de la justice, de la sécurité et de la culture (ciaprès: le département), le secrétaire peut être désigné hors des membres du
+Avec l'accord du Département de l’économie, de la sécurité et de la culture (ciaprès: le département), le secrétaire peut être désigné hors des membres du
 Conseil. Sa rémunération est alors fixée par le département.
 Empêchement
 durable d'un
@@ -47,9 +46,9 @@ le Conseil d'Etat à désigner un membre suppléant.
 
 Convocation
 
-Art. 3 Le Conseil est convoqué par le président ou par le vice-président, soit
-à des séances ordinaires dont les dates ont été déterminées à l'avance, soit,
-selon les circonstances, à des séances extraordinaires.
+Art. 3 Le Conseil est convoqué par le président ou par le vice-président, soit à
+des séances ordinaires dont les dates ont été déterminées à l'avance, soit, selon
+les circonstances, à des séances extraordinaires.
 
 Séances
 
@@ -75,27 +74,23 @@ Art. 5 Le Conseil prend ses décisions à la majorité absolue de ses membres.
 b) par voie de
 circulation
 
-Art. 6 Le Conseil peut prendre une décision par voie de circulation pour
-autant qu'aucun membre ne s'y oppose et qu'elle réunisse l'unanimité des voix.
+Art. 6 Le Conseil peut prendre une décision par voie de circulation pour autant
+qu'aucun membre ne s'y oppose et qu'elle réunisse l'unanimité des voix.
 
 Compétences
-
-Art. 7 1Le président expédie les affaires courantes avec le secrétaire. Celui-ci
-informe les membres du Conseil au plus tard lors de sa prochaine séance.
-o
-
-FO 1999 N 13
-1)
-RSN 166.101
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 1999 No 13
+1) RSN 166.101
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 166.101.3
+Art. 7 1Le président expédie les affaires courantes avec le secrétaire. Celui-ci
+informe les membres du Conseil au plus tard lors de sa prochaine séance.
 2
 
 Toutes questions de principe et toutes questions dont la solution pourrait
@@ -123,11 +118,12 @@ Un membre du Conseil peut demander que son opinion soit verbalisée.
 
 3
 
-Les décisions prises par voie de circulation sont relatées dans le procèsverbal de la séance suivante.
+Les décisions prises par voie de circulation sont relatées dans le procès-verbal
+de la séance suivante.
 4
 
-Les procès-verbaux, visés par le président, sont communiqués au
-département.
+Les procès-verbaux, visés par le président, sont communiqués au département.
+
 Rapport annuel
 
 Art. 10 Au début de chaque année, le Conseil établit son rapport annuel et le
@@ -209,8 +205,8 @@ mesures utiles, et spécialement celles qu'il estime de nature à sauvegarder
 l'intérêt du public.
 Mesures
 
-Art. 19 Le Conseil peut, notamment, ordonner une
-complémentaire ou formuler des propositions au département.
+Art. 19 Le Conseil peut, notamment, ordonner une inspection complémentaire
+ou formuler des propositions au département.
 
 Dénonciation
 
@@ -221,11 +217,8 @@ Dans les cas graves, il est tenu de le faire.
 
 Information
 
-Art. 21 1Dans tous les cas, le Conseil informe le notaire inspecté du résultat
-de l'inspection et des mesures qu'il prend.
-
-inspection
-
+Art. 21 1Dans tous les cas, le Conseil informe le notaire inspecté du résultat de
+l'inspection et des mesures qu'il prend.
 2
 
 Il peut lui transmettre le rapport d'inspection, avec ou sans recommandations.
@@ -246,8 +239,8 @@ CHAPITRE 3
 Contrôle financier (art. 22 LN)
 Organisation
 
-Art. 22 1Le contrôle financier des activités professionnelles des notaires et
-des fonds qui leur sont confiés est effectué, dans chaque étude, par l'organe
+Art. 22 1Le contrôle financier des activités professionnelles des notaires et des
+fonds qui leur sont confiés est effectué, dans chaque étude, par l'organe
 indépendant qu'elle aura choisi selon l'article 3 RELN (ci-après: le contrôleur).
 2
 
@@ -283,7 +276,6 @@ Le but du contrôle est de déterminer:
 – si le notaire est solvable ou pas,
 – s'il est en mesure de restituer promptement tous fonds et dépôts qui lui ont
 été confiés, de quelque nature qu'ils soient.
-
 3)
 
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50), approuvé par A du Conseil d'Etat du
@@ -322,9 +314,9 @@ mois à l'avance.
 Le contrôle sans
 préavis
 
-Art. 28 Si le Conseil a des raisons de penser qu'un notaire n'est pas en
-mesure de tenir ses engagements, il peut ordonner, d'urgence s'il y a lieu, un
-contrôle sans préavis.
+Art. 28 Si le Conseil a des raisons de penser qu'un notaire n'est pas en mesure
+de tenir ses engagements, il peut ordonner, d'urgence s'il y a lieu, un contrôle
+sans préavis.
 
 Exécution du
 contrôle
@@ -347,10 +339,10 @@ financiers et leur comptabilisation, ainsi que la tenue à jour des comptes
 individuels.
 2
 
-Il s'assure de la concordance entre la comptabilité et la situation de fait,
-compte tenu des chevauchements, des comptes de caisse, de chèques
-postaux, de banques, ainsi que des soldes bancaires en relation avec des
-actifs gérés pour le compte d'autrui et des dettes envers les clients.
+Il s'assure de la concordance entre la comptabilité et la situation de fait, compte
+tenu des chevauchements, des comptes de caisse, de chèques postaux, de
+banques, ainsi que des soldes bancaires en relation avec des actifs gérés pour
+le compte d'autrui et des dettes envers les clients.
 3
 
 Il exige toutes pièces justificatives, ainsi qu'une attestation signée du notaire
@@ -358,26 +350,25 @@ certifiant l'intégralité et la sincérité de tous actifs, fonds déposés, en
 et dépôts quelconques.
 Limite du contrôle
 
-Art. 31 En règle générale, le contrôleur met fin à ses investigations dès
-l'instant où il est en mesure de conclure à la solvabilité ou à l'insolvabilité du
-notaire et à sa capacité de restituer promptement les fonds et dépôts qui lui ont
-été confiés.
+Art. 31 En règle générale, le contrôleur met fin à ses investigations dès l'instant
+où il est en mesure de conclure à la solvabilité ou à l'insolvabilité du notaire et à
+sa capacité de restituer promptement les fonds et dépôts qui lui ont été confiés.
 
 Rapport
 
-Art. 32 1Le contrôleur transmet immédiatement son rapport au notaire
-contrôlé et au Conseil.
+Art. 32 1Le contrôleur transmet immédiatement son rapport au notaire contrôlé
+et au Conseil.
 2
 
 Si le rapport conclut que le notaire est insolvable, ou que sa solvabilité est
 douteuse, ou qu'il n'est pas en mesure de restituer promptement les dépôts qui
 lui ont été confiés, ou encore qu'il a placé les fonds de ses clients dans une
+affaire qu'il domine juridiquement ou économiquement, le Conseil, après avoir
+entendu l'intéressé, prend sans tarder toutes mesures adéquates.
 
 4
 
 166.101.3
-affaire qu'il domine juridiquement ou économiquement, le Conseil, après avoir
-entendu l'intéressé, prend sans tarder toutes mesures adéquates.
 Conservation
 
 Art. 33 Le rapport de contrôle est conservé durant 10 ans auprès du Conseil.
@@ -393,10 +384,10 @@ Entrée en vigueur
 
 Art. 35 Le présent règlement organique entre en vigueur dès son approbation
 par le Conseil d'Etat.
-Règlement approuvé par arrêté du Conseil d'Etat, du 10 février 19994), entré
-en vigueur le même jour.
-Dans sa teneur du 14 décembre 2011, les modifications ont été approuvées
-par arrêté du Conseil d'Etat, du 14 décembre 20115).
+Règlement approuvé par arrêté du Conseil d'Etat, du 10 février 19994), entré en
+vigueur le même jour.
+Dans sa teneur du 14 décembre 2011, les modifications ont été approuvées par
+arrêté du Conseil d'Etat, du 14 décembre 20115).
 
 4)
 5)
