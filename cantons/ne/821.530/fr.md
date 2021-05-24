@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.530"
 title: "Règlement relatif au permis de conducteur de machines de travail (permis de machiniste)"
 lang: "fr"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/63927/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226234/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12215"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif au permis de conducteur de machines de travail
 (permis de machiniste)
 
 Etat au
-er
-1 octobre 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le permis de conducteur de machines de travail (permis de
@@ -31,7 +30,7 @@ arrête:
 Autorités
 compétentes
 
-Article premier2) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la législation relative aux
+Article premier2) 1Le Département de l’emploi et de la cohésion sociale (ciaprès: le département) est chargé de l'application de la législation relative aux
 permis de machinistes.
 2
 
@@ -65,20 +64,13 @@ la législation fédérale sur la circulation routière.
 
 Les modalités relatives aux permis de la catégorie grues (K) sont réglées par
 la législation fédérale applicable en la matière.
-o
-
-FO 2009 N 21
-1)
-RSN 821.53
-2)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013, modifié par A du 3 mai 2017
-er
-(FO 2017 N° 18) avec effet au 1 mai 2017 et A du 25 septembre 2017 (FO 2017 N° 39)
-er
-avec effet au 1 octobre 2017
+FO 2009 No 21
+1) RSN 821.53
+2) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'État, du
+26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N°
+21), avec effet immédiat.
 
 1
 
@@ -157,11 +149,8 @@ comprend:
 
 2
 
-er
-
-Introduit par A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
-er
-Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
+Introduit par A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
 
 821.530
 a) un cours de formation de base de 24 périodes, suivi d'un test;
@@ -241,19 +230,12 @@ l'article 5 de la loi concernant le permis de conducteur de machines de travail,
 
 9)
 
-er
-
-Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
-er
-Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
-er
-Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017 et A du 25
-er
-septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
-er
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 mai 2017
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
+Teneur selon A du 25 septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 25
+septembre 2017 (FO 2017 N° 39) avec effet au 1 er octobre 2017
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017
 
 3
 
@@ -274,10 +256,10 @@ Art. 1110) 1Les décisions rendues par la commission paritaire de formation en
 vertu des articles 3, alinéa 2; 4, alinéa 3; 5, alinéa 2, doivent respecter les
 dispositions de la loi sur la procédure et la juridiction administratives (LPJA),
 du 27 juin 197911).
+Elles peuvent faire l'objet d'un recours auprès du Département de l’emploi et
+de la cohésion sociale.
 2
 
-Elles peuvent faire l'objet d'un recours auprès du Département de l'économie
-et de l'action sociale.
 3
 
 Les décisions de l'ORCT peuvent faire l'objet d'un recours auprès du
@@ -323,14 +305,8 @@ neuchâteloise.
 
 10)
 
-Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1
-er
-septembre 2017 (FO 2017 N° 39) avec effet au 1 octobre 2017
-11)
-RSN 152.130
+Teneur selon A du 3 mai 2017 (FO 2017 N° 18) avec effet au 1 er mai 2017 et A du 25
+septembre 2017 (FO 2017 N° 39) avec effet au 1er octobre 2017
+11) RSN 152.130
 
 4
-
-er
-
-mai 2017 et A du 25
