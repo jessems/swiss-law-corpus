@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.201"
 title: "Règlement d'exécution de la loi sur l'appui au développement touristique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59632/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226295/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11288"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'exécution de la loi sur l'appui au développement
 touristique (RELTour)
 
 Etat au
-er
-1 janvier 2015
+25 mai 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'appui au développement touristique (LTour), du 18 février 20141);
@@ -29,15 +28,16 @@ de l'action sociale,
 arrête:
 
 Département de
-l'économie et de
-l'action sociale
+l'économie, de la
+sécurité et de la
+culture
 
-Article premier 1Le Département de l'économie et de l'action sociale (DEAS)
-est le département compétent pour traiter les affaires du tourisme.
-2
-
+Article premier2) 1Le Département de l’économie, de la sécurité et de la
+culture (DESC) est le département compétent pour traiter les affaires du
+tourisme.
 Il définit et met en œuvre la politique d'appui au développement touristique.
 
+2
 3
 
 Il est notamment chargé de:
@@ -67,22 +67,24 @@ fournit un appui à des projets initiés dans le domaine du tourisme. Il a
 notamment pour tâches de:
 a) faciliter les actions, encourager les investissements et coordonner l'activité
 des différents acteurs du tourisme;
-b) instruire les dossiers tendant à obtenir une participation financière des fonds
-cantonaux et confédéraux de promotion de l'économie touristique;
-c) préaviser et, dans la mesure où il en reconnaît le bien fondé, faciliter et
-appuyer toute demande de soutien.
-o
-
-FO 2014 N 51
-1)
-RSN 933.20
+FO 2014 No 51
+1) RSN 933.20
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 933.201
+b) instruire les dossiers tendant à obtenir une participation financière des fonds
+cantonaux et confédéraux de promotion de l'économie touristique;
+c) préaviser et, dans la mesure où il en reconnaît le bien fondé, faciliter et
+appuyer toute demande de soutien.
 Service
 
-Art. 2 Le service de l'économie (NECO) est l'organe d'exécution du DEAS.
+Art. 2 Le service de l'économie (NECO) est l'organe d'exécution du DESC.
 
 Département du
 développement
@@ -106,7 +108,7 @@ association
 professionnelles
 
 Art. 4 1Les communes sont associées à la définition de la politique de
-développement du tourisme du canton. Elles collaborent avec le DEAS et le
+développement du tourisme du canton. Elles collaborent avec le DESC et le
 DDTE pour toute question ayant trait à leur développement territorial et à
 l'implantation sur leur territoire d'infrastructures touristiques.
 2
@@ -130,7 +132,7 @@ a) tâches
 Art. 6 Dans le cadre de ses attributions, l'association Tourisme neuchâtelois
 est chargée de l'accueil, du développement de l'offre et du confort de l'hôte;
 elle a notamment pour tâches de:
-a) conseiller le DEAS et le DDTE en matière touristique, notamment dans la
+a) conseiller le DESC et le DDTE en matière touristique, notamment dans la
 définition de la politique touristique du canton;
 b) conseiller et soutenir les acteurs dont les activités ont un impact touristique
 direct ou indirect;
@@ -141,15 +143,15 @@ d) déterminer, en collaboration avec J3L, la politique d’information touristi
 et d’en assurer l’exécution;
 e) représenter les intérêts touristiques du canton auprès de J3L, de Suisse
 Tourisme et de la Fédération suisse du tourisme;
-f) collaborer à l'élaboration de la stratégie marketing de J3L;
-g) soumettre au DEAS, pour validation, annuellement à la fin du mois de
-novembre un plan d'affectation du produit de la taxe de séjour pour l'année
-suivante ;
 
 2
 
 933.201
-h) remettre annuellement au DEAS les comptes révisés et le rapport de
+f) collaborer à l'élaboration de la stratégie marketing de J3L;
+g) soumettre au DESC, pour validation, annuellement à la fin du mois de
+novembre un plan d'affectation du produit de la taxe de séjour pour l'année
+suivante ;
+h) remettre annuellement au DESC les comptes révisés et le rapport de
 gestion, en détaillant l'utilisation des ressources qu'elle touche
 conformément à la LTour et à la législation sur les établissements publics.
 b) structures
@@ -193,7 +195,7 @@ Art. 10 Les décisions des autorités et des services de l'Etat sont soumises à
 Abrogation
 
 Art. 11 Le règlement d'exécution de la loi sur le tourisme, du 14 novembre
-19952), est abrogé.
+19953), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -209,7 +211,7 @@ Le présent règlement entre en vigueur le 1er janvier 2015.
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+3)
 
 FO 1995 N° 89
 
