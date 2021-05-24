@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.01"
 title: "Règlement général des établissements de la formation professionnelle"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/182216/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12036"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement général
 des établissements de la formation professionnelle
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -53,25 +52,19 @@ de formation constituant ces établissements.
 Délégation de
 compétence
 
-Art. 34) Le Département de l'éducation et de la famille (ci-après: le
-département) est compétent pour élaborer le règlement particulier à un
-établissement, dans la mesure où ces dispositions ne sont pas contraires aux
-dispositions du présent règlement.
+Art. 34) Le Département de la formation, de la digitalisation et des sports (ciaprès: le département) est compétent pour élaborer le règlement particulier à
+un établissement, dans la mesure où ces dispositions ne sont pas contraires
+aux dispositions du présent règlement.
 
-o
-
-FO 2007 N 50
-1)
-RSN 414.10
-2)
-RSN 414.110
-3)
-RSN 414.11
-4)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2007 No 50
+1) RSN 414.10
+2) RSN 414.110
+3) RSN 414.11
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
@@ -562,6 +555,5 @@ neuchâteloise.
 8
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
-er
-N°51) avec effet au 1 janvier 2011
+N°51) avec effet au 1er janvier 2011
 RSN 152.130
