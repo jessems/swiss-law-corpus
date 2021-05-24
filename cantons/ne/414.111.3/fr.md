@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.3"
 title: "Arrêté d'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques"
 lang: "fr"
-version: "2019-10-23"
-source: "https://www.lexfind.ch/tolv/64734/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12460"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ nouvelles filières de formation professionnelle duale dans
 les domaines techniques
 
 État au
-23 octobre 2019
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -271,9 +271,9 @@ potentiels d'aides.
 2
 
 Ils peuvent convenir avec les bénéficiaires potentiels d'aides, sous réserve de
-ratification par le Département de l'éducation et de la famille (ci-après : le
-département), de conventions portant sur la mise à disposition d'infrastructures
-ou de matériels.
+ratification par le Département de la formation, de la digitalisation et des sports
+(ci-après : le département), de conventions portant sur la mise à disposition
+d'infrastructures ou de matériels.
 3
 
 Ils peuvent préparer des conventions visant l'aliénation en tout ou partie, de
@@ -303,19 +303,24 @@ aides
 
 Art. 16 1L'État verse la contribution annuelle prévue aux conditions du décret
 durant le premier semestre de l'année civile concernée, cela dès 2016.
-2
-
-Le Fonds communique la première fois avec son rapport annuel, puis durant
-les trois derniers mois de l'année civile, et dans les limites du décret, une
-prévision des aides dont il prévoit qu'elles devraient être versées.
 
 7)
 
 4
 
-Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat
+Teneur selon A du 23 octobre 2019 (FO 2019 N° 43) avec effet immédiat. La désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N°
+31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 414.111.3
+2
+
+Le Fonds communique la première fois avec son rapport annuel, puis durant
+les trois derniers mois de l'année civile, et dans les limites du décret, une
+prévision des aides dont il prévoit qu'elles devraient être versées.
 Comptabilisation
 
 Art. 17 Le Fonds gère et comptabilise les sommes reçues et versées en
