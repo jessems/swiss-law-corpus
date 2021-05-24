@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.12"
 title: "Arrêté de ratification des trois règlements internes des lycées cantonaux"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60883/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11520"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de ratification des trois règlements internes des lycées
 cantonaux
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’enseignement secondaire supérieur, du 19 décembre 19841);
@@ -43,26 +42,21 @@ Art. 2 Les trois règlements internes susmentionnés font partie du présent
 arrêté et lui sont annexés.
 Art. 3 Les trois règlements internes entrent en vigueur au début de l’année
 scolaire 1999–2000.
-Art. 44) 1Le Département de l’éducation et de la famille est chargé de
-l’application du présent arrêté.
+Art. 44) 1Le Département de la formation, de la digitalisation et des sports est
+chargé de l’application du présent arrêté.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 1999 N 34
-1)
-RSN 410.131
-2)
-FO 1996 N° 50; actuellement R du 21 décembre 2005 (RSN 152.513)
-3)
-RSN 411.11
-4)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 1999 No 34
+1) RSN 410.131
+2) FO 1996 N° 50; actuellement R du 21 décembre 2005 (RSN 152.513)
+3) RSN 411.11
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
