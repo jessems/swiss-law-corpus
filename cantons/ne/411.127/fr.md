@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.127"
 title: "Règlement concernant la maturité spécialisée travail social de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/64250/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208636/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12299"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la maturité spécialisée travail social de l'Ecole
 supérieure Numa-Droz du Lycée Jean-Piaget1)
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel
@@ -34,9 +33,10 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier2) 1Le Département de l'éducation et de la famille (ci-après: le
-département) délivre un certificat de maturité spécialisée travail social (ciaprès: MSTS) aux candidats qui ont suivi et réussi l'ensemble des stages
-pratiques et le travail de maturité spécialisée.
+Article premier2) 1Le Département de la formation, de la digitalisation et des
+sports (ci-après: le département) délivre un certificat de maturité spécialisée
+travail social (ci-après: MSTS) aux candidats qui ont suivi et réussi l'ensemble
+des stages pratiques et le travail de maturité spécialisée.
 2
 
 La MSTS est une formation d'une année destinée aux étudiants certifiés d'une
@@ -61,26 +61,22 @@ Art. 3 La MSTS comprend:
 options jugées équivalentes;
 – des stages pratiques validés selon les critères définis par une directive
 séparée;
-– un travail de maturité en lien avec le domaine social.
-
 1)
 
-er
-
-Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013
-o
-FO 2011 N 10
-2)
-er
-Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013. Dans
-tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
-fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
-er
-juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 er janvier 2013
+FO 2011 No 10
+2) Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 er janvier 2013. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 411.127
+– un travail de maturité en lien avec le domaine social.
+
 CHAPITRE 2
 Organisation de la formation
 Préinscription à la
@@ -149,19 +145,16 @@ par l'ECG.
 Directives de
 stages
 
-Art. 10 Les modalités des stages pratiques sont précisées dans une directive
-séparée.
-
-Travail de maturité Art. 11
-
-1
-
-Le travail de maturité est réalisé dans le domaine social et
-approfondit une problématique en lien avec le stage spécifique.
+Travail de maturité
 
 2
 
+Art. 10 Les modalités des stages pratiques sont précisées dans une directive
+séparée.
+
 411.127
+Art. 11 1Le travail de maturité est réalisé dans le domaine social et
+approfondit une problématique en lien avec le stage spécifique.
 2
 
 Il se compose de deux parties:
@@ -240,19 +233,17 @@ spécialisée
 –
 –
 –
-–
-–
 
 l'option choisie;
 la reconnaissance au niveau national;
 les notes obtenues dans les branches du CECG;
 le sujet et l'appréciation du travail de maturité;
-la validation des stages pratiques;
-la signature de la direction de l'école et du département, ainsi que le lieu et
-la date.
 3
 
 411.127
+– la validation des stages pratiques;
+– la signature de la direction de l'école et du département, ainsi que le lieu et
+la date.
 Procédure de
 recours
 
