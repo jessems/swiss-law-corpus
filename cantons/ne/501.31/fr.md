@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "501.31"
 title: "Arrêté relatif à l'organisation des chefs de section militaire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/61897/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/222537/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11696"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 relatif à l'organisation des chefs de section militaire
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'armée et l'administration militaire, du 3 février 19951);
@@ -50,19 +49,12 @@ d'Etat, sur préavis des Conseils communaux intéressés.
 Art. 6 Les chefs de section militaire ne doivent pas tout leur temps à
 l'exercice de leur fonction, sauf ceux de Neuchâtel et de La Chaux-de-Fonds
 auxquels d'autres tâches administratives pourront d'ailleurs être confiées.
-o
-
-FO 1999 N 95
-1)
-RS 510.10
-2)
-RSN 501.3
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+FO 1999 No 95
+1) RS 510.10
+2) RSN 501.3
+3) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
@@ -86,8 +78,8 @@ reçoivent le traitement fixé par la loi et le règlement d'application concern
 les traitements des magistrats, des fonctionnaires de l'Etat, et du personnel
 des établissements d'enseignement public.
 Art. 128) Les autres chefs de section militaire reçoivent, à titre de rétribution
-annuelle, des indemnités qui sont fixées par un arrêté du Département de la
-justice, de la sécurité et de la culture (ci-après: le département).
+annuelle, des indemnités qui sont fixées par un arrêté du Département de
+l’économie, de la sécurité et de la culture (ci-après: le département).
 Art. 13 Tous les chefs de section militaire ont droit, en outre, au
 remboursement des frais de transport et à une indemnité de déplacement fixée
 par le département, pour leur présence au rapport officiel des chefs de section,
@@ -110,10 +102,11 @@ n'accomplit pas les devoirs de sa charge à satisfaction.
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
-de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
-er
-26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 501.31
