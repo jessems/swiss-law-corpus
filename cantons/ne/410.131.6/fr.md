@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2020-08-17"
-source: "https://www.lexfind.ch/tolv/206472/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-17 août 2020
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -71,9 +71,9 @@ scolarisation des élèves.
 2
 
 Sont réservées les mesures et prestations résultant du concept cantonal de
-pédagogie spécialisée telles que déterminées par le Département de l'éducation
-et de la famille (ci-après: le département) conformément aux dispositions
-transitoires.
+pédagogie spécialisée telles que déterminées par le Département de la
+formation, de la digitalisation et des sports (ci-après: le département)
+conformément aux dispositions transitoires.
 Définitions
 
 Art. 38) 1Par formation scolaire spéciale on entend la scolarisation proprement
@@ -126,25 +126,29 @@ d’établissements spécialisés, ainsi qu’avec les autorités scolaires, ins
 organes et personnes concernés.
 4
 
-Pour les enfants domiciliés dans d’autres cantons scolarisés dans des
-établissements spécialisés neuchâtelois, ou domiciliés dans le canton de
-Neuchâtel et scolarisés dans des établissements spécialisés d’autres cantons,
-5
-
 7)
 
 8)
 
 2
 
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et A du 1er
-juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015 et A du 1er
+juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020. La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant
+modification de l’A fixant les attributions et l'organisation des départements et de la
+chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet immédiat
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015
 
 410.131.6
+Pour les enfants domiciliés dans d’autres cantons scolarisés dans des
+établissements spécialisés neuchâtelois, ou domiciliés dans le canton de
+Neuchâtel et scolarisés dans des établissements spécialisés d’autres cantons,
 l’office assure le suivi des dossiers transmis par l’office de liaison au sens de
 l’article 10 de la Convention intercantonale relative aux institutions sociales
 (CIIS), du 13 décembre 20029).
+5
+
 6
 
 Il édicte les directives nécessaires, notamment quant à la forme et au contenu
@@ -358,7 +362,7 @@ Il requiert en cas de besoin une expertise médicale ou autre.
 12)
 13)
 
-Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1 er janvier 2017
+Teneur selon A du 31 octobre 2016 (FO 2016 N° 44) avec effet au 1er janvier 2017
 RSN 152.130
 
 5
@@ -491,8 +495,8 @@ m) un membre de l’association neuchâteloise de pédiatrie;
 15)
 
 Teneur selon A du 1er juillet 2020 (FO 2020 N° 27) avec effet au 17 août 2020
-Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1er septembre 2015 et A du 22
-novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1 er juin 2017
+Teneur selon A du 6 mai 2015 (FO 2015 N° 18) avec effet au 1 er septembre 2015 et A du 22
+novembre 2017 (FO 2017 N° 47) avec effet rétroactif au 1er juin 2017
 
 7
 
