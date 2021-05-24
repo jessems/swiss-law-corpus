@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.20"
 title: "Règlement transitoire d’administration du bureau de contrôle des ouvrages en métaux précieux de La Chaux-de-Fonds"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182416/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/226298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10455"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ transitoire d’administration du bureau de contrôle des
 ouvrages en métaux précieux de La Chaux-de-Fonds
 
 État au
-1er janvier 2020
+25 mai 2021
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le contrôle du commerce des métaux précieux et des
@@ -34,7 +34,8 @@ Statut
 Article premier 1Le bureau de contrôle des ouvrages en métaux précieux de
 La Chaux-de-Fonds (ci-après : le bureau) est juridiquement rattaché à l’État de
 Neuchâtel et administré sous l'autorité et la surveillance du Conseil d'État.
-Le Département du développement territorial est l’organe d’exécution (ciaprès : le département).
+Le Département du développement territorial et de l’environnement est
+l’organe d’exécution (ci-après : le département).
 2
 
 Organes
@@ -197,15 +198,15 @@ Art. 9 Le règlement d’exécution des lois sur la police du commerce et sur le
 comme suit :
 Article premier, al. 3 (nouveau)
 S’agissant du contrôle des métaux précieux au sens de l’article 42 de la
-loi, le département compétent est le Département de l’économie et de
-l’action sociale (DEAS) et le service compétent est le service de
-l’économie (NECO).
+loi, le département compétent est le Département de l’économie, de la
+sécurité et de la culture (DESC)5) et le service compétent est le service
+de l’économie (NECO).
 3
 
 Abrogation
 
 Art. 10 Le règlement d'administration des bureaux de contrôle des ouvrages
-en métaux précieux, du 11 février 19365), est abrogé.
+en métaux précieux, du 11 février 19366), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -224,7 +225,14 @@ neuchâteloise.
 4)
 5)
 
+6)
+
 RSN 941.010
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RLN I 654
 
 3
