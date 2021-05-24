@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.12"
 title: "Règlement des cours de langue de vacances du Lycée Jean-Piaget"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63646/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208729/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12143"
 format: "pdf"
 ---
@@ -15,12 +15,10 @@ octobre
 2007
 
 Règlement
-des cours de langue de vacances du
-Lycée Jean-Piaget
+des cours de langue de vacances du Lycée Jean-Piaget
 
 Etat au
-er
-1 août 2013
+25 mai 2021
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -73,19 +71,15 @@ premières semaines de vacances scolaires.
 Les leçons ont lieu chaque matin, du lundi au vendredi, à raison de trois
 périodes par matinée.
 
-o
+Activités annexes
 
-FO 2008 N 28
-1)
-RSN 411.11
-2)
-RSN 411.122
+FO 2008 No 28
+1) RSN 411.11
+2) RSN 411.122
 
 1
 
 411.122.12
-Activités annexes
-
 Art. 5 1Des excursions, activités culturelles ou sportives sont organisées
 chaque après-midi.
 2
@@ -220,8 +214,8 @@ Dispositions finales
 Recours
 
 Art. 153) 1Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
-dans un délai de 20 jours.
+faire l'objet d'un recours auprès du Département de la formation, de la
+digitalisation et des sports, dans un délai de 20 jours.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -244,9 +238,10 @@ neuchâteloise.
 4)
 
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 RSN 152.130
 
 3
