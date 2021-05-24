@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.7"
 title: "Arrêté concernant le statut des enseignants porteurs d'un titre HES reconnu"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/55109/fr"
+version: "2021-05-25"
+source: "https://www.lexfind.ch/tolv/208741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10374"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ mai
 2002
 
 Arrêté
-concernant le statut des enseignants porteurs
-d'un titre HES reconnu
+concernant le statut des enseignants porteurs d'un titre
+HES reconnu
 
 Etat au
-er
-1 janvier 2017
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 2 de la loi fédérale sur les hautes écoles spécialisées (LHES), du 6
@@ -30,8 +29,8 @@ hautes écoles spécialisées, du 11 septembre 19962);
 vu l'article 1 de l'ordonnance fédérale sur l'obtention a posteriori du titre d'une
 haute école spécialisée, du 4 juillet 20003);
 vu la loi sur le statut de la fonction publique, du 28 juin 19954);
-vu le règlement général d'application de la loi sur le statut de la fonction
-publique, du 15 janvier 19965);
+vu le règlement général d'application de la loi sur le statut de la fonction publique,
+du 15 janvier 19965);
 vu le règlement des enseignants, du 3 juillet 19966);
 vu le règlement d'application, pour le personnel des établissements
 d'enseignement public, de la loi concernant le statut général du personnel
@@ -42,39 +41,28 @@ arrête:
 
 Article premier8) 1Le personnel enseignant porteur d'un master HES reconnu
 est mis au bénéfice du statut des porteurs d'un diplôme ou d'une licence
-universitaire au sens de la loi sur le statut de la fonction publique et du
-règlement d'application qui en découle.
+universitaire au sens de la loi sur le statut de la fonction publique et du règlement
+d'application qui en découle.
+Les détenteurs d’un titre HES autre que le master, qui correspond à une durée
+d’études de trois ans, sont mis au bénéficie de la classe de traitement K pour le
+secondaire du degré supérieur et I pour le secondaire du degré inférieur. L’indice
+horaire correspond à celui en vigueur dans le degré et la branche
+correspondants.
 2
 
-Les détenteurs d’un titre HES autre que le master, qui correspond à une
-durée d’études de trois ans, sont mis au bénéficie de la classe de traitement K
-pour le secondaire du degré supérieur et I pour le secondaire du degré
-inférieur. L’indice horaire correspond à celui en vigueur dans le degré et la
-branche correspondants.
 Art. 2 Pour les détenteurs d'un titre HES, le titre pédagogique requis pour la
 nomination à un poste de directeur ou de membre du personnel enseignant,
 pour l'enseignement secondaire, degrés 1 et 2, est:
-o
-
-FO 2002 N 40
-1)
-RS 414.71
-2)
-RS 414.711
-3)
-RS 414.711.5
-4)
-RSN 152.510
-5)
-FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
-6)
-RSN 152.513
-7)
-RSN 152.513.0
-8)
-Teneur selon A du 20 août 2008 (FO 2008 N° 40) et A du 5 décembre 2016 (FO 2016 N° 50)
-er
-avec effet au 1 janvier 2017
+FO 2002 No 40
+1) RS 414.71
+2) RS 414.711
+3) RS 414.711.5
+4) RSN 152.510
+5) FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
+6) RSN 152.513
+7) RSN 152.513.0
+8) Teneur selon A du 20 août 2008 (FO 2008 N° 40) et A du 5 décembre 2016 (FO 2016 N° 50)
+avec effet au 1er janvier 2017
 
 1
 
@@ -104,8 +92,8 @@ Le présent arrêté entre en vigueur à la rentrée scolaire d'août 2002.
 
 Son application ne peut donner droit à une quelconque rétroactivité.
 
-Art. 510) 1Le Département de l’éducation et de la famille est chargé de
-l'application du présent arrêté.
+Art. 510) 1Le Département de la formation, de la digitalisation et des sports est
+chargé de l'application du présent arrêté.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -118,6 +106,7 @@ neuchâteloise.
 
 Teneur selon A du 20 août 2008 (FO 2008 N° 40)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
+départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
