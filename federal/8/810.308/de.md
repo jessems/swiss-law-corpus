@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Organisationsverordnung vom 20. September 2013 zum Humanforschungsgesetz (Organisationsverordnung HFG, OV-HFG)"
 short: "OV-HFG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2013-644-20140101-de-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20210526/de/xml/fedlex-data-admin-ch-eli-cc-2013-644-20210526-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung<br>zum Humanforschungsgesetz
 
 (Organisationsverordnung HFG, OV-HFG)
 
-vom 20. September 2013 (Stand am 1. Januar 2014)
+vom 20. September 2013 (Stand am 26. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -99,13 +99,14 @@ Die Mitglieder der Ethikkommission treten in den Ausstand, wenn:
 
 Die Ethikkommission entscheidet in einer Besetzung von drei Mitgliedern über:
 
-- a. klinische Versuche der Kategorie A nach den Artikeln 19 Absatz 1, 20 Absatz 1, 49 Absatz 1 und 61 Absatz 1 der Verordnung vom 20. September 2013[^2] über klinische Versuche (KlinV), wenn der Versuch nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
-- b. Forschungsprojekte mit Personen der Kategorie A nach Artikel 7 Absatz 1 der Humanforschungsverordnung vom 20. September 2013[^3];
+- a.[^2] klinische Versuche der Kategorie A nach den Artikeln 19 Absatz 1, 20 Absatz 1, 49 Absatz 1 und 61 Absatz 1 der Verordnung vom 20. September 2013<sup>[^3]</sup> über klinische Versuche (KlinV), wenn der Versuch nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
+- a<sup>bis</sup>.[^4] klinische Versuche mit Produkten der Unterkategorie A1 nach Artikel 6 Absatz 1 der Verordnung vom 1. Juli 2020[^5] über klinische Versuche mit Medizinprodukten, wenn der Versuch nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
+- b. Forschungsprojekte mit Personen der Kategorie A nach Artikel 7 Absatz 1 der Humanforschungsverordnung vom 20. September 2013[^6];
 - c. die Weiterverwendung von biologischem Material und gesundheitsbezogenen Personendaten für die Forschung bei fehlender Einwilligung oder Information nach Artikel 34 HFG, die nicht mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden ist;
 - d. Forschungsprojekte an verstorbenen Personen, mit Ausnahme der Forschungsprojekte an künstlich beatmeten verstorbenen Personen nach Artikel 37 Absatz 2 HFG;
 - e. wesentliche Änderungen an bewilligten Forschungsprojekten, die mit besonderen Fragen in ethischer, wissenschaftlicher oder rechtlicher Hinsicht verbunden sind.
 
-<sup>2</sup> Der Dreierbesetzung müssen Mitglieder verschiedener Bereiche nach Artikel 1 Absatz 1 angehören.
+<sup>2</sup> Der Dreierbesetzung müssen Mitglieder verschiedener Bereiche nach Artikel 1 angehören.[^7]
 
 <sup>3</sup> Ein schriftliches Verfahren ist zulässig, wenn kein Mitglied eine mündliche Beratung verlangt.
 
@@ -158,7 +159,7 @@ Die Koordinationsstelle hat insbesondere folgende Aufgaben:
 - d. Sie wirkt bei der Konzeption und Durchführung von Aus- und Weiterbildungsinhalten für Mitglieder der Ethikkommissionen mit.
 - e. Sie informiert die Öffentlichkeit, namentlich erstellt sie eine Zusammenfassung der Jahresberichte der Ethikkommissionen und eine statistische Übersicht über die bewilligten Forschungsprojekte.
 
-<sup>3</sup> Sie kann im Rahmen des Betriebs des Portals und der ergänzenden Datenbank des Bundes nach Artikel 67 KlinV[^4] den elektronischen Austausch von Dokumenten des Bewilligungs- und Meldeverfahrens zwischen Gesuchsteller und Bewilligungsbehörden ermöglichen.
+<sup>3</sup> Sie kann im Rahmen des Betriebs des Portals und der ergänzenden Datenbank des Bundes nach Artikel 67 KlinV[^8] den elektronischen Austausch von Dokumenten des Bewilligungs- und Meldeverfahrens zwischen Gesuchsteller und Bewilligungsbehörden ermöglichen.
 
 <sup>4</sup> Sie erlässt Richtlinien über den Inhalt der Berichterstattung der Ethikkommissionen nach Artikel 55 Absatz 2 HFG.
 
@@ -214,6 +215,10 @@ Fehlt eine Gesetzgebung, die einen angemessenen Schutz gewährleistet, so könne
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
 [^1]: SR 810.30
-[^2]: SR 810.305
-[^3]: SR 810.301
-[^4]: SR 810.305
+[^2]: Fassung gemäss Anhang Ziff. 3 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^3]: SR 810.305
+[^4]: Eingefügt durch Anhang 2 Ziff. 3 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^5]: SR 812.213.3
+[^6]: SR 810.301
+[^7]: Fassung gemäss Anhang 2 Ziff. 3 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^8]: SR 810.305
