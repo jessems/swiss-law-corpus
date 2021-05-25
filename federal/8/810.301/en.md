@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordinance of 20 September 2013 on Human Research with the Exception of Clinical Trials (Human Research Ordinance, HRO)"
 short: "HRO"
 lang: "en"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180424/en/xml/fedlex-data-admin-ch-eli-cc-2013-642-20180424-en-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20210526/en/xml/fedlex-data-admin-ch-eli-cc-2013-642-20210526-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Human Research with the Exception of Clinical Trials
 
 (Human Research Ordinance, HRO)
 
-of 20 September 2013 (Status as of 24 April 2018)
+of 20 September 2013 (Status as of 26 May 2021)
 
 The Swiss Federal Council,
 
@@ -101,7 +101,7 @@ Sampling biological material or collecting health-related personal data entails 
 - c. removing or collecting bodily substances without invasive interventions (in particular, saliva, urine and stool samples);
 - d. taking swabs;
 - e. magnetic resonance imaging scans without a contrast medium, ultrasound examinations or electrograms;
-- f. examinations using medical devices bearing conformity markings without a contrast medium, or using authorised medicinal products capable of emitting ionising radiation, provided that the effective dose[^3] is below 5 mSv per research project and per participant.
+- f.[^3] examinations using medical devices in accordance with Article 3 of the Medical Devices Ordinance of 1 July 2020[^4] that bear a conformity marking and are used without a contrast medium, and examinations using authorised medicinal products capable of emitting ionising radiation, provided that the effective dose is below 5 mSv per research project and per participant.
 
 ###### Art. 8 Information
 
@@ -163,7 +163,7 @@ Anonymisation of the biological material and personal data may be dispensed with
 
 ###### Art. 11 Research projects in emergency situations
 
-For research projects in emergency situations, Articles 15–17 ClinO[^4] apply *mutatis mutandis*.
+For research projects in emergency situations, Articles 15–17 ClinO[^5] apply *mutatis mutandis*.
 
 ###### Art. 12 Exemptions from liability
 
@@ -182,7 +182,7 @@ shall be exempt from liability under Article 19 paragraph 1 HRA.
 
 <sup>3</sup> The liability coverage must cover damage occurring up to 10 years after the completion of the research project.
 
-<sup>4</sup> In addition, Article 11, Article 13 paragraph 1 and Article 14 ClinO[^5] apply *mutatis mutandis*.
+<sup>4</sup> In addition, Article 11, Article 13 paragraph 1 and Article 14 ClinO[^6] apply *mutatis mutandis*.
 
 ## Section 2 Authorisation Procedure
 
@@ -212,7 +212,7 @@ The responsible ethics committee shall review:
   - 8. compliance with scientific integrity requirements;
 - d. the completeness of the documentation for recruitment, information and consent, and its comprehensibility, especially with regard to the possible involvement of particularly vulnerable persons;
 - e. for Category B research projects: the guaranteeing of the right to compensation in the event of damage (Art. 20 HRA);
-- f. for investigations involving radiation sources[^6]: additionally, compliance with radiological protection legislation and the dose estimation, in cases where an opinion does not have to be sought from the Federal Office of Public Health (FOPH) in accordance with Article 19 paragraph 2;
+- f. for investigations involving radiation sources[^7]: additionally, compliance with radiological protection legislation and the dose estimation, in cases where an opinion does not have to be sought from the Federal Office of Public Health (FOPH) in accordance with Article 19 paragraph 2;
 - g. the professional qualifications of the project leader and the other researchers;
 - h. compliance with the requirements concerning the storage of biological material or health-related personal data specified in Article 5;
 - i. the suitability of the infrastructure at the research site;
@@ -266,7 +266,7 @@ The project leader shall additionally submit to the FOPH the application documen
 
 - a. a radiopharmaceutical is used which is not authorised in Switzerland;
 - b. a radiopharmaceutical is used which is authorised in Switzerland, and the intervention in question is not a routine nuclear medicine examination; or
-- c. some other radioactive source[^7] is used.
+- c. some other radioactive source[^8] is used.
 
 <sup>3</sup> The FOPH shall deliver an opinion for the ethics committee on compliance with radiological protection legislation and on the dose estimation.
 
@@ -309,9 +309,9 @@ A serious event is defined as any adverse event where it cannot be excluded that
 
 The project leader shall notify the ethics committee of the discontinuation or completion of a research project within 90 days.
 
-###### Art. 23[^8] Assessment, notification and reporting on the use of radiation sources
+###### Art. 23[^9] Assessment, notification and reporting on the use of radiation sources
 
-<sup>1</sup> In the case of investigations using radiation sources, the project leader shall assess compliance with the dose guidance value under Article 45 of the Radiological Protection Ordinance of 26 April 2017[^9].
+<sup>1</sup> In the case of investigations using radiation sources, the project leader shall assess compliance with the dose guidance value under Article 45 of the Radiological Protection Ordinance of 26 April 2017[^10].
 
 <sup>2</sup> He or she shall give notify the competent ethics committee if the permitted dose guidance value within seven working days of the information coming to light.
 
@@ -582,7 +582,7 @@ The Federal Department of Home Affairs may update the Annexes in accordance with
 
 <sup>2</sup> On request, the authority which authorised the research project before 1 January 2014 may assign the research project to Category A. In this case, the liability, coverage and notification requirements are governed by the new law.
 
-<sup>3</sup> The ethics committee shall make the decision specified in paragraph 2 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^10].
+<sup>3</sup> The ethics committee shall make the decision specified in paragraph 2 according to the simplified procedure specified in Article 6 of the HRA Organisation Ordinance of 20 September 2013[^11].
 
 <sup>4</sup>
 
@@ -631,7 +631,7 @@ Annex 2
 ## 2 Additional application documents for research projects which include investigations involving radiation sources
 
 - 2.1 Details of all relevant radiological protection aspects, and in particular a calculation or estimate of the effective dose, organ doses and any tumour doses;
-- 2.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^11].
+- 2.2 the licences required under Article 28 of the Radiological Protection Act of 22 March 1991[^12].
 
 ## 3 Additional application documents for research projects which include investigations involving radioactive sources and require an opinion from the FOPH in accordance with Article 19 paragraph 2
 
@@ -639,7 +639,7 @@ Annex 2
 - 3.2 for authorised radiopharmaceuticals: the prescribing information;
 - 3.3 for non-authorised radiopharmaceuticals: information on the manufacturing and quality control processes for the radiopharmaceutical, the names of the persons responsible for these processes and details of their professional qualifications;
 - 3.4 the names of the persons responsible for the use of the radiopharmaceutical in humans and details of their professional qualifications;
-- 3.5 information specified in the FOPH form for research projects involving radiopharmaceuticals or radiolabelled compounds[^12].
+- 3.5 information specified in the FOPH form for research projects involving radiopharmaceuticals or radiolabelled compounds[^13].
 
 ## 4 Application documents for research projects involving further use of biological material or health-related personal data
 
@@ -707,13 +707,14 @@ Annex 2
 
 [^1]: SR 810.30
 [^2]: SR 810.305
-[^3]: The correction (replacement of expressions) of 24 April 2018 relates to the French and Italian texts only (AS 2018 1653).
-[^4]: SR 810.305
+[^3]: Amended by Annex 2 No 1 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^4]: SR 812.213
 [^5]: SR 810.305
-[^6]: Term in accordance with Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This modification has been made throughout the text.
+[^6]: SR 810.305
 [^7]: Term in accordance with Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This modification has been made throughout the text.
-[^8]: Amended by Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
-[^9]: SR 814.501
-[^10]: SR 810.308
-[^11]: SR 814.50
-[^12]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.
+[^8]: Term in accordance with Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261). This modification has been made throughout the text.
+[^9]: Amended by Annex 11 No 5 of the Radiation Protection Ordinance of 26 Apr. 2017, in force since 1 Jan. 2018 (AS 2017 4261).
+[^10]: SR 814.501
+[^11]: SR 810.308
+[^12]: SR 814.50
+[^13]: This form can be obtained [in French/German] from the Federal Office of Public Health, Radiological Protection Division, CH-3003 Bern; it can also be accessed online at: www.bag.admin.ch > Themen > Strahlung, Radioaktivität und Schall.

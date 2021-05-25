@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordinanza del 20 settembre 2013 concernente i progetti di ricerca sull'essere umano ad eccezione delle sperimentazioni cliniche (Ordinanza sulla ricerca umana, ORUm)"
 short: "ORUm"
 lang: "it"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180424/it/xml/fedlex-data-admin-ch-eli-cc-2013-642-20180424-it-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20210526/it/xml/fedlex-data-admin-ch-eli-cc-2013-642-20210526-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i progetti di ricerca sull’essere umano ad <br>eccezi
 
 (Ordinanza sulla ricerca umana, ORUm)
 
-del 20 settembre 2013 (Stato 24 aprile 2018) (Stato 24 aprile 2018)
+del 20 settembre 2013 (Stato 26 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -99,7 +99,7 @@ Il prelievo di materiale biologico o la raccolta di dati sanitari personali comp
 - c. il prelievo o la raccolta di sostanze organiche senza misure invasive (in particolare campioni di saliva, urina e feci);
 - d. gli strisci;
 - e. le tomografie a risonanza magnetica senza mezzo di contrasto, le ecografie o gli elettrogrammi;
-- f. gli esami con dispositivi medici provvisti di marchio di conformità senza mezzo di contrasto oppure con medicamenti omologati che possono emettere radiazioni ionizzanti, se la dose efficace[^3] è inferiore a 5 mSv per progetto di ricerca e per persona interessata.
+- f.[^3] gli esami con dispositivi medici di cui all’articolo 3 dell’ordinanza del 1° luglio 2020[^4] relativa ai dispositivi medici, provvisti di marchio di conformità senza mezzo di contrasto oppure con medicamenti omologati che possono emettere radiazioni ionizzanti, se la dose efficace è inferiore a 5 mSv per progetto di ricerca e per persona partecipante.
 
 ###### Art. 8 Informazione
 
@@ -161,7 +161,7 @@ Si può omettere l’anonimizzazione del materiale biologico e dei dati personal
 
 ###### Art. 11 Progetti di ricerca in situazioni d’emergenza
 
-Ai progetti di ricerca in situazioni d’emergenza gli articoli 15–17 OSRUm[^4] si applicano per analogia.
+Ai progetti di ricerca in situazioni d’emergenza gli articoli 15–17 OSRUm[^5] si applicano per analogia.
 
 ###### Art. 12 Deroghe alla responsabilità civile
 
@@ -178,7 +178,7 @@ Ai progetti di ricerca in situazioni d’emergenza gli articoli 15–17 OSRUm[^4
 
 <sup>3</sup> La garanzia deve coprire i danni che si manifestano entro dieci anni dalla conclusione del progetto di ricerca.
 
-<sup>4</sup> Per il rimanente si applicano per analogia gli articoli 11, 13 capoverso 1 e 14 OSRUm[^5].
+<sup>4</sup> Per il rimanente si applicano per analogia gli articoli 11, 13 capoverso 1 e 14 OSRUm[^6].
 
 ## Sezione 2: Procedura di autorizzazione
 
@@ -208,7 +208,7 @@ La commissione d’etica competente verifica:
   - 8. il rispetto delle prescrizioni relative all’integrità scientifica;
 - d. la completezza dei documenti relativi al reclutamento, all’informazione e al consenso, nonché la loro intelligibilità, segnatamente per quanto concerne l’eventuale coinvolgimento di persone particolarmente vulnerabili;
 - e. per i progetti di ricerca della categoria B, la garanzia del diritto a un indennizzo per eventuali danni (art. 20 LRUm);
-- f. negli esami con sorgenti di radiazioni[^6], inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, qualora non vi sia un parere dell’Ufficio federale della sanità pubblica (UFSP) conformemente all’articolo 19 capoverso 2;
+- f. negli esami con sorgenti di radiazioni[^7], inoltre, il rispetto della legislazione sulla radioprotezione e la stima delle dosi, qualora non vi sia un parere dell’Ufficio federale della sanità pubblica (UFSP) conformemente all’articolo 19 capoverso 2;
 - g. la qualifica professionale della direzione del progetto e degli altri ricercatori;
 - h. il rispetto delle direttive concernenti la conservazione del materiale biologico o dei dati sanitari personali di cui all’articolo 5;
 - i. l’idoneità delle infrastrutture nel luogo di svolgimento;
@@ -262,7 +262,7 @@ La direzione del progetto presenta inoltre all’UFSP la documentazione di cui a
 
 - a. viene utilizzato un radiofarmaco non omologato in Svizzera;
 - b. viene utilizzato un radiofarmaco omologato in Svizzera e non si tratta di un esame di routine di medicina nucleare; oppure
-- c. viene utilizzata un’altra sorgente radioattiva[^7].
+- c. viene utilizzata un’altra sorgente radioattiva[^8].
 
 <sup>3</sup> L’UFSP formula un parere all’attenzione della commissione d’etica in merito al rispetto della legislazione sulla radioprotezione e alla stima delle dosi.
 
@@ -305,9 +305,9 @@ Se durante lo svolgimento di un progetto di ricerca devono essere adottate senza
 
 La direzione del progetto notifica alla commissione d’etica, entro 90 giorni, l’interruzione o la conclusione del progetto di ricerca.
 
-###### Art. 23[^8] Verifica, notifica e rapporto in caso di impiego di sorgenti di radiazioni
+###### Art. 23[^9] Verifica, notifica e rapporto in caso di impiego di sorgenti di radiazioni
 
-<sup>1</sup> Nel caso di esami con sorgenti di radiazioni, la direzione del progetto verifica il rispetto dei vincoli di dose di cui all’articolo 45 dell’ordinanza sulla radioprotezione del 26 aprile 2017[^9].
+<sup>1</sup> Nel caso di esami con sorgenti di radiazioni, la direzione del progetto verifica il rispetto dei vincoli di dose di cui all’articolo 45 dell’ordinanza sulla radioprotezione del 26 aprile 2017[^10].
 
 <sup>2</sup> Notifica alla commissione d’etica competente il superamento del vincolo di dose ammesso entro sette giorni lavorativi dal momento in cui ne ha conoscenza.
 
@@ -578,7 +578,7 @@ Il Dipartimento federale dell’interno può aggiornare gli allegati conformemen
 
 <sup>2</sup> Su richiesta, l’autorità che ha autorizzato il progetto di ricerca prima del 1° gennaio 2014 può classificare il progetto nella categoria A. In tal caso, gli obblighi di responsabilità, garanzia e notifica sono retti dal nuovo diritto.
 
-<sup>3</sup> La commissione d’etica prende la decisione di cui al capoverso 2 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^10] sull’organizzazione relativa alla LRUm.
+<sup>3</sup> La commissione d’etica prende la decisione di cui al capoverso 2 secondo la procedura semplificata prevista all’articolo 6 dell’ordinanza del 20 settembre 2013[^11] sull’organizzazione relativa alla LRUm.
 
 <sup>4</sup>
 
@@ -627,7 +627,7 @@ Allegato 2
 ## 2 Ulteriori documenti per progetti di ricerca comprendenti esami con sorgenti di radiazioni
 
 - 2.1 Indicazioni relative ad aspetti essenziali della radioprotezione, in particolare un calcolo o una stima della dose efficace di radiazioni, delle dosi organiche e delle dosi tumorali;
-- 2.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^11] sulla radioprotezione.
+- 2.2 le licenze richieste conformemente all’articolo 28 della legge del 22 marzo 1991[^12] sulla radioprotezione.
 
 ## 3 Ulteriori documenti per progetti di ricerca che comprendono esami con sorgente radioattiva e richiedono un parere dell’UFSP conformemente all’articolo 19 capoverso 2
 
@@ -635,7 +635,7 @@ Allegato 2
 - 3.2 in caso di radiofarmaci omologati: l’informazione professionale;
 - 3.3 in caso di radiofarmaci non omologati: indicazioni sul procedimento di fabbricazione e sul controllo di qualità del radiofarmaco, nome delle persone responsabili e indicazioni sulle loro qualifiche specifiche;
 - 3.4 nomi delle persone responsabili dell’utilizzazione del radiofarmaco sull’essere umano e indicazioni sulle loro qualifiche specifiche;
-- 3.5 indicazioni conformemente al modulo dell’UFSP per progetti di ricerca con radiofarmaci o con sostanze contrassegnate come radioattive[^12].
+- 3.5 indicazioni conformemente al modulo dell’UFSP per progetti di ricerca con radiofarmaci o con sostanze contrassegnate come radioattive[^13].
 
 ## 4 Documenti richiesti per i progetti di ricerca per i quali sono riutilizzati materiale biologico o dati sanitari personali
 
@@ -703,13 +703,14 @@ Allegato 2
 
 [^1]: RS 810.30
 [^2]: RS 810.305
-[^3]: Correzione del 24 apr. 2018 (RU 2018 1653). Di detta mod. è tenuto conto in tutto il presente testo.
-[^4]: RS 810.305
+[^3]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
+[^4]: RS 812.213
 [^5]: RS 810.305
-[^6]: Nuova espr. giusta il n. 5 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente testo.
-[^7]: Nuova espr. giusta il n. 5 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente testo.
-[^8]: Nuovo testo giusta il n. 5 dell’all. 11 all’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
-[^9]: RS 814.501
-[^10]: RS 810.308
-[^11]: RS 814.50
-[^12]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
+[^6]: RS 810.305
+[^7]: Nuova espr. giusta l’all. 11 n. 5 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente testo.
+[^8]: Nuova espr. giusta l’all. 11 n. 5 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta l’all. 11 n. 5 dell’O del 26 apr. 2017 sulla radioprotezione, in vigore dal 1° gen. 2018 (RU 2017 4261).
+[^10]: RS 814.501
+[^11]: RS 810.308
+[^12]: RS 814.50
+[^13]: Il modulo può essere ottenuto presso l’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito www.bag.admin.ch > Vivere in salute > Ambiente & salute > Radiazioni, radioattività & suono.
