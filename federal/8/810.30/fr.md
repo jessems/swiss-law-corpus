@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Loi fédérale du 30 septembre 2011 relative à la recherche sur l'être humain (Loi relative à la recherche sur l'être humain, LRH)"
 short: "LRH"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-617-20210201-fr-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20210526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-617-20210526-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*relative à la recherche sur l’être humain
 
 (Loi relative à la recherche sur l’être humain, LRH)
 
-du 30 septembre 2011 (Etat le 1<sup>er</sup> février 2021)
+du 30 septembre 2011 (Etat le 26 mai 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -75,7 +75,7 @@ Au sens de la présente loi, on entend par:
 - i. *matériel biologique anonymisé et données anonymisées liées à la santé:* le matériel biologique et les données liées à la santé qui ne peuvent être mis en relation avec une personne déterminée ou ne peuvent l’être sans engager des efforts démesurés;
 - j. *enfant:* le mineur âgé de moins de 14 ans;
 - k. *adolescent:* le mineur âgé d’au moins 14 ans;
-- l. *essai clinique:* projet de recherche sur des personnes dans lequel les participants sont affectés dès le départ à des interventions liées à la santé afin d’évaluer les effets de ces dernières sur la santé ou sur la structure et le fonctionnement du corps humain.
+- l.[^4] ...
 
 ## Section 2 Principes
 
@@ -109,7 +109,7 @@ La recherche sur l’être humain peut être pratiquée uniquement si la problé
 
 <sup>2</sup> La personne concernée a le droit de consulter toutes les données collectées la concernant.
 
-###### Art. 9[^4] Interdiction de commercialiser
+###### Art. 9[^5] Interdiction de commercialiser
 
 <sup>1</sup> Il est interdit de proposer, d’octroyer, d’exiger ou d’accepter une rémunération ou d’autres avantages matériels pour un corps humain ou des parties du corps humain en tant que tels.
 
@@ -206,9 +206,9 @@ Exceptionnellement, la personne concernée peut être informée de manière part
 
 <sup>1</sup> Quiconque initie un projet de recherche sur des personnes répond des dommages que celles-ci subissent en relation avec le projet. Le Conseil fédéral peut fixer des exceptions à la responsabilité civile.
 
-<sup>2</sup> Le droit à la réparation des dommages se prescrit selon l’art. 60 du code des obligations[^5]. Le Conseil fédéral peut fixer un délai supérieur pour certains domaines de la recherche.[^6]
+<sup>2</sup> Le droit à la réparation des dommages se prescrit selon l’art. 60 du code des obligations[^6]. Le Conseil fédéral peut fixer un délai supérieur pour certains domaines de la recherche.[^7]
 
-<sup>3</sup> Au surplus, les dispositions du code des obligations[^7] relatives aux actes illicites sont applicables; l’exercice d’une fonction officielle est régi par la loi du 14 mars 1958 sur la responsabilité[^8] ou par les dispositions du droit cantonal relatives à la responsabilité des collectivités publiques.
+<sup>3</sup> Au surplus, les dispositions du code des obligations[^8] relatives aux actes illicites sont applicables; l’exercice d’une fonction officielle est régi par la loi du 14 mars 1958 sur la responsabilité[^9] ou par les dispositions du droit cantonal relatives à la responsabilité des collectivités publiques.
 
 ###### Art. 20 Garantie
 
@@ -401,7 +401,7 @@ Le Conseil fédéral précise les exigences auxquelles doivent répondre l’ano
 
 <sup>2</sup> En l’absence de document attestant le consentement ou le refus de la personne décédée, le corps ou des parties de celui-ci peuvent être utilisés à des fins de recherche avec le consentement des proches ou d’une personne de confiance désignée, de son vivant, par la personne décédée.
 
-<sup>3</sup> Le consentement donné par les proches ou la personne de confiance est régi par l’art. 8 de la loi du 8 octobre 2004 sur la transplantation[^9].
+<sup>3</sup> Le consentement donné par les proches ou la personne de confiance est régi par l’art. 8 de la loi du 8 octobre 2004 sur la transplantation[^10].
 
 <sup>4</sup> La recherche sur le corps d’une personne décédée plus de 70 ans auparavant peut être pratiquée sans le consentement visé à l’al. 2. Cependant, elle ne peut pas être pratiquée si des proches manifestent leur désaccord.
 
@@ -448,7 +448,7 @@ Le matériel biologique prélevé ou réutilisé et les données personnelles li
 
 <sup>1</sup> Le matériel biologique et les données génétiques ne peuvent être exportés à des fins de recherche qu’avec le consentement éclairé de la personne concernée. Les art. 16, 22 à 24 et 32 s’appliquent par analogie au consentement.
 
-<sup>2</sup> Les données personnelles non génétiques liées à la santé ne peuvent être communiquées à l’étranger à des fins de recherche que si les conditions visées à l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^10] sont remplies.
+<sup>2</sup> Les données personnelles non génétiques liées à la santé ne peuvent être communiquées à l’étranger à des fins de recherche que si les conditions visées à l’art. 6 de la loi fédérale du 19 juin 1992 sur la protection des données[^11] sont remplies.
 
 ###### Art. 43 Conservation
 
@@ -471,7 +471,12 @@ Les activités ci-après sont soumises à l’autorisation de la commission d’
 - a. la réalisation d’un projet de recherche;
 - b. la réutilisation de matériel biologique ou de données personnelles liées à la santé à des fins de recherche dans les cas où l’obtention du consentement ou l’information sur le droit d’opposition font défaut (art. 34).
 
-<sup>2</sup> L’autorisation est délivrée si les exigences éthiques, juridiques et scientifiques prévues par la présente loi sont remplies. La décision doit être prise dans un délai de deux mois à compter du dépôt de la demande. Le Conseil fédéral peut raccourcir ce délai lorsque les risques encourus le permettent.
+<sup>2</sup>
+
+L’autorisation est délivrée si les exigences éthiques, juridiques et scientifiques prévues par la présente loi sont remplies. La décision doit être prise dans un délai de deux mois à compter du dépôt de la demande. Le Conseil fédéral peut:
+
+- a. raccourcir ce délai lorsque les risques encourus le permettent;
+- b. adapter ce délai lorsque des réglementations internationales reconnues l’exigent.[^12]
 
 <sup>3</sup> Le Conseil fédéral peut soumettre à autorisation toute modification apportée à un projet de recherche. Ce faisant, il tient compte des réglementations internationales reconnues.
 
@@ -509,7 +514,9 @@ Le Conseil fédéral peut prévoir une obligation d’annoncer et d’informer, 
 
 ###### Art. 49 Procédure
 
-<sup>1</sup> Le Conseil fédéral règle la procédure pour assurer l’uniformité de l’exécution et la mise en œuvre des réglementations nationales et internationales.
+<sup>1</sup> Les documents pour les procédures d’autorisation et d’annonce ainsi que pour les rapports et la surveillance sont saisis dans le système d’information des cantons visé à l’art. 56*a*.[^13]
+
+<sup>1bis</sup> Le Conseil fédéral règle la procédure afin de garantir une exécution uniforme et l’application des réglementations nationales et internationales. Il peut prescrire que le dépôt de demandes, la correspondance et la communication de décisions soient effectuées par voie électronique.[^14]
 
 <sup>2</sup> Il peut prévoir des exigences moins élevées en matière procédurale notamment pour les projets de recherche portant sur du matériel biologique et des données génétiques visés à l’art. 32, ainsi que sur des données personnelles non génétiques liées à la santé visées à l’art. 33.
 
@@ -539,7 +546,12 @@ Le Conseil fédéral peut prévoir une obligation d’annoncer et d’informer, 
 
 ###### Art. 53 Composition
 
-<sup>1</sup> Les commissions d’éthique doivent être constituées de sorte à disposer des compétences et de l’expérience nécessaires à l’accomplissement de leurs tâches. Elles sont formées d’experts issus notamment des domaines médical, éthique et juridique. Les cantons peuvent prévoir que les patients seront représentés au sein des commissions.
+<sup>1</sup>
+
+Les commissions d’éthique doivent être constituées de sorte à disposer des compétences et de l’expérience nécessaires à l’accomplissement de leurs tâches. Elles sont formées:
+
+- a. d’experts issus notamment des domaines médical, éthique et juridique;
+- b. d’au moins un représentant des patients.[^15]
 
 <sup>2</sup> Les commissions d’éthique peuvent faire appel à des experts externes.
 
@@ -571,16 +583,31 @@ Le Conseil fédéral peut prévoir une obligation d’annoncer et d’informer, 
 
 ###### Art. 56 Enregistrement
 
-<sup>1</sup> Les essais cliniques autorisés doivent être répertoriés dans un registre public. Le Conseil fédéral peut prévoir des exceptions à cette obligation en se fondant sur les réglementations internationales reconnues.
+<sup>1</sup> Les essais cliniques autorisés doivent être répertoriés dans un registre public. Le Conseil fédéral définit plus précisément les essais cliniques et peut prévoir des exceptions à l’obligation d’enregistrement en se fondant sur les réglementations internationales reconnues.[^16]
 
 <sup>2</sup> Il définit le registre déterminant, indique les modalités d’accès et précise les données qui doivent y figurer, l’obligation d’annoncer et la procédure à suivre. Pour ce faire, il tient compte des réglementations internationales reconnues et, dans la mesure du possible, des registres existants.
 
 <sup>3</sup>
 
-Le Conseil fédéral peut:
+Il peut:[^17]
 
 - a. confier l’établissement et la gestion du registre à des organisations de droit public ou de droit privé;
-- b. prévoir dans le registre la publication des résultats des projets de recherche enregistrés.
+- b.[^18] prévoir que les résultats de projets de recherche enregistrés doivent être publiés sur une plateforme reconnue.
+
+###### Art. 56a[^19] Système d’information des cantons
+
+<sup>1</sup> Les cantons gèrent un système d’information commun pour la mise en œuvre des procédures d’autorisation et d’annonce, pour la transmission des rapports et pour l’exercice de la surveillance des projets de recherche.
+
+<sup>2</sup> Le système contient des données, y compris des données personnelles concernant les poursuites ou sanctions administratives et pénales ou concernant la santé, qui sont nécessaires pour les procédures d’autorisation et d’annonce, pour les rapports et pour les activités de surveillance en vertu de la présente loi.
+
+<sup>3</sup> Les cantons veillent à ce que le système d’information soit compatible avec le système d’information «Dispositifs médicaux» de l’Institut suisse des produits thérapeutiques ainsi qu’avec la base de données européenne sur les dispositifs médicaux (Eudamed).
+
+<sup>4</sup>
+
+Le Conseil fédéral peut prévoir:
+
+- a. des opérations automatiques de comparaison des données visées à l’al. 2 concernant des essais cliniques de dispositifs médicaux avec le système d’information «Dispositifs médicaux» de l’Institut suisse des produits thérapeutiques ou avec Eudamed;
+- b. la publication, dans le respect des secrets professionnel et commercial, de données visées à l’al. 2 qui ne sont pas sensibles.
 
 ###### Art. 57 Obligation de garder le secret
 
@@ -643,12 +670,12 @@ Les données confidentielles ne peuvent être transmises à des autorités et à
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^11], quiconque, intentionnellement:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, à moins qu’il n’ait commis une infraction plus grave au sens du code pénal[^20], quiconque, intentionnellement:
 
 - a. réalise un projet de recherche sans détenir l’autorisation d’une commission d’éthique ou en s’écartant du protocole autorisé (art. 45), mettant ainsi en danger la santé des personnes y participant;
 - b. réalise un projet de recherche conformément aux chap. 2, 3, 5 ou 6 sans disposer du consentement requis par la présente loi (art. 16, 17, 18, al. 3, 22, al. 1, 3, let. a, et 4, art. 23, 24, 26, 28, 30, 36, al. 1 et 2, 39, al. 1, et 40);
-- c.[^12] propose, octroie, exige ou accepte une rémunération ou d’autres avantages matériels pour un corps humain ou des parties du corps humain en tant que tels;
-- c<sup>bis</sup>.[^13] utilise le corps humain ou des parties du corps humain si ces derniers ont fait l’objet d’une des infractions visées à la let. c;
+- c.[^21] propose, octroie, exige ou accepte une rémunération ou d’autres avantages matériels pour un corps humain ou des parties du corps humain en tant que tels;
+- c<sup>bis</sup>.[^22] utilise le corps humain ou des parties du corps humain si ces derniers ont fait l’objet d’une des infractions visées à la let. c;
 - d. réalise un projet de recherche qui a pour but de modifier les caractéristiques d’un embryon ou d’un fœtus sans rapport avec une maladie (art. 25);
 - e. utilise dans un projet de recherche un embryon ou un fœtus issu d’une interruption de grossesse ou d’un avortement spontané avant que le décès ne soit constaté (art. 39, al. 3, et 40, al. 2).
 
@@ -673,9 +700,9 @@ Est puni d’une amende quiconque, intentionnellement ou par négligence:
 
 <sup>1</sup> La poursuite et le jugement des infractions incombent aux cantons.
 
-<sup>2</sup> Les art. 6 et 7 (infraction commise dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^14] sont applicables.
+<sup>2</sup> Les art. 6 et 7 (infraction commise dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^23] sont applicables.
 
-<sup>3</sup> Les autorités compétentes signalent à l’OFSP tout jugement rendu en vertu des art. 62, al. 1, let. b à c<sup>bis</sup>, ou 63, al. 1, let. c, en raison d’un acte punissable dont le corps humain ou les parties du corps humain ont fait l’objet.[^15]
+<sup>3</sup> Les autorités compétentes signalent à l’OFSP tout jugement rendu en vertu des art. 62, al. 1, let. b à c<sup>bis</sup>, ou 63, al. 1, let. c, en raison d’un acte punissable dont le corps humain ou les parties du corps humain ont fait l’objet.[^24]
 
 # Chapitre 12 Dispositions finales
 
@@ -712,7 +739,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^16]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^25]
 
 Annexe
 
@@ -722,22 +749,31 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^17]
+...[^26]
 
 [^1]: RS 101
 [^2]: FF 2009 7259
 [^3]: RS 810.31
-[^4]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
-[^5]: RS 220
-[^6]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
-[^7]: RS 220
-[^8]: RS 170.32
-[^9]: RS 810.21
-[^10]: RS 235.1
-[^11]: RS 311.0
-[^12]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
-[^13]: Introduite par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
-[^14]: RS 313.0
-[^15]: Introduit par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
-[^16]: ACF du 20 sept. 2013
-[^17]: Les mod. peuvent être consultées au RO 2013 3215.
+[^4]: Abrogée par l’annexe de la LF du 22 mars 2019, avec effet au 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^5]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^6]: RS 220
+[^7]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
+[^8]: RS 220
+[^9]: RS 170.32
+[^10]: RS 810.21
+[^11]: RS 235.1
+[^12]: Nouvelle teneur selon l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^13]: Nouvelle teneur selon l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^14]: Introduit par l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^15]: Nouvelle teneur selon l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^16]: Nouvelle teneur de la phrase selon l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^17]: Nouvelle teneur selon l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^18]: Nouvelle teneur selon l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^19]: Introduit par l’annexe de la LF du 22 mars 2019, en vigueur depuis le 26 mai 2021 (RO 2020 2961; FF 2019 1).
+[^20]: RS 311.0
+[^21]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^22]: Introduite par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^23]: RS 313.0
+[^24]: Introduit par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^25]: ACF du 20 sept. 2013
+[^26]: Les mod. peuvent être consultées au RO 2013 3215.

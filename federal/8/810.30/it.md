@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Legge federale del 30 settembre 2011 concernente la ricerca sull'essere umano (Legge sulla ricerca umana, LRUm)"
 short: "LRUm"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2013-617-20210201-it-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20210526/it/xml/fedlex-data-admin-ch-eli-cc-2013-617-20210526-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la ricerca sull’essere umano
 
 (Legge sulla ricerca umana, LRUm)
 
-del 30 settembre 2011 (Stato 1° febbraio 2021) (Stato 1° febbraio 2021)
+del 30 settembre 2011 (Stato 26 maggio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -44,7 +44,7 @@ Si prefigge inoltre di:
 
 <sup>1</sup>
 
-La presente legge si applica alla ricerca sulle malattie dell’essere umano, nonché sulla struttura e sulla funzione del corpo umano, condotta:
+La presente legge si applica alla ricerca sulle malattie dellcessere umano, nonché sulla struttura e sulla funzione del corpo umano, condotta:
 
 - a. con persone;
 - b. su persone decedute;
@@ -76,7 +76,7 @@ Ai sensi della presente legge si intende per:
 - i. *materiale biologico anonimizzato e dati sanitari anonimizzati:* il materiale biologico e i dati sanitari che non sono riferibili a una determinata persona o possono esserlo soltanto con un onere eccessivo;
 - j. *bambino:*un minore di età inferiore ai 14 anni;
 - k. *adolescente*: un minore di almeno 14 anni;
-- l. *sperimentazione clinica*: un progetto di ricerca con persone nel cui ambito è previsto di sottoporre le stesse a un intervento sanitario al fine di esaminarne gli effetti sulla salute o sulla struttura e sulla funzione del corpo umano.
+- l.[^4] ...
 
 ## Sezione 2: Principi
 
@@ -110,7 +110,7 @@ La ricerca sull’essere umano può essere condotta soltanto se affronta una que
 
 <sup>2</sup> La persona interessata ha il diritto di consultare i dati personali che la concernono.
 
-###### Art. 9[^4] Divieto di commercializzazione
+###### Art. 9[^5] Divieto di commercializzazione
 
 <sup>1</sup> È vietato offrire, concedere, richiedere o accettare un compenso o un altro vantaggio materiale per il corpo umano o sue parti in quanto tali.
 
@@ -207,9 +207,9 @@ A titolo eccezionale, la persona interessata può essere informata in modo parzi
 
 <sup>1</sup> Chi promuove un progetto di ricerca con persone è responsabile dei danni subiti dalle stesse in relazione con il progetto. Il Consiglio federale può prevedere deroghe alla responsabilità civile.
 
-<sup>2</sup> Le pretese di risarcimento si prescrivono secondo l’articolo 60 del Codice delle obbligazioni[^5]. Il Consiglio federale può prevedere un termine più lungo per singoli campi di ricerca.[^6]
+<sup>2</sup> Le pretese di risarcimento si prescrivono secondo l’articolo 60 del Codice delle obbligazioni[^6]. Il Consiglio federale può prevedere un termine più lungo per singoli campi di ricerca.[^7]
 
-<sup>3</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^7] sugli atti illeciti; per quanto riguarda l’esercizio di una funzione ufficiale, si applica la legge del 14 marzo 1958[^8] sulla responsabilità o il diritto cantonale sulla responsabilità.
+<sup>3</sup> Per il rimanente si applicano le disposizioni del Codice delle obbligazioni[^8] sugli atti illeciti; per quanto riguarda l’esercizio di una funzione ufficiale, si applica la legge del 14 marzo 1958[^9] sulla responsabilità o il diritto cantonale sulla responsabilità.
 
 ###### Art. 20 Garanzia
 
@@ -402,7 +402,7 @@ Il Consiglio federale disciplina i requisiti per una anonimizzazione e una codif
 
 <sup>2</sup> Se non vi è un consenso o un rifiuto documentato della persona deceduta, il suo corpo o parti del medesimo possono essere utilizzati a scopo di ricerca se gli stretti congiunti o una persona di fiducia che la persona deceduta aveva designato quando era ancora in vita vi acconsentono.
 
-<sup>3</sup> Il consenso degli stretti congiunti o della persona di fiducia è retto dall’articolo 8 della legge dell’8 ottobre 2004[^9] sui trapianti.
+<sup>3</sup> Il consenso degli stretti congiunti o della persona di fiducia è retto dall’articolo 8 della legge dell’8 ottobre 2004[^10] sui trapianti.
 
 <sup>4</sup> La ricerca su una persona deceduta da oltre 70 anni può essere condotta senza il consenso di cui al capoverso 2. Non può essere condotta se gli stretti congiunti vi si oppongono.
 
@@ -449,7 +449,7 @@ Il materiale biologico o i dati sanitari personali prelevati, raccolti o riutili
 
 <sup>1</sup> Il materiale biologico o i dati genetici possono essere esportati all’estero a scopo di ricerca se la persona interessata vi ha acconsentito dopo essere stata sufficientemente informata. Al consenso si applicano per analogia gli articoli 16, 22–24 e 32.
 
-<sup>2</sup> I dati sanitari personali non genetici possono essere comunicati all’estero a scopo di ricerca se sono adempiute le condizioni di cui all’articolo 6 della legge federale del 19 giugno 1992[^10] sulla protezione dei dati.
+<sup>2</sup> I dati sanitari personali non genetici possono essere comunicati all’estero a scopo di ricerca se sono adempiute le condizioni di cui all’articolo 6 della legge federale del 19 giugno 1992[^11] sulla protezione dei dati.
 
 ###### Art. 43 Conservazione
 
@@ -472,7 +472,12 @@ Un’autorizzazione della commissione d’etica competente è necessaria per:
 - a. condurre un progetto di ricerca; oppure
 - b. riutilizzare materiale biologico o dati sanitari personali a scopo di ricerca in assenza del consenso o dell’informazione sul diritto di opposizione (art. 34).
 
-<sup>2</sup> L’autorizzazione è rilasciata se le esigenze di natura etica, giuridica e scientifica della presente legge sono adempiute. La relativa decisione va presa entro due mesi dalla presentazione della domanda. Il Consiglio federale può prevedere termini di trattazione più brevi in funzione dei rischi.
+<sup>2</sup>
+
+L’autorizzazione è rilasciata se le esigenze di natura etica, giuridica e scientifica della presente legge sono adempiute. La relativa decisione va presa entro due mesi dalla presentazione della domanda. Il Consiglio federale può:
+
+- a. prevedere termini di trattazione più brevi in funzione dei rischi;
+- b. adeguare i termini di trattazione, se norme internazionali riconosciute lo esigono.[^12]
 
 <sup>3</sup> Il Consiglio federale può subordinare ad autorizzazione le modifiche apportate a un progetto di ricerca. Al riguardo, tiene conto delle norme internazionali riconosciute.
 
@@ -510,7 +515,9 @@ Il Consiglio federale può prevedere obblighi di notifica e di informazione, in 
 
 ###### Art. 49 Procedura
 
-<sup>1</sup> Il Consiglio federale disciplina la procedura affinché sia garantita l’uniformità e l’applicazione di norme nazionali e internazionali.
+<sup>1</sup> I documenti relativi alle procedure di autorizzazione e di notifica nonché alla trasmissione di rapporti e alla vigilanza sono registrati nel sistema d’informazione dei Cantoni di cui all’articolo 56*a*.[^13]
+
+<sup>1bis</sup> Il Consiglio federale disciplina la procedura affinché sia garantita un’esecuzione uniforme e l’applicazione delle norme nazionali e internazionali. Può stabilire che la presentazione delle domande, la corrispondenza e la comunicazione di decisioni debbano avvenire per via elettronica.[^14]
 
 <sup>2</sup> Il Consiglio federale può in particolare prevedere condizioni procedurali agevolate per progetti di ricerca con materiale biologico e dati genetici secondo l’articolo 32, nonché con dati sanitari personali non genetici secondo l’articolo 33.
 
@@ -540,7 +547,12 @@ Il Consiglio federale può prevedere obblighi di notifica e di informazione, in 
 
 ###### Art. 53 Composizione
 
-<sup>1</sup> Le commissioni d’etica devono essere costituite in modo tale da disporre delle competenze specialistiche e delle esperienze necessarie per svolgere i loro compiti. Sono costituite da specialisti di diversi settori, in particolare della medicina, dell’etica e del diritto. I Cantoni possono prevedere che i pazienti siano rappresentati nelle commissioni.
+<sup>1</sup>
+
+Le commissioni d’etica devono essere costituite in modo tale da disporre delle competenze specialistiche e delle esperienze necessarie per svolgere i loro compiti. Sono composte:
+
+- a. da specialisti di diversi settori, in particolare della medicina, dell’etica e del diritto; e
+- b. da almeno un rappresentante dei pazienti.[^15]
 
 <sup>2</sup> Le commissioni d’etica possono avvalersi di specialisti esterni in qualità di periti.
 
@@ -572,7 +584,7 @@ Il Consiglio federale può prevedere obblighi di notifica e di informazione, in 
 
 ###### Art. 56 Registro
 
-<sup>1</sup> Le sperimentazioni cliniche autorizzate devono essere iscritte in un registro pubblico. Il Consiglio federale può prevedere deroghe all’obbligo di registrazione fondandosi su norme internazionali riconosciute.
+<sup>1</sup> Le sperimentazioni cliniche autorizzate devono essere iscritte in un registro pubblico. Il Consiglio federale precisa le sperimentazioni cliniche e può prevedere deroghe all’obbligo di registrazione fondandosi su norme internazionali riconosciute.[^16]
 
 <sup>2</sup> Il Consiglio federale designa il registro indicando le relative modalità d’accesso e determinandone il contenuto, nonché l’obbligo di notifica e la procedura da seguire. Tiene conto delle norme internazionali riconosciute e, per quanto possibile, dei registri esistenti.
 
@@ -581,7 +593,22 @@ Il Consiglio federale può prevedere obblighi di notifica e di informazione, in 
 Il Consiglio federale può:
 
 - a. affidare l’istituzione e la tenuta del registro a organizzazioni di diritto pubblico o privato;
-- b. prevedere, in tali registri, la pubblicazione dei risultati dei progetti di ricerca registrati.
+- b.[^17] prevedere che i risultati dei progetti di ricerca registrati debbano essere pubblicati su una piattaforma riconosciuta.
+
+###### Art. 56a[^18] Sistema d’informazione dei Cantoni
+
+<sup>1</sup> I Cantoni gestiscono un sistema d’informazione comune per l’esecuzione della procedura di autorizzazione e di notifica, la trasmissione di rapporti e l’esercizio della vigilanza sui progetti di ricerca.
+
+<sup>2</sup> Il sistema contiene dati, compresi i dati personali inerenti a perseguimenti e sanzioni amministrativi o penali o concernenti la salute, necessari per l’esecuzione della procedura di autorizzazione e di notifica nonché per la trasmissione di rapporti e l’esercizio della vigilanza secondo la presente legge.
+
+<sup>3</sup> I Cantoni provvedono affinché il sistema d’informazione sia compatibile con il sistema d’informazione «Dispositivi medici» dell’Istituto svizzero per gli agenti terapeutici e con la banca dati europea dei dispositivi medici (Eudamed).
+
+<sup>4</sup>
+
+Il Consiglio federale può prevedere che:
+
+- a. i dati di cui al capoverso 2 concernenti sperimentazioni cliniche con dispositivi medici siano confrontati automaticamente con il sistema d’informazione «Dispositivi medici» dell’Istituto svizzero per gli agenti terapeutici o con Eudamed;
+- b. i dati di cui al capoverso 2 non degni di particolare protezione siano pubblicati, purché sia garantita la protezione dei segreti professionali e commerciali.
 
 ###### Art. 57 Obbligo del segreto
 
@@ -644,12 +671,12 @@ Dati confidenziali possono essere comunicati ad autorità e istituzioni estere e
 
 <sup>1</sup>
 
-Sempre che non si tratti di un reato più grave secondo il Codice penale[^11], è punito con una pena detentiva fino a tre anni o una pena pecuniaria chiunque intenzionalmente:
+Sempre che non si tratti di un reato più grave secondo il Codice penale[^19], è punito con una pena detentiva fino a tre anni o una pena pecuniaria chiunque intenzionalmente:
 
 - a. conduce un progetto di ricerca senza l’autorizzazione di una commissione d’etica o in violazione di un protocollo di ricerca autorizzato (art. 45) mettendo a rischio la salute delle persone che vi partecipano;
 - b. conduce un progetto di ricerca secondo i capitoli 2, 3, 5 o 6 senza il consenso prescritto dalla presente legge (art. 16, 17, 18 cpv. 3, 22 cpv. 1, 3 lett. a e 4, art. 23, 24, 26, 28, 30, 36 cpv. 1 e 2, 39 cpv. 1 e 40);
-- c.[^12] offre, concede, richiede o accetta un compenso o un altro vantaggio materiale per il corpo umano o sue parti in quanto tali;
-- c<sup>bis</sup>.[^13] utilizza il corpo umano o sue parti, se sono stati oggetto di un reato secondo la lettera c;
+- c.[^20] offre, concede, richiede o accetta un compenso o un altro vantaggio materiale per il corpo umano o sue parti in quanto tali;
+- c<sup>bis</sup>.[^21] utilizza il corpo umano o sue parti, se sono stati oggetto di un reato secondo la lettera c;
 - d. conduce un progetto di ricerca che si prefigge di modificare le caratteristiche dell’embrione o del feto che non siano correlate a una malattia (art. 25);
 - e. utilizza embrioni o feti provenienti da interruzioni di gravidanza e aborti spontanei per un progetto di ricerca prima che ne sia stato accertato il decesso (art. 39 cpv. 3 e 40 cpv. 2).
 
@@ -674,9 +701,9 @@ Sempre che non si tratti di un reato più grave secondo il Codice penale[^11], �
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^14] sul diritto penale amministrativo sono applicabili.
+<sup>2</sup> Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo sono applicabili.
 
-<sup>3</sup> Le autorità competenti comunicano all’UFSP tutte le sentenze pronunciate sulla base degli articoli 62 capoverso 1 lettere b–c<sup>bis</sup> o 63 capoverso 1 lettera c a seguito di un reato di cui è stato oggetto il corpo umano o sue parti.[^15]
+<sup>3</sup> Le autorità competenti comunicano all’UFSP tutte le sentenze pronunciate sulla base degli articoli 62 capoverso 1 lettere b–c<sup>bis</sup> o 63 capoverso 1 lettera c a seguito di un reato di cui è stato oggetto il corpo umano o sue parti.[^23]
 
 # Capitolo 12: Disposizioni finali
 
@@ -713,7 +740,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2014[^16]
+Data dell’entrata in vigore: 1° gennaio 2014[^24]
 
 Allegato
 
@@ -723,22 +750,30 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^17]
+...[^25]
 
 [^1]: RS 101
 [^2]: FF 2009 6979
 [^3]: RS 810.31
-[^4]: Nuovo testo giusta l’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
-[^5]: RS 220
-[^6]: Nuovo testo giusta l’all. n. 17 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^7]: RS 220
-[^8]: RS 170.32
-[^9]: RS 810.21
-[^10]: RS 235.1
-[^11]: RS 311.0
-[^12]: Nuovo testo giusta l’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
-[^13]: Introdotta dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
-[^14]: RS 313.0
-[^15]: Introdotto dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
-[^16]: DCF del 20 set. 2013.
-[^17]: Le mod. possono essere consultate alla RU 2013 3215.
+[^4]: Abrogata dall’all. della LF del 22 mar. 2019, con effetto dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^5]: Nuovo testo giusta l’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^6]: RS 220
+[^7]: Nuovo testo giusta l’all. n. 17 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^8]: RS 220
+[^9]: RS 170.32
+[^10]: RS 810.21
+[^11]: RS 235.1
+[^12]: Nuovo testo giusta l’all. della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^13]: Nuovo testo giusta l’all. della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^14]: Introdotto dall’all. della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^15]: Nuovo testo giusta l’all. della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^16]: Nuovo testo del per. giusta l’all. della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^17]: Nuovo testo giusta l’all. della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^18]: Introdotto dall’all. della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^19]: RS 311.0
+[^20]: Nuovo testo giusta l’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^21]: Introdotta dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^22]: RS 313.0
+[^23]: Introdotto dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^24]: DCF del 20 set. 2013.
+[^25]: Le mod. possono essere consultate alla RU 2013 3215.
