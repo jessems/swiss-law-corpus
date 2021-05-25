@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordinance of 20 September 2013 on Organisational Aspects of the Human Research Act (HRA Organisation Ordinance, OrgO-HRA)"
 short: "OrgO-HRA"
 lang: "en"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20140101/en/xml/fedlex-data-admin-ch-eli-cc-2013-644-20140101-en-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20210526/en/xml/fedlex-data-admin-ch-eli-cc-2013-644-20210526-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,15 +18,15 @@ Ordinance on Organisational Aspects<br>of the Human Research Act
 
 (HRA Organisation Ordinance, OrgO-HRA)
 
-of 20 September 2013 (Status as of 1 January 2014)
+of 20 September 2013 (Status as of 26 May 2021)
 
 The Swiss Federal Council,
 
-on the basis of Article 49 paragraphs 1 and 2, Article 53 paragraph 3, Article 59 paragraph 6, Article 60 paragraph 2 and Article 65 of the Human Research Act of 30 September 2011[^1] (HRA),
+on the basis of Articles 49 paragraphs 1 and 2, 53 paragraph 3, 59 paragraph 6, 60 paragraph 2 and 65 of the Human Research Act of 30 September 2011[^1] (HRA),
 
 ordains:
 
-# Chapter 1: Research Ethics Committee
+# Chapter 1 Research Ethics Committee
 
 ###### Art. 1 Composition
 
@@ -101,13 +101,14 @@ Members of the ethics committee shall withdraw from participation in cases where
 
 The ethics committee shall make decisions with the participation of three members on:
 
-- a. Category A clinical trials, as specified in Article 19 paragraph 1, Article 20 paragraph 1, Article 49 paragraph 1 and Article 61 paragraph 1 of the Ordinance of 20 September 2013[^2] on Clinical Trials (ClinO), provided that the trial does not raise any particular ethical, scientific or legal issues;
-- b. Category A research projects involving persons, as specified in Article 7 paragraph 1 of the Human Research Ordinance of 20 September 2013[^3];
+- a.[^2] Category A clinical trials, as specified in Article 19 paragraph 1, Article 20 paragraph 1, Article 49 paragraph 1 and Article 61 paragraph 1 of the Ordinance of 20 September 2013[^3] on Clinical Trials (ClinO), provided that the trial does not raise any particular ethical, scientific or legal issues;
+- a<sup>bis</sup>.<sup>[^4]</sup> clinical trials of devices in Subcategory A1 as referred to in Article 6 paragraph 1 of the Ordinance of 1 July 2020[^5] on Clinical Trials with Medical Devices, provided the trial does not raise any particular specific ethical, scientific or legal issues;
+- b. Category A research projects involving persons, as specified in Article 7 paragraph 1 of the Human Research Ordinance of 20 September 2013[^6];
 - c. the further use for research of biological material or health-related personal data in the absence of informed consent, in accordance with Article 34 HRA, provided that this does not raise any particular ethical, scientific or legal issues;
 - d. research projects involving deceased persons, with the exception of research projects involving deceased persons undergoing artificial respiration, as specified in Article 37 paragraph 2 HRA;
 - e. significant changes to authorised research projects, if they raise particular ethical, scientific or legal issues.
 
-<sup>2</sup> The group of three must comprise members from different disciplines specified in Article 1 paragraph 1.
+<sup>2</sup> The group of three must comprise members from different disciplines specified in Article 1.[^7]
 
 <sup>3</sup> The conduct of proceedings in writing is permissible if no members request oral deliberations.
 
@@ -144,7 +145,7 @@ The chair or vice-chair of the ethics committee shall make decisions on:
 
 The cantonal supervisory authority shall notify the coordination office as specified in Article 10 of the responsible ethics committee.
 
-# Chapter 2: Coordination Office
+# Chapter 2 Coordination Office
 
 ###### Art. 10
 
@@ -160,11 +161,11 @@ In particular, the coordination office has the following duties:
 - d. It participates in the design and implementation of basic and further training for members of ethics committees.
 - e. It provides information for the public, preparing in particular a summary of the annual reports submitted by ethics committees and a statistical overview of the research projects authorised.
 
-<sup>3</sup> It may, within the framework of the operation of the portal and the supplementary federal database in accordance with Article 67 ClinO[^4], enable the electronic exchange of documents relating to the authorisation and notification procedures between applicants and authorisation authorities.
+<sup>3</sup> It may, within the framework of the operation of the portal and the supplementary federal database in accordance with Article 67 ClinO[^8], enable the electronic exchange of documents relating to the authorisation and notification procedures between applicants and authorisation authorities.
 
 <sup>4</sup> It shall issue guidelines on the content of the reports to be submitted by ethics committees in accordance with Article 55 paragraph 2 HRA.
 
-# Chapter 3: Data Protection
+# Chapter 3 Data Protection
 
 ###### Art. 11 Disclosure of personal data
 
@@ -209,13 +210,17 @@ In the absence of legislation that guarantees adequate protection, personal data
 - c. sufficient safeguards, in particular contractual clauses, ensure an adequate level of protection abroad; or
 - d. the data subject has consented in the particular case.
 
-# Chapter 4: Commencement
+# Chapter 4 Commencement
 
 ###### Art. 13
 
 This Ordinance shall come into force on 1 January 2014.
 
 [^1]: SR 810.30
-[^2]: SR …
-[^3]: SR …
-[^4]: SR 810.305
+[^2]: Amended by Annex No 3 of the O of 19 May 2021, in force since 26 May 2021 (AS 2021 281).
+[^3]: SR 810.305
+[^4]: Inserted by Annex 2 No 3 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^5]: SR 812.213.3
+[^6]: SR 810.301
+[^7]: Amended by Annex 2 No 3 of the O of 1 July 2020 on Clinical Trials with Medical Devices, in force since 26 May 2021 (AS 2020 3033).
+[^8]: SR 810.305
