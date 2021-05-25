@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordinanza sull'organizzazione del 20 settembre 2013 relativa alla legge sulla ricerca umana (Ordinanza sull'organizzazione relativa alla LRUm, Org-LRUm)"
 short: "Org-LRUm"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2013-644-20140101-it-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20210526/it/xml/fedlex-data-admin-ch-eli-cc-2013-644-20210526-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza sull’organizzazione <br>relativa alla legge sulla ricerca umana
 
 (Ordinanza sull’organizzazione relativa alla LRUm, Org-LRUm)
 
-del 20 settembre 2013 (Stato 1° gennaio 2014)
+del 20 settembre 2013 (Stato 26 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -99,13 +99,14 @@ I membri della commissione d’etica si ricusano se:
 
 La commissione d’etica decide nella composizione di tre membri su:
 
-- a. sperimentazioni cliniche della categoria A secondo gli articoli 19 capoverso 1, 20 capoverso 1, 49 capoverso 1 e 61 capoverso 1 dell’ordinanza del 20 settembre 2013[^2] sulle sperimentazioni cliniche nella ricerca umana (OSRUm), se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
-- b. progetti di ricerca con persone della categoria A secondo l’articolo 7 capoverso 1 dell’ordinanza del 20 settembre 2013[^3] sulla ricerca umana;
+- a.[^2] sperimentazioni cliniche della categoria A secondo gli articoli 19 capoverso 1, 20 capoverso 1, 49 capoverso 1 e 61 capoverso 1 dell’ordinanza del 20 settembre 2013<sup>[^3]</sup> sulle sperimentazioni cliniche (OSRUm), se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
+- a<sup>bis</sup>.[^4] sperimentazioni cliniche con dispositivi della sottocategoria A1 secondo l’articolo 6 capoverso 1 dell’ordinanza del 1° luglio 2020 [^5] sulle sperimentazioni cliniche con dispositivi medici, se la sperimentazione non solleva questioni particolari di natura etica, scientifica o giuridica;
+- b. progetti di ricerca con persone della categoria A secondo l’articolo 7 capoverso 1 dell’ordinanza del 20 settembre 2013[^6] sulla ricerca umana;
 - c. la riutilizzazione di materiale biologico e di dati sanitari personali per la ricerca in caso di assenza di consenso o informazione secondo l’articolo 34 LRUm, se non solleva questioni particolari di natura etica, scientifica o giuridica;
 - d. progetti di ricerca su persone decedute, ad eccezione dei progetti di ricerca su persone decedute sottoposte a respirazione artificiale secondo l’articolo 37 capoverso 2 LRUm;
 - e. modifiche essenziali apportate a progetti di ricerca autorizzati, se sollevano questioni particolari di natura etica, scientifica o giuridica.
 
-<sup>2</sup> La composizione a tre include membri di diversi settori secondo l’articolo 1 capoverso 1.
+<sup>2</sup> La composizione a tre include membri di diversi settori secondo l’articolo 1.[^7]
 
 <sup>3</sup> Una procedura scritta è ammessa se nessun membro esige una deliberazione orale.
 
@@ -158,7 +159,7 @@ L’organo di coordinamento ha in particolare i seguenti compiti:
 - d. partecipa alla concezione e all’esecuzione di programmi di formazione e di formazione continua destinati ai membri delle commissioni d’etica;
 - e. informa il pubblico, segnatamente redigendo una sintesi dei rapporti annuali delle commissioni d’etica e un compendio statistico dei progetti di ricerca autorizzati.
 
-<sup>3</sup> Nell’ambito della gestione del portale e della banca dati complementare della Confederazione di cui all’articolo 67 OSRUm[^4], può consentire lo scambio elettronico di documenti delle procedure di autorizzazione e di notifica tra i richiedenti e le autorità preposte al rilascio dell’autorizzazione.
+<sup>3</sup> Nell’ambito della gestione del portale e della banca dati complementare della Confederazione di cui all’articolo 67 OSRUm[^8], può consentire lo scambio elettronico di documenti delle procedure di autorizzazione e di notifica tra i richiedenti e le autorità preposte al rilascio dell’autorizzazione.
 
 <sup>4</sup> Esso emana direttive sul contenuto dei rapporti delle commissioni d’etica conformemente all’articolo 55 capoverso 2 LRUm.
 
@@ -214,6 +215,10 @@ In assenza di una legislazione che garantisca una protezione adeguata, i dati pe
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
 [^1]: RS 810.30
-[^2]: RS 810.305
-[^3]: RS 810.301
-[^4]: RS 810.305
+[^2]: Nuovo testo giusta l’all. n. 3 dell’O del 19 mag. 2021, in vigore dal 26 mag. 2021 (RU 2021 281).
+[^3]: RS 810.305
+[^4]: Introdotta dall’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
+[^5]: RS 812.213.3
+[^6]: RS 810.301
+[^7]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 1° lug. 2020 sulle sperimentazioni cliniche con dispositivi medici, in vigore dal 26 mag. 2021 (RU 2020 3033).
+[^8]: RS 810.305

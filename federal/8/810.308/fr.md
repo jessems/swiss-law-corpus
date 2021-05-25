@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/644"
 title: "Ordonnance d'organisation du 20 septembre 2013 concernant la loi relative à la recherche sur l'être humain (Ordonnance d'organisation concernant la LRH, Org LRH)"
 short: "Org LRH"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20140101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-644-20140101-fr-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/644/20210526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-644-20210526-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance d’organisation<br>concernant la loi relative à la recherche sur l�
 
 (Ordonnance d’organisation concernant la LRH, Org LRH)
 
-du 20 septembre 2013 (Etat le 1<sup>er</sup> janvier 2014)
+du 20 septembre 2013 (Etat le 26 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -38,7 +38,7 @@ La commission d’éthique de la recherche (commission d’éthique) est constit
 - d. pharmacie ou médecine pharmaceutique;
 - e. biologie;
 - f. biostatistique;
-- g. éthique; et
+- g. éthique, et
 - h. droit, protection des données incluse.
 
 <sup>2</sup> Les deux sexes et les groupes professionnels doivent être représentés équitablement au sein de la commission d’éthique.
@@ -61,14 +61,14 @@ Les personnes qui travaillent au secrétariat scientifique doivent avoir:
 
 - a. accompli des études universitaires complètes en médecine, pharmacie, sciences naturelles, psychologie ou droit;
 - b. une formation suffisante en matière de bonnes pratiques cliniques;
-- c. des connaissances sur les méthodes scientifiques des projets de recherche sur l’être humain; et
+- c. des connaissances sur les méthodes scientifiques des projets de recherche sur l’être humain, et
 - d. des connaissances sur les conditions légales s’appliquant à la recherche sur l’être humain.
 
 <sup>2</sup>
 
 Les ressources en personnel du secrétariat scientifique sont calculées de manière à:
 
-- a. assurer une disponibilité suffisante pour la commission et les requérants; et
+- a. assurer une disponibilité suffisante pour la commission et les requérants, et
 - b. garantir le respect des délais de procédure.
 
 ###### Art. 4 Récusation
@@ -78,7 +78,7 @@ Les ressources en personnel du secrétariat scientifique sont calculées de mani
 Les membres de la commission d’éthique se récusent, quand:
 
 - a. ils prennent part eux-mêmes au projet de recherche ou que, pour d’autres raisons, ils y ont un intérêt personnel;
-- b. des personnes auxquelles ils sont habilités à donner des instructions, aux ordres desquelles ils sont soumis ou avec lesquelles ils sont personnellement liés prennent part au projet de recherche; ou quand
+- b. des personnes auxquelles ils sont habilités à donner des instructions, aux ordres desquelles ils sont soumis ou avec lesquelles ils sont personnellement liés prennent part au projet de recherche, ou quand
 - c. ils sont impliqués dans le projet pour d’autres raisons.
 
 <sup>2</sup> Les membres impliqués ne peuvent pas prendre part aux délibérations ni à la prise de décision concernant l’objet en question.
@@ -99,13 +99,14 @@ Les membres de la commission d’éthique se récusent, quand:
 
 La commission d’éthique statue dans une composition à trois membres sur:
 
-- a. les essais cliniques de la catégorie A selon les art. 19, al. 1, 20, al. 1, 49, al. 1, et 61, al. 1, de l’ordonnance du 20 septembre 2013 sur les essais cliniques (OClin)[^2], si l’essai ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
-- b. les projets de recherche sur des personnes de la catégorie A selon l’art. 7, al. 1, de l’ordonnance du 20 septembre 2013 relative à la recherche sur l’être humain[^3];
+- a.[^2] les essais cliniques de la catégorie A au sens des art. 19, al. 1, 20, al. 1, 49, al. 1, et 61, al. 1, de l’ordonnance du 20 septembre 2013 sur les essais cliniques (OClin)<sup>[^3]</sup> si l’essai ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
+- a<sup>bis</sup>.[^4] les essais cliniques avec des dispositifs médicaux de la sous-catégorie A1 au sens de l’art. 6, al. 1, de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les essais cliniques avec des dispositifs médicaux[^5] si l’essai ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
+- b. les projets de recherche sur des personnes de la catégorie A selon l’art. 7, al. 1, de l’ordonnance du 20 septembre 2013 relative à la recherche sur l’être humain[^6];
 - c. la réutilisation de matériel biologique et de données personnelles liées à la santé à des fins de recherche en cas de défaut de consentement ou d’information selon l’art. 34 LRH, si le projet de recherche ne soulève pas de questions spécifiques d’ordre éthique, scientifique ou juridique;
 - d. les projets de recherche sur des personnes décédées, exception faite des projets de recherche sur des personnes décédées placées sous respiration artificielle selon l’art. 37, al. 2, LRH;
 - e. les modifications essentielles apportées aux projets de recherche autorisés soulevant des questions spécifiques d’ordre éthique, scientifique ou juridique.
 
-<sup>2</sup> La composition à trois doit comprendre des membres appartenant à différents domaines selon l’art. 1, al. 1.
+<sup>2</sup> La composition à trois doit comprendre des membres appartenant à différents domaines visés à l’art. 1.[^7]
 
 <sup>3</sup> Une procédure écrite est autorisée si aucun membre n’exige des délibérations orales.
 
@@ -113,7 +114,7 @@ La commission d’éthique statue dans une composition à trois membres sur:
 
 La procédure ordinaire est appliquée quand:
 
-- a. il n’y a pas d’unanimité; ou quand
+- a. il n’y a pas d’unanimité, ou quand
 - b. un membre de la composition à trois le demande.
 
 ###### Art. 7 Décision présidentielle
@@ -158,7 +159,7 @@ L’organe de coordination assume notamment les tâches suivantes:
 - d. il participe à la conception et à la réalisation de programmes de formation et de formation continue destinés aux membres des commissions d’éthique;
 - e. il informe le public, notamment en résumant les rapports annuels des commissions d’éthique et en dressant un aperçu statistique des projets de recherche autorisés.
 
-<sup>3</sup> Dans le cadre de l’exploitation du portail et de la banque de données complémentaire de la Confédération visée à l’art. 67 OClin[^4], il peut permettre l’échange électronique de documents de la procédure d’autorisation et d’annonce entre le requérant et les autorités chargées d’octroyer l’autorisation.
+<sup>3</sup> Dans le cadre de l’exploitation du portail et de la banque de données complémentaire de la Confédération visée à l’art. 67 OClin[^8], il peut permettre l’échange électronique de documents de la procédure d’autorisation et d’annonce entre le requérant et les autorités chargées d’octroyer l’autorisation.
 
 <sup>4</sup> Il émet des directives sur le contenu des rapports des commissions d’éthique selon l’art. 55, al. 2, LRH.
 
@@ -171,7 +172,7 @@ L’organe de coordination assume notamment les tâches suivantes:
 Avant que l’autorité d’exécution ne communique des données personnelles aux services compétents selon l’art. 59, al. 1 et 2, LRH, elle invite la personne concernée à prendre position et lui fournit en même temps des informations sur:
 
 - a. le but de la communication des données;
-- b. l’étendue des données qui doivent être communiquées; et
+- b. l’étendue des données qui doivent être communiquées, et
 - c. le destinataire des données.
 
 <sup>2</sup>
@@ -180,12 +181,12 @@ Les obligations visées à l’al. 1 ne s’appliquent pas quand:
 
 - a. la personne concernée a déjà été suffisamment informée;
 - b. la communication de données est évidente du fait des circonstances dans le cas d’espèce;
-- c. il existe un risque imminent que des droits ou d’autres intérêts importants de tiers soient menacés ou que l’exécution de tâches légales soit entravée; ou quand
+- c. il existe un risque imminent que des droits ou d’autres intérêts importants de tiers soient menacés ou que l’exécution de tâches légales soit entravée, ou quand
 - d. la personne concernée est introuvable.
 
 <sup>3</sup> Si les données doivent être publiées en application de l’art. 59, al. 3, LRH, toutes les indications qui, combinées, permettent de rétablir l’identité de la personne sans efforts disproportionnés doivent être rendues méconnaissables ou être détruites. Il s’agit notamment du nom, de l’adresse, de la date de naissance et des numéros d’identification caractéristiques.
 
-###### Art. 12 Echange de données avec des autorités et des institutions étrangères
+###### Art. 12 Échange de données avec des autorités et des institutions étrangères
 
 <sup>1</sup>
 
@@ -193,7 +194,7 @@ Sont autorisés à échanger des données confidentielles avec des autorités et
 
 - a. la commission d’éthique compétente;
 - b. l’autorité cantonale de surveillance;
-- c. l’Institut suisse des produits thérapeutiques; et
+- c. l’Institut suisse des produits thérapeutiques, et
 - d. l’OFSP.
 
 <sup>2</sup> Les données personnelles qui contiennent des données confidentielles peuvent être transmises à des autorités et des institutions étrangères ainsi qu’à des organisations internationales seulement si la personnalité de la personne concernée n’est pas gravement menacée, notamment en raison de l’absence de législation assurant un niveau de protection adéquat.
@@ -204,7 +205,7 @@ En l’absence de législation assurant un niveau de protection adéquat, les do
 
 - a. la communication est nécessaire pour protéger la vie ou l’intégrité corporelle de la personne concernée;
 - b. la communication est indispensable pour écarter un danger imminent pour la santé publique;
-- c. des garanties suffisantes, notamment contractuelles, permettent d’assurer un niveau de protection adéquat à l’étranger; ou que
+- c. des garanties suffisantes, notamment contractuelles, permettent d’assurer un niveau de protection adéquat à l’étranger, ou que
 - d. la personne concernée a donné en l’espèce son consentement.
 
 # Chapitre 4 Entrée en vigueur
@@ -214,6 +215,10 @@ En l’absence de législation assurant un niveau de protection adéquat, les do
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2014.
 
 [^1]: RS 810.30
-[^2]: RS 810.305
-[^3]: RS 810.301
-[^4]: RS 810.305
+[^2]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 19 mai 2021, en vigueur depuis le 26 mai 2021 (RO 2021 281).
+[^3]: RS 810.305
+[^4]: Introduite par l’annexe 2 ch. 2 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
+[^5]: RS 812.213.3
+[^6]: RS 810.301
+[^7]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
+[^8]: RS 810.305
