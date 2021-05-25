@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Verordnung vom 20. September 2013 über die Humanforschung mit Ausnahme der klinischen Versuche (Humanforschungsverordnung, HFV)"
 short: "HFV"
 lang: "de"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180424/de/xml/fedlex-data-admin-ch-eli-cc-2013-642-20180424-de-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20210526/de/xml/fedlex-data-admin-ch-eli-cc-2013-642-20210526-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Humanforschung mit Ausnahme <br>der klinischen Versuche
 
 (Humanforschungsverordnung, HFV)
 
-vom 20. September 2013 (Stand am 24. April 2018)
+vom 20. September 2013 (Stand am 26. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -98,8 +98,8 @@ Die Entnahme biologischen Materials oder die Erhebung gesundheitsbezogener Perso
 - b. periphere venöse oder kapillare Blutentnahmen sowie kleinflächige Stanzbiopsien der Haut;
 - c. die Entnahme oder Abgabe von Körpersubstanzen ohne invasive Massnahmen (insbesondere Speichel-, Urin- und Stuhlproben);
 - d. Abstriche;
-- e. Magnetresonanztomographien ohne Kontrastmittel, Ultraschalluntersu-<br> chungen oder Elektrogramme;
-- f. Untersuchungen mit Medizinprodukten mit Konformitätskennzeichen ohne Kontrastmittel beziehungsweise mit zugelassenen Arzneimitteln, die ionisierende Strahlen aussenden können, sofern die effektive Dosis[^3] unter 5 mSv pro Forschungsprojekt und teilnehmender Person liegt.
+- e. Magnetresonanztomographien ohne Kontrastmittel, Ultraschalluntersuchungen oder Elektrogramme;
+- f.[^3] Untersuchungen mit Medizinprodukten nach Artikel 3 der Medizinprodukteverordnung vom 1. Juli 2020[^4], die ein Konformitätskennzeichen aufweisen und ohne Kontrastmittel angewendet werden, und Untersuchungen mit zugelassenen Arzneimitteln, die ionisierende Strahlen aussenden können, sofern die effektive Dosis unter 5 mSv pro Forschungsprojekt und teilnehmender Person liegt.
 
 ###### Art. 8 Aufklärung
 
@@ -161,7 +161,7 @@ Die Anonymisierung des biologischen Materials und der Personendaten kann unterbl
 
 ###### Art. 11 Forschungsprojekte in Notfallsituationen
 
-Auf Forschungsprojekte in Notfallsituationen sind die Artikel 15–17 KlinV[^4] sinngemäss anwendbar.
+Auf Forschungsprojekte in Notfallsituationen sind die Artikel 15–17 KlinV[^5] sinngemäss anwendbar.
 
 ###### Art. 12 Ausnahmen von der Haftpflicht
 
@@ -178,7 +178,7 @@ Von der Haftpflicht gemäss Artikel 19 Absatz 1 HFG wird befreit, wer beweist, d
 
 <sup>3</sup> Die Sicherstellung muss Schäden umfassen, die bis zu 10 Jahren nach Beendigung des Forschungsprojekts eintreten.
 
-<sup>4</sup> Im Übrigen sind die Artikel 11, 13 Absatz 1 und 14 KlinV[^5] sinngemäss anwendbar.
+<sup>4</sup> Im Übrigen sind die Artikel 11, 13 Absatz 1 und 14 KlinV[^6] sinngemäss anwendbar.
 
 ## 2. Abschnitt: Bewilligungsverfahren
 
@@ -208,7 +208,7 @@ Die zuständige Ethikkommission überprüft:
   - 8. die Einhaltung der Vorgaben zur wissenschaftlichen Integrität;
 - d. die Vollständigkeit der Unterlagen zur Rekrutierung, zur Aufklärung und zur Einwilligung sowie deren Verständlichkeit, namentlich in Bezug auf den allfälligen Einbezug besonders verletzbarer Personen;
 - e. bei Forschungsprojekten der Kategorie B die Sicherstellung des Rechts auf Entschädigung im Schadensfall (Art. 20 HFG);
-- f. bei Untersuchungen mit Strahlungsquellen[^6] zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des Bundesamtes für Gesundheit (BAG) gemäss Artikel 19 Absatz 2 vorliegt;
+- f. bei Untersuchungen mit Strahlungsquellen[^7] zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des Bundesamtes für Gesundheit (BAG) gemäss Artikel 19 Absatz 2 vorliegt;
 - g. die fachliche Qualifikation der Projektleitung und der weiteren Forschenden;
 - h. die Einhaltung der Vorgaben zur Aufbewahrung des biologischen Materials oder der gesundheitsbezogenen Personendaten nach Artikel 5;
 - i. die Eignung der Infrastrukturen am Durchführungsort;
@@ -262,7 +262,7 @@ Die Projektleitung reicht zusätzlich dem BAG die Gesuchsunterlagen nach Anhang 
 
 - a. ein Radiopharmazeutikum zur Anwendung kommt, das in der Schweiz nicht zugelassen ist;
 - b. ein Radiopharmazeutikum zur Anwendung kommt, das in der Schweiz zugelassen ist und es sich nicht um eine nuklearmedizinische Routineuntersuchungen handelt; oder
-- c. eine andere radioaktive Quelle[^7] zur Anwendung kommt.
+- c. eine andere radioaktive Quelle[^8] zur Anwendung kommt.
 
 <sup>3</sup> Das BAG nimmt zuhanden der Ethikkommission Stellung zur Einhaltung der Strahlenschutzgesetzgebung sowie zur Dosisabschätzung.
 
@@ -305,9 +305,9 @@ Als schwerwiegendes Ereignis gilt jedes nachteilige Ereignis, bei dem nicht ausg
 
 Die Projektleitung meldet der Ethikkommission den Abbruch oder Abschluss des Forschungsprojekts innerhalb von 90 Tagen.
 
-###### Art. 23[^8] Überprüfung, Meldung und Berichterstattung bei der Anwendung von Strahlungsquellen
+###### Art. 23[^9] Überprüfung, Meldung und Berichterstattung bei der Anwendung von Strahlungsquellen
 
-<sup>1</sup> Die Projektleitung überprüft bei Untersuchungen mit Strahlungsquellen die Einhaltung des Dosisrichtwerts nach Artikel 45 der Strahlenschutzverordnung vom 26. April 2017[^9].
+<sup>1</sup> Die Projektleitung überprüft bei Untersuchungen mit Strahlungsquellen die Einhaltung des Dosisrichtwerts nach Artikel 45 der Strahlenschutzverordnung vom 26. April 2017[^10].
 
 <sup>2</sup> Sie meldet eine Überschreitung des zulässigen Dosisrichtwertes innerhalb von sieben Arbeitstagen nach Bekanntwerden der zuständigen Ethikkommission.
 
@@ -578,7 +578,7 @@ Das Eidgenössische Departement des Innern kann die Anhänge entsprechend der in
 
 <sup>2</sup> Auf Gesuch hin kann die Behörde, die das Forschungsprojekt vor dem 1. Januar 2014 bewilligt hat, das Forschungsprojekt in die Kategorie A einteilen. Diesfalls richten sich die Haftungs-, Sicherstellungs- und Meldepflichten nach neuem Recht.
 
-<sup>3</sup> Die Ethikkommission trifft den Entscheid nach Absatz 2 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^10].
+<sup>3</sup> Die Ethikkommission trifft den Entscheid nach Absatz 2 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^11].
 
 <sup>4</sup>
 
@@ -627,7 +627,7 @@ Anhang 2
 ## 2 Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche Untersuchungen mit Strahlungsquellen umfassen
 
 - 2.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 2.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^11].
+- 2.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^12].
 
 ## 3 Zusätzliche Gesuchsunterlagen für Forschungsprojekte, welche Untersuchungen mit radioaktiven Quellen umfassen und eine Stellungnahme des BAG nach Artikel 19 Absatz 2 erfordern
 
@@ -635,7 +635,7 @@ Anhang 2
 - 3.2 bei zugelassenen Radiopharmazeutika: die Fachinformation;
 - 3.3 bei nicht zugelassenen Radiopharmazeutika: Angaben zum Herstellungsverfahren und zur Qualitätskontrolle des Radiopharmazeutikums sowie die Namen der hierfür verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation;
 - 3.4 die Namen der für die Anwendung des Radiopharmazeutikums am Menschen verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation;
-- 3.5 Angaben gemäss Formular des BAG für Forschungsprojekte mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^12].
+- 3.5 Angaben gemäss Formular des BAG für Forschungsprojekte mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^13].
 
 ## 4 Gesuchsunterlagen für Forschungsprojekte, bei denen biologisches Material oder gesundheitsbezogene Personendaten weiterverwendet werden
 
@@ -703,13 +703,14 @@ Anhang 2
 
 [^1]: SR 810.30
 [^2]: SR 810.305
-[^3]: Die Berichtigung (Ersatz von Ausdrücken) vom 24. April 2018 betrifft nur den französischen und italienischen Text (AS 2018 1653).
-[^4]: SR 810.305
+[^3]: Fassung gemäss Anhang 2 Ziff. 1 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^4]: SR 812.213
 [^5]: SR 810.305
-[^6]: Ausdruck gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^6]: SR 810.305
 [^7]: Ausdruck gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^8]: Fassung gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
-[^9]: SR 814.501
-[^10]: SR 810.308
-[^11]: SR 814.50
-[^12]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.
+[^8]: Ausdruck gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: Fassung gemäss Anhang 11 Ziff. 5 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
+[^10]: SR 814.501
+[^11]: SR 810.308
+[^12]: SR 814.50
+[^13]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.

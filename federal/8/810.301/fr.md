@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/642"
 title: "Ordonnance du 20 septembre 2013 relative à la recherche sur l'être humain à l'exception des essais cliniques (Ordonnance relative à la recherche sur l'être humain, ORH)"
 short: "ORH"
 lang: "fr"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20180424/fr/xml/fedlex-data-admin-ch-eli-cc-2013-642-20180424-fr-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/642/20210526/fr/xml/fedlex-data-admin-ch-eli-cc-2013-642-20210526-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la recherche sur l’être humain à l’exception des
 
 (Ordonnance relative à la recherche sur l’être humain, ORH)
 
-du 20 septembre 2013 (Etat le 24 avril 2018)
+du 20 septembre 2013 (Etat le 26 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -81,7 +81,7 @@ Quiconque conserve du matériel biologique à des fins de recherche doit notamme
 
 Est réputé être un projet de recherche en vertu du présent chapitre tout projet pour lequel du matériel biologique est prélevé sur une personne ou des données personnelles liées à sa santé sont collectées dans le but:
 
-- a. de répondre à une problématique scientifique; ou
+- a. de répondre à une problématique scientifique, ou
 - b. de réutiliser le matériel biologique ou les données liées à la santé à des fins de recherche.
 
 ###### Art. 7 Classification
@@ -99,7 +99,7 @@ Les risques et les contraintes inhérents au prélèvement de matériel biologiq
 - c. le prélèvement ou le recueil de substances corporelles sans mesures invasives (notamment l’échantillon de salive, d’urine ou de selles);
 - d. les frottis;
 - e. les tomographies à résonance magnétique sans produit de contraste, les échographies et les électrogrammes;
-- f. les examens au moyen de dispositifs médicaux pourvus d’une marque de conformité sans produit de contraste ou au moyen de médicaments autorisés susceptibles d’émettre des rayonnements ionisants, dans la mesure où la dose efficace[^3] est inférieure à 5 mSv par projet de recherche et par personne examinée.
+- f.[^3] les examens au moyen de dispositifs médicaux visés à l’art. 3 de l’ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux[^4] pourvus d’un marquage de conformité sans produit de contraste ou au moyen de médicaments autorisés susceptibles d’émettre des rayonnements ionisants, dans la mesure où la dose efficace est inférieure à 5 mSv par projet de recherche et par personne examinée.
 
 ###### Art. 8 Information
 
@@ -129,21 +129,21 @@ En plus des informations figurant à l’art. 16, al. 2, LRH, la personne concer
 L’information et le consentement peuvent avoir lieu et être documentés sous une forme autre que la forme écrite:
 
 - a. lorsqu’il s’agit d’un projet de recherche de catégorie A selon la présente ordonnance qui est réalisé avec des adultes capables de discernement;
-- b. lorsqu’une information et un consentement écrits sont disproportionnés en raison du dispositif du projet; et
+- b. lorsqu’une information et un consentement écrits sont disproportionnés en raison du dispositif du projet, et
 - c. lorsque l’exception à la forme écrite est prévue dans la demande adressée à la commission d’éthique de la recherche (commission d’éthique) compétente.
 
 <sup>2</sup>
 
 Dans le cas d’espèce, l’information et le consentement peuvent avoir lieu sous une forme autre que la forme écrite:
 
-- a. lorsque, pour des raisons corporelles ou cognitives, la personne concernée ne peut pas lire ou écrire; et
+- a. lorsque, pour des raisons corporelles ou cognitives, la personne concernée ne peut pas lire ou écrire, et
 - b. lorsque la direction du projet apporte la preuve de l’information et du consentement, notamment par le biais d’une attestation écrite de témoins ou de l’enregistrement du consentement donné verbalement.
 
 <sup>3</sup>
 
 Dans le cas d’espèce, l’information peut être donnée sous une autre forme que la forme écrite:
 
-- a. lorsque les connaissances linguistiques de la personne concernée sont telles qu’une information par écrit représente une charge disproportionnée; et
+- a. lorsque les connaissances linguistiques de la personne concernée sont telles qu’une information par écrit représente une charge disproportionnée, et
 - b. lorsque, pour l’information verbale, un traducteur indépendant et qualifié est consulté et que celui-ci confirme par écrit que l’information a eu lieu.
 
 ###### Art. 10 Conséquences de la révocation
@@ -154,20 +154,20 @@ Dans le cas d’espèce, l’information peut être donnée sous une autre forme
 
 L’anonymisation du matériel biologique ou des données personnelles n’est pas nécessaire:
 
-- a. lorsque la personne concernée y a expressément renoncé au moment de la révocation; ou
+- a. lorsque la personne concernée y a expressément renoncé au moment de la révocation, ou
 - b. lorsqu’il est évident depuis le début du projet de recherche qu’une anonymisation n’est pas possible et que la personne concernée a consenti à participer au projet après avoir été suffisamment informée de cette circonstance.
 
 <sup>3</sup> Un suivi médical doit être proposé à la personne qui révoque son consentement, dans la mesure où il est nécessaire pour protéger sa santé.
 
 ###### Art. 11 Projets de recherche en situation d’urgence
 
-Les art. 15 à 17 OClin[^4] sont applicables par analogie aux projets de recherche réalisés en situation d’urgence.
+Les art. 15 à 17 OClin[^5] sont applicables par analogie aux projets de recherche réalisés en situation d’urgence.
 
 ###### Art. 12 Exceptions à la responsabilité
 
 Est libéré de la responsabilité au sens de l’art. 19, al. 1, LRH celui qui prouve que le dommage:
 
-- a. n’a que des effets minimaux sur la santé et est temporaire; et
+- a. n’a que des effets minimaux sur la santé et est temporaire, et
 - b. ne dépasse pas l’ampleur qui est à prévoir en fonction de l’état de la science.
 
 ###### Art. 13 Garantie
@@ -178,7 +178,7 @@ Est libéré de la responsabilité au sens de l’art. 19, al. 1, LRH celui qui 
 
 <sup>3</sup> La garantie doit couvrir les dommages survenus dans les dix ans à compter de la fin du projet de recherche.
 
-<sup>4</sup> Au surplus, les art. 11, 13, al. 1, et 14 OClin[^5] sont applicables par analogie.
+<sup>4</sup> Au surplus, les art. 11, 13, al. 1, et 14 OClin[^6] sont applicables par analogie.
 
 ## Section 2 Procédure d’autorisation
 
@@ -208,7 +208,7 @@ La commission d’éthique compétente vérifie:
   - 8. au respect des prescriptions relatives à l’intégrité scientifique;
 - d. l’intégralité des documents relatifs au recrutement, à l’information et au consentement ainsi que leur intelligibilité, notamment pour ce qui a trait à l’intégration éventuelle de personnes particulièrement vulnérables;
 - e. pour les projets de recherche de catégorie B, la garantie du droit à l’indemnisation en cas de dommages (art. 20 LRH);
-- f. en outre, pour les examens à l’aide de sources de rayonnement[^6], la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose sauf si un avis de l’Office fédéral de la santé publique (OFSP) doit être sollicité en application de l’art. 19, al. 2;
+- f. en outre, pour les examens à l’aide de sources de rayonnement[^7], la conformité à la législation sur la radioprotection ainsi que l’estimation de la dose sauf si un avis de l’Office fédéral de la santé publique (OFSP) doit être sollicité en application de l’art. 19, al. 2;
 - g les qualifications professionnelles de la direction du projet et des autres chercheurs;
 - h. le respect des prescriptions sur la conservation du matériel biologique ou des données personnelles liées à la santé selon l’art. 5;
 - i. l’existence d’infrastructures appropriées au lieu de réalisation du projet de recherche;
@@ -245,7 +245,7 @@ Sont considérées comme des modifications essentielles:
 
 - a. les modifications qui ont une influence sur la sécurité et la santé des personnes participant au projet de recherche ainsi que sur leurs droits et leurs obligations;
 - b. les modifications du plan de recherche qui ont trait à l’objectif ou à la problématique centrale du projet de recherche, pour autant qu’il s’agisse d’un projet de la catégorie B;
-- c. un changement de lieu de réalisation ou l’ajout d’un lieu de réalisation; ou
+- c. un changement de lieu de réalisation ou l’ajout d’un lieu de réalisation, ou
 - d. le changement de la direction du projet ou du promoteur.
 
 <sup>4</sup> La commission d’éthique rend une décision sur les modifications essentielles dans les 30 jours. L’art. 16 est applicable par analogie.
@@ -262,7 +262,7 @@ La direction du projet fournit de plus à l’OFSP les documents de la demande r
 
 - a. qu’un produit radiopharmaceutique non autorisé en Suisse est utilisé;
 - b. qu’un produit radiopharmaceutique autorisé en Suisse est utilisé et qu’il ne s’agit pas d’un examen de routine de médecine nucléaire, ou
-- c. qu’une autre source radioactive[^7].
+- c. qu’une autre source radioactive[^8].
 
 <sup>3</sup> L’OFSP émet un avis à l’intention de la commission d’éthique sur le respect de la législation en matière de radioprotection ainsi que sur l’évaluation de la dose.
 
@@ -270,7 +270,7 @@ La direction du projet fournit de plus à l’OFSP les documents de la demande r
 
 La commission d’éthique accorde l’autorisation, lorsque:
 
-- a. les exigences visées à l’art. 15 sont respectées; et que
+- a. les exigences visées à l’art. 15 sont respectées, et que
 - b. l’OFSP n’oppose pas d’objections au projet de recherche.
 
 <sup>5</sup> En pareil cas, elle rend sa décision dans les 45 jours, à compter de la confirmation de réception du dossier de demande conforme aux exigences formelles. Elle communique sa décision à l’OFSP.
@@ -281,7 +281,7 @@ La commission d’éthique accorde l’autorisation, lorsque:
 
 La direction du projet annonce à la commission d’éthique dans les sept jours les mesures de sécurité et de protection devant être prises immédiatement pendant la réalisation d’un projet de recherche ainsi que les événements qui ont rendu ces mesures nécessaires.
 
-###### Art. 21 Evénements graves
+###### Art. 21 Événements graves
 
 <sup>1</sup> Si des événements graves se produisent sur des personnes participant au projet de recherche au cours de sa réalisation, celui-ci doit être interrompu.
 
@@ -305,9 +305,9 @@ Est considéré comme un événement grave tout événement préjudiciable dont 
 
 La direction du projet annonce à la commission d’éthique la fin ou l’arrêt du projet de recherche dans les 90 jours.
 
-###### Art. 23[^8] Contrôle, annonce et rapport sur les examens à l’aide de sources de rayonnement
+###### Art. 23[^9] Contrôle, annonce et rapport sur les examens à l’aide de sources de rayonnement
 
-<sup>1</sup> Lors d’examens avec des sources de rayonnement, la direction du projet contrôle le respect de la contrainte de dose visée à l’art. 45 de l’ordonnance du 26 avril 2017 sur la radioprotection[^9].
+<sup>1</sup> Lors d’examens avec des sources de rayonnement, la direction du projet contrôle le respect de la contrainte de dose visée à l’art. 45 de l’ordonnance du 26 avril 2017 sur la radioprotection[^10].
 
 <sup>2</sup> Elle annonce un dépassement de la contrainte de dose dans un délai de sept jours ouvrables suivant la constatation de l’événement à la commission d’éthique.
 
@@ -349,7 +349,7 @@ Toute opération effectuée à des fins de recherche avec du matériel biologiqu
 Le matériel biologique codé et les données personnelles liées à la santé codées peuvent uniquement être décodés si:
 
 - a. le décodage est nécessaire pour prévenir un risque immédiat pour la santé de la personne concernée;
-- b. une base légale pour le décodage existe; ou que
+- b. une base légale pour le décodage existe, ou que
 - c. le décodage est nécessaire pour garantir les droits de la personne concernée, notamment le droit de révocation.
 
 ## Section 2 Consentement éclairé et information
@@ -578,7 +578,7 @@ Le Département fédéral de l’intérieur peut mettre à jour les annexes en f
 
 <sup>2</sup> L’autorité qui a autorisé un projet de recherche avant le 1<sup>er</sup> janvier 2014 peut classer un projet de recherche dans la catégorie A sur demande. En pareil cas, les obligations en matière de responsabilité, de garantie et d’annonces sont régies par le nouveau droit.
 
-<sup>3</sup> La commission d’éthique rend sa décision selon l’al. 2 en procédure simplifiée selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^10].
+<sup>3</sup> La commission d’éthique rend sa décision selon l’al. 2 en procédure simplifiée selon l’art. 6 de l’ordonnance d’organisation concernant la LRH du 20 septembre 2013[^11].
 
 <sup>4</sup>
 
@@ -627,7 +627,7 @@ Annexe 2
 ## 2 Documents supplémentaires requis pour les projets de recherche comportant des examens à l’aide de sources de rayonnement
 
 - 2.1 Données sur les aspects essentiels de la radioprotection, en particulier un calcul ou une estimation de la dose efficace de rayonnement, des doses délivrées aux organes et des éventuelles doses tumorales;
-- 2.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^11].
+- 2.2 les autorisations nécessaires en vertu de l’art. 28 de la loi du 22 mars 1991 sur la radioprotection[^12].
 
 ## 3 Documents supplémentaires requis pour les projets de recherche comportant des examens à l’aide de sources radioactives et nécessitant un avis de l’OFSP selon l’art. 19, al. 2
 
@@ -635,7 +635,7 @@ Annexe 2
 - 3.2 pour les produits radiopharmaceutiques autorisés, l’information professionnelle;
 - 3.3 pour les produits radiopharmaceutiques non autorisés, les données sur le procédé de fabrication et le contrôle qualité du produit, le nom des personnes responsables et des informations sur leurs qualifications professionnelles;
 - 3.4 le nom des personnes responsables de l’utilisation du produit radiopharmaceutique sur l’être humain et des informations sur leurs qualifications professionnelles;
-- 3.5 les données selon le formulaire de l’OFSP pour les projets de recherche de produits radiopharmaceutiques ou de substances radiomarquées[^12].
+- 3.5 les données selon le formulaire de l’OFSP pour les projets de recherche de produits radiopharmaceutiques ou de substances radiomarquées[^13].
 
 ## 4 Documents requis pour les projets de recherche portant sur la réutilisation de matériel biologique et de données personnelles liées à la santé
 
@@ -703,13 +703,14 @@ Annexe 2
 
 [^1]: RS 810.30
 [^2]: RS 810.305
-[^3]: Erratum du 24 avr. 2018 (RO 2018 1653). Il a été tenu compte de cette mod. dans tout le texte.
-[^4]: RS 810.305
+[^3]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 1er juil. 2020 sur les essais cliniques de dispositifs médicaux, en vigueur depuis le 26 mai 2021 (RO 2020 3033).
+[^4]: RS 812.213
 [^5]: RS 810.305
-[^6]: Nouvelle expression selon le ch. 5 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette mod. dans tout le texte.
-[^7]: Nouvelle expression selon le ch. 5 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Nouvelle teneur selon le ch. 5 de l’annexe 11 à l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
-[^9]: RS 814.501
-[^10]: RS 810.308
-[^11]: RS 814.50
-[^12]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.
+[^6]: RS 810.305
+[^7]: Nouvelle expression selon l’annexe 11 ch. 5 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: Nouvelle expression selon l’annexe 11 ch. 5 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Nouvelle teneur selon l’annexe 11 ch. 5 de l’O du 26 avr. 2017 sur la radioprotection, en vigueur depuis le 1er janv. 2018 (RO 2017 4261).
+[^10]: RS 814.501
+[^11]: RS 810.308
+[^12]: RS 814.50
+[^13]: Ce formulaire peut être obtenu auprès de l’Office fédéral de la santé publique, Division de la radioprotection, 3003 Berne, ou consulté sur le site de l’office à l’adresse suivante: www.bag.admin.ch > Vivre en bonne santé > Environnement & santé > Rayonnement, radioactivité & son.
