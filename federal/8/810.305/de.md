@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/643"
 title: "Verordnung vom 20. September 2013 über klinische Versuche mit Ausnahme klinischer Versuche mit Medizinprodukten (Verordnung über klinische Versuche; KlinV)"
 short: "KlinV"
 lang: "de"
-version: "2018-04-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20180424/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20180424-de-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/643/20210526/de/xml/fedlex-data-admin-ch-eli-cc-2013-643-20210526-de-xml-1.xml"
 format: "akn"
 ---
 
 810.305
 
-Verordnung <br>über klinische Versuche in der Humanforschung
+Verordnung <br>über klinische Versuche <br>mit Ausnahme klinischer Versuche mit Medizinprodukten**[^1]**
 
 (Verordnung über klinische Versuche; KlinV)
 
-vom 20. September 2013 (Stand am 24. April 2018)
+vom 20. September 2013 (Stand am 26. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Humanforschungsgesetz vom 30. September 2011[^1] (HFG), <br>auf Artikel 36 Absätze 1, 3 und 4 des Transplantationsgesetzes <br>vom 8. Oktober 2004[^2] (Transplantationsgesetz) <br>und auf Artikel 54 Absätze 3, 6 und 7 des Heilmittelgesetzes <br>vom 15. Dezember 2000[^3] (HMG),
+gestützt auf das Humanforschungsgesetz vom 30. September 2011[^2] (HFG), <br>auf Artikel 36 Absätze 1, 3 und 4 des Transplantationsgesetzes <br>vom 8. Oktober 2004[^3] (Transplantationsgesetz) <br>und auf Artikel 54 Absätze 3, 6 und 7 des Heilmittelgesetzes <br>vom 15. Dezember 2000[^4] (HMG),
 
 verordnet:
 
@@ -34,28 +34,39 @@ verordnet:
 
 Diese Verordnung regelt:
 
-- a. die Anforderungen an die Durchführung klinischer Versuche nach Artikel 3 Buchstabe l HFG;
+- a.[^5]
+  die Anforderungen an die Durchführung:
+  - 1.[^6] klinischer Versuche mit Arzneimitteln, einschliesslich Kombinationen nach Artikel 2 Absatz 1 Buchstaben f und g Medizinprodukteverordnung vom 1. Juli 2020 (MepV)[^7], oder Transplantatprodukten,
+  - 2. klinischer Versuche mit In-vitro-Diagnostika oder Produkten nach Artikel 2*a* Absatz 2 HMG[^8],
+  - 3. klinischer Versuche der Transplantation,
+  - 4. klinische Versuche die keine klinischen Versuche nach Ziffern 1 bis 3 sind;
 - b. die Bewilligungs- und Meldeverfahren für klinische Versuche;
 - c. die Aufgaben und Zuständigkeiten der Ethikkommissionen für die Forschung (Ethikkommissionen), des Schweizerischen Heilmittelinstituts (Institut) sowie des Bundesamtes für Gesundheit (BAG) im Zusammenhang mit den Bewilligungs- und Meldeverfahren;
 - d. die Registrierung klinischer Versuche sowie den Zugang der Öffentlichkeit zum Register.
 
-<sup>2</sup> Für klinische Versuche der Xenotransplantation ist die Xenotransplantationsverordnung vom 16. März 2007[^4] anwendbar.
+<sup>2</sup>
 
-###### Art. 2 Begriffe
+Anwendbar sind:
+
+- a. für klinische Versuche mit Medizinprodukten nach MepV: die Verordnung vom 1. Juli 2020[^9] über klinische Versuche mit Medizinprodukten;
+- b. für klinische Versuche der Xenotransplantation: die Xenotransplantationsverordnung vom 16. März 2007[^10].[^11]
+
+###### Art. 2[^12] Begriffe
 
 Im Sinne dieser Verordnung gelten als:
 
-- a. *gesundheitsbezogene Intervention:* präventive, diagnostische, therapeutische, palliative oder rehabilitative Handlung, die im Rahmen eines klinischen Versuchs untersucht wird;
-- b.
+- a. klinischer Versuch: Forschungsprojekt mit Personen, das diese prospektiv einer gesundheitsbezogenen Intervention zuordnet, um deren Wirkungen auf die Gesundheit oder auf den Aufbau und die Funktion des menschlichen Körpers zu untersuchen;
+- b. *gesundheitsbezogene Intervention:* präventive, diagnostische, therapeutische, palliative oder rehabilitative Handlung, die im Rahmen eines klinischen Versuchs untersucht wird;
+- c.
   *minimale Risiken und Bela**s**tungen:* Risiken und Belastungen, die sich unter Berücksichtigung der Verletzbarkeit der teilnehmenden Personen und der konkreten Umstände in ihrer Intensität und Qualität nur geringfügig und vorübergehend auf die Gesundheit der teilnehmenden Personen auswirken; mit minimalen Risiken und Belastungen können namentlich verbunden sein:
   - 1. Befragungen und Beobachtungen,
   - 2. periphere venöse oder kapillare Blutentnahmen sowie kleinflächige Stanzbiopsien der Haut,
-  - 3. die Entnahme oder Abgabe von Körpersubstanzen ohne invasive Massnahmen (insbesondere Speichel-, Urin- und Stuhlproben),
+  - 3. die Entnahme oder Abgabe von Körpersubstanzen ohne invasive Massnahmen, insbesondere Speichel-, Urin- und Stuhlproben,
   - 4. Abstriche,
   - 5. Magnetresonanztomographien ohne Kontrastmittel, Ultraschalluntersuchungen oder Elektrogramme,
-  - 6. Untersuchungen mit Medizinprodukten mit Konformitätskennzeichen ohne Kontrastmittel beziehungsweise mit zugelassenen Arzneimitteln, welche ionisierende Strahlen aussenden können, sofern die effektive Dosis[^5] unter 5 mSv pro Forschungsprojekt und betroffener Person liegt;
-- c. *Sponsor:* Person oder Institution mit Sitz oder Vertretung in der Schweiz, die für die Veranlassung eines klinischen Versuchs, namentlich für dessen Einleitung, Management und Finanzierung in der Schweiz die Verantwortung übernimmt;
-- d. *Prüfperson:*Person, die in der Schweiz für die praktische Durchführung des klinischen Versuchs sowie für den Schutz der teilnehmenden Personen vor Ort verantwortlich ist; wenn eine Prüfperson für die Veranlassung eines klinischen Versuchs in der Schweiz die Verantwortung übernimmt, ist sie zugleich Sponsor.
+  - 6. Untersuchungen mit Medizinprodukten nach Artikel 3 MepV[^13]: mit Konformitätskennzeichen ohne Kontrastmittel beziehungsweise mit zugelassenen Arzneimitteln, welche ionisierende Strahlen aussenden können, sofern die effektive Dosis unter 5 mSv pro Forschungsprojekt und betroffener Person liegt;
+- d. *Sponsor:* Person oder Institution mit Sitz oder Vertretung in der Schweiz, die für die Veranlassung eines klinischen Versuchs, namentlich für dessen Einleitung, Management und Finanzierung in der Schweiz die Verantwortung übernimmt;
+- e. *Prüfperson:*Person, die in der Schweiz für die praktische Durchführung des klinischen Versuchs sowie für den Schutz der teilnehmenden Personen vor Ort verantwortlich ist; wenn eine Prüfperson für die Veranlassung eines klinischen Versuchs in der Schweiz die Verantwortung übernimmt, ist sie zugleich Sponsor.
 
 ## 2. Abschnitt: Grundsätze
 
@@ -99,7 +110,7 @@ Die Prüfperson eines klinischen Versuchs muss:
 
 <sup>2</sup> Die Prüfperson eines klinischen Versuchs mit Arzneimitteln oder der Transplantation muss zudem zur Ausübung des Arztberufs in eigener fachlicher Verantwortung berechtigt sein.
 
-<sup>3</sup> Für klinische Versuche mit Medizinprodukten sowie für klinische Versuche nach dem 4. Kapitel ist auch eine Person ohne ärztliche Qualifikation als Prüfperson befugt, sofern sie zur Ausübung des Berufs, der sie zum klinischen Versuch spezifisch qualifiziert, in eigener fachlicher Verantwortung berechtigt ist.
+<sup>3</sup> Für klinische Versuche mit In-vitro-Diagnostika[^14] oder Produkten nach Artikel 2*a* Absatz 2 HMG sowie für klinische Versuche nach dem 4. Kapitel ist auch eine Person ohne ärztliche Qualifikation als Prüfperson befugt, sofern sie zur Ausübung des Berufs, der sie zum klinischen Versuch spezifisch qualifiziert, in eigener fachlicher Verantwortung berechtigt ist.
 
 <sup>4</sup> Die übrigen Personen, die den klinischen Versuch durchführen, müssen über die ihrer jeweiligen Tätigkeit entsprechenden fachlichen Kenntnisse und Erfahrungen verfügen.
 
@@ -121,7 +132,7 @@ Zusätzlich zu den Inhalten nach Artikel 16 Absatz 2 HFG muss die betroffene Per
 - h. den Sponsor und die Hauptfinanzierungsquellen des klinischen Versuchs;
 - i. weitere Inhalte, die für den Entscheid der betroffenen Person erforderlich sind.
 
-<sup>2</sup> Ist eine Weiterverwendung des im klinischen Versuch entnommenen biologischen Materials oder der im klinischen Versuch erhobenen gesundheitsbezogenen Personendaten für die Forschung beabsichtigt, so muss die betroffene Person zusätzlich über die Inhalte nach den Artikeln 28–32 der Humanforschungsverordnung vom 20. September 2013[^6] aufgeklärt werden.
+<sup>2</sup> Ist eine Weiterverwendung des im klinischen Versuch entnommenen biologischen Materials oder der im klinischen Versuch erhobenen gesundheitsbezogenen Personendaten für die Forschung beabsichtigt, so muss die betroffene Person zusätzlich über die Inhalte nach den Artikeln 28–32 der Humanforschungsverordnung vom 20. September 2013[^15] aufgeklärt werden.
 
 <sup>3</sup> Die Aufklärung kann in Etappen durchgeführt werden. Sie kann zusätzlich in anderer als der Textform erfolgen.
 
@@ -166,7 +177,7 @@ Von der Haftpflicht bei klinischen Versuchen gemäss Artikel 19 Absatz 1 HFG wir
 
 - a. die Verabreichung eines zugelassenen, gemäss der Fachinformation angewendeten Arzneimittels;
 - b. die Verabreichung eines zugelassenen Arzneimittels, wenn diese in einer nach international anerkannten Qualitätskriterien verfassten Leitlinie als Standard ausgewiesen ist;
-- c. den Einsatz eines Medizinproduktes, das ein Konformitätskennzeichen trägt und gemäss der Gebrauchsanweisung angewendet wird;
+- c. den Einsatz eines In-vitro-Diagnostikums und Produkts nach Artikel 2*a* Absatz 2 HMG, das ein Konformitätskennzeichen trägt und gemäss der Gebrauchsanweisung angewendet wird;
 - d. die Anwendung einer anderen gesundheitsbezogenen Intervention, die in einer nach international anerkannten Qualitätskriterien verfassten Leitlinie als Standard ausgewiesen ist.
 
 <sup>2</sup>
@@ -180,8 +191,8 @@ Von der Haftpflicht gemäss Artikel 19 Absatz 1 HFG wird zudem befreit, wer bewe
 
 Die Verjährung von Ersatzansprüchen für Schäden, die auf:
 
-- a. die Anwendung ionisierender Strahlen zurückzuführen sind, richtet sich nach Artikel 40 des Strahlenschutzgesetzes vom 22. März 1991[^7];
-- b. die Verwendung gentechnisch veränderter Organismen zurückzuführen sind, richtet sich nach Artikel 32 des Gentechnikgesetzes vom 21. März 2003[^8].
+- a. die Anwendung ionisierender Strahlen zurückzuführen sind, richtet sich nach Artikel 40 des Strahlenschutzgesetzes vom 22. März 1991[^16];
+- b. die Verwendung gentechnisch veränderter Organismen zurückzuführen sind, richtet sich nach Artikel 32 des Gentechnikgesetzes vom 21. März 2003[^17].
 
 ###### Art. 12 Ausnahmen von der Sicherstellungspflicht
 
@@ -207,7 +218,7 @@ Die Sicherstellungspflicht kann erfüllt werden:
 
 <sup>1</sup> Die Kündigung des Versicherungsvertrags durch das Versicherungsunternehmen ist unzulässig nach Eintreten des befürchteten Ereignisses.
 
-<sup>2</sup> Die geschädigte Person oder ihr Rechtsnachfolger hat im Rahmen der Versicherungsdeckung ein direktes Forderungsrecht gegenüber dem Versicherungsunternehmen. Einreden aus dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz vom 2. April 1908[^9] können ihr oder ihm nicht entgegengehalten werden.
+<sup>2</sup> Die geschädigte Person oder ihr Rechtsnachfolger hat im Rahmen der Versicherungsdeckung ein direktes Forderungsrecht gegenüber dem Versicherungsunternehmen. Einreden aus dem Versicherungsvertrag oder dem Versicherungsvertragsgesetz vom 2. April 1908[^18] können ihr oder ihm nicht entgegengehalten werden.
 
 <sup>3</sup> Wird das Versicherungsunternehmen nach Absatz 2 belangt, so kommt ihm ein Rückgriffsrecht gegenüber dem Versicherungsnehmer zu.
 
@@ -270,7 +281,7 @@ Wer im Rahmen eines klinischen Versuchs biologisches Material aufbewahrt, muss n
 - b. die technischen Anforderungen für die sachgerechte Aufbewahrung des biologischen Materials gewährleisten;
 - c. die erforderlichen Ressourcen für die Aufbewahrung bereitstellen.
 
-# 2. Kapitel: Bewilligungs- und Meldeverfahren für klinische Versuche<br>mit Heilmitteln und Transplantatprodukten
+# 2. Kapitel: Bewilligungs- und Meldeverfahren für klinische Versuche mit Arzneimitteln, In-vitro-Diagnostika[^19], Produkten nach Artikel 2a Absatz 2 HMG oder Transplantatprodukten
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -298,32 +309,32 @@ Klinische Versuche mit Arzneimitteln entsprechen der Kategorie B, wenn das Arzne
 
 <sup>4</sup> In begründeten Fällen kann ein klinischer Versuch mit einem in der Schweiz zugelassenen Arzneimittel in eine andere Kategorie eingeteilt werden, wenn dies mit Bezug auf die Arzneimittelsicherheit oder die Gewährleistung von Sicherheit und Gesundheit der teilnehmenden Personen möglich oder erforderlich ist.
 
-###### Art. 20 Kategorisierung der klinischen Versuche mit Medizinprodukten
+###### Art. 20 Kategorisierung der klinischen Versuche mit In-vitro-Diagnostika oder Produkten nach Artikel 2a Absatz 2 HMG
 
 <sup>1</sup>
 
-Klinische Versuche mit Medizinprodukten entsprechen der Kategorie A, wenn:
+Klinische Versuche mit In-vitro-Diagnostika oder Produkten nach Artikel 2*a* Absatz 2 HMG entsprechen der Kategorie A, wenn:
 
-- a. das Medizinprodukt ein Konformitätskennzeichen trägt; und
+- a. das In-vitro-Diagnostikum oder Produkt nach Artikel 2*a* Absatz 2 HMG ein Konformitätskennzeichen trägt; und
 - b. gemäss der Gebrauchsanweisung angewendet wird.
 
 <sup>2</sup>
 
 Sie entsprechen der Kategorie C, wenn:
 
-- a. das Medizinprodukt kein Konformitätskennzeichen trägt;
+- a. das In-vitro-Diagnostikum oder Produkt nach Artikel 2*a* Absatz 2 HMG kein Konformitätskennzeichen trägt;
 - b. die Anwendung von den im Rahmen der Konformitätsprüfung anerkannten Bestimmungen der Gebrauchsanweisung abweicht; oder
-- c. die Anwendung des Medizinprodukts in der Schweiz verboten ist.
+- c. die Anwendung des In-vitro-Diagnostikums oder Produkts nach Artikel 2*a* Absatz 2 HMG in der Schweiz verboten ist.
 
 ###### Art. 21 Klinische Versuche mit Transplantatprodukten
 
 Für klinische Versuche mit Transplantatprodukten gelten sinngemäss die Vorschriften dieser Verordnung zu klinischen Versuchen mit Arzneimitteln.
 
-###### Art. 22 Klinische Versuche der Gentherapie und klinische Versuche<br>mit gentechnisch veränderten oder mit pathogenen Organismen
+###### Art. 22 Klinische Versuche der Gentherapie und klinische Versuche <br>mit gentechnisch veränderten oder mit pathogenen Organismen
 
 <sup>1</sup> Als klinische Versuche der Gentherapie nach dieser Verordnung gelten Versuche, bei denen genetische Information in somatische Zellen eingebracht wird (somatische Gentherapie).
 
-<sup>2</sup> Als klinische Versuche mit gentechnisch veränderten Organismen nach dieser Verordnung gelten Versuche mit Arzneimitteln, die gentechnisch veränderte Organismen im Sinne der Freisetzungsverordnung vom 10. September 2008[^10] enthalten, insbesondere mit replikationskompetenten Viren.
+<sup>2</sup> Als klinische Versuche mit gentechnisch veränderten Organismen nach dieser Verordnung gelten Versuche mit Arzneimitteln, die gentechnisch veränderte Organismen im Sinne der Freisetzungsverordnung vom 10. September 2008[^20] enthalten, insbesondere mit replikationskompetenten Viren.
 
 <sup>3</sup> Als klinische Versuche mit pathogenen Organismen nach dieser Verordnung gelten Versuche mit Arzneimitteln, die pathogene Organismen im Sinne der Freisetzungsverordnung enthalten.
 
@@ -367,8 +378,8 @@ Die zuständige Ethikkommission überprüft:
 - g. die hinreichenden Kenntnisse und Erfahrungen der Prüfperson und der übrigen Personen, die den klinischen Versuch durchführen, in Bezug auf das betreffende Fachgebiet sowie die Durchführung eines klinischen Versuchs;
 - h. die Eignung der Infrastrukturen am Durchführungsort;
 - i. die Finanzierung des klinischen Versuchs sowie die Vereinbarungen zwischen Sponsor, Dritten und Prüfperson hinsichtlich der Zuteilung von Aufgaben, der Vergütung und der Publikation;
-- j. bei klinischen Versuchen mit Heilmitteln, die ionisierende Strahlen aussenden können und der Kategorie A zugeordnet sind: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung;
-- k. bei Untersuchungen mit Strahlungsquellen[^11]: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des BAG gemäss Artikel 28 einzuholen ist;
+- j. bei klinischen Versuchen mit Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG, die ionisierende Strahlen aussenden können und der Kategorie A zugeordnet sind: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung;
+- k. bei Untersuchungen mit Strahlungsquellen[^21]: zusätzlich die Einhaltung der Strahlenschutzgesetzgebung sowie die Dosisabschätzung, sofern keine Stellungnahme des BAG gemäss Artikel 28 einzuholen ist;
 - l. weitere Bereiche, sofern dies zur Beurteilung des Schutzes der teilnehmenden Personen notwendig ist.
 
 ###### Art. 26 Verfahren und Fristen
@@ -403,7 +414,7 @@ Die Prüfperson reicht zusätzlich dem BAG die Gesuchsunterlagen nach Anhang 3 Z
 
 - a. ein Radiopharmazeutikum zur Anwendung kommt, das in der Schweiz nicht zugelassen ist;
 - b. ein Radiopharmazeutikum zur Anwendung kommt, das in der Schweiz zugelassen ist, und es sich nicht um eine nuklearmedizinische Routineuntersuchung handelt; oder
-- c. eine andere radioaktive Quelle[^12] zur Anwendung kommt.
+- c. eine andere radioaktive Quelle[^22] zur Anwendung kommt.
 
 <sup>3</sup> Das BAG nimmt zuhanden der Ethikkommission Stellung zur Einhaltung der Strahlenschutzgesetzgebung sowie zur Dosisabschätzung.
 
@@ -439,9 +450,9 @@ Als wesentliche Änderungen gelten:
 
 ## 3. Abschnitt: Verfahren beim Schweizerischen Heilmittelinstitut
 
-###### Art. 30 Ausnahme von der Bewilligungspflicht
+###### Art. 30[^23] Ausnahme von der Bewilligungspflicht
 
-Klinische Versuche mit Heilmitteln der Kategorie A sind von der Bewilligungspflicht beim Institut nach Artikel 54 Absatz 1 HMG ausgenommen.
+Klinische Versuche der Kategorie A sind von der Bewilligungspflicht beim Institut nach Artikel 54 Absatz 1 HMG ausgenommen.
 
 ###### Art. 31 Gesuch
 
@@ -465,7 +476,7 @@ Das Institut überprüft bei klinischen Versuchen mit Arzneimitteln:
 
 <sup>3</sup>
 
-Es überprüft bei klinischen Versuchen mit Medizinprodukten:
+Es überprüft bei klinischen Versuchen mit In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG:
 
 - a. die Vollständigkeit des Gesuchs;
 - b. die Anforderungen nach Artikel 54 Absatz 4 Buchstabe b HMG.
@@ -476,7 +487,7 @@ Es überprüft bei klinischen Versuchen mit Medizinprodukten:
 
 <sup>2</sup> Es entscheidet innerhalb von 30 Tagen nach der Bestätigung des Eingangs der formal korrekten Gesuchsunterlagen.
 
-<sup>3</sup> Wird ein Heilmittel erstmals an Personen angewendet oder in einem neuen Verfahren hergestellt, so kann es diese Frist um höchstens 30 Tage verlängern. Es teilt die Verlängerung dem Sponsor mit.
+<sup>3</sup> Wird ein Arzneimittel, In-vitro-Diagnostikum oder Produkt nach Art. 2*a* Absatz 2 HMG erstmals an Personen angewendet oder in einem neuen Verfahren hergestellt, so kann es diese Frist um höchstens 30 Tage verlängern. Es teilt die Verlängerung dem Sponsor mit.
 
 <sup>4</sup> Verlangt das Institut zusätzliche Informationen nach Artikel 31 Absatz 2, so steht die Frist bis zu deren Eingang still.
 
@@ -492,9 +503,9 @@ Es überprüft bei klinischen Versuchen mit Medizinprodukten:
 
 Als wesentliche Änderungen gelten:
 
-- a. Änderungen am Heilmittel oder an dessen Verabreichung beziehungsweise Anwendung;
+- a. Änderungen am Arzneimittel, In-vitro-Diagnostikum oder Produkt nach Art. 2*a* Absatz 2 HMG oder an dessen Verabreichung beziehungsweise Anwendung;
 - b. Änderungen aufgrund neuer präklinischer und klinischer Daten, die sich auf die Produktesicherheit auswirken können; oder
-- c. Änderungen betreffend die Herstellung des Heilmittels, die sich auf die Produktesicherheit auswirken können.
+- c. Änderungen betreffend die Herstellung des Arzneimittels, In-vitro-Diagnostika oder Produkts nach Art. 2*a* Absatz 2 HMG, die sich auf die Produktesicherheit auswirken können.
 
 <sup>4</sup> Das Institut entscheidet innerhalb von 30 Tagen nach Eingang der vollständigen von der Änderung betroffenen Gesuchsunterlagen. Artikel 33 ist sinngemäss anwendbar.
 
@@ -523,9 +534,9 @@ Es erteilt die Bewilligung, wenn:
 
 <sup>7</sup> Das Institut, das BAG und das BAFU erlassen gemeinsam Richtlinien zur Beurteilung des Risikos für Mensch und Umwelt.
 
-###### Art. 36 Klinische Versuche mit Heilmitteln, die ionisierende Strahlen<br>aussenden können
+###### Art. 36 Klinische Versuche mit Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2a Absatz 2 HMG, die ionisierende Strahlenaussenden können
 
-<sup>1</sup> Für klinische Versuche der Kategorien B und C mit Heilmitteln, die ionisierende Strahlen aussenden können, müssen dem Institut zusätzlich die Dokumente nach Anhang 4 Ziffer 5 eingereicht werden.
+<sup>1</sup> Für klinische Versuche der Kategorien B und C mit Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG, die ionisierende Strahlen aussenden können, müssen dem Institut zusätzlich die Dokumente nach Anhang 4 Ziffer 5 eingereicht werden.
 
 <sup>2</sup> Bei klinischen Versuchen der Kategorie C holt das Institut vor der Erteilung der Bewilligung die Stellungnahme des BAG ein. Das BAG prüft die Einhaltung der Strahlenschutzgesetzgebung und die Dosisabschätzung.
 
@@ -551,7 +562,7 @@ Es übermittelt dem BAG bei klinischen Versuchen der Kategorie C unmittelbar nac
 
 <sup>1</sup> Müssen während der Durchführung eines klinischen Versuchs unverzüglich Sicherheits- und Schutzmassnahmen getroffen werden, so meldet die Prüfperson diese Massnahmen sowie die Umstände, aufgrund derer sie notwendig wurden, der Ethikkommission innerhalb von 7 Tagen.
 
-<sup>2</sup> Bei klinischen Versuchen mit Medizinprodukten ist diese Meldung innerhalb von 2 Tagen zu erstatten.
+<sup>2</sup> Bei klinischen Versuchen mit In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG ist diese Meldung innerhalb von 2 Tagen zu erstatten.
 
 <sup>3</sup> Für klinische Versuche der Kategorien B und C sind die Meldungen nach den Absätzen 1 und 2 dem Institut zu erstatten. Diese Pflicht obliegt dem Sponsor.
 
@@ -599,39 +610,39 @@ Es übermittelt dem BAG bei klinischen Versuchen der Kategorie C unmittelbar nac
 
 <sup>5</sup> Die Definition des Verdachts auf eine unerwartete schwerwiegende Arzneimittelwirkung richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2.
 
-###### Art. 42[^13] Schwerwiegende unerwünschte Ereignisse (Serious Adverse Events, SAE) und Produktemängel bei klinischen Versuchen mit Medizinprodukten
+###### Art. 42[^24] Schwerwiegende unerwünschte Ereignisse (Serious Adverse Events, SAE) und Mängel an In-vitro-Diagnostika bei klinischen Versuchen mit In-vitro-Diagnostika
 
 <sup>1</sup>
 
 Die Prüfperson meldet der zuständigen Ethikkommission innerhalb von 7 Tagen:
 
 - a.
-  schwerwiegende unerwünschte Ereignisse, die bei der Durchführung eines klinischen Versuchs der Kategorie C mit Medizinprodukten bei teilnehmenden Personen in der Schweiz auftreten und bei denen nicht ausgeschlossen ist, dass sie zurückgeführt werden können:
-  - 1. auf das Prüfprodukt, oder
+  schwerwiegende unerwünschte Ereignisse, die bei der Durchführung eines klinischen Versuchs der Kategorie C mit In-vitro-Diagnostika bei teilnehmenden Personen in der Schweiz auftreten und bei denen nicht ausgeschlossen ist, dass sie zurückgeführt werden können:
+  - 1. auf das zu untersuchende In-vitro-Diagnostikum, oder
   - 2. auf einen im klinischen Versuch erfolgten Eingriff;
-- b. Produktemängel, die ohne angemessene Massnahmen, ohne einen Eingriff oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätten führen können.
+- b. Mängel am zu untersuchenden In-vitro-Diagnostikum, die ohne angemessene Massnahmen, ohne einen Eingriff oder unter weniger günstigen Umständen zu schwerwiegenden unerwünschten Ereignissen hätten führen können.
 
-<sup>2</sup> Treten bei einem multizentrischen klinischen Versuch schwerwiegende unerwünschte Ereignisse oder Produktemängel an einem der Durchführungsorte auf, so erstattet die koordinierende Prüfperson die Meldung auch der zuständigen beteiligten Ethikkommission.
+<sup>2</sup> Treten bei einem multizentrischen klinischen Versuch an einem der Durchführungsorte schwerwiegende unerwünschte Ereignisse oder Mängel am zu untersuchenden In-vitro-Diagnostikum auf, so erstattet die koordinierende Prüfperson die Meldung auch der zuständigen beteiligten Ethikkommission.
 
-<sup>3</sup> Für einen klinischen Versuch der Kategorie C sind die Meldungen nach Absatz 1 auch dem Institut zu erstatten. Diese Pflicht obliegt dem Sponsor. Er meldet dem Institut zudem im Ausland aufgetretene Ereignisse und beobachtete Produktemängel. Bei einem klinischen Versuch der Kategorie A obliegt dem Sponsor die Meldepflicht nach Artikel 15 Absatz 1 der Medizinprodukteverordnung vom 17. Oktober 2001[^14].
+<sup>3</sup> Für einen klinischen Versuch der Kategorie C sind die Meldungen nach Absatz 1 auch dem Institut zu erstatten. Diese Pflicht obliegt dem Sponsor. Er meldet dem Institut zudem im Ausland aufgetretene Ereignisse und am zu untersuchenden In-vitro-Diagnostikum beobachtete Mängel. Bei einem klinischen Versuch der Kategorie A obliegt dem Sponsor die Meldepflicht nach Artikel 15 Absatz 1 der Medizinprodukteverordnung vom 17. Oktober 2001[^25].
 
-<sup>4</sup> Die Definition schwerwiegender unerwünschter Ereignisse und Produktemängel richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2 Ziffer 2.
+<sup>4</sup> Die Definition schwerwiegender unerwünschter Ereignisse und Mängel an In-vitro-Diagnostika richtet sich nach den Regeln der Guten Klinischen Praxis nach Anhang 1 Ziffer 2 Ziffer 2
 
 ###### Art. 43 Berichterstattung über die Sicherheit der teilnehmenden Personen
 
-<sup>1</sup> Die Prüfperson legt der zuständigen Ethikkommission einmal jährlich eine Liste der Ereignisse und Produktemängel beziehungsweise Arzneimittelwirkungen nach den Artikeln 40–42 vor und erstattet ihr daraus abgeleitet einen Bericht über deren Schweregrad, deren Kausalität zur Intervention sowie über die Sicherheit der teilnehmenden Personen (*Annual Safety Report, ASR*).[^15]
+<sup>1</sup> Die Prüfperson legt der zuständigen Ethikkommission einmal jährlich eine Liste der Ereignisse und Mängel am zu untersuchenden In-vitro-Diagnostikum beziehungsweise Arzneimittelwirkungen nach den Artikeln 40–42 vor und erstattet ihr daraus abgeleitet einen Bericht über deren Schweregrad, deren Kausalität zur Intervention sowie über die Sicherheit der teilnehmenden Personen (Annual Safety Report, ASR).[^26]
 
-<sup>2</sup> Bei klinischen Versuchen, die nach gleichem Prüfplan auch im Ausland durchgeführt werden, sind zusätzlich die Ereignisse und Produktemängel beziehungsweise die Arzneimittelwirkungen im Ausland in die Liste und den Bericht aufzunehmen.[^16]
+<sup>2</sup> Bei klinischen Versuchen, die nach gleichem Prüfplan auch im Ausland durchgeführt werden, sind zusätzlich die Ereignisse und Mängel am zu untersuchenden In-vitro-Diagnostikum beziehungsweise die Arzneimittelwirkungen im Ausland in die Liste und den Bericht aufzunehmen[^27]
 
 <sup>3</sup> Für klinische Versuche der Kategorien B und C ist auch dem Institut Bericht nach den Absätzen 1 und 2 zu erstatten. Diese Pflicht obliegt dem Sponsor.
 
-###### Art. 44[^17] Überprüfung, Meldung und Berichterstattung bei der Anwendung von Strahlungsquellen
+###### Art. 44[^28] Überprüfung, Meldung und Berichterstattung bei der Anwendung von Strahlungsquellen
 
-<sup>1</sup> Die Prüfperson überprüft bei klinischen Versuchen mit Heilmitteln, die ionisierende Strahlen aussenden können, sowie bei Untersuchungen mit Strahlungsquellen die Einhaltung des Dosisrichtwerts nach Artikel 45 der Strahlenschutzverordnung vom 26. April 2017[^18].
+<sup>1</sup> Die Prüfperson überprüft bei klinischen Versuchen mit Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG, die ionisierende Strahlen aussenden können, sowie bei Untersuchungen mit Strahlungsquellen die Einhaltung des Dosisrichtwerts nach Artikel 45 der Strahlenschutzverordnung vom 26. April 2017[^29].
 
 <sup>2</sup> Sie meldet eine Überschreitung des zulässigen Dosisrichtwertes innerhalb von sieben Arbeitstagen nach Bekanntwerden der zuständigen Ethikkommission.
 
-<sup>3</sup> Für klinische Versuche der Kategorien B und C mit Heilmitteln, die ionisierende Strahlen aussenden, ist die Meldung nach Absatz 2 auch dem Institut zu erstatten. Diese Pflicht obliegt dem Sponsor.
+<sup>3</sup> Für klinische Versuche der Kategorien B und C mit Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG, die ionisierende Strahlen aussenden, ist die Meldung nach Absatz 2 auch dem Institut zu erstatten. Diese Pflicht obliegt dem Sponsor.
 
 <sup>4</sup> Die zuständige Ethikkommission und das Institut können zur Beurteilung der Dosisberechnung oder der Dosisabschätzung sowie zur Bestimmung der weiteren Massnahmen die fachliche Beratung des BAG einholen.
 
@@ -643,9 +654,9 @@ Die Prüfperson meldet der zuständigen Ethikkommission innerhalb von 7 Tagen:
 
 ###### Art. 45 Aufbewahrungspflicht
 
-<sup>1</sup> Der Sponsor muss sämtliche Daten, die den klinischen Versuch betreffen, bis zum Verfalldatum der letzten ausgelieferten Charge des untersuchten Arzneimittels oder des zuletzt hergestellten Medizinprodukts, mindestens aber während zehn Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren. Bei implantierbaren Medizinprodukten beträgt die Aufbewahrungsfrist mindestens 15 Jahre.
+<sup>1</sup> Der Sponsor muss sämtliche Daten, die den klinischen Versuch betreffen, bis zum Verfalldatum der letzten ausgelieferten Charge des untersuchten Arzneimittels oder des zuletzt hergestellten In-vitro-Diagnostikums, mindestens aber während zehn Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren.[^30]
 
-<sup>2</sup> Die Prüfperson muss sämtliche für die Identifizierung und die Nachbetreuung der teilnehmenden Personen notwendigen Unterlagen sowie alle anderen Originaldaten während mindestens zehn Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren. Bei implantierbaren Medizinprodukten beträgt die Aufbewahrungsfrist mindestens 15 Jahre.
+<sup>2</sup> Die Prüfperson muss sämtliche für die Identifizierung und die Nachbetreuung der teilnehmenden Personen notwendigen Unterlagen sowie alle anderen Originaldaten während mindestens zehn Jahren nach Abschluss oder Abbruch des klinischen Versuchs aufbewahren.[^31]
 
 <sup>3</sup> Für klinische Versuche mit Transplantatprodukten und für klinische Versuche mit Blut und Blutprodukten richtet sich die Aufbewahrungspflicht nach Artikel 40 Absatz 1 HMG.
 
@@ -653,11 +664,11 @@ Die Prüfperson meldet der zuständigen Ethikkommission innerhalb von 7 Tagen:
 
 ###### Art. 46 Inspektionen des Instituts
 
-<sup>1</sup> Das Institut ist zur Inspektion sämtlicher klinischer Versuche mit Heilmitteln und Transplantatprodukten berechtigt.
+<sup>1</sup> Das Institut ist zur Inspektion sämtlicher klinischer Versuche mit Arzneimitteln, In-vitro-Diagnostika, Produkten nach Art. 2*a* Absatz 2 HMG oder Transplantatprodukten berechtigt.
 
 <sup>2</sup> Führt das Institut Inspektionen durch, so informiert es vorgängig die zuständige Ethikkommission sowie weitere zuständige Behörden des Kantons und des Bundes. Diese können an der Inspektion teilnehmen.
 
-<sup>3</sup> Die Befugnisse des Instituts richten sich nach Artikel 62 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^19].
+<sup>3</sup> Die Befugnisse des Instituts richten sich nach Artikel 62 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^32].
 
 <sup>4</sup> Das Institut kann zudem im Ausland Inspektionen zulasten des Sponsors durchführen, wenn dies zur Überprüfung des in der Schweiz durchgeführten klinischen Versuchs notwendig ist. Der Sponsor ist vorgängig zu informieren.
 
@@ -747,7 +758,7 @@ Als wesentliche Änderungen gelten:
 
 ###### Art. 56 Besondere Bestimmungen für klinische Versuche <br>der Transplantation embryonaler oder fötaler Gewebe und Zellen
 
-<sup>1</sup> Das BAG erteilt die Bewilligung, wenn zusätzlich zu Artikel 53 die Voraussetzungen nach Artikel 34 der Transplantationsverordnung vom 16. März 2007[^20] erfüllt sind.
+<sup>1</sup> Das BAG erteilt die Bewilligung, wenn zusätzlich zu Artikel 53 die Voraussetzungen nach Artikel 34 der Transplantationsverordnung vom 16. März 2007[^33] erfüllt sind.
 
 <sup>2</sup> Es erteilt die Bewilligung innert 60 Tagen, bei wesentlichen Änderungen innert 30 Tagen nach Eingang der vollständigen Gesuchsunterlagen.
 
@@ -757,7 +768,7 @@ Als wesentliche Änderungen gelten:
 
 ###### Art. 57
 
-<sup>1</sup> Für die Meldungen und die Berichterstattung für klinische Versuche der Transplantation sind die Artikel 37–41, 43 und 44 sinngemäss anwendbar.[^21]
+<sup>1</sup> Für die Meldungen und die Berichterstattung für klinische Versuche der Transplantation sind die Artikel 37–41, 43 und 44 sinngemäss anwendbar.[^34]
 
 <sup>2</sup> Die Pflichten, die nach diesen Bestimmungen gegenüber dem Institut wahrgenommen werden müssen, sind für klinische Versuche der Transplantation gegenüber dem BAG wahrzunehmen.
 
@@ -788,7 +799,7 @@ Das BAG kann die erteilte Bewilligung widerrufen, sistieren oder die Weiterführ
 
 ###### Art. 60 Gegenstand
 
-Dieses Kapitel ist anwendbar auf klinische Versuche, die weder Versuche mit Heilmitteln oder Transplantatprodukten noch Versuche der Transplantation sind.
+Dieses Kapitel ist anwendbar auf klinische Versuche, die weder Versuche mit Arzneimitteln, In-vitro-Diagnostika, Produkten nach Art. 2*a* Absatz 2 HMG oder Transplantatprodukten noch Versuche der Transplantation sind.
 
 ###### Art. 61 Kategorisierung
 
@@ -838,7 +849,7 @@ Als schwerwiegendes unerwünschtes Ereignis gilt jedes Ereignis, das:
 
 <sup>3</sup> Ist es zur Gewährleistung der Sicherheit und der Gesundheit der teilnehmenden Personen erforderlich, so sind im Prüfplan oder auf Verlangen der zuständigen Ethikkommission weitere unerwünschte Ereignisse zu bezeichnen, die dokumentiert oder gemeldet werden müssen.
 
-<sup>4</sup> Treten bei einem multizentrischen klinischen Versuch schwerwiegende unerwünschte Ereignisse an einem der Durchführungsorte auf, so erstattet die koordinierende Prüfperson die Meldung nach den Absätzen 1 und 3 innert gleicher Frist auch der zuständigen beteiligten Ethikkommission.[^22]
+<sup>4</sup> Treten bei einem multizentrischen klinischen Versuch schwerwiegende unerwünschte Ereignisse an einem der Durchführungsorte auf, so erstattet die koordinierende Prüfperson die Meldung nach den Absätzen 1 und 3 innert gleicher Frist auch der zuständigen beteiligten Ethikkommission.[^35]
 
 # 5. Kapitel: Registrierung
 
@@ -848,8 +859,8 @@ Als schwerwiegendes unerwünschtes Ereignis gilt jedes Ereignis, das:
 
 Der Sponsor muss für einen bewilligten klinischen Versuch die Daten nach Anhang 5 Ziffer 1 registrieren:
 
-- a. in einem von der Weltgesundheitsorganisation (WHO) anerkannten Primär-Register[^23]; oder
-- b. im Register der Nationalen Medizinbibliothek der Vereinigten Staaten von Amerika[^24].
+- a. in einem von der Weltgesundheitsorganisation (WHO) anerkannten Primär-Register[^36]; oder
+- b. im Register der Nationalen Medizinbibliothek der Vereinigten Staaten von Amerika[^37].
 
 <sup>2</sup> Er trägt die Daten nach Anhang 5 Ziffer 2 in einer Landessprache der Schweiz zusätzlich in der ergänzenden Datenbank des Bundes ein.
 
@@ -878,7 +889,7 @@ Das Portal ermöglicht namentlich:
 - a. die Verknüpfung der Daten der ergänzenden Datenbank des Bundes mit denjenigen der zulässigen Register nach Artikel 64 Absatz 1;
 - b. die stichwortorientierte Suche nach klinischen Versuchen.
 
-<sup>3</sup> Der Betrieb des Portals sowie der ergänzenden Datenbank des Bundes wird durch die Koordinationsstelle nach Artikel 10 der Organisationsverordnung HFG vom 20. September 2013[^25] sichergestellt.
+<sup>3</sup> Der Betrieb des Portals sowie der ergänzenden Datenbank des Bundes wird durch die Koordinationsstelle nach Artikel 10 der Organisationsverordnung HFG vom 20. September 2013[^38] sichergestellt.
 
 # 6. Kapitel: Schlussbestimmungen
 
@@ -890,9 +901,9 @@ Das Eidgenössische Departement des Innern kann die Anhänge 1–5 entsprechend 
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 14. Juni 1993[^26] über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung;
-- 2. Verordnung vom 17. Oktober 2001[^27] über klinische Versuche mit Heilmitteln;
-- 3. HIV-Studienverordnung vom 30. Juni 1993[^28].
+- 1. Verordnung vom 14. Juni 1993[^39] über die Offenbarung des Berufsgeheimnisses im Bereich der medizinischen Forschung;
+- 2. Verordnung vom 17. Oktober 2001[^40] über klinische Versuche mit Heilmitteln;
+- 3. HIV-Studienverordnung vom 30. Juni 1993[^41].
 
 ###### Art. 70 Änderungen anderer Erlasse
 
@@ -906,7 +917,7 @@ Die Änderung anderer Erlasse wird in Anhang 6 geregelt.
 
 <sup>3</sup> Auf Gesuch hin kann die Behörde, die den klinischen Versuch vor dem 1. Januar 2014 bewilligt hat, den klinischen Versuch in eine andere Kategorie einteilen. Diesfalls richten sich die Haftungs-, Sicherstellungs-, Melde-, Berichterstattungs- und Dokumentationspflichten nach neuem Recht.
 
-<sup>4</sup> Die zuständige Ethikkommission trifft den Entscheid nach Absatz 3 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^29].
+<sup>4</sup> Die zuständige Ethikkommission trifft den Entscheid nach Absatz 3 im vereinfachten Verfahren nach Artikel 6 der Organisationsverordnung HFG vom 20. September 2013[^42].
 
 <sup>5</sup> Die Überprüfung von wesentlichen Änderungen richtet sich nach neuem Recht.
 
@@ -930,19 +941,19 @@ Anhang 1
 
 ## 1. Regeln über die wissenschaftliche Integrität
 
-Anwendbar sind die Grundsätze und Verfahrensregeln über die wissenschaftliche Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom 28. Februar 2008[^30].
+Anwendbar sind die Grundsätze und Verfahrensregeln über die wissenschaftliche Integrität der Akademien der Wissenschaften Schweiz in der Fassung vom 28. Februar 2008[^43].
 
 ## 2. Regeln über die Gute Klinische Praxis
 
 Als Regeln der Guten Klinischen Praxis sind anwendbar:
 
-- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 2016<sup>[^31]</sup> (ICH-Leitlinie);
-- 2. bei klinischen Versuchen mit Medizinprodukten: die Anhänge VIII und X der Richtlinie 93/42/EWG[^32] sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG[^33] und die Konkretisierung durch die Norm EN ISO 14155: 2011[^34]. Die Definition des *Serious Adverse Event* nach Artikel 42 richtet sich nach den *Guidelines on Medical Devices* (MEDDEV 2.7/3) vom Mai 2015[^35];
+- 1. bei klinischen Versuchen mit Arzneimitteln und Transplantatprodukten: die Leitlinie der Guten Klinischen Praxis der Internationalen Harmonisierungskonferenz in der Fassung vom 9. November 2016<sup>[^44]</sup> (ICH-Leitlinie);
+- 2. bei klinischen Versuchen mit In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG: die Anhänge VIII und X der Richtlinie 93/42/EWG[^45] sowie die Anhänge 6 und 7 der Richtlinie 90/385/EWG[^46] und die Konkretisierung durch die Norm EN ISO 14155: 2011[^47]. Die Definition des *Serious Adverse Event* nach Artikel 42 richtet sich nach den *Guidelines on Medical Devices* (MEDDEV 2.7/3) vom Mai 2015[^48];
 - 3. bei klinischen Versuchen nach dem 3. und 4. Kapitel dieser Verordnung sinngemäss die ICH-Leitlinie.
 
 ## 3. Internationale Klassifizierung von Krankheiten
 
-Anwendbar ist die *International Classification of Diseases* der WHO in der Fassung von 2010 (ICD-10)[^36]; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
+Anwendbar ist die *International Classification of Diseases* der WHO in der Fassung von 2010 (ICD-10)[^49]; massgebend ist die mit dreistelligem Code definierte Krankheitsgruppe.
 
 Anhang 2
 
@@ -967,7 +978,7 @@ Anhang 3
 
 # Gesuchsunterlagen für das Verfahren bei der zuständigen Ethikkommission für klinische Versuche
 
-## 1 Gesuchsunterlagen für klinische Versuche der Kategorie A mit Heilmitteln und Transplantatprodukten
+## 1 Gesuchsunterlagen für klinische Versuche der Kategorie A mit Arzneimitteln, In-vitro-Diagnostika, Produkten nach Art. 2a Absatz 2 HMG oder Transplantatprodukten
 
 - 1.1 Basisformular, einschliesslich der Zusammenfassung des Prüfplans in der Landessprache des Durchführungsorts sowie der Begründung der beantragten Kategorisierung;
 - 1.2 Prüfplan;
@@ -976,8 +987,8 @@ Anhang 3
 - 1.5 weitere Unterlagen, die der teilnehmenden Person abgegeben werden;
 - 1.6 Angaben über Art und Ausmass der Entschädigung der teilnehmenden Personen;
 - 1.7 bei klinischen Versuchen mit Arzneimitteln: die Fachinformation;
-- 1.8 bei klinischen Versuchen mit Medizinprodukten: die Konformitätskennzeichnung einschliesslich deren Zweckbestimmung und Gebrauchsanweisung;
-- 1.9 bei klinischen Versuchen, in denen nicht Originalpräparate angewendet werden: Nachweis über die Einhaltung der Guten Herstellungspraxis und der korrekten Kennzeichnung der Heilmittel;
+- 1.8 bei klinischen Versuchen mit In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG: die Konformitätskennzeichnung einschliesslich deren Zweckbestimmung und Gebrauchsanweisung;
+- 1.9 bei klinischen Versuchen, in denen nicht Originalpräparate angewendet werden: Nachweis über die Einhaltung der Guten Herstellungspraxis und der korrekten Kennzeichnung der Arzneimittel, In-vitro-Diagnostika oder Produkte nach Art. 2*a* Absatz 2 HMG;
 - 1.10 Lebenslauf der Prüfperson einschliesslich des Nachweises über deren Kenntnisse und Erfahrungen sowie eine Auflistung der weiteren am klinischen Versuch beteiligten Personen, einschliesslich ihrer Funktionen und der entsprechenden fachlichen Kenntnisse;
 - 1.11 Angaben über die Geeignetheit und Verfügbarkeit der Infrastrukturen am Durchführungsort;
 - 1.12 Angaben über den sicheren Umgang mit Personendaten;
@@ -985,7 +996,7 @@ Anhang 3
 - 1.14 Versicherungsnachweis oder anderer Nachweis der Sicherstellung für allfällige Schäden einschliesslich der diesbezüglichen Vereinbarungen zwischen Sponsor beziehungsweise von ihm beauftragter Dritter und der Prüfperson;
 - 1.15 allfällige Entscheide oder Stellungnahmen von Ethikkommissionen im Ausland zum klinischen Versuch, einschliesslich allfälliger Auflagen und deren Begründung.
 
-## 2 Gesuchsunterlagen für klinische Versuche der Kategorien B und C mit Heilmitteln und Transplantatprodukten
+## 2 Gesuchsunterlagen für klinische Versuche der Kategorien B und C mit Arzneimitteln, In-vitro-Diagnostika, Produkten nach Art. 2a Absatz 2 HMG oder Transplantatprodukten
 
 - 2.1 Basisformular, einschliesslich der Zusammenfassung des Prüfplans in der Landessprache des Durchführungsorts sowie der Begründung der beantragten Kategorisierung;
 - 2.2 Prüfplan;
@@ -993,10 +1004,10 @@ Anhang 3
 - 2.4 Aufklärungsbogen und Einwilligungserklärung sowie Unterlagen betreffend die Rekrutierung, namentlich Anzeige oder Inseratetexte;
 - 2.5 weitere Unterlagen, die der teilnehmenden Person abgegeben werden;
 - 2.6 Angaben über Art und Ausmass der Entschädigung der teilnehmenden Personen;
-- 2.7[^37] bei klinischen Versuchen mit Arzneimitteln der Kategorie B: die Fachinformation sowie die die Abweichungen der Verabreichung betreffende Prüferinformation (*Investigator’s Brochure, IB*);
+- 2.7[^50] bei klinischen Versuchen mit Arzneimitteln der Kategorie B: die Fachinformation sowie die die Abweichungen der Verabreichung betreffende Prüferinformation (*Investigator’s Brochure, IB*);
 - 2.8 bei klinischen Versuchen mit Arzneimitteln der Kategorie C: die Prüferinformation (*Investigator’s Brochure, IB*);
-- 2.9 bei klinischen Versuchen mit Medizinprodukten der Kategorie C ohne Konformitätsbewertung: die Unterlagen nach Anhang 4 Ziffer 3.4 Buchstabe a;
-- 2.10 bei klinischen Versuchen mit Medizinprodukten der Kategorie C mit Konformitätskennzeichnung, die ausserhalb der Zweckbestimmung beziehungsweise der Gebrauchsanweisung verwendet werden: die Unterlagen nach Anhang 4 Ziffer 3.5 Buchstaben a–d;
+- 2.9 bei klinischen Versuchen mit der Kategorie C ohne Konformitätsbewertung: die Unterlagen nach Anhang 4 Ziffer 3.4 Buchstabe a;
+- 2.10 bei klinischen Versuchen mit In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG der Kategorie C mit Konformitätskennzeichnung, die ausserhalb der Zweckbestimmung beziehungsweise der Gebrauchsanweisung verwendet werden: die Unterlagen nach Anhang 4 Ziffer 3.5 Buchstaben a–d;
 - 2.11 Lebenslauf der Prüfperson einschliesslich des Nachweises ihrer Kenntnisse und Erfahrungen sowie eine Auflistung der weiteren am klinischen Versuch beteiligten Personen, einschliesslich ihrer Funktionen und der entsprechenden fachlichen Kenntnisse;
 - 2.12 Angaben über die Geeignetheit und Verfügbarkeit der Infrastrukturen am Durchführungsort;
 - 2.13 Angaben über den sicheren Umgang mit Personendaten;
@@ -1005,7 +1016,7 @@ Anhang 3
 - 2.16 bei klinischen Versuchen der Gentherapie: die Angaben nach Anhang 4 Ziffer 4;
 - 2.17 allfällige Entscheide oder Stellungnahmen von Ethikkommissionen im Ausland zum klinischen Versuch, einschliesslich allfälliger Auflagen und deren Begründung.
 
-## 3 Gesuchsunterlagen für klinische Versuche der Transplantation sowie für klinische Versuche ohne Heilmittel
+## 3 Gesuchsunterlagen für klinische Versuche der Transplantation sowie für klinische Versuche ohne Arzneimittel, In-vitro-Diagnostika oder Produkte nach Art. 2a Absatz 2 HMG
 
 - 3.1 Basisformular, einschliesslich der Zusammenfassung des Prüfplans in der Landessprache des Durchführungsorts sowie der Begründung der beantragten Kategorisierung;
 - 3.2 Prüfplan;
@@ -1037,10 +1048,10 @@ Anhang 3
 - 4.6 Vereinbarungen zwischen Sponsor beziehungsweise von ihm beauftragten Dritten und der koordinierenden Prüfperson sowie weiteren Prüfpersonen an den übrigen Durchführungsorten, namentlich bezüglich der Vergütung der Prüfperson am jeweiligen Durchführungsort;
 - 4.7 Versicherungsnachweis oder anderer Nachweis der Sicherstellung für allfällige Schäden am jeweiligen Durchführungsort einschliesslich der diesbezüglichen Vereinbarungen zwischen Sponsor beziehungsweise von ihm beauftragter Dritter und der Prüfperson.
 
-## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche der Kategorie A mit Heilmitteln, die ionisierende Strahlen aussenden können, sowie für Untersuchungen mit Strahlungsquellen
+## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche der Kategorie A mit Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2a Absatz 2 HMG, die ionisierende Strahlen aussenden können, sowie für Untersuchungen mit Strahlungsquellen
 
 - 5.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^38].
+- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^51].
 
 ## 6 Zusätzliche Gesuchsunterlagen für klinische Versuche, welche Untersuchungen mit Strahlungsquellen umfassen und eine Stellungnahme des BAG nach Artikel 28 Absatz 2 erfordern
 
@@ -1048,13 +1059,13 @@ Anhang 3
 - 6.2 bei zugelassenen Radiopharmazeutika: die Fachinformation;
 - 6.3 bei nicht zugelassene Radiopharmazeutika: die Angaben zum Herstellungsverfahren und zur Qualitätskontrolle des Radiopharmazeutikums, die Namen der hierfür verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation;
 - 6.4 die Namen der für die Anwendung des Radiopharmazeutikums am Menschen verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation;
-- 6.5 Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^39].
+- 6.5 Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^52].
 
 Anhang 4
 
 (Art. 31, 34–36, 54, 55)
 
-# Gesuchsunterlagen für das Verfahren beim Schweizerischen Heilmittelinstitut beziehungsweise beim BAG für klinische<br>Versuche mit Heilmitteln und Transplantatprodukten,<br>für klinische Versuche der Gentherapie und mit gentechnisch veränderten oder mit pathogenen Organismen<br>sowie für klinische Versuche der Transplantation
+# Gesuchsunterlagen für das Verfahren beim Schweizerischen Heilmittelinstitut beziehungsweise beim BAG für klinische<br>Versuche mit Arzneimitteln, In-vitro-Diagnostika, Produkten nach Art. 2a Absatz 2 HMG oder Transplantatprodukten, für klinische Versuche der Gentherapie und mit gentechnisch veränderten oder mit pathogenen Organismen sowie für klinische Versuche der Transplantation
 
 ## 1 Gesuchsunterlagen für klinische Versuche der Kategorie B mit Arzneimitteln und Transplantatprodukten
 
@@ -1080,26 +1091,26 @@ Anhang 4
 - 2.8 allfällige Entscheide von Arzneimittelaufsichtsbehörden anderer Länder zum klinischen Versuch, einschliesslich allfälliger Auflagen und deren Begründung;
 - 2.9 Information über allfällige Gesuche, die bei einer Ethikkommission in der Schweiz hängig sind, und über allfällige Entscheide von Ethikkommissionen in der Schweiz.
 
-## 3 Gesuchsunterlagen für klinische Versuche der Kategorie C mit Medizinprodukten
+## 3 Gesuchsunterlagen für klinische Versuche der Kategorie C mit In-vitro-Diagnostika oder Produkten nach Art. 2a Absatz 2 HMG
 
 - 3.1. Basisformular;
 - 3.2 Prüfplan;
 - 3.3 Datenerhebungsbogen *(Case Report Form, CRF)*;
 - 3.4
-  bei klinischen Versuchen mit einem Medizinprodukt ohne Konformitätskennzeichnung: dessen Dokumentation, enthaltend:
+  bei klinischen Versuchen mit einem In-vitro-Diagnostikum oder Produkt nach Art. 2*a* Absatz 2 HMG ohne Konformitätskennzeichnung: dessen Dokumentation, enthaltend:
   - a. Prüferinformation (*Investigator’s Brochure, IB*) mit Zusammenstellung der aktuellen klinischen und nichtklinischen Informationen über das Prüfprodukt und seine Bestandteile,
-  - b. Liste der anwendbaren Normen für Medizinprodukte und Beschreibung sämtlicher Abweichungen,
+  - b. Liste der anwendbaren Normen für In-vitro-Diagnostika oder Produkte nach Art. 2*a* Absatz 2 HMG und Beschreibung sämtlicher Abweichungen,
   - c. Dokumentation und Begründung allfälliger Abweichungen von der Norm ISO 14155,
-  - d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG[^40] oder Anhang 6 der Richtlinie 90/385/EWG[^41],
+  - d. Versicherung beziehungsweise Freigabe des Herstellers gemäss Anhang VIII der Richtlinie 93/42/EWG[^53] oder Anhang 6 der Richtlinie 90/385/EWG[^54],
   - e. Bestätigung der Bereithaltung der Unterlagen gemäss Anhang VIII der Richtlinie 93/42/EWG oder Anhang 6 der Richtlinie 90/385/EWG,
   - f. sofern der Sponsor des klinischen Versuchs und der Hersteller des Produkts nicht identisch sind: Vertrag zwischen Sponsor und Hersteller bezüglich Risikomanagement;
 - 3.5
-  bei klinischen Versuchen eines Medizinprodukts mit Konformitätskennzeichnung, das abweichend von der vorgesehenen Zweckbestimmung oder Gebrauchsanweisung angewendet wird: dessen Dokumentation, enthaltend:
-  - a. Angaben zur Konformität des Medizinprodukts,
-  - b. Produktinformation zum Medizinprodukt,
+  bei klinischen Versuchen eines In-vitra-Diagnostikums oder Produkts nach Art. 2*a* Absatz 2 HMG mit Konformitätskennzeichnung, das abweichend von der vorgesehenen Zweckbestimmung oder Gebrauchsanweisung angewendet wird: dessen Dokumentation, enthaltend:
+  - a. Angaben zur Konformität des In-vitra-Diagnostikums oder Produkts nach Art. 2*a* Absatz 2 HMG,
+  - b. Produktinformation zum In-vitra-Diagnostikum oder Produkt nach Art. 2*a* Absatz 2 HMG,
   - c. Risikoanalyse für die neue Anwendung und daraus abgeleitete Sicherheitsmassnahmen,
   - d. andere Elemente der Prüferinformation (*Investigator’s Brochure, IB*), welche die neue Anwendung betreffen,
-  - e. Liste der anwendbaren Normen für Medizinprodukte, Beschreibung der Abweichungen davon aufgrund der neuen Anwendung,
+  - e. Liste der anwendbaren Normen für In-vitro-Diagnostika oder Produkte nach Art. 2*a* Absatz 2 HMG, Beschreibung der Abweichungen davon aufgrund der neuen Anwendung,
   - f. Dokumentation und Begründung allfälliger Abweichungen von der Norm ISO 14155;
 - 3.6 Aufklärungsbogen und Einwilligungserklärung;
 - 3.7 allfällige Entscheide von Medizinprodukteaufsichtsbehörden anderer Länder zum klinischen Versuch, einschliesslich allfälliger Auflagen und deren Begründung;
@@ -1111,17 +1122,17 @@ Anhang 4
 - 4.2 Risikobewertung der Durchführung des klinischen Versuchs bezüglich des Schutzes von Mensch und Umwelt;
 - 4.3 eine Beschreibung der für den Schutz von Mensch, Tier und Umwelt notwendigen Sicherheitsmassnahmen, namentlich der Massnahmen zur Verhinderung einer Freisetzung von Mikroorganismen in die Umwelt während und nach der Transplantation, beim Transport, bei der Lagerung und der Entsorgung.
 
-## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche mit Heilmitteln, die ionisierende Strahlen aussenden können
+## 5 Zusätzliche Gesuchsunterlagen für klinische Versuche mit Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2a Absatz 2 HMG, die ionisierende Strahlen aussenden können
 
 - 5.1 Angaben zu wesentlichen Strahlenschutzaspekten, insbesondere eine Berechnung beziehungsweise Abschätzung der effektiven Strahlendosis, der Organdosen und allfälliger Tumordosen;
-- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^42];
+- 5.2 die erforderlichen Bewilligungen gemäss Artikel 28 des Strahlenschutzgesetzes vom 22. März 1991[^55];
 - 5.3
-  bei Heilmitteln, die radioaktive Quellen[^43] enthalten:
+  bei Arzneimitteln, In-vitro-Diagnostika oder Produkten nach Art. 2*a* Absatz 2 HMG, die radioaktive Quellen[^56] enthalten:
   - a. Angaben zu den Eigenschaften des Radiopharmazeutikums, namentlich zur Pharmakokinetik, Qualität, Stabilität, radiochemischen Reinheit und Radionuklidreinheit,
   - b. bei zugelassenen Radiopharmazeutika: die Fachinformation,
   - c. bei nicht zugelassenen Radiopharmazeutika: die Angaben zum Herstellungsverfahren und zur Qualitätskontrolle des Radiopharmazeutikums, die Namen der hierfür verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation,
   - d. die Namen der für die Anwendung des Radiopharmazeutikums am Menschen verantwortlichen Personen sowie Angaben zu deren fachlicher Qualifikation,
-  - e. Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^44].
+  - e. Angaben gemäss Formular des BAG für klinische Versuche mit Radiopharmazeutika oder mit radioaktiv markierten Stoffen[^57].
 
 ## 6 Gesuchsunterlagen für klinische Versuche der Transplantation menschlicher Organe, Gewebe und Zellen der Kategorie C
 
@@ -1143,7 +1154,7 @@ Anhang 5
 
 ## 1. In einem Register einzutragende Daten
 
-In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO festgelegten Minimaldatensatz der Version 1.2.1[^45] einzutragen.
+In einem Register nach Artikel 64 Absatz 1 sind die Daten nach dem von der WHO festgelegten Minimaldatensatz der Version 1.2.1[^58] einzutragen.
 
 ## 2. In der ergänzenden Datenbank einzutragende Daten
 
@@ -1164,51 +1175,64 @@ Anhang 6
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^46]
+...[^59]
 
-[^1]: SR 810.30
-[^2]: SR 810.21
-[^3]: SR 812.21
-[^4]: SR 810.213
-[^5]: Die Berichtigung (Ersatz von Ausdrücken) vom 24. April 2018 betrifft nur den französischen und italienischen Text (AS 2018 1653).
-[^6]: SR 810.301
-[^7]: SR 814.50
-[^8]: SR 814.91
-[^9]: SR 221.229.1
-[^10]: SR 814.911
-[^11]: Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^12]: Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
-[^13]: Fassung gemäss Anhang Ziff. 1 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017 (AS 2017 5935).
-[^14]: SR 812.213
-[^15]: Fassung gemäss Anhang Ziff. 1 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017 (AS 2017 5935).
-[^16]: Fassung gemäss Anhang Ziff. 1 der V vom 25. Okt. 2017, in Kraft seit 26. Nov. 2017 (AS 2017 5935).
-[^17]: Fassung gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
-[^18]: SR 814.501
-[^19]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^20]: SR 810.211
-[^21]: Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
-[^22]: Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
-[^23]: Die Register sind einsehbar unter www.who.int > Programmes and projects > Clinical Trials International Registry Platform.
-[^24]: Das Register ist einsehbar unter www.clinicaltrials.gov.
-[^25]: SR 810.308
-[^26]: [AS 1993 1983]
-[^27]: [AS 2001 3511, 2004 4037 Ziff. I 6, 2007 5651 Ziff. II 3, 2010 1215 Anhang 7 4043, 2012 2777 Anhang 5 Ziff. 4]
-[^28]: [AS 1993 2294]
-[^29]: SR 810.308
-[^30]: Der Text der Richtlinie kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter www.akademien-schweiz.ch > Publikationen > Richtlinien und Empfehlungen.
-[^31]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen sowie unter www.ich.org > Work products > ICH Guidelines > Efficacy Guidelines.
-[^32]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^33]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^34]: Diese Norm kann beim Bundesamt für Gesundheit, 3003 Bern, sowie beim Schweizerischen Heilmittelinstitut, 3003 Bern, kostenlos eingesehen werden. Sie kann zudem gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^35]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
-[^36]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter www.who.int > Health topics > Classifications of disease.
-[^37]: Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
-[^38]: SR 814.50
-[^39]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.
-[^40]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^41]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
-[^42]: SR 814.50
-[^43]: Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
-[^44]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.
-[^45]: Der Minimaldatensatz kann beim Bundesamt für Gesundheit, 3003 Bern, kostenlos eingesehen oder unter folgenden Internetadressen abgerufen werden: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter www.who.int > Programmes and projects > Clinical Trials International Registry Platform > Registry network.
-[^46]: Die Änd. können unter AS 2013 3407 konsultiert werden.
+[^1]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^2]: SR 810.30
+[^3]: SR 810.21
+[^4]: SR 812.21
+[^5]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^6]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^7]: SR 812.213
+[^8]: Ausdruck gemäss Anhang Ziff. 2 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^9]: SR 812.213.3
+[^10]: SR 810.213
+[^11]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^12]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^13]: SR 812.213
+[^14]: Ausdruck gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^15]: SR 810.301
+[^16]: SR 814.50
+[^17]: SR 814.91
+[^18]: SR 221.229.1
+[^19]: Ausdruck gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^20]: SR 814.911
+[^21]: Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^22]: Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
+[^23]: Fassung gemäss Anhang Ziff. 2 der V vom 19. Mai 2021, in Kraft seit 26. Mai 2021 (AS 2021 281).
+[^24]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^25]: AS 2001 3487, 2010 1215
+[^26]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^27]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^28]: Fassung gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
+[^29]: SR 814.501
+[^30]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^31]: Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Juli 2020 über klinische Versuche mit Medizinprodukten, in Kraft seit 26. Mai 2021 (AS 2020 3033).
+[^32]: SR 812.212.1. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^33]: SR 810.211
+[^34]: Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
+[^35]: Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
+[^36]: Die Register sind einsehbar unter www.who.int > Programmes and projects > Clinical Trials International Registry Platform.
+[^37]: Das Register ist einsehbar unter www.clinicaltrials.gov.
+[^38]: SR 810.308
+[^39]: [AS 1993 1983]
+[^40]: [AS 2001 3511; 2004 4037 Ziff. I 6; 2007 5651 Ziff. II 3; 2010 1215 Anhang 7 4043; 2012 2777 Anhang 5 Ziff. 4]
+[^41]: [AS 1993 2294]
+[^42]: SR 810.308
+[^43]: Der Text der Richtlinie kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter www.akademien-schweiz.ch > Publikationen > Richtlinien und Empfehlungen.
+[^44]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen sowie unter www.ich.org > Work products > ICH Guidelines > Efficacy Guidelines.
+[^45]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^46]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^47]: Diese Norm kann beim Bundesamt für Gesundheit, 3003 Bern, sowie beim Schweizerischen Heilmittelinstitut, 3003 Bern, kostenlos eingesehen werden. Sie kann zudem gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^48]: Der Text der Leitlinie kann beim Bundesamt für Gesundheit, 3003 Bern kostenlos eingesehen oder abgerufen werden unter: www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance www.ec.europa.eu/growth/ > Sectors > Medical devices > Guidance.
+[^49]: Der Text der Klassifizierung kann beim Bundesamt für Gesundheit, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder abgerufen werden unter: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter www.who.int > Health topics > Classifications of disease.
+[^50]: Berichtigung vom 27. Dez. 2013 (AS 2013 5579).
+[^51]: SR 814.50
+[^52]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.
+[^53]: Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte, ABl. L 169 vom 12.7.1993, S. 1; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^54]: Richtlinie 90/385/EWG des Rates vom 20. Juni 1990 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. L 189 vom 20.7.1990, S. 17; zuletzt geändert durch die Richtlinie 2007/47/EG, ABl. L 247 vom 21.9.2007, S. 21.
+[^55]: SR 814.50
+[^56]: Ausdruck gemäss Anhang 11 Ziff. 6 der Strahlenschutzverordnung vom 26. April 2017, in Kraft seit 1. Jan. 2018 (AS 2017 4261).
+[^57]: Dieses Formular kann beim Bundesamt für Gesundheit, Abteilung Strahlenschutz, 3003 Bern, bezogen oder unter der Internetadresse www.bag.admin.ch > Gesund leben > Umwelt & Gesundheit > Strahlung, Radioaktivität & Schall abgerufen werden.
+[^58]: Der Minimaldatensatz kann beim Bundesamt für Gesundheit, 3003 Bern, kostenlos eingesehen oder unter folgenden Internetadressen abgerufen werden: www.bag.admin.ch > Medizin & Forschung > Forschung am Menschen, sowie unter www.who.int > Programmes and projects > Clinical Trials International Registry Platform > Registry network.
+[^59]: Die Änd. können unter AS 2013 3407 konsultiert werden.
