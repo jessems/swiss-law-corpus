@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Legge federale del 15 dicembre 2000 sui medicamenti e i dispositivi medici (Legge sugli agenti terapeutici, LATer)"
 short: "LATer"
 lang: "it"
-version: "2020-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20200801/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20200801-it-xml-1.xml"
+version: "2021-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20210526/it/xml/fedlex-data-admin-ch-eli-cc-2001-422-20210526-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui medicamenti e i dispositivi medici
 
 (Legge sugli agenti terapeutici, LATer)
 
-del 15 dicembre 2000 (Stato 1° agosto 2020)
+del 15 dicembre 2000 (Stato 26 maggio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -52,17 +52,27 @@ Nell’esecuzione della presente legge, in particolare nell’emanazione di ordi
 
 La presente legge si applica:
 
-- a. al trattamento di agenti terapeutici (medicamenti e dispositivi medici), in particolare alla loro fabbricazione e immissione in commercio;
-- b. agli stupefacenti ai sensi della legge federale del 3 ottobre 1951[^3] sugli stupefacenti (LStup), per quanto siano utilizzati come agenti terapeutici;
+- a.[^3] al trattamento di medicamenti e dispositivi medici (agenti terapeutici);
+- b. agli stupefacenti ai sensi della legge federale del 3 ottobre 1951[^4] sugli stupefacenti (LStup), per quanto siano utilizzati come agenti terapeutici;
 - c. ai metodi terapeutici quali la terapia genica, per quanto in relazione diretta con agenti terapeutici. Il Consiglio federale può emanare disposizioni speciali in merito.
 
 <sup>2</sup> Il Consiglio federale può escludere del tutto o in parte dal campo d’applicazione della presente legge i dispositivi medici per uso veterinario o destinati alla diagnostica veterinaria.
+
+<sup>3</sup> Può sottoporre alla presente legge determinati prodotti senza destinazione d’uso medica che per le loro funzionalità e i loro profili di rischio sono simili ai dispositivi medici.[^5]
+
+###### Art. 2a[^6] Tessuti e cellule umani devitalizzati
+
+<sup>1</sup> Per gli agenti terapeutici che contengono o sono costituiti da tessuti o cellule umani devitalizzati o loro derivati, il Consiglio federale stabilisce requisiti concernenti la donazione, il prelievo, i test e la devitalizzazione di tali tessuti o cellule.
+
+<sup>2</sup> Può sottoporre a requisiti specifici della presente legge e della legge dell’8 ottobre 2004[^7] sui trapianti i prodotti che contengono o sono costituiti da tessuti o cellule umani devitalizzati o loro derivati e non sono agenti terapeutici, ma svolgono la funzione di agenti terapeutici. Può inoltre stabilire requisiti anche per la donazione, il prelievo, i test e la devitalizzazione di tali tessuti o cellule oppure di loro derivati.
+
+<sup>3</sup> Tessuti e cellule umani possono essere prelevati o utilizzati per la fabbricazione di prodotti di cui ai capoversi 1 e 2 solo in presenza del consenso per il prelievo. Per questi tessuti e per queste cellule non possono essere offerti, concessi, richiesti o accettati né un profitto finanziario né vantaggi di altro tipo.
 
 ###### Art. 3 Obbligo di diligenza
 
 <sup>1</sup> Chi tratta agenti terapeutici deve prendere tutte le misure necessarie secondo lo stato della scienza e della tecnica affinché la salute delle persone e degli animali non sia messa in pericolo.
 
-<sup>2</sup> Nel caso di medicamenti della medicina complementare senza menzione dell’indicazione occorre tener conto dello stato della scienza e della tecnica alla luce dei principi del corrispondente indirizzo terapeutico.[^4]
+<sup>2</sup> Nel caso di medicamenti della medicina complementare senza menzione dell’indicazione occorre tener conto dello stato della scienza e della tecnica alla luce dei principi del corrispondente indirizzo terapeutico.[^8]
 
 ###### Art. 4 Definizioni
 
@@ -71,31 +81,33 @@ La presente legge si applica:
 Ai sensi della presente legge si intende per:
 
 - a. *medicamenti:* i prodotti di origine chimica o biologica destinati ad avere un’azione medica sull’organismo umano o animale o dichiarati tali, utilizzati segnatamente ai fini della diagnosi, della prevenzione o del trattamento di malattie, ferite e handicap; sono medicamenti anche il sangue e i suoi derivati;
-- a<sup>bis</sup>.[^5] *medicamenti con menzione dell’indicazione:* i medicamenti con menzione ufficialmente approvata di un settore di applicazione determinato destinati all’uso secondo le norme riconosciute delle scienze mediche e farmaceutiche;
-- a<sup>ter</sup>.[^6] *medicamenti della medicina complementare con menzione dell’indicazione:* i medicamenti con menzione ufficialmente approvata di un settore di applicazione determinato fabbricati secondo le prescrizioni di fabbricazione di indirizzi terapeutici della medicina complementare quali l’omeopatia, la medicina antroposofica o la medicina asiatica tradizionale e impiegati secondo i principi del corrispondente indirizzo terapeutico;
-- [tab] a<sup>quater</sup>.[^7] *medicamenti della medicina complementare senza menzione dell’indica**zione:* i medicamenti della medicina complementare senza menzione ufficialmente approvata di un settore di applicazione determinato destinati all’uso terapeutico individuale;
-- [tab] a<sup>quinquies</sup>.[^8] *medicamenti fitoterapeutici:* i medicamenti con menzione dell’indicazione che contengono come principi attivi esclusivamente una o più sostanze vegetali o preparati vegetali e che non possono essere attribuiti ai medicamenti della medicina complementare;
-- [tab] a<sup>sexies</sup>.[^9] *preparato originale:* il primo medicamento omologato con un determinato principio attivo dall’Istituto svizzero per gli agenti terapeutici (Istituto), compresa qualsiasi forma galenica omologata allo stesso momento o ulteriormente;
-- [tab] a<sup>septies</sup>.[^10] *medicamento generico:* un medicamento omologato dall’Istituto essenzialmente analogo a un preparato originale e sostituibile a quest’ultimo in quanto contenente i medesimi principi attivi e offerto nelle medesime forme galeniche e con i medesimi dosaggi;
-- [tab] a<sup>octies</sup>.[^11] *preparato di riferimento:* un medicamento biologico impiegato come riferimento nella documentazione di omologazione relativa a un medicamento biosimilare e la cui qualità, efficacia e sicurezza farmaceutiche fungono da base per il paragone;
-- [tab] a<sup>novies</sup>.[^12] *medicamento biosimilare:* un medicamento biologico che ha una sufficiente similarità con un preparato di riferimento omologato dall’Istituto e che si riferisce alla documentazione relativa a tale preparato;
+- a<sup>bis</sup>.[^9] *medicamenti con menzione dell’indicazione:* i medicamenti con menzione ufficialmente approvata di un settore di applicazione determinato destinati all’uso secondo le norme riconosciute delle scienze mediche e farmaceutiche;
+- a<sup>ter</sup>.[^10] *medicamenti della medicina complementare con menzione dell’indicazione:* i medicamenti con menzione ufficialmente approvata di un settore di applicazione determinato fabbricati secondo le prescrizioni di fabbricazione di indirizzi terapeutici della medicina complementare quali l’omeopatia, la medicina antroposofica o la medicina asiatica tradizionale e impiegati secondo i principi del corrispondente indirizzo terapeutico;
+- [tab] a<sup>quater</sup>.[^11] *medicamenti della medicina complementare senza menzione dell’indica**zione:* i medicamenti della medicina complementare senza menzione ufficialmente approvata di un settore di applicazione determinato destinati all’uso terapeutico individuale;
+- [tab] a<sup>quinquies</sup>.[^12] *medicamenti fitoterapeutici:* i medicamenti con menzione dell’indicazione che contengono come principi attivi esclusivamente una o più sostanze vegetali o preparati vegetali e che non possono essere attribuiti ai medicamenti della medicina complementare;
+- [tab] a<sup>sexies</sup>.[^13] *preparato originale:* il primo medicamento omologato con un determinato principio attivo dall’Istituto svizzero per gli agenti terapeutici (Istituto), compresa qualsiasi forma galenica omologata allo stesso momento o ulteriormente;
+- [tab] a<sup>septies</sup>.[^14] *medicamento generico:* un medicamento omologato dall’Istituto essenzialmente analogo a un preparato originale e sostituibile a quest’ultimo in quanto contenente i medesimi principi attivi e offerto nelle medesime forme galeniche e con i medesimi dosaggi;
+- [tab] a<sup>octies</sup>.[^15] *preparato di riferimento:* un medicamento biologico impiegato come riferimento nella documentazione di omologazione relativa a un medicamento biosimilare e la cui qualità, efficacia e sicurezza farmaceutiche fungono da base per il paragone;
+- [tab] a<sup>novies</sup>.[^16] *medicamento biosimilare:* un medicamento biologico che ha una sufficiente similarità con un preparato di riferimento omologato dall’Istituto e che si riferisce alla documentazione relativa a tale preparato;
 - [tab]
-  a<sup>decies</sup>.[^13] *medicamento importante per malattie rare («orphan drug»):* un medicamento per uso umano per il quale è fornita la prova che:
+  a<sup>decies</sup>.[^17] *medicamento importante per malattie rare («orphan drug»):* un medicamento per uso umano per il quale è fornita la prova che:
   - 1. il medicamento serve per la diagnosi, la prevenzione o il trattamento di una malattia che può avere esito letale o essere cronica e invalidante, dalla quale sono affette in Svizzera, al momento della presentazione della domanda, al massimo cinque persone su diecimila, o
   - 2. lo statuto di medicamento importante per malattie rare è stato conferito al medicamento o al suo principio attivo da un altro Paese con controllo dei medicamenti equivalente ai sensi dell’articolo 13;
-- b. *dispositivi medici:* i prodotti, compresi strumenti, apparecchi, diagnosi in vitro, software e altro materiale o sostanze, destinati o dichiarati essere destinati ad uso medico, e il cui effetto principale non è raggiunto con un medicamento;
+- b.[^18] *dispositivi medici:*i prodotti, compresi strumenti, apparecchi, apparecchiature, dispositivi medico-diagnostici in vitro, software, impianti, reagenti, materiali e altri oggetti o sostanze, destinati all’uso medico o dichiarati tali e il cui effetto principale non è raggiunto con un medicamento;
 - c. *fabbricazione:* l’insieme degli stadi della produzione di un agente terapeutico, dall’acquisto delle materie prime passando dalla preparazione fino all’imballaggio, al deposito e alla fornitura del prodotto finito, compresi i controlli di qualità e la liberazione di partite;
-- d. *immissione in commercio:* lo smercio e la dispensazione[^14] di agenti terapeutici;
-- e.[^15] *smercio:* la consegna o la cessione, a titolo oneroso o gratuito, di un agente terapeutico, incluse le attività di mediatori e di agenti, ad eccezione della dispensazione;
+- d. *immissione in commercio:* lo smercio e la dispensazione[^19] di agenti terapeutici;
+- e.[^20] *smercio:* la consegna o la cessione, a titolo oneroso o gratuito, di un agente terapeutico, incluse le attività di mediatori e di agenti, ad eccezione della dispensazione;
 - f. *dispensazione:* la consegna o la cessione, a titolo oneroso o gratuito, di un agente terapeutico pronto per l’uso, destinato ad essere utilizzato dall’acquirente, nonché su terzi o animali;
-- f<sup>bis</sup>.[^16] *prescrizione:* una decisione verbalizzata, emessa conformemente all’articolo 26 capoverso 2 da un operatore sanitario autorizzato e riferita a una persona determinata, che conferisce a tale persona il diritto a una prestazione medica quale una prestazione di cura, un medicamento, un’analisi o un dispositivo medico;
+- f<sup>bis</sup>.[^21] *prescrizione:* una decisione verbalizzata, emessa conformemente all’articolo 26 capoverso 2 da un operatore sanitario autorizzato e riferita a una persona determinata, che conferisce a tale persona il diritto a una prestazione medica quale una prestazione di cura, un medicamento, un’analisi o un dispositivo medico;
 - g. *farmacopea (Pharmacopoea Europaea e Pharmacopoea Helvetica)*: una raccolta di prescrizioni sulla qualità dei medicamenti, delle sostanze ausiliarie farmaceutiche e di singoli dispositivi medici;
-- h.[^17] *nuovo principio attivo:* principio attivo omologato in Svizzera per la prima volta nel quadro di una procedura ordinaria secondo l’articolo 11; un principio attivo già omologato come componente di medicamenti per uso umano è considerato nuovo principio attivo quando impiegato in medicamenti per uso veterinario, e viceversa;
-- i.[^18] *farmacia pubblica:* farmacia titolare di un’autorizzazione cantonale e diretta da un farmacista, che garantisce orari di apertura regolari e offre un accesso diretto al pubblico;
-- j.[^19] *farmacia ospedaliera:* servizio integrato a un ospedale e diretto da un farmacista, che offre servizi farmaceutici alla clientela dell’ospedale;
-- k.[^20] *dispensazione diretta**:* dispensazione di medicamenti autorizzata dal Cantone in uno studio medico oppure in un’istituzione ambulatoriale del sistema sanitario la cui farmacia è posta sotto la responsabilità professionale di un medico titolare di un’autorizzazione d’esercizio.
+- h.[^22] *nuovo principio attivo:* principio attivo omologato in Svizzera per la prima volta nel quadro di una procedura ordinaria secondo l’articolo 11; un principio attivo già omologato come componente di medicamenti per uso umano è considerato nuovo principio attivo quando impiegato in medicamenti per uso veterinario, e viceversa;
+- i.[^23] *farmacia pubblica:* farmacia titolare di un’autorizzazione cantonale e diretta da un farmacista, che garantisce orari di apertura regolari e offre un accesso diretto al pubblico;
+- j.[^24] *farmacia ospedaliera:* servizio integrato a un ospedale e diretto da un farmacista, che offre segnatamente servizi farmaceutici alla clientela dell’ospedale; per la fabbricazione di radiofarmaci secondo l’articolo 9 capoversi 2 lettera a e 2<sup>bis</sup>, è considerata farmacia ospedaliera anche un’azienda di radiofarmacia interna all’ospedale;
+- k.[^25] *dispensazione diretta**:* dispensazione di medicamenti autorizzata dal Cantone in uno studio medico oppure in un’istituzione ambulatoriale del sistema sanitario la cui farmacia è posta sotto la responsabilità professionale di un medico titolare di un’autorizzazione d’esercizio.
 
 <sup>2</sup> Il Consiglio federale può, mediante ordinanza, distinguere tra loro le altre definizioni utilizzate nella presente legge e le definizioni di cui al capoverso 1, precisandole; ha inoltre facoltà di prevedere eccezioni per tenere conto delle nuove conoscenze acquisite nel campo della scienza e della tecnica e dell’evoluzione sul piano internazionale.
+
+<sup>3</sup> Può, mediante ordinanza, prevedere definizioni diverse rispetto al capoverso 1 per il settore dei dispositivi medici, purché ciò sia utile ai fini dell’armonizzazione internazionale.[^26]
 
 # Capitolo 2: Medicamenti
 
@@ -105,7 +117,7 @@ Ai sensi della presente legge si intende per:
 
 <sup>1</sup>
 
-Necessita di un’autorizzazione rilasciata dall’Istituto chi:[^21]
+Necessita di un’autorizzazione rilasciata dall’Istituto chi:[^27]
 
 - a. fabbrica medicamenti;
 - b. aggiunge medicamenti ai foraggi.
@@ -114,10 +126,10 @@ Necessita di un’autorizzazione rilasciata dall’Istituto chi:[^21]
 
 Il Consiglio federale regola le eccezioni all’obbligo di autorizzazione. Può in particolare:
 
-- a.[^22] sottoporre a un’autorizzazione o a un obbligo di notifica cantonali la fabbricazione dei medicamenti di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup>;
+- a.[^28] sottoporre a un’autorizzazione o a un obbligo di notifica cantonali la fabbricazione dei medicamenti di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup>;
 - b. liberare dall’obbligo di autorizzazione i detentori di animali che aggiungono medicamenti ai foraggi destinati al loro effettivo.
 
-<sup>3</sup> Il Consiglio federale può sottoporre all’obbligo di autorizzazione la fabbricazione di sostanze ausiliarie farmaceutiche che comportano un rischio elevato per i pazienti; a tal fine tiene conto dei requisiti riconosciuti in materia sul piano internazionale.[^23]
+<sup>3</sup> Il Consiglio federale può sottoporre all’obbligo di autorizzazione la fabbricazione di sostanze ausiliarie farmaceutiche che comportano un rischio elevato per i pazienti; a tal fine tiene conto dei requisiti riconosciuti in materia sul piano internazionale.[^29]
 
 ###### Art. 6 Condizioni
 
@@ -132,11 +144,11 @@ L’autorizzazione è rilasciata se:
 
 ###### Art. 7 Requisiti in materia di fabbricazione
 
-<sup>1</sup> I medicamenti e le sostanze ausiliarie farmaceutiche la cui fabbricazione è soggetta ad autorizzazione devono essere fabbricati nel rispetto delle norme riconosciute della Buona prassi di fabbricazione.[^24]
+<sup>1</sup> I medicamenti e le sostanze ausiliarie farmaceutiche la cui fabbricazione è soggetta ad autorizzazione devono essere fabbricati nel rispetto delle norme riconosciute della Buona prassi di fabbricazione.[^30]
 
 <sup>2</sup> Il Consiglio federale precisa le norme riconosciute della Buona prassi di fabbricazione. A tal fine tiene conto delle direttive e delle norme riconosciute sul piano internazionale.
 
-###### Art. 7a[^25] Farmacie pubbliche e farmacie ospedaliere
+###### Art. 7a[^31] Farmacie pubbliche e farmacie ospedaliere
 
 Le farmacie pubbliche e quelle ospedaliere devono essere titolari delle autorizzazioni di fabbricazione seguenti:
 
@@ -145,7 +157,7 @@ Le farmacie pubbliche e quelle ospedaliere devono essere titolari delle autorizz
 
 ## Sezione 2: Principio dell’immissione in commercio e procedura di omologazione
 
-###### Art. 8[^26] Principio dell’immissione in commercio
+###### Art. 8[^32] Principio dell’immissione in commercio
 
 I medicamenti e le sostanze ausiliarie farmaceutiche immessi in commercio devono soddisfare i requisiti della Farmacopea o di altre farmacopee riconosciute dall’Istituto, sempre che vi siano prescrizioni corrispondenti.
 
@@ -157,25 +169,25 @@ I medicamenti e le sostanze ausiliarie farmaceutiche immessi in commercio devono
 
 Non sono soggetti all’obbligo d’omologazione:
 
-- a.[^27] medicamenti fabbricati per una determinata persona o per un determinato gruppo di persone oppure per un determinato animale o per un determinato effettivo di animali da una farmacia pubblica o da una farmacia ospedaliera su prescrizione medica (*formula magistralis*).Sulla base di tale prescrizione, il medicamento può essere fabbricato dalla farmacia pubblica o dalla farmacia ospedaliera *ad hoc* o per costituire scorte; la dispensazione, tuttavia, può avvenire solo su prescrizione medica;
-- b.[^28] i medicamenti destinati alla dispensazione alla propria clientela, fabbricati *ad hoc*o per costituire scorte in una farmacia pubblica, in una farmacia ospedaliera, in una drogheria o in un’altra azienda titolare di un’autorizzazione di fabbricazione, secondo una monografia speciale dei preparati della Farmacopea oppure di un’altra farmacopea o di un altro Formularium riconosciuti dall’Istituto (*formula officinalis*);
-- c.[^29] medicamenti non sottoposti a ricetta medica alla propria clientela, fabbricati *ad hoc*o per costituire scorte, secondo una formula propria o pubblicata nella letteratura specializzata, in una farmacia pubblica, in una farmacia ospedaliera, in una drogheria o in un’altra azienda titolare di un’autorizzazione di fabbricazione, a condizione che la persona responsabile della fabbricazione disponga della competenza in materia di dispensazione di cui all’articolo 25;
-- [tab] c<sup>bis</sup>.[^30] medicamenti destinati alla dispensazione alla propria clientela, fabbricati per costituire scorte in una farmacia ospedaliera conformemente a una lista di medicamenti interna all’istituto, per i quali non sia disponibile o non sia omologato alcun medicamento alternativo equivalente;
+- a.[^33] medicamenti fabbricati per una determinata persona o per un determinato gruppo di persone oppure per un determinato animale o per un determinato effettivo di animali da una farmacia pubblica o da una farmacia ospedaliera su prescrizione medica (*formula magistralis*).Sulla base di tale prescrizione, il medicamento può essere fabbricato dalla farmacia pubblica o dalla farmacia ospedaliera *ad hoc* o per costituire scorte; la dispensazione, tuttavia, può avvenire solo su prescrizione medica;
+- b.[^34] i medicamenti destinati alla dispensazione alla propria clientela, fabbricati *ad hoc*o per costituire scorte in una farmacia pubblica, in una farmacia ospedaliera, in una drogheria o in un’altra azienda titolare di un’autorizzazione di fabbricazione, secondo una monografia speciale dei preparati della Farmacopea oppure di un’altra farmacopea o di un altro Formularium riconosciuti dall’Istituto (*formula officinalis*);
+- c.[^35] medicamenti non sottoposti a ricetta medica alla propria clientela, fabbricati *ad hoc*o per costituire scorte, secondo una formula propria o pubblicata nella letteratura specializzata, in una farmacia pubblica, in una farmacia ospedaliera, in una drogheria o in un’altra azienda titolare di un’autorizzazione di fabbricazione, a condizione che la persona responsabile della fabbricazione disponga della competenza in materia di dispensazione di cui all’articolo 25;
+- [tab] c<sup>bis</sup>.[^36] medicamenti destinati alla dispensazione alla propria clientela, fabbricati per costituire scorte in una farmacia ospedaliera conformemente a una lista di medicamenti interna all’istituto, per i quali non sia disponibile o non sia omologato alcun medicamento alternativo equivalente;
 - d. i medicamenti per sperimentazioni cliniche;
 - e. i medicamenti non standardizzabili;
-- f.[^31] i medicamenti che il 1° gennaio 2002 disponevano di un’omologazione cantonale e che all’entrata in vigore della modifica del 18 marzo 2016 sono ancora in commercio; essi devono essere caratterizzati come tali e possono essere immessi in commercio soltanto nel Cantone interessato e dispensati soltanto da persone autorizzate a dispensare medicamenti in virtù della presente legge.
+- f.[^37] i medicamenti che il 1° gennaio 2002 disponevano di un’omologazione cantonale e che all’entrata in vigore della modifica del 18 marzo 2016 sono ancora in commercio; essi devono essere caratterizzati come tali e possono essere immessi in commercio soltanto nel Cantone interessato e dispensati soltanto da persone autorizzate a dispensare medicamenti in virtù della presente legge.
 
-<sup>2bis</sup> Un’azienda titolare di un’autorizzazione di fabbricazione può essere incaricata di fabbricare i medicamenti di cui al capoverso 2 lettere a–c<sup>bis</sup> (fabbricazione per conto terzi).[^32]
+<sup>2bis</sup> Un’azienda titolare di un’autorizzazione di fabbricazione può essere incaricata di fabbricare i medicamenti di cui al capoverso 2 lettere a–c<sup>bis</sup> (fabbricazione per conto terzi).[^38]
 
-<sup>2ter</sup> Se è provato che per un medicamento complementare non è disponibile od omologato alcun medicamento alternativo equivalente, un’azienda titolare di un’autorizzazione di fabbricazione dell’Istituto può, anche senza esserne stata incaricata secondo il capoverso 2<sup>bis</sup>, fabbricare tale medicamento e smerciarlo alle aziende autorizzate a fabbricare medicamenti secondo il capoverso 2 lettere a, b e c. Per ogni principio attivo o, nel caso di medicamenti omeopatici o antroposofici, per ogni potenza l’azienda può fabbricare al massimo 100 confezioni all’anno di un siffatto medicamento, per un totale non superiore a 3000 dosi giornaliere.[^33]
+<sup>2ter</sup> Se è provato che per un medicamento complementare non è disponibile od omologato alcun medicamento alternativo equivalente, un’azienda titolare di un’autorizzazione di fabbricazione dell’Istituto può, anche senza esserne stata incaricata secondo il capoverso 2<sup>bis</sup>, fabbricare tale medicamento e smerciarlo alle aziende autorizzate a fabbricare medicamenti secondo il capoverso 2 lettere a, b e c. Per ogni principio attivo o, nel caso di medicamenti omeopatici o antroposofici, per ogni potenza l’azienda può fabbricare al massimo 100 confezioni all’anno di un siffatto medicamento, per un totale non superiore a 3000 dosi giornaliere.[^39]
 
-<sup>2quater</sup> Il Consiglio federale stabilisce i criteri qualitativi e quantitativi che devono soddisfare i medicamenti fabbricati secondo i capoversi 2 lettere a–c<sup>bis</sup> e 2<sup>bis</sup>, nonché i criteri qualitativi che devono soddisfare i medicamenti fabbricati secondo il capoverso 2<sup>ter</sup>.[^34]
+<sup>2quater</sup> Il Consiglio federale stabilisce i criteri qualitativi e quantitativi che devono soddisfare i medicamenti fabbricati secondo i capoversi 2 lettere a–c<sup>bis</sup> e 2<sup>bis</sup>, nonché i criteri qualitativi che devono soddisfare i medicamenti fabbricati secondo il capoverso 2<sup>ter</sup>.[^40]
 
 <sup>3</sup> Il Consiglio federale può prescrivere un’omologazione per il procedimento di produzione o di fabbricazione di medicamenti non standardizzabili.
 
-<sup>4</sup> …[^35]
+<sup>4</sup> …[^41]
 
-###### Art. 9a[^36] Omologazione temporanea
+###### Art. 9a[^42] Omologazione temporanea
 
 <sup>1</sup>
 
@@ -187,7 +199,7 @@ L’Istituto può omologare a tempo determinato, con procedura semplificata seco
 
 <sup>2</sup> L’Istituto stabilisce le prove che vanno presentate a sostegno di una domanda di omologazione secondo il capoverso 1.
 
-###### Art. 9b[^37] Autorizzazione temporanea dell’uso e dell’immissione in commercio limitata
+###### Art. 9b[^43] Autorizzazione temporanea dell’uso e dell’immissione in commercio limitata
 
 <sup>1</sup> L’Istituto può autorizzare a tempo determinato l’uso dei medicamenti di cui all’articolo 9 capoverso 2 lettera d al di fuori di sperimentazioni cliniche su persone determinate o su una cerchia di persone determinata.
 
@@ -202,10 +214,10 @@ Se un medicamento omologato in Svizzera è temporaneamente indisponibile, l’Is
 
 <sup>1</sup>
 
-Chi chiede l’omologazione deve:[^38]
+Chi chiede l’omologazione deve:[^44]
 
-- a.[^39] per ogni medicamento con menzione dell’indicazione o procedimento, attestare che è di elevato valore qualitativo, sicuro ed efficace;
-- a<sup>bis</sup>.[^40]
+- a.[^45] per ogni medicamento con menzione dell’indicazione o procedimento, attestare che è di elevato valore qualitativo, sicuro ed efficace;
+- a<sup>bis</sup>.[^46]
   per ogni medicamento della medicina complementare senza menzione dell’indicazione, poter in ogni momento produrre la documentazione necessaria per:
   - 1. provarne l’elevato valore qualitativo, e
   - 2. rendere verosimile che non costituisce un pericolo per la sicurezza dei consumatori;
@@ -214,7 +226,7 @@ Chi chiede l’omologazione deve:[^38]
 
 <sup>2</sup> L’Istituto verifica le condizioni per l’omologazione. A tal fine può effettuare ispezioni riferite a singoli prodotti.
 
-###### Art. 11[^41] Domanda di omologazione
+###### Art. 11[^47] Domanda di omologazione
 
 <sup>1</sup>
 
@@ -253,11 +265,11 @@ Il Consiglio federale:
 - a. stabilisce i requisiti concernenti l’organizzazione, lo svolgimento e la registrazione degli esami farmacologici e tossicologici di cui al capoverso 2 lettera a numero 2 ed emana prescrizioni in merito alla procedura di controllo; a tal fine tiene conto delle direttive e delle norme riconosciute sul piano internazionale;
 - b. stabilisce le lingue da utilizzare per la caratterizzazione e l’informazione.
 
-###### Art. 11a[^42] Protezione della documentazione in generale
+###### Art. 11a[^48] Protezione della documentazione in generale
 
 La documentazione concernente un medicamento che contiene almeno un nuovo principio attivo ed è omologato secondo la procedura di cui all’articolo 11 è protetta per dieci anni.
 
-###### Art. 11b[^43] Protezione della documentazione in casi speciali
+###### Art. 11b[^49] Protezione della documentazione in casi speciali
 
 <sup>1</sup> La documentazione che si riferisce a nuove indicazioni, nuovi modi di somministrazione, nuove forme galeniche o nuovi dosaggi di un medicamento che contiene uno o più principi attivi noti, come pure la documentazione che si riferisce al suo uso su una nuova specie animale, sono protette per tre anni.
 
@@ -269,7 +281,7 @@ La documentazione concernente un medicamento che contiene almeno un nuovo princi
 
 <sup>5</sup> Il Consiglio federale disciplina i dettagli.
 
-###### Art. 12[^44] Omologazione di medicamenti essenzialmente analoghi a un medicamento omologato
+###### Art. 12[^50] Omologazione di medicamenti essenzialmente analoghi a un medicamento omologato
 
 <sup>1</sup>
 
@@ -288,16 +300,16 @@ I risultati degli esami eseguiti su medicamenti o procedure già omologati in un
 
 <sup>1</sup>
 
-L’Istituto prevede procedure semplificate d’omologazione per determinate categorie di medicamenti sempreché ciò sia compatibile con i requisiti di qualità, sicurezza ed efficacia e non vi si oppongano interessi nazionali né obblighi internazionali. Questo vale segnatamente per:[^45]
+L’Istituto prevede procedure semplificate d’omologazione per determinate categorie di medicamenti sempreché ciò sia compatibile con i requisiti di qualità, sicurezza ed efficacia e non vi si oppongano interessi nazionali né obblighi internazionali. Questo vale segnatamente per:[^51]
 
 - a. i medicamenti a base di principi attivi noti;
-- a<sup>bis</sup>.[^46] i medicamenti i cui principi attivi sono usati in un medicamento per il quale è fornita la prova che, nel momento in cui è presentata la domanda, è omologato da almeno dieci anni in almeno un Paese dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS) e che è equivalente per quel che concerne le indicazioni, il dosaggio e il tipo di applicazione;
-- a<sup>ter</sup>.[^47] i medicamenti con menzione dell’indicazione non soggetti a prescrizione e di cui, nel momento in cui è presentata la domanda, è provato l’uso medico da almeno 30 anni, di cui almeno 15 in Paesi dell’UE o dell’AELS;
-- [tab] a<sup>quater</sup>.[^48] i medicamenti per i quali è fornita la prova che, nel momento in cui è presentata la domanda, sono omologati in un Cantone da almeno 15 anni;
+- a<sup>bis</sup>.[^52] i medicamenti i cui principi attivi sono usati in un medicamento per il quale è fornita la prova che, nel momento in cui è presentata la domanda, è omologato da almeno dieci anni in almeno un Paese dell’Unione europea (UE) o dell’Associazione europea di libero scambio (AELS) e che è equivalente per quel che concerne le indicazioni, il dosaggio e il tipo di applicazione;
+- a<sup>ter</sup>.[^53] i medicamenti con menzione dell’indicazione non soggetti a prescrizione e di cui, nel momento in cui è presentata la domanda, è provato l’uso medico da almeno 30 anni, di cui almeno 15 in Paesi dell’UE o dell’AELS;
+- [tab] a<sup>quater</sup>.[^54] i medicamenti per i quali è fornita la prova che, nel momento in cui è presentata la domanda, sono omologati in un Cantone da almeno 15 anni;
 - b. i medicamenti della medicina complementare;
-- c.[^49] …
-- c<sup>bis</sup>.[^50] i medicamenti fitoterapeutici;
-- d.[^51] medicamenti fabbricati in una farmacia ospedaliera o in un’azienda di radiofarmacia interna all’ospedale per i bisogni dello stesso;
+- c.[^55] …;
+- c<sup>bis</sup>.[^56] i medicamenti fitoterapeutici;
+- d.[^57] medicamenti fabbricati in una farmacia ospedaliera o in un’azienda di radiofarmacia interna all’ospedale per i bisogni dello stesso;
 - e. i medicamenti fabbricati dall’esercito e utilizzati ai fini del servizio sanitario coordinato;
 - f. i medicamenti importanti per malattie rare;
 - g. i medicamenti per uso veterinario destinati esclusivamente ad animali non allevati ai fini della produzione alimentare.
@@ -309,9 +321,9 @@ L’Istituto prevede una procedura semplificata d’omologazione per le richiest
 - a. detto medicamento corrisponde alle medesime esigenze poste ai medicamenti già omologati in Svizzera, in particolare a quelle in materia di caratterizzazione del prodotto e di informazione sul medicamento di cui all’articolo 11;
 - b. tale altro richiedente dell’immissione in commercio è in grado di garantire in modo durevole che i medicamenti omologati da lui distribuiti adempiono le medesime esigenze di sicurezza e di qualità poste al primo richiedente.
 
-<sup>3</sup> …[^52]
+<sup>3</sup> …[^58]
 
-###### Art. 14a[^53] Domanda di omologazione con procedura semplificata
+###### Art. 14a[^59] Domanda di omologazione con procedura semplificata
 
 <sup>1</sup>
 
@@ -341,7 +353,7 @@ Durante la durata di validità dell’omologazione dei medicamenti di cui al cap
 - a. tutte le segnalazioni di circostanze preoccupanti registrate a livello internazionale;
 - b. tutti i rapporti intermedi e i risultati finali dei controlli dell’autorità di omologazione estera.
 
-###### Art. 15[^54] Omologazione su notifica
+###### Art. 15[^60] Omologazione su notifica
 
 <sup>1</sup>
 
@@ -352,7 +364,7 @@ Possono essere immessi in commercio su notifica all’Istituto:
 
 <sup>2</sup> L’Istituto compila gli elenchi di cui al capoverso 1 lettera a. Stabilisce i medicamenti o le categorie di medicamenti di cui al capoverso 1 lettera b e disciplina la procedura di notifica.
 
-###### Art. 16 Rilascio e durata di validità dell’omologazione[^55]
+###### Art. 16 Rilascio e durata di validità dell’omologazione[^61]
 
 <sup>1</sup> L’Istituto decide l’omologazione se le condizioni d’omologazione sono adempiute. Può vincolare l’omologazione all’adempimento di oneri e condizioni.
 
@@ -361,13 +373,13 @@ Possono essere immessi in commercio su notifica all’Istituto:
 La prima volta l’omologazione è rilasciata per cinque anni. L’Istituto dispone una durata di validità più breve:
 
 - a. per le omologazioni secondo l’articolo 9*a*; o
-- b. se necessario per la protezione della salute.[^56]
+- b. se necessario per la protezione della salute.[^62]
 
-<sup>3</sup> L’omologazione su notifica è valida a tempo indeterminato.[^57]
+<sup>3</sup> L’omologazione su notifica è valida a tempo indeterminato.[^63]
 
-<sup>4</sup> *…*[^58]
+<sup>4</sup> *…*[^64]
 
-###### Art. 16a[^59] Revoca e trasferimento dell’omologazione[^60]
+###### Art. 16a[^65] Revoca e trasferimento dell’omologazione[^66]
 
 <sup>1</sup>
 
@@ -378,19 +390,19 @@ L’Istituto revoca l’omologazione di un medicamento se questo:
 
 <sup>2</sup> Il Consiglio federale può prevedere deroghe al capoverso 1.
 
-<sup>3</sup> Per i medicamenti destinati al trattamento di malattie, ferite o disabilità gravi e per i medicamenti con indicazione pediatrica o destinati a un uso pediatrico, il Consiglio federale può prevedere la revoca dell’omologazione prima della scadenza dei termini di cui al capoverso 1. Stabilisce i termini e i criteri della revoca.[^61]
+<sup>3</sup> Per i medicamenti destinati al trattamento di malattie, ferite o disabilità gravi e per i medicamenti con indicazione pediatrica o destinati a un uso pediatrico, il Consiglio federale può prevedere la revoca dell’omologazione prima della scadenza dei termini di cui al capoverso 1. Stabilisce i termini e i criteri della revoca.[^67]
 
-<sup>4</sup> Il titolare dell’omologazione che intende cessare l’immissione in commercio di un medicamento omologato per un’indicazione o un uso pediatrici e per il quale è stata concessa una protezione della documentazione conformemente all’articolo 11*b* capoversi 3 e 4 della presente legge o agli articoli 140*n* o 140*t* della legge del 25 giugno 1954[^62] sui brevetti, è tenuto a rendere pubblica questa intenzione in forma adeguata.[^63]
+<sup>4</sup> Il titolare dell’omologazione che intende cessare l’immissione in commercio di un medicamento omologato per un’indicazione o un uso pediatrici e per il quale è stata concessa una protezione della documentazione conformemente all’articolo 11*b* capoversi 3 e 4 della presente legge o agli articoli 140*n* o 140*t* della legge del 25 giugno 1954[^68] sui brevetti, è tenuto a rendere pubblica questa intenzione in forma adeguata.[^69]
 
-<sup>5</sup> Nella pubblicazione il titolare dell’omologazione deve indicare che la documentazione concernente l’omologazione sarà trasmessa gratuitamente ai terzi che intendono chiedere un’omologazione a loro nome.[^64]
+<sup>5</sup> Nella pubblicazione il titolare dell’omologazione deve indicare che la documentazione concernente l’omologazione sarà trasmessa gratuitamente ai terzi che intendono chiedere un’omologazione a loro nome.[^70]
 
-###### Art. 16b[^65] Rinnovo dell’omologazione
+###### Art. 16b[^71] Rinnovo dell’omologazione
 
 <sup>1</sup> L’omologazione è rinnovata su richiesta se le condizioni per il suo rilascio continuano a essere adempiute.
 
 <sup>2</sup> Una volta rinnovata, l’omologazione è di regola valida a tempo indeterminato. L’Istituto può tuttavia limitarne la durata, segnatamente nel caso delle omologazioni secondo l’articolo 16 capoverso 2 lettere a e b.
 
-###### Art. 16c[^66] Riesame dell’omologazione
+###### Art. 16c[^72] Riesame dell’omologazione
 
 L’Istituto può in ogni momento sottoporre l’omologazione a riesame, adeguarla alle mutate circostanze o revocarla.
 
@@ -413,9 +425,9 @@ Necessita di un’autorizzazione rilasciata dall’Istituto chi, a titolo profes
 - a. importa medicamenti allo scopo di smerciarli o di dispensarli;
 - b. esporta medicamenti allo scopo di smerciarli o di dispensarli;
 - c. commercia in medicamenti dalla Svizzera, senza che questi tocchino il territorio svizzero;
-- d. esercita a partire dalla Svizzera l’attività di mediatore o agente in medicamenti.[^67]
+- d. esercita a partire dalla Svizzera l’attività di mediatore o agente in medicamenti.[^73]
 
-<sup>2</sup> Il Consiglio federale precisa i requisiti per le attività di cui al capoverso 1.[^68]
+<sup>2</sup> Il Consiglio federale precisa i requisiti per le attività di cui al capoverso 1.[^74]
 
 <sup>3</sup>
 
@@ -424,7 +436,7 @@ Può adottare eccezioni all’obbligo di autorizzazione per:
 - a. il personale sanitario con attività transfrontaliera;
 - b. le organizzazioni internazionali.
 
-<sup>4</sup> L’immagazzinamento in un deposito doganale o in un deposito franco doganale è considerato importazione.[^69]
+<sup>4</sup> L’immagazzinamento in un deposito doganale o in un deposito franco doganale è considerato importazione.[^75]
 
 <sup>5</sup> Il Consiglio federale può emanare disposizioni speciali per il transito.
 
@@ -454,7 +466,7 @@ Il Consiglio federale può autorizzare l’importazione, in piccole quantità, d
 - a. persone singole per il consumo proprio;
 - b. operatori sanitari.
 
-<sup>2bis</sup> Il Consiglio federale può autorizzare le persone di cui all’articolo 25 capoverso 1 lettere b e c a importare, in piccole quantità e nei limiti della loro competenza in materia di dispensazione di medicamenti, medicamenti non omologati, pronti per l’uso e non soggetti a prescrizione se è fornita la prova che non è omologato alcun medicamento alternativo equivalente.[^70]
+<sup>2bis</sup> Il Consiglio federale può autorizzare le persone di cui all’articolo 25 capoverso 1 lettere b e c a importare, in piccole quantità e nei limiti della loro competenza in materia di dispensazione di medicamenti, medicamenti non omologati, pronti per l’uso e non soggetti a prescrizione se è fornita la prova che non è omologato alcun medicamento alternativo equivalente.[^76]
 
 <sup>3</sup>
 
@@ -472,12 +484,12 @@ Può:
 L’esportazione o il commercio all’estero di medicamenti è vietato se:
 
 - a. essi sono vietati nel Paese destinatario;
-- b.[^71] dalle circostanze risulta chiaro che sono destinati a scopi illeciti; o
-- c.[^72] vi è motivo di ritenere che servano a giustiziare esseri umani.
+- b.[^77] dalle circostanze risulta chiaro che sono destinati a scopi illeciti; o
+- c.[^78] vi è motivo di ritenere che servano a giustiziare esseri umani.
 
-<sup>1bis</sup> Il Consiglio federale disciplina i requisiti dell’esportazione e del commercio all’estero dei medicamenti che possono servire a giustiziare esseri umani. A tal fine tiene conto delle disposizioni dell’UE.[^73]
+<sup>1bis</sup> Il Consiglio federale disciplina i requisiti dell’esportazione e del commercio all’estero dei medicamenti che possono servire a giustiziare esseri umani. A tal fine tiene conto delle disposizioni dell’UE.[^79]
 
-<sup>2</sup> Il Consiglio federale può prescrivere che l’esportazione di medicamenti la cui immissione in commercio non è autorizzata in Svizzera o nel Paese di destinazione sia singolarmente vietata dall’Istituto o sottoposta a restrizioni.[^74]
+<sup>2</sup> Il Consiglio federale può prescrivere che l’esportazione di medicamenti la cui immissione in commercio non è autorizzata in Svizzera o nel Paese di destinazione sia singolarmente vietata dall’Istituto o sottoposta a restrizioni.[^80]
 
 <sup>3</sup> L’Istituto allestisce un elenco dei medicamenti soggetti a una restrizione o a un divieto di esportazione.
 
@@ -489,17 +501,17 @@ L’esportazione o il commercio all’estero di medicamenti è vietato se:
 
 <sup>2</sup> Chi esporta medicamenti da utilizzarsi per sperimentazioni cliniche deve farsi documentare che le norme della Buona prassi delle sperimentazioni cliniche sono rispettate.
 
-## Sezione 4: Smercio, prescrizione, dispensazione e uso[^75]
+## Sezione 4: Smercio, prescrizione, dispensazione e uso[^81]
 
 ###### Art. 23 Categorie di medicamenti
 
 <sup>1</sup> I medicamenti sono suddivisi in categorie, quelli soggetti a prescrizione medica e quelli non soggetti a prescrizione medica.
 
-<sup>2</sup> È costituita una categoria di medicamenti in vendita libera per i quali non è richiesta una consulenza specialistica, medica o farmaceutica. A tali medicamenti non si applicano gli articoli 24–27 e 30.[^76]
+<sup>2</sup> È costituita una categoria di medicamenti in vendita libera per i quali non è richiesta una consulenza specialistica, medica o farmaceutica. A tali medicamenti non si applicano gli articoli 24–27 e 30.[^82]
 
-<sup>3</sup> Il Consiglio federale stabilisce i criteri di classificazione.[^77]
+<sup>3</sup> Il Consiglio federale stabilisce i criteri di classificazione.[^83]
 
-###### Art. 23a[^78] Attribuzione dei medicamenti alle singole categorie
+###### Art. 23a[^84] Attribuzione dei medicamenti alle singole categorie
 
 <sup>1</sup> Sulla base dei criteri stabiliti dal Consiglio federale, l’Istituto attribuisce a una determinata categoria ogni medicamento omologato. A tal fine tiene conto delle competenze specifiche dei gruppi professionali autorizzati alla dispensazione.
 
@@ -511,14 +523,14 @@ L’esportazione o il commercio all’estero di medicamenti è vietato se:
 
 Possono dispensare medicamenti soggetti a prescrizione medica:
 
-- a.[^79]
+- a.[^85]
   i farmacisti, su prescrizione medica. La dispensazione senza prescrizione medica è permessa, sempre che avvenga dopo un contatto diretto con l’interessato e sia documentata, nei casi seguenti:
   - 1. per i medicamenti e le indicazioni designati dal Consiglio federale, o
   - 2. in casi eccezionali motivati;
-- b.[^80] gli altri operatori sanitari, conformemente alle disposizioni in materia di dispensazione diretta e all’articolo 1 capoverso 3 lettera c;
+- b.[^86] gli altri operatori sanitari, conformemente alle disposizioni in materia di dispensazione diretta e all’articolo 1 capoverso 3 lettera c;
 - c. specialisti con una formazione corrispondente, sotto il controllo di persone di cui alle lettere a e b.
 
-<sup>1bis</sup> Il Consiglio federale stabilisce la forma e la portata dell’obbligo di documentazione di cui al capoverso 1 lettera a.[^81]
+<sup>1bis</sup> Il Consiglio federale stabilisce la forma e la portata dell’obbligo di documentazione di cui al capoverso 1 lettera a.[^87]
 
 <sup>2</sup> I foraggi medicinali soggetti a prescrizione possono, su prescrizione di un veterinario, essere dispensati anche da persone in possesso di un’autorizzazione di fabbricazione per l’aggiunta di medicamenti ai foraggi.
 
@@ -531,21 +543,21 @@ Possono dispensare medicamenti soggetti a prescrizione medica:
 Possono dispensare medicamenti non soggetti a prescrizione medica:
 
 - a. le persone che possono dispensare medicamenti soggetti a prescrizione medica;
-- b.[^82] i droghieri titolari del diploma federale;
+- b.[^88] i droghieri titolari del diploma federale;
 - c. altre persone con una formazione adeguata, nei limiti della loro competenza in materia di dispensazione di medicamenti;
 - d. specialisti con una formazione corrispondente, sotto il controllo di persone di cui alle lettere a e b.
 
 <sup>2</sup> Il Consiglio federale determina le categorie professionali che dispongono di una formazione adeguata ai sensi del capoverso 1 lettera c.
 
-<sup>3</sup> L’Istituto definisce i medicamenti che possono essere dispensati dalle persone di cui al capoverso 1 lettera c.[^83]
+<sup>3</sup> L’Istituto definisce i medicamenti che possono essere dispensati dalle persone di cui al capoverso 1 lettera c.[^89]
 
-<sup>4</sup> …[^84]
+<sup>4</sup> …[^90]
 
 <sup>5</sup> Fatti salvi i capoversi 2 e 3, i Cantoni possono autorizzare le persone con una formazione riconosciuta a livello cantonale a dispensare determinati gruppi di medicamenti, quali i medicamenti della medicina complementare. L’Istituto viene informato al riguardo.
 
-###### Art. 26 Principi in materia di prescrizione, dispensazione e uso[^85]
+###### Art. 26 Principi in materia di prescrizione, dispensazione e uso[^91]
 
-<sup>1</sup> Per la prescrizione, la dispensazione e l’uso di medicamenti vanno rispettate le regole riconosciute delle scienze mediche e farmaceutiche; nel caso di medicamenti della medicina complementare senza menzione dell’indicazione vanno rispettati inoltre i principi del corrispondente indirizzo terapeutico. Il Consiglio federale può precisare tali regole.[^86]
+<sup>1</sup> Per la prescrizione, la dispensazione e l’uso di medicamenti vanno rispettate le regole riconosciute delle scienze mediche e farmaceutiche; nel caso di medicamenti della medicina complementare senza menzione dell’indicazione vanno rispettati inoltre i principi del corrispondente indirizzo terapeutico. Il Consiglio federale può precisare tali regole.[^92]
 
 <sup>2</sup> Un medicamento può essere prescritto soltanto se lo stato di salute del consumatore o del paziente è noto.
 
@@ -554,11 +566,11 @@ Possono dispensare medicamenti non soggetti a prescrizione medica:
 Per la prescrizione di medicamenti vanno rispettati i seguenti principi e requisiti minimi:
 
 - a. la prescrizione deve soddisfare i requisiti minimi definiti dal Consiglio federale dopo aver consultato i rappresentanti delle professioni mediche interessate;
-- b. la persona per la quale la prescrizione è emessa ne acquisisce la proprietà. Essa decide liberamente se ricorrere alla prestazione prescritta o chiedere un secondo parere e sceglie liberamente il fornitore di prestazioni autorizzato. In caso di prescrizione in forma elettronica, la scelta del fornitore di prestazioni non può essere limitata da ostacoli di natura tecnica.[^87]
+- b. la persona per la quale la prescrizione è emessa ne acquisisce la proprietà. Essa decide liberamente se ricorrere alla prestazione prescritta o chiedere un secondo parere e sceglie liberamente il fornitore di prestazioni autorizzato. In caso di prescrizione in forma elettronica, la scelta del fornitore di prestazioni non può essere limitata da ostacoli di natura tecnica.[^93]
 
-<sup>3</sup> Chi emette la prescrizione non può influenzare il paziente nella scelta della persona che dispensa il medicamento se da tale influsso trae un vantaggio materiale. Il Consiglio federale può prevedere eccezioni.[^88]
+<sup>3</sup> Chi emette la prescrizione non può influenzare il paziente nella scelta della persona che dispensa il medicamento se da tale influsso trae un vantaggio materiale. Il Consiglio federale può prevedere eccezioni.[^94]
 
-<sup>4</sup> Le persone abilitate a prescrivere e dispensare medicamenti sono di norma tenute a emettere per il paziente una prescrizione prima di dispensare un medicamento per uso umano soggetto a prescrizione. Il paziente può rinunciare alla prescrizione.[^89]
+<sup>4</sup> Le persone abilitate a prescrivere e dispensare medicamenti sono di norma tenute a emettere per il paziente una prescrizione prima di dispensare un medicamento per uso umano soggetto a prescrizione. Il paziente può rinunciare alla prescrizione.[^95]
 
 ###### Art. 27 Vendita per corrispondenza di medicamenti
 
@@ -592,13 +604,13 @@ L’autorizzazione è rilasciata se:
 
 <sup>4</sup> L’autorità competente verifica, per mezzo di un’ispezione, se le condizioni per il rilascio dell’autorizzazione sono adempiute.
 
-###### Art. 29[^90] Requisiti in materia di commercio all’ingrosso
+###### Art. 29[^96] Requisiti in materia di commercio all’ingrosso
 
 <sup>1</sup> Chi effettua il commercio all’ingrosso di medicamenti deve rispettare le norme riconosciute della Buona prassi di distribuzione.
 
 <sup>2</sup> Il Consiglio federale precisa le norme riconosciute della Buona prassi di distribuzione. A tal fine tiene conto delle direttive e delle norme riconosciute sul piano internazionale.
 
-###### Art. 30[^91] Autorizzazione della dispensazione
+###### Art. 30[^97] Autorizzazione della dispensazione
 
 <sup>1</sup> Chi dispensa medicamenti necessita di un’autorizzazione cantonale.
 
@@ -629,18 +641,18 @@ Non è ammessa la pubblicità:
 
 - a. ingannevole o contraria all’ordine pubblico e al buon costume;
 - b. suscettibile di indurre ad un uso eccessivo, abusivo o inappropriato di medicamenti;
-- c.[^92] per medicamenti che non possono essere immessi in commercio né a livello nazionale né a livello cantonale.
+- c.[^98] per medicamenti che non possono essere immessi in commercio né a livello nazionale né a livello cantonale.
 
 <sup>2</sup>
 
 Non è ammessa la pubblicità destinata al pubblico per medicamenti che:
 
 - a. possono essere dispensati solo su prescrizione medica;
-- b. contengono stupefacenti o sostanze psicotrope ai sensi della legge federale del 3 ottobre 1951[^93] Lstup;
+- b. contengono stupefacenti o sostanze psicotrope ai sensi della legge federale del 3 ottobre 1951[^99] Lstup;
 - c. in ragione della propria composizione e indicazione, non possono essere utilizzati senza l’intervento di un medico per la diagnosi, la prescrizione o il relativo trattamento;
 - d. sono spesso oggetto d’abuso o possono procurare assuefazione e dipendenza.
 
-###### Art. 33[^94]
+###### Art. 33[^100]
 
 ## Sezione 6: Disposizioni speciali per il sangue e i suoi derivati
 
@@ -737,7 +749,7 @@ Delle persone cui vengono somministrati sangue o derivati del sangue va registra
 
 ###### Art. 40 Obbligo di conservazione
 
-<sup>1</sup> Le registrazioni di cui all’articolo 39 e tutti i documenti rilevanti devono essere conservati per 30 anni.[^95]
+<sup>1</sup> Le registrazioni di cui all’articolo 39 e tutti i documenti rilevanti devono essere conservati per 30 anni.[^101]
 
 <sup>2</sup>
 
@@ -758,9 +770,9 @@ Il Consiglio federale può prescrivere altre misure di sicurezza; segnatamente p
 
 <sup>2</sup> Se il medicamento è destinato a animali da reddito, la persona che lo prescrive deve conoscere anche il loro stato di salute.
 
-<sup>3</sup> Il Consiglio federale può vietare che i medicamenti che in virtù dell’articolo 9 capoverso 2 non sono soggetti a omologazione siano prescritti, dispensati o usati ai fini della cura di animali da reddito. Può anche imporre restrizioni alla prescrizione, alla dispensazione o all’uso di siffatti medicamenti.[^96]
+<sup>3</sup> Il Consiglio federale può vietare che i medicamenti che in virtù dell’articolo 9 capoverso 2 non sono soggetti a omologazione siano prescritti, dispensati o usati ai fini della cura di animali da reddito. Può anche imporre restrizioni alla prescrizione, alla dispensazione o all’uso di siffatti medicamenti.[^102]
 
-###### Art. 42a[^97] Misure per ridurre la resistenza agli antibiotici
+###### Art. 42a[^103] Misure per ridurre la resistenza agli antibiotici
 
 <sup>1</sup>
 
@@ -773,7 +785,7 @@ Il Consiglio federale può prendere misure per ridurre la resistenza agli antibi
 
 ###### Art. 43 Obbligo di tenere un registro
 
-Chi importa, esporta, smercia, dispensa o somministra o fa somministrare[^98] a animali medicamenti per uso veterinario deve tenere un registro sulle loro entrate e uscite e conservare le pezze giustificative.
+Chi importa, esporta, smercia, dispensa o somministra o fa somministrare[^104] a animali medicamenti per uso veterinario deve tenere un registro sulle loro entrate e uscite e conservare le pezze giustificative.
 
 ###### Art. 44 Uniformazione e coordinamento dell’esecuzione
 
@@ -783,7 +795,7 @@ Il Consiglio federale può prescrivere ai Cantoni misure volte a uniformare l’
 
 ###### Art. 45 Requisiti
 
-<sup>1</sup> Un dispositivo medico non deve, se usato secondo le indicazioni, mettere in pericolo la salute degli utilizzatori, dei consumatori, dei pazienti o di terzi. Le prestazioni o l’efficacia dichiarate devono poter essere provate.
+<sup>1</sup> Un dispositivo medico non deve, se usato secondo le indicazioni, mettere in pericolo la salute degli utilizzatori, dei consumatori, dei pazienti o di terzi. Le prestazioni previste devono essere provate.[^105]
 
 <sup>2</sup> Chi immette in commercio un dispositivo medico deve poter provare che questo adempie i requisiti fondamentali.
 
@@ -791,13 +803,18 @@ Il Consiglio federale può prescrivere ai Cantoni misure volte a uniformare l’
 
 Il Consiglio federale definisce i requisiti per i dispositivi medici. Determina in particolare:
 
-- a. i requisiti fondamentali;
+- a.[^106] i requisiti fondamentali in materia di sicurezza e di prestazione;
 - b. le norme per la loro classificazione;
-- c. le lingue per l’informazione relativa al prodotto.
+- c. le lingue per l’informazione relativa al prodotto;
+- d.[^107] la loro caratterizzazione.
 
-<sup>4</sup> L’Istituto indica le norme tecniche atte a concretare i requisiti fondamentali. Per quanto possibile indica norme armonizzate sul piano internazionale. Le deroghe devono essere approvate dall’autorità competente[^99].
+<sup>4</sup> D’intesa con la Segreteria di Stato dell’economia l’Istituto indica le norme tecniche e le specifiche comuni atte a concretare i requisiti fondamentali. Per quanto possibile indica norme armonizzate sul piano internazionale. Pubblica nel Foglio federale le norme tecniche e le specifiche comuni indicate, con il titolo e l’indicazione della fonte o dell’ente presso cui possono essere ottenute.[^108]
 
 <sup>5</sup> Il Consiglio federale disciplina i requisiti applicabili ai dispositivi medici destinati a sperimentazioni.
+
+<sup>6</sup> Può prevedere agevolazioni per i dispositivi medici fabbricati e utilizzati esclusivamente in istituzioni sanitarie.[^109]
+
+<sup>7</sup> Può prevedere che i dispositivi medici monouso possano essere ricondizionati e riutilizzati. Stabilisce le relative condizioni.[^110]
 
 ###### Art. 46 Procedura di valutazione della conformità
 
@@ -816,18 +833,77 @@ Il Consiglio federale disciplina le procedure di valutazione della conformità. 
 Può:
 
 - a. per determinati dispositivi medici, prescrivere lo svolgimento di sperimentazioni cliniche quali parte integrante della prova di conformità;
-- b. per determinati dispositivi medici o gruppi di dispositivi medici, prevedere eccezioni alla valutazione della conformità.[^100]
+- b. per determinati dispositivi medici o gruppi di dispositivi medici, prevedere eccezioni alla valutazione della conformità.[^111]
 
-###### Art. 47 Altre disposizioni per l’immissione in commercio
+###### Art. 47[^112] Registrazione e identificazione
 
-<sup>1</sup> Chi immette in commercio dispositivi medici è tenuto a introdurre e gestire un sistema di osservazione dei prodotti che consenta di raccogliere e valutare le esperienze fatte con essi, nonché di fare in modo che le conoscenze da esso risultanti vengano prese in considerazione in occasione della loro fabbricazione o del loro sviluppo ulteriore.
+<sup>1</sup> Il fabbricante registra i dispositivi medici nel sistema di informazione di cui all’articolo 62*c* o nella banca dati europea dei dispositivi medici (Eudamed). Garantisce inoltre che al dispositivo medico sia assegnato un identificatore univoco.
 
-<sup>2</sup>
+<sup>2</sup> Il Consiglio federale precisa le modalità di registrazione e di identificazione dei dispositivi medici. Può prevedere eccezioni agli obblighi di cui al capoverso 1.
+
+<sup>3</sup> Può disciplinare gli obblighi degli altri operatori economici e delle altre istituzioni sanitarie coinvolti riguardo alla registrazione e all’identificazione dei dispositivi medici. Può segnatamente prevedere che gli identificatori univoci dei dispositivi medici acquistati o forniti appartenenti a determinate categorie debbano essere registrati e archiviati.
+
+<sup>4</sup>
+
+Sono considerati operatori economici:
+
+- a. i fabbricanti;
+- b. le persone che hanno ricevuto mandato (mandatari) da fabbricanti con sede all’estero;
+- c. gli importatori;
+- d. i distributori;
+- e. le persone fisiche e giuridiche che combinano dispositivi medici per immetterli in commercio sotto forma di sistemi o kit procedurali;
+- f. le persone fisiche e giuridiche che sterilizzano dispositivi medici secondo la lettera e in vista della loro immissione in commercio.
+
+###### Art. 47a[^113] Obbligo di documentazione
+
+<sup>1</sup> Il fabbricante redige una documentazione tecnica.
+
+<sup>2</sup> Questa documentazione tecnica è allestita in modo da consentire una valutazione della conformità del dispositivo medico con i requisiti della presente legge. Contiene in particolare anche informazioni e dati sulla sorveglianza dopo l’immissione in commercio.
+
+<sup>3</sup> Il fabbricante tiene aggiornata la documentazione tecnica.
+
+<sup>4</sup> Il Consiglio federale determina i dati e le informazioni che devono figurare nella documentazione tecnica dei diversi dispositivi medici e le modalità della sua messa a disposizione.
+
+###### Art. 47b[^114] Gestione della qualità
+
+<sup>1</sup> Il fabbricante introduce e mantiene un sistema di gestione della qualità adeguato alla classe di rischio e al genere del dispositivo medico e che garantisce il rispetto dei requisiti della presente legge.
+
+<sup>2</sup> Il sistema di gestione della qualità contiene in particolare un sistema di gestione dei rischi e un sistema di sorveglianza dopo l’immissione in commercio.
+
+###### Art. 47c[^115] Obbligo di comunicazione
+
+<sup>1</sup>
+
+Gli operatori economici comunicano, su richiesta, all’autorità competente:
+
+- a. tutti gli operatori economici da cui hanno ricevuto un dispositivo medico;
+- b. tutti gli operatori economici ai quali hanno fornito un dispositivo medico;
+- c. tutte le istituzioni sanitarie o i professionisti della salute ai quali hanno fornito un dispositivo medico.
+
+<sup>2</sup> Il Consiglio federale disciplina la durata di conservazione delle informazioni.
+
+###### Art. 47d[^116] Copertura finanziaria e responsabilità
+
+<sup>1</sup> Il fabbricante o il mandatario deve disporre di una copertura finanziaria sufficiente per i danni causati da dispositivi medici difettosi.
+
+<sup>2</sup> Il mandatario e il fabbricante sono solidalmente responsabili nei confronti del danneggiato.
+
+###### Art. 47e[^117] Altri obblighi
+
+<sup>1</sup>
 
 Il Consiglio federale può:
 
 - a. prevedere un obbligo di notifica per l’immissione in commercio di determinati dispositivi medici;
-- b. prevedere un obbligo di autorizzazione per l’immissione in commercio di determinati dispositivi medici, segnatamente delle diagnosi in vitro.
+- b. prevedere un obbligo di autorizzazione per l’immissione in commercio di determinati dispositivi medici, segnatamente di dispositivi medico-diagnostici in vitro;
+- c. prevedere l’obbligo per gli operatori economici e gli organismi di valutazione della conformità di utilizzare Eudamed o il sistema di informazione di cui all’articolo 62*c*.
+
+<sup>2</sup>
+
+Disciplina:
+
+- a. gli altri obblighi degli operatori economici e delle istituzioni sanitarie, in particolare riguardo alla registrazione dei fabbricanti e agli obblighi di informazione in relazione ai dispositivi medici impiantabili;
+- b. i requisiti delle persone che i fabbricanti e i mandatari designano quali responsabili del rispetto delle prescrizioni, nonché i loro ulteriori obblighi.
 
 ###### Art. 48 Dispensazione e utilizzazione
 
@@ -839,7 +915,7 @@ Per proteggere la salute il Consiglio federale può, per determinati dispositivi
 - b. definire, per la dispensazione e l’utilizzazione, condizioni relative alle qualifiche professionali e all’azienda, o un obbligo di notifica;
 - c. sottoporre la dispensazione all’onere di seguire e ritracciare il percorso dei prodotti dalla loro fabbricazione alla loro utilizzazione.
 
-<sup>2</sup> L’articolo 26 si applica per analogia ai dispositivi medici.[^101]
+<sup>2</sup> L’articolo 26 si applica per analogia ai dispositivi medici.[^118]
 
 ###### Art. 49 Obbligo di manutenzione
 
@@ -857,7 +933,9 @@ Il Consiglio federale può:
 
 <sup>1</sup> Se la protezione della salute lo esige, il Consiglio federale può stabilire limitazioni e divieti all’importazione e all’esportazione di determinati dispositivi medici.
 
-<sup>2</sup> Se un altro Stato richiede certificati d’esportazione e attestati per dispositivi medici da importare, l’Istituto può rilasciare detti documenti agli esportatori.
+<sup>2</sup> Se un altro Stato richiede certificati d’esportazione e attestati per dispositivi medici che devono essere importati, l’Istituto può, su richiesta, rilasciare detti documenti al fabbricante o al mandatario con sede in Svizzera.[^119]
+
+<sup>3</sup> Chi esporta un dispositivo medico in uno Stato con il quale la Svizzera ha concluso una convenzione di diritto internazionale sul reciproco riconoscimento di valutazioni e procedure di conformità per dispositivi medici, deve poter provare che i requisiti fondamentali secondo l’articolo 45 capoverso 2 sono adempiuti.[^120]
 
 ###### Art. 51 Pubblicità
 
@@ -877,52 +955,46 @@ Il Consiglio federale può, per proteggere la salute e impedire l’inganno, lim
 
 <sup>4</sup> La Farmacopea è pubblicata al di fuori della Raccolta ufficiale del diritto federale. Il Consiglio federale disciplina i dettagli e determina in particolare le lingue per la pubblicazione.
 
-## Sezione 2:[^102] Sperimentazioni cliniche
+## Sezione 2:[^121] Sperimentazioni cliniche
 
 ###### Art. 53 Principio
 
-All’esecuzione di sperimentazioni cliniche con agenti terapeutici sull’essere umano si applica, oltre alle disposizioni della presente legge, la legge del 30 settembre 2011[^103] sulla ricerca umana.
+All’esecuzione di sperimentazioni cliniche con agenti terapeutici sull’essere umano si applica, oltre alle disposizioni della presente legge, la legge del 30 settembre 2011[^122] sulla ricerca umana.
 
 ###### Art. 54 Obbligo di autorizzazione
 
 <sup>1</sup> Le sperimentazioni cliniche con agenti terapeutici necessitano, prima del loro svolgimento, di un’autorizzazione dell’Istituto.
 
-<sup>2</sup>
-
-Non necessitano dell’autorizzazione le sperimentazioni cliniche con:
-
-- a. medicamenti omologati somministrati conformemente alle prescrizioni d’uso;
-- b. dispositivi medici conformi utilizzati conformemente allo scopo previsto in sede di valutazione della conformità.
+<sup>2</sup> Non necessitano dell’autorizzazione le sperimentazioni cliniche con medicamenti omologati somministrati conformemente alle informazioni tecniche.[^123]
 
 <sup>3</sup>
 
 Il Consiglio federale può:
 
 - a. esonerare dall’obbligo di autorizzazione altre sperimentazioni o prevedere in in luogo di questo un obbligo di notifica;
-- b. sottoporre all’obbligo di autorizzazione e di notifica le sperimentazioni cliniche con agenti terapeutici per uso veterinario.
+- b. sottoporre all’obbligo di autorizzazione e di notifica le sperimentazioni cliniche con agenti terapeutici per uso veterinario;
+- c.[^124] sottoporre all’obbligo di autorizzazione le modifiche apportate a sperimentazioni cliniche.
 
 <sup>4</sup>
 
-Nell’ambito della procedura d’autorizzazione, l’Istituto verifica se:
+Nell’ambito della procedura d’autorizzazione, l’Istituto verifica:
 
-- a. i medicamenti adempiono le esigenze della Buona prassi di fabbricazione e quelle relative alla sicurezza dei medicamenti;
-- b. i dispositivi medici adempiono le esigenze di cui all’articolo 45, la sperimentazione clinica tiene conto dei rischi legati ai prodotti e i dati relativi al prodotto sono conformi allo stato della scienza e sono riportati correttamente nel protocollo.
+- a. nel caso di medicamenti, se questi soddisfano le norme della Buona prassi di fabbricazione nonché quelle relative alla sicurezza dei medicamenti;
+- b.
+  nel caso di dispositivi medici, se:
+  - 1. i dispositivi medici adempiono i requisiti di cui all’articolo 45, per quanto l’adempimento di tali requisiti non sia oggetto della sperimentazione clinica,
+  - 2. la sperimentazione clinica tiene conto dei rischi legati a un dispositivo medico,
+  - 3. i dati relativi al dispositivo medico sono conformi allo stato della scienza e sono riportati correttamente nel protocollo.[^125]
 
-<sup>5</sup> L’Istituto può in ogni momento verificare mediante un’ispezione che una sperimentazione clinica adempia le esigenze della presente legge e della legge del 30 settembre 2011[^104] sulla ricerca umana.
+<sup>5</sup> ... [^126]
 
-<sup>6</sup> Il Consiglio federale emana disposizioni sulla procedura. Può subordinare ad autorizzazione le modifiche apportate alle sperimentazioni cliniche.
+<sup>6</sup> Il Consiglio federale disciplina la procedura di autorizzazione. Può prescrivere la forma della notifica e stabilire che la presentazione delle domande, la corrispondenza e la notifica di decisioni debbano avvenire per via elettronica.[^127]
 
-<sup>7</sup>
+<sup>7</sup> ... [^128]
 
-Il Consiglio federale può prevedere obblighi di notifica e informazione, in particolare per il caso in cui:
+<sup>8</sup> Il Consiglio federale emana le disposizioni di cui ai capoversi 3 e 6 tenendo conto delle norme internazionali riconosciute.[^129]
 
-- a. una sperimentazione clinica sia conclusa o interrotta;
-- b. insorgano eventi indesiderati nell’ambito di una sperimentazione clinica;
-- c. durante lo svolgimento di una sperimentazione clinica subentrino circostanze che possono compromettere la sicurezza o la salute delle persone che vi partecipano.
-
-<sup>8</sup> Il Consiglio federale emana le disposizioni di cui ai capoversi 4 e 5 tenendo conto delle norme internazionali riconosciute.
-
-###### Art. 54a[^105] Piano d’indagine pediatrica
+###### Art. 54a[^130] Piano d’indagine pediatrica
 
 <sup>1</sup> L’omologazione di un medicamento è subordinata all’obbligo di elaborare un piano d’indagine pediatrica che descriva i requisiti per lo sviluppo del medicamento in pediatria; il piano va sottoposto all’Istituto.
 
@@ -935,9 +1007,23 @@ Il Consiglio federale disciplina:
 
 <sup>3</sup> Il Consiglio federale può prevedere eccezioni all’obbligo di elaborare un piano d’indagine pediatrica, segnatamente per i medicamenti destinati a trattare malattie contratte soltanto dagli adulti. Può prevedere la possibilità di considerare un piano d’indagine pediatrica valutato da un’autorità estera.
 
-## Sezione 2a: Integrità e trasparenza[^106]
+###### Art. 54b[^131] Sorveglianza
 
-###### Art. 55[^107] Integrità
+<sup>1</sup> L’Istituto può in ogni momento verificare mediante un’ispezione se una sperimentazione clinica adempie i requisiti della presente legge e della legge del 30 settembre 2011[^132] sulla ricerca umana.
+
+<sup>2</sup>
+
+Il Consiglio federale può, tenendo conto delle norme internazionali riconosciute, prevedere obblighi di notifica e informazione, in particolare nei casi in cui:
+
+- a. una sperimentazione clinica sia conclusa o interrotta;
+- b. nell’ambito di una sperimentazione clinica insorgano eventi indesiderati;
+- c. durante lo svolgimento di una sperimentazione clinica subentrino circostanze che possono compromettere la sicurezza o la salute delle persone che vi partecipano o l’ottenimento di dati affidabili e solidi.
+
+<sup>3</sup> Il Consiglio federale disciplina la procedura di notifica e lo scambio di informazioni. Può stabilire che la notifica e lo scambio di informazioni debbano avvenire per via elettronica.
+
+## Sezione 2a: Integrità e trasparenza[^133]
+
+###### Art. 55[^134] Integrità
 
 <sup>1</sup> Le persone che prescrivono, dispensano o usano medicamenti soggetti a prescrizione o che a tale scopo acquistano siffatti medicamenti, nonché le organizzazioni che impiegano tali persone, non possono domandare, farsi promettere o accettare un indebito vantaggio per sé o per terzi. Parimenti è vietato offrire, promettere o procurare un indebito vantaggio a tali persone od organizzazioni, sia a loro favore che a favore di terzi.
 
@@ -952,7 +1038,7 @@ Non sono indebiti vantaggi:
 
 <sup>3</sup> Il Consiglio federale disciplina i dettagli. Può estendere il campo d’applicazione dei capoversi 1 e 2 ad altre categorie di agenti terapeutici.
 
-###### Art. 56[^108] Obbligo di trasparenza
+###### Art. 56[^135] Obbligo di trasparenza
 
 <sup>1</sup> Tutti gli sconti e i rimborsi accordati all’acquisto di agenti terapeutici devono essere registrati nei giustificativi, nelle fatture e nei libri di commercio delle persone e organizzazioni sia acquirenti sia venditrici e resi noti su richiesta alle autorità competenti.
 
@@ -960,44 +1046,44 @@ Non sono indebiti vantaggi:
 
 <sup>3</sup> Può prevedere eccezioni all’obbligo di cui al capoverso 1 per agenti terapeutici che comportano rischi esigui.
 
-###### Art. 57[^109]
+###### Art. 57[^136]
 
 ## Sezione 3: Sorveglianza del mercato e esecuzione di ispezioni
 
 ###### Art. 58 Sorveglianza del mercato da parte delle autorità
 
-<sup>1</sup> Nei limiti delle rispettive competenze, l’Istituto e le altre autorità incaricate dell’esecuzione della presente legge sorvegliano la legalità della fabbricazione, dello smercio, della dispensazione e della pubblicità di agenti terapeutici.[^110] Verificano, per mezzo di ispezioni periodiche, se i requisiti per le autorizzazioni sono ancora adempiti.
+<sup>1</sup> Nei limiti delle rispettive competenze, l’Istituto e le altre autorità incaricate dell’esecuzione della presente legge sorvegliano la legalità della fabbricazione, dello smercio, della dispensazione, della manutenzione e della pubblicità degli agenti terapeutici. A tale scopo possono condurre ispezioni con o senza preavviso.[^137]
 
 <sup>2</sup> L’Istituto verifica gli agenti terapeutici immessi in commercio. Verifica se i medicamenti sono conformi all’omologazione e se i dispositivi medici sono conformi ai requisiti legali previsti.
 
 <sup>3</sup> L’Istituto è competente per sorvegliare la sicurezza degli agenti terapeutici. A tale scopo raccoglie segnatamente le notifiche di cui all’articolo 59, le valuta e prende i necessari provvedimenti amministrativi.
 
-<sup>4</sup> L’Istituto e le altre autorità incaricate dell’esecuzione della presente legge possono prelevare i campioni necessari a tal fine nonché esigere le informazioni o i documenti indispensabili e qualsiasi altro sostegno. I campioni e il sostegno fornito non sono indennizzati.[^111]
+<sup>4</sup> L’Istituto e le altre autorità incaricate dell’esecuzione della presente legge possono prelevare i campioni necessari a tal fine nonché esigere le informazioni o i documenti indispensabili e qualsiasi altro sostegno. I campioni e il sostegno fornito non sono indennizzati.[^138]
 
-<sup>5</sup> I Cantoni notificano all’Istituto o all’Ufficio federale della sanità pubblica (UFSP), a seconda delle competenze, tutti gli avvenimenti, le conoscenze e le contestazioni constatati nell’ambito delle loro attività di sorveglianza. L’Istituto o l’UFSP prende i necessari provvedimenti amministrativi. In caso di pericolo grave e immediato per la salute anche i Cantoni possono prendere i necessari provvedimenti amministrativi.[^112]
+<sup>5</sup> I Cantoni notificano all’Istituto o all’Ufficio federale della sanità pubblica (UFSP), a seconda delle competenze, tutti gli avvenimenti, le conoscenze e le contestazioni constatati nell’ambito delle loro attività di sorveglianza. L’Istituto o l’UFSP prende i necessari provvedimenti amministrativi. In caso di pericolo grave e immediato per la salute anche i Cantoni possono prendere i necessari provvedimenti amministrativi.[^139]
 
 ###### Art. 59 Notifiche
 
 <sup>1</sup>
 
-Chi fabbrica o smercia[^113] agenti terapeutici pronti per l’uso deve allestire un sistema di notifica. È tenuto a notificare all’Istituto gli effetti indesiderati e i fenomeni che:
+Chi fabbrica o smercia[^140] agenti terapeutici pronti per l’uso deve allestire un sistema di notifica. È tenuto a notificare all’Istituto gli effetti indesiderati e i fenomeni che:
 
 - a. sono o potrebbero essere imputabili all’agente terapeutico, alla sua utilizzazione oppure a caratterizzazioni o istruzioni per l’uso inappropriate;
 - b. potrebbero mettere in pericolo o pregiudicare la salute dei consumatori, dei pazienti, nonché di terzi o di animali trattati.
 
-<sup>2</sup> Chi fabbrica o smercia[^114] agenti terapeutici deve inoltre notificare all’Istituto eventuali vizi di qualità nonché ulteriori conoscenze e valutazioni in grado di influenzare i criteri di giudizio.
+<sup>2</sup> Chi fabbrica o smercia[^141] agenti terapeutici deve inoltre notificare all’Istituto eventuali vizi di qualità nonché ulteriori conoscenze e valutazioni in grado di influenzare i criteri di giudizio.
 
-<sup>3</sup> Chi, a titolo professionale, dispensa agenti terapeutici o li utilizza su persone o animali oppure è autorizzato a farlo in qualità di operatore sanitario deve notificare all’Istituto i fenomeni e gli effetti indesiderati gravi o fino allora non conosciuti, le osservazioni concernenti altri fatti gravi o fino allora non conosciuti nonché i vizi di qualità rilevanti per la sicurezza degli agenti terapeutici.[^115]
+<sup>3</sup> Chi, a titolo professionale, dispensa agenti terapeutici o li utilizza su persone o animali oppure è autorizzato a farlo in qualità di operatore sanitario deve notificare all’Istituto i fenomeni e gli effetti indesiderati gravi o fino allora non conosciuti, le osservazioni concernenti altri fatti gravi o fino allora non conosciuti nonché i vizi di qualità rilevanti per la sicurezza degli agenti terapeutici.[^142]
 
-<sup>3bis</sup> Chi fabbrica o immette in commercio agenti terapeutici deve notificare all’Istituto ogni sospetto di commercio illegale di agenti terapeutici da parte di terzi e in relazione con la sua attività, con uno dei suoi prodotti o con i componenti degli stessi.[^116]
+<sup>3bis</sup> Chi fabbrica o immette in commercio agenti terapeutici deve notificare all’Istituto ogni sospetto di commercio illegale di agenti terapeutici da parte di terzi e in relazione con la sua attività, con uno dei suoi prodotti o con i componenti degli stessi.[^143]
 
 <sup>4</sup> I consumatori, i pazienti e le loro organizzazioni nonché terzi interessati possono notificare all’Istituto i fenomeni o gli effetti indesiderati degli agenti terapeutici.
 
-<sup>5</sup> Le notifiche di cui ai capoversi 1–3 devono rispettare le norme riconosciute della Buona prassi di vigilanza.[^117]
+<sup>5</sup> Le notifiche di cui ai capoversi 1–3 devono rispettare le norme riconosciute della Buona prassi di vigilanza.[^144]
 
-<sup>6</sup> Il Consiglio federale precisa le norme riconosciute della Buona prassi di vigilanza. A tal fine tiene conto delle direttive e delle norme riconosciute sul piano internazionale.[^118]
+<sup>6</sup> Il Consiglio federale precisa le norme riconosciute della Buona prassi di vigilanza. A tal fine tiene conto delle direttive e delle norme riconosciute sul piano internazionale.[^145]
 
-<sup>7</sup> Gli impiegati di persone e organizzazioni che fabbricano, smerciano, prescrivono o dispensano agenti terapeutici sono autorizzati a notificare alle autorità competenti le constatazioni che lasciano supporre un’infrazione alle disposizioni della presente legge.[^119]
+<sup>7</sup> Gli impiegati di persone e organizzazioni che fabbricano, smerciano, prescrivono o dispensano agenti terapeutici sono autorizzati a notificare alle autorità competenti le constatazioni che lasciano supporre un’infrazione alle disposizioni della presente legge.[^146]
 
 ###### Art. 60 Competenza in materia di ispezioni
 
@@ -1017,7 +1103,7 @@ Chi fabbrica o smercia[^113] agenti terapeutici pronti per l’uso deve allestir
 
 <sup>5</sup> I Cantoni possono associare alle ispezioni i servizi regionali di ispezione o l’Istituto alle ispezioni di cui al capoverso 3 oppure incaricarli delle medesime.
 
-## Sezione 4: Segreto e trattamento di dati[^120]
+## Sezione 4: Segreto e trattamento di dati[^147]
 
 ###### Art. 61 Segreto
 
@@ -1029,17 +1115,18 @@ Tutte le persone incaricate dell’esecuzione della presente legge sono vincolat
 
 <sup>2</sup> Il Consiglio federale può definire i dati che possono essere pubblicati dall’autorità competente.
 
-###### Art. 62a[^121] Trattamento di dati personali
+###### Art. 62a[^148] Trattamento di dati personali
 
 <sup>1</sup>
 
-Se necessario all’adempimento dei compiti attribuiti loro dalla presente legge, i servizi della Confederazione e dei Cantoni, i centri regionali e i terzi incaricati di compiti d’esecuzione possono trattare i seguenti dati personali degni di particolare protezione e profili della personalità:
+Se necessario all’adempimento dei compiti attribuiti loro dalla presente legge, i servizi della Confederazione e dei Cantoni, i centri regionali e i terzi incaricati di compiti di esecuzione possono trattare i seguenti dati personali degni di particolare protezione:[^149]
 
-- a.
-  dati concernenti la salute necessari a:
-  - 1. la sorveglianza del mercato per il sangue e gli emoderivati,
-  - 2. la vigilanza nell’ambito di notifiche di fenomeni ed effetti indesiderati e di vizi di qualità, o
-  - 3. la verifica di sperimentazioni cliniche nell’ambito di notifiche e mediante ispezioni;
+- a.[^150]
+  dati concernenti la salute:
+  - 1. per la sorveglianza del mercato da parte delle autorità,
+  - 2. per la vigilanza nell’ambito di notifiche di fenomeni ed effetti indesiderati e di vizi di qualità,
+  - 3. per la verifica di sperimentazioni cliniche nell’ambito di notifiche e mediante ispezioni, o
+  - 4. nell’ambito di domande di autorizzazioni temporanee secondo l’articolo 9*b* capoverso 1 nonché di autorizzazioni eccezionali per i dispositivi medici secondo l’articolo 46 capoverso 3 lettera b;
 - b.
   dati concernenti procedimenti o sanzioni amministrativi o penali:
   - 1. nel quadro di procedure per il rilascio di autorizzazioni d’esercizio, o
@@ -1057,11 +1144,30 @@ Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 - d. l’archiviazione e la distruzione dei dati;
 - e. la sicurezza dei dati.
 
-###### Art. 62b[^122] Cooperazione con il settore privato
+###### Art. 62b[^151] Cooperazione con il settore privato
 
-<sup>1</sup> L’Istituto e l’Amministrazione federale delle dogane (AFD) sono autorizzati, previa ponderazione degli interessi, a comunicare nel singolo caso al titolare di un’autorizzazione d’esercizio o di un’omologazione di un medicamento, nonché a chiunque immette in commercio dispositivi medici, i dati confidenziali raccolti secondo la presente legge, inclusi i dati personali degni di particolare protezione di cui all’articolo 3 lettera c numero 4 della legge federale del 19 giugno 1992[^123] sulla protezione dei dati, se ritengono una simile misura necessaria per scoprire e combattere un presunto commercio illegale di agenti terapeutici.
+<sup>1</sup> L’Istituto e l’Amministrazione federale delle dogane (AFD) sono autorizzati, previa ponderazione degli interessi, a comunicare nel singolo caso al titolare di un’autorizzazione d’esercizio o di un’omologazione di un medicamento, nonché a chiunque immette in commercio dispositivi medici, i dati confidenziali raccolti secondo la presente legge, inclusi i dati personali degni di particolare protezione di cui all’articolo 3 lettera c numero 4 della legge federale del 19 giugno 1992[^152] sulla protezione dei dati, se ritengono una simile misura necessaria per scoprire e combattere un presunto commercio illegale di agenti terapeutici.
 
 <sup>2</sup> I dati personali dei pazienti non possono essere comunicati.
+
+###### Art. 62c[^153] Sistema d’informazione sui dispositivi medici
+
+<sup>1</sup> Per adempiere i propri compiti, l’Istituto gestisce un sistema d’informazione sui dispositivi medici; quest’ultimo serve in particolare a garantire la sicurezza e la sorveglianza dei dispositivi medici nonché la vigilanza.
+
+<sup>2</sup> Il sistema d’informazione contiene i dati di cui all’articolo 62*a* necessari per la sorveglianza dei dispositivi medici e per l’esecuzione di procedure di notifica e di autorizzazione per sperimentazioni cliniche ai sensi della presente legge.
+
+<sup>3</sup> I dati di cui al capoverso 2 possono essere confrontati automaticamente con Eudamed.
+
+<sup>4</sup> I dati di cui al capoverso 2 non degni di particolare protezione possono essere pubblicati, purché sia garantita la protezione dei segreti professionali e commerciali.
+
+<sup>5</sup>
+
+Il Consiglio federale disciplina:
+
+- a. la struttura e il catalogo dei dati;
+- b. i diritti d’accesso;
+- c. le misure tecniche e organizzative necessarie a garantire la protezione e la sicurezza dei dati;
+- d. la durata di conservazione.
 
 ###### Art. 63 Comunicazione di dati tra autorità d’esecuzione in Svizzera
 
@@ -1069,38 +1175,47 @@ Il Consiglio federale emana disposizioni d’esecuzione concernenti:
 
 <sup>2</sup> Il Consiglio federale può prevedere la comunicazione di dati a altre autorità o organizzazioni qualora l’esecuzione della presente legge lo esiga.
 
-<sup>3</sup> Il Consiglio federale può prevedere che l’Istituto possa comunicare dati ad altre autorità della Confederazione qualora l’esecuzione delle leggi federali in materia sanitaria lo esiga.[^124]
+<sup>3</sup> Il Consiglio federale può prevedere che l’Istituto possa comunicare dati ad altre autorità della Confederazione qualora l’esecuzione delle leggi federali in materia sanitaria lo esiga.[^154]
 
-###### Art. 64 Comunicazione di dati all’estero e assistenza amministrativa internazionale[^125]
+###### Art. 64[^155] Presupposti per la comunicazione di dati e informazioni all’estero
 
-<sup>1</sup> I servizi della Confederazione incaricati dell’esecuzione della presente legge possono chiedere informazioni alle competenti autorità estere o a organizzazioni internazionali.
+<sup>1</sup>
 
-<sup>2</sup> Possono comunicare alle competenti autorità estere o a organizzazioni internazionali dati non confidenziali rilevati in virtù della presente legge.
+I servizi della Confederazione incaricati dell’esecuzione della presente legge possono comunicare alle autorità e istituzioni estere competenti per l’esecuzione delle prescrizioni relative agli agenti terapeutici, nonché a organizzazioni internazionali, informazioni non accessibili pubblicamente se è garantito che:
 
-<sup>3</sup> In singoli casi possono comunicare alle competenti autorità estere o a organizzazioni internazionali dati confidenziali rilevati in virtù della presente legge, inclusi dati personali, se questo permette di prevenire rischi gravi per la salute o di scoprire un traffico illegale o altre infrazioni gravi alla presente legge.[^126]
+- a. il servizio che ha fatto la richiesta è vincolato dal segreto d’ufficio, utilizza i dati ricevuti esclusivamente nell’ambito di una procedura amministrativa in relazione con l’esecuzione di prescrizioni relative agli agenti terapeutici e non li comunica a terzi;
+- b. sono comunicate esclusivamente informazioni necessarie per l’esecuzione di prescrizioni relative agli agenti terapeutici;
+- c. non sono divulgati segreti di fabbricazione né segreti commerciali, salvo che la comunicazione delle informazioni sia indispensabile per evitare pericoli seri e imminenti che minacciano la vita o la salute delle persone.
+
+<sup>2</sup>
+
+Possono comunicare loro dati personali, compresi i dati sulla salute e su perseguimenti o sanzioni amministrativi o penali, se la legislazione dello Stato in questione garantisce una protezione adeguata della personalità dell’interessato. In assenza di una tale legislazione, i dati possono essere comunicati unicamente se:
+
+- a. garanzie sufficienti, in particolare contrattuali, assicurano una protezione adeguata;
+- b. l’interessato vi ha acconsentito nel caso specifico;
+- c. la comunicazione consente, nel caso specifico, di evitare pericoli gravi per la salute;
+- d. la comunicazione è necessaria, nel caso specifico, per proteggere la vita o l’integrità fisica dell’interessato; oppure
+- e. vi è la possibilità, nel caso specifico, di scoprire un traffico illegale o altre infrazioni gravi alla presente legge.
+
+<sup>3</sup>
+
+In particolare possono essere comunicati i dati seguenti:
+
+- a. risultati della sorveglianza del mercato;
+- b. rapporti di ispezioni;
+- c. dati su sperimentazioni cliniche;
+- d. informazioni risultanti dalla vigilanza;
+- e. dati su autorizzazioni;
+- f. informazioni su organismi di valutazione della conformità.
 
 <sup>4</sup>
 
-Possono comunicare alle competenti autorità estere, su loro richiesta, dati confidenziali rilevati in virtù della presente legge, inclusi dati personali, se:[^127]
+Ai fini della notifica e della registrazione di effetti indesiderati di medicamenti, l’Istituto è autorizzato a comunicare all’Organizzazione mondiale della sanità, attraverso la banca dati internazionale di farmacovigilanza, le informazioni seguenti:
 
-- a. le autorità estere che hanno fatto la richiesta garantiscono il rispetto della confidenzialità;
-- [tab] a<sup>bis</sup>.[^128] la comunicazione non mette gravemente in pericolo la personalità dell’interessato;
-- b. le autorità estere che hanno fatto la richiesta utilizzano i dati ricevuti esclusivamente nell’ambito di una procedura amministrativa in relazione con l’esecuzione di prescrizioni relative agli agenti terapeutici;
-- c. vengono comunicati esclusivamente dati necessari per l’esecuzione di prescrizioni relative agli agenti terapeutici;
-- d. non vengono divulgati segreti di fabbricazione né segreti commerciali, salvo che la comunicazione di dati sia indispensabile per evitare pericoli che minacciano direttamente la salute.
+- a. informazioni non accessibili al pubblico e dati personali concernenti la salute, unitamente alle iniziali, al sesso e all’anno di nascita dell’interessato;
+- b. un rapporto sugli effetti indesiderati.
 
-<sup>4bis</sup>
-
-Ai fini della notifica e della registrazione di effetti indesiderati di medicamenti, l’Istituto è autorizzato a segnalare alla banca dati internazionale di farmacovigilanza dell’Organizzazione mondiale della sanità:
-
-- a. dati confidenziali e dati personali concernenti la salute, segnatamente le iniziali, il sesso e l’anno di nascita della persona;
-- b. un rapporto sugli effetti indesiderati.[^129]
-
-<sup>5</sup> Il Consiglio federale può concludere trattati internazionali sulla comunicazione di dati confidenziali, compresi dati personali, ad autorità estere o a organizzazioni internazionali, sempre che l’esecuzione della presente legge lo esiga.[^130]
-
-<sup>6</sup> Sono fatte salve le disposizioni relative all’assistenza giudiziaria in materia penale.
-
-###### Art. 64a[^131] Verifiche transfrontaliere
+###### Art. 64a[^156] Verifiche transfrontaliere
 
 <sup>1</sup>
 
@@ -1113,9 +1228,9 @@ Previa notifica all’Isituto, le autorità estere competenti possono effettuare
 
 <sup>2</sup> L’Istituto può accompagnare l’autorità estera durante il controllo.
 
-<sup>3</sup> Previa autorizzazione delle competenti autorità estere e se necessario per assicurare la protezione della salute, l’Istituto può effettuare controlli all’estero presso le aziende attive nel settore degli agenti terapeutici.
+<sup>3</sup> Previa autorizzazione delle competenti autorità estere e se necessario per assicurare la protezione della salute, l’Istituto può effettuare controlli all’estero presso le aziende attive nel settore degli agenti terapeutici. Può inoltre partecipare a controlli effettuati dalle autorità estere competenti.[^157]
 
-## Sezione 4a:[^132] Sistema d’informazione sugli antibiotici nella medicina veterinaria
+## Sezione 4a:[^158] Sistema d’informazione sugli antibiotici nella medicina veterinaria
 
 ###### Art. 64b Trattamento di dati personali
 
@@ -1146,7 +1261,7 @@ Il Sistema d’informazione sugli antibiotici contiene dati personali, inclusi:
 Il Sistema d’informazione sugli antibiotici integra:
 
 - a. i dati di altre applicazioni del sistema d’informazione centrale lungo la filiera alimentare di cui all’articolo 64*c* capoverso 2;
-- b. i dati personali del registro delle professioni mediche universitarie di cui agli articoli 51–54 della legge del 23 giugno 2006[^133] sulle professioni mediche.
+- b. i dati personali del registro delle professioni mediche universitarie di cui agli articoli 51–54 della legge del 23 giugno 2006[^159] sulle professioni mediche.
 
 ###### Art. 64e Accesso al Sistema d’informazione sugli antibiotici
 
@@ -1162,7 +1277,7 @@ Nell’ambito dei loro compiti legali, le seguenti autorità possono trattare on
 Nell’ambito dei loro compiti legali, le seguenti autorità e persone possono accedere online ai dati del Sistema d’informazione sugli antibiotici indicati qui appresso:
 
 - a. l’USAV e le autorità cantonali di esecuzione, ai dati relativi allo smercio, alla prescrizione, alla dispensazione e all’uso di antibiotici;
-- b. l’UFAG, ai dati relativi allo smercio, alla prescrizione, alla dispensazione e all’uso di antibiotici necessari per adempiere i compiti attribuitigli dalla legge del 29 aprile 1998[^134] sull’agricoltura;
+- b. l’UFAG, ai dati relativi allo smercio, alla prescrizione, alla dispensazione e all’uso di antibiotici necessari per adempiere i compiti attribuitigli dalla legge del 29 aprile 1998[^160] sull’agricoltura;
 - c. i detentori di animali, ai dati che li concernono;
 - d. i veterinari e le altre persone sottoposte all’obbligo di notifica di cui all’articolo 64*f* lettera h, ai dati che li concernono e ai dati da essi notificati.
 
@@ -1178,37 +1293,37 @@ Per quanto concerne il Sistema d’informazione sugli antibiotici, il Consiglio 
 - f. il termine di conservazione dei dati e il termine entro il quale gli stessi devono essere distrutti;
 - g. l’archiviazione;
 - h. l’obbligo di notifica delle persone che smerciano, prescrivono, dispensano e usano antibiotici, esclusi i detentori di animali;
-- i. l’accesso ai dati concernenti i veterinari contenuti nel registro delle professioni mediche universitarie di cui agli articoli 51–54 della legge del 23 giugno 2006[^135] sulle professioni mediche.
+- i. l’accesso ai dati concernenti i veterinari contenuti nel registro delle professioni mediche universitarie di cui agli articoli 51–54 della legge del 23 giugno 2006[^161] sulle professioni mediche.
 
 ###### Art. 64g Utilizzo del Sistema d’informazione sugli antibiotici da parte dei Cantoni
 
 I Cantoni che utilizzano il Sistema d’informazione sugli antibiotici per i propri compiti di esecuzione sono tenuti, per il loro settore, a emanare disposizioni equivalenti sulla protezione dei dati e a designare un organo incaricato di vigilare sull’osservanza di tali norme.
 
-## Sezione 5: Emolumenti e tassa di sorveglianza[^136]
+## Sezione 5: Emolumenti e tassa di sorveglianza[^162]
 
 ###### Art. 65
 
 <sup>1</sup> L’Istituto e le altre autorità incaricate dell’esecuzione della presente legge riscuotono emolumenti per le loro autorizzazioni, i loro controlli e le loro prestazioni di servizi. L’Istituto può inoltre riscuotere emolumenti per la ricezione delle notifiche.
 
-<sup>2</sup> Per finanziare i costi risultanti nel settore dei medicamenti e non coperti dagli emolumenti di cui al capoverso 1 o dalle indennità della Confederazione di cui all’articolo 77 capoverso 2 lettera a, l’Istituto riscuote una tassa di sorveglianza dai titolari delle omologazioni.[^137]
+<sup>2</sup> Per finanziare i costi risultanti nel settore dei medicamenti e non coperti dagli emolumenti di cui al capoverso 1 o dalle indennità della Confederazione di cui all’articolo 77 capoverso 2 lettera a, l’Istituto riscuote una tassa di sorveglianza dai titolari delle omologazioni.[^163]
 
-<sup>3</sup> La tassa di sorveglianza è riscossa sul prezzo di fabbrica dei medicamenti pronti per l’uso omologati e venduti in Svizzera. L’aliquota della tassa non può eccedere il 15 per mille del prezzo di fabbrica. Gli introiti risultanti dalla tassa non possono superare complessivamente il 10 per mille del ricavo complessivo di tutti i medicamenti venduti nell’anno di tassazione.[^138]
+<sup>3</sup> La tassa di sorveglianza è riscossa sul prezzo di fabbrica dei medicamenti pronti per l’uso omologati e venduti in Svizzera. L’aliquota della tassa non può eccedere il 15 per mille del prezzo di fabbrica. Gli introiti risultanti dalla tassa non possono superare complessivamente il 10 per mille del ricavo complessivo di tutti i medicamenti venduti nell’anno di tassazione.[^164]
 
-<sup>4</sup> Il Consiglio federale disciplina i dettagli relativi alla tassa di sorveglianza, segnatamente l’aliquota da applicare alle singole categorie di prezzo.[^139]
+<sup>4</sup> Il Consiglio federale disciplina i dettagli relativi alla tassa di sorveglianza, segnatamente l’aliquota da applicare alle singole categorie di prezzo.[^165]
 
-<sup>5</sup> Il Consiglio dell’Istituto stabilisce gli emolumenti di cui al capoverso 1 nell’ordinanza sugli emolumenti dell’Istituto. L’ordinanza va sottoposta al Consiglio federale per approvazione.[^140]
+<sup>5</sup> Il Consiglio dell’Istituto stabilisce gli emolumenti di cui al capoverso 1 nell’ordinanza sugli emolumenti dell’Istituto. L’ordinanza va sottoposta al Consiglio federale per approvazione.[^166]
 
-<sup>6</sup> Nel quadro degli obiettivi strategici, il Consiglio federale può esigere che l’Istituto rinunci del tutto o in parte a riscuotere emolumenti per determinate autorizzazioni o prestazioni di servizi come pure per determinati controlli.[^141]
+<sup>6</sup> Nel quadro degli obiettivi strategici, il Consiglio federale può esigere che l’Istituto rinunci del tutto o in parte a riscuotere emolumenti per determinate autorizzazioni o prestazioni di servizi come pure per determinati controlli.[^167]
 
 ## Sezione 6: Provvedimenti amministrativi
 
 ###### Art. 66 Disposizioni generali
 
-<sup>1</sup> Nei limiti delle rispettive competenze, l’Istituto e le altre autorità incaricate dell’esecuzione della presente legge possono prendere tutti i provvedimenti amministrativi necessari per l’esecuzione della presente legge.[^142]
+<sup>1</sup> Nei limiti delle rispettive competenze, l’Istituto e le altre autorità incaricate dell’esecuzione della presente legge possono prendere tutti i provvedimenti amministrativi necessari per l’esecuzione della presente legge.[^168]
 
 <sup>2</sup>
 
-Possono segnatamente:[^143]
+Possono segnatamente:[^169]
 
 - a. presentare reclami e fissare un termine adeguato per il ripristino della situazione conforme al diritto;
 - b. sospendere o revocare autorizzazioni e omologazioni;
@@ -1223,42 +1338,42 @@ Possono segnatamente:[^143]
 Possono utilizzare un nome fittizio per ordinare merce presso una persona se:
 
 - a. vi è il sospetto che la stessa fabbrichi, esporti, importi o immetta in commercio illecitamente agenti terapeutici; e
-- b. gli accertamenti già svolti non hanno dato esito positivo oppure se altrimenti gli accertamenti ulteriori risulterebbero vani o eccessivamente difficili.[^144]
+- b. gli accertamenti già svolti non hanno dato esito positivo oppure se altrimenti gli accertamenti ulteriori risulterebbero vani o eccessivamente difficili.[^170]
 
-<sup>4</sup> Le autorità doganali sono autorizzate a trattenere spedizioni di agenti terapeutici alla frontiera, come pure in depositi franchi doganali o in depositi doganali, se vi è il sospetto che con il contenuto della spedizione il destinatario o il mittente in Svizzera violi le disposizioni concernenti l’importazione, la fabbricazione, l’immissione in commercio o l’esportazione di agenti terapeutici.[^145]
+<sup>4</sup> Le autorità doganali sono autorizzate a trattenere spedizioni di agenti terapeutici alla frontiera, come pure in depositi franchi doganali o in depositi doganali, se vi è il sospetto che con il contenuto della spedizione il destinatario o il mittente in Svizzera violi le disposizioni concernenti l’importazione, la fabbricazione, l’immissione in commercio o l’esportazione di agenti terapeutici.[^171]
 
-<sup>5</sup> Le autorità doganali possono far capo alle autorità d’esecuzione. Queste procedono agli ulteriori accertamenti e prendono i provvedimenti necessari. Possono in particolare esigere dal fornitore di servizi postali il nome e l’indirizzo del titolare di una casella postale. Il fornitore di servizi postali è in tal caso tenuto a fornire tali informazioni.[^146]
+<sup>5</sup> Le autorità doganali possono far capo alle autorità d’esecuzione. Queste procedono agli ulteriori accertamenti e prendono i provvedimenti necessari. Possono in particolare esigere dal fornitore di servizi postali il nome e l’indirizzo del titolare di una casella postale. Il fornitore di servizi postali è in tal caso tenuto a fornire tali informazioni.[^172]
 
 <sup>6</sup>
 
 Al più tardi al termine del procedimento le autorità d’esecuzione informano l’interessato:
 
 - a. in merito alle ordinazioni effettuate con un nome fittizio;
-- b. in merito all’ottenimento di informazioni e al motivo per cui sono state chieste.[^147]
+- b. in merito all’ottenimento di informazioni e al motivo per cui sono state chieste.[^173]
 
 ###### Art. 67 Informazione del pubblico
 
-<sup>1</sup> L’Istituto provvede affinché il pubblico sia informato in merito a eventi particolari in relazione con gli agenti terapeutici che presentano un pericolo per la salute e riceva raccomandazioni concernenti il comportamento da assumere. Esso pubblica le informazioni di interesse generale in materia di agenti terapeutici, in particolare su decisioni di omologazione e di revoca, e le constatazioni fatte nell’ambito della sorveglianza del mercato.[^148]
+<sup>1</sup> L’Istituto provvede affinché il pubblico sia informato in merito a eventi particolari in relazione con gli agenti terapeutici che presentano un pericolo per la salute e riceva raccomandazioni concernenti il comportamento da assumere. Esso pubblica le informazioni di interesse generale in materia di agenti terapeutici, in particolare su decisioni di omologazione e di revoca, e le constatazioni fatte nell’ambito della sorveglianza del mercato.[^174]
 
-<sup>1bis</sup> Le informazioni specializzate indicano tutti i principi attivi e le sostanze ausiliari del medicamento.[^149]
+<sup>1bis</sup> Le informazioni specializzate indicano tutti i principi attivi e le sostanze ausiliari del medicamento.[^175]
 
 <sup>2</sup> I servizi competenti della Confederazione possono informare il pubblico sull’utilizzazione corretta degli agenti terapeutici al fine di proteggere la salute e di lottare contro il loro abuso.
 
-<sup>3</sup> I titolari delle omologazioni, i rappresentanti delle professioni mediche interessate, le persone che dispongono delle competenze in materia di dispensazione a titolo autonomo secondo l’articolo 25 e i pazienti o le loro organizzazioni dirigono un’istituzione comune sotto forma di fondazione incaricata di gestire un elenco elettronico contenente le informazioni prescritte dalla legge concernenti i medicamenti dei settori della medicina umana e veterinaria.[^150]
+<sup>3</sup> I titolari delle omologazioni, i rappresentanti delle professioni mediche interessate, le persone che dispongono delle competenze in materia di dispensazione a titolo autonomo secondo l’articolo 25 e i pazienti o le loro organizzazioni dirigono un’istituzione comune sotto forma di fondazione incaricata di gestire un elenco elettronico contenente le informazioni prescritte dalla legge concernenti i medicamenti dei settori della medicina umana e veterinaria.[^176]
 
-<sup>4</sup> L’istituzione comune pubblica nell’elenco elettronico di cui al capoverso 3, in forma aggiornata, appropriata e strutturata e a spese dei titolari delle omologazioni, tutte le informazioni concernenti i medicamenti fornite da detti titolari. Rende accessibile al pubblico gratuitamente un elenco semplice, con tutte le informazioni aggiornate concernenti i medicamenti.[^151]
+<sup>4</sup> L’istituzione comune pubblica nell’elenco elettronico di cui al capoverso 3, in forma aggiornata, appropriata e strutturata e a spese dei titolari delle omologazioni, tutte le informazioni concernenti i medicamenti fornite da detti titolari. Rende accessibile al pubblico gratuitamente un elenco semplice, con tutte le informazioni aggiornate concernenti i medicamenti.[^177]
 
-<sup>5</sup> I titolari delle omologazioni forniscono all’istituzione comune le informazioni prescritte dalla legge concernenti i medicamenti nella forma prevista a tale scopo. Se i titolari delle omologazioni non ottemperano a tale obbligo, l’istituzione comune provvede alla strutturazione delle informazioni a spese di detti titolari.[^152]
+<sup>5</sup> I titolari delle omologazioni forniscono all’istituzione comune le informazioni prescritte dalla legge concernenti i medicamenti nella forma prevista a tale scopo. Se i titolari delle omologazioni non ottemperano a tale obbligo, l’istituzione comune provvede alla strutturazione delle informazioni a spese di detti titolari.[^178]
 
-<sup>6</sup> In collaborazione con l’Istituto e le persone che dispongono delle competenze in materia di dispensazione a titolo autonomo secondo l’articolo 25, l’istituzione comune stabilisce i requisiti relativi ai contenuti e alla struttura dei dati di cui al capoverso 4 e alla fornitura dei dati secondo il capoverso 5. A tal fine tiene conto nel limite del possibile delle direttive riconosciute sul piano internazionale.[^153]
+<sup>6</sup> In collaborazione con l’Istituto e le persone che dispongono delle competenze in materia di dispensazione a titolo autonomo secondo l’articolo 25, l’istituzione comune stabilisce i requisiti relativi ai contenuti e alla struttura dei dati di cui al capoverso 4 e alla fornitura dei dati secondo il capoverso 5. A tal fine tiene conto nel limite del possibile delle direttive riconosciute sul piano internazionale.[^179]
 
-<sup>7</sup> I servizi della Confederazione competenti possono rendere accessibili nell’elenco elettronico altre informazioni pubblicate dalle autorità.[^154]
+<sup>7</sup> I servizi della Confederazione competenti possono rendere accessibili nell’elenco elettronico altre informazioni pubblicate dalle autorità.[^180]
 
-<sup>8</sup> Se l’istituzione comune non adempie i suoi compiti, l’Istituto pubblica le informazioni prescritte dalla legge concernenti i medicamenti sotto forma di elenco elettronico a spese dei titolari delle omologazioni. Può delegare a terzi la creazione e la gestione dell’elenco elettronico.[^155]
+<sup>8</sup> Se l’istituzione comune non adempie i suoi compiti, l’Istituto pubblica le informazioni prescritte dalla legge concernenti i medicamenti sotto forma di elenco elettronico a spese dei titolari delle omologazioni. Può delegare a terzi la creazione e la gestione dell’elenco elettronico.[^181]
 
-<sup>9</sup> Non appena riceve una domanda di omologazione di un medicamento, l’Istituto pubblica l’indicazione e i principi attivi del medicamento, come pure il nome e l’indirizzo del richiedente, salvo che vi si opponga un interesse degno di protezione al mantenimento del segreto.[^156]
+<sup>9</sup> Non appena riceve una domanda di omologazione di un medicamento, l’Istituto pubblica l’indicazione e i principi attivi del medicamento, come pure il nome e l’indirizzo del richiedente, salvo che vi si opponga un interesse degno di protezione al mantenimento del segreto.[^182]
 
-###### Art. 67a[^157] Informazioni sull’uso di medicamenti in gruppi particolari della popolazione
+###### Art. 67a[^183] Informazioni sull’uso di medicamenti in gruppi particolari della popolazione
 
 <sup>1</sup> Per rendere più sicuro l’uso dei medicamenti in pediatria, il Consiglio federale può prevedere la raccolta, l’armonizzazione, la valutazione e la pubblicazione di dati relativi alla prescrizione, alla dispensazione e all’uso di medicamenti.
 
@@ -1275,7 +1390,7 @@ Il Consiglio federale:
 
 <sup>5</sup> Il Consiglio federale può estendere ad altri gruppi specifici della popolazione le attività di cui ai capoversi 1 e 2. Può prevedere l’impiego di commissioni specializzate consultive o peritali.
 
-###### Art. 67b[^158] Pubblicazione dei risultati di sperimentazioni cliniche
+###### Art. 67b[^184] Pubblicazione dei risultati di sperimentazioni cliniche
 
 <sup>1</sup> Il Consiglio federale può prevedere che i risultati delle sperimentazioni cliniche eseguite per sviluppare un nuovo medicamento per uso umano siano pubblicati dopo la decisione d’omologazione; a tal fine tiene conto delle norme internazionali riconosciute.
 
@@ -1307,21 +1422,21 @@ Il Consiglio federale:
 
 <sup>5</sup> Esso può istituire commissioni consultive nonché nominare periti.
 
-## Sezione 2: Compiti e obiettivi strategici[^159]
+## Sezione 2: Compiti e obiettivi strategici[^185]
 
 ###### Art. 69 Compiti
 
-<sup>1</sup> L’Istituto adempie i compiti attribuitigli dalla presente legge e da altre leggi federali.[^160]
+<sup>1</sup> L’Istituto adempie i compiti attribuitigli dalla presente legge e da altre leggi federali.[^186]
 
-<sup>1bis</sup> Il Consiglio federale può assegnare all’Istituto, dietro indennità, altri compiti strettamente connessi con quelli attribuitigli dalla legge, purché non ostacolino l’adempimento di questi ultimi.[^161]
+<sup>1bis</sup> Il Consiglio federale può assegnare all’Istituto, dietro indennità, altri compiti strettamente connessi con quelli attribuitigli dalla legge, purché non ostacolino l’adempimento di questi ultimi.[^187]
 
-<sup>2</sup> Nell’ambito dei compiti attribuitigli dalla presente legge, l’Istituto può fornire dietro compenso servizi ad altre autorità come pure a organizzazioni internazionali, purché tali servizi non pregiudichino l’indipendenza dell’Istituto.[^162]
+<sup>2</sup> Nell’ambito dei compiti attribuitigli dalla presente legge, l’Istituto può fornire dietro compenso servizi ad altre autorità come pure a organizzazioni internazionali, purché tali servizi non pregiudichino l’indipendenza dell’Istituto.[^188]
 
 <sup>3</sup> Il Consiglio federale può incaricare l’Istituto di collaborare nell’elaborazione degli atti legislativi in materia di agenti terapeutici.
 
-<sup>4</sup> L’Istituto è il servizio centrale e punto di contatto nazionale secondo gli articoli 17 paragrafo 3 e 22 paragrafo 2 della Convenzione del Consiglio d’Europa del 28 ottobre 2011[^163] sulla contraffazione di agenti terapeutici e reati simili che comportano una minaccia per la salute pubblica. È collegato con i punti di contatto esteri designati.[^164]
+<sup>4</sup> L’Istituto è il servizio centrale e punto di contatto nazionale secondo gli articoli 17 paragrafo 3 e 22 paragrafo 2 della Convenzione del Consiglio d’Europa del 28 ottobre 2011[^189] sulla contraffazione di agenti terapeutici e reati simili che comportano una minaccia per la salute pubblica. È collegato con i punti di contatto esteri designati.[^190]
 
-###### Art. 70[^165] Obiettivi strategici
+###### Art. 70[^191] Obiettivi strategici
 
 <sup>1</sup> Su proposta del Consiglio dell’Istituto, il Consiglio federale approva gli obiettivi strategici dell’Istituto per un periodo di quattro anni.
 
@@ -1329,7 +1444,7 @@ Il Consiglio federale:
 
 ## Sezione 3: Organi e competenze
 
-###### Art. 71[^166] Organi
+###### Art. 71[^192] Organi
 
 <sup>1</sup>
 
@@ -1343,7 +1458,7 @@ Gli organi dell’Istituto sono:
 
 <sup>3</sup> Il Consiglio federale può revocare uno o più membri del Consiglio dell’Istituto per motivi importanti.
 
-###### Art. 71a[^167] Indicazione delle relazioni d’interesse dei membri del Consiglio dell’Istituto
+###### Art. 71a[^193] Indicazione delle relazioni d’interesse dei membri del Consiglio dell’Istituto
 
 <sup>1</sup> Chi intende diventare membro del Consiglio dell’Istituto deve, prima della nomina, indicare al Consiglio federale le sue relazioni d’interesse.
 
@@ -1353,11 +1468,11 @@ Gli organi dell’Istituto sono:
 
 <sup>4</sup> L’Istituto pubblica un elenco aggiornato delle relazioni d’interesse.
 
-<sup>5</sup> È fatto salvo il segreto professionale ai sensi del Codice penale[^168].
+<sup>5</sup> È fatto salvo il segreto professionale ai sensi del Codice penale[^194].
 
 <sup>6</sup> Può essere revocato il membro del Consiglio dell’Istituto che ha omesso di indicare tutte le relazioni d’interesse in occasione della nomina oppure di annunciarne la modifica durante il mandato e che si rifiuta di farlo anche dopo richiesta esplicita del Dipartimento federale dell’interno.
 
-###### Art. 72[^169] Composizione e nomina del Consiglio dell’Istituto
+###### Art. 72[^195] Composizione e nomina del Consiglio dell’Istituto
 
 <sup>1</sup> Il Consiglio dell’Istituto è composto di sette membri al massimo.
 
@@ -1365,7 +1480,7 @@ Gli organi dell’Istituto sono:
 
 <sup>3</sup> Il mandato dura quattro anni. Può essere rinnovato due volte.
 
-###### Art. 72a[^170] Funzione e compiti del Consiglio dell’Istituto
+###### Art. 72a[^196] Funzione e compiti del Consiglio dell’Istituto
 
 <sup>1</sup>
 
@@ -1389,7 +1504,7 @@ Il Consiglio dell’Istituto è l’organo strategico dell’Istituto e ne tutel
 
 <sup>2</sup> I membri del Consiglio dell’Istituto adempiono i loro compiti e obblighi con la massima diligenza e tutelano in buona fede gli interessi dell’Istituto. Il Consiglio dell’Istituto prende i provvedimenti organizzativi necessari per tutelare gli interessi dell’Istituto e per evitare conflitti d’interesse.
 
-###### Art. 73[^171] Direzione
+###### Art. 73[^197] Direzione
 
 <sup>1</sup> La Direzione è l’organo operativo dell’Istituto. È presieduta da un direttore.
 
@@ -1407,11 +1522,11 @@ La Direzione ha i compiti seguenti:
 
 <sup>3</sup> Il regolamento d’organizzazione disciplina i dettagli.
 
-###### Art. 74[^172] Ufficio di revisione
+###### Art. 74[^198] Ufficio di revisione
 
 <sup>1</sup> Il Consiglio federale nomina l’Ufficio di revisione per un quadriennio. L’incarico può essere rinnovato di volta in volta per un ulteriore quadriennio.
 
-<sup>2</sup> All’Ufficio di revisione sono applicabili per analogia le disposizioni del Codice delle obbligazioni[^173] sull’ufficio di revisione della società anonima.
+<sup>2</sup> All’Ufficio di revisione sono applicabili per analogia le disposizioni del Codice delle obbligazioni[^199] sull’ufficio di revisione della società anonima.
 
 <sup>3</sup> L’Ufficio di revisione effettua una revisione ordinaria e sottopone al Consiglio federale e al Consiglio dell’Istituto una relazione in cui li informa approfonditamente dei risultati delle sue verifiche.
 
@@ -1421,35 +1536,74 @@ La Direzione ha i compiti seguenti:
 
 ## Sezione 4: Personale
 
-###### Art. 75 Indennità dei membri del Consiglio dell’Istituto e condizioni d’impiego[^174]
+###### Art. 75 Indennità dei membri del Consiglio dell’Istituto e condizioni d’impiego[^200]
 
-<sup>1</sup> L’Istituto assume il suo personale secondo il diritto pubblico. Nei casi motivati possono essere conclusi contratti secondo il Codice delle obbligazioni[^175].
+<sup>1</sup> L’Istituto assume il suo personale secondo il diritto pubblico. Nei casi motivati possono essere conclusi contratti secondo il Codice delle obbligazioni[^201].
 
-<sup>2</sup> Il Consiglio dell’Istituto emana l’ordinanza sul personale dell’Istituto, fatta salva l’approvazione del Consiglio federale.[^176]
+<sup>2</sup> Il Consiglio dell’Istituto emana l’ordinanza sul personale dell’Istituto, fatta salva l’approvazione del Consiglio federale.[^202]
 
-<sup>3</sup> Allo stipendio dei membri della Direzione dell’Istituto e del personale retribuito in modo analogo, nonché alle altre condizioni contrattuali convenute con tali persone, si applica per analogia l’articolo 6*a* capoversi 1–5 della legge del 24 marzo 2000[^177] sul personale federale.[^178]
+<sup>3</sup> Allo stipendio dei membri della Direzione dell’Istituto e del personale retribuito in modo analogo, nonché alle altre condizioni contrattuali convenute con tali persone, si applica per analogia l’articolo 6*a* capoversi 1–5 della legge del 24 marzo 2000[^203] sul personale federale.[^204]
 
-<sup>4</sup> Il Consiglio federale stabilisce le indennità versate ai membri del Consiglio dell’Istituto. All’onorario e alle altre condizioni contrattuali convenute con tali persone si applica per analogia l’articolo 6*a* capoversi 1–5 della legge sul personale federale.[^179]
+<sup>4</sup> Il Consiglio federale stabilisce le indennità versate ai membri del Consiglio dell’Istituto. All’onorario e alle altre condizioni contrattuali convenute con tali persone si applica per analogia l’articolo 6*a* capoversi 1–5 della legge sul personale federale.[^205]
 
-###### Art. 75a[^180] Obbligo di denuncia, diritto di segnalazione e protezione
+###### Art. 75a[^206] Obbligo di denuncia, diritto di segnalazione e protezione
 
 <sup>1</sup> Gli impiegati sono tenuti a denunciare alle autorità di perseguimento penale, ai propri superiori, al Consiglio dell’Istituto o al Controllo federale delle finanze i crimini e i delitti perseguibili d’ufficio che hanno constatato o che sono stati loro segnalati nell’ambito della loro attività ufficiale.
 
 <sup>2</sup> Sono fatti salvi gli obblighi di denuncia previsti da altre leggi federali.
 
-<sup>3</sup> L’obbligo di denuncia non concerne le persone che hanno facoltà di non deporre o di non rispondere conformemente agli articoli 113 capoverso 1, 168 e 169 del Codice di procedura penale (CPP)[^181].
+<sup>3</sup> L’obbligo di denuncia non concerne le persone che hanno facoltà di non deporre o di non rispondere conformemente agli articoli 113 capoverso 1, 168 e 169 del Codice di procedura penale (CPP)[^207].
 
 <sup>4</sup> Gli impiegati hanno il diritto di segnalare ai propri superiori, al Consiglio dell’Istituto o al Controllo federale delle finanze altre irregolarità che hanno constatato o che sono state loro segnalate nell’ambito della loro attività ufficiale.
 
 <sup>5</sup> Chi in buona fede ha sporto denuncia, ha segnalato un’irregolarità o ha deposto in qualità di testimone non può per tale motivo essere penalizzato sul piano professionale.
 
-###### Art. 76[^182] Cassa pensioni
+###### Art. 75b[^208] Trattamento dei dati
+
+<sup>1</sup>
+
+L’Istituto tratta in forma cartacea e in uno o più sistemi d’informazione i dati dei suoi impiegati necessari per l’adempimento dei compiti previsti dalla presente legge, in particolare per:
+
+- a. determinare il fabbisogno di personale;
+- b. garantire l’organico necessario mediante il reclutamento di collaboratori;
+- c. conteggiare i salari e gli stipendi, tenere fascicoli personali ed effettuare comunicazioni alle assicurazioni sociali;
+- d. promuovere lo sviluppo dei collaboratori e fidelizzarli;
+- e. mantenere e migliorare le qualifiche dei collaboratori;
+- f. provvedere alla pianificazione, alla gestione strategica e al controllo mediante analisi di dati, confronti, rendiconti e la pianificazione di misure.
+
+<sup>2</sup>
+
+Può trattare, in quanto necessari all’adempimento dei compiti di cui al capoverso 1, i seguenti dati del proprio personale, inclusi i dati particolarmente degni di protezione:
+
+- a. dati relativi alla persona;
+- b. dati sullo stato di salute con riferimento alla capacità al lavoro;
+- c. dati sulle prestazioni, sulle potenzialità e sullo sviluppo personale e professionale;
+- d. dati necessari nell’ambito della collaborazione all’applicazione del diritto delle assicurazioni sociali;
+- e. atti procedurali e decisioni di autorità attinenti al lavoro.
+
+<sup>3</sup> È responsabile della protezione e della sicurezza dei dati.
+
+<sup>4</sup> Può comunicare dati a terzi soltanto se una base legale lo prevede oppure se la persona interessata vi acconsente per scritto.
+
+<sup>5</sup>
+
+Emana disposizioni di esecuzione concernenti:
+
+- a. l’architettura, l’organizzazione e la gestione dei sistemi d’informazione;
+- b. il trattamento dei dati, in particolare la loro raccolta, la conservazione, l’archiviazione e la distruzione degli stessi;
+- c. le autorizzazioni al trattamento dei dati;
+- d. le categorie di dati di cui al capoverso 2;
+- e. la protezione e la sicurezza dei dati.
+
+<sup>6</sup> Può prevedere la comunicazione di dati non degni di particolare protezione mediante procedura di richiamo. Emana le disposizioni di esecuzione.
+
+###### Art. 76[^209] Cassa pensioni
 
 Il personale dell’Istituto è assicurato presso la Cassa pensioni della Confederazione.
 
-## Sezione 5: Gestione finanziaria e relazione sulla gestione[^183]
+## Sezione 5: Gestione finanziaria e relazione sulla gestione[^210]
 
-###### Art. 77[^184] Mezzi finanziari
+###### Art. 77[^211] Mezzi finanziari
 
 <sup>1</sup> La Confederazione e i Cantoni possono conferire all’Istituto un capitale di dotazione infruttifero.
 
@@ -1457,15 +1611,23 @@ Il personale dell’Istituto è assicurato presso la Cassa pensioni della Confed
 
 L’Istituto finanzia le sue uscite segnatamente mediante:
 
-- a. le indennità versate dalla Confederazione per i compiti secondo l’articolo 69 capoverso 1, nella misura in cui il loro costo non sia coperto da emolumenti;
+- a.[^212] le indennità versate dalla Confederazione per i compiti secondo l’articolo 69 capoverso 1, nella misura in cui il loro costo non sia coperto da tasse ed emolumenti;
 - b. le tasse e gli emolumenti secondo l’articolo 65;
 - c. i compensi per i servizi forniti ad altre autorità e a organizzazioni internazionali secondo l’articolo 69 capoverso 2.
 
-<sup>3</sup> L’impiego specifico dei mezzi di cui al capoverso 2 lettere a e b è deciso nell’ambito dell’approvazione degli obiettivi strategici.
+<sup>2</sup>
+
+<sup>bis</sup> I seguenti compiti e attività dell’Istituto sono finanziati interamente mediante le indennità della Confederazione:
+
+- a. elaborazione delle normative;
+- b. esecuzione delle disposizioni di diritto penale;
+- c. sorveglianza dei dispositivi medici.[^213]
+
+<sup>3</sup> L’impiego specifico dei mezzi di cui al capoverso 2 lettere a e b nonché la compensazione in caso di sovrafinanziamento o sottofinanziamento dei compiti e attività secondo il capoverso 2<sup>bis</sup> sono decisi nell’ambito dell’approvazione degli obiettivi strategici.[^214]
 
 <sup>4</sup> Le multe e le entrate provenienti da altre sanzioni sono devolute alla Confederazione.
 
-###### Art. 78[^185] Presentazione dei conti
+###### Art. 78[^215] Presentazione dei conti
 
 <sup>1</sup> La presentazione dei conti dell’Istituto espone la situazione reale inerente al patrimonio, alle finanze e ai ricavi.
 
@@ -1475,7 +1637,7 @@ L’Istituto finanzia le sue uscite segnatamente mediante:
 
 <sup>4</sup> Il Consiglio federale può emanare prescrizioni relative alla presentazione dei conti dell’Istituto.
 
-###### Art. 78a[^186] Relazione sulla gestione
+###### Art. 78a[^216] Relazione sulla gestione
 
 <sup>1</sup> La relazione sulla gestione comprende il conto annuale, l’attestato di revisione del conto annuale e la relazione annuale.
 
@@ -1483,13 +1645,13 @@ L’Istituto finanzia le sue uscite segnatamente mediante:
 
 <sup>3</sup> L’Ufficio di revisione controlla il conto annuale.
 
-###### Art. 79[^187] Riserve
+###### Art. 79[^217] Riserve
 
 <sup>1</sup> Le riserve eventualmente costituite sono impiegate dall’Istituto per finanziare investimenti futuri o per coprire eventuali perdite.
 
 <sup>2</sup> Qualora l’entità delle riserve superi l’importo di un preventivo annuale, le tasse e gli emolumenti sono ridotti.
 
-###### Art. 79a[^188] Tesoreria
+###### Art. 79a[^218] Tesoreria
 
 <sup>1</sup> Su richiesta dell’Istituto, l’Amministrazione federale delle finanze può gestire, nell’ambito della propria tesoreria centrale, le sue liquidità.
 
@@ -1497,9 +1659,9 @@ L’Istituto finanzia le sue uscite segnatamente mediante:
 
 <sup>3</sup> L’Amministrazione federale delle finanze e l’Istituto convengono i dettagli di questa collaborazione.
 
-###### Art. 80[^189] Responsabilità
+###### Art. 80[^219] Responsabilità
 
-<sup>1</sup> Fatto salvo il capoverso 2, la responsabilità dell’Istituto, dei suoi organi, del suo personale e delle persone da esso incaricate è retta dalla legge del 14 marzo 1958[^190] sulla responsabilità.
+<sup>1</sup> Fatto salvo il capoverso 2, la responsabilità dell’Istituto, dei suoi organi, del suo personale e delle persone da esso incaricate è retta dalla legge del 14 marzo 1958[^220] sulla responsabilità.
 
 <sup>2</sup>
 
@@ -1519,7 +1681,7 @@ L’Istituto e le persone da esso incaricate sono responsabili soltanto se:
 - a. imposta sul valore aggiunto su controprestazioni;
 - b. imposta preventiva e tasse di bollo.
 
-## Sezione 6:[^191] Indipendenza e vigilanza
+## Sezione 6:[^221] Indipendenza e vigilanza
 
 ###### Art. 81a
 
@@ -1547,9 +1709,22 @@ Il Consiglio federale esercita la sua funzione di vigilanza e di controllo in pa
 
 ###### Art. 82 Confederazione
 
-<sup>1</sup> Il Consiglio federale e l’Istituto eseguono la presente legge per quanto la stessa ne dichiari competente la Confederazione. All’UFSP compete l’esecuzione del capitolo 4 sezione 2*a*. Il Consiglio federale può delegare ad altre autorità singoli compiti dell’Istituto o dell’UFSP.[^192]
+<sup>1</sup> Il Consiglio federale e l’Istituto eseguono la presente legge per quanto la stessa ne dichiari competente la Confederazione. L’Istituto è l’autorità esecutiva per i prodotti secondo l’articolo 2*a*. L’UFSP è competente per l’esecuzione del capitolo 4 sezione 2*a*. Il Consiglio federale può trasmettere ad altre autorità singoli compiti dell’Istituto o dell’UFSP.[^222]
 
 <sup>2</sup> Il Consiglio federale emana le disposizioni d’esecuzione per quanto la presente legge non ne dichiari competente l’Istituto o per quanto non abbia trasmesso all’Istituto la competenza di emanare disposizioni tecniche e di minore importanza.
+
+<sup>3</sup> Se determinati atti delegati e atti di esecuzione della Commissione europea nell’ambito dei dispositivi medici riguardano dettagli tecnici o amministrativi il cui disciplinamento è aggiornato costantemente e di regola a breve termine, il Consiglio federale può prevedere che gli atti normativi corrispondenti si applichino anche in Svizzera nella versione vincolante per gli Stati membri dell’UE.[^223]
+
+###### Art. 82a[^224] Collaborazione internazionale
+
+<sup>1</sup> I servizi della Confederazione incaricati dell’esecuzione della presente legge collaborano con autorità estere e con organizzazioni internazionali.
+
+<sup>2</sup>
+
+Il Consiglio federale può concludere trattati internazionali concernenti:
+
+- a. lo scambio di informazioni con autorità estere od organizzazioni internazionali nonché la partecipazione della Svizzera a sistemi d’informazione internazionali volti a garantire la sicurezza degli agenti terapeutici;
+- b. la comunicazione di dati personali, compresi dati sulla salute e su perseguimenti o sanzioni amministrativi o penali, ad autorità estere o a organizzazioni internazionali, sempre che l’esecuzione della presente legge lo esiga.
 
 ###### Art. 83 Cantoni
 
@@ -1564,21 +1739,21 @@ I Cantoni adempiono i compiti di esecuzione:
 
 # Capitolo 7: Procedura amministrativa e protezione giuridica
 
-###### Art. 84 …[^193]
+###### Art. 84 …[^225]
 
-<sup>1</sup> Per quanto la presente legge non preveda disposizioni derogatorie, la procedura amministrativa e la protezione giuridica sono rette dalla legge federale del 20 dicembre 1968[^194] sulla procedura amministrativa, dalla legge del 17 giugno 2005[^195] sul Tribunale amministrativo federale e dalla legge del 17 giugno 2005[^196] sul Tribunale federale.[^197]
+<sup>1</sup> Per quanto la presente legge non preveda disposizioni derogatorie, la procedura amministrativa e la protezione giuridica sono rette dalla legge federale del 20 dicembre 1968[^226] sulla procedura amministrativa, dalla legge del 17 giugno 2005[^227] sul Tribunale amministrativo federale e dalla legge del 17 giugno 2005[^228] sul Tribunale federale.[^229]
 
-<sup>1bis</sup> Nella procedura amministrativa dell’Istituto, i nomi dei relatori e dei periti scientifici possono essere comunicati alle parti soltanto se gli interessati vi acconsentono.[^198]
+<sup>1bis</sup> Nella procedura amministrativa dell’Istituto, i nomi dei relatori e dei periti scientifici possono essere comunicati alle parti soltanto se gli interessati vi acconsentono.[^230]
 
-<sup>2</sup> L’Istituto è autorizzato a impugnare le decisioni delle autorità cantonali e del Tribunale amministrativo federale in applicazione della presente legge e della sua legislazione d’esecuzione, mediante i rimedi giuridici del diritto cantonale o del diritto federale.[^199]
+<sup>2</sup> L’Istituto è autorizzato a impugnare le decisioni delle autorità cantonali e del Tribunale amministrativo federale in applicazione della presente legge e della sua legislazione d’esecuzione, mediante i rimedi giuridici del diritto cantonale o del diritto federale.[^231]
 
-<sup>3</sup> L’Istituto è inoltre autorizzato a interporre ricorso contro le decisioni pronunciate dalle autorità cantonali di ultima istanza in applicazione della legge del 30 settembre 2011[^200] sulla ricerca umana (art. 89 cpv. 2 lett. a della L del 17 giu. 2005 sul Tribunale federale).[^201]
+<sup>3</sup> L’Istituto è inoltre autorizzato a interporre ricorso contro le decisioni pronunciate dalle autorità cantonali di ultima istanza in applicazione della legge del 30 settembre 2011[^232] sulla ricerca umana (art. 89 cpv. 2 lett. a della L del 17 giu. 2005 sul Tribunale federale).[^233]
 
-###### Art. 85[^202]
+###### Art. 85[^234]
 
 # Capitolo 8: Disposizioni penali
 
-###### Art. 86[^203] Crimini e delitti
+###### Art. 86[^235] Crimini e delitti
 
 <sup>1</sup>
 
@@ -1587,41 +1762,44 @@ I Cantoni adempiono i compiti di esecuzione:
 - a. fabbrica, immette in commercio, utilizza, prescrive, importa, esporta o commercia all’estero medicamenti senza la necessaria omologazione o autorizzazione, contravvenendo agli oneri e alle condizioni connesse a un’omologazione o a un’autorizzazione oppure violando gli obblighi di diligenza sanciti negli articoli 3, 7, 21, 22, 26, 29 e 42;
 - b. impiega antibiotici senza rispettare le limitazioni o i divieti emanati in base all’articolo 42*a* capoverso 2;
 - c. utilizza il sangue e i suoi derivati violando le disposizioni concernenti l’idoneità del donatore, l’esame obbligatorio, l’obbligo di designazione e di conservazione o gli obblighi di diligenza sanciti nell’articolo 37 od omettendo di prendere le necessarie misure di protezione e di sicurezza;
-- d. immette in commercio o utilizza dispositivi medici che non adempiono i requisiti della presente legge oppure utilizza dispositivi medici senza che siano soddisfatte le necessarie condizioni relative alle qualifiche professionali e all’azienda;
+- d.[^236] immette in commercio, esporta o utilizza dispositivi medici che non adempiono i requisiti della presente legge oppure utilizza dispositivi medici senza che siano soddisfatte le necessarie condizioni relative alle qualifiche professionali e all’azienda;
 - e. viola gli obblighi di diligenza sanciti nell’articolo 48 o l’obbligo di manutenzione dei dispositivi medici;
 - f. esegue o fa eseguire su persone una sperimentazione clinica che non adempie i requisiti della presente legge;
 - g. contraffà, falsifica o designa in modo errato medicamenti o dispositivi medici oppure immette in commercio, utilizza, importa, esporta o commercia all’estero siffatti medicamenti o dispositivi medici;
-- h. viola uno dei divieti di cui all’articolo 55.
+- h. viola uno dei divieti di cui all’articolo 55;
+- i.[^237] immette in commercio prodotti che non adempiono i requisiti stabiliti dal Consiglio federale conformemente all’articolo 2*a*;
+- j.[^238] offre, concede, richiede o accetta un profitto finanziario o vantaggi di altro tipo per tessuti o cellule umani oppure utilizza tali tessuti o cellule per la fabbricazione di prodotti di cui all’articolo 2*a*;
+- k.[^239] preleva o utilizza tessuti o cellule umani per la fabbricazione di prodotti di cui all’articolo 2*a* in assenza del consenso per il prelievo.
 
 <sup>2</sup>
 
-È punito con una pena detentiva fino a dieci anni, cumulabile con una pena pecuniaria, chiunque, nei casi di cui al capoverso 1 lettere a–g:
+È punito con una pena detentiva fino a dieci anni, cumulabile con una pena pecuniaria, o con una pena pecuniaria, chiunque, nei casi di cui al capoverso 1 lettere a–g ed i–k:[^240]
 
 - a. sa o deve presumere che l’infrazione mette concretamente in pericolo la salute delle persone;
 - b. realizza, agendo per mestiere, una grossa cifra d’affari o un guadagno considerevole.
 
-<sup>3</sup> È punito con una pena detentiva fino a dieci anni, cumulabile con una pena pecuniaria, chiunque, nei casi di cui al capoverso 1 lettere a, c, d, f e g agisce come membro di una banda costituitasi per esercitare sistematicamente il traffico illecito di agenti terapeutici.
+<sup>3</sup> È punito con una pena detentiva fino a dieci anni, cumulabile con una pena pecuniaria, o con una pena pecuniaria, chiunque, nei casi di cui al capoverso 1 lettere a, c, d, f, g ed i–k agisce come membro di una banda costituitasi per esercitare sistematicamente il traffico illecito di agenti terapeutici.[^241]
 
-<sup>4</sup> Se l’autore agisce per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere. Nei casi poco gravi può essere pronunciata la multa.
+<sup>4</sup> Se l’autore agisce per negligenza, la pena è una pena pecuniaria. Nei casi poco gravi può essere pronunciata la multa.[^242]
 
-###### Art. 87 Altri reati[^204]
+###### Art. 87 Altri reati[^243]
 
 <sup>1</sup>
 
-È punito con la multa fino a 50 000 franchi chiunque intenzionalmente:[^205]
+È punito con la multa fino a 50 000 franchi chiunque intenzionalmente:[^244]
 
 - a. fabbrica, immette in commercio, importa, esporta agenti terapeutici o sostanze ausiliarie farmaceutiche che non corrispondono ai requisiti fissati nella farmacopea, o ne fa commercio all’estero;
 - b. infrange le disposizioni concernenti la pubblicità di medicamenti;
-- c.[^206] viola gli obblighi di notifica e di pubblicazione della presente legge;
+- c.[^245] viola gli obblighi di notifica, di registrazione e di pubblicazione previsti dalla presente legge;
 - d. viola obblighi di caratterizzazione, contabilità, conservazione e collaborazione;
-- e. viola l’obbligo del segreto, per quanto non siano violati gli articoli 162, 320 o 321 del Codice penale[^207];
-- f.[^208] commette un’infrazione ai sensi dell’articolo 86 capoverso 1 lettere a–g, sempre che l’infrazione concerna agenti terapeutici destinati esclusivamente a uso proprio, medicamenti in vendita libera o dispositivi medici della classe I conformemente all’allegato IX della direttiva 93/42/CEE[^209];
-- g.[^210] viola una decisione notificatagli con la comminatoria della pena prevista dal presente articolo;
-- h.[^211] viola l’obbligo di trasparenza di cui all’articolo 56.
+- e. viola l’obbligo del segreto, per quanto non siano violati gli articoli 162, 320 o 321 del Codice penale[^246];
+- f.[^247] commette un’infrazione ai sensi dell’articolo 86 capoverso 1 lettere a–g, sempre che l’infrazione concerna agenti terapeutici destinati esclusivamente a uso proprio, medicamenti in vendita libera o dispositivi medici della classe I conformemente all’allegato IX della direttiva 93/42/CEE[^248];
+- g.[^249] viola una decisione notificatagli con la comminatoria della pena prevista dal presente articolo;
+- h.[^250] viola l’obbligo di trasparenza di cui all’articolo 56.
 
-<sup>2</sup> Se nei casi di cui al capoverso 1 lettere a, b, e ed f l’autore agisce per mestiere, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.[^212]
+<sup>2</sup> Se nei casi di cui al capoverso 1 lettere a, b, e ed f l’autore agisce per mestiere, la pena è una pena pecuniaria.[^251]
 
-<sup>3</sup> Se l’autore agisce per negligenza, la pena è della multa fino a 20 000 franchi.[^213]
+<sup>3</sup> Se l’autore agisce per negligenza, la pena è della multa fino a 20 000 franchi.[^252]
 
 <sup>4</sup> Il tentativo e la complicità sono punibili.
 
@@ -1631,17 +1809,17 @@ I Cantoni adempiono i compiti di esecuzione:
 
 ###### Art. 88 Applicabilità di altre sanzioni penali
 
-Per falsificazioni, false attestazioni, conseguimento fraudolento di false attestazioni, uso di attestazioni false o non veritiere, rilascio non autorizzato di dichiarazioni di conformità, applicazione e uso non autorizzato di marchi di conformità e per vantaggi patrimoniali illeciti ai sensi degli articoli 23–29 della legge federale del 6 ottobre 1995[^214] sugli ostacoli tecnici al commercio, si applicano le pene comminate in quegli articoli.
+Per falsificazioni, false attestazioni, conseguimento fraudolento di false attestazioni, uso di attestazioni false o non veritiere, rilascio non autorizzato di dichiarazioni di conformità, applicazione e uso non autorizzato di marchi di conformità e per vantaggi patrimoniali illeciti ai sensi degli articoli 23–29 della legge federale del 6 ottobre 1995[^253] sugli ostacoli tecnici al commercio, si applicano le pene comminate in quegli articoli.
 
-###### Art. 89[^215] Infrazioni commesse nell’azienda
+###### Art. 89[^254] Infrazioni commesse nell’azienda
 
-<sup>1</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^216] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
+<sup>1</sup> Se la multa applicabile non supera i 20 000 franchi e se la determinazione delle persone punibili secondo l’articolo 6 della legge federale del 22 marzo 1974[^255] sul diritto penale amministrativo (DPA) esige provvedimenti d’inchiesta sproporzionati all’entità della pena, si può prescindere da un procedimento contro dette persone e, in loro vece, condannare al pagamento della multa l’azienda (art. 7 DPA).
 
 <sup>2</sup> Gli articoli 6 e 7 DPA si applicano anche in caso di perseguimento penale da parte di autorità cantonali.
 
-###### Art. 90[^217] Perseguimento penale
+###### Art. 90[^256] Perseguimento penale
 
-<sup>1</sup> Il perseguimento penale nell’ambito di competenza della Confederazione è condotto dall’Istituto e dall’UFSP secondo le disposizioni della DPA[^218]. Se in caso di importazione, transito ed esportazione di agenti terapeutici vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^219] sulle dogane o alla legge del 12 giugno 2009[^220] sull’IVA, le infrazioni sono perseguite e giudicate dall’AFD.
+<sup>1</sup> Il perseguimento penale nell’ambito di competenza della Confederazione è condotto dall’Istituto e dall’UFSP secondo le disposizioni della DPA[^257]. Se in caso di importazione, transito ed esportazione di agenti terapeutici vi è simultaneamente un’infrazione alla legge del 18 marzo 2005[^258] sulle dogane o alla legge del 12 giugno 2009[^259] sull’IVA, le infrazioni sono perseguite e giudicate dall’AFD.
 
 <sup>2</sup> Se in virtù della presente legge o di altre leggi federali il perseguimento penale spetta a più autorità federali, queste possono accordarsi sulla riunione del persegui-mento penale nelle mani di un’unica autorità, qualora si tratti di un’unica fattispecie o sussista uno stretto legame oggettivo.
 
@@ -1649,9 +1827,9 @@ Per falsificazioni, false attestazioni, conseguimento fraudolento di false attes
 
 <sup>4</sup> Se una causa penale relativa alla presente legge è di competenza sia federale che cantonale, le autorità competenti possono accordarsi sulla riunione dei procedimenti presso la Confederazione o il Cantone.
 
-###### Art. 90a[^221] Misure di sorveglianza segrete
+###### Art. 90a[^260] Misure di sorveglianza segrete
 
-<sup>1</sup> L’Istituto o l’AFD può ordinare misure di sorveglianza segrete secondo gli articoli 282 e 283 o 298*a*–298*d* CPP[^222].
+<sup>1</sup> L’Istituto o l’AFD può ordinare misure di sorveglianza segrete secondo gli articoli 282 e 283 o 298*a*–298*d* CPP[^261].
 
 <sup>2</sup> Una misura ordinata secondo il capoverso 1 non può protrarsi per più di 30 giorni, salva l’approvazione del direttore dell’autorità che l’ha ordinata.
 
@@ -1661,13 +1839,13 @@ Per falsificazioni, false attestazioni, conseguimento fraudolento di false attes
 
 <sup>5</sup> Nei casi di cui al capoverso 4, l’Istituto o l’AFD si rivolge, con l’accordo del Ministero pubblico della Confederazione, al giudice dei provvedimenti coercitivi. Se questi approva le misure, il Ministero pubblico della Confederazione assume il procedimento in applicazione del CPP.
 
-###### Art. 90b[^223] Reati commessi all’estero e procedimenti complessi
+###### Art. 90b[^262] Reati commessi all’estero e procedimenti complessi
 
-Se un procedimento svolto dall’Istituto o dall’AFD concerne principalmente reati commessi all’estero oppure risulta tanto complesso o oneroso che l’Istituto o l’AFD non è in grado, con i mezzi di cui dispone, di concluderlo o di concluderlo entro un termine adeguato, l’Istituto o l’AFD può sollecitare dal Ministero pubblico della Confederazione l’assunzione del procedimento. Il Ministero pubblico della Confederazione svolge il procedimento in applicazione del CPP[^224].
+Se un procedimento svolto dall’Istituto o dall’AFD concerne principalmente reati commessi all’estero oppure risulta tanto complesso o oneroso che l’Istituto o l’AFD non è in grado, con i mezzi di cui dispone, di concluderlo o di concluderlo entro un termine adeguato, l’Istituto o l’AFD può sollecitare dal Ministero pubblico della Confederazione l’assunzione del procedimento. Il Ministero pubblico della Confederazione svolge il procedimento in applicazione del CPP[^263].
 
-###### Art. 90c[^225] Coinvolgimento di terzi
+###### Art. 90c[^264] Coinvolgimento di terzi
 
-L’Istituto e l’UFSP possono incaricare specialisti indipendenti di mettere al sicuro, registrare, valutare e archiviare i dati sequestrati nell’ambito di procedimenti penali amministrativi. Nell’ambito della loro attività per l’Istituto o l’UFSP, questi specialisti hanno gli stessi obblighi del personale dell’Istituto o dell’Amministrazione federale. Le loro retribuzioni sono considerate disborsi secondo l’articolo 94 capoverso 1 DPA[^226].
+L’Istituto e l’UFSP possono incaricare specialisti indipendenti di mettere al sicuro, registrare, valutare e archiviare i dati sequestrati nell’ambito di procedimenti penali amministrativi. Nell’ambito della loro attività per l’Istituto o l’UFSP, questi specialisti hanno gli stessi obblighi del personale dell’Istituto o dell’Amministrazione federale. Le loro retribuzioni sono considerate disborsi secondo l’articolo 94 capoverso 1 DPA[^265].
 
 # Capitolo 9: Disposizioni finali
 
@@ -1685,7 +1863,7 @@ L’Istituto e l’UFSP possono incaricare specialisti indipendenti di mettere a
 
 <sup>2</sup> Il Dipartimento federale dell’interno procede alla prima nomina degli altri membri della Direzione. Il Consiglio d’Istituto conferma detta nomina conformemente all’articolo 72 lettera h, al più tardi entro un termine di 18 mesi dall’inizio dell’attività dell’Istituto.
 
-<sup>3</sup> I rapporti di servizio del personale dell’UFSP[^227] e dell’Ufficio intercantonale di controllo dei medicamenti trasferito all’Istituto sottostanno allo statuto del personale dell’Istituto a contare dall’inizio dell’attività dell’Istituto.
+<sup>3</sup> I rapporti di servizio del personale dell’UFSP[^266] e dell’Ufficio intercantonale di controllo dei medicamenti trasferito all’Istituto sottostanno allo statuto del personale dell’Istituto a contare dall’inizio dell’attività dell’Istituto.
 
 ###### Art. 93 Disavanzo della Cassa pensioni della Confederazione
 
@@ -1693,7 +1871,7 @@ Al momento dell’istituzione dell’Istituto la Confederazione assume il disava
 
 ###### Art. 94 Procedure pendenti
 
-<sup>1</sup> Le procedure pendenti dinanzi all’Ufficio della sanità pubblica, all’USAV[^228], all’Ufficio intercantonale di controllo dei medicamenti, agli organi dell’Unione intercantonale di controllo nonché dinanzi alle autorità amministrative cantonali di prima istanza all’entrata in vigore della presente legge sono concluse conformemente alle disposizioni della presente legge e da parte delle autorità competenti da essa designate.
+<sup>1</sup> Le procedure pendenti dinanzi all’Ufficio della sanità pubblica, all’USAV[^267], all’Ufficio intercantonale di controllo dei medicamenti, agli organi dell’Unione intercantonale di controllo nonché dinanzi alle autorità amministrative cantonali di prima istanza all’entrata in vigore della presente legge sono concluse conformemente alle disposizioni della presente legge e da parte delle autorità competenti da essa designate.
 
 <sup>2</sup> Gli atti di procedura delle autorità competenti prima dell’entrata in vigore della presente legge rimangono validi purché non siano contrari alle sue disposizioni materiali.
 
@@ -1703,7 +1881,7 @@ Al momento dell’istituzione dell’Istituto la Confederazione assume il disava
 
 <sup>2</sup>
 
-Le omologazioni cantonali di medicamenti rimangono valide sino al 31 dicembre 2017; i medicamenti possono essere omologati dall’Istituto entro due anni dopo la scadenza del termine transitorio.[^229] Sono fatte salve:
+Le omologazioni cantonali di medicamenti rimangono valide sino al 31 dicembre 2017; i medicamenti possono essere omologati dall’Istituto entro due anni dopo la scadenza del termine transitorio.[^268] Sono fatte salve:
 
 - a. la revoca di un’omologazione da parte del Cantone;
 - b. la sostituzione di un’omologazione cantonale mediante un’omologazione dell’Istituto sulla base di una domanda corrispondente.
@@ -1718,11 +1896,11 @@ Le omologazioni cantonali di medicamenti rimangono valide sino al 31 dicembre 20
 
 <sup>7</sup> Sono fatti salvi i provvedimenti amministrativi dell’Istituto di cui all’articolo 66.
 
-###### Art. 95a[^230] Disposizione transitoria alla modifica del 13 giugno 2008
+###### Art. 95a[^269] Disposizione transitoria alla modifica del 13 giugno 2008
 
 Per i medicamenti già omologati al momento dell’entrata in vigore della modifica del 13 giugno 2008, i termini di cui all’articolo 16*a* capoverso 1 decorrono dalla data dell’entrata in vigore della presente modifica.
 
-###### Art. 95b[^231] Disposizione transitoria della modifica del 18 marzo 2016
+###### Art. 95b[^270] Disposizione transitoria della modifica del 18 marzo 2016
 
 Fino alla completa fruibilità dell’elenco elettronico di cui all’articolo 67 capoversi 3 e 4, l’Istituto pubblica le informazioni sul medicamento sotto forma di elenco elettronico a spese dei titolari delle omologazioni. Può delegare a terzi l’elaborazione e la gestione dell’elenco elettronico.
 
@@ -1734,7 +1912,7 @@ Fino alla completa fruibilità dell’elenco elettronico di cui all’articolo 6
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^232] 1° gennaio 2002<br>art. 71 e 72: 1° ottobre 2001
+Data dell’entrata in vigore:[^271] 1° gennaio 2002<br>art. 71 e 72: 1° ottobre 2001
 
 Allegato
 
@@ -1742,245 +1920,284 @@ Allegato
 
 I
 
-La legge del 6 ottobre 1989[^233] sulla farmacopea è abrogata.
+La legge del 6 ottobre 1989[^272] sulla farmacopea è abrogata.
 
 II
 
 I seguenti testi di legge sono modificati come segue:
 
-…[^234]
+…[^273]
 
 [^1]: RS 101
 [^2]: FF 1999 2959
-[^3]: RS 812.121
-[^4]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^5]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^6]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^7]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^8]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^3]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^4]: RS 812.121
+[^5]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^6]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^7]: RS 810.21
+[^8]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^9]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^10]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^11]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^12]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^13]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^14]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
-[^15]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^14]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^15]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^16]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^17]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^18]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^19]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^20]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^21]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^22]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^23]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^24]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^25]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^26]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^27]: Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^18]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^19]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
+[^20]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^21]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^22]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^23]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^24]: Introdotta dal n. I della LF del 18 mar. 2016 (RU 2017 2745; FF 2013 1). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^25]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^26]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^27]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^28]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^29]: Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2011 (RU 2008 4873, 2010 4027; FF 2007 2181).
-[^30]: Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
-[^31]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2745; FF 2013 1).
-[^32]: Introdotto dal n. I della LF del 13 giu. 2008 (RU 2008 4873, 2010 4027; FF 2007 2181). Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^33]: Introdotto dal n. I della LF del 13 giu. 2008 (RU 2008 4873, 2010 4027; FF 2007 2181). Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^34]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^35]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^36]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^37]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^38]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^39]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^29]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^30]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^31]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^32]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^33]: Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^34]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^35]: Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2011 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^36]: Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^37]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2745; FF 2013 1).
+[^38]: Introdotto dal n. I della LF del 13 giu. 2008 (RU 2008 4873, 2010 4027; FF 2007 2181). Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^39]: Introdotto dal n. I della LF del 13 giu. 2008 (RU 2008 4873, 2010 4027; FF 2007 2181). Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^40]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^41]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^41]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^42]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^43]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^43]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^44]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^45]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^46]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^47]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^48]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^49]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^50]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^51]: Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
-[^52]: Abrogato dal n. II della LF del 19 dic. 2008, con effetto dal 1° lug. 2007 (RU 2009 2615; FF 2008 247).
-[^53]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^54]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^55]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^56]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^57]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^58]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^59]: Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^46]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^47]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^48]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^49]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^50]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^51]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^52]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^53]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^54]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^55]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^56]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^57]: Nuovo testo giusta il n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^58]: Abrogato dal n. II della LF del 19 dic. 2008, con effetto dal 1° lug. 2007 (RU 2009 2615; FF 2008 247).
+[^59]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^60]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^61]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^62]: RS 232.14
-[^63]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^64]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^65]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^66]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^67]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^68]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^69]: Nuovo testo giusta l’all. n. 17 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^62]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^63]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^64]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^65]: Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^66]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^67]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^68]: RS 232.14
+[^69]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^70]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^71]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^72]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^73]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^74]: RU 2012 3743
-[^75]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^76]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^71]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^72]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^73]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^74]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^75]: Nuovo testo giusta l’all. n. 17 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^76]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^77]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^78]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^79]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^80]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^81]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^78]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^79]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^80]: RU 2012 3743
+[^81]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^82]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^83]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^84]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^84]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^85]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^86]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^87]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019, la lett. a entra in vigore il 1° gen. 2020 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^88]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^89]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^90]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^91]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^87]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^88]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^89]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^90]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^91]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^92]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^93]: RS 812.121
-[^94]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1).
-[^95]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^96]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^97]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^98]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
-[^99]: Attualmente: Segreteria di Stato dell’economia.
-[^100]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2020 (RU 2020 2961; FF 2019 1).
-[^101]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^102]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
-[^103]: RS 810.30
-[^104]: RS 810.30
-[^105]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^106]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1
-[^107]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1
-[^108]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1
-[^109]: Abrogato dall’all. n. 6 della LF del 30 set. 2011 sulla ricerca umana, con effetto dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
-[^110]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^111]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^112]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^113]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
-[^114]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
-[^115]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^116]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^117]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^93]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019, la lett. a entra in vigore il 1° gen. 2020 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^94]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^95]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^96]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^97]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^98]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^99]: RS 812.121
+[^100]: Abrogato dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1).
+[^101]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^102]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^103]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^104]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
+[^105]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^106]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^107]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^108]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^109]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^110]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^111]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° ago. 2020 (RU 2020 2961; FF 2019 1).
+[^112]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^113]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^114]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^115]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^116]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^117]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^118]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^119]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^120]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^121]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^122]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^123]: RS 235.1
-[^124]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^125]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^126]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^127]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^128]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^129]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^130]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^131]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2745; FF 2013 1).
-[^132]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^133]: RS 811.11
-[^134]: RS 910.1
-[^135]: RS 811.11
-[^136]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^137]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^119]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^120]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^121]: Nuovo testo giusta l’all. n. 6 della LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^122]: RS 810.30
+[^123]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^124]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^125]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^126]: Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^127]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^128]: Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^129]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^130]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^131]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^132]: RS 810.30
+[^133]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1
+[^134]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1
+[^135]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1
+[^136]: Abrogato dall’all. n. 6 della LF del 30 set. 2011 sulla ricerca umana, con effetto dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^137]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^138]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^139]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^140]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^141]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^140]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
+[^141]: Rettificato dalla Commissione di redazione dell’AF (art. 33 LREC; RU 1974 1051).
 [^142]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^143]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^144]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^145]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^143]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^144]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^145]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^146]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^147]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^148]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^149]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^150]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^151]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^152]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^153]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^147]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^148]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^149]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^150]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^151]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^152]: RS 235.1
+[^153]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^154]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^155]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^156]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^157]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2745; FF 2013 1).
-[^158]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^159]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^160]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^161]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^155]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^156]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2745; FF 2013 1).
+[^157]: Per. introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^158]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^159]: RS 811.11
+[^160]: RS 910.1
+[^161]: RS 811.11
 [^162]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^163]: RS 0.812.41; FF 2017 2797
-[^164]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^163]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^164]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^165]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^166]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^167]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^168]: RS 311.0
+[^167]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^168]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^169]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^170]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^170]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^171]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^172]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^173]: RS 220
+[^172]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^173]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^174]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^175]: RS 220
-[^176]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^177]: RS 172.220.1
+[^175]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^176]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^177]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^178]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^179]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^180]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2797).
-[^181]: RS 312.0
-[^182]: Nuovo testo giusta l’all. n. 3 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
-[^183]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^184]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^180]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^181]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^182]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^183]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2017 2745; FF 2013 1).
+[^184]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
 [^185]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^186]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^187]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^188]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^189]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^190]: RS 170.32
-[^191]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^192]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2020 (RU 2017 2745, 2019 1393; FF 2013 1).
-[^193]: Abrogata dall’all. n. 89 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^194]: RS 172.021
-[^195]: RS 173.32
-[^196]: RS 173.110
-[^197]: Nuovo testo giusta l’all. n. 89 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^198]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^199]: Nuovo testo giusta il n. I 12 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
-[^200]: RS 810.30
-[^201]: Introdotto dall’all. n. 6 della LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
-[^202]: Abrogato dall’all. n. 89 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^203]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019, la lett. h del cpv. 1 entra in vigore il 1° gen. 2020 (RU 2017 2745, 2018 3575, 2019 1393; FF 2013 1).
-[^204]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^205]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^206]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^207]: RS 311.0
-[^208]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^209]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^186]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^187]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^188]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^189]: RS 0.812.41; FF 2017 2797
+[^190]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^191]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^192]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^193]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^194]: RS 311.0
+[^195]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^196]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^197]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^198]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^199]: RS 220
+[^200]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^201]: RS 220
+[^202]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^203]: RS 172.220.1
+[^204]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^205]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^206]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2797).
+[^207]: RS 312.0
+[^208]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^209]: Nuovo testo giusta l’all. n. 3 della LF del 14 dic. 2012, in vigore dal 1° lug. 2013 (RU 2013 1493; FF 2011 5959).
 [^210]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^211]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^212]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^213]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^214]: RS 946.51
+[^211]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^212]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^213]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^214]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
 [^215]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^216]: RS 313.0
-[^217]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2797).
-[^218]: RS 313.0
-[^219]: RS 631.0
-[^220]: RS 641.20
-[^221]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^222]: RS 312.0
-[^223]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^224]: RS 312.0
-[^225]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
-[^226]: RS 313.0
-[^227]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1). Di detta mod. è tenuto conto in tutto il presente testo.
-[^228]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1). Di detta mod. è tenuto conto in tutto il presente testo.
-[^229]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4137; FF 2013 2737 2745).
-[^230]: Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
-[^231]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
-[^232]: DCF del 28 set. 2001.
-[^233]: [RU 1990 570]
-[^234]: Le mod. possono essere consultate alla RU 2001 2790.
+[^216]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^217]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^218]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^219]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^220]: RS 170.32
+[^221]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^222]: Nuovo testo giusta il n. III della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^223]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^224]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^225]: Abrogata dall’all. n. 89 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^226]: RS 172.021
+[^227]: RS 173.32
+[^228]: RS 173.110
+[^229]: Nuovo testo giusta l’all. n. 89 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^230]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^231]: Nuovo testo giusta il n. I 12 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
+[^232]: RS 810.30
+[^233]: Introdotto dall’all. n. 6 della LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^234]: Abrogato dall’all. n. 89 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^235]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019, la lett. h del cpv. 1 entra in vigore il 1° gen. 2020 (RU 2017 2745, 2018 3575, 2019 1393; FF 2013 1).
+[^236]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^237]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^238]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^239]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^240]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^241]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^242]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^243]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^244]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^245]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^246]: RS 311.0
+[^247]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^248]: Direttiva 93/42/CEE del Consiglio, del 14 giugno 1993, concernente i dispositivi medici, GU L 169 del 12.7.1993, pag. 1; modificata da ultimo dalla direttiva 2007/47/CE, GU L 247 del 21.9.2007, pag. 21.
+[^249]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^250]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^251]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 26 mag. 2021 (RU 2020 2961; FF 2019 1).
+[^252]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^253]: RS 946.51
+[^254]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^255]: RS 313.0
+[^256]: Nuovo testo giusta l’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2797).
+[^257]: RS 313.0
+[^258]: RS 631.0
+[^259]: RS 641.20
+[^260]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^261]: RS 312.0
+[^262]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^263]: RS 312.0
+[^264]: Introdotto dall’all. n. 2 del DF del 29 set. 2017 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 4771; FF 2017 2749).
+[^265]: RS 313.0
+[^266]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1). Di detta mod. è tenuto conto in tutto il presente testo.
+[^267]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1). Di detta mod. è tenuto conto in tutto il presente testo.
+[^268]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2014 (RU 2013 4137; FF 2013 2737 2745).
+[^269]: Introdotto dal n. I della LF del 13 giu. 2008, in vigore dal 1° ott. 2010 (RU 2008 4873, 2010 4027; FF 2007 2181).
+[^270]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2019 (RU 2017 2745, 2018 3575; FF 2013 1).
+[^271]: DCF del 28 set. 2001.
+[^272]: [RU 1990 570]
+[^273]: Le mod. possono essere consultate alla RU 2001 2790.
