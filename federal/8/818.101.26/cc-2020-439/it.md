@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2021-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210513/it/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210513-it-xml-1.xml"
+version: "2021-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210527/it/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210527-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti per combattere l’epidemia di COVID-19 nella sit
 
 (Ordinanza COVID-19 situazione particolare)
 
-del 19 giugno 2020 (Stato 13 maggio 2021)
+del 19 giugno 2020 (Stato 27 maggio 2021) (Stato 27 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -180,7 +180,7 @@ Al piano di protezione si applicano le seguenti prescrizioni:
 - c. deve prevedere provvedimenti che limitino l’accesso alla struttura o alla manifestazione in modo da garantire il rispetto della distanza obbligatoria. La prescrizione non si applica all’accesso ai veicoli dei trasporti pubblici;
 - d. se sono presenti persone esentate dall’obbligo della mascherina facciale in virtù dell’articolo 3*b* capoverso 2 o dell’articolo 6*e* o 6*f*, deve essere mantenuta la distanza obbligatoria o devono essere adottate ulteriori misure di protezione idonee, quale l’installazione di barriere efficaci. Se a causa del tipo di attività o delle circostanze locali questo non è possibile, occorre prevedere la registrazione dei dati di contatto delle persone presenti secondo l’articolo 5.[^32]
 
-<sup>3</sup> Le prescrizioni di cui al capoverso 2 sono precisate nell’allegato 1. Il Dipartimento federale dell’interno (DFI) le aggiorna d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) in base allo stato attuale della scienza.
+<sup>3</sup> Le prescrizioni secondo il capoverso 2 sono precisate nellʼallegato 1.[^33]
 
 <sup>4</sup> Nel piano di protezione deve essere designata una persona responsabile dell’attuazione del piano e dei contatti con le autorità competenti.
 
@@ -188,11 +188,11 @@ Al piano di protezione si applicano le seguenti prescrizioni:
 
 <sup>1</sup> In caso di registrazione dei dati di contatto secondo il numero 4 dell’allegato 1, le persone interessate devono essere informate in merito alla registrazione e all’impiego dei dati. Se i dati di contatto sono già disponibili, segnatamente negli istituti di formazione o in occasione di eventi privati, occorre informare in merito all’impiego.
 
-<sup>2</sup> Su richiesta, i dati di contatto devono essere trasmessi senza indugio in forma elettronica ai servizi cantonali competenti per l’identificazione e l’informazione delle persone sospette contagiate conformemente all’articolo 33 LEp.[^33]
+<sup>2</sup> Su richiesta, i dati di contatto devono essere trasmessi senza indugio in forma elettronica ai servizi cantonali competenti per l’identificazione e l’informazione delle persone sospette contagiate conformemente all’articolo 33 LEp.[^34]
 
 <sup>3</sup> I dati di contatto rilevati non possono essere trattati per nessun altro scopo e devono essere conservati fino a 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura e in seguito immediatamente cancellati.
 
-###### Art. 5a[^34] Disposizioni particolari per le strutture della ristorazione, i bar, i club, le discoteche e le sale da ballo
+###### Art. 5a[^35] Disposizioni particolari per le strutture della ristorazione, i bar, i club, le discoteche e le sale da ballo
 
 <sup>1</sup> L’esercizio di strutture della ristorazione, bar, club, discoteche e sale da ballo è vietato.
 
@@ -235,9 +235,9 @@ Vigono i seguenti orari di apertura:
 
 ###### Art. 5a<sup>bis</sup>
 
-###### Art. 5b e 5c[^35]
+###### Art. 5b e 5c[^36]
 
-###### Art. 5d[^36] Disposizioni particolari per le strutture culturali, ricreative, per il tempo libero e sportive
+###### Art. 5d[^37] Disposizioni particolari per le strutture culturali, ricreative, per il tempo libero e sportive
 
 <sup>1</sup>
 
@@ -248,13 +248,13 @@ I luoghi chiusi accessibili al pubblico di strutture culturali, ricreative, per 
 
 <sup>2</sup> I luoghi chiusi di strutture chiuse secondo il capoverso 1 necessari per l’utilizzazione delle aree esterne, segnatamente le aree di entrata, gli impianti sanitari e gli spogliatoi, possono essere tenuti aperti.
 
-###### Art. 5e e 5f [^37]
+###### Art. 5e e 5f [^38]
 
-###### Art. 6[^38] Disposizioni particolari per le manifestazioni e le fiere
+###### Art. 6[^39] Disposizioni particolari per le manifestazioni e le fiere
 
 <sup>1</sup>
 
-Lo svolgimento di manifestazioni con più di 15 partecipanti è vietato. Questa restrizione non vige per:[^39]
+Lo svolgimento di manifestazioni con più di 15 partecipanti è vietato. Questa restrizione non vige per:[^40]
 
 - a. le manifestazioni secondo l’articolo 6*c*;
 - b. le manifestazioni per la formazione dell’opinione politica con fino a 50 persone;
@@ -262,27 +262,139 @@ Lo svolgimento di manifestazioni con più di 15 partecipanti è vietato. Questa 
 - d. le manifestazioni religiose con fino a 50 persone;
 - e. i funerali nella cerchia familiare e degli amici stretti;
 - f. le manifestazioni nel settore della formazione ammesse secondo l’articolo 6*d*;
-- g.[^40] le manifestazioni nel settore dello sport e della cultura secondo gli articoli 6*e* capoverso 1 e 6*f* capoversi 2 e 3;
-- h.[^41] le manifestazioni nel quadro di attività ammesse secondo l’articolo 6*g*;
-- i.[^42] le manifestazioni in presenza di pubblico secondo il capoverso 1<sup>bis</sup>.
+- g.[^41] le manifestazioni nel settore dello sport e della cultura secondo gli articoli 6*e* capoverso 1 e 6*f* capoversi 2 e 3;
+- h.[^42] le manifestazioni nel quadro di attività ammesse secondo l’articolo 6*g*;
+- i.[^43] le manifestazioni in presenza di pubblico secondo il capoverso 1<sup>bis</sup>;
+- j.[^44] le grandi manifestazioni secondo l’articolo 6*a*e i progetti pilota per grandi manifestazioni secondo l’articolo 6*b*<sup>quater</sup>.
 
 <sup>1bis</sup>
 
-Alle manifestazioni in presenza di pubblico si applica quanto segue:
+Per le manifestazioni in presenza di pubblico, tranne che per le grandi manifestazioni di cui all’articolo 6*a*e per i progetti pilota per lo svolgimento di grandi manifestazioni di cui allʼarticolo 6*b*<sup>quater</sup>, vige quanto segue:[^45]
 
 - a. alle manifestazioni in luoghi chiusi sono ammesse come pubblico (visitatori) al massimo 50 persone, a quelle in aree esterne al massimo 100;
 - b. può essere occupato al massimo un terzo dei posti a sedere disponibili per i visitatori;
 - c. per i visitatori vige l’obbligo di stare seduti durante l’intera manifestazione, comprese le pause, salvo nei casi in cui vi siano validi motivi per alzarsi; i posti a sedere devono essere attribuiti ai singoli visitatori;
 - d. l’esercizio di strutture della ristorazione, comprese le strutture take-away, è vietato;
-- e. la consumazione di cibi e bevande è vietata.[^43]
+- e. la consumazione di cibi e bevande è vietata.[^46]
 
-<sup>2</sup> Alle manifestazioni nella cerchia familiare e di amici (manifestazioni private) che non si svolgono in strutture accessibili al pubblico possono partecipare al massimo 10 persone nei luoghi chiusi e al massimo 15 persone nelle aree esterne. Si applica unicamente l’articolo 3; non vige l’obbligo di elaborare e attuare un piano di protezione.[^44]
+<sup>2</sup> Alle manifestazioni nella cerchia familiare e di amici (manifestazioni private) che non si svolgono in strutture accessibili al pubblico possono partecipare al massimo 10 persone nei luoghi chiusi e al massimo 15 persone nelle aree esterne. Si applica unicamente l’articolo 3; non vige l’obbligo di elaborare e attuare un piano di protezione.[^47]
 
-<sup>3</sup> Lo svolgimento di fiere in luoghi chiusi è vietato.
+<sup>3</sup> Lo svolgimento di fiere in luoghi chiusi è vietato. Sono fatte salve le fiere specialistiche e quelle aperte al pubblico secondo l’articolo 6*b*<sup>quinquies</sup>.[^48]
 
-###### Art. 6a e 6b[^45]
+###### Art. 6a[^49] Disposizioni particolari per le grandi manifestazioni: autorizzazione
 
-###### Art. 6c[^46] Disposizioni particolari per le assemblee di enti politici, le manifestazioni politiche e della società civile e la raccolta di firme
+<sup>1</sup> Le manifestazioni con più di 1000 persone, siano esse visitatori o partecipanti (grandi manifestazioni), sono ammesse a partire dal 1° luglio 2021 se l’autorità cantonale competente rilascia all’organizzatore un’autorizzazione per lo svolgimento.
+
+<sup>2</sup>
+
+L’autorizzazione è rilasciata se:
+
+- a. si può presumere che la situazione epidemiologica nel Cantone o nella regione interessata permetterà lo svolgimento;
+- b.
+  si può presumere che al momento dello svolgimento della manifestazione il Cantone disporrà delle capacità necessarie per:
+  - 1.[^50] identificare e informare le persone sospette contagiate secondo l’articolo 33 LEp,
+  - 2. garantire un’assistenza sanitaria senza restrizioni sia ai pazienti <br> COVID-19 sia agli altri pazienti; questo significa che possono essere eseguiti anche interventi non urgenti dal punto di vista medico;
+- c. l’organizzatore presenta un piano di protezione secondo l’articolo 4 basato su unʼanalisi dei rischi della grande manifestazione che intende organizzare, che preveda le misure di protezione di cui agli articoli 6*b* e 6*b*<sup>bis</sup> o 6*b*<sup>ter</sup>.
+
+<sup>3</sup> Se una grande manifestazione si svolge in due o più Cantoni, è richiesta l’autorizzazione di ciascun Cantone. I Cantoni coordinano tra di loro le procedure.
+
+<sup>4</sup> Chi intende svolgere più manifestazioni dello stesso tipo nella stessa struttura può farne richiesta in un’unica domanda.
+
+<sup>5</sup>
+
+Il Cantone revoca un’autorizzazione o emana ulteriori restrizioni se:
+
+- a. la situazione epidemiologica peggiora a tal punto che lo svolgimento della manifestazione non è più possibile, segnatamente perché le capacità necessarie secondo il capoverso 2 lettera b non possono più essere garantite; oppure
+- b. un organizzatore non ha rispettato le misure previste nel piano di protezione in una manifestazione già svolta e non può garantirne il rispetto in futuro.
+
+###### Art. 6b[^51] Disposizioni particolari per grandi manifestazioni: misure di protezione generali
+
+<sup>1</sup>
+
+L’accesso a una grande manifestazione è limitato alle seguenti persone a partire dai 16 anni che:
+
+- a. possono provare di essere state vaccinate contro il COVID-19 con un vaccino secondo l’allegato 2; il tempo che può essere trascorso dalla vaccinazione è stabilito nell’allegato 2;
+- b. possono provare di essere state contagiate dal SARS-CoV-2 e sono considerate guarite; il tempo che può essere trascorso dalla guarigione è stabilito nell’allegato 2;
+- c.
+  si sono sottoposte a uno dei test per il COVID-19 seguenti e possono presentare un risultato negativo:
+  - 1. un’analisi di biologia molecolare per il SARS-CoV-2 eseguita non più di 72 ore prima dell’inizio della manifestazione,
+  - 2. un test rapido per il SARS-CoV-2 secondo lo standard diagnostico, eseguito non più di 24 ore prima dell’inizio della manifestazione.
+
+<sup>2</sup> I Cantoni possono accordare deroghe localmente limitate alle prescrizioni di cui al capoverso 1 per manifestazioni all’aperto che si svolgono su percorsi più lunghi o su percorsi in terreno aperto, se le peculiarità locali non permettono controlli all’ingresso.
+
+<sup>3</sup> L’esercizio di strutture della ristorazione è retto dall’articolo 5*a*.
+
+<sup>4</sup> L’obbligo di portare una mascherina facciale è retto dall’articolo 3*b*. Per le manifestazioni allʼaperto, oltre alle deroghe di cui all’articolo 3*b* capoverso 2, sono esentati dall’obbligo anche i visitatori seduti al loro posto.
+
+<sup>5</sup> L’autorità competente per il rilascio dell’autorizzazione può prevedere deroghe alle restrizioni per le attività sportive secondo l’articolo 6*e* capoverso 1 lettera b e culturali secondo secondo l’articolo 6*f* capoversi 2 lettera c e 3, se il piano di protezione contempla misure di protezione specifiche.
+
+<sup>6</sup> Le misure di protezione sono precisate nell’allegato 3.
+
+###### Art. 6b<sup>bis</sup>[^52] Disposizioni particolari per grandi manifestazioni: prescrizioni supplementari per manifestazioni tra il 1° luglio e il 19 agosto 2021
+
+<sup>1</sup>
+
+Oltre alle prescrizioni di cui all’articolo 6*b*, alle grandi manifestazioni svolte tra il 1° luglio e il 19 agosto 2021 si applica quanto segue:
+
+- a. il numero di persone, visitatori o partecipanti, è limitato a 3000;
+- b. per le manifestazioni in presenza di pubblico all’aperto il numero è limitato a 5000 persone, se al pubblico sono messi a disposizione soltanto posti a sedere;
+- c. l’autorità competente per il rilascio dell’autorizzazione può accordare deroghe al numero massimo di persone di cui alle lettere a e b per manifestazioni che si svolgono su percorsi più lunghi o su percorsi in terreno aperto, se le peculiarità locali non permettono sbarramenti;
+- d. nel settore destinato agli spettatori vige l’obbligo di stare seduti; sono possibili deroghe per i settori destinati agli spettatori lungo percorsi o in terreno aperto e per manifestazioni all’aperto che solitamente si svolgono senza posti a sedere;
+- e. l’autorità competente per il rilascio dell’autorizzazione stabilisce, tenendo conto delle peculiarità locali e del piano di protezione, l’occupazione massima dei posti disponibili nella struttura. Questo valore non può superare i due terzi dei posti a sedere e la metà dei posti in piedi disponibili per gli spettatori;
+- f. la consumazione di cibi e bevande al di fuori delle strutture della ristorazione è ammessa soltanto al posto a sedere.
+
+<sup>2</sup> Sono inoltre applicabili le prescrizioni supplementari di cui allʼallegato 3 numero 2.
+
+###### Art. 6b<sup>ter</sup>[^53] Disposizioni particolari per grandi manifestazioni: prescrizioni supplementari per manifestazioni dal 20 agosto 2021
+
+Oltre alle prescrizioni di cui all’articolo 6*b*, alle grandi manifestazioni svolte a partire dal 20 agosto 2021 si applica quanto segue:
+
+- a. il numero di persone, visitatori o partecipanti, è limitato a 10 000;
+- b. l’autorità competente per il rilascio dell’autorizzazione può accordare deroghe al numero massimo di persone di cui alla lettera a per manifestazioni che si svolgono su percorsi più lunghi o su percorsi in terreno aperto, se le peculiarità locali non permettono sbarramenti;
+- c. per le manifestazioni in presenza di pubblico all’aperto in cui sono messi a disposizione del pubblico soltanto posti a sedere non vige alcuna limitazione del numero di persone.
+
+###### Art. 6b<sup>quater</sup>[^54] Progetti pilota per lo svolgimento di grandi manifestazioni
+
+<sup>1</sup> Al fine di testare modelli per lo svolgimento sicuro e fattibile di grandi manifestazioni, l’autorità cantonale competente può autorizzare appositi progetti pilota svolti tra il 1° e il 30 giugno 2021.
+
+<sup>2</sup> Ciascun Cantone può autorizzare al massimo cinque progetti pilota tenendo conto dei diversi tipi di manifestazione.
+
+<sup>3</sup> I progetti pilota devono essere svolti con almeno 300 e al massimo 600 persone, visitatori o partecipanti, in luoghi chiusi e al massimo 1000 persone, visitatori o partecipanti, all’aperto. Si applicano inoltre le misure di protezione e le prescrizioni di cui agli articoli 6*b*e 6*b*<sup>bis</sup>.
+
+<sup>4</sup>
+
+L’autorizzazione può essere rilasciata soltanto se:
+
+- a. sono adempiute le condizioni di cui all’articolo 6*a* capoverso 2 lettere a e b;
+- b. l’organizzatore presenta un piano di protezione secondo l’articolo 4 e l’allegato 3 numeri 1 e 2 basato su un’analisi dei rischi della manifestazione che intende organizzare e suscettibile di permettere l’acquisizione di conoscenze sullo svolgimento pratico di grandi manifestazioni dello stesso tipo;
+- c. l’organizzatore prevede una valutazione dello svolgimento della manifestazione.
+
+<sup>5</sup>
+
+Per raggiungere lʼobiettivo di cui al capoverso 1, la valutazione deve fornire in particolare informazioni sui seguenti punti:
+
+- a. esperienze sul controllo all’ingresso, in particolare sulla sua organizzazione, sulle offerte di test sul posto e sul loro utilizzo, sul numero di persone cui ha dovuto essere rifiutato l’ingresso e sui motivi del rifiuto nonché sulle possibilità di miglioramento;
+- b. esperienza sullʼattuazione del piano di protezione, in particolare sullʼincanalamento dei flussi di persone, l’osservanza delle prescrizioni da parte dei visitatori e dei partecipanti, la praticabilità delle prescrizioni e le possibilità di miglioramento.
+
+<sup>6</sup> L’organizzatore presenta i risultati della valutazione all’autorità competente per il rilascio dell’autorizzazione nonché, allegando lʼautorizzazione cantonale e il piano di protezione attuato, all’UFSP entro dieci giorni dalla conclusione della manifestazione.
+
+<sup>7</sup> La revoca di un’autorizzazione o l’emanazione di ulteriori restrizioni sono rette dall’articolo 6*a* capoverso 5.
+
+<sup>8</sup> Il Cantone informa l’UFSP del rilascio o della revoca di un’autorizzazione.
+
+###### Art. 6b<sup>quinquies</sup>[^55] Disposizioni particolari per le grandi fiere specialistiche e le grandi fiere aperte al pubblico
+
+<sup>1</sup> Le grandi fiere specialistiche e le grandi fiere aperte al pubblico con più di 1000 visitatori sono ammesse dal 1° luglio 2021, se l’autorità cantonale competente rilascia all’organizzatore un’autorizzazione per lo svolgimento. Si applicano le condizioni di autorizzazione e di revoca di cui all’articolo 6*a* capoversi 2, 4 e 5.
+
+<sup>2</sup>
+
+Alle fiere specialistiche e a quelle aperte al pubblico si applica inoltre quanto segue:
+
+- a. se l’accesso è limitato alle persone vaccinate o guarite o alle persone risultate negative al test secondo l’articolo 6*b* capoverso 1, il numero di persone presenti deve essere limitato in modo che per ogni persona sia disponibile una superficie minima secondo l’allegato 3 numero 3.2; ai controlli si applica l’allegato 3 numero 3.1;
+- b. se l’accesso è aperto anche a persone che non soddisfano le condizioni di cui all’articolo 6*b* capoverso 1, il numero di persone presenti è limitato secondo l’allegato 3 numero 3.3;
+- c. l’obbligo di portare una mascherina facciale è retto dall’articolo 3*b*.
+
+###### Art. 6c[^56] Disposizioni particolari per le assemblee di enti politici, le manifestazioni politiche e della società civile e la raccolta di firme
 
 <sup>1</sup>
 
@@ -290,11 +402,13 @@ Le seguenti manifestazioni non sono soggette ad alcuna limitazione del numero di
 
 - a. le assemblee degli organi legislativi federali, cantonali e comunali;
 - b. le assemblee inderogabili di enti di diritto pubblico;
-- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^47] sullo Stato ospite.
+- c. le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 2007[^57] sullo Stato ospite.
 
 <sup>2</sup> Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono applicabili gli articoli 4–6. I partecipanti devono portare una mascherina facciale; si applicano tuttavia le deroghe di cui all’articolo 3*b* capoverso 2 lettere a e b.
 
-###### Art. 6d[^48] Disposizioni particolari per gli istituti di formazione
+<sup>3</sup> Alle manifestazioni di cui ai capoversi 1 e 2 non si applicano gli articoli 6*a*–6*b*<sup>quater</sup>.[^58]
+
+###### Art. 6d[^59] Disposizioni particolari per gli istituti di formazione
 
 <sup>1</sup>
 
@@ -320,7 +434,7 @@ Per le attività presenziali al di fuori della scuola dell’obbligo vige l’ob
 - a. alle persone di cui all’articolo 3*b* capoverso 2 lettera b;
 - b. alle situazioni in cui portare la mascherina complica notevolmente lo svolgimento della lezione.
 
-###### Art. 6e[^49] Disposizioni particolari per il settore dello sport
+###### Art. 6e[^60] Disposizioni particolari per il settore dello sport
 
 <sup>1</sup>
 
@@ -339,7 +453,7 @@ Sono ammesse le seguenti attività sportive:
 
 <sup>2</sup> Per le attività sportive in gruppi fino a cinque persone di cui al capoverso 1 lettere a e b non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
 
-###### Art. 6f [^50] Disposizioni particolari per il settore culturale
+###### Art. 6f [^61] Disposizioni particolari per il settore culturale
 
 <sup>1</sup> Per l’esercizio di musei, biblioteche, archivi e istituzioni culturali analoghe vigono unicamente l’obbligo di elaborare un piano di protezione secondo l’articolo 4 e le prescrizioni di cui all’articolo 5*d**d* capoverso 1.
 
@@ -361,7 +475,7 @@ Nel settore culturale professionale sono ammesse tutte le attività di artisti o
 
 <sup>4</sup> Per le manifestazioni di cui al capoverso 2 lettere a, c e d in gruppi fino a cinque persone non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
 
-###### Art. 6g[^51] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
+###### Art. 6g[^62] Disposizioni particolari per l’animazione socioculturale dell’infanzia e della gioventù
 
 <sup>1</sup>
 
@@ -379,17 +493,17 @@ Le attività di organizzazioni o istituzioni di animazione socioculturale dell�
 
 <sup>1</sup>
 
-L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 6–6*f* se:[^52]
+L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 6 e 6*c*–6*f*, se:[^63]
 
 - a. lo impongono interessi pubblici preponderanti;
-- a<sup>bis</sup>.[^53] nel Cantone o nella regione interessata la situazione epidemiologica lo consente in base agli indicatori di cui all’articolo 8 capoverso 1 lettera a; e
-- b.[^54] l’organizzatore o il gestore presenta un piano di protezione secondo l’articolo 4, che comprenda misure specifiche per impedire la diffusione del COVID-19 e interrompere le catene di trasmissione.
+- a<sup>bis</sup>.[^64] nel Cantone o nella regione interessata la situazione epidemiologica lo consente in base agli indicatori di cui all’articolo 8 capoverso 1 lettera a; e
+- b.[^65] l’organizzatore o il gestore presenta un piano di protezione secondo l’articolo 4, che comprenda misure specifiche per impedire la diffusione del COVID-19 e interrompere le catene di trasmissione.
 
-<sup>2</sup> a <sup>5</sup>...[^55]
+<sup>2</sup> a <sup>5</sup>...[^66]
 
-<sup>6</sup> ...[^56]
+<sup>6</sup> ...[^67]
 
-###### Art. 8[^57] Provvedimenti supplementari dei Cantoni
+###### Art. 8[^68] Provvedimenti supplementari dei Cantoni
 
 <sup>1</sup>
 
@@ -418,11 +532,11 @@ I gestori e gli organizzatori devono:
 - a. su richiesta, presentare il loro piano di protezione alle autorità cantonali competenti;
 - b. concedere alle autorità cantonali competenti l’accesso alle strutture e alle manifestazioni.
 
-<sup>1bis</sup> Le autorità cantonali competenti controllano regolarmente il rispetto dei piani di protezione.[^58]
+<sup>1bis</sup> Le autorità cantonali competenti controllano regolarmente il rispetto dei piani di protezione.[^69]
 
-<sup>2</sup> Se constatano che non è disponibile un piano di protezione adeguato oppure che il piano non è rispettato o è rispettato soltanto parzialmente, prendono immediatamente i provvedimenti opportuni. Possono emettere ingiunzioni, chiudere strutture oppure vietare o disperdere manifestazioni.[^59]
+<sup>2</sup> Se constatano che non è disponibile un piano di protezione adeguato oppure che il piano non è rispettato o è rispettato soltanto parzialmente, prendono immediatamente i provvedimenti opportuni. Possono emettere ingiunzioni, chiudere strutture oppure vietare o disperdere manifestazioni.[^70]
 
-<sup>3</sup> ...[^60]
+<sup>3</sup> ...[^71]
 
 # Sezione 4: Provvedimenti di protezione dei lavoratori
 
@@ -432,21 +546,21 @@ I gestori e gli organizzatori devono:
 
 <sup>1bis</sup>
 
-Nei locali chiusi, inclusi i veicoli, in cui è presente più di una persona tutte le persone devono portare una mascherina facciale. Quest’obbligo non vige per:[^61]
+Nei locali chiusi, inclusi i veicoli, in cui è presente più di una persona tutte le persone devono portare una mascherina facciale. Quest’obbligo non vige per:[^72]
 
-- a.[^62] ...
+- a.[^73] ...
 - b. le attività per le quali, per motivi di sicurezza o a causa della natura dell’attività, non può essere portata una mascherina;
-- c.[^63] le persone che secondo l’articolo 3*b* capoverso 2 sono esentate dall’obbligo di portare una mascherina facciale.[^64]
+- c.[^74] le persone che secondo l’articolo 3*b* capoverso 2 sono esentate dall’obbligo di portare una mascherina facciale.[^75]
 
-<sup>2</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine all’esterno.[^65]
+<sup>2</sup> I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP (sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine all’esterno.[^76]
 
-<sup>3</sup> Qualora per la natura dell’attività ciò sia possibile e attuabile senza un onere sproporzionato, i datori di lavoro provvedono affinché i lavoratori adempiano da casa i loro obblighi lavorativi. Adottano provvedimenti organizzativi e tecnici idonei a tal fine. Per l’adempimento da casa dei loro obblighi lavorativi in virtù di tale disposizione, ai lavoratori non è dovuta alcuna indennità per spese.[^66]
+<sup>3</sup> Qualora per la natura dell’attività ciò sia possibile e attuabile senza un onere sproporzionato, i datori di lavoro provvedono affinché i lavoratori adempiano da casa i loro obblighi lavorativi. Adottano provvedimenti organizzativi e tecnici idonei a tal fine. Per l’adempimento da casa dei loro obblighi lavorativi in virtù di tale disposizione, ai lavoratori non è dovuta alcuna indennità per spese.[^77]
 
-<sup>4</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^67].[^68]
+<sup>4</sup> Alla protezione dei lavoratori particolarmente a rischio si applica inoltre l’articolo 27*a* dell’ordinanza 3 COVID-19 del 19 giugno 2020[^78].[^79]
 
 ###### Art. 11 Esecuzione, controlli e obblighi di collaborazione
 
-<sup>1</sup> In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^69] sul lavoro, l’esecuzione dell’articolo 10 compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^70] sull’assicurazione contro gli infortuni.
+<sup>1</sup> In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6 della legge del 13 marzo 1964[^80] sul lavoro, l’esecuzione dell’articolo 10 compete alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo 1981[^81] sull’assicurazione contro gli infortuni.
 
 <sup>2</sup> Le autorità esecutive competenti possono effettuare in ogni momento e senza preavviso controlli nelle strutture e nei luoghi.
 
@@ -469,27 +583,36 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 # Sezione 6: Disposizioni penali
 
-###### Art. 13[^71]
+###### Art. 13[^82]
 
 È punito con la multa chi:
 
-- a.[^72] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta i suoi obblighi di cui all’articolo 4 capoversi 1 e 2 e agli articoli 5*a*, 5*d* capoverso 1, 6 capoverso 1<sup>bis</sup> lettere a–d e 6*d*–6*g*;
+- a.[^83] in qualità di gestore o organizzatore intenzionalmente o per negligenza non rispetta i suoi obblighi di cui allʼarticolo 4 capoversi 1 e 2 e agli articoli 5*a*, 5*d* capoverso 1, 6 capoverso 1<sup>bis</sup> lettere b–d, 6*b* capoverso 1, 6*b*<sup>bis</sup> capoverso 1 lettera e, 6*b*<sup>quater</sup> capoversi 3 e 6, 6*b*<sup>quinquies</sup> capoverso 2 lettere a e b e 6*d*–6*g*;
 - b. in qualità di gestore o organizzatore intenzionalmente o per negligenza tratta i dati di contatto rilevati secondo l’articolo 5 per altri scopi o li conserva per più di 14 giorni dopo la partecipazione a una manifestazione o la visita di una struttura in violazione dell’articolo 5 capoverso 3;
-- c.[^73] ...
-- d.[^74] intenzionalmente svolge una manifestazione con un numero di persone superiore a quello ammesso secondo l’articolo 6 capoverso 1 o 1<sup>bis</sup> o intenzionalmente vi partecipa;
-- e.[^75] intenzionalmente svolge fiere il cui svolgimento è vietato secondo l’articolo 6 capoverso 3;
-- f.[^76] in violazione dell’articolo 3*a* o 3*b* capoverso 1, sui veicoli del trasporto pubblico, in luoghi chiusi e aree esterne accessibili al pubblico di strutture, compresi i mercati, nonché in aree di attesa delle ferrovie, delle linee di autobus e tram e degli impianti a fune, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile la deroga di cui all’articolo 3*a* capoverso l o all’articolo 3*b* capoversi 2 e 2<sup>bis</sup>;
+- c.[^84] ...
+- d.[^85] intenzionalmente svolge una grande manifestazione, una grande fiera specialistica o una grande fiera aperta al pubblico con un numero di persone superiore a quello ammesso secondo l’articolo 6 capoverso 1, 1<sup>bis</sup> lettera a o 2, 6*b*<sup>bis</sup> capoverso 1 lettera a o b, 6*b*<sup>ter</sup> lettera a, 6*b*<sup>quater</sup> capoverso 3 o 6*b*<sup>quinquies</sup> capoverso 2 lettera a o b, o intenzionalmente partecipa a una manifestazione con un numero di persone superiore a quello ammesso secondo l’articolo 6 capoverso 1, 1<sup>bis</sup> o 2;
+- e.[^86] intenzionalmente svolge fiere il cui svolgimento è vietato secondo l’articolo 6 capoverso 3;
+- e<sup>bis</sup>.[^87] intenzionalmente svolge una grande manifestazione di cui all’articolo 6*a* capoverso 1 oppure svolge una grande fiera specialistica o una grande fiera aperta al pubblico di cui all’articolo 6*b*<sup>quinquies</sup> capoverso 1 senza essere in possesso dell’autorizzazione necessaria o in deroga al piano di protezione autorizzato;
+- f.[^88] in violazione dell’articolo 3*a* o 3*b* capoverso 1, sui veicoli del trasporto pubblico, in luoghi chiusi e aree esterne accessibili al pubblico di strutture, compresi i mercati, le fiere e le grandi manifestazioni, nonché in aree di attesa delle ferrovie, delle linee di autobus e tram e degli impianti a fune, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici intenzionalmente o per negligenza non porta una mascherina facciale, a meno che non sia applicabile la deroga di cui all’articolo 3*a* capoverso 1, 3*b* capoverso 2 o 2<sup>bis</sup> o 6*b* capoverso 4 secondo periodo;
 - g. intenzionalmente viola il divieto di assembramento nello spazio pubblico secondo l’articolo 3*c* capoverso 1 o secondo una disposizione può restrittiva del diritto cantonale;
-- h.[^77] in qualità di ospite di una struttura della ristorazione o di un bar o in qualità di visitatore di una manifestazione intenzionalmente viola l’obbligo di stare seduti di cui all’articolo 5*a* capoverso 3 lettera b o di cui all’articolo 6 capoverso 1<sup>bis</sup> lettera c.
-- i. intenzionalmente o per negligenza non porta una mascherina facciale a una manifestazione politica o a una raccolta di firme, a meno che non sia applicabile la deroga di cui all’articolo 6*c* capoverso 2 secondo periodo.
+- h.[^89] in qualità di ospite di una struttura della ristorazione o di un bar o in qualità di visitatore di una manifestazione intenzionalmente viola l’obbligo di stare seduti di cui all’articolo 5*a*capoverso 3 lettera b, 6 capoverso 1<sup>bis</sup> lettera c o 6*b*<sup>bis</sup> capoverso 1 lettera d;
+- i. intenzionalmente o per negligenza non porta una mascherina facciale a una manifestazione politica o a una raccolta di firme, a meno che non sia applicabile la deroga di cui all’articolo 6*c* capoverso 2 secondo periodo
+
+# Sezione 6a:[^90] Aggiornamento degli allegati
+
+###### Art. 13a
+
+<sup>1</sup> Il Dipartimento federale dell’interno aggiorna gli allegati 1–3 secondo le conoscenze scientifiche più recenti.
+
+<sup>2</sup> Aggiorna l’allegato 1 d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca e l’allegato 2 dopo aver sentito la Commissione federale per le vaccinazioni.
 
 # Sezione 7: Disposizioni finali
 
 ###### Art. 14 Modifica di altri atti normativi
 
-...[^78]
+...[^91]
 
-###### Art. 14a[^79]
+###### Art. 14a[^92]
 
 ###### Art. 15 Entrata in vigore e durata di validità
 
@@ -497,11 +620,11 @@ I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 
 <sup>2</sup> L’articolo 6 capoverso 4 e l’articolo 14 numero 2 entrano in vigore il 20 giugno 2020 alle ore 00.00.
 
-<sup>3</sup> ...[^80]
+<sup>3</sup> ...[^93]
 
-<sup>4</sup> ...[^81]
+<sup>4</sup> ...[^94]
 
-<sup>5</sup> ...[^82]
+<sup>5</sup> ...[^95]
 
 Allegato 1
 
@@ -595,6 +718,86 @@ Allegato 1
 
 Allegato 2
 
+(art. 6*b* cpv. 1 lett. a e b, nonché 13*a*)
+
+# Prescrizioni relative all’accesso di persone vaccinate o guarite a grandi manifestazioni
+
+## 1 Persone vaccinate
+
+- 1.1
+  Sono considerate persone vaccinate cui è consentito l’accesso a grandi manifestazioni secondo l’articolo *6b*capoverso 1 lettera a, le persone che sono state vaccinate con un vaccino:
+  - a. omologato in Svizzera e che è stato interamente somministrato conformemente alle raccomandazioni dell’UFSP;
+  - b. omologato dall’Agenzia europea per i medicinali per l’Unione europea e che è stato interamente somministrato conformemente alle prescrizioni o alle raccomandazioni dello Stato in cui è stata effettuata la vaccinazione.
+- 1.2 Il lasso di tempo durante il quale le persone vaccinate hanno accesso a grandi manifestazioni è di sei mesi a partire dal completamento della vaccinazione.
+
+## 2 Persone guarite
+
+Il lasso di tempo durante il quale le persone guarite hanno accesso a grandi manifestazioni secondo l’articolo 6*b* capoverso 1 lettera b è di sei mesi a partire dallʼundicesimo giorno dalla conferma del contagio.
+
+Allegato 3
+
+(art. 6*b* cpv. 6, 6*b*<sup>bis</sup> cpv. 2, 6*b*<sup>quater</sup> cpv. 4 lett. b e 6*b*<sup>quinquies</sup> cpv. 2 lett. a e b)
+
+# Prescrizioni relative alle grandi manifestazioni, alle grandi fiere specialistiche e alle grandi fiere aperte al pubblico
+
+## 1 Prescrizioni generali relative alle grandi manifestazioni
+
+- 1.1 L’organizzatore deve controllare l’autorizzazione all’ingresso secondo l’articolo 6*b* capoverso 1 sulla base di un certificato COVID-19 secondo l’articolo 6*a* della legge COVID-19 del 25 settembre 2020[^96].
+- 1.2
+  Se non è stato ancora introdotto un certificato secondo il numero 1.1, l’autorizzazione all’ingresso deve essere controllata sulla base di un attestato sufficiente. Quest’ultimo deve essere conforme a una forma di attestazione attualmente applicata e deve esserne verificata segnatamente l’autenticità. Deve contenere, oltre a nome, cognome e data di nascita della persona in questione, anche i dati seguenti:
+  - a.
+    per l’attestato di vaccinazione:
+    - – data della vaccinazione,
+    - – vaccino utilizzato,
+    - – designazione e indirizzo del centro di vaccinazione;
+  - b.
+    per l’attestato di un precedente contagio e di guarigione:
+    - – conferma del contagio compreso il nome e lʼindirizzo della struttura che rilascia la conferma (centro di test, medico, farmacia, ospedale), o
+    - – conferma della revoca dell’isolamento o conferma medica della guarigione;
+  - c.
+    per l’attestato del risultato negativo del test:
+    - – data e ora del prelievo del campione,
+    - – tipo di test,
+    - – risultato del test,
+    - – designazione e indirizzo del centro di test.
+- 1.3 L’organizzatore deve verificare all’ingresso l’identità delle persone sulla base di un documento dʼidentità ufficiale o di un altro documento ufficiale appropriato.
+- 1.4
+  Nell’ambito dei controlli all’ingresso secondo i numeri 1.1–1.3, può trattare dati personali soltanto se necessario per attuare il controllo. A tale scopo si applica quanto segue:
+  - a. l’organizzatore deve informare precocemente le persone interessate del trattamento dei dati;
+  - b. i dati non possono essere trattati per altri scopi;
+  - c. possono essere conservati soltanto se necessario per garantire il controllo all’ingresso. Se questo è il caso, devono essere distrutti al più tardi dodici ore dopo la conclusione della manifestazione.
+- 1.5
+  Il piano di protezione prevede misure che permettono di contrastare efficacemente i pericoli della grande manifestazione indicati nell’analisi dei rischi, segnatamente per quanto riguarda:
+  - a. il tipo di manifestazione;
+  - b. le peculiarità del luogo e dell’infrastruttura della manifestazione;
+  - c. l’esecuzione ordinata e capillare dei controlli all’ingresso, inclusa l’istruzione del personale;
+  - d. la garanzia del rispetto e il controllo dell’uso di mascherine facciali nei settori d’accesso, nelle aree destinate alle pause e nei settori dei bagni nel luogo della manifestazione e nel settore destinato agli spettatori;
+  - e. la procedura da seguire in presenza di casi sospetti e di casi d’infezione tra i visitatori, i partecipanti e il personale a contatto con il pubblico;
+  - f. l’igiene, in particolare la messa a disposizione di disinfettanti, le pulizie periodiche, l’areazione;
+  - g. l’informazione di visitatori e partecipanti sulle misure di igiene e di comportamento in vigore, in particolare sulla procedura da seguire se dopo la manifestazione si scopre di essere stati contagiati;
+  - h. l’istruzione del personale sui provvedimenti in vigore, sul riconoscimento dei sintomi da COVID-19 e sulla procedura da seguire in caso di sospetta infezione tra il pubblico;
+  - i. la procedura da seguire in caso di infrazioni alle prescrizioni del piano di protezione da parte di visitatori e partecipanti.
+- 1.6 Per il resto si applicano le prescrizioni secondo l’allegato 1 numeri 1 e 2.
+
+## 2 Prescrizioni supplementari relative alle grandi manifestazioni svolte tra il 1° luglio e il 19 agosto 2021
+
+- 2.1 Prescrizioni generali
+  - a. I flussi di persone nel settore di accesso antistante il luogo o la struttura in cui si svolge la manifestazione devono essere regolamentati in accordo con le forze di sicurezza e le imprese di trasporto locali.
+  - b. I flussi di persone, segnatamente nei settori di accesso, nelle aree destinate alle pause e nei settori dei bagni, devono essere organizzati a livello spaziale e temporale in modo che sia rispettata per quanto possibile la distanza obbligatoria.
+  - c. Il settore dei posti a sedere e dei posti in piedi devono essere occupati in in modo che sia rispettata per quanto possibile la distanza obbligatoria.
+- 2.2
+  A complemento del numero 1.5, il piano di protezione deve prevedere ulteriori misure per quanto riguarda:
+  - a. i comportamenti tipici dei visitatori o dei partecipanti;
+  - b. i settori in cui presumibilmente non può essere rispettata la distanza o in cui sono da attendersi assembramenti di persone;
+  - c. l’arrivo e la partenza di visitatori o partecipanti (trasporti pubblici, mezzi di trasporto privati, strutture della ristorazione usualmente frequentate prima o dopo la manifestazione);
+  - d. la gestione del comportamento dei partecipanti.
+
+## 3. Prescrizioni relative alle grandi fiere specialistiche e alle grandi fiere aperte al pubblico secondo l’articolo 6b<sup>quinquies</sup>
+
+- 3.1 Ai controlli all’ingresso si applicano i numeri 1.1–1.4.
+- 3.2 L’accesso alle fiere specialistiche e a quelle aperte al pubblico con una limitazione dellʼaccesso di cui all’articolo 6*b*<sup>quinquies</sup> capoverso 2 lettera a deve essere limitato in modo da garantire che siano disponibili almeno quattro metri quadrati di superficie per persona.
+- 3.3 L’accesso alle fiere specialistiche e a quelle aperte al pubblico di cui all’articolo 6*b*<sup>quinquies</sup> capoverso 2 lettera b deve essere limitato in modo da garantire che siano disponibili almeno dieci metri quadrati di superficie per persona.
+
 [^1]: RS 818.101
 [^2]: Introdotto dal n. I dell’O del 2 lug. 2020, in vigore dal 6 lug. 2020 (RU 2020 2735).
 [^3]: Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: focolai, epidemie e pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
@@ -627,53 +830,67 @@ Allegato 2
 [^30]: Nuovo testo giusta il n. II 2 dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^31]: Nuovo testo giusta il n. II 2 dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^32]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^33]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^34]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
-[^35]: Introdotti dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali) (RU 2020 5189). Abrogati dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
-[^36]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
-[^37]: Introdotti dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 7).
-[^38]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^39]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
+[^33]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^34]: Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^35]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
+[^36]: Introdotti dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali) (RU 2020 5189). Abrogati dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
+[^37]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
+[^38]: Introdotti dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti), in vigore dal 18 gen. 2021 al 28 feb. 2021 (RU 2021 7).
+[^39]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
 [^40]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
 [^41]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
 [^42]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
-[^43]: Introdotto dal n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
-[^44]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
-[^45]: Introdotti dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogati dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
-[^46]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^47]: RS 192.12
-[^48]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
-[^49]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
-[^50]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
-[^51]: Introdotto dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi (RU 2021 110, 157). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
-[^52]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^53]: Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^54]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^55]: Introdotti dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Abrogati dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
-[^56]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Abrogato dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
-[^57]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^58]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali) (RU 2020 5189). Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), in vigore dal 13 mag. 2021 (RU 2021 275).
-[^59]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
-[^60]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189). Abrogato dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
-[^61]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^62]: Abrogata dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
-[^63]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^64]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-[^65]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^66]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^67]: RS 818.101.24
-[^68]: Introdotto dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti) (RU 2021 7). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^69]: RS 822.11
-[^70]: RS 832.20
-[^71]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Ampliamento delle disposizioni penali e introduzione della procedura della multa disciplinare), in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 52).
-[^72]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
-[^73]: Abrogata dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
-[^74]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
-[^75]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
-[^76]: Nuovo testo gisuta il n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), in vigore dal 13 mag. 2021 (RU 2021 275).
-[^77]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
-[^78]: Le mod. possono essere consultate alla RU 2020 2213.
-[^79]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali) (RU 2020 5189). Abrogato dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
-[^80]: Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
-[^81]: Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni)(RU 2020 3547). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
-[^82]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
+[^43]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
+[^44]: Introdotta dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^45]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021(Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^46]: Introdotto dal n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
+[^47]: Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
+[^48]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^49]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^50]: In vigore dal 27 mag. 2021 al 19 ago. 2021 (RU 2021 297).
+[^51]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni) (RU 2020 3679). Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^52]: Introdotto dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 al 19 ago. 2021 (RU 2021 297).
+[^53]: Introdotto dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^54]: Introdotto dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 al 30 giu. 2021 (RU 2021 297).
+[^55]: Introdotto dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^56]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^57]: RS 192.12
+[^58]: Introdotto dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^59]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 (RU 2021 213).
+[^60]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
+[^61]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori) (RU 2020 4503). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
+[^62]: Introdotto dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi (RU 2021 110, 157). Nuovo testo giusta il n. I dell’O del 14 apr. 2021 (Allentamenti: istituti medico-sociali, strutture della ristorazione, manifestazioni, luoghi chiusi di strutture culturali, ricreative, per il tempo libero e sportive), in vigore dal 19 apr. 2021 al 31 mag. 2021 (RU 2021 213).
+[^63]: Nuo Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^64]: Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^65]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^66]: Introdotti dal n. I dell’O dell’11 dic. 2020 (Restrizioni per le manifestazioni e gli orari di apertura di ristoranti e altre strutture accessibili al pubblico) (RU 2020 5377). Abrogati dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
+[^67]: Introdotto dal n. I dell’O del 18 dic. 2020 (Inasprimento dei provvedimenti, dicembre) (RU 2020 5813). Abrogato dal n. I dell’O del 6 gen. 2021 (Abrogazione di determinate possibilità di agevolazioni cantonali), con effetto dal 9 gen. 2021 (RU 2021 2).
+[^68]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^69]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali) (RU 2020 5189). Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), in vigore dal 13 mag. 2021 (RU 2021 275).
+[^70]: Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+[^71]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189). Abrogato dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
+[^72]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^73]: Abrogata dal n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), con effetto dal 1° mar. 2021 (RU 2021 110).
+[^74]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^75]: Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+[^76]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^77]: Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020 4159). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^78]: RS 818.101.24
+[^79]: Introdotto dal n. I dell’O del 13 gen. 2021 (Ulteriori inasprimenti dei provvedimenti) (RU 2021 7). Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^80]: RS 822.11
+[^81]: RS 832.20
+[^82]: Nuovo testo giusta il n. I dell’O del 27 gen. 2021 (Ampliamento delle disposizioni penali e introduzione della procedura della multa disciplinare), in vigore dal 1° feb. 2021 al 31 dic. 2021 (RU 2021 52).
+[^83]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^84]: Abrogata dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
+[^85]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^86]: Nuovo testo giusta il n. I dell’O del 24 feb. 2021 (Proroga dei provvedimenti limitati nel tempo e allentamenti nei settori del tempo libero, della cultura e dello sport e per i negozi), in vigore dal 1° mar. 2021 (RU 2021 110).
+[^87]: Introdotta dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^88]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^89]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^90]: Introdotta dal n. I dell’O del 26 mag. 2021 (Grandi manifestazioni, grandi fiere specialistiche e grandi fiere aperte al pubblico e progetti pilota per manifestazioni fino a 1000 persone), in vigore dal 27 mag. 2021 (RU 2021 297).
+[^91]: Le mod. possono essere consultate alla RU 2020 2213.
+[^92]: Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di sport invernali) (RU 2020 5189). Abrogato dal n. I dell’O del 12 mag. 2021 (Piscine all’aperto, deroghe per le persone guarite, località di sport invernali e comprensori sciistici, dati di contatti), con effetto dal 13 mag. 2021 (RU 2021 275).
+[^93]: Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
+[^94]: Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni)(RU 2020 3547). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
+[^95]: Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679). Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
+[^96]: RS 818.102
