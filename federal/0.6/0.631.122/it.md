@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.)"
 lang: "it"
-version: "2019-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20190312/it/xml/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20190312-it-xml-1.xml"
+version: "2021-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20210527/it/xml/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20210527-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Istrumento di ratificazione depositato dalla Svizzera il 21 gennaio 1986
 
 Entrata in vigore per la Svizzera il 21 aprile 1986
 
-(Stato 12 marzo 2019)
+(Stato 27 maggio 2021)
 
 *Preambolo*
 
@@ -497,7 +497,7 @@ Di norma i controlli di qualità non si applicano alle merci in transito diretto
 
 Allegato 7
 
-# Regolamento interno del Comitato di gestione di cui<br>all’articolo 22 della presente Convenzione
+# Regolamento interno del Comitato di gestione di cui all’articolo 22 della presente Convenzione
 
 ###### Art. 1 Membri
 
@@ -547,7 +547,7 @@ In mancanza di disposizioni pertinenti nel presente allegato, è applicabile il 
 
 Allegato 8
 
-# Agevolazione dell’attraversamento delle frontiere<br>per i trasporti internazionali su strada
+# Agevolazione dell’attraversamento delle frontiere per i trasporti internazionali su strada
 
 ###### Art. 1 Principi
 
@@ -601,7 +601,7 @@ Al fine di garantire lo snellimento e l’accelerazione delle formalità da espl
 
 ###### Art. 7 Rendicontazione
 
-In relazione agli articoli 1–6 del presente allegato, il Segretario esecutivo della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) effettua, ogni due anni, un’indagine tra le Parti contraenti riguardo ai progressi compiuti nel miglioramento delle procedure applicate nei rispettivi Paesi per l’attraversamento delle frontiere.
+In relazione agli articoli 1–6 del presente allegato, il Segretario esecutivo della Commissione economica per l’Europa delle Nazioni Unite (UN/ECE) effettua, ogni cinque anni, un’indagine tra le Parti contraenti riguardo ai progressi compiuti nel miglioramento delle procedure applicate nei rispettivi Paesi per l’attraversamento delle frontiere.
 
 Appendice 1
 
@@ -886,7 +886,7 @@ Campo d’applicazione il 12 marzo 2019
 | Ungheria<sup>*</sup> | 26 gennaio | 1984 | 15 ottobre | 1985 |
 | Unione europea (UE) | 12 giugno | 1987 | 12 settembre | 1987 |
 | Uzbekistan | 27 novembre | 1996 A | 27 febbraio | 1997 |
-| * Riserve e dichiarazioni.[tab]Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.[tab]Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale delle dogane: www.wcoomd.org/ > Français > A notre propos > Conventions et Accords, oppure ottenuti presso la Direzione delle Dogane, Sezione Affari Internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 Dichiarazione
