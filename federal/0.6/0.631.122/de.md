@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Internationales Übereinkommen vom 21. Oktober 1982 zur Harmonisierung der Warenkontrollen an den Grenzen (mit Anlagen)"
 lang: "de"
-version: "2019-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20190312/de/xml/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20190312-de-xml-1.xml"
+version: "2021-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20210527/de/xml/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20210527-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>zur Harmonisierung der Warenkontrollen <br>an
 
 Abgeschlossen in Genf am 21. Oktober 1982 <br>Von der Bundesversammlung genehmigt am 17. September 1985[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1986 <br>in Kraft getreten für die Schweiz am 21. April 1986
 
-(Stand am 12. März 2019)
+(Stand am 27. Mai 2021)
 
 *Präambel*
 
@@ -584,7 +584,7 @@ Um sicherzustellen, dass die erforderlichen Formalitäten an den Grenzübergangs
 
 ###### Art. 7 Berichterstattung
 
-In Bezug auf die Artikel 1–6 dieser Anlage führt der Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Europa (UNECE) alle zwei Jahre unter den Vertragsparteien eine Erhebung zu den erzielten Fortschritten bei der Verbesserung der Grenzübertrittsverfahren in den betreffenden Ländern durch.
+In Bezug auf die Artikel 1–6 dieser Anlage führt der Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Europa (UNECE) alle fünf Jahre unter den Vertragsparteien eine Erhebung zu den erzielten Fortschritten bei der Verbesserung der Grenzübertrittsverfahren in den betreffenden Ländern durch.
 
 Anhang 1
 

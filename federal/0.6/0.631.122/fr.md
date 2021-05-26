@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convention internationale du 21 octobre 1982 sur l'harmonisation des contrôles des marchandises aux frontières (avec annexes)"
 lang: "fr"
-version: "2019-03-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20190312/fr/xml/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20190312-fr-xml-1.xml"
+version: "2021-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20210527/fr/xml/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20210527-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 21 janvier 1986
 
 Entrée en vigueur pour la Suisse le 21 avril 1986
 
-(Etat le 12 mars 2019)
+(Etat le 27 mai 2021)
 
 *Préambule*
 
@@ -97,7 +97,7 @@ Dans le cas de franchissement d’une frontière commune, les Parties contractan
   - – des services de contrôle qui y exercent leur activité,
   - – des catégories de marchandises, des modes de transport et des régimes internationaux de transit douanier qui peuvent y être acceptés ou utilisés.
 
-###### Art. 8 Echange d’informations
+###### Art. 8 Échange d’informations
 
 Les Parties contractantes se communiqueront mutuellement, sur demande, les informations nécessaires à l’application de la présente Convention conformément aux conditions énoncées dans les annexes.
 
@@ -147,28 +147,28 @@ La présente Convention ne fait pas obstacle à l’application de facilités pl
 
 ###### Art. 16 Signature, ratification, acceptation, approbation et adhésion
 
-<sup>1.</sup> La présente Convention, déposée auprès du Secrétaire général de l’Organisation des Nations Unies, est ouverte à la participation de tous les Etats et des organisations d’intégration économique régionale constituées par des Etats souverains et ayant compétence pour négocier, conclure et appliquer des accords internationaux dans les matières couvertes par la présente Convention.
+<sup>1.</sup> La présente Convention, déposée auprès du Secrétaire général de l’Organisation des Nations Unies, est ouverte à la participation de tous les États et des organisations d’intégration économique régionale constituées par des États souverains et ayant compétence pour négocier, conclure et appliquer des accords internationaux dans les matières couvertes par la présente Convention.
 
-<sup>2.</sup> Les organisations d’intégration économique régionale visées au par. 1 pourront, pour les questions qui relèvent de leur compétence, exercer en leur nom propre les droits et s’acquitter des responsabilités que la présente Convention confère par ailleurs à leurs Etats membres qui sont Parties contractantes à la présente Convention. En pareil cas, les Etats membres de ces organisations ne seront pas habilités à exercer individuellement ces droits, y compris le droit de vote.
+<sup>2.</sup> Les organisations d’intégration économique régionale visées au par. 1 pourront, pour les questions qui relèvent de leur compétence, exercer en leur nom propre les droits et s’acquitter des responsabilités que la présente Convention confère par ailleurs à leurs États membres qui sont Parties contractantes à la présente Convention. En pareil cas, les États membres de ces organisations ne seront pas habilités à exercer individuellement ces droits, y compris le droit de vote.
 
 <sup>3.</sup>
 
-Les Etats et les organisations d’intégration économique régionale précitées peuvent devenir Parties contractantes à la présente Convention:
+Les États et les organisations d’intégration économique régionale précitées peuvent devenir Parties contractantes à la présente Convention:
 
-- a) en déposant un instrument de ratification, d’acceptation ou d’approbation après l’avoir signée; ou
+- a) en déposant un instrument de ratification, d’acceptation ou d’approbation après l’avoir signée, ou
 - b) en déposant un instrument d’adhésion.
 
-<sup>4.</sup> La présente Convention sera ouverte du 1<sup>er</sup> avril 1983 jusqu’au 31 mars 1984 inclus, à l’Office des Nations Unies à Genève, à la signature de tous les Etats et des organisations d’intégration économique régionale visées au par. 1.
+<sup>4.</sup> La présente Convention sera ouverte du 1<sup>er</sup> avril 1983 jusqu’au 31 mars 1984 inclus, à l’Office des Nations Unies à Genève, à la signature de tous les États et des organisations d’intégration économique régionale visées au par. 1.
 
-<sup>5.</sup> A partir du 1<sup>er</sup> avril 1984 elle sera aussi ouverte à leur adhésion.
+<sup>5.</sup> À partir du 1<sup>er</sup> avril 1984 elle sera aussi ouverte à leur adhésion.
 
 <sup>6.</sup> Les instruments de ratification, d’acceptation, d’approbation ou d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. 17 Entrée en vigueur
 
-<sup>1.</sup> La présente Convention entrera en vigueur trois mois après la date à laquelle cinq Etats auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+<sup>1.</sup> La présente Convention entrera en vigueur trois mois après la date à laquelle cinq États auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
-<sup>2.</sup> Après que cinq Etats auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la présente Convention entrera en vigueur, pour toutes les nouvelles Parties contractantes, trois mois après la date du dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
+<sup>2.</sup> Après que cinq États auront déposé leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion, la présente Convention entrera en vigueur, pour toutes les nouvelles Parties contractantes, trois mois après la date du dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
 <sup>3.</sup> Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion déposé après l’entrée en vigueur d’un amendement à la présente Convention sera considéré comme s’appliquant au texte modifié de la présente Convention.
 
@@ -182,7 +182,7 @@ Les Etats et les organisations d’intégration économique régionale précité
 
 ###### Art. 19 Extinction
 
-Si, après l’entrée en vigueur de la présente Convention, le nombre des Etats qui sont Parties contractantes se trouve ramené à moins de cinq pendant une période quelconque de douze mois consécutifs, la présente Convention cessera de produire ses effets à partir de la fin de ladite période de douze mois.
+Si, après l’entrée en vigueur de la présente Convention, le nombre des États qui sont Parties contractantes se trouve ramené à moins de cinq pendant une période quelconque de douze mois consécutifs, la présente Convention cessera de produire ses effets à partir de la fin de ladite période de douze mois.
 
 ###### Art. 20 Règlement des différends
 
@@ -206,7 +206,7 @@ Si, après l’entrée en vigueur de la présente Convention, le nombre des Etat
 
 <sup>2.</sup> Toute Partie contractante qui aura formulé une réserve conformément au par. 1 du présent article pourra à tout moment retirer cette réserve par une notification adressée au Secrétaire général de l’Organisation des Nations Unies.
 
-<sup>3.</sup> A l’exception des réserves prévues au par. 1 du présent article, aucune réserve à la présente Convention ne sera admise.
+<sup>3.</sup> À l’exception des réserves prévues au par. 1 du présent article, aucune réserve à la présente Convention ne sera admise.
 
 ###### Art. 22 Procédure d’amendement de la présente Convention
 
@@ -214,13 +214,13 @@ Si, après l’entrée en vigueur de la présente Convention, le nombre des Etat
 
 <sup>2.</sup> Tout amendement proposé à la présente Convention sera examiné par un Comité de gestion composé de toutes les Parties contractantes conformément au Règlement intérieur faisant l’objet de l’annexe 7. Tout amendement de cette nature examiné ou élaboré au cours de la réunion du Comité de gestion et adopté par le Comité sera communiqué par le Secrétaire général de l’Organisation des Nations Unies aux Parties contractantes pour acceptation.
 
-<sup>3.</sup> Tout amendement proposé communiqué en application des dispositions du paragraphe précédent entrera en vigueur pour toutes les Parties contractantes trois mois après l’expiration d’une période de douze mois suivant la date à laquelle la communication a été faite si, pendant cette période, aucune objection à l’amendement proposé n’a été notifiée au Secrétaire général de l’Organisation des Nations Unies par un Etat qui est Partie contractante ou par une organisation d’intégration économique régionale, elle‑même Partie contractante, qui agit alors dans les conditions définies au par. 2 de l’art. 16 de la présente Convention.
+<sup>3.</sup> Tout amendement proposé communiqué en application des dispositions du paragraphe précédent entrera en vigueur pour toutes les Parties contractantes trois mois après l’expiration d’une période de douze mois suivant la date à laquelle la communication a été faite si, pendant cette période, aucune objection à l’amendement proposé n’a été notifiée au Secrétaire général de l’Organisation des Nations Unies par un État qui est Partie contractante ou par une organisation d’intégration économique régionale, elle‑même Partie contractante, qui agit alors dans les conditions définies au par. 2 de l’art. 16 de la présente Convention.
 
 <sup>4.</sup> Si une objection à l’amendement proposé a été notifiée conformément aux dispositions du par. 3 du présent article, l’amendement sera réputé ne pas avoir été accepté et n’aura aucun effet.
 
 ###### Art. 23 Demandes, communications et objections
 
-Le Secrétaire général de l’Organisation des Nations Unies informera toutes les Parties contractantes et tous les Etats de toute demande, communication ou objection faite en vertu de l’art. 22 et de la date d’entrée en vigueur d’un amendement.
+Le Secrétaire général de l’Organisation des Nations Unies informera toutes les Parties contractantes et tous les États de toute demande, communication ou objection faite en vertu de l’art. 22 et de la date d’entrée en vigueur d’un amendement.
 
 ###### Art. 24 Conférence de révision
 
@@ -232,7 +232,7 @@ Après que la présente Convention aura été en vigueur pendant cinq ans, toute
 
 ###### Art. 25 Notifications
 
-Outre les notifications et communications prévues aux art. 23 et 24, le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les Etats:
+Outre les notifications et communications prévues aux art. 23 et 24, le Secrétaire général de l’Organisation des Nations Unies notifiera à tous les États:
 
 - a) les signatures, ratifications, acceptations, approbations et adhésions au titre de l’art. 16;
 - b) les dates d’entrée en vigueur de la présente Convention conformément à l’art. 17;
@@ -242,7 +242,7 @@ Outre les notifications et communications prévues aux art. 23 et 24, le Secrét
 
 ###### Art. 26 Exemplaires certifiés conformes
 
-Après le 31 mars 1984, le Secrétaire général de l’Organisation des Nations Unies transmettra deux exemplaires certifiés conformes de la présente Convention à chacune des Parties contractantes et à tous les Etats qui ne sont pas Parties contractantes.
+Après le 31 mars 1984, le Secrétaire général de l’Organisation des Nations Unies transmettra deux exemplaires certifiés conformes de la présente Convention à chacune des Parties contractantes et à tous les États qui ne sont pas Parties contractantes.
 
 *En foi de quoi,* les plénipotentiaires soussignés, dûment autorisés à cet effet, ont signé la présente Convention.
 
@@ -505,7 +505,7 @@ Les membres du Comité de gestion sont les Parties contractantes à la présente
 
 ###### Art. 2 Observateurs
 
-<sup>1.</sup> Le Comité de gestion peut décider d’inviter les administrations compétentes des Etats qui ne sont pas des parties contractantes, ou des représentants d’organisations internationales qui ne sont pas parties contractantes, pour les questions qui les intéressent, à assister à ses sessions en qualité d’observateurs.
+<sup>1.</sup> Le Comité de gestion peut décider d’inviter les administrations compétentes des États qui ne sont pas des parties contractantes, ou des représentants d’organisations internationales qui ne sont pas parties contractantes, pour les questions qui les intéressent, à assister à ses sessions en qualité d’observateurs.
 
 <sup>2.</sup> Toutefois, sans préjudice de l’article premier, les organisations internationales visées au par. 1, compétentes en ce qui concerne les matières traitées par les annexes à la présente Convention, participent de droit aux travaux du Comité de gestion en tant qu’observateurs.
 
@@ -519,7 +519,7 @@ Le Secrétaire exécutif de la Commission économique pour l’Europe convoque l
 
 - i) deux ans après l’entrée en vigueur de la Convention;
 - ii) par la suite, à une date fixée par le Comité, mais au moins tous les cinq ans;
-- iii) à la demande des administrations compétentes d’au moins cinq Etats qui sont Parties contractantes.
+- iii) à la demande des administrations compétentes d’au moins cinq États qui sont Parties contractantes.
 
 ###### Art. 5 Bureau
 
@@ -527,13 +527,13 @@ Le Comité élit un président et un vice‑président à l’occasion de chacun
 
 ###### Art. 6 Quorum
 
-Un quorum d’au moins le tiers des Etats qui sont Parties contractantes est nécessaire pour rendre des décisions.
+Un quorum d’au moins le tiers des États qui sont Parties contractantes est nécessaire pour rendre des décisions.
 
 ###### Art. 7 Décisions
 
 - i) Les propositions sont mises aux voix.
-- ii) Chaque Etat qui est Partie contractante, représenté à la session, dispose d’une voix.
-- iii) En cas d’application du par. 2 de l’art. 16 de la Convention, les organisations d’intégration économique régionale Parties à la Convention ne disposent en cas de vote que d’un nombre de voix égal au total des voix attribuables à leurs Etats membres également Parties à la Convention. Dans ce dernier cas ces Etats membres n’exercent pas leur droit de vote.
+- ii) Chaque État qui est Partie contractante, représenté à la session, dispose d’une voix.
+- iii) En cas d’application du par. 2 de l’art. 16 de la Convention, les organisations d’intégration économique régionale Parties à la Convention ne disposent en cas de vote que d’un nombre de voix égal au total des voix attribuables à leurs États membres également Parties à la Convention. Dans ce dernier cas ces États membres n’exercent pas leur droit de vote.
 - iv) Sous réserve des dispositions de l’al. v) ci‑dessous, les propositions sont adoptées à la majorité simple des membres présents et votants selon les conditions définies aux al. ii) et iii) ci‑dessus.
 - v) Les amendements à la présente Convention sont adoptés à la majorité des deux tiers des membres présents et votants selon les conditions définies aux al. ii) et iii) ci‑dessus.
 
@@ -592,7 +592,7 @@ En ce qui concerne en particulier l’art. 7 de la présente Convention, la prio
 
 Pour simplifier et accélérer les formalités prescrites aux points de passage des frontières, les Parties contractantes doivent veiller à satisfaire dans la mesure du possible aux conditions minimales suivantes pour les points de passage des frontières ouverts au transport international de marchandises:
 
-- i) prévoir des installations permettant de procéder à des contrôles communs entre Etats limitrophes (système de l’arrêt unique), 24 heures sur 24, dans la mesure où les nécessités commerciales le justifient et dans le respect des règles de la circulation routière;
+- i) prévoir des installations permettant de procéder à des contrôles communs entre États limitrophes (système de l’arrêt unique), 24 heures sur 24, dans la mesure où les nécessités commerciales le justifient et dans le respect des règles de la circulation routière;
 - ii) aménager des voies de circulation séparées selon le type de transport, de part et d’autre de la frontière, afin de pouvoir traiter en priorité les véhicules ayant un titre de transit douanier international valable ou transportant des animaux vivants ou des denrées périssables;
 - iii) prévoir des zones d’arrêt à l’écart pour les contrôles inopinés des chargements et des véhicules;
 - iv) aménager des parcs de stationnement et des terminaux adéquats;
@@ -601,7 +601,7 @@ Pour simplifier et accélérer les formalités prescrites aux points de passage 
 
 ###### Art. 7 Rapports périodiques
 
-Pour ce qui est de la mise en œuvre des art. 1 à 6 de la présente annexe, le Secrétaire exécutif de la Commission économique des Nations Unies pour l’Europe effectue tous les deux ans une enquête auprès des Parties contractantes sur les progrès réalisés dans l’amélioration de l’efficacité des procédures de franchissement des frontières dans leur pays.
+Pour ce qui est de la mise en oeuvre des art. 1 à 6 de la présente annexe, le Secrétaire exécutif de la Commission économique des Nations Unies pour l’Europe effectue tous les cinq ans une enquête auprès des Parties contractantes sur les progrès réalisés dans l’amélioration de l’efficacité des procédures de franchissement des frontières dans leur pays.
 
 Appendice 1
 
@@ -629,7 +629,7 @@ Conformément à l’Accord concernant l’adoption de conditions uniformes appl
 |---|---|---|---|
 |  | 1. | Plaque d’immatriculation (n<sup>o</sup> d’immatriculation) |  |
 |  | 2. | N° de série du véhicule |  |
-|  | 3. | Première immatriculation après construction (Etat, autorité)[^5] |  |
+|  | 3. | Première immatriculation après construction (État, autorité)[^5] |  |
 |  | 4. | Date de première immatriculation après construction |  |
 |  | 5. | Date du contrôle technique |  |
 |  | Certificat de conformité |  |  |
@@ -676,7 +676,7 @@ de l’annexe 8 à la Convention
 
 7. Chaque Partie acceptant ces certificats doit publier la liste de toutes les stations de pesage agréées conformément aux principes internationaux existant dans son pays, ainsi que les modifications à celle‑ci. Cette liste ainsi que toute modification la concernant doivent être transmises au Secrétaire exécutif de la Commission économique des Nations Unies pour l’Europe pour distribution à chaque Partie contractante et aux organisations internationales visées à l’art. 2 de l’annexe 7 à la présente Convention.
 
-8. (Disposition transitoire) Etant donné que très peu de stations de pesage seulement sont actuellement équipées d’instruments de pesage permettant de mesurer la charge par essieu ou par groupe d’essieux, les Parties contractantes acceptant ces certificats conviennent que, pendant une période transitoire expirant 12 mois après l’entrée en vigueur de la présente annexe, la valeur mesurée du poids brut du véhicule, comme prévu à la rubrique n<sup>o</sup> 7.3 du Certificat international de pesée de véhicule, sera jugée suffisante et sera acceptée par les autorités nationales compétentes.
+8. (Disposition transitoire) Étant donné que très peu de stations de pesage seulement sont actuellement équipées d’instruments de pesage permettant de mesurer la charge par essieu ou par groupe d’essieux, les Parties contractantes acceptant ces certificats conviennent que, pendant une période transitoire expirant 12 mois après l’entrée en vigueur de la présente annexe, la valeur mesurée du poids brut du véhicule, comme prévu à la rubrique n<sup>o</sup> 7.3 du Certificat international de pesée de véhicule, sera jugée suffisante et sera acceptée par les autorités nationales compétentes.
 
 [Bild]
 
@@ -772,7 +772,7 @@ Par «gare frontière (d’échange)», on entend une gare ferroviaire où sont 
 
 <sup>2.</sup> Les procédures de passage des frontières par les personnes visées au par. 1 du présent article, y compris en ce qui concerne les documents officiels confirmant le statut de ces personnes, sont établies sur la base d’accords bilatéraux.
 
-<sup>3.</sup> Lors des opérations de contrôle commun, les agents des services de surveillance des frontières, des douanes et des autres organes exerçant des fonctions de contrôle dans les gares frontière (d’échange), dans l’exercice de leurs fonctions, franchissent la frontière de l’Etat en utilisant des documents établis par les Parties contractantes pour leurs ressortissants.
+<sup>3.</sup> Lors des opérations de contrôle commun, les agents des services de surveillance des frontières, des douanes et des autres organes exerçant des fonctions de contrôle dans les gares frontière (d’échange), dans l’exercice de leurs fonctions, franchissent la frontière de l’État en utilisant des documents établis par les Parties contractantes pour leurs ressortissants.
 
 ###### Art. 4 Prescriptions relatives aux gares frontière (d’échange)
 
@@ -819,7 +819,7 @@ Les Parties contractantes peuvent utiliser, à la place des documents de transpo
 
 Champ d’application le 12 mars 2019
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud<sup>*</sup> | 24 février | 1987 A | 24 mai | 1987 |
 | Albanie | 28 décembre | 2004 A | 28 mars | 2005 |
@@ -889,8 +889,7 @@ Champ d’application le 12 mars 2019
 | Turquie* | 21 mars | 2006 A | 21 juin | 2006 |
 | Ukraine | 12 septembre | 2003 A | 12 décembre | 2003 |
 | Union européenne | 12 juin | 1987 | 12 septembre | 1987 |
-| * Réserves et déclarations.[tab]Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.[tab]Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
