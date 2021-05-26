@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2021-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210513/de/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210513-de-xml-1.xml"
+version: "2021-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20210527/de/xml/fedlex-data-admin-ch-eli-cc-2020-439-20210527-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-
 
 (Covid-19-Verordnung besondere Lage)
 
-vom 19. Juni 2020 (Stand am 13. Mai 2021)
+vom 19. Juni 2020 (Stand am 27. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -180,7 +180,7 @@ Für das Schutzkonzept gelten folgende Vorgaben:
 - c. Es muss Massnahmen vorsehen, die den Zugang zur Einrichtung, zum Betrieb oder zur Veranstaltung so weit beschränken, dass der erforderliche Abstand eingehalten wird. Dies gilt nicht für den Zugang zu Fahrzeugen des öffentlichen Verkehrs.
 - d. Sind Personen anwesend, die nach Artikel 3*b* Absatz 2 oder nach Artikel 6*e* oder 6*f* von der Pflicht zum Tragen einer Gesichtsmaske ausgenommen sind, so muss entweder der erforderliche Abstand eingehalten oder es müssen andere wirksame Schutzmassnahmen wie das Anbringen geeigneter Abschrankungen ergriffen werden. Ist dies aufgrund der Art der Aktivität oder wegen örtlicher Gegebenheiten nicht möglich, so muss die Erhebung von Kontaktdaten der anwesenden Personen nach Artikel 5 vorgesehen werden.[^32]
 
-<sup>3</sup> Die Vorgaben nach Absatz 2 werden im Anhang 1 näher ausgeführt. Das Eidgenössische Departement des Innern (EDI) führt diesen im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) entsprechend dem aktuellen Stand der Wissenschaften nach.
+<sup>3</sup> Die Vorgaben nach Absatz 2 werden in Anhang 1 näher ausgeführt.[^33]
 
 <sup>4</sup> Im Schutzkonzept muss eine für die Umsetzung des Konzepts und für den Kontakt mit den zuständigen Behörden verantwortliche Person bezeichnet werden.
 
@@ -188,11 +188,11 @@ Für das Schutzkonzept gelten folgende Vorgaben:
 
 <sup>1</sup> Werden Kontaktdaten gemäss Anhang 1 Ziffer 4 erhoben, so müssen die betroffenen Personen über die Erhebung und über deren Verwendungszweck informiert werden. Liegen die Kontaktdaten bereits vor, namentlich bei Bildungseinrichtungen oder bei privaten Anlässen, so muss über den Verwendungszweck informiert werden.
 
-<sup>2</sup> Die Kontaktdaten müssen zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG der zuständigen kantonalen Stelle auf deren Anfrage hin unverzüglich in elektronischer Form weitergeleitet werden.[^33]
+<sup>2</sup> Die Kontaktdaten müssen zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG der zuständigen kantonalen Stelle auf deren Anfrage hin unverzüglich in elektronischer Form weitergeleitet werden.[^34]
 
 <sup>3</sup> Die erhobenen Kontaktdaten dürfen zu keinen anderen Zwecken bearbeitet werden, müssen bis 14 Tage nach der Teilnahme an der Veranstaltung oder dem Besuch der Einrichtung oder des Betriebs aufbewahrt und anschliessend sofort vernichtet werden.
 
-###### Art. 5a[^34] Besondere Bestimmungen für Restaurations-, Bar- und Clubbetriebe sowie für Diskotheken und Tanzlokale
+###### Art. 5a[^35] Besondere Bestimmungen für Restaurations-, Bar- und Clubbetriebe sowie für Diskotheken und Tanzlokale
 
 <sup>1</sup> Der Betrieb von Restaurations-, Bar- und Clubbetrieben sowie von Diskotheken und Tanzlokalen ist verboten.
 
@@ -233,11 +233,11 @@ Es gelten folgende Öffnungszeiten:
 - a. Betriebe nach Absatz 2 Buchstaben a, b und f müssen zwischen 23.00 Uhr und 6.00 Uhr geschlossen sein.
 - b. Betriebe nach Absatz 2 Buchstaben c und d dürfen nur während den üblichen Essenszeiten geöffnet haben und müssen auf jeden Fall zwischen 22.00 Uhr und 6.00 Uhr geschlossen sein; davon ausgenommen sind Restaurationsbetriebe für Unternehmen, die im Schichtbetrieb 24 Stunden tätig sind.
 
-###### Art. 5a<sup>bis</sup>[^35]
+###### Art. 5a<sup>bis</sup>[^36]
 
-###### Art. 5b und 5c[^36]
+###### Art. 5b und 5c[^37]
 
-###### Art. 5d[^37] Besondere Bestimmungen für Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
+###### Art. 5d[^38] Besondere Bestimmungen für Einrichtungen und Betriebe in den Bereichen Kultur, Unterhaltung, Freizeit und Sport
 
 <sup>1</sup>
 
@@ -248,13 +248,13 @@ Es gelten folgende Öffnungszeiten:
 
 <sup>2</sup> Innenbereiche von nach Absatz 1 geschlossenen Einrichtungen und Betrieben, die für die Nutzung von deren Aussenbereichen notwendig sind, namentlich Eingangsbereiche, Sanitäranlagen und Garderoben, dürfen offen gehalten werden.
 
-###### Art. 5e und 5f[^38]
+###### Art. 5e und 5f[^39]
 
-###### Art. 6[^39] Besondere Bestimmungen für Veranstaltungen sowie für Messen
+###### Art. 6[^40] Besondere Bestimmungen für Veranstaltungen sowie für Messen
 
 <sup>1</sup>
 
-Die Durchführung von Veranstaltungen mit mehr als 15 Teilnehmerinnen und Teilnehmern ist verboten. Diese Einschränkung gilt nicht für:[^40]
+Die Durchführung von Veranstaltungen mit mehr als 15 Teilnehmerinnen und Teilnehmern ist verboten. Diese Einschränkung gilt nicht für:[^41]
 
 - a. Veranstaltungen nach Artikel 6*c*;
 - b. Veranstaltungen zur politischen Meinungsbildung mit bis zu 50 Personen;
@@ -262,27 +262,139 @@ Die Durchführung von Veranstaltungen mit mehr als 15 Teilnehmerinnen und Teilne
 - d. religiöse Veranstaltungen mit bis zu 50 Personen;
 - e. Bestattungen im Familien- und engen Freundeskreis;
 - f. Veranstaltungen im Bildungsbereich, die nach Artikel 6*d*erlaubt sind;
-- g.[^41] Veranstaltungen in den Bereichen Sport und Kultur nach den Artikeln 6*e* Absatz 1 und 6*f* Absätze 2 und 3;
-- h.[^42] Veranstaltungen im Rahmen von zulässigen Aktivitäten nach Artikel 6*g*;
-- i.[^43] Veranstaltungen vor Publikum nach Absatz 1<sup>bis</sup>.
+- g.[^42] Veranstaltungen in den Bereichen Sport und Kultur nach den Artikeln 6*e* Absatz 1 und 6*f* Absätze 2 und 3;
+- h.[^43] Veranstaltungen im Rahmen von zulässigen Aktivitäten nach Artikel 6*g*;
+- i.[^44] Veranstaltungen vor Publikum nach Absatz 1<sup>bis</sup>;
+- j.[^45] Grossveranstaltungen nach Artikel 6*a* sowie Pilotprojekte für Grossveranstaltungen nach Artikel 6*b*<sup>quater</sup>.
 
 <sup>1bis</sup>
 
-Für Veranstaltungen vor Publikum gilt Folgendes:
+Für Veranstaltungen vor Publikum, ausser Grossveranstaltungen nach Artikel 6*a* und Pilotprojekten zur Durchführung von Grossveranstaltungen nach Artikel 6*b*<sup>quater</sup>*,* gilt Folgendes:[^46]
 
 - a. Bei Veranstaltungen in Innenräumen sind höchstens 50 Personen als Publikum (Besucherinnen und Besucher) erlaubt, bei Veranstaltungen in Aussenbereichen höchstens 100.
 - b. Die für die Besucherinnen und Besucher verfügbaren Sitzplätze dürfen zu höchstens einem Drittel besetzt werden.
 - c. Für die Besucherinnen und Besucher gilt während der gesamten Veranstaltung, einschliesslich der Pausen, eine Sitzpflicht, es sei denn, es sprechen triftige Gründe für eine Unterbrechung des Sitzens; die Sitzplätze müssen den einzelnen Besucherinnen und Besuchern zugeordnet sein.
 - d. Der Betrieb von Restaurationsbetrieben einschliesslich Takeawaybetrieben ist verboten.
-- e. Die Konsumation von Speisen und Getränken ist verboten.[^44]
+- e. Die Konsumation von Speisen und Getränken ist verboten.[^47]
 
-<sup>2</sup> An Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen), die nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, dürfen in Innenräumen höchstens 10 Personen und in Aussenräumen höchstens 15 Personen teilnehmen. Es gilt einzig Artikel 3; die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.[^45]
+<sup>2</sup> An Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen), die nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, dürfen in Innenräumen höchstens 10 Personen und in Aussenräumen höchstens 15 Personen teilnehmen. Es gilt einzig Artikel 3; die Pflicht zur Erarbeitung und Umsetzung eines Schutzkonzepts gilt nicht.[^48]
 
-<sup>3</sup> Die Durchführung von Messen in Innenräumen ist verboten.
+<sup>3</sup> Die Durchführung von Messen in Innenräumen ist verboten. Ausgenommen sind Fach- und Publikumsmessen nach Artikel 6*b*<sup>quinquies</sup>.[^49]
 
-###### Art. 6a und 6b[^46]
+###### Art. 6a[^50] Besondere Bestimmungen für Grossveranstaltungen: Bewilligung
 
-###### Art. 6c[^47] Besondere Bestimmungen für Versammlungen politischer Körperschaften, politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen
+<sup>1</sup> Veranstaltungen mit mehr als 1000 Personen, seien es Besucherinnen und Besucher oder Teilnehmende (Grossveranstaltungen), sind ab dem 1. Juli 2021 zulässig, wenn die zuständige kantonale Behörde dem Organisator für die Durchführung eine Bewilligung erteilt.
+
+<sup>2</sup>
+
+Die Bewilligung wird erteilt, wenn:
+
+- a. davon auszugehen ist, dass die epidemiologische Lage im Kanton oder in der betroffenen Region die Durchführung erlauben wird;
+- b.
+  davon auszugehen ist, dass der Kanton zur Zeit der Durchführung der Veranstaltung über die notwendigen Kapazitäten in den folgenden Bereichen verfügen wird:
+  - 1.[^51] Kapazitäten für die erforderliche Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG,
+  - 2. Kapazitäten in der Gesundheitsversorgung, um sowohl Covid-19-Patientinnen und -Patienten als auch andere Patientinnen und Patienten uneingeschränkt versorgen zu können; dies schliesst namentlich ein, dass auch medizinisch nicht dringende Eingriffe durchgeführt werden können;
+- c. der Organisator ein Schutzkonzept nach Artikel 4 vorlegt, das, basierend auf einer Analyse der Risiken der entsprechenden Grossveranstaltung, die Schutzmassnahmen nach den Artikeln 6*b* und 6*b*<sup>bis</sup>beziehungsweise 6*b*<sup>ter</sup> vorsieht.
+
+<sup>3</sup> Findet eine Grossveranstaltung in zwei oder mehr Kantonen statt, so ist von jedem Kanton eine Bewilligung erforderlich. Die Kantone koordinieren die Verfahren untereinander.
+
+<sup>4</sup> Wer in derselben Einrichtung wiederholt gleichartige Veranstaltungen durchführen will, kann dies in einem einzigen Gesuch beantragen.
+
+<sup>5</sup>
+
+Der Kanton widerruft eine Bewilligung oder erlässt zusätzliche Einschränkungen, wenn:
+
+- a. sich die epidemiologische Lage so verschlechtert, dass die Durchführung der Veranstaltung nicht mehr möglich ist, namentlich weil die notwendigen Kapazitäten nach Absatz 2 Buchstabe b nicht mehr sichergestellt werden können; oder
+- b. ein Organisator die im Schutzkonzept vorgesehenen Massnahmen an einer bereits durchgeführten Veranstaltung nicht eingehalten hat und nicht gewährleisten kann, dass die Massnahmen zukünftig eingehalten werden.
+
+###### Art. 6b[^52] Besondere Bestimmungen für Grossveranstaltungen: <br>Allgemeine Schutzmassnahmen
+
+<sup>1</sup>
+
+Der Zugang zu einer Grossveranstaltung ist ab dem 16. Altersjahr auf folgende Personen beschränkt:
+
+- a. Personen, die nachweisen, dass sie mit einem Impfstoff gemäss Anhang 2 gegen Covid-19 geimpft wurden; die Zeit, die seit der Impfung vergangen sein darf, wird in Anhang 2 festgelegt;
+- b. Personen, die nachweisen, dass sie sich mit Sars-CoV-2 angesteckt haben und als genesen gelten; die Zeit, die seit der Genesung vergangen sein darf, wird in Anhang 2 festgelegt;
+- c.
+  Personen, die ein negatives Resultat eines der folgenden Covid-19-Tests vorweisen können:
+  - 1. molekularbiologische Analyse auf Sars-CoV-2, die nicht mehr als 72 Stunden vor Beginn der Veranstaltung durchgeführt wurde,
+  - 2. Sars-CoV-2-Schnelltest gemäss diagnostischem Standard, der nicht mehr als 24 Stunden vor Beginn der Veranstaltung durchgeführt wurde.
+
+<sup>2</sup> Die Kantone können bei Freiluftveranstaltungen, die auf längeren Wegstrecken oder auf Strecken im freien Gelände stattfinden, örtlich begrenzte Ausnahmen von den Vorgaben nach Absatz 1 erlauben, wenn aufgrund örtlicher Gegebenheiten keine Zugangskontrolle möglich ist.
+
+<sup>3</sup> Der Betrieb von Restaurationsbetrieben richtet sich nach Artikel 5*a*.
+
+<sup>4</sup> Die Pflicht zum Tragen einer Gesichtsmaske richtet sich nach Artikel 3*b*. Zusätzlich zu den Ausnahmen nach Artikel 3*b* Absatz 2 sind bei Veranstaltungen im Freien auch Besucherinnen und Besucher an ihrem Sitzplatz von der Pflicht ausgenommen.
+
+<sup>5</sup> Die zuständige Bewilligungsbehörde kann bei Aktivitäten in den Bereichen Sport nach Artikeln 6*e* Absatz 1 Buchstabe b und Kultur nach Artikel 6*f* Absätze 2 Buchstabe c und 3 Ausnahmen von den Einschränkungen vorsehen, wenn das Schutzkonzept spezifische Schutzmassnahmen enthält.
+
+<sup>6</sup> Die Schutzmassnahmen werden in Anhang 3 näher ausgeführt.
+
+###### Art. 6b<sup>bis</sup>[^53] Besondere Bestimmungen für Grossveranstaltungen: Zusätzliche Vorgaben für Veranstaltungen zwischen dem 1. Juli und dem 19. August 2021
+
+<sup>1</sup>
+
+Für Grossveranstaltungen, die zwischen dem 1. Juli und dem 19. August 2021 durchgeführt werden, gilt zusätzlich zu den Vorgaben nach Artikel 6*b* Folgendes:
+
+- a. Die maximale Anzahl Personen, seien es Besucherinnen und Besucher oder Teilnehmende, beträgt 3000.
+- b. Bei Publikumsveranstaltungen im Freien beträgt die maximale Anzahl 5000 Personen, wenn dem Publikum ausschliesslich Sitzplätze zur Verfügung stehen.
+- c. Die zuständige Bewilligungsbehörde kann bei Veranstaltungen, die auf längeren Wegstrecken oder auf Strecken im freien Gelände stattfinden, Ausnahmen von der maximalen Personenzahl nach den Buchstaben a und b erlauben, wenn aufgrund örtlicher Gegebenheiten keine Absperrung möglich ist.
+- d. Für den Zuschauerbereich gilt eine Sitzpflicht; Ausnahmen sind möglich bei Zuschauerbereichen entlang von Wegstrecken oder im freien Gelände sowie bei Veranstaltungen im Freien, die üblicherweise ohne Sitzplätze durchgeführt werden.
+- e. Die zuständige Bewilligungsbehörde legt unter Berücksichtigung der örtlichen Gegebenheiten und des vorliegenden Schutzkonzepts fest, in welchem Umfang die in der Einrichtung verfügbaren Plätze höchstens besetzt werden dürfen. Dieser Wert darf bei Sitzplätzen zwei Drittel und bei Stehplätzen die Hälfte der Kapazität für Besucherinnen und Besucher nicht überschreiten.
+- f. Die Konsumation von Speisen und Getränken ausserhalb von Restaurationsbetrieben ist nur am Sitzplatz zulässig.
+
+<sup>2</sup> Es gelten überdies die zusätzlichen Vorgaben nach Anhang 3 Ziffer 2.
+
+###### Art. 6b<sup>ter</sup>[^54] Besondere Bestimmungen für Grossveranstaltungen: Zusätzliche Vorgaben für Veranstaltungen ab dem 20. August 2021
+
+Für Grossveranstaltungen, die ab dem 20. August 2021 durchgeführt werden, gilt zusätzlich zu den Vorgaben nach Artikel 6*b* Folgendes:
+
+- a. Die maximale Anzahl Personen, seien es Besucherinnen und Besucher oder Teilnehmende, beträgt 10 000.
+- b. Die zuständige Bewilligungsbehörde kann bei Veranstaltungen, die auf längeren Wegstrecken oder auf Strecken im freien Gelände stattfinden, Ausnahmen von der maximalen Personenzahl nach Buchstabe a erlauben, wenn aufgrund örtlicher Gegebenheiten keine Absperrung möglich ist.
+- c. Bei Publikumsveranstaltungen im Freien, bei denen dem Publikum ausschliesslich Sitzplätze zur Verfügung stehen, gilt keine Begrenzung der Personenanzahl.
+
+###### Art. 6b<sup>quater</sup>[^55] Pilotprojekte zur Durchführung von Grossveranstaltungen
+
+<sup>1</sup> Um Modelle für eine sichere und praxistaugliche Durchführung von Grossveranstaltungen zu erproben, kann die zuständige kantonale Behörde die Durchführung entsprechender Pilotprojekte bewilligen, die vom 1. Juni 2021 bis zum 30. Juni 2021 durchgeführt werden.
+
+<sup>2</sup> Jeder Kanton darf höchstens fünf Pilotprojekte bewilligen und berücksichtigt dabei die verschiedenen Veranstaltungstypen.
+
+<sup>3</sup> Pilotprojekte müssen mit mindestens 300 und dürfen in Innenräumen mit höchstens 600, im Freien mit höchstens 1000 Personen, seien es Besucherinnen und Besucher oder Teilnehmende, durchgeführt werden. Im Übrigen gelten die Schutzmassnahmen und Vorgaben nach den Artikeln 6*b* und 6*b*<sup>bis</sup>.
+
+<sup>4</sup>
+
+Die Bewilligung kann nur erteilt werden, wenn:
+
+- a. die Voraussetzungen nach Artikel 6*a* Absatz 2 Buchstaben a und b erfüllt sind;
+- b. der Organisator ein Schutzkonzept nach Artikel 4 und Anhang 3 Ziffern 1 und 2 vorlegt, das auf einer Analyse der Risiken der entsprechenden Veranstaltung beruht und Erkenntnisse über die praktische Durchführung von gleichartigen Grossveranstaltungen erwarten lässt;
+- c. der Organisator eine Evaluation der Durchführung der Veranstaltung vorsieht.
+
+<sup>5</sup>
+
+Die Evaluation muss zur Erreichung des Ziels nach Absatz 1 insbesondere über folgende Punkte Auskunft geben:
+
+- a. Erfahrungen betreffend die Zugangskontrolle, insbesondere betreffend deren Organisation, Testangebote vor Ort und deren Nutzung, die Anzahl Personen, denen der Zugang verwehrt werden musste, und die Gründe hierfür, sowie Verbesserungsmöglichkeiten;
+- b. Erfahrungen mit der Umsetzung des Schutzkonzepts, insbesondere betreffend die Lenkung der Personenströme, die Befolgung der Vorgaben durch die Besucherinnen, Besucher und teilnehmenden Personen, die Praxistauglichkeit der Vorgaben, sowie Verbesserungsmöglichkeiten.
+
+<sup>6</sup> Der Organisator legt die Ergebnisse der Evaluation innerhalb von zehn Tagen nach Abschluss der Veranstaltung der zuständigen Bewilligungsbehörde sowie, unter Beilage der kantonalen Bewilligung und des umgesetzten Schutzkonzepts, dem BAG vor.
+
+<sup>7</sup> Für den Widerruf einer Bewilligung oder den Erlass zusätzlicher Einschränkungen gilt Artikel 6*a* Absatz 5.
+
+<sup>8</sup> Der Kanton informiert das BAG über die Erteilung und den Widerruf einer Bewilligung.
+
+###### Art. 6b<sup>quinquies</sup>[^56] Besondere Bestimmungen für grosse Fach- und Publikumsmessen
+
+<sup>1</sup> Fach- und Publikumsmessen mit mehr als 1000 Besucherinnen und Besuchern sind ab dem 1. Juli 2021 zulässig, wenn die zuständige kantonale Behörde dem Organisator für ihre Durchführung eine Bewilligung erteilt. Die Bewilligungsvoraussetzungen und die Widerrufsvoraussetzungen nach Artikel 6*a* Absätze 2, 4 und 5 sind anwendbar.
+
+<sup>2</sup>
+
+Für Fach- und Publikumsmessen gilt zudem Folgendes:
+
+- a. Wird der Zugang auf geimpfte und genesene Personen sowie auf Personen mit einem negativen Testresultat nach Artikel 6*b* Absatz 1 eingeschränkt, so ist die Anzahl anwesender Personen so zu begrenzen, dass für jede Person eine Mindestfläche gemäss Anhang 3 Ziffer 3.2 zur Verfügung steht; für die Durchführung der Kontrolle gilt Anhang 3 Ziffer 3.1.
+- b. Steht der Zugang auch Personen offen, welche die Anforderungen nach Artikel 6*b* Absatz 1 nicht erfüllen, so gilt eine Begrenzung der Anzahl anwesender Personen gemäss Anhang 3 Ziffer 3.3.
+- c. Die Pflicht zum Tragen einer Gesichtsmaske richtet sich nach Artikel 3*b*.
+
+###### Art. 6c[^57] Besondere Bestimmungen für Versammlungen politischer Körperschaften, politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen
 
 <sup>1</sup>
 
@@ -290,11 +402,13 @@ Folgende Veranstaltungen unterliegen keinen Beschränkungen der Personenzahl:
 
 - a. Versammlungen der Legislativen auf eidgenössischer, kantonaler und kommunaler Ebene;
 - b. unaufschiebbare Versammlungen öffentlich-rechtlicher Körperschaften;
-- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^48] notwendig sind.
+- c. Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 2007[^58] notwendig sind.
 
 <sup>2</sup> Für politische und zivilgesellschaftliche Kundgebungen und für Unterschriftensammlungen sind die Artikel 4–6 nicht anwendbar. Die Teilnehmerinnen und Teilnehmer müssen eine Gesichtsmaske tragen; es gelten jedoch die Ausnahmen nach Artikel 3*b* Absatz 2 Buchstaben a und b.
 
-###### Art. 6d[^49] Besondere Bestimmungen für Bildungseinrichtungen
+<sup>3</sup> Für Veranstaltungen nach den Absätzen 1 und 2 sind die Artikel 6*a*–6*b*<sup>quater</sup> nicht anwendbar.[^59]
+
+###### Art. 6d[^60] Besondere Bestimmungen für Bildungseinrichtungen
 
 <sup>1</sup>
 
@@ -320,7 +434,7 @@ Bei Präsenzveranstaltungen ausserhalb der obligatorischen Schule gilt eine Pfli
 - a. für Personen nach Artikel 3*b* Absatz 2 Buchstabe b;
 - b. in Situationen, in denen das Tragen einer Maske den Unterricht wesentlich erschwert.
 
-###### Art. 6e[^50] Besondere Bestimmungen für den Sportbereich
+###### Art. 6e[^61] Besondere Bestimmungen für den Sportbereich
 
 <sup>1</sup>
 
@@ -339,7 +453,7 @@ Folgende Sportaktivitäten sind zulässig:
 
 <sup>2</sup> Sportaktivitäten in Gruppen bis zu 5 Personen nach Absatz 1 Buchstaben a und b sind von der Pflicht zur Erarbeitung eines Schutzkonzepts nach Artikel 4 ausgenommen.
 
-###### Art. 6f[^51] Besondere Bestimmungen für den Kulturbereich
+###### Art. 6f[^62] Besondere Bestimmungen für den Kulturbereich
 
 <sup>1</sup> Für den Betrieb von Museen, Bibliotheken, Archiven und vergleichbaren Kulturinstitutionen gilt einzig die Schutzkonzeptpflicht nach Artikel 4 sowie die Vorgaben nach Artikel 5*d* Absatz 1.
 
@@ -361,7 +475,7 @@ Im professionellen Bereich der Kultur sind alle Aktivitäten von Künstlerinnen 
 
 <sup>4</sup> Veranstaltungen nach Absatz 2 Buchstaben a, c und d in Gruppen bis zu 5 Personen sind von der Pflicht zur Erarbeitung eines Schutzkonzepts nach Artikel 4 ausgenommen.
 
-###### Art. 6g[^52] Besondere Bestimmungen für die Kinder- und Jugendarbeit
+###### Art. 6g[^63] Besondere Bestimmungen für die Kinder- und Jugendarbeit
 
 <sup>1</sup>
 
@@ -380,17 +494,17 @@ Aktivitäten von Organisationen und Institutionen der offenen Kinder- und Jugend
 
 <sup>1</sup>
 
-Die zuständige kantonale Behörde kann Erleichterungen gegenüber den Vorgaben nach Artikel 4 Absätze 2–4 sowie nach den Artikeln 6–6*f* bewilligen, wenn:[^53]
+Die zuständige kantonale Behörde kann Erleichterungen gegenüber den Vorgaben nach Artikel 4 Absätze 2–4 sowie nach den Artikeln 6 und 6*c*–6*f* bewilligen, wenn:[^64]
 
 - a. überwiegende öffentliche Interessen dies gebieten;
-- a<sup>bis</sup>.[^54] die epidemiologische Lage im Kanton oder in der betreffenden Region dies aufgrund der Indikatoren nach Artikel 8 Absatz 1 Buchstabe a zulässt; und
-- b.[^55] vom Veranstalter oder Betreiber ein Schutzkonzept nach Artikel 4 vorgelegt wird, das spezifische Massnahmen umfasst, welche die Verbreitung des Coronavirus verhindern und Übertragungsketten unterbrechen.
+- a<sup>bis</sup>.[^65] die epidemiologische Lage im Kanton oder in der betreffenden Region dies aufgrund der Indikatoren nach Artikel 8 Absatz 1 Buchstabe a zulässt; und
+- b.[^66] vom Veranstalter oder Betreiber ein Schutzkonzept nach Artikel 4 vorgelegt wird, das spezifische Massnahmen umfasst, welche die Verbreitung des Coronavirus verhindern und Übertragungsketten unterbrechen.
 
-<sup>2–5</sup> ...[^56]
+<sup>2–5</sup> ...[^67]
 
-<sup>6</sup> ...[^57]
+<sup>6</sup> ...[^68]
 
-###### Art. 8[^58] Zusätzliche Massnahmen der Kantone
+###### Art. 8[^69] Zusätzliche Massnahmen der Kantone
 
 <sup>1</sup>
 
@@ -419,11 +533,11 @@ Die Betreiber und Organisatoren müssen:
 - a. ihr Schutzkonzept den zuständigen kantonalen Behörden auf deren Verlangen vorweisen;
 - b. den zuständigen kantonalen Behörden den Zutritt zu den Einrichtungen, Betrieben und Veranstaltungen gewähren.
 
-<sup>1bis</sup> Die zuständigen kantonalen Behörden kontrollieren regelmässig die Einhaltung der Schutzkonzepte.[^59]
+<sup>1bis</sup> Die zuständigen kantonalen Behörden kontrollieren regelmässig die Einhaltung der Schutzkonzepte.[^70]
 
-<sup>2</sup> Stellen sie fest, dass kein ausreichendes Schutzkonzept vorliegt oder dieses nicht oder nicht vollständig umgesetzt wird, so treffen sie umgehend die geeigneten Massnahmen. Sie können Mahnungen aussprechen, Einrichtungen oder Betriebe schliessen oder Veranstaltungen verbieten oder auflösen.[^60]
+<sup>2</sup> Stellen sie fest, dass kein ausreichendes Schutzkonzept vorliegt oder dieses nicht oder nicht vollständig umgesetzt wird, so treffen sie umgehend die geeigneten Massnahmen. Sie können Mahnungen aussprechen, Einrichtungen oder Betriebe schliessen oder Veranstaltungen verbieten oder auflösen.[^71]
 
-<sup>3</sup> ...[^61]
+<sup>3</sup> ...[^72]
 
 # 4. Abschnitt: Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
 
@@ -433,21 +547,21 @@ Die Betreiber und Organisatoren müssen:
 
 <sup>1bis</sup>
 
-In Innenräumen, einschliesslich Fahrzeugen, in denen sich mehr als eine Person aufhält, muss jede Person eine Gesichtsmaske tragen. Diese Pflicht gilt nicht für:[^62]
+In Innenräumen, einschliesslich Fahrzeugen, in denen sich mehr als eine Person aufhält, muss jede Person eine Gesichtsmaske tragen. Diese Pflicht gilt nicht für:[^73]
 
-- a.[^63] ...
+- a.[^74] ...
 - b. Tätigkeiten, bei denen aus Sicherheitsgründen oder aufgrund der Art der Tätigkeit keine Maske getragen werden kann;
-- c.[^64] Personen, die nach Artikel 3*b* Absatz 2 von der Pflicht, eine Gesichtsmaske zu tragen, ausgenommen sind.[^65]
+- c.[^75] Personen, die nach Artikel 3*b* Absatz 2 von der Pflicht, eine Gesichtsmaske zu tragen, ausgenommen sind.[^76]
 
-<sup>2</sup> Die Arbeitgeber treffen weitere Massnahmen gemäss dem STOP-Prinzip (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung), namentlich die physische Trennung, getrennte Teams oder das Tragen von Gesichtsmasken in Aussenbereichen.[^66]
+<sup>2</sup> Die Arbeitgeber treffen weitere Massnahmen gemäss dem STOP-Prinzip (Substitution, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung), namentlich die physische Trennung, getrennte Teams oder das Tragen von Gesichtsmasken in Aussenbereichen.[^77]
 
-<sup>3</sup> Wo dies aufgrund der Art der Aktivität möglich und mit verhältnismässigem Aufwand umsetzbar ist, sorgen die Arbeitgeber dafür, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtungen von zu Hause aus erfüllen. Sie treffen zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen. Für die gestützt auf diese Bestimmung angeordnete Erfüllung der Arbeitsverpflichtung von zu Hause aus sind den Arbeitnehmerinnen und Arbeitnehmern keine Auslagenentschädigungen geschuldet.[^67]
+<sup>3</sup> Wo dies aufgrund der Art der Aktivität möglich und mit verhältnismässigem Aufwand umsetzbar ist, sorgen die Arbeitgeber dafür, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtungen von zu Hause aus erfüllen. Sie treffen zu diesem Zweck die geeigneten organisatorischen und technischen Massnahmen. Für die gestützt auf diese Bestimmung angeordnete Erfüllung der Arbeitsverpflichtung von zu Hause aus sind den Arbeitnehmerinnen und Arbeitnehmern keine Auslagenentschädigungen geschuldet.[^78]
 
-<sup>4</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^68].[^69]
+<sup>4</sup> Für den Schutz besonders gefährdeter Arbeitnehmerinnen und Arbeitnehmer gilt zudem Artikel 27*a* der Covid-19-Verordnung 3 vom 19. Juni 2020[^79].[^80]
 
 ###### Art. 11 Vollzug, Kontrollen und Mitwirkungspflichten
 
-<sup>1</sup> In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^70] obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981<sup>[^71]</sup> über die Unfallversicherung.
+<sup>1</sup> In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsgesetzes vom 13. März 1964[^81] obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 1981<sup>[^82]</sup> über die Unfallversicherung.
 
 <sup>2</sup> Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten jederzeit unangemeldet Kontrollen durchführen.
 
@@ -470,19 +584,28 @@ Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Fo
 
 # 6. Abschnitt: Strafbestimmungen
 
-###### Art. 13[^72]
+###### Art. 13[^83]
 
 Mit Busse wird bestraft, wer:
 
-- a.[^73] als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach Artikel 4 Absätze 1 und 2 sowie nach den Artikeln 5*a,*5*d* Absatz 1, 6 Absatz 1<sup>bis</sup> Buchstaben a–d und 6*d*–6*g* nicht einhält;
+- a.[^84] als Betreiber oder Organisator vorsätzlich oder fahrlässig seine Verpflichtungen nach Artikel 4 Absätze 1 und 2 sowie nach den Artikeln 5*a*, 5*d* Absatz 1, 6 Absatz 1<sup>bis</sup> Buchstaben b–d, 6*b* Absatz 1, 6*b*<sup>bis</sup> Absatz 1 Buchstabe e, 6*b*<sup>quater</sup> Absätze 3 und 6, 6*b*<sup>quinquies</sup> Absatz 2 Buchstaben a und b und 6*d*–6*g* nicht einhält;
 - b. als Betreiber oder Organisator vorsätzlich oder fahrlässig die nach Artikel 5 erhobenen Kontaktdaten entgegen Artikel 5 Absatz 3 zu anderen Zwecken bearbeitet oder länger als 14 Tage nach der Teilnahme an der Veranstaltung oder dem Besuch der Einrichtung oder des Betriebs aufbewahrt;
-- c.[^74] ...
-- d.[^75] vorsätzlich eine Veranstaltung mit mehr Personen durchführt, als nach Artikel 6 Absatz 1 oder 1<sup>bis</sup> zulässig sind, oder vorsätzlich an einer solchen Veranstaltung teilnimmt;
-- e.[^76] vorsätzlich Messen durchführt, deren Durchführung nach Artikel 6 Absatz 3 verboten ist;
-- f.[^77] entgegen Artikel 3*a* oder 3*b* Absatz 1 in Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen und Aussenbereichen von Einrichtungen und Betrieben, einschliesslich Märkten, in Wartebereichen von Bahn, Bus, Tram und Seilbahnen oder in Bahnhöfen, Flughäfen oder anderen Zugangsbereichen des öffentlichen Verkehrs vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 3*a* Absatz 1 oder Artikel 3*b* Absätze 2 und 2<sup>bis</sup> gegeben ist;
+- c.[^85] ...
+- d.[^86] vorsätzlich eine Veranstaltung oder eine Fach- oder Publikumsmesse mit mehr Personen durchführt, als nach Artikel 6 Absatz 1, 1<sup>bis</sup> Buchstabe a <br> oder 2, 6*b*<sup>bis</sup> Absatz 1 Buchstabe a oder b, 6*b*<sup>ter</sup> Buchstabe a, 6*b*<sup>quater</sup> Absatz 3 oder 6*b*<sup>quinquies</sup> Absatz 2 Buchstabe a oder b zulässig sind, oder vorsätzlich an einer Veranstaltung nach Artikel 6 Absatz 1, 1<sup>bis</sup> oder 2 mit mehr Personen, als zulässig sind, teilnimmt;
+- e.[^87] vorsätzlich Messen durchführt, deren Durchführung nach Artikel 6 Absatz 3 verboten ist;
+- e<sup>bis</sup>.[^88] vorsätzlich eine Grossveranstaltung nach Artikel 6*a* Absatz 1 oder eine Fach- oder Publikumsmesse nach Artikel 6*b*<sup>quinquies</sup> Absatz 1 ohne die dafür erforderliche Bewilligung oder abweichend vom bewilligten Schutzkonzept durchführt;
+- f.[^89] entgegen Artikel 3*a* oder 3*b* Absatz 1 in Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen und Aussenbereichen von Einrichtungen und Betrieben, einschliesslich Märkten, Messen und Grossveranstaltungen, in Wartebereichen von Bahn, Bus, Tram und Seilbahnen oder in Bahnhöfen, Flughäfen oder anderen Zugangsbereichen des öffentlichen Verkehrs vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 3*a* Absatz 1, 3*b* Absatz 2 oder 2<sup>bis</sup> oder 6*b* Absatz 4 zweiter Satz gegeben ist;
 - g. vorsätzlich gegen das Verbot von Menschenansammlungen im öffentlichen Raum nach Artikel 3*c* Absatz 1 oder nach einer strengeren Bestimmung des kantonalen Rechts verstösst;
-- h.[^78] als Gast eines Restaurations- oder Barbetriebs oder als Besucherin oder Besucher einer Veranstaltung vorsätzlich gegen die Sitzpflicht nach Artikel 5*a* Absatz 3 Buchstabe b beziehungsweise nach Artikel 6 Absatz 1<sup>bis</sup> Buchstabe c verstösst;
+- h.[^90] als Gast eines Restaurations- oder Barbetriebs oder als Besucherin oder Besucher einer Veranstaltung vorsätzlich gegen die Sitzpflicht nach Artikel 5*a* Absatz 3 Buchstabe b, 6 Absatz 1<sup>bis</sup> Buchstabe c oder 6*b*<sup>bis</sup> Absatz 1 Buchstabe d verstösst;
 - i. an einer politischen oder zivilgesellschaftlichen Kundgebung oder einer Unterschriftensammlung vorsätzlich oder fahrlässig keine Gesichtsmaske trägt, sofern nicht eine Ausnahme nach Artikel 6*c* Absatz 2 zweiter Satz gegeben ist.
+
+# 6a. Abschnitt:[^91] Nachführung der Anhänge
+
+###### Art. 13a
+
+<sup>1</sup> Das Eidgenössische Departement des Innern führt die Anhänge 1–3 gemäss den aktuellen wissenschaftlichen Erkenntnissen nach.
+
+<sup>2</sup> Es führt Anhang 1 im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung nach, Anhang 2 nach Anhörung der Eidgenössischen Kommission für Impffragen.
 
 # 7. Abschnitt: Schlussbestimmungen
 
@@ -490,9 +613,9 @@ Mit Busse wird bestraft, wer:
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-...[^79]
+...[^92]
 
-###### Art. 14a[^80]
+###### Art. 14a[^93]
 
 ###### Art. 15 Inkrafttreten und Geltungsdauer
 
@@ -500,11 +623,11 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 <sup>2</sup> Artikel 6 Absatz 4 und Artikel 14 Ziffer 2 treten am 20. Juni 2020 um 00.00 Uhr in Kraft.
 
-<sup>3</sup> ...[^81]
+<sup>3</sup> ...[^94]
 
-<sup>4</sup> ...[^82]
+<sup>4</sup> ...[^95]
 
-<sup>5</sup> ...[^83]
+<sup>5</sup> ...[^96]
 
 Anhang 1
 
@@ -598,6 +721,86 @@ Anhang 1
 
 Anhang 2
 
+(Art. 6*b* Abs. 1 Bst. a und b sowie Art. 13*a*)
+
+# Vorgaben für den Zugang genesener und geimpfter Personen zu Grossveranstaltungen
+
+## 1 Geimpfte Personen
+
+- 1.1
+  Als geimpfte Personen, die zum Zugang zu Grossveranstaltungen nach Artikel *6b*Absatz 1 Buchstabe a berechtigt sind, gelten Personen, die mit einem Impfstoff geimpft wurden, der:
+  - a. über eine Zulassung in der Schweiz verfügt und gemäss den Empfehlungen des BAG vollständig verimpft wurde;
+  - b. über eine Zulassung der Europäischen Arzneimittelagentur für die Europäische Union verfügt und gemäss den Vorgaben oder Empfehlungen des Staates, in dem die Impfung durchgeführt wurde, vollständig verimpft wurde.
+- 1.2 Die Dauer, während der geimpfte Personen Zugang erhalten zu Grossveranstaltungen, beträgt 6 Monate ab vollständig erfolgter Impfung.
+
+## 2 Genesene Personen
+
+Die Dauer, während der genesene Personen nach Artikel 6*b* Absatz 1 Buchstabe b Zugang erhalten zu Grossveranstaltungen, beträgt 6 Monate ab dem 11. Tag nach der Bestätigung der Ansteckung.
+
+Anhang 3
+
+(Art. 6*b* Abs. 6, 6*b*<sup>bis</sup> Abs. 2, 6*b*<sup>quater</sup> Abs. 4 Bst. b und <br>6*b*<sup>quinquies</sup> Abs. 2 Bst. a und b)
+
+# Vorgaben für Grossveranstaltungen und grosse Fach- und Publikumsmessen
+
+## 1 Generelle Vorgaben für Grossveranstaltungen
+
+- 1.1 Der Organisator muss die Zutrittsberechtigung nach Artikel 6*b* Absatz 1 anhand eines Covid-19-Zertifikats nach Artikel 6*a* des Covid-19-Gesetzes vom 25. September 2020[^97] kontrollieren.
+- 1.2
+  Wurde noch kein Zertifikat nach Ziffer 1.1 eingeführt, so ist die Zutrittsberechtigung anhand eines hinreichenden Nachweises zu kontrollieren. Dieser muss einer aktuell üblichen Nachweisform entsprechen und hinsichtlich seiner Echtheit überprüft werden. Er muss neben dem Namen, Vornamen und Geburtsdatum der betreffenden Person folgende Angaben enthalten:
+  - a.
+    beim Nachweis einer Impfung:
+    - – Datum der Impfung,
+    - – verwendeter Impfstoff,
+    - – Bezeichnung und Adresse der Impfstelle;
+  - b.
+    beim Nachweis einer früheren Ansteckung und Genesung:
+    - – Bestätigung der Ansteckung einschliesslich Name und Adresse der bestätigenden Stelle (Teststelle, Ärztin oder Arzt, Apotheke, Spital), oder
+    - – Bestätigung der Aufhebung der Absonderung oder ärztliche Bestätigung der Genesung;
+  - c.
+    beim Nachweis eines negativen Testergebnisses:
+    - – Datum und Zeit der Probeentnahme
+    - – Art der Testung,
+    - – Testergebnis selber,
+    - – Bezeichnung und Adresse der Teststelle.
+- 1.3 Der Organisator muss beim Zutritt die Identität der Personen anhand eines amtlichen Ausweises oder eines anderen geeigneten amtlichen Dokuments überprüfen.
+- 1.4
+  Er darf im Rahmen der Zugangskontrolle nach den Ziffern 1.1–1.3 nur dann Personendaten bearbeiten, wenn dies zur Umsetzung der Kontrolle erforderlich ist. Dabei gilt Folgendes:
+  - a. Der Organisator muss die betroffenen Personen frühzeitig über die Datenbearbeitung informieren.
+  - b. Die Daten dürfen zu keinen anderen Zwecken bearbeitet werden.
+  - c. Sie dürfen nur dann aufbewahrt werden, wenn dies zur Sicherstellung der Zugangskontrolle erforderlich ist. Diesfalls müssen sie spätestens zwölf Stunden nach Abschluss der Veranstaltungen vernichtet werden.
+- 1.5
+  Das Schutzkonzept enthält Massnahmen, die den in der Risikoanalyse aufgezeigten Gefährdungen der Grossveranstaltung wirksam begegnen, namentlich in Bezug auf:
+  - a. die Art der Veranstaltung;
+  - b. die örtlichen und infrastrukturellen Gegebenheiten des Veranstaltungsorts;
+  - c. die geordnete und lückenlose Durchführung der Zugangskontrolle, einschliesslich der Schulung des Personals;
+  - d. die Gewährleistung der Einhaltung und die Kontrolle des Tragens von Gesichtsmasken in Zugangs-, Pausen- und Sanitärbereichen am Veranstaltungsort sowie im Zuschauerbereich;
+  - e. das Vorgehen beim Auftreten von Verdachts- und Infektionsfällen bei Besucherinnen und Besuchern, bei Teilnehmenden sowie beim Personal, das mit dem Publikum Kontakt hat;
+  - f. die Hygiene, insbesondere die Bereitstellung von Desinfektionsmitteln, periodische Reinigungen, Lüftung;
+  - g. die Information der Besucherinnen und Besucher sowie der Teilnehmenden über geltende Hygiene- und Verhaltensmassnahmen, insbesondere über das Vorgehen bei einer nach der Veranstaltung bekannt werdenden Infektion;
+  - h. die Schulung des Personals betreffend die geltenden Massnahmen, die Erkennung von Covid-19-Symptomen und das Vorgehen bei einem Verdacht auf einen Infektionsfall im Publikum;
+  - i. das Vorgehen bei Widerhandlungen von Besucherinnen und Besuchern und Teilnehmenden gegen die Vorgaben des Schutzkonzepts.
+- 1.6 Im Übrigen gelten die Vorgaben nach Anhang 1 Ziffern 1 und 2.
+
+## 2 Zusätzliche Vorgaben für Grossveranstaltungen vom 1. Juli bis zum 19. August 2021
+
+- 2.1 Allgemeine Vorgaben
+  - a. Die Personenflüsse im Zugangsbereich vor dem Veranstaltungsort oder der Veranstaltungseinrichtung müssen in Absprache mit den örtlichen Sicherheitskräften und Verkehrsbetrieben geregelt werden.
+  - b. Die Personenflüsse, namentlich in Zugangs-, Pausen- und Sanitärbereichen, müssen in räumlicher und zeitlicher Hinsicht so gestaltet werden, dass der erforderliche Abstand nach Möglichkeit eingehalten wird.
+  - c. Die Sitz- und Stehplatzbereiche sind so zu besetzen, dass der erforderliche Abstand nach Möglichkeit eingehalten wird.
+- 2.2
+  Das Schutzkonzept muss in Ergänzung zu Ziffer 1.5 weitere Massnahmen enthalten in Bezug auf:
+  - a. die typischen Verhaltensweisen der Besucherinnen und Besucher und der Teilnehmenden;
+  - b. die Bereiche, in denen der Abstand voraussichtlich nicht eingehalten werden kann oder Menschenansammlungen zu erwarten sind;
+  - c. die An- und Abreise von Besucherinnen und Besuchern und Teilnehmenden (öffentlicher Verkehr, private Verkehrsmittel, typischerweise vor oder nach der Veranstaltung besuchte Restaurationsbetriebe);
+  - d. die Steuerung des Verhaltens der Teilnehmenden.
+
+## 3 Vorgaben für grosse Fach- und Publikumsmessen nach Artikel 6b<sup>quinquies</sup>
+
+- 3.1 Für die Zugangskontrolle gelten die Ziffern 1.1–1.4.
+- 3.2 Bei Fach- und Publikumsmessen mit einer Zugangsbeschränkung nach Artikel 6*b*<sup>quinquies</sup> Absatz 2 Buchstabe a ist der Zugang so zu beschränken, dass für jede Person mindestens 4 Quadratmeter Fläche zur Verfügung stehen.
+- 3.3 Bei Fach- und Publikumsmessen nach Artikel 6*b*<sup>quinquies</sup> Absatz 2 Buchstabe b ist der Zugang so zu beschränken, dass für jede Person mindestens 10 Quadratmeter Fläche zur Verfügung stehen.
+
 [^1]: SR 818.101
 [^2]: Eingefügt durch Ziff. I der V vom 2. Juli 2020, in Kraft seit 6. Juli 2020 (AS 2020 2735).
 [^3]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche, Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Neues Coronavirus > So schützen wir uns.
@@ -630,54 +833,68 @@ Anhang 2
 [^30]: Fassung gemäss Ziff. II 2 der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^31]: Fassung gemäss Ziff. II 2 der V vom 12. März 2021, in Kraft seit 15. März 2021 (AS 2021 145).
 [^32]: Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-[^33]: Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-[^34]: Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; Homeoffice-Empfehlung) (AS 2020 4159). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
-[^35]: Eingefügt durch Ziff. I der V vom 11. Dez. 2020 (Einschränkungen von Veranstaltungen und von Öffnungszeiten von Restaurants und andern öffentlich zugänglichen Einrichtungen und Betrieben) (AS 2020 5377). Aufgehoben durch Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), mit Wirkung seit 1. März 2021 (AS 2021 110).
-[^36]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
-[^37]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Massnahmenverschärfung Dezember) (AS 2020 5813). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
-[^38]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Weitere Massnahmenverschärfungen), in Kraft vom 18. Jan. 2021 bis zum 28. Febr. 2021 (AS 2021 7).
-[^39]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
-[^40]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
+[^33]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^34]: Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+[^35]: Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; Homeoffice-Empfehlung) (AS 2020 4159). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
+[^36]: Eingefügt durch Ziff. I der V vom 11. Dez. 2020 (Einschränkungen von Veranstaltungen und von Öffnungszeiten von Restaurants und andern öffentlich zugänglichen Einrichtungen und Betrieben) (AS 2020 5377). Aufgehoben durch Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), mit Wirkung seit 1. März 2021 (AS 2021 110).
+[^37]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
+[^38]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Massnahmenverschärfung Dezember) (AS 2020 5813). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
+[^39]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Weitere Massnahmenverschärfungen), in Kraft vom 18. Jan. 2021 bis zum 28. Febr. 2021 (AS 2021 7).
+[^40]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
 [^41]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
 [^42]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
 [^43]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
-[^44]: Eingefügt durch Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
-[^45]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
-[^46]: Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679). Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
-[^47]: Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679). Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-[^48]: SR 192.12
-[^49]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz) (AS 2020 4503). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
-[^50]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz) (AS 2020 4503). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
-[^51]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz) (AS 2020 4503). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
-[^52]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden) (AS 2021 110, 157). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
-[^53]: Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
-[^54]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
-[^55]: Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
-[^56]: Eingefügt durch Ziff. I der V vom 11. Dez. 2020 (Einschränkungen von Veranstaltungen und von Öffnungszeiten von Restaurants und andern öffentlich zugänglichen Einrichtungen und Betrieben) (AS 2020 5377). Aufgehoben durch Ziff. I der V vom 6. Jan. 2021 (Aufhebung bestimmter Möglichkeiten kantonaler Erleichterungen), mit Wirkung seit 9. Jan. 2021 (AS 2021 2).
-[^57]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Massnahmenverschärfung Dezember) (AS 2020 5813). Aufgehoben durch Ziff. I der V vom 6. Jan. 2021 (Aufhebung bestimmter Möglichkeiten kantonaler Erleichterungen), mit Wirkung seit 9. Jan. 2021 (AS 2021 2).
-[^58]: Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
-[^59]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Fassung gemäss Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), in Kraft seit 13. Mai 2021 (AS 2021 275).
-[^60]: Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
-[^61]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
-[^62]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
-[^63]: Aufgehoben durch Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), mit Wirkung seit 1. März 2021 (AS 2021 110).
-[^64]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
-[^65]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-[^66]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
-[^67]: Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; Homeoffice-Empfehlung) (AS 2020 4159). Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
-[^68]: SR 818.101.24
-[^69]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Weitere Massnahmenverschärfungen) (AS 2021 7). Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
-[^70]: SR 822.11
-[^71]: SR 832.20
-[^72]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Erweiterung der Strafbestimmungen und Einführung des Ordnungsbussenverfahrens), in Kraft vom 1. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 52).
-[^73]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
-[^74]: Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
-[^75]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
-[^76]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
-[^77]: Fassung gemäss Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), in Kraft seit 13. Mai 2021 (AS 2021 275).
-[^78]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
-[^79]: Die Änderungen können unter AS 2020 2213 konsultiert werden.
-[^80]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
-[^81]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
-[^82]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen) (AS 2020 3547). Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
-[^83]: Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679). Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
+[^44]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
+[^45]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^46]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^47]: Eingefügt durch Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
+[^48]: Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
+[^49]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^50]: Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679). Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^51]: In Kraft bis zum 19. Aug. 2021 (AS 2021 297).
+[^52]: Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679). Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^53]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft vom 27. Mai 2021 bis zum 19. Aug. 2021 (AS 2021 297).
+[^54]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^55]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft vom 27. Mai 2021 bis zum 30. Juni 2021 (AS 2021 297).
+[^56]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^57]: Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679). Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+[^58]: SR 192.12
+[^59]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^60]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz) (AS 2020 4503). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft seit 19. April 2021 (AS 2021 213).
+[^61]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz) (AS 2020 4503). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
+[^62]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz) (AS 2020 4503). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
+[^63]: Eingefügt durch Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden) (AS 2021 110, 157). Fassung gemäss Ziff. I der V vom 14. April 2021 (Lockerungen: sozialmedizinische Institutionen, Gastronomiebetriebe, Veranstaltungen, Innenbereiche von Einrichtungen in den Bereichen Kultur, Unterhaltung, Freizeit und Sport), in Kraft vom 19. Apr. bis zum 31. Mai 2021 (AS 2021 213).
+[^64]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^65]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+[^66]: Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+[^67]: Eingefügt durch Ziff. I der V vom 11. Dez. 2020 (Einschränkungen von Veranstaltungen und von Öffnungszeiten von Restaurants und andern öffentlich zugänglichen Einrichtungen und Betrieben) (AS 2020 5377). Aufgehoben durch Ziff. I der V vom 6. Jan. 2021 (Aufhebung bestimmter Möglichkeiten kantonaler Erleichterungen), mit Wirkung seit 9. Jan. 2021 (AS 2021 2).
+[^68]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Massnahmenverschärfung Dezember) (AS 2020 5813). Aufgehoben durch Ziff. I der V vom 6. Jan. 2021 (Aufhebung bestimmter Möglichkeiten kantonaler Erleichterungen), mit Wirkung seit 9. Jan. 2021 (AS 2021 2).
+[^69]: Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+[^70]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Fassung gemäss Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), in Kraft seit 13. Mai 2021 (AS 2021 275).
+[^71]: Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+[^72]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
+[^73]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
+[^74]: Aufgehoben durch Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), mit Wirkung seit 1. März 2021 (AS 2021 110).
+[^75]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
+[^76]: Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+[^77]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
+[^78]: Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; Homeoffice-Empfehlung) (AS 2020 4159). Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
+[^79]: SR 818.101.24
+[^80]: Eingefügt durch Ziff. I der V vom 13. Jan. 2021 (Weitere Massnahmenverschärfungen) (AS 2021 7). Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
+[^81]: SR 822.11
+[^82]: SR 832.20
+[^83]: Fassung gemäss Ziff. I der V vom 27. Jan. 2021 (Erweiterung der Strafbestimmungen und Einführung des Ordnungsbussenverfahrens), in Kraft vom 1. Febr. 2021 bis zum 31. Dez. 2021 (AS 2021 52).
+[^84]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^85]: Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
+[^86]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^87]: Fassung gemäss Ziff. I der V vom 24. Febr. 2021 (Verlängerung befristeter Massnahmen sowie Lockerungen in den Bereichen Freizeit, Kultur, Sport und Einkaufsläden), in Kraft seit 1. März 2021 (AS 2021 110).
+[^88]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^89]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^90]: Fassung gemäss Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^91]: Eingefügt durch Ziff. I der V vom 26. Mai 2021 (Grossveranstaltungen, grosse Fach- und Publikumsmessen sowie Pilotprojekte für Veranstaltungen bis 1000 Personen), in Kraft seit 27. Mai 2021 (AS 2021 297).
+[^92]: Die Änderungen können unter AS 2020 2213 konsultiert werden.
+[^93]: Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte) (AS 2020 5189). Aufgehoben durch Ziff. I der V vom 12. Mai 2021 (Freibäder, Ausnahmeregelungen für genesene Personen, Wintersportorte und Skigebiete, Kontaktdaten), mit Wirkung seit 13. Mai 2021 (AS 2021 275).
+[^94]: Aufgehoben durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+[^95]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen) (AS 2020 3547). Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
+[^96]: Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679). Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
+[^97]: SR 818.102
