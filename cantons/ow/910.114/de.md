@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "910.114"
 title: "Ausführungsbestimmungen zur Finanzierung von Covid-19-Härtefallmassnahmen für Unternehmen"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206345/de"
+version: "2021-05-27"
+source: "https://www.lexfind.ch/tolv/206616/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33309"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 zur Finanzierung von Covid-19Härtefallmassnahmen für Unternehmen
 (AB Covid-19-Härtefallmassnahmen)
-vom 19. Januar 2021 (Stand 1. Mai 2021)
+vom 19. Januar 2021 (Stand 27. Mai 2021)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 12 des Bundesgesetzes über die gesetzlichen
 Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie vom 25. September 2020 (Covid-19-Gesetz) 1), der Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang
@@ -455,8 +455,8 @@ des Kantons, der Einwohnergemeinden sowie des Gewerbes und der
 Wirtschaft.
 2
 
-Das Expertengremium entscheidet mit Mehrheitsentscheid endgültig
-über die Gewährung von Unterstützungen.
+Das Expertengremium entscheidet mit Mehrheitsentscheid über die
+Gewährung von Unterstützungen. *
 3
 
 Bei seinem Entscheid orientiert sich das Expertengremium an folgenden
@@ -477,7 +477,19 @@ Auf die Gewährung von Unterstützung im Rahmen der Härtefallmassnahmen besteht
 910.114
 5
 
-Der Entscheid des Expertengremiums wird durch das Volkswirtschaftsdepartement eröffnet. Es kann kein Rechtsmittel ergriffen werden.
+Der Entscheid des Expertengremiums wird durch das Volkswirtschaftsdepartement eröffnet. *
+6
+
+Der Entscheid wird mit einem Schreiben mitgeteilt. Das Unternehmen
+kann innert 10 Tagen nach Erhalt des Schreibens eine anfechtbare Verfügung verlangen. *
+7
+
+Gesuchsteller, die bereits einen abschliessenden Entscheid erhalten haben, können innert 20 Tagen ab Publikation des Nachtrags vom 25. Mai
+2021 im Amtsblatt eine anfechtbare Verfügung verlangen. *
+8
+
+Gegen die Verfügung kann innert 20 Tagen Verwaltungsbeschwerde
+beim Regierungsrat erhoben werden. *
 Art. 18
 
 Zusicherung von Bürgschaften und Auszahlung der à-fondsperdu-Beiträge
@@ -522,6 +534,10 @@ können sich beim Kanton melden.
 Die Obwaldner Kantonalbank zahlt den bewilligten Betrag auf Antrag
 des Kantons aus, falls die Bank eines Unternehmens den Kredit nicht
 gewährt. *
+
+10
+
+910.114
 Art. 20
 
 Formular und Richtlinien
@@ -534,10 +550,6 @@ Formulare und Richtlinien verantwortlich.
 
 Es sorgt für die Information der Unternehmen und Banken im Kanton
 Obwalden.
-
-10
-
-910.114
 Art. 21
 
 Zusammenarbeit mit Dritten
@@ -575,7 +587,6 @@ und Banken sammeln die verlangten Daten.
 
 Die Datenbearbeitung durch die kantonalen Amtsstellen, das Expertengremium sowie die beigezogenen Dritten untersteht der Gesetzgebung
 über den Datenschutz. Diese regelt namentlich die Verwendung und Aufbewahrung von Daten, die technischen und organisatorischen Massnahmen, die Weitergabe und das Hosting von Daten.
-
 11
 
 910.114
@@ -683,7 +694,8 @@ geändert durch:
 2021 (OGS 2021, 11),
 - Nachtrag vom 27. April 2021, mit Ausnahme der Änderung von Art. 26
 rückwirkend in Kraft seit 28. Januar 2021, Änderung von Art. 26 in Kraft
-seit 1. Mai 2021 (OGS 2021, 17)
+seit 1. Mai 2021 (OGS 2021, 17),
+- Nachtrag vom 25. Mai 2021, in Kraft seit 27. Mai 2021 (OGS 2021, 19)
 Aus technischen Gründen können die ursprüngliche Fassung vom 19. Januar 2021 und die Fassung gemäss Nachtrag vom 2. Februar 2021 nicht
 in der GDB aufgerufen werden. Die ursprüngliche Fassung vom 19. Januar 2021 ist in der Chronologischen Sammlung OGS 2021, 8 und die Änderungen gemäss dem Nachtrag vom 2. Februar 2021 unter OGS 2021,
 11 abrufbar.
@@ -806,10 +818,20 @@ OGS 2021, 17
 27.04.2021
 27.04.2021
 27.04.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
 
 28.01.2021
 28.01.2021
 01.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
 
 Erlass
 Art. 4 Abs. 1, e.
@@ -839,14 +861,29 @@ c.
 Art. 18 Abs. 1
 Art. 19 Abs. 3
 Art. 26 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 5
+Art. 17 Abs. 6
+Art. 17 Abs. 7
+Art. 17 Abs. 8
 
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 OGS 2021, 17
 OGS 2021, 17
 OGS 2021, 17
+OGS 2021, 19
+OGS 2021, 19
+OGS 2021, 19
+OGS 2021, 19
+OGS 2021, 19
 
 15
 
@@ -886,8 +923,13 @@ Art. 13 Abs. 4
 Art. 14 Abs. 2,
 d.
 Art. 14 Abs. 4a
+Art. 17 Abs. 2
 Art. 17 Abs. 3,
 c.
+Art. 17 Abs. 5
+Art. 17 Abs. 6
+Art. 17 Abs. 7
+Art. 17 Abs. 8
 Art. 18 Abs. 1
 Art. 19 Abs. 3
 Art. 26 Abs. 1
@@ -981,29 +1023,49 @@ OGS 2021, 17
 OGS 2021, 17
 
 27.04.2021
+25.05.2021
 27.04.2021
 
 28.01.2021
+27.05.2021
 28.01.2021
 
 eingefügt
+geändert
 eingefügt
 
 OGS 2021, 17
+OGS 2021, 19
 OGS 2021, 17
 
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
 27.04.2021
 27.04.2021
 27.04.2021
 
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
 28.01.2021
 28.01.2021
 01.05.2021
 
 geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 
+OGS 2021, 19
+OGS 2021, 19
+OGS 2021, 19
+OGS 2021, 19
 OGS 2021, 17
 OGS 2021, 17
 OGS 2021, 17
