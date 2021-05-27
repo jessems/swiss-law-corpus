@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2021-04-19"
-source: "https://www.lexfind.ch/tolv/206261/fr"
+version: "2021-05-28"
+source: "https://www.lexfind.ch/tolv/206803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -62,22 +62,21 @@ la culture et l'Office des sports.
 
 a)
 b)
-c)
-d)
-
-e)
 
 coordonner l'information donnée au public;
 renseigner les responsables de manifestations et d'établissements quant
 aux mesures de protection à mettre en œuvre;
-procéder à des contrôles;
-en cas de constat de non-respect des règles édictées par la Confédération
+c) procéder à des contrôles;
+d) en cas de constat de non-respect des règles édictées par la Confédération
 ou figurant dans la présente ordonnance, rédiger des rapports de
 dénonciation ou des rapports en vue de prendre des mesures appropriées,
 et prononcer des avertissements;
-fournir le soutien requis par les autorités cantonales mentionnées à
-l'article 5.
-
+e) fournir le soutien requis par les autorités cantonales mentionnées à
+l'article 5;
+12)
+f)
+instruire les demandes d'autorisation pour les grandes manifestations ainsi
+que pour les grandes foires spécialisées et tout public.
 4 Elle collabore étroitement avec la Police cantonale et les polices communales
 
 ainsi qu'avec les unités administratives concernées par les activités en
@@ -97,32 +96,40 @@ l’épidémie de COVID-19 en situation particulière2) sont définies comme il 
 a)10) articles 3d à 3f et 5, alinéa 2 : Service de la santé publique;
 b)
 articles 7 et 8 : Gouvernement;
-10)
+10)13)
 c)
 articles 3b, alinéa 3 (institutions médico-sociales dans le domaine de la
-santé), et 9, alinéa 2 : Département de l'économie et de la santé;
+santé), 6a à 6bquinquies (grandes manifestations dans des domaines
+autres que la culture et le sport ; grandes foires spécialisées et tout
+public), et 9, alinéa 2 : Département de l'économie et de la santé;
 11)
 d)
 article 3b, alinéa 3 (institutions médico-sociales dans le domaine de
-l’action sociale) : Département de l’intérieur.
+l’action sociale) : Département de l’intérieur;
+f)12)
+articles 6a à 6bquater (grandes manifestations dans les domaines de la
+culture et du sport) : Département de la formation, de la culture et des
+sports.
 2 Pour le surplus, le Département de l’économie et de la santé est compétent
 
 pour prendre les autres décisions et délivrer les autorisations prévues par
 l’ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière2).
+
+2
+
+818.101.26
+
 Règles
 cantonales
 a) Etablissements publics
 
 Art. 69)11) 1 En complément aux dispositions figurant dans l’ordonnance
 fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
-situation particulière2) (notamment art. 5a, al. 3), les établissements de
+situation particulière2) (notamment art. 5a, al. 2), les établissements de
 restauration et les bars doivent prévoir un dispositif d’identification permettant,
-de manière électronique :
+de manière électronique14) :
 a) d’identifier formellement les clients;
-2
-
-818.101.26
 b) de vérifier l’exactitude des numéros de téléphone portable, ou à défaut des
 numéros de téléphone fixe, donnés par les clients;
 c) de collecter les heures d’arrivée et de départ des clients, ainsi que le numéro
@@ -140,22 +147,39 @@ chaque jour entre 8h00 à 20h00.
 
 de la santé publique deux heures au plus tard après une demande de sa part,
 de manière regroupée par jour sous forme électronique.
-b) Manifestations
+b) Obligation
+d’annonce des
+manifestations
+
+Art. 77)11)14) 1 Toutes les manifestations réunissant plus de 50 personnes
+doivent être annoncées par écrit à la cellule de coordination et de suivi au moins
+5 jours avant leur tenue. Un formulaire est disponible sur internet.
+2 Dans les manifestations accueillant du public (art. 6, al. 1bis, de l’ordonnance
+
+fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+situation particulière2)), les artistes, les sportifs et les personnes faisant partie
+de l’encadrement ou de l’organisation ne sont pas comptabilisés pour calculer
+la limite des 50 personnes.
+c) Collecte de
+coordonnées
+dans les
+manifestations
 réunissant un
 public de plus de
-30 personnes
+50 personnes
 
-Art. 77)11) 1 En complément aux dispositions figurant dans l’ordonnance
+Art. 89)15) 1 En complément aux dispositions figurant dans l’ordonnance
 fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
-situation particulière2) (notamment art. 6, al. 1bis, et annexe 1, ch. 4), les règles
-supplémentaires suivantes s’appliquent aux manifestions réunissant un public
-de plus de 30 personnes (les artistes, les sportifs et les personnes faisant partie
-de l’encadrement ou de l’organisation n’étant pas comptabilisés) :
-a) elles doivent être annoncées par écrit à la cellule de coordination et de suivi
-au moins 5 jours avant leur tenue; un formulaire est disponible sur le site
-internet de la République et canton du Jura;
-b) l’organisateur est tenu de collecter les coordonnées de tous les participants
-ou spectateurs, à l’exception des enfants accompagnés de leurs parents.
+situation particulière2) (notamment art. 6, al. 1bis, lettre e, et annexe 1, ch. 4),
+l’organisateur d’une manifestation réunissant un public de plus 50 personnes
+(les artistes, les sportifs et les personnes faisant partie de l’encadrement ou de
+l’organisation n’étant pas comptabilisés) est tenu de collecter les coordonnées
+de tous les participants ou spectateurs, à l’exception des enfants accompagnés
+de leurs parents.
+
+3
+
+818.101.26
 2
 
 Les coordonnées collectées doivent être regroupées par jour, traitées et
@@ -175,18 +199,16 @@ manifestation.
 
 la santé publique deux heures au plus tard après une demande de sa part, de
 manière regroupée par jour sous forme électronique.
+d) Grandes
+manifestations,
+grandes foires
+spécialisées et
+tout public
 
-3
-
-818.101.26
-
-c) …
-
-Art. 89)
-
-d) …
-
-Art. 99)
+Art. 99)12) Les demandes d’autorisation pour les grandes manifestations ainsi
+que pour les grandes foires spécialisées et tout public doivent être adressées
+à la cellule de coordination et de suivi dans un délai d’au moins 30 jours avant
+leur tenue.
 
 e) …
 
@@ -216,6 +238,10 @@ a) les leçons peuvent avoir lieu à l’intérieur;
 b) …9)
 c) une distance de 1,5 m est maintenue entre les élèves; à défaut, ceux-ci
 portent un masque.
+
+4
+
+818.101.26
 3 Dans les écoles du secondaire II, les règles suivantes s’appliquent aux leçons
 
 d’éducation physique :
@@ -225,17 +251,12 @@ c) une distance de 1,5 m est maintenue entre les étudiants;
 d) si les leçons ont lieu à l’intérieur, le port du masque est en outre obligatoire.
 Art. 137)
 Art. 147)
-
 Abrogation
 
 Art. 15
 L’ordonnance du 25 novembre 2020 portant introduction de
 l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière est abrogée.
-
-4
-
-818.101.26
 
 Entrée en
 vigueur et durée
@@ -255,27 +276,40 @@ La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
 
 1)
+2)
+3)
+4)
+5)
 
 RS 818.101
 RS 818.101.26
-3) RSJU 101
-4) RSJU 521.1
-5) RSJU 810.01
-6) Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le
+RSJU 101
+RSJU 521.1
+RSJU 810.01
+
+5
+
+818.101.26
+Nouvelle teneur selon ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le
 22 janvier 2021
 7) Abrogé par le ch. I de l’ordonnance du 19 janvier 2021, en vigueur depuis le 22 janvier 2021
 8) Cette disposition est prorogée jusqu’au 28 février 2021 à minuit selon le ch. II de
 l’ordonnance du 19 janvier 2021. Cette disposition est prorogée jusqu’au 18 avril 2021 à
 minuit selon le ch. II de l’ordonnance du 25 février 2021. Cette disposition est prorogée
-jusqu’au 30 mai 2021 à minuit selon le ch. II de l’ordonnance du 15 avril 2021
+jusqu’au 30 mai 2021 à minuit selon le ch. II de l’ordonnance du 15 avril 2021. Cette
+disposition est prorogée jusqu’au 2 juillet 2021 à minuit selon le ch. II de l’ordonnance du
+28 mai 2021.
 9) Abrogé(e) par le ch. I de l’ordonnance du 25 février 2021, en vigueur depuis le 1er mars 2021
 10) Nouvelle teneur selon ch. I de l’ordonnance du 15 avril 2021, en vigueur depuis le 19 avril
 2021
 11) Introduit(e) par le ch. I de l’ordonnance du 15 avril 2021, en vigueur depuis le 19 avril 2021
-2)
-
-5
-
-818.101.26
+12) Introduit(e) par le ch. I de l’ordonnance du 28 mai 2021. Cette disposition entre en vigueur
+immédiatement.
+13) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021. Cette disposition entre en
+vigueur immédiatement.
+14) Nouvelle teneur selon ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai
+2021
+15) Introduit par le ch. I de l’ordonnance du 28 mai 2021, en vigueur depuis le 31 mai 2021
+6)
 
 6
