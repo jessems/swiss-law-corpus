@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206504/fr"
+version: "2021-05-28"
+source: "https://www.lexfind.ch/tolv/206829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 01.05.2021)
+du 04.11.2020 (état au 28.05.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1, 33, 40, alinéas 1 et 2, 58 et 59 de la loi fédérale du
@@ -502,6 +502,38 @@ domaines skiables. Si le plan de protection n’est pas respecté malgré averti
 
 Si le plan de protection n'est pas respecté, le Conseil-exécutif statue sur la révocation de l'autorisation sur proposition de la Direction de l'intérieur et de la
 justice (art. 5c, al. 5, lit. a ordonnance COVID-19 situation particulière).
+Art. 20c1 * Autorisation pour les grandes manifestations, les foires spécialisées et tout public
+1
+Le préfet ou la préfète est compétente pour octroyer l'autorisation prévue à
+l’article 6a, alinéas 1 à 4 et à l'article 6b quinquies de l'ordonnance COVID-19 situation particulière et pour la révoquer ou pour édicter des restrictions supplémentaires selon l'article 6a, alinéa 5 de l’ordonnance COVID-19 situation particulière.
+2
+
+Il ou elle doit se tenir à l'évaluation, faite par la Direction de la santé, des affaires sociales et de l’intégration, de la situation épidémiologique, des capacités nécessaires à l'identification et à l’information des personnes présumées infectées, ainsi que des capacités nécessaires à la couverture de soins (art. 6a,
+al. 2, lit. a et b ordonnance COVID-19 situation particulière).
+
+11
+
+815.123
+
+3
+
+Les demandes d’octroi d’une autorisation pour l’organisation d’une grande
+manifestation de portée internationale, et le cas échéant la révocation d’une
+telle autorisation, sont soumises au préalable à l’approbation du Conseil-exécutif. Le préfet ou la préfète s’adresse dans un tel cas à la Direction de la santé, des affaires sociales et de l’intégration, qui soumet une proposition correspondante au Conseil-exécutif.
+4
+
+Les demandes doivent être déposées à la commune, qui les transmet au préfet ou à la préfète.
+Art. 20c2 * Organisation de grandes manifestations à titre de projets pilotes
+1
+La Direction de la santé, des affaires sociales et de l’intégration est compétente pour octroyer l'autorisation prévue à l’article 6b quater, alinéas 1 à 4 de l'ordonnance COVID-19 situation particulière et pour la révoquer ou pour édicter
+des restrictions supplémentaires selon l'article 6bquater, alinéa 7 de l’ordonnance
+COVID-19 situation particulière.
+2
+
+Elle informe l'Office fédéral de la santé publique conformément à l'article 6b qua, alinéa 8 de l'ordonnance COVID-19 situation particulière.
+
+ter
+
 Art. 20d * Vaccination contre le COVID-19 en pharmacie *
 1
 Les pharmaciens et pharmaciennes autorisés à administrer des vaccins sur la
@@ -512,14 +544,6 @@ santé dès 16 ans contre le COVID-19 dans les pharmacies.
 Ils peuvent déléguer l’administration du vaccin contre le COVID-19 à des assistants et assistantes en pharmacie placés sous leur surveillance et leur responsabilité, pour autant que ces personnes aient suivi une formation continue
 appropriée. *
 
-1)
-
-RSB 811.111
-
-11
-
-815.123
-
 3.2 Communes
 Art. 21
 Soutien des communes
@@ -528,11 +552,18 @@ Les communes soutiennent les autorités cantonales dans le contrôle du respect 
 a
 b
 c
-d
+1)
 
 l’édiction des plans de protection,
 la mise en œuvre et le respect des plans de protection,
 le respect de l’obligation du port du masque,
+RSB 811.111
+
+815.123
+d
+
+12
+
 le respect d’autres prescriptions légales destinées à lutter contre l’épidémie de COVID-19.
 
 Art. 22
@@ -565,11 +596,6 @@ effectués et les éventuelles contestations.
 La Police cantonale transmet les déclarations des communes au secrétariat
 général des préfectures et lui déclare les contrôles qu’elle a effectués et les
 éventuelles contestations.
-
-815.123
-
-12
-
 3
 
 Le secrétariat général des préfectures rassemble ces rapports et communique ses conclusions aux communes, à la Police cantonale ainsi qu'à la Direction de la santé, des affaires sociales et de l’intégration.
@@ -578,6 +604,14 @@ Art. 24a * Stations de sports d'hiver avec plan de protection
 Les communes suivantes doivent disposer d'un plan de protection tel que défini à l'article 5b de l'ordonnance COVID-19 situation particulière:
 a
 b
+
+Adelboden,
+Grindelwald,
+
+13
+
+815.123
+
 c
 d
 e
@@ -586,8 +620,6 @@ g
 h
 i
 
-Adelboden,
-Grindelwald,
 Hasliberg,
 Kandersteg,
 Lauterbrunnen,
@@ -617,20 +649,10 @@ Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 a
-
-1)
+b
 
 ordonnance du 9 juillet 2020 sur les mesures destinées à lutter contre
 l’épidémie de COVID-191),
-
-RSB 815.123
-
-13
-
-815.123
-
-b
-
 ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
 lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
 obligatoire)2).
@@ -645,7 +667,16 @@ Entrée en vigueur et durée de validité limitée
 La présente ordonnance entre en vigueur le 5 novembre 2020 à 0h00.
 2
 
+1)
+2)
+
 …*
+RSB 815.123
+RSB 815.124
+
+815.123
+
+14
 
 2a
 
@@ -653,8 +684,16 @@ Les articles 8a à 8d sont valables jusqu'au 22 janvier 2021. *
 
 2b
 
-Les articles 3 à 5, 6a, 9 et 10 ainsi que 16a à 16h sont valables jusqu'au 31
-mai 2021. *
+L'article 6a est valable jusqu'au 31 mai 2021. *
+
+2c
+
+Les articles 3 à 5, 16a à 16h ainsi que 20c2 sont valables jusqu'au 30 juin
+2021. *
+2d
+
+Les articles 9 et 10 sont valables jusqu'au 10 juillet 2021. *
+
 3–3a
 
 …*
@@ -663,7 +702,7 @@ Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
 
 T1 Disposition transitoire de la modification du 28.04.2021 *
 Art. T1-1 * Base de données centrale
@@ -674,18 +713,16 @@ partir du 10 mai 2021.
 Berne, le 4 novembre 2020
 
 2)
-3)
 
-RSB 815.124
 RSB 103.1
 
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-815.123
+15
 
-14
+815.123
 
 Tableau des modifications par date de décision
 Décision
@@ -906,7 +943,7 @@ introduit
 20-136
 20-136
 
-15
+815.123
 Décision
 11.12.2020
 18.12.2020
@@ -953,7 +990,7 @@ Décision
 19.03.2021
 16.04.2021
 
-815.123
+16
 Entrée en vigueur
 12.12.2020
 19.12.2020
@@ -1141,7 +1178,7 @@ abrogé
 21-025
 21-034
 
-815.123
+17
 Décision
 16.04.2021
 16.04.2021
@@ -1176,8 +1213,13 @@ Décision
 28.04.2021
 28.04.2021
 28.04.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
 
-16
+815.123
 Entrée en vigueur
 19.04.2021
 19.04.2021
@@ -1212,6 +1254,11 @@ Entrée en vigueur
 01.05.2021
 01.05.2021
 01.05.2021
+28.05.2021
+28.05.2021
+28.05.2021
+28.05.2021
+28.05.2021
 
 Elément
 
@@ -1252,6 +1299,11 @@ Art. 16e1
 Art. 16f al. 1
 Titre T1
 Art. T1-1
+Art. 20c1
+Art. 20c2
+Art. 28 al. 2b
+Art. 28 al. 2c
+Art. 28 al. 2d
 
 titre modifié
 abrogé
@@ -1286,6 +1338,11 @@ introduit
 modifié
 introduit
 introduit
+introduit
+introduit
+modifié
+introduit
+introduit
 
 21-034
 21-034
@@ -1320,10 +1377,15 @@ introduit
 21-035
 21-035
 21-035
-
-17
+21-047
+21-047
+21-047
+21-047
+21-047
 
 815.123
+
+18
 
 Tableau des modifications par disposition
 Elément
@@ -1545,9 +1607,9 @@ abrogé
 20-136
 20-136
 
-815.123
+19
 
-18
+815.123
 
 Elément
 
@@ -1783,9 +1845,9 @@ introduit
 20-138
 21-034
 
-19
-
 815.123
+
+20
 
 Elément
 
@@ -1798,6 +1860,8 @@ Art. 18 al. 2
 Art. 20a
 Art. 20b
 Art. 20c
+Art. 20c1
+Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d al. 2
@@ -1813,6 +1877,9 @@ Art. 28 al. 2b
 Art. 28 al. 2b
 Art. 28 al. 2b
 Art. 28 al. 2b
+Art. 28 al. 2b
+Art. 28 al. 2c
+Art. 28 al. 2d
 Art. 28 al. 3
 Art. 28 al. 3
 Art. 28 al. 3
@@ -1832,6 +1899,8 @@ Art. T1-1
 10.12.2020
 10.12.2020
 10.12.2020
+27.05.2021
+27.05.2021
 03.02.2021
 16.04.2021
 16.04.2021
@@ -1847,6 +1916,9 @@ Art. T1-1
 25.02.2021
 19.03.2021
 16.04.2021
+27.05.2021
+27.05.2021
+27.05.2021
 25.11.2020
 11.12.2020
 18.12.2020
@@ -1867,6 +1939,8 @@ Entrée en vigueur
 11.12.2020
 11.12.2020
 11.12.2020
+28.05.2021
+28.05.2021
 10.02.2021
 19.04.2021
 19.04.2021
@@ -1882,6 +1956,9 @@ Entrée en vigueur
 01.03.2021
 22.03.2021
 19.04.2021
+28.05.2021
+28.05.2021
+28.05.2021
 25.11.2020
 12.12.2020
 19.12.2020
@@ -1906,6 +1983,8 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
 titre modifié
 introduit
 modifié
@@ -1920,6 +1999,9 @@ introduit
 modifié
 modifié
 modifié
+modifié
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1939,6 +2021,8 @@ introduit
 20-134
 20-134
 20-134
+21-047
+21-047
 21-010
 21-034
 21-034
@@ -1954,6 +2038,9 @@ introduit
 21-015
 21-025
 21-034
+21-047
+21-047
+21-047
 20-123
 20-136
 20-138

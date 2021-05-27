@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206504/de"
+version: "2021-05-28"
+source: "https://www.lexfind.ch/tolv/206829/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 01.05.2021)
+vom 04.11.2020 (Stand 28.05.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1, Artikel 33, Artikel 40 Absatz 1 und 2, Artikel 58
@@ -496,6 +496,38 @@ Der Regierungsrat entscheidet auf Antrag der Direktion für Inneres und Justiz
 
 815.123
 
+Art. 20c1 * Bewilligung für Grossveranstaltungen sowie Fach- und Publikumsmessen
+1
+Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig für
+die Erteilung der Bewilligung gemäss Artikel 6a Absatz 1 bis 4 und Artikel 6b quinquies
+der Covid-19-Verordnung besondere Lage sowie für den Widerruf einer erteilten Bewilligung oder den Erlass zusätzlicher Einschränkungen gemäss Artikel 6a Absatz 5 der Covid-19-Verordnung besondere Lage.
+2
+
+Sie oder er ist dabei an die Beurteilung der epidemiologischen Lage, der notwendigen Kapazitäten für die erforderliche Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen sowie der notwendigen Kapazitäten
+in der Gesundheitsversorgung durch die Gesundheits-, Sozial- und Integrationsdirektion gebunden (Art. 6a Abs. 2 Bst. a und b Covid-19-Verordnung besondere Lage).
+3
+
+Bei Gesuchen um Erteilung einer Bewilligung zur Durchführung einer Grossveranstaltung mit internationalem Charakter sowie für deren Widerruf ist vor
+dem Entscheid die Zustimmung des Regierungsrates einzuholen. Die Regierungsstatthalterin oder der Regierungsstatthalter wendet sich in einem solchen
+Fall an die Gesundheits-, Sozial- und Integrationsdirektion, die dem Regierungsrat einen entsprechenden Antrag unterbreitet.
+4
+
+Die Gesuche sind bei der Standortgemeinde einzureichen und werden von
+dieser an die Regierungsstatthalterin oder den Regierungsstatthalter weitergeleitet.
+Art. 20c2 * Pilotprojekte zur Durchführung von Grossveranstaltungen
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig für die Erteilung der Bewilligung gemäss Artikel 6bquater Absatz 1 bis 4 der Covid-19-Verordnung besondere Lage sowie für den Widerruf einer erteilten Bewilligung oder
+den Erlass zusätzlicher Einschränkungen gemäss Artikel 6b quater Absatz 7 der
+Covid-19-Verordnung besondere Lage.
+2
+
+Sie informiert das Bundesamt für Gesundheit gemäss Artikel 6b quater Absatz 8
+der Covid-19-Verordnung besondere Lage.
+
+815.123
+
+12
+
 Art. 20d * Covid-19-Impfungen in Apotheken *
 1
 Apothekerinnen und Apotheker, die gestützt auf Artikel 19 Absatz 2 der Verordnung vom 24. Oktober 2001 über die beruflichen Tätigkeiten im Gesundheitswesen (Gesundheitsverordnung, GesV)1) über eine Bewilligung zur Durchführung von Impfungen verfügen, sind ermächtigt und beauftragt, an gesunden
@@ -540,9 +572,9 @@ einzusehen.
 
 BSG 811.111
 
-815.123
+13
 
-12
+815.123
 
 2
 
@@ -592,9 +624,9 @@ In den Wintersportorten müssen im betreffenden Ort oder in der betreffenden
 Region genügend Testkapazitäten für Personen mit Symptomen von Covid-19
 zur Verfügung gestellt werden (Art. 5c Abs. 3 Bst. d Covid-19 Verordnung besondere Lage).
 
-13
-
 815.123
+
+14
 
 3
 
@@ -638,8 +670,16 @@ Die Artikel 8a bis 8d gelten bis zum 22. Januar 2021. *
 
 2b
 
-Die Artikel 3 bis 5, 6a, 9 und 10 sowie 16a bis 16h gelten bis zum 31. Mai
-2021. *
+Artikel 6a gilt bis zum 31. Mai 2021. *
+
+2c
+
+Die Artikel 3 bis 5, 16a bis 16h sowie 20c2 gelten bis zum 30. Juni 2021. *
+
+2d
+
+Die Artikel 9 und 10 gelten bis zum 10. Juli 2021. *
+
 3–3a
 
 1)
@@ -650,9 +690,9 @@ Die Artikel 3 bis 5, 6a, 9 und 10 sowie 16a bis 16h gelten bis zum 31. Mai
 BSG 815.123
 BSG 815.124
 
-815.123
+15
 
-14
+815.123
 
 Art. 29
 Ausserordentliche Veröffentlichung
@@ -676,9 +716,9 @@ Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-15
-
 815.123
+
+16
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -901,7 +941,7 @@ BAG-Fundstelle
 20-136
 20-136
 
-815.123
+17
 Beschluss
 18.12.2020
 18.12.2020
@@ -949,7 +989,7 @@ Beschluss
 16.04.2021
 16.04.2021
 
-16
+815.123
 Inkrafttreten
 19.12.2020
 19.12.2020
@@ -1138,7 +1178,7 @@ BAG-Fundstelle
 21-034
 21-034
 
-17
+815.123
 Beschluss
 16.04.2021
 16.04.2021
@@ -1171,8 +1211,13 @@ Beschluss
 28.04.2021
 28.04.2021
 28.04.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
+27.05.2021
 
-815.123
+18
 Inkrafttreten
 19.04.2021
 19.04.2021
@@ -1205,6 +1250,11 @@ Inkrafttreten
 01.05.2021
 01.05.2021
 01.05.2021
+28.05.2021
+28.05.2021
+28.05.2021
+28.05.2021
+28.05.2021
 
 Element
 Art. 4
@@ -1238,6 +1288,11 @@ Art. 16e1
 Art. 16f Abs. 1
 Titel T1
 Art. T1-1
+Art. 20c1
+Art. 20c2
+Art. 28 Abs. 2b
+Art. 28 Abs. 2c
+Art. 28 Abs. 2d
 
 Änderung
 Titel geändert
@@ -1266,6 +1321,11 @@ geändert
 eingefügt
 Titel geändert
 aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -1304,10 +1364,15 @@ BAG-Fundstelle
 21-035
 21-035
 21-035
+21-047
+21-047
+21-047
+21-047
+21-047
+
+19
 
 815.123
-
-18
 
 Änderungstabelle - nach Artikel
 Element
@@ -1530,7 +1595,7 @@ BAG-Fundstelle
 20-136
 21-004
 
-19
+815.123
 Element
 Art. 16
 Art. 16 Abs. 1
@@ -1578,7 +1643,7 @@ Art. 17b
 Art. 17c
 Art. 18 Abs. 1
 
-815.123
+20
 Beschluss
 20.01.2021
 11.12.2020
@@ -1767,13 +1832,15 @@ BAG-Fundstelle
 21-034
 20-138
 
-815.123
+21
 Element
 Art. 18 Abs. 2
 Art. 18 Abs. 2
 Art. 20a
 Art. 20b
 Art. 20c
+Art. 20c1
+Art. 20c2
 Art. 20d
 Art. 20d
 Art. 20d Abs. 2
@@ -1789,6 +1856,9 @@ Art. 28 Abs. 2b
 Art. 28 Abs. 2b
 Art. 28 Abs. 2b
 Art. 28 Abs. 2b
+Art. 28 Abs. 2b
+Art. 28 Abs. 2c
+Art. 28 Abs. 2d
 Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 28 Abs. 3
@@ -1801,13 +1871,15 @@ Art. 28 Abs. 3a
 Titel T1
 Art. T1-1
 
-20
+815.123
 Beschluss
 18.12.2020
 20.01.2021
 10.12.2020
 10.12.2020
 10.12.2020
+27.05.2021
+27.05.2021
 03.02.2021
 16.04.2021
 16.04.2021
@@ -1823,6 +1895,9 @@ Beschluss
 25.02.2021
 19.03.2021
 16.04.2021
+27.05.2021
+27.05.2021
+27.05.2021
 25.11.2020
 11.12.2020
 18.12.2020
@@ -1841,6 +1916,8 @@ Inkrafttreten
 11.12.2020
 11.12.2020
 11.12.2020
+28.05.2021
+28.05.2021
 10.02.2021
 19.04.2021
 19.04.2021
@@ -1856,6 +1933,9 @@ Inkrafttreten
 01.03.2021
 22.03.2021
 19.04.2021
+28.05.2021
+28.05.2021
+28.05.2021
 25.11.2020
 12.12.2020
 19.12.2020
@@ -1875,6 +1955,8 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 Titel geändert
 eingefügt
 geändert
@@ -1889,6 +1971,9 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -1907,6 +1992,8 @@ BAG-Fundstelle
 20-134
 20-134
 20-134
+21-047
+21-047
 21-010
 21-034
 21-034
@@ -1922,6 +2009,9 @@ BAG-Fundstelle
 21-015
 21-025
 21-034
+21-047
+21-047
+21-047
 20-123
 20-136
 20-138
