@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190982/it"
+version: "2021-05-28"
+source: "https://www.lexfind.ch/tolv/206618/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -1020,15 +1020,17 @@ una nota 3 e di una nota 2 indipendentemente dalla media ottenuta, il consiglio 
 concedere la licenza alla condizione che il giudizio complessivo sull’attività scolastica dell’allievo sia
 positivo.
 4Per gli allievi che alla fine della IV classe non ottengono la nota in una o più discipline a seguito di
-esonero, richiamati gli art. 53 e 65 vale quanto segue:
-a) l’assenza della nota di educazione fisica o di altre discipline dovuta a problemi di salute o a
-difficoltà sensoriali o motorie non compromette l’ottenimento della licenza;
-b) l’assenza di un massimo di tre note a seguito di sostituzione nell’ambito della differenziazione
-curricolare, qualora essa venga attestata positivamente, non esclude la licenza per decisione
-del consiglio di classe;
-c) nel caso di due o più esoneri sostituiti con la frequenza delle attività manuali proposte
-nell’ambito della differenziazione curricolare, la valutazione assegnata dal docente o
-dall’operatore della differenziazione curricolare, se positiva, compensa l’assenza di una nota.
+esonero o sostituzione vale quanto segue:
+a) le discipline oggetto di esonero giusta l’art. 53 cpv. 1 lett. a) non sono considerate nella lista di
+discipline di cui al cpv. 1;
+b) per la prima disciplina oggetto di sostituzione con la differenziazione curricolare giusta l’art. 65,
+per i calcoli di cui ai cpv. 2 e 3 si considera la nota 4 se la differenziazione è stata attestata da
+una nota positiva, oppure la nota 3 in caso contrario; per le altre discipline oggetto della
+medesima sostituzione si considera la nota 3;
+c) sulla licenza le note delle discipline oggetto di esonero o sostituzione non figureranno; in luogo
+della nota di disciplina oggetto di esonero figurerà l’indicazione «NA» (non assegnata), mentre
+in luogo della nota di disciplina sostituita con la differenziazione curricolare figurerà l’indicazione
+«DC» (sostituita con la differenziazione curricolare).20
 Capitolo quinto
 Licenza di scuola media per privatisti
 Condizioni di ammissione
@@ -1055,14 +1057,17 @@ commissione d’esame di cui fanno parte il direttore e due docenti per ogni dis
 candidati sul piano scolastico e professionale.
 3Gli esperti di materia esercitano la supervisione sulla preparazione delle prove d’esame e sulla
 valutazione.
-Condizioni per l’ottenimento della licenza
 19
+20
 
 16
 
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
+Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 169.
 
 412.110
+
+Condizioni per l’ottenimento della licenza
 1Per l’ottenimento della licenza di scuola media per privatisti la somma delle note
 Art. 71
 ottenute nei sei esami deve essere di almeno ventiquattro punti; non sono ammesse più di due
@@ -1072,7 +1077,6 @@ preliminare da parte del direttore, ha la possibilità di assegnare fino a un ma
 quando ciò si rendesse necessario per ottenere la licenza e a condizione che il numero delle
 insufficienze non sia superiore a due.
 3Nel caso di insuccesso gli esami possono essere ripetuti negli anni seguenti una sola volta.
-
 Capitolo sesto
 Attestati
 Attestati ordinari
@@ -1080,7 +1084,7 @@ Attestati ordinari
 Art. 72
 curricolo seguito, riporta le note inerenti alle discipline e al comportamento di cui all’art. 44 cpv. 3,
 contiene eventuali osservazioni complementari sul curricolo seguito e le decisioni relative alla
-promozione; esso va controfirmato dal detentore dell’autorità parentale.20
+promozione; esso va controfirmato dal detentore dell’autorità parentale.21
 2Alla fine della IV classe l’allievo che soddisfa i requisiti di cui all’art. 67 riceve l’attestato di licenza
 di scuola media firmato dal direttore d’istituto e autenticato dal Dipartimento.
 3Duplicati degli attestati cartacei perduti sono rilasciati dalle rispettive sedi o, previa istanza scritta,
@@ -1119,19 +1123,20 @@ eventuali situazioni particolari.
 5Le deroghe di cui ai cpv. 2 e 4 non sono cumulabili. La decisione del consiglio di classe viene
 iscritta nel registro della scuola e nell’attestato di fine anno scolastico dell’allievo; le singole note
 non vengono modificate.
-6Gli allievi che non ottengono il diritto di iscrizione alle scuole medie superiori senza esame di
-ammissione possono iscriversi a questo esame secondo le norme previste dal regolamento delle
-scuole medie superiori del 15 giugno 2016.
-20
+
+21
 
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 17
 
 412.110
+6Gli allievi che non ottengono il diritto di iscrizione alle scuole medie superiori senza esame di
+
+ammissione possono iscriversi a questo esame secondo le norme previste dal regolamento delle
+scuole medie superiori del 15 giugno 2016.
 7Le possibilità di iscrizione ai diversi curricoli delle scuole medie superiori secondo la frequenza dei
 corsi di latino e di francese e le note ottenute sono definite dal regolamento delle scuole medie
 superiori del 15 giugno 2016.
-
 TITOLO VII
 Disposizioni finali
 Ricerca e valutazione
@@ -1155,9 +1160,9 @@ cui al piano settimanale allegato entra in vigore nell’anno scolastico 2018/20
 per le rimanenti classi nell’anno scolastico successivo.
 3I laboratori di italiano e matematica in I classe di cui al piano settimanale allegato entrano in vigore
 nell’anno scolastico 2020/2021; i laboratori di matematica e tedesco in II classe entrano in vigore
-nell’anno scolastico successivo.21
+nell’anno scolastico successivo.22
 Pubblicato nel BU 2018, 222.
-Allegato22
+Allegato23
 Scuola media - Piano settimanale
 Discipline
 Italiano
@@ -1176,17 +1181,14 @@ Ed. fisica
 Istruzione religiosa
 Storia delle religioni
 Ora di classe
-Opzione d’orientamento
-Opzione capacità espressive e tecniche
-Opzione latino
 
 Classi
 I
 II
-F
-6
+6F
 5
-5F
+F
+5
 5F
 4
 3
@@ -1233,19 +1235,10 @@ III
 1
 
 1A
-–
-–
-–
 
 1
-–
-–
-–
 
 1
-–
-–
-2
 
 IV
 6F
@@ -1263,20 +1256,20 @@ IV
 3
 1
 1
-2
-2
-4
 
 Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
 Allegato modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117; precedente modifica: BU
 2019, 249.
 
-21
 22
+23
 
 18
 
 412.110
+Opzione d’orientamento
+Opzione capacità espressive e tecniche
+Opzione latino
 Opzione francese
 Totale
 A.
@@ -1289,14 +1282,26 @@ E.
 F.
 
 –
-33
-
+–
+–
 –
 33
 
+–
+–
+–
+–
+33
+
+–
+–
+2
 2
 33
 
+2
+2
+4
 2
 33
 
