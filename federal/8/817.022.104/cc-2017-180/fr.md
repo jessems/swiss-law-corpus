@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers (OBNP)"
 short: "OBNP"
 lang: "fr"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20200701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-180-20200701-fr-xml-2.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20210531/fr/xml/fedlex-data-admin-ch-eli-cc-2017-180-20210531-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les denrées alimentaires destinées aux personnes ayan
 
 (OBNP)
 
-du 16 décembre 2016 (Etat le 1<sup>er</sup> juillet 2020)
+du 16 décembre 2016 (Etat le 31 mai 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1650,6 +1650,9 @@ L’apport énergétique des substituts de la ration journalière totale pour co
 | Lysine | 4,5 |
 | Phénylalanine + Tyrosine | 3,8 |
 | Thréonine | 2,3 |
+
+| Besoins en acides aminés | en g/100 g protéine |
+|---|---|
 | Tryptophane | 0,6 |
 | Valine | 3,9 |
 

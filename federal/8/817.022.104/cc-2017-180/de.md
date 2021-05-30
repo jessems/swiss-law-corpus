@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Verordnung des EDI vom 16. Dezember 2016 über Lebensmittel für Personen mit besonderem Ernährungsbedarf (VLBE)"
 short: "VLBE"
 lang: "de"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20200701/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20200701-de-xml-2.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20210531/de/xml/fedlex-data-admin-ch-eli-cc-2017-180-20210531-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über Lebensmittel für Personen<br>mit besonderem Ernähr
 
 (VLBE)
 
-vom 16. Dezember 2016 (Stand am 1. Juli 2020)
+vom 16. Dezember 2016 (Stand am 31. Mai 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -696,7 +696,7 @@ Anhang 1
 |  | DL-α-Tocopherylacetat | x | x | x | x |
 | Vitamin K | Menachinon[^24] |  |  | x | x |
 |  | Phyllochinon oder Phytomenadion | x | x | x | x |
-| **Mineralstoffe** |  |  |  |  |  |
+| **Mineralstoff****e** |  |  |  |  |  |
 | Bor | Borsäure |  |  | x | x |
 |  | Natriumborat |  |  | x | x |
 | Calcium | Calciumbisglycinat |  |  | x | x |
@@ -1718,23 +1718,23 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^84] für
 | 1 Vitamine und Mineralstoffe |  |  |
 | 1.1 Vitamine |  |  |
 | Biotin | keine |  |
-| Folsäure | 750 mg |  |
+| Folsäure | 750 µg |  |
 | Niacin | 600 mg |  |
 |  | wovon 10 mg als Nicotinsäure und Inositolhexanicotinat (Summe) |  |
 | Pantothensäure | keine |  |
 | Riboflavin (Vitamin B<sub>2</sub><sub>)</sub> | keine |  |
 | Thiamin (Vitamin B<sub>1</sub><sub>)</sub> | keine |  |
-| Vitamin A | 1360 mg[^85] (entspricht 8,2 mg <br>β-Carotin) | Nur als β-Carotin |
+| Vitamin A | 1360 µg[^85] (entspricht 8,2 mg <br>β-Carotin) | Nur als β-Carotin |
 | Vitamin B<sub>6</sub> | 15 mg |  |
 | Vitamin B<sub>12</sub> | keine |  |
 | Vitamin C | 750 mg |  |
-| Vitamin D | 70 mg |  |
+| Vitamin D | 70 µg |  |
 | Vitamin E | 205 mg |  |
 | Vitamin K | 225 µg | Ab einer Tagesdosis von 25 µg:*«Patientinnen und Patienten, die Antikoagulantien einnehmen, sollten vor der Einnahme von Vitamin-K-Präparaten ihre Ärztin oder ihren Arzt konsultieren.»* |
 | 1.2 Mineralstoffe |  |  |
 | Bor | 1 mg |  |
 | Chlorid | nur als Begleition |  |
-| Chrom | 188 mg |  |
+| Chrom | 188 µg |  |
 | Eisen | 21 mg |  |
 | Jod | 200 µg |  |
 | Kalium | 2250 mg |  |
@@ -1742,7 +1742,7 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^84] für
 | Kupfer | 1,6 mg |  |
 | Magnesium | 375 mg | Ab einer Tagesdosis von >250 mg:*«Magnesium-Präparate können abführend wirken.»* |
 | Mangan | 3 mg |  |
-| Molybdän | 300 mg |  |
+| Molybdän | 300 µg |  |
 | Natrium | 550 mg keine | <br>Lebensmittel für Sportlerinnen und Sportler, die speziell für extremen Ausdauersport entwickelt wurden. |
 | Phosphat | nur als Begleition |  |
 | Selen | 165 µg |  |
@@ -1778,7 +1778,7 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^84] für
 | Carotinoid Lutein | 20 mg |  |
 | Carotinoid Zeaxanthin | 2 mg |  |
 | Cholin | 550 mg |  |
-| Chondroitinsulfat | 500 mg | *«Für schwangere und stillende Frauen, Kinder, Jugendliche und Personen mit gerinnungshemmenden Arzneimitteln nicht geeignet.»* |
+| Chondroitinsulfat | 500 mg | *«Für schwangere und stillende Frauen, Kinder, Jugendliche und Per**sonen mit gerinnungshemmenden Arzneimitteln nicht geeignet.»* |
 | L-Carnitin | 2000 mg |  |
 | L-Carnosin | 55 mg |  |
 | Coenzym NADH (Nicotinamidadenindinukleotid) | 20 mg |  |
@@ -1792,7 +1792,7 @@ Es gelten die spezifischen Reinheitskriterien, die im Anhang 4 der ZuV[^84] für
 | Inositol | 1000 mg |  |
 | Isoflavone | 50 mg (bezogen auf das Aglycon) |  |
 | Katechine, Epigallocatechingallat (EGCG) | 90 mg (berechnet als EGCG) | *«Nicht auf nüchternen Magen, nicht bei strikter, kalorienarmer Ernährung und nicht gleichzeitig mit anderen Produkten auf Basis von Grüntee einnehmen.»* |
-| konjugierte Linolsäure (CLA) | 3 g | *«Für Diabetikerinnen und Diabetiker, Jugendliche, schwangere und stillende Frauen nicht geeignet.»* |
+| konjugierte Linolsäure (CLA) | 3 g | *«Für Diabetiker**innen und Diabetiker, Jugendliche, schwangere und stillende Frauen nicht geeignet.»* |
 | Kreatin | 3 g |  |
 | Lactulose | 10 g |  |
 | Lebende Bakterienkulturen nach | mind. 10<sup>8</sup> KBE (kolonienbildende Einheiten) | Anforderungen nach Anhang 13 |
