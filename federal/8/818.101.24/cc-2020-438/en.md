@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210524/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210524-en-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210531/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210531-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 24 May 2021)
+of 19 June 2020 (Status as of 31 May 2021)
 
 The Swiss Federal Council,
 
@@ -1296,7 +1296,7 @@ According to the current state of science, a high risk can only be assumed for c
 [^70]: Inserted by No I of the O of 27 Jan. 2021 (Tests for Sars-CoV-2 and FFP Masks) (AS 2021 54). Amended by No I of the O of 12 March 2021, in force since 15 March 2021 (AS 2021 145).
 [^71]: SR 832.112.31
 [^72]: Amended by No I of the O of 11 Sept. 2020 (Extension; Test Costs), in force since 14 Sept. 2020 (AS 2020 3695).
-[^73]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 31 May 2021 (AS 2021 5, 109, 167, 218).
+[^73]: Inserted by No I of the O of 13 Jan. 2021 (Employees at High Risk), in force from 18 Jan. 2021 to 30 June 2021 (AS 2021 5, 109, 167, 218, 296).
 [^74]: SR 830.31
 [^75]: Amended by No I of the O of 12 May 2021, in force from 17 to 31 May 2021 (AS 2021 274).
 [^76]: Inserted by No I of the O of 12 May 2021, in force from 17 to 31 May 2021 (AS 2021 274).

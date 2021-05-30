@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210524/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210524-fr-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210531/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210531-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 24 mai 2021)
+du 19 juin 2020 (Etat le 31 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1297,7 +1297,7 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^70]: Introduit par le ch. I de l’O du 27 janv. 2021 (Tests pour le SARS-CoV-2 et masques de protection respiratoire) (RO 2021 54). Nouvelle teneur selon le ch. I de l’O du 12 mars 2021, en vigueur depuis le 15 mars 2021 (RO 2021 145).
 [^71]: RS 832.112.31
 [^72]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020 (Prorogation; coûts des tests), en vigueur depuis le 14 sept. 2020 (RO 2020 3695).
-[^73]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mai 2021 (RO 2021 5, 109, 167, 218).
+[^73]: Introduit par le ch. I de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 juin 2021 (RO 2021 5, 109, 167, 218, 296).
 [^74]: RS 830.31
 [^75]: Nouvelle teneur selon le ch. I de l’O du 12 mai 2021, en vigueur depuis le 17 mai 2021 (RO 2021 274).
 [^76]: Introduit par le ch. I de l’O du 12 mai 2021, en vigueur depuis le 17 mai 2021 (RO 2021 274).
