@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210527/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210527-de-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210531/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210531-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 27. Mai 2021)
+vom 16. Januar 2019 (Stand am 31. Mai 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -692,11 +692,11 @@ Anhang 2
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. ... |  |
 | XVI. Covid-19-Verordnung besondere Lage vom 19. Juni 2020**[^38]** |  |
-| [tab]16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]200 |
-| 16002. Teilnahme an einer unzulässigen Veranstaltung (Art. 13 Bst. d i.V.m. 6 Absatz 1, 1<sup>bis</sup> oder 2 Covid-19-Verordnung besondere Lage) | 100 |
+| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]200 |
+| 16002. Teilnahme an einer unzulässigen Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 1, 1<sup>bis</sup>, 1<sup>ter</sup> oder 2 Covid-19-Verordnung besondere Lage) | 100 |
 | 16003. Unbefugtes Nichttragen einer Gesichtsmaske in Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen und Aussenbereichen von Einrichtungen und Betrieben, einschliesslich Märkten, Messen und Grossveranstaltungen, in Wartebereichen von Bahn, Bus, Tram und Seilbahnen oder in Bahnhöfen, Flughäfen oder anderen Zugangsbereichen des öffentlichen Verkehrs (Art. 13 Bst. f i.V.m. Art. 3*a* Abs. 1, 3*b* Abs. 1, 2 und 2<sup>bis</sup> sowie 6*b* Abs. 4 Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16004. Sich-Aufhalten in einer Menschenansammlung im öffentlichen Raum, die mehr als 15 Personen oder mehr als die kantonal festgelegte Höchstzahl an Personen umfasst (Art. 13 Bst. g i.V.m. Art. 3*c* Abs. 1 sowie Art. 8 Abs. 1 Covid-19-Verordnung besondere Lage) | [tab]50 |
-| 16005. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben (Art. 13 Bst. h i.V.m. Art. 5*a* Abs. 3 Buchstabe b <br>Covid-19-Verordnung besondere Lage) | 100 |
+| 16004. ... | [tab]50 |
+| 16005. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben (Art. 13 Bst. h i.V.m. Art. 5*a* Abs. 2 Bst. b Covid-19-Verordnung besondere Lage) | 100 |
 | 16006. Unbefugtes Nichttragen einer Gesichtsmaske an einer politischen oder zivilgesellschaftlichen Kundgebung oder einer Unterschriftensammlung (Art. 13 Bst. i i.V.m. Art. 6*c* Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
 | 16007. Verstoss als Besucherin oder Besucher gegen die Sitzpflicht an einer Veranstaltung vor Publikum oder einer Grossveranstaltung (Art. 13 Bst. h i.V.m. Art. 6 Abs. 1<sup>bis</sup> Bst. c und 6*b*<sup>bis</sup> Bst. d Covid-19-Verordnung besondere Lage) | 100 |
 | **XVII.****Epidemiengesetz vom 28. September 2012**[^39]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^40] | [tab] |
