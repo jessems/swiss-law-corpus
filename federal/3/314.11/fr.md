@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2021-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210527/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210527-fr-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210531/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210531-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 27 mai 2021)
+du 16 janvier 2019 (Etat le 31 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -687,10 +687,10 @@ Annexe 2
 | **XV.****...** |  |
 | XVI. Ordonnance COVID-19 du 19 juin 2020 situation particulière[^38] | [tab] |
 | 16001. Organisation d’une manifestation privée interdite (art. 13, let. d, en relation avec l’art. 6, al. 2, de l’ordonnance COVID-19 situation particulière) | [tab]200 |
-| [tab]16002. Participation à une manifestation interdite (art. 13, let. d, en relation avec l’art. 6, al. 1, 1<sup>bis</sup> ou 2 de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| [tab]16002. Participation à une manifestation interdite (art. 13, let. d, en relation avec l’art. 6, al. 1, 1<sup>bis</sup>, 1<sup>ter</sup> ou 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | 16003. Infractions à l’obligation de porter un masque facial dans les véhicules des transports publics, dans les espaces clos et extérieurs accessibles au public des installations et des établissements, y compris les marchés, les foires et les grandes manifestations, ainsi que dans les zones d’attente des gares, des arrêts de bus et de tram et des remontées mécaniques, dans les gares, les aéroports ou d’autres zones d’accès aux transports publics (art. 13, let. f, en relation avec les art. 3*a*, al. 1, 3*b*, al. 1, 2 et 2<sup>bis</sup>, et 6*b*, al. 4, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
-| 16004. Participation à un rassemblement dans l’espace public de plus de 15 personnes ou dépassant le nombre maximal de personnes fixé par le canton (art. 13, let. g, en relation avec les art. 3*c*, al. 1, et 8, al. 1, de l’ordonnance COVID-19 situation particulière) | [tab]50 |
-| 16005. Infractions à l’obligation de rester assis dans un établissement de restauration ou un bar (art. 13, let. h, en relation avec l’art. 5*a*, al. 3, let. b, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
+| 16004. *...* | [tab] |
+| 16005. Infractions à l’obligation de rester assis dans les établissements de restauration et dans les bars (art. 13, let. h, en relation avec l’art. 5*a*, al. 2, let. b, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | 16006. Infractions à l’obligation de porter un masque facial lors de la participation à une manifestation politique ou de la société civile ou à une récolte de signatures (art. 13, let. i, en relation avec l’art. 6*c*, al. 2, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | 16007. Infractions à l’obligation de rester assis en tant que visiteur lors d’une manifestation organisée avec du public ou d’une grande manifestation (art. 13, let. h, en relation avec les art. 6, al. 1<sup>bis</sup>, let. c, et 6*b*<sup>bis</sup>, let. d, de l’ordonnance COVID-19 situation particulière) | [tab]100 |
 | **XVII.****Loi du 28 septembre 2012 sur les épidémies (LEp)**[^39]**, en relation avec l’ordonnance COVID-19 du 27 janvier 2021 mesures dans <br>****le domaine du transport international de voyageurs**[^40] | [tab] |
