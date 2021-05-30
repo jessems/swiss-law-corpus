@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-05-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210524/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210524-it-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210531/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210531-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 24 maggio 2021) (Stato 24 maggio 2021)
+del 19 giugno 2020 (Stato 31 maggio 2021) (Stato 31 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -1243,12 +1243,12 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^70]: Introdotto dal n. I dell’O del 27 gen. 2021 (Test per il SARS-CoV-2 e mascherine di protezione delle vie respiratorie) (RU 2021 54). Nuovo testo giusta il n. I dell’O del 12 mar. 2021, in vigore dal 15 mar. 2021 (RU 2021 145).
 [^71]: RS 832.112.31
 [^72]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 14 set. 2020 (RU 2020 3695).
-[^73]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
+[^73]: Introdotto dal n. I dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 giu. 2021 (RU 2021 5, 109, 167, 218, 296).
 [^74]: RS 830.31
-[^75]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
-[^76]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
-[^77]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
-[^78]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 al 31 mag. 2021 (RU 2021 274).
+[^75]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^76]: Introdotto dal n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^77]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
+[^78]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021, in vigore dal 17 mag. 2021 (RU 2021 274).
 [^79]: RS 818.101.26
 [^80]: [RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
 [^81]: Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020 3695).
