@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordinanza del 20 marzo 2020 sui provvedimenti in caso di perdita di guadagno in relazione con il coronavirus (COVID-19) (Ordinanza COVID-19 perdita di guadagno)"
 lang: "it"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210501/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210501-it-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210531/it/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210531-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sui provvedimenti in caso di perdita di guadagno in relazione con i
 
 (Ordinanza COVID-19 perdita di guadagno)
 
-del 20 marzo 2020 (Stato 1° maggio 2021)
+del 20 marzo 2020 (Stato 31 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -234,8 +234,8 @@ Sull’indennità devono essere pagati i contributi:
 [^16]: Introdotto dal n. I dell’O del 16 apr. 2020 (RU 2020 1257). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^17]: Introdotto dal n. I dell’O del 1° lug. 2020 (RU 2020 2729). Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 183).
 [^18]: RS 818.101.24
-[^19]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
-[^20]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
+[^19]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 giu. 2021 (RU 2021 5, 109, 167, 218, 296).
+[^20]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 giu. 2021 (RU 2021 5, 109, 167, 218, 296).
 [^21]: RS 221.229.1
 [^22]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^23]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
@@ -244,15 +244,15 @@ Sull’indennità devono essere pagati i contributi:
 [^26]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^27]: Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
 [^28]: RS 818.101.24
-[^29]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
-[^30]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
+[^29]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 giu. 2021 (RU 2021 5, 109, 167, 218, 296).
+[^30]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 giu. 2021 (RU 2021 5, 109, 167, 218, 296).
 [^31]: RS 834.1
 [^32]: Nuovo testo giusta il n. I dell’O dell’11 set. 2020, in vigore dal 17 set. 2020 (RU 2020 3705).
 [^33]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta il n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^34]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta l’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
+[^34]: Introdotto dal n. I dell’O dell’11 set. 2020 (RU 2020 3705). Nuovo testo giusta l’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 giu. 2021 (RU 2021 5, 109, 167, 218, 296).
 [^35]: RS 830.1
 [^36]: Introdotto dal n. I dell’O del 4 nov. 2020, in vigore dal 17 set. 2020 (RU 2020 4571).
-[^37]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 31 mag. 2021 (RU 2021 5, 109, 167, 218).
+[^37]: Introdotto dall’appendice dell’O del 13 gen. 2021 (Lavoratori particolarmente a rischio), in vigore dal 18 gen. 2021 al 30 giu. 2021 (RU 2021 5, 109, 167, 218, 296).
 [^38]: Abrogato dal n. I dell’O dell’11 set. 2020, con effetto dal 17 set. 2020 (RU 2020 3705).
 [^39]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 183).
 [^40]: RS 830.1
