@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210527/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210527-it-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210531/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210531-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 27 maggio 2021)
+del 27 gennaio 2021 (Stato 31 maggio 2021) (Stato 31 maggio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -54,7 +54,7 @@ Uno Stato o una regione presentano un rischio elevato di contagio con il SARS-Co
 
 <sup>2</sup> Gli elenchi degli Stati e delle regioni con rischio elevato di contagio sono riportati nell’allegato 1.
 
-<sup>3</sup> Il Dipartimento federale dell’interno (DFI), sentiti il Dipartimento federale di giustizia e polizia (DFGP), il Dipartimento federale delle finanze (DFF) e il Dipartimento federale degli affari esteri (DFAE), aggiorna costantemente l’allegato.
+<sup>3</sup> ... [^3]
 
 <sup>4</sup> Le regioni confinanti con la Svizzera con le quali esiste uno stretto scambio economico, sociale e culturale possono essere escluse dagli elenchi di cui al capoverso 2 anche se soddisfanno una delle condizioni di cui al capoverso 1.
 
@@ -64,12 +64,12 @@ Uno Stato o una regione presentano un rischio elevato di contagio con il SARS-Co
 
 <sup>1</sup>
 
-Le persone che entrano in Svizzera da uno Stato o una regione con rischio elevato di contagio devono, prima dell’entrata, registrare i loro dati di contatto di cui all’articolo 49 dell’ordinanza del 29 aprile 2015[^3] sulle epidemie (dati di contatto) come segue:
+Le persone che entrano in Svizzera da uno Stato o una regione con rischio elevato di contagio devono, prima dell’entrata, registrare i loro dati di contatto di cui all’articolo 49 dell’ordinanza del 29 aprile 2015[^4] sulle epidemie (dati di contatto) come segue:
 
-- a. elettronicamente tramite la piattaforma per la registrazione dei dati di contatto delle persone in entrata[^4], messa a disposizione dall’Ufficio federale della sanità pubblica (UFSP); oppure
+- a. elettronicamente tramite la piattaforma per la registrazione dei dati di contatto delle persone in entrata[^5], messa a disposizione dall’Ufficio federale della sanità pubblica (UFSP); oppure
 - b. su carta tramite le schede di contatto messe a disposizione dall’UFSP.
 
-<sup>1bis</sup> Le persone che entrano in Svizzera senza utilizzare un’impresa che trasporta persone secondo l’articolo 4 e che registrano i loro dati di contatto mediante schede di contatto devono conservare queste ultime per 14 giorni.[^5]
+<sup>1bis</sup> Le persone che entrano in Svizzera senza utilizzare un’impresa che trasporta persone secondo l’articolo 4 e che registrano i loro dati di contatto mediante schede di contatto devono conservare queste ultime per 14 giorni.[^6]
 
 <sup>2</sup> Le persone che entrano in Svizzera da Stati o regioni senza rischio elevato di contagio devono registrare i loro dati di contatto elettronicamente o su carta solo se l’entrata avviene in treno, autobus, nave o aereo.
 
@@ -79,8 +79,12 @@ Sono esentate dagli obblighi di cui ai capoversi 1 e 2 le persone che:
 
 - a. entrano in Svizzera da regioni confinanti con la Svizzera con le quali esiste uno stretto scambio economico, sociale e culturale;
 - b. nell’ambito della loro attività professionale effettuano il trasporto transfrontaliero di merci o persone;
-- c.[^6] entrano in Svizzera unicamente a fini di transito, con l’intenzione e la possibilità di recarsi direttamente in un altro Paese; questa deroga non si applica alle persone che transitano attraverso la Svizzera con un’impresa che trasporta persone secondo l’articolo 4 e che fanno una sosta;
-- d.[^7] che transitano attraverso la Svizzera senza alcuna sosta intermedia con un’impresa che trasporta persone secondo l’articolo 4.[^8]
+- c.[^7] entrano in Svizzera unicamente a fini di transito, con l’intenzione e la possibilità di recarsi direttamente in un altro Paese; questa deroga non si applica alle persone che transitano attraverso la Svizzera con un’impresa che trasporta persone secondo l’articolo 4 e che fanno una sosta;
+- d.[^8] che transitano attraverso la Svizzera senza alcuna sosta intermedia con un’impresa che trasporta persone secondo l’articolo 4;
+- e.[^9] sono vaccinate contro il SARS-CoV-2; le persone considerate vaccinate e la durata di validità della vaccinazione sono disciplinate nell’allegato 1*a*;
+- f.[^10] sono state contagiate dal SARS-CoV-2 e sono considerate guarite; la durata della deroga è disciplinata nell’allegato 1*a*.[^11]
+
+<sup>4</sup> Le deroghe all’obbligo di registrare i dati di contatto di cui al capoverso 3 lettere e e f non si applicano in caso di entrata in Svizzera da Stati o regioni di cui all’allegato 1 numero 2.[^12]
 
 ###### Art. 4 Obblighi delle imprese che trasportano persone
 
@@ -92,9 +96,9 @@ Sono esentate dagli obblighi di cui ai capoversi 1 e 2 le persone che:
 
 <sup>4</sup> Su richiesta, forniscono all’UFSP entro 48 ore gli elenchi di tutti i viaggi transfrontalieri in treno, autobus, nave o aereo programmati per il mese successivo.
 
-<sup>5</sup> Trasmettono i dati di contatto di cui all’articolo 3 capoverso 1 lettera b nonché gli elenchi di cui al capoverso 4 tramite la piattaforma[^9] messa a disposizione dall’UFSP per le imprese che trasportano persone.
+<sup>5</sup> Trasmettono i dati di contatto di cui all’articolo 3 capoverso 1 lettera b nonché gli elenchi di cui al capoverso 4 tramite la piattaforma[^13] messa a disposizione dall’UFSP per le imprese che trasportano persone.
 
-###### Art. 5[^10]
+###### Art. 5[^14]
 
 ###### Art. 6 Compiti dell’UFSP e dei Cantoni
 
@@ -129,12 +133,12 @@ Le seguenti persone devono attestare di essersi sottoposte nelle ultime 72 ore a
 
 <sup>3</sup>
 
-Le persone di cui al capoverso 1 che all’entrata in Svizzera non possono presentare un test con risultato negativo devono, immediatamente dopo l’entrata in Svizzera, sottoporsi:[^11]
+Le persone di cui al capoverso 1 che all’entrata in Svizzera non possono presentare un test con risultato negativo devono, immediatamente dopo l’entrata in Svizzera, sottoporsi:[^15]
 
 - a. a un’analisi di biologia molecolare per il SARS-CoV-2; oppure
-- b.[^12] a un test rapido per il SARS-CoV-2 secondo lo standard diagnostico.
+- b.[^16] a un test rapido per il SARS-CoV-2 secondo lo standard diagnostico.
 
-<sup>4</sup> Le persone sottoposte alla quarantena per le persone in entrata possono concluderla anticipatamente se si sottopongono a un’analisi di biologia molecolare o a un test rapido per il SARS-CoV-2 secondo lo standard diagnostico e se il risultato è negativo. Il test può essere effettuato non prima del settimo giorno di quarantena. In casi motivati l’autorità cantonale competente può escludere le persone che entrano in Svizzera da Stati o regioni di cui all’allegato 1 numero 2 dalla conclusione anticipata della quarantena.[^13]
+<sup>4</sup> Le persone sottoposte alla quarantena per le persone in entrata possono concluderla anticipatamente se si sottopongono a un’analisi di biologia molecolare o a un test rapido per il SARS-CoV-2 secondo lo standard diagnostico e se il risultato è negativo. Il test può essere effettuato non prima del settimo giorno di quarantena. In casi motivati l’autorità cantonale competente può escludere le persone che entrano in Svizzera da Stati o regioni di cui all’allegato 1 numero 2 dalla conclusione anticipata della quarantena.[^17]
 
 <sup>5</sup> Le persone che concludono anticipatamente la quarantena per le persone in entrata secondo il capoverso 4 devono portare una mascherina facciale e tenersi a una distanza di almeno 1,5 metri da altre persone al di fuori del proprio domicilio o del proprio alloggio sino al giorno in cui sarebbe dovuta durare la quarantena secondo il capoverso 2.
 
@@ -150,7 +154,7 @@ Sono esentate dall’obbligo di test e di quarantena di cui all’articolo 7 le 
   svolgono un’attività assolutamente necessaria in Svizzera per mantenere:
   - 1. il funzionamento del settore sanitario,
   - 2. l’ordine e la sicurezza pubblici,
-  - 3. il funzionamento dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 2007[^14] sullo Stato ospite,
+  - 3. il funzionamento dei beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 2007[^18] sullo Stato ospite,
   - 4. le relazioni diplomatiche e consolari della Svizzera;
 - b. effettuano il trasporto transfrontaliero di persone o merci nell’ambito della loro attività professionale;
 - c. entrano in Svizzera per motivi professionali o medici importanti e improrogabili;
@@ -158,16 +162,13 @@ Sono esentate dall’obbligo di test e di quarantena di cui all’articolo 7 le 
 - e. hanno soggiornato in uno Stato o in una regione con rischio elevato di contagio per meno di 24 ore come passeggeri in transito;
 - f. entrano in Svizzera esclusivamente per il transito con l’intenzione e la possibilità di recarsi direttamente in un altro Paese;
 - g. rientrano in Svizzera dopo aver partecipato a una manifestazione svoltasi in un Paese o una regione con rischio elevato di contagio, se attestano che per la partecipazione e il soggiorno è stato rispettato un piano di protezione specifico; per partecipazione a una manifestazione si intende segnatamente la partecipazione, generalmente per motivi professionali, a una competizione sportiva, a un evento culturale o a un congresso per professionisti;
-- h.[^15] possono provare che, nei sei mesi precedenti l’entrata in Svizzera, sono state contagiate dal SARS-CoV-2 e sono considerate guarite.
+- h.[^19] possono provare che sono state vaccinate contro il SARS-CoV-2; le persone considerate vaccinate e la durata di validità della vaccinazione sono disciplinate nell’allegato 1*a*;
+- i.[^20] possono provare che sono state contagiate dal SARS-CoV-2 e sono considerate guarite; la durata della deroga è disciplinata nell’allegato 1*a*;
+- j. [^21] non hanno ancora compiuto i 16 anni.
 
-<sup>1bis</sup>
+<sup>1bis</sup> Sono esentate dall’obbligo di test di cui all’articolo 7 anche le persone che possono provare mediante un certificato medico che, per motivi medici, non possono sottoporsi allo striscio nasofaringeo necessario per il test per il SARS-CoV-2.[^22]
 
-Sono inoltre esentati dall’obbligo di test di cui all’articolo 7:
-
-- a. i bambini sotto i 12 anni;
-- b. le persone che possono provare mediante un attestato medico che, per motivi medici, non posso sottoporsi allo striscio nasofaringeo necessario per il test per il SARS-CoV-2.[^16]
-
-<sup>1ter</sup> Le deroghe all’obbligo di quarantena di cui al capoverso 1 lettere c, d, g e h non si applicano in caso di entrata in Svizzera da Stati o regioni di cui all’allegato 1 numero 2.[^17]
+<sup>1ter</sup> Le deroghe all’obbligo di test e di quarantena di cui al capoverso 1 lettere c, d, g, h, i e j non si applicano in caso di entrata in Svizzera da Stati o regioni di cui all’allegato 1 numero 2. I bambini sotto i 12 anni sono tuttavia esentati dall’obbligo di test.[^23]
 
 <sup>2</sup> Il capoverso 1 non si applica alle persone che presentano sintomi di COVID-19, a meno che non possano attestare con un certificato medico che i sintomi sono riconducibili a altra causa.
 
@@ -179,7 +180,7 @@ Sono inoltre esentati dall’obbligo di test di cui all’articolo 7:
 
 Chi è sottoposto alla quarantena per le persone in entrata secondo la presente ordinanza deve notificare l’entrata entro due giorni all’autorità cantonale competente e seguirne le istruzioni.
 
-# Sezione 4a:[^18] Obblighi particolari per le imprese di trasporto aereo
+# Sezione 4a:[^24] Obblighi particolari per le imprese di trasporto aereo
 
 ###### Art. 9a
 
@@ -207,12 +208,23 @@ Sul documento con il risultato del test devono essere riportati i dati seguenti:
 
 Le imprese di trasporto aereo possono trasportare i seguenti passeggeri in assenza di un risultato negativo del test:
 
-- a. bambini sotto i 12 anni;
+- a.[^25] bambini e giovani sotto i 16 anni;
 - b. persone che possono provare mediante un attestato medico che, per motivi medici, devono essere urgentemente trasportate in Svizzera;
 - c. persone che hanno la cittadinanza svizzera o un titolo di soggiorno rilasciato dalla Svizzera e che non hanno la possibilità di sottoporsi al test per il SARS-CoV-2 entro un termine utile o a spese ragionevoli; l’impossibilità di sottoporsi al test deve essere attestata mediante un’autodichiarazione;
 - d. persone in transito in un aeroporto svizzero che non escono dall’area di transito prima di proseguire il viaggio;
-- e.[^19] persone che possono provare che, nei sei mesi precedenti l’entrata in Svizzera, sono state contagiate dal SARS-CoV-2 e sono considerate guarite;
+- e.[^26] persone che possono provare che sono state vaccinate contro il SARS-CoV-2; le persone considerate vaccinate e la durata di validità della vaccinazione sono disciplinate nell’allegato 1*a*;
+- e<sup>bis</sup>.[^27] persone che possono provare che sono state contagiate dal SARS-CoV-2 e sono considerate guarite; la durata della deroga è disciplinata nell’allegato 1*a;*
 - f. persone che possono provare mediante un attestato medico che, per motivi medici, non posso sottoporsi allo striscio nasofaringeo necessario per il test per il SARS-CoV-2.
+
+<sup>6</sup> Le deroghe all’obbligo di test prima della partenza di cui al capoverso 5 lettere a, e ed e<sup>bis</sup> non si applicano in caso di entrata in Svizzera da Stati o regioni di cui all’allegato 1 numero 2. I bambini sotto i 12 anni sono tuttavia esentati dall’obbligo di test.[^28]
+
+# Sezione 4 b:[^29]Aggiornamento degli allegati
+
+###### Art. 9b
+
+<sup>1</sup> Il Dipartimento federale dell’interno, sentiti il Dipartimento federale di giustizia e polizia, il Dipartimento federale delle finanze e il Dipartimento federale degli affari esteri, aggiorna costantemente l’allegato 1.
+
+<sup>2</sup> Aggiorna l’allegato 1*a* in base alle conoscenze scientifiche attuali e sentita la Commissione federale per le vaccinazioni.
 
 # Sezione 5: Controlli e notifiche da parte dell’Amministrazione federale<br>delle dogane
 
@@ -233,7 +245,7 @@ Le autorità di controllo alla frontiera possono controllare in funzione del ris
 
 ###### Art. 11 Abrogazione e modifica di un altro atto normativo
 
-<sup>1</sup> L’ordinanza COVID-19 del 2 luglio 2020[^20] provvedimenti nel settore del traffico internazionale viaggiatori è abrogata.
+<sup>1</sup> L’ordinanza COVID-19 del 2 luglio 2020[^30] provvedimenti nel settore del traffico internazionale viaggiatori è abrogata.
 
 <sup>2</sup> La modifica di altri atti normativi è disciplinata nell’allegato 2.
 
@@ -243,9 +255,9 @@ La presente ordinanza entra in vigore l’8 febbraio 2021.
 
 Allegato 1
 
-(art. 2 cpv. 2)
+(art. 2 cpv. 2, 3 cpv. 4, 8 cpv. 1<sup>ter</sup> e 9*b* cpv. 1)
 
-# Elenchi degli Stati e delle regioni con rischio elevato di contagio<sup>[^21]</sup>
+# Elenchi degli Stati e delle regioni con rischio elevato di contagio<sup>[^31]</sup>
 
 ## 1. Stati e regioni (art. 2 cpv. 1 lett. b–d)
 
@@ -343,6 +355,24 @@ Regioni in Italia:
 - – Regione Campania
 - – Regione Puglia
 
+Allegato 1a
+
+(art. 3 cpv. 3 lett. e ed f, 8 cpv. 1 lett. h e i, <br>9*a* cpv. 5 lett. e ed e<sup>bis</sup>, nonché 9*b* cpv. 2)
+
+# Prescrizioni relative alle deroghe all’obbligo di registrare i dati di contatto, all’obbligo di test e di quarantena all’entrata nonché all’obbligo di test prima della partenza
+
+## 1 Persone vaccinate
+
+- 1.1 Sono considerate vaccinate le persone che sono state vaccinate con un vaccino che:
+- a. è stato omologato in Svizzera ed è stato somministrato completamente secondo le raccomandazioni dell’UFSP;
+- b. è stato approvato dall’Agenzia europea per i medicinali per l’Unione europea ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione;
+- c. è stato approvato secondo la «WHO Emergency use listing» ed è stato somministrato completamente secondo le prescrizioni o le raccomandazioni dello Stato in cui è stata effettuata la vaccinazione.
+- 1.2 Il periodo durante il quale le persone vaccinate sono esentate dall’obbligo di registrare i dati di contatto (art. 3 cpv. 3 lett. e), dall’obbligo di test e di quarantena (art. 8 cpv. 1 lett. i) e dall’obbligo di test prima della partenza (art. 9*a* cpv. 5 lett. e) è di sei mesi a partire dalla vaccinazione completa.
+
+## 2 Persone guarite
+
+Il periodo durante il quale le persone guarite sono esentate dall’obbligo di registrare i dati di contatto (art. 3 cpv. 3 lett. f), dall’obbligo di test e di quarantena (art. 8 cpv. 1 lett. h) e dall’obbligo di test prima della partenza (art. 9*a* cpv. 5 lett. e<sup>bis</sup>) è di sei mesi a partire dall’undicesimo giorno dalla conferma del contagio.
+
 Allegato 2
 
 (art. 11 cpv. 2)
@@ -351,27 +381,37 @@ Allegato 2
 
 Gli atti normativi seguenti sono modificati come segue:
 
-...[^22]
+...[^32]
 
 [^1]: RS 818.101
 [^2]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^3]: RS 818.101.1
-[^4]: La piattaforma per la registrazione dei dati di contatto delle persone in entrata è accessibile all’indirizzo https://swissplf.admin.ch
-[^5]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^6]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^7]: Introdotta dal n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^8]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^9]: La piattaforma per le imprese che trasportano persone è accessibile all’indirizzo https://swissplf.admin.ch
-[^10]: Abrogato dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), con effetto dal 22 feb. 2021 (RU 2021 94).
-[^11]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^12]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^13]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^14]: RS 192.12
+[^3]: Abrogato dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), con effetto dal 31 mag. 2021 (RU 2021 298).
+[^4]: RS 818.101.1
+[^5]: La piattaforma per la registrazione dei dati di contatto delle persone in entrata è accessibile all’indirizzo https://swissplf.admin.ch
+[^6]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
+[^7]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^8]: Introdotta dal n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^9]: Introdotta dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^10]: Introdotta dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^11]: Nuovo testo giusta il n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
+[^12]: Introdotto dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^13]: La piattaforma per le imprese che trasportano persone è accessibile all’indirizzo https://swissplf.admin.ch
+[^14]: Abrogato dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), con effetto dal 22 feb. 2021 (RU 2021 94).
 [^15]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^16]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^17]: Introdotto dal n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^18]: Introdotta dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
-[^19]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
-[^20]: [RU 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
-[^21]: Uno Stato che figura nell’elenco comprende tutte le sue regioni, isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
-[^22]: Le mod. possono essere consultate alla RU 2021 61.
+[^16]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^17]: Nuovo testo giusta il n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena), in vigore dal 17 mag. 2021 (RU 2021 276).
+[^18]: RS 192.12
+[^19]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^20]: Introdotta dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^21]: Introdotta dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^22]: Introdotto dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test) (RU 2021 94). Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^23]: Introdotto dal n. I dell’O del 12 mag. 2021 (Stati e regioni con mutazioni più pericolose del virus, precisazioni concernenti l’obbligo di test e di quarantena) (RU 2021 276). Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^24]: Introdotta dal n. I dell’O del 17 feb. 2021 (Deroghe al requisito di un risultato negativo del test), in vigore dal 22 feb. 2021 (RU 2021 94).
+[^25]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^26]: Nuovo testo giusta il n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^27]: Introdotta dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^28]: Introdotto dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^29]: Introdotta dal n. I dell’O del 26 mag. 2021 (Agevolazioni per persone vaccinate e guarite), in vigore dal 31 mag. 2021 (RU 2021 298).
+[^30]: [RU 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
+[^31]: Uno Stato che figura nell’elenco comprende tutte le sue regioni, isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
+[^32]: Le mod. possono essere consultate alla RU 2021 61.
