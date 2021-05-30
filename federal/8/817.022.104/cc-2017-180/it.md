@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali (ODPPE)"
 short: "ODPPE"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20200701/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20200701-it-xml-2.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20210531/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20210531-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle derrate alimentari destinate<br>alle persone con part
 
 (ODPPE)
 
-del 16 dicembre 2016 (Stato 1° luglio 2020)
+del 16 dicembre 2016 (Stato 31 maggio 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -1554,7 +1554,7 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 | Vitamina E (mg α-ET)[^73] | 0,14 | 1,2 |  | 0,6 | 5 |
 | Vitamina K (µg) | 0,24 | 6 |  | 1 | 25 |
 
-2.2 Minerali
+### 2.2 Minerali
 
 | Sali minerali | per 100 kJ |  |  | per 100 kcal |  |
 |---|---|---|---|---|---|
@@ -2425,7 +2425,7 @@ Allegato 14
 | b. Apporto proteico | Al massimo 2 g per kg di peso corporeo al giorno, comprese le proteine assunte con la normale alimentazione. |
 
 [^1]: RS 817.02
-[^2]: Nuova espressione giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245). Di detta mod. è tenuto conto in tutto il presente testo.
+[^2]: Nuova espr. giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245). Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
 [^4]: RS 817.022.2
 [^5]: RS 817.022.32
