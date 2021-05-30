@@ -4,8 +4,8 @@ sr: "830.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/167"
 title: "Ordonnance du 20 mars 2020 sur les mesures en cas de pertes de gain en lien avec le coronavirus (COVID-19) (Ordonnance sur les pertes de gain COVID-19)"
 lang: "fr"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210501/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210501-fr-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/167/20210531/fr/xml/fedlex-data-admin-ch-eli-cc-2020-167-20210531-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les mesures en cas de pertes de gain <br>en lien avec le coro
 
 (Ordonnance sur les pertes de gain COVID-19)
 
-du 20 mars 2020 (Etat le 1<sup>er</sup> mai 2021)
+du 20 mars 2020 (Etat le 31 mai 2021)
 
 Le Conseil fédéral suisse,
 
@@ -234,8 +234,8 @@ Sont payées sur l’allocation des cotisations:
 [^16]: Introduit par le ch. I de l’O du 16 avr. 2020 (RO 2020 1257). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^17]: Introduit par le ch. I de l’O du 1er juil. 2020 (RO 2020 2729). Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 183).
 [^18]: RS 818.101.24
-[^19]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mai 2021 (RO 2021 5, 109, 167, 218).
-[^20]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mai 2021 (RO 2021 5, 109, 167, 218).
+[^19]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 juin 2021 (RO 2021 5, 109, 167, 218, 296).
+[^20]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 juin 2021 (RO 2021 5, 109, 167, 218, 296).
 [^21]: RS 221.229.1
 [^22]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^23]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
@@ -244,15 +244,15 @@ Sont payées sur l’allocation des cotisations:
 [^26]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
 [^28]: RS 818.101.24
-[^29]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mai 2021 (RO 2021 5, 109, 167, 218).
-[^30]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mai 2021 (RO 2021 5, 109, 167, 218).
+[^29]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 juin 2021 (RO 2021 5, 109, 167, 218, 296).
+[^30]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 juin 2021 (RO 2021 5, 109, 167, 218, 296).
 [^31]: RS 834.1
 [^32]: Nouvelle teneur selon le ch. I de l’O du 11 sept. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 3705).
 [^33]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^34]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mai 2021 (RO 2021 5, 109, 167, 218).
+[^34]: Introduit par le ch. I de l’O du 11 sept. 2020 (RO 2020 3705). Nouvelle teneur selon le l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 juin 2021 (RO 2021 5, 109, 167, 218, 296).
 [^35]: RS 830.1
 [^36]: Introduit par le ch. I de l’O du 4 nov. 2020, en vigueur depuis le 17 sept. 2020 (RO 2020 4571).
-[^37]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 31 mai 2021 (RO 2021 5, 109, 167, 218).
+[^37]: Introduit par l’annexe de l’O du 13 janv. 2021 (Employés vulnérables), en vigueur du 18 janv. au 30 juin 2021 (RO 2021 5, 109, 167, 218, 296).
 [^38]: Abrogé par le ch. I de l’O du 11 sept. 2020, avec effet au 17 sept. 2020 (RO 2020 3705).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 183).
 [^40]: RS 830.1
