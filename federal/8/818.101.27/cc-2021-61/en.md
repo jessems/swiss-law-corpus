@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210527/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210527-en-xml-1.xml"
+version: "2021-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210531/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210531-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 27 May 2021)
+of 27 January 2021 (Status as of 31 May 2021)
 
 The Swiss Federal Council,
 
@@ -56,7 +56,7 @@ There is an increased risk of infection with Sars-CoV-2A in a country or region 
 
 <sup>2</sup> The lists of countries or areas with an increased risk of infection are set out in Annex 1.
 
-<sup>3</sup> The Federal Department of Home Affairs (FDHA) shall update the Annex regularly in consultation with the Federal Department of Justice and Police (FDJP), the Federal Department of Finance (FDF) and the Federal Department of Foreign Affairs (FDFA).
+<sup>3</sup> ...[^3]
 
 <sup>4</sup> Regions on the border with Switzerland which have close economic, social and cultural ties with Switzerland may be exempted from inclusion in the lists mentioned in paragraph 2 even if they meet the requirements set out in paragraph 1.
 
@@ -66,21 +66,26 @@ There is an increased risk of infection with Sars-CoV-2A in a country or region 
 
 <sup>1</sup>
 
-Persons entering Switzerland from a country or region with an increased risk of infection must provide in the following manner their contact data in accordance with Article 49 of the Epidemics Ordinance of 29 April 2015[^3] before entry:
+Persons entering Switzerland from a country or region with an increased risk of infection must provide in the following manner their contact data in accordance with Article 49 of the Epidemics Ordinance of 29 April 2015[^4] before entry:
 
-- a. online by means of the platform for recording contact data for travellers[^4] provided by the Federal Office of Public Health (FOPH); or
+- a. online by means of the platform for recording contact data for travellers[^5] provided by the Federal Office of Public Health (FOPH); or
 - b. on the paper contact forms provided by the FOPH.
 
-<sup>1bis</sup> Persons who do not enter Switzerland as a passenger with a passenger transport operator pursuant to Article 4 and who record their contact details on a contact form must retain the form for 14 days..[^5]
+<sup>1bis</sup> Persons who do not enter Switzerland as a passenger with a passenger transport operator pursuant to Article 4 and who record their contact details on a contact form must retain the form for 14 days.[^6]
 
 <sup>2</sup> Persons entering Switzerland from countries or regions that do not have an increased risk of infection must provide their contact data online or on paper only if they are entering Switzerland by rail, bus, ship or aircraft.
 
-<sup>3</sup> The following persons are exempted from the obligations in paragraphs 1 and 2.
+<sup>3</sup>
+
+The following persons are exempted from the obligations in paragraphs 1 and 2:
 
 - a. persons entering from regions on the border with Switzerland that have close economic, social and cultural ties with Switzerland;
 - b. persons who carry goods or persons across the border as part of their professional activity;
-- c.[^6] persons who enter Switzerland solely in order to transit the country and who intend and are able to travel directly to another country; this exemption does not apply to persons who transit Switzerland with a passenger transport operator under Article 4 and make a stopover while here;
-- d.[^7] persons who transit Switzerland with a passenger transport operator under Article 4 without making a stopover while here.[^8]
+- c.[^7] persons who enter Switzerland solely in order to transit the country and who intend and are able to travel directly to another country; this exemption does not apply to persons who transit Switzerland with a passenger transport operator under Article 4 and make a stopover while here;
+- d.[^8] persons who transit Switzerland with a passenger transport operator under Article 4 without making a stopover while here;
+- e.[^9] persons who have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated and the duration for which the vaccination is valid is regulated in Annex 1*a*;
+- f.[^10] persons who have been infected with Sars-CoV-2 and who are regarded as having recovered; the duration of the exemption is regulated in Annex 1*a*.[^11]
+- [tab] <sup>4</sup> For persons entering Switzerland from countries or areas listed in Annex 1 number 2, the exemptions from the obligation to record contact data in accordance with paragraph 3 letters e and f do not apply.[^12]
 
 ###### Art. 4 Obligations for passenger transport operators
 
@@ -92,9 +97,9 @@ Persons entering Switzerland from a country or region with an increased risk of 
 
 <sup>4</sup> They shall send the FOPH on request within 48 hours lists of all cross-border train, bus or ship journeys or flights that they have scheduled for the following month.
 
-<sup>5</sup> They shall send the contact data under Article 3 paragraph 1 letter b and the lists under paragraph 4 via the platform for passenger transport operators[^9] provided by the FOPH.
+<sup>5</sup> They shall send the contact data under Article 3 paragraph 1 letter b and the lists under paragraph 4 via the platform for passenger transport operators[^13] provided by the FOPH.
 
-###### Art. 5[^10]
+###### Art. 5[^14]
 
 ###### Art. 6 Duties of the FOPH and the cantons
 
@@ -129,12 +134,12 @@ The following persons must prove that they have undergone a molecular-biological
 
 <sup>3</sup>
 
-Persons under paragraph 1 who are unable to produce proof of a negative test on entering Switzerland must immediately undergo one of the following tests:[^11]
+Persons under paragraph 1 who are unable to produce proof of a negative test on entering Switzerland must immediately undergo one of the following tests:[^15]
 
 - a. a molecular-biological test for Sars-CoV-2; or
-- b.[^12] a Sars-CoV-2 rapid test according to the diagnostic standard.
+- b.[^16] a Sars-CoV-2 rapid test according to the diagnostic standard.
 
-<sup>4</sup> Persons required to quarantine on entry may leave quarantine within 10 days provided they undergo either a molecular-biological analysis for Sars-CoV-2 or a Sars-CoV-2-rapid test that meets the diagnostic standard and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine. The competent cantonal authority may, in justified cases, suspend the early termination of quarantine for persons entering from countries and regions listed in Annex 1 number 2.[^13]
+<sup>4</sup> Persons required to quarantine on entry may leave quarantine within 10 days provided they undergo either a molecular-biological analysis for Sars-CoV-2 or a Sars-CoV-2-rapid test that meets the diagnostic standard and the result is negative. The test may be carried out at the earliest on the seventh day of quarantine. The competent cantonal authority may, in justified cases, suspend the early termination of quarantine for persons entering from countries and regions listed in Annex 1 number 2.[^17]
 
 <sup>5</sup> Persons who leave quarantine early pursuant to paragraph 4 must wear a face mask and maintain a distance of at least 1.5 metres from other persons when outside their home or accommodation until the point in time at which quarantine under paragraph 2 would have ended.
 
@@ -150,7 +155,7 @@ The following persons are exempted from the requirement to be tested and to quar
   persons whose work in Switzerland is essential to maintain:
   - 1. the efficiency of the health service,
   - 2. public security and order,
-  - 3. the efficiency of institutional beneficiaries as defined in Article 2 paragraph 1 of the Host State Act of 22 June 2007[^14],
+  - 3. the efficiency of institutional beneficiaries as defined in Article 2 paragraph 1 of the Host State Act of 22 June 2007[^18],
   - 4. Switzerland’s diplomatic and consular relations;
 - b. persons who in the course of their professional activities transport passengers or goods across borders;
 - c. persons who enter Switzerland for compelling professional or medical reasons and whose visit cannot be postponed;
@@ -158,16 +163,13 @@ The following persons are exempted from the requirement to be tested and to quar
 - e. persons who as transit passengers have stayed less than 24 hours in a country or region with an increased risk of infection;
 - f. persons who enter Switzerland for the purpose of transiting the country and who intend and are able to travel on directly to another country;
 - g. persons who re-enter Switzerland after participating in an event in a country or region with an increased risk of infection, provided they prove that their participation and stay took place in compliance with a specific precautionary measures plan; participating in an event includes in particular participating, normally in a professional capacity, in a sporting competition or cultural event, or attending a professional conference;
-- h.[^15] persons who prove that they were infected with Sars-CoV-2 within the six months prior to entering Switzerland and have recovered.
+- h.[^19] persons who prove that they have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated and the duration for which the vaccination is valid is regulated in Annex 1*a*;
+- i.[^20] persons who can prove that they were infected with Sars-CoV-2 and that they have recovered; the duration of the exemption is regulated in Annex 1a;
+- j.[^21] persons under 16 years of age.
 
-<sup>1bis</sup>
+<sup>1bis</sup> Persons who can provide a medical certificate to prove that they are unable on medical grounds to provide the nasopharyngeal swab required for the Sars-CoV-2 test are also exempted from the requirement to be tested under Article 7.[^22]
 
-The following persons are also exempted from the requirement to be tested under Article 7:
-
-- a. children under 12 years of age;
-- b. persons who can provide a medical certificate to prove that they are unable on medical grounds to provide the nasopharyngeal swab required for the Sars-CoV-2 test.[^16]
-
-<sup>1ter</sup> When entering Switzerland from the countries and regions listed in Annex 1 number 2, the exemptions from the quarantine requirement under paragraph 1 letters c, d, g and h do not apply.[^17]
+<sup>1ter</sup> When entering Switzerland from the countries and regions listed in Annex 1 number 2, the exemptions from the requirement to be tested and to quarantine under paragraph 1 letters c, d, g, h, i and j do not apply. Children under the age of 12 are however exempted from the requirement to be tested.[^23]
 
 <sup>2</sup> Paragraph 1 does not apply to persons displaying symptoms of COVID-19, unless the person concerned can provide certified medical evidence that the symptoms have a different cause.
 
@@ -179,7 +181,7 @@ The following persons are also exempted from the requirement to be tested under 
 
 Any person who is required to go into quarantine on entry in accordance with this Ordinance must notify the competent cantonal authority within two days of their arrival in Switzerland and follow the instructions they are given by this authority.
 
-# Section 4a[^18] Special Obligations for Airlines
+# Section 4a[^24] Special Obligations for Airlines
 
 ###### Art. 9a
 
@@ -207,12 +209,23 @@ The document with the test result must contain the following information:
 
 They may carry the following passengers without these passengers being required to produce a negative test result:
 
-- a. children under twelve years of age;
+- a.[^25] children and young persons under sixteen years of age;
 - b. persons who can provide a medical certificate to prove that they must be transported to Switzerland as a matter of urgency on medical grounds;
 - c. persons who have Swiss citizenship or hold a residence permit issued by Switzerland and who are unable to be tested for Sars-CoV-2 within a reasonable time or at reasonable expense; the persons concerned must sign a declaration confirming the lack of opportunity;
 - d. persons who are using a Swiss airport while in transit without leaving that airport before continuing their journey;
-- e.[^19] persons who can prove that they were infected with Sars-CoV-2 within the six months prior to entering Switzerland and that they have recovered;
+- e.[^26] persons who can prove that they have been vaccinated against Sars-CoV-2; the persons who are regarded as having been vaccinated and the duration for which the vaccination is valid is regulated in Annex 1*a*;
+- e<sup>bis</sup>.[^27] persons who can prove that they were infected with Sars-CoV-2 and that they have recovered; the duration of the exemption is regulated in Annex 1a;
 - f. persons who can prove that they are unable on medical grounds to provide the nasopharyngeal swab required for the Sars-CoV-2 test.
+
+<sup>6</sup> When entering Switzerland from the countries and regions listed in Annex 1 number 2, the exemptions from the requirement to be tested under paragraph 1 letters a, e and e<sup>bis</sup> do not apply. Children under the age of 12 are however exempted from the requirement to be tested.[^28]
+
+# Section 4b[^29] Updating the Annexes
+
+###### Art. 9b
+
+<sup>1</sup> The Federal Department of Home Affairs shall update Annex 1 continuously in consultation with the Federal Department of Justice and Police, the Federal Department of Finance and the Federal Department of Foreign Affairs.
+
+<sup>2</sup> It shall update Annex 1*a* in accordance with the latest scientific knowledge and in consultation with the Federal Commission for Vaccination.
 
 # Section 5 Checks and Reports by Border Control Authorities
 
@@ -233,7 +246,7 @@ The border control authorities may conduct risk-based checks on persons entering
 
 ###### Art. 11 Repeal and amendment of other legislation
 
-<sup>1</sup> The COVID-19-Ordinance on International Passenger Transport Measures of 2 July 2020[^20] is repealed.
+<sup>1</sup> The COVID-19-Ordinance on International Passenger Transport Measures of 2 July 2020[^30] is repealed.
 
 <sup>2</sup> The amendment of other legislation is regulated in Annex 2.
 
@@ -243,9 +256,9 @@ This Ordinance comes into force on 8 February 2021.
 
 Annex 1
 
-(Art. 2 para. 2)
+(Art. 2 para. 2, 3 para. 4, 8 para. 1<sup>ter</sup> and 9*b* para. 1)
 
-# List of countries and regions with an increased risk of infection[^21]
+# List of countries and regions with an increased risk of infection[^31]
 
 ## 1. Countries and regions (Art. 2 para. 1 let. b–d)
 
@@ -343,6 +356,25 @@ Regions in Italy:
 - – Apulia Region
 - – Campania Region
 
+Annex 1a
+
+(Art. 3 para. 3 let. e and f, 8 para. 1 let. h and i, 9*a* para. 5 let. e and e<sup>bis</sup> and <br>9*b* para. 2)
+
+# Exemptions from the obligation to record contact data, and from the requirements to be tested and to quarantine on entry and to be tested before a departure flight
+
+## 1 Vaccinated persons
+
+- 1.1
+  Vaccinated persons are persons who have been vaccinated with a vaccine that:
+  - a. is authorised in Switzerland and which has been administered in full in accordance with the FOPH recommendations;
+  - b. has been authorised by the European Medicines Agency for the European Union and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered;
+  - c. has been authorised under the WHO Emergency Use Listing and has been administered in full in accordance with the requirements or recommendations of the country in which the vaccination was administered.
+- 1.2 The period during which vaccinated persons are exempted from the obligation to record contact data (Art. 3 para. 3 let. e) and the requirements to be tested and to quarantine on entry (Art. 8 para. 1 let. i) and to be tested before a departure flight (Art. 9*a* para. 5 let. e) shall amount to 6 months from the date of vaccination in full.
+
+## 2 Persons who have recovered
+
+The period during which persons who have are exempted from the obligation to record contact data (Art. 3 para. 3 let. f) and the requirements to be tested and to quarantine on entry (Art. 8 para. 1 let. h) and to be tested before a departure flight (Art. 9*a* para. 5 let. e<sup>bis</sup>) shall amount to 6 months from the 11th day following confirmation of the infection.
+
 Annex 2
 
 (Art. 11 para. 2)
@@ -351,27 +383,37 @@ Annex 2
 
 The following enactments are amended as follows:
 
-...[^22]
+...[^32]
 
 [^1]: AS 2021 61 SR 818.101
 [^2]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^3]: SR 818.101.1
-[^4]: The platform for recording contact data for travellers can be accessed at https://swissplf.admin.ch
-[^5]: Inserted by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
-[^6]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^7]: Inserted by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^8]: Amended by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
-[^9]: The platform for passenger transport operators can be accessed at https://swissplf.admin.ch
-[^10]: Repealed by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), with effect from 22 Feb. 2021 (AS 2021 94).
-[^11]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^12]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^13]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^14]: SR 192.12
+[^3]: Repealed by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), with effect from 31 May 2021 (AS 2021 298).
+[^4]: SR 818.101.1
+[^5]: The platform for recording contact data for travellers can be accessed at https://swissplf.admin.ch
+[^6]: Inserted by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
+[^7]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
+[^8]: Inserted by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
+[^9]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^10]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^11]: Amended by No I of the O of 17 Feb 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
+[^12]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^13]: The platform for passenger transport operators can be accessed at https://swissplf.admin.ch
+[^14]: Repealed by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), with effect from 22 Feb. 2021 (AS 2021 94).
 [^15]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^16]: Inserted by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
-[^17]: Inserted by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^18]: Inserted by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
-[^19]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
-[^20]: [AS 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
-[^21]: If a state is on the list, this includes all its areas, islands and overseas territories, even if these are not separately listed.
-[^22]: The amendments may be consulted under AS 2021 61.
+[^16]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
+[^17]: Amended by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement), in force since 17 May 2021 (AS 2021 276).
+[^18]: SR 192.12
+[^19]: Amended by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^20]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^21]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^22]: Inserted by No I of the O of 17 Feb 2021 (Exceptions to the Requirement of a Negative Test Result) (AS 2021 94). Amended by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^23]: Inserted by No I of the O of 12 May 2021 (Countries and regions with dangerous virus mutations, more precise details of the testing and quarantine requirement) (AS 2021 276). Amended by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^24]: Inserted by No I of the O of 17 Feb. 2021 (Exceptions to the Requirement of a Negative Test Result), in force since 22 Feb. 2021 (AS 2021 94).
+[^25]: Amended by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^26]: Amended by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^27]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^28]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^29]: Inserted by No I of the O of 26 May 2021 (Exemptions for persons who have been vaccinated or have recovered), in force since 31 May 2021 (AS 2021 298).
+[^30]: [AS 2020 2737, 3549, 3699, 4513, 6399; 2021 43]
+[^31]: If a state is on the list, this includes all its areas, islands and overseas territories, even if these are not separately listed.
+[^32]: The amendments may be consulted under AS 2021 61.
