@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "it"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195130/it"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206734/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinanza relativa alla legge sanitaria (OLSan)
-del 20 giugno 2017 (stato 1 febbraio 2021)
+del 20 giugno 2017 (stato 1 giugno 2021)
 
 emanata dal Governo il 20 giugno 2017
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -405,10 +405,12 @@ cadaveri di identità ignota o non certa.
 500.010
 5.2. PROFESSIONISTI DELLA SALUTE
 Art. 28
-Aggiornamento
+
+Durata ed entità dell'aggiornamento nelle professioni assoggettate ad
+autorizzazione *
 1
-La durata e l'entità dell'aggiornamento nelle professioni assoggettate all'obbligo di
-autorizzazione nella legge sanitaria vengono definite nell'allegato all'ordinanza. Prima della definizione devono essere sentite le organizzazioni di categoria e le asso ciazioni professionali.
+La durata minima e l'entità minima dell'aggiornamento nelle professioni assoggettate all'obbligo di autorizzazione secondo la legge sanitaria si conformano alle regolamentazioni in materia della corrispondente organizzazione di categoria o della corrispondente associazione professionale, nella misura in cui queste mirino a garantire
+un'assistenza di elevata qualità e affidabile alla popolazione. *
 2
 L'Ufficio dell'igiene pubblica può incaricare le organizzazioni di categoria e le associazioni professionali di controllare che i requisiti relativi all'aggiornamento specifici per la professione siano rispettati per quanto riguarda durata ed entità.
 Art. 29
@@ -420,15 +422,94 @@ a cinque milioni di franchi per le persone che esercitano una professione medica
 b)
 a tre milioni di franchi per gli altri professionisti della salute.
 Art. 30
+
 Servizio di picchetto
+1. Servizio di picchetto medico regionale *
 1
-Per il servizio di picchetto medico, il luogo in cui ci si trattiene deve essere scelto
-all'interno della regione del servizio di picchetto in modo tale che sia possibile parti re con un veicolo a motore verso il luogo dell'emergenza di giorno (dalle ore 7.00
-alle ore 20.00) entro cinque minuti e di notte (dalle ore 20.00 alle ore 07.00) entro
-dieci minuti dall'allarme.
+Durante gli orari di apertura effettivi dello studio medico, ogni medico è di principio responsabile per il trattamento d'urgenza dei propri pazienti. *
 2
-Per il servizio di picchetto medico dentistico, il luogo in cui ci si trattiene deve essere scelto in modo tale che sia possibile effettuare un trattamento in studio entro
-un'ora.
+Il servizio di picchetto medico regionale ha il compito di garantire l'assistenza medica alla popolazione al di fuori degli orari di apertura degli studi medici in caso di
+malattie e infortuni. Il trattamento deve limitarsi alle urgenze. *
+3
+Durante il servizio di picchetto medico regionale, il medico in servizio deve sce gliere il luogo in cui si trattiene in modo tale che la reperibilità telefonica sia costantemente garantita e che l'intervento d'urgenza possa essere prestato in tempi brevi. *
+4
+Il medico in servizio deve definire le tempistiche del trattamento in funzione delle
+condizioni cliniche della persona che si rivolge al servizio di picchetto medico. Se la
+persona che si rivolge al servizio di picchetto medico non può recarsi presso lo stu dio medico, il trattamento medico d'urgenza deve essere fornito mediante una visita
+a domicilio nel luogo in cui si trova la persona in questione. *
+5
+Il medico in servizio deve informare il medico curante del paziente per iscritto in
+merito alla diagnosi e al trattamento. *
+6
+I medici attivi in diverse regioni del Cantone sono tenuti a prestare servizio di picchetto in ciascuna regione in funzione del loro volume di lavoro presso il rispettivo
+luogo di lavoro. *
+
+9
+
+500.010
+7
+
+In accordo con l'Ufficio dell'igiene pubblica, al fine di garantire la sicurezza
+dell'assistenza l'obbligo di prestare servizio di picchetto può essere adempiuto anche
+al di fuori della propria regione di picchetto. *
+8
+I medici attivi anche in altri Cantoni sono tenuti a prestare servizio di picchetto nel
+Cantone in funzione del loro volume di lavoro. *
+Art. 30a *
+2. Servizio di picchetto dentistico
+1
+Durante gli orari di apertura effettivi dello studio dentistico, ogni dentista è di principio responsabile per il trattamento d'urgenza dei propri pazienti.
+2
+Il servizio di picchetto dentistico ha il compito di garantire l'assistenza medico-dentistica alla popolazione al di fuori degli orari di apertura degli studi dentistici in caso
+di problemi di medicina dentaria. Il trattamento deve limitarsi alle urgenze.
+3
+Durante il servizio di picchetto dentistico, il dentista in servizio deve scegliere il
+luogo in cui si trattiene in modo tale che la reperibilità telefonica sia costantemente
+garantita e che l'intervento d'urgenza possa essere prestato in tempi brevi.
+4
+In caso di condizioni di pericolo di vita o di potenziale pericolo di vita, il trattamento deve avvenire entro un'ora, in caso di forti dolori o di emorragie entro sei ore
+e in casi di emergenza soggettiva entro dodici ore.
+5
+Il dentista in servizio deve informare il dentista curante del paziente per iscritto in
+merito alla diagnosi e al trattamento.
+6
+I dentisti che soddisfano le condizioni per l'esercizio della professione e che sono
+attivi nel Cantone dei Grigioni sono tenuti a partecipare al servizio di picchetto re gionale dell'organizzazione di categoria cantonale in conformità alle regolamentazioni di quest'ultima, se sono stati attivi per tre anni presso un dentista in possesso
+dell'autorizzazione all'esercizio della professione e se per tre anni hanno esercitato
+sotto la propria responsabilità professionale.
+7
+I dentisti attivi in diverse regioni del Cantone sono tenuti a prestare servizio di picchetto in ciascuna regione in funzione del loro volume di lavoro presso il rispettivo
+luogo di lavoro.
+8
+In accordo con l'Ufficio dell'igiene pubblica, al fine di garantire la sicurezza
+dell'assistenza l'obbligo di prestare servizio di picchetto può essere adempiuto anche
+al di fuori della propria regione di picchetto.
+9
+In linea di principio, i dentisti attivi anche in altri Cantoni sono pienamente soggetti all'obbligo di prestare servizio di picchetto nel Cantone.
+10
+Nei casi di cui al capoverso 9, in accordo con l'organizzazione di categoria cantonale l'Ufficio dell'igiene pubblica può autorizzare una riduzione dell'obbligo di prestare servizio di picchetto.
+
+10
+
+500.010
+Art. 30b *
+Accordo di prestazioni con l'Ordine dei medici grigioni
+1
+L'accordo di prestazioni con l'Ordine dei medici grigioni disciplina le prestazioni
+che quest'ultimo deve fornire e il relativo indennizzo da parte del Cantone. Tra le
+prestazioni che l'Ordine dei medici grigioni deve fornire rientrano in particolare:
+a)
+l'organizzazione del servizio di picchetto medico regionale;
+b)
+l'allestimento dei piani di servizio dei medici attivi nel servizio di picchetto
+medico regionale;
+c)
+l'esercizio di un'app per le emergenze;
+d)
+la garanzia dell'aggiornamento regolare specifico per le urgenze dei medici
+che prestano servizio di picchetto;
+e)
+la concessione di contributi ai costi per l'acquisto e la manutenzione dell'equipaggiamento d'urgenza di base ai medici che prestano servizio di picchetto.
 
 5.3. AZIENDE DEL SETTORE SANITARIO
 Art. 31
@@ -442,9 +523,6 @@ Obblighi di custodia e di protezione
 Per le aziende del settore sanitario gli obblighi di custodia e di protezione comportano l'impegno a proteggere i pazienti dai pericoli mediante misure idonee, adeguate
 al potenziale di rischio individuale.
 
-9
-
-500.010
 6. Diritti dei pazienti
 Art. 33
 Assistenza spirituale
@@ -459,6 +537,9 @@ Cure palliative
 L'assistenza globale include la considerazione completa di tutti gli aspetti della persona affetta da una malattia incurabile, nel rispetto delle sue condizioni di vita, della
 sua idea di malattia e salute nonché del suo desiderio di partecipare al processo terapeutico o di assumere in esso un atteggiamento passivo.
 
+11
+
+500.010
 7. Prevenzione e lotta contro le malattie trasmissibili dell'essere
 umano
 Art. 35
@@ -466,7 +547,7 @@ Autorità esecutiva
 1
 L'Ufficio dell'igiene pubblica esegue i compiti attribuiti al Cantone dalla legislazio ne federale per la lotta contro le malattie trasmissibili dell'essere umano.
 
-10
+12
 
 500.010
 
@@ -486,6 +567,19 @@ Decisione
 10.02.2020
 26.01.2021
 26.01.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
 
 Entrata in vigore
 01.01.2018
@@ -502,6 +596,19 @@ Entrata in vigore
 01.02.2020
 01.02.2021
 01.02.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Elemento
 atto normativo
@@ -518,6 +625,19 @@ Art. 21 cpv. 1, b)
 Art. 22 cpv. 2
 Art. 9 cpv. 2, c)
 Art. 9 cpv. 2, d)
+Art. 28
+Art. 28 cpv. 1
+Art. 30
+Art. 30 cpv. 1
+Art. 30 cpv. 2
+Art. 30 cpv. 3
+Art. 30 cpv. 4
+Art. 30 cpv. 5
+Art. 30 cpv. 6
+Art. 30 cpv. 7
+Art. 30 cpv. 8
+Art. 30a
+Art. 30b
 
 Cambiamento
 prima versione
@@ -533,6 +653,19 @@ modifica
 abrogazione
 modifica
 modifica
+introduzione
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 introduzione
 
 Rimando AGS
@@ -550,8 +683,21 @@ Rimando AGS
 2020-002
 2021-003
 2021-003
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
 
-11
+13
 
 500.010
 
@@ -571,8 +717,21 @@ Art. 20 cpv. 2
 Art. 21 cpv. 1, a)
 Art. 21 cpv. 1, b)
 Art. 22 cpv. 2
+Art. 28
+Art. 28 cpv. 1
+Art. 30
+Art. 30 cpv. 1
+Art. 30 cpv. 2
+Art. 30 cpv. 3
+Art. 30 cpv. 4
+Art. 30 cpv. 5
+Art. 30 cpv. 6
+Art. 30 cpv. 7
+Art. 30 cpv. 8
+Art. 30a
+Art. 30b
 
-12
+14
 
 Decisione
 20.06.2017
@@ -589,6 +748,19 @@ Decisione
 10.02.2020
 10.02.2020
 10.02.2020
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
 
 Entrata in vigore
 01.01.2018
@@ -605,6 +777,19 @@ Entrata in vigore
 01.02.2020
 01.02.2020
 01.02.2020
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Cambiamento
 prima versione
@@ -621,6 +806,19 @@ introduzione
 modifica
 abrogazione
 modifica
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2017-024
@@ -637,3 +835,16 @@ Rimando AGS
 2020-002
 2020-002
 2020-002
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
