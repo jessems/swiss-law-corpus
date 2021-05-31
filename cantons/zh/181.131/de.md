@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2019-12-01"
-source: "https://zh.odat.ch/cc/181.131-107.html"
+version: "2021-06-01"
+source: "https://zh.odat.ch/cc/181.131-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -527,7 +527,7 @@ Kirchgemeinden, die Leistungen aus dem Finanzausgleich[^3] beantragen, legen ihr
 
 <sup>3</sup> Der Zusammenschlussbeitrag entspricht der Summe von Sockelbeitrag und Pro-Kopf-Beitrag. Er wird unabhängig vom tatsächlichen Aufwand ausgerichtet.
 
-###### § 83[^3] e. Verfahren
+###### § 83[^13] e. Verfahren
 
 <sup>1</sup> Beiträge an Projektkosten werden nur einmal ausgerichtet.
 
@@ -535,23 +535,25 @@ Kirchgemeinden, die Leistungen aus dem Finanzausgleich[^3] beantragen, legen ihr
 
 <sup>3</sup> Beteiligt sich eine Kirchgemeinde an mehreren Zusammenschlussprojekten, so wird ihr die Anschubfinanzierung nur für das erste Zusammenschlussprojekt gewährt. Bei den weiteren Zusammenschlussprojekten wird sie bei der Berechnung des Sockelbeitrags gemäss § 80 Abs. 2 mitgezählt.
 
-<sup>4</sup> Das Gesuch um Beiträge an die Projektkosten ist spätestens zu stellen:
+<sup>4</sup> Die Kirchgemeinden reichen ein Gesuch um Beiträge an die Projektkosten ein:
 
-- a. für die Anschubfinanzierung ein Jahr nach Abschluss des Zusammenschlussprojekts, spätestens aber ein Jahr nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss,
-- b. für den Zusammenschlussbeitrag ein Jahr nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss,
-- c. für den Integrationsbeitrag drei Jahre nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
+- a. für die Anschubfinanzierung bis ein Jahr nach Abschluss des Zusammenschlussprojekts, spätestens aber bis ein Jahr nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss,
+- b. für den Zusammenschlussbeitrag bis ein Jahr nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss,
+- c. für den Integrationsbeitrag bis fünf Jahre nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
 
-<sup>5</sup> Im Übrigen regelt der Kirchenrat das Verfahren.
+<sup>5</sup> Der Anspruch auf Beiträge gemäss § 79 verwirkt drei Jahre nach Ablauf der Fristen gemäss Abs. 4.
 
-###### § 83a[^13] Entschuldungsbeiträge (§ 88 b FiVO) – a. Voraussetzungen
+<sup>6</sup> Im Übrigen regelt der Kirchenrat das Verfahren.
+
+###### § 83a[^14] Entschuldungsbeiträge (§ 88 b FiVO) – a. Voraussetzungen
 
 Ein Entschuldungsbeitrag gemäss § 88 b Abs. 1 FiVO kann einer zusammengeschlossenen Kirchgemeinde für jede beteiligte Kirchgemeinde ausgerichtet werden,
 
 - a. die höchstens 3000 Mitglieder zählt,
 - b. die eine Nettoschuld von mehr als 200 Franken pro Mitglied aufweist und
-- c. [^14] die während dreier Jahre einen Steuerfuss aufwies, der mindestens drei Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse gemäss § 61 Abs. 1 lag.
+- c. [^15] die während dreier Jahre einen Steuerfuss aufwies, der mindestens drei Prozentpunkte über dem gewogenen kantonalen Mittel der Kirchensteuerfüsse gemäss § 61 Abs. 1 lag.
 
-###### § 83b[^15] b. Berechnungsgrundlagen
+###### § 83b[^16] b. Berechnungsgrundlagen
 
 <sup>1</sup> Für die Zahl der Mitglieder gemäss § 83 a Abs. 1 lit. a ist die Mitgliederzahl gemäss der Erhebung des Statistischen Amtes des Kantons Zürich am 31. Dezember 2017 massgebend.
 
@@ -559,7 +561,7 @@ Ein Entschuldungsbeitrag gemäss § 88 b Abs. 1 FiVO kann einer zusammengeschlos
 
 <sup>3</sup> Für den Steuerfuss gemäss § 83 a Abs. 1 lit. c sind die Jahre 2015, 2016 und 2017 massgebend.
 
-###### § 83c[^13] c. Beitragshöhe
+###### § 83c[^14] c. Beitragshöhe
 
 <sup>1</sup> Für beteiligte Kirchgemeinden mit höchstens 2000 Mitgliedern entspricht der Entschuldungsbeitrag dem Ergebnis der Multiplikation des Betrags, um den die Nettoschuld pro Mitglied 200 Franken übersteigt, mit der Mitgliederzahl der Kirchgemeinde.
 
@@ -570,7 +572,7 @@ Ein Entschuldungsbeitrag gemäss § 88 b Abs. 1 FiVO kann einer zusammengeschlos
 
 <sup>3</sup> Der Kirchenrat setzt den Entschuldungsbeitrag im Rahmen und auf die Dauer der bewilligten Kredite im Einzelfall fest.
 
-###### § 83d[^13] d. Verfahren
+###### § 83d[^14] d. Verfahren
 
 <sup>1</sup> An einem Zusammenschluss beteiligte Kirchgemeinden reichen das Gesuch um einen Entschuldungsbeitrag so rechtzeitig ein, dass der Kirchenrat dieses vor dem Beschluss der beteiligten Kirchgemeinden über den Zusammenschluss entscheiden kann.
 
@@ -584,7 +586,7 @@ Ein Entschuldungsbeitrag gemäss § 88 b Abs. 1 FiVO kann einer zusammengeschlos
 - b. den Stand des betreffenden Zusammenschlussprojekts,
 - c. die Finanzlage der beteiligten Kirchgemeinden.
 
-###### § 83e[^13] e. Rückzahlung
+###### § 83e[^14] e. Rückzahlung
 
 <sup>1</sup> Zusammengeschlossene Kirchgemeinden, denen ein Entschuldungsbeitrag ausbezahlt wurde, reichen dem Kirchenrat nach der Auszahlung des Entschuldungsbeitrags während zehn Kalenderjahren jährlich Jahresrechnung und Bilanz ein.
 
@@ -596,19 +598,19 @@ Ein Entschuldungsbeitrag gemäss § 88 b Abs. 1 FiVO kann einer zusammengeschlos
 
 <sup>5</sup> Der zurückzuzahlende Betrag wird binnen 30 Tagen nach Eintritt der Rechtskraft des Beschlusses gemäss Abs. 4 zur Zahlung fällig.
 
-# 8. Abschnitt: Liegenschaften der Kirchgemeinden[^13]
+# 8. Abschnitt: Liegenschaften der Kirchgemeinden[^14]
 
-###### § 83f[^13] Fachstelle (§§ 89 Abs. 3 und 89 d Abs. 2 FiVO)
+###### § 83f[^14] Fachstelle (§§ 89 Abs. 3 und 89 d Abs. 2 FiVO)
 
 <sup>1</sup> Die Fachleute gemäss § 89 Abs. 3 und die Fachstelle gemäss § 89 d Abs. 2 FiVO stellen den Kirchgemeinden die erbrachten Leistungen nach Aufwand in Rechnung.
 
 <sup>2</sup> Sind die Fachleute oder die Fachstelle Teil der Gesamtkirchlichen Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-###### § 83g[^13] Ausbaustandard
+###### § 83g[^14] Ausbaustandard
 
 <sup>1</sup> Bei Renovationen, Um- und Neubauten von kirchlichen Liegenschaften ist ein solider, einfacher und zweckmässiger Ausbau- und Installationsstandard zu wählen.
 
-<sup>2</sup> Für Pfarrhäuser und Pfarrwohnungen bleiben §§ 94–97 der Verordnung über das Pfarramt in der Landeskirche[^16] vorbehalten.
+<sup>2</sup> Für Pfarrhäuser und Pfarrwohnungen bleiben §§ 94–97 der Verordnung über das Pfarramt in der Landeskirche[^17] vorbehalten.
 
 # 9. Abschnitt: Übergangs- und Schlussbestimmungen[^3]
 
@@ -624,7 +626,7 @@ Die Kirchenpflegen und der Kirchenrat erstellen ihre Jahresberichte über das Ja
 
 <sup>3</sup> Die zu Beginn des Jahres 2012 bestehenden Restbuchwerte von der Abschreibung unterstehenden Positionen des Verwaltungsvermögens werden linear abgeschrieben. Die Abschreibung erfolgt über eine Dauer von mindestens fünf und höchstens acht Jahren. Kirchenpflegen und Kirchenrat legen die Dauer im Einzelfall fest.
 
-<sup>4</sup> Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung für eine Kirchgemeinde, für den Finanzausgleich[^3], soweit eine Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall auf höchstens 20 Jahre verlängern.[^17]
+<sup>4</sup> Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung für eine Kirchgemeinde, für den Finanzausgleich[^3], soweit eine Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall auf höchstens 20 Jahre verlängern.[^18]
 
 <sup>5</sup> Die Anlagebuchhaltung gemäss § 19 Abs. 2 und § 48 Abs. 2 ist bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung zu erstellen.
 
@@ -654,7 +656,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 91 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft[^18].
+Diese Verordnung tritt am 1. Januar 2011 in Kraft[^19].
 
 # Übergangsbestimmungen zur Änderung vom 4. Oktober 2017
 
@@ -670,7 +672,15 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft[^18].
 - VI. Der Anspruch von Kirchgemeinden auf im Zeitpunkt des Inkrafttretens der Teilrevision der Finanzverordnung vom 2. Mai 2017 vom Kirchenrat zugesicherte Baubeiträge bleibt bestehen. §§ 79–81 und 83 der Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 bleiben auf solche Baubeiträge anwendbar.
 - VII. Auf zugesicherte oder ausbezahlte Baubeiträge bleibt § 82 der Vollzugsverordnung zur Finanzverordnung in der Fassung vom 19. Januar 2010 anwendbar.
 - VIII. Beiträge an Projektkosten, die vor dem Inkrafttreten der Teilrevision der Vollzugsverordnung zur Finanzverordnung vom 4. Oktober 2017 ausgerichtet wurden, gelten als Anschubfinanzierung gemäss § 79 Abs. 2.
-- IX. [^19] Die Kirchgemeinden können die gemäss § 18 zurückzustellenden Beiträge an die Zentralkasse und Leistungen an den Finanzausgleich in den Rechnungsjahren 2019 und 2020 als nicht erfolgswirksame Buchungen in der Bilanz erfassen (Eigenkapital an Rückstellungen). Die Kirchenpflege beschliesst darüber für beide Jahre einheitlich, spätestens zusammen mit dem Entscheid über das Budget 2019. <sup>2226</sup>
+- IX. [^20] Die Kirchgemeinden können die gemäss § 18 zurückzustellenden Beiträge an die Zentralkasse und Leistungen an den Finanzausgleich in den Rechnungsjahren 2019 und 2020 als nicht erfolgswirksame Buchungen in der Bilanz erfassen (Eigenkapital an Rückstellungen). Die Kirchenpflege beschliesst darüber für beide Jahre einheitlich, spätestens zusammen mit dem Entscheid über das Budget 2019.
+
+# Übergangsbestimmung zur Änderung vom 3. Februar 2021
+
+(OS 76, 118)
+
+§ 83 Abs. 4 und 5 gilt für alle Zusammenschlussprojekte und Zusammenschlüsse von Kirchgemeinden, bei denen die Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss nach dem 1. Januar 2018 eingetreten ist.
+
+<sup>2226</sup>
 
 [^1]: OS 65, 657.
 [^2]: LS 181.13.
@@ -684,10 +694,11 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft[^18].
 [^10]: Fassung gemäss B des Kirchenrates vom 18. September 2019 (OS 74, 564; ABl 2019-09-20). In Kraft seit 1. Dezember 2019.
 [^11]: Fassung gemäss B des Kirchenrates vom 30. Januar 2013 (OS 68, 339; ABl 2013-02-15). In Kraft seit 1. Januar 2014.
 [^12]: LS 180.11.
-[^13]: Eingefügt durch B des Kirchenrates vom 4. Oktober 2017 (OS 72, 592; ABl 2017-10-13). In Kraft seit 1. Januar 2018.
-[^14]: Fassung gemäss B des Kirchenrates vom 29. August 2018 (OS 73, 396; ABl 2018-09-07). In Kraft seit 1. Dezember 2018.
-[^15]: Fassung gemäss B des Kirchenrates vom 8. Mai 2019 (OS 74, 317; ABl 2019-05-10). In Kraft seit 1. August 2019.
-[^16]: LS 181.402.
-[^17]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
-[^18]: ABl 2010, 2204 und.
-[^19]: Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 2018-04-27). In Kraft seit 1. August 2018.
+[^13]: Fassung gemäss B des Kirchenrates vom 3. Februar 2021 (OS 76, 118; ABl 2021-02-05). In Kraft seit 1. Juni 2021.
+[^14]: Eingefügt durch B des Kirchenrates vom 4. Oktober 2017 (OS 72, 592; ABl 2017-10-13). In Kraft seit 1. Januar 2018.
+[^15]: Fassung gemäss B des Kirchenrates vom 29. August 2018 (OS 73, 396; ABl 2018-09-07). In Kraft seit 1. Dezember 2018.
+[^16]: Fassung gemäss B des Kirchenrates vom 8. Mai 2019 (OS 74, 317; ABl 2019-05-10). In Kraft seit 1. August 2019.
+[^17]: LS 181.402.
+[^18]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
+[^19]: ABl 2010, 2204 und.
+[^20]: Eingefügt durch B des Kirchenrates vom 18. April 2018 (OS 73, 196; ABl 2018-04-27). In Kraft seit 1. August 2018.
