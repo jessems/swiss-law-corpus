@@ -4,8 +4,8 @@ sr: "910.184"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/954"
 title: "Ordinanza dell'UFAG dell' 11 novembre 2020 sull'agricoltura biologica"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/954/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-954-20210101-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/954/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2020-954-20210601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza dell’UFAG <br>sull’agricoltura biologica
 
-dell’11 novembre 2020 (Stato 1° gennaio 2021)
+dell’11 novembre 2020 (Stato 1° giugno 2021) (Stato 1° giugno 2021)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -96,7 +96,7 @@ Servicio Nacional de Sanidad y Calidad Agroalimentaria SENASA, www.senasa.gov.ar
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 
-7. Data di scadenza dell’inclusione: 31 dicembre 2025.
+7. Data di scadenza dell’inclusione: 31 dicembre 2022.
 
 ## Australia
 
@@ -119,7 +119,7 @@ National standard for organic and bio-dynamic produce
 
 4. Autorità competente:
 
-Department of Agriculture, <br>www.agriculture.gov.au/export/controlled-goods/organic-bio-dynamic
+Department of Agriculture and Water Resources, <br>www.agriculture.gov.au/export/controlled-goods/organic-bio-dynamic
 
 5. Enti di certificazione:
 
@@ -172,7 +172,6 @@ Canadian Food Inspection Agency (CFIA), www.inspection.gc.ca
 | CA-ORG-008 | Global Organic Alliance | www.goa-online.org |
 | CA-ORG-009 | International Certification Services Incorporated (ICS) | www.ics-intl.com |
 | CA-ORG-010 | LETIS SA | www.letis.org |
-| CA-ORG-012 | Organic Certifiers | www.organiccertifiers.com |
 | CA-ORG-013 | Organic Crop Improvement Association (OCIA) | www.ocia.org |
 | CA-ORG-014 | Organic Producers Association of Manitoba Cooperative Incorporated (OPAM) | www.opam-mb.com |
 | CA-ORG-015 | Pacific Agricultural Certification Society (PACS) | www.pacscertifiedorganic.ca |
@@ -180,7 +179,46 @@ Canadian Food Inspection Agency (CFIA), www.inspection.gc.ca
 | CA-ORG-017 | Quality Assurance International Incorporated (QAI) | www.qai-inc.com |
 | CA-ORG-018 | Quality Certification Services (QCS) | www.qcsinfo.org |
 | CA-ORG-019 | Organisme de Certification Québec Vrai (OCQV) | www.quebecvrai.org |
-| CA-ORG-021 | TransCanada Organic Certification Services (TCO Cert) | www.tcocert.ca |
+| CA-ORG-021 | TransCanada Organic Certification Services (TCO Cert) | www.tcocert.ca/contacts/ |
+
+6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
+
+7. Data di scadenza dell’inclusione: 31 dicembre 2025.
+
+## Cile
+
+1. Categorie di prodotti:
+
+| Categoria di prodotti | Codice | Limitazioni |
+|---|---|---|
+| Prodotti vegetali non trasformati | A | Solo i prodotti elencati nel «Mutual Recognition Arrangement on Organic Products» del 5 agosto 2019[^3] stipulato tra Svizzera e Cile |
+| Animali vivi o prodotti animali non trasformati | B | Solo i prodotti dell’apicoltura |
+| Prodotti agricoli trasformati destinati ad essere utilizzati come derrate alimentari<sup>1</sup> | D | Ad eccezione dei prodotti animali o dei relativi prodotti derivati trasformati |
+| Materiale vegetativo di moltiplicazione e sementi per la coltura | F | Solo i prodotti elencati nel «Mutual Recognition Arrangement on Organic Products» del 5 agosto 2019 stipulato tra Svizzera e Cile |
+| <sup>1</sup> Esclusi vino e lievito |  |  |
+
+2. Provenienza:
+
+Prodotti delle categorie A e D, ottenuti in Cile o importati in Cile:
+
+- a. dalla Svizzera; oppure
+- b. da un Paese riconosciuto in virtù del presente allegato.
+
+3. Norme di produzione:
+
+Legge n. 20.089 del 17 gennaio 2006 per la creazione di un sistema nazionale di certificazione per i prodotti biologici.
+
+4. Autorità competente:
+
+Servicio Agricola y Ganadero (SAG), Ministero dell’agricoltura, <br>www.sag.cl/ambitos-de-accion/productos-organicos
+
+5. Enti di certificazione:
+
+| Numero di codice | Nome | Sito Internet |
+|---|---|---|
+| CL-BIO-001 | Ecocert Chile S.A. | www.ecocert.cl |
+| CL-BIO-005 | CERES – Certification of Environmental Standards GmbH | www.ceres-cert.com |
+| CL-BIO-010 | BIO CERTIFICADORA SERVICIOS LIMITIDA | www.bioaudita.cl |
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 
@@ -255,43 +293,41 @@ Food Manufacture Affairs Division, Food Industry Affairs Bureau, Ministry of Agr
 |---|---|---|
 | JP-BIO-001 | Hyogo prefectural Organic Agriculture Society, HOAS | www.hyoyuken.org |
 | JP-BIO-002 | AFAS Certification Center Co., Ltd. | www.afasseq.com |
-| JP-BIO-003 | NPO Kagoshima Organic Agriculture Association | www.koaa.or.jp |
+| JP-BIO-003 | NPO Kagoshima Organic Agriculture <br>Association | www.koaa.or.jp |
 | JP-BIO-004 | Center of Japan Organic Farmers Group | www.yu-ki.or.jp |
 | JP-BIO-005 | Japan Organic & Natural Foods Association | http://jona-japan.org/english/ |
 | JP-BIO-006 | Ecocert Japan Ltd. | http://ecocert.co.jp |
 | JP-BIO-007 | Bureau Veritas Japan Co., Ltd.. | http://certification.<br>bureauveritas.jp/cer-business/ jas/ nintei_list.html |
 | JP-BIO-008 | OCIA Japan | www.ocia-jp.com |
-| JP-BIO-009 | Overseas Merchandise Inspection Co. Ltd. | www.omicnet.com/<br>omicnet/services-en/organic-certification-en.html |
+| JP-BIO-009 | Overseas Merchandise Inspection Co. Ltd. | www.omicnet.com/<br>omicnet/services-en/<br>organic-certification-en.html |
 | JP-BIO-010 | Organic Farming Promotion Association | http://yusuikyo.web.fc2.com/ |
 | JP-BIO-011 | ASAC Stands for Axis’ System for Auditing and Certification and Association for Sustainable Agricultural Certification | www.axis-asac.net |
 | JP-BIO-012 | Environmentally Friendly Rice Network | www.epfnetwork.org/okome |
-| JP-BIO-013 | Ooita Prefecture Organic Agricultural Research Center | www.d-b.ne.jp/oitayuki |
+| JP-BIO-013 | Ooita Prefecture Organic Agricultural <br>Research Center | www.d-b.ne.jp/oitayuki |
 | JP-BIO-014 | AINOU | www.ainou.or.jp/ainohtm/ disclosure/nintei-kouhyou.htm |
 | JP-BIO-015 | SGS Japan Incorporation | www.jp.sgs.com/ja/ home_jp_v2.htm |
 | JP-BIO-016 | Ehime Organic Agricultural Association | www12.ocn.ne.jp/~aiyuken/ ninntei20110201.html |
 | JP-BIO-017 | Center for Eco-design Certification Co. Ltd. | www.eco-de.co.jp/ list.html |
 | JP-BIO-018 | Organic Certification Association | http://yuukinin.org/index.html |
-| JP-BIO-019 | Japan Eco-system Farming Association | www.npo-jefa.com |
 | JP-BIO-020 | Hiroshima Environment and Health <br>Association | www.kanhokyo.or.jp/jigyo/ jigyo_05A.html |
 | JP-BIO-021 | Assistant Center of Certification and <br>Inspection for Sustainability | www.accis.jp |
 | JP-BIO-022 | Organic Certification Organization Co. Ltd. | www.oco45.net |
 | JP-BIO-023 | Rice Research Organic Food Institute | http://inasaku.or.tv |
-| JP-BIO-024 | Aya town miyazaki, Japan | www.town.aya. miyazaki.jp/ ayatown/ organicfarming/ index.html |
+| JP-BIO-024 | Aya town miyazaki, Japan | www.town.aya. miyazaki.jp/ ayatown/ organicfarming/<br>index.html |
 | JP-BIO-025 | Tokushima Organic Certified Association | www.tokukaigi.or.jp/ yuuki/ |
 | JP-BIO-026 | Association of Certified Organic Hokkaido | www.acohorg.org/ |
-| JP-BIO-027 | NPO Kumamoto Organic Agriculture <br>Association | www.kumayuken.org/jas/ certification/index.html |
+| JP-BIO-027 | NPO Kumamoto Organic Agriculture <br>Association | www.kumayuken.org/jas/<br>certification/index.html |
 | JP-BIO-028 | Hokkaido Organic Promoters Association | www.hosk.jp/CCP.html |
-| JP-BIO-029 | Association of organic agriculture <br>certification Kochi corporation NPO | www8.ocn.ne.jp/~koaa/jisseki.html |
+| JP-BIO-029 | Association of organic agriculture <br>certification Kochi corporation NPO | www8.ocn.ne.jp/~koaa/<br>jisseki.html |
 | JP-BIO-031 | Wakayama Organic Certified Association | www.vaw.ne.jp/aso/woca |
-| JP-BIO-032 | Shimane Organic Agriculture Association | www.shimane-yuki.or.jp/ index.html |
-| JP-BIO-033 | The Mushroom Research Institute of Japan | www.kinoko.or.jp |
+| JP-BIO-032 | Shimane Organic Agriculture Association | www.shimane-yuki.or.jp/<br>index.html |
 | JP-BIO-034 | International Nature Farming Research Center | www.infrc.or.jp |
 | JP-BIO-035 | Organic Certification Center | www.organic-cert.or.jp |
 | JP-BIO-036 | Japan Food Research Laboratories | www.jfrl.or.jp/jas.html |
 | JP-BIO-037 | Leafearth Company | www.leafearth.jp/ |
-| JP-BIO-38 | Japan Agricultural Standard Certification Alliance | http://jascert.or.jp/ |
-| JP-BIO-39 | Agriculture and Forestry Research Foundation of Nagano Prefecture | www.iijan.or.jp/nourin/authorization/index.php |
-| JP-BIO-40 | Akatonbo | www.akatonbo.or.jp/ |
+| JP-BIO-038 | Akatonbo | www.akatonbo.or.jp/ |
+| JP-BIO-039 | Japan Agricultural Standard Certification Alliance | http://jascert.or.jp/ |
+| JP-BIO-040 | Agriculture and Forestry Research Foundation of Nagano Prefecture | www.iijan.or.jp/nourin/<br>authorization/index.php |
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 
@@ -316,7 +352,7 @@ National Programme for Organic Production
 
 4. Autorità competente:
 
-Agricultural and Processed Food Export Development Authority (APEDA), www.apeda.gov.in/apedawebsite/index.asp
+Agricultural and Processed Food Products Export Development Authority (APEDA), www.apeda.gov.in/apedawebsite/index.asp
 
 5. Enti di certificazione:
 
@@ -421,9 +457,9 @@ Ministry for Primary Industries (MPI), www.mpi.govt.nz/exporting/food/organics
 
 | Numero di codice | Nome | Sito Internet |
 |---|---|---|
-| NZ-BIO-001 | New Zealand Ministry for Primary Industries (MPI) | www.foodsafety.govt.nz/<br>industry/ sectors/organics |
-| NZ-BIO-002 | AsureQuality Ltd. | www.asurequality.com |
-| NZ-BIO-003 | BioGro New Zealand | www.biogro.co.nz |
+| NZ-BIO-001 | Ministry for Primary Industries (MPI) | http://www.mpi.govt.nz/<br>exporting/food/organics/ |
+| NZ-BIO-002 | AsureQuality Limited | www.asurequality.com |
+| NZ-BIO-003 | BioGro New Zealand Limited | www.biogro.co.nz |
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 
@@ -446,7 +482,7 @@ Ministry for Primary Industries (MPI), www.mpi.govt.nz/exporting/food/organics
 Prodotti delle categorie A ed F ottenuti nell’UE, e prodotti delle categorie D ed E trasformati nell’UE con ingredienti biologici ottenuti nell’UE o importati nell’UE:
 
 - a. dalla Svizzera;
-- b. da un Paese terzo riconosciuto in virtù degli articoli 33 paragrafo 2, 38 lettera d e 40 del regolamento (CE) n. 834/2007[^3] in combinato disposto con l’allegato III del regolamento (CE) n. 1235/2008, a condizione che il riconoscimento valga per il prodotto interessato; oppure
+- b. da un Paese terzo riconosciuto in virtù degli articoli 33 paragrafo 2, 38 lettera d e 40 del regolamento (CE) n. 834/2007[^4] in combinato disposto con l’allegato III del regolamento (CE) n. 1235/2008, a condizione che il riconoscimento valga per il prodotto interessato; oppure
 - c. da un Paese terzo; i prodotti devono essere certificati da un’autorità di controllo o da un ente di controllo riconosciuti equivalenti dall’UE in virtù dell’articolo 33 paragrafo 3 del regolamento (CE) n. 834/2007 in combinato disposto con l’allegato IV del regolamento (CE) n. 1235/2008, e questo riconoscimento deve valere per la categoria di prodotti interessata e il campo d’applicazione geografico.
 
 3. Norme di produzione:
@@ -578,10 +614,10 @@ Ministère de l’Agriculture, des Ressources Hydrauliques et de la Pêche, www.
 | Numero di codice | Nome | Sito Internet |
 |---|---|---|
 | TN-BIO-001 | Ecocert S.A. | www.ecocert.com |
-| TN-BIO-007 | Institut National de la Normalisation et de la Propriété Intellectuelle (INNORPI) | www.innorpi.tn |
+| TN-BIO-007 | Institut National de la Normalisation et<br>de la Propriété Industrielle (INNORPI) | www.innorpi.tn |
 | TN-BIO-008 | CCPB Srl | www.ccpb.it |
 | TN-BIO-009 | CERES GmbH | www.ceres-cert.com |
-| TN-BIO-010 | Kiwa BCS Öko-Garantie GmbH | www.bcs-oeko.com |
+| TN-BIO-010 | Kiwa BCS Öko-Garantie GmbH | www.kiwabsc.com |
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 
@@ -733,4 +769,5 @@ Allegato 2
 
 [^1]: RS 910.18
 [^2]: Regolamento (CE) n. 1235/2008 della Commissione dell’8 dicembre 2008 recante modalità di applicazione del regolamento (CE) n. 834/2007 del Consiglio per quanto riguarda il regime di importazione di prodotti biologici dai paesi terzi, GU L 334 del 12.12.2008, pag. 25; modificato da ultimo dal regolamento di esecuzione (UE) 2020/479, GU L 102 del 2.4.2020, pag. 4.
-[^3]: Regolamento (CE) n 834/2007 del Consiglio del 28 giugno 2007 relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91, GU L 189 del 20.7.2007, pag. 1; modificato da ultimo dal regolamento (UE) n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
+[^3]: Il testo inglese dell’Accordo è consultabile su: www.blw.admin.ch > Strumenti > Agricoltura biologica.
+[^4]: Regolamento (CE) n 834/2007 del Consiglio del 28 giugno 2007 relativo alla produzione biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE) n. 2092/91, GU L 189 del 20.7.2007, pag. 1; modificato da ultimo dal regolamento (UE) n. 517/2013, GU L 158 del 10.6.2013, pag. 1.
