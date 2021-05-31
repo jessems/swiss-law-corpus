@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2021-04-19"
-source: "https://www.lexfind.ch/tolv/206198/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 19.04.2021)
+vom 10.11.2020 (Fassung in Kraft getreten am 01.06.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -48,7 +48,7 @@ Die Massnahmen dienen dazu:
 a) die Zahl der Neuansteckungen mit dem Coronavirus (COVID-19) zu
 begrenzen;
 b) den am stärksten gefährdeten Teil der Bevölkerung zu schützen;
-c) eine Überlastung des Gesundheitssystems zu verhindern;
+c) …
 d) die Ausbreitung des Coronavirus (COVID-19) zu verhindern und die
 Übertragungsketten zu unterbrechen.
 Art. 2
@@ -63,7 +63,8 @@ Versammlungen und Veranstaltungen
 Die gemäss Artikel 6 der COVID-19-Verordnung besondere Lage des Bundes erlaubten Veranstaltungen müssen über ein von der Oberamtsperson genehmigtes Schutzkonzept verfügen, das namentlich das ständige Tragen einer
 Gesichtsmaske, die durchgehende Einhaltung des Abstands zwischen den
 Teilnehmenden und die obligatorische Händedesinfektion vorsieht. Die Organisatorin oder der Organisator stellt die Ausarbeitung und Umsetzung des
-Schutzkonzepts sicher und kann vorsehen, die Kontaktdaten der Teilnehmenden elektronisch zu erfassen, sie 14 Tage aufzubewahren und sie dann zu vernichten.
+Schutzkonzepts sicher und sorgt für die elektronische Erfassung der Kontaktdaten der Teilnehmenden, wenn es das Bundesrecht oder das kantonale Recht
+verlangt; er oder sie bewahrt die Daten 14 Tage auf und vernichtet sie dann.
 3a
 …
 4
@@ -103,28 +104,18 @@ Art. 3
 Art. 3a
 Öffentliche Gaststätten
 1
-Der Betrieb von öffentlichen Gaststätten ist verboten; die Ausnahmen und
-Vorschriften gemäss Artikel 5a Abs. 2–4 der COVID-19-Verordnung besondere Lage des Bundes bleiben vorbehalten.
+…
 2
 …
 3
-Die Verantwortlichen der nach Artikel 5a Abs. 2 Bst. b, c, d und f der COVID-19-Verordnung besondere Lage des Bundes autorisierten öffentlichen
-Gaststätten (Restaurants und Bars) sorgen für eine individuelle Rückverfolgbarkeit der Anwesenden; davon ausgenommen sind Kinder in Begleitung ihrer Eltern. Zu diesem Zweck verwenden sie ein einfaches und sicheres Tracing-System, das an einem einzigen, kontrollierten Durchgang zusätzlich zu
-den im Bundesrecht vorgesehenen Daten für jede Person die Zeit des Einund des Austritts elektronisch erfasst. Für Personen, die nicht über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird eine Alternativlösung angeboten.
+…
 4
-Für Kantinen von Unternehmen, Orientierungsschulen und Bildungseinrichtungen der Sekundarstufe II gelten zusätzlich zu den Vorschriften gemäss der
-COVID-19-Verordnung besondere Lage des Bundes die Regeln nach Absatz
-3.
-3
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+…
+5
 Die Einzelheiten für die Umsetzung der Datenerhebung können gemäss Artikel 5 Abs. 2 des Gesetzes über die Organisation des Staatsrates und der Verwaltung vom 16. Oktober 2001 von der Direktion für Gesundheit und Soziales oder von der Sicherheits- und Justizdirektion auf dem Verordnungsweg
 ausgeführt werden.
-5
-
+6
+Die Vorgaben für öffentliche Gaststätten gelten auch für Veranstaltungen.
 Art. 3b
 
 …
@@ -133,14 +124,18 @@ Art. 3c
 
 …
 
+3
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Art. 4
 Einrichtungen des Gesundheitswesens
 1
-In Gesundheitseinrichtungen sind Besuche strikt eingeschränkt und geregelt. Die Spitäler und Geburtshäuser halten sich an die vom Kantonsarztamt
-genehmigten Richtlinien der Spitalkoordinierungsstelle. Die übrigen Einrichtungen und insbesondere die Pflegeheime halten sich an die Richtlinien des
-Kantonsarztes. Werden in einem Pflegeheim Bewohnerinnen oder Bewohner
-positiv getestet, so kann das Pflegeheim auf Anweisung des Kantonsarztes
-für Besuche geschlossen werden.
+Besuche in Gesundheitseinrichtungen werden gemäss den Richtlinien des
+Kantonsarztamtes angepasst. Die Spitäler und das Geburtshaus halten sich an
+die vom Kantonsarztamt genehmigten Richtlinien der Spitalkoordinierungsstelle.
 Art. 5
 Familienergänzende Tagesbetreuungseinrichtungen
 1
@@ -160,20 +155,19 @@ gebietet.
 2
 Das gesamte Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) und alle Personen, die gelegentlich in der Bildungseinrichtung tätig sind, müssen auf dem
 gesamten Gelände der Bildungseinrichtung, auch in den Pausen, eine Gesichtsmaske tragen und sich wenn immer möglich an die Abstandsregeln halten.
-
-4
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+3
 Die spezifischen Schutzmassnahmen für jede Schulstufe und jeden Bildungsgang werden in Schutzkonzepten festgelegt, die von der zuständigen
 Direktion nach Anhören des Büros des kantonalen Führungsorgans (KFO) erarbeitet und verabschiedet werden. In diesen Konzepten werden auch die
 Verfahren beschrieben, die bei Verdacht auf eine Ansteckung oder bei Diagnose einer Erkrankung zu durchlaufen sind.
 4
 Reisen ins Ausland mit Ausnahme von individuellen Auslandreisen zum
 Schüleraustausch sind bis zum Ende des Schuljahres 2020/21 verboten. Individuelle Berufspraktika im Ausland können weiterhin durchgeführt werde.
-3
+
+4
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
 
 Art. 7
 
@@ -207,13 +201,6 @@ Bildungsbereich – Konservatorium
 Für das gesamte Personal (Lehrpersonal sowie administratives, technisches
 und Hauswartpersonal) und für die Schülerinnen und Schüler ab 12 Jahren
 gilt auf dem gesamten Gelände des Konservatoriums eine Maskenpflicht; besondere Fälle bleiben vorbehalten.
-
-5
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
 Art. 10
 
 Bildungsbereich – Bereitstellung von Gesichtsmasken und
@@ -226,7 +213,13 @@ Ausgenommen davon sind bestimmte besondere Unterrichtssituationen
 (z. B. an der Hochschule für Gesundheit oder Labor- und Werkstattarbeiten),
 für welche die Gesichtsmasken oder anderes Schutzmaterial von der Schule
 bereitgestellt werden.
-3
+
+5
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Dem Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) werden Gesichtsmasken kostenlos zur Verfügung gestellt.
 4
 Die betreffenden Direktionen und das Amt für Berufsbildung sind dafür
@@ -235,6 +228,8 @@ und gegebenenfalls alles andere Schutzmaterial für das Personal und für die
 besonderen Unterrichtssituationen nach Absatz 2 zu bestellen. Reicht der
 Budgetbetrag nicht aus, so beantragen sie ihrer Direktion einen Zusatzkredit
 gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
+3
+
 Art. 11
 Andere Bildungsgänge und Kurse
 1
@@ -259,6 +254,15 @@ Art. 13a Abweichungen
 1
 Erleichterungen nach Artikel 7 der COVID-19-Verordnung besondere Lage
 des Bundes werden nach Stellungnahme des Büros des kantonalen Führungsorgans und der betroffenen Direktionen von der Sicherheits- und Justizdirektion beschlossen.
+2
+Wenn es überwiegende Interessen erfordern, kann die Sicherheits- und Justizdirektion nach Stellungnahme des Büros des kantonalen Führungsorgans
+und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser Verordnung genehmigen.
+Art. 14
+Geltungsdauer
+1
+Diese Massnahmen gelten bis 19. August 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer
+verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben
+vorbehalten.
 
 6
 
@@ -266,17 +270,9 @@ des Bundes werden nach Stellungnahme des Büros des kantonalen Führungsorgans u
 
 COVID-19, kantonale Massnahmen – V
 
-Wenn es überwiegende Interessen erfordern, kann die Sicherheits- und Justizdirektion nach Stellungnahme des Büros des kantonalen Führungsorgans
-und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser Verordnung genehmigen.
-2
-
-Art. 14
-Geltungsdauer
-1
-Diese Massnahmen gelten bis 31. Mai 2021. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen bleiben vorbehalten.
-2
 Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020
 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
+2
 
 7
 
@@ -834,6 +830,14 @@ Beschluss
 15.04.2021
 15.04.2021
 15.04.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Berührtes Element
 Art. 3a Abs. 1
@@ -844,6 +848,14 @@ Art. 3c
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
+Art. 14 Abs. 1
+Art. 1 Abs. 2, c)
+Art. 2 Abs. 3
+Art. 3a Abs. 1
+Art. 3a Abs. 3
+Art. 3a Abs. 4
+Art. 3a Abs. 6
+Art. 4 Abs. 1
 Art. 14 Abs. 1
 
 Änderungstyp
@@ -856,6 +868,14 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
 
 Inkrafttreten
 19.04.2021
@@ -867,6 +887,14 @@ Inkrafttreten
 19.04.2021
 19.04.2021
 19.04.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Quelle (ASF seit 2002)
 2021_046
@@ -878,11 +906,20 @@ Quelle (ASF seit 2002)
 2021_046
 2021_046
 2021_046
+2021_063
+2021_063
+2021_063
+2021_063
+2021_063
+2021_063
+2021_063
+2021_063
 
 Inkrafttreten
 10.11.2020
 10.12.2020
 19.04.2021
+01.06.2021
 10.12.2020
 18.12.2020
 19.01.2021
@@ -896,6 +933,7 @@ Inkrafttreten
 18.12.2020
 10.12.2020
 19.01.2021
+01.06.2021
 19.01.2021
 19.04.2021
 19.01.2021
@@ -905,22 +943,13 @@ Inkrafttreten
 10.12.2020
 27.12.2020
 19.04.2021
-12.12.2020
-27.12.2020
-19.04.2021
-27.12.2020
-19.04.2021
-09.01.2021
-19.04.2021
-10.12.2020
-19.01.2021
-27.12.2020
-27.12.2020
+01.06.2021
 
 Quelle (ASF seit 2002)
 2020_145
 2020_173
 2021_046
+2021_063
 2020_173
 2020_180
 2021_006
@@ -934,6 +963,7 @@ Quelle (ASF seit 2002)
 2020_180
 2020_173
 2021_006
+2021_063
 2021_006
 2021_046
 2021_006
@@ -943,23 +973,14 @@ Quelle (ASF seit 2002)
 2020_173
 2020_186
 2021_046
-2020_180
-2020_186
-2021_046
-2020_186
-2021_046
-2021_001
-2021_046
-2020_173
-2021_006
-2020_186
-2020_186
+2021_063
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1 Abs. 2, a)
 Art. 1 Abs. 2, a)
+Art. 1 Abs. 2, c)
 Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
@@ -973,6 +994,7 @@ Art. 2 Abs. 2, c)
 Art. 2 Abs. 2, c)
 Art. 2 Abs. 2, g)
 Art. 2 Abs. 3
+Art. 2 Abs. 3
 Art. 2 Abs. 3a
 Art. 2 Abs. 3a
 Art. 2 Abs. 4
@@ -982,22 +1004,13 @@ Art. 3
 Art. 3a
 Art. 3a Abs. 1
 Art. 3a Abs. 1
-Art. 3a Abs. 2
-Art. 3a Abs. 2
-Art. 3a Abs. 2
-Art. 3a Abs. 3
-Art. 3a Abs. 3
-Art. 3a Abs. 4
-Art. 3a Abs. 4
-Art. 3b
-Art. 3b
-Art. 3b Abs. 1, a)
-Art. 3b Abs. 1, d)
+Art. 3a Abs. 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -1011,31 +1024,23 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 eingefügt
 aufgehoben
 geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
 geändert
+geändert
+aufgehoben
 
 Beschluss
 10.11.2020
 04.12.2020
 15.04.2021
+01.06.2021
 04.12.2020
 14.12.2020
 19.01.2021
@@ -1049,6 +1054,7 @@ Beschluss
 14.12.2020
 04.12.2020
 19.01.2021
+01.06.2021
 19.01.2021
 15.04.2021
 19.01.2021
@@ -1058,17 +1064,7 @@ Beschluss
 04.12.2020
 22.12.2020
 15.04.2021
-14.12.2020
-22.12.2020
-15.04.2021
-22.12.2020
-15.04.2021
-06.01.2021
-15.04.2021
-04.12.2020
-19.01.2021
-22.12.2020
-22.12.2020
+01.06.2021
 
 10
 
@@ -1076,6 +1072,20 @@ Beschluss
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 3a Abs. 2
+Art. 3a Abs. 2
+Art. 3a Abs. 2
+Art. 3a Abs. 3
+Art. 3a Abs. 3
+Art. 3a Abs. 3
+Art. 3a Abs. 4
+Art. 3a Abs. 4
+Art. 3a Abs. 4
+Art. 3a Abs. 6
+Art. 3b
+Art. 3b
+Art. 3b Abs. 1, a)
+Art. 3b Abs. 1, d)
 Art. 3b Abs. 1, g)
 Art. 3b Abs. 1, g)
 Art. 3b Abs. 1, j)
@@ -1108,30 +1118,30 @@ Art. 3c
 Art. 3c
 Art. 4 Abs. 1
 Art. 4 Abs. 1
+Art. 4 Abs. 1
 Art. 6 Abs. 1
 Art. 7 Abs. 3
 Art. 11 Abs. 1
 Art. 11 Abs. 1
 Art. 11 Abs. 1
-Art. 11 Abs. 2
-Art. 11 Abs. 3
-Art. 12
-Art. 12 Abs. 1
-Art. 12 Abs. 1
-Art. 12 Abs. 2
-Art. 12 Abs. 2
-Art. 12 Abs. 3
-Art. 12 Abs. 3, a)
-Art. 12 Abs. 3, a)
-Art. 12 Abs. 3, b)
-Art. 12 Abs. 4
-Art. 12 Abs. 4
-Art. 12 Abs. 5
-Art. 12 Abs. 6
 
 Änderungstyp
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -1164,26 +1174,26 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
 geändert
 geändert
 
 Beschluss
+14.12.2020
+22.12.2020
+15.04.2021
+22.12.2020
+15.04.2021
+01.06.2021
+06.01.2021
+15.04.2021
+01.06.2021
+01.06.2021
+04.12.2020
+19.01.2021
+22.12.2020
+22.12.2020
 22.12.2020
 06.01.2021
 14.12.2020
@@ -1216,30 +1226,30 @@ Beschluss
 15.04.2021
 24.11.2020
 04.12.2020
+01.06.2021
 08.02.2021
 08.02.2021
 06.01.2021
 02.03.2021
 15.04.2021
-15.04.2021
-15.04.2021
-02.03.2021
-14.12.2020
-19.01.2021
-14.12.2020
-06.01.2021
-06.01.2021
-14.12.2020
-06.01.2021
-06.01.2021
-04.12.2020
-06.01.2021
-06.01.2021
-06.01.2021
 
 11
 
 Inkrafttreten
+12.12.2020
+27.12.2020
+19.04.2021
+27.12.2020
+19.04.2021
+01.06.2021
+09.01.2021
+19.04.2021
+01.06.2021
+01.06.2021
+10.12.2020
+19.01.2021
+27.12.2020
+27.12.2020
 27.12.2020
 09.01.2021
 18.12.2020
@@ -1272,28 +1282,28 @@ Inkrafttreten
 19.04.2021
 01.12.2020
 10.12.2020
+01.06.2021
 22.02.2021
 22.02.2021
 09.01.2021
 01.03.2021
 19.04.2021
-19.04.2021
-19.04.2021
-01.03.2021
-18.12.2020
-19.01.2021
-18.12.2020
-09.01.2021
-09.01.2021
-18.12.2020
-09.01.2021
-09.01.2021
-10.12.2020
-09.01.2021
-09.01.2021
-09.01.2021
 
 Quelle (ASF seit 2002)
+2020_180
+2020_186
+2021_046
+2020_186
+2021_046
+2021_063
+2021_001
+2021_046
+2021_063
+2021_063
+2020_173
+2021_006
+2020_186
+2020_186
 2020_186
 2021_001
 2020_180
@@ -1326,31 +1336,32 @@ Quelle (ASF seit 2002)
 2021_046
 2020_160
 2020_173
+2021_063
 2021_014
 2021_014
 2021_001
 2021_028
 2021_046
-2021_046
-2021_046
-2021_028
-2020_180
-2021_006
-2020_180
-2021_001
-2021_001
-2020_180
-2021_001
-2021_001
-2020_173
-2021_001
-2021_001
-2021_001
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 12
+Art. 12 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 2
+Art. 12 Abs. 3
+Art. 12 Abs. 3, a)
+Art. 12 Abs. 3, a)
+Art. 12 Abs. 3, b)
+Art. 12 Abs. 4
+Art. 12 Abs. 4
+Art. 12 Abs. 5
+Art. 12 Abs. 6
 Art. 12 Abs. 7
 Art. 12 Abs. 8
 Art. 13
@@ -1374,8 +1385,24 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1391,6 +1418,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1401,6 +1429,21 @@ geändert
 geändert
 
 Beschluss
+15.04.2021
+15.04.2021
+02.03.2021
+14.12.2020
+19.01.2021
+14.12.2020
+06.01.2021
+06.01.2021
+14.12.2020
+06.01.2021
+06.01.2021
+04.12.2020
+06.01.2021
+06.01.2021
+06.01.2021
 06.01.2021
 06.01.2021
 02.03.2021
@@ -1424,10 +1467,26 @@ Beschluss
 02.03.2021
 22.03.2021
 15.04.2021
+01.06.2021
 
 12
 
 Inkrafttreten
+19.04.2021
+19.04.2021
+01.03.2021
+18.12.2020
+19.01.2021
+18.12.2020
+09.01.2021
+09.01.2021
+18.12.2020
+09.01.2021
+09.01.2021
+10.12.2020
+09.01.2021
+09.01.2021
+09.01.2021
 09.01.2021
 09.01.2021
 01.03.2021
@@ -1451,8 +1510,24 @@ Inkrafttreten
 01.03.2021
 01.04.2021
 19.04.2021
+01.06.2021
 
 Quelle (ASF seit 2002)
+2021_046
+2021_046
+2021_028
+2020_180
+2021_006
+2020_180
+2021_001
+2021_001
+2020_180
+2021_001
+2021_001
+2020_173
+2021_001
+2021_001
+2021_001
 2021_001
 2021_001
 2021_028
@@ -1476,3 +1551,4 @@ Quelle (ASF seit 2002)
 2021_028
 2021_039
 2021_046
+2021_063
