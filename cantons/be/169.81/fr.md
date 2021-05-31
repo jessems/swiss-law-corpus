@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.81"
 title: "Verordnung über die Notariatsgebühren"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/123020/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22151"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Ordonnance
 sur les émoluments des notaires (OEmN)
-du 26.04.2006 (état au 01.07.2006)
+du 26.04.2006 (état au 01.06.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 52, alinéa 2 de la loi du 22 novembre 2005 sur le notariat (LN) 1),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+vu l’article 52, alinéas 2 et 4 de la loi du 22 novembre 2005 sur le notariat
+(LN)1),
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, *
 arrête:
 
 1 Généralités
@@ -37,33 +37,22 @@ Les débours sont versés au ou à la notaire en plus des émoluments.
 
 La taxe sur la valeur ajoutée n’est pas comprise dans l’émolument.
 
+Art. 1a *
+Types d’émoluments
+1
+Pour l’établissement d’actes authentiques concernant des affaires ayant une
+valeur commerciale, les émoluments sont fixés selon un barème-cadre échelonné (annexes 1, 2 et 4).
+2
+
+Pour l’établissement d’actes authentiques concernant des droits de gage immobiliers ou des affaires sans valeur commerciale, les émoluments sont calculés en fonction du temps requis, associé à un émolument minimal.
 Art. 2
-Principe
+Calcul et caractère obligatoire *
 1
-L’émolument se calcule dans les limites du cadre établi en fonction du temps
-employé, de l’importance de l’affaire, de la responsabilité assumée par le ou la
-notaire ainsi que de la capacité économique de la partie qui requiert
-l’authentification de l’acte.
-Art. 3
-Emoluments prévus par le barème
-1
-Les émoluments prévus par le barème portent sur
-a
-b
-c
-d
-e
-f
+L’émolument se calcule selon un barème-cadre échelonné en fonction du
+temps requis, de l’importance de l’affaire et de la responsabilité assumée par le
+ou la notaire. *
 
 1)
-
-la réception de la réquisition d’authentification,
-l’examen des conditions d’authentification d’un acte public,
-la préparation de l’acte,
-la procédure d’authentification,
-l’enregistrement et la conservation de la minute,
-l’établissement et la remise d’une expédition pour le bureau du registre
-foncier ou l’office du registre du commerce.
 
 RSB 169.11
 * Tableaux des modifications à la fin du document
@@ -75,92 +64,187 @@ RSB 169.11
 
 2
 
-Lorsque l’authentification d’un acte ou une autre prestation n’est pas
-comprise dans le barème, la position du barème applicable est celle qui se
-rapproche le plus de l’authentification en question.
+L’émolument perçu en fonction du temps requis se calcule dans les limites
+des fourchettes des montants horaires conformément à l’article 3a, en fonction
+de l’importance de l’affaire et de la responsabilité assumée par le ou la notaire. *
+3
+
+Dans la mesure où la présente ordonnance ne prévoit pas d’exception, le ou
+la notaire doit respecter les barèmes-cadres et les fourchettes des montants
+horaires. *
+Art. 3
+Emoluments prévus par les barèmes-cadres échelonnés *
+1
+Les émoluments prévus par les barèmes portent sur *
+a
+la réception de la réquisition d’authentification,
+b
+l’examen des conditions d’authentification d’un acte public,
+c
+la préparation de l’acte,
+d
+la procédure d’authentification,
+e
+l’enregistrement et la conservation de la minute,
+f * l’établissement et la remise d’expéditions,
+g * les travaux de clôture, conservation comprise.
+2
+…*
+Art. 3a *
+Emoluments perçus en fonction du temps requis
+1
+Un montant horaire compris entre 250 et 400 francs peut être appliqué pour le
+temps que le ou la notaire a personnellement consacré à l’affaire.
+2
+
+Différents montants horaires peuvent s’appliquer aux catégories de personnel
+ci-après:
+a
+
+un montant horaire compris entre 130 et 180 francs pour les employés diplômés spécialisés dans le domaine du notariat ou pour les employés disposant de titres analogues ou encore pour des notaires stagiaires;
+b
+un montant horaire compris entre 80 et 120 francs pour d’autres membres
+de la chancellerie;
+c
+un montant horaire compris entre 50 et 70 francs pour les personnes en
+formation.
+3
+Le Conseil-exécutif adapte périodiquement au renchérissement les montants
+horaires après avoir entendu l’association professionnelle des notaires bernois.
+
+3
+
+169.81
+
 Art. 4
 Cas particuliers
 1
-Lorsqu'une affaire juridique authentifiée n’est pas valable ou si la réquisition
-d’authentification ne débouche pas sur l’établissement d’un acte public, il y a
-lieu de réduire de manière appropriée l’émolument prévu par le barème. Il est
-possible de percevoir un émolument inférieur au minimum prévu par le barème
-cadre.
+Lorsqu'une affaire juridique authentifiée n’est pas valable ou que la réquisition
+d’authentification ne débouche pas sur l’établissement d’un acte public, les
+tâches effectivement accomplies doivent être rétribuées en fonction du temps
+requis, sans prise en compte de l’émolument minimal. *
 2
 
 L'émolument est calculé pour chaque affaire juridique particulière lorsqu’un
 seul acte est dressé pour plusieurs affaires comprises dans le barème.
+3
+
+Lorsque l’authentification d’un acte ou une autre prestation n’est pas tarifée,
+l’émolument perçu en fonction du temps requis est de 300 francs au moins. *
+Art. 4a *
+
+Clients de condition modeste ou poursuivant un but d’utilité publique
+1
+Le ou la notaire peut percevoir un montant inférieur au montant horaire minimal dans le cas de l’émolument perçu en fonction du temps requis ou inférieur
+à l’émolument minimal dans le cas du barème-cadre échelonné et de l’émolument perçu en fonction du temps requis si
+a
+b
+
+une personne est bénéficiaire de l’aide sociale;
+une personne perçoit des prestations sur la base de la loi fédérale du 6
+octobre 2006 sur les prestations complémentaires à l’AVS et à l’AI
+(LPC)1);
+c
+une association, une fondation ou une autre personne morale est reconnue d’utilité publique par les autorités compétentes.
+2
+La perception d’un montant réduit doit être motivée lors de la facturation.
 Art. 5
 Information de la clientèle
 1
-Lors de la réception de la réquisition d’authentification d’un acte, le ou la
-notaire informe ses clients des principes régissant la fixation des émoluments
-et leur indique le montant prévisible dont ils devront s’acquitter dans le cas de
-l’affaire traitée.
+Lors de la réception de la réquisition d’authentification d’un acte, le ou la notaire informe ses clients des principes régissant la fixation des émoluments et
+leur indique le montant prévisible dont ils devront s’acquitter dans le cas de l’affaire traitée.
 Art. 6
-Présentation de la note
+Principes de facturation *
 1
 Une fois les opérations terminées, le ou la notaire présente à son client ou à
 sa cliente sa note d’émoluments et de débours.
 2
 
-La note doit préciser
+La note doit présenter séparément les émoluments et les honoraires. *
 
-a
-
-l’authentification d’actes publics, la base de calcul déterminante et
-l’émolument appliqué,
-b
-les débours.
 3
+
 Les débours de moindre importance seront réunis, les plus importants seront
 détaillés séparément.
-4
+1)
 
-Des écarts par rapport à la valeur moyenne de l’émolument selon les
-annexes 1 à 4 doivent être motivés et chiffrés en francs.
-5
-
-La note informe le client ou la cliente de la possibilité de demander la taxation
-d’office des émoluments et des débours.
-
-3
+RS 831.30
 
 169.81
+4
+
+4
+
+…*
+
+5
+
+La note comprend une indication des voies de droit précisant à la clientèle
+qu’elle peut exiger une note détaillée dans les 30 jours. *
+6
+
+La note détaillée comprend une indication des voies de droit précisant à la
+clientèle qu’elle peut déposer dans les 30 jours auprès de l’autorité de surveillance une demande de taxation officielle concernant les émoluments de notaire. *
+Art. 6a *
+Obligation de motiver lors de la facturation
+1
+La facturation basée sur un barème-cadre doit indiquer, de manière distincte,
+a
+b
+c
+
+le type d’authentification d’actes publics,
+la base de calcul déterminante et l’émolument appliqué,
+le cas échéant, les écarts par rapport à la valeur moyenne de l’émolument
+selon les annexes 1, 2 et 4, motivés et chiffrés en francs.
+2
+La facturation basée sur l’émolument perçu en fonction du temps requis doit
+indiquer sous une forme adéquate les tâches accomplies en précisant
+a
+b
+c
+
+le temps requis;
+la catégorie de personnes au sens de l’article 3a qui a effectué le travail;
+le montant horaire appliqué pour chaque catégorie de personnes.
 
 2 Barème
 2.1 Droit des personnes
 Art. 7
 1
 L’émolument dû pour l’authentification de l’établissement d’une fondation se
-calcule en fonction du montant des actifs transmis. Il est fixé selon le barème
-figurant à l’annexe 1.
+calcule en fonction du montant des actifs transmis. Il est fixé selon le barème figurant à l’annexe 1.
 
 2.2 Droit de la famille
 Art. 8
 1
-L’émolument dû pour l’authentification d’un contrat de mariage ou d’autres
-actes au sens du droit de la famille s’élève à 500 francs au moins et à 3000
-francs au plus.
+L’émolument dû en fonction du temps requis pour l’authentification d’un
+contrat de mariage ou d’autres actes au sens du droit de la famille s’élève à
+500 francs au moins. *
+
+5
+
+169.81
+
 2
 
-Lorsque des actes de mutation relatifs à des immeubles sont passés
-simultanément en vue de régler des prétentions découlant du régime
-matrimonial, un émolument prévu par le barème figurant à l’annexe 1 peut en
-outre être perçu. Le montant de la prétention réglée tient lieu de base de
-calcul.
+Lorsque des actes de mutation relatifs à des immeubles sont passés simultanément en vue de régler des prétentions découlant du régime matrimonial, un
+émolument prévu par le barème figurant à l’annexe 1 peut en outre être perçu.
+Le montant de la prétention réglée tient lieu de base de calcul.
+Art. 8a *
+Mandat pour cause d’inaptitude
+1
+L’émolument dû en fonction du temps requis pour l’authentification d’un mandat pour cause d’inaptitude s’élève à 300 francs au moins.
 
 2.3 Droit successoral
 Art. 9
 Dispositions pour cause de mort
 1
-L’émolument dû pour l’authentification d’un testament ou d’un pacte
-successoral s’élève à 500 francs au moins et à 3000 francs au plus.
+L’émolument dû en fonction du temps requis pour l’authentification d’un testament ou d’un pacte successoral s’élève à 500 francs au moins. *
 Art. 10
 Inventaire
 1
-L’émolument dû pour l’établissement d’un inventaire fiscal, successoral ou
-public s’établit en fonction du barème figurant à l’annexe 2.
+L’émolument dû pour l’établissement d’un inventaire fiscal, successoral ou public s’établit en fonction du barème figurant à l’annexe 2.
 2
 
 Le calcul de l’émolument dû se base sur la fortune brute portée à l’inventaire.
@@ -169,157 +253,147 @@ ou la notaire a pris en considération lors de l’établissement de l’inventa
 Art. 11
 Ouverture de dispositions pour cause de mort
 1
-L’émolument dû pour l’ouverture de dispositions pour cause de mort s’élève à
-300 francs au moins et à 3000 francs au plus. Sont inclus dans l’émolument la
-communication au conseil municipal et la conservation de la disposition.
-
-169.81
-
-4
-
+L’émolument dû en fonction du temps requis pour l’ouverture de dispositions
+pour cause de mort s’élève à 300 francs au moins. *
 Art. 12
 Certificat d’héritier
 1
-L’émolument dû pour l’authentification d’un certificat d’héritier s’élève à 200
-francs au moins et à 2000 francs au plus. Dans les cas particulièrement
-complexes, l’émolument maximal s’établit à 4000 francs.
-
-2.4 Droit réel
-Art. 13
-Immeubles
-1
-L’émolument dû pour l’authentification d’actes de mutation relatifs aux
-immeubles, de contrats d’emption, de promesses de contracter, d’actes de
-vente publique immobilière et de la constitution de droits de superficie distincts
-et permanents se calcule en fonction de la valeur énoncée dans le contrat et se
-fixe selon le barème figurant à l’annexe 1.
+L’émolument dû en fonction du temps requis pour l’authentification d’un certificat d’héritier s’élève à 200 francs au moins. *
 2
 
-Lorsque le contrat n’énonce aucune valeur, le montant déterminant est celui
-sur la base duquel l’impôt sur la mutation est perçu ou serait perçu si la
-mutation n’était pas exempte d’impôt, mais dans tous les cas un montant au
-moins égal à la valeur officielle.
-Art. 14
-Remaniement de plans
-1
-L’émolument dû pour l’instrumentation d’un remaniement de plans
-d’immeubles s’élève à 500 francs au moins et à 3000 francs au plus. Dans les
-cas particulièrement complexes, l’émolument s’établit conformément à l’article
-30, alinéa 2.
-Art. 15
-Authentification en procédure simplifiée
-1
-L’émolument dû pour l’authentification en procédure simplifiée s’élève à 500
-francs au moins et à 3000 francs au plus. Dans les cas particulièrement 6000
-francs.
-Art. 16
-Propriétés par étages
-1
-L’émolument dû pour la création de propriétés par étages se calcule en
-fonction des frais d’investissement des unités d’étage ou, si ceux-ci ne sont
-pas connus, de leur valeur officielle. Il est fixé selon le barème figurant à
-l’annexe 2. Dans les cas particulièrement complexes, l’émolument maximal
-correspond au double du montant le plus élevé prévu par le barème cadre.
-2
-
-L’émolument dû pour la modification et la suppression de propriétés par
-étages s’établit conformément à l’article 30, alinéa 2.
-
-5
-
-169.81
-
-Art. 17
-
-Servitude, charge foncière, suppression et modification d’une
-restriction de la propriété
-1
-L’émolument dû pour la constitution, la modification ou la suppression d’une
-servitude ou d’une charge foncière et pour la modification ou la suppression
-d’une restriction de la propriété prévue légalement s’élève à 100 francs au
-moins et à 1000 francs au plus. Dans les cas particulièrement complexes,
-l’émolument maximal s’établit à 3000 francs.
-Art. 18
-Gages immobiliers
-1
-L’émolument dû pour l’authentification de contrats de gage immobilier ainsi
-que pour l’authentification de l’établissement ou de l’augmentation de cédules
-hypothécaires au nom du propriétaire ou au porteur se calcule en fonction de la
-somme du gage et se fixe selon le barème figurant à l’annexe 3.
-2
-
-Lors de l'établissement simultané de plusieurs gages immobiliers pour le
-même débiteur ou la même débitrice, les sommes des gages sont additionnées
-en vue de déterminer l’émolument.
-3
-
-Aucun émolument particulier n’est dû lors de la réquisition d’inscription au
-registre foncier d’une hypothèque légale basée sur l’acte de vente de
-l’immeuble en question.
-4
-
-La transformation d’un gage immobilier existant en un gage immobilier d’un
-autre type équivaut à la constitution d’un nouveau gage immobilier pour autant
-que la transformation soit soumise à l’impôt sur la constitution de gages. Si tel
-n’est pas le cas, l’émolument s’élève à 200 francs au moins et à 500 francs au
-plus.
-
-2.5 Droit des obligations
-Art. 19
-Cautionnement
-1
-L’émolument dû pour l’authentification d’un acte de cautionnement ou d’une
-promesse de cautionnement s’élève à 300 francs au moins et à 500 francs au
-plus.
-Art. 20
-Entretien viager
-1
-L’émolument dû pour l’authentification d’un contrat d’entretien viager s’élève à
-500 francs au moins et à 3000 francs au plus.
+Si plusieurs certificats d’héritier doivent être authentifiés dans le cas d’un décès, le calcul se fonde sur le temps requis pour établir tous les certificats nécessaires. L’émolument minimal ne doit être pris en compte qu’une seule fois. *
 
 169.81
 
 6
 
+2.4 Droit réel
+Art. 13
+Immeubles
+1
+L’émolument dû pour l’authentification d’actes de mutation relatifs aux immeubles, de contrats d’emption, de promesses de contracter, d’actes de vente
+publique immobilière et de la constitution de droits de superficie distincts et
+permanents se calcule en fonction de la valeur énoncée dans le contrat et se
+fixe selon le barème figurant à l’annexe 1.
+2
+
+Lorsque le contrat n’énonce aucune valeur, le montant déterminant est celui
+sur la base duquel l’impôt sur la mutation est perçu ou serait perçu si la muta tion n’était pas exempte d’impôt, mais dans tous les cas un montant au moins
+égal à la valeur officielle.
+Art. 14
+Remaniement de plans
+1
+L’émolument dû en fonction du temps requis pour l’instrumentation d’un remaniement de plans d’immeubles s’élève à 500 francs au moins. *
+Art. 15
+Authentification en procédure simplifiée
+1
+L’émolument dû en fonction du temps requis pour l’instrumentation en procédure simplifiée d’un remaniement de plans d’immeubles s’élève à 500 francs
+au moins. *
+Art. 15a * Copropriété et propriété commune
+1
+L’émolument dû en fonction du temps requis pour la création, la modification
+ou la suppression d’une copropriété ou d’une propriété commune s’élève à 100
+francs au moins.
+Art. 16
+Propriétés par étages
+1
+L’émolument dû pour la création de propriétés par étages se calcule en fonction des frais d’investissement des unités d’étage ou, si ceux-ci ne sont pas
+connus, de leur valeur officielle. Il est fixé selon le barème figurant à l’annexe 2.
+Dans les cas particulièrement complexes, l’émolument maximal correspond au
+double du montant le plus élevé prévu par le barème-cadre. *
+2
+
+L’émolument dû en fonction du temps requis pour la modification ou la suppression de propriétés par étages s’élève à 100 francs au moins. *
+
+7
+
+169.81
+
+Art. 17
+
+Servitude, charge foncière, suppression et modification d’une restriction de la propriété
+1
+L’émolument dû en fonction du temps requis pour la constitution, la modification ou la suppression d’une servitude ou d’une charge foncière ainsi que pour
+la modification ou la suppression d’une restriction de la propriété prévue légalement s’élève à 100 francs au moins. *
+Art. 18
+Gages immobiliers
+1
+L’émolument dû en fonction du temps requis pour l’authentification de
+contrats de gage immobilier, pour la transformation d’un gage immobilier existant en un gage immobilier d’un autre type ainsi que pour l’authentification de
+l’établissement ou de l’augmentation de cédules hypothécaires au nom du propriétaire ou au porteur s’élève à 200 francs au moins. *
+2
+
+…*
+
+3
+
+Aucun émolument supplémentaire n’est dû lors de la réquisition d’inscription
+au registre foncier d’une hypothèque légale basée sur l’acte de vente de l’immeuble en question, pour autant que l’émolument appliqué à l’acte principal
+soit calculé selon un barème-cadre. *
+4
+
+…*
+
+2.5 Droit des obligations
+Art. 19
+Cautionnement
+1
+L’émolument dû en fonction du temps requis pour l’authentification d’un acte
+de cautionnement ou d’une promesse de cautionnement s’élève à 100 francs
+au moins. *
+Art. 20
+Entretien viager
+1
+L’émolument dû en fonction du temps requis pour l’authentification d’un
+contrat d’entretien viager s’élève à 500 francs au moins. *
 Art. 21
 Sociétés
 1
 L’émolument dû pour l’authentification de l’acte de fondation d’une société
-anonyme, d’une société à responsabilité limitée ou d’une société en
-commandite se calcule en fonction du capital social et se fixe selon le barème
-figurant à l’annexe 4.
+anonyme, d’une société à responsabilité limitée ou d’une société en commandite se calcule en fonction du capital social ainsi que d’un agio, le cas échéant,
+et se fixe selon le barème figurant à l’annexe 4, sous réserve des alinéas 5 et
+6. *
+
+169.81
+
+8
+
 2
 
-Lors de l’augmentation ou de la réduction du capital d’une société anonyme,
-l’émolument dû pour l’authentification de la décision de l’assemblée générale et
-pour celle de la décision du conseil d’administration ou de l’acte authentique de
-constatation s’élève pour chacune d’entre elles aux trois quarts du montant
-prévu par le barème figurant à l’annexe 4. L’émolument est fixé en fonction du
-capital augmenté ou réduit.
+Lors de l’augmentation, de la libération ultérieure ou de la réduction du capital
+d’une société anonyme, l’émolument dû pour l’authentification de la décision de
+l’assemblée générale ainsi que pour celle du conseil d’administration portant
+sur une libération ultérieure s’élève aux trois quarts du montant prévu par le
+barème figurant à l’annexe 4. Le calcul se fonde sur la somme du capital aug menté ou réduit et sur le montant de la libération ultérieure. D’éventuels agios
+sont pris en compte dans la base de calcul. L’émolument dû en fonction du
+temps requis pour l’authentification subséquente de la décision du conseil d’administration ou de l’acte de constatation s’élève à 400 francs au moins. *
 3
 
-En cas de réduction avec nouvelle augmentation simultanée du capital d’une
-société anonyme, l’émolument dû pour l’authentification de la décision de
-l’assemblée générale et pour celle de la décision du conseil d’administration
-s’élève pour chacune d’entre elles à la moitié du montant prévu par le barème
-figurant à l’annexe 4. L’émolument est fixé en fonction de la somme du capital
-augmenté et du capital réduit .
+…*
+
 4
 
-En cas d’augmentation du capital social d’une société à responsabilité limitée,
-l’émolument dû est fixé en fonction de cette augmentation, selon le barème
-figurant à l’annexe 4. En cas de réduction du capital social, l’alinéa 2 s’applique
-par analogie.
+En cas d’augmentation (libération ultérieure comprise) ou de réduction du capital social d’une société à responsabilité limitée, l’alinéa 2 s’applique par analogie au calcul de l’émolument dû. *
+5
+
+La perception d’un émolument qui soit au maximum de 50 pour cent inférieur
+à l’émolument minimal selon l’annexe 4 est admise si le capital-actions ou le
+capital social est exclusivement libéré en espèces pour une création ou une
+augmentation. *
+6
+
+Lors de la création d’une société anonyme, d’une société à responsabilité limitée ou d’une société en commandite par l’intermédiaire d’un portail en ligne,
+l’émolument dû en fonction du temps requis est de 150 francs au moins. *
 Art. 22
 Cession d’une part sociale
 1
-L’émolument dû pour l’authentification de la cession d’une part sociale à une
-société à responsabilité limitée se calcule en fonction de la valeur de la contreprestation fixée pour la cession, selon le barème figurant à l’annexe 1.
+L’émolument dû en fonction du temps requis pour l’authentification de la cession d’une part sociale à une société à responsabilité limitée s’élève à 200
+francs au moins. *
 Art. 23
 Acte de protêt pour effet de change
 1
-L’émolument dû pour dresser un acte de protêt pour effet de change s’élève à
-200 francs au moins et à 1000 francs au plus.
+L’émolument dû en fonction du temps requis pour dresser un acte de protêt
+pour effet de change s’élève à 200 francs au moins. *
 
 2.6 Fusions
 Art. 24
@@ -328,7 +402,7 @@ Fusion, scission, transformation et transfert de patrimoine
 L’émolument dû pour l’authentification de la décision de fusion ou de scission
 de la société reprise ou transférante est régi par l’article 26.
 
-7
+9
 
 169.81
 
@@ -336,9 +410,7 @@ de la société reprise ou transférante est régi par l’article 26.
 
 L’émolument dû pour l’authentification de la décision de fusion ou de scission
 de la société reprenante est fixé en fonction de la valeur des parts sociales et
-des droits de sociétariat octroyés aux associés de la société reprise ou
-transférante ainsi que des montants compensatoires et des indemnités, selon
-le barème figurant à l’annexe 4.
+des droits de sociétariat octroyés aux associés de la société reprise ou transférante ainsi que des montants compensatoires et des indemnités, selon le barème figurant à l’annexe 4.
 3
 
 En cas de transformation, l’émolument se calcule en fonction du capital de la
@@ -351,61 +423,61 @@ régi par l’article 13.
 
 L’émolument dû pour l’authentification d’un contrat de fusion dans le cas de
 fondations de famille et de fondations ecclésiastiques se calcule en fonction de
-l’excédent d’actif des éléments patrimoniaux transférés, selon le barème
-figurant à l’annexe 4.
+l’excédent d’actif des éléments patrimoniaux transférés, selon le barème figurant à l’annexe 4.
 Art. 25
 Immeubles
 1
-L’émolument dû pour la constatation du transfert d’un immeuble s’élève à 200
-francs au moins et à 2000 francs au plus. Dans les cas particulièrement
-complexes, l’émolument maximal s’établit à 4000 francs.
+L’émolument dû en fonction du temps requis pour la constatation du transfert
+d’un immeuble s’élève à 200 francs au moins. *
 
 2.7 Authentifications et prestations diverses
 Art. 26
 Autres actes authentiques de constatation
 1
-L’émolument dû pour les autres actes authentiques de constatation s’élève à
-50 francs au moins et à 3000 francs au plus. Dans les cas particulièrement
-complexes, l’émolument maximal s’établit à 6000 francs.
+L’émolument dû en fonction du temps requis pour les autres actes authentiques de constatation s’élève à 50 francs au moins. *
 Art. 27
 Légalisations
 1
-L’émolument dû pour la légalisation d’une signature, d’une copie ou d’une
-date s’élève à 20 francs au moins et à 100 francs au plus.
+L’émolument dû en fonction du temps requis pour la légalisation d’une signature, d’une copie ou d’une date s’élève à 20 francs au moins. *
+2
+
+Si, dans le cadre d’une réquisition d’authentification, des signatures, des copies ou des dates doivent être légalisées plusieurs fois, le temps requis pour
+toutes les légalisations est déterminant. L’émolument minimal ne doit être pris
+en compte qu’une seule fois. *
 Art. 28
 Déclaration sous serment
 1
-L’émolument dû pour la déclaration sous serment et pour l’affirmation
-solennelle s’élève à 200 francs au moins et à 500 francs au plus.
-Art. 29
-Autres expéditions
-1
-L’émolument dû est de 30 francs pour chacune des autres expéditions.
+L’émolument dû en fonction du temps requis pour la déclaration sous serment
+et pour l’affirmation solennelle s’élève à 200 francs au moins. *
 
 169.81
 
-8
+10
 
+Art. 29
+Autres expéditions et nouvelles expéditions *
+1
+L’émolument dû en fonction du temps requis est de 20 francs au moins pour
+chacune des autres expéditions et des nouvelles expéditions. *
+2
+
+Si une minute donne lieu à plusieurs expéditions, le temps requis pour les
+établir toutes est déterminant. L’émolument minimal ne doit être pris en compte
+qu’une seule fois. *
 Art. 30
 Autres authentifications d’actes
 1
-Pour l’authentification d’affaires juridiques, lorsque celleci n’est pas
-indispensable, il convient d’appliquer la position du barème qui se rapproche le
-plus de cette authentification.
-2
+Pour l’authentification d’affaires juridiques, lorsque celle-ci n’est pas indispensable, l’émolument dû en fonction du temps requis est de 300 francs au
+moins. *
+2–3
 
-S’il n’existe aucune position comparable dans le barème, un émolument en
-fonction du temps employé est perçu. Celui-ci peut s’élever à 230 francs de
-l’heure au plus.
-3
+…*
 
-Le Conseil-exécutif adapte périodiquement le montant horaire de l’émolument
-au renchérissement après avoir entendu l’Association des notaires bernois.
 Art. 31
-Exécution d’obligations légales
+Exécution d’autres obligations légales *
 1
 Pour d’autres obligations légales exécutées par le ou la notaire, l’émolument
-s’établit conformément à l’article 30, alinéa 2.
+s’établit en fonction du temps requis, sans émolument minimal. *
 
 3 Dispositions finales
 Art. 32
@@ -423,17 +495,96 @@ Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-9
+11
 
 169.81
 
 Tableau des modifications par date de décision
 Décision
 26.04.2006
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.07.2006
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Elément
 
@@ -442,14 +593,264 @@ Modification
 Référence ROB
 
 Texte législatif
+Préambule
+Art. 1a
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 1, f
+Art. 3 al. 1, g
+Art. 3 al. 2
+Art. 3a
+Art. 4 al. 1
+Art. 4 al. 3
+Art. 4a
+Art. 6
+Art. 6 al. 2
+Art. 6 al. 2, a
+Art. 6 al. 2, b
+Art. 6 al. 4
+Art. 6 al. 5
+Art. 6 al. 6
+Art. 6a
+Art. 8 al. 1
+Art. 8a
+Art. 9 al. 1
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 14 al. 1
+Art. 15 al. 1
+Art. 15a
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 19 al. 1
 
 première version
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
 
 06-58
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
 
 169.81
+Décision
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
 
-10
+12
+Entrée en vigueur
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21 al. 5
+Art. 21 al. 6
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 31
+Art. 31 al. 1
+Annexe 3
+
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+
+13
+
+169.81
 
 Tableau des modifications par disposition
 Elément
@@ -457,20 +858,352 @@ Elément
 Décision
 
 Texte législatif
+Préambule
+Art. 1a
+Art. 2
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 2 al. 3
+Art. 3
+Art. 3 al. 1
+Art. 3 al. 1, f
+Art. 3 al. 1, g
+Art. 3 al. 2
+Art. 3a
+Art. 4 al. 1
+Art. 4 al. 3
+Art. 4a
+Art. 6
+Art. 6 al. 2
+Art. 6 al. 2, a
+Art. 6 al. 2, b
+Art. 6 al. 4
+Art. 6 al. 5
+Art. 6 al. 6
+Art. 6a
+Art. 8 al. 1
+Art. 8a
+Art. 9 al. 1
+Art. 11 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 14 al. 1
+Art. 15 al. 1
+Art. 15a
+Art. 16 al. 1
+Art. 16 al. 2
+Art. 17 al. 1
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 19 al. 1
 
 26.04.2006
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.07.2006
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
 
 06-58
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+
+169.81
+
+14
+
+Elément
+
+Décision
+
+Art. 20 al. 1
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21 al. 5
+Art. 21 al. 6
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 25 al. 1
+Art. 26 al. 1
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 28 al. 1
+Art. 29
+Art. 29 al. 1
+Art. 29 al. 2
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 31
+Art. 31 al. 1
+Annexe 3
+
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+
+Entrée en vigueur
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+abrogé
+
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
 
 1
 
@@ -951,154 +1684,6 @@ maximum
 7300
 
 9025
-maximum
-
-1
-
-169.81-A3
-
-Annexe 3 à l’article 18
-(état au 01.07.2006)
-
-Somme du gage
-en CHF
-
-Emolument en CHF
-
-minimum
-
-moyen
-
-maximum
-
-jusqu’à
-100 000
-
-510
-
-600
-
-690
-
-200 000
-
-595
-
-700
-
-805
-
-300 000
-
-765
-
-900
-
-1035
-
-400 000
-
-935
-
-1100
-
-1265
-
-500 000
-
-1105
-
-1300
-
-1495
-
-600 000
-
-1275
-
-1500
-
-1725
-
-700 000
-
-1445
-
-1700
-
-1955
-
-800 000
-
-1615
-
-1900
-
-2185
-
-900 000
-
-1785
-
-2100
-
-2415
-
-1 000 000
-
-1955
-
-2300
-
-2645
-
-1 200 000
-
-2295
-
-2700
-
-3105
-
-1 400 000
-
-2635
-
-3100
-
-3565
-
-1 600 000
-
-2975
-
-3500
-
-4025
-
-1 800 000
-
-3315
-
-3900
-
-4485
-
-2 000 000
-
-3655
-
-4300
-
-4945
-
-2 500 000
-
-4505
-
-5300
-
-6095
 maximum
 
 1
