@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Loi du 23 mars 2007 sur l'approvisionnement en électricité (LApEl)"
 short: "LApEl"
 lang: "fr"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20190601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20190601-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-418-20210601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi <br>sur l’approvisionnement en électricité
 
 (LApEl)
 
-du 23 mars 2007 (Etat le 1<sup>er</sup> juin 2019)
+du 23 mars 2007 (Etat le 1<sup>er</sup> juin 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -122,11 +122,11 @@ Les gestionnaires de réseau coordonnent leurs activités. Ils doivent en partic
 - c. assurer une réserve de capacité de réseau suffisante;
 - d. élaborer les exigences techniques et les exigences d’exploitation minimales pour le fonctionnement du réseau; ils tiennent compte à cet égard des normes et recommandations internationales des organisations spécialisées reconnues.
 
-<sup>2</sup> Les gestionnaires de réseau établissent des plans pluriannuels pour assurer la sécurité du réseau, sa performance et son efficacité.
+<sup>2</sup> …[^14]
 
 <sup>3</sup> Les gestionnaires de réseau informent chaque année la Commission de l’électricité (ElCom) de l’exploitation et de la charge des réseaux ainsi que des événements extraordinaires.
 
-<sup>4</sup> Le Conseil fédéral peut prévoir des allègements pour les gestionnaires de réseau de distribution de moindre importance concernant les obligations selon les al. 2 et 3.
+<sup>4</sup> Pour les gestionnaires de réseaux de distribution de moindre importance, le Conseil fédéral peut prévoir des allégements concernant les obligations visées à l’al. 3.[^15]
 
 <sup>5</sup> Le Conseil fédéral peut prévoir des sanctions, mesures de substitution comprises, en cas de non-respect des obligations.
 
@@ -153,7 +153,7 @@ Si un bénéfice est réalisé, les éventuelles indemnisations pour coûts supp
 - a. à la réduction des coûts de transport des réseaux à haute tension;
 - b. au renforcement ou au développement des réseaux à haute tension.
 
-## Section 3[^14] Développement du réseau
+## Section 3[^16] Développement du réseau
 
 ###### Art. 9a Scénario-cadre
 
@@ -185,7 +185,26 @@ Si un bénéfice est réalisé, les éventuelles indemnisations pour coûts supp
 
 <sup>2</sup> Ils associent de manière appropriée à la planification les cantons concernés et les autres acteurs concernés.
 
-###### Art. 9d[^15]
+###### Art. 9d Plans pluriannuels
+
+<sup>1</sup> Sur la base du scénario-cadre et en fonction des besoins supplémentaires pour leur zone de desserte, les gestionnaires du réseau établissent, pour leurs réseaux d’une tension nominale supérieure à 36 kV, un plan de développement du réseau portant sur dix ans (plan pluriannuel). La société nationale du réseau de transport soumet son plan pluriannuel à l’examen de l’ElCom dans les neuf mois qui suivent l’approbation du dernier scénario-cadre par le Conseil fédéral.
+
+<sup>2</sup>
+
+Le plan pluriannuel devant être soumis:
+
+- a. décrit les projets prévus et indique dans quelle mesure ils sont efficaces et appropriés d’un point de vue technique et économique;
+- b. indique les mesures de développement du réseau prévues au-delà de la période de dix ans qu’il couvre.
+
+<sup>3</sup> Le Conseil fédéral fixe les modalités.
+
+<sup>4</sup>
+
+La société nationale du réseau de transport publie son plan pluriannuel tel qu’il a été examiné par l’ElCom dans la mesure où:
+
+- a. la sûreté intérieure ou extérieure de la Suisse ne s’en trouve pas menacée;
+- b. les intérêts de la Suisse en matière de politique extérieure ou ses relations internationales ne sont pas compromis;
+- c. aucun secret professionnel, d’affaires ou de fabrication n’est révélé.
 
 ###### Art. 9e Information du public
 
@@ -239,7 +258,7 @@ L’accès au réseau peut être refusé, motivation écrite à l’appui, dans 
 Lors de l’attribution de capacités de réseau, sont prioritaires par rapport aux autres types de fourniture d’électricité, selon l’ordre suivant:
 
 - a. la fourniture aux consommateurs finaux visée à l’art. 6, al. 1;
-- b.[^16] …
+- b.[^17] …
 - c. la fourniture d’électricité provenant d’énergies renouvelables, notamment de la force hydraulique.
 
 ###### Art. 14 Rémunération pour l’utilisation du réseau
@@ -254,11 +273,11 @@ Les tarifs d’utilisation du réseau doivent:
 
 - a. présenter des structures simples et refléter les coûts occasionnés par les consommateurs finaux;
 - b. être fixés indépendamment de la distance entre le point d’injection et le point de prélèvement;
-- c.[^17] se baser sur le profil de soutirage et être uniformes par niveau de tension et par catégorie de clients pour le réseau d’un même gestionnaire;
-- d.[^18] …
-- e.[^19] tenir compte d’une infrastructure de réseau et d’une utilisation de l’électricité efficaces.
+- c.[^18] se baser sur le profil de soutirage et être uniformes par niveau de tension et par catégorie de clients pour le réseau d’un même gestionnaire;
+- d.[^19] …
+- e.[^20] tenir compte d’une infrastructure de réseau et d’une utilisation de l’électricité efficaces.
 
-<sup>3bis</sup> La rémunération pour l’utilisation du réseau ne peut pas inclure les coûts facturés individuellement par les gestionnaires de réseau.[^20]
+<sup>3bis</sup> La rémunération pour l’utilisation du réseau ne peut pas inclure les coûts facturés individuellement par les gestionnaires de réseau.[^21]
 
 <sup>4</sup> Les cantons prennent des mesures propres à réduire les différences disproportionnées entre les tarifs d’utilisation du réseau pratiqués sur leur territoire. Si ces mesures ne suffisent pas, le Conseil fédéral en prend d’autres. Il peut en particulier prévoir l’institution d’un fonds de compensation auquel tous les gestionnaires de réseau sont tenus de participer. L’efficacité de l’exploitation du réseau ne doit pas être compromise. Si des gestionnaires de réseau fusionnent, un délai transitoire de cinq ans est prévu pour adapter les tarifs.
 
@@ -266,7 +285,7 @@ Les tarifs d’utilisation du réseau doivent:
 
 ###### Art. 15 Coûts de réseau imputables
 
-<sup>1</sup> Les coûts de réseau imputables englobent les coûts d’exploitation et les coûts de capital d’un réseau sûr, performant et efficace ainsi que, à titre exceptionnel, les coûts de mesures novatrices pour des réseaux intelligents dans la mesure où ils présentent les fonctionnalités déterminées par le Conseil fédéral. Ils comprennent un bénéfice d’exploitation approprié.[^21]
+<sup>1</sup> Les coûts de réseau imputables englobent les coûts d’exploitation et les coûts de capital d’un réseau sûr, performant et efficace ainsi que, à titre exceptionnel, les coûts de mesures novatrices pour des réseaux intelligents dans la mesure où ils présentent les fonctionnalités déterminées par le Conseil fédéral. Ils comprennent un bénéfice d’exploitation approprié.[^22]
 
 <sup>2</sup>
 
@@ -274,7 +293,7 @@ On entend par coûts d’exploitation les coûts des prestations directement li�
 
 - a. les coûts des services-système;
 - b. les coûts de l’entretien des réseaux;
-- c. les indemnités accordées pour l’octroi de droits et de servitudes en lien avec l’exploitation du réseau.[^22]
+- c. les indemnités accordées pour l’octroi de droits et de servitudes en lien avec l’exploitation du réseau.[^23]
 
 <sup>3</sup>
 
@@ -288,9 +307,9 @@ Les coûts de capital doivent être déterminés sur la base des coûts initiaux
 Le Conseil fédéral définit les conditions et l’étendue de l’imputablité ainsi que l’attribution aux coûts d’exploitation et de capital pour:
 
 - a. les coûts des systèmes de mesure, de commande et de réglage intelligents, y compris certains coûts de sensibilisation dans le domaine de la réduction de la consommation;
-- b. les coûts des mesures d’information nécessaires et spécifiques au projet prises par le gestionnaire de réseau dans le cas des projets soumis à approbation selon l’art. 16 de la loi du 24 juin 1902 sur les installations électriques[^23];
+- b. les coûts des mesures d’information nécessaires et spécifiques au projet prises par le gestionnaire de réseau dans le cas des projets soumis à approbation selon l’art. 16 de la loi du 24 juin 1902 sur les installations électriques[^24];
 - c. les émoluments versés par le gestionnaire de réseau en vertu de l’art. 3*a*, al. 2, de la loi sur les installations électriques;
-- d. les coûts des mesures novatrices selon l’al. 1.[^24]
+- d. les coûts des mesures novatrices selon l’al. 1.[^25]
 
 <sup>4</sup>
 
@@ -299,7 +318,7 @@ Le Conseil fédéral fixe:
 - a. les bases de calcul des coûts d’exploitation et de capital;
 - b. les principes régissant la répercussion des coûts ainsi que des redevances et des prestations fournies à des collectivités publiques de manière uniforme et conforme au principe de l’origine des coûts, en tenant compte de l’injection d’électricité à des niveaux de tension inférieurs.
 
-###### Art. 15a[^25] Coûts facturés individuellement pour l’énergie d’ajustement
+###### Art. 15a[^26] Coûts facturés individuellement pour l’énergie d’ajustement
 
 <sup>1</sup> La société nationale du réseau de transport facture individuellement aux groupes-bilan les coûts de l’énergie d’ajustement.
 
@@ -319,7 +338,7 @@ Le Conseil fédéral fixe:
 
 <sup>1</sup> Si la demande de transport transfrontalier dépasse les disponibilités du réseau, la société nationale du réseau de transport peut attribuer les capacités disponibles selon des procédures axées sur les règles du marché, telles que la mise aux enchères. L’ElCom peut régler la procédure.
 
-<sup>2</sup> Lors de l’attribution de capacités au niveau du réseau de transport transfrontalier, les livraisons reposant sur des contrats d’achat et de fourniture internationaux conclus avant le 31 octobre 2002 ont la priorité. Les livraisons provenant de centrales hydroélectriques transfrontalières ont également la priorité, pour autant que le transport transfrontalier soit nécessaire pour assurer les parts de souveraineté respectives.[^26]
+<sup>2</sup> Lors de l’attribution de capacités au niveau du réseau de transport transfrontalier, les livraisons reposant sur des contrats d’achat et de fourniture internationaux conclus avant le 31 octobre 2002 ont la priorité. Les livraisons provenant de centrales hydroélectriques transfrontalières ont également la priorité, pour autant que le transport transfrontalier soit nécessaire pour assurer les parts de souveraineté respectives.[^27]
 
 <sup>3</sup> L’utilisation d’une capacité attribuée ne peut être restreinte que si la sécurité du réseau de transport est compromise et que la société nationale du réseau de transport ne peut recourir à aucune autre mesure raisonnablement exigible et économiquement supportable pour équilibrer la charge du réseau.
 
@@ -333,9 +352,9 @@ Les recettes provenant de procédures d’attribution axées sur les règles du 
 - b. couvrir les dépenses nécessaires au maintien ou à l’extension du réseau de transport;
 - c. couvrir les coûts imputables du réseau de transport au sens de l’art. 15.
 
-<sup>6</sup> Le Conseil fédéral peut prévoir des exceptions limitées dans le temps concernant l’accès au réseau et le calcul des coûts de réseau imputables afin d’encourager le développement de la capacité du réseau de transport transfrontalier.[^27]
+<sup>6</sup> Le Conseil fédéral peut prévoir des exceptions limitées dans le temps concernant l’accès au réseau et le calcul des coûts de réseau imputables afin d’encourager le développement de la capacité du réseau de transport transfrontalier.[^28]
 
-## Section 2a[^28] Systèmes de mesure et de commande
+## Section 2a[^29] Systèmes de mesure et de commande
 
 ###### Art. 17a Systèmes de mesure intelligents
 
@@ -367,7 +386,7 @@ Le Conseil fédéral peut édicter des prescriptions concernant l’utilisation 
 
 ###### Art. 17c Protection des données
 
-<sup>1</sup> La loi fédérale du 19 juin 1992 sur la protection des données[^29] s’applique au traitement des données en lien avec des systèmes de mesure, de commande ou de réglage intelligents.
+<sup>1</sup> La loi fédérale du 19 juin 1992 sur la protection des données[^30] s’applique au traitement des données en lien avec des systèmes de mesure, de commande ou de réglage intelligents.
 
 <sup>2</sup> Le Conseil fédéral édicte les dispositions d’exécution concernant le traitement des données. Il peut prévoir des dispositions particulières, notamment en relation avec les mesures de la courbe de charge.
 
@@ -377,7 +396,7 @@ Le Conseil fédéral peut édicter des prescriptions concernant l’utilisation 
 
 <sup>1</sup> Le réseau de transport à l’échelon de la Suisse est exploité par une société nationale du réseau de transport; celle-ci revêt la forme d’une société anonyme de droit privé ayant son siège en Suisse.
 
-<sup>2</sup> La société nationale doit être propriétaire du réseau qu’elle exploite. Sont exclues les lignes créées par des tiers, pendant la durée pour laquelle l’exception leur a été accordée conformément à l’art. 17, al. 6.[^30]
+<sup>2</sup> La société nationale doit être propriétaire du réseau qu’elle exploite. Sont exclues les lignes créées par des tiers, pendant la durée pour laquelle l’exception leur a été accordée conformément à l’art. 17, al. 6.[^31]
 
 <sup>3</sup> La société nationale veille à ce que son capital et les droits de vote en résultant soient détenus en majorité, directement ou indirectement, par les cantons et les communes.
 
@@ -407,7 +426,7 @@ Le Conseil fédéral vérifie notamment que les statuts et leurs modifications g
 
 ###### Art. 20 Tâches de la société nationale du réseau de transport
 
-<sup>1</sup> Pour assurer un approvisionnement en électricité sûr de la Suisse, la société nationale du réseau de transport veille continuellement à ce que l’exploitation du réseau soit non discriminatoire, fiable et performante. Elle fixe les capacités de transport transfrontalier en coordination avec les gestionnaires de réseau des pays limitrophes.[^31]
+<sup>1</sup> Pour assurer un approvisionnement en électricité sûr de la Suisse, la société nationale du réseau de transport veille continuellement à ce que l’exploitation du réseau soit non discriminatoire, fiable et performante. Elle fixe les capacités de transport transfrontalier en coordination avec les gestionnaires de réseau des pays limitrophes.[^32]
 
 <sup>2</sup>
 
@@ -418,19 +437,19 @@ La société nationale a notamment les tâches suivantes:
 - c. si la stabilité de l’exploitation du réseau est menacée, elle ordonne les mesures nécessaires; elle règle les modalités en collaboration avec les exploitants de centrales, les gestionnaires de réseau et les autres parties concernées;
 - d. elle élabore des procédures transparentes et non discriminatoires pour remédier aux congestions du réseau;
 - e. elle collabore avec les gestionnaires de réseau de transport étrangers et représente les intérêts de la Suisse au sein des organes concernés;
-- f.[^32] …
-- g.[^33] …
-- h.[^34] elle communique à l’OFEN et aux cantons les renseignements nécessaires à l’information du public visée à l’art. 9*e* et met à leur disposition les documents correspondants.
+- f.[^33] elle participe à la planification des réseaux de transport d’électricité européens et garantit, en tenant compte du scénario-cadre, que le réseau de transport suisse soit suffisamment connecté avec le réseau de transport international;
+- g.[^34] elle informe le public des raisons et de l’état d’avancement des projets qu’elle met en place sur la base du plan pluriannuel et explique l’importance de ces projets pour l’approvisionnement en électricité de la Suisse;
+- h.[^35] elle communique à l’OFEN et aux cantons les renseignements nécessaires à l’information du public visée à l’art. 9*e* et met à leur disposition les documents correspondants.
 
 <sup>3</sup> Le Conseil fédéral peut obliger le gestionnaire du réseau de transport à utiliser en priorité de l’électricité issue d’énergies renouvelables, notamment de la force hydraulique, pour couvrir le besoin d’énergie de réglage.
 
-<sup>4</sup> Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^35] ne sont pas applicables.
+<sup>4</sup> Lorsque l’accomplissement de ses tâches l’exige, la société nationale peut proposer à l’ElCom d’exproprier un propriétaire. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^36] ne sont pas applicables.
 
-###### Art. 20a[^36] Contrôle de sécurité relatif aux personnes
+###### Art. 20a[^37] Contrôle de sécurité relatif aux personnes
 
 <sup>1</sup> Les personnes chargées auprès de la société nationale du réseau de transport de tâches dans le cadre desquelles elles peuvent influer sur la sécurité du réseau de transport et sur le caractère fiable et performant de son exploitation doivent se soumettre périodiquement à un contrôle de sécurité.
 
-<sup>2</sup> La teneur du contrôle ainsi que la collecte des données se fondent sur l’art. 20 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^37]. Le traitement de ces données est autorisé.
+<sup>2</sup> La teneur du contrôle ainsi que la collecte des données se fondent sur l’art. 20 de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^38]. Le traitement de ces données est autorisé.
 
 <sup>3</sup> La demande de contrôle est faite par la société nationale du réseau de transport. Le résultat, accompagné d’une justification sommaire, doit lui être communiqué.
 
@@ -444,7 +463,7 @@ La société nationale a notamment les tâches suivantes:
 
 <sup>2</sup> L’ElCom n’est soumise à aucune directive du Conseil fédéral ou du Département fédéral de l’environnement, des transports, de l’énergie et de la communication lorsqu’elle prend des décisions. Elle est indépendante des autorités administratives et dispose de son propre secrétariat.
 
-<sup>3</sup> L’ElCom peut associer l’OFEN[^38] à l’exécution de la présente loi et lui donner des instructions.
+<sup>3</sup> L’ElCom peut associer l’OFEN[^39] à l’exécution de la présente loi et lui donner des instructions.
 
 <sup>4</sup> L’ElCom élabore un règlement d’organisation et de fonctionnement et le soumet à l’approbation du Conseil fédéral.
 
@@ -462,6 +481,8 @@ L’ElCom est notamment compétente pour:
 - b. vérifier d’office les tarifs et la rémunération pour l’utilisation du réseau ainsi que les tarifs de l’électricité; les redevances et les prestations fournies à des collectivités publiques sont réservées; elle peut ordonner une réduction ou interdire une augmentation;
 - c. statuer sur l’utilisation des recettes au sens de l’art. 17, al. 5.
 
+<sup>2bis</sup> L’ElCom examine le plan pluriannuel soumis par la société nationale du réseau de transport et se prononce en particulier sur la nécessité des projets présentés. Elle communique par écrit à ladite société le résultat de son examen dans un délai de neuf mois après le dépôt du plan.[^40]
+
 <sup>3</sup> L’ElCom observe et surveille l’évolution des marchés de l’électricité en vue d’assurer un approvisionnement sûr et abordable dans toutes les régions du pays. A cet effet, elle vérifie notamment l’état et l’entretien du réseau de transport ainsi que l’adéquation régionale des investissements de la société nationale du réseau de transport.
 
 <sup>4</sup> Si la sécurité de l’approvisionnement du pays est sérieusement compromise à moyen ou à long terme, l’ElCom propose au Conseil fédéral de prendre les mesures visées à l’art. 9.
@@ -478,7 +499,7 @@ Les décisions de l’ElCom peuvent faire l’objet d’un recours auprès du Tr
 
 ###### Art. 24
 
-Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^39], le Conseil fédéral peut conclure des conventions internationales entrant dans le champ d’application de la présente loi.
+Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^41], le Conseil fédéral peut conclure des conventions internationales entrant dans le champ d’application de la présente loi.
 
 # Chapitre 6 Obligation de renseigner, secrets de fonction et d’affaires, taxe de surveillance
 
@@ -486,7 +507,7 @@ Sous réserve de l’art. 7*a*, al. 2, de la loi du 21 mars 1997 sur l’organis
 
 <sup>1</sup> Les entreprises du secteur de l’électricité sont tenues de donner aux autorités compétentes les informations nécessaires à l’exécution de la présente loi et de mettre à leur disposition les documents requis.
 
-<sup>2</sup> Les services de la Confédération et des cantons sont tenus de participer aux investigations de l’ElCom et de l’OFEN[^40] et de mettre à leur disposition les documents requis.
+<sup>2</sup> Les services de la Confédération et des cantons sont tenus de participer aux investigations de l’ElCom et de l’OFEN[^42] et de mettre à leur disposition les documents requis.
 
 ###### Art. 26 Secret de fonction et secret d’affaires
 
@@ -522,7 +543,7 @@ Est puni d’une amende de 100 000 francs au plus celui qui, délibérément:
 
 <sup>2</sup> Si l’auteur de l’infraction agit par négligence, l’amende peut atteindre 20 000 francs.
 
-<sup>3</sup> L’OFEN poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^41].
+<sup>3</sup> L’OFEN poursuit et juge les infractions conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^43].
 
 # Chapitre 8 Dispositions finales
 
@@ -554,17 +575,17 @@ Les recettes provenant de procédures d’attribution axées sur les règles du 
 
 <sup>4</sup> Cinq ans au plus tard après l’entrée en vigueur de la présente loi, les entreprises d’approvisionnement en électricité transfèrent le réseau de transport à l’échelon de la Suisse à la société nationale. En contrepartie, elles se voient attribuer des actions de la société ainsi qu’éventuellement d’autres droits. Toute perte dépassant la valeur des actions et droits attribués fait l’objet d’une compensation de la part de la société nationale.
 
-<sup>5</sup> Si les entreprises d’approvisionnement en électricité ne s’acquittent pas de l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires d’office ou sur proposition de la société nationale. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^42] ne sont pas applicables.
+<sup>5</sup> Si les entreprises d’approvisionnement en électricité ne s’acquittent pas de l’obligation qui leur est faite à l’al. 4, l’ElCom rend les décisions nécessaires d’office ou sur proposition de la société nationale. Les règles de procédure de la loi fédérale du 20 juin 1930 sur l’expropriation[^44] ne sont pas applicables.
 
 <sup>6</sup> Les restructurations requises en vertu des al. 1 et 4 ne sont assujetties à aucun impôt fédéral, cantonal ou communal direct ou indirect.
 
-###### Art. 33a[^43] Disposition transitoire de la modification du 12 décembre 2014
+###### Art. 33a[^45] Disposition transitoire de la modification du 12 décembre 2014
 
 L’imputation des coûts pour l’énergie d’ajustement, appliquée sur la base du droit en vigueur, reste valable.
 
-###### Art. 33b[^44] Disposition transitoire relative à la modification du 17 mars 2017
+###### Art. 33b[^46] Disposition transitoire relative à la modification du 17 mars 2017
 
-<sup>1</sup> Les demandes de priorité dans le réseau de transport transfrontalier pour des livraisons au sens de l’art. 13, al. 3, effectuées conformément à l’ancien art. 17, al. 2[^45], et qui sont pendantes lors de l’entrée en vigueur de la modification du 17 mars 2017, sont traitées selon l’ancien droit.
+<sup>1</sup> Les demandes de priorité dans le réseau de transport transfrontalier pour des livraisons au sens de l’art. 13, al. 3, effectuées conformément à l’ancien art. 17, al. 2[^47], et qui sont pendantes lors de l’entrée en vigueur de la modification du 17 mars 2017, sont traitées selon l’ancien droit.
 
 <sup>2</sup> Les recours contre les décisions relatives aux demandes visées à l’al. 1 sont également traitées selon l’ancien droit.
 
@@ -578,7 +599,7 @@ L’imputation des coûts pour l’énergie d’ajustement, appliquée sur la ba
 
 <sup>3</sup> Un arrêté fédéral sujet au référendum met en vigueur les art. 7 et 13, al. 3, let. b, et abroge les art. 6, 13, al. 3, let. a, et 29, al. 1, let. a, cinq ans après l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur[^46]: 1<sup>er</sup> janv. 2008<br>Art. 21 et 22: 15 juillet 2007<br>Annexe ch. 2 (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur l’énergie): 1<sup>er</sup> avril 2008<br>Annexe ch. 2 (art. 7*a*, al. 2 et 3, de la modification de la loi sur l’énergie): <br>1<sup>er</sup> mai 2008<br>Les art. 13 al. 1, 2, et le l’annexe ch. 2 (dispositions restantes): 1<sup>er</sup> janvier 2009
+Date de l’entrée en vigueur[^48]: 1<sup>er</sup> janv. 2008<br>Art. 21 et 22: 15 juillet 2007<br>Annexe ch. 2 (art. 8, al. 1, phrase introductive et 3 de la modification de la loi sur l’énergie): 1<sup>er</sup> avril 2008<br>Annexe ch. 2 (art. 7*a*, al. 2 et 3, de la modification de la loi sur l’énergie): <br>1<sup>er</sup> mai 2008<br>Les art. 13 al. 1, 2, et le l’annexe ch. 2 (dispositions restantes): 1<sup>er</sup> janvier 2009
 
 Annexe
 
@@ -588,7 +609,7 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-…[^47]
+…[^49]
 
 [^1]: RS 101
 [^2]: FF 2005 1493
@@ -603,37 +624,39 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^11]: RS 730.0
 [^12]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
 [^13]: Pas encore en vigueur (RO 2017 6839, 2018 1811).
-[^14]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^15]: Entre en vigueur le 1er juin 2021.
-[^16]: Pas encore en vigueur.
-[^17]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^18]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^19]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^20]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^21]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^14]: Abrogé par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, avec effet au 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^15]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^16]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019, excepté l’art. 9d, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^17]: Pas encore en vigueur.
+[^18]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^19]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
+[^20]: Nouvelle teneur selon l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^21]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
 [^22]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^23]: RS 734.0
-[^24]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^25]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^26]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
-[^27]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^28]: Introduite par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^29]: RS 235.1
-[^30]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^23]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^24]: RS 734.0
+[^25]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^26]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
+[^27]: Nouvelle teneur selon le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
+[^28]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^29]: Introduite par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie (RO 2017 6839; FF 2013 6771). Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^30]: RS 235.1
 [^31]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^32]: Entre en vigueur le 1er juin 2021 (RO 2019 1349).
-[^33]: Entre en vigueur le 1er juin 2021 (RO 2019 1349).
-[^34]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^35]: RS 711
-[^36]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^37]: RS 120
-[^38]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
-[^39]: RS 172.010
-[^40]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679). Il n’a été tenu compte de cette modification que dans les dispositions mentionnées dans le RO.
-[^41]: RS 313.0
-[^42]: RS 711
-[^43]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
-[^44]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
-[^45]: RO 2007 3425
-[^46]: ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008 (RO 2008 775)
-[^47]: Les mod. peuvent être consultées au RO 2007 3425.
+[^32]: Nouvelle teneur selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^33]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^34]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^35]: Introduite par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^36]: RS 711
+[^37]: Introduit par l’annexe ch. II 9 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^38]: RS 120
+[^39]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679).
+[^40]: Introduit par le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2021 (RO 2019 1349; FF 2016 3679).
+[^41]: RS 172.010
+[^42]: Nouvelle expression selon le ch. I 2 de la LF du 15 déc. 2017 sur la transformation et l’extension des réseaux électriques, en vigueur depuis le 1er juin 2019 (RO 2019 1349; FF 2016 3679). Il n’a été tenu compte de cette modification que dans les dispositions mentionnées dans le RO.
+[^43]: RS 313.0
+[^44]: RS 711
+[^45]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er juin 2015 (RO 2015 1309; FF 2014 3833 3843).
+[^46]: Introduit par le ch. I de la LF du 17 mars 2017, en vigueur depuis le 1er oct. 2017 (RO 2017 4999; FF 2016 8081 8103).
+[^47]: RO 2007 3425
+[^48]: ACF du 27 juin 2007, O du 28 nov. 2007 (RO 2007 6827, 2008 45) et O du 14 mars 2008 (RO 2008 775)
+[^49]: Les mod. peuvent être consultées au RO 2007 3425.

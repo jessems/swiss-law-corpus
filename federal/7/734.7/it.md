@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2019-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20190601/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20190601-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2007-418-20210601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge<br>sull’approvvigionamento elettrico
 
 (LAEl)
 
-del 23 marzo 2007 (Stato 1° giugno 2019)
+del 23 marzo 2007 (Stato 1° giugno 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -122,11 +122,11 @@ I gestori di rete coordinano le loro attività. Essi sono tenuti in particolare 
 - c. approntare la necessaria capacità di incanalamento delle riserve;
 - d. elaborare requisiti tecnici e aziendali minimi per l’esercizio della rete. A tale proposito, essi tengono conto delle norme e raccomandazioni internazionali emanate da organizzazioni specializzate riconosciute.
 
-<sup>2</sup> I gestori di rete allestiscono piani pluriennali atti a garantire una rete sicura, performante ed efficiente.
+<sup>2</sup> ...[^15]
 
 <sup>3</sup> I gestori di rete informano con scadenza annuale la Commissione dell’energia elettrica (ElCom) in merito all’esercizio e al carico delle reti, nonché in merito ad avvenimenti straordinari.
 
-<sup>4</sup> Il Consiglio federale può prevedere facilitazioni per i gestori di piccole reti di distribuzione riguardo agli obblighi di cui ai capoversi 2 e 3.
+<sup>4</sup> Il Consiglio federale può prevedere facilitazioni per i gestori di piccole reti di distribuzione riguardo agli obblighi di cui al capoverso 3.[^16]
 
 <sup>5</sup> Il Consiglio federale può prevedere sanzioni per violazioni degli obblighi, inclusa l’esecuzione forzata dell’obbligazione.
 
@@ -153,7 +153,7 @@ Se è realizzato un utile sotto il profilo economico, gli eventuali indennizzi p
 - a. ridurre i costi di trasporto delle reti ad alta tensione;
 - b. potenziare o sviluppare le reti ad alta tensione.
 
-## Sezione 3:[^15] Sviluppo delle reti
+## Sezione 3:[^17] Sviluppo delle reti
 
 ###### Art. 9a Scenario di riferimento
 
@@ -185,7 +185,26 @@ Se è realizzato un utile sotto il profilo economico, gli eventuali indennizzi p
 
 <sup>2</sup> Essi coinvolgono adeguatamente nella pianificazione i Cantoni interessati e gli altri interessati.
 
-###### Art. 9d[^16]
+###### Art. 9d Piani pluriennali
+
+<sup>1</sup> Basandosi sullo scenario di riferimento e in funzione del fabbisogno supplementare per il proprio comprensorio, i gestori di rete allestiscono per le proprie reti con una tensione superiore a 36 kV un piano di sviluppo per un periodo di dieci anni (piano pluriennale). La società nazionale di rete sottopone il proprio piano pluriennale alla ElCom per verifica entro nove mesi dall’approvazione da parte del Consiglio federale dell’ultimo scenario di riferimento.
+
+<sup>2</sup>
+
+Il piano pluriennale che la società nazionale di rete è tenuta a sottoporre:
+
+- a. descrive i progetti previsti e illustra in che misura sono efficaci e appropriati in termini tecnici ed economici;
+- b. indica le misure di sviluppo della rete previste oltre il periodo di dieci anni da esso coperto.
+
+<sup>3</sup> Il Consiglio federale disciplina i dettagli.
+
+<sup>4</sup>
+
+La società nazionale di rete pubblica il proprio piano pluriennale verificato dalla ElCom a condizione che:
+
+- a. non sia messa in pericolo la sicurezza interna o esterna della Svizzera;
+- b. non siano pregiudicati gli interessi di politica estera o le relazioni internazionali della Svizzera;
+- c. non siano svelati segreti professionali, d’affari o di fabbricazione.
 
 ###### Art. 9e Informazione dell’opinione pubblica
 
@@ -239,7 +258,7 @@ L’accesso alla rete può essere negato, con motivazione scritta, entro dieci g
 Nell’attribuzione di capacità nella rete, hanno la precedenza, rispetto ad altre forniture, nell’ordine:
 
 - a. le forniture a consumatori finali secondo l’articolo 6 capoverso 1;
-- b.[^17] ...
+- b.[^18] ...
 - c. le forniture di energia elettrica a partire da energie rinnovabili, in particolare la forza idrica.
 
 ###### Art. 14 Corrispettivo per l’utilizzazione della rete
@@ -254,11 +273,11 @@ I tariffari:
 
 - a. devono presentare strutture semplici che riflettano i costi causati dai consumatori finali;
 - b. non devono dipendere dalla distanza fra punto di prelievo e punto di immissione;
-- c.[^18] devono fondarsi sul profilo dell’acquisto e nella rete di un gestore di rete devono essere unitari per livello di tensione e gruppo di clienti;
-- d.[^19] ...
-- e.[^20] devono tenere conto degli obiettivi di efficienza dell’infrastruttura di rete e dell’utilizzazione dell’energia elettrica.
+- c.[^19] devono fondarsi sul profilo dell’acquisto e nella rete di un gestore di rete devono essere unitari per livello di tensione e gruppo di clienti;
+- d.[^20] ...
+- e.[^21] devono tenere conto degli obiettivi di efficienza dell’infrastruttura di rete e dell’utilizzazione dell’energia elettrica.
 
-<sup>3bis</sup> Nel determinare il corrispettivo per l’utilizzazione della rete non possono essere presi in considerazione i costi fatturati individualmente dai gestori di rete.[^21]
+<sup>3bis</sup> Nel determinare il corrispettivo per l’utilizzazione della rete non possono essere presi in considerazione i costi fatturati individualmente dai gestori di rete.[^22]
 
 <sup>4</sup> I Cantoni adottano adeguati provvedimenti per armonizzare i divari sproporzionati dei tariffari sul loro territorio. Qualora tali provvedimenti non siano sufficienti, il Consiglio federale prende altri provvedimenti adeguati. Esso può in particolare ordinare l’istituzione di un fondo di compensazione con la partecipazione obbligatoria di tutti i gestori di rete. L’efficienza della gestione della rete deve permanere garantita. In caso di fusioni di gestori di rete vi è un termine di transizione di cinque anni.
 
@@ -266,7 +285,7 @@ I tariffari:
 
 ###### Art. 15 Costi di rete computabili
 
-<sup>1</sup> Per costi computabili si intendono i costi d’esercizio e i costi del capitale di una rete sicura, performante ed efficiente, nonché, eccezionalmente, i costi di misure innovative per reti intelligenti, sempre che queste reti abbiano le funzionalità stabilite dal Consiglio federale. Essi comprendono un utile d’esercizio adeguato.[^22]
+<sup>1</sup> Per costi computabili si intendono i costi d’esercizio e i costi del capitale di una rete sicura, performante ed efficiente, nonché, eccezionalmente, i costi di misure innovative per reti intelligenti, sempre che queste reti abbiano le funzionalità stabilite dal Consiglio federale. Essi comprendono un utile d’esercizio adeguato.[^23]
 
 <sup>2</sup>
 
@@ -274,9 +293,7 @@ Per costi d’esercizio si intendono i costi di prestazioni in relazione diretta
 
 - a. i costi di prestazioni di servizio relative al sistema;
 - b. i costi di manutenzione delle reti;
-- c. le rimunerazioni per la concessione di diritti e servitù connessi all’esercizio della rete.[^23]
-
-<sup>2</sup> Per costi d’esercizio si intendono i costi per le prestazioni in relazione diretta con la gestione delle reti, rispettivamente con i sistemi di misurazione intelligenti installati presso il consumatore finale.[^24] Vi rientrano in particolare i costi per le prestazioni di servizio relative al sistema e per la manutenzione delle reti.
+- c. le rimunerazioni per la concessione di diritti e servitù connessi all’esercizio della rete.[^24]
 
 <sup>3</sup>
 
@@ -420,18 +437,19 @@ In particolare, la società di rete:
 - c. ordina i provvedimenti necessari in caso di minaccia per l’esercizio stabile della rete. Disciplina i dettagli con i gestori delle centrali, i gestori di rete e gli altri partecipanti;
 - d. elabora procedure trasparenti e non discriminatorie per far fronte alle congestioni;
 - e. collabora con i gestori esteri delle reti di trasporto e rappresenta gli interessi della Svizzera nei relativi organismi;
-- f. e g.[^34] ...
-- h.[^35] fornisce all’UFE e ai Cantoni le informazioni necessarie alle attività di relazioni pubbliche conformemente all’articolo 9*e*e mette loro a disposizione la relativa documentazione.
+- f.[^34] partecipa alla pianificazione delle reti di trasporto europee e assicura, tenendo conto dello scenario di riferimento, che la rete di trasporto svizzera sia sufficientemente integrata a livello internazionale;
+- g.[^35] informa l’opinione pubblica sulle motivazioni e sullo stato dei progetti da essa gestiti conformemente al piano pluriennale, illustrandone l’importanza per l’approvvigionamento di energia elettrica in Svizzera;
+- h.[^36] fornisce all’UFE e ai Cantoni le informazioni necessarie alle attività di relazioni pubbliche conformemente all’articolo 9*e*e mette loro a disposizione la relativa documentazione.
 
 <sup>3</sup> Il Consiglio federale può obbligare il gestore della rete di trasporto a impiegare prioritariamente quale energia di regolazione elettricità generata da energia rinnovabile, in particolare dalla forza idrica.
 
-<sup>4</sup> Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del 20 giugno 1930[^36] sull’espropriazione non sono applicabili.
+<sup>4</sup> Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del 20 giugno 1930[^37] sull’espropriazione non sono applicabili.
 
-###### Art. 20a[^37] Controlli di sicurezza relativi alle persone
+###### Art. 20a[^38] Controlli di sicurezza relativi alle persone
 
 <sup>1</sup> Le persone incaricate presso la società nazionale di rete di svolgere compiti nell’ambito dei quali possono influenzare la sicurezza della rete di trasporto e il suo esercizio affidabile e performante devono sottoporsi regolarmente a un controllo di sicurezza relativo alle persone.
 
-<sup>2</sup> Il contenuto del controllo e la rilevazione dei dati sono retti dall’articolo 20 della legge federale del 21 marzo 1997[^38] sulle misure per la salvaguardia della sicurezza interna. I dati possono essere trattati.
+<sup>2</sup> Il contenuto del controllo e la rilevazione dei dati sono retti dall’articolo 20 della legge federale del 21 marzo 1997[^39] sulle misure per la salvaguardia della sicurezza interna. I dati possono essere trattati.
 
 <sup>3</sup> La società nazionale di rete dispone lo svolgimento del controllo. Il risultato, corredato da una breve motivazione, deve esserle comunicato.
 
@@ -445,7 +463,7 @@ In particolare, la società di rete:
 
 <sup>2</sup> La ElCom non soggiace a istruzioni del Consiglio federale e del Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni per quanto riguarda le sue decisioni. È indipendente dalle autorità amministrative. Dispone di una propria segreteria.
 
-<sup>3</sup> La ElCom può far capo all’UFE[^39] nell’esecuzione della presente legge e impartirgli istruzioni.
+<sup>3</sup> La ElCom può far capo all’UFE[^40] nell’esecuzione della presente legge e impartirgli istruzioni.
 
 <sup>4</sup> La ElCom emana un regolamento sulla propria organizzazione e gestione, il quale deve essere approvato dal Consiglio federale.
 
@@ -463,6 +481,8 @@ La ElCom è competente in particolare per:
 - b. verificare d’ufficio i tariffari e i corrispettivi per l’utilizzazione della rete, nonché le tariffe dell’energia elettrica. Sono fatti salvi i tributi e le prestazioni agli enti pubblici. Essa può decidere una diminuzione o vietare un aumento;
 - c. decidere dell’impiego delle entrate secondo l’articolo 17 capoverso 5.
 
+<sup>2bis</sup> La ElCom verifica il piano pluriennale sottoposto dalla società nazionale di rete, in particolare la necessità dei progetti previsti. Entro nove mesi dalla presentazione del piano comunica per scritto alla società nazionale di rete l’esito della verifica.[^41]
+
 <sup>3</sup> La ElCom osserva e sorveglia l’evoluzione dei mercati dell’energia elettrica in vista di assicurare un approvvigionamento sicuro e economicamente accettabile in tutte le regioni del Paese. A tal fine, verifica segnatamente lo stato e la manutenzione della rete di trasporto e accerta se gli investimenti della società nazionale di rete sono equilibrati a livello regionale.
 
 <sup>4</sup> Qualora si prospetti una notevole minaccia a medio o lungo termine per la sicurezza dell’approvvigionamento indigeno, la ElCom propone al Consiglio federale provvedimenti secondo l’articolo 9.
@@ -479,7 +499,7 @@ Le decisioni della ElCom sono impugnabili con ricorso al Tribunale amministrativ
 
 ###### Art. 24
 
-Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^40]sull’organizzazione del Governo e dell’Amministrazione,il Consiglio federale può concludere convenzioni internazionali che rientrano nel campo d’applicazione della presente legge.
+Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^42]sull’organizzazione del Governo e dell’Amministrazione,il Consiglio federale può concludere convenzioni internazionali che rientrano nel campo d’applicazione della presente legge.
 
 # Capitolo 6: Obbligo d’informare, segreto d’ufficio e di affari, tassa di vigilanza
 
@@ -487,7 +507,7 @@ Fatto salvo l’articolo 7*a* capoverso 2 della legge del 21 marzo 1997[^40]sull
 
 <sup>1</sup> Le imprese del settore dell’energia elettrica sono tenute a fornire alle autorità competenti le informazioni necessarie all’esecuzione della presente legge e a mettere a loro disposizione i documenti necessari.
 
-<sup>2</sup> I servizi amministrativi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della ElCom e dell’UFE[^41] e a mettere a loro disposizione i documenti necessari.
+<sup>2</sup> I servizi amministrativi della Confederazione e dei Cantoni sono tenuti a collaborare agli accertamenti della ElCom e dell’UFE[^43] e a mettere a loro disposizione i documenti necessari.
 
 ###### Art. 26 Segreto d’ufficio e di affari
 
@@ -523,7 +543,7 @@ A copertura dei costi necessari inerenti alla collaborazione della ElCom e dell�
 
 <sup>2</sup> In caso di infrazione colposa, la pena è della multa fino a 20 000 franchi.
 
-<sup>3</sup> L’UFE persegue e giudica le infrazioni secondo la legge federale del 22 marzo 1974[^42] sul diritto penale amministrativo.
+<sup>3</sup> L’UFE persegue e giudica le infrazioni secondo la legge federale del 22 marzo 1974[^44] sul diritto penale amministrativo.
 
 # Capitolo 8: Disposizioni finali
 
@@ -555,17 +575,17 @@ Durante due anni a decorrere dall’entrata in vigore della presente legge, le e
 
 <sup>4</sup> Al più tardi cinque anni dopo l’entrata in vigore della presente legge, le imprese d’approvvigionamento elettrico trasferiscono alla società nazionale di rete la rete di trasporto a livello nazionale. In compenso vengono loro attribuite azioni della società di rete ed eventualmente altri diritti. Le diminuzioni di valore superiori sono compensate dalla società nazionale di rete.
 
-<sup>5</sup> Se le imprese d’approvvigionamento elettrico non adempiono il loro obbligo secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale del 20 giugno 1930[^43] sull’espropriazione non sono applicabili.
+<sup>5</sup> Se le imprese d’approvvigionamento elettrico non adempiono il loro obbligo secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale del 20 giugno 1930[^45] sull’espropriazione non sono applicabili.
 
 <sup>6</sup> Le ristrutturazioni necessarie secondo i capoversi 1 e 4 sono esenti da qualsiasi imposta diretta e indiretta federale, cantonale e comunale.
 
-###### Art. 33a[^44] Disposizione transitoria della modifica del 12 dicembre 2014
+###### Art. 33a[^46] Disposizione transitoria della modifica del 12 dicembre 2014
 
 L’imputazione dei costi per l’energia di compensazione effettuata secondo il diritto anteriore mantiene la sua validità.
 
-###### Art. 33b[^45] Disposizione transitoria della modifica del 17 marzo 2017
+###### Art. 33b[^47] Disposizione transitoria della modifica del 17 marzo 2017
 
-<sup>1</sup> Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente articolo 17 capoverso 2[^46] e pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2017 sono valutate secondo il diritto anteriore.
+<sup>1</sup> Le domande volte a ottenere una priorità nella rete di trasporto transfrontaliera per forniture di cui all’articolo 13 capoverso 3 presentate secondo il previgente articolo 17 capoverso 2[^48] e pendenti al momento dell’entrata in vigore della modifica del 17 marzo 2017 sono valutate secondo il diritto anteriore.
 
 <sup>2</sup> I ricorsi contro le decisioni relative alle domande di cui al capoverso 1 sono parimenti valutati secondo il diritto anteriore.
 
@@ -579,7 +599,7 @@ L’imputazione dei costi per l’energia di compensazione effettuata secondo il
 
 <sup>3</sup> Gli articoli 7 e 13 capoverso 3 lettera b saranno messi in vigore cinque anni dopo l’entrata in vigore della presente legge mediante un decreto federale sottostante a referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 13 capoverso 3 lettera a e 29 capoverso 1 lettera a.
 
-Data dell’entrata in vigore:[^47] 1° gennaio 2008<br>Art. 21 e 22: 15 luglio 2007<br>N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008<br>N. 2 dell’all. (art. 7*a* cpv. 2 e 3): 1° maggio 2008<br>Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009<br>Art. 7 e 13 cpv. 3 lett. b: ulteriormente
+Data dell’entrata in vigore:[^49] 1° gennaio 2008<br>Art. 21 e 22: 15 luglio 2007<br>N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008<br>N. 2 dell’all. (art. 7*a* cpv. 2 e 3): 1° maggio 2008<br>Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009<br>Art. 7 e 13 cpv. 3 lett. b: ulteriormente
 
 Allegato
 
@@ -589,7 +609,7 @@ Allegato
 
 Le leggi qui appresso sono modificate come segue:
 
-…[^48]
+…[^50]
 
 [^1]: RS 101
 [^2]: FF 2005 1447
@@ -605,16 +625,16 @@ Le leggi qui appresso sono modificate come segue:
 [^12]: RS 730.0
 [^13]: Introdotto dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 [^14]: Non ancora in vigore (RU 2017 6839, 2018 1811).
-[^15]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^16]: In vigore dal 1° giu. 2021.
-[^17]: Non ancora in vigore.
-[^18]: Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^19]: Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
-[^20]: Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^21]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
-[^22]: Nuovo testo giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^15]: Abrogato dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, con effetto dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^16]: Nuovo testo giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^17]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019, art. 9d in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^18]: Non ancora in vigore.
+[^19]: Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^20]: Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
+[^21]: Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^22]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
 [^23]: Nuovo testo giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^24]: Nuovo testo giusta il n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^24]: Nuovo testo giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^25]: RS 734.0
 [^26]: Introdotto dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^27]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
@@ -624,18 +644,20 @@ Le leggi qui appresso sono modificate come segue:
 [^31]: Introdotta dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia (RU 2017 6839; FF 2013 6489). Nuovo testo giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
 [^32]: RS 235.1
 [^33]: Nuovo testo giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^34]: In vigore dal 1° giu. 2021 (RU 2019 1349).
-[^35]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^36]: RS 711
-[^37]: Introdotto dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^38]: RS 120
-[^39]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
-[^40]: RS 172.010
-[^41]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^42]: RS 313.0
-[^43]: RS 711
-[^44]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
-[^45]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427 7449).
-[^46]: RU 2007 3425
-[^47]: DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008 (RU 2008 775).
-[^48]: Le mod. possono essere consultate alla RU 2007 3425.
+[^34]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^35]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^36]: Introdotta dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^37]: RS 711
+[^38]: Introdotto dal n. II 9 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^39]: RS 120
+[^40]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393).
+[^41]: Introdotto dal n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2021 (RU 2019 1349; FF 2016 3393).
+[^42]: RS 172.010
+[^43]: Nuova espr. giusta il n. I 2 della LF del 15 dic. 2017 sulla trasformazione e l’ampliamento delle reti elettriche, in vigore dal 1° giu. 2019 (RU 2019 1349; FF 2016 3393). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^44]: RS 313.0
+[^45]: RS 711
+[^46]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309; FF 2014 3395 3405).
+[^47]: Introdotto dal n. I della LF del 17 mar. 2017, in vigore dal 1° ott. 2017 (RU 2017 4999; FF 2016 7427 7449).
+[^48]: RU 2007 3425
+[^49]: DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008 (RU 2008 775).
+[^50]: Le mod. possono essere consultate alla RU 2007 3425.
