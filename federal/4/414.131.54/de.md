@@ -4,8 +4,8 @@ sr: "414.131.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/728"
 title: "Verordnung der ETH Zürich vom 14. November 2017 über die Zulassungsbeschränkungen für den Bachelor-Studiengang Humanmedizin an der ETH Zürich (Zulassungsbeschränkungsverordnung Medizin der ETH Zürich)"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20180101/de/xml/fedlex-data-admin-ch-eli-cc-2017-728-20180101-de-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2017-728-20210601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung der ETH Zürich<br>über die Zulassungsbeschränkungen für den Bache
 
 (Zulassungsbeschränkungsverordnung Medizin der ETH Zürich)
 
-vom 14. November 2017 (Stand am 1. Januar 2018)
+vom 14. November 2017 (Stand am 1. Juni 2021)
 
 Die Schulleitung der ETH Zürich (Schulleitung),
 
@@ -31,46 +31,43 @@ Wo diese Verordnung keine besondere Bestimmungen enthält, gilt für die Zulassu
 
 # 2. Abschnitt: Generelle Zulassungsvoraussetzungen und -hindernisse
 
-###### Art. 2 Grundsätzlich zugelassene Ausländerinnen und Ausländer
+###### Art. 2[^4] Grundsätzlich zugelassene Ausländerinnen und Ausländer
 
 <sup>1</sup>
 
 Studienanwärterinnen und -anwärter mit ausländischer Staatsangehörigkeit können nur dann zum Bachelor-Studiengang Humanmedizin und damit zum Eignungstest nach Artikel 8 zugelassen werden, wenn sie einer der folgenden Kategorien angehören:
 
 - a. Staatsangehörige des Fürstentums Liechtenstein;
-- b. in der Schweiz oder im Fürstentum Liechtenstein niedergelassene Ausländerinnen und Ausländer;
+- b. Personen, die in der Schweiz oder im Fürstentum Liechtenstein niedergelassen sind;
 - c.
-  Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz:
-  - 1. deren Eltern in der Schweiz niedergelassen sind,
-  - 2. die mit einer Schweizerin oder einem Schweizer verheiratet sind,
-  - 3. deren Ehegatten seit mindestens fünf Jahren in der Schweiz niedergelassen oder seit mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind,
-  - 4. die seit mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind,
-  - 5. deren Eltern seit mindestens fünf Jahren im Besitz einer schweizerischen Arbeitsbewilligung sind, oder
-  - 6. die einen der Vorbildungsausweise nach Artikel 23 Absatz 1 Buchstaben a–b<sup>bis</sup> der Zulassungsverordnung ETH Zürich vom 30. November 2010[^4] besitzen;
-- d. Staatsangehörige eines Mitgliedstaates der Europäischen Union, von Island und Norwegen, die in der Schweiz eine Aufenthaltsbewilligung EU/EFTA mit dem Vermerk «Erwerbstätigkeit» besitzen und eine mindestens einjährige berufliche Tätigkeit in einem Medizinalberuf nach Artikel 2 des Medizinalberufegesetzes vom 23. Juni 2006[^5] nachweisen können;
-- e. Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen und Liechtenstein, wenn sie in der Schweiz eine Aufenthaltsbewilligung als Familienmitglied eines Bürgers oder einer Bürgerin der EU/EFTA besitzen;
-- f. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen;
-- g. von der Schweiz anerkannte Flüchtlinge.
-
-<sup>2</sup> Die Ausländerinnen und Ausländer nach Absatz 1 Buchstaben a–f müssen spätestens am letzten Tag der von der Rektorenkonferenz der schweizerischen Hochschulen festgelegten Anmeldefrist für das Medizinstudium[^6] im Besitz der Dokumente über ihren Aufenthaltsstatus bzw. ihre Staatsangehörigkeit sein, auf denen ihre Zugangsberechtigung zum Medizinstudium beruht.
-
-<sup>3</sup>
-
-Wer als Flüchtling nach Absatz 1 Buchstabe g zugelassen werden will, muss:
-
-- a. spätestens am letzten Tag der von der Rektorenkonferenz der schweizerischen Hochschulen festgelegten Anmeldefrist für das Medizinstudium[^7] in der Schweiz ein Asylgesuch gestellt haben; und
-- b. im Falle einer Zuteilung eines Studienplatzes an der ETH Zürich spätestens am Freitag der zweiten Woche des ersten Semesters[^8] als Flüchtling anerkannt sein.
+  Personen mit zivilrechtlichem Wohnsitz in der Schweiz:
+  - 1. die mit einer Schweizerin oder einem Schweizer verheiratet oder eine eingetragene Partnerschaft eingegangen sind,
+  - 2.
+    deren Ehefrau, Ehemann, eingetragene Partnerin oder eigetragener Partner:
+    - – in der Schweiz niedergelassen ist oder
+    - – seit mindestens fünf Jahren Wohnsitz in der Schweiz hat und ununterbrochen eine Aufenthaltsbewilligung mit dem Hauptaufenthaltszweck «Erwerbstätigkeit» besitzt,
+  - 3. die seit mindestens fünf Jahren ununterbrochen in der Schweiz eine Aufenthaltsbewilligung mit dem Hauptaufenthaltszweck «Erwerbstätigkeit» besitzen, oder
+  - 4. die einen der Vorbildungsausweise nach Artikel 23 Absatz 1 Buchstaben a–b<sup>bis</sup> der Zulassungsverordnung ETH Zürich vom 30. November 2010[^5] besitzen;
+- d.
+  Personen, die seit mindestens zwei Jahren zivilrechtlichen Wohnsitz in der Schweiz haben und deren Eltern:
+  - 1. in der Schweiz niedergelassen sind, oder
+  - 2. seit mindestens fünf Jahren Wohnsitz in der Schweiz haben und ununterbrochen eine Aufenthaltsbewilligung mit dem Hauptaufenthaltszweck «Erwerbstätigkeit» besitzen;
+- e. Staatsangehörige eines Mitgliedstaates der Europäischen Union, von Island oder Norwegen, die in der Schweiz eine Aufenthaltsbewilligung EU/EFTA mit dem Vermerk «Erwerbstätigkeit» besitzen und eine mindestens einjährige berufliche Tätigkeit in einem Medizinalberuf nach Artikel 2 des Medizinalberufegesetzes vom 23. Juni 2006[^6] nachweisen können;
+- f. Kinder, ungeachtet ihrer Staatsangehörigkeit, von Staatsangehörigen eines Mitgliedstaates der Europäischen Union, von Island, Norwegen oder des Fürstentums Liechtenstein, wenn sie in der Schweiz eine Aufenthaltsbewilligung mit dem Vermerk «Familiennachzug» als Familienmitglied einer Bürgerin oder eines Bürgers der EU/EFTA besitzen;
+- g. Kinder, deren Eltern in der Schweiz Diplomatenstatus geniessen und die eine Legitimationskarte des Eidgenössischen Departements für auswärtige Angelegenheiten des Typs «B», «C» oder «D blau» besitzen;
+- h. Flüchtlinge, die von der Schweiz anerkannt sind.
+- [tab] <sup>2</sup> Die Dokumente nach Absatz 1, die den rechtlichen Status für die Zugangsberechtigung zum Medizinstudium belegen, müssen spätestens bis zum letzten Tag der Anmeldefrist für das Medizinstudium (Art. 6 Abs. 1) vorgelegt werden. Gegebenenfalls müssen auch die Mindestdauern nach Absatz 1 Buchstabe c, d oder e bis zu diesem Datum erfüllt sein.
 
 ###### Art. 3 Erforderliche Vorbildungsausweise
 
-Die Anmeldung zum Medizinstudium und damit die Zulassung zum Eignungstest nach Artikel 8 ist nur möglich für Studienanwärterinnen und -anwärter, die einen der folgenden Vorbildungsausweise besitzen:
+Die Zulassung zum Bachelor-Studiengang Humanmedizin ist nur möglich für Studienanwärterinnen und -anwärter, die einen der folgenden Vorbildungsausweise besitzen:[^7]
 
-- a. einen schweizerischen Vorbildungsausweis nach Artikel 23 Absatz 1 Buchstaben a–d und f der Zulassungsverordnung ETH Zürich vom 30. November 2010[^9];
+- a. einen schweizerischen Vorbildungsausweis nach Artikel 23 Absatz 1 Buchstaben a–d und f der Zulassungsverordnung ETH Zürich vom 30. November 2010[^8];
 - b. einen ausländischen gymnasialen Vorbildungsausweis, der die prüfungsfreie Zulassung zum Bachelor-Studium an der ETH Zürich nach den Artikeln 24 und 25 der Zulassungsverordnung ETH Zürich ermöglicht, gegebenenfalls in Verbindung mit dem Zeugnis über die bestandene reduzierte Aufnahmeprüfung an der ETH Zürich nach Artikel 28 der Zulassungsverordnung ETH Zürich.
 
 ###### Art. 4 Zulassungshindernis Aufnahmeprüfung
 
-Die Zulassung zum Bachelor-Studiengang Humanmedizin ist ausgeschlossen für Personen, die für die Zulassung zum Bachelor-Studium an der ETH Zürich:
+Die Zulassung zum Eignungstest nach Artikel 8 und damit zum Bachelor-Studien-gang Humanmedizin ist ausgeschlossen für Personen, die für die Zulassung zum Bachelor-Studium an der ETH Zürich:[^9]
 
 - a. die umfassende Aufnahmeprüfung nach Artikel 29 der Zulassungsverordnung ETH Zürich vom 30. November 2010[^10] bestehen müssen; oder
 - b. die reduzierte Aufnahmeprüfung an der ETH Zürich bestehen müssen, diese jedoch bis am letzten Tag der von der Rektorenkonferenz der schweizerischen Hochschulen festgelegten Anmeldefrist für das Medizinstudium[^11] noch nicht bestanden haben.
@@ -87,13 +84,7 @@ Die Zulassung zum Bachelor-Studiengang Humanmedizin ist ausgeschlossen für Pers
 
 <sup>2</sup> Nicht frist- oder formgerecht eingereichte Anmeldungen werden nicht berücksichtigt.
 
-###### Art. 7 Einreichung der Vorbildungsausweise
-
-<sup>1</sup> Schweizerische Vorbildungsausweise müssen bis spätestens am Freitag der zweiten Woche des ersten Semesters[^13] eingereicht werden.
-
-<sup>2</sup> Ausländische Vorbildungsausweise müssen – gegebenenfalls zusammen mit dem Zeugnis über die bestandene reduzierte Aufnahmeprüfung an der ETH Zürich – spätestens am letzten Tag der von der Rektorenkonferenz der schweizerischen Hochschulen festgelegten Anmeldefrist[^14] für das Medizinstudium eingereicht werden.
-
-<sup>3</sup> Ein allfälliger Sprachnachweis für Deutsch muss bis spätestens am Freitag vor Beginn des ersten Semesters[^15] nachgereicht werden.
+###### Art. 7[^13]
 
 ###### Art. 8 Pflicht zur Teilnahme am Eignungstest
 
@@ -101,11 +92,11 @@ Wer sich zum Bachelor-Studiengang Humanmedizin angemeldet hat, muss sich einem T
 
 ###### Art. 9 Organisation und Durchführung des Eignungstests
 
-Organisation und Durchführung des Eignungstests richten sich nach dem von der Rektorenkonferenz der schweizerischen Hochschulen festgelegten Verfahren[^16].
+Organisation und Durchführung des Eignungstests richten sich nach dem von der Rektorenkonferenz der schweizerischen Hochschulen festgelegten Verfahren[^14].
 
 ###### Art. 10 Gebühr für den Eignungstest
 
-<sup>1</sup> Für den Eignungstest wird eine Gebühr gemäss der Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^17] erhoben.
+<sup>1</sup> Für den Eignungstest wird eine Gebühr gemäss der Gebührenverordnung ETH-Bereich vom 31. Mai 1995[^15] erhoben.
 
 <sup>2</sup> Wer die Gebühr nicht bis zum festgesetzten Termin bezahlt, wird nicht zum Eignungstest zugelassen. Die entsprechende Anmeldung gilt in diesem Fall als zurückgezogen.
 
@@ -159,13 +150,13 @@ Ein Wiedereintritt in den Bachelor-Studiengang Humanmedizin an der ETH Zürich i
 - a. die Basisprüfung im Bachelor-Studiengang Humanmedizin bestanden ist;
 - b. Studienplätze vorhanden sind;
 - c. kein Ausschluss nach Artikel 5 vorliegt; und
-- d. die weiteren einschlägigen Bestimmungen der Zulassungsverordnung ETH Zürich vom 30. November 2010[^18] erfüllt sind.
+- d. die weiteren einschlägigen Bestimmungen der Zulassungsverordnung ETH Zürich vom 30. November 2010[^16] erfüllt sind.
 
 ###### Art. 17 Studiengangwechsel
 
 <sup>1</sup> Wer aus einem Studiengang der ETH Zürich in den Bachelor-Studiengang Humanmedizin wechseln will, muss sich dem gesamten Zulassungsverfahren gemäss dieser Verordnung unterziehen. Die Artikel 2–5 gelten auch für diese Fälle.
 
-<sup>2</sup> Für einen Wechsel aus dem Bachelor-Studiengang Humanmedizin in einen anderen Studiengang der ETH Zürich gelten die einschlägigen Bestimmungen der Zulassungsverordnung ETH Zürich vom 30. November 2010[^19].
+<sup>2</sup> Für einen Wechsel aus dem Bachelor-Studiengang Humanmedizin in einen anderen Studiengang der ETH Zürich gelten die einschlägigen Bestimmungen der Zulassungsverordnung ETH Zürich vom 30. November 2010[^17].
 
 ###### Art. 18 Wechsel der Hochschule
 
@@ -175,7 +166,7 @@ Wer aus einer anderen Hochschule in den Bachelor-Studiengang Humanmedizin an der
 
 ###### Art. 19
 
-<sup>1</sup> Für Inhaberinnen und Inhaber eines Bachelor-Diploms in Medizin der ETH Zürich ist gewährleistet, dass sie einen Studienplatz im Master-Studium Humanmedizin an einer Universität zugeteilt erhalten, mit der die ETH Zürich Übernahmevereinbarungen[^20] abgeschlossen hat. Es besteht kein Anspruch auf einen Studienplatz an einer bestimmten Universität.
+<sup>1</sup> Für Inhaberinnen und Inhaber eines Bachelor-Diploms in Medizin der ETH Zürich ist gewährleistet, dass sie einen Studienplatz im Master-Studium Humanmedizin an einer Universität zugeteilt erhalten, mit der die ETH Zürich Übernahmevereinbarungen[^18] abgeschlossen hat. Es besteht kein Anspruch auf einen Studienplatz an einer bestimmten Universität.
 
 <sup>2</sup> Die Modalitäten für das Gesuch um Zulassung zum Master-Studium Humanmedizin und das Zuteilungsverfahren werden im Studienreglement für den Bachelor-Studiengang Humanmedizin geregelt.
 
@@ -183,7 +174,7 @@ Wer aus einer anderen Hochschule in den Bachelor-Studiengang Humanmedizin an der
 
 ###### Art. 20 Aufhebung eines anderen Erlasses
 
-Die Zulassungsbeschränkungsverordnung Medizin ETH Zürich vom 1. November 2016[^21] wird aufgehoben.
+Die Zulassungsbeschränkungsverordnung Medizin ETH Zürich vom 1. November 2016[^19] wird aufgehoben.
 
 ###### Art. 21 Inkrafttreten und Geltungsdauer
 
@@ -192,21 +183,19 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft und gilt bis zum 31. Januar 20
 [^1]: SR 414.110
 [^2]: BBl 2017 138
 [^3]: SR 414.131.52
-[^4]: SR 414.131.52
-[^5]: SR 811.11
-[^6]: www.swissuniversities.ch > Services > Anmeldung zum Medizinstudium
-[^7]: www.swissuniversities.ch > Services > Anmeldung zum Medizinstudium
-[^8]: Die zweite Woche des ersten Semesters ist Kalenderwoche 39.
-[^9]: SR 414.131.52
+[^4]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 15. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 237).
+[^5]: SR 414.131.52
+[^6]: SR 811.11
+[^7]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 15. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 237).
+[^8]: SR 414.131.52
+[^9]: Fassung gemäss Ziff. I der V der Schulleitung der ETH Zürich vom 15. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 237).
 [^10]: SR 414.131.52
 [^11]: www.swissuniversities.ch > Services > Anmeldung zum Medizinstudium
 [^12]: www.swissuniversities.ch > Services > Anmeldung zum Medizinstudium
-[^13]: Die zweite Woche des ersten Semesters ist Kalenderwoche 39.
+[^13]: Aufgehoben durch Ziff. I der V der Schulleitung der ETH Zürich vom 15. April 2021, mit Wirkung seit 1. Juni 2021 (AS 2021 237).
 [^14]: www.swissuniversities.ch > Services > Anmeldung zum Medizinstudium
-[^15]: Es handelt sich um den Freitag von Kalenderwoche 37.
-[^16]: www.swissuniversities.ch > Services > Anmeldung zum Medizinstudium
-[^17]: SR 414.131.7
-[^18]: SR 414.131.52
-[^19]: SR 414.131.52
-[^20]: Eine Liste der Universitäten, mit denen die ETH Zürich solche Übernahmevereinbarungen abgeschlossen hat, ist zu finden unter www.hest.ethz.ch > Studium > Humanmedizin > Master.
-[^21]: Nicht in der AS publiziert.
+[^15]: SR 414.131.7
+[^16]: SR 414.131.52
+[^17]: SR 414.131.52
+[^18]: Eine Liste der Universitäten, mit denen die ETH Zürich solche Übernahmevereinbarungen abgeschlossen hat, ist zu finden unter www.hest.ethz.ch > Studium > Humanmedizin > Master.
+[^19]: Nicht in der AS publiziert.
