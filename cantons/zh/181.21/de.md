@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.21"
 title: "Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192119/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/214982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22241"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ gestützt auf Art. 212 der Kirchenordnung der Evangelisch-reformierten Landeskir
 beschliesst:
 
 1. Abschnitt: Konstituierung
-§ 1.6 1 Die Kirchensynode versammelt sich nach ihrer Gesamt- Konstituierende
+§ 1.7 1 Die Kirchensynode versammelt sich nach ihrer Gesamt- Konstituierende
 erneuerung auf Einladung des amtierenden Büros der Kirchensynode Versammlung
 a. Einladung
 zur Konstituierung.
@@ -45,7 +45,7 @@ durch Namensaufruf erwahrt die Kirchensynode aufgrund des Antrags Erneuerungswah
 und Berichts des Kirchenrates die Gesamterneuerungswahl der Kirchensynode.
 2 Ein Mitglied, dessen Wahl angefochten ist, hat sich bei der Behandlung der Wahleinsprache in den Ausstand zu begeben.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 1
 
@@ -111,19 +111,20 @@ Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 § 11. 1 Die Kirchensynode wird von ihrer Präsidentin oder ihrem Einladung
 Präsidenten zu den Versammlungen eingeladen, unter gleichzeitiger
 Mitteilung an den Kirchenrat. Mitglieder, deren Wahl bestritten ist,
-werden ebenfalls eingeladen.6
+werden ebenfalls eingeladen.7
 2 In der Einladung werden die zu behandelnden Geschäfte möglichst vollständig aufgeführt.
 3 Die Einladung sowie die für die Kirchensynode bestimmten Anträge und Berichte des Kirchenrates werden den Mitgliedern der Kirchensynode spätestens vier Wochen vor der Versammlung elektronisch
-zur Einsichtnahme bereitgestellt. Ist dies bei einem Geschäft nicht möglich, so wird dessen Behandlung auf eine spätere Versammlung verschoben, wenn 20 Mitglieder einen hierauf gerichteten Antrag unterstützen.9
-§ 11 a.9 1 Die Einladung, die Anträge und Berichte des Kirchen- Bereitstellung
+zur Einsichtnahme bereitgestellt. Ist dies bei einem Geschäft nicht möglich, so wird dessen Behandlung auf eine spätere Versammlung verschoben, wenn 20 Mitglieder einen hierauf gerichteten Antrag unterstützen.10
+§ 11 a.10 1 Die Einladung, die Anträge und Berichte des Kirchen- Bereitstellung
 rates sowie weitere Unterlagen werden den Mitgliedern der Kirchen- und Zustellung
 von Unterlagen
 synode elektronisch zur Einsichtnahme bereitgestellt.
 2 Das Büro der Kirchensynode kann die Zustellung von Unterlagen
 in gedruckter Form anordnen.
-3 Die Mitglieder der Kirchensynode können beim Sekretariat der
-Kirchensynode die Zustellung der Einladung und sowie der Anträge und
-Berichte des Kirchenrates in gedruckter Form verlangen. Für jede Amtsdauer ist ein neues Begehren zu stellen.
+3 Die Mitglieder der Kirchensynode können beim Parlamentsdienst
+die Zustellung der Einladung und sowie der Anträge und Berichte des
+Kirchenrates in gedruckter Form verlangen. Für jede Amtsdauer ist ein
+neues Begehren zu stellen.14
 4 Massgebend für die Einhaltung von Fristen ist das Datum der elektronischen Bereitstellung.
 5 Werden die Einladung, die Anträge und Berichte des Kirchenrates
 sowie weitere Unterlagen auch in gedruckter Form zugestellt, so ist die
@@ -141,7 +142,7 @@ und deren Reihenfolge zum Beschluss vor.
 3 Den seit der letzten Versammlung verstorbenen Mitgliedern wird
 ein kurzer Nachruf gewidmet.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 3
 
@@ -151,10 +152,11 @@ Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 Teilnahmepflicht, Entschuldigungen
 
-§ 14.6 1 Die Mitglieder der Kirchensynode sind verpflichtet, an
+§ 14.7 1 Die Mitglieder der Kirchensynode sind verpflichtet, an
 allen Versammlungen von der Eröffnung bis zum Schluss teilzunehmen.
 2 Sie entschuldigen sich im Verhinderungsfall bis spätestens drei
-Tage nach der Versammlung unter Angabe der Gründe bei der 2. Sekretärin oder beim 2. Sekretär der Kirchensynode schriftlich.
+Tage nach der Versammlung unter Angabe der Gründe schriftlich bei
+der vom Büro der Kirchensynode bezeichneten Stelle.14
 3 Mitglieder, die wiederholt ohne Entschuldigung fernbleiben, zu
 spät zur Sitzung erscheinen oder diese vorzeitig verlassen, werden vom
 Büro schriftlich ermahnt.
@@ -234,7 +236,7 @@ sen. Im Rathaus in Zürich steht ihnen die Tribüne zur Verfügung.
 des Beifalls oder der Missbilligung. Die Präsidentin oder der Präsident
 der Kirchensynode ist befugt, Zuwiderhandelnde aus dem Versammlungssaal wegzuweisen.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 5
 
@@ -251,7 +253,7 @@ a. Stellung
 
 § 23. 1 Die Leitung der Kirchensynode obliegt dem Büro. Es vertritt die Kirchensynode nach aussen.
 2 Der Kirchenrat teilt dem Büro im Blick auf die Planung der einzelnen Synodeversammlungen mindestens drei Monate im Voraus mit,
-welche Geschäfte er der Kirchensynode in der betreffenden Versammlung unterbreiten will. Ausnahmen bewilligt das Büro.6
+welche Geschäfte er der Kirchensynode in der betreffenden Versammlung unterbreiten will. Ausnahmen bewilligt das Büro.7
 
 b. Zusammensetzung
 
@@ -263,7 +265,8 @@ d. den Fraktionsvorsitzenden.
 2 Die Fraktionsvorsitzenden können sich im Verhinderungsfall durch
 ein Mitglied ihrer Fraktion vertreten lassen.
 3 Für die Sitzungen des Büros gelten §§ 18, 46–51, 88–96, 99–106
-und 111 sinngemäss.
+und 111 sinngemäss. Eine Vertretung des Parlamentsdienstes nimmt
+an den Sitzungen des Büros mit beratender Stimme teil.14
 
 c. Präsidentin,
 Präsident
@@ -285,9 +288,7 @@ bezeichnet die Versammlung aus ihren Reihen eine Stellvertretung.
 e. Sekretärinnen
 und Sekretäre
 
-§ 27. 1 Die Sekretärinnen und Sekretäre der Kirchensynode sind
-zuständig für die Protokollführung in Kirchensynode und Büro sowie
-für entsprechende Ausfertigungen.
+§ 27.14 1 Die Sekretärinnen und Sekretäre der Kirchensynode nehmen die ihnen gemäss dieser Geschäftsordnung zugewiesenen Aufgaben wahr.
 
 6
 
@@ -295,24 +296,49 @@ Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
 
-2 Die Präsidentin oder der Präsident der Kirchensynode, bei Verhinderung eine Vizepräsidentin oder ein Vizepräsident, unterzeichnet
-zusammen mit einer Sekretärin oder einem Sekretär die von der Kirchensynode ausgehenden Schriftstücke.
+2 Sie sind zuständig für die Protokollführung in Kirchensynode und
+Büro sowie für entsprechende Ausfertigungen, sofern diese Aufgaben
+nicht vom Parlamentsdienst oder anderweitig durch die vom Büro der
+Kirchensynode bezeichneten Personen oder Stellen wahrgenommen
+werden.
 
-§ 28. Wird die Protokollführung in der Kirchensynode und im ProtokollBüro nicht durch die Sekretärinnen und Sekretäre der Kirchensynode führung
-wahrgenommen, so kann das Büro hiefür Mitglieder der Kirchensynode,
-sonst geeignete Personen oder, nach Rücksprache mit dem Kirchenrat,
-Angestellte der Gesamtkirchlichen Dienste beiziehen.
+§ 28.14 Die Präsidentin oder der Präsident der Kirchensynode, bei f. ZeichnungsVerhinderung eine Vizepräsidentin oder ein Vizepräsident, unterzeich- befugnis
+net zusammen mit einer Sekretärin oder einem Sekretär die von der
+Kirchensynode ausgehenden Schriftstücke.
+§ 28 a.13 1 Die Kirchensynode verfügt über einen Parlamentsdienst. ParlamentsEr ist Anlauf-, Informations- und Koordinationsstelle der Kirchensyn- dienst
+ode. Er unterstützt das Büro sowie die Kommissionen der Kirchensynode in ihrer Tätigkeit und nimmt die ihm gemäss dieser Geschäftsordnung und vom Büro der Kirchensynode zugewiesenen Aufgaben
+wahr.
+2 Der Parlamentsdienst untersteht der Leitung der Präsidentin oder
+des Präsidenten der Kirchensynode. Anstellungsinstanz gemäss § 6 der
+Personalverordnung der Evangelisch-reformierten Landeskirche des
+Kantons Zürich vom 11. Mai 20105 ist das Büro der Kirchensynode.
+3 Die Angestellten des Parlamentsdienstes unterstehen dem Personalrecht der Landeskirche. Der Personaldienst der Landeskirche besorgt
+die Personaladministration.
+4 Mit Zustimmung der Kirchenratsschreiberin oder des Kirchenratsschreibers steht die Kirchenratskanzlei dem Büro der Kirchensynode
+zur Verfügung, insbesondere für die Stellvertretung bei Unfall oder
+Krankheit von Angestellten des Parlamentsdienstes.
 § 29. Das Büro regelt den Weibeldienst.
 
 Weibeldienst
 
 4. Abschnitt: Protokoll
-§ 29 a.8 1 In jeder Versammlung wird ein Beschlussprotokoll ge- Beschlussprotokoll
+§ 29 a.9 1 In jeder Versammlung wird ein Beschlussprotokoll ge- Beschlussprotokoll
 führt.
 2 Das Beschlussprotokoll enthält die Inhalte gemäss § 30 lit. c, e und f.
 3 Es wird von der Präsidentin oder vom Präsidenten der Kirchensynode genehmigt und binnen fünf Tagen nach der Versammlung elektronisch veröffentlicht.
+
+1. 7. 21 - 113
+
+7
+
+181.21
+
+Geschäftsordnung der Evangelisch-reformierten Kirchensynode
+
+Versammlungsprotokoll14
+a. Inhalt
+
 § 30. Das Protokoll enthält in zweckmässiger Reihenfolge:
-Inhalt
 a. ein Verzeichnis der behandelten Geschäfte,
 b. die Zahl der anwesenden und die Namen der abwesenden Mitglieder der Kirchensynode,
 c. die einzelnen Geschäfte,
@@ -322,25 +348,19 @@ f. bei der Ermittlung von Wahl- und Abstimmungsergebnissen die
 Anzahl der befürwortenden und ablehnenden Stimmen sowie die
 Zahl der Stimmenthaltungen,
 g. allfällige Disziplinarmassnahmen.
-§ 31.6 1 Das Büro genehmigt das Protokoll jeder Versammlung. Es Genehmigung
+
+b. Genehmigung14
+
+§ 31.7 1 Das Büro genehmigt das Protokoll jeder Versammlung. Es
 regelt das Verfahren und bestimmt die für die Redaktion des Protokolls zuständigen Personen.
 2 Die Mitglieder der Kirchensynode und der Kirchenrat können binnen 30 Tagen, von der elektronischen Veröffentlichung des Protokolls an
 gerechnet, gegen dessen Richtigkeit Einwendungen erheben. Das Büro
-entscheidet über solche Einwendungen.9
-
-1. 1. 21 - 111
-
-7
-
-181.21
-
-Geschäftsordnung der Evangelisch-reformierten Kirchensynode
-
+entscheidet über solche Einwendungen.10
 3 Der Entscheid des Büros kann an die Kirchensynode weitergezogen werden. Diese entscheidet endgültig.
 
-Veröffentlichung
+c. Veröffentlichung14
 
-§ 31 a.9 1 Das Protokoll jeder Versammlung wird nach der Genehmigung gemäss § 31 Abs. 1 elektronisch veröffentlicht.
+§ 31 a.10 1 Das Protokoll jeder Versammlung wird nach der Genehmigung gemäss § 31 Abs. 1 elektronisch veröffentlicht.
 2 Der unbenutzte Ablauf der Frist für Einwendungen gemäss § 31
 Abs. 2 oder der rechtskräftige Entscheid über Einwendungen gemäss
 § 31 Abs. 2 und 3 wird den Mitgliedern der Kirchensynode elektronisch
@@ -348,51 +368,37 @@ mitgeteilt.
 3 Die Protokolle aller Versammlungen einer Amtsdauer der Kirchensynode werden in gedruckter Form veröffentlicht.
 4 Stimmt der Wortlaut des gedruckten Protokolls nicht mit der elektronisch veröffentlichten Fassung überein, so ist die elektronisch veröffentlichte Fassung die massgebende.
 
-Beilagen zum
-Protokoll
+d. Beilagen zum
+Protokoll14
 
-§ 32.9 Die Protokolle enthalten als Beilage die Synodalpredigt, den
-Jahresbericht der Landeskirche und der Rekurskommission sowie das
-Budget und die Rechnung der Zentralkasse. Über die Aufnahme weiterer Beilagen entscheidet das Büro.
+§ 32.10 Die Protokolle enthalten als Beilage die Synodalpredigt,
+den Jahresbericht der Landeskirche und der Rekurskommission sowie
+das Budget und die Rechnung der Zentralkasse. Über die Aufnahme
+weiterer Beilagen entscheidet das Büro.
 
-Zustellung
+e. Zustellung14
 
-a.
-b.
-c.
-
-d.
-e.
-f.
-g.
-h.
-i.
-a.
-b.
-
-c.
-
+§ 33.10 1 Von den gedruckten Protokollen werden zugestellt:
+a. der zuständigen Direktion des Regierungsrates und den Parlamentsdiensten des Kantonsrates die erforderlichen Exemplare,
+b. dem Kirchenrat die erforderlichen Exemplare,
 8
-
-§ 33.9 1 Von den gedruckten Protokollen werden zugestellt:
-der zuständigen Direktion des Regierungsrates und den Parlamentsdiensten des Kantonsrates die erforderlichen Exemplare,
-dem Kirchenrat die erforderlichen Exemplare,
-dem Staatsarchiv des Kantons Zürich, der Zentralbibliothek Zürich
-und der Schweizerischen Nationalbibliothek sowie weiteren Bibliotheken im Kanton Zürich je zwei Exemplare.
-. . .7
-. . .7
-. . .10
-. . .10
-. . .10
-. . .7
-2 Auf Verlangen werden gedruckte Protokolle zugestellt:
-den Mitgliedern der Kirchensynode je ein Exemplar,
-dem Rat der Evangelisch-reformierten Kirche Schweiz und den leitenden Kirchenbehörden der Mitgliedskirchen der Evangelischreformierten Kirche Schweiz je ein Exemplar,
-den Medien und weiteren Personen je ein Exemplar.
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
+
+c. dem Staatsarchiv des Kantons Zürich, der Zentralbibliothek Zürich
+und der Schweizerischen Nationalbibliothek sowie weiteren Bibliotheken im Kanton Zürich je zwei Exemplare.
+d. . . .8
+e. . . .8
+f. . . .11
+g. . . .11
+h. . . .11
+i. . . .8
+2 Auf Verlangen werden gedruckte Protokolle zugestellt:
+a. den Mitgliedern der Kirchensynode je ein Exemplar,
+b. dem Rat der Evangelisch-reformierten Kirche Schweiz und den leitenden Kirchenbehörden der Mitgliedskirchen der Evangelischreformierten Kirche Schweiz je ein Exemplar,
+c. den Medien und weiteren Personen je ein Exemplar.
 
 5. Abschnitt: Versammlungsgelder und Entschädigungen
 § 34. 1 Die Entschädigungen der Mitglieder der Kirchensynode, Mitglieder
@@ -406,29 +412,14 @@ Büro.
 jährlichen Beitrag. Das Entschädigungsreglement der Landeskirche4
 regelt den Betrag und das Verfahren.
 § 36. 1 Für die Auslagen der Kirchensynode, ihrer Kommissionen Auslagen,
-und des Büros reicht eine Sekretärin oder ein Sekretär der Kirchen- Abrechnung
-synode dem Kirchenrat regelmässig, mindestens aber einmal jährlich,
-mit der Unterschrift der Präsidentin oder des Präsidenten der Kirchensynode versehene Abrechnungen ein.
+und des Büros reicht die vom Büro der Kirchensynode bezeichnete Abrechnung
+Stelle dem Kirchenrat regelmässig, mindestens aber einmal jährlich,
+mit der Unterschrift der Präsidentin oder des Präsidenten der Kirchensynode versehene Abrechnungen ein.14
 2 Dies gilt auch für die Anweisung der Sitzungsgelder und Spesen
 für die abgehaltenen Versammlungen der Kirchensynode und Sitzungen
 ihrer Kommissionen.
 3 Das Entschädigungsreglement der Landeskirche4 regelt die Einzelheiten.
-
-6. Abschnitt: Gegenstände und Form der Verhandlungen
-§ 37. Die Kirchensynode nimmt über die ihr gemäss Art. 214–216 VerhandlungsKO und weiterer Bestimmungen der Kirchenordnung zugewiesenen gegenstände
-Aufgaben hinaus folgende Befugnisse wahr:
-a. Wahlen,
-b. Referate und Aussprachen über allgemeine oder besondere Fragen,
-die das Leben der Kirche berühren.
-§ 38. 1 . . .7
-Freie
-2 Aussprachen im Sinn von § 37 lit. b finden auf Anordnung des Aussprache
-Büros oder auf Antrag einer Fraktion oder des Kirchenrates statt. Der
-Antrag ist der Präsidentin oder dem Präsidenten der Kirchensynode
-unter Angabe der zu behandelnden Themen spätestens 14 Tage vor
-der Versammlung schriftlich einzureichen.6
-
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 9
 
@@ -436,6 +427,25 @@ der Versammlung schriftlich einzureichen.6
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
+6. Abschnitt: Gegenstände und Form der Verhandlungen
+Verhandlungsgegenstände
+
+§ 37. Die Kirchensynode nimmt über die ihr gemäss Art. 214–216
+KO und weiterer Bestimmungen der Kirchenordnung zugewiesenen
+Aufgaben hinaus folgende Befugnisse wahr:
+a. Wahlen,
+b. Referate und Aussprachen über allgemeine oder besondere Fragen,
+die das Leben der Kirche berühren.
+
+Freie
+Aussprache
+
+§ 38. 1 . . .8
+2 Aussprachen im Sinn von § 37 lit. b finden auf Anordnung des
+Büros oder auf Antrag einer Fraktion oder des Kirchenrates statt. Der
+Antrag ist der Präsidentin oder dem Präsidenten der Kirchensynode
+unter Angabe der zu behandelnden Themen spätestens 14 Tage vor
+der Versammlung schriftlich einzureichen.7
 3 Die Aussprache dauert längstens eine Stunde. Sie kann auf Antrag
 eines Mitglieds der Kirchensynode verlängert werden, wenn zwei Drittel der anwesenden Mitglieder dem Antrag zustimmen.
 4 Die Präsidentin oder der Präsident der Kirchensynode sorgt für
@@ -457,17 +467,24 @@ vor. Die Kirchensynode kann jederzeit Änderungen der Reihenfolge
 beschliessen.
 2 Die Beratung besteht in der Regel aus Begründung oder Berichterstattung und Diskussion.
 3 Wer zu einem Geschäft spricht, fasst sich sachlich und kurz.
-4 . . .7
+4 . . .8
 
 c. Worterteilung
 
 § 41. 1 In der Versammlung kann nur sprechen, wer von der Präsidentin oder vom Präsidenten der Kirchensynode das Wort erhält.
 2 Das Wort steht jedem Mitglied der Kirchensynode und des Kirchenrates zu. Will die Präsidentin oder der Präsident sich an den Beratungen beteiligen, so übergibt sie oder er die Leitung der Verhandlungen
 einer Vizepräsidentin oder einem Vizepräsidenten.
+
+10
+
+Geschäftsordnung der Evangelisch-reformierten Kirchensynode
+
+181.21
+
 3 Bei Sachgeschäften aufgrund von Berichten und Anträgen des
 Kirchenrates wird das Wort zunächst den Sprecherinnen und Sprechern von Kommissionen erteilt. Danach haben der Kirchenrat sowie
 allenfalls die Sprecherinnen und Sprecher der Fraktionen das Wort.
-Anschliessend ist die Diskussion offen.6
+Anschliessend ist die Diskussion offen.7
 4 Bei den Diskussionen erteilt die Präsidentin oder der Präsident
 das Wort in der Reihenfolge der Anmeldung. Wer über den in Beratung
 liegenden Gegenstand noch nicht gesprochen hat, erhält den Vorrang
@@ -475,11 +492,6 @@ vor denjenigen, die bereits das Wort ergreifen konnten. Die Mitglieder
 des Kirchenrates erhalten das Wort ausserhalb der Reihe, sobald sie es
 verlangen.
 5 Die Versammlung kann auf Antrag der Präsidentin oder des Präsidenten oder eines Mitglieds der Kirchensynode die Rednerliste schliessen. Vor diesem Beschluss erfolgte Wortmeldungen werden noch berücksichtigt.
-10
-
-Geschäftsordnung der Evangelisch-reformierten Kirchensynode
-
-181.21
 
 § 42. 1 Wer namens einer Kommission berichtet, wer namens einer d. Redezeit
 Fraktion oder des Kirchenrates spricht, wer eine Motion, ein Postulat
@@ -487,7 +499,7 @@ oder eine Interpellation begründet, darf nicht länger als zehn Minuten,
 Diskussionsrednerinnen und Diskussionsredner dürfen nicht länger
 als fünf Minuten sprechen. Die Redezeit für persönliche Erklärungen
 beträgt fünf Minuten, bei Ordnungsanträgen in allen Fällen höchstens
-drei Minuten.6
+drei Minuten.7
 2 Die Versammlung kann eine längere Redezeit bewilligen.
 3 Die Teilung der Rede zum nämlichen Gegenstand in mehrere
 Voten ist unzulässig.
@@ -499,24 +511,8 @@ Gegenstand entfernen, bei der Sache zu bleiben.
 2 Sie oder er ruft Mitglieder zur Ordnung, die den parlamentarischen
 Anstand verletzen, namentlich sich beleidigende Äusserungen gegen
 die Versammlung oder deren Mitglieder erlauben.
-3 Missachtet ein Mitglied die Mahnungen der Präsidentin oder des
-Präsidenten, zur Sache zu sprechen, oder lässt es sich wiederholt eine
-Verletzung des parlamentarischen Anstands zuschulden kommen, so
-entzieht ihm die Präsidentin oder der Präsident das Wort.
-4 Erhebt das Mitglied Einsprache gegen den Entzug des Wortes, so
-entscheidet die Kirchensynode ohne Diskussion.
-§ 45. Spricht ein Mitglied der Kirchensynode trotz Wortentzug g. Ausschluss
-weiter oder verletzt es wiederholt den parlamentarischen Anstand, so von der
-kann die Kirchensynode dieses auf Antrag der Präsidentin oder des Versammlung
-Präsidenten für den Rest der Versammlung ausschliessen. Über den
-Antrag findet keine Diskussion statt.
-§ 46. 1 Die Kirchensynode berät, ob sie auf eine Vorlage eintreten h. Eintreten
-will. Sie kann auf eine Eintretensdebatte verzichten, wenn keine Anträge
-auf Nichteintreten oder Rückweisung gestellt werden.
-2 Eintreten ist obligatorisch bei Initiativen gemäss Art. 203 KO, bei
-der Überweisung von Motionen und Postulaten, beim Budget und beim
-Jahresbericht der Landeskirche sowie bei Rechnungen.
-1. 1. 21 - 111
+
+1. 7. 21 - 113
 
 11
 
@@ -524,8 +520,33 @@ Jahresbericht der Landeskirche sowie bei Rechnungen.
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
+3 Missachtet ein Mitglied die Mahnungen der Präsidentin oder des
+Präsidenten, zur Sache zu sprechen, oder lässt es sich wiederholt eine
+Verletzung des parlamentarischen Anstands zuschulden kommen, so
+entzieht ihm die Präsidentin oder der Präsident das Wort.
+4 Erhebt das Mitglied Einsprache gegen den Entzug des Wortes, so
+entscheidet die Kirchensynode ohne Diskussion.
+
+g. Ausschluss
+von der
+Versammlung
+
+§ 45. Spricht ein Mitglied der Kirchensynode trotz Wortentzug
+weiter oder verletzt es wiederholt den parlamentarischen Anstand, so
+kann die Kirchensynode dieses auf Antrag der Präsidentin oder des
+Präsidenten für den Rest der Versammlung ausschliessen. Über den
+Antrag findet keine Diskussion statt.
+
+h. Eintreten
+
+§ 46. 1 Die Kirchensynode berät, ob sie auf eine Vorlage eintreten
+will. Sie kann auf eine Eintretensdebatte verzichten, wenn keine Anträge
+auf Nichteintreten oder Rückweisung gestellt werden.
+2 Eintreten ist obligatorisch bei Initiativen gemäss Art. 203 KO, bei
+der Überweisung von Motionen und Postulaten, beim Budget und beim
+Jahresbericht der Landeskirche sowie bei Rechnungen.
 3 Wird eine Eintretensdebatte geführt, so steht diese für Voten zur
-Vorlage als Ganzes zur Verfügung. Es können Anträge auf Nichteintreten oder Rückweisung gestellt werden.6
+Vorlage als Ganzes zur Verfügung. Es können Anträge auf Nichteintreten oder Rückweisung gestellt werden.7
 4 Wird auf die Vorlage eingetreten, so folgt die Detailberatung. Die
 Kirchensynode kann beschliessen, die Vorlage abschnitts- oder artikelweise, nach Sachgebieten oder in ihrer Gesamtheit zu beraten.
 
@@ -553,27 +574,6 @@ Beratung
 
 § 50. 1 Die Präsidentin oder der Präsident der Kirchensynode
 schliesst die Beratung, wenn das Wort nicht mehr verlangt wird.
-2 Die Kirchensynode kann auf Antrag der Präsidentin, des Präsidenten oder eines Mitglieds der Kirchensynode Schluss der Beratung
-erklären, wenn zwei Drittel der anwesenden Mitglieder einem solchen
-Antrag zustimmen. Über den Antrag findet keine Diskussion statt.
-Vorbehalten bleibt § 52.
-
-m. Rückkommensantrag
-
-§ 51. Die Kirchensynode kann bis zur Schlussabstimmung über
-ein Geschäft auf schon gefasste Beschlüsse zurückkommen.
-
-n. Schlussworte
-
-§ 52. Sprecherinnen und Sprecher von Kommissionen und des
-Kirchenrates haben am Schluss der Beratung die Möglichkeit zu einem
-Schlusswort. Dieses Recht kommt vor ihnen auch jenen Mitgliedern
-der Kirchensynode zu, die eine Kommissionsminderheit vertreten.
-
-7. Abschnitt: Parlamentarische Vorstösse
-Allgemeines
-
-§ 53. 1 Motionen, Postulate, Interpellationen, Schriftliche Anfragen und Fragen für die Fragestunde sind der Präsidentin oder dem Präsidenten der Kirchensynode schriftlich und unterzeichnet sowie in elektronischer Form einzureichen.9
 
 12
 
@@ -581,13 +581,27 @@ Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
 
+2 Die Kirchensynode kann auf Antrag der Präsidentin, des Präsidenten oder eines Mitglieds der Kirchensynode Schluss der Beratung
+erklären, wenn zwei Drittel der anwesenden Mitglieder einem solchen
+Antrag zustimmen. Über den Antrag findet keine Diskussion statt.
+Vorbehalten bleibt § 52.
+
+§ 51. Die Kirchensynode kann bis zur Schlussabstimmung über m. Rückkommensantrag
+ein Geschäft auf schon gefasste Beschlüsse zurückkommen.
+§ 52. Sprecherinnen und Sprecher von Kommissionen und des n. Schlussworte
+Kirchenrates haben am Schluss der Beratung die Möglichkeit zu einem
+Schlusswort. Dieses Recht kommt vor ihnen auch jenen Mitgliedern
+der Kirchensynode zu, die eine Kommissionsminderheit vertreten.
+
+7. Abschnitt: Parlamentarische Vorstösse
+§ 53. 1 Motionen, Postulate, Interpellationen, Schriftliche Anfra- Allgemeines
+gen und Fragen für die Fragestunde sind der Präsidentin oder dem Präsidenten der Kirchensynode schriftlich und unterzeichnet sowie in elektronischer Form einzureichen.10
 2 Die Präsidentin oder der Präsident kann weitschweifige Begründungen kürzen sowie verletzende oder diskriminierende Ausführungen und Titel ändern. Dieser Entscheid ist endgültig.
 3 Die Präsidentin oder der Präsident bestätigt den Eingang solcher
 Vorstösse und leitet sie unverzüglich an den Kirchenrat und die Mitglieder des Büros der Kirchensynode weiter.
 4 Motionen und Postulate werden in ein Verzeichnis der hängigen
 parlamentarischen Vorstösse aufgenommen. Interpellationen und
 Schriftliche Anfragen gibt die Präsidentin oder der Präsident der Kirchensynode in geeigneter Weise bekannt.
-
 § 54. 1 Jedes Mitglied der Kirchensynode kann jederzeit eine Motionen und
 Motion oder ein Postulat einreichen. Der Text einer Motion oder eines Postulate
 Postulats kann neben dem einreichenden Mitglied von weiteren Mit- a. Einreichung
@@ -595,28 +609,36 @@ gliedern der Kirchensynode unterzeichnet sein.
 2 Eine Kommission der Kirchensynode kann Motionen und Postulate einreichen, falls sich kein Mitglied der Kommission dagegen ausspricht. Solche Motionen und Postulate werden mit deren Antrag über
 das Geschäft, mit dem sie zusammenhängen, der Kirchensynode und
 dem Kirchenrat bekannt gegeben und bei der Behandlung des betreffenden Geschäfts beraten.
-3 Motionen und Postulate sind spätestens 20 Tage vor der Versammlung einzureichen, in der gemäss § 62 ihre Überweisung behandelt werden soll. Werden sie mindestens sieben Tage vor einer Versammlung
-eingereicht, so können sie in dieser vorgebracht werden, wenn sich die
-Mehrheit der Mitglieder der Kirchensynode dafür ausspricht.6
-§ 55. Motionen und Postulate können bis zur Überweisung an den b. Rückzug
-Kirchenrat vom erstunterzeichnenden Mitglied der Kirchensynode
-schriftlich bei der Präsidentin oder beim Präsidenten der Kirchensynode zurückgezogen werden.
-§ 56.9 Motionen und Postulate sind in knapper Form schriftlich zu c. Begründung
-begründen. Die schriftliche Begründung ist gleichzeitig mit dem Vorstoss
-einzureichen und wird den Mitgliedern der Kirchensynode zusammen
-mit dem Vorstoss elektronisch zur Einsichtnahme bereitgestellt.
-§ 57. Der Text einer Motion oder eines Postulats darf im Lauf der d. Abänderung
-Beratungen nur mit Zustimmung des erstunterzeichnenden Mitglieds
-der Kirchensynode abgeändert werden. Dieses ist berechtigt, eine
-Motion in ein Postulat umzuwandeln.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 13
 
 181.21
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
+
+3 Motionen und Postulate sind spätestens 20 Tage vor der Versammlung einzureichen, in der gemäss § 62 ihre Überweisung behandelt werden soll. Werden sie mindestens sieben Tage vor einer Versammlung
+eingereicht, so können sie in dieser vorgebracht werden, wenn sich die
+Mehrheit der Mitglieder der Kirchensynode dafür ausspricht.7
+
+b. Rückzug
+
+§ 55. Motionen und Postulate können bis zur Überweisung an den
+Kirchenrat vom erstunterzeichnenden Mitglied der Kirchensynode
+schriftlich bei der Präsidentin oder beim Präsidenten der Kirchensynode zurückgezogen werden.
+
+c. Begründung
+
+§ 56.10 Motionen und Postulate sind in knapper Form schriftlich
+zu begründen. Die schriftliche Begründung ist gleichzeitig mit dem Vorstoss einzureichen und wird den Mitgliedern der Kirchensynode zusammen mit dem Vorstoss elektronisch zur Einsichtnahme bereitgestellt.
+
+d. Abänderung
+
+§ 57. Der Text einer Motion oder eines Postulats darf im Lauf der
+Beratungen nur mit Zustimmung des erstunterzeichnenden Mitglieds
+der Kirchensynode abgeändert werden. Dieses ist berechtigt, eine
+Motion in ein Postulat umzuwandeln.
 
 e. Erledigung
 
@@ -640,7 +662,7 @@ noch nicht
 Motionen und
 Postulate
 
-§ 59.6 Die Kirchensynode schreibt eine Motion oder ein Postulat
+§ 59.7 Die Kirchensynode schreibt eine Motion oder ein Postulat
 ab, wenn das erstunterzeichnende Mitglied aus der Kirchensynode ausscheidet, bevor diese die Motion oder das Postulat gemäss §§ 62 oder
 65 überwiesen hat.
 
@@ -651,46 +673,39 @@ hängigen
 § 60. 1 Die hängigen Motionen und Postulate werden im Anhang
 des Jahresberichts des Kirchenrates mit einem Vermerk über den Stand
 der Bearbeitung des Geschäfts aufgeführt.
-2 Die Kirchensynode beschliesst nach der Beratung des Jahresberichts aufgrund schriftlich begründeter Anträge des Kirchenrates
-oder der Geschäftsprüfungskommission, ob eine Motion oder ein Postulat aufrechterhalten oder abgeschrieben werden soll.
 
-h. Gegenstand
-von Motionen
-
-§ 61. 1 Eine Motion verpflichtet den Kirchenrat in Bezug auf
-Gegenstände, die in die Zuständigkeit der Kirchensynode fallen, einen
-Bericht oder Beschlussentwurf vorzulegen, oder sie erteilt dem Kirchenrat verbindliche Weisung über einen zu stellenden Antrag.
-2 Bezieht sich eine Motion auf die Geschäftsordnung der Kirchensynode oder auf die Organisation der Arbeit in der Kirchensynode, so
-wird das Büro verpflichtet, eine entsprechende Vorlage vorzulegen.
-
-i. Überweisung
-von Motionen
-
-§ 62. 1 Bei der Beratung der Überweisung einer Motion erhält
-zuerst die Motionärin oder der Motionär Gelegenheit zur mündlichen
-Begründung. Bei Verhinderung kann ein anderes Mitglied der Kirchensynode diese Aufgabe übernehmen. An zweiter Stelle erhält die Sprecherin oder der Sprecher des Kirchenrates das Wort.6
-2 Nimmt der Kirchenrat die Motion entgegen und wird aus der Mitte
-der Kirchensynode kein Gegenantrag gestellt, so gilt sie als überwiesen.
-In diesem Fall darf das Wort nur dann weiter ergriffen werden, wenn
-die Kirchensynode Diskussion beschliesst.
 14
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
 
+2 Die Kirchensynode beschliesst nach der Beratung des Jahresberichts aufgrund schriftlich begründeter Anträge des Kirchenrates
+oder der Geschäftsprüfungskommission, ob eine Motion oder ein Postulat aufrechterhalten oder abgeschrieben werden soll.
+
+§ 61. 1 Eine Motion verpflichtet den Kirchenrat in Bezug auf h. Gegenstand
+Gegenstände, die in die Zuständigkeit der Kirchensynode fallen, einen von Motionen
+Bericht oder Beschlussentwurf vorzulegen, oder sie erteilt dem Kirchenrat verbindliche Weisung über einen zu stellenden Antrag.
+2 Bezieht sich eine Motion auf die Geschäftsordnung der Kirchensynode oder auf die Organisation der Arbeit in der Kirchensynode, so
+wird das Büro verpflichtet, eine entsprechende Vorlage vorzulegen.
+§ 62. 1 Bei der Beratung der Überweisung einer Motion erhält i. Überweisung
+zuerst die Motionärin oder der Motionär Gelegenheit zur mündlichen von Motionen
+Begründung. Bei Verhinderung kann ein anderes Mitglied der Kirchensynode diese Aufgabe übernehmen. An zweiter Stelle erhält die Sprecherin oder der Sprecher des Kirchenrates das Wort.7
+2 Nimmt der Kirchenrat die Motion entgegen und wird aus der Mitte
+der Kirchensynode kein Gegenantrag gestellt, so gilt sie als überwiesen.
+In diesem Fall darf das Wort nur dann weiter ergriffen werden, wenn
+die Kirchensynode Diskussion beschliesst.
 3 Wird die Überweisung einer Motion vom Kirchenrat oder aus der
 Mitte der Versammlung abgelehnt, so ist die Diskussion über dieses
 Geschäft ohne Weiteres offen. Nach Abschluss der Diskussion entscheidet die Kirchensynode, ob sie die Motion überweisen oder ablehnen
 will.
 4 Enthält die Motion verschiedene Anregungen, so kann beim Entscheid über Ablehnung oder Überweisung über jeden Punkt einzeln
 abgestimmt werden.
-
 § 63. Ein Postulat lädt den Kirchenrat ein, zu prüfen, ob er in j. Gegenstand
 einer Frage entweder der Kirchensynode einen Bericht oder einen von Postulaten
 Beschlussentwurf unterbreiten oder in eigener Kompetenz eine Massnahme treffen will.
-§ 64.7
-§ 65.9 Die Überweisung von Postulaten richtet sich nach § 62.
+§ 64.8
+§ 65.10 Die Überweisung von Postulaten richtet sich nach § 62.
 
 l. Überweisung
 von Postulaten
@@ -702,22 +717,7 @@ kirche betreffenden Gegenstand vom Kirchenrat Auskunft verlangt wer- Anfragen
 Fragestunde
 den.
 a. Gegenstand
-§ 67. 1 Eine Interpellation muss im Zeitpunkt ihrer Einreichung Interpellatiovon mindestens zehn Mitgliedern der Kirchensynode unterzeichnet sein. nen, Schriftliche
-Anfragen und
-2 Die Präsidentin oder der Präsident der Kirchensynode kann eine
-Fragestunde
-Interpellation zurückweisen, die sich auf ein Geschäft bezieht, das b. Interpellationen
-bereits in einer Kommission bearbeitet wird.
-3 Der Kirchenrat beantwortet die Interpellation schriftlich binnen
-vier Monaten seit ihrer Einreichung. Das Büro kann diese Frist auf Antrag des Kirchenrates um höchstens zwei Monate verlängern. Nach Vorliegen der schriftlichen Antwort wird diese zusammen mit der Interpellation in die Einladung gemäss § 11 Abs. 2 für die nächste Versammlung
-der Kirchensynode aufgenommen und mit der Einladung den Mitgliedern der Kirchensynode elektronisch zur Einsichtnahme bereitgestellt.9
-4 Der Kirchenrat ist berechtigt, die verlangte Auskunft unter Angabe
-der Gründe zu verweigern. Über die Stichhaltigkeit der Weigerungsgründe entscheidet die Kirchensynode. Sie kann den Kirchenrat beauftragen, die Interpellation dennoch zu beantworten.
-5 Nach der Beantwortung der Interpellation kann die Interpellantin oder der Interpellant erklären, ob sie oder er von der erhaltenen
-Auskunft befriedigt ist oder nicht. Eine weitere Diskussion findet nur
-statt, wenn die Kirchensynode dies beschliesst.
-
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 15
 
@@ -725,6 +725,24 @@ statt, wenn die Kirchensynode dies beschliesst.
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
+Interpellationen, Schriftliche
+Anfragen und
+Fragestunde
+b. Interpellationen
+
+§ 67. 1 Eine Interpellation muss im Zeitpunkt ihrer Einreichung
+von mindestens zehn Mitgliedern der Kirchensynode unterzeichnet sein.
+2 Die Präsidentin oder der Präsident der Kirchensynode kann eine
+Interpellation zurückweisen, die sich auf ein Geschäft bezieht, das
+bereits in einer Kommission bearbeitet wird.
+3 Der Kirchenrat beantwortet die Interpellation schriftlich binnen
+vier Monaten seit ihrer Einreichung. Das Büro kann diese Frist auf Antrag des Kirchenrates um höchstens zwei Monate verlängern. Nach Vorliegen der schriftlichen Antwort wird diese zusammen mit der Interpellation in die Einladung gemäss § 11 Abs. 2 für die nächste Versammlung
+der Kirchensynode aufgenommen und mit der Einladung den Mitgliedern der Kirchensynode elektronisch zur Einsichtnahme bereitgestellt.10
+4 Der Kirchenrat ist berechtigt, die verlangte Auskunft unter Angabe
+der Gründe zu verweigern. Über die Stichhaltigkeit der Weigerungsgründe entscheidet die Kirchensynode. Sie kann den Kirchenrat beauftragen, die Interpellation dennoch zu beantworten.
+5 Nach der Beantwortung der Interpellation kann die Interpellantin oder der Interpellant erklären, ob sie oder er von der erhaltenen
+Auskunft befriedigt ist oder nicht. Eine weitere Diskussion findet nur
+statt, wenn die Kirchensynode dies beschliesst.
 6 Eine Beschlussfassung über die von der Interpellation betroffenen Fragen ist ausgeschlossen.
 
 c. Schriftliche
@@ -733,7 +751,7 @@ Anfragen
 § 68. 1 Jedes Mitglied der Kirchensynode kann jederzeit eine
 Schriftliche Anfrage einreichen. Das Büro kann dem betreffenden Mitglied nahelegen, die Fragestunde zu benützen oder ein Postulat einzureichen.
 2 Der Kirchenrat stellt die Schriftliche Anfrage den Mitgliedern der
-Kirchensynode binnen dreier Monate seit ihrer Einreichung gleichzeitig mit seiner Antwort elektronisch zur Einsichtnahme bereit. Begründung und Diskussion in der Kirchensynode sind ausgeschlossen.9
+Kirchensynode binnen dreier Monate seit ihrer Einreichung gleichzeitig mit seiner Antwort elektronisch zur Einsichtnahme bereit. Begründung und Diskussion in der Kirchensynode sind ausgeschlossen.10
 
 d. Fragestunde
 
@@ -744,40 +762,32 @@ findet in jeder Versammlung der Kirchensynode eine Fragestunde statt.
 umfangreich, so kann er die Fragestellerin oder den Fragesteller auf
 den Weg der Interpellation oder der Schriftlichen Anfrage verweisen.
 4 Die Fragestellerin oder der Fragesteller ist berechtigt, eine sachbezogene Zusatzfrage zu stellen und abschliessend eine knappe Erklärung abzugeben. Eine Diskussion findet nicht statt.
-
-8. Abschnitt: Erklärungen, Resolutionen und Petitionen
-Erklärungen
-
-§ 70.6 Erklärungen der Fraktionen und persönliche Erklärungen
-einzelner Mitglieder der Kirchensynode sind jederzeit möglich. Sie
-sind mit kurzer Inhaltsangabe der Präsidentin oder dem Präsidenten
-der Kirchensynode anzumelden.
-
-Resolutionen
-
-§ 71. 1 Resolutionen sind öffentliche Erklärungen im Sinn von
-Art. 214 lit. j KO. Sie wenden sich an die Mitglieder der Landeskirche,
-die gesamte Bevölkerung oder an bestimmte Gruppen oder Behörden.
-2 Einzelne Mitglieder, die Fraktionen, das Büro oder der Kirchenrat können der Kirchensynode Resolutionsentwürfe unterbreiten. Diesen kann eine kurze schriftliche Begründung beigefügt werden.
-3 Die Präsidentin oder der Präsident der Kirchensynode bestätigt den
-Eingang des Resolutionsentwurfs und stellt dessen Wortlaut den Mitgliedern der Kirchensynode und dem Kirchenrat elektronisch zur Einsichtnahme bereit.9
-
 16
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
 
+8. Abschnitt: Erklärungen, Resolutionen und Petitionen
+§ 70.7 Erklärungen der Fraktionen und persönliche Erklärungen Erklärungen
+einzelner Mitglieder der Kirchensynode sind jederzeit möglich. Sie
+sind mit kurzer Inhaltsangabe der Präsidentin oder dem Präsidenten
+der Kirchensynode anzumelden.
+§ 71. 1 Resolutionen sind öffentliche Erklärungen im Sinn von Resolutionen
+Art. 214 lit. j KO. Sie wenden sich an die Mitglieder der Landeskirche,
+die gesamte Bevölkerung oder an bestimmte Gruppen oder Behörden.
+2 Einzelne Mitglieder, die Fraktionen, das Büro oder der Kirchenrat können der Kirchensynode Resolutionsentwürfe unterbreiten. Diesen kann eine kurze schriftliche Begründung beigefügt werden.
+3 Die Präsidentin oder der Präsident der Kirchensynode bestätigt den
+Eingang des Resolutionsentwurfs und stellt dessen Wortlaut den Mitgliedern der Kirchensynode und dem Kirchenrat elektronisch zur Einsichtnahme bereit.9
 4 Wird ein Resolutionsentwurf der Präsidentin oder dem Präsidenten der Kirchensynode mindestens sieben Tage vor einer Versammlung
 schriftlich und unterzeichnet sowie in elektronischer Form eingereicht,
 so wird er der Kirchensynode in dieser Versammlung zur Behandlung
-unterbreitet.9
+unterbreitet.10
 5 Bei der Behandlung einer Resolution wird zuerst das Wort zur
 Begründung erteilt. Anschliessend erfolgt eine Diskussion über das
 Eintreten. Beschliesst die Versammlung Eintreten und werden Änderungen am Resolutionsentwurf beantragt, so berät sie diesen inhaltlich.
 Solche Änderungen können ohne Zustimmung der Antragstellerin oder
 des Antragstellers der Resolution beschlossen werden.
-
 § 72. 1 Petitionen sind Eingaben von Personen, die der Kirchen- Petitionen
 synode nicht angehören. Sie sind der Präsidentin oder dem Präsidenten der Kirchensynode schriftlich einzureichen.
 2 Das Büro kann Petitionen nach Einholen einer Stellungnahme
@@ -786,6 +796,15 @@ Mitgliedern der Kirchensynode und Fachleuten zusammengesetzte
 Kommission bestellen.
 3 Betrifft das Anliegen einen Gegenstand, für den der Kirchenrat
 zuständig ist, so überweist das Büro diesem die Petition zur Beantwortung.
+
+1. 7. 21 - 113
+
+17
+
+181.21
+
+Geschäftsordnung der Evangelisch-reformierten Kirchensynode
+
 4 Die Präsidentin oder der Präsident der Kirchensynode gibt dieser
 von erledigten Petitionen Kenntnis. Die Mitglieder der Kirchensynode
 können das Anliegen einer durch das Büro erledigten Petition durch
@@ -794,29 +813,22 @@ und Bericht vor, so entscheidet die Kirchensynode über die weiteren
 Folgen der Petition.
 
 9. Abschnitt: Kommissionen
-§ 73. Ständige Kommissionen der Kirchensynode sind:
-a. die Geschäftsprüfungskommission,
-b. die Finanzkommission.
-
 Ständige
 Kommissionen
 a. Bestand
 
-§ 74. Die ständigen Kommissionen zählen sieben Mitglieder.
+§ 73. Ständige Kommissionen der Kirchensynode sind:
+a. die Geschäftsprüfungskommission,
+b. die Finanzkommission.
 
 b. Mitgliederzahl
 
-§ 75. 1 Die Mitglieder einer ständigen Kommission dürfen dieser c. Amtszeitbeschränkung
+§ 74. Die ständigen Kommissionen zählen sieben Mitglieder.
+
+c. Amtszeitbeschränkung
+
+§ 75. 1 Die Mitglieder einer ständigen Kommission dürfen dieser
 ununterbrochen während längstens acht Jahren angehören.
-
-1. 1. 21 - 111
-
-17
-
-181.21
-
-Geschäftsordnung der Evangelisch-reformierten Kirchensynode
-
 2 Das Präsidium einer ständigen Kommission darf während höchstens vier aufeinanderfolgenden Jahren ausgeübt werden. Erreicht die
 Präsidentin oder der Präsident einer ständigen Kommission während
 der Ausübung des Präsidiums die längstens zulässige Amtszeit gemäss
@@ -841,29 +853,6 @@ unterstehenden Verwaltungen und Fonds auf ihre Richtigkeit und
 Beschlüssen,
 b. des Budgets der Zentralkasse,
 c. des Finanzplans der Landeskirche,
-d. von Anträgen des Kirchenrates an die Kirchensynode betreffend
-1.9 Art. 215 lit. a und b KO,
-2. die Festsetzung des Beitragssatzes für die Beiträge der Kirchgemeinden an die Zentralkasse,
-3. Fragen der Zentralkasse, die der Kirchenrat der Kirchensynode
-unterbreitet, in jedem Fall aber bei Aufnahme von Darlehen
-zulasten der Zentralkasse oder eines Fonds sowie bei Erwerb
-und Veräusserung von Liegenschaften auf Rechnung der Zentralkasse, je gemäss dem in der Finanzverordnung3 festgelegten
-Betrag.
-
-f. Weitere
-Aufgaben
-
-§ 78. Den ständigen Kommissionen obliegen überdies:
-a. Prüfung von Anträgen und Berichten des Kirchenrates gemäss § 79
-Abs. 1,
-b. Erstattung von Mitberichten gemäss § 83.
-
-Nichtständige
-Kommissionen
-
-§ 79. 1 Das Büro kann zur Prüfung von Anträgen und Berichten
-des Kirchenrates an die Kirchensynode vorberatende Kommissionen
-einsetzen. Als solche können auf Weisung des Büros auch die ständigen Kommissionen amten.
 
 18
 
@@ -871,6 +860,21 @@ Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
 
+d. von Anträgen des Kirchenrates an die Kirchensynode betreffend
+1.10 Art. 215 lit. a und b KO,
+2. die Festsetzung des Beitragssatzes für die Beiträge der Kirchgemeinden an die Zentralkasse,
+3. Fragen der Zentralkasse, die der Kirchenrat der Kirchensynode
+unterbreitet, in jedem Fall aber bei Aufnahme von Darlehen
+zulasten der Zentralkasse oder eines Fonds sowie bei Erwerb
+und Veräusserung von Liegenschaften auf Rechnung der Zentralkasse, je gemäss dem in der Finanzverordnung3 festgelegten Betrag.
+§ 78. Den ständigen Kommissionen obliegen überdies:
+f. Weitere
+a. Prüfung von Anträgen und Berichten des Kirchenrates gemäss § 79 Aufgaben
+Abs. 1,
+b. Erstattung von Mitberichten gemäss § 83.
+§ 79. 1 Das Büro kann zur Prüfung von Anträgen und Berichten Nichtständige
+des Kirchenrates an die Kirchensynode vorberatende Kommissionen Kommissionen
+einsetzen. Als solche können auf Weisung des Büros auch die ständigen Kommissionen amten.
 2 Das Büro setzt die Mitgliederzahl der vorberatenden Kommissionen fest. Diese zählen in der Regel neun Mitglieder. Es wählt die
 Mitglieder, die Präsidentin oder den Präsidenten und die Protokollführerin oder den Protokollführer. Die Mitglieder der Kirchensynode
 werden über die Einsetzung und die Zusammensetzung von vorberatenden Kommissionen orientiert.
@@ -878,7 +882,6 @@ werden über die Einsetzung und die Zusammensetzung von vorberatenden Kommission
 Bestellung nichtständiger Kommissionen, umschreibt deren Auftrag
 und bestimmt die Anzahl der Mitglieder. Nimmt sie die Wahl der Mitglieder und der Präsidentin oder des Präsidenten nicht selber vor, so
 obliegt diese dem Büro.
-
 § 80. Die Kirchensynode und das Büro können jedes vor die Kir- Überweisung an
 chensynode gelangende Geschäft mit Ausnahmen von Interpellations- Kommissionen
 antworten in jedem Stadium der Behandlung einer Kommission zur
@@ -887,24 +890,8 @@ Prüfung und Antragstellung überweisen.
 Büro und einer ständigen Kommission sowie nicht gleichzeitig mehr in
 Kommissionen
 als einer ständigen Kommission angehören.
-§ 82. 1 Der Kirchenrat stellt Jahresberichte, Jahresrechnung, Bud- Verfahren
-get sowie weitere Anträge und Berichte dem Büro und den zuständigen a. Bereitstellung
-Kommissionen mindestens zwei Monate vor der Versammlung der Kir- von Unterlagen
-chensynode, in der sie behandelt werden sollen, elektronisch zur Einsichtnahme bereit.9
-2 Kann der Kirchenrat diese Frist nicht einhalten, so teilt er dies der
-zuständigen Kommission unter Angabe der Gründe unverzüglich mit.
-Die Kommission kann in diesem Fall der Kirchensynode beantragen,
-die Behandlung des Geschäfts auf die nächste Versammlung zu verschieben.
-§ 83.6 Das Büro kann von sich aus oder auf Antrag einer ständigen b. Mitberichte
-oder der vorberatenden Kommission die zuständige ständige Kommission anweisen, einen Mitbericht zuhanden der vorberatenden Kommission zu erstatten.
-§ 84.6 1 Das zuständige Mitglied des Kirchenrates oder dessen Ver- c. Einbezug des
-tretung nimmt an den Beratungen von Kommissionen der Kirchen- Kirchenrates
-synode teil. Über Ausnahmen entscheiden die Kommissionen.
-2 Die Teilnahme des zuständigen Mitglieds des Kirchenrates an den
-Beratungen der ständigen Kommissionen erfolgt auf Einladung der
-betreffenden Kommission.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 19
 
@@ -912,6 +899,29 @@ betreffenden Kommission.
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
+Verfahren
+a. Bereitstellung
+von Unterlagen
+
+§ 82. 1 Der Kirchenrat stellt Jahresberichte, Jahresrechnung, Budget sowie weitere Anträge und Berichte dem Büro und den zuständigen
+Kommissionen mindestens zwei Monate vor der Versammlung der Kirchensynode, in der sie behandelt werden sollen, elektronisch zur Einsichtnahme bereit.10
+2 Kann der Kirchenrat diese Frist nicht einhalten, so teilt er dies der
+zuständigen Kommission unter Angabe der Gründe unverzüglich mit.
+Die Kommission kann in diesem Fall der Kirchensynode beantragen,
+die Behandlung des Geschäfts auf die nächste Versammlung zu verschieben.
+
+b. Mitberichte
+
+§ 83.7 Das Büro kann von sich aus oder auf Antrag einer ständigen
+oder der vorberatenden Kommission die zuständige ständige Kommission anweisen, einen Mitbericht zuhanden der vorberatenden Kommission zu erstatten.
+
+c. Einbezug des
+Kirchenrates
+
+§ 84.7 1 Das zuständige Mitglied des Kirchenrates oder dessen Vertretung nimmt an den Beratungen von Kommissionen der Kirchensynode teil. Über Ausnahmen entscheiden die Kommissionen.
+2 Die Teilnahme des zuständigen Mitglieds des Kirchenrates an den
+Beratungen der ständigen Kommissionen erfolgt auf Einladung der
+betreffenden Kommission.
 3 Beabsichtigt eine Kommission oder eine Kommissionsminderheit
 Anträge an die Kirchensynode zu stellen, die von Anträgen des Kirchenrates abweichen, so hört die Kommission das zuständige Mitglied
 des Kirchenrates vorgängig an.
@@ -935,9 +945,13 @@ ist endgültig. Bei der Verweigerung der Akteneinsicht ist der wesentliche Inhal
 3 Auf Wunsch erhalten die ständigen Kommissionen Kopien von
 Akten gemäss Abs. 1, sofern keine überwiegenden Interessen entgegenstehen und damit kein übermässiger Aufwand verbunden ist.
 
-f. Berichterstattung
+20
 
-§ 87. 1 Die Kommissionen stellen der Kirchensynode unter gleichzeitiger Nennung des Stimmenverhältnisses in der Schlussabstimmung
+Geschäftsordnung der Evangelisch-reformierten Kirchensynode
+
+181.21
+
+§ 87. 1 Die Kommissionen stellen der Kirchensynode unter gleich- f. Berichtzeitiger Nennung des Stimmenverhältnisses in der Schlussabstimmung erstattung
 schriftlich Antrag und erstatten in der Versammlung über das Ergebnis ihrer Beratungen und Prüfungen Bericht. Sie führen Minderheitsanträge von Kommissionsmitgliedern und Anträge von zum Mitbericht
 eingeladenen Kommissionen im schriftlichen Kommissionsantrag auf
 und erwähnen diese in der Berichterstattung.
@@ -946,26 +960,14 @@ mündlich zu begründen. Zum Mitbericht eingeladene Kommissionen
 können bei der Beratung des betreffenden Geschäfts in der Kirchensynode eigene Anträge stellen und selbstständig Bericht erstatten.
 3 Die Kommissionen legen ihre Anträge mindestens zwei Wochen
 vor der Versammlung, in der sie behandelt werden sollen, der Präsidentin oder dem Präsidenten der Kirchensynode vor.
-
-6. Kommissionssitzungen
+§ 88. Auf die Sitzungen der Kommissionen finden §§ 18, 46–51, 6. Kommissionssitzungen
+99–106 und 111 sinngemäss Anwendung.
 a. Verfahren
 
-§ 88. Auf die Sitzungen der Kommissionen finden §§ 18, 46–51,
-99–106 und 111 sinngemäss Anwendung.
-
-b. Einladung
-
-§ 89. 1 Die Kommissionen versammeln sich auf Einladung ihrer
+§ 89. 1 Die Kommissionen versammeln sich auf Einladung ihrer b. Einladung
 Präsidentin oder ihres Präsidenten.
-20
-
-Geschäftsordnung der Evangelisch-reformierten Kirchensynode
-
-181.21
-
 2 Die Einladung ergeht unter Bekanntgabe der Beratungsgegenstände in der Regel spätestens vier Tage vor der Sitzung unter Beilage
 der Sitzungsunterlagen oder unter Bezeichnung einer Aktenauflage.
-
 § 90. 1 Die Kommissionsmitglieder sind verpflichtet, an allen Kom- c. Teilnahme
 missionssitzungen teilzunehmen.
 2 Sie entschuldigen sich im Verhinderungsfall unter Angabe der
@@ -973,26 +975,13 @@ Gründe vor der Sitzung bei der Präsidentin oder beim Präsidenten der
 Kommission.
 3 Ist ein Mitglied einer nichtständigen Kommission an der Teilnahme an einer Kommissionssitzung verhindert, so ist die Fraktion,
 der dieses Mitglied angehört, berechtigt, aus ihrer Mitte ein anderes
-Mitglied in die Kommissionssitzung zu entsenden. Die Kommissionspräsidentin oder der Kommissionspräsident ist über die Stellvertretung frühzeitig zu benachrichtigen.5
+Mitglied in die Kommissionssitzung zu entsenden. Die Kommissionspräsidentin oder der Kommissionspräsident ist über die Stellvertretung frühzeitig zu benachrichtigen.6
 § 91. 1 Bei der Abstimmung über Anträge an die Kirchensynode d. Abstimmung
 besteht Stimmzwang.
 2 Die bei Anträgen an die Kirchensynode unterliegenden Mitglieder sind berechtigt, einen Minderheitsantrag zu stellen, sofern sie unmittelbar nach der Schlussabstimmung eine entsprechende Erklärung zu
 Protokoll geben.
-§ 92. 1 Die Kommissionen führen über ihre Verhandlungen ein e. Protokolle
-Protokoll, welches das Wesentliche der Verhandlungen und die gefassten Beschlüsse festhält.
-2 Die Kommissionsprotokolle sind ohne Verzug zu erstellen.
-§ 93. 1 Die Kommissionsprotokolle werden den Kommissionsmit- f. Verwendung
-gliedern und dem an der betreffenden Kommissionssitzung teilnehmen- der Protokolle
-den Mitglied des Kirchenrates oder dessen Vertretung elektronisch zur und Unterlagen
-Einsichtnahme bereitgestellt. Weitere Sitzungsteilnehmende erhalten
-auf Wunsch einen Protokollauszug.9
-2 Die ständigen Kommissionen, soweit sie gemäss § 79 Abs. 1 Anträge und Berichte des Kirchenrates prüfen, und die weiteren Kommissionen stellen ihre Protokolle der Präsidentin oder dem Präsidenten
-und den beiden Vizepräsidentinnen und Vizepräsidenten der Kirchensynode sowie den Präsidentinnen und Präsidenten der Fraktionen zu.6
-3 Die Kommissionsprotokolle unterstehen bis zur Beschlussfassung
-der Kirchensynode über das betreffende Geschäft der Geheimhaltung.6
-4 Abs. 1–3 gelten sinngemäss für weitere Unterlagen der Kommissionen.
 
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 21
 
@@ -1000,9 +989,28 @@ der Kirchensynode über das betreffende Geschäft der Geheimhaltung.6
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
+e. Protokolle
+
+§ 92. 1 Die Kommissionen führen über ihre Verhandlungen ein
+Protokoll, welches das Wesentliche der Verhandlungen und die gefassten Beschlüsse festhält.
+2 Die Kommissionsprotokolle sind ohne Verzug zu erstellen.
+
+f. Verwendung
+der Protokolle
+und Unterlagen
+
+§ 93. 1 Die Kommissionsprotokolle werden den Kommissionsmitgliedern und dem an der betreffenden Kommissionssitzung teilnehmenden Mitglied des Kirchenrates oder dessen Vertretung elektronisch zur
+Einsichtnahme bereitgestellt. Weitere Sitzungsteilnehmende erhalten
+auf Wunsch einen Protokollauszug.10
+2 Die ständigen Kommissionen, soweit sie gemäss § 79 Abs. 1 Anträge und Berichte des Kirchenrates prüfen, und die weiteren Kommissionen stellen ihre Protokolle der Präsidentin oder dem Präsidenten
+und den beiden Vizepräsidentinnen und Vizepräsidenten der Kirchensynode sowie den Präsidentinnen und Präsidenten der Fraktionen zu.7
+3 Die Kommissionsprotokolle unterstehen bis zur Beschlussfassung
+der Kirchensynode über das betreffende Geschäft der Geheimhaltung.7
+4 Abs. 1–3 gelten sinngemäss für weitere Unterlagen der Kommissionen.
+
 g. Archiv
 
-§ 94.9 Die Kommissionen übergeben ihre Akten dem Kirchenrat
+§ 94.10 Die Kommissionen übergeben ihre Akten dem Kirchenrat
 zur ordnungsgemässen Archivierung, soweit diese nicht im Geschäftsverwaltungssystem des Kirchenrates geführt werden.
 
 7. Berichterstattung
@@ -1026,28 +1034,24 @@ Stimmabgabe einzelner Kommissionsmitglieder.
 3 Die Kommissionsmitglieder und die übrigen Teilnehmenden an
 den Kommissionssitzungen greifen dieser Information nicht vor.
 
-10. Abschnitt: Fraktionen
-Bestand
-
-§ 97. 1 Mindestens zehn Mitglieder der Kirchensynode können
-sich zu einer Fraktion zusammenschliessen.
-2 Jedes Mitglied der Kirchensynode kann nur einer Fraktion angehören.
-3 Die Fraktionen werden bei der Bestellung des Büros und der
-Kommissionen grundsätzlich nach ihrer Stärke berücksichtigt.
-
-Konferenz der
-Fraktionsvorsitzenden
-
-§ 98. 1 Die Konferenz der Fraktionsvorsitzenden bereitet insbesondere die von der Kirchensynode und dem Büro zu treffenden Wahlen vor.
-2 Sie konstituiert sich selbst. Sie ist beschlussfähig, wenn alle Fraktionen in ihr vertreten sind.
-3 Für die Sitzungen der Konferenz der Fraktionsvorsitzenden gelten
-§§ 88–92, 94–96, 99–106 und 111 sinngemäss.
-
 22
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
+
+10. Abschnitt: Fraktionen
+§ 97. 1 Mindestens zehn Mitglieder der Kirchensynode können Bestand
+sich zu einer Fraktion zusammenschliessen.
+2 Jedes Mitglied der Kirchensynode kann nur einer Fraktion angehören.
+3 Die Fraktionen werden bei der Bestellung des Büros und der
+Kommissionen grundsätzlich nach ihrer Stärke berücksichtigt.
+§ 98. 1 Die Konferenz der Fraktionsvorsitzenden bereitet insbe- Konferenz der
+sondere die von der Kirchensynode und dem Büro zu treffenden Wah- Fraktionsvorsitzenden
+len vor.
+2 Sie konstituiert sich selbst. Sie ist beschlussfähig, wenn alle Fraktionen in ihr vertreten sind.
+3 Für die Sitzungen der Konferenz der Fraktionsvorsitzenden gelten
+§§ 88–92, 94–96, 99–106 und 111 sinngemäss.
 
 11. Abschnitt: Abstimmungen
 § 99. Die Präsidentin oder der Präsident der Kirchensynode legt Fragestellung
@@ -1065,24 +1069,7 @@ Kirchensynode kann nur für einen dieser Anträge stimmen.
 2 Wenn kein Antrag die absolute Mehrheit der abgegebenen Stimmen erreicht, fällt derjenige mit der geringsten Stimmenzahl aus der
 Abstimmung. Auf gleiche Weise wird zwischen den übrig gebliebenen
 Anträgen abgestimmt, bis einer die absolute Mehrheit der abgegebenen Stimmen erhält.
-§ 103. 1 Steht einem Antrag kein Gegenantrag gegenüber, so Beschlusserklärt die Präsidentin oder Präsident der Kirchensynode diesen ohne fassung ohne
-Abstimmung
-Abstimmung zum Beschluss der Kirchensynode.
-2 Die Stimmenzahlen werden in jedem Fall ermittelt bei der Schlussabstimmung über6
-a. Geschäfte, die dem Referendum unterstehen,
-b. Berichte des Kirchenrates zur Beantwortung von Motionen und
-Postulaten.
-§ 104. Die Versammlung nimmt die Berichte des Kirchenrates «zur BeschlussKenntnis», «zustimmend zur Kenntnis» oder «ablehnend zur Kenntnis». fassung bei
-
-Berichten des
-Kirchenrates
-
-§ 105. Ist ein Antrag oder eine Abstimmungsfrage teilbar, so kann Teilung von
-die Behandlung des Antrags oder die Abstimmung getrennt erfolgen, Anträgen und
-wenn die Präsidentin, der Präsident oder ein Mitglied der Kirchen- Abstimmungsfragen
-synode dies verlangt und die Versammlung zustimmt.
-
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 23
 
@@ -1090,9 +1077,35 @@ synode dies verlangt und die Versammlung zustimmt.
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
+Beschlussfassung ohne
+Abstimmung
+
+§ 103. 1 Steht einem Antrag kein Gegenantrag gegenüber, so
+erklärt die Präsidentin oder Präsident der Kirchensynode diesen ohne
+Abstimmung zum Beschluss der Kirchensynode.
+2 Die Stimmenzahlen werden in jedem Fall ermittelt bei der Schlussabstimmung über7
+a. Geschäfte, die dem Referendum unterstehen,
+b. Berichte des Kirchenrates zur Beantwortung von Motionen und
+Postulaten.
+
+Beschlussfassung bei
+Berichten des
+Kirchenrates
+
+§ 104. Die Versammlung nimmt die Berichte des Kirchenrates «zur
+Kenntnis», «zustimmend zur Kenntnis» oder «ablehnend zur Kenntnis».
+
+Teilung von
+Anträgen und
+Abstimmungsfragen
+
+§ 105. Ist ein Antrag oder eine Abstimmungsfrage teilbar, so kann
+die Behandlung des Antrags oder die Abstimmung getrennt erfolgen,
+wenn die Präsidentin, der Präsident oder ein Mitglied der Kirchensynode dies verlangt und die Versammlung zustimmt.
+
 Schlussabstimmung
 
-§ 106.6 Eine Schlussabstimmung über ein Geschäft als Ganzes
+§ 106.7 Eine Schlussabstimmung über ein Geschäft als Ganzes
 findet statt, wenn
 a. das Geschäft mehrere Anträge umfasst nach der Beratung und
 Beschlussfassung über die einzelnen Anträge,
@@ -1121,33 +1134,30 @@ Stimmabgabe
 
 § 109. 1 Das Abstimmungsverhalten und das Abstimmungsergebnis werden auf Bildschirmen angezeigt. Das Abstimmungsergebnis wird
 ausgedruckt.
-2 Bei Abstimmungen unter Namensaufruf werden das Abstimmungsverhalten und das Abstimmungsergebnis auf Namenslisten ausgedruckt.
-Diese sind öffentlich zugänglich.
-3 Das Büro kann Richtlinien zur elektronischen Stimmabgabe erlassen.
-
-d. Abstimmung
-mit Auszählung
-
-§ 110. 1 Die Stimmabgabe bei Abstimmung mit Auszählung geschieht durch Aufstehen. Die Stimmenzählerinnen und Stimmenzähler haben ihre Stimmabgabe erkennbar durchzuführen.
-2 Bei der Abstimmung ist das Gegenmehr aufzunehmen, wenn es
-verlangt wird.
-3 Die Präsidentin oder der Präsident der Kirchensynode erklärt, ob
-die Mehrheit vorhanden sei. Bestehen hierüber Zweifel oder verlangt
-dies die Präsidentin, der Präsident oder ein Mitglied der Kirchensynode,
-so sind die Stimmen zu zählen.
-
 24
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
 181.21
 
+2 Bei Abstimmungen unter Namensaufruf werden das Abstimmungsverhalten und das Abstimmungsergebnis auf Namenslisten ausgedruckt.
+Diese sind öffentlich zugänglich.
+3 Das Büro kann Richtlinien zur elektronischen Stimmabgabe erlassen.
+
+§ 110. 1 Die Stimmabgabe bei Abstimmung mit Auszählung ge- d. Abstimmung
+schieht durch Aufstehen. Die Stimmenzählerinnen und Stimmenzäh- mit Auszählung
+ler haben ihre Stimmabgabe erkennbar durchzuführen.
+2 Bei der Abstimmung ist das Gegenmehr aufzunehmen, wenn es
+verlangt wird.
+3 Die Präsidentin oder der Präsident der Kirchensynode erklärt, ob
+die Mehrheit vorhanden sei. Bestehen hierüber Zweifel oder verlangt
+dies die Präsidentin, der Präsident oder ein Mitglied der Kirchensynode,
+so sind die Stimmen zu zählen.
 4 Die Stimmenzählerinnen und Stimmenzähler geben von ihrem
 Standort aus das Ergebnis der Zählung dem Sekretariat laut bekannt.
 Eine Sekretärin oder ein Sekretär wiederholt die Meldungen und leitet
 das Gesamtergebnis an die Präsidentin oder den Präsidenten der Kirchensynode weiter.
-
-§ 111.6 Die Präsidentin oder der Präsident der Kirchensynode Stimme der
+§ 111.7 Die Präsidentin oder der Präsident der Kirchensynode Stimme der
 stimmt nicht mit. Bei Stimmengleichheit hat sie oder er den Stichent- Präsidentin oder
 des Präsidenten
 scheid. Sie oder er ist berechtigt, diesen zu begründen.
@@ -1162,28 +1172,13 @@ der Mitglieder einer Redaktionskommission richtet sich nach § 79 Abs. 2.
 
 12. Abschnitt: Wahlen
 § 113. 1 Die Kirchensynode wählt auf Amtsdauer:
-Zuständigkeit
-ihre Präsidentin oder ihren Präsidenten,
-zwei Vizepräsidentinnen oder Vizepräsidenten,
-zwei Sekretärinnen oder Sekretäre,
-vier Stimmenzählerinnen oder Stimmenzähler und zwei Ersatzleute,
-zuerst einzeln die Präsidentin oder den Präsidenten und anschliessend die weiteren Mitglieder des Kirchenrates,
-f.
-die Mitglieder der Rekurskommission,
-g. die Mitglieder sowie unter Vorbehalt von § 75 Abs. 2 die Präsidentinnen oder Präsidenten der ständigen Kommissionen,
-h.11 die Synodalen für die Synode der Evangelisch-reformierten Kirche
-Schweiz und so viele Ersatzleute, wie die Kirchensynode Fraktionen zählt,
-i.
-die Vertretung der Kirchensynode im Trägerverein reformiert.zürich.
-2 Die Kirchensynode wählt überdies die Synodalpredigerin oder den
-Synodalprediger innerhalb oder ausserhalb ihrer Mitte. Für die konstituierende Versammlung bestimmt der Kirchenrat die Synodalpredigerin oder den Synodalprediger.
-a.
-b.
-c.
-d.
-e.
+a. ihre Präsidentin oder ihren Präsidenten,
+b. zwei Vizepräsidentinnen oder Vizepräsidenten,
+c. zwei Sekretärinnen oder Sekretäre,
 
-1. 1. 21 - 111
+1. 7. 21 - 113
+
+Zuständigkeit
 
 25
 
@@ -1191,6 +1186,20 @@ e.
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
+d.
+e.
+
+vier Stimmenzählerinnen oder Stimmenzähler und zwei Ersatzleute,
+zuerst einzeln die Präsidentin oder den Präsidenten und anschliessend die weiteren Mitglieder des Kirchenrates,
+f.
+die Mitglieder der Rekurskommission,
+g. die Mitglieder sowie unter Vorbehalt von § 75 Abs. 2 die Präsidentinnen oder Präsidenten der ständigen Kommissionen,
+h.12 die Synodalen für die Synode der Evangelisch-reformierten Kirche
+Schweiz und so viele Ersatzleute, wie die Kirchensynode Fraktionen zählt,
+i.
+die Vertretung der Kirchensynode im Trägerverein reformiert.zürich.
+2 Die Kirchensynode wählt überdies die Synodalpredigerin oder den
+Synodalprediger innerhalb oder ausserhalb ihrer Mitte. Für die konstituierende Versammlung bestimmt der Kirchenrat die Synodalpredigerin oder den Synodalprediger.
 Wahlverfahren
 
 § 114. 1 Wahlen in der Kirchensynode und im Büro erfolgen offen.
@@ -1199,7 +1208,7 @@ a. die Kirchenratspräsidentin oder den Kirchenratspräsidenten und
 die weiteren Mitglieder des Kirchenrates,
 b. wenn ein Drittel der anwesenden Mitglieder der Kirchensynode
 einem entsprechenden Antrag zustimmt,
-c.5 wenn bei einer offenen Wahl mehr Wahlvorschläge vorliegen, als
+c.6 wenn bei einer offenen Wahl mehr Wahlvorschläge vorliegen, als
 Stellen zu besetzen sind.
 
 Offene Wahlen
@@ -1209,19 +1218,28 @@ besetzen sind, werden die Vorgeschlagenen als gewählt erklärt, falls
 nicht Auszählung verlangt wird.
 2 Die Stimmerhebung erfolgt in alphabetischer Reihenfolge der
 Namen der Vorgeschlagenen.
-3 Es findet ein Wahlgang statt. Es gilt das relative Mehr.6
+3 Es findet ein Wahlgang statt. Es gilt das relative Mehr.7
 4 Die Präsidentin oder der Präsident der Kirchensynode wählt
-nicht mit.6
+nicht mit.7
 
 Geheime
 Wahlen
 a. Verfahren
 
-§ 116.6 1 In den beiden ersten Wahlgängen können alle wählbaren
+§ 116.7 1 In den beiden ersten Wahlgängen können alle wählbaren
 Personen gewählt werden.
 2 Ab dem dritten Wahlgang sind keine weiteren Kandidaturen
 zulässig.
-3 Aus der Wahl scheidet aus, wer
+
+26
+
+Geschäftsordnung der Evangelisch-reformierten Kirchensynode
+
+181.21
+
+3
+
+Aus der Wahl scheidet aus, wer
 a. im zweiten oder einem weiteren Wahlgang weniger als zehn Stimmen erhält,
 b. im dritten oder in einem weiteren Wahlgang die geringste Stimmenzahl erhält, es sei denn, mehr als eine Person vereinige die geringste
 Stimmenzahl auf sich.
@@ -1231,19 +1249,10 @@ Hälfte der gültigen Wahlzettel steht.
 Überzählige aus. Bei Stimmengleichheit findet ein weiterer Wahlgang
 statt.
 6 Die Präsidentin oder der Präsident wählt mit.
-
-b. Ermittlung
-des Wahlergebnisses
-
-§ 117. 1 Die Stimmabgabe erfolgt auf amtlich ausgegebenen Wahlzetteln.
+§ 117. 1 Die Stimmabgabe erfolgt auf amtlich ausgegebenen Wahl- b. Ermittlung
+des Wahlzetteln.
+ergebnisses
 2 Wahlzettel, die nicht amtlich sind oder die ehrverletzende Äusserungen enthalten, sind ungültig.
-
-26
-
-Geschäftsordnung der Evangelisch-reformierten Kirchensynode
-
-181.21
-
 3 Für die Bestimmung des absoluten Mehrs werden die leeren und
 die ungültigen Wahlzettel nicht gezählt.
 4 Stimmen für nicht wählbare, bereits gewählte oder aus der Wahl
@@ -1252,29 +1261,18 @@ Personen werden gestrichen.
 5 Steht der Name einer Person mehr als einmal auf einem Wahlzettel, so werden die Wiederholungen gestrichen.
 6 Enthält der Wahlzettel mehr Namen, als Sitze zu vergeben sind,
 so werden die überzähligen Namen von unten nach oben gestrichen.
-
 § 118. 1 Die Stimmenzählerinnen und Stimmenzähler zählen die c. Auszählung
 Wahlzettel aus und erstellen über das Ergebnis ein schriftliches Wahl- und
-protokoll. Die Wahlzettel werden vom Wahlbüro verschlossen sowie Bekanntgabe
-von der 2. Sekretärin oder vom 2. Sekretär bis zum Eintritt der Rechtskraft aufbewahrt und anschliessend vernichtet.
+protokoll. Die Wahlzettel werden vom Wahlbüro verschlossen, vom Bekanntgabe
+Parlamentsdienst bis zum Eintritt der Rechtskraft aufbewahrt und anschliessend vernichtet.14
 2 Mit der Zustimmung der Kirchensynode kann die Auszählung der
 Stimmen auch ausserhalb des Ratssaals erfolgen.
 3 Die Präsidentin oder der Präsident der Kirchensynode gibt die Zahl
 der anwesenden Mitglieder, die Zahl der ausgeteilten und der eingegangenen Wahlzettel sowie das Ergebnis der Wahl bekannt. Sie oder er
 nennt mindestens jene Personen, die zehn und mehr Stimmen erhalten
-haben. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.11
-4 Übersteigt die Zahl der eingegangenen Wahlzettel jene der anwesenden Mitglieder oder der ausgeteilten Wahlzettel, so ist der Wahlgang nichtig und wird wiederholt.
+haben. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.12
 
-13. Abschnitt: Revisions- und Schlussbestimmung
-§ 119. 1 Die Kirchensynode entscheidet über Änderungen der Revision
-Geschäftsordnung aufgrund eines schriftlichen Antrags des Büros.
-2 Entsprechende Anträge von Mitgliedern der Kirchensynode sind
-als Motion der Präsidentin oder dem Präsidenten der Kirchensynode
-zuhanden des Büros einzureichen. Für die Behandlung solche Motionen binnen eines Jahres gilt § 58 sinngemäss.
-§ 120. Diese Verordnung ersetzt die Geschäftsordnung der Evan- Aufhebung bisgelisch-reformierten Kirchensynode des Kantons Zürich vom 29. No- herigen Rechts
-vember 2005.
-
-1. 1. 21 - 111
+1. 7. 21 - 113
 
 27
 
@@ -1282,32 +1280,51 @@ vember 2005.
 
 Geschäftsordnung der Evangelisch-reformierten Kirchensynode
 
-§ 121.
+4 Übersteigt die Zahl der eingegangenen Wahlzettel jene der anwesenden Mitglieder oder der ausgeteilten Wahlzettel, so ist der Wahlgang nichtig und wird wiederholt.
 
-Diese Geschäftsordnung tritt am 1. September 2011 in Kraft.
+13. Abschnitt: Revisions- und Schlussbestimmung
+Revision
+
+§ 119. 1 Die Kirchensynode entscheidet über Änderungen der
+Geschäftsordnung aufgrund eines schriftlichen Antrags des Büros.
+2 Entsprechende Anträge von Mitgliedern der Kirchensynode sind
+als Motion der Präsidentin oder dem Präsidenten der Kirchensynode
+zuhanden des Büros einzureichen. Für die Behandlung solcher Motionen binnen eines Jahres gilt § 58 sinngemäss.
+
+Aufhebung bisherigen Rechts
+
+§ 120. Diese Verordnung ersetzt die Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich vom 29. November 2005.
+§ 121.
 
 Inkrafttreten
 
 1
 
+Diese Geschäftsordnung tritt am 1. September 2011 in Kraft.
+
 OS 66, 370; ABl 2011, 959.
 LS 181.10.
 3 LS 181.13.
 4 LS 181.25.
-5 Eingefügt durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft
+5 LS 181.40.
+6 Eingefügt durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft
 seit 1. Juli 2015.
-6 Fassung gemäss B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft
+7 Fassung gemäss B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft
 seit 1. Juli 2015.
-7 Aufgehoben durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft
+8 Aufgehoben durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft
 seit 1. Juli 2015.
-8 Eingefügt durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft seit
+9 Eingefügt durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft seit
 1. Oktober 2019.
-9 Fassung gemäss B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft seit
+10 Fassung gemäss B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft seit
 1. Oktober 2019.
-10 Aufgehoben durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft
+11 Aufgehoben durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft
 seit 1. Oktober 2019.
-11 Fassung gemäss B vom 7. Juli 2020 (OS 75, 459; ABl 2020-07-10). In Kraft seit
+12 Fassung gemäss B vom 7. Juli 2020 (OS 75, 459; ABl 2020-07-10). In Kraft seit
 1. Dezember 2020.
+13 Eingefügt durch B vom 23. März 2021 (OS 76, 169; ABl 2021-03-26). In Kraft
+seit 1. Juni 2021.
+14 Fassung gemäss B vom 23. März 2021 (OS 76, 169; ABl 2021-03-26). In Kraft
+seit 1. Juni 2021.
 2
 
 28
