@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.6"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206344/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206712/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33160"
 format: "pdf"
 ---
@@ -13,15 +13,14 @@ format: "pdf"
 Verordnung über Härtefallmassnahmen
 für Unternehmen im Zusammenhang mit
 Covid-19 (Härtefallverordnung-SO)
-Vom 7. Dezember 2020 (Stand 1. Mai 2021)
+Vom 7. Dezember 2020 (Stand 1. Juni 2021)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 12 f. des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19Epidemie (Covid-19-Gesetz) vom 25. September 20201), die Verordnung
 über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der
 Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November
 20202), Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn (KV) vom
-8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und
-Gemeindesteuern (Steuergesetz) vom 1. Dezember 19854)
+8. Juni 19863) und § 128 Absatz 3 des Gesetzes über die Staats- und Gemeindesteuern (Steuergesetz) vom 1. Dezember 19854)
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -35,14 +34,15 @@ zur Bekämpfung von Covid-19 im Sinne eines Härtefalls oder in anderer
 Weise besonders betroffen sind.*
 § 2
 Verhältnis zu den Massnahmen des Bundes
-1
 Die finanzielle Beteiligung des Bundes an den vom Kanton gewährten
 Härtefallmassnahmen richtet sich nach Artikel 12 des Bundesgesetzes über
-die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 20205).
+die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September
+20205).
 2
 Die nachfolgenden Bestimmungen stehen unter dem Vorbehalt des Vertragsabschlusses mit dem Staatssekretariat für Wirtschaft gemäss Artikel 16
 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom
 25. November 20206).*
+1
 
 1)
 2)
@@ -65,8 +65,8 @@ GS 2020, 79
 101.6
 § 3
 Zuständigkeiten
-1
-Die Fachstelle Standortförderung ist zuständig für den Vollzug dieser Verordnung, soweit dieser keiner anderen Behörde übertragen wird. Sie ist
+Die Fachstelle Standortförderung ist zuständig für den Vollzug dieser
+Verordnung, soweit dieser keiner anderen Behörde übertragen wird. Sie ist
 insbesondere zuständig für:*
 a)*
 die Entgegennahme und Prüfung von Gesuchen für Härtefallmassnahmen, kantonale Unterstützungsbeiträge und kantonale Härtefallbeiträge;
@@ -93,30 +93,34 @@ Die Fachstelle Standortförderung, das Steueramt, das Amt für Wirtschaft
 und Arbeit, das Amt für Finanzen, die Bürgschaftsorganisation, das kantonale Konkursamt und die Betreibungsämter können sämtliche Personendaten bearbeiten, die sie zur Erfüllung der Aufgaben gemäss dieser Verordnung benötigen.
 4
 Die Fachstelle Standortförderung darf zur Gesuchsprüfung Dritte beiziehen. Die Absätze 2 und 3 sowie § 17 sind analog anwendbar.
+1
+
 § 3bis* Zuständigkeit für kantonale Miet- und Pachtzinsbeiträge
 1
 Das Departementssekretariat des Volkswirtschaftsdepartements ist zuständig für:
 a)
 die Entgegennahme und Prüfung von Gesuchen für kantonale Mietund Pachtzinsbeiträge;
 b)
-den Entscheid über die Gewährung von kantonalen Miet- und Pachtzinsbeiträgen namens des Departements;
+den Entscheid über die Gewährung von kantonalen Miet- und
+Pachtzinsbeiträgen namens des Departements;
 c)
-die Durchführung von Rückerstattungsverfahren gemäss § 20 septies.
+die Durchführung von Rückerstattungsverfahren gemäss § 20septies.
 2
 Das Departementssekretariat des Volkswirtschaftsdepartements wird insbesondere unterstützt vom Steueramt, von der Fachstelle Standortförderung betreffend Härtefallmassnahmen, vom Amt für Finanzen betreffend
 kantonales Einwohnerregister und Auszahlung, vom kantonalen Konkursamt, von den Betreibungsämtern, von der zuständigen Ausgleichskasse
 und von den Zivilstandsämtern für Abklärungen und Datenbekanntgaben
 im Rahmen der Gesuchsprüfung gemäss § 20quinquies.
 3
-Das Departementssekretariat des Volkswirtschaftsdepartements, das Steueramt, die Fachstelle Standortförderung, das Amt für Finanzen, das kantonale Konkursamt, die Betreibungsämter, die zuständige Ausgleichskasse
-und die Zivilstandsämter können sämtliche Personendaten bearbeiten, die
-sie zur Erfüllung der Aufgaben gemäss § 20 quinquies dieser Verordnung benötigen.
+Das Departementssekretariat des Volkswirtschaftsdepartements, das
+Steueramt, die Fachstelle Standortförderung, das Amt für Finanzen, das
+kantonale Konkursamt, die Betreibungsämter, die zuständige Ausgleichskasse und die Zivilstandsämter können sämtliche Personendaten bearbeiten, die sie zur Erfüllung der Aufgaben gemäss § 20quinquies dieser Verordnung benötigen.
 2
 
 101.6
 Das Departementssekretariat des Volkswirtschaftsdepartements darf zur
 Gesuchsprüfung Dritte beiziehen. Die Absätze 2 und 3 sowie § 17bis sind
 analog anwendbar.
+
 4
 
 2. Arten und Höchstgrenzen von
@@ -134,7 +138,6 @@ Bundes.*
 …*
 § 5
 Solidarbürgschaft
-1
 Erreicht ein Unternehmen die vorgesehene Höchstgrenze des Härtefallbeitrags, kann die Fachstelle Standortförderung unter Vorbehalt von Absatz 2 und § 4 Absatz 2 zusätzlich zu einem Härtefallbeitrag eine Solidarbürgschaft durch eine Bürgschaftsorganisation zusichern, sofern der verbürgte Kredit mindestens 500'000 Franken beträgt.*
 2
 Die Höhe der vom Kanton mittels einer Bürgschaftsorganisation eingegangenen Bürgschaft beträgt pro Unternehmen höchstens 25 Prozent des
@@ -160,6 +163,8 @@ die Vertragsdauer und -kündigung.
 6
 Der Bürgschaftsnehmer bzw. die Bürgschaftsnehmerin darf seine bzw.
 ihre Rechte und Pflichten aus dieser Verordnung oder aus dem Bürgschaftsvertrag weder abtreten noch sonst wie übertragen.
+1
+
 § 6*
 
 …*
@@ -182,9 +187,8 @@ c)*
 
 Anforderungen und Einschränkung der Verwendung von Härtefallmassnahmen
 1
-Die Anforderungen, unter denen der Kanton Härtefallmassnahmen
-gewähren kann, sowie die Einschränkung der Verwendung dieser erhaltenen Härtefallmassnahmen, richten sich, soweit diese Verordnung nichts
-anderes vorsieht, nach der Covid-19-Härtefallverordnung des Bundes.
+Die Anforderungen, unter denen der Kanton Härtefallmassnahmen gewähren kann, sowie die Einschränkung der Verwendung dieser erhaltenen
+Härtefallmassnahmen, richten sich, soweit diese Verordnung nichts anderes vorsieht, nach der Covid-19-Härtefallverordnung des Bundes.
 § 7a*
 
 …
@@ -239,14 +243,17 @@ Die im Gesuch gemachten Angaben gelten als verbindliche Selbstdeklaration. Es ka
 …*
 § 14
 Frist zur Gesuchseinreichung
-1
 Gesuche für Härtefallmassnahmen oder kantonale Unterstützungsmassnahmen können bis spätestens 31. Juli 2021 eingereicht werden. Verspätet
 eingereichte Gesuche werden ohne weitere Begründung abgelehnt.*
+
+1
+
 § 15
 Eintretensvoraussetzung
-1
 Auf Gesuche um Gewährung von Härtefallmassnahmen von Unternehmen, welche ihren Sitz gemäss Handelsregistereintrag oder UID-Register
 per 1. Oktober 2020 in einem anderen Kanton haben, wird nicht eingetreten. Im falschen Kanton eingereichte Gesuche werden nicht weitergeleitet.*
+1
+
 § 16*
 
 …
@@ -254,12 +261,12 @@ per 1. Oktober 2020 in einem anderen Kanton haben, wird nicht eingetreten. Im fa
 § 17
 Datenbekanntgabe
 1
-Die Fachstelle Standortförderung wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen bekannt zu geben, soweit dies für die Überprüfung der Anforderungen an
+Die Fachstelle Standortförderung wird ermächtigt, bei anderen Amtsstellen von Bund und Kantonen Daten zum betreffenden Unternehmen einzuholen oder diesen Amtsstellen Daten zum betreffenden Unternehmen
+bekannt zu geben, soweit dies für die Überprüfung der Anforderungen an
 die Unternehmen gemäss dieser Verordnung, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung nötig ist.
 2
 Das Steueramt kann der Fachstelle Standortförderung die für die Erfüllung ihrer Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
 § 17bis* Datenüberprüfung für kantonale Miet- und Pachtzinsbeiträge
-1
 Das Departementssekretariat des Volkswirtschaftsdepartements kann zur
 Überprüfung der Voraussetzungen gemäss § 20quinquies vom Steueramt, von
 der Fachstelle Standortförderung betreffend Härtefallmassnahmen, vom
@@ -267,11 +274,14 @@ Amt für Finanzen betreffend kantonales Einwohnerregister und Auszahlung, vom ka
 zuständigen Ausgleichskasse und den Zivilstandsämtern Auskünfte einholen.
 2
 Das Steueramt kann dem Departementssekretariat des Volkswirtschaftsdepartements die für die Erfüllung seiner Aufgaben erforderlichen Auskünfte aus Steuerakten erteilen.
+1
+
 5
 
 101.6
 Der Regierungsrat kann dem Departementssekretariat des Volkswirtschaftsdepartements die für die Erfüllung seiner Aufgaben erforderlichen
 Auskünfte aus dem kantonalen Einwohnerregister mittels eines elektronischen Abrufverfahrens erteilen.
+
 3
 
 5. Gewährung von Härtefallmassnahmen
@@ -282,14 +292,14 @@ Sofern die Voraussetzungen gemäss dieser Verordnung erfüllt sind, kann
 die Fachstelle Standortförderung Härtefallmassnahmen, den Bundes- und
 den Kantonsbeitrag umfassend, gewähren.
 2
-Das Departement entscheidet abschliessend über die Gewährung von
-Härtefallmassnahmen.
+Gegen Verfügungen des Departements steht die Beschwerde an das
+Verwaltungsgericht offen. Das Verfahren richtet sich nach dem Gesetz
+über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 19701).*
 3
 Auf die Gewährung von Härtefallmassnahmen gemäss dieser Verordnung
 besteht kein Rechtsanspruch.
 § 19
 Entscheid über die Gewährung von Härtefallmassnahmen
-1
 Die Bewilligung des Gesuchs auf Härtefallmassnahmen erfolgt für
 a)
 Härtefallbeiträge durch Verfügung an das Unternehmen;
@@ -299,10 +309,13 @@ mit der Bürgschaftsorganisation und des Kreditvertrages mit einem
 Finanzinstitut mit Schweizer Bankenlizenz.
 2
 Die Abweisung oder das Nichteintreten erfolgt durch einfache Mitteilung
-an das Unternehmen.
+an das Unternehmen. Ist ein Unternehmen mit der einfachen Mitteilung
+nicht einverstanden, kann es bei der Fachstelle Standortförderung eine
+anfechtbare Verfügung verlangen.*
+1
+
 § 20
 Rückforderung von Härtefallmassnahmen
-1
 Leistungen gemäss dieser Verordnung werden von einem Unternehmen
 ganz oder teilweise zurückgefordert,
 a)
@@ -313,13 +326,17 @@ b)*
 falls die Einschränkung der Verwendung von Härtefallmassnahmen
 gemäss § 7bis nicht eingehalten wird.
 2
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
-19701).
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
+Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
+19702).
+1
 
 1)
+2)
 
 6
 
+BGS 124.11.
 BGS 124.11.
 
 101.6
@@ -341,10 +358,9 @@ für das Jahr 2021 vollumfänglich erlassen.
 2
 Das Amt für Wirtschaft und Arbeit ist für den Vollzug zuständig.
 § 20quater* Kantonaler Härtefallbeitrag
-1
 Der Kanton kann einem Unternehmen einen nicht rückzahlbaren kantonalen Härtefallbeitrag gewähren, wenn:
 a)
-es belegt, dass sein Umsatzrückgang gemäss Covid-19-Härtefallverordnung mindestens 25 Prozent beträgt;
+es belegt, dass sein Umsatzrückgang gemäss Covid-19Härtefallverordnung mindestens 25 Prozent beträgt;
 b)
 es erheblich ungedeckte Fixkosten ausweist;
 c)
@@ -357,7 +373,7 @@ e)
 es belegt, dass seine Lohnkosten überwiegend im Kanton Solothurn
 anfallen;
 f)
-es sämtliche weiteren Anforderungen gemäss § 7 und § 7 bis dieser
+es sämtliche weiteren Anforderungen gemäss § 7 und § 7bis dieser
 Verordnung erfüllt.
 2
 Die Höchstgrenzen des nicht rückzahlbaren kantonalen Härtefallbeitrags
@@ -368,7 +384,8 @@ Verordnung finden, soweit diese Verordnung keine Ausnahme vorsieht,
 auch auf kantonale Härtefallbeiträge Anwendung.
 4
 Auf die Gewährung eines kantonalen Härtefallbeitrags besteht kein
-Rechtsanspruch. Das Departement entscheidet abschliessend darüber.
+Rechtsanspruch.*
+1
 
 1)
 
@@ -378,10 +395,10 @@ BGS 940.11.
 
 101.6
 § 20quinquies* Kantonaler Miet- und Pachtzinsbeitrag; Voraussetzungen
-1
 Der Kanton kann ein privatrechtlich organisiertes Unternehmen, das insbesondere in der Wertschöpfungskette der Eventbranche, Schausteller,
 Dienstleister der Reisebranche, Gastronomie- und Hotelleriebetriebe sowie
-touristische Betriebe tätig ist oder das aufgrund von Massnahmen des Bundes oder des Kantons zur Eindämmung der Covid-19-Epidemie seinen
+touristische Betriebe tätig ist oder das aufgrund von Massnahmen des
+Bundes oder des Kantons zur Eindämmung der Covid-19-Epidemie seinen
 Betrieb zwischen dem 1. November 2020 und dem 30. Juni 2021 für mindestens 40 Tage schliessen muss, mit einem kantonalen Miet- und Pachtzinsbeitrag für Geschäftsräume unterstützen, wenn:
 a)
 die Beteiligung am Kapital des Unternehmens durch Bund, Kanton
@@ -405,9 +422,9 @@ d)
 sich das Unternehmen zum Zeitpunkt der Gesuchseinreichung nicht
 in einem Konkursverfahren oder in Liquidation befindet;
 e)
-sich das Unternehmen am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat, es sei denn,
-dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte
-Zahlungsplanung vorliegt oder das Verfahren durch Zahlung abgeschlossen ist; und
+sich das Unternehmen am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befunden hat, es sei
+denn, dass zum Zeitpunkt der Einreichung des Gesuchs eine vereinbarte Zahlungsplanung vorliegt oder das Verfahren durch Zahlung
+abgeschlossen ist; und
 f)
 das Unternehmen keine Härtefallmassnahmen oder kantonalen Unterstützungsmassnahmen nach dieser Verordnung erhalten hat.
 2
@@ -415,10 +432,10 @@ Das Unternehmen hat zusätzlich zum Gesuch mit Originalunterschrift der
 zeichnungsberechtigten Personen per Post sowie als Scan die vom Departementssekretariat des Volkswirtschaftsdepartements einverlangten Unterlagen in elektronischer Form einzureichen.
 3
 Die im Gesuch gemachten Angaben gelten als verbindliche Selbstdeklaration. Es kann eine stichprobenweise Überprüfung erfolgen.
-§ 20sexies*
-Kantonaler Miet- und Pachtzinsbeitrag; Höhe und Auszahlung
 1
-Die Höhe des kantonalen Miet- und Pachtzinsbeitrags richtet sich grundsätzlich nach der Vereinbarung der Parteien gemäss § 20 quinquies Absatz 1
+
+§ 20sexies* Kantonaler Miet- und Pachtzinsbeitrag; Höhe und Auszahlung
+Die Höhe des kantonalen Miet- und Pachtzinsbeitrags richtet sich grundsätzlich nach der Vereinbarung der Parteien gemäss § 20quinquies Absatz 1
 Buchstabe c und entspricht jeweils der Höhe des Betrags, auf den die Vermieterschaft bzw. die Verpächterschaft verzichtet, jedoch maximal:
 a)
 für die Dauer vom 1. November 2020 bis 30. Juni 2021;
@@ -426,32 +443,43 @@ b)
 einen Drittel des vertraglich vereinbarten monatlichen Nettomietzinses bzw. Nettopachtzinses; und
 c)
 15'000 Franken für die Gesamtdauer.
-2
-Die Zusicherung eines kantonalen Miet- und Pachtzinsbeitrags erfolgt
-durch Verfügung und die Abweisung durch einfache Mitteilung an das Unternehmen.
+
+1
+
 8
 
 101.6
+Die Zusicherung eines kantonalen Miet- und Pachtzinsbeitrags erfolgt
+durch Verfügung und die Abweisung durch einfache Mitteilung an das
+Unternehmen. Ist ein Unternehmen mit der einfachen Mitteilung nicht
+einverstanden, kann es bei der Fachstelle Standortförderung eine anfechtbare Verfügung verlangen.*
+3
 Erhält ein Unternehmen zu einem späteren Zeitpunkt einen Härtefallbeitrag, wird der zugesprochene Miet- und Pachtzinsbeitrag vom zu gewährenden Härtefallbeitrag in Abzug gebracht.
 4
 Die Auszahlung des kantonalen Miet- und Pachtzinsbeitrags erfolgt direkt an die Vermieterschaft bzw. Verpächterschaft.
 5
-Auf die Gewährung eines kantonalen Miet- und Pachtzinsbeitrags besteht kein Rechtsanspruch. Das Departement entscheidet abschliessend
-darüber.
-3
+Auf die Gewährung eines kantonalen Miet- und Pachtzinsbeitrags besteht kein Rechtsanspruch.*
+6
+Gegen Verfügungen des Departements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach dem Gesetz über
+den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)
+vom 15. November 19701).*
+2
 
 § 20septies* Kantonaler Miet- und Pachtzinsbeitrag; Rückforderung
-1
 Geldleistungen können ganz oder teilweise zurückgefordert werden,
 wenn nachträglich Tatsachen bekannt werden, aufgrund derer der kantonale Miet- und Pachtzinsbeitrag hätte verweigert werden müssen.
 2
-Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970
-1)
+Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in
+Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November
+1970 2)
+1
 
 § 21
 Befristung
-1
 Diese Verordnung gilt längstens bis zum 31. Dezember 2021.
+
+1
+
 RRB Nr. 2020/1784 vom 7. Dezember 2020.
 Inkrafttreten am 1. Januar 2021.
 Die Notverordnung gilt längstens bis zum 31. Dezember 2021.
@@ -460,7 +488,9 @@ Vom Kantonsrat genehmigt am 16. Dezember 2021 (KRB Nr. RG
 0233/2020).
 
 1)
+2)
 
+BGS 124.11.
 BGS 124.11.
 
 9
@@ -737,131 +767,103 @@ Inkrafttreten
 16.02.2021
 12.03.2021
 
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+11.03.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+27.04.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+25.05.2021
+
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+12.03.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.05.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
 Element
 § 16 Abs. 1, h)
 § 16 Abs. 1, i)
 § 16 Abs. 1, j)
 §4
-
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-
-§ 4 Abs. 1
-§ 4 Abs. 2
-§ 4 Abs. 2bis
-§ 4 Abs. 3
-§ 5 Abs. 1
-§ 5 Abs. 4
-§6
-§7
-
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-11.03.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-27.04.2021
-
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-12.03.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-01.05.2021
-
-§ 7 Abs. 1
-§ 7 Abs. 1, a)
-§ 7 Abs. 1, b)
-§ 7 Abs. 1, c)
-§ 7bis
-§ 7a
-§8
-§9
-§ 10
-§ 10a
-§ 10b
-§ 10c
-§ 11
-§ 13 Abs. 2
-§ 13 Abs. 2bis
-§ 13 Abs. 3
-§ 15 Abs. 1
-§ 16
-§ 20 Abs. 1, b)
-§ 1 Abs. 1
-§ 3 Abs. 1
-§ 3 Abs. 1, a)
-§ 3 Abs. 1, b)
-§ 3bis
-§ 14 Abs. 1
-§ 17bis
-§ 20quater
-§ 20quinquies
-§ 20sexies
-§ 20septies
 
 Änderung
 geändert
@@ -869,45 +871,91 @@ geändert
 aufgehoben
 Sachüberschrift
 geändert
+§ 4 Abs. 1
 geändert
+§ 4 Abs. 2
 geändert
+§ 4 Abs. 2bis
 aufgehoben
+§ 4 Abs. 3
 aufgehoben
+§ 5 Abs. 1
 geändert
+§ 5 Abs. 4
 aufgehoben
+§6
 aufgehoben
+§7
 Sachüberschrift
 geändert
+§ 7 Abs. 1
 geändert
+§ 7 Abs. 1, a)
 aufgehoben
+§ 7 Abs. 1, b)
 aufgehoben
+§ 7 Abs. 1, c)
 aufgehoben
+§ 7bis
 eingefügt
+§ 7a
 aufgehoben
+§8
 aufgehoben
+§9
 aufgehoben
+§ 10
 aufgehoben
+§ 10a
 aufgehoben
+§ 10b
 aufgehoben
+§ 10c
 aufgehoben
+§ 11
 aufgehoben
+§ 13 Abs. 2
 geändert
+§ 13 Abs. 2bis
 eingefügt
+§ 13 Abs. 3
 aufgehoben
+§ 15 Abs. 1
 geändert
+§ 16
 aufgehoben
+§ 20 Abs. 1, b) geändert
+§ 1 Abs. 1
 geändert
+§ 3 Abs. 1
 geändert
+§ 3 Abs. 1, a)
 geändert
+§ 3 Abs. 1, b)
 geändert
+§ 3bis
+eingefügt
+§ 14 Abs. 1
 geändert
+§ 17bis
 eingefügt
+§ 20quater
+eingefügt
+quinquies
+§ 20
+eingefügt
+§ 20sexies
+eingefügt
+§ 20septies
+eingefügt
+§ 18 Abs. 2
 geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
+§ 19 Abs. 2
+geändert
+§ 20quater Abs. 4 geändert
+§ 20sexies Abs. 2 geändert
+§ 20sexies Abs. 5 geändert
+§ 20sexies Abs. 6 eingefügt
 
 GS Fundstelle
 GS 2021, 8
@@ -952,6 +1000,12 @@ GS 2021, 17
 GS 2021, 17
 GS 2021, 17
 GS 2021, 17
+GS 2021, 18
+GS 2021, 18
+GS 2021, 18
+GS 2021, 18
+GS 2021, 18
+GS 2021, 18
 
 11
 
@@ -1249,13 +1303,19 @@ Element
 § 16 Abs. 1, j)
 § 16 Abs. 1, k)
 § 17bis
+§ 18 Abs. 2
+§ 19 Abs. 2
 § 20 Abs. 1, b)
 Titel 6.
 § 20bis
 § 20ter
 § 20quater
+§ 20quater Abs. 4
 § 20quinquies
 § 20sexies
+§ 20sexies Abs. 2
+§ 20sexies Abs. 5
+§ 20sexies Abs. 6
 § 20septies
 
 Beschluss
@@ -1337,13 +1397,19 @@ GS 2021, 3
 15.02.2021
 19.01.2021
 27.04.2021
+25.05.2021
+25.05.2021
 11.03.2021
 19.01.2021
 19.01.2021
 19.01.2021
 27.04.2021
+25.05.2021
 27.04.2021
 27.04.2021
+25.05.2021
+25.05.2021
+25.05.2021
 27.04.2021
 
 16.02.2021
@@ -1369,13 +1435,19 @@ GS 2021, 3
 16.02.2021
 20.01.2021
 01.05.2021
+01.06.2021
+01.06.2021
 12.03.2021
 20.01.2021
 20.01.2021
 20.01.2021
 01.05.2021
+01.06.2021
 01.05.2021
 01.05.2021
+01.06.2021
+01.06.2021
+01.06.2021
 01.05.2021
 
 geändert
@@ -1402,11 +1474,17 @@ aufgehoben
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 
@@ -1433,13 +1511,19 @@ GS 2021, 3
 GS 2021, 8
 GS 2021, 3
 GS 2021, 17
+GS 2021, 18
+GS 2021, 18
 GS 2021, 10
 GS 2021, 3
 GS 2021, 3
 GS 2021, 3
 GS 2021, 17
+GS 2021, 18
 GS 2021, 17
 GS 2021, 17
+GS 2021, 18
+GS 2021, 18
+GS 2021, 18
 GS 2021, 17
 
 13
