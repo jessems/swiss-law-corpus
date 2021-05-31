@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2021-02-18"
-source: "https://www.lexfind.ch/tolv/199400/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206713/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 18. Februar 2021)
+vom 4. Januar 2011 (Stand 1. Juni 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -319,8 +319,8 @@ Vollzugsbeginn
 2019-002
 2019-020
 2019-036
-2019-047
 2019-048
+2019-047
 2020-017
 2020-028
 2020-054
@@ -415,8 +415,10 @@ Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
+Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -467,6 +469,7 @@ nGS-Fundstelle
 2018-001
 2019-089
 2020-042
+2021-042
 
 Erlassdatum
 03.02.2015
@@ -493,6 +496,7 @@ Erlassdatum
 05.12.2017
 03.12.2019
 19.05.2020
+11.05.2021
 
 Vollzugsbeginn
 01.01.2015
@@ -519,10 +523,10 @@ Vollzugsbeginn
 01.01.2018
 01.01.2020
 01.06.2020
+01.06.2021
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -552,7 +556,6 @@ nGS-Fundstelle
 2016-055
 2016-055
 2017-008
-2017-017
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -570,7 +573,6 @@ Erlassdatum
 17.05.2016
 17.05.2016
 22.11.2016
-13.12.2016
 
 Vollzugsbeginn
 01.02.2011
@@ -587,7 +589,6 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.01.2017
-01.06.2017
 
 Bestimmung
 Erlass
@@ -604,12 +605,12 @@ Anhang 3
 Anhang 5
 Anhang 7
 Anhang 7
-Anhang 8
 
 5
 
 141.41
 Erlassdatum
+13.12.2016
 14.03.2017
 14.03.2017
 16.05.2017
@@ -622,6 +623,7 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.06.2017
 01.04.2017
 01.04.2017
 01.07.2017
@@ -634,6 +636,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 8
 Anhang 2
 Anhang 5
 Anhang 6
@@ -685,7 +688,6 @@ Art. 6
 26.05.2020
 23.06.2020
 25.08.2020
-13.10.2020
 
 01.01.2018
 01.01.2018
@@ -715,7 +717,6 @@ Art. 6
 01.07.2020
 17.03.2020
 01.11.2020
-01.01.2021
 
 Art. 6, Abs. 1
 Art. 6a
@@ -745,7 +746,6 @@ Anhang 8
 Anhang 7
 Anhang 3
 Anhang 2
-Anhang 3
 
 6
 
@@ -756,16 +756,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -794,6 +794,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2017-017
 2017-023
 2017-023
 2017-033
@@ -810,8 +811,8 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
-2018-017
 2018-001
+2018-017
 2018-001
 2018-001
 2018-001
@@ -835,29 +836,34 @@ nGS-Fundstelle
 2020-043
 2020-054
 2020-067
-2020-084
 
 141.41
 Erlassdatum
+13.10.2020
 13.10.2020
 10.11.2020
 08.12.2020
 15.12.2020
 16.02.2021
+11.05.2021
 
 Vollzugsbeginn
 01.01.2021
 01.01.2021
 01.01.2021
 01.01.2021
+01.01.2021
 18.02.2021
+01.06.2021
 
 Bestimmung
+Anhang 3
 Anhang 7
 Anhang 6
 Anhang 3
 Anhang 2
 Anhang 2
+Anhang 8
 
 Änderungstyp
 Inhalt geändert
@@ -865,13 +871,17 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-084
 2020-080
 2020-097
 2020-100
 2020-122
 2021-012
+2021-042
 
 7
 
@@ -8403,42 +8413,24 @@ Verordnung über
 das öffentliche
 Beschaffungswesen
 
-Generalsekretärin
-oder General­
-sekretär
-
-GD.A.198
-
-Gesundheitsdepartement
-
-Erteilung von
-Berufsausübungs­
-bewilligungen für
-Medizinalpersonen
-
-Art. 34 des
-eidgenössischen
-Medizinal­berufegesetzes
-
-Leiterin oder Leiter
-Rechtsdienst
-
 5
 6
 7
-8
 
 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 Geändert durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-Eingefügt durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
+
+Generalsekretärin
+oder General­
+sekretär
 
 141.41
 Angelegenheit
+Nr.
+
 Zuständige
 Dienststelle
-
-Nr.
 
 Ermächtigte
 Mitarbeiterinnen
@@ -8448,23 +8440,63 @@ Umschreibung
 
 Grundlage
 
-GD.A.209
-
 Gesundheitsdepartement
 
 Erteilung von
 Berufsausübungs­
 bewilligungen für
-Psychotherapeutinnen und Psychotherapeuten
+Medizinalpersonen,
+ausgenommen
+Tierärztinnen und
+Tierärzte
 
-Art. 22 des
+Art. 34 des
 eidgenössischen
-Psychologieberufegesetzes
+Medizinal­berufegesetzes
 
 Leiterin oder Leiter
 Rechtsdienst
 
-GD.A.219
+GD.A.19.019 Gesundheitsdepartement
+
+Erteilung von
+Berufsausübungs­
+bewilligungen für
+Tierärztinnen und
+Tierärzte
+
+Art. 34 des
+eidgenössischen
+Medizinalberufe­
+gesetzes
+
+Kantonstierärztin
+oder
+Kantonstierarzt
+
+GD.A.20 8
+
+Gesundheitsdepartement
+
+Erteilung von
+Berufsausübungs­
+bewilligungen und
+von Bewilligungen
+für die Assistenz­
+tätigkeit für Psychotherapeutinnen und
+Psychotherapeuten
+
+Art. 22 des
+Leiterin oder Leiter
+eidgenössischen
+Rechtsdienst
+Psychologieberufegesetzes und Art. 37
+der Verordnung
+über die Ausübung
+von Berufen der
+Gesundheitspflege
+
+GD.A.2110
 
 Gesundheitsdepartement
 
@@ -8485,7 +8517,7 @@ gesetzes
 Leiterin oder Leiter
 Rechtsdienst
 
-GD.A.229
+GD.A.2210
 
 Gesundheitsdepartement
 
@@ -8503,7 +8535,44 @@ Gesundheits­gesetzes
 Leiterin oder Leiter
 Rechtsdienst
 
-GD.B.01.0110 Amt für
+GD.A.19 8
+
+8	Geändert durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
+9	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
+10 Eingefügt durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+Ausnahmezulassung
+zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+
+Art. 4 der
+eidgenössischen
+Verordnung über
+die Einschränkung
+der Zulassung von
+Leistungserbringern zur Tätigkeit
+zulasten der
+obligatorischen
+Krankenpflegeversicherung
+
+Kantonsärztin
+oder Kantonsarzt
+
+GD.B.01.0112 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8527,6 +8596,10 @@ Fachassistent
 
 GD.B.01.02
 
+Amt für
+Verbraucherschutz und
+Veterinärwesen
+
 Verfügungen
 im Rahmen
 der Lebensmittelkontrolle
@@ -8540,32 +8613,7 @@ Kantonschemikerin
 oder
 Kantonschemiker
 
-9
-10
-
-Amt für
-Verbraucherschutz und
-Veterinärwesen
-
-Eingefügt durch XIV. Nachtrag vom 19. Mai 2020, nGS 2020-042.
-Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-GD.B.01.0311 Amt für
+GD.B.01.0312 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8586,7 +8634,29 @@ leitende Mitar­
 beitende des
 kantonalen Labors
 
-GD.B.01.0411 Amt für
+GD.A.2311
+
+Gesundheitsdepartement
+
+11	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
+12 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.B.01.0413 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8624,6 +8694,10 @@ oder Kantonschemiker und
 Chemikalieninspektorin
 oder Chemikalieninspektor
 
+GD.B.01.0614 Amt für
+Verbraucherschutz und
+Veterinär­­wesen
+
 Verfügungen im
 Rahmen der
 Tierschutzgesetz­
@@ -8642,33 +8716,7 @@ amtlicher Fachexperte sowie
 amtliche Fachassistentin oder
 amtlicher Fachassistent
 
-Amt für
-Verbraucherschutz und
-Veterinärwesen
-
-GD.B.01.0612 Amt für
-Verbraucherschutz und
-Veterinär­­wesen
-
-11 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-12	Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-
-141.41
-Angelegenheit
-Nr.
-
-Zuständige
-Dienststelle
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Umschreibung
-
-Grundlage
-
-GD.B.01.0713 Amt für
+GD.B.01.0714 Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -8689,7 +8737,7 @@ Fachassistentin
 oder amtlicher
 Fachassistent
 
-GD.B.01.0813 Amt für
+GD.B.01.0814 Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -8708,7 +8756,29 @@ Fachassistentin
 oder amtlicher
 Fachassistent
 
-GD.B.01.0913 Amt für
+Amt für
+Verbraucherschutz und
+Veterinärwesen
+
+13 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+14	Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+
+141.41
+Angelegenheit
+Nr.
+
+Zuständige
+Dienststelle
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Umschreibung
+
+Grundlage
+
+GD.B.01.0915 Amt für
 Verbraucherschutz und
 Veterinär-­
 wesen
@@ -8740,7 +8810,7 @@ amtlicher Fachassistent: Tierschutz, Tierseuchen,
 Tierarzneimittel
 und Lebensmittel
 
-GD.B.01.1014 Amt für
+GD.B.01.1016 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8760,6 +8830,6 @@ sowie Fachbearbeiterin oder Fach­bearbeiter der Abteilung Tierschutz
 und auffällige
 Hunde
 
-13 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-14	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
+15 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+16	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
 2019-089.
