@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/193992/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. August 2019)
+Vom 21. März 2006 (Stand 1. Juni 2021)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -73,7 +73,8 @@ Art. 4
 
 Berechtigung zur Antragstellung
 
-Antragsberechtigt sind die Mitglieder des Regierungsrates, der Ratsschreiber oder die Ratsschreiberin für die Geschäfte der Staatskanzlei und die Finanzkontrolle nach Massgabe des Finanzhaushaltgesetzes. *
+Antragsberechtigt sind die Mitglieder des Regierungsrates, der Ratsschreiber oder die Ratsschreiberin für die Geschäfte der Staatskanzlei und die
+Finanzkontrolle nach Massgabe des Finanzhaushaltgesetzes. *
 2
 Der Regierungsrat kann weitere Antragsberechtigungen erteilen. Er kann
 namentlich interdepartementale Arbeitsgruppen beauftragen, Anträge direkt
@@ -1210,12 +1211,14 @@ Abteilung Regionalpolizei
 Abteilung Kriminalpolizei
 c.
 Hauptabteilung Militär und Zivilschutz
-0.1.
-Militärverwaltung und Kreiskommando
-0.2.
-Zivilschutz
-1.
-Abteilung Militärbetriebe
+0.1.–0.2. *
+……
+1. *
+Abteilung Militär
+2. *
+Abteilung Zivilschutz
+2.1. *
+Schutzbauten
 d.
 Hauptabteilung Justiz
 1.
@@ -1968,6 +1971,56 @@ eingefügt
 
 SBE 2019 13
 
+04.05.2021
+
+01.06.2021
+
+Art. A2-6 Abs. 1, c., 0.1.
+
+aufgehoben
+
+SBE 2021 13
+
+04.05.2021
+
+01.06.2021
+
+Art. A2-6 Abs. 1, c., 0.2.
+
+aufgehoben
+
+SBE 2021 13
+
+04.05.2021
+
+01.06.2021
+
+Art. A2-6 Abs. 1, c., 1.
+
+geändert
+
+SBE 2021 13
+
+04.05.2021
+
+01.06.2021
+
+Art. A2-6 Abs. 1, c., 2.
+
+eingefügt
+
+SBE 2021 13
+
+04.05.2021
+
+01.06.2021
+
+Art. A2-6 Abs. 1, c., 2.1.
+
+eingefügt
+
+SBE 2021 13
+
 21
 
 II A/3/3
@@ -2625,6 +2678,56 @@ Art. A2-6 Abs. 1, a., 0.2.
 eingefügt
 
 SBE 2018 51
+
+Art. A2-6 Abs. 1, c., 0.1.
+
+04.05.2021
+
+01.06.2021
+
+aufgehoben
+
+SBE 2021 13
+
+Art. A2-6 Abs. 1, c., 0.2.
+
+04.05.2021
+
+01.06.2021
+
+aufgehoben
+
+SBE 2021 13
+
+Art. A2-6 Abs. 1, c., 1.
+
+04.05.2021
+
+01.06.2021
+
+geändert
+
+SBE 2021 13
+
+Art. A2-6 Abs. 1, c., 2.
+
+04.05.2021
+
+01.06.2021
+
+eingefügt
+
+SBE 2021 13
+
+Art. A2-6 Abs. 1, c., 2.1.
+
+04.05.2021
+
+01.06.2021
+
+eingefügt
+
+SBE 2021 13
 
 Art. A2-6 Abs. 1, d., 1.4.
 
