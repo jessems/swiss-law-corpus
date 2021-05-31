@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.010"
 title: "Verordnung zum Gesundheitsgesetz"
 lang: "rm"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/195130/rm"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206734/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8558"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 500.010
 
 Ordinaziun tar la lescha da sanadad (OtLSan)
-dals 20-06-2017 (versiun dals 01-02-2021)
+dals 20-06-2017 (versiun dals 01-06-2021)
 
 Sa basond sin l'art. 45 al. 1 da la constituziun chantunala1)
 relaschada da la regenza ils 20 da zercladur 2017
@@ -453,12 +453,16 @@ baras d'ina identitad betg enconuschenta u betg clera.
 5.2. PERSUNAS SPEZIALISADAS DAL SECTUR DA
 SANADAD
 Art. 28
-Perfecziunament
+
+Durada e dimensiun dal perfecziunament per las professiuns
+suttamessas a l'obligaziun da dumandar ina permissiun *
 1
-La durada e la dimensiun dal perfecziunament tar las professiuns ch'èn suttamessas
-en la lescha da sanadad a l'obligaziun da dumandar ina permissiun vegnan fixadas en
-l'agiunta tar l'ordinaziun. Las organisaziuns professiunalas respectivamain las
-federaziuns professiunalas ston vegnir tadladas avant la fixaziun.
+La durada minimala e la dimensiun minimala dal perfecziunament per las
+professiuns ch'èn suttamessas en la Lescha da sanadad a l'obligaziun da dumandar
+ina permissiun sa drizzan tenor las regulaziuns respectiva da l'organisaziun
+professiunala correspundenta respectivamain da la federaziun professiunala
+correspundenta, uschenavant che lur intent è quel da garantir in provediment d'auta
+qualitad e fidà da la populaziun. *
 2
 L'uffizi da sanadad po incumbensar las organisaziuns professiunalas
 respectivamain las federaziuns professiunalas da controllar, sche la durada e la
@@ -475,19 +479,116 @@ b)
 3 milliuns francs per las ulteriuras persunas spezialisadas dal sectur da
 sanadad.
 Art. 30
-Servetsch d'urgenza
-1
-Per il servetsch medical d'urgenza sto il lieu da staziunament entaifer la regiun dal
-servetsch d'urgenza vegnir tschernì uschia, ch'in vehichel a motor po partir vers il
-lieu dal cas d'urgenza durant il di (da las 07.00 a las 20.00) entaifer 5 minutas e
-durant la notg (da las 20.00 a las 07.00) entaifer 10 minutas dapi l'alarm.
-2
-Per il servetsch dentistic d'urgenza sto il lieu da staziunament vegnir tschernì
-uschia, ch'in tractament en la pratica po vegnir fatg entaifer 1 ura.
 
+Servetsch d'urgenza
+1. servetsch medical regiunal d'urgenza *
+1
+Durant las uras d'avertura effectivas da la pratica è mintga media u mintga medi da
+princip responsabel per il tractament d'urgenza da las atgnas pazientas e dals agens
+pazients. *
+2
+L'incumbensa dal servetsch medical regiunal d'urgenza è quella da garantir il
+provediment medicinal da la populaziun en cas da malsognas e d'accidents ordaifer
+las uras d'avertura da la pratica. Il tractament sto vegnir restrenschì al cas
+d'urgenza. *
 9
 
 500.010
+3
+
+Durant il servetsch regiunal d'urgenza sto la media u il medi en servetsch tscherner
+ses lieu da dimora uschia, che la cuntanschibladad per telefon è garantida da tut
+temp e ch'il servetsch d'urgenza po vegnir ademplì a curta vista. *
+4
+La media u il medi en servetsch sto adattar il mument dal tractament al stadi
+medicinal da la persuna che dovra il servetsch medical d'urgenza. Sche la persuna
+che dovra il servetsch medical d'urgenza na po betg vegnir a la pratica da medi, sto il
+provediment medicinal d'urgenza vegnir fatg sin basa d'ina visita a chasa al lieu da la
+persuna respectiva. *
+5
+La media u il medi en servetsch sto infurmar en scrit la media u il medi che tracta
+per ordinari la pazienta u il pazient davart la diagnosa e davart il tractament. *
+6
+Medias e medis che lavuran en differentas regiuns dal chantun, ston prestar
+servetsch d'urgenza en mintga regiun confurm a lur pensum da lavur al lieu da lavur
+respectiv. *
+7
+Per garantir la segirezza dal provediment po l'obligaziun da prestar servetsch
+d'urgenza vegnir ademplida er ordaifer l'atgna regiun da servetsch d'urgenza, sche
+l'Uffizi da sanadad è perencletg cun quai. *
+8
+Medias e medis che lavuran er en auters chantuns, ston prestar servetsch d'urgenza
+en il chantun confurm a lur pensum da lavur. *
+Art. 30a *
+2. servetsch dentistic d'urgenza
+1
+Durant las uras d'avertura effectivas da la pratica è mintga dentista u mintga dentist
+da princip responsabel per il tractament d'urgenza da las atgnas pazientas e dals
+agens pazients.
+2
+L'incumbensa dal servetsch dentistic d'urgenza è quella da garantir il provediment
+dentistic da la populaziun en cas da problems da la medischina dals dents ordaifer
+las uras d'avertura da la pratica. Il tractament sto vegnir restrenschì al cas d'urgenza.
+3
+Durant il servetsch dentistic d'urgenza sto la dentista u il dentist en servetsch
+tscherner ses lieu da dimora uschia, che la cuntanschibladad per telefon è garantida
+da tut temp e ch'il servetsch d'urgenza po vegnir ademplì a curta vista.
+4
+En cas da stadis che pericliteschan la vita u da stadis che pericliteschan
+potenzialmain la vita sto il tractament vegnir fatg entaifer 1 ura, en cas da grondas
+dolurs u da grondas perditas da sang entaifer 6 uras ed en cas d'urgenza subjectivs
+entaifer 12 uras.
+5
+La dentista u il dentist en servetsch sto infurmar en scrit la dentista u il dentist che
+tracta per ordinari la pazienta u il pazient davart la diagnosa e davart il tractament.
+6
+Dentistas e dentists che adempleschan las premissas per pudair pratitgar la
+professiun e che lavuran en il chantun, èn obligads da sa participar al servetsch
+regiunal d'urgenza da l'organisaziun professiunala chantunala tenor sia regulaziun,
+sch'ellas ed els han lavurà durant 3 onns tar ina dentista u in dentist che ha la
+permissiun per pratitgar la professiun ed han pratitgà la professiun durant 3 onns en
+atgna responsabladad professiunala.
+
+10
+
+500.010
+7
+
+Dentistas e dentists che lavuran en differentas regiuns dal chantun, ston prestar
+servetsch d'urgenza en mintga regiun confurm a lur pensum da lavur al lieu da lavur
+respectiv.
+8
+Per garantir la segirezza dal provediment po l'obligaziun da prestar servetsch
+d'urgenza vegnir ademplida er ordaifer l'atgna regiun da servetsch d'urgenza, sche
+l'Uffizi da sanadad è perencletg cun quai.
+9
+Dentistas e dentists che lavuran er en auters chantuns, ston da princip prestar il
+servetsch d'urgenza cumplain en il chantun.
+10
+En cas tenor l'alinea 9 po l'Uffizi da sanadad – suenter avair consultà
+l'organisaziun professiunala chantunala – permetter ina reducziun da l'obligaziun da
+prestar servetsch d'urgenza.
+Art. 30b *
+Cunvegna da prestaziun cun l'Uniun grischuna da medis
+1
+En la cunvegna da prestaziun cun l'Uniun grischuna da medis vegnan regladas las
+prestaziuns che ston vegnir furnidas e lur indemnisaziun tras il chantun. A las
+prestaziuns che ston vegnir furnidas da l'Uniun grischuna da medis appartegnan en
+spezial:
+a)
+organisar il servetsch medical regiunal d'urgenza;
+b)
+far ils plans da servetsch da las medias e dals medis che lavuran en il
+servetsch medical regiunal d'urgenza;
+c)
+administrar l'app da cas d'urgenza;
+d)
+garantir il perfecziunament regular specific per cas d'urgenza da las medias e
+dals medis che prestan servetsch d'urgenza;
+e)
+garantir contribuziuns als custs per acquistar e per mantegnair l'equipament
+per cas d'urgenza da las medias e dals medis che prestan servetsch d'urgenza.
+
 5.3. MANASCHIS DAL SECTUR DA SANADAD
 Art. 31
 Ospitals publics
@@ -501,6 +602,9 @@ Las obligaziuns da quità e da protecziun obligheschan ils manaschis dal sectur 
 sanadad da preservar las pazientas ed ils pazients da donns, e quai cun mesiras
 adattadas che tegnan quint dal potenzial da periclitaziun individual.
 
+11
+
+500.010
 6. Dretgs da las pazientas e dals pazients
 Art. 33
 Assistenza spirituala
@@ -526,7 +630,7 @@ Autoritad executiva
 L'uffizi da sanadad exequescha las incumbensas che la legislaziun federala davart il
 cumbat cunter malsognas transmissiblas attribuescha al chantun.
 
-10
+12
 
 500.010
 
@@ -546,6 +650,19 @@ Conclus
 10-02-2020
 26-01-2021
 26-01-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
 
 Entrada en vigur
 01-01-2018
@@ -562,6 +679,19 @@ Entrada en vigur
 01-02-2020
 01-02-2021
 01-02-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
 
 Element
 relasch
@@ -578,6 +708,19 @@ Art. 21 al. 1, b)
 Art. 22 al. 2
 Art. 9 al. 2, c)
 Art. 9 al. 2, d)
+Art. 28
+Art. 28 al. 1
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 30 al. 4
+Art. 30 al. 5
+Art. 30 al. 6
+Art. 30 al. 7
+Art. 30 al. 8
+Art. 30a
+Art. 30b
 
 Modificaziun
 emprima versiun
@@ -593,6 +736,19 @@ midada
 aboliziun
 midada
 midada
+integraziun
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 integraziun
 
 Publicaziun en la CUL
@@ -610,8 +766,21 @@ Publicaziun en la CUL
 2020-002
 2021-003
 2021-003
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
 
-11
+13
 
 500.010
 
@@ -631,8 +800,21 @@ Art. 20 al. 2
 Art. 21 al. 1, a)
 Art. 21 al. 1, b)
 Art. 22 al. 2
+Art. 28
+Art. 28 al. 1
+Art. 30
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 30 al. 3
+Art. 30 al. 4
+Art. 30 al. 5
+Art. 30 al. 6
+Art. 30 al. 7
+Art. 30 al. 8
+Art. 30a
+Art. 30b
 
-12
+14
 
 Conclus
 20-06-2017
@@ -649,6 +831,19 @@ Conclus
 10-02-2020
 10-02-2020
 10-02-2020
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
+27-04-2021
 
 Entrada en vigur
 01-01-2018
@@ -665,6 +860,19 @@ Entrada en vigur
 01-02-2020
 01-02-2020
 01-02-2020
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
+01-06-2021
 
 Modificaziun
 emprima versiun
@@ -681,6 +889,19 @@ integraziun
 midada
 aboliziun
 midada
+midada dal titel
+midada
+midada dal titel
+midada
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2017-024
@@ -697,3 +918,16 @@ Publicaziun en la CUL
 2020-002
 2020-002
 2020-002
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
+2021-016
