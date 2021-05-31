@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192501/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Gerichtsorganisationsgesetz
 (GOG)
-vom 25. April 2010 (Stand 1. Januar 2021)
+vom 25. April 2010 (Stand 1. Juni 2021)
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872,
@@ -73,11 +73,11 @@ Art. 4
 
 Vermittler
 
-Im Bezirk amten der Vermittler und sein Stellvertreter.
+Im Bezirk amtet der Vermittler. *
 
-Bei Ausstand oder Verhinderung des Vermittlers und dessen Stellvertreters
-wird die Streitsache an den Vermittler des gemäss Art. 15 Abs. 1 KV in der
-Reihe nächstfolgenden Bezirkes überwiesen.
+Bei Ausstand oder Verhinderung des Vermittlers wird die Streitsache an
+den Vermittler des gemäss Art. 15 Abs. 1 KV in der Reihe nächstfolgenden
+Bezirks überwiesen. *
 2
 
 B.I.2. Gerichtskreis
@@ -106,28 +106,15 @@ jährlich gewählt.
 
 Art. 6 *
 
-Jugendgericht
-
-Das Jugendgericht für beide Gerichtskreise besteht aus einem Präsidenten
-und zwei Mitgliedern, die vom Grossen Rat in die entsprechende Funktion
-gewählt werden.
-1
-
 1)
 
 2
 
+…
+
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
 Kanton Appenzell Innerrhoden
-2
-
-Zur Beschlussfassung bedarf es einer Dreierbesetzung.
-
-3
-
-Die Vermittler sind Ersatzrichter.
-
 Art. 7 *
 
 173.000
@@ -155,17 +142,17 @@ Art. 8 *
 
 b. Zusammensetzung und Rechtsprechung
 
-Das Bezirksgericht spricht Recht als Gesamtgericht. Vorbehalten bleiben
-die Zuständigkeit von Kommissionen von drei Richtern und der Einzelrichter.
+Das Bezirksgericht spricht Recht als Gesamtgericht. Vorbehalten bleibt die
+Rechtsprechung durch Einzelrichter. *
 1
 
 2
 
-Es besteht eine ständige Kommission in Zivilsachen.
+…*
 
-Um Recht zu sprechen, müssen beim Gesamtgericht mindestens fünf
-Richter anwesend sein, die Kommissionen müssen vollzählig sein.
 3
+
+Das Gesamtgericht spricht Recht in der Besetzung von fünf Mitgliedern. *
 
 Art. 9 *
 B.I.3. Kanton
@@ -181,16 +168,16 @@ Der Kantonsgerichtspräsident ist zugleich Präsident der Abteilungen. Im
 Übrigen konstituiert sich das Gericht zu Beginn der Amtsperiode selbst, insbesondere wählt es den Kantonsgerichtsvizepräsidenten sowie die Präsidenten und Vizepräsidenten der Kommissionen.
 2
 
+Für das Schiedsgericht im Sinne von Art. 89 KVG und Art. 57 UVG wählt
+es aus seinen Reihen den Vorsitzenden, dessen Ersatz sowie die nötigen
+Schiedsrichter, welche im Übrigen dem Kantonsgericht nicht angehören.
+3
+
 3
 
 173.000
 
 Kanton Appenzell Innerrhoden
-
-Für das Schiedsgericht im Sinne von Art. 89 KVG und Art. 57 UVG wählt
-es aus seinen Reihen den Vorsitzenden, dessen Ersatz sowie die nötigen
-Schiedsrichter, welche im Übrigen dem Kantonsgericht nicht angehören.
-3
 
 Ersatzrichter in den Abteilungen und in den Kommissionen sind die anderen Mitglieder des Kantonsgerichtes.
 4
@@ -202,8 +189,8 @@ Art. 11
 
 b. Zusammensetzung und Rechtsprechung
 
-Das Kantonsgericht spricht grundsätzlich Recht durch Abteilungen von sieben Richtern. Vorbehalten bleibt die Zuständigkeit von Kommissionen von
-drei Richtern und der Einzelrichter.
+Das Kantonsgericht spricht Recht durch Abteilungen. Vorbehalten bleibt
+die Rechtsprechung durch Kommissionen und Einzelrichter. *
 1
 
 2
@@ -222,19 +209,20 @@ Es bestehen folgende ständige Kommissionen:
 1.
 2.
 3.
-4.
+4. *
 
 Aufsichtsbehörde SchKG;
 Kommission für Entscheide in Strafsachen;
 Kommission für Beschwerden in gerichtlichen Personalfragen;
-Kommission für allgemeine Beschwerden (gegen erstinstanzliche Erkenntnisse des Kantonsgerichtspräsidenten).
+Kommission für allgemeine Beschwerden.
 
 Zudem besteht ein Schiedsgericht im Sinne von Art. 89 KVG und Art. 57
 UVG (Vorsitzender und je ein Vertreter der Versicherer und der betroffenen
 Leistungserbringer).
 4
 
-Um Recht zu sprechen, müssen bei den Abteilungen mindestens fünf Richter anwesend sein; die Kommissionen müssen vollzählig sein.
+Die Abteilungen sprechen Recht in der Besetzung von fünf Mitgliedern
+und die Kommissionen in der Besetzung von drei Mitgliedern. Das Schiedsgericht muss vollzählig besetzt sein. *
 5
 
 B.II. Ergänzende Vorschriften über Organisation und Verwaltung
@@ -246,17 +234,18 @@ Im Allgemeinen
 Die Gerichte organisieren und verwalten sich im Rahmen der Gesetzgebung selbst.
 1
 
-4
-
-Kanton Appenzell Innerrhoden
 Art. 13
-
-173.000
 
 Wahl des Gerichtspersonals
 
 Der Kantonsgerichtspräsident und der Kantonsgerichtsvizepräsident wählen den Kantonsgerichtsschreiber.
 1
+
+4
+
+Kanton Appenzell Innerrhoden
+
+173.000
 
 Der Bezirksgerichtspräsident und der Bezirksgerichtsvizepräsident wählen
 den Bezirksgerichtsschreiber. *
@@ -266,9 +255,9 @@ Der Kantonsgerichtspräsident und der Bezirksgerichtspräsident wählen das
 übrige Kanzleipersonal.
 3
 
-Der Jugendgerichtspräsident und der Jugendgerichtsvizepräsident wählen
-den Jugendgerichtsschreiber.
 4
+
+…*
 
 Die Personalverordnung findet sinngemäss Anwendung. Die Standeskommission legt in Zusammenarbeit mit den Gerichtspräsidenten die Etatstellen
 und die Besoldung der Gerichtsschreiber und des Kanzleipersonals fest.
@@ -304,16 +293,9 @@ Amtssitz der Gerichte ist Appenzell.
 
 Tagungsort des Kantonsgerichts ist grundsätzlich Appenzell.
 
-Das Bezirks- und Jugendgericht tagt grundsätzlich in jenem Gerichtskreis,
-in dem bezogen auf den konkreten Fall eine Zuständigkeit besteht. Auf Antrag einer Partei oder bei Zuständigkeit in beiden Gerichtskreisen kann das
-Gericht im anderen Gerichtskreis tagen.
+Das Bezirksgericht tagt grundsätzlich in jenem Gerichtskreis, in dem bezogen auf den konkreten Fall eine Zuständigkeit besteht. Auf Antrag einer Partei oder bei Zuständigkeit in beiden Gerichtskreisen kann das Gericht im
+anderen Gerichtskreis tagen. *
 3
-
-5
-
-173.000
-
-Kanton Appenzell Innerrhoden
 
 B.III. Dienstrecht
 Art. 17
@@ -325,8 +307,12 @@ Richter, Gerichtsschreiber und Personal sind zur Verschwiegenheit verpflichtet. 
 und über die Stimmabgabe der Richter verlauten lassen.
 1
 
+5
+
+173.000
 Art. 18
 
+Kanton Appenzell Innerrhoden
 b. Ausnahmen
 
 Über die Herausgabe von Gerichtsakten oder die Erteilung von Auskünften
@@ -361,18 +347,11 @@ Die Aufsicht obliegt:
 a) *
 b) *
 
-dem Kantonsgerichtspräsidenten über das Bezirksgericht und das
-Jugendgericht;
+dem Kantonsgerichtspräsidenten über das Bezirksgericht;
 dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstellen.
 
 Der Kantonsgerichtspräsident kann zudem zur Gewährleistung einer zielgerichteten und gleichförmigen Rechtspflege allgemeine Weisungen erlassen, die auch in den Aufsichtsbereich des Bezirksgerichtspräsidenten reichen können und dessen Weisungen vorgehen. *
 2
-
-6
-
-Kanton Appenzell Innerrhoden
-
-173.000
 
 Der Kantonsgerichtspräsident kann zur Wahrnehmung der Aufsicht weitere
 Mitglieder des Kantonsgerichts beiziehen. *
@@ -384,15 +363,22 @@ Der Kantons- und der Bezirksgerichtspräsident sind unter Vorbehalt anderweitige
 Art. 21
 1
 
-Weisungen
-
 Die Aufsicht umfasst: *
 
 a) *
+
+6
+
+Weisungen
+
+die organisatorischen, administrativen und personellen Belange;
+
+Kanton Appenzell Innerrhoden
 b) *
 c) *
 
-die organisatorischen, administrativen und personellen Belange;
+173.000
+
 die Abwicklung der Fälle (Geschäftsführung), ausgenommen die
 Rechtsanwendung im konkreten Einzelfall;
 die Beurteilung von Aufsichtsbeschwerden, soweit die Rüge nicht mit
@@ -429,12 +415,8 @@ Der Grosse Rat kann eine Kommission bezeichnen, die bei Bedarf Gespräche mit de
 dem Grossen Rat in angemessener Weise Bericht. *
 3
 
-7
-
-173.000
 Art. 23
 
-Kanton Appenzell Innerrhoden
 Lastenteilung
 a. Kanton
 
@@ -453,16 +435,21 @@ Der Bezirk entschädigt den Vermittler und erhält die von ihm gesprochenen
 Gebühren.
 1
 
+7
+
+173.000
 2
+
+Kanton Appenzell Innerrhoden
 
 Der Bezirk stellt unentgeltlich angemessene Räume zur Verfügung für:
 
 a)
-b)
+b) *
 c)
 
 den Vermittler;
-Verhandlungen und Einvernahmen von Bezirksgericht, Schlichtungsstelle und Jugendgericht, wenn diese im Bezirk zu tagen pflegen;
+Verhandlungen und Einvernahmen von Bezirksgericht und Schlichtungsstelle, wenn diese im Bezirk zu tagen pflegen;
 Beweiserhebungen anderer Gerichte.
 
 C. Verfahren
@@ -491,12 +478,7 @@ Stimmenthaltung ist nicht zulässig.
 
 Bei Stimmengleichheit gibt die Stimme des Präsidenten den Ausschlag.
 
-8
-
-Kanton Appenzell Innerrhoden
 Art. 27
-
-173.000
 
 b. Änderung der Zusammensetzung
 
@@ -520,7 +502,12 @@ Zirkulationsbeschlüsse bedürfen der Einstimmigkeit der Richter und sind
 als solche zu kennzeichnen. Jeder Richter kann Beratung verlangen.
 2
 
+8
+
+Kanton Appenzell Innerrhoden
 Art. 29
+
+173.000
 
 Rechtsvertretung
 
@@ -551,12 +538,8 @@ Die Handlungen und Unterlassungen des Bevollmächtigten sind für den
 Vollmachtgeber ebenso verbindlich, wie wenn sie von ihm selbst ausgegangen wären.
 2
 
-9
-
-173.000
 Art. 31
 
-Kanton Appenzell Innerrhoden
 Vollmacht
 a. Form
 
@@ -573,8 +556,12 @@ Bei mangelhaftem Ausweis über die Prozessvollmacht entscheidet das Gericht übe
 Ausweis der betreffenden Partei eine Notfrist ansetzen, ihn beizubringen.
 3
 
+9
+
+173.000
 Art. 32
 
+Kanton Appenzell Innerrhoden
 b. Umfang
 
 Eine allgemeine Prozessvollmacht berechtigt zur Vornahme aller im Streite
@@ -599,12 +586,7 @@ Widerruf und Verzicht sind der Gegenpartei und dem Gerichte mitzuteilen;
 sie erlangen diesem gegenüber erst Gültigkeit mit dieser Mitteilung.
 3
 
-10
-
-Kanton Appenzell Innerrhoden
 Art. 34
-
-173.000
 
 Handeln ohne Vollmacht
 
@@ -623,7 +605,12 @@ Richter, Beteiligte und mitwirkende Dritte bedienen sich der deutschen
 Sprache.
 1
 
+10
+
+Kanton Appenzell Innerrhoden
 Art. 36
+
+173.000
 
 Übersetzung und andere Hilfsmittel
 
@@ -664,12 +651,8 @@ Der Gerichtspräsident kann im Fall des Ausschlusses der Öffentlichkeit
 einzelne Personen zulassen, wenn ein begründetes Interesse geltend gemacht wird und aus ihrer Anwesenheit keine Nachteile erwachsen.
 3
 
-11
-
-173.000
 Art. 38
 
-Kanton Appenzell Innerrhoden
 b. Beschränkung
 
 Zuhörer werden zu den öffentlichen Verhandlungen zugelassen, soweit
@@ -695,7 +678,12 @@ Die Gerichte veröffentlichen Entscheide von grundsätzlicher Bedeutung im
 Geschäftsbericht über die Staatsverwaltung und Rechtspflege.
 2
 
+11
+
+173.000
 3
+
+Kanton Appenzell Innerrhoden
 
 Die Namen der Beteiligten werden in der Regel nicht erwähnt.
 
@@ -726,21 +714,14 @@ Er leitet Haupt- und Schlussverhandlung selbst.
 Art. 42
 1
 
+Präsidialentscheid
+
 Der Präsident kann entscheiden über:
 
 a)
-
-12
-
-Präsidialentscheid
-
-Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige und unbegründete Eingaben;
-
-Kanton Appenzell Innerrhoden
 b)
 
-173.000
-
+Nichteintreten auf offensichtlich verspätete oder sonstwie unzulässige und unbegründete Eingaben;
 Abschreibung eines Verfahrens, wenn kein Urteil und kein Nichteintretensbescheid zu fällen ist.
 
 Er begründet das Erkenntnis kurz und setzt den Beteiligten eine Frist von
@@ -751,18 +732,24 @@ Gerichtes verlangt werden kann.
 Art. 43
 1
 
-Gerichtsschreiber
-
 Der Gerichtsschreiber:
 
 a)
 b)
 c)
 
+12
+
+Gerichtsschreiber
+
 hat im Gericht beratende Stimme mit Antragsrecht, führt Protokolle
 und verfasst die Entscheide;
 wirkt auf Verlangen des Präsidenten in Einzelrichterfällen mit;
 erlässt im Auftrage des Präsidenten prozessleitende Verfügungen.
+
+Kanton Appenzell Innerrhoden
+
+173.000
 
 Er steht unter der unmittelbaren Aufsicht des Gerichtspräsidenten seiner
 Instanz.
@@ -797,12 +784,6 @@ Die nähere Ausgestaltung des Gebührentarifs wird durch den Grossen Rat
 auf dem Verordnungsweg geregelt.
 4
 
-13
-
-173.000
-
-Kanton Appenzell Innerrhoden
-
 D. Schlussbestimmungen
 Art. 46
 
@@ -814,8 +795,13 @@ Erlasse aufgehoben, insbesondere das Gerichtsorganisationsgesetz vom
 1
 
 Art. 46a * …
+
+13
+
+173.000
 Art. 47
 
+Kanton Appenzell Innerrhoden
 Inkrafttreten
 
 1
@@ -1179,6 +1165,136 @@ Titel geändert
 
 2020-27
 
+09.05.2021
+
+01.06.2021
+
+Art. 4 Abs. 1
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 4 Abs. 2
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 6
+
+aufgehoben
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 8 Abs. 1
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 8 Abs. 2
+
+aufgehoben
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 8 Abs. 3
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 11 Abs. 1
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 11 Abs. 3, 4.
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 11 Abs. 5
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 13 Abs. 4
+
+aufgehoben
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 16 Abs. 3
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 20 Abs. 1, a)
+
+geändert
+
+2021-10
+
+09.05.2021
+
+01.06.2021
+
+Art. 24 Abs. 2, b)
+
+geändert
+
+2021-10
+
 16
 
 173.000
@@ -1206,6 +1322,26 @@ Erstfassung
 
 -
 
+Art. 4 Abs. 1
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
+Art. 4 Abs. 2
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
 Art. 5
 
 29.04.2012
@@ -1225,6 +1361,16 @@ Art. 6
 geändert
 
 -
+
+Art. 6
+
+09.05.2021
+
+01.06.2021
+
+aufgehoben
+
+2021-10
 
 Art. 7
 
@@ -1246,6 +1392,36 @@ geändert
 
 -
 
+Art. 8 Abs. 1
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
+Art. 8 Abs. 2
+
+09.05.2021
+
+01.06.2021
+
+aufgehoben
+
+2021-10
+
+Art. 8 Abs. 3
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
 Art. 9
 
 29.04.2012
@@ -1266,6 +1442,36 @@ geändert
 
 -
 
+Art. 11 Abs. 1
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
+Art. 11 Abs. 3, 4.
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
+Art. 11 Abs. 5
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
 Art. 13 Abs. 2
 
 29.04.2012
@@ -1275,6 +1481,16 @@ Art. 13 Abs. 2
 geändert
 
 -
+
+Art. 13 Abs. 4
+
+09.05.2021
+
+01.06.2021
+
+aufgehoben
+
+2021-10
 
 Art. 14
 
@@ -1295,6 +1511,16 @@ Art. 16
 geändert
 
 -
+
+Art. 16 Abs. 3
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
 
 Art. 18 Abs. 1
 
@@ -1346,6 +1572,16 @@ geändert
 
 2020-27
 
+Art. 20 Abs. 1, a)
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
 Art. 20 Abs. 1, b)
 
 28.04.2019
@@ -1385,6 +1621,22 @@ Art. 20 Abs. 4
 eingefügt
 
 2020-27
+
+17
+
+173.000
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 21 Abs. 1
 
@@ -1476,6 +1728,16 @@ eingefügt
 
 2020-27
 
+Art. 24 Abs. 2, b)
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-10
+
 Art. 30
 
 28.04.2019
@@ -1505,22 +1767,6 @@ Art. 46a
 eingefügt
 
 -
-
-17
-
-173.000
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 46a
 
