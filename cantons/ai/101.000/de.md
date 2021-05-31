@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2018-05-01"
-source: "https://www.lexfind.ch/tolv/182452/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verfassung für den Eidgenössischen
 Stand Appenzell I. Rh.
-vom 24. November 1872 (Stand 1. Mai 2018)
+vom 24. November 1872 (Stand 1. Juni 2021)
 Von der ausserordentlichen Landsgemeinde am 24. Wintermonat 1872
 angenommen.
 
@@ -641,8 +641,7 @@ Ausscheidende Mitglieder des Grossen Rates sind sobald als möglich zu
 ersetzen. Das neu gewählte Mitglied tritt in die Amtsdauer des ausscheidenden Mitgliedes ein.
 6
 
-Die Bezirke können für die Wahl der Bezirksräte, der Mitglieder des Bezirksgerichts und der Vermittler sowie deren Stellvertreter eine höchstens
-vierjährige Amtsdauer beschliessen.
+Die Bezirke können für die Wahl der Bezirksräte, der Mitglieder des Bezirksgerichts und der Vermittler eine höchstens vierjährige Amtsdauer beschliessen. *
 7
 
 Art. 34
@@ -678,9 +677,8 @@ Hauptleute und Räte sorgen für die Ausführung der hoheitlichen Verfügungen, 
 VI. Richterliche Behörden
 Art. 38 *
 In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksgemeinde wählt
-für eine Amtsdauer von zwei Jahren einen Vermittler und einen Stellvertreter. Nicht wählbar sind die Mitglieder der Standeskommission, der Gerichte,
-sowie berufsmässige Parteivertreter. Das Nähere über Organisation, Geschäftsführung und Funktion des Vermittlers als Organ der Rechtspflege
-wird durch die Gesetzgebung bestimmt.
+einen Vermittler. Das Nähere über Organisation, Geschäftsführung und
+Funktion des Vermittlers als Organ der Rechtspflege wird durch die Gesetzgebung bestimmt. *
 1
 
 Art. 39 *
@@ -688,9 +686,12 @@ Das Bezirksgericht ist das Gericht erster Instanz in den seiner Beurteilung
 unterstellten Straf- und Zivilsachen nach Massgabe der Gesetzgebung.
 1
 
-Die Bildung von besonderen Abteilungen zur Erledigung der Geschäfte
-wird durch die Gesetzgebung geordnet.
+Dem Bezirksgericht gehören neben dem Präsidenten die von den Bezirksgemeinden gewählten Richter an. Für den Einsatz von Zwangsmassnahmenrichtern kann der Grosse Rat eine interkantonale Vereinbarung abschliessen. *
 2
+
+3
+
+Die Organisation des Bezirksgerichts wird durch das Gesetz bestimmt. *
 
 Art. 40 *
 Das Kantonsgericht ist als Zivil- und Strafgericht Berufungsinstanz gegen
@@ -734,11 +735,15 @@ die Gesetzgebung geregelt.
 3
 
 Art. 44 *
-Die Mitglieder der Gerichte dürfen nicht gleichzeitig mehr als einer ordentlichen Gerichtsbehörde im Kanton angehören.
+Die Mitglieder der Gerichte dürfen nicht gleichzeitig mehr als einer richterlichen Behörde im Kanton angehören. *
 1
 
-Die Mitglieder der Standeskommission, des Grossen Rates sowie die Bezirksräte können den Gerichten nicht angehören. *
+Die Mitglieder der Standeskommission, des Grossen Rates sowie die Bezirksräte können keiner richterlichen Behörde im Kanton angehören. *
 2
+
+3
+
+Berufsmässige Parteivertreter sind als Vermittler nicht wählbar. *
 
 Art. 45 *
 Die gesamte Organisation der bürgerlichen, der Straf- und Verwaltungsrechtspflege und das Verfahren wird im Übrigen im Rahmen der Verfassung
@@ -2114,6 +2119,76 @@ geändert
 
 -
 
+09.05.2021
+
+01.06.2021
+
+Art. 33 Abs. 7
+
+geändert
+
+2021-9
+
+09.05.2021
+
+01.06.2021
+
+Art. 38 Abs. 1
+
+geändert
+
+2021-9
+
+09.05.2021
+
+01.06.2021
+
+Art. 39 Abs. 2
+
+geändert
+
+2021-9
+
+09.05.2021
+
+01.06.2021
+
+Art. 39 Abs. 3
+
+eingefügt
+
+2021-9
+
+09.05.2021
+
+01.06.2021
+
+Art. 44 Abs. 1
+
+geändert
+
+2021-9
+
+09.05.2021
+
+01.06.2021
+
+Art. 44 Abs. 2
+
+geändert
+
+2021-9
+
+09.05.2021
+
+01.06.2021
+
+Art. 44 Abs. 3
+
+eingefügt
+
+2021-9
+
 21
 
 101.000
@@ -3032,6 +3107,16 @@ geändert
 
 -
 
+Art. 33 Abs. 7
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-9
+
 Art. 36
 
 30.04.1972
@@ -3102,6 +3187,16 @@ geändert
 
 -
 
+Art. 38 Abs. 1
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-9
+
 Art. 39
 
 24.04.1949
@@ -3121,6 +3216,41 @@ Art. 39
 geändert
 
 -
+
+Art. 39 Abs. 2
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-9
+
+24
+
+101.000
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
+Art. 39 Abs. 3
+
+09.05.2021
+
+01.06.2021
+
+eingefügt
+
+2021-9
 
 Art. 40
 
@@ -3151,21 +3281,6 @@ Art. 41
 geändert
 
 -
-
-24
-
-101.000
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 41
 
@@ -3227,6 +3342,16 @@ geändert
 
 -
 
+Art. 44 Abs. 1
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-9
+
 Art. 44 Abs. 2
 
 24.04.1994
@@ -3236,6 +3361,26 @@ Art. 44 Abs. 2
 geändert
 
 -
+
+Art. 44 Abs. 2
+
+09.05.2021
+
+01.06.2021
+
+geändert
+
+2021-9
+
+Art. 44 Abs. 3
+
+09.05.2021
+
+01.06.2021
+
+eingefügt
+
+2021-9
 
 Art. 45
 
