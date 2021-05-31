@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2021-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2871/show_as_json"
+version: "2021-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Räte und die Beziehungen zwischen den Gewa
 
 (GORBG)
 
-vom 28.03.1996 (Stand 01.02.2021)
+vom 28.03.1996 (Stand 01.06.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -828,9 +828,13 @@ verordnet:
 
 ###### Art. 94 Vernehmlassung
 
-<sup>1</sup> Der Staatsrat unterbreitet die wichtigen Vorlagen gesetzgeberischer Erlasse, vor allem jene, die dem obligatorischen und fakultativen Referendum unterliegen, einem Vernehmlassungsverfahren.
+<sup>1</sup> Der Staatsrat unterbreitet die wichtigen Vorlagen gesetzgeberischer Erlasse, vor allem jene, die dem obligatorischen und fakultativen Referendum unterliegen, einem Vernehmlassungsverfahren. Er gibt die Eröffnung aller Vernehmlassungsverfahren auf der Website des Staates Wallis bekannt. \*
 
-<sup>2</sup> Das Reglement des Staatsrates legt die Anwendungsmodalitäten zu dieser Bestimmung fest und bezeichnet namentlich die zu konsultierenden Personen und Kreise.
+<sup>1<sup>bis</sup></sup> Die Dauer des Vernehmlassungsverfahrens für gesetzgeberische Erlasse wird je nach Bedeutung und Dringlichkeit des Gegenstands festgelegt. \*
+
+<sup>1<sup>ter</sup></sup> In jedem Fall wird von der betreffenden Dienststelle ein Synthesebericht der Vernehmlassungsantworten erstellt. Dieser Bericht mit den erhaltenen Antworten wird auf der Website des Staates Wallis veröffentlicht und an die zuständige Kommission des Grossen Rates übermittelt. \*
+
+<sup>2</sup> Das Reglement des Staatsrates legt die Anwendungsmodalitäten zu dieser Bestimmung fest und bezeichnet namentlich die zu konsultierenden Personen und Kreise. Der Staatsrat veröffentlicht dieses Reglement. \*
 
 ###### Art. 95 Information
 
@@ -874,7 +878,7 @@ verordnet:
 
 <sup>2</sup> Die Botschaft enthält einen Gesamtüberblick über das Geschäft, namentlich bezüglich seiner Stellung in der integrierten Mehrjahresplanung, seiner Übereinstimmung mit den Gesetzen und den mit ihnen verbundenen parlamentarischen Vorstössen. \*
 
-<sup>3</sup> Sie gibt Auskunft über das Ergebnis des Vernehmlassungsverfahrens, die finanziellen Auswirkungen, den Einfluss auf den Personalbestand, die gesetzgeberischen Delegationen sowie den administrativen Aufwand. \*
+<sup>3</sup> Sie gibt Auskunft über das Ergebnis des Vernehmlassungsverfahrens, die finanziellen Auswirkungen, den Einfluss auf den Personalbestand, die gesetzgeberischen Delegationen sowie die Auswirkungen auf die Nachhaltigkeit (wirtschaftlich, ökologisch und sozial) und den administrativen Aufwand. \*
 
 <sup>4</sup> Sie gibt ebenfalls Auskunft über die Auswirkungen auf die Gemeindefinanzen und die Gemeindeautonomie sowie über die Übereinstimmung des Projekts mit der kantonalen Gesetzgebung über die Umsetzung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und Gemeinden. \*
 
@@ -1420,6 +1424,11 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | 13.09.2019 | 01.01.2021 | Art. 137 Abs. 2 | geändert | RO/AGS 2020-054 |
 | 09.09.2020 | 01.02.2021 | Art. 36 | Titel geändert | RO/AGS 2021-033, 2021-034 |
 | 09.09.2020 | 01.02.2021 | Art. 90a | eingefügt | RO/AGS 2021-033, 2021-034 |
+| 09.09.2020 | 01.06.2021 | Art. 94 Abs. 1 | geändert | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 94 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 94 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 94 Abs. 2 | geändert | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 100 Abs. 3 | geändert | RO/AGS 2021-063, 2021-064 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1501,6 +1510,10 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 77a | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 45/2008, 8/2009 |
 | Art. 87 | 15.02.2013 | 01.01.2014 | totalrevidiert | BO/Abl. 9/2013, 52/2013 |
 | Art. 90a | 09.09.2020 | 01.02.2021 | eingefügt | RO/AGS 2021-033, 2021-034 |
+| Art. 94 Abs. 1 | 09.09.2020 | 01.06.2021 | geändert | RO/AGS 2021-063, 2021-064 |
+| Art. 94 Abs. 1<sup>bis</sup> | 09.09.2020 | 01.06.2021 | eingefügt | RO/AGS 2021-063, 2021-064 |
+| Art. 94 Abs. 1<sup>ter</sup> | 09.09.2020 | 01.06.2021 | eingefügt | RO/AGS 2021-063, 2021-064 |
+| Art. 94 Abs. 2 | 09.09.2020 | 01.06.2021 | geändert | RO/AGS 2021-063, 2021-064 |
 | Art. 96 Abs. 1, a) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 Abs. 1, b) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 Abs. 1, c) | 15.12.2004 | 01.05.2005 | geändert | BO/Abl. 2/2005, 17/2005 |
@@ -1513,6 +1526,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 99 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 100 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 100 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
+| Art. 100 Abs. 3 | 09.09.2020 | 01.06.2021 | geändert | RO/AGS 2021-063, 2021-064 |
 | Art. 100 Abs. 4 | 16.06.2010 | 01.01.2011 | geändert | BO/Abl. 28/2010 |
 | Art. 100 Abs. 5 | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 45/2008, 8/2009 |
 | Art. 102 Abs. 1 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |

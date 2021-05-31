@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2021-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2871/show_as_json"
+version: "2021-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des Conseils et les rapports entre les pouvoirs
 
 (LOCRP)
 
-du 28.03.1996 (état 01.02.2021)
+du 28.03.1996 (état 01.06.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -828,9 +828,13 @@ ordonne:
 
 ###### Art. 94 Consultation
 
-<sup>1</sup> Le Conseil d'Etat soumet à une procédure de consultation les projets importants d'actes législatifs, en particulier ceux soumis au référendum obligatoire et facultatif.
+<sup>1</sup> Le Conseil d'Etat soumet à une procédure de consultation les projets importants d'actes législatifs, en particulier ceux soumis au référendum obligatoire et facultatif. Il fait la publicité de l'ouverture de toutes les procédures de consultation sur le site internet de l'Etat du Valais. \*
 
-<sup>2</sup> Le règlement du Conseil d'Etat fixe les modalités d'application de cette disposition et désigne notamment les personnes et cercles consultés.
+<sup>1<sup>bis</sup></sup> La durée de la procédure de consultation pour un acte législatif est fixée en fonction de l'importance et de l'urgence de l'objet. \*
+
+<sup>1<sup>ter</sup></sup> Dans tous les cas, un rapport de synthèse des réponses à la consultation est rédigé par le service concerné. Ce rapport, avec les réponses reçues, est publié sur le site internet de l'Etat du Valais et transmis à la commission compétente du Grand Conseil. \*
+
+<sup>2</sup> Le règlement du Conseil d'Etat fixe les modalités d'application de cette disposition et désigne notamment les personnes et cercles consultés. Le Conseil d'Etat rend public ce règlement. \*
 
 ###### Art. 95 Information
 
@@ -874,7 +878,7 @@ ordonne:
 
 <sup>2</sup> Le message présente une vue d'ensemble du projet, notamment quant à sa place dans la planification intégrée pluriannuelle, sa conformité à la législation et quant aux interventions parlementaires qui lui sont liées. \*
 
-<sup>3</sup> Il renseigne sur le résultat de la procédure de consultation, les répercussions financières, les incidences sur l’état du personnel, les délégations législatives ainsi que les charges administratives. \*
+<sup>3</sup> Il renseigne sur le résultat de la procédure de consultation, les répercussions financières, les incidences sur l’état du personnel, les délégations législatives ainsi que les impacts en termes de durabilité (économique, environnementale et sociale) et les charges administratives. \*
 
 <sup>4</sup> Il rapporte également sur les répercussions en matière de finances et d'autonomie communales, et sur la conformité du projet à la législation cantonale concernant la mise en oeuvre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération, le canton et les communes. \*
 
@@ -1420,6 +1424,11 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | 13.09.2019 | 01.01.2021 | Art. 137 al. 2 | modifié | RO/AGS 2020-054 |
 | 09.09.2020 | 01.02.2021 | Art. 36 | titre modifié | RO/AGS 2021-033, 2021-034 |
 | 09.09.2020 | 01.02.2021 | Art. 90a | introduit | RO/AGS 2021-033, 2021-034 |
+| 09.09.2020 | 01.06.2021 | Art. 94 al. 1 | modifié | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 94 al. 1<sup>bis</sup> | introduit | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 94 al. 1<sup>ter</sup> | introduit | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 94 al. 2 | modifié | RO/AGS 2021-063, 2021-064 |
+| 09.09.2020 | 01.06.2021 | Art. 100 al. 3 | modifié | RO/AGS 2021-063, 2021-064 |
 
 # Tableau des modifications par disposition
 
@@ -1501,6 +1510,10 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 77a | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 45/2008, 8/2009 |
 | Art. 87 | 15.02.2013 | 01.01.2014 | révisé totalement | BO/Abl. 9/2013, 52/2013 |
 | Art. 90a | 09.09.2020 | 01.02.2021 | introduit | RO/AGS 2021-033, 2021-034 |
+| Art. 94 al. 1 | 09.09.2020 | 01.06.2021 | modifié | RO/AGS 2021-063, 2021-064 |
+| Art. 94 al. 1<sup>bis</sup> | 09.09.2020 | 01.06.2021 | introduit | RO/AGS 2021-063, 2021-064 |
+| Art. 94 al. 1<sup>ter</sup> | 09.09.2020 | 01.06.2021 | introduit | RO/AGS 2021-063, 2021-064 |
+| Art. 94 al. 2 | 09.09.2020 | 01.06.2021 | modifié | RO/AGS 2021-063, 2021-064 |
 | Art. 96 al. 1, a) | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 al. 1, b) | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
 | Art. 96 al. 1, c) | 15.12.2004 | 01.05.2005 | modifié | BO/Abl. 2/2005, 17/2005 |
@@ -1513,6 +1526,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 99 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 100 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 100 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
+| Art. 100 al. 3 | 09.09.2020 | 01.06.2021 | modifié | RO/AGS 2021-063, 2021-064 |
 | Art. 100 al. 4 | 16.06.2010 | 01.01.2011 | modifié | BO/Abl. 28/2010 |
 | Art. 100 al. 5 | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 45/2008, 8/2009 |
 | Art. 102 al. 1 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
