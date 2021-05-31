@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2020-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20200829/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20200829-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2013-602-20210601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sui controlli della circolazione delle specie di fauna<br>e
 
 (Ordinanza sui controlli CITES)
 
-del 4 settembre 2013 (Stato 29 agosto 2020)
+del 4 settembre 2013 (Stato 1° giugno 2021) (Stato 1° giugno 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -502,59 +502,56 @@ Allegato 3
 | Paese | Animale, pianta, prodotto | Notifica<sup>[^15]</sup> |
 |---|---|---|
 | Afghanistan | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2013/018 (17 mag. 2013) |
-| Belize | Myrmecophila tibicinis | N. 2019/027 (6 mag. 2019) |
-| Benin | Chamaeleo gracilis | N. 2019/027 (6 mag. 2019) |
-|  | Chamaeleo senegalensis | N. 2019/027 (6 mag. 2019) |
-|  | Klinixys homeana | N. 2019/027 (6 mag. 2019) |
-|  | Pandinus imperator | N. 2019/027 (6 mag. 2019) |
-| Camerun | Trioceros quadricornis | N. 2019/027 (6 mag. 2019) |
-|  | Trioceros montium | N. 2019/027 (6 mag. 2019) |
-| Costa d’Avorio | Pericopsis elata | N. 2019/027 (6 mag. 2019) |
-| Figi | Plerogyra simplex | N. 2019/027 (6 mag. 2019) |
-|  | Plerogyra sinuosa | N. 2019/027 (6 mag. 2019) |
-| Ghana | Chamaeleo gracilis | N. 2019/027 (6 mag. 2019) |
-|  | Chamaeleo senegalensis | N. 2019/027 (6 mag. 2019) |
-|  | Pandinus imperator | N. 2019/027 (6 mag. 2019) |
+| Belize | Myrmecophila tibicinis | N. 2020/006 (20 gen. 2020) |
+| Benin | Chamaeleo gracilis | N. 2020/006 (20 gen. 2020) |
+|  | Chamaeleo senegalensis | N. 2020/006 (20 gen. 2020) |
+|  | Klinixys homeana | N. 2020/006 (20 gen. 2020) |
+|  | Pandinus imperator | N. 2020/006 (20 gen. 2020) |
+| Camerun | Trioceros quadricornis | N. 2020/006 (20 gen. 2020) |
+|  | Trioceros montium | N. 2020/006 (20 gen. 2020) |
+| Congo (Repubblica democratica del) | Manis spp. | N. 2018/082 (1. nov. 2018) |
+|  | Poicephalus fuscicollis <br>(nome precedente P. robustus) | N. 2020/006 (20 gen. 2020) |
+|  | Psittacus erithacus | N. 2018/081 (1. nov. 2018) |
+| Costa d’Avorio | Pericopsis elata | N. 2020/006 (20 gen. 2020) |
+| Figi | Plerogyra simplex | N. 2020/006 (20 gen. 2020) |
+|  | Plerogyra sinuosa | N. 2020/006 (20 gen. 2020) |
+| Ghana | Chamaeleo gracilis | N. 2020/006 (20 gen. 2020) |
+|  | Chamaeleo senegalensis | N. 2020/006 (20 gen. 2020) |
+|  | Pandinus imperator | N. 2020/006 (20 gen. 2020) |
 | Gibuti | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2018/015 (30 gen. 2018) |
-| Grenada | Strombus gigas | N. 2019/027 (6 mag. 2019) |
+| Grenada | Strombus gigas | N. 2020/006 (20 gen. 2020) |
 |  | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2016/022 (16 mar. 2016) |
-| Guinea | Balearica pavonina | N. 2019/027 (6 mag. 2019) |
-|  | Hippocampus algiricus | N. 2019/027 (6 mag. 2019) |
-|  | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2013/017 (16 mag. 2013) |
-| Guinea Equatoriale | Prunus africana | N. 2019/027 (6 mag. 2019) |
-|  | Trioceros feae (nome precedente Chamaeleo spp.) | N. 2019/027 (6. mag. 2019) |
-| Haiti (Stato non contraente) | Strombus gigas | N. 2019/027 (6 mag. 2019) |
-| Isole Salomone | Corucia zebrata | N. 2019/027 (6 mag. 2019) |
-|  | Ornithoptera priamus (nome precedente O. urvillianus) | N. 2019/027 (6 mag. 2019) |
-|  | Ornithoptera victoriae | N. 2019/027 (6 mag. 2019) |
-|  | Tridacna derasa, T. crocea, T. gigas, T. maxima e T. squamosa | N. 2019/027 (6 mag. 2019) |
-| Laos (Repubblica Popolare Democratica del) | *Macaca fascicularis* | N. 2019/027 (6 mag. 2019) |
+| Guinea | Hippocampus algiricus | N. 2020/006 (20 gen. 2020) |
+|  | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2019/075 (19 dic. 2019) |
+| Guinea Equatoriale | Prunus africana | N. 2020/006 (20 gen. 2020) |
+|  | Trioceros feae <br>(nome precedente Chamaeleo spp.) | N. 2020/006 (20 gen. 2020) |
+| Haiti (Stato non contraente) | Strombus gigas | N. 2020/006 (20 gen. 2020) |
+| Isole Salomone | Corucia zebrata | N. 2020/006 (20 gen. 2020) |
+|  | Ornithoptera priamus <br>(nome precedente O. urvillianus) | N. 2020/006 (20 gen. 2020) |
+|  | Ornithoptera victoriae | N. 2020/006 (20 gen. 2020) |
+|  | Tridacna derasa, T. crocea, <br>T. gigas, T. maxima, T. squamosa | N. 2020/006 (20 gen. 2020) |
+| Laos | *Macaca fascicularis* | N. 2020/006 (20 gen. 2020) |
 |  | Dalbergia spp. | N. 2018/083 (1 nov. 2018) |
-|  | Dendrobium nobile | N. 2019/027 (6 mag. 2019) |
+|  | Dendrobium nobile | N. 2020/006 (20 gen. 2020) |
 | Liberia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2018/012 (22 gen. 2018) |
-| Madagascar | Coracopis vasa | N. 2019/027 (6 mag. 2019) |
-|  | Furcifer labordi | N. 2019/027 (6 mag. 2019) |
-|  | Phelsuma borai, P. breviceps, P. gouldi, P. hoeschi, P. ravenala e P. standingi | N. 2019/027 (6 mag. 2019) |
+| Madagascar | Coracopis vasa | N. 2020/006 (20 gen. 2020) |
+|  | Furcifer labordi | N. 2020/006 (20 gen. 2020) |
+|  | Phelsuma borai, P. gouldi, <br>P. hoeschi, P. ravenala | N. 2020/006 (20 gen. 2020) |
 |  | *Dalbergia*spp. | N. 2018/007 (15 gen. 2018) |
 |  | *Diospyros*spp. | N. 2018/007 (15 gen. 2018) |
-| Mali | Uromastyx dispar | N. 2019/027 (6 mag. 2019) |
-| Mozambico | Smaug mossambicus | N. 2019/027 (6 mag. 2019) |
-|  | Cordylus tropidosternum | N. 2019/027 (6 mag. 2019) |
-|  | Cycas thourasii | N. 2019/027 (6 mag. 2019) |
-| Niger | Chamaeleo africanus | N. 2019/027 (6 mag. 2019) |
+| Mali | Uromastyx dispar | N. 2020/006 (20 gen. 2020) |
+| Mozambico | Smaug mossambicus | N. 2020/006 (20 gen. 2020) |
+|  | Cordylus tropidosternum | N. 2020/006 (20 gen. 2020) |
+|  | Cycas thourasii | N. 2020/006 (20 gen. 2020) |
+| Niger | Chamaeleo africanus | N. 2020/006 (20 gen. 2020) |
 | Nigeria | Pterocarpus erinaceus | N. 2018/084 (1 nov. 2018) |
-| Repubblica democratica del Congo | Manis spp. | N. 2018/082 (1. nov. 2018) |
-|  | Poicephalus robustus | N. 2019/027 (6 mag. 2019) |
-|  | Psittacus erithacus | N. 2018/081 (1. nov. 2018) |
-| Senegal | Hippocampus algiricus | N. 2019/027 (6 mag. 2019) |
+| Senegal | Hippocampus algiricus | N. 2020/006 (20 gen. 2020) |
 | Somalia | Tutte le importazioni, esportazioni e riesportazioni commerciali | N. 2019/035 (4 lug. 2019) |
-| Sudan | Balearica pavonina | N. 2019/027 (6 mag. 2019) |
-| Sudan del Sud | Balearica pavonina | N. 2019/027 (6 mag. 2019) |
 | Tanzania | Kinyongia fischeri | N. 2019/027 (6 mag. 2019) |
 |  | *Kinyongia tavetana* | N. 2019/027 (6 mag. 2019) |
 |  | Balearica regulorum | N. 2019/027 (6 mag. 2019) |
-| Togo | Poicephalus fuscicollis (nome precedente P. robustus) | N. 2019/027 (6 mag. 2019) |
-|  | Pandinus imperator | N. 2019/027 (6 mag. 2019) |
+| Togo | Poicephalus fuscicollis <br>(nome precedente P. robustus) | N. 2019/027 (20 gen. 2020) |
+|  | Pandinus imperator | N. 2020/006 (20 gen. 2020) |
 
 Allegato 4
 

@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2020-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20200829/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20200829-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20210601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur le contrôle de la circulation des espèces de faune et
 
 (Ordonnance sur les contrôles CITES)
 
-du 4 septembre 2013 (Etat le 29 août 2020)
+du 4 septembre 2013 (Etat le 1<sup>er</sup> juin 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -507,72 +507,59 @@ Annexe 3
 
 # Animaux et plantes, parties et produits dont l’importation est interdite
 
-| Pays | Animal, plante, produit | Notification<sup>[^15]</sup> |
+| Pays | Animal, plante, produit | Notification[^15] |
 |---|---|---|
 | Afghanistan | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2013/018 (17 mai 2013) |
-| Belize | Myrmecophila tibicinis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Bénin | Chamaeleo gracilis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Chamaeleo senegalensis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Klinixys homeana | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Pandinus imperator | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Cameroun | Trioceros quadricornis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Côte d’Ivoire | Pericopsis elata | N<sup>o</sup> 2018/006 (15 janvier 2018) |
+| Belize | Myrmecophila tibicinis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Bénin | Chamaeleo gracilis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Chamaeleo senegalensis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Klinixys homeana | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Pandinus imperator | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Cameroun | Trioceros quadricornis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Trioceros montium | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Côte d’Ivoire | Pericopsis elata | N<sup>o</sup> 2020/006 (20 janvier 2020) |
 | Djibouti | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2018/015 (30 janvier 2018) |
-| Les îles Fidji | Plerogyra simplex | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Plerogyra sinuosa | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Ghana | Pandinus imperator | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Chamaeleo gracilis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Chamaeleo senegalensis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Grenade | Strombus gigas | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Guinée | Balearica pavonina | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Hippocampus algiricus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2013/017 (16 mai 2013) |
-| Guinée équatoriale | Trioceros feae | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Prunus africana | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Haïti (État non contractant) | Strombus gigas | N<sup>o</sup> 2018/006 (15. janvier 2018) |
-| Îles Salomon | Corucia zebrata | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Ornithoptera urvillianus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Ornithoptera victoriae | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Tridacna derasa, T. crocea, T. gigas, T. maxima et T. squamosa | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Laos | Cuora galbinifrons | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Heosemys annandalii | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Heosemys grandis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Macaca fascicularis | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | *Naja*spp. (= *N. atra, N. kaouthia, N. siamensis*) | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Ptyas mucosus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Python reticulatus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
+| Les îles Fidji | Plerogyra simplex | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Plerogyra sinuosa | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Ghana | Chamaeleo gracilis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Chamaeleo senegalensis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Pandinus imperator | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Grenade | Strombus gigas | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2016/022 (16 mars 2016) |
+| Guinée | Hippocampus algiricus | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2019/075 (19 décembre 2019) |
+| Guinée équatoriale | Prunus africana | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Trioceros feae (autrefois Chamaeleo spp.) | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Haïti (État non contractant) | Strombus gigas | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Îles Salomon | Corucia zebrata | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Ornithoptera priamus (autrefois O. urvillianus) | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Ornithoptera victoriae | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Tridacna derasa, T. crocea, T. gigas, T. maxima et T. squamosa | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Laos | Macaca fascicularis | N<sup>o</sup> 2020/006 (20 janvier 2020) |
 |  | Dalbergia spp. | N<sup>o</sup> 2018/083 (1<sup>er</sup> novembre 2018) |
-|  | Dendrobium nobile | N<sup>o</sup> 2018/006 (15 janvier 2018) |
+|  | Dendrobium nobile | N<sup>o</sup> 2020/006 (20 janvier 2020) |
 | Liberia | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2018/012 (22 janvier 2018) |
-| Madagascar | Coracopsis vasa | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Furcifer labordi | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Phelsuma borai, P. breviceps, P. gouldi, P. hoeschi, P. ravenala und P. standingi | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Dalbergia spp. | N<sup>o</sup> 2017/047 (27 juin 2017) |
-|  | Diospyros spp. | N<sup>o</sup> 2017/047 (27 juin 2017) |
-| Mali | Poicephalus robustus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Uromastyx dispar | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Mozambique | Cordylus mossambicus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Cordylus tropidosternum | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Cycadaceae, Stangeriaceae et Zamiaceae | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Niger | Chamaeleo africanus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Nigeria | Pterocarpus erinaceus | N<sup>o</sup> 2018/084 (1<sup>er</sup> novembre 2018) |
+| Madagascar | Coracopsis vasa | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Furcifer labordi | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Phelsuma borai, P. gouldi, P. hoeschiet P. ravenala | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Dalbergia spp. | N<sup>o</sup> 2018/007 (15 janvier 2018) |
+|  | Diospyros spp. | N<sup>o</sup> 2018/007 (15 janvier 2018) |
+| Mali | Uromastyx dispar | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Mozambique | Smaug mossambicus | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Cordylus tropidosternum | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Cycas thourasii | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Niger | Chamaeleo africanus | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Nigéria | Pterocarpus erinaceus | N<sup>o</sup> 2018/084 (1<sup>er</sup> novembre 2018) |
 | République démocratique du Congo | Manis spp. | N<sup>o</sup> 2018/082 (1<sup>er</sup> novembre 2018) |
-|  | Poicephalus robustus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
+|  | Poicephalus fuscicollis (autrefois P. robustus) | N<sup>o</sup> 2020/006 (20 janvier 2020) |
 |  | Psittacus erithacus | N<sup>o</sup> 2018/081 (1<sup>er</sup> novembre 2018) |
-| Sénégal | Hippocampus algiricus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
+| Sénégal | Hippocampus algiricus | N<sup>o</sup> 2020/006 (20 janvier 2020) |
 | Somalie | toutes les importations, exportations et réexportations commerciales | N<sup>o</sup> 2019/035 (4 juillet 2019) |
-| Soudan | Balearica pavonina | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Soudan du Sud | Balearica pavonina | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Tanzanie | Agapornis fischeri | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Malacochersus tornieri Est autorisé le commerce de spécimens produits dans des établissements d’élevage pour lesquels un quota d’exportation annuel a été convenu entre l’organe de gestion CITES et le Secrétariat CITES. | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Prunus africana | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Kinyongia fischeri | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Kinyongia tavetana | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Balearica regulorum | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Togo | Poicephalus robustus | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-|  | Pandinus imperator | N<sup>o</sup> 2018/006 (15 janvier 2018) |
-| Vietnam | Hippocampus kuda | N<sup>o</sup> 2018/006 (15 janvier 2018) |
+| Tanzanie | Kinyongia fischeri | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Kinyongia tavetana | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Balearica regulorum | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+| Togo | Poicephalus fuscicollis (autrefois P. robustus) | N<sup>o</sup> 2020/006 (20 janvier 2020) |
+|  | Pandinus imperator | N<sup>o</sup> 2020/006 (20 janvier 2020) |
 
 Annexe 4
 
@@ -609,7 +596,7 @@ Annexe 5
 [^8]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 fév. 2018, en vigueur depuis le 1er avr. 2018 (RO 2018 1033).
 [^9]: RS 0.453
 [^10]: RS 0.453
-[^11]: [RO 2007 2677, 2008 2433, 2010 5389, 2012 583 6479, 2013 2689]
+[^11]: [RO 2007 2677; 2008 2433; 2010 5389; 2012 583, 6479; 2013 2689]
 [^12]: [RO 1980 1878]
 [^13]: RS 0.453
 [^14]: Les quantités indiquées se rapportent au poids du bois protégé.
