@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-05-25"
-source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2994/show_as_json"
+version: "2021-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2996/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (Covid-19 Vo BL)
 
-Vom 10.11.2020 (Stand 25.05.2021)
+Vom 10.11.2020 (Stand 01.06.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -62,11 +62,7 @@ beschliesst:
 
 ###### § 6 \* …
 
-###### § 6a \* Besondere Bestimmungen im Gesundheitsbereich
-
-<sup>1</sup> In Spitälern gilt ein generelles Besuchsverbot.
-
-<sup>2</sup> Über Ausnahmen entscheidet das Spital.
+###### § 6a \* …
 
 ###### § 7 Strafbestimmung
 
@@ -87,6 +83,7 @@ GS 2020.085
 | 18.01.2021 | 20.01.2021 | § 4 Abs. 2, Bst. a. | geändert | GS 2021.003 |
 | 18.01.2021 | 20.01.2021 | § 4 Abs. 2, Bst. e. | geändert | GS 2021.003 |
 | 23.02.2021 | 01.03.2021 | § 2 | aufgehoben | GS 2021.015 |
+| 25.05.2021 | 01.06.2021 | § 6a | aufgehoben | GS 2021.045 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -101,6 +98,7 @@ GS 2020.085
 | § 5 Abs. 1 | 17.11.2020 | 17.11.2020 | geändert | GS 2020.089 |
 | § 6 | 18.12.2020 | 19.12.2020 | aufgehoben | GS 2020.121 |
 | § 6a | 18.12.2020 | 19.12.2020 | eingefügt | GS 2020.121 |
+| § 6a | 25.05.2021 | 01.06.2021 | aufgehoben | GS 2021.045 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
