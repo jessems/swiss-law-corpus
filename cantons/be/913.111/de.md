@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200811/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Verfahren bei Boden- und Waldverbesserungen (VBWV)
-vom 05.11.1997 (Stand 01.04.2021)
+vom 05.11.1997 (Stand 01.06.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 33 des Kantonalen Landwirtschaftsgesetzes vom 16. Juni
@@ -148,12 +148,7 @@ Feststellung der dinglichen Rechte
 1
 Differenzen zwischen Grundbuch, Vermessungswerk und den tatsächlichen
 Verhältnissen sind nach Möglichkeit zu berichtigen.
-Art. 10
-Notariatsarbeiten
-1
-Die der Notarin oder dem Notar zugewiesenen Arbeiten im Rahmen des Boden- und Waldverbesserungsunternehmens sind ihr oder ihm von der Trägerin
-unter Berücksichtigung des Arbeitsaufwandes und der Bedeutung der einzelnen Verrichtungen gemäss einer im Einvernehmen mit der ASP ausgearbeiteten speziellen Honorarordnung des Verbandes bernischer Notarinnen und Notare angemessen zu vergüten. *
-Art. 11 *
+Art. 10–11 *
 
 …
 
@@ -161,11 +156,6 @@ Art. 12
 2. Verfahren
 1
 Die oder der Vorsitzende bestimmt und instruiert das Verfahren.
-
-913.111
-
-4
-
 2
 
 Die Bodenverbesserungskommission entscheidet nach Anhörung der Parteien; die zuständige Stelle und die Trägerin, soweit sie nicht selber Partei ist,
@@ -180,6 +170,11 @@ Art. 13
 1
 Die Gerichtsschreiberin oder der Gerichtsschreiber ist berechtigt, im Auftrage
 der oder des Vorsitzenden Instruktionsverfügungen zu unterzeichnen. *
+
+913.111
+
+4
+
 2
 
 Sie oder er führt das Verhandlungsprotokoll und fertigt nach den Erwägungen
@@ -217,6 +212,13 @@ Vorarbeiten
 1
 Die Initiantinnen und Initianten leiten das Verfahren ein, indem sie um die
 amtliche Mitwirkung nachsuchen und ein Projekt ausarbeiten.
+2
+
+Für die Kosten des Projektes und des Gründungsverfahrens haften die Initiantinnen und Initianten, sofern sie nicht von der Gemeinde zu tragen sind.
+3
+
+Die Gemeinde trägt die Kosten der Projektauflage und der Eigentümerversammlungen bis und mit der Genossenschaftsgründung.
+
 1)
 
 BSG 155.21
@@ -225,12 +227,6 @@ BSG 155.21
 
 913.111
 
-2
-
-Für die Kosten des Projektes und des Gründungsverfahrens haften die Initiantinnen und Initianten, sofern sie nicht von der Gemeinde zu tragen sind.
-3
-
-Die Gemeinde trägt die Kosten der Projektauflage und der Eigentümerversammlungen bis und mit der Genossenschaftsgründung.
 Art. 18
 2. Auflage
 1
@@ -267,6 +263,12 @@ bekannten Eigentümerinnen und Eigentümer von Grundstücken im Beizugsgebiet ei
 
 Sind mehrere Gemeinden am Unternehmen beteiligt, so übernimmt die
 Gemeinde mit der grössten Beizugsfläche die Leitung.
+Art. 20
+Verfahren vor dem Durchführungsbeschluss
+1
+Sofern es zweckmässig ist, hat die zuständige Stelle im Einvernehmen mit
+den Initiantinnen und Initianten eine Kommission einzusetzen, die bis zur Wahl
+der Schätzungskommission deren Aufgaben übernimmt.
 
 1)
 
@@ -276,12 +278,6 @@ BSG 913.1
 
 6
 
-Art. 20
-Verfahren vor dem Durchführungsbeschluss
-1
-Sofern es zweckmässig ist, hat die zuständige Stelle im Einvernehmen mit
-den Initiantinnen und Initianten eine Kommission einzusetzen, die bis zur Wahl
-der Schätzungskommission deren Aufgaben übernimmt.
 Art. 21
 
 Beschlussfassung bei nicht körperschaftlich organisierten Personen
@@ -321,16 +317,19 @@ Initianten und der Gemeinschaft mit befreiender Wirkung für diese auf die Genos
 
 Der Genehmigungsbeschluss verpflichtet alle Beteiligten zur Mitwirkung.
 
-7
-
-913.111
-
 3
 
 Vorhaben von Gemeinden, Bäuerten, Korporationen und anderen Körperschaften, bei denen auch Grundstücke Dritter beigezogen werden, sowie von
 Alpkorporationen im Sinne von Artikel 103 und 104 des Gesetzes vom 28. Mai
 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG
 ZGB)1) bedürfen der Genehmigung durch die Wirtschafts-, Energie- und Umweltdirektion wie ein genossenschaftliches Unternehmen. *
+1)
+
+BSG 211.1
+
+7
+
+913.111
 
 3 Die Boden- oder Waldverbesserungsgenossenschaft
 Art. 25
@@ -366,15 +365,6 @@ Art. 27
 2. Vorstand
 1
 Dem Vorstand der Genossenschaft obliegt die ganze Geschäftsführung, soweit diese in den Statuten nicht ausdrücklich der Genossenschaftsversammlung vorbehalten ist.
-
-1)
-
-BSG 211.1
-
-913.111
-
-8
-
 2
 
 Als Präsidentin oder Präsident, Sekretärin oder Sekretär und Kassiererin oder
@@ -383,6 +373,11 @@ oder Eigentümer von beigezogenen Grundstücken sind.
 3
 
 Familienangehörige und Pächterinnen und Pächter können als bevollmächtigte Vertretung der Grundeigentümerinnen und Grundeigentümer in den Vorstand gewählt werden.
+
+913.111
+
+8
+
 Art. 28
 3. Schätzungskommission
 1
@@ -422,10 +417,6 @@ Die Rechnungsrevisorinnen und -revisoren überprüfen die Genossenschaftsrechnun
 
 Sie erstatten der Genossenschaftsversammlung Bericht.
 
-9
-
-913.111
-
 Art. 29
 Statuten
 1
@@ -437,9 +428,6 @@ d
 e
 f
 g
-h
-i
-k
 
 Zweck, Umfang und allfällige Sektionen des Unternehmens,
 Rechte und Pflichten der Genossenschaftsmitglieder,
@@ -448,6 +436,13 @@ Wahl der Projektleitung und der übrigen Beauftragten,
 Ausführung des Unternehmens,
 Vorgehen bei Projektänderungen,
 Unterhalt des Unternehmens,
+
+9
+h
+i
+k
+
+913.111
 Kostenverteilung für Bau und Unterhalt,
 Buchführung und Rechnungslegung und
 Rechnungsprüfung.
@@ -483,11 +478,6 @@ Genossenschaften, deren Organisation sich nach der Strukturverbesserungsgesetzge
 Sie haben den zuständigen Steuerbehörden auf Verlangen eine Bestätigung
 der ASP über die Massgeblichkeit der Strukturverbesserungsgesetzgebung
 vorzulegen.
-
-913.111
-
-10
-
 Art. 32
 Änderungen
 1
@@ -497,6 +487,11 @@ zu einer neuen Genossenschaft vereinigen, andere Genossenschaften übernehmen, s
 
 Perimeteränderungen können von den davon betroffenen Grundeigentümerinnen und Grundeigentümern, dem Vorstand der Genossenschaft oder der
 Schätzungskommission beantragt werden.
+
+913.111
+
+10
+
 3
 
 Bei unwesentlichen Perimeteränderungen genügt an Stelle der Auflage die
@@ -530,11 +525,6 @@ Soweit es das Unternehmen erfordert, können Dienstbarkeiten und Grundlasten err
 
 Unter der gleichen Voraussetzung können öffentlich-rechtliche Eigentumsbeschränkungen (Durchgangsrechte, Reckwege, Reistrechte und dergleichen)
 angeordnet oder übertragen werden.
-
-11
-
-913.111
-
 Art. 35
 Gemeinsame Anlagen
 1
@@ -546,6 +536,11 @@ Die Übernahme dieser Anlagen durch Gemeinden oder andere Körperschaften bleibt
 
 Soweit zweckmässig, ist bei Weganlagen, Wasserbauten und dergleichen das
 anstossende Grundeigentum neu zu ordnen. *
+
+11
+
+913.111
+
 Art. 36
 Nachträgliche Änderungen
 1
@@ -581,11 +576,6 @@ die Bewertung des alten Besitzstandes.
 
 Die Schätzungskommission bereitet die für das Unternehmen massgebenden
 Bonitierungsvorschriften vor.
-
-913.111
-
-12
-
 3
 
 Grundlage für die Bonitierung von Kulturland und Wald bildet in der Regel die
@@ -594,6 +584,11 @@ Bodenwertkarte, für den Wald zusätzlich der Bestandeswert (Wert der Bestockung
 
 Ausgehend von der Bodenwertkarte ermittelt die Schätzungskommission die
 Bonitierungswerte.
+
+913.111
+
+12
+
 5
 
 Über den Bestand bestrittener privater Rechte und Lasten urteilt das zuständige Regionalgericht. Bestrittene Rechte sind als bestehend zu betrachten,
@@ -628,26 +623,26 @@ Die beteiligten Grundeigentümerinnen und Grundeigentümer haben Anspruch
 auf eine Entschädigung in Geld, wenn
 a
 b
+c
+d
+e
 
 Wertunterschiede zwischen dem Anspruch auf Neuzuteilung und den neu
 zugewiesenen Grundstücken auszugleichen sind;
 nur ein kleines Grundstück von geringem Wert eingeworfen wurde und
 kein entsprechender Realersatz geleistet werden kann;
+keine anspruchsgerechte Zuteilung möglich ist und die angebotene Minderzuteilung als unzumutbar erscheint;
+sie besondere Leistungen zu erbringen haben, die nicht durch Realersatz
+abgegolten werden können oder
+sie andere Nachteile erleiden, die nach den Grundsätzen des Enteignungsrechts einen Entschädigungsanspruch begründen. Vorbehalten
+bleibt der Ausgleich im Rahmen der Kostenverteilung.
 
 13
 
 913.111
 
-c
-
-keine anspruchsgerechte Zuteilung möglich ist und die angebotene Minderzuteilung als unzumutbar erscheint;
-d
-sie besondere Leistungen zu erbringen haben, die nicht durch Realersatz
-abgegolten werden können oder
-e
-sie andere Nachteile erleiden, die nach den Grundsätzen des Enteignungsrechts einen Entschädigungsanspruch begründen. Vorbehalten
-bleibt der Ausgleich im Rahmen der Kostenverteilung.
 2
+
 Im Falle einer Mehrzuteilung gemäss Absatz 1 Buchstabe a oder wenn ihr
 oder ihm aus dem Unternehmen auf andere Weise besondere Vorteile erwachsen, hat die Grundeigentümerin oder der Grundeigentümer der Trägerin
 eine Entschädigung zu leisten.
@@ -678,11 +673,6 @@ Art. 46
 1
 Bei gemeinschaftlichen Unternehmen hat sich die Trägerin spätestens nach
 Abschluss desselben im Hinblick auf den Unterhalt, die Benützung und die Verwaltung des Werks zu organisieren.
-
-913.111
-
-14
-
 2
 
 Das Unterhalts- und Benützungsreglement unterliegt der Genehmigung durch
@@ -692,6 +682,11 @@ ein Unterhaltsfonds zu äufnen ist.
 
 Übernimmt eine Gemeinde oder eine Dritte oder ein Dritter den Unterhalt, so
 bezeichnet die zuständige Stelle die zu dessen Sicherung erforderlichen Massnahmen.
+
+913.111
+
+14
+
 4
 
 Ein Benutzungsanspruch besteht nur im Rahmen der Leistungsfähigkeit der
@@ -732,11 +727,6 @@ Garantieerklärung
 Ist die Gemeinde Bauherrin, kann sie anstelle der Grundbuchanmerkung eine
 Garantieverpflichtung für die Rückerstattungen im Sinne der eidgenössischen
 Bodenverbesserungsverordnung eingehen.
-
-15
-
-913.111
-
 2
 
 Eine Baubewilligung darf erst erteilt werden, wenn die Rückerstattung erfolgt
@@ -747,6 +737,11 @@ Rückerstattungspflicht aufmerksam.
 Der Anschluss nicht landwirtschaftlich genutzter Liegenschaften an eine mit
 Boden- oder Waldverbesserungsbeiträgen errichtete Wasserversorgung ist erst
 zulässig, wenn der zurückzuerstattende Betrag bezahlt ist.
+
+15
+
+913.111
+
 Art. 50
 Verjährung
 1
@@ -779,11 +774,6 @@ schriftlich mit Begründung bei der Gemeindeschreiberei einzureichen sind. *
 Bei Unternehmen, die der Umweltverträglichkeitsprüfung unterliegen, sind in
 jedem Fall zusätzlich der Umweltverträglichkeitsbericht und der Bericht des
 Amts für Umwelt und Energie aufzulegen. *
-
-913.111
-
-16
-
 Art. 52
 
 Einsprache
@@ -797,6 +787,11 @@ Die Schätzungskommission versucht, zusammen mit der Projektleitung, der
 Einsprecherin oder dem Einsprecher sowie allfällig weiteren von der Einsprache betroffenen Grundeigentümerinnen und Grundeigentümern eine gütliche
 Einigung herbeizuführen. Die zuständige Stelle ist zur Einigungsverhandlung
 einzuladen.
+
+913.111
+
+16
+
 3
 
 Bei Behandlung der Einsprachen gegen die Neuordnung der beschränkten
@@ -830,28 +825,23 @@ Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
+2.
+3.
 
 Meliorationsverordnung vom 6. Juni 1979,
-
-17
-
-913.111
-
-2.
-
 Verordnung vom 27. April 1994 über die Geschäftsführung der Bodenverbesserungskommission,
 Verordnung vom 31. Juli 1964 über das Verfahren bei Anmeldung und
 Vollzug einer Güterzusammenlegung im Grundbuch und die Obliegenheiten des beigezogenen Notars.
-
-3.
 
 Art. 56
 Inkrafttreten
 1
 Diese Verordnung tritt auf den 1. Januar 1998 in Kraft.
 
+17
 Bern, 5. November 1997
 
+913.111
 Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
@@ -896,6 +886,7 @@ Beschluss
 17.02.2021
 17.02.2021
 17.02.2021
+28.04.2021
 
 Inkrafttreten
 01.01.1998
@@ -930,6 +921,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.06.2021
 
 Element
 Erlass
@@ -964,6 +956,7 @@ Art. 33 Abs. 2
 Art. 36 Abs. 1
 Art. 37 Abs. 1
 Art. 51 Abs. 4
+Art. 10
 
 Änderung
 Erstfassung
@@ -998,6 +991,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 BAG-Fundstelle
 97-114
@@ -1032,6 +1026,7 @@ BAG-Fundstelle
 21-017
 21-017
 21-017
+21-039
 
 19
 
@@ -1045,6 +1040,7 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 2
 Art. 2 Abs. 2
+Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1
 Art. 11
@@ -1079,6 +1075,7 @@ Beschluss
 17.02.2021
 23.10.2019
 17.02.2021
+28.04.2021
 27.01.1999
 30.04.2014
 25.10.2006
@@ -1113,6 +1110,7 @@ Inkrafttreten
 01.04.2021
 01.01.2020
 01.04.2021
+01.06.2021
 01.01.1999
 01.01.2014
 28.03.2006
@@ -1147,6 +1145,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1181,6 +1180,7 @@ BAG-Fundstelle
 21-017
 19-069
 21-017
+21-039
 99-20
 14-47
 06-122
