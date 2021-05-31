@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/49683/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -576,8 +576,9 @@ des nouveaux enseignants.23)
 
 et les informent des droits et devoirs définis dans la description de poste des
 enseignants.
-3 Avant son entrée en fonction, le remplaçant doit être informé de manière
+3 Avant son entrée en fonction, le remplaçant
 
+doit être informé de manière
 détaillée de sa tâche par l'enseignant remplacé. Dans les cas de force
 majeure, la responsabilité en incombe au directeur de l'établissement ou au
 collègue le plus apte à informer le remplaçant.13)
@@ -669,8 +670,9 @@ réservé.
 
 173.111
 
-3 Restent réservés les cas dans lesquels les employés sont soumis à des
+3 Restent
 
+réservés les cas dans lesquels les employés sont soumis à des
 obligations d'horaires particuliers.
 Heures flexibles
 
@@ -721,9 +723,9 @@ soumis à l'enregistrement des temps de présence peut réduire son horaire
 d'une ou deux heures de travail par semaine. Le chef d'une unité
 administrative doit obtenir l'accord de son chef de département. L’autorisation
 vaut pour une année.
-2 Le
+2
 
-traitement de l'employé est réduit dans les mêmes proportions. Cette
+Le traitement de l'employé est réduit dans les mêmes proportions. Cette
 réduction est prélevée sur le treizième salaire.
 13
 
@@ -1574,9 +1576,9 @@ scolaires.
 1bis Les vacances scolaires coïncidant avec une période d'incapacité de travail
 
 ne peuvent être compensées.13)
-2 Durant
+2 Durant la
 
-la semaine qui précède la reprise des cours au début de l'année
+semaine qui précède la reprise des cours au début de l'année
 scolaire, les enseignants sont tenus de s'assurer que toutes les dispositions
 nécessaires garantissant un accueil optimal des élèves à la rentrée ont été
 prises. Ils peuvent par ailleurs être convoqués pour l'équivalent d'un jour au
@@ -1750,8 +1752,9 @@ congés
 Art. 111 1 L’employé qui entend bénéficier de congés pour l'exercice d'une
 charge publique présente une demande dans ce sens au Service des
 ressources humaines, au moyen d'une formule établie par ce dernier.
-2 Le Service des ressources humaines statue, sous réserve de recours au
+2 Le
 
+Service des ressources humaines statue, sous réserve de recours au
 département auquel il est rattaché.
 
 31
@@ -1901,7 +1904,10 @@ s'adresser à un membre du groupe de confiance.
 Groupe de
 confiance
 
-Art. 123 1 Le Gouvernement nomme les membres du groupe de confiance.
+Art. 123 1 Les prestations fournies par les membres du groupe de confiance
+aux employés rencontrant des difficultés sur leur lieu de travail comprennent
+en particulier l'écoute, le soutien, le conseil et l'appui ainsi que l'aide à la
+résolution de conflit par la voie de la médiation.26)
 2
 
 Les membres du groupe de confiance exercent leur mandat en toute
@@ -1933,13 +1939,12 @@ dernières.
 
 au procès-verbal. Les intéressés conviennent s'il y a lieu d'informer le
 supérieur hiérarchique et de quelle manière.
-3 Si la médiation échoue, le groupe de confiance établit un rapport formel à
 
-l'intention des parties et du Service des ressources humaines. Ce dernier
-prend les mesures qu’il juge nécessaires.
 34
 
 173.111
+
+3 …27)
 
 Relations entre
 le Service des
@@ -1948,13 +1953,15 @@ humaines et le
 groupe de
 confiance
 
-Art. 126 1 Le Service des ressources humaines peut solliciter en tout temps
-les membres du groupe de confiance afin d'intervenir auprès d'employés et de
-leur offrir leurs bons offices.
-2 Les membres du groupe de confiance peuvent intervenir auprès du Service
+Art. 12626) 1 Le Service des ressources humaines peut solliciter en tout
+temps les membres du groupe de confiance afin d'intervenir auprès
+d'employés et offrir à ceux-ci leurs bons offices, les employés restant libres
+d'accepter ou de refuser.
+2 Avec l'accord des employés les ayant sollicités, les membres du groupe de
 
-des ressources humaines, afin de l'informer de situations où des mesures
-autres que la médiation sont jugées nécessaires.
+confiance peuvent communiquer au Service des ressources humaines les
+médiations qui ont échoué et les situations qui, selon eux, nécessitent une
+intervention. Ce dernier prend les mesures nécessaires.
 Confidentialité
 
 Art. 127 Les membres du groupe de confiance et les personnes concernées
@@ -1967,11 +1974,12 @@ Non-ingérence
 Art. 128 1 Les membres du groupe de confiance s'abstiennent d'intervenir si
 une procédure impliquant la personne plaignante est en cours auprès du
 supérieur hiérarchique ou du Service des ressources humaines.
-2
+2 Lorsque la bonne marche de l'administration ou de l'école ne risque
 
-Le supérieur hiérarchique ou le Service des ressources humaines
-s'abstiennent d'intervenir par l'ouverture d'une procédure tant et aussi
-longtemps qu'une procédure de médiation est en cours.
+pas
+d'être compromise, l'autorité compétente s'abstient d'intervenir par l'ouverture
+d'une procédure tant et aussi longtemps qu'une procédure de médiation est
+en cours.26)
 Sanctions
 
 Art. 129 1 En cas de comportement violant les droits de la personnalité,
@@ -1986,6 +1994,11 @@ sont portés à la connaissance de la personne plaignante.
 4 Demeurent réservées les procédures judiciaires engagées par la personne
 
 plaignante contre la personne mise en cause.
+
+35
+
+173.111
+
 Dénonciation
 calomnieuse
 
@@ -1995,11 +2008,6 @@ sans motif sérieux.
 2 Demeurent réservées les procédures judiciaires engagées par la personne
 
 soupçonnée injustement de harcèlement contre l'auteur de la dénonciation.
-
-35
-
-173.111
-
 Protection contre
 les menaces et
 assistance
@@ -2041,6 +2049,11 @@ découragement, lassitude, etc.).
 d'un service, peut mettre en place des mesures telles que la supervision
 permettant à l'employé d'avoir un soutien professionnel et psychologique sur
 le long terme.
+
+36
+
+173.111
+
 SECTION 9 : Protection de la santé
 Interdiction
 générale de
@@ -2050,11 +2063,6 @@ Art. 133 1 Il est interdit de fumer dans tous les espaces fermés accessibles
 au public ou qui servent de lieu de travail au personnel de l'Etat, y compris
 dans les établissements d'enseignement et les locaux où sont débitées des
 boissons et de la nourriture, ainsi que dans les véhicules de service.
-
-36
-
-173.111
-
 2
 
 Les employés de l'Etat sont autorisés à sortir occasionnellement des
@@ -2077,9 +2085,9 @@ désigné par le Gouvernement.
 L'organe de coordination fonctionne au sens de la solution de branche
 "Santé et Sécurité" des administrations cantonales et fédérales. Il est rattaché
 au Service des ressources humaines.
-4 Les
+4 Les chefs
 
-chefs des unités administratives et les directeurs des établissements
+des unités administratives et les directeurs des établissements
 scolaires sont tenus, au besoin, avec l'aide de spécialistes en matière de
 santé et de sécurité au travail, de prendre ou de faire prendre toutes les
 mesures nécessaires pour protéger la vie et la santé du personnel ainsi que
@@ -2092,6 +2100,11 @@ accidents et maladies professionnels.
 
 employer correctement les dispositifs de sécurité et s'abstenir de les enlever
 ou de les modifier sans autorisation du supérieur hiérarchique.
+
+37
+
+173.111
+
 7 Ils ont l'obligation de signaler immédiatement au supérieur hiérarchique les
 
 anomalies et les défauts compromettant l'hygiène, la protection de la santé et
@@ -2105,10 +2118,6 @@ au travail
 Art. 135 Le Service des ressources humaines peut mandater ponctuellement
 un médecin du travail ou d'autres spécialistes pour des questions relatives à la
 santé dans l'administration et les écoles.
-
-37
-
-173.111
 
 SECTION 10 : Droit de grève
 Exercice du droit
@@ -2145,6 +2154,11 @@ Service des ressources humaines, et transmet la demande à ce dernier.
 2 Les chefs d'unité administrative et les magistrats requièrent le préavis du
 
 chef du département auquel ils sont rattachés.
+
+38
+
+173.111
+
 3
 
 Le Service des ressources humaines statue sur les demandes pour
@@ -2158,11 +2172,6 @@ Congés
 Art. 139 1 L'autorité au sens de l'article 138, alinéa 3, accorde les congés
 nécessaires au perfectionnement professionnel de ses employés pour les
 formations reconnues.
-
-38
-
-173.111
-
 2 Les congés peuvent être payés en totalité ou en partie, conformément aux
 
 principes mentionnés à l'article 140. En règle générale, la part des congés
@@ -2207,6 +2216,10 @@ c) les frais de déplacement, de repas et d'hébergement.
 2 Les taxes d’examen sont prises en charge selon les mêmes modalités que
 
 les finances de cours.
+39
+
+173.111
+
 3
 
 S'ils sont pris en charge, les frais de déplacement, de repas et
@@ -2216,16 +2229,9 @@ Décompte
 
 Art. 142 1 Les frais engendrés par des cours de perfectionnement et de
 formation sont portés sur les décomptes de frais de l'employé.
-2 Pour les cours qui ont fait l'objet d'une décision du département,
-
-ils sont
+2 Pour les cours qui ont fait l'objet d'une décision du département, ils sont
 
 portés sur un décompte particulier au moyen d'un formulaire ad hoc.
-
-39
-
-173.111
-
 Comptabilisation
 du temps
 consacré au
@@ -2272,13 +2278,18 @@ l’employeur proportionnellement à la durée de travail non effectuée.
 
 L'employé qui interrompt son perfectionnement professionnel sans juste
 motif est tenu au remboursement des frais engagés par l’employeur.
-4 L'autorité
+4
 
-au sens de l'article 138, alinéa 3, peut renoncer totalement ou
+L'autorité au sens de l'article 138, alinéa 3, peut renoncer totalement ou
 partiellement au remboursement, lorsque le perfectionnement professionnel
 ou l’activité professionnelle doit être interrompu pour des raisons impératives
 (notamment un changement fondamental dans l’organisation familiale, une
 maladie, un accident, une invalidité, un échec).
+
+40
+
+173.111
+
 5
 
 La décision par laquelle le perfectionnement professionnel est autorisé
@@ -2289,12 +2300,8 @@ Contrôle et suivi
 Art. 145 Le Service des ressources humaines contrôle le respect des
 décisions en matière de décompte de temps et, en collaboration avec la
 Trésorerie générale, les décomptes de frais spécifiques.
-
-40
-
-173.111
-
 SECTION 12 : Formation continue pour les enseignants
+
 Principe
 
 Art. 146 1 Le Département de la formation, de la culture et des sports, le
@@ -2333,6 +2340,11 @@ subvention individuelle ou collective pour des projets de formation continue.
 La demande, visée par le directeur du cercle scolaire ou de la division, est
 confirmée par le Service de l'enseignement et le Service de la formation
 postobligatoire.23)
+
+41
+
+173.111
+
 Formation
 complémentaire
 
@@ -2346,10 +2358,6 @@ aucune indemnité.
 
 Ce programme peut être décidé en tout temps, avant et durant toute la
 première année de retour à l'enseignement.
-41
-
-173.111
-
 SECTION 13 : Certificat et attestation de travail
 Certificat et
 attestation de
@@ -2387,19 +2395,18 @@ de l'unité administrative concernée.23)
 
 établissent, en collaboration avec le Service des ressources humaines, les
 certificats de travail et les attestations des membres des directions des écoles
-ou des divisions du Service de la formation postobligatoire.23)
-4 La requête est traitée dans un délai de 15 jours dans la mesure du possible.
+ou des divisions du Service de la formation postobligatoire.23).
+42
+
+173.111
+
+4 La requête est traitée dans un délai de 15 jours dans la mesure du possible
 
 CHAPITRE VII : Mobilité interne et mutation
 Mobilité interne
 
 Art. 153 1 Le Service des ressources humaines est responsable de la
 mobilité interne.
-
-42
-
-173.111
-
 2 La mobilité interne vise à aider les chefs des unités administratives et les
 
 employés dans leurs démarches de recrutement et de changement de poste,
@@ -2425,7 +2432,8 @@ l'autorité d'engagement compétente.
 b) dans
 l'enseignement
 
-Art. 155 En cas de suppression de postes d'enseignant, en raison
+Art. 155
+En cas de suppression de postes d'enseignant, en raison
 notamment de la fermeture de classes, tout poste vacant d'un ordre
 d'enseignement correspondant peut être proposé à l'enseignant concerné,
 avant sa mise au concours.
@@ -2441,6 +2449,11 @@ leurs enseignants respectifs dans d'autres écoles ou lieux d'enseignement. 23)
 L'enseignant ainsi que les commissions d'écoles et les directions de
 divisions concernées sont préalablement entendus.
 Art. 15718)
+
+43
+
+173.111
+
 CHAPITRE VIII : Cessation des rapports de service
 Résiliation d'un
 commun accord
@@ -2449,10 +2462,6 @@ Art. 15823) En cas de résiliation d'un commun accord, le Service des
 ressources humaines règle les modalités de la fin des rapports de service
 pour les employés de l'administration cantonale, le Service de l’enseignement
 et le Service de la formation postobligatoire pour les enseignants.
-
-43
-
-173.111
 
 Démission
 
@@ -2463,9 +2472,7 @@ pour les employés de l'administration cantonale, au Service des
 ressources humaines;
 b)
 pour les magistrats, au Parlement;
-23)
-c)
-pour les enseignants en fonction de leur niveau d'enseignement, au
+c)23) pour les enseignants en fonction de leur niveau d'enseignement, au
 Service de l’enseignement ou au Service de la formation postobligatoire.
 Modalités
 relatives à la fin
@@ -2499,6 +2506,11 @@ cercle scolaire ou de la division concernée, pour les enseignants.23)
 3 L'entretien porte notamment sur les conditions de travail générales au sein
 
 de l'unité administrative ou de l'école concernée.
+
+44
+
+173.111
+
 4 Sur la base de l'entretien, l'autorité compétente détermine si des mesures
 
 doivent être prises, notamment
@@ -2523,15 +2535,10 @@ service ou à une absence prolongée nécessitant une suppléance, le chef de
 l'unité administrative ou le chef du département concerné, s'il s'agit de
 suppléer à ce dernier, organise la suppléance. Au besoin, le concours du
 Service des ressources humaines peut être requis.
-
-44
-
-173.111
-
 2 En règle générale, une suppléance ne peut être organisée que si l'absence
 
 du titulaire est d'au moins 30 jours civils et correspond au moins à un taux
-d'activité de 50 %. Une indemnité de suppléance est versée dès le 1 er jour de
+d'activité de 50 %. Une indemnité de suppléance est versée dès le 1er jour de
 suppléance, pour chaque mois entier ou entamé où la suppléance a été
 exercée.
 3 Lorsque la suppléance fait partie des attributions de l'intéressé, en qualité de
@@ -2565,6 +2572,11 @@ Art. 164 1 Le président de l'autorité de conciliation est rétribué selon les
 mêmes modalités que les juges suppléants du Tribunal cantonal,
 conformément au décret concernant les indemnités journalières et de
 déplacement dans l'administration de la justice et des tribunaux7).
+
+45
+
+173.111
+
 2 Les membres de l'autorité de conciliation qui ne sont pas employés de l'Etat
 
 sont rétribués selon les mêmes modalités que les assesseurs, conformément
@@ -2575,11 +2587,6 @@ l'administration de la justice et des tribunaux7).
 Les membres de l'autorité de conciliation qui sont employés de l'Etat
 assument leur fonction durant leur temps de travail. Ils ne sont pas
 indemnisés.
-
-45
-
-173.111
-
 Secrétariat
 
 Art. 165 Le secrétariat de l'autorité de conciliation est assuré par le Service
@@ -2627,6 +2634,10 @@ applicable
 Art. 169 Le Code de procédure administrative8) s'applique à la procédure
 devant l'autorité de conciliation.
 
+46
+
+173.111
+
 Relation avec la
 procédure de
 recours
@@ -2639,10 +2650,6 @@ Frais et dépens
 
 Art. 171 1 La procédure devant l'autorité de conciliation est gratuite.
 2 L'autorité de conciliation n'alloue pas de dépens.
-
-46
-
-173.111
 
 SECTION 2 : Réseau en matière de ressources humaines
 Principe
@@ -2680,8 +2687,12 @@ c) apporter des conseils en matière de ressources humaines;
 d) fournir les informations utiles en matière de ressources humaines;
 e) proposer toutes mesures pour prévenir et résoudre les conflits;
 f) informer et soutenir les employés au sein de leurs unités.
-SECTION 3 : Abus ou violation de la loi
 
+47
+
+173.111
+
+SECTION 3 : Abus ou violation de la loi
 Suspicions
 d'abus ou de
 violation de la
@@ -2692,11 +2703,6 @@ personnel de l'Etat, le Service des ressources humaines peut, avec l'accord
 du chef du département auquel il est rattaché ou sur demande de ce dernier,
 procéder aux investigations nécessaires. Le chef du département concerné
 est informé.
-
-47
-
-173.111
-
 2 Le Gouvernement peut mandater le Service des ressources humaines, un
 
 autre service ou un tiers afin d'effectuer une enquête ou un audit au sein
@@ -2737,16 +2743,16 @@ Art. 177a20) 1 Le compte épargne-temps constitué avant l'entrée en vigueur
 de la présente disposition peut être utilisé comme il suit :
 a) par la prise de congés;
 b) par conversion en espèces.
-2 Le compte épargne-temps est supprimé le 31 juillet 2022. A cette date, le
-
-solde éventuel du compte épargne-temps est converti en espèces et est versé
-à l'employé, conformément à l'article 177c, alinéa 2. Il en va de même
-lorsqu'un employé quitte l'administration ou qu'il est muté.
 
 48
 
 173.111
 
+2 Le compte épargne-temps est supprimé le 31 juillet 2022. A cette date, le
+
+solde éventuel du compte épargne-temps est converti en espèces et est versé
+à l'employé, conformément à l'article 177c, alinéa 2. Il en va de même
+lorsqu'un employé quitte l'administration ou qu'il est muté.
 b) Par la prise de
 congés
 
@@ -2766,13 +2772,13 @@ c) En espèces
 
 Art. 177c20) 1 A la demande de l’employé, le compte épargne-temps peut
 être, en tout ou en partie, compensé en espèces.
-2 La
+2
 
-compensation en espèces est calculée en prenant la moyenne des
+La compensation en espèces est calculée en prenant la moyenne des
 salaires de l’employé qui ont été affectés au compte épargne-temps. Lorsque
 le compte épargne-temps a été alimenté par l’affectation d’une gratification, la
 valeur de cette gratification est calculée selon sa valeur en espèces au sens
-de l’article 17, alinéa 2, du décret sur les traitements du personnel de l’Etat21);
+de l’article 17, alinéa 2, du décret sur les traitements du personnel de l’Etat 21);
 elle est payée en priorité.
 d) Remplacement
 
@@ -2784,21 +2790,21 @@ Modification de
 l’ordonnance
 scolaire
 
-Art. 178 L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire 9)
+Art. 178 L'ordonnance du 29 juin 1993 portant exécution de la loi scolaire9)
 est modifiée comme il suit :
 Articles 179 à 195
 Abrogés
 Article 196
 …11)
-Article 199
-Abrogé
-Article 204
-Abrogé
 
 49
 
 173.111
 
+Article 199
+Abrogé
+Article 204
+Abrogé
 Article 206
 Abrogé
 Articles 210 à 212
@@ -2815,9 +2821,8 @@ des maîtres aux
 professionnelles
 
 Art. 179 L'ordonnance du 6 décembre 1983 sur les conditions d'engagement
-et de rémunération des maîtres aux écoles professionnelles 10) est modifiée
+et de rémunération des maîtres aux écoles professionnelles10) est modifiée
 comme il suit :
-
 TITRE
 Ordonnance sur les conditions d'engagement et de rémunération des
 maîtres du Centre jurassien d'enseignement et de formation
@@ -2833,13 +2838,13 @@ SECTION 4 (art. 13 à 18)
 Abrogés
 SECTION 5 (art. 19 à 22)
 Abrogés
-Articles 23 à 25
-Abrogés
 
 50
 
 173.111
 
+Articles 23 à 25
+Abrogés
 Article 26
 …11)
 Article 28
@@ -2869,8 +2874,6 @@ Art. 180 Sont abrogés :
 3.
 4.
 
-5.
-
 l’ordonnance du 5 juillet 2011 relative à l’autorité de conciliation en
 matière de personnel de l’Etat;
 l’arrêté du 25 octobre 2011 concernant le congé de paternité en cas de
@@ -2880,13 +2883,15 @@ les fonctions accessoires autorisées du personnel de l'Etat;
 la directive du 9 février 1999 relative aux congés payés octroyés aux
 magistrats, fonctionnaires et employés assumant une charge publique
 autre que celle de parlementaire fédéral ou cantonal;
-l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
-travail de nuit et le travail accompli hors des jours ouvrables par le
-personnel de l’Etat;
 51
 
 173.111
-l'ordonnance du 1er février 1994 sur les mutations d’agents de
+5.
+
+l'ordonnance du 10 juin 1980 concernant le travail supplémentaire, le
+travail de nuit et le travail accompli hors des jours ouvrables par le
+personnel de l’Etat;
+6. l'ordonnance du 1er février 1994 sur les mutations d’agents de
 l’administration jurassienne;
 7. les directives du 26 août 2008 concernant l'octroi de congés
 extraordinaires pour l'exercice d'une activité sportive ou pour un congé
@@ -2908,8 +2913,6 @@ personnalité et en particulier le harcèlement sur le lieu de travail;
 15. l'ordonnance du 4 mars 1980 concernant le versement des allocations
 familiales et pour enfants aux magistrats, fonctionnaires et employés
 occupés à temps partiel.
-6.
-
 Entrée en
 vigueur
 
@@ -2923,26 +2926,22 @@ Le chancelier : Sigismond Jacquod
 
 1)
 2)
-3)
-4)
-5)
-6)
 
 RSJU 173.11
 RSJU 172.111
-RSJU 173.51
-RSJU 410.252.5
-RSJU 555.1
-RSJU 173.461.111
 
 52
 
 173.111
 
-7)
+3)
 
-RSJU 186.1
-RSJU 175.1
+RSJU 173.51
+RSJU 410.252.5
+5) RSJU 555.1
+6) RSJU 173.461.111
+7) RSJU 186.1
+8) RSJU 175.1
 9) RSJU 410.111
 10) RSJU 413.254
 11) Texte inséré dans ladite ordonnance
@@ -2971,7 +2970,10 @@ le 15 juillet 2019
 15 juillet 2019
 24) Introduit par le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le 15 juillet 2019
 25) Introduit par le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le 1er août 2019
-8)
+26) Nouvelle teneur selon le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin
+2021
+27) Abrogé par le ch. I de l'ordonnance du 4 mai 2021, en vigueur depuis le 1 er juin 2021
+4)
 
 53
 
