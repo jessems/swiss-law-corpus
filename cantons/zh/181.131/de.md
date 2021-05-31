@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2019-12-01"
-source: "https://www.lexfind.ch/tolv/133461/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. für die Kirchgemeinden unter Vorbehalt abweichender Bestimmungen der Finanzv
 b.10 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 1
 
@@ -136,7 +136,7 @@ b. die verfolgten und umgesetzten Projekte,
 c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 § 12.14
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 3
 
@@ -232,7 +232,7 @@ ordnung nichts anderes bestimmt.
 rates über den Finanzhaushalt und das Rechnungswesen der Kirch- (§§ 36–38 FiVO)
 gemeinden richtet sich nach der Verordnung über die Aufsicht und
 Visitation in den Kirchgemeinden.
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 5
 
@@ -331,7 +331,7 @@ anwendbar.
 (§ 52 FiVO)
 stelle zulässig.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 7
 
@@ -421,7 +421,7 @@ einmalige Ausgabe behandelt.
 2 Die Wirtschaftlichkeit der Ausgaben für Leasing ist im Einzelfall
 auszuweisen.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 9
 
@@ -510,7 +510,7 @@ den Nutzungsdauern in einem Reglement.
 des Finanzvermögens der Landeskirche.
 §§ 55–58.14
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 11
 
@@ -608,7 +608,7 @@ Rahmen von § 86 a Abs. 1 und 2 FiVO auf Gesuch hin nach Massgabe (§ 86 a Abs. 
 FiVO)
 der bewilligten Kredite ausgerichtet.13
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 13
 
@@ -672,7 +672,7 @@ je höchstens der Summe von Sockelbeitrag und Pro-Kopf-Beitrag, die
 der antragstellenden Kirchgemeinde zustehen.
 3 Der Zusammenschlussbeitrag entspricht der Summe von Sockelbeitrag und Pro-Kopf-Beitrag. Er wird unabhängig vom tatsächlichen
 Aufwand ausgerichtet.
-§ 83.13
+§ 83.20
 
 1
 
@@ -685,18 +685,19 @@ Beteiligt sich eine zusammengeschlossene Kirchgemeinde an einem
 weiteren Zusammenschluss von Kirchgemeinden, so hat sie erneut Anspruch auf Beiträge an Projektkosten.
 3 Beteiligt sich eine Kirchgemeinde an mehreren Zusammenschlussprojekten, so wird ihr die Anschubfinanzierung nur für das erste Zusammenschlussprojekt gewährt. Bei den weiteren Zusammenschlussprojekten wird sie bei der Berechnung des Sockelbeitrags gemäss § 80
 Abs. 2 mitgezählt.
-4 Das Gesuch um Beiträge an die Projektkosten ist spätestens zu
-stellen:
-a. für die Anschubfinanzierung ein Jahr nach Abschluss des Zusammenschlussprojekts, spätestens aber ein Jahr nach Eintritt der
-Rechtskraft des zustimmenden Beschlusses der Kirchensynode
+4 Die Kirchgemeinden reichen ein Gesuch um Beiträge an die Projektkosten ein:
+a. für die Anschubfinanzierung bis ein Jahr nach Abschluss des Zusammenschlussprojekts, spätestens aber bis ein Jahr nach Eintritt
+der Rechtskraft des zustimmenden Beschlusses der Kirchensynode
 über den Zusammenschluss,
-b. für den Zusammenschlussbeitrag ein Jahr nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den
-Zusammenschluss,
-c. für den Integrationsbeitrag drei Jahre nach Eintritt der Rechtskraft
-des zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss.
-5 Im Übrigen regelt der Kirchenrat das Verfahren.
-
-1. 1. 20 - 107
+b. für den Zusammenschlussbeitrag bis ein Jahr nach Eintritt der
+Rechtskraft des zustimmenden Beschlusses der Kirchensynode über
+den Zusammenschluss,
+c. für den Integrationsbeitrag bis fünf Jahre nach Eintritt der Rechtskraft des zustimmenden Beschlusses der Kirchensynode über den
+Zusammenschluss.
+5 Der Anspruch auf Beiträge gemäss § 79 verwirkt drei Jahre nach
+Ablauf der Fristen gemäss Abs. 4.
+6 Im Übrigen regelt der Kirchenrat das Verfahren.
+1. 7. 21 - 113
 
 15
 
@@ -787,7 +788,7 @@ FiVO)
 Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre
 Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 17
 
@@ -877,7 +878,7 @@ a. das Finanzvermögen nach Verkehrswerten,
 b. die Rückstellungen und die Rechnungsabgrenzungen nach den Nominalwerten.
 IV. Das Verwaltungsvermögen wird nicht neu bewertet.
 
-1. 1. 20 - 107
+1. 7. 21 - 113
 
 19
 
@@ -900,16 +901,17 @@ IX.15 Die Kirchgemeinden können die gemäss § 18 zurückzustellenden Beiträge
 Buchungen in der Bilanz erfassen (Eigenkapital an Rückstellungen).
 Die Kirchenpflege beschliesst darüber für beide Jahre einheitlich, spätestens zusammen mit dem Entscheid über das Budget 2019.
 
+Übergangsbestimmung zur Änderung vom 3. Februar 2021
+(OS 76, 118)
+§ 83 Abs. 4 und 5 gilt für alle Zusammenschlussprojekte und Zusammenschlüsse von Kirchgemeinden, bei denen die Rechtskraft des
+zustimmenden Beschlusses der Kirchensynode über den Zusammenschluss nach dem 1. Januar 2018 eingetreten ist.
+
 1
 
 OS 65, 657.
 ABl 2010, 2204 und 2226.
 3 LS 131.11.
 4 LS 180.1.
-5 LS 180.11.
-6 LS 181.10.
-7 LS 181.13.
-8 LS 181.402.
 2
 
 20
@@ -918,9 +920,13 @@ Vollzugsverordnung zur Finanzverordnung
 
 181.131
 
-9
+5
 
-Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
+LS 180.11.
+LS 181.10.
+7 LS 181.13.
+8 LS 181.402.
+9 Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 2011, 3423). In Kraft seit 1. Januar 2012.
 10 Fassung gemäss B des Kirchenrates vom 10. Juli 2013 (OS 68, 340; ABl 201307-26). In Kraft seit 1. November 2013.
 11 Fassung gemäss B des Kirchenrates vom 30. Januar 2013 (OS 68, 339; ABl 201302-15). In Kraft seit 1. Januar 2014.
@@ -937,6 +943,10 @@ Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 18 Fassung gemäss B des Kirchenrates vom 8. Mai 2019 (OS 74, 317; ABl 201905-10). In Kraft seit 1. August 2019.
 19 Fassung gemäss B des Kirchenrates vom 18. September 2019 (OS 74, 564; ABl
 2019-09-20). In Kraft seit 1. Dezember 2019.
-1. 1. 20 - 107
+20 Fassung gemäss B des Kirchenrates vom 3. Februar 2021 (OS 76, 118; ABl
+2021-02-05). In Kraft seit 1. Juni 2021.
+6
+
+1. 7. 21 - 113
 
 21
