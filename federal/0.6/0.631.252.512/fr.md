@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2021-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20210525/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20210525-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20210601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Instrument de ratification déposé par la Suisse le 3 février 1978
 
 Entrée en vigueur pour la Suisse le 3 août 1978
 
-(Etat le 25 mai 2021)
+(Etat le 1<sup>er</sup> juin 2021)
 
 Les Parties contractantes,
 
@@ -1032,6 +1032,10 @@ Annexe 6
 
 - Il est recommandé aux Parties contractantes d’ouvrir le plus grand nombre possible de bureaux de douane aux opérations TIR, qu’il s’agisse de bureaux intérieurs ou de bureaux frontière.
 
+### 0.49 Art. 49
+
+- Les Parties contractantes peuvent accorder, conformément à leur législation nationale, des facilités plus grandes pour l’application des dispositions de la Convention à des personnes dûment habilitées. Les conditions que les autorités compétentes imposent lorsqu’elles accordent de telles facilités devraient au moins comprendre l’utilisation des technologies de l’information et de la communication pour assurer le bon déroulement de la procédure TIR, l’exemption de l’obligation de présenter les marchandises, le véhicule routier, l’ensemble de véhicules, le conteneur et le Carnet TIR aux bureaux de douane de départ ou de destination, ainsi que des instructions destinées aux personnes dûment autorisées à exécuter des tâches spécifiques confiées selon la Convention TIR aux autorités douanières, notamment celles qui consistent à remplir et tamponner le Carnet TIR et à apposer ou vérifier les scellements douaniers. Les personnes dûment habilitées auxquelles ont été accordées des facilités plus grandes devraient mettre en place un système de conservation de données permettant aux autorités douanières d’effectuer des contrôles efficaces, ainsi que de superviser la procédure et d’effectuer des contrôles aléatoires. Des facilités plus grandes devraient être accordées aux titulaires des Carnets TIR sans préjudice de leur obligation de paiement comme le prévoit le par. 2 de l’art. 11 de la Convention.
+
 ## 1 Annexe 1
 
 - 1.10 c) *Règles relatives à l’utilisation du carnet TIR* *–* *Listes de chargement annexées au manifeste des marchandises*
@@ -1727,16 +1731,16 @@ Annexe 9
 
 ### Conditions et prescriptions minimales
 
-(1) Pour être habilitée par les Parties contractantes à délivrer des carnets TIR et à se porter caution selon l’art. 6 de la Convention, une association devra satisfaire aux conditions et prescriptions minimales ci-après:
+1. Pour être habilitée par les Parties contractantes à délivrer des carnets TIR et à se porter caution selon l’art. 6 de la Convention, une association devra satisfaire aux conditions et prescriptions minimales ci-après:
 
 - a) Preuve qu’elle opère officiellement en tant qu’organisation établie sur le territoire de la Partie contractante où l’habilitation a été délivrée depuis au moins un an.
 - b) Preuve de la solidité de sa situation financière et de l’existence des moyens logistiques lui permettant de remplir les obligations qui lui incombent au titre de la Convention.
 - c) Absence d’infractions graves ou répétées à l’encontre de la législation douanière ou fiscale.
 - d) Établissement d’un accord écrit ou de tout autre instrument juridique entre elle et les autorités compétentes de la Partie contractante sur le territoire de laquelle elle est établie, y compris l’acceptation par l’association de ses devoirs tels qu’ils sont définis au par. 3.
 
-(2) Une copie certifiée conforme de l’accord écrit ou de l’un quelconque des instruments juridiques mentionnés à l’al. d) du par. 1, accompagnée, si nécessaire, d’une traduction certifiée exacte, en anglais, français ou russe, sera déposée auprès de la Commission de contrôle TIR. Toute modification sera immédiatement portée à l’attention de la Commission de contrôle TIR.
+2. Une copie certifiée conforme de l’accord écrit ou de l’un quelconque des instruments juridiques mentionnés à l’al. d) du par. 1, accompagnée, si nécessaire, d’une traduction certifiée exacte, en anglais, français ou russe, sera déposée auprès de la Commission de contrôle TIR. Toute modification sera immédiatement portée à l’attention de la Commission de contrôle TIR.
 
-(3) Les devoirs de l’association sont les suivants:
+3. Les devoirs de l’association sont les suivants:
 
 - i) respecter les obligations stipulées à l’art. 8 de la Convention;
 - ii) accepter le montant maximum par carnet TIR, déterminé par les Parties contractantes, que l’on peut exiger d’elle conformément au par. 3 de l’art. 8 de la Convention;
@@ -1751,13 +1755,13 @@ Annexe 9
 - x) accepter d’appliquer scrupuleusement toutes les décisions adoptées par le Comité de gestion et la Commission de contrôle TIR, dans la mesure où les autorités compétentes de la Partie contractante sur le territoire de laquelle elle est établie les auront acceptées;
 - xi) Confirmer, dans le cas de la procédure de secours telle que décrite au par. 2 de l’art. 10 de l’annexe 11, pour les Parties contractantes liées par les dispositions de ladite annexe et à la demande des autorités compétentes, que la garantie est valide et qu’un transport TIR est effectué conformément à la procédure eTIR, et fournir d’autres renseignements concernant le transport TIR.
 
-(4) Lorsqu’une association garante est priée, conformément à la procédures prévue à l’art. 11, de verser les sommes visées aux par. 1 et 2 de l’art. 8, elle doit, conformément aux accords écrits visés à la note explicative 0.6.<sup>2bis-1</sup> au par. 2<sup>bis</sup> de l’art. 6, informer l’organisation internationale de la réception de la demande.
+4. Lorsqu’une association garante est priée, conformément à la procédures prévue à l’art. 11, de verser les sommes visées aux par. 1 et 2 de l’art. 8, elle doit, conformément aux accords écrits visés à la note explicative 0.6.<sup>2bis-1</sup> au par. 2<sup>bis</sup> de l’art. 6, informer l’organisation internationale de la réception de la demande.
 
-(5) La Partie contractante sur le territoire de laquelle l’association est établie révoquera l’habilitation à émettre des carnets TIR et à se porter caution en cas de manquement aux présentes conditions et prescriptions. Dans le cas où une Partie contractante décidera de révoquer l’habilitation, la décision deviendra effective au plus tôt trois (3) mois après la date de la révocation.
+5. La Partie contractante sur le territoire de laquelle l’association est établie révoquera l’habilitation à émettre des carnets TIR et à se porter caution en cas de manquement aux présentes conditions et prescriptions. Dans le cas où une Partie contractante décidera de révoquer l’habilitation, la décision deviendra effective au plus tôt trois (3) mois après la date de la révocation.
 
-(6) L’habilitation d’une association dans les conditions énoncées ci dessus ne préjugera pas les responsabilités et engagements incombant à cette association en vertu de la Convention.
+6. L’habilitation d’une association dans les conditions énoncées ci dessus ne préjugera pas les responsabilités et engagements incombant à cette association en vertu de la Convention.
 
-(7) Les conditions et prescriptions stipulées plus haut ne préjugent pas les conditions et prescriptions supplémentaires que chaque Partie contractante souhaiterait éventuellement prescrire.
+7. Les conditions et prescriptions stipulées plus haut ne préjugent pas les conditions et prescriptions supplémentaires que chaque Partie contractante souhaiterait éventuellement prescrire.
 
 ## Deuxième partie Habilitation des personnes physiques et morales à utiliser des carnets TIR
 
