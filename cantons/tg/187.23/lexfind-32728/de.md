@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.23"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau zur Rechtsstellung der ordinierten Amtspersonen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.23/versions/1807/show_as_json"
+version: "2021-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.23/versions/2045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32728"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau zur Rechtsstellung der ordinierten Amtspersonen
 
-vom 26.11.2007 (Stand 01.01.2020)
+vom 26.11.2007 (Stand 01.06.2021)
 
 # I. Geltungsbereich
 
 ###### § 1 Grundlagen
 
-<sup>1</sup> Diese Verordnung stützt sich auf § 23 Abs. 2, § 30, § 34 Abs. 5, § 40 Abs. 2, § 64 Ziffer 4, § 72 Ziffern 11, 12, 14 und 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^1].
+<sup>1</sup> Diese Verordnung stützt sich auf § 23 Abs. 2, § 30, § 34 Abs. 5, § 40 Abs. 2, § 64 Ziff. 4, § 72 Ziff. 11, Ziff. 12, Ziff. 14 und Ziff. 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^1].
 
 ###### § 2 Geltungsbereich
 
@@ -61,6 +61,10 @@ vom 26.11.2007 (Stand 01.01.2020)
 <sup>2</sup> Das Verfahren richtet sich nach den Bestimmungen von Verfassung der Evangelischen Landeskirche des Kantons Thurgau, Verordnung über das kirchliche Stimm- und Wahlrecht[^2] und Verordnung über die Bestätigungswahl für die ordinierten Amtsträger und Amtsträgerinnen[^3].
 
 <sup>3</sup> Auf Antrag der Gemeinde genehmigt der Kirchenrat stattdessen auch eine Anstellung, sofern die in dieser Verordnung festgelegten Bedingungen erfüllt sind.
+
+###### § 5a \* Sonderprivatauszug und Selbstverpflichtung
+
+<sup>1</sup> Für alle im Geltungsbereich dieser Verordnung aufgeführten zu wählenden oder anzustellenden Personen liegt ein Sonderprivatauszug und eine Selbstverpflichtung gemäss vom Kirchenrat vorgegebenem Text vor.
 
 ## 3. Amtseinsetzung
 
@@ -374,7 +378,7 @@ vom 26.11.2007 (Stand 01.01.2020)
 
 ###### § 56 Geltungsbereich
 
-<sup>1</sup> Die nachstehenden Bestimmungen über die Schaffung, Änderung des Umfangs oder Aufhebung von Pfarrämtern, Teilzeitpfarrämtern und Diakonaten gelten für sämtliche vom Kirchenrat in den Kirchgemeinden aufgrund von § 72 Ziffer 26 lit. b und § 15 Ziffer 13 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau bewilligten Pfarr- und Diakonatsstellen in den Kirchgemeinden.
+<sup>1</sup> Die nachstehenden Bestimmungen über die Schaffung, Änderung des Umfangs oder Aufhebung von Pfarrämtern, Teilzeitpfarrämtern und Diakonaten gelten für sämtliche vom Kirchenrat in den Kirchgemeinden aufgrund von § 72 Ziff. 26 lit. b und § 15 Ziff. 13 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau bewilligten Pfarr- und Diakonatsstellen in den Kirchgemeinden.
 
 ###### § 57 Grundsätze
 
@@ -463,7 +467,7 @@ vom 26.11.2007 (Stand 01.01.2020)
 
 ###### § 67 Veränderung von Diakonatsstellen
 
-<sup>1</sup> Über Veränderungen von Diakonatsstellen entscheidet der Kirchenrat im Sinne von § 72 Ziffer 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau nach Rücksprache mit den Beteiligten.
+<sup>1</sup> Über Veränderungen von Diakonatsstellen entscheidet der Kirchenrat im Sinne von § 72 Ziff. 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau nach Rücksprache mit den Beteiligten.
 
 <sup>2</sup> Das in § 56 bis § 65 dieser Verordnung festgelegte Verfahren für die Änderung des Umfangs und bei der Aufhebung von Pfarrstellen gilt sinngemäss auch für Diakonatsstellen.
 
@@ -561,9 +565,9 @@ vom 26.11.2007 (Stand 01.01.2020)
 
 ###### § 82 Dotation der Pfarr- und Diakonatsstellen
 
-<sup>1</sup> Ausgangspunkt für Veränderungen bei den Pfarrstellen und ihres Umfangs im Sinn von § 34 Abs. 5 und von § 72 Ziffer 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau sind die bei Inkrafttreten dieser Verordnung bestehenden Pfarrstellen, sowie die von ordinierten Diakonen und Diakoninnen besetzten Diakonatsstellen.
+<sup>1</sup> Ausgangspunkt für Veränderungen bei den Pfarrstellen und ihres Umfangs im Sinn von § 34 Abs. 5 und von § 72 Ziff. 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau sind die bei Inkrafttreten dieser Verordnung bestehenden Pfarrstellen, sowie die von ordinierten Diakonen und Diakoninnen besetzten Diakonatsstellen.
 
-<sup>2</sup> Gemeinden, die zum Zeitpunkt des Inkrafttretens dieser Verordnung durch ordinierte und nicht von der Kirchgemeinde gewählte Diakone und Diakoninnen besetzte Stellen haben, diese aber nicht als Diakonatsstellen (Diakonaten) gemäss § 72 Ziffer 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau definiert haben wollen, haben darüber innert Jahresfrist Beschluss zu fassen und den Entscheid dem Kirchenrat mitzuteilen.
+<sup>2</sup> Gemeinden, die zum Zeitpunkt des Inkrafttretens dieser Verordnung durch ordinierte und nicht von der Kirchgemeinde gewählte Diakone und Diakoninnen besetzte Stellen haben, diese aber nicht als Diakonatsstellen (Diakonaten) gemäss § 72 Ziff. 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau definiert haben wollen, haben darüber innert Jahresfrist Beschluss zu fassen und den Entscheid dem Kirchenrat mitzuteilen.
 
 ###### § 83 Übergangsrecht
 
@@ -580,6 +584,7 @@ vom 26.11.2007 (Stand 01.01.2020)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 26.11.2007 | 01.06.2008 | Erstfassung | 19/2008 |
+| § 5a | 01.12.2020 | 01.06.2021 | eingefügt | 18/2021 |
 | § 14 Abs. 1 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
 | § 14 Abs. 2 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
 | § 20 Abs. 1 | 24.06.2019 | 01.01.2020 | geändert | 32/2019 |
