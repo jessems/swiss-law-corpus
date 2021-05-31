@@ -3,511 +3,203 @@ jurisdiction: "AI"
 number: "312.000"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192503/de"
+version: "2021-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/312.000/versions/1923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/719"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 312.000
 
-Einführungsgesetz zur Schweizerischen
-Strafprozessordnung
+Einführungsgesetz zur Schweizerischen Strafprozessordnung
+
 (EG StPO)
-vom 26. April 2009 (Stand 1. Januar 2021)
+
+vom 26.04.2009 (Stand 01.06.2021)
+
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 445 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) und Art. 20 der Kantonsverfassung
-vom 24. Wintermonat 1872,
+
+gestützt auf Art. 445 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO) und Art. 20 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 1
 
-Anwendung der StPO
+###### Art. 1 Anwendung der StPO
 
-Die Vorschriften der Strafprozessordnung finden auch auf das kantonale
-Strafrecht und das eidgenössische Übertretungsstrafrecht Anwendung, sofern das kantonale Recht keine anderslautenden Bestimmungen enthält.
-1
+<sup>1</sup> Die Vorschriften der Strafprozessordnung finden auch auf das kantonale Strafrecht und das eidgenössische Übertretungsstrafrecht Anwendung, sofern das kantonale Recht keine anderslautenden Bestimmungen enthält.
 
-Art. 2
+###### Art. 2 Anwendung des GOG
 
-Anwendung des GOG
+<sup>1</sup> Für die Organisation und das allgemeine Verfahrensrecht der Gerichte gilt ergänzend das kantonale Gerichtsorganisationsgesetz.
 
-Für die Organisation und das allgemeine Verfahrensrecht der Gerichte gilt
-ergänzend das kantonale Gerichtsorganisationsgesetz.
-1
+###### Art. 3 Parlamentarische Immunität
 
-Art. 3
+<sup>1</sup> Mitglieder des Grossen Rates, der Standeskommission und der Gerichte können wegen Äusserungen im Grossen Rat nur strafrechtlich verfolgt werden, wenn zwei Drittel seiner Mitglieder dazu die Ermächtigung erteilen (Art. 7 Abs. 2 lit. a StPO). Solche Entscheide sind endgültig.
 
-Parlamentarische Immunität
+###### Art. 4 Ermächtigungsverfahren
 
-Mitglieder des Grossen Rates, der Standeskommission und der Gerichte
-können wegen Äusserungen im Grossen Rat nur strafrechtlich verfolgt werden, wenn zwei Drittel seiner Mitglieder dazu die Ermächtigung erteilen
-(Art. 7 Abs. 2 lit. a StPO). Solche Entscheide sind endgültig.
-1
+<sup>1</sup> Strafverfahren gegen Mitglieder der Vollziehungs- und Gerichtsbehörden wegen im Amt begangener Verbrechen und Vergehen dürfen nur mit Ermächtigung der Standeskommission eröffnet werden, welche endgültig entscheidet (Art. 7 Abs. 2 lit. b StPO).
 
-Art. 4
+###### Art. 5 Kantonspolizei
 
-Ermächtigungsverfahren
+<sup>1</sup> Die Kantonspolizei erfüllt die Aufgaben der Polizei (Art. 12 lit. a StPO).
 
-Strafverfahren gegen Mitglieder der Vollziehungs- und Gerichtsbehörden
-wegen im Amt begangener Verbrechen und Vergehen dürfen nur mit Ermächtigung der Standeskommission eröffnet werden, welche endgültig entscheidet (Art. 7 Abs. 2 lit. b StPO).
-1
+###### Art. 6 Staatsanwaltschaft
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Der Staatsanwalt[^1] leitet das Vorverfahren, führt die Untersuchung durch und erhebt Anklage und vertritt diese gegebenenfalls (Art. 12 lit. b StPO).
 
-312.000
-Art. 5
-1
+<sup>2</sup> Er kann Untersuchungsbeamte mit Einvernahmen (Art. 142 Abs. 1 StPO), Beweiserhebungen (Art. 311 Abs. 1 StPO) und dem Erlass von Strafbefehlen beauftragen sowie die Einvernahmen von Zeugen an Angehörige der Kantonspolizei delegieren (Art. 142 Abs. 2 StPO). \*
 
-Kanton Appenzell Innerrhoden
-Kantonspolizei
+<sup>3</sup> Der Staatsanwalt ist ferner zuständig für die interkantonale und die internationale Rechtshilfe in Strafsachen.
 
-Die Kantonspolizei erfüllt die Aufgaben der Polizei (Art. 12 lit. a StPO).
+###### Art. 7 Standeskommission
 
-Art. 6
+<sup>1</sup> Die Standeskommission wählt die ordentlichen und ausserordentlichen Staatsanwälte (Art. 14 Abs. 2 StPO). \*
 
-Staatsanwaltschaft
+<sup>2</sup> Sie führt die Aufsicht über die Strafverfolgungsbehörden. Diese umfasst: \*
 
-Der Staatsanwalt1) leitet das Vorverfahren, führt die Untersuchung durch
-und erhebt Anklage und vertritt diese gegebenenfalls (Art. 12 lit. b StPO).
-1
+- a) \* die organisatorischen, administrativen und personellen Belange;
+- b) \* die Abwicklung der Fälle (Geschäftsführung), ausgenommen die Rechtsanwendung im konkreten Einzelfall;
+- c) \* die Beurteilung von Aufsichtsbeschwerden, soweit die eidgenössischen Strafprozessvorschriften keine andere Zuständigkeit vorsehen.
 
-Er kann Untersuchungsbeamte mit Einvernahmen (Art. 142 Abs. 1 StPO),
-Beweiserhebungen (Art. 311 Abs. 1 StPO) und dem Erlass von Strafbefehlen beauftragen sowie die Einvernahmen von Zeugen an Angehörige der
-Kantonspolizei delegieren (Art. 142 Abs. 2 StPO). *
-2
+<sup>3</sup> Sie hat zur Wahrnehmung ihrer Aufgabe ein Einsichts- und Auskunftsrecht, und sie kann Weisungen erteilen. In Verfahrensakten kann sie nur Einsicht nehmen, wenn dies für die Beurteilung einer Aufsichtsbeschwerde erforderlich ist oder das Verfahren rechtskräftig abgeschlossen ist. \*
 
-Der Staatsanwalt ist ferner zuständig für die interkantonale und die internationale Rechtshilfe in Strafsachen.
-3
+###### Art. 7a \* Fachkommission
 
-Art. 7
+<sup>1</sup> Der Grosse Rat wählt eine unabhängige Fachkommission, bestehend aus drei Mitgliedern mit Fachkenntnissen im Straf- und Strafprozessrecht.
 
-Standeskommission
+<sup>2</sup> Die Kommission führt im Auftrag der Standeskommission fachliche Abklärungen bei den Strafverfolgungsbehörden durch. Der Grosse Rat kann die Standeskommission zur Erteilung solcher Aufträge verpflichten; die Standeskommission berichtet in diesem Fall dem Grossen Rat über die Ergebnisse in geeigneter Form, beispielsweise mittels einer anonymisierten Fassung des Berichts der Fachkommission.
 
-Die Standeskommission wählt den Staatsanwalt und dessen Stellvertreter
-in der erforderlichen Anzahl (Art. 14 Abs. 2 StPO).
-1
+<sup>3</sup> Für die Erfüllung dieser Aufträge steht der Kommission gegenüber den Strafverfolgungsbehörden ein Auskunftsrecht und ein Einsichtsrecht in die Akten zu.
 
-2
+<sup>4</sup> Die Kommission erstattet der Standeskommission jährlich Bericht und kann Anträge stellen. Für aufsichtsrechtliche Massnahmen bleibt die Standeskommission zuständig.
 
-Sie führt die Aufsicht über die Strafverfolgungsbehörden. Diese umfasst: *
+###### Art. 8 Bezirksgericht a) Zwangsmassnahmengericht \*
 
-a) *
-b) *
-c) *
+<sup>1</sup> Ein Einzelrichter des Bezirksgerichts übt die Funktion des Zwangsmassnahmengerichts aus (Art. 13 lit. a StPO).
 
-die organisatorischen, administrativen und personellen Belange;
-die Abwicklung der Fälle (Geschäftsführung), ausgenommen die
-Rechtsanwendung im konkreten Einzelfall;
-die Beurteilung von Aufsichtsbeschwerden, soweit die eidgenössischen Strafprozessvorschriften keine andere Zuständigkeit vorsehen.
+<sup>2</sup> Der Bezirksgerichtspräsident kann bei Bedarf einen Stellvertreter einsetzen. \*
 
-Sie hat zur Wahrnehmung ihrer Aufgabe ein Einsichts- und Auskunftsrecht,
-und sie kann Weisungen erteilen. In Verfahrensakten kann sie nur Einsicht
-nehmen, wenn dies für die Beurteilung einer Aufsichtsbeschwerde erforderlich ist oder das Verfahren rechtskräftig abgeschlossen ist. *
-3
+###### Art. 8a \* b) Präsident
 
-Art. 7a *
+<sup>1</sup> Der Bezirksgerichtspräsident entscheidet über Einsprachen gegen Strafbefehle (Art. 356 StPO).
 
-Fachkommission
+###### Art. 9 c) Gesamtgericht \*
 
-Der Grosse Rat wählt eine unabhängige Fachkommission, bestehend aus
-drei Mitgliedern mit Fachkenntnissen im Straf- und Strafprozessrecht.
-1
+<sup>1</sup> Das Bezirksgericht entscheidet als erstinstanzliches Gericht in Strafsachen (Art. 13 lit. b StPO), soweit das kantonale Recht keine Ausnahmen vorsieht. \*
 
-1)
+###### Art. 9a \* Kantonsgericht a) Präsident
 
-2
+<sup>1</sup> Der Kantonsgerichtspräsident entscheidet über Berufungen gegen Entscheide des Bezirksgerichtspräsidenten (Art. 13 lit. d StPO).
 
-Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+###### Art. 10 b) Kommission \*
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Die kantonsgerichtliche Kommission für Entscheide in Strafsachen amtet als Beschwerdeinstanz (Art. 13 lit. c StPO).
 
-312.000
+###### Art. 11 c) Abteilung Zivil- und Strafgericht \*
 
-Die Kommission führt im Auftrag der Standeskommission fachliche Abklärungen bei den Strafverfolgungsbehörden durch. Der Grosse Rat kann die
-Standeskommission zur Erteilung solcher Aufträge verpflichten; die Standeskommission berichtet in diesem Fall dem Grossen Rat über die Ergebnisse
-in geeigneter Form, beispielsweise mittels einer anonymisierten Fassung
-des Berichts der Fachkommission.
-2
+<sup>1</sup> Das Kantonsgericht, Abteilung Zivil- und Strafgericht, ist Berufungsgericht (Art. 13 lit. d StPO), soweit das kantonale Recht keine Ausnahmen vorsieht. \*
 
-Für die Erfüllung dieser Aufträge steht der Kommission gegenüber den
-Strafverfolgungsbehörden ein Auskunftsrecht und ein Einsichtsrecht in die
-Akten zu.
-3
+###### Art. 12 Verfahrenssprache
 
-Die Kommission erstattet der Standeskommission jährlich Bericht und kann
-Anträge stellen. Für aufsichtsrechtliche Massnahmen bleibt die Standeskommission zuständig.
-4
+<sup>1</sup> Die Verfahrenssprache ist Deutsch (Art. 67 StPO).
 
-Art. 8
+###### Art. 13 Belohnungen
 
-Zwangsmassnahmengericht
+<sup>1</sup> Die Standeskommission kann auf Antrag des Staatsanwaltes Privaten für die erfolgreiche Mitwirkung bei der Fahndung Belohnungen ausrichten (Art. 211 Abs. 2 StPO).
 
-Ein Einzelrichter des Bezirksgerichts übt die Funktion des Zwangsmassnahmengerichts aus (Art. 13 lit. a StPO).
-1
+###### Art. 14 Meldepflicht für aussergewöhnliche Todesfälle
 
-Art. 9
+<sup>1</sup> Ärzte, Hebammen sowie ihre Hilfspersonen im Sinne von Art. 321 StGB sind verpflichtet, aussergewöhnliche Todesfälle der Strafbehörde zu melden (Art. 253 Abs. 4 StPO).
 
-Bezirksgericht
+###### Art. 15 Strafanzeige
 
-Das Bezirksgericht entscheidet als erstinstanzliches Gericht in Strafsachen
-(Art. 13 lit. b StPO).
-1
+<sup>1</sup> Behördenmitglieder, Beamte und Angestellte des Kantons, der Bezirke und der Gemeinden sind berechtigt, Anzeige zu erstatten, wenn sie in ihrer amtlichen Tätigkeit Kenntnis von einer von Amtes wegen zu verfolgenden strafbaren Handlung erhalten; die Eigenschaft als Behördenmitglied und Beamter richtet sich nach Art. 110 Abs. 3 StGB.
 
-Art. 10
+<sup>2</sup> Bezieht sich die Kenntnis auf ein Verbrechen im Sinne des StGB, muss Anzeige erstattet oder eine von der Standeskommission eingesetzte Beratungskommission beigezogen werden; im Falle des Beizuges der Beratungskommission befindet diese über eine Anzeige.
 
-Kantonsgericht
-a) Kommission
+<sup>3</sup> Vor der Anzeigeerstattung können von der Standeskommission bezeichnete Fachpersonen zugezogen werden. Diese und die Mitglieder der Beratungskommission sind in den Fällen, in denen sie beigezogen wurden, von der Pflicht nach Abs. 2 befreit.
 
-Die kantonsgerichtliche Kommission für Entscheide in Strafsachen amtet
-als Beschwerdeinstanz (Art. 13 lit. c StPO).
-1
+<sup>4</sup> Die Standeskommission kann Weisungen erlassen, insbesondere über die Anzeigeerstattung durch die Beratungskommission.
 
-Art. 11
+###### Art. 16 Vollzug
 
-b) Abteilung Zivil- und Strafgericht
-
-Das Kantonsgericht, Abteilung Zivil- und Strafgericht, ist Berufungsgericht
-(Art. 13 lit. d StPO).
-1
-
-Art. 12
-1
-
-Verfahrenssprache
-
-Die Verfahrenssprache ist Deutsch (Art. 67 StPO).
-
-3
-
-312.000
-Art. 13
-
-Kanton Appenzell Innerrhoden
-Belohnungen
-
-Die Standeskommission kann auf Antrag des Staatsanwaltes Privaten für
-die erfolgreiche Mitwirkung bei der Fahndung Belohnungen ausrichten (Art.
-211 Abs. 2 StPO).
-1
-
-Art. 14
-
-Meldepflicht für aussergewöhnliche Todesfälle
-
-Ärzte, Hebammen sowie ihre Hilfspersonen im Sinne von Art. 321 StGB
-sind verpflichtet, aussergewöhnliche Todesfälle der Strafbehörde zu melden
-(Art. 253 Abs. 4 StPO).
-1
-
-Art. 15
-
-Strafanzeige
-
-Behördenmitglieder, Beamte und Angestellte des Kantons, der Bezirke und
-der Gemeinden sind berechtigt, Anzeige zu erstatten, wenn sie in ihrer amtlichen Tätigkeit Kenntnis von einer von Amtes wegen zu verfolgenden strafbaren Handlung erhalten; die Eigenschaft als Behördenmitglied und Beamter richtet sich nach Art. 110 Abs. 3 StGB.
-1
-
-Bezieht sich die Kenntnis auf ein Verbrechen im Sinne des StGB, muss
-Anzeige erstattet oder eine von der Standeskommission eingesetzte Beratungskommission beigezogen werden; im Falle des Beizuges der Beratungskommission befindet diese über eine Anzeige.
-2
-
-Vor der Anzeigeerstattung können von der Standeskommission bezeichnete Fachpersonen zugezogen werden. Diese und die Mitglieder der Beratungskommission sind in den Fällen, in denen sie beigezogen wurden, von
-der Pflicht nach Abs. 2 befreit.
-3
-
-Die Standeskommission kann Weisungen erlassen, insbesondere über die
-Anzeigeerstattung durch die Beratungskommission.
-4
-
-Art. 16
-1
-
-Im Rahmen des Strafvollzuges sind zuständig (Art. 363 Abs. 3 StPO):
-
-a)
-
-b)
-
-4
-
-Vollzug
-
-die Standeskommission für die Entlassung oder die Aufhebung von
-Massnahmen einschliesslich eines allfälligen Widerrufes nach Art.
-62b, Art. 62c Abs. 1–5, Art. 62d, Art. 63a Abs. 1–2, Art. 64a Abs. 1,
-Art. 64b Abs. 1 und Art. 86–89 StGB;
-das Justiz-, Polizei- und Militärdepartement für den Straf- und Massnahmenvollzug (Art. 372 StGB) sowie die Durchführung von gemeinnütziger Arbeit (Art. 375 StGB);
-
-Kanton Appenzell Innerrhoden
-c)
-
-312.000
-
-die Verfahrensleitung der den Endentscheid fällenden Behörde für
-Geldstrafen, Bussen, Kosten und Einziehungen (Art. 374 StGB).
-
-Art. 17
-
-Inkasso
-
-Die Landesbuchhaltung ist kantonale Inkassobehörde (Art. 442 Abs. 3
-StPO).
-1
-
-Art. 18
-
-Grosser Rat
-
-Der Grosse Rat erlässt eine Verordnung über den Straf- und Massnahmenvollzug (Art. 439 Abs. 1 StPO).
-1
-
-Art. 19
-
-Standeskommission
-
-Die Standeskommission erlässt die für die Anwendung des Strafgesetzbuches und dieses Einführungsgesetzes notwendigen Bestimmungen.
-1
-
-Sie schliesst die für den ausserkantonalen Strafen- und Massnahmenvollzug erforderlichen Vereinbarungen ab. Vorbehalten bleibt die Zuständigkeit
-des Grossen Rates über den Beitritt zu Konkordaten (Art. 27 Abs. 3
-Kantonsverfassung). *
-2
-
-Art. 20
-
-Inkrafttreten
-
-Das Gesetz tritt nach Annahme durch die Landsgemeinde auf den gleichen
-Zeitpunkt wie die Strafprozessordnung1) in Kraft.
-1
-
-Art. 21
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden
-Erlasse aufgehoben, insbesondere das Gesetz über die Strafprozessordnung vom 27. April 1986 (StPO).
-1
-
-1)
-
-Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
-
-5
-
-312.000
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-26.04.2009
-
-01.01.2011
-
-Erlass
-
-Erstfassung
-
--
-
-26.04.2015
-
-26.04.2015
-
-Art. 19 Abs. 2
-
-geändert
-
--
-
-28.04.2019
-
-01.01.2021
-
-Art. 6 Abs. 2
-
-geändert
-
-2020-28
-
-28.04.2019
-
-01.01.2021
-
-Art. 7 Abs. 2
-
-geändert
-
-2020-28
-
-28.04.2019
-
-01.01.2021
-
-Art. 7 Abs. 2, a)
-
-eingefügt
-
-2020-28
-
-28.04.2019
-
-01.01.2021
-
-Art. 7 Abs. 2, b)
-
-eingefügt
-
-2020-28
-
-28.04.2019
-
-01.01.2021
-
-Art. 7 Abs. 2, c)
-
-eingefügt
-
-2020-28
-
-28.04.2019
-
-01.01.2021
-
-Art. 7 Abs. 3
-
-eingefügt
-
-2020-28
-
-28.04.2019
-
-01.01.2021
-
-Art. 7a
-
-eingefügt
-
-2020-28
-
-6
-
-312.000
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-26.04.2009
-
-01.01.2011
-
-Erstfassung
-
--
-
-Art. 6 Abs. 2
-
-28.04.2019
-
-01.01.2021
-
-geändert
-
-2020-28
-
-Art. 7 Abs. 2
-
-28.04.2019
-
-01.01.2021
-
-geändert
-
-2020-28
-
-Art. 7 Abs. 2, a)
-
-28.04.2019
-
-01.01.2021
-
-eingefügt
-
-2020-28
-
-Art. 7 Abs. 2, b)
-
-28.04.2019
-
-01.01.2021
-
-eingefügt
-
-2020-28
-
-Art. 7 Abs. 2, c)
-
-28.04.2019
-
-01.01.2021
-
-eingefügt
-
-2020-28
-
-Art. 7 Abs. 3
-
-28.04.2019
-
-01.01.2021
-
-eingefügt
-
-2020-28
-
-Art. 7a
-
-28.04.2019
-
-01.01.2021
-
-eingefügt
-
-2020-28
-
-Art. 19 Abs. 2
-
-26.04.2015
-
-26.04.2015
-
-geändert
-
--
-
-7
+<sup>1</sup> Im Rahmen des Strafvollzuges sind zuständig (Art. 363 Abs. 3 StPO):
+
+- a) die Standeskommission für die Entlassung oder die Aufhebung von Massnahmen einschliesslich eines allfälligen Widerrufes nach Art. 62b, Art. 62c Abs. 1–5, Art. 62d, Art. 63a Abs. 1–2, Art. 64a Abs. 1, Art. 64b Abs. 1 und Art. 86–89 StGB;
+- b) das Justiz-, Polizei- und Militärdepartement für den Straf- und Massnahmenvollzug (Art. 372 StGB) sowie die Durchführung von gemeinnütziger Arbeit (Art. 375 StGB);
+- c) die Verfahrensleitung der den Endentscheid fällenden Behörde für Geldstrafen, Bussen, Kosten und Einziehungen (Art. 374 StGB).
+
+###### Art. 17 Inkasso
+
+<sup>1</sup> Die Landesbuchhaltung ist kantonale Inkassobehörde (Art. 442 Abs. 3 StPO).
+
+###### Art. 18 Grosser Rat
+
+<sup>1</sup> Der Grosse Rat erlässt eine Verordnung über den Straf- und Massnahmenvollzug (Art. 439 Abs. 1 StPO).
+
+###### Art. 19 Standeskommission
+
+<sup>1</sup> Die Standeskommission erlässt die für die Anwendung des Strafgesetzbuches und dieses Einführungsgesetzes notwendigen Bestimmungen.
+
+<sup>2</sup> Sie schliesst die für den ausserkantonalen Strafen- und Massnahmenvollzug erforderlichen Vereinbarungen ab. Vorbehalten bleibt die Zuständigkeit des Grossen Rates über den Beitritt zu Konkordaten (Art. 27 Abs. 3 Kantonsverfassung). \*
+
+###### Art. 20 Inkrafttreten
+
+<sup>1</sup> Das Gesetz tritt nach Annahme durch die Landsgemeinde auf den gleichen Zeitpunkt wie die Strafprozessordnung[^2] in Kraft.
+
+###### Art. 21 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle ihm widersprechenden Erlasse aufgehoben, insbesondere das Gesetz über die Strafprozessordnung vom 27. April 1986 (StPO).
+
+cGS -
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 26.04.2009 | 01.01.2011 | Erlass | Erstfassung | - |
+| 26.04.2015 | 26.04.2015 | Art. 19 Abs. 2 | geändert | - |
+| 28.04.2019 | 01.01.2021 | Art. 6 Abs. 2 | geändert | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2 | geändert | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2, a) | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2, b) | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2, c) | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7 Abs. 3 | eingefügt | 2020-28 |
+| 28.04.2019 | 01.01.2021 | Art. 7a | eingefügt | 2020-28 |
+| 09.05.2021 | 01.06.2021 | Art. 7 Abs. 1 | geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 8 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 8 Abs. 2 | eingefügt | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 8a | eingefügt | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 9 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 9 Abs. 1 | geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 9a | eingefügt | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 10 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 11 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 11 Abs. 1 | geändert | 2021-12 |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 26.04.2009 | 01.01.2011 | Erstfassung | - |
+| Art. 6 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-28 |
+| Art. 7 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-12 |
+| Art. 7 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-28 |
+| Art. 7 Abs. 2, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7 Abs. 2, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7 Abs. 2, c) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 7a | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 8 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 8 Abs. 2 | 09.05.2021 | 01.06.2021 | eingefügt | 2021-12 |
+| Art. 8a | 09.05.2021 | 01.06.2021 | eingefügt | 2021-12 |
+| Art. 9 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 9 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-12 |
+| Art. 9a | 09.05.2021 | 01.06.2021 | eingefügt | 2021-12 |
+| Art. 10 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 11 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 11 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-12 |
+| Art. 19 Abs. 2 | 26.04.2015 | 26.04.2015 | geändert | - |
+
+[^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+[^2]: Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
