@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/206590/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie (Covid-19 Vo BL)
-Vom 10. November 2020 (Stand 25. Mai 2021)
+Vom 10. November 2020 (Stand 1. Juni 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -91,11 +91,9 @@ Schutzkonzepte der Einrichtungen der Kinderbetreuung fest.
 …
 
 § 6a *
-Besondere Bestimmungen im Gesundheitsbereich
-1
-In Spitälern gilt ein generelles Besuchsverbot.
-2
-Über Ausnahmen entscheidet das Spital.
+
+…
+
 § 7
 Strafbestimmung
 1
@@ -213,6 +211,16 @@ aufgehoben
 
 GS 2021.015
 
+25.05.2021
+
+01.06.2021
+
+§ 6a
+
+aufgehoben
+
+GS 2021.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.085
@@ -321,6 +329,16 @@ GS 2020.121
 eingefügt
 
 GS 2020.121
+
+§ 6a
+
+25.05.2021
+
+01.06.2021
+
+aufgehoben
+
+GS 2021.045
 
 * Änderungstabellen am Schluss des Erlasses
 
