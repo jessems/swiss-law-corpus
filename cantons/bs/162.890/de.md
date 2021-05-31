@@ -1,19 +1,19 @@
 ---
 jurisdiction: "BS"
 number: "162.890"
-title: "Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel"
+title: "Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Justizvollzugsanstalt Bostadel"
 lang: "de"
-version: "2015-10-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.890/versions/3507/show_as_json"
+version: "2021-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.890/versions/5261/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3146"
 format: "lexwork"
 ---
 
 162.890
 
-Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel
+Personalverordnung für die Mitarbeiterinnen und Mitarbeiter der Justizvollzugsanstalt Bostadel \*
 
-Vom 28. November 2000 (Stand 1. Oktober 2015)
+Vom 28. November 2000 (Stand 1. Juni 2021)
 
 Die Regierungen der Kantone Basel-Stadt und Zug,
 
@@ -27,9 +27,11 @@ beschliessen:
 
 ###### § 1 Geltungsbereich (§ 1 Personalgesetz)
 
-<sup>1</sup> Diese Verordnung regelt die Anstellungsbedingungen, Löhne und Versicherungsfragen der Mitarbeiterinnen und Mitarbeiter der Interkantonalen Strafanstalt Bostadel.
+<sup>1</sup> Diese Verordnung regelt die Anstellungsbedingungen, Löhne und Versicherungsfragen der Mitarbeiterinnen und Mitarbeiter der Justizvollzugsanstalt Bostadel. \*
 
 <sup>2</sup> Soweit diese Verordnung nichts anderes bestimmt, gelangen subsidiär das baselstädtische Personalgesetz, das baselstädtische Lohngesetz und das baselstädtische Pensionskassengesetz mit den dazugehörigen Verordnungen, Beschlüssen und Weisungen zur Anwendung. Die in Klammern angegebenen Paragrafen beziehen sich im Teil A auf das baselstädtische Personalgesetz, im Teil B auf das baselstädtische Lohngesetz.
+
+<sup>3</sup> Die Paritätische Aufsichtskommission kann Reglemente, die vom Justiz- und Sicherheitsdepartement Basel-Stadt gestützt auf § 1 Abs. 1 Satz 2 der Verordnung zur Arbeitszeit der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt (Arbeitszeitverordnung, AZV) vom 6. Juli 2004 erlassen worden sind, ganz oder zu Teilen für anwendbar erklären. \*
 
 ## A.II. Entstehung des Arbeitsverhältnisses (§§ 8–11 Personalgesetz)
 
@@ -43,7 +45,7 @@ beschliessen:
 
 ###### § 3 Diensterfüllungspflicht
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben die ihnen übertragenen Obliegenheiten sorgfältig, gewissenhaft und wirtschaftlich zu erfüllen. Sie haben durch ihr Verhalten während und ausserhalb des Dienstes alles zu unterlassen, was die Interessen der Strafanstalt beeinträchtigt.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben die ihnen übertragenen Obliegenheiten sorgfältig, gewissenhaft und wirtschaftlich zu erfüllen. Sie haben durch ihr Verhalten während und ausserhalb des Dienstes alles zu unterlassen, was die Interessen der Justizvollzugsanstalt beeinträchtigt. \*
 
 ###### § 4 Amtsgeheimnis
 
@@ -119,17 +121,17 @@ beschliessen:
 
 ###### § 15
 
-<sup>1</sup> Die Fürsorge für die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel bei Unfall und Krankheit und die Leistungen, die das Personal dafür aufzubringen hat, richten sich sinngemäss nach den Vorschriften des Gesetzes betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992.
+<sup>1</sup> Die Fürsorge für die Mitarbeiterinnen und Mitarbeiter der Justizvollzugsanstalt Bostadel bei Unfall und Krankheit und die Leistungen, die das Personal dafür aufzubringen hat, richten sich sinngemäss nach den Vorschriften des Gesetzes betreffend die Versicherung der Mitarbeiterinnen und Mitarbeiter des Kantons Basel-Stadt bei Unfall und Krankheit vom 29. April 1992. \*
 
 <sup>2</sup> … \*
 
 ###### § 15a \* Berufliche Vorsorge
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Strafanstalt Bostadel sind bei der Pensionskasse Basel-Stadt im Vorsorgewerk Bereich Staat gemäss dem für die Mitarbeitenden des Bereichs Staat massgebenden Vorsorgeplan versichert.
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter der Justizvollzugsanstalt Bostadel sind bei der Pensionskasse Basel-Stadt im Vorsorgewerk Bereich Staat gemäss dem für die Mitarbeitenden des Bereichs Staat massgebenden Vorsorgeplan versichert. \*
 
-<sup>2</sup> Die Höhe der Beiträge der Strafanstalt Bostadel und ihrer Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Vorsorgeplan des Vorsorgewerkes Bereich Staat.
+<sup>2</sup> Die Höhe der Beiträge der Justizvollzugsanstalt Bostadel und ihrer Mitarbeiterinnen und Mitarbeiter richtet sich nach dem Vorsorgeplan des Vorsorgewerkes Bereich Staat. \*
 
-<sup>3</sup> Die Strafanstalt Bostadel und ihre Mitarbeiterinnen und Mitarbeiter leisten Sanierungsbeiträge, Stabilisierungsbeiträge oder anderweitige ausserplanmässige Beiträge oder Einlagen nach denselben Regeln wie der Bereich Staat.
+<sup>3</sup> Die Justizvollzugsanstalt Bostadel und ihre Mitarbeiterinnen und Mitarbeiter leisten Sanierungsbeiträge, Stabilisierungsbeiträge oder anderweitige ausserplanmässige Beiträge oder Einlagen nach denselben Regeln wie der Bereich Staat. \*
 
 # B. Lohnbestimmungen
 
@@ -190,14 +192,30 @@ KB 20.12.2000
 | 09.12.2008 | 01.01.2009 | § 16 Abs. 2 | geändert | - |
 | 30.06.2015 | 01.10.2015 | § 15 Abs. 2 | aufgehoben | KB 08.07.2015 |
 | 30.06.2015 | 01.10.2015 | § 15a | eingefügt | KB 08.07.2015 |
+| 11.05.2021 | 01.06.2021 | Erlasstitel | geändert | KB 15.05.2021 |
+| 11.05.2021 | 01.06.2021 | § 1 Abs. 1 | geändert | KB 15.05.2021 |
+| 11.05.2021 | 01.06.2021 | § 1 Abs. 3 | eingefügt | KB 15.05.2021 |
+| 11.05.2021 | 01.06.2021 | § 3 Abs. 1 | geändert | KB 15.05.2021 |
+| 11.05.2021 | 01.06.2021 | § 15 Abs. 1 | geändert | KB 15.05.2021 |
+| 11.05.2021 | 01.06.2021 | § 15a Abs. 1 | geändert | KB 15.05.2021 |
+| 11.05.2021 | 01.06.2021 | § 15a Abs. 2 | geändert | KB 15.05.2021 |
+| 11.05.2021 | 01.06.2021 | § 15a Abs. 3 | geändert | KB 15.05.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.11.2000 | 01.01.2001 | Erstfassung | KB 20.12.2000 |
+| Erlasstitel | 11.05.2021 | 01.06.2021 | geändert | KB 15.05.2021 |
+| § 1 Abs. 1 | 11.05.2021 | 01.06.2021 | geändert | KB 15.05.2021 |
+| § 1 Abs. 3 | 11.05.2021 | 01.06.2021 | eingefügt | KB 15.05.2021 |
+| § 3 Abs. 1 | 11.05.2021 | 01.06.2021 | geändert | KB 15.05.2021 |
+| § 15 Abs. 1 | 11.05.2021 | 01.06.2021 | geändert | KB 15.05.2021 |
 | § 15 Abs. 2 | 30.06.2015 | 01.10.2015 | aufgehoben | KB 08.07.2015 |
 | § 15a | 30.06.2015 | 01.10.2015 | eingefügt | KB 08.07.2015 |
+| § 15a Abs. 1 | 11.05.2021 | 01.06.2021 | geändert | KB 15.05.2021 |
+| § 15a Abs. 2 | 11.05.2021 | 01.06.2021 | geändert | KB 15.05.2021 |
+| § 15a Abs. 3 | 11.05.2021 | 01.06.2021 | geändert | KB 15.05.2021 |
 | § 16 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 16 Abs. 2 | 09.12.2008 | 01.01.2009 | geändert | - |
 
