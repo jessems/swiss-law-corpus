@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "913.111"
 title: "Verordnung über das Verfahren bei Boden- und Waldverbesserungen"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200811/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19679"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la procédure des améliorations foncières et forestières (OPAF)
-du 05.11.1997 (état au 01.04.2021)
+du 05.11.1997 (état au 01.06.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu l'article 33 de la loi cantonale du 16 juin 1997 sur l'agriculture 1) (LCAB), l'article 17 de la loi cantonale du 5 mai 1997 sur les forêts 2) (LCFo) et l'article 34
@@ -149,12 +149,7 @@ Etablissement des droits réels
 1
 Les divergences existant entre le registre foncier, les documents cadastraux
 et la situation de fait seront éliminées dans la mesure du possible.
-Art. 10
-Tâches notariales
-1
-Les tâches attribuées au ou à la notaire dans le cadre de l'entreprise d'amélioration foncière et forestière lui sont équitablement rémunérées par l'organisme responsable, compte tenu de l'ampleur du travail et de l'importance des
-démarches, selon un tarif d'honoraires spécial élaboré par l'Association des notaires bernois d'entente avec le SASP. *
-Art. 11 *
+Art. 10–11 *
 
 …
 
@@ -166,11 +161,6 @@ Le président ou la présidente fixe et instruit la procédure.
 
 La Commission des améliorations foncières statue après avoir entendu les
 parties; le service compétent et l'organisme responsable, s'il n'est pas luimême partie, sont invités à présenter leur préavis.
-
-913.111
-
-4
-
 3
 
 Les cas simples et clairs peuvent être liquidés par voie de circulation. Si un
@@ -181,6 +171,11 @@ Art. 13
 1
 Le greffier ou la greffière est habilitée à signer des ordonnances d'instruction
 sur ordre du président ou de la présidente. *
+
+913.111
+
+4
+
 2
 
 Il ou elle tient le procès-verbal des audiences et rédige les décisions d'après
@@ -221,6 +216,10 @@ Les initiateurs et initiatrices engagent la procédure en sollicitant la partici
 
 Les frais du projet et de la procédure de fondation sont pris en charge par les
 initiateurs et initiatrices, pour autant qu'ils ne doivent pas l'être par la commune.
+3
+
+La commune supporte les frais de mise à l'enquête publique du projet ainsi
+que des assemblées de propriétaires jusqu'à et y compris la fondation du syndicat.
 
 1)
 
@@ -230,10 +229,6 @@ RSB 155.21
 
 913.111
 
-3
-
-La commune supporte les frais de mise à l'enquête publique du projet ainsi
-que des assemblées de propriétaires jusqu'à et y compris la fondation du syndicat.
 Art. 18
 2. Mise à l'enquête publique
 1
@@ -278,7 +273,13 @@ Procédure avant la décision d'exécution
 1
 Dans la mesure où cela s'avère opportun, le service compétent désigne d'entente avec les initiateurs et initiatrices une commission qui remplit les tâches de
 la commission d'estimation jusqu'à la nomination de cette dernière.
-
+Art. 21
+Décision des personnes non organisées en collectivité
+1
+A l'issue des travaux préliminaires, la commune, après consultation du service
+compétent, convoque les propriétaires ayant le droit de vote à l'assemblée
+constitutive par lettre recommandée et par la publication unique d'un avis dans
+la feuille officielle d'avis. *
 1)
 
 RSB 913.1
@@ -287,13 +288,6 @@ RSB 913.1
 
 6
 
-Art. 21
-Décision des personnes non organisées en collectivité
-1
-A l'issue des travaux préliminaires, la commune, après consultation du service
-compétent, convoque les propriétaires ayant le droit de vote à l'assemblée
-constitutive par lettre recommandée et par la publication unique d'un avis dans
-la feuille officielle d'avis. *
 2
 
 La direction de l'assemblée constitutive est nommée par le conseil communal.
@@ -333,13 +327,6 @@ La décision d'approbation oblige tous les intéressés à collaborer.
 Les projets de communes, de consortages, de corporations et d'autres collectivités, qui incluent aussi des immeubles de tiers, ainsi que de corporations
 d'alpage au sens des articles 103 et 104 de la loi du 28 mai 1911 sur l'introduc tion du Code civil suisse (LiCCS)1), requièrent l'approbation par la Direction de
 l’économie, de l’énergie et de l’environnement au même titre qu'un projet collectif. *
-1)
-
-RSB 211.1
-
-7
-
-913.111
 
 3 Syndicat d'améliorations foncières ou forestières
 Art. 25
@@ -348,6 +335,14 @@ Organes
 1. Assemblée du syndicat
 1
 La modification des statuts ainsi que les élections et les votations relèvent notamment de la compétence de l'assemblée du syndicat.
+1)
+
+RSB 211.1
+
+7
+
+913.111
+
 2
 
 Les membres du syndicat peuvent exercer les attributions de l'assemblée en
@@ -385,27 +380,28 @@ caissière.
 Les membres de la famille et les fermiers et fermières sont éligibles au comité
 en tant que représentants et représentantes dûment autorisés des propriétaires
 fonciers.
-
-913.111
-
-8
-
 Art. 28
 3. Commission d'estimation
 1
 La commission d'estimation, formée d'au moins trois experts ou expertes indépendants, a notamment les obligations suivantes:
 a
+b
+c
+d
 
 elle procède aux évaluations et estimations en rapport avec le projet et
 fixe les indemnités,
-b
 elle conseille la direction du projet dans les questions agricoles, forestières et d'exploitation,
-c
 elle apporte sa collaboration pour fixer le nouvel état de la propriété et des
 autres droits réels,
-d
 elle établit la clé de répartition des frais,
+
+913.111
+
+8
+
 e
+
 elle procède aux évaluations et estimations après l'achèvement du projet
 et
 f
@@ -441,6 +437,9 @@ d
 e
 f
 g
+h
+i
+k
 
 but, étendue et sections éventuelles du projet,
 droits et obligations des membres du syndicat,
@@ -449,13 +448,6 @@ organisation,
 exécution du projet,
 procédure lors de modifications du projet,
 entretien du projet,
-
-9
-h
-i
-k
-
-913.111
 clé de répartition des frais pour la construction et l'entretien,
 comptabilité et finances et
 vérification des comptes.
@@ -469,6 +461,11 @@ Les dispositions de la loi sur les communes sur l'obligation de se récuser sont
 
 Les membres du comité et de la commission d'estimation ainsi que les vérificateurs et vérificatrices des comptes doivent se retirer dans tous les cas au
 plus tard à la fin de l'année au cours de laquelle ils atteignent l'âge de 70 ans. *
+
+9
+
+913.111
+
 Art. 31
 Responsabilité, révocation
 1
@@ -499,11 +496,6 @@ certains secteurs ou en annexer.
 
 Les propriétaires fonciers concernés, le comité du syndicat ou la commission
 d'estimation peuvent proposer des modifications du périmètre.
-
-913.111
-
-10
-
 3
 
 Pour des modifications du périmètre de moindre importance, le consentement
@@ -517,6 +509,10 @@ du périmètre requièrent l'approbation de la Direction de l’économie, de l�
 5
 
 Le service compétent approuve les modifications du périmètre de moindre importance.
+
+913.111
+
+10
 
 4 Réalisation du projet
 4.1 Généralités
@@ -550,11 +546,6 @@ d'eau, installations techniques et autres semblables sont attribués en règle g
 
 La reprise de ces équipements par des communes ou d'autres collectivités
 est réservée. *
-
-11
-
-913.111
-
 3
 
 Si une telle mesure s'avère opportune, il est procédé à une nouvelle répartition des propriétés foncières limitrophes en cas d'aménagements de chemins,
@@ -568,6 +559,10 @@ peut modifier d'office des plans passés en force tant qu'ils n'ont pas été ap
 2
 
 Le droit d'opposition des propriétaires fonciers concernés demeure garanti.
+
+11
+
+913.111
 
 Art. 37
 Approbation de projets achevés
@@ -597,11 +592,6 @@ La commission d'estimation prépare les prescriptions régissant la taxationtype
 La base pour la taxation-type des terres arables et de la forêt est constituée
 en règle générale par la carte des cotes du sol; pour la forêt, il convient de se
 fonder en outre sur la valeur des peuplements (valeur des boisés).
-
-913.111
-
-12
-
 4
 
 La commission d'estimation calcule les valeurs de taxation en se fondant sur
@@ -617,6 +607,11 @@ Nouvelle répartition
 1
 La direction du projet définit en collaboration avec la commission d'estimation
 les principes déterminants pour la nouvelle répartition.
+
+913.111
+
+12
+
 2
 
 Si la mesure est utile au projet, une propriété commune peut, avec l'assentiment des propriétaires, être partagée ou nouvellement constituée.
@@ -639,23 +634,17 @@ Indemnités
 Les propriétaires fonciers participant au projet ont droit à une indemnité en
 espèces
 a
-b
-c
-d
 
 lorsque des différences de valeur entre le droit selon la nouvelle répartition et les immeubles nouvellement attribués doivent être compensées;
+b
 lorsque la réunion n'a porté que sur un petit immeuble de faible valeur et
 qu'aucune compensation réelle ne peut être fournie;
+c
 lorsqu'aucune attribution conforme à leur droit n'est possible et que l'attribution minorée ne semble pas supportable;
+d
 lorsqu'ils doivent fournir des prestations particulières qui ne peuvent être
 indemnisées par une compensation réelle;
-
-13
-
-913.111
-
 e
-
 lorsqu'ils subissent d'autres inconvénients justifiant, selon les principes du
 droit d'expropriation, un droit à l'indemnité. La compensation dans le
 cadre de la répartition des frais est réservée.
@@ -669,6 +658,11 @@ En cas de compensation d'une attribution majorée ou minorée, la valeur de
 taxation est indemnisée, avec un supplément équitable, jusqu'à concurrence
 de la valeur vénale. Dans les autres cas, la valeur vénale est déterminante.
 Cette dernière est évaluée d'après les principes du droit régissant l'expropriation.
+
+13
+
+913.111
+
 Art. 44
 Entrée en possession du nouvel état de propriété
 1
@@ -702,11 +696,6 @@ d'entretien sera créé et alimenté.
 3
 
 Si une commune ou une tierce personne prend en charge l'entretien, le service compétent indique les mesures propres à le garantir.
-
-913.111
-
-14
-
 4
 
 Un droit d'utilisation n'existe que dans les limites de capacité de l'installation;
@@ -723,6 +712,11 @@ Exécution par substitution
 Si la personne assujettie néglige l'exploitation ou l'entretien, ou qu'elle crée un
 état contraire à la loi, le service compétent lui impartit un délai sous commination d'exécution par substitution, pour remplir ses devoirs ou rétablir l'état
 conforme à la loi.
+
+913.111
+
+14
+
 2
 
 Si la personne assujettie ne donne pas ou qu'incomplètement suite à cette
@@ -754,11 +748,6 @@ octroyer le permis de cette obligation de restitution.
 Le raccordement de biens-fonds non agricoles à un réseau d'approvisionnement en eau construit à l'aide des subventions allouées dans le cadre d'une
 amélioration foncière ou forestière n'est admissible que si le montant à restituer
 a été payé.
-
-15
-
-913.111
-
 Art. 50
 Prescription
 1
@@ -768,6 +757,10 @@ droit fédéral.
 
 Le délai commence à courir dès que le service compétent a eu connaissance
 du droit à la restitution.
+
+15
+
+913.111
 
 6 Voies de droit
 Art. 51
@@ -804,17 +797,17 @@ les fait tenir à l'autorité chargée de statuer.
 La commission d'estimation, assistée de la direction du projet, tente de trouver un accord à l'amiable avec l'opposant ou l'opposante et éventuellement les
 autres propriétaires fonciers touchés par l'opposition. Le service compétent est
 convoqué à la séance de conciliation.
-
-913.111
-
-16
-
 3
 
 Le ou la notaire mandatée prête son concours à l'examen des oppositions formées contre le nouvel état des droits réels limités, des mentions et annotations.
 4
 
 Si la tentative de conciliation échoue, l'organisme responsable rend une décision attaquable par voie de recours.
+
+913.111
+
+16
+
 Art. 53
 2. Oppositions contre le périmètre
 1
@@ -854,13 +847,15 @@ Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 1998.
 
-17
 Berne, le 5 novembre 1997
 
-913.111
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
+
+17
+
+913.111
 
 Approuvée par le Département fédéral de justice et police le 21 novembre
 1997.
@@ -903,6 +898,7 @@ Décision
 17.02.2021
 17.02.2021
 17.02.2021
+28.04.2021
 
 Entrée en vigueur
 01.01.1998
@@ -937,6 +933,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.06.2021
 
 Elément
 
@@ -976,6 +973,7 @@ Art. 33 al. 2
 Art. 36 al. 1
 Art. 37 al. 1
 Art. 51 al. 4
+Art. 10
 
 première version
 modifié
@@ -1009,6 +1007,7 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 
 97-114
 99-20
@@ -1042,6 +1041,7 @@ modifié
 21-017
 21-017
 21-017
+21-039
 
 19
 
@@ -1058,6 +1058,7 @@ Art. 2 al. 1
 Art. 2 al. 1
 Art. 2 al. 2
 Art. 2 al. 2
+Art. 10
 Art. 10 al. 1
 Art. 10 al. 1
 Art. 11
@@ -1091,6 +1092,7 @@ Art. 51 al. 4
 17.02.2021
 23.10.2019
 17.02.2021
+28.04.2021
 27.01.1999
 30.04.2014
 25.10.2006
@@ -1125,6 +1127,7 @@ Entrée en vigueur
 01.04.2021
 01.01.2020
 01.04.2021
+01.06.2021
 01.01.1999
 01.01.2014
 28.03.2006
@@ -1162,6 +1165,7 @@ modifié
 modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1195,6 +1199,7 @@ modifié
 21-017
 19-069
 21-017
+21-039
 99-20
 14-47
 06-122
