@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.0"
 title: "Verordnung über die Ausübung der medizinischen Berufe"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.lexfind.ch/tolv/185360/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206714/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13885"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Ausübung der medizinischen Berufe
-vom 21. Juni 2011 (Stand 1. September 2011)
+vom 21. Juni 2011 (Stand 1. Juni 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -137,20 +137,16 @@ Gesuch
 
 Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
 
-Es enthält:
-a) Angaben über Ausbildung und Berufserfahrung;
-b) den Nachweis der Erfüllung der fachlichen Voraussetzungen zur Ausübung
-des Berufs, insbesondere Diplome, Weiterbildungstitel und Anerkennungsbestätigungen;
-c) einen aktuellen Auszug aus dem Zentralstrafregister oder ein gleichwertiges
-Dokument des Herkunftsstaates;
-d) eine aktuelle Bescheinigung der Aufsichtsbehörde am letzten Arbeitsort oder
-der letzten Arbeitgeberin oder des letzten Arbeitgebers, dass kein Fehlverhalten aktenkundig ist;
-e) Unterlagen über eine ausreichende Berufshaftpflichtversicherung oder über
-andere, gleichwertige Sicherheiten.
+Es enthält alle Angaben, die für die Prüfung der Bewilligungsvoraussetzungen benötigt werden.*
+a)* …
+b)* …
+c)* …
+d)* …
+e)* …
 2
 
-Die Vollzugsbehörde kann weitere Unterlagen verlangen, wie Nachweise über
-eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.
+Die Vollzugsbehörde stellt im Internet Gesuchsformulare zur Verfügung, mit denen die regelmässig benötigten Angaben je Medizinalberuf erfragt werden. Sie
+kann weitere Unterlagen verlangen, insbesondere Nachweise über eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.*
 3
 
 Art. 8
@@ -165,10 +161,18 @@ Tätigkeit schriftlich Meldung.
 
 2
 
-Der Meldung werden die Unterlagen nach Art. 7 Abs. 2 dieses Erlasses beigelegt.
+…*
 
 Die Vollzugsbehörde bescheinigt das Vorliegen der Voraussetzungen für die zeitlich begrenzte selbständige Berufsausübung.
 3
+
+Art. 9
+
+Berufsausübung nach vollendetem 70. Altersjahr
+
+Wer das 70. Altersjahr vollendet hat und den medizinischen Beruf weiterhin ausüben möchte, reicht der Vollzugsbehörde bei Erreichen der Altersgrenze und danach alle drei Jahre einen durch eine Amtsärztin oder einen Amtsarzt erstellten
+Nachweis der physischen und psychischen Gesundheit ein.
+1
 
 5
 6
@@ -179,14 +183,6 @@ SR 811.11
 3
 
 312.0
-Art. 9
-
-Berufsausübung nach vollendetem 70. Altersjahr
-
-Wer das 70. Altersjahr vollendet hat und den medizinischen Beruf weiterhin ausüben möchte, reicht der Vollzugsbehörde bei Erreichen der Altersgrenze und danach alle drei Jahre einen durch eine Amtsärztin oder einen Amtsarzt erstellten
-Nachweis der physischen und psychischen Gesundheit ein.
-1
-
 Art. 10
 
 Mitteilungspflicht
@@ -239,19 +235,19 @@ a) Führung
 Ärztin und Arzt, Zahnärztin und Zahnarzt sowie Chiropraktorin und Chiropraktor führen über ihre Patientinnen und Patienten eine Krankengeschichte.
 1
 
-4
-
-312.0
 Die Krankengeschichte gibt Auskunft über Diagnose, Behandlung und verordnete Heilmittel.
 2
 
 Art. 15
 1
 
+4
+
 b) Aufbewahrung
 
 Die Krankengeschichte wird während wenigstens zehn Jahren aufbewahrt.
 
+312.0
 Die Vollzugsbehörde kann in begründeten Fällen die amtliche Aufbewahrung
 verfügen.
 2
@@ -297,15 +293,6 @@ Zahnärztin und Zahnarzt ziehen für Allgemeinnarkosen eine Ärztin oder einen
 Arzt bei.
 1
 
-7
-8
-
-SR 818.141.1.
-SR 818.141.1.
-
-5
-
-312.0
 c) Chiropraktorin und Chiropraktor
 Art. 19
 
@@ -318,6 +305,17 @@ Schweizerischen Strafgesetzbuches vom 21. Dezember 19379 wird sachgemäss
 angewendet.
 1
 
+7
+8
+9
+
+SR 818.141.1.
+SR 818.141.1.
+SR 311.0.
+
+5
+
+312.0
 d) Apothekerin und Apotheker
 Art. 20
 
@@ -357,15 +355,6 @@ Sie überwacht die Assistenztätigkeit und stellt sicher, dass die Assistentin o
 der Assistent die übertragenen Aufgaben beherrscht.
 3
 
-9
-10
-
-6
-
-SR 311.0.
-sGS 314.3.
-
-312.0
 2. Bewilligung
 Art. 23
 
@@ -383,14 +372,21 @@ Zuständigkeit
 Die Bewilligung erteilt:
 a) die Kantonsärztin oder der Kantonsarzt für Stellvertretung und Assistenz von
 Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren;
+1
+
+10
+
+6
+
+sGS 314.3.
+
+312.0
 b) die Kantonsapothekerin oder der Kantonsapotheker für Stellvertretung von
 Apothekerinnen und Apothekern;
 c) die Kantonszahnärztin oder der Kantonszahnarzt für Stellvertretung und
 Assistenz von Zahnärztinnen und Zahnärzten;
 d) die Kantonstierärztin oder der Kantonstierarzt für Stellvertretung und
 Assistenz von Tierärztinnen und Tierärzten.
-1
-
 Art. 25
 
 Voraussetzungen
@@ -427,9 +423,6 @@ Die Bewilligung wird befristet.
 
 Für jede Vollzeitstelle werden höchstens zwei Assistenzstellen bewilligt.
 
-7
-
-312.0
 Art. 27
 
 Verweigerung und Entzug
@@ -440,9 +433,17 @@ oder entzogen werden, wenn wiederholt oder in schwerer Weise Aufsichtspflichten 
 
 V. Schlussbestimmungen
 Art. 28
+11
+
+(5.)
 
 11
 
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+
+7
+
+312.0
 Art. 29
 
 12
@@ -479,33 +480,6 @@ Art. 37
 
 20
 
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-
-8
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-
-(5.)
-
-312.0
 Art. 38
 
 Aufhebung bisherigen Rechts
@@ -523,42 +497,146 @@ Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen gelten bis zu der
 Art. 40
 1
 
-Vollzugsbeginn
-
 Dieser Erlass wird ab 1. September 2011 angewendet.
 
+12
+13
+14
+15
+16
+17
+18
+19
+20
 21
 
-nGS 27–49 (sGS 312.0).
+8
 
-9
+Vollzugsbeginn
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 27–49 (sGS 312.0).
 
 312.0
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 7, Abs. 2
+Art. 7, Abs. 2, a)
+Art. 7, Abs. 2, b)
+Art. 7, Abs. 2, c)
+Art. 7, Abs. 2, d)
+Art. 7, Abs. 2, e)
+Art. 7, Abs. 3
+Art. 8, Abs. 2
 
 Änderungstyp
 Grunderlass
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
 
 nGS-Fundstelle
 46–90
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 21.06.2011
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+
+Vollzugsbeginn
 01.09.2011
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Änderungstyp
+Grunderlass
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+
+nGS-Fundstelle
+46–90
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
+2021-042
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 21.06.2011
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+11.05.2021
+
+Vollzugsbeginn
 01.09.2011
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Bestimmung
 Erlass
+Art. 7, Abs. 2
+Art. 7, Abs. 2, a)
+Art. 7, Abs. 2, b)
+Art. 7, Abs. 2, c)
+Art. 7, Abs. 2, d)
+Art. 7, Abs. 2, e)
+Art. 7, Abs. 3
+Art. 8, Abs. 2
 
-10
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-46–90
+9
