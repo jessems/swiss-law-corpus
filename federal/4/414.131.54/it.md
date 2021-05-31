@@ -4,8 +4,8 @@ sr: "414.131.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/728"
 title: "Ordinanza del PF di Zurigo del 14 novembre 2017 sulle limitazioni dell'ammissione al ciclo di studi bachelor in medicina umana del PF di Zurigo (Ordinanza sulle limitazioni dell'ammissione al bachelor in medicina del PF di Zurigo)"
 lang: "it"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20180101/it/xml/fedlex-data-admin-ch-eli-cc-2017-728-20180101-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2017-728-20210601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del PF di Zurigo <br>sulle limitazioni dell’ammissione al ciclo di s
 
 (Ordinanza sulle limitazioni dell’ammissione al bachelor in medicina del PF di Zurigo)
 
-del 14 novembre 2017 (Stato 1° gennaio 2018)
+del 14 novembre 2017 (Stato 1° giugno 2021)
 
 La Direzione del PF di Zurigo (Direzione),
 
@@ -31,46 +31,44 @@ Salvo disposizioni particolari della presente ordinanza, l’ammissione al ciclo
 
 # Sezione 2: Condizioni di ammissione e ostacoli generali all’ammissione
 
-###### Art. 2 Stranieri ammessi in via di principio
+###### Art. 2[^4] Stranieri ammessi in via di principio
 
 <sup>1</sup>
 
 I candidati di cittadinanza straniera possono essere ammessi al ciclo di studi bachelor in medicina umana e, di conseguenza, al test attitudinale di cui all’articolo 8 soltanto se appartengono a una delle seguenti categorie:
 
 - a. cittadini del Principato del Liechtenstein;
-- b. stranieri con permesso di domicilio in Svizzera o nel Principato del Liechtenstein;
+- b. persone con permesso di domicilio in Svizzera o nel Principato del Liechtenstein;
 - c.
-  stranieri domiciliati in Svizzera:
-  - 1. i cui genitori hanno un permesso di domicilio in Svizzera,
-  - 2. sposati con un cittadino svizzero,
-  - 3. il cui coniuge ha un permesso di domicilio in Svizzera da almeno cinque anni o possiede un permesso di lavoro svizzero da almeno cinque anni,
-  - 4. che hanno un permesso di lavoro svizzero da almeno cinque anni,
-  - 5. i cui genitori hanno un permesso di lavoro svizzero da almeno cinque anni, oppure
-  - 6. che sono titolari di uno degli attestati di studi preuniversitari di cui all’articolo 23 capoverso 1 lettere a–b<sup>bis</sup> dell’ordinanza del 30 novembre 2010[^4] sull’ammissione al PF di Zurigo;
-- d. cittadini di uno Stato membro dell’Unione europea, dell’Islanda o della Norvegia che hanno un permesso di dimora UE/AELS in Svizzera con la menzione «attività lucrativa» e che possono attestare di aver esercitato per almeno un anno un’attività in una professione medica di cui all’articolo 2 della legge del 23 giugno 2006[^5] sulle professioni mediche;
-- e. i figli, a prescindere dalla loro nazionalità, di cittadini di uno Stato membro dell’Unione europea, dell’Islanda, della Norvegia o del Liechtenstein che hanno un permesso di dimora in Svizzera in qualità di familiari di un cittadino UE/AELS;
-- f. i figli di persone con statuto diplomatico in Svizzera;
-- g. i rifugiati riconosciuti dalla Svizzera.
+  persone con domicilio civile in Svizzera:
+  - 1. che sono sposate con un cittadino svizzero o che vivono in un’unione domestica registrata con un cittadino svizzero,
+  - 2.
+    il cui coniuge o partner registrato:
+    - – ha il permesso di domicilio in Svizzera, oppure
+    - – è domiciliato in Svizzera da almeno cinque anni e dispone ininterrottamente di un permesso di dimora con la menzione «attività lucrativa» come scopo principale del soggiorno,
+  - 3. che dispongono ininterrottamente da almeno cinque anni di un permesso di dimora in Svizzera con la menzione «attività lucrativa» come scopo principale del soggiorno, oppure
+  - 4. che sono titolari di uno degli attestati di studi preuniversitari di cui all’articolo 23 capoverso 1 lettere a–b<sup>bis</sup> dell’ordinanza del 30 novembre 2010[^5] sull’ammissione al PF di Zurigo;
+- d.
+  persone che hanno il domicilio civile in Svizzera da almeno due anni e i cui genitori:
+  - 1. hanno un permesso di domicilio in Svizzera, oppure
+  - 2. sono domiciliati in Svizzera da almeno cinque anni e dispongono ininterrottamente di un permesso di dimora con la menzione «attività lucrativa» come scopo principale del soggiorno;
+- e. cittadini di uno Stato membro dell’Unione europea, dell’Islanda o della Norvegia che hanno un permesso di dimora UE/AELS in Svizzera con la menzione «attività lucrativa» e che possono attestare di aver esercitato per almeno un anno un’attività in una professione medica di cui all’articolo 2 della legge del 23 giugno 2006[^6] sulle professioni mediche;
+- f. i figli, indipendentemente dalla loro nazionalità, dei cittadini di uno Stato membro dell’Unione europea, dell’Islanda, della Norvegia o del Principato del Liechtenstein che possiedono un permesso di dimora in Svizzera in qualità di membro di famiglia di un cittadino UE/AELS in Svizzera con la menzione «ricongiungimento familiare»;
+- g. i figli di persone con statuto diplomatico in Svizzera che possiedono una carta di legittimazione del Dipartimento federale degli affari esteri di tipo «B», «C» o «D blu»;
+- h. i rifugiati riconosciuti dalla Svizzera.
 
-<sup>2</sup> Gli stranieri di cui al capoverso 1 lettere a–f devono possedere i documenti che attestano il loro statuto di soggiorno o la loro cittadinanza, su cui si basa il loro diritto di ammissione agli studi di medicina, entro l’ultimo giorno del termine d’iscrizione agli studi di medicina stabilito dalla Conferenza svizzera dei rettori delle scuole universitarie[^6].
-
-<sup>3</sup>
-
-Chi intende essere ammesso come rifugiato riconosciuto secondo il capoverso 1 lettera g:
-
-- a. deve aver presentato domanda d’asilo in Svizzera entro l’ultimo giorno del termine d’iscrizione agli studi di medicina stabilito dalla Conferenza svizzera dei rettori delle scuole universitarie[^7]; e
-- b. se ha ottenuto un posto di studio al PF di Zurigo, deve essere stato riconosciuto come rifugiato al più tardi il venerdì della seconda settimana del primo semestre[^8].
+<sup>2</sup> I documenti richiesti al capoverso 1 che attestano lo statuto giuridico per il diritto di ammissione agli studi di medicina devono essere presentati entro l’ultimo giorno del termine d’iscrizione agli studi di medicina (art. 6 cpv. 1). Eventualmente entro tale data devono essere adempiuti anche i periodi minimi di cui al capoverso 1 lettere c, d o e.
 
 ###### Art. 3 Attestati di studi preuniversitari richiesti
 
-Possono iscriversi agli studi di medicina e, di conseguenza, al test attitudinale di cui all’articolo 8 soltanto i candidati che possiedono uno dei seguenti attestati di studi preuniversitari:
+Sono ammessi al ciclo di studi bachelor in medicina umana soltanto i candidati che possiedono uno dei seguenti attestati di studi preuniversitari:[^7]
 
-- a. un attestato svizzero di studi preuniversitari di cui all’articolo 23 capoverso 1 lettere a–d e f dell’ordinanza del 30 novembre 2010[^9] sull’ammissione al PF di Zurigo;
+- a. un attestato svizzero di studi preuniversitari di cui all’articolo 23 capoverso 1 lettere a–d e f dell’ordinanza del 30 novembre 2010[^8] sull’ammissione al PF di Zurigo;
 - b. un attestato estero di formazione liceale che dà diritto all’ammissione senza esame ai cicli di studio bachelor del PF di Zurigo secondo gli articoli 24 e 25 dell’ordinanza sull’ammissione al PF di Zurigo, eventualmente in combinazione con l’attestato di superamento dell’esame ridotto del PF di Zurigo secondo l’articolo 28 di tale ordinanza.
 
 ###### Art. 4 Ostacolo all’ammissione: esame di ammissione
 
-Non sono ammesse al ciclo di studi bachelor in medicina umana le persone per le quali l’ammissione ai cicli di studio bachelor del PF di Zurigo è subordinata:
+Non sono ammesse al test attitudinale di cui all’articolo 8 e quindi al ciclo di studi bachelor in medicina umana le persone per le quali l’ammissione ai cicli di studio bachelor del PF di Zurigo è subordinata:[^9]
 
 - a. al superamento dell’esame completo di cui all’articolo 29 dell’ordinanza del 30 novembre 2010[^10] sull’ammissione al PF di Zurigo; oppure
 - b. al superamento dell’esame ridotto, se l’esame non è stato superato entro l’ultimo giorno del termine d’iscrizione agli studi di medicina stabilito dalla Conferenza svizzera dei rettori delle scuole universitarie[^11].
@@ -87,13 +85,7 @@ Non sono ammesse al ciclo di studi bachelor in medicina umana le persone che al 
 
 <sup>2</sup> Le domande d’iscrizione che non sono presentate entro il termine e nella forma prestabiliti non sono prese in considerazione.
 
-###### Art. 7 Presentazione degli attestati di studi preuniversitari
-
-<sup>1</sup> Gli attestati svizzeri di studi preuniversitari devono essere presentati al più tardi il venerdì della seconda settimana del primo semestre[^13].
-
-<sup>2</sup> Gli attestati esteri di studi preuniversitari devono essere presentati – eventualmente insieme all’attestato di superamento dell’esame di ammissione ridotto al PF di Zurigo – entro l’ultimo giorno del termine d’iscrizione agli studi in medicina stabilito dalla Conferenza svizzera dei rettori delle scuole universitarie[^14].
-
-<sup>3</sup> L’attestato di conoscenza della lingua tedesca, se disponibile, deve essere presentato entro il venerdì che precede l’inizio del primo semestre[^15].
+###### Art. 7[^13]
 
 ###### Art. 8 Obbligo di partecipare al test attitudinale
 
@@ -101,11 +93,11 @@ Chi si è iscritto al ciclo di studi bachelor in medicina umana deve sostenere u
 
 ###### Art. 9 Organizzazione e svolgimento del test attitudinale
 
-L’organizzazione e lo svolgimento del test attitudinale sono retti dalla procedura stabilita dalla Conferenza svizzera dei rettori delle scuole universitarie[^16].
+L’organizzazione e lo svolgimento del test attitudinale sono retti dalla procedura stabilita dalla Conferenza svizzera dei rettori delle scuole universitarie[^14].
 
 ###### Art. 10 Tassa per il test attitudinale
 
-<sup>1</sup> Per il test attitudinale è riscossa una tassa conformemente all’ordinanza del 31 maggio 1995[^17] sulle tasse nel settore dei PF.
+<sup>1</sup> Per il test attitudinale è riscossa una tassa conformemente all’ordinanza del 31 maggio 1995[^15] sulle tasse nel settore dei PF.
 
 <sup>2</sup> Chi non paga la tassa entro il termine stabilito non è ammesso al test attitudinale. In questo caso la domanda d’iscrizione è considerata revocata.
 
@@ -159,13 +151,13 @@ La riammissione al ciclo di studi bachelor in medicina umana al PF di Zurigo è 
 - a. è stato superato l’esame di base nell’ambito del ciclo di studi bachelor in medicina umana;
 - b. è disponibile un posto di studio;
 - c. non è stata pronunciata un’esclusione dagli studi secondo l’articolo 5; e
-- d. sono soddisfatte le altre disposizioni pertinenti dell’ordinanza del 30 novembre 2010[^18] sull’ammissione al PF di Zurigo.
+- d. sono soddisfatte le altre disposizioni pertinenti dell’ordinanza del 30 novembre 2010[^16] sull’ammissione al PF di Zurigo.
 
 ###### Art. 17 Passaggio a un altro ciclo di studi
 
 <sup>1</sup> Chi intende passare da un ciclo di studi del PF di Zurigo al ciclo di studi bachelor in medicina umana deve seguire l’intera procedura di ammissione conformemente alla presente ordinanza. Gli articoli 2–5 sono parimenti applicabili.
 
-<sup>2</sup> Il passaggio dal ciclo di studi bachelor in medicina umana a un altro ciclo di studi del PF di Zurigo è retto dalle disposizioni pertinenti dell’ordinanza del 30 novembre 2010[^19] sull’ammissione al PF di Zurigo.
+<sup>2</sup> Il passaggio dal ciclo di studi bachelor in medicina umana a un altro ciclo di studi del PF di Zurigo è retto dalle disposizioni pertinenti dell’ordinanza del 30 novembre 2010[^17] sull’ammissione al PF di Zurigo.
 
 ###### Art. 18 Cambiamento di scuola universitaria
 
@@ -175,7 +167,7 @@ Chi intende passare da un’altra scuola universitaria al ciclo di studi bachelo
 
 ###### Art. 19
 
-<sup>1</sup> Ai titolari di un diploma bachelor in medicina del PF di Zurigo è garantita l’assegnazione di un posto di studio per un ciclo di studi master in medicina umana presso un’università con la quale il PF di Zurigo ha stipulato un accordo di rilevamento[^20]. Non sussiste alcun diritto a un posto di studio presso un’università determinata.
+<sup>1</sup> Ai titolari di un diploma bachelor in medicina del PF di Zurigo è garantita l’assegnazione di un posto di studio per un ciclo di studi master in medicina umana presso un’università con la quale il PF di Zurigo ha stipulato un accordo di rilevamento[^18]. Non sussiste alcun diritto a un posto di studio presso un’università determinata.
 
 <sup>2</sup> Le modalità relative alla domanda di ammissione a un ciclo di studi master in medicina umana e la procedura di assegnazione sono disciplinate nel regolamento del ciclo di studi bachelor in medicina umana.
 
@@ -183,7 +175,7 @@ Chi intende passare da un’altra scuola universitaria al ciclo di studi bachelo
 
 ###### Art. 20 Abrogazione di un altro atto normativo
 
-La Zulassungsbeschränkungsverordnung Medizin ETH Zürich del 1° novembre 2016[^21] è abrogata.
+La Zulassungsbeschränkungsverordnung Medizin ETH Zürich del 1° novembre 2016[^19] è abrogata.
 
 ###### Art. 21 Entrata in vigore e durata di validità
 
@@ -192,21 +184,19 @@ La presente ordinanza entra in vigore il 1° gennaio 2018 con effetto sino al 31
 [^1]: RS 414.110
 [^2]: FF 2017 132
 [^3]: RS 414.131.52
-[^4]: RS 414.131.52
-[^5]: RS 811.11
-[^6]: www.swissuniversities.ch > Servizi > Iscrizione agli studi di medicina
-[^7]: www.swissuniversities.ch > Servizi > Iscrizione agli studi di medicina
-[^8]: La seconda settimana del primo semestre è la 39a settimana civile.
-[^9]: RS 414.131.52
+[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 15 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 237).
+[^5]: RS 414.131.52
+[^6]: RS 811.11
+[^7]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 15 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 237).
+[^8]: RS 414.131.52
+[^9]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 15 apr. 2021, in vigore dal 1° giu. 2021 (RU 2021 237).
 [^10]: RS 414.131.52
 [^11]: www.swissuniversities.ch > Servizi > Iscrizione agli studi di medicina
 [^12]: www.swissuniversities.ch > Servizi > Iscrizione agli studi di medicina
-[^13]: La seconda settimana del primo semestre è la 39a settimana civile.
+[^13]: Abrogato dal n. I dell’O della Direzione del PF di Zurigo del 15 apr. 2021, con effetto dal 1° giu. 2021 (RU 2021 237).
 [^14]: www.swissuniversities.ch > Servizi > Iscrizione agli studi di medicina
-[^15]: Si tratta del venerdì prima della 37a settimana civile.
-[^16]: www.swissuniversities.ch > Servizi > Iscrizione agli studi di medicina
-[^17]: RS 414.131.7
-[^18]: RS 414.131.52
-[^19]: RS 414.131.52
-[^20]: Un elenco delle università con le quali il PF di Zurigo ha stipulato un accordo di rilevamento è pubblicato sul sito: www.hest.ethz.ch > Studium > Humanmedizin > Master.
-[^21]: Non è pubblicata nella RU.
+[^15]: RS 414.131.7
+[^16]: RS 414.131.52
+[^17]: RS 414.131.52
+[^18]: Un elenco delle università con le quali il PF di Zurigo ha stipulato un accordo di rilevamento è pubblicato sul sito: www.hest.ethz.ch > Studium > Humanmedizin > Master.
+[^19]: Non è pubblicata nella RU.
