@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2021-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210501/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210501-de-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2007-252-20210601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD <br>über Zollerleichterungen für Waren <br>je nach Verwendu
 
 (Zollerleichterungsverordnung, ZEV)
 
-vom 4. April 2007 (Stand am 1. Mai 2021)
+vom 4. April 2007 (Stand am 1. Juni 2021)
 
 Das Eidgenössische Finanzdepartement (EFD),
 
@@ -379,10 +379,10 @@ Anhang 1
 | 1008. 10 29 | Buchweizen | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.–– |
 | 1008. 29 29 | Hirse | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | frei |
 | 1008. 30 20 | Kanariensaat | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.–– |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.– |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.– |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.50 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.50 |
 | 1008. 60 39 | Triticale | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 4.50 |
-| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 3.– |
+| 1008. 90 27 | Anderes Getreide | zur Herstellung von Nahrungsmitteln mit Futtermittelanfall | 2.50 |
 | 1102. 20 10 | Mehl von Mais | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
 | 1102. 90 51 | Mehl von Reis | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
 | 1102. 90 61 | Mehl von anderem Getreide | zur menschlichen Ernährung ohne Futtermittelanfall | 20.— |
@@ -605,8 +605,8 @@ Als landwirtschaftliche Nutztiere gelten Tiere der Pferde-, Rinder-, Schaf-, Zie
 [^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
 [^11]: SR 916.112.231
 [^12]: Fassung gemäss Ziff. I der V des EFD vom 17. Juli 2009, in Kraft seit 1. Juli 2009 (AS 2009 3731).
-[^13]: [AS 1999 2474, 2004 81 453 1841 2351 2965 3381 4127 4349 4563 4969, 2005 501 727 1247 1827 2125 2509 4237 4567 4729 4955 5731 5733, 2006 75 217 1073 1257 1431 2405 2407 2859 3245 3923 4129 4543 5349 5705, 2007 223 279 485 731 1301]
-[^14]: [AS 1996 2122, 1997 1476, 1999 1068]
+[^13]: [AS 1999 2474; 2004 81, 453, 1841, 2351, 2965, 3381, 4127, 4349, 4563, 4969; 2005 501, 727, 1247, 1827, 2125, 2509, 4237, 4567, 4729, 4955, 5731, 5733; 2006 75, 217, 1073, 1257, 1431, 2405, 2407, 2859, 3245, 3923, 4129, 4543, 5349, 5705; 2007 223, 279, 485, 731, 1301]
+[^14]: [AS 1996 2122; 1997 1476; 1999 1068]
 [^15]: SR 632.421.0
 [^16]: SR 632.319
 [^17]: Verwendungszweck, zu dem die Ware veranlagt wurde, einsetzen.
