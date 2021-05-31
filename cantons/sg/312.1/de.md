@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.1"
 title: "Verordnung über die Ausübung von Berufen der Gesundheitspflege"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.1/versions/1449/show_as_json"
+version: "2021-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.1/versions/3165/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16262"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausübung von Berufen der Gesundheitspflege
 
 (VBG)
 
-vom 21.06.2011 (Stand 01.09.2011)
+vom 21.06.2011 (Stand 01.06.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -110,15 +110,15 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
 
-<sup>2</sup> Es enthält:
+<sup>2</sup> Es enthält alle Angaben, die für die Prüfung der Bewilligungsvoraussetzungen benötigt werden.\*
 
-- a) Angaben über Ausbildung und Berufserfahrung;
-- b) den Nachweis der Erfüllung der fachlichen Voraussetzungen zur Ausübung des Berufs, insbesondere Diplome, Ausbildungsnachweise und Anerkennungsbestätigungen;
-- c) einen aktuellen Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates;
-- d) eine aktuelle Bescheinigung der Aufsichtsbehörde am letzten Arbeitsort oder der letzten Arbeitgeberin oder des letzten Arbeitgebers, dass kein Fehlverhalten aktenkundig ist;
-- e) Unterlagen über eine ausreichende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
 
-<sup>3</sup> Die Vollzugsbehörde kann weitere Unterlagen verlangen, wie Nachweise über eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.
+<sup>3</sup> Die Vollzugsbehörde stellt im Internet Gesuchsformulare zur Verfügung, mit denen die regelmässig benötigten Angaben je Gesundheitsberuf erfragt werden. Sie kann weitere Unterlagen verlangen, insbesondere Nachweise über eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.\*
 
 ###### Art. 9 Zulassung zur eingeschränkten Berufsausübung
 
@@ -527,12 +527,26 @@ nGS 46–91
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–91 | 21.06.2011 | 01.09.2011 |
+| Art. 8, Abs. 2 | geändert | 2020-041 | 11.05.2021 | 01.06.2021 |
+| Art. 8, Abs. 2, a) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
+| Art. 8, Abs. 2, b) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
+| Art. 8, Abs. 2, c) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
+| Art. 8, Abs. 2, d) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
+| Art. 8, Abs. 2, e) | aufgehoben | 2020-041 | 11.05.2021 | 01.06.2021 |
+| Art. 8, Abs. 3 | geändert | 2020-041 | 11.05.2021 | 01.06.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 21.06.2011 | 01.09.2011 | Erlass | Grunderlass | 46–91 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2 | geändert | 2020-041 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2, a) | aufgehoben | 2020-041 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2, b) | aufgehoben | 2020-041 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2, c) | aufgehoben | 2020-041 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2, d) | aufgehoben | 2020-041 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2, e) | aufgehoben | 2020-041 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 3 | geändert | 2020-041 |
 
 [^1]: sGS 311.1.
 [^2]: Abgekürzt VBG. Im Amtsblatt veröffentlicht am 8. August 2011, ABl 2011, 1992 ff.; in Vollzug ab 1. September2011.
