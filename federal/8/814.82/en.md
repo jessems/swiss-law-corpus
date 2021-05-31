@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinance of 10 November 2004 on the Rotterdam Convention on the Prior Informed Consent Procedure for Certain Chemicals in International Trade (PIC Ordinance, ChemPICO)"
 short: "ChemPICO"
 lang: "en"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210101/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210101-en-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/en/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Rotterdam Convention on the Prior Informed Consent Procedure
 
 (PIC Ordinance, ChemPICO)
 
-of 10 November 2004 (Status as of 1 January 2021)
+of 10 November 2004 (Status as of 1 June 2021)
 
 The Swiss Federal Council,
 
@@ -392,6 +392,7 @@ Substances marked with the symbol # in this Annex are also substances or compone
 | Pentachlorobenzene | 608-93-5 | Pesticide, Industrial chemical |
 | Pentachlorophenol and its salts as well as pentachlorophenoxy compounds # | 87-86-5 | Pesticide, industrial chemical |
 | Perfluorooctane sulfonates (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, Metal salt (O-M+), halide, amide, and other derivatives including polymers) # | 1763-23-1 2795‑39-3 and other | Industrial chemical |
+| Perfluorooctanoic acid, its salts and related compounds | 335-67-1 and others | Industrial chemical |
 | Permethrin | 52645-53-1 | Pesticide |
 | Perthane | 72-56-0 | Pesticide |
 | Phorate # | 298-02-2 | Pesticide |

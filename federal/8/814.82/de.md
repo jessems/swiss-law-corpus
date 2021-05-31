@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210101-de-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zum Rotterdamer Übereinkommen über das Verfahren <br>der vorheri
 
 (PIC-Verordnung, ChemPICV)
 
-vom 10. November 2004 (Stand am 1. Januar 2021)
+vom 10. November 2004 (Stand am 1. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -386,6 +386,7 @@ Stoffe, die in diesem Anhang mit dem Symbol # gekennzeichnet sind, sind zugleich
 | Pentabromdiphenylether C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 | Industriechemikalie |
 | Pentachlorbenzol | 608-93-5 | Pestizid, Industriechemikalie |
 | Pentachlorphenol und seine Salze sowie Pentachlorphenoxyverbindungen # | 87-86-5 | Pestizid, Industriechemikalie |
+| Perfluoroctansäure, <br>ihre Salze und Vorläuferverbindungen | 335-67-1 und weitere | Industriechemikalie |
 | Perfluoroctansulfonate (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, Metallsalz (O<sup>–</sup>M<sup>+</sup>), Halide, Amide und andere Derivate, einschliesslich Polymere) # | 1763-23-1 2795-39-3 und weitere | Industriechemikalie |
 | Permethrin | 52645-53-1 | Pestizid |
 | Perthan | 72-56-0 | Pestizid |

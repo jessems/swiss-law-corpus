@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210101-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla Convenzione di Rotterdam sulla procedura<br>di assens
 
 (Ordinanza PIC, OPICChim)
 
-del 10 novembre 2004 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 10 novembre 2004 (Stato 1° giugno 2021)
 
 Il Consiglio federale svizzero,
 
@@ -391,7 +391,7 @@ Le sostanze che in questa appendice sono contrassegnate con il simbolo # sono an
 | Pertano | 72-56-0 | Pesticida |
 | Forate# | 298-02-2 | Pesticida |
 | Fosalone | 2310-17-0 | Pesticida |
-| Bifenili polibromurati (PBB) # | 36355-01-8 (esa-) 27858-07-7 (otta-) 13654-09-6 (deca-) | Prodotto chimico industriale |
+| Bifenili polibromurati (PBB) # | 36355-01-8 (esa‑) 27858-07-7 (otta-) 13654-09-6 (deca-) | Prodotto chimico industriale |
 | Bifenili policlorurati (PCB) # | 1336-36-3 | Prodotto chimico industriale |
 | Trifenili policlorurati (PCT) # | 61788-33-8 | Prodotto chimico industriale |
 | Procimidone | 32809-16-8 | Pesticida |
