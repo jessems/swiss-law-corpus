@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "314.000"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/314.000/versions/1847/show_as_json"
+version: "2021-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/314.000/versions/2097/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1158"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EG JStPO)
 
-vom 25.04.2010 (Stand 01.01.2021)
+vom 25.04.2010 (Stand 01.06.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### Art. 4 Jugendanwaltschaft
 
-<sup>1</sup> Der Jugendanwalt[^1] führt die Untersuchung durch; er erhebt und vertritt gegebenenfalls Anklage vor Jugendgericht (Art. 6 Abs. 2 lit. b JStPO).
+<sup>1</sup> Der Jugendanwalt[^1] führt die Untersuchung durch; er erhebt und vertritt gegebenenfalls Anklage vor Gericht (Art. 6 Abs. 2 lit. b JStPO). \*
 
 <sup>2</sup> Er ist ferner zuständig für die interkantonale Rechtshilfe in Jugendstrafsachen.
 
@@ -71,9 +71,11 @@ beschliesst:
 
 <sup>1</sup> Ein Einzelrichter des Bezirksgerichts übt die Funktion des Zwangsmassnahmengerichts aus (Art. 7 Abs. 1 lit. a JStPO).
 
+<sup>2</sup> Der Bezirksgerichtspräsident kann bei Bedarf einen Stellvertreter einsetzen. \*
+
 ###### Art. 7 Jugendgericht
 
-<sup>1</sup> Das Jugendgericht entscheidet als erstinstanzliches Gericht in Strafsachen (Art. 34 JStPO).
+<sup>1</sup> Das Bezirksgericht entscheidet als erstinstanzliches Gericht in Strafsachen (Art. 34 JStPO). \*
 
 ###### Art. 8 Kantonsgericht
 
@@ -100,18 +102,24 @@ cGS -
 | 28.04.2019 | 01.01.2021 | Art. 5 Abs. 3, c) | eingefügt | 2020-29 |
 | 28.04.2019 | 01.01.2021 | Art. 5 Abs. 4 | eingefügt | 2020-29 |
 | 28.04.2019 | 01.01.2021 | Art. 5a | eingefügt | 2020-29 |
+| 09.05.2021 | 01.06.2021 | Art. 4 Abs. 1 | geändert | 2021-13 |
+| 09.05.2021 | 01.06.2021 | Art. 6 Abs. 2 | eingefügt | 2021-13 |
+| 09.05.2021 | 01.06.2021 | Art. 7 Abs. 1 | geändert | 2021-13 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 25.04.2010 | 01.01.2011 | Erstfassung | - |
+| Art. 4 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-13 |
 | Art. 5 Abs. 3 | 28.04.2019 | 01.01.2021 | geändert | 2020-29 |
 | Art. 5 Abs. 3, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
 | Art. 5 Abs. 3, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
 | Art. 5 Abs. 3, c) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
 | Art. 5 Abs. 4 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
 | Art. 5a | 28.04.2019 | 01.01.2021 | eingefügt | 2020-29 |
+| Art. 6 Abs. 2 | 09.05.2021 | 01.06.2021 | eingefügt | 2021-13 |
+| Art. 7 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-13 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
