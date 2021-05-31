@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convention du 20 mai 1987 relative à un régime de transit commun (avec appendices et prot. add.)"
 lang: "fr"
-version: "2021-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210225/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210225-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RO **1988**308;FF**1987**II1459
 
 Texte original
 
-Convention <br>relative à un régime de transit commun**<sup>[^1]</sup>**
+Convention <br>relative à un régime de transit commun<sup>[^1]</sup>
 
 Conclue le 20 mai 1987
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 octobre 1987
 
 Entrée en vigueur le 1<sup>er</sup> janvier 1988
 
-(Etat le 25 février 2021)
+(État le 1<sup>er</sup> juin 2021)
 
 La République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède, la Confédération suisse <br>(ci-après dénommés «pays de l’AELE»)<br>et<br>la Communauté économique européenne <br>(ci-après dénommée «Communauté»),
 
@@ -1019,6 +1019,10 @@ En cas de naissance d’une dette, l’autorité douanière du pays de départ p
 
 <sup>2.</sup> L’autorité douanière compétente dans ce lieu accuse réception de ces informations et indique à l’autorité douanière du pays de départ si elle est compétente pour le recouvrement. Si elle n’a pas reçu ces informations dans un délai de 28 jours, l’autorité douanière du pays de départ reprend la procédure de recherche ou engage l’action en recouvrement sans délai.
 
+<sup>3.</sup> Lorsque l’autorité douanière d’un pays participant à une opération de transit commun obtient la preuve, avant l’expiration du délai visé à l’article 114, paragraphe 2), point a), que le lieu où se sont produits les faits ayant fait naître la dette est situé sur son territoire, celle-ci adresse immédiatement, et en tout état de cause dans ce délai, une demande dûment justifiée à l’autorité douanière du pays de départ pour que lui soit transférée la responsabilité d’engager l’action en recouvrement.
+
+<sup>4.</sup> L’autorité douanière du pays de départ accuse réception de la demande faite conformément au paragraphe 3 et, dans un délai de 28 jours à compter de la date d’envoi de la demande, fait savoir à l’autorité douanière demanderesse si elle accepte de faire droit à sa demande et de lui transférer la responsabilité d’engager l’action en recouvrement.
+
 ###### Art. 51 Preuve alternative de la fin du régime de transit commun
 
 <sup>1.</sup>
@@ -1424,7 +1428,11 @@ Les circonstances particulières, les fraudes avérées en grande quantité et l
 
 <sup>1.</sup> Sur la base de l’autorisation, le bureau de douane de garantie délivre au titulaire du régime un ou plusieurs certificats de garantie globale établis au moyen du formulaire dont le modèle figure à l’annexe C5 de l’appendice III ou un ou plusieurs certificats de dispense de garantie établis au moyen du formulaire dont le modèle figure à l’annexe C6 de l’appendice III, qui permettent audit titulaire de justifier soit d’une garantie globale, soit d’une dispense de garantie dans le cadre de l’application de l’art. 26, par. 1, point b).
 
-<sup>2.</sup> La durée de validité d’un certificat est limitée à deux ans. Toutefois, cette durée peut faire l’objet de la part du bureau de douane de garantie d’une seule prorogation n’excédant pas deux ans.
+<sup>2.</sup> La durée de validité d’un certificat de garantie globale ou d’un certificat de dispense de garantie n’excède pas cinq ans. Toutefois, cette durée peut faire l’objet de la part du bureau de douane de garantie d’une prorogation n’excédant pas cinq ans.[^64]
+
+<sup>3.</sup> Si, au cours de la période de validité du certificat, le bureau de douane de garantie est informé que le certificat, en raison de nombreuses modifications, n’est pas suffisamment lisible et peut être refusé par le bureau de douane de départ, le bureau de douane de garantie invalide le certificat et délivre un nouveau certificat, s’il y a lieu.[^65]
+
+<sup>4.</sup> Les certificats d’une durée de validité de deux ans restent valables. Leur durée de validité peut faire l’objet de la part du bureau de douane de garantie d’une prorogation n’excédant pas cinq ans.[^66]
 
 ###### Art. 80 Révocation et résiliation de l’autorisation d’une garantie globale ou révocation et résiliation de l’engagement de la caution
 
@@ -1726,7 +1734,7 @@ En outre, l’exemplaire n<sup>o</sup> 2 de la lettre de voiture CIM est authent
 
 ###### Art. 108 Manifeste comme déclaration de transit en vue de recourir au régime de transit commun sur support papier pour les marchandises acheminées par voie aérienne
 
-<sup>1.</sup> Une compagnie aérienne peut être autorisée à utiliser le manifeste douanier comme déclaration de transit si le contenu de ce manifeste correspond en substance au formulaire établi à l’appendice 3 de l’annexe 9 de la convention relative à l’aviation civile internationale[^64], conclue à Chicago le 7 décembre 1944.
+<sup>1.</sup> Une compagnie aérienne peut être autorisée à utiliser le manifeste douanier comme déclaration de transit si le contenu de ce manifeste correspond en substance au formulaire établi à l’appendice 3 de l’annexe 9 de la convention relative à l’aviation civile internationale[^67], conclue à Chicago le 7 décembre 1944.
 
 <sup>2.</sup> L’autorisation visée à l’art. 55, point e), portant sur le régime de transit commun sur support papier pour les marchandises acheminées par voie aérienne indique la forme du manifeste et les aéroports de départ et de destination pour les opérations de transit commun. La compagnie aérienne agréée conformément à l’art. 55, par. 1, point e), pour ce régime transmet une copie authentifiée conforme de cette autorisation aux autorités douanières compétentes de chacun des aéroports concernés.
 
@@ -1813,7 +1821,7 @@ Lorsque les marchandises doivent être placées sous le régime de transit commu
 
 - a) «T1» – marchandises n’ayant pas le statut douanier de marchandises de l’Union, qui sont placées sous le régime de transit commun;
 - b) «T2» – marchandises ayant le statut douanier de marchandises de l’Union, qui sont placées sous le régime de transit commun.
-- c) «T2F» – marchandises ayant le statut douanier de marchandises de l’Union, qui circulent entre une partie du territoire douanier de l’Union où les dispositions de la directive 2006/112/CE du Conseil[^65] ou de la directive 2008/118/CE du Conseil[^66] ne s’appliquent pas et un pays de transit commun;
+- c) «T2F» – marchandises ayant le statut douanier de marchandises de l’Union, qui circulent entre une partie du territoire douanier de l’Union où les dispositions de la directive 2006/112/CE du Conseil[^68] ou de la directive 2008/118/CE du Conseil[^69] ne s’appliquent pas et un pays de transit commun;
 - d) «C» – marchandises de l’Union qui ne sont pas placées sous un régime de transit;
 - e) «TD» – marchandises qui sont déjà placées sous un régime de transit;
 - f) «X» – marchandises de l’Union dont l’exportation est terminée et la sortie confirmée et qui ne sont pas placées sous un régime de transit.
@@ -2071,7 +2079,9 @@ de l’appendice I
   - – des certificats de dispense de garantie, établis sur le formulaire prévu à l’annexe C6 de l’appendice III;
   - – un titre de garantie isolée, établi sur le formulaire prévu à l’annexe C3 de l’appendice III.
 - 19.2 La déclaration de transit doit faire référence aux certificats et au titre.
-- 19.3 La durée de validité d’un certificat de garantie globale ou d’un certificat de dispense de garantie n’excède pas deux ans. Toutefois, cette durée peut faire l’objet de la part du bureau de douane de garantie d’une seule prorogation n’excédant pas deux ans.
+- 19.3[^70] La durée de validité d’un certificat de garantie globale ou d’un certificat de dispense de garantie n’excède pas cinq ans. Toutefois, cette durée peut faire l’objet de la part du bureau de douane de garantie d’une prorogation n’excédant pas cinq ans.
+- Si, au cours de la période de validité du certificat, le bureau de douane de garantie est informé que le certificat, en raison de nombreuses modifications, n’est pas suffisamment lisible et peut être refusé par le bureau de douane de départ, le bureau de douane de garantie invalide le certificat et délivre un nouveau certificat, s’il y a lieu.
+- Les certificats d’une durée de validité de deux ans restent valables. Leur durée de validité peut faire l’objet de la part du bureau de douane de garantie d’une prorogation n’excédant pas cinq ans.
 - 19.4 À la date d’effet de la révocation d’une autorisation de constitution d’une garantie globale ou de la révocation et de la résiliation d’un engagement de caution dans le cas d’une garantie globale, aucun certificat émis ne peut plus être utilisé pour le placement de marchandises sous le régime de transit commun et est restitué sans délai au bureau de douane de garantie par le titulaire du régime.
 - 19.5 Chaque pays fournit à la Commission des informations sur les éléments d’identification des certificats en cours de validité qui n’ont pas été restitués ou qui ont été déclarés volés, perdus ou falsifiés. La Commission en informe les autres pays en conséquence.
 - 20. Listes de chargement spéciales
@@ -2384,7 +2394,7 @@ Les autorités compétentes peuvent effectuer auprès des émetteurs agréés to
 
 ###### Art. 21
 
-Les autorités compétentes des pays se prêtent mutuellement assistance pour le contrôle de l’authenticité et de l’exactitude des documents, ainsi que de la régularité des modalités qui, conformément aux dispositions du présent chapitre, sont utilisés aux fins de la preuve du statut douanier de marchandises de l’Union[^67].
+Les autorités compétentes des pays se prêtent mutuellement assistance pour le contrôle de l’authenticité et de l’exactitude des documents, ainsi que de la régularité des modalités qui, conformément aux dispositions du présent chapitre, sont utilisés aux fins de la preuve du statut douanier de marchandises de l’Union[^71].
 
 ## Titre Ibis Dispositions concernant la non-modification du statut douanier de marchandises de l’Union pour les marchandises transportées via un corridor T2
 
@@ -3456,7 +3466,7 @@ Le «numéro de référence de la garantie» (NRG) attribué par le bureau de do
 | Champ | Contenu | Type de champ | Exemple |
 |---|---|---|---|
 | 1 | Deux derniers chiffres de l’année d’acceptation de la garantie (AA) | Numérique 2 | 97 |
-| 2 | Identifiant du pays où la garantie est présentée (code pays ISO alpha 2) | Alphabétique 2 | IT |
+| 2 | Identifiant du pays où la garantie est présentée (code pays figurant dans l’annexe A2) | Alphabétique 2 | IT |
 | 3 | Identifiant unique de l’acceptation donnée par le bureau de douane de garantie par année et par pays | Alphanumérique 12 | 1234AB788966 |
 | 4 | Chiffre de contrôle | Alphanumérique 1 | 8 |
 | 5 | Identifiant du titre de garantie isolée (1 lettre + 6 digits) ou NUL pour les autres types de garantie | Alphanumérique 7 | A001017 |
@@ -3514,6 +3524,8 @@ La présente annexe sera supprimée à partir de la date de mise à niveau du sy
 | 1 | Code pays ISO alpha-2 | Alphabétique 2 | IT |
 
 Le «Code pays ISO alpha-2» est spécifié dans ISO-3166-1 de 1997 et les mises à jour postérieures appliquées.
+
+XI est utilisé pour l’Irlande du Nord. Le code XI est facultatif pour les parties contractantes en ce qui concerne les éléments d’information Pays (case n<sup>o</sup> 8 et ex case n<sup>o</sup> 8) et Pays de destination (case 17a et ex case 17a).[^72]
 
 ## 2. Code langue
 
@@ -4059,7 +4071,7 @@ L’information est présentée sous une forme alphanumérique à 18 caractères
 | Champ | Contenu | Type de champ | Exemple |
 |---|---|---|---|
 | 1 | Deux derniers chiffres de l’année d’acceptation officielle du mouvement de transit (AA) | Numérique 2 | 97 |
-| 2 | Identifiant du pays de départ du mouvement (code pays ISO alpha) | Alphabétique 2 | IT |
+| 2 | Identifiant du pays de départ du mouvement (code pays figurant dans l’annexe A2) | Alphabétique 2 | IT |
 | 3 | Identifiant unique pour le mouvement de transit par année et par pays | Alphanumérique 13 | 9876AB8890123 |
 | 4 | Chiffre de contrôle | Alphanumérique 1 | 5 |
 
@@ -4141,7 +4153,7 @@ Annexe A5 de l’appendice III
 | Liste d’articles | BdDép: | MRN |  |  |
 |---|---|---|---|---|
 | Feuille A |  |  | Date: |  |
-| Art. n<sup>o<br></sup><br>(32) | Marque/numéros<br><br>(31.1) | Nombre/nature<br><br>(31.2) | N<sup>o</sup> Conteneur<br><br>(31.3) | Désignation<br>des marchandises<br>(31.4) |
+| Art. n<sup>o</sup><sup><br></sup><br>(32) | Marque/numéros<br><br>(31.1) | Nombre/nature<br><br>(31.2) | N<sup>o</sup> Conteneur<br><br>(31.3) | Désignation<br>des marchandises<br>(31.4) |
 | Régime<br><br>(1/3) | Code<br>marchandises<br>(33) | Code sensibilité<br><br>(31.5) | Quantité sensible<br><br>(31.6) | Déclaration sommaire/<br>Document précédent<br>(40) |
 | Pays d’expédition/<br>d’exportation<br><br>(15) | Pays de destination<br><br>(17) | Masse brute<br>(kg)<br><br>(35) | Masse nette <br>(kg)<br><br>(38) | Mentions spéciales/<br>Documents produits/ Certificats et autorisations<br>(44) |
 | Expéditeur / Exportateur<br>(2) | Destinataire<br>(8) |  |  |  |
@@ -4231,7 +4243,7 @@ FI Finlande
 
 FR France
 
-GB Royaume-Uni
+GB Royaume-Uni (à l’exclusion de l’Irlande du Nord)[^73]
 
 GR Grèce
 
@@ -4274,6 +4286,8 @@ SI Slovénie
 SK Slovaquie
 
 TR Turquie
+
+XI Irlande du Nord[^74]
 
 Case 53: Bureau de destination (et pays)
 
@@ -5157,7 +5171,7 @@ se rend caution solidaire au bureau de garantie de
 
 à concurrence d’un montant maximal de
 
-envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, l’ancienne République yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (3), la Principauté d’Andorre et la République de Saint-Marin (4) pour tout montant pour lequel la personne constituant la présente garantie (5):
+envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, la République de Macédoine du Nord, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (2*a*) (3), la Principauté d’Andorre et la République de Saint-Marin (4) pour tout montant pour lequel la personne constituant la présente garantie (5):
 
 est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions (6), en ce qui concerne les marchandises décrites ci-dessous faisant l’objet de l’opération douanière suivante (7):
 
@@ -5194,6 +5208,7 @@ Engagement de la caution approuvé le pour couvrir l’opération douanière aya
 
 - (1) Nom et prénom ou raison sociale.
 - (2) Adresse complète.
+- (2*a*) Conformément au protocole sur l’Irlande et l’Irlande du Nord de l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique, l’Irlande du Nord doit être considérée comme faisant partie de l’Union européenne aux fins de la présente garantie. Par conséquent, une caution établie sur le territoire douanier de l’Union européenne doit élire un domicile ou désigner un mandataire en Irlande du Nord si la garantie peut y être utilisée. Toutefois, si une garantie, dans le cadre du transit commun, devient valable dans l’Union européenne et au Royaume-Uni, une élection de domicile ou la désignation d’un mandataire au Royaume-Uni peut couvrir l’ensemble du territoire du Royaume-Uni, y compris l’Irlande du Nord.
 - (3) Supprimer le nom/les noms de l’État/des États sur le territoire duquel/<br> desquels la garantie ne peut pas être utilisée.
 - (4) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
 - (5) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
@@ -5228,7 +5243,7 @@ domicilié(e) à (2)
 
 se rend caution solidaire au bureau de garantie de
 
-envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la République de Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, l’ancienne République yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord, la Principauté d’Andorre et la République de Saint-Marin (3), pour tout montant pour lequel le titulaire du régime constituant la présente garantie est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions, en ce qui concerne l’importation ou l’exportation de marchandises placées sous le régime du transit commun ou de l’Union, pour lesquelles le (la) soussigné(e) s’est engagé(e) à émettre des titres de garantie isolée d’un montant maximal de 10 000 EUR par titre.
+envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de la République hellénique, de la République de Croatie, du Royaume d’Espagne, de la République française, de l’Irlande, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la République de Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, la République de Macédoine du Nord, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (2*a*), la Principauté d’Andorre et la République de Saint-Marin (3), pour tout montant pour lequel le titulaire du régime constituant la présente garantie est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions, en ce qui concerne l’importation ou l’exportation de marchandises placées sous le régime du transit commun ou de l’Union, pour lesquelles le (la) soussigné(e) s’est engagé(e) à émettre des titres de garantie isolée d’un montant maximal de 10 000 EUR par titre.
 
 2. Le (la) soussigné(e) s’oblige à effectuer, à la première demande écrite des autorités compétentes des pays visés au point 1, le paiement des sommes demandées à concurrence d’un montant maximal de 10 000 EUR par titre de garantie isolée, sans pouvoir le différer au-delà d’un délai de trente jours à compter de la date de la demande, à moins qu’il (elle) ou toute autre personne intéressée n’établisse avant l’expiration de ce délai, à la satisfaction des autorités douanières, que l’opération a été apurée.
 
@@ -5261,9 +5276,11 @@ Engagement de la caution approuvé le
 
 - (1) Nom et prénom ou raison sociale.
 - (2) Adresse complète.
+- (2*a*) Conformément au protocole sur l’Irlande et l’Irlande du Nord de l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique, l’Irlande du Nord doit être considérée comme faisant partie de l’Union européenne aux fins de la présente garantie. Par conséquent, une caution établie sur le territoire douanier de l’Union européenne doit élire un domicile ou désigner un mandataire en Irlande du Nord si la garantie peut y être utilisée. Toutefois, si une garantie, dans le cadre du transit commun, devient valable dans l’Union européenne et au Royaume-Uni, une élection de domicile ou la désignation d’un mandataire au Royaume-Uni peut couvrir l’ensemble du territoire du Royaume-Uni, y compris l’Irlande du Nord.
 - (3) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
 - (4) Lorsque la possibilité d’élection de domicile n’est pas prévue dans la législation du pays, la caution désigne, dans ce pays, un mandataire autorisé à recevoir toute communication qui lui est destinée et les engagements prévus au point 4, deuxième et quatrième alinéas, doivent être stipulés *mutatis mutandis*. Les juridictions respectives des lieux de domicile de la caution ou de ses mandataires sont compétentes pour connaître des litiges concernant le présent cautionnement.
 - (5) Le signataire doit faire précéder sa signature de la mention manuscrite suivante: «Bon à titre de caution».
+- [tab]
 
 Annexe C3 de l’appendice III
 
@@ -5299,7 +5316,7 @@ se rend caution solidaire au bureau de garantie de
 
 à concurrence d’un montant maximal de
 
-envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de l’Irlande, de la République hellénique, du Royaume d’Espagne, de la République française, de la République de Croatie, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, l’ancienne République yougoslave de Macédoine, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (3) la Principauté d’Andorre et la République de Saint-Marin (4), pour tout montant pour lequel la personne constituant la présente garantie (5)
+envers l’Union européenne (constituée du Royaume de Belgique, de la République de Bulgarie, de la République tchèque, du Royaume de Danemark, de la République fédérale d’Allemagne, de la République d’Estonie, de l’Irlande, de la République hellénique, du Royaume d’Espagne, de la République française, de la République de Croatie, de la République italienne, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, du Grand-duché de Luxembourg, de la Hongrie, de la République de Malte, du Royaume des Pays-Bas, de la République d’Autriche, de la République de Pologne, de la République portugaise, de la Roumanie, de la République de Slovénie, de la République slovaque, de la République de Finlande, du Royaume de Suède) et la République d’Islande, la République de Macédoine du Nord, le Royaume de Norvège, la République de Serbie, la Confédération suisse, la République de Turquie, le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord (2*a*) (3) la Principauté d’Andorre et la République de Saint-Marin (4), pour tout montant pour lequel la personne constituant la présente garantie (5)
 
 est ou deviendrait débiteur envers les pays précités, au titre de la dette constituée des droits et des autres impositions (6) susceptible de naître et/ou ayant pris naissance en ce qui concerne les marchandises faisant l’objet des opérations douanières mentionnées au point 1bis et/ou 1ter.
 
@@ -5362,6 +5379,7 @@ Engagement de la caution accepté le
 
 - (1) Nom et prénom ou raison sociale.
 - (2) Adresse complète.
+- (2*a*) Conformément au protocole sur l’Irlande et l’Irlande du Nord de l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique, l’Irlande du Nord doit être considérée comme faisant partie de l’Union européenne aux fins de la présente garantie. Par conséquent, une caution établie sur le territoire douanier de l’Union européenne doit élire un domicile ou désigner un mandataire en Irlande du Nord si la garantie peut y être utilisée. Toutefois, si une garantie, dans le cadre du transit commun, devient valable dans l’Union européenne et au Royaume-Uni, une élection de domicile ou la désignation d’un mandataire au Royaume-Uni peut couvrir l’ensemble du territoire du Royaume-Uni, y compris l’Irlande du Nord.
 - (3) Supprimer le nom/les noms du/des pays sur le territoire duquel/desquels la garantie ne peut pas être utilisée.
 - (4) Les références à la Principauté d’Andorre et à la République de Saint-Marin ne valent qu’à l’égard des opérations de transit de l’Union.
 - (5) Nom et prénom ou raison sociale et adresse complète de la personne constituant la garantie.
@@ -5384,11 +5402,12 @@ Annexe C5 de l’appendice III
 | 4. Caution (nom et prénom ou raison sociale, adresse complète et pays) |  |  |  |  |
 | 5. Bureau de douane de garantie (numéro de référence) |  |  |  |  |
 | 6. Montant de référence Code «monnaie» | En chiffres: | En lettres: |  |  |
-| 7. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci‑dessus a constitué une garantie globale valable pour les opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE – MACEDOINE DU NORD – NORVÈGE – SERBIE – SUISSE – TURQUIE – ROYAUME-UNI – ANDORRE<sup>(</sup>*<sup>)</sup> – SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 7. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci‑dessus a constitué une garantie globale valable pour les opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE – MACEDOINE DU NORD – NORVÈGE – SERBIE – SUISSE – TURQUIE – ROYAUME-UNI<sup>(</sup>**<sup>)</sup> – ANDORRE<sup>(</sup>*<sup>)</sup> – SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 8. Mentions particulières |  |  |  |  |
 | 9. Délai de validité prolongé jusqu’au jj/mm/aa inclus Fait à , (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) | Fait à , (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) |  |  |  |
 
 - <sup>(</sup>*<sup>)</sup> Uniquement pour les opérations de transit de l’Union
+- <sup>(</sup>**<sup>)</sup> Conformément au protocole sur l’Irlande et l’Irlande du Nord de l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique, l’Irlande du Nord devrait être considérée comme faisant partie de l’Union européenne aux fins de la présente garantie.
 
 *(Verso)*
 
@@ -5410,11 +5429,12 @@ Annexe C6 de l’appendice III
 | 3. Titulaire du régime (nom et prénom ou raison sociale, adresse complète et pays) |  |  |  |  |
 | 4. Bureau de douane de garantie (numéro de référence) |  |  |  |  |
 | 5. Montant de référence Code «monnaie» | En chiffres: | En lettres: |  |  |
-| 6. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci-dessus bénéficie d’une dispense de garantie pour couvrir ses opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE, MACEDOINE DU NORD, NORVÈGE, SERBIE, SUISSE, TURQUIE, ROYAUME-UNI, ANDORRE<sup>(</sup>*<sup>)</sup>, <br>SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 6. Le bureau de douane de garantie certifie que le titulaire du régime désigné ci-dessus bénéficie d’une dispense de garantie pour couvrir ses opérations de transit de l’Union/commun empruntant les territoires douaniers indiqués ci-après dont le nom n’est pas biffé: UNION EUROPEENNE, ISLANDE, MACEDOINE DU NORD, NORVÈGE, SERBIE, SUISSE, TURQUIE, ROYAUME-UNI<sup>(</sup>**<sup>)</sup>, ANDORRE<sup>(</sup>*<sup>)</sup>, <br>SAINT-MARIN<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 7. Mentions particulières |  |  |  |  |
 | 8. Délai de validité prolongé jusqu’au jj/mm/aa inclus Fait , le (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) | Fait , le (Lieu) (Date) (Signature d’un fonctionnaire et cachet du bureau de douane de garantie) |  |  |  |
 
 - <sup>(</sup>*<sup>)</sup> Uniquement pour les opérations de transit de l’Union
+- <sup>(</sup>**<sup>)</sup> En vertu du protocole sur l’Irlande et l’Irlande du Nord de l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique, l’Irlande du Nord devrait être considérée comme faisant partie de l’Union européenne aux fins de la présente garantie.
 
 *(Verso)*
 
@@ -5635,7 +5655,7 @@ Exemples de formats et de longueurs de champs:
 | 1/6 | Numéro d’article de marchandise | n...5 | N |  | 1x |  |
 | 1/8 | Signature/authentification | an..35 | N | 1x |  |  |
 | 1/9 | Nombre total d’articles | n..5 | N | 1x |  |  |
-| 2/1 | Déclaration simplifiée/Documents précédents | *Type du document précédent:* an ..3 + *Référence du document précédent:* an ..35+ *Identifiant de l’article de marcha**n**dise:* n..5 | O | 9999x | 99x |  |
+| 2/1 | Déclaration simplifiée/Documents précédents | *Type du document précédent:* an ..3 + *Référence du document précédent:* an ..35+ *Identifiant de l’article de marchandise:* n..5 | O | 9999x | 99x |  |
 | 2/2 | Mentions spéciales | *Version codée (codes de l’Union):* n1 + an4 OU *(codes nationaux):* a1 +an4 OU *Description libre:* an..512 | O |  | 99x | Les codes sont précisés au titre III. |
 | 2/3 | Documents produits, certificats et autorisations, références complémentaires | *Type du document (codes de l’Union):* a1 + an3 OU *(codes nationaux):* n1+an3+ *Référence de document:* an..35 | O | 1x | 99x |  |
 | 3/1 | Exportateur | *Nom:* an..70 + *Rue et numéro:* an..70 + *Pays:* a2 + *Code postal:* an..9 + *Ville:* an..35 | N | 1x | 1x | Code pays: la codification alphabétique des pays et territoires est fondée sur la norme ISO codes alpha 2 (a2) en vigueur. En cas de groupages, si des déclarations en douane sur support papier sont utilisées, le code «00200» peut être utilisé en association avec une liste des exportateurs conformément aux notes relatives à l’E.D. 3/1 «Exportateur» figurant au titre III de l’annexe B6<sup>bis</sup> de l’appendice III<sup>bis</sup>. |
@@ -5694,7 +5714,7 @@ Codes à utiliser dans le contexte du transit:
 - T Envois composites comprenant à la fois des marchandises qui ont le statut douanier de marchandises de l’Union et des marchandises qui n’ont pas le statut douanier de marchandises de l’Union, placées sous le régime de transit commun.
 - T1 Marchandises n’ayant pas le statut douanier de marchandises de l’Union, qui sont placées sous le régime de transit commun.
 - T2 Marchandises ayant le statut douanier de marchandises de l’Union, qui sont placées sous le régime de transit commun.
-- T2F Marchandises ayant le statut douanier de marchandises de l’Union, qui circulent entre une partie du territoire douanier de l’Union où les dispositions de la directive 2006/112/CE du Conseil[^68] ou de la directive 2008/118/CE du Conseil[^69] ne s’appliquent pas et un pays de transit commun;
+- T2F Marchandises ayant le statut douanier de marchandises de l’Union, qui circulent entre une partie du territoire douanier de l’Union où les dispositions de la directive 2006/112/CE du Conseil[^75] ou de la directive 2008/118/CE du Conseil[^76] ne s’appliquent pas et un pays de transit commun;
 - C Marchandises de l’Union, qui ne sont pas placées sous un régime de transit commun dans le cadre de l’application de l’art. 55, par. 1, point h), de l’appendice I.
 - TD Marchandises déjà placées sous un régime de transit dans le cadre de l’application de l’art. 55, par. 1, point h), de l’appendice I.
 - X Marchandises de l’Union à exporter, qui ne sont pas placées sous un régime de transit dans le cadre de l’application de l’art. 55, par. 1, point h), de l’appendice I.
@@ -5891,7 +5911,7 @@ Les codes à utiliser (an8) respectent la structure suivante:
 - – les deux premiers caractères (a2) servent à déterminer le pays en utilisant le code pays mentionné pour le numéro d’identification de l’exportateur,
 - – les six caractères suivants (an6) représentent le bureau concerné dans ce pays. Dans ce contexte, il est suggéré d’adopter la structure suivante:
 
-les trois premiers caractères (an3) représenteraient le nom du lieu Locode/ONU[^70] suivi d’une subdivision alphanumérique nationale (an3). Au cas où cette subdivision ne serait pas utilisée, il conviendrait d’insérer «000».
+les trois premiers caractères (an3) représenteraient le nom du lieu Locode/ONU[^77] suivi d’une subdivision alphanumérique nationale (an3). Au cas où cette subdivision ne serait pas utilisée, il conviendrait d’insérer «000».
 
 Exemple: BEBRU000: BE = ISO 3166 pour la Belgique, BRU = nom du lieu Locode/ONU pour la ville de Bruxelles, 000 pour la non-utilisation de la subdivision.
 
@@ -7600,8 +7620,8 @@ Attestation
 
 Le soussigné certifie:
 
-- – que l’acte/la décision[^71] joint(e) à la demande figurant au recto a été notifié(e) au destinataire visé dans ladite demande en date du . La notification a été effectuée dans les conditions indiquées ci-après [^72]:
-- – que l’acte/la décision[^73] joint(e) à la demande figurant au recto n’a pu être notifié(e) au destinataire visé dans ladite demande pour les motifs suivants:
+- – que l’acte/la décision[^78] joint(e) à la demande figurant au recto a été notifié(e) au destinataire visé dans ladite demande en date du . La notification a été effectuée dans les conditions indiquées ci-après [^79]:
+- – que l’acte/la décision[^80] joint(e) à la demande figurant au recto n’a pu être notifié(e) au destinataire visé dans ladite demande pour les motifs suivants:
 
 |  |  | (Date) |
 |---|---|---|
@@ -7658,8 +7678,7 @@ Champ d’application le 25 février 2021
 | Suisse <sup>a</sup> | 28 octobre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Turquie | 1<sup>er</sup> décembre | 2012 A | 1<sup>er</sup> décembre | 2012 |
 | Union européenne (UE) <sup>b</sup> | 15 juin | 1987 | 1<sup>er</sup> janvier | 1988 |
-| <sup>a</sup>Membre de l’AELE. |  |  |  |  |
-| <sup>b</sup>Membres de l’Union européenne: Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Slovaquie, Slovénie, Suède. |  |  |  |  |
+| <sup>a</sup> Membre de l’AELE.<sup>b</sup> Membres de l’Union européenne: Allemagne, Autriche, Belgique, Bulgarie, Chypre, Croatie, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie, Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Roumanie, Slovaquie, Slovénie, Suède. |  |  |  |  |
 
 [^1]: Cette Conv. comprenait primitivement les parties contractantes suivantes: la CEE, la République d’Autriche, la République de Finlande, la République d’Islande, le Royaume de Norvège, le Royaume de Suède et la Confédération suisse. La République d’Autriche, la République de Finlande et le Royaume de Suède ont adhéré aux Communautés européennes le 1er janv. 1995 et, depuis cette date, ne sont plus des parties contractantes autonomes à la Conv. La Pologne, la Slovaquie, la Tchéquie et la Hongrie ont adhéré à la Conv. le 1er juil. 1996 (RO 1996 2508). Suite à leur adhésion à l’UE, ces 4 pays ne sont plus des parties contractantes autonomes à la Conv. depuis le 1er mai 2004. Sont également parties contractantes la République de Croatie depuis le 1er juil. 2012 (RO 2013 81), la République de Turquie depuis le 1er déc. 2012 (RO 2013 827), la Macédoine depuis le 1er juil 2015 (RO 2015 5967) et la Serbie depuis le 1er fév. 2016 (RO 2016 535).
 [^2]: Art. 1 al. 1 let. b de l’AF du 8 oct. 1987 (RO 1988 300).
@@ -7724,13 +7743,20 @@ Champ d’application le 25 février 2021
 [^61]: [RO 1978 235]
 [^62]: [RO 1986 2035, RO 1986 2042, RO 1986 2028]
 [^63]: Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l’égard du traitement des données à caractère personnel et à la libre circulation de ces données, et abrogeant la directive 95/46/CE (règlement général sur la protection des données) (JO L 119 du 4.5.2016, p. 1).
-[^64]: RS 0.748.0
-[^65]: Directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée (JO L 347 du 11.12.2006, p. 1).
-[^66]: Directive 2008/118/CE du Conseil du 16 décembre 2008 relative au régime général d’accise et abrogeant la directive 92/12/CEE (JO L 9 du 14.1.2009, p. 12).
-[^67]: Nouvelle expression selon l’art. 1 ch. 3 de la D no 1/2016 de la Commission mixte UE-AELE du 28 avr. 2016, en vigueur pour la Suisse depuis le 1er mai 2016 (RO 2016 1951).
+[^64]: Applicable dès le 30 juin 2020 (RO 2022 590).
+[^65]: Applicable dès le 30 juin 2020 (RO 2022 590).
+[^66]: Applicable dès le 30 juin 2020 (RO 2022 590).
+[^67]: RS 0.748.0
 [^68]: Directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée (JO L 347 du 11.12.2006, p. 1).
 [^69]: Directive 2008/118/CE du Conseil du 16 décembre 2008 relative au régime général d’accise et abrogeant la directive 92/12/CEE (JO L 9 du 14.1.2009, p. 12).
-[^70]: Recommandation n° 16 sur le Locode/ONU – CODE DES PORTS ET AUTRES LIEUX.
-[^71]: Biffer la mention inutile
-[^72]: Indiquer avec précision si la notification a été faite au destinataire en personne ou selon une autre procédure.
-[^73]: Biffer la mention inutile
+[^70]: Applicable dès le 30 juin 2020 (RO 2022 590).
+[^71]: Nouvelle expression selon l’art. 1 ch. 3 de la D no 1/2016 de la Commission mixte UE-AELE du 28 avr. 2016, en vigueur pour la Suisse depuis le 1er mai 2016 (RO 2016 1951).
+[^72]: Applicable à partir du jour où le Royaume-Uni adhérera à la convention en tant que partie contractante distincte (RO 2022 590).
+[^73]: Applicable à partir du jour où le Royaume-Uni adhérera à la convention en tant que partie contractante distincte (RO 2022 590).
+[^74]: Applicable à partir du jour où le Royaume-Uni adhérera à la convention en tant que partie contractante distincte (RO 2022 590).
+[^75]: Directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée (JO L 347 du 11.12.2006, p. 1).
+[^76]: Directive 2008/118/CE du Conseil du 16 décembre 2008 relative au régime général d’accise et abrogeant la directive 92/12/CEE (JO L 9 du 14.1.2009, p. 12).
+[^77]: Recommandation n° 16 sur le Locode/ONU – CODE DES PORTS ET AUTRES LIEUX.
+[^78]: Biffer la mention inutile
+[^79]: Indiquer avec précision si la notification a été faite au destinataire en personne ou selon une autre procédure.
+[^80]: Biffer la mention inutile

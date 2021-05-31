@@ -4,8 +4,8 @@ sr: "0.631.242.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/308_308_308"
 title: "Convenzione del 20 maggio 1987 relativa ad un regime comune di transito (con appendici e Protocollo addizionale)"
 lang: "it"
-version: "2021-02-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210225/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210225-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/308_308_308/20210601/it/xml/fedlex-data-admin-ch-eli-cc-1988-308_308_308-20210601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ RU **1988** 308; FF **1987** II 1218
 
 Testo originale
 
-Convenzione<br>relativa ad un regime comune di transito**[^1]**
+Convenzione<br>relativa ad un regime comune di transito[^1]
 
-Conclusa il 20 maggio 1987
+Conclusa il 20 maggio 1987<br>Approvata dall’Assemblea federale l’8 ottobre 1987[^2]<br>Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987<br>Entrata in vigore il 1° gennaio 1988
 
-Approvata dall’Assemblea federale l’8 ottobre 1987[^2]
-
-Strumento di ratificazione depositato dalla Svizzera il 28 ottobre 1987
-
-Entrata in vigore il 1° gennaio 1988
-
-(Stato 25 febbraio 2021)
+(Stato 1° giugno 2021)
 
 La Repubblica d’Austria, la Repubblica di Finlandia, la Repubblica d’Islanda,<br>il Regno di Norvegia, il Regno di Svezia, la Confederazione Svizzera (in seguito <br>denominati «Paesi AELS») e la Comunità economica europea (in seguito denominata «Comunità»),
 
@@ -1022,6 +1016,10 @@ Se è sorta un’obbligazione, l’autorità doganale del Paese di partenza adot
 
 <sup>2.</sup> L’autorità doganale competente in tale luogo accusa ricevuta delle informazioni e comunica all’autorità doganale del Paese di partenza se è competente per il recupero. Se l’autorità doganale del Paese di partenza non ha ricevuto l’informazione entro 28 giorni, essa riprende immediatamente la procedura di ricerca o dà avvio alla procedura di recupero.
 
+<sup>3.</sup> Se l’autorità doganale di un paese che partecipa a un’operazione di transito comune ottiene, prima della scadenza del termine di cui all’articolo 114, paragrafo 2, lettera a), prove che dimostrano che i fatti che hanno determinato l’insorgenza dell’obbligazione doganale si sono verificati nel proprio territorio, tale autorità provvede immediatamente, e in ogni caso entro tale termine, a inviare una richiesta debitamente giustificata all’autorità doganale del paese di partenza affinché trasferisca la responsabilità di avviare il recupero all’autorità doganale richiedente.
+
+<sup>4.</sup> L’autorità doganale del paese di partenza conferma il ricevimento della richiesta effettuata a norma del paragrafo 3 e comunica all’autorità doganale richiedente, entro 28 giorni dalla data di invio della richiesta, se accetta di soddisfare la richiesta e di trasferire all’autorità richiedente la responsabilità di avviare il recupero.
+
 ###### Art. 51 Prova alternativa della conclusione del regime di transito comune
 
 <sup>1.</sup>
@@ -1427,7 +1425,11 @@ Le circostanze particolari, le frodi quantitativamente rilevanti e le norme proc
 
 <sup>1.</sup> Sulla base dell’autorizzazione, l’ufficio doganale di garanzia rilascia al titolare del regime uno o più certificati di garanzia globale redatti utilizzando il formulario di cui all’appendice III, allegato C5, o uno o più certificati di esonero dalla garanzia redatti utilizzando il formulario di cui all’appendice III, allegato C6, al fine di consentire al titolare del regime di fornire la prova di una garanzia globale o di un esonero dalla garanzia nell’ambito dell’articolo 26, paragrafo 1, lettera b).
 
-<sup>2.</sup> La validità di un certificato è limitata a due anni. Tuttavia tale durata può essere prorogata dall’ufficio doganale di garanzia una sola volta per un periodo non superiore a due anni.
+<sup>2.</sup> La validità di un certificato di garanzia globale o di un certificato di esonero dalla garanzia è limitata a cinque anni. Tuttavia tale durata può essere prorogata dall’ufficio doganale di garanzia una sola volta per un periodo non superiore a cinque anni.[^66]
+
+<sup>3.</sup> Se durante il periodo di validità del certificato l’ufficio doganale di garanzia è informato che il certificato, a seguito di numerose modifiche, non è sufficientemente leggibile e può essere respinto dall’ufficio doganale di partenza, l’ufficio doganale di garanzia invalida il certificato e ne rilascia uno nuovo, se del caso.[^67]
+
+<sup>4.</sup> I certificati con una validità di due anni restano validi. La loro durata può essere prorogata dall’ufficio doganale di garanzia per un ulteriore periodo non superiore a cinque anni.[^68]
 
 ###### Art. 80 Revoca e cancellazione relative all’autorizzazione a utilizzare la garanzia globale o all’impegno del fideiussore
 
@@ -1729,7 +1731,7 @@ Inoltre l’esemplare 2 della lettera di vettura CIM è autenticato dall’azien
 
 ###### Art. 108 Manifesto come dichiarazione di transito ai fini dell’utilizzo del regime di transito comune su supporto cartaceo per le merci trasportate per via aerea
 
-<sup>1.</sup> Una compagnia aerea può essere autorizzata a utilizzare come dichiarazione di transito il manifesto delle merci il cui contenuto corrisponda al formulario di cui all’allegato 9, appendice 3, della Convenzione sull’aviazione civile internazionale, firmata a Chicago il 7 dicembre 1944[^66].
+<sup>1.</sup> Una compagnia aerea può essere autorizzata a utilizzare come dichiarazione di transito il manifesto delle merci il cui contenuto corrisponda al formulario di cui all’allegato 9, appendice 3, della Convenzione sull’aviazione civile internazionale, firmata a Chicago il 7 dicembre 1944[^69].
 
 <sup>2.</sup> L’autorizzazione di cui all’articolo 55, paragrafo 1, lettera e), relativa al regime di transito comune su supporto cartaceo per merci trasportate per via aerea indica la forma del manifesto e gli aeroporti di partenza e di destinazione delle operazioni di transito comune. La compagnia aerea autorizzata per tale regime a norma dell’articolo 55, lettera e), invia una copia autenticata dell’autorizzazione alle autorità doganali competenti di ciascun aeroporto interessato.
 
@@ -1816,7 +1818,7 @@ Se le merci devono essere vincolate al regime di transito comune, il titolare de
 
 - a) «T1» – merci non aventi la posizione doganale di merci unionali che sono vincolate al regime di transito comune;
 - b) «T2» – merci aventi la posizione doganale di merci unionali che sono vincolate al regime di transito comune;
-- c) «T2F» – merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui non si applicano le disposizioni della direttiva 2006/112/CE del Consiglio[^67] o della direttiva 2008/118/CE del Consiglio[^68] a un paese di transito comune;
+- c) «T2F» – merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui non si applicano le disposizioni della direttiva 2006/112/CE del Consiglio[^70] o della direttiva 2008/118/CE del Consiglio[^71] a un paese di transito comune;
 - d) «C» – merci unionali non vincolate ad un regime di transito;
 - e) «TD» – merci già vincolate a un regime di transito;
 - f) «X» – merci unionali la cui esportazione è stata conclusa e l’uscita confermata e che non sono vincolate a un regime di transito.
@@ -2077,7 +2079,9 @@ dell’appendice I
   - – certificati di esonero dalla garanzia, conformi al formulario di cui all’appendice III, allegato C6;
   - – certificato di garanzia isolata, conforme al formulario di cui all’appendice III, allegato C3.
 - 19.2 La dichiarazione di transito deve fare riferimento ai certificati.
-- 19.3 La validità di un certificato di garanzia globale o di un certificato di esonero dalla garanzia è limitata a due anni. Tuttavia tale durata può essere prorogata dall’ufficio doganale di garanzia una sola volta per un periodo non superiore a due anni.
+- 19.3.[^72] La validità di un certificato di garanzia globale o di un certificato di esonero dalla garanzia è limitata a cinque anni. Tuttavia tale durata può essere prorogata dall’ufficio doganale di garanzia una sola volta per un periodo non superiore a cinque anni.
+- Se durante il periodo di validità del certificato l’ufficio doganale di garanzia è informato che il certificato, a seguito di numerose modifiche, non è sufficientemente leggibile e può essere respinto dall’ufficio doganale di partenza, l’ufficio doganale di garanzia invalida il certificato e ne rilascia uno nuovo, se del caso.
+- I certificati con una validità di due anni restano validi. La loro durata può essere prorogata dall’ufficio doganale di garanzia per un ulteriore periodo non superiore a cinque anni.
 - 19.4 A decorrere dalla data in cui prendono effetto la revoca di un’autorizzazione a utilizzare una garanzia globale o la revoca e l’annullamento di un impegno assunto relativamente a una garanzia globale, i certificati emessi non possono più essere utilizzati per il vincolo di merci al regime di transito comune e sono restituiti senza indugio dal titolare del regime all’ufficio doganale di garanzia.
 - 19.5 Ciascun paese trasmette alla Commissione informazioni sugli elementi identificativi dei certificati in corso di validità che non sono stati restituiti o che sono stati dichiarati rubati, perduti o falsificati. La Commissione ne dà di conseguenza notizia agli altri paesi.
 - 20. Distinte di carico speciali
@@ -3458,8 +3462,8 @@ Il numero di riferimento (GRN), assegnato dall’ufficio doganale di garanzia pe
 
 | Campo | Contenuto | Tipo di campo | Esempio |
 |---|---|---|---|
-| 1 | Ultime due cifre dell’anno diaccettazione della garanzia (AA) | Numerico 2 | 97 |
-| 2 | Identificatore del Paese in cui la garanzia è presentata (codice Paese ISO alfa 2) | Alfabetico 2 | IT |
+| 1 | Ultime due cifre dell’anno di<br>accettazione della garanzia (AA) | Numerico 2 | 97 |
+| 2 | Identificatore del Paese in cui la <br>garanzia è presentata (codice paese di <br>cui all’allegato A2) | Alfabetico 2 | IT |
 | 3 | Identificatore unico, per anno e per Paese, dell’accettazione attribuito dall’ufficio doganale di garanzia | Alfanumerico 12 | 1234AB788966 |
 | 4 | Numero di controllo | Alfanumerico 1 | 8 |
 | 5 | Identificatore del certificato di garanzia isolata (1 lettera + 6 cifre) o NUL per gli altri tipi di garanzia | Alfanumerico 7 | A001017 |
@@ -3517,6 +3521,8 @@ Il presente allegato sarà soppresso a decorrere dalla data di introduzione dell
 | 1 | Codice Paese ISO alfa-2 | Alfabetico 2 | IT |
 
 Si applica il «codice Paese ISO alfa-2» quale specificato nella norma ISO 3166-1 del 1997 e successivi aggiornamenti.
+
+XI è utilizzato per l’Irlanda del Nord. Il codice XI è facoltativo per le parti contraenti per i dati Paese (casella 8 e casella ex 8) e Paese di destinazione (casella 17 bis e casella ex 17 bis)[^73]
 
 ## 2. Codice lingua
 
@@ -4101,7 +4107,7 @@ L’informazione è presentata sotto forma alfanumerica a 18 caratteri secondo i
 | Campo | Contenuto | Tipo di campo | Esempio |
 |---|---|---|---|
 | 1 | Ultime due cifre dell’anno di accettazione formale del movimento di transito (AA) | Numerico 2 | 97 |
-| 2 | Identificatore del Paese di partenza del movimento (codice Paese ISO alfa 2) | Alfabetico 2 | IT |
+| 2 | Identificatore del Paese di partenza <br>del movimento (codice paese di cui all’allegato A2) | Alfabetico 2 | IT |
 | 3 | Identificatore unico del movimento di transito per anno e per Paese | Alfanumerico 13 | 9876AB8890123 |
 | 4 | Carattere di controllo | Alfanumerico 1 | 5 |
 
@@ -4273,7 +4279,7 @@ FI Finlandia
 
 FR Francia
 
-GB Regno Unito
+GB Regno Unito (esclusa l’Irlanda del Nord)[^74]
 
 GR Grecia
 
@@ -4316,6 +4322,8 @@ SI Slovenia
 SK Slovacchia
 
 TR Turchia
+
+XI Irlanda del Nord[^75]
 
 Casella 53: Ufficio di destinazione (e Paese)
 
@@ -5199,7 +5207,7 @@ si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
 a concorrenza di un importo massimo di
 
-nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia) nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5)
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia) nonché nei confronti della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5)
 
 è o diventi debitore nei confronti di detti paesi a titolo di dazi e altri diritti e tributi dovuti (6), con riguardo alle merci descritte di seguito oggetto della seguente operazione doganale (7):
 
@@ -5236,6 +5244,7 @@ Impegno del fideiussore accettato il a copertura dell’operazione doganale che 
 
 - (1) Cognome e nome o ragione sociale.
 - (2) Indirizzo completo.
+- (2*a*) Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia. Pertanto, un garante stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
 - (3) Cancellare il nome dello Stato (i nomi degli Stati) sul cui territorio la garanzia non può essere utilizzata.
 - (4) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
 - (5) Cognome e nome, o ragione sociale, e indirizzo completo della persona che presta la garanzia.
@@ -5270,7 +5279,7 @@ residente a (2)
 
 si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
-nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord, del Principato di Andorra e della Repubblica di San Marino (3) per tutte le somme di cui un titolare del regime è o diventi debitore nei confronti di detti paesi a titolo di dazi e altri diritti e tributi dovuti in relazione all’importazione o all’esportazione delle merci vincolate al regime di transito comune/unionale, per i quali il(la) sottoscritto(a) ha accettato di impegnare la propria responsabilità mediante il rilascio di certificati di garanzia isolata a concorrenza di un importo massimo di 10 000 EUR per certificato.
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dall’Irlanda, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord, del Principato di Andorra e della Repubblica di San Marino (3) per tutte le somme di cui un titolare del regime è o diventi debitore nei confronti di detti paesi a titolo di dazi e altri diritti e tributi dovuti in relazione all’importazione o all’esportazione delle merci vincolate al regime di transito comune/unionale, per i quali il(la) sottoscritto(a) ha accettato di impegnare la propria responsabilità mediante il rilascio di certificati di garanzia isolata a concorrenza di un importo massimo di 10 000 EUR per certificato.
 
 2. Il(la) sottoscritto(a) si impegna ad effettuare, alla prima richiesta scritta delle autorità competenti dei paesi di cui al punto 1, il pagamento delle somme richieste, fino a concorrenza di 10 000 EUR per certificato di garanzia isolata e senza poterlo differire oltre il termine di trenta giorni dalla data della richiesta, a meno che il(la) sottoscritto(a) o ogni altra persona interessata non provi, prima della scadenza di tale termine, con soddisfazione delle autorità competenti, che l’operazione è stata appurata.
 
@@ -5303,6 +5312,7 @@ Impegno del fideiussore accettato il
 
 - (1) Cognome e nome o ragione sociale.
 - (2) Indirizzo completo.
+- (2*a*) Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia. Pertanto, un garante stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
 - (3) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
 - (4) Ove la possibilità di eleggere domicilio non sia prevista dalla legislazione di uno di tali paesi, il fideiussore designa, in questo paese, un mandatario autorizzato a ricevere ogni comunicazione a lui(lei) destinata e gli impegni previsti al punto 4, secondo e quarto paragrafo, devono essere stipulati mutatis mutandis. I giudici del luogo di domicilio del fideiussore e dei mandatari sono competenti a conoscere delle vertenze inerenti alla presente garanzia.
 - (5) Il firmatario deve far precedere la propria firma dalla seguente menzione manoscritta: «Buono a titolo di garanzia».
@@ -5341,7 +5351,7 @@ si costituisce fideiussore in solido, presso l’ufficio di garanzia di
 
 a concorrenza di un importo massimo di
 
-nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Repubblica d’Islanda, dell’ex Repubblica iugoslava di Macedonia, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5)
+nei confronti dell’Unione europea (costituita dal Regno del Belgio, dalla Repubblica di Bulgaria, dalla Repubblica ceca, dal Regno di Danimarca, dalla Repubblica federale di Germania, dalla Repubblica di Estonia, dall’Irlanda, dalla Repubblica ellenica, dalla Repubblica di Croazia, dal Regno di Spagna, dalla Repubblica francese, dalla Repubblica italiana, dalla Repubblica di Cipro, dalla Repubblica di Lettonia, dalla Repubblica di Lituania, dal Granducato di Lussemburgo, dall’Ungheria, dalla Repubblica di Malta, dal Regno dei Paesi Bassi, dalla Repubblica d’Austria, dalla Repubblica di Polonia, dalla Repubblica portoghese, dalla Romania, dalla Repubblica di Slovenia, dalla Repubblica slovacca, dalla Repubblica di Finlandia, dal Regno di Svezia), nonché nei confronti della Repubblica d’Islanda, della Repubblica di Macedonia del Nord, del Regno di Norvegia, della Repubblica di Serbia, della Confederazione Svizzera, della Repubblica di Turchia, del Regno Unito di Gran Bretagna e Irlanda del Nord (3), del Principato di Andorra e della Repubblica di San Marino (4), per tutte le somme di cui il soggetto che costituisce la presente garanzia (5)
 
 è o diventi debitore nei confronti di detti paesi a titolo di dazi e altri diritti e tributi dovuti (6) che potrebbero sorgere o sono sorti con riguardo alle merci oggetto delle operazioni doganali descritte al punto 1bis e/o al punto 1ter.
 
@@ -5404,6 +5414,7 @@ Impegno del fideiussore accettato il
 
 - (1) Cognome e nome o ragione sociale.
 - (2) Indirizzo completo.
+- (2*a*) Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia. Pertanto, un garante stabilito nel territorio doganale dell’Unione europea elegge un domicilio o designa un mandatario in Irlanda del Nord se la garanzia può essere ivi utilizzata. Tuttavia, qualora una garanzia nell’ambito del transito comune sia valida nell’Unione europea e nel Regno Unito, un singolo domicilio o un mandatario nominato nel Regno Unito può coprire tutte le parti del Regno Unito, inclusa l’Irlanda del Nord.
 - (3) Cancellare il nome del paese (i nomi dei paesi) sul cui territorio la garanzia non può essere utilizzata.
 - (4) I riferimenti al Principato di Andorra e alla Repubblica di San Marino riguardano soltanto le operazioni di transito unionale.
 - (5) Cognome e nome, o ragione sociale, e indirizzo completo della persona che fornisce la garanzia.
@@ -5426,11 +5437,12 @@ Allegato C5 dell’appendice III
 | 4. Garante (cognome e nome o ragione sociale, indirizzo completo e Paese) |  |  |  |  |
 | 5. Ufficio doganale di garanzia (numero di riferimento) |  |  |  |  |
 | 6. Importo di riferimento Codice valuta | In cifre: | In lettere: |  |  |
-| 7. L’ufficio doganale di garanzia certifica che il titolare del regime sopra designato ha costituito una garanzia globale valida per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA – MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 7. L’ufficio doganale di garanzia certifica che il titolare del regime sopra designato ha costituito una garanzia globale valida per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA – MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – REGNO UNITO<sup>(</sup>**<sup>)</sup> – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 8. Menzioni particolari |  |  |  |  |
 | 9. Termine di validità prorogato fino al gg/mm/aa compreso Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) | Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) |  |  |  |
 
-- <sup>(</sup>*<sup>)</sup> Solo per le operazioni di transito unionale
+- <sup>(</sup>*<sup>)</sup> Solo per le operazioni di transito unionale.
+- <sup>(</sup>**<sup>)</sup> Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia.
 
 *Verso*
 
@@ -5452,11 +5464,12 @@ Allegato C6 dell’appendice III
 | 3. Titolare del regime (cognome e nome o ragione sociale, indirizzo completo e Paese) |  |  |  |  |
 | 4. Ufficio doganale di garanzia (numero di riferimento) |  |  |  |  |
 | 5. Importo di riferimento Codice valuta | In cifre: | In lettere: |  |  |
-| 6. L’ufficio doganale di garanzia certifica che al titolare del regime sopra designato è stato concesso un esonero dalla garanzia valido per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA –MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – REGNO UNITO – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
+| 6. L’ufficio doganale di garanzia certifica che al titolare del regime sopra designato è stato concesso un esonero dalla garanzia valido per le operazioni di transito unionale/comune che comportano l’attraversamento dei territori doganali in appresso elencati il cui nome non è barrato: UNIONE EUROPEA, ISLANDA –MACEDONIA DEL NORD – NORVEGIA – SERBIA – SVIZZERA – TURCHIA – REGNO UNITO (**) – ANDORRA<sup>(</sup>*<sup>)</sup> – SAN MARINO<sup>(</sup>*<sup>)</sup> |  |  |  |  |
 | 7. Menzioni particolari |  |  |  |  |
 | 8. Termine di validità prorogato fino al gg/mm/aa compreso Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) | Fatto a , il (luogo) (data) (firma del funzionario e timbro dell’ufficio doganale di garanzia) |  |  |  |
 
-- <sup>(</sup>*<sup>)</sup> Solo per le operazioni di transito unionale
+- <sup>(</sup>*<sup>)</sup> Solo per le operazioni di transito unionale.
+- <sup>(</sup>**<sup>)</sup> Ai sensi del Protocollo su Irlanda/Irlanda del Nord dell’accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica, l’Irlanda del Nord deve essere considerata parte dell’Unione europea ai fini della presente garanzia.
 
 *Verso*9. Persone abilitate a firmare le dichiarazioni di transito unionale/comune per il titolare del regime
 
@@ -5714,7 +5727,7 @@ Codici da utilizzare nel contesto del transito:
 - T Spedizioni miste comprendenti merci che hanno la posizione doganale di merci unionali e che non hanno la posizione doganale di merci unionali vincolate al regime di transito comune.
 - T1 Merci non aventi la posizione doganale di merci unionali che sono vincolate al regime di transito comune.
 - T2 Merci aventi la posizione doganale di merci unionali che sono vincolate al regime di transito comune.
-- T2F Merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui si applicano le disposizioni della direttiva 2006/112/CE del Consiglio[^69] o della direttiva 2008/118/CE del Consiglio[^70] a un paese di transito comune.
+- T2F Merci aventi la posizione doganale di merci unionali che sono trasferite da una parte del territorio doganale dell’Unione in cui si applicano le disposizioni della direttiva 2006/112/CE del Consiglio[^76] o della direttiva 2008/118/CE del Consiglio[^77] a un paese di transito comune.
 - C Merci unionali non vincolate a un regime di transito comune nell’ambito dell’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I.
 - TD Merci già vincolate a un regime di transito nell’ambito dell’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I.
 - X Merci unionali destinate all’esportazione, non vincolate a un regime di transito nell’ambito dell’applicazione dell’articolo 55, paragrafo 1, lettera h), dell’appendice I.
@@ -5911,7 +5924,7 @@ I codici da utilizzare (an8) hanno la seguente struttura:
 - – i primi due caratteri (a2) individuano il paese con il codice paese specificato per il numero di identificazione dell’esportatore;
 - – i sei caratteri seguenti (an6) individuano l’ufficio del paese considerato. Si propone di adottare la struttura seguente:
 
-i primi tre caratteri (an3) rappresentano il codice UN/LOCODE[^71] del nome del luogo, seguiti da una suddivisione alfanumerica nazionale (an3). Se non si utilizza questa suddivisione, è opportuno inserire «000».
+i primi tre caratteri (an3) rappresentano il codice UN/LOCODE[^78] del nome del luogo, seguiti da una suddivisione alfanumerica nazionale (an3). Se non si utilizza questa suddivisione, è opportuno inserire «000».
 
 Esempio: BEBRU000 si scompone come segue: BE = ISO 3166 per Belgio; BRU = codice UN/LOCODE del nome del luogo per Bruxelles; 000 se la suddivisione non viene utilizzata.
 
@@ -7534,8 +7547,8 @@ richiedente designata qui sopra, domanda con la presente informazione in conform
 |  |  |  |  | Altre autorità adite |  |
 |  |  |  |  |  | (Firma) |
 |  |  |  |  |  | (Timbro ufficiale) |
-| <sup>1</sup>Persona fisica o giuridica. |  |  |  |  |  |
-| <sup>2</sup>Cancellare la menzione inutile. |  |  |  |  |  |
+| <sup>1</sup> Persona fisica o giuridica. |  |  |  |  |  |
+| <sup>2</sup> Cancellare la menzione inutile. |  |  |  |  |  |
 
 Allegato III
 
@@ -7575,10 +7588,10 @@ richiedente designata qui sopra, domanda con la presente notifica, in conformit�
 
 Attestato di notifica
 
-Il sottoscritto funzionario attesta che l’atto/la decisione[^72] allegato(a) alla domanda che figura a tergo
+Il sottoscritto funzionario attesta che l’atto/la decisione[^79] allegato(a) alla domanda che figura a tergo
 
-- – è stato(a) notificato(a) al destinatario previsto nella domanda in data . La notifica è stata effettuata secondo le seguenti modalità[^73]:
-- – non è stato(a) notificato(a) al destinatario di cui alla detta domanda per i seguenti motivi[^74]:
+- – è stato(a) notificato(a) al destinatario previsto nella domanda in data . La notifica è stata effettuata secondo le seguenti modalità[^80]:
+- – non è stato(a) notificato(a) al destinatario di cui alla detta domanda per i seguenti motivi[^81]:
 
 | (Data) |
 |---|
@@ -7636,7 +7649,7 @@ Campo d’applicazione il 25 febbraio 2021
 | Svizzera <sup>a</sup> | 28 ottobre | 1987 | 1° gennaio | 1988 |
 | Turchia | 1° dicembre | 2012 A | 1° dicembre | 2012 |
 | Unione europea <sup>b</sup> | 15 giugno | 1987 | 1° gennaio | 1988 |
-| <sup>a</sup>Stato partecipante dell’AELS. |  |  |  |  |
+| <sup>a</sup> Stato partecipante dell’AELS. |  |  |  |  |
 | <sup>b</sup> Membri dell’Unione europea: Austria, Belgio, Bulgaria, Cipro, Croazia, Danimarca, Estonia, Finlandia, Francia, Germania, Grecia, Irlanda, Italia, Lettonia, Lituania, Lussemburgo, Malta, Paesi Bassi, Polonia, Portogallo, Repubblica ceca, Romania, <br>Slovacchia, Slovenia, Spagna, Svezia, Ungheria. |  |  |  |  |
 
 [^1]: La Conv. concerneva originariamente le seguenti Parti contraenti: Comunità economica europea, Repubblica d’Austria, Repubblica di Finlandia, Repubblica d’Islanda, Regno di Norvegia, Regno di Svezia e Confederazione Svizzera. Il 1° gen. 1995, la Repubblica d’Austria, la Repubblica di Finlandia e il Regno di Svezia hanno aderito alle Comunità europee e da tale data non sono più Parti contraenti autonome della Conv. Il 1° lug. 1996, la Repubblica di Polonia, la Repubblica slovacca, la Repubblica ceca e la Repubblica di Ungheria hanno aderito alla Conv. (RU 1996 2508). Con l’adesione all’Unione Europea, dal 1° mag. 2004 questi paesi non sono più Parti contraenti autonome della Conv. La Repubblica di Croazia ha aderito alla Conv. il 1° lug. 2012 (RU 2013 81), la Repubblica della Turchia il 1° dic. 2012 (RU 2013 827), l’ex Repubblica Jugoslava di Macedonia il 1° lug. 2015 (RU 2015 5967) e la Repubblica di Serbia il 1° feb. 2016 (RU 2016 535).
@@ -7704,12 +7717,19 @@ Campo d’applicazione il 25 febbraio 2021
 [^63]: [RU 1978 235]
 [^64]: [RU 1986 2035], [RU 1986 2042], [RU 1986 2028]
 [^65]: Regolamento (UE) 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, nonché alla libera circolazione di tali dati e che abroga la direttiva 95/46/CE (regolamento generale sulla protezione dei dati) (GU L 119 del 4.5.2016, pag. 1).
-[^66]: RS 0.748.0
-[^67]: Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
-[^68]: Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
-[^69]: Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
-[^70]: Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
-[^71]: Raccomandazione 16 su UN/LOCODE – Code for ports and other locations.
-[^72]: Cancellare la menzione inutile.
-[^73]: Indicare con precisione se la notifica è stata fatta personalmente al destinatario o secondo un’altra procedura.
-[^74]: Cancellare la menzione inutile.
+[^66]: Applicabile dal 30 giu. 2020 (RU 2022 590).
+[^67]: Applicabile dal 30 giu. 2020 (RU 2022 590).
+[^68]: Applicabile dal 30 giu. 2020 (RU 2022 590).
+[^69]: RS 0.748.0
+[^70]: Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
+[^71]: Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
+[^72]: Applicabile dal 30 giu. 2020 (RU 2022 590).
+[^73]: Applicabile dal giorno in cui il Regno Unito aderisce alla Conv. come Parte contraente separata (RU 2022 590).
+[^74]: Applicabile dal giorno in cui il Regno Unito aderisce alla Conv. come Parte contraente separata (RU 2022 590).
+[^75]: Applicabile dal giorno in cui il Regno Unito aderisce alla Conv. come Parte contraente separata (RU 2022 590).
+[^76]: Direttiva 2006/112/CE del Consiglio, del 28 novembre 2006, relativa al sistema comune d’imposta sul valore aggiunto (GU L 347 dell’11.12.2006, pag. 1).
+[^77]: Direttiva 2008/118/CE del Consiglio, del 16 dicembre 2008, relativa al regime generale delle accise e che abroga la direttiva 92/12/CEE (GU L 9 del 14.1.2009, pag. 12).
+[^78]: Raccomandazione 16 su UN/LOCODE – Code for ports and other locations.
+[^79]: Cancellare la menzione inutile.
+[^80]: Indicare con precisione se la notifica è stata fatta personalmente al destinatario o secondo un’altra procedura.
+[^81]: Cancellare la menzione inutile.
