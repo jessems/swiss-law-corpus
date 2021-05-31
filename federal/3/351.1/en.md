@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1982/846_846_846"
 title: "Federal Act of 20 March 1981 on International Mutual Assistance in Criminal Matters (Mutual Assistance Act, IMAC)"
 short: "IMAC"
 lang: "en"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20190301/en/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20190301-en-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/846_846_846/20210601/en/xml/fedlex-data-admin-ch-eli-cc-1982-846_846_846-20210601-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act <br>on International Mutual Assistance in Criminal Matters
 
 (Mutual Assistance Act, IMAC)
 
-of 20 March 1981 (Status as of 1 March 2019)
+of 20 March 1981 (Status as of 1 June 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on Articles 54 para. 1 and 173 para. 2 of the Federal Constitution[^1],[^2] <br>and having considered the Dispatch of the Federal Council of 8 March 1976[^3],
+based on Articles 54 paragraph 1, 123 paragraph 1 and 173 paragraph 2 of the Federal Constitution[^1],[^2] <br>and having considered the Dispatch of the Federal Council of 8 March 1976[^3],
 
 decrees:
 
@@ -47,20 +47,35 @@ Unless other federal acts or international agreements provide otherwise, this Ac
 
 <sup>3</sup> This Act applies only to criminal matters in which recourse to the courts is permitted under the law of the requesting State.
 
-<sup>4</sup> This Act confers no right to international cooperation in criminal matters.
+<sup>3bis</sup>
 
-###### Art. 1a[^6] Limitation of cooperation
+Unless other legislation or international agreements provide otherwise, this Act applies by analogy to proceedings for cooperation in criminal matters with international courts or other inter- or supranational bodies with criminal justice functions if the proceedings relate to:
+
+- a. offences under the Twelfth Title<sup>bis</sup>, Twelfth Title<sup>ter</sup> or Twelfth Title<sup>quater</sup> of the Swiss Criminal Code[^6]; or
+- b. offences under other provisions of the criminal law and the court or the body concerned is established by a resolution of the United Nations that is binding on or supported by Switzerland.[^7]
+
+<sup>3ter</sup>
+
+The Federal Council may also stipulate in an ordinance that this Act applies by analogy to procedures for cooperation on criminal matters with other international courts or other inter- or supranational bodies with criminal justice functions if:
+
+- a. the court or body is established on the basis of legal provisions that clearly define the powers of court or body in terms of criminal law and criminal procedure;
+- b. the procedure before the court or body guarantees compliance with the principles of the rule of law; and
+- c. cooperation serves to safeguard Switzerland’s interests.[^8]
+
+<sup>4</sup> This Act confers no right to cooperation in criminal matters.[^9]
+
+###### Art. 1a[^10] Limitation of cooperation
 
 In the application of this Act, Swiss sovereignty, security, public order or similar essential interests must be taken into account.
 
 ### Section 2 Inadmissibility of Requests
 
-###### Art. 2 Foreign proceedings[^7]
+###### Art. 2 Foreign proceedings[^11]
 
-A request for cooperation in criminal matters shall not be granted if there are reasons to believe that the foreign proceedings
+A request for cooperation in criminal matters shall not be granted if there are reasons to believe that the foreign proceedings:
 
-- a.[^8] do not meet the procedural requirements of the European Convention for the Protection of Human Rights and Fundamental Freedoms of 4 November 1950[^9], or the International Covenant on Civil and Political Rights of 16 December 1966[^10];
-- b.[^11] are being conducted so as to prosecute or punish a person on account of his political opinions, his belonging to a certain social group, his race, religion, or nationality;
+- a.[^12] do not meet the procedural requirements of the European Convention for the Protection of Human Rights and Fundamental Freedoms of 4 November 1950[^13], or the International Covenant on Civil and Political Rights of 16 December 1966[^14];
+- b.[^15] are being conducted so as to prosecute or punish a person on account of his political opinions, his belonging to a certain social group, his race, religion, or nationality;
 - c. could result in aggravating the situation of the defendant for any of the reasons mentioned under letter b; or
 - d. have other serious defects.
 
@@ -75,16 +90,16 @@ The plea that an act is of a political nature shall not be taken into account un
 - a. in cases of genocide;
 - b. in cases of crimes against humanity;
 - c. in cases of war crimes; or
-- d. if the act appears particularly reprehensible because the offender, for the purpose of extortion or duress, has endangered or threatened to endanger the life or limb of persons, especially by hijacking aircraft, using means of mass extermination, causing a catastrophe or taking hostages.[^12]
+- d. if the act appears particularly reprehensible because the offender, for the purpose of extortion or duress, has endangered or threatened to endanger the life or limb of persons, especially by hijacking aircraft, using means of mass extermination, causing a catastrophe or taking hostages.[^16]
 
 <sup>3</sup>
 
 A request shall not be granted if the subject of the proceedings is an offence which appears to be aimed at reducing fiscal duties or taxes or which violates regulations on currency, trade or economic measures. However, a request may be granted:
 
 - a. for mutual assistance under Part Three of this Act if duty or tax fraud is the subject of the proceedings;
-- b. under any part of this Act if aggravated duty or tax fraud as defined in Article 14 paragraph 4 of the Federal Act of 22 March 1974[^13] on Administrative Criminal Law is the subject of the proceedings.[^14]
+- b. under any part of this Act if aggravated duty or tax fraud as defined in Article 14 paragraph 4 of the Federal Act of 22 March 1974[^17] on Administrative Criminal Law is the subject of the proceedings.[^18]
 
-###### Art. 4 Minor cases[^15]
+###### Art. 4 Minor cases[^19]
 
 A request shall be rejected if the importance of the offence does not justify conducting proceedings.
 
@@ -92,15 +107,15 @@ A request shall be rejected if the importance of the offence does not justify co
 
 <sup>1</sup>
 
-A request shall not be granted if:[^16]
+A request shall not be granted if:[^20]
 
-- a.[^17] in Switzerland or in the State where the offence was committed, the court
+- a.[^21] in Switzerland or in the State where the offence was committed, the court
   - 1. has acquitted the defendant or abandoned the proceedings for material reasons, or
   - 2. has permanently or provisionally dispensed with imposing a sentence;
-- b.[^18] the sentence was executed or cannot be executed under the laws of the State where sentence was passed;
-- c.[^19] its execution requires compulsory measures and the prosecution or execution of the sentence was absolutely time barred under Swiss law.
+- b.[^22] the sentence was executed or cannot be executed under the laws of the State where sentence was passed;
+- c.[^23] its execution requires compulsory measures and the prosecution or execution of the sentence was absolutely time barred under Swiss law.
 
-<sup>2</sup> Paragraph 1 letters a and b do not apply if the requesting State claims that there are grounds for a review of the final sentence within the meaning of Article 410 of the Criminal Procedure Code of 5 October 2007[^20] (CrimPC).[^21]
+<sup>2</sup> Paragraph 1 letters a and b do not apply if the requesting State claims that there are grounds for a review of the final sentence within the meaning of Article 410 of the Criminal Procedure Code of 5 October 2007[^24] (CrimPC).[^25]
 
 ###### Art. 6 Concurrence of inadmissibility and admissibility of cooperation
 
@@ -118,35 +133,35 @@ A request shall not be granted if:[^16]
 
 ###### Art. 8 Reciprocity
 
-<sup>1</sup> As a rule, a request shall be granted only if the requesting State guarantees reciprocity. The Federal Office of Justice[^22] of the Federal Department of Justice and Police (Federal Office) shall obtain a guarantee of reciprocity if this is considered necessary.
+<sup>1</sup> As a rule, a request shall be granted only if the requesting State guarantees reciprocity. The Federal Office of Justice[^26] of the Federal Department of Justice and Police (Federal Office) shall obtain a guarantee of reciprocity if this is considered necessary.
 
 <sup>2</sup>
 
 Reciprocity is in particular not required for the service of documents or if the execution of a request:
 
 - a. seems advisable due to the type of offence or to the necessity of combating certain offences;
-- b.[^23] is likely to improve the situation of the defendant or the prospects of his social rehabilitation; or
+- b.[^27] is likely to improve the situation of the defendant or the prospects of his social rehabilitation; or
 - c. serves to clarify an offence against a Swiss national.
 
 <sup>3</sup> The Federal Council may, within the scope of this Act, provide other States with a guarantee of reciprocity.
 
-###### Art. 8a[^24] Bilateral treaties
+###### Art. 8a[^28] Bilateral treaties
 
-The Federal Council may conclude bilateral agreements with foreign States regarding the transfer of sentenced persons provided those agreements respect the principles of the European Convention of 21 March 1983[^25] on the Transfer of Sentenced Persons.
+The Federal Council may conclude bilateral agreements with foreign States regarding the transfer of sentenced persons provided those agreements respect the principles of the European Convention of 21 March 1983[^29] on the Transfer of Sentenced Persons.
 
 ###### Art. 9 Protection of privacy
 
-In the execution of requests, protection of privacy shall be governed by the provisions on the right of witnesses to refuse to testify. Articles 246–248 CrimPC[^26] apply by analogy to the search and to the placing under seal of documents.[^27]
+In the execution of requests, protection of privacy shall be governed by the provisions on the right of witnesses to refuse to testify. Articles 246–248 CrimPC[^30] apply by analogy to the search and to the placing under seal of documents.[^31]
 
-###### Art. 10[^28]
+###### Art. 10[^32]
 
 ###### Art. 11 Legal definitions
 
-<sup>1</sup> A defendant under this Act is any person under suspicion, subject to criminal proceedings or on whom a sentence has been imposed.[^29]
+<sup>1</sup> A defendant under this Act is any person under suspicion, subject to criminal proceedings or on whom a sentence has been imposed.[^33]
 
 <sup>2</sup> A sentence is any penalty or other measure.
 
-## Chapter 1a[^30] Personal Data, File and Process Management System
+## Chapter 1a[^34] Personal Data, File and Process Management System
 
 ###### Art. 11a
 
@@ -168,7 +183,7 @@ In order to comply with the processing purposes mentioned in paragraph 1, the sy
 - b. data necessary for the localisation and proper administration of the dossier;
 - c. documents on electronically stored processes and entries.
 
-<sup>3</sup> The Federal Office of Police and the State Secretariat for Migration[^31] and the units of the Federal Intelligence Service responsible for the implementation of the Federal Act of 21 March 1997[^32] on Measures to Safeguard Internal Security shall have online access to the data defined in paragraph 2 letter a.[^33] If the Federal Office of Police carries out the tasks of the Federal Office of Justice under this Act, it shall also have online access to the data defined in paragraph 2 letter b.
+<sup>3</sup> The Federal Office of Police and the State Secretariat for Migration[^35] and the units of the Federal Intelligence Service responsible for the implementation of the Federal Act of 21 March 1997[^36] on Measures to Safeguard Internal Security shall have online access to the data defined in paragraph 2 letter a.[^37] If the Federal Office of Police carries out the tasks of the Federal Office of Justice under this Act, it shall also have online access to the data defined in paragraph 2 letter b.
 
 <sup>4</sup>
 
@@ -178,7 +193,7 @@ The Federal Council shall specify the details, and in particular:
 - b. the period of time that the data is kept and the archiving of the data;
 - c. the agencies of the Federal Office that are authorised to process the data directly in the system and the data that in individual cases may be disclosed to other authorities.
 
-## Chapter 1b[^34] Protection of Personal Data
+## Chapter 1b[^38] Protection of Personal Data
 
 ###### Art. 11b Right to information in pending proceedings
 
@@ -206,7 +221,7 @@ The competent authority may refuse to provide the information, limit the informa
 
 <sup>2</sup> If a person requests information on whether the Federal Office has received a request to make an arrest for the purpose of extradition, the Federal Office shall notify the person that no data about them has been unlawfully processed and that the person can request the Federal Data Protection and Information Commissioner (the Commissioner) to enquire as to whether any data on them has been lawfully processed.
 
-<sup>3</sup> The Commissioner shall conduct the enquiries; he shall notify the person concerned either that no data about them has been unlawfully processed or that he has opened an investigation under Article 22 of the Schengen Data Protection Act of 28 September 2018[^35] in the case of errors in the processing of personal data.
+<sup>3</sup> The Commissioner shall conduct the enquiries; he shall notify the person concerned either that no data about them has been unlawfully processed or that he has opened an investigation under Article 22 of the Schengen Data Protection Act of 28 September 2018[^39] in the case of errors in the processing of personal data.
 
 <sup>4</sup> If the Commissioner identifies errors in the data processing, he shall order the Federal Office to rectify the same.
 
@@ -295,11 +310,11 @@ It shall also disclose any additional information to the recipient that may as f
 
 ###### Art. 12 General
 
-<sup>1</sup> Unless this Act specifies otherwise, the federal administrative authorities shall apply, by analogy, the Federal Act of 20 December 1968[^36] on Administrative Procedure, and the cantonal authorities their own procedural rules. Procedural acts are governed by the procedural law in criminal matters.
+<sup>1</sup> Unless this Act specifies otherwise, the federal administrative authorities shall apply, by analogy, the Federal Act of 20 December 1968[^40] on Administrative Procedure, and the cantonal authorities their own procedural rules. Procedural acts are governed by the procedural law in criminal matters.
 
-<sup>2</sup> The cantonal and federal provisions on the suspension of time limits do not apply.[^37]
+<sup>2</sup> The cantonal and federal provisions on the suspension of time limits do not apply.[^41]
 
-###### Art. 13 Suspension of limitation periods[^38]. Filing a criminal complaint
+###### Art. 13 Suspension of limitation periods[^42]. Filing a criminal complaint
 
 <sup>1</sup>
 
@@ -312,24 +327,24 @@ In proceedings under this Act, the following shall be considered to have effect 
 
 ###### Art. 14 Taking account of the period in detention
 
-Article 69 of the Swiss Criminal Code[^39] applies when taking account of the period spent on remand or in detention abroad due to proceedings under this Act.
+Article 69 of the Swiss Criminal Code[^43] applies when taking account of the period spent on remand or in detention abroad due to proceedings under this Act.
 
 ###### Art. 15 Compensation
 
-<sup>1</sup> Articles 429 and 431 CrimPC[^40] apply by analogy in proceedings that have been conducted against the defendant under this Act in Switzerland or at the instigation of a Swiss authority abroad.[^41]
+<sup>1</sup> Articles 429 and 431 CrimPC[^44] apply by analogy in proceedings that have been conducted against the defendant under this Act in Switzerland or at the instigation of a Swiss authority abroad.[^45]
 
 <sup>2</sup> The Confederation shall pay the compensation if a federal authority makes or executes a request. It may require reimbursement from the canton that caused the request to be made.
 
-<sup>3</sup> The compensation may be reduced or refused if the defendant has provoked the investigation or the detention through his fault, or has, without reason, obstructed or delayed the proceedings.[^42]
+<sup>3</sup> The compensation may be reduced or refused if the defendant has provoked the investigation or the detention through his fault, or has, without reason, obstructed or delayed the proceedings.[^46]
 
 <sup>4</sup>
 
 Compensation for detention pending extradition served in Switzerland may also be reduced or refused if the requesting State:
 
 - a. withdraws the request for search and arrest with a view to extradition; or
-- b. does not present the request for extradition with the necessary enclosures within the deadline set.[^43]
+- b. does not present the request for extradition with the necessary enclosures within the deadline set.[^47]
 
-<sup>5</sup> The likelihood of the injured party being able to obtain damages in the foreign State must be taken into account when the decision is made to reduce or refuse the compensation.[^44]
+<sup>5</sup> The likelihood of the injured party being able to obtain damages in the foreign State must be taken into account when the decision is made to reduce or refuse the compensation.[^48]
 
 ## Chapter 3 Domestic Procedure
 
@@ -339,11 +354,11 @@ Compensation for detention pending extradition served in Switzerland may also be
 
 <sup>1</sup> The cantons shall participate in the conduct of extradition proceedings. Unless federal law provides otherwise, they are required to execute the requests for other forms of mutual assistance and the transfer of proceedings and to execute criminal judgments. The cantons shall be subject to the supervision of the Confederation provided this Act applies.
 
-<sup>2</sup> …[^45]
+<sup>2</sup> …[^49]
 
 ###### Art. 17 Federal authorities
 
-<sup>1</sup> The Federal Department of Justice and Police (the Department) shall decide on cases under Article 1 letter *a*.[^46] The decision of the Department may be requested within 30 days of receiving written notification of the final ruling.[^47]
+<sup>1</sup> The Federal Department of Justice and Police (the Department) shall decide on cases under Article 1 letter *a*.[^50] The decision of the Department may be requested within 30 days of receiving written notification of the final ruling.[^51]
 
 <sup>2</sup> The Federal Office shall receive the requests from abroad and file Swiss requests. It shall handle extradition requests and arrange for requests for other assistance, transfer of proceedings and execution of criminal judgments to be examined by the appropriate cantonal or federal authorities if their execution is not obviously inadmissible.
 
@@ -357,9 +372,9 @@ It shall decide:
 
 <sup>4</sup> It may transfer the conduct of proceedings wholly or partly to the federal authority which would be competent to prosecute the offence if it had been committed in Switzerland.
 
-<sup>5</sup> It may also decide on the admissibility of assistance and allow its execution in accordance with Article 79 letter *a*.[^48]
+<sup>5</sup> It may also decide on the admissibility of assistance and allow its execution in accordance with Article 79 letter *a*.[^52]
 
-###### Art. 17a[^49] Obligation of promptness
+###### Art. 17a[^53] Obligation of promptness
 
 <sup>1</sup> The competent authority shall execute requests promptly. It shall decide without delay.
 
@@ -367,7 +382,7 @@ It shall decide:
 
 <sup>3</sup> When the competent authority, without reason, refuses to or delays in issuing a ruling, its conduct shall be regarded as equivalent to a negative decision subject to appeal.
 
-###### Art. 18[^50] Provisional measures
+###### Art. 18[^54] Provisional measures
 
 <sup>1</sup> At the express request of another State, provisional measures may be taken by the competent authority to preserve the existing situation, to safeguard threatened legal interests or to protect jeopardised evidence unless the proceedings under this Act clearly appear to be inadmissible or inappropriate.
 
@@ -375,7 +390,7 @@ It shall decide:
 
 <sup>3</sup> Appeals filed against rulings based on this Article do not have suspensive effect.
 
-###### Art. 18a[^51] Surveillance of postal and telecommunications traffic
+###### Art. 18a[^55] Surveillance of postal and telecommunications traffic
 
 <sup>1</sup> In extradition cases, the Federal Office may, at the express request of another State order the surveillance of postal and telecommunications traffic in order to establish the whereabouts of the defendant.
 
@@ -393,16 +408,16 @@ The surveillance order must be submitted to the following authorities for approv
 - a. by the federal authorities: the federal compulsory measures court;
 - b. by the cantonal authorities: the cantonal compulsory measures court.
 
-<sup>4</sup> The requirements for surveillance and the procedure shall otherwise be governed by Articles 269–279 CrimPC[^52] and the Federal Act of 6 October 2000[^53] on the Surveillance of Postal and Telecommunications Traffic.
+<sup>4</sup> The requirements for surveillance and the procedure shall otherwise be governed by Articles 269–279 CrimPC[^56] and the Federal Act of 6 October 2000[^57] on the Surveillance of Postal and Telecommunications Traffic.
 
-###### Art. 18b[^54] Electronic communications traffic data
+###### Art. 18b[^58] Electronic communications traffic data
 
 <sup>1</sup>
 
 The federal or cantonal authority dealing with a request for mutual assistance may order the transmission of electronic communications traffic data to another State before conclusion of the mutual assistance proceedings if:
 
 - a. provisional measures indicate that the communication that is the subject of the request originated abroad; or
-- b. the data was acquired by the executing authority based on an order for authorised real-time surveillance (Art. 269–281 CrimPC[^55]).
+- b. the data was acquired by the executing authority based on an order for authorised real-time surveillance (Art. 269–281 CrimPC[^59]).
 
 <sup>2</sup> The data may not be used in evidence before the ruling on granting and the extent of mutual assistance is legally binding.
 
@@ -418,12 +433,12 @@ If the defendant is abroad and if, according to the laws of the State to which t
 
 At the request of the Federal Office, the competent authority may temporarily suspend criminal proceedings or the execution of a sentence against a defendant abroad for another offence if:
 
-- a. the sentence imposed in Switzerland is not of great importance in comparison to the one likely to be imposed abroad or
+- a. the sentence imposed in Switzerland is not of great importance in comparison to the one likely to be imposed abroad; or
 - b. execution of the sentence in Switzerland does not seem appropriate.
 
 <sup>2</sup> On conclusion of the criminal proceedings abroad, the Swiss authority shall decide whether or not to resume the suspended proceedings or the execution of the penalty.
 
-###### Art. 20a[^56] Transit
+###### Art. 20a[^60] Transit
 
 <sup>1</sup> In the interest of proceedings carried out in another State and permitted under this Act, the Federal Office may permit transit through Swiss territory and approve the measures required therefor on submission of a request by the State concerned or a third State without hearing the person concerned. There is no right of appeal against the decision and ancillary measures. They shall be notified only to the requesting State.
 
@@ -444,48 +459,48 @@ No approval shall be required if the detained person is to be transported by air
 
 <sup>2</sup> Other persons who are affected by the mutual assistance measures or who, as injured parties, are present at enquiries, may, if the safeguarding of their interests so requires, be assisted by a legal adviser while mutual assistance measures are being carried out and, provided the object of the investigation is not prejudiced, be represented by him.
 
-<sup>3</sup> Persons who are the subject of foreign criminal proceedings may challenge rulings only if they are personally and directly affected by a mutual assistance measure and if they have an interest worthy of legal protection in the measure being revoked or changed.[^57]
+<sup>3</sup> Persons who are the subject of foreign criminal proceedings may challenge rulings only if they are personally and directly affected by a mutual assistance measure and if they have an interest worthy of legal protection in the measure being revoked or changed.[^61]
 
 <sup>4</sup>
 
 Appeals filed against a decision made in application of this Act shall not have a suspensive effect. This rule does not apply to appeals directed against a decision:
 
 - a. granting extradition; or
-- b. authorising the transmission abroad of classified information or the handing over of objects or assets.[^58]
+- b. authorising the transmission abroad of classified information or the handing over of objects or assets.[^62]
 
-###### Art. 22[^59] Notice regarding appellate remedies
+###### Art. 22[^63] Notice regarding appellate remedies
 
 Rulings and decisions issued by federal and cantonal authorities must give notice of the possible appellate remedies, the appellate authority and the deadline for filing an appeal.
 
-###### Art. 23[^60]
+###### Art. 23[^64]
 
-###### Art. 24[^61]
+###### Art. 24[^65]
 
-###### Art. 25 Appeal[^62]
+###### Art. 25 Appeal[^66]
 
-<sup>1</sup> First instance rulings by cantonal and federal authorities are subject to an appeal directly to the Appeals Chamber of the Federal Criminal Court unless this Act stipulates otherwise.[^63]
+<sup>1</sup> First instance rulings by cantonal and federal authorities are subject to an appeal directly to the Appeals Chamber of the Federal Criminal Court unless this Act stipulates otherwise.[^67]
 
-<sup>2</sup> An appeal against a Swiss request to another State is only admissible if that State is requested to assume responsibility for the criminal proceedings or the execution of a criminal judgment. In this case, only defendants who are habitually resident in Switzerland are entitled to appeal.[^64]
+<sup>2</sup> An appeal against a Swiss request to another State is only admissible if that State is requested to assume responsibility for the criminal proceedings or the execution of a criminal judgment. In this case, only defendants who are habitually resident in Switzerland are entitled to appeal.[^68]
 
-<sup>2bis</sup> An appeal against a Swiss request for transferring responsibility for the execution of a criminal judgment in connection with a transfer under Article 101 paragraph 2 is admissible.[^65]
+<sup>2bis</sup> An appeal against a Swiss request for transferring responsibility for the execution of a criminal judgment in connection with a transfer under Article 101 paragraph 2 is admissible.[^69]
 
-<sup>3</sup> The Federal Office may appeal against rulings by cantonal authorities as well as against decisions by the Federal Criminal Court. The cantonal authority is entitled to appeal against the decision of the Federal Office not to make a request.[^66]
+<sup>3</sup> The Federal Office may appeal against rulings by cantonal authorities as well as against decisions by the Federal Criminal Court. The cantonal authority is entitled to appeal against the decision of the Federal Office not to make a request.[^70]
 
 <sup>4</sup> An appeal may also be filed against the inadmissible or obviously improper application of foreign law.
 
-<sup>5</sup> …[^67]
+<sup>5</sup> …[^71]
 
-<sup>6</sup> The Appeals Chamber of the Federal Criminal Court is not bound by the applications made by the parties.[^68]
+<sup>6</sup> The Appeals Chamber of the Federal Criminal Court is not bound by the applications made by the parties.[^72]
 
-###### Art. 26[^69] Administrative appeal
+###### Art. 26[^73] Administrative appeal
 
-Rulings made by the Department under Article 17 paragraph 1 shall be subject to appeal to the Federal Council. …[^70]
+Rulings made by the Department under Article 17 paragraph 1 shall be subject to appeal to the Federal Council. …[^74]
 
 ## Chapter 4 International Procedure
 
 ###### Art. 27 General rules for requests
 
-<sup>1</sup> Articles 27 to 31 apply to all procedures under this Act subject to the special rules of procedure provided for in the other parts of this Act.[^71]
+<sup>1</sup> Articles 27 to 31 apply to all procedures under this Act subject to the special rules of procedure provided for in the other parts of this Act.[^75]
 
 <sup>2</sup> Foreign requests shall be addressed directly to the Federal Office.
 
@@ -513,7 +528,7 @@ The following information must be provided in a request:
 To permit the legal assessment of the offence, the following shall be added:
 
 - a. a summary of the relevant allegations, except in the case of requests for service;
-- b.[^72] the wording of the regulations applicable at the place where the offence was committed, except for requests for assistance in accordance with Part Three of this Act.
+- b.[^76] the wording of the regulations applicable at the place where the offence was committed, except for requests for assistance in accordance with Part Three of this Act.
 
 <sup>4</sup> Foreign official records need not be legalised.
 
@@ -557,11 +572,11 @@ Foreign nationals may be surrendered to another State for prosecution or enforce
 
 ###### Art. 33 Persons under 20 years of age
 
-<sup>1</sup> Children and juveniles as defined in the Swiss Criminal Code[^73] whose extradition is requested shall, if possible, be repatriated by the juvenile authorities. The same applies to persons between the ages of 18 and 20 if extradition could endanger their mental development or social rehabilitation.
+<sup>1</sup> Children and juveniles as defined in the Swiss Criminal Code[^77] whose extradition is requested shall, if possible, be repatriated by the juvenile authorities. The same applies to persons between the ages of 18 and 20 if extradition could endanger their mental development or social rehabilitation.
 
 <sup>2</sup> Repatriation shall have the effects of an extradition.
 
-###### Art. 34[^74]
+###### Art. 34[^78]
 
 ###### Art. 35 Extraditable offences
 
@@ -577,7 +592,7 @@ Extradition is permitted if, according to the documents supporting the request, 
 In determining whether an act is an offence under Swiss law, the following are not considered:
 
 - a. its specific degrees of guilt and conditions for criminal liability;
-- b. the conditions relating to the personal and time-related application of the Swiss Criminal Code[^75] and the Swiss Military Criminal Code of 13 June 1927[^76] with regard to the criminal provisions on genocide, crimes against humanity and war crimes.[^77]
+- b. the conditions relating to the personal and time-related application of the Swiss Criminal Code[^79] and the Swiss Military Criminal Code of 13 June 1927[^80] with regard to the criminal provisions on genocide, crimes against humanity and war crimes.[^81]
 
 ###### Art. 36 Special cases
 
@@ -589,9 +604,9 @@ In determining whether an act is an offence under Swiss law, the following are n
 
 <sup>1</sup> Extradition may be denied if Switzerland can assume responsibility for the prosecution of the offence or the execution of the foreign criminal judgment and if this appears to be appropriate with regard to the social rehabilitation of the defendant.
 
-<sup>2</sup> Extradition shall be denied if the request is based on a verdict issued in the absence of the defendant and if the minimum rights of the defence to which a defendant is recognised to be entitled were not respected in the proceedings preceding the verdict; this rule does not apply if the requesting State gives sufficient assurances to guarantee the defendant the right to new court proceedings where the rights of the defence are respected.[^78]
+<sup>2</sup> Extradition shall be denied if the request is based on a verdict issued in the absence of the defendant and if the minimum rights of the defence to which a defendant is recognised to be entitled were not respected in the proceedings preceding the verdict; this rule does not apply if the requesting State gives sufficient assurances to guarantee the defendant the right to new court proceedings where the rights of the defence are respected.[^82]
 
-<sup>3</sup> Extradition shall also be denied if the requesting State fails to guarantee that the defendant will not be sentenced to death, that an already pronounced death penalty will not be carried out, or that he will not be subjected to treatment that will impair his physical integrity.[^79]
+<sup>3</sup> Extradition shall also be denied if the requesting State fails to guarantee that the defendant will not be sentenced to death, that an already pronounced death penalty will not be carried out, or that he will not be subjected to treatment that will impair his physical integrity.[^83]
 
 ###### Art. 38 Conditions
 
@@ -600,8 +615,8 @@ In determining whether an act is an offence under Swiss law, the following are n
 The defendant may be extradited only on condition that the requesting State:
 
 - a. neither prosecutes nor sentences nor re-extradites him to a third State for any offence committed prior to his extradition and for which extradition was not granted;
-- b.[^80] does not deprive him of his liberty on any other ground that existed before his extradition;
-- c.[^81] does not bring him before an extraordinary court; and moreover
+- b.[^84] does not deprive him of his liberty on any other ground that existed before his extradition;
+- c.[^85] does not bring him before an extraordinary court; and moreover
 - d. sends the Swiss authorities, at their request, an officially certified copy of the decision which concludes the criminal proceedings.
 
 <sup>2</sup>
@@ -612,7 +627,7 @@ The conditions of paragraph 1 letters a and b no longer apply if:
 - b.
   the person extradited:
   - 1. in spite of being advised of the consequences has not left the territory of the requesting State within forty-five days of his conditional or final release despite having the opportunity to do so, or if, after leaving that territory, he has returned, or
-  - 2. has been returned by a third State.[^82]
+  - 2. has been returned by a third State.[^86]
 
 ###### Art. 39 Extension
 
@@ -647,7 +662,7 @@ The Federal Office shall decide whether and under what conditions it will consid
 
 ###### Art. 44 Arrest
 
-Foreign nationals may be arrested with a view to extradition on the basis of a request by an Interpol National Central Bureau or the Ministry of Justice of another State or on the basis of an international alert in a police search system.[^83] Article 52 paragraphs 1 and 2 apply by analogy.
+Foreign nationals may be arrested with a view to extradition on the basis of a request by an Interpol National Central Bureau or the Ministry of Justice of another State or on the basis of an international alert in a police search system.[^87] Article 52 paragraphs 1 and 2 apply by analogy.
 
 ###### Art. 45 Seizure of objects
 
@@ -669,7 +684,7 @@ Foreign nationals may be arrested with a view to extradition on the basis of a r
 
 The Federal Office shall issue an arrest warrant with a view to extradition. It may decline to do so, especially if the defendant:
 
-- a. will probably not elude extradition and will not endanger the criminal investigation or
+- a. will probably not elude extradition and will not endanger the criminal investigation; or
 - b. can prove without delay that he was not at the place of the offence when it was committed.
 
 <sup>2</sup> If the defendant is unfit to remain in detention or if there are other valid reasons, the Federal Office may order measures other than detention to ensure his presence.
@@ -687,25 +702,25 @@ Rulings under Article 47 shall contain:
 - c. the confirmation that extradition will be requested;
 - d. the notice regarding the right of appeal under paragraph 2 and the right to appoint a legal adviser.
 
-<sup>2</sup> An appeal against these rulings may be filed with the Appeals Chamber of the Federal Criminal Court within ten days of the serving of the written arrest warrant with a view to extradition. Articles 379–397 CrimPC[^84] apply by analogy to the appeal procedure.[^85]
+<sup>2</sup> An appeal against these rulings may be filed with the Appeals Chamber of the Federal Criminal Court within ten days of the serving of the written arrest warrant with a view to extradition. Articles 379–397 CrimPC[^88] apply by analogy to the appeal procedure.[^89]
 
 ###### Art. 49 Execution
 
 <sup>1</sup> The execution of rulings under Article 47 is a matter for the cantonal authorities.
 
-<sup>2</sup> The arrest warrant with a view to extradition may not be executed while the defendant is held in detention awaiting trial or is serving a sentence.[^86]
+<sup>2</sup> The arrest warrant with a view to extradition may not be executed while the defendant is held in detention awaiting trial or is serving a sentence.[^90]
 
 <sup>3</sup> The defendant may neither be released nor deported from Switzerland without the consent of the Federal Office.
 
 ###### Art. 50 Release from detention
 
-<sup>1</sup> The Federal Office shall order the release of the person concerned from detention 18 days after arrest if the request for extradition and the documents supporting it have not been received.[^87] This period may be extended for special cause by up to 40 days.
+<sup>1</sup> The Federal Office shall order the release of the person concerned from detention 18 days after arrest if the request for extradition and the documents supporting it have not been received.[^91] This period may be extended for special cause by up to 40 days.
 
 <sup>2</sup> If the defendant is already detained, the period shall start when he is detained with a view to extradition.
 
 <sup>3</sup> By way of exception, the person concerned may be released from detention with a view to extradition at any stage of the proceedings if this is appropriate in the circumstances. The defendant may lodge a petition for release at any time.
 
-<sup>4</sup> In addition, Articles 238–240 CrimPC[^88] apply by analogy to release from detention.[^89]
+<sup>4</sup> In addition, Articles 238–240 CrimPC[^92] apply by analogy to release from detention.[^93]
 
 ###### Art. 51 Continuation and renewal of detention
 
@@ -717,7 +732,7 @@ Rulings under Article 47 shall contain:
 
 ###### Art. 52 Right to be heard
 
-<sup>1</sup> The request and the documents supporting it shall be submitted to the defendant and to his legal adviser. When formally presenting the defendant with the arrest warrant with a view to extradition, the cantonal authority shall ascertain if the defendant is identical with the person mentioned in the request. It shall explain to him the conditions of extradition and of simplified extradition and advise him of the right to appeal, to appoint a legal adviser or to have a legal adviser officially appointed.[^90]
+<sup>1</sup> The request and the documents supporting it shall be submitted to the defendant and to his legal adviser. When formally presenting the defendant with the arrest warrant with a view to extradition, the cantonal authority shall ascertain if the defendant is identical with the person mentioned in the request. It shall explain to him the conditions of extradition and of simplified extradition and advise him of the right to appeal, to appoint a legal adviser or to have a legal adviser officially appointed.[^94]
 
 <sup>2</sup> The defendant shall be questioned briefly about his personal circumstances, and especially his nationality and relationship with the requesting State, and asked if and for what reasons he raises objections to the arrest warrant or his extradition. His legal adviser may assist in this hearing.
 
@@ -729,7 +744,7 @@ Rulings under Article 47 shall contain:
 
 <sup>2</sup> Extradition shall be denied in clear cases. In other cases, the exculpatory evidence shall be submitted to the requesting State which shall be asked to declare within a short time whether it wishes to continue with its request.
 
-###### Art. 54[^91] Simplified extradition
+###### Art. 54[^95] Simplified extradition
 
 <sup>1</sup> If the defendant places on the record before a judicial authority that he waives the requirement of extradition proceedings, the Federal Office shall order his surrender unless there are special considerations prohibiting it.
 
@@ -741,15 +756,15 @@ Rulings under Article 47 shall contain:
 
 ###### Art. 55 Competence
 
-<sup>1</sup> After setting the defendant and the third party objecting to the handing over of objects an appropriate deadline for stating their position, the Federal Office shall rule on the extradition of the defendant and the handing over of objects and assets seized.[^92]
+<sup>1</sup> After setting the defendant and the third party objecting to the handing over of objects an appropriate deadline for stating their position, the Federal Office shall rule on the extradition of the defendant and the handing over of objects and assets seized.[^96]
 
-<sup>2</sup> If the defendant claims that he is being charged with a political offence or if the investigation reveals serious grounds to believe that the offence is of a political nature, the Appeals Chamber of the Federal Criminal Court shall decide the case.[^93] The Federal Office shall send the file to this Court, together with its proposal. The defendant shall be given the opportunity to state his position.
+<sup>2</sup> If the defendant claims that he is being charged with a political offence or if the investigation reveals serious grounds to believe that the offence is of a political nature, the Appeals Chamber of the Federal Criminal Court shall decide the case.[^97] The Federal Office shall send the file to this Court, together with its proposal. The defendant shall be given the opportunity to state his position.
 
-<sup>3</sup> The procedure for an appeal under Article 25 applies by analogy.[^94]
+<sup>3</sup> The procedure for an appeal under Article 25 applies by analogy.[^98]
 
-###### Art. 55a[^95] Coordination with asylum proceedings
+###### Art. 55a[^99] Coordination with asylum proceedings
 
-If the defendant has applied for asylum under the Asylum Act of 26 June 1998[^96], the Federal Office and the appellate authority shall consult the files from the asylum proceedings when deciding on extradition.
+If the defendant has applied for asylum under the Asylum Act of 26 June 1998[^100], the Federal Office and the appellate authority shall consult the files from the asylum proceedings when deciding on extradition.
 
 ### Section 6 Execution
 
@@ -759,7 +774,7 @@ If the defendant has applied for asylum under the Asylum Act of 26 June 1998[^96
 
 Extradition may be executed if the defendant:
 
-- a. expressly requests his own immediate extradition or
+- a. expressly requests his own immediate extradition; or
 - b. does not give notice within five days of the issue of the ruling that he will file an appeal.
 
 <sup>2</sup> If extradition is refused, the Federal Office shall release the person concerned from detention with a view to extradition.
@@ -778,10 +793,10 @@ Extradition may be executed if the defendant:
 
 However, provisional surrender of the defendant may be granted if:
 
-- a. this will not be prejudicial to the Swiss criminal proceedings and
+- a. this will not be prejudicial to the Swiss criminal proceedings; and
 - b. the requesting State has guaranteed to keep the defendant in custody during his stay in that State and will return him regardless of his nationality.
 
-###### Art. 59[^97] Handing over of objects and assets
+###### Art. 59[^101] Handing over of objects and assets
 
 <sup>1</sup>
 
@@ -820,7 +835,7 @@ If a person entitled to the objects or assets makes a claim under paragraph 4, t
 
 <sup>7</sup> The handing over of objects and assets is not dependent on the execution of the extradition of the defendant.
 
-<sup>8</sup> Objects and assets in accordance with paragraph 1 letter b to which Switzerland is entitled according to an asset-sharing agreement based on the Federal Act of 19 March 2004[^98] on the Division of Forfeited Assets are not handed over.[^99]
+<sup>8</sup> Objects and assets in accordance with paragraph 1 letter b to which Switzerland is entitled according to an asset-sharing agreement based on the Federal Act of 19 March 2004[^102] on the Division of Forfeited Assets are not handed over.[^103]
 
 ###### Art. 60 Fiscal lien
 
@@ -846,7 +861,7 @@ If the requesting State does not take the necessary steps to take over the perso
 
 ###### Art. 63 Principle
 
-<sup>1</sup> Mutual assistance within the meaning of Part Three of this Act shall comprise the transmission of information, as well as procedural acts and other official acts permitted under Swiss law provided these acts appear to be necessary for proceedings carried out abroad in criminal matters or serve to retrieve the proceeds of the offence.[^100]
+<sup>1</sup> Mutual assistance within the meaning of Part Three of this Act shall comprise the transmission of information, as well as procedural acts and other official acts permitted under Swiss law provided these acts appear to be necessary for proceedings carried out abroad in criminal matters or serve to retrieve the proceeds of the offence.[^104]
 
 <sup>2</sup>
 
@@ -855,7 +870,7 @@ Mutual assistance measures shall include in particular:
 - a. the service of documents;
 - b. obtaining evidence, and in particular searching persons and rooms, seizure, orders to produce, expert opinions, conducting hearings and confrontations of persons;
 - c. production of documents and papers;
-- d. handing over of objects or assets with a view to forfeiture or for restitution to the entitled person.[^101]
+- d. handing over of objects or assets with a view to forfeiture or for restitution to the entitled person.[^105]
 
 <sup>3</sup>
 
@@ -864,7 +879,7 @@ The following shall, in particular, be considered proceedings carried out in cri
 - a. prosecution of criminal offences as provided for in Article 1 paragraph 3;
 - b. administrative measures against an offender;
 - c. execution of criminal judgments and pardons;
-- d. compensation for unjustified detention.[^102]
+- d. compensation for unjustified detention.[^106]
 
 <sup>4</sup> Assistance may also be granted to the European Court of Human Rights and to the European Commission on Human Rights in proceedings regarding the safeguarding of human rights and fundamental freedoms.
 
@@ -879,9 +894,9 @@ The following shall, in particular, be considered proceedings carried out in cri
 If the offence prosecuted abroad is not an offence in Switzerland, measures under Article 63 which require the use of procedural compulsion shall be allowed for:
 
 - a. the exoneration of a defendant;
-- b.[^103] the prosecution of offences involving sexual acts with minors.[^104]
+- b.[^107] the prosecution of offences involving sexual acts with minors.[^108]
 
-###### Art. 65[^105] Application of foreign law
+###### Art. 65[^109] Application of foreign law
 
 <sup>1</sup>
 
@@ -894,7 +909,7 @@ At the express request of the foreign State:
 
 <sup>3</sup> A person may also refuse to testify provided the law of the requesting State so provides or if the fact of testifying may cause criminal or disciplinary sanctions to be imposed under the laws of that State or of the State where the examined person lives.
 
-###### Art. 65a[^106] Presence of persons participating in proceedings abroad
+###### Art. 65a[^110] Presence of persons participating in proceedings abroad
 
 <sup>1</sup> When the requesting State, based on its law, so requests, persons who are participating in proceedings abroad may be authorised to attend mutual assistance proceedings and to have access to the files.
 
@@ -902,13 +917,13 @@ At the express request of the foreign State:
 
 <sup>3</sup> Their presence may not lead to their obtaining access to information within the scope of secrecy before the appropriate authority has decided whether, and to what extent, assistance may be granted.
 
-###### Art. 66 Principle of «Ne bis in idem»[^107]
+###### Art. 66 Principle of «Ne bis in idem»[^111]
 
 <sup>1</sup> Assistance may be denied if the defendant resides in Switzerland and proceedings are already pending here regarding the offence to which the request relates.
 
-<sup>2</sup> However, assistance may be granted if the proceedings carried out abroad are not directed solely against the defendant who is residing in Switzerland, or if the execution of the request serves to exonerate him.[^108]
+<sup>2</sup> However, assistance may be granted if the proceedings carried out abroad are not directed solely against the defendant who is residing in Switzerland, or if the execution of the request serves to exonerate him.[^112]
 
-###### Art. 67[^109] Principle of speciality
+###### Art. 67[^113] Principle of speciality
 
 <sup>1</sup> Information and documents obtained through mutual assistance may not be used for investigative purposes or as evidence in the requesting State in any proceedings relating to an offence for which assistance is not admissible.
 
@@ -921,7 +936,7 @@ Any further use shall be subject to approval by the Federal Office. This approva
 
 <sup>3</sup> Presence at the mutual assistance proceedings and access to the files shall be permitted under the same conditions (Art. 65*a* para.1).
 
-###### Art. 67a[^110] Spontaneous transmission of information and evidence
+###### Art. 67a[^114] Spontaneous transmission of information and evidence
 
 <sup>1</sup>
 
@@ -964,7 +979,7 @@ An authority prosecuting offences may, without being requested to do so, transmi
 
 <sup>2</sup> Persons who are not indicted abroad and Swiss citizens may be transferred only with their written consent. This is not necessary if the transfer is required for the execution of a Swiss request or for confrontation with other persons abroad.
 
-###### Art. 71[^111]
+###### Art. 71[^115]
 
 ###### Art. 72 Maintaining of custody
 
@@ -982,7 +997,7 @@ An authority prosecuting offences may, without being requested to do so, transmi
 
 <sup>3</sup> The safe conduct provided for in paragraph 1 shall cease when this person leaves Switzerland but at the latest three days after he is permitted to leave by the summoning authorities.
 
-###### Art. 74[^112] Handing over of evidence
+###### Art. 74[^116] Handing over of evidence
 
 <sup>1</sup> On request, objects, documents or assets seized as evidence as well as records and decisions shall be made available to the competent foreign authority after conclusion of the mutual assistance proceedings (Art. 80*d*).
 
@@ -992,7 +1007,7 @@ An authority prosecuting offences may, without being requested to do so, transmi
 
 <sup>4</sup> Article 60 applies to fiscal liens.
 
-###### Art. 74a[^113] Handing over of objects or assets for the purpose of forfeiture or return
+###### Art. 74a[^117] Handing over of objects or assets for the purpose of forfeiture or return
 
 <sup>1</sup> On request, objects or assets subject to a precautionary seizure may be handed over to the competent foreign authority after conclusion of the mutual assistance proceedings (Art. 80*d*) for the purpose of forfeiture or return to the person entitled.
 
@@ -1025,7 +1040,7 @@ Whenever a person claims to have rights over the objects or assets under paragra
 
 <sup>6</sup> Article 60 applies to fiscal liens.
 
-<sup>7</sup> Objects and assets to which Switzerland is entitled according to an asset sharing agreement based on the Federal Act of 19 March 2004[^114] on the Division of Forfeited Assets shall not be handed over in accordance with paragraph 1.[^115]
+<sup>7</sup> Objects and assets to which Switzerland is entitled according to an asset sharing agreement based on the Federal Act of 19 March 2004[^118] on the Division of Forfeited Assets shall not be handed over in accordance with paragraph 1.[^119]
 
 ## Chapter 2 Procedure
 
@@ -1037,9 +1052,9 @@ Whenever a person claims to have rights over the objects or assets under paragra
 
 <sup>2</sup> Swiss authorities may also accept requests for the execution of procedural acts from the parties authorised to make them if those acts are incumbent upon the parties under the laws of the requesting State.
 
-<sup>3</sup> The Federal Office shall make requests for mutual assistance that is needed outside criminal proceedings.[^116]
+<sup>3</sup> The Federal Office shall make requests for mutual assistance that is needed outside criminal proceedings.[^120]
 
-###### Art. 75a[^117] Police requests
+###### Art. 75a[^121] Police requests
 
 <sup>1</sup> The commissioners of police of the Confederation and of the cantons may make a request under Article 63 on their own behalf and may grant such requests emanating from foreign authorities.
 
@@ -1059,13 +1074,13 @@ In addition to the information and documents required by Article 28, the followi
 - b. with requests for transit: one of the documents listed in Article 41;
 - c. with requests for search of persons or rooms, for seizure or handing over of objects: confirmation that these measures are permitted in the requesting State.
 
-###### Art. 77 Way of transmission[^118]
+###### Art. 77 Way of transmission[^122]
 
 <sup>1</sup> Foreign requests shall be addressed to the appropriate cantonal authority through the intermediary of the Federal Office.
 
-<sup>2</sup> Requests for extracts from the Register of Convictions or for determining the identity of a person shall be addressed to the Federal Office[^119].
+<sup>2</sup> Requests for extracts from the Register of Convictions or for determining the identity of a person shall be addressed to the Federal Office[^123].
 
-### Section 2[^120] Treatment of the Request
+### Section 2[^124] Treatment of the Request
 
 ###### Art. 78 Receipt and transmission
 
@@ -1081,7 +1096,7 @@ In addition to the information and documents required by Article 28, the followi
 
 ###### Art. 79 Delegation of execution
 
-<sup>1</sup> If the execution of the request necessitates investigations in more than one canton or if it also concerns a federal authority, the Federal Office may entrust a single authority with its execution. Articles 44–47, 52 and 53 CrimPC[^121] apply by analogy.[^122]
+<sup>1</sup> If the execution of the request necessitates investigations in more than one canton or if it also concerns a federal authority, the Federal Office may entrust a single authority with its execution. Articles 44–47, 52 and 53 CrimPC[^125] apply by analogy.[^126]
 
 <sup>2</sup> The Federal Office may delegate all or part of the execution of a request to the federal authority which would be competent if the offence had been committed in Switzerland.
 
@@ -1137,9 +1152,9 @@ The rights provided for in paragraph 1 may be limited only:
 
 When the executing authority determines that the request is completely or partially executed, it shall issue a ruling giving reasons on whether mutual assistance is granted and to what extent.
 
-### Section 3[^123] Appeal
+### Section 3[^127] Appeal
 
-###### Art. 80e[^124] Appeal against the ruling of the executing authority
+###### Art. 80e[^128] Appeal against the ruling of the executing authority
 
 <sup>1</sup> The ruling of the executing cantonal or federal authority on the conclusion of the mutual assistance proceedings together with the preceding interim rulings shall be subject to appeal to the Appeals Chamber of the Federal Criminal Court.
 
@@ -1152,7 +1167,7 @@ Interim rulings preceding the final ruling may be appealed against separately pr
 
 <sup>3</sup> Article 80*l* paragraphs 2 and 3 applies by analogy.
 
-###### Art. 80fand 80g[^125]
+###### Art. 80fand 80g[^129]
 
 ###### Art. 80h Right of appeal
 
@@ -1170,7 +1185,7 @@ The appeal may be filed to challenge:
 - a. a violation of federal law, including excessive use or abuse of discretion;
 - b. the inadmissible or manifestly incorrect application of foreign law in the cases under Article 65.
 
-<sup>2</sup> ...[^126]
+<sup>2</sup> ...[^130]
 
 ###### Art. 80k Deadline for appeal
 
@@ -1178,13 +1193,13 @@ The deadline for appeal against the final ruling shall be 30 days, or ten days i
 
 ###### Art. 80l Suspensive effect
 
-<sup>1</sup> Only appeals against the final ruling or any other ruling authorising the transmission of classified information or the handing over of objects or assets to a foreign State shall have suspensive effect.[^127]
+<sup>1</sup> Only appeals against the final ruling or any other ruling authorising the transmission of classified information or the handing over of objects or assets to a foreign State shall have suspensive effect.[^131]
 
 <sup>2</sup> An interim ruling preceding the final ruling may be executed immediately.
 
-<sup>3</sup> The Appeals Chamber of the Federal Criminal Court may grant suspensive effect to an interim ruling in accordance with paragraph 2 if the person entitled shows probable cause that immediate and irreparable prejudice as defined in Article 80*e*, paragraph 2 may result.[^128]
+<sup>3</sup> The Appeals Chamber of the Federal Criminal Court may grant suspensive effect to an interim ruling in accordance with paragraph 2 if the person entitled shows probable cause that immediate and irreparable prejudice as defined in Article 80*e*, paragraph 2 may result.[^132]
 
-### Section 4[^129] Special Provisions
+### Section 4[^133] Special Provisions
 
 ###### Art. 80m Notification of rulings
 
@@ -1199,7 +1214,7 @@ The executing authority and the appellate authority shall give notice of their r
 
 ###### Art. 80n Right to inform
 
-<sup>1</sup> Holders of documents have the right to inform their clients of the existence of the request and of all the facts relating thereto unless the competent authority has, as an exception, expressly prohibited this and made reference to Article 292 of the Swiss Criminal Code[^130] and the penalties that it carries.
+<sup>1</sup> Holders of documents have the right to inform their clients of the existence of the request and of all the facts relating thereto unless the competent authority has, as an exception, expressly prohibited this and made reference to Article 292 of the Swiss Criminal Code[^134] and the penalties that it carries.
 
 <sup>2</sup> The person entitled who intervenes in pending proceedings may no longer challenge rulings that have become legally enforceable.
 
@@ -1219,7 +1234,7 @@ The executing authority and the appellate authority shall give notice of their r
 
 <sup>3</sup> The Federal Office shall examine if the response of the requesting State satisfies the conditions set.
 
-<sup>4</sup> The ruling of the Federal Office is subject to an appeal to the Appeals Chamber of the Federal Criminal Court within ten days of its notice being given in writing. The decision of the Appeals Chamber is final.[^131]
+<sup>4</sup> The ruling of the Federal Office is subject to an appeal to the Appeals Chamber of the Federal Criminal Court within ten days of its notice being given in writing. The decision of the Appeals Chamber is final.[^135]
 
 ###### Art. 80q Costs
 
@@ -1228,7 +1243,7 @@ The requesting State shall be charged for:
 - a. the remuneration of experts;
 - b. the return of objects or assets for the purpose of restitution to the person entitled.
 
-###### Art. 8–84[^132]
+###### Art. 8–84[^136]
 
 # Part Four Transfer of Proceedings
 
@@ -1243,12 +1258,12 @@ The requesting State shall be charged for:
 At the request of the State in which the offence was committed, Switzerland may prosecute on its behalf an offence committed abroad if:
 
 - a. extradition is not permitted;
-- b. the defendant has to face charges in Switzerland for other more serious offences and
+- b. the defendant has to face charges in Switzerland for other more serious offences; and
 - c. it is guaranteed that the requesting State will not prosecute him for the same offence after acquittal or completing a sentence in Switzerland.
 
 <sup>2</sup> A foreign national who is habitually resident in Switzerland may also be prosecuted in Switzerland if his extradition cannot be justified and prosecution in Switzerland seems appropriate with regard to his personal situation and social rehabilitation.
 
-<sup>3</sup> These provisions do not apply if the offence is subject to Swiss jurisdiction on the basis of another provision.[^133]
+<sup>3</sup> These provisions do not apply if the offence is subject to Swiss jurisdiction on the basis of another provision.[^137]
 
 ###### Art. 86 Applicable law
 
@@ -1258,13 +1273,13 @@ At the request of the State in which the offence was committed, Switzerland may 
 
 <sup>3</sup> Proceedings in the absence of the defendant are not permitted.
 
-###### Art. 87[^134] Jurisdiction
+###### Art. 87[^138] Jurisdiction
 
-If Swiss jurisdiction is not yet established, it shall be determined in accordance with Article 32 CrimPC[^135].
+If Swiss jurisdiction is not yet established, it shall be determined in accordance with Article 32 CrimPC[^139].
 
 ### Section 2 Transfer to Foreign States
 
-###### Art. 88[^136] Conditions
+###### Art. 88[^140] Conditions
 
 Another State may be requested to prosecute an offence subject to Swiss jurisdiction if its laws allow the prosecution and judicial punishment of the offence and if:
 
@@ -1277,10 +1292,10 @@ Another State may be requested to prosecute an offence subject to Swiss jurisdic
 
 If another State prosecutes the offence, the Swiss authorities may not take further measures against the defendant for the same offence:
 
-- a. unless the requested State has given notice that it is not in a position to conclude the prosecution, or
+- a. unless the requested State has given notice that it is not in a position to conclude the prosecution; or
 - b. if, according to the decision made in the requested State, the conditions of Article 5 letter a or b are met.
 
-<sup>2</sup> The effect of the time limitation provisions under Swiss law is suspended provided the proceedings including enforcement of the sentence are ongoing in the requested State.[^137]
+<sup>2</sup> The effect of the time limitation provisions under Swiss law is suspended provided the proceedings including enforcement of the sentence are ongoing in the requested State.[^141]
 
 <sup>3</sup> If the defendant was extradited to the requested State for other offences, this State need not observe the conditions of extradition in accordance with Article 38 provided it grants the request for prosecution.
 
@@ -1308,7 +1323,7 @@ Any investigative measure carried out by the authorities of the requesting State
 
 <sup>1</sup> The costs of the proceedings set by the requesting State shall be added to the costs of the proceedings in Switzerland and collected. They are not refunded to the requesting State.
 
-<sup>2</sup> The cantons shall have a right of disposal over any fines paid and, subject to the provisions of the Federal Act of 19 March 2004[^138] on the Division of Forfeited Assets, over forfeited objects.[^139]
+<sup>2</sup> The cantons shall have a right of disposal over any fines paid and, subject to the provisions of the Federal Act of 19 March 2004[^142] on the Division of Forfeited Assets, over forfeited objects.[^143]
 
 <sup>3</sup> The requested State shall be notified of the costs of the proceedings incurred in Switzerland if the requested State takes over the prosecution. Their reimbursement shall not be requested.
 
@@ -1325,12 +1340,12 @@ Any investigative measure carried out by the authorities of the requesting State
 Final and enforceable criminal judgments from another State may be enforced at that State's request if:
 
 - a. the convicted person is habitually resident in Switzerland or has to face charges here for a serious offence;
-- b. the subject of the conviction is an offence committed abroad which, if committed in Switzerland, would be punishable here, and
+- b. the subject of the conviction is an offence committed abroad which, if committed in Switzerland, would be punishable here; and
 - c. enforcement in Switzerland seems to be appropriate for one of the reasons specified in Article 85 paragraphs 1 and 2 or likely to be barred in the requesting State.
 
 <sup>2</sup> Sentences imposed abroad shall be executed provided they do not exceed the maximum penalty provided by Swiss law for a corresponding offence. Sentences that remain below the minimum penalty according to Swiss law may be executed.
 
-<sup>3</sup> …[^140]
+<sup>3</sup> …[^144]
 
 <sup>4</sup> Fines as well as costs arising from proceedings under Article 63 may also be enforced if the convicted person is habitually resident abroad but has assets at his disposal in Switzerland and if the requesting State grants reciprocity.
 
@@ -1340,8 +1355,8 @@ Final and enforceable criminal judgments from another State may be enforced at t
 
 The order permitting enforcement (exequatur) may not be issued if:
 
-- a.[^141] the conviction took place at a time when, under Swiss law, the prosecution would have been time barred;
-- b. the sentence would have been time barred under Swiss law if a Swiss authority had imposed it at the same time, or
+- a.[^145] the conviction took place at a time when, under Swiss law, the prosecution would have been time barred;
+- b. the sentence would have been time barred under Swiss law if a Swiss authority had imposed it at the same time; or
 - c. the offence is also subject to Swiss jurisdiction and no sentence could be imposed under Swiss law for other reasons.
 
 <sup>2</sup> Decisions on costs shall be declared enforceable only if the costs are to be paid to the State.
@@ -1350,7 +1365,7 @@ The order permitting enforcement (exequatur) may not be issued if:
 
 The court shall refuse to enforce in whole or in part if:
 
-- a. the convicted person has incurred a sentence involving deprivation of liberty in Switzerland for other offences and enforcement as requested would result in an obviously more severe punishment than if the offences taken as a whole were judged in Switzerland, or
+- a. the convicted person has incurred a sentence involving deprivation of liberty in Switzerland for other offences and enforcement as requested would result in an obviously more severe punishment than if the offences taken as a whole were judged in Switzerland; or
 - b. the execution of any of the accessory criminal measures in Switzerland is not permitted, or
 - c. it is of the opinion that the convicted person has good reason to oppose the enforcement of a judgment or penalty order that was issued in his absence and which is no longer subject to a right of objection or appeal under the law of the requesting State.
 
@@ -1378,14 +1393,14 @@ If Switzerland assumes responsibility for enforcement, no criminal proceedings a
 
 Another State may be requested to enforce a Swiss criminal judgment if:
 
-- a. it is certain to accept the binding force of the judgment in accordance with Article 97, and
+- a. it is certain to accept the binding force of the judgment in accordance with Article 97; and
 - b. the transfer of enforcement is likely to improve the prospects of the social rehabilitation of the convicted person or if Switzerland cannot obtain his extradition.
 
 ###### Art. 101 Conditions for transfer
 
 <sup>1</sup> The convicted person who is detained in Switzerland may only be transferred with a view to enforcement of the judgment under Article 100 if he agrees and if the requested State is expected to accept the conditions set by the Federal Office.
 
-<sup>2</sup> The convicted person may be transferred without his consent if an international agreement ratified by Switzerland so provides. In this case the conditions and effects of the transfer are regulated exclusively by the said international agreement.[^142]
+<sup>2</sup> The convicted person may be transferred without his consent if an international agreement ratified by Switzerland so provides. In this case the conditions and effects of the transfer are regulated exclusively by the said international agreement.[^146]
 
 ###### Art. 102 Effects of transfer
 
@@ -1415,9 +1430,9 @@ In addition to the documents specified in Article 28 paragraph 3, the following 
 
 ### Section 2 Procedure of Exequatur
 
-###### Art. 105[^143] Competent judge
+###### Art. 105[^147] Competent judge
 
-The competent court under Article 32 CrimPC[^144] shall inform the convicted person of the applicable procedure, hear him on the matter, as well as his counsel, and decide on enforcement.
+The competent court under Article 32 CrimPC[^148] shall inform the convicted person of the applicable procedure, hear him on the matter, as well as his counsel, and decide on enforcement.
 
 ###### Art. 106 Declaration of exequatur
 
@@ -1445,23 +1460,23 @@ In addition to the costs for the execution of the sentence, the costs of exequat
 
 ###### Art. 109 Repeal and amendment of current law
 
-<sup>1</sup> The Federal Act of 22 January 1892[^145] on Extradition to Foreign States is hereby repealed.
+<sup>1</sup> The Federal Act of 22 January 1892[^149] on Extradition to Foreign States is hereby repealed.
 
-<sup>2</sup> <sup>–</sup><sup>3</sup> ...[^146]
+<sup>2</sup> <sup>–</sup><sup>3</sup> ...[^150]
 
 ###### Art. 110 Transitional provisions
 
-<sup>1</sup> Extradition proceedings which are pending on the commencement of this Act shall be completed in accordance with the procedural provisions of the Federal Act of 22 January 1892[^147] on Extradition to Foreign States.
+<sup>1</sup> Extradition proceedings which are pending on the commencement of this Act shall be completed in accordance with the procedural provisions of the Federal Act of 22 January 1892[^151] on Extradition to Foreign States.
 
 <sup>2</sup> The prosecution and the enforcement of decisions in accordance with Parts Four and Five of this Act may be taken over only if the offence to which the request refers was committed after the commencement of this Act.
 
-<sup>3</sup> Requests for extradition or other assistance in relation to offences which under Article 75<sup>bis</sup> of the Swiss Criminal Code[^148] or Article 56<sup>bis</sup> of the Military Criminal Code[^149] are not subject to a time limit may be granted by the Federal Council even if, on the date that these provisions come into force, the prosecution or the penalty is time barred.
+<sup>3</sup> Requests for extradition or other assistance in relation to offences which under Article 75<sup>bis</sup> of the Swiss Criminal Code[^152] or Article 56<sup>bis</sup> of the Military Criminal Code[^153] are not subject to a time limit may be granted by the Federal Council even if, on the date that these provisions come into force, the prosecution or the penalty is time barred.
 
-###### Art. 110a[^150] Transitional provision for the amendment of 4 October 1996
+###### Art. 110a[^154] Transitional provision for the amendment of 4 October 1996
 
 The provisions of the amendment of 4 October 1996 to this Act apply to all proceedings pending when such provisions come into force.
 
-###### Art. 110b[^151] Transitional provision for the amendment of 17 June 2005
+###### Art. 110b[^155] Transitional provision for the amendment of 17 June 2005
 
 The previous law applies to appeal proceedings against rulings issued by the court of first instance before this amendment comes into force.
 
@@ -1477,157 +1492,161 @@ The previous law applies to appeal proceedings against rulings issued by the cou
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 1983[^152]
+Commencement date: 1 January 1983[^156]
 
 [^1]: SR 101
-[^2]: Amended by No I 3 of the FA of 1 Oct. 2010 on the Coordination of Asylum and Extradition Procedures, in force since 1 April 2011 (AS 2011 925; BBl 2010 1467).
+[^2]: Amended by No I of the FA of 18 Dec. 2020, in force since 1 June 2021 (AS 2021 233; BBl 2019 7413).
 [^3]: BBl 1976 II 444
 [^4]: Amended by Art. 59 No 1 of the FA of 22 June 2001 on Cooperation with the International Criminal Court, in force since 1 July 2002 (AS 2002 1493; BBl 2001 391).
 [^5]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^6]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^7]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^8]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^9]: SR 0.101
-[^10]: SR 0.103.2
+[^6]: SR 311.0
+[^7]: Inserted by No I of the FA of 18 Dec. 2020, in force since 1 June 2021 (AS 2021 233; BBl 2019 7413).
+[^8]: Inserted by No I of the FA of 18 Dec. 2020, in force since 1 June 2021 (AS 2021 233; BBl 2019 7413).
+[^9]: Amended by No I of the FA of 18 Dec. 2020, in force since 1 June 2021 (AS 2021 233; BBl 2019 7413).
+[^10]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^11]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^12]: Amended by No I 4 of the FA of 18 June 2010 on the Amendment of the Federal Legislation in Implementation of the Rome Statute of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^13]: SR 313.0
-[^14]: Second paragraph amended by No I 3 of the FA of 3 Oct. 2008 on the Implementation of the Revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361 367; BBl 2007 6269)
+[^12]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^13]: SR 0.101
+[^14]: SR 0.103.2
 [^15]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^16]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^17]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^18]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^19]: The amendment in accordance with Art. 97 ff. of the Swiss Criminal Code (SR 311.0) contains a new system of time limits (AS 2006 3459; BBl 1999 1979).
-[^20]: SR 312.0
-[^21]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^22]: The designation of the administrative unit has been adapted according to Art. 16 para. 3 of the O of 17 Nov. 2004 on official publications (AS 2004 4937).
-[^23]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^24]: Inserted by No I of the FA of 21 June 2002, in force since 1 Nov. 2002 (AS 2002 3333; BBl 2001 4687)
-[^25]: SR 0.343
-[^26]: SR 312.0
-[^27]: Second sentence Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^28]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^29]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^30]: Inserted by Annex 1 No 7 of the FA of 13 June 2008 on the Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
-[^31]: The name of this administrative unit was amended by Art. 16 para. 2 of the Publications O of 17 Nov. 2004 (AS 2004 4937), in force since 1 Jan. 2015.
-[^32]: SR 120
-[^33]: Amended by No I 4 of the O of 4 Dec. 2009 on the Amendment of Legislation due to the Establishment of the Federal Intelligence Service, in force since 1 Jan. 2010 (AS 2009 6921).
-[^34]: Inserted by No II 4 of the FA of 28 Sept. 2018 on the Implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
-[^35]: SR 235.3
-[^36]: SR 172.021
-[^37]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^38]: The suspension of the effects of the time limitation provisions has been abolished by Art. 97 ff. of the Swiss Criminal Code (SR 311.0) and time limits for execution have been replaced by an extension of the regular time limit (AS 2006 3459; BBl 1999 1979).
-[^39]: SR 311.0. See now art. 51.
-[^40]: SR 312.0
-[^41]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^42]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^43]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^44]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^45]: Repealed by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^46]: Amended by No 1 of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^47]: Sentence inserted by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^16]: Amended by No I 4 of the FA of 18 June 2010 on the Amendment of the Federal Legislation in Implementation of the Rome Statute of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
+[^17]: SR 313.0
+[^18]: Second paragraph amended by No I 3 of the FA of 3 Oct. 2008 on the Implementation of the Revised Recommendations of the Financial Action Task Force, in force since 1 Feb. 2009 (AS 2009 361 367; BBl 2007 6269)
+[^19]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^20]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^21]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^22]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^23]: The amendment in accordance with Art. 97 ff. of the Swiss Criminal Code (SR 311.0) contains a new system of time limits (AS 2006 3459; BBl 1999 1979).
+[^24]: SR 312.0
+[^25]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^26]: The designation of the administrative unit has been adapted according to Art. 16 para. 3 of the O of 17 Nov. 2004 on official publications (AS 2004 4937).
+[^27]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^28]: Inserted by No I of the FA of 21 June 2002, in force since 1 Nov. 2002 (AS 2002 3333; BBl 2001 4687)
+[^29]: SR 0.343
+[^30]: SR 312.0
+[^31]: Second sentence Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^32]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^33]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^34]: Inserted by Annex 1 No 7 of the FA of 13 June 2008 on the Federal Police Information Systems, in force since 5 Dec. 2008 (AS 2008 4989; BBl 2006 5061).
+[^35]: The name of this administrative unit was amended by Art. 16 para. 2 of the Publications O of 17 Nov. 2004 (AS 2004 4937), in force since 1 Jan. 2015.
+[^36]: SR 120
+[^37]: Amended by No I 4 of the O of 4 Dec. 2009 on the Amendment of Legislation due to the Establishment of the Federal Intelligence Service, in force since 1 Jan. 2010 (AS 2009 6921).
+[^38]: Inserted by No II 4 of the FA of 28 Sept. 2018 on the Implementation of Directive (EU) 2016/680 on the protection of natural persons with regard to the processing of personal data by competent authorities for the purposes of the prevention, investigation, detection or prosecution of criminal offences or the execution of criminal penalties, in force since 1 March 2019 (AS 2019 625; BBl 2017 6941).
+[^39]: SR 235.3
+[^40]: SR 172.021
+[^41]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^42]: The suspension of the effects of the time limitation provisions has been abolished by Art. 97 ff. of the Swiss Criminal Code (SR 311.0) and time limits for execution have been replaced by an extension of the regular time limit (AS 2006 3459; BBl 1999 1979).
+[^43]: SR 311.0. See now art. 51.
+[^44]: SR 312.0
+[^45]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^46]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^47]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^48]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^49]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^50]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^51]: Inserted by Annex No 4 of the FA of 6 Oct. 2000 on the Surveillance of Mail and Telecommunication Services (AS 2001 3096; BBl 1998 4241). Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^52]: SR 312.0
-[^53]: [AS 2001 3096, 2003 2133 annex No 18 3043 No I 2, 2004 2149 3693, 2006 2197 annex No 84 5437 Art. 2 No 3, 2007 921 annex No 3 5437 annex No II 7, 2010 1881 annex 1 No II 26 3267 annex II 14, 2012 3745 annex No 7, 2017 4095 annex No II 12. AS 2018 117]. See now the FA of 18 March 2016 (SR 780.1).
-[^54]: Inserted by Art. 2 No 2 of the FD of 18 March 2011 (Council of Europe Convention on Cybercrime), in force since 1 Jan. 2012 (AS 2011 6293; BBl 2010 4697).
-[^55]: SR 312.0
-[^56]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^57]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^58]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^59]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^60]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^61]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^62]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^63]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^64]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^65]: Inserted by Art. 2 of the FD of 19 Dec. 2003, in force since 1 Oct. 2004 (AS 2004 4161 4162; BBl 2002 4340)
+[^49]: Repealed by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^50]: Amended by No 1 of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^51]: Sentence inserted by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^52]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^53]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^54]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^55]: Inserted by Annex No 4 of the FA of 6 Oct. 2000 on the Surveillance of Mail and Telecommunication Services (AS 2001 3096; BBl 1998 4241). Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^56]: SR 312.0
+[^57]: [AS 2001 3096, 2003 2133 annex No 18 3043 No I 2, 2004 2149 3693, 2006 2197 annex No 84 5437 Art. 2 No 3, 2007 921 annex No 3 5437 annex No II 7, 2010 1881 annex 1 No II 26 3267 annex II 14, 2012 3745 annex No 7, 2017 4095 annex No II 12. AS 2018 117]. See now the FA of 18 March 2016 (SR 780.1).
+[^58]: Inserted by Art. 2 No 2 of the FD of 18 March 2011 (Council of Europe Convention on Cybercrime), in force since 1 Jan. 2012 (AS 2011 6293; BBl 2010 4697).
+[^59]: SR 312.0
+[^60]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^61]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^62]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^63]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^64]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^65]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^66]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^67]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^68]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^69]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^70]: Sentence repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^71]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^72]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^73]: SR 311.0
-[^74]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^75]: SR 311.0
-[^76]: SR 321.0
-[^77]: Amended by No I 4 of the FA of 18 June 2010 on the Amendment of the Federal Act in Implementation of the Rome Statute of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
-[^78]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^79]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^80]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^81]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^67]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^68]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^69]: Inserted by Art. 2 of the FD of 19 Dec. 2003, in force since 1 Oct. 2004 (AS 2004 4161 4162; BBl 2002 4340)
+[^70]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^71]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^72]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^73]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^74]: Sentence repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^75]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^76]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^77]: SR 311.0
+[^78]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^79]: SR 311.0
+[^80]: SR 321.0
+[^81]: Amended by No I 4 of the FA of 18 June 2010 on the Amendment of the Federal Act in Implementation of the Rome Statute of the International Criminal Court, in force since 1 Jan. 2011 (AS 2010 4963; BBl 2008 3863).
 [^82]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^83]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^84]: SR 312.0
-[^85]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^83]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^84]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^85]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^86]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^87]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^88]: SR 312.0
 [^89]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
 [^90]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^91]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^92]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^93]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^94]: Amended by Annex No 30 of the Federal Act of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^95]: Inserted by No I 3 of the FA of 1 Oct. 2010 on the Coordination of Asylum and Extradition Procedures, in force since 1 April 2011 (AS 2011 925; BBl 2010 1467).
-[^96]: SR 142.31
-[^97]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^98]: SR 312.4
-[^99]: Inserted by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
-[^100]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^92]: SR 312.0
+[^93]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^94]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^95]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^96]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^97]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^98]: Amended by Annex No 30 of the Federal Act of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^99]: Inserted by No I 3 of the FA of 1 Oct. 2010 on the Coordination of Asylum and Extradition Procedures, in force since 1 April 2011 (AS 2011 925; BBl 2010 1467).
+[^100]: SR 142.31
 [^101]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^102]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^103]: Amended by Annex No 16 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
-[^104]: Amended by Annex No 4 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^102]: SR 312.4
+[^103]: Inserted by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
+[^104]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^105]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^106]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^107]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^108]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^106]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^107]: Amended by Annex No 16 of the FA of 19 Dec. 2008 (Adult Protection, Law of Persons and Law of Children), in force since 1 Jan. 2013 (AS 2011 725; BBl 2006 7001).
+[^108]: Amended by Annex No 4 of the FA of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^109]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^110]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^111]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^112]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^113]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^114]: SR 312.4
-[^115]: Inserted by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
-[^116]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^111]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^112]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^113]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^114]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^115]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^116]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^117]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^118]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^119]: The designation of the administrative unit has been adapted according to Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937).
-[^120]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^121]: SR 312.0
-[^122]: Second sentence Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^123]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^124]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^125]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^126]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^127]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^118]: SR 312.4
+[^119]: Inserted by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
+[^120]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^121]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^122]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^123]: The designation of the administrative unit has been adapted according to Art. 16 para. 3 of the Publications O of 17 Nov. 2004 (AS 2004 4937).
+[^124]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^125]: SR 312.0
+[^126]: Second sentence Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^127]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
 [^128]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^129]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^130]: SR 311.0
+[^129]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^130]: Repealed by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 [^131]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^132]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^133]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^134]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^135]: SR 312.0
-[^136]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^137]: The suspension of the effects of the time limitation provisions has been abolished by Art. 97 ff. of the Swiss Criminal Code (SR 311.0) and time limits for execution have been replaced by an extension of the regular time limit (AS 2006 3459; BBl 1999 1979).
-[^138]: SR 312.4
-[^139]: Amended by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
-[^140]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^141]: The amendment in accordance with Art. 97 ff. of the Swiss Criminal Code (SR 311.0) contains a limitation system (AS 2006 3459; BBl 1999 1979).
-[^142]: Inserted by art. 2 of the FD of 19 Dec. 2003, in force since 1 Oct. 2004 (AS 2004 4161 4162; BBl 2002 4340).
-[^143]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^144]: SR 312.0
-[^145]: [BS 3 509]
-[^146]: The amendments may be consulted under AS 1982 846.
-[^147]: [BS 3 509]
-[^148]: SR 311.0. Presently Art. 101 Swiss Criminal Code (AS 2006 3459).
-[^149]: SR 321.0. Presently Art. 59 of the Military penal code (AS 2006 3389).
-[^150]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
-[^151]: Inserted by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^152]: FCD of 24 Feb. 1982.
+[^132]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^133]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^134]: SR 311.0
+[^135]: Amended by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^136]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^137]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^138]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^139]: SR 312.0
+[^140]: Amended by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^141]: The suspension of the effects of the time limitation provisions has been abolished by Art. 97 ff. of the Swiss Criminal Code (SR 311.0) and time limits for execution have been replaced by an extension of the regular time limit (AS 2006 3459; BBl 1999 1979).
+[^142]: SR 312.4
+[^143]: Amended by Annex No 2 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 August 2004 (AS 2004 3503; BBl 2002 441).
+[^144]: Repealed by No I of the FA of 4 Oct. 1996, with effect from 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^145]: The amendment in accordance with Art. 97 ff. of the Swiss Criminal Code (SR 311.0) contains a limitation system (AS 2006 3459; BBl 1999 1979).
+[^146]: Inserted by art. 2 of the FD of 19 Dec. 2003, in force since 1 Oct. 2004 (AS 2004 4161 4162; BBl 2002 4340).
+[^147]: Amended by Annex 1 No II 13 of the Criminal Procedure Code of 5 Oct. 2007, in force since 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^148]: SR 312.0
+[^149]: [BS 3 509]
+[^150]: The amendments may be consulted under AS 1982 846.
+[^151]: [BS 3 509]
+[^152]: SR 311.0. Presently Art. 101 Swiss Criminal Code (AS 2006 3459).
+[^153]: SR 321.0. Presently Art. 59 of the Military penal code (AS 2006 3389).
+[^154]: Inserted by No I of the FA of 4 Oct. 1996, in force since 1 Feb. 1997 (AS 1997 114; BBl 1995 III 1).
+[^155]: Inserted by Annex No 30 of the FA of 17 June 2005 on the Federal Administrative Court, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^156]: FCD of 24 Feb. 1982.
