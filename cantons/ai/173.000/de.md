@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.000"
 title: "Gerichtsorganisationsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/1845/show_as_json"
+version: "2021-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.000/versions/1921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/838"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsorganisationsgesetz
 
 (GOG)
 
-vom 25.04.2010 (Stand 01.01.2021)
+vom 25.04.2010 (Stand 01.06.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -52,9 +52,9 @@ beschliesst:
 
 ###### Art. 4 Vermittler
 
-<sup>1</sup> Im Bezirk amten der Vermittler und sein Stellvertreter.
+<sup>1</sup> Im Bezirk amtet der Vermittler. \*
 
-<sup>2</sup> Bei Ausstand oder Verhinderung des Vermittlers und dessen Stellvertreters wird die Streitsache an den Vermittler des gemäss Art. 15 Abs. 1 KV in der Reihe nächstfolgenden Bezirkes überwiesen.
+<sup>2</sup> Bei Ausstand oder Verhinderung des Vermittlers wird die Streitsache an den Vermittler des gemäss Art. 15 Abs. 1 KV in der Reihe nächstfolgenden Bezirks überwiesen. \*
 
 ### B.I.2. Gerichtskreis
 
@@ -68,13 +68,7 @@ beschliesst:
 
 <sup>4</sup> Die Mitglieder der Schlichtungsstellen werden von der Standeskommission jährlich gewählt.
 
-###### Art. 6 \* Jugendgericht
-
-<sup>1</sup> Das Jugendgericht für beide Gerichtskreise besteht aus einem Präsidenten und zwei Mitgliedern, die vom Grossen Rat in die entsprechende Funktion gewählt werden.
-
-<sup>2</sup> Zur Beschlussfassung bedarf es einer Dreierbesetzung.
-
-<sup>3</sup> Die Vermittler sind Ersatzrichter.
+###### Art. 6 \* …
 
 ###### Art. 7 \* Bezirksgericht a. Konstituierung
 
@@ -88,11 +82,11 @@ beschliesst:
 
 ###### Art. 8 \* b. Zusammensetzung und Rechtsprechung
 
-<sup>1</sup> Das Bezirksgericht spricht Recht als Gesamtgericht. Vorbehalten bleiben die Zuständigkeit von Kommissionen von drei Richtern und der Einzelrichter.
+<sup>1</sup> Das Bezirksgericht spricht Recht als Gesamtgericht. Vorbehalten bleibt die Rechtsprechung durch Einzelrichter. \*
 
-<sup>2</sup> Es besteht eine ständige Kommission in Zivilsachen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Um Recht zu sprechen, müssen beim Gesamtgericht mindestens fünf Richter anwesend sein, die Kommissionen müssen vollzählig sein.
+<sup>3</sup> Das Gesamtgericht spricht Recht in der Besetzung von fünf Mitgliedern. \*
 
 ###### Art. 9 \*
 
@@ -112,7 +106,7 @@ beschliesst:
 
 ###### Art. 11 b. Zusammensetzung und Rechtsprechung
 
-<sup>1</sup> Das Kantonsgericht spricht grundsätzlich Recht durch Abteilungen von sieben Richtern. Vorbehalten bleibt die Zuständigkeit von Kommissionen von drei Richtern und der Einzelrichter.
+<sup>1</sup> Das Kantonsgericht spricht Recht durch Abteilungen. Vorbehalten bleibt die Rechtsprechung durch Kommissionen und Einzelrichter. \*
 
 <sup>2</sup> Es bestehen folgende Abteilungen:
 
@@ -124,11 +118,11 @@ beschliesst:
 - 1. Aufsichtsbehörde SchKG;
 - 2. Kommission für Entscheide in Strafsachen;
 - 3. Kommission für Beschwerden in gerichtlichen Personalfragen;
-- 4. Kommission für allgemeine Beschwerden (gegen erstinstanzliche Erkenntnisse des Kantonsgerichtspräsidenten).
+- 4. \* Kommission für allgemeine Beschwerden.
 
 <sup>4</sup> Zudem besteht ein Schiedsgericht im Sinne von Art. 89 KVG und Art. 57 UVG (Vorsitzender und je ein Vertreter der Versicherer und der betroffenen Leistungserbringer).
 
-<sup>5</sup> Um Recht zu sprechen, müssen bei den Abteilungen mindestens fünf Richter anwesend sein; die Kommissionen müssen vollzählig sein.
+<sup>5</sup> Die Abteilungen sprechen Recht in der Besetzung von fünf Mitgliedern und die Kommissionen in der Besetzung von drei Mitgliedern. Das Schiedsgericht muss vollzählig besetzt sein. \*
 
 ## B.II. Ergänzende Vorschriften über Organisation und Verwaltung
 
@@ -144,7 +138,7 @@ beschliesst:
 
 <sup>3</sup> Der Kantonsgerichtspräsident und der Bezirksgerichtspräsident wählen das übrige Kanzleipersonal.
 
-<sup>4</sup> Der Jugendgerichtspräsident und der Jugendgerichtsvizepräsident wählen den Jugendgerichtsschreiber.
+<sup>4</sup> … \*
 
 <sup>5</sup> Die Personalverordnung findet sinngemäss Anwendung. Die Standeskommission legt in Zusammenarbeit mit den Gerichtspräsidenten die Etatstellen und die Besoldung der Gerichtsschreiber und des Kanzleipersonals fest.
 
@@ -164,7 +158,7 @@ beschliesst:
 
 <sup>2</sup> Tagungsort des Kantonsgerichts ist grundsätzlich Appenzell.
 
-<sup>3</sup> Das Bezirks- und Jugendgericht tagt grundsätzlich in jenem Gerichtskreis, in dem bezogen auf den konkreten Fall eine Zuständigkeit besteht. Auf Antrag einer Partei oder bei Zuständigkeit in beiden Gerichtskreisen kann das Gericht im anderen Gerichtskreis tagen.
+<sup>3</sup> Das Bezirksgericht tagt grundsätzlich in jenem Gerichtskreis, in dem bezogen auf den konkreten Fall eine Zuständigkeit besteht. Auf Antrag einer Partei oder bei Zuständigkeit in beiden Gerichtskreisen kann das Gericht im anderen Gerichtskreis tagen. \*
 
 ## B.III. Dienstrecht
 
@@ -191,7 +185,7 @@ beschliesst:
 
 <sup>1</sup> Die Aufsicht obliegt:
 
-- a) \* dem Kantonsgerichtspräsidenten über das Bezirksgericht und das Jugendgericht;
+- a) \* dem Kantonsgerichtspräsidenten über das Bezirksgericht;
 - b) \* dem Bezirksgerichtspräsidenten über die Vermittler und die Schlichtungsstellen.
 
 <sup>2</sup> Der Kantonsgerichtspräsident kann zudem zur Gewährleistung einer zielgerichteten und gleichförmigen Rechtspflege allgemeine Weisungen erlassen, die auch in den Aufsichtsbereich des Bezirksgerichtspräsidenten reichen können und dessen Weisungen vorgehen. \*
@@ -236,7 +230,7 @@ beschliesst:
 <sup>2</sup> Der Bezirk stellt unentgeltlich angemessene Räume zur Verfügung für:
 
 - a) den Vermittler;
-- b) Verhandlungen und Einvernahmen von Bezirksgericht, Schlichtungsstelle und Jugendgericht, wenn diese im Bezirk zu tagen pflegen;
+- b) \* Verhandlungen und Einvernahmen von Bezirksgericht und Schlichtungsstelle, wenn diese im Bezirk zu tagen pflegen;
 - c) Beweiserhebungen anderer Gerichte.
 
 # C. Verfahren
@@ -447,26 +441,51 @@ cGS -
 | 28.04.2019 | 01.01.2021 | Art. 22 Abs. 2 | geändert | 2020-27 |
 | 28.04.2019 | 01.01.2021 | Art. 22 Abs. 3 | eingefügt | 2020-27 |
 | 28.04.2019 | 01.01.2021 | Art. 30 | Titel geändert | 2020-27 |
+| 09.05.2021 | 01.06.2021 | Art. 4 Abs. 1 | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 4 Abs. 2 | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 6 | aufgehoben | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 8 Abs. 1 | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 8 Abs. 2 | aufgehoben | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 8 Abs. 3 | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 11 Abs. 1 | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 11 Abs. 3, 4. | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 11 Abs. 5 | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 13 Abs. 4 | aufgehoben | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 16 Abs. 3 | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 20 Abs. 1, a) | geändert | 2021-10 |
+| 09.05.2021 | 01.06.2021 | Art. 24 Abs. 2, b) | geändert | 2021-10 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 25.04.2010 | 01.01.2011 | Erstfassung | - |
+| Art. 4 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
+| Art. 4 Abs. 2 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 5 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 6 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 6 | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-10 |
 | Art. 7 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 8 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 8 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
+| Art. 8 Abs. 2 | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-10 |
+| Art. 8 Abs. 3 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 9 | 29.04.2012 | 29.04.2012 | aufgehoben | - |
 | Art. 10 Abs. 5 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 11 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
+| Art. 11 Abs. 3, 4. | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
+| Art. 11 Abs. 5 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 13 Abs. 2 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 13 Abs. 4 | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-10 |
 | Art. 14 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 16 | 29.04.2012 | 29.04.2012 | geändert | - |
+| Art. 16 Abs. 3 | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 18 Abs. 1 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
 | Art. 18 Abs. 1, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
 | Art. 18 Abs. 1, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
 | Art. 20 | 29.04.2012 | 29.04.2012 | geändert | - |
 | Art. 20 Abs. 1, a) | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
+| Art. 20 Abs. 1, a) | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 20 Abs. 1, b) | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
 | Art. 20 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
 | Art. 20 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
@@ -480,6 +499,7 @@ cGS -
 | Art. 22 Abs. 1 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
 | Art. 22 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-27 |
 | Art. 22 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-27 |
+| Art. 24 Abs. 2, b) | 09.05.2021 | 01.06.2021 | geändert | 2021-10 |
 | Art. 30 | 28.04.2019 | 01.01.2021 | Titel geändert | 2020-27 |
 | Art. 31 Abs. 2 | 27.04.2014 | 01.08.2014 | geändert | - |
 | Art. 46a | 29.04.2012 | 29.04.2012 | eingefügt | - |
