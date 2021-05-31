@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2021-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20210525/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20210525-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20210601/it/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20210601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -901,6 +901,7 @@ Allegato 6
 | 0.42 | Art. 42a |
 |  | Il termine «immediatamente», di cui all’articolo 42*a*, va inteso nel senso che tutte le misure nazionali suscettibili di incidere sull’applicazione della Convenzione TIR e/o sul funzionamento del sistema TIR dovrebbero essere comunicate per scritto alla Commissione di controllo TIR quanto prima e, se possibile, prima della loro entrata in vigore, per consentire a tale commissione di espletare in modo efficace le funzioni di supervisione e adempiere al proprio compito di verificare la conformità delle misure alla convenzione TIR, conformemente all’articolo 42*a* e al proprio mandato, quale stabilito nell’allegato 8 della Convenzione TIR. |
 | 0.45 | Articolo 45 Si raccomanda alle Parti contraenti di abilitare il più grande numero possibile di uffici doganali, all’interno e al confine, alle operazioni TIR. |
+| 0.49 | Articolo 49 Le Parti contraenti possono accordare, conformemente alla loro legislazione nazionale, agevolezze più ampie per l’applicazione delle disposizioni della Convenzione alle persone debitamente autorizzate. Le condizioni imposte dalle autorità competenti nell’accordare tali agevolezze dovrebbero includere almeno l’uso delle tecnologie dell’informazione e della comunicazione per garantire il corretto svolgimento della procedura TIR, l’esenzione dall’obbligo di presentare le merci, il veicolo stradale, l’autotreno, il contenitore e il libretto TIR presso gli uffici doganali di partenza o di destinazione nonché le istruzioni per le persone debitamente autorizzate a svolgere compiti specifici assegnati alle autorità doganali secondo la Convenzione TIR, in particolare la compilazione del libretto TIR, l’apposizione del timbro sul libretto TIR e l’apposizione o la verifica dei sigilli doganali. Le persone debitamente autorizzate a cui sono state accordate agevolezze più ampie dovrebbero introdurre un sistema di conservazione dei dati che consente alle autorità doganali di effettuare controlli efficaci nonché di sorvegliare la procedura ed effettuare controlli casuali. Agevolezze più ampie dovrebbero essere accordate ai titolari di libretti TIR senza pregiudicare l’obbligo di pagamento previsto all’articolo 11 paragrafo 2 della Convenzione. |
 
 ## 1 Annesso 1
 

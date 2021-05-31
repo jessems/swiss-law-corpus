@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Zollabkommen vom 14. November 1975 über den internationalen Warentransport mit Carnets TIR (TIR-Abkommen) (mit Anlagen)"
 lang: "de"
-version: "2021-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20210525/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20210525-de-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20210601/de/xml/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20210601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Zollabkommen über den internationalen <br>Warentransport mit Carnets TIR
 
 Abgeschlossen in Genf am 14. November 1975 <br>Von der Bundesversammlung genehmigt am 27. September 1977[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Februar 1978 <br>In Kraft getreten für die Schweiz am 3. August 1978
 
-(Stand am 25. Mai 2021)
+(Stand am 1. Juni 2021)
 
 Die Vertragsparteien,
 
@@ -130,7 +130,7 @@ Carnet TIR-Formulare, die den bürgenden Verbänden von den mit ihnen in Verbind
 
 <sup>6.</sup> Die im Carnet TIR über die Waren enthaltenen Angaben gelten für die Festsetzung der in den Absätzen 1 und 2 genannten Abgaben bis zum Beweise des Gegenteils als richtig.
 
-<sup>7.</sup> …[^30]
+<sup>7.</sup> ...[^30]
 
 ###### Art. 9
 
@@ -988,6 +988,10 @@ Der Ausdruck «umgehend» in Artikel 42*a* bedeutet, dass nationale Massnahmen, 
 ### 0.45 Artikel 45
 
 Den Vertragsparteien wird empfohlen, möglichst viele Zollämter im Landesinneren und an der Grenze zur Abfertigung von Versandverfahren mit Carnets TIR zuzulassen.
+
+### 0.49 Artikel 49
+
+- Die Vertragsparteien können in Übereinstimmung mit den innerstaatlichen Rechtsvorschriften ordnungsgemäss zugelassenen Personen weitergehende Erleichterungen bei der Anwendung der Bestimmungen des Abkommens gewähren. Die von den zuständigen Behörden für die Gewährung dieser Erleichterungen vorgeschriebenen Bedingungen sollten zumindest Folgendes umfassen: die Anwendung von Informations- und Kommunikationstechnologien zur Gewährleistung des ordnungsgemässen Ablaufs des TIR-Verfahrens, die Befreiung von dem Erfordernis, Waren, das Strassenfahrzeug, den Lastzug oder den Behälter des Abgangszollamtes oder des Bestimmungszollamtes mit dem Carnet TIR vorzuführen, sowie Anweisungen für ordnungsgemäss zugelassene Personen zur Durchführung bestimmter Aufgaben, mit denen gemäss dem TIR-Abkommen die Zollbehörden betraut sind, wie insbesondere das Ausfüllen und Abstempeln des Carnet TIR sowie das Anbringen oder Überprüfen von Zollverschlüssen. Ordnungsgemäss zugelassene Personen, denen eine weitergehende Erleichterung gewährt wurde, sollten ein Aufzeichnungssystem einführen, das den Zollbehörden die Durchführung wirksamer Zollkontrollen sowie die Überwachung des Verfahrens und die Durchführung von Zufallskontrollen ermöglicht. Weitergehende Erleichterungen sollten unbeschadet der Haftung der Inhaber von Carnets TIR gemäss Artikel 11 Absatz 2 des Abkommens gewährt werden.
 
 ## 1 Anlage 1
 
@@ -1995,7 +1999,6 @@ Geltungsbereich am 8. Januar 2019
 | Luxemburg* | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Malta | 18. Februar | 1977 B | 20. März | 1978 |
 | Marokko | 31. März | 1983 | 30. September | 1983 |
-| Mazedonien | 2. Dezember | 1993 N | 17. November | 1991 |
 | Moldau | 26. Mai | 1993 B | 26. November | 1993 |
 | Mongolei | 1. Oktober | 2002 B | 1. April | 2003 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
@@ -2004,6 +2007,7 @@ Geltungsbereich am 8. Januar 2019
 | Curaçao | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 20. Dezember | 1982 | 20. Juni | 1983 |
 | Sint Maarten | 20. Dezember | 1982 | 20. Juni | 1983 |
+| Nordmazedonien | 2. Dezember | 1993 N | 17. November | 1991 |
 | Norwegen | 11. Januar | 1980 B | 11. Juli | 1980 |
 | Oman* | 29. November | 2018 B | 29. Mai | 2019 |
 | Österreich | 13. Mai | 1977 | 20. März | 1978 |
