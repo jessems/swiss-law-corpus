@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.11"
 title: "Notariatsgesetz"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/123155/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/259897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22166"
 format: "pdf"
 ---
@@ -15,17 +15,16 @@ format: "pdf"
 
 Loi
 sur le notariat (LN)
-du 22.11.2005 (état au 01.01.2012)
+du 22.11.2005 (état au 01.06.2021)
 
 Le Grand Conseil du canton de Berne,
-vu l’article 55 du titre final du Code civil suisse du 10 décembre 1907 (CCS) 1),
+vu l’article 55 du titre final du Code civil suisse du 10 décembre 1907 (CCS)1),
 sur proposition du Conseil-exécutif,
 arrête:
 
 1 Organisation du notariat
 1.1 Dispositions générales
-Art. 1
-Champ d’application
+Art. 1 Champ d’application
 1
 La présente loi s’applique aux notaires inscrits au registre des notaires du
 canton de Berne.
@@ -33,24 +32,25 @@ canton de Berne.
 
 D’autres personnes ne sont soumises à la présente loi que dans la mesure où
 celle-ci le prévoit expressément.
-Art. 2
-Profession
+Art. 2 Profession
 1
 Le ou la notaire exerce une profession libérale, scientifique et publique.
-Art. 3
-Indépendance
+Art. 3 Indépendance
 1
 Le ou la notaire exerce sa profession de manière indépendante et sous sa
-propre responsabilité. Il lui est interdit de l’exercer au nom ou pour le compte
-d’une personne morale.
-Art. 4
-Incompatibilités
-1
-L’accomplissement d’une autre activité professionnelle est incompatible avec
-l’exercice du notariat si celle-ci occupe une part prépondérante du temps de
-travail du ou de la notaire. L’autorité de surveillance peut accorder des
-dérogations si l’indépendance dans l’exercice de la profession et la réputation
-du notariat ne sont pas compromises.
+propre responsabilité. *
+2
+
+Un ou une notaire peut exercer sa profession en étant employé ou employée *
+a
+b
+
+par un ou une autre notaire inscrite au registre des notaires;
+par une société anonyme (SA de notaires) ou une société à responsabilité
+limitée (Sàrl de notaires), pour autant que ces sociétés soient contrôlées
+par des personnes inscrites au registre des notaires.
+3
+La SA ou la Sàrl de notaires doit avoir son siège dans le canton de Berne. *
 
 1)
 
@@ -62,30 +62,59 @@ RS 210
 
 2
 
-2
+4
 
-La pratique simultanée d’une activité dans le domaine de la tenue du registre
-foncier ou du registre du commerce est incompatible avec l’exercice du
-notariat.
-3
+La présidence de l’organe de direction suprême d’une SA ou d’une Sàrl de
+notaires doit être exercée par une personne inscrite au registre des notaires. *
+5
 
-Le ou la notaire ne peut en outre exercer aucune activité occasionnelle ou
-permanente qui soit incompatible avec l’exercice indépendant et irréprochable
-de la profession ou avec la réputation du notariat. Il ou elle ne peut notamment
-s’engager dans des opérations spéculatives de quelque nature qu’elles soient
-ni assumer des cautionnements ou garanties en relation avec l’exercice de la
-profession. Le ou la notaire ne peut faire exercer ce genre d’activités par des
-tiers.
+Le Conseil-exécutif fixe par voie d’ordonnance les conditions d’admissibilité
+de la SA ou de la Sàrl de notaires et les exigences minimales à respecter pour
+leur contrôle par des personnes inscrites au registre des notaires. *
+Art. 4 Incompatibilité quant à l'organisation *
+1
+L’accomplissement d’une autre activité professionnelle est incompatible avec
+l’exercice du notariat si celle-ci occupe une part prépondérante du temps de
+travail du ou de la notaire. L’autorité de surveillance peut accorder des dérogations si l’indépendance dans l’exercice de la profession et la réputation du notariat ne sont pas compromises.
+2–3
+
+…*
+
 4
 
 L’exercice simultané de la profession de notaire et d’avocat ou d’avocate est
 autorisé.
 5
 
-Un ou une notaire peut exercer sa profession en étant employée par un ou
-une autre notaire inscrite au registre des notaires.
-Art. 5
-Brevet de notaire
+…*
+
+Art. 4a * Incompatibilité quant au fond
+1
+Le ou la notaire ne peut exercer aucune activité occasionnelle ou permanente
+qui soit incompatible avec l’exercice indépendant et irréprochable de la profession, comme
+a
+b
+
+des opérations spéculatives de quelque nature qu’elles soient;
+la prise en charge de cautionnements ou de garanties en relation avec
+l’exercice de la profession;
+c
+le commerce d'immeubles.
+2
+Le courtage immobilier est incompatible avec la profession de notaire, en particulier lorsqu'il est effectué de manière durable, à titre professionnel ou en
+échange d’une commission ou d’une convention de rémunération comparable.
+Seule est admissible une activité de courtage à caractère occasionnel, rétribuée par des honoraires calculés en fonction du temps requis, indépendamment du succès de l’activité. Le Conseil-exécutif règle les modalités de détail
+par voie d’ordonnance.
+3
+
+Le ou la notaire ne peut faire exercer par des tiers des activités incompatibles
+avec l’exercice de sa profession.
+
+3
+
+169.11
+
+Art. 5 Brevet de notaire
 1
 Le brevet de notaire est délivré aux personnes qui
 a
@@ -94,8 +123,7 @@ b
 ont l’exercice des droits civils;
 ont réussi l’examen de notaire bernois.
 2
-Toute personne qui remplit les conditions suivantes peut se présenter à
-l’examen de notaires bernois:
+Toute personne qui remplit les conditions suivantes peut se présenter à l’examen de notaires bernois:
 a
 
 posséder une licence ou un diplôme de master en droit d’une université
@@ -113,19 +141,16 @@ dispose des connaissances du droit suisse nécessaires pour l’exercice de la
 profession de notaire.
 4
 
-Le Conseil-exécutif règle par voie d’ordonnance le système des examens,
-notamment la composition de la commission d'examen, la nomination de ses
-membres, les autres conditions d’admission, l’objet de l’examen et son
-déroulement ainsi que les émoluments.
-
-3
-
-169.11
-
+Le Conseil-exécutif règle par voie d’ordonnance le système des examens, notamment la composition de la commission d'examen, la nomination de ses
+membres, les autres conditions d’admission, l’objet de l’examen et son déroulement ainsi que les émoluments.
 5
 
 Le détenteur ou la détentrice du brevet de notaire a le droit de porter le titre
 de notaire.
+5a
+
+Suite à la radiation de l’inscription du registre des notaires au sens de l’article
+47, alinéa 1, lettre d, le titre de notaire ne peut plus être porté pendant une durée de trois ans. *
 6
 
 Si l’une des conditions requises pour l’obtention du brevet de notaire n’est
@@ -136,68 +161,63 @@ plus remplie, il doit être retiré. Si le motif du retrait n’existe plus, le 
 Si, pour raison de maladie, d’accident ou d’âge, le ou la notaire n’a plus
 l’exercice des droits civils, le brevet de notaire ne doit pas lui être retiré en
 règle générale.
-Art. 5a *
-Voies de droit en matière d’examens
-1
-Les décisions de la commission des examens de notaire ainsi que celles de
-son président ou de sa présidente peuvent faire l’objet d’un recours devant la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques.
-2
-
-Il ne peut être formé recours contre les résultats des examens que pour
-violation du droit.
-3
-
-Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction
-administratives (LPJA)1) est applicable.
-
-1.2 Registre des notaires
-Art. 6
-Principe
-1
-Les notaires qui veulent exercer leur profession dans le canton de Berne
-doivent se faire inscrire au registre des notaires.
-2
-
-Le Conseil-exécutif fixe par voie d’ordonnance les détails de la tenue du
-registre des notaires.
-Art. 7
-Contenu
-1
-Le registre des notaires contient
-a
-b
-c
-d
-e
-1)
-
-le nom, le prénom, la date de naissance, le lieu d'origine ou la nationalité
-du ou de la notaire,
-la date de l’obtention du brevet,
-la date de l’inscription et celle d’une éventuelle radiation,
-le nom et l’adresse de l’étude de notaire ainsi que celle de son étude
-annexe ou de ses études annexes,
-les mesures administratives et les mesures disciplinaires.
-RSB 155.21
 
 169.11
 
 4
 
+Art. 5a * Voies de droit en matière d’examens
+1
+Les décisions de la commission des examens de notaire ainsi que celles de
+son président ou de sa présidente peuvent faire l’objet d’un recours devant la
+Direction de l’intérieur et de la justice. *
 2
 
+Il ne peut être formé recours contre les résultats des examens que pour violation du droit.
+3
+
+Au surplus, la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)2) est applicable.
+
+1.2 Registre des notaires
+Art. 6 Principe
+1
+Les notaires qui veulent exercer leur profession dans le canton de Berne
+doivent se faire inscrire au registre des notaires.
+2
+
+Le Conseil-exécutif fixe par voie d’ordonnance les détails de la tenue du registre des notaires.
+Art. 7 Contenu
+1
+Le registre des notaires contient
+a
+
+le nom, le prénom, la date de naissance, le lieu d'origine ou la nationalité
+du ou de la notaire,
+b
+la date de l’obtention du brevet,
+c
+la date de l’inscription et celle d’une éventuelle radiation,
+d * le nom, l’adresse et la forme juridique de l’étude de notaire ainsi que celle
+de son étude annexe ou de ses études annexes,
+e * les mesures administratives et les mesures disciplinaires,
+f * le nom et l'adresse des inspecteurs et inspectrices des études de notaires.
+2
 Le Conseil-exécutif peut prévoir l’inscription d’autres données personnelles
 dans le registre des notaires si celles-ci s’avèrent importantes pour assumer la
 surveillance des notaires en exercice.
-Art. 8
-Inscription
+Art. 8 Inscription
 1
 L’autorité de surveillance inscrit au registre des notaires les notaires qui en
-font la demande. Elle vérifie si les conditions nécessaires sont remplies et
-notifie sa décision au requérant ou à la requérante.
-Art. 9
-Conditions
+font la demande. Elle vérifie si les conditions nécessaires sont remplies et notifie sa décision au requérant ou à la requérante.
+2)
+
+RSB 155.21
+
+5
+
+169.11
+
+Art. 9 Conditions
 1
 L’inscription au registre des notaires peut avoir lieu si la personne requérante
 a
@@ -209,42 +229,28 @@ profession;
 c * offre les garanties nécessaires à l’exercice irréprochable de la profession,
 dans la mesure où elle n’a pas fait l’objet d’une condamnation pénale
 pour des faits incompatibles avec l’exercice de la profession à moins que
-cette condamnation ne figure plus sur l’extrait privé du casier judiciaire;
+cette condamnation ne figure plus sur l’extrait du casier judiciaire destiné
+à des particuliers;
 d
 se trouve financièrement dans une situation saine;
 e
 est domiciliée en Suisse;
-f
-a déposé une caution et conclu une assurance responsabilité civile
-professionnelle;
+f * a conclu une assurance responsabilité civile professionnelle;
 g
 dispose pour son étude de locaux appropriés dans le canton de Berne;
 h
 ne poursuit aucune activité incompatible avec le notariat et
-i
-a déposé sa signature auprès de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques.
+i * a déposé sa signature auprès de la Direction de l’intérieur et de la justice.
 2
-Le Conseil-exécutif peut, par voie d’ordonnance, habiliter l’autorité de
-surveillance à admettre comme condition requise pour l’inscription au registre
-des notaires, à la place du brevet de notaire bernois, l’obtention d’un certificat
-d’un autre canton reconnaissant l’aptitude de la personne appelée à
-authentifier, pour autant que la formation et les examens soient de même
-valeur et que l’autre canton applique la réciprocité.
-Art. 10
-Mention de l’inscription au registre des notaires
+Le Conseil-exécutif habilite, par voie d’ordonnance, l’autorité de surveillance à
+admettre comme condition requise pour l’inscription au registre des notaires, à
+la place du brevet de notaire bernois, un certificat d’un autre canton reconnaissant l’aptitude de la personne appelée à authentifier, pour autant que la formation et les examens soient de même valeur et que l’autre canton applique la réciprocité. *
+Art. 10 Mention de l’inscription au registre des notaires
 1
 Les notaires inscrits au registre des notaires le signalent dans leurs relations
 d’affaires et dans leurs actes en ajoutant à côté de leur titre la mention «notaire
-inscrit au registre des notaires du canton de Berne» ou «notaire inscrite au
-registre des notaires du canton de Berne».
-
-5
-
-169.11
-
-Art. 11
-Radiation et suspension
+inscrit au registre des notaires du canton de Berne» ou «notaire inscrite au registre des notaires du canton de Berne».
+Art. 11 Radiation et suspension
 1
 Le ou la notaire est radiée du registre des notaires
 a
@@ -258,23 +264,21 @@ que l’une des conditions requises pour l’inscription n’est plus remplie;
 que la radiation est décidée à titre de mesure disciplinaire.
 2
 La suspension est mentionnée dans le registre des notaires.
-Art. 12
-Obligation d'annoncer
+
+169.11
+
+6
+
+Art. 12 Obligation d'annoncer
 1
-Les notaires annoncent sans délai à l’autorité de surveillance tout
-changement intervenant dans les circonstances prises en compte pour
-l’inscription.
-Art. 13
-Consultation
+Les notaires annoncent sans délai à l’autorité de surveillance tout changement intervenant dans les circonstances prises en compte pour l’inscription.
+Art. 13 Consultation
 1
-Toute personne a le droit de demander si un ou une notaire est inscrite au
-registre des notaires ou s’il est fait mention d’une suspension à son égard.
+Toute personne a le droit de demander si un ou une notaire est inscrite au registre des notaires ou s’il est fait mention d’une suspension à son égard.
 2
 
-Les notaires peuvent consulter leur propre inscription dans le registre des
-notaires.
-Art. 14
-Publication
+Les notaires peuvent consulter leur propre inscription dans le registre des notaires.
+Art. 14 Publication
 1
 L’inscription d’un ou d’une notaire au registre des notaires et sa radiation sont
 publiées.
@@ -285,12 +289,10 @@ notaires peuvent être publiés.
 3
 
 Le Conseil-exécutif décide du type de la publication. Il peut autoriser l’accès
-par une procédure d’appel aux noms et aux adresses commerciales des
-notaires inscrits au registre des notaires.
+par une procédure d’appel aux noms et aux adresses commerciales des notaires inscrits au registre des notaires.
 
 1.3 Etude de notaire
-Art. 15
-Etude de notaire
+Art. 15 Etude de notaire
 1
 Le ou la notaire a sa propre étude installée dans des locaux se prêtant à
 l’exercice de la profession.
@@ -302,12 +304,7 @@ Il ou elle peut ouvrir des études annexes.
 
 Le Conseil-exécutif fixe les exigences que l’étude de notaire doit remplir.
 
-169.11
-
-6
-
-Art. 16
-Etude d’associés
+Art. 16 Etude d’associés
 1
 Le ou la notaire peut s’associer, pour tenir une étude commune, à
 a
@@ -316,40 +313,39 @@ b
 des notaires inscrits au registre des notaires du canton de Berne,
 des avocats et des avocates inscrites à un registre des avocats et des
 avocates.
+c * d’autres personnes offrant des prestations de conseil qualifiées, notamment en matière fiduciaire ou fiscale, de gérance immobilière, de gestion
+de fortune, d’architecture ou de construction.
+2
+Le Conseil-exécutif peut définir par voie d’ordonnance les prestations susceptibles d’être fournies dans le cadre d’une étude commune. *
 
-Art. 17
-Fermeture de l’étude de notaire
+7
+
+169.11
+
+Art. 17 Fermeture de l’étude de notaire
 1
-Le ou la notaire dont le nom est radié du registre des notaires doit
-immédiatement renoncer à toute mention de l’exercice de sa profession et son
-étude doit être fermée. Le sceau notarial doit être restitué sans délai à l’autorité
-de surveillance.
+Le ou la notaire dont le nom est radié du registre des notaires doit immédiatement renoncer à toute mention de l’exercice de sa profession et son étude doit
+être fermée. Le sceau notarial doit être restitué sans délai à l’autorité de surveillance.
 2
 
 Les répertoires et les recueils de minutes doivent être déposés conformément
 aux directives de l’autorité de surveillance.
 3
 
-Au besoin, l’autorité de surveillance veille à ce que les répertoires et les
-recueils de minutes ainsi que le recueil des testaments, les valeurs et les titres
+Au besoin, l’autorité de surveillance veille à ce que les répertoires et les recueils de minutes ainsi que le recueil des testaments, les valeurs et les titres
 confiés au notaire soient mis en sûreté.
-Art. 18
-Poursuite de l’activité de l’étude de notaire
+Art. 18 Poursuite de l’activité de l’étude de notaire
 1
 Les répertoires et les recueils de minutes peuvent être transmis à la personne
 qui succède au ou à la notaire afin qu’elle les conserve.
 2
 
-La personne qui succède au ou à la notaire assume la responsabilité et
-l’administration de la garde des minutes et des répertoires de son
-prédécesseur.
-Art. 19
-Poursuite des affaires pendantes
+La personne qui succède au ou à la notaire assume la responsabilité et l’administration de la garde des minutes et des répertoires de son prédécesseur.
+Art. 19 Poursuite des affaires pendantes
 1
 Si, après la radiation ou la suspension d’un ou d’une notaire du registre des
 notaires, les parties intéressées ne désignent pas un ou une autre notaire pour
-liquider les affaires pendantes relevant de l’activité principale, l’autorité de
-surveillance se charge de le faire.
+liquider les affaires pendantes relevant de l’activité principale, l’autorité de surveillance se charge de le faire.
 2
 
 Le ou la notaire a l’obligation d’instrumenter sur les mêmes réquisitions.
@@ -363,22 +359,37 @@ intéressées.
 L’autorité de surveillance peut procéder de la même manière quand un ou
 une notaire est empêchée d’exercer sa fonction pendant une longue période.
 
-7
-
-169.11
-
 2 Authentification des actes
-Art. 20
-Activité principale
+Art. 20 Activité principale
 1
-Il incombe aux notaires inscrits au registre des notaires de procéder à
-l’authentification des actes.
+Il incombe aux notaires inscrits au registre des notaires de procéder à l’authentification des actes.
 2
 
 L’activité principale du ou de la notaire comprend les tâches qu’il ou elle est
 seule à avoir le droit d’effectuer.
-Art. 21
-Compétence à raison de la matière
+
+169.11
+
+8
+
+Art. 20a *
+Traitement de données extraites de fichiers centraux de données personnelles
+1
+Les notaires disposent, par l’intermédiaire d’une procédure d’appel, du profil
+de base conformément à l’article 4, alinéa 1, lettre d de la loi du 10 mars 2020
+sur les fichiers centralisés de données personnelles (LFDP)3) pour accomplir
+les tâches qui relèvent de leur activité principale au sens de l’article 20.
+2
+
+Pour déterminer si une personne dispose de la capacité d’exercer ses droits
+civils, les notaires ont en outre accès à des données particulièrement dignes
+de protection dans le domaine des mesures de protection de l’adulte par l’intermédiaire d’une procédure d’appel, mais sans fonctionnalités conformément à
+l’article 4, alinéa 1, lettre f LFDP.
+3
+
+Si un ou une notaire utilise des données extraites de fichiers centraux de données personnelles à des fins autres que celles qui lui permettent d’accomplir
+son activité principale, le droit d’accès peut lui être retiré. Les mesures disciplinaires et de droit pénal sont réservées.
+Art. 21 Compétence à raison de la matière
 1
 Seuls les notaires ont le droit de procéder à des actes de juridiction non
 contentieuse pour autant que ceux-ci ne relèvent pas de la compétence
@@ -386,77 +397,102 @@ d’autres organes en vertu de la loi.
 2
 
 Ils reçoivent en particulier les actes authentiques relevant du droit privé et
-portant sur des actes juridiques ainsi que des actes authentiques de
-constatation à la requête des parties intéressées.
+portant sur des actes juridiques ainsi que des actes authentiques de constatation à la requête des parties intéressées.
 3
 
-Les actes juridiques destinés à justifier ou à modifier des droits réels
-concernant des immeubles bernois ainsi que les promesses de vente, les
-pactes de préemption, d’emption et de réméré portant sur un immeuble ne
-peuvent être authentifiés que par un ou une notaire inscrite au registre des
-notaires.
+Les actes juridiques destinés à justifier ou à modifier des droits réels concernant des immeubles bernois ainsi que les promesses de vente, les pactes de
+préemption, d’emption et de réméré portant sur un immeuble ne peuvent être
+authentifiés que par un ou une notaire inscrite au registre des notaires.
 4
 
-Il incombe au ou à la notaire de requérir auprès des offices compétents
-l’inscription des actes authentiques qu’il ou elle a reçus et qui doivent être
-inscrits dans les registres publics. Il ou elle est autorisée à représenter en
-justice devant des instances cantonales dans des procédures connexes.
-Art. 22
-Compétence à raison du lieu
+Il incombe au ou à la notaire de requérir auprès des offices compétents l’inscription des actes authentiques qu’il ou elle a reçus et qui doivent être inscrits
+dans les registres publics. Il ou elle est autorisée à représenter en justice devant des instances cantonales dans des procédures connexes.
+Art. 22 Compétence à raison du lieu
 1
 Le ou la notaire peut instrumenter sur l’ensemble du territoire cantonal.
-Art. 23
-Actes authentiques
+
+3)
+
+RSB 152.05
+
+9
+
+169.11
+
+2
+
+Il n’existe aucune restriction à raison du lieu pour l’apposition de la signature
+et la présentation de la preuve de la fonction lors de légalisations et d’expéditions par voie électronique. *
+3
+
+S’il est procédé à la constatation notariée par l’intermédiaire de moyens de
+communication électroniques, le ou la notaire qui s’en charge doit se trouver
+dans le canton de Berne. *
+Art. 23 Actes authentiques
 1
 Les actes reçus par un ou une notaire sont des actes authentiques.
-Art. 24
-Vices dans l’établissement de l’acte
+Art. 24 Vices dans l’établissement de l’acte
 1
 L’acte n’est pas authentique si
 a
 b
 c
+d
+e
+f
 
 le ou la notaire n’est pas habilitée à instrumenter;
 le ou la notaire a reçu un acte sans réquisition;
 le ou la notaire ne peut instrumenter, étant lui-même ou elle-même partie
 intéressée;
-
-169.11
-d
-e
-f
-
-8
-
-le ou la notaire n’a pas lui-même ou elle-même pris connaissance des
-déclarations de volonté ou des faits qui ont été authentifiés;
+le ou la notaire n’a pas lui-même ou elle-même pris connaissance des déclarations de volonté ou des faits qui ont été authentifiés;
 les parties à l’acte n’ont pas été informées du contenu de l’acte ou n’ont
 pas donné leur consentement dans les formes prescrites par la loi;
 la signature du ou de la notaire fait défaut.
 
-Art. 25
-Minute
+Art. 25 Minute
 1
 L’acte authentifié constitue la minute.
-Art. 26
-Expéditions
-1
-Les expéditions sont des actes authentiques qui reproduisent littéralement le
-contenu de la minute et qui servent de moyens de preuve ou de pièces
-justificatives pour l’inscription dans des registres publics.
 2
 
-Elles sont délivrées par le ou la notaire qui a instrumenté. S’il ou elle a un
-empêchement, l’autorité de surveillance désigne un ou une autre notaire
-inscrite au registre des notaires.
+Dans la mesure où le droit fédéral admet l’établissement électronique d’une
+minute, le Conseil-exécutif édicte par voie d’ordonnance les dispositions d’introduction et d’exécution nécessaires. *
+Art. 26 Expéditions
+1
+Les expéditions sont des actes authentiques qui reproduisent littéralement le
+contenu de la minute et qui servent de moyens de preuve ou de pièces justificatives pour l’inscription dans des registres publics.
+2
+
+Elles sont délivrées par le ou la notaire qui a instrumenté. S’il ou elle a un empêchement, les expéditions peuvent être délivrées par un ou une notaire qui
+exerce son activité professionnelle à titre principal dans l'étude commune. L’autorité de surveillance peut désigner un ou une autre notaire inscrite au registre
+des notaires pour délivrer une expédition. *
+
+169.11
+
+10
+
 3
 
-Si le ou la notaire n’est plus inscrite au registre des notaires, les expéditions
-sont établies conformément aux instructions de l’autorité de surveillance. Celleci peut autoriser la personne chargée d’administrer les minutes d’établir des
-expéditions.
-Art. 27
-Répertoire des minutes
+Si le ou la notaire n'est plus inscrite au registre des notaires, la personne qui
+lui succède dans l'étude et qui administre les minutes est autorisée à délivrer
+les expéditions. Si personne au sein de l’étude ne succède au ou à la notaire,
+les expéditions sont établies conformément aux instructions de l’autorité de
+surveillance. *
+Art. 26a *
+Expéditions électroniques et changement de support
+1
+Le ou la notaire est habilitée
+a
+b
+c
+
+à délivrer des expéditions électroniques;
+à légaliser des copies d'originaux sous forme électronique ou papier ainsi
+que des copies électroniques qui, avant leur changement de support,
+existaient sous forme papier, ou inversement;
+à légaliser les signatures dont le support a changé.
+
+Art. 27 Répertoire des minutes
 1
 Sauf dispositions contraires de la législation, le ou la notaire doit répertorier
 les minutes qui sont de sa main.
@@ -464,100 +500,83 @@ les minutes qui sont de sa main.
 
 Les répertoires des minutes constituent des actes authentiques.
 
-Art. 28 *
-Ordonnance
+3
+
+Le Conseil-exécutif peut habiliter les notaires à tenir le répertoire des minutes
+sous forme électronique. Il règle les modalités de détail par voie d’ordonnance. *
+Art. 28 * Ordonnance
 1
-Le Conseil-exécutif règle par voie d’ordonnance les procédures
-d’authentification des actes, l’établissement d’expéditions ainsi que l’inscription
-dans les répertoires et la garde des minutes.
+Le Conseil-exécutif règle par voie d’ordonnance les procédures d’authentification des actes, l’établissement d’expéditions ainsi que l’inscription dans les répertoires et la garde des minutes.
 2
 
-Il peut habiliter les notaires à établir des expéditions électroniques des actes
-authentiques qu’ils ont dressés et à légaliser de manière électronique des
-signatures ainsi que des copies; il règle les modalités de détail par voie
-d’ordonnance.
+…*
 
-9
-
-169.11
-
-Art. 29
-Activité accessoire
+Art. 29 Activité accessoire
 1
-En dehors de son activité principale, et sous réserve des dispositions sur
-l’incompatibilité, le ou la notaire peut assumer des consultations juridiques, la
-gestion de fortune, des opérations fiduciaires et d’autres opérations
-semblables.
+En dehors de son activité principale, et sous réserve des dispositions sur l’incompatibilité, le ou la notaire peut assumer des consultations juridiques, la gestion de fortune, des opérations fiduciaires et d’autres opérations semblables.
 2
 
 L’activité accessoire relève du droit privé.
 
+11
+
+169.11
+
 3 Devoirs professionnels du ou de la notaire
 3.1 Obligation d’instrumenter
-Art. 30
-Principe
+Art. 30 Principe
 1
-Le ou la notaire est tenue de donner suite à une demande de réquisition
-d’authentification dont l’objet relève de sa compétence.
-Art. 31
-Exceptions
+Le ou la notaire est tenue de donner suite à une demande de réquisition d’authentification dont l’objet relève de sa compétence.
+Art. 31 Exceptions
 1
 Le ou la notaire doit rejeter la réquisition d’authentification,
 a
 b
 
 si la loi lui interdit d’y prêter son concours;
-si, de toute évidence, le contenu de l’acte présente un caractère
-impossible du point de vue juridique, s’il est contraire au droit ou aux
-bonnes mœurs;
+si, de toute évidence, le contenu de l’acte présente un caractère impossible du point de vue juridique, s’il est contraire au droit ou aux bonnes
+mœurs;
 c
-si une personne qui, de toute évidence, n’est pas capable de
-discernement, doit concourir à l’authentification.
+si une personne qui, de toute évidence, n’est pas capable de discernement, doit concourir à l’authentification.
 2
-Il ou elle a le droit de refuser son concours si des raisons importantes
-l’empêchent d’instrumenter ou si l’avance qu’il ou elle avait demandée n’a pas
-été versée.
+Il ou elle a le droit de refuser son concours si des raisons importantes l’empêchent d’instrumenter ou si l’avance qu’il ou elle avait demandée n’a pas été
+versée.
 
 3.2 Obligation de se récuser
-Art. 32
-Principe général
+Art. 32 Principe général
 1
 Le ou la notaire doit s’abstenir de recevoir un acte authentique et d’exercer
 des fonctions en rapport avec ce dernier si
 a
 b
 
-il ou elle est partie intéressée;
-sa conjointe ou son conjoint, son ou sa partenaire enregistrée, la
-personne avec laquelle il ou elle mène de fait une vie de couple, ses
-parents en ligne directe, ainsi que ses frères et sœ urs, ou les conjoints,
-les partenaires enregistrés de ces derniers ou les personnes avec
-lesquelles ils mènent de fait une vie de couple sont parties intéressées;
-
-169.11
-
-10
-
 c
+d
 
+il ou elle est partie intéressée;
+sa conjointe ou son conjoint, son ou sa partenaire enregistrée, la personne avec laquelle il ou elle mène de fait une vie de couple, ses parents
+en ligne directe, ainsi que ses frères et sœurs, ou les conjoints, les partenaires enregistrés de ces derniers ou les personnes avec lesquelles ils
+mènent de fait une vie de couple sont parties intéressées;
 une société en nom collectif ou en commandite dont il ou elle fait partie en
 tant qu’associé ou associée à responsabilité illimitée ou commanditaire
 est partie intéressée, ou
-d
 pour l’authentification d’une déclaration de volonté, il ou elle appartient à
-un organe autorisé à représenter une personne morale qui est partie
-intéressée ou pour laquelle il ou elle a la signature.
+un organe autorisé à représenter une personne morale qui est partie intéressée ou pour laquelle il ou elle a la signature.
+
+169.11
 2
+
+12
+
 Est réputée partie intéressée toute personne
+
 a
 b
 
 qui fait authentifier par un ou une notaire un acte la concernant;
 pour laquelle une disposition a été prise, que ce soit en sa faveur ou à sa
 charge;
-c
-qui représente une partie à l’acte lors de l’authentification d’une
-déclaration de volonté.
+c * qui représente une partie au contrat lors de l’authentification d’une déclaration de volonté.
 3
 Ne sont pas considérés comme participation à l’acte au sens de la présente
 disposition le cas où, dans un contrat entre tiers, des droits ou des obligations
@@ -566,18 +585,18 @@ l’alinéa 1 sont transférés ou celui où de tels droits ou obligations font 
 d’un acte authentique de constatation pour un tiers.
 4
 
-En outre, le ou la notaire n’est pas inapte à instrumenter s’il ou elle est
-chargée d’autres affaires dans le cadre de ses activités principales ou
-accessoires qui sont en relation avec l’acte.
+En outre, le ou la notaire n’est pas inapte à instrumenter s’il ou elle est chargée d’autres affaires dans le cadre de ses activités principales ou accessoires
+qui sont en relation avec l’acte.
 5
 
 Les experts et les expertes, les traducteurs et les traductrices ainsi que les
 personnes chargées de l’estimation, qui collaborent à l’instrumentation, sont
 soumis à l’obligation de se récuser aux mêmes conditions que le ou la notaire.
-Art. 33
-Cas particuliers
+Art. 33 Obligation de se récuser dans les cas de légalisations, de ventes aux
+enchères et de décisions d’assemblées *
 1
-L’obligation de se récuser n’existe pas pour la légalisation de signatures.
+L’obligation de se récuser n’existe pas pour la légalisation de signatures ou
+de copies. *
 2
 
 Pour les ventes aux enchères, le ou la notaire ne doit se récuser que dans
@@ -590,10 +609,32 @@ vente aux enchères pour laquelle il ou elle instrumente.
 
 Il ou elle ne peut pas dresser acte des décisions d’assemblées lorsqu’il ou
 elle veut lui-même ou elle-même prendre part au vote.
+Art. 33a *
+Obligation de se récuser en cas d'opération préalable de courtage immobilier
+1
+Lors de l'établissement d'actes authentiques relatifs à des contrats de mutation concernant un immeuble, le ou la notaire ne peut pas participer si l’une des
+personnes énumérées ci-après a agi en tant que courtier immobilier ou courtière immobilière au sujet d’un objet du contrat:
+a
 
-11
+le ou la notaire en personne;
+
+13
 
 169.11
+
+b
+
+les partenaires de l’étude de notaire et, le cas échéant, de l'étude commune;
+les parents, les frères et sœurs et les enfants des personnes au sens des
+lettres a et b;
+les époux et épouses ainsi que les partenaires enregistrés de personnes
+au sens des lettres a à c.
+les collaborateurs et collaboratrices de l’étude de notaire et, le cas
+échéant, de l'étude commune.
+
+c
+d
+e
 
 3.3 Sincérité des actes
 Art. 34
@@ -611,41 +652,79 @@ Le ou la notaire renseigne les parties sur la forme et le contenu de l’acte ai
 que sur ses effets juridiques.
 
 3.5 Secret professionnel
-Art. 36
+Art. 36 Champ d'application *
 1
 Le ou la notaire doit taire les faits qui lui ont été confiés dans l’exercice de sa
 profession par les parties intéressées. Il en va de même pour les faits dont il ou
 elle a eu connaissance dans le cadre de ses activités professionnelles. Des
 tiers non autorisés ne peuvent pas prendre connaissance des documents
-contenant de tels faits.
+contenant de tels faits. *
 2
 
-Sont également tenus au secret professionnel les collaborateurs et les
-collaboratrices du ou de la notaire, les experts et les expertes, les traducteurs
-et les traductrices ainsi que les personnes chargées de l’estimation; le ou la
-notaire doit les en informer.
-3
+Sont également tenus au secret professionnel les collaborateurs et les collaboratrices du ou de la notaire, les experts et les expertes, les traducteurs et les
+traductrices ainsi que les personnes chargées de l’estimation; le ou la notaire
+doit les en informer.
+2a
 
+Sont également tenues au secret professionnel les personnes suivantes, qui
+doivent en être informées: *
 a
 b
 
-Le ou la notaire n’est pas tenue au secret professionnel si
-
-toutes les parties intéressées l’en délient;
-des tiers doivent être informés de certains faits pour qu’il ou elle puisse
-accomplir correctement un devoir professionnel;
-c
-il ou elle est expressément contrainte par la législation de communiquer
-les faits aux autorités.
-4
-Les faits qui sont de notoriété publique ou dont chacun peut prendre
-connaissance en consultant un registre public, ne sont pas soumis au secret.
-Si certaines personnes seulement peuvent consulter un registre public, le ou la
-notaire n’est pas tenue au secret professionnel à leur égard.
+tous les collaborateurs et les collaboratrices de l’étude de notaire,
+tous les partenaires au sein d’une étude commune, leurs collaborateurs et
+leurs collaboratrices.
 
 169.11
+3–4
 
-12
+14
+
+…*
+
+Art. 36a *
+Abandon du secret professionnel
+1
+Le ou la notaire n’est pas tenue au secret professionnel
+a
+b
+
+si toutes les parties intéressées l’en délient;
+s'il ou elle doit informer des tiers de certains faits pour pouvoir accomplir
+correctement un devoir professionnel;
+c
+s'il ou elle est expressément contrainte par la législation de communiquer
+les faits aux autorités.
+2
+Les faits qui sont de notoriété publique ou dont quiconque peut prendre
+connaissance en consultant un registre public ne sont pas soumis au secret. Si
+certaines personnes seulement peuvent consulter un registre public, le ou la
+notaire n’est pas tenue au secret professionnel à leur égard.
+Art. 36b *
+Demande de libération du secret professionnel
+1
+Le ou la notaire peut adresser par écrit une requête de libération du secret
+professionnel à l’autorité de surveillance lorsque les personnes intéressées refusent d’accorder cette libération ou qu’il n’est pas possible de la leur demander.
+2
+
+L’autorité de surveillance libère du secret professionnel le ou la notaire dont
+l’intérêt à la révélation d’un fait l’emporte nettement sur celui des parties au
+maintien du secret.
+3
+
+L’intérêt du ou de la notaire à la révélation d’un fait l’emporte nettement en
+particulier lorsque le secret professionnel l’empêche
+a
+b
+c
+
+de se défendre dans une procédure pénale engagée à son encontre;
+de repousser des attaques contre son honneur;
+d’éviter un préjudice matériel injustifié.
+4
+Lorsqu’il n’est pas possible de demander la libération du secret professionnel
+aux personnes intéressées, l’autorité de surveillance statue compte tenu de
+leur volonté présumée.
 
 3.6 Sauvegarde des intérêts
 Art. 37
@@ -656,6 +735,10 @@ impartiale les intérêts en cause.
 
 Il ou elle doit régler en temps utile les affaires qui lui sont confiées.
 
+15
+
+169.11
+
 3
 
 Il ou elle conserve, conformément aux prescriptions, les fonds, les titres et
@@ -663,13 +746,10 @@ autres objets qui lui sont confiés.
 
 4 Surveillance
 4.1 Organisation, procédure, voies de droit
-Art. 38
-Autorité de surveillance
+Art. 38 Autorité de surveillance
 1
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques est l’autorité de surveillance du notariat. Elle délivre le brevet
-de notaire, surveille le respect des prescriptions concernant l’exercice de la
-profession et tient le registre des notaires.
+La Direction de l’intérieur et de la justice est l’autorité de surveillance du notariat. Elle délivre le brevet de notaire, surveille le respect des prescriptions
+concernant l’exercice de la profession et tient le registre des notaires. *
 2
 
 Elle dirige les procédures ouvertes contre les notaires et décide
@@ -691,45 +771,37 @@ que pour protéger des intérêts importants, publics ou privés.
 4
 
 Elle est compétente en matière d’inspection des études de notaires. Elle peut
-charger des personnes ou des organisations qualifiées de procéder aux
-inspections.
-Art. 39
-Procédure
+charger des personnes ou des organisations qualifiées de procéder aux inspections.
+Art. 39 Procédure
 1
 Sauf dispositions contraires de la présente loi, les procédures de surveillance
 sont menées conformément aux prescriptions de la loi du 23 mai 1989 sur la
-procédure et la juridiction administratives (LPJA)1).
-
-1)
-
-RSB 155.21
-
-13
-
-169.11
-
-Art. 40
-Voies de droit en matière de surveillance *
+procédure et la juridiction administratives (LPJA)4).
+Art. 40 Voies de droit en matière de surveillance *
 1
-Le ou la notaire peut recourir devant le Tribunal administratif contre les
-décisions rendues par l’autorité de surveillance. *
+Le ou la notaire peut recourir devant le Tribunal administratif contre les décisions rendues par l’autorité de surveillance. *
 2
 
 Le ou la notaire ainsi que son débiteur ou sa débitrice peuvent recourir devant
-le Tribunal administratif contre les décisions de taxation officielle des
-émoluments et débours de l’autorité de surveillance.
+le Tribunal administratif contre les décisions de taxation officielle des émoluments et débours de l’autorité de surveillance.
+
+4)
+
+RSB 155.21
+
+169.11
+
+16
+
 3
 
 L’association professionnelle cantonale des notaires bernois dispose d’un
-droit de recours contre l’inscription d’un ou d’une notaire au registre des
-notaires. Le recours de l’association n’a pas d’effet suspensif.
+droit de recours contre l’inscription d’un ou d’une notaire au registre des notaires. Le recours de l’association n’a pas d’effet suspensif.
 4
 
 …*
 
-Art. 41
-
-Secret professionnel de l’autorité de surveillance et des organes
+Art. 41 Secret professionnel de l’autorité de surveillance et des organes
 d’inspection
 1
 Au même titre que le ou la notaire, l’autorité de surveillance et les organes
@@ -737,24 +809,62 @@ d’inspection sont tenus de taire les faits dont ils ont eu connaissance dans
 l’exercice de leur fonction et qui tombent sous le coup du secret professionnel.
 
 4.2 Inspection des études de notaires
-Art. 42
+Art. 41a *
+Organisation
 1
-Le respect des prescriptions professionnelles doit faire l’objet d’un examen
-régulier, généralement sous la forme d’une inspection annuelle des études de
-notaires. Le devoir d’inspection s’éteint lorsque la liquidation de l’étude est
-terminée. Le Conseil-exécutif règle par voie d’ordonnance les détails de
-l’organisation des inspections et des émoluments des organes d’inspection.
+L’autorité de surveillance garantit que les études de notaires font l’objet d’une
+inspection.
 2
 
-Les notaires doivent transmettre aux organes d’inspection tous les
-renseignements nécessaires et leur garantir l’accès à l’ensemble des livres,
-actes et documents en rapport avec l’exercice de la profession. Sur demande,
-le ou la notaire doit présenter aux organes d’inspection l’état de ses revenus
-privés et de sa fortune personnelle.
+Elle peut procéder à l’inspection en recourant à ses propres organes d'inspection ou reconnaître des personnes ou des organisations qualifiées en tant
+qu’organes d’inspection agréés et en dresser la liste dans un répertoire public.
+Si un organe d’inspection ne remplit plus les conditions de reconnaissance, il
+est exclu du répertoire.
+3
+
+L’autorité de surveillance institue une commission d’inspection permanente,
+qu’elle place sous sa direction, dans laquelle siègent des représentants et représentantes de l’autorité de surveillance, des organes d’inspection et de l’association professionnelle cantonale des notaires bernois.
+4
+
+La commission d’inspection permanente
+
+a
+b
+c
+
+passe en revue les rapports établis par les organes d’inspection;
+évalue les constatations faites lors des inspections;
+annonce les lacunes importantes à l’autorité de surveillance.
+5
+Le Conseil-exécutif définit par voie d’ordonnance
+a
+b
+c
+d
+e
+
+les tâches des organes d’inspection,
+les conditions de reconnaissance et d’admission de tiers,
+les tâches de la commission d’inspection,
+les détails de l’organisation des inspections,
+la rémunération des membres des organes d'inspection agréés et de la
+commission d’inspection.
+
+17
+
+169.11
+
+Art. 42 Procédure *
+1
+Les organes prévus à l’article 41a examinent, lors d’inspections périodiques,
+le respect des prescriptions professionnelles par les études de notaires. Le devoir d’inspection s’éteint lorsque la liquidation de l’étude est terminée. *
+2
+
+Les notaires doivent transmettre aux organes d’inspection tous les renseignements nécessaires et leur garantir l’accès à l’ensemble des livres, actes et documents en rapport avec l’exercice de la profession. Sur demande, le ou la notaire doit présenter aux organes d’inspection l’état de ses revenus privés et de
+sa fortune personnelle.
 
 4.3 Comptabilité, opérations de fonds et capacité de paiement
-Art. 43
-Obligation de tenir une comptabilité
+Art. 43 Obligation de tenir une comptabilité
 1
 Le ou la notaire tient une comptabilité de toutes ses activités principales et
 accessoires conformément aux principes commerciaux.
@@ -762,129 +872,111 @@ accessoires conformément aux principes commerciaux.
 
 Le Conseil-exécutif édicte par voie d’ordonnance des dispositions de détail
 sur la comptabilité, les opérations de fonds et la capacité de paiement.
-
-169.11
-
-14
-
-Art. 44
-Comptabilité commune
+Art. 44 Comptabilité commune
 1
-Lorsque le ou la notaire exerce simultanément le barreau, il ou elle tiendra les
-comptes de ses deux activités lucratives dans une comptabilité commune.
+…*
 2
 
-Lorsqu’il ou elle exerce d’autres activités, le ou la notaire tiendra les comptes
-de toutes ses activités lucratives exercées de manière indépendante dans une
-comptabilité commune. L’autorité de surveillance peut prévoir des exceptions.
+Lorsque le ou la notaire exerce d’autres activités, il ou elle tient les comptes
+de toutes ses activités lucratives exercées à titre indépendant dans une comptabilité commune. L’autorité de surveillance peut prévoir des exceptions. *
 3
 
-Les personnes morales, les sociétés de personnes et les entreprises
-individuelles qui exercent une activité apparentée au notariat ou qui lui est
-proche ou qui collaborent avec des notaires sont soumises aux prescriptions
-sur la comptabilité, l’inspection, les opérations de fonds et la capacité de
-paiement, pour autant que le ou la notaire les contrôle d’un point de vue
-économique, ait le statut d’organe ou se trouve avec elles dans un rapport de
-travail.
-4
+Les personnes morales, les sociétés de personnes et les entreprises individuelles qui exercent une activité apparentée au notariat ou qui lui est proche
+ou qui collaborent avec des notaires sont soumises aux prescriptions sur la
+comptabilité, l’inspection, les opérations de fonds et la capacité de paiement,
+pour autant qu’un ou une notaire les contrôle d’un point de vue économique, ait
+le statut d’organe ou se trouve avec elles dans un rapport de travail. *
+3a
 
-L’autorité de surveillance peut dispenser de telles personnes morales,
-sociétés de personnes et entreprises individuelles de l’obligation de suivre les
-prescriptions sur la comptabilité, l’inspection, les opérations de fonds et la
-capacité de paiement. Elle examine à cet égard leur image publique, le risque
-qu’elles soient confondues avec l’étude de notaire ainsi que leur séparation de
-l’étude de notaire en ce qui concerne les locaux, l’administration et la
-comptabilité.
-
-4.4 Surveillance disciplinaire
-Art. 45
-Faits
-1
-Le ou la notaire qui, intentionnellement ou par négligence, manque à ses
-devoirs professionnels ou viole les prescriptions de la présente loi ou de ses
-dispositions d’exécution, les principes d’indépendance et d’activité
-irréprochable dans l’exercice de sa profession ou compromet la réputation du
-notariat en faisant notamment de la publicité excessive, est passible d’une
-mesure disciplinaire, indépen damment des conséquences de sa
-responsabilité en matière civile et pénale.
-2
-
-Dans des cas de peu de gravité, l’autorité peut renoncer à infliger une
-sanction si les circonstances laissent présumer que le ou la notaire exercera
-ses fonctions de manière irréprochable à l’avenir.
-Art. 46
-Ouverture de la procédure
-1
-L’autorité de surveillance ouvre une procédure disciplinaire d’office ou sur
-dénonciation.
-
-15
+Si le ou la notaire n’a qu’un statut d’organe à caractère purement stratégique,
+sans possibilité de contrôle, au sein de l’organe suprême d’une personne morale au sens de l’alinéa 3, la personne morale n’est pas soumise aux prescriptions spéciales du droit sur le notariat. *
 
 169.11
 
+18
+
+4
+
+L’autorité de surveillance peut dispenser les personnes morales, sociétés de
+personnes et entreprises individuelles au sens de l'alinéa 3 de l’obligation de
+suivre les prescriptions sur la comptabilité, l’inspection, les opérations de fonds
+et la capacité de paiement. Elle examine à cet égard leur image publique, le
+risque qu’elles soient confondues avec l’étude de notaire ainsi que leur séparation de l’étude de notaire en ce qui concerne les locaux, l’administration et la
+comptabilité. *
+
+4.4 Surveillance disciplinaire
+Art. 45 Faits
+1
+Le ou la notaire qui, intentionnellement ou par négligence, manque à ses devoirs professionnels, viole les prescriptions de la présente loi ou de ses dispositions d’exécution ou les principes d’indépendance et d’activité irréprochable
+dans l’exercice de sa profession, est passible d’une mesure disciplinaire, indépendamment des conséquences de sa responsabilité en matière civile et pénale. *
 2
 
-Si le ou la notaire a manqué à l’obligation d’instrumenter, une procédure
-disciplinaire n’est introduite que sur dénonciation d’une personne intéressée.
+Dans les cas de peu de gravité, l’autorité peut renoncer à prononcer une mesure disciplinaire si les circonstances laissent présumer que le ou la notaire
+exercera ses fonctions de manière irréprochable à l’avenir. *
+Art. 46 Ouverture de la procédure
+1
+L’autorité de surveillance ouvre une procédure disciplinaire d’office ou sur dénonciation.
+2
+
+Si le ou la notaire a manqué à l’obligation d’instrumenter, une procédure disciplinaire n’est introduite que sur dénonciation d’une personne intéressée.
 3
 
 Les autorités judiciaires et administratives cantonales annoncent sans retard
 à l’autorité de surveillance les faits concernant les conditions d’inscription au
 registre des notaires ou ceux qui sont susceptibles de constituer une violation
 des règles professionnelles.
-Art. 47
-Mesures disciplinaires
+Art. 47 Mesures disciplinaires et saisie de gains *
 1
 Les mesures disciplinaires sont les suivantes:
 a
 b
 c
+d
 
 le blâme,
 l’amende jusqu’à 20 000 francs,
 la suspension de l’inscription au registre des notaires d’une durée d’un
 mois à deux ans,
-d
 la radiation de l’inscription au registre des notaires.
+
+19
 2
+
+169.11
+
 Plusieurs mesures disciplinaires peuvent être cumulées.
+
+2a
+
+La mesure disciplinaire peut s’accompagner de la saisie d’un gain obtenu de
+manière illicite. *
 3
 
-En cas de radiation ou de suspension de son inscription au registre des
-notaires, il est interdit au ou à la notaire de procéder à des actes qui relèvent
-de son activité principale.
+Après la radiation ou la suspension de l’inscription d’une personne au registre
+des notaires, il lui est interdit de procéder à des actes qui relèvent de l’activité
+principale des notaires. *
 4
 
-Le fait qu’un ou une notaire demande la radiation de son inscription au
-registre des notaires ou renonce au brevet n’exclut pas que l’autorité ordonne
-la suspension de l’inscription à titre de mesure disciplinaire.
+Le fait qu’un ou une notaire demande la radiation de son inscription au registre des notaires ou renonce au brevet n’exclut pas que l’autorité ordonne la
+suspension de l’inscription à titre de mesure disciplinaire.
 5
 
-La réinscription au registre des notaires après une radiation est exclue
-pendant un délai de trois ans.
-Art. 48
-Prescription
+La réinscription au registre des notaires après une radiation est exclue pendant un délai de trois ans.
+Art. 48 Prescription
 1
 La poursuite d’une faute disciplinaire se prescrit par trois ans. La prescription
 est interrompue par toute mesure d’instruction.
 2
 
-Passé un délai de cinq ans à compter du jour où une faute disciplinaire a été
-commise, aucune sanction ne peut être infligée.
+Passé un délai de dix ans à compter du jour où une faute disciplinaire a été
+commise, aucune mesure disciplinaire ne peut être prononcée. *
 3
 
 Si une procédure pénale est ouverte contre un ou une notaire, une mesure
-disciplinaire peut encore être prononcée à son encontre, passé les délais
-indiqués précédemment, dans les deux ans qui suivent la date à laquelle
-l’autorité disciplinaire a pris connaissance de l’entrée en force de la décision
-mettant un terme à la procédure pénale.
-
-169.11
-
-16
-
-Art. 49
-Radiation des mesures disciplinaires
+disciplinaire peut encore être prononcée à son encontre, passé les délais indiqués précédemment, dans les deux ans qui suivent la date à laquelle l’autorité
+disciplinaire a pris connaissance de l’entrée en force de la décision mettant un
+terme à la procédure pénale.
+Art. 49 Radiation des mesures disciplinaires
 1
 Les blâmes et les amendes sont radiés du registre des notaires cinq ans
 après avoir été prononcés.
@@ -892,15 +984,21 @@ après avoir été prononcés.
 
 L’inscription d’une suspension est radiée du registre des notaires dix ans
 après son terme.
+Art. 49a *
+Fin de la surveillance disciplinaire
+1
+La surveillance disciplinaire ne prend fin qu'avec la clôture complète de la liquidation de l'étude et non dès la radiation du registre des notaires.
+
+169.11
+
+20
 
 5 Emoluments des notaires
-Art. 50
-Emoluments de débours
+Art. 50 Emoluments et débours
 1
 Le ou la notaire a droit à des émoluments et au remboursement intégral de
 ses débours pour l’exercice de son activité principale. S’il ou elle est intervenue
-sur réquisition de plusieurs personnes, celles-ci sont solidairement
-responsables à son égard.
+sur réquisition de plusieurs personnes, celles-ci sont solidairement responsables à son égard.
 2
 
 Il ou elle peut exiger, pour ses émoluments et ses débours, le versement
@@ -911,71 +1009,74 @@ Si le débiteur ou la débitrice conteste les émoluments et les débours et qu�
 ou elle a son domicile ou son siège commercial hors du canton de Berne, le ou
 la notaire peut faire valoir son droit devant le tribunal du for de l’étude ou de
 l’étude annexe.
-Art. 51
-Objet
+4
+
+Le ou la notaire peut céder son droit à un émolument et à des débours
+comme suit: *
+a
+b
+
+à un ou à une notaire de la même étude;
+à la SA ou à la Sàrl de notaires qui l’emploie.
+
+Art. 51 Objet
 1
 Les émoluments portent sur
 a
-b
-c
-d
-e
-f
-
 la réception de la réquisition d’authentification,
+b
 l’examen des conditions d’authentification d’un acte,
+c
 la préparation de l’acte,
+d
 la mise en œuvre de la procédure d’authentification,
+e
 l’enregistrement et la conservation de la minute,
-l’établissement et la remise d’une expédition pour le bureau du registre
-foncier ou l’office du registre du commerce.
+f * l’établissement et la remise d’expéditions,
+g * les travaux de clôture, y compris l'archivage.
 2
-Des émoluments supplémentaires sont perçus pour l’établissement d’autres
-expéditions et l’exécution d’autres obligations légales.
-Art. 52
-Calcul
+Des émoluments supplémentaires sont perçus en fonction du temps requis
+pour l’exécution d’autres obligations légales. *
+Art. 52 Calcul
 1
-Les émoluments sont calculés en fonction du temps employé, de l’importance
-de l’affaire, de la responsabilité assumée par le ou la notaire ainsi que de la
-capacité pécuniaire de la partie déposant la réquisition d’authentification.
+Les émoluments sont calculés en fonction du temps requis, de l’importance
+de l’affaire et de la responsabilité assumée par le ou la notaire. *
+2
 
-17
+Le Conseil-exécutif règle par voie d’ordonnance les émoluments pour l’activité principale du ou de la notaire. *
+
+21
 
 169.11
 
-2
-
-Le Conseil-exécutif règle par voie d’ordonnance les émoluments pour
-l’activité principale du ou de la notaire.
 3
 
-Les émoluments doivent être calculés de manière à permettre aux notaires de
-couvrir leurs frais généraux, de constituer une prévoyance vieillesse appropriée
-et d’obtenir un revenu qui correspond à leur formation et aux responsabilités
-qui sont les leurs.
+Les émoluments doivent être calculés de manière à permettre aux notaires
+d’exercer leur profession de manière indépendante et à tenir compte en particulier de leur formation, de leur responsabilité et du risque entrepreneurial
+qu’ils encourent. *
 4
 
-Le Conseil-exécutif édicte
+Le Conseil-exécutif règle par voie d’ordonnance *
 
-a
-
-un barème-cadre échelonné pour les émoluments à percevoir lors de la
+a * un barème-cadre échelonné pour les émoluments à percevoir lors de la
 réception d’actes authentiques concernant des affaires ayant une valeur
-commerciale;
-b
-un barème-cadre pour les émoluments à percevoir lors de la réception
-d’actes authentiques concernant des affaires sans valeur commerciale.
+commerciale, le Conseil-exécutif pouvant toutefois prévoir un émolument
+perçu en fonction du temps requis conformément à la lettre b pour les affaires portant sur les gages immobiliers et, à titre exceptionnel, pour les
+affaires relevant du droit des sociétés;
+b * la fourchette du tarif horaire appliqué pour l’émolument perçu en fonction
+du temps requis, associée à un émolument minimal;
+c * les conditions auxquelles un ou une notaire peut réduire, lorsque des
+clients sont dans le besoin ou ont un statut d’utilité publique, l’émolument
+perçu en fonction du temps requis prévu par la fourchette du tarif horaire
+ou l’émolument minimal;
+d * d’autres possibilités de déroger au tarif minimal dans des cas exceptionnels.
 5
-A l’intérieur du cadre du barème, les émoluments se calculent selon les
-principes énoncés à l’alinéa 1.
-Art. 53
-Informations à la clientèle
+…*
+Art. 53 Informations à la clientèle
 1
-Lors de la réception de la réquisition d’authentification, le ou la notaire
-informe sa clientèle des principes de la réglementation des émoluments et des
+Lors de la réception de la réquisition d’authentification, le ou la notaire informe sa clientèle des principes de la réglementation des émoluments et des
 émoluments qui pourraient être perçus pour l’affaire.
-Art. 54
-Taxation officielle
+Art. 54 Taxation officielle
 1
 Le débiteur ou la débitrice du ou de la notaire ainsi que le ou la notaire peut
 faire taxer par l’autorité de surveillance les émoluments et débours dont le
@@ -984,49 +1085,43 @@ montant est contesté.
 
 Si la facture a été acquittée sans réserve, la taxation officielle ne peut plus
 être requise.
-Art. 55
-Introduction de la procédure
+Art. 55 Introduction de la procédure
 1
-Avant d’introduire une procédure de taxation officielle, dans les 30 jours
-suivant la réception de la première facture, le débiteur ou la débitrice doit
-demander au ou à la notaire une facture détaillée, établie selon les règles de
-calcul prévues par l’article 52, alinéa 1.
+Avant d’introduire une procédure de taxation officielle, dans les 30 jours suivant la réception de la première facture, le débiteur ou la débitrice doit demander au ou à la notaire une facture détaillée, établie selon les règles de calcul
+prévues par l’article 52, alinéa 1.
+
+169.11
+
+22
+
 2
 
 Le ou la notaire a l’obligation de produire la facture détaillée dans les 30
 jours.
-
-169.11
-
-18
-
 3
 
 La demande de taxation des émoluments et des débours doit être transmise
 à l’autorité de surveillance dans les 30 jours suivant la réception de la facture
-détaillée. La première facture et la facture détaillée doivent être jointes à la
-demande.
-Art. 56
-Compétence des tribunaux civils
+détaillée. La première facture et la facture détaillée doivent être jointes à la demande.
+Art. 56 Compétence des tribunaux civils
 1
 En cas de contestation au sujet des émoluments et des débours, le tribunal
 civil se prononce sur la qualité de débiteur du client.
 
-6 Responsabilité civile
-Art. 57
-Responsabilité dans l’exercice de l’activité principale
+6 Responsabilité patrimoniale *
+Art. 57 Responsabilité dans l’exercice de l’activité principale
 1
 Le ou la notaire est responsable envers les intéressés des dommages qu’il ou
-elle a occasionnés par ses actes illicites dans l’exercice de ses activités
-principales.
+elle a occasionnés par ses actes illicites dans l’exercice de ses activités principales. *
 2
 
-Il ou elle répond des fautes commises par ses collaborateurs et
-collaboratrices comme des siennes propres.
+Il ou elle répond des actes commis par ses collaborateurs et collaboratrices
+comme des siens propres. *
 3
 
-Si le ou la notaire a instrumenté correctement, il ou elle est n’est responsable
-que s’il y a eu faute grave de sa part pour les faits dommageables résultant
+Si le ou la notaire a instrumenté correctement, il ou elle n’est responsable
+qu'en cas de violation de son devoir de diligence pour les faits dommageables
+qui résultent *
 a
 b
 
@@ -1042,46 +1137,72 @@ renseignements juridiques qu’il ou elle leur a fournis. Il ou elle peut émett
 réserve à cet égard dans l’acte.
 5
 
-Pour la légalisation de signatures et de copies, le ou la notaire n’est pas
-responsable du contenu des actes.
+Pour la légalisation de signatures et de copies, le ou la notaire n’est pas responsable du contenu des actes.
 6
 
 En ce qui concerne la naissance, le calcul et l’extinction de prétentions en
-dommages-intérêts, les dispositions du Code des obligations (CO) 1), relatives à
+dommages-intérêts, les dispositions du Code des obligations (CO)5), relatives à
 la responsabilité fondée sur les actes illicites, sont applicables comme droit
 cantonal supplétif.
-7
-
-1)
-
-Toute responsabilité du canton est exclue.
+5)
 
 RS 220
 
-19
+23
+7
 
 169.11
 
-Art. 58
-Responsabilité dans l’exercice de l’activité accessoire
+…*
+
+Art. 58 Responsabilité dans l’exercice de l’activité accessoire
 1
-La responsabilité civile du ou de la notaire lors de l’exercice d’une activité
-accessoire est régie par les dispositions du droit privé.
-Art. 59
-Caution et assurance responsabilité civile professionnelle
+La responsabilité patrimoniale du ou de la notaire lors de l’exercice d’une activité accessoire est régie par les dispositions du droit privé. *
+Art. 58a *
+Responsabilité de l’étude de notaires constituée en SA ou en
+Sàrl
+1
+La SA ou la Sàrl de notaires peut engager sa responsabilité patrimoniale au
+sens des articles 57 et 58 pour les notaires qu’elle emploie.
+2
+
+Dans ce cas, elle doit le prévoir dans ses statuts.
+
+3
+
+La clientèle doit être informée de manière appropriée sur le fait que la SA ou
+la Sàrl de notaires engage sa responsabilité patrimoniale.
+4
+
+Si la SA ou la Sàrl de notaires a engagé sa responsabilité patrimoniale, la
+personne employée en tant que notaire répond à titre subsidiaire en vertu des
+articles 57 et 58.
+Art. 59 Assurance responsabilité civile professionnelle *
 1
 Pour pouvoir répondre à d’éventuelles demandes en réparation fondées sur
-sa responsabilité civile, le ou la notaire doit déposer une caution et conclure
-une assurance responsabilité civile professionnelle d’un montant approprié.
+sa responsabilité patrimoniale, le ou la notaire doit conclure une assurance responsabilité civile professionnelle d’un montant approprié. *
+1a
+
+Pour pouvoir répondre à d’éventuelles demandes en réparation fondées sur
+sa propre responsabilité patrimoniale et sur celle des notaires qu’elle emploie,
+une SA ou une Sàrl de notaires doit conclure une assurance responsabilité civile professionnelle d’un montant approprié. *
 2
 
 Le Conseil-exécutif règle les détails par voie d’ordonnance.
 
-Art. 60
-Contestations
+Art. 59a *
+Responsabilité du canton
+1
+Le canton est responsable uniquement et à titre subsidiaire lorsqu’il a contribué à causer un dommage du fait de l’exercice insuffisant de son obligation de
+surveillance.
+Art. 60 Contestations
 1
 Les tribunaux civils statuent sur les demandes en réparation découlant de
 l’exercice des activités notariales.
+
+169.11
+
+24
 
 7 Dispositions pénales
 Art. 61
@@ -1089,8 +1210,7 @@ Art. 61
 Toute personne qui, intentionnellement ou par négligence, exerce, sans avoir
 été inscrite au registre des notaires, des fonctions relevant de la compétence
 des notaires, ou qui s’arroge le titre de notaire sans qu’il lui ait été attribué par
-une autorité compétente suisse ou étrangère, sera punie d’une amende
-pouvant aller jusqu’à 10 000 francs.
+une autorité compétente suisse ou étrangère, sera punie d’une amende pouvant aller jusqu’à 10 000 francs.
 2
 
 En présence d’un état de fait pour lequel le droit fédéral prévoit une peine
@@ -1108,13 +1228,8 @@ L’autorité de surveillance les inscrit d’office au registre des notaires da
 six mois qui suivent l’entrée en vigueur de la présente loi. Ils sont autorisés à
 exercer des activités principales même avant leur inscription.
 
-169.11
-
-20
-
 8.2 Dispositions finales
-Art. 63
-Modification d’actes législatifs
+Art. 63 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
@@ -1122,24 +1237,38 @@ Les actes législatifs suivants sont modifiés:
 3.
 4.
 5.
+6)
+
+Loi du 16 mars 1995 sur les préfets et les préfètes (LPr):6)
+Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA):7)
+Loi du 14 mars 1995 sur l’organisation des juridictions civile et pénale
+(LOJ):8)
+Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS):9)
+Loi du 18 mars 1992 concernant les impôts sur les mutations et sur la
+constitution de gages (LIMG):10)
+
+Abrogée par L du 28. 3. 2006 sur les préfets et les préfètes (LPr); RSB 152.321
+RSB 155.21
+Abrogée par L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public
+(LOJM); RSB 161.1
+9)
+RSB 211.1
+10)
+RSB 215.326.2
+7)
+8)
+
+25
 6.
 7.
 8.
 
-Loi du 16 mars 1995 sur les préfets et les préfètes (LPr): 1)
-Loi du 23 mai 1989 sur la procédure et la juridiction administratives
-(LPJA):2)
-Loi du 14 mars 1995 sur l’organisation des juridictions civile et pénale
-(LOJ):3)
-Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS): 4)
-Loi du 18 mars 1992 concernant les impôts sur les mutations et sur la
-constitution de gages (LIMG):5)
-Loi du 16 septembre 1992 sur les subventions cantonales (LCSu): 6)
-Loi du 21 mai 2000 sur les impôts (LI):7)
-Loi du 9 juin 1985 sur les constructions (LC):8)
+169.11
+Loi du 16 septembre 1992 sur les subventions cantonales (LCSu):11)
+Loi du 21 mai 2000 sur les impôts (LI):12)
+Loi du 9 juin 1985 sur les constructions (LC):13)
 
-Art. 64
-Abrogation d’actes législatifs
+Art. 64 Abrogation d’actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -1153,48 +1282,58 @@ décret du 24 juin 1993 sur les émoluments des notaires (RSB 169.81),
 décret du 18 mai 1892 concernant les cautionnements de fonctionnaires
 et d’officiers publics (RSB 930.41).
 
-Art. 65
-Entrée en vigueur
+Art. 65 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur de la présente loi.
 
+T1 Dispositions transitoires de la modification du 12.03.2020 *
+Art. T1-1 *
+Evaluation
+1
+Le Conseil-exécutif examine, huit ans après l’entrée en vigueur de la présente
+modification et de ses dispositions d’exécution, l’organisation des études de
+notaires bernoises, les revenus des notaires ainsi que leurs émoluments.
+2
+
+Il vérifie en particulier l’incidence des formes d’organisation plus étendues sur
+l’indépendance des études de notaires bernoises et leur répartition sur le territoire cantonal.
+3
+
+Il détermine notamment, au-delà de la situation générale des revenus des notaires bernois, la part que représentent les émoluments dans leur revenu global.
+4
+
+Il examine en particulier, en ce qui concerne les types d’émoluments des notaires, si et comment la marge d’appréciation prévue pour les calculer est entièrement exploitée dans la pratique.
+5
+
+Les notaires bernois ont l’obligation de participer lors de l’évaluation.
+
+6
+
+Le Conseil-exécutif présente ensuite un rapport au Grand Conseil.
+
+11)
+
+RSB 641.1
+RSB 661.11
+13)
+RSB 721.0
+12)
+
+169.11
 Berne, le 22 novembre 2005
 
-1)
-2)
-3)
-
-4)
-5)
-6)
-7)
-8)
-
+26
 Au nom du Grand Conseil,
 le président: Koch
 le vice-chancelier: Krähenbühl
-
-Abrogée par L du 28. 3. 2006 sur les préfets et les préfètes (LPr); RSB 152.321
-RSB 155.21
-Abrogée par L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public
-(LOJM); RSB 161.1
-RSB 211.1
-RSB 215.326.2
-RSB 641.1
-RSB 661.11
-RSB 721.0
-
-21
-
-169.11
 
 ACE no 853 du 26 avril 2006:
 entrée en vigueur le 1er juillet 2006
 Approuvée par le Département fédéral de justice et police le 18 avril 2006
 
-169.11
+27
 
-22
+169.11
 
 Tableau des modifications par date de décision
 Décision
@@ -1205,9 +1344,42 @@ Décision
 10.04.2008
 10.04.2008
 16.06.2011
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.07.2006
 01.01.2009
 01.01.2009
@@ -1215,6 +1387,40 @@ vigueur
 01.01.2009
 01.01.2009
 01.01.2012
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Elément
 
@@ -1229,6 +1435,40 @@ Art. 40
 Art. 40 al. 1
 Art. 40 al. 4
 Art. 28
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 3 al. 4
+Art. 3 al. 5
+Art. 4
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 5
+Art. 4a
+Art. 5 al. 5a
+Art. 5a al. 1
+Art. 7 al. 1, d
+Art. 7 al. 1, e
+Art. 7 al. 1, f
+Art. 9 al. 1, c
+Art. 9 al. 1, f
+Art. 9 al. 1, i
+Art. 9 al. 2
+Art. 16 al. 1, c
+Art. 16 al. 2
+Art. 20a
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 25 al. 2
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26a
+Art. 27 al. 3
+Art. 28 al. 2
+Art. 32 al. 2, c
+Art. 33
+Art. 33 al. 1
+Art. 33a
 
 première version
 introduit
@@ -1237,6 +1477,40 @@ titre modifié
 modifié
 abrogé
 modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+titre modifié
+modifié
+introduit
 
 06-40
 08-109
@@ -1245,10 +1519,319 @@ modifié
 08-109
 08-109
 11-116
-
-23
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
 
 169.11
+Décision
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+
+28
+Entrée en vigueur
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2a
+Art. 36 al. 3
+Art. 36 al. 4
+Art. 36a
+Art. 36b
+Art. 38 al. 1
+Art. 41a
+Art. 42
+Art. 42 al. 1
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44 al. 3a
+Art. 44 al. 4
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 47
+Art. 47 al. 2a
+Art. 47 al. 3
+Art. 48 al. 2
+Art. 49a
+Art. 50 al. 4
+Art. 51 al. 1, f
+Art. 51 al. 1, g
+Art. 51 al. 2
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 3
+Art. 52 al. 4
+Art. 52 al. 4, a
+Art. 52 al. 4, b
+Art. 52 al. 4, c
+Art. 52 al. 4, d
+Art. 52 al. 5
+Titre 6
+Art. 57 al. 1
+Art. 57 al. 2
+Art. 57 al. 3
+Art. 57 al. 7
+Art. 58 al. 1
+Art. 58a
+Art. 59
+
+titre modifié
+modifié
+introduit
+abrogé
+abrogé
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+titre modifié
+
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+
+29
+Décision
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+
+169.11
+Entrée en vigueur
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 59 al. 1
+Art. 59 al. 1a
+Art. 59a
+Titre T1
+Art. T1-1
+
+modifié
+introduit
+introduit
+introduit
+introduit
+
+21-038
+21-038
+21-038
+21-038
+21-038
+
+169.11
+
+30
 
 Tableau des modifications par disposition
 Elément
@@ -1256,47 +1839,497 @@ Elément
 Décision
 
 Texte législatif
+Art. 3 al. 1
+Art. 3 al. 2
+Art. 3 al. 3
+Art. 3 al. 4
+Art. 3 al. 5
+Art. 4
+Art. 4 al. 2
+Art. 4 al. 3
+Art. 4 al. 5
+Art. 4a
+Art. 5 al. 5a
 Art. 5a
+Art. 5a al. 1
+Art. 7 al. 1, d
+Art. 7 al. 1, e
+Art. 7 al. 1, f
 Art. 9 al. 1, c
+Art. 9 al. 1, c
+Art. 9 al. 1, f
+Art. 9 al. 1, i
+Art. 9 al. 2
+Art. 16 al. 1, c
+Art. 16 al. 2
+Art. 20a
+Art. 22 al. 2
+Art. 22 al. 3
+Art. 25 al. 2
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26a
+Art. 27 al. 3
 Art. 28
-Art. 40
-Art. 40 al. 1
-Art. 40 al. 4
+Art. 28 al. 2
+Art. 32 al. 2, c
+Art. 33
+Art. 33 al. 1
+Art. 33a
+Art. 36
+Art. 36 al. 1
+Art. 36 al. 2a
 
 22.11.2005
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
 10.04.2008
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
 10.04.2008
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
 16.06.2011
-10.04.2008
-10.04.2008
-10.04.2008
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.07.2006
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 01.01.2009
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 01.01.2009
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+introduit
+introduit
+introduit
+introduit
+titre modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
 introduit
 modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+abrogé
+modifié
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+
+06-40
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+08-109
+21-038
+21-038
+21-038
+21-038
+08-109
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+11-116
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+
+31
+
+169.11
+
+Elément
+
+Décision
+
+Art. 36 al. 3
+Art. 36 al. 4
+Art. 36a
+Art. 36b
+Art. 38 al. 1
+Art. 40
+Art. 40 al. 1
+Art. 40 al. 4
+Art. 41a
+Art. 42
+Art. 42 al. 1
+Art. 44 al. 1
+Art. 44 al. 2
+Art. 44 al. 3
+Art. 44 al. 3a
+Art. 44 al. 4
+Art. 45 al. 1
+Art. 45 al. 2
+Art. 47
+Art. 47 al. 2a
+Art. 47 al. 3
+Art. 48 al. 2
+Art. 49a
+Art. 50 al. 4
+Art. 51 al. 1, f
+Art. 51 al. 1, g
+Art. 51 al. 2
+Art. 52 al. 1
+Art. 52 al. 2
+Art. 52 al. 3
+Art. 52 al. 4
+Art. 52 al. 4, a
+Art. 52 al. 4, b
+Art. 52 al. 4, c
+Art. 52 al. 4, d
+Art. 52 al. 5
+Titre 6
+Art. 57 al. 1
+Art. 57 al. 2
+Art. 57 al. 3
+Art. 57 al. 7
+Art. 58 al. 1
+Art. 58a
+Art. 59
+
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+10.04.2008
+10.04.2008
+10.04.2008
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+
+Entrée en vigueur
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.01.2009
+01.01.2009
+01.01.2009
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Modification
+
+Référence ROB
+
+abrogé
+abrogé
+introduit
+introduit
 modifié
 titre modifié
 modifié
 abrogé
+introduit
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+titre modifié
 
-06-40
+21-038
+21-038
+21-038
+21-038
+21-038
 08-109
 08-109
-11-116
 08-109
-08-109
-08-109
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+21-038
+
+169.11
+
+32
+
+Elément
+
+Décision
+
+Art. 59 al. 1
+Art. 59 al. 1a
+Art. 59a
+Titre T1
+Art. T1-1
+
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+12.03.2020
+
+Entrée en vigueur
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Modification
+
+Référence ROB
+
+modifié
+introduit
+introduit
+introduit
+introduit
+
+21-038
+21-038
+21-038
+21-038
+21-038
