@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20210401/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20210401-it-xml-2.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20210601/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20210601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>delle cure medico-sanitarie
 
-(Ordinanza sulle prestazioni, OPre)[^1]
+(Ordinanza sulle prestazioni, OPre)**[^1]**
 
-del 29 settembre 1995 (Stato 1° aprile 2021)
+del 29 settembre 1995 (Stato 1° giugno 2021)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -527,7 +527,7 @@ In caso di maternità, l’assicurazione assume gli esami di controllo seguenti 
 | Misura | Condizione |
 |---|---|
 | a. Controlli |  |
-| 1. Sette esami in caso di gravidanza normale | – *Prima consultazione:* anamnesi, esame clinico e vaginale, consigli, esame delle varici e degli edemi alle gambe. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA).*–* *Ulteriori consultazioni:* controllo dello stato di salute generale, in particolare del peso, della pressione sanguigna, dello stato del fondo, uroscopia e ascoltazione dei toni cardiaci fetali. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA). Consulenza approfondita sulla gravidanza, segnatamente se insorgono disturbi in relazione ad essa.– Se i controlli sono effettuati esclusivamente da medici, questi ultimi segnalano all’assicurata che un colloquio di consulenza con la levatrice secondo l’articolo 14 è opportuno nel secondo trimestre di gravidanza. |
+| 1. Sette esami in caso di gravidanza normale | – *Prima consultazione:* anamnesi, esame clinico e vaginale, consigli, esame delle varici e degli edemi alle gambe. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA).*–**Ulteriori consultazioni:* controllo dello stato di salute generale, in particolare del peso, della pressione sanguigna, dello stato del fondo, uroscopia e ascoltazione dei toni cardiaci fetali. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA). Consulenza approfondita sulla gravidanza, segnatamente se insorgono disturbi in relazione ad essa.– Se i controlli sono effettuati esclusivamente da medici, questi ultimi segnalano all’assicurata che un colloquio di consulenza con la levatrice secondo l’articolo 14 è opportuno nel secondo trimestre di gravidanza. |
 | 2. In caso di gravidanza a rischio | Ripetizione di esami secondo la valutazione clinica |
 | b. Controllo agli ultrasuoni |  |
 | 1. In caso di gravidanza normale: un esame di routine tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana di gravidanza; un esame di routine tra la 20<sup>a</sup> e la 23<sup>a</sup> settimana di gravidanza | Dopo approfondito colloquio, con spiegazioni e consulenza, che dev’essere documentato. Effettuazione, secondo le «Raccomandazioni relative agli esami con ultrasuoni durante la gravidanza» della Società Svizzera di Ultrasuoni in Medicina (SSUM), Sezione ginecologia e ostetricia, 3<sup>a</sup> edizione (2019)[^123].<br> Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012[^124]. |
