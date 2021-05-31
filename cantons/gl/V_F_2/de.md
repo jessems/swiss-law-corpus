@@ -3,23 +3,19 @@ jurisdiction: "GL"
 number: "V F/2"
 title: "Verordnung zum Gesetz über den Zivilschutz"
 lang: "de"
-version: "2014-04-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20F/2/versions/1391/show_as_json"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/243501/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7647"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-V F/2
+Verordnung zum Gesetz über den Zivilschutz (Zivilschutzverordnung, ZSVO)
 
-Verordnung zum Gesetz über den Zivilschutz
-
-(Zivilschutzverordnung, ZSVO)
-
-Vom 18.03.2014 (Stand 01.04.2014)
+Vom 18. März 2014 (Stand 1. Juni 2021)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 99 Buchstabe b der Verfassung des Kantons Glarus[^1], die Artikel 3 Absatz 2, 6 Absatz 2, 7 Absatz 3, 11 Absatz 1, 12 Absatz 1, 14, 15 Absatz 1, 20 des Gesetzes über den Zivilschutz[^2] sowie Artikel 4 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten, Katastrophen und in Notlagen,
+gestützt auf Artikel 99 Buchstabe b der Verfassung des Kantons Glarus[^1], die Artikel 3 Absatz 2, 6 Absatz 2, 7 Absatz 3, 11 Absatz 1, 12 Absatz 1, 14, 15 Absatz 1, 20 des Gesetzes über den Zivilschutz[^2] sowie Artikel 4 des Bundesgesetzes über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen (KGSG)[^3], \*
 
 verordnet:
 
@@ -45,99 +41,87 @@ verordnet:
 
 ###### Art. 4 Gliederung
 
-<sup>1</sup> Die Zivilschutzorganisation (ZSO) setzt sich aus verschiedenen Formationen (Kompanien, Züge, Gruppen) zusammen, die mit einer der folgenden Aufgaben betraut sind:
+<sup>1</sup> Die Zivilschutzorganisation (Zivilschutz) setzt sich aus verschiedenen Formationen (Kompanien, Züge, Gruppen) zusammen, die mit einer der folgenden Aufgaben betraut sind: \*
 
-- a. Unterstützung;
-- b. Schutz und Betreuung;
-- c. Führungsunterstützung;
-- d. Versorgung;
-- e. Anlagewartung;
+- a. \* Führungsunterstützung;
+- b. \* Schutz, Betreuung und Sanität;
+- c. \* Technische Hilfe;
+- d. \* Logistik;
+- e. \* Infrastrukturwartung;
 - f. Kulturgüterschutz;
-- g. Kommunikation;
-- h. Dammüberwachung;
-- i. Polizeiverstärkung;
-- j. Reserve.
+- g. \* Care;
+- h. \* Sicherheit;
+- i. \* Dammüberwachung;
+- j. \* Drohnen.
 
-<sup>2</sup> Die Hauptabteilung legt die weiteren Einzelheiten der Organisation fest. Diese sind dem Departement zur Genehmigung zu unterbreiten.
+<sup>2</sup> Die Hauptabteilung legt die weiteren Einzelheiten der Organisation fest, insbesondere erstellt sie Pflichtenhefte für die verschiedenen Funktionen. Diese sind dem Departement zur Genehmigung zu unterbreiten. \*
 
-###### Art. 5 Grade
+###### Art. 5 \*…
 
-<sup>1</sup> Der Kommandant der ZSO bekleidet den Grad eines Oberstleutnants, seine Stellvertreter den Grad eines Majors.
+###### Art. 6 Ausbildung \*
 
-<sup>2</sup> Die Hauptabteilung legt die weiteren Dienstgrade und die Bedingungen für die Beförderung in Richtlinien fest. Diese sind dem Departement zur Genehmigung zu unterbreiten.
-
-<sup>3</sup> Die Vornahme der Beförderung kann vom Departement ganz oder teilweise dem Zivilschutzkommandanten übertragen werden.
-
-###### Art. 6 Rekrutierung, Ausbildung
-
-<sup>1</sup> Über die Aufnahme von Freiwilligen in die ZSO und die Einteilung in die Formationen entscheidet der Zivilschutzkommandant. Er meldet den Bedarf an Schutzdienstpflichtigen für die verschiedenen Grundfunktionen dem Rekrutierungscenter.
-
-<sup>2</sup> Das Departement legt den Sollbestand der ZSO fest. Wenn dieser erreicht ist, teilt der Zivilschutzkommandant den Überbestand an Schutzdienstpflichtigen in die Personalreserve ein.
-
-<sup>3</sup> Die Hauptabteilung veröffentlicht jährlich bis spätestens 30. November das Ausbildungsprogramm für das kommende Jahr. Dieses enthält insbesondere Art, Datum und Ort der Kurse.
+<sup>1–3</sup> … \*
 
 <sup>4</sup> Dem Departement wird über die gesetzten Ausbildungsziele sowie deren Erreichung mindestens einmal jährlich Bericht erstattet.
 
-<sup>5</sup> Die Schutzdienstpflichtigen werden in der Regel bis spätestens 30. November des Vorjahres mit einer Dienstvoranzeige über die geplanten Dienstleistungen informiert. Die Zustellung des Aufgebots erfolgt vorbehältlich Artikel 34 Absatz 2 durch die Hauptabteilung mindestens sechs Wochen vor Dienstbeginn.
+<sup>5</sup> Die Schutzdienstpflichtigen werden bis spätestens 31. Januar mit einer Dienstvoranzeige über die im entsprechenden Jahr geplanten Dienstleistungen informiert. \*
 
-<sup>6</sup> Die Grundausbildung und die Weiterbildungskurse der Schutzdienstpflichtigen werden zusammen mit den Kantonen Luzern, Uri, Schwyz, Obwalden, Nidwalden und Zug durchgeführt. Die Grundausbildung sowie die Weiterbildungs- und Wiederholungskurse dürfen ausserhalb des Kantons erfolgen.
+<sup>6</sup> Ausbildung und Wiederholungskurse der Schutzdienstpflichtigen werden zusammen mit dem Kanton Graubünden sowie im Rahmen der Arbeitsgruppe Ostschweiz (AGO) durchgeführt. Sie dürfen ausserhalb des Kantons erfolgen. \*
 
 ###### Art. 7 Einsatz im Ereignis
 
 <sup>1</sup> Die Kompetenz zum Aufgebot der Schutzdienstpflichtigen in Krisensituationen (Katastrophen, Notlagen, Gewalt unterhalb der Kriegsschwelle sowie bewaffnete Konflikte) richtet sich grundsätzlich nach den Bestimmungen der Bevölkerungsschutzgesetzgebung.
 
-<sup>2</sup> Den Gemeindeführungsorganisationen kommt in Krisensituationen eine selbstständige Aufgebotskompetenz für die Formation der Führungsunterstützung zu. Weitere Mittel der ZSO zur Unterstützung sind von dieser bei der Hauptabteilung bzw. bei der Kantonalen Führungsorganisation zu beantragen.
+<sup>2</sup> Die Gemeindeführungsorganisationen beantragen in Krisensituationen von ihnen benötigte Mittel des Zivilschutzes bei der Hauptabteilung bzw. bei der Kantonalen Führungsorganisation, die entsprechend der Lage den Zivilschutz aufbieten. \*
 
-<sup>3</sup> Zur Bewältigung von Gross- und Alltagsereignissen sowie für Instandstellungsarbeiten können die Schutzdienstpflichtigen vorbehältlich Artikel 34 Absatz 2 von der Hauptabteilung und in dringlichen Fällen vom Zivilschutzkommandanten aufgeboten werden.
+<sup>3</sup> Zur Bewältigung von Gross- und Alltagsereignissen kann der Zivilschutz von der Hauptabteilung und in dringlichen Fällen vom Zivilschutzkommando aufgeboten werden. \*
 
-<sup>4</sup> Bei Grossereignissen ist zudem der Einsatzleiter befugt, direkt die Kommandogruppe der ZSO aufzubieten. Über das weitere Vorgehen entscheidet der Zivilschutzkommandant.
+<sup>4</sup> Bei Grossereignissen bestehen folgende weitere Aufgebotskompetenzen: \*
 
-<sup>5</sup> Die Frist für das Aufgebot und dessen Form richtet sich nach der Art des Ereignisses. Mündliche oder technisch übermittelte Aufgebote sind verbindlich.
+- a. \* Abteilungsleitung Zivilschutz und Zivilschutzkommando durch die Einsatzleitung über die Kantonale Notrufzentrale;
+- b. \* Einsatzleitung Care durch die Kantonspolizei über die Kantonale Notrufzentrale unter Mitteilung an Abteilungsleitung Zivilschutz.
 
-<sup>6</sup> Zur Überprüfung der Einsatzbereitschaft und der Funktion der technischen Systeme wird regelmässig durch die Einsatzzentrale der Kantonspolizei ein Probealarm durchgeführt.
+<sup>5</sup> Aufgebot und Einsatz können je nach Art des Ereignisses kurzfristig erfolgen. Mündliche und elektronisch übermittelte Aufgebote sind verbindlich. \*
+
+<sup>6</sup> Zur Überprüfung der Einsatzbereitschaft und der Funktion der technischen Systeme wird regelmässig durch die Kantonale Notrufzentrale ein Probealarm durchgeführt. \*
 
 ###### Art. 8 Einsatz zu Gunsten der Gemeinschaft
 
-<sup>1</sup> Gemeinschaftseinsätze, insbesondere für Behörden, Organisationen oder Vereine können erbracht werden, wenn kumulativ:
+<sup>1</sup> … \*
 
-- a. die Gesuchsteller ihre Aufgaben mit eigenen Mitteln nicht bewältigen können;
-- b. der Gemeinschaftseinsatz mit dem Zweck und den Aufgaben des Zivilschutzes übereinstimmt und der Anwendung des in der Ausbildung erworbenen Wissens und Könnens dient;
-- c. der Gemeinschaftseinsatz private Unternehmen nicht übermässig konkurrenziert;
-- d. das unterstützte Vorhaben nicht überwiegend dem Ziel der Geldmittelbeschaffung dient.
-
-<sup>2</sup> Das Gesuch ist spätestens bis zum 31. August des Vorjahres einzureichen. Auf verspätet eingereichte Gesuche kann nur in begründeten Ausnahmefällen eingetreten werden.
+<sup>2</sup> Der Veranstalter reicht das Gesuch um einen Einsatz zu Gunsten der Gemeinschaft spätestens ein Jahr vor Beginn des Einsatzes ein. Er hat darzulegen, dass die gesetzlichen Voraussetzungen dafür erfüllt sind. Auf verspätet eingereichte Gesuche kann nur in begründeten Ausnahmefällen eingetreten werden. \*
 
 <sup>3</sup> Das Departement entscheidet über die Bewilligung von Gemeinschaftseinsätzen bzw. das Aufgebot hierzu. Es werden insbesondere Ort, Zeit und Dauer des Einsatzes, die Anzahl der höchstens zu leistenden Diensttage sowie der Kostenrahmen festgelegt.
 
-<sup>4</sup> Die weiteren erforderlichen Einzelheiten, insbesondere der Abschluss von Versicherungen und die Verteilung der Kosten, werden zwischen der Hauptabteilung und den Gesuchstellern in einer separaten Vereinbarung geregelt. Deren Abschluss bzw. Einhaltung bildet Voraussetzung für die Bewilligung.
+<sup>4</sup> Die weiteren erforderlichen Einzelheiten, insbesondere der Abschluss von ausreichenden Versicherungen und die Verteilung der Kosten, werden zwischen der Hauptabteilung und den Gesuchstellern in einer separaten Vereinbarung geregelt. Deren Abschluss bzw. Einhaltung bildet Voraussetzung für die Bewilligung. \*
 
-<sup>5</sup> Der Kanton trägt grundsätzlich die Kosten für Sold, Aufgebot, Reise und Unterkunft. Die übrigen Kosten, wie beispielsweise für Verpflegung und Betriebsstoffe, gehen in der Regel zulasten der Gesuchsteller. Ausgenommen von der Kostenteilung sind die Gemeinden.
+<sup>5–6</sup> … \*
 
-<sup>6</sup> Die Schutzdienstpflichtigen können umgehend und ohne Kostenfolge abgezogen werden, wenn eine Krisensituation eintritt oder die in der Bewilligung gemachten Auflagen nicht eingehalten werden.
+###### Art. 9 Medizinische Beurteilung der Schutzdienstfähigkeit \*
 
-###### Art. 9 Medizinische Beurteilung der Dienstfähigkeit
+<sup>1</sup> Die Hauptabteilung bestimmt die Vertrauensärzte, die für die medizinische Beurteilung der Schutzdienstfähigkeit zuständig sind. \*
 
-<sup>1</sup> Die von der Hauptabteilung bestimmten Vertrauensärzte sind auch verantwortlich für die ärztliche Versorgung der Schutzdienstpflichtigen anlässlich der Dienstleistungen gemäss Artikel 15 Buchstabe b der eidgenössischen Verordnung über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
+###### Art. 10 Widerhandlungen während des Dienstes \*
 
-###### Art. 10 Störung von Diensten
+<sup>1</sup> Schutzdienstpflichtige, die während der Dienstleistung den gesetzlichen Bestimmungen der Zivilschutzgesetzgebung zuwiderhandeln, können vom zuständigen Offizier der Zivilschutzformation weggewiesen werden. \*
 
-<sup>1</sup> Bei schwerwiegender Störung der Dienstleistung können Schutzdienstpflichtige vom zuständigen Offizier der Zivilschutzformation weggewiesen werden.
-
-<sup>2</sup> Weggewiesene Schutzdienstpflichtige werden zur Nachholung der Dienstleistung aufgeboten.
+<sup>2</sup> … \*
 
 ###### Art. 11 Kontrollführung
 
 <sup>1</sup> Zivilschutzrelevante Daten können zur Erfüllung der gesetzlichen Aufgaben im Personal-Informationssystem der Armee und bei den Einwohnerkontrollen elektronisch abgerufen werden.
 
+<sup>2</sup> Schutzdienstpflichtige teilen Änderungen ihrer Telefonnummern und Mailadressen innert 14 Tagen der Hauptabteilung mit. \*
+
 ###### Art. 12 Ausrüstung
 
-<sup>1</sup> Art und Umfang der selber und vom Bund beschafften Mindestausrüstung der ZSO wird von der Hauptabteilung in einer Liste festgehalten und regelmässig kontrolliert.
+<sup>1</sup> Art und Umfang der selber und vom Bund beschafften Mindestausrüstung des Zivilschutzes wird von der Hauptabteilung in einer Liste festgehalten und regelmässig kontrolliert. \*
 
 <sup>2</sup> Die Schutzdienstpflichtigen geben die persönliche Ausrüstung bei ihrer Entlassung aus dem Zivilschutz oder beim Wegzug aus dem Kanton wieder ab.
 
 <sup>3</sup> Überzählige Ausrüstung kann verkauft oder, wenn damit unverhältnismässige Aufwendungen verbunden sind, kostenlos weitergegeben oder entsorgt werden.
 
-<sup>4</sup> Die Beschaffung der Ausrüstung erfolgt über das Schweizerische Materialforum für Zivilschutzmaterial.
+<sup>4</sup> … \*
 
 # 3. Schutzräume
 
@@ -171,11 +155,11 @@ verordnet:
 
 <sup>2</sup> Die Frist für eine Mängelbehebung beträgt drei Monate. Die Nachkontrolle und Schlussabnahme erfolgen innert zweier Monate nach Ablauf der Frist für die Mängelbehebung.
 
-###### Art. 19 Kontrolle
+###### Art. 19 Periodische Schutzraumkontrolle \*
 
 <sup>1</sup> Die Fachstelle Schutzbauten kontrolliert periodisch, mindestens alle zehn Jahre, die Betriebsbereitschaft und den Unterhalt der bestehenden Schutzräume nach den Vorgaben des Bundes.
 
-<sup>2</sup> Die Frist für die Mängelbehebung beträgt drei Monate und diejenige für die Nachkontrolle durch die Fachstelle Schutzbauten zwei Monate.
+<sup>2</sup> Die Frist für die Mängelbehebung nach der periodisch durchgeführten Kontrolle beträgt drei Monate und diejenige für die Nachkontrolle durch die Fachstelle Schutzbauten zwei Monate. \*
 
 <sup>3</sup> Das Departement kann die Kontrolle der Schutzräume ganz oder teilweise einem Dienstleister ausserhalb der Verwaltung übertragen.
 
@@ -199,7 +183,9 @@ verordnet:
 
 ###### Art. 22 Aufhebung
 
-<sup>1</sup> Die Hauptabteilung entscheidet auf Antrag der Gemeinde gemäss Artikel 29 der eidgenössischen Verordnung über den Zivilschutz über die Aufhebung von Schutzräumen. Werden öffentliche Schutzräume aufgehoben, die den Mindestanforderungen entsprechen, sind allfällige an deren Bau geleistete Kantonsbeiträge zurückzuerstatten, es sei denn, die Aufhebung wurde vom Kanton angeordnet.
+<sup>1</sup> Die Fachstelle Schutzbauten entscheidet auf Antrag der Eigentümerschaft gemäss Artikel 82 der Bundeszivilschutzverordnung[^4] über die Aufhebung von Schutzräumen unter der Berücksichtigung der Schutzplatzbilanz. \*
+
+<sup>2</sup> Werden öffentliche Schutzräume aufgehoben, welche den Mindestanforderungen entsprechen, sind allfällige an deren Bau geleistete Kantonsbeiträge zurückzuerstatten, es sei denn, die Aufhebung wurde vom Kanton angeordnet. \*
 
 # 4. Schutzanlagen
 
@@ -223,7 +209,7 @@ verordnet:
 
 <sup>1</sup> Begehren um zivilschutzfremde Nutzung der Schutzanlagen des Kantons und der Gemeinden sind an die jeweiligen Eigentümer zu richten.
 
-<sup>2</sup> Die Fachstelle Schutzbauten bzw. die zuständige Verwaltungsbehörde der Gemeinde kann diese insbesondere dann bewilligen, wenn keine Gründe entgegenstehen, wie Eigenbedarf der Zivilschutzorganisation oder der übrigen Partnerorganisationen.
+<sup>2</sup> Die Fachstelle Schutzbauten bzw. die zuständige Verwaltungsbehörde der Gemeinde kann diese insbesondere dann bewilligen, wenn keine überwiegenden Interessen entgegenstehen, insbesondere Eigenbedarf des Zivilschutzes oder der übrigen Partnerorganisationen. \*
 
 <sup>3</sup> Die Einzelheiten werden mit dem Nutzer in einer Vereinbarung geregelt. Für die Nutzung können Kosten erhoben werden. Diese gehen an die Eigentümerschaft.
 
@@ -249,7 +235,7 @@ verordnet:
 
 ###### Art. 30 Sicherung der Kulturgüter
 
-<sup>1</sup> Die Hauptabteilung Kultur ist die für die Sicherung der Kulturgüter zuständige Stelle gemäss Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten, Katastrophen und Notlagen.
+<sup>1</sup> Die Hauptabteilung Kultur ist die für die Sicherung der Kulturgüter zuständige Stelle gemäss Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten, bei Katastrophen und in Notlagen. \*
 
 <sup>2</sup> Sie erfüllt sämtliche Aufgaben, die dem Kanton übertragen sind und für die keine andere Behörde zuständig ist, insbesondere die
 
@@ -259,7 +245,7 @@ verordnet:
 
 ###### Art. 31 Kulturgüterschutzformation
 
-<sup>1</sup> Der Hauptabteilung Kultur stehen für die Erfüllung ihrer Aufgaben die Schutzdienstpflichtigen der Kulturgüterschutzformation der ZSO zur Verfügung.
+<sup>1</sup> Der Hauptabteilung Kultur stehen für die Erfüllung ihrer Aufgaben die Schutzdienstpflichtigen der Kulturgüterschutzformation in Absprache mit der Hauptabteilung Militär und Zivilschutz zur Verfügung. \*
 
 <sup>2</sup> Sie wirkt bei der Ausbildung der Schutzdienstpflichtigen der Kulturgüterschutzgruppe mit, erstellt für diese Ausbildungsunterlagen und beantragt bei der Hauptabteilung Militär und Zivilschutz die erforderliche Ausrüstung.
 
@@ -275,25 +261,26 @@ verordnet:
 
 <sup>3</sup> Sie kann die Eigentümer- oder Besitzerschaft unbeweglicher oder beweglicher Kulturgüter von nationaler Bedeutung verpflichten, bauliche Massnahmen zu deren Schutz zu treffen oder zu dulden.
 
-# 7. Polizeiverstärkung
+# 7. Formation Sicherheit \*
 
 ###### Art. 34
 
-<sup>1</sup> Zur Unterstützung der Kantonspolizei kann die Polizeiverstärkung für folgende Aufgaben eingesetzt werden:
+<sup>1</sup> Zur Unterstützung der Kantonspolizei kann die Sicherheitsformation für folgende Aufgaben eingesetzt werden: \*
 
 - a. Zutrittskontrollen und Objektschutz;
 - b. Überwachungen;
 - c. Absperrungen und Umleitungen;
 - d. Verkehrsregelungen;
-- e. Vermisstensuche.
+- e. \* Vermisstensuche;
+- f. \* Führungsunterstützung.
 
-<sup>2</sup> Die Kantonspolizei sorgt für die erforderliche Ausrüstung der Polizeiverstärkung und ist zuständig für deren Ausbildung und Aufgebot gemäss den gesetzlichen Bestimmungen zum Zivilschutz sowie die Führung im Einsatz.
+<sup>2</sup> Die Kantonspolizei ergänzt polizeispezifisch die Ausrüstung der Schutzdienstpflichtigen der Sicherheitsformation und unterstützt den Zivilschutz hinsichtlich ihrer Ausbildung. \*
 
-<sup>3</sup> Abrechnung und Kontrollführung im Zusammenhang mit Ausbildung und Einsatz erfolgen durch die Hauptabteilung.
+<sup>3–4</sup> … \*
 
-<sup>4</sup> Gesuche für Gemeinschaftseinsätze werden von der Hauptabteilung koordiniert und dem Departement gemäss Artikel 8 zum Entscheid unterbreitet.
+<sup>5</sup> Schutzdienstpflichtige der Sicherheitsformation verrichten ihren Dienst ohne Schusswaffe. \*
 
-<sup>5</sup> Die Polizeiverstärkung verrichtet ihren Dienst ohne Schusswaffe.
+<sup>6</sup> Schutzdienstpflichtige der Sicherheitsformation haben sich einer Sicherheitsprüfung durch die Kantonspolizei zu unterziehen. \*
 
 # 8. Gebührenpflichtige Verwaltungshandlungen
 
@@ -301,22 +288,31 @@ verordnet:
 
 <sup>1</sup> Für Verwaltungshandlungen, die ihren Grund in einem nicht ordnungsgemässen Verhalten des Adressaten haben, werden folgende Gebühren erhoben:
 
-- a. Verwarnungen gemäss Artikel 68 Absatz 5 des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz
-- b. Mahnung wegen verspäteter Abgabe von Material
-- c. Kontrollen und Nachkontrollen bei Schutzräumen
+- a. \* Verwarnungen gemäss Artikel 88 ff. des Bevölkerungs- und Zivilschutzgesetzes[^5]70 Fr.
+- b. \* Mahnung wegen verspäteter Abgabe von Material 70 Fr.
+- c. \* Kontrollen und Nachkontrollen bei Schutzräumen 200 Fr.
+- d. \* Ersatz Dienstbüchlein 100 Fr.
 
-<sup>2</sup> Im Falle des Verlustes von Material sind die Materialkosten ebenfalls zu ersetzen. Sie werden zu den Gestehungskosten berücksichtigt.
+<sup>2</sup> Im Falle vorsätzlicher und grobfahrlässiger Beschädigung von Material oder dessen Verlust sind die Materialkosten ebenfalls zu ersetzen. Sie werden zu den Gestehungskosten berücksichtigt. \*
 
-# 9. Pauschalentschädigung an Milizkader
+# 9. Entschädigungen \*
 
-###### Art. 36
+###### Art. 36 Pauschalen an Milizkader \*
 
-<sup>1</sup> An die Milizkader der ZSO werden jährlich folgende Pauschalen ausgerichtet:
+<sup>1</sup> An die Milizkader des Zivilschutzes werden jährlich folgende Pauschalen ausgerichtet: \*
 
-- a. Zivilschutzkommandant Stellvertreter und Kompaniekommandant
-- b. Kompaniekommandant Stellvertreter und Linienverantwortliche
-- c. Linienverantwortliche Stellvertreter
-- d. Übrige Offiziere und höhere Unteroffiziere
+- a. \* Kommandant einer Einsatzkompanie 2400 Fr.
+- b. \* Kommandant Stellvertreter einer Einsatzkompanie 2200 Fr.
+- c. \* Zugführer 600 Fr.
+- d. \* Chef Lage 500 Fr.
+- e. \* Chef Telematik 500 Fr.
+- f. \* Feldweibel 500 Fr.
+- g. \* Fourier 500 Fr.
+- h. \* Chef Infrastrukturwart 600 Fr.
+- i. \* Chef Logistik 600 Fr.
+- j. \* Chef Kulturgüterschutz 600 Fr.
+- k. \* Chef Care 600 Fr.
+- l. \* Chef Drohnen 600 Fr.
 
 <sup>2</sup> Damit sind alle mit der entsprechenden Funktion zusammenhängenden Aufwendungen abgegolten, die nicht durch Sold oder über die Erwerbsersatzordnung gedeckt sind.
 
@@ -324,19 +320,174 @@ verordnet:
 
 <sup>4</sup> Bei ungenügenden Leistungen kann der Zivilschutzkommandant die Pauschalentschädigung ganz oder teilweise kürzen.
 
-SBE 2014 09
+###### Art. 37 \* Spesen
 
-# Änderungstabelle - Nach Beschluss
+<sup>1</sup> Die Hauptabteilung regelt die Tarife für die Spesen der Schutzdienstpflichtigen, insbesondere hinsichtlich Verpflegung und Transport, in einem Reglement.
 
-| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
-|---|---|---|---|---|
-| 18.03.2014 | 01.04.2014 | Erlass | Erstfassung | SBE 2014 09 |
+Änderungstabelle - Nach Beschluss
 
-# Änderungstabelle - Nach Artikel
+| Beschluss |  | Inkrafttreten |  | Element |  | Änderung |  | SBE Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| 04.05.2021 |  | 01.06.2021 |  | Ingress |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, a. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, b. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, c. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, d. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, e. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, g. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, h. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, i. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 1, j. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 4 Abs. 2 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 5 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 6 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 6 Abs. 1 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 6 Abs. 2 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 6 Abs. 3 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 6 Abs. 5 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 6 Abs. 6 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 7 Abs. 2 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 7 Abs. 3 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 7 Abs. 4 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 7 Abs. 4, a. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 7 Abs. 4, b. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 7 Abs. 5 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 7 Abs. 6 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 8 Abs. 1 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 8 Abs. 2 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 8 Abs. 4 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 8 Abs. 5 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 8 Abs. 6 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 9 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 9 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 10 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 10 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 10 Abs. 2 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 11 Abs. 2 |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 12 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 12 Abs. 4 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 19 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 19 Abs. 2 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 22 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 22 Abs. 2 |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 26 Abs. 2 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 30 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 31 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Titel 7. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 1, e. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 1, f. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 2 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 3 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 4 |  | aufgehoben |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 5 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 34 Abs. 6 |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 35 Abs. 1, a. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 35 Abs. 1, b. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 35 Abs. 1, c. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 35 Abs. 1, d. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 35 Abs. 2 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Titel 9. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1 |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, a. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, b. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, c. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, d. |  | geändert |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, e. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, f. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, g. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, h. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, i. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, j. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, k. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 36 Abs. 1, l. |  | eingefügt |  | SBE 2021 13 |  |
+| 04.05.2021 |  | 01.06.2021 |  | Art. 37 |  | eingefügt |  | SBE 2021 13 |  |
 
-| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
-|---|---|---|---|---|
-| Erlass | 18.03.2014 | 01.04.2014 | Erstfassung | SBE 2014 09 |
+Änderungstabelle - Nach Artikel
+
+| Element |  | Beschluss |  | Inkrafttreten |  | Änderung |  | SBE Fundstelle |  |
+|---|---|---|---|---|---|---|---|---|---|
+| Ingress |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, a. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, b. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, c. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, d. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, e. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, g. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, h. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, i. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 1, j. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 4 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 5 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 6 |  | 04.05.2021 |  | 01.06.2021 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| Art. 6 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 6 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 6 Abs. 3 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 6 Abs. 5 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 6 Abs. 6 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 7 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 7 Abs. 3 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 7 Abs. 4 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 7 Abs. 4, a. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 7 Abs. 4, b. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 7 Abs. 5 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 7 Abs. 6 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 8 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 8 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 8 Abs. 4 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 8 Abs. 5 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 8 Abs. 6 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 9 |  | 04.05.2021 |  | 01.06.2021 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| Art. 9 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 10 |  | 04.05.2021 |  | 01.06.2021 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| Art. 10 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 10 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 11 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 12 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 12 Abs. 4 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 19 |  | 04.05.2021 |  | 01.06.2021 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| Art. 19 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 22 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 22 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 26 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 30 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 31 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Titel 7. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 34 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 34 Abs. 1, e. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 34 Abs. 1, f. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 34 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 34 Abs. 3 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 34 Abs. 4 |  | 04.05.2021 |  | 01.06.2021 |  | aufgehoben |  | SBE 2021 13 |  |
+| Art. 34 Abs. 5 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 34 Abs. 6 |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 35 Abs. 1, a. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 35 Abs. 1, b. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 35 Abs. 1, c. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 35 Abs. 1, d. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 35 Abs. 2 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Titel 9. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 36 |  | 04.05.2021 |  | 01.06.2021 |  | Sachüberschrift geänd. |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1 |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, a. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, b. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, c. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, d. |  | 04.05.2021 |  | 01.06.2021 |  | geändert |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, e. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, f. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, g. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, h. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, i. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, j. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, k. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 36 Abs. 1, l. |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
+| Art. 37 |  | 04.05.2021 |  | 01.06.2021 |  | eingefügt |  | SBE 2021 13 |  |
 
 [^1]: GS I A/1/1
 [^2]: GS V F/1
+[^3]: SR 520.3
+[^4]: SR 520.11
+[^5]: SR 520.1
