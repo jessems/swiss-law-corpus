@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210531/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210531-de-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 31. Mai 2021)
+vom 19. Juni 2020 (Stand am 1. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -697,9 +697,9 @@ Anhang 6
   - f. bei Personen mit Wohnsitz im Ausland, die in der Schweiz arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Wohnsitzstaat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
   - g. bei Personen mit Wohnsitz in der Schweiz, die im Ausland arbeiten oder ausgebildet werden, sofern bei der Einreise in den ausländischen Staat eine Pflicht zum Vorlegen eines negativen molekularbiologischen Testergebnisses auf Sars-CoV-2 angeordnet ist und keine anderweitige Kostenübernahme vorliegt;
   - h.
-    nach einem positiven Ergebnis bei einem:
-    - – Sars-CoV-2-Schnelltest zur Fachanwendung nach Ziffer 1.4.1 Buchstaben d und j, 2.1 oder 3.1, unabhängig davon, ob der Test mit einem Sars-CoV-2 Schnelltest gemäss diagnostischem Standard <br> oder gemäss Screening-Standard durchgeführt wurde,
-    - – Sars-CoV-2-Selbsttest nach Ziffer 3.3;
+    nach einem positiven Ergebnis:
+    - – bei einem Sars-CoV-2-Schnelltest zur Fachanwendung, unabhängig davon, ob der Test mit einem Sars-CoV-2 Schnelltest gemäss diagnostischem Standard oder gemäss Screening-Standard durchgeführt wurde,
+    - – bei einem Sars-CoV-2-Selbsttest;
   - i. nach einem positiven Ergebnis einer gepoolten molekularbiologischen Analyse nach Ziffer 1.2, 2.2 oder 3.2;
   - j. bei einer ärztlich angeordneten Ausbruchsuntersuchung und -kontrolle.
 - 1.1.2
@@ -921,7 +921,8 @@ Anhang 6
   Der Bund übernimmt die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard und gemäss Screening-Standard nur in folgenden Fällen:
   - a. bei gezielten und repetitiven Testungen in Schulen, Universitäten und Ausbildungsstätten zur Prävention und Früherkennung von Ausbrüchen, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
   - b. in Situationen mit deutlich erhöhter Übertragungswahrscheinlichkeit, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
-  - c. im Rahmen von zeitlich begrenzten Testungen im Umfeld unkontrollierter Infektionsausbrüche, sofern die zuständige kantonale Stelle dies vorsieht.
+  - c. im Rahmen von zeitlich begrenzten Testungen im Umfeld unkontrollierter Infektionsausbrüche, sofern die zuständige kantonale Stelle dies vorsieht;
+  - d. bei Testungen vor und während Lagern für Teilnehmerinnen und Teilnehmer sowie Betreuerinnen und Betreuer, sofern die zuständige kantonale Stelle dem BAG ein Konzept vorlegt.
 - 2.1.2
   Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
   - a.
@@ -950,7 +951,8 @@ Anhang 6
   Der Bund übernimmt die Kosten für gepoolte molekularbiologische Analysen auf Sars-CoV-2 nur in folgenden Fällen:
   - a. bei gezielten und repetitiven Testungen in Schulen, Universitäten und Ausbildungsstätten zur Prävention und Früherkennung von Ausbrüchen, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
   - b. in Situationen mit deutlich erhöhter Übertragungswahrscheinlichkeit, sofern die zuständige kantonale Stelle dies vorsieht und sie dem BAG ein Konzept vorlegt;
-  - c. im Rahmen von zeitlich begrenzten Testungen im Umfeld unkontrollierter Infektionsausbrüche, sofern die zuständige kantonale Stelle dies vorsieht.
+  - c. im Rahmen von zeitlich begrenzten Testungen im Umfeld unkontrollierter Infektionsausbrüche, sofern die zuständige kantonale Stelle dies vorsieht;
+  - d. bei Testungen vor und während Lagern für Teilnehmerinnen und Teilnehmer sowie Betreuerinnen und Betreuer, sofern die zuständige kantonale Stelle dem BAG ein Konzept vorlegt.
 - 2.2.2
   Er übernimmt die Kosten nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden:
   - a.
@@ -992,7 +994,7 @@ Anhang 6
 
 | Leistung | Höchstbetrag |
 |---|---|
-| Für die Durchführung auf der obligatorischen Schulstufe sowie Sekundarstufe II pro Poolerstellung | 18.50 Fr. |
+| Für die Durchführung auf der obligatorischen Schulstufe, auf der Sekundarstufe II und bei Lagern pro Erstellung eines Pools | 18.50 Fr. |
 
 ## 3 Basistarif für gezielte und repetitive Testungen
 
@@ -1002,7 +1004,8 @@ Anhang 6
   Der Bund übernimmt die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard nur in folgenden Fällen:
   - a. bei gezielten und repetitiven Testungen in Spitälern, Alters- und Pflegeheimen sowie anderen sozialmedizinischen Institutionen, die Personen zur Behandlung oder Betreuung, zur Rehabilitation oder zur Ausübung einer beruflichen und sozialen Rehabilitation oder Beschäftigung aufnehmen;
   - b. bei gezielten und repetitiven Testungen in Betrieben und Vereinen, sofern die zuständige kantonale Stelle dem BAG ein Konzept vorlegt;
-  - c. bei einer Kontaktperson, die sich in Quarantäne befindet, wenn im Betrieb, in dem die Kontaktperson arbeitet, eine gezielte und repetitive Testung mit mindestens einem Test pro Woche durchgeführt wird.
+  - c. bei einer Kontaktperson, die sich in Quarantäne befindet, wenn im Betrieb, in dem die Kontaktperson arbeitet, eine gezielte und repetitive Testung mit mindestens einem Test pro Woche durchgeführt wird;
+  - d. bei Veranstaltungen mit einer Zugangsbeschränkung nach Artikel 15 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^94] beziehungsweise nach Artikel 6*b*<sup>quater</sup> der Covid-19-Verordnung besondere Lage vom 19. Juni 2020 in der Fassung der Änderung vom 26. Mai 2021[^95].
 - 3.1.2 Er übernimmt zudem die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss Screening-Standard in Fällen nach Ziffer 3.1.1 Buchstabe b.
 - 3.1.3
   Er übernimmt die Kosten für Sars-CoV-2-Schnelltests zur Fachanwendung nach den Ziffern 3.1.1 und 3.1.2 nur, wenn die Leistungen durch folgende Leistungserbringer erbracht werden durch:
@@ -1263,3 +1266,5 @@ Gemäss aktuellem Stand der Wissenschaft ist nur bei bestimmten Kategorien erwac
 [^91]: SR 831.20
 [^92]: In Kraft bis zum 31. Aug. 2021 (AS 2021 145).
 [^93]: Die Liste der SAS der akkreditierten diagnostischen Laboratorien in der Schweiz mit Erfahrung in Sequenzierung von mikrobiologischen Proben ist abrufbar unter www.sas.admin.ch.
+[^94]: SR 818.101.26
+[^95]: AS 2021 297
