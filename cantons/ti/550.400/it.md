@@ -1,327 +1,414 @@
 ---
 jurisdiction: "TI"
 number: "550.400"
-title: "Legge sulle attività private di investigazione e di sorveglianza"
+title: "Legge sulle prestazioni private di sicurezza e investigazione"
 lang: "it"
-version: "2016-08-12"
-source: "https://www.lexfind.ch/tolv/110653/it"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206705/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20652"
 format: "pdf"
 ---
 
 550.400
+
 Legge
-sulle attività private di investigazione e di sorveglianza
-(dell’8 novembre 1976)
+sulle prestazioni private di sicurezza e investigazione
+(LPPS)
+(del 9 novembre 2020)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 10 aprile 1974 n. 1958 e il messaggio complementare 28 luglio 1976 n. 2164 del
-Consiglio di Stato,
+visto il messaggio 27 novembre 2019 n. 7762 del Consiglio di Stato,
 decreta:
-TITOLO I
-Norme generali
-Campo di applicazione
-Art. 11 2 1La presente legge si applica ad ogni persona, fisica, dipendente o indipendente, o
-giuridica che professa nel Cantone su mandato di privati un’attività di investigazione, sorveglianza,
-trasporto valori, difesa e raccolta di informazioni inerenti le persone.
-2Essa si applica pure al servizio di sicurezza interna degli stabilimenti industriali, commerciali e al
-personale degli esercizi alberghieri e della ristorazione, qualora il personale abbia la facoltà di
-intervenire nei confronti della clientela.3
-3Sono riservate le disposizioni di altre leggi cantonali e federali concernenti la protezione della
-personalità e la sfera privata delle persone.
-Sorveglianza
+Capitolo primo
+Disposizioni generali
+Scopo
+Art. 1
+La presente legge disciplina le prestazioni di compiti di sicurezza e di investigazione
+effettuate da privati o imprese che esercitano nel Cantone, su incarico di privati, riservato l’art. 3.
+Campo d’applicazione
+1Con compiti di sicurezza e investigazione si intende che sottostanno in particolare alla
 Art. 2
-Le attività enunciate all’art. 1 sono sottoposte alla sorveglianza del Consiglio di Stato,
-che le esercita per mezzo del Dipartimento competente (in seguito: Dipartimento).
-TITOLO II
-Dell’autorizzazione
-Autorizzazione4
-Art. 35 6 1Chi intende esercitare le attività di cui all’art. 1 deve chiedere l’autorizzazione al
-Dipartimento.
-2L’istanza deve precisare le attività che il richiedente vuole esercitare e i mezzi che intende
-impiegare.
-3Successivi cambiamenti o estensioni di attività, come pure l’impiego di ulteriori mezzi richiedono
-un’istanza e un’autorizzazione supplementare.
-4Il richiedente che si avvale di altri agenti, siano essi collaboratori o dipendenti, deve chiedere
-l’autorizzazione per ognuno di essi.
-Persone fisiche e persone giuridiche7
-1L’autorizzazione può essere rilasciata a persone giuridiche con sede principale nel
-Art. 48
-Cantone o con sede principale nella Svizzera ed almeno una succursale nel Cantone.
-2Gli amministratori dell’organizzazione, nonché tutti gli agenti, devono adempiere alle condizioni
-dell’art. 5.9
-Condizioni
-Art. 510
-
-I richiedenti devono soddisfare i seguenti requisiti:
-
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
-3 Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-4 Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente
-modifica: BU 1991, 219.
-5 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-6 Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
-7 Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-8 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-9 Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-10 Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
-1991, 219.
-1
-2
-
+presente legge le seguenti attività:
+a) sorveglianza e controlli;
+b) gestione del traffico e/o della circolazione stradale;
+c) protezione di persone o beni;
+d) trasporti securizzati di persone, beni o valori;
+e) investigazione;
+f) gestione di centrali d’allarme con sorveglianza audio e/o video.
+2Non sottostanno alla presente legge le prestazioni di:
+a) gestione di centrali d’allarme senza sorveglianza audio e/o video;
+b) servizio cassa e controllo biglietti;
+c) circolazione stradale di minima importanza;
+d) assistenza al pubblico o alla clientela.
+3Il Dipartimento è competente per decidere in caso di dubbio circa l’assoggettamento alla presente
+legge.
+4Sono ammesse unicamente le attività di investigazione assunte su incarico di privati. Rimangono
+riservate le disposizioni della legge federale sulla parte generale del diritto delle assicurazioni sociali
+del 6 ottobre 2000 (LPGA).
+Delega di compiti di sicurezza di minima importanza
+Art. 3
+Il Consiglio di Stato determina i compiti di sicurezza di minima importanza che l’ente
+pubblico può delegare a privati, autorizzati ai sensi della presente legge.
+Delega dei compiti di controllo
+1Il Consiglio di Stato ha la facoltà di delegare compiti di controllo:
+Art. 4
+a) alle polizie comunali;
+b) alla commissione paritetica.
+2I compiti di controllo demandati alla commissione paritetica sono definiti dalla delega conferita dal
+Servizio.
+3I compiti di controllo demandati alle polizie comunali sono definiti dal regolamento della legge sulla
+collaborazione fra la polizia cantonale e le polizie comunali del 27 giugno 2012.
+Capitolo secondo
+Banca dati
+Banca dati
+a) disposizioni generali
+1Il Consiglio di Stato istituisce una banca dati cantonale delle persone che richiedono
+Art. 5
+l’autorizzazione ad esercitare attività di sicurezza e investigazioni.
 1
 
 550.400
-a)
-b)
-c)
-d)
-e)
-f)
+2Il Dipartimento è competente per la gestione della banca dati relativa alle attività private di sicurezza
+e/o di investigazione e regola l’accesso degli utilizzatori appartenenti all’amministrazione cantonale.
+3Lo scopo della banca dati è il controllo dell’adempimento dei requisiti della presente legge da parte
+delle persone e delle società che operano nel settore della sicurezza e dell’investigazione privata,
+al fine di garantire la sicurezza pubblica.
+4La banca dati contiene dati personali necessari all’adempimento dei compiti legali di cui al cpv. 3,
+inclusi dati meritevoli di particolare protezione, segnatamente relativi alla formazione ricevuta, alle
+sanzioni penali e amministrative, ai provvedimenti disciplinari e alle condizioni finanziarie.
+5I dati trattati possono essere conservati soltanto finché è necessario allo scopo del trattamento, ma
+al massimo fino a dopo 10 anni dallo scadere dell’autorizzazione.
+6Per quanto non disciplinato dalla legge o dal regolamento fanno stato le disposizioni cantonali in
+materia di protezione dei dati.
 
-avere la cittadinanza svizzera o di uno Stato dell’Associazione europea di libero scambio o
-dell’Unione europea ed essere maggiorenni in possesso dei diritti civili;
-avere il domicilio politico o almeno un domicilio d’affari nel Cantone;
-essere persone di buona condotta;
-possedere un’adeguata formazione;11
-disporre del permesso di soggiorno che li autorizzi all’esercizio dell’attività lucrativa, se
-stranieri;
-avere stipulato, presso una compagnia svizzera, un contratto d’assicurazione per le
-conseguenze derivanti dalla responsabilità civile le cui prestazioni minime sono fissate dal
+b) disposizioni esecutive
+1Il Consiglio di Stato disciplina i particolari relativi alla banca dati, segnatamente:
+Art. 6
+a) designa l’organo responsabile per il trattamento dei dati;
+b) le categorie di dati personali elaborati;
+c) i diritti di accesso e la trasmissione dei dati, tenendo proporzionatamente conto della cerchia
+dei destinatari;
+d) l’archiviazione e la distruzione dei dati.
+2L’organo responsabile per la banca dati relativa alle attività private di sicurezza e investigazione è
+il Servizio armi, esplosivi e sicurezza privata della polizia cantonale. Gli altri servizi della polizia
+cantonale possono accedere alla banca dati in qualità di utenti, limitatamente a quanto necessario
+per lo svolgimento dei loro compiti e previa autorizzazione dell’organo responsabile.
+Capitolo terzo
+Autorizzazioni
+Sezione 1
+In generale
+Obbligo d’autorizzazione
+1Le attività di sicurezza e di investigazione di cui all’art. 2 cpv. 1, svolte da persone
+Art. 7
+giuridiche o persone fisiche nel Cantone Ticino, sono soggette a preventiva autorizzazione.
+2Soggiace all’obbligo di autorizzazione anche chi, a livello operativo, impartisce ordini o gestisce
+l’organizzazione di agenti che esercitano attività di sicurezza o di investigazione sottoposte ad
+autorizzazione.
+Tipi di autorizzazioni
+1Il Dipartimento rilascia le seguenti autorizzazioni:
+Art. 8
+a) agenzia di sicurezza e/o investigazione;
+b) direzione di un’agenzia;
+c) agenti di sicurezza o investigatori privati che operano alle dipendenze di un’agenzia;
+d) esercizio di attività svolte a titolo indipendente.
+2L’impiego di cani di intervento, i cui requisiti minimi sono fissati nel regolamento, è soggetto
+unicamente ad una notifica preventiva.
+Funzione del rappresentante responsabile
+1Il rappresentante responsabile è la persona fisica di riferimento nei confronti
+Art. 9
+dell’autorità, alla quale è rilasciata l’autorizzazione di cui all’art. 8 cpv. 1 lett. b).
+2Ogni agenzia di sicurezza e/o di investigazione deve disporre di un rappresentante responsabile,
+formato ai sensi degli art. 17 e 20 del regolamento.
+3Egli può essere responsabile di una sola persona giuridica, società di persone o ditta individuale
+attiva nel campo delle attività di sicurezza e/o di investigazione, salvo eccezioni pronunciate
+dall’autorità designata dal Consiglio di Stato.
+4Gli obblighi specifici che spettano al rappresentante responsabile sono definiti nel regolamento.
+Personale di altri Cantoni
+1Le persone giuridiche e fisiche provenienti da un altro Cantone che intendono esercitare
+Art. 10
+sul territorio cantonale attività di cui all’art. 2 cpv. 1 devono notificarsi al Dipartimento.
+2A coloro che provengono da un Cantone in cui non è richiesta nessuna autorizzazione possono
+essere imposti oneri o condizioni supplementari.
+
+2
+
+550.400
+3Rimangono riservate le disposizioni della legge federale sul mercato interno del 6 ottobre 1995
+(LMI).
+
+Sezione 2
+Presupposti per l’autorizzazione
+Agenzia
+Art. 11
+Un’agenzia può ottenere un’autorizzazione d’esercizio se:
+a) dispone di un’assicurazione per la responsabilità civile professionale le cui prestazioni minime
+sono fissate nel regolamento;
+b) è iscritta a registro di commercio cantonale;
+c) dispone di una sede principale nel Cantone Ticino o una sede principale in Svizzera con una
+succursale in Ticino;
+d) ha designato un rappresentante responsabile al quale è stato conferito il potere di
+rappresentare la società.
+Rappresentante responsabile
+Art. 12
+Può ottenere un’autorizzazione a dirigere un’impresa o una succursale chi:
+a) è di nazionalità svizzera o cittadino di uno Stato membro dell’Unione europea rispettivamente
+dell’Associazione europea di libero scambio, o titolare di un permesso di domicilio da almeno
+2 anni;
+b) svolge l’attività professionale nell’impresa ed ha diritto di firma iscritto nel Registro di
+commercio;
+c) ha l’esercizio dei diritti civili;
+d) è persona di buona condotta e garantisce un’attività irreprensibile;
+e) ha seguito e terminato con successo la formazione prevista dal regolamento ed è in possesso
+del certificato che lo abilita all’esercizio della professione;
+f) non vi sono motivi di rifiuto ai sensi dell’art. 14.
+Agente di sicurezza o investigatore privato
+1Può ottenere un’autorizzazione ad esercitare l’attività di agente di sicurezza o di
+Art. 13
+investigatore privato, dipendente o indipendente, chi:
+a) è di nazionalità svizzera o cittadino di uno Stato membro dell’Unione europea rispettivamente
+dell’Associazione europea di libero scambio, o titolare di un permesso di domicilio;
+b) ha l’esercizio dei diritti civili;
+c) è persona di buona condotta e garantisce un’attività irreprensibile;
+d) ha seguito e terminato con successo la formazione prevista dal regolamento ed è in possesso
+del certificato che lo abilita all’esercizio della professione;
+e) non vi sono motivi di rifiuto ai sensi dell’art. 14.
+2Chi esercita a titolo indipendente, oltre ai requisiti di cui al capoverso 1, deve disporre di
+un’assicurazione per la responsabilità civile professionale le cui prestazioni minime sono fissate nel
 regolamento.
-
-Rilascio dell’autorizzazione
-1L’autorizzazione è rilasciata dal Dipartimento ed è valida per un periodo massimo di
-Art. 612
-tre anni; essa è sempre rinnovabile e non è trasferibile.13
-2Con il rilascio dell’autorizzazione è riscossa una tassa di cancelleria.
-3L’elenco dei titolari di autorizzazione è pubblicato annualmente sul Foglio ufficiale cantonale.
-Obbligo di notifica da parte dell’autorità14
-Art. 6a15 1Le autorità amministrative cantonali e comunali, nonché le autorità giudiziarie e di
-polizia, anche se vincolate dal segreto d’ufficio, comunicano gratuitamente, su richiesta scritta e
-motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e necessarie
-per l’applicazione della presente legge.
-2Esse segnalano inoltre d’ufficio tutti i casi constatati nella loro attività, che possono dare adito ad
-un intervento da parte del Dipartimento.
-3Le autorità giudiziarie del Cantone comunicano al Dipartimento le sentenze e i decreti di accusa
-cresciuti in giudicato riguardanti i comportamenti illeciti.
-Effetti dell’autorizzazione
-Art. 716
-L’autorizzazione non conferisce ai suoi titolari alcun carattere ufficiale e non implica
-alcuna responsabilità dello Stato.
 Rifiuto dell’autorizzazione
-1L’autorizzazione è rifiutata a chi non adempie le condizioni della presente legge.
-Art. 817
-2L’autorizzazione è rifiutata a chi:
-a) in ragione di una condanna per reati che denotano carattere violento o pericoloso o per
-crimini o delitti commessi ripetutamente, è iscritto nel casellario giudiziale, fintanto che
-l’iscrizione non sia cancellata;
-b) dà motivi di ritenere che esporrà a pericolo sé stesso o terzi;
+Art. 14
+L’autorizzazione è rifiutata a chi:
+a) in ragione di una condanna per reati che denotano carattere violento o pericoloso o per crimini
+o delitti commessi ripetutamente, è iscritto nel casellario giudiziale, fintanto che l’iscrizione non
+sia cancellata;
+b) dà motivo di ritenere che potrebbe esporre a pericolo sé stesso o terzi;
 c) è sotto curatela generale o è rappresentato da un mandatario designato con mandato
 precauzionale;
 d) è fallito o si trova in stato di insolvenza comprovato da attestati di carenza beni;
 e) per i suoi precedenti, non presenta sufficienti garanzie per un corretto adempimento delle sue
 attività.
-Revoca dell’autorizzazione
-1Il Dipartimento revoca temporaneamente o definitivamente l’autorizzazione:
-Art. 918
-a) quando il titolare non soddisfi più alle condizioni previste per il rilascio dell’autorizzazione;
-b) quando ripetutamente o in modo grave egli contravvenga alle norme della presente legge o
-del regolamento d’applicazione;
-c) quando uno o più dei dipendenti o collaboratori violi gravemente o ripetutamente le norme di
-legge e di regolamenti applicabili.
-2La revoca temporanea o definitiva dell’autorizzazione è pubblicata sul Foglio ufficiale.
-
-Lett. modificata dalla L 15.4.2013; in vigore dal 1.1.2014 - BU 2013, 273.
-Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-13 Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
-2000, 385.
-14 Nota marginale introdotta dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-15 Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
-2000, 385.
-16 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-17 Art. modificato dalla L 20.6.2016; in vigore dal 12.8.2016 - BU 2016, 371; precedenti modifiche: BU
-1991, 219; BU 2007, 17; BU 2013, 273.
-18 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-11
-12
-
-2
-
-550.400
-Estinzione dell’autorizzazione
-Art. 1019 L’autorizzazione si estingue:
-a) con la morte del titolare o lo scioglimento della persona giuridica;
-b) con la rinuncia del titolare;
-c) con la revoca definitiva.
-Art. 11
-
-…20
-
-Personale di altri Cantoni
-Art. 1221 1Le agenzie private di sorveglianza o le agenzie di trasporto valori operanti sul territorio
-cantonale possono in casi eccezionali assumere personale in possesso di un’autorizzazione
-rilasciata da altro Cantone.
-2…22
-3Il regolamento d’applicazione fissa le condizioni e la procedura.
-Personale avventizio23
-Art. 1324 1Il personale avventizio, impiegato per la sorveglianza di manifestazioni occasionali,
-deve essere notificato alla Polizia cantonale almeno 15 giorni prima da parte degli organizzatori.
-2L’art. 22 si applica pure agli organizzatori, anche se il personale di sorveglianza non è da loro
-direttamente impiegato.
-Agenzie di trasporto valori straniere
-Art. 1425 26 Le agenzie di trasporto di valori straniere possono accedere al territorio cantonale,
-purché alla scorta provveda personale autorizzato ad operare nel nostro Cantone.
-Scorte
-Art. 1527 1La Polizia cantonale autorizza la scorta adeguata a persone o valori in transito sul
-territorio cantonale.
-2In casi giustificati tale autorizzazione può estendersi al porto d’arma di breve durata, qualora ciò
-sia conforme ai criteri della legislazione in materia d’armi.
-TITOLO III
-Degli obblighi dei titolari di autorizzazione
-Rapporti con le autorità
-Art. 1628 1I titolari di un’autorizzazione non devono ostacolare il compito dell’autorità giudiziaria e
-della Polizia.
-2…29
-3Qualora determinate investigazioni private interferiscano nell’esercizio delle funzioni dell’autorità
-giudiziaria o di polizia, il Ministero pubblico può esigere, mediante decreto sommariamente
-motivato, che l’investigatore privato interrompa la sua indagine.30
-4Il Procuratore pubblico, su denuncia di una persona che ha fondati motivi per ritenere d’essere
-oggetto di investigazione, o su richiesta della Polizia o d’ufficio, può esigere dall’investigatore
-privato che gli indichi il nome del mandante, indipendentemente dall’esistenza di un procedimento
-penale.
-Collaborazione
-
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-Art. abrogato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
-1991, 219.
-21 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-22 Cpv. abrogato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-23 Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-24 Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
-1991, 219.
-25 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-26 Norma transitoria: v. BU 1991, 223 art. 2; testo completo, nota a fine legge.
-27 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-28 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-29 Cpv. abrogato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-30 Cpv. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-19
-20
-
+Procedura di rilascio
+1L’autorizzazione è rilasciata, su istanza, dal Dipartimento competente.
+Art. 15
+2Per il rilascio dell’autorizzazione è riscossa una tassa.
+3Il Dipartimento può sospendere la procedura di rilascio o di rinnovo dell’autorizzazione qualora a
+nome del richiedente risultino ancora pendenti delle fatture inerenti la presente legge.
+Durata e validità
 3
 
 550.400
-Art. 1731 1Il personale in uniforme delle agenzie private di sorveglianza può collaborare, se così
-richiesto, con le autorità cantonali e comunali per disciplinare il traffico o le manifestazioni e per
-svolgere servizi o funzioni particolari.
-2Sono riservate le forme di collaborazione previste da altre leggi.
-Perquisizioni personali
-Art. 1832 1Gli agenti di sicurezza privati che hanno seguito una formazione specifica possono
-perquisire:
-a) persone arrestate in flagranza di reato;
-b) persone che si presentano ai controlli d’ingresso di impianti sportivi, locali o altri luoghi
-presidiati a questo scopo dagli agenti.
-2La formazione specifica è impartita dalla Polizia cantonale o da istruttori da essa abilitati.
-3Le perquisizioni, volte in particolare all’accertamento del porto abusivo di armi, munizioni ed altri
-oggetti pericolosi, sono eseguite su tutto il corpo, comprese le parti intime, da persone dello stesso
-sesso della persona perquisita, nel rispetto del principio della proporzionalità.
-Sequestro
-Art. 1933 1Gli oggetti di cui all’art. 18 cpv. 2 sono immediatamente sequestrati dal personale delle
-agenzie private di sorveglianza.
-2La Polizia cantonale è immediatamente informata del sequestro e procede al dissequestro o alle
-formali denunce per consentire la confisca nei casi previsti dalla legge.
-Designazioni
-Art. 2034 Il titolare dell’autorizzazione non può aggiungere al proprio nome delle designazioni
-della sua attività che possono ingenerare confusioni o far presumere che egli rappresenti l’Autorità
-pubblica o sia in rapporto con la polizia.
-Armi e apparecchiature
-Art. 2135 Il porto e l’uso delle armi da parte di titolari di autorizzazioni, nonché l’installazione e
-l’impiego di apparecchiature particolari per l’esercizio dell’attività, sono consentiti nel limite del
-Codice penale svizzero e delle leggi speciali applicabili.
-TITOLO IV
-Penalità e ricorsi
-Sanzioni penali36
-Art. 2237 1È punito con la multa fino a 20’000 franchi chi esercita, senza autorizzazione,
-un’attività sottoposta ad autorizzazione e chi contravviene ad altre norme della legge e del
-regolamento.
-2Le contravvenzioni sono perseguite dal Dipartimento; è applicabile la legge di procedura per le
-contravvenzioni del 20 aprile 2010.
-Ricorsi
-Art. 2338 1Contro le decisioni prese dal Dipartimento in applicazione della presente legge è
-ammesso ricorso al Consiglio di Stato, secondo le norme della legge sulla procedura
-amministrativa del 24 settembre 2013.39
-2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.40
-3I ricorsi di cui ai capoversi precedenti non hanno effetto sospensivo.41
-TITOLO V
-Norme transitorie e finali
-Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedente modifica: BU
-1991, 219.
-33 Art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-34 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-35 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-36 Nota marginale modificata dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273.
-37 Art. modificato dalla L 15.4.2013; in vigore dal 14.6.2013 - BU 2013, 273; precedenti modifiche: BU
-1991, 219; BU 2004, 387; BU 2010, 260.
-38 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-39 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 480.
-40 Cpv. modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-41 Cpv. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 21.
-31
-32
+1L’autorizzazione è valida 3 anni e non è trasferibile.
+Art. 16
+2Su richiesta può essere rinnovata purché i presupposti per il rilascio siano adempiuti e non vi siano
+motivi di rifiuto ai sensi dell’articolo 14.
+3Il Dipartimento competente può rilasciare delle autorizzazioni di durata inferiore a 3 anni.
+
+Sezione 3
+Revoca ed estinzione dell’autorizzazione
+Estinzione
+Art. 17
+L’autorizzazione si estingue:
+a) con la morte del titolare o lo scioglimento della persona giuridica;
+b) con la rinuncia del titolare;
+c) con la revoca definitiva.
+Revoca
+1Il Dipartimento revoca temporaneamente o definitivamente l’autorizzazione a chiunque:
+Art. 18
+a) non soddisfi più alle condizioni previste per il rilascio dell’autorizzazione;
+b) contravviene ripetutamente o in modo grave alle norme della presente legge, del regolamento
+o del contratto collettivo di lavoro di obbligatorietà generale in vigore nel settore;
+c) in qualità di titolare di un’autorizzazione ai sensi dell’art. 8 cpv. 1 lett. a), b) e d), non sia in
+regola con il pagamento delle imposte cantonali, comunali e alla fonte nonché con il pagamento
+degli oneri sociali AVS/AI/IPG, SUVA, LPP, indennità per perdita di guadagno in caso di
+malattia, pensionamento anticipato e contributi professionali prescritti dalla legge o da specifici
+obblighi nell’ambito del settore economico della ditta;
+d) in qualità di titolare di un’autorizzazione ai sensi dell’art. 8 cpv. 1 lett. a) e b), non applichi una
+comprovata parità salariale fra uomo e donna.
+2Il Dipartimento può inoltre revocare l’autorizzazione all’impresa di sicurezza e/o di investigazione
+qualora uno o più dipendenti violino gravemente o ripetutamente le norme di legge e di regolamento
+applicabili.
+3Il Dipartimento comunica ai terzi interessati la decisione di revoca.
+Capitolo quarto
+Obblighi dei titolari di un’autorizzazione
+Doveri in relazione alle autorità
+1Il titolare di un’autorizzazione deve:
+Art. 19
+a) annunciare alla polizia cantonale la lesione o la messa in pericolo di beni giuridicamente
+importanti qualora il suo intervento si riveli necessario;
+b) informare su richiesta la polizia sulle misure di intervento adottate o previste;
+c) evitare di ostacolare le azioni della polizia, di enti di primo soccorso o di altre autorità; essi sono
+tenuti a collaborare con le autorità di polizia;
+d) mantenere il segreto sulle constatazioni effettuate in relazione alle attività della polizia;
+e) trasmettere alla polizia cantonale qualunque oggetto e/o informazione che potrebbe avere
+rilevanza penale;
+f) identificarsi per il tramite della tessera di legittimazione e la tessera di riconoscimento qualora
+richiesto.
+2Qualora determinate investigazioni private interferiscano nell’esercizio delle funzioni dell’autorità
+giudiziaria o di polizia, il Ministero pubblico può esigere, mediante decreto sommariamente motivato,
+che l’investigatore privato interrompa la sua indagine.
+Rapporto con terzi
+1La facoltà di intervento su terze persone è riservata esclusivamente agli agenti di
+Art. 20
+sicurezza autorizzati ai sensi della legge.
+2L’agente o l’investigatore privato, su richiesta, deve definire la sua identità e precisare alla persona
+in questione che ha facoltà di opporre un rifiuto, in particolar modo alle misure di controllo d’identità
+e di perquisizione personale.
+3A chiunque non sia in possesso della necessaria autorizzazione è fatto divieto di adottare un
+comportamento atto ad indurre terze persone a credere che egli stia esercitando delle attività
+soggette ad autorizzazione. In caso di dubbio decide il Servizio.
+Primo intervento
 
 4
 
 550.400
-Regolamento di applicazione
-Art. 2442 1Il Consiglio di Stato promulga le norme d’applicazione e designa il Dipartimento
-competente.
-2In particolare mediante regolamento stabilisce:
-a) gli importi minimi delle prestazioni assicurative secondo il contratto di assicurazione di
-responsabilità civile;
-b) l’impiego di dispositivi di allarme che possono turbare l’ordine pubblico, segnatamente di
-quelli installati su autoveicoli;
-c) l’uso delle uniformi, degli stemmi e degli emblemi per i componenti di organizzazioni al
-beneficio dell’autorizzazione;
-d) la pubblicità d’ogni tipo;
-e) la tassa di concessione dell’autorizzazione;
-f) il rilascio della tessera di legittimazione ai titolari di un’autorizzazione;
-g) le attività per le quali è sufficiente la notifica;
-h) ulteriori dettami di correttezza nei rapporti di titolari di un’autorizzazione con i terzi e le
-autorità;
-i)
-i requisiti minimi di formazione scolastica e professionale.43
-Norme transitorie
-Art. 2544 1Gli enti morali e le singole persone, esercitanti le attività disciplinate dalle presenti
-disposizioni, sono tenuti ad adeguarsi alle nuove norme e chiedere l’autorizzazione entro 6 mesi
-dall’entrata in vigore della presente legge.
-2Fino all’entrata in vigore del concordato del 12 novembre 2010 sulle prestazioni di sicurezza
-effettuate da privati, ai cittadini stranieri provenienti da Stati terzi, residenti nel Cantone, viene
-rilasciata rispettivamente rinnovata l’autorizzazione in deroga all’art. 5 lett. a), purché essi siano
-già al beneficio di un’autorizzazione valida al momento dell’inoltro dell’istanza.
-Entrata in vigore
-Art. 2645 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
-pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.46
-N.B. NORMA TRANSITORIA:
-- BU 1991, 223 (11 marzo 1991)
-1Le persone giuridiche o le singole persone esercitanti le attività sancite dall’art. 1 devono
-richiedere l’autorizzazione prevista all’art. 3 entro 6 mesi dall’entrata in vigore della presente
-modifica.
-2Per l’attività di cui all’art. 14 le agenzie di trasporto valori straniere devono conformarsi alle nuove
-disposizioni entro 6 mesi dall’entrata in vigore.
+1Nell’esercizio delle loro attività, gli agenti di sicurezza, gli investigatori come pure i
+Art. 21
+dirigenti delle imprese di sicurezza rispettano il monopolio della forza pubblica.
+2Essi non possono ricorrere all’esecuzione diretta tranne che nei casi seguenti, rispettando il
+principio della proporzionalità:
+a) legittima difesa o stato di necessità esimente conformemente alle disposizioni del Codice
+penale svizzero;
+b) esercizio del diritto di domicilio;
+c) arresto provvisorio ai sensi dell’articolo 218 del Codice di procedura penale;
+d) interventi con consenso esplicito o tacito degli interessati, quali controlli di veicoli o di effetti
+personali o perquisizioni corporali, in occasione di grandi manifestazioni;
+e) interventi minori nel quadro di compiti delegati da collettività pubbliche.
 
-Pubblicata nel BU 1976, 373.
-
-Numero dell’art. e testo modificati dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-Lett. introdotta dalla L 15.4.2013; in vigore dal 1.1.2014 - BU 2013, 273.
-44 Art. modificato dalla L 10.5.2016; in vigore dal 1.7.2016 - BU 2016, 321; precedente modifica: BU
-1991, 219.
-45 Numero dell’art. modificato dalla L 11.3.1991; in vigore dal 1.7.1991 - BU 1991, 219.
-46 Entrata in vigore: 1° gennaio 1977 - BU 1976, 373.
-42
-43
+Perquisizione personale
+1Gli agenti di sicurezza autorizzati che hanno seguito la formazione specifica possono
+Art. 22
+perquisire persone che si presentano ai controlli d’ingresso di impianti sportivi, locali o altri luoghi
+presidiati a questo scopo dagli agenti.
+2Le perquisizioni, volte in particolare all’accertamento del porto abusivo di, armi, munizioni,
+esplosivi, pezzi pirotecnici ed altri oggetti pericolosi, sono eseguite su tutto il corpo, comprese le
+parti intime, da persone dello stesso sesso della persona perquisita, nel rispetto del principio della
+proporzionalità.
+3Gli oggetti di cui al capoverso 2 sono immediatamente trattenuti dal personale delle agenzie private
+di sicurezza.
+4La polizia cantonale è informata senza indugio e procede per quanto di sua competenza.
+Armi ed equipaggiamento
+1Il Consiglio di Stato stabilisce le attività per le quali può essere richiesto il permesso di
+Art. 23
+porto d’armi nonché le prescrizioni in materia di armi e equipaggiamento.
+2Rimangono riservate le disposizioni della legislazione federale sulle armi.
+Capitolo quinto
+Aspetto esteriore
+Tessera di legittimazione
+1Oltre all’autorizzazione, il richiedente riceve una tessera di legittimazione ufficiale.
+Art. 24
+2Scaduta l’autorizzazione i titolari sono obbligati a restituire la tessera all’autorità competente.
+3Gli agenti di sicurezza, nell’esercizio della loro attività, sono obbligati ad avere sempre con sé la
+tessera ufficiale e a portarla in maniera visibile.
+4Non soggiacciono all’obbligo di portare la tessera in maniera visibile gli agenti di sicurezza e gli
+investigatori, in civile, qualora svolgono attività di protezione di persone o di investigazione e raccolta
+di informazioni, nella misura in cui delle esigenze di servizio lo impongano.
+Tessera di riconoscimento
+Art. 25
+Le agenzie di sicurezza e/o investigazione devono fornire ai propri dipendenti una
+tessera di riconoscimento che permetta di identificare per quale agenzia un agente o un
+investigatore stia esercitando.
+Uniformi, emblemi e veicoli
+1L’immagine delle imprese di sicurezza e/o investigazione e l’aspetto dei loro agenti
+Art. 26
+dev’essere chiaramente distinguibile rispetto alle autorità e istituzioni statali. In particolare:
+a) le uniformi, gli stemmi, gli emblemi, le tessere di riconoscimento e i veicoli delle imprese di
+sicurezza devono distinguersi chiaramente da quelli della polizia;
+b) le imprese di sicurezza e/o investigazione e i loro impiegati devono astenersi dall’uso, per
+designarsi, del termine «polizia» o di qualunque derivato da questo sostantivo.
+2Il preventivo preavviso del Dipartimento è d’obbligo e vincolante.
+Capitolo sesto
+Sanzioni e procedura di ricorso
+Punibilità
+Art. 27
+Sono punibili ai sensi della presente legge:
+a) il rappresentante responsabile ai sensi dell’art. 9;
 
 5
+
+550.400
+b)
+c)
+
+gli agenti di sicurezza, gli investigatori e gli indipendenti;
+coloro che, senza essere in possesso della necessaria autorizzazione, esercitano delle attività
+che soggiacciono alla presente legge.
+
+Contravvenzioni
+1È punibile con una multa di almeno 200 franchi fino ad un massimo di 20’000 franchi
+Art. 28
+chiunque, intenzionalmente o per negligenza, contravviene alle norme della legge o del
+regolamento.
+2L’importo minimo per chi esercita, senza autorizzazione, delle attività che richiedono
+un’autorizzazione conformemente alla presente legge è fissato a 500 franchi.
+3L’importo minimo per il rappresentante responsabile che contravviene ai suoi obblighi è fissato a
+2’000 franchi.
+4Sono applicabili le disposizioni del Codice penale svizzero relative alle contravvenzioni.
+5Il tentativo, l’istigazione e la complicità sono punibili.
+Competenza
+Art. 29
+Le infrazioni sono perseguite dal Dipartimento; è applicabile la legge di procedura per le
+contravvenzioni del 20 aprile 2010.
+Ricorso
+1Contro le decisioni prese dal Dipartimento in applicazione della presente legge è
+Art. 30
+ammesso ricorso al Consiglio di Stato, secondo le norme della legge sulla procedura amministrativa
+del 24 settembre 2013 (LPAmm).
+2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+3I ricorsi di cui ai capoversi 1 e 2 non hanno effetto sospensivo.
+Capitolo settimo
+Disposizioni finali e transitorie
+Competenze del Consiglio di Stato
+Art. 31
+Al Consiglio di Stato spettano segnatamente le seguenti competenze:
+a) designare il Dipartimento o le unità amministrative competenti per l’applicazione della presente
+legge;
+b) individuare eventuali definizioni delle attività di sicurezza e di investigazione;
+c) regolamentare le modalità d’impiego di dispositivi di segnalazione, segnatamente di quelli
+installati su autoveicoli;
+d) approvare l’uso delle uniformi e degli emblemi per i componenti di organizzazioni al beneficio
+dell’autorizzazione;
+e) stabilire eventuali limitazioni in ambito di pubblicità;
+f) determinare le tasse relative all’autorizzazione;
+g) regolamentare ulteriori prescrizioni relative alla tessera di legittimazione e di riconoscimento,
+segnatamente il contenuto;
+h) designare il Dipartimento o le unità amministrative competenti per stabilire i requisiti minimi di
+formazione scolastica e professionale;
+i)
+prevedere eventuali eccezioni temporanee all’obbligo di formazione per il rappresentante
+responsabile;
+l)
+emanare ulteriori norme concernenti la formazione professionale, di base e continua.
+Obbligo di notifica da parte delle autorità
+1Le autorità amministrative cantonali e comunali, nonché le autorità giudiziarie e di
+Art. 32
+polizia, anche se vincolate dal segreto d’ufficio, comunicano gratuitamente, su richiesta scritta e
+motivata del Dipartimento, quelle informazioni che nel caso concreto risultano utili e necessarie per
+l’applicazione della presente legge.
+2Esse segnalano inoltre d’ufficio tutti i casi constatati nella loro attività, che possono dare adito ad
+un intervento da parte del Dipartimento.
+3Le autorità giudiziarie del Cantone comunicano al Dipartimento le sentenze e i decreti cresciuti in
+giudicato riguardanti i comportamenti illegali.
+Validità delle autorizzazioni in vigore
+Art. 33
+Le autorizzazioni rilasciate prima dell’entrata in vigore della presente legge restano valide
+alle condizioni fissate in occasione del loro rilascio e fino alla loro scadenza o alla loro estinzione.
+
+6
+
+550.400
+
+Abrogazione
+Art. 34
+La legge sulle attività private di investigazione e di sorveglianza dell’8 novembre 1976 è
+abrogata.
+Entrata in vigore
+1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
+Art. 35
+nel Bollettino ufficiale delle leggi.
+2Il Consiglio di Stato ne stabilisce la data di entrata in vigore1.
+Pubblicata nel BU 2021, 33.
+
+1
+
+Entrata in vigore: 1° giugno 2021 - BU 2021, 33.
+7
