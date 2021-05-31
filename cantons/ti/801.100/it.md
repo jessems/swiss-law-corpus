@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "801.100"
 title: "Legge sulla promozione della salute e il coordinamento sanitario"
 lang: "it"
-version: "2021-03-25"
-source: "https://www.lexfind.ch/tolv/206563/it"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/208169/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21083"
 format: "pdf"
 ---
@@ -1323,10 +1323,10 @@ Obbligo di segnalazione da parte di operatori sanitari132
 Art. 68133 1Ogni operatore sanitario è tenuto ad informare il Dipartimento e il Medico cantonale di
 qualunque fatto che possa mettere in pericolo la salute pubblica.
 2Egli ha l’obbligo di informare rapidamente entro un massimo di 30 giorni il Ministero pubblico,
-direttamente o per il tramite del Medico cantonale, di ogni caso di malattia, lesione o di morte per causa
-certa o sospetta di reato perseguibile d’ufficio venuto a conoscenza in relazione con l’esercizio della
-propria funzione o professione.134
+direttamente o per il tramite del Medico cantonale, di ogni caso di morte per causa certa o sospetta di
+reato venuto a conoscenza in relazione con l’esercizio della propria funzione o professione.134
 3…135
+
 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 131 Cpv. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
@@ -1343,7 +1343,6 @@ BU 2001, 189.
 22
 
 801.100
-
 Obbligo di segnalazione da parte di direzioni amministrative e sanitarie
 Art. 68a136 1Chiunque diriga una struttura o servizio sanitari ha l’obbligo di informare rapidamente entro
 un massimo di 30 giorni il Ministero pubblico, direttamente o per il tramite del Medico cantonale, di ogni
@@ -1384,6 +1383,7 @@ dei pazienti e operare indipendentemente da vantaggi finanziari.
 3In particolare è vietata ogni forma di contratto o accordo tra operatori sanitari che limiti la libertà di
 scelta del paziente o che lo esponga a uno stato di dipendenza. Sono parimenti vietati accordi o contratti
 con laboratori di analisi, farmacie, altre strutture sanitarie o aziende che espongono l’operatore sanitario
+
 Art. introdotto dalla L 11.12.2017; in vigore dal 25.3.2021 - BU 2018, 271 e 366, BU 2021, 161.
 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 138 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
@@ -1534,6 +1534,9 @@ e dal grado di dipendenza degli ospiti nonché dal tipo di casistica curata.
 rispettano le condizioni che hanno determinato l’autorizzazione ed i requisiti necessari ad un regolare
 esercizio.
 4…156
+5Il Dipartimento stabilisce il numero minimo di posti di formazione per categoria professionale per
+responsabile o servizio di ogni singolo istituto proporzionato alla dimensione e ai volumi di prestazioni
+dello stesso.157
 Statistiche
 1Allo scopo di disporre delle basi statistiche necessarie alla conoscenza della distribuzione
 Art. 82
@@ -1547,8 +1550,8 @@ qualifiche del personale impiegato, sul numero dei letti, sulla dotazione di att
 d’esercizio.
 2Ove la siuazione epidemiologica lo richiede il Consiglio di Stato, sentito l’avviso del Medico cantonale,
 può estendere questo obbligo anche a operatori sanitari previsti dall’art. 54.
-Farmacie157
-Art. 83158 1L’apertura al pubblico di una farmacia è subordinata ad un’autorizzazione del Dipartimento.
+Farmacie158
+Art. 83159 1L’apertura al pubblico di una farmacia è subordinata ad un’autorizzazione del Dipartimento.
 2L’autorizzazione è concessa se:
 a) il responsabile sanitario è un farmacista autorizzato all’esercizio indipendente della professione;
 b) è accertata l’idoneità dei locali, dell’arredamento e dello strumentario in conformità alle esigenze
@@ -1561,35 +1564,34 @@ un altro farmacista o assistente farmacista autorizzato.
 farmacista autorizzato.
 6Il Consiglio di Stato può in ogni tempo chiudere una farmacia quando le condizioni ed i requisiti
 necessari ad un regolare esercizio non sono più ossequiati.
-7…159
-Drogherie160
-Art. 84161 1Sono drogherie secondo questa legge i negozi che, diretti da un droghiere, vendono agenti
-terapeutici la cui vendita è consentita nelle drogherie oppure in tutti i commerci, conformemente alle
-disposizioni intercantonali e federali in materia.162
+7…160
+Drogherie161
 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
-Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-158 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-159 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
-160 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-161 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+Cpv. introdotto dalla L 11.12.2017; in vigore dal 1.6.2021 - BU 2018, 271 e BU 2021, 161.
+158 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+159 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+160 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
+161 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 156
 157
 
 26
 
 801.100
+Art. 84162 1Sono drogherie secondo questa legge i negozi che, diretti da un droghiere, vendono agenti
+terapeutici la cui vendita è consentita nelle drogherie oppure in tutti i commerci, conformemente alle
+disposizioni intercantonali e federali in materia.163
 2L’apertura al pubblico di una drogheria è subordinata ad un’autorizzazione del Dipartimento.
-
 L’autorizzazione è concessa se:
 a) il responsabile sanitario è un droghiere ammesso all’esercizio sotto la propria responsabilità
 professionale;
 b) è accertata l’idoneità dei locali, dell’arredamento e dello strumentario in conformità alle esigenze
-della farmacopea elvetica e del regolamento d’esecuzione.163
+della farmacopea elvetica e del regolamento d’esecuzione.164
 3Durante le ore di servizio deve essere costantemente presente in drogheria il responsabile sanitario o
-un altro droghiere autorizzato.164
+un altro droghiere autorizzato.165
 4Il Consiglio di Stato può in ogni tempo chiudere una drogheria quando le condizioni ed i requisiti
 necessari ad un regolare esercizio non sono più ossequiati.
-5…165
+5…166
 Laboratori d’analisi sanitarie
 1Per l’esercizio di un laboratorio privato di analisi sanitarie, è necessaria l’autorizzazione del
 Art. 85
@@ -1602,39 +1604,38 @@ c) dei locali, dell’arredamento e dello strumentario.
 3L’autorizzazione menziona il campo di attività e le altre condizioni alle quali essa è concessa.
 4Se le condizioni stabilite nell’autorizzazione non fossero rispettate o quando le circostanze lo esigono
 il Consiglio di Stato può, in ogni tempo, revocare temporaneamente o definitivamente l’autorizzazione
-come pure limitare il campo di attività di un laboratorio di analisi sanitarie.166
-5…167
+come pure limitare il campo di attività di un laboratorio di analisi sanitarie.167
+5…168
 6I laboratori, compresi quelli degli ambulatori medici delle strutture sanitarie, possono essere sottoposti
 a controlli ufficiali di qualità.
 Art. 86
 Art. 87
 
-…168
 …169
+…170
 
 Fabbricazione
-Art. 88170 Il Consiglio di Stato è competente per rilasciare l’autorizzazione per la fabbricazione di
+Art. 88171 Il Consiglio di Stato è competente per rilasciare l’autorizzazione per la fabbricazione di
 medicamenti dichiarati di competenza cantonale ed a disciplinarne le condizioni.
 TITOLO VII
 Agenti terapeutici
 Art. 89
 
-…171
+…172
 
-Vigilanza - autorizzazione
-
-Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
+Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 164 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-165 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
-166 Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-167 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
-168 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
-169 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
+165 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
+166 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
+167 Cpv. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+168 Cpv. abrogato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
+169 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
+170 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
 189.
-170 Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
+171 Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
 189.
-171 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
+172 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
 189.
 162
 163
@@ -1642,38 +1643,40 @@ Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 27
 
 801.100
-Art. 90172 Il Consiglio di Stato è competente per l’applicazione della Legge federale sui medicamenti e
+
+Vigilanza - autorizzazione
+Art. 90173 Il Consiglio di Stato è competente per l’applicazione della Legge federale sui medicamenti e
 i dispositivi medici (Legge sugli agenti terapeutici) ed emana le necessarie disposizioni.
 Art. 91
 Art. 92
 Art. 93
 
-…173
 …174
 …175
+…176
 TITOLO VIII
 Tasse, procedure e contravvenzioni
 
 Tasse
-Art. 94176 1Per l’istruzione delle pratiche amministrative legate ai compiti previsti da questa legge,
+Art. 94177 1Per l’istruzione delle pratiche amministrative legate ai compiti previsti da questa legge,
 come pure per compiti speciali di visita, di controllo, di ispezione e di consulenza da parte delle istanze
 previste dalla legge sono percepite tasse e spese.
 2Le tasse devono essere commisurate all’entità e al costo reale della prestazione fornita ritenuto un
 minimo di 200 franchi e un massimo di 5000 franchi.
 3Il Consiglio di Stato stabilisce con regolamento l’ammontare e la modalità di pagamento delle singole
 tasse.
-Disposizioni penali177
-Art. 95178 1Le infrazioni alle disposizioni di questa legge e dei regolamenti d’applicazione sono punite
+Disposizioni penali178
+Art. 95179 1Le infrazioni alle disposizioni di questa legge e dei regolamenti d’applicazione sono punite
 con la multa fino a centomila franchi.
-2Le infrazioni intenzionali gravi sono punite con la multa fino a cinquecentomila franchi.179
-3La complicità, il tentativo e l’istigazione sono punibili, così come l’omissione.180
+2Le infrazioni intenzionali gravi sono punite con la multa fino a cinquecentomila franchi.180
+3La complicità, il tentativo e l’istigazione sono punibili, così come l’omissione.181
 4Le contravvenzioni ai sensi del capoverso 1 sono decise dal Consiglio di Stato; le infrazioni ai sensi
-del capoverso 2 sono di competenza della magistratura penale.181
+del capoverso 2 sono di competenza della magistratura penale.182
 5Le autorità amministrative di vigilanza istituite dalla presente legge e dai relativi regolamenti per il
 perseguimento e il giudizio delle contravvenzioni dispongono dei poteri del pubblico ministero ai sensi
-dell’art. 357 del Codice federale di procedura penale del 5 ottobre 2007.182
+dell’art. 357 del Codice federale di procedura penale del 5 ottobre 2007.183
 Persone giuridiche
-Art. 95a183 Se una contravvenzione, punibile con la multa ai sensi dell’art. 95 cpv. 1, è commessa nella
+Art. 95a184 Se una contravvenzione, punibile con la multa ai sensi dell’art. 95 cpv. 1, è commessa nella
 gestione d’affari di una persona giuridica, di una società in nome collettivo o in accomandita, di una ditta
 individuale o di una comunità di persone senza personalità giuridica e la determinazione delle persone
 punibili esige provvedimenti d’inchiesta sproporzionati all’entità della multa, si può prescindere da un
@@ -1684,24 +1687,24 @@ Infrazioni in materia di alcol e tabacco
 Art. modificato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
 189.
-174 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
-175 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
+175 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518.
+176 Art. abrogato dalla L 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 518; precedente modifica: BU 2001,
 189.
-176 Art. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-177 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-178 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-179 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
-180 Cpv. modificato dalla L 11.12.2017; in vigore dal 25.3.2021 - BU 2018, 271 e 366, BU 2021 161.
-181 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
-182 Cpv. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-183 Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-172
+177 Art. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
+178 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+179 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+180 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
+181 Cpv. modificato dalla L 11.12.2017; in vigore dal 25.3.2021 - BU 2018, 271 e 366, BU 2021 161.
+182 Cpv. modificato dalla L 27.11.2006; in vigore dal 1.1.2007 - BU 2007, 18.
+183 Cpv. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
+184 Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
 173
+174
 
 28
 
 801.100
-Art. 95b184 1L’importo minimo per le contravvenzioni relative alle disposizioni in materia di consumo di
+Art. 95b185 1L’importo minimo per le contravvenzioni relative alle disposizioni in materia di consumo di
 bevande alcoliche ai sensi dell’art. 51 e al consumo di tabacco e altre sostanze ai sensi dell’art. 52 è
 fissato a 200 franchi.
 2Sono punibili:
@@ -1722,13 +1725,13 @@ di fatto contrario alla legge, segnatamente la chiusura di strutture sanitarie.
 2Il Dipartimento può addebitare al contravventore la totalità o parte delle spese che si sono rese
 necessarie per accertare o documentare la contravvenzione, segnatamente le spese d’ispezione, di
 analisi, di perizie, ecc.
-3È applicabile l’articolo 56 della legge sulla procedura amministrativa del 24 settembre 2013.185
+3È applicabile l’articolo 56 della legge sulla procedura amministrativa del 24 settembre 2013.186
 Prescrizione
-Art. 98186 I procedimenti disciplinari e contravvenzionali in virtù della presente legge si prescrivono nei
+Art. 98187 I procedimenti disciplinari e contravvenzionali in virtù della presente legge si prescrivono nei
 termini previsti dall’art. 46 della legge federale sulle professioni mediche universitarie del 23 giugno
 2006.
-Altre misure187
-Art. 99188 1I funzionari previsti dall’art. 23 cpv. 3 lett. a) hanno in ogni tempo durante l’esercizio,
+Altre misure188
+Art. 99189 1I funzionari previsti dall’art. 23 cpv. 3 lett. a) hanno in ogni tempo durante l’esercizio,
 accesso ai locali dove si esercita un’attività sottoposta a vigilanza ed agli stabilimenti annessi.
 Al fine di accertare una contravvenzione, possono procedere ad ogni altra indagine ritenuta necessaria.
 2Essi possono ordinare con effetto immediato le misure provvisionali ed i provvedimenti che si rendono
@@ -1737,10 +1740,10 @@ far cessare una situazione di pericolo grave e imminente per la salute pubblica.
 3Il Consiglio di Stato, può attribuire anche ad altri funzionari le competenze previste ai capoversi
 precedenti.
 Rimedi di diritto
-Art. 99a189 1Contro le decisioni del Dipartimento, del Medico cantonale, degli Ordini professionali di
+Art. 99a190 1Contro le decisioni del Dipartimento, del Medico cantonale, degli Ordini professionali di
 diritto pubblico o di altre autorità amministrative è dato ricorso al Consiglio di Stato, le cui decisioni sono
 impugnabili davanti al Tribunale cantonale amministrativo, a meno che la legge preveda il ricorso diretto
-a questa autorità giudiziaria.190
+a questa autorità giudiziaria.191
 2Il ricorso contro le decisioni di cui all’art. 37 cpv. 1, contro le decisioni di revoca a titolo cautelativo di
 autorizzazioni all’esercizio e contro le decisioni di chiusura a titolo cautelativo di strutture e servizi
 sanitari non ha effetto sospensivo.
@@ -1748,18 +1751,18 @@ Assistenza amministrativa
 
 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 475.
-186 Art. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-187 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-188 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-189 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
-190 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-184
+187 Art. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
+188 Nota marginale modificata dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+189 Art. modificato dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
+190 Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 28.
+191 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 185
+186
 
 29
 
 801.100
-Art. 99b191 Le autorità del Cantone e dei Comuni, anche se vincolate dal segreto d’ufficio, comunicano
+Art. 99b192 Le autorità del Cantone e dei Comuni, anche se vincolate dal segreto d’ufficio, comunicano
 al Dipartimento, su richiesta scritta e motivata, le informazioni necessarie per l’esame delle istanze di
 autorizzazione e nell’ambito della vigilanza sanitaria. Il Consiglio di Stato ne disciplina i particolari.
 TITOLO IX
@@ -1782,8 +1785,8 @@ obiettivi della politica sanitaria segnatamente nel campo ospedaliero e dell’a
 anziane.
 Droghisti e drogherie. Autorizzazione
 1L’uso delle denominazioni «droghiere» e «drogheria» è riservato agli operatori ed ai
-Art. 102a192
-locali commerciali autorizzati rispettivamente ai sensi degli articoli 54 e seguenti e 84.193
+Art. 102a193
+locali commerciali autorizzati rispettivamente ai sensi degli articoli 54 e seguenti e 84.194
 2Le denominazioni «droghista» e «drogheria», al di fuori dei casi previsti dal cpv. 1, devono essere
 abbandonate entro tre anni dall’entrata in vigore di questa modifica legislativa.
 3I droghisti residenti nel Cantone e che, all’entrata in vigore di questa legge, gestiscono una drogheria
@@ -1793,12 +1796,12 @@ devono presentare al Dipartimento le istanze d’autorizzazione, previste dagli 
 4Il Regolamento d’applicazione stabilisce i requisiti e i termini per l’adeguamento dei locali commerciali
 adibiti a drogheria.
 Terapisti complementari. Autorizzazione
-Art. 102b194
+Art. 102b195
 I guaritori ai sensi del diritto previgente che sono in grado di comprovare un’attività di
 almeno 10 anni possono continuare a svolgere la loro attività nel rispetto dei limiti di competenza
 previgenti per un periodo massimo di 3 anni.
 Imprese di pompe funebri. Autorizzazione
-Art.102c195
+Art.102c196
 L’art. 40a cpv. 2 lett. b) non è applicabile alle imprese di pompe funebri già autorizzate
 secondo il regolamento previgente. Tuttavia, se dovesse cambiare il titolare dell’impresa, questi dovrà
 conformarsi alla nuova disposizione entro 5 anni dall’entrata in funzione.
@@ -1806,17 +1809,17 @@ Assistenti farmacisti, audioprotesisti, terapisti complementari, guaritori
 
 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 Art. introdotto dalla L 19.12.2000; in vigore dal 13.7.2001 - BU 2001, 189.
-193 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-194 Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
-195 Art. introdotto dalla L 27.11.2012; in vigore dal 1.5.2015 - BU 2015, 128.
-191
+194 Cpv. modificato dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
+195 Art. introdotto dalla L 19.12.2000; in vigore dal 1.3.2004 - BU 2001, 189 e BU 2004, 95.
+196 Art. introdotto dalla L 27.11.2012; in vigore dal 1.5.2015 - BU 2015, 128.
 192
+193
 
 30
 
 801.100
 1Le autorizzazioni di libero esercizio rilasciate agli assistenti farmacisti prima dell’entrata
-Art. 102d196
+Art. 102d197
 in vigore della modifica dell’11 dicembre 2017 conservano la loro validità.
 2Gli audioprotesisti residenti nel Cantone e che, all’entrata in vigore della modifica dell’11 dicembre
 2017, sono attivi a titolo indipendente sono autorizzati se presentano l’istanza di autorizzazione entro
@@ -1831,16 +1834,16 @@ della modifica dell’11 dicembre 2017 possono continuare a svolgere la loro att
 disposizioni previgenti per un periodo massimo di 5 anni.
 
 Operatori sanitari non abilitati a esercitare sotto la propria responsabilità professionale
-Art. 102f197
+Art. 102f198
 L’obbligo di cui all’art. 62 cpv. 2 si applica al personale assunto dopo l’entrata in vigore
 della modifica di legge dell’11 dicembre 2017.
 Competenze linguistiche
-Art. 102g198
+Art. 102g199
 Gli operatori che all’entrata in vigore della modifica di legge dell’11 dicembre 2017 sono
 autorizzati a esercitare una professione sanitaria dovranno acquisire le competenze linguistiche di cui
 all’art. 56 cpv. 2 lett. a) entro due anni dall’entrata in vigore della precitata modifica di legge.
 Prescrizione
-Art. 102h199
+Art. 102h200
 Ai procedimenti disciplinari e contravvenzionali in virtù della presente legge relativi a
 fatti commessi prima dell’entrata in vigore della modifica di legge dell’11 dicembre 2017 si applicano i
 termini di prescrizione previgenti.
@@ -1851,7 +1854,7 @@ quanto non in contrasto con questa legge, fino all’adozione della nuova regola
 stabilita dal Consiglio di Stato.
 Entrata in vigore
 Art. 104 Trascorsi i termini per l’esercizio del diritto di referendum il Consiglio di Stato stabilisce
-l’entrata in vigore.200
+l’entrata in vigore.201
 Disposizioni abrogate
 Art. 105 Con l’entrata in vigore di questa legge è abrogata la Legge sanitaria del 18 novembre 1954
 e ogni altra disposizione legislativa od esecutiva cantonale contraria o incompatibile.
@@ -1859,10 +1862,10 @@ Pubblicata nel BU 1989, 177.
 
 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-198 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271 e 366, BU 2020, 245.
-199 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
-200 Entrata in vigore: 1. luglio 1989 - BU 1989, 177.
-196
+199 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271 e 366, BU 2020, 245.
+200 Art. introdotto dalla L 11.12.2017; in vigore dal 1.9.2018 - BU 2018, 271.
+201 Entrata in vigore: 1. luglio 1989 - BU 1989, 177.
 197
+198
 
 31
