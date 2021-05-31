@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3132/show_as_json"
+version: "2021-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3164/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie
 
-vom 12.12.2020 (Stand 01.04.2021)
+vom 12.12.2020 (Stand 01.06.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -88,25 +88,7 @@ als Verordnung:[^2]
 
 ###### Art. 10\* …
 
-###### Art. 11 Besuche in Spitälern
-
-<sup>1</sup> Besuche in öffentlichen oder privaten Spitälern (Akutspitäler, psychiatrische Kliniken, Reha-Kliniken) sind verboten. Das Besuchsverbot umfasst sämtliche Räumlichkeiten eines Spitals, einschliesslich Gemeinschaftsräume wie Cafeterien und Andachtsräume oder Kapellen.
-
-<sup>2</sup> Die Direktion oder die Betriebsleitung, in psychiatrischen Kliniken die Klinikleitung kann generell oder im Einzelfall Ausnahmen bewilligen, insbesondere für:
-
-- a) Eltern oder andere sehr enge Bezugspersonen von Kindern;
-- b) Partnerinnen oder Partner von Gebärenden;
-- c) Besucherinnen und Besucher von dementen oder besonders unterstützungsbedürftigen Personen;
-- d) Besucherinnen und Besucher von palliativen Patientinnen und Patienten.
-
-<sup>3</sup> Für Besuche nach Abs. 2 dieser Bestimmung gelten folgende Einschränkungen:
-
-- a) Besucherinnen und Besucher mit Symptomen einer Covid-19-Erkrankung erhalten keinen Einlass;
-- b) Besucherinnen und Besucher geben dem Spital ihre Kontaktdaten an;
-- c) je Patientin oder Patient sind zwei Besucherinnen oder Besucher gleichzeitig zugelassen, wobei in Mehrbettzimmern höchstens vier Besucherinnen oder Besucher gleichzeitig anwesend sein dürfen;
-- d) die Besucherinnen und Besucher halten die Schutzmassnahmen, insbesondere die Abstandsregeln, ein.
-
-<sup>4</sup> Die Direktion oder die Betriebsleitung, in psychiatrischen Kliniken die Klinikleitung kann weitere Einschränkungen erlassen. Sie kann insbesondere die Dauer der Besuche beschränken und die Anzahl Besuche je Tag begrenzen.
+###### Art. 11\* …
 
 ###### Art. 12\* …
 
@@ -130,6 +112,7 @@ nGS 2020-107
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-107 | 12.12.2020 | 13.12.2020 |
 | Art. 10 | aufgehoben | 2021-030 | 30.03.2021 | 01.04.2021 |
+| Art. 11 | aufgehoben | 2021-040 | 11.05.2021 | 01.06.2021 |
 | Art. 12 | aufgehoben | 2021-007 | 19.01.2021 | 18.01.2021 |
 | Art. 13 | aufgehoben | --- | 12.12.2020 | 18.01.2021 |
 
@@ -141,6 +124,7 @@ nGS 2020-107
 | 12.12.2020 | 18.01.2021 | Art. 13 | aufgehoben | --- |
 | 19.01.2021 | 18.01.2021 | Art. 12 | aufgehoben | 2021-007 |
 | 30.03.2021 | 01.04.2021 | Art. 10 | aufgehoben | 2021-030 |
+| 11.05.2021 | 01.06.2021 | Art. 11 | aufgehoben | 2021-040 |
 
 [^1]: SR 818.101.26, nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: Art. 13 in Vollzug ab 13. Dezember 2020 bis 17. Januar 2021, übrige Bestimmungen in Vollzug ab 13. Dezember 2020.
