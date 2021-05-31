@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/130672/it"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206701/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
@@ -27,8 +27,8 @@ Art. 1
 competente per l’applicazione della legge sugli aiuti allo studio del 23 febbraio 2015 (di seguito
 legge) e delle norme esecutive ad essa relative.
 2Le decisioni in materia di concessione, revoca, trasformazione e restituzione di aiuti allo studio,
-abbandono di crediti, accertamento e modalità di rimborso sono di competenza dell’Ufficio degli
-aiuti allo studio (di seguito ufficio).1
+abbandono di crediti, accertamento e modalità di rimborso sono di competenza dell’Ufficio degli aiuti
+allo studio (di seguito ufficio).1
 Domicilio determinante
 1Fa stato quale domicilio determinante per la concessione di aiuti allo studio:
 Art. 2
@@ -44,26 +44,26 @@ inoltrano una richiesta hanno avuto il domicilio per almeno due anni avendo svol
 conseguito una prima qualifica professionale, un’attività lucrativa tale da garantirsi
 l’indipendenza finanziaria dai genitori (art. 11 della legge).
 2Se i genitori non hanno il loro domicilio civile nello stesso cantone, fa stato il domicilio civile del
-genitore che esercita l’autorità parentale, oppure il domicilio del genitore che ha detenuto per
-ultimo l’autorità parentale; quando questa è esercitata congiuntamente fa stato il domicilio del
-genitore che in modo preponderante convive con il figlio in formazione o il domicilio del genitore
-che ha esercitato l’autorità parentale per ultimo. Se i genitori si sono domiciliati in cantoni differenti
-dopo la maggiore età del richiedente, fa stato il cantone di domicilio del genitore presso cui il
-richiedente ha la residenza principale.
+genitore che esercita l’autorità parentale, oppure il domicilio del genitore che ha detenuto per ultimo
+l’autorità parentale; quando questa è esercitata congiuntamente fa stato il domicilio del genitore che
+in modo preponderante convive con il figlio in formazione o il domicilio del genitore che ha esercitato
+l’autorità parentale per ultimo. Se i genitori si sono domiciliati in cantoni differenti dopo la maggiore
+età del richiedente, fa stato il cantone di domicilio del genitore presso cui il richiedente ha la
+residenza principale.
 3In presenza di più cantoni d’origine, fa stato quello con la cittadinanza più recente.
-4Una volta definito il domicilio determinante, lo stesso resta valido fino alla definizione di uno
-nuovo.
+4Una volta definito il domicilio determinante, lo stesso resta valido fino alla definizione di uno nuovo.
 Formazioni nel secondario II fuori Cantone
 Art. 3
-Gli aiuti allo studio per formazioni del secondario II possono essere erogati per
-formazioni in altri Cantoni o all’estero solo in presenza dell’autorizzazione alla frequenza e al
-riconoscimento delle spese da parte del Cantone rilasciati dall’autorità competente.
+Gli aiuti allo studio per formazioni del secondario II possono essere erogati per formazioni
+in altri Cantoni o all’estero solo in presenza dell’autorizzazione alla frequenza e al riconoscimento
+delle spese da parte del Cantone rilasciati dall’autorità competente.
 Capitolo secondo
 Calcolo e criteri determinanti
 Costi di formazione
 Art. 4
 I costi di formazione di cui all’art. 7 della legge sono determinati sommando i seguenti
 fattori:
+
 1
 
 Denominazione modificata come da RG del 23 febbraio 2016; in vigore dal 1.5.2016.
@@ -84,9 +84,9 @@ il richiedente che durante la formazione vive fuori dall’abitazione familiare;
 il supplemento d’integrazione definito dalle direttive DSS se il richiedente è coniugato,
 convivente o vincolato da un’unione domestica registrata, per il richiedente che durante la
 formazione vive fuori dall’abitazione familiare;
-la spesa per l’alloggio (importo forfettario) pari alla media tra il massimale della legge
+la spesa per l’alloggio (importo forfettario) pari alla media del massimale della legge
 sull’armonizzazione e il coordinamento delle prestazioni sociali del 5 giugno 2000 (massimale
-Laps) per la quota parte di un alloggio occupato da due persone e da tre persone;
+Laps) per la quota parte di un alloggio occupato da tre persone nella Regione 3;2
 la spesa per il pranzo fuori casa pari a fr. 2’000.–, ritenuto un tragitto casa-scuola superiore a
 20 minuti;
 le spese di viaggio secondo la modalità più conveniente con i mezzi pubblici, al massimo di fr.
@@ -97,17 +97,18 @@ le spese per libri e materiale scolastico pari a fr. 500.– per scuole di grado
 formazioni preparatorie e a fr. 1’000.– per studi di grado terziario.
 
 Quota di partecipazione
-1Al fine di calcolare la quota di partecipazione della famiglia in base all’art. 8 cpv. 1
+1Al fine di calcolare la quota di partecipazione della famiglia in base all’art. 8 cpv. 1 della
 Art. 5
-della legge:
+legge:
 a) il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS;
-b) la spesa per l’alloggio per le unità di riferimento composte da una sola persona (importo
-forfettario) è pari al massimale Laps per la persona sola, quello per le unità di riferimento di
-due persone al massimale Laps per due persone, quello per le unità di riferimento di tre o più
-persone al massimale Laps per tre o più persone.
-2Nel caso di genitori divorziati, separati o mai stati sposati appartenenti a due economie
-domestiche, la quota di cui all’art. 8 cpv. 2 della legge che il genitore che non vive con il
-richiedente può destinare a quest’ultimo corrisponde:
+b) la spesa per l’alloggio (importo forfettario) per le unità di riferimento composte da una sola
+persona è pari al massimale Laps per la persona sola, quello per le unità di riferimento di due
+persone è pari al massimale Laps per due persone, quello per le unità di riferimento di tre o più
+persone è pari al massimale Laps per tre o più persone ritenuti i costi della Regione 2 per le
+persone che vivono in Svizzera e i costi della Regione 3 per le persone che vivono all’estero.3
+2Nel caso di genitori divorziati, separati o mai stati sposati appartenenti a due economie domestiche,
+la quota di cui all’art. 8 cpv. 2 della legge che il genitore che non vive con il richiedente può destinare
+a quest’ultimo corrisponde:
 a) al 70% per il genitore che vive in modo indipendente senza il legame di una nuova unione
 matrimoniale;
 b) al 50% per il genitore risposato;
@@ -118,42 +119,43 @@ Reddito disponibile di riferimento
 Art. 6
 professionali sono riconosciute per un importo annuo forfettario massimo di fr. 4’000.– alle unità di
 riferimento nelle quali almeno un membro esercita un’attività dipendente. Se la somma dei redditi
-netti conseguiti con l’attività dipendente è inferiore all’importo forfettario, le spese professionali
-sono riconosciute unicamente fino all’ammontare di tale reddito.
-2Le spese per interessi passivi privati ed aziendali sono riconosciute per un importo annuo
-forfettario massimo di fr. 3’000.-.
-3….2
-4…3
-
+netti conseguiti con l’attività dipendente è inferiore all’importo forfettario, le spese professionali sono
+riconosciute unicamente fino all’ammontare di tale reddito.
+2Le spese per interessi passivi privati ed aziendali sono riconosciute per un importo annuo forfettario
+massimo di fr. 3’000.-.
+3...4
+4…5
 Calcolo provvisorio
 1Quando non è ancora disponibile una tassazione determinante, il calcolo può essere
 Art. 7
 effettuato provvisoriamente sulla base dell’ultima tassazione disponibile o dei redditi accertati.
 2Ciò è possibile segnatamente:
-a) in caso di celebrazione del matrimonio, registrazione dell’unione domestica registrata,
-divorzio, separazione per sentenza giudiziaria o di fatto, scioglimento dell’unione domestica
-registrata o decesso;
-b) in presenza di persone domiciliate che, al momento dell’inoltro della richiesta, non
-dispongono di alcuna tassazione relativa al periodo fiscale determinante.
-3La decisione provvisoria determina il periodo fiscalmente determinante o le entrate determinanti
-che saranno alla base della decisione definitiva.
-Indipendenza economica dai genitori
+a) in caso di celebrazione del matrimonio, registrazione dell’unione domestica registrata, divorzio,
+separazione per sentenza giudiziaria o di fatto, scioglimento dell’unione domestica registrata o
+decesso;
+b) in presenza di persone domiciliate che, al momento dell’inoltro della richiesta, non dispongono
+di alcuna tassazione relativa al periodo fiscale determinante.
+Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
+Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
+4 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
+5 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
 2
 3
 
 2
 
-Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
-Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
-
 431.110
-Art. 7a4 Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
+3La decisione provvisoria determina il periodo fiscalmente determinante o le entrate determinanti
+che saranno alla base della decisione definitiva.
+
+Indipendenza economica dai genitori
+Art. 7a6 Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
 netti mensili per 12 mensilità).
 Reddito ipotetico
 Art. 8
 Nei casi di cui all’art. 12 cpv. 2 della legge, se può essere ragionevolmente pretesa
-un’attività lavorativa, è computato un reddito netto annuo di fr. 30’000.– per un’occupazione a
-tempo pieno oppure di fr. 15’000.– se a metà tempo.
+un’attività lavorativa, è computato un reddito netto annuo di fr. 30’000.– per un’occupazione a tempo
+pieno oppure di fr. 15’000.– se a metà tempo.
 Partner conviventi
 Art. 9
 La convivenza è considerata stabile se, alternativamente:
@@ -161,92 +163,89 @@ a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza dura da almeno sei mesi.
 Capitolo terzo
-Sostegni allo studio5
+Sostegni allo studio7
 Prestiti di studio
-Art. 9a6 In deroga all’art. 16 cpv. 4 della legge, tenuto conto dei costi di formazione riconosciuti,
+Art. 9a8 In deroga all’art. 16 cpv. 4 della legge, tenuto conto dei costi di formazione riconosciuti,
 può essere riconosciuto il prestito di studio per un importo che considera solo metà dell’importo a
 disposizione della famiglia per il finanziamento dell’istruzione dei figli.
-Criteri di calcolo per l’assegno
-di riqualificazione professionale
+Criteri di calcolo per l’assegno di riqualificazione professionale
 Art. 10
 Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio professionale
-dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla
-tassazione determinante.
+dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla tassazione
+determinante.
 Capitolo quarto
-Sostegni della formazione professionale7
+Sostegni della formazione professionale9
 Preavvisi vincolanti
 1Per la concessione dell’aiuto sociale speciale di cui all’art. 24 della legge è necessario
 Art. 11
-il preavviso positivo di una commissione composta dai direttori dalla Sezione delle scuole
-comunali, dalla Sezione dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del
-Dipartimento sanità e socialità.8
+il preavviso positivo di una commissione composta dai direttori dalla Sezione delle scuole comunali,
+dalla Sezione dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del Dipartimento
+sanità e socialità.10
 2Per l’accertamento della necessità di uno studio fuori Cantone per gli sportivi d’élite e i talenti
 artistici è necessario il preavviso positivo del Dipartimento.
-Decisione provvisoria per l’aiuto
-al perfezionamento professionale
+Decisione provvisoria per l’aiuto al perfezionamento professionale
 1Se la formazione per il perfezionamento professionale si svolge nell’arco di più anni
 Art. 12
 scolastici, la decisione inerente l’aiuto è provvisoria.
 2La decisione sarà resa definitiva solo dopo che il richiedente avrà completato la frequenza della
-formazione durante tutta la sua durata, secondo il calendario del corso, e potrà documentare di
-aver ottenuto il certificato di studio previsto.
+formazione durante tutta la sua durata, secondo il calendario del corso, e potrà documentare di aver
+ottenuto il certificato di studio previsto.
 3La situazione finanziaria sarà valutata durante tutto il periodo della formazione. Ogni inizio d’anno
-scolastico il richiedente dovrà perciò trasmettere all’ufficio l’attestato di frequenza e documentare
-la sua situazione economica.
-4Qualora non vi fossero le condizioni per confermare il diritto all’aiuto, segnatamente a seguito
-della mutata situazione finanziaria, oppure qualora il richiedente interrompa la frequenza della
+scolastico il richiedente dovrà perciò trasmettere all’ufficio l’attestato di frequenza e documentare la
+sua situazione economica.
+4Qualora non vi fossero le condizioni per confermare il diritto all’aiuto, segnatamente a seguito della
+mutata situazione finanziaria, oppure qualora il richiedente interrompa la frequenza della
 formazione, oppure ancora non ottenga il certificato finale, la decisione provvisoria potrà essere
 riconsiderata, con l’eventuale revoca dell’aiuto e successiva richiesta di restituzione.
-Minimo vitale per il calcolo dell’aiuto
-al perfezionamento professionale
-Art. 13
-Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
+Minimo vitale per il calcolo dell’aiuto al perfezionamento professionale
 Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-6 Art. introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-7 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-8 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-4
-5
+8 Art. introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+9 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+10 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
+6
+7
 
 3
 
 431.110
+Art. 13
 
+Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
 Capitolo quinto
-Aiuti particolari9
+Aiuti particolari11
+
 Richiesta
 Art. 14
 La richiesta di aiuto allo studio è presentata mediante l’apposito formulario dal
-richiedente e dev’essere sottoscritta, oltre che dal richiedente, anche dai suoi genitori,
-dall’eventuale coniuge, partner registrato o partner convivente e altro rappresentante legale. Se il
-richiedente è minorenne, la richiesta è presentata in sua vece dai suoi genitori o da chi ne detiene
-l’autorità parentale oppure, in caso di tutela, dal tutore.
+richiedente e dev’essere sottoscritta, oltre che dal richiedente, anche dai suoi genitori, dall’eventuale
+coniuge, partner registrato o partner convivente e altro rappresentante legale. Se il richiedente è
+minorenne, la richiesta è presentata in sua vece dai suoi genitori o da chi ne detiene l’autorità
+parentale oppure, in caso di tutela, dal tutore.
 Elaborazione dei dati
-1Allo scopo di garantire l’elaborazione razionale dei dati, l’ufficio riceverà,
+1Allo scopo di garantire l’elaborazione razionale dei dati, l’ufficio riceverà, singolarmente
 Art. 15
-singolarmente mediante liste o su supporti elettronici, i dati necessari all’esecuzione dei propri
-compiti. Essi possono essere resi accessibili anche mediante una procedura di richiamo.
+mediante liste o su supporti elettronici, i dati necessari all’esecuzione dei propri compiti. Essi
+possono essere resi accessibili anche mediante una procedura di richiamo.
 2Di regola non è previsto un accesso diretto ai dati fiscali, che sono forniti tramite un’interfaccia
 realizzata dal Centro sistemi informativi secondo le indicazioni della Divisione delle contribuzioni.
 3Con l’inoltro della richiesta l’ufficio è autorizzato a consultare i dati fiscali necessari a determinare
 il diritto alla prestazione.
 Capitolo sesto
-Procedura10
+Procedura12
 Commissione
 1È istituita la Commissione sugli aiuti allo studio, composta da 5 membri nominati dal
 Art. 16
 Dipartimento, la quale:
-a) esercita il controllo generale sulle finalità e sull’efficacia degli aiuti allo studio riferendo le
-proprie conclusioni periodicamente al Dipartimento e al Consiglio di Stato;
+a) esercita il controllo generale sulle finalità e sull’efficacia degli aiuti allo studio riferendo le proprie
+conclusioni periodicamente al Dipartimento e al Consiglio di Stato;
 b) assiste su richiesta le istanze competenti nell’esame di casi particolari;
-c) assicura per quanto possibile le sinergie tra gli aiuti allo studio pubblici e quelli erogati dai
-privati.
+c) assicura per quanto possibile le sinergie tra gli aiuti allo studio pubblici e quelli erogati dai privati.
 2Per il resto l’attività della Commissione è disciplinata dalle norme del regolamento concernente le
 commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato del
 6 maggio 2008.
 Capitolo settimo
-Norme finali e transitorie11
+Norme finali e transitorie13
 Norma abrogativa e transitoria
 Art. 17
 Il regolamento delle borse di studio del 17 aprile 2012 è abrogato. Rimane applicabile
@@ -254,16 +253,14 @@ per il solo anno scolastico 2015/2016 l’art. 34 relativo al prestito speciale 
 Entrata in vigore
 Art. 18
 Il presente regolamento, insieme al suo allegato di modifica di altri regolamenti, è
-pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° giugno
-2015, con effetto per l’anno scolastico 2015/2016.
-
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° giugno 2015,
+con effetto per l’anno scolastico 2015/2016.
 Pubblicato nel BU 2015, 195.
 
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-11 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-9
-
-10
+13 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+11
+12
 
 4
