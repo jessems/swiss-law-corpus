@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "C 1 20.01"
 title: "Règlement d'application de la loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2020-11-04"
-source: "https://www.lexfind.ch/tolv/201195/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/218309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31502"
 format: "pdf"
 ---
 
 rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 
-Texte en vigueur
-Dernières modifications au 4 novembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 1er juin 2021
 
 Règlement d'application de la loi
 sur les bourses et prêts d'études
@@ -64,31 +65,30 @@ Art. 5
 Etablissements de formation reconnus
 La liste des établissements de formation reconnus au sens de l'article 12 de la loi est établie par le service qui
 la met à la disposition des personnes intéressées.
-Art. 6
+Art. 6(6)
 Durée de l'aide
-1 La durée minimale des études est déterminée par la loi ou le règlement régissant la formation en question ou
-par le plan d'études de l'établissement de formation.
-2 Sont considérées comme changement de filière l'interruption d'une formation sans avoir obtenu le titre
-correspondant et l'entrée dans une nouvelle formation.
-3 La durée de la première formation commencée détermine la durée maximale de l'aide financière.
-Art. 7
-
-Limite d'âge
-
-silgeneve, 1
+1 La durée minimale de la formation au sens de l'article 14, alinéa 1, de la loi, est déterminée par la loi ou le
+règlement régissant la formation en question ou par le plan d'études de l'établissement de formation.
+2 Sont considérées comme changement de filière au sens de l'article 14, alinéa 3, de la loi l'interruption d'une
+formation sans avoir obtenu le titre correspondant et l'entrée dans une nouvelle formation.
+3 La durée de la formation suivie détermine la durée maximale de l'aide financière au sens de l'article 14, alinéa
+6, de la loi.
+Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
-Au sens de l'article 17, lettre b, de la loi, les justes motifs sont en particulier des problèmes médicaux ou des
-changements structurels sur le marché du travail.
+
+Art. 7(6)
 
 Chapitre III
 
 Calcul des aides financières
 
-Art. 8
+Art. 8(6)
 Modalité d'octroi des bourses et des prêts
-Dans le cadre de l'article 18, alinéa 3, de la loi, le revenu déterminant des parents de la personne en formation
-est pris en compte à hauteur de 50%.
+1 Dans le cadre de l'application de l'article 18, alinéa 3, de la loi, l'excédent des ressources du budget des
+parents de la personne en formation est pris en compte à hauteur de 50%.
+2 La personne en formation doit réaliser un revenu annuel net d'au moins 30 000 francs afin de remplir la
+condition de l'indépendance financière au sens des articles 16, alinéa 5, et 18, alinéa 3, lettre a, de la loi.
 Art. 9
 
 Budget des parents ou des personnes légalement tenues au financement de la personne en
@@ -122,18 +122,35 @@ Calcul des frais résultant de l'entretien
 1 Le montant de base défini à l'article 20, alinéa 1, lettre a, de la loi couvre notamment les besoins de base en
 nourriture, vêtements et loisirs. Il correspond au montant de base mensuel des normes d'insaisissabilité en
 vigueur dans le canton de Genève.
-2 Les frais de logement pris en compte sont les frais effectifs dans la limite des forfaits établis sur la base des
-statistiques de l'office cantonal de la statistique en fonction du nombre de pièces. Il n'est pas fait de différence
-selon que les parents ou les personnes en formation sont locataires ou propriétaires. Lorsque la formation est
-suivie dans un autre canton ou à l'étranger, les frais de logement correspondent aux frais effectifs, mais au
-maximum à la somme qui serait prise en compte à Genève pour une personne seule.
+2 Les frais annuels de logement sont pris en compte sur la base des forfaits suivants :
+a) 12 000 francs lorsque la personne en formation ne fait pas ménage commun avec une personne tenue
+légalement au financement de sa formation et qu'elle est au bénéfice d'un contrat de bail à loyer ou de
+sous-location. En cas de colocation, le forfait est augmenté de 3 000 francs par personne supplémentaire
+habitant dans le même logement. Le montant pris en compte est le forfait total divisé par le nombre de
+personnes habitant dans le même logement;
+b) 16 440 francs lorsque la personne en formation est mariée, liée par un partenariat enregistré, a la garde
+de son enfant ou qu'elle est financièrement indépendante au sens de l'article 18, alinéa 3, de la loi. Le
+forfait est augmenté de 3 000 francs par personne supplémentaire vivant dans le même ménage et tenue
+au financement de la formation ou considérée à charge de la personne en formation ou à charge des
+personnes tenues au financement de la formation;
+c) les forfaits fixés à la lettre b du présent alinéa s'appliquent également aux parents et à toute autre personne
+tenue au financement des études de la personne en formation;
+d) le plafond annuel pris en compte au titre des frais de logement est fixé à 28 440 francs.(6)
 3 Les forfaits d'assurance-maladie sont basés sur les primes faisant référence à Genève selon la législation sur
 l’aide sociale.
 4 Le supplément d'intégration s'élève à 1 200 francs. Il est octroyé dans le budget de la famille pour chaque
 personne en formation.
-5 Les frais de déplacement et de repas liés à la formation sont pris en compte dans le budget de la personne
-en formation, conformément aux principes appliqués par l'administration fiscale cantonale dans le cadre du
-calcul de l'impôt cantonal et communal.
+5 Les frais de déplacement pris en compte dans le budget de la personne en formation correspondent :
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
+a) au coût de l'abonnement annuel des Transports publics genevois, notamment lorsque les lieux de
+résidence et de formation se situent dans le même canton;
+b) au coût de l'abonnement général annuel de 2e classe des Chemins de fer fédéraux suisses (CFF) lorsque
+la distance entre le lieu de résidence et le lieu de formation le justifie et que les ressources de la personne
+en formation ne lui permettent pas de se loger à proximité du lieu de formation.(6)
+6 Un forfait de 3 200 francs pour les repas liés à la formation est pris en compte dans le budget de la personne
+en formation.(6)
 Art. 13
 Forfait de formation
 1 Les frais annuels de formation sont fixés à 2 000 francs pour le degré secondaire II, classes préparatoires qui
@@ -142,9 +159,6 @@ rattachées comprises, quel que soit le lieu de formation.
 2 Les taxes d'immatriculation et d'inscription aux examens sont incluses dans le forfait de formation.
 3 Si les frais de formation dans un établissement de formation non universitaire en Suisse sont supérieurs de
 500 francs par année de formation aux montants forfaitaires indiqués à l'alinéa 1, la partie non couverte par la
-silgeneve, 2
-
-rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 bourse peut être prise en considération dans le cas de l’octroi d'un prêt jusqu'à concurrence du montant
 maximum d'une bourse d'études.
 Art. 14
@@ -192,7 +206,12 @@ b) 1/5 du prêt pendant chacune des 3 années qui suivent.
 remboursé devient immédiatement exigible, sous réserve des alinéas 3 et 4.
 3 Lorsque le remboursement occasionne des difficultés financières au débiteur, le service peut échelonner le
 remboursement.
+
+Source SILGENEVE PUBLIC, 3
+
+rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 4 Si le débiteur prouve qu'il est dans l'impossibilité de rembourser sa dette en raison d'une insolvabilité durable
+
 due à des circonstances indépendantes de sa volonté, le service peut renoncer en tout ou en partie au
 remboursement du prêt.
 5 Si les conditions de remboursement et les modalités de paiement prévues aux alinéas 1 à 4 ne sont pas
@@ -206,12 +225,7 @@ la décision du service.
 2 Le montant à restituer peut faire l'objet d'une compensation avec le montant d'une nouvelle aide financière au
 sens de la loi.
 3 En cas de difficultés financières avérées, les versements peuvent être répartis en principe sur 24 mois.
-
-silgeneve, 3
-
-rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 4 L'échéance de la restitution peut être reportée à l'année qui suit la fin des études si la personne en formation
-
 démontre que sa situation financière ne lui permet pas de restituer dans les délais et qu'un remboursement
 durant la formation compromettrait la poursuite de sa formation.
 5 Si les conditions de restitution et les modalités de paiement prévues aux alinéas 1 à 4 ne sont pas respectées
@@ -252,12 +266,15 @@ g) la personne représentant l'Union des associations patronales genevoises;
 h) la personne représentant la Communauté genevoise d'action syndicale;
 i) la personne représentant l'Association genevoise des écoles privées;
 j) la personne représentant la direction de l'Hospice général;
-k) la personne représentant l’office de l’action, de l’insertion et de l’intégration sociales (4).
+k) la personne représentant l’office de l’action, de l’insertion et de l’intégration sociales(4).
 3 Le directeur ou la directrice du service participe, avec voix consultative, aux travaux de la commission.
 Art. 23(1) Organisation et rémunération
 1 Sur convocation de la présidence, la commission se réunit au moins 2 fois par année.
 2 Le service assure le secrétariat de la commission.
 3 Les membres sont rémunérés conformément au règlement sur les commissions officielles, du 10 mars 2010.
+Source SILGENEVE PUBLIC, 4
+
+rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
 
 Chapitre VI
 
@@ -276,6 +293,16 @@ Intitulé
 
 C 1 20.01 R d'application de la loi sur les
 bourses et prêts d'études
+Modifications :
+1. n. : (d. : chap. V >> chap. VI) chap. V,
+(d. : 20 >> 24) 20, (d. : 21 >> 25) 21, 22,
+23
+2. n.t. : 22/1
+3. n.t. : 22/2a, 22/2c
+4. n.t. : rectification selon 7C/1, B 2 05
+(22/2k)
+5. n. : 21/e
+6. n. : 12/6; n.t. : 6, 8, 12/2, 12/5; a. : 7
 
 Date
 d'adoption
@@ -286,18 +313,6 @@ vigueur
 02.05.2012
 
 01.06.2012
-silgeneve, 4
-
-rsGE C 1 20.01: Règlement d'application de la loi sur les bourses et prêts d'études (RBPE)
-Modifications :
-1. n. : (d. : chap. V >> chap. VI) chap. V,
-(d. : 20 >> 24) 20, (d. : 21 >> 25) 21, 22,
-23
-2. n.t. : 22/1
-3. n.t. : 22/2a, 22/2c
-4. n.t. : rectification selon 7C/1, B 2 05
-(22/2k)
-5. n. : 21/e
 
 15.01.2014
 
@@ -312,7 +327,9 @@ Modifications :
 18.02.2019
 
 28.10.2020
+12.05.2021
 
 04.11.2020
+01.06.2021
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
