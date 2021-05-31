@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/4"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-01-20"
-source: "https://www.lexfind.ch/tolv/194283/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206765/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33134"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung zur eidgenössischen Verordnung
 über Massnahmen in der besonderen Lage zur
 Bekämpfung der Covid-19-Epidemie
 (VV Covid-19-Verordnung besondere Lage)
-Vom 22. Dezember 2020 (Stand 20. Januar 2021)
+Vom 22. Dezember 2020 (Stand 1. Juni 2021)
 
 Der Regierungsrat,
 gestützt auf Artikel 12 Absatz 4 des Gesundheitsgesetzes1),
@@ -76,12 +76,16 @@ gemäss Artikel 7 Covid-19-Verordnung besondere Lage bestimmt sich nach
 Artikel 3.
 1
 
-Art. 5
+Art. 5 *
 
-Skigebiete
+……
 
-Zuständige kantonale Behörde für die Bewilligung von Skigebieten gemäss
-Artikel 5c Covid-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
+Art. 5a *
+
+Grossveranstaltungen
+
+Zuständige kantonale Behörde für die Bewilligung von Grossveranstaltungen gemäss Artikel 6a Covid-19-Verordnung besondere Lage sowie für die
+Bewilligung von Pilotprojekten für Grossveranstaltungen gemäss Artikel 6bquater Covid-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
 1
 
 Art. 6
@@ -178,6 +182,26 @@ aufgehoben
 
 SBE 2021 01
 
+01.06.2021
+
+01.06.2021
+
+Art. 5
+
+aufgehoben
+
+SBE 2021 15
+
+01.06.2021
+
+01.06.2021
+
+Art. 5a
+
+eingefügt
+
+SBE 2021 15
+
 3
 
 VIII A/61/4
@@ -192,6 +216,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 5
+
+01.06.2021
+
+01.06.2021
+
+aufgehoben
+
+SBE 2021 15
+
+Art. 5a
+
+01.06.2021
+
+01.06.2021
+
+eingefügt
+
+SBE 2021 15
 
 Titel 3.
 
