@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TI"
 number: "550.410"
-title: "Regolamento della legge sulle attività private di investigazione e di sorveglianza"
+title: "Regolamento della legge sulle prestazioni private di sicurezza e investigazione"
 lang: "it"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/103149/it"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206707/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19915"
 format: "pdf"
 ---
@@ -12,231 +12,340 @@ format: "pdf"
 550.410
 
 Regolamento
-della legge sulle attività private di investigazione
-e di sorveglianza
-(RLAPIS)1
-(del 17 dicembre 1976)
+della legge sulle prestazioni private di sicurezza e investigazione
+(RLPPS)
+(del 14 aprile 2021)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-vista la legge 8 novembre 1976 sulle attività private di investigazione e di sorveglianza;2
+vista la legge sulle prestazioni private di sicurezza e investigazione del 9 novembre 2020 (LPPS),
 decreta:
+Capitolo primo
+Disposizioni generali
 Competenza
 1Il Dipartimento delle istituzioni, Polizia cantonale, Servizi generali, Servizio armi,
-Art. 13
+Art. 1
 esplosivi e sicurezza privata (di seguito Servizio), è l’autorità competente per l’applicazione della
 legge e del presente regolamento.
-2Il Dipartimento dell’educazione, della cultura e dello sport è competente per l’emanazione delle
-direttive inerenti la formazione scolastica e professionale e del regolamento d’esame in
-applicazione dell’art. 24 cpv. 2 lett i della legge sulle attività private di investigazione e di
-sorveglianza dell’8 novembre 1976.
-Commissione di vigilanza e d’esame
-Art. 1a4 Il Dipartimento dell’educazione, della cultura e dello sport nomina una commissione di
-vigilanza e d’esame composta da rappresentanti del Dipartimento, della Polizia cantonale e delle
-imprese di sicurezza e d’investigazione privata.
-Autorizzazione
-1Chiunque intende esercitare una delle attività disciplinate dalla legge deve chiedere
-Art. 25
-l’autorizzazione al Servizio.
-Requisiti del titolare:
-2Il richiedente deve essere in possesso:
-a) della licenza di scuola maggiore o della licenza di scuola ginnasiale o della licenza di scuola
-media;
-b) dell’attestato di capacità rilasciato alla fine del tirocinio commerciale o artigianale;
-o di altro certificato scolastico equipollente a giudizio del Servizio.
-3Se il richiedente è una persona morale, i requisiti di cui al capoverso precedente sono richiesti
-per tutti i rappresentanti legali.
-4Per i collaboratori adibiti esclusivamente alla sorveglianza e difesa di edifici, stabilimenti e beni
-immobili in genere o impiegati in qualità di scorta durante i trasporti di valori è sufficiente il
-certificato di proscioglimento dall’obbligo scolastico.
-5L’esperienza professionale acquisita nel settore pubblico o privato, può supplire, a giudizio del
-Servizio, al titolo prescritto dal precedente capoverso.
-Requisiti dei collaboratori
-Art. 36
-Tutti i collaboratori devono soddisfare ai requisiti previsti dall’art. 5 della legge e dall’art.
-2 del presente regolamento.
-
-Titolo modificato dal R 19.8.2014; in vigore dal 22.8.2014 - BU 2014, 428; precedente modifica: BU
-2013, 563.
-2 Ingresso modificato dal R 10.11.1992; in vigore dal 1.1.1993 - BU 1992, 344.
-3 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU 1992,
-344; BU 1998, 432; BU 2009, 196; BU 2013, 275; BU 2013, 563; BU 2014, 455.
-4 Art. introdotto dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 563.
-5 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU 1979,
-139; BU 1987, 10; BU 1992, 344; BU 2009, 196; BU 2014, 455.
-6 Art. modificato dal R 26.6.1991; in vigore dal 1.7.1991 - BU 1991, 224.
-1
-
+2Il Dipartimento dell’educazione, della cultura e dello sport è competente per l’emanazione del
+regolamento dipartimentale inerente la formazione e gli esami in ambito di prestazioni private di
+sicurezza e investigazione in applicazione dell’art. 31 lett. h) della legge.
+Definizioni
+1Ai sensi della legge e del presente regolamento si intende per:
+Art. 2
+a) Agenzia di sicurezza: persona giuridica che offre o fornisce prestazioni di sicurezza che
+soggiacciono alla legge e al presente regolamento.
+b) Agenzia di investigazione: persona giuridica che offre o fornisce servizi di investigazione che
+soggiacciono alla legge e al presente regolamento.
+c) Agente di sicurezza indipendente: persona fisica che offre prestazioni di sicurezza ai sensi
+dell’art. 2 cpv. 1 della legge in nome proprio e sotto la sua responsabilità, senza possibilità di
+assumere personale.
+d) Investigatore indipendente: persona fisica che offre servizi di investigazione ai sensi dell’art. 2
+cpv. 1 della legge in nome proprio e sotto la sua responsabilità, senza possibilità di assumere
+personale.
+e) Traffico e circolazione stradale: ogni prestazione di sicurezza legata al traffico e alla
+circolazione che non rientri nella definizione di circolazione stradale di minima importanza e ad
+esclusione del disciplinamento del traffico in ambito ferroviario.
+f) Sorveglianza e controlli: prestazioni di sorveglianza e controllo, segnatamente controlli agli
+ingressi, comprese le perquisizioni, sicurezza negli esercizi pubblici o in occasione di eventi e
+manifestazioni, negli stabilimenti industriali, commerciali e su mezzi di trasporto pubblici,
+sbarramenti, protezione di opere e strutture, ronde e controllo chiusure, prestazioni di
+conducenti di cani, antitaccheggio.
+g) Investigazione: attività volta alla ricerca e alla raccolta di informazioni inerenti società, persone
+o beni su incarico di privati.
+h) Trasporti securizzati di persone, beni o valori: trasporti effettuati a titolo professionale di
+persone, beni o valori tramite l’ausilio di veicoli blindati o securizzati e/o con scorta armata.
+i)
+Protezione di persone o beni: prestazioni di mantenimento d’ordine, intervento in seguito ad
+allarme e protezione armata, o non armata, di beni o persone e prestazioni di conducenti di
+cani.
+j)
+Gestione di centrali d’allarme con sorveglianza audio e/o video: prestazioni di monitoraggio di
+luoghi, beni, persone o valori, costante e non, effettuate mediante la gestione di
+apparecchiatura audio e/o video o di altri strumenti in grado di assicurare la trasmissione di
+immagini o suoni.
+2Sono inoltre definite le seguenti attività:
+a) Circolazione stradale di minima importanza: prestazioni di sicurezza legate alla circolazione
+stradale che possono essere esercitate da persone che non dispongono di autorizzazione e
+più precisamente il servizio di parcheggio, l’attraversamento pedoni e la regolamentazione del
+traffico qualora venga chiusa una corsia per un breve tratto di strada e per un lasso di tempo
+limitato al massimo a qualche ora.
 1
 
 550.410
-Obblighi assicurativi
-1Il titolare deve stipulare una copertura assicurativa di responsabilità civile per danni
-Art. 47
-causati a clienti e a terzi nell’esercizio della professione, per sé e per i propri ausiliari, dell’importo
-minimo di fr. 2’000’000.--.
-2La stipulazione della polizza va comprovata da una dichiarazione dell’assicuratore; il Servizio può
-in ogni tempo verificare l’esistenza della copertura e obbligare l’assicuratore a comunicargli la
-scadenza dell’assicurazione.
-Istanza di autorizzazione:
-a) contenuto
-1L’istanza deve essere presentata mediante il modulo ufficiale che prevede:8
+b)
+c)
+
+Servizio cassa e controllo biglietti: prestazioni di semplice controllo alle entrate senza facoltà di
+intervento.
+Assistenza al pubblico o alla clientela: servizio di semplice accompagnamento e informazione
+al pubblico e alla clientela senza facoltà di intervento.
+
+Delega di compiti di sicurezza di minima importanza
+Art. 3
+Le autorità pubbliche, a supporto della polizia, possono delegare compiti di sicurezza a
+privati nei seguenti casi:
+a) disciplinamento del traffico;
+b) manifestazioni locali, sagre e feste di paese;
+c) controllo del traffico fermo e della «zona pedonale», previa preventiva autorizzazione del
+Dipartimento delle istituzioni;
+d) sorveglianza di edifici pubblici;
+e) sorveglianza di centri per migranti;
+f) controllo dei titoli di trasporto sui mezzi pubblici;
+g) nei casi espressamente previsti da una legge.
+Capitolo secondo
+Rappresentante responsabile
+Obblighi del rappresentante responsabile
+1Il rappresentante responsabile è designato dall’agenzia e deve disporre del potere di
+Art. 4
+rappresentare e impegnare quest’ultima nei confronti di terze persone.
+2Esso è segnatamente responsabile dei seguenti compiti:
+a) assicurarsi che per le attività soggette ad autorizzazione ai sensi dell’art. 2 cpv. 1 della legge,
+venga impiegato unicamente personale autorizzato;
+b) assicurarsi che l’abbigliamento del personale sia conforme alle prescrizioni della legge e del
+presente regolamento;
+c) comunicare al Servizio, senza indugio, la fine del proprio rapporto lavorativo con la società
+rappresentata;
+d) notificare al Servizio, prima dell’inizio dell’impiego, l’assunzione di personale titolare di
+un’autorizzazione e, entro 10 giorni dalla disdetta, la fine del rapporto lavorativo.
+Sostituzione
+1Ogni cambiamento di rappresentante responsabile deve essere oggetto di una nuova
 Art. 5
-a) il nome e cognome, la data di nascita, il luogo d’origine e il domicilio del richiedente;
-b) il genere di attività che il richiedente intende esercitare e i mezzi e gli strumenti che si
-propone di impiegare nell’esercizio della sua professione;
-c) il nome, il cognome, il domicilio degli eventuali collaboratori del richiedente, anche se
-impiegati solo accessoriamente.9
-2Se si tratta di persona morale, l’istanza dev’essere interposta dal rappresentante legale e deve
-indicare le funzioni di ogni eventuale collaboratore.
-3Per gli agenti collaboratori l’istanza dev’essere interposta separatamente e singolarmente dal
-titolare responsabile ed essere controfirmata dal dipendente interessato.
-b) allegati10
-1All’istanza devono essere allegati:
-Art. 611
-a) l’estratto del casellario giudiziale rilasciato da non più di tre mesi;
-b) la dichiarazione dell’Ufficio di esecuzione e fallimenti comprovante l’inesistenza di attestati di
-carenza di beni e di procedure fallimentari a carico del richiedente;
-c) copia di un documento di legittimazione valido;
-d) il certificato attestante il superamento degli esami previsti al termine della formazione
-professionale specifica;
-e) un esemplare dell’eventuale tessera di legittimazione dell’organizzazione;
-f) due fototessere del richiedente e dei suoi eventuali collaboratori;
-g) la copia di una proposta vincolante di contratto di assicurazione a copertura della
-responsabilità civile;
-h) una copia dei contratti di lavoro di tutti i dipendenti;
-i)
-se straniero, il permesso di soggiorno che lo autorizzi all’esercizio dell’attività lucrativa;
-j)
-per gli agenti che portano un’uniforme, la lista dettagliata dei capi d’abbigliamento e la relativa
-documentazione fotografica.
-2Se il richiedente è una persona morale, all’istanza devono inoltre essere allegati una copia degli
-statuti e l’estratto dell’iscrizione nel registro di commercio.
+domanda di autorizzazione da parte dell’agenzia. Il Servizio può assegnare un termine perentorio
+per la designazione di un nuovo rappresentante. Decorso infruttuosamente tale termine
+l’autorizzazione dell’agenzia è automaticamente revocata.
+2Il Servizio può, eccezionalmente e provvisoriamente, autorizzare un nuovo rappresentante
+responsabile anche qualora egli non disponga ancora della specifica formazione, purché egli:
+a) disponga dei requisiti di cui all’art. 12 della legge, riservata la lett. e);
+b) fornisca la prova dell’iscrizione al primo corso disponibile;
+c) porti a termine con successo la formazione entro un anno.
+Capitolo terzo
+Istanza di autorizzazione
+Indicazioni necessarie
+1L’istanza deve essere presentata mediante il modulo ufficiale che prevede:
+Art. 6
+a) nome e cognome, data di nascita, nazionalità, luogo d’origine e domicilio del richiedente;
+b) genere di autorizzazione che il richiedente intende ottenere;
+c) genere di attività per cui il richiedente intende ottenere un’autorizzazione;
+d) recapiti.
+2Il cambiamento dei dati di cui al capoverso 1 deve essere notificato dall’interessato al Servizio
+senza indugio.
+3Se si tratta di persona giuridica, l’istanza dev’essere interposta dal rappresentante legale.
+Allegati
+1All’istanza per l’ottenimento di un’autorizzazione di cui all’art. 11 della legge devono
 Art. 7
-Tasse13
-Art. 814
-
-…12
-Per ogni decisione è prelevata una tassa da 100 a 500 franchi, a copertura dei costi.
-
-Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU 1991,
-224; BU 1992, 344; BU 2009, 196; BU 2014, 455.
-8 Frase modificata dal R 11.6.2013; in vigore dal 14.6.2013 - BU 2013, 275.
-9 Cpv. modificato dal R 10.11.1992; in vigore dal 1.1.1993 - BU 1992, 344.
-10 Nota marginale modificata dal R 11.6.2013; in vigore dal 14.6.2013 - BU 2013, 275.
-11 Art. modificato dal R 17.12.2013; in vigore dal 1.1.2014 - BU 2013, 563; precedenti modifiche: BU
-1991, 224; BU 2009, 210; BU 2013, 275.
-12 Art. abrogato dal R 11.6.2013; in vigore dal 14.6.2013 - BU 2013, 275; precedenti modifiche: BU
-1991, 224; BU 1992, 344.
-13 Nota marginale modificata dal R 11.6.2013; in vigore dal 14.6.2013 - BU 2013, 275.
-14 Art. modificato dal R 11.6.2013; in vigore dal 14.6.2013 - BU 2013, 275; precedenti modifiche: BU
-1991, 224; BU 1992, 344; BU 2009, 196.
-7
-
+essere allegati:
+a) un esemplare della tessera di riconoscimento dell’organizzazione;
+b) un’attestazione comprovante l’esistenza di una copertura per la responsabilità civile;
 2
 
 550.410
-Personale di altri Cantoni; istanza
-Art. 8a15 Le agenzie private di sorveglianza o le agenzie di trasporto valori operanti sul territorio
-cantonale che fanno capo alla possibilità prevista dall’art. 12 della legge, trasmettono al Servizio
-almeno 7 giorni prima della data d’inizio dell’impiego effettivo, i seguenti dati:
-a) le generalità del personale assunto;
-b) le singole autorizzazioni rilasciate dagli altri Cantoni;
-c) la natura, il luogo, la data e la durata del servizio.
-…
-Notifica di attività
-Art. 8b16 1Il personale delle agenzie private di sorveglianza che svolge esclusivamente il
-controllo alle entrate e alle uscite e il servizio cassa, senza facoltà d’intervento diretto sulle
-persone (perquisizioni), durante manifestazioni sportive e ricreative e le segnalazioni in prossimità
-dei cantieri (traffico alternato), nei parcheggi e nei passaggi pedonali, non necessita
-dell’autorizzazione prevista dall’art. 3 della legge.
-2Tale personale deve comunque essere notificato al Servizio prima dell’inizio dell’attività,
-indicando tutti i dati personali.
-3L’abbigliamento del personale addetto a questi servizi deve distinguersi nettamente da quello
-indossato dagli agenti di sicurezza privati autorizzati. In particolare, non sono ammesse scritte che
-possano ingenerare confusione sulle mansioni e competenze a loro affidate.
-Autorizzazione supplementare
-1Ogni modificazione del genere di attività, dei mezzi e degli strumenti utilizzati, nonchè
-Art. 917
-del personale impiegato nell’azienda, presuppone una speciale autorizzazione del Servizio.
-2Per queste speciali autorizzazioni il Servizio fissa una tassa di cancelleria da fr. 50.- a fr. 250.-.
-Rinnovo dell’autorizzazione
+c)
+d)
+
+l’estratto del registro di commercio;
+la lista dettagliata dei capi d’abbigliamento e la relativa documentazione fotografica qualora sia
+prevista un’uniforme.
+2All’istanza per l’ottenimento di un’autorizzazione di cui all’art. 12 e 13 della legge devono essere
+allegati:
+a) l’estratto del casellario giudiziale svizzero rilasciato da non più di tre mesi;
+b) la dichiarazione dell’Ufficio di esecuzione comprovante l’inesistenza di attestati di carenza di
+beni e di procedure fallimentari a carico del richiedente;
+c) copia di un documento di legittimazione valido;
+d) il certificato attestante il superamento degli esami previsti al termine della formazione
+professionale specifica;
+e) se straniero, il permesso di soggiorno che lo autorizzi all’esercizio dell’attività lucrativa.
+3L’agente di sicurezza o l’investigatore indipendente, oltre ai documenti di cui al cpv. 2 deve
+presentare un’attestazione comprovante l’esistenza di una copertura assicurativa per la
+responsabilità civile.
+4La persona che risiede o che ha risieduto all’estero nei 5 anni precedenti l’istanza, deve inoltre
+presentare i corrispondenti documenti rilasciati dalle autorità estere.
+5L’Autorità competente può richiedere la presentazione di ogni ulteriore documento ritenuto utile per
+valutare l’adempimento dei requisiti professionali e personali, segnatamente ai fini della verifica
+dell’equivalenza dei requisiti di coloro che provengono da altri Cantoni o Stati.
+Capitolo quarto
+Impiego e aspetto esteriore
+Impiegato del personale
+Art. 8
+Un’agenzia può svolgere attività assoggettate alla legge solo per le quali il
+rappresentante responsabile ha ottenuto l’autorizzazione.
+Armi
+1Il porto d’armi è ammesso unicamente per le prestazioni di protezione di persone o di
+Art. 9
+beni seriamente minacciati o per il trasporto securizzato di persone, di beni o di valori.
+2Di principio è ammesso unicamente l’impiego di armi da fuoco corte e/o bastoni da combattimento.
+3Le armi e l’equipaggiamento delle imprese di sicurezza e degli agenti di sicurezza devono inoltre
+conformarsi con le direttive emanate dal Dipartimento.
+
+Veicoli
+1I veicoli delle imprese di sicurezza devono distinguersi chiaramente da quelli
 Art. 10
-L’autorizzazione è rinnovata su richiesta alla scadenza, ritenuto che il richiedente
-continui ad adempiere tutte le condizioni legali.
-È applicabile la tassa di cancelleria di cui all’art. 8.
-È ammessa un’istanza di rinnovo cumulativa, con conseguente applicazione d’una tassa unica,
-quando le autorizzazioni in scadenza concernono i collaboratori previsti dall’art. 2 cpv. 4 del
-presente regolamento.18
-Controlli
-Art. 1119 I titolari di autorizzazione e i loro collaboratori soggiacciono al controllo del Servizio, il
-quale può procedere in ogni tempo alla verifica dello stato nominativo del personale e dei mezzi
-utilizzati dall’organizzazione.
-Dispositivi di allarme
-Art. 12
-È vietato l’impiego di dispositivi di allarme che possono turbare la quiete pubblica; sono
-segnatamente vietati l’applicazione e l’uso sugli autoveicoli di particolari segnali acustici ed ottici.
+dell’autorità e in particolare da quelli usati dalla Polizia cantonale o dalle polizie comunali.
+2L’installazione di luci blu e avvisatori a due suoni alternati è vietato.
 Uniformi
-Art. 1320 Le eventuali uniformi degli agenti, gli stemmi, gli emblemi e le tessere di legittimazione
+1Le eventuali uniformi degli agenti, gli stemmi, gli emblemi e le tessere di riconoscimento
+Art. 11
 dell’organizzazione devono essere tali da rendere evidente che si tratti di agenti privati.
-È particolarmente fatto divieto di adottare i colori usati dalla polizia cantonale o dalle polizie
-comunali.
-
-Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU
-1991, 224; BU 1992, 344; BU 2009, 196; BU 2013, 275; BU 2014, 455.
-16 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU
-1991, 224; BU 1992, 344; BU 2009, 196; BU 2013, 563; BU 2014, 428; BU 2014, 455.
-17 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU
-1992, 344; BU 2009, 196; BU 2014, 455.
-18 Cpv. introdotto dal R 6.7.1979; in vigore dal 13.7.1979 - BU 1979, 139.
-19 Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU
-1991, 224; BU 2009, 196; BU 2014, 455.
-20 Art. modificato dal R 26.6.1991; in vigore dal 1.7.1991 - BU 1991, 224.
-15
-
+2È in particolare fatto divieto di adottare i colori usati dalla Polizia cantonale o dalle polizie comunali.
+3Unicamente gli agenti autorizzati ai sensi dell’art. 7 della legge possono indossare l’uniforme
+ufficiale. Gli altri collaboratori dell’agenzia in servizio non possono indossare del vestiario che possa
+indurre a pensare che si tratti di agenti autorizzati, fatta eccezione per il vestiario ad alta visibilità
+necessario per svolgere compiti di minima importanza in ambito di circolazione stradale.
+Tessera di legittimazione
+1Sulla tessera di legittimazione figurano le seguenti informazioni:
+Art. 12
+a) numero di identificazione;
+b) foto dell’agente titolare;
+c) data di scadenza dell’autorizzazione;
+d) genere di attività autorizzato;
+e) codice identificativo.
+2La perdita della tessera di legittimazione dev’essere immediatamente denunciata a un posto di
+Polizia cantonale. A mano della copia del formulario di denuncia dovrà poi essere richiesto il rilascio
+di un duplicato della tessera al Servizio.
+Tessera di riconoscimento
 3
 
 550.410
-Pubblicità
-1La pubblicità dev’essere fatta con discrezione e in termini veridici, evitando in
+1Sulla tessera di riconoscimento devono figurare i seguenti elementi:
+Art. 13
+a) foto dell’agente titolare;
+b) denominazione dell’agenzia di sicurezza e/o d’investigazione.
+2Gli agenti di sicurezza e gli investigatori hanno l’obbligo di portare con sé la tessera di
+riconoscimento della società per cui stanno svolgendo attività di sicurezza.
+3La tessera di riconoscimento non riveste carattere ufficiale.
+
+Cani d’intervento
+1Coloro che intendono impiegare dei cani nell’ambito di un’attività di sicurezza ai sensi
 Art. 14
-particolare tutto ciò che possa far presumere che l’organizzazione abbia un carattere ufficiale o
-semiufficiale.
-2…21
-Tessera di legittimazione
-Art. 14a22 1La tessera di legittimazione contiene i dati personali del titolare, la sua fotografia, il
-genere dell’attività autorizzata come pure il periodo di validità della decisione dipartimentale.
-2Il documento deve essere restituito al Servizio non appena decaduta l’autorizzazione.
-Rapporti con terzi:
-a) pedinamenti e appostamenti
+della legge, devono notificarlo al Servizio almeno 15 giorni prima. La notifica è considerata completa
+solamente dopo conferma scritta da parte del Servizio.
+2I cani d’intervento, indipendentemente dalla loro razza, devono aver dapprima svolto il percorso
+formativo previsto dalle normative cantonali sui cani per le razze soggette a restrizioni.
+3Alla notifica deve essere allegato il preavviso d’idoneità rilasciato dall’Ufficio del veterinario
+cantonale.
+4L’Ufficio del veterinario cantonale comunica al Servizio qualsiasi motivo che potrebbe comportare
+l’inidoneità all’impiego del cane.
+Capitolo quinto
+Assicurazione RC
+Prova del contratto di assicurazione
+1La stipulazione della polizza va comprovata da una dichiarazione dell’assicuratore.
 Art. 15
-L’agente privato deve astenersi dall’effettuare appostamenti o pedinamenti che
-possano costituire motivo di molestia o di intimazione.
-Gli è pure vietato assumere informazioni sulle attività politiche e sindacali dei cittadini, come pure
-sulla loro sfera privata in genere, in modo non proporzionato a un interesse lecito del mandante.23
-b) richiesta di dichiarazioni o di consegna di oggetti
+2Tale dichiarazione deve indicare in maniera chiara le prestazioni coperte dalla polizza e l’impegno
+per l’assicuratore di notificare tempestivamente al Servizio la modifica, la sospensione o la
+cessazione dell’assicurazione.
+Garanzia minima
 Art. 16
-L’agente privato che intende chiedere ad una persona di rilasciargli dichiarazioni scritte
-o registrate o di consegnargli scritti o altri oggetti deve previamente definire la sua identità e
-precisare alla persona in questione che ha facoltà di opporre un rifiuto.
-Rapporti con le autorità
+Il titolare deve stipulare una copertura assicurativa di responsabilità civile per danni
+causati a clienti e a terzi nell’esercizio della professione, per sé e per i propri dipendenti e per i cani
+d’intervento, dell’importo minimo di 5'000'000 di franchi.
+Capitolo sesto
+Formazione
+Formazione di base
 Art. 17
-Qualora fosse richiesto dall’autorità competente di consegnarle cose o merci oggetto di
-confisca o di sequestro, l’agente privato non può disattendere l’ordine di consegna, invocando un
-dovere professionale giusta l’art. 32 CPS.
-Art. 18-19 …24
-Entrata in vigore
+Chiunque eserciti prestazioni di sicurezza e di investigazione ai sensi della legge deve
+aver seguito la specifica formazione che lo abilita all’esercizio dell’attività e della mansione per cui
+richiede l’autorizzazione.
+Formazione continua
+1Chiunque eserciti prestazioni di sicurezza e di investigazione è inoltre tenuto a seguire
+Art. 18
+i corsi obbligatori di formazione continua definiti dall’apposito regolamento dipartimentale.
+2Colui che ha lasciato decadere un’autorizzazione ai sensi della legge e che successivamente
+chiede il rilascio di un’autorizzazione dovrà in ogni caso attestare di aver seguito i corsi di formazione
+continua definiti dall’apposito regolamento dipartimentale.
+Formazione impartita dalla Polizia cantonale
+1Il Centro regionale formazione di polizia della Polizia cantonale è segnatamente
+Art. 19
+competente per le seguenti formazioni specialistiche:
+a) perquisizioni personali;
+b) disciplinamento del traffico;
+c) controllo del traffico fermo e della «zona pedonale».
+2Coloro che hanno seguito una formazione specialistica erogata da un istituto diverso dal Centro
+regionale formazione di polizia della Polizia cantonale, se intendono ancora svolgere tali compiti,
+allo scadere dell’autorizzazione devono rinnovare la formazione ai sensi del capoverso 1.
+Disposizioni relative alla formazione professionale
 Art. 20
-Questo regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore il 1° gennaio 1977.
-
-Pubblicato nel BU 1976, 376.
-
-Cpv. abrogato dal R 11.6.2013; in vigore dal 14.6.2013 - BU 2013, 275.
-Art. modificato dal R 7.12.2017; in vigore dal 1.1.2018 - BU 2017, 441; precedenti modifiche: BU
-1991, 224; BU 1992, 345; BU 2009, 196; BU 2014, 455.
-23 Cpv. modificato dal R 26.6.1991; in vigore dal 1.7.1991 - BU 1991, 224.
-24 Art. abrogati dal R 26.6.1991; in vigore dal 1.7.1991 - BU 1991, 224.
-21
-22
-
+Il Dipartimento dell’educazione, della cultura e dello sport disciplina le condizioni per il
+conseguimento del certificato che abilita all’esercizio della professione e le modalità di svolgimento
+della formazione continua.
 4
+
+550.410
+
+Capitolo settimo
+Banca dati
+Organo responsabile
+1L’organo responsabile gestisce la banca dati con il supporto tecnico del Centro sistemi
+Art. 21
+informativi. Assolve in particolare i compiti seguenti:
+a) è responsabile dell’utilizzo e del trattamento dei dati, in maniera conforme allo scopo e
+all’oggetto della banca dati, come previsto dall’art. 5 della legge;
+b) coordina gli accessi interni alla banca dati;
+c) gestisce i diritti di accesso;
+d) su richiesta scritta e motivata di altre autorità dell’amministrazione cantonale o delle autorità
+comunali di polizia trasmette loro i dati necessari all’espletamento dei loro compiti legali;
+e) si assicura che la banca dati sia regolarmente aggiornata.
+2Per la sicurezza della banca dati vengono adottate le opportune misure tecniche.
+Catalogo dei dati
+Art. 22
+Il registro contiene i seguenti dati e documenti:
+a) generalità del richiedente, sia esso persona giuridica o fisica;
+b) risultati del test d’entrata previsto dalle disposizioni di cui all’art. 1 cpv. 2;
+c) informazioni in merito alla formazione di base e continua;
+d) documentazione allegata all’istanza in virtù dell’art. 7;
+e) autorizzazioni ricevute e/o negate;
+f) decisioni e sanzioni emanate nell’ambito della presente legge.
+Durata di conservazione, cancellazione e distruzione
+1La cancellazione dei dati è effettuata individualmente allo scadere della relativa durata
+Art. 23
+di conservazione.
+2I dati destinati alla cancellazione possono essere conservati in forma anonima se necessari per
+scopi statistici.
+Capitolo ottavo
+Disposizioni varie e finali
+Pubblicità
+Art. 24
+La pubblicità dev’essere fatta con discrezione e in termini veridici, evitando in particolare
+tutto ciò che possa far presumere che l’organizzazione abbia un carattere ufficiale o semiufficiale.
+Tasse
+1Le tasse che il Servizio applica per ogni decisione di rilascio di autorizzazione sono le
+Art. 25
+seguenti:
+agenzia di sicurezza o di investigazione
+fr. 500.–
+direzione di un’agenzia
+fr. 300.–
+agente di sicurezza o investigatore privato indipendente
+fr. 300.–
+agente di sicurezza o investigatore privato alle dipendenze di un’agenzia
+fr. 250.–
+2Le tasse che il Servizio applica per ogni decisione di rinnovo di autorizzazione sono le seguenti:
+agenzia di sicurezza o di investigazione
+fr. 400.–
+direzione di un’agenzia
+fr. 250.–
+agente di sicurezza o investigatore privato indipendente
+fr. 250.–
+agente di sicurezza o investigatore privato alle dipendenze di un’agenzia
+fr. 200.–
+3Per le autorizzazioni di durata limitata viene percepita una tassa ridotta proporzionalmente.
+4Per ogni decisione di rifiuto o di revoca di autorizzazione è percepita una tassa da 100 franchi a
+500 franchi.
+5Per ogni adeguamento di autorizzazione è percepita una tassa pari a 50 franchi, per ogni duplicato
+della tessera di legittimazione viene esposta una tassa di 30 franchi.
+Pubblicazione
+Art. 26
+Le revoche delle autorizzazioni possono essere pubblicate sul Foglio ufficiale o in ogni
+altro modo utile per garantire l‘informazione di tutti i terzi interessati.
+Abrogazione
+5
+
+550.410
+Art. 27
+Il regolamento della legge sulle attività private di investigazione e di sorveglianza del 17
+dicembre 1976 è abrogato.
+Entrata in vigore
+Art. 28
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore
+il 1° giugno 2021.
+Pubblicato nel BU 2021, 125.
+
+6
