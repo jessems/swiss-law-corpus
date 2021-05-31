@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "916.120.11"
-title: "Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC)"
+title: "Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation pour l'appellation d'origine contrôlée des vins de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62484/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/226270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11809"
 format: "pdf"
 ---
@@ -15,17 +15,15 @@ juillet
 2007
 
 Arrêté
-sur l'organisation et le fonctionnement
-d'une commission de dégustation
-des vins d'appellation d'origine contrôlée (AOC)
+sur l'organisation et le fonctionnement d'une commission
+de dégustation pour l'appellation d'origine contrôlée des
+vins de Neuchâtel1)
 
 Etat au
-er
-1 août 2013
+1er juin 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l’arrêté concernant les appellations des vins de Neuchâtel, du 4 juillet
-20071);
+vu l’arrêté concernant les appellations des vins de Neuchâtel, du 4 juillet 20072);
 vu le préavis du comité interprofessionnel viti-vinicole;
 sur la proposition du conseiller d'Etat, chef du Département de l’économie,
 arrête:
@@ -34,92 +32,104 @@ Composition et
 organisation de la
 commission
 
-Article premier 1Vu les tâches découlant des exigences relatives aux AOC, il
-est créé une commission de dégustation des vins neuchâtelois d'appellation
-d'origine contrôlée (AOC).
+Article premier3) 1Vu les tâches découlant des exigences relatives aux
+appellations d’origine contrôlée (ci-après: AOC), il est créé une commission de
+dégustation des vins de l’AOC Neuchâtel.
+La commission est formée d’au moins quinze membres. En font partie d'office
+la directrice ou le directeur de la station viticole cantonale (office de la viticulture
+et de l’agroécologie) et la ou le chimiste cantonal-e.
 2
 
-La commission est formée de dix-sept membres. Font partie d'office de la
-commission le directeur de la station viticole cantonale et le chimiste cantonal.
 3
 
-Les autres membres sont nommés pour une durée de quatre ans par le
-Conseil d'Etat, sur proposition des organisations professionnelles.
+Les autres membres sont nommés pour une durée de quatre ans par le Conseil
+d'Etat, sur proposition de l’interprofession viti-vinicole neuchâteloise.
 4
 
-La commission s'organise elle-même; elle établit son budget, nomme un
-président et engage le personnel nécessaire à son fonctionnement.
+Dans la mesure compatible avec le présent arrêté, la commission organise ses
+travaux par le biais d’un règlement interne, en particulier pour la désignation
+d’une présidente ou d’un président, l’établissement d’un budget, son
+fonctionnement administratif, la mise en œuvre et la fréquence des contrôles, le
+déroulement des dégustations ainsi que les suites à leur donner.
 5
 
 Les membres de la commission et le personnel sont tenus de garder le secret
 au sujet des faits dont ils ont eu connaissance dans l'exercice de leur fonction.
 6
 
-Pour les dégustations, à l'exception des dégustations d'agrément, les
-membres de la commission siègent en nombre impair, mais à cinq au
-minimum. Un président de séance est désigné.
+Pour les dégustations, à l'exception des dégustations d'agrément, les membres
+de la commission siègent en nombre impair, mais à cinq au minimum. Une
+cheffe ou un chef de table est désigné-e.
 7
 
-Le directeur de la station viticole cantonale peut participer aux dégustations
-mais il ne vote pas avec la commission.
+La directrice ou le directeur de la station viticole cantonale peut participer aux
+dégustations, mais ne juge qu’à l’occasion des dégustations d’agrément.
 Rôle de la
 commission
 
-Art. 2 1La commission procède par sondage à des examens organoleptiques
-des vins d'AOC.
+Art. 24) 1La commission procède par sondage à des examens organoleptiques
+des vins de l’AOC Neuchâtel.
 2
 
 Sur la base de règlements particuliers, la commission peut également
-fonctionner comme organe de contrôle pour d'autres dégustations, par
-exemple pour l'octroi de labels de qualité.
-3
-
-Exceptionnellement, la commission peut être sollicitée pour donner une
-appréciation préliminaire sur un vin; la demande doit alors être accompagnée
-de tous les renseignements nécessaires et de deux échantillons d'au moins
-7 dl chacun. Cette appréciation préliminaire n'engage pas la commission.
-
-o
-
-FO 2007 N 50
+fonctionner comme organe de contrôle pour d'autres dégustations, par exemple
+pour l'octroi de labels de qualité.
 1)
-RSN 916.120.1
+
+Teneur selon A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1er juin 2021
+FO 2007 No 50
+2) RSN 916.120.1
+3) Teneur selon A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1er juin 2021
+4) Teneur selon A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1 er juin 2021
 
 1
 
 916.120.11
-Prélèvements
-
-Art. 3 1Les prélèvements sont effectués par le service de la consommation et
-des affaires vétérinaires. Il ne s'agit pas de prélèvements au sens du droit
-alimentaire.
-2
-
-Trois échantillons de chaque vin et issus du même lot sont prélevés et un
-procès-verbal est établi.
 3
 
-Chaque spécialité commerciale peut faire l'objet d'un prélèvement; tous les
-vins prélevés doivent être sous verre.
+Exceptionnellement, la commission peut être sollicitée pour donner une
+appréciation préliminaire sur un vin; la demande doit alors être accompagnée
+de tous les renseignements nécessaires et de deux échantillons d'au moins 7 dl
+chacun. Cette appréciation préliminaire n'engage pas la commission.
+Prélèvements
+
+Art. 35) 1Les prélèvements sont effectués par le service de la consommation et
+des affaires vétérinaires qui peut déléguer cette tâche. Il ne s’agit pas de
+prélèvements au sens du droit alimentaire.
+2
+
+Trois échantillons, en principe sous verre de 75 cl, de chaque vin portant la
+mention AOC Neuchâtel et issus du même lot, sont prélevés au moins une fois
+tous les trois ans pour chaque nom ou raison sociale selon étiquette (producteur,
+encaveur, négociant, embouteilleur ou vendeur). Un procès-verbal est établi.
+3
+
+Les échantillons sont mis à disposition à titre gratuit par la personne dont le
+nom ou la raison sociale figure sur l’étiquette. Les échantillons non dégustés des
+vins admis ou ayant fait l’objet d’une décision définitive peuvent être repris dans
+le délai et selon les modalités fixés par la commission. A défaut, ils sont dévolus
+à des opérations de promotion.
 4
 
-Chaque entreprise ou raison sociale fait l'objet de prélèvements au moins une
-fois tous les trois ans.
+En cas de refus de prélèvement ou comportement assimilable, malgré un
+avertissement formel, la commission peut retirer à la personne dont le nom ou
+la raison sociale figure sur l’étiquette le droit d’utiliser l’AOC Neuchâtel pour les
+vins concernés.
 Dégustation et
 analyses
 
-Art. 4 1Les vins sont soumis à la commission de manière anonyme, sous
+Art. 46) 1Les vins sont soumis à la commission de manière anonyme, sous
 numéro.
 2
 
-Chaque dégustateur qualifie sur une fiche ad hoc les vins de la façon
-suivante:
+Chaque dégustatrice ou dégustateur juge les vins de la façon suivante:
+
 – admis (franc, loyal, marchand);
 – refusé, avec indication des motifs.
 3
 
-Le président de séance dépouille les fiches et communique de façon
-anonyme le résultat de chaque vin à la commission.
+La cheffe ou le chef de table établit une synthèse du jugement des
+dégustatrices et dégustateurs pour chaque vin.
 4
 
 La station viticole cantonale ou le service de la consommation et des affaires
@@ -128,85 +138,114 @@ commission.
 Résultats des
 dégustations
 
-Art. 5 1Chaque dégustation fait l'objet d'un rapport interne écrit, signé du
-président de séance et d'un membre de la commission ayant participé à la
+Art. 57) 1Chaque dégustation fait l’objet d’un rapport interne écrit, signé de la
+cheffe ou du chef de table et d'un membre de la commission ayant participé à la
 dégustation.
 2
 
-Est considéré de qualité insuffisante tout vin refusé par la majorité des
-dégustateurs.
+Est refusé tout vin jugé de qualité insuffisante par la majorité des dégustatrices
+et dégustateurs. Le rapport de dégustation est alors impérativement motivé; il
+peut l’être dans d’autres cas.
 3
 
-Pour un vin jugé de qualité insuffisante, le rapport sera dûment motivé.
-
+La présidente ou le président de la commission informe la personne dont le
+nom ou la raison sociale figure sur l’étiquette des résultats obtenus dans un délai
+de dix jours après la dégustation.
 4
 
-Le secrétariat de la commission informe le fournisseur responsable ou
-l'entreprise dont la raison sociale figure sur l'étiquette des résultats obtenus,
-dans un délai de dix jours après la dégustation.
-5
+Les rapports de dégustation sont transmis à la ou au chimiste cantonal-e et à
+la station viticole cantonale dans un délai de dix jours après la dégustation.
 
-Un vin refusé peut être présenté une seconde fois, pour autant qu'il ait subi un
-traitement approprié. La procédure de prélèvement et de dégustation prévue
-pour la première dégustation est applicable à la seconde présentation.
-6
-
-Les rapports de dégustation sont transmis au chimiste cantonal et à la station
-viticole cantonale dans un délai de dix jours après la dégustation.
-7
-
-Les noms des fournisseurs des vins dégustés et les raisons sociales des
-encavages ne sont pas communiqués aux membres de la commission, à
-l'exception du directeur de la station viticole cantonale et du chimiste cantonal.
-8
-
-Lorsqu'un encavage a fait l'objet d'un refus sur deux millésimes successifs, il
-doit obligatoirement soumettre ses vins à une dégustation d'agrément avant
-toute nouvelle mise en bouteille. Cette exigence est expressément mentionnée
-dans la décision de la commission transmise à l'encaveur.
-9
-
-Les dégustations d'agrément s'effectuent anonymement à la station viticole
-cantonale par trois personnes au minimum.
+5)
+6)
+7)
 
 2
+
+Teneur selon A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1er juin 2021
+Teneur selon A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1er juin 2021
+Teneur selon A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1er juin 2021
 
 916.120.11
+Lorsqu’un vin est refusé, il est interdit à la vente en tant que AOC Neuchâtel,
+dès la réception du résultat de la première dégustation par la personne dont le
+nom ou la raison sociale figure sur l’étiquette.
+5
+
+6
+
+Dans les 20 jours dès notification des résultats, la personne dont le nom ou la
+raison sociale figure sur l’étiquette du vin refusé peut demander à ce qu’il soit
+présenté une seconde fois, après traitement approprié, moyennant nouveau
+prélèvement et nouvelle dégustation. Si le vin est admis, l’interdiction selon
+l’alinéa précédent est levée.
+Les noms ou raisons sociales figurant sur l’étiquette des vins dégustés ne sont
+pas communiqués aux membres de la commission, à l'exception de la
+présidente ou du président de la commission, de la directrice ou du directeur de
+la station viticole cantonale et de la ou du chimiste cantonal-e.
+7
+
+8
+
+La commission impose, par voie de décision, à la personne dont les vins ont
+fait l'objet de refus sur deux prélèvements successifs, de soumettre tous ses
+vins en AOC Neuchâtel à une dégustation d'agrément avant toute nouvelle mise
+en bouteille.
+9
+
+Les dégustations d'agrément s'effectuent à la station viticole cantonale par
+tablée de trois personnes dont la directrice ou le directeur de la station viticole
+cantonale ou la ou le responsable du laboratoire cantonal. Un ou deux membres
+de la commission de dégustation complètent la tablée.
 Recours
 
-Art. 62) 1Le responsable de l'entreprise dont un vin a été refusé,
-éventuellement après avoir fait usage de la possibilité offerte à l'article 5,
-alinéa 5, du présent règlement, peut faire recours auprès du service de la
-consommation et des affaires vétérinaires.
+Art. 68) 1Les décisions de la commission de dégustation sont susceptibles de
+recours auprès du service de la consommation et des affaires vétérinaires. En
+cas de refus d’un vin, la décision examine le retrait de l’effet suspensif.
+Lorsque le recours porte contre le refus d’un vin, cas échéant après seconde
+dégustation infructueuse si elle a été demandée, le service de la consommation
+et des affaires vétérinaires fait procéder à une nouvelle dégustation par des
+experts. Il peut les choisir en dehors de la commission.
 2
 
-Le service de la consommation et des affaires vétérinaires fait procéder à une
-nouvelle dégustation par des experts qu'il peut choisir en dehors de la
-commission AOC.
 3
 
 La décision du service de la consommation et des affaires vétérinaires peut
-faire l'objet d'un recours auprès du Département du développement territorial
-et de l'environnement (ci-après: le département), puis du Tribunal cantonal.
+faire l'objet d'un recours auprès du Département du développement territorial et
+de l'environnement9) (ci-après: le département), puis du Tribunal cantonal.
 4
 
-La loi sur la procédure et la juridiction administratives, du 27 juin 19793), est
+La loi sur la procédure et la juridiction administratives, du 27 juin 197910), est
 applicable.
 Financement
 
-Art. 7 1Lorsque les dégustations sont effectuées dans le cadre du contrôle
-d'AOC, les frais de fonctionnement sont couverts par un subside du fonds
-viticole.
+Art. 711) 1Lorsque les dégustations sont effectuées dans le cadre du contrôle
+de l’appellation d’origine contrôlée, les frais de fonctionnement sont couverts par
+un subside du fonds viticole.
 2
 
 Lorsque la commission fonctionne comme organe de contrôle pour les labels
 de qualité, les frais de fonctionnement sont couverts par un émolument prélevé
 sur les vins dégustés.
+Les analyses demandées par la commission en application de l’article 4, alinéa
+4, sont facturées à la personne dont le nom ou la raison sociale figure sur
 3
 
-Les analyses demandées par la commission sont facturées sur la base des
-tarifs en vigueur à la station viticole cantonale ou au service de la
-consommation et des affaires vétérinaires.
+8)
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14), A du 22 décembre 2010 (FO 2010 N° 51)
+avec effet au 1er janvier 2011 et A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1er juin 2021
+9) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013.
+10) RSN 152.130
+11) Teneur selon A du 12 mai 2021 (FO 2021 N° 20) avec effet au 1 er juin 2021
+
+3
+
+916.120.11
+l’étiquette, sur la base des tarifs en vigueur à la station viticole cantonale ou au
+service de la consommation et des affaires vétérinaires.
 Application
 
 Art. 8 Le département est chargé de l'exécution du présent arrêté.
@@ -215,27 +254,13 @@ Entrée en vigueur
 et publication
 
 Art. 9
+2
 
 1
 
 Le présent règlement entre immédiatement en vigueur.
 
-2
-
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
-
-3)
-
-Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011. Dans tout le texte, la désignation du département a été
-adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
-départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
-er
-1 août 2013.
-RSN 152.130
-
-3
+4
