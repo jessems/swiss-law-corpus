@@ -1,141 +1,123 @@
 ---
 jurisdiction: "VD"
 number: "172.73.1"
-title: "RÈGLEMENT d'utilisation de l'amphithéâtre d'Avenches"
+title: "RÈGLEMENT d'utilisation de l’amphithéâtre d'Avenches et autres monuments du site romain d'Aventicum"
 lang: "fr"
-version: "1995-12-20"
-source: "https://www.lexfind.ch/tolv/199212/fr"
+version: "2021-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.73.1?id=255752ad-1813-4115-9ec1-8c81c6bbdcf8"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20536"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 20.12.1995 (Actuelle)
-Document généré le : 11.02.2021
-
 RÈGLEMENT
-d'utilisation de l'amphithéâtre d'Avenches
+
+d'utilisation de l’amphithéâtre d'Avenches et autres monuments du site romain d'Aventicum
+
 (RUAA)
 
-172.73.1
+du 21 avril 2021
 
-du 20 décembre 1995
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu le préavis du Département de l'instruction publique et des cultes [A]
+
+vu le préavis du Département des finances et des relations extérieures
+
 arrête
-[A] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 
-Art. 1
-1 L'amphithéâtre d'Avenches est un monument classé, propriété de l'Etat de Vaud. Le présent règlement
+###### Art. 1 Objet
 
-en fixe les modalités d'utilisation.
+<sup>1</sup> L'amphithéâtre d'Avenches et les autres monuments romains du site sont des monuments antiques, propriété de l'Etat de Vaud, à l'exception du mur d'enceinte, propriété de la Commune d'Avenches. Le présent règlement en fixe les modalités d'utilisation.
 
-Art. 2
+<sup>2</sup> L'amphithéâtre et la tour du Musée constituent un monument à part entière et ne peuvent être dissociés dans le cadre de la location.
 
-Manifestations autorisées
+###### Art. 2 Manifestations autorisées
 
-1 Seuls peuvent être autorisés les spectacles et les manifestations publiques ou privées qui ne portent
+<sup>1</sup> Seuls peuvent être autorisés les manifestations et les spectacles publics ou privés qui ne portent aucune atteinte aux monuments, aux sols et à leurs abords immédiats et dont la teneur culturelle est compatible avec la valeur patrimoniale des lieux.
 
-aucune atteinte à l'amphithéâtre et à ses abords immédiats.
+<sup>2</sup> Le calendrier des travaux de conservation-restauration du site est prépondérant et prime toute autre considération d'ordre touristique, économique ou culturel.
 
-Art. 3
+###### Art. 3 Accessibilité
 
-Autorités compétentes
+<sup>1</sup> Les manifestations ne doivent pas entraver les activités du musée ni porter préjudice à la conservation du patrimoine immobilier. Le site est accessible, en tout temps et en tous lieux, par le personnel du Site et Musée romains d'Avenches.
 
-1 Les autorisations d'utilisation sont délivrées par le Département de l'instruction publique et des cultes
+###### Art. 4 Autorités compétentes
 
-(le département) .
+<sup>1</sup> Les autorisations d'utilisation sont délivrées par le Département en charge des immeubles et du patrimoine, (ci-après : le Département), sous la forme d'une convention d'utilisation établie sur la base d'un dossier technique qui intègre notamment les mesures de protection du site.
 
-2 Lorsque l'organisateur prévoit de fixer ou de poser des éléments dans le sol ou sur les aménagements
+<sup>2</sup> L'autorisation doit préalablement être validée par le Département en charge de la culture quant à la teneur culturelle du projet.
 
-de l'amphithéâtre, le département sollicite l'avis du Département des travaux publics, de
-l'aménagement et des transports .
+###### Art. 5 Demandes d'autorisation
 
-3 Les manifestations peu importantes à caractère répétitif ou annuel sont, une fois leur principe admis
+<sup>1</sup> Les demandes d'autorisation sont adressées par écrit au Département.
 
-par le département, autorisées par la direction du Musée romain d'Avenches.
+<sup>2</sup> Elles sont accompagnées d'un descriptif précis de la manifestation, de plans, vues, coupes et de l'aménagement prévu des lieux ainsi que d'une déclaration d'acceptation du présent règlement et de ses annexes.
 
-Art. 4
+<sup>3</sup> Le délai pour les demandes d'autorisation de manifestation ne nécessitant aucune infrastructure est de trois mois avant la date de l'événement.
 
-Demandes d'autorisation
+<sup>4</sup> Le délai pour les demandes d'autorisation de manifestation nécessitant des infrastructures est de six mois avant la date de l'événement.
 
-1 Les demandes d'autorisation sont adressées à l'autorité compétente. Elles sont accompagnées d'un
+###### Art. 6 Octroi des autorisations
 
-descriptif précis de la manifestation et de l'aménagement prévu des lieux ainsi que d'une déclaration
-d'acceptation du présent règlement.
+<sup>1</sup> En délivrant les autorisations, le Département en précise la durée ainsi que les éventuelles charges ou conditions.
 
-Art. 5
+###### Art. 7 Conventions ad hoc
 
-Octroi des autorisations
+<sup>1</sup> Afin de régler certains points particuliers (dépôt de garantie, modalités d'utilisation, électricité, locaux mis à disposition, sécurité, montant de la couverture RC, etc.), une convention est établie entre le Département et les utilisateurs du site.
 
-1 En délivrant les autorisations, l'autorité compétente en précise la durée ainsi que les éventuelles
+<sup>2</sup> La publicité dans l'enceinte de l'Amphithéâtre, aux abords du musée ainsi que sur la parcelle de l'Etat est soumise à autorisation. La convention prévue à l'alinéa précédent fixe les modalités et les conditions. Hors manifestation, la publicité est interdite.
 
-charges ou conditions.
+<sup>3</sup> L'obtention inconditionnelle des agréments délivrés par les autorités municipales et cantonales compétentes (pompiers, police, police du commerce, etc.) demeure réservée.
 
-1
+###### Art. 8 Dépôt de garantie
 
-Art. 6
+<sup>1</sup> Pour certaines manifestations, le Département se réserve la possibilité d'exiger de l'organisateur un dépôt de garantie dont le montant est fixé de cas en cas.
 
-Conventions ad hoc
+###### Art. 9 Taxe d'utilisation
 
-1 Afin de régler certains points particuliers (émoluments, mode d'utilisation de l'électricité et des locaux,
+<sup>1</sup> Pour alimenter un fonds d'entretien et de conservation des monuments, une taxe s'élevant à 1% du produit brut de la vente des billets sera prélevée. Cette taxe est calculée sur le chiffre d'affaires hors TVA, sans déduction des frais de billetterie.
 
-sécurité, publicité, etc.), la direction du Musée romain d'Avenches établit des conventions ad hoc avec
-les utilisateurs potentiels.
-2 Les directives de la Municipalité d'Avenches concernant le service de la police sont réservées.
+<sup>2</sup> La facture est établie sur présentation de justificatifs, sous forme d'un décompte de vente des billets.
 
-Art. 7
+<sup>3</sup> Selon la nature de la manifestation, sur proposition du Département en charge de la culture, le Département peut exonérer l'organisateur du paiement de la taxe. Les dispositions de la Loi cantonale sur les subventions (LSubv)[^1] demeurent dans tous les cas réservées.
 
-Dépôt de garantie
+###### Art. 10 Devoir de diligence
 
-1 Pour certaines manifestations, l'Etat de Vaud se réserve la possibilité d'exiger de l'organisateur un
+<sup>1</sup> En application de son devoir de diligence, l'organisateur est tenu de signaler toute anomalie ou dégradation survenue sur le site au Département, lequel statue sur les suites à donner.
 
-dépôt de garantie dont le montant est fixé de cas en cas.
+###### Art. 11 Restitution des lieux
 
-Art. 8
+<sup>1</sup> Préalablement à l'occupation, l'organisateur s'engage à restituer les lieux dans leur état initial une fois la manifestation terminée.
 
-Taxe d'utilisation
+<sup>2</sup> Le Département dresse un état des lieux avant la prise de possession, respectivement la pose des installations, et lors de la reconnaissance de sortie.
 
-1 Pour alimenter un fonds d'entretien et d'amélioration des installations, géré par l'Etat de Vaud,
+<sup>3</sup> En cas de dommage constaté en relation avec les monuments, les interventions sont effectuées uniquement par des conservateurs restaurateurs spécialisés agréés par le Département.
 
-l'organisateur verse une taxe correspondant au 1 % du produit de la vente des billets. Selon la nature de
-la manifestation, et sur proposition de la direction du Musée, le département peut exonérer
-l'organisateur du paiement de la taxe. Le paiement est effectué sur présentation du décompte de vente
-des billets approuvé par la Commune d'Avenches.
+###### Art. 12 Sécurité et responsabilité
 
-Art. 9
+<sup>1</sup> L'organisateur a un devoir de précaution envers les monuments et prend toutes les mesures nécessaires en vue de leur sauvegarde.
 
-Restitution des lieux
+<sup>2</sup> Tous les coûts engendrés par la manifestation en lien avec la sécurité des monuments sont à la charge de l'organisateur.
 
-1 Les lieux doivent être rendus dans le même état que l'organisateur les a trouvés lors de la prise de
+<sup>3</sup> En cas de nécessité, le Département se réserve le droit d'interdire l'accès à tout ou partie des monuments y compris pendant la manifestation.
 
-possession.
+<sup>4</sup> L'organisateur répond des déprédations et autres dégâts causés aux monuments pendant la durée de leur mise à disposition, même s'ils sont le fait d'un tiers.
 
-2 Avant la pose des installations et lors de la reconnaissance de sortie, un état des lieux est dressé
+<sup>5</sup> La responsabilité civile de l'organisateur est engagée à hauteur des montants nécessaires à la remise en état des lieux.
 
-conjointement par la direction du Musée romain d'Avenches et l'organisateur.
+<sup>6</sup> L'organisateur est tenu de souscrire une assurance en responsabilité civile, qui doit couvrir les éventuels dommages causés aux monuments pendant toute la durée de leur mise à disposition. Le montant de la couverture doit être au minimum de 5 millions de francs. Un montant minimum supérieur peut être exigé en fonction de l'ampleur de la manifestation.
 
-Art. 10
+###### Art. 13 Sanctions
 
-Responsabilité
+<sup>1</sup> Lorsque les conditions d'utilisation ne sont pas respectées, l'organisateur encourt des pénalités financières pour le non-respect de ces dernières, voire le retrait de l'autorisation d'utilisation. En pareil cas, aucune indemnité n'est due par l'Etat de Vaud.
 
-1 L'organisateur répond de toutes les déprédations et autres dégâts causés à l'occasion de la
+<sup>2</sup> Lorsque des pénalités sont appliquées, elles se montent à 1% du chiffre d'affaires de la manifestation (au sens de l'article 9), par jour, au prorata de la durée de la mise à disposition.
 
-manifestation, même s'il ne les a pas provoqués lui-même.
+###### Art. 14 Abrogation
 
-Art. 11
+<sup>1</sup> Le Règlement d'utilisation de l'amphithéâtre d'Avenches (RUAA) du 20 décembre 1995 est abrogé[^2].
 
-Devoir d'annoncer
+###### Art. 15 Exécution et entrée en vigueur dispositions transitoires
 
-1 L'organisateur a l'obligation d'annoncer les dégâts à la direction du Musée romain d'Avenches. Celle-ci
+<sup>1</sup> Le Département des finances et des relations extérieures est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juin 2021.
 
-statue sur les suites à donner.
-
-Art. 12
-
-Exécution
-
-1 Le Département de l'instruction publique et des cultes est chargé de l'exécution du présent règlement
-
-qui entre immédiatement en vigueur.
-
-2
+[^1]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^2]: Réglement du 20.12.1995 d'utilisation de l'amphithéâtre d'Avenches (BLV 172.73.1)
