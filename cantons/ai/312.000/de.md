@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "312.000"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/312.000/versions/1846/show_as_json"
+version: "2021-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/312.000/versions/1923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/719"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-vom 26.04.2009 (Stand 01.01.2021)
+vom 26.04.2009 (Stand 01.06.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### Art. 7 Standeskommission
 
-<sup>1</sup> Die Standeskommission wählt den Staatsanwalt und dessen Stellvertreter in der erforderlichen Anzahl (Art. 14 Abs. 2 StPO).
+<sup>1</sup> Die Standeskommission wählt die ordentlichen und ausserordentlichen Staatsanwälte (Art. 14 Abs. 2 StPO). \*
 
 <sup>2</sup> Sie führt die Aufsicht über die Strafverfolgungsbehörden. Diese umfasst: \*
 
@@ -73,21 +73,31 @@ beschliesst:
 
 <sup>4</sup> Die Kommission erstattet der Standeskommission jährlich Bericht und kann Anträge stellen. Für aufsichtsrechtliche Massnahmen bleibt die Standeskommission zuständig.
 
-###### Art. 8 Zwangsmassnahmengericht
+###### Art. 8 Bezirksgericht a) Zwangsmassnahmengericht \*
 
 <sup>1</sup> Ein Einzelrichter des Bezirksgerichts übt die Funktion des Zwangsmassnahmengerichts aus (Art. 13 lit. a StPO).
 
-###### Art. 9 Bezirksgericht
+<sup>2</sup> Der Bezirksgerichtspräsident kann bei Bedarf einen Stellvertreter einsetzen. \*
 
-<sup>1</sup> Das Bezirksgericht entscheidet als erstinstanzliches Gericht in Strafsachen (Art. 13 lit. b StPO).
+###### Art. 8a \* b) Präsident
 
-###### Art. 10 Kantonsgericht a) Kommission
+<sup>1</sup> Der Bezirksgerichtspräsident entscheidet über Einsprachen gegen Strafbefehle (Art. 356 StPO).
+
+###### Art. 9 c) Gesamtgericht \*
+
+<sup>1</sup> Das Bezirksgericht entscheidet als erstinstanzliches Gericht in Strafsachen (Art. 13 lit. b StPO), soweit das kantonale Recht keine Ausnahmen vorsieht. \*
+
+###### Art. 9a \* Kantonsgericht a) Präsident
+
+<sup>1</sup> Der Kantonsgerichtspräsident entscheidet über Berufungen gegen Entscheide des Bezirksgerichtspräsidenten (Art. 13 lit. d StPO).
+
+###### Art. 10 b) Kommission \*
 
 <sup>1</sup> Die kantonsgerichtliche Kommission für Entscheide in Strafsachen amtet als Beschwerdeinstanz (Art. 13 lit. c StPO).
 
-###### Art. 11 b) Abteilung Zivil- und Strafgericht
+###### Art. 11 c) Abteilung Zivil- und Strafgericht \*
 
-<sup>1</sup> Das Kantonsgericht, Abteilung Zivil- und Strafgericht, ist Berufungsgericht (Art. 13 lit. d StPO).
+<sup>1</sup> Das Kantonsgericht, Abteilung Zivil- und Strafgericht, ist Berufungsgericht (Art. 13 lit. d StPO), soweit das kantonale Recht keine Ausnahmen vorsieht. \*
 
 ###### Art. 12 Verfahrenssprache
 
@@ -156,6 +166,16 @@ cGS -
 | 28.04.2019 | 01.01.2021 | Art. 7 Abs. 2, c) | eingefügt | 2020-28 |
 | 28.04.2019 | 01.01.2021 | Art. 7 Abs. 3 | eingefügt | 2020-28 |
 | 28.04.2019 | 01.01.2021 | Art. 7a | eingefügt | 2020-28 |
+| 09.05.2021 | 01.06.2021 | Art. 7 Abs. 1 | geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 8 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 8 Abs. 2 | eingefügt | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 8a | eingefügt | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 9 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 9 Abs. 1 | geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 9a | eingefügt | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 10 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 11 | Titel geändert | 2021-12 |
+| 09.05.2021 | 01.06.2021 | Art. 11 Abs. 1 | geändert | 2021-12 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -163,12 +183,22 @@ cGS -
 |---|---|---|---|---|
 | Erlass | 26.04.2009 | 01.01.2011 | Erstfassung | - |
 | Art. 6 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-28 |
+| Art. 7 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-12 |
 | Art. 7 Abs. 2 | 28.04.2019 | 01.01.2021 | geändert | 2020-28 |
 | Art. 7 Abs. 2, a) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
 | Art. 7 Abs. 2, b) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
 | Art. 7 Abs. 2, c) | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
 | Art. 7 Abs. 3 | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
 | Art. 7a | 28.04.2019 | 01.01.2021 | eingefügt | 2020-28 |
+| Art. 8 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 8 Abs. 2 | 09.05.2021 | 01.06.2021 | eingefügt | 2021-12 |
+| Art. 8a | 09.05.2021 | 01.06.2021 | eingefügt | 2021-12 |
+| Art. 9 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 9 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-12 |
+| Art. 9a | 09.05.2021 | 01.06.2021 | eingefügt | 2021-12 |
+| Art. 10 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 11 | 09.05.2021 | 01.06.2021 | Titel geändert | 2021-12 |
+| Art. 11 Abs. 1 | 09.05.2021 | 01.06.2021 | geändert | 2021-12 |
 | Art. 19 Abs. 2 | 26.04.2015 | 26.04.2015 | geändert | - |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
