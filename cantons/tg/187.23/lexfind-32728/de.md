@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.23"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau zur Rechtsstellung der ordinierten Amtspersonen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/189349/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/214131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32728"
 format: "pdf"
 ---
@@ -13,14 +13,13 @@ format: "pdf"
 
 Verordnung der Evangelischen Synode des Kantons
 Thurgau zur Rechtsstellung der ordinierten Amtspersonen
-vom 26. November 2007 (Stand 1. Januar 2020)
+vom 26. November 2007 (Stand 1. Juni 2021)
 
 I. Geltungsbereich
 § 1
 Grundlagen
 1 Diese Verordnung stützt sich auf § 23 Abs. 2, § 30, § 34 Abs. 5, § 40 Abs. 2, § 64
-Ziffer 4, § 72 Ziffern 11, 12, 14 und 26 lit. b der Verfassung der Evangelischen
-Landeskirche des Kantons Thurgau1).
+Ziff. 4, § 72 Ziff. 11, Ziff. 12, Ziff. 14 und Ziff. 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau1).
 § 2
 Geltungsbereich
 1 Diese Verordnung regelt das Dienstverhältnis für
@@ -86,7 +85,16 @@ RB 187.28
 
 V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
 
+§ 5a *
+
 187.23
+
+Sonderprivatauszug und Selbstverpflichtung
+
+Für alle im Geltungsbereich dieser Verordnung aufgeführten zu wählenden oder
+anzustellenden Personen liegt ein Sonderprivatauszug und eine Selbstverpflichtung
+gemäss vom Kirchenrat vorgegebenem Text vor.
+1
 
 3. Amtseinsetzung
 § 6
@@ -113,28 +121,28 @@ Stellenumfang
 1 Pfarrstellen von mindestens 60 Prozent eines Vollamtes sind vorbehältlich § 23
 Abs. 2 dieser Verordnung durch eine Wahl durch die Kirchgemeinde zu besetzen.
 2 Pfarrstellen von weniger als 60 Stellenprozenten können durch Wahl oder Anstellung besetzt werden.
+
+3
+
+187.23
 § 10
+
+V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
+
 Stellung, Aufsicht
-1 Im Sinne und mit Einschränkung von § 20 Abs. 2 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau sind von der Kirchgemeinde gewählte
+
+Im Sinne und mit Einschränkung von § 20 Abs. 2 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau sind von der Kirchgemeinde gewählte
 Pfarrer und Pfarrerinnen von Amtes wegen Mitglied der Kirchenvorsteherschaft in
 den Kirchgemeinden ihrer Tätigkeit.
 2 Die Aufsicht über Amtstätigkeit und Amtsführung erfolgt gemäss Verfassung der
 Evangelischen Landeskirche des Kantons Thurgau durch die Aufsichtskommission
 der Kirchgemeinde und den Kirchenrat.
-
-3
-
-187.23
-§ 11
-
-V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
-
-Besoldung
-
-Die Besoldung richtet sich nach den Bestimmungen der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden
-und des Personals der Landeskirche1).
 1
 
+§ 11
+Besoldung
+1 Die Besoldung richtet sich nach den Bestimmungen der Verordnung über die Besoldung der ordinierten Amtsträger und Amtsträgerinnen in den Kirchgemeinden
+und des Personals der Landeskirche1).
 § 12
 Wohnsitzpflicht
 1 Von der Gemeinde gewählte Pfarrer und Pfarrerinnen haben in einer Gemeinde ihres Tätigkeitsgebietes zu wohnen. Die Kirchgemeinde stellt ihnen in der Regel eine
@@ -153,8 +161,6 @@ Pensionierung
 Amtsdauer endet auf Ende des Monates, in dem der gewählte Pfarrer oder die
 gewählte Pfarrerin das ordentliche Rücktrittsalter gemäss Vorsorgereglement der
 Pensionskasse Perkos erreicht. *
-2 Eine Anstellung nach Erreichen des ordentlichen Rücktrittsalters gemäss Vorsorgereglement der Pensionskasse Perkos ist mit Zustimmung der Kirchgemeinde für jeweils höchstens zwei Jahre möglich. *
-
 1)
 
 4
@@ -164,6 +170,9 @@ RB 187.22
 V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
 
 187.23
+
+Eine Anstellung nach Erreichen des ordentlichen Rücktrittsalters gemäss Vorsorgereglement der Pensionskasse Perkos ist mit Zustimmung der Kirchgemeinde für jeweils höchstens zwei Jahre möglich. *
+2
 
 IV. Gewählte Diakone und Diakoninnen
 § 15
@@ -194,23 +203,23 @@ die Wohnsitzpflicht.
 Rücktritt vom Amt
 1 Ein Rücktritt vom Diakonat kann jederzeit auf das Ende eines Monats unter Beach tung einer Frist von mindestens sechs Monaten erfolgen.
 2 Das Rücktrittsschreiben ist bei der Kirchenvorsteherschaft mit Kopie an den Kirchenrat einzureichen.
-3 Der Kirchenrat kann auf Gesuch von Zurücktretenden und nach Anhören der Kirchenvorsteherschaft einer vorzeitigen Auflösung des Dienstverhältnisses zustimmen.
 
 5
 
 187.23
-§ 20
 
 V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
 
-Pensionierung
+Der Kirchenrat kann auf Gesuch von Zurücktretenden und nach Anhören der Kirchenvorsteherschaft einer vorzeitigen Auflösung des Dienstverhältnisses zustimmen.
+3
 
-Spätestens mit Erreichen des ordentlichen Rücktrittalters gemäss Vorsorgereglement der Pensionskasse Perkos scheidet ein von der Kirchgemeinde gewählter Diakon oder eine von der Kirchgemeinde gewählte Diakonin aus dem Amt aus. Die
+§ 20
+Pensionierung
+1 Spätestens mit Erreichen des ordentlichen Rücktrittalters gemäss Vorsorgereglement der Pensionskasse Perkos scheidet ein von der Kirchgemeinde gewählter Diakon oder eine von der Kirchgemeinde gewählte Diakonin aus dem Amt aus. Die
 Amtsdauer endet auf Ende des Monates, in dem der gewählte Diakon oder die
 gewählte Diakonin das ordentliche Rücktrittsalter gemäss Vorsorgereglement der
 Pensionskasse Perkos erreicht. *
 2 Eine Anstellung nach Erreichen des ordentlichen Rücktrittalters gemäss Vorsorgereglement der Pensionskasse Perkos ist mit Zustimmung der Kirchgemeinde für jeweils höchstens zwei Jahre möglich. *
-1
 
 V. Angestellte Pfarrer und Pfarrerinnen
 § 21
@@ -231,20 +240,22 @@ Kompetenzübertragung
 Aufsichtskommission übertragen.
 2 Die Kompetenzübertragung geschieht fallweise durch einen Beschluss der Kirchgemeinde.
 3 Die Anstellung erfolgt durch die Aufsichtskommission. Sie bedarf der Genehmigung durch den Kirchenrat.
-§ 24
-Stellung, Aufsicht
-1 Angestellte Pfarrer und Pfarrerinnen nehmen mit Antragsrecht und beratender
-Stimme, aber ohne Stimmrecht an den Sitzungen der Kirchenvorsteherschaft teil.
 
 6
 
 V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
 
+§ 24
+
 187.23
 
-Die Aufsicht über Amtstätigkeit und Amtsführung erfolgt analog zu den gewählten
+Stellung, Aufsicht
+
+Angestellte Pfarrer und Pfarrerinnen nehmen mit Antragsrecht und beratender
+Stimme, aber ohne Stimmrecht an den Sitzungen der Kirchenvorsteherschaft teil.
+2 Die Aufsicht über Amtstätigkeit und Amtsführung erfolgt analog zu den gewählten
 Pfarrern und Pfarrerinnen durch die Aufsichtskommission und den Kirchenrat.
-2
+1
 
 § 25
 Besoldung
@@ -272,8 +283,6 @@ Verordnung betreffend die Fortbildung und Studienurlaube1).
 Kündigung
 1 Eine Kündigung ist gegenseitig jederzeit auf das Ende eines Monats unter Beachtung einer Frist von mindestens drei Monaten möglich, sofern keine längere Kündigungsfrist vereinbart wurde.
 2 Die Kündigung ist bei der Aufsichtskommission mit Kopie an den Kirchenrat einzureichen.
-3 Der Kirchenrat kann auf Gesuch des Zurücktretenden oder der Zurücktretenden
-und nach Anhören der Aufsichtskommission einer vorzeitigen Auflösung des Vertragsverhältnisses zustimmen.
 
 1)
 
@@ -282,17 +291,19 @@ RB 187.222
 7
 
 187.23
-§ 30
 
 V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
 
-Pensionierung
+Der Kirchenrat kann auf Gesuch des Zurücktretenden oder der Zurücktretenden
+und nach Anhören der Aufsichtskommission einer vorzeitigen Auflösung des Vertragsverhältnisses zustimmen.
+3
 
-Das Vertragsverhältnis endet spätestens auf Ende des Monates, in welchem der
+§ 30
+Pensionierung
+1 Das Vertragsverhältnis endet spätestens auf Ende des Monates, in welchem der
 angestellte Pfarrer oder die angestellte Pfarrerin das ordentliche Rücktrittsalter gemäss Vorsorgereglement der Pensionskasse Perkos erreicht. *
 2 Eine Anstellung in der gleichen Gemeinde nach Erreichen des ordentlichen Rücktrittsalters gemäss Vorsorgereglement der Pensionskasse Perkos ist mit Zustimmung
 der Aufsichtskommission für jeweils höchstens zwei Jahre möglich. *
-1
 
 VI. Angestellte ordinierte Diakone und Diakoninnen für
 Diakonatsstellen
@@ -316,8 +327,6 @@ die Aufsichtskommission übertragen.
 § 33
 Stellung, Aufsicht
 1 Ordinierte Diakone und Diakoninnen können unabhängig von ihrem Beschäftigungsgrad als Diakone oder Diakoninnen angestellt werden.
-2 Angestellte Diakone und Diakoninnen nehmen mit Antragsrecht und beratender
-Stimme an den Sitzungen der Kirchenvorsteherschaft teil.
 
 8
 
@@ -325,10 +334,12 @@ V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
 
 187.23
 
-Die Aufsicht über Amtstätigkeit und Amtsführung erfolgt gemäss Verfassung der
+Angestellte Diakone und Diakoninnen nehmen mit Antragsrecht und beratender
+Stimme an den Sitzungen der Kirchenvorsteherschaft teil.
+3 Die Aufsicht über Amtstätigkeit und Amtsführung erfolgt gemäss Verfassung der
 Evangelischen Landeskirche des Kantons Thurgau durch die Aufsichtskommission
 der Kirchgemeinde und den Kirchenrat.
-3
+2
 
 § 34
 Besoldung
@@ -488,8 +499,8 @@ Pfarr- und Diakonatsstellen
 Geltungsbereich
 1 Die nachstehenden Bestimmungen über die Schaffung, Änderung des Umfangs
 oder Aufhebung von Pfarrämtern, Teilzeitpfarrämtern und Diakonaten gelten für
-sämtliche vom Kirchenrat in den Kirchgemeinden aufgrund von § 72 Ziffer 26 lit. b
-und § 15 Ziffer 13 der Verfassung der Evangelischen Landeskirche des Kantons
+sämtliche vom Kirchenrat in den Kirchgemeinden aufgrund von § 72 Ziff. 26 lit. b
+und § 15 Ziff. 13 der Verfassung der Evangelischen Landeskirche des Kantons
 Thurgau bewilligten Pfarr- und Diakonatsstellen in den Kirchgemeinden.
 § 57
 Grundsätze
@@ -625,7 +636,7 @@ Umwandlung von Pfarr- in Diakonatsstellen
 § 67
 Veränderung von Diakonatsstellen
 1 Über Veränderungen von Diakonatsstellen entscheidet der Kirchenrat im Sinne von
-§ 72 Ziffer 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons
+§ 72 Ziff. 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons
 Thurgau nach Rücksprache mit den Beteiligten.
 2 Das in § 56 bis § 65 dieser Verordnung festgelegte Verfahren für die Änderung des
 Umfangs und bei der Aufhebung von Pfarrstellen gilt sinngemäss auch für Diakonatsstellen.
@@ -758,9 +769,10 @@ XIII. Übergangsbestimmungen
 § 82
 Dotation der Pfarr- und Diakonatsstellen
 1 Ausgangspunkt für Veränderungen bei den Pfarrstellen und ihres Umfangs im Sinn
-von § 34 Abs. 5 und von § 72 Ziffer 26 lit. b der Verfassung der Evangelischen
+von § 34 Abs. 5 und von § 72 Ziff. 26 lit. b der Verfassung der Evangelischen
 Landeskirche des Kantons Thurgau sind die bei Inkrafttreten dieser Verordnung bestehenden Pfarrstellen, sowie die von ordinierten Diakonen und Diakoninnen besetzten Diakonatsstellen.
-2 Gemeinden, die zum Zeitpunkt des Inkrafttretens dieser Verordnung durch ordinierte und nicht von der Kirchgemeinde gewählte Diakone und Diakoninnen besetzte Stellen haben, diese aber nicht als Diakonatsstellen (Diakonaten) gemäss § 72 Ziffer 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau
+2 Gemeinden, die zum Zeitpunkt des Inkrafttretens dieser Verordnung durch ordinierte und nicht von der Kirchgemeinde gewählte Diakone und Diakoninnen besetzte Stellen haben, diese aber nicht als Diakonatsstellen (Diakonaten) gemäss § 72
+Ziff. 26 lit. b der Verfassung der Evangelischen Landeskirche des Kantons Thurgau
 definiert haben wollen, haben darüber innert Jahresfrist Beschluss zu fassen und den
 Entscheid dem Kirchenrat mitzuteilen.
 § 83
@@ -785,6 +797,7 @@ V der Evang. Synode - Rechtsstellung der ordinierten Amtspersonen
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 5a
 § 14 Abs. 1
 § 14 Abs. 2
 § 20 Abs. 1
@@ -796,6 +809,7 @@ Erlass
 
 Beschluss
 26.11.2007
+01.12.2020
 24.06.2019
 24.06.2019
 24.06.2019
@@ -807,6 +821,7 @@ Beschluss
 
 Inkrafttreten
 01.06.2008
+01.06.2021
 01.01.2020
 01.01.2020
 01.01.2020
@@ -818,6 +833,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+eingefügt
 geändert
 geändert
 geändert
@@ -829,6 +845,7 @@ geändert
 
 Amtsblatt
 19/2008
+18/2021
 32/2019
 32/2019
 32/2019
