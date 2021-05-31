@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2019-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/4843/show_as_json"
+version: "2021-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/5082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesundheitsgesetz
 
 (GesV)
 
-Vom 30.04.2019 (Stand 01.09.2019)
+Vom 30.04.2019 (Stand 01.06.2021)
 
 der Regierungsrat des Kantons Solothurn
 
@@ -251,6 +251,11 @@ beschliesst:
 
 <sup>3</sup> Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben, und bewilligungspflichtige Einrichtungen des Gesundheitswesens übermitteln den kantonalen Berufsorganisationen auf Anfrage hin umgehend die für die Organisation des Notfalldienstes erforderlichen Daten betreffend Anzahl, Arbeitspensum und Beschäftigungsdauer der von ihnen angestellten Ärzte und Ärztinnen sowie Zahnärzte und Zahnärztinnen.
 
+<sup>4</sup> Folgende Notfalldienstreglemente der kantonalen Berufsverbände, welche in geeigneter Weise öffentlich zugänglich zu machen sind, werden für verbindlich erklärt:\*
+
+- a) Reglement der Gesellschaft der Ärztinnen und Ärzte des Kantons Solothurn (GAeSO) über den ärztlichen Notfalldienst im Kanton Solothurn (NFDR) in der Fassung vom 4. Juni 2020;
+- b) Reglement der Zahnärztegesellschaft des Kantons Solothurn (SSO-Solothurn) für den organisierten Notfalldienst in der Fassung vom 30. Dezember 2020.
+
 ###### § 20 besondere Berufspflichten im Bereich mittels Telekommunikation erbrachter medizinischer Ferndienstleistungen
 
 <sup>1</sup> Inhaber und Inhaberinnen von Bewilligungen gemäss § 3 Absatz 3 haben namentlich folgende, besondere Berufspflichten:
@@ -359,12 +364,14 @@ GS 2019, 8
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 30.04.2019 | 01.09.2019 | Erlass | Erstfassung | GS 2019, 8 |
+| 16.03.2021 | 01.06.2021 | § 19 Abs. 4 | eingefügt | GS 2021, 11 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.04.2019 | 01.09.2019 | Erstfassung | GS 2019, 8 |
+| § 19 Abs. 4 | 16.03.2021 | 01.06.2021 | eingefügt | GS 2021, 11 |
 
 [^1]: BGS 811.11.
 [^2]: BGS 811.11.
