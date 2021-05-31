@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.132"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Aufgaben und die Tätigkeit der Ombudsstelle"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.132/versions/1016/show_as_json"
+version: "2021-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.132/versions/1898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18564"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung der Evangelischen Synode des Kantons Thurgau über die Aufgaben und die Tätigkeit der Ombudsstelle
 
-vom 25.11.2013 (Stand 01.08.2014)
+vom 25.11.2013 (Stand 01.06.2021)
 
 ###### § 1 Aufgaben
 
@@ -34,7 +34,7 @@ vom 25.11.2013 (Stand 01.08.2014)
 
 ###### § 3 Entschädigung
 
-<sup>1</sup> Die Synode regelt die Entschädigung der Ombudsstelle, ihrer Ersatzleute und des eingesetzten Personals.
+<sup>1</sup> Die Synode regelt die Entschädigung der Ombudsstelle, ihrer Ersatzleute und des eingesetzten Personals sowie der Anlaufstelle sexuelle Grenzverletzungen. \*
 
 ###### § 4 Unabhängigkeit und Neutralität
 
@@ -81,6 +81,12 @@ vom 25.11.2013 (Stand 01.08.2014)
 
 <sup>1</sup> Die Ombudsstelle erstattet dem Kirchenrat zuhanden des Rechenschaftsberichts an die Synode jährlich Bericht über ihre Tätigkeit.
 
+###### § 10a \* Anlaufstelle sexuelle Grenzverletzungen
+
+<sup>1</sup> Die Evang. Landeskirche führt eine Anlaufstelle sexuelle Grenzverletzungen. Der Kirchenrat bezeichnet zwei Personen beiderlei Geschlechts als Inhaber bzw. Inhaberin der Anlaufstelle. Diese erstatten dem Kirchenrat jährlich Bericht.
+
+<sup>2</sup> Ansprechstelle im Kirchenrat ist für den Inhaber bzw. die Inhaberin der Anlaufstelle das Präsidium oder ggf. das Vizepräsidium.
+
 ###### § 11 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt auf einen vom Kirchenrat festzusetzenden Zeitpunkt in Kraft[^1].
@@ -92,5 +98,7 @@ vom 25.11.2013 (Stand 01.08.2014)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.11.2013 | 01.08.2014 | Erstfassung | 12/2014 |
+| § 3 Abs. 1 | 01.12.2020 | 01.06.2021 | geändert | 18/2021 |
+| § 10a | 01.12.2020 | 01.06.2021 | eingefügt | 18/2021 |
 
 [^1]: Von der Synode genehmigt am 25. November 2013. Gemäss Beschluss des Kirchenrates vom 4. Dezember 2013 in Kraft gesetzt auf den 1. August 2014.
