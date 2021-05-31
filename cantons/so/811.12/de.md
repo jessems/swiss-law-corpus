@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/80687/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 811.12
 Vollzugsverordnung zum
 Gesundheitsgesetz (GesV)
-Vom 30. April 2019 (Stand 1. September 2019)
+Vom 30. April 2019 (Stand 1. Juni 2021)
 
 der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 8 Absatz 4, 15 Absatz 4, 18 Absatz 3, 21 Absatz 3 und 66
@@ -22,10 +22,8 @@ beschliesst:
 1. Zuständigkeit
 § 1
 Departement
-Das für die kantonalen Aufgaben im Bereich des öffentlichen Gesundheitswesens zuständige Departement ist das Departement des Innern.
-
 1
-
+Das für die kantonalen Aufgaben im Bereich des öffentlichen Gesundheitswesens zuständige Departement ist das Departement des Innern.
 § 2
 Gesundheitsamt
 Das Gesundheitsamt ist das für die Erfüllung der Aufgaben im Bereich des
@@ -38,6 +36,7 @@ Innern.
 2.1. Bewilligungs- und Meldeverfahren
 § 3
 Bewilligungspflicht
+1
 Das Gesundheitsamt veröffentlicht eine Liste sämtlicher bewilligungspflichtiger Tätigkeiten im Bereich des Gesundheitswesens und sorgt für
 deren laufende Aktualisierung.
 2
@@ -49,7 +48,6 @@ wer in eigener fachlicher Verantwortung mittels Telekommunikation medizinische F
 a)
 unabhängig vom Aufenthaltsort der Patienten und Patientinnen
 vom Kanton Solothurn aus erbringt;
-1
 
 1)
 2)
@@ -180,7 +178,6 @@ Nachweis eines international anerkannten Sprachdiploms der deutschen Sprache der
 b)
 beglaubigte Übersetzung der Dokumente, falls sie nicht in deutscher
 Sprache abgefasst sind.
-
 1
 
 1)
@@ -271,6 +268,7 @@ Für die im Anhang der Interkantonalen Vereinbarung über die Anerkennung von Au
 Verantwortung
 § 9
 Stellvertretung
+1
 Die Stellvertretung durch eine Person, die nicht bereits über eine Berufsausübungsbewilligung des Kantons Solothurn oder eines anderen Kantons
 verfügt, ist bewilligungspflichtig.
 2
@@ -281,8 +279,6 @@ die betreffende Bewilligung einzureichen.
 Inhaber und Inhaberinnen von Berufsausübungsbewilligungen, die sich
 vertreten lassen, sind verpflichtet, dem Gesundheitsamt den Beginn und
 das Ende der Stellvertretungen zu melden.
-1
-
 § 10
 Angestellte Mitarbeitende der gleichen Berufsgattung
 1
@@ -493,6 +489,15 @@ Personen, die eine Tätigkeit im Bereich des Gesundheitswesens ausüben,
 und bewilligungspflichtige Einrichtungen des Gesundheitswesens übermitteln den kantonalen Berufsorganisationen auf Anfrage hin umgehend die
 für die Organisation des Notfalldienstes erforderlichen Daten betreffend
 Anzahl, Arbeitspensum und Beschäftigungsdauer der von ihnen angestellten Ärzte und Ärztinnen sowie Zahnärzte und Zahnärztinnen.
+4
+Folgende Notfalldienstreglemente der kantonalen Berufsverbände, welche in geeigneter Weise öffentlich zugänglich zu machen sind, werden für
+verbindlich erklärt:*
+a)
+Reglement der Gesellschaft der Ärztinnen und Ärzte des Kantons
+Solothurn (GAeSO) über den ärztlichen Notfalldienst im Kanton Solothurn (NFDR) in der Fassung vom 4. Juni 2020;
+b)
+Reglement der Zahnärztegesellschaft des Kantons Solothurn (SSOSolothurn) für den organisierten Notfalldienst in der Fassung vom
+30. Dezember 2020.
 § 20
 
 besondere Berufspflichten im Bereich mittels Telekommunikation
@@ -511,15 +516,14 @@ sofern dies im konkreten Einzelfall angezeigt ist;
 c)
 Abschluss einer Berufshaftpflichtversicherung, welche die besonderen Risiken von mittels Telekommunikation erbrachten, medizinischen Ferndienstleistungen abdeckt.
 
-3. Einrichtungen des Gesundheitswesens
-§ 21
-Bewilligungspflicht
-Das Gesundheitsamt veröffentlicht eine Liste sämtlicher bewilligungspflichtiger Einrichtungen des Gesundheitswesens und sorgt für deren laufende Aktualisierung.
-1
-
 9
 
 811.12
+3. Einrichtungen des Gesundheitswesens
+§ 21
+Bewilligungspflicht
+1
+Das Gesundheitsamt veröffentlicht eine Liste sämtlicher bewilligungspflichtiger Einrichtungen des Gesundheitswesens und sorgt für deren laufende Aktualisierung.
 2
 Die Bewilligung wird auf die gesamtverantwortliche Leitungsperson und
 auf die bezeichnete Einrichtung ausgestellt. Bei verschiedenen Standorten
@@ -542,7 +546,6 @@ b)
 Einrichtungen, die der Behandlung durch Zahnärzte und Zahnärztinnen oder Tierärzte und Tierärztinnen dienen.
 6
 Betreffend die besonderen Berufspflichten im Bereich mittels Telekommunikation erbrachter, medizinischer Ferndienstleistungen ist § 20 sinngemäss anwendbar.
-
 § 22
 Bewilligungsgesuch
 1
@@ -560,13 +563,7 @@ Einrichtung erforderlichen Räumlichkeiten, Einrichtungen und Apparaturen mitsam
 d)
 der Nachweis über den Einsatz von fachlich hinreichend ausgebildetem Personal in einer der Art und Grösse sowie dem Tätigkeitsgebiet
 der betreffenden Einrichtung entsprechenden Anzahl;
-e)
-der Nachweis über den Abschluss einer Betriebshaftpflichtversicherung, welche die mit dem Betrieb der betreffenden Einrichtung verbundenen Risiken in hinreichender Weise abdeckt, es sei denn, die
-Tätigkeit der betreffenden Einrichtung untersteht dem Staatshaftungsrecht;
-f)
-allfällige Betriebsbewilligungen oder Berufsausübungsbewilligungen anderer Kantone sowie eine aktuelle Bestätigung der zuständigen Aufsichtsbehörden, dass der Betrieb der Einrichtung bzw. die
-Berufsausübung zu keinen Beanstandungen Anlass gegeben hat
-(letter of good standing);
+
 1)
 
 10
@@ -574,8 +571,15 @@ Berufsausübung zu keinen Beanstandungen Anlass gegeben hat
 BGS 811.11.
 
 811.12
-g)
+e)
 
+der Nachweis über den Abschluss einer Betriebshaftpflichtversicherung, welche die mit dem Betrieb der betreffenden Einrichtung verbundenen Risiken in hinreichender Weise abdeckt, es sei denn, die
+Tätigkeit der betreffenden Einrichtung untersteht dem Staatshaftungsrecht;
+f)
+allfällige Betriebsbewilligungen oder Berufsausübungsbewilligungen anderer Kantone sowie eine aktuelle Bestätigung der zuständigen Aufsichtsbehörden, dass der Betrieb der Einrichtung bzw. die
+Berufsausübung zu keinen Beanstandungen Anlass gegeben hat
+(letter of good standing);
+g)
 der Nachweis, dass sämtliche gesetzlichen Bewilligungsvoraussetzungen erfüllt sind.
 3
 Das Gesundheitsamt kann:
@@ -583,7 +587,6 @@ a)
 weitere Unterlagen und Angaben verlangen;
 b)
 Richtlinien betreffend die einzureichenden Gesuchsunterlagen erlassen.
-
 § 23
 Betriebsführung
 Die gesamtverantwortliche Leitungsperson gewährleistet eine vorschriftsgemässe Führung der Einrichtung und die ausschliessliche Erbringung von Dienstleistungen durch Personen, die über die dafür erforderlichen fachlichen Voraussetzungen verfügen.
@@ -619,12 +622,6 @@ und Grösse der betreffenden Einrichtung entsprechenden Anzahl
 verfügt;
 b)
 seine Koordinaten bei der kantonalen Alarmzentrale hinterlegt hat.
-§ 25
-Richtlinien
-Das Gesundheitsamt kann für einzelne Einrichtungen des Gesundheitswesens Richtlinien, insbesondere betreffend die Qualität, erlassen, welche die
-Bewilligungsvoraussetzungen näher umschreiben.
-1
-
 1)
 
 BGS 811.11.
@@ -632,6 +629,12 @@ BGS 811.11.
 11
 
 811.12
+§ 25
+Richtlinien
+Das Gesundheitsamt kann für einzelne Einrichtungen des Gesundheitswesens Richtlinien, insbesondere betreffend die Qualität, erlassen, welche die
+Bewilligungsvoraussetzungen näher umschreiben.
+1
+
 4. Rechte und Pflichten der Patienten und
 Patientinnen
 § 26
@@ -668,11 +671,6 @@ Die vor Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben
 gültig. Ihr Inhalt richtet sich nach geltendem Recht. Fallen die Bewilligungsvoraussetzungen im Vergleich zum alten Recht strenger aus, so müssen diese nach Ablauf einer Frist von zwei Jahren seit Inkrafttreten dieser
 Verordnung erfüllt sein, ansonsten die betreffenden Bewilligungen erlöschen.
 
-RRB Nr. 2019/720 vom 30. April 2019.
-Die Einspruchsfrist ist am 1. Juli 2019 unbenutzt abgelaufen.
-Inkrafttreten am 1. September 2019.
-Publiziert im Amtsblatt vom 5. Juli 2019.
-
 1)
 2)
 
@@ -680,3 +678,49 @@ Publiziert im Amtsblatt vom 5. Juli 2019.
 
 SR 810.21.
 SR 810.21.
+
+811.12
+RRB Nr. 2019/720 vom 30. April 2019.
+Die Einspruchsfrist ist am 1. Juli 2019 unbenutzt abgelaufen.
+Inkrafttreten am 1. September 2019.
+Publiziert im Amtsblatt vom 5. Juli 2019.
+
+13
+
+811.12
+* Änderungstabelle - Nach Beschluss
+Beschluss
+16.03.2021
+
+14
+
+Inkrafttreten
+01.06.2021
+
+Element
+§ 19 Abs. 4
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2021, 11
+
+811.12
+* Änderungstabelle - Nach Artikel
+Element
+§ 19 Abs. 4
+
+Beschluss
+16.03.2021
+
+Inkrafttreten
+01.06.2021
+
+Änderung
+eingefügt
+
+GS Fundstelle
+GS 2021, 11
+
+15
