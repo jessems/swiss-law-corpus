@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "101.6"
 title: "Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid-19"
 lang: "de"
-version: "2021-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5080/show_as_json"
+version: "2021-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/101.6/versions/5083/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33160"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang mit Covid
 
 (Härtefallverordnung-SO)
 
-Vom 07.12.2020 (Stand 01.05.2021)
+Vom 07.12.2020 (Stand 01.06.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -179,7 +179,7 @@ beschliesst:
 
 <sup>1</sup> Sofern die Voraussetzungen gemäss dieser Verordnung erfüllt sind, kann die Fachstelle Standortförderung Härtefallmassnahmen, den Bundes- und den Kantonsbeitrag umfassend, gewähren.
 
-<sup>2</sup> Das Departement entscheidet abschliessend über die Gewährung von Härtefallmassnahmen.
+<sup>2</sup> Gegen Verfügungen des Departements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^7].\*
 
 <sup>3</sup> Auf die Gewährung von Härtefallmassnahmen gemäss dieser Verordnung besteht kein Rechtsanspruch.
 
@@ -190,7 +190,7 @@ beschliesst:
 - a) Härtefallbeiträge durch Verfügung an das Unternehmen;
 - b) Bürgschaftszusicherungen durch einfache Mitteilung an das Unternehmen unter Vorbehalt des Abschlusses des Bürgschaftsvertrages mit der Bürgschaftsorganisation und des Kreditvertrages mit einem Finanzinstitut mit Schweizer Bankenlizenz.
 
-<sup>2</sup> Die Abweisung oder das Nichteintreten erfolgt durch einfache Mitteilung an das Unternehmen.
+<sup>2</sup> Die Abweisung oder das Nichteintreten erfolgt durch einfache Mitteilung an das Unternehmen. Ist ein Unternehmen mit der einfachen Mitteilung nicht einverstanden, kann es bei der Fachstelle Standortförderung eine anfechtbare Verfügung verlangen.\*
 
 ###### § 20 Rückforderung von Härtefallmassnahmen
 
@@ -199,7 +199,7 @@ beschliesst:
 - a) falls nachträglich Tatsachen bekannt werden, die das Unternehmen im Zusammenhang mit der Beantragung einer Härtefallmassnahme gemäss dieser Verordnung nicht, nicht vollständig oder falsch deklariert hat und aufgrund derer die gewährte Härtefallmassnahme hätte verweigert werden müssen;
 - b)\* falls die Einschränkung der Verwendung von Härtefallmassnahmen gemäss § 7<sup>bis</sup> nicht eingehalten wird.
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^7].
+<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^8].
 
 # 6. Kantonale Unterstützungsmassnahmen\*
 
@@ -211,7 +211,7 @@ beschliesst:
 
 ###### § 20<sup>ter</sup>\* Erlass der Gebühr für die gastwirtschaftliche Betriebsbewilligung 2021
 
-<sup>1</sup> Die Gebühren nach § 92 des Wirtschafts- und Arbeitsgesetzes vom 8. März 2015[^8], die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen Betriebsbewilligungen gemäss § 9 Absatz 1 WAG erhoben werden, werden für das Jahr 2021 vollumfänglich erlassen.
+<sup>1</sup> Die Gebühren nach § 92 des Wirtschafts- und Arbeitsgesetzes vom 8. März 2015[^9], die von Inhabern bzw. Inhaberinnen von gastwirtschaftlichen Betriebsbewilligungen gemäss § 9 Absatz 1 WAG erhoben werden, werden für das Jahr 2021 vollumfänglich erlassen.
 
 <sup>2</sup> Das Amt für Wirtschaft und Arbeit ist für den Vollzug zuständig.
 
@@ -230,7 +230,7 @@ beschliesst:
 
 <sup>3</sup> Sämtliche der für Härtefallmassnahmen geltenden Bestimmungen dieser Verordnung finden, soweit diese Verordnung keine Ausnahme vorsieht, auch auf kantonale Härtefallbeiträge Anwendung.
 
-<sup>4</sup> Auf die Gewährung eines kantonalen Härtefallbeitrags besteht kein Rechtsanspruch. Das Departement entscheidet abschliessend darüber.
+<sup>4</sup> Auf die Gewährung eines kantonalen Härtefallbeitrags besteht kein Rechtsanspruch.\*
 
 ###### § 20<sup>quinquies</sup>\* Kantonaler Miet- und Pachtzinsbeitrag; Voraussetzungen
 
@@ -257,19 +257,21 @@ beschliesst:
 - b) einen Drittel des vertraglich vereinbarten monatlichen Nettomietzinses bzw. Nettopachtzinses; und
 - c) 15'000 Franken für die Gesamtdauer.
 
-<sup>2</sup> Die Zusicherung eines kantonalen Miet- und Pachtzinsbeitrags erfolgt durch Verfügung und die Abweisung durch einfache Mitteilung an das Unternehmen.
+<sup>2</sup> Die Zusicherung eines kantonalen Miet- und Pachtzinsbeitrags erfolgt durch Verfügung und die Abweisung durch einfache Mitteilung an das Unternehmen. Ist ein Unternehmen mit der einfachen Mitteilung nicht einverstanden, kann es bei der Fachstelle Standortförderung eine anfechtbare Verfügung verlangen.\*
 
 <sup>3</sup> Erhält ein Unternehmen zu einem späteren Zeitpunkt einen Härtefallbeitrag, wird der zugesprochene Miet- und Pachtzinsbeitrag vom zu gewährenden Härtefallbeitrag in Abzug gebracht.
 
 <sup>4</sup> Die Auszahlung des kantonalen Miet- und Pachtzinsbeitrags erfolgt direkt an die Vermieterschaft bzw. Verpächterschaft.
 
-<sup>5</sup> Auf die Gewährung eines kantonalen Miet- und Pachtzinsbeitrags besteht kein Rechtsanspruch. Das Departement entscheidet abschliessend darüber.
+<sup>5</sup> Auf die Gewährung eines kantonalen Miet- und Pachtzinsbeitrags besteht kein Rechtsanspruch.\*
+
+<sup>6</sup> Gegen Verfügungen des Departements steht die Beschwerde an das Verwaltungsgericht offen. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970[^10].\*
 
 ###### § 20<sup>septies</sup>\* Kantonaler Miet- und Pachtzinsbeitrag; Rückforderung
 
 <sup>1</sup> Geldleistungen können ganz oder teilweise zurückgefordert werden, wenn nachträglich Tatsachen bekannt werden, aufgrund derer der kantonale Miet- und Pachtzinsbeitrag hätte verweigert werden müssen.
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970 [^9]
+<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 15. November 1970 [^11]
 
 ###### § 21 Befristung
 
@@ -380,6 +382,12 @@ GS 2020, 79
 | 27.04.2021 | 01.05.2021 | § 20<sup>quinquies</sup> | eingefügt | GS 2021, 17 |
 | 27.04.2021 | 01.05.2021 | § 20<sup>sexies</sup> | eingefügt | GS 2021, 17 |
 | 27.04.2021 | 01.05.2021 | § 20<sup>septies</sup> | eingefügt | GS 2021, 17 |
+| 25.05.2021 | 01.06.2021 | § 18 Abs. 2 | geändert | GS 2021, 18 |
+| 25.05.2021 | 01.06.2021 | § 19 Abs. 2 | geändert | GS 2021, 18 |
+| 25.05.2021 | 01.06.2021 | § 20<sup>quater</sup> Abs. 4 | geändert | GS 2021, 18 |
+| 25.05.2021 | 01.06.2021 | § 20<sup>sexies</sup> Abs. 2 | geändert | GS 2021, 18 |
+| 25.05.2021 | 01.06.2021 | § 20<sup>sexies</sup> Abs. 5 | geändert | GS 2021, 18 |
+| 25.05.2021 | 01.06.2021 | § 20<sup>sexies</sup> Abs. 6 | eingefügt | GS 2021, 18 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -466,13 +474,19 @@ GS 2020, 79
 | § 16 Abs. 1, j) | 15.02.2021 | 16.02.2021 | aufgehoben | GS 2021, 8 |
 | § 16 Abs. 1, k) | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 17<sup>bis</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
+| § 18 Abs. 2 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
+| § 19 Abs. 2 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
 | § 20 Abs. 1, b) | 11.03.2021 | 12.03.2021 | geändert | GS 2021, 10 |
 | Titel 6. | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 20<sup>bis</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 20<sup>ter</sup> | 19.01.2021 | 20.01.2021 | eingefügt | GS 2021, 3 |
 | § 20<sup>quater</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
+| § 20<sup>quater</sup> Abs. 4 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
 | § 20<sup>quinquies</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
 | § 20<sup>sexies</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
+| § 20<sup>sexies</sup> Abs. 2 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
+| § 20<sup>sexies</sup> Abs. 5 | 25.05.2021 | 01.06.2021 | geändert | GS 2021, 18 |
+| § 20<sup>sexies</sup> Abs. 6 | 25.05.2021 | 01.06.2021 | eingefügt | GS 2021, 18 |
 | § 20<sup>septies</sup> | 27.04.2021 | 01.05.2021 | eingefügt | GS 2021, 17 |
 
 [^1]: SR 818.102.
@@ -482,5 +496,7 @@ GS 2020, 79
 [^5]: SR 818.102.
 [^6]: SR 951.262.
 [^7]: BGS 124.11.
-[^8]: BGS 940.11.
-[^9]: BGS 124.11.
+[^8]: BGS 124.11.
+[^9]: BGS 940.11.
+[^10]: BGS 124.11.
+[^11]: BGS 124.11.
