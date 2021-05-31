@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Verordnung vom 18. November 2015 betreffend die Aufsicht über die soziale Krankenversicherung (Krankenversicherungsaufsichtsverordnung, KVAV)"
 short: "KVAV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20200101-de-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20210601/de/xml/fedlex-data-admin-ch-eli-cc-2015-840-20210601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>betreffend die Aufsicht über die soziale Krankenversicherung
 
 (Krankenversicherungsaufsichtsverordnung, KVAV)
 
-vom 18. November 2015 (Stand am 1. Januar 2020)
+vom 18. November 2015 (Stand am 1. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -38,7 +38,7 @@ Als weitere Versicherungsarten im Sinne von Artikel 2 Absatz 2 KVAG gelten:
 Als Versicherungsgruppe gilt eine Gruppe von zwei oder mehreren Unternehmen, die:
 
 - a. in ihrer Gesamtheit hauptsächlich im Versicherungsbereich tätig sind; und
-- b. eine wirtschaftliche Einheit bilden oder auf andere Weise durch Einfluss oder Kontrolle miteinander verbunden sind.
+- b. eine wirtschaftliche Einheit bilden oder auf andere Weise durch Einfluss <br> oder Kontrolle miteinander verbunden sind.
 
 # 2. Kapitel: Bewilligung zur Durchführung der sozialen Krankenversicherung
 
@@ -286,15 +286,17 @@ Aus dem Erlös des gebundenen Vermögens werden vorweg die Ansprüche aus den Ve
 
 <sup>5</sup> Reserven sind übermässig im Sinne von Artikel 16 Absatz 4 Buchstabe d KVAG, wenn die Deckung der Mindesthöhe der Reserven des Versicherers auch bei tieferen Reserven langfristig gewährleistet ist. Für die Beurteilung stützt sich die Aufsichtsbehörde auf den Geschäftsplan und die Angaben nach Artikel 12 Absatz 3.
 
-###### Art. 26 Freiwilliger Abbau von übermässigen Reserven
+###### Art. 26[^9] Freiwilliger Abbau von Reserven
 
-<sup>1</sup> Der Versicherer kann seine Reserven abbauen, wenn diese übermässig zu werden drohen.
+<sup>1</sup> Der Versicherer kann seine Reserven abbauen, sofern er am Ende des folgenden Kalenderjahres auch mit dem Abbau über geschätzte Reserven gemäss Artikel 12 Absatz 3 verfügt, die über der Mindesthöhe nach Artikel 11 Absatz 1 liegen.
 
-<sup>2</sup> Der Abbau erfolgt während einem oder mehreren Jahren. Der Versicherer erstellt einen entsprechenden Abbauplan. Die Aufsichtsbehörde prüft jährlich, ob die Voraussetzungen für den Abbau noch gegeben sind.
+<sup>2</sup> Der Abbau erfolgt während eines oder mehrerer Jahre. Der Versicherer erstellt einen entsprechenden Abbauplan. Die Aufsichtsbehörde prüft jährlich, ob die Voraussetzungen für den Abbau noch gegeben sind.
 
-<sup>3</sup> Der Abbau der Reserven wird in Form eines Ausgleichsbetrags, der den Versicherten ausgerichtet wird, durchgeführt. Der für den Abbau der Reserven festgelegte Betrag wird nach einem angemessenen, vom Versicherer bestimmten Schlüssel auf die Versicherten im örtlichen Tätigkeitsbereich des Versicherers verteilt.
+<sup>3</sup> Der Abbauplan muss vorsehen, dass der Versicherer die Prämien knapp kalkuliert; dabei muss das Verhältnis zwischen Prämien und erwarteten Kosten im gesamten örtlichen Tätigkeitsgebiet des Versicherers einheitlich sein.
 
-<sup>4</sup> Der Versicherer zieht den Ausgleichsbetrag von der von der Aufsichtsbehörde genehmigten Prämie ab und weist ihn auf der Prämienrechnung gesondert aus.
+<sup>4</sup> Kann mit der knappen Kalkulation nach Absatz 3 nicht verhindert werden, dass die Prämien zu übermässigen Reserven im Sinne von Artikel 16 Absatz 4 Buchstabe d KVAG führen, so kann der Abbauplan einen Ausgleich für die Versicherten vorsehen. Der Ausgleichsbetrag wird nach einem angemessenen, vom Versicherer bestimmten Schlüssel auf die Versicherten im örtlichen Tätigkeitsbereich des Versicherers verteilt.
+
+<sup>5</sup> Der Versicherer zieht den Ausgleichsbetrag von der von der Aufsichtsbehörde genehmigten Prämie ab und weist ihn auf der Prämienrechnung gesondert aus.
 
 ###### Art. 27 Genehmigung der Prämientarife
 
@@ -302,7 +304,7 @@ Aus dem Erlös des gebundenen Vermögens werden vorweg die Ansprüche aus den Ve
 
 <sup>2</sup> Die Aufsichtsbehörde legt in einer Weisung fest, welche Unterlagen und Informationen den Prämientarifen beigelegt und nach welchen Standards sie übermittelt werden müssen.
 
-<sup>3</sup> Die Aufsichtsbehörde räumt den Kantonen eine Frist für ihre Stellungnahme nach Artikel 16 Absatz 6 KVAG ein; sie berücksichtigt dabei die Fristen nach Artikel 7 Absatz 2 des Bundesgesetzes vom 18. März 1994[^9] über die Krankenversicherung (KVG).
+<sup>3</sup> Die Aufsichtsbehörde räumt den Kantonen eine Frist für ihre Stellungnahme nach Artikel 16 Absatz 6 KVAG ein; sie berücksichtigt dabei die Fristen nach Artikel 7 Absatz 2 des Bundesgesetzes vom 18. März 1994[^10] über die Krankenversicherung (KVG).
 
 <sup>4</sup> Sie genehmigt die Prämientarife für ein Kalenderjahr. Bestehen aufgrund der eingereichten Unterlagen Zweifel, dass die Prämien die Anforderungen nach Artikel 16 KVAG erfüllen, so kann sie einen Prämientarif für eine unterjährige Dauer genehmigen. Der Versicherer teilt den Versicherten diese Genehmigungsdauer zusammen mit der neuen Prämie mit.
 
@@ -321,6 +323,16 @@ Die Artikel 25, 26, 27 Absätze 1, 2 und 4 sowie 28 sind sinngemäss auf die Pr�
 ###### Art. 30 Kumulierte Kosten
 
 Die kumulierten Kosten eines Versicherers entsprechen seinen gesamten Kosten in einem Jahr.
+
+###### Art. 30a[^11] Deutlich höhere Prämieneinnahmen
+
+<sup>1</sup> Die Prämieneinnahmen liegen deutlich über den kumulierten Kosten, wenn der Unterschied zwischen dem erwarteten Verhältnis zwischen Kosten und Prämieneinnahmen und dem effektiven Verhältnis zwischen Kosten und Prämieneinnahmen die Standardabweichung überschreitet.
+
+<sup>2</sup> Die Standardabweichung wird für jeden Versicherer und Kanton gemäss der im Anhang 1 festgelegten Formel berechnet.
+
+###### Art. 30b[^12] Für den Ausgleich von zu hohen Prämieneinnahmen massgebender Versichertenbestand
+
+Der Versicherer kann die zu hohen Prämieneinnahmen in einem Kanton ausgleichen, wenn sein Versichertenbestand in diesem Kanton über dem im Sinne von Artikel 91 Absatz 1 KVV[^13] definierten sehr kleinen Bestand liegt.
 
 ###### Art. 31 Beurteilung der wirtschaftlichen Situation des Versicherers
 
@@ -439,7 +451,7 @@ Die Dokumentation umfasst insbesondere die folgenden Punkte:
 
 <sup>1</sup> Der Versicherer muss sein Vermögen sorgfältig anlegen, verwalten und überwachen.
 
-<sup>2</sup> Als Vermögen gelten alle Werte, ausgenommen die Werte des Versicherungsgeschäfts nach dem VVG[^10].
+<sup>2</sup> Als Vermögen gelten alle Werte, ausgenommen die Werte des Versicherungsgeschäfts nach dem VVG[^14].
 
 <sup>3</sup> Der Versicherer achtet auf die Sicherheit und die Nachhaltigkeit der Anlagen, gewährleistet die erforderliche Liquidität und verteilt das Risiko bezüglich Anlagekategorien, Regionen, Wirtschaftszweigen und Schuldnerinnen angemessen.
 
@@ -514,11 +526,11 @@ Folgende Anlagen gelten nicht als riskant:
 
 ###### Art. 50 Geschäftsbericht
 
-<sup>1</sup> Der Geschäftsbericht richtet sich nach den Bestimmungen der Stiftung für Fachempfehlungen zur Rechnungslegung «Swiss GAAP FER», in der Fassung vom 10. Dezember 2014[^11] (Swiss GAAP FER). Er setzt sich aus dem Jahresbericht und der Jahresrechnung (Bilanz, Erfolgsrechnung, Geldflussrechnung, Eigenkapitalnachweis und Anhang) zusammen.
+<sup>1</sup> Der Geschäftsbericht richtet sich nach den Bestimmungen der Stiftung für Fachempfehlungen zur Rechnungslegung «Swiss GAAP FER»[^15]. Er setzt sich aus dem Jahresbericht und der Jahresrechnung (Bilanz, Erfolgsrechnung, Geldflussrechnung, Eigenkapitalnachweis und Anhang) zusammen. Das BAG legt die anwendbare Fassung der Swiss GAAP FER fest.[^16]
 
 <sup>2</sup> Das BAG kann zusätzliche besondere Anforderungen festlegen. Wenn es dies tut, kann der Versicherer entscheiden, ob er die Swiss GAAP FER oder die durch die besonderen Anforderungen ergänzten Swiss GAAP FER anwendet.
 
-<sup>3</sup> Im Geschäftsbericht werden die Eckdaten nach Versicherungsart im Sinne von Artikel 1*a* Absatz 1 KVG[^12] und die Kennzahlen nach Artikel 28*b* KVV[^13] aufgeführt.
+<sup>3</sup> Im Geschäftsbericht werden die Eckdaten nach Versicherungsart im Sinne von Artikel 1*a* Absatz 1 KVG[^17] und die Kennzahlen nach Artikel 28*b* KVV[^18] aufgeführt.
 
 <sup>4</sup> Der Versicherer veröffentlicht den Geschäftsbericht spätestens am 30. Juni des auf das Geschäftsjahr folgenden Jahres.
 
@@ -526,13 +538,13 @@ Folgende Anlagen gelten nicht als riskant:
 
 <sup>1</sup> Das BAG legt besondere Anforderungen an den aufsichtsrechtlichen Jahresabschluss fest.
 
-<sup>2</sup> Der aufsichtsrechtliche Jahresabschluss richtet sich nach den nach Absatz 1 durch besondere Anforderungen ergänzten Swiss GAAP FER[^14].
+<sup>2</sup> Der aufsichtsrechtliche Jahresabschluss richtet sich nach den nach Absatz 1 durch besondere Anforderungen ergänzten Swiss GAAP FER[^19].
 
 <sup>3</sup> Der Versicherer stellt den aufsichtsrechtlichen Jahresabschluss der Aufsichtsbehörde bis zum 31. März des auf das Geschäftsjahr folgenden Jahres zu.
 
 ###### Art. 52 Externe Revisionsstelle
 
-<sup>1</sup> Soweit das KVAG, diese Verordnung oder die Weisungen der Aufsichtsbehörde keine besonderen Vorschriften für die Versicherer enthalten, sind die Bestimmungen des Obligationenrechts[^15] (OR) über die Revisionsstelle bei Aktiengesellschaften anwendbar.
+<sup>1</sup> Soweit das KVAG, diese Verordnung oder die Weisungen der Aufsichtsbehörde keine besonderen Vorschriften für die Versicherer enthalten, sind die Bestimmungen des Obligationenrechts[^20] (OR) über die Revisionsstelle bei Aktiengesellschaften anwendbar.
 
 <sup>2</sup> Die Verantwortlichkeit der externen Revisionsstelle richtet sich nach den Vorschriften des Aktienrechts.
 
@@ -554,8 +566,8 @@ Folgende Anlagen gelten nicht als riskant:
 
 Die externe Revisionsstelle erstellt jährlich:
 
-- a. einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss GAAP FER[^16];
-- b. einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR[^17] und den Weisungen der Aufsichtsbehörde;
+- a. einen Bericht über den Jahresabschluss nach den Bestimmungen von Swiss GAAP FER[^21];
+- b. einen umfassenden Bericht zuhanden des Verwaltungsorgans nach den Bestimmungen des OR[^22] und den Weisungen der Aufsichtsbehörde;
 - c. einen Bericht über den aufsichtsrechtlichen Jahresabschluss nach den Weisungen der Aufsichtsbehörde.
 
 <sup>2</sup> Sie stellt ihre Berichte der Aufsichtsbehörde und der internen Revisionsstelle zu.
@@ -701,7 +713,7 @@ Die Aufsichtsbehörde stellt folgende Informationen für die Öffentlichkeit ber
 
 ###### Art. 72 Änderung anderer Erlasse
 
-Die Änderung anderer Erlasse wird im Anhang geregelt.
+Die Änderung anderer Erlasse wird im Anhang 2 geregelt.
 
 ###### Art. 73 Übergangsbestimmungen
 
@@ -717,7 +729,7 @@ Die Änderung anderer Erlasse wird im Anhang geregelt.
 
 Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesthöhe nicht erreichen:
 
-- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^18] in deren Fassung vom 26. April 2006[^19] verfügen; und
+- a. über Sicherheitsreserven nach Artikel 78 Absatz 4 KVV[^23] in deren Fassung vom 26. April 2006[^24] verfügen; und
 - b. sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
 
 <sup>6</sup> Der Versicherer bringt der Aufsichtsbehörde das Anlagereglement innerhalb von zwei Jahren nach Inkrafttreten dieser Verordnung zur Kenntnis.
@@ -730,7 +742,13 @@ Vor dem Zeitpunkt nach Absatz 4 müssen Versicherer, deren Reserven die Mindesth
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-Anhang
+Anhang 1
+
+(Art. 30*a* Abs. 2)
+
+# Berechnungsformel für die Standardabweichung<sup>[^25]</sup>
+
+Anhang 2
 
 (Art. 72)
 
@@ -738,7 +756,7 @@ Anhang
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^20]
+...[^26]
 
 [^1]: SR 832.12
 [^2]: SR 832.102
@@ -748,15 +766,21 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^6]: SR 951.31
 [^7]: Fassung gemäss Anhang 1 Ziff. II 8 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 [^8]: SR 952.0
-[^9]: SR 832.10
-[^10]: SR 221.229.1
-[^11]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
-[^12]: SR 832.10
+[^9]: Fassung gemäss Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
+[^10]: SR 832.10
+[^11]: Eingefügt durch Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
+[^12]: Eingefügt durch Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
 [^13]: SR 832.102
-[^14]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
-[^15]: SR 220
-[^16]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
-[^17]: SR 220
+[^14]: SR 221.229.1
+[^15]: Die Empfehlungen können kostenlos eingesehen und gegen Bezahlung bezogen werden bei: Verlag SKV, Hans-Huber-Strasse 4, 8002 Zürich; www.verlagskv.ch.
+[^16]: Fassung gemäss Ziff. I der V vom 14. April 2021, in Kraft seit 1. Juni 2021 (AS 2021 254).
+[^17]: SR 832.10
 [^18]: SR 832.102
-[^19]: AS 2006 1717
-[^20]: Die Änderungen können unter AS 2015 5165 konsultiert werden.
+[^19]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^20]: SR 220
+[^21]: Die Empfehlungen können gegen Bezahlung bezogen werden bei: Verlag SKV, Hans‑Huber-Strasse 4, 8002 Zürich (www.verlagskv.ch).
+[^22]: SR 220
+[^23]: SR 832.102
+[^24]: AS 2006 1717
+[^25]: Die Berechnungsformel für die Standardabweichung wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Sie kann unter www.bag.admin.ch > Versicherungen > Krankenversicherung eingesehen werden.
+[^26]: Die Änderungen können unter AS 2015 5165 konsultiert werden.

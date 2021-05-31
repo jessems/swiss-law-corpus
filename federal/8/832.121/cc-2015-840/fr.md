@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/840"
 title: "Ordonnance du 18 novembre 2015 sur la surveillance de l'assurance-maladie sociale (Ordonnance sur la surveillance de l'assurance-maladie, OSAMal)"
 short: "OSAMal"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20200101-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/840/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2015-840-20210601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la surveillance de l’assurance-maladie sociale
 
 (Ordonnance sur la surveillance de l’assurance-maladie, OSAMal)
 
-du 18 novembre 2015 (Etat le 1<sup>er</sup> janvier 2020)
+du 18 novembre 2015 (Etat le 1<sup>er</sup> juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -286,15 +286,17 @@ Le produit de la fortune liée sert en premier lieu à couvrir les créances dé
 
 <sup>5</sup> Les réserves sont excessives au sens de l’art. 16, al. 4, let. d, LSAMal lorsque la couverture du niveau minimal des réserves de l’assureur serait garantie à long terme avec un niveau inférieur de réserves. Pour en juger, l’autorité de surveillance se fonde sur le plan d’exploitation et sur les indications visées à l’art. 12, al. 3.
 
-###### Art. 26 Réduction volontaire des réserves excessives
+###### Art. 26[^9] Réduction volontaire des réserves
 
-<sup>1</sup> L’assureur peut réduire ses réserves si elles risquent de devenir excessives.
+<sup>1</sup> L’assureur peut réduire ses réserves pour autant que les réserves estimées au sens de l’art. 12, al. 3, pour la fin de l’année civile suivante restent supérieures au niveau minimal visé à l’art. 11, al. 1.
 
 <sup>2</sup> La réduction se déroule sur une ou plusieurs années. L’assureur établit un plan à cet effet. L’autorité de surveillance vérifie chaque année que les conditions pour réduire les réserves sont réunies.
 
-<sup>3</sup> La réduction des réserves s’opère sous la forme d’une compensation octroyée aux assurés. Son montant doit être réparti entre les assurés dans le champ territorial d’activité de l’assureur selon une clé de répartition équitable fixée par l’assureur.
+<sup>3</sup> Le plan de réduction doit prévoir que l’assureur fixe les primes au plus juste; le rapport entre les primes et les coûts attendus doit être uniforme dans l’ensemble du champ territorial d’activité de l’assureur.
 
-<sup>4</sup> L’assureur porte le montant de la compensation en déduction de la prime approuvée par l’autorité de surveillance et l’indique séparément sur la facture de la prime.
+<sup>4</sup> Lorsque la fixation des primes au plus juste au sens de l’al. 3 ne permet pas d’empêcher que les primes entraînent des réserves excessives au sens de l’art. 16, al. 4, let. d, LSAMal, le plan de réduction peut prévoir le versement d’une compensation aux assurés. Son montant doit être réparti entre les assurés dans le champ territorial d’activité de l’assureur selon une clé de répartition équitable fixée par l’assureur.
+
+<sup>5</sup> L’assureur porte le montant de la compensation en déduction de la prime approuvée par l’autorité de surveillance et l’indique séparément sur la facture de la prime.
 
 ###### Art. 27 Approbation des tarifs de primes
 
@@ -302,7 +304,7 @@ Le produit de la fortune liée sert en premier lieu à couvrir les créances dé
 
 <sup>2</sup> L’autorité de surveillance fixe dans une directive les documents et les informations qui doivent être joints aux tarifs et selon quels standards ils sont transmis.
 
-<sup>3</sup> Elle impartit un délai aux cantons pour donner leur avis au sens de l’art. 16, al. 6, LSAMal; elle tient compte à cet égard des délais prévus à l’art. 7, al. 2, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^9].
+<sup>3</sup> Elle impartit un délai aux cantons pour donner leur avis au sens de l’art. 16, al. 6, LSAMal; elle tient compte à cet égard des délais prévus à l’art. 7, al. 2, de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^10].
 
 <sup>4</sup> Elle approuve les tarifs de primes pour une année civile. Si, sur la base des documents qui lui ont été remis, elle doute de la conformité des primes avec les exigences de l’art. 16 LSAMal, elle peut approuver un tarif de primes pour une durée inférieure. L’assureur communique cette durée aux assurés en même temps que la nouvelle prime.
 
@@ -321,6 +323,16 @@ Les art. 25, 26, 27, al. 1, 2 et 4, et 28 s’appliquent par analogie aux primes
 ###### Art. 30 Coûts cumulés
 
 Les coûts cumulés d’un assureur correspondent à l’ensemble de ses coûts sur une année.
+
+###### Art. 30a[^11] Primes nettement plus élevées
+
+<sup>1</sup> Les primes encaissées sont nettement plus élevées que les coûts cumulés si la différence entre le rapport attendu entre les coûts et les primes et le rapport effectif entre les coûts et les primes est supérieure à l’écart-type.
+
+<sup>2</sup> L’écart-type est calculé par assureur et par canton selon la formule fixée dans l’annexe 1.
+
+###### Art. 30b[^12] Effectif déterminant pour la compensation des primes encaissées en trop
+
+L’assureur peut compenser les primes encaissées en trop dans un canton dès lors que l’effectif de ses assurés dans ce canton est supérieur à l’effectif très peu important au sens de l’art. 91, al. 1, OAMal[^13].
 
 ###### Art. 31 Évaluation de la situation économique de l’assureur
 
@@ -439,7 +451,7 @@ Cette documentation couvre notamment les points suivants:
 
 <sup>1</sup> L’assureur doit placer, gérer et contrôler sa fortune avec soin.
 
-<sup>2</sup> Sont considérés comme fortune tous les biens à l’exception des valeurs des assurances régies par la LCA[^10].
+<sup>2</sup> Sont considérés comme fortune tous les biens à l’exception des valeurs des assurances régies par la LCA[^14].
 
 <sup>3</sup> L’assureur veille à la sécurité et à la durabilité des placements, garantit la liquidité nécessaire et répartit les risques de manière appropriée entre différentes catégories de placements, différentes régions, différents secteurs économiques et différents débiteurs.
 
@@ -514,11 +526,11 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 ###### Art. 50 Rapport de gestion
 
-<sup>1</sup> Le rapport de gestion doit être établi conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes dans leur version du 10 décembre 2014[^11] (dispositions RPC). Il se compose du rapport annuel et des comptes annuels (bilan, compte de résultats, tableau des flux de trésorerie, état du capital propre et annexe).
+<sup>1</sup> Le rapport de gestion doit être établi conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^15] (dispositions RPC). Il se compose du rapport annuel et des comptes annuels (bilan, compte de résultats, tableau des flux de trésorerie, état du capital propre et annexe). L’OFSP définit la version applicable des dispositions RPC.[^16]
 
 <sup>2</sup> L’OFSP peut fixer des exigences particulières supplémentaires. S’il en fixe, l’assureur décide s’il applique les dispositions RPC ou les dispositions RPC complétées par les exigences particulières.
 
-<sup>3</sup> Les données principales par branche d’assurance au sens de l’art. 1*a*, al. 1, LAMal[^12] et les chiffres visés à l’art. 28*b* OAMal[^13] doivent être mentionnés dans le rapport de gestion.
+<sup>3</sup> Les données principales par branche d’assurance au sens de l’art. 1*a*, al. 1, LAMal[^17] et les chiffres visés à l’art. 28*b* OAMal[^18] doivent être mentionnés dans le rapport de gestion.
 
 <sup>4</sup> L’assureur doit publier le rapport de gestion au plus tard le 30 juin de l’année suivant la fin de l’exercice.
 
@@ -526,13 +538,13 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 <sup>1</sup> L’OFSP fixe des exigences particulières pour les comptes annuels relevant du droit de la surveillance.
 
-<sup>2</sup> Les comptes annuels relevant du droit de la surveillance sont établis conformément aux dispositions RPC[^14] complétées par les exigences particulières visées à l’al. 1.
+<sup>2</sup> Les comptes annuels relevant du droit de la surveillance sont établis conformément aux dispositions RPC[^19] complétées par les exigences particulières visées à l’al. 1.
 
 <sup>3</sup> L’assureur doit remettre les comptes annuels relevant du droit de la surveillance à l’autorité de surveillance au plus tard le 31 mars de l’année suivant la fin de l’exercice.
 
 ###### Art. 52 Organe de révision externe
 
-<sup>1</sup> Les dispositions du code des obligations[^15] relatives à l’organe de révision des sociétés anonymes s’appliquent lorsque ni la LSAMal, ni la présente ordonnance ou les instructions de l’autorité de surveillance ne contiennent de prescriptions particulières pour les assureurs.
+<sup>1</sup> Les dispositions du code des obligations[^20] relatives à l’organe de révision des sociétés anonymes s’appliquent lorsque ni la LSAMal, ni la présente ordonnance ou les instructions de l’autorité de surveillance ne contiennent de prescriptions particulières pour les assureurs.
 
 <sup>2</sup> La responsabilité de l’organe de révision externe est régie par le droit de la société anonyme.
 
@@ -554,8 +566,8 @@ Les placements suivants ne sont pas considérés comme risqués:
 
 L’organe de révision externe établit chaque année les rapports suivants:
 
-- a. un rapport sur les comptes annuels conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^16];
-- b. un rapport détaillé adressé à l’organe d’administration, établi conformément aux dispositions du code des obligations[^17] et aux exigences de l’autorité de surveillance;
+- a. un rapport sur les comptes annuels conformément aux dispositions de la Fondation pour les recommandations relatives à la présentation des comptes[^21];
+- b. un rapport détaillé adressé à l’organe d’administration, établi conformément aux dispositions du code des obligations[^22] et aux exigences de l’autorité de surveillance;
 - c. un rapport sur les comptes annuels relevant du droit de la surveillance, établi conformément aux instructions de l’autorité de surveillance.
 
 <sup>2</sup> Il remet ses rapports à l’autorité de surveillance et à l’organe de révision interne.
@@ -701,7 +713,7 @@ L’autorité de surveillance met les informations suivantes à la disposition d
 
 ###### Art. 72 Modification d’autres actes
 
-La modification d’autres actes est réglée en annexe.
+La modification d’autres actes est réglée en annexe 2.
 
 ###### Art. 73 Dispositions transitoires
 
@@ -717,7 +729,7 @@ La modification d’autres actes est réglée en annexe.
 
 Avant la date visée à l’al. 4, les assureurs dont les réserves n’atteignent pas le niveau minimal doivent respecter les conditions suivantes:
 
-- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^18] dans sa version du 26 avril 2006[^19];
+- a. disposer des réserves de sécurité visées à l’art. 78, al. 4, OAMal[^23] dans sa version du 26 avril 2006[^24];
 - b. disposer d’une réassurance s’ils assurent moins de 50 000 personnes dans l’assurance obligatoire des soins.
 
 <sup>6</sup> L’assureur porte le règlement de placement à la connaissance de l’autorité de surveillance dans les deux ans qui suivent l’entrée en vigueur de la présente ordonnance.
@@ -730,7 +742,13 @@ Avant la date visée à l’al. 4, les assureurs dont les réserves n’atteigne
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2016.
 
-Annexe
+Annexe 1
+
+(art. 30*a*, al. 2)
+
+# Formule du calcul de l’écart-type<sup>[^25]</sup>
+
+Annexe 2
 
 (art. 72)
 
@@ -738,7 +756,7 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-...[^20]
+...[^26]
 
 [^1]: RS 832.12
 [^2]: RS 832.102
@@ -748,15 +766,21 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^6]: RS 951.31
 [^7]: Nouvelle teneur selon l’annexe 1 ch. II 8 de l’O du 6 nov. 2019 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4633).
 [^8]: RS 952.0
-[^9]: RS 832.10
-[^10]: RS 221.229.1
-[^11]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
-[^12]: RS 832.10
+[^9]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
+[^10]: RS 832.10
+[^11]: Introduit par le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
+[^12]: Introduit par le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254).
 [^13]: RS 832.102
-[^14]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
-[^15]: RS 220
-[^16]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
-[^17]: RS 220
+[^14]: RS 221.229.1
+[^15]: Les recommandations peuvent être consultées gratuitement ou obtenues contre paiement auprès des Éditions SKV, Hans-Huber-Strasse 4, 8002 Zurich; www.verlagskv.ch.
+[^16]: Nouvelle teneur selon le ch. I de l’O du 14 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 254):
+[^17]: RS 832.10
 [^18]: RS 832.102
-[^19]: RO 2006 1717
-[^20]: Les mod. peuvent être consultées au RO 2015 5165.
+[^19]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
+[^20]: RS 220
+[^21]: Les recommandations peuvent être obtenues contre paiement auprès des Editions SKV, Hans-Huber-Strasse 4, 8002 Zurich (www.verlagskv.ch).
+[^22]: RS 220
+[^23]: RS 832.102
+[^24]: RO 2006 1717
+[^25]: Conformément à l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), la formule du calcul de l’écart-type n’est pas publiée dans le RO. Elle peut être consultée à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie.
+[^26]: Les mod. peuvent être consultées au RO 2015 5165.
