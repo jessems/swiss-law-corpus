@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210101-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2004-725-20210601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>relative à la Convention de Rotterdam sur la procédure de consen
 
 (Ordonnance PIC, OPICChim)
 
-du 10 novembre 2004 (Etat le 1<sup>er</sup> janvier 2021)
+du 10 novembre 2004 (Etat le 1<sup>er</sup> juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -244,7 +244,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | 4,4’-Diaminodiphénylméthane (MDA) | 101-77-9 | Produit à usage industriel |
 | 4-Aminobiphényle et ses sels | 92-67-1 | Produit à usage industriel |
 | 4-Nitrobiphényle | 92-93-3 | Produit à usage industriel |
-| 5-tert-Butyl-2,4,6-trinitro-m-xylène (Musc-xylène) | 81-15-2 | Produit à usage industriel |
+| 5-tert-Butyl-2,4,6-trinitro-m-xylène (Musc‑xylène) | 81-15-2 | Produit à usage industriel |
 | Acéphate | 30560-19-1 | Pesticide |
 | Acétochlore | 34256-82-1 | Pesticide |
 | Alachlore # | 15972-60-8 | Pesticide |
@@ -386,6 +386,7 @@ Les substances suivies du symbole # sont simultanément des substances ou des co
 | Pentabromodiphényléther C<sub>12</sub>H<sub>5</sub>Br<sub>5</sub>O # | 32534-81-9 | Produit à usage industriel |
 | Pentachlorobenzène | 608-93-5 | Pesticide, produit à usage industriel |
 | Pentachlorophénol et ses sels et composés de pentachlorophénoxy # | 87-86-5 | Pesticide, produit à usage industriel |
+| Acide pentadécafluorooctanoïque,<br>ses sels et ses substances apparentées | 335-67-1<br>et autres | Produit à usage industriel |
 | Sulfonates de perfluorooctane (PFOS) C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X (X = OH, sel métallique [O<sup>–</sup>M<sup>+</sup>], halogénure, amide ou autres dérivés, y compris les polymères) # | 1763-23-1 2795-39-3 et autres | Produit à usage industriel |
 | Perméthrine | 52645-53-1 | Pesticide |
 | Perthane | 72-56-0 | Pesticide |
@@ -523,7 +524,7 @@ Annexe 2
 | Phosphate de tri-2,3-dibromopropyle | 126-72-7 | Produit à usage industriel |
 | Tous les composés du tributylétain, en particulier: |  | Pesticide/Produit à usage industriel** |
 | – l’oxyde de tributylétain– le fluorure de tributylétain– le méthacrylate de tributylétain– le benzoate de tributylétain– le chlorure de tributylétain– le linoléate de tributylétain– le naphténate de tributylétain | 56-35-9 1983-10-4 2155-70-6 4342-36-3 1461-22-9 24124-25-2 85409-17-2 |  |
-| * Seuls les numéros du service des résumés analytiques de chimie des composés parents sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés analytiques de chimie, on pourra se référer au document d’orientation de décision pertinent[^40].** Tous les composés du tributylétain sont inscrits à l’annexe III de la Convention PIC dans <br>la catégorie «pesticide» ainsi que la catégorie «produit à usage industriel». Ces produits chimiques ont d’abord été inscrit à l’annexe III dans la catégorie «pesticide» par la décision RC-4/5 de la Conférence des Parties. L’amendement à l’annexe III est entré en vigueur <br>le 1<sup><sup>er</sup></sup> février 2009. L’annexe III a ensuite été amendée par la décision RC-8/5 de la Conférence des Parties pour inclure tous les composés du tributylétain dans la catégorie «produit à usage industriel», avec l’entrée en vigueur de cet amendement le 15 septembre 2017. |  |  |
+| * Seuls les numéros du service des résumés analytiques de chimie des composés parents sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés analytiques de chimie, on pourra se référer au document d’orientation de décision pertinent[^40].** Tous les composés du tributylétain sont inscrits à l’annexe III de la Convention PIC dans <br>la catégorie «pesticide» ainsi que la catégorie «produit à usage industriel». Ces produits chimiques ont d’abord été inscrit à l’annexe III dans la catégorie «pesticide» par la décision RC-4/5 de la Conférence des Parties. L’amendement à l’annexe III est entré en vigueur <br>le 1<sup>er</sup> février 2009. L’annexe III a ensuite été amendée par la décision RC-8/5 de la Conférence des Parties pour inclure tous les composés du tributylétain dans la catégorie «produit à usage industriel», avec l’entrée en vigueur de cet amendement le 15 septembre 2017. |  |  |
 
 [^1]: RS 813.1
 [^2]: RS 814.01
