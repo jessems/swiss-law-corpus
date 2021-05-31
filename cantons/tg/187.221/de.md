@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.221"
 title: "Anstellungsrichtlinien der Evangelischen Synode des Kantons Thurgau für katechetisch und sozial-diakonisch Tätige der Kirchgemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/201929/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17715"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Anstellungsrichtlinien der Evangelischen Synode des
 Kantons Thurgau für katechetisch und sozial-diakonisch
 Tätige der Kirchgemeinden
-vom 24. November 2003 (Stand 1. Januar 2020)
+vom 24. November 2003 (Stand 1. Juni 2021)
 
 1. Allgemeines
 § 1
@@ -30,29 +30,34 @@ werden von der Kirchenvorsteherschaft angestellt. *
 2 Die Kirchenvorsteherschaft führt die Aufsicht und ist für die fachliche Begleitung
 besorgt.
 3 Die Fachstellen der Landeskirche unterstützen die Kirchenvorsteherschaft dabei. *
+§ 2a *
+Sonderprivatauszug und Selbstverpflichtung
+1 Für alle im Geltungsbereich dieser Anstellungsrichtlinien aufgeführten anzustellenden Personen liegt ein Sonderprivatauszug und eine Selbstverpflichtung gemäss vom
+Kirchenrat vorgegebenem Text vor.
 § 3
 Arbeitsvertrag, Pflichtenheft
 1 Das Dienstverhältnis wird in einem Arbeitsvertrag und einem Pflichtenheft vertraglich geregelt.
-§ 4
-Besoldung
-1 Die Kirchenvorsteherschaft legt die Besoldungen für die von ihr oder von der
-Kirchgemeinde angestellten Mitarbeitenden fest soweit diese nicht von der Synode
-geregelt sind.
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 187.221
+§ 4
 
 Anstellungsrichtlinien der Evangelischen Synode
 
-Die Besoldungsadministration und die Besoldung bei Krankheit oder Unfall,
+Besoldung
+
+Die Kirchenvorsteherschaft legt die Besoldungen für die von ihr oder von der
+Kirchgemeinde angestellten Mitarbeitenden fest soweit diese nicht von der Synode
+geregelt sind.
+2 Die Besoldungsadministration und die Besoldung bei Krankheit oder Unfall,
 Schwangerschaft, Niederkunft und bei Militärdienstleistungen sowie die Vorsorgeversicherung werden gemäss den Bestimmungen der Verordnung der Evangelischen
 Synode des Kantons Thurgau über die Besoldung der ordinierten Amtsträger und
 Amtsträgerinnen in den Kirchgemeinden und des Personals der Evangelischen
 Landeskirche1) geregelt.
-2
+1
 
 § 5
 Vorsorge
@@ -74,9 +79,6 @@ Staatspersonals vom 9. Dezember 20032) zu beachten.
 Spesen, Entschädigungen
 1 Die Kirchenvorsteherschaft legt die Ansätze für Spesen und Entschädigungen fest
 soweit diese nicht von der Synode geregelt sind.
-§ 7
-Weiterbildung, Supervision
-1 Die Mitarbeitenden haben das Recht und die Pflicht, sich regelmässig weiterzubilden. Die Kirchenvorsteherschaft fördert den Besuch der Aus- und Weiterbildung sowie der Supervision durch finanzielle Beiträge. *
 
 1)
 2)
@@ -88,7 +90,14 @@ RB 177.112
 
 Anstellungsrichtlinien der Evangelischen Synode
 
+§ 7
+
 187.221
+
+Weiterbildung, Supervision
+
+Die Mitarbeitenden haben das Recht und die Pflicht, sich regelmässig weiterzubilden. Die Kirchenvorsteherschaft fördert den Besuch der Aus- und Weiterbildung sowie der Supervision durch finanzielle Beiträge. *
+1
 
 2. Anstellungsbedingungen für katechetisch Tätige
 § 8
@@ -117,23 +126,24 @@ werden ohne Verpflichtung zur Kompensation vergütet. *
 § 11
 Ferien
 1 Für den Religionsunterricht gilt die örtliche Ferienregelung der Schule.
-§ 12
-Besoldung *
-1 Die Besoldung wird mit einer Pauschale pro Jahreslektion nach folgenden Ansätzen festgelegt:: *
-1. * Für Unterrichtende auf der Primarstufe
-Fr. 3 100.–
-2. * Für Unterrichtende auf der Sekundarstufe I
-Fr. 3 300.–
-2 Die Pauschale wird um Fr. 200.– reduziert bei Unterrichtenden in Ausbildung oder
-ohne Fachausweis Katechetik. *
 
 3
 
 187.221
+§ 12
 
 Anstellungsrichtlinien der Evangelischen Synode
 
-Die Pauschale wird während der ersten 12 Jahre durch einen Erfahrungszuschlag
+Besoldung *
+
+Die Besoldung wird mit einer Pauschale pro Jahreslektion nach folgenden Ansätzen festgelegt:: *
+1. * Für Unterrichtende auf der Primarstufe
+Fr. 3'100
+2. * Für Unterrichtende auf der Sekundarstufe I
+Fr. 3'300
+2 Die Pauschale wird um Fr. 200 reduziert bei Unterrichtenden in Ausbildung oder
+ohne Fachausweis Katechetik. *
+3 Die Pauschale wird während der ersten 12 Jahre durch einen Erfahrungszuschlag
 mit je 1 % des Anfangslohnes erhöht. Es zählen die Dienstjahre nach der abgeschlossenen Ausbildung. *
 4 Die Beträge sind der Teuerung anzupassen. *
 5 Die Besoldung der Unterrichtenden wird als Pauschale pro Jahreslektion monatlich
@@ -141,7 +151,7 @@ ausbezahlt. *
 6 Einzellektionen bei Stellvertretungen werden mit 1/40 der Jahrespauschale entschädigt. *
 7 In der Jahrespauschale sind der 13. Monatslohn und die Ferienentschädigung enthalten. *
 8 Mit der Pauschale sind Büro- und PC-Nutzungskosten und ähnliches abgegolten. *
-3
+1
 
 § 13
 Aufwand ausserhalb Unterrichtslektionen *
@@ -153,36 +163,31 @@ zum Lehrauftrag und werden nicht separat entschädigt. *
 im Rahmen der folgenden Ansätze zu entschädigen: *
 1.
 Pro Halbtag
-Fr. 150.– bis Fr. 200.–
+Fr. 150 bis Fr. 200
 2.
 Pro Tag
-Fr. 250.– bis Fr. 330.–
+Fr. 250 bis Fr. 330
 § 14
 Spesen *
 1 Arbeitsmittel und Schulmaterial gehen zu Lasten der Kirchgemeinde. Die Anschaffung erfolgt in Absprache mit der ressortverantwortlichen Person und im Rahmen
 des Budgets. *
-2 Fahrspesen für dienstliche Fahrten und allenfalls Wegentschädigung für ausserhalb
+
+4
+
+Anstellungsrichtlinien der Evangelischen Synode
+
+187.221
+
+Fahrspesen für dienstliche Fahrten und allenfalls Wegentschädigung für ausserhalb
 der Kirchgemeinde wohnhafte Katecheten oder Katechetinnen werden gemäss Reglement der Synode über Entschädigungen in der Evangelischen Landeskirche des
 Kantons Thurgau1) entschädigt. *
+2
 
 3. Anstellungsbedingungen für sozial-diakonisch Tätige
 § 15
 Voraussetzungen
 1 Für eine sozial-diakonische Tätigkeit können Männer und Frauen angestellt werden, die über eine entsprechende Ausbildung verfügen.
-1)
-
-4
-
-RB 187.143
-
-Anstellungsrichtlinien der Evangelischen Synode
-
-2
-
-187.221
-
-Über die Anerkennung der Anstellungsfähigkeit entscheidet der Kirchenrat.
-
+2 Über die Anerkennung der Anstellungsfähigkeit entscheidet der Kirchenrat.
 § 16
 Dienstverhältnis
 1 Die Anstellung erfolgt auf unbestimmte Zeit mit einer mindestens dreimonatigen
@@ -206,6 +211,10 @@ Ferien
 Anwendbarkeit
 1 Diese Richtlinien sind ab 1. August 2004 gültig.
 
+1)
+
+RB 187.143
+
 5
 
 187.221
@@ -217,6 +226,7 @@ Element
 Erlass
 § 2 Abs. 1
 § 2 Abs. 3
+§ 2a
 § 5 Abs. 1
 § 5 Abs. 2
 § 5 Abs. 3
@@ -261,6 +271,7 @@ Beschluss
 24.11.2003
 24.11.2014
 24.11.2014
+01.12.2020
 24.11.2014
 24.11.2014
 24.11.2014
@@ -279,6 +290,7 @@ Inkrafttreten
 01.08.2004
 01.08.2015
 01.08.2015
+01.06.2021
 01.08.2015
 01.08.2015
 01.08.2015
@@ -296,6 +308,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -315,6 +328,7 @@ Amtsblatt
 keine Angabe
 16/2015
 16/2015
+18/2021
 16/2015
 16/2015
 16/2015
