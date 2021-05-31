@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/200781/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung über Massnahmen in der
 besonderen Lage zur Bekämpfung der Covid-19-Epidemie
-vom 12. Dezember 2020 (Stand 1. April 2021)
+vom 12. Dezember 2020 (Stand 1. Juni 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -159,43 +159,9 @@ Art. 10*
 
 …
 
-Art. 11
+Art. 11*
 
-Besuche in Spitälern
-
-(2)
-
-Besuche in öffentlichen oder privaten Spitälern (Akutspitäler, psychiatrische Kliniken, Reha-Kliniken) sind verboten. Das Besuchsverbot umfasst sämtliche Räumlichkeiten eines Spitals, einschliesslich Gemeinschaftsräume wie Cafeterien und
-Andachtsräume oder Kapellen.
-1
-
-Die Direktion oder die Betriebsleitung, in psychiatrischen Kliniken die Klinikleitung kann generell oder im Einzelfall Ausnahmen bewilligen, insbesondere für:
-a) Eltern oder andere sehr enge Bezugspersonen von Kindern;
-b) Partnerinnen oder Partner von Gebärenden;
-c) Besucherinnen und Besucher von dementen oder besonders unterstützungsbedürftigen Personen;
-d) Besucherinnen und Besucher von palliativen Patientinnen und Patienten.
-2
-
-7
-
-SR 818.101.
-
-3
-
-313.2
-Für Besuche nach Abs. 2 dieser Bestimmung gelten folgende Einschränkungen:
-a) Besucherinnen und Besucher mit Symptomen einer Covid-19-Erkrankung erhalten keinen Einlass;
-b) Besucherinnen und Besucher geben dem Spital ihre Kontaktdaten an;
-c) je Patientin oder Patient sind zwei Besucherinnen oder Besucher gleichzeitig
-zugelassen, wobei in Mehrbettzimmern höchstens vier Besucherinnen oder
-Besucher gleichzeitig anwesend sein dürfen;
-d) die Besucherinnen und Besucher halten die Schutzmassnahmen, insbesondere
-die Abstandsregeln, ein.
-3
-
-Die Direktion oder die Betriebsleitung, in psychiatrischen Kliniken die Klinikleitung kann weitere Einschränkungen erlassen. Sie kann insbesondere die Dauer der
-Besuche beschränken und die Anzahl Besuche je Tag begrenzen.
-4
+…
 
 Art. 12*
 
@@ -209,12 +175,24 @@ Art. 14
 
 Quarantäne
 
+(2)
+
 Wer positiv auf eine Infektion mit dem Coronavirus getestet wird, benachrichtigt
 unverzüglich alle Personen, mit der sie oder er in den letzten 48 Stunden vor dem
 Test engen Kontakt8 hatte. Hat die positiv getestete Person bereits vor dem Test
 Symptome aufgewiesen, werden die 48 Stunden vom Auftreten der ersten Symptome an zurückgerechnet.
 1
 
+7
+8
+
+SR 818.101.
+Gemäss der Definition auf der Webseite des Bundesamtes für Gesundheit, abrufbar unter
+https://www.bag.admin.ch.
+
+3
+
+313.2
 Die benachrichtigte Person begibt sich unverzüglich für zehn Tage in Quarantäne.
 2
 
@@ -226,13 +204,10 @@ Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden 
 vom 28. September 20129 mit Busse bestraft.
 1
 
-8
 9
 
 4
 
-Gemäss der Definition auf der Webseite des Bundesamtes für Gesundheit, abrufbar unter
-https://www.bag.admin.ch.
 SR 818.101.
 
 313.2
@@ -241,6 +216,7 @@ SR 818.101.
 Bestimmung
 Erlass
 Art. 10
+Art. 11
 Art. 12
 Art. 13
 
@@ -249,27 +225,32 @@ Grunderlass
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 2020-107
 2021-030
+2021-040
 2021-007
 ---
 
 Erlassdatum
 12.12.2020
 30.03.2021
+11.05.2021
 19.01.2021
 12.12.2020
 
 Vollzugsbeginn
 13.12.2020
 01.04.2021
+01.06.2021
 18.01.2021
 18.01.2021
 
 Änderungstyp
 Grunderlass
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -278,6 +259,7 @@ nGS-Fundstelle
 2020-107
 --2021-007
 2021-030
+2021-040
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -285,17 +267,20 @@ Erlassdatum
 12.12.2020
 19.01.2021
 30.03.2021
+11.05.2021
 
 Vollzugsbeginn
 13.12.2020
 18.01.2021
 18.01.2021
 01.04.2021
+01.06.2021
 
 Bestimmung
 Erlass
 Art. 13
 Art. 12
 Art. 10
+Art. 11
 
 5
