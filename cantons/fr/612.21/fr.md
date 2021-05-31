@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "fr"
-version: "2020-08-19"
-source: "https://www.lexfind.ch/tolv/190965/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/207267/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 612.21
 Ordonnance précisant certains montants
 liés aux derniers comptes de l'Etat
-du 01.09.2020 (version entrée en vigueur le 19.08.2020)
+du 15.06.2021 (version entrée en vigueur le 01.06.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 45 et 46 de la Constitution du canton de Fribourg du 16 mai
@@ -23,8 +23,8 @@ Vu l'article 134b de la loi du 6 avril 2001 sur l'exercice des droits politiques
 (LEDP);
 Vu les articles 30, 43 et 44 de la loi du 25 novembre 1994 sur les finances de
 l'Etat (LFE);
-Vu le décret du 19 août 2020 relatif au compte d'Etat du canton de Fribourg
-pour l'année 2019;
+Vu le décret du 19 mai 2021 relatif au compte d'Etat du canton de Fribourg
+pour l'année 2020;
 Considérant:
 Tant la Constitution cantonale que les lois susmentionnées se réfèrent au total
 des dépenses ou des charges des comptes pour déclencher le referendum financier, pour entraîner un vote à la majorité des membres du Grand Conseil
@@ -49,8 +49,9 @@ Les comptes de référence pour le calcul des montants mentionnés à l'article 
 Conseil d'Etat.
 Art. 2
 1
-Sur la base des comptes 2019 de l'Etat de Fribourg adoptés par le Grand
-Conseil le 19 août 2020, les montants déterminants à prendre en considération sont les suivants:
+Sur la base des comptes 2020 de l'Etat de Fribourg adoptés par le Grand
+Conseil le 19 mai 2021, les montants déterminants à prendre en considération
+sont les suivants:
 Bases constitutionnelles et légales
 
 Taux
@@ -63,37 +64,37 @@ Montants
 
 >1%
 
-Total des dépenses * > Fr. 38'708'522
+Total des dépenses * > Fr. 40'705'699
 
 – Referendum financier facultatif
 
 >¼%
 
-Total des dépenses * > Fr. 9'677'130
+Total des dépenses * > Fr.10'176'425
 
 – Dépenses uniques
 
 >⅛%
 
-Total des dépenses * > Fr. 4'838'565
+Total des dépenses * > Fr. 5'088'212
 
 – Dépenses périodiques
 
-> 1/40 % Total des dépenses * > Fr. 967'713
+> 1/40 % Total des dépenses * > Fr. 1'017'642
 
 – Diminution de recettes
 
 >⅛%
 
-Total des dépenses * > Fr. 4'838'565
+Total des dépenses * > Fr. 5'088'212
 
 >½‰
 
-Total des dépenses * > Fr. 1'935'426
+Total des dépenses * > Fr. 2'035'285
 
 >⅛%
 
-Total des dépenses * > Fr. 4'838'565
+Total des dépenses * > Fr. 5'088'212
 
 ♦ Constitution du canton de Fribourg du 16 mai 2004 (art. 45 et
 46)
@@ -125,30 +126,30 @@ Montants
 
 >½%
 
-Total des charges ** > Fr. 18'446'703
+Total des charges ** > Fr. 19'687'176
 
 – Art. 43: compétences financières du Grand Conseil
 • achat et aliénation du patrimoine financier
 
 • autres compétences financières > 0,2 ‰
 
-Total des charges ** > Fr. 737'868
+Total des charges ** > Fr. 787'487
 
 – Art. 44: compétences financières du Conseil d'Etat
 • achat et aliénation du patrimoine financier
 
 ≤½%
 
-Total des charges ** ≤ Fr. 18'446'703
+Total des charges ** ≤ Fr. 19'687'176
 
 • autres compétences financières ≤ 0,2 ‰
 
-Total des charges ** ≤ Fr. 737'868
+Total des charges ** ≤ Fr. 787'487
 
-* Total des charges et dépenses 2019: page 2 du fascicule des comptes de
-l'Etat de Fribourg 2019.
-** Total des charges du compte de résultat 2019: page 2 du fascicule des
-comptes de l'Etat de Fribourg 2019.
+* Total des charges et dépenses 2020: page 2 du fascicule des comptes de
+l'Etat de Fribourg 2020.
+** Total des charges du compte de résultat 2020: page 2 du fascicule des
+comptes de l'Etat de Fribourg 2020.
 
 3
 
@@ -160,7 +161,7 @@ Adoption
 
 Elément touché
 
-01.09.2020
+15.06.2021
 
 Acte
 
@@ -170,17 +171,17 @@ acte de base
 
 Entrée en
 vigueur
-19.08.2020
+01.06.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-19.08.2020
+01.06.2021
 
 Source (ROF depuis 2002)
 
-2020_105
+2021_072
 
 Tableau des modifications – Par article
 Elément touché
@@ -191,8 +192,8 @@ modification
 acte de base
 
 Adoption
-01.09.2020
+15.06.2021
 
 4
 
-2020_105
+2021_072
