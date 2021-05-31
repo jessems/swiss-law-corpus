@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.0"
 title: "Verordnung über die Ausübung der medizinischen Berufe"
 lang: "de"
-version: "2013-09-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.0/versions/1555/show_as_json"
+version: "2021-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.0/versions/3166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13885"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausübung der medizinischen Berufe
 
 (VMB)
 
-vom 21.06.2011 (Stand 01.09.2011)
+vom 21.06.2011 (Stand 01.06.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -88,21 +88,21 @@ als Verordnung:[^3]
 
 <sup>1</sup> Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
 
-<sup>2</sup> Es enthält:
+<sup>2</sup> Es enthält alle Angaben, die für die Prüfung der Bewilligungsvoraussetzungen benötigt werden.\*
 
-- a) Angaben über Ausbildung und Berufserfahrung;
-- b) den Nachweis der Erfüllung der fachlichen Voraussetzungen zur Ausübung des Berufs, insbesondere Diplome, Weiterbildungstitel und Anerkennungsbestätigungen;
-- c) einen aktuellen Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates;
-- d) eine aktuelle Bescheinigung der Aufsichtsbehörde am letzten Arbeitsort oder der letzten Arbeitgeberin oder des letzten Arbeitgebers, dass kein Fehlverhalten aktenkundig ist;
-- e) Unterlagen über eine ausreichende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
 
-<sup>3</sup> Die Vollzugsbehörde kann weitere Unterlagen verlangen, wie Nachweise über eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.
+<sup>3</sup> Die Vollzugsbehörde stellt im Internet Gesuchsformulare zur Verfügung, mit denen die regelmässig benötigten Angaben je Medizinalberuf erfragt werden. Sie kann weitere Unterlagen verlangen, insbesondere Nachweise über eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.\*
 
 ###### Art. 8 Zeitlich begrenzte Tätigkeit
 
 <sup>1</sup> Wer eine ausserkantonale oder ausländische Bewilligung zur Berufsausübung besitzt und den Beruf nach Art. 35 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^6] während höchstens 90 Arbeitstagen je Kalenderjahr im Kanton St.Gallen selbständig auszuüben beabsichtigt, erstattet der Volllzugsbehörde rechtzeitig vor Aufnahme der Tätigkeit schriftlich Meldung.
 
-<sup>2</sup> Der Meldung werden die Unterlagen nach Art. 7 Abs. 2 dieses Erlasses beigelegt.
+<sup>2</sup> …\*
 
 <sup>3</sup> Die Vollzugsbehörde bescheinigt das Vorliegen der Voraussetzungen für die zeitlich begrenzte selbständige Berufsausübung.
 
@@ -279,12 +279,28 @@ nGS 46–90
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–90 | 21.06.2011 | 01.09.2011 |
+| Art. 7, Abs. 2 | geändert | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 7, Abs. 2, a) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 7, Abs. 2, b) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 7, Abs. 2, c) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 7, Abs. 2, d) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 7, Abs. 2, e) | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 7, Abs. 3 | geändert | 2021-042 | 11.05.2021 | 01.06.2021 |
+| Art. 8, Abs. 2 | aufgehoben | 2021-042 | 11.05.2021 | 01.06.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 21.06.2011 | 01.09.2011 | Erlass | Grunderlass | 46–90 |
+| 11.05.2021 | 01.06.2021 | Art. 7, Abs. 2 | geändert | 2021-042 |
+| 11.05.2021 | 01.06.2021 | Art. 7, Abs. 2, a) | aufgehoben | 2021-042 |
+| 11.05.2021 | 01.06.2021 | Art. 7, Abs. 2, b) | aufgehoben | 2021-042 |
+| 11.05.2021 | 01.06.2021 | Art. 7, Abs. 2, c) | aufgehoben | 2021-042 |
+| 11.05.2021 | 01.06.2021 | Art. 7, Abs. 2, d) | aufgehoben | 2021-042 |
+| 11.05.2021 | 01.06.2021 | Art. 7, Abs. 2, e) | aufgehoben | 2021-042 |
+| 11.05.2021 | 01.06.2021 | Art. 7, Abs. 3 | geändert | 2021-042 |
+| 11.05.2021 | 01.06.2021 | Art. 8, Abs. 2 | aufgehoben | 2021-042 |
 
 [^1]: SR 811.11.
 [^2]: sGS 311.1.
