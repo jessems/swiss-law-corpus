@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/201965/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches * (EG
 ZGB)
-vom 28.05.1911 (Stand 01.11.2020)
+vom 28.05.1911 (Stand 01.06.2021)
 
 Der Grosse Rat des Kantons Bern,
 in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetzbuches1),
@@ -1314,14 +1314,22 @@ Die Direktion für Inneres und Justiz ernennt für jedes Grundbuchamt eine gesch
 5
 
 Ernennbar als Grundbuchverwalterin oder Grundbuchverwalter ist, wer über
-ein Anwaltspatent oder das bernische Notariatspatent verfügt. *
-Art. 122a * …
-Art. 123 *
+ein Anwaltspatent, ein bernisches Notariatspatent oder eine gleichwertige juristische Ausbildung verfügt. *
 
 27
 
 211.1
 
+6
+
+Eine Person, die im Kanton Bern den Notariatsberuf ausübt und gleichzeitig
+eine Tätigkeit in der Grundbuchführung wahrnimmt, tritt neben den in Artikel 9
+Absatz 1 VRPG genannten Gründen zusätzlich in den Ausstand, wenn das zu
+beurteilende Geschäft aus dem gleichen Notariatsbüro stammt, in dem sie den
+Notariatsberuf ausübt. Dasselbe gilt für eine Person, die in einem Notariatsbüro
+angestellt ist, ohne den Notariatsberuf auszuüben. *
+Art. 122a * …
+Art. 123 *
 Art. 124
 2.4 Aufsichtsbehörde und Rechtsschutz *
 1
@@ -1355,6 +1363,11 @@ Art. 128
 1
 Der Notar hat die von ihm beurkundeten Geschäfte binnen 30 Tagen nach der
 Beurkundung von Amtes wegen zur Eintragung in das Grundbuch anzumelden.
+
+211.1
+
+28
+
 Art. 129 *
 
 5 Öffentliches Bereinigungsverfahren
@@ -1375,11 +1388,6 @@ schriftlich mitgeteilt.
 4
 
 Gegen die Verfügung der Direktion für Inneres und Justiz kann innert 30 Ta gen Beschwerde beim Regierungsrat geführt werden. *
-
-211.1
-
-28
-
 Art. 130 * 5.2 Durchführung der Bereinigung *
 1
 Die Bereinigung wird durch das zuständige Grundbuchamt durchgeführt. Sie
@@ -1399,15 +1407,21 @@ Art. 131 * 5.3 Bekanntgabe und Einspracheverfahren *
 Das Grundbuchamt eröffnet die Verzeichnisse mit den bleibenden und zu
 löschenden Dienstbarkeiten, Vor- und Anmerkungen durch Verfügung
 a
+b
+c
 
 den Berechtigten aus den zu löschenden Dienstbarkeiten, Vor- und Anmerkungen,
-b
 den Belasteten aus den zu löschenden Dienstbarkeiten, Vor- und Anmerkungen, wenn sie durch die Löschung in schutzwürdigen Interessen
 betroffen sein könnten,
-c
 sämtlichen aus der jeweiligen Dienstbarkeit Betroffenen, wenn im Rahmen der Bereinigung ein Plan im Sinne von Artikel 130 Absatz 3 erstellt
 oder abgeändert worden ist.
+
+29
+
+211.1
+
 2
+
 Gegen die Verfügung kann innert 30 Tagen schriftlich und begründet beim
 Grundbuchamt Einsprache erhoben werden. Das Grundbuchamt kann eine
 Einspracheverhandlung durchführen.
@@ -1424,11 +1438,6 @@ Beschwerde bei der Direktion für Inneres und Justiz erhoben werden. *
 
 Beschwerdeentscheide der Direktion für Inneres und Justiz können innert 30
 Tagen an das Obergericht weitergezogen werden. *
-
-29
-
-211.1
-
 Art. 131b * 5.5 Verfahren
 1
 Die Kosten für die Anordnung der Bereinigung durch die Direktion für Inneres
@@ -1451,14 +1460,18 @@ Eine öffentliche Versteigerung muss wenigstens acht Tage vor ihrer Abhaltung
 
 An der Versteigerung wirken ein Notar als Protokollführer und der örtlich zuständige Betreibungsweibel als Ausrufer mit. Ist dieser verhindert, so bezeichnet der Regierungsstatthalter als Ausrufer eine dazu geeignete Person. *
 3
+4
 
 …*
-
-4
 
 Bei Versteigerungen von Fahrnis, deren Gesamtwert 5000 Franken nicht
 übersteigt, genügt die ortsübliche Bekanntmachung und die Mitwirkung eines
 Betreibungsweibels oder eines Gemeindebeamten.
+
+211.1
+
+30
+
 Art. 133
 2 Andere Versteigerungen
 1
@@ -1478,10 +1491,6 @@ Franken bestraft.
 Art. 135 *
 
 …
-
-211.1
-
-30
 
 Art. 136 * Hinterlegung von Miet- und Pachtzinsen
 1
@@ -1506,6 +1515,11 @@ der Liegenschaft vorgefundenen Gegenstände ein Inventar und organisiert deren R
 Art. 137c * 3. Einlagerung, Verwertung und Entsorgung
 1
 Das Exmissionsgut ist während längstens drei Monaten einzulagern. Offensichtlich wertlose oder verderbliche Gegenstände werden sofort entsorgt.
+
+31
+
+211.1
+
 2
 
 Sofern die Eigentümerin oder der Eigentümer die Gegenstände nicht herausverlangt, können sie nach Ablauf der Frist von drei Monaten verwertet oder entsorgt werden.
@@ -1520,11 +1534,6 @@ für die Verwertung oder Entsorgung gehen zu Lasten der ausgewiesenen Partei. Di
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter erlässt eine
 Schlussabrechnung durch Verfügung. Darin ist insbesondere festzuhalten, welche Kosten die ausgewiesene Partei der ausweisenden Partei zu ersetzen hat.
-
-31
-
-211.1
-
 Art. 137e * 5. Rechtsmittel und Verfahren
 1
 Die Verfügung der Regierungsstatthalterin oder des Regierungsstatthalters
@@ -1552,7 +1561,17 @@ Der Rückgriff richtet sich nach den Artikeln 102 ff. des Personalgesetzes vom
 16. September 2004 (PG)2).
 Art. 138–138a *
 
+1)
+2)
+
+SR 272
+BSG 153.01
+
 …
+
+211.1
+
+32
 
 Art. 139 *
 
@@ -1564,6 +1583,12 @@ Für den ganzen Kanton besteht ein Handelsregisteramt. *
 
 Die Handelsregisterführerin oder der Handelsregisterführer muss über eine
 abgeschlossene juristische Ausbildung oder einen Hochschul- oder Fachhochschulabschluss im Bereich Betriebswirtschaft verfügen. *
+2a
+
+Eine Person, die den Notariatsberuf ausübt und gleichzeitig eine Tätigkeit in
+der Handelsregisterführung wahrnimmt, tritt neben den in Artikel 9 Absatz 1
+VRPG genannten Gründen zusätzlich in den Ausstand, wenn das zu beurteilende Geschäft aus dem gleichen Notariatsbüro stammt, in dem sie den Notariatsberuf ausübt. Dasselbe gilt für eine Person, die in einem Notariatsbüro
+angestellt ist, ohne den Notariatsberuf auszuüben. *
 3
 
 Der Regierungsrat regelt die Organisation des Handelsregisteramtes. Er kann
@@ -1577,17 +1602,11 @@ das Handelsregisteramt. Sie übt die Aufsicht über dessen administrative, organ
 
 Gegen Verfügungen des Handelsregisteramtes kann innert 30 Tagen Beschwerde beim Obergericht geführt werden. *
 6
-1)
-2)
 
 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung. *
-SR 272
-BSG 153.01
 
-211.1
 Art. 140 *
 
-32
 …
 
 Art. 140a * 3 Veröffentlichung der Eintragung eines Gemeinderschaftsvertreters
@@ -1600,6 +1619,10 @@ sind einmal im kantonalen Amtsblatt zu veröffentlichen.
 Art. 141–156 *
 
 …
+
+33
+
+211.1
 
 Art. 157
 Familiengüter
@@ -1634,14 +1657,7 @@ Art. 161
 In gleicher Weise ist bei Forderungen, die ursprünglich kein Grundpfandrecht
 hatten, solches vielmehr erst durch Überbund oder Anweisung erhalten haben,
 innert Jahresfrist vom Inkrafttreten des Zivilgesetzbuches an ein neuer Pfandtitel auf Grundlage des neuen Rechtes auszufertigen.
-1)
-
-BSG 212.225.1
-
-33
 2
-
-211.1
 
 Die Pfandstelle bleibt unverändert.
 
@@ -1658,6 +1674,15 @@ Die alten Pfandtitel sind durch blosse Vormerkung (Art. 961 ZGB) sicherzustellen
 Die Grundbuchverwalterin oder der Grundbuchverwalter hat die Beteiligten
 bei der Vormerkung von Amtes wegen durch besonderes Sendschreiben auf
 diese Vorschriften aufmerksam zu machen. *
+
+1)
+
+BSG 212.225.1
+
+211.1
+
+34
+
 Art. 163
 1.4 Vorbehaltene Pfandrechte
 1
@@ -1686,16 +1711,12 @@ Mit der Einführung des schweizerischen Grundbuches werden gleichgestellt:
 1.
 2.
 
+3.
+
 Dem Schuldbrief des neuen Rechtes: die Pfandobligationen des alten
 Kantonsteils; die «obligations hypothécaires» für Darlehen im neuen
 Kantonsteil; die Pfandbriefe der Hypothekarkasse.
 Der Grundpfandverschreibung des neuen Rechtes: die Titel über vorbehaltene Pfandrechte im alten Kantonsteil, wie Kaufbeilen, Abtretungsbeilen, sowie die Schadlosbriefe; die übrigen «titres hypothécaires» des neuen Kantonsteils.
-
-211.1
-3.
-
-34
-
 Dem gesetzlichen Pfandrecht des Artikels 837 ZGB: im neuen Kantonsteil
 die im Artikel 2103 Ziffern 1, 3 und 4 des französischen Zivilgesetzbuches
 vorgesehenen Vorzugsrechte der Verkäufer, der Miterben und Miteigentümer und der Baumeister, Bauunternehmer, Maurer und anderer Arbeiter.
@@ -1707,6 +1728,11 @@ Hat nach dem Grundpfandtitel des bisherigen Rechtes die Rückzahlung durch
 jährliche Amortisationen stattzufinden, so werden die nachfolgenden Pfandgläubiger als zum Nachrücken berechtigt betrachtet. Sowohl der Gläubiger als
 der Schuldner kann dieses Recht auf das Nachrücken im Sinne des Artikels
 814 ZGB im Grundbuch vormerken lassen.
+
+35
+
+211.1
+
 Art. 167
 
 Grundbuch
@@ -1742,15 +1768,6 @@ Regierungsrat zu bestimmenden Frist zu tun.
 4
 
 Nach Ablauf dieser Frist hat der zuständige Einwohnergemeinderat die Eintragung auf Kosten des Säumigen von Amtes wegen zu veranlassen.
-1)
-
-Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
-Staatsanwaltschaft (GSOG); BSG 161.1
-
-35
-
-211.1
-
 Art. 169
 3 Unzulässige dingliche Rechte
 1
@@ -1758,7 +1775,16 @@ Dingliche Rechte, die nach dem Zivilgesetzbuch nicht mehr begründet werden kön
 Rechte (z. B. Miteigentum oder Grunddienstbarkeit) umzuwandeln und als solche einzutragen oder in zweckdienlicher Weise anzumerken.
 Art. 170 *
 
+1)
+
 …
+
+Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG); BSG 161.1
+
+211.1
+
+36
 
 Art. 171
 5 Ergänzende Bestimmungen *
@@ -1793,6 +1819,16 @@ Art. 175
 
 Ordnung des gerichtlichen Verfahrens4)
 
+Art. 176 *
+
+…
+
+Art. 177
+Aufhebung des kantonalen Zivilrechtes
+1
+Die zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung sind mit
+dem Inkrafttreten dieses Gesetzes aufgehoben, soweit sie nicht darin enthalten
+oder vorbehalten sind und soweit nicht, wo das nicht der Fall ist, das schweizerische Zivilgesetzbuch das kantonale Recht vorbehält.
 1)
 2)
 3)
@@ -1803,18 +1839,10 @@ Jetzt Artikel 59 Absatz 1
 Hinfällig
 Hinfällig
 
+37
+
 211.1
-Art. 176 *
 
-36
-…
-
-Art. 177
-Aufhebung des kantonalen Zivilrechtes
-1
-Die zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung sind mit
-dem Inkrafttreten dieses Gesetzes aufgehoben, soweit sie nicht darin enthalten
-oder vorbehalten sind und soweit nicht, wo das nicht der Fall ist, das schweizerische Zivilgesetzbuch das kantonale Recht vorbehält.
 2
 
 Das gleiche gilt für die im Berner Jura und Laufental geltenden zivilrechtlichen
@@ -1844,18 +1872,15 @@ Verordnungen des Regierungsrates können vom Zeitpunkt der Annahme dieses Gesetz
 A1 Anhänge I und II1)
 Bern, 21. März 1911
 
-1)
-
 Im Namen des Grossen Rates
 Der Präsident: Morgenthaler
 Der Staatsschreiber: Kistler
 
-Der weitgehend überholte Anhang I (Übersicht der wichtigeren das Zivilrecht betreffenden Bestimmungen des kantonalen öffentlichen Rechtes) und der Anhang II (aufgehobene zivilrechtliche Bestimmungen) sind hier weggelassen; sie befinden sich im Band II der GS, Seiten 515 ff.
-
-37
 Vom Bundesrat genehmigt am 4. August 1911.
 
-211.1
+1)
+
+Der weitgehend überholte Anhang I (Übersicht der wichtigeren das Zivilrecht betreffenden Bestimmungen des kantonalen öffentlichen Rechtes) und der Anhang II (aufgehobene zivilrechtliche Bestimmungen) sind hier weggelassen; sie befinden sich im Band II der GS, Seiten 515 ff.
 
 211.1
 
@@ -2240,8 +2265,8 @@ geändert
 geändert
 geändert
 geändert
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -2469,8 +2494,8 @@ geändert
 geändert
 eingefügt
 geändert
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -2719,8 +2744,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -2732,8 +2757,8 @@ geändert
 eingefügt
 geändert
 Titel geändert
-geändert
 Titel geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -3187,8 +3212,8 @@ geändert
 geändert
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 Titel geändert
 eingefügt
@@ -3452,8 +3477,8 @@ eingefügt
 eingefügt
 Titel geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 eingefügt
 
@@ -3898,12 +3923,12 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 Titel geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3916,8 +3941,8 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4131,8 +4156,8 @@ Titel geändert
 geändert
 Titel geändert
 geändert
-geändert
 Titel geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
@@ -4246,9 +4271,9 @@ Inkrafttreten
 05.09.2017
 05.09.2017
 05.09.2017
-02.09.2020
-02.09.2020
-02.09.2020
+12.03.2020
+12.03.2020
+12.03.2020
 02.09.2020
 02.09.2020
 02.09.2020
@@ -4284,9 +4309,9 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
-01.11.2020
-01.11.2020
-01.11.2020
+01.06.2021
+01.06.2021
+01.06.2021
 01.11.2020
 01.11.2020
 01.11.2020
@@ -4331,6 +4356,9 @@ Art. 137d
 Art. 137e
 Art. 137f
 Art. 137g
+Art. 122 Abs. 5
+Art. 122 Abs. 6
+Art. 139 Abs. 2a
 Art. 17 Abs. 2
 Art. 17 Abs. 3
 Art. 17 Abs. 4
@@ -4356,9 +4384,6 @@ Art. 103 Abs. 3
 Art. 121a Abs. 1
 Art. 122 Abs. 2
 Art. 122 Abs. 3
-Art. 122 Abs. 4
-Art. 124 Abs. 1
-Art. 124 Abs. 2
 
 Änderung
 aufgehoben
@@ -4388,6 +4413,9 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -4412,9 +4440,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
 
 17-049
 17-049
@@ -4425,9 +4450,9 @@ geändert
 18-015
 18-015
 18-015
-20-088
-20-088
-20-088
+21-038
+21-038
+21-038
 20-088
 20-088
 20-088
@@ -4466,6 +4491,9 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 211.1
 Inkrafttreten
@@ -4479,8 +4507,14 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
+Art. 122 Abs. 4
+Art. 124 Abs. 1
+Art. 124 Abs. 2
 Art. 129 Abs. 1
 Art. 129 Abs. 4
 Art. 131a Abs. 1
@@ -4503,8 +4537,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
+20-088
+20-088
+20-088
 20-088
 20-088
 20-088
@@ -5131,8 +5171,8 @@ geändert
 geändert
 Titel geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -5364,8 +5404,8 @@ eingefügt
 geändert
 geändert
 eingefügt
-geändert
 Titel geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -6097,8 +6137,8 @@ eingefügt
 eingefügt
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 aufgehoben
 aufgehoben
@@ -6417,6 +6457,8 @@ Art. 122 Abs. 2
 Art. 122 Abs. 3
 Art. 122 Abs. 4
 Art. 122 Abs. 5
+Art. 122 Abs. 5
+Art. 122 Abs. 6
 Art. 122a
 Art. 122a
 Art. 123
@@ -6445,8 +6487,6 @@ Art. 129
 Art. 129
 Art. 129
 Art. 129
-Art. 129
-Art. 129 Abs. 1
 
 58
 Beschluss
@@ -6465,6 +6505,8 @@ Beschluss
 02.09.2020
 02.09.2020
 11.06.2009
+12.03.2020
+12.03.2020
 14.03.1995
 28.03.2006
 14.03.1995
@@ -6493,8 +6535,6 @@ Beschluss
 24.06.1995
 20.11.2002
 14.12.2004
-16.06.2011
-02.09.2020
 
 Inkrafttreten
 01.01.2011
@@ -6512,6 +6552,8 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.01.2010
+01.06.2021
+01.06.2021
 01.01.1997
 01.01.2010
 01.01.1997
@@ -6540,8 +6582,6 @@ Inkrafttreten
 01.01.1996
 01.08.2003
 01.08.2005
-01.01.2012
-01.11.2020
 
 Änderung
 aufgehoben
@@ -6559,6 +6599,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
@@ -6587,8 +6629,6 @@ Titel geändert
 geändert
 geändert
 aufgehoben
-eingefügt
-geändert
 
 BAG-Fundstelle
 09-148 | 10-44
@@ -6606,6 +6646,8 @@ BAG-Fundstelle
 20-088
 20-088
 09-148 | 10-5
+21-038
+21-038
 95-64
 08-134 | 09-90
 95-64
@@ -6634,11 +6676,11 @@ BAG-Fundstelle
 95-109
 03-44
 05-46
-11-116
-20-088
 
 59
 Element
+Art. 129
+Art. 129 Abs. 1
 Art. 129 Abs. 4
 Art. 130
 Art. 130
@@ -6682,11 +6724,11 @@ Art. 139
 Art. 139 Abs. 1
 Art. 139 Abs. 1
 Art. 139 Abs. 1
-Art. 139 Abs. 2
-Art. 139 Abs. 2
 
 211.1
 Beschluss
+16.06.2011
+02.09.2020
 02.09.2020
 24.03.1994
 14.03.1995
@@ -6730,10 +6772,10 @@ Beschluss
 14.03.1995
 28.03.2006
 21.09.2007
-14.03.1995
-28.03.2006
 
 Inkrafttreten
+01.01.2012
+01.11.2020
 01.11.2020
 01.01.1995
 01.01.1997
@@ -6777,10 +6819,10 @@ Inkrafttreten
 01.01.1997
 01.09.2007
 01.12.2007
-01.01.1997
-01.09.2007
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -6821,13 +6863,13 @@ aufgehoben
 geändert
 Titel geändert
 Titel geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 
 BAG-Fundstelle
+11-116
+20-088
 20-088
 94-89
 95-64
@@ -6871,13 +6913,14 @@ BAG-Fundstelle
 95-64
 08-134 | 07-73
 07-101
-95-64
-08-134 | 07-73
 
 211.1
 Element
 Art. 139 Abs. 2
 Art. 139 Abs. 2
+Art. 139 Abs. 2
+Art. 139 Abs. 2
+Art. 139 Abs. 2a
 Art. 139 Abs. 3
 Art. 139 Abs. 3
 Art. 139 Abs. 3
@@ -6918,14 +6961,14 @@ Art. 155
 Art. 156
 Art. 158
 Art. 158
-Art. 159
-Art. 162 Abs. 3
-Art. 167 Abs. 1
 
 60
 Beschluss
+14.03.1995
+28.03.2006
 21.09.2007
 11.06.2009
+12.03.2020
 10.11.1993
 14.03.1995
 28.03.2006
@@ -6966,13 +7009,13 @@ Beschluss
 22.11.1989
 14.03.1995
 11.06.2009
-14.03.1995
-28.03.2006
-02.09.2020
 
 Inkrafttreten
+01.01.1997
+01.09.2007
 01.12.2007
 01.01.2010
+01.06.2021
 01.01.1994
 01.01.1997
 01.09.2007
@@ -7013,15 +7056,15 @@ Inkrafttreten
 01.01.1991
 01.01.1997
 01.01.2010
-01.01.1997
-01.01.2010
-01.11.2020
 
 Änderung
 geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -7060,13 +7103,13 @@ aufgehoben
 aufgehoben
 geändert
 aufgehoben
-aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+95-64
+08-134 | 07-73
 07-101
 09-148 | 10-5
+21-038
 1993 d 696 | f 714
 95-64
 08-134 | 07-73
@@ -7107,12 +7150,12 @@ BAG-Fundstelle
 1990 d 38 | f 40
 95-64
 09-148 | 10-5
-95-64
-08-134 | 09-90
-20-088
 
 61
 Element
+Art. 159
+Art. 162 Abs. 3
+Art. 167 Abs. 1
 Art. 167 Abs. 3
 Art. 167 Abs. 3
 Art. 167 Abs. 3
@@ -7126,6 +7169,9 @@ Art. 177 Abs. 2
 
 211.1
 Beschluss
+14.03.1995
+28.03.2006
+02.09.2020
 07.06.1970
 10.11.1993
 02.09.2020
@@ -7138,6 +7184,9 @@ Beschluss
 21.06.1978
 
 Inkrafttreten
+01.01.1997
+01.01.2010
+01.11.2020
 01.01.1971
 01.01.1994
 01.11.2020
@@ -7150,6 +7199,9 @@ Inkrafttreten
 01.01.1979
 
 Änderung
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -7162,6 +7214,9 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+95-64
+08-134 | 09-90
+20-088
 1970 d 207 | f 218
 1993 d 696 | f 714
 20-088
