@@ -4,8 +4,8 @@ sr: "414.131.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/728"
 title: "Ordonnance de l'EPFZ du 14 novembre 2017 concernant les limitations d'admission dans la filière préparant au bachelor en médecine humaine à l'EPFZ (Ordonnance sur les limitations d'admission en médecine à l'EPFZ)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-728-20180101-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/728/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-728-20210601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,9 +15,9 @@ Ordonnance de l’EPFZ <br>concernant les limitations d’admission dans la fili
 
 (Ordonnance sur les limitations d’admission en médecine à l’EPFZ)
 
-du 14 novembre 2017 (Etat le 1<sup>er</sup> janvier 2018)
+du 14 novembre 2017 (Etat le 1<sup>er</sup> juin 2021)
 
-La Direction de l’Ecole polytechnique fédérale de Zurich (Direction de l’école),
+La Direction de l’École polytechnique fédérale de Zurich (Direction de l’école),
 
 vu l’art. 16*a*, al. 5, de la loi du 4 octobre 1991 sur les EPF[^1],<br>vu l’arrêté du Conseil des EPF des 7 et 8 décembre 2016 sur la limitation de l’admission des étudiants au bachelor de médecine humaine de l’ETH Zurich[^2],
 
@@ -31,46 +31,44 @@ Sauf dispositions particulières de la présente ordonnance, l’ordonnance d’
 
 # Section 2 Conditions générales d’admission et obstacles généraux à l’admission
 
-###### Art. 2 Principes applicables à l’admission des candidats étrangers
+###### Art. 2[^4] Principes applicables à l’admission des candidats étrangers
 
 <sup>1</sup>
 
 Les candidats étrangers sont admis dans la filière préparant au bachelor en médecine humaine et par conséquent au test d’aptitudes visé à l’art. 8 s’ils appartiennent à l’une des catégories suivantes:
 
-- a. ressortissants de la Principauté de Liechtenstein;
-- b. étrangers établis en Suisse ou dans la Principauté de Liechtenstein;
+- a. ressortissants du Liechtenstein;
+- b. personnes établies en Suisse ou au Liechtenstein;
 - c.
-  étrangers domiciliés en Suisse:
-  - 1. dont les parents sont établis en Suisse,
-  - 2. qui sont mariés avec un ressortissant suisse,
-  - 3. dont le conjoint est établi en Suisse depuis au moins cinq ans ou en possession d’un permis de travail suisse depuis au moins cinq ans,
-  - 4. titulaires d’un permis de travail suisse depuis au moins cinq ans,
-  - 5. dont les parents disposent d’un permis de travail suisse depuis au moins cinq ans,
-  - 6. titulaires d’un des diplômes mentionnés à l’art. 23, al. 1, let. a à b<sup>bis</sup> de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^4];
-- d. ressortissants des Etats membres de l’Union européenne, de l’Islande et de la Norvège qui disposent en Suisse d’une autorisation de séjour UE/AELE avec la mention «activité lucrative» et qui peuvent prouver qu’ils ont exercé pendant au moins un an une activité dans une profession médicale au sens de l’art. 2 de la loi du 23 juin 2006 sur les professions médicales[^5];
-- e. enfants, quelle que soit leur nationalité, de ressortissants des Etats membres de l’Union européenne, de l’Islande, de la Norvège et du Liechtenstein, s’ils disposent en Suisse d’une autorisation de séjour en tant que membre de la famille d’un citoyen UE/AELE;
-- f. enfants dont les parents jouissent du statut diplomatique en Suisse;
-- g. réfugiés reconnus par la Suisse.
+  personnes ayant leur domicile civil en Suisse:
+  - 1. qui sont mariées ou en partenariat enregistré avec un ressortissant suisse,
+  - 2.
+    dont le conjoint ou partenaire enregistré:
+    - – est établi en Suisse, ou
+    - – est domicilié en Suisse depuis au moins cinq ans et dispose depuis au moins cinq ans sans interruption d’une autorisation de séjour portant la mention «activité lucrative» comme motif principal du séjour,
+  - 3. qui disposent depuis au moins cinq ans sans interruption d’une autorisation de séjour en Suisse portant la mention «activité lucrative» comme motif principal du séjour, ou
+  - 4. qui sont titulaires d’un des diplômes mentionnés à l’art. 23, al. 1, let. a à b<sup>bis</sup>, de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^5];
+- d.
+  personnes ayant leur domicile civil en Suisse depuis au moins deux ans et dont les parents:
+  - 1. sont établis en Suisse, ou
+  - 2. sont domiciliés en Suisse depuis au moins cinq ans et disposent depuis au moins cinq ans sans interruption d’une autorisation de séjour portant la mention «activité lucrative» comme motif principal du séjour;
+- e. ressortissants des États membres de l’Union européenne, de l’Islande et de la Norvège qui disposent d’une autorisation de séjour UE/AELE en Suisse portant la mention «activité lucrative» et qui peuvent prouver qu’ils ont exercé pendant au moins un an une activité dans une profession médicale au sens de l’art. 2 de la loi du 23 juin 2006 sur les professions médicales[^6];
+- f. enfants, quelle que soit leur nationalité, de ressortissants des États membres de l’Union européenne, de l’Islande, de la Norvège et du Liechtenstein, s’ils disposent d’une autorisation de séjour en Suisse portant la mention «regroupement familial» en tant que membre de la famille d’un citoyen de l’UE/AELE;
+- g. enfants dont les parents jouissent du statut diplomatique en Suisse et qui disposent d’une carte de légitimation du Département fédéral des affaires étrangères de type B, C ou D à bande bleue;
+- h. réfugiés reconnus par la Suisse.
 
-<sup>2</sup> Les candidats étrangers mentionnés à l’al. 1, let. a à f, doivent disposer des documents sur leur statut de séjour et leur nationalité qui leur permettent d’avoir accès aux études de médecine au plus tard le dernier jour du délai d’inscription fixé pour ces études[^6] par la Conférence des recteurs des hautes écoles suisses.
-
-<sup>3</sup>
-
-Les réfugiés mentionnés à l’al. 1, let. g, qui veulent être admis en médecine doivent:
-
-- a. avoir déposé une demande d’asile en Suisse au plus tard le dernier jour du délai d’inscription pour les études de médecine[^7] fixé par la Conférence des recteurs des hautes écoles suisses;
-- b. en cas d’attribution d’une place d’études à l’EPFZ, avoir été reconnus comme réfugiés au plus tard le vendredi de la deuxième semaine du premier semestre[^8].
+<sup>2</sup> Les documents visés à l’al. 1 qui attestent le statut légal permettant d’avoir accès aux études de médecine doivent être fournis au plus tard le dernier jour du délai d’inscription fixé pour ces études (art. 6, al. 1). Les durées minimales précisées à l’al. 1, let. c, d ou e doivent en outre avoir été atteintes avant la date en question.
 
 ###### Art. 3 Diplômes nécessaires
 
-Ne peuvent s’inscrire aux études de médecine et par conséquent être admis au test d’aptitudes visé à l’art. 8 que les candidats titulaires d’un des diplômes suivants:
+Ne peuvent être admis dans la filière préparant au bachelor en médecine humaine que les candidats titulaires d’un des diplômes suivants:[^7]
 
-- a. diplôme suisse au sens de l’art. 23, al. 1, let. a à d et f de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^9];
+- a. diplôme suisse au sens de l’art. 23, al. 1, let. a à d et f de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^8];
 - b. certificat de fin d’études étranger qui permet l’admission sans examen aux études préparant au bachelor à l’EPFZ conformément aux art. 24 et 25 de l’ordonnance d’admission à l’EPFZ, le cas échéant en lien avec le certificat d’examen réduit permettant l’admission à l’EPFZ conformément à l’art. 28 de l’ordonnance d’admission à l’EPFZ.
 
 ###### Art. 4 Obstacle à l’admission: examen d’admission
 
-Ne sont pas admises dans la filière préparant au bachelor en médecine humaine les personnes dont l’admission aux études préparant au bachelor à l’EPFZ est soumise à l’une des conditions suivantes:
+Ne sont pas autorisées à se soumettre au test d’aptitudes visé à l’art. 8 et ne sont par conséquent pas admises dans la filière préparant au bachelor en médecine humaine les personnes dont l’admission aux études préparant au bachelor à l’EPFZ est soumise à l’une des conditions suivantes:[^9]
 
 - a. avoir réussi l’examen complet conformément à l’art. 29 de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^10];
 - b. avoir réussi l’examen réduit, alors que tel n’a pas été le cas de ces personnes jusqu’au dernier jour du délai d’inscription pour les études de médecine[^11] fixé par la Conférence des recteurs des hautes écoles suisses.
@@ -87,13 +85,7 @@ Ne sont pas admises dans la filière préparant au bachelor en médecine humaine
 
 <sup>2</sup> Les inscriptions qui n’ont pas été déposées sous la forme ou dans le délai requis ne sont pas prises en considération.
 
-###### Art. 7 Dépôt des diplômes
-
-<sup>1</sup> Les diplômes suisses doivent être déposés au plus tard jusqu’au vendredi de la deuxième semaine du premier semestre[^13].
-
-<sup>2</sup> Les certificats de fin d’études étrangers doivent être déposés – le cas échéant avec le certificat d’examen réduit permettant l’admission à l’EPFZ – au plus tard le dernier jour du délai d’inscription pour les études de médecine[^14] fixé par la Conférence des recteurs des hautes écoles suisses.
-
-<sup>3</sup> L’éventuelle preuve de connaissances suffisantes en allemand doit être présentée au plus tard le vendredi précédant le début du premier semestre[^15].
+###### Art. 7[^13]
 
 ###### Art. 8 Obligation de participer au test d’aptitudes
 
@@ -101,11 +93,11 @@ Toute personne qui s’est inscrite dans la filière préparant au bachelor en m
 
 ###### Art. 9 Organisation et déroulement du test d’aptitudes
 
-L’organisation et le déroulement du test d’aptitudes sont régis par la procédure fixée par la Conférence des recteurs des hautes écoles suisses[^16].
+L’organisation et le déroulement du test d’aptitudes sont régis par la procédure fixée par la Conférence des recteurs des hautes écoles suisses[^14].
 
 ###### Art. 10 Taxe perçue pour le test d’aptitudes
 
-<sup>1</sup> Une taxe est perçue pour le test d’aptitudes conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^17].
+<sup>1</sup> Une taxe est perçue pour le test d’aptitudes conformément à l’ordonnance du 31 mai 1995 sur les taxes du domaine des EPF[^15].
 
 <sup>2</sup> Toute personne qui ne paie pas sa taxe jusqu’au délai fixé n’est pas admise à passer le test d’aptitudes. Son inscription est considérée comme retirée.
 
@@ -159,13 +151,13 @@ Une réadmission dans la filière préparant au bachelor en médecine humaine à
 - a. avoir réussi l’examen de base dans la filière préparant au bachelor en médecine humaine;
 - b. une place d’études est disponible;
 - c. il n’y a pas eu d’exclusion au sens de l’art. 5;
-- d. les conditions des autres dispositions pertinentes de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^18] sont remplies.
+- d. les conditions des autres dispositions pertinentes de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^16] sont remplies.
 
 ###### Art. 17 Changement de filière
 
 <sup>1</sup> L’étudiant qui veut passer d’une filière d’études de l’EPFZ à la filière préparant au bachelor en médecine humaine doit se soumettre à la procédure d’admission prévue dans la présente ordonnance. Les art. 2 à 5 sont également applicables.
 
-<sup>2</sup> Le passage de la filière préparant au bachelor en médecine humaine à une autre filière d’études de l’EPFZ est régi par les dispositions pertinentes de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^19].
+<sup>2</sup> Le passage de la filière préparant au bachelor en médecine humaine à une autre filière d’études de l’EPFZ est régi par les dispositions pertinentes de l’ordonnance d’admission à l’EPFZ du 30 novembre 2010[^17].
 
 ###### Art. 18 Changement de haute école
 
@@ -175,7 +167,7 @@ L’étudiant qui veut passer d’une autre haute école à la filière de l’E
 
 ###### Art. 19
 
-<sup>1</sup> Les titulaires d’un diplôme de bachelor en médecine de l’EPFZ ont l’assurance d’obtenir une place d’études en master de médecine humaine dans une université avec laquelle l’EPFZ a conclu un accord de partenariat[^20]. Ils ne sauraient prétendre à l’octroi d’une place d’études dans une université déterminée.
+<sup>1</sup> Les titulaires d’un diplôme de bachelor en médecine de l’EPFZ ont l’assurance d’obtenir une place d’études en master de médecine humaine dans une université avec laquelle l’EPFZ a conclu un accord de partenariat[^18]. Ils ne sauraient prétendre à l’octroi d’une place d’études dans une université déterminée.
 
 <sup>2</sup> Les modalités de la demande d’admission aux études préparant au master en médecine humaine et la procédure d’attribution d’une place d’études sont fixées dans le règlement d’études de la filière préparant au bachelor en médecine humaine.
 
@@ -183,7 +175,7 @@ L’étudiant qui veut passer d’une autre haute école à la filière de l’E
 
 ###### Art. 20 Abrogation d’un autre acte
 
-L’ordonnance du 1<sup>er</sup> novembre 2016 sur la limitation de l’admission en médecine à l’EPFZ[^21] est abrogée.
+L’ordonnance du 1<sup>er</sup> novembre 2016 sur la limitation de l’admission en médecine à l’EPFZ[^19] est abrogée.
 
 ###### Art. 21 Entrée en vigueur et durée de validité
 
@@ -192,21 +184,19 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018 et a eff
 [^1]: RS 414.110
 [^2]: FF 2017 134
 [^3]: RS 414.131.52
-[^4]: RS 414.131.52
-[^5]: RS 811.11
-[^6]: www.swissuniversities.ch > Services > Inscription aux études de médecine
-[^7]: www.swissuniversities.ch > Services > Inscription aux études de médecine
-[^8]: La deuxième semaine du premier semestre correspond à la semaine 39 du calendrier.
-[^9]: RS 414.131.52
+[^4]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’école du 15 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 237).
+[^5]: RS 414.131.52
+[^6]: RS 811.11
+[^7]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’école du 15 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 237).
+[^8]: RS 414.131.52
+[^9]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’école du 15 avr. 2021, en vigueur depuis le 1er juin 2021 (RO 2021 237).
 [^10]: RS 414.131.52
 [^11]: www.swissuniversities.ch > Services > Inscription aux études de médecine
 [^12]: www.swissuniversities.ch > Services > Inscription aux études de médecine
-[^13]: La deuxième semaine du premier semestre correspond à la semaine 39 du calendrier.
+[^13]: Abrogé par le ch. I de l’O de la Direction de l’école du 15 avr. 2021, avec effet au 1er juin 2021 (RO 2021 237).
 [^14]: www.swissuniversities.ch > Services > Inscription aux études de médecine
-[^15]: Il s’agit du vendredi de la semaine 37 du calendrier.
-[^16]: www.swissuniversities.ch > Services > Inscription aux études de médecine
-[^17]: RS 414.131.7
-[^18]: RS 414.131.52
-[^19]: RS 414.131.52
-[^20]: www.hest.ethz.ch > Studium > Humanmedizin > Master
-[^21]: Non publiée au RO.
+[^15]: RS 414.131.7
+[^16]: RS 414.131.52
+[^17]: RS 414.131.52
+[^18]: www.hest.ethz.ch > Studium > Humanmedizin > Master
+[^19]: Non publiée au RO.
