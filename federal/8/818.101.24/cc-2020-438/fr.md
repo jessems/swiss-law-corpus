@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210531/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210531-fr-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210601/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 31 mai 2021)
+du 19 juin 2020 (Etat le 1<sup>er</sup> juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -754,8 +754,8 @@ Annexe 6
   - g. pour les personnes domiciliées en Suisse qui travaillent ou suivent une formation à l’étranger, à condition qu’elles aient l’obligation, à l’entrée dans le pays étranger, de présenter un résultat négatif à un test de biologie moléculaire pour le SARS-CoV-2 et que les coûts ne soient pas pris en charge autrement;
   - h.
     après un résultat positif d’un:
-    - – test rapide SARS-CoV-2 avec application par un professionnel conformément au ch. 1.4.1, let. d et j, 2.1 ou 3.1, que le test ait été effectué avec un test rapide SARS-CoV-2 selon le «standard diagnostic» ou selon le «standard screening»,
-    - – autotest SARS-CoV-2 conformément au ch. 3.3;
+    - – test rapide SARS-CoV-2 avec application par un professionnel, que le test ait été effectué avec un test rapide SARS-CoV-2 selon le «standard diagnostic» ou selon le «standard screening»,
+    - – autotest SARS-CoV-2;
   - i. après un résultat positif d’une analyse poolée de biologie moléculaire conformément au ch. 1.2, 2.2 ou 3.2;
   - j. pour un contrôle et une enquête d’entourage ordonnés par un médecin.
 - 1.1.2
@@ -976,7 +976,8 @@ Annexe 6
   La Confédération prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» et selon le «standard screening» uniquement dans les cas suivants:
   - a. en cas de tests ciblés et répétitifs dans les écoles, les universités et les établissements de formation en vue de prévenir et de détecter les foyers, pour autant que le service cantonal compétent le prévoie et présente un projet à lʼOFSP;
   - b. dans des situations à fort risque de transmission, pour autant que le service cantonal compétent le prévoie et présente un projet à l’OFSP;
-  - c. dans le cadre des tests limités dans le temps, dans l’environnement des foyers dʼinfection incontrôlés, pour autant que le service cantonal compétent le prévoie.
+  - c. dans le cadre des tests limités dans le temps, dans l’environnement des foyers dʼinfection incontrôlés, pour autant que le service cantonal compétent le prévoie;
+  - d. en cas de tests effectués avant et pendant les camps sur les participants et les accompagnants, pour autant que le service cantonal compétent présente un projet à l’OFSP.
 - 2.1.2
   Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - a.
@@ -1005,7 +1006,8 @@ Annexe 6
   La Confédération prend en charge les coûts des analyses poolées de biologie moléculaire pour le SARS-CoV-2 uniquement dans les cas suivants:
   - a. en cas de tests ciblés et répétitifs dans les écoles, les universités et les établissements de formation en vue de prévenir et de détecter les foyers, pour autant que le service cantonal compétent le prévoie et présente un projet à lʼOFSP;
   - b. dans des situations à fort risque de transmission, pour autant que le service cantonal compétent le prévoie et présente un projet à l’OFSP;
-  - c. dans le cadre des tests limités dans le temps, dans l’environnement des foyers dʼinfection incontrôlés, pour autant que le service cantonal compétent le prévoie.
+  - c. dans le cadre des tests limités dans le temps, dans l’environnement des foyers dʼinfection incontrôlés, pour autant que le service cantonal compétent le prévoie;
+  - d. en cas de tests effectués avant et pendant les camps sur les participants et les accompagnants, pour autant que le service cantonal compétent présente un projet à l’OFSP.
 - 2.2.2
   Elle prend en charge les coûts uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
   - a.
@@ -1047,7 +1049,7 @@ Annexe 6
 
 | Prestation | Montant maximal |
 |---|---|
-| Pour la réalisation à l’école obligatoire et au niveau secondaire II, par création de pool | 18,50 francs |
+| Pour la réalisation à l’école obligatoire et au niveau secondaire II ainsi que dans des camps, par création de pool | 18,50 francs |
 
 ## 3 Tarif de base pour les dépistages ciblés et répétitifs
 
@@ -1057,7 +1059,8 @@ Annexe 6
   La Confédération prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic» uniquement dans les cas suivants:
   - a. lors de tests ciblés et répétitifs dans des hôpitaux, des maisons pour personnes âgées, des établissements médicaux-sociaux ainsi que d’autres institutions médico-sociales qui admettent des personnes en vue de traitements ou de soins, de mesures de réadaptation ou de réadaptation socioprofessionnelle ou d’occupation;
   - b. lors de tests ciblés et répétitifs dans des entreprises et des associations, dans la mesure où le service cantonal compétent présente un projet à l’OFSP.
-  - c. lorsqu’une personne-contact est en quarantaine et qu’un dépistage ciblé et répétitif est effectué au moins une fois par semaine dans l’entreprise dans laquelle travaille la personne-contact.
+  - c. lorsqu’une personne-contact est en quarantaine et qu’un dépistage ciblé et répétitif est effectué au moins une fois par semaine dans l’entreprise dans laquelle travaille la personne-contact;
+  - d. lors de manifestations dont l’accès est restreint en vertu de l’art. 15 de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^94] ou en vertu de l’art. 6*b*<sup>quater</sup> de l’ordonnance COVID-19 du 19 juin 2020 situation particulière dans la version de la modification du 26 mai 2021[^95].
 - 3.1.2 En outre, elle prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon le «standard screening» dans les cas visés au ch. 3.1.1, let. b.
 - 3.1.3
   Elle prend en charge les coûts pour les tests rapides SARS-CoV-2 avec application par un professionnel selon les ch. 3.1.1 et 3.1.2 uniquement si les prestations sont fournies par les fournisseurs de prestations suivants:
@@ -1318,3 +1321,5 @@ Selon l’état actuel de la science, seules certaines catégories d’adultes s
 [^91]: RS 831.20
 [^92]: RS 832.102
 [^93]: La liste SAS des laboratoires de diagnostic qui sont accrédités en Suisse et qui ont de l’expérience dans le séquençage d’échantillons microbiologiques est disponible à l’adresse www.sas.admin.ch.
+[^94]: RS 818.101.26
+[^95]: RO 2021 297

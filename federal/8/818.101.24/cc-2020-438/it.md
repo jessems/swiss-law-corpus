@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210531/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210531-it-xml-1.xml"
+version: "2021-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 31 maggio 2021) (Stato 31 maggio 2021)
+del 19 giugno 2020 (Stato 1° giugno 2021) (Stato 1° giugno 2021)
 
 Il Consiglio federale svizzero,
 
@@ -696,9 +696,9 @@ Allegato 6
   - f. per le persone domiciliate all’estero che lavorano o seguono una formazione in Svizzera, se per entrare nello Stato estero di residenza è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
   - g. per le persone domiciliate in Svizzera che lavorano o seguono una formazione all’estero, se per entrare nello Stato estero è richiesto il risultato negativo di un’analisi di biologia molecolare per il SARS-CoV-2 e i costi non sono assunti in altro modo;
   - h.
-    dopo il risultato positivo di un:
-    - – test rapido SARS-CoV-2 per uso professionale secondo i numeri 1.4.1 lettere d e h, 2.1 o 3.1, indipendentemente dal fatto che il test sia stato eseguito con un test rapido SARS-CoV-2 secondo lo standard diagnostico o lo standard di screening, oppure
-    - – test autodiagnostico SARS-CoV-2 secondo il numero 3.3;
+    dopo il risultato positivo:
+    - – di un test rapido SARS-CoV-2 per uso professionale, indipendentemente dal fatto che il test sia stato eseguito con un test rapido SARS-CoV-2 secondo lo standard diagnostico o lo standard di screening,
+    - – di un test autodiagnostico SARS-CoV-2;
   - i. dopo un risultato positivo di un’analisi di biologia molecolare aggregata secondo i numeri 1.2, 2.2 o 3.2;
   - j. nell’ambito dello studio e del controllo di un focolaio su ordine di un medico.
 - 1.1.2
@@ -922,7 +922,8 @@ Allegato 6
   La Confederazione assume le spese per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico e lo standard di screening solo nei seguenti casi:
   - a. per test mirati e ripetuti nelle scuole, nelle università e negli istituti di formazione ai fini della prevenzione e del rilevamento precoce dei focolai, se il servizio cantonale competente lo prevede e presenta all’UFSP una strategia;
   - b. in situazioni con una probabilità di trasmissione molto elevata, se il servizio cantonale competente lo prevede e presenta all’UFSP una strategia;
-  - c. per test limitati nel tempo nel contesto di focolai di infezione incontrollati, se previsto dal servizio cantonale competente.
+  - c. per test limitati nel tempo nel contesto di focolai di infezione incontrollati, se previsto dal servizio cantonale competente;
+  - d. per test prima e durante i campi, per i partecipanti e gli accompagnatori, se il servizio cantonale competente presenta una strategia all’UFSP.
 - 2.1.2
   Assume le spese soltanto se le prestazioni per il prelievo del campione sono fornite:
   - a.
@@ -951,7 +952,8 @@ Allegato 6
   La Confederazione assume le spese per le analisi di biologia molecolare aggregate per il SARS-CoV-2 solo nei seguenti casi:
   - a. per test mirati e ripetuti nelle scuole, nelle università e negli istituti di formazione ai fini della prevenzione e del rilevamento precoce dei focolai, se il servizio cantonale competente lo prevede e presenta all’UFSP una strategia;
   - b. in situazioni con una probabilità di trasmissione molto elevata, se il servizio cantonale competente lo prevede e presenta all’UFSP una strategia;
-  - c. per test limitati nel tempo nel contesto di focolai di infezione incontrollati, se previsto dal servizio cantonale competente.
+  - c. per test limitati nel tempo nel contesto di focolai di infezione incontrollati, se previsto dal servizio cantonale competente;
+  - d. per test prima e durante i campi, per i partecipanti e gli accompagnatori, se il servizio cantonale competente presenta una strategia all’UFSP.
 - 2.2.2
   Assume le spese soltanto se le prestazioni sono fornite dai seguenti fornitori di prestazioni:
   - a.
@@ -993,7 +995,7 @@ Allegato 6
 
 | Prestazione | Importo massimo |
 |---|---|
-| Esecuzione nell’ambito della scuola dell’obbligo e del livello secondario II, per ogni campione aggregato formato | 18.50 fr. |
+| Per l’esecuzione nell’ambito della scuola dell’obbligo, del livello secondario II e dei campi, per ogni campione aggregato | 18.50 Fr. |
 
 ## 3 Tariffe di base per i test mirati e ripetuti
 
@@ -1003,7 +1005,8 @@ Allegato 6
   La Confederazione assume le spese per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard diagnostico solo nei seguenti casi:
   - a. per test mirati e ripetuti in ospedali, case di riposo e di cura nonché in istituti medico-sociali che accolgono persone a fini di trattamento, assistenza, riabilitazione o esercizio di una riabilitazione o occupazione professionale e sociale;
   - b. per test mirati e ripetuti in aziende e associazioni, se il servizio cantonale competente presenta una strategia all’UFSP;
-  - c. per un contatto in quarantena, se nell’azienda in cui lavora sono eseguiti test mirati e ripetuti con almeno un test alla settimana.
+  - c. per un contatto in quarantena, se nell’azienda in cui lavora sono eseguiti test mirati e ripetuti con almeno un test alla settimana;
+  - d. in occasione di manifestazioni con limitazione d’accesso secondo l’articolo 15 dell’ordinanza COVID-19 situazione particolare del 23 giugno 2021[^93] o dell’articolo 6*b*<sup>quater</sup> dell’ordinanza COVID-19 situazione particolare del 19 giugno 2020 nella versione modificata il 26 maggio 2021[^94].
 - 3.1.2 Assume inoltre le spese per i test rapidi SARS-CoV-2 per uso professionale secondo lo standard di screening nei casi di cui al numero 3.1.1 lettera b.
 - 3.1.3
   Assume le spese per i test rapidi SARS-CoV-2 per uso professionale secondo i numeri 3.1.1 e 3.1.2 soltanto se le prestazioni sono fornite:
@@ -1263,3 +1266,5 @@ Secondo lo stato attuale delle conoscenze scientifiche, si presume un rischio pa
 [^90]: RS 832.102
 [^91]: RS 831.20
 [^92]: L’elenco del SAS dei laboratori di diagnostica accreditati in Svizzera con esperienza nel sequenziamento di campioni microbiologici è consultabile su www.sas.admin.ch.
+[^93]: RS 818.101.26
+[^94]: RU 2021 297
