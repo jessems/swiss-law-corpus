@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "270.000"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2019-05-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/270.000/versions/1687/show_as_json"
+version: "2021-06-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/270.000/versions/1922/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1284"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-vom 25.04.2010 (Stand 01.05.2019)
+vom 25.04.2010 (Stand 01.06.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -44,14 +44,12 @@ beschliesst:
 <sup>1</sup> Der Bezirksgerichtspräsident entscheidet erstinstanzlich:
 
 - 1. \* im summarischen Verfahren (Art. 248 ff. und Art. 335 ff. ZPO);
-- 2. im vereinfachten Verfahren (Art. 243 ff. ZPO) in folgenden Fällen:
-  -  Art. 243 Abs. 1 ZPO, soweit die Streitigkeit ein Arbeitsverhältnis betrifft;
-  -  Art. 243 Abs. 2 lit. b und c ZPO;
-- 3. bei Scheidungen auf gemeinsames Begehren.
+- 2. \* im vereinfachten Verfahren (Art. 243 ff. ZPO);
+  -  …
+  -  …
+- 3. \* bei Scheidungen auf gemeinsames Begehren (Art. 111 f. ZGB).
 
-###### Art. 5 \* b) Kommission \*
-
-<sup>1</sup> Die bezirksgerichtliche Kommission in Zivilsachen entscheidet erstinstanzlich im vereinfachten Verfahren (Art. 243 ff. ZPO), soweit nicht der Bezirksgerichtspräsident zuständig ist.
+###### Art. 5 \* … \*
 
 ###### Art. 6 c) Gesamtgericht \*
 
@@ -93,6 +91,10 @@ beschliesst:
 - 3. des Bezirksgerichtspräsidenten der Kantonsgerichtspräsident;
 - 4. des Kantongerichtspräsidenten dessen Stellvertreter.
 
+###### Art. 10a \* Zuständige Behörde für die Vollstreckungshilfe
+
+<sup>1</sup> Die mit der Vollstreckung betraute Person kann die Hilfe der Kantonspolizei in Anspruch nehmen (Art. 343 Abs. 3 ZPO).
+
 ###### Art. 11 Inkrafttreten
 
 <sup>1</sup> Das Gesetz tritt nach Annahme durch die Landsgemeinde auf den gleichen Zeitpunkt wie die Zivilprozessordnung[^2] in Kraft.
@@ -121,6 +123,12 @@ cGS -
 | 28.04.2019 | 01.05.2019 | Art. 9 Abs. 1 | geändert | 5-2019 |
 | 28.04.2019 | 01.05.2019 | Art. 9 Abs. 1, 1. | geändert | 5-2019 |
 | 28.04.2019 | 01.05.2019 | Art. 9 Abs. 2 | eingefügt | 5-2019 |
+| 09.05.2021 | 01.06.2021 | Art. 4 Abs. 1, 2. | geändert | 2021-11 |
+| 09.05.2021 | 01.06.2021 | Art. 4 Abs. 1, 2., a) | aufgehoben | 2021-11 |
+| 09.05.2021 | 01.06.2021 | Art. 4 Abs. 1, 2., b) | aufgehoben | 2021-11 |
+| 09.05.2021 | 01.06.2021 | Art. 4 Abs. 1, 3. | geändert | 2021-11 |
+| 09.05.2021 | 01.06.2021 | Art. 5 | aufgehoben | 2021-11 |
+| 09.05.2021 | 01.06.2021 | Art. 10a | eingefügt | 2021-11 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -129,8 +137,13 @@ cGS -
 | Erlass | 25.04.2010 | 01.01.2011 | Erstfassung | - |
 | Art. 4 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
 | Art. 4 Abs. 1, 1. | 29.04.2012 | 01.01.2013 | geändert | - |
+| Art. 4 Abs. 1, 2. | 09.05.2021 | 01.06.2021 | geändert | 2021-11 |
+| Art. 4 Abs. 1, 2., a) | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-11 |
+| Art. 4 Abs. 1, 2., b) | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-11 |
+| Art. 4 Abs. 1, 3. | 09.05.2021 | 01.06.2021 | geändert | 2021-11 |
 | Art. 5 | 29.04.2012 | 01.01.2013 | geändert | - |
 | Art. 5 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
+| Art. 5 | 09.05.2021 | 01.06.2021 | aufgehoben | 2021-11 |
 | Art. 6 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
 | Art. 7 | 29.04.2012 | 01.01.2013 | geändert | - |
 | Art. 7 | 28.04.2019 | 01.05.2019 | Titel geändert | 5-2019 |
@@ -140,6 +153,7 @@ cGS -
 | Art. 9 Abs. 1 | 28.04.2019 | 01.05.2019 | geändert | 5-2019 |
 | Art. 9 Abs. 1, 1. | 28.04.2019 | 01.05.2019 | geändert | 5-2019 |
 | Art. 9 Abs. 2 | 28.04.2019 | 01.05.2019 | eingefügt | 5-2019 |
+| Art. 10a | 09.05.2021 | 01.06.2021 | eingefügt | 2021-11 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 [^2]: Inkrafttreten: 1. Januar 2011 (BRB vom 31. März 2010).
