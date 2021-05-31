@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.81"
 title: "Verordnung über die Notariatsgebühren"
 lang: "de"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/123020/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22151"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ format: "pdf"
 
 Verordnung
 über die Notariatsgebühren (GebVN)
-vom 26.04.2006 (Stand 01.07.2006)
+vom 26.04.2006 (Stand 01.06.2021)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 52 Absatz 2 des Notariatsgesetzes vom 22. November 2005
-(NG1)),
-auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+gestützt auf Artikel 52 Absatz 2 und 4 des Notariatsgesetzes vom 22. November 2005 (NG)1),
+auf Antrag der Justiz-, Gemeinde- und Kirchendirektion, *
 beschliesst:
 
 1 Allgemeines
@@ -37,29 +36,23 @@ erstatten.
 
 Die Mehrwertsteuer ist in der Gebühr nicht enthalten.
 
-Art. 2
-Grundsatz
+Art. 1a *
+Gebührenarten
 1
-Die Gebühr bemisst sich innerhalb des festgesetzten Rahmens nach dem
-Arbeitsaufwand, nach der Bedeutung des Geschäfts, nach der von der Notarin
-oder vom Notar übernommenen Verantwortung sowie nach der wirtschaftlichen
-Leistungsfähigkeit der rogierenden Urkundspartei.
-Art. 3
-Tarifierte Gebühr
-1
-Die tarifierte Gebühr umfasst
-a
-b
-c
-d
-e
-1)
+Für die Errichtung öffentlicher Urkunden über Geschäfte mit Geschäftswert
+bestimmt sich die Gebühr nach einem gestaffelten Rahmentarif (Anhänge 1, 2
+und 4).
+2
 
-die Entgegennahme der Rogation,
-die Prüfung der Voraussetzungen für das Erstellen einer öffentlichen Urkunde,
-die Vorbereitung der Urkunde,
-die Durchführung des Beurkundungsverfahrens,
-die Registrierung und Aufbewahrung der Urschrift,
+Für die Errichtung öffentlicher Urkunden über Grundpfandrechte sowie
+über Geschäfte ohne Geschäftswert wird die Gebühr nach gebotenem Zeitaufwand gekoppelt mit einer Minimalgebühr bemessen.
+Art. 2
+Bemessung und Verbindlichkeit *
+1
+Die Gebühr bemisst sich innerhalb eines gestaffelten Rahmentarifs nach dem
+Arbeitsaufwand, nach der Bedeutung des Geschäfts und nach der von der Notarin oder vom Notar übernommenen Verantwortung. *
+
+1)
 
 BSG 169.11
 * Änderungstabellen am Schluss des Erlasses
@@ -69,54 +62,143 @@ BSG 169.11
 
 2
 
-f
-
-das Erstellen und die Herausgabe einer Ausfertigung für das Grundbuchoder das Handelsregisteramt.
 2
-Ist eine Beurkundung oder Leistung nicht tarifiert, gelangt jene Tarifposition
-zur Anwendung, die der betreffenden Beurkundung am nächsten kommt.
+
+Die Gebühr nach gebotenem Zeitaufwand bemisst sich innerhalb der Bandbreiten der Stundenansätze gemäss Artikel 3a nach der Bedeutung des Ge schäfts und der von der Notarin oder vom Notar übernommenen Verantwortung. *
+3
+
+Soweit diese Verordnung keine Ausnahme vorsieht, ist die Einhaltung der
+Rahmentarife und der Bandbreiten der Stundenansätze für die Notarin oder
+den Notar verbindlich. *
+Art. 3
+Gebühr nach gestaffeltem Rahmentarif *
+1
+Die tarifierte Gebühr umfasst *
+a
+b
+
+die Entgegennahme der Rogation,
+die Prüfung der Voraussetzungen für das Erstellen einer öffentlichen Urkunde,
+c
+die Vorbereitung der Urkunde,
+d
+die Durchführung des Beurkundungsverfahrens,
+e
+die Registrierung und Aufbewahrung der Urschrift,
+f * das Erstellen und die Herausgabe von Ausfertigungen,
+g * die Abschlussarbeiten, einschliesslich Aufbewahrung.
+2
+…*
+Art. 3a *
+Gebühr nach gebotenem Zeitaufwand
+1
+Die Notarin oder der Notar kann für den eigenen Zeitaufwand einen Stundenansatz zwischen 250 und 400 Franken anwenden.
+2
+
+Für die folgenden Personalkategorien können folgende Stundenansätze
+angewendet werden:
+a
+
+Diplomierte Notariatsfachangestellte oder Angestellte mit ähnlichen Fachausweisen sowie Notariatspraktikantinnen und -Praktikanten ein Stundenansatz zwischen 130 und 180 Franken,
+b
+Übriges Kanzleipersonal ein Stundenansatz zwischen 80 und 120 Franken,
+c
+Auszubildende ein Stundensatz zwischen 50 und 70 Franken.
+3
+Der Regierungsrat passt die Stundenansätze nach Anhörung des Berufsverbands der bernischen Notarinnen und Notare periodisch der Teuerung an.
+
+3
+
+169.81
+
 Art. 4
 Besondere Fälle
 1
 Wird das beurkundete Rechtsgeschäft nicht rechtsgültig oder kommt es nach
-der Rogation nicht zur Errichtung einer öffentlichen Urkunde, ist die tarifierte
-Gebühr angemessen zu reduzieren. Der Tarifrahmen kann unterschritten werden.
+der Rogation nicht zur Errichtung einer öffentlichen Urkunde, sind die effektiv
+geleisteten Arbeiten nach dem gebotenen Zeitaufwand ohne Beachtung der jeweiligen Minimalgebühr abzugelten. *
 2
 
 Werden in einer Urkunde mehrere tarifierte Rechtsgeschäfte beurkundet, ist
 die Gebühr für jedes Rechtsgeschäft einzeln zu berechnen.
+3
+
+Ist eine Beurkundung oder Leistung nicht tarifiert, beträgt die Gebühr nach
+gebotenem Zeitaufwand mindestens 300 Franken. *
+Art. 4a *
+Bedürftige oder gemeinnützige Klientschaft
+1
+Die Notarin oder der Notar darf den minimalen Stundenansatz bei der Gebühr
+nach gebotenem Zeitaufwand oder die Minimalgebühr bei den gestaffelten
+Rahmentarifen und der Gebühr nach gebotenem Zeitaufwand unterschreiten,
+wenn
+a
+b
+
+eine Person Sozialhilfe bezieht,
+eine Person Leistungen gestützt auf das Bundesgesetz vom 6. Oktober
+2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG)1) bezieht,
+c
+ein Verein, eine Stiftung oder eine andere juristische Person von den zuständigen Behörden als gemeinnützig anerkannt ist.
+2
+Die Unterschreitung ist bei der Rechnungsstellung zu begründen.
 Art. 5
 Orientierung der Klientschaft
 1
 Die Notarin oder der Notar orientiert die Klientschaft bei Entgegennahme der
 Rogation über die Grundsätze der Gebührenordnung sowie über die voraussichtlichen Gebühren des Geschäfts.
 Art. 6
-Rechnungsstellung
+Grundsätze für Rechnungsstellung *
 1
 Nach Abschluss des Geschäfts stellt die Notarin oder der Notar der Klientschaft Rechnung für ihre oder seine Gebühren und Auslagen.
 2
 
-Einzeln aufzuführen sind
+In der Rechnung sind Gebühren und Honorare getrennt aufzuführen. *
 
-a
-
-die öffentliche Beurkundung, die massgebliche Bemessungsgrundlage
-und die entsprechende Gebühr,
-b
-die Auslagen.
 3
+
 Kleinere Auslagen sind zusammenzufassen, grössere Auslagen einzeln aufzuführen.
 4
 
-Abweichungen vom Mittelwert der Gebühr gemäss den Anhängen 1 bis 4 sind
-zu begründen und in Franken zu beziffern.
-5
+1)
 
-Mit der Rechnung wird die Klientin oder der Klient auf die Möglichkeit der amtlichen Festsetzung der Gebühren und Auslagen hingewiesen.
-
-3
+…*
+SR 831.30
 
 169.81
+
+4
+
+5
+
+Die Rechnung enthält eine Rechtsmittelbelehrung mit dem Hinweis an die Klientin oder den Klienten, innert 30 Tagen eine detaillierte Rechnung verlangen
+zu können. *
+6
+
+Die detaillierte Rechnung enthält eine Rechtsmittelbelehrung mit dem Hinweis
+an die Klientin oder den Klienten, innert 30 Tagen bei der Aufsichtsbehörde ein
+Gesuch um amtliche Festsetzung der Notariatsgebühren stellen zu können. *
+Art. 6a *
+Begründungspflicht bei Rechnungsstellung
+1
+Bei der Rechnungsstellung mit Rahmentarif sind einzeln aufzuführen
+a
+b
+c
+
+die Art der öffentlichen Beurkundung,
+die massgebliche Bemessungsgrundlage und die entsprechende Gebühr,
+allenfalls die Abweichung vom Mittelwert der Gebühr gemäss den Anhängen 1, 2 und 4 mit Bezifferung in Franken und Begründung.
+2
+Bei der Rechnungsstellung für die Gebühr nach gebotenem Zeitaufwand sind
+die ausgeführten Arbeiten in geeigneter Form aufzuführen
+a
+b
+c
+
+mit dem gebotenen Zeitaufwand,
+mit Angabe der Personenkategorie nach Artikel 3a, welche die Arbeit ausgeführt hat,
+mit dem angewandten Stundenansatz pro Personenkategorie.
 
 2 Tarif
 2.1 Personenrecht
@@ -128,18 +210,26 @@ nach der Höhe der übertragenen Aktiven und richtet sich nach dem Tarif im Anha
 2.2 Familienrecht
 Art. 8
 1
-Die Gebühr für die Beurkundung eines Ehevertrags oder anderer Urkunden
-nach Familienrecht beträgt mindestens 500 Franken und höchstens 3000 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung eines Ehevertrags oder anderer Urkunden nach Familienrecht beträgt mindestens 500 Franken. *
 2
 
 Für die gleichzeitige Grundstücksübertragung zur Tilgung güterrechtlicher
 Forderungen kann ausserdem eine Gebühr nach dem Tarif im Anhang 1 erhoben werden. Bemessungsgrundlage ist die Höhe der getilgten Forderung.
 
+5
+
+169.81
+
+Art. 8a *
+Vorsorgeauftrag
+1
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung eines Vorsorgeauftrags beträgt mindestens 300 Franken.
+
 2.3 Erbrecht
 Art. 9
 Verfügungen von Todes wegen
 1
-Die Gebühr für die Beurkundung einer letztwilligen Verfügung oder eines Erbvertrags beträgt mindestens 500 Franken und höchstens 3000 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung einer letztwilligen Verfügung oder eines Erbvertrags beträgt mindestens 500 Franken. *
 Art. 10
 Inventar
 1
@@ -152,17 +242,17 @@ der Errichtung des Inventars auseinander zu setzen hat.
 Art. 11
 Eröffnung einer Verfügung von Todes wegen
 1
-Die Gebühr für die Eröffnung einer Verfügung von Todes wegen beträgt mindestens 300 Franken und höchstens 3000 Franken. In der Gebühr eingeschlossen sind die Mitteilung an den Einwohnergemeinderat und die Aufbewahrung der Verfügung.
-
-169.81
-
-4
-
+Die Gebühr nach gebotenem Zeitaufwand für die Eröffnung einer Verfügung
+von Todes wegen beträgt mindestens 300 Franken. *
 Art. 12
 Erbenschein
 1
-Die Gebühr für die Beurkundung eines Erbenscheins beträgt mindestens 200
-Franken und höchstens 2000 Franken. In besonders aufwändigen Fällen beträgt die Höchstgebühr 4000 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung eines Erbenscheins beträgt mindestens 200 Franken. *
+2
+
+Sind in einem einzelnen Todesfall mehrere Erbenscheine zu beurkunden, so
+ist für die Bemessung des gebotenen Zeitaufwands die Erstellung aller nötigen
+Erbenscheine massgebend. Die Minimalgebühr ist hierfür nur einmal zu berücksichtigen. *
 
 2.4 Sachenrecht
 Art. 13
@@ -171,6 +261,11 @@ Grundstücke
 Die Gebühr für die Beurkundung eines Vertrags zur Übertragung von Grundstücken, eines Kaufrechtsvertrags, eines Vorvertrags, einer Grundstücksversteigerung und der Errichtung eines selbstständigen und dauernden Baurechts
 bemisst sich nach dem Vertragswert und richtet sich nach dem Tarif im Anhang
 1.
+
+169.81
+
+6
+
 2
 
 Bei fehlendem Vertragswert ist jener Betrag massgebend, von dem die Handänderungssteuer erhoben wird oder erhoben würde, wenn die Übertragung
@@ -178,107 +273,106 @@ nicht abgabefrei wäre, mindestens jedoch der amtliche Wert.
 Art. 14
 Planänderung
 1
-Die Gebühr für die Beurkundung einer Planänderung von Grundstücken beträgt mindestens 500 Franken und höchstens 3000 Franken. In besonders aufwändigen Fällen bemisst sich die Gebühr nach Artikel 30 Absatz 2.
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung einer Planänderung von Grundstücken beträgt mindestens 500 Franken. *
 Art. 15
 Beurkundung im vereinfachten Verfahren
 1
-Die Gebühr für die Beurkundung im vereinfachten Verfahren beträgt mindestens 500 Franken und höchstens 3000 Franken. In besonders aufwändigen
-Fällen beträgt die Höchstgebühr 6000 Franken
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung im vereinfachten Verfahren beträgt mindestens 500 Franken. *
+Art. 15a * Miteigentum und Gesamteigentum
+1
+Die Gebühr nach gebotenem Zeitaufwand für die Begründung, Änderung und
+Aufhebung von Miteigentum oder Gesamteigentum beträgt mindestens 100
+Franken.
 Art. 16
 Stockwerkeigentum
 1
 Die Gebühr für die Begründung von Stockwerkeigentum bemisst sich nach
 den Anlagekosten der Stockwerkeinheiten oder, wenn diese nicht bekannt sind,
-nach deren amtlichem Wert. Sie richtet sich nach dem Tarif im Anhang 2. In besonders aufwändigen Fällen beträgt die Höchstgebühr das Doppelte des oberen Tarifrahmens.
+nach deren amtlichem Wert. Sie richtet sich nach dem Tarif im Anhang 2. In besonders aufwändigen Fällen beträgt die Höchstgebühr das Doppelte des oberen Tarifrahmens. *
 2
 
-Die Gebühr für die Änderung und Aufhebung von Stockwerkeigentum bemisst
-sich nach Artikel 30 Absatz 2.
-
-5
-
-169.81
-
+Die Gebühr nach gebotenem Zeitaufwand für die Änderung und Aufhebung
+von Stockwerkeigentum beträgt mindestens 100 Franken. *
 Art. 17
 
 Dienstbarkeit, Grundlast, Aufhebung und Änderung einer
 Eigentumsbeschränkung
 1
-Die Gebühr für die Errichtung, Änderung oder Aufhebung einer Dienstbarkeit
-oder Grundlast und die Änderung oder Aufhebung einer gesetzlichen
-Eigentumsbeschränkung beträgt mindestens 100 Franken und höchstens 1000
-Franken. In besonders aufwändigen Fällen beträgt die Höchstgebühr 3000
-Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Errichtung, Änderung oder
+Aufhebung einer Dienstbarkeit oder Grundlast und die Änderung oder Aufhebung einer gesetzlichen Eigentumsbeschränkung beträgt mindestens 100
+Franken. *
 Art. 18
 Grundpfandrechte
 1
-Die Gebühr für die Beurkundung eines Grundpfandvertrags und für die Beurkundung der Errichtung oder Erhöhung eines Eigentümer- oder Inhaberschuldbriefs bemisst sich nach der Pfandsumme und richtet sich nach dem Tarif im
-Anhang 3.
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung eines Grundpfandvertrags, für die Umwandlung eines bestehenden Grundpfandrechts in
+eine andere Grundpfandart und für die Beurkundung der Errichtung oder Erhöhung eines Eigentümer- oder Inhaberschuldbriefs beträgt mindestens 200
+Franken. *
+
+7
 2
 
-Werden für die gleiche Schuldnerin oder den gleichen Schuldner gleichzeitig
-mehrere Grundpfandrechte errichtet, sind die Pfandsummen für die Gebührenberechnung zusammenzuzählen.
+169.81
+…*
+
 3
 
-Für die Anmeldung eines gesetzlichen Grundpfandrechts in dem ihm zugrunde liegenden Rechtsgeschäft wird keine besondere Gebühr geschuldet.
+Für die Anmeldung eines gesetzlichen Grundpfandrechts in dem ihm zugrunde liegenden Rechtsgeschäft wird keine zusätzliche Gebühr geschuldet, sofern
+für das Hauptgeschäft die Gebühr nach einem Rahmentarif bemessen wird. *
 4
 
-Die Umwandlung eines bestehenden Grundpfandrechts in eine andere
-Grundpfandart gilt als Grundpfandrechtserrichtung, sofern die Umwandlung der
-Pfandrechtssteuer unterliegt. Unterliegt die Umwandlung nicht der Pfandrechtssteuer, beträgt die Gebühr mindestens 200 Franken und höchstens 500 Franken.
+…*
 
 2.5 Obligationenrecht
 Art. 19
 Bürgschaft
 1
-Die Gebühr für die Beurkundung einer Bürgschaft oder eines Bürgschaftsversprechens beträgt mindestens 300 Franken und höchstens 500 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung einer Bürgschaft oder eines Bürgschaftsversprechens beträgt mindestens 100 Franken. *
 Art. 20
 Verpfründung
 1
-Die Gebühr für die Beurkundung einer Verpfründung beträgt mindestens 500
-Franken und höchstens 3000 Franken.
-
-169.81
-
-6
-
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung einer Verpfründung beträgt mindestens 500 Franken. *
 Art. 21
 Gesellschaften
 1
 Die Gebühr für die Beurkundung der Gründung einer Aktiengesellschaft, einer
 Gesellschaft mit beschränkter Haftung oder einer Kommanditaktiengesellschaft
-bemisst sich nach dem Gesellschaftskapital und richtet sich nach dem Tarif im
-Anhang 4.
+bemisst sich nach dem Gesellschaftskapital sowie einem allfälligen Agio und
+richtet sich unter Vorbehalt der Absätze 5 und 6 nach dem Tarif im Anhang 4. *
 2
 
-Bei der Kapitalerhöhung oder -herabsetzung einer Aktiengesellschaft beträgt
-die Gebühr für die Beurkundung des Generalversammlungsbeschlusses und
-für diejenige des Verwaltungsratsbeschlusses oder der Feststellungsurkunde je
-drei Viertel gemäss Tarif im Anhang 4. Bemessungsgrundlage ist das erhöhte
-oder herabgesetzte Kapital.
+Bei der Kapitalerhöhung, Nachliberierung oder Kapitalherabsetzung einer Aktiengesellschaft beträgt die Gebühr für die Beurkundung des Generalversammlungsbeschlusses sowie des Nachliberierungsbeschlusses des Verwaltungsrats drei Viertel nach dem Tarif im Anhang 4. Bemessungsgrundlage ist die
+Höhe des herabgesetzten oder erhöhten Kapitals und des Betrags der Nachliberierung. Allfällige Agios gehören zur Bemessungsgrundlage. Die Gebühr
+nach gebotenem Zeitaufwand für die nachfolgende Beurkundung des Verwaltungsratsbeschlusses oder der Feststellungsurkunde beträgt mindestens 400
+Franken. *
 3
 
-Bei der Herabsetzung des Kapitals einer Aktiengesellschaft mit gleichzeitiger
-Wiedererhöhung beträgt die Gebühr für die Beurkundung des Generalversammlungsbeschlusses und für diejenige des Verwaltungsratsbeschlusses je
-die Hälfte gemäss Tarif im Anhang 4. Bemessungsgrundlage ist die Summe
-des herabgesetzten und erhöhten Kapitals.
+…*
+
 4
 
-Bei der Erhöhung des Stammkapitals einer Gesellschaft mit beschränkter
-Haftung bemisst sich die Gebühr nach dem erhöhten Kapital und richtet sich
-nach dem Tarif im Anhang 4. Bei der Herabsetzung des Stammkapitals ist Absatz 2 entsprechend anwendbar.
+Bei der Erhöhung (inkl. Nachliberierung) und Herabsetzung des Stammkapitals einer Gesellschaft mit beschränkter Haftung bemisst sich die Gebühr sinngemäss nach Absatz 2. *
+5
+
+Die Minimalgebühr nach Anhang 4 darf um maximal 50 Prozent unterschritten
+werden, wenn das Aktienkapital oder Stammkapital für eine Gründung oder Erhöhung ausschliesslich in bar liberiert wird. *
+
+169.81
+
+8
+
+6
+
+Bei der Gründung einer Aktiengesellschaft, einer Gesellschaft mit beschränkter Haftung oder einer Kommanditaktiengesellschaft über ein Online-Portal
+(Online-Gründung) beträgt die Gebühr nach Zeitaufwand mindestens 150 Franken. *
 Art. 22
 Abtretung eines Gesellschaftsanteils
 1
-Die Gebühr für die Beurkundung der Abtretung eines Gesellschaftsanteils an
-einer Gesellschaft mit beschränkter Haftung bemisst sich nach dem Wert der
-für die Abtretung vereinbarten Gegenleistung und richtet sich nach dem Tarif im
-Anhang 1.
+Die Gebühr nach gebotenem Zeitaufwand für die Beurkundung der Abtretung
+eines Gesellschaftsanteils an einer Gesellschaft mit beschränkter Haftung beträgt mindestens 200 Franken. *
 Art. 23
 Wechselprotest
 1
-Die Gebühr für die Aufnahme eines Wechselprotests beträgt mindestens 200
-Franken und höchstens 1000 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Aufnahme eines Wechselprotests beträgt mindestens 200 Franken. *
 
 2.6 Fusionen
 Art. 24
@@ -287,11 +381,6 @@ Fusion, Spaltung, Umwandlung, Vermögensübertragung
 Die Gebühr für die Beurkundung des Fusions- oder Spaltungsbeschlusses
 der übernommenen bzw. übertragenden Gesellschaft richtet sich nach Artikel
 26.
-
-7
-
-169.81
-
 2
 
 Die Gebühr für die Beurkundung des Fusions- oder Spaltungsbeschlusses
@@ -312,52 +401,56 @@ und kirchlichen Stiftungen bemisst sich nach dem Aktivenüberschuss der übertra
 Art. 25
 Grundstücke
 1
-Die Gebühr für die Feststellung der Übertragung eines Grundstücks beträgt
-mindestens 200 Franken und höchstens 2000 Franken. In besonders aufwändigen Fällen beträgt die Höchstgebühr 4000 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Feststellung der Übertragung eines Grundstücks beträgt mindestens 200 Franken. *
+
+9
+
+169.81
 
 2.7 Verschiedene Beurkundungen und Leistungen
 Art. 26
 Übrige Feststellungsurkunden
 1
-Die Gebühr für die übrigen Feststellungsurkunden beträgt mindestens 50
-Franken und höchstens 3000 Franken. In besonders aufwändigen Fällen beträgt die Höchstgebühr 6000 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die übrigen Feststellungsurkunden beträgt mindestens 50 Franken. *
 Art. 27
 Beglaubigungen
 1
-Die Gebühr für die Beglaubigung einer Unterschrift, einer Kopie oder eines
-Datums beträgt mindestens 20 Franken und höchstens 100 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die Beglaubigung einer Unterschrift, einer Kopie oder eines Datums beträgt mindestens 20 Franken. *
+2
+
+Sofern im Rahmen einer Rogation mehrfach Unterschriften, Kopien oder Daten beglaubigt werden müssen, ist der gebotene Zeitaufwand aller notwendigen Beglaubigungen massgebend. Die Minimalgebühr ist nur einmal zu berücksichtigen. *
 Art. 28
 Eidesstattliche Erklärung
 1
-Die Gebühr für die eidesstattliche Erklärung und das Gelübde beträgt mindestens 200 Franken und höchstens 500 Franken.
+Die Gebühr nach gebotenem Zeitaufwand für die eidesstattliche Erklärung
+und das Gelübde beträgt mindestens 200 Franken. *
 Art. 29
-Weitere Ausfertigungen
+Weitere und neue Ausfertigungen *
 1
-Für weitere Ausfertigungen beträgt die Gebühr 30 Franken pro Ausfertigung.
+Die Gebühr nach gebotenem Zeitaufwand für weitere und neue Ausfertigungen beträgt mindestens 20 Franken. *
+2
 
-169.81
-
-8
-
+Bei mehrfacher Ausfertigung einer Urschrift ist der gebotene Zeitaufwand aller
+Ausfertigungen massgebend. Die Minimalgebühr ist nur einmal zu berücksichtigen. *
 Art. 30
 Weitere öffentliche Beurkundungen
 1
 Für die öffentliche Beurkundung von Rechtsgeschäften, die einer solchen
-nicht bedürfen, ist jene Tarifposition anwendbar, die mit der Beurkundung am
-meisten Ähnlichkeit hat.
-2
+nicht bedürfen, beträgt die Gebühr nach gebotenem Zeitaufwand mindestens
+300 Franken. *
+2–3
 
-Fehlt eine vergleichbare Tarifposition, ist eine Gebühr nach Arbeitsaufwand
-geschuldet. Diese beträgt bis zu 230 Franken pro Stunde.
-3
+…*
 
-Der Regierungsrat passt den Stundenansatz nach Anhörung des Verbands
-bernischer Notare periodisch der Teuerung an.
 Art. 31
-Erfüllung gesetzlicher Verpflichtungen
+Erfüllung weiterer gesetzlicher Verpflichtungen *
 1
 Für die Erfüllung weiterer gesetzlicher Verpflichtungen der Notarin oder des
-Notars bemisst sich die Gebühr nach Artikel 30 Absatz 2.
+Notars bemisst sich die Gebühr nach gebotenem Zeitaufwand ohne Minimalgebühr. *
+
+169.81
+
+10
 
 3 Schlussbestimmungen
 Art. 32
@@ -374,45 +467,699 @@ Im Namen des Regierungsrates
 Der Präsident: Annoni
 Der Staatsschreiber: Nuspliger
 
-9
+11
 
 169.81
 
 Änderungstabelle - nach Beschluss
 Beschluss
 26.04.2006
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
 
 Inkrafttreten
 01.07.2006
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Element
 Erlass
+Ingress
+Art. 1a
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, f
+Art. 3 Abs. 1, g
+Art. 3 Abs. 2
+Art. 3a
+Art. 4 Abs. 1
+Art. 4 Abs. 3
+Art. 4a
+Art. 6
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a
+Art. 6 Abs. 2, b
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 6 Abs. 6
+Art. 6a
+Art. 8 Abs. 1
+Art. 8a
+Art. 9 Abs. 1
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 15a
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 19 Abs. 1
+Art. 20 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 06-58
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
 
 169.81
+Beschluss
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
 
-10
+12
+Inkrafttreten
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Element
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 21 Abs. 6
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 28 Abs. 1
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31
+Art. 31 Abs. 1
+Anhang 3
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+
+13
+
+169.81
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Ingress
+Art. 1a
+Art. 2
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3
+Art. 3 Abs. 1
+Art. 3 Abs. 1, f
+Art. 3 Abs. 1, g
+Art. 3 Abs. 2
+Art. 3a
+Art. 4 Abs. 1
+Art. 4 Abs. 3
+Art. 4a
+Art. 6
+Art. 6 Abs. 2
+Art. 6 Abs. 2, a
+Art. 6 Abs. 2, b
+Art. 6 Abs. 4
+Art. 6 Abs. 5
+Art. 6 Abs. 6
+Art. 6a
+Art. 8 Abs. 1
+Art. 8a
+Art. 9 Abs. 1
+Art. 11 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 14 Abs. 1
+Art. 15 Abs. 1
+Art. 15a
+Art. 16 Abs. 1
+Art. 16 Abs. 2
+Art. 17 Abs. 1
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 4
+Art. 19 Abs. 1
+Art. 20 Abs. 1
 
 Beschluss
 26.04.2006
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
 
 Inkrafttreten
 01.07.2006
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Änderung
 Erstfassung
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 
 BAG-Fundstelle
 06-58
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+
+169.81
+Element
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21 Abs. 5
+Art. 21 Abs. 6
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 28 Abs. 1
+Art. 29
+Art. 29 Abs. 1
+Art. 29 Abs. 2
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 30 Abs. 3
+Art. 31
+Art. 31 Abs. 1
+Anhang 3
+
+14
+Beschluss
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+28.04.2021
+
+Inkrafttreten
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
+21-039
 
 1
 
@@ -890,153 +1637,6 @@ bis 300 000
 7300
 
 9025
-Maximum
-
-1
-
-169.81-A3
-
-Anhang 3 zu Artikel 18 Absatz 1
-(Stand 01.07.2006)
-
-Pfandsumme
-in CHF
-
-Gebühr in CHF
-
-Minimum
-
-Mittel
-
-Maximum
-
-bis 100 000
-
-510
-
-600
-
-690
-
-200 000
-
-595
-
-700
-
-805
-
-300 000
-
-765
-
-900
-
-1035
-
-400 000
-
-935
-
-1100
-
-1265
-
-500 000
-
-1105
-
-1300
-
-1495
-
-600 000
-
-1275
-
-1500
-
-1725
-
-700 000
-
-1445
-
-1700
-
-1955
-
-800 000
-
-1615
-
-1900
-
-2185
-
-900 000
-
-1785
-
-2100
-
-2415
-
-1 000 000
-
-1955
-
-2300
-
-2645
-
-1 200 000
-
-2295
-
-2700
-
-3105
-
-1 400 000
-
-2635
-
-3100
-
-3565
-
-1 600 000
-
-2975
-
-3500
-
-4025
-
-1 800 000
-
-3315
-
-3900
-
-4485
-
-2 000 000
-
-3655
-
-4300
-
-4945
-
-2 500 000
-
-4505
-
-5300
-
-6095
 Maximum
 
 1
