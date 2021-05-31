@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/200675/de"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206698/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Organisation der Räte und die
 Beziehungen zwischen den Gewalten
 (GORBG)
-vom 28.03.1996 (Stand 01.02.2021)
+vom 28.03.1996 (Stand 01.06.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30 und folgende, 100 bis 102 und 104 der Kantonsverfassung;
@@ -1543,11 +1543,24 @@ Art. 94
 Vernehmlassung
 
 Der Staatsrat unterbreitet die wichtigen Vorlagen gesetzgeberischer Erlasse, vor allem jene, die dem obligatorischen und fakultativen Referendum
-unterliegen, einem Vernehmlassungsverfahren.
+unterliegen, einem Vernehmlassungsverfahren. Er gibt die Eröffnung aller
+Vernehmlassungsverfahren auf der Website des Staates Wallis bekannt. *
 1
 
+Die Dauer des Vernehmlassungsverfahrens für gesetzgeberische Erlasse wird je nach Bedeutung und Dringlichkeit des Gegenstands festgelegt. *
+1bis
+
+In jedem Fall wird von der betreffenden Dienststelle ein Synthesebericht
+der Vernehmlassungsantworten erstellt. Dieser Bericht mit den erhaltenen
+Antworten wird auf der Website des Staates Wallis veröffentlicht und an die
+zuständige Kommission des Grossen Rates übermittelt. *
+1ter
+
+29
+
+171.1
 Das Reglement des Staatsrates legt die Anwendungsmodalitäten zu dieser Bestimmung fest und bezeichnet namentlich die zu konsultierenden
-Personen und Kreise.
+Personen und Kreise. Der Staatsrat veröffentlicht dieses Reglement. *
 2
 
 Art. 95
@@ -1558,9 +1571,6 @@ Der Staatsrat gewährleistet eine regelmässige, vollständige und zweckmässige
 oder überwiegende private Interessen nicht entgegenstehen.
 1
 
-29
-
-171.1
 4 Beziehungen zwischen den Räten
 4.1 Beziehungen zwischen dem Grossen Rat und demStaatsrat
 4.1.1 Beziehungen im allgemeinen
@@ -1596,6 +1606,9 @@ Art. 98 *
 
 …
 
+30
+
+171.1
 Art. 99
 
 Spezial- und Zwischenberichte
@@ -1612,9 +1625,6 @@ Antwort auf ihre Berichte verlangen. Diese schriftliche Antwort wird dem
 Grossen Rat zur Kenntnis gebracht und gemäss Artikel 48 des vorliegenden Gesetzes behandelt. *
 3
 
-30
-
-171.1
 Art. 100
 
 Botschaften
@@ -1628,7 +1638,7 @@ Die Botschaft enthält einen Gesamtüberblick über das Geschäft, nament lich b
 2
 
 Sie gibt Auskunft über das Ergebnis des Vernehmlassungsverfahrens, die
-finanziellen Auswirkungen, den Einfluss auf den Personalbestand, die gesetzgeberischen Delegationen sowie den administrativen Aufwand. *
+finanziellen Auswirkungen, den Einfluss auf den Personalbestand, die gesetzgeberischen Delegationen sowie die Auswirkungen auf die Nachhaltigkeit (wirtschaftlich, ökologisch und sozial) und den administrativen Aufwand. *
 3
 
 Sie gibt ebenfalls Auskunft über die Auswirkungen auf die Gemeindefinanzen und die Gemeindeautonomie sowie über die Übereinstimmung des
@@ -1652,6 +1662,9 @@ abgeben.
 Der Staatsrat bringt dem Grossen Rat die Antworten auf die eidgenössischen Vernehmlassungen, die von allgemeinem Interesse sind, zur Kenntnis.
 2
 
+31
+
+171.1
 Der Grosse Rat kann Erklärungen im Sinne von Absatz 1 und 2 verlangen.
 3
 
@@ -1668,9 +1681,6 @@ Der Staatsrat wohnt den Sitzungen des Grossen Rates bei. Dieser oder
 das Büro können verlangen, dass sämtliche Mitglieder an einer parlamentarischen Sitzung teilnehmen. *
 1
 
-31
-
-171.1
 Der Staatsrat hat das Recht, die Beratung jedes Geschäftes zu beantragen. Er sowie jedes seiner Mitglieder kann Anträge unterbreiten.
 2
 
@@ -1704,15 +1714,15 @@ Der Staatsrat kann sich durch eines seiner Mitglieder vertreten oder sich
 durch Experten oder kantonale Beamte begleiten lassen, ausser die Kommission entscheidet anders.
 4
 
+32
+
+171.1
 Macht eine Kommission, bei der es sich nicht um eine Oberaufsichtskom mission handelt, Empfehlungen und neue Anträge oder vertritt sie Ansichten, die von jenen des Staatsrates abweichen, lädt sie vor Abschluss ihrer
 Beratungen Letzteren ein, Stellung zu nehmen. Sind jene veröffentlicht,
 muss auch die Stellungnahme des Staatsrates gleichzeitig veröffentlicht
 werden. *
 5
 
-32
-
-171.1
 4.1.2 Vorstösse des Abgeordneten
 4.1.2.1 Im allgemeinen
 Art. 104
@@ -1761,6 +1771,9 @@ kann Massnahmen zur Verhinderung von Missbräuchen vorsehen.
 
 Wird der Entscheid bestritten, entscheidet der Grosse Rat.
 
+33
+
+171.1
 Die finanziellen Auswirkungen der parlamentarischen Vorstösse werden
 vom Staatsrat baldmöglichst, spätestens jedoch anlässlich der Behandlung
 beurteilt. Hierzu wird jeweils eine aktualisierte Übersicht über die finanziellen Auswirkungen (Kosten und Finanzierung) sämtlicher vom Grossen Rat
@@ -1774,9 +1787,6 @@ Dringlichkeit
 Die Motionen, Postulate, Interpellationen und Resolutionen können grundsätzlich nur als dringlich erklärt werden, sofern sie am ersten Tag der Session hinterlegt worden sind.
 1
 
-33
-
-171.1
 Das Büro entscheidet nach Anhören des Staatsrates, ob der Vorstoss als
 dringlich zu behandeln ist.
 2
@@ -1814,8 +1824,11 @@ einer parlamentarischen Initiative eingereicht werden.
 
 2
 
+34
+
 Die Initiative muss vollständig ausgearbeitet und gehörig begründet sein.
 
+171.1
 Art. 109
 
 Prüfung
@@ -1833,9 +1846,6 @@ Die Motion ist ein Antrag, durch den der Staatsrat verpflichtet wird, einen
 Entwurf zu einem Verfassungsartikel, gesetzgeberischen Erlass oder Beschluss, der in die Zuständigkeit des Grossen Rates fällt, zu unterbreiten. *
 1
 
-34
-
-171.1
 4.1.2.4 Postulat
 Art. 111
 
@@ -1868,6 +1878,9 @@ Die Interpellation kann sich nur auf einen einzigen Gegenstand beziehen.
 
 Nach der Diskussion über eine Interpellation erfolgt keine Abstimmung.
 
+35
+
+171.1
 4.1.2.6 Resolution
 Art. 113
 
@@ -1886,9 +1899,6 @@ kann der Präsident des Grossen Rates, im Einvernehmen mit dem Büro
 und dem Staatsrat, einen Resolutionsentwurf, der den Charakter einer Botschaft an das Land hat, beantragen. *
 3
 
-35
-
-171.1
 4.1.2.7 Schriftliche Anfrage
 Art. 114
 
@@ -1921,6 +1931,9 @@ Frage der Gültigkeit anlässlich der materiellen Prüfung der Initiative durch
 den Grossen Rat aufgeworfen werden.
 3
 
+36
+
+171.1
 Art. 116
 
 Beratungen über die Gültigkeit
@@ -1937,11 +1950,8 @@ sich, beziehungsweise die Teile, die übrig bleiben, gültig sind oder nicht.
 
 3
 
-36
-
 Der Beschluss des Grossen Rates wird im Amtsblatt veröffentlicht.
 
-171.1
 Art. 117
 
 Aufgaben des Staatsrates
@@ -1976,6 +1986,9 @@ Unter Vorbehalt des Artikels 33 Absatz 4 der Kantonsverfassung kann der
 Grosse Rat bei einer ausgearbeiteten Initiative nur redaktionelle Abänderungen vornehmen. *
 4
 
+37
+
+171.1
 Art. 119
 
 Gegenentwurf
@@ -1994,9 +2007,6 @@ fällt der Gegenentwurf dahin. Verwirft er sie, werden die Initiative und der
 Gegenentwurf der Volksabstimmung unterbreitet.
 3
 
-37
-
-171.1
 Art. 120
 
 Verfassungsinitiative in Form der allgemeinen Anregung
@@ -2038,6 +2048,9 @@ Hat die Initiative die Totalrevision zum Gegenstand, wird diese Frist um
 zwei Jahre verlängert.
 2
 
+38
+
+171.1
 4.1.3.2 Ausserordentliches Referendum
 Art. 123
 
@@ -2048,9 +2061,6 @@ einen dem fakultativen Referendum unterstellten gesetzgeberischen Erlass
 vorgesehen wird, muss spätestens am letzten Tag der Session, in der dieser Erlass angenommen worden ist, gefasst werden.
 1
 
-38
-
-171.1
 Der Staatsrat, die Kommission, die mit der Prüfung des dem Referendum
 unterstellten Erlasses beauftragt war, und die Abgeordneten können sowohl
 unmittelbar vor der Schlussabstimmung als auch anlässlich der Eröffnung
@@ -2081,6 +2091,9 @@ Begriff
 Petitionen sind Begehren von Behörden oder Einzelpersonen, die Vorschläge oder Kritiken beinhalten und die nicht in einer besonderen Rechtsform eingereicht werden müssen.
 1
 
+39
+
+171.1
 4.1.3.5 Begnadigungs- und Einbürgerungsgesuche
 Art. 126 * Begnadigungsgesuche und Einbürgerungsbegehren
 Die Begnadigungsgesuche und Einbürgerungsbegehren werden gemäss
@@ -2092,9 +2105,6 @@ die Einbürgerungsbegehren auch anlässlich anderer Sessionen behandelt
 werden. *
 2
 
-39
-
-171.1
 4.2 Beziehungen zwischen dem Grossen Rat und den
 Gerichtsbehörden
 Art. 127
@@ -3436,6 +3446,46 @@ Art. 90a
 
 eingefügt
 
+09.09.2020
+
+01.06.2021
+
+Art. 94 Abs. 1
+
+geändert
+
+09.09.2020
+
+01.06.2021
+
+Art. 94 Abs. 1bis
+
+eingefügt
+
+09.09.2020
+
+01.06.2021
+
+Art. 94 Abs. 1ter
+
+eingefügt
+
+09.09.2020
+
+01.06.2021
+
+Art. 94 Abs. 2
+
+geändert
+
+09.09.2020
+
+01.06.2021
+
+Art. 100 Abs. 3
+
+geändert
+
 Quelle Publikation
 BO/Abl. 40/2014,
 22/2017
@@ -3469,6 +3519,16 @@ RO/AGS 2021-033,
 2021-034
 RO/AGS 2021-033,
 2021-034
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
 
 51
 
@@ -4068,6 +4128,38 @@ Art. 90a
 
 eingefügt
 
+Art. 94 Abs. 1
+
+09.09.2020
+
+01.06.2021
+
+geändert
+
+Art. 94 Abs. 1
+
+09.09.2020
+
+01.06.2021
+
+eingefügt
+
+Art. 94 Abs. 1
+
+09.09.2020
+
+01.06.2021
+
+eingefügt
+
+Art. 94 Abs. 2
+
+09.09.2020
+
+01.06.2021
+
+geändert
+
 Art. 96 Abs. 1, a)
 
 15.12.2004
@@ -4156,6 +4248,14 @@ Art. 100 Abs. 3
 
 geändert
 
+Art. 100 Abs. 3
+
+09.09.2020
+
+01.06.2021
+
+geändert
+
 Art. 100 Abs. 4
 Art. 100 Abs. 5
 
@@ -4220,15 +4320,84 @@ Art. 110 Abs. 1
 
 geändert
 
+bis
+
+ter
+
+54
+
+Quelle Publikation
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 9/2013,
+52/2013
+RO/AGS 2021-033,
+2021-034
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 33/2001
+BO/Abl. 33/2001
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+RO/AGS 2021-063,
+2021-064
+BO/Abl. 28/2010
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 33/2001
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 15/2014
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+
+171.1
+Element
 Art. 113 Abs. 3
 Art. 118 Abs. 4
 
+Beschluss
 28.06.2001
 09.10.2008
 
+Inkrafttreten
 01.05.2002
 01.03.2009
 
+Änderung
 geändert
 geändert
 
@@ -4256,76 +4425,12 @@ Art. 126 Abs. 2
 
 eingefügt
 
-54
-
-Quelle Publikation
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 9/2013,
-52/2013
-RO/AGS 2021-033,
-2021-034
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 33/2001
-BO/Abl. 33/2001
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 28/2010
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 15/2014
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 40/2007,
-2/2008
-
-171.1
-Element
 Art. 128 Abs. 3
 
-Beschluss
 09.10.2008
 
-Inkrafttreten
 01.03.2009
 
-Änderung
 geändert
 
 Art. 129
@@ -4453,6 +4558,15 @@ geändert
 aufgehoben
 
 Quelle Publikation
+BO/Abl. 33/2001
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 40/2007,
+2/2008
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 13/2009

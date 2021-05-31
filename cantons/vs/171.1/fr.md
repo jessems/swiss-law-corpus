@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2021-02-01"
-source: "https://www.lexfind.ch/tolv/200675/fr"
+version: "2021-06-01"
+source: "https://www.lexfind.ch/tolv/206698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur l'organisation des Conseils et les rapports
 entre les pouvoirs
 (LOCRP)
-du 28.03.1996 (état 01.02.2021)
+du 28.03.1996 (état 01.06.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 30 et suivants, 100 à 102 et 104 de la Constitution cantonale;
@@ -1564,11 +1564,20 @@ Art. 94
 
 Consultation
 
-Le Conseil d'Etat soumet à une procédure de consultation les projets importants d'actes législatifs, en particulier ceux soumis au référendum obligatoire et facultatif.
+Le Conseil d'Etat soumet à une procédure de consultation les projets importants d'actes législatifs, en particulier ceux soumis au référendum obligatoire et facultatif. Il fait la publicité de l'ouverture de toutes les procédures
+de consultation sur le site internet de l'Etat du Valais. *
 1
 
+La durée de la procédure de consultation pour un acte législatif est fixée
+en fonction de l'importance et de l'urgence de l'objet. *
+1bis
+
+Dans tous les cas, un rapport de synthèse des réponses à la consultation est rédigé par le service concerné. Ce rapport, avec les réponses reçues, est publié sur le site internet de l'Etat du Valais et transmis à la com mission compétente du Grand Conseil. *
+1ter
+
 Le règlement du Conseil d'Etat fixe les modalités d'application de cette
-disposition et désigne notamment les personnes et cercles consultés.
+disposition et désigne notamment les personnes et cercles consultés. Le
+Conseil d'Etat rend public ce règlement. *
 2
 
 Art. 95
@@ -1580,6 +1589,9 @@ du public sur toute activité ou décision susceptible de l'intéresser, à moin
 que l'intérêt général ou des intérêts privés prépondérants ne s'y opposent.
 1
 
+29
+
+171.1
 4 Rapports entre les Conseils
 4.1 Rapports entre le Grand Conseil et le Conseil d'Etat
 4.1.1 Rapports en général
@@ -1601,9 +1613,7 @@ les budgets;
 les comptes et rapports de gestion;
 les rapports spéciaux.
 …
-29
 
-171.1
 En l'absence de disposition spéciale, l'article 48 alinéas 2 et 3 de la pré sente loi est applicable quant au mode de traitement de ces rapports par le
 Grand Conseil.
 2
@@ -1635,6 +1645,9 @@ connaissance du Grand Conseil et traitée conformément à l'article 48 de la
 présente loi. *
 3
 
+30
+
+171.1
 Art. 100
 
 Messages
@@ -1646,7 +1659,7 @@ Le message présente une vue d'ensemble du projet, notamment quant à
 sa place dans la planification intégrée pluriannuelle, sa conformité à la législation et quant aux interventions parlementaires qui lui sont liées. *
 2
 
-Il renseigne sur le résultat de la procédure de consultation, les répercussions financières, les incidences sur l’état du personnel, les délégations législatives ainsi que les charges administratives. *
+Il renseigne sur le résultat de la procédure de consultation, les répercussions financières, les incidences sur l’état du personnel, les délégations législatives ainsi que les impacts en termes de durabilité (économique, environnementale et sociale) et les charges administratives. *
 3
 
 Il rapporte également sur les répercussions en matière de finances et
@@ -1656,11 +1669,8 @@ communes. *
 
 5
 
-30
-
 Le message cite toutes les sources utilisées. *
 
-171.1
 Art. 101
 
 Déclarations
@@ -1691,6 +1701,9 @@ Séances du Grand Conseil
 Le Conseil d'Etat assiste aux séances du Grand Conseil. Celui-ci ou le bureau peut exiger que tous les membres participent à une séance parlementaire. *
 1
 
+31
+
+171.1
 Le Conseil d'Etat a le droit de proposer la délibération de tout objet. Il
 peut, de même que chacun de ses membres, faire des propositions.
 2
@@ -1718,9 +1731,6 @@ La présence du Conseil d'Etat est obligatoire lorsque la commission le décide 
 entendu.
 3
 
-31
-
-171.1
 Le Conseil d'Etat peut se faire représenter par l'un de ses membres ou se
 faire accompagner d'experts ou de fonctionnaires cantonaux à moins que
 la commission n'en décide autrement.
@@ -1744,13 +1754,17 @@ suivantes:
 1
 
 a)
+32
+
+initiative;
+
+171.1
 b)
 c)
 d)
 e)
 f)
 
-initiative;
 motion;
 postulat;
 interpellation;
@@ -1775,11 +1789,8 @@ des mesures pour contenir les abus.
 
 2
 
-32
-
 En cas de contestation, le Grand Conseil tranche.
 
-171.1
 Les impacts financiers des interventions parlementaires sont évalués dès
 que possible par le Conseil d'Etat, au plus tard lors du traitement, et
 doivent être accompagnés d'un tableau actualisé présentant les incidences
@@ -1811,6 +1822,9 @@ Les interventions parlementaires sont traitées dans les délais fixés par le
 règlement du Grand Conseil.
 1
 
+33
+
+171.1
 Le Conseil d'Etat consacre, chaque année, une rubrique spéciale de son
 rapport de gestion sur l'état des interventions parlementaires encore pendantes et sur la suite donnée à celles acceptées par le Grand Conseil.
 2
@@ -1832,9 +1846,6 @@ Un projet d'article constitutionnel, d'acte législatif ou de décision suscepti
 
 L'initiative doit être rédigée de toutes pièces et dûment motivée.
 
-33
-
-171.1
 Art. 109
 
 Examen
@@ -1864,8 +1875,11 @@ Le postulat est une demande au Conseil d'Etat d'étudier une question détermin�
 
 2
 
+34
+
 La demande peut aussi viser une affaire concernant la haute surveillance.
 
+171.1
 Les mesures relevant des compétences législatives déléguées au Conseil
 d'Etat et celles relevant de la compétence exclusive de celui-ci ne peuvent
 être proposées que par voie de postulat.
@@ -1887,9 +1901,6 @@ L'interpellation ne peut viser qu'un seul sujet.
 Aucun vote ne peut intervenir à la suite de la discussion d'une interpellation.
 3
 
-34
-
-171.1
 4.1.2.6 Résolution
 Art. 113
 
@@ -1921,6 +1932,9 @@ objet d'intérêt général.
 
 La question ne vise qu'un seul objet.
 
+35
+
+171.1
 4.1.3 Procédures spéciales
 4.1.3.1 Initiative populaire
 Art. 115
@@ -1941,9 +1955,6 @@ transmet, avec son préavis, au Conseil d'Etat. Dans ce cas, la question de
 la recevabilité peut être soulevée lors des débats du Grand Conseil consacrés à l'examen, au fond, de l'initiative.
 3
 
-35
-
-171.1
 Art. 116
 
 Délibérations sur la recevabilité
@@ -1977,6 +1988,9 @@ un contre-projet à l'appréciation du Grand Conseil. Dans ce cas, le délai
 peut être prolongé de six mois par le Grand Conseil.
 2
 
+36
+
+171.1
 Art. 118
 
 Initiative rédigée
@@ -2005,9 +2019,6 @@ Le Conseil d'Etat, la commission chargée de l'examen de l'initiative et les
 députés peuvent proposer l'élaboration d'un contre-projet.
 1
 
-36
-
-171.1
 Si le Grand Conseil l'accepte, il charge, en leur fixant un délai, le Conseil
 d'Etat ou la commission chargée de l'examen de l'initiative d'élaborer les
 textes correspondants.
@@ -2041,6 +2052,9 @@ Si le Grand Conseil la rejette, il la soumet au vote du peuple avec son
 préavis adopté à la suite d'une seule délibération.
 3
 
+37
+
+171.1
 Lorsqu'il n'adhère pas à une initiative de type unique munie de moins de
 six mille signatures, le Grand Conseil peut la déclarer irrecevable si l'initiative ne peut être réalisée au niveau d'une loi ou d'un acte administratif sans
 déroger à la Constitution.
@@ -2057,9 +2071,6 @@ Le Grand Conseil adopte, dans le délai de deux ans, les textes d'une initiative
 
 Si l'initiative porte sur la révision totale, ce délai est prolongé de deux ans.
 
-37
-
-171.1
 4.1.3.2 Référendum extraordinaire
 Art. 123
 
@@ -2094,6 +2105,9 @@ L'urgence est reconnue de droit à une résolution demandant l'exercice du
 droit de référendum.
 2
 
+38
+
+171.1
 4.1.3.4 Pétitions
 Art. 125
 
@@ -2109,9 +2123,6 @@ Les recours en grâce et les demandes de naturalisation sont traités selon
 la législation spéciale en sessions de mai et de novembre.
 1
 
-38
-
-171.1
 En cas de besoin et pour permettre d'accélerer la procédure de naturalisation, les demandes de naturalisation peuvent être également traitées à
 d'autres sessions. *
 2
@@ -2147,16 +2158,14 @@ judiciaires.
 2
 
 Le président du Tribunal cantonal peut formuler des propositions.
+39
 
+171.1
 Pour le surplus, l'article 103 alinéas 4 et 5 de la présente loi est applicable
 par analogie. *
 3
 
 Art. 129 * …
-
-39
-
-171.1
 4.3 Haute surveillance parlementaire
 4.3.1 Exercice de la haute surveillance
 4.3.1.1 Commissions de surveillance
@@ -2195,14 +2204,14 @@ Grand Conseil ne soumet pas à l'examen d'une autre commission.
 Elle examine en particulier l'état des motions et des postulats encore pendants.
 2
 
+40
+
+171.1
 Les prescriptions et décisions des autorités ou des services ne peuvent
 être ni annulées, ni modifiées par la commission de gestion ou par le Grand
 Conseil.
 3
 
-40
-
-171.1
 Art. 131
 
 Commission de justice
@@ -2243,15 +2252,15 @@ interroger des personnes appelées à fournir des renseignements;
 c)
 demander des renseignements écrits ou oraux à des services de l'administration, des membres d'autorité, des fonctionnaires de l'administration cantonale et des particuliers;
 d) * faire appel à des experts lorsque son mandat nécessite des connaissances particulières, la présidence entendue;
+
+41
+
+171.1
 e) * exiger la production de tous documents de l'administration cantonale
 et du Conseil d'Etat, ainsi que des dossiers administratifs du ministère
 public, des autorités judiciaires et du Conseil de la magistrature;
 f)
 procéder à des inspections des lieux.
-
-41
-
-171.1
 L'administration des preuves est au surplus régie par le code de procédure civile suisse. *
 2
 
@@ -2288,8 +2297,11 @@ civile ou pénale dirigée contre les membres de la commission.
 
 2
 
+42
+
 Le dossier est conservé durant dix ans.
 
+171.1
 4.3.2 Secret de fonction
 Art. 134
 
@@ -2300,9 +2312,6 @@ les autres personnes participant aux séances ont connaissance de déclarations 
 la présente loi, ils sont liés par le secret de fonction.
 1
 
-42
-
-171.1
 Art. 135
 
 Libération du secret de fonction
@@ -2343,14 +2352,14 @@ lorsque la commission d'enquête parlementaire demande à se faire communiquer d
 cite des témoins à comparaître.
 1
 
+43
+
+171.1
 Après avoir entendu le Conseil d'Etat, le procureur général, le président
 du Tribunal cantonal ou le président du Conseil de la magistrature, la commission d'enquête parlementaire détermine quels sont les documents et
 déclarations soumis au secret de fonction au sens de l'article 14 de la présente loi. *
 2
 
-43
-
-171.1
 5 Dispositions finales et transitoires
 5.1 Publication - Législation
 Art. 138
@@ -2389,6 +2398,9 @@ Par voie réglementaire, le Conseil d'Etat édicte les modalités de la publicat
 
 …*
 
+44
+
+171.1
 Art. 140
 
 Entrée en vigueur des actes législatifs
@@ -2402,9 +2414,6 @@ Dans la règle, les actes législatifs ne peuvent être mis en vigueur avant
 leur publication.
 2
 
-44
-
-171.1
 Art. 141
 
 Règlement
@@ -2445,6 +2454,9 @@ loi demeurent en place. Les nouvelles commissions sont désignées à la
 première session qui suit l'entrée en vigueur de la présente loi et rem placent, le cas échéant, les commissions en place.
 1
 
+45
+
+171.1
 Art. 144
 
 Nomenclature des actes législatifs
@@ -2466,9 +2478,6 @@ Référendum et entrée en vigueur
 
 La présente loi est soumise au référendum facultatif.
 
-45
-
-171.1
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi en
 même temps que le règlement du Grand Conseil adapté au nouveau droit.
 2
@@ -3492,6 +3501,48 @@ Art. 90a
 
 introduit
 
+09.09.2020
+
+01.06.2021
+
+Art. 94 al. 1
+
+modifié
+
+09.09.2020
+
+01.06.2021
+
+bis
+
+Art. 94 al. 1
+
+introduit
+
+09.09.2020
+
+01.06.2021
+
+Art. 94 al. 1ter
+
+introduit
+
+09.09.2020
+
+01.06.2021
+
+Art. 94 al. 2
+
+modifié
+
+09.09.2020
+
+01.06.2021
+
+Art. 100 al. 3
+
+modifié
+
 BO/Abl. 9/2013,
 52/2013
 BO/Abl. 15/2014
@@ -3534,6 +3585,16 @@ RO/AGS 2021-033,
 2021-034
 RO/AGS 2021-033,
 2021-034
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
 
 50
 
@@ -4157,6 +4218,38 @@ révisé
 totalement
 introduit
 
+Art. 94 al. 1
+
+09.09.2020
+
+01.06.2021
+
+modifié
+
+Art. 94 al. 1bis
+
+09.09.2020
+
+01.06.2021
+
+introduit
+
+Art. 94 al. 1ter
+
+09.09.2020
+
+01.06.2021
+
+introduit
+
+Art. 94 al. 2
+
+09.09.2020
+
+01.06.2021
+
+modifié
+
 Art. 96 al. 1, a)
 
 15.12.2004
@@ -4245,6 +4338,14 @@ Art. 100 al. 3
 
 modifié
 
+Art. 100 al. 3
+
+09.09.2020
+
+01.06.2021
+
+modifié
+
 Art. 100 al. 4
 Art. 100 al. 5
 
@@ -4277,17 +4378,86 @@ Art. 103 al. 5
 
 modifié
 
-Art. 105
-Art. 105 al. 3
-Art. 105 al. 3
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 33/2001
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 9/2013,
+52/2013
+RO/AGS 2021-033,
+2021-034
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+RO/AGS 2021-063,
+2021-064
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 33/2001
+BO/Abl. 33/2001
+BO/Abl. 2/2005,
+17/2005
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+RO/AGS 2021-063,
+2021-064
+BO/Abl. 28/2010
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 33/2001
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+
+53
+
+171.1
+Elément
+
+Décision
+
+Modification
+
+Source publication
 
 12.03.2014
 12.03.2014
 10.11.2016
 
+Entrée en
+vigueur
 01.01.2015
 01.01.2015
 01.01.2018
+
+Art. 105
+Art. 105 al. 3
+Art. 105 al. 3
 
 titre modifié
 modifié
@@ -4310,89 +4480,18 @@ Art. 110 al. 1
 modifié
 
 Art. 113 al. 3
+Art. 118 al. 4
 
 28.06.2001
-
-01.05.2002
-
-modifié
-
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 9/2013,
-52/2013
-RO/AGS 2021-033,
-2021-034
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 33/2001
-BO/Abl. 33/2001
-BO/Abl. 2/2005,
-17/2005
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 28/2010
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 15/2014
-BO/Abl. 15/2014
-BO/Abl. 49/2016,
-34/2017
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 45/2008,
-8/2009
-BO/Abl. 33/2001
-
-53
-
-171.1
-Elément
-
-Décision
-
-Modification
-
-Source publication
-
 09.10.2008
 
-Entrée en
-vigueur
+01.05.2002
 01.03.2009
 
-Art. 118 al. 4
-Art. 124 al. 1
-
 modifié
+modifié
+
+Art. 124 al. 1
 
 09.10.2008
 
@@ -4548,6 +4647,15 @@ Art. 139 al. 3
 modifié
 abrogé
 
+BO/Abl. 15/2014
+BO/Abl. 15/2014
+BO/Abl. 49/2016,
+34/2017
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 45/2008,
+8/2009
+BO/Abl. 33/2001
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
