@@ -3,144 +3,102 @@ jurisdiction: "TG"
 number: "187.132"
 title: "Verordnung der Evangelischen Synode des Kantons Thurgau über die Aufgaben und die Tätigkeit der Ombudsstelle"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/184631/de"
+version: "2021-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.132/versions/1898/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18564"
-format: "pdf"
+format: "lexwork"
 ---
 
 187.132
 
-Verordnung der Evangelischen Synode des Kantons
-Thurgau über die Aufgaben und die Tätigkeit der
-Ombudsstelle
-vom 25. November 2013 (Stand 1. August 2014)
+Verordnung der Evangelischen Synode des Kantons Thurgau über die Aufgaben und die Tätigkeit der Ombudsstelle
 
-§ 1
-Aufgaben
-1 Die Ombudsstelle vermittelt, wenn Mitarbeitende oder Behördenmitglieder einer
-Kirchgemeinde oder der Landeskirche oder Kirchbürgerinnen und Kirchbürger wegen Meinungsverschiedenheiten oder grundsätzlicher Fragen darum ersuchen.
-2 Der Vermittlung durch die Ombudsstelle sind Tätigkeiten entzogen:
-a.
-der Synode und ihrer Organe;
-b.
-der Kirchgemeindeversammlungen und ihrer Organe;
-c.
-des Kirchenrates als Rekursinstanz;
-d.
-der Rekurs- und Beschwerdekommission; der kommunalen und kantonalen
-Behörden bei der Vorbereitung, dem Erlass, der Änderung, Aufhebung oder
-Genehmigung von allgemein verbindlichen Verordnungen, Reglementen oder
-Anordnungen.
-§ 2
+vom 25.11.2013 (Stand 01.06.2021)
 
-Wahl
+###### § 1 Aufgaben
 
-Die Synode wählt die Inhaberin beziehungsweise den Inhaber der Ombudsstelle
-und zwei Ersatzleute für eine Amtsdauer von vier Jahren.
-2 Die Ersatzleute amten nur, wenn die Inhaberin beziehungsweise der Inhaber der
-Ombudsstelle in einer Angelegenheit befangen ist oder ihre beziehungsweise seine
-Obliegenheiten nicht rechtzeitig erfüllen kann.
-1
+<sup>1</sup> Die Ombudsstelle vermittelt, wenn Mitarbeitende oder Behördenmitglieder einer Kirchgemeinde oder der Landeskirche oder Kirchbürgerinnen und Kirchbürger wegen Meinungsverschiedenheiten oder grundsätzlicher Fragen darum ersuchen.
 
-§ 3
-Entschädigung
-1 Die Synode regelt die Entschädigung der Ombudsstelle, ihrer Ersatzleute und des
-eingesetzten Personals.
-§ 4
-Unabhängigkeit und Neutralität
-1 Die Ombudsstelle ist unabhängig und neutral.
+<sup>2</sup> Der Vermittlung durch die Ombudsstelle sind Tätigkeiten entzogen:
 
-* Änderungstabelle am Schluss des Erlasses
+- a. der Synode und ihrer Organe;
+- b. der Kirchgemeindeversammlungen und ihrer Organe;
+- c. des Kirchenrates als Rekursinstanz;
+- d. der Rekurs- und Beschwerdekommission; der kommunalen und kantonalen Behörden bei der Vorbereitung, dem Erlass, der Änderung, Aufhebung oder Genehmigung von allgemein verbindlichen Verordnungen, Reglementen oder Anordnungen.
 
-1
+###### § 2 Wahl
 
-187.132
-§ 5
+<sup>1</sup> Die Synode wählt die Inhaberin beziehungsweise den Inhaber der Ombudsstelle und zwei Ersatzleute für eine Amtsdauer von vier Jahren.
 
-V der Evang. Synode - Aufgaben und Tätigkeit der Ombudsstelle
+<sup>2</sup> Die Ersatzleute amten nur, wenn die Inhaberin beziehungsweise der Inhaber der Ombudsstelle in einer Angelegenheit befangen ist oder ihre beziehungsweise seine Obliegenheiten nicht rechtzeitig erfüllen kann.
 
-Einleitung des Verfahrens
+###### § 3 Entschädigung
 
-Die Ombudsstelle kann von tatsächlich oder rechtlich interessierten Beteiligten
-schriftlich unter Angabe des Begehrens und der Gründe angerufen werden. Die Eingabe wird der Gegenpartei zur Kenntnis zugebracht.
-2 Die Eingabe ist an die Ombudsstelle zu richten.
-1
+<sup>1</sup> Die Synode regelt die Entschädigung der Ombudsstelle, ihrer Ersatzleute und des eingesetzten Personals sowie der Anlaufstelle sexuelle Grenzverletzungen. \*
 
-§ 6
-Grundsätze des Verfahren
-1 Die Ombudsstelle hört die Beteiligten mündlich an und gibt ihnen Gelegenheit,
-sich zu Vorbringen der Gegenpartei zu äussern. Die Anhörung wird protokolliert.
-2 Die Ombudsstelle ist befugt, von den Parteien Akten zu verlangen, Augenscheine
-vorzunehmen und Amtsberichte einzufordern.
-3 Die Vermittlungstätigkeit der Ombudsstelle ist kostenlos.
-§ 7
-Empfehlungen der Ombudsstelle
-1 Die Ombudsstelle gibt den Beteiligten nach möglichst kurzer Frist in schriftlicher
-Form Empfehlungen zur Beilegung und Bewältigung der Meinungsverschiedenheiten und zur Lösung von grundsätzlichen Fragen ab.
-2 Sie besitzt keine Weisungs- und Entscheidungsbefugnis.
-§ 8
-Verfahren vor Ombudsstelle und Rechtsweg
-1 Die verfügungsberechtigten Behörden dürfen während der Dauer eines laufenden
-Verfahrens vor Ombudsstelle vorbehältlich von Fällen äusserster Dringlichkeit keine
-anfechtbaren Entscheide erlassen.
-2 Den Beteiligten steht beim Vorliegen eines anfechtbaren Entscheids der Rechtsweg
-offen.
-3 Ist gegen einen anfechtbaren Entscheid ein Rechtsmittel ergriffen worden, darf die
-Ombudsstelle auf ein Gesuch um Vermittlung nicht eintreten.
-§ 9
-Schweigepflicht
-1 Die Ombudsstelle hat über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen.
-2 Die Schweigepflicht entfällt, wenn:
-a.
-die betroffenen Personen und Behörden einverstanden sind;
-b.
-schwerwiegende öffentliche oder private Interessen eine Weitergabe von Informationen rechtfertigen.
+###### § 4 Unabhängigkeit und Neutralität
 
-2
+<sup>1</sup> Die Ombudsstelle ist unabhängig und neutral.
 
-V der Evang. Synode - Aufgaben und Tätigkeit der Ombudsstelle
+###### § 5 Einleitung des Verfahrens
 
-§ 10
+<sup>1</sup> Die Ombudsstelle kann von tatsächlich oder rechtlich interessierten Beteiligten schriftlich unter Angabe des Begehrens und der Gründe angerufen werden. Die Eingabe wird der Gegenpartei zur Kenntnis zugebracht.
 
-187.132
+<sup>2</sup> Die Eingabe ist an die Ombudsstelle zu richten.
 
-Berichterstattung
+###### § 6 Grundsätze des Verfahren
 
-Die Ombudsstelle erstattet dem Kirchenrat zuhanden des Rechenschaftsberichts an
-die Synode jährlich Bericht über ihre Tätigkeit.
-1
+<sup>1</sup> Die Ombudsstelle hört die Beteiligten mündlich an und gibt ihnen Gelegenheit, sich zu Vorbringen der Gegenpartei zu äussern. Die Anhörung wird protokolliert.
 
-§ 11
-Inkrafttreten
-1 Diese Verordnung tritt auf einen vom Kirchenrat festzusetzenden Zeitpunkt in
-Kraft1).
+<sup>2</sup> Die Ombudsstelle ist befugt, von den Parteien Akten zu verlangen, Augenscheine vorzunehmen und Amtsberichte einzufordern.
 
-1)
+<sup>3</sup> Die Vermittlungstätigkeit der Ombudsstelle ist kostenlos.
 
-Von der Synode genehmigt am 25. November 2013. Gemäss Beschluss des Kirchenrates
-vom 4. Dezember 2013 in Kraft gesetzt auf den 1. August 2014.
+###### § 7 Empfehlungen der Ombudsstelle
 
-3
+<sup>1</sup> Die Ombudsstelle gibt den Beteiligten nach möglichst kurzer Frist in schriftlicher Form Empfehlungen zur Beilegung und Bewältigung der Meinungsverschiedenheiten und zur Lösung von grundsätzlichen Fragen ab.
 
-187.132
+<sup>2</sup> Sie besitzt keine Weisungs- und Entscheidungsbefugnis.
 
-V der Evang. Synode - Aufgaben und Tätigkeit der Ombudsstelle
+###### § 8 Verfahren vor Ombudsstelle und Rechtsweg
 
-Änderungstabelle - Nach Paragraph
-Element
-Erlass
+<sup>1</sup> Die verfügungsberechtigten Behörden dürfen während der Dauer eines laufenden Verfahrens vor Ombudsstelle vorbehältlich von Fällen äusserster Dringlichkeit keine anfechtbaren Entscheide erlassen.
 
-4
+<sup>2</sup> Den Beteiligten steht beim Vorliegen eines anfechtbaren Entscheids der Rechtsweg offen.
 
-Beschluss
-25.11.2013
+<sup>3</sup> Ist gegen einen anfechtbaren Entscheid ein Rechtsmittel ergriffen worden, darf die Ombudsstelle auf ein Gesuch um Vermittlung nicht eintreten.
 
-Inkrafttreten
-01.08.2014
+###### § 9 Schweigepflicht
 
-Änderung
-Erstfassung
+<sup>1</sup> Die Ombudsstelle hat über ihre Wahrnehmungen gegenüber Behörden und Privaten zu schweigen.
 
-Amtsblatt
+<sup>2</sup> Die Schweigepflicht entfällt, wenn:
+
+- a. die betroffenen Personen und Behörden einverstanden sind;
+- b. schwerwiegende öffentliche oder private Interessen eine Weitergabe von Informationen rechtfertigen.
+
+###### § 10 Berichterstattung
+
+<sup>1</sup> Die Ombudsstelle erstattet dem Kirchenrat zuhanden des Rechenschaftsberichts an die Synode jährlich Bericht über ihre Tätigkeit.
+
+###### § 10a \* Anlaufstelle sexuelle Grenzverletzungen
+
+<sup>1</sup> Die Evang. Landeskirche führt eine Anlaufstelle sexuelle Grenzverletzungen. Der Kirchenrat bezeichnet zwei Personen beiderlei Geschlechts als Inhaber bzw. Inhaberin der Anlaufstelle. Diese erstatten dem Kirchenrat jährlich Bericht.
+
+<sup>2</sup> Ansprechstelle im Kirchenrat ist für den Inhaber bzw. die Inhaberin der Anlaufstelle das Präsidium oder ggf. das Vizepräsidium.
+
+###### § 11 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf einen vom Kirchenrat festzusetzenden Zeitpunkt in Kraft[^1].
+
 12/2014
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 25.11.2013 | 01.08.2014 | Erstfassung | 12/2014 |
+| § 3 Abs. 1 | 01.12.2020 | 01.06.2021 | geändert | 18/2021 |
+| § 10a | 01.12.2020 | 01.06.2021 | eingefügt | 18/2021 |
+
+[^1]: Von der Synode genehmigt am 25. November 2013. Gemäss Beschluss des Kirchenrates vom 4. Dezember 2013 in Kraft gesetzt auf den 1. August 2014.
