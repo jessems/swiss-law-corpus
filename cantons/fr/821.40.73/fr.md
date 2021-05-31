@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2021-04-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6818/show_as_json"
+version: "2021-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6838/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 19.04.2021)
+du 10.11.2020 (version entrée en vigueur le 01.06.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,7 +49,7 @@ Arrête:
 
 - a) contenir le nombre de nouvelles contaminations de coronavirus (COVID-19);
 - b) protéger la population la plus à risque;
-- c) prévenir un engorgement du système sanitaire et hospitalier;
+- c) …
 - d) prévenir la propagation du coronavirus (COVID-19) et interrompre les chaînes de transmission.
 
 ###### Art. 2 Rassemblements et manifestations
@@ -60,7 +60,7 @@ Arrête:
 
 <sup>2</sup> …
 
-<sup>3</sup> Les événements et manifestations autorisés en vertu de l'article 6 de l'ordonnance fédérale COVID-19 situation particulière doivent avoir un plan de protection, agréé par le préfet, qui prévoit notamment le port du masque facial et la distance interpersonnelle en permanence entre les participants et participantes ainsi que la désinfection obligatoire des mains. L'organisateur doit garantir l'élaboration et la mise en œuvre du plan de protection et peut prévoir de collecter de manière électronique les coordonnées des participants et participantes, les conserver durant quatorze jours, puis les détruire.
+<sup>3</sup> Les événements et manifestations autorisés en vertu de l'article 6 de l'ordonnance fédérale COVID-19 situation particulière doivent avoir un plan de protection, agréé par le préfet, qui prévoit notamment le port du masque facial et la distance interpersonnelle en permanence entre les participants et participantes ainsi que la désinfection obligatoire des mains. L'organisateur doit garantir l'élaboration et la mise en œuvre du plan de protection et doit prévoir de collecter de manière électronique les coordonnées des participants et participantes lorsque cela est exigé par le droit fédéral ou cantonal, les conserver durant quatorze jours, puis les détruire.
 
 <sup>3a</sup> …
 
@@ -79,15 +79,17 @@ Arrête:
 
 ###### Art. 3a Etablissements publics
 
-<sup>1</sup> L'exploitation de tous les établissements publics est interdite, sous réserve des exceptions et règles prévues par l'article 5a al. 2 à 4 de l'ordonnance fédérale COVID-19 situation particulière.
+<sup>1</sup> …
 
 <sup>2</sup> …
 
-<sup>3</sup> Les responsables d'établissements publics (restaurants et bars) autorisés au sens de l'article 5a al. 2 let. b, c, d et f de l'ordonnance fédérale COVID-19 situation particulière assurent une traçabilité individuelle des personnes présentes, à l'exception des enfants accompagnés de leurs parents. Ils utilisent à cet effet un système de traçage simple et sécurisé enregistrant par voie électronique, en plus des données prévues par le droit fédéral, l'heure d'entrée et l'heure de sortie de chaque personne par un point de passage unique et contrôlé. Une solution alternative est proposée pour les personnes ne disposant pas des moyens techniques permettant ce type de traçage.
+<sup>3</sup> …
 
-<sup>4</sup> Outre les règles prévues par l'ordonnance fédérale COVID-19 situation particulière, les cantines d'entreprises, des cycles d'orientation et des établissements du secondaire II sont soumises aux règles de l'alinéa 3.
+<sup>4</sup> …
 
 <sup>5</sup> Les modalités de la mise en œuvre de la collecte des données peuvent être précisées par voie d'ordonnance de la Direction de la santé et des affaires sociales ou de la Direction de la sécurité et de la justice, conformément à l'article 5 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration.
+
+<sup>6</sup> Les indications qui se réfèrent aux établissements publics sont également valables pour les manifestations.
 
 ###### Art. 3b …
 
@@ -95,7 +97,7 @@ Arrête:
 
 ###### Art. 4 Etablissements de soins
 
-<sup>1</sup> Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements médico-sociaux, se conforment aux directives du médecin cantonal. En présence de résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent être interdits aux visites sur avis du médecin cantonal.
+<sup>1</sup> Les visites dans les établissements de soins sont adaptées selon les directives du Service du médecin cantonal. Les hôpitaux et la maison de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal.
 
 ###### Art. 5 Structures d'accueil extrafamilial de jour
 
@@ -163,7 +165,7 @@ Arrête:
 
 ###### Art. 14 Durée de validité
 
-<sup>1</sup> Les présentes mesures portent effet jusqu'au 31 mai 2021. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
+<sup>1</sup> Les présentes mesures portent effet jusqu'au 19 août 2021. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
 
 <sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
 
@@ -284,6 +286,14 @@ Arrête:
 | 15.04.2021 | Art. 11 al. 2 | abrogé | 19.04.2021 | 2021_046 |
 | 15.04.2021 | Art. 11 al. 3 | abrogé | 19.04.2021 | 2021_046 |
 | 15.04.2021 | Art. 14 al. 1 | modifié | 19.04.2021 | 2021_046 |
+| 01.06.2021 | Art. 1 al. 2, c) | abrogé | 01.06.2021 | 2021_063 |
+| 01.06.2021 | Art. 2 al. 3 | modifié | 01.06.2021 | 2021_063 |
+| 01.06.2021 | Art. 3a al. 1 | abrogé | 01.06.2021 | 2021_063 |
+| 01.06.2021 | Art. 3a al. 3 | abrogé | 01.06.2021 | 2021_063 |
+| 01.06.2021 | Art. 3a al. 4 | abrogé | 01.06.2021 | 2021_063 |
+| 01.06.2021 | Art. 3a al. 6 | introduit | 01.06.2021 | 2021_063 |
+| 01.06.2021 | Art. 4 al. 1 | modifié | 01.06.2021 | 2021_063 |
+| 01.06.2021 | Art. 14 al. 1 | modifié | 01.06.2021 | 2021_063 |
 
 # Tableau des modifications – Par article
 
@@ -292,6 +302,7 @@ Arrête:
 | Acte | acte de base | 10.11.2020 | 10.11.2020 | 2020_145 |
 | Art. 1 al. 2, a) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 1 al. 2, a) | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 1 al. 2, c) | abrogé | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 2 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 1 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 1 | abrogé | 19.01.2021 | 19.01.2021 | 2021_006 |
@@ -305,6 +316,7 @@ Arrête:
 | Art. 2 al. 2, c) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 2, g) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 3 | modifié | 19.01.2021 | 19.01.2021 | 2021_006 |
+| Art. 2 al. 3 | modifié | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 2 al. 3a | introduit | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 2 al. 3a | abrogé | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 2 al. 4 | modifié | 19.01.2021 | 19.01.2021 | 2021_006 |
@@ -314,13 +326,17 @@ Arrête:
 | Art. 3a | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a al. 1 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3a al. 1 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 3a al. 1 | abrogé | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 3a al. 2 | modifié | 14.12.2020 | 12.12.2020 | 2020_180 |
 | Art. 3a al. 2 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3a al. 2 | abrogé | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 3a al. 3 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3a al. 3 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 3a al. 3 | abrogé | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 3a al. 4 | modifié | 06.01.2021 | 09.01.2021 | 2021_001 |
 | Art. 3a al. 4 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 3a al. 4 | abrogé | 01.06.2021 | 01.06.2021 | 2021_063 |
+| Art. 3a al. 6 | introduit | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 3b | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3b | abrogé | 19.01.2021 | 19.01.2021 | 2021_006 |
 | Art. 3b al. 1, a) | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
@@ -357,6 +373,7 @@ Arrête:
 | Art. 3c | abrogé | 15.04.2021 | 19.04.2021 | 2021_046 |
 | Art. 4 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 4 al. 1 | modifié | 01.06.2021 | 01.06.2021 | 2021_063 |
 | Art. 6 al. 1 | modifié | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 7 al. 3 | modifié | 08.02.2021 | 22.02.2021 | 2021_014 |
 | Art. 11 al. 1 | modifié | 06.01.2021 | 09.01.2021 | 2021_001 |
@@ -400,3 +417,4 @@ Arrête:
 | Art. 14 al. 1 | modifié | 02.03.2021 | 01.03.2021 | 2021_028 |
 | Art. 14 al. 1 | modifié | 22.03.2021 | 01.04.2021 | 2021_039 |
 | Art. 14 al. 1 | modifié | 15.04.2021 | 19.04.2021 | 2021_046 |
+| Art. 14 al. 1 | modifié | 01.06.2021 | 01.06.2021 | 2021_063 |
