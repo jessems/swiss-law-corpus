@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordonnance du 11 novembre 2020 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2021-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210122/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210122-fr-xml-1.xml"
+version: "2021-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210602/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210602-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection civile
 
 (OPCi)
 
-du 11 novembre 2020 (Etat le 22 janvier 2021)
+du 11 novembre 2020 (Etat le 2 juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1243,9 +1243,9 @@ Annexe 2
 | Sous-officier d’infrastructure | Sof infra | Préposé à l’infrastructure | CC C gr infra Service pratique | Canton Canton | 5 à 12 5 à 7 |  |
 | Sous-officier du matériel | Sof mat | Préposé au matériel | CC C gr mat Service pratique | Canton Canton | 5 à 12 5 à 7 |  |
 | Sous-officier des transports | Sof trsp | Chauffeur | CC C gr trsp Service pratique | Canton Canton | 5 à 12 5 à 7 |  |
-| Sergent-major | Sgtm | Sof infra, sof mat,<br>sof trsp | CC sgtm Service pratique | Canton Canton | 5 à 12 5 à 7 | Sergent-major |
-| Fourrier | Four | Ordonnance de bureau | CC four Service pratique | Canton Canton | 5 à 12 5 à 7 | Fourrier |
-| Officier <br>de la logistique | Of log | Sgtm, four, sof <br>cuis, sof infra, <br>sof mat, sof trsp | CC cond sct CCT C sct log Service pratique | OFPP Canton Canton | 5 5 5 à 9 | Chef de section |
+| Sergent-major | Sgtm | Sof (C gr) | CC sgtm Service pratique | Canton Canton | 5 à 12 5 à 7 | Sergent-major |
+| Fourrier | Four | Sof (C gr)<br>Ordonnance de bureau | CC four Service pratique | Canton Canton | 5 à 12 5 à 7 | Fourrier |
+| Officier <br>de la logistique | Of log | Sgtm, four, <br>sof (C gr) | CC cond sct CCT C sct log Service pratique | OFPP Canton Canton | 5 5 5 à 9 | Chef de section |
 | Chef du service <br>de la logistique | CS log | Of log | CC CS log CC cond bat | OFPP OFPP | 5 à 7 5 à 7 | Aide de commandement à l’échelon du bataillon |
 
 **7. Légendes**
