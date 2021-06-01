@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206713/de"
+version: "2021-06-02"
+source: "https://www.lexfind.ch/tolv/206770/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juni 2021)
+vom 4. Januar 2011 (Stand 2. Juni 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -416,8 +416,10 @@ Anhang 8
 Anhang 8
 Anhang 8
 Anhang 8
+Anhang 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -470,6 +472,7 @@ nGS-Fundstelle
 2019-089
 2020-042
 2021-042
+2021-046
 
 Erlassdatum
 03.02.2015
@@ -497,6 +500,7 @@ Erlassdatum
 03.12.2019
 19.05.2020
 11.05.2021
+01.06.2021
 
 Vollzugsbeginn
 01.01.2015
@@ -524,10 +528,10 @@ Vollzugsbeginn
 01.01.2020
 01.06.2020
 01.06.2021
+02.06.2021
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -555,7 +559,6 @@ nGS-Fundstelle
 2016-056
 2016-055
 2016-055
-2017-008
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -572,7 +575,6 @@ Erlassdatum
 19.04.2016
 17.05.2016
 17.05.2016
-22.11.2016
 
 Vollzugsbeginn
 01.02.2011
@@ -588,7 +590,6 @@ Vollzugsbeginn
 01.05.2016
 01.06.2016
 01.06.2016
-01.01.2017
 
 Bestimmung
 Erlass
@@ -604,12 +605,12 @@ Anhang 3
 Anhang 3
 Anhang 5
 Anhang 7
-Anhang 7
 
 5
 
 141.41
 Erlassdatum
+22.11.2016
 13.12.2016
 14.03.2017
 14.03.2017
@@ -623,6 +624,7 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.01.2017
 01.06.2017
 01.04.2017
 01.04.2017
@@ -636,6 +638,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 7
 Anhang 8
 Anhang 2
 Anhang 5
@@ -687,7 +690,6 @@ Art. 6
 19.05.2020
 26.05.2020
 23.06.2020
-25.08.2020
 
 01.01.2018
 01.01.2018
@@ -716,7 +718,6 @@ Art. 6
 01.06.2020
 01.07.2020
 17.03.2020
-01.11.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -745,7 +746,6 @@ Anhang 3
 Anhang 8
 Anhang 7
 Anhang 3
-Anhang 2
 
 6
 
@@ -757,16 +757,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -794,6 +794,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2017-008
 2017-017
 2017-023
 2017-023
@@ -823,8 +824,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-047
 2019-048
+2019-047
 2019-089
 2019-102
 2020-004
@@ -835,10 +836,10 @@ nGS-Fundstelle
 2020-042
 2020-043
 2020-054
-2020-067
 
 141.41
 Erlassdatum
+25.08.2020
 13.10.2020
 13.10.2020
 10.11.2020
@@ -846,8 +847,10 @@ Erlassdatum
 15.12.2020
 16.02.2021
 11.05.2021
+01.06.2021
 
 Vollzugsbeginn
+01.11.2020
 01.01.2021
 01.01.2021
 01.01.2021
@@ -855,14 +858,17 @@ Vollzugsbeginn
 01.01.2021
 18.02.2021
 01.06.2021
+02.06.2021
 
 Bestimmung
+Anhang 2
 Anhang 3
 Anhang 7
 Anhang 6
 Anhang 3
 Anhang 2
 Anhang 2
+Anhang 8
 Anhang 8
 
 Änderungstyp
@@ -873,8 +879,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-067
 2020-084
 2020-080
 2020-097
@@ -882,6 +891,7 @@ nGS-Fundstelle
 2020-122
 2021-012
 2021-042
+2021-046
 
 7
 
@@ -8556,23 +8566,47 @@ Umschreibung
 
 Grundlage
 
+GD.A.2311
+
+Gesundheitsdepartement
+
 Ausnahmezulassung
 zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
 
-Art. 4 der
+Art. 4 der eidgenös- Kantonsärztin
+sischen Verordnung oder Kantonsarzt
+über die Einschränkung der Zulassung
+von Leistungs­
+erbringern zur
+Tätigkeit zulasten
+der obligatorischen
+Krankenpflege­
+versicherung
+
+GD.A.2412
+
+Gesundheitsdepartement
+
+Bewilligung von
+Erleichterungen
+oder Ausnahmen
+von der Test- und
+Quarantänepflicht
+
+Art. 8 Abs. 4 der
 eidgenössischen
-Verordnung über
-die Einschränkung
-der Zulassung von
-Leistungserbringern zur Tätigkeit
-zulasten der
-obligatorischen
-Krankenpflegeversicherung
+Covid-19-Verordnung Massnahmen
+im Bereich des
+internationalen
+Personenverkehrs
 
-Kantonsärztin
-oder Kantonsarzt
+Leiterin oder Leiter
+sowie juristische
+Mitarbeiterinnen
+und Mitarbeiter
+des Rechtsdienstes
 
-GD.B.01.0112 Amt für
+GD.B.01.0113 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8613,7 +8647,7 @@ Kantonschemikerin
 oder
 Kantonschemiker
 
-GD.B.01.0312 Amt für
+GD.B.01.0313 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8634,12 +8668,11 @@ leitende Mitar­
 beitende des
 kantonalen Labors
 
-GD.A.2311
-
-Gesundheitsdepartement
-
 11	Eingefügt durch Abschnitt II des Nachtrags zur V über die Ausübung der medizinischen Berufe vom 11. Mai 2021, nGS 2021-042 (sGS 312.0).
-12 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+12	Eingefügt durch Abschnitt II des IV. Nachtrags zur VV zur eidg V über Massnahmen in der
+besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 1. Juni 2021, nGS 2021-046
+(sGS 313.2).
+13 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -8656,7 +8689,7 @@ Umschreibung
 
 Grundlage
 
-GD.B.01.0413 Amt für
+GD.B.01.0414 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8694,7 +8727,7 @@ oder Kantonschemiker und
 Chemikalieninspektorin
 oder Chemikalieninspektor
 
-GD.B.01.0614 Amt für
+GD.B.01.0615 Amt für
 Verbraucherschutz und
 Veterinär­­wesen
 
@@ -8716,7 +8749,7 @@ amtlicher Fachexperte sowie
 amtliche Fachassistentin oder
 amtlicher Fachassistent
 
-GD.B.01.0714 Amt für
+GD.B.01.0715 Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -8737,7 +8770,7 @@ Fachassistentin
 oder amtlicher
 Fachassistent
 
-GD.B.01.0814 Amt für
+GD.B.01.0815 Amt für
 Verbraucherschutz und
 Veterinär­wesen
 
@@ -8760,8 +8793,8 @@ Amt für
 Verbraucherschutz und
 Veterinärwesen
 
-13 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-14	Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+14 Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+15	Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -8778,7 +8811,7 @@ Umschreibung
 
 Grundlage
 
-GD.B.01.0915 Amt für
+GD.B.01.0916 Amt für
 Verbraucherschutz und
 Veterinär-­
 wesen
@@ -8810,7 +8843,7 @@ amtlicher Fachassistent: Tierschutz, Tierseuchen,
 Tierarzneimittel
 und Lebensmittel
 
-GD.B.01.1016 Amt für
+GD.B.01.1017 Amt für
 Verbraucherschutz und
 Veterinärwesen
 
@@ -8830,6 +8863,6 @@ sowie Fachbearbeiterin oder Fach­bearbeiter der Abteilung Tierschutz
 und auffällige
 Hunde
 
-15 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-16	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
+16 Eingefügt durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+17	Eingefügt durch Abschnitt II Ziff. 1 der Hundeverordnung vom 3. Dezember 2019, nGS
 2019-089.
