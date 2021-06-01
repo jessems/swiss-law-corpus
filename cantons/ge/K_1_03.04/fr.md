@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département chargé de la santé"
 lang: "fr"
-version: "2020-09-09"
-source: "https://www.lexfind.ch/tolv/201664/fr"
+version: "2021-06-02"
+source: "https://www.lexfind.ch/tolv/218755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
 
-Texte en vigueur
-Dernières modifications au 9 septembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 2 juin 2021
 
 Règlement fixant les émoluments
 perçus par le département chargé
@@ -79,11 +80,7 @@ cession de sperme, au sens de l'article 3 du
 règlement d'application de la loi fédérale sur
 la procréation médicalement assistée (ciaprès : le règlement)
 400 fr.
-2° pour la délivrance de l'autorisation
-d'exploiter un laboratoire au sens de l'article
-5 du règlement précité
-400 fr.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
 
@@ -96,6 +93,7 @@ g)
 
 h)
 i)
+
 j)
 k)
 l)
@@ -106,6 +104,9 @@ n)
 
 o)
 
+2° pour la délivrance de l'autorisation
+d'exploiter un laboratoire au sens de l'article
+5 du règlement précité
 3° pour la modification de l'autorisation délivrée
 au laboratoire précité
 autorisations diverses en fonction du temps
@@ -134,8 +135,8 @@ vaccination, certificat sanitaire
 pièces délivrées en vertu des dispositions légales
 tant fédérales que cantonales sur l'exhumation et
 le transport des cadavres
-attestation d'inscription (pratique
-complémentaire, technicien-dentiste)
+attestation d'inscription (technicienne ou
+technicien-dentiste)
 carnet à souches d'ordonnances pour stupéfiants
 (par série de 5 pièces à la fois), le carnet
 émoluments divers :
@@ -167,11 +168,11 @@ examen d’une requête et autorisation
 d’acquisition, de mise en service et d’utilisation
 d’un équipement médico-technique lourd
 
-Art. 2(24)
-
+400 fr.
 200 fr.
 100 à
 1 500 fr.
+
 1 500 fr.
 5 000 fr.
 
@@ -180,10 +181,12 @@ Art. 2(24)
 250 fr.
 
 10 fr.
+
 150 fr.
-400 fr.(4)
+400 fr.(27)
 25 fr.(5)
 30 fr.
+
 2 fr.
 1 fr.
 30 fr.
@@ -195,12 +198,13 @@ Art. 2(24)
 
 250 fr.
 150 fr.(14)
-1 800 fr.(25)
 
-Service du pharmacien cantonal
-silgeneve, 2
+1 800 fr.(25)
+Source SILGENEVE PUBLIC, 2
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
+
+Art. 2(24) Service du pharmacien cantonal
 Le département chargé de la santé, soit pour lui le service du pharmacien cantonal, est autorisé à percevoir les
 émoluments suivants :
 a) autorisation de pratiquer une profession de la
@@ -285,8 +289,7 @@ fédérale sur les produits thérapeutiques, du
 2° par heure de préparation et de rédaction du
 rapport
 250 fr.
-
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
 i) inspections diverses et inspections effectuées en
@@ -305,6 +308,7 @@ page
 
 250 fr.
 30 fr.
+
 2 fr.
 1 fr.
 30 fr.
@@ -366,7 +370,7 @@ et au contrôle des installations
 découpe, même en cas de conformité, sont
 soumises aux émoluments prévus à la lettre
 a(10)
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
 e) analyses et expertises effectuées à la demande
@@ -441,6 +445,7 @@ carte)
 300 fr.
 100 fr. à
 1 000 fr.
+
 200 fr. à
 500 fr.
 
@@ -448,11 +453,12 @@ carte)
 
 30 fr. à
 90 fr.
+
 25 fr.
 
 350 fr.
 100 fr.
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
 une pharmacie vétérinaire, un inspecteur des
@@ -535,7 +541,7 @@ du 21 février 2007(10)
 Art. 3A(22) Commission cantonale d'éthique de la recherche
 Le département chargé de la santé, soit pour lui la commission cantonale d'éthique de la recherche, est autorisé
 à percevoir les émoluments suivants :
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
 a) examen des protocoles sans financement
@@ -569,11 +575,13 @@ par heure d’inspection sur site
 500 à 1 300 fr.
 100 à 500 fr.
 200 fr. par heure
+
 1 200 à 3 500 fr.
 800 à 2 200 fr.
 150 à 600 fr.
 800 à 4 000 fr.
 200 fr. par heure
+
 6 000 fr.
 4 000 fr.
 400 à 800 fr.
@@ -651,7 +659,7 @@ vigueur
 
 01.07.2009
 18.02.2010
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE K 1 03.04: Règlement fixant les émoluments perçus par le département chargé ...
 7. n.t. : rectification selon 7C/1, B 2 05
@@ -687,6 +695,7 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 24. n.t. : 1/a, 1/b, 2
 25. n. : 1/o
 26. n. : 1/b 3°, 2/b 5°
+27. n.t. : 1/j
 
 18.05.2010
 
@@ -735,11 +744,13 @@ a. : 3/1h (d. : 3/1i-j >> 3/1h-i)
 18.12.2019
 15.01.2020
 02.09.2020
+26.05.2021
 
 02.10.2019
 23.10.2019
 01.01.2020
 18.01.2020
 09.09.2020
+02.06.2021
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
