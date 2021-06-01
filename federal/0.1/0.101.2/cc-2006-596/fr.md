@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Règlement de la Cour européenne des droits de l'homme du 4 novembre 1998"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2006-596-20200101-fr-xml-1.xml"
+version: "2021-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20210602/fr/xml/fedlex-data-admin-ch-eli-cc-2006-596-20210602-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,9 +15,9 @@ RO **2006** 3961
 
 Texte original
 
-Règlement <br>de la Cour européenne des droits de l’homme**<sup>[^1]</sup>**
+Règlement <br>de la Cour européenne des droits de l’homme[^1]
 
-du 4 novembre 1998 (Etat le 1<sup>er</sup> janvier 2020)
+du 4 novembre 1998 (Etat le 2 juin 2021)
 
 La Cour européenne des droits de l’homme,
 
@@ -112,6 +112,8 @@ Un juge ne peut être relevé de ses fonctions que si les autres juges, réunis 
 <sup>4.</sup> Les présidents et vice-présidents continuent d’exercer leurs fonctions jusqu’à l’élection de leurs successeurs.
 
 <sup>5.</sup> Les élections visées au par. 1 du présent article ont lieu au scrutin secret; seuls y participent les juges élus présents. Si aucun candidat ne réunit la majorité absolue des suffrages exprimés, il est procédé à un ou plusieurs tours additionnels de scrutin jusqu’à ce qu’un candidat ait réuni la majorité absolue. À l’issue de chaque tour, tout candidat ayant recueilli moins de cinq voix sera éliminé. Si plus de deux candidats ayant obtenu au moins cinq voix restent encore en lice, celui ayant recueilli le plus petit nombre de voix sera également éliminé. Si plus d’un candidat se trouve dans cette situation, seul est éliminé le candidat qui vient en dernier dans l’ordre de préséance selon l’art. 5 du présent règlement. En cas de partage des voix entre deux candidats lors du tour de scrutin final, préférence est donnée au juge qui a la préséance selon le même art. 5.
+
+<sup>6.</sup> Les règles fixées au paragraphe précédent s’appliquent aux élections visées au par. 2 de cet article. Cependant, lorsque plus d’un tour de scrutin est nécessaire pour que l’un des candidats réunisse la majorité requise, seul le candidat ayant recueilli le plus petit nombre de voix est éliminé à l’issue de chaque tour de scrutin.
 
 ###### Art. 9 Fonctions du président de la Cour
 
@@ -1227,7 +1229,7 @@ L’application de toute disposition concernant le fonctionnement interne de la 
 
 Le présent règlement entre en vigueur le 1<sup>er</sup> novembre 1998.
 
-[^1]: Cette nouvelle version inclut les Am. adoptés par la Cour et mentionnés en note de bas de page à l’art. 117 (RO 2019 35 2489 4281, 2020 429). Les annexes ne sont pas publiées au RO; les textes en français peuvent être consultés sur le site Internet de la Cour: www.echr.coe.int.
+[^1]: Cette nouvelle version inclut les Am. adoptés par la Cour et mentionnés en note de bas de page à l’art. 117 (RO 2019 35, 2489, 4281; 2020 429; 2022 223). Les annexes ne sont pas publiées au RO; les textes en français peuvent être consultés sur le site Internet de la Cour: www.echr.coe.int.
 [^2]: RS 0.101
 [^3]: RS 0.101.06, 0.101.07, 0.101.09, 0.101.093
-[^4]: Les Am. adoptés le 8 déc. 2000 sont entrés en vigueur immédiatement. Les Am. adoptés les 17 juin et 8 juil. 2002 sont entrés en vigueur le 1er oct. 2002. Les Am. adoptés le 7 juil. 2003 sont entrés en vigueur le 1er nov. 2003. Les Am. adoptés le 13 déc. 2004 sont entrés en vigueur le 1er mars 2005. Les Am. adoptés le 4 juil. 2005 sont entrés en vigueur le 3 oct. 2005. Les Am. adoptés le 7 nov. 2005 sont entrés en vigueur le 1er déc. 2005. Les Am. adoptés le 29 mai 2006 sont entrés en vigueur le 1er juil. 2006. Les Am. adoptés le 14 mai 2007 sont entrés en vigueur le 1er juil. 2007. Les Am. adoptés le 11 déc. 2007, les 22 sept. et 1er déc. 2008 sont entrés en vigueur le 1er janv. 2009. Les Am. adoptés le 29 juin 2009 sont entrés en vigueur le 1er juil. 2009. Les Am. adoptés le 16 nov. 2009 sont entrés en vigueur le 1er déc. 2009. Les Am. relatifs au Protocole no 14 à la Convention, adoptés les 13 nov. 2006 et 14 mai 2007, sont entrés en vigueur le 1er juin 2010. Les Am. adoptés le 21 fév. 2011 sont entrés en vigueur le 1er avr. 2011. Les Am. adoptés le 16 jan. 2012 sont entrés en vigueur le 1er fév. 2012. Les Am. adoptés le 20 fév. 2012 sont entrés en vigueur le 1er mai 2012. Les Am. adoptés le 2 avr. 2012 sont entrés en vigueur le 1er sep. 2012. Les Am. adoptés les 14 jan. et 6 fév. 2013 sont entrés en vigueur le 1er mai 2013. Les Am. adoptés le 6 mai 2013 sont entrés en vigueur les 1er juil. 2013 et 1er jan. 2014. Les Am. adoptés les 14 avr. et 23 juin 2014 sont entrés en vigueur le 1er juil. 2014. Certains Am. adoptés le 1er juin 2015 sont entrés immédiatement en vigueur. Les Am. à l’Art. 47 adoptés les 1er juin et 5 oct. 2015 sont entrés en vigueur le 1er jan. 2016. Les Am. à l’Art. 8 adoptés le 19 sep. 2016 sont entrés en vigueur à la même date. Les Am. adoptés le 14 nov. 2016 sont entrés en vigueur à la même date. Les Am. à l’Art. 29 adoptés le 16 avr. 2018 sont entrés en vigueur à la même date. Les Am. adoptés le 19 sep. 2016 sont entrés en vigueur le 1er août 2018. L’Am. à l’Art. 29 § 1 adopté le 3 juin 2019 est entré en vigueur à la même date. Les Am. aux Art. 27a et 52a adoptés le 9 septembre 2019 sont entrés en vigueur à la même date. Les Am. adoptés le 4 novembre 2019 sont entrés en vigueur le 1er janvier 2020.
+[^4]: Les Am. adoptés le 8 déc. 2000 sont entrés en vigueur immédiatement. Les Am. adoptés les 17 juin et 8 juil. 2002 sont entrés en vigueur le 1er oct. 2002. Les Am. adoptés le 7 juil. 2003 sont entrés en vigueur le 1er nov. 2003. Les Am. adoptés le 13 déc. 2004 sont entrés en vigueur le 1er mars 2005. Les Am. adoptés le 4 juil. 2005 sont entrés en vigueur le 3 oct. 2005. Les Am. adoptés le 7 nov. 2005 sont entrés en vigueur le 1er déc. 2005. Les Am. adoptés le 29 mai 2006 sont entrés en vigueur le 1er juil. 2006. Les Am. adoptés le 14 mai 2007 sont entrés en vigueur le 1er juil. 2007. Les Am. adoptés le 11 déc. 2007, les 22 sept. et 1er déc. 2008 sont entrés en vigueur le 1er janv. 2009. Les Am. adoptés le 29 juin 2009 sont entrés en vigueur le 1er juil. 2009. Les Am. adoptés le 16 nov. 2009 sont entrés en vigueur le 1er déc. 2009. Les Am. relatifs au Protocole no 14 à la Convention, adoptés les 13 nov. 2006 et 14 mai 2007, sont entrés en vigueur le 1er juin 2010. Les Am. adoptés le 21 fév. 2011 sont entrés en vigueur le 1er avr. 2011. Les Am. adoptés le 16 jan. 2012 sont entrés en vigueur le 1er fév. 2012. Les Am. adoptés le 20 fév. 2012 sont entrés en vigueur le 1er mai 2012. Les Am. adoptés le 2 avr. 2012 sont entrés en vigueur le 1er sep. 2012. Les Am. adoptés les 14 jan. et 6 fév. 2013 sont entrés en vigueur le 1er mai 2013. Les Am. adoptés le 6 mai 2013 sont entrés en vigueur les 1er juil. 2013 et 1er jan. 2014. Les Am. adoptés les 14 avr. et 23 juin 2014 sont entrés en vigueur le 1er juil. 2014. Certains Am. adoptés le 1er juin 2015 sont entrés immédiatement en vigueur. Les Am. à l’Art. 47 adoptés les 1er juin et 5 oct. 2015 sont entrés en vigueur le 1er jan. 2016. Les Am. à l’Art. 8 adoptés le 19 sep. 2016 sont entrés en vigueur à la même date. Les Am. adoptés le 14 nov. 2016 sont entrés en vigueur à la même date. Les Am. à l’Art. 29 adoptés le 16 avr. 2018 sont entrés en vigueur à la même date. Les Am. adoptés le 19 sep. 2016 sont entrés en vigueur le 1er août 2018. L’Am. à l’Art. 29 § 1 adopté le 3 juin 2019 est entré en vigueur à la même date. Les Am. aux Art. 27a et 52a adoptés le 9 septembre 2019 sont entrés en vigueur à la même date. Les Am. adoptés le 4 novembre 2019 sont entrés en vigueur le 1er janvier 2020. Les Am. à l’art. 8 qui ont été adoptés le 2 juin 2021 sont entrés en vigueur à la même date.
