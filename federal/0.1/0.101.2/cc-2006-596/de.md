@@ -4,8 +4,8 @@ sr: "0.101.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/596"
 title: "Verfahrensordnung des Europäischen Gerichtshofs für Menschenrechte vom 4. November 1998"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2006-596-20200101-de-xml-1.xml"
+version: "2021-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/596/20210602/de/xml/fedlex-data-admin-ch-eli-cc-2006-596-20210602-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ AS **2006** 3961
 
 Verfahrensordnung <br>des Europäischen Gerichtshofs für Menschenrechte**<sup>[^1]</sup>**
 
-vom 4. November 1998 (Stand am 1. Januar 2020)
+vom 4. November 1998 (Stand am 2. Juni 2021)
 
 Der Europäische Gerichtshof für Menschenrechte,
 
@@ -112,6 +112,8 @@ Ein Richter kann nur entlassen werden, wenn die anderen Richter im Plenum mit de
 <sup>(4)</sup> Die Präsidenten und die Vizepräsidenten führen ihre Geschäfte bis zur Wahl ihrer Nachfolger weiter.
 
 <sup>(5)</sup> Die in Absatz 1 vorgesehenen Wahlen finden in geheimer Abstimmung statt; stimmberechtigt sind nur die anwesenden gewählten Richter. Erreicht kein Bewerber die absolute Mehrheit der abgegebenen Stimmen, so finden ein oder mehrere weitere Wahlgänge statt, bis ein Bewerber die absolute Mehrheit erreicht hat. Nach jedem Wahlgang scheiden alle Bewerber aus, die weniger als fünf Stimmen erhalten haben. Haben mehr als zwei Bewerber mindestens fünf Stimmen erhalten, scheidet derjenige, der die wenigsten Stimmen erhalten hat, ebenfalls aus. Trifft dies auf mehrere Bewerber zu, so scheidet nur der nach Artikel 5 rangjüngste Bewerber aus. Bei Stimmengleichheit zwischen zwei Bewerbern im letzten Wahlgang wird dem nach Artikel 5 rangälteren Richter der Vorzug gegeben.
+
+<sup>(6)</sup> Die Regelung nach Absatz 5 gilt auch für die in Absatz 2 vorgesehenen Wahlen. Falls mehr als ein Wahlgang nötig ist, damit einer der Bewerber die erforderliche Mehrheit erreicht, scheidet nach jedem Wahlgang nur derjenige Bewerber aus, der die wenigsten Stimmen erhalten hat.
 
 ###### Art. 9 Aufgaben des Präsidenten des Gerichtshofs
 
@@ -1225,15 +1227,15 @@ Die Anwendung von Bestimmungen, welche die interne Arbeitsweise des Gerichtshofs
 
 <sup>(2)</sup> Der Kanzler informiert die Vertragsparteien über die Vorschläge des Gerichtshofs zur Änderung der Bestimmungen der Verordnung, die unmittelbar die Durchführung von Verfahren vor ihm betreffen, und gibt ihnen die Gelegenheit zur schriftlichen Stellungnahme zu den betreffenden Vorschlägen. Ebenso gibt er den Organisationen mit Erfahrung in der Vertretung der Beschwerdeführer vor dem Gerichtshof sowie den Anwaltsverbänden die Gelegenheit, zu den Vorschlägen Stellung zu nehmen.
 
-###### Art. 117 Inkrafttreten der Verfahrensordnung<br>(bisheriger Art. 112[^8])
+###### Art. 117 Inkrafttreten der Verfahrensordnung <br>(bisheriger Art. 112[^8])
 
 Diese Verfahrensordnung tritt am 1. November 1998 in Kraft.
 
-[^1]: Neue Fassung unter Berücksichtigung der in der Fussnote zu Art. 117 aufgeführten Änd. (AS 2019 35 2489 4281, 2020 429). Die Anlagen werden in der AS nicht veröffentlicht. Ihre französischen Texte können auf der Internetseite des Gerichtshofs: www.echr.coe.int eingesehen werden.
+[^1]: Neue Fassung unter Berücksichtigung der in der Fussnote zu Art. 117 aufgeführten Änd. (AS 2019 35, 2489, 4281; 2020 429; 2022 223). Die Anlagen werden in der AS nicht veröffentlicht. Ihre französischen Texte können auf der Internetseite des Gerichtshofs: www.echr.coe.int eingesehen werden.
 [^2]: SR 0.101
 [^3]: SR 0.101.06,0.101.07,0.101.09,0.101.093
 [^4]: Deutschland, Österreich: Berichterstatter
 [^5]: Liechtenstein, Österreich: Rechtsmittel
 [^6]: Liechtenstein: den Urteilsspruch; Deutschland und Österreich: den Urteilstenor
 [^7]: Liechtenstein und Österreich: Verfahrenshilfe
-[^8]: Die am 8. Dez. 2000 angenommenen Änd. sind sofort in Kraft getreten. Die am 17. Juni und 8. Juli 2002 angenommenen Änd. sind am 1. Okt. 2002 in Kraft getreten. Die am 7. Juli 2003 angenommenen Änd. sind am 1. Nov. 2003 in Kraft getreten. Die am 13. Dez. 2004 angenommenen Änd. sind am 1. März 2005 in Kraft getreten. Die am 4. Juli 2005 angenommenen Änd. sind am 3. Okt. 2005 in Kraft getreten. Die am 7. Nov. 2005 angenommenen Änd. sind am 1. Dez. 2005 in Kraft getreten. Die am 29. Mai 2006 angenommenen Änd. sind am 1. Juli 2006 in Kraft getreten. Die am 14. Mai 2007 angenommenen Änd. sind am 1. Juli 2007 in Kraft getreten. Die am 11. Dez. 2007, 22. Sept. und 1. Dez. 2008 angenommenen Änd. sind am 1. Jan. 2009 in Kraft getreten. Die am 29. Juni 2009 angenommenen Änd. sind am 1. Juli 2009 in Kraft getreten. Die am 16. Nov. 2009 angenommenen Änd. sind am 1. Dez. 2009 in Kraft getreten. Die am 13. Nov. 2006 und 14. Mai 2007 angenommenen Änd. betreffend das Protokoll Nr. 14 zur Konvention sind am 1. Juni 2010 in Kraft getreten. Die am 21. Feb. 2011 angenommenen Änd. sind am 1. April 2011 in Kraft getreten. Die am 16. Jan. 2012 angenommenen Änd. sind am 1. Feb. 2012 in Kraft getreten. Die am 20. Feb. 2012 angenommenen Änd. sind am 1. Mai 2012 in Kraft getreten. Die am 2. April 2012 angenommenen Änd. sind am 1. Sept. 2012 in Kraft getreten. Die am 14. Jan. und 6. Feb. 2013 angenommenen Änd. sind am 1. Mai 2013 in Kraft getreten. Die am 6. Mai 2013 angenommenen Änd. sind am 1. Juli 2013 und 1. Jan. 2014 in Kraft getreten. Die am 14. April und 23. Juni 2014 angenommenen Änd. sind am 1. Juli 2014 in Kraft getreten. Einige der am 1. Juni 2015 angenommenen Änd. sind sofort in Kraft getreten. Die am 1. Juni und 5. Okt. 2015 angenommenen Änd. an Art. 47 sind am 1. Jan. 2016 in Kraft getreten. Die am 19. Sept. 2016 angenommenen Änd. an Art. 8 sind am selben Datum in Kraft getreten. Die am 14. Nov. 2016 angenommenen Änd. sind am selben Datum in Kraft getreten. Die am 16. April 2018 angenommenen Änd. an Art. 29 sind am selben Datum in Kraft getreten. Die am 19. Sept. 2016 angenommenen Änd. sind am 1. Aug. 2018 in Kraft getreten. Die am 3. Juni 2019 angenommene Änd. an Art. 29 Abs. 1 ist am selben Datum in Kraft getreten. Die am 9. Sept. 2019 angenommenen Änd. an Art. 27a und 52a sind am selben Datum in Kraft getreten Die am 4. Nov. 2019 angenommenen Änd. sind am 1. Jan. 2020 in Kraft getreten.
+[^8]: Die am 8. Dez. 2000 angenommenen Änd. sind sofort in Kraft getreten. Die am 17. Juni und 8. Juli 2002 angenommenen Änd. sind am 1. Okt. 2002 in Kraft getreten. Die am 7. Juli 2003 angenommenen Änd. sind am 1. Nov. 2003 in Kraft getreten. Die am 13. Dez. 2004 angenommenen Änd. sind am 1. März 2005 in Kraft getreten. Die am 4. Juli 2005 angenommenen Änd. sind am 3. Okt. 2005 in Kraft getreten. Die am 7. Nov. 2005 angenommenen Änd. sind am 1. Dez. 2005 in Kraft getreten. Die am 29. Mai 2006 angenommenen Änd. sind am 1. Juli 2006 in Kraft getreten. Die am 14. Mai 2007 angenommenen Änd. sind am 1. Juli 2007 in Kraft getreten. Die am 11. Dez. 2007, 22. Sept. und 1. Dez. 2008 angenommenen Änd. sind am 1. Jan. 2009 in Kraft getreten. Die am 29. Juni 2009 angenommenen Änd. sind am 1. Juli 2009 in Kraft getreten. Die am 16. Nov. 2009 angenommenen Änd. sind am 1. Dez. 2009 in Kraft getreten. Die am 13. Nov. 2006 und 14. Mai 2007 angenommenen Änd. betreffend das Protokoll Nr. 14 zur Konvention sind am 1. Juni 2010 in Kraft getreten. Die am 21. Feb. 2011 angenommenen Änd. sind am 1. April 2011 in Kraft getreten. Die am 16. Jan. 2012 angenommenen Änd. sind am 1. Feb. 2012 in Kraft getreten. Die am 20. Feb. 2012 angenommenen Änd. sind am 1. Mai 2012 in Kraft getreten. Die am 2. April 2012 angenommenen Änd. sind am 1. Sept. 2012 in Kraft getreten. Die am 14. Jan. und 6. Feb. 2013 angenommenen Änd. sind am 1. Mai 2013 in Kraft getreten. Die am 6. Mai 2013 angenommenen Änd. sind am 1. Juli 2013 und 1. Jan. 2014 in Kraft getreten. Die am 14. April und 23. Juni 2014 angenommenen Änd. sind am 1. Juli 2014 in Kraft getreten. Einige der am 1. Juni 2015 angenommenen Änd. sind sofort in Kraft getreten. Die am 1. Juni und 5. Okt. 2015 angenommenen Änd. an Art. 47 sind am 1. Jan. 2016 in Kraft getreten. Die am 19. Sept. 2016 angenommenen Änd. an Art. 8 sind am selben Datum in Kraft getreten. Die am 14. Nov. 2016 angenommenen Änd. sind am selben Datum in Kraft getreten. Die am 16. April 2018 angenommenen Änd. an Art. 29 sind am selben Datum in Kraft getreten. Die am 19. Sept. 2016 angenommenen Änd. sind am 1. Aug. 2018 in Kraft getreten. Die am 3. Juni 2019 angenommene Änd. an Art. 29 Abs. 1 ist am selben Datum in Kraft getreten. Die am 9. Sept. 2019 angenommenen Änd. an Art. 27a und 52a sind am selben Datum in Kraft getreten. Die am 4. Nov. 2019 angenommenen Änd. sind am 1. Jan. 2020 in Kraft getreten. Die am 2. Juni 2021 angenommenen Änd. an Art. 8 sind am selben Datum in Kraft getreten.
