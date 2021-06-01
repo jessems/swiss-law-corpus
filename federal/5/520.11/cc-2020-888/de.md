@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2021-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210122/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210122-de-xml-1.xml"
+version: "2021-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210602/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210602-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Zivilschutz
 
 (Zivilschutzverordnung, ZSV)
 
-vom 11. November 2020 (Stand am 22. Januar 2021)
+vom 11. November 2020 (Stand am 2. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
