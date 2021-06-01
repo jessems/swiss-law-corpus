@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2020-09-16"
-source: "https://www.lexfind.ch/tolv/201717/fr"
+version: "2021-06-02"
+source: "https://www.lexfind.ch/tolv/218806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 
-Texte en vigueur
-Dernières modifications au 16 septembre 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 2 juin 2021
 
 Règlement sur les professions de
 la santé
@@ -71,16 +72,17 @@ Par cabinet de groupe, on entend un groupement de cabinets individuels utilisant
 partageant du personnel. Chacun des cabinets individuels doit disposer de son propre numéro d’identification
 des entreprises dans le registre des entreprises et des établissements de la Confédération. (2)
 Art. 2
+
 Autorités compétentes
-1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées
-à la direction générale de la santé. Celle-ci les adresse pour préavis :
-a) au pharmacien cantonal pour les professions de pharmacien, de droguiste, d'opticien et d'optométriste;
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées
+
+à la direction générale de la santé. Celle-ci les adresse pour préavis :
+a) au pharmacien cantonal pour les professions de pharmacien, de droguiste, d'opticien et d'optométriste;
 b) au médecin cantonal pour les autres professions de la santé.
 2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département chargé de la santé (ci-après :
-
 département), soit pour lui la direction générale de la santé, délivre l’autorisation de pratiquer, sous la forme
 d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
 Art. 3
@@ -136,12 +138,12 @@ Service de garde
 1 En application de l'article 93 de la loi, les ambulanciers ainsi que les professionnels de la santé exerçant sous
 leur propre responsabilité une des professions suivantes sont astreints à un service de garde :
 – médecin;
+Source SILGENEVE PUBLIC, 2
+
+rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 – médecin-dentiste;
 – chiropraticien;
 – pharmacien;
-silgeneve, 2
-
-rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 – vétérinaire;
 – infirmier;
 – sage-femme.
@@ -205,13 +207,13 @@ Art. 14
 Contenu autorisé
 1 Toute publicité doit faire mention des titres ou statuts tels qu’ils figurent dans les autorisations. Les publicités
 peuvent en outre faire état des spécialisations et titres admis au niveau fédéral.
-2 Les informations diffusées, qui peuvent porter sur les prestations offertes, l’affiliation à des associations ou les
-heures d’ouverture, doivent être objectives.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
-3 Les professionnels de la santé peuvent faire état de leur parcours professionnel au sein des centres de
+2 Les informations diffusées, qui peuvent porter sur les prestations offertes, l’affiliation à des associations ou les
 
+heures d’ouverture, doivent être objectives.
+3 Les professionnels de la santé peuvent faire état de leur parcours professionnel au sein des centres de
 formation reconnus de leur profession et des institutions autorisées par les autorités.
 4 Après consultation des associations concernées, la direction générale de la santé peut régler par directives
 les aspects propres à certaines professions de la santé.
@@ -276,8 +278,7 @@ fédéral.
 2 Toute personne qui ne possède pas les titres mentionnés à l'alinéa 1 ne peut exercer que sous surveillance
 professionnelle. Elle doit être inscrite au registre des professions médicales universitaires visé à l'article 51 de
 la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.
-
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 3 La profession de médecin-dentiste sous surveillance ne peut être exercée que sous la responsabilité d'un
@@ -347,7 +348,7 @@ c) de prescrire tous médicaments;
 d) d'exécuter toute opération chirurgicale;
 e) de pratiquer l'obstétrique;
 f) de pratiquer la médecine préventive.
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 Art. 27
@@ -418,7 +419,7 @@ indépendant, ou à titre dépendant sous sa propre responsabilité, doit être 
 a) d’un master en psychologie;
 b) d’une licence en psychologie;
 c) d’un diplôme en psychologie;
-silgeneve, 6
+Source SILGENEVE PUBLIC, 6
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 d) d’un diplôme étranger en psychologie reconnu en vertu du droit fédéral.
@@ -490,7 +491,7 @@ Art. 37
 Assistants dentaires
 
 Titre
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 L’exercice de la profession d’assistant dentaire est réservé aux titulaires d’un diplôme d’assistant dentaire
@@ -566,7 +567,7 @@ Art. 46
 
 Droits
 
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 1 Les diététiciens inscrits ont le droit de prendre en charge d’un point de vue nutritionnel des individus ou des
@@ -640,7 +641,7 @@ c) d’informer le patient sur sa santé buccale et de l’éduquer sur les moye
 d) de procéder à une fluoration préventive;
 e) de prendre des empreintes et de réaliser des modèles d’études;
 f) de réaliser des tests salivaires ou microbiens;
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 g) de procéder au polissage et à l'ajustage des marges d'obturations existantes;
@@ -712,7 +713,7 @@ Titre
 1 L'exercice de la profession d'opticien est réservé :
 a) pour les opticiens du groupe a, aux titulaires du diplôme fédéral d'opticien ou d'un titre étranger reconnu
 par l'autorité fédérale;
-silgeneve, 10
+Source SILGENEVE PUBLIC, 10
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 b) pour les opticiens du groupe b, aux titulaires du certificat fédéral de capacité d'opticien ou d'un titre étranger
@@ -782,7 +783,7 @@ son intervention en accord avec l’usager et en assume les responsabilités.
 3 Les physiothérapeutes n’ont pas le droit :
 a) de prescrire, d’administrer ou de remettre des médicaments;
 b) de pratiquer des actes de radiologie.
-silgeneve, 11
+Source SILGENEVE PUBLIC, 11
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 
@@ -851,7 +852,7 @@ Devoirs
 1 Toute anomalie de la grossesse, de l’accouchement ou des suites de couches oblige les sages-femmes à
 faire immédiatement appel à un médecin. Les cas d’extrême urgence et l’assistance à personne en danger sont
 réservés.
-silgeneve, 12
+Source SILGENEVE PUBLIC, 12
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 2 Les sages-femmes doivent déclarer toute naissance à l’officier de l’état civil, conformément à l’ordonnance
@@ -917,7 +918,7 @@ a) de documenter et de procurer aux médecins les informations nécessaires pour
 (images, acquisition de données anatomophysiologiques diverses);
 b) de réaliser de manière autonome ou en collaboration avec le médecin, les examens et les traitements en
 radiologie médicale (radiodiagnostic, médecine nucléaire, radio-oncologie);
-silgeneve, 13
+Source SILGENEVE PUBLIC, 13
 
 rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
 c) de participer à la prise en charge efficace du patient, en s’adaptant aux diverses situations (urgences,
@@ -950,6 +951,55 @@ et prescriptions du médecin traitant.
 
 Titre V
 
+(3)
+
+Auxiliaires de soins
+
+Art. 81A(3) Liste des auxiliaires de soins
+1 Les auxiliaires des soins sont :
+– assistantes ou assistants en pharmacie;
+– aides en soins et accompagnement;
+– aides-soignantes ou aides-soignants avec certificat reconnu par la Croix-Rouge suisse;
+– animatrices ou animateurs socio-culturels;
+– assistantes ou assistants socio-éducateurs;
+– éducatrices ou éducateurs de l'enfance;
+– secouristes;
+– techniciennes ou techniciens en analyses biomédicales;
+– techniciennes ou techniciens en salle d'opération;
+– auxiliaires de santé Croix-Rouge.
+2 Les situations particulières de professions non référencées à l’alinéa 1 qui correspondraient aux termes de
+l’article 81B, alinéa 1, lettres a et b, peuvent faire l’objet d’une demande de dérogation à la direction générale
+de la santé.
+Art. 81B(3) Délégation des actes de soins
+1 Il appartient aux associations professionnelles reconnues ou aux employeuses ou employeurs de préciser
+dans des règles de bonnes pratiques :
+a) les actes de soins que leurs membres ou employées et employés peuvent déléguer;
+b) à quelles professions les actes de soins peuvent être délégués;
+c) les formations dont doivent impérativement disposer les auxiliaires de soins à qui les actes de soins
+peuvent être délégués;
+d) d'éventuels modules de formations continues complémentaires nécessaires à la réalisation et à la
+poursuite de ces actes de soins.
+2 Avant d'être soumise à la direction générale de la santé pour approbation, la procédure de délégation doit
+faire l'objet d'un concept écrit et validé par l’institution de santé, ainsi que par la professionnelle ou le
+professionnel de la santé responsable du domaine d’activité concerné ou de l’entité requérante.
+3 Selon les cas, pour assurer la cohérence des pratiques dans un secteur d’activité, la direction générale de la
+santé peut exiger la validation d’un concept par une association faîtière professionnelle ou toute autre autorité
+qu’elle juge utile.
+4 La personne qui délègue un acte de soins est responsable du choix de l'auxiliaire de soins à qui elle délègue,
+qui ne peut accepter que les actes de soins délégués pour lesquels elle ou il a été formé.
+Source SILGENEVE PUBLIC, 14
+
+rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
+Art. 81C(3) Contrôle
+Les institutions de santé, les professionnelles ou professionnels de la santé responsables du domaine d’activité
+concerné ou les entités requérantes doivent tenir à jour un registre nominatif des auxiliaires de soins chargés
+d’actes de soins délégués et du ou de la responsable de leur supervision. Ce registre, ainsi que le concept de
+délégation, doivent être à disposition des autorités compétentes lors d'inspections.
+
+Titre VI
+
+(3)
+
 Dispositions finales et transitoires
 
 Art. 82
@@ -980,6 +1030,10 @@ médecine dentaire et assistant-vétérinaire, antérieure au 1er janvier 2018, 
 devoirs que les médecins, les médecins-dentistes et les vétérinaires autorisés à exercer sous surveillance
 professionnelle, sans droit de remplacement. Ils demeurent inscrits dans les registres professionnels et sont
 susceptibles de faire l'objet de sanctions prévues par la loi.
+Modification du 26 mai 2021
+7 Les institutions de santé, les professionnelles ou professionnels de la santé responsables du domaine
+d’activité concerné ou les entités requérantes visés à l'article 81B ont 2 ans à compter de l’entrée en vigueur
+de la modification du 26 mai 2021 pour se conformer aux exigences de cette disposition.(3)
 
 RSG
 
@@ -987,6 +1041,11 @@ Intitulé
 
 K 3 02.01 R sur les professions de la
 santé
+Modifications :
+1. n. : 19A; n.t. : 28/1
+2. n. : 1/2
+3. n. : (d. : titre V >> titre VI) titre V, 81A,
+81B, 81C, 84/7
 
 Date
 d'adoption
@@ -997,17 +1056,13 @@ vigueur
 30.05.2018
 
 06.06.2018
-silgeneve, 14
-
-rsGE K 3 02.01: Règlement sur les professions de la santé (RPS)
-Modifications :
-1. n. : 19A; n.t. : 28/1
-2. n. : 1/2
 
 12.12.2018
 09.09.2020
+26.05.2021
 
 19.12.2018
 16.09.2020
+02.06.2021
 
-silgeneve, 15
+Source SILGENEVE PUBLIC, 15
