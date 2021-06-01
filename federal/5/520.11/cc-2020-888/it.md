@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordinanza sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2021-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210122/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210122-it-xml-1.xml"
+version: "2021-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20210602/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20210602-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione civile
 
 (OPCi)
 
-dell’11 novembre 2020 (Stato 22 gennaio 2021) (Stato 22 gennaio 2021)
+dell’11 novembre 2020 (Stato 2 giugno 2021) (Stato 2 giugno 2021)
 
 Il Consiglio federale svizzero,
 
