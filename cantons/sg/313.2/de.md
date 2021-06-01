@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3164/show_as_json"
+version: "2021-06-02"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/313.2/versions/3168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung<br>zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie
 
-vom 12.12.2020 (Stand 01.06.2021)
+vom 12.12.2020 (Stand 02.06.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -37,10 +37,17 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Gesundheitsdepartement bewilligt:
 
-- a) den Betrieb eines Skigebiets;
-- b) Erleichterungen nach Art. 7 der Covid-19-Verordnung besondere Lage.
+- a)\* …
+- b)\* Erleichterungen nach Art. 7 der Covid-19-Verordnung besondere Lage;
+- c)\* Grossveranstaltungen, Pilotprojekte zur Durchführung von Grossveranstaltungen sowie Fach- und Publikumsmessen nach Art. 6a, Art. 6b<sup>quater</sup> und Art. 6b<sup>quinquies</sup> der Covid-19-Verordnung besondere Lage;
+- d)\* Erleichterungen und Ausnahmen von der Test- und Quarantänepflicht nach Art. 8 Abs. 4 der eidgenössischen Verordnung über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs vom 27. Januar 2021[^3].
 
-<sup>2</sup> Es kann der politischen Gemeinde Weisungen für den Vollzug der Covid-19-Verordnung besondere Lage erteilen.
+<sup>1<sup>bis</sup></sup> Das Bewilligungsgesuch für eine Grossveranstaltung, für ein Pilotprojekt zur Durchführung einer Grossveranstaltung oder für eine Fach- und Publikumsmesse kann eingereicht werden:\*
+
+- a) beim Gesundheitsdepartement;
+- b) bei der zuständigen politischen Gemeinde, wenn für die Veranstaltung auch kommunale Bewilligungen erforderlich sind. Die politische Gemeinde leitet das Bewilligungsgesuch unverzüglich dem Gesundheitsdepartement weiter.
+
+<sup>2</sup> Das Gesundheitsdepartement kann der politischen Gemeinde Weisungen für den Vollzug der Covid-19-Verordnung besondere Lage erteilen.\*
 
 ###### Art. 4 Amt für Wirtschaft und Arbeit
 
@@ -48,7 +55,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Ausgenommen sind:
 
-- a) Betriebe, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom 26. November 1995[^3] erforderlich ist;
+- a) Betriebe, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom 26. November 1995[^4] erforderlich ist;
 - b) stationäre Einrichtungen zur Betreuung und Pflege von Betagten;
 - c) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen Menschen mit Behinderung;
 - d) Gesundheitseinrichtungen sowie Praxen und Einrichtungen von Gesundheitsfachpersonen;
@@ -59,24 +66,22 @@ als Verordnung:[^2]
 
 <sup>1</sup> Das Amt für Soziales kontrolliert das Vorhandensein eines ausreichenden Schutzkonzepts und dessen Umsetzung in:
 
-- a) stationären Einrichtungen zur Betreuung und Pflege von Betagten nach Art. 33 Abs. 1 Satz 2 des Sozialhilfegesetzes vom 27. September 1998[^4];
-- b) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen Menschen mit Behinderung nach Art. 8 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 2012[^5].
+- a) stationären Einrichtungen zur Betreuung und Pflege von Betagten nach Art. 33 Abs. 1 Satz 2 des Sozialhilfegesetzes vom 27. September 1998[^5];
+- b) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen Menschen mit Behinderung nach Art. 8 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 2012[^6].
 
-<sup>2</sup> Es beaufsichtigt die Umsetzung der Besuchsregelung nach Art. 10 dieses Erlasses in stationären Einrichtungen zur Betreuung und Pflege von Betagten nach Art. 33 Abs. 1 Satz 2 des Sozialhilfegesetzes vom 27. September 1998[^6].
+<sup>2</sup> …\*
 
 ###### Art. 6 Kantonsarztamt
 
 <sup>1</sup> Das Kantonsarztamt kontrolliert das Vorhandensein eines ausreichenden Schutzkonzepts und dessen Umsetzung in Gesundheitseinrichtungen und Praxen und Einrichtungen von Gesundheitsfachpersonen.
 
-<sup>2</sup> Es beaufsichtigt die Umsetzung der Besuchsregelung nach Art. 11 dieses Erlasses.
+<sup>2</sup> …\*
 
-###### Art. 7 Amt für Militär und Zivilschutz
+<sup>3</sup> Es genehmigt Konzepte für gezielte und repetitive Tests nach Art. 6d Abs. 2 Bst. c der Covid-19-Verordnung besondere Lage im Hochschulbereich sowie betreffend Anbieterinnen und Anbieter der höheren Berufsbildung und der Weiterbildung.\*
 
-<sup>1</sup> Das Amt für Militär und Zivilschutz kontrolliert die Umsetzung der Schutzkonzepte von Skigebieten im Bereich der Beförderungsanlagen einschliesslich der Zugangs- und Wartebereiche sowie der Skipisten, Schlittelwege und anderen Schneesportanlagen.
+###### Art. 7\* …
 
-###### Art. 8 Polizeikräfte
-
-<sup>1</sup> Die Polizeikräfte kontrollieren in Wintersportorten und Skigebieten, ob die Abstandsvorschriften im Bereich von Haltestellen des öffentlichen Verkehrs und bei Parkplätzen sowie auf den Zugangswegen zu den Beförderungsanlagen eingehalten werden.
+###### Art. 8\* …
 
 ###### Art. 9 Strafverfolgungsbehörden
 
@@ -94,15 +99,11 @@ als Verordnung:[^2]
 
 ###### Art. 13\* …
 
-###### Art. 14 Quarantäne
-
-<sup>1</sup> Wer positiv auf eine Infektion mit dem Coronavirus getestet wird, benachrichtigt unverzüglich alle Personen, mit der sie oder er in den letzten 48 Stunden vor dem Test engen Kontakt[^8] hatte. Hat die positiv getestete Person bereits vor dem Test Symptome aufgewiesen, werden die 48 Stunden vom Auftreten der ersten Symptome an zurückgerechnet.
-
-<sup>2</sup> Die benachrichtigte Person begibt sich unverzüglich für zehn Tage in Quarantäne.
+###### Art. 14\* …
 
 ###### Art. 15 Strafbestimmungen
 
-<sup>1</sup> Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden nach Art. 83 Abs. 1 Bst. j und Abs. 2 des eidgenössischen Epidemiengesetzes vom 28. September 2012[^9] mit Busse bestraft.
+<sup>1</sup> Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden nach Art. 83 Abs. 1 Bst. j und Abs. 2 des eidgenössischen Epidemiengesetzes vom 28. September 2012[^8] mit Busse bestraft.
 
 nGS 2020-107
 
@@ -111,10 +112,22 @@ nGS 2020-107
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2020-107 | 12.12.2020 | 13.12.2020 |
+| Art. 3, Abs. 1, a) | aufgehoben | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 3, Abs. 1, b) | geändert | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 3, Abs. 1, c) | eingefügt | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 3, Abs. 1, d) | eingefügt | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 3, Abs. 1<sup>bis</sup> | eingefügt | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 3, Abs. 2 | geändert | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 5, Abs. 2 | aufgehoben | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 6, Abs. 2 | aufgehoben | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 6, Abs. 3 | eingefügt | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 7 | aufgehoben | 2021-046 | 01.06.2021 | 02.06.2021 |
+| Art. 8 | aufgehoben | 2021-046 | 01.06.2021 | 02.06.2021 |
 | Art. 10 | aufgehoben | 2021-030 | 30.03.2021 | 01.04.2021 |
 | Art. 11 | aufgehoben | 2021-040 | 11.05.2021 | 01.06.2021 |
 | Art. 12 | aufgehoben | 2021-007 | 19.01.2021 | 18.01.2021 |
 | Art. 13 | aufgehoben | --- | 12.12.2020 | 18.01.2021 |
+| Art. 14 | aufgehoben | 2021-046 | 01.06.2021 | 02.06.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -125,13 +138,24 @@ nGS 2020-107
 | 19.01.2021 | 18.01.2021 | Art. 12 | aufgehoben | 2021-007 |
 | 30.03.2021 | 01.04.2021 | Art. 10 | aufgehoben | 2021-030 |
 | 11.05.2021 | 01.06.2021 | Art. 11 | aufgehoben | 2021-040 |
+| 01.06.2021 | 02.06.2021 | Art. 3, Abs. 1, a) | aufgehoben | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 3, Abs. 1, b) | geändert | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 3, Abs. 1, c) | eingefügt | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 3, Abs. 1, d) | eingefügt | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 3, Abs. 1<sup>bis</sup> | eingefügt | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 3, Abs. 2 | geändert | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 5, Abs. 2 | aufgehoben | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 6, Abs. 2 | aufgehoben | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 6, Abs. 3 | eingefügt | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 7 | aufgehoben | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 8 | aufgehoben | 2021-046 |
+| 01.06.2021 | 02.06.2021 | Art. 14 | aufgehoben | 2021-046 |
 
 [^1]: SR 818.101.26, nachfolgend Covid-19-Verordnung besondere Lage.
 [^2]: Art. 13 in Vollzug ab 13. Dezember 2020 bis 17. Januar 2021, übrige Bestimmungen in Vollzug ab 13. Dezember 2020.
-[^3]: sGS 553.1.
-[^4]: sGS 381.1.
-[^5]: sGS 381.4.
-[^6]: sGS 381.1.
+[^3]: SR 818.101.27.
+[^4]: sGS 553.1.
+[^5]: sGS 381.1.
+[^6]: sGS 381.4.
 [^7]: SR 818.101.
-[^8]: Gemäss der Definition auf der Webseite des Bundesamtes für Gesundheit, abrufbar unter https://www.bag.admin.ch.
-[^9]: SR 818.101.
+[^8]: SR 818.101.
