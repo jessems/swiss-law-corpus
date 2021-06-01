@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "313.2"
 title: "Vollzugsverordnung zur eidgenössischen Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206715/de"
+version: "2021-06-02"
+source: "https://www.lexfind.ch/tolv/206762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32325"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Vollzugsverordnung
 zur eidgenössischen Verordnung über Massnahmen in der
 besonderen Lage zur Bekämpfung der Covid-19-Epidemie
-vom 12. Dezember 2020 (Stand 1. Juni 2021)
+vom 12. Dezember 2020 (Stand 2. Juni 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -49,12 +49,11 @@ Art. 3
 Gesundheitsdepartement
 
 Das Gesundheitsdepartement bewilligt:
-a) den Betrieb eines Skigebiets;
-b) Erleichterungen nach Art. 7 der Covid-19-Verordnung besondere Lage.
+a)* …
+b)* Erleichterungen nach Art. 7 der Covid-19-Verordnung besondere Lage;
+c)* Grossveranstaltungen, Pilotprojekte zur Durchführung von Grossveranstaltungen sowie Fach- und Publikumsmessen nach Art. 6a, Art. 6bquater und
+Art. 6bquinquies der Covid-19-Verordnung besondere Lage;
 1
-
-Es kann der politischen Gemeinde Weisungen für den Vollzug der Covid-19Verordnung besondere Lage erteilen.
-2
 
 1
 2
@@ -66,6 +65,21 @@ Vollzug ab 13. Dezember 2020.
 nGS 2020-107
 
 313.2
+d)* Erleichterungen und Ausnahmen von der Test- und Quarantänepflicht nach
+Art. 8 Abs. 4 der eidgenössischen Verordnung über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs vom 27. Januar 20213.
+Das Bewilligungsgesuch für eine Grossveranstaltung, für ein Pilotprojekt zur
+Durchführung einer Grossveranstaltung oder für eine Fach- und Publikumsmesse
+kann eingereicht werden:*
+a) beim Gesundheitsdepartement;
+b) bei der zuständigen politischen Gemeinde, wenn für die Veranstaltung auch
+kommunale Bewilligungen erforderlich sind. Die politische Gemeinde leitet
+das Bewilligungsgesuch unverzüglich dem Gesundheitsdepartement weiter.
+1bis
+
+Das Gesundheitsdepartement kann der politischen Gemeinde Weisungen für den
+Vollzug der Covid-19-Verordnung besondere Lage erteilen.*
+2
+
 Art. 4
 
 Amt für Wirtschaft und Arbeit
@@ -75,7 +89,7 @@ Das Amt für Wirtschaft und Arbeit kontrolliert das Vorhandensein eines ausreich
 
 Ausgenommen sind:
 a) Betriebe, für die ein Patent nach Art. 3 Bst. a des Gastwirtschaftsgesetzes vom
-26. November 19953 erforderlich ist;
+26. November 19954 erforderlich ist;
 b) stationäre Einrichtungen zur Betreuung und Pflege von Betagten;
 c) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen
 Menschen mit Behinderung;
@@ -91,15 +105,25 @@ Amt für Soziales
 Das Amt für Soziales kontrolliert das Vorhandensein eines ausreichenden
 Schutzkonzepts und dessen Umsetzung in:
 a) stationären Einrichtungen zur Betreuung und Pflege von Betagten nach
-Art. 33 Abs. 1 Satz 2 des Sozialhilfegesetzes vom 27. September 19984;
-b) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen
-Menschen mit Behinderung nach Art. 8 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 20125.
+Art. 33 Abs. 1 Satz 2 des Sozialhilfegesetzes vom 27. September 19985;
 1
 
-Es beaufsichtigt die Umsetzung der Besuchsregelung nach Art. 10 dieses Erlasses
-in stationären Einrichtungen zur Betreuung und Pflege von Betagten nach Art. 33
-Abs. 1 Satz 2 des Sozialhilfegesetzes vom 27. September 19986.
+3
+4
+5
+
 2
+
+SR 818.101.27.
+sGS 553.1.
+sGS 381.1.
+
+313.2
+b) Einrichtungen zur dauernden Betreuung oder Beschäftigung von volljährigen
+Menschen mit Behinderung nach Art. 8 des Gesetzes über die soziale Sicherung und Integration von Menschen mit Behinderung vom 7. August 20126.
+2
+
+…*
 
 Art. 6
 
@@ -112,35 +136,20 @@ und Einrichtungen von Gesundheitsfachpersonen.
 
 2
 
+…*
+
+Es genehmigt Konzepte für gezielte und repetitive Tests nach Art. 6d Abs. 2 Bst. c
+der Covid-19-Verordnung besondere Lage im Hochschulbereich sowie betreffend
+Anbieterinnen und Anbieter der höheren Berufsbildung und der Weiterbildung.*
 3
-4
-5
-6
 
-2
+Art. 7*
 
-Es beaufsichtigt die Umsetzung der Besuchsregelung nach Art. 11 dieses Erlasses.
+…
 
-sGS 553.1.
-sGS 381.1.
-sGS 381.4.
-sGS 381.1.
+Art. 8*
 
-313.2
-Art. 7
-
-Amt für Militär und Zivilschutz
-
-Das Amt für Militär und Zivilschutz kontrolliert die Umsetzung der Schutzkonzepte von Skigebieten im Bereich der Beförderungsanlagen einschliesslich der Zugangs- und Wartebereiche sowie der Skipisten, Schlittelwege und anderen Schneesportanlagen.
-1
-
-Art. 8
-
-Polizeikräfte
-
-Die Polizeikräfte kontrollieren in Wintersportorten und Skigebieten, ob die Abstandsvorschriften im Bereich von Haltestellen des öffentlichen Verkehrs und bei
-Parkplätzen sowie auf den Zugangswegen zu den Beförderungsanlagen eingehalten werden.
-1
+…
 
 Art. 9
 
@@ -171,40 +180,30 @@ Art. 13*
 
 …
 
-Art. 14
-
-Quarantäne
+6
+7
 
 (2)
 
-Wer positiv auf eine Infektion mit dem Coronavirus getestet wird, benachrichtigt
-unverzüglich alle Personen, mit der sie oder er in den letzten 48 Stunden vor dem
-Test engen Kontakt8 hatte. Hat die positiv getestete Person bereits vor dem Test
-Symptome aufgewiesen, werden die 48 Stunden vom Auftreten der ersten Symptome an zurückgerechnet.
-1
-
-7
-8
-
+sGS 381.4.
 SR 818.101.
-Gemäss der Definition auf der Webseite des Bundesamtes für Gesundheit, abrufbar unter
-https://www.bag.admin.ch.
 
 3
 
 313.2
-Die benachrichtigte Person begibt sich unverzüglich für zehn Tage in Quarantäne.
-2
+Art. 14*
+
+…
 
 Art. 15
 
 Strafbestimmungen
 
 Widerhandlungen gegen die Vorschriften nach Abschnitt II dieses Erlasses werden nach Art. 83 Abs. 1 Bst. j und Abs. 2 des eidgenössischen Epidemiengesetzes
-vom 28. September 20129 mit Busse bestraft.
+vom 28. September 20128 mit Busse bestraft.
 1
 
-9
+8
 
 4
 
@@ -215,13 +214,37 @@ SR 818.101.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3, Abs. 1, a)
+Art. 3, Abs. 1, b)
+Art. 3, Abs. 1, c)
+Art. 3, Abs. 1, d)
+Art. 3, Abs. 1bis
+Art. 3, Abs. 2
+Art. 5, Abs. 2
+Art. 6, Abs. 2
+Art. 6, Abs. 3
+Art. 7
+Art. 8
 Art. 10
 Art. 11
 Art. 12
 Art. 13
+Art. 14
 
 Änderungstyp
 Grunderlass
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -229,28 +252,75 @@ aufgehoben
 
 nGS-Fundstelle
 2020-107
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
 2021-030
 2021-040
 2021-007
----
+--2021-046
 
 Erlassdatum
 12.12.2020
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 30.03.2021
 11.05.2021
 19.01.2021
 12.12.2020
+01.06.2021
 
 Vollzugsbeginn
 13.12.2020
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
 01.04.2021
 01.06.2021
 18.01.2021
 18.01.2021
+02.06.2021
 
 Änderungstyp
 Grunderlass
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -260,6 +330,18 @@ nGS-Fundstelle
 --2021-007
 2021-030
 2021-040
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
+2021-046
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -268,6 +350,18 @@ Erlassdatum
 19.01.2021
 30.03.2021
 11.05.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
+01.06.2021
 
 Vollzugsbeginn
 13.12.2020
@@ -275,6 +369,18 @@ Vollzugsbeginn
 18.01.2021
 01.04.2021
 01.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
+02.06.2021
 
 Bestimmung
 Erlass
@@ -282,5 +388,17 @@ Art. 13
 Art. 12
 Art. 10
 Art. 11
+Art. 3, Abs. 1, a)
+Art. 3, Abs. 1, b)
+Art. 3, Abs. 1, c)
+Art. 3, Abs. 1, d)
+Art. 3, Abs. 1bis
+Art. 3, Abs. 2
+Art. 5, Abs. 2
+Art. 6, Abs. 2
+Art. 6, Abs. 3
+Art. 7
+Art. 8
+Art. 14
 
 5
