@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201663/fr"
+version: "2021-06-02"
+source: "https://www.lexfind.ch/tolv/206777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE K 1 03: Loi sur la santé (LS)
 
 Texte en vigueur
-Dernières modifications au 27 mars 2021
+Dernières modifications au 2 juin 2021
 
 Loi sur la santé
 (LS)
@@ -207,7 +207,7 @@ rsGE K 1 03: Loi sur la santé (LS)
 
 à l’article 125 de la présente loi.
 2 Elles remplissent les autres tâches et compétences qui leur sont attribuées par la législation cantonale.
-Art. 13A(28) Réseau de soins
+Art. 13A(29) Réseau de soins
 Un réseau de soins est créé dont les conditions de fonctionnement sont prévues dans la loi sur l’organisation
 du réseau de soins en vue du maintien à domicile, du 28 janvier 2021.
 
@@ -647,7 +647,7 @@ utilisée, ainsi que le nom de la personne responsable et le résultat des éval
 du patient.
 2 Le patient ou la personne habilitée à le représenter peut s'adresser au Tribunal de protection de l'adulte et de
 l'enfant pour demander l'interdiction ou la levée des mesures de contrainte. Les dispositions du code civil suisse
-régissant la procédure en matière de mesures limitant la liberté de mouvement s'appliquent par analogie.(11)
+régissant la procédure en matière de mesures limitant la liberté de mouvement s'appliquent par analogie. (11)
 
 Section 3
 
@@ -720,9 +720,9 @@ sur le sort des dossiers.(13)
 sous la responsabilité du médecin responsable de l’institution.(13)
 3 En cas d’incapacité durable ou de décès du professionnel de la santé, ses dossiers sont placés sous la
 responsabilité de la direction générale de la santé qui peut habiliter, avec leur accord, l’association de son
-groupe professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession.(13)
+groupe professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession. (13)
 4 Les dépositaires sont tenus au respect de la protection des données. En particulier, ils ne peuvent ni consulter,
-ni utiliser, ni communiquer les données contenues dans les dossiers placés sous leur responsabilité.(13)
+ni utiliser, ni communiquer les données contenues dans les dossiers placés sous leur responsabilité. (13)
 5 L’article 57 relatif à la conservation du dossier leur est applicable. (13)
 
 Section 4
@@ -814,12 +814,12 @@ Chapitre VI
 
 Professions de la santé
 
-Section 1
+Section 1(28)
 
-Dispositions générales
+Champ d'application
 
 Art. 71
-Champ d’application
+Professions soumises(28)
 1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant en contact
 avec leurs patients ou en traitant leurs données médicales et dont l’activité doit être contrôlée pour des raisons
 de santé publique.(15)
@@ -828,242 +828,238 @@ de santé publique.(15)
 d’une profession soumise à la présente loi ne peut être fourni que par une personne au bénéfice d’une formation
 reconnue lui permettant d’exercer ladite profession.(21)
 4 Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent
-chapitre ainsi que les conditions spécifiques de leur droit de pratiquer, notamment le titre requis.(21)
-Art. 71A(4) Professions médicales universitaires
-En plus de la présente loi, les dispositions de la loi fédérale sur les professions médicales universitaires, du 23
-juin 2006, sont applicables aux professions suivantes exercées à titre indépendant : médecin, dentiste,
-chiropraticien, pharmacien et vétérinaire.
-Art. 72(4) Catégories de professionnels
-1 La présente loi s’applique aux trois catégories de professionnels de la santé suivantes :
-a) ceux qui exercent à titre indépendant;
-b) ceux qui exercent à titre dépendant sous leur propre responsabilité;
-c) ceux qui exercent à titre dépendant sous la responsabilité d’un professionnel de la santé cité aux lettres a
-ou b.
-2 Les notions d’indépendance et de dépendance s’entendent au sens de la législation en matière d’assurances
-sociales.
-Art. 72A(4) Formation professionnelle
+chapitre ainsi que les conditions spécifiques de leur autorisation de pratiquer, notamment le titre requis. (28)
+Art. 71A(28)
+Art. 72(28) Catégories de professionnels
+La présente loi distingue les professionnels de la santé :
+a) qui exercent sous leur propre responsabilité professionnelle;
+b) qui exercent sous surveillance professionnelle.
+Art. 72A(28)
+
+Section 2(28)
+
+Autorisation de pratiquer
+
+Art. 73(28) Principe
+1 Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation
+de pratiquer délivrée par le département ou a suivi le processus d’annonce prévu par la loi fédérale sur les
+professions médicales universitaires, du 23 juin 2006 (ci-après : la loi fédérale sur les professions médicales).
+2 Le département peut renoncer à délivrer une autorisation de pratiquer aux professions médicales
+universitaires s'exerçant sous la surveillance professionnelle d'un professionnel de la santé autorisé à pratiquer
+la même discipline et qui suivent une formation postgrade.
+3 En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications
+professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du
+14 décembre 2012, les professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir
+des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.
+silgeneve, 13
+
+rsGE K 1 03: Loi sur la santé (LS)
+Art. 74(28) Autorisation de pratiquer
+1 L’autorisation de pratiquer est délivrée au professionnel de la santé :
+a) qui possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le
+département;
+b) qui ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession;
+c) qui possède les connaissances nécessaires en français;
+d) qui, en Suisse ou à l’étranger, n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne
+fait pas l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle grave
+ou répétée ou pour un comportement indigne de sa profession;
+e) dont la pratique, en Suisse ou à l’étranger, n’engendre pas un risque sérieux de mise en danger de la
+santé ou de la vie des patients.
+2 Lorsque le professionnel de la santé est au bénéfice d’une autorisation de pratiquer dans un autre canton, le
+département peut lui demander de lui fournir une copie conforme et actuelle de cette autorisation.
+3 Le Conseil d’Etat établit la liste des documents à joindre à la demande d’autorisation de pratiquer.
+Art. 75(28) Durée de l'autorisation de pratiquer
+1 L'autorisation de pratiquer s'éteint lorsque le professionnel de la santé atteint 70 ans et il est radié du registre.
+2 Si le professionnel de la santé entend pratiquer au-delà de 70 ans, il doit en faire la demande en présentant
+un certificat médical. Dans ce cas, l'autorisation de pratiquer peut être prolongée pour 3 ans, puis tous les 2
+ans.
+Art. 76(28) Inscription dans les registres
+1 Le département tient un registre dans lequel sont inscrites, par profession, les autorisations délivrées, ainsi
+que les annonces et déclarations enregistrées.
+2 Les registres sont publics.
+3 Les professionnels de la santé inscrits dans les registres sont tenus d’informer le département de tout fait
+pouvant entraîner une modification de leur inscription.
+
+Section 3(28)
+
+Professions médicales universitaires
+
+Art. 77(28) Loi fédérale sur les professions médicales
+En plus de la présente loi, les dispositions de la loi fédérale sur les professions médicales sont applicables aux
+professions suivantes : médecin, médecin-dentiste, chiropraticien, pharmacien et vétérinaire.
+Art. 78(28) Devoirs professionnels
+1 Les devoirs professionnels cités à l'article 40 de la loi fédérale sur les professions médicales s'appliquent aux
+professionnels exerçant sous leur propre responsabilité professionnelle et sous surveillance professionnelle au
+sens de l'article 72 de la présente loi.
+2 Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts
+par une assurance-responsabilité civile professionnelle.
+
+Section 4(28)
+
+Psychologues
+
+Art. 79(28) Loi fédérale sur les professions de la psychologie
+En plus de la présente loi, les dispositions de la loi fédérale sur les professions relevant du domaine de la
+psychologie, du 18 mars 2011 (ci-après : la loi fédérale sur les professions de la psychologie), sont applicables
+aux psychologues.
+Art. 80(28) Devoirs professionnels
+1 Les devoirs professionnels cités à l'article 27 de la loi fédérale sur les professions de la psychologie
+s'appliquent aux professionnels exerçant sous leur propre responsabilité professionnelle et sous surveillance
+professionnelle au sens de l'article 72 de la présente loi.
+2 Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts
+par une assurance-responsabilité civile professionnelle.
+Art. 80A(28)
+
+Section 5(28)
+
+Autres professions de la santé
+
+Art. 81(28) Devoirs professionnels
+silgeneve, 14
+
+rsGE K 1 03: Loi sur la santé (LS)
+1 Les devoirs professionnels prévus à l’article 40 de la loi fédérale sur les professions médicales s’appliquent
+
+par analogie et sauf disposition contraire aux autres professionnels de la santé.
+2 Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts
+par une assurance-responsabilité civile professionnelle.
+
+Section 6(28)
+
+Devoirs professionnels complémentaires
+
+Art. 82(28) Respect de la dignité humaine et de la liberté du patient
+1 Le professionnel de la santé doit veiller au respect de la dignité et des droits de la personnalité de ses patients.
+2 Dans le cadre de ses activités, le professionnel de la santé s’abstient de tout endoctrinement des patients.
+Art. 83(28) Libre choix
+1 Le professionnel de la santé est libre d’accepter ou de refuser un patient dans les limites déontologiques de
+sa profession. Il a toutefois l’obligation de soigner en cas de danger grave et imminent pour la santé du patient.
+2 Lorsque les intérêts du patient l’exigent, le professionnel de la santé a l’obligation de collaborer avec
+l’ensemble des autres professionnels.
+Art. 84(28) Objection de conscience
+1 Le professionnel de la santé ne peut être tenu de fournir, directement ou indirectement, des soins
+incompatibles avec ses convictions éthiques ou religieuses.
+2 L’objecteur doit, dans tous les cas, donner au patient les informations nécessaires afin que ce dernier puisse
+obtenir, par d’autres professionnels de la santé, les soins qu’il n’est pas disposé à lui fournir.
+3 En cas de danger grave et imminent pour la santé du patient, le professionnel de la santé doit prendre toutes
+les mesures nécessaires pour écarter le danger, même si elles sont contraires à ses convictions éthiques ou
+religieuses.
+Art. 85(28) Compétences et responsabilité
+1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation reconnue et
+l'expérience nécessaire.
+2 Le professionnel de la santé doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient,
+d’un autre professionnel de la santé ou de tout tiers.
+3 Il ne peut déléguer des soins à un autre professionnel de la santé ou à un auxiliaire de soins que si celui-ci
+possède la formation et les compétences pour fournir ces soins. Le Conseil d'Etat établit la liste des professions
+admises en tant qu'auxiliaires de soins en concertation avec les associations professionnelles et les partenaires
+sociaux de la branche.
+4 La direction générale de la santé valide la procédure de délégation mise en place au sein des institutions.
+5 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé
+est tenu de s’adjoindre le concours d’un autre professionnel habilité à fournir ces soins ou d’adresser le patient
+à un professionnel compétent.
+6 Dans certaines situations, le département peut autoriser des pratiques infirmières avancées. La direction
+générale de la santé valide les formations dispensées en matière de pratiques infirmières avancées.
+Art. 86(28) Secret professionnel
+1 Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel, au sens de l'article 321
+du code pénal suisse.
+2 Ils peuvent en être déliés par le patient ou, s’il existe de justes motifs, par l'autorité supérieure de levée du
+secret professionnel.
+3 Sont réservées les dispositions légales concernant l’obligation de renseigner une autorité ou de témoigner en
+justice.
+Art. 87(28) Publicité
+Les professionnels de la santé inscrits dans les registres sont autorisés à faire paraître les annonces
+nécessaires à leur fonctionnement dans les limites définies, par voie réglementaire, par le Conseil d’Etat après
+consultation des associations professionnelles concernées.
+
+Section 7(28)
+
+Exercice des professions
+
+Art. 88(28) Lieux de pratique
+A l'exception des soins dispensés au domicile du patient, les lieux où pratiquent les professionnels de la santé
+doivent répondre aux exigences de leur profession et être adaptés aux soins qui s'y déroulent.
+silgeneve, 15
+
+rsGE K 1 03: Loi sur la santé (LS)
+
+Art. 89(28) Titre de spécialiste
+Un professionnel de la santé ne peut porter un titre ou se référer à une formation particulière que s’il possède
+le titre correspondant ou si la formation en question a été reconnue par le département.
+Art. 90(28) Remplacement
+1 Une personne qui pratique, sous sa propre responsabilité professionnelle, une profession de la santé peut se
+faire remplacer temporairement à son lieu de travail pour cause de formation, vacances, service militaire, congé
+de maternité ou pour raisons de santé. Elle en informe le département. Le remplaçant doit avoir l’autorisation
+de pratiquer la même profession.
+2 Lorsqu’un intérêt prépondérant de santé publique l’exige, le département peut exceptionnellement autoriser
+un remplacement par une personne autorisée à pratiquer une autre profession.
+3 Les modalités sont déterminées par voie réglementaire.
+Art. 91(28) Service de garde
+1 Les professionnels de la santé assurent des services de garde de manière à garantir les besoins en soins de
+la population.
+2 Le Conseil d’Etat désigne les professions de la santé qui sont tenues d’assurer de tels services.
+3 Au cas où les conditions de l’alinéa 1 ne sont pas respectées, le Conseil d’Etat peut exiger des associations
+professionnelles concernées la mise en place d’un service de garde.
+Art. 92(28) Situations exceptionnelles
+Chaque professionnel de la santé peut être appelé à participer aux mesures cantonales d’intervention dans des
+situations exceptionnelles.
+Art. 93(28) Assurance-qualité et bonnes pratiques professionnelles
+1 Le département encourage le développement de systèmes d’assurance-qualité, en lien avec les associations
+professionnelles concernées.
+2 Il peut leur déléguer la mise en œuvre et le contrôle de l’assurance-qualité.
+3 Les professionnels de la santé doivent se conformer aux bonnes pratiques professionnelles en vigueur.
+
+Section 8(28)
+
+Formation
+
+Art. 94(28) Ecoles et programmes de formation
+1 L’Etat peut exploiter ou subventionner des écoles dans le domaine de la santé, qui correspondent aux priorités
+fixées dans la planification sanitaire cantonale. De la même manière, il peut organiser ou subventionner des
+programmes de formation ou de perfectionnement dans ce domaine.
+2 Le Conseil d’Etat veille à ce que le nombre de places de formation et de stages dans le domaine des
+professions de la santé corresponde aux besoins du canton définis dans la planification sanitaire cantonale.
+3 Le Conseil d’Etat fixe les critères et les modalités de subventionnement de ces écoles et de ces programmes
+de formation et de perfectionnement.
+Art. 95(28) Formation professionnelle
 1 Dans le cadre de sa formation, le professionnel de la santé ne peut pas pratiquer sous sa propre
 responsabilité.
 2 Sous réserve du droit fédéral, le Conseil d’Etat fixe la durée de formation admise selon la profession et la
 spécialisation ainsi que le nombre de personnes en formation dont peut être responsable un professionnel
 autorisé, en distinguant la formation en pratique privée de celle en institution de santé. Il peut charger le
 département de régler le détail de cette matière.
-silgeneve, 13
-
-rsGE K 1 03: Loi sur la santé (LS)
-Art. 73
-Titre de spécialiste
-Un professionnel de la santé ne peut porter un titre ou se référer à une formation particulière que s’il possède
-le titre correspondant ou si la formation en question a été reconnue par le département.
-
-Section 2(21)
-
-Droit de pratiquer
-
-Art. 74(17) Principe
-1 Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation
-de pratiquer délivrée par le département ou a suivi le processus d’annonce, prévu par la loi fédérale sur les
-professions médicales universitaires, du 23 juin 2006.(21)
-2 Les personnes exerçant une profession médicale universitaire sous la surveillance professionnelle d’un
-professionnel de la santé autorisé à pratiquer la même discipline et qui suivent une formation postgrade n’ont
-pas besoin d’obtenir un droit de pratiquer.(21)
-3 En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications
-professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du
-14 décembre 2012, les professionnels de la santé ayant acquis leurs qualifications à l’étranger et désirant
-fournir des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.(21)
-Art. 75
-Autorisation de pratiquer(21)
-1 L’autorisation de pratiquer est délivrée au professionnel de la santé :(21)
-a) qui possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le
-département;
-b) qui ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession;
-c) qui, en Suisse ou à l’étranger, n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne fait
-pas l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle grave ou
-répétée ou pour un comportement indigne de sa profession;
-d) dont la pratique, en Suisse ou à l’étranger, n’engendre pas un risque sérieux de mise en danger de la
-santé ou de la vie des patients.(17)
-2 Lorsque le professionnel de la santé est au bénéfice d’une autorisation de pratiquer dans un autre canton, le
-département peut lui demander de lui fournir une copie conforme et actuelle de cette autorisation. (4)
-3 Le Conseil d’Etat établit la liste des documents à joindre à la demande d’autorisation de pratiquer.(15)
-[Art. 76, 77](4)
-Art. 78(4) Durée du droit de pratiquer(21)
-Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la
-direction générale de la santé en présentant un certificat médical. Le droit de pratiquer peut être prolongé pour
-3 ans, puis tous les 2 ans.(15)
-Art. 79
-Inscription dans les registres
-1 Le département tient un registre dans lequel sont inscrites, par profession, les autorisations délivrées, ainsi
-que les annonces et déclarations enregistrées.(17)
-2 Les registres sont publics.
-3 Les professionnels de la santé inscrits dans les registres sont tenus d’informer le département de tout fait
-pouvant entraîner une modification de leur inscription.
-4 L’exercice d’une profession médicale universitaire est exclusif de toute autre profession régie par la présente
-loi, à l’exception du médecin qui est également dentiste. Il en va de même de l’exercice des professions
-d’assistant-médecin, d’assistant en médecine dentaire, d’assistant-pharmacien, d’assistant-vétérinaire, de
-droguiste, d’opticien et de préparateur en pharmacie. Les autres professions de la santé ne sont pas exclusives
-les unes des autres dans les limites définies, par voie réglementaire, par le Conseil d’Etat après consultation
-des associations professionnelles concernées.(4)
-
-Section 3
-
-Droits et devoirs
-
-Art. 80(21) Devoirs professionnels
-Sauf dispositions contraires de la présente loi, les devoirs professionnels prévus à l’article 40 de la loi fédérale
-sur les professions médicales universitaires, du 23 juin 2006, s’appliquent à tous les professionnels de la santé.
-Art. 80A(4) Respect de la dignité humaine et de la liberté du patient
-1 Le professionnel de la santé doit veiller au respect de la dignité et des droits de la personnalité de ses patients.
-2 Dans le cadre de ses activités, le professionnel de la santé s’abstient de tout endoctrinement des patients.
-silgeneve, 14
-
-rsGE K 1 03: Loi sur la santé (LS)
-
-Art. 81
-Libre choix
-1 Le professionnel de la santé est libre d’accepter ou de refuser un patient dans les limites déontologiques de
-sa profession. Il a toutefois l’obligation de soigner en cas de danger grave et imminent pour la santé du patient.
-2 Lorsque les intérêts du patient l’exigent, le professionnel de la santé a l’obligation de collaborer avec
-l’ensemble des autres professionnels.
-Art. 82
-Objection de conscience
-1 Le professionnel de la santé ne peut être tenu de fournir, directement ou indirectement, des soins
-incompatibles avec ses convictions éthiques ou religieuses.
-2 L’objecteur doit dans tous les cas donner au patient les informations nécessaires afin que ce dernier puisse
-obtenir, par d’autres professionnels de la santé, les soins qu’il n’est pas disposé à lui fournir.
-3 En cas de danger grave et imminent pour la santé du patient, le professionnel de la santé doit prendre toutes
-les mesures nécessaires pour écarter le danger, même si elles sont contraires à ses convictions éthiques ou
-religieuses.
-Art. 83
-Collusion
-Les ententes entre professionnels de la santé en vue d’obtenir un avantage financier sont interdites.
-Art. 84
-Compétences et responsabilité
-1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation reconnue et
-l’expérience nécessaire.(21)
-2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel
-de la santé.
-3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et
-les compétences pour fournir ces soins.
-4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé
-est tenu de s’adjoindre le concours d’un autre professionnel habilité à fournir ces soins ou d’adresser le patient
-à un professionnel compétent.
-Art. 85(4) Assurance responsabilité civile
-1 Les professionnels de la santé qui entendent exercer à titre indépendant ou dépendant sous leur propre
-responsabilité doivent être couverts par une assurance responsabilité civile professionnelle.
-2 L’assurance responsabilité civile professionnelle doit offrir une couverture adaptée à la nature et à l’étendue
-des risques liés aux activités développées.
-Art. 86
-Formation continue
-1 Tout professionnel de la santé doit suivre régulièrement une formation continue.
-2 Le Conseil d’Etat encourage les professionnels de la santé à compléter leur formation.
-3 Le Conseil d’Etat règle les modalités de la formation continue en concertation avec les associations
+3 Un professionnel de la santé exerçant sous surveillance professionnelle durant sa formation ne peut conserver
+ce statut que pour une durée considérée comme ordinaire dans le cadre de celle-ci. Les cas exceptionnels
+restent toutefois réservés.
+Art. 96(28) Formation continue
+Le Conseil d’Etat règle les modalités de la formation continue en concertation avec les associations
 professionnelles concernées dans la mesure où celles-ci ne sont pas réglées par une disposition fédérale.
-Art. 87
-Secret professionnel – Principe
-1 Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel.
-2 Le secret professionnel a pour but de protéger la sphère privée du patient. Il interdit aux personnes qui y sont
-astreintes de transmettre des informations dont elles ont eu connaissance dans l’exercice de leur profession. Il
-s’applique également entre professionnels de la santé.
-3 Lorsque les intérêts du patient l’exigent, les professionnels de la santé peuvent toutefois, avec son
-consentement, se transmettre des informations le concernant.
-Art. 88
-Secret professionnel – Libération du secret
-1 Une personne tenue au secret professionnel peut en être déliée par le patient ou, s’il existe de justes motifs,
-par l'autorité supérieure de levée du secret professionnel.
-2 Sont réservées les dispositions légales concernant l’obligation de renseigner une autorité ou de témoigner en
-justice.
-Art. 89
-
-Publicité
-
-silgeneve, 15
-
-rsGE K 1 03: Loi sur la santé (LS)
-Les professionnels de la santé inscrits dans les registres sont autorisés à faire paraître les annonces
-nécessaires à leur fonctionnement dans les limites définies, par voie réglementaire, par le Conseil d’Etat après
-consultation des associations professionnelles concernées.
-Art. 90
-Lieux de pratique – En général
-1 Un cabinet ne peut être exploité que sous la responsabilité et la surveillance d’un professionnel de la santé
-autorisé.
-2 Une personne ne peut pratiquer une profession de la santé que dans un cabinet, dans une institution de santé
-ou au chevet du patient, les cas d’urgence étant réservés.
-Art. 91
-Lieux de pratique – Cabinets de groupe
-1 Par cabinet de groupe, on entend le regroupement, dans des locaux communs, d’un ou de plusieurs
-professionnels de la santé, lesquels exercent chacun sous leur propre responsabilité. (4)
-2 Tous les professionnels de la santé qui pratiquent dans un cabinet de groupe doivent être au bénéfice d’une
-autorisation de pratiquer.(21)
-Art. 92
-Remplacement
-1 Une personne qui pratique sous sa propre responsabilité une profession de la santé peut se faire remplacer
-temporairement à son lieu de travail pour cause de formation, vacances, service militaire, congé de maternité
-ou pour raisons de santé. Elle en informe le département. Le remplaçant doit avoir l’autorisation de pratiquer la
-même profession.(4)
-2 Lorsqu’un intérêt prépondérant de santé publique l’exige, le département peut exceptionnellement autoriser
-un remplacement par une personne autorisée à pratiquer une autre profession.
-Art. 93
-Service de garde
-1 Les professionnels de la santé assurent des services de garde de manière à garantir les besoins en soins de
-la population.
-2 Le Conseil d’Etat désigne les professions de la santé qui sont tenues d’assurer de tels services.
-3 Au cas où les conditions de l’alinéa 1 ne sont pas respectées, il peut exiger des associations professionnelles
-concernées la mise en place d’un service de garde.
-Art. 94
-Situations exceptionnelles
-Chaque professionnel de la santé peut être appelé à participer aux mesures cantonales d’intervention dans des
-situations exceptionnelles.
-Art. 95
-Assurance qualité
-Le département encourage le développement de systèmes d’assurance qualité, en lien avec les associations
-professionnelles concernées.
-Il peut leur déléguer la mise en œuvre et le contrôle de l’assurance qualité.
-Art. 96
-Ecoles et programmes de formation
-1 L’Etat peut exploiter ou subventionner des écoles dans le domaine de la santé, qui correspondent aux priorités
-fixées dans la planification sanitaire cantonale. De la même manière, il peut organiser ou subventionner des
-programmes de formation ou de perfectionnement dans ce domaine.
-2 Le Conseil d’Etat veille à ce que le nombre de places de formation et de stage dans le domaine des professions
-de la santé corresponde aux besoins du canton définis dans la planification sanitaire cantonale.
-3 Le Conseil d’Etat fixe les critères et les modalités de subventionnement de ces écoles et de ces programmes
-de formation et de perfectionnement.
 
 Chapitre VII
 
 Pratiques complémentaires
 
-Art. 97
-Principes
-1 Le professionnel de la santé peut recourir à toute pratique complémentaire pouvant répondre aux besoins de
-ses patients dûment informés et pour laquelle il a la formation et l’expérience nécessaires, après inscription
-dans les registres du département.
-2 Une personne qui ne pratique pas une profession de la santé peut recourir à une pratique complémentaire
-uniquement :
-a) si elle dispose d’une formation et de l’expérience nécessaires;(15)
-b) si elle est inscrite dans les registres du département;(15)
+Art. 97(28) Principes
 silgeneve, 16
 
 rsGE K 1 03: Loi sur la santé (LS)
-c) si cette pratique ne présente pas de danger pour la santé du patient ou de la population et si elle n’interfère
-pas avec un traitement institué par un professionnel de la santé;(15)
-d) s’il n’y a pas risque de confusion avec des soins qui relèvent spécifiquement d’une profession soumise à
-la présente loi;(15)
-e) si le patient y consent après avoir été dûment informé qu’il s’agit d’une pratique complémentaire, ainsi que
-de ses risques et de ses bienfaits et de la possibilité de s’adresser à un professionnel de la santé.(15)
-Art. 98
-Inscription dans les registres
-1 Le Conseil d’Etat définit les informations et les documents qui doivent être fournis en vue de l’inscription.
-2 L’inscription a pour but le recensement des pratiques complémentaires. Elle ne vaut ni comme autorisation ni
-comme reconnaissance de compétences.
-3 Les personnes inscrites dans les registres sont tenues d’informer le département de tout fait pouvant entraîner
-une modification de leur inscription.
-4 Les registres sont publics.
+1 Le médecin
+
+qui effectue des prestations de médecine complémentaire prises en charge par l'assurance
+obligatoire des soins doit s'annoncer auprès du département.
+2 Les autres praticiens de pratiques complémentaires exercent uniquement si :
+a) ils disposent d’une formation et de l’expérience nécessaires;
+b) cette pratique ne présente pas de danger pour la santé du patient ou de la population et si elle n’interfère
+pas avec un traitement institué par un professionnel de la santé;
+c) il n’y a pas risque de confusion avec des soins qui relèvent spécifiquement d’une profession soumise à la
+présente loi;
+d) le patient y consent après avoir été dûment informé qu’il s’agit d’une pratique complémentaire, ainsi que
+de ses risques et de ses bienfaits et de la possibilité de s’adresser à un professionnel de la santé.
+Art. 98(28)
 Art. 99
 Devoirs
-1 Une personne qui ne pratique pas une profession de la santé et qui recourt à une pratique complémentaire
-doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un professionnel de la
-santé. En cas de doute sur l’état de santé du patient, elle a en outre l’obligation de l’en informer et de l’inciter à
-consulter un professionnel de la santé.
+1 Une personne qui exerce une pratique complémentaire doit s’abstenir de tout acte superflu ou inapproprié,
+même sur requête du patient ou d’un professionnel de la santé. En cas de doute sur l’état de santé du patient,
+elle a en outre l’obligation de l’en informer et de l’inciter à consulter un professionnel de la santé.(28)
 2 Les personnes exerçant des pratiques complémentaires n’ont pas le droit :
 a) de traiter des personnes atteintes de maladies transmissibles au sens de la législation fédérale;
 b) d’inciter un patient à interrompre le traitement institué par un professionnel de la santé au sens de la
@@ -1075,9 +1071,8 @@ est soumise à ordonnance médicale;(15)
 e) d’utiliser des appareils de radiologie, le droit fédéral sur les dispositifs médicaux étant réservé;
 f) de se prévaloir de formations sanctionnées par la législation fédérale ou cantonale, si elles ne sont pas
 titulaires des titres requis.
-3 Les personnes exerçant une pratique complémentaire et inscrites dans les registres sont autorisées à faire
-paraître les annonces nécessaires à leur fonctionnement, dans les limites définies par voie réglementaire par
-le Conseil d’Etat.
+3 Les personnes exerçant une pratique complémentaire sont autorisées à faire paraître les annonces
+nécessaires à leur fonctionnement, dans les limites définies par voie réglementaire par le Conseil d’Etat. (28)
 4 Les dispositions concernant les droits des patients et les obligations des professionnels de la santé sont
 applicables par analogie.
 5 Le Conseil d’Etat peut en outre soumettre à conditions ou interdire des pratiques complémentaires lorsqu’un
@@ -1105,14 +1100,13 @@ patients;
 e) participe à l’établissement des statistiques et des autres moyens de mesures nécessaires à la réalisation
 et à l’évaluation de la planification sanitaire cantonale;
 f) garantit, s’il y a lieu, la fourniture adéquate en médicaments.
-silgeneve, 17
-
-rsGE K 1 03: Loi sur la santé (LS)
 3 L’autorisation d’exploitation indique la mission de l’institution de santé. Elle peut fixer un nombre maximal de
-
 personnes que l’institution peut prendre en charge.
 4 Le Conseil d'Etat définit, selon la nature des prestations offertes, pour chaque catégorie d'institution, les
 conditions spécifiques d'octroi de l'autorisation d'exploitation qui visent notamment l'aménagement des locaux,
+silgeneve, 17
+
+rsGE K 1 03: Loi sur la santé (LS)
 l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger
 le département de régler le détail de cette matière.
 5 L'autorisation d'exploitation relative aux établissements médico-sociaux mentionnés par l'article 100, alinéa 2,
@@ -1122,7 +1116,7 @@ exigences découlant de la présente loi.(5)
 Art. 102 Autorisation d’assistance pharmaceutique
 1 Les établissements médicaux privés et publics doivent disposer des services d’un pharmacien responsable et
 d’un local, notamment pour le stockage des médicaments, adapté à leurs besoins. Une autorisation
-d’assistance pharmaceutique leur est alors délivrée par le département. (17)
+d’assistance pharmaceutique leur est alors délivrée par le département.(17)
 2 Les médicaments que le pharmacien responsable commande sont destinés exclusivement aux patients
 hospitalisés.
 3 Le département peut exempter de cette obligation les institutions ne dispensant pas de soins stationnaires si
@@ -1158,22 +1152,21 @@ perfectionnement des professionnels de la santé.
 cantonales d’intervention dans des situations exceptionnelles.
 Art. 108 Publicité
 Les dispositions de l’article 89 concernant la publicité s’appliquent par analogie aux institutions de santé.
-Art. 109
-
-Etablissements publics
-
-silgeneve, 18
-
-rsGE K 1 03: Loi sur la santé (LS)
+Art. 109 Etablissements publics
 Le statut juridique, l’organisation et la gestion des établissements médicaux publics sont régis par la législation
 spéciale.
 
 Chapitre IX
+Art. 110
 
 Produits thérapeutiques
 
-Art. 110 Autorisation de fabrication
+Autorisation de fabrication
+silgeneve, 18
+
+rsGE K 1 03: Loi sur la santé (LS)
 1 Sous réserve des dérogations prévues par le droit fédéral, celui qui entend fabriquer des médicaments doit
+
 être au bénéfice d’une autorisation délivrée par l’Institut suisse des produits thérapeutiques ou, dans le cadre
 des attributions cantonales, par le département.
 2 Les conditions d’octroi de l’autorisation cantonale sont définies par le Conseil d’Etat.
@@ -1200,7 +1193,7 @@ fédéral.(21)
 2 La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les
 dentistes peuvent cependant administrer directement de manière non renouvelable des médicaments à leurs
 patients dans les cas d’urgence.(21)
-3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral. (21)
+3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral.(21)
 Art. 115 Vente par correspondance
 Le département est compétent pour délivrer les autorisations de vente par correspondance conformément à la
 législation fédérale en la matière.
@@ -1219,14 +1212,13 @@ de commerce de détail.
 Art. 118 Stockage du sang et des produits sanguins
 1 Les institutions qui entendent stocker du sang et des produits sanguins doivent être au bénéfice d’une
 autorisation délivrée par le département.
-silgeneve, 19
-
-rsGE K 1 03: Loi sur la santé (LS)
 2 Le Conseil d’Etat fixe les conditions d’octroi et la procédure d’autorisation.
-
 Art. 119 Surveillance et inspection
 Le département s’assure que les conditions d’octroi des autorisations délivrées dans le cadre des attributions
 cantonales sont respectées, en effectuant ou en faisant effectuer des contrôles périodiques.
+silgeneve, 19
+
+rsGE K 1 03: Loi sur la santé (LS)
 Art. 120(15) Mesures et sanctions administratives
 Les mesures et sanctions administratives prévues aux articles 126 et suivants s’appliquent aux professionnels
 de la santé enfreignant la législation fédérale sur les produits thérapeutiques.
@@ -1277,20 +1269,18 @@ esthétiques, voire les interdire lorsqu’un intérêt prépondérant de santé
 2 Dans ce cas, il fixe des prescriptions en matière d’hygiène, de moyens utilisés et de protection des mineurs.
 3 Il peut charger le département de régler le détail de cette matière.
 4 Les mesures et sanctions administratives visées aux articles 126 et 127, alinéa 1, lettre d, sont applicables.(7)
-Art. 125
-
-Hygiène générale
-silgeneve, 20
-
-rsGE K 1 03: Loi sur la santé (LS)
+Art. 125 Hygiène générale
 1 L’Etat et les communes veillent, dans les limites de leurs compétences, au maintien de l’hygiène sur les places,
-
 dans les rues, les écoles, les plages, les établissements et emplacements de bains publics, ainsi que les
 cimetières sis sur leur territoire.
 2 L’Etat effectue des contrôles réguliers et prend au besoin, aux frais des propriétaires, les mesures nécessaires
 à la protection de la santé publique.
 3 Les dispositions concernant la salubrité des constructions demeurent réservées.
+silgeneve, 20
+
+rsGE K 1 03: Loi sur la santé (LS)
 4 Le Conseil d’Etat fixe les prescriptions nécessaires pour assurer l’hygiène des plages et des établissements
+
 et emplacements de bains publics.
 
 Chapitre XI
@@ -1314,7 +1304,7 @@ domaine de compétence.
 3 Les alinéas 1 et 2 s’appliquent par analogie aux affaires vétérinaires.
 Art. 126 Mesures administratives
 1 En cas de violation des dispositions de la présente loi ou de ses dispositions d’exécution, le département peut
-prendre toute mesure utile afin de faire cesser un état de fait contraire au droit. (15) Il peut en particulier :
+prendre toute mesure utile afin de faire cesser un état de fait contraire au droit.(15) Il peut en particulier :
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
 b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
 c) ordonner la fermeture de locaux;
@@ -1345,14 +1335,14 @@ Institutions de santé
 responsables des institutions de santé sont les suivantes :(15)
 a) la commission de surveillance, le médecin cantonal ou le pharmacien cantonal, s’agissant des
 avertissements, des blâmes et des amendes jusqu’à 50 000 francs;(22)
-silgeneve, 21
-
-rsGE K 1 03: Loi sur la santé (LS)
 b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du
 retrait des autorisations en matière de produits thérapeutiques.
 Pratiques complémentaires
 4 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant
 des pratiques complémentaires sont les suivantes :(15)
+silgeneve, 21
+
+rsGE K 1 03: Loi sur la santé (LS)
 a) le département, s’agissant des avertissements, des blâmes, des amendes jusqu’à 20 000 francs et de la
 limitation ou de l’interdiction de recourir à une pratique complémentaire;
 b) le médecin cantonal et le pharmacien cantonal, s’agissant des amendes n’excédant pas 5 000 francs.
@@ -1362,15 +1352,17 @@ Dispositions particulières
 complémentaire ou de procéder aux aménagements nécessaires pour se mettre en conformité avec les
 conditions de pratique ou d’exploitation.
 7 A titre de mesure provisionnelle, pendant toute procédure disciplinaire, le département ou, sur délégation, le
-médecin cantonal ou le pharmacien cantonal peuvent limiter l’autorisation de pratiquer ou d’exploiter, l’assortir
-de charges ou la retirer.
-Art. 128 Sanctions administratives – Limitation, retrait ou révocation du droit de pratiquer(21)
-1 Le droit de pratiquer d’un professionnel de la santé peut être limité ou retiré :
+médecin cantonal ou le pharmacien cantonal peuvent limiter l’autorisation de pratiquer ou d’exploiter, l'assortir
+de charges ou la retirer, interdire la pratique complémentaire ainsi que l'exercice de la profession d'auxiliaires
+de soins.(28)
+Art. 128 Sanctions administratives – Limitation, retrait ou révocation de l’autorisation de pratiquer(28)
+1 L’autorisation de pratiquer d’un professionnel de la santé peut être limitée ou retirée :
 a) si une condition de son octroi n’est plus remplie;
-b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (4)
-2 Le retrait peut porter sur tout ou partie du droit de pratiquer et être d’une durée déterminée ou indéterminée.(21)
-3 Le département peut révoquer le droit de pratiquer lorsqu’il a connaissance après coup de faits qui auraient
-justifié un refus de son octroi.(21)
+b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (28)
+2 Le retrait peut porter sur tout ou partie de l’autorisation de pratiquer et être d’une durée déterminée ou
+indéterminée.(28)
+3 Le département peut révoquer l’autorisation de pratiquer lorsqu’il a connaissance après coup de faits qui
+auraient justifié un refus de son octroi.(28)
 4 Le retrait et la révocation de l’autorisation font l’objet d’une publication dans la Feuille d’avis officielle.
 Art. 128A(21) Sanctions administratives – Interdiction d’exercer
 1 L’exercice d’une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de
@@ -1381,9 +1373,9 @@ Art. 129
 
 Sanctions administratives – Limitation ou interdiction de recourir à une pratique
 complémentaire
-1 Le département peut limiter le droit de recourir à des pratiques complémentaires ou interdire la poursuite de
-cette activité :
-a) si les soins fournis présentent un danger pour la santé;
+1 Le département peut limiter ou interdire le droit d'exercer d'un praticien complémentaire ou une activité
+d'auxiliaire de soins :(28)
+a) si les soins fournis présentent un danger pour la santé ou l'intégrité des patients; (28)
 b) en cas d'abus financier grave au détriment des patients ou de leurs répondants ou malgré des
 avertissements répétés;
 c) en cas d'infraction grave à la législation sur la santé ou malgré des avertissements répétés;
@@ -1404,16 +1396,15 @@ l’autorisation est retirée.
 3 Lorsque le retrait de l’autorisation entraîne le transfert de patients dans d’autres institutions, le département
 peut en assurer l’organisation, les frais étant en principe à la charge de l’institution responsable.
 4 Le retrait de l’autorisation fait l’objet d’une publication dans la Feuille d’avis officielle.
-
-silgeneve, 22
-
-rsGE K 1 03: Loi sur la santé (LS)
 Art. 131
 
 Sanctions administratives – Limitation ou retrait des autorisations en matière de produits
 thérapeutiques
 1 Les autorisations délivrées par le département pour la fabrication, la mise sur le marché, la vente par
 correspondance et le stockage des produits thérapeutiques peuvent être limitées ou retirées :
+silgeneve, 22
+
+rsGE K 1 03: Loi sur la santé (LS)
 a) si l’une des conditions d’octroi n’est plus remplie;
 b) si la ou les personnes responsables ne s’acquittent pas, de manière grave ou répétée, de leurs devoirs
 découlant de la présente loi;
@@ -1424,7 +1415,7 @@ l’autorisation est retirée.
 3 Le retrait de l’autorisation fait l’objet d’une publication dans la Feuille d’avis officielle.
 Art. 132 Sanctions administratives – Notification de la décision du département
 1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et
-des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département.(21)
+des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département. (21)
 2 La décision est communiquée au médecin cantonal ou au pharmacien cantonal.
 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation. Il est tenu compte à cet
 égard de tous les intérêts publics et privés en présence, notamment, s’il y a lieu, du secret médical protégeant
@@ -1466,14 +1457,14 @@ l) aura, sans droit, proposé à la vente, administré ou remis des produits th�
 la vente est soumise à ordonnance médicale;
 m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’Etat en application de l’article 124.
 2 La tentative et la complicité sont punissables. (4)
-silgeneve, 23
-
-rsGE K 1 03: Loi sur la santé (LS)
 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont
-
 réservées.(4)
 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5
 octobre 2007.(9)
+silgeneve, 23
+
+rsGE K 1 03: Loi sur la santé (LS)
+
 Art. 135(6) Voies de droit
 Toute décision prise en vertu de la présente loi peut faire l’objet d’un recours dans les 30 jours auprès de la
 chambre administrative de la Cour de justice.(15)
@@ -1530,6 +1521,9 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1,
 92/1, 113/1, 114/3, 121, 127, 128/1, 133,
 134/1 phr. 1, 134/2, 134/3;
 a. : 75/1d, 76, 77
+5. n. : 101/5
+6. n.t. : 135
+7. n.t. : 78 phr. 2, 124/4, 135/2
 
 Date
 d'adoption
@@ -1555,12 +1549,16 @@ vigueur
 25.11.2008
 25.11.2008
 
+04.12.2009
+26.09.2010
+19.11.2010
+
+01.04.2010
+01.01.2011
+18.01.2011
 silgeneve, 24
 
 rsGE K 1 03: Loi sur la santé (LS)
-5. n. : 101/5
-6. n.t. : 135
-7. n.t. : 78 phr. 2, 124/4, 135/2
 8. n.t. : rectification selon 7C/1, B 2 05
 (12/5, 35/2)
 9. n.t. : 134/4
@@ -1605,16 +1603,22 @@ n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1,
 26. n.t. : 27/2
 27. n.t. : rectification selon 7C/1, B 2 05
 (7°cons., 121/1)
-28. n. : 13A
+28. n. : 76, 77, section 4 du chap. VI, section
+5 du chap. VI, section 6 du chap. VI,
+section 7 du chap. VI, section 8 du
+chap. VI;
+n.t. : section 1 du chap. VI, 71 (note),
+71/4, 72, section 2 du chap. VI, 73, 74,
+75, section 3 du chap. VI, 78, 79, 80, 81,
+82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92,
+93, 94, 95, 96, 97, 99/1, 99/3, 127/7, 128
+(note), 128/1, 128/2, 128/3, 129/1 phr. 1,
+129/1a;
+a. : 71A, 72A, 80A, 98
+29. n. : 13A
 
-04.12.2009
-26.09.2010
-19.11.2010
 01.01.2011
 
-01.04.2010
-01.01.2011
-18.01.2011
 01.01.2011
 
 27.05.2011
@@ -1672,6 +1676,10 @@ n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1,
 14.03.2020
 04.07.2020
 18.01.2020
+
+02.10.2020
+
+02.06.2021
 
 28.01.2021
 
