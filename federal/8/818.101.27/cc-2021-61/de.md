@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Verordnung vom 27. Januar 2021 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210531/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210531-de-xml-1.xml"
+version: "2021-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210603/de/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210603-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung <br>des Coronavirus (Covid-19) im
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)
 
-vom 27. Januar 2021 (Stand am 31. Mai 2021)
+vom 27. Januar 2021 (Stand am 3. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -255,9 +255,9 @@ Diese Verordnung tritt am 8. Februar 2021 in Kraft.
 
 Anhang 1
 
-(Art. 2 Abs. 2, 3 Abs. 4, 8 Abs. 1<sup>ter</sup> und 9*b* Abs. 1)
+(Art. 2 Abs. 2, 3 Abs. 4, 7 Abs. 4, 8 Abs. 1<sup>ter</sup>, 9*a* Abs. 6 und 9*b* Abs. 1)
 
-# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko<sup>[^31]</sup>
+# Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko[^31]
 
 ## 1. Staaten und Gebiete (Art. 2 Abs. 1 Bst. b–d)
 
@@ -281,19 +281,13 @@ Estland
 
 Georgien
 
-Iran
-
 Kolumbien
-
-Kroatien
 
 Kuwait
 
 Lettland
 
 Litauen
-
-Luxemburg
 
 Malediven
 
@@ -313,13 +307,9 @@ Slowenien
 
 Tansania
 
-Türkei
-
 Uruguay
 
-Zypern
-
-## 2. Staaten und Gebiete mit einer Mutation von Sars-CoV-2, von der eine höhere Gefahr der Ansteckung oder eines schweren Krankheitsverlaufs ausgeht (Art. 2 Abs. 1 Bst. a)
+## 2. Staaten und Gebiete mit einer Mutation von Sars-CoV-2, <br>von der eine höhere Gefahr der Ansteckung oder eines schweren Krankheitsverlaufs ausgeht (Art. 2 Abs. 1 Bst. a)
 
 Brasilien
 
@@ -335,25 +325,13 @@ Vereinigtes Königreich
 
 ## 3. Gebiete der Nachbarstaaten (Art. 2 Abs. 1 Bst. b–d und Abs. 4)
 
-Gebiete in Deutschland:
-
-- – Land Sachsen
-- – Land Thüringen
-
 Gebiete in Frankreich:
 
 - – Region Centre-Val de Loire
 - – Region Hauts-de-France
 - – Region Île-de-France
 - – Region Normandie
-- – Region Occitanie
 - – Region Pays de la Loire
-- – Region Provence-Alpes-Côte d’Azur
-
-Gebiete in Italien:
-
-- – Region Apulien
-- – Region Kampanien
 
 Anhang 1a
 

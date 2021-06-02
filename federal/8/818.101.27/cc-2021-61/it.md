@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinanza del 27 gennaio 2021 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210531/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210531-it-xml-1.xml"
+version: "2021-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210603/it/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210603-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui provvedimenti per combattere <br>il coronavirus (COVID-19) nel
 
 (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)
 
-del 27 gennaio 2021 (Stato 31 maggio 2021) (Stato 31 maggio 2021)
+del 27 gennaio 2021 (Stato 3 giugno 2021) (Stato 3 giugno 2021)
 
 Il Consiglio federale svizzero,
 
@@ -255,9 +255,9 @@ La presente ordinanza entra in vigore l’8 febbraio 2021.
 
 Allegato 1
 
-(art. 2 cpv. 2, 3 cpv. 4, 8 cpv. 1<sup>ter</sup> e 9*b* cpv. 1)
+(art. 2 cpv. 2, 3 cpv. 4, 7 cpv. 4, 8 cpv. 1<sup>ter</sup>, 9*a* cpv. 6 e 9*b* cpv. 1)
 
-# Elenchi degli Stati e delle regioni con rischio elevato di contagio<sup>[^31]</sup>
+# Elenchi degli Stati e delle regioni con rischio elevato di contagio[^31]
 
 ## 1. Stati e regioni (art. 2 cpv. 1 lett. b–d)
 
@@ -273,13 +273,9 @@ Capo Verde
 
 Cile
 
-Cipro
-
 Colombia
 
 Costa Rica
-
-Croazia
 
 Egitto
 
@@ -287,15 +283,11 @@ Estonia
 
 Georgia
 
-Iran
-
 Kuwait
 
 Lettonia
 
 Lituania
-
-Lussemburgo
 
 Maldive
 
@@ -315,11 +307,9 @@ Svezia
 
 Tanzania
 
-Turchia
-
 Uruguay
 
-## 2. Stati e regioni con una mutazione del SARS-CoV-2, che presenta un rischio maggiore di infezione o di decorso grave della malattia (art. 2 cpv. 1 lett. a)
+## 2. Stati e regioni con una mutazione del SARS-CoV-2 che presenta un rischio maggiore di infezione o di decorso grave della malattia (art. 2 cpv. 1 lett. a)
 
 Brasile
 
@@ -335,25 +325,13 @@ Sudafrica
 
 ## 3. Regioni degli Stati limitrofi (art. 2 cpv. 1 lett. b–d e cpv. 4)
 
-Regioni in Germania:
-
-- – Land Sassonia
-- – Land Turingia
-
 Regioni in Francia:
 
 - – Regione Alta Francia
 - – Regione Centro-Valle della Loira
 - – Regione Isola di Francia
 - – Regione Normandia
-- – Regione Occitania
 - – Regione Paesi della Loira
-- – Regione Provenza-Alpi-Costa Azzurra
-
-Regioni in Italia:
-
-- – Regione Campania
-- – Regione Puglia
 
 Allegato 1a
 
