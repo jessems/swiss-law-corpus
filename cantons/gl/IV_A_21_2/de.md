@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV A/21/2"
 title: "Geschäftsreglement der Synode"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/194027/de"
+version: "2021-06-03"
+source: "https://www.lexfind.ch/tolv/242986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7107"
 format: "pdf"
 ---
 
 IV A/21/2
 Geschäftsreglement der Synode
-Vom 9. November 1995 (Stand 1. Januar 1996)
+Vom 9. November 1995 (Stand 3. Juni 2021)
 
 (Beschlossen an der Synode vom 9. November 1995)
 Präambel
@@ -96,6 +96,16 @@ Aus wichtigen Gründen kann die Synode geheime Verhandlungen beschliessen. Der E
 zu erfolgen.
 1
 
+Art. 6a *
+
+Ausserordentliche Situationen
+
+In ausserordentlichen Situationen entscheidet das Büro der Synode, wie
+diese durchgeführt wird. Es kann insbesondere briefliche Abstimmungen
+oder Wahlen anordnen sowie beschliessen, die Synode ganz oder teilweise
+auf elektronischem Weg durchzuführen.
+1
+
 2. Organisation
 Art. 7
 
@@ -115,6 +125,9 @@ Der Aktuar oder die Aktuarin führt das Protokoll der Synode.
 Das Büro versammelt sich auf Einladung des Präsidenten oder der Präsidentin. Ueber die Verhandlungen wird ein Kurzprotokoll erstellt.
 1
 
+2
+
+IV A/21/2
 Art. 8
 
 Geschäftsprüfungskommission (GPK)
@@ -123,13 +136,6 @@ Die Wahl und die Tätigkeit der GPK vollziehen sich gemäss den Artikeln 54
 und 55 der Kirchenverfassung (KV)1).
 1
 
-1)
-
-2
-
-GS IV A/1/4
-
-IV A/21/2
 Art. 9
 
 Zeitlich befristete Kommissionen
@@ -183,27 +189,29 @@ Motion
 
 Mit einer Motion kann ein Mitglied der Synode oder eine synodale Kommission verlangen, dass der kantonale Kirchenrat der Synode ein bestimmtes
 Geschäft, für das sie zuständig ist, zum Beschluss vorlegt.
-2
-Die Motion kann in Form einer allgemeinen Anregung oder in Form eines
-ausgearbeiteten Entwurfs eingereicht werden.
-3
-Die Motion muss mit einer kurzen schriftlichen Begründung dem Präsidium
-der Synode eingereicht werden. Dieses leitet sie unverzüglich an den kanto nalen Kirchenrat weiter, der Text und Begründung allen Synodalen zustellt.
 1
 
+1)
 2)
 
+GS IV A/1/4
 GS IV A/21/1
 
 3
 
 IV A/21/2
-Die Motion ist an der nächsten Synode zu begründen. Der kantonale Kir chenrat nimmt spätestens an der darauffolgenden Synode Stellung. Nimmt
+Die Motion kann in Form einer allgemeinen Anregung oder in Form eines
+ausgearbeiteten Entwurfs eingereicht werden.
+3
+Die Motion muss mit einer kurzen schriftlichen Begründung dem Präsidium
+der Synode eingereicht werden. Dieses leitet sie unverzüglich an den kantonalen Kirchenrat weiter, der Text und Begründung allen Synodalen zustellt.
+4
+Die Motion ist an der nächsten Synode zu begründen. Der kantonale Kirchenrat nimmt spätestens an der darauffolgenden Synode Stellung. Nimmt
 er die Motion entgegen und wird aus der Mitte der Synode kein Gegenantrag gestellt, gilt die Motion als überwiesen.
 5
 Wenn sich der kantonale Kirchenrat oder ein Synodemitglied gegen eine
 Ueberweisung ausspricht, so ist damit die Diskussion über das Geschäft eröffnet. Nach deren Abschluss entscheidet die Synode, ob die Motion überwiesen oder abgelehnt wird.
-4
+2
 
 Art. 14
 
@@ -231,7 +239,7 @@ Die Interpellation muss dem Präsidium der Synode schriftlich vor der Synode ein
 Der kantonale Kirchenrat kann die Beantwortung der Interpellation auf eine
 spätere Sitzung der Synode verschieben.
 4
-Nach der Beantwortung durch den kantonalen Kirchenrat erklärt das ent sprechende Mitglied der Synode, ob es von der Antwort befriedigt sei. Eine
+Nach der Beantwortung durch den kantonalen Kirchenrat erklärt das entsprechende Mitglied der Synode, ob es von der Antwort befriedigt sei. Eine
 Diskussion findet nur statt, wenn die Synode eine solche beschliesst.
 1
 
@@ -243,19 +251,16 @@ Resolutionen sind Erklärungen der Synode an die Oeffentlichkeit, an bestimmte G
 2
 Resolutionstexte können Mitglieder der Synode schriftlich vor der Sitzung
 dem Präsidium zur Behandlung durch die Synode unterbreiten.
-3
-Der Resolutionstext wird den Mitgliedern der Synode bekanntgegeben.
-Eine Diskussion findet nur statt, wenn die Resolution bekämpft wird oder
-textliche Änderungen vorgeschlagen werden. Änderungen des Entwurfs
-können auch ohne Zustimmung des Antragstellers oder der Antragstellerin
-beschlossen werden.
 1
 
 4
 
 IV A/21/2
-Für das Zustandekommen einer Resolution bedarf es einer Zweidrittelsmehrheit der Stimmen der anwesenden Synodalen.
+Der Resolutionstext wird den Mitgliedern der Synode bekanntgegeben. Eine Diskussion findet nur statt, wenn die Resolution bekämpft wird oder textliche Änderungen vorgeschlagen werden. Änderungen des Entwurfs können
+auch ohne Zustimmung des Antragstellers oder der Antragstellerin beschlossen werden.
 4
+Für das Zustandekommen einer Resolution bedarf es einer Zweidrittelsmehrheit der Stimmen der anwesenden Synodalen.
+3
 
 Art. 17
 
@@ -302,6 +307,9 @@ Der Präsident oder die Präsidentin hat jene Redner oder Rednerinnen, welche si
 Wiederholungsfalle kann das Wort entzogen werden.
 1
 
+5
+
+IV A/21/2
 Art. 21
 
 Eintretensdebatte
@@ -311,9 +319,6 @@ Zu Beginn der Behandlung eines Sachgeschäftes ist über die Eintretensfrage zu 
 Besteht eine Vorlage aus wenigen Artikeln, kann unmittelbar mit der Detailberatung begonnen werden.
 1
 
-5
-
-IV A/21/2
 Art. 22
 
 Detailberatung
@@ -370,16 +375,17 @@ Vor jeder Abstimmung gibt der Präsident oder die Präsidentin eine kurze
 2
 Die Stimmabgabe geschieht durch Handaufheben. Ein Viertel der anwesenden Synodalen können geheime Abstimmung oder Abstimmung durch
 Namensaufruf verlangen. Wird mit Namensaufruf abgestimmt, ist im Protokoll die Stimmabgabe jedes einzelnen Mitglieds zu vermerken.
-3
-Unbestrittene Anträge erklärt der Präsident oder die Präsidentin ohne Abstimmung als angenommen. Bei offensichtlichen Mehrheiten kann auf das
-Zählen der Stimmen verzichtet werden.
-4
-Der Präsident oder die Präsidentin der Synode stimmt bei den Abstimmungen nicht mit, hat aber bei Stimmengleichheit den Stichentscheid.
 1
 
 6
 
 IV A/21/2
+Unbestrittene Anträge erklärt der Präsident oder die Präsidentin ohne Abstimmung als angenommen. Bei offensichtlichen Mehrheiten kann auf das
+Zählen der Stimmen verzichtet werden.
+4
+Der Präsident oder die Präsidentin der Synode stimmt bei den Abstimmungen nicht mit, hat aber bei Stimmengleichheit den Stichentscheid.
+3
+
 Art. 28
 
 Wahlen
@@ -399,7 +405,7 @@ Stimmenthaltung, Ausstand
 Mitglieder der Synode, welche vom Ausgang von Geschäften oder Wahlen
 unmittelbar betroffen sind, haben sich der Stimmabgabe zu enthalten.
 2
-Die Synode kann auch auf Ausstand beschliessen. Die zum Ausstand ver pflichteten Mitglieder dürfen zu Beginn an der Beratung teilnehmen, haben
+Die Synode kann auch auf Ausstand beschliessen. Die zum Ausstand verpflichteten Mitglieder dürfen zu Beginn an der Beratung teilnehmen, haben
 aber nach Aufforderung durch den Präsidenten oder die Präsidentin anschliessend den Sitzungsraum zu verlassen.
 3
 In jedem Fall zum Ausstand verpflichtet sind:
@@ -433,6 +439,9 @@ Kirchenrat eine Kommission eingesetzt. Die Kommission kann bei Bedarf
 aussenstehende Fachleute beiziehen.
 1
 
+7
+
+IV A/21/2
 Art. 32
 
 Eingeladene
@@ -441,9 +450,6 @@ Zu Gesprächssynoden werden auch die Mitglieder der örtlichen Kirchenräte, und
 Organisationen eingeladen. Fachleute können beigezogen werden.
 1
 
-7
-
-IV A/21/2
 6. Protokoll
 Art. 33
 
@@ -485,14 +491,15 @@ sind dem erweiterten Büro innert 30 Tagen nach der Genehmigung vorzubringen und
 7. Entschädigungen
 Art. 35
 Die Entschädigung der Synodalen ist Sache der Kirchgemeinden. Für Beauftragte der Kantonalkirche und eingeladene Fachleute erfolgt die Entschädigung durch den kantonalen Kirchenrat.
-2
-Sitzungen des Büros und von Kommissionen der Synode werden gemäss
-Reglement der Kantonalkirche entschädigt.
 1
 
 8
 
 IV A/21/2
+Sitzungen des Büros und von Kommissionen der Synode werden gemäss
+Reglement der Kantonalkirche entschädigt.
+2
+
 8. Schlussbestimmung
 Art. 36
 Dieses Geschäftsreglement ersetzt die «Geschäftsordnung für die evangelische Synode des Kantons Glarus» vom 18. November 1930 und tritt auf
@@ -500,3 +507,53 @@ den 1. Januar 1996 in Kraft.
 1
 
 9
+
+IV A/21/2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+03.06.2021
+
+03.06.2021
+
+Art. 6a
+
+eingefügt
+
+SBE 2021 22
+
+10
+
+IV A/21/2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 6a
+
+03.06.2021
+
+03.06.2021
+
+eingefügt
+
+SBE 2021 22
+
+11
