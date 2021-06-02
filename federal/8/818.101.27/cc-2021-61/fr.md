@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210531/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210531-fr-xml-1.xml"
+version: "2021-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210603/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210603-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 31 mai 2021)
+du 27 janvier 2021 (Etat le 3 juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -257,7 +257,7 @@ Annexe 1
 
 (art. 2, al. 2, 3, al. 4, 8, al. 1<sup>ter</sup>, et 9*b*, al. 1)
 
-# Liste des États et zones présentant un risque élevé d’infection<sup>[^31]</sup>
+# Liste des États et zones présentant un risque élevé d’infection[^31]
 
 ## 1. États et zones (art. 2, al. 1, let. b à d)
 
@@ -273,13 +273,9 @@ Cabo Verde
 
 Chili
 
-Chypre
-
 Colombie
 
 Costa Rica
-
-Croatie
 
 Égypte
 
@@ -287,15 +283,11 @@ Estonie
 
 Géorgie
 
-Iran
-
 Koweït
 
 Lettonie
 
 Lituanie
-
-Luxembourg
 
 Maldives
 
@@ -315,8 +307,6 @@ Suède
 
 Tanzanie
 
-Turquie
-
 Uruguay
 
 ## 2. États et zones présentant un risque d’infection plus important ou provoquant une évolution plus grave de la maladie en raison d’une mutation du SARS-CoV-2 (art. 2, al. 1, let. a)
@@ -335,25 +325,13 @@ Royaume-Uni
 
 ## 3. Zones des pays voisins (art. 2, al. 1, let. b à d, et al. 4)
 
-Zones en Allemagne:
-
-- – Land Sachsen
-- – Land Thüringen
-
 Zones en France:
 
 - – Région Centre-Val de Loire
 - – Région Hauts-de-France
 - – Région Île-de-France
 - – Région Normandie
-- – Région Occitanie
 - – Région Pays de la Loire
-- – Région Provence-Alpes-Côte d’Azur
-
-Zones en Italie:
-
-- – Regione Campania
-- – Regione Puglia
 
 Annexe 1a
 
@@ -372,7 +350,7 @@ Annexe 1a
 
 ## 2 Personnes guéries
 
-- [tab] La durée pendant laquelle les personnes guéries sont exemptées de l’obligation d’enregistrer leurs coordonnées (art. 3, al. 3, let. f), de l’obligation de test et de quarantaine (art. 8, al. 1, let. h) et de l’obligation de test avant le départ (art. 9*a*, al. 5, let. e<sup>bis</sup>) est de 6 mois à compter du 11<sup>e</sup> jour qui suit la confirmation de l’infection.
+- La durée pendant laquelle les personnes guéries sont exemptées de l’obligation d’enregistrer leurs coordonnées (art. 3, al. 3, let. f), de l’obligation de test et de quarantaine (art. 8, al. 1, let. h) et de l’obligation de test avant le départ (art. 9*a*, al. 5, let. e<sup>bis</sup>) est de 6 mois à compter du 11<sup>e</sup> jour qui suit la confirmation de l’infection.
 
 Annexe 2
 
