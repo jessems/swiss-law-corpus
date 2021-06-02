@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "154.810"
 title: "Reglement über die Gerichtsgebühren"
 lang: "de"
-version: "2019-02-01"
-source: "https://www.lexfind.ch/tolv/187193/de"
+version: "2021-06-03"
+source: "https://www.lexfind.ch/tolv/240258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3203"
 format: "pdf"
 ---
@@ -15,9 +15,9 @@ Gerichtsgebühren: Reglement
 
 Reglement über die Gerichtsgebühren
 (Gerichtsgebührenreglement, GGR)
-Vom 11. September 2017 (Stand 1. Februar 2019)
+Vom 11. September 2017 (Stand 3. Juni 2021)
 Der Gerichtsrat des Kantons Basel-Stadt,
-gestützt auf § 9 Abs. 2 Ziff. 7 des Gesetzes betreffend die Organisation der Gerichte und der Staats anwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1) und § 1 Abs. 1 des Gesetzes
+gestützt auf § 9 Abs. 2 Ziff. 7 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015 1) und § 1 Abs. 1 des Gesetzes
 über die Gerichtsgebühren vom 16. Januar 1975 2),
 beschliesst:
 
@@ -30,16 +30,20 @@ Gegenstand
 Dieses Reglement regelt die Gebühren
 a)
 im Schlichtungsverfahren (§ 3),
-b) der Gerichte in Zivilsachen (§§ 4 bis 18),
+b)
+der Gerichte in Zivilsachen (§§ 4 bis 18),
 c)
 der Gerichte in Strafsachen (§§19 bis 22),
-d) des Verwaltungsgerichts und des Verfassungsgerichts (§§ 23 bis 25),
+d)
+des Verwaltungsgerichts und des Verfassungsgerichts (§§ 23 bis 25),
 e)
 des Sozialversicherungsgerichts (§ 26),
 f)
 des Gerichts für fürsorgerische Unterbringungen (§ 27),
-g) der Aufsichtskommission über die Anwältinnen und Anwälte (§ 28),
-h) des Erbschaftsamts und der Aufsichtsbehörde über das Erbschaftsamt (§ 29, 30).
+g)
+der Aufsichtskommission über die Anwältinnen und Anwälte (§ 28),
+h)
+des Erbschaftsamts und der Aufsichtsbehörde über das Erbschaftsamt (§ 29, 30).
 
 Die gemeinsamen Bestimmungen finden sich in §§ 31 bis 40.
 § 2
@@ -49,11 +53,13 @@ Grundsätze der Gebührenbemessung
 Grundlage für die Bemessung der Gebühr innerhalb des von diesem Reglement vorgegebenen Rah mens bilden
 a)
 die Bedeutung des Falles,
-b) der Zeitaufwand des Gerichts,
+b)
+der Zeitaufwand des Gerichts,
 c)
 die tatsächliche und rechtliche Komplexität des Falles sowie
-d) in Zivilsachen und Verwaltungsgerichtssachen vorwiegend vermögensrechtlicher Natur: der
-Streitwert bzw. das tatsächliche Streitinteresse.
+d)
+in Zivilsachen und Verwaltungsgerichtssachen vorwiegend vermögensrechtlicher Natur:
+der Streitwert bzw. das tatsächliche Streitinteresse.
 1
 
 Die Gebühr wird im Einzelfall anhand dieser Grundsätze nach den Bestimmungen dieses Reglements
@@ -67,7 +73,7 @@ Gebühren der Schlichtungsbehörden
 Soweit das Schlichtungsverfahren nicht von Bundesrechts wegen kostenlos geführt wird, gelten die
 folgenden Schlichtungsgebühren.
 2
-Vor der Schlichtungsbehörde des Zivilgerichts beträgt die Gebühr Fr. 100 bis 30% der Gebühr ge mäss § 5 dieses Reglements, maximal aber Fr. 10'000.
+Vor der Schlichtungsbehörde des Zivilgerichts beträgt die Gebühr Fr. 100 bis 30 % der Gebühr ge mäss § 5 dieses Reglements, maximal aber Fr. 10'000.
 1
 
 1)
@@ -83,7 +89,7 @@ SG 154.800
 Gerichtsgebühren: Reglement
 
 Vor der Schlichtungsbehörde des Appellationsgerichts in Fällen nach Art. 8 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 beträgt die Gebühr Fr. 100
-bis 30% der Gebühr gemäss § 11 dieses Reglements, maximal aber Fr. 10'000.
+bis 30 % der Gebühr gemäss § 11 dieses Reglements, maximal aber Fr. 10'000.
 3
 
 III. Verfahren in Zivilsachen
@@ -141,7 +147,7 @@ bis 10'000
 
 über 5'000'000
 
-0.5% bis 1.5% mind. 60'000
+0.5 % bis 1.5 % mind. 60'000
 
 Bei Teilklagen im vereinfachten Verfahren, wenn die Gesamtforderung Fr. 30'000 übersteigt, kann
 die Grundgebühr bis Fr. 6'000 betragen.
@@ -151,14 +157,33 @@ Bei nichtvermögensrechtlichen Streitigkeiten beträgt die Grundgebühr Fr. 200 
 
 § 6
 
-Besondere mietrechtliche Streitigkeiten
+Mietrechtliche Streitigkeiten *
 
-In mietrechtlichen Kündigungsschutz- oder Erstreckungsverfahren sowie bei Streitigkeiten über die
-Missbräuchlichkeit von Mietzins beträgt die Grundgebühr:
-a)
-bei Wohnräumen Fr. 750 bis max. 30% der Grundgebühr gemäss § 5,
-b) und bei Geschäftsräumen Fr. 1'500 bis max. 30% der Grundgebühr gemäss § 5.
+Bei mietrechtlichen Streitigkeiten ist für die Festlegung der Gerichtsgebühr § 2a des Gesetzes über
+die Gerichtsgebühren massgebend. *
+a) *
+…
+b) *
+…
 1
+
+Soweit nicht § 2a des Gesetzes über die Gerichtsgebühren zur Anwendung gelangt, gilt in mietrechtlichen Kündigungs- oder Erstreckungsverfahren sowie bei Streitigkeiten über die Missbräuchlichkeit
+von Mietzinsen folgende Grundgebühr: *
+a)
+Bei Wohnräumen Fr. 750 bis max. 30 % der Grundgebühr gemäss § 5,
+b)
+bei Geschäftsräumen Fr. 1'500 bis max. 30 % der Grundgebühr gemäss § 5.
+2
+
+3
+
+In den übrigen Fällen richtet sich die Grundgebühr nach § 5 dieses Reglements. *
+
+2
+
+154.810
+
+Gerichtsgebühren: Reglement
 
 § 7
 
@@ -169,16 +194,9 @@ Grundgebühr in der Regel zwei Fünftel des monatlichen Nettolohnes (inklusive a
 eingetragenen Partnerin oder Partners bzw. einen Drittel der monatlichen Nettolöhne beider Parteien,
 falls dieser Betrag höher ist als zwei Fünftel des Monatslohnes der mehrverdienenden Partei. Bei Vermögen von über Fr. 120'000 wird ein Zuschlag von 2,5 bis 5‰ des Nettovermögens berechnet. Die
 Mindestgebühr beträgt Fr. 500.
-1
-
 2
-
-154.810
-
-Gerichtsgebühren: Reglement
-
 Bei Scheidungen gemäss Art. 285 ZPO beträgt die Grundgebühr zwei Fünftel der nach den vorstehenden Grundsätzen errechneten Gebühr, unter Ausschluss weiterer Ermässigungen nach § 16, mindestens aber Fr. 500 und maximal Fr. 5'000.
-2
+1
 
 § 8
 
@@ -284,6 +302,16 @@ bis Fr. 200'000
 
 Fr. 1'900
 
+3
+
+154.810
+
+Gerichtsgebühren: Reglement
+
+Verfahren
+
+Gebühr
+
 7.5
 
 bis Fr. 300'000
@@ -319,16 +347,6 @@ Fr. 1'000
 Vollstreckbarerklärung ausländischer Entscheide
 
 Fr. 400 bis Fr. 1'000
-
-3
-
-154.810
-
-Gerichtsgebühren: Reglement
-
-Verfahren
-
-Gebühr
 
 10.
 
@@ -384,42 +402,44 @@ Bei Gutheissung des Revisionsgesuchs wird zusätzlich zu den Gerichtskosten des 
 § 15
 1
 
-Die Grundgebühr nach §§ 5 bis 14 kann in folgenden Fällen wie folgt erhöht werden:
-a)
-bei Instruktionsverhandlungen, Zwischenentscheiden, Augenscheinen, Anordnung von Expertisen, vorsorglichen Massnahmen im laufenden Verfahren, Anordnungen gemäss Art. 276
-ZPO im laufenden Verfahren: um je bis 30%,
-b) bei amtlichen Erkundigungen, Rechtshilfeersuchen an auswärtige Behörden, Befragungen
-von Zeuginnen und Zeugen ausserhalb des Gerichtsgebäudes: um je bis 10%,
-c)
-in Prozessen, in denen die tatsächlichen oder die rechtlichen Verhältnisse besonders kompliziert oder die von sonst weitläufiger Art sind: bis auf das Doppelte der maximalen Grundgebühr,
-d) wenn die Zuständigkeit des Gerichts nur auf Vereinbarung beruht und keine der Parteien im
-Kanton Basel-Stadt ihren Wohnsitz bzw. Sitz hat: bis auf das Doppelte der maximalen
-Grundgebühr.
-
-§ 16
-1
-
 Erhöhungen
 
-Ermässigungen
-
-Die Grundgebühr nach §§ 5 bis 14 kann bis auf die Hälfte ermässigt werden:
+Die Grundgebühr nach §§ 5 bis 14 kann in folgenden Fällen wie folgt erhöht werden:
 a)
-wenn in einem Prozess die tatsächlichen oder die rechtlichen Verhältnisse besonders einfach
-sind,
-b) bei Nichteintretensentscheiden wegen fehlender Prozessvoraussetzung,
+bei Instruktionsverhandlungen, Zwischenentscheiden, Augenscheinen, Anordnung von
+Expertisen, vorsorglichen Massnahmen im laufenden Verfahren, Anordnungen gemäss
+Art. 276 ZPO im laufenden Verfahren: um je bis 30 %,
+b)
+bei amtlichen Erkundigungen, Rechtshilfeersuchen an auswärtige Behörden, Befragungen
+von Zeuginnen und Zeugen ausserhalb des Gerichtsgebäudes: um je bis 10 %,
 c)
-bei Beschränkung des Verfahrens auf einzelne Streitpunkte,
-
+in Prozessen, in denen die tatsächlichen oder die rechtlichen Verhältnisse besonders kompliziert oder die von sonst weitläufiger Art sind: bis auf das Doppelte der maximalen
+Grundgebühr,
+d)
+wenn die Zuständigkeit des Gerichts nur auf Vereinbarung beruht und keine der Parteien
+im Kanton Basel-Stadt ihren Wohnsitz bzw. Sitz hat: bis auf das Doppelte der maximalen
+Grundgebühr.
 4
 
 154.810
 
 Gerichtsgebühren: Reglement
 
-d)
+§ 16
+1
 
-wenn über eine Klage entschieden wird, die von der beklagten Partei nicht beantwortet worden ist.
+Ermässigungen
+
+Die Grundgebühr nach §§ 5 bis 14 kann bis auf die Hälfte ermässigt werden:
+a)
+wenn in einem Prozess die tatsächlichen oder die rechtlichen Verhältnisse besonders einfach sind,
+b)
+bei Nichteintretensentscheiden wegen fehlender Prozessvoraussetzung,
+c)
+bei Beschränkung des Verfahrens auf einzelne Streitpunkte,
+d)
+wenn über eine Klage entschieden wird, die von der beklagten Partei nicht beantwortet
+worden ist.
 
 Ist die Inanspruchnahme des Gerichts besonders gering, so kann die Grundgebühr bis auf einen
 Zehntel ermässigt werden.
@@ -432,7 +452,7 @@ Gänzliche oder teilweise Erledigung ohne Entscheid
 Bei vollständiger Erledigung eines Prozesses ohne Entscheid (Art. 241 f. ZPO) kann die Grundgebühr bis auf einen Viertel ermässigt werden. Ist die Inanspruchnahme des Gerichts besonders gering,
 so kann die Grundgebühr bis auf einen Zehntel ermässigt werden.
 2
-Bei bloss teilweiser Erledigung ohne Entscheid gilt für die Berechnung der Gebühr der noch verblei bende streitige Betrag als Streitwert, von dem die Gebühr erhoben wird, während vom anderen Betrag
+Bei bloss teilweiser Erledigung ohne Entscheid gilt für die Berechnung der Gebühr der noch verbleibende streitige Betrag als Streitwert, von dem die Gebühr erhoben wird, während vom anderen Betrag
 (über den z.B. ein Rückzug, eine Anerkennung, ein Vergleich vorliegt) die Gebühr gemäss dem vorstehenden Absatz berechnet wird.
 1
 
@@ -460,11 +480,11 @@ Verwahrungen von Geld, Wertpapieren und Sachen für jedes angefangene Jahr bis a
 
 2.1. vom Mehrbetrag bis auf Fr. 150'000
 
-1/2 %
+½%
 
 2.2. vom Mehrbetrag über Fr. 150'000
 
-1/4 %
+¼%
 
 2.3. werden besondere Aufbewahrungs- oder Verwaltungsmassnahmen erforderlich, so kann die Gebühr
 verdoppelt werden.
@@ -476,13 +496,12 @@ Kantonalbank gültigen Kontokorrent-Zinssatz zu verzinsen.
 Verfügungen und Entscheide in Verfahren betreffend die Schiedsgerichtsbarkeit
 
 3.1. in aussergewöhnlichen Fällen
+2
 
 Fr. 200 bis Fr. 2'000
 bis Fr. 12'000
 
-Für nach diesem Tarif nicht vorgesehene Verrichtungen beträgt die Gebühr Fr. 50 bis Fr. 3'000, in
-aussergewöhnlichen Fällen bis Fr. 5'000.
-2
+…*
 
 IV. Verfahren in Strafsachen
 § 19
@@ -506,13 +525,26 @@ Fr. 100 bis Fr. 2'000
 
 bis Fr. 5'000
 
+5
+
+154.810
+
+Gerichtsgebühren: Reglement
+
 2.
 
-Fr. 100 bis Fr. 2'000
+Verfahren
+
+Gebühr
 
 Einstellung eines Strafverfahrens, wenn einer oder einem Privaten die Kosten auferlegt werden
 
+Fr. 100 bis Fr. 2'000
+
 2.1. in aussergewöhnlichen Fällen
+
+bis Fr. 5'000
+
 3.1
 
 Entscheid-/Beschlussgebühr für jede Beurteilte oder jeden Beurteilten im Verfahren vor:
@@ -521,19 +553,7 @@ a)
 
 dem Einzelgericht
 
-bis Fr. 5'000
-
 Fr. 100 bis Fr. 2'500
-
-5
-
-154.810
-
-Gerichtsgebühren: Reglement
-
-Verfahren
-
-Gebühr
 
 b)
 
@@ -652,6 +672,15 @@ bei Präsidialentscheiden
 
 Fr. 50 bis Fr. 1'000
 
+6
+
+Gerichtsgebühren: Reglement
+
+Verfahren
+
+154.810
+Gebühr
+
 3.3. Dieselben Ansätze können Anwendung finden:
 a)
 
@@ -664,14 +693,6 @@ bei Abweisung einer Zivilklage im Strafverfahren oder bei Verweisung auf den Ziv
 c)
 
 bei Abweisung eines Entschädigungsbegehrens wegen ungerechtfertigter Strafverfolgung;
-
-6
-
-Gerichtsgebühren: Reglement
-
-Verfahren
-
-Gebühr
 
 d)
 
@@ -686,8 +707,6 @@ f)
 bei selbstständigen nachträglichen Entscheiden gemäss Art. 363 StPO.
 
 § 21
-
-154.810
 
 Gebühren im Rechtsmittelverfahren
 
@@ -735,6 +754,12 @@ Entscheide des Verfassungsgerichts
 
 Die Gebühr beträgt Fr. 200 bis Fr. 20'000.
 
+7
+
+154.810
+
+Gerichtsgebühren: Reglement
+
 § 25
 
 Revisionsverfahren
@@ -743,12 +768,6 @@ Die Gebühr für Entscheide über Revisionsbegehren beträgt Fr. 200 bis Fr. 10'
 Bei Gutheissung des Revisionsgesuchs bemisst sich die Gebühr für den neuen Entscheid nach Massgabe der §§ 23 und 24.
 1
 2
-
-7
-
-154.810
-
-Gerichtsgebühren: Reglement
 
 VI. Sozialversicherungsgericht
 § 26
@@ -813,9 +832,9 @@ Vorladungen und Anzeigen
 4.a) Auskunfts- und Erkundigungsschreiben, Korrespondenz, Vernehmlassungen, Berichte und Be-
 
 Fr. 6
-Fr. 50 bis Fr. 600
+Fr. 20 bis Fr. 600 *
 
-gutachtungen
+gutachtungen, Abfragen im Internet *
 b)
 
 Einfache Erbgangs- und Teilungsbeurkundungen sowie Bescheinigungen
@@ -837,7 +856,7 @@ Fr. 15 bis Fr. 50
 
 5.
 
-Protokoll der Ausschlagerklärungen
+Protokoll der Ausschlagerklärungen, Konkursprotokoll *
 
 Fr. 20 bis Fr. 120
 
@@ -847,18 +866,6 @@ Publikationen zur Ermittlung der Erbinnen und Erben (Erbenruf)
 
 Fr. 30 bis Fr. 350
 
-7.
-
-Registrierung und Bescheinigung der Hinterlegung einer letztwilligen Verfügung oder eines
-
-Fr. 40 bis Fr. 100
-
-Ehe- und/oder Erbvertrages bzw. Vermögensvertrages
-8.
-
-Auswechseln einer Verfügung oder von Beilagen sowie Deponierung von weiteren Verfügungen Fr. 20 bis Fr. 100
-oder Beilagen
-
 8
 
 154.810
@@ -866,13 +873,25 @@ oder Beilagen
 Gerichtsgebühren: Reglement
 
 Gegenstand
-9.
+7.
 
 Gebühren
 
-Entgegennahme einer von den Zeuginnen und Zeugen in Schrift verfassten mündlichen letztwil- Fr. 50 bis Fr. 350
-ligen Verfügung und der darauf bezüglichen Erklärung der Zeuginnen und Zeugen; Protokollierung einer solchen letztwilligen Verfügung und der Erklärungen der Zeuginnen und Zeugen
+Registrierung und Bescheinigung der Hinterlegung einer letztwilligen Verfügung oder eines Ehe- Fr. 40 bis Fr. 100
+und/oder Erbvertrages bzw. Vermögensvertrages
 
+8.
+
+Auswechseln einer Verfügung oder von Beilagen sowie Deponierung von weiteren Verfügungen Fr. 20 bis Fr. 100
+oder Beilagen
+
+9.
+
+Entgegennahme einer von den Zeuginnen und Zeugen in Schrift verfassten mündlichen letztwil-
+
+Fr. 50 bis Fr. 350
+
+ligen Verfügung und der darauf bezüglichen Erklärung der Zeuginnen und Zeugen; Protokollierung einer solchen letztwilligen Verfügung und der Erklärungen der Zeuginnen und Zeugen
 10.
 
 Eröffnung einer letztwilligen Verfügung (inbegriffen Eröffnungsbescheinigung)
@@ -900,11 +919,9 @@ Fr. 8
 
 14.
 
-Abschriften und Auszüge von Inventaren, letztwilligen Verfügungen, Teilungen und Abrech-
+Abschriften und Auszüge von Inventaren, letztwilligen Verfügungen, Teilungen und Abrechnun- Fr. 3
+gen, für die angefangene Seite
 
-Fr. 3
-
-nungen, für die angefangene Seite
 15.
 
 Requisitionen: Auftragserteilung an oder Erledigung für auswärtige Behörden
@@ -920,11 +937,9 @@ Fr. 20 bis Fr. 60
 nen, wenn sie bei einer Massnahme erfolgt, für die ein besonderer Gebührensatz besteht
 17.
 
-Siegelung einer Erbschaft, Anordnung anderweitiger Sicherungsmassnahmen, Entscheidung
+Siegelung einer Erbschaft, Anordnung anderweitiger Sicherungsmassnahmen, Entscheidung über Fr. 50 bis Fr. 1'200
+Fortführung eines Geschäftes
 
-Fr. 50 bis Fr. 1'200
-
-über Fortführung eines Geschäftes
 18.
 
 Inventarisierung und Schätzung in Erb- und Ehegüterrechtssachen:
@@ -938,11 +953,9 @@ Fr. 50 bis Fr. 1'200
 gleichen Empfänger
 b)
 
-für Einzelinventur von Mobiliar, wo sich ein besonderer Ansatz wegen des Umfanges der Be-
+für Einzelinventur von Mobiliar, wo sich ein besonderer Ansatz wegen des Umfanges der Bemü- 1 bis 2 ‰
+hungen rechtfertigt
 
-1 bis 2‰
-
-mühungen rechtfertigt
 c)
 
 für die übrigen inventierten Aktiven:
@@ -969,11 +982,11 @@ cd)
 
 über Fr. 10'000'000
 
-0,5‰ höchstens Fr. 30'000
+½ ‰ höchstens Fr. 30'000
 
 Die Gebühren für inventierte Aktiven von mehr als Fr. 5'000'000 verstehen sich für einen durchschnittlichen Aufwand für die Inventarisierung.
-Ist der Aufwand des Erbschaftsamtes gering, so ist die Gebühr um bis zu einem Drittel zu ermässigen; bei einem grossen Aufwand um bis zu einem Drittel zu erhöhen, höchstens aber bis
-auf Fr. 30'000.
+Ist der Aufwand des Erbschaftsamtes gering, so ist die Gebühr um bis zu einem Drittel zu ermässigen; bei einem grossen Aufwand um bis zu einem Drittel zu erhöhen, höchstens aber bis auf Fr.
+30'000.
 d)
 
 Güterrechtliche Inventare:
@@ -990,11 +1003,20 @@ db) vom Mehrbetrag
 
 dc)
 
-pro inventierte Liegenschaft
-
 Fr. 20 bis Fr. 600
 
+pro inventierte Liegenschaft
+
+9
+
+154.810
+
+Gerichtsgebühren: Reglement
+
+Gegenstand
 19.
+
+Gebühren
 
 Erbschaftsverwaltung und amtliche Verwaltung des Erbteils einer Verschollenen oder eines Verschollenen:
 
@@ -1004,17 +1026,7 @@ vom Wert der Aktiven für das Halbjahr Ein angefangenes Halbjahr wird als voll b
 
 3 ‰ mind. aber Fr. 30
 
-9
-
-154.810
-
-Gerichtsgebühren: Reglement
-
 b)
-
-Gegenstand
-
-Gebühren
 
 Ist mit der Erbschaftsverwaltung eine Liegenschaftsverwaltung verbunden, so bezieht das Amt
 
@@ -1026,18 +1038,20 @@ Höhe von
 
 Amtliche und dem Erbschaftsamt freiwillig übertragene Liquidationen vom Werte der liquidier-
 
-1/2 bis 3 %
+½ bis 3 %
 
 ten Aktiven
 a)
 
-Amtliche und dem Erbschaftsamt freiwillig übertragene Teilungen und Vermögens-auseinander- 1/2 bis 3 %
-setzungen durch die Zivilgerichtsschreiberei vom Werte der zu teilenden Aktiven
+Amtliche und dem Erbschaftsamt freiwillig übertragene Teilungen und Vermögens-auseinander-
 
+½ bis 3 %
+
+setzungen durch die Zivilgerichtsschreiberei vom Werte der zu teilenden Aktiven
 b)
 
 Ist das Amt, ohne dass ein Liquidations- und Teilungsauftrag vorliegt, von Beteiligten mit einer
-speziellen Aufgabe betraut worden, so kann für diese Tätigkeit je nach dem Umfang der Bemühungen des Amtes eine Gebühr vom Werte dieser Aktiven von 1/2 bis 3% erhoben werden.
+speziellen Aufgabe betraut worden, so kann für diese Tätigkeit je nach dem Umfang der Bemühungen des Amtes eine Gebühr vom Werte dieser Aktiven von ½ bis 3 % erhoben werden.
 Bei Rückzug des Auftrages kann für die schon aufgewendete Arbeit eine Gebühr von höchstens
 drei Viertel der vorgenannten Ansätze erhoben werden.
 
@@ -1054,7 +1068,7 @@ In ausserordentlichen Fällen kann die Gebühr für die Kontrolltätigkeit bei E
 
 Gesetzlich vorgeschriebene Mitwirkung bei einer Teilung: vom Wert des Erbteils
 
-1/2 bis 3 %
+½ bis 3 %
 
 23.
 
@@ -1153,7 +1167,7 @@ nur verlegt, wenn die Berichtigung abgelehnt wird.
 
 Rechtskrafts- und Vollstreckbarkeitsbescheinigungen
 
-Für die Bescheinigung der Rechtskraft und Vollstreckbarkeit eines Entscheides, Urteils oder Be schlusses kann eine Gebühr bis Fr. 100 erhoben werden.
+Für die Bescheinigung der Rechtskraft und Vollstreckbarkeit eines Entscheides, Urteils oder Beschlusses kann eine Gebühr bis Fr. 100 erhoben werden.
 1
 
 § 37
@@ -1169,41 +1183,67 @@ In Fällen der Rechtshilfe zugunsten schweizerischer Gerichte werden lediglich d
 1
 2
 
-§ 38
+§ 37a *
 
-Kanzlei- und administrative Gebühren
+Akteneinsichtsgesuche und andere Verfügungen und Entscheide
 
-Für Auszüge aus Akten, Protokollen und Entscheiden sowie Bescheinigungen und Beurkundungen,
-soweit sie nicht im laufenden Verfahren verlangt werden, wird eine Gebühr von Fr. 20 bis Fr. 100 er hoben.
+Für Entscheide über Gesuche um Akteneinsicht oder um Zugang zu Information, soweit sie nicht von
+Prozessparteien in einem laufenden Verfahren verlangt werden, kann unter Vorbehalt von § 36 Abs. 1
+des Gesetzes über die Information und den Datenschutz (Informations- und Datenschutzgesetz, IDG)
+vom 9. Juni 2010 eine Gebühr von Fr. 50 bis Fr. 1'000 erhoben werden.
 2
-Für die Reproduktion werden zusätzlich folgende Gebühren erhoben:
-a)
-für die Herstellung von Fotokopien pro Seite Fr. 1, ab der 40. Seite pro Seite Fr. 0.50,
-b) für elektronische Kopien auf maschinenlesbarem Datenträger Fr. 20.
-1
-
-Dieselben Gebühren können verlangt werden, wenn von Prozessparteien oder Dritten in einem laufenden Verfahren Kopien verlangt werden, wenn die entsprechende Leistung nicht Bestandteil des ordentlichen Geschäftsganges des Verfahrens ist.
+Für Bescheinigungen und Beurkundungen wird eine Gebühr von Fr. 20 bis Fr. 100 erhoben.
 3
+Wenn in diesem Reglement die Gebührenbemessung für eine Verrichtung, eine Verfügung oder
+einen Entscheid nicht eigens geregelt ist, kann unter Beachtung der Grundsätze von § 2 Abs. 1 eine
+Gebühr von Fr. 50 bis Fr. 5'000 erhoben werden.
+1
 
 11
 
 Gerichtsgebühren: Reglement
 
-§ 39
+§ 38
 
 154.810
+
+Kanzlei- und administrative Gebühren
+
+Soweit die Akteneinsicht nicht von Prozessparteien in einem laufenden Verfahren verlangt werden,
+werden für die Reproduktion von Akten folgende Gebühren erhoben: *
+a) *
+für die Herstellung von Fotokopien pro Seite Fr. 1, ab der 40. Seite pro Seite Fr. 0.50,
+b) *
+für elektronische Kopien auf maschinenlesbarem Datenträger Fr. 20,
+c) *
+Für die Herstellung von Tonträgern von Audioprotokollen der Verhandlungen Fr. 20.
+1
+
+Dieselben Gebühren können verlangt werden, wenn von Prozessparteien oder Dritten in einem laufenden Verfahren Kopien verlangt werden, wenn die entsprechende Leistung nicht dem ordentlichen
+Gang des Verfahrens entspricht. *
+a) *
+…
+b) *
+…
+2
+
+3
+
+…*
+
+§ 39
 
 Mahn- und Inkassogebühren, Verzugszins
 
 Wird die Gebühr nicht innert der Zahlungsfrist bezahlt, wird nach Ablauf der Zahlungsfrist eine Zahlungserinnerung (erste Mahnung) verschickt. Diese erste Mahnung ist gebührenfrei.
 2
 Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird
-die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von Fr. 40 erhoben. 3)
+die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von Fr. 40 erhoben. *
 3
 Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person die Betreibung
 eingeleitet werden, wird hierfür eine Umtriebsgebühr von Fr. 50 erhoben.
 4
-Ab Zustellung der Zahlungserinnerung wird ein Verzugszins von 5% erhoben.
+Ab Zustellung der Zahlungserinnerung wird ein Verzugszins von 5 % erhoben.
 1
 
 § 40
@@ -1228,8 +1268,458 @@ Für die Revision von Entscheiden, die nach der bisher geltenden Verordnung übe
 Schlussbestimmung
 Dieses Reglement ist zu publizieren. Es tritt am 1. Januar 2018 in Kraft.
 
-3)
-
-Fassung vom 23. Januar 2019, in Kraft seit 1. Februar 2019 (02.02.2019)
-
 12
+
+154.810
+
+Gerichtsgebühren: Reglement
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.09.2017
+
+01.01.2018
+
+Erlass
+
+Erstfassung
+
+16.12.2017
+
+23.01.2019
+
+01.02.2019
+
+§ 39 Abs. 2
+
+geändert
+
+02.02.2019
+
+26.04.2021
+
+03.06.2021
+
+§6
+
+Titel geändert
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 6 Abs. 1
+
+geändert
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 6 Abs. 1, lit. a)
+
+aufgehoben
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 6 Abs. 1, lit. b)
+
+aufgehoben
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 6 Abs. 2
+
+eingefügt
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 6 Abs. 3
+
+eingefügt
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 18 Abs. 2
+
+aufgehoben
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 29 Abs. 1, Tabelle, "4.a)" / "Gegenstand"
+
+geändert
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 29 Abs. 1, Tabelle, "4.a)" / "Gebühren"
+
+geändert
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 29 Abs. 1, Tabelle, "5." / "Gegenstand"
+
+geändert
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 37a
+
+eingefügt
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 1
+
+geändert
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 1, lit. a)
+
+eingefügt
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 1, lit. b)
+
+eingefügt
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 1, lit. c)
+
+eingefügt
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 2
+
+geändert
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 2, lit. a)
+
+aufgehoben
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 2, lit. b)
+
+aufgehoben
+
+KB 29.05.2021
+
+26.04.2021
+
+03.06.2021
+
+§ 38 Abs. 3
+
+aufgehoben
+
+KB 29.05.2021
+
+13
+
+154.810
+
+Gerichtsgebühren: Reglement
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+11.09.2017
+
+01.01.2018
+
+Erstfassung
+
+16.12.2017
+
+§6
+
+26.04.2021
+
+03.06.2021
+
+Titel geändert
+
+KB 29.05.2021
+
+§ 6 Abs. 1
+
+26.04.2021
+
+03.06.2021
+
+geändert
+
+KB 29.05.2021
+
+§ 6 Abs. 1, lit. a)
+
+26.04.2021
+
+03.06.2021
+
+aufgehoben
+
+KB 29.05.2021
+
+§ 6 Abs. 1, lit. b)
+
+26.04.2021
+
+03.06.2021
+
+aufgehoben
+
+KB 29.05.2021
+
+§ 6 Abs. 2
+
+26.04.2021
+
+03.06.2021
+
+eingefügt
+
+KB 29.05.2021
+
+§ 6 Abs. 3
+
+26.04.2021
+
+03.06.2021
+
+eingefügt
+
+KB 29.05.2021
+
+§ 18 Abs. 2
+
+26.04.2021
+
+03.06.2021
+
+aufgehoben
+
+KB 29.05.2021
+
+§ 29 Abs. 1, Tabelle, "4.a)" / "Gegenstand"
+
+26.04.2021
+
+03.06.2021
+
+geändert
+
+KB 29.05.2021
+
+§ 29 Abs. 1, Tabelle, "4.a)" / "Gebühren"
+
+26.04.2021
+
+03.06.2021
+
+geändert
+
+KB 29.05.2021
+
+§ 29 Abs. 1, Tabelle, "5." / "Gegenstand"
+
+26.04.2021
+
+03.06.2021
+
+geändert
+
+KB 29.05.2021
+
+§ 37a
+
+26.04.2021
+
+03.06.2021
+
+eingefügt
+
+KB 29.05.2021
+
+§ 38 Abs. 1
+
+26.04.2021
+
+03.06.2021
+
+geändert
+
+KB 29.05.2021
+
+§ 38 Abs. 1, lit. a)
+
+26.04.2021
+
+03.06.2021
+
+eingefügt
+
+KB 29.05.2021
+
+§ 38 Abs. 1, lit. b)
+
+26.04.2021
+
+03.06.2021
+
+eingefügt
+
+KB 29.05.2021
+
+§ 38 Abs. 1, lit. c)
+
+26.04.2021
+
+03.06.2021
+
+eingefügt
+
+KB 29.05.2021
+
+§ 38 Abs. 2
+
+26.04.2021
+
+03.06.2021
+
+geändert
+
+KB 29.05.2021
+
+§ 38 Abs. 2, lit. a)
+
+26.04.2021
+
+03.06.2021
+
+aufgehoben
+
+KB 29.05.2021
+
+§ 38 Abs. 2, lit. b)
+
+26.04.2021
+
+03.06.2021
+
+aufgehoben
+
+KB 29.05.2021
+
+§ 38 Abs. 3
+
+26.04.2021
+
+03.06.2021
+
+aufgehoben
+
+KB 29.05.2021
+
+§ 39 Abs. 2
+
+23.01.2019
+
+01.02.2019
+
+geändert
+
+02.02.2019
+
+14
