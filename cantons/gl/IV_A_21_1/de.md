@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2153/show_as_json"
+version: "2021-06-03"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/1/versions/2247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/1
 
 Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus
 
-Vom 24.01.1991 (Stand 01.01.2020)
+Vom 24.01.1991 (Stand 03.06.2021)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -1510,8 +1510,7 @@ Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehör
 
 - a. \* Wahl der Inhaber und Inhaberinnen der regionalen Dienste und der hauptamtlichen Sekretariatsleitung;
 - b. \* Wahl der Mitglieder in Kommissionen;
-- c.–e. \* …
-- f. Wahl der Stiftungsräte, soweit dies in den Stiftungsurkunden vorgesehen ist;
+- c.–f. \* …
 - g. Wahl der Angestellten auf dem Sekretariat;
 - h. \* Wahl von Vertrauenspersonen für den Bereich zum Schutz der persönlichen Integrität.
 
@@ -1559,6 +1558,21 @@ Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehör
 
 <sup>1</sup> Der kantonale Kirchenrat erlässt «Verhaltensgrundsätze zum Schutz der persönlichen Integrität im Bereich der kirchlichen Tätigkeit».
 
+###### Art. 218c \* Stiftungsaufsicht
+
+<sup>1</sup> Der kantonale Kirchenrat ist Aufsichtsbehörde über die kirchlichen Stiftungen. Er wacht darüber, dass diese die gesetzlichen Vorschriften einhalten und dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird. Der kantonale Kirchenrat ist zuständige Behörde bezüglich der kirchlichen Stiftungen im Sinne von Artikel 85, 86 und 86a ZGB.
+
+<sup>2</sup> Bei bestehenden kirchlichen Stiftungen übernimmt der kantonale Kirchenrat die Aufsicht mit Inkrafttreten dieser Bestimmungen. Bei Neugründungen erfolgt die Übernahme der Aufsicht mit Verfügung der Aufsichtsbehörde nach Eintragung der neugegründeten kirchlichen Stiftung im zuständigen Handelsregister.
+
+<sup>3</sup> Der kantonale Kirchenrat erlässt die notwendigen Ausführungsbestimmungen, einschliesslich Gebührenordnung, in einem Reglement. Er regelt im Reglement insbesondere:
+
+- a. Prüfung der jährlichen Berichterstattung der kirchlichen Stiftungen;
+- b. Prüfung und Genehmigung von Zweck- und Urkundenänderungen;
+- c. Anträge auf Aufhebung einer kirchlichen Stiftung;
+- d. Aufsichtsmittel;
+- e. Verzeichnis der kirchlichen Stiftungen;
+- f. Gebühren.
+
 ### 2.2.4. Dekanat
 
 ###### Art. 219 Hinweis
@@ -1585,17 +1599,11 @@ Das Präsidium des kantonalen Kirchenrates entscheidet, ob die Disziplinarbehör
 
 ###### Art. 222 Stiftungen
 
-<sup>1</sup> Gemäss den entsprechenden Stiftungsurkunden gehören in die Verantwortung der Evangelisch-Reformierten Landeskirche die Heinrich-Spälty-Stiftung, die Hans-Heinrich-Heer-Stiftung und die «Stiftung für Söhne evangelischer Pfarrer im Kanton Glarus».
+<sup>1</sup> Bisherige und neue Stiftungen, welche die Kriterien einer kirchlichen Stiftung erfüllen, werden entsprechend im Handelsregister eingetragen und unterstehen der Aufsicht des kantonalen Kirchenrats. \*
 
-###### Art. 223 Wahl und Aufgaben
+<sup>2</sup> Stiftungsräte werden vom kantonalen Kirchenrat gewählt, wenn dies bei Errichtung der Stiftung von der stiftenden Person vorgesehen wurde. \*
 
-<sup>1</sup> Die Stiftungsräte mit ihren Verwaltern oder Verwalterinnen werden nach dem Willen der Stifter vom kantonalen Kirchenrat gewählt.
-
-<sup>2</sup> Die Stiftungsräte sind für die Erfüllung der Stiftungszwecke verantwortlich.
-
-<sup>3</sup> Die Beauftragung betreffend Rechnungsrevision erfolgt durch die Stiftungsräte.
-
-<sup>4</sup> Die Jahresrechnungen der Stiftungen werden im Anhang zur Jahresrechnung der Landeskirche veröffentlicht.
+###### Art. 223 \* …
 
 ### 2.2.7. Geschäftsprüfungskommission (GPK)
 
@@ -1940,6 +1948,11 @@ SBE IV/6 415
 | 14.11.2019 | 01.01.2020 | Art. 191 Abs. 1 | geändert | SBE 2020 08 |
 | 14.11.2019 | 01.01.2020 | Art. 216 Abs. 1, e. | aufgehoben | SBE 2020 08 |
 | 14.11.2019 | 01.01.2020 | Art. 221 Abs. 3 | aufgehoben | SBE 2020 08 |
+| 03.06.2021 | 03.06.2021 | Art. 216 Abs. 1, f. | aufgehoben | SBE 2021 23 |
+| 03.06.2021 | 03.06.2021 | Art. 218c | eingefügt | SBE 2021 23 |
+| 03.06.2021 | 03.06.2021 | Art. 222 Abs. 1 | geändert | SBE 2021 23 |
+| 03.06.2021 | 03.06.2021 | Art. 222 Abs. 2 | eingefügt | SBE 2021 23 |
+| 03.06.2021 | 03.06.2021 | Art. 223 | aufgehoben | SBE 2021 23 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2172,6 +2185,7 @@ SBE IV/6 415
 | Art. 216 Abs. 1, c. | 17.11.2016 | 17.11.2016 | aufgehoben | SBE 2017 02 |
 | Art. 216 Abs. 1, d. | 17.11.2016 | 17.11.2016 | aufgehoben | SBE 2017 02 |
 | Art. 216 Abs. 1, e. | 14.11.2019 | 01.01.2020 | aufgehoben | SBE 2020 08 |
+| Art. 216 Abs. 1, f. | 03.06.2021 | 03.06.2021 | aufgehoben | SBE 2021 23 |
 | Art. 216 Abs. 1, h. | 03.06.2010 | 03.06.2010 | eingefügt | - |
 | Art. 217 Abs. 3, e. | 24.05.2006 | 24.05.2006 | aufgehoben | - |
 | Art. 217 Abs. 3, e1. | 30.05.2013 | 01.01.2014 | eingefügt | SBE 2014 59 |
@@ -2184,9 +2198,13 @@ SBE IV/6 415
 | Art. 218a | 15.11.2001 | 15.11.2001 | eingefügt | - |
 | Art. 218b | 03.06.2010 | 03.06.2010 | eingefügt | - |
 | Art. 218b | 17.11.2016 | 17.11.2016 | Sachüberschrift geänd. | SBE 2017 02 |
+| Art. 218c | 03.06.2021 | 03.06.2021 | eingefügt | SBE 2021 23 |
 | Art. 221 Abs. 3 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 221 Abs. 3 | 14.11.2019 | 01.01.2020 | aufgehoben | SBE 2020 08 |
 | Art. 221 Abs. 4 | 17.11.2016 | 17.11.2016 | eingefügt | SBE 2017 02 |
+| Art. 222 Abs. 1 | 03.06.2021 | 03.06.2021 | geändert | SBE 2021 23 |
+| Art. 222 Abs. 2 | 03.06.2021 | 03.06.2021 | eingefügt | SBE 2021 23 |
+| Art. 223 | 03.06.2021 | 03.06.2021 | aufgehoben | SBE 2021 23 |
 | Art. 226 Abs. 1 | 17.11.2016 | 17.11.2016 | geändert | SBE 2017 02 |
 | Art. 229 | 16.11.2006 | 16.11.2006 | aufgehoben | - |
 | Art. 230 | 16.11.2006 | 16.11.2006 | totalrevidiert | - |
