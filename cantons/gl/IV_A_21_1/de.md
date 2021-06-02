@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/194026/de"
+version: "2021-06-03"
+source: "https://www.lexfind.ch/tolv/210289/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV A/21/1
 Kirchenordnung für die Evangelisch-Reformierte
 Landeskirche des Kantons Glarus
-Vom 24. Januar 1991 (Stand 1. Januar 2020)
+Vom 24. Januar 1991 (Stand 3. Juni 2021)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -2492,7 +2492,8 @@ a. *
 Gewährleistung der gesamtkirchlichen Aufgaben, den regionalen
 Diensten und ständigen Aufträgen;
 b. *
-Unterstützung der Aufgaben der Kirchgemeinden durch einen Finanzausgleich unter den Kirchgemeinden;
+Unterstützung der Aufgaben der Kirchgemeinden durch einen
+Finanzausgleich unter den Kirchgemeinden;
 c. *
 ……
 c1. *
@@ -2660,10 +2661,8 @@ Wahl der Inhaber und Inhaberinnen der regionalen Dienste und der
 hauptamtlichen Sekretariatsleitung;
 b. *
 Wahl der Mitglieder in Kommissionen;
-c.–e. *
+c.–f. *
 ……
-f.
-Wahl der Stiftungsräte, soweit dies in den Stiftungsurkunden vorgesehen ist;
 g.
 Wahl der Angestellten auf dem Sekretariat;
 h. *
@@ -2711,16 +2710,16 @@ l.
 Vollzug von Ordinationen;
 m.
 Prüfung und Bewilligung von Gesuchen um Weiterbildung;
+n. *
+Prüfung der Ausbildungsabschlüsse der für den Kirchendienst vorgesehenen Sozialdiakone und Sozialdiakoninnen; Erteilen der Zulassung zur Anstellung;
 1
 
 44
 
 IV A/21/1
-n. *
 o.
 Art. 218
 
-Prüfung der Ausbildungsabschlüsse der für den Kirchendienst vorgesehenen Sozialdiakone und Sozialdiakoninnen; Erteilen der Zulassung zur Anstellung;
 Behandlung von Beschwerden gemäss Artikel 17 und 20 der Kirchenverfassung.
 Ausgabenkompetenz
 
@@ -2756,6 +2755,36 @@ Der kantonale Kirchenrat erlässt «Verhaltensgrundsätze zum Schutz der
 persönlichen Integrität im Bereich der kirchlichen Tätigkeit».
 1
 
+Art. 218c * Stiftungsaufsicht
+Der kantonale Kirchenrat ist Aufsichtsbehörde über die kirchlichen Stiftungen. Er wacht darüber, dass diese die gesetzlichen Vorschriften einhalten
+und dass das Stiftungsvermögen seinen Zwecken gemäss verwendet wird.
+Der kantonale Kirchenrat ist zuständige Behörde bezüglich der kirchlichen
+Stiftungen im Sinne von Artikel 85, 86 und 86a ZGB.
+2
+Bei bestehenden kirchlichen Stiftungen übernimmt der kantonale Kirchenrat die Aufsicht mit Inkrafttreten dieser Bestimmungen. Bei Neugründungen
+erfolgt die Übernahme der Aufsicht mit Verfügung der Aufsichtsbehörde
+nach Eintragung der neugegründeten kirchlichen Stiftung im zuständigen
+Handelsregister.
+1
+
+45
+
+IV A/21/1
+Der kantonale Kirchenrat erlässt die notwendigen Ausführungsbestimmungen, einschliesslich Gebührenordnung, in einem Reglement. Er regelt im Reglement insbesondere:
+a.
+Prüfung der jährlichen Berichterstattung der kirchlichen Stiftungen;
+b.
+Prüfung und Genehmigung von Zweck- und Urkundenänderungen;
+c.
+Anträge auf Aufhebung einer kirchlichen Stiftung;
+d.
+Aufsichtsmittel;
+e.
+Verzeichnis der kirchlichen Stiftungen;
+f.
+Gebühren.
+3
+
 2.2.4. Dekanat
 Art. 219
 
@@ -2764,9 +2793,6 @@ Hinweis
 Für die Wahl in das Dekanat und für seinen Aufgabenbereich gelten die Artikel 27 und 28 der Kirchenverfassung.
 1
 
-45
-
-IV A/21/1
 2.2.5. Pfarrkonvent
 Art. 220
 
@@ -2782,6 +2808,7 @@ Art. 221
 Zusätzliche Bestimmungen
 
 Der Pfarrkonvent versammelt sich mindestens viermal im Jahr.
+2
 Die Teilnahme am Pfarrkonvent ist für Pfarrpersonen sowie deren Vertreter
 und Vertreterinnen obligatorisch.
 3
@@ -2789,42 +2816,32 @@ und Vertreterinnen obligatorisch.
 4
 Der Pfarrkonvent bestimmt neben dem Dekan oder der Dekanin eine Stellvertretung. *
 1
-2
 
 2.2.6. Stiftungsräte
 Art. 222
 
 Stiftungen
 
-Gemäss den entsprechenden Stiftungsurkunden gehören in die Verantwortung der Evangelisch-Reformierten Landeskirche die Heinrich-Spälty-Stiftung, die Hans-Heinrich-Heer-Stiftung und die «Stiftung für Söhne evangelischer Pfarrer im Kanton Glarus».
+Bisherige und neue Stiftungen, welche die Kriterien einer kirchlichen Stiftung erfüllen, werden entsprechend im Handelsregister eingetragen und unterstehen der Aufsicht des kantonalen Kirchenrats. *
 1
 
-Art. 223
+46
 
-Wahl und Aufgaben
-
-Die Stiftungsräte mit ihren Verwaltern oder Verwalterinnen werden nach
-dem Willen der Stifter vom kantonalen Kirchenrat gewählt.
+IV A/21/1
+Stiftungsräte werden vom kantonalen Kirchenrat gewählt, wenn dies bei
+Errichtung der Stiftung von der stiftenden Person vorgesehen wurde. *
 2
-Die Stiftungsräte sind für die Erfüllung der Stiftungszwecke verantwortlich.
-3
-Die Beauftragung betreffend Rechnungsrevision erfolgt durch die Stiftungsräte.
-4
-Die Jahresrechnungen der Stiftungen werden im Anhang zur Jahresrechnung der Landeskirche veröffentlicht.
-1
 
+Art. 223 * ……
 2.2.7. Geschäftsprüfungskommission (GPK)
 Art. 224
 
 Hinweis
 
 Die Wahl und die Tätigkeit der GPK vollziehen sich gemäss Kirchenverfassung Artikel 54 und 55. Es ist ihr von seiten der Exekutive jede Erleichterung
-zu gewähren, vor allem ein frühzeitiger Einblick in die zu prüfenden Unterla gen.
+zu gewähren, vor allem ein frühzeitiger Einblick in die zu prüfenden Unterlagen.
 1
 
-46
-
-IV A/21/1
 2.3. Beauftragte der Landeskirche
 2.3.1. Allgemeine Bestimmung
 Art. 225
@@ -2861,6 +2878,10 @@ Entlassung ist der kantonale Kirchenrat.
 1
 
 Art. 229 * ……
+
+47
+
+IV A/21/1
 Art. 230 * Beschreibung
 Den Aufgabenbereich, den Umfang und die Finanzierung der regionalen
 Dienste bestimmt die Synode. Die organisatorischen und rechtlichen Fragen
@@ -2876,9 +2897,6 @@ In Form eines ständigen Auftrags geschehen notwendige Dienste, die nicht
 im Rahmen eines regionalen Dienstes geregelt sind.
 1
 
-47
-
-IV A/21/1
 Art. 232 * Beschreibung
 Die Synode erlässt eine Verordnung über den Umfang und die Finanzierung
 der ständigen Aufträge.
@@ -2910,6 +2928,9 @@ Art. 236 * Sitz
 
 Die Landeskirche führt ein Sekretariat.
 
+48
+
+IV A/21/1
 Art. 237
 
 Zuständigkeit
@@ -2928,9 +2949,6 @@ Die Wahl des Sekretariatsleiters oder der Sekretariatsleiterin im Hauptamt
 erfolgt durch den kantonalen Kirchenrat. *
 1
 
-48
-
-IV A/21/1
 3. Schlussbestimmung
 Art. 239
 
@@ -5558,6 +5576,56 @@ aufgehoben
 
 SBE 2020 08
 
+03.06.2021
+
+03.06.2021
+
+Art. 216 Abs. 1, f.
+
+aufgehoben
+
+SBE 2021 23
+
+03.06.2021
+
+03.06.2021
+
+Art. 218c
+
+eingefügt
+
+SBE 2021 23
+
+03.06.2021
+
+03.06.2021
+
+Art. 222 Abs. 1
+
+geändert
+
+SBE 2021 23
+
+03.06.2021
+
+03.06.2021
+
+Art. 222 Abs. 2
+
+eingefügt
+
+SBE 2021 23
+
+03.06.2021
+
+03.06.2021
+
+Art. 223
+
+aufgehoben
+
+SBE 2021 23
+
 56
 
 IV A/21/1
@@ -7898,6 +7966,16 @@ aufgehoben
 
 SBE 2020 08
 
+Art. 216 Abs. 1, f.
+
+03.06.2021
+
+03.06.2021
+
+aufgehoben
+
+SBE 2021 23
+
 Art. 216 Abs. 1, h.
 
 03.06.2010
@@ -8018,6 +8096,16 @@ Sachüberschrift geänd.
 
 SBE 2017 02
 
+Art. 218c
+
+03.06.2021
+
+03.06.2021
+
+eingefügt
+
+SBE 2021 23
+
 Art. 221 Abs. 3
 
 17.11.2016
@@ -8038,26 +8126,6 @@ aufgehoben
 
 SBE 2020 08
 
-Art. 221 Abs. 4
-
-17.11.2016
-
-17.11.2016
-
-eingefügt
-
-SBE 2017 02
-
-Art. 226 Abs. 1
-
-17.11.2016
-
-17.11.2016
-
-geändert
-
-SBE 2017 02
-
 62
 
 IV A/21/1
@@ -8070,6 +8138,56 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 221 Abs. 4
+
+17.11.2016
+
+17.11.2016
+
+eingefügt
+
+SBE 2017 02
+
+Art. 222 Abs. 1
+
+03.06.2021
+
+03.06.2021
+
+geändert
+
+SBE 2021 23
+
+Art. 222 Abs. 2
+
+03.06.2021
+
+03.06.2021
+
+eingefügt
+
+SBE 2021 23
+
+Art. 223
+
+03.06.2021
+
+03.06.2021
+
+aufgehoben
+
+SBE 2021 23
+
+Art. 226 Abs. 1
+
+17.11.2016
+
+17.11.2016
+
+geändert
+
+SBE 2017 02
 
 Art. 229
 
