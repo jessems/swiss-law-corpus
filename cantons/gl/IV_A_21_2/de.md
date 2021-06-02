@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/2"
 title: "Geschäftsreglement der Synode"
 lang: "de"
-version: "1996-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/2/versions/799/show_as_json"
+version: "2021-06-03"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20A/21/2/versions/2510/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV A/21/2
 
 Geschäftsreglement der Synode
 
-Vom 09.11.1995 (Stand 01.01.1996)
+Vom 09.11.1995 (Stand 03.06.2021)
 
 (Beschlossen an der Synode vom 9. November 1995)
 
@@ -63,6 +63,10 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 
 <sup>2</sup> Aus wichtigen Gründen kann die Synode geheime Verhandlungen beschliessen. Der Entscheid darüber hat unter Ausschluss der Oeffentlichkeit zu erfolgen.
 
+###### Art. 6a \* Ausserordentliche Situationen
+
+<sup>1</sup> In ausserordentlichen Situationen entscheidet das Büro der Synode, wie diese durchgeführt wird. Es kann insbesondere briefliche Abstimmungen oder Wahlen anordnen sowie beschliessen, die Synode ganz oder teilweise auf elektronischem Weg durchzuführen.
+
 # 2. Organisation
 
 ###### Art. 7 Büro
@@ -71,13 +75,13 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 
 <sup>2</sup> Der Präsident oder die Präsidentin vertritt die Synode nach aussen, stellt die Verbindung zum kantonalen Kirchenrat her und leitet die Geschäfte der Synode.
 
-<sup>3</sup> Der Aktuar oder die Aktuarin führt das Protokoll der Synode.
+<sup>3</sup> Das Büro versammelt sich auf Einladung des Präsidenten oder der Präsidentin. Ueber die Verhandlungen wird ein Kurzprotokoll erstellt[^1]. \*
 
-<sup>4</sup> Das Büro versammelt sich auf Einladung des Präsidenten oder der Präsidentin. Ueber die Verhandlungen wird ein Kurzprotokoll erstellt.
+<sup>4</sup> … \*
 
 ###### Art. 8 Geschäftsprüfungskommission (GPK)
 
-<sup>1</sup> Die Wahl und die Tätigkeit der GPK vollziehen sich gemäss den Artikeln 54 und 55 der Kirchenverfassung (KV)[^1].
+<sup>1</sup> Die Wahl und die Tätigkeit der GPK vollziehen sich gemäss den Artikeln 54 und 55 der Kirchenverfassung (KV)[^2].
 
 ###### Art. 9 Zeitlich befristete Kommissionen
 
@@ -93,13 +97,15 @@ Dient einander als gute Verwalter der vielfältigen Gnade Gottes, jedes mit der 
 
 ###### Art. 10 Sekretariat
 
-<sup>1</sup> Für Sekretariatsarbeiten kann das Synodalpräsidium nach Absprache mit dem Präsidium des kantonalen Kirchenrates das Sekretariat der Landeskirche in Anspruch nehmen.
+<sup>1</sup> Der Sekretär oder die Sekretärin der Landeskirche führt das Protokoll der Synode[^3]. \*
+
+<sup>2</sup> Für Sekretariatsarbeiten kann das Synodalpräsidium nach Absprache mit dem Präsidium des kantonalen Kirchenrates das Sekretariat der Landeskirche in Anspruch nehmen[^4]. \*
 
 # 3. Gegenstand der Beratung
 
 ###### Art. 11 Allgemeines
 
-<sup>1</sup> Die Synode behandelt die ihr durch Kirchenverfassung und Kirchenordnung[^2] übertragenen Geschäfte.
+<sup>1</sup> Die Synode behandelt die ihr durch Kirchenverfassung und Kirchenordnung[^5] übertragenen Geschäfte.
 
 <sup>2</sup> Sie trägt die Verantwortung für die Ordnung der Landeskirche und übt die Oberaufsicht über die gesamte kirchliche Tätigkeit aus.
 
@@ -294,12 +300,25 @@ SBE VI/2 160
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 09.11.1995 | 01.01.1996 | Erlass | Erstfassung | SBE VI/2 160 |
+| 28.05.2015 | 28.05.2015 | Art. 7 Abs. 3 | geändert | SBE 2024 31 |
+| 28.05.2015 | 28.05.2015 | Art. 7 Abs. 4 | aufgehoben | SBE 2024 31 |
+| 28.05.2015 | 28.05.2015 | Art. 10 Abs. 1 | geändert | SBE 2024 31 |
+| 28.05.2015 | 28.05.2015 | Art. 10 Abs. 2 | eingefügt | SBE 2024 31 |
+| 03.06.2021 | 03.06.2021 | Art. 6a | eingefügt | SBE 2021 22 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.11.1995 | 01.01.1996 | Erstfassung | SBE VI/2 160 |
+| Art. 6a | 03.06.2021 | 03.06.2021 | eingefügt | SBE 2021 22 |
+| Art. 7 Abs. 3 | 28.05.2015 | 28.05.2015 | geändert | SBE 2024 31 |
+| Art. 7 Abs. 4 | 28.05.2015 | 28.05.2015 | aufgehoben | SBE 2024 31 |
+| Art. 10 Abs. 1 | 28.05.2015 | 28.05.2015 | geändert | SBE 2024 31 |
+| Art. 10 Abs. 2 | 28.05.2015 | 28.05.2015 | eingefügt | SBE 2024 31 |
 
-[^1]: GS IV A/1/4
-[^2]: GS IV A/21/1
+[^1]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
+[^2]: GS IV A/1/4
+[^3]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
+[^4]: Nachträgliche Publikation, da Beschluss nicht gemeldet wurde
+[^5]: GS IV A/21/1
