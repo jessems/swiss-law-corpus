@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2021-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210508/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210508-de-xml-1.xml"
+version: "2021-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210604/de/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210604-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Ein-, Durch- und Ausfuhr von Tieren und <br>Tier
 
 (EDAV-DS-EDI)
 
-vom 18. November 2015 (Stand am 8. Mai 2021) (Stand am 8. Mai 2021)
+vom 18. November 2015 (Stand am 4. Juni 2021) (Stand am 4. Juni 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -162,7 +162,7 @@ Anhang 1
 | 62. ... |  |
 | 63. Beschluss 2010/472/EU | Beschluss 2010/472/EU der Kommission vom 26. August 2010 über die Einfuhr von Samen, Eizellen und Embryonen von Schafen und Ziegen in die Union, ABl. L 228 vom 31.8.2010, S. 74; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/2217, ABl. L 438 vom 28.12.2020, S. 60. |
 | 64. Verordnung (EU) Nr. 142/2011 | Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit <br>Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1720, ABl. L 386 vom 18.11.2020, S. 6. |
-| 65. Beschluss 2011/163/EU | Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011, S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/653, ABl. L 138 vom 22.4.2021, S. 1. |
+| 65. Beschluss 2011/163/EU | Beschluss 2011/163/EU der Kommission vom 16. März 2011 zur Genehmigung der von Drittländern gemäss Artikel 29 der Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70 vom 17.3.2011, S. 40; zuletzt geändert durch Durchführungsbeschluss (EU) 2021/800, ABl. L 179 vom 20.05.2021, S. 1. |
 | 66. Durchführungsbeschluss 2011/630/EU | Durchführungsbeschluss 2011/630/EU der Kommission vom 20. September 2011 über die Einfuhr von Rindersperma in die Europäische Union, ABl. L 247 vom 24.9.2011, S. 32; zuletzt geändert durch Durchführungsbeschluss (EU) 2020/2215, ABl. L 438 vom 28.12.2020, S. 54. |
 | 67. Verordnung (EU) Nr. 28/2012 | Verordnung (EU) Nr. 28/2012 der Kommission vom 11. Januar 2012 mit Bescheinigungsanforderungen für die Einfuhr in und die Durchfuhr durch die Europäische Union bestimmter zusammengesetzter Erzeugnisse und zur Änderung der Entscheidung 2007/275/EG und der Verordnung (EG) Nr. 1162/2009, ABl. L 12 vom 14.1.2012, S. 1; zuletzt geändert durch Verordnung (EU) 2019/2124, ABl. L 321 vom 12.12.2019, S. 73. |
 | 68. Durchführungsbeschluss 2012/137/EU | Durchführungsbeschluss 2012/137/EU der Kommission vom 1. März 2012 über die Einfuhr von Samen von Hausschweinen in die Europäische Union, ABl. L 64 vom 3.3.2012, S. 29; geändert durch Durchführungsbeschluss (EU) 2020/2214, ABl. L 438 vom 28.12.2020, S. 51. |
