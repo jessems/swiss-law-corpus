@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2021-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210508/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210508-fr-xml-1.xml"
+version: "2021-06-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20210604/fr/xml/fedlex-data-admin-ch-eli-cc-2015-845-20210604-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>réglant les échanges d’importation, de transit et d’e
 
 (OITE-PT-DFI)
 
-du 18 novembre 2015 (Etat le 8 mai 2021)
+du 18 novembre 2015 (Etat le 4 juin 2021)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -162,7 +162,7 @@ Annexe 1
 | 62. ... |  |
 | 63. Décision 2010/472/UE | Décision 2010/472/UE de la Commission du 26 août 2010 relative aux importations dans l’Union de sperme, d’ovules et d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010, p. 74; modifiée en dernier lieu par la décision d’exécution (UE) 2020/2217, JO L 438 du 28.12.2020, p. 60 |
 | 64. Règlement (UE) n<sup>o</sup> 142/2011 | Règlement (UE) n<sup>o</sup> 142/2011 de la Commission du 25 février 2011 portant application du règlement (CE) n<sup>o</sup> 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le règlement (UE) 2020/1720, JO L 386 du 18.11.2020, p. 6 |
-| 65. Décision 2011/163/UE | Décision 2011/163/UE de la Commission du 16 mars 2011 relative à l’approbation des plans soumis par les pays tiers conformément à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011, p. 40; modifiée en dernier lieu par la décision d’exécution (UE) 2021/653, JO L 138 du 22.4.2021, p. 1 |
+| 65. Décision 2011/163/UE | Décision 2011/163/UE de la Commission du 16 mars 2011 relative à l’approbation des plans soumis par les pays tiers conformément à l’art. 29 de la directive 96/23/CE du Conseil, JO L 70 du 17.3.2011, p. 40; modifiée en dernier lieu par la décision d’exécution (UE) 2021/800, JO L 179 du 20.5.2021, p. 1 |
 | 66. Décision d’exécution 2011/630/UE | Décision d’exécution 2011/630/UE de la Commission du 20 septembre 2011 relative aux importations dans l’Union de sperme d’animaux domestiques de l’espèce bovine, JO L 247 du 24.9.2011, p. 32; modifiée en dernier lieu par la décision d’exécution (UE) 2020/2215, JO L 438 du 28.12.2020, p. 54 |
 | 67. Règlement (UE) n<sup>o</sup> 28/2012 | Règlement (UE) n<sup>o</sup> 28/2012 de la Commission du 11 janvier 2012 fixant les exigences de certification applicables à certains produits composés importés dans l’Union ou transitant par celle-ci, et modifiant la décision 2007/275/CE et le règlement (CE) n<sup>o</sup> 1162/2009, JO L 12 du 14.1.2012, p. 1; modifié en dernier lieu par le règlement Délégué (UE) 2019/2124, JO L 321 du 12.12.2019, p. 73 |
 | 68. Décision d’exécution 2012/137/UE | Décision d’exécution 2012/137/UE de la Commission du 1er mars 2012 relative à l’importation dans l’Union de sperme d’animaux domestiques de l’espèce porcine, JO L 64 du 3.3.2012, p. 29; modifiée par la décision d’exécution (UE) 2020/2214, JO L 438 du 28.12.2020, p. 51 |
