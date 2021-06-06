@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "160.021"
 title: "Standeskommissionsbeschluss zur Verordnung über ausserordentliche Urnenabstimmungen"
 lang: "de"
-version: "2021-02-16"
-source: "https://ai.clex.ch/api/de/texts_of_law/160.021/versions/1907/show_as_json"
+version: "2021-06-07"
+source: "https://ai.clex.ch/api/de/texts_of_law/160.021/versions/1925/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33348"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss zur Verordnung über ausserordentliche Urnenabstimmu
 
 (StKB VaU)
 
-vom 16.02.2021 (Stand 16.02.2021)
+vom 16.02.2021 (Stand 07.06.2021)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -31,9 +31,9 @@ beschliesst:
 
 ###### Art. 2 Anordnung ausserordentlicher Urnenabstimmungen
 
-<sup>1</sup> 2021 finden keine Landsgemeinde und keine Bezirksgemeinden statt.
+<sup>1</sup> 2021 findet keine Landsgemeinde statt; bis nach dem Abschluss des Urnengangs vom 27. Juni 2021 finden auch keine Bezirksgemeinden statt. \*
 
-<sup>2</sup> Stattdessen werden ausserordentliche Urnenabstimmungen durchgeführt.
+<sup>2</sup> Statt der ordentlichen Landsgemeinde und der ordentlichen Bezirksgemeinden werden ausserordentliche Urnenabstimmungen durchgeführt. \*
 
 ###### Art. 3 Auswirkungen der Anordnung
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>3</sup> Zweite Wahlgänge und allfällige Ergänzungswahlen des Kantons und der Bezirke finden am 27. Juni 2021 statt.
 
-<sup>4</sup> Sollte ein weiterer Abstimmungstermin nötig werden, legt die Standeskommission diesen zu gegebener Zeit fest.
+<sup>4</sup> Für Wahlgänge, die nach dem 27. Juni 2021 noch durchzuführen sind, werden Bezirksgemeinden einberufen. \*
 
 ###### Art. 5 Gegenvorschläge
 
@@ -118,9 +118,15 @@ cGS 2021-5
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 16.02.2021 | 16.02.2021 | Erlass | Erstfassung | 2021-5 |
+| 25.05.2021 | 07.06.2021 | Art. 2 Abs. 1 | geändert | 2021-14 |
+| 25.05.2021 | 07.06.2021 | Art. 2 Abs. 2 | geändert | 2021-14 |
+| 25.05.2021 | 07.06.2021 | Art. 4 Abs. 4 | geändert | 2021-14 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 16.02.2021 | 16.02.2021 | Erstfassung | 2021-5 |
+| Art. 2 Abs. 1 | 25.05.2021 | 07.06.2021 | geändert | 2021-14 |
+| Art. 2 Abs. 2 | 25.05.2021 | 07.06.2021 | geändert | 2021-14 |
+| Art. 4 Abs. 4 | 25.05.2021 | 07.06.2021 | geändert | 2021-14 |
