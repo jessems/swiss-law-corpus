@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "160.021"
 title: "Standeskommissionsbeschluss zur Verordnung über ausserordentliche Urnenabstimmungen"
 lang: "de"
-version: "2021-02-16"
-source: "https://www.lexfind.ch/tolv/199331/de"
+version: "2021-06-07"
+source: "https://www.lexfind.ch/tolv/206797/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33348"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss zur
 Verordnung über ausserordentliche
 Urnenabstimmungen
 (StKB VaU)
-vom 16. Februar 2021 (Stand 16. Februar 2021)
+vom 16. Februar 2021 (Stand 7. Juni 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 15 Abs. 1 der Verordnung über ausserordentliche Urnenabstimmungen vom 8. Februar 2021 (VaU),
 beschliesst:
@@ -36,13 +36,11 @@ Art. 2
 
 Anordnung ausserordentlicher Urnenabstimmungen
 
+2021 findet keine Landsgemeinde statt; bis nach dem Abschluss des Urnengangs vom 27. Juni 2021 finden auch keine Bezirksgemeinden statt. *
 1
 
-2021 finden keine Landsgemeinde und keine Bezirksgemeinden statt.
-
+Statt der ordentlichen Landsgemeinde und der ordentlichen Bezirksgemeinden werden ausserordentliche Urnenabstimmungen durchgeführt. *
 2
-
-Stattdessen werden ausserordentliche Urnenabstimmungen durchgeführt.
 
 Art. 3
 
@@ -89,7 +87,8 @@ Zweite Wahlgänge und allfällige Ergänzungswahlen des Kantons und der
 Bezirke finden am 27. Juni 2021 statt.
 3
 
-Sollte ein weiterer Abstimmungstermin nötig werden, legt die Standeskommission diesen zu gegebener Zeit fest.
+Für Wahlgänge, die nach dem 27. Juni 2021 noch durchzuführen sind,
+werden Bezirksgemeinden einberufen. *
 4
 
 Art. 5
@@ -237,6 +236,36 @@ Erstfassung
 
 2021-5
 
+25.05.2021
+
+07.06.2021
+
+Art. 2 Abs. 1
+
+geändert
+
+2021-14
+
+25.05.2021
+
+07.06.2021
+
+Art. 2 Abs. 2
+
+geändert
+
+2021-14
+
+25.05.2021
+
+07.06.2021
+
+Art. 4 Abs. 4
+
+geändert
+
+2021-14
+
 5
 
 160.021
@@ -263,5 +292,35 @@ Erlass
 Erstfassung
 
 2021-5
+
+Art. 2 Abs. 1
+
+25.05.2021
+
+07.06.2021
+
+geändert
+
+2021-14
+
+Art. 2 Abs. 2
+
+25.05.2021
+
+07.06.2021
+
+geändert
+
+2021-14
+
+Art. 4 Abs. 4
+
+25.05.2021
+
+07.06.2021
+
+geändert
+
+2021-14
 
 6
