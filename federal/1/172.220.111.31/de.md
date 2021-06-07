@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Verordnung des EFD vom 6. Dezember 2001 zur Bundespersonalverordnung (VBPV)"
 short: "VBPV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210101-de-xml-1.xml"
+version: "2021-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210608/de/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210608-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EFD<br>zur Bundespersonalverordnung
 
 (VBPV)
 
-vom 6. Dezember 2001 (Stand am 1. Januar 2021)
+vom 6. Dezember 2001 (Stand am 8. Juni 2021)
 
 Das Eidgenössische Finanzdepartement (EFD),*[^1]*
 
@@ -3367,7 +3367,7 @@ Liegen die Betreuungsquoten, wöchentlichen Betreuungstage oder monatlichen Stun
 [^106]: Fassung gemäss Ziff. I der V des EFD vom 5. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4515).
 [^107]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
 [^108]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013, in Kraft seit 1. Juli 2013 (AS 2013 1605).
-[^109]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
+[^109]: Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399). Die Berichtigung vom 8. Juni 2021 betrifft nur den französischen Text (AS 2021 326).
 [^110]: Eingefügt durch Ziff. I der V des EFD vom 31. Mai 2013 (AS 2013 1605). Fassung gemäss Ziff. I der V des EFD vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5399).
 [^111]: Aufgehoben durch Ziff. I der V des EFD vom 31. Mai 2013, mit Wirkung seit 1. Juli 2013 (AS 2013 1605).
 [^112]: Fassung gemäss Ziff. I der V des EFD vom 11. Dez. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 6575).
