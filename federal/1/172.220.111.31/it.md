@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210101-it-xml-1.xml"
+version: "2021-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210608/it/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210608-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF <br>concernente l’ordinanza sul personale federale
 
 (O-OPers)
 
-del 6 dicembre 2001 (Stato 1° gennaio 2021)
+del 6 dicembre 2001 (Stato 8 giugno 2021)
 
 Il Dipartimento federale delle finanze (DFF),*[^1]*
 
@@ -3367,7 +3367,7 @@ Se le quote della custodia, il numero di giorni alla settimana o il numero di or
 [^108]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
 [^109]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
 [^110]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
-[^111]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^111]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399). La correzione dell’8 giu. 2021 concerne soltanto il testo francese (RU 2021 326)
 [^112]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
 [^113]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
 [^114]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).

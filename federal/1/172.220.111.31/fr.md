@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordonnance du DFF du 6 décembre 2001 concernant l'ordonnance sur le personnel de la Confédération (O-OPers)"
 short: "O-OPers"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210101-fr-xml-1.xml"
+version: "2021-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210608/fr/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210608-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>concernant l’ordonnance sur le personnel de la Confédér
 
 (O-OPers)
 
-du 6 décembre 2001 (Etat le 1<sup>er</sup> janvier 2021)
+du 6 décembre 2001 (Etat le 8 juin 2021)
 
 Le Département fédéral des finances (DFF),*[^1]*
 
@@ -627,7 +627,7 @@ Les réductions pour l’abonnement général «Adulte» suivantes sont accordé
 
 <sup>2bis</sup> Est considéré comme voyage de service selon l’al. 2 l’exercice de l’activité professionnelle hors d’un rayon de 10 kilomètres à vol d’oiseau du lieu de travail et du lieu de domicile de l’employé.[^109]
 
-<sup>3</sup> Exceptionnellement, un abonnement de parcours ou un autre titre de transport peut être délivré en lieu et place de l’abonnement général selon l’al. 2, let. d, si cette solution est meilleur marché pour la Confédération.[^110]
+<sup>3</sup> Exceptionnellement, un abonnement de parcours ou un autre titre de transport peut être délivré en lieu et place de l’abonnement général selon l’al. 2, let. b, si cette solution est meilleur marché pour la Confédération.[^110]
 
 <sup>4</sup> L’abonnement doit être utilisé pour les voyages de service.
 
@@ -3366,7 +3366,7 @@ Si le taux d’accueil, le nombre de jours par semaine ou le nombre d’heures p
 [^107]: Nouvelle teneur selon le ch. I de l’O du DFF du 5 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4515).
 [^108]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
 [^109]: Introduit par le ch. I de l’O du DFF du 31 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1605).
-[^110]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
+[^110]: Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399). Erratum du 8 juin 2021 (RO 2021 326).
 [^111]: Introduit par le ch. I de l’O du DFF du 31 mai 2013 (RO 2013 1605). Nouvelle teneur selon le ch. I de l’O du DFF du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 5399).
 [^112]: Abrogé par le ch. I de l’O du DFF du 31 mai 2013, avec effet au 1er juil. 2013 (RO 2013 1605).
 [^113]: Nouvelle teneur selon le ch. I de l’O du DFF du 11 déc. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6575).
