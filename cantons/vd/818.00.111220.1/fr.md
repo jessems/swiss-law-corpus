@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.111220.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2021-04-19"
-source: "https://www.lexfind.ch/tolv/206270/fr"
+version: "2021-06-09"
+source: "https://www.lexfind.ch/tolv/206842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33088"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 19.04.2021 (Actuelle)
-Document généré le : 25.04.2021
+Entrée en vigueur dès le 09.06.2021 (Actuelle)
+Document généré le : 16.06.2021
 
 ARRÊTÉ
 818.00.111220.1
@@ -322,14 +322,33 @@ situation particulière (RS 818.101.26)
 
 Art. 7
 
-Manifestations 2, 3, 5
+Manifestations 2, 3, 5, 6
 
-1 L'EMCC, en collaboration avec l'office du Médecin cantonal, peut ordonner que des manifestations
+1 L'EMCC, en collaboration avec l'office du Médecin cantonal, peut ordonner, notamment par voie de
 
-comportant des risques de transmission particuliers se dotent de plans de protection prévoyant des
-mesures de précaution renforcées.
+directive, que des manifestations comportant des risques de transmission particuliers se dotent de
+plans de protection prévoyant des mesures de précaution renforcées.
 2 ...
 3 ...
+
+Art. 7a
+
+Grandes manifestations 6
+
+1 Le Chef de l'EMCC est l'autorité compétente pour autoriser les grandes manifestations au sens de
+
+l'ordonnance COVID-19 situation particulière. Il peut déléguer cette compétence à une commune.
+2 Lorsque l'autorité compétente entend refuser une autorisation ou la révoquer, elle consulte
+
+préalablement la cheffe du Département de la santé et de l'action sociale et le chef de département
+concerné.
+3 Le Chef de l'EMCC est compétent pour régler la procédure par voie de directives contraignantes pour
+
+les partenaires de la protection de la population et pour les organisateurs.
+
+4 Dans sa décision, le Chef de l'EMCC peut déléguer aux communes et aux autres entités cantonales le
+
+recouvrement des émoluments fixés par cette dernière.
 
 Art. 8
 
@@ -340,6 +359,12 @@ Activités et installations sportives 1, 2, 3
 2 ...
 3 ...
 4 ...
+
+2
+3
+5
+6
+1
 
 a.
 
@@ -352,6 +377,14 @@ b.
 c.
 
 ...
+
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
+Modifié par le arrêté du 09.06.2021 entré en vigueur le 09.06.2021
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+5
 
 Art. 9
 
@@ -380,18 +413,6 @@ Rassemblements dans l'espace public 2
 
 1 ...
 
-2
-3
-5
-1
-
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
-Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
-
-5
-
 Art. 11
 
 Zones à forte affluence
@@ -410,14 +431,14 @@ situation particulière (RS 818.101.26)
 
 Art. 12
 
-Mesures dans le cadre professionnel 2, 3, 5
+Mesures dans le cadre professionnel 2, 3, 5, 6
 
 1 ...
 2 Les réunions professionnelles doivent dans toute la mesure du possible avoir lieu par
 
 visioconférence.
 
-3 Elles sont autorisées en présentiel jusqu'à 50 personnes moyennant :
+3 Elles sont autorisées sans limitation du nombre de personnes mais moyennant.
 
 a.
 
@@ -435,16 +456,22 @@ l'aération régulière des locaux.
 
 travail et qui sont nécessaires à l'accomplissement des missions de l'entité considérée.
 
-5 Le Chef de l'EMCC est compétent pour octroyer des dérogations au nombre limite fixé à l'alinéa 3 si la
+1
+2
+3
+5
+6
 
-tenue de la réunion en présentiel est indispensable à l'activité de l'entité considérée.
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
+Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
+Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
+Modifié par le arrêté du 09.06.2021 entré en vigueur le 09.06.2021
 
-6 Lorsque des entreprises et institutions publiques ou parapubliques accueillent des élèves de dixième
+6
 
-et de onzième année de la scolarité obligatoire pour des stages préprofessionnels au sens de l'article
-76 de la loi sur l'enseignement obligatoire[D], ces élèves ne sont pas pris en compte dans le nombre
-limite fixé à l'alinéa 3.
-[D] Loi du 07.06.2011 sur l'enseignement obligatoire (BLV 400.02)
+5 ...
+6 ...
 
 Art. 13
 
@@ -454,16 +481,6 @@ Véhicules
 
 personne, sauf si tous les occupants font partie d'une même cellule familiale ou s'il existe une
 séparation étanche entre les occupants.
-
-2
-3
-5
-
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-Modifié par le arrêté du 03.03.2021 entré en vigueur le 01.03.2021
-Modifié par le arrêté du 21.04.2021 entré en vigueur le 19.04.2021
-
-6
 
 Art. 14
 
@@ -487,7 +504,7 @@ campagne de vaccination itinérante, sans frais pour le canton.
 
 Art. 15
 
-Surveillance et sanctions
+Surveillance et sanctions 6
 
 1 Sous la supervision de l'EMCC, les services de l'Etat et les communes, ainsi que les polices cantonale
 
@@ -499,7 +516,7 @@ nécessaire à l'EMCC et à la Police cantonale du commerce, sur réquisition de
 3 Si l'EMCC constate qu'il n'existe pas de plan de protection suffisant ou que ce plan n'est pas mis en
 
 oeuvre, ou que le présent arrêté ou ses dispositions d'application sont violés, il prend des mesures
-appropriées. Il peut fermer des installations et des établissements et interdire ou disperser des
+appropriées. Il peut fermer des installations et des établissements et interdire ou faire cesser des
 manifestations.
 
 [B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
@@ -518,6 +535,14 @@ de l'ordonnance COVID-19 situation particulière[B].
 
 situation particulière (RS 818.101.26)
 
+4
+6
+
+Modifié par le arrêté du 17.03.2021 entré en vigueur le 23.03.2021
+Modifié par le arrêté du 09.06.2021 entré en vigueur le 09.06.2021
+
+7
+
 Art. 17
 
 Directives d'application
@@ -532,15 +557,6 @@ Art. 18
 Dispositions transitoires 2
 
 1 ...
-
-4
-2
-
-Modifié par le arrêté du 17.03.2021 entré en vigueur le 23.03.2021
-Modifié par le arrêté du 13.01.2021 entré en vigueur le 18.01.2021
-
-7
-
 2 ...
 
 Art. 19
