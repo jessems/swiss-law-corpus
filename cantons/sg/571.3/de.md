@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "571.3"
 title: "Gesetz über die wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-02-18"
-source: "https://www.lexfind.ch/tolv/199399/de"
+version: "2021-06-09"
+source: "https://www.lexfind.ch/tolv/206806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33357"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Gesetz
 über die wirtschaftliche Unterstützung von Unternehmen in
 Zusammenhang mit der Covid-19-Epidemie
-vom 18. Februar 2021 (Stand 18. Februar 2021)
+vom 18. Februar 2021 (Stand 9. Juni 2021)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 19. Januar 20211 Kenntnis genommen
@@ -78,14 +78,15 @@ Franken.
 Art. 3
 
 Anforderungen an die Unternehmen
-a) Allgemeines
+a) Unternehmen mit einem Jahresumsatz bis 5 Mio. Franken
+1. Allgemeines*
 
-Unternehmen kann eine Härtefallmassnahme gewährt werden, wenn sie:
+Unternehmen mit einem Jahresumsatz bis 5 Mio. Franken kann eine Härtefallmassnahme gewährt werden, wenn sie:*
 a) die Vorgaben nach dem 2. Abschnitt der Covid-19-Härtefallverordnung erfüllen;
 b) ihren Umsatz zu wenigstens 75 Prozent in einer Branche nach Art. 4 dieses
 Erlasses erzielen;
-c) per 1. Oktober 2020 ihren Sitz im Kanton St.Gallen haben, eine operative Geschäftstätigkeit im Kanton ausüben und per 15. März 2020 Arbeitsplätze im
-Umfang von wenigstens 100 Stellenprozenten in der Schweiz aufweisen;
+c)* per 1. Oktober 2020 ihren Sitz im Kanton St.Gallen haben und per 30. September 2020 Arbeitsplätze im Umfang von wenigstens 100 Stellenprozenten
+in der Schweiz aufweisen;
 d) keinen Anspruch auf branchenspezifische Covid-19-Finanzhilfen des Bundes
 oder des Kantons St.Gallen in den Bereichen Kultur, Sport, öffentlicher Verkehr oder Medien haben;
 e) per 31. Dezember 2019 nicht überschuldet waren;
@@ -100,31 +101,25 @@ Keine Härtefallmassnahmen werden gewährt, wenn ein Unternehmen gegen behördli
 
 Art. 4
 
-b) behördliche Schliessung, Branchenzugehörigkeit oder
-Geschäftstätigkeiten mit Unternehmen aus berechtigten Branchen
+2. behördliche Schliessung, Branchenzugehörigkeit oder
+Geschäftstätigkeiten mit Unternehmen aus berechtigten Branchen*
 
-Mit den Härtefallmassnahmen können Unternehmen unterstützt werden, die:
+Mit den Härtefallmassnahmen können Unternehmen mit einem Jahresumsatz
+bis 5 Mio. Franken unterstützt werden, die:*
 a) im Sinn von Art. 5b der Covid-19-Härtefallverordnung als behördlich geschlossen gelten;
-b) von einem Umsatzrückgang nach Art. 5 der Covid-19-Härtefallverordnung
-betroffen sind und insbesondere den folgenden Branchen angehören:
-1. Gastronomie;
 1
 
 2
 
 571.3
-2.
-3.
-4.
-5.
-6.
-
-Hotellerie;
-Reisen und Tourismus;
-Märkte und Messen;
-Freizeit und Veranstaltungen;
-Tierparks.
-
+b) von einem Umsatzrückgang nach Art. 5 der Covid-19-Härtefallverordnung
+betroffen sind und insbesondere den folgenden Branchen angehören:
+1. Gastronomie;
+2. Hotellerie;
+3. Reisen und Tourismus;
+4. Märkte und Messen;
+5. Freizeit und Veranstaltungen;
+6. Tierparks.
 Massgebend für die Zuordnung eines Unternehmens nach Abs. 1 Bst. b dieser
 Bestimmung zu einer Branche ist der NOGA-Code der Allgemeinen Systematik
 der Wirtschaftszweige des Bundesamtes für Statistik. Die Regierung legt die
@@ -137,11 +132,21 @@ a) mit Unternehmen nach Abs. 1 dieser Bestimmung;
 b) mit Veranstaltungen im Freizeitbereich, die auf Grund behördlicher Anordnungen ausgefallen sind.
 3
 
+Art. 4a*
+
+b) Unternehmen mit einem Jahresumsatz über 5 Mio. Franken
+
+Für die Gewährung von Härtefallmassnahmen an Unternehmen mit einem
+Jahresumsatz über 5 Mio. Franken gelten die besonderen Vorschriften des
+Bundesrechts unverändert.
+1
+
 Art. 5
 
 Formen der Härtefallmassnahmen
 
-Die Härtefallmassnahmen können im Rahmen der Höchstgrenzen der Covid-19Härtefallverordnung gewährt werden in Form von:
+Die Härtefallmassnahmen können im Rahmen der Anforderungen des Bundesrechts an die Ausgestaltung der Härtefallmassnahmen nach dem 3. Abschnitt der
+Covid-19-Härtefallverordnung gewährt werden in Form von:*
 a) Solidarbürgschaften;
 b) nicht rückzahlbaren Beiträgen;
 c) einer Kombination der Formen nach Bst. a und Bst. b dieser Bestimmung.
@@ -155,6 +160,9 @@ Für ungedeckte Fixkosten werden nicht rückzahlbare Beiträge gewährt.
 
 Es besteht kein Rechtsanspruch auf die Gewährung von Härtefallmassnahmen.
 
+3
+
+571.3
 Art. 6
 
 Gewährung von Solidarbürgschaften
@@ -173,9 +181,6 @@ dem das Unternehmen nicht innert 60 Tagen seit Eröffnung des Entscheids die
 Gewährung eines Bankkredits beantragt. Der Kanton kann die Frist auf begründetes Gesuch hin einmalig um weitere 60 Tage verlängern.
 3
 
-3
-
-571.3
 Art. 7
 
 Zinssatz
@@ -215,6 +220,9 @@ Finanzierung
 Die Finanzierung von Härtefallmassnahmen sowie der Kosten aus der Umsetzung dieses Erlasses erfolgt aus dem besonderen Eigenkapital.
 1
 
+4
+
+571.3
 Art. 11
 
 Gesuchsverfahren
@@ -237,9 +245,6 @@ in welcher Form und in welcher Höhe eine Härtefallmassnahme gewährt werden
 soll.
 4
 
-4
-
-571.3
 Art. 12
 
 Entscheid
@@ -268,6 +273,9 @@ der Gemeinden, mandatierte Dritte, die kreditgebende Bank, die BG OST-SÜD
 und die Schweizerische Nationalbank untereinander die notwendigen Daten austauschen. Die Gesuchstellerin oder der Gesuchsteller stimmt diesem Datenaustausch mit Einreichung des Gesuchs zu.
 2
 
+5
+
+571.3
 Art. 14
 
 Bewirtschaftung und Missbrauchsbekämpfung
@@ -282,9 +290,6 @@ c) stellt die Missbrauchsbekämpfung mit geeigneten Mitteln sicher.
 Die zuständigen Departemente treffen je in ihrem Zuständigkeitsbereich die erforderlichen Regelungen.
 2
 
-5
-
-571.3
 Art. 15
 
 Strafbestimmung
@@ -313,6 +318,18 @@ wirtschaftliche Unterstützung von Unternehmen in Zusammenhang mit der
 Covid-19-Epidemie vom 15. Dezember 20207, die bei Vollzugsbeginn dieses Erlasses hängig sind, werden die Bestimmungen dieses Erlasses angewendet.
 1
 
+5
+6
+7
+
+6
+
+SR 311.0.
+Vgl. Art. 18 der Covid-19-Härtefallverordnung.
+sGS 571.301.
+
+571.3
+
 III. Unterstützung professioneller Sportvereine durch Bereitstellung
 von Sicherheiten
 (3.)
@@ -335,18 +352,6 @@ b) bei einem höheren Umfang der Kantonsrat unter Vorbehalt der Volksrechte.
 Die Finanzierung allfälliger Zahlungspflichten und entsprechender Rückstellungen erfolgt aus dem besonderen Eigenkapital.
 3
 
-5
-6
-7
-
-6
-
-SR 311.0.
-Vgl. Art. 18 der Covid-19-Härtefallverordnung.
-sGS 571.301.
-
-571.3
-
 IV. Unterstützung von Seilbahnunternehmen
 Art. 19
 
@@ -358,6 +363,13 @@ Die Regierung kann in Zusammenhang mit der Covid-19-Epidemie Seilbahnunternehmen
 gewähren. Die Voraussetzungen nach Art. 3 dieses Erlasses werden sachgemäss
 angewendet, mit Ausnahme der Voraussetzung des Umsatzrückgangs.
 1
+
+Die Regierung kann Seilbahnunternehmen, die aufgrund von Massnahmen des
+Kantons zur Eindämmung der Covid-19-Epidemie ihren Betrieb zwischen dem
+22. und 30. Dezember 2020 schliessen mussten, weitere nicht rückzahlbare Beiträge gewähren. Die Höhe der Unterstützung darf die während der Dauer der
+Schliessung ungedeckt gebliebenen Fixkosten nicht übersteigen und berücksichtigt
+die Umsätze der Jahre 2015 bis 2019 in angemessener Form.*
+1bis
 
 Höhe und Modalitäten der Unterstützung richten sich sachgemäss nach Art. 5
 bis 9 dieses Erlasses.
@@ -375,38 +387,179 @@ b) sind gegenüber jenen nach Abschnitt II dieses Erlasses und jenen des Bundes
 subsidiär.
 4
 
+7
+
+571.3
 5
 
 Die Finanzierung erfolgt aus dem besonderen Eigenkapital.
 
-7
+V. Unterstützung von Tourismusorganisationen*
+Art. 20*
+
+(5.)
+
+Nicht rückzahlbare Beiträge an Tourismusorganisationen
+
+Das zuständige Departement kann in Zusammenhang mit der Covid-19-Epidemie den Tourismusorganisationen nach Art. 2 des Tourismusgesetzes vom
+26. November 19958 für ungedeckte Fixkosten nicht rückzahlbare Beiträge gewähren.
+1
+
+Die Höhe der nicht rückzahlbaren Beiträge richtet sich sachgemäss nach Art. 5
+dieses Erlasses.
+2
+
+Die Massnahmen nach dieser Bestimmung führen zulasten des Kantons zu
+Kosten von höchstens Fr. 750'000.–.
+3
+
+4
+
+8
+
+8
+
+Die Finanzierung erfolgt aus dem besonderen Eigenkapital.
+
+sGS 575.1.
 
 571.3
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 3
+Art. 3, Abs. 1
+Art. 3, Abs. 1, c)
+Art. 4
+Art. 4, Abs. 1
+Art. 4a
+Art. 5, Abs. 1
+Art. 19, Abs. 1bis
+Gliederungstitel 5.
+Art. 20
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2021-011
+2021-045
 
 Erlassdatum Vollzugsbeginn
 18.02.2021
 18.02.2021
+08.06.2021
+09.06.2021
+
+2021-045
+2021-045
+2021-045
+
+08.06.2021
+08.06.2021
+08.06.2021
+
+09.06.2021
+09.06.2021
+09.06.2021
+
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
 18.02.2021
 18.02.2021
 Erlass
+08.06.2021
+09.06.2021
+Art. 3
+08.06.2021
+08.06.2021
+08.06.2021
 
-8
+09.06.2021
+09.06.2021
+09.06.2021
+
+Art. 3, Abs. 1
+Art. 3, Abs. 1, c)
+Art. 4
+
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+08.06.2021
+
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+09.06.2021
+
+Art. 4, Abs. 1
+Art. 4a
+Art. 5, Abs. 1
+Art. 19, Abs. 1bis
+Gliederungstitel 5.
+Art. 20
 
 Änderungstyp
 Grunderlass
+Artikeltitel geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
 2021-011
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+2021-045
+
+9
