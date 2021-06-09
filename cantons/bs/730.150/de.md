@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.150"
 title: "Spezielle Bauvorschriften / Bebauungspläne"
 lang: "de"
-version: "2021-05-13"
-source: "https://www.lexfind.ch/tolv/208623/de"
+version: "2021-06-10"
+source: "https://www.lexfind.ch/tolv/210253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3877"
 format: "pdf"
 ---
@@ -23,24 +23,30 @@ Erlasse 1 ff
 III
 
 Vorbemerkung
-1. Neben dem Bau- und Planungsgesetz gibt es im Kanton Basel-Stadt eine grössere Anzahl von Erlassen, die in begrenzten Gebieten bessere Bebauungen gewährleisten als die baurechtliche Grundordnung oder die die Koordination der Nutzungsplanung erleichtern. Diese sogenannten speziellen Bauvorschriften bzw. (seit 1. Januar 2001) Bebauungspläne (siehe hiezu auch Ziff. 5) stehen oft in einem
-sachlichen Zusammenhang mit Zonenänderungen sowie Bau- und Strassenlinienregelungen für das
-betreffende Gebiet; sie sind daher nicht selten mit diesen in ein- und demselben Erlass enthalten. Daneben gibt es auch Erlasse, die ihrem Inhalt nach nicht gemischt, sondern entweder auf spezielle Bauvorschriften bzw. Bebauungspläne oder örtlich begrenzte Planungsvorschriften beschränkt sind. BaselStadt dürfte der einzige Kanton sein, der in seiner Gesetzgebung eine solche Vielzahl von Sonderbauvorschriften aufweist. In den andern Kantonen fällt der Erlass von Vorschriften über die Ortsplanung
-weitgehend in die Zuständigkeit der Gemeinden.
+1. Neben dem Bau- und Planungsgesetz gibt es im Kanton Basel-Stadt eine grössere Anzahl von Erlassen, die in begrenzten Gebieten bessere Bebauungen gewährleisten als die baurechtliche Grundordnung
+oder die die Koordination der Nutzungsplanung erleichtern. Diese sogenannten speziellen Bauvorschriften bzw. (seit 1. Januar 2001) Bebauungspläne (siehe hiezu auch Ziff. 5) stehen oft in einem sachlichen
+Zusammenhang mit Zonenänderungen sowie Bau- und Strassenlinienregelungen für das betreffende
+Gebiet; sie sind daher nicht selten mit diesen in ein- und demselben Erlass enthalten. Daneben gibt es
+auch Erlasse, die ihrem Inhalt nach nicht gemischt, sondern entweder auf spezielle Bauvorschriften bzw.
+Bebauungspläne oder örtlich begrenzte Planungsvorschriften beschränkt sind. Basel-Stadt dürfte der
+einzige Kanton sein, der in seiner Gesetzgebung eine solche Vielzahl von Sonderbauvorschriften aufweist. In den andern Kantonen fällt der Erlass von Vorschriften über die Ortsplanung weitgehend in die
+Zuständigkeit der Gemeinden.
 2. Ursprünglich bestand die Absicht, sowohl die Zonen-, Strassenlinien- und Baulinienvorschriften als
 auch die speziellen Bauvorschriften bzw. Bebauungspläne, ähnlich wie das Gemeinderecht, in einer
 Sonderpublikation der Systematischen Gesetzessammlung zusammenzufassen. Inzwischen hat jedoch
-der Regierungsrat in § 4 Abs. 2 der Publikationsverordnung vom 3. Januar 1984 (SG 151.300) angeordnet, dass örtlich begrenzte Zonen-, Strassenlinien- und Baulinienbeschlüsse wegen ihrer Planbezogenheit nicht mehr in den Gesetzessammlungen, sondern nur noch im Kantonsblatt zu publizieren
-sind. Der Plan, in welchem diese Vorschriften zeichnerisch dargestellt werden, bildet denn auch einen
-wesentlichen Bestandteil des Erlasses. Ohne Einsichtnahme in den Plan sind die Vorschriften meistens
-nicht ohne weiteres verständlich. Vielfach besteht die geschriebene Vorschrift auch nur in einer Anweisung, wie Zonenänderungen sowie Bau- und Strassenlinien im Plan einzutragen sind.
-3. Übrig bleiben somit die eingangs erwähnten speziellen Bauvorschriften bzw. Bebauungspläne. Zumeist sind dies Grossratsbeschlüsse, die sich auf § 8 des Hochbautengesetzes bzw. (seit 1. Januar 2001) auf § 101 des Bau- und Planungsgesetzes (SG 730.100) stützen. Die speziellen Bauvorschriften bzw. Bebauungspläne sind meistens mehr oder weniger planverbunden. In einer Reihe von Erlassen sind ausführliche Vorschriften enthalten, aber für die nähere Umschreibung oder Kennzeichnung
-des von ihnen erfassten Gebietes wird oft auf einen Plan verwiesen. Andere Erlasse beschränken sich
-darauf, für die Bebauung eines abgeschlossenen Areals einen bestimmten Überbauungsplan des Hochbau- und Planungsamtes (bis 31. Dezember 1993: Amt für Kantons- und Stadtplanung, siehe hiezu
-auch Ziff. 5) als verbindlich zu erklären, ohne auf Einzelheiten einzugehen. Nicht selten werden aber
-auch einem als massgebend erklärten Überbauungsplan bzw. Bebauungsplan noch weitere Bauvorschriften beigefügt. Ihrer rechtlichen Natur nach sind die geschriebene Vorschrift und der Plan, sofern
-auf einen solchen verwiesen wird, als sich ergänzende Teile eines allgemeinverbindlichen Erlasses zu
-verstehen.
+der Regierungsrat in § 4 Abs. 2 der Publikationsverordnung vom 3. Januar 1984 (SG 151.300) angeordnet, dass örtlich begrenzte Zonen-, Strassenlinien- und Baulinienbeschlüsse wegen ihrer Planbezogenheit nicht mehr in den Gesetzessammlungen, sondern nur noch im Kantonsblatt zu publizieren sind. Der
+Plan, in welchem diese Vorschriften zeichnerisch dargestellt werden, bildet denn auch einen wesentlichen Bestandteil des Erlasses. Ohne Einsichtnahme in den Plan sind die Vorschriften meistens nicht
+ohne weiteres verständlich. Vielfach besteht die geschriebene Vorschrift auch nur in einer Anweisung,
+wie Zonenänderungen sowie Bau- und Strassenlinien im Plan einzutragen sind.
+3. Übrig bleiben somit die eingangs erwähnten speziellen Bauvorschriften bzw. Bebauungspläne. Zumeist sind dies Grossratsbeschlüsse, die sich auf § 8 des Hochbautengesetzes bzw. (seit 1. Januar 2001)
+auf § 101 des Bau- und Planungsgesetzes (SG 730.100) stützen. Die speziellen Bauvorschriften bzw.
+Bebauungspläne sind meistens mehr oder weniger planverbunden. In einer Reihe von Erlassen sind ausführliche Vorschriften enthalten, aber für die nähere Umschreibung oder Kennzeichnung des von ihnen
+erfassten Gebietes wird oft auf einen Plan verwiesen. Andere Erlasse beschränken sich darauf, für die
+Bebauung eines abgeschlossenen Areals einen bestimmten Überbauungsplan des Hochbau- und Planungsamtes (bis 31. Dezember 1993: Amt für Kantons- und Stadtplanung, siehe hiezu auch Ziff. 5) als
+verbindlich zu erklären, ohne auf Einzelheiten einzugehen. Nicht selten werden aber auch einem als
+massgebend erklärten Überbauungsplan bzw. Bebauungsplan noch weitere Bauvorschriften beigefügt.
+Ihrer rechtlichen Natur nach sind die geschriebene Vorschrift und der Plan, sofern auf einen solchen
+verwiesen wird, als sich ergänzende Teile eines allgemeinverbindlichen Erlasses zu verstehen.
 
 I
 
@@ -49,32 +55,33 @@ Spezielle Bauvorschriften / Bebauungspläne: Vorbemerkung
 730.150
 
 4. Durch das Organisationsgesetz von 1976 wurde der Regierungsrat beauftragt, bei den vom Grossen
-Rat erlassenen Bauvorschriften eine Reihe von Änderungen anzubringen, die zur Hauptsache in Kompetenzzuweisungen und Ermächtigungen bestehen. Nachdem der Regierungsrat mit zwei Verordnungen vom 21. August 1990 (KtBl 1990 II S. 222 und S. 227, CG 1990 S. 172 und S. 186) diesem Auftrag nachkam, wurden die speziellen Bauvorschriften, wie alle andern allgemeinverbindlichen Erlasse,
-in ihrer geltenden Fassung in die Systematische Gesetzessammlung aufgenommen. Damit konnte die
-Sammlung - neun Jahre nach Erscheinen des Grundwerkes - komplettiert werden. Es ist allerdings darauf hinzuweisen, dass die Pläne des Hochbau- und Planungsamtes, soweit sie Bestandteil dieser Erlasse sind, aus technischen Gründen nicht in das Format A5 der Sammlung aufgenommen werden
-können.
+Rat erlassenen Bauvorschriften eine Reihe von Änderungen anzubringen, die zur Hauptsache in Kompetenzzuweisungen und Ermächtigungen bestehen. Nachdem der Regierungsrat mit zwei Verordnungen
+vom 21. August 1990 (KtBl 1990 II S. 222 und S. 227, CG 1990 S. 172 und S. 186) diesem Auftrag
+nachkam, wurden die speziellen Bauvorschriften, wie alle andern allgemeinverbindlichen Erlasse, in
+ihrer geltenden Fassung in die Systematische Gesetzessammlung aufgenommen. Damit konnte die
+Sammlung - neun Jahre nach Erscheinen des Grundwerkes - komplettiert werden. Es ist allerdings darauf hinzuweisen, dass die Pläne des Hochbau- und Planungsamtes, soweit sie Bestandteil dieser Erlasse
+sind, aus technischen Gründen nicht in das Format A5 der Sammlung aufgenommen werden können.
 5. Man beachte Folgendes:
 - Die speziellen Bauvorschriften bzw. Bebauungspläne werden im nachfolgenden Abschnitt unter der
 einheitlichen Ordnungsnummer 730.150 publiziert.
-- Die einzelnen Erlasse sind chronologisch nach dem Beschlussdatum bzw. nach den Registernummern des Hochbau- und Planungsamtes geordnet. Diese Nummerierung kann nicht lückenlos sein,
-denn abgedruckt werden nur die in Kraft stehenden, nicht die aufgehobenen Erlasse.
+- Die einzelnen Erlasse sind chronologisch nach dem Beschlussdatum bzw. nach den Registernummern
+des Hochbau- und Planungsamtes geordnet. Diese Nummerierung kann nicht lückenlos sein, denn abgedruckt werden nur die in Kraft stehenden, nicht die aufgehobenen Erlasse.
 - Bei Erlassen mit gemischtem Inhalt (siehe oben Ziff. 1) werden gemäss § 4 Abs. 2 der Publikationsverordnung in der Regel alle Textteile weggelassen, die sich auf Zonenänderungen sowie auf Bau- und
 Strassenlinien beziehen (siehe oben Ziff. 2); auf dadurch entstehende Lücken im Text, die meistens als
-solche erkennbar sind, wird weder durch Fussnoten noch durch Punktierungen hingewiesen. Abgedruckt sind grundsätzlich nur die Abschnitte, welche spezielle Bauvorschriften bzw. Bebauungspläne
-oder damit zusammenhängende Regelungen (etwa über die Bildung von Allmendparzellen) enthalten.
-Der volle Wortlaut eines Erlasses und der jeweils dazugehörende Plan können beim Hochbau- und
-Planungsamt unter der Nummer des Erlasses verlangt und eingesehen werden.
-- Anstelle der offiziellen Erlasstitel, die nicht immer sehr aussagekräftig sind, werden in den Überschriften der Erlasse Strassennamen und Ortsbezeichnungen angeführt, die eine möglichst präzise
-Umschreibung eines von speziellen Bauvorschriften bzw. Bebauungsplänen erfassten Gebietes darstellen sollen. Diese Stichwörter sind den authentischen Titeln, den Texten und den Plänen entnommen.
+solche erkennbar sind, wird weder durch Fussnoten noch durch Punktierungen hingewiesen. Abgedruckt
+sind grundsätzlich nur die Abschnitte, welche spezielle Bauvorschriften bzw. Bebauungspläne oder damit zusammenhängende Regelungen (etwa über die Bildung von Allmendparzellen) enthalten.
+Der volle Wortlaut eines Erlasses und der jeweils dazugehörende Plan können beim Hochbau- und Planungsamt unter der Nummer des Erlasses verlangt und eingesehen werden.
+- Anstelle der offiziellen Erlasstitel, die nicht immer sehr aussagekräftig sind, werden in den Überschriften der Erlasse Strassennamen und Ortsbezeichnungen angeführt, die eine möglichst präzise Umschreibung eines von speziellen Bauvorschriften bzw. Bebauungsplänen erfassten Gebietes darstellen sollen.
+Diese Stichwörter sind den authentischen Titeln, den Texten und den Plänen entnommen.
 - Dem Abschnitt 730.150 vorangestellt sind ein Inhaltsverzeichnis sowie ein alphabetisches Strassenund Gebietsregister; ersteres besteht aus den Originaltiteln der Erlasse.
-Im Alphabetischen Register sind gebietsweise die gleichen Strassen- und Ortsnamen verzeichnet wie
-in den Überschriften der Erlasse. Anhand dieser Stichwörter und der Erlassnummern lassen sich sowohl die Vorschriften als auch die von ihnen erfassten Gebiete ermitteln. Abgesehen von den Plandarstellungen stellt ein solches Register die einzige Möglichkeit dar, die vielen gleichartigen Erlasse einigermassen zu erschliessen.
-- Per 1. Januar 1994 erfolgte die organisatorische Zusammenfassung des Amtes für Kantons- und
-Stadtplanung mit der Funktion des Kantonsbaumeisters im neu geschaffenen Amt mit dem Namen
-Hochbau- und Planungsamt. Dies hat zur Folge, dass sich in den vor diesem Datum erlassenen speziellen Bauvorschriften die bisherige Amtsbezeichnung Amt für Kantons- und Stadtplanung findet, in
-den nach dem 1. Januar 1994 verabschiedeten Erlassen dagegen die nunmehr geltende Bezeichnung
-Hochbau- und Planungsamt.
-- Mit dem am 17. November 1999 verabschiedeten und am 1. Januar 2001 wirksam gewordenen Bauund Planungsgesetz, das an Stelle des Hochbautengesetzes von 1939 trat, wurde die bisherige Bezeichnung, «spezielle Bauvorschriften» ersetzt durch «Bebauungspläne». Alle vor diesem Datum verabschiedeten Erlasse enthalten somit noch die alte Bezeichnung, wogegen in den nach dem 1. Januar 2001 verabschiedeten Erlassen der Begriff «Bebauungsplan» zu finden ist.
+Im Alphabetischen Register sind gebietsweise die gleichen Strassen- und Ortsnamen verzeichnet wie in
+den Überschriften der Erlasse. Anhand dieser Stichwörter und der Erlassnummern lassen sich sowohl
+die Vorschriften als auch die von ihnen erfassten Gebiete ermitteln. Abgesehen von den Plandarstellungen stellt ein solches Register die einzige Möglichkeit dar, die vielen gleichartigen Erlasse einigermassen zu erschliessen.
+- Per 1. Januar 1994 erfolgte die organisatorische Zusammenfassung des Amtes für Kantons- und Stadtplanung mit der Funktion des Kantonsbaumeisters im neu geschaffenen Amt mit dem Namen Hochbauund Planungsamt. Dies hat zur Folge, dass sich in den vor diesem Datum erlassenen speziellen Bauvorschriften die bisherige Amtsbezeichnung Amt für Kantons- und Stadtplanung findet, in den nach dem
+1. Januar 1994 verabschiedeten Erlassen dagegen die nunmehr geltende Bezeichnung Hochbau- und
+Planungsamt.
+- Mit dem am 17. November 1999 verabschiedeten und am 1. Januar 2001 wirksam gewordenen Bauund Planungsgesetz, das an Stelle des Hochbautengesetzes von 1939 trat, wurde die bisherige Bezeichnung, «spezielle Bauvorschriften» ersetzt durch «Bebauungspläne». Alle vor diesem Datum verabschiedeten Erlasse enthalten somit noch die alte Bezeichnung, wogegen in den nach dem 1. Ja-nuar 2001
+verabschiedeten Erlassen der Begriff «Bebauungsplan» zu finden ist.
 Redaktion der Gesetzessammlung
 
 II
@@ -87,90 +94,115 @@ Inhaltsverzeichnis (Originaltitel der Erlasse)
 Nr.
 
 Seite
-
-7
-
 GRB betreffend die Festsetzung von speziellen Bauvorschriften für die Bebauung
-des Vorplatzes vor dem Gottesacker am Hörnli. Vom 23. Oktober 1930 ......................... 1
+des Vorplatzes vor dem Gottesacker am Hörnli. Vom 23. Oktober 1930
 
-13
+1
 
-GRB betreffend Zoneneinteilung und besondere Bauvorschriften beim Dorenbachviadukt. Vom 13. Februar 1941 ......................................................................................... 3
+GRB betreffend Zoneneinteilung und besondere Bauvorschriften beim Dorenbachviadukt. Vom 13. Februar 1941
+
+3
 
 24
 
 GRB betreffend eine Zonenänderung an der Bäumlihofstrasse. Vom 4. Juli 1946
 
+4
+
 25
 
 GRB betreffend Umzonung und spezielle Bauvorschriften im Wolfareal. Vom
-11. Juli 1946 ...................................................................................................................... 5
+11. Juli 1946
 
-28
+5
 
 GRB betreffend Genehmigung des Strassennetzes, Änderung der Zoneneinteilung
-und Erlass spezieller Bauvorschriften im Gebiet Im Hirshalm der Gemeinde Riehen. Vom 24. April 1947 ................................................................................................
-
-4
+und Erlass spezieller Bauvorschriften im Gebiet Im Hirshalm der Gemeinde Riehen.
+Vom 24. April 1947
 
 6
 
+GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen Elisabethenstrasse und Klosterberg. Vom 11. Juli 1947
+
+7
+
+GRB betreffend Genehmigung einer Verbindungsstrasse zum Stettenfeld. Änderung
+der Zoneneinteilung und Erlass spezieller Bauvorschriften im Gebiet zwischen der
+Wiesentalbahn, der Landesgrenze, der Lörracherstrasse und der neuen Verbindungsstrasse (Riehen). Vom 2. Oktober 1947
+
+8
+
+GRB betreffend Genehmigung von Bau- und Strassenlinien an der Ecke St. AlbanVorstadt, St. Alban-Graben, Dufourstrasse und Erlass spezieller Bauvorschriften.
+Vom 20. November 1947
+
+9
+
+GRB betreffend spezielle Bauvorschriften im Gebiet zwischen Steinentorstrasse,
+Wallstrasse und Bollwerkgasse. Vom 23. März 1950
+
+10
+
+GRB betreffend Änderung der Zoneneinteilung und Festsetzung spezieller Bauvorschriften für das Gebiet beidseits der Steinenvorstadt. Vom 29. Juni 1950
+
+11
+
+GRB betreffend Genehmigung des Strassennetzes, Änderung der Zoneneinteilung
+und Erlass spezieller Bauvorschriften im St. Alban-Tal. Vom 8. Mai 1952
+
+12
+
+GRB betreffend Genehmigung eines Bebauungsplans, Änderung der Zoneneinteilung und Erlass spezieller Bauvorschriften für das Gebiet des vorderen Milchsuppenfeldes. Vom 21. Oktober 1954
+
+13
+
+GRB betreffend Änderung der Zoneneinteilung für das Gebiet zwischen Basel und
+Riehen und Erlass von speziellen Bauvorschriften für das Gebiet «Im Hirshalm» und
+das Areal zwischen Allmendstrasse, Grenzacherstrasse und Landauerstrasse. Vom
+11. November 1954
+
+14
+
+GRB betreffend Änderung der Zoneneinteilung und Festsetzung von speziellen Bauvorschriften für die nördliche Seite der Bettingerstrasse zwischen der Buchhalde und
+der Gemeindegrenze Riehen / Bettingen. Vom 28. April 1955
+
+15
+
+GRB betreffend grundsätzliche Genehmigung des Überbauungsplanes und Festsetzung spezieller Bauvorschriften für das Gellertfeld, zwischen der Hardstrasse, der
+Liestalerstrasse, der Gellertstrasse und dem St. Alban-Ring. Vom 26. Mai 1955
+
+16
+
+GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet zwischen Laupenring-Hofstetterstrasse-Holeestrasse. Vom 8. März 1956
+
+17
+
+GRB betreffend spezielle Bauvorschriften für die Neuüberbauung an der Gartenstrasse und der Langen Gasse. Vom 8. März 1956
+
+18
+
+7
+13
+
+28
+
 31
-
-GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen Elisabethenstrasse und Klosterberg. Vom 11. Juli 1947 ............................................................... 7
-
 32
-
-GRB betreffend Genehmigung einer Verbindungsstrasse zum Stettenfeld. Änderung der Zoneneinteilung und Erlass spezieller Bauvorschriften im Gebiet zwischen der Wiesentalbahn, der Landesgrenze, der Lörracherstrasse und der neuen
-Verbindungsstrasse (Riehen). Vom 2. Oktober 1947 ........................................................ 8
 
 33
 
-GRB betreffend Genehmigung von Bau- und Strassenlinien an der Ecke St. AlbanVorstadt, St. Alban-Graben, Dufourstrasse und Erlass spezieller Bauvorschriften.
-Vom 20. November 1947 ................................................................................................ 9
-
 44
-
-GRB betreffend spezielle Bauvorschriften im Gebiet zwischen Steinentorstrasse,
-Wallstrasse und Bollwerkgasse. Vom 23. März 1950 .......................................................10
-
 47
-
-GRB betreffend Änderung der Zoneneinteilung und Festsetzung spezieller Bauvorschriften für das Gebiet beidseits der Steinenvorstadt. Vom 29. Juni 1950 .................11
-
 49
-
-GRB betreffend Genehmigung des Strassennetzes, Änderung der Zoneneinteilung
-und Erlass spezieller Bauvorschriften im St. Alban-Tal. Vom 8. Mai 1952 .....................12
-
 53
-
-GRB betreffend Genehmigung eines Bebauungsplans, Änderung der Zoneneinteilung und Erlass spezieller Bauvorschriften für das Gebiet des vorderen Milchsuppenfeldes. Vom 21. Oktober 1954 .....................................................................................13
 
 54
 
-GRB betreffend Änderung der Zoneneinteilung für das Gebiet zwischen Basel und
-Riehen und Erlass von speziellen Bauvorschriften für das Gebiet «Im Hirshalm»
-und das Areal zwischen Allmendstrasse, Grenzacherstrasse und Landauerstrasse.
-Vom 11. November 1954 ................................................................................................ 14
-
 56
-
-GRB betreffend Änderung der Zoneneinteilung und Festsetzung von speziellen
-Bauvorschriften für die nördliche Seite der Bettingerstrasse zwischen der Buchhalde und der Gemeindegrenze Riehen / Bettingen. Vom 28. April 1955 .............................15
 
 57
 
-GRB betreffend grundsätzliche Genehmigung des Überbauungsplanes und Festsetzung spezieller Bauvorschriften für das Gellertfeld, zwischen der Hardstrasse, der
-Liestalerstrasse, der Gellertstrasse und dem St. Alban-Ring. Vom 26. Mai 1955 ............16
-
 61
-
-GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet zwischen Laupenring-Hofstetterstrasse-Holeestrasse. Vom 8. März 1956 ...................................................17
-
 62
-
-GRB betreffend spezielle Bauvorschriften für die Neuüberbauung an der Gartenstrasse und der Langen Gasse. Vom 8. März 1956 ...........................................................18
 
 III
 
@@ -179,86 +211,107 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-63
-
-Seite
-GRB betreffend Änderung der Bauzoneneinteilung und Erlass spezieller Bauvorschriften in der Umgebung des Kirschgartens. Vom 6. Juli 1956 ................................
+GRB betreffend Änderung der Bauzoneneinteilung und Erlass spezieller Bauvorschriften in der Umgebung des Kirschgartens. Vom 6. Juli 1956
 
 19
 
-68
+GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet zwischen Zürcherstrasse (Sägeberg) und Weidengasse. Vom 9. Januar 1958
 
-GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet zwischen Zürcherstrasse (Sägeberg) und Weidengasse. Vom 9. Januar 1958 ........................................20
+20
 
-69
+RRB betreffend Erlass spezieller Bauvorschriften «In den Weilmatten» und «In den
+Mühlematten» in Riehen. Vom 4. Februar 1958
 
-RRB betreffend Erlass spezieller Bauvorschriften «In den Weilmatten» und «In
-den Mühlematten» in Riehen. Vom 4. Februar 1958 ........................................................21
-
-78
+21
 
 GRB betreffend Festsetzung eines Überbauungsplanes für das Areal zwischen der
-St. Alban-Vorstadt, der Malzgasse und der Lautengartenstrasse. Vom 21. Dezember 1961 .............................................................................................................................22
+St. Alban-Vorstadt, der Malzgasse und der Lautengartenstrasse. Vom 21. Dezember 1961
 
-81
+22
 
-GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet zwischen der Elsässerstrasse, der Mülhauserstrasse und der Wasserstrasse. Vom 8. November 1962 .............................................................................................................................23
+GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet zwischen der Elsässerstrasse, der Mülhauserstrasse und der Wasserstrasse. Vom 8. November 1962
 
-82a
+23
 
-RRB betreffend Bauvorschriften für das Gebiet «Im Schlipf» in Riehen. Vom
-15. Januar 1963 ..................................................................................................................24
+RRB betreffend Bauvorschriften für das Gebiet «Im Schlipf» in Riehen. Vom 15. Januar 1963
 
-84
+24
 
-GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen der Kohlenberggasse und dem Steinenbachgässlein 1). Vom 1. Februar 1963 ................................ 26
+GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen der Kohlenberggasse und dem Steinenbachgässlein 1). Vom 1. Februar 1963
 
-85
+26
 
-GRB betreffend Erlass spezieller Bauvorschriften für das Geviert Engelgasse, Angensteinerstrasse, Hardstrasse, Grellingerstrasse und Änderung der Zoneneinteilung. Vom 14. Februar 1963 .............................................................................................27
+GRB betreffend Erlass spezieller Bauvorschriften für das Geviert Engelgasse, Angensteinerstrasse, Hardstrasse, Grellingerstrasse und Änderung der Zoneneinteilung. Vom 14. Februar 1963
+
+27
 
 93
 
-GRB betreffend Riehen Schlossgasse / Gänshaldenweg. Vom 21. Mai 1964 .................29
+GRB betreffend Riehen Schlossgasse / Gänshaldenweg. Vom 21. Mai 1964
+
+29
 
 94
 
-GRB betreffend Aufstellung eines Bebauungsplanes und Zonenumlegung (Abtausch von Grünzone) im Gebiet Hinterer Jakobsberg (Areal der Christoph Merian’schen Stiftung). Vom 11. Februar 1965 .......................................................................30
+GRB betreffend Aufstellung eines Bebauungsplanes und Zonenumlegung (Abtausch von Grünzone) im Gebiet Hinterer Jakobsberg (Areal der Christoph Merian’schen Stiftung). Vom 11. Februar 1965
 
-96
+30
 
-GRB betreffend Aufstellung eines Überbauungsplanes für das Areal «Im Sesselacker». Vom 29. April 1965 ..............................................................................................31
+GRB betreffend Aufstellung eines Überbauungsplanes für das Areal «Im Sesselacker». Vom 29. April 1965
 
-97
+31
 
 GRB betreffend Zonenänderungen, Festsetzung von Bau- und Strassenlinien und
-Festlegung eines Bebauungsplanes für das Rankhof-Areal sowie Zonenänderung
-für das Areal des Werkhofes des Gas- und Wasserwerkes an der Binningerstrasse.
-Vom 30. Juni 1966 ............................................................................................................32
+Festlegung eines Bebauungsplanes für das Rankhof-Areal sowie Zonenänderung für
+das Areal des Werkhofes des Gas- und Wasserwerkes an der Binningerstrasse. Vom
+30. Juni 1966
 
-97a
+32
 
-GRB betreffend Änderung der Zoneneinteilung und Genehmigung eines Bebauungsplanes für das Gebiet Wittlingerstrasse-Rankstrasse-AllmendstrasseBahndamm sowie Festsetzung von Strassenlinien für die Hirzbrunnenstrasse und
-die Anlegung einer öffentlichen Promenade längs des Bahndammes zwischen der
-Rankstrasse und der Allmendstrasse. Vom 30. Juni 1966 .................................................33
+GRB betreffend Änderung der Zoneneinteilung und Genehmigung eines Bebauungsplanes für das Gebiet Wittlingerstrasse-Rankstrasse-Allmendstrasse-Bahndamm sowie Festsetzung von Strassenlinien für die Hirzbrunnenstrasse und die Anlegung einer öffentlichen Promenade längs des Bahndammes zwischen der
+Rankstrasse und der Allmendstrasse. Vom 30. Juni 1966
 
-98
+33
 
-GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen Holbeinstrasse, Schertlingasse und Rümelinbachweg und Änderung der Zoneneinteilung auf der Nordseite des Rümelinbachweges. Vom 9. Februar 1967 ............................34
+GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen Holbeinstrasse, Schertlingasse und Rümelinbachweg und Änderung der Zoneneinteilung auf der Nordseite des Rümelinbachweges. Vom 9. Februar 1967
 
-98a
+34
 
 GRB betreffend Erstellung eines Stadttheaters und einer unterirdischen Garage an
-der Theaterstrasse sowie Festsetzung neuer Strassenlinien und Erlass spezieller
-Bauvorschriften. Vom 11. Mai 1967 .................................................................................35
+der Theaterstrasse sowie Festsetzung neuer Strassenlinien und Erlass spezieller Bauvorschriften. Vom 11. Mai 1967
 
-99
+35
 
 GRB betreffend Festlegung von Bau- und Strassenlinien für den Steingrubenweg
 und die Strasse Auf der Bischoffhöhe in Riehen; Festsetzung der Zoneneinteilung
-und Erlass spezieller Bauvorschriften. Vom 30. Juni 1967 ...............................................36
+und Erlass spezieller Bauvorschriften. Vom 30. Juni 1967
+
+36
+
+63
+68
+69
+78
+
+81
+82a
+84
+85
+
+96
+97
+
+97a
+
+98
+
+98a
+
+99
 
 1)
+
+Seite
 
 Titel in der Fassung des GRB vom 22. 10. 1987.
 
@@ -269,88 +322,103 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-
-Seite
-
 104
-
-GRB betreffend Festsetzung einer neuen Baulinie auf der Südostseite der Gartenstrasse im Abschnitt Engelgasse / St. Jakobs-Strasse und Erlass spezieller Bauvorschriften für die Erstellung eines Verwaltungsgebäudes des Schweizerischen
-Bankvereins sowie Zonenänderung. Vom 13. Juni 1968 ..................................................37
 
 108
 
-GRB betreffend Festsetzung eines Überbauungsplanes für das Areal der Bank für
-Internationalen Zahlungsausgleich (BIZ) an der Nauenstrasse, Gartenstrasse,
-Heumattstrasse. Vom 13. Mai 1971 ..................................................................................38
-
 111
-
-GRB betreffend Festsetzung eines Überbauungsplanes für das Areal zwischen
-Hungerbachhalde, Auf der Bischoffhöhe, Steingrubenweg und Lerchengsangweg
-in Riehen. Vom 29. Juni 1972 ...........................................................................................39
 
 114
 
-GRB betreffend die Genehmigung neuer Bau-, Strassen- und Fussweglinien und
-Festsetzung eines Überbauungsplanes für das Areal des alten Schlachthofes und
-der Stadtgärtnerei zwischen Elsässerstrasse und dem Rheinufer 2). Vom
-9. November 1972 .............................................................................................................40
-
 124
-
-GRB betreffend Erlass spezieller Bauvorschriften für die südöstliche Seite der Eisengasse (7 - 13). Vom 22. Oktober 1986 .........................................................................41
-
 125
-
-GRB betreffend Erlass spezieller Bauvorschriften auf dem Kasernenareal. Vom
-22. Oktober 1986 ...............................................................................................................42
-
 126
-
-GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet Römerfeldstrasse
-/ Schäferstrasse in Riehen. Vom 26. März 1987 ...............................................................43
-
 127
 
-GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet um die Morystrasse (Wasserstelzenweg, Vierjuchartenweg, Kornfeldstrasse, Tiefweg).
-Vom 26. März 1987 ...........................................................................................................44
-
 128
-
-GRB betreffend Einzonung des Areals Eilgut SNCF, Masterplan Bahnhof SBB
-Basel, Konzept 86. Vom 25. Juni 1987 .............................................................................45
-
 129
 
-GRB betreffend spezielle Bauvorschriften für das Gebiet Arbedostrasse, Beim Buremichelskopf, Faidostrasse, Friedrich Oser-Strasse, Marignanostrasse, Oberer
-Batterieweg und Oscar Frey-Strasse (Spezielle Bauvorschriften Buremichelskopf)
-vom 17. Dezember 1987 ................................................................................................ 47
-
 132
+
+134
+135
+
+136
+
+2)
+
+Seite
+GRB betreffend Festsetzung einer neuen Baulinie auf der Südostseite der Gartenstrasse im Abschnitt Engelgasse / St. Jakobs-Strasse und Erlass spezieller Bauvorschriften für die Erstellung eines Verwaltungsgebäudes des Schweizerischen Bankvereins sowie Zonenänderung. Vom 13. Juni 1968
+
+37
+
+GRB betreffend Festsetzung eines Überbauungsplanes für das Areal der Bank für
+Internationalen Zahlungsausgleich (BIZ) an der Nauenstrasse, Gartenstrasse, Heumattstrasse. Vom 13. Mai 1971
+
+38
+
+GRB betreffend Festsetzung eines Überbauungsplanes für das Areal zwischen Hungerbachhalde, Auf der Bischoffhöhe, Steingrubenweg und Lerchengsangweg in Riehen. Vom 29. Juni 1972
+
+39
+
+GRB betreffend die Genehmigung neuer Bau-, Strassen- und Fussweglinien und
+Festsetzung eines Überbauungsplanes für das Areal des alten Schlachthofes und der
+Stadtgärtnerei zwischen Elsässerstrasse und dem Rheinufer 2). Vom 9. November
+1972
+
+40
+
+GRB betreffend Erlass spezieller Bauvorschriften für die südöstliche Seite der Eisengasse (7 - 13). Vom 22. Oktober 1986
+
+41
+
+GRB betreffend Erlass spezieller Bauvorschriften auf dem Kasernenareal. Vom
+22. Oktober 1986
+
+42
+
+GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet Römerfeldstrasse /
+Schäferstrasse in Riehen. Vom 26. März 1987
+
+43
+
+GRB betreffend Erlass spezieller Bauvorschriften für das Gebiet um die Morystrasse (Wasserstelzenweg, Vierjuchartenweg, Kornfeldstrasse, Tiefweg). Vom
+26. März 1987
+
+44
+
+GRB betreffend Einzonung des Areals Eilgut SNCF, Masterplan Bahnhof SBB Basel, Konzept 86. Vom 25. Juni 1987
+
+45
+
+GRB betreffend spezielle Bauvorschriften für das Gebiet Arbedostrasse, Beim Buremichelskopf, Faidostrasse, Friedrich Oser-Strasse, Marignanostrasse, Oberer Batterieweg und Oscar Frey-Strasse (Spezielle Bauvorschriften Buremichelskopf) vom
+17. Dezember 1987
+
+47
 
 GRB betreffend die Gestaltung des Areals Breite-Zentrum.
 Änderung der Zoneneinteilung, Genehmigung genereller Bau- und Strassenlinien,
 Erlass spezieller Bauvorschriften und Ermächtigung des Regierungsrates zur Bildung von Allmendparzellen und deren Belastung mit unselbständigen Baurechten
-für das Areal zwischen Zürcherstrasse, Farnsburgerstrasse, St. Alban-Rheinweg
-und Nationalstrasse N2 vom 20. April 1988 ......................................................................50
+für das Areal zwischen Zürcherstrasse, Farnsburgerstrasse, St. Alban-Rheinweg und
+Nationalstrasse N2 vom 20. April 1988
 
-134
+50
 
 GRB betreffend den Erlass spezieller Bauvorschriften an der Langen Gasse und an
-der Engelgasse. Vom 10. Mai 1989....................................................................................52
+der Engelgasse. Vom 10. Mai 1989
 
-135
+52
 
 GRB betreffend Masterplan Bahnhof SBB, Areal Ost, Einzonung von Bahnareal,
 Erlass spezieller Bauvorschriften, Bildung von Allmendparzellen, Zuordnung der
-Lärmempfindlichkeitsstufe, im Gebiet Peter Merian-Strasse, Nauenstrasse, Münchensteinerstrasse, Gleisareal. Vom 28. Juni 1990 ...........................................................53
+Lärmempfindlichkeitsstufe, im Gebiet Peter Merian-Strasse, Nauenstrasse, Münchensteinerstrasse, Gleisareal. Vom 28. Juni 1990
 
-136
+53
 
 GRB betreffend Pax-Areal zwischen St. Alban-Anlage und Malzgasse (Liegenschaften Aeschenplatz 13, St. Alban-Anlage 15 und 17 / 17A, Malzgasse 29 - 33).
-Vom 23. Oktober 1991 ......................................................................................................55
+Vom 23. Oktober 1991
 
-2)
+55
 
 Titel gekürzt.
 
@@ -361,89 +429,111 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-
-Seite
-
 137
-
-GRB betreffend Lindenhofareal zwischen der Münchensteinerstrasse, der Nauenstrasse und der Lindenhofstrasse: Festsetzung eines Überbauungsplans, Erlass
-spezieller Bauvorschriften, Zuordnung der Lärmempfindlichkeitsstufe. Vom
-11. Dezember 1991 ............................................................................................................56
 
 138
 
-RRB betreffend detaillierte spezielle Bauvorschriften für das Gebiet zwischen Peter Merian-Strasse, Nauenstrasse, Münchensteinerstrasse und Gleisareal. Vom
-14. Januar 1992 ..................................................................................................................58
-
 140
-
-GRB betreffend Festsetzung eines Überbauungsplans, Erlass spezieller Bauvorschriften für das Geviert zwischen der Burgfelderstrasse, der Waldighoferstrasse
-und der Theodor Herzl-Strasse. Vom 6. Januar 1993 ........................................................60
 
 141
 
-GRB betreffend Festsetzung eines Überbauungsplans, Erlass spezieller Bauvorschriften für das Areal «Im Glögglihof», Riehen, zwischen Äussere Baselstrasse,
-Bettingerstrasse, Burgstrasse und Rebenstrasse. Vom 10. Februar 1993 ..........................61
-
 142
-
-GRB betreffend Festsetzung eines Überbauungsplans, Erlass spezieller Bauvorschriften für das Areal zwischen Grenzacherstrasse, Burgweg, Alemannengasse
-und Fischerweg (ehemalige Brauerei Warteck). Vom 9. Juni 1993 ................................ 62
 
 143
 
-GRB betreffend spezielle Bauvorschriften auf dem Areal des DreirosenSchulhauses an der Klybeckstrasse 115 auf der Parzelle 394 in Sektion VII des
-Grundbuches Basel. Vom 29. Juni 1994 ...........................................................................65
-
 144
-
-GRB betreffend Festsetzung eines Überbauungsplanes und Erlass von speziellen
-Bauvorschriften für das Coop Schweiz Areal zwischen Güterstrasse, Thiersteinerallee, Hochstrasse, Uhlandstrasse und Tellstrasse vom 15. Dezember 1994 ...................66
 
 148
 
-GRB betreffend Festsetzung eines Überbauungsplanes, Erlass spezieller Bauvorschriften für das Areal Stadion St. Jakob zwischen St. Jakobs-Strasse, Gellertstrasse, Bahnareal und Birsstrasse. Vom 20. September 1995 .................................................69
-
 150
 
+151
+152
+153
+156
+158
+
+159
+160
+
+Seite
+GRB betreffend Lindenhofareal zwischen der Münchensteinerstrasse, der Nauenstrasse und der Lindenhofstrasse: Festsetzung eines Überbauungsplans, Erlass
+spezieller Bauvorschriften, Zuordnung der Lärmempfindlichkeitsstufe. Vom
+11. Dezember 1991
+
+56
+
+RRB betreffend detaillierte spezielle Bauvorschriften für das Gebiet zwischen Peter
+Merian-Strasse, Nauenstrasse, Münchensteinerstrasse und Gleisareal. Vom 14. Januar 1992
+
+58
+
+GRB betreffend Festsetzung eines Überbauungsplans, Erlass spezieller Bauvorschriften für das Geviert zwischen der Burgfelderstrasse, der Waldighoferstrasse
+und der Theodor Herzl-Strasse. Vom 6. Januar 1993
+
+60
+
+GRB betreffend Festsetzung eines Überbauungsplans, Erlass spezieller Bauvorschriften für das Areal «Im Glögglihof», Riehen, zwischen Äussere Baselstrasse,
+Bettingerstrasse, Burgstrasse und Rebenstrasse. Vom 10. Februar 1993
+
+61
+
+GRB betreffend Festsetzung eines Überbauungsplans, Erlass spezieller Bauvorschriften für das Areal zwischen Grenzacherstrasse, Burgweg, Alemannengasse und
+Fischerweg (ehemalige Brauerei Warteck). Vom 9. Juni 1993
+
+62
+
+GRB betreffend spezielle Bauvorschriften auf dem Areal des Dreirosen-Schulhauses an der Klybeckstrasse 115 auf der Parzelle 394 in Sektion VII des Grundbuches
+Basel. Vom 29. Juni 1994
+
+65
+
+GRB betreffend Festsetzung eines Überbauungsplanes und Erlass von speziellen
+Bauvorschriften für das Coop Schweiz Areal zwischen Güterstrasse, Thiersteinerallee, Hochstrasse, Uhlandstrasse und Tellstrasse vom 15. Dezember 1994
+
+66
+
+GRB betreffend Festsetzung eines Überbauungsplanes, Erlass spezieller Bauvorschriften für das Areal Stadion St. Jakob zwischen St. Jakobs-Strasse, Gellertstrasse,
+Bahnareal und Birsstrasse. Vom 20. September 1995
+
+69
+
 GRB betreffend Festsetzung eines Überbauungsplanes und Erlass spezieller Bauvorschriften für einen Abschnitt der Parzelle 683 in Sektion VIII des Grundbuches
-Basel (Wettsteinallee / Rührbergerstrasse). Vom 17. April 1996 ................................
+Basel (Wettsteinallee / Rührbergerstrasse). Vom 17. April 1996
 
 71
 
-151
+GRB betreffend Festsetzung eines Überbauungsplanes und Erlass spezieller Bauvorschriften für das Areal Schwarzpark. Vom 5. Juni 1996
 
-GRB betreffend Festsetzung eines Überbauungsplanes und Erlass spezieller Bauvorschriften für das Areal Schwarzpark. Vom 5. Juni 1996 .............................................72
+72
 
-152
+GRB betreffend Festsetzung eines Überbauungsplanes und Erlass spezieller Bauvorschriften für das Areal «Gehrhalde» in Riehen. Vom 12. März 1997
 
-GRB betreffend Festsetzung eines Überbauungsplanes und Erlass spezieller Bauvorschriften für das Areal «Gehrhalde» in Riehen. Vom 12. März 1997 ..........................74
-
-153
+74
 
 GRB betreffend Erlass spezieller Bauvorschriften für das Areal «Zur Hoffnung» in
-Riehen. Vom 12. März 1997 .............................................................................................75
+Riehen. Vom 12. März 1997
 
-156
+75
 
-GRB betreffend Erlass spezieller Bauvorschriften auf dem Geviert zwischen Steinentorstrasse und Klosterberg (Ganthaus). Vom 9. Dezember 1998 ................................76
+GRB betreffend Erlass spezieller Bauvorschriften auf dem Geviert zwischen Steinentorstrasse und Klosterberg (Ganthaus). Vom 9. Dezember 1998
 
-158
+76
 
 GRB betreffend Erlass spezieller Bauvorschriften im Gebiet zwischen Rössligasse,
 Baselstrasse und Inzlingerstrasse, Riehen (Planungszone Gartengasse). Vom
-10. Mai 2000 ......................................................................................................................77
+10. Mai 2000
 
-159
+77
 
 GRB betreffend Erlass spezieller Bauvorschriften beim Hellring Riehen (Abschnitt
-der Parzelle 2180). Vom 6. Dezember 2000 ................................................................
-
-160
+der Parzelle 2180). Vom 6. Dezember 2000
 
 79
 
-GRB betreffend Erlass eines Bebauungsplanes für das Areal Bahnhof Süd, Gundeldingen zwischen Margarethenstrasse, Güterstrasse, Solothurnerstrasse und Bahnareal. Vom 17. Januar 2001 ...............................................................................................80
+GRB betreffend Erlass eines Bebauungsplanes für das Areal Bahnhof Süd, Gundeldingen zwischen Margarethenstrasse, Güterstrasse, Solothurnerstrasse und Bahnareal. Vom 17. Januar 2001
+
+80
 
 VI
 
@@ -452,96 +542,112 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-
-Seite
-
 161
-
-Beschluss des Einwohnerrats Riehen betreffend Erlass eines Bebauungsplanes im
-Gebiet Bäumlihofareal 3). Vom 24. Oktober 2001 ............................................................82
-
 162
-
-GRB betreffend Erlass eines Bebauungsplans auf dem Areal des Diakonats Bethesda an der Ecke Gellertstrasse / Hardrain. Vom 5. Dezember 2001 .............................84
-
 163
-
-Beschluss des Einwohnerrats Riehen betreffend Erlass eines Bebauungsplans
-«Hupfer-Areal», Rüchligweg. Vom 24. April 2002 ..........................................................85
-
 164
 
-GRB betreffend Erlass eines Bebauungsplans (Bauvorschriften, Zuordnung der
-Lärmempfindlichkeitsstufen) Areal Dornacherstrasse 324 (Feldschlösschen-Areal,
-neu: «Falkensteinerpark»), Falkensteinerstrasse, Dornacherstrasse, Gilgenbergerstrasse, Arlesheimerstrasse. Vom 12. Juni 2002 ..........................................................86
-
 165
-
-GRB betreffend Bebauungsplan für das Gebiet Bahnhof St. Johann / Voltastrasse.
-Vom 15. Januar 2003 .........................................................................................................87
-
 166
-
-Beschluss des Gemeinderats Riehen betreffend Erlass eines Bebauungsplans an der
-Rudolf Wackernagel-Strasse. Vom 29. April 2003 ...........................................................90
-
 167
-
-RRB betreffend Festsetzung eines Bebauungsplans für die Liegenschaft
-Dufourstrasse 36 (Ecke Dufourstrasse / Brunngässlein). Vom 31. August 2004 ..............92
-
 168
-
-GRB betreffend Erlass eines Bebauungsplans für das Areal «Grosspeter» /
-Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring. Vom 21. Oktober
-2004 ................................................................................................................................ 93
-
 169
 
-GRB betreffend Änderung der Zonenzuweisung und Festsetzung eines Bebauungsplanes St. Jakob-Turm und Stadion-Garage, Birsstrasse, St.-Jakobs-Strasse,
-Stadion. Vom 8. Dezember 2004 ......................................................................................96
-
 170
-
-GRB betreffend Karger AG (Areal), Allschwilerstrasse, Friedrichstrasse. Vom
-20. Januar 2005 ..................................................................................................................98
-
 171
-
-RRB betreffend Festsetzung eines Bebauungsplans Liegenschaft Picassoplatz 8
-(Ecke Dufourstrasse / Brunngässlein). Vom 5. April 2005 ...............................................99
-
 172
 
-GRB betreffend Zonenänderung, Zuordnung der Lärmempfindlichkeitsstufe, Festsetzung eines Bebauungsplanes, Projektierung der Infrastruktur sowie Landerwerb
-(erste Etappe) im Gebiet Erlenmatt (ehemaliges DB-Güterbahnhofareal) im Geviert Schwarzwaldallee, Erlenstrasse, Riehenring, Wiese. Vom 9. Juni 2004 ..................
-100
-
 173
-
-GRB betreffend Erlass eines Bebauungsplans für das Areal Markthalle Steinentorberg, Viaduktstrasse, Innere Margarethenstrasse. Vom 11. Mai 2005 .........................
-108
-
 174
-
-GRB betreffend Zonenänderung, Änderung der Lärmempfindlichkeitsstufen und
-Festsetzung eines Bebauungsplans im Bereich Flughafen-, Neudorfstrasse und Im
-Wasenboden (Areal Flughafenstrasse). Vom 9. November 2005 ................................ 110
 
 175
 
-GRB betreffend planerische Massnahmen zur Neunutzung des ehemaligen Industrieareals «Stückfärberei» (Hochberger-, Baden-, Neuhausstrasse) sowie betreffend
-Einsprachen gegen die Änderung der Zonenzuweisung und Festsetzung eines Bebauungsplans, des Wohnanteils und neuer Lärmempfindlichkeitsstufen. Vom
-15. März 2006 ....................................................................................................................
-112
-
 176
 
-RRB betreffend Festsetzung eines Bebauungsplans und eines Linienplans für das
-Areal Lerchenstrasse (Parzelle 1760 in Sektion 4 des Grundbuchs Basel) im Bereich Ecke Lerchenstrasse und Unterer Batterieweg. Vom 30. Mai 2006 .........................
-115
-
 3)
+
+Seite
+Beschluss des Einwohnerrats Riehen betreffend Erlass eines Bebauungsplanes im
+Gebiet Bäumlihofareal 3). Vom 24. Oktober 2001
+
+82
+
+GRB betreffend Erlass eines Bebauungsplans auf dem Areal des Diakonats Bethesda
+an der Ecke Gellertstrasse / Hardrain. Vom 5. Dezember 2001
+
+84
+
+Beschluss des Einwohnerrats Riehen betreffend Erlass eines Bebauungsplans «Hupfer-Areal», Rüchligweg. Vom 24. April 2002
+
+85
+
+GRB betreffend Erlass eines Bebauungsplans (Bauvorschriften, Zuordnung der
+Lärmempfindlichkeitsstufen) Areal Dornacherstrasse 324 (Feldschlösschen-Areal,
+neu: «Falkensteinerpark»), Falkensteinerstrasse, Dornacherstrasse, Gilgenbergerstrasse, Arlesheimerstrasse. Vom 12. Juni 2002
+
+86
+
+GRB betreffend Bebauungsplan für das Gebiet Bahnhof St. Johann / Voltastrasse.
+Vom 15. Januar 2003
+
+87
+
+Beschluss des Gemeinderats Riehen betreffend Erlass eines Bebauungsplans an der
+Rudolf Wackernagel-Strasse. Vom 29. April 2003
+
+90
+
+RRB betreffend Festsetzung eines Bebauungsplans für die Liegenschaft
+Dufourstrasse 36 (Ecke Dufourstrasse / Brunngässlein). Vom 31. August 2004
+
+92
+
+GRB betreffend Erlass eines Bebauungsplans für das Areal «Grosspeter» / Grosspeterstrasse / Münchensteinerstrasse / St. Alban-Ring. Vom 21. Oktober 2004
+
+93
+
+GRB betreffend Änderung der Zonenzuweisung und Festsetzung eines Bebauungsplanes St. Jakob-Turm und Stadion-Garage, Birsstrasse, St.-Jakobs-Strasse, Stadion.
+Vom 8. Dezember 2004
+
+96
+
+GRB betreffend Karger AG (Areal), Allschwilerstrasse, Friedrichstrasse. Vom
+20. Januar 2005
+
+98
+
+RRB betreffend Festsetzung eines Bebauungsplans Liegenschaft Picassoplatz 8
+(Ecke Dufourstrasse / Brunngässlein). Vom 5. April 2005
+
+99
+
+GRB betreffend Zonenänderung, Zuordnung der Lärmempfindlichkeitsstufe, Festsetzung eines Bebauungsplanes, Projektierung der Infrastruktur sowie Landerwerb
+(erste Etappe) im Gebiet Erlenmatt (ehemaliges DB-Güterbahnhofareal) im Geviert
+Schwarzwaldallee, Erlenstrasse, Riehenring, Wiese. Vom 9. Juni 2004
+
+100
+
+GRB betreffend Erlass eines Bebauungsplans für das Areal Markthalle Steinentorberg, Viaduktstrasse, Innere Margarethenstrasse. Vom 11. Mai 2005
+
+108
+
+GRB betreffend Zonenänderung, Änderung der Lärmempfindlichkeitsstufen und
+Festsetzung eines Bebauungsplans im Bereich Flughafen-, Neudorfstrasse und Im
+Wasenboden (Areal Flughafenstrasse). Vom 9. November 2005
+
+110
+
+GRB betreffend planerische Massnahmen zur Neunutzung des ehemaligen Industrieareals «Stückfärberei» (Hochberger-, Baden-, Neuhausstrasse) sowie betreffend
+Einsprachen gegen die Änderung der Zonenzuweisung und Festsetzung eines Bebauungsplans, des Wohnanteils und neuer Lärmempfindlichkeitsstufen. Vom
+15. März 2006
+
+112
+
+RRB betreffend Festsetzung eines Bebauungsplans und eines Linienplans für das
+Areal Lerchenstrasse (Parzelle 1760 in Sektion 4 des Grundbuchs Basel) im Bereich
+Ecke Lerchenstrasse und Unterer Batterieweg. Vom 30. Mai 2006
+
+115
 
 Titel gekürzt.
 
@@ -552,106 +658,112 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-
-Seite
-
 177
 
-GRB betreffend Zonenänderung und Festsetzung eines Bebauungsplans im Geviert
-zwischen Aeschenvorstadt, Henric Petri-Strasse, Elisabethenstrasse und Sternengasse. Vom 25. Oktober 2006 ...........................................................................................
-117
-
 178
-
-GRB betreffend Festsetzung eines Bebauungsplans für die Liegenschaft Zwingerstrasse 25. Vom 17. Januar 2007 ..................................................................................
-119
-
 179
-
-Beschluss des Gemeinderates betreffend Erlass des Bebauungsplans Liegenschaften Lörracherstrasse 153 - 163. Vom 17. April 2007 ........................................................
-121
-
 180
-
-GRB betreffend Areal Sevogelpark, Festsetzung eines Bebauungsplans im Bereich
-Sevogelstrasse 104. Vom 27. Juni 2007 ............................................................................
-122
-
 181
-
-Beschluss des Einwohnerrats Riehen betreffend Bebauungsplan Bosenhaldenweg,
-Steingrubenweg. Vom 23. Mai 2007 .................................................................................
-124
-
 182
 
-GRB betreffend Areal Messe Basel / Messeplatz / Riehenring / Riehenstrasse /
-Mattenstrasse / Bleichestrasse / Isteinerstrasse / Erlenstrasse / Feldbergstrasse /
-Sperrstrasse / Rosentalstrasse / Rosentalanlage 4). Vom 12. März 2008 ............................
-126
-
 183
-
-GRB betreffend Erweiterung Alterssiedlung Rheinfelderstrasse; Areal zwischen
-Wettsteinallee, Rheinfelderstrasse und Chrischonaweglein. Vom 14. Mai 2008 ..............
-130
-
 185
 
-GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Entwidmung
-einer Fläche aus dem Verwaltungsvermögen und Abweisung von Einsprachen im
-Bereich Wildensteinerstrasse, Baldeggerstrasse und Bechburgerstrasse (Areal Wildensteinerstrasse). Vom 4. Juni 2008 ................................................................................
-132
-
 186
-
-RRB betreffend Festsetzung eines Bebauungsplans im Bereich Lautengartenstrasse, Malzgasse und Beim Goldenen Löwen (Areal Lautengarten). Vom 26. August
-2008 ................................................................................................................................ 134
-
 187
-
-GRB betreffend Festsetzung eines Bebauungsplans für das Areal Novartis Campus, Teil 1 und Teil 2 5). Vom 7. Januar 2009 ................................................................ 135
-
 188
-
-Beschluss des Gemeindrates Bettingen betreffend Erlass eines Bebauungsplans
-Dorf (Gebiet). Vom 2. Dezember 2008 / 1. Dezember 2009 ............................................
-138
-
 189
-
-Beschluss des Gemeindrates Bettingen betreffend Erlass eines Bebauungsplans
-Chrischona (Gebiet). Vom 2. Dezember 2008 / 1. Dezember 2009 ................................140
-
 190
-
-GRB betreffend Festsetzung eines Bebauungsplans, Änderung der Lärmempfindlichkeitsstufen sowie Abweisung von Einsprachen im Bereich Fasanenstrasse,
-Schorenweg, Egliseeweglein und in den Schorenmatten (Areal Schoren).
-Vom 10. März 2010 ...........................................................................................................
-142
 
 191
 
-GRB betreffend RailCity-Bahnhof SBB; Zonenänderung, Festsetzung eines Bebauungsplans, Zuweisung der Lärmempfindlichkeitsstufe und Abweisung von Einsprachen im Bereich Centralbahnstrasse (Bahnhof SBB). Vom 19. Mai 2010 .................
-145
-
 192
-
-GRB betreffend Festsetzung eines Bebauungsplans St. Alban-Anlage / Sevogelstrasse (Gellert-Garage). Vom 9. Juni 2010 ......................................................................
-147
-
 193
-
-GRB betreffend Festsetzung eines Bebauungsplans Grenzacherstrasse (Südareal),
-Areal F. Hoffmann-La Roche, Basel. Vom 20. Oktober 2010 ..........................................
-149
-
 194
 
+Seite
+GRB betreffend Zonenänderung und Festsetzung eines Bebauungsplans im Geviert
+zwischen Aeschenvorstadt, Henric Petri-Strasse, Elisabethenstrasse und Sternengasse. Vom 25. Oktober 2006
+
+117
+
+GRB betreffend Festsetzung eines Bebauungsplans für die Liegenschaft Zwingerstrasse 25. Vom 17. Januar 2007
+
+119
+
+Beschluss des Gemeinderates betreffend Erlass des Bebauungsplans Liegenschaften
+Lörracherstrasse 153 - 163. Vom 17. April 2007
+
+121
+
+GRB betreffend Areal Sevogelpark, Festsetzung eines Bebauungsplans im Bereich
+Sevogelstrasse 104. Vom 27. Juni 2007
+
+122
+
+Beschluss des Einwohnerrats Riehen betreffend Bebauungsplan Bosenhaldenweg,
+Steingrubenweg. Vom 23. Mai 2007
+
+124
+
+GRB betreffend Areal Messe Basel / Messeplatz / Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse / Isteinerstrasse / Erlenstrasse / Feldbergstrasse /
+Sperrstrasse / Rosentalstrasse / Rosentalanlage 4). Vom 12. März 2008
+
+126
+
+GRB betreffend Erweiterung Alterssiedlung Rheinfelderstrasse; Areal zwischen
+Wettsteinallee, Rheinfelderstrasse und Chrischonaweglein. Vom 14. Mai 2008
+
+130
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Entwidmung
+einer Fläche aus dem Verwaltungsvermögen und Abweisung von Einsprachen im
+Bereich Wildensteinerstrasse, Baldeggerstrasse und Bechburgerstrasse (Areal Wildensteinerstrasse). Vom 4. Juni 2008
+
+132
+
+RRB betreffend Festsetzung eines Bebauungsplans im Bereich Lautengartenstrasse,
+Malzgasse und Beim Goldenen Löwen (Areal Lautengarten). Vom 26. August 2008
+
+134
+
+GRB betreffend Festsetzung eines Bebauungsplans für das Areal Novartis Campus,
+Teil 1 und Teil 2 5). Vom 7. Januar 2009
+
+135
+
+Beschluss des Gemeindrates Bettingen betreffend Erlass eines Bebauungsplans Dorf
+(Gebiet). Vom 2. Dezember 2008 / 1. Dezember 2009
+
+138
+
+Beschluss des Gemeindrates Bettingen betreffend Erlass eines Bebauungsplans
+Chrischona (Gebiet). Vom 2. Dezember 2008 / 1. Dezember 2009
+
+140
+
+GRB betreffend Festsetzung eines Bebauungsplans, Änderung der Lärmempfindlichkeitsstufen sowie Abweisung von Einsprachen im Bereich Fasanenstrasse, Schorenweg, Egliseeweglein und in den Schorenmatten (Areal Schoren). Vom
+10. März 2010
+
+142
+
+GRB betreffend RailCity-Bahnhof SBB; Zonenänderung, Festsetzung eines Bebauungsplans, Zuweisung der Lärmempfindlichkeitsstufe und Abweisung von Einsprachen im Bereich Centralbahnstrasse (Bahnhof SBB). Vom 19. Mai 2010
+
+145
+
+GRB betreffend Festsetzung eines Bebauungsplans St. Alban-Anlage / Sevogelstrasse (Gellert-Garage). Vom 9. Juni 2010
+
+147
+
+GRB betreffend Festsetzung eines Bebauungsplans Grenzacherstrasse (Südareal),
+Areal F. Hoffmann-La Roche, Basel. Vom 20. Oktober 2010
+
+149
+
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans und Änderung
-der Bau- und Strassenlinien im Bereich St. Alban-Vorstadt und Dufourstrasse
-(ehemals Burghof-Areal) sowie Gewährung eines Baukredits. Vom 17. November
-2010 ................................................................................................................................ 152
+der Bau- und Strassenlinien im Bereich St. Alban-Vorstadt und Dufourstrasse (ehemals Burghof-Areal) sowie Gewährung eines Baukredits. Vom 17. November 2010
+
+152
 
 4) Titel in der Fassung des GRB vom 25. 6. 2020 (in Kraft seit 20. 8. 2020, Geschäftsnr. 18.0082).
 5)
@@ -665,95 +777,103 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-
-Seite
-
 195
-
-GRB Nutzung Kuppel / Gaswerk betreffend Zonenänderung, Festsetzung eines
-Bebauungsplans und Abweisung von Einsprachen im Bereich Kuppel / Gaswerk
-an der Binningerstrasse. Vom 16. Februar 2011 ...............................................................
-154
 
 196
 
-GRB Nutzung Heuwaage betreffend Zonenänderung, Zuweisung der Lärmempfindlichkeitsstufe, Festsetzung eines Bebauungsplans und Abweisung von Einsprachen im Bereich Heuwaage. Vom 16. Februar 2011 .........................................................
-156
-
 197
-
-GRB betreffend Zonenänderung, Änderung der Lärmempfindlichkeitsstufen, Festsetzung eines Bebauungsplans sowie Abweisung von Einsprachen im Bereich
-St. Jakobs-Strasse, Singerstrasse und Zeughausstrasse (Areal City Gate). Vom
-11. Mai 2011 ......................................................................................................................
-157
 
 198
 
-GRB betreffend Festsetzung eines Bebauungsplans und Linienplans sowie Zonenänderung altes Kinderspital-Areal, Geviert zwischen Alemannengasse, Burgweg, Schaffhauserrheinweg und Römergasse. Vom 8. Juni 2011......................................
-159
-
 199
-
-Beschluss des Einwohnerrates Riehen betreffend die Zonenänderung und die Zuordnung der Lärmempfindlichkeitsstufe und den Bebauungsplan für eine Zentrumsbebauung auf dem Areal der S-Bahn-Haltestelle Niederholz. Vom 2. November 2011 ..............................................................................................................................
-162
 
 200
 
-GRB betreffend Festsetzung eines Bebauungsplans für die Bebauung entlang der
-neuen Rheinfront des Novartis Campus mit Fokus auf das Hochhausprojekt Asklepios 8. Vom 18. April 2012 ...........................................................................................
-164
-
 201
-
-Beschluss des Einwohnerrats Riehen betreffend die Zonenänderung und den Bebauungsplan für die Parzellen RD 770 und 2095 am Kohlistieg, am Rüchligweg,
-an der Rauracherstrasse (Planfestsetzungsbeschluss). Vom 29. November 2012 .............
-166
 
 202
 
-GRB betreffend Aufhebung der Speziellen Bauvorschriften Nr. 149 vom 17. April
-1996 und Änderung von Zonierung und Wohnanteil sowie Festsetzung eines Bebauungsplans im Gebiet Vorderer Jakobsberg. Vom 9. Januar 2013 ................................168
-
 203
-
-GRB betreffend Hochschulareal St. Johann / Campus Schällemätteli / Schanzenstrasse / Spitalstrasse / Pestalozzistrasse / Klingelbergstrasse. Vom 9. Januar 2013 ...............................................................................................................................
-171
 
 204
 
-GRB betreffend Standortentscheid und Festsetzung eines Bebauungsplanes für ein
-öffentliches unterirdisches Parkhaus im Bereich Picassoplatz / Dufoustrasse /
-St. Alban-Graben (Parkhaus «Kunstmuseum»). Vom 13. März 2013 ..............................
-174
-
 205
-
-GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans im Bereich
-Clarastrasse, Riehenring und Drahtzugstrasse (Areal Claraturm). Vom 12. Juni 2013 ...............................................................................................................................
-176
-
 206
 
-GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Aufhebung
-eines Bebauungsplans, Änderung des Wohnanteils sowie Änderung der Bau- und
-Strassenlinien im Bereich nördlich der Gellertstrasse / Magnolienpark. Vom
-11. September 2013 (siehe auch Nr. 18 und 83) ...............................................................
-177
-
 207
-
-GRB betreffend Gesamtrevision des Zonenplans der Stadt Basel und Änderung des
-Bau- und Planungsgesetzes. Vom 15. Januar 2014 ...........................................................
-179
-
 207.1
-
-Bebauungsplan Stadtrandentwicklung Nordwest (Gebiet östlich der Burgfelderstrasse) ...............................................................................................................................
-181
-
 207.2A
 
-Bebauungsplan Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg) .......................................................................................................
+Seite
+GRB Nutzung Kuppel / Gaswerk betreffend Zonenänderung, Festsetzung eines Bebauungsplans und Abweisung von Einsprachen im Bereich Kuppel / Gaswerk an der
+Binningerstrasse. Vom 16. Februar 2011
+
+154
+
+GRB Nutzung Heuwaage betreffend Zonenänderung, Zuweisung der Lärmempfindlichkeitsstufe, Festsetzung eines Bebauungsplans und Abweisung von Einsprachen
+im Bereich Heuwaage. Vom 16. Februar 2011
+
+156
+
+GRB betreffend Zonenänderung, Änderung der Lärmempfindlichkeitsstufen, Festsetzung eines Bebauungsplans sowie Abweisung von Einsprachen im Bereich St. Jakobs-Strasse, Singerstrasse und Zeughausstrasse (Areal City Gate). Vom
+11. Mai 2011
+
+157
+
+GRB betreffend Festsetzung eines Bebauungsplans und Linienplans sowie Zonenänderung altes Kinderspital-Areal, Geviert zwischen Alemannengasse, Burgweg, Schaffhauserrheinweg und Römergasse. Vom 8. Juni 2011
+
+159
+
+Beschluss des Einwohnerrates Riehen betreffend die Zonenänderung und die Zuordnung der Lärmempfindlichkeitsstufe und den Bebauungsplan für eine Zentrumsbebauung auf dem Areal der S-Bahn-Haltestelle Niederholz. Vom 2. November 2011
+
+162
+
+GRB betreffend Festsetzung eines Bebauungsplans für die Bebauung entlang der
+neuen Rheinfront des Novartis Campus mit Fokus auf das Hochhausprojekt Asklepios 8. Vom 18. April 2012
+
+164
+
+Beschluss des Einwohnerrats Riehen betreffend die Zonenänderung und den Bebauungsplan für die Parzellen RD 770 und 2095 am Kohlistieg, am Rüchligweg, an der
+Rauracherstrasse (Planfestsetzungsbeschluss). Vom 29. November 2012
+
+166
+
+GRB betreffend Aufhebung der Speziellen Bauvorschriften Nr. 149 vom 17. April
+1996 und Änderung von Zonierung und Wohnanteil sowie Festsetzung eines Bebauungsplans im Gebiet Vorderer Jakobsberg. Vom 9. Januar 2013
+
+168
+
+GRB betreffend Hochschulareal St. Johann / Campus Schällemätteli / Schanzenstrasse / Spitalstrasse / Pestalozzistrasse / Klingelbergstrasse. Vom 9. Januar 2013
+
+171
+
+GRB betreffend Standortentscheid und Festsetzung eines Bebauungsplanes für ein
+öffentliches unterirdisches Parkhaus im Bereich Picassoplatz / Dufoustrasse / St. Alban-Graben (Parkhaus «Kunstmuseum»). Vom 13. März 2013
+
+174
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans im Bereich
+Clarastrasse, Riehenring und Drahtzugstrasse (Areal Claraturm). Vom 12. Juni 2013
+
+176
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Aufhebung eines Bebauungsplans, Änderung des Wohnanteils sowie Änderung der Bau- und
+Strassenlinien im Bereich nördlich der Gellertstrasse / Magnolienpark. Vom
+11. September 2013 (siehe auch Nr. 18 und 83)
+
+177
+
+GRB betreffend Gesamtrevision des Zonenplans der Stadt Basel und Änderung des
+Bau- und Planungsgesetzes. Vom 15. Januar 2014
+
+179
+
+Bebauungsplan Stadtrandentwicklung Nordwest (Gebiet östlich der Burgfelderstrasse)
+
+181
+
+Bebauungsplan Stadtrandentwicklung Am Walkeweg (Gebiet Münchensteinerstrasse, Walkeweg)
+
 182
 
 IX
@@ -765,99 +885,109 @@ Spezielle Bauvorschriften / Bebauungspläne
 Nr.
 
 Seite
-
-207.2B
-
 RRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans zweiter Stufe,
 Änderung des Wohnanteilplans sowie Festsetzung von Strassen- und Weglinien im
-Bereich Walkeweg, Münchensteinerstrasse (Areal Walkeweg). Vom 15. Dezember 2020 .............................................................................................................................
+Bereich Walkeweg, Münchensteinerstrasse (Areal Walkeweg). Vom 15. Dezember 2020
+
 184
 
-207.3
+Bebauungsplan Siedlung Belforterstrasse (Gebiet Hegenheimerstrasse, TheodorHerzl-Strasse, Michelbacherstrasse, Oltingerstrasse)
 
-Bebauungsplan Siedlung Belforterstrasse (Gebiet Hegenheimerstrasse, TheodorHerzl-Strasse, Michelbacherstrasse, Oltingerstrasse) ........................................................
 187
 
-207.4
+Bebauungsplan Siedlung Im langen Loh (Gebiet Morgartenring, Wanderstrasse, Rigistrasse, Gottfried Keller-Strasse)
 
-Bebauungsplan Siedlung Im langen Loh (Gebiet Morgartenring, Wanderstrasse,
-Rigistrasse, Gottfried Keller-Strasse) ................................................................................
 188
 
 207.5
 
-Spezielle Nutzungsvorschriften Freizeitgartenareale ........................................................
+Spezielle Nutzungsvorschriften Freizeitgartenareale
+
 189
 
 207.6
 
-Spezielle Nutzungsvorschriften Tierpark Lange Erlen .....................................................
+Spezielle Nutzungsvorschriften Tierpark Lange Erlen
+
 190
 
 207.7
 
-Spezielle Nutzungsvorschriften Sportanlagen Schorenmatte ............................................
+Spezielle Nutzungsvorschriften Sportanlagen Schorenmatte
+
 191
 
 210
 
-GRB betreffend Areal Aeschengraben, Zonenänderung, Festsetzung eines Bebauungsplans sowie Abweisungen von Einsprachen im Bereich Aeschengraben, Nauenstrasse, Parkweg (Areal Aeschengraben). Vom 19. März 2014 ................................ 192
+GRB betreffend Areal Aeschengraben, Zonenänderung, Festsetzung eines Bebauungsplans sowie Abweisungen von Einsprachen im Bereich Aeschengraben, Nauenstrasse, Parkweg (Areal Aeschengraben). Vom 19. März 2014
 
-211
+192
 
-GRB betreffend Nutzungsplanung „Am Depot Dreispitz“, Festsetzung eines Bebauungsplans, Änderung von Zone, Lärmempfindlichkeitsstufe und Wohnanteil,
-Festsetzung neuer Bau- und Strassenlinien im Gebiet zwischen Münchensteinerstrasse, Walkeweg, Tram-Depot Dreispitz und S-Bahn-Station Dreispitz
-(Irène Zurkinden-Platz). Vom 4. Juni 2014 .......................................................................
+GRB betreffend Nutzungsplanung „Am Depot Dreispitz“, Festsetzung eines Bebauungsplans, Änderung von Zone, Lärmempfindlichkeitsstufe und Wohnanteil, Festsetzung neuer Bau- und Strassenlinien im Gebiet zwischen Münchensteinerstrasse,
+Walkeweg, Tram-Depot Dreispitz und S-Bahn-Station Dreispitz (Irène ZurkindenPlatz). Vom 4. Juni 2014
+
 194
-
-212
 
 GRB betreffend Aufhebung des Bebauungsplans Nr. 145, Festsetzung eines neuen
 Bebauungsplans (Friedrich Miescher-Strasse, Flughafenstrasse, Im Burgfelderhof)
-und einer Zonenänderung, Änderung des Wohnflächenanteils, Änderung der Bauund Strassenlinien sowie Änderung der Lärmempfindlichkeitsstufen. Vom 25. Juni 2014 ...............................................................................................................................
-197
+und einer Zonenänderung, Änderung des Wohnflächenanteils, Änderung der Bauund Strassenlinien sowie Änderung der Lärmempfindlichkeitsstufen. Vom 25. Juni 2014
 
-213
+197
 
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Änderung des
 Wohnflächenanteils, Abweisung einer Einsprache sowie Umwidmung im Bereich
-Elsässerstrasse, Voltastrasse, Mülhauserstrasse und Wasserstrasse (Areal
-VoltaOst). Vom 11. März 2015 .........................................................................................
+Elsässerstrasse, Voltastrasse, Mülhauserstrasse und Wasserstrasse (Areal VoltaOst).
+Vom 11. März 2015
+
 200
 
-214
-
-GRB betreffend Zonenänderung und Festsetzung eines Bebauungsplans im Bereich Nauenstrasse, Gartenstrasse, Heumattstrasse (Areal BIZ) sowie Einschränkung des Geltungsbereichs der Baupläne Nr. 108 und Nr. 130. Vom 11. März 2015
+GRB betreffend Zonenänderung und Festsetzung eines Bebauungsplans im Bereich
+Nauenstrasse, Gartenstrasse, Heumattstrasse (Areal BIZ) sowie Einschränkung des
+Geltungsbereichs der Baupläne Nr. 108 und Nr. 130. Vom 11. März 2015
 
 202
 
-215
+GRB betreffende Festsetzung eines Bebauungsplanes im Bereich Petersgraben, Spitalstrasse, Schanzenstrasse, Klingelbergstrasse und Hebelstrasse (Areal Universitätsspital) und Aufhebung des Bebauungsplans Nr. 107 vom 23. Oktober 1963. Vom
+20. Mai 2015
 
-GRB betreffende Festsetzung eines Bebauungsplanes im Bereich Petersgraben,
-Spitalstrasse, Schanzenstrasse, Klingelbergstrasse und Hebelstrasse (Areal Universitätsspital) und Aufhebung des Bebauungsplans Nr. 107 vom 23. Oktober 1963.
-Vom 20. Mai 2015 .............................................................................................................
 204
-
-216
 
 RRB betreffend Festsetzung eines neuen Bebauungsplanes sowie neue Bau- und
 Strassenlinien im Bereich Schwarzwaldallee, Rosentalstrasse und Aufhebung des
-Bebauungsplanes Nr. 64 vom 31. Juli 1956. Vom 30. Juni 2015 ................................ 207
+Bebauungsplanes Nr. 64 vom 31. Juli 1956. Vom 30. Juni 2015
+
+207
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans im Bereich
+St. Alban Anlage, Engelgasse, Lange Gasse (Areal Helvetia Campus). Vom 28. Oktober 2015
+
+209
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Aufhebung eines Bebauungsplans, Festsetzung der Lärmempfindlichkeitsstufe, Änderung des
+Wohnanteilplans, Änderung von Bau- und Strassenlinien sowie Abweisung von Einsprachen im Bereicht Gellertstrasse, Redingstrasse, Lehenmattstrasse, Stadionstrasse (ehemals Areal De Bary). Vom 17. Dezember 2015
+
+211
+
+207.2B
+
+207.3
+207.4
+
+211
+
+212
+
+213
+
+214
+
+215
+
+216
 
 217
 
-GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans im Bereich
-St. Alban Anlage, Engelgasse, Lange Gasse (Areal Helvetia Campus). Vom 28.
-Oktober 2015 .....................................................................................................................
-209
-
 218
-
-GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Aufhebung
-eines Bebauungsplans, Festsetzung der Lärmempfindlichkeitsstufe, Änderung des
-Wohnanteilplans, Änderung von Bau- und Strassenlinien sowie Abweisung von
-Einsprachen im Bereicht Gellertstrasse, Redingstrasse, Lehenmattstrasse, Stadionstrasse (ehemals Areal De Bary). Vom 17. Dezember 2015 ...............................................
-211
 
 X
 
@@ -866,89 +996,100 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-
-Seite
-
 219
-
-Beschluss des Gemeinderates Riehen i. S. Bebauungsplan für die Parzellen RB
-1099 und 1092 an der Lörracherstrasse 139 (Planfestsetzungsbeschluss). Vom
-4. März 2014 ......................................................................................................................
-213
 
 220
 
-GRB betreffend Zonenänderung und Festsetzung eines Bebauungsplans sowie
-Abweisungen von Einsprachen im Bereich Grenzacherstrasse, Peter Rot-Strasse,
-Wettsteinallee und Beuggenweg (Roche Nordareal). Vom 8. Juni 2016 ...........................
-215
-
 221.A
-
-GRB betreffend Areal Felix Platter; Zonenänderung, Festsetzung eines Bebauungsplans, Abweisung von Einsprachen sowie Widmung im Bereich Luzernerring,
-Burgfelderstrasse, Ensisheimerstrasse, Hegenheimerstrasse. Vom 20. Oktober 2016 .............................................................................................................................
-219
 
 221.B
 
-RRB betreffend Festsetzung eines Bebauungsplanes zweiter Stufe sowie neue Bauund Strassenlinien im Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter). Vom
-20. November 2018 ...........................................................................................................
-221
-
 222
 
-GRB betreffend Zonenänderung, Festsetzung eines Bebau-ungsplans, Änderung
-des Wohnanteilsplans, Änderung der Baulinie sowie Abweisung von Einsprachen
-im Bereich Scherkesselweg, Neusatzsteg, Neusatzweglein, Hardrain (BethesdaAreal). Vom 28. Juni 2017 ................................................................................................223
+223
+224
+225
+226
+
+227
+
+229
+
+230
+
+231
+
+Seite
+Beschluss des Gemeinderates Riehen i. S. Bebauungsplan für die Parzellen RB 1099
+und 1092 an der Lörracherstrasse 139 (Planfestsetzungsbeschluss). Vom
+4. März 2014
+
+213
+
+GRB betreffend Zonenänderung und Festsetzung eines Bebauungsplans sowie Abweisungen von Einsprachen im Bereich Grenzacherstrasse, Peter Rot-Strasse, Wettsteinallee und Beuggenweg (Roche Nordareal). Vom 8. Juni 2016
+
+215
+
+GRB betreffend Areal Felix Platter; Zonenänderung, Festsetzung eines Bebauungsplans, Abweisung von Einsprachen sowie Widmung im Bereich Luzernerring, Burgfelderstrasse, Ensisheimerstrasse, Hegenheimerstrasse. Vom 20. Oktober 2016
+
+219
+
+RRB betreffend Festsetzung eines Bebauungsplanes zweiter Stufe sowie neue Bauund Strassenlinien im Bereich Luzernerring / Burgfelderstrasse / Ensisheimerstrasse
+/ Hegenheimerstrasse (Areal Westfeld, ehemaliges Areal Felix Platter). Vom
+20. November 2018
+
+221
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebau-ungsplans, Änderung des
+Wohnanteilsplans, Änderung der Baulinie sowie Abweisung von Einsprachen im
+Bereich Scherkesselweg, Neusatzsteg, Neusatzweglein, Hardrain (Bethesda-Areal).
+Vom 28. Juni 2017
 
 223
 
-GRB betreffend Festsetzung eines Bebauungsplans im Bereich Holeestrasse 123 117, Basel (Generationenhaus Neubad). Vom 20. September 2017 ................................225
-
-224
-
-Beschluss des Einwohnerrates Riehen betreffend Nutzungsplanung des Gebietes
-Stettenfeld. Vom 27. November 2014 ................................................................................
-227
+GRB betreffend Festsetzung eines Bebauungsplans im Bereich Holeestrasse 123 117, Basel (Generationenhaus Neubad). Vom 20. September 2017
 
 225
 
-RRB betreffend Festsetzung eines Bebauungsplans im Bereich Aeschenvorstadt 72. Vom 28. August 2018 .........................................................................................
-229
+Beschluss des Einwohnerrates Riehen betreffend Nutzungsplanung des Gebietes
+Stettenfeld. Vom 27. November 2014
 
 226
+
+RRB betreffend Festsetzung eines Bebauungsplans im Bereich Aeschenvorstadt 72.
+Vom 28. August 2018
+
+228
 
 GRB betreffend Festsetzung eines Bebauungsplans im Bereich Lysbüchelstrasse,
 Elsässerstrasse, Gleisanlage sowie Aufhebung eines Teils des Bebauungsplans
 Nr. 165, Zonenänderung, Änderung Lärmempfindlichkeitsstufe, Änderung Wohnanteilplan, Festlegung Bau- und Strassenlinien, Nichteintreten auf Einsprachen,
 Ausgabenbewilligung für die Planung der öffentlichen Freiräume, Ausgabenbewilligung für die Finanzierung der Landerwerbskosten (Areal VoltaNord). Vom
-16. Mai 2018 ......................................................................................................................
-230
-
-227
-
-Planfestsetzungsbeschluss des Gemeinderates Riehen zum Bebauungsplan Liegenschaft Kilchgrundstrasse 62 und 70 (Riehen Sektion D, Parzellen Nr. 0121 / 0120).
-Vom 7. Februar 2017 .........................................................................................................
-234
+16. Mai 2018
 
 229
 
+Planfestsetzungsbeschluss des Gemeinderates Riehen zum Bebauungsplan Liegenschaft Kilchgrundstrasse 62 und 70 (Riehen Sektion D, Parzellen Nr. 0121 / 0120).
+Vom 7. Februar 2017
+
+233
+
 GRB betreffend Neubau Naturhistorisches Museum Basel und Staatsarchiv BaselStadt und Zonenänderung, Festsetzung eines Bebauungsplans, Festsetzung der
 Lärmempfindlichkeitsstufe, Änderung des Wohnanteilsplans, Änderung von Bauund Strassenlinien sowie Einschränkung des Geltungsbereichs des Bebauungsplans
-Nr. 165 im Gebiet Entenweidstrasse, Luzernerring-Brücke (Areal Entenweidstrasse). Vom 9. Januar 2019 ................................................................................................ 236
+Nr. 165 im Gebiet Entenweidstrasse, Luzernerring-Brücke (Areal Entenweidstrasse). Vom 9. Januar 2019
 
-230
+235
 
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Änderung des
-Wohnanteils sowie Änderung von Baulinien im Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Basel Bruderholz). Vom 22. April 2020 ..............................................................................................................................
-238
+Wohnanteils sowie Änderung von Baulinien im Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Basel Bruderholz). Vom 22. April 2020
 
-231
+237
 
 Beschlüsse des Einwohnerrates Riehen betreffend spezielle Nutzungsvorschriften
-für Pflanz- und Kleingärten. Im Brühl, Auf Hutzlen und In den Wenkenmatten.
-Vom 27. November 2014 und 24. September 2015 ..........................................................
-240
+für Pflanz- und Kleingärten. Im Brühl, Auf Hutzlen und In den Wenkenmatten. Vom
+27. November 2014 und 24. September 2015
+
+239
 
 XI
 
@@ -957,52 +1098,61 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nr.
-
-Seite
-
 232
 
-GRB betreffend Areal Eisenbahnweg. Festsetzung eines Bebauungsplans, Änderung von Baulinien sowie Abweisung von Einsprachen im Bereich Grenzacherstrasse und Eisenbahnweg (Areal Eisenbahnweg). Vom 18. September 2019 ..........
-242
-
 233
-
-GRB betreffend Zonenplanänderungen Achsen St. Alban-Anlage und Nauenstrasse, Festsetzung eines Bebauungsplans Nordseite St. Alban-Anlage. Vom 24. Juni
-2020 ................................................................................................................................ 244
-
 234
-
-GRB betreffend Aufhebung der Bebauungspläne Nr. 18 und Nr. 83, sowie Festsetzung eines Bebauungsplans im Bereich nördliches Gellert. Vom 25. Juni 2020 ...............
-245
-
 235
-
-GRB betreffend Zonenplan- und Wohnanteilplanänderungen sowie Festsetzung
-eines Bebauungsplans im Gebiet Riehenstrasse, Peter Rot-Strasse. Vom 24. Juni
-2020 ................................................................................................................................ 247
-
 236
 
-GRB betreffend Aufhebung der Bebauungspläne Nr. 41, Nr. 130 und Nr. 147 im
-Gebiet nördlich und westlich des Bahnhofs SBB, sowie Zonenänderungen und
-Festsetzung eines Bebauungsplans im Bereich Küchengasse, Elisabethenanlage
-sowie Abweisung einer Einsprache. Vom 25. Juni 2021 ..................................................
-248
-
 237
+238
+
+239
+
+Seite
+GRB betreffend Areal Eisenbahnweg. Festsetzung eines Bebauungsplans, Änderung
+von Baulinien sowie Abweisung von Einsprachen im Bereich Grenzacherstrasse und
+Eisenbahnweg (Areal Eisenbahnweg). Vom 18. September 2019
+
+241
+
+GRB betreffend Zonenplanänderungen Achsen St. Alban-Anlage und Nauenstrasse,
+Festsetzung eines Bebauungsplans Nordseite St. Alban-Anlage. Vom 24. Juni 2020
+
+243
+
+GRB betreffend Aufhebung der Bebauungspläne Nr. 18 und Nr. 83, sowie Festsetzung eines Bebauungsplans im Bereich nördliches Gellert. Vom 25. Juni 2020
+
+244
+
+GRB betreffend Zonenplan- und Wohnanteilplanänderungen sowie Festsetzung eines Bebauungsplans im Gebiet Riehenstrasse, Peter Rot-Strasse. Vom 24. Juni 2020
+
+246
+
+GRB betreffend Aufhebung der Bebauungspläne Nr. 41, Nr. 130 und Nr. 147 im
+Gebiet nördlich und westlich des Bahnhofs SBB, sowie Zonenänderungen und Festsetzung eines Bebauungsplans im Bereich Küchengasse, Elisabethenanlage sowie
+Abweisung einer Einsprache. Vom 25. Juni 2021
+
+247
 
 RRB betreffend Bebauungsplan im Bereich Kohlenberggasse (Blindenheim). Vom
-12. Januar 2021 ..................................................................................................................
-250
+12. Januar 2021
 
-238
+249
 
 GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Aufhebung
 des Bebauungsplans Nr. 109 sowie Änderung des Bebauungsplans Nr. 160 im Bereich Gartenstrasse, Nauenstrasse, Peter Merian-Strasse, Peter Merian-Brücke,
 Hochstrasse, Solothurnerstrasse, Meret Oppenheim-Strasse, Bahnhof Basel SBB
-(Areal Nauentor). Vom 17. März 2021 …………………………………………......
+(Areal Nauentor). Vom 17. März 2021
 
-252
+251
+
+GRB betreffend Zonenänderung, Festsetzung eines Bebauungsplans, Zuweisung der
+Lärmempfindlichkeitsstufe, Änderung des Wohnanteilplans, Änderung von Bauund Strassenlinien sowie Abweisung von Einsprachen im Bereich Steinenvorstadt,
+Steinentorstrasse und Birsig-Parkplatz (Hochhaus Heuwaage). Vom 14. April 2021
+
+254
 
 XII
 
@@ -1020,11 +1170,12 @@ des Gottesackers am Hörnli begrenzenden Parzellen die folgenden speziellen Bauv
 I.
 Die Baublöcke sind in ihrer allgemeinen Anlage aufgrund der vom Regierungsrat genehmigten Schemapläne in Situation, Ansichten und Schnitten 1 : 200, Nr. 1066 und Nr. 1067, vom 23. Mai 1930 zu
 gestalten. Die Höhenlage der Hauptgesimse und der Dachfirste sowie die Dachneigungen müssen den
-Schemaplänen entsprechen. Stehende Dachfenster oder Dachaufbauten sind an allen Fassaden verboten. Die Dachgesimse sind in Profil und Ausladung einheitlich zu gestalten und es ist ein einheitliches
-Material zur Dachdeckung zu verwenden.
+Schemaplänen entsprechen. Stehende Dachfenster oder Dachaufbauten sind an allen Fassaden verboten.
+Die Dachgesimse sind in Profil und Ausladung einheitlich zu gestalten und es ist ein einheitliches Material zur Dachdeckung zu verwenden.
 II.
-Die Gebäude müssen aus dem Erdgeschoss und zwei Stockwerken bestehen. Die Fenster- und Türöffnungen des Erdgeschosses können der Zweckbestimmung der hier liegenden Räume angepasst werden. Die Fenster der Stockwerke müssen auf gleicher Höhe liegen und im Lichten gleich hoch sein.
-Ihre Breitedimensionen sind frei.
+Die Gebäude müssen aus dem Erdgeschoss und zwei Stockwerken bestehen. Die Fenster- und Türöffnungen des Erdgeschosses können der Zweckbestimmung der hier liegenden Räume angepasst werden.
+Die Fenster der Stockwerke müssen auf gleicher Höhe liegen und im Lichten gleich hoch sein. Ihre
+Breitedimensionen sind frei.
 III.
 Über die Wahl der sichtbaren Baumaterialien und die farbige Gestaltung der Fassaden werden keine
 bindenden Detailvorschriften aufgestellt. Es wird nur verlangt, dass der Gesamteindruck der Gebäude
@@ -1035,7 +1186,8 @@ Die Pläne zu sämtlichen, den Platz umgebenden Gebäuden sind dem Regierungsrat
 vorzulegen.
 V.
 Zur Sicherung der Erhaltung des einheitlichen Platzeindruckes dürfen Veränderungen an den Fassaden
-bei Anlass von Renovationsarbeiten nur mit Genehmigung des zuständigen Departements vorgenommen werden. 2) Die jeweiligen Liegenschaftseigentümer sind deshalb verpflichtet, in solchen Fällen dem Bauinspektorat ein Baubegehren einzureichen.
+bei Anlass von Renovationsarbeiten nur mit Genehmigung des zuständigen Departements vorgenommen werden. 2) Die jeweiligen Liegenschaftseigentümer sind deshalb verpflichtet, in solchen Fällen dem
+Bauinspektorat ein Baubegehren einzureichen.
 
 1) Ziff. III: Vorausgehender Satz in der Fassung der Verordnung vom 21. 8. 1990 (wirksam seit 30. 8. 1990).
 2)
@@ -1049,8 +1201,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 VI.
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 3)
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 3)
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -1072,8 +1223,9 @@ GRB vom 13. Februar 1941
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
 1.
 2.
-Gemäss § 8 des Hochbautengesetzes werden für das durch die Oberwilerstrasse, den Dorenbachviadukt, den Rümelinbach und den Bahneinschnitt der Elsass-Lothringer-Bahn 1) begrenzte Gebiet die
-folgenden besonderen Bauvorschriften aufgestellt:
+Gemäss § 8 des Hochbautengesetzes werden für das durch die Oberwilerstrasse, den Dorenbachviadukt,
+den Rümelinbach und den Bahneinschnitt der Elsass-Lothringer-Bahn 1) begrenzte Gebiet die folgenden
+besonderen Bauvorschriften aufgestellt:
 a)
 Das Gebiet ist mit je einer zusammenhängenden Häuserzeile längs der Oberwiler- und der
 Schönmattstrasse zu überbauen. Die beiden Zeilen müssen übereinstimmende Flachdächer mit
@@ -1177,8 +1329,8 @@ GRB vom 24. April 1947 1)
 1.
 2.
 3.
-Gemäss § 8 des Hochbautengesetzes werden für das im Plan des Amtes für Kantons- und Stadtplanung Nr. 5551 vom 27. März 1947 grau angelegte Baugebiet zwischen Niederholzstrasse, Äusserer
-Baselstrasse und der Strasse Im Hirshalm die folgenden speziellen Bauvorschriften aufgestellt:
+Gemäss § 8 des Hochbautengesetzes werden für das im Plan des Amtes für Kantons- und Stadtplanung
+Nr. 5551 vom 27. März 1947 grau angelegte Baugebiet zwischen Niederholzstrasse, Äusserer Baselstrasse und der Strasse Im Hirshalm die folgenden speziellen Bauvorschriften aufgestellt:
 a)
 Die zulässige Höhe der gegen die Allmend und gegen die Nachbargrenze gerichteten Gebäudewände wird auf 10 m beschränkt.
 b)
@@ -1230,8 +1382,7 @@ Werden die Randbauten durch Neubauten ersetzt, so gilt diese Baubeschränkung ab
 2.
 Die im Plan Nr. 5567 grün schraffierte Fläche darf nicht überbaut werden.
 3. 4)
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 4.
 Der Regierungsrat ist ermächtigt, im Falle eines konkreten Baubegehrens auf der Restparzelle 133 in
 Sektion IV die notwendigen Bauvorschriften mit Rücksicht auf die Belichtungsverhältnisse der beiden
@@ -1262,7 +1413,9 @@ GRB vom 2. Oktober 1947 1)
 1.
 2.
 3.
-Gemäss § 8 des Hochbautengesetzes werden für das im Plan des Amtes für Kantons- und Stadtplanung Nr. 5608 vom 23. Juni 1947 grau angelegte Gebiet zwischen der Wiesentalbahn, der Landesgrenze, der Lörracherstrasse und der neuen Verbindungsstrasse zum Stettenfeld die folgenden speziellen Bauvorschriften aufgestellt:
+Gemäss § 8 des Hochbautengesetzes werden für das im Plan des Amtes für Kantons- und Stadtplanung
+Nr. 5608 vom 23. Juni 1947 grau angelegte Gebiet zwischen der Wiesentalbahn, der Landesgrenze, der
+Lörracherstrasse und der neuen Verbindungsstrasse zum Stettenfeld die folgenden speziellen Bauvorschriften aufgestellt:
 a)
 Die zulässige Höhe der gegen die Allmend und gegen die Nachbargrenze gerichteten Gebäudewände wird auf 10 m beschränkt.
 b)
@@ -1330,14 +1483,15 @@ des Hochbautengesetzes die folgenden speziellen Bauvorschriften:
 Der Bebauungsplanperimeter gemäss Änderungsplan Nr. 14‘071 des Planungsamtes vom 18. April 2017 wird verbindlich erklärt. Im Bebauungsplanperimeter ist bezüglich der zulässigen baulichen
 Nutzung der Plan Nr. 5760 des Amtes für Kantons- und Stadtentwicklung verbindlich.
 1a. 3)
-Die im Plan Nr. 5760 des Amtes für Kantons- und Stadtplanung mit B, C, D und F bezeichneten gelben Flächen dürfen nur beschränkt überbaut werden, und zwar die mit B bezeichnete Fläche nur bis
-zur Kote 276 m ü. M., die mit C bezeichnete nur bis zur Kote 275 m ü. M., die mit D bezeichnete nur
-bis zur Kote 273,50 m ü. M., je inklusive Dächer. Auf der mit F bezeichneten Fläche darf die Firsthöhe von Bauten das Mass von 6 m nicht überschreiten.
+Die im Plan Nr. 5760 des Amtes für Kantons- und Stadtplanung mit B, C, D und F bezeichneten gelben
+Flächen dürfen nur beschränkt überbaut werden, und zwar die mit B bezeichnete Fläche nur bis zur Kote
+276 m ü. M., die mit C bezeichnete nur bis zur Kote 275 m ü. M., die mit D bezeichnete nur bis zur Kote
+273,50 m ü. M., je inklusive Dächer. Auf der mit F bezeichneten Fläche darf die Firsthöhe von Bauten
+das Mass von 6 m nicht überschreiten.
 2.
 Die im Plan Nr. 5760 mit E bezeichnete grüne Fläche darf nicht überbaut werden.
 3. 4)
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. Im Abschnitt zwischen
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. Im Abschnitt zwischen
 Steinentorstrasse – Wallstrasse - Bollwerkgasse 5) können solche Bewilligungen namentlich zur Herstellung einer fahrbaren Verbindung der Neubauten mit der Wallstrasse erteilt werden.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
@@ -1466,8 +1620,7 @@ GRB vom 11. November 1954
 1
 2
 
-Der Grosse Rat erlässt ferner, gestützt auf § 8 des Hochbautengesetzes, die folgenden besonderen
-Bauvorschriften:
+Der Grosse Rat erlässt ferner, gestützt auf § 8 des Hochbautengesetzes, die folgenden besonderen Bauvorschriften:
 1. Für das von der Bauzone 2 in die Bauzone 3 versetzte Gebiet Im Hirshalm 1) gelten gemäss Plan
 Nr. 6875 des Amtes für Kantons- und Stadtplanung vom 1. September 1953 die folgenden Beschränkungen: 2)
 a)
@@ -1489,8 +1642,8 @@ Für Anbauten gelten die gleichen Beschränkungen.
 g)
 Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 4)
-2. In dem der Zone 2a zugewiesenen Gebiet zwischen Allmendstrasse, Grenzacherstrasse und Landauerstrasse kann das zuständige Departement aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl bewilligen, sofern dadurch die Ausnützungsziffer, die sich bei einer üblichen zonenmässigen Überbauung ergeben würde, nicht überschritten
-wird.
+2. In dem der Zone 2a zugewiesenen Gebiet zwischen Allmendstrasse, Grenzacherstrasse und Landauerstrasse kann das zuständige Departement aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl bewilligen, sofern dadurch die Ausnützungsziffer,
+die sich bei einer üblichen zonenmässigen Überbauung ergeben würde, nicht überschritten wird.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -1518,16 +1671,14 @@ GRB vom 28. April 1955
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, erlässt, gestützt auf § 8 des
 Hochbautengesetzes, die folgenden besonderen Bauvorschriften für die nördliche Seite der Bettingerstrasse zwischen der Buchhalde und der Gemeindegrenze Riehen/Bettingen:
 a)
-Für die nachstehenden speziellen Bauvorschriften ist Plan Nr. 7207 des Amtes für Kantons- und
-Stadtplanung vom 21. Februar 1955 massgebend.
+Für die nachstehenden speziellen Bauvorschriften ist Plan Nr. 7207 des Amtes für Kantons- und Stadtplanung vom 21. Februar 1955 massgebend.
 b)
 1
 
-In der blau schraffierten Fläche dürfen nur Ein- und Zweifamilienhäuser erstellt werden, deren
-Wandhöhe nicht mehr als 6 m und deren Firsthöhe nicht mehr als 10 m betragen darf, wobei als Ausgangspunkt für die Messung das natürliche Terrain an der Südfassade der Bauten gilt.
+In der blau schraffierten Fläche dürfen nur Ein- und Zweifamilienhäuser erstellt werden, deren Wandhöhe nicht mehr als 6 m und deren Firsthöhe nicht mehr als 10 m betragen darf, wobei als Ausgangspunkt für die Messung das natürliche Terrain an der Südfassade der Bauten gilt.
 2
-Die Firste müssen zur Bettingerstrasse parallel verlaufen. Flachdächer sind für die Hauptgebäude
-nicht gestattet.
+Die Firste müssen zur Bettingerstrasse parallel verlaufen. Flachdächer sind für die Hauptgebäude nicht
+gestattet.
 3
 Gebäudegruppen sind auf Doppelhäuser zu beschränken.
 c)
@@ -1536,8 +1687,7 @@ Zwischen den Punkten A und B müssen sämtliche Bauten mit Ausnahme erdgeschossi
 d)
 Einfriedigungen und Grünhecken dürfen längs der Bettingerstrasse die Höhe von 1,20 m nicht überschreiten.
 e) 1)
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch die Aussicht in die Rheinebene und die Gesamtkonzeption der Bebauung nicht beeinträchtigt werden.
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Aussicht in die Rheinebene und die Gesamtkonzeption der Bebauung nicht beeinträchtigt werden.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -1558,10 +1708,12 @@ St. Alban-Ring
 GRB vom 26. Mai 1955
 1
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, stimmt dem Überbauungsvorschlag der Christoph Merian-Stiftung für das Gellertfeld gemäss Situationsplan 1 : 500 vom Februar / April 1955 grundsätzlich zu, hebt den Grossratsbeschluss vom 23. März 1950 betreffend den Erlass spezieller Bauvorschriften für das Land der Christoph Merian-Stiftung zwischen der Gellertstrasse
-und der Hardstrasse 1) auf und ermächtigt das zuständige Departement, gestützt auf § 8 des Hochbautengesetzes, im Gellertfeld zwischen der Hardstrasse 1), der Liestalerstrasse 2), der Gellertstrasse und
-dem St. Alban-Ring aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl zu bewilligen, sofern dadurch die auf die Gesamtüberbauung bezogene
-Ausnützungsziffer
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, stimmt dem Überbauungsvorschlag der Christoph Merian-Stiftung für das Gellertfeld gemäss Situationsplan 1 : 500 vom Februar
+/ April 1955 grundsätzlich zu, hebt den Grossratsbeschluss vom 23. März 1950 betreffend den Erlass
+spezieller Bauvorschriften für das Land der Christoph Merian-Stiftung zwischen der Gellertstrasse und
+der Hardstrasse 1) auf und ermächtigt das zuständige Departement, gestützt auf § 8 des Hochbautengesetzes, im Gellertfeld zwischen der Hardstrasse 1), der Liestalerstrasse 2), der Gellertstrasse und dem St.
+Alban-Ring aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe
+und Geschosszahl zu bewilligen, sofern dadurch die auf die Gesamtüberbauung bezogene Ausnützungsziffer
 Bruttonutzfläche aller Geschosse
 Bauland und Strassenanteil 6 m
 nicht grösser ist als diejenige einer zonenmässigen Überbauung.3)
@@ -1590,13 +1742,12 @@ Basel
 Laupenring / Hofstetterstrasse / Holeestrasse
 GRB vom 8. März 1956
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes, erlässt folgende speziellen Bauvorschriften für das Gebiet zwischen Laupenring
-- Hofstetterstrasse und Holeestrasse:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes, erlässt folgende speziellen Bauvorschriften für das Gebiet zwischen Laupenring - Hofstetterstrasse und Holeestrasse:
 1
 
-Das zuständige Departement wird ermächtigt, auf der Parzelle 2561 im Sinne des Überbauungsplanes Nr. 7371 des Amtes für Kantons- und Stadtplanung vom 7. Februar 1956 aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl zu bewilligen,
-sofern die auf die Bebauung dieser Parzelle bezogene Ausnützungsziffer
+Das zuständige Departement wird ermächtigt, auf der Parzelle 2561 im Sinne des Überbauungsplanes
+Nr. 7371 des Amtes für Kantons- und Stadtplanung vom 7. Februar 1956 aus besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl zu bewilligen, sofern
+die auf die Bebauung dieser Parzelle bezogene Ausnützungsziffer
 Bruttonutzfläche aller Geschosse
 Bauland und Strassenanteil 6 m
 die Zahl 0,91 nicht übersteigt. 1)
@@ -1630,15 +1781,14 @@ GRB vom 8. März 1956
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
 Hochbautengesetzes, ermächtigt das zuständige Departement, im Sinne des Überbauungsplanes
 Nr. 7432 des Amtes für Kantons- und Stadtplanung an der Gartenstrasse 1) und der Langen Gasse aus
-besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl zu bewilligen, sofern die auf die Gesamtüberbauung bezogene Ausnützungsziffer
+besonderen städtebaulichen Erwägungen ausnahmsweise eine grössere Gebäudehöhe und Geschosszahl
+zu bewilligen, sofern die auf die Gesamtüberbauung bezogene Ausnützungsziffer
 Bruttonutzfläche aller Geschosse
 Bauland und Strassenanteil 6 m
-die Zahl 1,14 nicht übersteigt. 2) Unter diesen Voraussetzungen können auch Abweichungen vom
-Überbauungsplan Nr. 7432 bewilligt werden.
+die Zahl 1,14 nicht übersteigt. 2) Unter diesen Voraussetzungen können auch Abweichungen vom Überbauungsplan Nr. 7432 bewilligt werden.
 2
-Die durch das Höherbauen gewonnenen Freiflächen sind durch Eintragung von Dienstbarkeiten zugunsten der Einwohnergemeinde der Stadt Basel vor jeder zusätzlichen Überbauung sicherzustellen;
-auf diese Dienstbarkeiten kann nur durch einen dem Referendum unterstehenden Grossratsbeschluss
-verzichtet werden.
+Die durch das Höherbauen gewonnenen Freiflächen sind durch Eintragung von Dienstbarkeiten zugunsten der Einwohnergemeinde der Stadt Basel vor jeder zusätzlichen Überbauung sicherzustellen; auf
+diese Dienstbarkeiten kann nur durch einen dem Referendum unterstehenden Grossratsbeschluss verzichtet werden.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -1699,8 +1849,9 @@ Zürcherstrasse (Sägeberg) / Weidengasse / St. Alban-Teich
 GRB vom 9. Januar 1958
 1
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes, genehmigt den Überbauungsplan Nr. 7638 des Amtes für Kantons- und Stadtplanung vom 13. Juni 1957 für das Gebiet zwischen der Zürcherstrasse (Sägeberg) und der Weidengasse und erlässt die folgenden speziellen Bauvorschriften:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, genehmigt den Überbauungsplan Nr. 7638 des Amtes für Kantons- und Stadtplanung
+vom 13. Juni 1957 für das Gebiet zwischen der Zürcherstrasse (Sägeberg) und der Weidengasse und
+erlässt die folgenden speziellen Bauvorschriften:
 2
 Für eine Neuüberbauung sind die Vorschriften der Bauzone 4 massgebend mit folgenden Abweichungen:
 1.
@@ -1737,8 +1888,7 @@ RRB vom 4. Februar 1958
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 4 des Anhangs zum Hochbautengesetz vom
 11. Mai 1939, erlässt für das in der Grünzone gelegene Gebiet «In den Weilmatten» und «In den Mühlematten», Riehen, die folgenden speziellen Bauvorschriften:
 I.
-Das im Plan Nr. 7586 des Amtes für Kantons- und Stadtplanung vom 11. April 1957 als Fläche I bezeichnete Gebiet wird im Interesse der Schutzzone des Wasserwerks jeglicher Bebauung entzogen;
-Einfriedigungen sind nur in Form von Drahtzäunen und durchsichtigen Hecken zulässig.
+Das im Plan Nr. 7586 des Amtes für Kantons- und Stadtplanung vom 11. April 1957 als Fläche I bezeichnete Gebiet wird im Interesse der Schutzzone des Wasserwerks jeglicher Bebauung entzogen; Einfriedigungen sind nur in Form von Drahtzäunen und durchsichtigen Hecken zulässig.
 II.
 Auf dem im Plan Nr. 7586 des Amtes für Kantons- und Stadtplanung vom 11. April 1957 als Fläche II
 bezeichneten Gebiet dürfen unter folgenden Voraussetzungen erdgeschossige Bauten errichtet werden:
@@ -1755,7 +1905,8 @@ Die Baute darf nicht zu dauernden Wohnzwecken verwendet werden.
 Einfriedigungen sind nur in Form von Drahtzäunen und durchsichtigen Hecken zulässig.
 III. 1)
 IV. 2)
-Für Bauten zu landwirtschaftlichen Zwecken auf entsprechend grossen Parzellen kann der Regierungsrat Ausnahmen von diesen Vorschriften bewilligen; die oberirdische Bruttogeschossfläche aller Bauten einer Parzelle darf jedoch 20 % der Parzellenfläche nicht übersteigen.
+Für Bauten zu landwirtschaftlichen Zwecken auf entsprechend grossen Parzellen kann der Regierungsrat
+Ausnahmen von diesen Vorschriften bewilligen; die oberirdische Bruttogeschossfläche aller Bauten einer Parzelle darf jedoch 20 % der Parzellenfläche nicht übersteigen.
 
 Dieser Beschluss ist zu publizieren.
 
@@ -1780,8 +1931,9 @@ Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gest�
 Hochbautengesetzes, erklärt für die Überbauung der Parzellen 14481, 6412, 14472 und 13553 in Sektion
 V des Grundbuchs der Stadt Basel den Überbauungsplan Nr. 8254 des Amtes für Kantons- und Stadtplanung vom 28. Juli 1961 als verbindlich.
 2
-Das Bauinspektorat wird ermächtigt, die für die Neubauten notwendige Anzahl von unter- und oberirdischen Parkierungsplätzen auf privatem Boden festzusetzen; die unterirdischen Garagen sind mit
-einer genügend tiefen Erdschicht zu überdecken und zu bepflanzen. Die im Plan Nr. 8254 grün dargestellten Freiflächen müssen erhalten und durch Dienstbarkeiten zugunsten des Kantons vor jeder späteren Überbauung gesichert werden.
+Das Bauinspektorat wird ermächtigt, die für die Neubauten notwendige Anzahl von unter- und oberirdischen Parkierungsplätzen auf privatem Boden festzusetzen; die unterirdischen Garagen sind mit einer
+genügend tiefen Erdschicht zu überdecken und zu bepflanzen. Die im Plan Nr. 8254 grün dargestellten
+Freiflächen müssen erhalten und durch Dienstbarkeiten zugunsten des Kantons vor jeder späteren Überbauung gesichert werden.
 3
 Das zuständige Departement wird ermächtigt, Abweichungen von diesem Überbauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird und die Ausnützungsziffer von 2,2 nicht überschritten wird. 1)
 
@@ -1804,8 +1956,9 @@ GRB vom 8. November 1962
 
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst, gestützt auf § 8
 des Hochbautengesetzes, die folgenden speziellen Bauvorschriften:
-Für die Überbauung des Gevierts Elsässerstrasse - Mülhauserstrasse - Fussweg 1) - Wasserstrasse ist
-der Überbauungsplan Nr. 8278 des Amtes für Kantons- und Stadtplanung vom 22. Mai 1962 verbindlich, wobei folgende Vorschriften gelten:
+Für die Überbauung des Gevierts Elsässerstrasse - Mülhauserstrasse - Fussweg 1) - Wasserstrasse ist der
+Überbauungsplan Nr. 8278 des Amtes für Kantons- und Stadtplanung vom 22. Mai 1962 verbindlich,
+wobei folgende Vorschriften gelten:
 1
 1.
 Auf dem mit A bezeichneten, dunkelgelb angelegten Hinterland dürfen keine Gebäude mit
@@ -1862,13 +2015,11 @@ Der Regierungsrat des Kantons Basel-Stadt, gestützt auf § 4 des Anhangs zum Ho
 
 Geräteschuppen bis zu 4 m2 überdachter Grundfläche, 2 m Wandhöhe und 2,5 m Firsthöhe sind zulässig.
 2
-Geräteschuppen bis zu 6 m2 überdachter Grundfläche, 2 m Wandhöhe und 2,5 Firsthöhe sind auf
-Parzellen zulässig, die eine Mindestgrundfläche von 400 m2 aufweisen.
+Geräteschuppen bis zu 6 m2 überdachter Grundfläche, 2 m Wandhöhe und 2,5 Firsthöhe sind auf Parzellen zulässig, die eine Mindestgrundfläche von 400 m2 aufweisen.
 § 2 2)
 1
 
-Bauten, welche die unter § 1 festgelegten Masse überschreiten, dürfen nur auf Parzellen errichtet
-werden, die eine Grundfläche von mindestens 1‘000 m2 aufweisen.
+Bauten, welche die unter § 1 festgelegten Masse überschreiten, dürfen nur auf Parzellen errichtet werden, die eine Grundfläche von mindestens 1‘000 m2 aufweisen.
 2
 Auf der gleichen Parzelle darf nur ein Gebäude erstellt werden.
 § 3
@@ -1885,8 +2036,8 @@ entfernt zu halten.
 1
 
 Die maximale Firsthöhe wird auf 5 m festgesetzt.
-Die zulässige Wandhöhe beträgt einschliesslich des Mehrmasses für die Dachgesimsausladung
-2,80 m. Dieses Mass darf nur durch die Dreiecke der Giebelfassaden um 2,20 m überschritten werden.
+Die zulässige Wandhöhe beträgt einschliesslich des Mehrmasses für die Dachgesimsausladung 2,80 m.
+Dieses Mass darf nur durch die Dreiecke der Giebelfassaden um 2,20 m überschritten werden.
 3
 Die Wandhöhe ist vom natürlichen Erdboden, oder bei einer allfälligen Abgrabung, vom Fusse der
 bergseitigen Fassade aus zu messen.
@@ -1897,11 +2048,12 @@ Auf der Talseite des Gebäudes dürfen keine Abgrabungen vorgenommen werden.
 § 6
 1
 
-Der von Wänden umschlossene Teil der Baute darf im Grundriss gemessen nicht grösser sein als
-25 m2.
+Der von Wänden umschlossene Teil der Baute darf im Grundriss gemessen nicht grösser sein als 25 m2.
 2
 Der Anbau von offenen Terrassen ist nur bis zu einem Ausmass von 10 m2 zulässig.
-
+3
+Ein Keller von 25 m2 Grundfläche unter dem Wohngeschoss wird zugelassen. Dieser Kellerraum darf
+keinen Ausbau und keine Ausstattung erhalten, wie sie für Wohnräume üblich sind. Sanitäre Einrichtungen wie Douchen, WC-Anlagen und dergleichen können im Keller erstellt werden, sofern die Liegenschaft an eine öffentliche Kanalisation angeschlossen werden kann. Besteht keine solche Anschlussmöglichkeit, so dürfen lediglich Spültröge, Handwaschbecken und Trockenklosetts erstellt werden.
 1) § 1 in der Fassung der Verordnung vom 25. 4. 1978.
 2)
 
@@ -1913,12 +2065,6 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-3
-
-Ein Keller von 25 m2 Grundfläche unter dem Wohngeschoss wird zugelassen. Dieser Kellerraum
-darf keinen Ausbau und keine Ausstattung erhalten, wie sie für Wohnräume üblich sind. Sanitäre Einrichtungen wie Douchen, WC-Anlagen und dergleichen können im Keller erstellt werden, sofern die
-Liegenschaft an eine öffentliche Kanalisation angeschlossen werden kann. Besteht keine solche Anschlussmöglichkeit, so dürfen lediglich Spültröge, Handwaschbecken und Trockenklosetts erstellt
-werden.
 § 7
 1
 
@@ -1927,13 +2073,12 @@ Die Grundrissprojektion der Überdachungen der Baute einschliesslich der Terrass
 § 8
 1
 
-Einfriedigungen und Stützmauern sollen in der Regel eine Höhe von 1,5 m nicht übersteigen. Sie
-sind so auszugestalten, dass sie dem Charakter der Grünzone nicht widersprechen.
+Einfriedigungen und Stützmauern sollen in der Regel eine Höhe von 1,5 m nicht übersteigen. Sie sind
+so auszugestalten, dass sie dem Charakter der Grünzone nicht widersprechen.
 § 9
 1
 
-Heizölbehälter wie Kannen oder Kleintanks für Feuerungen mit flüssigem Brennstoff müssen im
-Kellerraum aufgestellt werden.
+Heizölbehälter wie Kannen oder Kleintanks für Feuerungen mit flüssigem Brennstoff müssen im Kellerraum aufgestellt werden.
 § 10
 1
 
@@ -1942,12 +2087,12 @@ Die Abwasser sind nach den Weisungen des Gewässerschutzamtes abzuleiten.
 § 11 3)
 1
 
-Für Bauten zu landwirtschaftlichen Zwecken kann der Regierungsrat Ausnahmen von den Vorschriften dieser Verordnung bewilligen.
+Für Bauten zu landwirtschaftlichen Zwecken kann der Regierungsrat Ausnahmen von den Vorschriften
+dieser Verordnung bewilligen.
 § 12 4)
 1
 
-Für Bauten auf Liegenschaften, welche am 14. Januar 1937 als ständig bewohnt galten, sowie für
-Gebäude zu öffentlichen Zwecken kann das Bauinspektorat nach Anhörung der Fachinstanzen und mit
+Für Bauten auf Liegenschaften, welche am 14. Januar 1937 als ständig bewohnt galten, sowie für Gebäude zu öffentlichen Zwecken kann das Bauinspektorat nach Anhörung der Fachinstanzen und mit
 Zustimmung des Gemeinderates Riehen Ausnahmen bewilligen, wenn dadurch der Charakter der
 Grünzone «Im Schlipf» nicht beeinträchtigt wird.
 
@@ -1970,10 +2115,9 @@ Kohlenberggasse / Steinenbachgässlein / Steinenmühlesteg (östlich)
 GRB vom 1. Februar 1963
 1
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes, erklärt für die Überbauung des Gebietes zwischen der Kohlenberggasse (bis und
-mit Liegenschaft Nr. 31) und dem Steinenbachgässlein (bis und mit Liegenschaft Nr. 28 östlich des
-Steinenmühlesteges) die Überbauungspläne Nr. 8343 und 8344 des Amtes für Kantons- und Stadtplanung vom 14. Dezember 1961 als verbindlich. 1)
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, erklärt für die Überbauung des Gebietes zwischen der Kohlenberggasse (bis und mit
+Liegenschaft Nr. 31) und dem Steinenbachgässlein (bis und mit Liegenschaft Nr. 28 östlich des Steinenmühlesteges) die Überbauungspläne Nr. 8343 und 8344 des Amtes für Kantons- und Stadtplanung vom
+14. Dezember 1961 als verbindlich. 1)
 2
 Das zuständige Departement wird ermächtigt, Abweichungen von diesen Überbauungsplänen zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 2)
 
@@ -1995,8 +2139,9 @@ Basel
 Engelgasse / Angensteinerstrasse1) / Hardstrasse / Grellingerstrasse
 GRB vom 14. Februar 1963
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 2), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission
 Nr. 18.0768.03 vom 19. Mai 2020, erklärt den Änderungsplan Nr. 14‘079 des Planungsamtes vom
 18. April 2018 verbindlich und beschliesst: 3)
 A.
@@ -2055,28 +2200,28 @@ Claragraben / Hammerstrasse / Klingentalstrasse / Sperrstrasse / Müllheimerstra
 Claramatte
 GRB vom 16. Januar 1964
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes sowie § 37 Abs. 2 des Anhanges zum Hochbautengesetz, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes sowie § 37 Abs. 2 des Anhanges zum Hochbautengesetz, beschliesst:
 1.
 1
 
-Für die Überbauung der nördlich der Claramatte liegenden Parzelle Nr. 216 in Sektion VII des
-Grundbuches der Stadt Basel wird der Überbauungsplan Nr. 8696 des Amtes für Kantons- und Stadtplanung vom 26. August 1963 als verbindlich erklärt.
+Für die Überbauung der nördlich der Claramatte liegenden Parzelle Nr. 216 in Sektion VII des Grundbuches der Stadt Basel wird der Überbauungsplan Nr. 8696 des Amtes für Kantons- und Stadtplanung
+vom 26. August 1963 als verbindlich erklärt.
 2
 Das zuständige Departement wird ermächtigt, Abweichungen von diesem Überbauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 1)
 2.
 1
 
 Innerhalb des im Überbauungsplan Nr. 8696 mit den Buchstaben a, b, c, d, e, f bezeichneten Sektors
-ist eine insgesamt 4 m breite öffentliche Fussgängerverbindung zwischen der Müllheimerstrasse und
-der Claramatte zu erstellen.
+ist eine insgesamt 4 m breite öffentliche Fussgängerverbindung zwischen der Müllheimerstrasse und der
+Claramatte zu erstellen.
 2
 Der Regierungsrat wird zur definitiven Festsetzung der Fussweglinien ermächtigt.
 3.
 1
 
-Für die Erstellung eines zweigeschossigen Schulhaus- und Kindergartengebäudes sowie eines Strassenwartmagazins des Tiefbauamtes wird die im Plan Nr. 8696 des Amtes für Kantons- und Stadtplanung mit den Buchstaben d, e, f, g, h bezeichnete Fläche im Halte von ca. 2’600 m2 der Zone der
-Grünflächen zugewiesen.
+Für die Erstellung eines zweigeschossigen Schulhaus- und Kindergartengebäudes sowie eines Strassenwartmagazins des Tiefbauamtes wird die im Plan Nr. 8696 des Amtes für Kantons- und Stadtplanung
+mit den Buchstaben d, e, f, g, h bezeichnete Fläche im Halte von ca. 2’600 m2 der Zone der Grünflächen
+zugewiesen.
 2
 Der Regierungsrat wird ermächtigt, die genaue Bezeichnung der für die genannten öffentlichen Zwecke benötigten Fläche vorzunehmen.
 4.
@@ -2108,7 +2253,8 @@ GRB vom 21. Mai 1964
 2
 
 Der Grosse Rat erlässt ferner, gestützt auf § 8 des Hochbautengesetzes, für das im Plan Nr. 8794 des
-Amtes für Kantons- und Stadtplanung vom 14. Februar 1964 blau schraffierte Gebiet folgende spezielle Bauvorschriften:
+Amtes für Kantons- und Stadtplanung vom 14. Februar 1964 blau schraffierte Gebiet folgende spezielle
+Bauvorschriften:
 1.
 Es dürfen nur Ein- und Zweifamilienhäuser erstellt werden, wobei eine Gebäudegruppe auf
 die Länge von zwei Wohnhäusern beschränkt wird. Es ist der Nachweis zu erbringen, dass für
@@ -2180,8 +2326,9 @@ Im Sesselacker / Spiegelbergstrasse / Schönenbergstrasse / Löwenbergstrasse / 
 GRB vom 29. April 1965
 
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, gestützt auf § 8 des Hochbautengesetzes, beschliesst:
-Der Überbauungs- und Baulinienplan Nr. 8829 des Amtes für Kantons- und Stadtplanung vom
-23. April 1964 für die Bebauung des Areals «Im Sesselacker» wird als verbindlich erklärt. Das zuständige Departement wird ermächtigt, Abweichungen von diesem Überbauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 1 )
+Der Überbauungs- und Baulinienplan Nr. 8829 des Amtes für Kantons- und Stadtplanung vom 23. April 1964 für die Bebauung des Areals «Im Sesselacker» wird als verbindlich erklärt. Das zuständige
+Departement wird ermächtigt, Abweichungen von diesem Überbauungsplan zuzulassen, sofern dadurch
+die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 1 )
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -2204,17 +2351,15 @@ Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission, gestützt 
 1.
 2.
 3.
-Das Teilstück der alten Grenzacherstrasse zwischen dem vorgesehenen Wendeplatz beim Eisenbahnweg und dem Sportplatz Rankhof wird dem Fahrverkehr entzogen und in eine Fussgängerpromenade
-umgestaltet; dieses Teilstück gilt demgemäss nicht mehr als befahrbare Verbindung der angrenzenden
-Parzellen mit dem öffentlichen Strassennetz im Sinne von § 58 des Hochbautengesetzes.
+Das Teilstück der alten Grenzacherstrasse zwischen dem vorgesehenen Wendeplatz beim Eisenbahnweg
+und dem Sportplatz Rankhof wird dem Fahrverkehr entzogen und in eine Fussgängerpromenade umgestaltet; dieses Teilstück gilt demgemäss nicht mehr als befahrbare Verbindung der angrenzenden Parzellen mit dem öffentlichen Strassennetz im Sinne von § 58 des Hochbautengesetzes.
 4.
 1
 
 Der Bebauungsplanperimeter gemäss Änderungsplan Nr. 14‘085 des Planungsamtes vom 18. April 2017 wird verbindlich erklärt. 1)
 2
-Das zuständige Departement wird ermächtigt, innerhalb der Baulinien Abweichungen von diesem
-Bebauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt
-wird. 2)
+Das zuständige Departement wird ermächtigt, innerhalb der Baulinien Abweichungen von diesem Bebauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+2)
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -2240,7 +2385,8 @@ Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission, gestützt 
 1
 
 Der Bebauungsplan Nr. 8118 des Amtes für Kantons- und Stadtplanung vom 10. November 1960 /
-4. September 1962 wird für die Überbauung des Areals Wittlingerstrasse – Allmendstrasse - Bahndamm als verbindlich erklärt.
+4. September 1962 wird für die Überbauung des Areals Wittlingerstrasse – Allmendstrasse - Bahndamm
+als verbindlich erklärt.
 2
 Auf die Zweckbestimmung des in der Grünzone liegenden Areals zwischen Wittlingerweglein, Magdenweglein und Bahndamm wird verzichtet.
 3
@@ -2250,8 +2396,8 @@ Das zuständige Departement wird ermächtigt, Abweichungen von diesem Überbauun
 
 …
 Die Promenade längs des Bahndammes, zwischen der Rankstrasse und der Allmendstrasse, wird dem
-Fahrverkehr entzogen; sie gilt deshalb nicht als befahrbare Verbindung der angrenzenden Parzellen
-mit dem öffentlichen Strassennetz im Sinne von § 58 des Hochbautengesetzes. 2)
+Fahrverkehr entzogen; sie gilt deshalb nicht als befahrbare Verbindung der angrenzenden Parzellen mit
+dem öffentlichen Strassennetz im Sinne von § 58 des Hochbautengesetzes. 2)
 2
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
@@ -2272,17 +2418,17 @@ Basel
 Holbeinstrasse / Schertlingasse / Rümelinbachweg
 GRB vom 9. Februar 1967
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission
 Nr. 18.0768.03 vom 19. Mai 2020, erklärt den Änderungsplan Nr. 14‘087 des Planungsamtes vom
 18. April 2018 verbindlich und beschliesst: 2)
 I. Spezielle Bauvorschriften
 1.
-Im Bebauungsplanperimeter ist bezüglich der Lage und Bautiefe der Gebäude der Überbauungsplan
-Nr. 9109 des Amtes für Kantons- und Stadtplanung vom 15. September 1966 verbindlich. 3)
+Im Bebauungsplanperimeter ist bezüglich der Lage und Bautiefe der Gebäude der Überbauungsplan Nr.
+9109 des Amtes für Kantons- und Stadtplanung vom 15. September 1966 verbindlich. 3)
 2.
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 4)
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird. 4)
 II.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -2333,26 +2479,24 @@ Riehen
 Steingrubenweg / Auf der Bischoffhöhe
 GRB vom 30. Juni 1967
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes, beschliesst:
 1.
 2.
 3.
-Für das im Plan Nr. 9203 des Amtes für Kantons- und Stadtplanung vom 13. Oktober 1966 blau
-schraffierte Gebiet 1), mit Ausnahme des im Plan Nr. 11‘821 des Amtes für Kantons- und Stadtplanung
-vom 21. Oktober 1993 blau umrandeten Gebietes 2), werden folgende spezielle Bauvorschriften erlassen: 3)
+Für das im Plan Nr. 9203 des Amtes für Kantons- und Stadtplanung vom 13. Oktober 1966 blau schraffierte Gebiet 1), mit Ausnahme des im Plan Nr. 11‘821 des Amtes für Kantons- und Stadtplanung vom
+21. Oktober 1993 blau umrandeten Gebietes 2), werden folgende spezielle Bauvorschriften erlassen: 3)
 a)
 Es dürfen nur Ein- und Zweifamilienhäuser erstellt werden; für jedes Haus ist der Nachweis zu
 erbringen, dass eine bzw. zwei Garagen platziert werden können.
 b)
 Der Erdgeschossfussboden darf Mitte Haus bei zweigeschossiger Bauweise nicht mehr als
 1,20 m über dem Terrain liegen.
-4)
-c)
+c) 4)
 Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 4.
-Das im Plan Nr. 9203 blau schraffierte Gebiet darf erst überbaut werden, nachdem die Parzellenverhältnisse durch eine Landumlegung bereinigt worden sind. Nach Anhörung des Vermessungsamtes
-kann das Bauinspektorat ausnahmsweise eine Überbauung ohne Durchführung eines Umlegungsverfahrens zulassen, sofern eine diesen Vorschriften entsprechende geordnete Bebauung sichergestellt ist.
+Das im Plan Nr. 9203 blau schraffierte Gebiet darf erst überbaut werden, nachdem die Parzellenverhältnisse durch eine Landumlegung bereinigt worden sind. Nach Anhörung des Vermessungsamtes kann
+das Bauinspektorat ausnahmsweise eine Überbauung ohne Durchführung eines Umlegungsverfahrens
+zulassen, sofern eine diesen Vorschriften entsprechende geordnete Bebauung sichergestellt ist.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -2393,8 +2537,8 @@ Nach Bauvollendung ist im Einvernehmen mit dem Stadtgärtner eine angemessene An
 von Bäumen als Ersatz der gefällten Bäume anzupflanzen. Zu diesem Zweck müssen die unterirdischen Bauten mit 1 m Humus überdeckt werden.
 
 4.
-Der Grossratsbeschluss vom 8. März 1956 betreffend Erlass spezieller Bauvorschriften für die Überbauung an der Gartenstrasse und der Langen Gasse wird aufgehoben, soweit sie die Überbauung an
-der Gartenstrasse (Parzellen V/8772 und 11422) betreffen.
+Der Grossratsbeschluss vom 8. März 1956 betreffend Erlass spezieller Bauvorschriften für die Überbauung an der Gartenstrasse und der Langen Gasse wird aufgehoben, soweit sie die Überbauung an der
+Gartenstrasse (Parzellen V/8772 und 11422) betreffen.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -2416,7 +2560,8 @@ GRB vom 13. Mai 1971
 
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates, beschliesst:
 Gestützt auf § 8 des Hochbautengesetzes werden, in Abänderung der speziellen Bauvorschriften vom
-30. Juni 1967, für das Areal der Bank für Internationalen Zahlungsausgleich (BIZ) an der Nauenstrasse, Gartenstrasse, Heumattstrasse die folgenden speziellen Bauvorschriften erlassen:
+30. Juni 1967, für das Areal der Bank für Internationalen Zahlungsausgleich (BIZ) an der Nauenstrasse,
+Gartenstrasse, Heumattstrasse die folgenden speziellen Bauvorschriften erlassen:
 1.
 Der Überbauungsplan Nr. 9685 des Amtes für Kantons- und Stadtplanung vom 25. Februar 1971 wird als verbindlich erklärt.
 2.
@@ -2451,14 +2596,16 @@ GRB vom 29. Juni 1972
 1
 
 Der Grosse Rat des Kantons Basel Stadt, auf Antrag des Regierungsrates, erklärt, gestützt auf § 8 des
-Hochbautengesetzes, für die Überbauung des Areals zwischen Hungerbachhalde, Auf der Bischoffhöhe, Steingrubenweg und Lerchengsangweg in Riehen den Überbauungsplan Nr. 9837 des
-Amtes für Kantons- und Stadtplanung vom 30. März 1972 sowie den Plan Nr. 11‘821 des Amtes für
-Kantons- und Stadtplanung vom 21. Oktober 1993 als verbindlich und hebt die speziellen Bauvorschriften vom 26. Juni 1958 und vom 30. Juni 1967 auf, soweit sie sich auf das Gebiet des Überbauungsplanes beziehen. 1)
+Hochbautengesetzes, für die Überbauung des Areals zwischen Hungerbachhalde, Auf der Bischoffhöhe,
+Steingrubenweg und Lerchengsangweg in Riehen den Überbauungsplan Nr. 9837 des Amtes für Kantons- und Stadtplanung vom 30. März 1972 sowie den Plan Nr. 11‘821 des Amtes für Kantons- und
+Stadtplanung vom 21. Oktober 1993 als verbindlich und hebt die speziellen Bauvorschriften vom
+26. Juni 1958 und vom 30. Juni 1967 auf, soweit sie sich auf das Gebiet des Überbauungsplanes beziehen. 1)
 2
 Sämtliche Gebäude im Gebiet des Überbauungsplanes sind an eine Gemeinschaftsantenne anzuschliessen.
 3
-Das zuständige Departement wird ermächtigt, Abweichungen von diesem Überbauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird und der Gemeinderat von Riehen zustimmt. Lehnt der Gemeinderat die Erteilung einer Ausnahmebewilligung ab, so hat
-das Bauinspektorat den ablehnenden Entscheid unter Vorbehalt des Rekursrechtes an die Baurekurskommission zu eröffnen. 2)
+Das zuständige Departement wird ermächtigt, Abweichungen von diesem Überbauungsplan zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird und der Gemeinderat
+von Riehen zustimmt. Lehnt der Gemeinderat die Erteilung einer Ausnahmebewilligung ab, so hat das
+Bauinspektorat den ablehnenden Entscheid unter Vorbehalt des Rekursrechtes an die Baurekurskommission zu eröffnen. 2)
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -2479,8 +2626,7 @@ Schlachthof (altes Areal) / Stadtgärtnerei (altes Areal) / Elsässerstrasse / R
 Elsässerrheinweg / Mülhauserstrasse / St. Johanns-Ring / St. Johanns-Parkweg
 GRB vom 9. November 1972
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes, beschliesst:
 1.
 a)
 b)
@@ -2496,7 +2642,8 @@ Das für den Wohnungsbau vorgesehene Areal soll im Baurecht vorwiegend dem sozia
 3.
 Der Regierungsrat wird ermächtigt, gestützt auf § 6 Abs. 2 des Allmendgesetzes vom 24. März 1927,
 die zur Erstellung eines Restaurants am Elsässerrheinweg sowie von unterirdischen Einstellhallen an
-der Mülhauserstrasse und unter dem öffentlichen Park am St. Johanns-Ring benötigten Allmendflächen mit einem unselbständigen Baurecht zu belasten.
+der Mülhauserstrasse und unter dem öffentlichen Park am St. Johanns-Ring benötigten Allmendflächen
+mit einem unselbständigen Baurecht zu belasten.
 4.
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -2524,13 +2671,14 @@ Martinskirchplatz
 GRB vom 22. Oktober 1986
 
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission, erlässt für die der Schonzone
-zugeteilten Gebäude der südöstlichen Seite der Eisengasse (Nr. 7 - 13), gestützt auf § 8 des Hochbauten-gesetzes, nachfolgende spezielle Bauvorschriften:
+zugeteilten Gebäude der südöstlichen Seite der Eisengasse (Nr. 7 - 13), gestützt auf § 8 des Hochbautengesetzes, nachfolgende spezielle Bauvorschriften:
 Abweichungen von den heute bestehenden Baukuben sind bezüglich Geschosszahl und Gebäudehöhe
-auf der Südostseite der Eisengasse von Nr. 7 - 13 zulässig. Aufstockungen und Neubauten dürfen gegen die Eisengasse die Wandhöhe von 18 m nicht überschreiten; darüber ist das Gebäudeprofil der
-Zone 5 zu beachten. Neubauten und Mauern gegen das Elftausendjungferngässlein und den Martinskirchplatz dürfen die Wandhöhe von 6 m nicht überschreiten.
+auf der Südostseite der Eisengasse von Nr. 7 - 13 zulässig. Aufstockungen und Neubauten dürfen gegen
+die Eisengasse die Wandhöhe von 18 m nicht überschreiten; darüber ist das Gebäudeprofil der Zone 5
+zu beachten. Neubauten und Mauern gegen das Elftausendjungferngässlein und den Martinskirchplatz
+dürfen die Wandhöhe von 6 m nicht überschreiten.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird mit seiner Rechtskraft
-wirksam.
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird mit seiner Rechtskraft wirksam.
 
 41
 
@@ -2540,14 +2688,13 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 125
 Basel
-Kasernenareal / Kasernenstrasse / Klybeckstrasse / Klingentalgraben / Unterer
-Rheinweg
+Kasernenareal / Kasernenstrasse / Klybeckstrasse / Klingentalgraben / Unterer Rheinweg
 GRB vom 22. Oktober 1986
 
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission, beschliesst:
-Für das gemäss dem Zonenänderungsplan Nr. 11‘338AB des Amtes für Kantons- und Stadtplanung
-vom 6. Dezember 1985 der Zone für öffentliche Bauten und Anlagen zugewiesene Kasernenareal
-werden folgende spezielle Bauvorschriften erlassen:
+Für das gemäss dem Zonenänderungsplan Nr. 11‘338AB des Amtes für Kantons- und Stadtplanung vom
+6. Dezember 1985 der Zone für öffentliche Bauten und Anlagen zugewiesene Kasernenareal werden
+folgende spezielle Bauvorschriften erlassen:
 a)
 Der Bereich zwischen den Gebäuden darf in der Regel oberirdisch nicht überbaut werden. Die
 bestehende Grünanlage ist zu erhalten. 1)
@@ -2590,9 +2737,9 @@ Riehen
 Römerfeldstrasse / Schäferstrasse / Kohlistieg / Bluttrainweg
 GRB vom 26. März 1987
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
-Für das im Plan Nr. 10‘713 des Amtes für Kantons- und Stadtplanung vom 11. September 1979 einfach schraffierte Gebiet gelten folgende speziellen Bauvorschriften:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Für das im Plan Nr. 10‘713 des Amtes für Kantons- und Stadtplanung vom 11. September 1979 einfach
+schraffierte Gebiet gelten folgende speziellen Bauvorschriften:
 1.
 Es dürfen nur Ein- und Zweifamilienhäuser erstellt werden. Eine Gebäudegruppe ist auf zwei
 Häuser beschränkt.
@@ -2617,8 +2764,7 @@ Die Grundfläche dieser Baute darf 3 % der Parzellenfläche und 18,0 m2 nicht ü
 8.
 Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird mit seiner Rechtskraft
-wirksam.
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird mit seiner Rechtskraft wirksam.
 
 43
 
@@ -2632,26 +2778,26 @@ Morystrasse / Wasserstelzenweg / Vierjuchartenweg / Kornfeldstrasse / Tiefweg /
 Roggenstrasse
 GRB vom 26. März 1987
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
-Für das im Plan 11‘460 des Amtes für Kantons- und Stadtplanung vom 30. Juli 1986 festgelegte Gebiet gelten folgende spezielle Bauvorschriften:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Für das im Plan 11‘460 des Amtes für Kantons- und Stadtplanung vom 30. Juli 1986 festgelegte Gebiet
+gelten folgende spezielle Bauvorschriften:
 1. Grundsatz
 Der von aussen sichtbare typische Charakter der Siedlung «Gartenfreund» darf durch Um-, An- und
 Aufbauten sowie durch Neu- und Nebenbauten nicht beeinträchtigt werden, insbesondere sind als wesentliche Aspekte die Doppeleinfamilienhäuser mit den charakteristischen Dachformen sowie die Stellung der Bauten mit Orientierung der Wohnräume auf die Gärten nach Westen und Süden zu wahren
 (Ausnahmen: Roggenstrasse 1 und 3).
 2. Neubau- und Erweiterungsmöglichkeiten
-Die einzelnen Häuser dürfen ohne Zustimmung der Nachbarn auf der Gartenseite um 3,0 m und auf
-der Gegenseite um 1,5 m gegenüber der ursprünglichen Hauptfassade - ohne Rücksicht auf die Baulinie - vergrössert werden. Weitergehende Erker und Risalite sind nicht zulässig.
+Die einzelnen Häuser dürfen ohne Zustimmung der Nachbarn auf der Gartenseite um 3,0 m und auf der
+Gegenseite um 1,5 m gegenüber der ursprünglichen Hauptfassade - ohne Rücksicht auf die Baulinie vergrössert werden. Weitergehende Erker und Risalite sind nicht zulässig.
 Ausserdem dürfen unter Beachtung der Freiflächenziffer von 50 % (§ 12 Ziff. 4 Anhang HBG) bis zu
 einer Grundflächensumme von 60,0 m2 erdgeschossige An- und Nebenbauten erstellt werden, wobei
 auch Garage und gedeckter Gartensitzplatz anzurechnen sind. Pro Grundstück darf maximal eine Garage oder ein gedeckter Autoabstellplatz errichtet werden.
 Dachaufbauten sind zulässig, wobei auf den Giebelseiten die ursprünglichen Dachabschlüsse sichtbar
 bleiben müssen. Bei erweiterten Gebäudetiefen sind die Dachaufbauten angemessen von den Giebelfassaden zurückzusetzen.
 3. Ausnahmen
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch das Siedlungsbild nicht beeinträchtigt wird.
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch das Siedlungsbild nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird mit Eintritt der Rechtskraft wirksam.
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird mit Eintritt der Rechtskraft
+wirksam.
 
 44
 
@@ -2667,8 +2813,7 @@ GRB vom 25. Juni 1987
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission, beschliesst:
 1.
 2.
-Für das im Plan Nr. 11‘398 des Amtes für Kantons- und Stadtplanung vom 1. Juli 1986 senkrecht
-schraffierte Gebiet werden gestützt auf § 8 des Hochbautengesetzes folgende spezielle Bauvorschriften erlassen:
+Für das im Plan Nr. 11‘398 des Amtes für Kantons- und Stadtplanung vom 1. Juli 1986 senkrecht schraffierte Gebiet werden gestützt auf § 8 des Hochbautengesetzes folgende spezielle Bauvorschriften erlassen:
 a)
 Das Fernbild der Stadt und der Landschaft darf im Blick von den öffentlichen Aussichts- und
 Vermessungspunkten der St. Margarethenkirche und des Bruderholzrains (zwischen der Passwangstrasse und dem Thiersteinerrain) nicht beeinträchtigt werden. Namentlich sind historisch
@@ -2709,8 +2854,7 @@ Basel
 Arbedostrasse / Beim Buremichelskopf / Faidostrasse / Friedrich Oser-Strasse / Marignanostrasse / Oberer Batterieweg / Oscar Frey-Strasse
 GRB vom 17. Dezember 1987
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes, beschliesst:
 Für das im Plan Nr. 11‘147 des Amtes für Kantons- und Stadtplanung vom 25. Januar 1983 umrandete
 Gebiet gelten folgende spezielle Bauvorschriften:
 1.
@@ -2760,11 +2904,12 @@ Basel
 Gebiet zwischen Eisenbahnweg und Rheinufer im Abschnitt zwischen der Eisenbahnbrücke und dem Naturschutzgebiet entlang der Grenzacherpromenade
 GRB vom 20. April 1988
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 1.
 Der Bebauungsplanperimeter gemäss Änderungsplan Nr. 14‘096 des Planungsamtes vom 18. April 2017 wird verbindlich erklärt. Im Bebauungsplanperimeter ist bezüglich der Bauvorschriften der
-Überbauungsplan Nr. 11‘132 des Amtes für Kantons- und Stadtplanung vom 4. Januar 1983 verbindlich. 1)
+Überbauungsplan Nr. 11‘132 des Amtes für Kantons- und Stadtplanung vom 4. Januar 1983 verbindlich.
+1)
+
 2.
 Die Gebäudehöhe wird auf 2 Vollgeschosse und 1 Dachgeschoss begrenzt.
 3.
@@ -2776,9 +2921,9 @@ abgesetzte Baukörper auf Parzelle VIII 4134, der eine Tiefe von 15 m erreichen 
 Es sind nur Flachdächer zugelassen.
 6.
 Die Erstellung eines Hanggeschosses, das höchstens 3 m über die hintere Bauflucht der Randbebauung
-vorragen darf, ist zugelassen. Beim vom Eisenbahnweg abgesetzten Baukörper auf Parzelle VIII
-4134 ist auch ein zweites Hanggeschoss zulässig. Es gelten die diesbezüglichen Profile gemäss Plan
-Nr. 11‘133 des Amtes für Kantons- und Stadtplanung vom 4. Januar 1983.
+vorragen darf, ist zugelassen. Beim vom Eisenbahnweg abgesetzten Baukörper auf Parzelle VIII 4134 ist
+auch ein zweites Hanggeschoss zulässig. Es gelten die diesbezüglichen Profile gemäss Plan Nr. 11‘133
+des Amtes für Kantons- und Stadtplanung vom 4. Januar 1983.
 
 1)
 
@@ -2792,12 +2937,12 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 7.
 Längs des Rheins sind Möglichkeiten zur Erstellung einer 3 m breiten Uferpromenade offen zu lassen.
-Im westlichen Teil des Gebietes auf Parzelle VIII 4134 und im östlichen Teil auf Parzelle VIII 592
-sind Möglichkeiten zur Erstellung von Fusswegverbindungen zwischen der Uferpromenade und dem
-Eisenbahnweg offenzuhalten.
+Im westlichen Teil des Gebietes auf Parzelle VIII 4134 und im östlichen Teil auf Parzelle VIII 592 sind
+Möglichkeiten zur Erstellung von Fusswegverbindungen zwischen der Uferpromenade und dem Eisenbahnweg offenzuhalten.
 8. 2)
 9.
-Das zuständige Departement wird ermächtigt, Ausnahmen von den Ziff. 1 7 hievor zu gewähren, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement wird ermächtigt, Ausnahmen von den Ziff. 1 7 hievor zu gewähren, sofern
+die Gesamtkonzeption nicht beeinträchtigt wird.
 -
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird mit Eintritt seiner Rechtskraft wirksam.
@@ -2877,8 +3022,7 @@ zulässig.
 3.4.
 Die Bauten sind mit Flachdächern zu versehen.
 3.5.
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 4.
 Der Regierungsrat wird ermächtigt, die zur Erstellung eines Parkdecks unter den Breitebrücken und
 einer unterirdischen Zufahrt sowie der Anschlussbauwerke der vorgesehenen Fussgängerunter- oder -überführung der Zürcherstrasse notwendigen Allmendparzellen zu bilden und sie mit unselbständigen Baurechten zu belasten.
@@ -2896,14 +3040,13 @@ Basel
 Lange Gasse / Engelgasse
 GRB vom 10. Mai 1989
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf die §§ 5
-und 8 des Hochbautengesetzes, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf die §§ 5 und 8
+des Hochbautengesetzes, beschliesst:
 1.
 Für die Überbauung des Areals der bisherigen Liegenschaften Lange Gasse 13 - 23 und Engelgasse 12
 (Parzellen V 3301, 3311, 3471, 3481, 3491 und östlicher Teil der Parzelle V 17303) wird der Plan
-Nr. 11‘494 des Amtes für Kantons- und Stadtplanung vom 30. Juni 1987 verbindlich erklärt. Für
-Wand- und Firsthöhe gilt das Profil der Zone 3, jedoch mit einer vergrösserten Gebäudetiefe von
-25 m. Dieses Profil darf bis an die Baulinie an der Engelgasse geführt werden.
+Nr. 11‘494 des Amtes für Kantons- und Stadtplanung vom 30. Juni 1987 verbindlich erklärt. Für Wandund Firsthöhe gilt das Profil der Zone 3, jedoch mit einer vergrösserten Gebäudetiefe von 25 m. Dieses
+Profil darf bis an die Baulinie an der Engelgasse geführt werden.
 2.
 Auf das Gesamtareal des Überbauungsplans Nr. 9425 vom 12. Februar 1968 1) und des Überbauungsplans Nr. 11‘494 vom 30. Juni 1987 bezogen, wird eine höchstzulässige Ausnützungsziffer von 1,5
 festgesetzt; 50 % der Parzellenfläche, welche hinter der Baulinie liegt, dürfen nicht überbaut werden.
@@ -2929,7 +3072,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 135
 Basel
-Bahnhof SBB Masterplan / Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal
+Bahnhof SBB Masterplan / Peter Merian-Strasse / Nauenstrasse / Münchensteiner-strasse
+/ Gleisareal
 GRB vom 28. Juni 1990
 
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission, beschliesst:
@@ -2987,17 +3131,15 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 Allmendparzellen
 
-Der Regierungsrat wird, gestützt auf § 16 Abs. 2 des Allmendgesetzes, ermächtigt, entlang des einzuzonenden Areals im Bereich der Peter Merian-Strasse, der Nauenstrasse, der Münchensteinerstrasse
-und der an der Südseite des Areals geplanten Verkehrswege, Allmendparzellen zu bilden und diese
-mit Baurechten zu belasten. Die Begrenzung der Allmendparzellen hat auf die öffentlichen Interessen
-Rücksicht zu nehmen.
+Der Regierungsrat wird, gestützt auf § 16 Abs. 2 des Allmendgesetzes, ermächtigt, entlang des einzuzonenden Areals im Bereich der Peter Merian-Strasse, der Nauenstrasse, der Münchensteinerstrasse und
+der an der Südseite des Areals geplanten Verkehrswege, Allmendparzellen zu bilden und diese mit Baurechten zu belasten. Die Begrenzung der Allmendparzellen hat auf die öffentlichen Interessen Rücksicht
+zu nehmen.
 4.
 
 Lärmempfindlichkeitsstufe
 
-Dem im Originalplan Nr. 11‘608B des Amtes für Kantons- und Stadtplanung vom 1. August 1989
-dunkelrot angelegte Gebiet wird die Empfindlichkeitsstufe III gemäss Lärmschutzverordnung (LSV) 2)
-vom 15. Dezember 1986 zugeordnet.
+Dem im Originalplan Nr. 11‘608B des Amtes für Kantons- und Stadtplanung vom 1. August 1989 dunkelrot angelegte Gebiet wird die Empfindlichkeitsstufe III gemäss Lärmschutzverordnung (LSV) 2) vom
+15. Dezember 1986 zugeordnet.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum.
 
@@ -3016,12 +3158,10 @@ Basel
 Pax-Areal / St. Alban-Anlage / Malzgasse / Aeschenplatz
 GRB vom 23. Oktober 1991
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes (HBG) vom 11. Mai 1939 und § 37 Abs. 2 des Anhangs zum Hochbautengesetz,
-beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes (HBG) vom 11. Mai 1939 und § 37 Abs. 2 des Anhangs zum Hochbautengesetz, beschliesst:
 1.
-Der Überbauungsplan Nr. 11‘688 des Amtes für Kantons- und Stadtplanung vom 18. Februar 1991
-wird verbindlich erklärt.
+Der Überbauungsplan Nr. 11‘688 des Amtes für Kantons- und Stadtplanung vom 18. Februar 1991 wird
+verbindlich erklärt.
 2.
 Zum Überbauungsplan werden folgende ergänzende spezielle Bauvorschriften erlassen:
 a)
@@ -3058,8 +3198,7 @@ Basel
 Lindenhofareal / Münchensteinerstrasse / Nauenstrasse / Lindenhofstrasse
 GRB vom 11. Dezember 1991
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 1.
 Der Überbauungsplan Nr. 11‘651 des Amtes für Kantons- und Stadtplanung vom 21. Mai 1990 wird
 verbindlich erklärt.
@@ -3086,7 +3225,9 @@ Strasse in den Geltungsbereich des Überbauungsplans zu dulden.
 Der Gemeingebrauch ist durch kostenlose Abtretung des benötigten Landes zur Allmend oder durch
 Errichtung einer Dienstbarkeit zu sichern.
 3.
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Überbauungsplan, insbesondere für technische Aufbauten, und von den speziellen Bauvorschriften zulassen, sofern das Gesamtkonzept nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Überbauungsplan, insbesondere
+für technische Aufbauten, und von den speziellen Bauvorschriften zulassen, sofern das Gesamtkonzept
+nicht beeinträchtigt wird.
 4.
 Der Überbauungsplan Nr. 7925 des Stadtplanbüros vom 11. Mai 1959 wird aufgehoben. 1)
 5.
@@ -3117,8 +3258,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 138
 Basel
-Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal / Bahnhof
-SBB Masterplan / Gundeli-Passerelle / Lindenhofstrasse
+Peter Merian-Strasse / Nauenstrasse / Münchensteinerstrasse / Gleisareal / Bahnhof SBB
+Masterplan / Gundeli-Passerelle / Lindenhofstrasse
 RRB vom 14. Januar 1992
 
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Ziff. 2 lit. d des Grossratsbeschlusses vom
@@ -3129,8 +3270,8 @@ Der Regierungsrat des Kantons Basel-Stadt, gestützt auf Ziff. 2 lit. d des Gros
 
 Die höchstzulässige Bruttogeschossfläche auf dem Gesamtareal wird, sofern eine Ausnahme gemäss
 Ziff. 2 lit. a Satz 2 des Grossratsbeschlusses beansprucht wird, erst mit der Beschlussfassung über den
-östlich der Achse Gundeli-Passerelle / Lindenhofstrasse gelegenen Teil der Überbauung festgelegt.
-Die Bruttogeschossfläche des westlichen Teils (Ziff. 2 hienach) wird vollständig angerechnet.
+östlich der Achse Gundeli-Passerelle / Lindenhofstrasse gelegenen Teil der Überbauung festgelegt. Die
+Bruttogeschossfläche des westlichen Teils (Ziff. 2 hienach) wird vollständig angerechnet.
 2
 Eine Ausnahme gemäss Ziff. 2 lit. a Satz 2 des Grossratsbeschlusses kann nur gewährt werden, wenn
 die Anforderungen an eine besonders gute städtebauliche und architektonische Lösung der gesamten
@@ -3141,8 +3282,9 @@ Die gegen das Bahnareal gerichtete Fassade hat den gleichen Ansprüchen zu genü
 1
 
 Die Fussgänger- und Velo- / Mofaverbindungen gemäss Ziff. 2 lit. b des Grossratsbeschlusses sind
-gleichzeitig mit dem Postzentrum westlich der Achse Gundeli-Passerelle / Lindenhofstrasse zu erstellen; ihre Breite muss bei gemeinsamer Führung gesamthaft mindestens 6 m betragen, bei getrennter
-Führung mindestens je 4 m.
+gleichzeitig mit dem Postzentrum westlich der Achse Gundeli-Passerelle / Lindenhofstrasse zu erstellen;
+ihre Breite muss bei gemeinsamer Führung gesamthaft mindestens 6 m betragen, bei getrennter Führung
+mindestens je 4 m.
 2
 Im Bereich östlich dieser Achse sind die Verbindungen mit der Einführung der Vorortslinien bis zur
 Fertigstellung der dortigen Überbauung mindestens provisorisch zu sichern.
@@ -3151,8 +3293,8 @@ Die Fussgängerverbindungen sind grosszügig und benutzerfreundlich zu gestalten
 1.3.
 1
 
-Für die Erstellung von Bauten und Einrichtungen sind die besten Technologien für eine sparsame
-und umweltverträgliche Energienutzung anzuwenden.
+Für die Erstellung von Bauten und Einrichtungen sind die besten Technologien für eine sparsame und
+umweltverträgliche Energienutzung anzuwenden.
 2
 Flachdächer sind in der Regel mit einer Extensivbegrünung zu versehen, sofern sie nicht für die Erstellung von Photovoltaikanlagen benötigt werden.
 2. Teil westlich der Achse Gundeli-Passerelle/Lindenhofstrasse
@@ -3178,26 +3320,25 @@ dem Hauptbau in Längsrichtung des Areals bis zu der vom Grossen Rat festgesetzt
 höhe und einer Breite von rund 33 m. Der Hauptbau wird beidseitig von kammartig aufgereihten Gebäudeflügeln begleitet, die durch transparente Lärmschutzwände miteinander verbunden sind.
 
 2.1.
-Innerhalb des Profils sowie an der Baulinie der Peter Merian-Strasse darf die Wandhöhe der Zone 5
-bis zur Kote 307,0 m ü. M. überschritten werden.
+Innerhalb des Profils sowie an der Baulinie der Peter Merian-Strasse darf die Wandhöhe der Zone 5 bis
+zur Kote 307,0 m ü. M. überschritten werden.
 2.2.
-Die maximale Höhe der Dachkante und -fläche der gegen das Gleisfeld bzw. die dort geplanten Verkehrswege gerichteten Gebäudeflügel wird auf Kote 303,80 m ü. M., diejenige der gegen die Nauenstrasse gerichteten Gebäudeflügel in Anlehnung an die Wandhöhe der Zone 5 auf Kote
-297,4 m ü. M. festgesetzt.
+Die maximale Höhe der Dachkante und -fläche der gegen das Gleisfeld bzw. die dort geplanten Verkehrswege gerichteten Gebäudeflügel wird auf Kote 303,80 m ü. M., diejenige der gegen die Nauenstrasse gerichteten Gebäudeflügel in Anlehnung an die Wandhöhe der Zone 5 auf Kote 297,4 m ü. M.
+festgesetzt.
 2.3.
 Es sind mindestens 500 gedeckte Velo- und Mofa-Einstellplätze zu schaffen.
 2.4.
 Die öffentliche Fussgängerverbindung ist so festzulegen, dass sie sowohl über Rampen wie über Treppen direkt an die Peter Merian-Brücke in ihrer heutigen wie in ihrer zukünftigen Lage angeschlossen
-werden kann. Der à Niveau-Übergang über die Brücke und ihre Unterquerung muss gewährleistet
-sein.
+werden kann. Der à Niveau-Übergang über die Brücke und ihre Unterquerung muss gewährleistet sein.
 2.5.
 Der direkte Anschluss der Gundeldinger-Passerelle an die bestehende Nauenstrasse ist dauernd zu gewährleisten.
 3. Teil östlich der Achse Gundeli-Passerelle/Lindenhofstrasse
 1
 
-Die detaillierten speziellen Bauvorschriften für die Überbauung östlich der GundeliPasserelle/Lindenhofstrasse werden erlassen, sobald Klarheit auf der Stufe des Vorprojekts besteht.
+Die detaillierten speziellen Bauvorschriften für die Überbauung östlich der Gundeli-Passerelle/Lindenhofstrasse werden erlassen, sobald Klarheit auf der Stufe des Vorprojekts besteht.
 2
-Vor der Durchführung eines für diesen Teil notwendigen städtebaulichen Wettbewerbs dürfen nur
-die für den Bahn- und Postbetrieb unabdingbaren Anlagen erstellt werden.
+Vor der Durchführung eines für diesen Teil notwendigen städtebaulichen Wettbewerbs dürfen nur die
+für den Bahn- und Postbetrieb unabdingbaren Anlagen erstellt werden.
 3
 Weitere Bauten können ausnahmsweise zugelassen werden, sofern sie die Durchführung des genannten Wettbewerbs nicht erschweren.
 
@@ -3218,8 +3359,7 @@ Basel
 Burgfelderstrasse / Waldighoferstrasse / Theodor Herzl-Strasse
 GRB vom 6. Januar 1993
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 1.
 Der Überbauungsplan Nr. 11‘763 des Amtes für Kantons- und Stadtplanung vom 29. April 1992 wird
 verbindlich erklärt.
@@ -3253,11 +3393,10 @@ Riehen
 (Areal «Im Glögglihof»)
 GRB vom 10. Februar 1993
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 1.
-Der Überbauungsplan Nr. 11‘788 des Amtes für Kantons- und Stadtplanung vom 19. August 1992
-wird verbindlich erklärt.
+Der Überbauungsplan Nr. 11‘788 des Amtes für Kantons- und Stadtplanung vom 19. August 1992 wird
+verbindlich erklärt.
 2.
 Zum Überbauungsplan werden folgende ergänzende spezielle Bauvorschriften erlassen:
 a)
@@ -3305,8 +3444,7 @@ Grenzacherstrasse / Burgweg / Alemannengasse und Fischerweg
 (ehemalige Brauerei Warteck)
 GRB vom 9. Juni 1993
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 1.
 Der Überbauungsplan Nr. 11‘793 des Amtes für Kantons- und Stadtplanung vom 8. April 1993 wird
 verbindlich erklärt.
@@ -3317,17 +3455,19 @@ Zum Überbauungsplan werden folgende spezielle Bauvorschriften erlassen:
 Auf dem Areal kann eine oberirdischer Bruttogeschossfläche von 24‘600 m2 verwirklicht werden.
 2.1.2.
 Die Neubauten dürfen höchstens 5 Vollgeschosse aufweisen. Über dem obersten Vollgeschoss sind
-Treppen- und Liftaufbauten bis zu einer Höhe von 4,00 m sowie offene und gedeckte Dachterrassen
-und offene Geländer zulässig. Mit Ausnahme der offenen Geländer müssen diese Bauteile um das
-Mass ihrer Höhe von den Strassenfassaden zurückweichen.
+Treppen- und Liftaufbauten bis zu einer Höhe von 4,00 m sowie offene und gedeckte Dachterrassen und
+offene Geländer zulässig. Mit Ausnahme der offenen Geländer müssen diese Bauteile um das Mass ihrer
+Höhe von den Strassenfassaden zurückweichen.
 2.1.3.
 Innerhalb des Areals darf die Linie des Lichtraumprofils ausnahmsweise eine Neigung bis höchstens
 60° aufweisen.
 2.1.4.
 40 % der Parzellenflächen dürfen nicht überbaut werden.
 2.1.5.
-Es dürfen 180 unterirdische Parkplätze, davon höchstens 20 markierte für Ladenkunden erstellt werden. Es sind mindestens vier Behindertenparkplätze vorzusehen. Jede Wohnung besitzt das Anrecht
-auf einen Parkplatz. Oberirdische Autoabstellplätze sind verboten. Die Freiflächen sind so zu gestalten, dass keine Motorfahrzeuge parkiert werden können.
+Es dürfen 180 unterirdische Parkplätze, davon höchstens 20 markierte für Ladenkunden erstellt werden.
+Es sind mindestens vier Behindertenparkplätze vorzusehen. Jede Wohnung besitzt das Anrecht auf einen
+Parkplatz. Oberirdische Autoabstellplätze sind verboten. Die Freiflächen sind so zu gestalten, dass keine
+Motorfahrzeuge parkiert werden können.
 2.1.6.
 Es sind mindestens 290 gedeckte und zum Teil abschliessbare Velo- / Mofaparkplätze einzurichten.
 Diese können anteilmässig innerhalb und ausserhalb der einzelnen Gebäude untergebracht werden.
@@ -3341,15 +3481,15 @@ Spezielle Bauvorschriften / Bebauungspläne
 2.1.7.
 Die Neubauten sind behindertengerecht (hindernisfrei) auszuführen.
 2.1.8.
-Die Freiräume zwischen den Bauten der einzelnen Bereiche sind für jedermann zugänglich, grösstenteils mit einem unversiegelten Belag zu gestalten und teilweise zu begrünen. Mit dem Baubegehren ist
-ein verbindlicher Umgebungsgestaltungsplan, mit Feuerwehrzufahrten und Bepflanzungsplan zur Genehmigung einzureichen.
+Die Freiräume zwischen den Bauten der einzelnen Bereiche sind für jedermann zugänglich, grösstenteils
+mit einem unversiegelten Belag zu gestalten und teilweise zu begrünen. Mit dem Baubegehren ist ein
+verbindlicher Umgebungsgestaltungsplan, mit Feuerwehrzufahrten und Bepflanzungsplan zur Genehmigung einzureichen.
 2.2. Fläche A:
 2.2.1.
-Auf der mit A bezeichneten Fläche sind in Neu- und Anbauten Gewerbe- und Dienstleistungsnutzungen mit höchstens 8’600 m2 oberirdische Bruttogeschossfläche zulässig. Zusätzlich dürfen im ersten
-Untergeschoss 1’800 m2 Bruttogeschossfläche Läden erstellt werden.
+Auf der mit A bezeichneten Fläche sind in Neu- und Anbauten Gewerbe- und Dienstleistungsnutzungen
+mit höchstens 8’600 m2 oberirdische Bruttogeschossfläche zulässig. Zusätzlich dürfen im ersten Untergeschoss 1’800 m2 Bruttogeschossfläche Läden erstellt werden.
 2.2.2.
-Die maximale Gebäudehöhe wird auf Kote 273,50 m ü. M. festgesetzt (ausgenommen bleiben die
-Aufbauten gemäss Ziff. 2.1.2.).
+Die maximale Gebäudehöhe wird auf Kote 273,50 m ü. M. festgesetzt (ausgenommen bleiben die Aufbauten gemäss Ziff. 2.1.2.).
 2.2.3.
 Im unter Denkmalschutz stehenden Eckhaus können über dem Restaurant Wohnungen oder Büros erstellt werden.
 2.2.4.
@@ -3359,14 +3499,13 @@ bezeichneten Bereiche.
 2.3.1.
 Auf der mit B bezeichneten Fläche sind ausschliesslich Wohnungen und Wohnateliers zulässig.
 2.3.2.
-Die maximale Gebäudehöhe wird auf Kote 272,50 m ü. M. festgesetzt (ausgenommen bleiben die
-Aufbauten gemäss Ziff. 2.1.2.).
+Die maximale Gebäudehöhe wird auf Kote 272,50 m ü. M. festgesetzt (ausgenommen bleiben die Aufbauten gemäss Ziff. 2.1.2.).
 2.3.3.
-Zulässig sind höchstens 12 Atelierwohnungen und 14 Kleinwohnungen. Die übrigen Wohnungen
-müssen mindestens je drei Zimmer aufweisen und überwiegend den Normen des Wohnbau- und Eigentumsförderungsgesetzes genügen. 25 % dieser Wohnungen müssen mehr als drei Zimmer enthalten.
+Zulässig sind höchstens 12 Atelierwohnungen und 14 Kleinwohnungen. Die übrigen Wohnungen müssen mindestens je drei Zimmer aufweisen und überwiegend den Normen des Wohnbau- und Eigentumsförderungsgesetzes genügen. 25 % dieser Wohnungen müssen mehr als drei Zimmer enthalten.
 2.4. Fläche C:
 2.4.1.
 Auf der mit C bezeichneten Fläche sind ausschliesslich kulturelle Nutzungen im Rahmen des Kulturund Werkraumes «Warteck» zulässig.
+
 63
 
 Spezielle Bauvorschriften / Bebauungspläne
@@ -3374,8 +3513,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 2.5.
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Überbauungsplan und den
-speziellen Bauvorschriften zulassen, sofern das Gesamtkonzept nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Überbauungsplan und den speziellen Bauvorschriften zulassen, sofern das Gesamtkonzept nicht beeinträchtigt wird.
 3.
 Die Mehrwertabgaben werden entsprechend den Richtlinien festgesetzt und sind bei Baubeginn fällig.
 
@@ -3396,8 +3534,7 @@ Basel
 Dreirosen-Schulhaus (Anlage) / Breisacherstrasse / Klybeckstrasse / Dreirosen-Anlage
 Vom 29. Juni 1994
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 Innerhalb des im Plan Nr. 11’881 des Hochbau- und Planungsamtes vom 19. Januar 1994 dargestellten
 Perimeters ist eine Wohnnutzung von maximal 3’500 m2 Bruttogeschossfläche zulässig.
 
@@ -3415,32 +3552,28 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 144
 Basel
-Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse
-und Tellstrasse
+Coop Schweiz (Areal) / Güterstrasse / Thiersteinerallee / Hochstrasse / Uhlandstrasse und
+Tellstrasse
 Vom 15. Dezember 1994
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission für Raumplanungsfragen,
-gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission für Raumplanungsfragen, gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 1. Überbauungsplan
 Der Überbauungsplan Nr. 11‘932 des Amtes für Kantons- und Stadtplanung vom 6. Juli 1994 wird
 aufgehoben. An dessen Stelle wird der Bebauungsplan Nr. 13'630 des Planungsamts vom 23. Januar
 2012 verbindlich erklärt. 1)
 2. Bebauungsplan
-Für das im Bebauungsplan Nr. 13‘630 des Planungsamts vom 23. Januar 2012 bezeichnete Gebiet
-werden folgende Vorschriften erlassen: 2)
+Für das im Bebauungsplan Nr. 13‘630 des Planungsamts vom 23. Januar 2012 bezeichnete Gebiet werden folgende Vorschriften erlassen: 2)
 2.1. Allgemeines
 2.1.1.
 Auf dem Areal kann in den Neubauten G1, G2 und W1 eine oberirdische Bruttogeschossfläche (BGF)
-von maximal 23‘500 m2 verwirklicht werden. Es müssen mindestens 3’500 m2 BGF Wohnnutzung
-realisiert werden. Im Weitern sind maximal 18’700 m2 BGF Büronutzung sowie zusätzlich 1’300 m2
-BGF quartierbezogene Dienstleistungsnutzung oder Wohnungen zulässig.
+von maximal 23‘500 m2 verwirklicht werden. Es müssen mindestens 3’500 m2 BGF Wohnnutzung realisiert werden. Im Weitern sind maximal 18’700 m2 BGF Büronutzung sowie zusätzlich 1’300 m2 BGF
+quartierbezogene Dienstleistungsnutzung oder Wohnungen zulässig.
 2.1.2.
 Über dem obersten Geschoss sind Treppen, Lüftungsanlagen und Liftaufbauten bis zu einer Höhe von
-4,50 m sowie offene und gedeckte Dachterrassen und offene Geländer zulässig. Mit Ausnahme der
-offenen Geländer müssen diese Bauteile um das Mass ihrer Höhe hinter den Strassenfassaden zurückliegen. Die Flachdächer sind nach Möglichkeit zu begrünen.
+4,50 m sowie offene und gedeckte Dachterrassen und offene Geländer zulässig. Mit Ausnahme der offenen Geländer müssen diese Bauteile um das Mass ihrer Höhe hinter den Strassenfassaden zurückliegen. Die Flachdächer sind nach Möglichkeit zu begrünen.
 2.1.3.
-Innerhalb des Areals darf die Linie des Lichtraumprofils ausnahmsweise eine Neigung bis höchstens
-60 Î aufweisen.
+Innerhalb des Areals darf die Linie des Lichtraumprofils ausnahmsweise eine Neigung bis höchstens 60
+Î aufweisen.
 2.1.4.
 50 % der Parzellenflächen dürfen nicht überbaut werden.
 
@@ -3456,18 +3589,17 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 2.1.5.
-Für die Neubauten dürfen zusätzlich zur bestehenden Einstellhalle 210 unterirdische und acht oberirdische der Anlieferung dienende LKW- und PW-Parkplätze erstellt werden. In der Einstellhalle sind
-mindestens vier Behindertenparkplätze vorzusehen. Die Erschliessung erfolgt über die im Überbauungsplan bezeichnete, im Bereich Schillerstrasse/Tellstrasse bestehende Ein- und Ausfahrt sowie über
-eine zusätzliche Ein- und Ausfahrt in dem im genannten Plan bezeichneten Bereich an der Thiersteinerallee.
+Für die Neubauten dürfen zusätzlich zur bestehenden Einstellhalle 210 unterirdische und acht oberirdische der Anlieferung dienende LKW- und PW-Parkplätze erstellt werden. In der Einstellhalle sind mindestens vier Behindertenparkplätze vorzusehen. Die Erschliessung erfolgt über die im Überbauungsplan
+bezeichnete, im Bereich Schillerstrasse/Tellstrasse bestehende Ein- und Ausfahrt sowie über eine zusätzliche Ein- und Ausfahrt in dem im genannten Plan bezeichneten Bereich an der Thiersteinerallee.
 2.1.6.
 Die Neubauten sind behindertengerecht (hindernisfrei) auszuführen.
 2.1.7.
-Die Zufahrtsflächen für Fahrzeuge der öffentlichen Dienste sind zweckentsprechend zu dimensionieren. Die Freiflächen sind so zu gestalten, dass keine Motorfahrzeuge parkiert werden.
+Die Zufahrtsflächen für Fahrzeuge der öffentlichen Dienste sind zweckentsprechend zu dimensionieren.
+Die Freiflächen sind so zu gestalten, dass keine Motorfahrzeuge parkiert werden.
 2.1.8.
 Innerhalb der im Überbauungsplan eingezeichneten Bereiche müssen Fusswege angelegt werden. Die
-Breite des öffentlichen Fussweges in der Achse Tellstrasse beträgt mindestens 3,00 m. Der Fussweg
-zur Ecke Güterstrasse / Thiersteinerallee ist ein privater Weg, mindestens 2,50 m breit und tagsüber
-öffentlich begehbar, während er nachts geschlossen werden kann.
+Breite des öffentlichen Fussweges in der Achse Tellstrasse beträgt mindestens 3,00 m. Der Fussweg zur
+Ecke Güterstrasse / Thiersteinerallee ist ein privater Weg, mindestens 2,50 m breit und tagsüber öffentlich begehbar, während er nachts geschlossen werden kann.
 2.2. Geschäftsgebäude G1 entlang der Thiersteinerallee
 2.2.1.
 Zulässig sind sechs Vollgeschosse für Büro- und Dienstleistungsnutzungen. Die maximale Gebäudehöhe wird auf Kote 302,70 m ü. M. festgesetzt (ausgenommen bleiben die Aufbauten gemäss Ziff.
@@ -3476,8 +3608,7 @@ Zulässig sind sechs Vollgeschosse für Büro- und Dienstleistungsnutzungen. Die
 Über die Baulinie dürfen maximal vier Risalite bis zu je 14,00 m Breite und einer Tiefe von maximal
 3,00 m vorragen.
 2.2.3.
-Bei der Gestaltung der Fassade ist besondere Sorgfalt anzuwenden und auf die auf der gegenüberliegenden in der Schutzzone (Heiliggeist-Kirche) und Schonzone (östliche Seite der Thiersteinerallee)
-gelegenen Gebäude Rücksicht zu nehmen.
+Bei der Gestaltung der Fassade ist besondere Sorgfalt anzuwenden und auf die auf der gegenüberliegenden in der Schutzzone (Heiliggeist-Kirche) und Schonzone (östliche Seite der Thiersteinerallee) gelegenen Gebäude Rücksicht zu nehmen.
 2.3. Geschäftsgebäude G2 entlang der Tellstrasse
 Zulässig sind sechs Vollgeschosse. Die maximale Gebäudehöhe wird auf Kote 302,70 m ü. M. festgesetzt (ausgenommen bleiben die Aufbauten gemäss Ziff. 2.1.2.).
 2.4. Wohngebäude W1 im Hof
@@ -3504,8 +3635,9 @@ Für das Gebäude B2 sind sechs Vollgeschosse zulässig. Die maximale Gebäudeh�
 2.5.4. 5)
 2.5.5. 6)
 2.5.6. 7)
-Die Gestaltung des Aussenraums hat erhöhten Ansprüchen zu genügen. Die gemäss Ziff. 2.1.4. erforderliche Freifläche und die nach den allgemeinen Grundsätzen als Garten oder Grünfläche anzulegende Fläche darf unterschritten werden, wenn sie gemäss einem Gesamtkonzept hochwertig gestaltet
-und begrünt wird.
+Die Gestaltung des Aussenraums hat erhöhten Ansprüchen zu genügen. Die gemäss Ziff. 2.1.4. erforderliche Freifläche und die nach den allgemeinen Grundsätzen als Garten oder Grünfläche anzulegende
+Fläche darf unterschritten werden, wenn sie gemäss einem Gesamtkonzept hochwertig gestaltet und
+begrünt wird.
 3.
 Das zuständige Departement kann ausnahmsweise Abweichungen vom Überbauungsplan und von den
 speziellen Bauvorschriften zulassen, sofern das Gesamtkonzept nicht beeinträchtigt wird.
@@ -3550,12 +3682,12 @@ Der Überbauungsplan Nr. 12’951 des Hochbau- und Planungsamtes, Hauptabteilung
 2.
 Zum Überbauungsplan werden folgende spezielle Bauvorschriften erlassen:
 2.1.
-Bestandteil des Überbauungsplans bilden namentlich die dargestellten Baukuben, Schnitte, Stockwerkszahlen, Profile, Höhenkoten und die folgenden Bruttogeschossflächen (BGF) bzw. Nettoladenflächen (NLF). Als Nettoladenfläche gilt die dem Kunden zugängliche Bruttogeschossfläche von Detailhandelsgeschäften zuzüglich Bedienungs-, Pult-, Gestell- und Auslageflächen.
+Bestandteil des Überbauungsplans bilden namentlich die dargestellten Baukuben, Schnitte, Stockwerkszahlen, Profile, Höhenkoten und die folgenden Bruttogeschossflächen (BGF) bzw. Nettoladenflächen
+(NLF). Als Nettoladenfläche gilt die dem Kunden zugängliche Bruttogeschossfläche von Detailhandelsgeschäften zuzüglich Bedienungs-, Pult-, Gestell- und Auslageflächen.
 2.1.1. 3)
 Es dürfen höchstens 16‘850 m2 NLF Verkaufs- und Ausstellungsflächen erstellt werden.
 2.1.2. 4)
-Es dürfen höchstens 25‘900 m2 BGF für Wohnnutzungen und/oder Dienstleistungsnutzungen ohne
-Verkauf erstellt werden.
+Es dürfen höchstens 25‘900 m2 BGF für Wohnnutzungen und/oder Dienstleistungsnutzungen ohne Verkauf erstellt werden.
 2.1.3.
 Es dürfen namentlich Ateliers, Gewerberäume und Freizeiteinrichtungen von höchstens 2’230 m2 BGF
 erstellt werden.
@@ -3598,8 +3730,7 @@ Es sind zusätzliche temporäre Parkplätze anzubieten, welche mit einer einheit
 erwartet, so beträgt die Anzahl zusätzlicher Parkplätze mindestens 2’000.
 b)
 Die für die Veranstaltung abgegebenen Billette müssen gleichzeitig auch zur Benützung der
-öffentlichen Verkehrsmittel für den Hin- und Rückweg im Gebiet des Tarifverbunds Nordwest
-schweiz berechtigen (Ticketintegration).
+öffentlichen Verkehrsmittel für den Hin- und Rückweg im Gebiet des Tarifverbunds Nordwestschweiz berechtigen (Ticketintegration).
 2.7. 7)
 Die nordseitige Stadionfassade entlang dem Bahndamm ist aus unbrennbarem Material zu erstellen.
 Bahndammseitig ist eine fixe Löschwasserversorgung einzurichten. Die Evakuationsplanung soll eine
@@ -3633,8 +3764,7 @@ Basel
 Wettsteinallee / Rührbergerstrasse
 GRB vom 17. April 1996
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 Der Überbauungsplan Nr. 12’019 des Hochbau- und Planungsamtes, Hauptabteilung Planung, vom
 19. September 1995, wird für verbindlich erklärt. Für das im Plan markierte Gebiet gelten zudem folgende spezielle Bauvorschriften:
 1.
@@ -3691,8 +3821,8 @@ einer maximalen Gebäudehöhe von 12 m erstellt werden. Ein Dachgeschoss ist nic
 sind nur flachgeneigte Satteldächer oder Flachdächer mit angemessener Begrünung erlaubt. Im Baubereich A1 beträgt die maximal zulässige Bruttogeschossfläche 1’630 m2, im Baubereich A2 1’640 m2
 und im Baubereich A3 1’590 m2.
 2.4.
-Innerhalb des Baubereiches B darf ein Gebäude mit höchstens 7 Vollgeschossen, einer maximalen
-Gebäudehöhe von 20 m und maximal 4‘550 m2 Bruttogeschossfläche erstellt werden. Ein Dachgeschoss ist nicht gestattet und es sind nur flachgeneigte Satteldächer oder Flachdächer mit angemessener Begrünung erlaubt.
+Innerhalb des Baubereiches B darf ein Gebäude mit höchstens 7 Vollgeschossen, einer maximalen Gebäudehöhe von 20 m und maximal 4‘550 m2 Bruttogeschossfläche erstellt werden. Ein Dachgeschoss
+ist nicht gestattet und es sind nur flachgeneigte Satteldächer oder Flachdächer mit angemessener Begrünung erlaubt.
 
 72
 
@@ -3702,10 +3832,11 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 2.5.
 In den Baubereichen C1 und C2 ist je eine unterirdische Fahrverbindung der einzelnen Einstellhallen
-für Motorfahrzeuge zulässig. Im Baubereich C3 darf eine gedeckte Zufahrtsrampe zu den unterirdischen Einstellhallen erstellt werden.
+für Motorfahrzeuge zulässig. Im Baubereich C3 darf eine gedeckte Zufahrtsrampe zu den unterirdischen
+Einstellhallen erstellt werden.
 2.6.
-Die Zufahrten zu den Gebäuden und den Einstellhallen für Motorfahrzeuge ab der Gellert- und der
-Redingstrasse sind im Plan festgehalten. Sie dürfen nur soweit verschoben werden, als keine zusätzlichen Bäume gefällt werden müssen.
+Die Zufahrten zu den Gebäuden und den Einstellhallen für Motorfahrzeuge ab der Gellert- und der Redingstrasse sind im Plan festgehalten. Sie dürfen nur soweit verschoben werden, als keine zusätzlichen
+Bäume gefällt werden müssen.
 2.7. 1)
 Der mit dem Baubegehren einzureichende Umgebungsplan wird durch die zuständige Abteilung des
 zuständigen Departements überprüft.
@@ -3713,8 +3844,8 @@ zuständigen Departements überprüft.
 Die bestehenden Gebäude in der Grünzone dürfen unterhalten und im Innern erneuert und umgebaut
 werden.
 2.9.
-Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen,
-sofern dadurch das Gesamtkonzept der Bebauung nicht beeinträchtigt wird und die Bruttogeschossflächen gemäss Ziff. 3 und 4 nicht überschritten werden.
+Das zuständige Departement wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch das Gesamtkonzept der Bebauung nicht beeinträchtigt wird und die Bruttogeschossflächen
+gemäss Ziff. 3 und 4 nicht überschritten werden.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum. 2)
 
@@ -3767,8 +3898,10 @@ Sämtliche Häuser und Mietobjekte sind an die Gemeinschaftsantennenanlage anzus
 g)
 Das zuständige Departement ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 2.
-Der Regierungsrat ist ermächtigt, für das im Überbauungsplan Nr. 12’044 des Hochbau- und Planungsamtes, Hauptabteilung Planung, vom 22. Mai 1996 mit «Gehrhalde» bezeichnete Areal die geltenden speziellen Bauvorschriften für die Hänge beidseits des Bettingertälis / Auf dem Mühlestieg /
-Äusserer Hackberg / Verschiedene Strassen in diesen Gebieten (Nr. 117, GRB vom 9. Mai 1974) aufzuheben und die erforderliche Anpassung der Pläne Nr. 9’929 und Nr. 11’010 des Amtes für Kantonsund Stadtplanung (heute: Hochbau- und Planungsamt, Hauptabteilung Planung) vorzunehmen.
+Der Regierungsrat ist ermächtigt, für das im Überbauungsplan Nr. 12’044 des Hochbau- und Planungsamtes, Hauptabteilung Planung, vom 22. Mai 1996 mit «Gehrhalde» bezeichnete Areal die geltenden
+speziellen Bauvorschriften für die Hänge beidseits des Bettingertälis / Auf dem Mühlestieg / Äusserer
+Hackberg / Verschiedene Strassen in diesen Gebieten (Nr. 117, GRB vom 9. Mai 1974) aufzuheben und
+die erforderliche Anpassung der Pläne Nr. 9’929 und Nr. 11’010 des Amtes für Kantons- und Stadtplanung (heute: Hochbau- und Planungsamt, Hauptabteilung Planung) vorzunehmen.
 
 Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum. 1)
 
@@ -3827,8 +3960,7 @@ Basel
 Steinentorstrasse / Klosterberg / altes Ganthaus
 GRB vom 9. Dezember 1998
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des
-Hochbautengesetzes vom 11. Mai 1939, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission und gestützt auf § 8 des Hochbautengesetzes vom 11. Mai 1939, beschliesst:
 Für das im Plan Nr. 12’282 des Hochbau- und Planungsamtes vom 14. Januar 1998 mit punktierten
 Linien markierte Gebiet gelten folgende spezielle Bauvorschriften:
 1.
@@ -3836,7 +3968,8 @@ Die maximal zulässige Gebäudehöhe wird auf 281,00 m ü. M. festgelegt.
 2.
 Das zuständige Departement ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern dadurch das Gesamtbild der Bebauung nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 1)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 1)
 
 1)
 
@@ -3856,7 +3989,8 @@ GRB vom 10. Mai 2000
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission für Raumplanungsfragen und
 gestützt auf § 8 des Hochbautengesetzes (HBG) vom 11. Mai 1939, beschliesst:
 Der Überbauungsplan Nr. 12‘249 des Hochbau- und Planungsamtes, Hauptabteilung Planung, vom
-25. Mai 1999 wird für verbindlich erklärt. Zum Überbauungsplan werden folgende ergänzende spezielle Bauvorschriften erlassen:
+25. Mai 1999 wird für verbindlich erklärt. Zum Überbauungsplan werden folgende ergänzende spezielle
+Bauvorschriften erlassen:
 1. Bereich A:
 a)
 b)
@@ -3889,8 +4023,8 @@ Bauten dürfen an Fussweglinien erstellt werden.
 Flachdachflächen sind extensiv zu begrünen.
 
 6. Bereich D:
-Die Fassaden am Platz «Im Singeisenhof» sowie der Platz selbst werden nach einem einheitlichen,
-durch den Gemeinderat Riehen zu beschliessenden Konzept gestaltet.
+Die Fassaden am Platz «Im Singeisenhof» sowie der Platz selbst werden nach einem einheitlichen, durch
+den Gemeinderat Riehen zu beschliessenden Konzept gestaltet.
 
 77
 
@@ -3899,7 +4033,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 7. Bereiche B - D sowie Bachgässchen:
-Es kann eine unterirdische Autoeinstellhalle mit 130 öffentlichen sowie 58 privaten Parkplätzen erstellt werden. Die Ein- und Ausfahrt erfolgt von und zu der Baselstrasse.
+Es kann eine unterirdische Autoeinstellhalle mit 130 öffentlichen sowie 58 privaten Parkplätzen erstellt
+werden. Die Ein- und Ausfahrt erfolgt von und zu der Baselstrasse.
 8.
 Die 15 private Parkplätze aufweisende Autoeinstellhalle im Bereich A ist an die unter Ziff. 7 genannte
 Autoeinstellhalle anzuschliessen.
@@ -3914,12 +4049,13 @@ Die Benützung der Gebäude zu gewerblichen Zwecken ist erlaubt.
 10. Bereiche A - E:
 Neubauten sind nach den Grundsätzen des behindertengerechten Bauens zu erstellen.
 11.
-Mit dem Baubegehren ist ein Umgebungsgestaltungs- und Bepflanzungsplan, der auch die Dachflächen beinhaltet, zur Genehmigung einzureichen; es sind überwiegend standortheimische Pflanzen vorzusehen.
+Mit dem Baubegehren ist ein Umgebungsgestaltungs- und Bepflanzungsplan, der auch die Dachflächen
+beinhaltet, zur Genehmigung einzureichen; es sind überwiegend standortheimische Pflanzen vorzusehen.
 12.
-Das zuständige Departement ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen,
-sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 1)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 1)
 
 1)
 
@@ -3951,10 +4087,10 @@ Grünzone liegenden Siedlungstrenngürtels zu entsprechen.
 Im Zusammenhang mit Ziff. 1 gilt im Weiteren, dass die vorhandenen Wege (bis zum Hellring) nicht
 für die Zwecke der Freizeitanlage ausgebaut werden dürfen.
 3.
-Das zuständige Departement ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen,
-sofern dadurch die Gesamtkonzeption in diesem Gebiet nicht beeinträchtigt wird.
+Das zuständige Departement ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption in diesem Gebiet nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 1)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 1)
 
 1)
 
@@ -3974,8 +4110,7 @@ GRB vom 17. Januar 2001
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Kommission für Raumplanungsfragen und
 gestützt auf § 101 des Bau- und Planungsgesetzes vom 17. November 1999 2), beschliesst:
 I.
-Die im Bau- und Strassenlinienplan Nr. 12’368 des Hochbau- und Planungsamtes vom 14. September 1998 rot eingezeichneten Bau- und Strassenlinien werden genehmigt und die gelb bezeichneten
-Bau- und Strassenlinien aufgehoben.
+Die im Bau- und Strassenlinienplan Nr. 12’368 des Hochbau- und Planungsamtes vom 14. September 1998 rot eingezeichneten Bau- und Strassenlinien werden genehmigt und die gelb bezeichneten Bauund Strassenlinien aufgehoben.
 II.
 1.
 
@@ -4089,7 +4224,8 @@ Flachdächer sind mit einer Extensivbegrünung zu versehen.
 Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan und
 von seinen Bauvorschriften zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 2)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 2)
 
 1) Ziff. 3.7: Titel neu: Baumschutzgesetz (BSchG).
 2)
@@ -4107,15 +4243,14 @@ Riehen
 Bäumlihofareal (Gebiet) / Aeussere Baselstrasse / Bäumlihofstrasse / KleinriehenPromenade
 Einwohnerratsbeschluss vom 24. Oktober 2001 1)
 
-Der Einwohnerrat der Gemeinde Riehen, auf Antrag des Gemeinderats und gestützt auf § 101 des
-Bau- und Planungsgesetzes vom 17. November 1999 2), beschliesst:
+Der Einwohnerrat der Gemeinde Riehen, auf Antrag des Gemeinderats und gestützt auf § 101 des Bauund Planungsgesetzes vom 17. November 1999 2), beschliesst:
 1.
 Der Plan Nr. 10’902 des Amts für Kantons- und Stadtplanung vom 15. April 1981, übertragen in den
 Plan Nr. 12’424 des Hochbau- und Planungsamts, Hauptabteilung Planung, vom 7. Juni 1999, wird
 aufgehoben.
 2.
-Der Plan Nr. 12’425 des Hochbau- und Planungsamts, Hauptabteilung Planung, vom 26. Mai 2000,
-wird für verbindlich erklärt.
+Der Plan Nr. 12’425 des Hochbau- und Planungsamts, Hauptabteilung Planung, vom 26. Mai 2000, wird
+für verbindlich erklärt.
 3.
 Für das im Plan Nr. 12’425 gekennzeichnete Gebiet werden folgende Bauvorschriften erlassen:
 a)
@@ -4177,9 +4312,9 @@ Areal des Diakonats Bethesda an der Ecke Gellertstrasse / Hardrain
 GRB vom 5. Dezember 2001
 
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrats bzw. seiner Kommission für
-Bau- und Raumplanungsfragen und gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
-vom 17. November 1999 1) sowie auf § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt vom
-13. März 1991 2), beschliesst:
+Bau- und Raumplanungsfragen und gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes vom
+17. November 1999 1) sowie auf § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt vom 13. März
+1991 2), beschliesst:
 I.
 Der Zonenänderungsplan Nr. 12’479 B des Hochbau- und Planungsamtes vom 13. Januar 2000 (Revisionsdatum 2. März 2000) wird verbindlich erklärt.
 II.
@@ -4195,7 +4330,8 @@ Die Bauten sind mit Flachdächern zu versehen.
 Das zuständige Departement kann ausnahmsweise Abweichungen von diesen Bauvorschriften
 zulassen, sofern die Gesamtkonzeption des Bebauungsplans nicht beeinträchtigt wird.
 III.
-Die im Bau- und Strassenlinienplan Nr. 12’480 des Hochbau- und Planungsamtes vom 13. Januar 2000 rot eingezeichneten Baulinien werden genehmigt und die gelb gezeichneten Baulinien aufgehoben.
+Die im Bau- und Strassenlinienplan Nr. 12’480 des Hochbau- und Planungsamtes vom 13. Januar 2000
+rot eingezeichneten Baulinien werden genehmigt und die gelb gezeichneten Baulinien aufgehoben.
 IV.
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
 
@@ -4219,8 +4355,7 @@ Riehen
 «Hupfer-Areal» / Rüchligweg
 Einwohnerratsbeschluss vom 24. April 2002 1)
 
-Der Einwohnerrat der Gemeinde Riehen, auf Antrag des Gemeinderats und gestützt auf § 101 des
-Bau- und Planungsgesetzes vom 17. November 19992), beschliesst:
+Der Einwohnerrat der Gemeinde Riehen, auf Antrag des Gemeinderats und gestützt auf § 101 des Bauund Planungsgesetzes vom 17. November 19992), beschliesst:
 1.
 Der Bebauungsplan Nr. 11.2839/01 vom 14. Mai 2001 betreffend das «Hupfer-Areal» am Rüchligweg
 in Riehen wird genehmigt und für verbindlich erklärt.
@@ -4283,8 +4418,7 @@ GRB vom 12. Juni 2002
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrates und gestützt auf die §§ 101
 und 105 des Bau- und Planungsgesetzes vom 17. November 1999 1) sowie auf § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 2), beschliesst:
 I.
-Für das im Bebauungsplan Nr. 12’655 des Hochbau- und Planungsamtes vom 25. September 2001
-bezeichnete Gebiet gelten die folgenden Vorschriften:
+Für das im Bebauungsplan Nr. 12’655 des Hochbau- und Planungsamtes vom 25. September 2001 bezeichnete Gebiet gelten die folgenden Vorschriften:
 1.
 Das Mass der baulichen Nutzung (Bruttogeschossfläche) darf auf dem gesamten Areal (Flächen A, B und C) nicht mehr betragen, als bei einer zonengemässen Überbauung. Die Freiflächenziffer von 50 % hinter der Baulinie ist übers Ganze einzuhalten.
 2.
@@ -4305,12 +4439,12 @@ dürfen konzentriert auf Fläche A angelegt werden.
 Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan mit
 seinen Vorschriften zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 II.
-Dem Geviert Falkensteiner-, Dornacher-, Gilgenberger- und Arlesheimerstrasse gemäss Plan
-Nr. 12’656 des Hochbau- und Planungsamtes vom 25. September 2001 werden im Planungsperimeter
-die Lärmempfindlichkeitsstufe II beziehungsweise III gemäss Lärmschutzverordnung (LSV) vom
-15. Dezember 1986 zugeordnet.
+Dem Geviert Falkensteiner-, Dornacher-, Gilgenberger- und Arlesheimerstrasse gemäss Plan Nr. 12’656
+des Hochbau- und Planungsamtes vom 25. September 2001 werden im Planungsperimeter die Lärmempfindlichkeitsstufe II beziehungsweise III gemäss Lärmschutzverordnung (LSV) vom 15. Dezember
+1986 zugeordnet.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 3)
 
 1)
 
@@ -4336,8 +4470,7 @@ Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Bau- und Raumplanungsk
 gestützt auf § 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), beschliesst:
 1.
 Der Bebauungsplan Nr. 12’730 des Hochbau- und Planungsamtes vom 11. Februar 2002 basierend auf
-dem Richtplan Stadtentwicklung Äusseres St. Johann vom 23. März 1999, wird genehmigt und für
-verbindlich erklärt.
+dem Richtplan Stadtentwicklung Äusseres St. Johann vom 23. März 1999, wird genehmigt und für verbindlich erklärt.
 2.
 Für die Bereiche A, B, C und D werden folgende Vorschriften erlassen:
 2.1 Bereich A
@@ -4494,11 +4627,14 @@ Für Lastenzüge ist eine Wendefläche gemäss den einschlägigen Normen – im 
 kreuzweise schraffiert – jederzeit freizuhalten. Dies ist als Dienstbarkeit, die ohne Zustimmung des zuständigen Departements nicht gelöscht werden darf, im Grundbuch einzutragen.
 
 2.5 Für die Bereiche A bis D gilt:
-Flachdächer über erdgeschossigen Bauten müssen mit einer genügend starken Substratschicht versehen werden, damit standortheimische Stauden und Sträucher gepflanzt werden können; auch über Einstellhallen müssen vereinzelt Bäume gepflanzt werden können.
+Flachdächer über erdgeschossigen Bauten müssen mit einer genügend starken Substratschicht versehen
+werden, damit standortheimische Stauden und Sträucher gepflanzt werden können; auch über Einstellhallen müssen vereinzelt Bäume gepflanzt werden können.
 3. Ausnahmen:
-Das zuständige Departement kann ausnahmsweise Abweichungen von diesem Bebauungsplan zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen von diesem Bebauungsplan zulassen,
+sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 4)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 4)
 
 4)
 
@@ -4556,24 +4692,25 @@ SG 730.100.
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-730.150
-
 h)
 
-Für den Schutz der Aussicht auf den Tüllingerhügel hat innerhalb des Bebauungsplanperimeters der Abstand zwischen den Gebäuden entlang der Rudolf Wackernagel-Strasse mindestens 9 m zu betragen. Eine vertikale Aufzugsanlage von maximal 3 m × 3 m Grund- fläche ist von
-dieser Regelung ausgeschlossen.
 i)
-Die maximale Ausdehnung der Dachgeschosse in den Baufeldern A, B und C an der Rudolf Wackernagel-Strasse ist auf 12 m × 16 m beschränkt.
 j)
+k)
+l)
+m)
+
+730.150
+
+Für den Schutz der Aussicht auf den Tüllingerhügel hat innerhalb des Bebauungsplanperimeters der Abstand zwischen den Gebäuden entlang der Rudolf Wackernagel-Strasse
+mindestens 9 m zu betragen. Eine vertikale Aufzugsanlage von maximal 3 m × 3 m Grundfläche ist von dieser Regelung ausgeschlossen.
+Die maximale Ausdehnung der Dachgeschosse in den Baufeldern A, B und C an der Rudolf Wackernagel-Strasse ist auf 12 m × 16 m beschränkt.
 Einfriedungen entlang der Rudolf Wackernagel-Strasse dürfen die Höhe von 1,2 m nicht
 überschreiten.
-k)
 Alle Baukörper gleicher Nutzung sind aus dem gleichen Material zu erstellen und mit einer
 einheitlichen Farboberfläche zu versehen.
-l)
 Die Dachform ist frei und hat bei allen Gebäudeteilen mit gleicher Nutzung identisch zu
 sein. Die maximalen Firsthöhen sind im Bebauungsplan definiert.
-m)
 Der Gemeinderat Riehen wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption der Bebauung und die Aussicht auf den
 Tüllinger Hügel nicht beeinträchtigt werden.
 
@@ -4594,23 +4731,22 @@ Basel
 Liegenschaft Dufourstrasse 36 (Ecke Dufourstrasse / Brunngässlein)
 RRB vom 31. August 2004
 
-Der Regierungsrat des Kantons Basel-Stadt beschliesst, gestützt auf die §§ 96, 97, 98, 101, und 106
-des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1):
+Der Regierungsrat des Kantons Basel-Stadt beschliesst, gestützt auf die §§ 96, 97, 98, 101, und 106 des
+Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1):
 I. Bebauungsplan
 1.
 Der Bebauungsplan Nr. 13’010 des Hochbau- und Planungsamtes vom 18. November 2003 wird festgesetzt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1
-Auf der bezeichneten Liegenschaft darf ein Gebäude innerhalb der dargestellten Baukuben und den
-eingetragenen Gebäudehöhen realisiert werden.
+Auf der bezeichneten Liegenschaft darf ein Gebäude innerhalb der dargestellten Baukuben und den eingetragenen Gebäudehöhen realisiert werden.
 2.2
 Die maximal zulässige Bruttogeschossfläche beträgt 7’200 m2.
 2.3
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern das Gesamtkonzept nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+das Gesamtkonzept nicht beeinträchtigt wird.
 II. Linienänderung
-Der Nutzungsplan / Linien- und Erschliessungsplan des Tiefbauamtes Nr. 5590 für die Bau- und
-Strassenlinienänderung Brunngässlein/Dufourstrasse wird genehmigt.
+Der Nutzungsplan / Linien- und Erschliessungsplan des Tiefbauamtes Nr. 5590 für die Bau- und Strassenlinienänderung Brunngässlein/Dufourstrasse wird genehmigt.
 
 Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er wird sofort wirksam. 2)
 
@@ -4634,9 +4770,9 @@ Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag Nr. 
 Nr. 9373 vom 18. August 2004, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG)
 vom 17. November 1999 1), beschliesst:
 I. Zonenänderung
-Die im Zonenänderungsplan Nr. 12’829 des Hochbau- und Planungsamtes vom 18. Dezember 2002
-mit seitherigen Revisionen vom 5. September 2003 und vom 9. August 2004 eingezeichneten Zonen
-werden festgesetzt.
+Die im Zonenänderungsplan Nr. 12’829 des Hochbau- und Planungsamtes vom 18. Dezember 2002 mit
+seitherigen Revisionen vom 5. September 2003 und vom 9. August 2004 eingezeichneten Zonen werden
+festgesetzt.
 II. Bebauungsplan
 1.
 Der Bebauungsplan Nr. 12’830 des Hochbau- und Planungsamtes vom 18. Dezember 2002 mit seitherigen Revisionen vom 5. September 2003 und vom 9. August 2004 wird festgesetzt.
@@ -4650,7 +4786,8 @@ Die Lichthöfe (Kote 279,0 m ü. M.) sind als Freiflächen zu gestalten und zu b
 Abweichungen sind nur zulässig, solange die im Bebauungsplan dargestellten Formen in ihren Grundzügen gewahrt bleiben und dadurch keine weitergehende Beeinträchtigung auf den Nachbarparzellen
 entsteht.
 2.4
-Im doppelt umrandeten Bereich des Baufeldes F (Hochhaus) beträgt die zulässige Bruttogeschossfläche 11’500 m2 (BGF gemäss § 8 BPG ab Kote 279,0 m ü. M.).
+Im doppelt umrandeten Bereich des Baufeldes F (Hochhaus) beträgt die zulässige Bruttogeschossfläche
+11’500 m2 (BGF gemäss § 8 BPG ab Kote 279,0 m ü. M.).
 
 1
 
@@ -4663,26 +4800,28 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 2.5
-Im senkrecht schraffierten Bereich des Baufeldes F ist ab Strassenebene eine Durchfahrtshöhe von
-min. 4,5 Metern freizuhalten.
+Im senkrecht schraffierten Bereich des Baufeldes F ist ab Strassenebene eine Durchfahrtshöhe von min.
+4,5 Metern freizuhalten.
 2.6
-Die Fläche G ist für Strassenbauten des Nationalstrassennetzes, teilweise auch für ein fünftes Gleistrassee der SBB, freizuhalten. Sie darf nicht überbaut werden und ist als eine der Öffentlichkeit zugängliche Grünanlage zu gestalten:
+Die Fläche G ist für Strassenbauten des Nationalstrassennetzes, teilweise auch für ein fünftes Gleistrassee der SBB, freizuhalten. Sie darf nicht überbaut werden und ist als eine der Öffentlichkeit zugängliche
+Grünanlage zu gestalten:
 solange die Fläche nicht von der Nationalstrasse beansprucht wird,
 bei und nach Realisierung des Nationalstrassenabschnitts derjenige Teil, der nicht von der Nationalstrasse beansprucht wird,
 bei einem definitiven Verzicht auf eine Nationalstrasse in diesem Bereich.
-Anlässlich der Beanspruchung der Fläche G ist ein der Realisierung der vorliegenden Grünanlage entsprechender Ersatzaufwand zur Errichtung und Verbesserung einer anderen öffentlichen Grünanlage
-zu leisten.
+Anlässlich der Beanspruchung der Fläche G ist ein der Realisierung der vorliegenden Grünanlage entsprechender Ersatzaufwand zur Errichtung und Verbesserung einer anderen öffentlichen Grünanlage zu
+leisten.
 2.7
 Die nach diesem Plane erstellten Bauten sind durch eine neue, südlich der Baufelder liegende Strasse
-zu erschliessen. Diese ist durchgehend zu realisieren, sobald auf einem der Baufelder C, D, E oder F
-ein Neubau errichtet wird. Die bei der Erstellung der Strasse zur Allmend fallenden privaten Landflächen werden an den Kanton abgetreten. Dieser erstellt die Strasse und übernimmt sie schliesslich und
-deren Unterhalt. Die Baukosten werden den durch die Strasse erschlossenen privaten Grundstücken
-belastet, können jedoch von der Mehrwertabgabe abgezogen werden.
+zu erschliessen. Diese ist durchgehend zu realisieren, sobald auf einem der Baufelder C, D, E oder F ein
+Neubau errichtet wird. Die bei der Erstellung der Strasse zur Allmend fallenden privaten Landflächen
+werden an den Kanton abgetreten. Dieser erstellt die Strasse und übernimmt sie schliesslich und deren
+Unterhalt. Die Baukosten werden den durch die Strasse erschlossenen privaten Grundstücken belastet,
+können jedoch von der Mehrwertabgabe abgezogen werden.
 2.8
 Die Werkleitungserschliessung muss von der Grosspeterstrasse her erfolgen.
 2.9
-Die öffentliche Fussgänger-, Velo- und Mofaverbindung St. Alban-Ring/Hexenweglein ist dauernd
-aufrecht zu erhalten. Bei Realisierung der geplanten Nationalstrasse ist sie auf die Erschliessungsstrasse zu verlegen. Der hierzu erforderliche Raumbedarf ist sicherzustellen.
+Die öffentliche Fussgänger-, Velo- und Mofaverbindung St. Alban-Ring/Hexenweglein ist dauernd aufrecht zu erhalten. Bei Realisierung der geplanten Nationalstrasse ist sie auf die Erschliessungsstrasse zu
+verlegen. Der hierzu erforderliche Raumbedarf ist sicherzustellen.
 2.10
 Alle neuen Parkplätze sind unterirdisch anzuordnen und über die neue Strasse zu erschliessen.
 2.11
@@ -4690,7 +4829,8 @@ Bestehende Bäume, die gefällt werden müssen, sind durch Neupflanzungen zu ers
 2.12
 Im Geltungsbereich der Zone 5 wird der Wohnanteil «alle Geschosse Arbeitsflächen» festgesetzt.
 2.13
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+die Gesamtkonzeption nicht beeinträchtigt wird.
 
 94
 
@@ -4717,10 +4857,11 @@ Basel
 St. Jakobs-Turm und Stadion-Garage / Birsstrasse / St. Jakobs-Strasse / Stadion
 GRB vom 8. Dezember 2004
 
-Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag Nr. 9384 vom
-21. September 2004 des Regierungsrates und den Bericht Nr. 9401 vom 3. November 2004 seiner
-Bau- und Raumplanungskommission, gestützt auf § 101 des Bau- und Planungsgesetzes vom
-17. November 1999 1) und auf Art. 5 Abs. 3 der eidgenössischen Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 1988 2), beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag Nr. 9384 vom 21. September 2004 des Regierungsrates und den Bericht Nr. 9401 vom 3. November 2004 seiner Bau- und
+Raumplanungskommission, gestützt auf § 101 des Bau- und Planungsgesetzes vom 17. November 1999
+1)
+und auf Art. 5 Abs. 3 der eidgenössischen Verordnung über die Umweltverträglichkeitsprüfung vom
+19. Oktober 1988 2), beschliesst:
 I. Zonenänderung
 Die im Zonenänderungsplan Nr. 13’015 des Hochbau- und Planungsamtes, Hauptabteilung Planung,
 vom 25. November 2003 (in der Fassung vom 27. Januar 2004) eingezeichneten Zonen werden festgesetzt.
@@ -4731,12 +4872,12 @@ Der Bebauungsplan Nr. 12’964 des Hochbau- und Planungsamtes, Hauptabteilung Pl
 2.
 Zum Bebauungsplan werden folgende Bauvorschriften erlassen:
 2.1
-Bestandteil des Bebauungsplans bilden namentlich die dargestellten Mantellinien der Baubereiche A,
-B und C sowie die Höhenkoten und die folgenden Bruttogeschossflächen (BGF) bzw. Nettoladenflächen (NLF).
+Bestandteil des Bebauungsplans bilden namentlich die dargestellten Mantellinien der Baubereiche A, B
+und C sowie die Höhenkoten und die folgenden Bruttogeschossflächen (BGF) bzw. Nettoladenflächen
+(NLF).
 2.2
-Im Baubereich A und B darf ein Gebäude mit höchstens 25’000 m2 BGF für Dienstleistungs- und
-Wohnnutzung mit maximal 20 Vollgeschossen und einer maximalen Gebäudehöhe von 85 m (inkl.
-sämtlicher Dachaufbauten) erstellt werden.
+Im Baubereich A und B darf ein Gebäude mit höchstens 25’000 m2 BGF für Dienstleistungs- und Wohnnutzung mit maximal 20 Vollgeschossen und einer maximalen Gebäudehöhe von 85 m (inkl. sämtlicher
+Dachaufbauten) erstellt werden.
 2.3
 Im Baubereich B darf ein Gebäudeteil ab 8,50 m, vom bestehenden Terrain gemessen, gemäss Ansicht
 Ost des Bebauungsplans Nr. 12’964 ausserhalb der Parzellengrenze erstellt werden.
@@ -4756,7 +4897,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 2.5
-Im Baubereich D darf eine begehbare Plattform als gedeckte Fläche für mobile LiveÜbertragungsanlagen und einer maximalen Gebäudehöhe von 6,50 m erstellt werden.
+Im Baubereich D darf eine begehbare Plattform als gedeckte Fläche für mobile Live-Übertragungsanlagen und einer maximalen Gebäudehöhe von 6,50 m erstellt werden.
 2.6
 Innerhalb des Planungsperimeters dürfen höchstens 6’500 m2 NLF Verkaufs- und Ausstellungsflächen
 erstellt und über das Erdgeschossniveau erschlossen werden.
@@ -4785,13 +4926,13 @@ Basel
 Areal S. Karger AG / Allschwilerstrasse / Friedrichstrasse
 GRB vom 20. Januar 2005
 
-Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 9356 vom 6. Juli 2004 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 9419
-vom 1. Dezember 2004, gestützt auf die §§ 101, 105 und 111 des Bau- und Planungsgesetzes vom
-17. November 1999 1), beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+9356 vom 6. Juli 2004 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 9419 vom 1.
+Dezember 2004, gestützt auf die §§ 101, 105 und 111 des Bau- und Planungsgesetzes vom 17. November 1999 1), beschliesst:
 I. Bebauungsplan
 1.
-Der Bebauungsplan Nr. 13’025 des Hochbau- und Planungsamts vom 29. Januar 2004 wird verbindlich erklärt.
+Der Bebauungsplan Nr. 13’025 des Hochbau- und Planungsamts vom 29. Januar 2004 wird verbindlich
+erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 a)
@@ -4810,10 +4951,12 @@ Die Vorschriften gemäss § 52 Abs. 1 - 3 des Bau- und Planungsgesetzes gelten s
 f)
 Innerhalb des Bebauungsplans darf auf einen Wohnanteil verzichtet werden.
 3.
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 II.
 III. Publikation und Referendum
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 2)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 2)
 
 1) SG 730.100.
 2)
@@ -4838,12 +4981,12 @@ Der Bebauungsplan Nr. 13’097 des Hochbau- und Planungsamtes vom 20. Dezember 2
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1
-Auf der bezeichneten Liegenschaft darf ein Gebäude innerhalb der dargestellten Baukuben und den
-eingetragenen Gebäudehöhen und Geschosszahlen erstellt werden.
+Auf der bezeichneten Liegenschaft darf ein Gebäude innerhalb der dargestellten Baukuben und den eingetragenen Gebäudehöhen und Geschosszahlen erstellt werden.
 2.2
 Die maximal zulässige Bruttogeschossfläche beträgt 5’500 m2.
 2.3
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern das Gesamtkonzept nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+das Gesamtkonzept nicht beeinträchtigt wird.
 II.
 Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren 2) und den betroffenen Grundeigentümerinnen und Grundeigentümern zuzustellen.
 
@@ -4874,19 +5017,20 @@ Der Bebauungsplan Nr. 12‘944 des Hochbau- und Planungsamtes vom 11. November 2
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1 Bauliche Nutzung 4)
-Innerhalb der Baufelder A - J dürfen Nutzungen mit einer BGF von maximal 217‘000 m2, davon maximal 30‘000 m2 BGF für Verkaufsnutzungen, mindestens 115‘000 m2 BGF für Wohnen, 64‘000 m2
-BGF für Dienstleistungs- und Gewerbenutzungen sowie 8‘000 m2 BGF für Schulraum angeordnet
-werden.
-Zusätzlich sind auf Grundstücken, die entweder schon im Besitz des Kantons sind oder von diesem
-resp. der Einwohnergemeinde Basel erworben werden sollen, Bauten für Dienstleistungsnutzungen mit
-einer BGF von maximal 21‘600 m2 sowie diverse kleinere, bei der Gestaltung der öffentlichen Räume
-zu berücksichtigende Baubereiche mit Verkaufs- und Verpflegungsnutzung zulässig.
+Innerhalb der Baufelder A - J dürfen Nutzungen mit einer BGF von maximal 217‘000 m2, davon maximal 30‘000 m2 BGF für Verkaufsnutzungen, mindestens 115‘000 m2 BGF für Wohnen, 64‘000 m2 BGF
+für Dienstleistungs- und Gewerbenutzungen sowie 8‘000 m2 BGF für Schulraum angeordnet werden.
+Zusätzlich sind auf Grundstücken, die entweder schon im Besitz des Kantons sind oder von diesem resp.
+der Einwohnergemeinde Basel erworben werden sollen, Bauten für Dienstleistungsnutzungen mit einer
+BGF von maximal 21‘600 m2 sowie diverse kleinere, bei der Gestaltung der öffentlichen Räume zu
+berücksichtigende Baubereiche mit Verkaufs- und Verpflegungsnutzung zulässig.
 Pflichtbaulinie
-Überall, wo Baufelder an Allmend anstossen, muss entlang der Baulinie eine geschlossene Randbebauung erstellt werden. Nur in den Baubereichen B2, E5, F1, G1, H2, I2 sowie J2 sind Bauwiche mit
-einer Breite von 6 m zulässig, welche einseitig bis maximal 12 m verbreitert werden dürfen.
+Überall, wo Baufelder an Allmend anstossen, muss entlang der Baulinie eine geschlossene Randbebauung erstellt werden. Nur in den Baubereichen B2, E5, F1, G1, H2, I2 sowie J2 sind Bauwiche mit einer
+Breite von 6 m zulässig, welche einseitig bis maximal 12 m verbreitert werden dürfen.
 Dachgeschosse
 Zusätzlich zu den Vollgeschossen dürfen keine Dachgeschosse erstellt werden.
-
+Freiflächenberechnung
+Der an die Baufelder angrenzende Vorgartenbereich wird bei der Berechnung des Freiflächenanteils
+angerechnet.
 1) SG 730.100.
 2)
 
@@ -4903,40 +5047,33 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-Freiflächenberechnung
-Der an die Baufelder angrenzende Vorgartenbereich wird bei der Berechnung des Freiflächenanteils
-angerechnet.
 Vorgarten
-Die Vorgartenbereiche der Baufelder E, F und G sowie H, I und J müssen nicht begrünt werden, sofern die jeweiligen Freiflächen zu zwei Drittel als Garten oder Grünfläche angelegt werden. Unter dieser Voraussetzung sind gedeckte Abstellplätze für Velos, Motorfahrräder und Kinderfahrzeuge sowie
-Unterflurcontainer zulässig. Die Vorgartenbereiche der Baufelder A, B und D sollen nicht begrünt
-werden, sind jedoch mit der Gestaltung des öffentlichen Raumes abzustimmen.
+Die Vorgartenbereiche der Baufelder E, F und G sowie H, I und J müssen nicht begrünt werden, sofern
+die jeweiligen Freiflächen zu zwei Drittel als Garten oder Grünfläche angelegt werden. Unter dieser
+Voraussetzung sind gedeckte Abstellplätze für Velos, Motorfahrräder und Kinderfahrzeuge sowie Unterflurcontainer zulässig. Die Vorgartenbereiche der Baufelder A, B und D sollen nicht begrünt werden,
+sind jedoch mit der Gestaltung des öffentlichen Raumes abzustimmen.
 2.2 Baufelder A, H, I, J
 Nutzungsart und -mass
-In den Baufeldern A, H, I und J sind insgesamt maximal 81‘500 m2 BGF zulässig. Davon müssen
-mindestens 39‘000 m2 BGF für Wohnen verwendet werden. Innerhalb der Baufelder H, I und J muss
-ein Freiflächenanteil von 50 % eingehalten werden. Dieser darf in einzelnen Baufeldern unterschritten
-werden, sofern er innerhalb dieser Baufelder insgesamt eingehalten wird.
+In den Baufeldern A, H, I und J sind insgesamt maximal 81‘500 m2 BGF zulässig. Davon müssen mindestens 39‘000 m2 BGF für Wohnen verwendet werden. Innerhalb der Baufelder H, I und J muss ein
+Freiflächenanteil von 50 % eingehalten werden. Dieser darf in einzelnen Baufeldern unterschritten werden, sofern er innerhalb dieser Baufelder insgesamt eingehalten wird.
 2.2.1 Baufeld A
 Gebäudevolumen
-Im Baubereich A1 sind Bauten mit maximal 5 Vollgeschossen und einer zwingend einzuhaltenden
-Gebäudehöhe von 16 m zu erstellen. Im Baubereich A2 sind Bauten mit 6 Vollgeschossen und 22 m
-Gebäudehöhe zulässig. Im Baubereich A3 sind Bauten mit 7 Vollgeschossen und 25 m Gebäudehöhe,
-im Baubereich A4 Bauten mit 8 Vollgeschossen und 28 m Gebäudehöhe zulässig. Im Bereich A5 darf
-bis zur gleichen Gebäudehöhe wie in Baubereich A4 ein über die Allmend auskragender Gebäudeteil
-angeordnet werden, wobei ein Lichtraumprofil von mindestens 5 m über der Allmend einzuhalten ist.
+Im Baubereich A1 sind Bauten mit maximal 5 Vollgeschossen und einer zwingend einzuhaltenden Gebäudehöhe von 16 m zu erstellen. Im Baubereich A2 sind Bauten mit 6 Vollgeschossen und 22 m Gebäudehöhe zulässig. Im Baubereich A3 sind Bauten mit 7 Vollgeschossen und 25 m Gebäudehöhe, im
+Baubereich A4 Bauten mit 8 Vollgeschossen und 28 m Gebäudehöhe zulässig. Im Bereich A5 darf bis
+zur gleichen Gebäudehöhe wie in Baubereich A4 ein über die Allmend auskragender Gebäudeteil angeordnet werden, wobei ein Lichtraumprofil von mindestens 5 m über der Allmend einzuhalten ist.
 Abweichungen
-Von diesen Bestimmungen zur Volumenanordnung kann nur dann abgewichen werden, wenn ohne
-Nutzungserhöhung mittels eines Varianzverfahrens vorgängig die entsprechende Zustimmung des Regierungsrates eingeholt wurde.
+Von diesen Bestimmungen zur Volumenanordnung kann nur dann abgewichen werden, wenn ohne Nutzungserhöhung mittels eines Varianzverfahrens vorgängig die entsprechende Zustimmung des Regierungsrates eingeholt wurde.
 Nutzungsverteilung
 Grossflächige Verkaufsnutzungen mit mehr als 1‘200 m2 BGF dürfen nur im Baufeld A angeordnet
 werden.
 2.2.2 Baufeld H 5)
 Gebäudevolumen
-Im Baubereich H1 sind Bauten mit maximal 5 Vollgeschossen und einer Gebäudehöhe von mindestens 16 m bis maximal 18 m zu erstellen. Im Baubereich H2 sind Bauten mit 6 Vollgeschossen und
-19 m Gebäudehöhe, im Baubereich H3 Bauten mit 5 Vollgeschossen und 16 m Gebäudehöhe zulässig.
-Im Baubereich H4 sind bauten bis zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der
-übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich H5 das Erdgeschoss des Baubereichs
-H1 mit maximal 5 m Gebäudehöhe vergrössert werden.
+Im Baubereich H1 sind Bauten mit maximal 5 Vollgeschossen und einer Gebäudehöhe von mindestens
+16 m bis maximal 18 m zu erstellen. Im Baubereich H2 sind Bauten mit 6 Vollgeschossen und 19 m
+Gebäudehöhe, im Baubereich H3 Bauten mit 5 Vollgeschossen und 16 m Gebäudehöhe zulässig. Im
+Baubereich H4 sind bauten bis zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich H5 das Erdgeschoss des Baubereichs H1
+mit maximal 5 m Gebäudehöhe vergrössert werden.
+
 5)
 
 Ziff. 2.2.2. in der Fassung des GRB vom 22. 10. 2014 (wirksam seit 7. 12. 2014; Geschäftsnr. 14.0452).
@@ -4948,29 +5085,31 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Nutzungsverteilung
-Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2
-BGF dürfen nur in den Baubereichen H1 und H5 angeordnet werden. Dabei dürfen keine störenden
-Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
+Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2 BGF
+dürfen nur in den Baubereichen H1 und H5 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
 2.2.3 Baufeld I 6)
 Gebäudevolumen
 Im Baubereich I1 sind Bauten mit maximal 5 Vollgeschossen und einer Gebäudehöhe von mindestens
 16 m bis maximal 18 m zu erstellen. Im Baubereich I2 sind Bauten mit 5 Vollgeschossen und 16 m
 Gebäudehöhe, im Baubereich I3 Bauten mit 4 Vollgeschossen und 13 m Gebäudehöhe zulässig. Im
-Baubereich I4 sind bauten bis zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich I5 das Erdgeschoss des Baubereichs I1
-mit maximal 5 m Gebäudehöhe vergrössert werden.
-Innerhalb des Baubereichs I1 kann das bestehende Gebäude (Silo-Gebäude der damaligen BLG; erstellt 1912 vom Architekten R. Sandreuter) erhalten werden, sofern die Erfordernisse des Lärmschutzes gemäss Ziff. 2.9 eingehalten werden.
+Baubereich I4 sind bauten bis zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der übrigen
+Vorschriften des BPG zulässig. Ebenso darf im Bereich I5 das Erdgeschoss des Baubereichs I1 mit
+maximal 5 m Gebäudehöhe vergrössert werden.
+Innerhalb des Baubereichs I1 kann das bestehende Gebäude (Silo-Gebäude der damaligen BLG; erstellt
+1912 vom Architekten R. Sandreuter) erhalten werden, sofern die Erfordernisse des Lärmschutzes gemäss Ziff. 2.9 eingehalten werden.
 Nutzungsverteilung
-Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2
-BGF dürfen nur in den Baubereichen I1 und I5 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
+Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2 BGF
+dürfen nur in den Baubereichen I1 und I5 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
 2.2.4 Baufeld J 7)
 Gebäudevolumen
 Im Baubereich J1 sind Bauten mit maximal 5 Vollgeschossen und einer Gebäudehöhe von mindestens
 16 m bis maximal 18 m zu erstellen. Im Baubereich J2 sind Bauten mit 4 Vollgeschossen und 13 m
 Gebäudehöhe zulässig. Im Baubereich J3 sind Bauten bis zu 3 Vollgeschossen und 10 m Gebäudehöhe
-unter Einhaltung der übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
+unter Einhaltung der übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich J4 das Erdgeschoss
+des Baubereichs J1 mit maximal 5 m Gebäudehöhe vergrössert werden.
 Nutzungsverteilung
-Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2
-BGF dürfen nur in den Baubereichen J1 und J4 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
+Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2 BGF
+dürfen nur in den Baubereichen J1 und J4 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
 2.3 Baufeld B 8)
 Nutzungsart und -mass
 Im Baufeld B sind insgesamt maximal 33‘000 m2 BGF zulässig. Davon müssen mindestens 30‘000 m2
@@ -4992,32 +5131,30 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Gebäudevolumen
-Im Baubereich B1 sind Bauten mit 7 Vollgeschossen und 25 m Gebäudehöhe, im Baubereich B2 Bauten mit 3 Vollgeschossen und 10 m Gebäudehöhe, in den Baubereichen B3 Bauten mit 6 Vollgeschossen und 21 m Gebäudehöhe zulässig. Im Bereich B4 sind Bauten bis zu 5 Vollgeschossen und 16 m
-Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG zulässig.
+Im Baubereich B1 sind Bauten mit 7 Vollgeschossen und 25 m Gebäudehöhe, im Baubereich B2 Bauten
+mit 3 Vollgeschossen und 10 m Gebäudehöhe, in den Baubereichen B3 Bauten mit 6 Vollgeschossen
+und 21 m Gebäudehöhe zulässig. Im Bereich B4 sind Bauten bis zu 5 Vollgeschossen und 16 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG zulässig.
 Nutzungsverteilung
 Quartierbezogene Verkaufsnutzungen bis 1‘200 m2 BGF dürfen nur in den Erdgeschossen entlang der
-Pflichtbaulinie angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in
-die angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
+Pflichtbaulinie angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die
+angrenzenden, den Wohnnutzungen dienende Bereiche gelangen.
 2.4 Baufeld C 9)
 Nutzungsart und -mass
 Im Baufeld C sind insgesamt maximal 16‘000 m² BGF zulässig.
 Gebäudevolumen
-Die Bereiche C1 und C3 enthalten Gebäude und Freiräume, die der Stadt- und Dorfbildschutzzone
-entsprechen. Der Bereich C3 darf im Rahmen einer zweckmässigen Nutzung als Pausenplatz mit
-Spielgeräten sowie gedeckten Veloabstellplätzen überbaut werden. Im Baubereich C2 sind Bauten mit
-6 Vollgeschossen und einer maximalen Gebäudehöhe von 21 m zulässig.
+Die Bereiche C1 und C3 enthalten Gebäude und Freiräume, die der Stadt- und Dorfbildschutzzone entsprechen. Der Bereich C3 darf im Rahmen einer zweckmässigen Nutzung als Pausenplatz mit Spielgeräten sowie gedeckten Veloabstellplätzen überbaut werden. Im Baubereich C2 sind Bauten mit 6 Vollgeschossen und einer maximalen Gebäudehöhe von 21 m zulässig.
 2.5. Baufeld D
 Nutzungsart und -mass
 Im Baufeld D sind insgesamt maximal 22‘400 m2 BGF zulässig. Davon müssen mindestens 5’000 m2
 BGF für Wohnen verwendet werden.
 Gebäudevolumen
-Im Baubereich D1 sind Bauten mit 5 Vollgeschossen und 20 m Gebäudehöhe, im Baubereich D2 Bauten mit 8 Vollgeschossen und 28 m Gebäudehöhe, im Baubereich D3 Bauten mit 3 Vollgeschossen
-und 11 m Gebäudehöhe zulässig.
+Im Baubereich D1 sind Bauten mit 5 Vollgeschossen und 20 m Gebäudehöhe, im Baubereich D2 Bauten
+mit 8 Vollgeschossen und 28 m Gebäudehöhe, im Baubereich D3 Bauten mit 3 Vollgeschossen und 11
+m Gebäudehöhe zulässig.
 2.6 Baufelder E, F, G
 Nutzungsart und -mass
 In den Baufeldern E, F und G sind insgesamt maximal 56‘100 m2 BGF zulässig. Davon müssen mindestens 41‘000 m2 BGF für Wohnen verwendet werden. Innerhalb der Baufelder E, F und G muss ein
-Freiflächenanteil von 50% eingehalten werden. Dieser darf in einzelnen Baufeldern unterschritten
-werden, sofern er innerhalb dieser Baufelder insgesamt eingehalten wird.
+Freiflächenanteil von 50% eingehalten werden. Dieser darf in einzelnen Baufeldern unterschritten werden, sofern er innerhalb dieser Baufelder insgesamt eingehalten wird.
 
 9)
 
@@ -5031,33 +5168,30 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 2.6.1 Baufeld E
 Gebäudevolumen
-In den Baubereichen E1 und E5 sind Bauten mit 6 Vollgeschossen und 21 m Gebäudehöhe, im Baubereich E2 Bauten mit 5 Vollgeschossen und 16 m Gebäudehöhe zulässig. Im Bereich E3 sind Bauten
-bis zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG
-zulässig. Ebenso darf im Bereich E4 das Erdgeschoss des Baubereichs E1 mit maximal 5 m Gebäudehöhe vergrössert werden.
+In den Baubereichen E1 und E5 sind Bauten mit 6 Vollgeschossen und 21 m Gebäudehöhe, im Baubereich E2 Bauten mit 5 Vollgeschossen und 16 m Gebäudehöhe zulässig. Im Bereich E3 sind Bauten bis
+zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich E4 das Erdgeschoss des Baubereichs E1 mit maximal 5 m Gebäudehöhe
+vergrössert werden.
 Nutzungsverteilung
-Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis
-1‘200 m2 BGF dürfen nur in den Baubereichen E1 und E4 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche
-gelangen.
+Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2 BGF
+dürfen nur in den Baubereichen E1 und E4 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche gelangen.
 Öffentlicher Durchgang
 Zwischen den Baufeldern E und F ist ein öffentlicher Durchgang vom Stadtterminal zum Stadtpark
 anzuordnen und durch eine Dienstbarkeit zu sichern, welche ohne Zustimmung der Baubewilligungsbehörde weder geändert noch aufgehoben werden darf.
 2.6.2 Baufeld F
 Gebäudevolumen
-Im Baubereich F1 sind Bauten mit 5 Vollgeschossen und 16 m Gebäudehöhe, im Baubereich F2 Bauten mit 4 Vollgeschossen und 13 m Gebäudehöhe, im Baubereich F3 Bauten mit 4 Vollgeschossen und
-15 m Gebäudehöhe erstellt werden. Im Bereich F4 sind Bauten bis zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich F5
-das Erdgeschoss des Baubereichs F3 mit maximal 5 m Gebäudehöhe vergrössert werden.
+Im Baubereich F1 sind Bauten mit 5 Vollgeschossen und 16 m Gebäudehöhe, im Baubereich F2 Bauten
+mit 4 Vollgeschossen und 13 m Gebäudehöhe, im Baubereich F3 Bauten mit 4 Vollgeschossen und 15 m
+Gebäudehöhe erstellt werden. Im Bereich F4 sind Bauten bis zu 4 Vollgeschossen und 13 m Gebäudehöhe unter Einhaltung der übrigen Vorschriften des BPG zulässig. Ebenso darf im Bereich F5 das Erdgeschoss des Baubereichs F3 mit maximal 5 m Gebäudehöhe vergrössert werden.
 Nutzungsverteilung
-Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis
-1‘200 m2 BGF dürfen nur in den Baubereichen F3 und F5 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche
-gelangen.
+Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2 BGF
+dürfen nur in den Baubereichen F3 und F5 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche gelangen.
 2.6.3 Baufeld G
 Gebäudevolumen
-Im Baubereich G1 sind Bauten mit 3 Vollgeschossen und 10 m Gebäudehöhe, im Baubereich G2 Bauten mit 8 Vollgeschossen und 28 m Gebäudehöhe zulässig. Im Bereich G3 darf das Erdgeschoss der
-angrenzenden Baubereiche mit maximal 5 m Gebäudehöhe vergrössert werden.
+Im Baubereich G1 sind Bauten mit 3 Vollgeschossen und 10 m Gebäudehöhe, im Baubereich G2 Bauten
+mit 8 Vollgeschossen und 28 m Gebäudehöhe zulässig. Im Bereich G3 darf das Erdgeschoss der angrenzenden Baubereiche mit maximal 5 m Gebäudehöhe vergrössert werden.
 Nutzungsverteilung
-Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis
-1‘200 m2 BGF dürfen nur in den Baubereichen G2 und G3 angeordnet werden. Dabei dürfen keine
-störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche gelangen.
+Dienstleistungs- und Gewerbenutzungen sowie quartierbezogene Verkaufsnutzungen bis 1‘200 m2 BGF
+dürfen nur in den Baubereichen G2 und G3 angeordnet werden. Dabei dürfen keine störenden Immissionen irgendwelcher Art in die angrenzenden, den Wohnnutzungen dienenden Bereiche gelangen.
 
 104
 
@@ -5069,24 +5203,26 @@ Spezielle Bauvorschriften / Bebauungspläne
 Nutzungsart und -mass
 Im Baufeld S sind insgesamt maximal 8‘000 m2 BGF für Schulraum zulässig.
 Gebäudevolumen
-Im Baubereich S1 sind Bauten mit 6 Vollgeschossen und 23 m Gebäudehöhe, im Baubereich S2 Bauten mit 5 Vollgeschossen und 18 m Gebäudehöhe und im Baubereich S3 Bauten mit 3 Vollgeschossen
-und 12 m Gebäudehöhe zulässig. Brüstungen und Fluchttreppen dürfen die maximal zulässigen Gebäudehöhen überschreiten. Im Baubereich S4 sind eingeschossige Bauten mit maximal 3.8 m Gebäudehöhe zulässig. Der Baubereich S5 darf im Rahmen einer zweckmässigen Nutzung als Pausenplatz mit Spielgeräten überbaut werden, zudem sind im Bereich der Turnhalle ein Notausgang und
-eine Treppenanlage mit Rollstuhlrampe zulässig.
+Im Baubereich S1 sind Bauten mit 6 Vollgeschossen und 23 m Gebäudehöhe, im Baubereich S2 Bauten
+mit 5 Vollgeschossen und 18 m Gebäudehöhe und im Baubereich S3 Bauten mit 3 Vollgeschossen und
+12 m Gebäudehöhe zulässig. Brüstungen und Fluchttreppen dürfen die maximal zulässigen Gebäudehöhen überschreiten. Im Baubereich S4 sind eingeschossige Bauten mit maximal 3.8 m Gebäudehöhe zulässig. Der Baubereich S5 darf im Rahmen einer zweckmässigen Nutzung als Pausenplatz mit Spielgeräten überbaut werden, zudem sind im Bereich der Turnhalle ein Notausgang und eine Treppenanlage
+mit Rollstuhlrampe zulässig.
 2.8 Baubereiche in öffentlichen Grün- und Freiräumen und im Nationalstrassenperimeter 11)
 In den Baubereichen K1 und N1 sind für die Öffentlichkeit zugängliche und den angrenzenden Freiund Grünräumen dienende Nutzungen zulässig. Im Bereich N1 darf ein Gebäude mit einer Höhe von
 6 m erstellt werden; diese darf an einer Stelle bis maximal 7.5 m überschritten werden. Im Bereich N3
-darf eine unterirdische Autoeinstellhalle erstellt werden. Im Baubereich N2 ist ein Gebäude mit 15
-Vollgeschossen und 56 m Gebäudehöhe sowie einer BGF von maximal 21‘600 m2 zulässig. Die hierfür benötigte ökologische Ersatz- und Ausgleichfläche ist in unmittelbarer Nähe zum Areal anzuordnen.
+darf eine unterirdische Autoeinstellhalle erstellt werden. Im Baubereich N2 ist ein Gebäude mit 15 Vollgeschossen und 56 m Gebäudehöhe sowie einer BGF von maximal 21‘600 m2 zulässig. Die hierfür
+benötigte ökologische Ersatz- und Ausgleichfläche ist in unmittelbarer Nähe zum Areal anzuordnen.
 2.9. Weitere Bestimmungen 12)
 Naturschutz
-Bei der Projektierung der Oberflächengestaltung ist in den Bereichen K und L (Grünzonen) dem Naturschutz bis zu einer Fläche von 3,5 ha Vorrang einzuräumen und eine entsprechende Schutzverordnung zu erlassen. Dabei sind 1,9 ha als zusammenhängendes, engeres Naturschutzgebiet und 1,6 ha als
-Naturschongebiet im Dienste der ökologischen Vernetzung und unter angemessener Berücksichtigung
-der Bedürfnisse der Bewohnerinnen und Bewohner der angrenzenden Wohnnutzung zu gestalten.
-Während das Naturschongebiet öffentlich begehbar sein soll, muss im Naturschutzgebiet durch gestalterische Massnahmen dafür gesorgt werden, dass die Schutzziele eingehalten werden können, was eine
-entsprechend starke Einschränkung der freien Begehbarkeit mit konzentrierter Wegführung bedingt.
+Bei der Projektierung der Oberflächengestaltung ist in den Bereichen K und L (Grünzonen) dem Naturschutz bis zu einer Fläche von 3,5 ha Vorrang einzuräumen und eine entsprechende Schutzverordnung
+zu erlassen. Dabei sind 1,9 ha als zusammenhängendes, engeres Naturschutzgebiet und 1,6 ha als Naturschongebiet im Dienste der ökologischen Vernetzung und unter angemessener Berücksichtigung der
+Bedürfnisse der Bewohnerinnen und Bewohner der angrenzenden Wohnnutzung zu gestalten. Während
+das Naturschongebiet öffentlich begehbar sein soll, muss im Naturschutzgebiet durch gestalterische
+Massnahmen dafür gesorgt werden, dass die Schutzziele eingehalten werden können, was eine entsprechend starke Einschränkung der freien Begehbarkeit mit konzentrierter Wegführung bedingt.
 Stadtentwässerung
-Überall, wo es technisch und wirtschaftlich möglich ist, sind Installationen für eine Grauwassernutzung vorzusehen. Ist dies nicht möglich, ist das anfallende Meteorwasser versickern zu lassen. Falls
-dies auf den Baufeldern nicht möglich ist, können dazu auch öffentliche vom Kanton bewilligte Teilflächen genutzt werden.
+Überall, wo es technisch und wirtschaftlich möglich ist, sind Installationen für eine Grauwassernutzung
+vorzusehen. Ist dies nicht möglich, ist das anfallende Meteorwasser versickern zu lassen. Falls dies auf
+den Baufeldern nicht möglich ist, können dazu auch öffentliche vom Kanton bewilligte Teilflächen genutzt werden.
 
 10)
 
@@ -5105,25 +5241,33 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 Energie
-Die Bauten haben den Zielwert Hz des Heizwärmebedarfs nach Norm SIA 380/1 «Thermische Energie im Hochbau» zu erfüllen. Einzelne Bauten dürfen diesen Wert überschreiten, wenn die Überschreitung durch andere Bauten kompensiert wird, die vorher oder mindestens gleichzeitig erstellt
-werden. Sofern die IWB das gesamte Areal zu marktgängigen Bedingungen an das Fernwärmenetz anschliesst, ist für eine andere Versorgung der Gebäude mit Wärme nachzuweisen, dass die
-CO2-Emissionen 60 % unter denjenigen liegen, die bei einer Bereitstellung der Wärme mit einer modernen Ölfeuerung entstehen würden.
+Die Bauten haben den Zielwert Hz des Heizwärmebedarfs nach Norm SIA 380/1 «Thermische Energie
+im Hochbau» zu erfüllen. Einzelne Bauten dürfen diesen Wert überschreiten, wenn die Überschreitung
+durch andere Bauten kompensiert wird, die vorher oder mindestens gleichzeitig erstellt werden. Sofern
+die IWB das gesamte Areal zu marktgängigen Bedingungen an das Fernwärmenetz anschliesst, ist für
+eine andere Versorgung der Gebäude mit Wärme nachzuweisen, dass die CO2-Emissionen 60 % unter
+denjenigen liegen, die bei einer Bereitstellung der Wärme mit einer modernen Ölfeuerung entstehen
+würden.
 Die Grenzwerte der Empfehlung SIA 380/4 «Elektrische Energie im Hochbau» sind einzuhalten.
-10 % der Bausubstanz (Bruttogeschossfläche) sind als weitergehende Pilot- und Demonstrationsprojekte im Sinne der 2‘000 Watt-Gesellschaft auszuführen. Darin inbegriffen ist die vom Kanton BaselStadt erstellte Bausubstanz (z.B. Schule) im Umfang von mindestens 8‘000 m2 BGF. Die energietechnisch-ökologischen Qualitäten der Pilotbauten werden zum Zeitpunkt der Planung bzw. Realisierung nach dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
+10 % der Bausubstanz (Bruttogeschossfläche) sind als weitergehende Pilot- und Demonstrationsprojekte
+im Sinne der 2‘000 Watt-Gesellschaft auszuführen. Darin inbegriffen ist die vom Kanton Basel-Stadt
+erstellte Bausubstanz (z.B. Schule) im Umfang von mindestens 8‘000 m2 BGF. Die energietechnischökologischen Qualitäten der Pilotbauten werden zum Zeitpunkt der Planung bzw. Realisierung nach
+dem dannzumal aktuellen Stand des Wissens, des technisch Machbaren und des wirtschaftlich Zumutbaren im Rahmen eines Zielvereinbarungsprozesses festgelegt.
 Lärmschutz
 Vor der Freigabe der Bauten in den Baubereichen F1, F2, F4 oder I2, I3, I4 müssen die zur Einhaltung
 der Planungswerte der Empfindlichkeitsstufe III erforderlichen Lärmschutzwände an den Nordtangentenbrücken ihre Wirkung vollumfänglich entfalten.
-Bei der etappenweisen Entwicklung der Baufelder in lärmbelasteten Gebieten ist dem Lärmschutz insofern zu genügen, als jeweils diejenigen Elemente des Lärmschutzriegels des nächsten Baufeldes
-zum Schutz der lärmempfindlichen Nutzungen gleichzeitig zu realisieren sind, welche die Einhaltung
-der Planungswerte der ES III gewährleisten.
+Bei der etappenweisen Entwicklung der Baufelder in lärmbelasteten Gebieten ist dem Lärmschutz insofern zu genügen, als jeweils diejenigen Elemente des Lärmschutzriegels des nächsten Baufeldes zum
+Schutz der lärmempfindlichen Nutzungen gleichzeitig zu realisieren sind, welche die Einhaltung der
+Planungswerte der ES III gewährleisten.
 Befristeter Grünflächentransfer zwecks Kompensation des baurechtsbelasteten Grünzonenbereichs
 Die Baubereiche J2 und J3 dürfen erst dann überbaut werden, wenn das Baurecht (Baurechtsparzelle
-Nr. 3118 in Sektion 7 des Grundbuchs Basel) an der Schwarzwaldallee aufgehoben ist und dieser Bereich einer grünzonenkonformen Nutzung zugeführt werden kann. Bis zur grünzonenkonformen Nutzung sind die Restflächen der Baubereiche J2 und J3 durch die Grundeigentümerin integral als Grünflächen anzulegen, welche den öffentlichen Zugang sichern. Diese Grünflächen sind als Schotterrasen
-oder in qualitativ vergleichbarer Art auszuführen; sie sind spätestens dann zu erstellen, wenn der Kanton die Gestaltung der angrenzenden Grünzonen realisiert. Der Unterhalt dieser Grünflächen wird
-durch den Kanton übernommen. Spätestens nach Ablauf der durch die heutigen Baurechte und Mietverträge belegten Grünzonenbereiche ist die grünzonenkonforme Nutzung in diesen Bereichen herzustellen.
+Nr. 3118 in Sektion 7 des Grundbuchs Basel) an der Schwarzwaldallee aufgehoben ist und dieser Bereich einer grünzonenkonformen Nutzung zugeführt werden kann. Bis zur grünzonenkonformen Nutzung sind die Restflächen der Baubereiche J2 und J3 durch die Grundeigentümerin integral als Grünflächen anzulegen, welche den öffentlichen Zugang sichern. Diese Grünflächen sind als Schotterrasen oder
+in qualitativ vergleichbarer Art auszuführen; sie sind spätestens dann zu erstellen, wenn der Kanton die
+Gestaltung der angrenzenden Grünzonen realisiert. Der Unterhalt dieser Grünflächen wird durch den
+Kanton übernommen. Spätestens nach Ablauf der durch die heutigen Baurechte und Mietverträge belegten Grünzonenbereiche ist die grünzonenkonforme Nutzung in diesen Bereichen herzustellen.
 3. Geringfügige Abweichungen, Ausnahmen 13)
-Das zuständige Departement wird ermächtigt, Abweichungen vom Bebauungsplan und den zugehörigen Vorschriften zuzulassen, sofern dadurch das Gesamtkonzept der Bebauung nicht beeinträchtigt
-wird.
+Das zuständige Departement wird ermächtigt, Abweichungen vom Bebauungsplan und den zugehörigen
+Vorschriften zuzulassen, sofern dadurch das Gesamtkonzept der Bebauung nicht beeinträchtigt wird.
 
 13)
 
@@ -5138,7 +5282,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 III.
 IV.
 V. Publikation und Referendum 14)
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 15)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 15)
 
 14)
 15)
@@ -5157,30 +5302,32 @@ Basel
 Areal Markthalle Steinentorberg / Viaduktstrasse / Innere Margarethenstrasse
 GRB vom 11. Mai 2005
 
-Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrats und gestützt auf die §§ 101
-und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, auf Antrag des Regierungsrats und gestützt auf die §§ 101 und
+105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), beschliesst:
 1.
-Der Bebauungsplan Nr. 13‘028 des Hochbau- und Planungsamtes vom 9. Februar 2004 wird verbindlich erklärt.
+Der Bebauungsplan Nr. 13‘028 des Hochbau- und Planungsamtes vom 9. Februar 2004 wird verbindlich
+erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1
-Zusätzlich zu den im Planungsperimeter bestehenden Bauten darf im grau angelegten Bereich ein
-Baukörper mit einer maximalen zusätzlichen oberirdischen Bruttogeschossfläche von 6‘200 m2 (ab
-Niveau Steinentorberg) und bis zu einer Gebäudehöhe von maximal 326 m ü. M. erstellt werden, wobei gegenüber den Liegenschaften an der Inneren Margarethenstrasse der Lichteinfallswinkel von 45°
-einzuhalten ist.
+Zusätzlich zu den im Planungsperimeter bestehenden Bauten darf im grau angelegten Bereich ein Baukörper mit einer maximalen zusätzlichen oberirdischen Bruttogeschossfläche von 6‘200 m2 (ab Niveau
+Steinentorberg) und bis zu einer Gebäudehöhe von maximal 326 m ü. M. erstellt werden, wobei gegenüber den Liegenschaften an der Inneren Margarethenstrasse der Lichteinfallswinkel von 45° einzuhalten
+ist.
 2.2
 Spätestens nach Fertigstellung des Neubaus gemäss Ziff. 2.1 resp. unmittelbar nach dessen Abnahme
 ist der im Jahre 1973 erstellte dreigeschossige Zwischenbau über dem Haupteingang der Markthalle an
 der Viaduktstrasse zu entfernen. Die Eingangspartie ist danach unter Berücksichtigung der neuen
-Zweckbestimmung der Halle und der daraus entstehenden Anforderungen innerhalb eines Jahres auf
-der Basis der ursprünglichen Pläne wiederherzustellen.
+Zweckbestimmung der Halle und der daraus entstehenden Anforderungen innerhalb eines Jahres auf der
+Basis der ursprünglichen Pläne wiederherzustellen.
 2.3
 Die übrigen Bauten im Planungsperimeter sind in ihrer historischen und künstlerischen Substanz zu
 erhalten. Zu diesem Zweck veranlasst der Regierungsrat deren Unterschutzstellung entsprechend der
 Gesetzgebung über den Denkmalschutz unter Berücksichtigung des vorliegenden Bebauungsplans.
 2.4 2)
-Im Innern des Gebäudes ist vom Haupteingang an der Viaduktstrasse zum Steinentorberg eine während den Öffnungszeiten öffentlich zugängliche Fussgängerverbindung anzulegen. Die konkrete Ausgestaltung und der Betrieb dieser Verbindung sind durch eine Vereinbarung zwischen der Grundeigentümerin oder dem Grundeigentümer respektive der Investoren und dem zuständigen Departement zu
-definieren.
+Im Innern des Gebäudes ist vom Haupteingang an der Viaduktstrasse zum Steinentorberg eine während
+den Öffnungszeiten öffentlich zugängliche Fussgängerverbindung anzulegen. Die konkrete Ausgestaltung und der Betrieb dieser Verbindung sind durch eine Vereinbarung zwischen der Grundeigentümerin
+oder dem Grundeigentümer respektive der Investoren und dem zuständigen Departement zu definieren.
+
 1) SG 730.100.
 2)
 
@@ -5195,8 +5342,7 @@ Spezielle Bauvorschriften / Bebauungspläne
 2.5
 Innerhalb des Planungsperimeters ist kein Wohnflächenanteil vorgeschrieben.
 2.6
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan mit seinen
-Vorschriften zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan mit seinen Vorschriften zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 
 Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er unterliegt dem fakultativen Referendum. 3)
 
@@ -5215,11 +5361,10 @@ Basel
 Flughafenstrasse / Neudorfstrasse / Im Wasenboden (Areal Flughafenstrasse)
 GRB vom 9. November 2005
 
-Der Grosse Rat des Kantons Basel Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 05.0203.01 vom 22. Februar 2005, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
-vom 17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt vom
-13. März 1991 2) und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom
-9. November 2005, beschliesst:
+Der Grosse Rat des Kantons Basel Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+05.0203.01 vom 22. Februar 2005, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes vom
+17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991 2) und
+nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 9. November 2005, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘042 des Hochbau- und Planungsamts vom 25. März 2004 wird verbindlich erklärt.
 II.
@@ -5258,10 +5403,12 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 3.
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 IV.
 
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam.3)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam.3)
 
 3)
 
@@ -5278,8 +5425,8 @@ Basel
 Industrieareal «Stückfärberei» / Hochbergerstrasse / Badenstrasse / Neuhausstrasse
 GRB vom 15. März 2006
 
-Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 04.2039.01 (9423) vom 21. Dezember 2004 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 04.2039.02 vom 13. Februar 2006 und gestützt auf die §§ 95, 101 und 105 des Bauund Planungsgesetzes (BPG) vom 17. November 1999 1) sowie auf § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt (USG BS) vom 13. März 1991 2), beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+04.2039.01 (9423) vom 21. Dezember 2004 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 04.2039.02 vom 13. Februar 2006 und gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) sowie auf § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt (USG BS) vom 13. März 1991 2), beschliesst:
 I.
 II. Bebauungsplan
 1.
@@ -5295,8 +5442,8 @@ Hotelnutzungen sind nur in demjenigen Arealteil zulässig, welcher der Zone 5 zu
 Insgesamt dürfen auf dem Areal höchstens 80‘000 m2 Bruttogeschossflächen erstellt werden. Davon
 sind maximal 32‘000 m2 als reine Verkaufsflächen nutzbar.
 2.4
-Die zulässige Wand- und Gebäudehöhe beträgt 15 m, im schraffierten Bereich 34 m. Für einzelne
-Baukörper mit technischen Anlagen, deren Grundfläche insgesamt nicht grösser ist als 2,5 % der gesamten Grundstücksfläche, beträgt die Höchsthöhe 40 m.
+Die zulässige Wand- und Gebäudehöhe beträgt 15 m, im schraffierten Bereich 34 m. Für einzelne Baukörper mit technischen Anlagen, deren Grundfläche insgesamt nicht grösser ist als 2,5 % der gesamten
+Grundstücksfläche, beträgt die Höchsthöhe 40 m.
 
 1) SG 730.100.
 2)
@@ -5311,30 +5458,28 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 2.5
 Von der gesamten Grundstücksfläche dürfen 30 % nicht überbaut werden. Die Freifläche ist überwiegend auf der Süd- und Westseite anzuordnen. An der Hochbergerstrasse ist sie als öffentlich zugänglicher Platz zu gestalten. Im Sinne des Ersatzes und des ökologischen Ausgleichs gemäss § 9 Natur- und
-Landschaftsschutzgesetz sind die zur Verfügung stehenden Aussenflächen gemäss einem ökologischen Konzept standortheimisch zu begrünen.
+Landschaftsschutzgesetz sind die zur Verfügung stehenden Aussenflächen gemäss einem ökologischen
+Konzept standortheimisch zu begrünen.
 2.6
-Die Anzahl der maximal zulässigen Abstellplätze für Personenwagen beträgt 825 Parkplätze. Alle
-Parkplätze sind unterirdisch anzuordnen. Gestützt auf die Umweltverträglichkeitsprüfung beträgt die
-Höchstzahl der erlaubten Einfahrten ins Parking max. 120‘000 pro Monat und insgesamt
-1‘302‘000 pro Jahr. Vor Inbetriebnahme der Anlage hat der Betreiber ein Massnahmenkonzept zur
-Fahrtenbeeinflussung vorzulegen. Die Einhaltung des bewilligten Fahrtenkontingents ist durch den
-Betreiber kontinuierlich zu überprüfen (Zählung der ins Parkhaus einfahrenden Personenwagen). Er
-berichtet der zuständigen Behörde periodisch. Im Falle eines erhöhten Fahrtenaufkommens muss der
-Betreiber Massnahmen zur Fahrtenreduktion ergreifen. Bei Überschreitung des Fahrtenkontingents
-verfügt die Bewilligungsbehörde Sanktionen, beispielsweise in Form von Betriebsanordnungen und
-Bussen. Die Sanktionen werden im Rahmen der Baubewilligung konkretisiert.
+Die Anzahl der maximal zulässigen Abstellplätze für Personenwagen beträgt 825 Parkplätze. Alle Parkplätze sind unterirdisch anzuordnen. Gestützt auf die Umweltverträglichkeitsprüfung beträgt die Höchstzahl der erlaubten Einfahrten ins Parking max. 120‘000 pro Monat und insgesamt 1‘302‘000 pro Jahr.
+Vor Inbetriebnahme der Anlage hat der Betreiber ein Massnahmenkonzept zur Fahrtenbeeinflussung
+vorzulegen. Die Einhaltung des bewilligten Fahrtenkontingents ist durch den Betreiber kontinuierlich
+zu überprüfen (Zählung der ins Parkhaus einfahrenden Personenwagen). Er berichtet der zuständigen
+Behörde periodisch. Im Falle eines erhöhten Fahrtenaufkommens muss der Betreiber Massnahmen zur
+Fahrtenreduktion ergreifen. Bei Überschreitung des Fahrtenkontingents verfügt die Bewilligungsbehörde Sanktionen, beispielsweise in Form von Betriebsanordnungen und Bussen. Die Sanktionen werden im Rahmen der Baubewilligung konkretisiert.
 2.7 3)
 Der Anlieferungs- und Kundenverkehr ist über die Badenstrasse abzuwickeln. Die Ein- und Ausfahrt
-zur Kunden-Einstellhalle muss im südlichen, im Bebauungsplan bezeichneten Bereich der Badenstrasse liegen. Entlang der Westseite des Areals ist dem zuständigen Departement ein Wegrecht für eine
-öffentliche Fussgängerverbindung einzuräumen, sobald dies durchgehend bis zur Neuhausstrasse möglich ist.
+zur Kunden-Einstellhalle muss im südlichen, im Bebauungsplan bezeichneten Bereich der Badenstrasse
+liegen. Entlang der Westseite des Areals ist dem zuständigen Departement ein Wegrecht für eine öffentliche Fussgängerverbindung einzuräumen, sobald dies durchgehend bis zur Neuhausstrasse möglich ist.
 2.8
-Entsprechend dem Verursacherprinzip und gestützt auf die im Rahmen der Umweltverträglichkeitsprüfung eingeforderten flankierenden Massnahmen finanziert die Bauträgerschaft eine neue Velo/Fussgängerverbindung inkl. Brücke über die Wiese sowie bauliche Anpassungen auf Allmend, die zu
-einer Verbesserung im Bereich Verkehr / Erschliessung führen sollen, namentlich
+Entsprechend dem Verursacherprinzip und gestützt auf die im Rahmen der Umweltverträglichkeitsprüfung eingeforderten flankierenden Massnahmen finanziert die Bauträgerschaft eine neue Velo- /Fussgängerverbindung inkl. Brücke über die Wiese sowie bauliche Anpassungen auf Allmend, die zu einer
+Verbesserung im Bereich Verkehr / Erschliessung führen sollen, namentlich
 eine neue Bushaltestelle der Linie 36 vor dem Einkaufszentrum,
 und
 die Umgestaltung des Knotens Hochbergerstrasse / Badenstrasse.
 2.9
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern das Gesamtkonzept nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+das Gesamtkonzept nicht beeinträchtigt wird.
 
 3)
 
@@ -5369,7 +5514,8 @@ RRB vom 30. Mai 2006
 Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 97, 98, 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), beschliesst:
 I. Bebauungsplan
 1.
-Der Bebauungsplan Nr. 13‘147 des Hochbau- und Planungsamts vom 16. August 2005 wird verbindlich erklärt.
+Der Bebauungsplan Nr. 13‘147 des Hochbau- und Planungsamts vom 16. August 2005 wird verbindlich
+erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 a)
@@ -5392,7 +5538,8 @@ Einstellhalle nicht behindert werden.
 e)
 Die Gestaltung des Aussenraums hat erhöhten Ansprüchen zu genügen. Die Bodenbeschaffenheit und die Pflanzenwahl müssen nach naturschützerischen Kriterien erfolgen.
 3.
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+dadurch die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
 1)
 
@@ -5424,15 +5571,15 @@ Basel
 Aeschenvorstadt / Henric Petri-Strasse / Elisabethenstrasse / Sternengasse
 GRB vom 25. Oktober 2006
 
-Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 06.0564.01 vom 25. April 2006 sowie in den Bericht der Bau- und Raumplanungskommission Nr.
-06.0564.02 vom 19. September 2006, gestützt auf § 105 des Bau- und Planungsgesetzes vom
-17. November 1999 1), beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+06.0564.01 vom 25. April 2006 sowie in den Bericht der Bau- und Raumplanungskommission Nr.
+06.0564.02 vom 19. September 2006, gestützt auf § 105 des Bau- und Planungsgesetzes vom 17. November 1999 1), beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘164 des Hochbau- und Planungsamts vom 13. Juli 2006 wird als verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
 1.
-Der Bebauungsplan Nr. 13‘165 des Hochbau- und Planungsamts vom 13. Juli 2006 wird als verbindlich erklärt.
+Der Bebauungsplan Nr. 13‘165 des Hochbau- und Planungsamts vom 13. Juli 2006 wird als verbindlich
+erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1
@@ -5441,7 +5588,8 @@ Im inneren Baubereich wird die Ausnutzungsziffer auf 3.0 beschränkt.
 2.2
 Nutzungsverlagerungen vom äusseren in den inneren Baubereich sind nicht gestattet.
 3.
-Das zuständige Departement kann ausnahmsweise Abweichungen von diesem Bebauungsplan zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen von diesem Bebauungsplan zulassen,
+sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 
 1)
 
@@ -5456,8 +5604,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 III.
 IV.
 V. Publikation
-Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er unterliegt dem Referendum und
-wird nach Eintritt der Rechtskraft wirksam. 2)
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er unterliegt dem Referendum und wird
+nach Eintritt der Rechtskraft wirksam. 2)
 
 2)
 
@@ -5474,8 +5622,8 @@ Basel
 Zwingerstrasse 25
 GRB vom 17. Januar 2007
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 97, 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 06.1493.01 vom 19. September 2006 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 17. Januar 2007, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 97, 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+06.1493.01 vom 19. September 2006 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 17. Januar 2007, beschliesst:
 I. Bebauungsplan
 1.
 Der Bebauungsplan Nr. 13‘189 des Hochbau- und Planungsamts vom 3. Mai 2006 wird verbindlich
@@ -5483,15 +5631,16 @@ erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1
-Bestandteil des Überbauungsplans bilden namentlich die dargestellten Mantellinien der Baubereiche
-A, B, und C und D sowie die Höhenkoten und die folgenden Bruttogeschossflächen (BGF).
+Bestandteil des Überbauungsplans bilden namentlich die dargestellten Mantellinien der Baubereiche A,
+B, und C und D sowie die Höhenkoten und die folgenden Bruttogeschossflächen (BGF).
 2.2
 In den Baubereichen A, B, C und D sind zwei Gebäude mit höchstens 8‘500 m2 BGF für Wohnnutzungen zulässig, wovon maximal 2‘200 m2 BGF für Dienstleistungsnutzungen.
 2.3
-Die Baubereiche A und B bezeichnen die bestehenden Gebäudehüllen. Der Baubereich C dient der
-Erschliessung und als privater Aussenraum (Balkone). Der Baubereich D hat eine maximale Gebäudehöhe von 286,85 m ü. M. und muss extensiv begrünt werden.
+Die Baubereiche A und B bezeichnen die bestehenden Gebäudehüllen. Der Baubereich C dient der Erschliessung und als privater Aussenraum (Balkone). Der Baubereich D hat eine maximale Gebäudehöhe
+von 286,85 m ü. M. und muss extensiv begrünt werden.
 2.4
-Die Dachaufbauten entlang der Zwingerstrasse dürfen, sofern sie den übrigen baurechtlichen Vorgaben entsprechen, den erforderlichen Lichteinfallswinkel überschreiten.
+Die Dachaufbauten entlang der Zwingerstrasse dürfen, sofern sie den übrigen baurechtlichen Vorgaben
+entsprechen, den erforderlichen Lichteinfallswinkel überschreiten.
 2.5
 Die Dicke der durchwurzelbaren Erdschicht muss im Bereich der Baumpflanzungen mindestens 1,0 m
 betragen.
@@ -5510,8 +5659,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan und von seinen
 Bauvorschriften zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 II. Publikation
-Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er unterliegt dem Referendum und
-wird nach Eintritt der Rechtskraft wirksam. 2)
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er unterliegt dem Referendum und wird
+nach Eintritt der Rechtskraft wirksam. 2)
 
 2)
 
@@ -5573,7 +5722,10 @@ Basel
 Sevogelstrasse 104 / Sevogelpark (Areal)
 GRB vom 27. Juni 2007
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 07.0187.01 vom 14. Februar 2007 sowie in den Bericht der Bau und Raumplanungskommission Nr. 07.0187.02 vom 29. Mai 2007, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 106 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+07.0187.01 vom 14. Februar 2007 sowie in den Bericht der Bau und Raumplanungskom-mission Nr.
+07.0187.02 vom 29. Mai 2007, beschliesst:
 I. Bebauungsplan
 1.
 Der Bebauungsplan Nr. 13‘191 des Hochbau- und Planungsamts vom 8. Mai 2006 (Rev. 26. Oktober 2006) wird verbindlich erklärt.
@@ -5636,8 +5788,7 @@ Riehen
 Bosenhaldenweg / Steingrubenweg
 Einwohnerratsbeschluss vom 23. Mai 2007 1)
 
-Der Einwohnerrat beschliesst auf Antrag des Gemeinderats und der Sachkommission für Siedlungsentwicklung, Verkehr, Versorgung und Umwelt (SVU) und gestützt auf §§ 101 und 105 des Bau- und
-Planungsgesetzes (BPG) vom 17. November 1999 2):
+Der Einwohnerrat beschliesst auf Antrag des Gemeinderats und der Sachkommission für Siedlungsentwicklung, Verkehr, Versorgung und Umwelt (SVU) und gestützt auf §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 2):
 1.
 Der Bebauungsplan Nr. 109.01.001 vom 8. August 2006 und die dazu gehörenden Bebauungsplanvorschriften werden mit den beschlossenen Änderungen festgesetzt.
 2.
@@ -5736,8 +5887,8 @@ Bei sämtlichen Wohnungen ist sicherzustellen, dass sie ohne zusätzlichen bauli
 an das Kommunikationsnetz der Gemeinde angeschlossen werden können.
 
 3.
-Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern
-dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
+Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch
+die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 4.
 Dieser Beschluss wird publiziert; der Bebauungsplan unterliegt dem Referendum 3) und wird nach Eintritt der Rechtskraft wirksam. 4)
 
@@ -5757,10 +5908,11 @@ Basel
 Areal Messe Basel / Messeplatz / Riehenring / Riehenstrasse / Mattenstrasse / Bleichestrasse / Isteinerstrasse / Erlenstrasse / Feldbergstrasse / Sperrstrasse / Rosentalstrasse / Rosentalanlage 1)
 GRB vom 12. März 2008
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 6 Abs. 2 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24. März 1927 2) und §§ 101
-und 106 des Bau- und Planungsgesetzes vom 17. November 1999 3) und nach Einsichtnahme in den
-Ratschlag des Regierungsrates Nr. 06.0179.01 vom 25. September 2007 sowie in den Bericht der Bauund Raumplanungskommission Nr. 06.0179.02 mit einem Mitbericht der Finanzkommission vom
-19. Februar 2008, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 6 Abs. 2 des Gesetzes über die Inanspruchnahme
+der Allmend durch die Verwaltung und durch Private vom 24. März 1927 2) und §§ 101 und 106 des
+Bau- und Planungsgesetzes vom 17. November 1999 3) und nach Einsichtnahme in den Ratschlag des
+Regierungsrates Nr. 06.0179.01 vom 25. September 2007 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 06.0179.02 mit einem Mitbericht der Finanzkommission vom 19. Februar 2008,
+beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13'980 des Planungsamtes vom 22. Dezember 2016 wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
@@ -5916,13 +6068,13 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 7.
-Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen vom Bebauungsplan zulassen, sofern
+dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 II.bis Änderung des Wohnanteils
-Die Änderung des Wohnanteils gemäss Plan Nr. 13‘982 vom 22. Dezember 2016 wird verbindlich
-erklärt.
+Die Änderung des Wohnanteils gemäss Plan Nr. 13‘982 vom 22. Dezember 2016 wird verbindlich erklärt.
 III. Aufhebung anderer Erlasse
-Der Grossratsbeschluss betreffend Schweizer Mustermesse Basel, Areal nördlich des Messeplatzes
-vom 20. April 1988 wird aufgehoben.
+Der Grossratsbeschluss betreffend Schweizer Mustermesse Basel, Areal nördlich des Messeplatzes vom
+20. April 1988 wird aufgehoben.
 Der Grossratsbeschluss betreffend Festsetzung eines Überbauungsplanes und Erlass spezieller Bauvorschriften am Messeplatz vom 16. Dezember 1999 wird aufgehoben.
 IV.
 V.
@@ -5934,8 +6086,10 @@ Dieser Beschluss ist zu publizieren. Er ist der Gesamtheit der Stimmberechtigten
 Verwerfung vorzulegen.4) Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der
 Wirksamkeit. 5)
 Der geplante Messeneubau muss bis spätestens vier Wochen vor der Volksabstimmung ausgesteckt
-werden. In den vier der Volksabstimmung vorangehenden Wochen soll zudem auf dem Messeplatz
-oder in unmittelbarer Nähe ein öffentlich zugänglicher Informationsraum eingerichtet werden, wo detaillierte Informationen zum Gegenstand dieses Beschlusses eingesehen werden können, darunter insbesondere ein Modell der geplanten Überbauung und von unabhängiger Seite bestätigte Visualisierungen der geplanten Überbauung.
+werden. In den vier der Volksabstimmung vorangehenden Wochen soll zudem auf dem Messeplatz oder
+in unmittelbarer Nähe ein öffentlich zugänglicher Informationsraum eingerichtet werden, wo detaillierte
+Informationen zum Gegenstand dieses Beschlusses eingesehen werden können, darunter insbesondere
+ein Modell der geplanten Überbauung und von unabhängiger Seite bestätigte Visualisierungen der geplanten Überbauung.
 
 4) Angenommen in der Volksabstimmung vom 1. 6. 2008.
 5)
@@ -6015,8 +6169,8 @@ Wildensteinerstrasse / Baldeggerstrasse / Bechburgerstrasse
 GRB vom 4. Juni 2008
 
 Der Grosse Rat des Kantons Basel Stadt, gestützt auf § 105 des Bau- und Planungsgesetzes vom 17.
-November 1999 1) und §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April 1997 2) und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 07.1982.01 vom 11. Dezember 2007 sowie in
-den Bericht der Bau- und Raumplanungskommission Nr. 07.1982.02 vom 23. April 2008, beschliesst:
+November 1999 1) und §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April 1997 2) und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 07.1982.01 vom 11. Dezember 2007 sowie in den
+Bericht der Bau- und Raumplanungskommission Nr. 07.1982.02 vom 23. April 2008, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘261 des Hochbau- und Planungsamtes vom 1. Juni 2007 wird verbindlich erklärt.
 II. Bebauungsplan
@@ -6102,7 +6256,8 @@ Die Bebauung soll sich an energieeffizienten Vorgaben orientieren und hat aus di
 den Minergie-Standard oder einen vergleichbaren Standard einzuhalten. Die Einhaltung wird
 im Rahmen des Baubewilligungsverfahrens überprüft.
 3.
-Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern
+dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 II. Publikation
 Dieser Beschluss ist zu publizieren; er wird sofort wirksam. 2)
 
@@ -6135,11 +6290,12 @@ erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1 Baubereich H1
-Innerhalb des Baubereichs H1 dürfen im Endzustand gesamthaft zwei Hochhäuser mit einer maximalen Wandhöhe von 120 m (378 m ü. M.) gebaut werden. Die Hochhäuser sind so zu planen und im
-Baubegehren zu dokumentieren, dass ein ausreichender Schutz vor Störfalleinwirkungen aus der direkten Nachbarschaft gewährleistet ist.
+Innerhalb des Baubereichs H1 dürfen im Endzustand gesamthaft zwei Hochhäuser mit einer maximalen
+Wandhöhe von 120 m (378 m ü. M.) gebaut werden. Die Hochhäuser sind so zu planen und im Baubegehren zu dokumentieren, dass ein ausreichender Schutz vor Störfalleinwirkungen aus der direkten
+Nachbarschaft gewährleistet ist.
 2.2 Aufbauten
-Die maximale Gebäudehöhe der Baufelder darf nur durch unbeachtliche Bauteile wie technische Aufbauten und Fluchttreppenhäuser überragt werden. Diese sind ab den Gebäudefluchten innerhalb der
-45° Dachprofillinie anzuordnen.
+Die maximale Gebäudehöhe der Baufelder darf nur durch unbeachtliche Bauteile wie technische Aufbauten und Fluchttreppenhäuser überragt werden. Diese sind ab den Gebäudefluchten innerhalb der 45°
+Dachprofillinie anzuordnen.
 2.3 Übrige Fläche 5)
 ...
 
@@ -6164,7 +6320,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 3.
-Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern
+dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 IIa. Bebauungsplan für die Hochhauszone Novartis Campus Plus, Teil 2 6)
 1.
 Der Bebauungsplan Nr. 13‘573 des Planungsamts vom 28. April 2011 wird verbindlich erklärt.
@@ -6194,7 +6351,8 @@ Gegenüber den Gebäudefluchten sind untergeordnete Dachaufbauten (wie technisch
 Fluchttreppenhäuser) so weit zurückzuversetzen, dass sie ab den Linien, an denen die Gebäudewände
 ihren Höchststand erreichen, einem Winkel von 45° einhalten.
 3.
-Das zuständige Departement kann Abweichungen von diesem Bebauungsplan und den Bauvorschriften zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen von diesem Bebauungsplan und den Bauvorschriften
+zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
 6)
 
@@ -6227,8 +6385,8 @@ Bettingen
 Bebauungsplan Dorf (Gebiet) Hauptstrasse / Talmattstrasse / Talweg / Bückenweg / Girenhaldenweg / Im Speckler / Habermarkweg / Im Wenkenberg / Brohegasse / Linsbergweg / Bündtenweg / Baiergasse / Mennweg / Rainweg / Lenzenweg / Wyhlenweg / Fünfeichenweg / In der Leimgrube / Chrischonarain
 Gemeindeversammlungsbeschluss vom 2. Dezember 2008 / 1. Dezember 2009 1)
 
-Die Gemeindeversammlung Bettingen, gestützt auf §§ 101 und 103 des Bau- und Planungsgesetzes
-vom 17. November 1999 2), beschliesst:
+Die Gemeindeversammlung Bettingen, gestützt auf §§ 101 und 103 des Bau- und Planungsgesetzes vom
+17. November 1999 2), beschliesst:
 I.
 Der Bebauungsplan Nr. 730.150.001 der Gemeinde Bettingen vom 30. September 2008 wird für verbindlich erklärt.
 II.
@@ -6295,8 +6453,10 @@ In der Landwirtschaftszone sind aus Gründen des Landschafts-, Ortsbild- und Aus
 Der Gemeinderat ist ermächtigt, Abweichungen von diesen Bauvorschriften zuzulassen, sofern das
 Siedlungs- und Landschaftsbild nicht beeinträchtigt wird.
 III.
-Die speziellen Bauvorschriften Nr. 66 vom 17. Januar 1957, Nr. 66a vom 12. August 1958, Nr. 71
-vom 3. Juli 1958 für das Gemeindegebiet Bettingen, Nr. 75 vom 3. März 1960, Nr. 82 vom 8. November 1962, Nr. 110 vom 9. Dezember 1971 für das Gemeindegebiet Bettingen, Nr. 113 vom 31. Oktober 1972, Nr. 116 vom 15. Februar 1973 sowie Nr. 121 vom 20. Dezember 1979 werden aufgehoben.
+Die speziellen Bauvorschriften Nr. 66 vom 17. Januar 1957, Nr. 66a vom 12. August 1958, Nr. 71 vom
+3. Juli 1958 für das Gemeindegebiet Bettingen, Nr. 75 vom 3. März 1960, Nr. 82 vom 8. November
+1962, Nr. 110 vom 9. Dezember 1971 für das Gemeindegebiet Bettingen, Nr. 113 vom 31. Oktober
+1972, Nr. 116 vom 15. Februar 1973 sowie Nr. 121 vom 20. Dezember 1979 werden aufgehoben.
 
 Dieser Beschluss ist zu publizieren. Er wird sofort nach der Genehmigung durch das Bau- und Verkehrsdepartement des Kantons Basel-Stadt wirksam. 3)
 
@@ -6315,8 +6475,8 @@ Bettingen
 Bebauungsplan St. Chrischona (Gebiet) Chrischonarain / Hohe Strasse
 Gemeindeversammlungsbeschluss vom 2. Dezember 2008 / 1. Dezember 2009 1)
 
-Die Gemeindeversammlung Bettingen, gestützt auf §§ 101 und 103 des Bau- und Planungsgesetzes
-vom 17. November 1999 2), beschliesst:
+Die Gemeindeversammlung Bettingen, gestützt auf §§ 101 und 103 des Bau- und Planungsgesetzes vom
+17. November 1999 2), beschliesst:
 I.
 Der Bebauungsplan Nr. 730.150.002 der Gemeinde Bettingen vom 30. September 2008 wird für verbindlich erklärt.
 II.
@@ -6391,10 +6551,11 @@ Basel
 Fasanenstrasse / Schorenweg / Egliseeweglein / In den Schorenmatten (Areal Schoren)
 GRB vom 10. März 2010
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) sowie auf § 11 des Umweltschutzgesetzes (USG) vom
-7. Oktober 1983 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.0047.01 vom
-4. August 2009 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 09.0047.02 vom
-18. Januar 2010, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) sowie auf § 11 des Umweltschutzgesetzes (USG) vom 7. Oktober
+1983 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.0047.01 vom 4. August 2009
+sowie in den Bericht der Bau- und Raumplanungskommission Nr. 09.0047.02 vom 18. Januar 2010,
+beschliesst:
 I. Bebauungsplan
 1.
 Der Bebauungsplan Nr. 13‘329 des Hochbau- und Planungsamts vom 25. April 2008 wird verbindlich
@@ -6438,19 +6599,21 @@ Spezielle Bauvorschriften / Bebauungspläne
 2.2
 Die Bebauung hat in allen Teilgebieten A, B und C hohen städtebaulichen und architektonischen Qualitäten zu genügen.
 2.3
-Es ist in jedem der Teilgebiete A, B, C und D ein Mindestwohnanteil von 90 % einzuhalten. Der
-Transfer von Wohnanteilen zwischen einzelnen Teilgebieten ist möglich. Im Teilgebiet B sind zusätzlich wohnnahe und quartierdienliche Nutzungen und Schulgebäude zulässig. Andere als Wohnnutzungen sind, wenn keine wichtigen Gründe dagegen sprechen, im Erdgeschoss anzuordnen.
+Es ist in jedem der Teilgebiete A, B, C und D ein Mindestwohnanteil von 90 % einzuhalten. Der Transfer
+von Wohnanteilen zwischen einzelnen Teilgebieten ist möglich. Im Teilgebiet B sind zusätzlich wohnnahe und quartierdienliche Nutzungen und Schulgebäude zulässig. Andere als Wohnnutzungen sind,
+wenn keine wichtigen Gründe dagegen sprechen, im Erdgeschoss anzuordnen.
 2.4
 In den Teilgebieten A und B ist von «In den Schorenmatten» zur «An der hohlen Gasse» und von «In
-den Schorenmatten» zum Schorenweg sowie in Teilgebiet C vom Schorenweg zum Egliseeweglein
-jeweils mindestens ein öffentlich nutzbarer, durch Servitute gesicherter Fuss- und Veloweg durchs
-Areal auf unbestimmte Zeit zu dulden. Das öffentliche Wegrecht darf ohne Zustimmung der Bewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im Grundbuch anzumerken.
+den Schorenmatten» zum Schorenweg sowie in Teilgebiet C vom Schorenweg zum Egliseeweglein jeweils mindestens ein öffentlich nutzbarer, durch Servitute gesicherter Fuss- und Veloweg durchs Areal
+auf unbestimmte Zeit zu dulden. Das öffentliche Wegrecht darf ohne Zustimmung der Bewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im Grundbuch anzumerken.
 2.5
 Innerhalb der Teilgebiete sind die Verkehrsflächen auf ein notwendiges Minimum zu beschränken und
 dem Langsamverkehr sowie dem Aufenthalt der Bewohner und Bewohnerinnen vorbehalten. Notzufahrten sowie Fahrten zur Ver- und Entsorgung sind erlaubt.
 2.6
-Die zulässige Anzahl Parkplätze richtet sich nach der Parkplatzgesetzgebung und wird für jedes der
-vier Teilgebiete A, B, C und D unabhängig von einander berechnet. Für die bestehenden unterirdischen Parkplätze im Teilgebiet C gilt gemäss Parkplatzverordnung die Bestandesgarantie. Alle Parkplätze sind unterirdisch anzuordnen.
+Die zulässige Anzahl Parkplätze richtet sich nach der Parkplatzgesetzgebung und wird für jedes der vier
+Teilgebiete A, B, C und D unabhängig von einander berechnet. Für die bestehenden unterirdischen
+Parkplätze im Teilgebiet C gilt gemäss Parkplatzverordnung die Bestandesgarantie. Alle Parkplätze sind
+unterirdisch anzuordnen.
 2.7
 Die Erschliessung der unterirdischen Einstellhallen hat über die bestehenden Zufahrten in den Teilgebieten C und D sowie über eine neue Einfahrt von der Fasanenstrasse im Teilgebiet A zu erfolgen.
 2.8
@@ -6458,8 +6621,8 @@ Die Bebauung soll sich an energieeffizienten Vorgaben orientieren und hat aus di
 Baubewilligungsverfahrens überprüft.
 2.9
 Die Gestaltung des privaten wie öffentlichen Aussenraums hat erhöhten Ansprüchen zu genügen. Im
-Sinne der Grün- und Freiraumvernetzung und des ökologischen Ausgleichs sind die Aussenflächen
-gemäss einem ökologischen Konzept standortheimisch zu begrünen. Dabei sind auch die durch Servitute gesicherten Wegflächen mit einzubeziehen.
+Sinne der Grün- und Freiraumvernetzung und des ökologischen Ausgleichs sind die Aussenflächen gemäss einem ökologischen Konzept standortheimisch zu begrünen. Dabei sind auch die durch Servitute
+gesicherten Wegflächen mit einzubeziehen.
 
 143
 
@@ -6468,17 +6631,18 @@ Spezielle Bauvorschriften / Bebauungspläne
 730.150
 
 2.10
-Auf dem Areal wachsen grosse Bäume, insbesondere in den Teilgebieten B und C. Der gemäss Baumschutzgesetzgebung geschützte Baumbestand ist bei der Projektierung der einzelnen Teilgebiete zu
-berücksichtigen. In den Teilgebieten A - C sind dazu jeweils entsprechende Flächen für Ersatzpflanzungen vorzusehen. Dabei sind auch die durch Servitute gesicherten Wegflächen als mögliche Standorte mit einzubeziehen.
+Auf dem Areal wachsen grosse Bäume, insbesondere in den Teilgebieten B und C. Der gemäss Baumschutzgesetzgebung geschützte Baumbestand ist bei der Projektierung der einzelnen Teilgebiete zu berücksichtigen. In den Teilgebieten A - C sind dazu jeweils entsprechende Flächen für Ersatzpflanzungen
+vorzusehen. Dabei sind auch die durch Servitute gesicherten Wegflächen als mögliche Standorte mit
+einzubeziehen.
 3.
-Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern
+dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 II.
 III. Aufhebung bisherigen Rechts
 Mit Wirksamwerden dieses Grossratsbeschlusses wird der Grossratsbeschluss betreffend Festsetzung
 eines Überbauungsplanes für das Areal «Schoren», Änderung der Zoneneinteilung, Festsetzung neuer
-Strassenlinien am Schorenweg und an der Fasanenstrasse sowie Delegation der Verleihungsbefugnis
-für die Benützung der Allmend des Schorenwegs für eine Fussgängerunterführung vom 26. Juni 1969
-aufgehoben.
+Strassenlinien am Schorenweg und an der Fasanenstrasse sowie Delegation der Verleihungsbefugnis für
+die Benützung der Allmend des Schorenwegs für eine Fussgängerunterführung vom 26. Juni 1969 aufgehoben.
 IV.
 V. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
@@ -6500,9 +6664,8 @@ GRB vom 19. Mai 2010
 
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 des Bau- und Planungsgesetzes
 (BPG) vom 17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes (USG) vom 13. März
-1991 2) nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.1688.01 vom 13. Oktober
-2009 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 09.1688.02 vom 29. März
-2010, beschliesst:
+1991 2) nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 09.1688.01 vom 13. Oktober 2009
+sowie in den Bericht der Bau- und Raumplanungskommission Nr. 09.1688.02 vom 29. März 2010, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘366 des Hochbau- und Planungsamtes vom 30. September 2008 wird
 verbindlich erklärt.
@@ -6548,7 +6711,8 @@ eine grössere Mindestzahl von Veloabstellplätzen erstellt werden muss. Von den
 eingerichtet werden.
 
 3.
-Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern
+dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 III.
 IV.
 V. Publikation und Referendum
@@ -6569,21 +6733,23 @@ Basel
 St. Alban-Anlage / Sevogelstrasse (Gellert-Garage)
 GRB vom 9. Juni 2010
 
-Der Grosse Rat des Kantons Basel Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 10.0370.01 vom 16. März 2010 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 9. Juni 2010, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG)
-vom 17. November 1999 1), beschliesst zur Sicherstellung einer angemessenen baulichen Rücksichtnahme auf die wertvolle Grünanlage beim St. Alban-Tor (St. Alban-Anlage) - die einen charakteristischen und eindrucksvollen Stadtzugang darstellt:
+Der Grosse Rat des Kantons Basel Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+10.0370.01 vom 16. März 2010 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 9. Juni 2010, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom
+17. November 1999 1), beschliesst zur Sicherstellung einer angemessenen baulichen Rücksichtnahme
+auf die wertvolle Grünanlage beim St. Alban-Tor (St. Alban-Anlage) - die einen charakteristischen und
+eindrucksvollen Stadtzugang darstellt:
 I. Aufhebung der geltenden speziellen Bauvorschriften Nr. 38 vom 13. August 1948
 Der Beschluss des Regierungsrates betreffend ergänzende Vorschriften für die Bauten auf der Südseite
-der St. Alban-Anlage zwischen der Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan)
-vom 13. August 1948 wird aufgehoben und im Bereich Sevogelstrasse / St. Alban-Anlage durch folgenden Bebauungsplan ersetzt:
+der St. Alban-Anlage zwischen der Hardstrasse und der Sevogelstrasse (rote Punkte im Zonenplan) vom
+13. August 1948 wird aufgehoben und im Bereich Sevogelstrasse / St. Alban-Anlage durch folgenden
+Bebauungsplan ersetzt:
 II. Festsetzung Bebauungsplan
 1.
 Der Bebauungsplan Nr. 13‘427 des Hochbau- und Planungsamtes vom 11. November 2009 wird für
 verbindlich erklärt.
 1.1 Vorgartennutzung im Teilbereich A
-Für Bauten und Einrichtungen im Vorgarten gilt vorbehältlich der allgemeinen Vorschriften: Tankstellen dürfen ausschliesslich im Rahmen einer beschränkten Bestandesgarantie nur solange betrieben
-werden, wie hier die Hauptnutzung dem Automobilgewerbe dient. Sie dürfen nur in sehr beschränktem Umfang umgebaut oder anders genutzt werden, wenn dadurch nicht mehr von den geltenden Gestaltungsanforderungen für Vorgärten abgewichen oder gegen andere öffentliche und nachbarliche
-Interessen verstossen wird als bisher. Erweiterungen sind jedenfalls ausgeschlossen.
+Für Bauten und Einrichtungen im Vorgarten gilt vorbehältlich der allgemeinen Vorschriften: Tankstellen dürfen ausschliesslich im Rahmen einer beschränkten Bestandesgarantie nur solange betrieben werden, wie hier die Hauptnutzung dem Automobilgewerbe dient. Sie dürfen nur in sehr beschränktem
+Umfang umgebaut oder anders genutzt werden, wenn dadurch nicht mehr von den geltenden Gestaltungsanforderungen für Vorgärten abgewichen oder gegen andere öffentliche und nachbarliche Interessen verstossen wird als bisher. Erweiterungen sind jedenfalls ausgeschlossen.
 1.2 Nutzungsmass Gebäude im Teilbereich A
 a)
 b)
@@ -6648,7 +6814,7 @@ GRB vom 20. Oktober 2010
 Der Grosse Rat des Kantons Basel Stadt, gestützt auf §§ 101 und 105 des Bau- und Planungsgesetzes
 vom 17. November 1999 1) und nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 10.1156.01 vom 29. Juni 2010 sowie in den Bericht der Bau- und Raumplanungskommission
-Nr. 10.1156.02 vom 13. September 2010 und nach dem mündlichen Mitbericht der Umwelt-, Verkehrs- und Energiekommission, beschliesst:
+Nr. 10.1156.02 vom 13. September 2010 und nach dem mündlichen Mitbericht der Umwelt-, Verkehrsund Energiekommission, beschliesst:
 I. Festsetzung eines Bebauungsplans
 1.
 Der Bebauungsplan Nr. 13‘428 des Hochbau- und Planungsamts vom Dezember 2009 2) wird verbindlich erklärt.
@@ -6735,7 +6901,8 @@ Die Zahl der maximal zulässigen Parkplätze ist auf Basis der einschlägigen ge
 auf dem Baufeld 1 zu erstellenden Hochhaus zuzurechnen ist, ist die Festsetzung eines weiteren Bebauungsplans vorgeschrieben.
 
 3. Geringfügige Abweichungen, Ausnahmen
-Das zuständige Departement kann ausnahmsweise Abweichungen von diesem Bebauungsplan zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement kann ausnahmsweise Abweichungen von diesem Bebauungsplan zulassen,
+sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 
 150
 
@@ -6745,7 +6912,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 II.
 III. Publikation und Referendum
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 3)
 
 3)
 
@@ -6763,9 +6931,8 @@ St. Alban-Vorstadt / Dufourstrasse / Burghof-Areal
 GRB vom 17. November 2010
 
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 39, 95, 97, 101 und 105 des Bau- und
-Planungsgesetzes (BPG) vom 17. November 1999 1) und nach Einsichtnahme in die Ratschläge des
-Regierungsrates Nr. 10.1410.01 und Nr. 10.1437.01 vom 17. August 2010 sowie in den Bericht der
-Bau- und Raumplanungskommission Nr. 10.1410.02 und Mitbericht der Bildungs- und Kulturkommission Nr. 10.1437.02 vom 13. September 2010, beschliesst:
+Planungsgesetzes (BPG) vom 17. November 1999 1) und nach Einsichtnahme in die Ratschläge des Regierungsrates Nr. 10.1410.01 und Nr. 10.1437.01 vom 17. August 2010 sowie in den Bericht der Bauund Raumplanungskommission Nr. 10.1410.02 und Mitbericht der Bildungs- und Kulturkommission
+Nr. 10.1437.02 vom 13. September 2010, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘490 des Hochbau- und Planungsamts vom 26. Mai 2010 wird verbindlich erklärt.
 II. Bebauungsplan
@@ -6823,16 +6990,16 @@ Basel
 Kuppel / Gaswerk / Binningerstrasse
 GRB vom 16. Februar 2011
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und die §§ 22 und 33 des Finanzhaushaltsgesetzes vom
-16. April 1997 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0866.01 vom
-18. Mai 2010 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom
-16. Februar 2011, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) und die §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April
+1997 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0866.01 vom 18. Mai 2010
+und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 16. Februar 2011, beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13‘353 des Hochbau- und Planungsamtes vom 26. August 2008 wird
-verbindlich erklärt.
+Der Zonenänderungsplan Nr. 13‘353 des Hochbau- und Planungsamtes vom 26. August 2008 wird verbindlich erklärt.
 II. Bebauungsplan
 1.
-Der Bebauungsplan Nr. 13‘351 des Hochbau- und Planungsamts vom 26. August 2008 wird verbindlich erklärt.
+Der Bebauungsplan Nr. 13‘351 des Hochbau- und Planungsamts vom 26. August 2008 wird verbindlich
+erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 a)
@@ -6878,17 +7045,17 @@ Basel
 Heuwaage
 GRB vom 16. Februar 2011
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und die §§ 22 und 33 des Finanzhaushaltsgesetzes vom
-16. April 1997 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0866.01 vom
-18. Mai 2010 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom
-16. Februar 2011, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) und die §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April
+1997 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0866.01 vom 18. Mai 2010
+und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 16. Februar 2011, beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13‘356 des Hochbau- und Planungsamtes vom 26. August 2008 wird
-verbindlich erklärt.
+Der Zonenänderungsplan Nr. 13‘356 des Hochbau- und Planungsamtes vom 26. August 2008 wird verbindlich erklärt.
 II.
 III. Bebauungsplan
 1.
-Der Bebauungsplan Nr. 13‘354 des Hochbau- und Planungsamts vom 26. August 2008 wird verbindlich erklärt.
+Der Bebauungsplan Nr. 13‘354 des Hochbau- und Planungsamts vom 26. August 2008 wird verbindlich
+erklärt.
 2.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 a)
@@ -6920,10 +7087,11 @@ Basel
 St. Jakob-Strasse / Singerstrasse / Zeughausstrasse / Areal City Gate
 GRB vom 11. Mai 2011
 
-Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) sowie auf § 11 des Umweltschutzgesetzes (USG) vom 13. März
-1991 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.1295.01 vom 7. September
-2010 sowie in den Bericht der Bau- und Raumplanungskommission und den Mitbericht der Umwelt-,
-Verkehrs- und Energiekommission Nr. 10.1295.02 vom 23. März 2011, beschliesst:
+Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 106 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) sowie auf § 11 des Umweltschutzgesetzes (USG) vom 13. März 1991
+2)
+, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.1295.01 vom 7. September 2010
+sowie in den Bericht der Bau- und Raumplanungskommission und den Mitbericht der Umwelt-, Verkehrs- und Energiekommission Nr. 10.1295.02 vom 23. März 2011, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘220 des Hochbau- und Planungsamtes vom 9. November 2006 wird
 verbindlich erklärt.
@@ -6999,7 +7167,8 @@ Die Inbetriebnahme der jeweiligen Gebäude in den Baubereichen A - D (Abnahme du
 notwendige Lärmschutz gewährleistet ist.
 
 3.
-Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern
+dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 IV.
 V. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
@@ -7020,9 +7189,9 @@ Altes Kinderspital-Areal / Alemannengasse / Burgweg / Schaffhauserrheinweg / Rö
 GRB vom 8. Juni 2011
 
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 des Bau- und Planungsgesetzes
-vom 17. November 1999 1) und die §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April 1997 2)
-und nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 10.1696.01 vom 12. Oktober 2010
-sowie in den Bericht der Bau- und Raumplanungskommission Nr. 10.1696.02 vom 4. Mai 2011, beschliesst:
+vom 17. November 1999 1) und die §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April 1997 2) und
+nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 10.1696.01 vom 12. Oktober 2010 sowie
+in den Bericht der Bau- und Raumplanungskommission Nr. 10.1696.02 vom 4. Mai 2011, beschliesst:
 I. Festsetzung eines Bebauungsplans
 1.
 Der Bebauungsplan Nr. 13‘448 des Hochbau- und Planungsamts vom 25. März 2010 wird verbindlich
@@ -7053,6 +7222,11 @@ Die dahinterliegende Gebäudehülle hat in den Regelgeschossen jeweils übereina
 zu verlaufen.
 Die Aussengeschossflächen dürfen allseitig und durchgehend bis 50 cm über das Baufeld herausragen. Der Lichteinfallswinkel muss eingehalten werden. Dachvorsprünge dürfen zusätzlich 50 cm über das Baufeld und in den Lichteinfallswinkel ragen.
 
+2.4 Höhen, Messung
+a)
+
+Die maximalen Gebäudehöhen in den Baufeldern A bis D sind:
+
 1) SG 730.100.
 2)
 
@@ -7062,14 +7236,10 @@ Dieses Gesetz ist aufgehoben. Massgebend ist jetzt das Finanzhaushaltgesetz vom 
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-730.150
-
-2.4 Höhen, Messung
-a)
-
 b)
 
-Die maximalen Gebäudehöhen in den Baufeldern A bis D sind:
+730.150
+
 Baufeld A: 281,30 m ü. M.
 Baufeld B: 275,90 m ü. M.
 Baufeld C: 272,00 m ü. M.
@@ -7123,21 +7293,21 @@ darf die unterirdische Bebauung die südlichen Baufeldgrenzen der Baufelder C un
 
 2.8 Erschliessung, Parkierung
 a)
+b)
 
 Für Parkplätze ist auf dem Privatareal eine Tiefgarage vorzusehen. Oberirdische Parkplätze
 auf der Parzelle sind nicht gestattet.
+Die Ein- und Ausfahrten zur Tiefgarage sind integriert in die Bebauungen auf den Baufeldern
+B bzw. D vorzusehen.
 
 160
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-b)
 c)
 
 730.150
 
-Die Ein- und Ausfahrten zur Tiefgarage sind integriert in die Bebauungen auf den Baufeldern
-B bzw. D vorzusehen.
 Die Parkierung richtet sich nach der Parkplatzgesetzgebung des Kantons Basel-Stadt. Zum
 Zeitpunkt der Erstellung der Neuüberbauung sind im Bebauungsplanperimeter zusätzlich 30
 unterirdische Quartierparkplätze vorzusehen. Dieselbe Anzahl Parkplätze ist auf Allmend aufzuheben.
@@ -7150,7 +7320,8 @@ genehmigt.
 III. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘450 des Hochbau- und Planungsamts vom 25. März 2010 wird verbindlich erklärt.
 IV. Publikation
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 3)
 
 3)
 
@@ -7173,7 +7344,7 @@ vom 17. November 1999 2) sowie die Lärmschutzverordnung (LSV) vom 15. Dezember 
 1. Die Zonenänderung gemäss Plan Nr. 105.02.002 vom 26. Oktober 2010 wird festgesetzt.
 2. Die Zuordnung der Lärmempfindlichkeitsstufe gemäss Plan Nr. 105.02.004 vom 26. Oktober 2010
 wird festgesetzt.
-3. Der Bebauungsplan Plan Nr. 105.02.005 wird festgesetzt und es werden dazu folgende Bebauungsplanvorschriften erlassen:
+3. Der Bebauungsplan Plan Nr. 105.02.005 wird festgesetzt und es werden dazu folgende Bebau-ungsplanvorschriften erlassen:
 Nutzung und Bebauung
 a)
 b)
@@ -7244,8 +7415,8 @@ Von der Gotenstrasse her ist eine Autoeinstellhalle zu erschliessen, welche maxi
 Oberirdische Kurzzeitparkplätze sind nur entlang der Rauracherstrasse vorzusehen.
 
 Ermächtigung an den Gemeinderat
-Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern
-dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
+Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch
+die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 
 Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigung durch das Bauund Verkehrsdepartement. Der Gemeinderat stellt nach Eintritt der Rechtskraft die Wirksamkeit fest. 4)
 
@@ -7264,9 +7435,10 @@ Basel
 Novartis Campus
 GRB vom 18. April 2012
 
-Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 11.2099.01 vom 20. Dezember 2011 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 11.2099.02 vom 26. März 2012, gestützt auf § 105 des Bau- und Planungsgesetzes (BPG) vom
-17. November 1999 1) und §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April 1997 2), beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+11.2099.01 vom 20. Dezember 2011 sowie in den Bericht der Bau- und Raumplanungskommission
+Nr. 11.2099.02 vom 26. März 2012, gestützt auf § 105 des Bau- und Planungsgesetzes (BPG) vom 17.
+November 1999 1) und §§ 22 und 33 des Finanzhaushaltsgesetzes vom 16. April 1997 2), beschliesst:
 I. Festsetzung eines Bebauungsplans
 1.
 Der Bebauungsplan Nr. 13‘572 des Planungsamts vom 28. April 2011 wird verbindlich erklärt.
@@ -7296,7 +7468,8 @@ Asklepios 8 liegen.
 Der Bereich B dient als öffentlich zugängliche Freifläche, über die die gastronomische Nutzung im Gebäude Asklepios 8 und den Nebengebäuden erschlossen wird. Es sind ca. 50 ungedeckte Veloabstellplätze zu erstellen.
 
 2.3 Messpunkt
-Der Messpunkt für die Wandhöhe ist das jeweilige Erschliessungsniveau resp. das Haupteingangsniveau auf dem Novartis Campus.
+Der Messpunkt für die Wandhöhe ist das jeweilige Erschliessungsniveau resp. das Haupteingangsniveau
+auf dem Novartis Campus.
 
 1) SG 730.100.
 2)
@@ -7314,9 +7487,11 @@ Gegenüber den Gebäudefluchten sind untergeordnete Dachaufbauten (wie technisch
 Fluchttreppenhäuser) so weit zurückzuversetzen, dass sie ab den Linien, an denen die Gebäudewände
 ihre grösste Höhe erreichen, einen Winkel von 45°/360 einhalten.
 3. Geringfügige Abweichungen, Ausnahmen
-Das zuständige Departement kann Abweichungen von diesem Bebauungsplan und den Bauvorschriften zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen von diesem Bebauungsplan und den Bauvorschriften
+zulassen, sofern die Gesamtkonzeption der Bebauung nicht beeinträchtigt wird.
 II. Publikation
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 3)
 
 3)
 
@@ -7337,8 +7512,8 @@ Der Einwohnerrat beschliesst auf Antrag des Gemeinderats und der Sachkommission 
 Landschaft (SSL) sowie gestützt auf §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom
 17. November 1999 2):
 1. Die Zonenänderung gemäss Plan Nr. 105.03.002 vom 10. Januar 2012 wird festgesetzt.
-2. Der Bebauungsplan Plan Nr. 105.03.003 vom 22. Oktober 2012 wird festgesetzt und es werden
-dazu folgende Bebauungsplanvorschriften erlassen:
+2. Der Bebauungsplan Plan Nr. 105.03.003 vom 22. Oktober 2012 wird festgesetzt und es werden dazu
+folgende Bebauungsplanvorschriften erlassen:
 2.1. Nutzung und Bebauung
 a)
 b)
@@ -7419,8 +7594,8 @@ Standards muss nicht zertifiziert werden.
 Das Alters- und Pflegeheim und die Wohnüberbauung sind an das Fernwärmenetz anzuschliessen.
 
 2.4. Geringfügige Abweichungen, Ausnahmen
-Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern
-dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
+Der Gemeinderat wird ermächtigt, Abweichungen von den Bauvorschriften zuzulassen, sofern dadurch
+die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 
 Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigung durch das Bauund Verkehrsdepartement. Der Gemeinderat stellt nach Eintritt der Rechtskraft die Wirksamkeit fest. 3)
 
@@ -7439,11 +7614,12 @@ Basel
 Vorderer Jakobsberg
 GRB vom 9. Januar 2013
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 12.0435.01 vom 27. März 2012 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 12.0435.02 vom 3. Dezember 2012, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und nach Einsichtnahme in den Ratschlag des Regierungsrates
+Nr. 12.0435.01 vom 27. März 2012 sowie in den Bericht der Bau- und Raumplanungskommission Nr.
+12.0435.02 vom 3. Dezember 2012, beschliesst:
 I. Aufhebung der geltenden speziellen Bauvorschriften Nr. 149 vom 17. April 1996
-Der Grossratsbeschluss betreffend Festsetzung eines Überbauungsplans und Erlass von speziellen
-Bauvorschriften für das Gebiet «Vorderer Jakobsberg»; Birseckstrasse, Bürenfluhstrasse, Emil AngstStrasse, Giornicostrasse, Hochwaldstrasse, Im Spitzacker, Seltisbergerstrasse, Zur Gempenfluh vom
-17. April 1996 wird mit dem dazugehörigen Überbauungsplan (Plan Nr. 12026 des Hochbau- und Planungsamtes vom 23. Oktober 1995) sowie den zugehörigen Typenplänen aufgehoben.
+Der Grossratsbeschluss betreffend Festsetzung eines Überbauungsplans und Erlass von speziellen Bauvorschriften für das Gebiet «Vorderer Jakobsberg»; Birseckstrasse, Bürenfluhstrasse, Emil AngstStrasse, Giornicostrasse, Hochwaldstrasse, Im Spitzacker, Seltisbergerstrasse, Zur Gempenfluh vom 17.
+April 1996 wird mit dem dazugehörigen Überbauungsplan (Plan Nr. 12026 des Hochbau- und Planungsamtes vom 23. Oktober 1995) sowie den zugehörigen Typenplänen aufgehoben.
 II. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘625 des Planungsamtes vom 19. Januar 2012 wird verbindlich erklärt.
 III.
@@ -7451,7 +7627,8 @@ IV. Festsetzung Bebauungsplan
 Der Bebauungsplan Nr. 13‘623 des Planungsamtes vom 19. Januar 2012 wird verbindlich erklärt. Zum
 Bebauungsplan werden folgende Vorschriften erlassen:
 1. Zweck
-Die Bebauungsplanung hat zum Zweck, die planungsrechtlichen Rahmenbedingungen für die Siedlung am vorderen Jakobsberg derart festzulegen, dass mit ihnen eine bauliche Weiterentwicklung unter angemessener Respektierung des wertvollen Siedlungscharakters erfolgen kann.
+Die Bebauungsplanung hat zum Zweck, die planungsrechtlichen Rahmenbedingungen für die Siedlung
+am vorderen Jakobsberg derart festzulegen, dass mit ihnen eine bauliche Weiterentwicklung unter angemessener Respektierung des wertvollen Siedlungscharakters erfolgen kann.
 2. Wertvoller Siedlungscharakter
 2.1 Der wertvolle Siedlungscharakter wird insbesondere geprägt durch:
 a)
@@ -7507,14 +7684,15 @@ für den Sonderbereich S2: in der mit einem Zentrum versehenen bauzeitlichen Sie
 3. Zulässigkeit von Massnahmen gemäss diesen Vorschriften
 3.1 Bleibt der nach aussen sichtbare, wertvolle Siedlungscharakter der Gesamtüberbauung bzw. seiner
 Teil- und Sonderbereiche gewahrt, sind bauliche Veränderungen wie Aus- und Anbauten zulässig.
-3.2 Soll durch bauliche Veränderungen - wie insbesondere dem Abbruch von Gebäuden und Gebäudeteilen oder Um- oder Neubauten - vom nach aussen sichtbaren Bestand derart abgewichen werden,
-dass Elemente des wertvollen Siedlungscharakters berührt sind, so ist dies konzeptionell und in gestalterischer Hinsicht ausreichend zu begründen. Bei Eingriffen, welche über den Einzelbau hinausgehen,
-sind qualifizierte Verfahren erforderlich. Entsprechende Veränderungen und Eingriffe sind frühzeitig
-mit der zuständigen Stelle zu beraten.
-3.3 Sich im Detail ergebende Abweichungen von der zonenüblichen Bebauung können ausnahmsweise bewilligt werden, insofern wichige Gründe dafür sprechen, die öffentlichen sowie die wesentlichen
+3.2 Soll durch bauliche Veränderungen - wie insbesondere dem Abbruch von Gebäuden und Gebäudeteilen oder Um- oder Neubauten - vom nach aussen sichtbaren Bestand derart abgewichen werden, dass
+Elemente des wertvollen Siedlungscharakters berührt sind, so ist dies konzeptionell und in gestalterischer Hinsicht ausreichend zu begründen. Bei Eingriffen, welche über den Einzelbau hinausgehen, sind
+qualifizierte Verfahren erforderlich. Entsprechende Veränderungen und Eingriffe sind frühzeitig mit der
+zuständigen Stelle zu beraten.
+3.3 Sich im Detail ergebende Abweichungen von der zonenüblichen Bebauung können ausnahmsweise
+bewilligt werden, insofern wichige Gründe dafür sprechen, die öffentlichen sowie die wesentlichen
 nachbarlichen Interessen gewahrt bleiben und eine positive Beurteilung gemäss Ziff. 3.1 oder 3.2 vorliegt.
-3.4 Solaranlagen, Garten- und Veloschöpfe und Dachflächenfenster sind zulässig, insofern sie in gestalterischer Hinsicht im Einzelfall gut in das Siedlungsbild integriert sind. Sie werden gemäss den für
-die Stadt- und Dorfbild-Schonzone geltenden Verfahren behandelt.
+3.4 Solaranlagen, Garten- und Veloschöpfe und Dachflächenfenster sind zulässig, insofern sie in gestalterischer Hinsicht im Einzelfall gut in das Siedlungsbild integriert sind. Sie werden gemäss den für die
+Stadt- und Dorfbild-Schonzone geltenden Verfahren behandelt.
 3.5 Es sind nur durchsichtige oder Lebhäge zulässig.
 
 169
@@ -7527,8 +7705,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 4.1 Die Zuständigkeit für die Beurteilung von baulichen Massnahmen gemäss Ziff. 3 entspricht derjenigen für die Beurteilung der Gestaltung von Bauten und Anlagen.
 4.2 Die Zuständigkeit für die Beurteilung von baulichen Massnahmen gemäss Ziff. 3.3 liegt daüber
 hinaus auch bei der Planungsbehörde.
-4.3 Das zuständige Departement kann Verfahren des Nachweises bezüglich der Zulässigkeit gemäss
-der Ziffer 3.1 speziell regeln.
+4.3 Das zuständige Departement kann Verfahren des Nachweises bezüglich der Zulässigkeit gemäss der
+Ziffer 3.1 speziell regeln.
 5. Ausnahmen
 Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
@@ -7552,7 +7730,9 @@ Hochschulareal St. Johann / Campus Schällemätteli / Schanzenstrasse / Spitalst
 Pestalozzistrasse / Klingelbergstrasse
 GRB vom 9. Januar 2013
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 12.1242.01 vom 14. August 2012 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 12.1242.02 vom 3. Dezember 2012, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und nach Einsichtnahme in den Ratschlag des Regierungsrates
+Nr. 12.1242.01 vom 14. August 2012 sowie in den Bericht der Bau- und Raumplanungskommission Nr.
+12.1242.02 vom 3. Dezember 2012, beschliesst:
 I.
 
 Zonenänderung
@@ -7632,7 +7812,8 @@ Länge durch Vordächer und untergeordnet in Erscheinung tretende Auskragungen u
 
 1.5 Grünräume und Bepflanzung
 Für gemäss Baumschutzgesetz geschützte Bäume, die gefällt werden müssen, sind Ersatzpflanzungen
-vorzusehen. Neue Bäume, die unmittelbar angrenzend an diesen Bebauungsplan auf Allmend gepflanzt werden, dürfen als Ersatzpflanzungen angerechnet werden.
+vorzusehen. Neue Bäume, die unmittelbar angrenzend an diesen Bebauungsplan auf Allmend gepflanzt
+werden, dürfen als Ersatzpflanzungen angerechnet werden.
 1.6 Erschliessung, Parkierung
 a)
 b)
@@ -7685,23 +7866,25 @@ Basel
 Picassoplatz / Dufourstrasse / St. Alban-Graben (Parkhaus «Kunstmuseum»)
 GRB vom 13. März 2013
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 6 Abs. 2 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24. März 1927 1) und § 101 des Bauund Planungsgesetzes (BPG) vom 17. November 1999 2), und nach Einsichtnahme in den Ratschlag
-des Regierungsrates Nr. 12.1068.01 vom 4. Juli 2012 und in den Bericht der Bau- und Raumplanungskommission Nr. 12.1068.02 vom 23. Januar 2013, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 6 Abs. 2 des Gesetzes über die Inanspruchnahme
+der Allmend durch die Verwaltung und durch Private vom 24. März 1927 1) und § 101 des Bau- und
+Planungsgesetzes (BPG) vom 17. November 1999 2), und nach Einsichtnahme in den Ratschlag des
+Regierungsrates Nr. 12.1068.01 vom 4. Juli 2012 und in den Bericht der Bau- und Raumplanungskommission Nr. 12.1068.02 vom 23. Januar 2013, beschliesst:
 I.
 II. Bebauungsplan
-1. Der Bebauungsplan Nr. 13‘396 des Planungsamtes vom 2. Juni 2009 (in der Fassung vom 13. Januar 2013) wird verbindlich erklärt; dieser Bebauungsplan erlaubt innerhalb des Planungsperimeters
-für den Bau eines öffentlichen Parkhauses eine Abweichung vom Gesetz gegen den Bau von öffentlichen Autoparkgaragen in der Innenstadt. Die Baubewilligung für das Parking beim Kunstmuseum darf
-erst erteilt werden, wenn ein definitiver Entscheid zur Sperrung der Mittleren Brücke für den motorisierten Individualverkehr im Sinne des Verkehrskonzepts Innenstadt gefällt ist.
-2. Innerhalb des schraffierten Bereiches ist ein unterirdisches öffentliches Parkhaus mit max. 350 Autoabstellplätzen inkl. den erforderlichen Ein- und Ausgängen zulässig. Von den effektiv zu erstellenden Autoabstellplätzen (max. 350) dürfen nicht mehr als 20 % fest vermietet werden. Alle fest vermieteten Parkplätze müssen im untersten Geschoss im Bereich gegen die Rittergasse hin angeordnet werden.
+1. Der Bebauungsplan Nr. 13‘396 des Planungsamtes vom 2. Juni 2009 (in der Fassung vom 13. Januar
+2013) wird verbindlich erklärt; dieser Bebauungsplan erlaubt innerhalb des Planungsperimeters für den
+Bau eines öffentlichen Parkhauses eine Abweichung vom Gesetz gegen den Bau von öffentlichen Autoparkgaragen in der Innenstadt. Die Baubewilligung für das Parking beim Kunstmuseum darf erst erteilt werden, wenn ein definitiver Entscheid zur Sperrung der Mittleren Brücke für den motorisierten
+Individualverkehr im Sinne des Verkehrskonzepts Innenstadt gefällt ist.
+2. Innerhalb des schraffierten Bereiches ist ein unterirdisches öffentliches Parkhaus mit max. 350 Autoabstellplätzen inkl. den erforderlichen Ein- und Ausgängen zulässig. Von den effektiv zu erstellenden
+Autoabstellplätzen (max. 350) dürfen nicht mehr als 20 % fest vermietet werden. Alle fest vermieteten
+Parkplätze müssen im untersten Geschoss im Bereich gegen die Rittergasse hin angeordnet werden.
 3. Der Inanspruchnahme von Allmend durch dieses Parkhaus wird zugestimmt.
 4. Der Regierungsrat wird ermächtigt, den im Bebauungsplan Nr. 13‘396 des Planungsamtes vom
-2. Juni 2009 (in der Fassung vom 13. Januar 2013) bezeichneten Perimeter mit den erforderlichen
-Baurechten zu belasten.
+2. Juni 2009 (in der Fassung vom 13. Januar 2013) bezeichneten Perimeter mit den erforderlichen Baurechten zu belasten.
 5.
 Innerhalb von einem Radius von rund 500 m müssen mindestens 60 % der im Parkhaus neu
-entstehenden Parkplätze auf Allmend dauernd aufgehoben werden, wobei der dadurch gewonnene
-Freiraum der Aufwertung des öffentlichen Raums zugutekommen muss. Aufgehobene Parkplätze sind
-flankierend mit baulichen Massnahmen zu sichern.
+entstehenden Parkplätze auf Allmend dauernd aufgehoben werden, wobei der dadurch gewonnene Freiraum der Aufwertung des öffentlichen Raums zugutekommen muss. Aufgehobene Parkplätze sind flankierend mit baulichen Massnahmen zu sichern.
 6.
 Der Regierungsrat ergreift Massnahmen, dass die Verkehrsbelastung im St. Alban-Graben in
 Richtung Elisabethenstrasse nicht zunimmt.
@@ -7724,8 +7907,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 III.
 IV. Publikation und Referendum
-Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er unterliegt dem Referendum und
-wird nach Eintritt der Rechtskraft wirksam. 3)
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er unterliegt dem Referendum und wird
+nach Eintritt der Rechtskraft wirksam. 3)
 
 3)
 
@@ -7742,8 +7925,8 @@ Basel
 Clarastrasse / Riehenring / Drahtzugstrasse (Areal Claraturm)
 GRB vom 12. Juni 2013
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 12.1916.01 vom 27. November 2012 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 12. Juni 2013, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+12.1916.01 vom 27. November 2012 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 12. Juni 2013, beschliesst:
 I.
 
 Zonenänderung
@@ -7776,8 +7959,8 @@ Die Versorgung und die Entsorgung für die Dienstleistungs- und Wohnnutzungen er
 weitgehend über die Drahtzugstrasse.
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern die Gesamtkonzeption nicht beeinträchtigt wird.
 III. Publikation
-Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er unterliegt dem Referendum und
-wird nach Eintritt der Rechtskraft wirksam. 2)
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er unterliegt dem Referendum und wird
+nach Eintritt der Rechtskraft wirksam. 2)
 
 1) SG 730.100.
 2)
@@ -7869,8 +8052,8 @@ für den Geltungsbereich des vorliegenden Bebauungsplans aufgehoben.
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
 IV. Aufhebung Bebauungsplan Nr. 60
-Mit Wirksamwerden dieses Grossratsbeschlusses wird der Grossratsbeschluss vom 10. November 1955 betreffend Ergänzung der Speziellen Bauvorschriften für den Gellert vom 16. März 1945
-aufgehoben.
+Mit Wirksamwerden dieses Grossratsbeschlusses wird der Grossratsbeschluss vom 10. November 1955
+betreffend Ergänzung der Speziellen Bauvorschriften für den Gellert vom 16. März 1945 aufgehoben.
 V.
 VI. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 2)
@@ -8001,7 +8184,8 @@ Etappierung: Erfolgt eine etappierte Planung und Realisierung in oder von einzel
 Freiraumnutzung besonders zu berücksichtigen.
 2.2.
 Verkehrliche Erschliessung
-a) Für den Langsamverkehr sind zur Vernetzung der mit A, B, C, D markierten Orte untereinander und nach aussen attraktive Verbindungen zu schaffen. Für den öffentlichen Verkehr sind im Bereich des mit C markierten Ortes die Funktionen der Verkehrsdrehscheibe «Ba- sel-Dreispitz» zu berücksichtigen.
+a) Für den Langsamverkehr sind zur Vernetzung der mit A, B, C, D markierten Orte untereinander und nach aussen attraktive Verbindungen zu schaffen. Für den öffentlichen Verkehr
+sind im Bereich des mit C markierten Ortes die Funktionen der Verkehrsdrehscheibe «Basel-Dreispitz» zu berücksichtigen.
 b) Die Erschliessung des Teilperimeters «Zone 7» sowie die Erschliessung der ausserhalb
 des
 Perimeters liegenden Nutzungen über die mit E und F markierten Punkte ist zu berück- sichtigen.
@@ -8014,13 +8198,15 @@ Gesamtperimeter hat nach einem Konzept zu erfolgen, das ökologische Belange und
 Teilperimeter «Zone NöI»
 a)
 Zulässig sind Nutzungen im öffentlichen Interesse, die vorwiegend dem Bereich Bildung,
-Betreuung und Kultur sowie dem Bereich Infrastruktur, Versorgung und öffentliche Verwaltung dienen. Weitere Nutzungen im öffentlichen Interesse sowie Mantelnutzungen, welche der Hauptnutzung dienlich sind, können zugelassen werden, sofern sie die Haupt- nutzung nicht
-beeinträchtigen. 5)
+Betreuung und Kultur sowie dem Bereich Infrastruktur, Versorgung und öffentliche Verwaltung dienen. Weitere Nutzungen im öffentlichen Interesse sowie Mantelnutzungen,
+welche der Hauptnutzung dienlich sind, können zugelassen werden, sofern sie die Hauptnutzung nicht beeinträchtigen. 5)
 b)
 Wohnnutzung und Lärm: Solange kein anderslautendes, überwiegendes und öffentliches
 Interesse besteht, bleibt die bestehende Nutzung der Betriebswohnungen auch künftig als
 Folgewohnnutzung zulässig.
-
+c)
+Bauliche Anlagen haben sensibel auf die schützenswerten Bestände in Perimeter und
+Nachbarschaft zu reagieren.
 1)
 
 SG 730.100.
@@ -8041,13 +8227,10 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-c)
-
-Bauliche Anlagen haben sensibel auf die schützenswerten Bestände in Perimeter und
-Nachbarschaft zu reagieren.
 2.5.
-Teilperimeter «Zone 4» mit Bebauungsplanpflicht gemäss Ziff. 3
 a)
+
+Teilperimeter «Zone 4» mit Bebauungsplanpflicht gemäss Ziff. 3
 Art der Nutzung: Die Hauptnutzungsart ist Wohnen. Dem Quartierleben und der Quartierversorgung dienende Nebennutzungen sowie die erforderlichen sozialen Infrastruktureinrichtungen sind zulässig. Insbesondere in den Randbereichen des Teilperimeters sind auch
 andere nicht störende Nutzungen zulässig. Die Nutzung der Freiräume ist im Konzept gemäss Ziff.
 2.3 zu berücksichtigen.
@@ -8064,21 +8247,23 @@ zu berücksichtigen.
 2.6.
 Teilbereich «Zone 7» mit Bebauungsplanpflicht gemäss Ziff. 3
 a)
-Art der Nutzung: Zulässig sind die in der Zone 7 zulässigen Nutzungsarten. Von den ge- setzlichen Verkehrseinschränkungen für andere als nach Zone 7 bestimmungsgemäss zulässige Nutzungen kann im Rahmen der Nutzungsplanung gemäss Ziff. 3 nach Vorlage
-eines Verkehrskonzepts und von Massnahmen zur Sicherung eines hohen Anteils von öf- fentlichem und Langsamverkehr abgewichen werden.
+Art der Nutzung: Zulässig sind die in der Zone 7 zulässigen Nutzungsarten. Von den gesetzlichen Verkehrseinschränkungen für andere als nach Zone 7 bestimmungsgemäss zulässige Nutzungen kann im Rahmen der Nutzungsplanung gemäss Ziff. 3 nach Vorlage eines
+Verkehrskonzepts und von Massnahmen zur Sicherung eines hohen Anteils von öffentlichem
+und Langsamverkehr abgewichen werden.
 b)
-Lärm: Im Rahmen der zweiten Planungsstufe gemäss Ziff. 3 sind allfällig erforderliche planerische, gestalterische oder bauliche Massnahmen festzusetzen, durch die nachgewie
-sen ist, dass
-die entsprechenden Planungswerte eingehalten sind.
+Lärm: Im Rahmen der zweiten Planungsstufe gemäss Ziff. 3 sind allfällig erforderliche
+planerische, gestalterische oder bauliche Massnahmen festzusetzen, durch die nachgewiesen ist, dass die entsprechenden Planungswerte eingehalten sind.
 c)
 Baustruktur, Mass der Nutzung und mögliche Höhenentwicklung sind im Folgeverfahren
 zu bestimmen.
 3. Entsprechend diesen Rahmenbedingungen setzt der Regierungsrat als Abschluss eines zweiten Nutzungsplanungsverfahrens die detaillierte Nutzungsordnungen für die Teilperimeter «Zone 4» sowie
-«Zone 7» fest, welche insbesondere die Lage der Baufelder, Dimensionierung der Bauten und Anlagen, Erschliessung und Freiraumnutzungen sowie Festsetzungen zum Lärm beinhalten. Bis zum Abschluss dieses zweiten Verfahrens ist die bisherige Nutzung der Teilperimeter weiterhin zulässig. Auf
-diesen Zeitraum befristete Ausnahmebewilligungen für Bauten und Anlagen sind zulässig, sofern sie
-dem Planungsziel «Nah, kompakt, grün!» nicht widersprechen, wenn wichtige Gründe dafür sprechen
-und wenn die öffentlichen und wesentlichen nachbarlichen Interessen gewahrt werden.
-4. Das zuständige Departement kann geringfügige Abweichungen vom Bebauungsplan ausnahmsweise zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+«Zone 7» fest, welche insbesondere die Lage der Baufelder, Dimensionierung der Bauten und Anlagen,
+Erschliessung und Freiraumnutzungen sowie Festsetzungen zum Lärm beinhalten. Bis zum Abschluss
+dieses zweiten Verfahrens ist die bisherige Nutzung der Teilperimeter weiterhin zulässig. Auf diesen
+Zeitraum befristete Ausnahmebewilligungen für Bauten und Anlagen sind zulässig, sofern sie dem Planungsziel «Nah, kompakt, grün!» nicht widersprechen, wenn wichtige Gründe dafür sprechen und wenn
+die öffentlichen und wesentlichen nachbarlichen Interessen gewahrt werden.
+4. Das zuständige Departement kann geringfügige Abweichungen vom Bebauungsplan ausnahmsweise
+zulassen, sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 
 183
 
@@ -8093,10 +8278,12 @@ Walkeweg / Münchensteinerstrasse
 
 RRB vom 15. Dezember 2020
 
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bauund Planungsgesetzes (BPG) vom 17. November 1999 6) und ergänzend zum Grossratsbeschluss betreffend Gesamtrevision des Zonenplans der Stadt Basel vom 15. Januar 2014 mit dem Bebauungsplan
-Stadtrandentwicklung „Am Walkeweg“ (Gebiet Münchensteinerstrasse, Walkeweg), beschliesst:
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und
+Planungsgesetzes (BPG) vom 17. November 1999 6) und ergänzend zum Grossratsbeschluss betreffend
+Gesamtrevision des Zonenplans der Stadt Basel vom 15. Januar 2014 mit dem Bebauungsplan Stadtrandentwicklung „Am Walkeweg“ (Gebiet Münchensteinerstrasse, Walkeweg), beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 14‘241 des Planungsamtes vom 28. Januar 2020 (rev. 1. September 2020) wird verbindlich erklärt.
+Der Zonenänderungsplan Nr. 14‘241 des Planungsamtes vom 28. Januar 2020 (rev. 1. Septem-ber 2020)
+wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans zweiter Stufe
 1. Der Bebauungsplan Nr. 14‘239 des Planungsamts vom 28. Januar 2020 wird verbindlich erklärt.
 Ergänzend zu den Bebauungsplanvorschriften des Grossratsbeschlusses betreffend Gesamtrevision des
@@ -8263,8 +8450,8 @@ vom 17. November 1999 1), § 8 des Gesetzes über den Natur- und Landschaftsschu
 VII.
 Bebauungsplan Siedlung Belforterstrasse (Gebiet Hegenheimerstrasse, Theodor Herzl-Strasse,
 Michelbacherstrasse, Oltingerstrasse)
-1. Der Bebauungsplan Siedlung Belforterstrasse Nr. 13‘613 des Planungsamts vom 16. November
-2011 wird verbindlich erklärt.
+1. Der Bebauungsplan Siedlung Belforterstrasse Nr. 13‘613 des Planungsamts vom 16. November 2011
+wird verbindlich erklärt.
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1.
 Die Zuständigkeiten für die Beurteilung von Baugesuchen entsprechen denjenigen der Stadtund Dorfbild-Schonzone.
@@ -8424,7 +8611,8 @@ c)
 Es ist eine direkte und sichere Fuss- und Veloverbindung zwischen der Fasanenstrasse und
 der Wiesendamm-Promenade zu gewährleisten.
 d)
-Zulässig sind Bauten und Anlagen gemäss der Grundzone sowie für einen öffentlichen Restaurationsbetrieb.
+Zulässig sind Bauten und Anlagen gemäss der Grundzone sowie für einen öffentlichen
+Restaurationsbetrieb.
 e)
 Es sind 47 öffentliche Parkplätze und 17 Parkplätze für Anlieferung und Angestellte zulässig. Diese sind versiegelt (wasserdicht) auszugestalten, das anfallende Regenwasser ist in
 die Kanalisation abzuführen.
@@ -8493,11 +8681,10 @@ GRB vom 19. März 2014
 Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 101 und 105 des Bau- und Planungsgesetzes
 vom 17. November 1999 1) sowie auf § 11 des Umweltschutzgesetzes Basel-Stadt vom 13. März 1991
 2)
-sowie nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 13.1290.01 vom 27. August 2013 sowie in den Bericht der Bau- und Planungskommission Nr. 13.1290.02 vom 18. Februar
-2014, beschliesst:
+sowie nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 13.1290.01 vom 27. August 2013
+sowie in den Bericht der Bau- und Planungskommission Nr. 13.1290.02 vom 18. Februar 2014, beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13‘704 des Planungsamtes vom 14. Dezember 2012 wird verbindlich
-erklärt.
+Der Zonenänderungsplan Nr. 13‘704 des Planungsamtes vom 14. Dezember 2012 wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
 1. Der Bebauungsplan Nr. 13‘702 des Planungsamtes vom 14. Dezember 2012 wird verbindlich erklärt.
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
@@ -8518,7 +8705,12 @@ Im Baubereich A darf das Gebäude die Pflichtbaulinie entlang des Aeschengrabens
 einer Höhe von 21 m um maximal 5 m überschreiten. Das Erdgeschoss darf die Pflichtbaulinie
 nicht überschreiten. Der Inanspruchnahme von Allmend für diese Auskragung wird zugestimmt. Der Regierungsrat wird ermächtigt, die zur Erstellung dieser Auskragung notwendige
 Fläche mit den entsprechenden Baurechten zu belasten.
-
+e)
+Unmittelbar nach der Fertigstellung und Freigabe des Gebäudes im Baufeld A ist mit dem
+Rückbau der oberirdischen Gebäudeteile im Bereich der Fläche F zu beginnen und der öffentliche Platz gemäss lit. g dieser Vorschriften zu realisieren. Danach ist mit dem Rückbau der
+oberirdischen Gebäudeteile im Bereich des Baufelds B zu beginnen und das Gebäude gemäss
+lit. b dieser Vorschriften zu realisieren. Ab dem Zeitpunkt der Freigabe des Gebäudes im Baufeld A wird der Bestandesschutz für die hier beschriebenen abzubrechenden Gebäudeteile im
+Bereich der Fläche F und Baufeld B aufgehoben.
 1) SG 730.100.
 2)
 
@@ -8528,15 +8720,7 @@ SG 780.100.
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-e)
-
 730.150
-
-Unmittelbar nach der Fertigstellung und Freigabe des Gebäudes im Baufeld A ist mit dem
-Rückbau der oberirdischen Gebäudeteile im Bereich der Fläche F zu beginnen und der öffentliche Platz gemäss lit. g dieser Vorschriften zu realisieren. Danach ist mit dem Rückbau der
-oberirdischen Gebäudeteile im Bereich des Baufelds B zu beginnen und das Gebäude gemäss
-lit. b dieser Vorschriften zu realisieren. Ab dem Zeitpunkt der Freigabe des Gebäudes im Baufeld A wird der Bestandesschutz für die hier beschriebenen abzubrechenden Gebäudeteile im
-Bereich der Fläche F und Baufeld B aufgehoben.
 
 2.2.
 f)
@@ -8544,18 +8728,16 @@ f)
 Bereich C
 Im Baufeld C ist gestützt auf das Resultat eines Varianzverfahrens ein Gebäude mit einer
 maximalen Höhe von 42 m (318 m ü. M.) 10 Geschossen und einer maximalen BGF von
-13‘200 m2 zulässig. Technische Anlagen sind innerhalb der zulässigen Wandhöhe anzu- ordnen. Eine von diesen Vorschriften bezüglich Baufeld, Gebäudehöhe, Geschosszahl ab weichende
-Bebauung ist in einem Bebauungsplan 2. Stufe durch den Regierungsrat zu be schliessen.
+13‘200 m2 zulässig. Technische Anlagen sind innerhalb der zulässigen Wandhöhe anzuordnen. Eine von diesen Vorschriften bezüglich Baufeld, Gebäudehöhe, Geschosszahl ab
+weichende Bebauung ist in einem Bebauungsplan 2. Stufe durch den Regierungsrat zu beschliessen.
 2.3.
 Fläche F
 g)
 Die Fläche F ist gestützt auf das Resultat eines Varianzverfahrens als öffentlicher Platz zu
 gestalten. Oberirdisch dürfen nur der Erschliessung und der Ausstattung des Platzes die- nende
 Bauten und Anlagen erstellt werden. Die öffentliche Zugänglichkeit ist mit einer
-entsprechenden Dienstbarkeit im Grundbuch sicherzustellen. Die Dienstbarkeit darf ohne
-Zustimmung
-der zuständigen Bewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist im
-Grundbuch anzumerken.
+entsprechenden Dienstbarkeit im Grundbuch sicherzustellen. Die Dienstbarkeit darf ohne Zustimmung der zuständigen Bewilligungsbehörde weder geändert noch aufgehoben wer- den. Dies ist im Grundbuch
+anzumerken.
 2.4.
 Allgemeines
 h)
@@ -8568,7 +8750,7 @@ Innerhalb des Planungsperimeters müssen Gebäude zueinander keinen Lichteinfall
 aber einen minimalen Abstand von 6 m einhalten. Gegen Gebäude ausserhalb des Planungsperimeters ist ein Lichteinfallswinkel von 60° einzuhalten. Das Gebäude im Bau- feld A
 muss gegen die Liegenschaft Aeschengraben 21 keinen Lichteinfallswinkel einhalten.
 k)
-Die Erschliessung der unterirdischen Autoeinstellhalle darf nur über den im Plan darge- stellten Punkt erfolgen. Alle Parkplätze sind unterirdisch anzuordnen.
+Die Erschliessung der unterirdischen Autoeinstellhalle darf nur über den im Plan dargestellten Punkt erfolgen. Alle Parkplätze sind unterirdisch anzuordnen.
 l)
 In dem im Plan dargestellten Bereich sind unterirdische Verbindungen zur Erschliessung
 der Autoeinstellhalle auf dem Nachbargrundstück zulässig. Der Inanspruchnahme von Allmend für diese Verbindung wird zugestimmt. Der Regierungsrat wird ermächtigt, die zur
@@ -8582,6 +8764,7 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 III.
 IV. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
+
 3)
 
 Wirksam seit 4. 5. 2014.
@@ -8597,20 +8780,19 @@ Basel
 Dreispitz (Depot) / Münchensteinerstrasse / Walkeweg / Irène Zurkinden-Platz
 GRB vom 4. Juni 2014
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 95, 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und §§ 11 und 13 des Umweltschutzgesetzes BaselStadt (USG BS) vom 13. März 1991 2), nach Einsichtnahme in den Ratschlag des Regierungsrates
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf §§ 95, 101 und 105 Abs. 1 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und §§ 11 und 13 des Umweltschutzgesetzes Basel-Stadt
+(USG BS) vom 13. März 1991 2), nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 13.1557.01 vom 15. Oktober 2013 sowie nach dem mündlichen Antrag der Bau- und Raumplanungskommission und der Umwelt-, Verkehrs- und Energiekommission vom 4. Juni 2014, beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13‘694 des Planungsamtes vom 13. November 2012 wird verbindlich
-erklärt.
+Der Zonenänderungsplan Nr. 13‘694 des Planungsamtes vom 13. November 2012 wird verbindlich erklärt.
 II.
 III.
 IV. Bebauungsplan
 Der Bebauungsplan Nr. 13‘692 des Planungsamtes vom 13. November 2012 wird verbindlich erklärt.
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 1. Zweck
-Der Bebauungsplan bezweckt, dass im Perimeter eine verbesserte Nutzung und Anbindung der Haltestellen des öffentlichen Verkehrs an die umliegenden Räume, eine verbesserte Abstellsituation für
-Zweiräder, eine hochwertige, öffentliche Aussenraumnutzung sowie ein markanter, mischgenutzter
-Hochbau realisiert werden können. Grundlage ist das überarbeitete Wettbewerbsprojekt des Projektteils «Am Depot Dreispitz» des offenen Wettbewerbs Bernoulli-Walkeweg.
+Der Bebauungsplan bezweckt, dass im Perimeter eine verbesserte Nutzung und Anbindung der Haltestellen des öffentlichen Verkehrs an die umliegenden Räume, eine verbesserte Abstellsituation für Zweiräder, eine hochwertige, öffentliche Aussenraumnutzung sowie ein markanter, mischgenutzter Hochbau
+realisiert werden können. Grundlage ist das überarbeitete Wettbewerbsprojekt des Projektteils «Am Depot Dreispitz» des offenen Wettbewerbs Bernoulli-Walkeweg.
 2. Freiraum und öffentliche Nutzungen
 2.1
 
@@ -8708,7 +8890,8 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 V.
 VI.
 VII. Schlussbestimmung
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 3)
 
 3)
 
@@ -8725,8 +8908,10 @@ Basel
 Friedrich Miescher-Strasse / Flughafenstrasse / Im Burgfelderhof
 GRB vom 25. Juni 2014
 
-Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), und nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 13.1289.01 vom 10. September 2013 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 13.1289.02 vom 12. Juni 2014, beschliesst:
+Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1), und nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+13.1289.01 vom 10. September 2013 sowie in den Bericht der Bau- und Raumplanungskommission Nr.
+13.1289.02 vom 12. Juni 2014, beschliesst:
 I. Aufhebung Bebauungsplan
 Der Bebauungsplan Nr. 145 2) vom 15. März 1995 wird aufgehoben.
 II.
@@ -8773,7 +8958,8 @@ Im Rahmen von Wettbewerbsverfahren darf die südöstliche Baufeldgrenze mit unte
 Bauvolumen
 Betreffend Geschossigkeit gelten folgende Vorgaben:
 a)
-Entlang der Friedrich Miescher-Strasse sind maximal vier Vollgeschosse zulässig. Im Rahmen der Wettbewerbe darf eine partielle Fünfgeschossigkeit geprüft und als zulässig
+Entlang der Friedrich Miescher-Strasse sind maximal vier Vollgeschosse zulässig. Im
+Rahmen der Wettbewerbe darf eine partielle Fünfgeschossigkeit geprüft und als zulässig
 erklärt werden.
 b)
 Im übrigen Bereich sind drei Vollgeschosse zulässig. Im Rahmen der Wettbewerbe darf eine partielle Viergeschossigkeit geprüft und als zulässig erklärt werden.
@@ -8844,11 +9030,12 @@ Basel
 Elsässerstrasse / Voltastrasse / Mülhauserstrasse / Wasserstrasse (Areal VoltaOst)
 GRB vom 11. März 2015
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und §§ 22 und 33 des Gesetzes über den kantonalen Finanzhaushalt (Finanzhaushaltsgesetz) vom 16. April 19972 2) sowie nach Einsichtnahme in den Ratschlag
-des Regierungsrates Nr. 12.0622.01 vom 8. Mai 2012 und in den Bericht der Bau- und Raumplanungskommission Nr. 12.0622.02 vom 6. Februar 2015, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) und §§ 22 und 33 des Gesetzes über den kantonalen Finanzhaushalt
+(Finanzhaushaltsgesetz) vom 16. April 19972 2) sowie nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 12.0622.01 vom 8. Mai 2012 und in den Bericht der Bau- und Raumplanungskommission
+Nr. 12.0622.02 vom 6. Februar 2015, beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13‘584 des Planungsamtes vom 23. September 2011 wird verbindlich
-erklärt.
+Der Zonenänderungsplan Nr. 13‘584 des Planungsamtes vom 23. September 2011 wird verbindlich erklärt.
 II. Wohnanteilplan
 Die Änderung des Wohnanteils gemäss Plan Nr. 13‘588 des Planungsamtes vom 23. September 2011
 wird verbindlich erklärt.
@@ -8868,8 +9055,13 @@ Varianzverfahrens, die Zonengrenze entsprechend den neu festzusetzenden Bau- und
 2.2.
 Teilbereich FHKW
 d)
-Im Teilbereich Fernheizkraftwerk sind Nutzungen im öffentlichen Interesse im Bereich Versorgung zulässig. Weitere Nutzungen im öffentlichen Interesse sind zulässig, sofern sie die Hauptnutzung nicht beeinträchtigen.
-
+Im Teilbereich Fernheizkraftwerk sind Nutzungen im öffentlichen Interesse im Bereich
+Versorgung zulässig. Weitere Nutzungen im öffentlichen Interesse sind zulässig, sofern sie
+die Hauptnutzung nicht beeinträchtigen.
+Für die bestehende Wohnnutzung an der Wasserstrasse 31 und 33 gelten die Vorschriften
+über den Bestandesschutz gemäss Bau- und Planungsgesetz sinngemäss. Neubauten müssen gegen
+die bestehenden Wohnnutzungen einen Lichteinfall von 60° einhalten. Zur
+Gewährleistung einer hohen städtebaulichen und architektonischen Qualität ist ein Varianzverfahren durchzuführen.
 1) SG 730.100
 2)
 
@@ -8881,10 +9073,6 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-Für die bestehende Wohnnutzung an der Wasserstrasse 31 und 33 gelten die Vorschriften
-über den Bestandesschutz gemäss Bau- und Planungsgesetz sinngemäss. Neubauten müssen gegen
-die bestehenden Wohnnutzungen einen Lichteinfall von 60° einhalten. Zur
-Gewährleistung einer hohen städtebaulichen und architektonischen Qualität ist ein Vari- anzverfahren durchzuführen.
 2.3. Teilbereich Ost
 e)
 Im Teilbereich Ost sind Nutzungen im öffentlichen Interesse im Bereich Bildung und Versorgung zulässig. Weitere Nutzungen im öffentlichen Interesse sind zulässig, sofern sie die
@@ -8910,7 +9098,8 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 IV.
 V.
 VI. Publikation
-Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
+Dieser Beschluss ist zu publizieren; er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft
+wirksam. 3)
 
 3)
 
@@ -8927,8 +9116,9 @@ Basel
 Nauenstrasse / Gartenstrasse / Heumattstrasse (Areal BIZ)
 GRB vom 11. März 2015
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 14.1588.01 vom 18. November 2014 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 11. März 2015, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+14.1588.01 vom 18. November 2014 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 11. März 2015, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13‘812 des Planungsamtes vom 14. Juli 2014 wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
@@ -8957,12 +9147,13 @@ realisiert werden, sofern dadurch die insgesamt zulässige BGF gemäss Vorschrif
 überschritten wird. Die maximale Höhe wird durch den Lichteinfallswinkel von 60° und den
 2 Stunden-Schatten begrenzt. Der Regierungsrat wird ermächtigt, die zur Realisierung dieser
 zusätzlichen Nutzung notwendigen Bestimmungen in einem weiteren Planungsverfahren, gestützt auf die Ergebnisse eines Varianzverfahrens, zu erlassen, namentlich bezüglich Gebäudehöhe, Geschosszahl, Ausdehnung und Gebäudestellung.
-3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch
-die Gesamtkonzeption nicht beeinträchtigt wird.
+3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
+Gesamtkonzeption nicht beeinträchtigt wird.
 III. Einschränkung des Geltungsbereichs des Bebauungsplans Nr. 108
-Der Grossratsbeschluss betreffend die Festsetzung eines Überbauungsplanes für das Areal der Bank
-für Internationalen Zahlungsausgleich (BIZ) an der Nauenstrasse, Gartenstrasse, Heumattstrasse vom
-13. Mai 1971 wird für den Geltungsbereich des Baubereichs B des vorliegenden neuen Bebauungsplans aufgehoben.
+Der Grossratsbeschluss betreffend die Festsetzung eines Überbauungsplanes für das Areal der Bank für
+Internationalen Zahlungsausgleich (BIZ) an der Nauenstrasse, Gartenstrasse, Heumattstrasse vom 13.
+Mai 1971 wird für den Geltungsbereich des Baubereichs B des vorliegenden neuen Bebauungsplans
+aufgehoben.
 1)
 
 SG 730.100
@@ -8975,8 +9166,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 IV. Einschränkung des Geltungsbereichs des Bebauungsplans Nr. 130
 Der Grossratsbeschluss betreffend spezielle Bauvorschriften für das Gebiet zwischen Binningerstrasse,
-Steinentorberg, Nauenstrasse, Heumattstrasse, Gartenstrasse, Centralbahnstrasse und Bahnareal (Spezielle Bauvorschriften Binninger-, Gartenstrasse) vom 17. Dezember 1987 wird im Geltungsbereich
-des vorliegenden neuen Bebauungsplans aufgehoben.
+Steinentorberg, Nauenstrasse, Heumattstrasse, Gartenstrasse, Centralbahnstrasse und Bahnareal (Spezielle Bauvorschriften Binninger-, Gartenstrasse) vom 17. Dezember 1987 wird im Geltungsbereich des
+vorliegenden neuen Bebauungsplans aufgehoben.
 V. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 2)
 
@@ -8996,10 +9187,10 @@ Petersgraben / Spitalstrasse / Schanzenstrasse / Klingelbergstrasse / Hebelstras
 (Areal Universitätsspital)
 GRB vom 20. Mai 2015
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 101 des Bau- und Planungsgesetzes (BPG)
-vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 14.0993.02
-vom 8. Juli 2014 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 14.0993.03 vom
-25. März 2015, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 101 des Bau- und Planungsgesetzes (BPG) vom
+17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrats Nr. 14.0993.02 vom
+8. Juli 2014 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 14.0993.03 vom 25.
+März 2015, beschliesst:
 I. Festsetzung eines Bebauungsplans
 1. Der Bebauungsplan Nr. 13‘778 (a und b) des Planungsamtes vom 17. März 2014 wird verbindlich
 erklärt.
@@ -9175,9 +9366,7 @@ Der Beschluss des Regierungsrates betreffend ergänzende Vorschriften für die G
 auf der westlichen Seite der Schwarzwaldallee zwischen der Rosentalstrasse und der Maulbeerstrasse
 vom 31. Juli 1956 wird mit dem dazugehörigen Überbauungsplan Nr. 7302 aufgehoben.
 IV. Publikation
-Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er wird sofort wirksam.
-
-2)
+Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren; er wird sofort wirksam. 2)
 
 2)
 
@@ -9194,12 +9383,12 @@ Basel
 St. Alban-Anlage / Engelgasse / Lange Gasse / Areal Helvetia Campus
 GRB vom 28. Oktober 2015
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 15.0646.01 vom 12. Mai 2015 sowie in den Bericht der Bau- und Raumplanungskommission
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1) nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+15.0646.01 vom 12. Mai 2015 sowie in den Bericht der Bau- und Raumplanungskommission
 Nr. 15.0646.02 vom 2. September 2015, beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13‘839 des Planungsamtes vom 12. Dezember 2014 wird verbindlich
-erklärt.
+Der Zonenänderungsplan Nr. 13‘839 des Planungsamtes vom 12. Dezember 2014 wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
 1. Der Bebauungsplan Nr. 13‘837 des Planungsamtes vom 30. März 2015 wird verbindlich erklärt.
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
@@ -9276,9 +9465,8 @@ Gellertstrasse / Redingstrasse / Lehenmattstrasse / Stadionstrasse
 (ehemals Areal De Bary)
 GRB vom 17. Dezember 2015
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und § 11 Abs. 3 und 5 des Umweltschutzgesetzes
-Basel-Stadt (USG BS) vom 13. März 1991 2) nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 15.1543.01 vom 29. September 2015 und nach dem mündlichen Antrag der Bau- und
-Raumplanungskommission vom 17. Dezember 2015, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und § 11 Abs. 3 und 5 des Umweltschutzgesetzes BaselStadt (USG BS) vom 13. März 1991 2) nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+15.1543.01 vom 29. September 2015 und nach dem mündlichen Antrag der Bau- und Raumplanungskommission vom 17. Dezember 2015, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr.13‘863 des Planungsamtes vom 28. April 2015 wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
@@ -9394,6 +9582,9 @@ Bei sämtlichen Wohnungen ist sicherzustellen, ass sie ohne zusätzlichen baulic
 an das Kommunikationsnetz der Gemeinde angeschlossen werden können.
 Die Fläche zwischen Bau- und Strassenlinie darf soweit versiegelt werden, als dies für die Zugänge und Zufahrten nötig ist. Im Bereich A darf die Fläche - abgestimmt auf die Erdgeschossnutzung - als versiegelter Vorplatz gestaltet werden. Mit dem Baubegehren ist ein Umgebungsgestaltungsplan für die Bereiche A, B und C einzureichen.
 
+Geringfügige Abweichungen, Ausnahmen
+3. Der Gemeinderat wird ermächtigt, geringfügige Abweichungen von den Bebauungsplanvor-schriften
+zuzulassen, sofern dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt werden.
 1) Vom Bau- und Verkehrsdepartement genehmigt am 15. 4. 2014.
 2)
 
@@ -9404,10 +9595,6 @@ SG 730.100.
 Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
-
-Geringfügige Abweichungen, Ausnahmen
-3. Der Gemeinderat wird ermächtigt, geringfügige Abweichungen von den Bebauungsplanvorschriften zuzulassen, sofern dadurch die Gesamtkonzeption und das Siedlungsbild nicht beeinträchtigt
-werden.
 
 Dieser Beschluss wird mit Rechtsmittelbelehrung publiziert; er unterliegt der Genehmigung durch das
 Bau- und Verkehrsdepartement.
@@ -9429,9 +9616,9 @@ Grenzacherstrasse / Peter Rot-Strasse / Wettsteinallee / Beuggenweg
 (Roche Nordareal)
 GRB vom 8. Juni 2016
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 15.1824.01 vom 24. November 2015 sowie in den Bericht der Bau- und Raumplanungskommission und dem Mitbericht der Umwelt-, Verkehrs- und Energiekommission Nr. 15.1824.02 vom 4. Mai
-2016, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+15.1824.01 vom 24. November 2015 sowie in den Bericht der Bau- und Raumplanungskommission und
+dem Mitbericht der Umwelt-, Verkehrs- und Energiekommission Nr. 15.1824.02 vom 4. Mai 2016, beschliesst:
 
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13’873 des Planungsamtes vom 26. Mai 2015 wird verbindlich erklärt.
@@ -9442,21 +9629,21 @@ II. Festsetzung eines Bebauungsplans
 2.1.1. Sofern nicht anders bestimmt, ist die Bruttogeschossfläche sowie die zulässige Anzahl Geschosse frei.
 2.1.2. Zulässig sind industrielle Nutzungen sowie die zum Betrieb notwendigen weiteren Nutzungen
 wie Büro, Labor, Gastronomie und Logistik.
-2.1.3. Gebäude haben sich in die im Plan dargestellte rasterartige Bebauungsstruktur einzuordnen.
-Der Abstand von Gebäuden zur Baulinie darf in diesem Rahmen frei gewählt werden.
-2.1.4. Innerhalb des Areals haben Gebäude einen minimalen Abstand zueinander von 9 m einzuhalten. Im Abstandsbereich sind Provisorien, Vordächer, Balkone, technische Anlagen sowie untergeordnete Verbindungsbauten zulässig. Unterirdische Gebäudeteile müssen keine Abstände
-einhalten.
+2.1.3. Gebäude haben sich in die im Plan dargestellte rasterartige Bebauungsstruktur einzuordnen. Der
+Abstand von Gebäuden zur Baulinie darf in diesem Rahmen frei gewählt werden.
+2.1.4. Innerhalb des Areals haben Gebäude einen minimalen Abstand zueinander von 9 m einzuhalten.
+Im Abstandsbereich sind Provisorien, Vordächer, Balkone, technische Anlagen sowie untergeordnete Verbindungsbauten zulässig. Unterirdische Gebäudeteile müssen keine Abstände einhalten.
 2.1.5. Technische und sicherheitsrelevante Anlagen die über dem Dach liegen müssen, sind soweit
 möglich und verhältnismässig innerhalb einer Dachprofillinie von 45° an zuordnen.
 2.1.6. Mittels eines Mobilitätskonzepts ist die umweltfreundliche Verkehrsmittelnutzung zu fördern.
 Es ist jeweils im Rahmen des Baubewilligungsverfahrens über den Stand der Umsetzung Bericht zu erstatten.
-2.1.7. Der Aussenraum gegen die Grundstücksgrenze ist nach einem übergeordneten Konzept und
-mit Blick auf die Nachbarschaft qualitativ hochwertig und soweit möglich öffentlich und begrünt zu gestalten.
-2.1.8. Von der gemäss Gesetzgebung und Norm vorgesehenen Aufteilung der Veloparkplätze in
-Kurz- und Langzeitparkplätze kann abgewichen werden. Es sind jedoch mindes tens 5 % der
+2.1.7. Der Aussenraum gegen die Grundstücksgrenze ist nach einem übergeordneten Konzept und mit
+Blick auf die Nachbarschaft qualitativ hochwertig und soweit möglich öffentlich und begrünt
+zu gestalten.
+2.1.8. Von der gemäss Gesetzgebung und Norm vorgesehenen Aufteilung der Veloparkplätze in Kurzund Langzeitparkplätze kann abgewichen werden. Es sind jedoch mindes
+tens 5 % der
 zu erstellenden Veloabstellplätze als Kurzzeitparkplätze, d.h. ebenerdig und nahe bei den Eingängen anzuordnen.
-2.1.9. Der Parkplatztransfer gemäss § 11 PPV ist auf zehn Jahre beschränkt. Die Parzellen 8/383
-(Roche Südareal) sowie 8/424 (Areal Eisenbahnweg) sind davon ausgenommen.
+2.1.9. Der Parkplatztransfer gemäss § 11 PPV ist auf zehn Jahre beschränkt. Die Parzellen 8/383 (Roche Südareal) sowie 8/424 (Areal Eisenbahnweg) sind davon ausgenommen.
 1)
 
 SG 730.100.
@@ -9467,8 +9654,8 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-2.1.10. Der Fuss- und Fahrradweg Solitude-Promenade zwischen Schwarzwaldallee und Stachelrain
-ist im Einvernehmen mit den zuständigen Behörden so auszubauen, dass der Langsamverkehr
+2.1.10. Der Fuss- und Fahrradweg Solitude-Promenade zwischen Schwarzwaldallee und Stachelrain ist
+im Einvernehmen mit den zuständigen Behörden so auszubauen, dass der Langsamverkehr
 durchgängig ohne Engpässe und gegenseitige Behinderung zirkuliert. Spätestens nach Erstellung des neuen Forschungszentrums an der Grenzacherstrasse ist die gesamte Solitude-Promenade im Einvernehmen mit den zuständigen Behörden entsprechend umzugestalten.
 2.2. Bereich Mitte
 2.2.1. Im Bereich Mitte sind Gebäude mit einer maximalen Wandhöhe von 40 m zulässig.
@@ -9491,13 +9678,14 @@ Baubereich J: Wandhöhe 34 m
 und sicherheitsrelevante Anlagen überschritten werden.
 2.3.4. Im Baubereich B sind untergeordnete überdeckte oder abgeschlossene Servicenutzungen über
 dem Dach zulässig, sofern sie dem Aufenthalt im Freien dienen.
-2.3.5. Ein sachgerechter Erhalt der bestehenden Bausubstanz im Baubereich I ist unter dem Vorbehalt der betrieblichen Anforderungen und der Verhältnismässigkeit anzustreben.
+2.3.5. Ein sachgerechter Erhalt der bestehenden Bausubstanz im Baubereich I ist unter dem Vorbehalt
+der betrieblichen Anforderungen und der Verhältnismässigkeit anzustreben.
 2.4. Bebauungsplan Wettsteinallee
-2.4.1. In Abweichung von den vorstehenden Vorschriften gelten für den Bereich Bebauungsplan
-Wettsteinallee folgende Bestimmungen:
+2.4.1. In Abweichung von den vorstehenden Vorschriften gelten für den Bereich Bebauungsplan Wettsteinallee folgende Bestimmungen:
 2.4.2. Bauliche Nutzung
 a) Auf den Baufeldern 1 bis 6 sind mit den Bautypen A, B und C maximal 338'000 m3 oberirdisches Bauvolumen für Industrie und Dienstleistung zulässig.
-b) Zwischen den Baufeldern sind in den dargestellten Bereichen der Zwischenräume zusätzlich je maximal 1’500 m3 oberirdisches Bauvolumen für Verbindungsbauten zulässig. Ein Verbindungsbau darf maximal zwei Geschosse und 500 m3 oberirdisches Bauvolumen beinhalten.
+b) Zwischen den Baufeldern sind in den dargestellten Bereichen der Zwischenräume zusätzlich
+je maximal 1’500 m3 oberirdisches Bauvolumen für Verbindungsbauten zulässig. Ein Verbindungsbau darf maximal zwei Geschosse und 500 m3 oberirdisches Bauvolumen beinhalten.
 2.4.3. Bauvolumen
 a) Als massgebliches Bauvolumen gilt das oberhalb des massgebenden Terrains liegende Volumen des Baukörpers in seinen Aussenmassen inklusive der umschlossenen und witterungsgeschützten Dachaufbauten.
 b) Geschosse und Bauteile, welche unterhalb des massgebenden Terrains liegen, zählen nicht
@@ -9513,33 +9701,38 @@ Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-b) Im inneren Baubereich beträgt die maximale Gebäudehöhe 40 m. Im äusseren Baubereich
-ist innerhalb der Dachprofillinie von 45° eine maximale Gebäudehöhe von 24,5 m zulässig.
+b) Im inneren Baubereich beträgt die maximale Gebäudehöhe 40 m. Im äusseren Baubereich ist
+innerhalb der Dachprofillinie von 45° eine maximale Gebäudehöhe von 24,5 m zulässig.
 c) Die primäre Bebauung beschränkt sich auf die Baufelder 1 bis 6. Zwischen den Baufeldern
-ist ein minimaler Abstand von 10 m einzuhalten. Der Abstand darf durch seitliche Auskragungen unterschritten werden. Der Abstand für den minimalen Tageslichtbezug ständiger
-Arbeitsplätze ist einzuhalten.
+ist ein minimaler Abstand von 10 m einzuhalten. Der Abstand darf durch seitliche Auskragungen unterschritten werden. Der Abstand für den minimalen Tageslichtbezug ständiger Arbeitsplätze ist einzuhalten.
 2.4.6. Bautypen
-a) Auf den Baufeldern 1 bis 6 sind die Bautypen A, B und C ohne eine bestimmte Reihenfolge zulässig. Die dargestellten Bauvolumen der Bautypen zeigen die maximal zulässige oberirdische Ausdehnung auf.
+a) Auf den Baufeldern 1 bis 6 sind die Bautypen A, B und C ohne eine bestimmte Reihenfolge
+zulässig. Die dargestellten Bauvolumen der Bautypen zeigen die maximal zulässige oberirdische Ausdehnung auf.
 b) Bautyp A hat eine maximale Gebäudehöhe von 24,5 m. Bautyp B und C haben im äusseren
-Baubereich eine maximale Gebäudehöhe von 20,5 m und im inneren Baubereich eine maximale Gebäudehöhe von 40 m. Bautyp C kann ab der nördlichen Vorderkante des erhöhten Gebäudeteils und ab dem 2. Obergeschoss seitlich bis zu 7 m auskragen.
+Baubereich eine maximale Gebäudehöhe von 20,5 m und im inneren Baubereich eine maximale
+Gebäudehöhe von 40 m. Bautyp C kann ab der nördlichen Vorderkante des erhöhten Gebäudeteils und ab dem 2. Obergeschoss seitlich
+bis zu 7 m auskragen.
 c) Maximal vier der sechs Baukörper und höchstens zwei Baukörper nebeneinander dürfen die
 maximale Gebäudehöhe von 24,5 m überschreiten und eine maximale Gebäudehöhe von 40 m
 erreichen.
-d) Seitliche Auskragungen sind in den dargestellten Bereichen ab der Höhe der Dachoberkante des benachbarten Baukörpers zulässig. Konstruktiv bedingte Überlappungen der benachbarten Gebäudeteile sind minimal zu halten.
-e) Die maximale Gebäudehöhe darf nur durch unbeachtliche Bauteile wie technische Dachaufbauten und Fluchttreppenhäuser überragt werden. Sie sind ab den Gebäudefluchten innerhalb der 45° Dachprofillinie anzuordnen.
+d) Seitliche Auskragungen sind in den dargestellten Bereichen ab der Höhe der Dach-oberkante
+des benachbarten Baukörpers zulässig. Konstruktiv bedingte Überlappungen der benachbarten
+Gebäudeteile sind minimal zu halten.
+e) Die maximale Gebäudehöhe darf nur durch unbeachtliche Bauteile wie technische Dachaufbauten und Fluchttreppenhäuser überragt werden. Sie sind ab den Gebäudefluchten innerhalb
+der 45° Dachprofillinie anzuordnen.
 2.4.7. Frei- und Grünräume
 a) Zur Sicherung der Grünwirkung und im Sinn des ökologischen Ersatzes und Ausgleichs für
-die Grünflächen auf der Parzelle 1943 Sektion 8 (Roche Nordareal) wird die südliche
-Baumallee an der Wettsteinallee bis zur Schwörstadter Anlage verlängert. Die Firma F. Hoffmann-La Roche AG trägt die ausschliesslich im Zusammenhang mit der Verlängerung der
-Baumallee entstehenden Kosten für die Anpassungen auf Allmend und die Pflanzung der Alleebäume vollumfänglich.
+die Grünflächen auf der Parzelle 1943 Sektion 8 (Roche Nordareal) wird die südliche Baumallee
+an der Wettsteinallee bis zur Schwörstadter Anlage verlängert. Die Firma F. Hoffmann-La Roche AG trägt die ausschliesslich im Zusammenhang mit der Verlängerung der Baumallee entstehenden Kosten für die
+Anpassungen auf Allmend und die Pflanzung der Alleebäume
+vollumfänglich.
 b) Ein Grünraumkonzept zeigt Ersatzmassnahmen und Ausgleich auf.
-c) Im Rahmen der Baubewilligungsverfahren der Neubauten ist entlang der Wettsteinallee eine zusammenhängende Umgebungsgestaltung aufzuzeigen.
+c) Im Rahmen der Baubewilligungsverfahren der Neubauten ist entlang der Wettsteinallee eine
+zusammenhängende Umgebungsgestaltung aufzuzeigen.
 d) Die Höhendifferenz zwischen dem Firmengelände und der Wettsteinallee ist durch einen
 kontinuierlichen Geländeverlauf auf dem Areal auszugleichen.
 2.5. Mehrwertabgabe
-2.5.1. Ausgangswert zur Berechnung der Mehrwertabgabe, bezogen auf den gesamten Planungsperimeter, ist die Ausnutzungsziffer von 3.0 bzw. die höhere Ausnutzung des Bestandes
-zum Zeitpunkt der Rechtskraft dieses Bebauungsplans. Zum Zeitpunkt der Rechtskraft ist der
-zuständigen Fachstelle ein entsprechender verifizierter Nachweis über die bestehende Ausnutzung vorzulegen.
+2.5.1. Ausgangswert zur Berechnung der Mehrwertabgabe, bezogen auf den gesamten Pla-nungsperimeter, ist die Ausnutzungsziffer von 3.0 bzw. die höhere Ausnutzung des Bestandes zum Zeitpunkt der Rechtskraft dieses Bebauungsplans. Zum Zeitpunkt der Rechtskraft ist der zuständigen Fachstelle ein entsprechender verifizierter Nachweis über die bestehende Ausnutzung vorzulegen.
 3. Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch die
 Gesamtkonzeption nicht beeinträchtigt wird.
 III. Aufhebung eines Erlasses
@@ -9569,26 +9762,32 @@ Basel
 Areal Felix Platter / Luzernerring / Burgfelderstrasse / Ensisheimerstrasse / Hegenheimerstrasse
 GRB vom 20. Oktober 2016
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), und §§ 26 und 51 des Gesetzes über den kantonalen Finanzhaushalt (Finanzhaushaltsgesetz) vom 14. März 20122) und nach Einsichtnahme in den Ratschlag
-des Regierungsrates Nr. 16.0390.01 vom 12. April 2016 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 16.0390.02 vom 31. August 2016, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), und §§ 26 und 51 des Gesetzes über den kantonalen Finanzhaushalt (Finanzhaushaltsgesetz) vom 14. März 20122) und nach Einsichtnahme in den Ratschlag des
+Regierungsrates Nr. 16.0390.01 vom 12. April 2016 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 16.0390.02 vom 31. August 2016, beschliesst:
 
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13’900 des Planungsamtes vom 12. November 2015 wird verbindlich
-erklärt.
+Der Zonenänderungsplan Nr. 13’900 des Planungsamtes vom 12. November 2015 wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
 1. Der Bebauungsplan Nr. 13’898 des Planungsamtes vom 12. November 2015 wird verbindlich erklärt.
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
 2.1
-Für den Planungsperimeter wird ein zweistufiges Bebauungsplanverfahren festgesetzt. In einem ersten Schritt werden folgende Rahmenvorgaben für die zweite Bebauungsplanstufe verbindlich erklärt:
+Für den Planungsperimeter wird ein zweistufiges Bebauungsplanverfahren festgesetzt. In einem
+ersten Schritt werden folgende Rahmenvorgaben für die zweite Bebauungsplanstufe verbindlich
+erklärt:
 a) Die Detail-Parameter der städtebaulichen Konzeption werden auf der Grundlage eines Varianzverfahrens bestimmt.
 b) Gestützt auf das Ergebnis des Varianzverfahrens können bis maximal 68’000m2 Bruttogeschossfläche, bis zu 8 Vollgeschosse sowie Wand- und Gebäudehöhen bis maximal 27 m
 zugelassen werden. Bei 8 Vollgeschossen sind keine Dachgeschosse zulässig.
 c) Der Wohnanteil beträgt mindestens 80 %.
 d) Es ist ausreichend Raum für mindestens zwei Kindergärten mit zugehörigen Freiflächen
 vorzusehen.
-e) Innerhalb des Planungsperimeters sind durchgehende öffentlich zugängliche Wegverbindungen und Flächen vorzusehen, welche die Einbettung in die umgebenden Quartiere unterstützen.
+e) Innerhalb des Planungsperimeters sind durchgehende öffentlich zugängliche Wegverbin-dungen und Flächen vorzusehen, welche die Einbettung in die umgebenden Quartiere unter-stützen.
 f) Die Anordnung und die Gestaltung von Freiräumen berücksichtigen auch die naturräumliche Vernetzung zwischen dem Bachgrabengebiet und dem Kannenfeldpark.
-
+2.2
+Der zur Realisierung von Bauvorhaben notwendige Bebauungsplan zweiter Stufe mit der detaillierten Bau- und Nutzungsordnung wird vom Regierungsrat erlassen. Er kann im Rahmen
+der Bestimmungen von Ziff. 2.1 insbesondere beinhalten: Die definitive zulässige bauliche
+Ausnutzung mit Festsetzungen zu Lage und Ausmass von Bauten, Nutzungen und Freiräumen,
+Festsetzungen zur Sicherung der funktionalen, gestalterischen und ökologischen Qualität von
+Bauten und Freiräumen, Festsetzungen zur Ausweisung von öffentlichen bzw. öffentlich zugänglichen Flächen sowie zur inneren Erschliessung und Parkierung.
 1) SG 730.100.
 2
 
@@ -9598,22 +9797,13 @@ SG 610.100.
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-2.2
-
 730.150
 
-Der zur Realisierung von Bauvorhaben notwendige Bebauungsplan zweiter Stufe mit der detaillierten Bau- und Nutzungsordnung wird vom Regierungsrat erlassen. Er kann im Rahmen
-der Bestimmungen von Ziff. 2.1 insbesondere beinhalten: Die definitive zulässige bauliche
-Ausnutzung mit Festsetzungen zu Lage und Ausmass von Bauten, Nutzungen und Freiräumen,
-Festsetzungen zur Sicherung der funktionalen, gestalterischen und ökologischen Qualität von
-Bauten und Freiräumen, Festsetzungen zur Ausweisung von öffentlichen bzw. öffentlich zugänglichen Flächen sowie zur inneren Erschliessung und Parkierung.
-
 III. Abweisung der Einsprachen
-Die gegen die genannten Nutzungsplanmassnahmen eingegangenen Einsprachen, die im Ratschlag
-aufgeführt sind, werden abgewiesen, soweit darauf eingetreten werden kann.
+Die gegen die genannten Nutzungsplanmassnahmen eingegangenen Einsprachen, die im Ratschlag aufgeführt sind, werden abgewiesen, soweit darauf eingetreten werden kann.
 IV. Widmung
-Eine Fläche der Parzelle 1689 in Sektion 2 von rund 34‘000 m2 (Geviert Luzernerring, Burgfelderstrasse, Ensisheimerstrasse und Hegenheimerstrasse) und die Gebäude Ensisheimerstrasse 2, 4, 6, 8,
-14, Hegenheimerstrasse 166 inkl. Hauptgebäude und Schwesternhäuser sind vom Verwaltungsvermögen ins Finanzvermögen zu übertragen. (Inkraftsetzung per 1. Juli 2018)
+Eine Fläche der Parzelle 1689 in Sektion 2 von rund 34‘000 m2 (Geviert Luzernerring, Burgfelderstrasse,
+Ensisheimerstrasse und Hegenheimerstrasse) und die Gebäude Ensisheimerstrasse 2, 4, 6, 8, 14, Hegenheimerstrasse 166 inkl. Hauptgebäude und Schwesternhäuser sind vom Verwaltungsvermögen ins Finanzvermögen zu übertragen. (Inkraftsetzung per 1. Juli 2018)
 V. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und wird nach Eintritt der Rechtskraft wirksam. 3)
 
@@ -9642,17 +9832,18 @@ Bereich Luzernerring, Burgfelderstrasse, Ensisheimerstrasse, Hegenheimerstrasse 
 2. Bebauung
 2.1
 Oberirdische Gebäude sind unter Wahrung der übrigen Bebauungsplanvorschriften nur in den
-Baufeldern B1, B2.1, B2.2 und B3 zulässig. Ausgenommen von dieser Beschränkung sind untergeordnete Bauten, die der Ausstattung der Freiflächen oder der Erschliessung dienen und
-sich gut in die städtebauliche Konzeption einordnen. Über das Baufeld hinausragende Bauteile sind nur zulässig, wenn sie eine gute städtebauliche und architektonische Gesamtwirkung
-erzielen und die Baufeldgrenze nicht mehr als 1,5 m überschreiten.
+Baufeldern B1, B2.1, B2.2 und B3 zulässig. Ausgenommen von dieser Beschränkung sind untergeordnete Bauten, die der Ausstattung der Freiflächen oder der Erschliessung dienen und sich
+gut in die städtebauliche Konzeption einordnen. Über das Baufeld hinausragende Bautei-le sind
+nur zulässig, wenn sie eine gute städtebauliche und architektonische Gesamtwirkung erzielen
+und die Baufeldgrenze nicht mehr als 1,5 m überschreiten.
 2.2
-Die Verteilung der zulässigen Bruttogeschossfläche auf die Baufelder richtet sich nach den
-Vorschriften der Ziffern 2.5 bis 2.7. Die jeweils maximal zulässige Bruttogeschossfläche kann
-durch Transfer zwischen den Baufeldern überschritten werden. Maximal können 2’000 m2 der
-zulässigen Bruttogeschossfläche zwischen den Baufeldern transferiert werden, sofern die übrigen Vorschriften eingehalten sind.
+Die Verteilung der zulässigen Bruttogeschossfläche auf die Baufelder richtet sich nach den Vorschriften der Ziffern 2.5 bis 2.7. Die jeweils maximal zulässige Bruttogeschossfläche kann durch
+Transfer zwischen den Baufeldern überschritten werden. Maximal können 2’000 m2 der zulässigen Bruttogeschossfläche zwischen den Baufeldern transferiert werden, sofern die übrigen
+Vorschriften eingehalten sind.
 2.3
-Die Grundfläche offener Bauten und Bauteile, die dem Aufenthalt im Freien dienen, wird
-nicht an die Bruttogeschossfläche angerechnet, soweit sie kleiner als 20 % der zulässigen anrechenbaren Bruttogeschossfläche ist, darüber hinaus zur Hälfte.
+Die Grundfläche offener Bauten und Bauteile, die dem Aufenthalt im Freien dienen, wird nicht
+an die Bruttogeschossfläche angerechnet,
+soweit sie kleiner als 20 % der zulässigen anrechenbaren Bruttogeschossfläche ist, darüber hinaus zur Hälfte.
 2.4
 Innerhalb der Baufelder wird die Wandhöhe nicht durch Lichteinfallswinkel beschränkt. Fensterflächen werden für eine ausreichende Belichtung angerechnet, wenn ein Lichteinfallswinkel
 von 60° nicht überschritten wird.
@@ -9660,8 +9851,7 @@ von 60° nicht überschritten wird.
 Baufeld B1
 a) Die maximal zulässige Bruttogeschossfläche beträgt 43’000 m2.
 b) Die maximale Wandhöhe exklusive unbeachtliche Bauteile beträgt 297 m ü. M.
-c) Für das gesamte Baufeld ist ein einheitliches Höhenniveau der nach aussen gerichteten
-Traufkante einzuhalten.
+c) Für das gesamte Baufeld ist ein einheitliches Höhenniveau der nach aussen gerichteten Traufkante einzuhalten.
 d) Zulässig sind maximal 7 Vollgeschosse ohne zusätzliches Dachgeschoss.
 2.6
 Baufelder B2.1 und B2.2
@@ -9694,18 +9884,16 @@ Die Teilfläche G ist als Grünanlage zu gestalten. Die IWB-Bezirksstation an de
 3.3
 Die mit Ö1 und Ö2 bezeichneten Bereiche sind für die Öffentlichkeit dauernd zugänglich zu
 halten, soweit sie nicht durch zulässige Gebäude in den Baufeldern B2.1 und B2.2 sowie die
-IWB-Bezirksstation an der Hegenheimerstrasse im Bereich Ö2 besetzt sind. Dies ist mittels
-einer Dienstbarkeit, die ohne Zustimmung der Bewilligungsbehörde nicht gelöscht werden
-darf, im Grundbuch zu sichern.
+IWB-Bezirksstation an der Hegenheimerstrasse im Bereich Ö2 besetzt sind. Dies ist mittels einer Dienstbarkeit, die ohne Zustimmung der Bewilligungsbehörde nicht gelöscht werden darf,
+im Grundbuch zu sichern.
 3.4
 Die mit Pfeilen bezeichneten Verbindungen a - a und b - b müssen auf mindestens 4 m Breite
 und 4 m Höhe öffentlich zugänglich sein. Dies ist mittels einer Dienstbarkeit, die ohne Zustimmung der Bewilligungsbehörde nicht gelöscht werden darf, im Grundbuch zu sichern.
 4. Verkehr
 4.1
 Oberirdische Flächen für den motorisierten Individualverkehr einschliesslich Parkplätze sind
-nicht zulässig. Ausnahmen zum Beispiel für Zufahrten zur unterirdischen Einstellhalle, zur
-Anlieferung oder für Notzufahrten sind möglich, sofern sie die städtebauliche Konzeption
-nicht beeinträchtigen.
+nicht zulässig. Ausnahmen zum Beispiel für Zufahrten zur unterirdischen Einstellhalle, zur Anlieferung oder für Notzufahrten sind möglich, sofern sie die städtebauliche Konzeption nicht
+beeinträchtigen.
 4.2
 In einer unterirdischen Einstellhalle sind maximal 200 Parkplätze zulässig. Zugunsten von
 Quartier-Parkplätzen kann die Anzahl um maximal 40 Parkplätze erhöht werden. Die unterirdische Einstellhalle darf weder an die Ensisheimerstrasse noch an die Burgfelderstrasse angeschlossen werden. Die Zu- und Wegfahrten sind in ausreichender Distanz zu Kreuzungen und
@@ -9788,7 +9976,8 @@ Basel
 Holeestrasse 123 - 117 (Generationenhaus Neubad)
 GRB vom 20. September 2017
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr.17.0547.01 vom 11. April 2017 sowie in den Bericht der Bau- und Planungskommission
 Nr. 17.0547.02 vom 16. Juni 2017, beschliesst:
 I. Festsetzung eines Bebauungsplans
@@ -9824,26 +10013,15 @@ zur Tiefgarage hat über die im Plan dargestellten Punkte zu erfolgen.
 i)
 Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern
 dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
-
-1)
-
-SG 730.100
-
-225
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-730.150
-
 II.
 III. Publikation
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum. 2)
-
+1) SG 730.100
 2)
 
 In Kraft seit 16. 11. 2017.
 
-226
+225
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -9855,12 +10033,12 @@ Nutzungsplanung Stettenfeld
 Einwohnerratsbeschluss vom 27. November 2014
 
 Der Einwohnerrat Riehen beschliesst auf Antrag des Gemeinderats und der Sachkommission Siedlung
-und Landschaft (SSL) sowie gestützt auf §§ 95, 101, 103 und 105 des Bau- und Planungsgesetzes
-(BPG) vom 17. November 1999 1):
+und Landschaft (SSL) sowie gestützt auf §§ 95, 101, 103 und 105 des Bau- und Planungsgesetzes (BPG)
+vom 17. November 1999 1):
 1. Der Nutzungsplan Nr. 104.03.001 vom 9. April 2013 wird genehmigt und für verbindlich erklärt.
 2. Für das im Plan Nr. 104.03.001 vom 9. April 2013 gekennzeichnete Gebiet werden in einem ersten
-Schritt folgende Vorschriften im Sinne von Rahmenbedingungen für die nachfolgende zweite Stufe
-der Nutzungsplanung erlassen:
+Schritt folgende Vorschriften im Sinne von Rahmenbedingungen für die nachfolgende zweite Stufe der
+Nutzungsplanung erlassen:
 Nutzung
 2.1
 
@@ -9877,54 +10055,43 @@ Erschliessung zur Verfügung.
 Bauzone
 2.4
 
-2.5
-2.6
-
-2.7
-2.8
-
-2.9
-
-2.10
-
-1)
-
 Die Bauzone dient im Wesentlichen dem Wohnen. An Lagen mit hoher Erschliessungsqualität
 insbesondere bezüglich des öffentlichen Verkehrs können Arbeits- und Gewerbeflächen zugelassen werden, soweit sie wohnumfeldverträglich sind und sich baulich gut ins Quartier einpassen.
+2.5
 Für die gesamte Bauzone beträgt die durchschnittliche Ausnützungsziffer maximal 0.9.
+2.6
 Die Lage, Grösse und Form der einzelnen Bauten und Freiflächen sowie der Grundstücke wird
 mit Bebauungsplänen baufeldweise in der zweiten Stufe der Nutzungsplanung festgelegt. Dabei ist auf eine differenzierte Bebauungsstruktur zu achten. Es sind «lebendige» Bebauungsstrukturen mit maximal 3 Vollgeschossen sowie zusätzlichem Dach- und Attikageschoss und
 keine monotonen Grossüberbauungen anzustreben.
+2.7
 Die vorhandenen Naturwerte sind bei der Festlegung der Bebauungsstrukturen zu berücksichtigen.
+2.8
 Die Bebauung hat hohen städtebaulichen, architektonischen und ökologischen Qualitäten zu
 genügen. Die städtebauliche Struktur soll den Austausch zwischen den Quartierbewohnerinnen und -bewohnern erleichtern.
+2.9
 Der Anteil an Grünflächen in den einzelnen Baufeldern ist entsprechend der gewählten Bebauungsstruktur möglichst hoch. Die Grünflächen müssen eine hohe ökologische und gestalterische Qualität aufweisen. Die Bodenversiegelung ist möglichst gering zu halten.
-Die Bebauung hat eine hohe Energieeffizienz aufzuweisen. Der Energiebedarf ist weitgehend
+2.10 Die Bebauung hat eine hohe Energieeffizienz aufzuweisen. Der Energiebedarf ist weitgehend
 durch erneuerbare Energien zu decken.
+2.11 Das Gebiet ist optimal durch den öffentlichen Verkehr zu erschliessen.
+1)
 
 SG 730.100.
 
-227
+226
 
 Spezielle Bauvorschriften / Bebauungspläne
 
 730.150
 
-2.11 Das Gebiet ist optimal durch den öffentlichen Verkehr zu erschliessen.
-
 Gesamtkonzept
-3. Als Grundlage für die nachfolgende zweite Stufe der Nutzungsplanung ist über den ganzen Planungsperimeter ein Gesamtkonzept für ein attraktives und familienfreundliches Quartier, gestützt auf
-nachhaltige Grundsätze, zu erarbeiten, welches die Vorschriften nach diesem Nutzungsplan einhält.
-Das Gesamtkonzept enthält Aussagen zu den Themen Bauen/Gebäude, Mobilität, Ressourcen/Energie,
-Nutzungen, Umgebung/Freiraum/Freizeit, soziale Nachhaltigkeit. Das Gesamtkonzept ist über die
-Landesgrenze hinweg zu koordinieren; insbesondere bei den Freizeit- und Sportanlagen und bei der
-S-Bahn-Haltestelle sollen Synergien genutzt werden.
+3. Als Grundlage für die nachfolgende zweite Stufe der Nutzungsplanung ist über den ganzen Planungsperimeter ein Gesamtkonzept für ein attraktives und familienfreundliches Quartier, gestützt auf nachhaltige Grundsätze, zu erarbeiten, welches die Vorschriften nach diesem Nutzungsplan einhält. Das Gesamtkonzept enthält Aussagen zu den Themen Bauen/Gebäude, Mobilität, Ressourcen/Energie, Nutzungen, Umgebung/Freiraum/Freizeit, soziale Nachhaltigkeit. Das Gesamtkonzept ist über die Landesgrenze hinweg zu koordinieren; insbesondere bei den Freizeit- und Sportanlagen und bei der S-BahnHaltestelle sollen Synergien genutzt werden.
 3.1
 Entsprechend diesen Rahmenbedingungen und auf der Basis des Gesamtkonzepts setzt der
 Einwohnerrat als Abschluss eines zweiten Nutzungsplanverfahrens die detaillierten Nutzungspläne fest, welche insbesondere die Lage der Baufelder, Dimensionierung der Bauten und
 Anlagen, energetische Vorgaben, Freiraum-nutzungen, Erschliessung und deren Etappierung
 sowie die Berücksichtigung sozialer Nachhaltigkeit beinhaltet.
-4. Nach der Nutzungsplanung wird die Landumlegung festgelegt. Dabei gelten die Zuteilungsgrundsätze gemäss Bau- und Planungsgesetz § 134 ff. Zudem sind folgende Grundsätze zu erfüllen:
+4. Nach der Nutzungsplanung wird die Landumlegung festgelegt. Dabei gelten die Zuteilungsgrundsätze
+gemäss Bau- und Planungsgesetz § 134 ff. Zudem sind folgende Grundsätze zu erfüllen:
 4.1
 Gemäss § 134 BPG soll sich durch die Landumlegung am Verhältnis der Werte der eingebrachten und der zugeteilten Grundstücke nichts ändern. Ausganglage ist der alte Zonenplan,
 welcher am 1. 1. 2010 rechtskräftig war. Bei der Zuteilung wird auch das Mass der neu zulässigen Nutzung berücksichtigt.
@@ -9934,21 +10101,21 @@ Die Grundeigentümerinnen und Grundeigentümer treten von ihrem Grundstück eine
 An die Grünfläche treten die Einwohnergemeinde Riehen und die Einwohnergemeinde der
 Stadt Basel je 38 % ihrer Parzellenflächen ab (Eigentum Stand 1. 1. 2010). Die übrigen
 Grundeigentümerinnen und Grundeigentümer treten von ihren Parzellenflächen 34,6 % ab.
-5. Aufgrund der rechtskräftigen neuen Nutzungsordnung wird die Erschliessung realisiert. Dabei gelten folgende Grundsätze:
+5. Aufgrund der rechtskräftigen neuen Nutzungsordnung wird die Erschliessung realisiert. Dabei gelten
+folgende Grundsätze:
 5.1
 Die Erschliessung der Bauzone erfolgt etappiert. Auf die bestehenden Gewerbebetriebe und
 Freizeiteinrichtungen ist mit einer geeigneten Etappierung Rücksicht zu nehmen.
 6. Der Gemeinderat wird ermächtigt, Abweichungen vom Nutzungsplan ausnahmsweise zuzulassen,
 sofern dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
 
-Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigung durch das Bauund Verkehrsdepartement des Kantons Basel-Stadt. Der Gemeinderat bestimmt nach Eintritt der
-Rechtskraft den Zeitpunkt der Wirksamkeit. 2)
+Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigung durch das Bauund Verkehrsdepartement des Kantons Basel-Stadt. Der Gemeinderat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 2)
 
 2)
 
 Wirksam seit 1. 1. 2017.
 
-228
+227
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -9982,7 +10149,7 @@ Dieser Beschluss ist zu publizieren. Er tritt am fünften Tag nach der Publikati
 
 In Kraft seit 6. 9. 2018.
 
-229
+228
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -9993,9 +10160,10 @@ Basel
 Bereich Lysbüchelstrasse, Elsässerstrasse (Areal VoltaNord) 1)
 GRB vom 16. Mai 2018
 
-Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
-17.0090.01 vom 20. Juni 2017 sowie in den Bericht der Bau- und Planungskommission
-Nr. 17.0090.02 vom 26. Februar 2018, beschliesst:
+Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes
+(BPG) vom 17. November 1999 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+17.0090.01 vom 20. Juni 2017 sowie in den Bericht der Bau- und Planungskommission Nr. 17.0090.02
+vom 26. Februar 2018, beschliesst:
 I. Zonenänderung
 Der Zonenänderungsplan Nr. 13’941 des Planungsamtes vom 28. Oktober 2016 wird verbindlich erklärt.
 II. Festsetzung eines Bebauungsplans
@@ -10041,7 +10209,7 @@ Baufeld 5:
 
 SG 730.100.
 
-230
+229
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10113,7 +10281,7 @@ p)
 
 Es gelten in allen Baufeldern die Immissionsgrenzwerte gemäss eidgenössischer Lärmschutzverordnung minus 5 dB. Der Regierungsrat kann für städtebaulich, architektonisch und lärmtechnisch sinnvolle Lösungen Ausnahmen von den im ersten Satz genannten Lärmgrenzwerten
 bis zu den Immissionsgrenzwerten für einzelne Gebäudeteile gewähren.
-231
+230
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10142,21 +10310,19 @@ Für neu zu erstellende Wohn-, Büro- und Schulbauten gelten zusätzlich zum kan
 III. Nichteintreten auf Einsprachen
 Auf die im Ratschlag Nr.17.0090.01 in Kapitel 8 aufgeführten Einsprachen wird nicht eingetreten.
 IV. Änderung Lärmempfindlichkeitsstufenplan
-Die Zuweisung der Lärmempfindlichkeitsstufe gemäss Plan Nr. 13’945 des Planungsamts vom
-28. Oktober 2016 wird genehmigt.
+Die Zuweisung der Lärmempfindlichkeitsstufe gemäss Plan Nr. 13’945 des Planungsamts vom 28. Oktober 2016 wird genehmigt.
 V. Änderung Wohnanteilplan
-Änderung des Wohnanteils gemäss Plan Nr. 13’943 des Planungsamts vom 28. Oktober 2016 wird
-genehmigt.
+Änderung des Wohnanteils gemäss Plan Nr. 13’943 des Planungsamts vom 28. Oktober 2016 wird genehmigt.
 VI. Festlegung Bau-und Strassenlinien
-Die Änderung der Bau- und Strassenlinien gemäss Plan Nr. 13’946 des Planungsamts vom 28. Oktober 2016 wird genehmigt.
+Die Änderung der Bau- und Strassenlinien gemäss Plan Nr. 13’946 des Planungsamts vom 28. Oktober
+2016 wird genehmigt.
 VII. Teilaufhebung Bebauungsplan Nr. 165
-Der Grossratsbeschluss betreffend den Bebauungsplan Bahnhof St. Johann / Voltastrasse vom 15. Januar 2003 wird in den Bereichen, wo der Bebauungsplan Nr. 165 vom Bebauungsplan VoltaNord
-überlagert wird, aufgehoben.
+Der Grossratsbeschluss betreffend den Bebauungsplan Bahnhof St. Johann / Voltastrasse vom 15. Januar 2003 wird in den Bereichen, wo der Bebauungsplan Nr. 165 vom Bebauungsplan VoltaNord überlagert wird, aufgehoben.
 VIII. Ausgabenbewilligung Planung
-Für die Planung der Allmendflächen der Arealentwicklung VoltaNord werden einmalige Ausgaben
-von insgesamt Fr. 1’350’000 bewilligt.
+Für die Planung der Allmendflächen der Arealentwicklung VoltaNord werden einmalige Ausgaben von
+insgesamt Fr. 1’350’000 bewilligt.
 
-232
+231
 
 730.150
 
@@ -10183,7 +10349,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 3. 12. 2018.
 
-233
+232
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10236,7 +10402,7 @@ Bauphase aufzeigt, zur Bewilligung einzureichen.
 
 SG 730.100.
 
-234
+233
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10268,7 +10434,7 @@ Bau- und Verkehrsdepartement und wird nach Eintritt der Rechtskraft sofort wirks
 
 In Kraft seit 1. 1. 2019.
 
-235
+234
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10321,7 +10487,7 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 
 SG 780.100
 
-236
+235
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10337,8 +10503,8 @@ VI. Änderung von Bau- und Strassenlinien
 Der Bau- und Strassenlinienplan Nr. 14‘005 des Planungsamts vom 30. März 2017 für die Bau- und
 Strassenlinienänderung im Bereich Entenweidstrasse wird genehmigt.
 VII. Einschränkung des Geltungsbereichs des Bebauungsplans Nr. 165
-Der Grossratsbeschluss betreffend Bebauungsplan für das Gebiet Bahnhof St. Johann / Voltastrasse
-vom 15. Januar 2003 wird im Geltungsbereich des vorliegenden neuen Bebauungsplans aufgehoben.
+Der Grossratsbeschluss betreffend Bebauungsplan für das Gebiet Bahnhof St. Johann / Voltastrasse vom
+15. Januar 2003 wird im Geltungsbereich des vorliegenden neuen Bebauungsplans aufgehoben.
 VIII. Publikation und Referendum
 Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
 Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
@@ -10348,7 +10514,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 11. 6. 2020.
 
-237
+236
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10360,7 +10526,10 @@ Bereich Marignanostrasse, Novarastrasse und Schäublinstrasse (Areal Studio Base
 Bruderholz)
 GRB vom 22. April 2020
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 18.1312.01 vom 25. September 2018 sowie in den Bericht der Bau- und Planungskommission Nr. 18.1312.02 vom 10. Januar 2019, in das Urteil des Appellationsgerichts vom 10. Januar 2020 sowie in den Bericht des Ratsbüros Nr. 18.1312.03 vom 23. März 2020, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
+Nr. 18.1312.01 vom 25. September 2018 sowie in den Bericht der Bau- und Planungskommission Nr.
+18.1312.02 vom 10. Januar 2019, in das Urteil des Appellationsgerichts vom 10. Januar 2020 sowie in
+den Bericht des Ratsbüros Nr. 18.1312.03 vom 23. März 2020, beschliesst:
 I. Zonenänderung
 1. Der Zonenänderungsplan Nr. 14‘157 des Planungsamtes vom 23. Mai 2018 wird genehmigt.
 II. Festsetzung eines Bebauungsplans
@@ -10387,7 +10556,7 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 
 SG 730.100.
 
-238
+237
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10404,7 +10573,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 15. 6. 2020.
 
-239
+238
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10416,9 +10585,10 @@ Pflanz- und Kleingärten Im Brühl, Auf Hutzlen und In den Wenkenmatten
 Einwohnerratsbeschlüsse vom 27. November 2014 und 24. September 2015
 
 Der Einwohnerrat Riehen beschliesst auf Antrag des Gemeinderats und der Sachkommission Siedlung
-und Landschaft (SSL) sowie gestützt auf §§ 40c, 95, 103 und 105 des Bau- und Planungsgesetzes
-(BPG) vom 17. November 1999 1):
-1. Der Plan spezielle Nutzungsvorschriften Nr. 101.04.006 vom 10. März 2015 für Pflanz- und Nutzgärten im Autal 2), im Brühl, auf Hutzlen und in den Wenkenmatten wird genehmigt und für verbindlich erklärt.
+und Landschaft (SSL) sowie gestützt auf §§ 40c, 95, 103 und 105 des Bau- und Planungsgesetzes (BPG)
+vom 17. November 1999 1):
+1. Der Plan spezielle Nutzungsvorschriften Nr. 101.04.006 vom 10. März 2015 für Pflanz- und Nutzgärten im Autal 2), im Brühl, auf Hutzlen und in den Wenkenmatten wird genehmigt und für verbindlich
+erklärt.
 2. Für das im Plan Nr. 101.04.006 vom 10. März 2015 gekennzeichnete Gebiet werden folgende Vorschriften erlassen:
 Art der Nutzung
 2.1
@@ -10459,6 +10629,7 @@ Die Bauten sind in Holzbauweise zu erstellen.
 
 Gestaltung und ökologische Funktion der Pflanz- und Nutzgärten:
 4.1
+
 1)
 
 Die Bewirtschaftung soll naturnah erfolgen.
@@ -10469,7 +10640,7 @@ SG 730.100.
 
 5. Juni 2018 (VD.2016.22) aufgehoben.
 
-240
+239
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10488,14 +10659,13 @@ Bächen / Wässergräben, Grundwasserschutz und Schutz von Natur- / Kulturwerten
 Naturinventar)» des Plans Nr. 101.04.006 vom 10. März 2015 ist das Errichten von Bauten
 und Anlagen verboten.
 
-Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigung durch das Bauund Verkehrsdepartement des Kantons Basel-Stadt. Der Gemeinderat bestimmt nach Eintritt der
-Rechtskraft den Zeitpunkt der Wirksamkeit. 3)
+Dieser Beschluss wird publiziert; er unterliegt dem Referendum und der Genehmigung durch das Bauund Verkehrsdepartement des Kantons Basel-Stadt. Der Gemeinderat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit. 3)
 
 3)
 
 Wirksam seit 1. 1. 2017.
 
-241
+240
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10506,9 +10676,10 @@ Basel
 Areal Eisenbahnweg
 GRB vom 18. September 2019
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes BaselStadt (USG BS) vom 13. März 1991 2), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 18.1403.01 vom 16. Oktober 2018 sowie in den Bericht der Bau- und Planungskommission
-Nr. 18.1403.02 vom 19. Juni 2019, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt (USG
+BS) vom 13. März 1991 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 18.1403.01
+vom 16. Oktober 2018 sowie in den Bericht der Bau- und Planungskommission Nr. 18.1403.02 vom 19.
+Juni 2019, beschliesst:
 
 I. Festsetzung eines Bebauungsplans
 1. Der Bebauungsplan Nr. 14‘127 des Planungsamtes vom 5. März 2018 wird verbindlich erklärt.
@@ -10520,14 +10691,14 @@ In Baubereich A ist ein Gebäude mit 12 Vollgeschossen ohne Dachgeschoss zuläss
 Die maximale Wandhöhe beträgt 39 m.
 b.
 In Baubereich B ist ein Gebäude mit 5 Vollgeschossen ohne Dachgeschoss zulässig.
-Die maximale Wandhöhe beträgt 18 m. Fenster gegen Baubereich C werden mit einem Lichteinfallswinkel von 60° angerechnet.
+Die maximale Wandhöhe beträgt 18 m. Fenster gegen Baubereich C werden mit einem
+Lichteinfallswinkel von 60° angerechnet.
 c.
 Zulässig sind Wohn- und Dienstleistungsnutzungen bei einer maximalen Bruttogeschossfläche von 16‘800 m2. Es ist ein Mindestwohnanteil von 80 % einzuhalten.
 d.
 Die Baubereichsgrenzen dürfen nicht durch vorragende Bauteile überschritten werden.
 Ausgenommen sind ein Vordach gegen die Grenzacherstrasse, das maximal 12 m über
-die Grenze hinausragen darf, sowie Massnahmen zum Lärmschutz. Innerhalb der
-Baubereiche muss nicht an die Baulinie angebaut werden.
+die Grenze hinausragen darf, sowie Massnahmen zum Lärmschutz. Innerhalb der Baubereiche muss nicht an die Baulinie angebaut werden.
 e.
 Die Zu- und Wegfahrten der Einstellhalle sowie der Vorfahrt haben über die im Plan
 dargestellten Punkte zu erfolgen.
@@ -10536,8 +10707,7 @@ Zusätzlich zum kantonalen Energiegesetz gelten die Zielwerte des SIA-Effizienzp
 Energie.
 g.
 Durch geeignete Massnahmen ist ein angemessener Schutz vor Störfalleinwirkungen
-durch die Eisenbahnanlage sicherzustellen. Die Massnahmen zum Schutz sind im
-Baubewilligungsverfahren zu dokumentieren.
+durch die Eisenbahnanlage sicherzustellen. Die Massnahmen zum Schutz sind im Baubewilligungsverfahren zu dokumentieren.
 h.
 Der Aussenraum ist mit Blick auf die bestehenden Qualitäten nach einem Natur- und
 Freiraumkonzept hochwertig zu gestalten.
@@ -10555,7 +10725,7 @@ Gesamtkonzeption nicht beeinträchtigt wird.
 
 SG 780.100
 
-242
+241
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10572,7 +10742,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 14. 11. 2019.
 
-243
+242
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10583,8 +10753,8 @@ Basel
 Nordseite St. Alban-Anlage
 GRB vom 24. Juni 2020
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
 18.0768.03 vom 19. Mai 2020, beschliesst:
 I. Zonenänderung
 Die Zonen gemäss Änderungsplan Nr. 14‘027 des Planungsamtes vom 18. April 2017 werden verbindlich erklärt.
@@ -10592,8 +10762,8 @@ II. Festsetzung eines Bebauungsplans
 1. Der Bebauungsplan gemäss Änderungsplan Nr. 14‘027 des Planungsamtes vom 18. April 2017 wird
 verbindlich erklärt.
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
-2.1. Auf den der Zone 6 zugewiesenen Flächen sind abweichend von den Zonenvorschriften bis zu
-sieben Vollgeschosse und ein Dachgeschoss, Wandhöhen bis 23 Meter und Gebäudehöhen bis 27 Meter zulässig.
+2.1. Auf den der Zone 6 zugewiesenen Flächen sind abweichend von den Zonenvorschriften bis zu sieben Vollgeschosse und ein Dachgeschoss, Wandhöhen bis 23 Meter und Gebäudehöhen bis 27 Meter
+zulässig.
 2.2. Die Grenze der Zone 6 darf nicht durch vorragende Bauteile überschritten werden. Ausgenommen
 sind Überschreitungen von höchstens zwei Metern durch Vordächer sowie Balkone. Balkone dürfen in
 Abweichung von der Grundordnung die Grenze der Zone 6 und die Baulinie auf der gesamten Fassadenlänge überragen.
@@ -10608,7 +10778,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27. 8. 2020.
 
-244
+243
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10619,11 +10789,12 @@ Basel
 Nördliches Gellert
 GRB vom 25. Juni 2020
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
 18.0768.03 vom 19. Mai 2020, beschliesst:
 I. Aufhebung des Bebauungsplans Nr. 18 vom 16. März 1945
-Der Grossratsbeschluss betreffend die Änderung der Zoneneinteilung und die Festsetzung von Speziellen Bauvorschriften für den Gellert vom 16. März 1945 wird bezüglich der speziellen Bauvorschriften aufgehoben.
+Der Grossratsbeschluss betreffend die Änderung der Zoneneinteilung und die Festsetzung von Speziellen Bauvorschriften für den Gellert vom 16. März 1945 wird bezüglich der speziellen Bauvorschriften
+aufgehoben.
 II. Aufhebung des Bebauungsplans Nr. 83 vom 17. Januar 1963
 Der Grossratsbeschluss betreffend die Ergänzung der speziellen Bauvorschriften für den Gellert vom
 17. Januar 1963 wird aufgehoben.
@@ -10639,8 +10810,8 @@ Parzellenfläche.
 Offene Bauweise südlich der Gellertstrasse:
 a) Im Blockrandbereich gilt ein Grenzabstand von mindestens 3 Metern. Für Gebäudegruppen,
 die nicht länger als 50 Meter sind, müssen die Grenzabstände nicht eingehalten werden. Gebäude und Gebäudegruppen, zwischen denen der Abstand kleiner ist als 6 Meter, werden der
-gleichen Gebäudegruppe zugerechnet. Anbauten muss zustimmen, wer dadurch in seinem
-Recht beschränkt wird, auf der anderen Seite der Gebäudegruppe anzubauen.
+gleichen Gebäudegruppe zugerechnet. Anbauten muss zustimmen, wer dadurch in seinem Recht
+beschränkt wird, auf der anderen Seite der Gebäudegruppe anzubauen.
 b) Im Blockrandbereich sind Baukörper über Eck nicht zulässig.
 c) Das zuständige Department kann Ausnahmen zu lit. a und b zulassen, wenn der offene Charakter der Bebauung eines Geviertes als Ganzes gewahrt bleibt.
 2.3
@@ -10654,7 +10825,7 @@ Sofern die Berechnung nach bebauungsplangemässem Vergleichsprojekt keine höher
 
 SG 730.100
 
-245
+244
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10669,7 +10840,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27. 8. 2020.
 
-246
+245
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10680,14 +10851,13 @@ Basel
 Gebiet Riehenstrasse / Peter Rot-Strasse
 GRB vom 24. Juni 2020
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
 18.0768.03 vom 19. Mai 2020, beschliesst:
 I. Zonenänderung
 Die Zonen gemäss Änderungsplan Nr. 14‘021 des Planungsamtes vom 18. April 2017 werden verbindlich erklärt.
 II. Wohnanteilplanänderung
-Der Wohnanteiländerungsplan Nr. 14‘023 des Planungsamtes vom 18. April 2017 wird verbindlich
-erklärt.
+Der Wohnanteiländerungsplan Nr. 14‘023 des Planungsamtes vom 18. April 2017 wird verbindlich erklärt.
 III. Festsetzung eines Bebauungsplans
 1. Der Bebauungsplan gemäss Änderungsplan Nr. 14‘021 des Planungsamtes vom 18. April 2017 wird
 verbindlich erklärt.
@@ -10708,7 +10878,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27.08.2020.
 
-247
+246
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10719,8 +10889,8 @@ Basel
 Bereich Küchengasse / Elisabethenanlage
 GRB vom 25. Juni 2020
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 95, 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+18.0768.01 vom 19. Juni 2018 und in den Bericht der Bau- und Raumplanungskommission Nr.
 18.0768.03 vom 19. Mai 2020, beschliesst:
 I. Zonenänderung
 Die Zonen gemäss Änderungsplan Nr. 14‘073 des Planungsamtes vom 18. April 2017 werden verbindlich erklärt.
@@ -10730,9 +10900,7 @@ verbindlich erklärt.
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
 Das zuständige Departement wird ermächtigt, bei guter städtebaulicher und architektonischer Gesamtwirkung grössere Gebäudehöhen und Geschosszahlen zuzulassen, sofern dadurch die zonengemäss zulässige Bruttogeschossfläche nicht überschritten wird.
 III. Aufhebung des Bebauungsplans Nr. 41 vom 22. September 1949
-Die Ziff. 2b und 3a des Grossratsbeschlusses betreffend Änderung der Zoneneinteilung und Erlass
-spezieller Bauvorschriften im Zusammenhang mit dem Korrektionsplan für das Grossbasel vom
-22. September 1949 werden aufgehoben.
+Die Ziff. 2b und 3a des Grossratsbeschlusses betreffend Änderung der Zoneneinteilung und Erlass spezieller Bauvorschriften im Zusammenhang mit dem Korrektionsplan für das Grossbasel vom 22. September 1949 werden aufgehoben.
 IV. Aufhebung des Bebauungsplans Nr. 130 vom 17. Dezember 1987
 Der Grossratsbeschluss betreffend spezielle Bauvorschriften für das Gebiet zwischen Binningerstrasse,
 Steinentorberg, Nauenstrasse, Heumattstrasse, Gartenstrasse, Centralbahnstrasse und Bahnareal (Spezielle Bauvorschriften Binninger-, Gartenstrasse) vom 17. Dezember 1987 wird aufgehoben.
@@ -10743,7 +10911,7 @@ Der Grossratsbeschluss betreffend Erlass spezieller Bauvorschriften für die Kü
 
 SG 730.100
 
-248
+247
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10759,7 +10927,7 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 27.08.2020.
 
-249
+248
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10770,7 +10938,7 @@ Basel
 Kohlenberggasse (Blindenheim)
 Vom 12. Januar 2021
 
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) beschliesst:
+Der Regierungsrat des Kantons Basel-Stadt, gestützt auf die §§ 101 und 106 des Bau- und Pla-nungsgesetzes (BPG) vom 17. November 1999 1) beschliesst:
 I. Festsetzung eines Bebauungsplanes
 1.
 
@@ -10779,12 +10947,14 @@ erklärt.
 
 2.
 
-Im Baubereich A sind maximal 7‘500 m2 Bruttogeschossfläche (BGF) für Gesundheits-, Pflege- und Betreuungsangebote mit ergänzender Wohnnutzung sowie Dienstleistungs-, Verkaufsund Gastronomieflächen zulässig. Im Erdgeschoss sind keine für Wohnungen genutzten Räume zulässig.
+Im Baubereich A sind maximal 7‘500 m2 Bruttogeschossfläche (BGF) für Gesundheits-, Pflegeund Betreuungsangebote mit ergänzender Wohnnutzung sowie Dienstleistungs-, Verkaufs- und
+Gastronomieflächen zulässig. Im Erdgeschoss sind keine für Wohnungen genutzten Räume zulässig.
 
 3.
 
 Im Baubereich A ist ein fünfgeschossiges Gebäude mit einer Wandhöhe von 18 m
-(291.00 m. ü. M.) sowie einer Gebäudehöhe von 24 m (297.00 m. ü. M.) zulässig und darf entlang der Kohlenberggasse von der Baulinie um mindestens 1.10 m zurückweichen. Im Baubereich A darf der schraffierte Teilbereich an der Kohlenberggasse auf oder an der Baulinie stehen und die Wandhöhe von 15.80 m (288.80 m. ü. M.) nicht überschreiten.
+(291.00 m. ü. M.) sowie einer Gebäudehöhe von 24 m (297.00 m. ü. M.) zulässig und darf entlang der Kohlenberggasse von der Baulinie um mindestens 1.10 m zurückweichen. Im Baubereich A darf der schraffierte Teilbereich an der Kohlenberggasse auf oder an der Baulinie stehen
+und die Wandhöhe von 15.80 m (288.80 m. ü. M.) nicht überschreiten.
 
 4.
 
@@ -10792,8 +10962,8 @@ Auf der Hofseite, entlang der gestrichelten Linie (zwischen Punkt x und y), darf
 
 5.
 
-Im Baubereich A darf die Dachprofillinie sowie der Lichteinfallswinkel durch eine geringfügige pergolaähnliche Leichtbaukonstruktion (einzelne Metallpfosten und -streben zwecks
-Sonnenschutz) überschritten werden.
+Im Baubereich A darf die Dachprofillinie sowie der Lichteinfallswinkel durch eine geringfügige
+pergolaähnliche Leichtbaukonstruktion (einzelne Metallpfosten und -streben zwecks Sonnenschutz) überschritten werden.
 
 6.
 
@@ -10803,20 +10973,18 @@ sein (davon ausgenommen ist der Schutzraumbereich, inkl. Fluchtröhre) und dient
 
 7.
 
-Innerhalb der kreuzweise schraffierten Fläche des Planungsperimeters sind maximal drei
-Parkplätze (inkl. ein Behindertenparkplatz) und ein Teil der erforderlichen Veloabstellplätze
-anzuordnen.
+Innerhalb der kreuzweise schraffierten Fläche des Planungsperimeters sind maximal drei Parkplätze (inkl. ein Behindertenparkplatz) und ein Teil der erforderlichen Veloabstellplätze anzuordnen.
 
 8.
 
-Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern
-dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
+Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch
+die Gesamtkonzeption nicht beeinträchtigt wird.
 
 1)
 
 SG 730.100
 
-250
+249
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10829,7 +10997,7 @@ Dieser Beschluss ist mit Rechtsmittelbelehrung zu publizieren. Er tritt am fünf
 
 In Kraft seit 21. 1. 2021.
 
-251
+250
 
 Spezielle Bauvorschriften / Bebauungspläne
 
@@ -10842,11 +11010,13 @@ Hochstrasse / Solothurnerstrasse / Meret Oppenheim-Strasse / Bahnhof Basel SBB
 (Areal Nauentor)
 Vom 17. März 2021
 
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 19991) und § 11 Abs. 5 des Umweltschutzgesetzes BaselStadt (USG BS) vom 13. März 19912), nach Einsichtnahme in den Ratschlag des Regierungsrates
-Nr. 20.0023.01 vom 21. Januar 2020 sowie in den Bericht der Bau- und Raumplanungskommission
-Nr. 20.0023.02 vom 25. Januar 2021, beschliesst:
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 19991) und § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt (USG
+BS) vom 13. März 19912), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 20.0023.01
+vom 21. Januar 2020 sowie in den Bericht der Bau- und Raumplanungskommission Nr. 20.0023.02 vom
+25. Januar 2021, beschliesst:
 I. Änderung des Zonenplans
-Der Zonenplan Nr. 14’151 des Planungsamts vom 22. Mai 2018 für die Änderung der Zonen im Bereich der Gartenstrasse, Nauenstrasse, Peter Merian-Strasse, Peter Merian-Brücke, Hochstrasse, Solothurnerstrasse und Meret Oppenheim-Strasse wird genehmigt.
+Der Zonenplan Nr. 14’151 des Planungsamts vom 22. Mai 2018 für die Änderung der Zonen im Bereich
+der Gartenstrasse, Nauenstrasse, Peter Merian-Strasse, Peter Merian-Brücke, Hochstrasse, Solothurnerstrasse und Meret Oppenheim-Strasse wird genehmigt.
 II. Festsetzung eines Bebauungsplans
 1.
 
@@ -10857,118 +11027,78 @@ Der Bebauungsplan Nr. 14’149a des Planungsamtes vom 22. Mai 2018 wird verbindl
 Zum Bebauungsplan werden folgende Vorschriften erlassen:
 
 Baufeld A
-a.
-b.
-
-c.
-
-d.
-
-e.
-
-Im Baufeld A darf ein Gebäude mit einer Wandhöhe von 24 m und einer Bruttogeschossfläche
+a. Im Baufeld A darf ein Gebäude mit einer Wandhöhe von 24 m und einer Bruttogeschossfläche
 von 67’000 m2 erstellt werden.
-Innerhalb des Baufeldes A sind im markierten Bereich öffentlich zugängliche Innenhöfe anzuordnen. Um die Höfe sind publikumsorientierte Nutzungen anzuordnen. Die Höfe sind nach
+b. Innerhalb des Baufeldes A sind im markierten Bereich öffentlich zugängliche Innenhöfe anzuordnen. Um die Höfe sind publikumsorientierte Nutzungen anzuordnen. Die Höfe sind nach
 einem gesamtheitlichen Konzept attraktiv für die sich dort befindenden Nutzungen und für den
 Aufenthalt zu gestalten und zu begrünen.
-Von der Solothurnerstrasse zur Nauenstrasse und zur Centralbahnstrasse ist ein in seiner Breite und Höhe attraktiver, grosszügiger, öffentlich zugänglicher, die Höfe verbindender und
-durch Servitute gesicherter Fussweg zu realisieren.
-Von der Centralbahnstrasse zur Peter Merian-Strasse sowie zum Peter Merian-Weg ist eine
-attraktive, grosszügige, öffentlich zugängliche und durch Servitute gesicherte Fussgänger- und
-Velopassage zu realisieren. Es ist durch entsprechende Massnahmen sicherzustellen, dass
-sämtliche Verkehrsbeziehungen und Zugangssituationen im Rahmen der Sanierung und eines
-allfälligen Neubaus der Peter Merian-Brücke optimiert werden.
-Im Baufeld A sind Anlagen zur Eigenstromerzeugung mit dem qualitätssichernden Verfahren
+c. Von der Solothurnerstrasse zur Nauenstrasse und zur Centralbahnstrasse ist ein in seiner Breite
+und Höhe attraktiver, grosszügiger, öffentlich zugänglicher, die Höfe verbindender und durch
+Servitute gesicherter Fussweg zu realisieren.
+d. Von der Centralbahnstrasse zur Peter Merian-Strasse sowie zum Peter Merian-Weg ist eine attraktive, grosszügige, öffentlich zugängliche und durch Servitute gesicherte Fussgänger- und
+Velopassage zu realisieren. Es ist durch entsprechende Massnahmen sicherzustellen, dass sämtliche Verkehrsbeziehungen und Zugangssituationen im Rahmen der Sanierung und eines allfälligen Neubaus der Peter Merian-Brücke optimiert werden.
+e. Im Baufeld A sind Anlagen zur Eigenstromerzeugung mit dem qualitätssichernden Verfahren
 gemäss Vorschrift j. zu definieren. Dabei ist den Anforderungen des ökologischen Ausgleichs
 und den besonderen klimatischen Anforderungen Beachtung zu schenken.
-
-Baufeld B und C
-f.
-
-In den Baufeldern B und C darf je ein Gebäude mit einer Wandhöhe von 87 m und einer Bruttogeschossfläche von 19’000 m2 erstellt werden.
 
 1) SG 730.100
 2)
 
 SG 780.100
 
+251
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+Baufeld B und C
+f. In den Baufeldern B und C darf je ein Gebäude mit einer Wandhöhe von 87 m und einer Bruttogeschossfläche von 19’000 m2 erstellt werden.
+g. Gegen die Gartenstrasse gerichtete Fensterflächen im Baufeld B werden auch angerechnet,
+wenn die Lichteinfallswinkel nicht eingehalten sind.
+h. Das Gebäude im Baufeld B muss gegen die Nauenstrasse keinen Lichteinfallswinkel einhalten.
+Baufeld D Im Baufeld D darf ein Gebäude mit einer Wandhöhe von 87 m und einer Bruttogeschossfläche von 23’500 m2 erstellt werden.
+Baufeld D
+i. Im Baufeld D darf ein Gebäude mit einer Wandhöhe von 87 m und einer Bruttogeschossfläche
+von 23’500 m2 erstellt werden.
+Allgemein
+j. Zur Gewährleistung einer hohen städtebaulichen und architektonischen Qualität ist ein qualitätssicherndes Verfahren für das gesamte Areal durchzuführen. Bei der Auswahl der Teilnehmenden ist ein angemessener Anteil junger lokaler Teams zu berücksichtigen. Die Zusammensetzung des Beurteilungsgremiums ist bezüglich Geschlecht und Alter ausgewogen zu gestalten.
+Den Anliegen aus den Quartieren ist mit angemessenen Vertretungen Rechnung zu tragen.
+k. Zur architektonischen und funktionalen Auszeichnung des obersten Geschosses in den Hochhäusern ist unter der Voraussetzung einer besonders hochwertigen Gestaltung ein Spielraum in
+der Höhe von zusätzlichen 2 m zulässig.
+l. Die Anzahl Geschosse ist frei. Dachgeschosse sind nicht zulässig. Technische Anlagen sind
+innerhalb der zulässigen Wandhöhe anzuordnen.
+m. Durch geeignete Massnahmen ist ein angemessener Schutz vor Störfallen sicherzustellen. Die
+Massnahmen sind konzeptionell im qualitätssichernden Verfahren nach Vorschrift j. aufzuzeigen und im Baubewilligungsverfahren zu dokumentieren.
+n. Es sind Wohn- und Arbeitsnutzungen zulässig. Es sind minimale Bruttogeschossflächen für Arbeitsnutzungen von 50'000 m2 und für Wohnen von 36'000 m2 einzuhalten. Davon sind mindestens 12'000 m2 als preisgünstige Wohnungen anzubieten. Zusätzlich ist mindestens ein Drittel
+aller Wohnungen mit einer Residenzpflicht zu belegen.
+o. Die partielle Perronerschliessung Ost des Bahnhof Basel SBB ist dauerhaft von beiden Seiten
+sicherzustellen. Sie ist attraktiv zu gestalten.
+p. Es sind maximal 460 Autoparkplätze zulässig. Deren Erschliessung hat über den im Plan dargestellten Bereich an der Gartenstrasse zu erfolgen.
+q. Zusätzlich zu den gemäss Gesetzgebung erforderlichen Veloabstellplätzen sind 400 öffentliche
+Veloabstellplätze zu realisieren, die bei nachgewiesenem Bedarf erweiterbar sind. Diese müssen
+von der Hochstrasse/Solothurnerstrasse und der Gartenstrasse aus fahrbar erreichbar und untereinander verbunden sein. Die Perrons müssen von dort direkt angebunden sein.
+r. Es ist eine attraktive Aussenraumgestaltung der Eingangsbereiche Hochstrasse/Solothurnerstrasse und Nauenstrasse zu gewährleisten. Im Zugangsbereich Süd sind bauliche Massnahmen wie z.B. Rampen und Treppen zulässig.
+s. Innerhalb der Baufelder muss nicht an die Baulinie angebaut werden.
+
 252
 
 Spezielle Bauvorschriften / Bebauungspläne
 
-g.
-h.
-
 730.150
 
-Gegen die Gartenstrasse gerichtete Fensterflächen im Baufeld B werden auch angerechnet,
-wenn die Lichteinfallswinkel nicht eingehalten sind.
-Das Gebäude im Baufeld B muss gegen die Nauenstrasse keinen Lichteinfallswinkel einhalten. Baufeld D Im Baufeld D darf ein Gebäude mit einer Wandhöhe von 87 m und einer Bruttogeschossfläche von 23’500 m2 erstellt werden.
-
-Baufeld D
-i.
-
-Im Baufeld D darf ein Gebäude mit einer Wandhöhe von 87 m und einer Bruttogeschossfläche
-von 23’500 m2 erstellt werden.
-
-Allgemein
-j.
-
-k.
-
-l.
-m.
-
-n.
-
-o.
-p.
-q.
-
-r.
-
-s.
-t.
-
-u.
-
+t. Zusätzlich zum kantonalen Energiegesetz gelten die Zielwerte des SIA-Effizienzpfads Energie.
+Die Bebauung ist insbesondere bezüglich Begrünung, Beschattung und Durchlüftung hinsichtlich stadtklimatischer Einflüsse optimal zu gestalten. Bezüglich Bauökologie soll die Wiederverwendung von Baustoffen berücksichtigt werden.
+u. Zusätzlich zum kantonalen Energiegesetz gelten die Zielwerte des SIA-Effizienzpfads Energie.
 3.
 
-Zur Gewährleistung einer hohen städtebaulichen und architektonischen Qualität ist ein qualitätssicherndes Verfahren für das gesamte Areal durchzuführen. Bei der Auswahl der Teilnehmenden ist ein angemessener Anteil junger lokaler Teams zu berücksichtigen. Die Zusammensetzung des Beurteilungsgremiums ist bezüglich Geschlecht und Alter ausgewogen zu gestalten. Den Anliegen aus den Quartieren ist mit angemessenen Vertretungen Rechnung zu tragen.
-Zur architektonischen und funktionalen Auszeichnung des obersten Geschosses in den Hochhäusern ist unter der Voraussetzung einer besonders hochwertigen Gestaltung ein Spielraum in
-der Höhe von zusätzlichen 2 m zulässig.
-Die Anzahl Geschosse ist frei. Dachgeschosse sind nicht zulässig. Technische Anlagen sind
-innerhalb der zulässigen Wandhöhe anzuordnen.
-Durch geeignete Massnahmen ist ein angemessener Schutz vor Störfallen sicherzustellen. Die
-Massnahmen sind konzeptionell im qualitätssichernden Verfahren nach Vorschrift j. aufzuzeigen und im Baubewilligungsverfahren zu dokumentieren.
-Es sind Wohn- und Arbeitsnutzungen zulässig. Es sind minimale Bruttogeschossflächen für
-Arbeitsnutzungen von 50'000 m2 und für Wohnen von 36'000 m2 einzuhalten. Davon sind
-mindestens 12'000 m2 als preisgünstige Wohnungen anzubieten. Zusätzlich ist mindestens ein
-Drittel aller Wohnungen mit einer Residenzpflicht zu belegen.
-Die partielle Perronerschliessung Ost des Bahnhof Basel SBB ist dauerhaft von beiden Seiten
-sicherzustellen. Sie ist attraktiv zu gestalten.
-Es sind maximal 460 Autoparkplätze zulässig. Deren Erschliessung hat über den im Plan dargestellten Bereich an der Gartenstrasse zu erfolgen.
-Zusätzlich zu den gemäss Gesetzgebung erforderlichen Veloabstellplätzen sind 400 öffentliche Veloabstellplätze zu realisieren, die bei nachgewiesenem Bedarf erweiterbar sind. Diese
-müssen von der Hochstrasse/Solothurnerstrasse und der Gartenstrasse aus fahrbar erreichbar
-und untereinander verbunden sein. Die Perrons müssen von dort direkt angebunden sein.
-Es ist eine attraktive Aussenraumgestaltung der Eingangsbereiche Hochstrasse/Solothurnerstrasse und Nauenstrasse zu gewährleisten. Im Zugangsbereich Süd sind bauliche
-Massnahmen wie z.B. Rampen und Treppen zulässig.
-Innerhalb der Baufelder muss nicht an die Baulinie angebaut werden.
-Zusätzlich zum kantonalen Energiegesetz gelten die Zielwerte des SIA-Effizienzpfads Energie. Die Bebauung ist insbesondere bezüglich Begrünung, Beschattung und Durchlüftung hinsichtlich stadtklimatischer Einflüsse optimal zu gestalten. Bezüglich Bauökologie soll die
-Wiederverwendung von Baustoffen berücksichtigt werden.
-Zusätzlich zum kantonalen Energiegesetz gelten die Zielwerte des SIA-Effizienzpfads Energie.
-Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern
-dadurch die Gesamtkonzeption nicht beeinträchtigt wird.
-
-253
-
-Spezielle Bauvorschriften / Bebauungspläne
-
-730.150
+Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch
+die Gesamtkonzeption nicht beeinträchtigt wird.
 
 III. Änderung von Baulinien
 Der Baulinienplan Nr. 14’154 des Planungsamts vom 22. Mai 2018 für die Änderung der Bau- und
-Strassenlinien im Bereich der Gartenstrasse, Nauenstrasse, Peter Merian-Strasse, Peter MerianBrücke, Hochstrasse, Solothurnerstrasse und Meret Oppenheim-Strasse wird genehmigt.
+Strassenlinien im Bereich der Gartenstrasse, Nauenstrasse, Peter Merian-Strasse, Peter Merian-Brücke,
+Hochstrasse, Solothurnerstrasse und Meret Oppenheim-Strasse wird genehmigt.
 IV. Aufhebung des Bebauungsplan Nr. 109 vom 10. Juni 1971
 Der Grossratsbeschluss betreffend Festsetzung eines Überbauungsplanes für den Neubau des Postbetriebsgebäudes Basel 2 im Gebiet Nauenstrasse / Gartenstrasse / Peter Merian-Strasse / Eilgutstrasse /
 Centralbahnstrasse / Bahnhofareal vom 10. Juni 1971 wird aufgehoben.
@@ -10984,4 +11114,99 @@ fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 
 
 In Kraft seit 13. 5. 2021.
 
+253
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+239
+Steinenvorstadt / Steinentorstrasse / Birsig-Parkplatz (Hochhaus Heuwaage)
+Vom 14. April 2021
+
+Der Grosse Rat des Kantons Basel-Stadt, gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und § 11 Abs. 5 des Umweltschutzgesetzes Basel-Stadt (USG
+BS) vom 13. März 1991 2), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 20.0190.01
+vom 19. Februar 2020 sowie in den Bericht der Bau- und Planungskommission Nr. 20.0190.02 vom 4.
+März 2021, beschliesst:
+I. Zonenänderung
+1.
+
+Der Zonenänderungsplan Nr. 14’013 3) des Planungsamtes vom 13. August 2019 wird genehmigt.
+
+II. Festsetzung eines Bebauungsplans
+1.
+
+Der Bebauungsplan Nr. 14’010 4) des Planungsamtes vom 13. August 2019 wird verbindlich erklärt.
+
+2.
+
+Der Bebauungsplan beinhaltet folgende Vorschriften:
+a. In den Baubereichen A und B ist ein Gebäude innerhalb der im Plan dargestellten Mantellinie
+und einer maximalen Wandhöhe von 337 m ü. M. zulässig. Die Bruttogeschossfläche und die
+Anzahl Geschosse sind frei. Dachgeschosse sind nicht zulässig. Die Architektur hat hohen Anforderungen zu genügen.
+b. Baubereich B ist ein unterirdisches Gebäudevolumen zulässig. Oberirdisch ist ein hindernisfreier öffentlicher Fussweg von der Steinentorstrasse zur Steinenvorstadt sicherzustellen und in
+Absprache mit den zuständigen Behörden zu gestalten. Die entsprechende Dienstbarkeit darf
+ohne Zustimmung der Bewilligungsbehörde weder geändert noch aufgehoben werden. Dies ist
+im Grundbuch anzumerken.
+c. In den im Situationsplan schraffiert dargestellten Bereichen darf das Gebäude entsprechend dem
+Schnitt A-A auf Allmend auskragen. Der Inanspruchnahme von Allmend für diese Auskragung
+wird zugestimmt. Der Regierungsrat wird ermächtigt, die zur Erstellung dieser Auskragung notwendigen Flächen mit den entsprechenden Baurechten zu belasten.
+d. Es ist ein Mindestanteil Wohnflächen von 50% einzuhalten.
+e. Die maximale Wandhöhe darf nicht durch technische Anlagen, die Baufeldgrenze nicht durch
+vorragende Bauteile überschritten werden.
+f. In Baubereich A sind der Bestand sowie der Unterhalt und die Erneuerung des unterirdisch verlaufenden Birsigtunnels inklusive der darin verlaufenden Versorgungsleitungen zu dulden. Die
+entsprechende Dienstbarkeit darf ohne Zustimmung der Bewilligungsbehörde weder geändert
+noch aufgehoben werden. Dies ist im Grundbuch anzumerken.
+
+3.
+
+Das zuständige Departement kann Abweichungen vom Bebauungsplan zulassen, sofern dadurch
+die Gesamtkonzeption nicht beeinträchtigt wird.
+
+1) SG 730.100
+2)
+
+SG 780.100
+
+3) Die korrekte Nummer lautet: 14’213
+4)
+
+Die korrekte Nummer lautet: 14'210
+
 254
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+730.150
+
+III. Änderung der Lärmempfindlichkeitsstufen
+Der Plan zur Änderung der Lärmempfindlichkeitsstufen Nr. 13. August 2019 des Planungsamts vom
+14’017 5) wird genehmigt.
+IV. Änderung des Wohnanteilplans
+Der Plan zur Änderung des Wohnanteils Nr. 14’015 6) des Planungsamts vom 13. August 2019 wird
+genehmigt.
+V. Änderung von Bau- und Strassenlinien, Flächentausch
+Der Baulinienplan Nr. 14’011 7) des Planungsamts vom 13. August 2019 für die Änderung der Bau- und
+Strassenlinien im Bereich Steinentorstrasse, Steinenvorstadt, Birsig-Parkplatz wird genehmigt.
+Der Abtausch von Allmend und Privatparzelle gemäss Plan Nr. 14’019 8) des Planungsamts vom 13. August 2019 wird genehmigt und der Regierungsrat zur Umsetzung ermächtigt.
+VI.
+VII. Publikation
+Dieser Beschluss ist zu publizieren. Er unterliegt dem Referendum und tritt am fünften Tag nach der
+Publikation des unbenutzten Ablaufs der Referendumsfrist oder im Falle einer Volksabstimmung am
+fünften Tag nach Publikation der Annahme durch die Stimmberechtigten in Kraft. 9)
+
+5)
+
+Die korrekte Nummer lautet: 14’217
+
+6) Die korrekte Nummer lautet: 14’215
+7)
+
+Die korrekte Nummer lautet: 14’211
+
+8) Die korrekte Nummer lautet: 14’219
+9)
+
+Gegen diesen GRB ist noch ein Rekurs hängig.
+
+255
