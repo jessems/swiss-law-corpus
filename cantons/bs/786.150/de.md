@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.150"
 title: "Verordnung über Abfallsammlungen in der Stadt Basel"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188913/de"
+version: "2021-06-10"
+source: "https://www.lexfind.ch/tolv/240553/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3620"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ Abfallsammlungen in der Stadt Basel: Verordnung
 
 Verordnung über Abfallsammlungen in der Stadt Basel
 (ASV)
-Vom 11. Mai 1993 (Stand 1. Juli 2020)
+Vom 11. Mai 1993 (Stand 10. Juni 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Art. 36 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz 1), Art. 44
-der Verordnung über die Vermeidung und die Entsorgung von Abfällen (Abfallverordnung, VVEA)
-vom 4. Dezember 2015 2), § 42 des Umweltschutzgesetzes Basel-Stadt (USG BS) vom
-13. März 1991 3) und §§ 1, 2 und 3 des Verwaltungsgebührengesetzes vom 9. März 1972 4), 5)
+gestützt auf Art. 36 des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom
+7. Oktober 1983 1), Art. 44 der Verordnung über die Vermeidung und die Entsorgung von Abfällen
+(Abfallverordnung, VVEA) vom 4. Dezember 2015 2), Art. 37 der Verordnung über den Verkehr mit
+Abfällen (VeVA) vom 22. Juni 2005 3), § 42 des Umweltschutzgesetzes Basel-Stadt (USG BS) vom
+13. März 1991 4), *
 beschliesst:
 
 I. Arten
@@ -28,32 +29,37 @@ I. Arten
 Für verwertbare Siedlungsabfälle werden öffentliche Sammelstellen bereitgestellt.
 Sonderabfälle aus Haushalt und Kleingewerbe werden periodisch in bewachten Sammelstellen angenommen.
 3
-Nicht verwertbare Siedlungsabfälle werden vom Abfuhrwesen und den Kehrichtverbrennungsanlagen entgegengenommen. 6)
+Nicht verwertbare Siedlungsabfälle werden vom Abfuhrwesen und den Kehrichtverbrennungsanlagen entgegengenommen. *
 4
-Die Sammelstellen können durch Abfuhren ergänzt oder ersetzt werden.
+Sammelstellen und Abfuhren können jeweils durch die andere Sammelart ergänzt oder ersetzt werden. *
 1
 2
 
 II. Ausgeschlossene Abfälle
-§ 2 7)
+§ 2*
 1
 
 Dem Abfuhrwesen und den Kehrichtverbrennungsanlagen dürfen nicht übergeben werden:
 a)
 Abfälle, die verwertet werden müssen,
-b) Abfälle, die nach der Gesetzgebung über den Umweltschutz einer besonderen Behandlung
-bedürfen,
+b)
+Abfälle, die nach der Gesetzgebung über den Umweltschutz einer besonderen Behandlung bedürfen,
 c)
-Flüssigkeiten mit Ausnahme von Kleinmengen von altem Speiseöl bis zu einem Liter in Gebinden,
-d) Asche oder Schlacke,
+Flüssigkeiten mit Ausnahme von Kleinmengen von altem Speiseöl bis zu einem Liter in
+Gebinden,
+d)
+Asche oder Schlacke,
 e)
 Schnee und Eis,
 f)
 Aushub und Bauschutt,
-g) tierische Abfälle,
-h) stark übelriechende Abfälle,
+g)
+tierische Abfälle,
+h)
+stark übelriechende Abfälle,
 i)
-Materialien und Gegenstände, die das Personal, die Fahrzeuge oder die Anlagen der Abfuhrund Beseitigungsdienste gefährden, wie Explosivstoffe, Giftstoffe, radioaktive und krankheitserregende Substanzen.
+Materialien und Gegenstände, die das Personal, die Fahrzeuge oder die Anlagen der Ab fuhr- und Beseitigungsdienste gefährden, wie Explosivstoffe, Giftstoffe, radioaktive und
+krankheitserregende Substanzen.
 
 Die Abfallentsorgungsbetriebe können Ausnahmen zulassen, namentlich für Kleinmengen an Asche
 und Schlacken.
@@ -63,17 +69,11 @@ und Schlacken.
 2)
 3)
 4)
-5)
-6)
-7)
 
 SR 814.01
 SR 814.600
+SR 814.610
 SG 780.100
-SG 153.800
-Fassung vom 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
-§ 1 Abs. 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 2 in der Fassung des RRB vom 15. 12. 1998 (wirskam seit 1. 1. 1999).
 
 1
 
@@ -86,15 +86,17 @@ und die dafür nötigen Bewilligungen.
 3
 
 III. Kehrichtabfuhr
-III.1. Umfang 8)
-§ 3 9)
+III.1. Umfang 5)
+§ 3*
 1
 
 Das Abfuhrwesen nimmt entgegen:
 a)
 Siedlungsabfälle aus Haushalten,
-b) Siedlungsabfälle aus Industrie-, Gewerbe- und Dienstleistungsbetrieben, die in ähnlicher
-Menge und Zusammensetzung bereitgestellt werden wie Haushaltabfälle aus Gebäuden gleicher Grösse.
+b)
+Siedlungsabfälle aus Industrie-, Gewerbe- und Dienstleistungsbetrieben, die in ähnlicher
+Menge und Zusammensetzung bereitgestellt werden wie Haushaltabfälle aus Gebäuden
+gleicher Grösse.
 
 Mit Zustimmung des Tiefbauamtes können dem Abfuhrwesen weitere Siedlungsabfälle aus Industrie-, Gewerbe- und Dienstleistungsbetrieben übergeben werden.
 2
@@ -102,69 +104,64 @@ Mit Zustimmung des Tiefbauamtes können dem Abfuhrwesen weitere Siedlungsabfäll
 III.2. Turnus
 § 4
 Die Kehrichtabfuhr erfolgt in der Regel zweimal wöchentlich.
+Die Entleerung von Unterflurcontainern erfolgt nach Bedarf. *
+2
 Sperrgut wird mindestens einmal monatlich abgeführt. Als Sperrgut gelten Abfälle, die in den offiziellen Abfallsäcken nicht Platz haben oder zu viel Platz beanspruchen würden.
 3
-Abfuhren ausserhalb des regelmässigen Turnus werden soweit möglich auf Bestellung beim Tiefbauamt ausgeführt. 10)
+Abfuhren ausserhalb des regelmässigen Turnus werden soweit möglich auf Bestellung beim Tiefbauamt ausgeführt. *
 1
-2
+
+1bis
 
 III.3. Bereitstellung
 § 5
 
 a) Zulässige Gebinde
 
-Die Abfälle müssen in der Regel in offiziellen Abfallsäcken von 17, 35, 60 oder 110 Liter Inhalt be reitgestellt werden, mit denen die Abfallgebühren entrichtet worden sind. Die Säcke dürfen nicht
-schwerer als 20 kg sein.
+Nicht verwertbare Siedlungsabfälle müssen in der Regel in offiziellen Abfallsäcken bereitgestellt
+werden, mit denen die Abfallgebühren entrichtet worden sind. Die Säcke dürfen nicht schwerer als
+20 kg sein. *
 2
-Abfälle können auch in Containern bereitgestellt werden. 11)
+Nicht verwertbare Siedlungsabfälle können auch in Containern bereitgestellt werden. Das Tiefbauamt
+legt im Einzelfall fest, ob die Bereitstellung der Abfälle im Container lose oder in Abfallsäcken zu er folgen hat. *
+2 bis
+In öffentlichen Unterflurcontainern sind Abfälle nur in den offiziellen Abfallsäcken bereitzustellen. *
 3
 Das Tiefbauamt kann verlangen, dass Abfälle aus Überbauungen mit 20 oder mehr Wohnungen und
-aus Betrieben in Containern bereitgestellt werden. 12)
+aus Betrieben in Containern bereitgestellt werden. *
 4
-Sperrgut ist so bereitzustellen, dass es mit möglichst geringem Aufwand mitgenommen werden kann.
-Holzlatten, Äste, Stauden und ähnliche Abfälle sind zu bündeln.
+Sperr- und Grüngut, Papier und Karton sowie Unbrennbares sind so bereitzustellen, dass sie mit
+möglichst geringem Aufwand mitgenommen werden können. Das Tiefbauamt kann hierfür bestimmte
+Bereitstellungsformen vorgeben. *
 5
 Das Tiefbauamt kann die Bereitstellung von Asche und Schlacke in Eimern und weitere Ausnahmen
-zulassen. 13)
+zulassen. *
 6
-… 14)
+…*
 1
 
-§ 6
-1
-
-b) Technische Anforderungen
-
-Abfallsäcke müssen den Richtlinien des Schweizerischen Städteverbandes entsprechen.
-
-8)
-9)
-10)
-11)
-12)
-13)
-14)
+5)
 
 Softwarebedingte, redatkionelle Einfügung von Gliederungsziffern oder -buchstaben.
-§ 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 4 Abs. 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 5 Abs. 2 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 5 Abs. 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 5 Abs. 5 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 5 Abs. 6 aufgehoben durch RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
 
 2
 
 Abfallsammlungen in der Stadt Basel: Verordnung
 
+§ 6
+
 786.150
 
+b) Technische Anforderungen
+
+Abfallsäcke müssen den Richtlinien des Schweizerischen Städteverbandes entsprechen.
 Container müssen mit den vom Abfuhrwesen verwendeten Fahrzeugen mechanisch entleert werden
 können. Sie müssen gut sichtbar mit Namen und Adresse beschriftet sein. Sie sind in funktionsfähigem
-und sauberem Zustand und mit geschlossenem Deckel zur Leerung bereitzustellen. 15)
+und sauberem Zustand und mit geschlossenem Deckel zur Leerung bereitzustellen. *
 3
 Das Tiefbauamt kann verlangen, dass die Container so ausgerüstet werden, dass die Abfallgebühren
-nach Gewicht festgesetzt werden können. 16)
+nach Gewicht festgesetzt werden können. *
+1
 2
 
 § 7
@@ -175,30 +172,34 @@ Die Abfälle sind auf uneingefriedeten privaten Vorplätzen in der Nähe der All
 Trottoir oder, soweit ein solches fehlt, am Strassenrand zur Abfuhr bereitzustellen. Sie müssen für das
 Abfuhrpersonal gut zugänglich sein und dürfen den Verkehr nicht behindern.
 2
-Abfallcontainer müssen so aufgestellt werden, dass sie ohne Schwierigkeiten zum Abfuhrwagen und
-zurück befördert werden können. Bei Schnee und Eis sind die Zugänge zu den Bereitstellungsplätzen
-und die Durchgänge zum Abfuhrwagen freizulegen.
+Container müssen so aufgestellt werden, dass sie ohne Schwierigkeiten zum Abfuhrwagen und zurück befördert werden können. Bei Schnee und Eis sind die Zugänge zu den Bereitstellungsplätzen
+und die Durchgänge zum Abfuhrwagen freizulegen. *
 3
 Für Liegenschaften an Sackgassen und in anderen Fällen, in denen die Abholung der Abfälle an der
 Liegenschaftsgrenze mit einem unverhältnismässigen Aufwand verbunden ist, kann das Tiefbauamt
-andere Bereitstellungsplätze bestimmen. 17)
+andere Bereitstellungsplätze bestimmen. *
 4
 Bei besonderen Verhältnissen kann sich die Betriebsleitung des Abfuhrwesens zur Entleerung der
-Abfallcontainer auf Privatareal bereit erklären, sofern grössere Abfallmengen anfallen und gute Zuund Wegfahrmöglichkeiten für die Sammelfahrzeuge bestehen. 18)
+Container auf Privatareal bereit erklären, sofern grössere Abfallmengen anfallen und gute Zu- und
+Wegfahrmöglichkeiten für die Sammelfahrzeuge bestehen. *
+5
+In Gebieten mit öffentlichen Unterflurcontainern sind Abfälle in diesen bereitzustellen, soweit keine
+anderen gesetzlichen Vorgaben bestehen. Das Tiefbauamt kann Ausnahmen bewilligen. *
 1
 
 § 8
 
 d) Zeit
 
-Abfälle dürfen erst am Tag der Abholung bereit gestellt werden. Erfolgt die Abfuhr vor 08.00 Uhr, so
-ist die Bereitstellung am Vorabend zulässig. 19)
+Abfälle sind zwischen 19.00 Uhr des Vorabends und 07.00 Uhr des Tages der Abholung bereitzustellen. *
 2
 Über das Wochenende dürfen keine Abfälle zur Abholung bereitgestellt werden.
 3
 Container sind nach der Entleerung möglichst bald wieder an ihren üblichen Standort zu verbringen.
+3bis
+Abfälle können grundsätzlich jederzeit in Unterflurcontainern bereitgestellt werden. *
 4
-Das Tiefbauamt kann Ausnahmen zulassen. 20)
+Das Tiefbauamt kann Ausnahmen vorsehen. *
 1
 
 § 9
@@ -210,10 +211,7 @@ zu lagern. Sammelstellen auf öffentlichem Grund sind nur mit Bewilligung der na
 über die Inanspruchnahme der Allmend zuständigen Behörde zulässig.
 2
 Bei der Erstellung und soweit zumutbar beim Umbau von Häusern mit 20 oder mehr Wohnungen
-oder mit vergleichbarem Abfallanfall ist der für 800-Liter-Container nötige Platz zu schaffen. Wenn es
-die örtlichen Verhältnisse gestatten, ist die gleiche Auflage auch bei der Erstellung oder beim Umbau
-kleinerer Häuser zulässig, die organisatorisch zusammengehören. Der Standort soll wenn möglich von
-der Allmend aus nicht einsehbar sein.
+oder mit vergleichbarem Abfallanfall ist der für Container nötige Platz zu schaffen. Wenn es die örtli chen Verhältnisse gestatten, ist die gleiche Auflage auch bei der Erstellung oder beim Umbau kleinerer Häuser zulässig, die organisatorisch zusammengehören. Der Standort soll wenn möglich vom öffentlichen Raum aus nicht einsehbar sein. *
 1
 
 § 10
@@ -225,20 +223,6 @@ Pächterinnen und andere Nutzungsberechtigte zur Einhaltung der Vorschriften üb
 von Abfällen anzuhalten.
 1
 
-15)
-16)
-17)
-18)
-19)
-20)
-
-§ 6 Abs. 2 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 6 Abs. 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 7 Abs. 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 7 Abs. 4 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 8 Abs. 1 in der Fassung des RRB vom 6. 8. 2002 (wirksam seit 15. 8. 2002).
-§ 8 Abs. 4 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-
 3
 
 Abfallsammlungen in der Stadt Basel: Verordnung
@@ -247,23 +231,23 @@ Abfallsammlungen in der Stadt Basel: Verordnung
 
 IV. Sammlung von Sonderabfällen aus Haushaltungen und Kleingewerbe
 § 11
-Das Tiefbauamt führt regelmässige Sammlungen von Sonderabfällen aus Haushaltungen und Kleingewerbe durch. 21)
+Das Tiefbauamt führt regelmässige Sammlungen von Sonderabfällen aus Haushaltungen und Kleingewerbe durch. *
 2
-Die IWB betreiben eine Sammelstelle für solche Abfälle in der Kehrichtverbrennungsanlage. 22)
+Das Tiefbauamt betreibt eine Sammelstelle für solche Abfälle in der Kehrichtverbrennungsanlage. *
 3
 Kühlschränke können auf Anmeldung durch das Abfuhrwesen abgeholt werden. Sie müssen mit der
-Vignette der Stiftung Entsorgung Schweiz versehen werden. 23)
+Vignette der Stiftung Entsorgung Schweiz versehen werden. *
 4
-Elektrische und elektronische Geräte werden nicht abgeführt. Sie sind der Wiederverwertung zuzuführen.
+Elektrische und elektronische Geräte werden nicht abgeführt. Sie sind der Wiederverwertung zuzu führen.
 1
 
 V. Sammlung verwertbarer Abfälle
 § 12
 Öffentliche Wertstoffsammelstellen sind ausschliesslich bestimmt für verwertbare Siedlungsabfälle
-aus Haushalten und aus Industrie-, Gewerbe- und Dienstleistungsbetrieben mit vergleichbaren Abfall mengen.
+aus Haushalten und aus Industrie-, Gewerbe- und Dienstleistungsbetrieben mit vergleichbaren Abfallmengen.
 2
 Bei der Erstellung von Wohnsiedlungen mit mehr als 200 Haushalten ist wenn möglich auf privatem
-Grund Platz für Wertstoffsammelstellen zu schaffen. Lage und Grösse sind mit dem Tiefbauamt abzusprechen. 24)
+Grund Platz für Wertstoffsammelstellen zu schaffen. Lage und Grösse sind mit dem Tiefbauamt abzusprechen. *
 1
 
 VI. Abfälle aus Industrie-, Gewerbe- und Dienstleistungsbetrieben
@@ -285,22 +269,10 @@ Für die Trennung der Abfälle ist eine verantwortliche Person zu bezeichnen.
 
 VIII. Informatik und Statistik
 VIII.1. Abfallkalender
-§ 15 25)
+§ 15 *
 Das Tiefbauamt gibt den Abfuhrplan sowie die Standorte und Öffnungszeiten der Sammelstellen für
 wiederverwertbare Abfälle durch Zirkular und Publikation bekannt.
 1
-
-21)
-22)
-23)
-24)
-25)
-
-§ 11 Abs. 1 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 11 Abs. 2 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 11 Abs. 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 12 Abs. 2 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 15 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
 
 4
 
@@ -314,14 +286,14 @@ Wer Abfälle an bewachte Annahmestellen wie Abfallbehandlungsanlagen, Deponien, 
 oder Kompostieranlagen abgibt, hat ihre Menge, Art und Herkunft zu deklarieren.
 2
 Die im Kanton gelegenen Annahmestellen für Abfälle müssen dem Amt für Umwelt und Energie einmal jährlich eine Statistik der von ihnen angenommenen Abfälle zustellen. Das Amt für Umwelt und
-Energie legt den Umfang und die Aufteilung der zu erhebenden Daten fest. 26)
+Energie legt den Umfang und die Aufteilung der zu erhebenden Daten fest. *
 3
 Für ausserkantonale Annahmestellen trifft das Amt für Umwelt und Energie Vereinbarungen mit den
-zuständigen Behörden oder Entsorgungsbetrieben. 27)
+zuständigen Behörden oder Entsorgungsbetrieben. *
 1
 
 IX. Kosten
-§ 17 28)
+§ 17 *
 Das Amt für Umwelt und Energie führt eine Abfallrechnung, in der alle Aufwendungen und Einkünfte für die umweltgerechte Entsorgung der Siedlungsabfälle ausgewiesen werden.
 1
 
@@ -332,50 +304,902 @@ X. Widerhandlungen
 Es ist verboten
 a)
 Abfälle in die Kanalisation einzuleiten oder in ein Gewässer zu schütten;
-b) Abfälle liegen zu lassen, zu vergraben oder versickern zu lassen;
+b)
+Abfälle liegen zu lassen, zu vergraben oder versickern zu lassen;
 c)
 Abfälle ohne Bewilligung abzulassen oder zu verbrennen, wenn es nicht durch eine besondere Vorschrift ausdrücklich erlaubt ist;
-d) Haushaltabfälle in Abfallbehältern auf Strassen, Plätzen und in öffentlichen Anlagen zu deponieren;
+d)
+Haushaltabfälle in Abfallbehältern auf Strassen, Plätzen und in öffentlichen Anlagen zu
+deponieren;
 e)
 Nicht verwertbare Abfälle einer Sammlung für verwertbare Abfälle zu übergeben;
-29)
-f)
-Abfälle in einem § 5 dieser Verordnung widersprechenden Gebinde oder an einem §§ 7 und 8
-dieser Verordnung widersprechenden Ort oder Zeitpunkt zur Entsorgung bereit zu stellen.
+f) *
+Abfälle in einem § 5 dieser Verordnung widersprechenden Gebinde oder an einem §§ 7
+und 8 dieser Verordnung widersprechenden Ort oder Zeitpunkt zur Entsorgung bereit zu
+stellen.
 
 2
 
-… 30)
+…*
 
-§ 19 31)
+§ 19 *
 1
 
 Das Departement für Wirtschaft, Soziales und Umwelt wird ermächtigt, bei Widerhandlungen
 a)
-durch speziell beauftragtes Personal von auf frischer Tat Ertappten die Personalien aufzunehmen sowie widerrechtlich abgelagerte oder nicht zugelassene Kehrichtsäcke und andere Gebinde zur Ermittlung der Verantwortlichen zu öffnen;
-b) für die Beseitigung des widerrechtlich abgelagerten Abfalls von den Verantwortlichen eine
-Gebühr zu erheben.
-32)
-c)
+durch speziell beauftragtes Personal von auf frischer Tat Ertappten die Personalien aufzunehmen sowie widerrechtlich abgelagerte oder nicht zugelassene Kehrichtsäcke und
+andere Gebinde zur Ermittlung der Verantwortlichen zu öffnen;
+b)
+für die Beseitigung des widerrechtlich abgelagerten Abfalls von den Verantwortlichen eine Gebühr zu erheben.
+c) *
 …
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Juli 1993 wirksam. Die Verordnung über die Ab fallbeseitigung in der Stadt Basel vom 12. November 1985 ist aufgehoben.
-26)
-27)
-28)
-29)
-30)
-31)
-32)
-
-§ 16 Abs. 2 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 16 Abs. 3 in der Fassung des RRB vom 15. 12. 1998 (wirksam seit 1. 1. 1999).
-§ 17 in der Fassung von § 3 Ziff. 94 der Zuständigkeitsverordnung vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG
-153.110).
-§ 18 Abs. 1 lit. f beigefügt durch RRB vom 6. 8. 2002 (wirksam seit 15. 8. 2002).
-§ 18 Abs. 2 aufgehoben durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994).
-§ 19 beigefügt durch RRB vom 30. 11. 1993 (wirksam seit 1. 1. 1994) und geändert durch § 3 Ziff. 94 der Zuständigkeitsverordnung vom 9. 12.
-2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-Aufgehoben am 5. Mai 2020, in Kraft seit 1. Juli 2020 (KB 09.05.2020)
 
 5
+
+786.150
+
+Abfallsammlungen in der Stadt Basel: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+11.05.1993
+
+01.07.1993
+
+Erlass
+
+Erstfassung
+
+KB 26.05.1993
+
+30.11.1993
+
+01.01.1994
+
+§ 18 Abs. 2
+
+aufgehoben
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 1 Abs. 3
+
+eingefügt
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§3
+
+eingefügt
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 4 Abs. 3
+
+eingefügt
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 5 Abs. 3
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 5 Abs. 5
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 5 Abs. 6
+
+aufgehoben
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 6 Abs. 2
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 6 Abs. 3
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 7 Abs. 3
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 7 Abs. 4
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 8 Abs. 4
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 11 Abs. 1
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 11 Abs. 2
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 11 Abs. 3
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 12 Abs. 2
+
+eingefügt
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 15
+
+eingefügt
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 16 Abs. 2
+
+geändert
+
+-
+
+15.12.1998
+
+01.01.1999
+
+§ 16 Abs. 3
+
+geändert
+
+-
+
+27.04.1999
+
+01.01.1999
+
+§2
+
+totalrevidiert
+
+-
+
+06.08.2002
+
+15.08.2002
+
+§ 8 Abs. 1
+
+geändert
+
+-
+
+06.08.2002
+
+15.08.2002
+
+§ 18 Abs. 1, lit. f)
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 17
+
+eingefügt
+
+-
+
+09.12.2008
+
+01.01.2009
+
+§ 19
+
+eingefügt
+
+-
+
+05.05.2020
+
+01.07.2020
+
+§ 19 Abs. 1, lit. c)
+
+aufgehoben
+
+KB 09.05.2020
+
+01.06.2021
+
+10.06.2021
+
+Ingress
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 1 Abs. 4
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 4 Abs. 1
+
+eingefügt
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 5 Abs. 1
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 5 Abs. 2
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 5 Abs. 2
+
+eingefügt
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 5 Abs. 4
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 7 Abs. 2
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 7 Abs. 4
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 7 Abs. 5
+
+eingefügt
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 8 Abs. 1
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 8 Abs. 3
+
+eingefügt
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 8 Abs. 4
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 9 Abs. 2
+
+geändert
+
+KB 05.06.2021
+
+01.06.2021
+
+10.06.2021
+
+§ 11 Abs. 2
+
+geändert
+
+KB 05.06.2021
+
+bis
+
+bis
+
+bis
+
+6
+
+786.150
+
+Abfallsammlungen in der Stadt Basel: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+11.05.1993
+
+01.07.1993
+
+Erstfassung
+
+KB 26.05.1993
+
+Ingress
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 1 Abs. 3
+
+15.12.1998
+
+01.01.1999
+
+eingefügt
+
+-
+
+§ 1 Abs. 4
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§2
+
+27.04.1999
+
+01.01.1999
+
+totalrevidiert
+
+-
+
+§3
+
+15.12.1998
+
+01.01.1999
+
+eingefügt
+
+-
+
+§ 4 Abs. 1
+
+01.06.2021
+
+10.06.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 4 Abs. 3
+
+15.12.1998
+
+01.01.1999
+
+eingefügt
+
+-
+
+§ 5 Abs. 1
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 5 Abs. 2
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 5 Abs. 2
+
+bis
+
+01.06.2021
+
+10.06.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 5 Abs. 3
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 5 Abs. 4
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 5 Abs. 5
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 5 Abs. 6
+
+15.12.1998
+
+01.01.1999
+
+aufgehoben
+
+-
+
+§ 6 Abs. 2
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 6 Abs. 3
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 7 Abs. 2
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 7 Abs. 3
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 7 Abs. 4
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 7 Abs. 4
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 7 Abs. 5
+
+01.06.2021
+
+10.06.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 8 Abs. 1
+
+06.08.2002
+
+15.08.2002
+
+geändert
+
+-
+
+§ 8 Abs. 1
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 8 Abs. 3
+
+bis
+
+01.06.2021
+
+10.06.2021
+
+eingefügt
+
+KB 05.06.2021
+
+§ 8 Abs. 4
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 8 Abs. 4
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 9 Abs. 2
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 11 Abs. 1
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 11 Abs. 2
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 11 Abs. 2
+
+01.06.2021
+
+10.06.2021
+
+geändert
+
+KB 05.06.2021
+
+§ 11 Abs. 3
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 12 Abs. 2
+
+15.12.1998
+
+01.01.1999
+
+eingefügt
+
+-
+
+§ 15
+
+15.12.1998
+
+01.01.1999
+
+eingefügt
+
+-
+
+§ 16 Abs. 2
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 16 Abs. 3
+
+15.12.1998
+
+01.01.1999
+
+geändert
+
+-
+
+§ 17
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 18 Abs. 1, lit. f)
+
+06.08.2002
+
+15.08.2002
+
+eingefügt
+
+-
+
+§ 18 Abs. 2
+
+30.11.1993
+
+01.01.1994
+
+aufgehoben
+
+-
+
+§ 19
+
+09.12.2008
+
+01.01.2009
+
+eingefügt
+
+-
+
+§ 19 Abs. 1, lit. c)
+
+05.05.2020
+
+01.07.2020
+
+aufgehoben
+
+KB 09.05.2020
+
+bis
+
+7
