@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "151.105"
 title: "Règlement d'organisation et de fonctionnement de la commission des finances"
 lang: "fr"
-version: "2013-09-03"
-source: "https://www.lexfind.ch/tolv/59504/fr"
+version: "2021-06-10"
+source: "https://www.lexfind.ch/tolv/208796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11262"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ septembre
 Règlement
 d'organisation et de fonctionnement de la commission
 des finances
+
+Etat au
+10 juin 2021
 
 La commission des finances du Grand Conseil de la République et Canton de
 Neuchâtel,
@@ -33,8 +36,8 @@ commission, de la vice-présidente ou du vice-président ainsi que du membre
 rapporteur général.
 2
 
-Le bureau coordonne les travaux de la commission avec ceux de la
-commission de gestion.
+Le bureau coordonne les travaux de la commission avec ceux de la commission
+de gestion.
 Membre
 rapporteur
 
@@ -42,8 +45,8 @@ Art. 2 1La commission désigne un membre rapporteur général au début de la
 législature et à mi-législature, pour une durée de deux ans.
 2
 
-Le membre rapporteur général rapporte en particulier sur tout ce qui a trait
-aux objets suivants:
+Le membre rapporteur général rapporte en particulier sur tout ce qui a trait aux
+objets suivants:
 a) le budget;
 b) les comptes;
 c) le programme de législature;
@@ -61,18 +64,15 @@ Art. 3
 La commission se réunit en règle générale:
 
 a) au mois de mars pour établir le calendrier budgétaire, fixer ses propres
-objectifs budgétaires, discuter de l'importance des enveloppes des
-différents départements et donner d'éventuels mandats aux souscommissions;
+objectifs budgétaires, discuter de l'importance des enveloppes des différents
+départements et donner d'éventuels mandats aux sous-commissions;
 b) aux mois d'avril, mai, juin, septembre, octobre et novembre pour prendre
-connaissance de l'état de préparation du budget et pour procéder à
-l'examen du projet de budget;
+connaissance de l'état de préparation du budget et pour procéder à l'examen
+du projet de budget;
 c) avant la session d'avril, ou de mars l'année des élections générales, pour
 l'examen des comptes;
-o
-
-FO 2014 N 31
-1)
-RSN 151.10
+FO 2014 No 31
+1) RSN 151.10
 
 1
 
@@ -85,23 +85,32 @@ membres, de la commission de gestion ou du Conseil d'Etat.
 
 Les séances destinées, sous l'angle des finances, à l'examen des rapports du
 Conseil d'Etat relatifs à la réalisation des objectifs qu'il a fixés aux entités
-exerçant des tâches publiques déléguées par l'Etat, et à l'examen de la
-manière dont le Conseil d'Etat exerce la haute surveillance sur ces entités ont
-lieu une fois par mois à l'exception des mois de juillet et août, un jour de
-session du Grand Conseil.
+exerçant des tâches publiques déléguées par l'Etat, et à l'examen de la manière
+dont le Conseil d'Etat exerce la haute surveillance sur ces entités ont lieu une
+fois par mois à l'exception des mois de juillet et août, un jour de session du
+Grand Conseil.
 
 CHAPITRE 2
 Sous-commissions
 Désignation et
 composition
 
-Art. 4 1Au début de la législature, la commission désigne en son sein cinq
-sous-commissions de trois membres chacune.
+Art. 42) 1Au début de la législature, la commission désigne en son sein cinq
+sous-commissions d’au moins deux membres chacune.
+1bis
+
+L’article 78 OGC est applicable.
+
+Lorsqu’un membre de sous-commission ne peut assister à une séance, il
+organise son remplacement de préférence par un membre du bureau de la
+commission, pour autant que son groupe soit représenté audit bureau.
+1ter
+
 2
 
 Les commissaires ne peuvent siéger dans la même sous-commission pendant
-plus de deux législatures consécutives, sous réserve d'exception décidée par
-la commission.
+plus de deux législatures consécutives, sous réserve d'exception décidée par la
+commission.
 3
 
 Chaque sous-commission désigne au début de chaque année de législature
@@ -126,28 +135,30 @@ b) examiner les comptes;
 c) examiner, sous l'angle des finances, les rapports du Conseil d'Etat relatifs à
 la réalisation des objectifs qu'il a fixés aux entités exerçant des tâches
 publiques déléguées par l'Etat;
-d) examiner, sous l'angle des finances, la manière dont le Conseil d'Etat
-exerce la haute surveillance sur les entités exerçant des tâches publiques
-déléguées par l'Etat.
+d) examiner, sous l'angle des finances, la manière dont le Conseil d'Etat exerce
+la haute surveillance sur les entités exerçant des tâches publiques déléguées
+par l'Etat.
 Droit à l'obtention
 d'informations
+2)
 
+2
+
+Teneur selon A du 10 juin 2021 (FO 2021 Nos 28 et 29) avec effet immédiat
+
+151.105
 Art. 6 Chaque sous-commission peut demander les informations que la
-commission a le droit d'obtenir, de la même manière et selon la même
-procédure que cette dernière.
-
+commission a le droit d'obtenir, de la même manière et selon la même procédure
+que cette dernière.
 Séances
 
 Art. 7 1Chaque sous-commission se réunit selon ses besoins, mais au moins
-deux fois par année en présence de la cheffe ou du chef du département
-qu'elle suit.
+deux fois par année en présence de la cheffe ou du chef du département qu'elle
+suit.
 2
 
 La présidente-rapporteure ou le président rapporteur établit l'ordre du jour.
 
-2
-
-151.105
 Procès-verbaux
 
 Art. 8
@@ -162,18 +173,18 @@ Le procès-verbal est rédigé par le secrétariat général du Grand Conseil, s
 exception décidée par la présidente-rapporteure ou le président-rapporteur.
 3
 
-Ce procès-verbal contient notamment les présences, les propositions mises
-en discussion, le résumé essentiel de la discussion, les décisions prises et les
-votes s'y rapportant.
+Ce procès-verbal contient notamment les présences, les propositions mises en
+discussion, le résumé essentiel de la discussion, les décisions prises et les votes
+s'y rapportant.
 Rapports
 
 Art. 9 1En vue de la session du Grand Conseil réservée à l'examen des
-comptes, les sous-commissions présentent à la commission un rapport écrit
-sur les finances du département qu'elles suivent.
+comptes, les sous-commissions présentent à la commission un rapport écrit sur
+les finances du département qu'elles suivent.
 2
 
-Elles peuvent aussi évoquer les finances du département qu'elles suivent
-dans le rapport préparé en vue de la session prévue pour l'adoption du budget.
+Elles peuvent aussi évoquer les finances du département qu'elles suivent dans
+le rapport préparé en vue de la session prévue pour l'adoption du budget.
 3
 
 Les rapports des sous-commissions sont discutés en séance plénière et
