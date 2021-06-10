@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2021-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20210521/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20210521-it-xml-1.xml"
+version: "2021-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20210611/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20210611-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 21 maggio 2021) (Stato 21 maggio 2021)
+dell’8 giugno 2012 (Stato 11 giugno 2021)
 
 Il Consiglio federale svizzero,
 
