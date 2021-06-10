@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2021-05-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20210521/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20210521-de-xml-1.xml"
+version: "2021-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20210611/de/xml/fedlex-data-admin-ch-eli-cc-2012-394-20210611-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Syrien
 
-vom 8. Juni 2012 (Stand am 21. Mai 2021)
+vom 8. Juni 2012 (Stand am 11. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
