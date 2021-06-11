@@ -1,19 +1,19 @@
 ---
 jurisdiction: "ZG"
 number: "932.111"
-title: "Jagdbetriebsvorschriften 2020/2021"
+title: "Jagdbetriebsvorschriften 2021/2022"
 lang: "de"
-version: "2020-05-30"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.111/versions/2103/show_as_json"
+version: "2021-06-12"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.111/versions/2239/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32609"
 format: "lexwork"
 ---
 
 932.111
 
-Jagdbetriebsvorschriften 2020/2021
+Jagdbetriebsvorschriften 2021/2022 \*
 
-Vom 27. Mai 2020 (Stand 30. Mai 2020)
+Vom 27. Mai 2020 (Stand 12. Juni 2021)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -27,13 +27,13 @@ beschliesst:
 
 <sup>1</sup> Die Jagdbetriebsvorschriften sorgen für einen ordnungsgemässen Jagdbetrieb und die nachhaltige Nutzung der Wildbestände im Jagdjahr.
 
-<sup>2</sup> Das Jagdjahr dauert vom 1. April 2020 bis zum 31. März 2021.
+<sup>2</sup> Das Jagdjahr dauert vom 1. April 2021 bis zum 31. März 2022. \*
 
 # II. Patenterteilung
 
 ###### § 2 Patentgesuche
 
-<sup>1</sup> Die Anmeldung zur Jagd erfolgt mit dem offiziellen Gesuchsformular des Amts für Wald und Wild. Gesuche müssen vollständig ausgefüllt bis spätestens Freitag, 24. Juli 2020, dem Amt vorliegen.
+<sup>1</sup> Die Anmeldung zur Jagd erfolgt mit dem offiziellen Gesuchsformular des Amts für Wald und Wild. Gesuche müssen vollständig ausgefüllt bis spätestens Freitag, 23. Juli 2021 dem Amt vorliegen. \*
 
 <sup>2</sup> Erstgesuche für Gastkarten mit Waffe müssen spätestens drei Arbeitstage vor dem betreffenden Jagdtag eingehen. Für die Hirsch-/Hochwildjagd sowie die Passjagd werden keine Gastkarten ausgestellt.
 
@@ -41,65 +41,67 @@ beschliesst:
 
 ###### § 3 Treffsicherheitsnachweis
 
-<sup>1</sup> Auf die Erneuerung des Treffsicherheitsnachweises wird in diesem Jagdjahr aufgrund der vom Bundesrat festgelegten Massnahmen zur Eindämmung der Corona-Pandemie und den zurzeit geschlossenen Schiessständen verzichtet.
+<sup>1</sup> Der für die Patenterteilung erforderliche Treffsicherheitsnachweis ist mittels dem JFK-Standard-Programm oder einem mindestens gleichwertigen Nachweis zu erfüllen. Der Nachweis darf am ersten Tag der Jagdberechtigung nicht älter als ein Jahr sein. \*
 
-<sup>2</sup> Sobald die Schiessstände öffnen, kann die Jagdwaffe vor Jagdbeginn eingeschossen werden.
+<sup>2</sup> … \*
 
 # III. Inhalt und Umfang der Patente
 
 ###### § 4 Hirsch-/Hochwildjagd
 
-<sup>1</sup> Die Jagdausübung ist während der Jagdzeit jeweils am Montag, Dienstag, Mittwoch und Samstag erlaubt. Die Jagdzeit dauert vom 1. September 2020 bis und mit 26. September 2020.
+<sup>1</sup> Die Jagdausübung ist während der Jagdzeit jeweils am Montag, Dienstag, Mittwoch und Samstag erlaubt. Die Jagdzeit dauert vom 1. September 2021 bis und mit 22. September 2021. \*
 
-<sup>2</sup> Jagdbare Arten sind Rot-, Dam- und Schwarzwild, wobei laktierende Tiere zu schonen sind.
+<sup>2</sup> Jagdbare Arten sind Rot-, Dam-, Schwarz- und Gamswild, wobei laktierende Tiere zu schonen sind. \*
 
-<sup>3</sup> Bei der Jagd von Rotwild gelten zudem folgende Vorschriften:
+<sup>3</sup> Bei der Jagd auf Rotwild gelten folgende Vorschriften: \*
 
 - a) Jagdbar sind geweihtragende Hirsche, Schmaltiere (weibliche Tiere im zweiten Lebensjahr) und nicht laktierende Hirschkühe.
-- b) Ab dem 14. September 2020 sind zusätzlich auch Kälber jagdbar.
-- c) Die Bestandesreduktion gilt als ausreichend, wenn mindestens 22 Stück Rotwild erlegt sind. Zur Erreichung des Reduktionsziels kann das Amt für Wald und Wild den 28. und 29. September 2020 via Infotelefon als Zusatztage freigeben.
-- d) Auf die ordentliche gewichtsabhängige Gebühr gemäss § 28 Abs. 2 des Jagdgesetzes[^2] wird bei Schmaltieren und nicht laktierenden Hirschkühen verzichtet.
-- e) Zur Erreichung des Reduktionszieles des Rotwildes kann das Amt für Wald und Wild den 2. bis und mit 4. November 2020 als Zusatztage für den Rotwildabschuss gemäss § 7 der Jagdverordnung[^3] freigeben. Die Modalitäten werden in einer Sonderbewilligung geregelt. Berechtigt sind alle Jägerinnen und Jäger mit einem für die Jagdsaison 2020/2021 gültigen Hirsch-/Hochwildjagdpatent.
+- b) \* Ab dem 13. September 2021 sind zusätzlich auch Kälber jagdbar.
+- c) \* Die Bestandesreduktion gilt als ausreichend, wenn mindestens 26 Stück Rotwild erlegt sind. Zur Erreichung des Reduktionsziels kann das Amt für Wald und Wild den 27. und 28. September 2021 via Infotelefon als Zusatztage freigeben.
+- d) \* Auf die ordentliche gewichtsabhängige Gebühr gemäss § 8 Abs. 2 des Jagdgesetzes[^2] wird bei Schmaltieren und nicht laktierenden Hirschkühen verzichtet.
+- e) \* Zur Erreichung des Reduktionszieles des Rotwildes kann das Amt für Wald und Wild den 2. bis und mit 4. November 2021 als Zusatztage für den Rotwildabschuss gemäss § 7 der Jagdverordnung[^3] freigeben. Die Modalitäten werden in einer Sonderbewilligung geregelt. Berechtigt sind alle Jägerinnen und Jäger mit einem für die Jagdsaison 2021/2022 gültigen Hirsch-/Hochwildjagdpatent.
+
+<sup>4</sup> Die Jagdkommission legt die Grundsätze für die Gamsbejagung im Kanton Zug fest. Die weiteren Informationen sind online auf der Internetseite des Amts für Wald und Wild unter aktuelle Mitteilungen bei den Downloads "Gamsbejagung im Kanton Zug"[^4] abrufbar. Die Vergabemodalitäten sind unter Ziff. 4.4 beschrieben. \*
 
 ###### § 5 Niederwildjagd
 
 <sup>1</sup> Die Jagdausübung ist jeweils am Montag, Mittwoch und Samstag für folgende jagdbare Arten und Jagdzeiten erlaubt:
 
-- a) Rehwild im Oktober 2020 sowie am 7. und 14. November 2020. Laktierende Tiere sind zu schonen;
-- b) Schwarzwild von Oktober 2020 bis 31. Januar 2021. Laktierende Tiere sind zu schonen;
-- c) Dachs von Oktober 2020 bis 15. Januar 2021;
-- d) Fuchs, Baummarder, Steinmarder, Waschbär, Marderhund, Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube von Oktober 2020 bis 15. Februar 2021;
-- e) Stockente, Reiherente, Tafelente, Blässhuhn, Kormoran, Nilgans und Rostgans von Oktober 2020 bis 31. Januar 2021.
+- a) \* Rehwild im Oktober 2021 sowie am 6. und 13. November 2021, wobei laktierende Tiere zu schonen sind;
+- b) \* Schwarzwild von Oktober 2021 bis 31. Januar 2022, wobei laktierende Tiere zu schonen sind;
+- c) \* Dachs von Oktober 2021 bis 15. Januar 2022;
+- d) \* Fuchs, Baummarder, Steinmarder, Waschbär, Marderhund, Rabenkrähe, Saatkrähe, Elster, Eichelhäher, Ringeltaube, Türkentaube, verwilderte Haustaube von Oktober 2021 bis 15. Februar 2022;
+- e) \* Stockente, Reiherente, Tafelente, Blässhuhn, Kormoran, Nilgans und Rostgans von Oktober 2021 bis 31. Januar 2022.
 
-<sup>2</sup> Zur Erreichung des Jagdkontingents von Rehwild gibt das Amt für Wald und Wild Sondermarken aus, und es kann bei Bedarf zur Erfüllung des Abschussziels den 9. und 11. November 2020 via Infotelefon als Zusatztage freigeben.
+<sup>2</sup> Zur Erreichung des Jagdkontingents von Rehwild gibt das Amt für Wald und Wild Sondermarken aus, und es kann bei Bedarf zur Erfüllung des Abschussziels den 8. und 10. November 2021 via Infotelefon als Zusatztage freigeben. \*
 
-<sup>3</sup> Die Zielsetzung der Bestandesreduktion gemäss Jagdplanung ergibt ein Jagdkontingent von 425 Rehen, bestehend aus einem Basiskontingent (ca. 245 Rehe) und einem Zusatzkontingent (ca. 180 Rehe). Die Bestandesreduktion gilt als ausreichend, wenn mindestens 390 Rehe erlegt werden.
+<sup>3</sup> Die Zielsetzung der Bestandesreduktion gemäss Jagdplanung ergibt ein Jagdkontingent von 353 Rehen, bestehend aus einem Basiskontingent (ca. 245 Rehe) und einem Zusatzkontingent (ca. 108 Rehe). Die Bestandesreduktion gilt als ausreichend, wenn mindestens 330 Rehe erlegt werden. \*
 
 <sup>4</sup> Das Basiskontingent sichert jeder Markeninhaberin und jedem Markeninhaber einen Erstabschuss zu. Der Erstabschuss wird dem Basiskontingent, jeder Zweit- und Sonderabschuss dem Zusatzkontingent zugerechnet. Sobald das Zusatzkontingent erreicht ist, erlischt die Berechtigung für einen Zweit- oder Sonderabschuss.
 
 <sup>5</sup> Pro Patentinhaberin bzw. Patentinhaber können zwei Marken gelöst werden. Wird nur eine Marke gelöst, entspricht diese einer Wahlmarke (Abschussberechtigung für Bock oder Geiss oder Kitz). Werden zwei Marken gelöst, sind dies eine Bock/Kitz-Marke (Abschussberechtigung für Bock oder Kitz) und eine Geiss/Kitz-Marke (Abschussberechtigung für Geiss oder Kitz). Als Kitz werden unterjährige Tiere beider Geschlechter bezeichnet. Ein überjähriges männliches Tier gilt als Bock, ein überjähriges weibliches Tier als Geiss.
 
-<sup>6</sup> Wird ein weibliches und nicht laktierendes Rehwild erlegt und ist dies mittels vollständig und korrekt ausgefüllter Schussmeldekarte beim Amt für Wald und Wild dokumentiert, berechtigt dies vom 19. bis 30. Oktober 2020, jeweils zwischen 08.00 und 11.30 Uhr zum Bezug einer Sondermarke. Wenn es für die Abschusserfüllung nötig wird, kann die Ausgabefrist durch das Amt für Wald und Wild verlängert werden.
+<sup>6</sup> Wird ein weibliches und nicht laktierendes Rehwild erlegt und ist dies mittels vollständig und korrekt ausgefüllter Schussmeldekarte beim Amt für Wald und Wild dokumentiert, berechtigt dies vom 18. bis 29. Oktober 2021, jeweils zwischen 08.00 und 11.30 Uhr zum Bezug einer Sondermarke. Wenn es für die Abschusserfüllung nötig wird, kann die Ausgabefrist durch das Amt für Wald und Wild verlängert werden. \*
 
 <sup>7</sup> Die Abschussberechtigung mit der Sondermarke entspricht einer Wahlmarke. Pro Patentnehmerin bzw. Patentnehmer kann maximal eine Sondermarke bezogen werden. Ein Abschuss wird dem Abschusskontingent jener Person zugerechnet, der die entsprechende Markennummer zugeteilt wurde.
 
 ###### § 6 Passjagd auf Haarraubwild
 
-<sup>1</sup> Zur Regulierung des Raubwildbestandes kann auf Gesuch als Zusatz zur Niederwildjagd die Passjagd auf Haarraubwild für maximal zwei Passplätzen bewilligt werden (Sonderbewilligung gemäss § 7 der Jagdverordnung[^4]).
+<sup>1</sup> Zur Regulierung des Raubwildbestandes kann auf Gesuch als Zusatz zur Niederwildjagd die Passjagd auf Haarraubwild für maximal zwei Passplätzen bewilligt werden (Sonderbewilligung gemäss § 7 der Jagdverordnung[^5]).
 
-<sup>2</sup> Mit Ausnahme der Schontage nach § 14 des Jagdgesetzes[^5] kann die Passjagd innerhalb der Jagdzeit an allen Wochentagen von Montag bis Samstag sowie während dieser Nächte ausgeübt werden.
+<sup>2</sup> Mit Ausnahme der Schontage nach § 14 des Jagdgesetzes[^6] kann die Passjagd innerhalb der Jagdzeit an allen Wochentagen von Montag bis Samstag sowie während dieser Nächte ausgeübt werden.
 
 <sup>3</sup> Das Amt für Wald und Wild prüft und bewilligt die Gesuche. Bewilligte Plätze können anderen Jägerinnen und Jägern, welche die Passjagd gelöst haben, zur Verfügung gestellt werden.
 
 ###### § 7 Schadenprävention
 
-<sup>1</sup> Regulierungs- und Reduktionsabschüsse von schadenstiftenden Tieren werden gemäss § 33 Abs. 4 der Jagdverordnung[^6] vom 16. Juni bis 15. August 2020 durch die Wildhut in Zusammenarbeit mit Jägerinnen und Jägern organisiert.
+<sup>1</sup> Regulierungs- und Reduktionsabschüsse von schadenstiftenden Tieren werden gemäss § 33 Abs. 4 der Jagdverordnung[^7] vom 16. Juni bis 15. August 2021 durch die Wildhut in Zusammenarbeit mit Jägerinnen und Jägern organisiert. \*
 
 # IV. Örtliche und zeitliche Bestimmungen
 
 ###### § 8 Jagdgebietskarte
 
-<sup>1</sup> Die Ausdehnung der Siedlungs- und Schongebiete sowie die Jagdbezirksgrenzen werden in der Jagdgebietskarte des Kantons Zug ausgewiesen und sind unter http://www.zg.ch/afw Thema Jagd einsehbar.
+<sup>1</sup> Die Ausdehnung der Siedlungs- und Schongebiete sowie die Jagdbezirksgrenzen werden in der Jagdgebietskarte des Kantons Zug ausgewiesen und sind unter http://www.zg.ch/afw unter aktuelle Mitteilungen bei den Downloads einsehbar. \*
 
 ###### § 9 Jagdbezirke
 
@@ -109,23 +111,27 @@ beschliesst:
 
 ###### § 10 Schontage
 
-<sup>1</sup> Die Schontage richten sich nach § 14 des Jagdgesetzes[^7]. Öffentliche Feiertage sind Karfreitag, Auffahrt, Fronleichnam, Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember), Weihnachten (25. Dezember) und Neujahr (1. Januar).
+<sup>1</sup> Die Schontage richten sich nach § 14 des Jagdgesetzes[^8]. Öffentliche Feiertage sind Karfreitag, Auffahrt, Fronleichnam, Maria Himmelfahrt (15. August), Allerheiligen (1. November), Maria Empfängnis (8. Dezember), Weihnachten (25. Dezember) und Neujahr (1. Januar).
+
+###### § 10a \* Zeitliche Einschränkung
+
+<sup>1</sup> Die Schussabgabe ist erlaubt zwischen dem Beginn der Morgendämmerung und dem Ende der Abenddämmerung. Als Dämmerung wird eine Stunde vor und eine Stunde nach dem Sonnenuntergang bezeichnet.
 
 # V. Verfahrenstechnische Bestimmungen
 
 ###### § 11 Abschusskontrolle
 
-<sup>1</sup> Der amtlichen Abschusskontrolle unterliegen Rot-, Dam- und Schwarzwild. Alle weiteren jagdbaren Arten unterliegen der Selbstkontrolle.
+<sup>1</sup> Der amtlichen Abschusskontrolle unterliegen Rot-, Dam-, Schwarz- und Gamswild. Alle weiteren jagdbaren Arten unterliegen der Selbstkontrolle. \*
 
-<sup>2</sup> Der Abschuss von Rot-, Dam- und Schwarzwild ist unverzüglich dem diensthabenden Wildhüter via Tel. 079 289 40 08 oder via Einsatzleitzentrale der Zuger Polizei (Tel. 041 728 41 41) zu melden.
+<sup>2</sup> Der Abschuss von Rot-, Dam-, Schwarz- und Gamswild ist unverzüglich dem diensthabenden Wildhüter via Tel. 079 289 40 08 oder via Einsatzleitzentrale der Zuger Polizei Tel. 041 728 41 41 zu melden. \*
 
 <sup>3</sup> Jeder andere auf ein Säugetier abgegebene Schuss ist sofort bei Behändigung des Tiers oder bei einer Nachsuche in die Schussmeldekarte einzutragen. Die korrekt und vollständig ausgefüllte Schussmeldekarte ist den Jagdpolizeiorganen auf Verlangen jederzeit vorzuzeigen und gleichentags per Post dem Amt für Wald und Wild zuzuschicken.
 
-<sup>4</sup> Abschüsse von Vögeln sind auf der Federwildstatistik einzutragen. Diese ist bis zum 15. Februar 2021 dem Amt für Wald und Wild einzureichen, auch wenn keine Abschüsse erfolgten.
+<sup>4</sup> Abschüsse von Vögeln sind auf der Federwildstatistik einzutragen. Diese ist bis Ende Februar 2022 dem Amt für Wald und Wild einzureichen, auch wenn keine Abschüsse erfolgten. \*
 
 ###### § 12 Vorzeigen von Rehwild
 
-<sup>1</sup> Hegeabschüsse sowie nicht zweifelsfrei als laktierend bestimmbares Rehwild sind vorzeigepflichtig. Das Vorzeigen erfolgt nach Absprache mit der Wildhut via Einsatzleitzentrale der Zuger Polizei (Tel. 041 728 41 41), unmittelbar nach Behändigung des Tieres am betreffenden Jagdtag.
+<sup>1</sup> Hegeabschüsse sowie nicht zweifelsfrei als laktierend bestimmbares Rehwild sind vorzeigepflichtig. Das Vorzeigen erfolgt nach Absprache mit der Wildhut via Einsatzleitzentrale der Zuger Polizei Tel. 041 728 41 41, unmittelbar nach Behändigung des Tieres am betreffenden Jagdtag. \*
 
 ###### § 13 Status weiblicher Tiere
 
@@ -139,9 +145,9 @@ beschliesst:
 
 ###### § 14 Irrtumsabschüsse
 
-<sup>1</sup> Irrtumsabschüsse gemäss § 21 der Jagdverordnung[^8] sind unverzüglich über die Einsatzleitzentrale der Zuger Polizei (Tel. 041 728 41 41) an die Wildhut zu melden. Irrtumsabschüsse werden nach den §§ 39 Jagdgesetz[^9] und 41 Abs. 1 Jagdverordnung[^10] behandelt.
+<sup>1</sup> Irrtumsabschüsse gemäss § 21 der Jagdverordnung[^9] sind unverzüglich über die Einsatzleitzentrale der Zuger Polizei Tel. 041 728 41 41 an die Wildhut zu melden. Irrtumsabschüsse werden nach den §§ 39 Jagdgesetz[^10] und 41 Abs. 1 Jagdverordnung[^11] behandelt. \*
 
-<sup>2</sup> Irrtümlich erlegtes Wild verfällt dem Staat. Die Erlegerin oder der Erleger wird dem Kanton gegenüber gemäss § 41 der Jagdverordnung[^11] schadenersatzpflichtig. Trophäen eines irrtümlich erlegten Tieres werden eingezogen.
+<sup>2</sup> Irrtümlich erlegtes Wild verfällt dem Staat. Die Erlegerin oder der Erleger wird dem Kanton gegenüber gemäss § 41 der Jagdverordnung[^12] schadenersatzpflichtig. Trophäen eines irrtümlich erlegten Tieres werden eingezogen.
 
 ###### § 15 Ansprechfehler
 
@@ -151,8 +157,8 @@ beschliesst:
 - b) ein Knopfbock (Knöpfe ≤ 5 cm) wird als vermeintlich weibliches Reh angesprochen;
 - c) ein adultes weibliches Reh mit einem Gewicht unter 15 Kilogramm wird als Kitz angesprochen;
 - d) ein Kahlbock wird als Kitz oder Rehgeiss angesprochen;
-- e) Eine Rehgeiss, welche den Status nass hat;
-- f) Eine laktierende Bache.
+- e) \* eine Rehgeiss, welche den Status laktierend hat;
+- f) \* eine laktierende Bache.
 
 <sup>2</sup> Ansprechfehler sind, sofern nicht vorzeigepflichtig, in der Schussmeldekarte zu deklarieren.
 
@@ -166,7 +172,7 @@ beschliesst:
 
 <sup>3</sup> Nach Ablauf der ordentlichen Rehwild-Jagdzeit verfallen die bezogenen Marken ersatzlos.
 
-<sup>4</sup> Wer zwei oder mehr Marken bezogen und keinen Abschuss mit der Zweit- bzw. Sondermarke realisiert hat, muss die nicht genutzten Marken bis spätestens Ende November 2020 an das Amt für Wald und Wild samt zugehörigen Schussmeldekarten zurücksenden.
+<sup>4</sup> Wer zwei oder mehr Marken bezogen und keinen Abschuss mit der Zweit- bzw. Sondermarke realisiert hat, muss die nicht genutzten Marken bis spätestens Ende November 2021 an das Amt für Wald und Wild samt zugehörigen Schussmeldekarten zurücksenden. \*
 
 ###### § 17 Nachsuche
 
@@ -174,11 +180,13 @@ beschliesst:
 
 <sup>2</sup> Bei einer Nachsuche, muss die entsprechende Schussmeldekarte jener Person, die die Nachsuche leitet, übergeben werden. Das Resultat der Nachsuche wird durch die Gespannführerin bzw. den Gespannführer auf der Schussmeldekarte eingetragen und muss innert 24 Stunden dem Amt für Wald und Wild zugesendet werden.
 
+<sup>3</sup> Die NAORG kann während der Hirsch-/Hochwildjagd sowie der Rehwildjagd über das Telefon der Wildhut 079 587 94 32 aufgeboten werden. \*
+
 ###### § 18 Aufsicht über Jagdgäste
 
-<sup>1</sup> Verantwortlich für die Aufsicht über Jagdgäste ist gemäss § 6 der Jagdverordnung[^12] jene Patentinhaberin bzw. jener Patentinhaber, auf deren bzw. dessen Name die Gastkarte gelöst wurde.
+<sup>1</sup> Verantwortlich für die Aufsicht über Jagdgäste ist gemäss § 6 der Jagdverordnung[^13] jene Patentinhaberin bzw. jener Patentinhaber, auf deren bzw. dessen Name die Gastkarte gelöst wurde.
 
-<sup>2</sup> Die Aufsichtspflicht kann auf eine andere patentinhabende Person übertragen werden, wenn sich die neu verantwortliche Person vor Übernahme der Aufsichtspflicht telefonisch via Einsatzleitzentrale der Zuger Polizei (Tel. 041 728 41 41) bei der Wildhut gemeldet hat und diese zustimmt.
+<sup>2</sup> Die Aufsichtspflicht kann auf eine andere patentinhabende Person übertragen werden, wenn sich die neu verantwortliche Person vor Übernahme der Aufsichtspflicht telefonisch via Einsatzleitzentrale der Zuger Polizei Tel. 041 728 41 41 bei der Wildhut gemeldet hat und diese zustimmt. \*
 
 ###### § 19 Anforderungen an das Apportieren und die Wasserarbeit von Jagdgebrauchshunden
 
@@ -190,7 +198,7 @@ beschliesst:
 
 ###### § 20 Gebühren
 
-<sup>1</sup> Die Gebühren von Zweit- und Sondermarken werden mit 150 Franken in Rechnung gestellt, wenn ein Abschuss realisiert werden konnte oder die rückerstattungspflichtige Zweit- bzw. Sondermarke inkl. Schussmeldekarte nicht fristgerecht bis Ende November 2020 zurückgesandt wurden.
+<sup>1</sup> Die Gebühren von Zweit- und Sondermarken werden mit 150 Franken in Rechnung gestellt, wenn ein Abschuss realisiert werden konnte oder die rückerstattungspflichtige Zweit- bzw. Sondermarke inkl. Schussmeldekarte nicht fristgerecht bis Ende November 2021 zurückgesandt wurden. \*
 
 <sup>2</sup> Der Zuschlag für die Ausübung der Passjagd als Zusatz der Niederwildjagd beträgt 50 Franken.
 
@@ -198,7 +206,7 @@ beschliesst:
 
 <sup>4</sup> Für Ansprechfehler beim Schwarzwild wird eine Gebühr von 5 Franken pro Kilogramm erhoben.
 
-<sup>5</sup> Für Ansprechfehler beim Rotwild wird eine Zusatzgebühr von 8 Franken pro Kilogramm (aufgebrochen mit Haupt) zur ordentlichen Gebühr gemäss § 8 Abs. 1 Bst. a Jagdverordnung[^13] erhoben.
+<sup>5</sup> Für Ansprechfehler beim Rotwild wird eine Zusatzgebühr von 8 Franken pro Kilogramm (aufgebrochen mit Haupt) zur ordentlichen Gebühr gemäss § 8 Abs. 1 Bst. a Jagdverordnung[^14] erhoben.
 
 <sup>6</sup> Weitere Gebühren:
 
@@ -211,7 +219,7 @@ beschliesst:
 
 <sup>9</sup> Eine allfällige Sonderbewilligung zur Erreichung der Reduktionsziele beim Rotwild ist gebührenfrei.
 
-<sup>10</sup> Zur Verbesserung des Geschlechterverhältnisses in der Hirschjagdstrecke werden Abschüsse von Schmaltieren und nicht laktierenden Hirschkühen vom gewichtsabhängigen Gebührenzuschlag gemäss § 8 Abs. 1 Bst. a Jagdverordnung[^14] befreit.
+<sup>10</sup> Zur Verbesserung des Geschlechterverhältnisses in der Hirschjagdstrecke werden Abschüsse von Schmaltieren und nicht laktierenden Hirschkühen vom gewichtsabhängigen Gebührenzuschlag gemäss § 8 Abs. 1 Bst. a Jagdverordnung[^15] befreit.
 
 <sup>11</sup> Ausserkantonale Patentbewerberinnen und Patentbewerber bezahlen einen Zuschlag von 100 % der massgebenden Patentgebühren und Abschussberechtigungen.
 
@@ -222,24 +230,95 @@ GS 2020/025
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 27.05.2020 | 30.05.2020 | Erlass | Erstfassung | GS 2020/025 |
+| 07.06.2021 | 12.06.2021 | Erlasstitel | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 1 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 2 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 3 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 3 Abs. 2 | aufgehoben | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, b) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, c) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, d) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 3, e) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 4 Abs. 4 | eingefügt | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, a) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, b) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, c) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, d) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 1, e) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 3 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 5 Abs. 6 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 7 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 8 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 10a | eingefügt | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 11 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 11 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 11 Abs. 4 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 12 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 14 Abs. 1 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 15 Abs. 1, e) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 15 Abs. 1, f) | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 16 Abs. 4 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 17 Abs. 3 | eingefügt | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 18 Abs. 2 | geändert | GS 2021/031 |
+| 07.06.2021 | 12.06.2021 | § 20 Abs. 1 | geändert | GS 2021/031 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.05.2020 | 30.05.2020 | Erstfassung | GS 2020/025 |
+| Erlasstitel | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 1 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 2 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 3 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 3 Abs. 2 | 07.06.2021 | 12.06.2021 | aufgehoben | GS 2021/031 |
+| § 4 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, b) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, c) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, d) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 3, e) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 4 Abs. 4 | 07.06.2021 | 12.06.2021 | eingefügt | GS 2021/031 |
+| § 5 Abs. 1, a) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, b) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, c) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, d) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 1, e) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 3 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 5 Abs. 6 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 7 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 8 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 10a | 07.06.2021 | 12.06.2021 | eingefügt | GS 2021/031 |
+| § 11 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 11 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 11 Abs. 4 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 12 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 14 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 15 Abs. 1, e) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 15 Abs. 1, f) | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 16 Abs. 4 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 17 Abs. 3 | 07.06.2021 | 12.06.2021 | eingefügt | GS 2021/031 |
+| § 18 Abs. 2 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
+| § 20 Abs. 1 | 07.06.2021 | 12.06.2021 | geändert | GS 2021/031 |
 
 [^1]: BGS 932.11
 [^2]: BGS 932.1
 [^3]: BGS 932.11
-[^4]: BGS 932.11
-[^5]: BGS 932.1
-[^6]: BGS 932.11
-[^7]: BGS 932.1
-[^8]: BGS 932.11
-[^9]: BGS 932.1
-[^10]: BGS 932.11
+[^4]: Gamsbejagung im Kanton Zug
+[^5]: BGS 932.11
+[^6]: BGS 932.1
+[^7]: BGS 932.11
+[^8]: BGS 932.1
+[^9]: BGS 932.11
+[^10]: BGS 932.1
 [^11]: BGS 932.11
 [^12]: BGS 932.11
 [^13]: BGS 932.11
 [^14]: BGS 932.11
+[^15]: BGS 932.11
