@@ -4,14 +4,14 @@ sr: "0.748.127.196.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/86"
 title: "Accordo del 20 novembre 2018 tra il Consiglio federale svizzero e il Governo della Repubblica delle Filippine concernente il traffico aereo di linea"
 lang: "it"
-version: "2018-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/86/20181120/it/xml/fedlex-data-admin-ch-eli-cc-2019-86-20181120-it-xml-1.xml"
+version: "2021-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/86/20210614/it/xml/fedlex-data-admin-ch-eli-cc-2019-86-20210614-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.127.196.45
 
-<sup></sup>RU **2019**479
+RU **2019**479
 
 Traduzione
 
@@ -21,7 +21,9 @@ Concluso il 20 novembre 2018
 
 Applicato provvisoriamente dal 20 novembre 2018
 
-(Stato 20 ottobre 2018)
+In vigore dal 14 giugno 2021[^1]
+
+(Stato 14 giugno 2021)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica delle Filippine<br>(di seguito «Parti»),
 
@@ -35,7 +37,7 @@ desiderando permettere alle imprese di trasporti aerei di offrire ai passeggeri 
 
 desiderando assicurare il più elevato livello di sicurezza e protezione nel trasporto aereo internazionale e riaffermando la profonda preoccupazione per atti o minacce diretti contro la sicurezza degli aeromobili, che mettono in pericolo la sicurezza delle persone e dei beni, incidono negativamente sul funzionamento del trasporto aereo e minano la fiducia del pubblico nella sicurezza dell’aviazione civile;
 
-in quanto Parti alla Convenzione relativa all’aviazione civile internazionale, aperta alla firma a Chicago il 7 dicembre 1944[^1],
+in quanto Parti alla Convenzione relativa all’aviazione civile internazionale, aperta alla firma a Chicago il 7 dicembre 1944[^2],
 
 hanno convenuto quanto segue:
 
@@ -144,7 +146,7 @@ Ciascuna Parte ha il diritto di revocare, sospendere o limitare temporaneamente 
 
 ###### Art. 7 Sicurezza dell’aviazione
 
-<sup>1.</sup> Conformemente ai loro diritti e obblighi in virtù del diritto internazionale, le Parti riaffermano che il loro impegno reciproco di proteggere la sicurezza dell’aviazione civile dagli interventi illeciti è parte integrante del presente Accordo. Senza limitare il carattere generale dei loro diritti e obblighi in virtù del diritto internazionale, le Parti agiscono in particolare conformemente alle disposizioni della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, firmata a Tokyo il 14 settembre 1963[^2], della Convenzione per la repressione della cattura illecita di aeromobili, firmata all’Aia il 16 dicembre 1970[^3], della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, firmata a Montreal il 23 settembre 1971[^4], del relativo Protocollo aggiuntivo per la repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale, firmato a Montreal il 24 febbraio 1988[^5], della Convenzione sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento, conclusa a Montreal il 1° marzo 1991[^6], e di ogni altra convenzione o protocollo relativi alla sicurezza dell’aviazione civile ai quali le Parti aderiscono.
+<sup>1.</sup> Conformemente ai loro diritti e obblighi in virtù del diritto internazionale, le Parti riaffermano che il loro impegno reciproco di proteggere la sicurezza dell’aviazione civile dagli interventi illeciti è parte integrante del presente Accordo. Senza limitare il carattere generale dei loro diritti e obblighi in virtù del diritto internazionale, le Parti agiscono in particolare conformemente alle disposizioni della Convenzione concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili, firmata a Tokyo il 14 settembre 1963[^3], della Convenzione per la repressione della cattura illecita di aeromobili, firmata all’Aia il 16 dicembre 1970[^4], della Convenzione per la repressione di atti illeciti contro la sicurezza dell’aviazione civile, firmata a Montreal il 23 settembre 1971[^5], del relativo Protocollo aggiuntivo per la repressione degli atti illeciti di violenza negli aeroporti adibiti all’aviazione civile internazionale, firmato a Montreal il 24 febbraio 1988[^6], della Convenzione sul contrassegno di esplosivi plastici ed in foglie ai fini del rilevamento, conclusa a Montreal il 1° marzo 1991[^7], e di ogni altra convenzione o protocollo relativi alla sicurezza dell’aviazione civile ai quali le Parti aderiscono.
 
 <sup>2.</sup> Le Parti si accordano reciprocamente, su richiesta, tutta l’assistenza necessaria per prevenire la cattura illecita di aeromobili e altri atti illeciti diretti contro la sicurezza di detti aeromobili, dei loro passeggeri ed equipaggi, degli aeroporti e delle installazioni per la navigazione aerea, nonché qualsiasi altra minaccia per la sicurezza dell’aviazione civile.
 
@@ -304,7 +306,7 @@ Il presente Accordo e tutte le sue modifiche sono registrati presso l’Organizz
 
 Il presente Accordo è applicato provvisoriamente dal giorno della sua firma e abroga l’applicazione dell’Accordo dell’8 marzo 1952 concernente i servizi aerei tra la Svizzera e la Repubblica delle Filippine. Esso entra in vigore appena le Parti, mediante scambio di note diplomatiche, si sono notificate l’adempimento delle loro formalità giuridiche concernenti la conclusione e l’entrata in vigore di accordi internazionali. La data di entrata in vigore è la data dell’ultima notifica.
 
-Con l’entrata in vigore del presente Accordo è abrogato l’Accordo dell’8 marzo 1952[^7] concernente i servizi aerei tra la Svizzera e la Repubblica delle Filippine.
+Con l’entrata in vigore del presente Accordo è abrogato l’Accordo dell’8 marzo 1952[^8] concernente i servizi aerei tra la Svizzera e la Repubblica delle Filippine.
 
 *In fede di che* i sottoscritti, debitamente incaricati dai rispettivi Governi, hanno firmato il presente Accordo.
 
@@ -344,10 +346,11 @@ Ogni impresa designata di una Parte può, a sua discrezione, su determinati o su
 
 in questo contesto non valgono limitazioni di direzione o limitazioni geografiche e non è possibile perdere i diritti di traffico accordati con il presente Accordo, sempre che questo servizio aereo serva un punto nel territorio dell’altra Parte che ha designato l’impresa.
 
-[^1]: RS 0.748.0
-[^2]: RS 0.748.710.1
-[^3]: RS 0.748.710.2
-[^4]: RS 0.748.710.3
-[^5]: RS 0.748.710.31
-[^6]: RS 0.748.710.4
-[^7]: [RU 1953 1283, 1994 1124]
+[^1]: RU 2021 442
+[^2]: RS 0.748.0
+[^3]: RS 0.748.710.1
+[^4]: RS 0.748.710.2
+[^5]: RS 0.748.710.3
+[^6]: RS 0.748.710.31
+[^7]: RS 0.748.710.4
+[^8]: [RU 1953 1283, 1994 1124]

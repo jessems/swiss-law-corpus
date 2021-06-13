@@ -4,8 +4,8 @@ sr: "0.748.127.196.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/86"
 title: "Accord du 20 novembre 2018 entre le Conseil fédéral suisse et le Gouvernement de la République des Philippines relatif aux services aériens réguliers"
 lang: "fr"
-version: "2018-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/86/20181120/fr/xml/fedlex-data-admin-ch-eli-cc-2019-86-20181120-fr-xml-1.xml"
+version: "2021-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/86/20210614/fr/xml/fedlex-data-admin-ch-eli-cc-2019-86-20210614-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,9 @@ Conclu le 20 novembre 2018
 
 Appliqué provisoirement dès le 20 novembre 2018
 
-(Etat le 20 novembre 2018)
+Entré en vigueur le 14 juin 2021[^1]
+
+(Etat le 14 juin 2021)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République des Philippines<br>(ci-après dénommés «Parties contractantes»),
 
@@ -35,7 +37,7 @@ Désireux de permettre aux compagnies aériennes de proposer aux voyageurs et au
 
 Désireux d’assurer le plus haut degré de sécurité et de sûreté des services aériens internationaux et réaffirmant leur grave préoccupation face aux actes ou aux menaces dirigés contre la sûreté des aéronefs, qui mettent en danger la sécurité des personnes et des biens, sont préjudiciables à l’exécution des services aériens et minent la confiance du public dans la sécurité de l’aviation civile;
 
-Etant parties à la Convention relative à l’aviation civile internationale[^1], ouverte à la signature à Chicago le 7 décembre 1944,
+Etant parties à la Convention relative à l’aviation civile internationale[^2], ouverte à la signature à Chicago le 7 décembre 1944,
 
 sont convenus de ce qui suit:
 
@@ -142,7 +144,7 @@ Chaque Partie contractante a le droit de révoquer, de suspendre, de limiter ou 
 
 ###### Art. 7 Sûreté de l’aviation
 
-<sup>1.</sup> Conformément à leurs droits et obligations en vertu du droit international, les Parties contractantes réaffirment que leur obligation mutuelle de protéger l’aviation civile contre les actes d’intervention illicite, pour en assurer la sûreté, fait partie intégrante du présent Accord. Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes agissent en particulier conformément aux dispositions de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs[^2], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^3], signée à La Haye le 16 décembre 1970, de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^4], signée à Montréal le 23 septembre 1971, de son Protocole complémentaire pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^5], signé à Montréal le 24 février 1988, la Convention sur le marquage des explosifs plastiques et en feuilles aux fins de détection[^6], signée à Montréal le 1<sup>er</sup>mars 1991, ainsi que de tous autres conventions et protocoles relatifs à la sûreté de l’aviation civile auxquels les deux Parties contractantes adhèrent.
+<sup>1.</sup> Conformément à leurs droits et obligations en vertu du droit international, les Parties contractantes réaffirment que leur obligation mutuelle de protéger l’aviation civile contre les actes d’intervention illicite, pour en assurer la sûreté, fait partie intégrante du présent Accord. Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes agissent en particulier conformément aux dispositions de la Convention relative aux infractions et à certains autres actes survenant à bord des aéronefs[^3], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^4], signée à La Haye le 16 décembre 1970, de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^5], signée à Montréal le 23 septembre 1971, de son Protocole complémentaire pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^6], signé à Montréal le 24 février 1988, la Convention sur le marquage des explosifs plastiques et en feuilles aux fins de détection[^7], signée à Montréal le 1<sup>er</sup>mars 1991, ainsi que de tous autres conventions et protocoles relatifs à la sûreté de l’aviation civile auxquels les deux Parties contractantes adhèrent.
 
 <sup>2.</sup> Les Parties contractantes s’accordent mutuellement, sur demande, toute l’assistance nécessaire pour prévenir les actes de capture illicite d’aéronefs civils et autres actes illicites dirigés contre la sécurité de ces aéronefs, de leurs passagers et de leurs équipages, des aéroports et des installations et services de navigation aérienne, ainsi que toute autre menace pour la sûreté de l’aviation civile.
 
@@ -302,7 +304,7 @@ Le présent Accord et toutes les modifications dudit Accord seront enregistrés 
 
 Le présent Accord s’appliquera provisoirement à partir de la date de sa signature et suspend l’application de l’Accord relatif aux services aériens entre la Suisse et la République des Philippines conclu le 8 mars 1952. Il entrera en vigueur lorsque les Parties contractantes se seront mutuellement notifié par échange de notes diplomatiques l’accomplissement de leurs formalités légales relatives à la conclusion et à l’entrée en vigueur des accords internationaux. La date de l’entrée en vigueur sera la date de la dernière notification.
 
-A son entrée en vigueur, le présent Accord annule et remplace l’Accord relatif aux services aériens entre la Suisse et la République des Philippines[^7], conclu le 8 mars 1952.
+A son entrée en vigueur, le présent Accord annule et remplace l’Accord relatif aux services aériens entre la Suisse et la République des Philippines[^8], conclu le 8 mars 1952.
 
 *En foi de quoi*, les soussignés, dûment habilités à cet effet par leurs gouvernements respectifs, ont signé le présent Accord.
 
@@ -342,10 +344,11 @@ Chaque entreprise désignée de l’une ou de l’autre Partie contractante peut
 
 sans limites directionnelles ou géographiques et sans perdre quelques droits que ce soit de transporter du trafic autorisé par ailleurs en vertu du présent Accord; sous réserve que le service desserve un point sur le territoire de la Partie contractante qui a désigné les entreprises de transport aérien.
 
-[^1]: RS 0.748.0
-[^2]: RS 0.748.710.1
-[^3]: RS 0.748.710.2
-[^4]: RS 0.748.710.3
-[^5]: RS 0.748.710.31
-[^6]: RS 0.748.710.4
-[^7]: [RO 1953 1215, 1994 1124]
+[^1]: RO 2021 442
+[^2]: RS 0.748.0
+[^3]: RS 0.748.710.1
+[^4]: RS 0.748.710.2
+[^5]: RS 0.748.710.3
+[^6]: RS 0.748.710.31
+[^7]: RS 0.748.710.4
+[^8]: [RO 1953 1215, 1994 1124]

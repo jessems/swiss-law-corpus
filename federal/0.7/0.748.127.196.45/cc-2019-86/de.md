@@ -4,8 +4,8 @@ sr: "0.748.127.196.45"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/86"
 title: "Abkommen vom 20. November 2018 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik der Philippinen über den Luftlinienverkehr"
 lang: "de"
-version: "2018-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/86/20181120/de/xml/fedlex-data-admin-ch-eli-cc-2019-86-20181120-de-xml-1.xml"
+version: "2021-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/86/20210614/de/xml/fedlex-data-admin-ch-eli-cc-2019-86-20210614-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,9 @@ Abgeschlossen am 20. November 2018
 
 Provisorisch angewendet seit dem 20. November 2018
 
-(Stand am 20. November 2018)
+In Kraft getreten am 14. Juni 2021[^1]
+
+(Stand am 14. Juni 2021)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik der Philippinen <br>(nachstehend die «Vertragsparteien»),
 
@@ -35,7 +37,7 @@ in dem Wunsch, es den Luftfahrtunternehmen zu ermöglichen, Reisenden und Versen
 
 in dem Wunsch, im internationalen Luftverkehr ein Höchstmass an Sicherheit zu gewährleisten, und unter Bekundung ihrer tiefen Besorgnis über Handlungen oder Bedrohungen, die sich gegen die Sicherheit von Luftfahrzeugen richten und die Sicherheit von Personen oder Sachen gefährden, den Luftverkehrsbetrieb beeinträchtigen und das Vertrauen der Öffentlichkeit in die Sicherheit der Zivilluftfahrt untergraben;
 
-als Vertragsparteien des am 7. Dezember 1944[^1] in Chicago zur Unterzeichnung aufgelegten Übereinkommens über die internationale Zivilluftfahrt,
+als Vertragsparteien des am 7. Dezember 1944[^2] in Chicago zur Unterzeichnung aufgelegten Übereinkommens über die internationale Zivilluftfahrt,
 
 haben Folgendes vereinbart:
 
@@ -142,7 +144,7 @@ Jede Vertragspartei ist berechtigt, die Betriebsbewilligung für die Ausübung d
 
 ###### Art. 7 Sicherheit der Luftfahrt
 
-<sup>1.</sup> In Übereinstimmung mit ihren Rechten und Pflichten nach internationalem Recht bekräftigen die Vertragsparteien, dass ihre gegenseitige Verpflichtung, die Sicherheit der Zivilluftfahrt vor widerrechtlichen Eingriffen zu schützen, fester Bestandteil dieses Abkommens ist. Ohne den allgemeinen Charakter ihrer Rechte und Pflichten gemäss internationalem Recht einzuschränken, handeln die Vertragsparteien insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 1963[^2] in Tokio, des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 1970[^3] in Den Haag, des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 1971[^4] in Montreal, des Zusatzprotokolls zur Bekämpfung gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, unterzeichnet am 24. Februar 1988[^5] in Montreal, des Übereinkommens über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens, abgeschlossen am 1. März 1991[^6] in Montreal, sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
+<sup>1.</sup> In Übereinstimmung mit ihren Rechten und Pflichten nach internationalem Recht bekräftigen die Vertragsparteien, dass ihre gegenseitige Verpflichtung, die Sicherheit der Zivilluftfahrt vor widerrechtlichen Eingriffen zu schützen, fester Bestandteil dieses Abkommens ist. Ohne den allgemeinen Charakter ihrer Rechte und Pflichten gemäss internationalem Recht einzuschränken, handeln die Vertragsparteien insbesondere in Übereinstimmung mit den Bestimmungen des Abkommens über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen, unterzeichnet am 14. September 1963[^3] in Tokio, des Übereinkommens zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen, unterzeichnet am 16. Dezember 1970[^4] in Den Haag, des Übereinkommens zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt, unterzeichnet am 23. September 1971[^5] in Montreal, des Zusatzprotokolls zur Bekämpfung gewalttätiger Handlungen auf Flughäfen, die der internationalen Zivilluftfahrt dienen, unterzeichnet am 24. Februar 1988[^6] in Montreal, des Übereinkommens über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens, abgeschlossen am 1. März 1991[^7] in Montreal, sowie aller weiteren Übereinkommen und Protokolle über die Sicherheit der Zivilluftfahrt, welchen die beiden Vertragsparteien beitreten.
 
 <sup>2.</sup> Die Vertragsparteien gewähren einander auf Verlangen jede erforderliche Unterstützung, um die widerrechtliche Inbesitznahme von Luftfahrzeugen sowie andere widerrechtliche Handlungen gegen die Sicherheit solcher Luftfahrzeuge, ihrer Fluggäste und Besatzungen, gegen Flughäfen und Flugnavigationseinrichtungen sowie jede andere Bedrohung der Sicherheit der Zivilluftfahrt zu verhindern.
 
@@ -302,7 +304,7 @@ Dieses Abkommen und alle seine Änderungen werden von der Vertragspartei auf der
 
 Dieses Abkommen wird vom Zeitpunkt seiner Unterzeichnung an vorläufig angewandt und suspendiert die Anwendung des Abkommens über den Luftverkehr zwischen der Schweiz und der Philippinischen Republik vom 8. März 1952. Es tritt in Kraft, sobald sich die Vertragsparteien durch diplomatischen Notenaustausch die Erfüllung ihrer rechtlichen Vorschriften über den Abschluss und das Inkrafttreten von Staatsverträgen angezeigt haben. Als Datum des Inkrafttretens gilt das Datum der letzten Notifikation.
 
-Mit dem Inkrafttreten dieses Abkommens wird das Abkommen über den Luftverkehr zwischen der Schweiz und der Philippinischen Republik vom 8. März 1952[^7] aufgehoben.
+Mit dem Inkrafttreten dieses Abkommens wird das Abkommen über den Luftverkehr zwischen der Schweiz und der Philippinischen Republik vom 8. März 1952[^8] aufgehoben.
 
 *Zu Urkund dessen* haben die durch ihre Regierungen entsprechend bevollmächtigten Unterzeichnenden dieses Abkommen unterzeichnet.
 
@@ -342,10 +344,11 @@ Jedes bezeichnete Luftfahrtunternehmen einer Vertragspartei kann nach seinem Erm
 
 hierbei gelten keine Richtungsbeschränkungen oder geografische Beschränkungen und es entstehen keine Verluste von Rechten zur Durchführung von Verkehr, der ansonsten im Rahmen dieses Abkommens zulässig ist, vorausgesetzt, dass diese Linie einen Punkt im Gebiet der anderen Vertragspartei bedient, welche die Luftfahrtunternehmen bezeichnet hat.
 
-[^1]: SR 0.748.0
-[^2]: SR 0.748.710.1
-[^3]: SR 0.748.710.2
-[^4]: SR 0.748.710.3
-[^5]: SR 0.748.710.31
-[^6]: SR 0.748.710.4
-[^7]: [AS 1953 1215, 1994 1124]
+[^1]: AS 2021 442
+[^2]: SR 0.748.0
+[^3]: SR 0.748.710.1
+[^4]: SR 0.748.710.2
+[^5]: SR 0.748.710.3
+[^6]: SR 0.748.710.31
+[^7]: SR 0.748.710.4
+[^8]: [AS 1953 1215, 1994 1124]
