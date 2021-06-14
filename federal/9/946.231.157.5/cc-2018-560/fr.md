@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2021-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210511/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210511-fr-xml-1.xml"
+version: "2021-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210615/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210615-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Myanmar
 
-du 17 octobre 2018 (Etat le 11 mai 2021)
+du 17 octobre 2018 (Etat le 15 juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -48,13 +48,15 @@ Sont gelés les avoirs et les ressources économiques qui sont la propriété ou
 
 <sup>3</sup>
 
-Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, après avoir consulté les services compétents du Département fédéral des affaires étrangères (DFAE) et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
+Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, après avoir consulté les services compétents du Département fédéral des affaires étrangères (DFAE) et du Département fédéral des finances (DFF), autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
 
 - a. de prévenir des cas de rigueur;
 - b. d’honorer des contrats existants;
 - c. d’honorer des créances en application d’une mesure ou décision judiciaire, administrative ou arbitrale existante;
-- d. de permettre l’acheminement de l’aide humanitaire, ou
-- e. de sauvegarder des intérêts suisses.
+- d. de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires, ou
+- e. de sauvegarder des intérêts suisses.[^3]
+
+<sup>4</sup> Il peut, après avoir consulté les services compétents du DFAE et du DFF, accorder des dérogations aux interdictions prévues aux al. 1 et 2 lorsque les transactions financières sont nécessaires pour la fourniture d’une aide humanitaire, telle que l’acheminement d’une assistance ou la facilitation de cet acheminement, y compris en ce qui concerne les fournitures médicales et les denrées alimentaires ou le transfert de travailleurs humanitaires et de l’aide connexe, ou pour des évacuations hors du Myanmar.[^4]
 
 ###### Art. 3 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -86,7 +88,7 @@ Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
 - d. les vêtements de protection, y compris les gilets et casques pare-balles, temporairement exportés par le personnel des Nations Unies, de l’Union européenne ou de la Confédération, par les représentants des médias ou par les agents humanitaires, pour leur usage personnel;
 - e. la fourniture d’un financement, d’une aide financière et d’une assistance technique en rapport avec les let. a à d.
 
-<sup>5</sup> Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens[^3] et de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^4] sont réservées.
+<sup>5</sup> Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens[^5] et de la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^6] sont réservées.
 
 ###### Art. 5 Interdictions concernant les équipements, technologies et logiciels destinés à être utilisés pour la surveillance
 
@@ -96,13 +98,13 @@ Le SECO peut, après avoir consulté les services compétents du DFAE, autoriser
 
 <sup>3</sup> Il est interdit de fournir des services de surveillance ou d’interception d’Internet ou de communications téléphoniques à des personnes ou entités au Myanmar ou à des personnes ou entités agissant selon leurs instructions.
 
-<sup>4</sup> Le SECO autorise des dérogations aux interdictions prévues aux al. 1 à 3 dans le cadre de la procédure fixée à l’art. 27 de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^5], dans la mesure où il est garanti que les biens et services concernés ne serviront pas à la surveillance ou à l’interception d’Internet ou de communications téléphoniques.
+<sup>4</sup> Le SECO autorise des dérogations aux interdictions prévues aux al. 1 à 3 dans le cadre de la procédure fixée à l’art. 27 de l’ordonnance du 3 juin 2016 sur le contrôle des biens (OCB)[^7], dans la mesure où il est garanti que les biens et services concernés ne serviront pas à la surveillance ou à l’interception d’Internet ou de communications téléphoniques.
 
 ###### Art. 6 Interdiction concernant les biens à double usage
 
 <sup>1</sup>
 
-La vente, la livraison, l’exportation, le transit et le transport au Myanmar de biens visés à l’annexe 2 OCB[^6], y compris les technologies et les logiciels, sont interdits lorsque:
+La vente, la livraison, l’exportation, le transit et le transport au Myanmar de biens visés à l’annexe 2 OCB[^8], y compris les technologies et les logiciels, sont interdits lorsque:
 
 - a. la totalité ou une partie des biens sont destinés à un usage militaire, ou que
 - b. les biens sont destinés à un utilisateur final militaire, à la police des frontières ou à l’armée du Myanmar.
@@ -111,7 +113,7 @@ La vente, la livraison, l’exportation, le transit et le transport au Myanmar d
 
 ###### Art. 7 Interdiction d’honorer certaines créances
 
-Il est interdit d’honorer les créances des personnes, des entreprises et des entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance ou par l’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^7]:
+Il est interdit d’honorer les créances des personnes, des entreprises et des entités suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance ou par l’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^9]:
 
 - a. les personnes physiques, entreprises et entités visées à l’annexe 1;
 - b. le gouvernement du Myanmar;
@@ -158,7 +160,7 @@ Le texte de l’annexe 1 n’est publié ni au Recueil officiel du droit fédér
 
 ###### Art. 13 Abrogation d’un autre acte
 
-L’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^8] est abrogée.
+L’ordonnance du 28 juin 2006 instituant des mesures à l’encontre du Myanmar[^10] est abrogée.
 
 ###### Art. 14 Disposition transitoire
 
@@ -180,7 +182,7 @@ Annexe 2
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^9] et dans l’annexe 3 OCB[^10].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^11] et dans l’annexe 3 OCB[^12].
 - 2 Viseurs d’armement de toute sorte, autres que ceux visés à l’annexe 1 OMG et aux annexes 3 et 5 OCB.
 - 3
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
@@ -264,11 +266,13 @@ Les ch. 1 à 3 ne s’appliquent pas:
 
 [^1]: RS 946.231
 [^2]: Erratum du 25 août 2020 (RO 2020 3607).
-[^3]: RS 946.202
-[^4]: RS 514.51
-[^5]: RS 946.202.1
-[^6]: RS 946.202.1 L’annexe 2 OCB peut être consultée sur: www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^7]: RO 2006 2759, 2008 4549, 2012 2885
-[^8]: [RO 2006 2759, 2008 4549, 2012 2885]
-[^9]: RS 514.511
-[^10]: RS 946.202.1 L’annexe 3 de l’OCB peut être consultée sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^3]: Nouvelle teneur selon le ch. I de l’O du 19 mai 2021, en vigueur depuis le 15 juin 2021 (RO 2021 283).
+[^4]: Introduit par le ch. I de l’O du 19 mai 2021, en vigueur depuis le 15 juin 2021 (RO 2021 283).
+[^5]: RS 946.202
+[^6]: RS 514.51
+[^7]: RS 946.202.1
+[^8]: RS 946.202.1 L’annexe 2 OCB peut être consultée sur: www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^9]: RO 2006 2759, 2008 4549, 2012 2885
+[^10]: [RO 2006 2759, 2008 4549, 2012 2885]
+[^11]: RS 514.511
+[^12]: RS 946.202.1 L’annexe 3 de l’OCB peut être consultée sur www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.

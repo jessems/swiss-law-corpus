@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2021-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210511/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210511-de-xml-1.xml"
+version: "2021-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210615/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210615-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Myanmar
 
-vom 17. Oktober 2018 (Stand am 11. Mai 2021)
+vom 17. Oktober 2018 (Stand am 15. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -48,13 +48,15 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder u
 
 <sup>3</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann, nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Eidgenössischen Finanzdepartements, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+Das Staatssekretariat für Wirtschaft (SECO) kann, nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Eidgenössischen Finanzdepartements (EFD), Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen, administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung sind;
-- d. Bereitstellung humanitärer Hilfe; oder
-- e. Wahrung schweizerischer Interessen.
+- d. Erfüllung amtlicher Zwecke von diplomatischen oder konsularischen Missionen; oder
+- e. Wahrung schweizerischer Interessen.[^3]
+
+<sup>4</sup> Es kann, nach Rücksprache mit den zuständigen Stellen des EDA und des EFD, Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für Finanztransaktionen, die für humanitäre Zwecke wie die Durchführung oder Erleichterung von Hilfeleistungen, einschliesslich medizinischer Versorgung, Nahrungsmittellieferungen oder des Transports humanitärer Helferinnen und Helfer und damit verbundener Hilfe, oder für Evakuierungen aus Myanmar notwendig sind.[^4]
 
 ###### Art. 3 Ein- und Durchreiseverbot
 
@@ -86,7 +88,7 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen v
 - d. vorübergehend ausgeführte Schutzkleidung, einschliesslich kugelsichere Westen und Helme, zur persönlichen Verwendung durch Personal der Vereinten Nationen, der Europäischen Union oder des Bundes, Medienvertreterinnen und -vertreter oder humanitäres Personal;
 - e. Bereitstellung von Finanzmitteln, Finanzhilfen und technischen Hilfen im Zusammenhang mit den Buchstaben a–d.
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^3] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^4].
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^5] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^6].
 
 ###### Art. 5 Verbote betreffend Ausrüstung, Technologie und Software zu Überwachungszwecken
 
@@ -96,13 +98,13 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA Ausnahmen v
 
 <sup>3</sup> Es ist verboten, für Personen oder Organisationen in Myanmar oder für solche, die auf deren Anweisung handeln, Dienstleistungen zur Überwachung oder zum Abhören des Telefonverkehrs oder des Internets zu erbringen.
 
-<sup>4</sup> Das SECO bewilligt Ausnahmen von den Verboten nach den Absätzen 1–3 im Verfahren nach Artikel 27 der Güterkontrollverordnung vom 3. Juni 2016[^5] (GKV), sofern sichergestellt ist, dass die betroffenen Güter und Dienstleistungen nicht zur Überwachung oder zum Abhören des Internets oder des Telefonverkehrs benützt werden.
+<sup>4</sup> Das SECO bewilligt Ausnahmen von den Verboten nach den Absätzen 1–3 im Verfahren nach Artikel 27 der Güterkontrollverordnung vom 3. Juni 2016[^7] (GKV), sofern sichergestellt ist, dass die betroffenen Güter und Dienstleistungen nicht zur Überwachung oder zum Abhören des Internets oder des Telefonverkehrs benützt werden.
 
 ###### Art. 6 Verbot betreffend doppelt verwendbare Güter
 
 <sup>1</sup>
 
-Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern nach Anhang 2 GKV[^6], einschliesslich Technologie und Software, nach Myanmar sind verboten, wenn die Güter:
+Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gütern nach Anhang 2 GKV[^8], einschliesslich Technologie und Software, nach Myanmar sind verboten, wenn die Güter:
 
 - a. ganz oder teilweise für militärische Zwecke bestimmt sind; oder
 - b. für einen militärischen Endverwender, die Grenzschutzpolizei oder die Streitkräfte Myanmars bestimmt sind.
@@ -111,7 +113,7 @@ Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Gü
 
 ###### Art. 7 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung oder nach der Verordnung vom 28. Juni 2006[^7] über Massnahmen gegenüber Myanmar verhindert oder beeinträchtigt wurde:
+Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung oder nach der Verordnung vom 28. Juni 2006[^9] über Massnahmen gegenüber Myanmar verhindert oder beeinträchtigt wurde:
 
 - a. natürliche Personen, Unternehmen und Organisationen nach Anhang 1;
 - b. die Regierung Myanmars;
@@ -158,7 +160,7 @@ Der Inhalt von Anhang 1 wird weder in der Amtlichen Sammlung des Bundesrechts (A
 
 ###### Art. 13 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 28. Juni 2006[^8] über Massnahmen gegenüber Myanmar wird aufgehoben.
+Die Verordnung vom 28. Juni 2006[^10] über Massnahmen gegenüber Myanmar wird aufgehoben.
 
 ###### Art. 14 Übergangsbestimmung
 
@@ -180,7 +182,7 @@ Anhang 2
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^9] (KMV) und nicht von Anhang 3 GKV[^10] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^11] (KMV) und nicht von Anhang 3 GKV[^12] erfasst werden.
 - 2 Waffenzielgeräte aller Art, die nicht von Anhang 1 KMV und nicht von den Anhängen 3 und 5 GKV erfasst werden.
 - 3
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
@@ -264,11 +266,13 @@ Ausgenommen von den Ziffern 1–3 ist:
 
 [^1]: SR 946.231
 [^2]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^3]: SR 946.202
-[^4]: SR 514.51
-[^5]: SR 946.202.1
-[^6]: SR 946.202.1 Anhang 2 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^7]: [AS 2006 2759, 2008 4549, 2012 2885]
-[^8]: [AS 2006 2759; 2008 4549; 2012 2885]
-[^9]: SR 514.511
-[^10]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^3]: Fassung gemäss Ziff. I der V vom 19. Mai 2021, in Kraft seit 15. Juni 2021 (AS 2021 283).
+[^4]: Eingefügt durch Ziff. I der V vom 19. Mai 2021, in Kraft seit 15. Juni 2021 (AS 2021 283).
+[^5]: SR 946.202
+[^6]: SR 514.51
+[^7]: SR 946.202.1
+[^8]: SR 946.202.1 Anhang 2 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
+[^9]: [AS 2006 2759; 2008 4549; 2012 2885]
+[^10]: [AS 2006 2759; 2008 4549; 2012 2885]
+[^11]: SR 514.511
+[^12]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
