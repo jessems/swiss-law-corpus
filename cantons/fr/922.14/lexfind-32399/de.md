@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "de"
-version: "2020-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/6530/show_as_json"
+version: "2021-06-15"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/6851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Jagd auf das Wildschwein
 
-vom 25.05.2020 (Fassung in Kraft getreten am 01.06.2020)
+vom 01.06.2021 (Fassung in Kraft getreten am 15.06.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,13 +31,15 @@ beschliesst:
 
 ###### Art. 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein in den Monaten Juli und August 2020 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
+<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein in den Monaten Juli und August 2021 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
 
 <sup>2</sup> Im Übrigen gelten die eidgenössische und die kantonale Jagdgesetzgebung.
 
 ###### Art. 2 Orte
 
-<sup>1</sup> Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002, 1004, 1005, 1101, 1103, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 und 1503 (siehe Anhang 1).
+<sup>1</sup> Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 und 1503.
+
+[Bild]
 
 <sup>2</sup> Im Wald und in allen Wildschutzgebieten gemäss den Artikeln 29 und 36 der Verordnung vom 21. Juni 2016 über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd verboten.
 
@@ -63,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Wer an der Sommerjagd auf das Wildschwein teilnehmen will, muss ein Grundpatent und ein Spezialpatent, für das eine Taxe von 50 Franken bezahlt werden muss, erwerben.
 
-<sup>2</sup> Das Spezialpatent muss zwischen dem 1. und dem 30. Juni 2020 beim Oberamt bezogen werden.
+<sup>2</sup> Das Spezialpatent muss zwischen dem 15 und dem 30. Juni 2021 beim Oberamt bezogen werden.
 
 ###### Art. 7 Meldung und Kontrolle der erlegten Tiere
 
@@ -75,20 +77,16 @@ beschliesst:
 
 <sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
 
-2020_058
-
-# ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
-
-- [Anhang 1: Sektoren für die Sommerjagd auf das Wildschwein (Art. 2)](https://bdlf.fr.ch/api/annex_document_dictionaries/1720)
+2021_064
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 25.05.2020 | Erlass | Grunderlass | 01.06.2020 | 2020_058 |
+| 01.06.2021 | Erlass | Grunderlass | 15.06.2021 | 2021_064 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 25.05.2020 | 01.06.2020 | 2020_058 |
+| Erlass | Grunderlass | 01.06.2021 | 15.06.2021 | 2021_064 |
