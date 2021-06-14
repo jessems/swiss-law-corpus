@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188418/fr"
+version: "2021-06-15"
+source: "https://www.lexfind.ch/tolv/206831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "pdf"
 ---
 
 922.14
 Ordonnance concernant la chasse du sanglier
-du 25.05.2020 (version entrée en vigueur le 01.06.2020)
+du 01.06.2021 (version entrée en vigueur le 15.06.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (LChP) ainsi que son ordonnance du 29 février
@@ -29,26 +29,40 @@ Art. 1
 But et champ d'application
 1
 La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier
-aux mois de juillet et août 2020, afin de réduire les dommages causés dans le
+aux mois de juillet et août 2021, afin de réduire les dommages causés dans le
 domaine agricole.
 2
 Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
-Art. 2
-Lieux
-1
-La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0801, 0802, 1001, 1002,
-1004, 1005, 1101, 1103, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501,
-1502 et 1503 (voir Annexe 1).
-2
-La chasse est interdite en forêt ainsi que dans toutes les zones protégées
-pour les animaux sauvages mentionnées aux articles 29 et 36 de l'ordonnance
-du 21 juin 2016 concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
 
 1
 
 922.14
 
 Chasse du sanglier – O
+
+Art. 2
+Lieux
+1
+La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 1001, 1002, 1004, 1005,
+1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401, 1405, 1406, 1501, 1502 et
+1503.
+
+2
+
+922.14
+
+Chasse du sanglier – O
+
+3
+
+922.14
+
+Chasse du sanglier – O
+
+La chasse est interdite en forêt ainsi que dans toutes les zones protégées
+pour les animaux sauvages mentionnées aux articles 29 et 36 de l'ordonnance
+du 21 juin 2016 concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
+2
 
 Art. 3
 Moyens
@@ -80,8 +94,8 @@ La participation à la chasse d'été du sanglier est subordonnée à l'acquisit
 du permis de base ainsi que d'un permis spécial, moyennant paiement d'une
 taxe de 50 francs.
 2
-Le permis spécial doit être retiré auprès de la préfecture du 1 er au 30 juin
-2020.
+Le permis spécial doit être retiré auprès de la préfecture du 15 au 30 juin
+2021.
 Art. 7
 Annonce et contrôle des animaux abattus
 1
@@ -91,24 +105,20 @@ la garde-faune de la région qui décide et organise si nécessaire le contrôle
 2
 Tout tir doit être annoncé immédiatement au Centre d'engagement et
 d'alarme de la Police cantonale (CEA, T +41 26 304 17 17).
+
+4
+
+922.14
+
+Chasse du sanglier – O
+
 Art. 8
 Dispositions pénales
 1
 Constituent des contraventions, au sens de l'article 54 al. 1 let. b et al. 3
 LCha, les infractions aux articles 2 à 7 de la présente ordonnance.
 
-2
-
-922.14
-
-Chasse du sanglier – O
-
-ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
-Annexe 1:
-
-Secteurs pour la chasse d'été du sanglier (art. 2)
-
-3
+5
 
 922.14
 
@@ -118,7 +128,7 @@ Adoption
 
 Elément touché
 
-25.05.2020
+01.06.2021
 
 Acte
 
@@ -128,17 +138,17 @@ acte de base
 
 Entrée en
 vigueur
-01.06.2020
+15.06.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.06.2020
+15.06.2021
 
 Source (ROF depuis 2002)
 
-2020_058
+2021_064
 
 Tableau des modifications – Par article
 Elément touché
@@ -149,17 +159,8 @@ modification
 acte de base
 
 Adoption
-25.05.2020
+01.06.2021
 
-4
+6
 
-2020_058
-
-922.14
-
-Chasse du sanglier – O
-
-ANNEXE 1
-Secteurs pour la chasse d’été du sanglier (art. 2)
-
-1
+2021_064
