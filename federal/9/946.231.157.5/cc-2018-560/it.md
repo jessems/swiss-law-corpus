@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2021-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210511/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210511-it-xml-1.xml"
+version: "2021-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20210615/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20210615-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti del Myanmar
 
-del 17 ottobre 2018 (Stato 11 maggio 2021)
+del 17 ottobre 2018 (Stato 15 giugno 2021) (Stato 15 giugno 2021)
 
 Il Consiglio federale svizzero,
 
@@ -48,13 +48,15 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 <sup>3</sup>
 
-La Segreteria di Stato dell’economia (SECO), d’intesa con i competenti uffici del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale delle finanze, può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate per:
+La Segreteria di Stato dell’economia (SECO), d’intesa con i competenti uffici del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale delle finanze (DFF), può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate per:
 
 - a. evitare casi di rigore;
 - b. rispettare contratti esistenti;
 - c. onorare crediti oggetto di una misura o una sentenza giudiziaria, amministrativa o arbitrale;
-- d. fornire aiuti umanitari; oppure
-- e. tutelare interessi svizzeri.
+- d. adempiere agli scopi ufficiali di missioni diplomatiche o consolari; oppure
+- e. tutelare interessi svizzeri.[^3]
+
+<sup>4</sup> La SECO, d’intesa con i competenti uffici del DFAE et del DFF, può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 quando le transazioni finanziarie sono necessarie per fornire aiuto umanitario, come fornire o facilitare la fornitura di assistenza, comprese forniture mediche, cibo o trasferimento di operatori umanitari e relativa assistenza o per evacuazioni dal Myanmar.[^4]
 
 ###### Art. 3 Divieto di entrata e di transito
 
@@ -86,7 +88,7 @@ D’intesa con i competenti uffici del DFAE, la SECO può autorizzare deroghe ai
 - d. l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti e i caschi antiproiettile, destinati all’uso individuale da parte del personale delle Nazioni Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei mass media o del personale umanitario;
 - e. la messa a disposizione di mezzi e aiuti finanziari nonché di assistenza tecnica in relazione con le lettere a‒d.
 
-<sup>5</sup> Sono fatte salve le disposizioni della legge del 13 dicembre 1996[^3] sul controllo dei beni a duplice impiego e della legge del 13 dicembre 1996[^4] sul materiale bellico.
+<sup>5</sup> Sono fatte salve le disposizioni della legge del 13 dicembre 1996[^5] sul controllo dei beni a duplice impiego e della legge del 13 dicembre 1996[^6] sul materiale bellico.
 
 ###### Art. 5 Divieti concernenti le apparecchiature, la tecnologia e i software a fine di ispezione
 
@@ -96,13 +98,13 @@ D’intesa con i competenti uffici del DFAE, la SECO può autorizzare deroghe ai
 
 <sup>3</sup> È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di comunicazioni telefoniche o via Internet a persone o organizzazioni in Myanmar o a qualsiasi persona o entità che agisce per loro conto.
 
-<sup>4</sup> La SECO autorizza deroghe ai divieti di cui ai capoversi 1–3 procedendo secondo l’articolo 27 dell’ordinanza del 3 giugno 2016[^5] sul controllo dei beni a duplice impiego (OBDI), purché sia accertato che i beni e i servizi interessati non siano utilizzati per il controllo o l’intercettazione sulle comunicazioni via Internet o telefoniche.
+<sup>4</sup> La SECO autorizza deroghe ai divieti di cui ai capoversi 1–3 procedendo secondo l’articolo 27 dell’ordinanza del 3 giugno 2016[^7] sul controllo dei beni a duplice impiego (OBDI), purché sia accertato che i beni e i servizi interessati non siano utilizzati per il controllo o l’intercettazione sulle comunicazioni via Internet o telefoniche.
 
 ###### Art. 6 Divieto concernente i beni a duplice impiego
 
 <sup>1</sup>
 
-Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto dei beni di cui all’allegato 2 OBDI[^6], inclusi tecnologie e software a destinazione del Myanmar, qualora tali beni:
+Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto dei beni di cui all’allegato 2 OBDI[^8], inclusi tecnologie e software a destinazione del Myanmar, qualora tali beni:
 
 - a. siano in parte o interamente destinati a fini militari; oppure
 - b. siano destinati a un utilizzatore finale militare, alla guardia di frontiera o alle forze armate del Myanmar.
@@ -111,7 +113,7 @@ Sono vietati la vendita, la fornitura, l’esportazione, il transito e il traspo
 
 ###### Art. 7 Divieto di soddisfare determinati crediti
 
-È vietato adempiere richieste delle seguenti persone, imprese e organizzazioni se vi è correlazione tra queste e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita o pregiudicata da misure previste dalla presente ordinanza o dall’ordinanza del 28 giugno 2006[^7] che istituisce provvedimenti nei confronti del Myanmar:
+È vietato adempiere richieste delle seguenti persone, imprese e organizzazioni se vi è correlazione tra queste e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita o pregiudicata da misure previste dalla presente ordinanza o dall’ordinanza del 28 giugno 2006[^9] che istituisce provvedimenti nei confronti del Myanmar:
 
 - a. persone fisiche, imprese e organizzazioni di cui all’allegato 1;
 - b. il governo del Myanmar;
@@ -158,7 +160,7 @@ La pubblicazione delle voci di cui all’allegato 1 non è prevista né nella Ra
 
 ###### Art. 13 Abrogazione di un altro atto normativo
 
-L’ordinanza del 28 giugno 2006[^8] che istituisce provvedimenti nei confronti del Myanmar è abrogata.
+L’ordinanza del 28 giugno 2006[^10] che istituisce provvedimenti nei confronti del Myanmar è abrogata.
 
 ###### Art. 14 Disposizioni transitorie
 
@@ -180,7 +182,7 @@ Allegato 2
 
 # Beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^9] sul materiale bellico (OMB) e nell’allegato 3 ODBI[^10].
+- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^11] sul materiale bellico (OMB) e nell’allegato 3 ODBI[^12].
 - 2 Traguardi di puntamento di tutti i tipi non menzionati nell’allegato 1 OMB e negli allegati 3 e 5 OBDI.
 - 3
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
@@ -263,11 +265,13 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^3]: RS 946.202
-[^4]: RS 514.51
-[^5]: RS 946.202.1
-[^6]: RS 946.202.1 L’all. 2 OBDI è consultabile all’indirizzo: www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^7]: RU 2006 2759; 2008 4549; 2012 2885
-[^8]: [RU 2006 2759; 2008 4549 n. II; 2012 2885]
-[^9]: RS 514.511
-[^10]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^3]: Nuovo testo giusta il n. I dell’O del 19 mag. 2021, in vigore dal 15 giu. 2021 (RU 2021 283).
+[^4]: Introdotto dal n. I dell’O del 19 mag. 2021, in vigore dal 15 giu. 2021 (RU 2021 283).
+[^5]: RS 946.202
+[^6]: RS 514.51
+[^7]: RS 946.202.1
+[^8]: RS 946.202.1 L’all. 2 OBDI è consultabile all’indirizzo: www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^9]: RU 2006 2759; 2008 4549; 2012 2885
+[^10]: [RU 2006 2759; 2008 4549 n. II; 2012 2885]
+[^11]: RS 514.511
+[^12]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
