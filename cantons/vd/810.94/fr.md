@@ -1,791 +1,437 @@
 ---
 jurisdiction: "VD"
 number: "810.94"
-title: "CONVENTION intercantonale sur l’Hôpital Riviera-Chablais Vaud-Valais"
+title: "CONVENTION INTERCANTONALE sur l’Hôpital Riviera-Chablais Vaud-Valais"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/206553/fr"
+version: "2021-06-16"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.94?id=f91eabcb-5b7e-42a5-8e7d-9c8e48bcf9b4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24214"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.07.2009 jusqu'au 15.06.2021 (Actuelle)
-Document généré le : 19.05.2021
+CONVENTION INTERCANTONALE
 
-CONVENTION
-810.94
-intercantonale sur l’Hôpital Riviera-Chablais Vaud-Valais
+sur l’Hôpital Riviera-Chablais Vaud-Valais
+
 (C-HIRC)
+
 du 17 décembre 2008
+
 LES CANTONS DE VAUD ET DU VALAIS (CI-APRÈS "LES CANTONS")
-vu les articles 48 de la Constitution fédérale du 18 avril 1999 [A] , 103, alinéa 2 de la
-Constitution du Canton de Vaud du 14 avril 2003 [B] et 38 de la Constitution du Canton du
-Valais du 8 mars 1907 [C]
-vu la Convention relative à la négociation, à la ratification, à l'exécution et à la modification des
-conventions intercantonales et des traités des cantons avec l'étranger du 9 mars 2001 (ciaprès "Convention des conventions") [D]
-vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 [E]
-vu la loi vaudoise sur la planification et le financement des établissements sanitaires d'intérêt
-public du 5 décembre 1978 [F]
-vu la loi valaisanne sur les établissements et institutions sanitaires du 12 octobre 2006 [G]
-dans le cadre de leur obligation "de permettre à chacun un accès équitable à des soins de
-qualité" (art, 65, al. 2 de la Constitution vaudoise) et de "favoriser et subventionner
-l'établissement d'hôpitaux" (art. 19, al. 1 de la Constitution valaisanne)
+
+vu les articles 48 de la Constitution fédérale du 18 avril 1999[^1], 103 alinéa 2 de la Constitution du canton de Vaud du 14 avril 2003[^2] et 38 de la Constitution du canton du Valais du 8 mars 1907[^3]
+
+vu la Convention relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger du 5 mars 2010
+
+vu la loi fédérale sur l'assurance-maladie du 18 mars 1994[^4]
+
+vu la loi vaudoise sur la planification et le financement des établissements sanitaires d'intérêt public du 5 décembre 1978[^5]
+
+vu la loi valaisanne sur les établissements et institutions sanitaires du 13 mars 2014[^6]
+
+dans le cadre de leur obligation "de permettre à chacun un accès équitable à des soins de qualité" (article 65, alinéa 2 de la Constitution vaudoise) et de "favoriser et subventionner l'établissement d'hôpitaux" (article 19, alinéa 1 de la Constitution valaisanne)
+
 conviennent de ce qui suit :
-[A] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-[B] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[C] Constitution du Canton du Valais du 08.03.1907 (RSVS 132.232)
-[D] Convention du 05.03.2010 relative à la participation des Parlements cantonaux dans le cadre de
 
-l'élaboration, de la ratification, de l'exécution et de la modification des conventions
-intercantonales et des traités des cantons avec l'étranger (BLV 111.21)
-[E] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[F] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+# Chapitre I Forme juridique et généralités
 
-public et des réseaux de soins (BLV 810.01)
-[G] Loi valaisanne du 12.10.2006 sur les établissements et institutions sanitaires (RSVS 800.10)
+###### Art. 1 Statut de l'Hôpital Riviera-Chablais, Vaud-Valais[^7]
 
-1
+<sup>1</sup> Les cantons créent un Etablissement autonome de droit public intercantonal, avec personnalité juridique, ayant son siège à Rennaz (VD) et placé sous la surveillance conjointe de l'Etat de Vaud et de l'Etat du Valais.
 
-Chapitre I
-Art. 1
+<sup>2</sup> L'Etablissement prend le nom de "Hôpital Riviera-Chablais, Vaud-Valais", (ci-après "l'Etablissement"), et comprend le site de Rennaz, ainsi que les sites de Vevey et de Monthey.
 
-Forme juridique et généralités
-Statut de l'Hôpital Riviera-Chablais, Vaud-Valais
+<sup>3</sup> Il figure dans les deux cantons sur la liste des hôpitaux admis au sens de la législation fédérale sur l'assurance-maladie[^4] .
 
-1 Les cantons créent un Etablissement autonome de droit public intercantonal, avec personnalité
+<sup>4</sup> Il est propriétaire des infrastructures du site de Rennaz.
 
-juridique, ayant son siège à Rennaz (VD) et placé sous la surveillance conjointe de l'Etat de Vaud et de
-l'Etat du Valais.
-2 L'Etablissement prend le nom de "Hôpital Riviera-Chablais, Vaud-Valais", (ci-après "l'Etablissement"),
+<sup>5</sup> L'Etat du Valais est propriétaire des infrastructures du site de Monthey et les met à disposition de l'Etablissement au moyen d'une convention.
 
-et comprend le site de Rennaz, ainsi que les sites de Vevey et de Monthey.
+###### Art. 2 Autonomie[^8]
 
-3 Il figure dans les deux cantons sur la liste des hôpitaux admis au sens de la législation fédérale sur
+<sup>1</sup> Pour accomplir sa mission, l'Etablissement dispose de l'autonomie conférée par la présente convention, sous réserve de la surveillance des Conseils d'Etat et des Grands Conseils des deux cantons.
 
-l'assurance-maladie [E] .
+<sup>2</sup> ...
 
-[E] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+###### Art. 3 Conventions avec des tiers[^9]
 
-Art. 2
+<sup>1</sup> L'Etablissement est compétent pour passer des conventions de collaboration avec des tiers dans le cadre de son mandat et de son contrat de prestations.
 
-Autonomie
+<sup>2</sup> La délégation de prestations à des tiers en lien avec la mission de l'Etablissement est soumise à l'approbation préalable des deux départements.
 
-1 Pour accomplir sa mission, l'Etablissement dispose de l'autonomie conférée par la présente
+###### Art. 4 Comptabilité
 
-convention, sous réserve de la surveillance des Conseils d'Etat et des Grands Conseils des deux
-cantons.
-2 L'Etablissement est membre du réseau de soins régional reconnu d'intérêt public selon la loi vaudoise
+<sup>1</sup> L'Etablissement tient une comptabilité conformément aux règles fixées par les deux Conseils d'Etat.
 
-du 30 janvier 2007 sur les réseaux de soins [H] et entre dans la composition du Réseau Santé Valais
-(RSV) au sens de l'article 14, alinéa 1, lettre a) et de l'article 15, alinéa 3 de la loi valaisanne
-du 12 octobre 2006 sur les établissements et institutions sanitaires [G] .
+###### Art. 5 Exonération fiscale
 
-[G] Loi valaisanne du 12.10.2006 sur les établissements et institutions sanitaires (RSVS 800.10)
-[H] Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
+<sup>1</sup> L'Etablissement est dispensé de tout impôt cantonal et communal, y compris le droit de timbre.
 
-Art. 3
+# Chapitre II Autorités politiques
 
-Conventions avec des tiers
+###### Art. 6 Compétences des deux Grands Conseils[^10]
 
-1 L'Etablissement est compétent pour passer des conventions de collaboration avec des tiers dans le
+<sup>1</sup> Les compétences des deux Grands Conseils sont :
 
-cadre de son mandat et de son contrat de prestations.
+- a. arrêter la composition de la commission interparlementaire, désigner ses membres et fixer les modalités d'exercice de son mandat ;
+- b. adopter le rapport de la commission interparlementaire.
 
-Art. 4
+<sup>2</sup> Le contrôle que la commission interparlementaire exerce sur l'Etablissement porte sur :
 
-Comptabilité
+- a. les objectifs stratégiques de l'Etablissement et la réalisation de son mandat ;
+- b. la planification financière pluriannuelle de l'Etablissement ;
+- c. le budget et les comptes annuels de l'Etablissement ;
+- d. l'évaluation des résultats obtenus par l'Etablissement, sur la base du contrat de prestations annuel passé avec les deux départements en charge de la santé conformément à l'article 15.
 
-1 L'Etablissement tient une comptabilité conformément aux règles fixées par les deux Conseils d'Etat.
+<sup>3</sup> La commission interparlementaire adresse une fois par année aux deux Grands Conseils un rapport sur les résultats de son contrôle.
 
-Art. 5
+<sup>4</sup> Les compétences financières des deux Grands Conseils découlant des législations cantonales sont réservées.
 
-Exonération fiscale
+###### Art. 7 Compétences des deux Conseils d'Etat[^11]
 
-1 L'Etablissement est dispensé de tout impôt cantonal et communal, y compris le droit de timbre.
+<sup>1</sup> Les compétences des deux Conseils d'Etat sont :
 
-Chapitre II
-Art. 6
+- a. fixer les règles de comptabilité de l'Etablissement (Art. 4) ;
+- b. nommer les membres du Conseil d'Etablissement (Art. 9) ;
+- bbis. désigner le ou la président-e et le ou la vice-président-e du Conseil d'Etablissement (Art. 9, al. 3) ;
+- c. approuver les comptes annuels et donner décharge au Conseil d'Etablissement de sa gestion annuelle (Art. 10, lettre e) ;
+- d. désigner l'organe de révision sur proposition du Conseil d'Etablissement (Art. 13) ;
+- e. définir les missions et le mandat de prestations de l'Etablissement (Art. 14) ;
+- f. adopter le système de financement de l'exploitation (art. 17) et la stratégie du propriétaire ;
+- g. fixer la forme et les conditions des prêts et des cautions (Art. 18) ;
+- h. fixer le cadre des rapports de travail en l'absence de CCT (Art. 20, al. 3), ainsi que les directives relatives à la rémunération des membres de la direction générale et des médecins cadres (Art. 20, al. 4) ;
+- i. surveiller la gestion et le fonctionnement de l'Etablissement (Art. 25) ;
+- j. ...
 
-Autorités politiques
+<sup>2</sup> Les deux Conseils d'Etat fixent les détails dans un règlement d'application, notamment :
 
-Compétences des deux Grands Conseils
+- a. les modalités de nomination du ou de la président-e du Conseil d'Etablissement, la rémunération, la durée des mandats et la limite d'âge des membres ;
+- b. la détermination des prestations d'intérêt général.
 
-1 Les compétences des deux Grands Conseils sont :
+<sup>3</sup> En cas de désaccord, les deux Conseils d'Etat décident du processus de résolution des litiges.
 
-2
+###### Art. 7a Compétences des deux départements[^12]
 
-a.
+<sup>1</sup> Les compétences des deux départements sont notamment :
 
-arrêter la composition de la commission interparlementaire, désigner ses membres et fixer les
-modalités d'exercice de son mandat ;
+- a. signer le contrat de prestations (Art. 15) ;
+- b. approuver le projet de budget (Art. 10, lettre e) ;
+- c. ratifier la nomination de la directrice ou du directeur général-e (Art. 10, lettre b) ;
+- d. arrêter les prestations d'intérêt général ;
+- e. approuver toute délégation de prestations à des tiers en lien avec la mission de l'Etablissement (Art. 3, al. 2).
 
-b.
+# Chapitre III Organes de l'Etablissement
 
-adopter le rapport de la commission interparlementaire.
+###### Art. 8 Organes de l'Etablissement
 
-2 Le contrôle que la commission interparlementaire exerce sur l'Etablissement porte sur :
+<sup>1</sup> Les organes de l'Etablissement sont :
 
-a.
+- a. le Conseil d'Etablissement ;
+- b. la direction générale ;
+- c. l'organe de révision.
 
-les objectifs stratégiques de l'Etablissement et la réalisation de son mandat ;
+###### Art. 9 Conseil d'Etablissement[^13]
 
-b.
+<sup>1</sup> L'Etablissement est placé sous la responsabilité générale d'un Conseil de neuf membres, dont six sont nommés par le Conseil d'Etat du Canton de Vaud et trois par le Conseil d'Etat du Canton du Valais.
 
-la planification financière pluriannuelle de l'Etablissement ;
+- ...
+- ...
+- ...
 
-c.
+<sup>2</sup> Les deux Conseils d'Etat veillent à constituer le Conseil d'Etablissement selon les principes de bonne gouvernance et à assurer la diversité des compétences, ainsi qu'une représentation régionale.
 
-le budget et les comptes annuels de l'Etablissement ;
+<sup>3</sup> Le Conseil d'Etablissement établit un règlement régissant son propre fonctionnement.
 
-d.
+- a. ...
+- b. ...
+- c. ...
 
-l'évaluation des résultats obtenus par l'Etablissement, sur la base du contrat de prestations annuel
-passé avec les deux départements de la santé conformément à l'article 15.
+###### Art. 10 Compétences du Conseil d'Etablissement[^14]
 
-3 La commission interparlementaire adresse une fois par année aux deux Grands Conseils un rapport
+<sup>1</sup> Les compétences du Conseil d'Etablissement sont notamment :
 
-sur les résultats de son contrôle.
+- a. garantir une gestion conforme aux exigences d'économicité, d'efficacité et de qualité de la loi sur l'assurance-maladie[^4] ;
+- b. nommer la directrice ou le directeur général-e après approbation des deux départements en charge de la santé ;
+- c. nommer les autres membres de la direction générale ;
+- d. édicter les règles nécessaires au fonctionnement de l'Etablissement ;
+- e. arrêter le budget et les comptes, ainsi que le plan financier sur proposition de la direction générale dans le cadre du contrat de prestations en vigueur ;
+- f. signer des conventions avec des tiers (Art. 3) et le contrat de prestations (Art. 15) ;
+- g. signer les conventions avec les assureurs des deux cantons (Art. 17) ;
+- h. conclure les CCT (Art. 20, al. 2) ;
+- i. ...
+- j. créer un collège des médecins et approuver son règlement d'organisation ;
+- k. créer une commission du personnel et approuver son règlement d'organisation ;
+- l. établir un rapport d'activité annuel ;
+- m. exercer toute compétence non dévolue à un autre organe.
 
-4 Les compétences financières des deux Grands Conseils découlant des législations cantonales sont
+<sup>2</sup> Les deux Conseils d'Etat fixent les détails dans un règlement d'application[^15].
 
-réservées.
+###### Art. 11 Direction générale[^16]
 
-Art. 7
+<sup>1</sup> La composition de la direction générale et le cahier des charges de ses membres sont arrêtés par le Conseil d'Etablissement. La direction générale est composée notamment de:
 
-Compétences des deux Conseils d'Etat
+- la directrice ou le directeur général-e ;
+- la directrice administrative ou financière ou le directeur administratif ou financier ;
+- la directrice ou le directeur médical-e ;
+- la directrice ou le directeur des soins.
 
-1 Les compétences des deux Conseils d'Etat sont :
+<sup>2</sup> ...
 
-a.
+###### Art. 12 Compétences de la direction générale
 
-fixer les règles de comptabilité de l'Etablissement (Art. 4) ;
+<sup>1</sup> La direction générale est chargée de la direction de l'Etablissement dans les limites fixées par la présente convention, ses dispositions d'application et les instructions du Conseil d'Etablissement.
 
-b.
+<sup>2</sup> Le Conseil d'Etablissement fixe les règles de fonctionnement de la direction générale, sur proposition de celle-ci.
 
-désigner six des neuf membres du Conseil d'Etablissement (Art. 9) ;
+###### Art. 13 Organe de révision[^17]
 
-c.
+<sup>1</sup> Les comptes de l'Etablissement sont révisés par un organe de révision externe.
 
-ratifier le projet de budget et donner décharge au Conseil d'Etablissement de sa gestion annuelle
-(Art. 10, lettre e) ;
+<sup>2</sup> A la fin de chaque exercice, l'organe de révision présente au Conseil d'Etablissement un rapport qui est transmis aux deux Conseils d'Etat avec les comptes.
 
-d.
+<sup>3</sup> La durée du mandat de l'organe de révision est de trois ans au plus, renouvelable dans les limites du droit fédéral.
 
-ratifier l'organe de révision proposé par le Conseil d'Etablissement (Art. 13) ;
+# Chapitre IV Règles d'exploitation et financement (principes)
 
-e.
+###### Art. 14 Missions et mandat de l'Etablissement[^18]
 
-définir le mandat de l'Etablissement (Art. 14) ;
+<sup>1</sup> L'Etablissement dispense des prestations dans le domaine sanitaire, conformément aux missions et au mandat donnés par les deux Conseils d'Etat.
 
-f.
+###### Art. 15 Contrat de prestations[^19]
 
-adopter le système de financement de l'exploitation (Art. 17) et des investissements (Art. 19) de
-l'Etablissement ;
+<sup>1</sup> La mise en oeuvre des missions et du mandat de l'Etablissement fait l'objet d'un contrat de prestations passé entre le Conseil d'Etablissement et les deux départements en charge de la santé. Ce contrat porte notamment sur les objectifs, les exigences de qualité et de performance ainsi que le financement alloué.
 
-g.
+<sup>2</sup> Le contrat de prestations prévoit également les modalités de financement des prestations d'intérêt général.
 
-fixer la forme et les conditions des prêts et des cautions (Art. 18) ;
+###### Art. 16 Libre circulation des patients vaudois et valaisans[^20]
 
-h.
+<sup>1</sup> L'hospitalisation des patient-e-s vaudois-e-s et valaisan-ne-s est garantie sur les différents sites de l'Etablissement.
 
-fixer le cadre des rapports de travail en l'absence de CCT (Art. 20, al. 3), ainsi que les directives
-relatives à la rémunération des membres de la direction générale et des médecins cadres (Art. 20,
-al. 4) ;
+###### Art. 17 Financement de l'exploitation[^21]
 
-i.
+<sup>1</sup> Le financement de l'activité se fait selon un système unique défini par les deux Conseils d'Etat. Ce système intègre des valeurs de point et des conventions tarifaires identiques avec les assureurs des deux cantons.
 
-surveiller la gestion et le fonctionnement de l'Etablissement (Art. 25) ;
+###### Art. 18 Cautionnements ou prêts[^22]
 
-j.
+<sup>1</sup> Les cantons accordent à l'Etablissement des cautionnements ou prêts jusqu'à un montant maximal de 30 pour cent de son budget annuel pour garantir qu'il dispose des moyens financiers indispensables à son exploitation.
 
-ratifier la composition de la Commission de construction (Art. 28).
+<sup>1bis</sup> L'Etablissement emploie les montants prêtés par les cantons ou empruntés avec leur caution, au sens de l'alinéa 1, pour payer les frais d'exploitation courants ainsi que ses frais d'investissements non couverts par d'autres garanties spécifiques.
 
-2 Les deux Conseils d'Etat fixent les détails dans un règlement d'application[I] .
-3 En cas de désaccord, les deux Conseils d'Etat décident du processus de résolution des litiges.
+<sup>1ter</sup> Les investissements en lien avec les installations médicales acquises au moment de l'ouverture de Rennaz sont inclus dans le plafond des 30 pour cent.
 
-3
+<sup>1quater</sup> L'octroi d'un cautionnement ou d'un prêt particulier par les deux Grands Conseils sur des objets importants est réservé.
 
-[I] RÈGLEMENT du 02.112016 d’application de la Convention intercantonale du 17.12.2008 sur
+<sup>2</sup> Les cautions ou prêts sont accordés par les deux cantons à raison de 75 pour cent pour l'Etat de Vaud et de 25 pour cent pour l'Etat du Valais. Les deux Conseils d'Etat fixent la répartition de la prise en charge des cautionnements et prêts entre les deux Cantons en fonction du taux d'utilisation de l'Etablissement par les patients vaudois et valaisans. Ils revoient cette répartition tous les 5 ans.
 
-l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement (BLV 810.94.1)
+<sup>3</sup> Les deux Conseils d'Etat fixent la forme et les conditions d'octroi de ces cautions et/ou prêts.
 
-Chapitre III
-Art. 8
+###### Art. 19 Investissements[^23]
 
-Organes de l'Etablissement
+<sup>1</sup> Les investissements sont financés par les tarifs conformément à la législation fédérale. Demeure réservé le financement des prestations d'intérêt général.
 
-Organes de l'Etablissement
+<sup>2</sup> ...
 
-1 Les organes de l'Etablissement sont :
+<sup>3</sup> ...
 
-a.
+###### Art. 20 Rapports de travail
 
-le Conseil d'Etablissement ;
+<sup>1</sup> Les rapports de travail entre l'Etablissement et l'ensemble du personnel sont régis par le droit privé sous réserve des alinéas suivants.
 
-b.
+<sup>2</sup> Le Conseil d'Etablissement peut conclure, dans le respect du cadre financier fixé par les deux cantons, des conventions collectives de travail (CCT) avec les partenaires.
 
-la direction générale ;
+<sup>3</sup> En l'absence de CCT, les deux Conseils d'Etat fixent les règles applicables en matière de conditions d'engagement et de travail pour l'ensemble du personnel de l'Etablissement.
 
-c.
+<sup>4</sup> En tous les cas, les deux Conseils d'Etat fixent des directives relatives à la rémunération des membres de la direction générale et des médecins cadres.
 
-l'organe de révision.
+<sup>5</sup> L'Etablissement reconnaît les organisations syndicales représentatives et entretient avec elles, ou avec leurs délégations dans l'Etablissement, des contacts réguliers.
 
-Art. 9
+###### Art. 21 Prévoyance professionnelle
 
-Conseil d'Etablissement
+<sup>1</sup> Le Conseil d'Etablissement adhère à un ou plusieurs régimes de prévoyance professionnelle conforme aux dispositions de la loi fédérale sur la prévoyance professionnelle (LPP)[^24] .
 
-1 L'Etablissement est placé sous la responsabilité générale d'un Conseil de neuf membres :
+###### Art. 22 Marchés publics
 
--
+<sup>1</sup> Pour toute passation de marchés, l'Etablissement est soumis à la législation vaudoise sur les marchés publics[^25] .
 
-six membres sont nommés par les deux Conseils d'Etat dont quatre pour le Canton de Vaud et deux
-pour le Canton du Valais ;
+# Chapitre V Responsabilité et contrôles
 
--
+###### Art. 23 Responsabilité financière
 
-deux membres sont nommés par les réseaux de soins de l'Est vaudois ;
+<sup>1</sup> L'Etablissement est responsable de son résultat et ne dispose pas de garantie de déficit.
 
--
+###### Art. 24 Responsabilité civile
 
-un membre est nommé par le Réseau Santé Valais (RSV).
+<sup>1</sup> L'Etablissement assume la responsabilité primaire envers le lésé pour les dommages causés par des membres du Conseil d'Etablissement, de la direction générale et de ses agents. Il s'assure en conséquence.
 
-2 Les deux Conseils d'Etat, les réseaux de soins de l'Est vaudois ainsi que le Réseau Santé Valais
+<sup>2</sup> Les cantons sont responsables à titre subsidiaire envers le lésé des dommages que l'Etablissement n'est pas en mesure de réparer, proportionnellement à leurs parts respectives du financement de l'exploitation.
 
-veillent à constituer le Conseil d'Etablissement selon les principes de bonne gouvernance et à assurer
-une représentation régionale.
-3 Le Conseil d'Etablissement propose un règlement pour son propre fonctionnement aux deux Conseils
+<sup>3</sup> Pour le surplus, la loi du Canton de Vaud sur la responsabilité de l'Etat, des communes et de leurs agents[^26] s'applique.
 
-d'Etat. Ce règlement fixe notamment :
-a.
+###### Art. 25 Surveillance[^27]
 
-les modalités de nomination du président du Conseil ;
+<sup>1</sup> L'Etablissement fait l'objet de contrôles des deux départements portant sur le respect des missions, du mandat, du contrat de prestations, du budget, des comptes et de l'utilisation des subventions.
 
-b.
+<sup>2</sup> Les contrôles s'effectuent selon les modalités prévues par la présente convention et ses règlements d'application[^15] ainsi que par les législations vaudoises et valaisannes.
 
-la durée des mandats, leur nombre et la limite d'âge des membres ;
+# Chapitre VI Dispositions transitoires
 
-c.
+###### Art. 26 ...[^28]
 
-les procédures de fonctionnement internes.
+<sup>1</sup> ...
 
-Art. 10
+###### Art. 27 Maître de l'ouvrage[^29]
 
-Compétences du Conseil d'Etablissement
+<sup>1</sup> L'Etablissement est le maître de l'ouvrage.
 
-1 Les compétences du Conseil d'Etablissement sont notamment :
+<sup>2</sup> ...
 
-a.
+###### Art. 28 Commission de construction[^30]
 
-garantir une gestion conforme aux exigences d'économicité, d'efficacité et de qualité de la loi sur
-l'assurance-maladie[E] ;
+<sup>1</sup> La Commission de construction est composée de cinq à neuf membres nommés par le Conseil d'Etablissement.
 
-b.
+<sup>1bis</sup> La Commission de construction est active jusqu'au décompte final comprenant les sites du Samaritain et de Monthey.
 
-nommer la directrice ou le directeur général-e après consultation des départements en charge de la
-santé dans les Cantons de Vaud et du Valais (ci-après "les départements")[J] ;
+<sup>2</sup> ...
 
-c.
+<sup>3</sup> ...
 
-nommer les autres membres de la direction générale et les médecins cadres ;
+###### Art. 29 Compétences de la Commission de construction[^31]
 
-d.
+<sup>1</sup> Les compétences de la Commission de construction sont notamment :
 
-édicter les règles nécessaires au fonctionnement de l'Etablissement ;
+- a. ...
+- b. ...
+- c. organiser et gérer les appels d'offres dans le respect de la législation en matière de marchés publics ;
+- d. transmettre au moins une fois par année aux deux départements en charge de la santé un rapport sur la réalisation de la construction ;
+- e. contrôler et ratifier le décompte final du coût de construction et le transmettre aux deux départements pour approbation ;
+- f. veiller à la bonne concertation des travaux avec les directions hospitalières concernées.
 
-4
+<sup>2</sup> Pour le surplus, la Commission de construction adopte un règlement de fonctionnement et le soumet aux deux départements pour approbation.
 
-e.
+###### Art. 30 Suivi de la construction par les deux Grands Conseils[^32]
 
-arrêter le budget et les comptes, ainsi que le plan financier sur proposition de la direction générale
-dans le cadre du contrat de prestations en vigueur et les soumettre aux deux Conseils d'Etat pour
-ratification ;
+<sup>1</sup> La commission interparlementaire suit la réalisation de la construction et de la transformation de l'Etablissement sur la base du rapport annuel établi par la Commission de construction conformément à l'article 29, qui lui est transmis par les deux départements. Elle informe les deux Grands Conseils dans le cadre du rapport annuel qu'elle leur adresse.
 
-f.
+###### Art. 31 ...[^33]
 
-signer des conventions avec des tiers (Art. 3) et le contrat de prestations (Art. 15) ;
+<sup>1</sup> ...
 
-g.
+<sup>2</sup> ...
 
-signer les conventions avec les assureurs des deux cantons (Art. 17) ;
+<sup>3</sup> ...
 
-h.
+###### Art. 32 Terrain et infrastructure du site du Samaritain[^34]
 
-conclure les CCT (Art. 20, al. 2) ;
+<sup>1</sup> Le transfert à l'Etablissement ou la mise à sa disposition des terrains, des infrastructures et des équipements du site du Samaritain est réglé par une convention entre l'Etablissement et la Fondation des Hôpitaux de la Riviera.
 
-i.
+- ...
+- ...
 
-instituer la Commission de construction et en désigner les membres (Art. 27 et 28) ;
+<sup>2</sup> Cette convention est soumise aux deux départements pour approbation.
 
-j.
+###### Art. 33 ...[^35]
 
-créer un collège des médecins et approuver son règlement d'organisation ;
+<sup>1</sup> ...
 
-k.
+<sup>2</sup> ...
 
-créer une commission du personnel et approuver son règlement d'organisation ;
+###### Art. 34 Devenir des autres sites préexistants[^36]
 
-l.
+<sup>1</sup> Le devenir des sites préexistants de Montreux, Mottex, la Providence à Vevey, Aigle et Miremont fait l'objet de conventions négociées entre la Fondation des Hôpitaux de la Riviera et l'Association Hôpital du Chablais d'une part et l'Etat de Vaud d'autre part.
 
-établir un rapport d'activité annuel et le soumettre aux deux Conseils d'Etat ;
+<sup>2</sup> ...
 
-m.
+###### Art. 35 ...[^37]
 
-exercer toute compétence non dévolue à un autre organe.
+<sup>1</sup> ...
 
-2 Les deux Conseils d'Etat fixent les détails dans un règlement d'application[I].
+<sup>2</sup> ...
 
-[E] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[I] RÈGLEMENT du 02.112016 d’application de la Convention intercantonale du 17.12.2008 sur
+###### Art. 36 Frais de pré-exploitation et de déménagement
 
-l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement (BLV 810.94.1)
-[J] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>1</sup> Les frais de pré-exploitation et de déménagement sont pris en charge par les cantons, à raison de 75% par l'Etat de Vaud et de 25% par l'Etat du Valais.
 
-Art. 11
+###### Art. 37 Evaluation de l'organisation et de la gouvernance de l'Etablissement[^38]
 
-Direction générale
+<sup>1</sup> Les modalités d'organisation et de gouvernance de l'Etablissement incluant sa situation financière sont évaluées par les deux Conseils d'Etat après cinq ans d'exploitation du site de Rennaz et font l'objet d'un rapport aux Grands Conseils.
 
-1 La direction générale est composée notamment de :
+<sup>2</sup> Les modalités de l'évaluation sont définies par les deux Conseils d'Etat.
 
--
+# Chapitre VII Dispositions finales
 
-la directrice ou le directeur général-e ;
+###### Art. 37a Soutien financier temporaire[^39]
 
--
+<sup>1</sup> Une prestation d'intérêt général unique de 20 millions de francs est accordée par les cantons à titre de frais de fusion en 2021.
 
-la directrice administrative ou le directeur administratif ;
+<sup>2</sup> Une prestation d'intérêt général de 7 millions de francs annuellement est allouée à l'Etablissement du 1er janvier 2021 jusqu'au 31 décembre 2035 pour financer les charges d'investissements non couvertes par l'exploitation. Une évaluation de la pertinence de la prestation d'intérêt général est effectuée tous les cinq ans.
 
--
+<sup>3</sup> Les cantons accordent un cautionnement temporaire supplémentaire d'un montant de 40 millions de francs jusqu'au 31 décembre 2035 pour garantir les moyens financiers indispensables à l'exploitation de l'Etablissement.
 
-la directrice ou le directeur médical-e ;
+<sup>4</sup> L'article 18 alinéa 2 est applicable par analogie s'agissant de la répartition du financement des prestations d'intérêt général citées aux alinéas 1 et 2 et du cautionnement entre les cantons.
 
--
+<sup>5</sup> L'Etablissement met en oeuvre un plan de retour à l'équilibre dans le but d'atteindre l'équilibre de son compte d'exploitation annuel au plus tard au 31 décembre 2026. Il établit semestriellement un rapport de suivi des mesures qu'il soumet aux cantons qui le transmettent à leur commission des finances respective.
 
-la directrice ou le directeur des soins.
+###### Art. 38 Information à la Confédération
 
-2 D'autres membres peuvent être nommés par le Conseil d'Etablissement.
+<sup>1</sup> Conformément à l'article 48, alinéa 3 de la Constitution fédérale[^1] , la présente convention intercantonale est portée à la connaissance de la Confédération.
 
-Art. 12
+###### Art. 39 Durée de la convention[^40]
 
-Compétences de la direction générale
+<sup>1</sup> La Convention est conclue pour une durée indéterminée. Elle peut être dénoncée en tout temps moyennant un préavis de cinq ans pour la fin d'une année, selon les modalités prévues dans les deux cantons.
 
-1 La direction générale est chargée de la direction de l'Etablissement dans les limites fixées par la
+<sup>2</sup> Si un canton dénonce la convention, il reste tenu d'honorer les obligations liées aux cautionnements ou prêts qu'il a accordés, jusqu'à leur échéance (art. 18 et 37 a) et de payer la prestation d'intérêt général visée à l'article 37a.
 
-présente convention, ses dispositions d'application et les instructions du Conseil d'Etablissement.
-2 Le Conseil d'Etablissement fixe les règles de fonctionnement de la direction générale, sur proposition
+- a. ...
+- b. ...
+- c. ...
 
-de celle-ci.
+<sup>3</sup> D'un commun accord, les deux cantons peuvent dénoncer la convention en tout temps.
 
-Art. 13
+###### Art. 40 Entrée en vigueur
 
-Organe de révision
+<sup>1</sup> Les deux Conseils d'Etat fixent d'un commun accord la date d'entrée en vigueur de la convention.
 
-1 Les comptes de l'Etablissement sont révisés par un organe de révision externe proposé par le Conseil
-
-d'Etablissement et ratifié par les deux Conseils d'Etat.
-
-5
-
-2 A la fin de chaque exercice, l'organe de révision présente au Conseil d'Etablissement un rapport qui
-
-est transmis aux deux Conseils d'Etat avec les comptes.
-
-3 La durée du mandat de l'organe de révision est de trois ans au plus, renouvelable dans les limites du
-
-droit fédéral.
-
-Chapitre IV
-Art. 14
-
-Règles d'exploitation et financement (principes)
-
-Mandat de l'Etablissement
-
-1 L'Etablissement dispense des prestations dans le domaine sanitaire, conformément au mandat donné
-
-par les deux Conseils d'Etat.
-
-Art. 15
-
-Contrat de prestations
-
-1 La mise en oeuvre du mandat de l'Etablissement fait l'objet d'un contrat de prestations annuel passé
-
-entre le Conseil d'Etablissement et les deux chefs des départements de la santé. Ce contrat porte
-notamment sur les objectifs, les exigences de qualité et de performance ainsi que le budget alloué.
-2 Le contrat de prestations peut comprendre également les modalités de financement des tâches
-
-particulières d'utilité publique (tâches non financées par les assureurs).
-
-Art. 16
-
-Libre circulation des patients
-
-1 Les patient-e-s vaudoi-se-s et valaisan-ne-s peuvent être reçu-e-s indifféremment dans les différents
-
-sites de l'Etablissement au même tarif.
-
-Art. 17
-
-Financement de l'exploitation
-
-1 Dès la mise en exploitation, le financement de l'activité se fait selon un système unique défini par les
-
-deux Conseils d'Etat. Ce système intègre des valeurs de point et des conventions tarifaires identiques
-avec les assureurs des deux cantons.
-
-Art. 18
-
-Fonds de roulement
-
-1 Les cantons accordent les cautionnements et/ou les prêts jusqu'à un montant maximal de 30% du
-
-budget annuel d'exploitation pour garantir le fonds de roulement indispensable à l'exploitation de
-l'Etablissement
-
-2 Les cautions et/ou prêts sont accordés par les deux cantons à raison de 75% pour l'Etat de Vaud et
-
-de 25% pour l'Etat du Valais.
-
-3 Les deux Conseils d'Etat fixent la forme et les conditions d'octroi de ces cautions et/ou prêts.
-
-Art. 19
-
-Investissements
-
-1 Les investissements sont financés, cas échéant, par les fonds propres de l'Etablissement ou par des
-
-fonds étrangers sous forme d'emprunts bancaires contractés par l'Etablissement avec, si nécessaire,
-les garanties des deux cantons conformément aux dispositions légales en vigueur dans chaque
-canton.
-
-6
-
-2 Dès la détermination d'un taux effectif d'utilisation par les patient-e-s de chaque canton, mais au plus
-
-tard après 24 mois d'exploitation, l'octroi de toute nouvelle garantie étatique est réparti en fonction de
-ce taux d'utilisation. En attendant, l'octroi de toute nouvelle garantie étatique est réparti à raison
-de 75% pour l'Etat de Vaud et 25% pour l'Etat du Valais.
-3 Dès la mise en exploitation de l'Etablissement, et une fois les comptes de construction consolidés,
-
-l'Etablissement finance les charges liées aux emprunts mentionnés à l'alinéa 1 grâce aux recettes
-tarifaires enregistrées conformément aux nouvelles modalités de financement hospitalier introduites
-par la loi fédérale du 21 décembre 2007 modifiant la LAMal[E] et les dispositions d'application prises par
-les deux cantons à cet égard.
-[E] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 20
-
-Rapports de travail
-
-1 Les rapports de travail entre l'Etablissement et l'ensemble du personnel sont régis par le droit privé
-
-sous réserve des alinéas suivants.
-
-2 Le Conseil d'Etablissement peut conclure, dans le respect du cadre financier fixé par les deux cantons,
-
-des conventions collectives de travail (CCT) avec les partenaires.
-
-3 En l'absence de CCT, les deux Conseils d'Etat fixent les règles applicables en matière de conditions
-
-d'engagement et de travail pour l'ensemble du personnel de l'Etablissement.
-
-4 En tous les cas, les deux Conseils d'Etat fixent des directives relatives à la rémunération des membres
-
-de la direction générale et des médecins cadres.
-
-5 L'Etablissement reconnaît les organisations syndicales représentatives et entretient avec elles, ou
-
-avec leurs délégations dans l'Etablissement, des contacts réguliers.
-
-Art. 21
-
-Prévoyance professionnelle
-
-1 Le Conseil d'Etablissement adhère à un ou plusieurs régimes de prévoyance professionnelle
-
-conforme aux dispositions de la loi fédérale sur la prévoyance professionnelle (LPP) [K] .
-
-[K] Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
-
-(RS 831.40)
-
-Art. 22
-
-Marchés publics
-
-1 Pour toute passation de marchés, l'Etablissement est soumis à la législation vaudoise sur les
-
-marchés publics[L] .
-
-[L] Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
-
-Chapitre V
-Art. 23
-
-Responsabilité et contrôles
-
-Responsabilité financière
-
-1 L'Etablissement est responsable de son résultat et ne dispose pas de garantie de déficit.
-
-7
-
-Art. 24
-
-Responsabilité civile
-
-1 L'Etablissement assume la responsabilité primaire envers le lésé pour les dommages causés par des
-
-membres du Conseil d'Etablissement, de la direction générale et de ses agents. Il s'assure en
-conséquence.
-
-2 Les cantons sont responsables à titre subsidiaire envers le lésé des dommages que l'Etablissement
-
-n'est pas en mesure de réparer, proportionnellement à leurs parts respectives du financement de
-l'exploitation.
-
-3 Pour le surplus, la loi du Canton de Vaud sur la responsabilité de l'Etat, des communes et de leurs
-
-agents[M] s'applique.
-
-[M] Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
-
-Art. 25
-
-Surveillance
-
-1 L'Etablissement fait l'objet de contrôles des deux Conseils d'Etat portant sur le respect du mandat, du
-
-contrat de prestations, du budget, des comptes et de l'affectation des subventions.
-
-2 Les contrôles s'effectuent selon les modalités prévues par la présente convention et ses règlements
-
-d'application[I] ainsi que par les législations vaudoises et valaisannes.
-
-[I] RÈGLEMENT du 02.112016 d’application de la Convention intercantonale du 17.12.2008 sur
-
-l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement (BLV 810.94.1)
-
-Chapitre VI
-Art. 26
-
-Dispositions transitoires
-
-Mise en place des organes
-
-1 Dès l'entrée en vigueur de la présente convention, les deux Conseils d'Etat nomment le Conseil
-
-d'Etablissement.
-
-Art. 27
-
-Maître de l'ouvrage
-
-1 L'Etablissement est le maître de l'ouvrage.
-2 Dès sa nomination, le Conseil d'Etablissement institue une commission de construction placée sous
-
-son contrôle et en désigne les membres, sous réserve de ratification par les deux Conseils d'Etat.
-
-Art. 28
-
-Composition de la Commission de construction
-
-1 La Commission de construction est composée de neuf membres dont certains sont issus du Conseil
-
-d'Etablissement.
-
-2 Trois membres de la Commission de construction représentent le Valais.
-3 Les mandataires architectes et ingénieurs en charge du projet ne sont pas membres de la
-
-Commission de construction, mais ils participent à ses séances avec voix consultative.
-
-8
-
-Art. 29
-
-Compétences de la Commission de construction
-
-1 Les compétences de la Commission de construction sont notamment :
-
-a.
-
-désigner l'organisateur de concours, le président ou la présidente et les membres du jury de
-concours d'architecture et, cas échéant, les membres de la commission d'experts, dans le respect
-des règles en vigueur ;
-
-b.
-
-superviser le concours et désigner le projet lauréat ;
-
-c.
-
-organiser et gérer les appels d'offres, soumettre les adjudications aux deux départements pour
-approbation ;
-
-d.
-
-transmettre au moins une fois par année aux deux départements de la santé un rapport sur la
-réalisation de la construction ;
-
-e.
-
-contrôler et ratifier le décompte final du coût de construction et le transmettre aux deux
-départements pour approbation ;
-
-f.
-
-veiller à la bonne concertation des travaux avec les directions hospitalières concernées.
-
-2 Pour le surplus, la Commission de construction adopte un règlement de fonctionnement et le soumet
-
-aux deux départements pour approbation.
-
-Art. 30
-
-Suivi de la construction par les deux Grands Conseils
-
-1 La commission interparlementaire suit la réalisation de la construction du nouvel hôpital sur la base
-
-du rapport annuel établi par la Commission de construction conformément à l'article 29, qui lui est
-transmis par les deux départements. Elle informe les deux Grands Conseils dans le cadre du rapport
-annuel qu'elle leur adresse.
-
-Art. 31
-
-Terrains et infrastructures de Rennaz
-
-1 La Fondation des Hôpitaux de la Riviera transfère ou met à disposition, à titre gratuit, de
-
-l'Etablissement les terrains nécessaires à l'exploitation de l'Hôpital de soins aigus de Rennaz.
-2 Les modalités de transfert ou de mise à disposition de ces terrains font l'objet d'une convention entre
-
-la Fondation des Hôpitaux de la Riviera et l'Etablissement. Cette convention est soumise aux deux
-départements pour approbation.
-3 L'Etablissement est propriétaire des infrastructures de Rennaz dès le début de la construction.
-
-Art. 32
-
-Terrains et infrastructures des sites de Monthey et du Samaritain
-
-1 Le transfert à l'Etablissement ou la mise à sa disposition des terrains, des infrastructures et des
-
-équipements des sites du Samaritain et de Monthey est réglé pour chaque canton par une convention :
--
-
-pour le Canton de Vaud : entre l'Etablissement et la Fondation des Hôpitaux de la Riviera ;
-
--
-
-pour le Canton du Valais : entre l'Etablissement et l'Etat du Valais.
-
-2 Ces conventions sont soumises aux deux départements pour approbation.
-
-9
-
-Art. 33
-
-Reprise des droits et obligations liés à l'exploitation des sites du Samaritain et de
-Monthey
-
-1 L'Etablissement reprend de la Fondation des Hôpitaux de la Riviera, respectivement de l'Association
-
-Hôpital du Chablais, tous les droits et devoirs liés à l'exploitation des sites du Samaritain et de
-Monthey.
-
-2 Sur proposition du Conseil d'Etablissement, les deux Conseils d'Etat fixent les modalités de l'entrée en
-
-vigueur des présentes dispositions.
-
-Art. 34
-
-Devenir des autres sites préexistants
-
-1 Le devenir des sites préexistants de Montreux, Mottex, la Providence à Vevey, Aigle et Miremont fait
-
-l'objet de conventions négociées entre la Fondation des Hôpitaux de la Riviera et l'Association Hôpital
-du Chablais d'une part et l'Etat de Vaud d'autre part.
-2 Dans tous les cas, l'Etablissement reprend les droits et devoirs découlant des rapports de travail entre
-
-d'une part la Fondation des Hôpitaux de la Riviera et l'Association Hôpital du Chablais et, d'autre part, le
-personnel des sites de Montreux, Mottex, la Providence, Aigle et Miremont.
-
-Art. 35
-
-Financement du concours, des études et de la construction (principes)
-
-1 Dès la création de l'Etablissement, le projet (concours, études et construction) est financé par des
-
-emprunts bancaires contractés par l'Etablissement avec les garanties des deux cantons conformément
-aux dispositions légales en vigueur dans chaque canton. Les garanties sont réparties à raison de 75%
-pour l'Etat de Vaud et 25% pour l'Etat du Valais.
-2 Dès la mise en exploitation de l'Etablissement, et une fois les comptes de construction consolidés,
-
-l'Etablissement finance les charges liées à l'emprunt mentionné à l'alinéa 1 grâce aux recettes tarifaires
-enregistrées conformément aux nouvelles modalités de financement hospitalier introduites par la loi
-fédérale du 21 décembre 2007 modifiant la LAMal[E] et les dispositions d'application prises par les deux
-cantons à cet égard.
-[E] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
-Art. 36
-
-Frais de pré-exploitation et de déménagement
-
-1 Les frais de pré-exploitation et de déménagement sont pris en charge par les cantons, à raison de 75%
-
-par l'Etat de Vaud et de 25% par l'Etat du Valais.
-
-Art. 37
-
-Evaluation de l'organisation et de la gouvernance de l'Etablissement
-
-1 Les modalités d'organisation et de gouvernance de l'Etablissement sont évaluées par les deux
-
-Conseils d'Etat après cinq ans d'exploitation et font l'objet d'un rapport aux Grands Conseils.
-2 Les modalités de l'évaluation sont définies par les deux Conseils d'Etat.
-
-10
-
-Chapitre VII
-Art. 38
-
-Dispositions finales
-
-Information à la Confédération
-
-1 Conformément à l'article 48, alinéa 3 de la Constitution fédérale [A] , la présente convention
-
-intercantonale est portée à la connaissance de la Confédération.
-
-[A] Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-
-Art. 39
-
-Durée de la convention
-
-1 La convention est conclue pour une durée indéterminée et dénonçable en tout temps moyennant un
-
-préavis de cinq ans pour la fin d'une année, selon les modalités prévues dans les deux cantons.
-2 Si un canton dénonce la convention, il est tenu d'honorer :
-
-a.
-
-les obligations liées au fonds de roulement (Art. 18) ;
-
-b.
-
-les obligations découlant de l'octroi de sa garantie (Art. 19 et 34) ;
-
-c.
-
-sa part aux frais d'exploitation de l'Etablissement jusqu'à la fin de la cinquième année suivant la date
-de la dénonciation.
-
-3 D'un commun accord, les deux cantons peuvent dénoncer la convention en tout temps.
-
-Art. 40
-
-Entrée en vigueur
-
-1 Les deux Conseils d'Etat fixent d'un commun accord la date d'entrée en vigueur de la convention.
-
-11
+[^1]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^2]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^3]: Constitution du Canton du Valais du 08.03.1907 (RSVS 132.232)
+[^4]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^5]: Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt public (BLV 810.01)
+[^6]: Loi valaisanne du 13.03.2014 sur les établissements et institutions sanitaires (RSVS 800.10)
+[^7]: Historique: Modif. 1 du 30.12.2020 (Introduction Al. 4-5; entrée en vigueur au 16.06.2021)
+[^8]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^9]: Historique: Modif. 1 du 30.12.2020 (Introduction Al. 2; entrée en vigueur au 16.06.2021)
+[^10]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 2, d; entrée en vigueur au 16.06.2021)
+[^11]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1, b; entrée en vigueur au 16.06.2021; Introduction Al. 1, bbis; entrée en vigueur au 16.06.2021; Modification Al. 1, c,d,e,f,i; entrée en vigueur au 16.06.2021; Abrogation Al. 1, j; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021; Introduction Al. 2, a-b; entrée en vigueur au 16.06.2021)
+[^12]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 7a; entrée en vigueur au 16.06.2021)
+[^13]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 1, Tiret 1-3; entrée en vigueur au 16.06.2021; Modification Al. 2-3; entrée en vigueur au 16.06.2021; Abrogation Al. 3, a-c; entrée en vigueur au 16.06.2021)
+[^14]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1, b,c,e; entrée en vigueur au 16.06.2021; Abrogation Al. 1, i; entrée en vigueur au 16.06.2021; Modification Al. 1, l; entrée en vigueur au 16.06.2021)
+[^15]: RÈGLEMENT du 02.112016 d’application de la Convention intercantonale du 17.12.2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement (BLV 810.94.1)
+[^16]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021; Modification Al. 1, Tiret 2; entrée en vigueur au 16.06.2021; Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^17]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^18]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^19]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1-2; entrée en vigueur au 16.06.2021)
+[^20]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^21]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^22]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021)
+[^23]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 2-3; entrée en vigueur au 16.06.2021)
+[^24]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^25]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
+[^26]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
+[^27]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^28]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1; entrée en vigueur au 16.06.2021)
+[^29]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^30]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation Al. 2-3; entrée en vigueur au 16.06.2021)
+[^31]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 1, a-b; entrée en vigueur au 16.06.2021; Modification Al. 1, c-d; entrée en vigueur au 16.06.2021)
+[^32]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^33]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-3; entrée en vigueur au 16.06.2021)
+[^34]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 1, Tiret 1-2; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021)
+[^35]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-2; entrée en vigueur au 16.06.2021)
+[^36]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^37]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-2; entrée en vigueur au 16.06.2021)
+[^38]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^39]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 37a; entrée en vigueur au 16.06.2021)
+[^40]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1-2; entrée en vigueur au 16.06.2021; Abrogation Al. 2, a-c; entrée en vigueur au 16.06.2021)
+[^41]: Convention du 05.03.2010 relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger (BLV 111.21)
+[^42]: Loi valaisanne du 12.10.2006 sur les établissements et institutions sanitaires (RSVS 800.10)
+[^43]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^44]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
