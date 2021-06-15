@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2021-04-30"
-source: "https://www.lexfind.ch/tolv/206355/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/206855/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Texte en vigueur
-Dernières modifications au 30 avril 2021
+Dernières modifications au 16 juin 2021
 
 Règlement sur les commissions
 officielles
@@ -63,15 +63,16 @@ i) la commission de formation professionnelle services et hôtellerie / restaura
 j) la commission de formation professionnelle nature et environnement;
 k) la commission de formation professionnelle santé et social;
 l) la commission de formation professionnelle technique;
-m) la commission d'examen pour l'obtention du brevet professionnel de clerc.
+m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
+n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité. (59)
 Art. 4(49) Département de la sécurité, de la population et de la santé(58)
 Dépendent du département de la sécurité, de la population et de la santé :(58)
 a) le conseil consultatif de sécurité;
 b) la commission consultative de sécurité municipale;
-c) la commission d'évaluation de la dangerosité;
 silgeneve, 1
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+c) la commission d'évaluation de la dangerosité;
 d) la commission de la protection de la population;
 e) la commission cantonale de tir;
 f) la commission paritaire de gestion des fonds communaux affectés à l'assainissement, la modernisation et
@@ -91,13 +92,13 @@ r) la commission de taxation des agents d'affaires;
 s) la commission de taxation des agents intermédiaires;
 t) la commission de surveillance des agents en fonds de commerce;
 u) la commission consultative en matière de planification hospitalière; (58)
-v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée; (58)
+v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;(58)
 w) la commission de coordination du réseau de soins;(58)
 x) la commission consultative en matière d'addictions;(58)
 y) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(58)
 z) la commission consultative chargée d’évaluer les formations des psychologues; (58)
-aa) la commission de surveillance des professions de la santé et des droits des patients; (58)
+aa) la commission de surveillance des professions de la santé et des droits des patients;(58)
 bb) la commission chargée de statuer sur les demandes de levée du secret professionnel; (58)
 cc) la commission de surveillance en matière d’assistance au suicide;(58)
 dd) la commission cantonale d’éthique de la recherche;(58)
@@ -132,10 +133,10 @@ q) la commission cantonale de protection contre le bruit;
 r) la commission de suivi des projets d'assainissement du bruit des routes;
 s) la commission consultative pour la gestion du Rhône et de l’Arve;
 t) la commission des ports;
-u) la commission de la pêche;
 silgeneve, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+u) la commission de la pêche;
 v) la commission foncière agricole;
 w) la commission d'affermage agricole;
 x) la commission d'attribution du fonds de promotion agricole;
@@ -560,6 +561,7 @@ a. : 4/w, 24/3a (d. : 24/3b-d >> 24/3a-c)
 n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
 a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 4/cc (d. : 4/dd-rr >> 4/u-ii)
+59. n. : 3/n
 
 20.03.2013
 26.06.2013
@@ -656,5 +658,9 @@ a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 17.03.2021
 27.03.2021
 30.04.2021
+
+09.06.2021
+
+16.06.2021
 
 silgeneve, 8
