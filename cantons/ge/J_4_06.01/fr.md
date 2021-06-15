@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 06.01"
 title: "Règlement d'exécution de la loi sur le revenu déterminant unifié"
 lang: "fr"
-version: "2021-03-27"
-source: "https://www.lexfind.ch/tolv/201624/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/206850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31753"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE J 4 06.01: Règlement d'exécution de la loi sur le revenu déterminant unifié (RRDU)
 
 Texte en vigueur
-Dernières modifications au 27 mars 2021
+Dernières modifications au 16 juin 2021
 
 Règlement d'exécution de la loi
 sur le revenu déterminant unifié
@@ -44,7 +44,8 @@ e) service des bourses et prêts d’études : application de l’exonération p
 écoles accréditées pour l’enseignement de la musique, de la rythmique, de la danse et du théâtre et octroi
 du chèque annuel de formation;(4)
 f) office cantonal du logement et de la planification foncière : accès à un logement d'utilité publique et calcul
-de la surtaxe liée à ce dernier.
+de la surtaxe liée à ce dernier;
+g) office médico-pédagogique : application de tarifs.(7)
 2 Les services de l'Etat visés à l'article 2, alinéa 2, lettre b, de la loi, sont les suivants :
 a) le service de protection de l'adulte;
 b) le service de protection des mineurs.
@@ -100,13 +101,13 @@ déterminant unifié les données suffisantes pour le calcul automatique du reve
 2 Pour les contribuables dont les éléments de revenus et de fortune ne sont pas disponibles au sens de l’alinéa
 1, le coefficient appliqué aux revenus bruts est de 0,87. Ce coefficient est fixé par le département chargé des
 politiques sociales, en fonction des calculs effectués par l'administration fiscale cantonale sur la base du revenu
-déterminant unifié des contribuables imposés selon le barème ordinaire. Il est révisé périodiquement.(2)
+déterminant unifié des contribuables imposés selon le barème ordinaire. Il est révisé périodiquement. (2)
 3 Les revenus bruts au sens de l'alinéa 2 sont les suivants :
 a) le revenu de l'activité dépendante, respectivement indépendante, y compris les prestations découlant des
 régimes de l'assurance-chômage, de l'assurance-maladie, de l'assurance-accidents, de l'assurance
 militaire et des allocations pour perte de gain;
 b) les rentes et pensions;
-c) les prestations versées au titre de la législation fédérale et cantonale en matière d'allocations familiales.(2)
+c) les prestations versées au titre de la législation fédérale et cantonale en matière d'allocations familiales. (2)
 4 Sont déduites des revenus bruts les pensions alimentaires et les contributions d'entretien pour les enfants
 versées au conjoint divorcé, séparé judiciairement ou de fait, ainsi que les contributions d'entretien versées au
 partenaire ou ex-partenaire enregistré en cas de suspension de la vie commune ou de dissolution du partenariat
@@ -301,7 +302,7 @@ Modification du 3 mai 2017
 4 En cas de non-disponibilité des éléments de revenus et de fortune, le calcul du socle du revenu déterminant
 unifié pour l’année 2017, basé sur les éléments de revenus bruts retenus par l’administration fiscale cantonale
 en 2015, reste soumis aux dispositions de l’ancien droit. L’ancien droit s’applique également au calcul du socle
-du revenu déterminant unifié pour les années antérieures à 2017. (2)
+du revenu déterminant unifié pour les années antérieures à 2017.(2)
 
 Annexe (Art. 8, al. 1)
 Données contenues dans la base unique de données du revenu déterminant unifié et visées à l’article
@@ -432,6 +433,7 @@ n.t. : 1, 4/2, 4/3, 5, 6, 10, 11/1 phr. 1,
 (1/1b, 2/g, 9A/2)
 6. n.t. : rectification selon 7C/1, B 2 05
 (1/1a)
+7. n. : 1/1g
 
 Date
 d'adoption
@@ -460,5 +462,9 @@ vigueur
 27.03.2021
 
 27.03.2021
+
+09.06.2021
+
+16.06.2021
 
 silgeneve, 7
