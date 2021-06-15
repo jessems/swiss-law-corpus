@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2019-08-26"
-source: "https://www.lexfind.ch/tolv/201167/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/206857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 Texte en vigueur
-Dernières modifications au 26 août 2019
+Dernières modifications au 16 juin 2021
 
 Règlement de l’enseignement
 primaire
@@ -27,7 +27,9 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur l’instruction publique, du 17 septembre 2015,(31)
 arrête :
 
-Chapitre I(32)
+Chapitre I
+
+(32)
 
 Généralités
 
@@ -41,7 +43,7 @@ le sensibilise à la tolérance et au respect d'autrui. Elle encourage une ouver
 3 L’école primaire complète l’action éducative des parents.
 Art. 2(21) Connaissances et compétences, objectifs du plan d’études romand
 1 Le plan d'études romand et ses spécificités cantonales constituent un projet global de formation de l’élève qui
-comprend les domaines disciplinaires, la formation générale et les capacités transversales. (32)
+comprend les domaines disciplinaires, la formation générale et les capacités transversales.(32)
 2 La direction générale de l'enseignement obligatoire veille à ce que les connaissances et compétences à
 acquérir et à développer qui sont enseignées durant le degré primaire soient conformes au plan d’études
 romand et à ses spécificités cantonales.(32)
@@ -71,7 +73,7 @@ silgeneve, 1
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Art. 2C(32) Attestations et duplicatas
-1 Le département de l’instruction publique, de la formation et de la jeunesse(40) (ci-après : département) est
+1 Le département de l’instruction publique, de la formation et de la jeunesse (40) (ci-après : département) est
 autorisé à percevoir un émolument de 30 francs pour toute demande de duplicatas relatifs aux documents
 suivants :
 a) un titre (certificat, diplôme ou attestation) délivré;
@@ -142,7 +144,6 @@ scolaires, à midi, l’après-midi, et selon les besoins le matin.(31)
 primaire au moins, dont les parents désirent qu’ils soient encadrés après les heures de classe. Elles sont
 ouvertes chaque après-midi d’école jusqu’à 17 h 30, avec prolongement à 18 h en cas de nécessité, dans tous
 les bâtiments dans lesquels le nombre des demandes d’inscription le justifie. (21)
-
 silgeneve, 2
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
@@ -205,12 +206,13 @@ avec un enseignement de base au sens de l’article 62 de la Constitution fédé
 Art. 11(21) Attributions du corps enseignant
 1 Sous la responsabilité du directeur d'établissement scolaire, les membres du corps enseignant participent au
 fonctionnement de leur école.(32)
-2 Les attributions des membres du corps enseignant sont précisées dans des cahiers des charges
-spécifiques.(32)
+2 Les attributions des membres du corps enseignant sont précisées dans des cahiers des charges spécifiques.(32)
+Attributions de l’enseignant titulaire de classe
 silgeneve, 3
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-Attributions de l’enseignant titulaire de classe
+3 L'enseignant
+
 titulaire de classe est responsable du projet global de formation de l'élève. Il assume des
 missions d'instruction et de transmission culturelle en assurant la construction de connaissances et l'acquisition
 de compétences chez les élèves et des missions d'éducation et de transmission de valeurs sociales. Il applique
@@ -244,8 +246,6 @@ Il est chargé de l'instruction des élèves qui lui sont confiés et de la part
 enseignement s'adresse à des groupes d'élèves restreints, d'âges et de niveaux différents. Il accomplit cette
 tâche en collaboration avec les titulaires, les divers intervenants de l'école, l'autorité scolaire et les parents et
 contribue à la liaison entre la classe d'accueil et la classe régulière.(32)
-3 L'enseignant
-
 Art. 11A(32) Attributions du maître adjoint
 1 Dans chaque école composant un établissement scolaire, un maître adjoint, subordonné au directeur
 d’établissement, est désigné.
@@ -265,16 +265,21 @@ d’enseignement;
 e) soutenir les équipes enseignantes en tant que référent de l’école inclusive;
 f) contribuer au développement des compétences et à la formation des enseignants.
 
-Chapitre IIIA(26) Formation professionnelle initiale
+Chapitre IIIA
+
+(26)
+
+Formation professionnelle initiale
+
 Art. 12A(26) Formation professionnelle initiale – Enseignement général
 1 Sous la responsabilité de l’Université de Genève, les étudiants sont formés par des études théoriques et
-pratiques selon les articles 129, alinéa 3, et 132 de la loi sur l’instruction publique, du 17 septembre 2015. (31)
+pratiques selon les articles 129, alinéa 3, et 132 de la loi sur l’instruction publique, du 17 septembre 2015.(31)
+2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître
+l’équivalence d’une autre formation professionnelle.
 silgeneve, 4
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-2 La Conférence suisse des directeurs cantonaux de l’instruction publique est l’autorité habilitée à reconnaître
 
-l’équivalence d’une autre formation professionnelle.
 Art. 12B(35) Critères d’admission à la formation initiale
 Pour être admis à la formation professionnelle initiale, le candidat à la fonction de maître généraliste du degré
 primaire doit, cumulativement :
@@ -288,7 +293,7 @@ Art. 12C(26) Etudiants-stagiaires
 universitaire, selon l’article 132 de la loi sur l’instruction publique, du 17 septembre 2015, sont tenus de
 respecter le règlement des études de la section des sciences de l’éducation de la faculté de psychologie et des
 sciences de l’éducation de l’Université de Genève, en particulier son article 30. Ils sont tenus aux devoirs
-professionnels des enseignants, en particulier au secret de fonction. (31)
+professionnels des enseignants, en particulier au secret de fonction.(31)
 2 L’autorisation d’effectuer des stages ou de participer à des temps de formation dans les écoles primaires peut
 être retirée aux étudiants qui contreviennent à ces devoirs et principes ou qui ont un comportement incompatible
 avec la profession d’enseignant. Cette décision est prise conjointement par la direction générale de
@@ -321,24 +326,21 @@ Réintégration
 1 Les membres du corps enseignant qui étaient au bénéfice d’un arrêté de nomination ou, le cas échéant, d’un
 arrêté de stabilisation, et qui ont démissionné, peuvent être réintégrés dans leurs fonctions, dans la limite des
 postes disponibles.(8)
-2 Les intéressés doivent adresser leur demande à la direction générale de l'enseignement obligatoire (30) avant
-le 30 avril.
+2 Les intéressés doivent adresser leur demande à la direction générale de l'enseignement obligatoire (30) avant le
+30 avril.
 3 Ils peuvent être appelés à prendre part, sans rémunération, à des séances ou à des cours d’information et de
 perfectionnement en dehors des heures de classe et même pendant les vacances.
 Art. 17(8)
 Art. 18
-
 Participation du corps enseignant
-
+1 Le département associe, à titre consultatif, le corps enseignant, représenté par les associations
+professionnelles reconnues, à l’étude et à la discussion de toute question importante relative à l’instruction
+publique.
 silgeneve, 5
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-1 Le
-
-département associe, à titre consultatif, le corps enseignant, représenté par les associations
-professionnelles reconnues, à l’étude et à la discussion de toute question importante relative à l’instruction
-publique.
 2 Les membres de la direction générale de l'enseignement obligatoire et les représentants des associations
+
 professionnelles se réunissent régulièrement sous la présidence de la direction générale de l'enseignement
 obligatoire. Le cas échéant, des experts peuvent être convoqués aux séances par chacune des parties.(30)
 3 Lorsque l’étude d’une question particulière requiert la mise sur pied d’une commission permanente ou
@@ -399,14 +401,14 @@ peut lui imposer un examen et un temps d'essai d'une durée maximum d'un trimest
 n'a pas acquis les objectifs d'apprentissage requis pour l'année de scolarité correspondant à sa classe d'âge,
 la direction de l'établissement concerné inscrit l'élève dans l'année immédiatement inférieure à celle qu'il devrait
 suivre.
+Demande d'admission dans une année de scolarité supérieure à celle de la classe d'âge de
+l'élève
 silgeneve, 6
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-Demande d'admission dans une année de scolarité supérieure à celle de la classe d'âge de
-l'élève
 3 Sous réserve de l'alinéa 5, les directions d'établissement primaire peuvent autoriser l'admission d'un enfant
-dans une année de scolarité supérieure à celle de sa classe d'âge, sur demande écrite et motivée des
-parents.(42)
+
+dans une année de scolarité supérieure à celle de sa classe d'âge, sur demande écrite et motivée des parents. (42)
 4 L'autorisation est fondée sur :
 a) le bulletin scolaire de l'élève des années précédentes;
 b) le résultat des tests scolaires standardisés;
@@ -461,14 +463,14 @@ l’élève et/ou le bon fonctionnement de la classe le commande.
 5 La direction de l’établissement peut placer un élève dans une autre école ou dans un autre établissement, en
 cours d'année ou pour l'année scolaire suivante, après avoir entendu les parents concernés, lorsque le bon
 déroulement de la scolarité de l’élève et/ou le bon fonctionnement de l'école ou de l'établissement le commande.
+6 Pour les élèves qui fréquentent un dispositif spécifique, tel que les classes et institutions de l'enseignement
+spécialisé, notamment, des exceptions au lieu de scolarisation peuvent être prévues par la direction générale
+de l’enseignement obligatoire. Cette décision n’est pas sujette à recours.
 silgeneve, 7
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-6 Pour les élèves qui fréquentent un dispositif spécifique, tel que les classes et institutions de l'enseignement
-
-spécialisé, notamment, des exceptions au lieu de scolarisation peuvent être prévues par la direction générale
-de l’enseignement obligatoire. Cette décision n’est pas sujette à recours.
 7 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas
+
 de changement de domicile, de manière à permettre à l'élève de terminer l'année scolaire dans la classe où il
 l'a commencée.
 Art. 25(39) Effectifs des classes
@@ -523,13 +525,15 @@ b) à la direction générale de l’enseignement obligatoire, s'il s'agit d'un 
 établissements différents;
 c) au conseiller d’Etat chargé du département, s'il s'agit d'un groupe d'élèves appartenant à plusieurs niveaux
 d'enseignement.
+Art. 28
+
+Absences de courte durée
 silgeneve, 8
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
+1 En
 
-Art. 28
-Absences de courte durée
-1 En principe, aucun élève n’est autorisé à s’absenter de l’école ou à quitter sa classe avant l’heure
+principe, aucun élève n’est autorisé à s’absenter de l’école ou à quitter sa classe avant l’heure
 réglementaire. Des dérogations sont admises pour des traitements médicaux ou des mesures de soutien.
 2 Sauf en cas de force majeure, notamment par suite d’accident ou de maladie, aucun enfant ne peut sortir ou
 être envoyé hors du périmètre de l’école pendant l’horaire scolaire.
@@ -584,21 +588,27 @@ d'arts plastiques;(32)
 c) de remplacer ou de payer les objets détériorés ou perdus par leurs enfants.
 3 Les enfants peuvent être sollicités d’apporter volontairement en classe du matériel destiné à des travaux
 spéciaux ou de contribuer aux frais de ces travaux.(32)
-Art. 36(32)
 
-Section 7
+Section 7(43)
 
-Participation des parents
+Participation des élèves et des parents
 
+Art. 36(43) Participation des élèves
+1 Afin d'assurer des conditions favorables à la bonne marche de l'école et de développer les sens
+communautaire et civique de la jeunesse, les élèves sont informés sur la vie générale de l'école et ont la
+possibilité d'exprimer leur avis.
+2 Les domaines et les modalités de participation des élèves sont définis dans les règlements ou dispositions
+internes propre à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
+silgeneve, 9
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
+l'établissement. Au niveau de l'établissement, les élèves sont élus démocratiquement par leurs pairs afin
+d'assurer une représentativité.
 Art. 37
 Participation des parents
 1 La famille et l’école doivent collaborer à l’éducation et à l’instruction des enfants.
 Relations parents / école
-silgeneve, 9
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 2 Les parents d'élèves et l'école doivent entretenir des relations suivies. Ce contact est assuré par :
-
 a) des réunions de parents par classe et au besoin par école ou établissement scolaire, par regroupement
 spécialisé ou institution, au moins une fois par année;(12)
 b) des rencontres individuelles;
@@ -608,8 +618,8 @@ notamment lorsque sont envisagées des mesures d'accompagnement ou d'appui au se
 4 Les parents sont tenus de répondre aux convocations de l'enseignant ou du directeur d'établissement
 scolaire.(32)
 Associations représentatives de parents d'élèves(12)
-5 La direction générale de l'enseignement obligatoire (30) encourage la création d’associations représentatives
-de parents, favorise et soutient leurs activités.(9)
+5 La direction générale de l'enseignement obligatoire (30) encourage la création d’associations représentatives de
+parents, favorise et soutient leurs activités.(9)
 6 Au niveau de l'établissement scolaire, chaque association de parents d'élèves est informée et consultée par
 le directeur d'établissement scolaire sur des questions d'intérêt général concernant l'enseignement et la vie de
 l'établissement scolaire. Réciproquement, l'association de parents d'élèves peut exprimer son avis et demander
@@ -652,17 +662,16 @@ e) l'exclusion de l'élève de la classe pour 2 heures au plus, accompagnée d'u
 dans une autre classe de l'établissement scolaire.
 2 Les interventions pédagogiques peuvent être cumulées entre elles.
 3 Les interventions pédagogiques, même cumulées, ne sont pas sujettes à recours.
+silgeneve, 10
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Art. 38B(18) Sanctions disciplinaires
 1 Sont de la compétence du directeur d'établissement scolaire les sanctions disciplinaires suivantes :(32)
 a) une retenue à l'école hors du temps scolaire d'une demi-journée au plus assortie d'un encadrement
 adéquat;
 b) le renvoi temporaire de l'établissement scolaire d'une durée maximale d'une semaine scolaire d'affilée et
 n'excédant pas 3 semaines au cours de la même année scolaire, assorti d'un encadrement adéquat.
-silgeneve, 10
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 2 Toute sanction est assortie d'un travail scolaire à effectuer par l'élève, selon les cas à l'école ou à domicile
-
 sous la responsabilité de ses parents.(32)
 3 Toute sanction peut au besoin être assortie d'un accompagnement éducatif ou d'un soutien psychologique de
 l'élève avec l'accord des parents. Les services de l’office de l'enfance et de la jeunesse, l'office médicopédagogique ou d'autres institutions peuvent être sollicités à cet effet. (32)
@@ -718,6 +727,9 @@ c) peu satisfaisante.(24)
 Disciplines évaluées
 4 Dès la 3e année primaire, les disciplines suivantes font l'objet d'une évaluation de la progression de l'élève
 selon les appréciations figurant à l'alinéa 3 : français, mathématiques, auxquelles s'ajoutent, dès le 3e trimestre :
+silgeneve, 11
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 écriture-graphisme, sciences de la nature, sciences humaines et sociales, activités créatrices et manuelles et
 arts visuels, musique, ainsi que l’éducation physique.(24)
 Bilan certificatif
@@ -725,20 +737,18 @@ Bilan certificatif
 auprès de l'élève, établit un bilan certificatif indiquant si l'élève :(32)
 a) a atteint avec aisance les connaissances et compétences requises;
 b) a atteint les connaissances et compétences requises;
-silgeneve, 11
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 c) a presque atteint les connaissances et compétences requises;
-d) n'a pas atteint les connaissances et compétences requises. (21)
+d) n'a pas atteint les connaissances et compétences requises.(21)
 6 Le bilan certificatif indique également les résultats aux épreuves cantonales. (21)
-Art. 42(27) Disciplines évaluées et modalités d'évaluation au cycle moyen
+Art. 42(27)
+
+Disciplines évaluées et modalités d'évaluation au cycle moyen
 Evaluation certificative
 1 L'évaluation du niveau d'acquisition des connaissances et des compétences scolaires est réalisée sur la base
 des travaux exécutés en classe, des interrogations écrites ou orales, des travaux personnels ou de la
 contribution effective de l'élève à des travaux de groupe.
 2 Dans l’évaluation du travail, il peut être tenu compte de la situation particulière de l’élève, telle que la santé,
-la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement
-scolaire.(32)
+la langue maternelle ou un contexte exceptionnel, sous la responsabilité du directeur d’établissement scolaire. (32)
 3 L'évaluation concerne les disciplines suivantes :
 a) français I (compréhension de l'écrit, production de l'écrit, compréhension de l'oral, production de l'oral);
 b) français II (grammaire, conjugaison, vocabulaire, orthographe);
@@ -746,7 +756,7 @@ c) allemand;
 d) anglais;(30)
 e) mathématiques;(30)
 f) sciences de la nature;(30)
-g) sciences humaines et sociales (histoire, géographie, citoyenneté); (30)
+g) sciences humaines et sociales (histoire, géographie, citoyenneté);(30)
 h) musique;(30)
 i) activités créatrices et manuelles – arts visuels;(30)
 j) éducation physique.(30)
@@ -780,14 +790,15 @@ appréciations dans les autres disciplines, et les résultats aux épreuves cant
 13 La moyenne annuelle de l'élève dans les disciplines notées est obtenue par la moyenne des 3 trimestres,
 arrondie au dixième.
 14 Il n'y a pas de moyenne générale.
+silgeneve, 12
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 15 Le bilan certificatif annuel dans les disciplines faisant l'objet d'appréciations est établi sur la base des travaux
+
 de l'élève.
 Art. 43(32) Epreuves cantonales
 Des épreuves cantonales sont organisées par le département à la fin de la 4 e année, de la 6e année et de la 8e
 année primaire. Une directive précise les modalités et disciplines concernées par les épreuves cantonales.
-silgeneve, 12
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 Section 3(10)
 
@@ -845,6 +856,9 @@ scolaire. Le bulletin scolaire atteste en outre les relations entretenues avec l
 3 L’enseignant mentionne la promotion, la promotion par tolérance, la non-promotion avec admission par
 dérogation, la non-promotion avec redoublement. Les promotions par tolérance et les admissions par
 dérogation sont obligatoirement assorties de mesures d'accompagnement.
+silgeneve, 13
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Art. 49(32)
 
 Section 6(21)
@@ -853,15 +867,10 @@ Promotion, promotion par tolérance, admission par dérogation,
 redoublement
 
 Art. 50(21) De la 3e à la 4e année primaire et de la 4e à la 5e année primaire
-silgeneve, 13
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 1 A la fin de la 3e année primaire, les élèves qui ont une appréciation de progression « peu satisfaisante » en
-
 français et/ou en mathématiques sont admis dans l'année suivante avec des mesures d'accompagnement. Sur
 la base du bilan pédagogique de l'enseignant, de la consultation des parents et d'une évaluation pédagogique
-complémentaire, une décision de redoublement peut être prononcée par le directeur d’établissement
-scolaire.(32)
+complémentaire, une décision de redoublement peut être prononcée par le directeur d’établissement scolaire.(32)
 2 A la fin du cycle élémentaire, les élèves ayant atteint le niveau des connaissances et des compétences requis
 en français et en mathématiques sont promus en 5e année primaire.
 3 Lorsque l'élève a presque atteint ce niveau dans l'une de ces disciplines, il est promu par tolérance en 5 e
@@ -875,7 +884,7 @@ de l'élève et des parents, de son redoublement en 4e année primaire selon l'a
 dérogation en 5e année primaire. Cette admission est obligatoirement assortie de mesures d'accompagnement,
 prises selon les modalités précisées à l'alinéa 3. Mention est faite dans le bulletin scolaire de la décision de
 redoublement ou de la décision d’admission par dérogation avec mesures d'accompagnement. (32)
-Art. 51(21) D’une année scolaire à l'autre, de la 5e à la 8e année primaire
+Art. 51(21) D’une année scolaire à l'autre, de la 5 e à la 8e année primaire
 1 A la fin de la 5e, de la 6e et de la 7e année primaire, les élèves ayant obtenu au moins 4,0 de moyenne annuelle
 dans les disciplines évaluées certificativement sont promus à l’année suivante.
 2 Lorsque l'élève n'a pas obtenu 4,0, mais au moins 3,0 de moyenne annuelle dans une ou plusieurs des
@@ -909,15 +918,16 @@ aux conditions d'admission au cycle d'orientation, conformément au règlement d
 4 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux
 objectifs et en fonction des besoins de l'élève et de son développement. (27)
 Art. 53(10) Passage au cycle d'orientation
+silgeneve, 14
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I
+
 (production orale et écrite, lecture et compréhension orale), français II (grammaire, vocabulaire, conjugaison,
 orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont
 il remplit les conditions définies par le règlement du cycle d'orientation, du 9 juin 2010. (21)
 2 Lorsque l'élève n'a pas obtenu la note 3,0 de moyenne annuelle dans l'une de ces disciplines, le directeur
 d'établissement scolaire décide, après consultation des enseignants et des parents, d'un redoublement ou non
-silgeneve, 14
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 de la 8e année primaire. Si la décision ne donne pas lieu à un redoublement, l'orientation de l'élève est faite de
 cas en cas en concertation avec le cycle d'orientation et les écoles pré-professionnelles.(32)
 3 L'orientation de l'élève, admis ou admis par dérogation au cycle d'orientation, est de la responsabilité de ce
@@ -935,7 +945,7 @@ obligatoire.
 autre école ou de l'entrée en apprentissage.(32)
 Art. 56(10) Calendrier scolaire et fête des promotions(21)
 1 Le calendrier scolaire est fixé par le département. La fête des promotions a lieu dans la semaine qui précède
-les vacances scolaires d'été, au plus tôt le jeudi, sous réserve de l’article 72, lettre i. (21)
+les vacances scolaires d'été, au plus tôt le jeudi, sous réserve de l’article 61, lettre i. (43)
 2 La présence des enseignants et des élèves aux manifestations organisées par l’autorité communale à
 l’occasion de cette fête est obligatoire.
 
@@ -957,7 +967,12 @@ En prévision d’un sinistre, les élèves doivent être habitués à évacuer 
 temps. A cet effet, des exercices sont organisés chaque année scolaire; le premier exercice d’évacuation doit
 avoir lieu dans le courant du mois de septembre.
 
-Chapitre VII(18) Voies de recours
+Chapitre VII
+
+(18)
+
+Voies de recours
+
 Art. 59A(18) Recours hiérarchique
 1 Toute décision d'un directeur d'établissement scolaire peut faire l'objet d'un recours auprès de la direction
 générale de l'enseignement obligatoire.(32)
@@ -966,70 +981,37 @@ la communication de la décision.(32)
 3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
 4 Les notes scolaires, ainsi que l'évaluation chiffrée ou non d'un travail, ne peuvent être revues par l'autorité de
 recours. Elles ne peuvent pas faire l'objet d'un recours sauf pour motif d'illégalité ou d'arbitraire en cas de nonpromotion ou de changement d'orientation scolaire exclusivement.
+silgeneve, 15
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Art. 59B(18) Recours à la chambre administrative de la Cour de justice(20)
 1 Les décisions de la direction générale de l’enseignement obligatoire relatives aux articles 20A, 38B et 38C
 ainsi que celles relatives à l'orientation scolaire ou à la promotion au degré supérieur peuvent faire l'objet d'un
 recours à la chambre administrative de la Cour de justice. Le délai de recours est de 30 jours pour les décisions
 finales et de 10 jours pour les décisions incidentes.(32)
 2 L’article 59A, alinéa 4, est applicable.
-silgeneve, 15
 
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
+Chapitre VIII
 
-Chapitre VIII(21) Prestations des services de l’office de l'enfance et de la jeunesse (25) et
+(21)
+
+Prestations des services de l’office de l'enfance et de la jeunesse et
 de l'office médico-pédagogique
-Art. 60(21) Signalement
-1 Le corps enseignant signale au service de l’office de l'enfance et de la jeunesse (25) compétent ou à l'office
-médico-pédagogique un élève dont les difficultés familiales, sociales ou médicales ne peuvent être résolues
-dans le cadre scolaire.
-2 Les représentants de l'autorité scolaire collaborent avec les parents. (32)
-Prestations
-3 Les services de l’office de l'enfance et de la jeunesse ou de l'office médico-pédagogique, alertés par un enfant,
-ses parents ou le corps enseignant, répondent sans délai. Après examen du cas, ils prennent les mesures
-appropriées : conseils, orientation ou prise en charge en collaboration avec le directeur d'établissement
-scolaire, le corps enseignant et les autres services de l’office de l'enfance et de la jeunesse concernés ou de
-l'office médico-pédagogique.(32)
-Art. 61(32)
-Art. 62(12)
-[Art. 63, 64, 65](32)
-Art. 66(32) Bilan de santé
-Un premier bilan de santé obligatoire individuel a lieu pendant la première année de scolarité. Il est organisé
-par le service de santé de l'enfance et de la jeunesse. A la demande des parents, ce bilan peut être effectué
-par un pédiatre privé qui transmettra ses observations au service de santé de l'enfance et de la jeunesse.
-Art. 67(32)
-Art. 68(32) Infirmier scolaire
-1 Les établissements bénéficient des prestations d'un infirmier scolaire détaché par le service de santé de
-l'enfance et de la jeunesse.
-2 Ces prestations comprennent une tâche de dépistage polyvalent, de conseil et de suivi en relation étroite avec
-les enseignants et les parents.
-3 L'infirmier scolaire effectue des contrôles périodiques obligatoires d’hygiène corporelle et de santé de chaque
-élève.
-Art. 69(10) Information sexuelle
-Les éducateurs du service de santé de l'enfance et de la jeunesse (25) donnent une information en matière
-d’éducation sexuelle, en cours de scolarité.
-Art. 70(32) Prescriptions sanitaires
-1 En cas de doute sur la santé d'un élève, la direction de l'établissement se réfère aux prescriptions sanitaires
-indispensables édictées par le service de santé de l'enfance et de la jeunesse.
-2 En cas de maladies transmissibles, la direction de l'établissement se réfère également aux modalités
-d’information, de durée de renvoi et de retour en classe de l’enfant mises en place par le service de santé de
-l'enfance et de la jeunesse.
-3 En cas d’accident ou de malaise, la direction de l’établissement se réfère aux mesures à prendre préconisées
-par le service de santé de l'enfance et de la jeunesse.
-Art. 71(32) Service dentaire scolaire – Mesures préventives, dépistage
-Le corps enseignant collabore dans le domaine de la santé bucco-dentaire des mineurs avec le service dentaire
-scolaire en matière de mesures préventives collectives auprès des élèves, tels les cours théoriques et pratiques,
-contrôles et dépistages périodiques.
+(25)
 
-Chapitre IX(18)
+Art. 60(43) Office de l'enfance et de la jeunesse et office médico-pédagogique
+Les prestations de l'office de l'enfance et de la jeunesse et de l'office médico-pédagogique sont réglées par le
+règlement d'application de la loi sur l'enfance et la jeunesse, du 9 juin 2021.
+
+Chapitre IX
+
+(18)
 
 Rôle et charges des communes
 
-Art. 72(10) Rôle et charges
+Art. 61(43) Rôle et charges
 Dans le cadre de l’enseignement primaire, les autorités communales ont les compétences et charges
 suivantes :
-silgeneve, 16
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 Application des lois et règlements
 a) elles doivent leur concours au département en veillant, dans la limite de leurs compétences, à l’observation
 des lois et règlements sur l’instruction publique et en signalant toute infraction à l’autorité scolaire;
@@ -1066,31 +1048,32 @@ l'enseignement obligatoire.
 La Ville de Genève organise la fête des promotions des classes du cycle élémentaire le mercredi qui
 précède les vacances scolaires.(32)
 
-Chapitre X(18)
+Chapitre X
+
+(18)
 
 Dispositions finales et transitoires
 
-Art. 73(10) Directives internes(18)
+Art. 62(43) Directives internes(18)
 1 La direction générale de l'enseignement obligatoire (30) complète et précise le présent règlement par des
 directives internes établies et mises à jour en liaison avec les associations représentatives du personnel, les
+silgeneve, 16
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 associations de parents et l'Association des communes genevoises. Ces associations sont consultées sur les
 questions générales les concernant directement.(18)
 2 Au niveau de l'établissement scolaire, le directeur établit et précise les délégations de responsabilité ainsi que
 les directives complémentaires nécessaires en liaison avec le corps enseignant ou ses représentants. (32)
-Art. 74(36) Clause abrogatoire
+Art. 63(43) Clause abrogatoire
 Sont abrogés :
 a) le règlement de l’enseignement primaire, du 12 juin 1974;
 b) le règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement
 primaire, du 9 février 1983.
-Art. 75(36) Disposition transitoire
+Art. 64(43) Disposition transitoire
 Modification du 7 février 2018
 Les enfants domiciliés hors canton et scolarisés dans l'enseignement primaire public genevois pendant l'année
 scolaire 2018-2019 peuvent poursuivre leur scolarisation au sein de celui-ci, pour autant qu'ils remplissent, sans
 interruption, les conditions prévues à l'article 23A.
-
-silgeneve, 17
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 RSG
 
@@ -1101,8 +1084,8 @@ Modifications :
 1. n. : chap. VI A (49A-49F)
 2. n.t. : 51/2
 3. n. : 9/4;
-n.t. : 4, 8B/1, 9/1, 9/3e, 12/3, 14/1, 47/1, 49F/1
-phr. 1;
+n.t. : 4, 8B/1, 9/1, 9/3e, 12/3, 14/1, 47/1,
+49F/1 phr. 1;
 a. : 8A, 8B/6, 12A-12B, 14/5
 4. n. : 14A
 5. n.t. : 38
@@ -1110,53 +1093,29 @@ a. : 8A, 8B/6, 12A-12B, 14/5
 7. n. : 40A, 43A;
 n.t. : 2, 10/1, 33/1, 39-40, 42-43, 45
 8. n.t. : 13, 16/1; a. : 17
-9. n. : 1/3, 2A, (d. : 37/3-5 >> 37/5-7) 37/3-4,
-41A;
-n.t. : 1/2, 2, 3, 37/2, 39, 40, 40A, 41/1, 42-43,
-43A;
+9. n. : 1/3, 2A, (d. : 37/3-5 >> 37/5-7) 37/34, 41A;
+n.t. : 1/2, 2, 3, 37/2, 39, 40, 40A, 41/1,
+42-43, 43A;
 a. : chap. VI A, 49A-49F
-10. n.t. : 1/2, 2, 2A/2, 3, 37/2, 37/3, 37/5 (sousnote), 37/6, refonte des articles 39 à 74
+10. n.t. : 1/2, 2, 2A/2, 3, 37/2, 37/3, 37/5
+(sous-note), 37/6, refonte des articles 39
+à 74
 11. n.t. : 13
 12. n. : 18/4, 61/3, 73/2;
-n.t. : 4, 5, 6, 7, 9/3, 9/4, 10, 11/1, 12/1, 18/2,
-20, 26/2, 27/3, 30/2a, 36, 37/2a, 37/4, 37/5
-(sous-note), 37/6, 38/1, 50/2, 50/3, 51/2, 51/3,
-52/2 phr. 1, 52/2e, 53/2, 57/1, 57/3, 58/2,
-58/4, 60/2, 61 (note), 61/1, 63/1, 64/1, 72/b,
-72/d, 72/i;
+n.t. : 4, 5, 6, 7, 9/3, 9/4, 10, 11/1, 12/1,
+18/2, 20, 26/2, 27/3, 30/2a, 36, 37/2a,
+37/4, 37/5 (sous-note), 37/6, 38/1, 50/2,
+50/3, 51/2, 51/3, 52/2 phr. 1, 52/2e, 53/2,
+57/1, 57/3, 58/2, 58/4, 60/2, 61 (note),
+61/1, 63/1, 64/1, 72/b, 72/d, 72/i;
 a. : 27/4 phr. 2, 62
 13. n.t. : 10/4
 14. n.t. : 20, 27/4
-15. n.t. : rectification selon 7C/1, B 2 05 (32/2,
-63/1)
-16. n.t. : rectification selon 7C/1, B 2 05 (11/3,
-71/2)
+15. n.t. : rectification selon 7C/1, B 2 05
+(32/2, 63/1)
+16. n.t. : rectification selon 7C/1, B 2 05
+(11/3, 71/2)
 17. n.t. : 53/1, 54
-18. n. : 20A, 38A, 38B, 38C, (d. : chap. VII-IX >>
-chap. VIII-X) chap. VII, 59A, 59B;
-n.t. : section 8 du chap. V, 38, section 7 du
-chap. VI, 73 (note), 73/1;
-a. : 58
-19. n.t. : rectification selon 7C/1, B 2 05 (10/1)
-20. n.t. : rectification selon 7C/1, B 2 05
-(59B (note), 59B/1)
-21. n. : (d. : 41/3-5 >> 41/4-6) 41/3, (d. : 74 >> 75)
-74;
-n.t. : 1, 2, 3, 8, 8B/2, 9/1, 9/2, 11, 12, 14, 20,
-21/1, 21/3, 23, section 3 du chap. V, 24/2,
-24/3, 27/1, 27/2, 30/2c, 32/1, 35/1, 35/2b,
-39/1, section 2 du chap. VI, 41/2, 41/4, 42/1,
-42/2, 42/8, 42/9, 42/10, 43, 44, section 5 du
-chap. VI, 46/1, 47, 48/1, 48/3, 49, section 6 du
-chap. VI, 50, 51, 52/2a, 52/2b, 53/1, 53/2, 55
-(note), 56 (note), 56/1, 57/1, 59A/2, 59B/1,
-chap. VIII, 60, 64 (note), 64/1, 65/1, 72/i phr.
-2;
-a. : 4, 5, 6, 7/2, 7/3, 15, 21/3 (d. : 21/4 >>
-21/3), 42/11
-22. n. : 21/4; n.t. : 25, 26
-23. n. : 21A; n.t. : 21, 22
-24. n.t. : 23/1, 41/2, 41/3, 41/4, 42/2, 42/3, 47/2
 
 Date
 d'adoption
@@ -1215,15 +1174,82 @@ vigueur
 18.05.2010
 
 09.06.2010
+
+30.08.2010
+silgeneve, 17
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
+18. n. : 20A, 38A, 38B, 38C, (d. : chap. VII-IX
+>> chap. VIII-X) chap. VII, 59A, 59B;
+n.t. : section 8 du chap. V, 38, section 7
+du chap. VI, 73 (note), 73/1;
+a. : 58
+19. n.t. : rectification selon 7C/1, B 2 05
+(10/1)
+20. n.t. : rectification selon 7C/1, B 2 05
+(59B (note), 59B/1)
+21. n. : (d. : 41/3-5 >> 41/4-6) 41/3, (d. : 74
+>> 75) 74;
+n.t. : 1, 2, 3, 8, 8B/2, 9/1, 9/2, 11, 12, 14,
+20, 21/1, 21/3, 23, section 3 du chap. V,
+24/2, 24/3, 27/1, 27/2, 30/2c, 32/1, 35/1,
+35/2b, 39/1, section 2 du chap. VI, 41/2,
+41/4, 42/1, 42/2, 42/8, 42/9, 42/10, 43,
+44, section 5 du chap. VI, 46/1, 47, 48/1,
+48/3, 49, section 6 du chap. VI, 50, 51,
+52/2a, 52/2b, 53/1, 53/2, 55 (note), 56
+(note), 56/1, 57/1, 59A/2, 59B/1, chap.
+VIII, 60, 64 (note), 64/1, 65/1, 72/i phr. 2;
+a. : 4, 5, 6, 7/2, 7/3, 15, 21/3 (d. : 21/4 >>
+21/3), 42/11
+22. n. : 21/4; n.t. : 25, 26
+23. n. : 21A; n.t. : 21, 22
+24. n.t. : 23/1, 41/2, 41/3, 41/4, 42/2, 42/3,
+47/2
+25. n.t. : Remplacement de « office de la
+jeunesse », « service de santé de la
+jeunesse », « clinique dentaire de la
+jeunesse » et « service des loisirs » par
+« office de l’enfance et de la jeunesse »,
+« service de santé de l'enfance et de la
+jeunesse », « service dentaire scolaire »
+et « service des loisirs éducatifs » : 19/3,
+20A/4, 32/2, 38B/3, 38C/4, chap. VIII,
+60/1, 60/2, 63 (note), 63/1, 65 (note),
+65/1, 65/2, 66, 67, 68/1, 69, 70/1, 71
+(note), 71/1, 71/2, 72/f
+26. n. : chap. IIIA, 12A, 12B, 12C, 12D;
+n.t. : 75;
+a. : 14, 14A
+27. n. : cons., (d. : 52/3 >> 52/4) 52/3;
+n.t. : 25, 42, 52/2b
+28. n.t. : rectification selon 7C/1, B 2 05
+(61/2)
+29. n.t. : 42/5 phr. 1
+30. n. : 11/6, 27/5, (d. : 42/3d-i >> 42/3e-j)
+42/3d;
+n.t. : Remplacement de « direction
+générale de l’enseignement primaire »
+par « direction générale de
+l’enseignement obligatoire » : 2/2, 2/3,
+8C, 12C/2, 16/2, 21A/3, 25/2, 30/2b,
+37/5, 37/7, 59A/1, 72/g, 72/i, 73/1;
+n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5,
+18/2, 27/2, 42/6e;
+a. : 74
+31. n.t. : cons., 1/1, 8B/1, 12A/1, 12C/1, 72/i
+phr. 1
+
 23.06.2010
 
 30.08.2010
-30.08.2010
 
 31.08.2010
+
+31.08.2010
+
 01.01.2011
 
-31.08.2010
 01.01.2011
 
 31.08.2011
@@ -1238,67 +1264,6 @@ vigueur
 29.12.2011
 06.06.2012
 
-silgeneve, 18
-
-rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
-25. n.t. : Remplacement de « office de la
-jeunesse », « service de santé de la
-jeunesse », « clinique dentaire de la
-jeunesse » et « service des loisirs » par
-« office de l’enfance et de la jeunesse »,
-« service de santé de l'enfance et de la
-jeunesse », « service dentaire scolaire » et
-« service des loisirs éducatifs » : 19/3, 20A/4,
-32/2, 38B/3, 38C/4, chap. VIII, 60/1, 60/2, 63
-(note), 63/1, 65 (note), 65/1, 65/2, 66, 67,
-68/1, 69, 70/1, 71 (note), 71/1, 71/2, 72/f
-26. n. : chap. IIIA, 12A, 12B, 12C, 12D;
-n.t. : 75;
-a. : 14, 14A
-27. n. : cons., (d. : 52/3 >> 52/4) 52/3;
-n.t. : 25, 42, 52/2b
-28. n.t. : rectification selon 7C/1, B 2 05 (61/2)
-29. n.t. : 42/5 phr. 1
-30. n. : 11/6, 27/5, (d. : 42/3d-i >> 42/3e-j) 42/3d;
-n.t. : Remplacement de « direction générale
-de l’enseignement primaire » par « direction
-générale de l’enseignement obligatoire » : 2/2,
-2/3, 8C, 12C/2, 16/2, 21A/3, 25/2, 30/2b, 37/5,
-37/7, 59A/1, 72/g, 72/i, 73/1;
-n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5, 18/2,
-27/2, 42/6e;
-a. : 74
-31. n.t. : cons., 1/1, 8B/1, 12A/1, 12C/1, 72/i phr.
-1
-32. n. : 2B, 2C, 8B/6, 11A, 23/3, 27A, 27B, 32A,
-46/3, 46/4, 60/3;
-n.t. : chap. I, 1, 2/1, 2/2, 2A, 3, 7, 9, 10 (note),
-10/1, 10/2, 10/3, 10/4, 11/1, 11/2, 11/3, 11/4,
-11/6, 12, 12D/1, 12D/2, 18/4, 19/1, 19/3, 20,
-20A/1, 20A/3, 21A/3, 23/1 phr. 1, 23/1a, 24,
-26/1, 27, 29/2, 35/2b, 35/3, 37/3, 37/4, 37/6,
-38, 38A/1 phr. 1, 38A/1a, 38A/1d, 38B/1 phr.
-1, 38B/2, 38B/3, 38B/4, 38C/3, 39, 41/1, 41/2,
-41/5 phr. 1, 42/2, 43, 46/2, 47/2, 47/4, 48,
-50/1, 50/3, 50/4, 51/2, 51/3, 52/2, 52/3, 53/2,
-54, 55/1, 55/2, 55/4, section 7 du chap. VI, 57,
-59A/1, 59A/2, 59B/1, 60/2, 66, 68, 70, 71,
-72/b, 72/d, 72/i, 73/2;
-a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61, 63,
-64, 65, 67
-33. n.t. : 13
-34. a. : 10/3 (d. : 10/4-5 >> 10/3-4)
-35. n.t. : 12B
-36. n. : (d. : 23 >> 23A) 23, (d. : 75 >> 74) 75;
-n.t. : 23A (note)
-37. n.t. : 33/2
-38. n.t. : 72/b
-39. n. : 25
-40. n.t. : rectification selon 7C/1, B 2 05 (2C/1
-phr. 1)
-41. n.t. : 27/2, 27/3, 27/4
-42. n.t. : 21A/3
-
 24.04.2013
 
 01.05.2013
@@ -1312,16 +1277,55 @@ phr. 1)
 18.09.2013
 
 11.11.2013
+
+11.11.2013
+
 06.11.2013
 14.01.2015
 
-11.11.2013
 13.11.2013
 21.01.2015
 
 20.01.2016
 
 27.01.2016
+silgeneve, 18
+
+rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
+32. n. : 2B, 2C, 8B/6, 11A, 23/3, 27A, 27B,
+32A, 46/3, 46/4, 60/3;
+n.t. : chap. I, 1, 2/1, 2/2, 2A, 3, 7, 9,
+10 (note), 10/1, 10/2, 10/3, 10/4, 11/1,
+11/2, 11/3, 11/4, 11/6, 12, 12D/1, 12D/2,
+18/4, 19/1, 19/3, 20, 20A/1, 20A/3, 21A/3,
+23/1 phr. 1, 23/1a, 24, 26/1, 27, 29/2,
+35/2b, 35/3, 37/3, 37/4, 37/6, 38, 38A/1
+phr. 1, 38A/1a, 38A/1d, 38B/1 phr. 1,
+38B/2, 38B/3, 38B/4, 38C/3, 39, 41/1,
+41/2, 41/5 phr. 1, 42/2, 43, 46/2, 47/2,
+47/4, 48, 50/1, 50/3, 50/4, 51/2, 51/3,
+52/2, 52/3, 53/2, 54, 55/1, 55/2, 55/4,
+section 7 du chap. VI, 57, 59A/1, 59A/2,
+59B/1, 60/2, 66, 68, 70, 71, 72/b, 72/d,
+72/i, 73/2;
+a. : 8, 8B/7, 19/4, 25, 30, 31, 36, 49, 61,
+63, 64, 65, 67
+33. n.t. : 13
+34. a. : 10/3 (d. : 10/4-5 >> 10/3-4)
+35. n.t. : 12B
+36. n. : (d. : 23 >> 23A) 23, (d. : 75 >> 74)
+75;
+n.t. : 23A (note)
+37. n.t. : 33/2
+38. n.t. : 72/b
+39. n. : 25
+40. n.t. : rectification selon 7C/1, B 2 05
+(2C/1 phr. 1)
+41. n.t. : 27/2, 27/3, 27/4
+42. n.t. : 21A/3
+43. n. : 36;
+n.t. : section 7 du chap. V, 56/1, 60;
+a. : 66, 68, 69, 70, 71 (d. : 72-75 >> 6164)
 
 22.06.2016
 
@@ -1349,8 +1353,10 @@ phr. 1)
 
 12.09.2018
 21.08.2019
+09.06.2021
 
 19.09.2018
 26.08.2019
+16.06.2021
 
 silgeneve, 19
