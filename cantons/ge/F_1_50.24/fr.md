@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 50.24"
 title: "Règlement du centre éducatif de détention et d'observation de la Clairière"
 lang: "fr"
-version: "2017-04-15"
-source: "https://www.lexfind.ch/tolv/201420/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/218527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31277"
 format: "pdf"
 ---
 
 rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 
-Texte en vigueur
-Dernières modifications au 15 avril 2017
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 16 juin 2021
 
 Règlement du centre éducatif de
 détention et d'observation de la
@@ -28,8 +29,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les règles des Nations Unies pour la protection des mineurs privés de liberté, adoptées par l’Assemblée
 générale dans sa résolution 45/113 du 14 décembre 1990;
 vu la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003;
-vu les articles 307 et suivants et 314a du code civil suisse, du 10 décembre 1907;
-vu l’article 1, lettre a, du règlement sur la surveillance des mineurs, du 25 mai 1945,
+vu les articles 307 et suivants et 314a du code civil suisse, du 10 décembre 1907,
 arrête :
 
 Titre I
@@ -66,13 +66,15 @@ Personnel
 2 Le personnel pénitentiaire est notamment formé d'agents de détention, affectés à l'établissement ou qui y sont
 détachés, sur décision de la direction générale de l'office cantonal de la détention.
 Art. 5(7)
+
 Obtention de la subvention
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 L'établissement dispose des structures et des moyens nécessaires à l'obtention de subventions au sens de la
 loi fédérale sur les prestations de la Confédération dans le domaine de l'exécution des peines et des mesures,
 du 5 octobre 1984.
-silgeneve, 1
-
-rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 Art. 6
 Autorités de placement
 1 Le Tribunal des mineurs est l'autorité de placement en matière pénale et le Tribunal des mesures de contrainte
@@ -133,14 +135,15 @@ Régime ordinaire et exception
 1 L'établissement applique un régime d'enfermement différencié en fonction de la nature du placement défini à
 l'article 1.
 2 Les dispositions des articles 15 à 43 constituent le régime d'enfermement ordinaire.
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 3 Lorsque les circonstances l'exigent, une prise en charge individuelle du mineur peut être organisée.
 
 Chapitre II
 
 Formalités d'entrée
-silgeneve, 2
 
-rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 Art. 15(7) Admission
 1 Lors de son admission, le mineur est reçu par le personnel pénitentiaire, qui vérifie son identité et son état
 civil. Il est procédé à la fouille du mineur ainsi qu'à l’inventaire des espèces, valeurs, papiers et autres objets
@@ -202,15 +205,16 @@ Repas
 en commun en présence des éducateurs, soit en cellule.
 2 Il est interdit de faire venir des repas de l'extérieur, ainsi que de cuisiner en cellule.
 Art. 23
+
 Activités et rythme de vie
-1 Les mineurs sont tenus de participer aux activités de l'établissement, selon un programme de prise en charge
-établi par la direction et le personnel éducatif.
-2 Les mineurs se conforment à l'horaire de l'établissement et suivent les activités prévues par le programme.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
-3 Les activités offertes par l’établissement sont à caractère purement éducatif ou occupationnel et ne sont par
+1 Les mineurs sont tenus de participer aux activités de l'établissement, selon un programme de prise en charge
 
+établi par la direction et le personnel éducatif.
+2 Les mineurs se conforment à l'horaire de l'établissement et suivent les activités prévues par le programme.
+3 Les activités offertes par l’établissement sont à caractère purement éducatif ou occupationnel et ne sont par
 conséquent pas rémunérées.(7)
 
 Chapitre V
@@ -220,9 +224,7 @@ Prévention
 Art. 24
 Consommation de tabac
 1 La consommation de tabac fait l'objet d'une directive interne.
-2 Les mineurs âgés de moins de 16 ans ne sont pas autorisés à fumer conformément à l’article 1, lettre a, du
-règlement sur la surveillance des mineurs, du 25 mai 1945.
-3 Il est interdit de fumer à l'intérieur des cellules.
+2 Il est interdit de fumer à l'intérieur des cellules. (9)
 Art. 25
 Consommation d'alcool et de stupéfiants
 1 Pendant toute la durée du placement, la consommation d'alcool et/ou de stupéfiants est strictement interdite,
@@ -273,13 +275,12 @@ légaux, dans le cadre de leur obligation d’entretien selon les dispositions d
 1907, lorsque leur situation de fortune ou de revenu le permet.
 3 A défaut de prise en charge au sens des alinéas 1 et 2, le département chargé de l’instruction publique prend
 à sa charge les frais médicaux si le mineur est sous mandat disciplinaire au sens de l’article 16, alinéa 2 de la
-loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, ou s'il est placé en institution fermée au
-sens de l'article 314b du code civil suisse, du 10 décembre 1907.
-silgeneve, 4
+Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
+loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, ou s'il est placé en institution fermée au
+sens de l'article 314b du code civil suisse, du 10 décembre 1907.
 4 Pour les autres cas que ceux visés à l’alinéa 3, le département chargé de la sécurité (ci-après : département)
-
 prend à sa charge les frais médicaux.
 
 Chapitre VII
@@ -344,12 +345,14 @@ Visites
 leurs parents.
 3 Les visites ont lieu en principe en présence d’un membre du personnel pénitentiaire ou d'un éducateur, ou
 des deux si nécessaire.(7)
-4 Avec l'accord de l'autorité de placement, le directeur de l'établissement est compétent pour interdire,
-supprimer ou ajouter des visites.
 
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
+4 Avec
+
+l'accord de l'autorité de placement, le directeur de l'établissement est compétent pour interdire,
+supprimer ou ajouter des visites.
 Art. 39
 Avocats
 1 Les avocats et les avocats-stagiaires, inscrits aux registres cantonaux des avocats, respectivement des
@@ -408,15 +411,19 @@ Art. 47
 Respect de la tranquillité
 Il est strictement interdit de communiquer en criant à travers les fenêtres.
 Art. 48
+
 Actes prohibés
-1 Peuvent faire l'objet de sanctions disciplinaires les infractions au présent règlement, à la réglementation
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
+1 Peuvent
+
+faire l'objet de sanctions disciplinaires les infractions au présent règlement, à la réglementation
 interne de l'établissement, ainsi qu'aux instructions de la direction de l’établissement, lorsqu'elles
 compromettent l'ordre à l'intérieur de l'établissement ou la tranquillité des alentours de l'établissement. (7)
 2 Sont notamment des infractions au sens de l'alinéa 1 :
 a) troubler la tranquillité de l'établissement;(7)
-silgeneve, 6
-
-rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 b) communiquer sans droit avec l’extérieur;
 c) jeter par les fenêtres ou y suspendre un objet quelconque;
 d) faire des inscriptions sur les murs, les meubles, les ustensiles;
@@ -472,15 +479,15 @@ Procédure
 l'établissement. Une copie du rapport est transmise à l'autorité de placement.
 2 Avant le prononcé de la sanction, le mineur doit être informé des faits qui lui sont reprochés et être entendu.
 3 La décision est notifiée par écrit au mineur et à son représentant légal.
+Source SILGENEVE PUBLIC, 7
+
+rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 Art. 53
 Sanctions disciplinaires
 1 Les sanctions sont les suivantes :
 a) l'avertissement écrit;
 b) la suppression de moments de prise en charge communautaire tels que les repas, les soirées, les loisirs
 et les ateliers, pour une durée de 1 à 5 jours;
-silgeneve, 7
-
-rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
 c) le confinement en cellule avec ou sans prise en charge individuelle pour une durée de 2 à 48 heures;
 d) la mise en cellule d’isolement avec prise en charge individuelle pour une durée de 12 à 48 heures;
 e) la mise en cellule d’isolement sans prise en charge individuelle pour une durée de 12 à 48 heures;
@@ -545,13 +552,11 @@ fédérale régissant la condition pénale des mineurs, du 20 juin 2003.
 Titre IV
 
 Dispositions finales et transitoires
-
-Art. 61(7) Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE F 1 50.24: Règlement du centre éducatif de détention et d'observation de la ...
+Art. 61(7) Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
 
@@ -576,6 +581,7 @@ n.t. : 4, 5, 6/1, 12, 15, 17/1, 17/3, 25/2,
 48/2a, 50/1, 51, 60;
 a. : 4°cons., 41, 61 (d. : 62 >> 61)
 8. n.t. : rectification selon 7C/1, B 2 05 (6/3)
+9. a. : 4°cons., 24/2 (d. : 24/3 >> 24/2)
 
 Date
 d'adoption
@@ -610,7 +616,9 @@ vigueur
 05.04.2017
 
 15.04.2017
+09.06.2021
 
 15.04.2017
+16.06.2021
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
