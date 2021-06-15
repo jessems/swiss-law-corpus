@@ -1,17 +1,17 @@
 ---
 jurisdiction: "VD"
 number: "810.94"
-title: "CONVENTION intercantonale sur l’Hôpital Riviera-Chablais Vaud-Valais"
+title: "CONVENTION INTERCANTONALE sur l’Hôpital Riviera-Chablais Vaud-Valais"
 lang: "fr"
-version: "2009-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/33eb8efe-9657-4987-9938-e5e3f494dbdf/html"
+version: "2021-06-16"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/810.94?id=f91eabcb-5b7e-42a5-8e7d-9c8e48bcf9b4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24214"
 format: "portal-html"
 ---
 
-CONVENTION
+CONVENTION INTERCANTONALE
 
-intercantonale sur l’Hôpital Riviera-Chablais Vaud-Valais
+sur l’Hôpital Riviera-Chablais Vaud-Valais
 
 (C-HIRC)
 
@@ -19,17 +19,17 @@ du 17 décembre 2008
 
 LES CANTONS DE VAUD ET DU VALAIS (CI-APRÈS "LES CANTONS")
 
-vu les articles 48 de la Constitution fédérale du 18 avril 1999 , 103, alinéa 2 de la Constitution du Canton de Vaud du 14 avril 2003[^1] et 38 de la Constitution du Canton du Valais du 8 mars 1907[^2]
+vu les articles 48 de la Constitution fédérale du 18 avril 1999[^1], 103 alinéa 2 de la Constitution du canton de Vaud du 14 avril 2003[^2] et 38 de la Constitution du canton du Valais du 8 mars 1907[^3]
 
-vu la Convention relative à la négociation, à la ratification, à l'exécution et à la modification des conventions intercantonales et des traités des cantons avec l'étranger du 9 mars 2001 (ci-après "Convention des conventions")[^3]
+vu la Convention relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger du 5 mars 2010
 
 vu la loi fédérale sur l'assurance-maladie du 18 mars 1994[^4]
 
 vu la loi vaudoise sur la planification et le financement des établissements sanitaires d'intérêt public du 5 décembre 1978[^5]
 
-vu la loi valaisanne sur les établissements et institutions sanitaires du 12 octobre 2006[^6]
+vu la loi valaisanne sur les établissements et institutions sanitaires du 13 mars 2014[^6]
 
-dans le cadre de leur obligation "de permettre à chacun un accès équitable à des soins de qualité" (art, 65, al. 2 de la Constitution vaudoise) et de "favoriser et subventionner l'établissement d'hôpitaux" (art. 19, al. 1 de la Constitution valaisanne)
+dans le cadre de leur obligation "de permettre à chacun un accès équitable à des soins de qualité" (article 65, alinéa 2 de la Constitution vaudoise) et de "favoriser et subventionner l'établissement d'hôpitaux" (article 19, alinéa 1 de la Constitution valaisanne)
 
 conviennent de ce qui suit :
 
@@ -43,15 +43,21 @@ conviennent de ce qui suit :
 
 <sup>3</sup> Il figure dans les deux cantons sur la liste des hôpitaux admis au sens de la législation fédérale sur l'assurance-maladie[^4] .
 
+<sup>4</sup> Il est propriétaire des infrastructures du site de Rennaz.
+
+<sup>5</sup> L'Etat du Valais est propriétaire des infrastructures du site de Monthey et les met à disposition de l'Etablissement au moyen d'une convention.
+
 ###### Art. 2 Autonomie[^8]
 
 <sup>1</sup> Pour accomplir sa mission, l'Etablissement dispose de l'autonomie conférée par la présente convention, sous réserve de la surveillance des Conseils d'Etat et des Grands Conseils des deux cantons.
 
-<sup>2</sup> L'Etablissement est membre du réseau de soins régional reconnu d'intérêt public selon la loi vaudoise du 30 janvier 2007 sur les réseaux de soins[^9] et entre dans la composition du Réseau Santé Valais (RSV) au sens de l'article 14, alinéa 1, lettre a) et de l'article 15, alinéa 3 de la loi valaisanne du 12 octobre 2006 sur les établissements et institutions sanitaires[^6] .
+<sup>2</sup> ...
 
-###### Art. 3 Conventions avec des tiers[^10]
+###### Art. 3 Conventions avec des tiers[^9]
 
 <sup>1</sup> L'Etablissement est compétent pour passer des conventions de collaboration avec des tiers dans le cadre de son mandat et de son contrat de prestations.
+
+<sup>2</sup> La délégation de prestations à des tiers en lien avec la mission de l'Etablissement est soumise à l'approbation préalable des deux départements.
 
 ###### Art. 4 Comptabilité
 
@@ -63,7 +69,7 @@ conviennent de ce qui suit :
 
 # Chapitre II Autorités politiques
 
-###### Art. 6 Compétences des deux Grands Conseils[^11]
+###### Art. 6 Compétences des deux Grands Conseils[^10]
 
 <sup>1</sup> Les compétences des deux Grands Conseils sont :
 
@@ -75,30 +81,44 @@ conviennent de ce qui suit :
 - a. les objectifs stratégiques de l'Etablissement et la réalisation de son mandat ;
 - b. la planification financière pluriannuelle de l'Etablissement ;
 - c. le budget et les comptes annuels de l'Etablissement ;
-- d. l'évaluation des résultats obtenus par l'Etablissement, sur la base du contrat de prestations annuel passé avec les deux départements de la santé conformément à l'article 15.
+- d. l'évaluation des résultats obtenus par l'Etablissement, sur la base du contrat de prestations annuel passé avec les deux départements en charge de la santé conformément à l'article 15.
 
 <sup>3</sup> La commission interparlementaire adresse une fois par année aux deux Grands Conseils un rapport sur les résultats de son contrôle.
 
 <sup>4</sup> Les compétences financières des deux Grands Conseils découlant des législations cantonales sont réservées.
 
-###### Art. 7 Compétences des deux Conseils d'Etat[^12]
+###### Art. 7 Compétences des deux Conseils d'Etat[^11]
 
 <sup>1</sup> Les compétences des deux Conseils d'Etat sont :
 
 - a. fixer les règles de comptabilité de l'Etablissement (Art. 4) ;
-- b. désigner six des neuf membres du Conseil d'Etablissement (Art. 9) ;
-- c. ratifier le projet de budget et donner décharge au Conseil d'Etablissement de sa gestion annuelle (Art. 10, lettre e) ;
-- d. ratifier l'organe de révision proposé par le Conseil d'Etablissement (Art. 13) ;
-- e. définir le mandat de l'Etablissement (Art. 14) ;
-- f. adopter le système de financement de l'exploitation (Art. 17) et des investissements (Art. 19) de l'Etablissement ;
+- b. nommer les membres du Conseil d'Etablissement (Art. 9) ;
+- bbis. désigner le ou la président-e et le ou la vice-président-e du Conseil d'Etablissement (Art. 9, al. 3) ;
+- c. approuver les comptes annuels et donner décharge au Conseil d'Etablissement de sa gestion annuelle (Art. 10, lettre e) ;
+- d. désigner l'organe de révision sur proposition du Conseil d'Etablissement (Art. 13) ;
+- e. définir les missions et le mandat de prestations de l'Etablissement (Art. 14) ;
+- f. adopter le système de financement de l'exploitation (art. 17) et la stratégie du propriétaire ;
 - g. fixer la forme et les conditions des prêts et des cautions (Art. 18) ;
 - h. fixer le cadre des rapports de travail en l'absence de CCT (Art. 20, al. 3), ainsi que les directives relatives à la rémunération des membres de la direction générale et des médecins cadres (Art. 20, al. 4) ;
 - i. surveiller la gestion et le fonctionnement de l'Etablissement (Art. 25) ;
-- j. ratifier la composition de la Commission de construction (Art. 28).
+- j. ...
 
-<sup>2</sup> Les deux Conseils d'Etat fixent les détails dans un règlement d'application[^13] .
+<sup>2</sup> Les deux Conseils d'Etat fixent les détails dans un règlement d'application, notamment :
+
+- a. les modalités de nomination du ou de la président-e du Conseil d'Etablissement, la rémunération, la durée des mandats et la limite d'âge des membres ;
+- b. la détermination des prestations d'intérêt général.
 
 <sup>3</sup> En cas de désaccord, les deux Conseils d'Etat décident du processus de résolution des litiges.
+
+###### Art. 7a Compétences des deux départements[^12]
+
+<sup>1</sup> Les compétences des deux départements sont notamment :
+
+- a. signer le contrat de prestations (Art. 15) ;
+- b. approuver le projet de budget (Art. 10, lettre e) ;
+- c. ratifier la nomination de la directrice ou du directeur général-e (Art. 10, lettre b) ;
+- d. arrêter les prestations d'intérêt général ;
+- e. approuver toute délégation de prestations à des tiers en lien avec la mission de l'Etablissement (Art. 3, al. 2).
 
 # Chapitre III Organes de l'Etablissement
 
@@ -110,52 +130,52 @@ conviennent de ce qui suit :
 - b. la direction générale ;
 - c. l'organe de révision.
 
-###### Art. 9 Conseil d'Etablissement[^14]
+###### Art. 9 Conseil d'Etablissement[^13]
 
-<sup>1</sup> L'Etablissement est placé sous la responsabilité générale d'un Conseil de neuf membres :
+<sup>1</sup> L'Etablissement est placé sous la responsabilité générale d'un Conseil de neuf membres, dont six sont nommés par le Conseil d'Etat du Canton de Vaud et trois par le Conseil d'Etat du Canton du Valais.
 
-- six membres sont nommés par les deux Conseils d'Etat dont quatre pour le Canton de Vaud et deux pour le Canton du Valais ;
-- deux membres sont nommés par les réseaux de soins de l'Est vaudois ;
-- un membre est nommé par le Réseau Santé Valais (RSV).
+- ...
+- ...
+- ...
 
-<sup>2</sup> Les deux Conseils d'Etat, les réseaux de soins de l'Est vaudois ainsi que le Réseau Santé Valais veillent à constituer le Conseil d'Etablissement selon les principes de bonne gouvernance et à assurer une représentation régionale.
+<sup>2</sup> Les deux Conseils d'Etat veillent à constituer le Conseil d'Etablissement selon les principes de bonne gouvernance et à assurer la diversité des compétences, ainsi qu'une représentation régionale.
 
-<sup>3</sup> Le Conseil d'Etablissement propose un règlement pour son propre fonctionnement aux deux Conseils d'Etat. Ce règlement fixe notamment :
+<sup>3</sup> Le Conseil d'Etablissement établit un règlement régissant son propre fonctionnement.
 
-- a. les modalités de nomination du président du Conseil ;
-- b. la durée des mandats, leur nombre et la limite d'âge des membres ;
-- c. les procédures de fonctionnement internes.
+- a. ...
+- b. ...
+- c. ...
 
-###### Art. 10 Compétences du Conseil d'Etablissement[^15]
+###### Art. 10 Compétences du Conseil d'Etablissement[^14]
 
 <sup>1</sup> Les compétences du Conseil d'Etablissement sont notamment :
 
 - a. garantir une gestion conforme aux exigences d'économicité, d'efficacité et de qualité de la loi sur l'assurance-maladie[^4] ;
-- b. nommer la directrice ou le directeur général-e après consultation des départements en charge de la santé dans les Cantons de Vaud et du Valais (ci-après "les départements") ;
-- c. nommer les autres membres de la direction générale et les médecins cadres ;
+- b. nommer la directrice ou le directeur général-e après approbation des deux départements en charge de la santé ;
+- c. nommer les autres membres de la direction générale ;
 - d. édicter les règles nécessaires au fonctionnement de l'Etablissement ;
-- e. arrêter le budget et les comptes, ainsi que le plan financier sur proposition de la direction générale dans le cadre du contrat de prestations en vigueur et les soumettre aux deux Conseils d'Etat pour ratification ;
+- e. arrêter le budget et les comptes, ainsi que le plan financier sur proposition de la direction générale dans le cadre du contrat de prestations en vigueur ;
 - f. signer des conventions avec des tiers (Art. 3) et le contrat de prestations (Art. 15) ;
 - g. signer les conventions avec les assureurs des deux cantons (Art. 17) ;
 - h. conclure les CCT (Art. 20, al. 2) ;
-- i. instituer la Commission de construction et en désigner les membres (Art. 27 et 28) ;
+- i. ...
 - j. créer un collège des médecins et approuver son règlement d'organisation ;
 - k. créer une commission du personnel et approuver son règlement d'organisation ;
-- l. établir un rapport d'activité annuel et le soumettre aux deux Conseils d'Etat ;
+- l. établir un rapport d'activité annuel ;
 - m. exercer toute compétence non dévolue à un autre organe.
 
-<sup>2</sup> Les deux Conseils d'Etat fixent les détails dans un règlement d'application[^13].
+<sup>2</sup> Les deux Conseils d'Etat fixent les détails dans un règlement d'application[^15].
 
 ###### Art. 11 Direction générale[^16]
 
-<sup>1</sup> La direction générale est composée notamment de :
+<sup>1</sup> La composition de la direction générale et le cahier des charges de ses membres sont arrêtés par le Conseil d'Etablissement. La direction générale est composée notamment de:
 
 - la directrice ou le directeur général-e ;
-- la directrice administrative ou le directeur administratif ;
+- la directrice administrative ou financière ou le directeur administratif ou financier ;
 - la directrice ou le directeur médical-e ;
 - la directrice ou le directeur des soins.
 
-<sup>2</sup> D'autres membres peuvent être nommés par le Conseil d'Etablissement.
+<sup>2</sup> ...
 
 ###### Art. 12 Compétences de la direction générale
 
@@ -165,7 +185,7 @@ conviennent de ce qui suit :
 
 ###### Art. 13 Organe de révision[^17]
 
-<sup>1</sup> Les comptes de l'Etablissement sont révisés par un organe de révision externe proposé par le Conseil d'Etablissement et ratifié par les deux Conseils d'Etat.
+<sup>1</sup> Les comptes de l'Etablissement sont révisés par un organe de révision externe.
 
 <sup>2</sup> A la fin de chaque exercice, l'organe de révision présente au Conseil d'Etablissement un rapport qui est transmis aux deux Conseils d'Etat avec les comptes.
 
@@ -173,39 +193,45 @@ conviennent de ce qui suit :
 
 # Chapitre IV Règles d'exploitation et financement (principes)
 
-###### Art. 14 Mandat de l'Etablissement[^18]
+###### Art. 14 Missions et mandat de l'Etablissement[^18]
 
-<sup>1</sup> L'Etablissement dispense des prestations dans le domaine sanitaire, conformément au mandat donné par les deux Conseils d'Etat.
+<sup>1</sup> L'Etablissement dispense des prestations dans le domaine sanitaire, conformément aux missions et au mandat donnés par les deux Conseils d'Etat.
 
 ###### Art. 15 Contrat de prestations[^19]
 
-<sup>1</sup> La mise en oeuvre du mandat de l'Etablissement fait l'objet d'un contrat de prestations annuel passé entre le Conseil d'Etablissement et les deux chefs des départements de la santé. Ce contrat porte notamment sur les objectifs, les exigences de qualité et de performance ainsi que le budget alloué.
+<sup>1</sup> La mise en oeuvre des missions et du mandat de l'Etablissement fait l'objet d'un contrat de prestations passé entre le Conseil d'Etablissement et les deux départements en charge de la santé. Ce contrat porte notamment sur les objectifs, les exigences de qualité et de performance ainsi que le financement alloué.
 
-<sup>2</sup> Le contrat de prestations peut comprendre également les modalités de financement des tâches particulières d'utilité publique (tâches non financées par les assureurs).
+<sup>2</sup> Le contrat de prestations prévoit également les modalités de financement des prestations d'intérêt général.
 
-###### Art. 16 Libre circulation des patients[^20]
+###### Art. 16 Libre circulation des patients vaudois et valaisans[^20]
 
-<sup>1</sup> Les patient-e-s vaudoi-se-s et valaisan-ne-s peuvent être reçu-e-s indifféremment dans les différents sites de l'Etablissement au même tarif.
+<sup>1</sup> L'hospitalisation des patient-e-s vaudois-e-s et valaisan-ne-s est garantie sur les différents sites de l'Etablissement.
 
 ###### Art. 17 Financement de l'exploitation[^21]
 
-<sup>1</sup> Dès la mise en exploitation, le financement de l'activité se fait selon un système unique défini par les deux Conseils d'Etat. Ce système intègre des valeurs de point et des conventions tarifaires identiques avec les assureurs des deux cantons.
+<sup>1</sup> Le financement de l'activité se fait selon un système unique défini par les deux Conseils d'Etat. Ce système intègre des valeurs de point et des conventions tarifaires identiques avec les assureurs des deux cantons.
 
-###### Art. 18 Fonds de roulement[^22]
+###### Art. 18 Cautionnements ou prêts[^22]
 
-<sup>1</sup> Les cantons accordent les cautionnements et/ou les prêts jusqu'à un montant maximal de 30% du budget annuel d'exploitation pour garantir le fonds de roulement indispensable à l'exploitation de l'Etablissement
+<sup>1</sup> Les cantons accordent à l'Etablissement des cautionnements ou prêts jusqu'à un montant maximal de 30 pour cent de son budget annuel pour garantir qu'il dispose des moyens financiers indispensables à son exploitation.
 
-<sup>2</sup> Les cautions et/ou prêts sont accordés par les deux cantons à raison de 75% pour l'Etat de Vaud et de 25% pour l'Etat du Valais.
+<sup>1bis</sup> L'Etablissement emploie les montants prêtés par les cantons ou empruntés avec leur caution, au sens de l'alinéa 1, pour payer les frais d'exploitation courants ainsi que ses frais d'investissements non couverts par d'autres garanties spécifiques.
+
+<sup>1ter</sup> Les investissements en lien avec les installations médicales acquises au moment de l'ouverture de Rennaz sont inclus dans le plafond des 30 pour cent.
+
+<sup>1quater</sup> L'octroi d'un cautionnement ou d'un prêt particulier par les deux Grands Conseils sur des objets importants est réservé.
+
+<sup>2</sup> Les cautions ou prêts sont accordés par les deux cantons à raison de 75 pour cent pour l'Etat de Vaud et de 25 pour cent pour l'Etat du Valais. Les deux Conseils d'Etat fixent la répartition de la prise en charge des cautionnements et prêts entre les deux Cantons en fonction du taux d'utilisation de l'Etablissement par les patients vaudois et valaisans. Ils revoient cette répartition tous les 5 ans.
 
 <sup>3</sup> Les deux Conseils d'Etat fixent la forme et les conditions d'octroi de ces cautions et/ou prêts.
 
 ###### Art. 19 Investissements[^23]
 
-<sup>1</sup> Les investissements sont financés, cas échéant, par les fonds propres de l'Etablissement ou par des fonds étrangers sous forme d'emprunts bancaires contractés par l'Etablissement avec, si nécessaire, les garanties des deux cantons conformément aux dispositions légales en vigueur dans chaque canton.
+<sup>1</sup> Les investissements sont financés par les tarifs conformément à la législation fédérale. Demeure réservé le financement des prestations d'intérêt général.
 
-<sup>2</sup> Dès la détermination d'un taux effectif d'utilisation par les patient-e-s de chaque canton, mais au plus tard après 24 mois d'exploitation, l'octroi de toute nouvelle garantie étatique est réparti en fonction de ce taux d'utilisation. En attendant, l'octroi de toute nouvelle garantie étatique est réparti à raison de 75% pour l'Etat de Vaud et 25% pour l'Etat du Valais.
+<sup>2</sup> ...
 
-<sup>3</sup> Dès la mise en exploitation de l'Etablissement, et une fois les comptes de construction consolidés, l'Etablissement finance les charges liées aux emprunts mentionnés à l'alinéa 1 grâce aux recettes tarifaires enregistrées conformément aux nouvelles modalités de financement hospitalier introduites par la loi fédérale du 21 décembre 2007 modifiant la LAMal[^4] et les dispositions d'application prises par les deux cantons à cet égard.
+<sup>3</sup> ...
 
 ###### Art. 20 Rapports de travail
 
@@ -243,38 +269,40 @@ conviennent de ce qui suit :
 
 ###### Art. 25 Surveillance[^27]
 
-<sup>1</sup> L'Etablissement fait l'objet de contrôles des deux Conseils d'Etat portant sur le respect du mandat, du contrat de prestations, du budget, des comptes et de l'affectation des subventions.
+<sup>1</sup> L'Etablissement fait l'objet de contrôles des deux départements portant sur le respect des missions, du mandat, du contrat de prestations, du budget, des comptes et de l'utilisation des subventions.
 
-<sup>2</sup> Les contrôles s'effectuent selon les modalités prévues par la présente convention et ses règlements d'application[^13] ainsi que par les législations vaudoises et valaisannes.
+<sup>2</sup> Les contrôles s'effectuent selon les modalités prévues par la présente convention et ses règlements d'application[^15] ainsi que par les législations vaudoises et valaisannes.
 
 # Chapitre VI Dispositions transitoires
 
-###### Art. 26 Mise en place des organes[^28]
+###### Art. 26 ...[^28]
 
-<sup>1</sup> Dès l'entrée en vigueur de la présente convention, les deux Conseils d'Etat nomment le Conseil d'Etablissement.
+<sup>1</sup> ...
 
 ###### Art. 27 Maître de l'ouvrage[^29]
 
 <sup>1</sup> L'Etablissement est le maître de l'ouvrage.
 
-<sup>2</sup> Dès sa nomination, le Conseil d'Etablissement institue une commission de construction placée sous son contrôle et en désigne les membres, sous réserve de ratification par les deux Conseils d'Etat.
+<sup>2</sup> ...
 
-###### Art. 28 Composition de la Commission de construction[^30]
+###### Art. 28 Commission de construction[^30]
 
-<sup>1</sup> La Commission de construction est composée de neuf membres dont certains sont issus du Conseil d'Etablissement.
+<sup>1</sup> La Commission de construction est composée de cinq à neuf membres nommés par le Conseil d'Etablissement.
 
-<sup>2</sup> Trois membres de la Commission de construction représentent le Valais.
+<sup>1bis</sup> La Commission de construction est active jusqu'au décompte final comprenant les sites du Samaritain et de Monthey.
 
-<sup>3</sup> Les mandataires architectes et ingénieurs en charge du projet ne sont pas membres de la Commission de construction, mais ils participent à ses séances avec voix consultative.
+<sup>2</sup> ...
+
+<sup>3</sup> ...
 
 ###### Art. 29 Compétences de la Commission de construction[^31]
 
 <sup>1</sup> Les compétences de la Commission de construction sont notamment :
 
-- a. désigner l'organisateur de concours, le président ou la présidente et les membres du jury de concours d'architecture et, cas échéant, les membres de la commission d'experts, dans le respect des règles en vigueur ;
-- b. superviser le concours et désigner le projet lauréat ;
-- c. organiser et gérer les appels d'offres, soumettre les adjudications aux deux départements pour approbation ;
-- d. transmettre au moins une fois par année aux deux départements de la santé un rapport sur la réalisation de la construction ;
+- a. ...
+- b. ...
+- c. organiser et gérer les appels d'offres dans le respect de la législation en matière de marchés publics ;
+- d. transmettre au moins une fois par année aux deux départements en charge de la santé un rapport sur la réalisation de la construction ;
 - e. contrôler et ratifier le décompte final du coût de construction et le transmettre aux deux départements pour approbation ;
 - f. veiller à la bonne concertation des travaux avec les directions hospitalières concernées.
 
@@ -282,42 +310,42 @@ conviennent de ce qui suit :
 
 ###### Art. 30 Suivi de la construction par les deux Grands Conseils[^32]
 
-<sup>1</sup> La commission interparlementaire suit la réalisation de la construction du nouvel hôpital sur la base du rapport annuel établi par la Commission de construction conformément à l'article 29, qui lui est transmis par les deux départements. Elle informe les deux Grands Conseils dans le cadre du rapport annuel qu'elle leur adresse.
+<sup>1</sup> La commission interparlementaire suit la réalisation de la construction et de la transformation de l'Etablissement sur la base du rapport annuel établi par la Commission de construction conformément à l'article 29, qui lui est transmis par les deux départements. Elle informe les deux Grands Conseils dans le cadre du rapport annuel qu'elle leur adresse.
 
-###### Art. 31 Terrains et infrastructures de Rennaz[^33]
+###### Art. 31 ...[^33]
 
-<sup>1</sup> La Fondation des Hôpitaux de la Riviera transfère ou met à disposition, à titre gratuit, de l'Etablissement les terrains nécessaires à l'exploitation de l'Hôpital de soins aigus de Rennaz.
+<sup>1</sup> ...
 
-<sup>2</sup> Les modalités de transfert ou de mise à disposition de ces terrains font l'objet d'une convention entre la Fondation des Hôpitaux de la Riviera et l'Etablissement. Cette convention est soumise aux deux départements pour approbation.
+<sup>2</sup> ...
 
-<sup>3</sup> L'Etablissement est propriétaire des infrastructures de Rennaz dès le début de la construction.
+<sup>3</sup> ...
 
-###### Art. 32 Terrains et infrastructures des sites de Monthey et du Samaritain[^34]
+###### Art. 32 Terrain et infrastructure du site du Samaritain[^34]
 
-<sup>1</sup> Le transfert à l'Etablissement ou la mise à sa disposition des terrains, des infrastructures et des équipements des sites du Samaritain et de Monthey est réglé pour chaque canton par une convention :
+<sup>1</sup> Le transfert à l'Etablissement ou la mise à sa disposition des terrains, des infrastructures et des équipements du site du Samaritain est réglé par une convention entre l'Etablissement et la Fondation des Hôpitaux de la Riviera.
 
-- pour le Canton de Vaud : entre l'Etablissement et la Fondation des Hôpitaux de la Riviera ;
-- pour le Canton du Valais : entre l'Etablissement et l'Etat du Valais.
+- ...
+- ...
 
-<sup>2</sup> Ces conventions sont soumises aux deux départements pour approbation.
+<sup>2</sup> Cette convention est soumise aux deux départements pour approbation.
 
-###### Art. 33 Reprise des droits et obligations liés à l'exploitation des sites du Samaritain et de Monthey[^35]
+###### Art. 33 ...[^35]
 
-<sup>1</sup> L'Etablissement reprend de la Fondation des Hôpitaux de la Riviera, respectivement de l'Association Hôpital du Chablais, tous les droits et devoirs liés à l'exploitation des sites du Samaritain et de Monthey.
+<sup>1</sup> ...
 
-<sup>2</sup> Sur proposition du Conseil d'Etablissement, les deux Conseils d'Etat fixent les modalités de l'entrée en vigueur des présentes dispositions.
+<sup>2</sup> ...
 
 ###### Art. 34 Devenir des autres sites préexistants[^36]
 
 <sup>1</sup> Le devenir des sites préexistants de Montreux, Mottex, la Providence à Vevey, Aigle et Miremont fait l'objet de conventions négociées entre la Fondation des Hôpitaux de la Riviera et l'Association Hôpital du Chablais d'une part et l'Etat de Vaud d'autre part.
 
-<sup>2</sup> Dans tous les cas, l'Etablissement reprend les droits et devoirs découlant des rapports de travail entre d'une part la Fondation des Hôpitaux de la Riviera et l'Association Hôpital du Chablais et, d'autre part, le personnel des sites de Montreux, Mottex, la Providence, Aigle et Miremont.
+<sup>2</sup> ...
 
-###### Art. 35 Financement du concours, des études et de la construction (principes)[^37]
+###### Art. 35 ...[^37]
 
-<sup>1</sup> Dès la création de l'Etablissement, le projet (concours, études et construction) est financé par des emprunts bancaires contractés par l'Etablissement avec les garanties des deux cantons conformément aux dispositions légales en vigueur dans chaque canton. Les garanties sont réparties à raison de 75% pour l'Etat de Vaud et 25% pour l'Etat du Valais.
+<sup>1</sup> ...
 
-<sup>2</sup> Dès la mise en exploitation de l'Etablissement, et une fois les comptes de construction consolidés, l'Etablissement finance les charges liées à l'emprunt mentionné à l'alinéa 1 grâce aux recettes tarifaires enregistrées conformément aux nouvelles modalités de financement hospitalier introduites par la loi fédérale du 21 décembre 2007 modifiant la LAMal[^4] et les dispositions d'application prises par les deux cantons à cet égard.
+<sup>2</sup> ...
 
 ###### Art. 36 Frais de pré-exploitation et de déménagement
 
@@ -325,25 +353,37 @@ conviennent de ce qui suit :
 
 ###### Art. 37 Evaluation de l'organisation et de la gouvernance de l'Etablissement[^38]
 
-<sup>1</sup> Les modalités d'organisation et de gouvernance de l'Etablissement sont évaluées par les deux Conseils d'Etat après cinq ans d'exploitation et font l'objet d'un rapport aux Grands Conseils.
+<sup>1</sup> Les modalités d'organisation et de gouvernance de l'Etablissement incluant sa situation financière sont évaluées par les deux Conseils d'Etat après cinq ans d'exploitation du site de Rennaz et font l'objet d'un rapport aux Grands Conseils.
 
 <sup>2</sup> Les modalités de l'évaluation sont définies par les deux Conseils d'Etat.
 
 # Chapitre VII Dispositions finales
 
+###### Art. 37a Soutien financier temporaire[^39]
+
+<sup>1</sup> Une prestation d'intérêt général unique de 20 millions de francs est accordée par les cantons à titre de frais de fusion en 2021.
+
+<sup>2</sup> Une prestation d'intérêt général de 7 millions de francs annuellement est allouée à l'Etablissement du 1er janvier 2021 jusqu'au 31 décembre 2035 pour financer les charges d'investissements non couvertes par l'exploitation. Une évaluation de la pertinence de la prestation d'intérêt général est effectuée tous les cinq ans.
+
+<sup>3</sup> Les cantons accordent un cautionnement temporaire supplémentaire d'un montant de 40 millions de francs jusqu'au 31 décembre 2035 pour garantir les moyens financiers indispensables à l'exploitation de l'Etablissement.
+
+<sup>4</sup> L'article 18 alinéa 2 est applicable par analogie s'agissant de la répartition du financement des prestations d'intérêt général citées aux alinéas 1 et 2 et du cautionnement entre les cantons.
+
+<sup>5</sup> L'Etablissement met en oeuvre un plan de retour à l'équilibre dans le but d'atteindre l'équilibre de son compte d'exploitation annuel au plus tard au 31 décembre 2026. Il établit semestriellement un rapport de suivi des mesures qu'il soumet aux cantons qui le transmettent à leur commission des finances respective.
+
 ###### Art. 38 Information à la Confédération
 
-<sup>1</sup> Conformément à l'article 48, alinéa 3 de la Constitution fédérale , la présente convention intercantonale est portée à la connaissance de la Confédération.
+<sup>1</sup> Conformément à l'article 48, alinéa 3 de la Constitution fédérale[^1] , la présente convention intercantonale est portée à la connaissance de la Confédération.
 
-###### Art. 39 Durée de la convention[^39]
+###### Art. 39 Durée de la convention[^40]
 
-<sup>1</sup> La convention est conclue pour une durée indéterminée et dénonçable en tout temps moyennant un préavis de cinq ans pour la fin d'une année, selon les modalités prévues dans les deux cantons.
+<sup>1</sup> La Convention est conclue pour une durée indéterminée. Elle peut être dénoncée en tout temps moyennant un préavis de cinq ans pour la fin d'une année, selon les modalités prévues dans les deux cantons.
 
-<sup>2</sup> Si un canton dénonce la convention, il est tenu d'honorer :
+<sup>2</sup> Si un canton dénonce la convention, il reste tenu d'honorer les obligations liées aux cautionnements ou prêts qu'il a accordés, jusqu'à leur échéance (art. 18 et 37 a) et de payer la prestation d'intérêt général visée à l'article 37a.
 
-- a. les obligations liées au fonds de roulement (Art. 18) ;
-- b. les obligations découlant de l'octroi de sa garantie (Art. 19 et 34) ;
-- c. sa part aux frais d'exploitation de l'Etablissement jusqu'à la fin de la cinquième année suivant la date de la dénonciation.
+- a. ...
+- b. ...
+- c. ...
 
 <sup>3</sup> D'un commun accord, les deux cantons peuvent dénoncer la convention en tout temps.
 
@@ -351,45 +391,47 @@ conviennent de ce qui suit :
 
 <sup>1</sup> Les deux Conseils d'Etat fixent d'un commun accord la date d'entrée en vigueur de la convention.
 
-[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
-[^2]: Constitution du Canton du Valais du 08.03.1907 (RSVS 132.232)
-[^3]: Convention du 05.03.2010 relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger (BLV 111.21)
+[^1]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^2]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^3]: Constitution du Canton du Valais du 08.03.1907 (RSVS 132.232)
 [^4]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^5]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
-[^6]: Loi valaisanne du 12.10.2006 sur les établissements et institutions sanitaires (RSVS 800.10)
-[^7]: Historique: Modif. 1 du 30.12.2020 (Introduction Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^8]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Abrogation Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^9]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
-[^10]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^11]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Modification Al. 2, d; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^12]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Modification Al. 1, b; entrée en vigueur au 16.06.2021; Introduction Al. 1, bbis; entrée en vigueur au 16.06.2021; Modification Al. 1, c,d,e,f,i; entrée en vigueur au 16.06.2021; Abrogation Al. 1, j; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021; Introduction Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^13]: RÈGLEMENT du 02.112016 d’application de la Convention intercantonale du 17.12.2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement (BLV 810.94.1)
-[^14]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 1, Tiret 1-3; entrée en vigueur au 16.06.2021; Modification Al. 2-3; entrée en vigueur au 16.06.2021; Abrogation Al. 3, a-c; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^15]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification Al. 1, b,c,e; entrée en vigueur au 16.06.2021; Abrogation Al. 1, i; entrée en vigueur au 16.06.2021; Modification Al. 1, l; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^16]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Modification Al. 1, Tiret 2; entrée en vigueur au 16.06.2021; Abrogation Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^17]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^18]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^19]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification Al. 1-2; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^20]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^21]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^22]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^23]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 2-3; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
+[^5]: Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt public (BLV 810.01)
+[^6]: Loi valaisanne du 13.03.2014 sur les établissements et institutions sanitaires (RSVS 800.10)
+[^7]: Historique: Modif. 1 du 30.12.2020 (Introduction Al. 4-5; entrée en vigueur au 16.06.2021)
+[^8]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^9]: Historique: Modif. 1 du 30.12.2020 (Introduction Al. 2; entrée en vigueur au 16.06.2021)
+[^10]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 2, d; entrée en vigueur au 16.06.2021)
+[^11]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1, b; entrée en vigueur au 16.06.2021; Introduction Al. 1, bbis; entrée en vigueur au 16.06.2021; Modification Al. 1, c,d,e,f,i; entrée en vigueur au 16.06.2021; Abrogation Al. 1, j; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021; Introduction Al. 2, a-b; entrée en vigueur au 16.06.2021)
+[^12]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 7a; entrée en vigueur au 16.06.2021)
+[^13]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 1, Tiret 1-3; entrée en vigueur au 16.06.2021; Modification Al. 2-3; entrée en vigueur au 16.06.2021; Abrogation Al. 3, a-c; entrée en vigueur au 16.06.2021)
+[^14]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1, b,c,e; entrée en vigueur au 16.06.2021; Abrogation Al. 1, i; entrée en vigueur au 16.06.2021; Modification Al. 1, l; entrée en vigueur au 16.06.2021)
+[^15]: RÈGLEMENT du 02.112016 d’application de la Convention intercantonale du 17.12.2008 sur l’Hôpital Riviera-Chablais, Vaud-Valais, relatif à l’exploitation de l’établissement (BLV 810.94.1)
+[^16]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021; Modification Al. 1, Tiret 2; entrée en vigueur au 16.06.2021; Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^17]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^18]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^19]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1-2; entrée en vigueur au 16.06.2021)
+[^20]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^21]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^22]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021)
+[^23]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 2-3; entrée en vigueur au 16.06.2021)
 [^24]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
 [^25]: Loi du 24.06.1996 sur les marchés publics (BLV 726.01)
 [^26]: Loi du 16.05.1961 sur la responsabilité de l'État, des communes et de leurs agents (BLV 170.11)
-[^27]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^28]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^29]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Abrogation Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^30]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation Al. 2-3; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^31]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation Al. 1, a-b; entrée en vigueur au 16.06.2021; Modification Al. 1, c-d; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^32]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^33]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-3; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^34]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 1, Tiret 1-2; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^35]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-2; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^36]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^37]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-2; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^38]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021)
-[^39]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 1, Al. 4-5; entrée en vigueur au 16.06.2021; Introduction Art. 3, Al. 2; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 1, bbis; entrée en vigueur au 16.06.2021; Introduction Art. 7, Al. 2, a-b; entrée en vigueur au 16.06.2021; Introduction Art. 7a; entrée en vigueur au 16.06.2021; Introduction Art. 18, Al. 1bis,1quater,1ter; entrée en vigueur au 16.06.2021; Introduction Art. 28, Al. 1bis; entrée en vigueur au 16.06.2021; Introduction Art. 37a; entrée en vigueur au 16.06.2021; Modification Al. 1-2; entrée en vigueur au 16.06.2021; Abrogation Al. 2, a-c; entrée en vigueur au 16.06.2021)
-[^40]: Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt public (BLV 810.01)
-[^41]: Loi valaisanne du 13.03.2014 sur les établissements et institutions sanitaires (RSVS 800.10)
-[^42]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^27]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^28]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1; entrée en vigueur au 16.06.2021)
+[^29]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^30]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Introduction Al. 1bis; entrée en vigueur au 16.06.2021; Abrogation Al. 2-3; entrée en vigueur au 16.06.2021)
+[^31]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 1, a-b; entrée en vigueur au 16.06.2021; Modification Al. 1, c-d; entrée en vigueur au 16.06.2021)
+[^32]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^33]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-3; entrée en vigueur au 16.06.2021)
+[^34]: Historique: Modif. 1 du 30.12.2020 (Modification tArt; entrée en vigueur au 16.06.2021; Modification Al. 1; entrée en vigueur au 16.06.2021; Abrogation Al. 1, Tiret 1-2; entrée en vigueur au 16.06.2021; Modification Al. 2; entrée en vigueur au 16.06.2021)
+[^35]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-2; entrée en vigueur au 16.06.2021)
+[^36]: Historique: Modif. 1 du 30.12.2020 (Abrogation Al. 2; entrée en vigueur au 16.06.2021)
+[^37]: Historique: Modif. 1 du 30.12.2020 (Abrogation tArt; entrée en vigueur au 16.06.2021; Abrogation Al. 1-2; entrée en vigueur au 16.06.2021)
+[^38]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1; entrée en vigueur au 16.06.2021)
+[^39]: Historique: Modif. 1 du 30.12.2020 (Introduction Art. 37a; entrée en vigueur au 16.06.2021)
+[^40]: Historique: Modif. 1 du 30.12.2020 (Modification Al. 1-2; entrée en vigueur au 16.06.2021; Abrogation Al. 2, a-c; entrée en vigueur au 16.06.2021)
+[^41]: Convention du 05.03.2010 relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger (BLV 111.21)
+[^42]: Loi valaisanne du 12.10.2006 sur les établissements et institutions sanitaires (RSVS 800.10)
+[^43]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^44]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
