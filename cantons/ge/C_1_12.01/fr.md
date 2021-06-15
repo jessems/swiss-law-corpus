@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 12.01"
 title: "Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201189/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/206853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31895"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE C 1 12.01: Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs ...
 
 Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 16 juin 2021
 
 Règlement sur l'intégration des
 enfants et des jeunes à besoins
@@ -67,7 +67,7 @@ auprès de la Conférence suisse des directeurs cantonaux de l’instruction pub
 l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée, du 25 octobre 2007.
 Art. 4
 Office de l’enfance et de la jeunesse(2)
-La direction générale de l'office de l’enfance et de la jeunesse(2) est l'autorité compétente pour accréditer les
+La direction générale de l'office de l’enfance et de la jeunesse (2) est l'autorité compétente pour accréditer les
 prestataires de pédagogie spécialisée soumis à accréditation.
 Art. 5
 
@@ -84,7 +84,7 @@ des institutions accréditées.
 2 Il comporte une unité clinique pluridisciplinaire composée de professionnels en exercice, spécialistes des
 domaines concernés, dont une directrice ou un directeur en scolarité spécialisée et une ou un pédopsychiatre
 référent en exercice.
-3 Le secrétariat à la pédagogie spécialisée est rattaché à l'office de l’enfance et de la jeunesse(2).
+3 Le secrétariat à la pédagogie spécialisée est rattaché à l'office de l’enfance et de la jeunesse (2).
 Art. 6
 Structures d'évaluation des besoins individuels
 1 Les structures d'évaluation des besoins individuels de pédagogie spécialisée reconnues au sens de l'article
@@ -668,9 +668,8 @@ subventionnées.
 Subventions à l'achat, à la construction, à l'agrandissement ou à la transformation d'un
 bâtiment
 3 Les subventions à l'achat, à la construction, à l'agrandissement ou à la transformation d'un bâtiment
-s'effectuent selon les mêmes modalités que celles prévues par le règlement d'application de la loi sur la
-coordination, le contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour
-mineurs et jeunes adultes, du 2 novembre 1994.
+s'effectuent selon les mêmes modalités que celles prévues par le règlement d'application de la loi sur l’enfance
+et la jeunesse, du 9 juin 2021.(12)
 
 Chapitre VIII
 
@@ -1829,6 +1828,7 @@ l'enfance et de la jeunesse » : 4, 5/3, 7/3,
 10. n.t. : rectification selon 7C/1, B 2 05
 (28/2)
 11. n.t. : 37
+12. n.t. : 39/3
 
 09.11.2011
 
@@ -1863,7 +1863,9 @@ l'enfance et de la jeunesse » : 4, 5/3, 7/3,
 19.11.2019
 
 02.12.2020
+09.06.2021
 
 01.01.2021
+16.06.2021
 
 silgeneve, 20
