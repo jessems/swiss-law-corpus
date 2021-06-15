@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 6 25.04"
 title: "Règlement fixant les indemnités pour les familles d'accueil avec hébergement"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201651/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/218744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32002"
 format: "pdf"
 ---
 
 rsGE J 6 25.04: Règlement fixant les indemnités pour les familles d'accueil avec ...
 
-Texte en vigueur
-Dernières modifications au 1er janvier 2021
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 16 juin 2021
 
 Règlement fixant les indemnités
 pour les familles d'accueil avec
@@ -27,7 +28,7 @@ du 11 mai 2016
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu le code civil suisse, du 10 décembre 1907, notamment ses articles 294, 316 et 328;
 vu l’ordonnance fédérale sur le placement d’enfants, du 19 octobre 1977;
-vu la loi sur l'accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989,
+vu la loi sur l’enfance et la jeunesse, du 1er mars 2018,(2)
 arrête :
 
 Chapitre I
@@ -72,15 +73,15 @@ le service d’autorisation et de surveillance, qui reçoit le mineur de manièr
 que le mineur ne s'absente pas plus de 10 jours par mois.
 2 Le forfait de base comprend, au mois :
 a) une indemnité d'accueil qui honore l'activité accomplie par la famille d'accueil dans le cadre familial;
+
+Source SILGENEVE PUBLIC, 1
+
+rsGE J 6 25.04: Règlement fixant les indemnités pour les familles d'accueil avec ...
 b) un montant forfaitaire qui comprend la mise à disposition d'espaces, de matériel, les frais d'entretien de la
 maison (buanderie, etc.), les frais de déplacement liés à l'activité d'accueil ainsi qu'un montant destiné aux
 coûts occasionnés par les vacances (camps pour le mineur, vacances avec la famille d'accueil);
 c) les frais de nourriture du mineur fixés forfaitairement;
 d) les frais d'entretien personnel du mineur.
-silgeneve, 1
-
-rsGE J 6 25.04: Règlement fixant les indemnités pour les familles d'accueil avec ...
-
 Art. 6
 Forfait de base – Montants
 1 L'indemnité d'accueil est fixée à :
@@ -150,18 +151,17 @@ Accueil renforcé pendant le week-end
 1 La famille d'accueil peut également bénéficier d'une indemnité d'accueil renforcé pour les week-ends, aux
 mêmes conditions que celles précisées dans le forfait d’accueil au mois.
 2 L'indemnité est fixée à 30 francs par nuit.
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 6 25.04: Règlement fixant les indemnités pour les familles d'accueil avec ...
 
 Section 3
-Art. 14
 
 Par jour effectif de placement
 
+Art. 14
 Principes
-silgeneve, 2
-
-rsGE J 6 25.04: Règlement fixant les indemnités pour les familles d'accueil avec ...
 1 Lorsqu'un forfait ne peut pas être appliqué, la famille d'accueil est indemnisée en fonction des jours effectifs
-
 de placement.
 2 L'indemnité, par jour, englobe une indemnité d'accueil, un montant forfaitaire, les frais de nourriture et les frais
 d'entretien personnel.
@@ -213,8 +213,9 @@ Intitulé
 J 6 25.04 R fixant les indemnités pour les
 familles d'accueil avec
 hébergement
-Modification :
+Modifications :
 1. n.t. : 8
+2. n.t. : 3°cons.
 
 Date
 d'adoption
@@ -227,7 +228,9 @@ vigueur
 18.05.2016
 
 02.12.2020
+09.06.2021
 
 01.01.2021
+16.06.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
