@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 37.01"
 title: "Règlement d'exécution de la convention intercantonale relative aux institutions sociales"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/201687/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/206856/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31780"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE K 1 37.01: Règlement d'exécution de la convention intercantonale relative aux ...
 
 Texte en vigueur
-Dernières modifications au 18 février 2019
+Dernières modifications au 16 juin 2021
 
 Règlement d'exécution de la
 convention intercantonale
@@ -37,8 +37,8 @@ Office de liaison
 
 Art. 1
 Désignation de l'office de liaison
-L’office de l’action, de l’insertion et de l’intégration sociales (6) du département de la cohésion sociale(5) est
-désignée comme office de liaison au sens de l'article 10 de la convention.
+L’office de l’action, de l’insertion et de l’intégration sociales(6) du département de la cohésion sociale(5) est désigné
+comme office de liaison au sens de l'article 10 de la convention.
 Art. 2
 Organisation interne
 1 En tant qu'office de liaison, l’office de l’action, de l’insertion et de l’intégration sociales (6) exerce les
@@ -70,7 +70,6 @@ garantie financière) ainsi que les décomptes finaux pour le séjour de résida
 extra-cantonales.
 2 Il transmet aux offices de liaison des autres cantons les demandes de garantie financière ainsi que les
 décomptes finaux concernant le séjour de résidants extra-cantonaux dans des institutions genevoises.
-
 silgeneve, 1
 
 rsGE K 1 37.01: Règlement d'exécution de la convention intercantonale relative aux ...
@@ -109,23 +108,24 @@ en découlent ainsi que les directives émises en la matière par l'autorité ca
 3 Le département de la cohésion sociale (5) et le département de l’instruction publique, de la formation et de la
 jeunesse(5), chacun dans son domaine de compétence, sont chargés d'assurer le respect des exigences posées
 par les articles 33 et 34 de la convention.
+Art. 8
+
 Conditions spécifiques au domaine A – institutions résidentielles pour enfants et
 adolescents
 1 Les institutions pour mineurs placés sur indication des services officiels compétents doivent être au bénéfice
 d'une autorisation délivrée par l'office de l’enfance et de la jeunesse (3) en vertu de la loi sur l'accueil et le
 placement d'enfants hors du foyer familial, du 27 janvier 1989.
 2 Elles doivent, en outre, se conformer aux conditions de reconnaissance et de surveillance ainsi qu'aux critères
-de qualité et de financement fixés par la loi sur la coordination, le contrôle et l'octroi de subventions aux
-institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes, du 16 juin 1994, et par son
-règlement d'application, du 2 novembre 1994.
-Art. 8
-
+de qualité et de financement fixés par la loi sur l’enfance et la jeunesse, du 1 er mars 2018, et par le règlement
+d'application de la loi sur l’enfance et la jeunesse, du 9 juin 2021.(7)
 Art. 9
 Conditions spécifiques au domaine B – institutions pour personnes handicapées adultes
 1 Les institutions pour personnes handicapées adultes soumises à la convention doivent être au bénéfice d'une
 autorisation d'exploitation prévue par la loi sur l'intégration des personnes handicapées, du 16 mai 2003.
 2 Elles doivent, par conséquent, se conformer aux conditions de reconnaissance, de surveillance ainsi qu'aux
 critères de qualité et de financement fixés par cette loi et son règlement d'application, du 26 novembre 2003.
+Art. 10
+
 Conditions spécifiques au domaine C – institutions résidentielles de thérapie et
 réhabilitation en matière de dépendances
 1 Les institutions à caractère résidentiel de thérapie et réhabilitation dans le domaine de la dépendance sont,
@@ -133,19 +133,16 @@ par analogie avec les institutions du domaine B, soumises aux dispositions des c
 IX de la loi sur l’intégration des personnes handicapées, du 16 mai 2003.
 2 Les institutions du domaine C appliquent en outre le système qualité « QuaThéDA » (Qualité Thérapie Drogue
 Alcool) de l'Office fédéral de la santé publique.
-Art. 10
-
 Art. 11(2)
 
 Conditions spécifiques au domaine D – institutions de formation scolaire spéciale en
 externat
-
-silgeneve, 2
-
-rsGE K 1 37.01: Règlement d'exécution de la convention intercantonale relative aux ...
 Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de
 l’enfance et de la jeunesse(3) en vertu du règlement sur l'intégration des enfants et des jeunes à besoins éducatifs
 particuliers ou handicapés, du 21 septembre 2011.
+silgeneve, 2
+
+rsGE K 1 37.01: Règlement d'exécution de la convention intercantonale relative aux ...
 Art. 12
 Contrôle et sanction
 1 Le département de la cohésion sociale (5) et le département de l’instruction publique, de la formation et de la
@@ -206,6 +203,11 @@ Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2,
 6/1b, 7/3, 12/1)
 2. n.t. : 11
+3. n.t. : Remplacement de « office de la
+jeunesse », « secrétariat aux institutions
+de l’office de la jeunesse » et
+« secrétariat aux institutions » par
+« office de l’enfance et de la jeunesse »,
 
 Date
 d'adoption
@@ -222,16 +224,14 @@ vigueur
 18.05.2010
 
 21.09.2011
+24.04.2013
 
 29.09.2011
+01.05.2013
+
 silgeneve, 3
 
 rsGE K 1 37.01: Règlement d'exécution de la convention intercantonale relative aux ...
-3. n.t. : Remplacement de « office de la
-jeunesse », « secrétariat aux institutions
-de l’office de la jeunesse » et
-« secrétariat aux institutions » par
-« office de l’enfance et de la jeunesse »,
 « service d'autorisation et de surveillance
 des lieux de placement de l’office de
 l’enfance et de la jeunesse » et « service
@@ -244,10 +244,7 @@ de placement » : 2/2, 2/3, 3/3, 4/3, 4/4,
 2/2, 5/1, 6/1a, 6/1b, 7/3, 12/1)
 6. n.t. : rectification selon 7C/1, B 2 05 (1,
 2/1, 2/3, 5/2, 13/1)
-
-24.04.2013
-
-01.05.2013
+7. n.t. : 8/2
 
 15.05.2014
 
@@ -260,5 +257,9 @@ de placement » : 2/2, 2/3, 3/3, 4/3, 4/4,
 18.02.2019
 
 18.02.2019
+
+09.06.2021
+
+16.06.2021
 
 silgeneve, 4
