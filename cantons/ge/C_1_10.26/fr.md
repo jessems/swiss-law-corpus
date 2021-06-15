@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2020-09-02"
-source: "https://www.lexfind.ch/tolv/201168/fr"
+version: "2021-06-16"
+source: "https://www.lexfind.ch/tolv/206849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 
 Texte en vigueur
-Dernières modifications au 2 septembre 2020
+Dernières modifications au 16 juin 2021
 
 Règlement du cycle d'orientation
 (RCO)
@@ -206,9 +206,11 @@ leur est donnée d'exprimer leur avis.
 silgeneve, 3
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-2 Les domaines et les modalités de participation sont définis dans chaque établissement. La participation peut
+2 Les domaines et les modalités de participation des élèves sont définis dans les règlements ou dispositions
 
-s'exercer au sein de la classe et/ou de l'établissement.
+internes propre à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
+l'établissement. Au niveau de l'établissement, les élèves sont élus démocratiquement par leurs pairs afin
+d'assurer une représentativité.(14)
 Art. 15
 Parents
 1 L'école et les parents entretiennent des relations étroites. Le contact est assuré notamment par :(8)
@@ -268,18 +270,18 @@ commerce; maturité professionnelle après obtention du certificat fédéral de 
 b) langues vivantes et communication (LC) : orientation certificat de culture générale et maturité spécialisée;
 certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité
 professionnelle après obtention du certificat fédéral de capacité;
-c) littéraire-scientifique avec profil latin ou langues vivantes ou sciences (LS) : orientation maturité
-gymnasiale; maturité professionnelle intégrée; certificat de culture générale et maturité spécialisée;
 silgeneve, 4
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+c) littéraire-scientifique avec profil latin ou langues vivantes ou sciences (LS) : orientation maturité
+gymnasiale; maturité professionnelle intégrée; certificat de culture générale et maturité spécialisée;
 certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité
 professionnelle après obtention du certificat fédéral de capacité.(8)
 Art. 21
 Organisation pédagogique
 1 L’enseignement dispensé dans les 3 années, quel que soit le regroupement ou la section, exige de tous les
 élèves qu’ils soient progressivement capables d’effectuer des apprentissages complexes et exigeants tels que
-définis dans le plan d'études romand et ses spécificités cantonales. (8)
+définis dans le plan d'études romand et ses spécificités cantonales.(8)
 2 Pour faciliter les réorientations au cours et à l’issue de la 9 e année, les mêmes disciplines y sont enseignées
 à tous les élèves. Les niveaux d'attente ainsi que les dotations horaires peuvent toutefois varier d'un
 regroupement à l'autre.
@@ -333,11 +335,12 @@ Chapitre VII
 Admission et inscription
 
 Art. 25(11) Elèves admis au cycle d’orientation
-1 Sont admis au cycle d'orientation public genevois :
-a) les élèves domiciliés dans le canton;
 silgeneve, 5
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+1 Sont admis au cycle d'orientation public genevois :
+
+a) les élèves domiciliés dans le canton;
 b) les élèves domiciliés en France voisine et déjà scolarisés dans l’enseignement public genevois, pour autant
 que l'un de leurs parents au moins soit assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée
 qu'il exerce de manière permanente dans le canton;
@@ -392,12 +395,11 @@ prévues par la direction générale. Cette décision n'est pas sujette à recou
 7 Enfin, la direction de l’établissement peut, à titre exceptionnel, accorder des dérogations, notamment en cas
 de changement de domicile, de manière à permettre à l'élève de terminer l'année scolaire dans la classe où il
 l'a commencée.
-Art. 27
-
-Assurances
 silgeneve, 6
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+Art. 27
+Assurances
 Les enfants domiciliés dans le canton et qui fréquentent le cycle d'orientation doivent être assurés pour les
 soins en cas de maladie auprès d'un assureur autorisé par l'Office fédéral des assurances sociales à pratiquer
 l'assurance-maladie sociale conformément à la loi fédérale sur l'assurance-maladie, du 18 mars 1994.
@@ -547,16 +549,16 @@ Epreuves communes
 1 L'évaluation commune certificative fournit un bilan des connaissances et compétences maîtrisées à l'élève, à
 ses parents et à l'école. Elle permet de situer le niveau de l'élève et de la classe à un moment donné, par
 rapport aux objectifs d'apprentissage et aux attentes définies dans le plan d'études romand et ses spécificités
-cantonales et par rapport aux autres élèves du canton.(8)
+cantonales et par rapport aux autres élèves du canton. (8)
 2 L'évaluation commune prend la forme des épreuves communes qui portent notamment sur les disciplines
 principales.
 3 Les épreuves communes sont élaborées par des commissions de travail auxquelles participent des
 enseignants, sous la responsabilité de la direction générale.(8)
 4 Elles sont passées par l'ensemble des élèves des classes régulières d'une année. Le calendrier et le champ
-des épreuves communes sont communiqués préalablement aux élèves et à leurs parents. (8)
+des épreuves communes sont communiqués préalablement aux élèves et à leurs parents.(8)
 5 Les épreuves communes entrent dans la composition de la moyenne selon les directives de la direction
 générale.
-6 Les résultats sont communiqués aux parents et apparaissent dans le bulletin scolaire. (8)
+6 Les résultats sont communiqués aux parents et apparaissent dans le bulletin scolaire.(8)
 
 Chapitre IX
 
@@ -568,7 +570,7 @@ Orientation et parcours scolaire de l'élève au cycle d’orientation
 2 L'orientation est à considérer comme un processus continu se développant depuis la fin de l'enseignement
 primaire jusqu'au début de l'enseignement secondaire II.(5)
 3 Les décisions d’orientation, y compris les décisions de réorientation, sont notamment établies sur la base de
-l'observation directe, des moyennes périodiques ou annuelles, et d’entretiens avec l'élève et ses parents.(8)
+l'observation directe, des moyennes périodiques ou annuelles, et d’entretiens avec l'élève et ses parents. (8)
 4 Une attention toute particulière, tant dans l'organisation que dans le soutien aux élèves, est accordée à
 l'orientation promotionnelle. Il s'agit de soutenir et d'accompagner les élèves obtenant de très bons résultats
 dans leur regroupement ou section et déployant des efforts pour accéder à un regroupement ou une section
@@ -606,7 +608,7 @@ immédiatement plus élevées (orientation promotionnelle directe ou redoublemen
 regroupement ou une section aux attentes immédiatement moins élevées, en cas de non promotion et en
 l'absence d'un redoublement.
 3 L'orientation promotionnelle directe permet à un élève d'être admis directement l'année suivante dans une
-section aux attentes immédiatement plus élevées, si, en fin de 9 e ou de 10e année, il est promu avec une
+section aux attentes immédiatement plus élevées, si, en fin de 9e ou de 10e année, il est promu avec une
 moyenne générale d'au moins 5,0 et s'il a obtenu au plus une seule moyenne annuelle insuffisante, à l'exclusion
 du français et des mathématiques.(5)
 Réorientation en cours d’année
@@ -724,7 +726,7 @@ c) transfert de l’élève dans une structure de prise en charge adéquate de l
 directive commune de cet office et de la direction générale précise les modalités de mise en place d’un tel
 projet et le rôle des acteurs.
 3 Pour toutes ces situations, les parents sont associés et tenus de collaborer aux démarches de l’école pour
-assurer le meilleur encadrement possible et sont informés par écrit des modalités retenues. (8)
+assurer le meilleur encadrement possible et sont informés par écrit des modalités retenues.(8)
 4 Les décisions de scolarisation temporaire hors de l'établissement sont prises après concertation avec la
 direction générale.
 Art. 51
@@ -737,34 +739,32 @@ de 10e et 11e CT. Les modalités d'application figurent dans la directive de la 
 3 Les directions d’établissement doivent pouvoir présenter en tout temps à la direction générale leur plan de
 prise en charge des élèves en grandes difficultés scolaires ou comportementales, ainsi que le tableau des
 mesures mises en place, avec leur coût.(8)
-Art. 52
-Aide psychologique, socio-éducative et médicale
-1 Chaque établissement du cycle d'orientation bénéficie des compétences de professionnels qualifiés dont la
-mission consiste d'une part à favoriser la scolarisation et l'orientation continue de tous les élèves, d'autre part
-à développer des actions de prévention et à assurer le suivi des élèves en collaboration avec les services
-externes responsables.
-2 Le soutien apporté par ces professionnels est destiné aussi bien à des élèves en particulier qu'à des groupes
-d'élèves ou des classes. Les demandes du personnel de l'établissement sont également prises en
-considération.
-3 Le travail de ces professionnels est coordonné par la direction de l'établissement. Ils sont notamment
-étroitement associés au travail des équipes pédagogiques en charge de classes du regroupement 1 ou de la
-section CT. Ils aident les enseignants à prendre en charge de la manière la plus adéquate possible les élèves
-en fragilité scolaire ou présentant des difficultés de comportement.
-4 Le conseiller social intervient à la fois en activant des outils relevant du service social, de l'éducation, de
-l'animation ou de la médiation sur toutes les questions qui lui sont soumises, qu'elles soient d'ordre social,
-scolaire, personnel ou familial.(8)
-5 Le psychologue détaché par l'office médico-pédagogique assure notamment les fonctions d'assistance
-psychologique et psychothérapeutique et d'aide à l'orientation auprès des élèves ou de groupes d'élèves, de
-leurs parents et des autres partenaires de l'école. Ses prestations sont définies par un accord entre le cycle
-d'orientation et l'office.(8)
-6 L'infirmier du service de santé de l’enfance et de la jeunesse répond à toutes les questions concernant la
-santé, organise des visites de santé et assure le suivi des élèves, en relation avec les parents, la direction de
-l'école et le médecin traitant.(8)
-7 Le rôle des conseillers d'orientation scolaire et professionnelle détachés dans les établissements par l'office
-pour l'orientation, la formation professionnelle et continue est décrit à l'article 42, alinéa 4. (8)
-8 La répartition des professionnels qualifiés peut varier d'un établissement à l'autre. Elle est assurée par la
-direction générale ou effectuée avec son accord lorsque les professionnels sont détachés dans les
-établissements par d'autres services ou offices.
+Art. 52(14) Aide psychologique, socio-éducative et médicale
+1 Chaque établissement du cycle d'orientation bénéficie des compétences d'une conseillère ou d'un conseiller
+social, d'une ou d'un psychologue de l'office médico-pédagogique, d'une infirmière ou d'un infirmier du service
+de santé de l’enfance et de la jeunesse et d'une conseillère ou d'un conseiller d'orientation scolaire et
+professionnelle.
+2 Le soutien apporté par ces professionnelles et professionnels est destiné aussi bien à des élèves en particulier
+qu'à des groupes d'élèves ou des classes. Les demandes du personnel de l'établissement sont également
+prises en considération.
+3 Le travail de ces professionnelles et professionnels est coordonné par la direction de l'établissement. Elles et
+ils sont notamment étroitement associés au travail des équipes pédagogiques chargées de classes du
+regroupement 1 ou de la section CT. Elles et ils aident les enseignantes et les enseignants à prendre en charge
+de la manière la plus adéquate possible les élèves en fragilité scolaire ou présentant des difficultés de
+comportement.
+4 La conseillère ou le conseiller social intervient à la fois en activant des outils relevant du service social, de
+l'éducation, de l'animation ou de la médiation sur toutes les questions qui lui sont soumises, qu'elles soient
+d'ordre social, scolaire, personnel ou familial. En particulier, lorsqu'elle ou il a connaissance d'un danger
+encouru par une ou un élève, elle ou il coordonne son intervention au sein de l'établissement scolaire et avec
+les services compétents, de manière à concourir à la mise sous protection de l'élève.
+5 Le rôle du personnel détaché par l'office médico-pédagogique et de l'infirmière ou l'infirmier est réglé par le
+règlement d'application de la loi sur l'enfance et la jeunesse, du 9 juin 2021.
+7 Le rôle des conseillères et des conseillers d'orientation scolaire et professionnelle détachés dans les
+établissements par l'office pour l'orientation, la formation professionnelle et continue est décrit à l'article 42,
+alinéa 4.
+8 La répartition des professionnelles et des professionnels qualifiés peut varier d'un établissement à l'autre. Elle
+est assurée par la direction générale ou effectuée avec son accord lorsque les professionnelles et les
+professionnels sont détachés dans les établissements par d'autres services ou offices.
 
 Chapitre X
 
@@ -782,10 +782,10 @@ l'élève n'a pas plus de 3 moyennes annuelles entre 3,5 et 3,9, ou pas plus d'u
 3,0 et 3,4 et une autre entre 3,5 et 3,9, ou enfin une seule moyenne annuelle entre 2,5 et 2,9;
 b) en outre, la moyenne générale ainsi que la moyenne des disciplines principales doivent être au moins
 égales à 4,0;
+c) dans tous les cas la moyenne annuelle minimale de 3,5 est exigée en français et mathématiques.
 silgeneve, 12
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-c) dans tous les cas la moyenne annuelle minimale de 3,5 est exigée en français et mathématiques.
 3 Sauf dans des situations exceptionnelles, il faut un minimum de 2 périodes pour constituer des moyennes
 
 annuelles déterminant la promotion.
@@ -805,7 +805,7 @@ Elèves non promus
 1 Un élève qui ne remplit pas les conditions de promotion peut être admis par dérogation l’année suivante dans
 une section aux niveaux d’attente immédiatement moins élevés dont on considère alors qu'il remplit, en principe,
 les normes d'admission.
-2 L'élève non promu de 9e regroupement 1 ou de 10 e section CT et pour lequel un redoublement ou une entrée
+2 L'élève non promu de 9e regroupement 1 ou de 10e section CT et pour lequel un redoublement ou une entrée
 en classe-atelier ne sont pas pertinents à ce stade peut être admis par dérogation dans une classe de 10 e CT
 ou 11e CT l'année suivante.
 3 La direction fixe les passerelles nécessaires.
@@ -849,13 +849,13 @@ Elèves promus de 11e année
 1 Tout élève qui remplit les conditions de promotion de sa section à la fin de sa dernière année au cycle
 d’orientation a le droit d’accéder directement à une filière certifiante de l’enseignement secondaire II
 correspondant à sa section.
+2 Pour certaines filières professionnelles, la passation de concours d’entrée spécifiques est demandée en sus
+de la promotion ordinaire.
 silgeneve, 13
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-2 Pour certaines filières professionnelles, la passation de concours d’entrée spécifiques est demandée en sus
-
-de la promotion ordinaire.
 3 Un élève peut accéder directement à une filière de formation plus exigeante de l’enseignement secondaire II
+
 que celle à laquelle la promotion ordinaire de sa section donne accès, aux conditions suivantes :
 a) il est promu avec une moyenne générale d'au moins 5,0 et a au plus une seule moyenne annuelle
 insuffisante (à l'exclusion du français et des mathématiques); (5)
@@ -904,21 +904,20 @@ a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des p
 du collège;
 b) et/ou au besoin d'un accompagnement éducatif ou d’un soutien psychologique. Les parents sont informés
 et leur collaboration peut être sollicitée.(8)
-4 La direction du collège peut demander la contribution des services de l’office de l’enfance et de la jeunesse(4),
+4 La direction du collège peut demander la contribution des services de l’office de l’enfance et de la jeunesse (4),
 de l’office médico-pédagogique ou d’autres institutions.
 Art. 63(1) Obligation de suivre les cours
 1 Les élèves sont tenus de suivre tous les cours prévus à leur horaire, sauf dispense accordée par la direction
 du collège.
 2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du
-collège prend les mesures nécessaires pour informer les parents.(8)
-Art. 64(8)
-
-Contrôle de la fréquentation scolaire
+collège prend les mesures nécessaires pour informer les parents. (8)
+Art. 64(8) Contrôle de la fréquentation scolaire
+Les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout
+au long de l'année.
 silgeneve, 14
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-Les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout
-au long de l'année.
+
 Art. 65(8) Absences des élèves
 1 La participation aux cours est obligatoire. Les directions d’établissements et les maîtres, par délégation,
 assurent le contrôle de la fréquentation scolaire.
@@ -971,12 +970,12 @@ c) au conseiller d’Etat chargé du département qui statue, s'il s'agit d'un g
 plusieurs niveaux d'enseignement.
 Art. 67(1) Arrivées tardives
 1 Les élèves sont tenus de se présenter à l'école aux heures fixées à l'horaire.
+2 Une arrivée tardive non motivée ou dont le motif n'est pas reconnu valable peut faire l'objet d'interventions
+pédagogiques et/ou d'une sanction.(1)
 silgeneve, 15
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-2 Une arrivée tardive non motivée ou dont le motif n'est pas reconnu valable peut faire l'objet d'interventions
 
-pédagogiques et/ou d'une sanction.(1)
 Art. 67A(8) Infractions aux dispositions sur la scolarité obligatoire
 En cas d'infraction aux dispositions sur la fréquentation scolaire obligatoire, un rapport d'infraction peut être
 adressé par la direction du collège à la direction générale, compétente pour prononcer les amendes selon
@@ -1008,7 +1007,7 @@ Art. 71(1) Sanctions disciplinaires – Dispositions générales
 à l'école ou à domicile sous la responsabilité des parents.
 2 Les parents sont informés à l'avance de l'exécution de la sanction et du travail attendu de l'élève. (8)
 3 Toute sanction peut, au besoin, être assortie d'un accompagnement éducatif ou d'un soutien psychologique
-de l'élève. Les services de l'office de l’enfance et de la jeunesse (4), l'office médico-pédagogique ou d'autres
+de l'élève. Les services de l'office de l’enfance et de la jeunesse(4), l'office médico-pédagogique ou d'autres
 institutions peuvent être sollicités à cet effet.
 4 Les parents sont informés et leur collaboration peut être sollicitée. (8)
 5 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
@@ -1027,16 +1026,15 @@ en dehors du temps ou de l'année scolaire.
 Art. 74(1) Conseil de discipline
 1 Est de la compétence du conseil de discipline l'exclusion du collège d'une durée dépassant 20 jours scolaires
 d'affilée, et jusqu'à 50 jours scolaires d’affilée au maximum, au cours de la même année scolaire.
+2 Le conseil de discipline est saisi par le secrétaire général du département ou par son représentant, sur
+proposition de la direction générale, au plus tard 10 jours scolaires après la commission des faits ou la prise de
+connaissance de ceux-ci par la direction du collège.(8)
 silgeneve, 16
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-2 Le conseil de discipline est saisi par le secrétaire
-
-général du département ou par son représentant, sur
-proposition de la direction générale, au plus tard 10 jours scolaires après la commission des faits ou la prise de
-connaissance de ceux-ci par la direction du collège.(8)
 3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du
+
 conseil et de remboursement de leurs frais sont fixées par un arrêté du Conseil d'Etat.
 Art. 75(1) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la
@@ -1091,12 +1089,12 @@ règlement du cycle d'orientation 2001, du 10 octobre 2001.
 Modification du 7 février 2018
 4 Les enfants domiciliés hors canton et scolarisés dans l'enseignement obligatoire public genevois pendant
 l'année scolaire 2018-2019 peuvent poursuivre leur scolarisation au sein de celui-ci, pour autant qu'ils
-remplissent, sans interruption, les conditions prévues à l'article 25B.(11)
+remplissent, sans interruption, les conditions prévues à l'article 25B. (11)
+Art. 80(1) Entrée en vigueur
+Le présent règlement entre en vigueur le 30 août 2010.
 silgeneve, 17
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-Art. 80(1) Entrée en vigueur
-Le présent règlement entre en vigueur le 30 août 2010.
 
 RSG
 
@@ -1148,6 +1146,7 @@ n.t. : 25A (note)
 12. n.t. : rectification selon 7C/1, B 2 05
 (2B/1 phr. 1)
 13. n.t. : 22/2, 26/6; a. : 24/3e
+14. n.t. : 14/2, 52
 
 Date
 d'adoption
@@ -1198,7 +1197,9 @@ vigueur
 04.09.2018
 
 26.08.2020
+09.06.2021
 
 02.09.2020
+16.06.2021
 
 silgeneve, 18
