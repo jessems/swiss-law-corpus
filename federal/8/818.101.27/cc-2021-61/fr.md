@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordonnance du 27 janvier 2021 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2021-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210603/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210603-fr-xml.xml"
+version: "2021-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210617/fr/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210617-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures destinées à lutter contre le coronavirus (COVID-
 
 (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)
 
-du 27 janvier 2021 (Etat le 3 juin 2021)
+du 27 janvier 2021 (Etat le 17 juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -255,7 +255,7 @@ La présente ordonnance entre en vigueur le 8 février 2021.
 
 Annexe 1
 
-(art. 2, al. 2, 3, al. 4, 8, al. 1<sup>ter</sup>, et 9*b*, al. 1)
+(art. 2, al. 2, 3, al. 4, 7, al. 4, 8, al. 1<sup>ter</sup>, 9*a,* al. 6, et 9*b*, al. 1)
 
 # Liste des États et zones présentant un risque élevé d’infection[^31]
 
@@ -278,8 +278,6 @@ Colombie
 Costa Rica
 
 Égypte
-
-Estonie
 
 Géorgie
 
