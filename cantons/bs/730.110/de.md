@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2021-06-10"
-source: "https://www.lexfind.ch/tolv/206804/de"
+version: "2021-06-17"
+source: "https://www.lexfind.ch/tolv/222979/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Bau- und Planungsverordnung
 
 1)
 
-Vom 19. Dezember 2000 (Stand 10. Juni 2021)
+Vom 19. Dezember 2000 (Stand 17. Juni 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999 2),
 beschliesst:
@@ -795,6 +795,8 @@ Die Bewilligungsbehörde leitet diese Dokumentation abschliessend an das Tiefbau
 72)
 73)
 
+…
+
 § 36 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 37 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 37 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
@@ -927,7 +929,8 @@ wenn auf andere Weise sichergestellt wird, dass die Einspracheberechtigten auf d
 
 (A.V.5.)c) Einsichtnahme 90)
 § 47 91)
-Die Gesuchsunterlagen können während der Einsprachefrist beim Bauinspektorat 92) eingesehen werden.
+Die Gesuchsunterlagen können während der Einsprachefrist beim Bau- und Verkehrsdepartement
+eingesehen werden. 92)
 1
 
 83)
@@ -950,7 +953,7 @@ Die Gesuchsunterlagen können während der Einsprachefrist beim Bauinspektorat 9
 § 46 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
 § 47 samt Titel in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
 § 47 samt Titel in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 47: Jetzt: Bau- und Gastgewerbeinspektorat.
+Fassung vom 8. Juni 2021, in Kraft seit 17. Juni 2021 (KB 12.06.2021)
 
 13
 
@@ -1462,16 +1465,6 @@ Wird durch die Planauflage eine Planungszone begründet, ist in den Bekanntmachu
 können. 141)
 1
 
-141)
-
-§ 79 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
-
-21
-
-Bau- und Planungsverordnung
-
-730.110
-
 (2.B.)2. Vorprüfung
 § 80
 Vor der Planauflage unterbreiten die Gemeinden Bettingen und Riehen ihre Entwürfe von Zonen-,
@@ -1488,9 +1481,24 @@ Bauinspektorat 143) auf Antrag der planenden Behörden.
 2
 Bei Verfügungen über Grundstücke ausserhalb des Baubewilligungsverfahrens entscheidet das
 Hochbau- und Planungsamt und bei Planungen der Gemeinden der Gemeinderat.
-3
-Ohne Zustimmung zulässig ist die Veräusserung oder Verpfändung von Grundstücken.
 1
+
+141)
+142)
+143)
+
+§ 79 Abs. 2 in der Fassung des RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002).
+§ 80a eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002). 34
+§ 80a Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+
+21
+
+Bau- und Planungsverordnung
+3
+
+730.110
+
+Ohne Zustimmung zulässig ist die Veräusserung oder Verpfändung von Grundstücken.
 
 (2.B.)4. Öffentlichkeit der Pläne
 § 80 b 144)
@@ -1519,22 +1527,6 @@ wenn ein Baubegehren eingereicht wird, das von der vergrösserten zulässigen Ge
 b)
 wenn durch eine Ausnahmebewilligung zusätzliche Geschossflächen zugelassen werden.
 
-142)
-143)
-144)
-145)
-
-§ 80a eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002). 34
-§ 80a Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 80b eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
-
-22
-
-Bau- und Planungsverordnung
-
-730.110
-
 Ist die Mehrnutzung durch einen Nutzungsplan oder Zonenvorschriften zugelassen worden, wird die
 Festsetzung der Mehrwertabgabe aufgeschoben, wenn nicht mehr als 10% der zusätzlich zugelassenen
 Bruttogeschossfläche in Anspruch genommen werden und der dadurch entstehende Bodenmehrwert
@@ -1553,12 +1545,26 @@ Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements kann die Ve
 
 (2.C.I.)4. Zahlungstermin
 § 84
-Die Mehrwertabgabe wird am Tage des Baubeginns fällig.
-Auf den Fälligkeitstermin und die Verzugsfolgen ist in der Festsetzungsverfügung hinzuweisen.
-3
-Ist die Festsetzungsverfügung bei Baubeginn noch nicht rechtskräftig, sind die Pflichtigen zu Vorauszahlungen berechtigt.
 1
 2
+
+Die Mehrwertabgabe wird am Tage des Baubeginns fällig.
+Auf den Fälligkeitstermin und die Verzugsfolgen ist in der Festsetzungsverfügung hinzuweisen.
+
+144)
+145)
+
+§ 80b eingefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+Fassung vom 22. Mai 2018, in Kraft seit 1. Januar 2019 (KB 26.05.2018)
+
+22
+
+Bau- und Planungsverordnung
+
+730.110
+
+Ist die Festsetzungsverfügung bei Baubeginn noch nicht rechtskräftig, sind die Pflichtigen zu Vorauszahlungen berechtigt.
+3
 
 (2.C.I.)5. Bezug
 § 85
@@ -1591,18 +1597,6 @@ Fuss- und Wanderwege ausserhalb der Bauzonen.
 Das Bau- und Verkehrsdepartement legt Rechnung über den Ertrag und die Verwendung der Mehrwertabgaben. Es berichtet in seinen Kreditbegehren für Grünanlagen über die zur Verfügung stehenden zweckgebundenen Mittel.
 2
 
-146)
-147)
-
-§ 85 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-23
-
-Bau- und Planungsverordnung
-
-730.110
-
 (2.C.)II. Minderwertentschädigung (§§ 125f. BPG)
 § 87
 Entschädigungen für Eigentumsbeschränkungen kantonaler Behörden sind beim Bau- und Verkehrsdepartement und für Eigentumsbeschränkungen kommunaler Behörden beim zuständigen Gemeinderat zu beantragen.
@@ -1618,10 +1612,23 @@ der Einwohnergemeinde der Stadt Basel zuständig.
 2
 Das Finanzdepartement ist für den Erwerb von Grundstücken zuständig, die für andere öffentliche
 Bauten und Anlagen des Kantons freigehalten werden müssen.
-3
+1
+
+146)
+147)
+
+§ 85 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 86 Abs. 1 in der Fassung des RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+23
+
+Bau- und Planungsverordnung
+
+730.110
+
 Die Zuständigkeit für den Landerwerb für Bauten und Anlagen der Gemeinden richtet sich nach dem
 Gemeindegesetz.
-1
+3
 
 (2.C.III.)2. Umfang
 (2.C.III.2.)a) Strassen und Wege
@@ -1650,17 +1657,10 @@ Gesuche um Einleitung von Umlegungsverfahren sind an den Regierungsrat oder an d
 Gemeinderat zu richten. Sie sind schriftlich zu begründen.
 2
 Wenn der Regierungsrat oder der Gemeinderat zur Einleitung eines Umlegungsverfahrens verpflichtet werden soll, sind die zur Überprüfung der Berechtigung nötigen Angaben beizubringen.
-1
-
-24
-
-Bau- und Planungsverordnung
-
-730.110
-
+3
 Kostenvorschüsse oder Sicherstellungen sind nach Weisung des Grundbuch- und Vermessungsamtes
 oder der Gemeindeverwaltung zu erbringen.
-3
+1
 
 (2.)2. Festsetzung des Gebietsabgrenzungsplans (§ 130 BPG)
 § 92
@@ -1672,6 +1672,12 @@ BPG) zu kennen.
 3
 Wenn sich die Beteiligten über die für die Zuteilung massgebenden Verkehrswerte nicht einigen können, ordnet die Umlegungskommission die amtliche Ermittlung durch die Bewertungskommission an.
 1
+
+24
+
+Bau- und Planungsverordnung
+
+730.110
 
 (2.)3. Umlegungsbann (§ 131 BPG)
 § 93
@@ -1706,19 +1712,6 @@ Die Vorsteherin oder der Vorsteher des Bau- und Verkehrsdepartements entscheidet
 (2.)3. Kapitel: Erschliessung
 (2.3.)I. Kantonsstrassen (§ 154 BPG)
 § 95
-
-148)
-149)
-
-§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-
-25
-
-Bau- und Planungsverordnung
-
-730.110
-
 Folgende Strassen in den Gemeinden Bettingen und Riehen werden vom Kanton projektiert, gebaut,
 ausgebaut und unterhalten:
 a) 150)
@@ -1728,6 +1721,20 @@ b)
 In Bettingen: Strassenzug Hauptstrasse–Chrischonarain–Hohe Strasse (ohne Abzweigung
 nach St. Chrischona).
 1
+
+148)
+149)
+150)
+
+§ 93 Abs. 2 aufgehoben durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+§ 94a eingefügt durch § 3 Ziff. 74 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+§ 95 lit. a in der Fassung des RRB vom 15. 4. 2014 (wirksam seit 25. 4. 2014). Berichtigung publiziert im KtBl 2014 II 1413.
+
+25
+
+Bau- und Planungsverordnung
+
+730.110
 
 (2.3.)II. Rechtserwerb und Impropriation (§ 158 BPG)
 (2.3.II.)1. Landabtretungsbeschlüsse
@@ -1763,18 +1770,6 @@ Durch Verordnung festgelegte pauschale Beitragssätze sind vor ihrer Anwendung z
 nötigenfalls anzupassen, wenn sich die Berechnungsgrundlagen wesentlich geändert haben. 151)
 1
 
-150)
-151)
-
-§ 95 lit. a in der Fassung des RRB vom 15. 4. 2014 (wirksam seit 25. 4. 2014). Berichtigung publiziert im KtBl 2014 II 1413.
-§ 98 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
-
-26
-
-Bau- und Planungsverordnung
-
-730.110
-
 (2.3.III.1.)b) Verteilung des Ertrags
 § 99
 Wenn die IWB die Kosten der öffentlichen Beleuchtungsanlagen tragen, ist ihnen der darauf entfal lende Anteil am Ertrag der Beiträge gutzuschreiben.
@@ -1782,6 +1777,16 @@ Wenn die IWB die Kosten der öffentlichen Beleuchtungsanlagen tragen, ist ihnen 
 Soweit die Gemeinden Bettingen und Riehen die Kosten von Anlagen der öffentlichen Beleuchtung
 und der Entwässerung von Kantonsstrassen tragen, ist der darauf entfallende Anteil am Ertrag der Beiträge ihnen gutzuschreiben.
 1
+
+151)
+
+§ 98 Abs. 4 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
+
+26
+
+Bau- und Planungsverordnung
+
+730.110
 
 (2.3.III.)2. Zuständigkeit
 § 100
@@ -1827,6 +1832,13 @@ erschwert werden.
 Bei Schneefall oder Glatteisbildung in der Nacht nach 20.00 Uhr muss die Begehbarkeit am folgenden Morgen um 7.30 Uhr gewährleistet sein.
 1
 
+3. Teil: Übergangs- und Schlussbestimmungen
+(3.Teil).I. Übergangsbestimmungen
+(3.I.)1. Stadtbildkommission
+§ 104
+Bis zum Ende der Amtsperiode 1997–2001 führt die Kantonsbaumeisterin oder der Kantonsbaumeister vom Amtes wegen den Vorsitz der Stadtbildkommission.
+1
+
 152)
 
 § 101 Abs. 2 beigefügt durch RRB vom 16. 5. 2006 (wirksam seit 21. 5. 2006).
@@ -1836,13 +1848,6 @@ Bei Schneefall oder Glatteisbildung in der Nacht nach 20.00 Uhr muss die Begehba
 Bau- und Planungsverordnung
 
 730.110
-
-3. Teil: Übergangs- und Schlussbestimmungen
-(3.Teil).I. Übergangsbestimmungen
-(3.I.)1. Stadtbildkommission
-§ 104
-Bis zum Ende der Amtsperiode 1997–2001 führt die Kantonsbaumeisterin oder der Kantonsbaumeister vom Amtes wegen den Vorsitz der Stadtbildkommission.
-1
 
 (3.I.)2. Vorzeitig entrichtete Beiträge (§ 182 BPG)
 § 105
@@ -1877,23 +1882,6 @@ Grünzone zum Gegenstand haben.
 Das Tiefbauamt oder der zuständige Gemeinderat veranlasst die Löschung von Haftungsanmerkungen und Grundlasten für Beiträge, die nicht mehr erhoben werden können.
 3
 
-153)
-154)
-155)
-156)
-
-§ 106: Abs. 4 eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002); da¬durch wurden die bisherigen Abs. 4 und 5 zu Abs. 5 und 6;
-Abs. 6 (bisher Abs. 5) in der Fassung des vorgenannten RRB.
-§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-§ 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
-
-28
-
-Bau- und Planungsverordnung
-
-730.110
-
 (3.Teil)II. Aufgehobene Erlasse
 § 107
 1
@@ -1919,17 +1907,36 @@ Bekanntmachung betreffend Zulassung von Durisol-Mauerwerk vom 31. Dezember 1970.
 Verordnung über Blitzschutzanlagen vom 31. August 1993.
 9.
 Kaminfegerordnung vom 20. Juni 1972.
+
+153)
+154)
+155)
+156)
+
+§ 106: Abs. 4 eingefügt durch RRB vom 16. 4. 2002 (wirksam seit 5. 5. 2002); da¬durch wurden die bisherigen Abs. 4 und 5 zu Abs. 5 und 6;
+Abs. 6 (bisher Abs. 5) in der Fassung des vorgenannten RRB.
+§ 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
+§ 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
+
+28
+
+Bau- und Planungsverordnung
+
 10.
-Verordnung über Hausnummern vom 11. März 1980.
 11.
-Verordnung über die Mehrwertabgaben gemäss § 8a des Hochbautengesetzes vom 9. Januar 1996.
 12.
+13.
+14.
+
+730.110
+
+Verordnung über Hausnummern vom 11. März 1980.
+Verordnung über die Mehrwertabgaben gemäss § 8a des Hochbautengesetzes vom 9. Januar 1996.
 Verordnung betreffend die Entschädigung der Eigentümer von Liegenschaften in der
 Grünzone vom 28. Mai 1963.
-13.
 Verordnung betreffend Aufstellen von Wohnwagen und Autos auf privatem Grund vom
 29. März 1966.
-14.
 Verordnung betreffend den Arbeiterschutz und die Unfallverhütung bei Bauten vom 27.
 Juni 1914
 
@@ -1942,6 +1949,12 @@ Juni 1914
 § 113 162)
 § 114 163)
 § 115 164)
+§ 116 165)
+§ 117 166)
+§ 118 167)
+
+Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam.
+
 157)
 158)
 159)
@@ -1950,6 +1963,9 @@ Juni 1914
 162)
 163)
 164)
+165)
+166)
+167)
 
 § 108 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 § 109 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
@@ -1959,25 +1975,8 @@ Juni 1914
 § 113 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 § 114 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 § 115 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
-
-29
-
-Bau- und Planungsverordnung
-
-730.110
-
-§ 116 165)
-§ 117 166)
-§ 118 167)
-
-Diese Verordnung ist zu publizieren; sie wird am 1. Januar 2001 wirksam.
-
-165)
-166)
-167)
-
 § 116 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 § 117 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 § 118 enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen anderer Erlasse.
 
-30
+29
