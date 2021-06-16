@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/61"
 title: "Ordinance of 27 January 2021 on Measures to Combat the Coronavirus (COVID-19) in International Passenger Transport (COVID-19 Ordinance on International Passenger Transport Measures)"
 lang: "en"
-version: "2021-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210603/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210603-en-xml-1.xml"
+version: "2021-06-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/61/20210617/en/xml/fedlex-data-admin-ch-eli-cc-2021-61-20210617-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance <br>on Measures to Combat <br>the Coronavirus (COVID-19) in <br>Intern
 
 (COVID-19 Ordinance on International Passenger Transport Measures)
 
-of 27 January 2021 (Status as of 3 June 2021)
+of 27 January 2021 (Status as of 17 June 2021)
 
 The Swiss Federal Council,
 
@@ -256,7 +256,7 @@ This Ordinance comes into force on 8 February 2021.
 
 Annex 1
 
-(Art. 2 para. 2, 3 para. 4, 8 para. 1<sup>ter</sup> and 9*b* para. 1)
+(Art. 2 para. 2, 3 para. 4, 7 para. 4, 8 para. 1<sup>ter</sup>, 9*a* para. 6 and 9*b* para. 1)
 
 # List of countries and regions with an increased risk of infection[^31]
 
@@ -279,8 +279,6 @@ Colombia
 Costa Rica
 
 Egypt
-
-Estonia
 
 Georgia
 
