@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210101-it-xml-1.xml"
+version: "2021-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210618/it/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210618-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla parte generale del diritto delle assicurazioni sociali
 
 (LPGA)
 
-del 6 ottobre 2000 (Stato 1° gennaio 2021)
+del 6 ottobre 2000 (Stato 18 giugno 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -783,9 +783,15 @@ Il Consiglio federale è incaricato dell’esecuzione della presente legge. Eman
 
 <sup>2</sup> ...[^74]
 
-###### Art. 83[^75] Disposizione transitoria della modifica del 21 giugno 2019
+###### Art. 82a[^75] Disposizione transitoria della modifica del 21 giugno 2019
 
 Ai ricorsi pendenti dinanzi al tribunale di primo grado al momento dell’entrata in vigore della modifica del 21 giugno 2019 si applica il diritto anteriore.
+
+###### Art. 83 Modifica del diritto vigente
+
+<sup>1</sup> Gli articoli esposti in allegato sono abrogati o modificati.
+
+<sup>2</sup> Prima dell’entrata in vigore della presente legge, l’Assemblea federale può modificare l’allegato, tramite ordinanza, per adattarlo a modifiche apportate ed entrate in vigore nelle leggi in questione dalla promulgazione della presente legge.
 
 ###### Art. 84 Referendum ed entrata in vigore
 
@@ -877,6 +883,6 @@ Allegato
 [^72]: RS 831.10
 [^73]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
 [^74]: Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^75]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^75]: Introdotto dal il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303). Correzione della Commissione di redazione dell’AF del 19 mag. 2021 pubblicata il 18 giu. 2021 (RU 2021 358).
 [^76]: DCF dell’11 set. 2002.
 [^77]: Le mod. possono essere consultate alla RU 2002 3371.
