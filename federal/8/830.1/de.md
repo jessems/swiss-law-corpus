@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)"
 short: "ATSG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210101-de-xml-1.xml"
+version: "2021-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210618/de/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210618-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Allgemeinen Teil <br>des Sozialversicherungsrechts
 
 (ATSG)
 
-vom 6. Oktober 2000 (Stand am 1. Januar 2021)
+vom 6. Oktober 2000 (Stand am 18. Juni 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -783,9 +783,15 @@ Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die Ausführungsbesti
 
 <sup>2</sup> ...[^65]
 
-###### Art. 83[^66] Übergangsbestimmung zur Änderung vom 21. Juni 2019
+###### Art. 82a[^66] Übergangsbestimmung zur Änderung vom 21. Juni 2019
 
 Für im Zeitpunkt des Inkrafttretens der Änderung vom 21. Juni 2019 beim erstinstanzlichen Gericht hängige Beschwerden gilt das bisherige Recht.
+
+###### Art. 83 Änderung bisherigen Rechts
+
+<sup>1</sup> Die im Anhang aufgeführten Artikel werden aufgehoben oder geändert.
+
+<sup>2</sup> Die Bundesversammlung kann vor Inkrafttreten dieses Gesetzes auf dem Verordnungsweg den Anhang ändern, um diesen an Änderungen anzupassen, die in den betroffenen Gesetzen vorgenommen wurden und seit der Verabschiedung dieses Gesetzes in Kraft getreten sind.
 
 ###### Art. 84 Referendum und Inkrafttreten
 
@@ -868,6 +874,6 @@ Anhang
 [^63]: SR 831.10
 [^64]: Eingefügt durch Ziff. I des BG vom 16. März 2018 (Gesetzliche Grundlage für die Überwachung von Versicherten), in Kraft seit 1. Okt. 2019 (AS 2019 2829; BBl 2017 7403 7421).
 [^65]: Aufgehoben durch Ziff. II 38 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^66]: Fassung gemäss Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607).
+[^66]: Eingefügt durch Ziff. I des BG vom 21. Juni 2019, in Kraft seit 1. Jan. 2021 (AS 2020 5137; BBl 2018 1607). Berichtigung der RedK der BVers vom 19. Mai 2021, publiziert am 18. Juni 2021 (AS 2021 358).
 [^67]: BRB vom 11. Sept. 2002
 [^68]: Die Änd. können unter AS 2002 3453 3472 3475 3371 konsultiert werden.

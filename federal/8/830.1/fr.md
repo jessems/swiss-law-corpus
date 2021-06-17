@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA)"
 short: "LPGA"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210101-fr-xml-1.xml"
+version: "2021-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210618/fr/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210618-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la partie générale du droit des assurances sociales
 
 (LPGA)
 
-du 6 octobre 2000 (Etat le 1<sup>er</sup> janvier 2021)
+du 6 octobre 2000 (Etat le 18 juin 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -783,9 +783,15 @@ Le Conseil fédéral est chargé de l’exécution de la présente loi. Il édic
 
 <sup>2</sup> ...[^69]
 
-###### Art. 83[^70] Disposition transitoire de la modification du 21 juin 2019
+###### Art. 82a[^70] Disposition transitoire de la modification du 21 juin 2019
 
 Les recours pendants devant le tribunal de première instance à l’entrée en vigueur de la modification du 21 juin 2019 sont régis par l’ancien droit.
+
+###### Art. 83 Modification du droit en vigueur
+
+<sup>1</sup> Les articles figurant en annexe sont abrogés ou modifiés.
+
+<sup>2</sup> Avant l’entrée en vigueur de la présente loi, l’Assemblée fédérale peut, par voie d’ordonnance, modifier l’annexe afin de l’adapter aux modifications qui auraient été apportées aux lois concernées et qui seraient entrées en vigueur depuis l’adoption de la présente loi.
 
 ###### Art. 84 Référendum et entrée en vigueur
 
@@ -872,6 +878,6 @@ Annexe
 [^67]: RS 831.10
 [^68]: Introduit par le ch. I de la LF du 16 mars 2018 (Base légale pour la surveillance des assurés), en vigueur depuis le 1er oct. 2019 (RO 2019 2829; FF 2017 7003 7021).
 [^69]: Abrogé par le ch. II 38 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^70]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597).
+[^70]: Introduit par le ch. I de la LF du 21 juin 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 5137; FF 2018 1597). Erratum de la CdR de l’Ass.féd. du 19 mai 2021, publiée le 18 juin 2021 (RO 2021 358).
 [^71]: ACF du 11 sept. 2002
 [^72]: Les mod. peuvent être consultées au RO 2002 3371 3453 3472 3475.
