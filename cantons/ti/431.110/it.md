@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206701/it"
+version: "2021-06-18"
+source: "https://www.lexfind.ch/tolv/206887/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
@@ -91,8 +91,8 @@ la spesa per il pranzo fuori casa pari a fr. 2’000.–, ritenuto un tragitto c
 20 minuti;
 le spese di viaggio secondo la modalità più conveniente con i mezzi pubblici, al massimo di fr.
 1’000.– per studi all’estero;
-la tassa scolastica, al massimo di fr. 1’000.– per studi all’estero e per la frequenza di scuole
-private;
+la tassa scolastica, al massimo di fr. 2’000.– per studi all’estero e per la frequenza di scuole
+private;3
 le spese per libri e materiale scolastico pari a fr. 500.– per scuole di grado secondario II e
 formazioni preparatorie e a fr. 1’000.– per studi di grado terziario.
 
@@ -105,7 +105,7 @@ b) la spesa per l’alloggio (importo forfettario) per le unità di riferimento 
 persona è pari al massimale Laps per la persona sola, quello per le unità di riferimento di due
 persone è pari al massimale Laps per due persone, quello per le unità di riferimento di tre o più
 persone è pari al massimale Laps per tre o più persone ritenuti i costi della Regione 2 per le
-persone che vivono in Svizzera e i costi della Regione 3 per le persone che vivono all’estero.3
+persone che vivono in Svizzera e i costi della Regione 3 per le persone che vivono all’estero.4
 2Nel caso di genitori divorziati, separati o mai stati sposati appartenenti a due economie domestiche,
 la quota di cui all’art. 8 cpv. 2 della legge che il genitore che non vive con il richiedente può destinare
 a quest’ultimo corrisponde:
@@ -123,8 +123,8 @@ netti conseguiti con l’attività dipendente è inferiore all’importo forfett
 riconosciute unicamente fino all’ammontare di tale reddito.
 2Le spese per interessi passivi privati ed aziendali sono riconosciute per un importo annuo forfettario
 massimo di fr. 3’000.-.
-3...4
-4…5
+3...5
+4…6
 Calcolo provvisorio
 1Quando non è ancora disponibile una tassazione determinante, il calcolo può essere
 Art. 7
@@ -136,9 +136,10 @@ decesso;
 b) in presenza di persone domiciliate che, al momento dell’inoltro della richiesta, non dispongono
 di alcuna tassazione relativa al periodo fiscale determinante.
 Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
-Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
-4 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
+Lett. modificata dal R 16.6.2021; in vigore dal 18.6.2021 - BU 2021, 193.
+4 Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
 5 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
+6 Cpv. abrogato dal R 10.4.2018, in vigore dal 1.7.2018 - BU 2018, 132.
 2
 3
 
@@ -149,7 +150,7 @@ Lett. modificata dal R 3.3.2021; in vigore dal 1.6.2021 - BU 2021, 84.
 che saranno alla base della decisione definitiva.
 
 Indipendenza economica dai genitori
-Art. 7a6 Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
+Art. 7a7 Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
 netti mensili per 12 mensilità).
 Reddito ipotetico
 Art. 8
@@ -163,9 +164,9 @@ a) vi sono figli in comune;
 b) la convivenza procura gli stessi vantaggi di un matrimonio;
 c) la convivenza dura da almeno sei mesi.
 Capitolo terzo
-Sostegni allo studio7
+Sostegni allo studio8
 Prestiti di studio
-Art. 9a8 In deroga all’art. 16 cpv. 4 della legge, tenuto conto dei costi di formazione riconosciuti,
+Art. 9a9 In deroga all’art. 16 cpv. 4 della legge, tenuto conto dei costi di formazione riconosciuti,
 può essere riconosciuto il prestito di studio per un importo che considera solo metà dell’importo a
 disposizione della famiglia per il finanziamento dell’istruzione dei figli.
 Criteri di calcolo per l’assegno di riqualificazione professionale
@@ -174,13 +175,13 @@ Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio profes
 dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla tassazione
 determinante.
 Capitolo quarto
-Sostegni della formazione professionale9
+Sostegni della formazione professionale10
 Preavvisi vincolanti
 1Per la concessione dell’aiuto sociale speciale di cui all’art. 24 della legge è necessario
 Art. 11
 il preavviso positivo di una commissione composta dai direttori dalla Sezione delle scuole comunali,
 dalla Sezione dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del Dipartimento
-sanità e socialità.10
+sanità e socialità.11
 2Per l’accertamento della necessità di uno studio fuori Cantone per gli sportivi d’élite e i talenti
 artistici è necessario il preavviso positivo del Dipartimento.
 Decisione provvisoria per l’aiuto al perfezionamento professionale
@@ -197,24 +198,22 @@ sua situazione economica.
 mutata situazione finanziaria, oppure qualora il richiedente interrompa la frequenza della
 formazione, oppure ancora non ottenga il certificato finale, la decisione provvisoria potrà essere
 riconsiderata, con l’eventuale revoca dell’aiuto e successiva richiesta di restituzione.
-Minimo vitale per il calcolo dell’aiuto al perfezionamento professionale
 Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-8 Art. introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-9 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-10 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
-6
+9 Art. introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+10 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
+11 Cpv. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463.
 7
+8
 
 3
 
 431.110
+Minimo vitale per il calcolo dell’aiuto al perfezionamento professionale
 Art. 13
-
 Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
 Capitolo quinto
-Aiuti particolari11
-
+Aiuti particolari12
 Richiesta
 Art. 14
 La richiesta di aiuto allo studio è presentata mediante l’apposito formulario dal
@@ -232,7 +231,7 @@ realizzata dal Centro sistemi informativi secondo le indicazioni della Divisione
 3Con l’inoltro della richiesta l’ufficio è autorizzato a consultare i dati fiscali necessari a determinare
 il diritto alla prestazione.
 Capitolo sesto
-Procedura12
+Procedura13
 Commissione
 1È istituita la Commissione sugli aiuti allo studio, composta da 5 membri nominati dal
 Art. 16
@@ -245,7 +244,7 @@ c) assicura per quanto possibile le sinergie tra gli aiuti allo studio pubblici 
 commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato del
 6 maggio 2008.
 Capitolo settimo
-Norme finali e transitorie13
+Norme finali e transitorie14
 Norma abrogativa e transitoria
 Art. 17
 Il regolamento delle borse di studio del 17 aprile 2012 è abrogato. Rimane applicabile
@@ -259,8 +258,8 @@ Pubblicato nel BU 2015, 195.
 
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
 Capitolo modificato dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-13 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
-11
+14 Capitolo introdotto dal R 10.4.2018; in vigore dal 1.7.2018 - BU 2018, 132.
 12
+13
 
 4
