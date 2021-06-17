@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "945.200"
 title: "Legge sull’apertura dei negozi"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/132067/it"
+version: "2021-06-18"
+source: "https://www.lexfind.ch/tolv/206889/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23518"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ DELLA REPUBBLICA E CANTONE TICINO
 –
 –
 
-visto il messaggio 23 marzo 2011 n. 6480 del Consiglio di Stato,
+visto il messaggio 23 marzo 2011 n. 6480 del Consiglio di Stato;
 visti il rapporto 20 maggio 2014/24 febbraio 2015 n. 6480 R1 e il rapporto aggiuntivo 24 febbraio
 2015 n. 6480 R1A della maggioranza della Commissione della gestione e delle finanze,
 decreta:
@@ -65,15 +65,14 @@ Le associazioni dei datori di lavoro, i sindacati del settore della vendita e i 
 tenuti in ogni tempo a fornire al Dipartimento tutte le informazioni necessarie per l’applicazione della
 legge.
 Controllo
-1
-
-945.200
 1Su segnalazione della Commissione consultiva o d’ufficio, il Dipartimento può procedere
 Art. 7
 ai controlli dei negozi sull’osservanza delle disposizioni della legge.
 2L’organismo di controllo trasmette i risultati delle verifiche alla Commissione tripartita in materia di
 libera circolazione delle persone.
+1
 
+945.200
 Capitolo secondo
 Orari di apertura dei negozi nei giorni feriali
 Orario di apertura
@@ -107,15 +106,16 @@ gli stand di vendita e le strutture mobili durante manifestazioni culturali, spo
 inaugurazioni, ricorrenze e anniversari.
 2Quando garantiscono il servizio delle urgenze, le farmacie non soggiacciono ad alcuna limitazione
 degli orari di apertura.
-3Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche è vietata dopo l’orario
-di chiusura di cui all’art. 8, rispettivamente dopo le ore 21.00 il giorno di apertura serale.
+3Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
+dopo l’orario di chiusura di cui all’art. 8, rispettivamente dopo le ore 21.00 il giorno di apertura
+serale.1
 Deroghe dipartimentali
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe agli
 Art. 11
 art. 8 e 9 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
-2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche, di cui all’art. 10 cpv.
-3, a negozi specializzati delle località turistiche.
+2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
+all’art. 10 cpv. 3, a negozi specializzati delle località turistiche.2
 Capitolo terzo
 Domeniche e giorni festivi
 Principio
@@ -124,18 +124,22 @@ I negozi rimangono chiusi la domenica e nei giorni festivi ufficiali definiti da
 cantonale.
 Deroghe di legge
 a) In generale
-
-2
-
-945.200
 1L’apertura tra le ore 10.00 e le ore 18.00 è ammessa in tutto il Cantone e per i negozi di
 Art. 13
 ogni genere nelle feste infrasettimanali non parificate alla domenica (escluso il Primo maggio) e nelle
 domeniche che precedono il Natale, dopo l’Immacolata.
 2L’apertura generalizzata dei negozi può essere concessa per un massimo di tre domeniche all’anno,
 definite annualmente dal Dipartimento.
-
 b) Altre deroghe
+1
+2
+
+2
+
+Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+
+945.200
 1In deroga all’art. 12, durante le domeniche e nei giorni festivi ufficiali i negozi indicati di
 Art. 14
 seguito possono restare aperti tra le ore 06.00 e le ore 22.30:
@@ -163,16 +167,17 @@ b) negozi di piante e fiori;
 c) gallerie d’arte e atelier che vendono opere d’arte.
 3Quando garantiscono il servizio delle urgenze, le farmacie non soggiacciono ad alcuna limitazione
 degli orari di apertura.
-4Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche è vietata dopo le ore
-18.00.
+4Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
+dopo le ore 18.00.3
+
 Deroghe dipartimentali
 a) In generale
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe
 Art. 15
 all’art. 12 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
-2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche, di cui all’art. 14 cpv.
-4, a negozi specializzati delle località turistiche.
+2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
+all’art. 14 cpv. 4, a negozi specializzati delle località turistiche.4
 b) Per ragioni economiche
 1Previa autorizzazione del Dipartimento, i negozi delle categorie elencate al cpv. 2, situati
 Art. 16
@@ -187,9 +192,6 @@ turismo internazionale e la cui cifra d’affari, comprensiva della cifra d’af
 negozi situati in tali centri, è generata principalmente dalla medesima clientela, possono restare aperti
 la domenica e i giorni festivi tra le ore 11.00 e le ore 19.00.
 Capitolo quarto
-3
-
-945.200
 Sanzioni e rimedi giuridici
 Sanzioni penali
 1Chi contravviene alle disposizioni della presente legge è punibile con una multa fino a
@@ -198,6 +200,14 @@ Art. 17
 2La multa è pronunciata dal Dipartimento, secondo le norme della legge di procedura per le
 contravvenzioni.
 Sanzioni amministrative
+3
+4
+
+Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+3
+
+945.200
 Art. 18
 Indipendentemente dalle sanzioni penali previste all’art. 17, il Dipartimento può, d’ufficio o
 su segnalazione, sospendere fino a 12 mesi, o in casi gravi revocare l’autorizzazione di deroga ad
@@ -232,11 +242,10 @@ di obbligatorietà generale da parte del Consiglio di Stato. L’Ufficio cantona
 incaricato di attivarsi per favorire la stipulazione del CCL.
 2Trascorsi i termini per l’esercizio del diritto di referendum, e realizzati i presupposti di cui al cpv. 1, il
 Consiglio di Stato ordinerà la pubblicazione della presente legge nel Bollettino ufficiale delle leggi e
-degli atti esecutivi, fissandone la data d’entrata in vigore.1
-
+degli atti esecutivi, fissandone la data d’entrata in vigore.5
 Pubblicata nel BU 2019, 401.
 
-1
+5
 
 4
 
