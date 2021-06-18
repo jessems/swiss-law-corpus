@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "910.114"
 title: "Ausführungsbestimmungen zur Finanzierung von Covid-19-Härtefallmassnahmen für Unternehmen"
 lang: "de"
-version: "2021-05-27"
-source: "https://www.lexfind.ch/tolv/206616/de"
+version: "2021-06-19"
+source: "https://www.lexfind.ch/tolv/208578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33309"
 format: "pdf"
 ---
@@ -13,32 +13,16 @@ format: "pdf"
 Ausführungsbestimmungen
 zur Finanzierung von Covid-19Härtefallmassnahmen für Unternehmen
 (AB Covid-19-Härtefallmassnahmen)
-vom 19. Januar 2021 (Stand 27. Mai 2021)
+vom 19. Januar 2021 (Stand 19. Juni 2021)
 Der Regierungsrat des Kantons Obwalden,
 in Ausführung von Artikel 12 des Bundesgesetzes über die gesetzlichen
 Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie vom 25. September 2020 (Covid-19-Gesetz) 1), der Verordnung über Härtefallmassnahmen für Unternehmen im Zusammenhang
 mit der Covid-19-Epidemie vom 25. November 2020 (Covid-19-Härtefallverordnung)2) und Artikel 3 und 5 des Gesetzes über die regionale
 Wirtschaftspolitik vom 25. November 19993),
-gestützt auf Artikel 1 Absatz 1 Buchstabe d der Verordnung über die re gionale Wirtschaftspolitik vom 29. November 2007 4) und Artikel 11 Absatz
+gestützt auf Artikel 1 Absatz 1 Buchstabe d der Verordnung über die regionale Wirtschaftspolitik vom 29. November 2007 4) und Artikel 11 Absatz
 3 des Gesetzes über die Entlöhnung und Entschädigung von Behörden
 und Kommissionen vom 3. September 1999 (Behördengesetz) 5), *
 beschliesst:
-
-1)
-2)
-3)
-4)
-5)
-
-SR 818.102
-SR 951.262
-GDB 910.1
-GDB 910.11
-GDB 130.4
-
-OGS 2021, 8
-
-910.114
 1. Allgemeines
 Art. 1
 
@@ -49,6 +33,24 @@ Zweck
 Diese Ausführungsbestimmungen regeln die Unterstützung von Unternehmen im Kanton Obwalden im Sinne von Art. 12 des Covid-19-Gesetzes6), welche aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den
 Folgen der Covid-19-Epidemie besonders betroffen sind und Härtefälle
 darstellen.
+
+1)
+2)
+3)
+4)
+5)
+6)
+
+SR 818.102
+SR 951.262
+GDB 910.1
+GDB 910.11
+GDB 130.4
+SR 818.102
+
+OGS 2021, 8
+
+910.114
 2
 
 Die Ausführungsbestimmungen regeln zudem die Abweichungen von
@@ -92,26 +94,25 @@ Für den Zeitpunkt der Gründung des Unternehmens gelten die Bestimmungen von Ar
 
 Im Jahr 2018 und 2019 muss das Unternehmen einen durchschnittlichen
 Jahresumsatz von mindestens 50 000 Franken erzielt haben. *
-6)
-7)
-
-2
-
-SR 818.102
-SR 951.262
-
-910.114
 Art. 4
+1
 
 Anspruchsvoraussetzungen
-
-1
 
 Unternehmen sind nur unterstützungsberechtigt, wenn:
 a.
 sie im Kanton Obwalden ihren Sitz haben;
 b. * sie in der Schweiz eine operative Geschäftstätigkeit ausüben, eigene Geschäftsräumlichkeiten nutzen oder eigenes Personal beschäftigen;
+
+7)
+
+2
+
+SR 951.262
+
+910.114
 c.
+
 sie eine Kontobeziehung bei einer Schweizer Bank gemäss Bundesgesetz über die Banken und Sparkassen8) unterhalten;
 d.
 sie profitabel und überlebensfähig im Sinn von Art. 4 der Covid-19Härtefallverordnung sind und am 15. März 2020 keine Betreibungen
@@ -140,13 +141,6 @@ beziehungsweise Aktionärinnen und Aktionäre wird bei der Prüfung der
 Vermögens- und Kapitalsituation, insbesondere bei der Feststellung, ob
 die nötigen Massnahmen zum Schutz der Liquidität und der Kapitalbasis
 des Unternehmens ergriffen worden sind, angemessen berücksichtigt.
-
-8)
-
-SR 952.0
-3
-
-910.114
 5
 
 Die Unternehmen haben zudem im Gesuchsformular allfällig gewährte
@@ -156,6 +150,13 @@ bei der Berechnung des Umsatzrückgangs nach Art. 7 dieser Ausführungsbestimmun
 
 Das Unternehmen bestätigt, dass aus dem Umsatzrückgang ein Anteil
 an ungedeckten Fixkosten im Sinne von Art. 5a der Covid-19-Härtefallverordnung resultiert. *
+
+8)
+
+SR 952.0
+3
+
+910.114
 Art. 5
 
 Vermögens- und Kapitalsituation
@@ -184,29 +185,29 @@ dem Gesamtbild der tatsächlichen Verhältnisse durch Stimmenmehrheit
 oder auf andere Weise unter einheitlicher Leitung zusammengefasst sind,
 sind gesamthaft zu beurteilen.
 Art. 6
-1
 
 Doppelsubventionierungsverbot
 
+1
+
 Das Unternehmen darf keinen Anspruch auf branchenspezifische Covid19-Finanzhilfen des Bundes in den Bereichen Kultur, Sport, öffentlicher
 Verkehr oder Medien haben.
-
-4
-
-910.114
 2
 
 Sofern die Tätigkeiten eines Unternehmens klar abgegrenzt werden können und es keine Überlappungen gibt, dürfen gemäss Art. 12 Abs. 2ter
 des Covid-19-Gesetzes verschiedene Arten von finanziellen Beihilfen
 gewährt werden. *
 Art. 7
+1
 
 Umsatzrückgang
 
-1
-
 Das Unternehmen muss belegen, dass sein Jahresumsatz 2020 und
 2021 aufgrund der behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie dem Umsatzrückgang gemäss Art. 5 der Covid-Härtefallverordnung entspricht.
+
+4
+
+910.114
 2
 
 Für Unternehmen, die zwischen dem 31. Dezember 2017 und dem 29.
@@ -234,17 +235,22 @@ Kantons, und zwei Drittel à-fonds-perdu-Beiträgen gewährt. *
 2a
 
 In Abweichung von Art. 8d Abs. 2 der Covid-19-Härtefallverordnung belaufen sich die kombinierten Hilfen auf höchstens 25 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019 sowie höchstens 1,2 Millionen Franken pro Unternehmen. *
+2a1
+
+Wenn der Umsatz des Unternehmens im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 um mehr als 70 Prozent zurückgegangen ist, kommt Art. 8a Abs. 2 der Covid-19-Härtefallverordnung
+sinngemäss zur Anwendung. In Abweichung von Art. 8d Abs. 3 der Covid19-Härtefallverordnung belaufen sich die kombinierten Hilfen auf höchstens 30 Prozent des durchschnittlichen Jahresumsatzes 2018 und 2019
+sowie höchstens auf 1,5 Millionen Franken pro Unternehmen. *
 2b
 
 Bei Unternehmen mit einem Jahresumsatz über fünf Millionen Franken
 richten sich die Härtefallmassnahmen nach Bundesrecht. *
-5
-
-910.114
 3
 
 …*
 
+5
+
+910.114
 Art. 9
 
 Abgesicherte rückzahlbare Darlehen
@@ -305,6 +311,10 @@ am 12. März 2021 elektronisch beim Kanton einzureichen.
 Gesuche mit Eingang nach dem 12. März 2021 werden beurteilt, sofern
 nach dem Entscheid über die Gesuche gemäss Absatz 1 noch Mittel für
 Härtefallmassnahmen vorhanden sind.
+3
+
+Der Kanton öffnet ein zweites Zeitfenster für die Gesuchseinreichung
+vom 5. Mai 2021 bis zum 19. Mai 2021. *
 9)
 
 6
@@ -312,10 +322,6 @@ Härtefallmassnahmen vorhanden sind.
 SR 220
 
 910.114
-3
-
-Der Kanton öffnet ein zweites Zeitfenster für die Gesuchseinreichung
-vom 5. Mai 2021 bis zum 19. Mai 2021. *
 4
 
 Unternehmen, die im Zeitraum vom 1. Februar 2021 bis 12. März 2021
@@ -364,13 +370,14 @@ c.
 am 15. März 2020 keine Betreibungsverfahren für Steuerschulden
 gegenüber Bund, Kantonen oder Gemeinden oder für Sozialversicherungsbeiträge bestanden bzw. keine Verlustscheine aus solchen
 Verfahren vorhanden sind;
+d.
+alle Angaben im eingereichten Formular wahr und vollständig sind;
+
 7
 
 910.114
-d.
 e.
 
-alle Angaben im eingereichten Formular wahr und vollständig sind;
 die zuständigen kantonalen Amtsstellen, von diesen beigezogene
 Dritte sowie die im Gesuchformular oder in den Beilagen aufgeführten Banken von den Geheimhaltungsvorschriften, insbesondere vom
 Bankkunden-, Steuer- und Amtsgeheimnis entbunden sind, soweit
@@ -386,8 +393,8 @@ Für Unternehmen, die in den Jahren 2018 und 2019 einen durchschnittlichen Jahre
 gemäss Bundesrecht einzuhalten. *
 5
 
-Während der Prüfung der Unterlagen können die kantonalen Amtsstellen
-oder die von diesen beigezogenen Dritten weitere Unterlagen oder Angaben verlangen, die zur Prüfung des Gesuchs notwendig sind.
+Während der Prüfung der Unterlagen können die kantonalen Amtsstellen oder die von diesen beigezogenen Dritten weitere Unterlagen oder
+Angaben verlangen, die zur Prüfung des Gesuchs notwendig sind.
 Art. 15
 
 Minimaler Finanzbedarf
@@ -408,8 +415,8 @@ der Unterlagen vor.
 Auf unvollständige Gesuche wird nicht eingetreten. Sie werden zurückgewiesen und sind vollständig neu einzureichen.
 3
 
-Das Volkswirtschaftsdepartement leitet die vollständigen Gesuche an die
-Obwaldner Kantonalbank bzw. die Hausbank zur detaillierten Prüfung
+Das Volkswirtschaftsdepartement leitet die vollständigen Gesuche an
+die Obwaldner Kantonalbank bzw. die Hausbank zur detaillierten Prüfung
 weiter.
 4
 
@@ -418,15 +425,15 @@ und die Voraussetzungen zur Gewährung von Härtefallmassnahmen. Sie
 plausibilisieren die eingereichten Unterlagen insbesondere:
 a.
 auf die Einhaltung der Bundes- und kantonalen Vorgaben;
+b.
+auf die Ausschöpfung der Selbsthilfemassnahmen;
 8
 
 910.114
-b.
 c.
 d.
 e.
 
-auf die Ausschöpfung der Selbsthilfemassnahmen;
 auf die Kostenstruktur;
 auf die Verschuldungskapazität und den
 minimalen Finanzbedarf gemäss Art. 15 dieser Ausführungsbestimmungen.
@@ -472,6 +479,7 @@ c. * Die Höhe der Finanzhilfen im Rahmen der Härtefallmassnahmen orientiert si
 4
 
 Auf die Gewährung von Unterstützung im Rahmen der Härtefallmassnahmen besteht kein Rechtsanspruch.
+
 9
 
 910.114
@@ -695,7 +703,9 @@ geändert durch:
 - Nachtrag vom 27. April 2021, mit Ausnahme der Änderung von Art. 26
 rückwirkend in Kraft seit 28. Januar 2021, Änderung von Art. 26 in Kraft
 seit 1. Mai 2021 (OGS 2021, 17),
-- Nachtrag vom 25. Mai 2021, in Kraft seit 27. Mai 2021 (OGS 2021, 19)
+- Nachtrag vom 25. Mai 2021, in Kraft seit 27. Mai 2021 (OGS 2021, 19),
+- Nachtrag vom 30. August 2021, in Kraft seit 19. Juni 2021 (OGS 2021,
+29)
 Aus technischen Gründen können die ursprüngliche Fassung vom 19. Januar 2021 und die Fassung gemäss Nachtrag vom 2. Februar 2021 nicht
 in der GDB aufgerufen werden. Die ursprüngliche Fassung vom 19. Januar 2021 ist in der Chronologischen Sammlung OGS 2021, 8 und die Änderungen gemäss dem Nachtrag vom 2. Februar 2021 unter OGS 2021,
 11 abrufbar.
@@ -823,6 +833,7 @@ OGS 2021, 17
 25.05.2021
 25.05.2021
 25.05.2021
+30.08.2021
 
 28.01.2021
 28.01.2021
@@ -832,6 +843,7 @@ OGS 2021, 17
 27.05.2021
 27.05.2021
 27.05.2021
+19.06.2021
 
 Erlass
 Art. 4 Abs. 1, e.
@@ -866,6 +878,7 @@ Art. 17 Abs. 5
 Art. 17 Abs. 6
 Art. 17 Abs. 7
 Art. 17 Abs. 8
+Art. 8 Abs. 2a1
 
 geändert
 geändert
@@ -875,6 +888,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 OGS 2021, 17
 OGS 2021, 17
@@ -884,6 +898,7 @@ OGS 2021, 19
 OGS 2021, 19
 OGS 2021, 19
 OGS 2021, 19
+OGS 2021, 29
 
 15
 
@@ -913,6 +928,7 @@ Art. 7 Abs. 2a
 Art. 8 Abs. 2
 Art. 8 Abs. 2a
 Art. 8 Abs. 2a
+Art. 8 Abs. 2a1
 Art. 8 Abs. 2b
 Art. 8 Abs. 3
 Art. 9 Abs. 2
@@ -947,6 +963,7 @@ Art. 26 Abs. 1
 02.02.2021
 02.02.2021
 27.04.2021
+30.08.2021
 27.04.2021
 27.04.2021
 02.02.2021
@@ -969,6 +986,7 @@ Art. 26 Abs. 1
 28.01.2021
 28.01.2021
 28.01.2021
+19.06.2021
 28.01.2021
 28.01.2021
 28.01.2021
@@ -992,6 +1010,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1013,6 +1032,7 @@ OGS 2021, 17
 OGS 2021, 11
 OGS 2021, 11
 OGS 2021, 17
+OGS 2021, 29
 OGS 2021, 17
 OGS 2021, 17
 OGS 2021, 11
