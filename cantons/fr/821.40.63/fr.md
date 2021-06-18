@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2021-05-14"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6827/show_as_json"
+version: "2021-06-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6874/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMECR COVID-19)
 
-du 16.11.2020 (version entrée en vigueur le 14.05.2021)
+du 16.11.2020 (version entrée en vigueur le 19.06.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -303,6 +303,8 @@ Arrête:
 <sup>1a</sup> …
 
 <sup>1b</sup> Quelles que soient la forme de l'aide et sa procédure d'octroi, le montant total ne peut en principe pas dépasser au final la perte financière réelle documentée (à savoir la perte équivalant au résultat net avant impôts et amortissements) pour la période correspondant à l'aide.
+
+<sup>1c</sup> Le plafond de l'alinéa 1 peut être relevé à 30 % si le chiffre d'affaires de la demanderesse a reculé de plus de 70 % par rapport au chiffre d'affaires moyen des exercices 2018 et 2019, mais au maximum à 1,5 million de francs par entreprise pour l'entier de la période au sens de l'article 16.
 
 <sup>2</sup> Il peut être décidé et versé en plusieurs étapes.
 
@@ -718,6 +720,7 @@ Arrête:
 | 04.05.2021 | Art. 21 al. 5 | introduit | 14.05.2021 | 2021_049 |
 | 04.05.2021 | Art. 24 al. 2 | modifié | 14.05.2021 | 2021_049 |
 | 04.05.2021 | Art. 24b | introduit | 14.05.2021 | 2021_049 |
+| 28.06.2021 | Art. 15 al. 1c | introduit | 19.06.2021 | 2021_074 |
 
 # Tableau des modifications – Par article
 
@@ -845,6 +848,7 @@ Arrête:
 | Art. 15 al. 1b | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 15 al. 1b | modifié | 16.03.2021 | 05.03.2021 | 2021_037 |
 | Art. 15 al. 1b | modifié | 04.05.2021 | 14.05.2021 | 2021_049 |
+| Art. 15 al. 1c | introduit | 28.06.2021 | 19.06.2021 | 2021_074 |
 | Art. 15 al. 2 | introduit | 01.12.2020 | 01.12.2020 | 2020_170 |
 | Art. 16 al. 1 | modifié | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 16 al. 2 | introduit | 08.02.2021 | 12.02.2021 | 2021_015 |

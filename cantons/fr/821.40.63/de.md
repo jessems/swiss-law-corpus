@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "de"
-version: "2021-05-14"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6827/show_as_json"
+version: "2021-06-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6874/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des 
 
 (WMHV-COVID-19)
 
-vom 16.11.2020 (Fassung in Kraft getreten am 14.05.2021)
+vom 16.11.2020 (Fassung in Kraft getreten am 19.06.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -301,6 +301,8 @@ beschliesst:
 <sup>1a</sup> …
 
 <sup>1b</sup> Der Beitrag darf unabhängig von seiner Form und vom angewendeten Verfahren grundsätzlich den im Beitragszeitraum nachgewiesenen finanziellen Verlust (d. h. den Betriebsverlust, der dem Nettoergebnis vor Steuern und Abschreibungen entspricht) nicht übersteigen.
+
+<sup>1c</sup> Ist der Umsatz des Unternehmens im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 um mehr als 70 % zurückgegangen, so kann der Höchstbetrag nach Absatz 1 auf 30 %, höchstens jedoch auf 1,5 Millionen Franken pro Unternehmen für die gesamte Dauer gemäss Artikel 16 angehoben werden.
 
 <sup>2</sup> Er kann in mehreren Etappen zugesichert und ausgezahlt werden.
 
@@ -716,6 +718,7 @@ beschliesst:
 | 04.05.2021 | Art. 21 Abs. 5 | eingefügt | 14.05.2021 | 2021_049 |
 | 04.05.2021 | Art. 24 Abs. 2 | geändert | 14.05.2021 | 2021_049 |
 | 04.05.2021 | Art. 24b | eingefügt | 14.05.2021 | 2021_049 |
+| 28.06.2021 | Art. 15 Abs. 1c | eingefügt | 19.06.2021 | 2021_074 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -843,6 +846,7 @@ beschliesst:
 | Art. 15 Abs. 1b | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 15 Abs. 1b | geändert | 16.03.2021 | 05.03.2021 | 2021_037 |
 | Art. 15 Abs. 1b | geändert | 04.05.2021 | 14.05.2021 | 2021_049 |
+| Art. 15 Abs. 1c | eingefügt | 28.06.2021 | 19.06.2021 | 2021_074 |
 | Art. 15 Abs. 2 | eingefügt | 01.12.2020 | 01.12.2020 | 2020_170 |
 | Art. 16 Abs. 1 | geändert | 08.02.2021 | 12.02.2021 | 2021_015 |
 | Art. 16 Abs. 2 | eingefügt | 08.02.2021 | 12.02.2021 | 2021_015 |
