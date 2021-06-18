@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2021-05-19"
-source: "https://www.lexfind.ch/tolv/206542/de"
+version: "2021-06-19"
+source: "https://www.lexfind.ch/tolv/206879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "pdf"
 ---
@@ -14,30 +14,13 @@ Verordnung
 über Härtefallmassnahmen für Luzerner
 Unternehmen im Zusammenhang mit der Covid-19Epidemie *
 (Kantonale Härtefallverordnung Covid-19)
-vom 9. Dezember 2020 (Stand 19. Mai 2021)
+vom 9. Dezember 2020 (Stand 19. Juni 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 12 Absatz 1 des Covid-19-Gesetzes vom 25. September 2020 1, Artikel 12 Absatz 1 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 20202 und § 9 Absatz 1a des
 Gesetzes über die Wirtschaftsförderung und die Regionalpolitik vom 19. November
 20013,
 beschliesst:
-
-1
-2
-3
-
-*
-
-SR 818.102
-SR 951.262
-SRL Nr. 900
-Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
-
-G 2020-097
-
-2
-
-Nr. 900b
 
 1 Allgemeines
 § 1
@@ -47,6 +30,25 @@ Diese Verordnung regelt die Unterstützung von Unternehmen im Kanton Luzern im
 Sinn von Artikel 12 des Covid-19-Gesetzes vom 25. September 20204, welche aufgrund
 der Natur ihrer wirtschaftlichen Tätigkeit von den Folgen der Covid-19-Epidemie besonders betroffen sind und Härtefälle darstellen.
 1
+
+1
+2
+3
+4
+
+*
+
+SR 818.102
+SR 951.262
+SRL Nr. 900
+SR 818.102
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2020-097
+
+2
+
+Nr. 900b
 
 § 2
 
@@ -78,28 +80,32 @@ von Garantien und nicht rückzahlbaren Beiträgen. *
 
 Beitragsberechnung
 Der nicht rückzahlbare Beitrag an ein Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken berechnet sich wie folgt:
-a
-soweit es sich um ein Unternehmen handelt, das aufgrund von Massnahmen des
+a * soweit es sich um ein Unternehmen handelt, das aufgrund von Massnahmen des
 Bundes oder des Kantons zur Eindämmung der Covid-19-Epidemie seinen Betrieb
 zwischen dem 1. November 2020 und dem 30. Juni 2021 für insgesamt mindestens 40 Tage schliessen musste (behördlich geschlossenes Unternehmen):
-pauschaler Fixkostenanteil, berechnet auf die Dauer der behördlichen Schliessung;
-der pauschale Fixkostenanteil entspricht dabei dem für ungedeckte Fixkosten festgesetzten Prozentsatz der branchenweiten durchschnittlichen Fixkosten vom
-Jahresumsatz,
-b
-für die übrigen Unternehmen: nach der Berechnung für Unternehmen mit einem
-Jahresumsatz über 5 Millionen Franken gemäss Artikel 8b der Covid-19-Härtefallverordnung.
+pauschaler Fixkostenanteil, berechnet auf die Dauer der behördlichen Schliessung
+bis maximal Ende April 2021; der pauschale Fixkostenanteil entspricht dabei dem
+für ungedeckte Fixkosten festgesetzten Prozentsatz der branchenweiten durchschnittlichen Fixkosten vom Jahresumsatz,
+b * für die übrigen Unternehmen sowie für behördlich geschlossene Unternehmen für
+die Monate Mai und Juni 2021: nach der Berechnung für Unternehmen mit einem
+Jahresumsatz über 5 Millionen Franken gemäss Artikel 8b der Covid-19-Härtefallverordnung,
+c. * hat ein behördlich geschlossenes Unternehmen bereits einen Beitrag gemäss Absatz 1a erhalten, wird ihm ein allfälliger Differenzbetrag zum Beitrag gemäss Absatz 1b ausbezahlt. Ist der Betrag gemäss Absatz 1b kleiner als derjenige nach Absatz 1a, erfolgt keine Rückforderung.
 1
 
-4
 5
 
-SR 818.102
 SR 951.262
 
 Nr. 900b
 
 3
 
+1bis
+
+Behördlich geschlossene Unternehmen des Detailhandels mit einem Jahresumsatz bis
+5 Millionen Franken, bei denen umfangreiche Nachholeffekte möglich sind, und bei denen der Jahresumsatz 2020 zuzüglich des nach § 3a Absatz 1a berechneten Beitrages höher ausfällt als der durchschnittliche Jahresumsatz der Jahre 2018 und 2019, werden einer eingehenden Prüfung unterzogen. Weisen diese Unternehmen in der Jahresrechnung
+2020 einen Gewinn aus, besteht für die Schliessungsmonate im Jahr 2020 kein Anspruch
+auf Härtefallhilfen. *
 2
 
 Soweit die ungedeckten Fixkosten die jeweilige Höchstgrenze für nicht rückzahlbare
@@ -121,7 +127,15 @@ bis 5 Millionen Franken
 Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken, die im Jahr der Ausrichtung eines nicht rückzahlbaren Beitrags einen steuerbaren Jahresgewinn nach den
 §§ 71–80 des Steuergesetzes vom 22. November 19996 erzielen, leiten diesen an das Finanzdepartement weiter; dies aber höchstens im Umfang des erhaltenen Beitrags. Die
 Berechnung der bedingten Gewinnbeteiligung erfolgt sinngemäss nach Artikel 8e der
-Covid-19-Härtefallverordnung.
+Covid-19-Härtefallverordnung. Ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Gewinn ist dem steuerbaren Jahresgewinn 2021 hinzuzurechnen. *
+
+6
+
+SRL Nr. 620
+
+4
+
+Nr. 900b
 
 2 Anforderungen an die Unternehmen
 § 4
@@ -138,15 +152,7 @@ wurden, sowie Eigenleistungen der privaten Eignerinnen und Eigner und von Invest
 
 § 5*
 
-6
-
-SRL Nr. 620
-
 …
-
-4
-
-Nr. 900b
 
 3 Verfahren
 § 6
@@ -182,6 +188,10 @@ Schliessungen bis Ende April 2021 ohne erneute Gesuchseinreichung automatisch be
 
 Die Härtefallgesuche müssen bis spätestens am 1. Dezember 2021 eingereicht werden.
 
+Nr. 900b
+
+5
+
 § 7
 1
 
@@ -206,14 +216,7 @@ d. * …
 e.
 durchschnittlicher Jahresumsatz 2018 und 2019 unter dem durch das Bundesrecht
 festgesetzten Betrag,
-
-Nr. 900b
-
-5
-
-f. *
-
-am 15. März 2020 laufendes Betreibungsverfahren für Sozialversicherungsbeiträge, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte
+f. * am 15. März 2020 laufendes Betreibungsverfahren für Sozialversicherungsbeiträge, es sei denn, zum Zeitpunkt der Einreichung des Gesuchs liegt eine vereinbarte
 Zahlungsplanung vor oder das Verfahren ist durch Zahlung abgeschlossen,
 g. * Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration,
 h. * am 15. März 2020 laufendes Betreibungsverfahren oder Verlustscheine für Steuerschulden gegenüber Bund, Kantonen oder Gemeinden, es sei denn, zum Zeitpunkt
@@ -239,8 +242,11 @@ Die Luzerner Kantonalbank übermittelt die vollständigen Gesuchsunterlagen eine
 2
 
 Bei der fachlichen Prüfung werden die eingereichten Unterlagen insbesondere hinsichtlich der Vorgaben plausibilisiert und der Umsatzrückgang nachgerechnet beziehungsweise der Beitrag berechnet. *
+
+6
 3
 
+Nr. 900b
 …*
 
 3bis
@@ -253,17 +259,13 @@ Das externe Wirtschaftsprüfungsunternehmen übermittelt die geprüften Härtefa
 
 § 9
 1
-2
 
 Entscheid
 Der Regierungsrat setzt für den Entscheid über die Gesuche eine Expertengruppe ein. *
 
+2
+
 Die Expertengruppe besteht aus je einem unabhängigen Vertreter oder einer unabhängigen Vertreterin aus der Wirtschaft und aus der Treuhandbranche, einem Vertreter oder einer Vertreterin einer gemeinnützigen Organisation, einem unabhängigen externen Juristen oder einer unabhängigen externen Juristin, Vertreterinnen und Vertretern der Dienststellen Raum und Wirtschaft sowie Steuern, der Wirtschaftsförderung, des Sozialversicherungszentrums und des Finanzdepartementes. Das externe Wirtschaftsprüfungsunternehmen hat als Beisitzerin beratende Funktion.
-
-6
-
-Nr. 900b
-
 3
 
 Die Expertengruppe entscheidet gestützt auf den Antrag des externen Wirtschaftsprüfungsunternehmens frei.
@@ -297,6 +299,14 @@ Das Finanzdepartement kann den Zinssatz nach Absatz 2 jährlich per 31. März an
 auf die Covid-19-Solidarbürgschaftsverordnung vom 25. März 20207 gewährten Krediten. Es hört dabei die Luzerner Kantonalbank an. Das Zinsanpassungsrecht ist in die
 Verträge aufzunehmen.
 
+7
+
+SR 951.261
+
+Nr. 900b
+
+7
+
 § 11
 
 Kreditsicherungsvertrag
@@ -320,14 +330,6 @@ Damit die Angaben für die Kreditgewährung und für die Kreditsicherungsgaranti
 
 Zur Erfüllung der Aufgaben nach dieser Verordnung können die Luzerner Kantonalbank, das externe Wirtschaftsprüfungsunternehmen, die zuständigen kantonalen Stellen
 und die Expertengruppe die notwendigen Daten untereinander austauschen. Das gesuchstellende Unternehmen hat diesem Datenaustausch zuzustimmen.
-7
-
-SR 951.261
-
-Nr. 900b
-
-7
-
 3
 
 Im Übrigen gilt Artikel 12a des Covid-19-Gesetzes und Artikel 9 der Covid-19-Härtefallverordnung.
@@ -354,6 +356,10 @@ Die durch den Kanton abgesicherten Kredite werden von der Luzerner Kantonalbank
 bewirtschaftet.
 1
 
+8
+
+Nr. 900b
+
 2
 
 Die Luzerner Kantonalbank informiert die Dienststelle Raum und Wirtschaft mindestens halbjährlich über Amortisations- und Zinszahlungsrückstände bei den gesicherten
@@ -373,10 +379,6 @@ Entscheide, die gestützt auf diese Verordnung ergehen, können mit Verwaltungsg
 § 16
 
 Strafbestimmung
-
-8
-
-Nr. 900b
 
 Gestützt auf § 36 des Staatsbeitragsgesetzes8 wird mit Busse bis zu 20 000 Franken bestraft,
 a.
@@ -411,6 +413,18 @@ Der Vollzug dieser Verordnung obliegt dem Finanzdepartement und der Dienststelle
 Raum und Wirtschaft.
 1
 
+8
+9
+10
+
+SRL Nr. 601
+SRL Nr. 52
+SRL Nr. 73a
+
+Nr. 900b
+
+9
+
 § 18a *
 
 Übergangsbestimmung der Änderung vom 12. März 2021
@@ -428,6 +442,17 @@ Die Gewinnbeteiligung gemäss § 3b gilt für Unternehmen, denen ab dem 21. Apri
 
 Die Änderung von § 7 Absatz 3b, f und h vom 20. April 2021 ist auf alle hängigen Gesuche anwendbar.
 
+§ 18c *
+1
+
+Übergangsbestimmung der Änderung vom 18. Juni 2021
+§ 3a Absatz 1bis vom 18. Juni 2021 ist auf alle hängigen Gesuche anwendbar.
+
+2
+
+Die Änderung von § 3b Absatz 1 vom 18. Juni 2021 gilt für Unternehmen, denen ab
+dem 19. Juni 2021 Härtefallhilfen zugesichert werden.
+
 § 19
 
 Inkrafttreten und Befristung
@@ -435,17 +460,9 @@ Die Verordnung tritt rückwirkend auf den 1. Dezember 2020 in Kraft und gilt bis
 31. Dezember 2021. Sie ist zu veröffentlichen.
 1
 
-8
-9
 10
 
-SRL Nr. 601
-SRL Nr. 52
-SRL Nr. 73a
-
 Nr. 900b
-
-9
 
 Änderungstabelle - nach Paragraf
 Element
@@ -458,7 +475,12 @@ Erlasstitel
 § 3 Abs. 2bis
 § 3 Abs. 3
 § 3a
+§ 3a Abs. 1, a
+§ 3a Abs. 1, b
+§ 3a Abs. 1, c.
+§ 3a Abs. 1bis
 § 3b
+§ 3b Abs. 1
 § 4 Abs. 2
 §5
 § 5 Abs. 1
@@ -497,6 +519,7 @@ Erlasstitel
 § 15 Abs. 1
 § 18a
 § 18b
+§ 18c
 
 Beschlussdatum
 09.12.2020
@@ -508,7 +531,12 @@ Beschlussdatum
 20.04.2021
 20.04.2021
 20.04.2021
+18.06.2021
+18.06.2021
+18.06.2021
+18.06.2021
 20.04.2021
+18.06.2021
 20.04.2021
 20.04.2021
 19.01.2021
@@ -547,6 +575,7 @@ Beschlussdatum
 18.05.2021
 12.03.2021
 20.04.2021
+18.06.2021
 
 Inkrafttreten
 01.12.2020
@@ -558,7 +587,12 @@ Inkrafttreten
 21.04.2021
 21.04.2021
 21.04.2021
+19.06.2021
+19.06.2021
+19.06.2021
+19.06.2021
 21.04.2021
+19.06.2021
 21.04.2021
 21.04.2021
 20.01.2021
@@ -597,6 +631,7 @@ Inkrafttreten
 19.05.2021
 13.03.2021
 21.04.2021
+19.06.2021
 
 Änderung
 Erstfassung
@@ -608,7 +643,12 @@ eingefügt
 aufgehoben
 aufgehoben
 eingefügt
+geändert
+geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -645,6 +685,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 eingefügt
 
@@ -658,7 +699,12 @@ G 2021-008
 G 2021-033
 G 2021-033
 G 2021-033
+G 2021-044
+G 2021-044
+G 2021-044
+G 2021-044
 G 2021-033
+G 2021-044
 G 2021-033
 G 2021-033
 G 2021-008
@@ -697,10 +743,11 @@ G 2021-016
 G 2021-034
 G 2021-016
 G 2021-033
-
-10
+G 2021-044
 
 Nr. 900b
+
+11
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -752,6 +799,12 @@ Beschlussdatum
 18.05.2021
 18.05.2021
 18.05.2021
+18.06.2021
+18.06.2021
+18.06.2021
+18.06.2021
+18.06.2021
+18.06.2021
 
 Inkrafttreten
 01.12.2020
@@ -802,6 +855,12 @@ Inkrafttreten
 19.05.2021
 19.05.2021
 19.05.2021
+19.06.2021
+19.06.2021
+19.06.2021
+19.06.2021
+19.06.2021
+19.06.2021
 
 Element
 Erlass
@@ -852,6 +911,12 @@ Erlasstitel
 § 9 Abs. 4
 § 9 Abs. 5
 § 15 Abs. 1
+§ 3a Abs. 1, a
+§ 3a Abs. 1, b
+§ 3a Abs. 1, c.
+§ 3a Abs. 1bis
+§ 3b Abs. 1
+§ 18c
 
 Änderung
 Erstfassung
@@ -902,6 +967,12 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 Fundstelle G
 G 2020-097
@@ -952,3 +1023,9 @@ G 2021-034
 G 2021-034
 G 2021-034
 G 2021-034
+G 2021-044
+G 2021-044
+G 2021-044
+G 2021-044
+G 2021-044
+G 2021-044
