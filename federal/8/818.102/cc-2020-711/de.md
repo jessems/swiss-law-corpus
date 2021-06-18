@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210401-de-xml-1.xml"
+version: "2021-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210619/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210619-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die gesetzlichen Grundlagen <br>für Verordnungen des Bund
 
 (Covid-19-Gesetz)
 
-vom 25. September 2020 (Stand am 1. April 2021)
+vom 25. September 2020 (Stand am 19. Juni 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -41,11 +41,13 @@ beschliesst:
 
 ###### Art. 1a[^6] Kriterien und Richtwerte
 
-Der Bundesrat legt die Kriterien und Richtwerte für Einschränkungen und Erleichterungen des wirtschaftlichen und gesellschaftlichen Lebens fest. Er berücksichtigt nebst der epidemiologischen Lage auch die wirtschaftlichen und gesellschaftlichen Konsequenzen.
+<sup>1</sup> Der Bundesrat legt die Kriterien und Richtwerte für Einschränkungen und Erleichterungen des wirtschaftlichen und gesellschaftlichen Lebens fest. Er berücksichtigt nebst der epidemiologischen Lage auch die wirtschaftlichen und gesellschaftlichen Konsequenzen.
+
+<sup>2</sup> Ist der impfwillige erwachsene Teil der Bevölkerung ausreichend geimpft, so sind die Kapazitätsbeschränkungen für öffentlich zugängliche Einrichtungen und Betriebe sowie Veranstaltungen und private Zusammenkünfte aufzuheben. Angemessene Schutzkonzepte sind möglich, sofern sie verhältnismässig sind.[^7]
 
 ###### Art. 2 Massnahmen im Bereich der politischen Rechte
 
-<sup>1</sup> Der Bundesrat kann zur Unterstützung der Ausübung der politischen Rechte vorsehen, dass Referendums- und Initiativbegehren mit der nötigen Anzahl Unterschriften, jedoch auch ohne Stimmrechtsbescheinigung innerhalb der Referendums- und Initiativfrist bei der Bundeskanzlei einzureichen sind.[^7]
+<sup>1</sup> Der Bundesrat kann zur Unterstützung der Ausübung der politischen Rechte vorsehen, dass Referendums- und Initiativbegehren mit der nötigen Anzahl Unterschriften, jedoch auch ohne Stimmrechtsbescheinigung innerhalb der Referendums- und Initiativfrist bei der Bundeskanzlei einzureichen sind.[^8]
 
 <sup>2</sup> Die Bundeskanzlei stellt nötigenfalls die Unterschriftenlisten der Amtsstelle zu, die nach kantonalem Recht für die Stimmrechtsbescheinigung zuständig ist.
 
@@ -61,7 +63,7 @@ Er kann zur Gewährleistung einer ausreichenden Versorgung der Bevölkerung mit 
 - b. Ausnahmen von der Bewilligungspflicht für Tätigkeiten im Zusammenhang mit wichtigen medizinischen Gütern vorsehen oder die Bewilligungsvoraussetzungen anpassen;
 - c. Ausnahmen von der Zulassungspflicht für Arzneimittel vorsehen oder die Zulassungsvoraussetzungen oder das Zulassungsverfahren anpassen;
 - d. Ausnahmen von den Bestimmungen über die Konformitätsbewertung von Medizinprodukten sowie von den Bestimmungen über das Konformitätsbewertungsverfahren und das Inverkehrbringen von Schutzausrüstungen vorsehen;
-- e.[^8] wichtige medizinische Güter selber beschaffen oder herstellen lassen; er regelt in diesem Fall die Finanzierung der Beschaffung oder der Herstellung sowie die Rückvergütung der Kosten durch die Kantone und Einrichtungen, denen die Güter abgegeben werden;
+- e.[^9] wichtige medizinische Güter selber beschaffen oder herstellen lassen; er regelt in diesem Fall die Finanzierung der Beschaffung oder der Herstellung sowie die Rückvergütung der Kosten durch die Kantone und Einrichtungen, denen die Güter abgegeben werden;
 - f. die Zuteilung, Lieferung und Verteilung von wichtigen medizinischen Gütern vorsehen;
 - g. die Direktvermarktung von wichtigen medizinischen Gütern vorsehen;
 - h. die Einziehung von wichtigen medizinischen Gütern gegen Entschädigung anordnen;
@@ -78,7 +80,7 @@ Er kann die Kantone ermächtigen, zur Sicherstellung der Kapazitäten, die für 
 
 <sup>5</sup> Er kann die Übernahme der Kosten von Covid-19-Analysen regeln.
 
-<sup>6</sup> Der Bund fördert die Durchführung von Covid-19-Tests und trägt die ungedeckten Kosten. Der Bundesrat regelt die Einzelheiten in Zusammenarbeit mit den Kantonen.[^9]
+<sup>6</sup> Der Bund fördert die Durchführung von Covid-19-Tests und trägt die ungedeckten Kosten. Der Bundesrat regelt die Einzelheiten in Zusammenarbeit mit den Kantonen.[^10]
 
 <sup>7</sup>
 
@@ -88,17 +90,17 @@ Der Bund trifft die folgenden Massnahmen in enger Abstimmung mit den Kantonen:
 - b. tägliches Monitoring als Grundlage für Entscheidungen in einem Stufenplan für Lockerungen oder Verschärfungen;
 - c. Massnahmen, Kriterien und Schwellenwerte orientieren sich an nationalen und internationalen Erfahrungen der Wissenschaft, insbesondere auch bezüglich Verminderung der Virenübertragung durch Aerosole;
 - d. einen Impfplan, der eine möglichst breite Durchimpfung der Impfwilligen bis spätestens Ende Mai 2021 sicherstellt;
-- e. Möglichkeiten, die Quarantäne schrittweise zu lockern, zu verkürzen oder aufzuheben, wenn durch Alternativen wie Impfung, regelmässige Tests oder andere Massnahmen eine vergleichbare Reduktion der Verbreitung gesichert werden kann.[^10]
+- e. Möglichkeiten, die Quarantäne schrittweise zu lockern, zu verkürzen oder aufzuheben, wenn durch Alternativen wie Impfung, regelmässige Tests oder andere Massnahmen eine vergleichbare Reduktion der Verbreitung gesichert werden kann.[^11]
 
-###### Art. 3a[^11] Geimpfte Personen
+###### Art. 3a[^12] Geimpfte Personen
 
 <sup>1</sup> Personen, die mit einem Covid-19-Impfstoff geimpft sind, der zugelassen ist und erwiesenermassen gegen die Übertragung schützt, wird keine Quarantäne auferlegt.
 
 <sup>2</sup> Der Bundesrat kann Ausnahmen vorsehen.
 
-###### Art. 3b[^12] Test- und Contact-Tracing-System
+###### Art. 3b[^13] Test- und Contact-Tracing-System
 
-Der Bund stellt in Zusammenarbeit mit den Kantonen ein schweizweit funktionierendes Test- und Contact-Tracing-System (TTIQ-System[^13]) sicher. Er kann zu diesem Zweck insbesondere:
+Der Bund stellt in Zusammenarbeit mit den Kantonen ein schweizweit funktionierendes Test- und Contact-Tracing-System (TTIQ-System[^14]) sicher. Er kann zu diesem Zweck insbesondere:
 
 - a. die Kantone verpflichten, im Contact-Tracing die Datenlage bezüglich vermuteter Cluster und Infektionsquellen zu verbessern (Rückverfolgung) und die Kantone für die entsprechenden Aufwände entschädigen;
 - b. subsidiäre Mittel des Bundes zur Verfügung stellen, die jederzeit abgerufen werden können, falls in einem Kanton das TTIQ-System nicht mehr funktionsfähig ist.
@@ -107,19 +109,19 @@ Der Bund stellt in Zusammenarbeit mit den Kantonen ein schweizweit funktionieren
 
 <sup>1</sup> Der Bundesrat kann Massnahmen zum Schutz von besonders gefährdeten Arbeitnehmerinnen und Arbeitnehmern anordnen und insbesondere Arbeitgebern diesbezügliche Pflichten auferlegen. Wo die Arbeit aufgrund einer behördlichen Massnahme durch die Arbeitnehmerin oder den Arbeitnehmer ausgesetzt werden muss und eine Lohnfortzahlung durch den Arbeitgeber zu leisten ist, hat dieser einen gleichwertigen Anspruch auf Rückerstattung gemäss Artikel 15.
 
-<sup>2</sup> Ergreift er Massnahmen nach Absatz 1, so sieht er vor, dass der Vollzug den Durchführungsorganen des Arbeitsgesetzes vom 13. März 1964[^14] sowie der Schweizerischen Unfallversicherungsanstalt (Suva) obliegt und dass die dafür anfallenden Vollzugskosten aus dem Prämienzuschlag für die Verhütung von Berufsunfällen und Berufskrankheiten nach Artikel 87 des Bundesgesetzes vom 20. März 1981[^15] über die Unfallversicherung finanziert werden.
+<sup>2</sup> Ergreift er Massnahmen nach Absatz 1, so sieht er vor, dass der Vollzug den Durchführungsorganen des Arbeitsgesetzes vom 13. März 1964[^15] sowie der Schweizerischen Unfallversicherungsanstalt (Suva) obliegt und dass die dafür anfallenden Vollzugskosten aus dem Prämienzuschlag für die Verhütung von Berufsunfällen und Berufskrankheiten nach Artikel 87 des Bundesgesetzes vom 20. März 1981[^16] über die Unfallversicherung finanziert werden.
 
-<sup>3</sup> Der Bundesrat stellt sicher, dass trotz der behördlichen Schliessung von Gastrobetrieben Berufsleute aus dem Landwirtschaftssektor und dem Bausektor sowie Handwerkerinnen und Handwerker und Berufstätige auf Montage die Möglichkeit haben, sich in Gastrobetrieben zu verpflegen. Es gelten dieselben Bedingungen bezüglich Schutzmassnahmen und Öffnungszeiten wie bei Betriebskantinen privater Unternehmen und öffentlicher Institutionen.[^16]
+<sup>3</sup> Der Bundesrat stellt sicher, dass trotz der behördlichen Schliessung von Gastrobetrieben Berufsleute aus dem Landwirtschaftssektor und dem Bausektor sowie Handwerkerinnen und Handwerker und Berufstätige auf Montage die Möglichkeit haben, sich in Gastrobetrieben zu verpflegen. Es gelten dieselben Bedingungen bezüglich Schutzmassnahmen und Öffnungszeiten wie bei Betriebskantinen privater Unternehmen und öffentlicher Institutionen.[^17]
 
-<sup>4</sup> Der Bundesrat stellt sicher, dass den LKW-Fahrerinnen und LKW-Fahrern trotz der behördlichen Schliessung von Gastrobetrieben genügend sanitarische Einrichtungen zur Verfügung stehen und dass die LKW-Fahrerinnen und LKW-Fahrer sich in Gastrobetrieben verpflegen können.[^17]
+<sup>4</sup> Der Bundesrat stellt sicher, dass den LKW-Fahrerinnen und LKW-Fahrern trotz der behördlichen Schliessung von Gastrobetrieben genügend sanitarische Einrichtungen zur Verfügung stehen und dass die LKW-Fahrerinnen und LKW-Fahrer sich in Gastrobetrieben verpflegen können.[^18]
 
-###### Art. 4a[^18] Berufseinstieg
+###### Art. 4a[^19] Berufseinstieg
 
 Der Bundesrat kann Massnahmen der Kantone fördern, die darauf abzielen, Schulabgängerinnen und Schulabgängern den Berufseinstieg, der durch die Covid-19-Epidemie erschwert ist, zu erleichtern.
 
 ###### Art. 5 Massnahmen im Ausländer- und Asylbereich
 
-Der Bundesrat kann vom Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^19] (AIG) und vom Asylgesetz vom 26. Juni 1998[^20] (AsylG) abweichende Bestimmungen erlassen über:
+Der Bundesrat kann vom Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^20] (AIG) und vom Asylgesetz vom 26. Juni 1998[^21] (AsylG) abweichende Bestimmungen erlassen über:
 
 - a. die Einschränkung der Einreise von Ausländerinnen und Ausländern und über deren Zulassung zu einem Aufenthalt in der Schweiz, mit Ausnahme des Familiennachzugs nach den Artikeln 42–45 AIG sowie der Einreise von Konkubinatspartnerinnen und Konkubinatspartnern und ihrer Kinder in der Schweiz;
 - b.
@@ -136,7 +138,7 @@ Der Bundesrat kann vom Ausländer- und Integrationsgesetz vom 16. Dezember 2005[
 
 Bei Grenzschliessung ergreift der Bundesrat die notwendigen Massnahmen, um die Reisefreiheit der Grenzgängerinnen und Grenzgänger sowie der Einwohnerinnen und Einwohner, die eine besondere Bindung zum Grenzgebiet haben, bestmöglich zu gewährleisten.
 
-###### Art. 6a[^21] Impf-, Test- und Genesungsnachweise
+###### Art. 6a[^22] Impf-, Test- und Genesungsnachweise
 
 <sup>1</sup> Der Bundesrat legt die Anforderungen an den Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses fest.
 
@@ -156,20 +158,20 @@ Der Bundesrat kann zur Gewährleistung des Justizbetriebs und der verfassungsrec
 - b. Einsatz technischer Instrumente oder Hilfsmittel wie Video- und Telefonkonferenzen bei Verfahrenshandlungen mit Teilnahme von Parteien, Zeuginnen und Zeugen oder Dritten, namentlich Verhandlungen und Einvernahmen*;*
 - c. Form und Zustellung von Eingaben, Mitteilungen und Entscheiden sowie Einsatz von Online-Versteigerungsplattformen im Betreibungs- und Konkursverfahren.
 
-###### Art. 8 Massnahmen im Bereich von Versammlungen von Gesellschaften
+###### Art. 8[^23] Massnahmen im Bereich von Versammlungen von Gesellschaften
 
-Der Bundesrat kann, soweit dies zur Ausübung der Rechte bei Versammlungen von Gesellschaften erforderlich ist, vom Zivilgesetzbuch[^22] und vom Obligationenrecht[^23] abweichende Bestimmungen erlassen über die Ausübung der Rechte:
+Der Bundesrat kann, soweit dies zur Ausübung der Rechte bei Versammlungen von Gesellschaften erforderlich ist, vom Zivilgesetzbuch[^24] und vom Obligationenrecht[^25] abweichende Bestimmungen erlassen über die Ausübung der Rechte:
 
 - a. auf schriftlichem Weg oder in elektronischer Form;
 - b. durch eine unabhängige Stimmrechtsvertreterin oder einen unabhängigen Stimmrechtsvertreter.
 
-###### Art. 8a[^24] Kantonale Erleichterungen
+###### Art. 8a[^26] Kantonale Erleichterungen
 
 Der Bundesrat gewährt Kantonen, die eine stabile oder rückläufige epidemiologische Lage aufweisen und eine Covid-19-Teststrategie oder andere geeignete Massnahmen zur Bewältigung der Epidemie anwenden, Erleichterungen.
 
 ###### Art. 9 Insolvenzrechtliche Massnahmen
 
-Der Bundesrat kann, soweit dies zur Verhinderung von Massenkonkursen und zur Stabilisierung der Schweizer Wirtschaft und Gesellschaft erforderlich ist, vom Bundesgesetz vom 11. April 1889[^25] über Schuldbetreibung und Konkurs (SchKG) und vom Obligationenrecht[^26] abweichende Bestimmungen erlassen über:
+Der Bundesrat kann, soweit dies zur Verhinderung von Massenkonkursen und zur Stabilisierung der Schweizer Wirtschaft und Gesellschaft erforderlich ist, vom Bundesgesetz vom 11. April 1889[^27] über Schuldbetreibung und Konkurs (SchKG) und vom Obligationenrecht[^28] abweichende Bestimmungen erlassen über:
 
 - a. den Nachlassvertrag (Art. 293 ff. SchKG);
 - b. die Voraussetzungen, die Wirkungen und das Verfahren einer besonderen Stundung;
@@ -183,17 +185,17 @@ Der Bundesrat wird ermächtigt, die Haftung für die Zollschuld für Personen, d
 
 <sup>1</sup> Der Bund kann Kulturunternehmen, Kulturschaffende sowie Kulturvereine im Laienbereich mit Finanzhilfen unterstützen.
 
-<sup>2</sup> Zur Unterstützung der Kulturunternehmen und Kulturschaffenden kann das Bundesamt für Kultur (BAK) mit einem oder mehreren Kantonen Leistungsvereinbarungen abschliessen.[^27] Die Beiträge werden den Kulturunternehmen und Kulturschaffenden auf Gesuch als Ausfallentschädigungen und den Kulturunternehmen für Transformationsprojekte ausgerichtet.[^28]
+<sup>2</sup> Zur Unterstützung der Kulturunternehmen und Kulturschaffenden kann das Bundesamt für Kultur (BAK) mit einem oder mehreren Kantonen Leistungsvereinbarungen abschliessen.[^29] Die Beiträge werden den Kulturunternehmen und Kulturschaffenden auf Gesuch als Ausfallentschädigungen und den Kulturunternehmen für Transformationsprojekte ausgerichtet.[^30]
 
 <sup>3</sup> Der Bund beteiligt sich im Rahmen der bewilligten Kredite zur Hälfte an der Finanzierung von Ausfallentschädigungen und Transformationsprojekten, welche die Kantone gestützt auf die Leistungsvereinbarungen umsetzen.
 
-<sup>4</sup> Kulturschaffende erhalten auf Gesuch vom Verein Suisseculture Sociale nicht rückzahlbare Geldleistungen zur Deckung der unmittelbaren Lebenshaltungskosten, sofern sie diese nicht selber bestreiten können. Der Bund stellt Suisseculture Sociale auf der Grundlage einer Leistungsvereinbarung die für die Ausrichtung der Geldleistungen notwendigen Finanzmittel zur Verfügung.[^29]
+<sup>4</sup> Kulturschaffende erhalten auf Gesuch vom Verein Suisseculture Sociale nicht rückzahlbare Geldleistungen zur Deckung der unmittelbaren Lebenshaltungskosten, sofern sie diese nicht selber bestreiten können. Der Bund stellt Suisseculture Sociale auf der Grundlage einer Leistungsvereinbarung die für die Ausrichtung der Geldleistungen notwendigen Finanzmittel zur Verfügung.[^31]
 
 <sup>5</sup> Das BAK entschädigt Suisseculture Sociale auf der Grundlage der Leistungsvereinbarung für ihren administrativen Aufwand für die Ausrichtung der Geldleistungen nach Absatz 4.
 
 <sup>6</sup> Die Modalitäten für die Ausrichtung der Geldleistungen und die Regeln für deren Berechnung richten sich nach dem Beitragsreglement von Suisseculture Sociale. Das Beitragsreglement bedarf der Genehmigung durch das BAK.
 
-<sup>7</sup> Kulturvereine im Laienbereich erhalten auf Gesuch von den Dachverbänden, die vom Eidgenössischen Departement des Innern anerkannt sind, eine Entschädigung für den mit der reduzierten Durchführung von Veranstaltungen verbundenen finanziellen Schaden. Die Entschädigung beträgt höchstens 10 000 Franken pro Kulturverein. Der Bund stellt den Dachverbänden auf der Grundlage von Leistungsvereinbarungen die für die Entschädigungen notwendigen Finanzmittel zur Verfügung.[^30]
+<sup>7</sup> Kulturvereine im Laienbereich erhalten auf Gesuch von den Dachverbänden, die vom Eidgenössischen Departement des Innern anerkannt sind, eine Entschädigung für den mit der reduzierten Durchführung von Veranstaltungen verbundenen finanziellen Schaden. Die Entschädigung beträgt höchstens 10 000 Franken pro Kulturverein. Der Bund stellt den Dachverbänden auf der Grundlage von Leistungsvereinbarungen die für die Entschädigungen notwendigen Finanzmittel zur Verfügung.[^32]
 
 <sup>8</sup> Das BAK entschädigt die Dachverbände auf der Grundlage der Leistungsvereinbarung für ihren administrativen Aufwand für die Ausrichtung der Entschädigungen nach Absatz 7.
 
@@ -201,9 +203,9 @@ Der Bundesrat wird ermächtigt, die Haftung für die Zollschuld für Personen, d
 
 <sup>10</sup> Gesuche gemäss den Absätzen 2, 4 und 7 müssen spätestens einen Monat vor dem Ausserkrafttreten dieses Gesetzes eingereicht werden. Gesuche, die nach diesem Termin eingehen, werden nicht mehr berücksichtigt.
 
-<sup>11</sup> Der Bundesrat bestimmt die Kulturbereiche, die mit Finanzhilfen unterstützt werden, in einer Verordnung und regelt darin die Anspruchsvoraussetzungen im Einzelnen. Er legt die Beitragskriterien und die Bemessungsgrundlagen für die Finanzhilfen fest und regelt, in wie vielen Tranchen die Auszahlung der Beiträge gemäss Absatz 2 erfolgt. Er sorgt dafür, dass alle Kulturschaffenden, insbesondere auch Freischaffende, Zugang zur Ausfallentschädigung erhalten.[^31]
+<sup>11</sup> Der Bundesrat bestimmt die Kulturbereiche, die mit Finanzhilfen unterstützt werden, in einer Verordnung und regelt darin die Anspruchsvoraussetzungen im Einzelnen. Er legt die Beitragskriterien und die Bemessungsgrundlagen für die Finanzhilfen fest und regelt, in wie vielen Tranchen die Auszahlung der Beiträge gemäss Absatz 2 erfolgt. Er sorgt dafür, dass alle Kulturschaffenden, insbesondere auch Freischaffende, Zugang zur Ausfallentschädigung erhalten.[^33]
 
-###### Art. 11a[^32] Massnahmen betreffend Publikumsanlässe
+###### Art. 11a[^34] Massnahmen betreffend Publikumsanlässe
 
 <sup>1</sup> Der Bund kann sich auf Gesuch hin an nicht gedeckten Kosten von Veranstaltern von Publikumsanlässen von überkantonaler Bedeutung zwischen dem 1. Juni 2021 und dem 30. April 2022 beteiligen, die über eine kantonale Bewilligung verfügen und die im Zusammenhang mit der Bewältigung der Covid-19-Epidemie aufgrund behördlicher Anordnung abgesagt oder verschoben werden.
 
@@ -213,31 +215,31 @@ Der Bundesrat wird ermächtigt, die Haftung für die Zollschuld für Personen, d
 
 <sup>4</sup> Berücksichtigt werden Kosten des Veranstalters, die nicht durch anderweitige Unterstützungsmassnahmen der öffentlichen Hand, durch Versicherungen oder Stornierungsvereinbarungen gedeckt werden können.
 
-<sup>5</sup> Der Bund kann Kantone und Dritte für den Vollzug beiziehen. Der Beizug Dritter erfolgt im freihändigen Verfahren nach Artikel 21 des Bundesgesetzes vom 21. Juni 2019[^33] über das öffentliche Beschaffungswesen.
+<sup>5</sup> Der Bund kann Kantone und Dritte für den Vollzug beiziehen. Der Beizug Dritter erfolgt im freihändigen Verfahren nach Artikel 21 des Bundesgesetzes vom 21. Juni 2019[^35] über das öffentliche Beschaffungswesen.
 
 <sup>6</sup> Der Bundesrat regelt die Einzelheiten in der Verordnung, namentlich die Auskunfts- und Informationspflichten des Veranstalters sowie die vom Veranstalter zu übernehmenden Kosten. Artikel 12*a* gilt sinngemäss für Massnahmen im Veranstaltungsbereich.
 
 <sup>7</sup> Die Unterstützung von regionalen und lokalen Veranstaltungen ist Sache der Kantone.
 
-###### Art. 12 Härtefallmassnahmen für Unternehmen: Voraussetzungen[^34]
+###### Art. 12 Härtefallmassnahmen für Unternehmen: Voraussetzungen[^36]
 
-<sup>1</sup> Der Bund kann auf Antrag eines oder mehrerer Kantone Härtefallmassnahmen dieser Kantone unterstützen für Einzelunternehmen, Personengesellschaften oder juristische Personen mit Sitz in der Schweiz (Unternehmen), die vor dem 1. Oktober 2020 gegründet worden sind oder ihre Geschäftstätigkeit aufgenommen haben und am 1. Oktober 2020 ihren Sitz im jeweiligen Kanton hatten und die aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den Folgen von Covid-19 besonders betroffen sind und einen Härtefall darstellen, insbesondere Unternehmen in der Wertschöpfungskette der Eventbranche, Schausteller, Dienstleister der Reisebranche, Gastronomie- und Hotelleriebetriebe sowie touristische Betriebe.[^35]
+<sup>1</sup> Der Bund kann auf Antrag eines oder mehrerer Kantone Härtefallmassnahmen dieser Kantone unterstützen für Einzelunternehmen, Personengesellschaften oder juristische Personen mit Sitz in der Schweiz (Unternehmen), die vor dem 1. Oktober 2020 gegründet worden sind oder ihre Geschäftstätigkeit aufgenommen haben und am 1. Oktober 2020 ihren Sitz im jeweiligen Kanton hatten und die aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den Folgen von Covid-19 besonders betroffen sind und einen Härtefall darstellen, insbesondere Unternehmen in der Wertschöpfungskette der Eventbranche, Schausteller, Dienstleister der Reisebranche, Gastronomie- und Hotelleriebetriebe sowie touristische Betriebe.[^37]
 
-<sup>1bis</sup> Ein Härtefall nach Absatz 1 liegt vor, wenn der Jahresumsatz unter 60 Prozent des mehrjährigen Durchschnitts liegt. Die gesamte Vermögens-und Kapitalsituation ist zu berücksichtigen sowie der Anteil an nicht gedeckten Fixkosten.[^36]
+<sup>1bis</sup> Ein Härtefall nach Absatz 1 liegt vor, wenn der Jahresumsatz unter 60 Prozent des mehrjährigen Durchschnitts liegt. Die gesamte Vermögens-und Kapitalsituation ist zu berücksichtigen sowie der Anteil an nicht gedeckten Fixkosten.[^38]
 
 <sup>1ter</sup>
 
 Die Gewährung einer Härtefallmassnahme setzt voraus, dass das unterstützte Unternehmen für das Geschäftsjahr, in dem die Härtefallmassnahme ausgerichtet wird sowie für die drei darauffolgenden Jahre:
 
 - a. keine Dividenden und Tantiemen ausschüttet oder deren Ausschüttung beschliesst; und
-- b. keine Rückerstattung von Kapitaleinlagen vornimmt oder beschliesst.[^37]
+- b. keine Rückerstattung von Kapitaleinlagen vornimmt oder beschliesst.[^39]
 
 <sup>1quater</sup>
 
 Der Bund leistet den Kantonen einen Finanzierungsanteil von:
 
 - a. 70 Prozent an ihre Härtefallmassnahmen nach Absatz 1 zugunsten von Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken;
-- b. 100 Prozent an ihre Härtefallmassnahmen nach Absatz 1 zugunsten von Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken.[^38]
+- b. 100 Prozent an ihre Härtefallmassnahmen nach Absatz 1 zugunsten von Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken.[^40]
 
 <sup>1quinquies</sup>
 
@@ -247,33 +249,33 @@ Der Bundesrat erlässt für Härtefallmassnahmen zugunsten von Unternehmen mit e
 - b. die Beitragsbemessung; der Beitrag hat sich an den ungedeckten Kosten aus dem Umsatzrückgang zu orientieren;
 - c. die Höchstgrenzen für Beiträge; für Unternehmen mit einem Umsatzrückgang von mehr als 70 Prozent sieht der Bundesrat höhere Höchstbeiträge vor;
 - d. die von den Eignerinnen und Eignern der Unternehmen zu erbringende Eigenleistung, wenn der Betrag 5 Millionen Franken übersteigt; bei der Bemessung der Eigenleistung werden Eigenleistungen. die seit dem 1. März 2020 erbracht worden sind, sowie Absatz 1<sup>bis</sup> berücksichtigt;
-- e. die Abwicklung von Darlehen, Bürgschaften und Garantien.[^39]
+- e. die Abwicklung von Darlehen, Bürgschaften und Garantien.[^41]
 
-<sup>1sexies</sup> Voraussetzung für die Unterstützung kantonaler Massnahmen für Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken ist, dass die Mindestanforderungen des Bundes eingehalten werden. Für Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken müssen in allen Kantonen die Anspruchsvoraussetzungen des Bundesrechts unverändert eingehalten werden; vorbehalten bleiben weitergehende Härtefallmassnahmen eines Kantons, die dieser vollständig selber finanziert.[^40]
+<sup>1sexies</sup> Voraussetzung für die Unterstützung kantonaler Massnahmen für Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken ist, dass die Mindestanforderungen des Bundes eingehalten werden. Für Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken müssen in allen Kantonen die Anspruchsvoraussetzungen des Bundesrechts unverändert eingehalten werden; vorbehalten bleiben weitergehende Härtefallmassnahmen eines Kantons, die dieser vollständig selber finanziert.[^42]
 
-<sup>1septies</sup> Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken, die im Jahr der Ausrichtung eines nicht rückzahlbaren Beitrags einen steuerbaren Jahresgewinn nach den Artikeln 58–67 des Bundesgesetzes vom 14. Dezember 1990[^41] über die direkte Bundessteuer erzielen, leiten diesen an den zuständigen Kanton weiter; dies aber höchstens im Umfang des erhaltenen Beitrags. Der Kanton leitet 95 Prozent der erhaltenen Mittel an den Bund weiter. Der Bundesrat regelt die Einzelheiten, namentlich die Berücksichtigung von Vorjahresverlusten und die Behandlung in der Rechnungslegung.[^42]
+<sup>1septies</sup> Unternehmen mit einem Jahresumsatz von über 5 Millionen Franken, die im Jahr der Ausrichtung eines nicht rückzahlbaren Beitrags einen steuerbaren Jahresgewinn nach den Artikeln 58–67 des Bundesgesetzes vom 14. Dezember 1990[^43] über die direkte Bundessteuer erzielen, leiten diesen an den zuständigen Kanton weiter; dies aber höchstens im Umfang des erhaltenen Beitrags. Der Kanton leitet 95 Prozent der erhaltenen Mittel an den Bund weiter. Der Bundesrat regelt die Einzelheiten, namentlich die Berücksichtigung von Vorjahresverlusten und die Behandlung in der Rechnungslegung.[^44]
 
-<sup>2</sup> In Ergänzung zu den Finanzhilfen nach Absatz 1<sup>quater</sup> Buchstabe a kann der Bund besonders betroffenen Kantonen Zusatzbeiträge an kantonale Härtefallmassnahmen leisten, ohne dass sich die Kantone an diesen Zusatzbeiträgen finanziell beteiligen. Der Bundesrat regelt die Einzelheiten.[^43]
+<sup>2</sup> In Ergänzung zu den Finanzhilfen nach Absatz 1<sup>quater</sup> Buchstabe a kann der Bund besonders betroffenen Kantonen Zusatzbeiträge an kantonale Härtefallmassnahmen leisten, ohne dass sich die Kantone an diesen Zusatzbeiträgen finanziell beteiligen. Der Bundesrat regelt die Einzelheiten.[^45]
 
-<sup>2bis</sup> Die Unterstützung durch den Bund setzt voraus, dass die Unternehmen vor dem Ausbruch von Covid-19 profitabel oder überlebensfähig waren und dass sie nicht Anspruch auf andere Covid-19-Finanzhilfen des Bundes haben. Diese Covid-19-Finanzhilfen schliessen die Kurzarbeitsentschädigungen, die Entschädigungen des Erwerbsausfalls sowie die gestützt auf die Covid-19-Solidarbürgschaftsverordnung vom 25. März 2020[^44] und das Covid-19-Solidarbürgschaftsgesetz vom 18. Dezember 2020[^45] gewährten Kredite nicht mit ein.[^46]
+<sup>2bis</sup> Die Unterstützung durch den Bund setzt voraus, dass die Unternehmen vor dem Ausbruch von Covid-19 profitabel oder überlebensfähig waren und dass sie nicht Anspruch auf andere Covid-19-Finanzhilfen des Bundes haben. Diese Covid-19-Finanzhilfen schliessen die Kurzarbeitsentschädigungen, die Entschädigungen des Erwerbsausfalls sowie die gestützt auf die Covid-19-Solidarbürgschaftsverordnung vom 25. März 2020[^46] und das Covid-19-Solidarbürgschaftsgesetz vom 18. Dezember 2020[^47] gewährten Kredite nicht mit ein.[^48]
 
-<sup>2ter</sup> Wenn die Tätigkeiten eines Unternehmens klar abgegrenzt sind, muss es ermöglicht werden, verschiedene Arten von Beihilfen zu gewähren, sofern es keine Überlappungen gibt.[^47]
+<sup>2ter</sup> Wenn die Tätigkeiten eines Unternehmens klar abgegrenzt sind, muss es ermöglicht werden, verschiedene Arten von Beihilfen zu gewähren, sofern es keine Überlappungen gibt.[^49]
 
-<sup>2quater</sup> Unter Beachtung der gebotenen Sorgfalt und zur beschleunigten Abwicklung sind Akontozahlungen im Umfang der voraussichtlichen Ansprüche zulässig.[^48]
+<sup>2quater</sup> Unter Beachtung der gebotenen Sorgfalt und zur beschleunigten Abwicklung sind Akontozahlungen im Umfang der voraussichtlichen Ansprüche zulässig.[^50]
 
-<sup>3</sup> ...[^49]
+<sup>3</sup> ...[^51]
 
-<sup>4</sup> Der Bundesrat regelt die Einzelheiten in einer Verordnung, wobei er Unternehmen berücksichtigt, die im Durchschnitt der Jahre 2018 und 2019 einen Umsatz von mindestens 50 000 Franken erzielt haben.[^50]
+<sup>4</sup> Der Bundesrat regelt die Einzelheiten in einer Verordnung, wobei er Unternehmen berücksichtigt, die im Durchschnitt der Jahre 2018 und 2019 einen Umsatz von mindestens 50 000 Franken erzielt haben.[^52]
 
-<sup>5</sup> Für Unternehmen, die aufgrund von Massnahmen des Bundes oder der Kantone zur Eindämmung der Covid-19-Epidemie ihren Betrieb ab dem 1. November 2020 für mehrere Wochen schliessen müssen oder die während dieser Dauer in der betrieblichen Tätigkeit erheblich eingeschränkt werden, kann der Bundesrat die Anspruchsvoraussetzungen für die Unternehmen nach diesem Artikel lockern.[^51]
+<sup>5</sup> Für Unternehmen, die aufgrund von Massnahmen des Bundes oder der Kantone zur Eindämmung der Covid-19-Epidemie ihren Betrieb ab dem 1. November 2020 für mehrere Wochen schliessen müssen oder die während dieser Dauer in der betrieblichen Tätigkeit erheblich eingeschränkt werden, kann der Bundesrat die Anspruchsvoraussetzungen für die Unternehmen nach diesem Artikel lockern.[^53]
 
-<sup>6</sup> Beansprucht ein Kanton für seine Härtefallmassnahmen Bundesmittel, so sind alle Unternehmen mit Sitz im Kanton gleich zu behandeln, unabhängig davon, in welchem Kanton sie ihre Geschäftstätigkeit ausüben.[^52]
+<sup>6</sup> Beansprucht ein Kanton für seine Härtefallmassnahmen Bundesmittel, so sind alle Unternehmen mit Sitz im Kanton gleich zu behandeln, unabhängig davon, in welchem Kanton sie ihre Geschäftstätigkeit ausüben.[^54]
 
-<sup>7</sup> Die Kantone können zur Erfüllung ihrer Aufgaben selbstständig Zivil- und Strafverfahren bei den zuständigen Strafverfolgungsbehörden und Gerichten einleiten und führen und sich in Strafverfahren als Privatklägerinnen konstituieren; sie haben sämtliche damit verbundenen Rechte und Pflichten.[^53]
+<sup>7</sup> Die Kantone können zur Erfüllung ihrer Aufgaben selbstständig Zivil- und Strafverfahren bei den zuständigen Strafverfolgungsbehörden und Gerichten einleiten und führen und sich in Strafverfahren als Privatklägerinnen konstituieren; sie haben sämtliche damit verbundenen Rechte und Pflichten.[^55]
 
-###### Art. 12a[^54] Härtefallmassnahmen für Unternehmen: Personendaten und Informationen
+###### Art. 12a[^56] Härtefallmassnahmen für Unternehmen: Personendaten und Informationen
 
-<sup>1</sup> Die zuständigen Amtsstellen des Bundes und der Kantone, die Eidgenössische Finanzkontrolle (EFK) sowie die kantonalen Finanzkontrollorgane dürfen die Personendaten, einschliesslich solcher über administrative oder strafrechtliche Verfolgungen und Sanktionen, und die Informationen, die zur Verwaltung, Überwachung und Abwicklung der Finanzhilfen nach Artikel 12 sowie zur Verhinderung, Bekämpfung und Verfolgung von Missbrauch erforderlich sind, bearbeiten und einander bekanntgeben. In diesem Rahmen kann die EFK die AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^55] über die Alters- und Hinterlassenenversicherung systematisch verwenden.
+<sup>1</sup> Die zuständigen Amtsstellen des Bundes und der Kantone, die Eidgenössische Finanzkontrolle (EFK) sowie die kantonalen Finanzkontrollorgane dürfen die Personendaten, einschliesslich solcher über administrative oder strafrechtliche Verfolgungen und Sanktionen, und die Informationen, die zur Verwaltung, Überwachung und Abwicklung der Finanzhilfen nach Artikel 12 sowie zur Verhinderung, Bekämpfung und Verfolgung von Missbrauch erforderlich sind, bearbeiten und einander bekanntgeben. In diesem Rahmen kann die EFK die AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^57] über die Alters- und Hinterlassenenversicherung systematisch verwenden.
 
 <sup>2</sup>
 
@@ -286,11 +288,11 @@ Folgende Stellen und Personen sind verpflichtet, den zuständigen Amtsstellen de
 
 <sup>4</sup> Das Bankkunden-, Steuer-, Statistik-, Revisions- oder Amtsgeheimnis kann gegen die Bearbeitung und die Bekanntgabe der Personendaten und der Informationen nach diesem Artikel nicht geltend gemacht werden.
 
-###### Art. 12b[^56] Massnahmen im Sportbereich: A-Fonds-perdu-Beiträge für Klubs des professionellen und semiprofessionellen Mannschaftssports
+###### Art. 12b[^58] Massnahmen im Sportbereich: A-Fonds-perdu-Beiträge für Klubs des professionellen und semiprofessionellen Mannschaftssports
 
 <sup>1</sup>
 
-Der Bund unterstützt mit A-Fonds-perdu-Beiträgen von insgesamt höchstens 115 Millionen Franken:
+Der Bund kann mit A-Fonds-perdu-Beiträgen unterstützen:[^59]
 
 - a. Klubs in den Sportarten Fussball und Eishockey, die mit einer Mannschaft in einer der beiden Ligen mit professionellem Spielbetrieb spielen;
 - b. Klubs in den Sportarten Basketball, Handball, Unihockey, Volleyball, Fussball der Frauen und Eishockey der Frauen, die mit einer Mannschaft in der höchsten Liga ihrer Sportart spielen.
@@ -301,24 +303,24 @@ Der Bund unterstützt mit A-Fonds-perdu-Beiträgen von insgesamt höchstens 115 
 
 <sup>4</sup> Sie betragen je Spiel höchstens zwei Drittel der durchschnittlichen Ticketeinnahmen, die der Klub an Spielen der nationalen Meisterschaft in der Saison 2018/2019 erzielt hat. Vom Betrag werden die effektiven Einnahmen aus allfälligen Ticketverkäufen ab dem 29. Oktober 2020 abgezogen.
 
-<sup>5</sup> ...[^57]
+<sup>5</sup> ...[^60]
 
 <sup>6</sup>
 
 Die Beiträge sind an folgende Bedingungen geknüpft:
 
 - a. Während einer Dauer von fünf Jahren nach Erhalt der Beiträge darf der Klub keine Dividenden und Tantiemen ausschütten und keine Kapitaleinlagen zurückerstatten.
-- b. Auf den Zeitpunkt der Auszahlung der Beiträge muss der Klub das durchschnittliche Einkommen einschliesslich Prämien, Boni und weiteren geldwerten Vergünstigungen aus den Einkommen, welche den Höchstbetrag des versicherten Verdienstes in der obligatorischen Unfallversicherung übersteigen, auf diesen Höchstbetrag oder um mindestens 20 Prozent senken. Für die Berechnung dieses durchschnittlichen Einkommens sind die Einkommen der Angestellten in der Saison 2018/2019 massgebend. Der Bundesrat kann auf Gesuch hin auch die Einkommen der Angestellten mit Stichtag am 13. März 2020 berücksichtigen. Lohnsenkungen, die im Zusammenhang mit den Massnahmen des Bundes aufgrund der Covid-19-Epidemie bereits vorgenommen wurden, werden angerechnet. Der Bundesrat kann Ausnahmen für Klubs vorsehen, deren Gesamtlohnsumme erheblich tiefer ist als der Ligadurchschnitt. Senkt der Club die Löhne nicht oder nicht im erforderlichen Umfang, so erhält er einen Beitrag, der höchstens 50 Prozent der entgangenen Ticketeinnahmen gemäss Absatz 4 beträgt.[^58]
-- c.[^59] Die Gesamtlohnsumme aller Mitarbeitenden und aller Spielerinnen und Spieler nach Massgabe der Saison 2019/2020 darf während fünf Jahren nach Erhalt der Beiträge höchstens im Umfang der Erhöhung des Landesindexes der Konsumentenpreise steigen; der Bundesrat kann Ausnahmen für Klubs vorsehen, die in eine höhere Liga aufsteigen.
+- b. Auf den Zeitpunkt der Auszahlung der Beiträge muss der Klub das durchschnittliche Einkommen einschliesslich Prämien, Boni und weiteren geldwerten Vergünstigungen aus den Einkommen, welche den Höchstbetrag des versicherten Verdienstes in der obligatorischen Unfallversicherung übersteigen, auf diesen Höchstbetrag oder um mindestens 20 Prozent senken. Für die Berechnung dieses durchschnittlichen Einkommens sind die Einkommen der Angestellten in der Saison 2018/2019 massgebend. Der Bundesrat kann auf Gesuch hin auch die Einkommen der Angestellten mit Stichtag am 13. März 2020 berücksichtigen. Lohnsenkungen, die im Zusammenhang mit den Massnahmen des Bundes aufgrund der Covid-19-Epidemie bereits vorgenommen wurden, werden angerechnet. Der Bundesrat kann Ausnahmen für Klubs vorsehen, deren Gesamtlohnsumme erheblich tiefer ist als der Ligadurchschnitt. Senkt der Club die Löhne nicht oder nicht im erforderlichen Umfang, so erhält er einen Beitrag, der höchstens 50 Prozent der entgangenen Ticketeinnahmen gemäss Absatz 4 beträgt.[^61]
+- c.[^62] Die Gesamtlohnsumme aller Mitarbeitenden und aller Spielerinnen und Spieler nach Massgabe der Saison 2019/2020 darf während fünf Jahren nach Erhalt der Beiträge höchstens im Umfang der Erhöhung des Landesindexes der Konsumentenpreise steigen; der Bundesrat kann Ausnahmen für Klubs vorsehen, die in eine höhere Liga aufsteigen.
 - d. Die Nachwuchsförderung sowie die Frauenförderung im Klub sind während fünf Jahren mindestens im gleichen Umfang weiterzuführen wie in der Saison 2018/2019.
 
-<sup>7</sup> Der Klub berichtet dem Bund jährlich über die Einhaltung der Bedingungen nach Absatz 6. Der Bundesrat legt die Einzelheiten der Berichterstattung und ihrer Veröffentlichung fest. Er kann Bestimmungen zur Verhinderung von Missbräuchen erlassen.[^60]
+<sup>7</sup> Der Klub berichtet dem Bund jährlich über die Einhaltung der Bedingungen nach Absatz 6. Der Bundesrat legt die Einzelheiten der Berichterstattung und ihrer Veröffentlichung fest. Er kann Bestimmungen zur Verhinderung von Missbräuchen erlassen.[^63]
 
-<sup>8</sup> Werden Bedingungen nach Absatz 6 oder die Pflicht nach Absatz 7 erster Satz nicht eingehalten, so richtet sich die Rückforderung der Beiträge nach dem Subventionsgesetz vom 5. Oktober 1990[^61].
+<sup>8</sup> Werden Bedingungen nach Absatz 6 Buchstabe a oder d oder die Pflicht nach Absatz 7 erster Satz nicht eingehalten, so richtet sich die Rückforderung der Beiträge nach dem Subventionsgesetz vom 5. Oktober 1990[^64]. Werden die Bedingungen nach Absatz 6 Buchstabe b oder c nicht eingehalten, so hat ein Klub diejenigen Beiträge zurückzuerstatten, die 50 Prozent der entgangenen Ticketeinnahmen nach Absatz 4 übersteigen.[^65]
 
-<sup>9</sup> Gesuche für Spiele zwischen dem 29. Oktober 2020 und dem 31. Dezember 2020 können bis zum 30. April 2021 eingereicht werden.[^62]
+<sup>9</sup> Gesuche für Spiele zwischen dem 29. Oktober 2020 und dem 31. Dezember 2020 können bis zum 30. April 2021 eingereicht werden.[^66]
 
-###### Art. 13[^63] Massnahmen im Sportbereich: Darlehen für Klubs des professionellen und semiprofessionellen Mannschaftssports
+###### Art. 13[^67] Massnahmen im Sportbereich: Darlehen für Klubs des professionellen und semiprofessionellen Mannschaftssports
 
 <sup>1</sup> Der Bund kann Klubs nach Artikel 12*b* Absatz 1, die grundsätzlich solvent sind, die aber auch nach Gewährung der Beiträge nach Artikel 12*b* von Liquiditätsengpässen bedroht sind, mit zinslosen Darlehen von insgesamt höchstens 235 Millionen Franken unterstützen. Diese sind innerhalb von höchstens zehn Jahren zurückzuzahlen. Die Darlehensnehmer bringen vom Bund anerkannte Sicherheiten im Umfang von mindestens 25 Prozent bei.
 
@@ -332,16 +334,16 @@ Die Beiträge sind an folgende Bedingungen geknüpft:
 
 Der Bundesrat ergreift im Medienbereich die folgenden Massnahmen:
 
-- a. Der Bund trägt die vollen Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen der Regional- und Lokalpresse (Art. 16 Abs. 4 Bst. a des Postgesetzes vom 17. Dez. 2010[^64]) durch die Schweizerische Post im Umfang der am 1. Juni 2020 geltenden Tarife.
+- a. Der Bund trägt die vollen Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen der Regional- und Lokalpresse (Art. 16 Abs. 4 Bst. a des Postgesetzes vom 17. Dez. 2010[^68]) durch die Schweizerische Post im Umfang der am 1. Juni 2020 geltenden Tarife.
 - b. Er beteiligt sich an den Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen der überregionalen und nationalen Presse durch die Schweizerische Post mit 27 Rappen pro Exemplar.
 - c. Die Abonnementskosten der Basisdienste Text der Nachrichtenagentur Keystone-SDA werden in Bezug auf die Nutzungsrechte für elektronische Medien im Umfang der am 1. Juni 2020 geltenden Tarife aus bisher nicht verwendetem Ertrag aus der Abgabe für Radio und Fernsehen getragen; es ist ein Kostendach von 10 Millionen Franken einzuhalten.
-- d.[^65]
+- d.[^69]
   das Bundesamt für Kommunikation kann auf Gesuch hin Zahlungen aus der Abgabe für Radio und Fernsehen an folgende private Radio- und Fernsehunternehmen tätigen:
   - 1. die kommerziellen Radiostationen mit einer gültigen FM-Konzession,
   - 2. komplementäre Radiostationen mit einer Konzession,
   - 3. konzessionierte regionale TV-Stationen.
 
-<sup>1bis</sup> Die Zahlungen nach Absatz 1 Buchstabe d erfolgen auf der Grundlage des belegten Rückgangs der Einnahmen aus Werbung und Sponsoring zwischen 2019 und 2021, wobei höchstens 20 Millionen Franken ausbezahlt werden. Voraussetzung für die Gewährung dieser Hilfe ist die schriftliche Zusicherung der Hilfeempfängerinnen und -empfänger gegenüber dem Bundesamt für Kommunikation, das erhaltene Geld zurückzuzahlen, wenn für das Jahr 2021 eine Dividende ausbezahlt wird.[^66]
+<sup>1bis</sup> Die Zahlungen nach Absatz 1 Buchstabe d erfolgen auf der Grundlage des belegten Rückgangs der Einnahmen aus Werbung und Sponsoring zwischen 2019 und 2021, wobei höchstens 20 Millionen Franken ausbezahlt werden. Voraussetzung für die Gewährung dieser Hilfe ist die schriftliche Zusicherung der Hilfeempfängerinnen und -empfänger gegenüber dem Bundesamt für Kommunikation, das erhaltene Geld zurückzuzahlen, wenn für das Jahr 2021 eine Dividende ausbezahlt wird.[^70]
 
 <sup>2</sup> Er hebt die Massnahmen spätestens beim Inkrafttreten eines Bundesgesetzes, das Massnahmen zugunsten der Medien vorsieht, auf.
 
@@ -353,9 +355,9 @@ Der Bundesrat ergreift im Medienbereich die folgenden Massnahmen:
 
 ###### Art. 15 Massnahmen zur Entschädigung des Erwerbsausfalls
 
-<sup>1</sup> Der Bundesrat kann die Ausrichtung von Entschädigungen des Erwerbsausfalls bei Personen vorsehen, die ihre Erwerbstätigkeit aufgrund von Massnahmen im Zusammenhang mit der Bewältigung der Covid-19-Epidemie unterbrechen oder massgeblich einschränken müssen. Nur Personen mit einem Erwerbs- oder Lohnausfall, die in ihrer Unternehmung eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen Umsatz in den Jahren 2015–2019 haben, gelten in ihrer Erwerbstätigkeit als massgeblich eingeschränkt.[^67]
+<sup>1</sup> Der Bundesrat kann die Ausrichtung von Entschädigungen des Erwerbsausfalls bei Personen vorsehen, die ihre Erwerbstätigkeit aufgrund von Massnahmen im Zusammenhang mit der Bewältigung der Covid-19-Epidemie unterbrechen oder massgeblich einschränken müssen. Nur Personen mit einem Erwerbs- oder Lohnausfall, die in ihrer Unternehmung eine Umsatzeinbusse von mindestens 30 Prozent im Vergleich zum durchschnittlichen Umsatz in den Jahren 2015–2019 haben, gelten in ihrer Erwerbstätigkeit als massgeblich eingeschränkt.[^71]
 
-<sup>2</sup> Zu den Anspruchsberechtigten gehören insbesondere auch Selbstständige nach Artikel 12 des Bundesgesetzes vom 6. Oktober 2000[^68] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sowie Personen in arbeitgeberähnlicher Stellung.
+<sup>2</sup> Zu den Anspruchsberechtigten gehören insbesondere auch Selbstständige nach Artikel 12 des Bundesgesetzes vom 6. Oktober 2000[^72] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sowie Personen in arbeitgeberähnlicher Stellung.
 
 <sup>3</sup>
 
@@ -369,7 +371,7 @@ Der Bundesrat kann Bestimmungen erlassen über:
 
 <sup>4</sup> Der Bundesrat stellt sicher, dass Entschädigungen auf der Grundlage des selbstdeklarierten Erwerbsausfalls ausgerichtet werden. Die Richtigkeit der Angaben wird insbesondere mittels Stichproben überprüft.
 
-<sup>5</sup> Der Bundesrat kann die Bestimmungen des ATSG anwendbar erklären. Er kann Abweichungen von Artikel 24 Absatz 1 ATSG betreffend das Erlöschen des Anspruchs und Artikel 49 Absatz 1 ATSG betreffend die Anwendbarkeit des formlosen Verfahrens vorsehen.
+<sup>5</sup> Der Bundesrat kann die Bestimmungen des ATSG anwendbar erklären. Er kann Abweichungen von Artikel 24 Absatz 1 ATSG betreffend das Erlöschen des Anspruchs und Artikel 49 Absatz 1 ATSG betreffend die Anwendbarkeit des formlosen Verfahrens vorsehen.[^73]
 
 ###### Art. 16 Massnahme im Bereich der beruflichen Vorsorge
 
@@ -379,24 +381,24 @@ Der Bundesrat kann zur Überbrückung von Liquiditätsengpässen vorsehen, dass 
 
 <sup>1</sup>
 
-Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^69] (AVIG) abweichende Bestimmungen erlassen über:
+Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^74] (AVIG) abweichende Bestimmungen erlassen über:
 
 - a. den Anspruch und die Auszahlung der Kurzarbeitsentschädigung für Berufsbildnerinnen und Berufsbildner, die sich um Lernende kümmern;
-- b.[^70] die Nichtberücksichtigung der Abrechnungsperioden ab dem 1. März 2020, für die der Arbeitsausfall 85 Prozent der betrieblichen Arbeitszeit (Art. 35 Abs. 1<sup>bis</sup> AVIG) überschritten hat;
+- b.[^75] die Nichtberücksichtigung der Abrechnungsperioden ab dem 1. März 2020, für die der Arbeitsausfall 85 Prozent der betrieblichen Arbeitszeit (Art. 35 Abs. 1<sup>bis</sup> AVIG) überschritten hat;
 - c. die Verlängerung der Rahmenfrist für den Leistungsbezug und für die Beitragszeit für Versicherte, die zwischen dem 1. März 2020 und dem 31. August 2020 Anspruch auf maximal 120 zusätzliche Taggelder gehabt haben;
 - d. den Ablauf des Verfahrens zur Voranmeldung von Kurzarbeit und zur Ausrichtung der Kurzarbeitsentschädigung sowie die Form von deren Auszahlung;
 - e. Anspruch und Auszahlung von Kurzarbeitsentschädigung für Mitarbeiterinnen und Mitarbeiter auf Abruf in unbefristeten Arbeitsverhältnissen;
-- f.[^71] Anspruch und Auszahlung von Kurzarbeitsentschädigung für Personen nach Artikel 33 Absatz 1 Buchstabe e AVIG;
-- g.[^72] die Karenzzeit nach Artikel 32 Absatz 2 AVIG;
-- h.[^73] die Höchstdauer der Kurzarbeitsentschädigung nach Artikel 35 Absatz 2 AVIG.
+- f.[^76] Anspruch und Auszahlung von Kurzarbeitsentschädigung für Personen nach Artikel 33 Absatz 1 Buchstabe e AVIG;
+- g.[^77] die Karenzzeit nach Artikel 32 Absatz 2 AVIG;
+- h.[^78] die Höchstdauer der Kurzarbeitsentschädigung nach Artikel 35 Absatz 2 AVIG.
 
-<sup>2</sup> Alle anspruchsberechtigten Personen gemäss AVIG erhalten für die Kontrollperioden März, April und Mai 2021 zusätzlich höchstens 66 Taggelder. Der aktuelle Anspruch auf die Höchstzahl an Taggeldern nach Artikel 27 AVIG wird dadurch nicht belastet.[^74]
+<sup>2</sup> Alle anspruchsberechtigten Personen gemäss AVIG erhalten für die Kontrollperioden März, April und Mai 2021 zusätzlich höchstens 66 Taggelder. Der aktuelle Anspruch auf die Höchstzahl an Taggeldern nach Artikel 27 AVIG wird dadurch nicht belastet.[^79]
 
-<sup>3</sup> Für Versicherte, die Anspruch auf zusätzliche Taggelder nach Absatz 2 haben, wird die Rahmenfrist für den Leistungsbezug um die Dauer des zusätzlichen Taggeldbezuges verlängert. Die Rahmenfrist für die Beitragszeit wird bei Bedarf um dieselbe Dauer verlängert.[^75]
+<sup>3</sup> Für Versicherte, die Anspruch auf zusätzliche Taggelder nach Absatz 2 haben, wird die Rahmenfrist für den Leistungsbezug um die Dauer des zusätzlichen Taggeldbezuges verlängert. Die Rahmenfrist für die Beitragszeit wird bei Bedarf um dieselbe Dauer verlängert.[^80]
 
-###### Art. 17a[^76] Bemessung der Kurzarbeitsentschädigung bei tiefen Einkommen
+###### Art. 17a[^81] Bemessung der Kurzarbeitsentschädigung bei tiefen Einkommen
 
-In Abweichung des AVIG[^77] bemisst sich die Kurzarbeitsentschädigung wie folgt:
+In Abweichung des AVIG[^82] bemisst sich die Kurzarbeitsentschädigung wie folgt:
 
 - a.
   bei einem monatlichen Einkommen für ein Vollzeitpensum:
@@ -405,15 +407,15 @@ In Abweichung des AVIG[^77] bemisst sich die Kurzarbeitsentschädigung wie folgt
   - 3. ab 4340 Franken ist Artikel 34 Absatz 1 AVIG unverändert anwendbar;
 - b. bei einem Teilzeitpensum werden das Einkommen und der Mindestbetrag für die Kurzarbeitsentschädigung gemäss Buchstabe a im Verhältnis zum Arbeitspensum berechnet.
 
-###### Art. 17b[^78] Voranmeldung, Dauer und rückwirkende Gewährung der Kurzarbeit
+###### Art. 17b[^83] Voranmeldung, Dauer und rückwirkende Gewährung der Kurzarbeit
 
-<sup>1</sup> In Abweichung von Artikel 36 Absatz 1 AVIG[^79] ist keine Voranmeldefrist für Kurzarbeit einzuhalten. Die Voranmeldung ist zu erneuern, wenn die Kurzarbeit länger als sechs Monate dauert. Ab dem 1. Juli 2021 darf Kurzarbeit mit einer Dauer von mehr als drei Monaten längstens bis zum 31. Dezember 2021 bewilligt werden. Für rückwirkende Anpassungen einer bestehenden Voranmeldung ist ein entsprechendes Gesuch bis am 30. April 2021 bei der kantonalen Amtsstelle einzureichen.
+<sup>1</sup> In Abweichung von Artikel 36 Absatz 1 AVIG[^84] ist keine Voranmeldefrist für Kurzarbeit einzuhalten. Die Voranmeldung ist zu erneuern, wenn die Kurzarbeit länger als sechs Monate dauert. Ab dem 1. Juli 2021 darf Kurzarbeit mit einer Dauer von mehr als drei Monaten längstens bis zum 31. Dezember 2021 bewilligt werden. Für rückwirkende Anpassungen einer bestehenden Voranmeldung ist ein entsprechendes Gesuch bis am 30. April 2021 bei der kantonalen Amtsstelle einzureichen.
 
 <sup>2</sup> Betrieben, die aufgrund der seit dem 18. Dezember 2020 beschlossenen behördlichen Massnahmen von Kurzarbeit betroffen sind, wird der Beginn der Kurzarbeit in Abweichung von Artikel 36 Absatz 1 AVIG auf Gesuch hin rückwirkend auf das Inkrafttreten der entsprechenden Massnahme bewilligt. Das Gesuch ist bis zum 30. April 2021 bei der kantonalen Amtsstelle einzureichen.
 
 <sup>3</sup> Neu entstandene Entschädigungsansprüche nach den Absätzen 1 und 2 sind in Abweichung von Artikel 38 Absatz 1 AVIG bis zum 30. April 2021 bei der zuständigen Arbeitslosenkasse geltend zu machen.
 
-###### Art. 17c[^80] Massnahmen zugunsten von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung
+###### Art. 17c[^85] Massnahmen zugunsten von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung
 
 <sup>1</sup> Der Bund richtet Finanzhilfen an Kantone aus, die an von der öffentlichen Hand geführte Institutionen der familienergänzenden Kinderbetreuung Ausfallentschädigungen ausgerichtet haben für entgangene Betreuungsbeiträge der Eltern aufgrund der Massnahmen zur Bekämpfung der Covid-19-Epidemie.
 
@@ -421,7 +423,7 @@ In Abweichung des AVIG[^77] bemisst sich die Kurzarbeitsentschädigung wie folgt
 
 <sup>3</sup> Der Bundesrat regelt die Einzelheiten in einer Verordnung.
 
-###### Art. 17d[^81] Gewährung von Vorschüssen
+###### Art. 17d[^86] Gewährung von Vorschüssen
 
 Kann ein Covid-19-Hilfegesuch (Kurzarbeitsentschädigung, Härtefall, sektorielle Unterstützung) nicht innert 30 Tagen bearbeitet werden, da die Berechnung des Anspruchs aufgrund der Tätigkeiten der anspruchsberechtigten Person schwierig ist, so können die zuständigen Behörden nach einem vereinfachten Verfahren Vorschüsse gewähren.
 
@@ -437,7 +439,7 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 
 ###### Art. 20 Änderung eines anderen Erlasses
 
-...[^82]
+...[^87]
 
 ###### Art. 21 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -451,13 +453,15 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 
 <sup>5</sup> Artikel 15 gilt bis zum 30. Juni 2021.
 
-<sup>6</sup> Die Geltungsdauer von Artikel 1 nach Absatz 4 wird bis zum 31. Dezember 2031 verlängert.[^83]
+<sup>6</sup> Die Geltungsdauer von Artikel 1 nach Absatz 4 wird bis zum 31. Dezember 2031 verlängert.[^88]
 
-<sup>7</sup> Die Geltungsdauer von Artikel 17 Buchstaben a und c nach Absatz 4 wird bis zum 31. Dezember 2023 verlängert.[^84]
+<sup>7</sup> Die Geltungsdauer von Artikel 17 Buchstaben a und c nach Absatz 4 wird bis zum 31. Dezember 2023 verlängert.[^89]
 
-<sup>8</sup> Die Geltungsdauer von Artikel 9 Buchstabe c wird bis zum 31. Dezember 2031 verlängert.[^85]
+<sup>8</sup> Die Geltungsdauer von Artikel 9 Buchstabe c wird bis zum 31. Dezember 2031 verlängert.[^90]
 
-<sup>9</sup> In Abweichung von Absatz 2 tritt Artikel 17 Buchstabe e rückwirkend auf den 1. September 2020 in Kraft und gilt bis zum 31. Dezember 2021.[^86]
+<sup>9</sup> In Abweichung von Absatz 2 tritt Artikel 17 Buchstabe e rückwirkend auf den 1. September 2020 in Kraft und gilt bis zum 31. Dezember 2021.[^91]
+
+<sup>10</sup> Die Geltungsdauer von Artikel 15 nach Absatz 5 wird bis zum 31. Dezember 2021 verlängert.[^92]
 
 [^1]: SR 101
 [^2]: BBl 2020 6563
@@ -465,83 +469,89 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 [^4]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen) (AS 2020 5821; BBl 2020 8819). Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
 [^5]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
 [^6]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^7]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^8]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
-[^9]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^7]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen), in Kraft vom 19. Juni 2021 bis zum 31. Dez. 2021 (AS 2021 354; BBl 2021 1093).
+[^8]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^9]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
 [^10]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
 [^11]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
 [^12]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^13]: TTIQ = Testen, Tracing, Isolation, Quarantäne
-[^14]: SR 822.11
-[^15]: SR 832.20
-[^16]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^13]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^14]: TTIQ = Testen, Tracing, Isolation, Quarantäne
+[^15]: SR 822.11
+[^16]: SR 832.20
 [^17]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
 [^18]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^19]: SR 142.20
-[^20]: SR 142.31
-[^21]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
-[^22]: SR 210
-[^23]: SR 220
-[^24]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^25]: SR 281.1
-[^26]: SR 220
-[^27]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Nov. 2020 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^28]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^29]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^30]: Fassung des dritten Satzes gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^31]: Dritter Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^32]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 30. April 2022 (AS 2021 153; BBl 2021 285).
-[^33]: SR 172.056.1
-[^34]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^35]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^36]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^37]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen) (AS 2020 5821; BBl 2020 8819). Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^38]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^39]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^19]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^20]: SR 142.20
+[^21]: SR 142.31
+[^22]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
+[^23]: Art. 8 gilt bis zur Inkraftsetzung der Bestimmungen über die Durchführung der Generalversammlung der Änderung vom 19. Juni 2020 des Obligationenrechts (Aktienrecht), längstens aber bis zum 31. Dez. 2023 (AS 2021 354).
+[^24]: SR 210
+[^25]: SR 220
+[^26]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^27]: SR 281.1
+[^28]: SR 220
+[^29]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Nov. 2020 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^30]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^31]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^32]: Fassung des dritten Satzes gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^33]: Dritter Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^34]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 30. April 2022 (AS 2021 153; BBl 2021 285).
+[^35]: SR 172.056.1
+[^36]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^37]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^38]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^39]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen) (AS 2020 5821; BBl 2020 8819). Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
 [^40]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^41]: SR 642.11
+[^41]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
 [^42]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^43]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^44]: AS 2020 1077 1207 1233 3799
-[^45]: SR 951.26
-[^46]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^47]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^48]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^49]: Aufgehoben durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), mit Wirkung vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^50]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^51]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^52]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen) (AS 2020 5821; BBl 2020 8819). Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^53]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^54]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2031 (AS 2020 5821; BBl 2020 8819).
-[^55]: SR 831.10
-[^56]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^57]: Aufgehoben durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), mit Wirkung vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^58]: Sechster Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^59]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^60]: Dritter Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^61]: SR 616.1
-[^62]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^63]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^64]: SR 783.0
-[^65]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^66]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^67]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. April 2021 bis zum 30.Juni 2021 (AS 2021 153; BBl 2021 285).
-[^68]: SR 830.1
-[^69]: SR 837.0
-[^70]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2023 (AS 2020 5821; BBl 2020 8819).
-[^71]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^72]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^73]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
-[^74]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2023 (AS 2021 153; BBl 2021 285).
-[^75]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2023 (AS 2021 153; BBl 2021 285).
-[^76]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 30. Juni 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285).
-[^77]: SR 837.0
-[^78]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021, Abs. 1 in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^79]: SR 837.0
-[^80]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
-[^81]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^82]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
-[^83]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^84]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^85]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
-[^86]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^43]: SR 642.11
+[^44]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^45]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^46]: AS 2020 1077 1207 1233 3799
+[^47]: SR 951.26
+[^48]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^49]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^50]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^51]: Aufgehoben durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), mit Wirkung vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^52]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^53]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^54]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen) (AS 2020 5821; BBl 2020 8819). Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^55]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^56]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2031 (AS 2020 5821; BBl 2020 8819).
+[^57]: SR 831.10
+[^58]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^59]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen), in Kraft vom 19. Juni 2021 bis zum 31. Dez. 2021 (AS 2021 354; BBl 2021 1093).
+[^60]: Aufgehoben durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), mit Wirkung vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^61]: Sechster Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^62]: Fassung gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^63]: Dritter Satz eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^64]: SR 616.1
+[^65]: Fassung gemäss Ziff. I des BG vom 18. Juni 2021 (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen), in Kraft vom 19. Juni 2021 bis zum 31. Dez. 2021 (AS 2021 354; BBl 2021 1093).
+[^66]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Jan. 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^67]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^68]: SR 783.0
+[^69]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^70]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^71]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. April 2021 bis zum 30. Juni 2021 (AS 2021 153; BBl 2021 285).
+[^72]: SR 830.1
+[^73]: In Kraft bis 31. Dez. 2021 (Art. 21 Abs. 10).
+[^74]: SR 837.0
+[^75]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2023 (AS 2020 5821; BBl 2020 8819).
+[^76]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^77]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^78]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
+[^79]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2023 (AS 2021 153; BBl 2021 285).
+[^80]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2023 (AS 2021 153; BBl 2021 285).
+[^81]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821, 2021 153, 2021 354; BBl 2020 8819, 2021 285, 2021 1093).
+[^82]: SR 837.0
+[^83]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021, Abs. 1 in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^84]: SR 837.0
+[^85]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2022 (AS 2021 153; BBl 2021 285).
+[^86]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^87]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
+[^88]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^89]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^90]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^91]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^92]: Eingefügt durch Ziff. I des BG vom 18. Juni 2021 (Erwerbsausfallentschädigung, Sport und Kapazitätsbeschränkungen), in Kraft vom 19. Juni 2021 bis zum 31. Dez. 2021 (AS 2021 354; BBl 2021 1093).
