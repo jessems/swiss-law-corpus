@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "901.811"
 title: "Ordonnance concernant les mesures de soutien aux entreprises jurassiennes en difficulté suite à l’épidémie de COVID-19"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/206311/fr"
+version: "2021-06-19"
+source: "https://www.lexfind.ch/tolv/209046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33226"
 format: "pdf"
 ---
@@ -318,10 +318,18 @@ analogie.13)
 
 Formes d’aides
 Contributions non remboursables
- Max. 20 % du chiffre d’affaires moyen 2018 et 20199)
+ Max. 20 % du chiffre d’affaires moyen 2018 et 2019. Ce maximum est porté
+à 30 % pour les entreprises visées à l'article 8a, alinéa 1, de l’ordonnance
+fédérale sur les cas de rigueur COVID-192) lorsque leur chiffre d'affaires a
+reculé de plus de 70 % par rapport au chiffre d'affaires moyen des exercices
+2018 et 20199)13)15)
  Max. 80 % des charges incompressibles non couvertes de l’année de
 référence9)
- Max. 1 million de francs par entreprise12)
+ Max. 1 million de francs par entreprise. Ce maximum est porté à 1,5 million
+de francs pour les entreprises visées à l'article 8a, alinéa 1, de l’ordonnance
+fédérale sur les cas de rigueur COVID-192) lorsque leur chiffre d'affaires a
+reculé de plus de 70 % par rapport au chiffre d'affaires moyen des exercices
+2018 et 201912)13)15)
  Des avances peuvent être versées pour les entreprises qui ont dû cesser
 leurs activités ou ont été fortement touchées entre le 1 er novembre 2020 et
 le 30 juin 2021, selon les modalités suivantes11)12) :
@@ -351,14 +359,16 @@ Prêts
 Cautionnements ou garanties
  Max. 25 % du chiffre d’affaires moyen 2018 et 2019
  Max. 1 million de francs par entreprise
- Durée max. : 10 ans
-En cas de cumul entre ces formes d’aides, celles-ci ne peuvent pas dépasser
-au total 25 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni
-1,5 million de francs par entreprise.12)
-
 8
 
 901.811
+
+
+Durée max. : 10 ans
+
+En cas de cumul entre ces formes d’aides, celles-ci ne peuvent pas dépasser
+au total 25 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni
+1,5 million de francs par entreprise.12)
 Eléments financiers déterminants9)
 Chiffres d’affaires des années 2018 et suivantes
 Bilans des années 2018 et suivantes
@@ -391,14 +401,15 @@ conséquences de l’épidémie de COVID-19.9)
 Il incombe également à l’entreprise de démontrer de manière crédible que l’aide
 apportée contribuera à rétablir son équilibre financier à moyen terme.
 
+9
+
+901.811
+
 Justificatifs à fournir
 Il incombe à l’entreprise de fournir notamment les documents et moyens de
 preuve suivants :
 …8)
 Bouclement comptable de la période considérée9)
-9
-
-901.811
 Comptes annuels 2018 et 2019
 Copies des deux dernières décisions de taxation fiscale en force de l’entreprise
 et des ayants droit économiques détenant plus du tiers de la société
@@ -717,6 +728,10 @@ RS 951.262
 12) Nouvelle teneur selon le ch. I de l'ordonnance du 13 avril 2021, en vigueur depuis le 1 er avril
 2021
 13) Introduit par le ch. I de l'ordonnance du 13 avril 2021, en vigueur depuis le 1 er avril 2021
+14) Nouvelle teneur selon le ch. I de l'ordonnance du 13 avril 2021, en vigueur depuis le 1 er avril
+2021
+15) Nouvelle teneur selon le ch. I de l'ordonnance du 7 septembre 2021, en vigueur depuis le
+19 juin 2021
 2)
 
 18
