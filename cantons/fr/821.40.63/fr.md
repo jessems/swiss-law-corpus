@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2021-05-14"
-source: "https://www.lexfind.ch/tolv/206524/fr"
+version: "2021-06-19"
+source: "https://www.lexfind.ch/tolv/207527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien aux cas de
 rigueur (OMECR COVID-19)
-du 16.11.2020 (version entrée en vigueur le 14.05.2021)
+du 16.11.2020 (version entrée en vigueur le 19.06.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
@@ -527,13 +527,13 @@ des exercices 2018 et 2019, mais au maximum à 1 million de francs par entrepris
 …
 1b
 Quelles que soient la forme de l'aide et sa procédure d'octroi, le montant total ne peut en principe pas dépasser au final la perte financière réelle documentée (à savoir la perte équivalant au résultat net avant impôts et amortissements) pour la période correspondant à l'aide.
+1c
+Le plafond de l'alinéa 1 peut être relevé à 30 % si le chiffre d'affaires de la
+demanderesse a reculé de plus de 70 % par rapport au chiffre d'affaires
+moyen des exercices 2018 et 2019, mais au maximum à 1,5 million de francs
+par entreprise pour l'entier de la période au sens de l'article 16.
 2
 Il peut être décidé et versé en plusieurs étapes.
-Art. 16
-Durée
-1
-Les mesures prévues par la présente ordonnance s'étendent du 1er avril 2020
-au 30 juin 2021.
 
 12
 
@@ -541,6 +541,12 @@ au 30 juin 2021.
 
 COVID-19, soutien aux cas de rigueur – O
 
+Art. 16
+Durée
+1
+Les mesures prévues par la présente ordonnance s'étendent du 1er avril 2020
+au 30 juin 2021.
+2
 Pour les entreprises qui ont dû fermer, sur décision des autorités fédérales
 ou cantonales, au moins quarante jours entre le 1 er novembre 2020 et le
 30 juin 2021, les mesures sont prolongées tant que les fermetures sont ordonnées, mais au plus tard jusqu'au 30 juin 2021.
@@ -548,8 +554,6 @@ ou cantonales, au moins quarante jours entre le 1 er novembre 2020 et le
 En cas de réouverture partielle autorisée dans le domaine de l'hôtellerie-restauration uniquement (usage des terrasses), l'alinéa 2 reste pleinement applicable.
 3
 La durée totale de l'aide ne peut excéder quinze mois.
-2
-
 Art. 16a Dérogation – Importance majeure ou systémique
 1
 Pour des cas exceptionnels, qui représentent une importance majeure ou
@@ -574,22 +578,21 @@ d) le décompte des indemnités RHT ou des APG touchées et leurs pendants canto
 à la demande, le cas échéant le décompte des soutiens touchés sur la
 base de l'OMEB COVID-19 et de l'OMAF COVID-19;
 e) …
-f)
-l'attestation que l'entreprise est à jour s'agissant de sa situation fiscale,
-notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à
-la source de ses employé-e-s;
+
 13
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 
-g)
-h)
-i)
+f)
 
-un extrait récent du registre des poursuites;
-…
+l'attestation que l'entreprise est à jour s'agissant de sa situation fiscale,
+notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à
+la source de ses employé-e-s;
+g) un extrait récent du registre des poursuites;
+h) …
+i)
 l'avis de taxation du ou des ayants droit économiques dont la participation au capital de la société atteint au moins un tiers dudit capital au
 sens de l'article 12 al. 2;
 j)
@@ -621,18 +624,20 @@ Elles annexent à leur demande:
 a) les états financiers, soit au minimum leurs bilans et comptes de pertes et
 profits des années 2018 et 2019;
 b) les recettes hors TVA réparties mensuellement;
-c) les justificatifs permettant d'attester les recettes indiquées sous la
-lettre b (extraits des comptes de produits et attestations bancaires, lectures des caisses enregistreuses);
-d) un extrait récent du registre des poursuites;
-e) la copie du contrat de bail ou l'attestation de la dette hypothécaire;
+
 14
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 
-f)
+c)
 
+les justificatifs permettant d'attester les recettes indiquées sous la
+lettre b (extraits des comptes de produits et attestations bancaires, lectures des caisses enregistreuses);
+d) un extrait récent du registre des poursuites;
+e) la copie du contrat de bail ou l'attestation de la dette hypothécaire;
+f)
 la copie d'une pièce d'identité du ou des représentants de la demanderesse.
 3
 En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa 2 let. b et c actualisés au mois faisant l'objet de la demande doivent être
@@ -664,6 +669,13 @@ la forme d'un prêt pour tout ou partie du montant de dite aide.
 4
 En cas de retrait de la demande en procédure ordinaire au profit d'un traitement en procédure allégée, la demanderesse n'est plus autorisée à déposer à la
 suite une nouvelle demande complémentaire en procédure ordinaire.
+
+15
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Art. 17c Secteur
 1
 Les entreprises dont les domaines d'activité sont clairement délimités au
@@ -672,18 +684,11 @@ exigences énoncées aux articles 5 al. 1 let. c, 6 al. 1 let. c, 11 al. 1 et 4 
 de la présente ordonnance soit vérifié séparément pour chaque secteur.
 2
 Dans ce cas, l'article 10 al. 1 de la présente ordonnance s'applique séparément à chaque secteur considéré.
-15
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
-
+3
 Chaque secteur fera l'objet d'une demande spécifique qui sera traitée par
 l'autorité compétente.
 4
 Les entreprises dont le domaine d'activité culturel engendre un chiffre d'affaires inférieur à 50 % de leur chiffre d'affaires total peuvent déposer une demande d'aide au sens de la présente ordonnance.
-3
-
 Art. 17d
 
 Entreprises dont le chiffre d'affaires est supérieur à 5 millions de
@@ -708,19 +713,20 @@ c) …
 d) …
 2
 Une première demande au sens de l'article 17 al. 1 peut être introduite à partir de n'importe laquelle des périodes mentionnées dans le précédent alinéa.
-3
-Pour les demandes en procédure allégée au sens de l'article 17a, la demande
-d'aide est introduite d'ici au 30 juin 2021.
-4
-Pour les entreprises qui déposent une demande en procédure ordinaire pour
-une période qui suit une aide en procédure allégée, le délai de l'alinéa 1 s'applique à compter de la réception du décompte final selon l'article 13a al. 3
-let. c.
 
 16
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
+
+Pour les demandes en procédure allégée au sens de l'article 17a, la demande
+d'aide est introduite d'ici au 30 juin 2021.
+4
+Pour les entreprises qui déposent une demande en procédure ordinaire pour
+une période qui suit une aide en procédure allégée, le délai de l'alinéa 1 s'applique à compter de la réception du décompte final selon l'article 13a al. 3
+let. c.
+3
 
 Art. 19
 Compétences décisionnelle et financières
@@ -761,16 +767,16 @@ Comptabilisation
 1
 Les contributions versées au titre de la présente ordonnance doivent être
 identifiées de manière spécifique dans les comptes de l'Etat.
-2
-L'Administration des finances fournit les instructions nécessaires à cet effet.
-3
-Le montant de la contribution octroyée par l'Etat au sens de la présente ordonnance fera partie intégrante de la comptabilité commerciale de l'entité bénéficiaire.
-
 17
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
+
+L'Administration des finances fournit les instructions nécessaires à cet effet.
+Le montant de la contribution octroyée par l'Etat au sens de la présente ordonnance fera partie intégrante de la comptabilité commerciale de l'entité bénéficiaire.
+2
+3
 
 Art. 21
 Contrôles
@@ -808,18 +814,20 @@ leur(s) tâche(s) légale(s) respective(s), sous réserve de l'existence d'une d
 3
 Le Service est responsable du traitement des données. Il peut déléguer cette
 tâche à un tiers externe à l'administration.
-4
+
+18
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Tout traitement de données effectué directement par le Service ou par un
 tiers mandaté est soumis à la législation sur la protection des données, notamment en matière d'utilisation, de conservation des données d'accès, de mesures techniques et organisationnelles, de transferts de données et d'hébergement.
 5
 La décision d'octroi de l'aide prévoit que le canton peut se procurer des données sur l'entreprise concernée auprès d'autres services de la Confédération et
 des cantons ou qu'il peut communiquer à ces services des données sur l'entreprise, dans la mesure où celles-ci sont nécessaires à l'examen des demandes, à
 la gestion des aides et à la lutte contre les abus.
-18
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
+4
 
 Art. 24
 
@@ -852,7 +860,13 @@ Art. 24a Droit transitoire relatif à la modification du 8 février 2021
 1
 Le droit faisant suite à la modification du 8 février 2021 de la présente or donnance est applicable à toutes les demandes pendantes et rétroactivement à
 toutes les demandes déjà traitées, quelle que soit la décision prise, à la condition qu'elle concerne une demande d'aide recevable à compter du 1 er novembre 2020.
-2
+
+19
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 La révision des décisions s'effectue d'office par le Service, ou sur requête
 des demanderesses. Au besoin, le Service demande les pièces complémentaires nécessaires selon les articles 17 al. 2 et 17a al. 2 afin que les conditions
 d'octroi soient conformes aux exigences minimales des articles 14 et suivants
@@ -863,12 +877,7 @@ traitées selon dite procédure, sous réserve qu'elles remplissent les critère
 d'éligibilité.
 4
 Les demandes déposées dans le cadre de l'article 4a OPCR-Gastro COVID19 sont traitées d'office en procédure allégée au sens de l'article 17a. Est réservée une nouvelle demande en procédure ordinaire.
-
-19
-
-821.40.63
-
-COVID-19, soutien aux cas de rigueur – O
+2
 
 Art. 24b Droit transitoire relatif à la modification du 4 mai 2021
 1
@@ -894,13 +903,20 @@ L'alinéa 1 n'est pas applicable pour les cas d'assouplissement qui impliquent u
 2
 La participation de la Confédération aux mesures cantonales prévues par la
 présente ordonnance est conditionnée à l'approbation de celle-ci par le Secrétariat d'Etat à l'économie (SECO).
+
+20
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Art. 26
 Durée de validité
 1
 La présente ordonnance reste en vigueur jusqu'au 31 décembre 2021. Selon
 l'évolution de la situation, sa durée de validité peut être prolongée.
 
-20
+21
 
 821.40.63
 
@@ -1062,7 +1078,7 @@ introduit
 modifié
 modifié
 
-21
+22
 
 Entrée en
 vigueur
@@ -1332,7 +1348,7 @@ modifié
 introduit
 introduit
 
-22
+23
 
 Entrée en
 vigueur
@@ -1606,7 +1622,7 @@ modifié
 modifié
 modifié
 
-23
+24
 
 Entrée en
 vigueur
@@ -1759,6 +1775,7 @@ Elément touché
 04.05.2021
 04.05.2021
 04.05.2021
+28.06.2021
 
 Art. 12 al. 2
 Art. 12 al. 3
@@ -1797,6 +1814,7 @@ Art. 21 al. 4
 Art. 21 al. 5
 Art. 24 al. 2
 Art. 24b
+Art. 15 al. 1c
 
 Type de
 modification
@@ -1837,6 +1855,7 @@ modifié
 introduit
 modifié
 introduit
+introduit
 
 Entrée en
 vigueur
@@ -1877,6 +1896,7 @@ vigueur
 14.05.2021
 14.05.2021
 14.05.2021
+19.06.2021
 
 Source (ROF depuis 2002)
 
@@ -1887,7 +1907,6 @@ vigueur
 12.02.2021
 12.02.2021
 12.02.2021
-12.02.2021
 
 Source (ROF depuis 2002)
 
@@ -1928,6 +1947,7 @@ Source (ROF depuis 2002)
 2021_049
 2021_049
 2021_049
+2021_074
 
 Tableau des modifications – Par article
 Elément touché
@@ -1936,7 +1956,6 @@ Art. 1 al. 2a
 Art. 1 al. 4
 Art. 2 al. 1
 Art. 2 al. 1a
-Art. 2 al. 1b
 
 Type de
 modification
@@ -1945,7 +1964,6 @@ introduit
 introduit
 modifié
 introduit
-introduit
 
 Adoption
 16.11.2020
@@ -1953,12 +1971,10 @@ Adoption
 08.02.2021
 08.02.2021
 08.02.2021
-08.02.2021
 
-24
+25
 
 2020_148
-2021_015
 2021_015
 2021_015
 2021_015
@@ -1968,6 +1984,7 @@ Adoption
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 2 al. 1b
 Art. 2 al. 2
 Art. 2 al. 2
 Art. 2 al. 3
@@ -2018,10 +2035,10 @@ Art. 9 al. 1, c)
 Art. 10 al. 1
 Art. 10 al. 1a
 Art. 10 al. 2
-Art. 10 al. 2, b)
 
 Type de
 modification
+introduit
 modifié
 modifié
 modifié
@@ -2071,10 +2088,10 @@ abrogé
 introduit
 modifié
 introduit
-modifié
 modifié
 
 Adoption
+08.02.2021
 01.12.2020
 08.02.2021
 01.12.2020
@@ -2125,12 +2142,12 @@ Adoption
 16.03.2021
 16.03.2021
 01.12.2020
-08.02.2021
 
-25
+26
 
 Entrée en
 vigueur
+12.02.2021
 01.12.2020
 12.02.2021
 01.12.2020
@@ -2181,9 +2198,9 @@ vigueur
 05.03.2021
 05.03.2021
 01.12.2020
-12.02.2021
 
 Source (ROF depuis 2002)
+2021_015
 2020_170
 2021_015
 2020_170
@@ -2234,12 +2251,12 @@ Source (ROF depuis 2002)
 2021_037
 2021_037
 2020_170
-2021_015
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 10 al. 2, b)
 Art. 10 al. 3
 Art. 10 al. 3
 Art. 10 al. 3
@@ -2290,7 +2307,6 @@ Art. 14
 Art. 14 al. 1
 Art. 14 al. 1
 Art. 14 al. 2
-Art. 14 al. 3
 
 Type de
 modification
@@ -2298,6 +2314,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 abrogé
@@ -2341,13 +2358,13 @@ introduit
 modifié
 modifié
 titre modifié
-modifié
 modifié
 modifié
 modifié
 
 Adoption
 08.02.2021
+08.02.2021
 16.03.2021
 04.05.2021
 01.12.2020
@@ -2396,14 +2413,14 @@ Adoption
 04.05.2021
 08.02.2021
 04.05.2021
-08.02.2021
 08.02.2021
 
-26
+27
 
 Entrée en
 vigueur
 12.02.2021
+12.02.2021
 05.03.2021
 14.05.2021
 01.12.2020
@@ -2452,11 +2469,11 @@ vigueur
 14.05.2021
 12.02.2021
 14.05.2021
-12.02.2021
 12.02.2021
 
 Source (ROF depuis 2002)
 2021_015
+2021_015
 2021_037
 2021_049
 2020_170
@@ -2505,13 +2522,13 @@ Source (ROF depuis 2002)
 2021_049
 2021_015
 2021_049
-2021_015
 2021_015
 
 821.40.63
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 14 al. 3
 Art. 14 al. 4
 Art. 14 al. 6
 Art. 14 al. 6
@@ -2526,6 +2543,7 @@ Art. 15 al. 1a
 Art. 15 al. 1b
 Art. 15 al. 1b
 Art. 15 al. 1b
+Art. 15 al. 1c
 Art. 15 al. 2
 Art. 16 al. 1
 Art. 16 al. 2
@@ -2561,25 +2579,25 @@ Art. 17c al. 2
 Art. 17c al. 4
 Art. 17d
 Art. 18 al. 1
-Art. 18 al. 1
-Art. 18 al. 1, a)
 
 Type de
 modification
-abrogé
 modifié
 abrogé
-introduit
-abrogé
 modifié
-modifié
-modifié
-modifié
-introduit
 abrogé
 introduit
+abrogé
 modifié
 modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
+modifié
+introduit
 introduit
 modifié
 introduit
@@ -2615,12 +2633,11 @@ modifié
 introduit
 introduit
 modifié
-modifié
-abrogé
 
 Adoption
 08.02.2021
 08.02.2021
+08.02.2021
 04.05.2021
 08.02.2021
 04.05.2021
@@ -2633,6 +2650,7 @@ Adoption
 08.02.2021
 16.03.2021
 04.05.2021
+28.06.2021
 01.12.2020
 08.02.2021
 08.02.2021
@@ -2666,17 +2684,16 @@ Adoption
 04.05.2021
 16.03.2021
 16.03.2021
-04.05.2021
-08.02.2021
 04.05.2021
 08.02.2021
 
-27
+28
 
 Entrée en
 vigueur
 12.02.2021
 12.02.2021
+12.02.2021
 14.05.2021
 12.02.2021
 14.05.2021
@@ -2689,6 +2706,7 @@ vigueur
 12.02.2021
 05.03.2021
 14.05.2021
+19.06.2021
 01.12.2020
 12.02.2021
 12.02.2021
@@ -2722,14 +2740,13 @@ vigueur
 14.05.2021
 05.03.2021
 05.03.2021
-14.05.2021
-12.02.2021
 14.05.2021
 12.02.2021
 
 Source (ROF depuis 2002)
 2021_015
 2021_015
+2021_015
 2021_049
 2021_015
 2021_049
@@ -2742,6 +2759,7 @@ Source (ROF depuis 2002)
 2021_015
 2021_037
 2021_049
+2021_074
 2020_170
 2021_015
 2021_015
@@ -2775,8 +2793,6 @@ Source (ROF depuis 2002)
 2021_049
 2021_037
 2021_037
-2021_049
-2021_015
 2021_049
 2021_015
 
@@ -2784,6 +2800,8 @@ Source (ROF depuis 2002)
 
 COVID-19, soutien aux cas de rigueur – O
 Elément touché
+Art. 18 al. 1
+Art. 18 al. 1, a)
 Art. 18 al. 1, b)
 Art. 18 al. 1, b)
 Art. 18 al. 1, c)
@@ -2820,6 +2838,8 @@ modifié
 abrogé
 modifié
 abrogé
+modifié
+abrogé
 introduit
 abrogé
 introduit
@@ -2847,6 +2867,8 @@ introduit
 modifié
 
 Adoption
+04.05.2021
+08.02.2021
 08.02.2021
 04.05.2021
 08.02.2021
@@ -2877,10 +2899,12 @@ Adoption
 08.02.2021
 08.02.2021
 
-28
+29
 
 Entrée en
 vigueur
+14.05.2021
+12.02.2021
 12.02.2021
 14.05.2021
 12.02.2021
@@ -2912,6 +2936,8 @@ vigueur
 12.02.2021
 
 Source (ROF depuis 2002)
+2021_049
+2021_015
 2021_015
 2021_049
 2021_015
