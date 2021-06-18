@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordonnance du 25 novembre 2020 concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec l'épidémie de COVID-19 (Ordonnance COVID-19 cas de rigueur 2020, OMCR 20)"
 short: "OMCR 20"
 lang: "fr"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210401-fr-xml-1.xml"
+version: "2021-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210619/fr/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210619-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les mesures pour les cas de rigueur <br>destinées aux 
 
 (Ordonnance COVID-19 cas de rigueur)
 
-du 25 novembre 2020 (Etat le 1<sup>er</sup> avril 2021)
+du 25 novembre 2020 (Etat le 19 juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -149,9 +149,11 @@ Les prêts, les cautionnements et les garanties s’élèvent au total à un max
 
 ###### Art. 8a[^14] Plafonds applicables aux contributions non remboursables accordées aux entreprises dont le chiffre d’affaires annuel atteint 5 millions au plus
 
-Les contributions non remboursables accordées aux entreprises dont le chiffre d’affaires annuel atteint 5 millions au plus s’élèvent au maximum à 20 % du chiffre d’affaires moyen des exercices 2018 et 2019 et au maximum à 1 million de francs par entreprise. Elles peuvent être décidées et versées en plusieurs étapes.
+<sup>1</sup> Les contributions non remboursables accordées aux entreprises dont le chiffre d’affaires annuel atteint 5 millions au plus s’élèvent au maximum à 20 % du chiffre d’affaires moyen des exercices 2018 et 2019 et au maximum à 1 million de francs par entreprise. Elles peuvent être décidées et versées en plusieurs étapes.
 
-###### Art. 8b[^15] Calcul des contributions non remboursables pour les entreprises dont le chiffre d’affaires est supérieur à 5 millions de francs
+<sup>2</sup> Pour les entreprises visées à l’al. 1, les contributions non remboursables s’élèvent au maximum à 30 % du chiffre d’affaires annuel et au maximum à 1,5 million de francs, si le chiffre d’affaires de l’entreprise a reculé de plus de 70 % par rapport au chiffre d’affaires moyen des exercices 2018 et 2019.[^15]
+
+###### Art. 8b[^16] Calcul des contributions non remboursables pour les entreprises dont le chiffre d’affaires est supérieur à 5 millions de francs
 
 <sup>1</sup> La contribution non remboursable accordée à une entreprise dont le chiffre d’affaires est supérieur à 5 millions de francs est calculée en multipliant le recul du chiffre d’affaires visé à l’art. 5 avec une part de coûts fixes forfaitaires.
 
@@ -169,7 +171,7 @@ La part de coûts fixes forfaitaires est de:
 
 <sup>5</sup> Une part uniforme de coûts fixes s’applique aux entreprises qui ont des activités dans plusieurs des domaines mentionnés à l’al. 3. Elle se fonde sur le domaine d’activité dans lequel la plus grande part du chiffre d’affaires annuel au sens de l’art. 3, al. 2, a été générée. Si une entreprise dépose une demande en vertu de l’art. 2*a*, la part de coûts fixes correspondant au secteur concerné s’applique.
 
-###### Art. 8c[^16] Plafonds applicables aux contributions non remboursables accordées aux entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs
+###### Art. 8c[^17] Plafonds applicables aux contributions non remboursables accordées aux entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs
 
 <sup>1</sup> Les contributions non remboursables accordées aux entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs s’élèvent au maximum à 20 % du chiffre d’affaires moyen des exercices 2018 et 2019 et au maximum à 5 millions de francs par entreprise. Elles peuvent être décidées et versées en plusieurs tranches.
 
@@ -180,19 +182,19 @@ Pour les entreprises visées à l’al. 1, les contributions non remboursables s
 - a. le chiffre d’affaires de l’entreprise a reculé de plus de 70 % par rapport au chiffre d’affaires moyen des exercices 2018 et 2019, ou
 - b. depuis le 1<sup>er</sup> mars 2020, de nouveaux fonds propres ayant une incidence sur les liquidités sont apportés à l’entreprise sous forme d’espèces à hauteur d’au moins 40 % de la contribution dépassant 5 millions de francs.
 
-###### Art. 8d[^17] Plafond global
+###### Art. 8d[^18] Plafond global
 
 <sup>1</sup> Une entreprise ne peut recevoir les aides prévues aux art. 8, 8*a* et 8*c* que dans les limites du plafond correspondant.
 
-<sup>2</sup> Si une entreprise reçoit des aides en vertu aussi bien de l’art. 8 que de l’art. 8*a* ou 8*c,*al. 1, celles-ci ne doivent pas dépasser au total 25 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni 15 millions de francs.
+<sup>2</sup> Si une entreprise reçoit des aides en vertu aussi bien de l’art. 8 que de l’art. 8*a*, al. 1, ou 8*c*, al. 1, celles-ci ne doivent pas dépasser au total 25 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni 15 millions de francs.[^19]
 
-<sup>3</sup> Si une entreprise reçoit des aides en vertu des art. 8 et 8*c*, al. 2, la contribution ne doit pas dépasser au total 30 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni 15 millions de francs.
+<sup>3</sup> Si une entreprise reçoit des aides en vertu aussi bien de l’art. 8 que de l’art. 8*a*, al. 2, ou 8*c*, al. 2, celles-ci ne doivent pas dépasser au total 30 % du chiffre d’affaires moyen des exercices 2018 et 2019 ni 15 millions de francs.[^20]
 
-###### Art. 8e[^18] Base déterminante pour la participation conditionnelle aux bénéfices pour les entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs
+###### Art. 8e[^21] Base déterminante pour la participation conditionnelle aux bénéfices pour les entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs
 
-Le bénéfice annuel imposable de 2021 avant compensation des pertes au sens des art. 58 à 67 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^19] est déterminant pour calculer la participation conditionnelle aux bénéfices visée à l’art. 12, al. 1<sup>septies</sup>, de la loi COVID-19 du 25 septembre 2020. Seule une perte subie au cours de l’exercice 2020 déterminante sur le plan fiscal peut être déduite du bénéfice annuel imposable.
+Le bénéfice annuel imposable de 2021 avant compensation des pertes au sens des art. 58 à 67 de la loi fédérale du 14 décembre 1990 sur l’impôt fédéral direct[^22] est déterminant pour calculer la participation conditionnelle aux bénéfices visée à l’art. 12, al. 1<sup>septies</sup>, de la loi COVID-19 du 25 septembre 2020. Seule une perte subie au cours de l’exercice 2020 déterminante sur le plan fiscal peut être déduite du bénéfice annuel imposable.
 
-###### Art. 8f[^20] Justificatifs à demander aux entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs
+###### Art. 8f[^23] Justificatifs à demander aux entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs
 
 Les cantons demandent au moins les justificatifs suivants aux entreprises dont le chiffre d’affaires annuel est supérieur à 5 millions de francs, à moins qu’ils ne les fournissent eux-mêmes:
 
@@ -219,16 +221,16 @@ Le contrat que le canton conclut avec une entreprise concernant l’octroi de co
 La Confédération participe uniquement aux coûts et aux pertes que les mesures pour les cas de rigueur qu’il a prises occasionnent au canton si celui-ci:
 
 - a. veille à prendre des mesures appropriées pour gérer les prêts, les cautionnements ou les garanties;
-- b.[^21] prend des mesures appropriées après la survenance de pertes liées à des prêts, à des cautionnements ou à des garanties pour pouvoir recouvrer le montant de la créance;
+- b.[^24] prend des mesures appropriées après la survenance de pertes liées à des prêts, à des cautionnements ou à des garanties pour pouvoir recouvrer le montant de la créance;
 - c. lutte contre les abus par des moyens appropriés.
 
-<sup>1bis</sup> Si le canton octroie ou accepte des cessions de rang sur ses créances découlant des mesures pour cas de rigueur conformément à l’al. 1, let. a, la Confédération ne participe aux coûts et aux pertes subis par le canton du fait des mesures pour cas de rigueur qu’il a prises que si les cessions de rang ont lieu dans le cadre de procédures concordataires, d’assainissements financiers extrajudiciaires visant à maintenir la partie essentielle de l’entreprise ou de liquidations inscrites au registre du commerce et que les risques financiers pour le canton et la Confédération ne s’en trouvent pas augmentés. Si ces cessions de rang concernent des créances vis-à-vis d’une entreprise dont le chiffre d’affaires annuel est supérieur à 5 millions de francs, l’accord préalable du Secrétariat d’État à l’économie (SECO) est nécessaire.[^22]
+<sup>1bis</sup> Si le canton octroie ou accepte des cessions de rang sur ses créances découlant des mesures pour cas de rigueur conformément à l’al. 1, let. a, la Confédération ne participe aux coûts et aux pertes subis par le canton du fait des mesures pour cas de rigueur qu’il a prises que si les cessions de rang ont lieu dans le cadre de procédures concordataires, d’assainissements financiers extrajudiciaires visant à maintenir la partie essentielle de l’entreprise ou de liquidations inscrites au registre du commerce et que les risques financiers pour le canton et la Confédération ne s’en trouvent pas augmentés. Si ces cessions de rang concernent des créances vis-à-vis d’une entreprise dont le chiffre d’affaires annuel est supérieur à 5 millions de francs, l’accord préalable du Secrétariat d’État à l’économie (SECO) est nécessaire.[^25]
 
-<sup>1ter</sup> Si le canton renonce en tout ou partie à faire valoir ses droits vis-à-vis de l’entreprise, s’il accepte un concordat ou s’il remet à l’entreprise des actes de défaut de biens et des certificats d’insuffisance de gage au-dessous de leur valeur nominale, la Confédération ne participe aux coûts et aux pertes subis par le canton du fait des mesures pour cas de rigueur que si le recouvrement de la créance paraît voué à l’échec ou que les coûts et les efforts administratifs sont disproportionnés par rapport au montant de la créance. Si les renonciations concernent des créances vis-à-vis d’une entreprise dont le chiffre d’affaires annuel est supérieur à 5 millions de francs, l’accord préalable du SECO est nécessaire.[^23]
+<sup>1ter</sup> Si le canton renonce en tout ou partie à faire valoir ses droits vis-à-vis de l’entreprise, s’il accepte un concordat ou s’il remet à l’entreprise des actes de défaut de biens et des certificats d’insuffisance de gage au-dessous de leur valeur nominale, la Confédération ne participe aux coûts et aux pertes subis par le canton du fait des mesures pour cas de rigueur que si le recouvrement de la créance paraît voué à l’échec ou que les coûts et les efforts administratifs sont disproportionnés par rapport au montant de la créance. Si les renonciations concernent des créances vis-à-vis d’une entreprise dont le chiffre d’affaires annuel est supérieur à 5 millions de francs, l’accord préalable du SECO est nécessaire.[^26]
 
 <sup>2</sup> Les offices fédéraux responsables des aides financières au titre du COVID-19 destinées spécifiquement aux domaines de la culture, du sport, des transports publics ou des médias sont tenus de communiquer aux offices cantonaux compétents, au SECO et au Contrôle fédéral des finances, les données personnelles et les informations dont ceux-ci ont besoin pour exécuter leurs tâches.
 
-<sup>3</sup> La Confédération peut effectuer à tout moment des contrôles ponctuels auprès des cantons.[^24]
+<sup>3</sup> La Confédération peut effectuer à tout moment des contrôles ponctuels auprès des cantons.[^27]
 
 # Section 4 Procédure et compétences
 
@@ -236,7 +238,7 @@ La Confédération participe uniquement aux coûts et aux pertes que les mesures
 
 <sup>1</sup> La procédure d’octroi de mesures pour les cas de rigueur pour lesquelles le canton sollicite la participation de la Confédération est régie par le droit cantonal.
 
-<sup>2</sup> Le canton examine les demandes. Il peut utiliser des processus automatisés à cette fin.[^25]
+<sup>2</sup> Le canton examine les demandes. Il peut utiliser des processus automatisés à cette fin.[^28]
 
 <sup>3</sup> Il peut faire appel à des tiers à cet effet.
 
@@ -244,19 +246,29 @@ La Confédération participe uniquement aux coûts et aux pertes que les mesures
 
 <sup>1</sup> La procédure relève du canton dans lequel une entreprise avait son siège le 1<sup>er</sup> octobre 2020.
 
-<sup>2</sup> La compétence cantonale reste inchangée en cas de transfert du siège de l’entreprise dans un autre canton.[^26]
+<sup>2</sup> La compétence cantonale reste inchangée en cas de transfert du siège de l’entreprise dans un autre canton.[^29]
 
-<sup>3</sup> Pour les entreprises individuelles non inscrites au registre du commerce, c’est le canton de domicile de l’entrepreneur qui est compétent.[^27]
+<sup>3</sup> Pour les entreprises individuelles non inscrites au registre du commerce, c’est le canton de domicile de l’entrepreneur qui est compétent.[^30]
 
 # Section 5 Contributions de la Confédération et comptes rendus des cantons
 
-###### Art. 14[^28] Chiffre d’affaires pertinent pour déterminer la participation financière de la Confédération
+###### Art. 14[^31] Chiffre d’affaires pertinent pour déterminer la participation financière de la Confédération
 
 Le chiffre d’affaires pertinent pour déterminer la participation financière de la Confédération visée à l’art. 12, al. 1<sup>quater</sup>, de la loi COVID-19 du 25 septembre 2020 est calculé conformément à l’art. 3.
 
-###### Art. 15[^29]
+###### Art. 15[^32] Contributions supplémentaires de la Confédération
 
-###### Art. 16[^30] Contrat
+<sup>1</sup> Sur les contributions supplémentaires de la Confédération prévues à l’art. 12, al. 2, de la loi COVID-19 du 25 septembre 2020, un montant maximal de 300 millions de francs est réparti entre les cantons. La part de chaque canton est calculée, à hauteur de 60 %, en fonction du produit intérieur brut du canton en 2017, à hauteur de 30 %, en fonction de la population résidante en 2019 et, à hauteur de 10 %, en fonction du nombre moyen de nuitées enregistrées en 2017, 2018 et 2019.
+
+<sup>2</sup> La répartition des contributions supplémentaires entre les cantons est effectuée sur la base de pourcentages arrondis à deux décimales. La part de chaque canton est indiquée dans l’annexe.
+
+<sup>3</sup> Les cantons utilisent leurs parts pour fournir un soutien complémentaire aux entreprises visées à l’art. 2 dont l’activité économique est particulièrement touchée par les conséquences du COVID-19 et dans lesquelles ils ont un intérêt prépondérant. Ils peuvent également prendre en compte à titre de soutien complémentaire les prestations qu’ils ont versées entre le 1<sup>er</sup> mars 2020 et le 25 septembre 2020.
+
+<sup>4</sup> Ils règlent le soutien complémentaire dans les limites fixées à l’art. 12 de la loi COVID-19.
+
+<sup>5</sup> Ce faisant, ils peuvent déroger aux prescriptions des art. 4, al. 1, let. c, et 8 à 8*d* de la présente ordonnance; si une entreprise a déjà obtenu une aide financière au titre du COVID-19 destinée spécifiquement à son domaine, le montant correspondant doit être déduit du soutien complémentaire visé par le présent article. Les autres dispositions de la présente ordonnance restent applicables.
+
+###### Art. 16[^33] Contrat
 
 <sup>1</sup> Le canton qui sollicite des contributions de la Confédération conclut un contrat avec le SECO au plus tard le 30 septembre 2021.
 
@@ -267,11 +279,11 @@ Le contrat précise notamment:
 - a. les bases légales aux niveaux fédéral et cantonal;
 - b. les mesures pour les cas de rigueur prises par le canton;
 - c. les obligations du canton;
-- d.[^31] …
+- d.[^34] …
 
 ###### Art. 17 Moment du versement, recouvrement et remboursements
 
-<sup>1</sup> Les cantons versent aux entreprises la totalité du montant alloué et adressent ultérieurement une facture à la Confédération.[^32]
+<sup>1</sup> Les cantons versent aux entreprises la totalité du montant alloué et adressent ultérieurement une facture à la Confédération.[^35]
 
 <sup>2</sup>
 
@@ -281,9 +293,9 @@ Les contributions de la Confédération sont versées au canton aux moments suiv
 - b. pour les cautionnements ou les garanties: dès lors qu’ils sont sollicités ou exigés;
 - c. pour les contributions non remboursables: en 2021, et pour le versement du solde: en 2022.
 
-<sup>3</sup> Les revenus de recouvrement provenant des prêts et des cautionnements, déduction faite des coûts de recouvrement, sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^33]
+<sup>3</sup> Les revenus de recouvrement provenant des prêts et des cautionnements, déduction faite des coûts de recouvrement, sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^36]
 
-<sup>4</sup> Le montant des remboursements effectués par des entreprises à la suite de fausses déclarations et celui des restitutions volontaires de contributions non remboursables sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^34]
+<sup>4</sup> Le montant des remboursements effectués par des entreprises à la suite de fausses déclarations et celui des restitutions volontaires de contributions non remboursables sont répartis entre la Confédération et les cantons en fonction de la participation effective aux coûts.[^37]
 
 ###### Art. 18 Comptes rendus et facturation
 
@@ -291,21 +303,21 @@ Les contributions de la Confédération sont versées au canton aux moments suiv
 
 Les comptes rendus des cantons sur les mesures de soutien versées ou allouées contiennent au moins les informations suivantes:
 
-- a.[^35] numéro IDE, nom et chiffre d’affaires des entreprises bénéficiant d’un soutien financier;
+- a.[^38] numéro IDE, nom et chiffre d’affaires des entreprises bénéficiant d’un soutien financier;
 - b. montant et forme du soutien par entreprise;
 - c. confirmation de l’examen au cas par cas et du respect des conditions d’octroi fixées par la présente ordonnance;
 - d. compte rendu de l’état des prêts remboursables, des cautionnements et des garanties en cours;
 - e. compte rendu des mesures prises aux fins de la lutte contre les abus.
 
-<sup>1bis</sup> Le canton met à la disposition du SECO, à la demande de celui-ci, tous les justificatifs nécessaires pour chaque aide accordée. Les justificatifs concernant la date de création et le chiffre d’affaires de l’entreprise et la confirmation que celle-ci ne fait pas l’objet d’une procédure de faillite ou de liquidation ne doivent pas reposer sur une simple autodéclaration.[^36]
+<sup>1bis</sup> Le canton met à la disposition du SECO, à la demande de celui-ci, tous les justificatifs nécessaires pour chaque aide accordée. Les justificatifs concernant la date de création et le chiffre d’affaires de l’entreprise et la confirmation que celle-ci ne fait pas l’objet d’une procédure de faillite ou de liquidation ne doivent pas reposer sur une simple autodéclaration.[^39]
 
-<sup>2</sup> Le compte rendu est établi au moyen d’une solution informatique mise à disposition par le SECO. Il est établi une fois par mois en 2021 et une fois par semestre à partir de 2022. Jusqu’au 30 juin 2021, il est complété par des rapports hebdomadaires sur les assurances données.[^37]
+<sup>2</sup> Le compte rendu est établi au moyen d’une solution informatique mise à disposition par le SECO. Il est établi une fois par mois en 2021 et une fois par semestre à partir de 2022. Jusqu’au 30 juin 2021, il est complété par des rapports hebdomadaires sur les mesures de soutien allouées.[^40]
 
 <sup>3</sup> Les cantons remettent en une fois au SECO les factures visées à l’art. 17, al. 1, pour une année. Ils peuvent remettre à la Confédération les factures relatives aux contributions non remboursables une fois par semestre.
 
 <sup>4</sup> Le DEFR peut fixer d’autres modalités.
 
-###### Art. 19[^38] Remboursement
+###### Art. 19[^41] Remboursement
 
 La Confédération peut retenir des paiements destinés à un canton ou réclamer le remboursement des versements effectués à un canton s’il apparaît que les exigences de la présente ordonnance ou du contrat visé à l’art. 16 n’ont pas été respectées.
 
@@ -315,7 +327,7 @@ La Confédération peut retenir des paiements destinés à un canton ou réclame
 
 <sup>1</sup>
 
-En dérogation aux art. 293, let. a, et 293*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^39], le juge du concordat accorde à une entreprise, sur requête de cette dernière, un sursis concordataire provisoire si elle montre de manière crédible:
+En dérogation aux art. 293, let. a, et 293*a* de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^42], le juge du concordat accorde à une entreprise, sur requête de cette dernière, un sursis concordataire provisoire si elle montre de manière crédible:
 
 - a. qu’elle répond aux exigences posées par la section 2 aux entreprises, et
 - b. qu’elle a déjà demandé à bénéficier de mesures pour les cas de rigueur ou le fera aussitôt que possible.
@@ -329,7 +341,7 @@ Les règles suivantes s’appliquent dans les cas visés à l’al. 1:
 
 ###### Art. 21 Perte de capital et surendettement
 
-Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couverture du capital et des réserves selon l’art. 725, al. 1, du code des obligations (CO)[^40] et pour le calcul d’un surendettement selon l’art. 725, al. 2, CO:
+Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couverture du capital et des réserves selon l’art. 725, al. 1, du code des obligations (CO)[^43] et pour le calcul d’un surendettement selon l’art. 725, al. 2, CO:
 
 - a. les prêts que le canton octroie à titre de mesure pour les cas de rigueur en vertu de la présente ordonnance;
 - b. les crédits que le canton cautionne ou garantit à titre de mesure pour les cas de rigueur en vertu de la présente ordonnance.
@@ -340,7 +352,7 @@ Ne sont pas pris en compte comme capitaux de tiers pour le calcul de la couvertu
 
 Le SECO est compétent pour l’exécution de la présente ordonnance pour ce qui relève de la Confédération.
 
-###### Art. 22a[^41] Dispositions transitoires relatives à la modification du 31 mars 2021
+###### Art. 22a[^44] Dispositions transitoires relatives à la modification du 31 mars 2021
 
 <sup>1</sup> L’interdiction de décider et de distribuer des dividendes prévue à l’art. 6, let. a, dans la version de la modification du 31 mars 2021, s’applique aux entreprises qui se sont vu octroyer des aides pour les cas de rigueur à compter du 1<sup>er</sup> avril 2021.
 
@@ -356,7 +368,43 @@ Le SECO est compétent pour l’exécution de la présente ordonnance pour ce qu
 
 <sup>4</sup> L’al. 3 entre en vigueur sous réserve de l’entrée en vigueur de la modification de la loi COVID-19 du 25 septembre 2020, qui prolonge la durée de validité de son art. 9, let. c, jusqu’au 31 décembre 2031.
 
-Annexe
+*Annexe*[^45]
+
+(art. 15, al. 2)
+
+Part en pour-cent des contributions supplémentaires versées par la Confédération, par canton
+
+Clé de répartition selon l’art. 15, al. 1
+
+| N<sup>o</sup> | Canton | Part en % |
+|---|---|---|
+| 1 | ZH | 19,87 % |
+| 2 | BE | 11,93 % |
+| 3 | LU | 4,39 % |
+| 4 | UR | 0,36 % |
+| 5 | SZ | 1,53 % |
+| 6 | OW | 0,52 % |
+| 7 | NW | 0,49 % |
+| 8 | GL | 0,43 % |
+| 9 | ZG | 2,21 % |
+| 10 | FR | 2,88 % |
+| 11 | SO | 2,65 % |
+| 12 | BS | 4,35 % |
+| 13 | BL | 2,88 % |
+| 14 | SH | 0,95 % |
+| 15 | AR | 0,65 % |
+| 16 | AI | 0,18 % |
+| 17 | SG | 5,31 % |
+| 18 | GR | 3,24 % |
+| 19 | AG | 6,13 % |
+| 20 | TG | 2,53 % |
+| 21 | TI | 4,40 % |
+| 22 | VD | 8,39 % |
+| 23 | VS | 3,87 % |
+| 24 | NE | 2,04 % |
+| 25 | GE | 7,11 % |
+| 26 | JU | 0,70 % |
+| **Total** |  | **100 %** |
 
 [^1]: RS 818.102
 [^2]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
@@ -372,30 +420,34 @@ Annexe
 [^12]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
 [^14]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^15]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^15]: Introduit par le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
 [^16]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
 [^17]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
 [^18]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^19]: RS 642.11
-[^20]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^22]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
+[^21]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^22]: RS 642.11
 [^23]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^24]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^27]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^29]: Abrogé par le ch. I de l’O du 31 mars 2021, avec effet au 1er avr. 2021 (RO 2021 184).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^31]: Abrogée par le ch. I de l’O du 31 mars 2021, avec effet au 1er avr. 2021 (RO 2021 184).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^36]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^25]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^26]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^27]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 13 janv. 2021, en vigueur depuis le 14 janv. 2021 (RO 2021 8).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^30]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^34]: Abrogée par le ch. I de l’O du 31 mars 2021, avec effet au 1er avr. 2021 (RO 2021 184).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
 [^37]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
 [^38]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
-[^39]: RS 281.1
-[^40]: RS 220
-[^41]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^39]: Introduit par le ch. I de l’O du 18 déc. 2020, en vigueur depuis le 19 déc. 2020 (RO 2020 5849).
+[^40]: Nouvelle teneur selon le ch. I de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^42]: RS 281.1
+[^43]: RS 220
+[^44]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er avr. 2021 (RO 2021 184).
+[^45]: Nouvelle teneur selon le ch. II de l’O du 18 juin 2021, en vigueur depuis le 19 juin 2021 (RO 2021 356).

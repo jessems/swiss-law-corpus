@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordinanza del 25 novembre 2020 sui provvedimenti per i casi di rigore concernenti le imprese in relazione all'epidemia di COVID-19 (Ordinanza COVID-19 casi di rigore 2020, OPCR 20)"
 short: "OPCR 20"
 lang: "it"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210401/it/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210401-it-xml-1.xml"
+version: "2021-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210619/it/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210619-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui provvedimenti per i casi di rigore concernenti <br>le imprese 
 
 (Ordinanza COVID-19 casi di rigore)
 
-del 25 novembre 2020 (Stato 1° aprile 2021)
+del 25 novembre 2020 (Stato 19 giugno 2021)
 
 Il Consiglio federale svizzero,
 
@@ -123,7 +123,7 @@ L’impresa ha confermato al Cantone che:
 
 - a.[^11]
   nell’esercizio in cui è accordato il provvedimento per un caso di rigore e nei tre anni successivi o fino al rimborso degli aiuti percepiti:[^12]
-  - 1. decide di non distribuire o non distribuisce dividendi o tantièmes né restituisce apporti di capitale, e
+  - 1.[^13] non distribuisce dividendi o tantièmes né ne decide la distribuzione e non restituisce apporti di capitale, e
   - 2. non concede mutui ai suoi proprietari;
 - b. non trasferisce fondi concessi a una società del gruppo non avente sede in Svizzera a cui è legata direttamente o indirettamente; è però consentito segnatamente l’adempimento di preesistenti obblighi ordinari di pagamento di interessi e di ammortamento all’interno di un gruppo.
 
@@ -143,15 +143,17 @@ I provvedimenti per i casi di rigore, per i quali il Cantone chiede alla Confede
 
 <sup>3</sup> Per la concessione e la gestione di fideiussioni i Cantoni possono concludere accordi con terzi.
 
-###### Art. 8[^13] Limiti massimi per i mutui, le fideiussioni e le garanzie
+###### Art. 8[^14] Limiti massimi per i mutui, le fideiussioni e le garanzie
 
 I mutui, le fideiussioni e le garanzie ammontano complessivamente al massimo al 25 per cento della cifra d’affari media degli anni 2018 e 2019 e al massimo a 10 milioni di franchi per impresa. La loro durata è limitata a dieci anni al massimo.
 
-###### Art. 8a[^14] Limiti massimi per i contributi non rimborsabili versati alle imprese con una cifra d’affari annuale fino a 5 milioni di franchi
+###### Art. 8a[^15] Limiti massimi per i contributi non rimborsabili versati alle imprese con una cifra d’affari annuale fino a 5 milioni di franchi
 
-I contributi non rimborsabili versati alle imprese con una cifra d’affari annuale fino a 5 milioni di franchi ammontano al massimo al 20 per cento della cifra d’affari media degli anni 2018 e 2019 e al massimo a un milione di franchi per impresa. Possono essere decisi e versati gradualmente.
+<sup>1</sup> I contributi non rimborsabili versati alle imprese con una cifra d’affari annuale fino a 5 milioni di franchi ammontano al massimo al 20 per cento della cifra d’affari media degli anni 2018 e 2019 e al massimo a un milione di franchi per impresa. Possono essere decisi e versati gradualmente.
 
-###### Art. 8b[^15] Calcolo dei contributi non rimborsabili versati alle imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
+<sup>2</sup> Per le imprese di cui al capoverso 1 i contributi non rimborsabili ammontano al massimo al 30 per cento della cifra d’affari annuale e al massimo a 1,5 milioni di franchi, se la cifra d’affari dell’impresa è diminuita di oltre il 70 per cento rispetto alla cifra d’affari media degli anni 2018 e 2019.[^16]
+
+###### Art. 8b[^17] Calcolo dei contributi non rimborsabili versati alle imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
 
 <sup>1</sup> Il contributo non rimborsabile versato a un’impresa con una cifra d’affari annuale superiore a 5 milioni di franchi è calcolato moltiplicando il calo della cifra d’affari di cui all’articolo 5 per una quota forfettaria dei costi fissi.
 
@@ -169,7 +171,7 @@ La quota forfettaria dei costi fissi ammonta:
 
 <sup>5</sup> Per le imprese la cui attività rientra in più settori di cui al capoverso 3, si applica una quota uniforme dei costi fissi. Quest’ultima è determinata sulla base del settore di attività in cui è stata conseguita la quota più elevata della cifra d’affari annuale secondo l’articolo 3 capoverso 2. Se un’impresa presenta una richiesta secondo l’articolo 2*a*, si applica la quota dei costi fissi del rispettivo settore.
 
-###### Art. 8c[^16] Limiti massimi per i contributi non rimborsabili versati alle imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
+###### Art. 8c[^18] Limiti massimi per i contributi non rimborsabili versati alle imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
 
 <sup>1</sup> Per le imprese con una cifra d’affari annuale superiore a 5 milioni di franchi i contributi non rimborsabili ammontano al massimo al 20 per cento della cifra d’affari media degli anni 2018 e 2019 e al massimo a 5 milioni di franchi per impresa. I contributi possono essere decisi e versati gradualmente.
 
@@ -180,19 +182,19 @@ Per le imprese di cui al capoverso 1 i contributi non rimborsabili ammontano al 
 - a. la cifra d’affari dell’impresa è diminuita di oltre il 70 per cento rispetto alla cifra d’affari media degli anni 2018 e 2019; o
 - b. dal 1° marzo 2020 all’impresa è apportato, sotto forma di conferimenti in contanti, nuovo capitale proprio con incidenza sulla liquidità in misura pari almeno al 40 per cento del contributo superiore a 5 milioni di franchi.
 
-###### Art. 8d[^17] Limite massimo totale
+###### Art. 8d[^19] Limite massimo totale
 
 <sup>1</sup> Un’impresa può percepire gli aiuti soltanto fino al raggiungimento del rispettivo limite massimo di cui agli articoli 8, 8*a* e 8*c*.
 
-<sup>2</sup> Se un’impresa percepisce gli aiuti sia secondo l’articolo 8 sia secondo l’articolo 8*a* o 8*c*capoverso 1, questi non possono superare complessivamente il 25 per cento della cifra d’affari media degli anni 2018 e 2019 né 15 milioni di franchi.
+<sup>2</sup> Se un’impresa percepisce gli aiuti sia secondo l’articolo 8 sia secondo l’articolo 8*a* capoverso 1 o 8*c*capoverso 1, tali aiuti non possono superare complessivamente il 25 per cento della cifra d’affari media degli anni 2018 e 2019 né 15 milioni di franchi.[^20]
 
-<sup>3</sup> Se un’impresa percepisce gli aiuti secondo gli articoli 8 e 8*c* capoverso 2, il contributo non può superare complessivamente il 30 per cento della cifra d’affari media degli anni 2018 e 2019 né 15 milioni di franchi.
+<sup>3</sup> Se un’impresa percepisce gli aiuti sia secondo l’articolo 8 sia secondo l’articolo 8*a*capoverso 2 o 8*c* capoverso 2, tali aiuti non possono superare complessivamente il 30 per cento della cifra d’affari media degli anni 2018 e 2019 né 15 milioni di franchi.[^21]
 
-###### Art. 8e[^18] Base determinante per la partecipazione condizionata agli utili per le imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
+###### Art. 8e[^22] Base determinante per la partecipazione condizionata agli utili per le imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
 
-Per il calcolo della partecipazione condizionata agli utili secondo l’articolo 12 capoverso 1<sup>septies</sup> della legge COVID-19 è determinante l’utile imponibile annuale del 2021 prima della compensazione delle perdite ai sensi degli articoli 58–67 della legge federale del 14 dicembre 1990[^19] sull’imposta federale diretta. Dall’utile imponibile annuale può essere dedotta soltanto una perdita subita nell’esercizio 2020 rilevante ai fini fiscali.
+Per il calcolo della partecipazione condizionata agli utili secondo l’articolo 12 capoverso 1<sup>septies</sup> della legge COVID-19 è determinante l’utile imponibile annuale del 2021 prima della compensazione delle perdite ai sensi degli articoli 58–67 della legge federale del 14 dicembre 1990[^23] sull’imposta federale diretta. Dall’utile imponibile annuale può essere dedotta soltanto una perdita subita nell’esercizio 2020 rilevante ai fini fiscali.
 
-###### Art. 8f[^20] Giustificativi da richiedere alle imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
+###### Art. 8f[^24] Giustificativi da richiedere alle imprese con una cifra d’affari annuale superiore a 5 milioni di franchi
 
 I Cantoni richiedono alle imprese con una cifra d’affari annuale superiore a 5 milioni di franchi almeno i seguenti giustificativi, sempre che non li forniscano loro stessi:
 
@@ -219,16 +221,16 @@ Il contratto che il Cantone conclude con un’impresa relativo alla concessione 
 La Confederazione partecipa ai costi e alle perdite che un Cantone subisce a causa di provvedimenti da esso adottati per i casi di rigore concernenti le imprese soltanto se il Cantone:
 
 - a. adotta misure adeguate per la gestione di mutui, garanzie o fideiussioni;
-- b.[^21] dopo il verificarsi di perdite su mutui, fideiussioni e garanzie adotta misure adeguate per poter recuperare l’importo di credito;
+- b.[^25] dopo il verificarsi di perdite su mutui, fideiussioni e garanzie adotta misure adeguate per poter recuperare l’importo di credito;
 - c. lotta contro gli abusi mediante mezzi adeguati.
 
-<sup>1bis</sup> Se il Cantone concede o accetta postergazioni per i propri crediti derivanti dai provvedimenti per i casi di rigore secondo il capoverso 1 lettera a, la Confederazione partecipa ai costi e alle perdite che il Cantone subisce a causa di questi provvedimenti per i casi di rigore, soltanto qualora tali postergazioni avvengano nell’ambito di una procedura concordataria, di un risanamento finanziario extragiudiziale finalizzato al proseguimento della parte essenziale dell’impresa o di una liquidazione iscritta nel registro di commercio e non comportino per la Confederazione e il Cantone un aumento dei rischi finanziari. Per le postergazioni che riguardano crediti nei confronti di un’impresa con una cifra d’affari annuale superiore a 5 milioni di franchi, è necessario il consenso preventivo della Segreteria di Stato dell’economia (SECO).[^22]
+<sup>1bis</sup> Se il Cantone concede o accetta postergazioni per i propri crediti derivanti dai provvedimenti per i casi di rigore secondo il capoverso 1 lettera a, la Confederazione partecipa ai costi e alle perdite che il Cantone subisce a causa di questi provvedimenti per i casi di rigore, soltanto qualora tali postergazioni avvengano nell’ambito di una procedura concordataria, di un risanamento finanziario extragiudiziale finalizzato al proseguimento della parte essenziale dell’impresa o di una liquidazione iscritta nel registro di commercio e non comportino per la Confederazione e il Cantone un aumento dei rischi finanziari. Per le postergazioni che riguardano crediti nei confronti di un’impresa con una cifra d’affari annuale superiore a 5 milioni di franchi, è necessario il consenso preventivo della Segreteria di Stato dell’economia (SECO).[^26]
 
-<sup>1ter</sup> Se il Cantone rinuncia parzialmente o interamente a far valere crediti nei confronti dell’impresa, approva un concordato o cede all’impresa attestati di carenza di beni e di insufficienza del pegno al di sotto del valore nominale, la Confederazione partecipa ai costi e alle perdite che il Cantone subisce a causa di questi provvedimenti per i casi di rigore, soltanto qualora l’esazione del credito appaia priva di probabilità di successo o il dispendio amministrativo e le spese risultino sproporzionati rispetto all’importo scoperto. Per le rinunce che riguardano crediti nei confronti di un’impresa con una cifra d’affari annuale superiore a 5 milioni di franchi, è necessario il consenso preventivo della SECO.[^23]
+<sup>1ter</sup> Se il Cantone rinuncia parzialmente o interamente a far valere crediti nei confronti dell’impresa, approva un concordato o cede all’impresa attestati di carenza di beni e di insufficienza del pegno al di sotto del valore nominale, la Confederazione partecipa ai costi e alle perdite che il Cantone subisce a causa di questi provvedimenti per i casi di rigore, soltanto qualora l’esazione del credito appaia priva di probabilità di successo o il dispendio amministrativo e le spese risultino sproporzionati rispetto all’importo scoperto. Per le rinunce che riguardano crediti nei confronti di un’impresa con una cifra d’affari annuale superiore a 5 milioni di franchi, è necessario il consenso preventivo della SECO.[^27]
 
 <sup>2</sup> I servizi federali competenti per gli aiuti finanziari settoriali COVID-19 nell’ambito della cultura, dello sport, dei trasporti pubblici o dei media sono tenuti a fornire ai servizi competenti dei Cantoni, alla SECO e al Controllo federale delle finanze i dati personali e le informazioni di cui questi ultimi necessitano per l’adempimento dei loro compiti.
 
-<sup>3</sup> La Confederazione può effettuare in ogni momento controlli a campione presso i Cantoni.[^24]
+<sup>3</sup> La Confederazione può effettuare in ogni momento controlli a campione presso i Cantoni.[^28]
 
 # Sezione 4: Procedura e competenze
 
@@ -236,7 +238,7 @@ La Confederazione partecipa ai costi e alle perdite che un Cantone subisce a cau
 
 <sup>1</sup> La procedura relativa alla concessione di provvedimenti per i casi di rigore per i quali i Cantoni chiedono la partecipazione della Confederazione è retta dal diritto cantonale.
 
-<sup>2</sup> I Cantoni esaminano le richieste. A tal fine, possono utilizzare procedure automatizzate. [^25]
+<sup>2</sup> I Cantoni esaminano le richieste. A tal fine, possono utilizzare procedure automatizzate. [^29]
 
 <sup>3</sup> Per l’esame i Cantoni possono ricorrere a terzi.
 
@@ -244,19 +246,29 @@ La Confederazione partecipa ai costi e alle perdite che un Cantone subisce a cau
 
 <sup>1</sup> La competenza per la procedura spetta al Cantone nel quale l’impresa aveva la propria sede il 1° ottobre 2020.
 
-<sup>2</sup> Il trasferimento della sede dell’impresa in un altro Cantone lascia invariata la competenza cantonale.[^26]
+<sup>2</sup> Il trasferimento della sede dell’impresa in un altro Cantone lascia invariata la competenza cantonale.[^30]
 
-<sup>3</sup> Per le imprese individuali non iscritte nel registro di commercio è competente il Cantone di domicilio dell’impresa individuale.[^27]
+<sup>3</sup> Per le imprese individuali non iscritte nel registro di commercio è competente il Cantone di domicilio dell’impresa individuale.[^31]
 
 # Sezione 5: Contributi della Confederazione e rapporti presentati dai Cantoni
 
-###### Art. 14[^28] Cifra d’affari rilevante ai fini della determinazione della partecipazione finanziaria della Confederazione
+###### Art. 14[^32] Cifra d’affari rilevante ai fini della determinazione della partecipazione finanziaria della Confederazione
 
 La cifra d’affari rilevante ai fini della determinazione della partecipazione finanziaria della Confederazione secondo l’articolo 12 capoverso 1<sup>quater</sup>della legge COVID-19 è calcolata conformemente all’articolo 3.
 
-###### Art. 15[^29]
+###### Art. 15[^33] Contributi supplementari della Confederazione
 
-###### Art. 16[^30] Contratto
+<sup>1</sup> Dei contributi supplementari della Confederazione di cui all’articolo 12 capoverso 2 della legge COVID-19 del 25 settembre 2020, al massimo 300 milioni di franchi sono ripartiti fra i Cantoni. Le quote dei Cantoni sono calcolate in ragione del 60 per cento secondo il prodotto interno lordo cantonale del 2017, del 30 per cento secondo la popolazione residente nel 2019 e del 10 per cento secondo la media di pernottamenti negli anni 2017, 2018 e 2019.
+
+<sup>2</sup> La ripartizione percentuale dei contributi supplementari fra i Cantoni è arrotondata a due cifre decimali. Le quote dei Cantoni sono riportate nell’allegato.
+
+<sup>3</sup> I Cantoni utilizzano le loro quote per fornire un sostegno complementare alle imprese di cui all’articolo 2 che nelle loro attività economiche sono particolarmente colpite dalle conseguenze dell’epidemia di COVID-19 e per le quali esiste un interesse cantonale rilevante. Possono considerare come sostegno complementare anche le prestazioni precedenti che hanno fornito tra il 1° marzo 2020 e il 25 settembre 2020.
+
+<sup>4</sup> Disciplinano il sostegno complementare entro il quadro fissato dall’articolo 12 della legge COVID-19.
+
+<sup>5</sup> A tal fine possono derogare alle prescrizioni degli articoli 4 capoverso 1 lettera c e 8–8*d* della presente ordinanza; se un’impresa ha già percepito un aiuto finanziario settoriale COVID-19, questo importo deve essere dedotto dal sostegno complementare di cui al presente articolo. Le altre disposizioni dell’ordinanza rimangono applicabili.
+
+###### Art. 16[^34] Contratto
 
 <sup>1</sup> Se chiede contributi della Confederazione, un Cantone conclude un contratto con la SECO al più tardi entro il 30 settembre 2021.
 
@@ -267,11 +279,11 @@ Il contratto stabilisce segnatamente:
 - a. le basi legali a livello federale e cantonale;
 - b. i provvedimenti per i casi di rigore adottati dal Cantone;
 - c. gli obblighi del Cantone;
-- d.[^31] ...
+- d.[^35] ...
 
 ###### Art. 17 Momento del pagamento, recupero dell’importo e rimborsi
 
-<sup>1</sup> I Cantoni versano alle imprese l’importo totale garantito e successivamente emettono una fattura alla Confederazione.[^32]
+<sup>1</sup> I Cantoni versano alle imprese l’importo totale garantito e successivamente emettono una fattura alla Confederazione.[^36]
 
 <sup>2</sup>
 
@@ -281,9 +293,9 @@ I contributi della Confederazione sono pagati al Cantone:
 - b. nel caso delle fideiussioni: se sono escusse o nel caso delle garanzie se sono richieste;
 - c. nel caso dei contributi non rimborsabili: nel 2021 e nel caso dei pagamenti residui nel 2022.
 
-<sup>3</sup> I ricavi derivanti dal recupero di mutui e fideiussioni, da cui sono dedotti i costi sostenuti per il recupero, sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^33]
+<sup>3</sup> I ricavi derivanti dal recupero di mutui e fideiussioni, da cui sono dedotti i costi sostenuti per il recupero, sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^37]
 
-<sup>4</sup> I rimborsi effettuati da imprese in seguito a indicazioni false e i rimborsi volontari di contributi non rimborsabili sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^34]
+<sup>4</sup> I rimborsi effettuati da imprese in seguito a indicazioni false e i rimborsi volontari di contributi non rimborsabili sono ripartiti tra Confederazione e Cantoni in funzione dell’effettiva partecipazione ai costi.[^38]
 
 ###### Art. 18 Rapporti e fatturazione
 
@@ -291,21 +303,21 @@ I contributi della Confederazione sono pagati al Cantone:
 
 I rapporti dei Cantoni concernenti i provvedimenti di sostegno concessi o garantiti devono contenere almeno le seguenti informazioni:
 
-- a.[^35] numero IDI, nome e dati sulla cifra d’affari delle imprese che beneficiano di un sostegno;
+- a.[^39] numero IDI, nome e dati sulla cifra d’affari delle imprese che beneficiano di un sostegno;
 - b. importo e forma dell’aiuto per singola impresa;
 - c. conferma dell’esame del singolo caso e del rispetto dei requisiti che danno diritto al sostegno conformemente alla presente ordinanza;
 - d. rapporto sullo stato dei mutui rimborsabili, delle fideiussioni e delle garanzie esigibili pendenti;
 - e. rapporto sulle misure per la lotta agli abusi.
 
-<sup>1bis</sup> Per ciascun sostegno concesso, su richiesta il Cantone mette a disposizione della SECO tutti i giustificativi. Perlomeno i giustificativi sulla data di costituzione dell’impresa e sulla cifra d’affari nonché i giustificativi per la conferma che l’impresa non è oggetto di una procedura di fallimento o di una procedura di liquidazione non possono basarsi su una mera autodichiarazione.[^36]
+<sup>1bis</sup> Per ciascun sostegno concesso, su richiesta il Cantone mette a disposizione della SECO tutti i giustificativi. Perlomeno i giustificativi sulla data di costituzione dell’impresa e sulla cifra d’affari nonché i giustificativi per la conferma che l’impresa non è oggetto di una procedura di fallimento o di una procedura di liquidazione non possono basarsi su una mera autodichiarazione.[^40]
 
-<sup>2</sup> I rapporti sono presentati mediante una soluzione informatica fornita dalla SECO. Nel 2021 i rapporti sono presentati mensilmente, dal 2022 semestralmente. Sino al 30 giugno 2021 i rapporti mensili sono integrati da rapporti settimanali sulle garanzie concesse.[^37]
+<sup>2</sup> I rapporti sono presentati mediante una soluzione informatica fornita dalla SECO. Nel 2021 i rapporti sono presentati mensilmente, dal 2022 semestralmente. Sino al 30 giugno 2021 i rapporti mensili sono integrati dai rapporti settimanali sugli aiuti stanziati.[^41]
 
 <sup>3</sup> I Cantoni inoltrano alla SECO le fatture di cui all’articolo 17 capoverso 1 per un periodo complessivo di un anno. Per i contributi non rimborsabili il Cantone può inoltrare le fatture alla Confederazione semestralmente.
 
 <sup>4</sup> Il DEFR può stabilire ulteriori dettagli.
 
-###### Art. 19[^38] Restituzione
+###### Art. 19[^42] Restituzione
 
 La Confederazione può trattenere i pagamenti ai Cantoni o chiedere la restituzione dei pagamenti versati a un Cantone se risulta che i requisiti della presente ordinanza o del contratto di cui all’articolo 16 non sono stati rispettati.
 
@@ -315,7 +327,7 @@ La Confederazione può trattenere i pagamenti ai Cantoni o chiedere la restituzi
 
 <sup>1</sup>
 
-In deroga agli articoli 293 lettera a e 293*a* della legge federale dell’11 aprile 1889[^39] sulla esecuzione e sul fallimento (LEF), il giudice del concordato concede a un’impresa, su istanza di quest’ultima, la moratoria concordataria provvisoria, se tale impresa rende verosimile che:
+In deroga agli articoli 293 lettera a e 293*a* della legge federale dell’11 aprile 1889[^43] sulla esecuzione e sul fallimento (LEF), il giudice del concordato concede a un’impresa, su istanza di quest’ultima, la moratoria concordataria provvisoria, se tale impresa rende verosimile che:
 
 - a. adempie i requisiti delle imprese di cui alla sezione 2; e
 - b. ha già richiesto provvedimenti per i casi di rigore o li richiederà quanto prima.
@@ -329,7 +341,7 @@ Nei casi di cui al capoverso 1 si applica quanto segue:
 
 ###### Art. 21 Perdita di capitale ed eccedenza dei debiti
 
-Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725 capoverso 1 del Codice delle obbligazioni (CO)[^40] e del calcolo dell’eccedenza di debiti secondo l’articolo 725 capoverso 2 CO, non sono considerati capitale di terzi:
+Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725 capoverso 1 del Codice delle obbligazioni (CO)[^44] e del calcolo dell’eccedenza di debiti secondo l’articolo 725 capoverso 2 CO, non sono considerati capitale di terzi:
 
 - a. i mutui che il Cantone concede come provvedimento per i casi di rigore in conformità alla presente ordinanza;
 - b. i crediti che il Cantone garantisce mediante fideiussione o garanzia come provvedimento per i casi di rigore in conformità alla presente ordinanza.
@@ -340,7 +352,7 @@ Ai fini del calcolo della copertura del capitale e delle riserve secondo l’art
 
 Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è di competenza della SECO.
 
-###### Art. 22a[^41] Disposizioni transitorie della modifica del 31 marzo 2021
+###### Art. 22a[^45] Disposizioni transitorie della modifica del 31 marzo 2021
 
 <sup>1</sup> Il divieto di distribuire dividendi di cui all’articolo 6 lettera a nella versione della modifica del 31 marzo 2021 si applica alle imprese i cui aiuti per i casi di rigore sono garantiti a partire dal 1° aprile 2021.
 
@@ -358,6 +370,42 @@ Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è
 
 Allegato
 
+(art. 15 cpv. 2)
+
+# Quota percentuale del contributo supplementare della Confederazione per Cantone
+
+Chiave di ripartizione secondo l’articolo 15 capoverso 1
+
+| N. | Cantone | Quota in percento |
+|---|---|---|
+| 1 | ZH | 19,87 % |
+| 2 | BE | 11,93 % |
+| 3 | LU | 4,39 % |
+| 4 | UR | 0,36 % |
+| 5 | SZ | 1,53 % |
+| 6 | OW | 0,52 % |
+| 7 | NW | 0,49 % |
+| 8 | GL | 0,43 % |
+| 9 | ZG | 2,21 % |
+| 10 | FR | 2,88 % |
+| 11 | SO | 2,65 % |
+| 12 | BS | 4,35 % |
+| 13 | BL | 2,88 % |
+| 14 | SH | 0,95 % |
+| 15 | AR | 0,65 % |
+| 16 | AI | 0,18 % |
+| 17 | SG | 5,31 % |
+| 18 | GR | 3,24 % |
+| 19 | AG | 6,13 % |
+| 20 | TG | 2,53 % |
+| 21 | TI | 4,40 % |
+| 22 | VD | 8,39 % |
+| 23 | VS | 3,87 % |
+| 24 | NE | 2,04 % |
+| 25 | GE | 7,11 % |
+| 26 | JU | 0,70 % |
+| **Totale** |  | **100 %** |
+
 [^1]: RS 818.102
 [^2]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
 [^3]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
@@ -370,32 +418,36 @@ Allegato
 [^10]: Introdotto dal n. I dell’O del 13 gen. 2021 (RU 2021 8). Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
 [^11]: Nuovo testo giusta il n. I dell’O del 13 gen. 2021, in vigore dal 14 gen. 2021 (RU 2021 8).
 [^12]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^13]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^14]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^13]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
+[^14]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
 [^15]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^16]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^16]: Introdotto dal n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
 [^17]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
 [^18]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^19]: RS 642.11
-[^20]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^21]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^19]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^20]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
+[^21]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
 [^22]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^23]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^24]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
-[^25]: Nuovo testo giusta il n. I dell’O del 13 gen. 2021, in vigore dal 14 gen. 2021 (RU 2021 8).
-[^26]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^23]: RS 642.11
+[^24]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^25]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^26]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
 [^27]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^28]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^29]: Abrogato dal n. I dell’O del 31 mar. 2021, con effetto dal 1° apr. 2021 (RU 2021 184).
-[^30]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
-[^31]: Abrogata dal n. I dell’O del 31 mar. 2021, con effetto dal 1° apr. 2021 (RU 2021 184).
-[^32]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
-[^33]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^34]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^35]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^36]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^28]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^29]: Nuovo testo giusta il n. I dell’O del 13 gen. 2021, in vigore dal 14 gen. 2021 (RU 2021 8).
+[^30]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^31]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^32]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^33]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
+[^34]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^35]: Abrogata dal n. I dell’O del 31 mar. 2021, con effetto dal 1° apr. 2021 (RU 2021 184).
+[^36]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
 [^37]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
 [^38]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
-[^39]: RS 281.1
-[^40]: RS 220
-[^41]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^39]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^40]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^41]: Nuovo testo giusta il n. I dell’O del 18 giu. 2021, in vigore dal 19 giu. 2021 (RU 2021 356).
+[^42]: Nuovo testo giusta il n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
+[^43]: RS 281.1
+[^44]: RS 220
+[^45]: Introdotto dal n. I dell’O del 31 mar. 2021, in vigore dal 1° apr. 2021 (RU 2021 184).
