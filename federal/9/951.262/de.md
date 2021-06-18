@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Verordnung vom 25. November 2020 über Härtefallmassnahmen für Unternehmen im Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung 2020, HFMV 20)"
 short: "HFMV 20"
 lang: "de"
-version: "2021-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210401/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210401-de-xml-1.xml"
+version: "2021-06-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20210619/de/xml/fedlex-data-admin-ch-eli-cc-2020-875-20210619-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Härtefallmassnahmen für Unternehmen <br>im Zusammenhang mi
 
 (Covid-19-Härtefallverordnung)
 
-vom 25. November 2020 (Stand am 1. April 2021)
+vom 25. November 2020 (Stand am 19. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -149,9 +149,11 @@ Darlehen, Bürgschaften und Garantien belaufen sich insgesamt auf höchstens 25 
 
 ###### Art. 8a[^14] Höchstgrenzen für nicht rückzahlbare Beiträge an Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken
 
-Die nicht rückzahlbaren Beiträge an Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken belaufen sich auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 und auf höchstens 1 Million Franken pro Unternehmen. Sie können gestaffelt beschlossen und ausgerichtet werden.
+<sup>1</sup> Die nicht rückzahlbaren Beiträge an Unternehmen mit einem Jahresumsatz bis 5 Millionen Franken belaufen sich auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 und auf höchstens 1 Million Franken pro Unternehmen. Sie können gestaffelt beschlossen und ausgerichtet werden.
 
-###### Art. 8b[^15] Berechnung der nicht rückzahlbaren Beiträge an Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
+<sup>2</sup> Für Unternehmen nach Absatz 1 belaufen sich die nicht rückzahlbaren Beiträge auf höchstens 30 Prozent des Jahresumsatzes und auf höchstens 1,5 Millionen Franken, wenn der Umsatz des Unternehmens im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 um mehr als 70 Prozent zurückgegangen ist.[^15]
+
+###### Art. 8b[^16] Berechnung der nicht rückzahlbaren Beiträge an Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
 
 <sup>1</sup> Der nicht rückzahlbare Beitrag an ein Unternehmen mit einem Jahresumsatz über 5 Millionen Franken berechnet sich, indem der Umsatzrückgang nach Artikel 5 mit einem pauschalen Fixkostenanteil multipliziert wird.
 
@@ -169,7 +171,7 @@ Der pauschale Fixkostenanteil beträgt:
 
 <sup>5</sup> Für ein Unternehmen, dessen Tätigkeiten in mehrere Bereiche nach Absatz 3 fallen, gilt ein einheitlicher Fixkostenanteil. Dieser bestimmt sich nach dem Geschäftsbereich, in dem der grösste Anteil des Jahresumsatzes nach Artikel 3 Absatz 2 erzielt wurde. Stellt ein Unternehmen einen Antrag nach Artikel 2*a*, so gilt der Fixkostenanteil der jeweiligen Sparte.
 
-###### Art. 8c[^16] Höchstgrenzen für nicht rückzahlbare Beiträge an Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
+###### Art. 8c[^17] Höchstgrenzen für nicht rückzahlbare Beiträge an Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
 
 <sup>1</sup> Für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken belaufen sich die nicht rückzahlbaren Beiträge auf höchstens 20 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 und auf höchstens 5 Millionen Franken pro Unternehmen. Die Beiträge können gestaffelt beschlossen und ausgerichtet werden.
 
@@ -180,19 +182,19 @@ Für Unternehmen nach Absatz 1 belaufen sich die nicht rückzahlbaren Beiträge 
 - a. der Umsatz des Unternehmens im Vergleich zum durchschnittlichen Jahresumsatz der Jahre 2018 und 2019 um mehr als 70 Prozent zurückgegangen ist; oder
 - b. seit dem 1. März 2020 neues liquiditätswirksames Eigenkapital im Umfang von mindestens 40 Prozent des 5 Millionen Franken übersteigenden Beitrags in Form von Bareinlagen in das Unternehmen eingebracht wird.
 
-###### Art. 8d[^17] Gesamte Höchstgrenze
+###### Art. 8d[^18] Gesamte Höchstgrenze
 
 <sup>1</sup> Ein Unternehmen darf die Hilfen nur bis zum einmaligen Erreichen der Höchstgrenzen nach den Artikeln 8, 8*a* und 8*c* beziehen.
 
-<sup>2</sup> Bezieht ein Unternehmen Hilfen sowohl nach Artikel 8 als auch nach Artikel 8*a* oder 8*c*Absatz 1, so dürfen diese insgesamt weder 25 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 noch 15 Millionen Franken überschreiten.
+<sup>2</sup> Bezieht ein Unternehmen Hilfen sowohl nach Artikel 8 als auch nach Artikel 8*a* Absatz 1 oder 8*c*Absatz 1, so dürfen diese Hilfen insgesamt weder 25 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 noch 15 Millionen Franken überschreiten.[^19]
 
-<sup>3</sup> Bezieht ein Unternehmen Hilfen nach den Artikeln 8 und 8*c* Absatz 2, so darf der Beitrag insgesamt weder 30 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 noch 15 Millionen Franken überschreiten.
+<sup>3</sup> Bezieht ein Unternehmen Hilfen sowohl nach Artikel 8 als auch nach Artikel 8*a*Absatz 2 oder 8*c* Absatz 2, so dürfen diese Hilfen insgesamt weder 30 Prozent des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 noch 15 Millionen Franken überschreiten.[^20]
 
-###### Art. 8e[^18] Massgebliche Basis für die bedingte Gewinnbeteiligung bei Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
+###### Art. 8e[^21] Massgebliche Basis für die bedingte Gewinnbeteiligung bei Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
 
-Für die Berechnung der bedingten Gewinnbeteiligung nach Artikel 12 Absatz 1<sup>septies</sup> des Covid-19-Gesetzes vom 25. September 2020 massgeblich ist der steuerbare Jahresgewinn 2021 vor Verlustverrechnung nach den Artikeln 58–67 des Bundesgesetzes vom 14. Dezember 1990[^19] über die direkte Bundessteuer. Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.
+Für die Berechnung der bedingten Gewinnbeteiligung nach Artikel 12 Absatz 1<sup>septies</sup> des Covid-19-Gesetzes vom 25. September 2020 massgeblich ist der steuerbare Jahresgewinn 2021 vor Verlustverrechnung nach den Artikeln 58–67 des Bundesgesetzes vom 14. Dezember 1990[^22] über die direkte Bundessteuer. Vom steuerbaren Jahresgewinn abziehbar ist ausschliesslich ein im Geschäftsjahr 2020 entstandener steuerlich massgeblicher Verlust.
 
-###### Art. 8f[^20] Einzufordernde Belege für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
+###### Art. 8f[^23] Einzufordernde Belege für Unternehmen mit einem Jahresumsatz über 5 Millionen Franken
 
 Von Unternehmen mit einem Jahresumsatz über 5 Millionen Franken fordern die Kantone mindestens folgende Belege ein, sofern sie diese nicht selbst beibringen:
 
@@ -219,16 +221,16 @@ Der Vertrag über Beiträge, Darlehen, Bürgschaften oder Garantien, den der Kan
 Der Bund beteiligt sich nur an den Kosten und Verlusten, die dem Kanton aus seinen Härtefallmassnahmen entstehen, sofern dieser:
 
 - a. für geeignete Massnahmen zur Bewirtschaftung von Darlehen, Garantien oder Bürgschaften sorgt;
-- b.[^21] nach Eintritt von Darlehens-, Bürgschafts- und Garantieverlusten geeignete Massnahmen ergreift, um den Forderungsbetrag wieder einbringen zu können;
+- b.[^24] nach Eintritt von Darlehens-, Bürgschafts- und Garantieverlusten geeignete Massnahmen ergreift, um den Forderungsbetrag wieder einbringen zu können;
 - c. die Missbrauchsbekämpfung mit geeigneten Mitteln sicherstellt.
 
-<sup>1bis</sup> Gewährt der Kanton auf seinen Forderungen aus Härtefallmassnahmen nach Absatz 1 Buchstabe a Rangrücktritte oder stimmt er solchen zu, so beteiligt sich der Bund nur dann an den Kosten und Verlusten, die dem Kanton aus diesen Härtefallmassnahmen entstehen, wenn diese Rangrücktritte im Rahmen von Nachlassverfahren, aussergerichtlichen finanziellen Sanierungen mit dem Ziel der Fortführung des wesentlichen Teils des Unternehmens oder von im Handelsregister eingetragenen Liquidationen erfolgen und dadurch die finanziellen Risiken für den Kanton und den Bund nicht erhöht werden. Betreffen solche Rangrücktritte Forderungen gegenüber einem Unternehmen mit mehr als 5 Millionen Franken Jahresumsatz, so bedarf es dazu der vorgängigen Zustimmung durch das Staatssekretariat für Wirtschaft (SECO).[^22]
+<sup>1bis</sup> Gewährt der Kanton auf seinen Forderungen aus Härtefallmassnahmen nach Absatz 1 Buchstabe a Rangrücktritte oder stimmt er solchen zu, so beteiligt sich der Bund nur dann an den Kosten und Verlusten, die dem Kanton aus diesen Härtefallmassnahmen entstehen, wenn diese Rangrücktritte im Rahmen von Nachlassverfahren, aussergerichtlichen finanziellen Sanierungen mit dem Ziel der Fortführung des wesentlichen Teils des Unternehmens oder von im Handelsregister eingetragenen Liquidationen erfolgen und dadurch die finanziellen Risiken für den Kanton und den Bund nicht erhöht werden. Betreffen solche Rangrücktritte Forderungen gegenüber einem Unternehmen mit mehr als 5 Millionen Franken Jahresumsatz, so bedarf es dazu der vorgängigen Zustimmung durch das Staatssekretariat für Wirtschaft (SECO).[^25]
 
-<sup>1ter</sup> Verzichtet der Kanton teilweise oder ganz auf die Geltendmachung von Forderungen gegenüber dem Unternehmen, stimmt er einem Nachlassvertrag zu oder überlässt er dem Unternehmen Verlust- oder Pfandausfallscheine unter dem Nennwert, so beteiligt sich der Bund nur dann an den Kosten und Verlusten, die dem Kanton aus diesen Härtefallmassnahmen entstehen, wenn die Eintreibung der Forderung aussichtslos erscheint oder der Verwaltungsaufwand und die Kosten im Verhältnis zur Höhe des ausstehenden Betrags nicht in einem angemessenen Verhältnis stehen. Betreffen solche Verzichte Forderungen gegenüber einem Unternehmen mit mehr als 5 Millionen Franken Jahresumsatz, so bedarf es dazu der vorgängigen Zustimmung durch das SECO.[^23]
+<sup>1ter</sup> Verzichtet der Kanton teilweise oder ganz auf die Geltendmachung von Forderungen gegenüber dem Unternehmen, stimmt er einem Nachlassvertrag zu oder überlässt er dem Unternehmen Verlust- oder Pfandausfallscheine unter dem Nennwert, so beteiligt sich der Bund nur dann an den Kosten und Verlusten, die dem Kanton aus diesen Härtefallmassnahmen entstehen, wenn die Eintreibung der Forderung aussichtslos erscheint oder der Verwaltungsaufwand und die Kosten im Verhältnis zur Höhe des ausstehenden Betrags nicht in einem angemessenen Verhältnis stehen. Betreffen solche Verzichte Forderungen gegenüber einem Unternehmen mit mehr als 5 Millionen Franken Jahresumsatz, so bedarf es dazu der vorgängigen Zustimmung durch das SECO.[^26]
 
 <sup>2</sup> Die für die branchenspezifischen Covid-19-Finanzhilfen in den Bereichen Kultur, Sport, öffentlicher Verkehr oder Medien zuständigen Bundesstellen sind verpflichtet, den zuständigen Amtsstellen der Kantone, dem SECO und der Eidgenössischen Finanzkontrolle die Personendaten und Informationen herauszugeben, die diese für die Erfüllung ihrer Aufgabe benötigen.
 
-<sup>3</sup> Der Bund kann bei den Kantonen jederzeit stichprobenweise Kontrollen durchführen.[^24]
+<sup>3</sup> Der Bund kann bei den Kantonen jederzeit stichprobenweise Kontrollen durchführen.[^27]
 
 # 4. Abschnitt: Verfahren und Zuständigkeiten
 
@@ -236,7 +238,7 @@ Der Bund beteiligt sich nur an den Kosten und Verlusten, die dem Kanton aus sein
 
 <sup>1</sup> Das Verfahren zur Gewährung von Härtefallmassnahmen, für die die Beteiligung des Bundes beansprucht wird, richtet sich nach kantonalem Recht.
 
-<sup>2</sup> Die Kantone prüfen die Gesuche. Sie können dazu automatisierte Verfahren verwenden.[^25]
+<sup>2</sup> Die Kantone prüfen die Gesuche. Sie können dazu automatisierte Verfahren verwenden.[^28]
 
 <sup>3</sup> Sie können für die Prüfung Dritte beiziehen.
 
@@ -244,19 +246,29 @@ Der Bund beteiligt sich nur an den Kosten und Verlusten, die dem Kanton aus sein
 
 <sup>1</sup> Zuständig für das Verfahren ist der Kanton, in dem ein Unternehmen am 1. Oktober 2020 seinen Sitz hatte.
 
-<sup>2</sup> Die kantonale Zuständigkeit bleibt von einer Sitzverlegung des Unternehmens in einen anderen Kanton unberührt.[^26]
+<sup>2</sup> Die kantonale Zuständigkeit bleibt von einer Sitzverlegung des Unternehmens in einen anderen Kanton unberührt.[^29]
 
-<sup>3</sup> Bei Einzelunternehmen ohne Handelsregistereintrag ist der Kanton am Wohnsitz des Einzelunternehmers oder der Einzelunternehmerin zuständig.[^27]
+<sup>3</sup> Bei Einzelunternehmen ohne Handelsregistereintrag ist der Kanton am Wohnsitz des Einzelunternehmers oder der Einzelunternehmerin zuständig.[^30]
 
 # 5. Abschnitt: Beiträge des Bundes und Berichterstattung der Kantone
 
-###### Art. 14[^28] Relevanter Umsatz zur Bestimmung des Finanzierungsanteils des Bundes
+###### Art. 14[^31] Relevanter Umsatz zur Bestimmung des Finanzierungsanteils des Bundes
 
 Der Umsatz, der für die Bestimmung des Finanzierungsanteils des Bundes nach Artikel 12 Absatz 1<sup>quater</sup> des Covid-19-Gesetzes vom 25. September 2020 relevant ist, bemisst sich nach Artikel 3.
 
-###### Art. 15[^29]
+###### Art. 15[^32] Zusatzbeiträge des Bundes
 
-###### Art. 16[^30] Vertrag
+<sup>1</sup> Von den Zusatzbeiträgen des Bundes nach Artikel 12 Absatz 2 des Covid-19-Gesetzes vom 25. September 2020 werden höchstens 300 Millionen Franken auf die Kantone aufgeteilt. Die Anteile der Kantone bemessen sich zu 60 Prozent nach dem kantonalen Bruttoinlandprodukt im Jahr 2017, zu 30 Prozent nach der Wohnbevölkerung im Jahr 2019 und zu 10 Prozent nach der durchschnittlichen Anzahl Logiernächte in den Jahren 2017, 2018 und 2019.
+
+<sup>2</sup> Die prozentuale Aufteilung der Zusatzbeiträge auf die einzelnen Kantone wird auf zwei Stellen nach dem Komma gerundet. Die Anteile der Kantone sind im Anhang aufgeführt.
+
+<sup>3</sup> Die Kantone setzen ihre Anteile für die ergänzende Unterstützung von Unternehmen nach Artikel 2 ein, die in ihrer wirtschaftlichen Tätigkeit von den Folgen von Covid-19 besonders betroffen sind und an denen ein gewichtiges kantonales Interesse besteht. Sie können zur ergänzenden Unterstützung auch Vorleistungen zählen, die sie zwischen dem 1. März 2020 und dem 25. September 2020 erbracht haben.
+
+<sup>4</sup> Sie regeln die ergänzende Unterstützung im Rahmen von Artikel 12 des Covid-19-Gesetzes.
+
+<sup>5</sup> Sie können dabei von den Vorgaben nach den Artikeln 4 Absatz 1 Buchstabe c sowie 8–8*d*dieser Verordnung abweichen; hat ein Unternehmen bereits eine branchenspezifische Covid-19-Finanzhilfe erhalten, so ist dieser Betrag von der ergänzenden Unterstützung nach diesem Artikel abzuziehen. Die übrigen Bestimmungen der Verordnung bleiben anwendbar.
+
+###### Art. 16[^33] Vertrag
 
 <sup>1</sup> Beansprucht ein Kanton Beiträge des Bundes, so schliesst er mit dem SECO bis spätestens am 30. September 2021 einen Vertrag ab.
 
@@ -267,7 +279,7 @@ Der Vertrag hält insbesondere fest:
 - a. die rechtlichen Grundlagen auf Bundes- und Kantonsebene;
 - b. die Härtefallmassnahmen des Kantons;
 - c. die Pflichten des Kantons;
-- d.[^31] ...
+- d.[^34] ...
 
 ###### Art. 17 Zahlungszeitpunkt, Wiedereinbringung und Rückerstattungen
 
@@ -281,9 +293,9 @@ Beiträge des Bundes werden dem Kanton ausbezahlt:
 - b. bei Bürgschaften, wenn sie gezogen, oder bei Garantien, wenn sie eingefordert werden;
 - c. bei nicht rückzahlbaren Beiträgen: im Jahr 2021 und für Restzahlungen im Jahr 2022.
 
-<sup>3</sup> Wiedereinbringungserträge aus Darlehen und Bürgschaften abzüglich der Kosten für die Wiedereinbringung fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^32]
+<sup>3</sup> Wiedereinbringungserträge aus Darlehen und Bürgschaften abzüglich der Kosten für die Wiedereinbringung fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^35]
 
-<sup>4</sup> Rückerstattungen von Unternehmen infolge missbräuchlicher Angaben und freiwillige Rückzahlungen von nicht rückzahlbaren Beiträgen fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^33]
+<sup>4</sup> Rückerstattungen von Unternehmen infolge missbräuchlicher Angaben und freiwillige Rückzahlungen von nicht rückzahlbaren Beiträgen fallen im Umfang der tatsächlich erfolgten Kostenbeteiligung zugunsten von Bund und Kantonen an.[^36]
 
 ###### Art. 18 Berichterstattung und Rechnungsstellung
 
@@ -291,21 +303,21 @@ Beiträge des Bundes werden dem Kanton ausbezahlt:
 
 Die Berichterstattung der Kantone über die geleisteten und die zugesicherten Unterstützungsmassnahmen umfasst mindestens folgende Informationen:
 
-- a.[^34] UID-Nummern, Namen und Umsatzzahlen der unterstützten Unternehmen;
+- a.[^37] UID-Nummern, Namen und Umsatzzahlen der unterstützten Unternehmen;
 - b. Betrag und Form der Unterstützung pro Unternehmen;
 - c. Bestätigung der Einzelfallprüfung und der Einhaltung der Anspruchsvoraussetzungen gemäss dieser Verordnung;
 - d. Berichterstattung über den Stand der offenen rückzahlbaren Darlehen, Bürgschaften und Garantien;
 - e. Berichterstattung über Vorkehrungen zur Missbrauchsbekämpfung.
 
-<sup>1bis</sup> Der Kanton stellt dem SECO auf Anfrage für jede geleistete Unterstützung alle Belege zur Verfügung. Mindestens die Belege zum Gründungszeitpunkt und zum Umsatz des Unternehmens und zur Bestätigung, dass sich das Unternehmen nicht in einem Konkurs- oder Liquidationsverfahren befindet, dürfen nicht auf blosser Selbstdeklaration beruhen.[^35]
+<sup>1bis</sup> Der Kanton stellt dem SECO auf Anfrage für jede geleistete Unterstützung alle Belege zur Verfügung. Mindestens die Belege zum Gründungszeitpunkt und zum Umsatz des Unternehmens und zur Bestätigung, dass sich das Unternehmen nicht in einem Konkurs- oder Liquidationsverfahren befindet, dürfen nicht auf blosser Selbstdeklaration beruhen.[^38]
 
-<sup>2</sup> Die Berichterstattung erfolgt über eine durch das SECO zur Verfügung gestellte Informatiklösung. Sie erfolgt im Jahr 2021 monatlich, ab 2022 halbjährlich. Bis zum 30. Juni 2021 wird sie ergänzt durch wöchentliche Reportings zu den erfolgten Zusicherungen.[^36]
+<sup>2</sup> Die Berichterstattung erfolgt über eine durch das SECO zur Verfügung gestellte Informatiklösung. Sie erfolgt im Jahr 2021 monatlich, ab 2022 halbjährlich. Bis zum 30. Juni 2021 wird sie ergänzt durch wöchentliche Reportings zu den erfolgten Zusicherungen.[^39]
 
 <sup>3</sup> Die Kantone stellen die Rechnungen nach Artikel 17 Absatz 1 dem SECO für ein Jahr gesamthaft zu. Für nicht rückzahlbare Beiträge kann der Kanton dem Bund halbjährlich Rechnung stellen.
 
 <sup>4</sup> Das WBF kann weitere Einzelheiten festlegen.
 
-###### Art. 19[^37] Rückforderung
+###### Art. 19[^40] Rückforderung
 
 Der Bund kann Auszahlungen an Kantone zurückhalten oder geleistete Zahlungen von einem Kanton zurückfordern, wenn sich herausstellt, dass die Anforderungen dieser Verordnung oder des Vertrags nach Artikel 16 nicht eingehalten worden sind.
 
@@ -315,7 +327,7 @@ Der Bund kann Auszahlungen an Kantone zurückhalten oder geleistete Zahlungen vo
 
 <sup>1</sup>
 
-Abweichend von den Artikeln 293 Buchstabe a und 293*a* des Bundesgesetzes vom 11. April 1889[^38] über Schuldbetreibung und Konkurs (SchKG) bewilligt das Nachlassgericht einem Unternehmen auf Gesuch die provisorische Nachlassstundung, wenn das Unternehmen glaubhaft macht, dass es:
+Abweichend von den Artikeln 293 Buchstabe a und 293*a* des Bundesgesetzes vom 11. April 1889[^41] über Schuldbetreibung und Konkurs (SchKG) bewilligt das Nachlassgericht einem Unternehmen auf Gesuch die provisorische Nachlassstundung, wenn das Unternehmen glaubhaft macht, dass es:
 
 - a. die Anforderungen an Unternehmen gemäss dem 2. Abschnitt erfüllt; und
 - b. Härtefallmassnahmen bereits beantragt hat oder so bald als möglich beantragen wird.
@@ -329,7 +341,7 @@ In den Fällen von Absatz 1 gilt Folgendes:
 
 ###### Art. 21 Kapitalverlust und Überschuldung
 
-Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz 1 des Obligationenrechts (OR)[^39] und für die Berechnung einer Überschuldung nach Artikel 725 Absatz 2 OR werden nicht als Fremdkapital berücksichtigt:
+Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz 1 des Obligationenrechts (OR)[^42] und für die Berechnung einer Überschuldung nach Artikel 725 Absatz 2 OR werden nicht als Fremdkapital berücksichtigt:
 
 - a. Darlehen, die der Kanton als Härtefallmassnahme im Einklang mit dieser Verordnung gewährt;
 - b. Kredite, die er als Härtefallmassnahme im Einklang mit dieser Verordnung verbürgt oder garantiert.
@@ -340,7 +352,7 @@ Für die Berechnung der Deckung von Kapital und Reserven nach Artikel 725 Absatz
 
 Für den Vollzug dieser Verordnung auf Seite des Bundes ist das SECO zuständig.
 
-###### Art. 22a[^40] Übergangsbestimmungen zur Änderung vom 31. März 2021
+###### Art. 22a[^43] Übergangsbestimmungen zur Änderung vom 31. März 2021
 
 <sup>1</sup> Das Dividendenverbot nach Artikel 6 Buchstabe a in der Fassung der Änderung vom 31. März 2021 gilt für Unternehmen, denen Härtefallhilfen ab dem 1. April 2021 zugesichert werden.
 
@@ -358,6 +370,42 @@ Für den Vollzug dieser Verordnung auf Seite des Bundes ist das SECO zuständig.
 
 Anhang
 
+(Art. 15 Abs. 2)
+
+# Prozentualer Anteil je Kanton am Zusatzbeitrag des Bundes
+
+Verteilschlüssel nach Artikel 15 Absatz 1
+
+| Nr. | Kanton | Anteil in Prozent |
+|---|---|---|
+| 1 | ZH | 19,87 % |
+| 2 | BE | 11,93 % |
+| 3 | LU | 4,39 % |
+| 4 | UR | 0,36 % |
+| 5 | SZ | 1,53 % |
+| 6 | OW | 0,52 % |
+| 7 | NW | 0,49 % |
+| 8 | GL | 0,43 % |
+| 9 | ZG | 2,21 % |
+| 10 | FR | 2,88 % |
+| 11 | SO | 2,65 % |
+| 12 | BS | 4,35 % |
+| 13 | BL | 2,88 % |
+| 14 | SH | 0,95 % |
+| 15 | AR | 0,65 % |
+| 16 | AI | 0,18 % |
+| 17 | SG | 5,31 % |
+| 18 | GR | 3,24 % |
+| 19 | AG | 6,13 % |
+| 20 | TG | 2,53 % |
+| 21 | TI | 4,40 % |
+| 22 | VD | 8,39 % |
+| 23 | VS | 3,87 % |
+| 24 | NE | 2,04 % |
+| 25 | GE | 7,11 % |
+| 26 | JU | 0,70 % |
+| **Total** |  | **100 %** |
+
 [^1]: SR 818.102
 [^2]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^3]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
@@ -372,29 +420,32 @@ Anhang
 [^12]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^13]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^14]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^15]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^15]: Eingefügt durch Ziff. I der V vom 18. Juni 2021, in Kraft seit 19. Juni 2021 (AS 2021 356).
 [^16]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^17]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^18]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^19]: SR 642.11
-[^20]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^21]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^22]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^19]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 19. Juni 2021 (AS 2021 356).
+[^20]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 19. Juni 2021 (AS 2021 356).
+[^21]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^22]: SR 642.11
 [^23]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^24]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
-[^25]: Fassung gemäss Ziff. I der V vom 13. Jan. 2021, in Kraft seit 14. Jan. 2021 (AS 2021 8).
-[^26]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^27]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^28]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^29]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. April 2021 (AS 2021 184).
-[^30]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
-[^31]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. April 2021 (AS 2021 184).
-[^32]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^33]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^34]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^35]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
+[^24]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^25]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^26]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^27]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
+[^28]: Fassung gemäss Ziff. I der V vom 13. Jan. 2021, in Kraft seit 14. Jan. 2021 (AS 2021 8).
+[^29]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^30]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^31]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^32]: Fassung gemäss Ziff. I der V vom 18. Juni 2021, in Kraft seit 19. Juni 2021 (AS 2021 356).
+[^33]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
+[^34]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. April 2021 (AS 2021 184).
+[^35]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^36]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
 [^37]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
-[^38]: SR 281.1
-[^39]: SR 220
-[^40]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^38]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5849).
+[^39]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^40]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
+[^41]: SR 281.1
+[^42]: SR 220
+[^43]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. April 2021 (AS 2021 184).
