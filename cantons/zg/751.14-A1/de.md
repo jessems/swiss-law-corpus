@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2021-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/2229/show_as_json"
+version: "2021-06-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/2242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gem
 
 (GSW)
 
-Vom 30. Mai 1996 (Stand 1. Mai 2021)
+Vom 30. Mai 1996 (Stand 21. Juni 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -31,11 +31,13 @@ beschliesst:
 |---|---|
 | A4a \* | … |
 | 4 | Walterswil – Ziegelbrücke – Kreuzplatz – Weststrasse – Nordstrasse – Aabachstrasse (Gubelstrasse) und Chamerstrasse (Letzistrasse) – Alpenblick – Zythus – Holzhäusern – Lindenplatz – Grenze ZG/LU (bei Honau) \* |
-| 4b | Zugerstrasse (Neufeld, Strasse M) – Baarerstrasse (Bundesplatz, Strasse 25) |
+| 4.1 \* | Zug Chamerstrasse (Strasse 25) – Kreisel Aabach (Strasse 4) |
+| 4b \* | … |
 | 25 | Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse (Strasse 4) und Chamerstrasse (Letzistrasse, Strasse 4) – Erlenplatz – Bundesplatz – Postplatz – Oberwil –Walchwil – Grenze ZG/SZ (bei St. Adrian) und Erlenplatz – Vorstadt – Postplatz |
 | 338 \* | … |
 | 368 | Zollweid (Strasse 25) – Hünenberg – Holzhäusern – Buonas – Risch – Oberrisch – Grenze ZG/SZ (bei Fänn) |
-| 381 | Kolinplatz (Strasse 25) – Talacher – Nidfuren – Schmittli – Unterägeri – Oberägeri – Morgarten – Grenze ZG/SZ (bei Schornen) |
+| 381 | Baar (N14/Strasse 4) – Talacher – Nidfuren – Schmittli – Unterägeri – Oberägeri – Morgarten – Grenze ZG/SZ (bei Schornen) \* |
+| 381.1 \* | Zug Kolinplatz (Strasse 25) – Talacher (Strasse 381) |
 | 382 | Cham (Strasse 4) – Pfad – Oberwil bei Cham – Grenze ZG/ZH (bei Knonau) |
 | A | Rotkreuz (Strasse B) – Grenze ZG/LU (bei Meierskappel) |
 | B | Lindenplatz (Strasse 4) – Buonas (Strasse 368) |
@@ -47,8 +49,8 @@ beschliesst:
 | H | Rank (Strasse 4) – Steinhauserbrücke – Sennweid – Unterfeld – Grindel – Bibersee – Grenze ZG/ZH (bei Knonau) \* |
 | J | Nordstrasse (Strasse 4) – Schochenmühle – Steinhauserstrasse (Strasse H) |
 | K | Weststrasse (Strasse 4) – Blickensdorf – Gulmatt – Grenze ZG/ZH (bei Kappel bzw. bei Uerzlikon) |
-| L | Baar (Strasse 4) – Geissbühl – Moos – Talacher (Strasse 381) |
-| M | Südstrasse (Strasse 4) – Zugerstrasse (Strasse 4b) |
+| L \* | … |
+| M \* | … |
 | N | Ziegelbrücke (Strasse 4) – Baarburg – Hinterburgmühle (Strasse P) |
 | O | Sihlbrugg (Strasse 4) – Tännlimoos – Grenze ZG/ZH (bei Ebertswil) |
 | P | Sihlbrugg (Strasse 338) – Neuheim – Edlibach – Schmittli (Strasse 381) |
@@ -56,7 +58,7 @@ beschliesst:
 | R | Oberägeri (Strasse 381) – Alosen – Raten –Wissenbach – Grenze ZG/SZ (bei Biberbrugg) |
 | S | Moosrank (Strasse 381) – Allenwinden – Schmittli (Strasse 381) |
 | T | Felderhus (Strasse P) – Neuheim |
-| U | Feldstrasse (Strasse 4) – Baarerstrasse (Strasse 4b) |
+| U \* | … |
 
 ###### § 2 Brücken
 
@@ -90,6 +92,13 @@ GS 25, 319
 | 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "A4a" | aufgehoben | GS 2021/021 |
 | 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "4" / "Beschrieb" | geändert | GS 2021/021 |
 | 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "338" | aufgehoben | GS 2021/021 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "4.1" | eingefügt | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "4b" | aufgehoben | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "381" / "Beschrieb" | geändert | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "381.1" | eingefügt | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "L" | aufgehoben | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "M" | aufgehoben | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "U" | aufgehoben | GS 2021/033 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -99,9 +108,16 @@ GS 25, 319
 | Ingress | 19.06.2018 | 13.02.2021 | geändert | GS 2021/009 |
 | § 1 Abs. 1, Tabelle, "A4a" | 23.12.2019 | 01.05.2021 | aufgehoben | GS 2021/021 |
 | § 1 Abs. 1, Tabelle, "4" / "Beschrieb" | 23.12.2019 | 01.05.2021 | geändert | GS 2021/021 |
+| § 1 Abs. 1, Tabelle, "4.1" | 26.02.2021 | 21.06.2021 | eingefügt | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "4b" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
 | § 1 Abs. 1, Tabelle, "338" | 23.12.2019 | 01.05.2021 | aufgehoben | GS 2021/021 |
+| § 1 Abs. 1, Tabelle, "381" / "Beschrieb" | 26.02.2021 | 21.06.2021 | geändert | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "381.1" | 26.02.2021 | 21.06.2021 | eingefügt | GS 2021/033 |
 | § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
 | § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
+| § 1 Abs. 1, Tabelle, "L" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "M" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "U" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
 | § 2 Abs. 1, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
 | § 2 Abs. 1, b) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
 | § 2 Abs. 1, c) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
