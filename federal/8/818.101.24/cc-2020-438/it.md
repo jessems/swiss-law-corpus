@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2021-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210601/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210601-it-xml-1.xml"
+version: "2021-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210621/it/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210621-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza 3<br>sui provvedimenti per combattere il coronavirus<br>(COVID-19)
 
 (Ordinanza 3 COVID-19)
 
-del 19 giugno 2020 (Stato 1° giugno 2021) (Stato 1° giugno 2021)
+del 19 giugno 2020 (Stato 21 giugno 2021)
 
 Il Consiglio federale svizzero,
 
@@ -517,6 +517,7 @@ Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 - – Cipro
 - – Corea (Sud)
 - – Croazia
+- – Giappone
 - – Irlanda
 - – Israele
 - – Monaco
