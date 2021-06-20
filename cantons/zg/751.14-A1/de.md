@@ -3,332 +3,126 @@ jurisdiction: "ZG"
 number: "751.14-A1"
 title: "Gesetz über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206326/de"
+version: "2021-06-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.14-A1/versions/2242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21347"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 751.14-A1
 
-Gesetz
-über Strassen und Wege (Anhang 1: Verzeichnis der
-Kantonsstrassen gemäss § 5 GSW)
+Gesetz<br>über Strassen und Wege (Anhang 1: Verzeichnis der Kantonsstrassen gemäss § 5 GSW)
+
 (GSW)
-Vom 30. Mai 1996 (Stand 1. Mai 2021)
+
+Vom 30. Mai 1996 (Stand 21. Juni 2021)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 5 Abs. 1 und § 9 Abs. 1 und 2 des Gesetzes über Strassen und
-Wege vom 30. Mai 1996 (GSW)1), *
+
+gestützt auf § 5 Abs. 1 und § 9 Abs. 1 und 2 des Gesetzes über Strassen und Wege vom 30. Mai 1996 (GSW)[^1], \*
+
 beschliesst:
-§ 1
-1
-Strassen (Strassennummer und Beschrieb des Strassenverlaufs)
-Nummer Beschrieb
-A4a *
 
-…
+###### § 1
 
-4
+<sup>1</sup> Strassen (Strassennummer und Beschrieb des Strassenverlaufs)
 
-Walterswil – Ziegelbrücke – Kreuzplatz – Weststrasse – Nordstrasse –
-Aabachstrasse (Gubelstrasse) und Chamerstrasse (Letzistrasse) –
-Alpenblick – Zythus – Holzhäusern – Lindenplatz – Grenze ZG/LU
-(bei Honau) *
+| Nummer | Beschrieb |
+|---|---|
+| A4a \* | … |
+| 4 | Walterswil – Ziegelbrücke – Kreuzplatz – Weststrasse – Nordstrasse – Aabachstrasse (Gubelstrasse) und Chamerstrasse (Letzistrasse) – Alpenblick – Zythus – Holzhäusern – Lindenplatz – Grenze ZG/LU (bei Honau) \* |
+| 4.1 \* | Zug Chamerstrasse (Strasse 25) – Kreisel Aabach (Strasse 4) |
+| 4b \* | … |
+| 25 | Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse (Strasse 4) und Chamerstrasse (Letzistrasse, Strasse 4) – Erlenplatz – Bundesplatz – Postplatz – Oberwil –Walchwil – Grenze ZG/SZ (bei St. Adrian) und Erlenplatz – Vorstadt – Postplatz |
+| 338 \* | … |
+| 368 | Zollweid (Strasse 25) – Hünenberg – Holzhäusern – Buonas – Risch – Oberrisch – Grenze ZG/SZ (bei Fänn) |
+| 381 | Baar (N14/Strasse 4) – Talacher – Nidfuren – Schmittli – Unterägeri – Oberägeri – Morgarten – Grenze ZG/SZ (bei Schornen) \* |
+| 381.1 \* | Zug Kolinplatz (Strasse 25) – Talacher (Strasse 381) |
+| 382 | Cham (Strasse 4) – Pfad – Oberwil bei Cham – Grenze ZG/ZH (bei Knonau) |
+| A | Rotkreuz (Strasse B) – Grenze ZG/LU (bei Meierskappel) |
+| B | Lindenplatz (Strasse 4) – Buonas (Strasse 368) |
+| C | Cham (Strasse 4) – Hünenberg (Strasse 368) |
+| D | Matten (Strasse 25) – Bützen – Grenze ZG/ZH (bei Maschwanden) |
+| E | Halten (Strasse 25) – Hagendorn – Rumentikon |
+| F | Grindel (Strasse G) – Hinterberg – Alpenblick (Strasse 4) |
+| G | Alpenblick (Strasse 4) – Anschluss Zug A4a – Grindel (Strasse H/F) \* |
+| H | Rank (Strasse 4) – Steinhauserbrücke – Sennweid – Unterfeld – Grindel – Bibersee – Grenze ZG/ZH (bei Knonau) \* |
+| J | Nordstrasse (Strasse 4) – Schochenmühle – Steinhauserstrasse (Strasse H) |
+| K | Weststrasse (Strasse 4) – Blickensdorf – Gulmatt – Grenze ZG/ZH (bei Kappel bzw. bei Uerzlikon) |
+| L \* | … |
+| M \* | … |
+| N | Ziegelbrücke (Strasse 4) – Baarburg – Hinterburgmühle (Strasse P) |
+| O | Sihlbrugg (Strasse 4) – Tännlimoos – Grenze ZG/ZH (bei Ebertswil) |
+| P | Sihlbrugg (Strasse 338) – Neuheim – Edlibach – Schmittli (Strasse 381) |
+| Q | Nidfuren (Strasse 381) – Edlibach – Menzingen – Finstersee – Grenze ZG/ZH (bei Sihlbrücke) |
+| R | Oberägeri (Strasse 381) – Alosen – Raten –Wissenbach – Grenze ZG/SZ (bei Biberbrugg) |
+| S | Moosrank (Strasse 381) – Allenwinden – Schmittli (Strasse 381) |
+| T | Felderhus (Strasse P) – Neuheim |
+| U \* | … |
 
-4b
+###### § 2 Brücken
 
-Zugerstrasse (Neufeld, Strasse M) – Baarerstrasse (Bundesplatz,
-Strasse 25)
+<sup>1</sup> Folgende Brücken stehen im Eigentum des Kantons und werden von ihm unterhalten:
 
-25
+- a) \* Holzbrücke Sins, Hünenberg
+- b) \* Mühlauerbrücke, Hünenberg
+- c) \* Steinbogenbrücke Lorzentobel inkl. Zufahrtsstrecken, Baar und Menzingen
+- d) \* …
 
-Grenze ZG/AG (Reussbrücke bei Sins) – Halten – Sinserstrasse
-(Strasse 4) und Chamerstrasse (Letzistrasse, Strasse 4) – Erlenplatz –
-Bundesplatz – Postplatz – Oberwil –Walchwil – Grenze ZG/SZ (bei St.
-Adrian) und Erlenplatz – Vorstadt – Postplatz
+<sup>2</sup> Folgende Brücke steht im Eigentum des Kantons und wird von der Gemeinde unterhalten:
 
-338 *
-
-…
-
-1)
-
-BGS 751.14
+- a) \* Holzbrücke Lorzentobel, Baar und Menzingen
 
 GS 25, 319
 
-1
-
-751.14-A1
-Nummer Beschrieb
-
-2
-
-368
-
-Zollweid (Strasse 25) – Hünenberg – Holzhäusern – Buonas – Risch –
-Oberrisch – Grenze ZG/SZ (bei Fänn)
-
-381
-
-Kolinplatz (Strasse 25) – Talacher – Nidfuren – Schmittli – Unterägeri
-– Oberägeri – Morgarten – Grenze ZG/SZ (bei Schornen)
-
-382
-
-Cham (Strasse 4) – Pfad – Oberwil bei Cham – Grenze ZG/ZH (bei
-Knonau)
-
-A
-
-Rotkreuz (Strasse B) – Grenze ZG/LU (bei Meierskappel)
-
-B
-
-Lindenplatz (Strasse 4) – Buonas (Strasse 368)
-
-C
-
-Cham (Strasse 4) – Hünenberg (Strasse 368)
-
-D
-
-Matten (Strasse 25) – Bützen – Grenze ZG/ZH (bei Maschwanden)
-
-E
-
-Halten (Strasse 25) – Hagendorn – Rumentikon
-
-F
-
-Grindel (Strasse G) – Hinterberg – Alpenblick (Strasse 4)
-
-G
-
-Alpenblick (Strasse 4) – Anschluss Zug A4a – Grindel (Strasse H/F) *
-
-H
-
-Rank (Strasse 4) – Steinhauserbrücke – Sennweid – Unterfeld – Grindel – Bibersee – Grenze ZG/ZH (bei Knonau) *
-
-J
-
-Nordstrasse (Strasse 4) – Schochenmühle – Steinhauserstrasse (Strasse
-H)
-
-K
-
-Weststrasse (Strasse 4) – Blickensdorf – Gulmatt – Grenze ZG/ZH (bei
-Kappel bzw. bei Uerzlikon)
-
-L
-
-Baar (Strasse 4) – Geissbühl – Moos – Talacher (Strasse 381)
-
-M
-
-Südstrasse (Strasse 4) – Zugerstrasse (Strasse 4b)
-
-N
-
-Ziegelbrücke (Strasse 4) – Baarburg – Hinterburgmühle (Strasse P)
-
-O
-
-Sihlbrugg (Strasse 4) – Tännlimoos – Grenze ZG/ZH (bei Ebertswil)
-
-P
-
-Sihlbrugg (Strasse 338) – Neuheim – Edlibach – Schmittli (Strasse
-381)
-
-751.14-A1
-Nummer Beschrieb
-Q
-
-Nidfuren (Strasse 381) – Edlibach – Menzingen – Finstersee – Grenze
-ZG/ZH (bei Sihlbrücke)
-
-R
-
-Oberägeri (Strasse 381) – Alosen – Raten –Wissenbach – Grenze
-ZG/SZ (bei Biberbrugg)
-
-S
-
-Moosrank (Strasse 381) – Allenwinden – Schmittli (Strasse 381)
-
-T
-
-Felderhus (Strasse P) – Neuheim
-
-U
-
-Feldstrasse (Strasse 4) – Baarerstrasse (Strasse 4b)
-
-§ 2
-Brücken
-1
-Folgende Brücken stehen im Eigentum des Kantons und werden von ihm
-unterhalten:
-a) * Holzbrücke Sins, Hünenberg
-b) * Mühlauerbrücke, Hünenberg
-c) * Steinbogenbrücke Lorzentobel inkl. Zufahrtsstrecken, Baar und Menzingen
-d) * …
-2
-Folgende Brücke steht im Eigentum des Kantons und wird von der
-Gemeinde unterhalten:
-a) * Holzbrücke Lorzentobel, Baar und Menzingen
-
-3
-
-751.14-A1
-
-Änderungstabelle - Nach Beschluss
-Beschluss Inkrafttreten Element
-30.05.1996 05.02.2010
-Erlass
-14.07.2009 13.11.2013
-§ 1 Abs. 1, Tabelle, "G" / "Beschrieb"
-14.07.2009 13.11.2013
-§ 1 Abs. 1, Tabelle, "H" / "Beschrieb"
-02.12.2014 06.12.2014
-§ 2 Abs. 1, a)
-02.12.2014 06.12.2014
-§ 2 Abs. 1, b)
-02.12.2014 06.12.2014
-§ 2 Abs. 1, c)
-02.12.2014 06.12.2014
-§ 2 Abs. 1, d)
-02.12.2014 06.12.2014
-§ 2 Abs. 2, a)
-19.06.2018 13.02.2021
-Ingress
-19.06.2018 13.02.2021
-§ 2 Abs. 1, d)
-23.12.2019 01.05.2021
-§ 1 Abs. 1, Tabelle, "A4a"
-23.12.2019 01.05.2021
-§ 1 Abs. 1, Tabelle, "4" / "Beschrieb"
-23.12.2019 01.05.2021
-§ 1 Abs. 1, Tabelle, "338"
-
-4
-
-Änderung GS Fundstelle
-Erstfassung GS 25, 319
-geändert
-GS 2014/014
-geändert
-
-GS 2014/014
-
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-
-GS 2014/064
-GS 2014/064
-GS 2014/064
-GS 2014/064
-GS 2014/064
-GS 2021/009
-GS 2021/009
-GS 2021/021
-GS 2021/021
-
-aufgehoben GS 2021/021
-
-751.14-A1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Ingress
-§ 1 Abs. 1, Tabelle, "A4a"
-§ 1 Abs. 1, Tabelle, "4" / "Beschrieb"
-§ 1 Abs. 1, Tabelle, "338"
-§ 1 Abs. 1, Tabelle, "G" / "Beschrieb"
-§ 1 Abs. 1, Tabelle, "H" / "Beschrieb"
-§ 2 Abs. 1, a)
-§ 2 Abs. 1, b)
-§ 2 Abs. 1, c)
-§ 2 Abs. 1, d)
-§ 2 Abs. 1, d)
-§ 2 Abs. 2, a)
-
-Beschluss
-30.05.1996
-19.06.2018
-23.12.2019
-23.12.2019
-
-Inkrafttreten
-05.02.2010
-13.02.2021
-01.05.2021
-01.05.2021
-
-Änderung
-Erstfassung
-geändert
-aufgehoben
-geändert
-
-GS Fundstelle
-GS 25, 319
-GS 2021/009
-GS 2021/021
-GS 2021/021
-
-23.12.2019 01.05.2021
-14.07.2009 13.11.2013
-
-aufgehoben GS 2021/021
-geändert
-GS 2014/014
-
-14.07.2009 13.11.2013
-
-geändert
-
-GS 2014/014
-
-02.12.2014
-02.12.2014
-02.12.2014
-02.12.2014
-19.06.2018
-02.12.2014
-
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-
-GS 2014/064
-GS 2014/064
-GS 2014/064
-GS 2014/064
-GS 2021/009
-GS 2014/064
-
-06.12.2014
-06.12.2014
-06.12.2014
-06.12.2014
-13.02.2021
-06.12.2014
-
-5
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.05.1996 | 05.02.2010 | Erlass | Erstfassung | GS 25, 319 |
+| 14.07.2009 | 13.11.2013 | § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | geändert | GS 2014/014 |
+| 14.07.2009 | 13.11.2013 | § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | geändert | GS 2014/014 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, a) | geändert | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, b) | geändert | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, c) | geändert | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 1, d) | eingefügt | GS 2014/064 |
+| 02.12.2014 | 06.12.2014 | § 2 Abs. 2, a) | geändert | GS 2014/064 |
+| 19.06.2018 | 13.02.2021 | Ingress | geändert | GS 2021/009 |
+| 19.06.2018 | 13.02.2021 | § 2 Abs. 1, d) | aufgehoben | GS 2021/009 |
+| 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "A4a" | aufgehoben | GS 2021/021 |
+| 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "4" / "Beschrieb" | geändert | GS 2021/021 |
+| 23.12.2019 | 01.05.2021 | § 1 Abs. 1, Tabelle, "338" | aufgehoben | GS 2021/021 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "4.1" | eingefügt | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "4b" | aufgehoben | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "381" / "Beschrieb" | geändert | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "381.1" | eingefügt | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "L" | aufgehoben | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "M" | aufgehoben | GS 2021/033 |
+| 26.02.2021 | 21.06.2021 | § 1 Abs. 1, Tabelle, "U" | aufgehoben | GS 2021/033 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.05.1996 | 05.02.2010 | Erstfassung | GS 25, 319 |
+| Ingress | 19.06.2018 | 13.02.2021 | geändert | GS 2021/009 |
+| § 1 Abs. 1, Tabelle, "A4a" | 23.12.2019 | 01.05.2021 | aufgehoben | GS 2021/021 |
+| § 1 Abs. 1, Tabelle, "4" / "Beschrieb" | 23.12.2019 | 01.05.2021 | geändert | GS 2021/021 |
+| § 1 Abs. 1, Tabelle, "4.1" | 26.02.2021 | 21.06.2021 | eingefügt | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "4b" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "338" | 23.12.2019 | 01.05.2021 | aufgehoben | GS 2021/021 |
+| § 1 Abs. 1, Tabelle, "381" / "Beschrieb" | 26.02.2021 | 21.06.2021 | geändert | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "381.1" | 26.02.2021 | 21.06.2021 | eingefügt | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "G" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
+| § 1 Abs. 1, Tabelle, "H" / "Beschrieb" | 14.07.2009 | 13.11.2013 | geändert | GS 2014/014 |
+| § 1 Abs. 1, Tabelle, "L" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "M" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
+| § 1 Abs. 1, Tabelle, "U" | 26.02.2021 | 21.06.2021 | aufgehoben | GS 2021/033 |
+| § 2 Abs. 1, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+| § 2 Abs. 1, b) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+| § 2 Abs. 1, c) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+| § 2 Abs. 1, d) | 02.12.2014 | 06.12.2014 | eingefügt | GS 2014/064 |
+| § 2 Abs. 1, d) | 19.06.2018 | 13.02.2021 | aufgehoben | GS 2021/009 |
+| § 2 Abs. 2, a) | 02.12.2014 | 06.12.2014 | geändert | GS 2014/064 |
+
+[^1]: BGS 751.14
