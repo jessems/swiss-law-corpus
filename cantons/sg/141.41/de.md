@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2021-06-02"
-source: "https://www.lexfind.ch/tolv/206770/de"
+version: "2021-06-21"
+source: "https://www.lexfind.ch/tolv/206884/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 2. Juni 2021)
+vom 4. Januar 2011 (Stand 21. Juni 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -300,8 +300,8 @@ Vollzugsbeginn
 2018-001
 2020-030
 2014-020
-2015-041
 2015-042
+2015-041
 2016-001
 2017-023
 2017-046
@@ -391,6 +391,7 @@ Vollzugsbeginn
 
 141.41
 Bestimmung
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 5
@@ -445,8 +446,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2021-049
 2015-020
 2018-001
 2015-019
@@ -475,6 +478,7 @@ nGS-Fundstelle
 2021-046
 
 Erlassdatum
+15.06.2021
 03.02.2015
 05.12.2017
 27.01.2015
@@ -503,6 +507,7 @@ Erlassdatum
 01.06.2021
 
 Vollzugsbeginn
+21.06.2021
 01.01.2015
 01.01.2018
 01.01.2015
@@ -543,7 +548,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -557,7 +561,6 @@ nGS-Fundstelle
 2016-001
 2016-025
 2016-056
-2016-055
 2016-055
 
 * Änderungstabelle - Nach Erlassdatum
@@ -574,7 +577,6 @@ Erlassdatum
 15.12.2015
 19.04.2016
 17.05.2016
-17.05.2016
 
 Vollzugsbeginn
 01.02.2011
@@ -588,7 +590,6 @@ Vollzugsbeginn
 01.01.2016
 01.01.2016
 01.05.2016
-01.06.2016
 01.06.2016
 
 Bestimmung
@@ -604,12 +605,12 @@ Anhang 2
 Anhang 3
 Anhang 3
 Anhang 5
-Anhang 7
 
 5
 
 141.41
 Erlassdatum
+17.05.2016
 22.11.2016
 13.12.2016
 14.03.2017
@@ -624,6 +625,7 @@ Erlassdatum
 05.12.2017
 
 Vollzugsbeginn
+01.06.2016
 01.01.2017
 01.06.2017
 01.04.2017
@@ -638,6 +640,7 @@ Vollzugsbeginn
 01.01.2018
 
 Bestimmung
+Anhang 7
 Anhang 7
 Anhang 8
 Anhang 2
@@ -689,7 +692,6 @@ Art. 6
 05.05.2020
 19.05.2020
 26.05.2020
-23.06.2020
 
 01.01.2018
 01.01.2018
@@ -717,7 +719,6 @@ Art. 6
 16.03.2020
 01.06.2020
 01.07.2020
-17.03.2020
 
 Art. 6, Abs. 1
 Art. 6a
@@ -745,7 +746,6 @@ Anhang 1
 Anhang 3
 Anhang 8
 Anhang 7
-Anhang 3
 
 6
 
@@ -758,16 +758,16 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -794,6 +794,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2016-055
 2017-008
 2017-017
 2017-023
@@ -812,8 +813,8 @@ nGS-Fundstelle
 2018-001
 2018-001
 2018-001
-2018-001
 2018-017
+2018-001
 2018-001
 2018-001
 2018-001
@@ -824,8 +825,8 @@ nGS-Fundstelle
 2019-020
 2019-036
 2019-036
-2019-048
 2019-047
+2019-048
 2019-089
 2019-102
 2020-004
@@ -835,10 +836,10 @@ nGS-Fundstelle
 2020-028
 2020-042
 2020-043
-2020-054
 
 141.41
 Erlassdatum
+23.06.2020
 25.08.2020
 13.10.2020
 13.10.2020
@@ -848,8 +849,10 @@ Erlassdatum
 16.02.2021
 11.05.2021
 01.06.2021
+15.06.2021
 
 Vollzugsbeginn
+17.03.2020
 01.11.2020
 01.01.2021
 01.01.2021
@@ -859,8 +862,10 @@ Vollzugsbeginn
 18.02.2021
 01.06.2021
 02.06.2021
+21.06.2021
 
 Bestimmung
+Anhang 3
 Anhang 2
 Anhang 3
 Anhang 7
@@ -870,6 +875,7 @@ Anhang 2
 Anhang 2
 Anhang 8
 Anhang 8
+Anhang 3
 
 Änderungstyp
 Inhalt geändert
@@ -881,8 +887,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-054
 2020-067
 2020-084
 2020-080
@@ -892,6 +901,7 @@ nGS-Fundstelle
 2021-012
 2021-042
 2021-046
+2021-049
 
 7
 
@@ -3393,6 +3403,49 @@ Behinderungskosten bei den Ergänzungsleistungen vom 13. Oktober 2020, nGS 2020-
 
 141.41
 Angelegenheit
+Zuständige
+Dienststelle
+
+Nr.
+
+DI.A.39 23
+
+23
+
+Departement
+des Innern
+
+Umschreibung
+
+Grundlage
+
+Massnahmen
+und Entscheide
+betreffend Ausfallentschädigungen
+und Beiträge an
+Transformationsprojekte, einschliesslich Zusicherung
+von Beiträgen bis
+Fr. 100'000.–
+
+Art. 7 des
+Gesetzes über die
+Umsetzung der
+eidgenössischen
+Covid-19-Gesetzgebung im Kulturbereich
+
+Eingefügt durch XIX. Nachtrag vom 15. Juni 2021, nGS 2021-049.
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Leiterin oder Leiter
+und Stv. Leiterin
+oder Stv. Leiter des
+Amtes für Kultur
+
+141.41
+Angelegenheit
 Nr.
 
 Zuständige
@@ -3406,7 +3459,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.01.0123
+DI.B.01.0124
 
 Amt für
 Gemeinden
@@ -3425,7 +3478,7 @@ Leiterin oder Leiter
 der Abteilung
 Zivilstandswesen
 
-DI.B.01.0223
+DI.B.01.0224
 
 Amt für
 Gemeinden
@@ -3449,7 +3502,7 @@ oder Mitarbeiter
 des juristischen
 Stabs
 
-DI.B.01.03 23
+DI.B.01.03 24
 
 Amt für
 Gemeinden
@@ -3477,7 +3530,7 @@ Sonderzivilstandsbeamtin oder
 Sonderzivilstandsbeamter der
 Abteilung Zivilstandswesen
 
-DI.B.01.04 23
+DI.B.01.04 24
 
 Amt für
 Gemeinden
@@ -3506,7 +3559,7 @@ oder Mitarbeiter
 des juristischen
 Stabs
 
-23	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+24	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
 
 141.41
 Angelegenheit
@@ -3522,7 +3575,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.01.05 24
+DI.B.01.05 25
 
 Amt für
 Gemeinden
@@ -3594,7 +3647,7 @@ Sachbearbeiterin
 oder
 Sachbearbeiter
 
-DI.B.03.0125
+DI.B.03.0126
 
 Amt für
 Soziales
@@ -3620,8 +3673,8 @@ IVSE-Verbindungsstelle
 
 Nr.
 
-24	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-25	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+25	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+26	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
 
 141.41
 Angelegenheit
@@ -3638,7 +3691,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.02 26
+DI.B.03.02 27
 
 Amt für
 Soziales
@@ -3702,7 +3755,7 @@ Abteilung Kinder
 und Jugend des
 Amtes für Soziales
 
-DI.B.03.04 27
+DI.B.03.04 28
 
 Amt für
 Soziales
@@ -3728,7 +3781,7 @@ der Abteilung
 Behinderung des
 Amtes für Soziales
 
-DI.B.03.05 28
+DI.B.03.05 29
 
 Amt für
 Soziales
@@ -3747,10 +3800,10 @@ Leiterin oder
 Leiter der
 Abteilung Alter
 
-26	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
-27	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
+27	Geändert durch IX. Nachtrag vom 5. Dezember 2017, nGS 2018-001.
+28	Geändert durch Art. 49 der V über die soziale Sicherung und Integration von Menschen mit
 Behinderung vom 11. Dezember 2012, nGS 48–38 (sGS 381.41).
-28 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
+29 Fassung gemäss II. Nachtrag vom 10. Januar 2012, nGS 47–1.
 
 141.41
 Angelegenheit
@@ -3767,7 +3820,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.06 29
+DI.B.03.06 30
 
 Amt für
 Soziales
@@ -3788,7 +3841,7 @@ Leiterin oder Leiter
 des Amtes für
 Soziales
 
-DI.B.03.07 30
+DI.B.03.07 31
 
 Amt für
 Soziales
@@ -3813,7 +3866,7 @@ der Abteilung
 Familie und
 Sozialhilfe
 
-DI.B.03.08 31
+DI.B.03.08 32
 
 Amt für
 Soziales
@@ -3835,11 +3888,11 @@ Sachbearbeiter
 der Sozialhilfe des
 Amtes für Soziales
 
-29	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
+30	Eingefügt durch Art. 12 der V über gemischte Einrichtungen vom 11. Dezember 2012, nGS
 48–37 (sGS 381.11).
-30	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
+31	Eingefügt durch Art. 19 der V über die Aufnahme von Pflege- und Tagespflege­kindern vom
 4. Dezember 2012, nGS 48–46 (sGS 912.3).
-31	Eingefügt durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
+32	Eingefügt durch Abschnitt II des XII. Nachtrags zur EV zum Schweizerischen Zivilgesetzbuch
 vom 16. April 2019, nGS 2019-036 (sGS 911.11).
 
 141.41
@@ -3857,7 +3910,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.03.09 32 Amt für
+DI.B.03.09 33 Amt für
 Soziales
 
 Prüfung von
@@ -3884,7 +3937,7 @@ Kinder und Jugend
 des Amtes für
 Soziales
 
-DI.B.03.10 33
+DI.B.03.10 34
 
 Rückforderung
 von Ausfallentschädigungen
@@ -3912,10 +3965,10 @@ Amtes für Soziales
 Amt für
 Soziales
 
-32	Geändert durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
+33	Geändert durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
 institutionelle familienergänzende Kinderbetreuung vom 23. Juni 2020, nGS 2020-054 (sGS
 221.201).
-33	Eingefügt durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
+34	Eingefügt durch Abschnitt II der VV zur eidgenössischen V über die Abfederung der wirtschaftlichen Auswirkungen der Massnahmen zur Bekämpfung des Coronavirus (Covid-19) auf die
 institutionelle familienergänzende Kinderbetreuung vom 23. Juni 2020, nGS 2020-054 (sGS
 221.201).
 
@@ -3934,7 +3987,7 @@ Umschreibung
 
 Grundlage
 
-DI.B.04 34
+DI.B.04 35
 
 Grundbuchaufsicht
 
@@ -3967,7 +4020,7 @@ Mitarbeiter
 der Abteilung
 Grundbuchaufsicht
 
-DI.B.05 35
+DI.B.05 36
 
 …
 
@@ -3977,7 +4030,7 @@ DI.B.05 35
 
 …
 
-DI.B.05.0136
+DI.B.05.0137
 
 Amt für Kultur
 
@@ -3994,7 +4047,7 @@ Leiterin oder Leiter
 der Abteilung
 Denkmalpflege
 
-DI.B.05.0236
+DI.B.05.0237
 
 Amt für Kultur
 
@@ -4013,7 +4066,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.0337
+DI.B.05.0338
 
 …
 
@@ -4023,11 +4076,11 @@ DI.B.05.0337
 
 …
 
-34	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
-35	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
+35	Geändert durch XII. Nachtrag vom 24. März 2020, nGS 2020-017.
+36	Aufgehoben durch Abschnitt II der V über Kantonsbeiträge an unbewegliche Kulturgüter
 vom 19. Juni 2018, nGS 2018-052 (sGS 277.11).
-36	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
-37	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+37	Eingefügt durch VIII. Nachtrag vom 27. Juni 2017, nGS 2017-046.
+38	Aufgehoben durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
 2019-048 (sGS 277.12).
 
 141.41
@@ -4046,7 +4099,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-DI.B.05.04 38
+DI.B.05.04 39
 
 Amt für Kultur
 
@@ -4064,7 +4117,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.05 38
+DI.B.05.05 39
 
 Amt für Kultur
 
@@ -4082,7 +4135,7 @@ Leiterin oder Leiter
 der Abteilung
 Archäologie
 
-DI.B.05.06 38
+DI.B.05.06 39
 
 Amt für Kultur
 
@@ -4103,7 +4156,7 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturerbe
 
-DI.B.05.0739
+DI.B.05.0740
 
 Amt für Kultur
 
@@ -4123,9 +4176,9 @@ Leiterin oder Leiter
 oder Fachperson
 Kulturförderung
 
-38	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
+39	Eingefügt durch Abschnitt II Ziff. 2 der Kulturerbeverordnung vom 18. Juni 2019, nGS
 2019-048 (sGS 277.12).
-39	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
+40	Eingefügt durch Abschnitt II der Kulturförderungsverordnung vom 18. Juni 2019, nGS
 2019-047.
 
 141.41
