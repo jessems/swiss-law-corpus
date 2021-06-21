@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1615"
 title: "REGLEMENT über die Umsetzung von Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie"
 lang: "de"
-version: "2020-12-22"
-source: "https://www.lexfind.ch/tolv/194308/de"
+version: "2021-06-22"
+source: "https://www.lexfind.ch/tolv/207082/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32723"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ REGLEMENT
 über die Umsetzung von Härtefallmassnahmen für Unternehmen im
 Zusammenhang mit der COVID-19-Epidemie
 (COVID-19-Härtefallreglement)
-(vom 22. Dezember 20201; Stand am 22. Dezember 2020)
+(vom 22. Dezember 20201; Stand am 22. Juni 2021)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrats zur Bewältigung der COVID-19Epidemie (COVID-19-Gesetz)2, die Verordnung über Härtefallmassnahmen
@@ -97,14 +97,14 @@ für Wirtschaft und öffentlichen Verkehr, Kontaktstelle Wirtschaft, einzureiche
 3 Gesuche müssen einen Antrag und eine Begründung enthalten.
 4 Gesuche werden laufend bearbeitet und entschieden.
 
+2
+
+70.1615
 Artikel 6
 
 b) Frist
 
-Das Gesuch muss eingereicht werden bis am 30. Juni 2021.
-2
-
-70.1615
+Das Gesuch muss eingereicht werden bis am 31. August 2021.6
 Artikel 7
 
 Auskunftspflicht und Sanktionen
@@ -146,6 +146,13 @@ Artikel 9
 b) Regierungsrat
 
 Der Regierungsrat beschliesst die Härtefallmassnahmen.
+Fassung gemäss RRB vom 15. Juni 2021, in Kraft gesetzt auf den 22. Juni 2021 (AB
+vom 25. Juni 2021).
+6
+
+3
+
+70.1615
 Artikel 10
 
 Leistungsberechtigung
@@ -155,9 +162,6 @@ Leistungsberechtigung
 und Artikel 2 bis 6 COVID-19-Härtefallverordnung in Verbindung mit
 Artikel 3 und 4 dieses Reglements.
 
-3
-
-70.1615
 2 Leistungsberechtigt sind in erster Linie Unternehmen in der Wertschöp-
 
 fungskette der Eventbranche, Schausteller, Dienstleister der Reisebranche,
@@ -207,7 +211,6 @@ Berichterstattung
 
 Die Volkswirtschaftsdirektion ist zuständig für die Berichterstattung an den
 Bund im Sinne von Artikel 14 ff. COVID-19-Härtefallverordnung.
-
 4
 
 70.1615
