@@ -4,8 +4,8 @@ sr: "0.748.127.192.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/870_870_870"
 title: "Accordo del 20 febbraio 1975 tra la Confederazione Svizzera e il Canada concernente i trasporti aerei"
 lang: "it"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/870_870_870/20060517/it/xml/fedlex-data-admin-ch-eli-cc-1976-870_870_870-20060517-it-xml-1.xml"
+version: "2021-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/870_870_870/20210622/it/xml/fedlex-data-admin-ch-eli-cc-1976-870_870_870-20210622-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,35 +13,41 @@ format: "akn"
 
 RU **1976** 870; FF **1975** II 29
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra la Confederazione Svizzera e il Canada<br>concernente i trasporti aerei
 
-Conchiuso il 20 febbraio 1975<br>Approvato dall’Assemblea federale il 17 dicembre 1975[^2]<br>Entrato in vigore con scambio di note il 12 marzo 1976
+Conchiuso il 20 febbraio 1975
 
-(Stato 22 agosto 2006)
+Approvato dall’Assemblea federale il 17 dicembre 1975[^1]
+
+Entrato in vigore con scambio di note il 12 marzo 1976
+
+(Stato 22 giugno 2021)
 
 Il Consiglio Federale Svizzero<br>e<br>il Governo del Canada,
 
-avendo ambedue ratificato la Convenzione relativa all’aviazione civile internazionale aperta alla firma a Chicago il 7 dicembre 1944[^3],
+avendo ambedue ratificato la Convenzione relativa all’aviazione civile internazionale aperta alla firma a Chicago il 7 dicembre 1944[^2],
 
 animali dal desiderio di conchiudere un accordo sul trasporto aero tra i territori dei due Paesi e oltre,
 
 hanno designato i loro plenipotenziari i quali, debitamente autorizzati, hanno convenuto quanto segue:
 
-###### Art. I
+###### Art. I[^3] Definizioni
 
 Ai fini del presente Accordo, salvo disposizioni contrarie:
 
-- (a)[^4] «Autorità aeronautiche» indica, per la Svizzera, l’Ufficio federale dell’aviazione civile e, per il Canada, il Ministro dei trasporti e l’Ente governativo dei trasporti canadese o, in ambedue i casi, qualsiasi persona o ente autorizzato ad assumere le funzioni attualmente esercitate da dette autorità;
-- (b) «Servizi convenuti» indica qualsiasi servizio aereo regolare per il trasporto dei passeggeri, merci e posta lungo le linee indicate nel presente Accordo, in modo separato o combinato:;
-- (c) «Accordo» indica il presente Accordo, il suo Allegato ed ogni eventuale modificazione;
-- (d) «Convenzione» indica la Convenzione relativa all’aviazione civile internazionale, aperta alla firma a Chicago il 7 dicembre 1944;
-- (e) «Impresa designata» indica un’impresa di trasporti aerei designata e autorizzata conformemente all’articolo 3 del presente Accordo;
-- (f) «Tariffa» comprende le aliquote, tasse, tariffe, spese di trasporto, condizioni di trasporto, classificazioni, regole, regolamenti, pratiche e servizi pertinenti, ad eccezione tuttavia delle rimunerazioni e condizioni concernenti il trasporto della posta;
-- (g) «Territorio», «Servizio aereo», «Servizio aereo internazionale», «Impresa di trasporto aereo» e «Scali non commerciali» hanno il significato loro attribuito negli articoli 2 e 96 della Convenzione.
+- (a) «autorità aeronautiche» indica, per la Svizzera, l’Ufficio federale dell’aviazione civile e, per il Canada, il Ministro dei Trasporti e l’Ente governativo dei trasporti canadese o, in ambedue i casi, qualsiasi persona o ente autorizzato ad assumere le funzioni attualmente esercitate da dette autorità;
+- (b) «servizi convenuti» indica i servizi aerei regolari per il trasporto di passeggeri, merci e invii postali, in modo separato o combinato, sulle linee indicate nel presente Accordo;
+- (c) «Accordo» indica il presente Accordo, i suoi Allegati e tutte le relative modifiche;
+- (d) «Convenzione» indica la Convenzione relativa all’aviazione civile internazionale, aperta alla firma a Chicago il 7 dicembre 1944, e include tutti gli allegati adottati conformemente all’articolo 90 della Convenzione e tutti gli emendamenti agli allegati o alla Convenzione conformemente agli articoli 90 e 94, sempre che detti allegati ed emendamenti siano stati adottati dalle due Parti;
+- (e) «impresa designata» indica un’impresa di trasporti aerei designata e autorizzata conformemente all’articolo III del presente Accordo;
+- (f) «tariffa» comprende la pubblicazione di tutti i prezzi nonché le condizioni di trasporto, classificazioni, regole, regolamenti, pratiche e servizi pertinenti per il trasporto aereo di passeggeri, bagagli e merci, a esclusione della remunerazione e delle condizioni inerenti al trasporto degli invii postali;
+- (g) «prezzo» comprende tutte le aliquote, spese o tasse comprese in una tariffa (incluse ulteriori prestazioni nell’ambito del trasporto aereo) per il trasporto di passeggeri (compresi i loro bagagli) e/o merci (esclusi gli invii postali) nonché le condizioni sulle quali si basano direttamente la disponibilità e l’applicabilità di tali aliquote, spese o tasse;
+- (h) «condizioni di trasporto generali» indica tutti i termini e le condizioni compresi in una tariffa (come le spese per il bagaglio aggiuntivo, le disposizioni relative al negato imbarco e quelle relative all’assenza di barriere) che sono applicabili in larga misura ai servizi convenuti e non legate direttamente a un prezzo;
+- (i) «territorio», «servizio aereo», «servizio aereo internazionale», «impresa di trasporti aerei» e «scali non commerciali» indicano quanto stabilito negli articoli 2 e 96 della Convenzione.
 
-###### Art. II[^5]
+###### Art. II[^4]
 
 <sup>1.</sup>
 
@@ -55,9 +61,9 @@ Ciascuna Parte accorda all’altra i seguenti diritti per l’effettuazione dei 
 
 <sup>3.</sup> Nessun disposto del paragrafo 1 del presente articolo conferisce alle imprese designate di una Parte il diritto d’imbarcare, sul territorio dell’altra Parte, passeggeri, bagagli, merci e invii postali per trasportarli, dietro rimunerazione o in esecuzione di un contratto di locazione, in un altro punto del territorio di quest’altra Parte.
 
-###### Art. III
+###### Art. III Designazione e autorizzazione d’esercizio
 
-<sup>1.</sup> Ciascuna Parte ha il diritto di designare, mediante nota diplomatica, una o più imprese di trasporti aerei per l’esercizio, per detta Parte, dei servizi convenuti sulle linee indicate, di ritirare una designazione oppure di designare un’altra impresa di trasporti aerei in vece di quella precedentemente designata.[^6]
+<sup>1.</sup> Ciascuna Parte ha il diritto di designare, mediante nota diplomatica, una o più imprese di trasporti aerei per l’esercizio, per detta Parte, dei servizi convenuti sulle linee indicate, di ritirare una designazione oppure di designare un’altra impresa di trasporti aerei in vece di quella precedentemente designata.[^5]
 
 <sup>2.</sup> Appena informate della designazione, le autorità aeronautiche dell’altra Parte accorderanno, nel termine più breve possibile, all’impresa così designata, giusta le loro leggi e regolamenti, le appropriate autorizzazioni d’esercizio per cui l’impresa è stata designata.
 
@@ -65,7 +71,7 @@ Ciascuna Parte accorda all’altra i seguenti diritti per l’effettuazione dei 
 
 <sup>4.</sup> Le autorità aeronautiche di ciascuna Parte possono rifiutare l’autorizzazione d’esercizio, di cui al paragrafo 2 del presente articolo, oppure, nei limiti ch’esse ritengano necessari, condizionare l’attuazione, ad opera dell’impresa designata, dei diritti definiti nell’articolo 2 del presente Accordo, qualora detta Parte non avesse la prova che una parte sostanziale della proprietà nonché il controllo effettivo dell’impresa stessa appartengono alla Parte che l’ha designata o a suoi cittadini.
 
-<sup>5.</sup> Ricevuta l’autorizzazione d’esercizio prevista nel paragrafo 2 del presente articolo, l’impresa designata può iniziare, in ogni momento, ad esercitare i servizi convenuti, totalmente o parzialmente, sempreché sia entrata in vigore, per i servizi di cui si tratta, la tariffa stabilita conformemente alle disposizioni dell’articolo 11.
+<sup>5.</sup> Una volta ricevuta l’autorizzazione d’esercizio di cui al paragrafo 2 del presente articolo, l’impresa designata può, in qualsiasi momento, esercitare tutti o parte dei servizi convenuti, purché per questi servizi siano in vigore i prezzi e le condizioni di trasporto generali stabiliti conformemente alle disposizioni dell’articolo XI del presente Accordo.[^6]
 
 ###### Art. IV
 
@@ -162,36 +168,28 @@ Le esenzioni accordate in virtù del presente articolo s’applicheranno ai beni
 
 che detti beni siano o no utilizzati o consumati interamente all’interno del territorio della Parte che accorda l’esenzione, sempreché essi non siano alienati nel territorio di detta Parte.
 
-###### Art. XI[^16]
+###### Art. XI[^16] Tariffe
 
-<sup>1.</sup> Le tariffe per il trasporto sui servizi convenuti da e verso il territorio dell’altra Parte sono fissate tra le imprese designate in base alle forze di mercato, tenendo conto di tutti gli elementi determinanti, inclusi in particolare le spese d’esercizio, le particolari caratteristiche di ogni servizio, un utile ragionevole, le tariffe di altre imprese designate e altre considerazioni di ordine economico sugli avvenimenti di mercato.
+<sup>1.</sup> Le Parti permettono alle imprese designate di fissare singolarmente o, a discrezione delle imprese di trasporti aerei, coordinandosi tra loro o con altre imprese di trasporti aerei, i prezzi e le condizioni di trasporto generali secondo il presente articolo. La determinazione dei prezzi per il trasporto relativo ai servizi convenuti è basata su considerazioni commerciali. Un’impresa designata è tenuta a giustificare le proprie tariffe unicamente nei confronti delle proprie autorità aeronautiche.
 
-<sup>2.</sup> Le tariffe menzionate nel paragrafo 1 possono essere fissate singolarmente o, a discrezione dell’impresa designata o delle imprese designate, mediante convenzione comune o mediante convenzione con altre imprese. Ciascuna impresa designata è responsabile della giustificazione economica delle proprie tariffe unicamente nei confronti delle proprie autorità aeronautiche.
+<sup>2.</sup> Le Parti non esigono la presentazione dei prezzi per il trasporto relativo ai servizi convenuti. Ciascuna Parte può obbligare le imprese designate dell’altra Parte a concedere, su richiesta, alle sue autorità aeronautiche l’accesso immediato, in un modo e in una forma per esse accettabili, alle informazioni concernenti i suoi prezzi.
 
-<sup>3.</sup> Ove ciò sia richiesto, le tariffe vanno presentate alle autorità aeronautiche delle due Parti e le autorità devono riceverle almeno un (1) giorno prima della data prevista per la loro entrata in vigore. Dette autorità esaminano prontamente e con benevolenza le domande per notificazioni a breve termine, in particolare se lo scopo è un allineamento a una tariffa già presentata o se si tratta di introdurre modifiche tariffali risultanti da circostanze che esulano dall’ambito di influenza dell’impresa o delle imprese designate. Un’impresa designata che ha stabilito singolarmente una tariffa, al momento di sottoporre la domanda trasmette all’impresa designata o alle imprese designate dell’altra Parte una copia della tariffa presentata.
+<sup>3.</sup>
 
-<sup>4.</sup> Le imprese designate possono vendere titoli di trasporto per i servizi convenuti conformemente alle tariffe proposte a partire dalla data di presentazione, a condizione che tutte le vendite siano valide per trasporti che non si effettuano prima della data proposta per l’entrata in vigore delle tariffe e queste ultime indichino chiaramente che sono valide fatta salva l’approvazione da parte del Governo.
+Le Parti permettono (tacitamente o espressamente) l’introduzione e il mantenimento di prezzi per i servizi convenuti, purché le autorità aeronautiche di entrambe le Parti non abbiano espresso il loro disaccordo. Fatte salve le disposizioni del paragrafo 5 del presente articolo, nessuna delle Parti adotta misure per impedire l’introduzione o il mantenimento di un prezzo riscosso o proposto da un’impresa designata di una Parte per il trasporto relativo ai servizi convenuti. Gli interventi delle autorità aeronautiche al riguardo devono perseguire in primo luogo i seguenti obiettivi:
 
-<sup>5.</sup> Se non sono d’accordo con una tariffa proposta, le autorità aeronautiche di una Parte lo comunicano entro dieci (10) giorni dalla data in cui l’hanno ricevuta alle autorità aeronautiche dell’altra Parte e all’impresa designata interessata. Qualora le autorità aeronautiche abbiano accettato un termine più breve per la presentazione di una tariffa, esse possono anche convenire che il termine entro il quale deve essere comunicata la non approvazione può essere inferiore a dieci (10) giorni.
+- (a) impedire tariffe o pratiche discriminanti inique;
+- (b) proteggere i consumatori da tariffe esageratamente elevate o restrittive ottenute con l’abuso di una posizione dominante;
+- (c) proteggere le imprese da tariffe mantenute artificialmente basse grazie a sussidi o a sostegni statali diretti o indiretti; e
+- (d) proteggere le imprese da tariffe mantenute artificialmente basse, se vi sono indizi secondo i quali ciò comporterebbe l’esclusione di concorrenti.
 
-<sup>6.</sup> Se non sono d’accordo con una tariffa in vigore, le autorità aeronautiche di una Parte devono informarne le autorità aeronautiche dell’altra Parte e l’impresa designata interessata.
+<sup>4.</sup> Se non concordano su un prezzo, le autorità aeronautiche di una Parte ne danno notifica alle autorità aeronautiche dell’altra Parte e all’impresa di trasporti aerei interessata. Le autorità aeronautiche che hanno ricevuto la notifica lo comunicano entro dieci (10) giorni feriali dal ricevimento, specificando se sono o meno d’accordo con essa. Le autorità aeronautiche di entrambe le Parti collaborano nel raccogliere le informazioni necessarie per la valutazione di un prezzo che ha dato adito a una notifica di disaccordo. Se le autorità aeronautiche dell’altra Parte hanno comunicato di essere d’accordo con la notifica di disaccordo, le autorità aeronautiche di entrambe le Parti provvedono immediatamente affinché il prezzo non sia più né proposto né riscosso.
 
-<sup>7.</sup> Se una comunicazione sulla non approvazione ha avuto luogo secondo i paragrafi 5 o 6 del presente articolo, le autorità aeronautiche che hanno ricevuto tale comunicazione ne notificano il ricevimento entro dieci (10) giorni, indicando se sono d’accordo o no. La presa di contatto di cui al presente articolo può avvenire mediante lettera o qualsiasi genere di trasmissione elettronica che consenta di stampare testi.
+<sup>5.</sup> Le autorità aeronautiche di una Parte possono richiedere in qualsiasi momento discussioni tecniche sui prezzi. A meno che le Parti non abbiano convenuto diversamente, siffatte discussioni hanno luogo al più tardi entro dieci (10) giorni feriali dal ricevimento della richiesta.
 
-<sup>8.</sup>
+<sup>6.</sup> Le condizioni di trasporto generali sottostanno alle leggi e ai regolamenti nazionali di entrambe le Parti. Ciascuna Parte può esigere che tali condizioni di trasporto generali siano comunicate alle proprie autorità aeronautiche o depositate presso di esse. Se una Parte adotta misure di disapprovazione concernenti le condizioni di trasporto generali di un’impresa designata, essa lo comunica immediatamente all’altra Parte.
 
-Nessuna tariffa entra o rimane in vigore se:
-
-- a) è applicabile al trasporto fra i territori delle Parti e le autorità aeronautiche delle due Parti non l’approvano;
-- b) è applicabile al trasporto fra il territorio dell’altra Parte e uno Stato terzo e le autorità aeronautiche di quest’altra Parte non l’approvano.
-
-<sup>9.</sup> L’impresa designata o le imprese designate di una Parte hanno il diritto di allinearsi, in tempi opportuni, a qualunque tariffa di traffico di linea legittima accessibile pubblicamente per un trasporto fra i territori delle due Parti, su una base che, senza essere necessariamente uguale, è per lo più equivalente quanto alla linea, al tipo di aeromobile e alle condizioni e agli standard delle prestazioni. Nello stesso modo, ciascuna delle imprese designate ad una o dall’altra Parte ha il diritto di allinearsi, entro tempo utile, a qualunque tariffa per il trasporto fra il territorio dell’altra Parte e uno Stato terzo, a condizione che la tariffa risultante non sia inferiore ad alcuna tariffa di un’impresa di trasporti aerei che opera su questo mercato godendo della terza o quarta libertà.
-
-<sup>10.</sup> Le tariffe che sono state fissate conformemente ai disposti del presente articolo rimangono in vigore fino a quando non sono fissate nuove tariffe conformemente a detti disposti. Tuttavia, in virtù del presente paragrafo, esse non possono restare in vigore più di dodici (12) mesi oltre la data in cui avrebbero altrimenti cessato di avere effetto.
-
-<sup>11.</sup> Le autorità aeronautiche di ciascuna Parte possono, in ogni momento, chiedere consultazioni in merito alle tariffe. Dette consultazioni, che possono essere verbali o scritte, hanno luogo entro quindici (15) giorni a decorrere dalla ricezione della domanda, sempre che non sia stato convenuto altrimenti fra le autorità aeronautiche.
-
-<sup>12.</sup> Le autorità aeronautiche delle due Parti si adoperano per assicurarsi che le tariffe imposte e riscosse corrispondano alle tariffe legalmente in vigore.
+<sup>7.</sup> Le Parti possono esigere che le imprese designate rendano accessibili al pubblico tutte le informazioni relative ai prezzi e alle condizioni di trasporto generali.
 
 ###### Art. XII
 
@@ -201,9 +199,27 @@ Nessuna tariffa entra o rimane in vigore se:
 
 <sup>3.</sup> Ciascuna Parte s’impegna ad accordare all’impresa designata dell’altra il libero trasferimento, al saggio ufficiale di mercato, delle eccedenze d’introiti realizzate sul proprio territorio, in proporzione ragionevole, col trasporto di passeggeri, bagagli, merci e posta effettuato da questa impresa. Se il servizio dei pagamenti tra le Parti è disciplinato da un accordo speciale, questo sarà applicabile.
 
-###### Art. XIII[^17]
+###### Art. XIII[^17] Imposizione
 
-Le Parti agiscono in conformità alle pertinenti disposizioni della Convenzione tra il Canada e la Svizzera per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio firmata a Berna il 20 agosto 1976[^18] e di ogni convenzione successiva o modifica che vi possa essere apportata, in relazione all’esercizio di aeromobili nel traffico aereo internazionale.
+<sup>1.</sup> Gli utili o il reddito conseguiti da un’impresa di trasporti aerei di una Parte con l’esercizio di aeromobili nel traffico internazionale, compresi quelli derivanti dalla partecipazione ad accordi commerciali o a joint venture tra imprese di trasporti aerei, sono esenti da qualsiasi imposta sugli utili o sul reddito applicata dal Governo dell’altra Parte.
+
+<sup>2.</sup> Il capitale e il patrimonio di un’impresa di trasporti aerei di una Parte impiegati per l’esercizio di aeromobili nel traffico internazionale sono esenti da qualsiasi imposta sul capitale e sul patrimonio applicata dal Governo dell’altra Parte.
+
+<sup>3.</sup> I ricavi conseguiti dall’impresa di trasporti aerei di una Parte dalla vendita di aeromobili impiegati nel traffico internazionale e di beni mobili necessari all’esercizio di tali aeromobili sono esenti da qualsiasi imposta sui ricavi applicata dal Governo dell’altra Parte.
+
+<sup>4.</sup>
+
+Ai fini del presente articolo:
+
+- (a)
+  «utili o reddito» indica gli introiti e i proventi lordi conseguiti direttamente con l’esercizio di aeromobili, compresi:
+  - i) gli introiti derivanti dal noleggio o dalla locazione di aeromobili,
+  - ii) gli introiti derivanti dalla vendita di servizi di trasporto aereo per conto della stessa impresa di trasporti o di un’altra impresa,
+  - iii) i proventi di interessi su importi derivanti direttamente dall’esercizio di aeromobili nel traffico internazionale, purché tali proventi siano accessori rispetto all’esercizio;
+- (b) «traffico internazionale» indica il trasporto di persone e/o merci, compresi gli invii postali, ad eccezione di trasporti effettuati principalmente tra punti sul territorio di una Parte; e
+- (c) «impresa di trasporti aerei di una Parte» indica, per la Svizzera, un’impresa di trasporti aerei avente sede in Svizzera ai fini dell’imposizione sul reddito e, per il Canada, un’impresa di trasporti aerei avente sede in Canada ai fini dell’imposizione sul reddito.
+
+<sup>5.</sup> Il presente articolo non si applica se tra le Parti è in vigore un accordo per evitare la doppia imposizione sui redditi.
 
 ###### Art. XIV
 
@@ -245,7 +261,7 @@ Il presente Accordo e i suoi emendamenti saranno registrati presso l’OACI.
 
 Ove una convenzione multilaterale generale relativa ai trasporti aerei entrasse in vigore per le due Parti, prevarranno le disposizioni di detta convenzione. Conformemente all’articolo 14 del presente Accordo potranno svolgersi consultazioni allo scopo di determinare in quale misura il presente Accordo è toccato dalle disposizioni della convenzione multilaterale.
 
-###### Art. XIX<sup>bis</sup> [^19]
+###### Art. XIX<sup>bis</sup> [^18]
 
 <sup>1.</sup> Le disposizioni contenute negli articoli VI (applicabilità delle leggi), VII (direttive sulla sicurezza tecnica, certificati e autorizzazioni), VI*<sup>bis</sup>* (sicurezza dell’aviazione), VIII (utilizzazione degli aeroporti e di altre installazioni), IX (statistiche), X (dazi e altri emolumenti), XII (vendita e trasferimento degli introiti, rappresentanti delle imprese), XIII (imposizione fiscale) e XIV (consultazioni) del presente Accordo sono applicabili anche ai voli charter effettuati da un’impresa di una Parte verso il territorio dell’altra Parte, nonché alle imprese che effettuano questi voli.
 
@@ -255,89 +271,134 @@ Ove una convenzione multilaterale generale relativa ai trasporti aerei entrasse 
 
 <sup>1.</sup> Il presente Accordo sarà applicato provvisoriamente dal giorno della firma; esso entrerà in vigore non appena le due Parti si saranno notificate l’adempimento delle rispettive formalità costituzionali concernenti la conclusione e l’entrata in vigore degli accordi internazionali.
 
-<sup>2.</sup> Alla data d’entrata in vigore del presente Accordo, quello fra la Svizzera e il Canada concernente i trasporti aerei regolari, firmato a Berna il 10 gennaio 1958[^20] diverrà caduco. Esso cesserà provvisoriamente d’essere applicato dal giorno della firma del presente Accordo.
+<sup>2.</sup> Alla data d’entrata in vigore del presente Accordo, quello fra la Svizzera e il Canada concernente i trasporti aerei regolari, firmato a Berna il 10 gennaio 1958[^19] diverrà caduco. Esso cesserà provvisoriamente d’essere applicato dal giorno della firma del presente Accordo.
 
 *In fede di che,*i sottoscritti, debitamente autorizzati dai rispettivi Governi, hanno firmato il presente Accordo.
 
 Fatto a Ottawa il 20 febbraio 1975, in due esemplari nelle lingue francese e inglese, i due testi facenti parimenti fede.
 
-| Per il<br>Consiglio Federale Svizzero: | Per il Governo<br>del Canada: |
+| Per il<br>Consiglio Federale Svizzero: E. Bernath | Per il Governo<br>del Canada: J. Mac Eachen |
 |---|---|
-| E. Bernath | J. Mac Eachen |
 
-Allegato
+Allegato I
 
-# Tavole delle linee
+# Tavole delle Linee
 
-Sezione I
+Le Parti concordano che le imprese designate da ciascuna di esse, conformemente alle rispettive note, possano servire le linee indicate nelle sezioni applicabili del presente Allegato.
 
-La seguente linea può essere servita in una o nell’altra direzione o in entrambe le direzioni da una o più imprese di trasporti aerei designate dal governo della Svizzera:
+## Sezione I
 
-| Punti in Svizzera | Punti di scalo intermedi | Punti in Canada | Punti al di là |
-|---|---|---|---|
-| Ogni punto<br>o tutti i punti | Ogni punto<br>o tutti i punti | Ogni punto<br>o tutti i punti | Ogni punto<br>o tutti i punti |
+Le imprese designate di entrambe le Parti possono esercitare servizi aerei regolari per il trasporto di passeggeri e merci e/o per il trasporto esclusivo di merci, nell’una o nell’altra direzione o in entrambe le direzioni, tra i punti sulle seguenti linee e conformemente alle seguenti note:
 
-Note
+a) Canada
 
-1. Su una parte delle linee o su tutte le linee, ciascun punto intermedio di scalo e/o ciascun punto al di là può essere tralasciato, a condizione che tutte le linee inizino o terminino in Svizzera. I punti in Canada possono essere serviti singolarmente o in combinazione.
+| Punti al di fuori <br>del Canada | Punti in Canada | Punti di scalo intermedi | Punti in Svizzera | Punti situati oltre |
+|---|---|---|---|---|
+| Ciascun punto <br>o tutti i punti | Ciascun punto <br>o tutti i punti | Ciascun punto <br>o tutti i punti | Ciascun punto <br>o tutti i punti | Ciascun punto <br>o tutti i punti |
 
-2. Sui punti intermedi di scalo e i punti in Canada sono disponibili solamente diritti di transito e diritti propri di scalo. Fra i punti in Canada non sono disponibili diritti di scalo intermedio. L’impresa o le imprese designate dalla Svizzera possono, in ogni punto sulle linee indicate e a propria discrezione, trasferire traffico fra i propri aeromobili senza limitazione in relazione al tipo e al numero di aeromobili, a condizione che, nel volo di andata, il trasporto al di là di questo punto rappresenti una continuazione del volo in partenza dalla Svizzera e che, nel volo di ritorno, il trasporto a destinazione della Svizzera sia una continuazione del volo in partenza da questo punto, e a condizione che tutti i voli interessati dal trasferimento abbiano la Svizzera come punto di partenza iniziale o come punto di destinazione finale.
+1. Il traffico può essere imbarcato in punti in Canada e sbarcato in punti in Svizzera e viceversa. Il traffico può essere imbarcato in punti al di fuori del Canada, in punti di scalo intermedi e in punti situati oltre e sbarcato in punti in Svizzera e viceversa. Ciascuna impresa designata può su uno o su tutti i voli e a sua discrezione: i) servire punti in Svizzera in modo separato o combinato; ii) tralasciare tutti i punti sulla linea, a condizione che tutti i servizi servano almeno uno dei punti in Canada senza limiti di direzione o geografici.
 
-3. Fatte salve le esigenze di carattere regolamentare normalmente applicate dalle autorità aeronautiche del Canada in relazione a tali servizi di trasporto, ciascuna impresa designata dalla Svizzera può stipulare accordi di collaborazione allo scopo di:
+2. Sui punti in Canada, sui punti di scalo intermedi e sui punti in Svizzera sono disponibili diritti di transito e diritti propri di scalo.
 
-- a) offrire i servizi di trasporto convenuti in code-share sulle linee indicate (cioè, vendere titoli di trasporto con il proprio codice) su voli offerti da una o più imprese di trasporti aerei della Svizzera, del Canada o di uno Stato terzo;
-- b) trasportare traffico con il codice di una qualunque altra impresa autorizzata dalle autorità aeronautiche del Canada a vendere titoli di trasporto con il proprio codice su voli effettuati da quest’impresa designata dalla Svizzera.
+b) Svizzera
 
-I trasporti effettuati fra punti in Canada sulla base di un code-share sono limitati a voli effettuati da una o più imprese autorizzate dalle autorità aeronautiche del Canada a offrire servizi fra punti situati in Canada, e tutti i voli effettuati fra punti in Canada con il codice dell’impresa o delle imprese designate dalla Svizzera sono offerti solamente nel quadro di viaggi internazionali.
+| Punti al di fuori <br>della Svizzera | Punti in Svizzera | Punti di scalo intermedi | Punti in Canada | Punti situati oltre |
+|---|---|---|---|---|
+| Ciascun punto <br>o tutti i punti | Ciascun punto o tutti i punti | Ciascun punto <br>o tutti i punti | Ciascun punto <br>o tutti i punti | Ciascun punto <br>o tutti i punti |
 
-Tutte le imprese che stipulano un accordo di code-share devono disporre delle necessarie autorizzazioni applicabili alle linee interessate.
+1. Il traffico può essere imbarcato in punti in Svizzera e sbarcato in punti in Canada e viceversa. Il traffico può essere imbarcato in punti situati prima della Svizzera, in punti di scalo intermedi e in punti situati oltre e sbarcato in punti in Canada e viceversa. Ciascuna impresa designata può su uno o su tutti i voli e a sua discrezione: i) servire punti in Canada in modo separato o combinato; ii) tralasciare tutti i punti sulla linea, a condizione che su tutti i servizi servano almeno uno dei punti in Svizzera senza limiti di direzione o geografici.
 
-Le autorità aeronautiche del Canada non possono rifiutare a una o più imprese di trasporti aerei designate dalla Svizzera l’autorizzazione ad effettuare trasporti sulla base di un accordo di code-share come quello indicato al precedente paragrafo 3a) adducendo come motivo il fatto che l’impresa o le imprese che esercitano l’aeromobile non hanno ottenuto dal Canada l’autorizzazione a trasportare traffico con il codice dell’impresa o delle imprese designate dalla Svizzera.
+2. Sui punti in Svizzera, sui punti di scalo intermedi e sui punti in Canada sono disponibili diritti di transito e diritti propri di scalo.
 
-Sezione II
+## Sezione II
 
-La seguente linea può essere servita in una o nell’altra direzione o in entrambe le direzioni da una o più imprese di trasporti aerei designate dal governo del Canada:
+Flessibilità operativa
 
-| Punti in Canada | Punti di scalo intermedi | Punti in Svizzera | Punti al di là |
-|---|---|---|---|
-| Ogni punto<br>o tutti i punti | Ogni punto<br>o tutti i punti | Ogni punto<br>o tutti i punti | Ogni punto<br>o tutti i punti |
+1. Per l’esercizio di un unico aeromobile possono essere combinati diversi numeri di volo. Punti situati al di fuori del territorio di entrambe le Parti possono essere serviti con o senza cambiamento di aeromobile o di numero di volo e le imprese designate di entrambe le Parti possono presentare e annunciare tali servizi al pubblico come servizi diretti.
 
-Note
+2. Ciascuna Parte permette alle imprese designate dell’altra Parte di trasferire il traffico da un loro aeromobile a un altro loro aeromobile su tutti i punti della linea specificata e a sua discrezione, senza alcun limite riguardo al tipo, alla dimensione o al numero di aeromobili, a condizione che, nel volo di andata, il trasporto oltre tali punti sia una continuazione del volo dal Paese di origine e che, nel volo di ritorno, il trasporto nel Paese di origine sia la continuazione del volo proveniente da oltre tali punti, e che tutti i voli passeggeri e misti interessati dal trasferimento abbiano come punto di partenza iniziale o come punto di destinazione il proprio Paese d’origine. Le imprese di trasporti aerei possono trasferire il traffico da un loro aeromobile a un altro loro aeromobile senza limitazione al di fine di fornire servizi con la ripartizione dei codici (code sharing).
 
-1. Su una parte delle linee o su tutte le linee, ciascun punto intermedio di scalo e/o ciascun punto al di là può essere tralasciato, a condizione che tutte le linee inizino o terminino in Canada. I punti in Svizzera possono essere serviti singolarmente o in combinazione.
+## Sezione III
 
-2. Sui punti intermedi di scalo e i punti in Svizzera sono disponibili solamente diritti di transito e diritti propri di scalo. Fra i punti in Svizzera non sono disponibili diritti di scalo intermedio. L’impresa o le imprese designate dal Canada possono, in ogni punto sulle linee indicate e a propria discrezione, trasferire traffico fra i propri aeromobili senza limitazione in relazione al tipo e al numero di aeromobili, a condizione che, nel volo di andata, il trasporto al di là di questo punto rappresenti una continuazione del volo in partenza dal Canada e che, nel volo di ritorno, il trasporto a destinazione del Canada sia una continuazione del volo in partenza da questo punto, e a condizione che tutti i voli interessati dal trasferimento abbiano il Canada come punto di partenza iniziale o come punto di destinazione finale.
+Code sharing
 
-3. I diritti di traffico nella quinta libertà possono essere esercitati fra Zurigo o Ginevra (o entrambe) e i seguenti punti scelti dal Canada: a) quattro punti nei seguenti paesi: Polonia, Ungheria, Austria e Iugoslavia, b) cinque punti in Asia, incluso un punto o punti in India; e al di là fino al Canada, c) un punto in Kenia e quattro punti in Africa, a sud del tropico del Cancro. Per ciascun punto al di là, i diritti di traffico nella quinta libertà non possono essere esercitati contemporaneamente da Zurigo e da Ginevra.
+a) Canada
 
-4. Fatte salve le esigenze di carattere regolamentare normalmente applicate dalle autorità aeronautiche della Svizzera in relazione a tali servizi di trasporto, ciascuna impresa designata dal Canada può stipulare accordi di collaborazione allo scopo di:
+1. Fatte salve le esigenze di carattere regolamentare applicate normalmente dalle autorità aeronautiche della Svizzera a tali trasporti, ciascuna impresa designata dal Canada può, a sua discrezione, concludere accordi di cooperazione allo scopo di:
 
-- a) offrire i servizi di trasporto convenuti in code-share sulle linee indicate (cioè, vendere titoli di trasporto con il proprio codice) su voli offerti da una o più imprese di trasporti aerei del Canada, della Svizzera o di uno Stato terzo;
-- b) trasportare traffico con il codice di una qualunque altra impresa autorizzata dalle autorità aeronautiche della Svizzera a vendere titoli di trasporto con il proprio codice su voli effettuati da quest’impresa designata dal Canada.
+- (a) offrire i servizi convenuti in code sharing sulle linee indicate (vale a dire vendere titoli di trasporto con il proprio codice) per i voli effettuati da una o più imprese di trasporti aerei della Svizzera, del Canada e/o di uno o più Paesi terzi e/o in relazione a imprese di trasporti di superficie; e/o
+- (b) trasportare traffico con il codice di una qualunque altra impresa di trasporti aerei autorizzata dalle autorità aeronautiche della Svizzera a vendere titoli di trasporto con il proprio codice per voli effettuati dall’impresa designata dal Canada.
 
-I trasporti effettuati fra punti in Svizzera sulla base di un code-share sono limitati a voli effettuati da una o più imprese autorizzate dalle autorità aeronautiche della Svizzera a offrire servizi fra punti situati in Svizzera, e tutti i voli effettuati fra punti in Svizzera con il codice dell’impresa o delle imprese designate dal Canada sono offerti solamente nel quadro di viaggi internazionali.
+2. Tutte le imprese di trasporti aerei partecipanti ad accordi di code sharing devono disporre delle autorizzazioni applicabili alle linee interessate.
 
-Tutte le imprese che stipulano un accordo di code-share devono disporre delle necessarie autorizzazioni applicabili alle linee interessate.
+3. I servizi forniti in code sharing da ciascuna impresa di trasporti aerei designata dal Canada fra punti in Svizzera si limitano ai voli effettuati da imprese di trasporti aerei autorizzate dalle autorità aeronautiche della Svizzera a offrire servizi fra punti in Svizzera. Tutti i servizi fra punti in Svizzera forniti con il codice di un’impresa designata dal Canada sono offerti solamente nel quadro di viaggi internazionali.
 
-Le autorità aeronautiche della Svizzera non possono rifiutare a una o più imprese di trasporti aerei designate dal Canada l’autorizzazione ad effettuare trasporti sulla base di un accordo di code-share come quello indicato al precedente paragrafo 4a) adducendo come motivo il fatto che l’impresa o le imprese che esercitano l’aeromobile non hanno ottenuto dalla Svizzera l’autorizzazione a trasportare traffico con il codice dell’impresa o delle imprese designate dal Canada.
+4. Le autorità aeronautiche della Svizzera non possono rifiutare alle imprese designate dal Canada l’autorizzazione a offrire servizi secondo il paragrafo 1(a), per il motivo che le imprese di trasporti aerei che esercitano l’aeromobile non hanno ottenuto dalla Svizzera l’autorizzazione a trasportare il traffico con il codice di un’impresa designata dal Canada.
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 lett. d DF del 17 dic. 1975 (RU 1976 757)
-[^3]: RS 0.748.0
-[^4]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^5]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^6]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^7]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^8]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^9]: Introdotto dalla modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+5. Tutte le imprese partecipanti a tali accordi di code sharing provvedono affinché i passeggeri siano pienamente informati circa l’identità degli esercenti e il tipo di trasporto in ogni segmento del viaggio.
+
+b) Svizzera
+
+1. Fatte salve le esigenze di carattere regolamentare applicate normalmente dalle autorità aeronautiche del Canada a tali trasporti, ciascuna impresa designata dalla Svizzera può, a sua discrezione, concludere accordi di cooperazione allo scopo di:
+
+- (a) offrire i servizi convenuti in code sharing sulle linee indicate (vale a dire vendere titoli di trasporto con il proprio codice) per i voli effettuati da una o più imprese di trasporti aerei del Canada, della Svizzera e/o di uno o più Paesi terzi e/o in relazione a imprese di trasporti di superficie; e/o
+- (b) trasportare traffico con il codice di una qualunque altra impresa di trasporti aerei autorizzata dalle autorità aeronautiche del Canada a vendere titoli di trasporto con il proprio codice per voli effettuati dall’impresa designata dalla Svizzera.
+
+2. Tutte le imprese di trasporti aerei partecipanti ad accordi di code sharing devono disporre delle autorizzazioni applicabili alle linee interessate.
+
+3. I servizi forniti in code sharing da ciascuna impresa di trasporti aerei designata dalla Svizzera fra punti in Canada si limitano ai voli effettuati da imprese di trasporti aerei autorizzate dalle autorità aeronautiche del Canada a offrire servizi fra punti in Canada. Tutti i servizi fra punti in Canada forniti con il codice di un’impresa designata dalla Svizzera sono offerti solamente nel quadro di viaggi internazionali.
+
+4. Le autorità aeronautiche del Canada non possono rifiutare alle imprese designate dalla Svizzera l’autorizzazione a offrire servizi secondo il paragrafo 1(a), per il motivo che le imprese di trasporti aerei che esercitano l’aeromobile non hanno ottenuto dal Canada l’autorizzazione a trasportare il traffico con il codice di un’impresa designata dalla Svizzera.
+
+5. Tutte le imprese partecipanti a tali accordi di code sharing provvedono affinché i passeggeri siano pienamente informati circa l’identità degli esercenti e il tipo di trasporto in ogni segmento del viaggio.
+
+## Sezione IV
+
+Servizi intermodali
+
+Ciascuna Parte conferisce alle imprese designate dell’altra Parte nell’ambito dei trasporti sui rispettivi territori il diritto di:
+
+- (a) utilizzare senza restrizioni, in relazione ai servizi convenuti, qualsiasi servizio di trasporto merci di superficie proveniente da o a destinazione di ciascun punto sul territorio delle Parti o di Paesi terzi, compreso il trasporto da e verso tutti gli aeroporti provvisti di impianti di sdoganamento ed eventualmente il diritto di trasportare merci sotto sigillo doganale nel rispetto delle leggi e dei regolamenti vigenti;
+- (b) accedere ai servizi e agli impianti di sdoganamento degli aeroporti per le merci trasportate per via di superficie o aerea; e
+- (c) scegliere se effettuare loro stesse il trasporto di superficie oppure mediante accordi con vettori di trasporto di superficie, fatte salve le esigenze di carattere regolamentare, compreso il trasporto di superficie da parte di altre imprese di trasporti aerei.
+
+Questi servizi di trasporto intermodale di merci possono essere offerti a un prezzo unico, comprensivo di tutto il trasporto combinato aria-superficie, sempre che i trasportatori siano pienamente informati circa l’identità degli esercenti e il tipo di trasporto in ogni segmento del viaggio.
+
+## Sezione V
+
+A prescindere dalle indicazioni dell’articolo IX (indicazione degli orari) del presente Accordo, ciascuna Parte esige, per ragioni di sicurezza, che le imprese designate dell’altra Parte notifichino alle sue autorità aeronautiche i servizi che intendono esercitare tra Paesi terzi e il proprio territorio novanta (giorni) prima o entro la scadenza più breve autorizzata da queste autorità. Ciascun punto può essere modificato con preavviso di novanta (90) giorni alle autorità aeronautiche o entro la scadenza più breve autorizzata da queste ultime.
+
+Allegato II*[^20]*
+
+# Autorizzazione per le imprese designate dalla Svizzera
+
+In virtù del paragrafo 1c dell’articolo IV (revoca delle autorizzazioni d’esercizio) dell’*Accordo tra la Confederazione Svizzera e il Canada concernente i trasporti aerei*, ciascuna Parte ha la facoltà di prendere delle misure in relazione alle autorizzazioni rilasciate alle imprese designate dall’altra Parte, per il motivo che una parte sostanziale della proprietà nonché il controllo effettivo delle imprese potrebbero non appartenere ai cittadini dell’altra Parte. Il Governo del Canada si impegna a non prendere misure in relazione alle autorizzazioni rilasciate il 24 settembre 2010 dalle sue autorità aeronautiche alle imprese designate dalla Svizzera, in base alla loro struttura proprietaria e di controllo in tale data, a condizione che:
+
+1. le autorità aeronautiche della Svizzera esercitino la vigilanza necessaria ad assicurare che le imprese da essa designate rispettino le disposizioni del presente Accordo;
+
+2. le imprese designate mantengano la loro sede principale in Svizzera;
+
+3. le imprese designate mantengano il controllo operativo degli aeromobili durante l’esercizio dei servizi convenuti, salvo autorizzazione contraria delle autorità aeronautiche del Canada, e che tali attività siano condotte conformemente alle disposizioni del certificato d’esercizio rilasciata alle imprese designate dalle autorità aeronautiche del Canada;
+
+4. in caso di modifica della struttura proprietaria e di controllo estera o del nome o della marca dell’impresa designata, le autorità aeronautiche della Svizzera informino quelle del Canada di tale modifica, affinché queste ultime valutino se essa è compatibile con le disposizioni dell’articolo IV.
+
+[^1]: Art. 1 cpv. 1 lett. d DF del 17 dic. 1975 (RU 1976 757).
+[^2]: RS 0.748.0
+[^3]: Nuovo testo giusta l’art. 1 del Prot. del 29 gen. 2019, in vigore dal 22 giu. 2021 (RU 2021 441).
+[^4]: Nuovo testo giusta la mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+[^5]: Nuovo testo giusta la mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+[^6]: Nuovo testo giusta l’art. 2 del Prot. del 29 gen. 2019, in vigore dal 22 giu. 2021 (RU 2021 441).
+[^7]: Nuovo testo giusta la mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+[^8]: Nuovo testo giusta la mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+[^9]: Introdotto dalla mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
 [^10]: RS 0.748.710.1
 [^11]: RS 0.748.710.2
 [^12]: RS 0.748.710.3
 [^13]: RS 0.748.710.31
-[^14]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^15]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^16]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^17]: Nuovo testo giusta la modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^18]: RU 1977 1526. Vedi ora la Conv. del 5 mag, 1997 (RS 0.672.923.21).
-[^19]: Introdotto dalla modifica del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
-[^20]: RU 1961 1121
+[^14]: Nuovo testo giusta la mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+[^15]: Nuovo testo giusta la mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+[^16]: Nuovo testo giusta l’art. 3 del Prot. del 29 gen. 2019, in vigore dal 22 giu. 2021 (RU 2021 441).
+[^17]: Nuovo testo giusta l’art. 4 del Prot. del 29 gen. 2019, in vigore dal 22 giu. 2021 (RU 2021 441).
+[^18]: Introdotto dalla mod. del 13 giu. 2005, in vigore dal 17 mag. 2006 (RU 2006 3345).
+[^19]: RU 1961 1121
+[^20]: Introdotto dall’art. 6 del Prot. del 29 gen. 2019, in vigore dal 22 giu. 2021 (RU 2021 441).

@@ -4,12 +4,10 @@ sr: "0.748.127.192.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/870_870_870"
 title: "Accord du 20 février 1975 sur le transport aérien entre la Confédération Suisse et le Canada"
 lang: "fr"
-version: "2006-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/870_870_870/20060517/fr/xml/fedlex-data-admin-ch-eli-cc-1976-870_870_870-20060517-fr-xml-1.xml"
+version: "2021-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/870_870_870/20210622/fr/xml/fedlex-data-admin-ch-eli-cc-1976-870_870_870-20210622-fr-xml-2.xml"
 format: "akn"
 ---
-
-(Etat le 22 août 2006)0.748.127.192.32
 
 0.748.127.192.32
 
@@ -23,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 17 décembre 1975[^2]
 
 Entré en vigueur par échange de notes le 12 mars 1976
 
-(Etat le 22 août 2006)
+(Etat le 22 juin 2021)
 
 Le Conseil Fédéral Suisse<br>et<br>le Gouvernement du Canada
 
@@ -33,17 +31,19 @@ Désireux de conclure un accord sur le transport aérien entre leurs territoires
 
 Ont désigné leurs plénipotentiaires, dûment autorisés à cet effet, lesquels sont convenus de ce qui suit:
 
-###### Art. I
+**Art. I***[^4]*Définitions
 
-Aux fins du présent Accord, sauf dispositions contraires:
+Les définitions suivantes s’appliquent au présent Accord, sauf dispositions contraires:
 
-- (a)[^4] l’expression «Autorités aéronautiques» signifie, dans le cas du Canada, le ministre des Transports et l’Office des transports du Canada, et dans le cas de la Suisse, l’Office fédéral de l’aviation civile ou, dans les deux cas, toute autre autorité ou personne habilitée à exercer les fonctions desdites autorités;
-- (b) «Services convenus» signifie les services aériens réguliers pour le transport des passagers, des marchandises et du courrier sur les routes spécifiées dans le présent Accord, de façon séparée ou combinée;
-- (c) «Accord» signifie le présent Accord, l’Annexe qui l’accompagne et toute modification qui peut y être apportée;
-- (d) «Convention» signifie la Convention relative à l’aviation civile internationale, ouverte à la signature à Chicago le 7 décembre 1944;
-- (e) «Entreprise désignée» signifie une entreprise de transport aérien qui a été désignée et autorisée conformément à l’art. 111 du présent Accord;
-- (f) «Tarifs» comprend tous les taux, droits, tarifs, frais de transport, conditions de transport, classifications, règles, règlements, pratiques et services qui s’y rattachent, mais n’inclut pas la rémunération et les conditions touchant le transport du courrier;
-- (g) «Territoire», «Service aérien», «Service aérien international», «Entreprise de transport aérien», et «Escales non commerciales» ont les significations qui leur sont respectivement attribuées aux art. 2 et 96 de la Convention.
+- (a) «autorités aéronautiques» s’entend, dans le cas de la Suisse, de l’Office fédéral de l’aviation civile, dans le cas du Canada, du ministre des Transports et de l’Office des transports du Canada, ou, dans les deux cas, de toute autre autorité ou personne habilitée à exercer les fonctions de ces autorités;
+- (b) «services convenus» s’entend des services aériens réguliers de transport de passagers, de marchandises et de courrier offerts de façon séparée ou combinée sur les routes spécifiées au présent Accord;
+- (c) «Accord» s’entend du présent Accord et de toute annexe qui y est jointe, ainsi que de toute modification qui y est apportée;
+- (d) «Convention» s’entend de la Convention relative à l’aviation civile internationale, faite à Chicago le 7 décembre 1944, ainsi que de toute annexe adoptée aux termes de l’art. 90 de ladite Convention et de tout amendement de la Convention ou des annexes conformément aux articles 90 et 94 de cette dernière, pourvu que ces annexes et amendements aient été adoptés par les deux Parties contractantes;
+- (e) «entreprise désignée» s’entend d’une entreprise de transport aérien désignée et autorisée conformément à l’art. III du présent Accord;
+- (f) «tarif» s’entend d’une publication comportant tous les prix, conditions de transport, classifications, règles, règlements, pratiques et services y afférents, applicables au transport aérien de passagers, de leurs bagages et de marchandises, à l’exclusion de la rémunération et des conditions applicables au transport de courrier;
+- (g) «prix» s’entend de tous taux, frais ou charges que spécifient les tarifs (y compris d’autres avantages offerts en lien avec le transport aérien) pour le transport de passagers (y compris de leurs bagages) et/ou des marchandises (à l’exclusion du courrier), et des conditions régissant directement la disponibilité ou l’applicabilité de tels taux, frais ou charges;
+- (h) «conditions générales de transport» s’entend des conditions (comme celles concernant les frais pour bagages excédentaires, les politiques relatives au refus d’embarquement et les politiques régissant l’accessibilité) formulées dans les tarifs qui s’appliquent de manière générale aux services convenus mais qui ne sont pas directement liées à un prix;
+- (i) «territoire», «service aérien», «service aérien international», «entreprise de transport aérien» et «escale non commerciale» ont les significations que leur attribuent respectivement les articles 2 et 96 de la Convention.
 
 ###### Art. II[^5]
 
@@ -59,9 +59,9 @@ Chaque Partie contractante accorde à l’autre Partie contractante les droits s
 
 <sup>3.</sup> Rien dans le par. 1 du présent article ne doit être interprété comme conférant à une entreprise de transport aérien désignée de l’une des Parties contractantes le droit d’embarquer, dans le territoire de l’autre Partie contractante, des passagers et des marchandises, y compris du courrier, pour les transporter, moyennant rémunération ou en exécution d’un contrat de location, en un autre point situé sur le territoire de cette autre Partie contractante.
 
-###### Art. III
+###### Art. III Désignation et autorisation d’exploitation[^6]
 
-<sup>1.</sup> Chaque Partie contractante a le droit de désigner, par note diplomatique, une ou plusieurs entreprises de transport aérien pour exploiter les services convenus sur les routes spécifiées dans le présent Accord pour cette Partie contractante, et de retirer une désignation ou de remplacer par une autre une entreprise de transport aérien désignée au préalable.[^6]
+<sup>1.</sup> Chaque Partie contractante a le droit de désigner, par note diplomatique, une ou plusieurs entreprises de transport aérien pour exploiter les services convenus sur les routes spécifiées dans le présent Accord pour cette Partie contractante, et de retirer une désignation ou de remplacer par une autre une entreprise de transport aérien désignée au préalable.[^7]
 
 <sup>2.</sup> Dès réception de l’avis de désignation, les autorités aéronautiques de l’autre Partie contractante accorderont à l’entreprise ainsi désignée, dans le minimum de délai, conformément à leurs lois et règlements, les autorisations appropriées pour l’exploitation des services convenus pour lesquels l’entreprise a été désignée.
 
@@ -69,7 +69,7 @@ Chaque Partie contractante accorde à l’autre Partie contractante les droits s
 
 <sup>4.</sup> Les autorités aéronautiques de chaque Partie contractante auront le droit de ne pas accorder l’autorisation d’exploitation prévue au par. 2 du présent article ou d’imposer telles conditions qui pourraient leur sembler nécessaires pour l’exercice, par l’entreprise désignée, des droits spécifiés à l’art. Il du présent Accord, lorsque ladite Partie contractante ne possède pas la preuve qu’une part substantielle de la propriété et le contrôle effectif de cette entreprise appartiennent à la Patrie contractante qui a désigné l’entreprise ou à des ressortissants de celle‑ci.
 
-<sup>5.</sup> Dès réception de l’autorisation d’exploitation prévue au paragraphe 2 du présent article, l’entreprise désignée pourra commencer à tout moment l’exploitation de tout service convenu, totalement ou en partie, à condition qu’un tarif établi conformément aux dispositions de l’art. XI du présent Accord soit en vigueur en ce qui concerne ce service.
+<sup>5.</sup> Dès réception de l’autorisation d’exploitation visée au par. 2 du présent article, l’entreprise désignée peut commencer à tout moment à exploiter les services convenus, en totalité ou en partie, à condition que les prix et les conditions générales de transport, établis conformément aux dispositions de l’art. XI du présent Accord, soient en vigueur relativement à ces services.[^8]
 
 ###### Art. IV
 
@@ -84,7 +84,7 @@ Les autorités aéronautiques de chaque Partie contractante auront le droit de s
 
 <sup>2.</sup> A moins qu’il ne soit indispensable d’agir immédiatement, afin d’empêcher de nouvelles infractions aux lois et règlements mentionnés ci‑dessus, les droits mentionnés au par. 1 du présent article ne seront exercés qu’après consultation avec l’autre Partie contractante, conformément à l’art. XIV.
 
-###### Art. V[^7]
+###### Art. V[^9]
 
 <sup>1.</sup> Les entreprises de transport aérien désignées jouissent, pour l’exploitation des services convenus entre les territoires des Parties contractantes, de possibilités égales et équitables.
 
@@ -102,7 +102,7 @@ Le droit de chacune des entreprises de transport aérien désignées d’effectu
 
 <sup>5.</sup> Sauf disposition contraire, aucune des Parties contractantes ne peut imposer unilatéralement à l’entreprise désignée de l’autre Partie contractante des restrictions quant à la capacité, la fréquence ou le type d’aéronef utilisé lors de l’exploitation des services sur l’une ou l’autre des routes spécifiées à l’annexe du présent Accord. Si l’une des Parties contractantes estime que les services fournis ou proposés par l’entreprise désignée de l’autre Partie contractante affecte indûment les services dispensés par son entreprise désignée, elle peut demander la tenue de consultations conformément aux dispositions de l’art. XIV de l’Accord.
 
-###### Art. VI[^8]
+###### Art. VI[^10]
 
 <sup>1.</sup> Les lois, règlements et pratiques de l’une des Parties contractantes régissant, sur son territoire, l’entrée, le séjour ou la sortie des aéronefs employés à la navigation aérienne internationale ainsi que l’exploitation et le pilotage de ces aéronefs doivent être observés par l’entreprise ou les entreprises de transport aérien désignées de l’autre Partie contractante à l’entrée, à la sortie et durant leur séjour à l’intérieur dudit territoire.
 
@@ -112,11 +112,11 @@ Le droit de chacune des entreprises de transport aérien désignées d’effectu
 
 <sup>4.</sup> Dans l’application de ses lois et règlements prévus au présent article, aucune des Parties contractantes n’accordera de préférence à ses propres entreprises ou à d’autres entreprises de transport aérien par rapport aux entreprises de transport aérien de l’autre Partie contractante fournissant des services internationaux similaires.
 
-###### Art. VI<sup>bis</sup>[^9]
+###### Art. VI<sup>bis</sup>[^11]
 
 <sup>1.</sup> Conformément à leurs droits et obligations en vertu du droit international, les Parties contractantes réaffirment que leur obligation mutuelle de protéger l’aviation civile contre les actes d’intervention illicite fait partie intégrante du présent Accord.
 
-<sup>2.</sup> Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes se conforment en particulier aux dispositions de la Convention relatives aux infractions et à certains autres actes survenant à bord des aéronefs[^10], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^11], signée à La Haye le 16 décembre 1970, de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^12], signée à Montréal le 23 septembre 1971, du Protocole pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^13], signé à Montréal le 24 février 1988, de même qu’à toute autre convention multilatérale régissant la sécurité de l’aviation et liant les deux Parties.
+<sup>2.</sup> Sans limiter la généralité de leurs droits et obligations en vertu du droit international, les Parties contractantes se conforment en particulier aux dispositions de la Convention relatives aux infractions et à certains autres actes survenant à bord des aéronefs[^12], signée à Tokyo le 14 septembre 1963, de la Convention pour la répression de la capture illicite d’aéronefs[^13], signée à La Haye le 16 décembre 1970, de la Convention pour la répression d’actes illicites dirigés contre la sécurité de l’aviation civile[^14], signée à Montréal le 23 septembre 1971, du Protocole pour la répression des actes illicites de violence dans les aéroports servant à l’aviation civile internationale[^15], signé à Montréal le 24 février 1988, de même qu’à toute autre convention multilatérale régissant la sécurité de l’aviation et liant les deux Parties.
 
 <sup>3.</sup> Les Parties contractantes s’accordent mutuellement, sur demande, toute l’assistance nécessaire pour prévenir les actes de capture illicite d’aéronefs civils et autres actes illicites dirigés contre la sécurité de ces aéronefs, de leurs passagers et membres d’équipage, des aéroports et des installations de navigation aérienne, ainsi que toute autre menace pour la sûreté de l’aviation civile.
 
@@ -130,7 +130,7 @@ Le droit de chacune des entreprises de transport aérien désignées d’effectu
 
 <sup>8.</sup> Lorsqu’une Partie contractante a des motifs sérieux de croire que l’autre Partie contractante a dérogé aux dispositions du présent article, la première Partie contractante peut demander la tenue de consultations immédiates. L’incapacité de parvenir à une entente satisfaisante constitue un motif valable pour invoquer l’art. VI du présent Accord.
 
-###### Art. VII[^14]
+###### Art. VII[^16]
 
 <sup>1.</sup> Les certificats de navigabilité, les brevets d’aptitude et les licences délivrés ou rendus valides par l’une des Parties contractantes et encore en vigueur sont reconnus comme valides par l’autre Partie contractante pour l’exploitation des services convenus, sous réserve que lesdits certificats, brevets et licences aient été délivrés ou rendus valides conformément aux normes établies en vertu de la Convention. Chaque Partie contractante se réserve le droit, toutefois, de refuser de reconnaître, pour les vols effectués au-dessus de son propre territoire, la validité des brevets d’aptitude et des licences accordés à ses propres ressortissants par l’autre Partie contractante.
 
@@ -138,7 +138,7 @@ Le droit de chacune des entreprises de transport aérien désignées d’effectu
 
 <sup>3.</sup> Chaque Partie contractante peut demander des consultations sur les normes de sécurité observées par l’autre Partie contractante relativement à ses installations aéronautiques, à ses équipages, à ses aéronefs et à l’exploitation des entreprises de transport aérien désignées. Si, par suite de ces consultations, l’une des Parties contractantes constate que l’autre n’observe pas dans ces domaines des normes de sécurité au moins aussi rigoureuses que les normes susceptibles d’être établies en vertu de la Convention, elle en avise cette autre Partie contractante et l’informe des mesures jugées nécessaires pour se conformer à ces normes minimales, et celle-ci devra prendre les mesures correctives appropriées. Si cette dernière ne prend pas les mesures appropriées dans un délai raisonnable, les dispositions de l’art. IV s’appliqueront.
 
-###### Art. VIII[^15]
+###### Art. VIII[^17]
 
 <sup>1.</sup> Les aéroports, les voies aériennes, les services de contrôle de la circulation aérienne et de navigation aérienne, de sûreté de l’aviation ainsi que toutes autres installations et services connexes qui sont fournis dans le territoire d’une Partie contractante doivent être mis à la disposition de toutes les entreprises de transport aérien, sans préférence par rapport à une entreprise de l’autre Partie contractante fournissant des services aériens internationaux similaires.
 
@@ -166,36 +166,28 @@ Les exemptions accordées en vertu du présent Article s’appliqueront aux obje
 
 que ces articles soient ou non utilisés ou consommés entièrement à l’intérieur du territoire de la Partie contractante qui accorde l’exemption, à condition que ces articles ne soient pas aliénés dans le territoire de ladite Partie contractante.
 
-###### Art. XI[^16]
+**Art. XI***[^18]* Tarifs
 
-<sup>1.</sup> Les tarifs pour les services de transport convenus au départ ou à destination du territoire de l’autre Partie contractante sont fixés par les entreprises de transport aérien désignées selon les forces du marché, eu égard à tous les facteurs pertinents, y compris les frais d’exploitation, les caractéristiques du service, la réalisation d’un bénéfice raisonnable, les tarifs des autres entreprises de transport aérien désignées ainsi qu’aux autres considérations d’ordre commercial influant sur le marché.
+<sup>1.</sup> Les Parties contractantes permettent aux entreprises désignées d’établir les prix et les conditions générales de transport dont il est question au présent article individuellement ou, au choix des entreprises de transport aérien, de manière coordonnée entre elles ou avec d’autres entreprises de transport aérien. Les prix du transport relatifs aux services convenus sont fixés en fonction des considérations d’ordre commercial influant sur le marché. Une entreprise désignée n’est tenue de justifier ses prix qu’auprès de ses propres autorités aéronautiques.
 
-<sup>2.</sup> Les tarifs dont fait état le par. 1 du présent article peuvent être établis individuellement ou, au choix de l’entreprise ou des entreprises de transport aérien désignées, coordonnés mutuellement ou avec d’autres entreprises de transport aérien. Chaque entreprise de transport aérien désignée ne répond qu’à ses propres autorités aéronautiques pour la justification économique de ses tarifs.
+<sup>2.</sup> Les Parties contractantes n’exigent pas le dépôt des prix du transport relatifs aux services convenus. Chaque Partie contractante peut exiger que les entreprises désignées de l’autre Partie contractante permettent un accès immédiat à ses autorités aéronautiques, sur demande, à des renseignements relatifs aux prix d’une manière et sous un format qui sont acceptables à ces autorités aéronautiques.
 
-<sup>3.</sup> Lorsque requis, les tarifs sont déposés auprès des autorités aéronautiques des deux Parties contractantes et reçus par elles au moins un (1) jour avant la date prévue d’entrée en vigueur. Les autorités aéronautiques des deux Parties contractantes conviennent d’étudier sans délai et de manière favorable, les demandes de dépôt à brève échéance, surtout si elles visent à égaler un tarif qui a été déposé, ou à introduire des changements tarifaires attribuables à des circonstances indépendantes de la volonté de l’entreprise ou des entreprises de transport aérien désignées. Une entreprise de transport aérien désignée qui a établi un tarif individuellement doit, au moment du dépôt, en fournir une copie à l’entreprise ou aux entreprises de transport aérien désignées de l’autre Partie contractante.
+<sup>3.</sup>
 
-<sup>4.</sup> Les entreprises de transport aérien désignées auront le droit de vendre des titres de transport sur les services convenus en conformité avec les tarifs proposés à compter de leur dépôt à la condition, d’une part, que ces ventes ne visent que des transports à effectuer au plus tôt à la date proposée d’entrée en vigueur et, d’autre part, que les tarifs indiquent clairement qu’ils sont sujets à l’approbation du gouvernement.
+Les Parties contractantes permettent (tacitement ou expressément) l’entrée et le maintien en vigueur des prix applicables aux services convenus, à moins que les autorités aéronautiques des deux Parties contractantes n’en soient insatisfaites. Sauf dans la mesure prévue au par. 5 du présent article, aucune des Parties contractantes ne prend de mesures pour empêcher l’entrée en vigueur ou le maintien d’un prix exigé ou proposé par une entreprise de transport aérien de l’une ou l’autre Partie contractante pour le transport relatif aux services convenus. Toute intervention des autorités aéronautiques à cet égard a comme principaux objectifs:
 
-<sup>5.</sup> Si les autorités aéronautiques d’une Partie contractante sont en désaccord avec un tarif proposé, elles en avisent les autorités aéronautiques de l’autre Partie contractante ainsi que l’entreprise de transport aérien désignée concernée dans les dix (10) jours de la date de réception du tarif proposé. Si un délai plus court est accepté pour le dépôt d’un tarif par les autorités aéronautiques, elles peuvent également convenir que le délai imparti pour faire connaître son désaccord soit inférieur à dix (10) jours.
+- (a) d’empêcher les prix ou les pratiques déraisonnablement discriminatoires;
+- (b) de protéger les consommateurs contre les prix déraisonnablement élevés ou restrictifs par suite d’un abus de position dominante;
+- (c) de protéger les entreprises de transport aérien contre les prix artificiellement bas en raison de quelque subvention ou soutien gouvernemental direct ou indirect; et
+- (d) de protéger les entreprises de transport aérien contre les prix artificiellement bas, lorsqu’il existe des éléments tendant à établir l’intention d’éliminer la concurrence.
 
-<sup>6.</sup> Si les autorités aéronautiques d’une Partie contractante ne sont plus en accord avec un tarif en vigueur, elles en avisent les autorités aéronautiques de l’autre Partie contractante ainsi que l’entreprise de transport aérien concernée.
+<sup>4.</sup> Si les autorités aéronautiques de l’une des Parties contractantes sont insatisfaites d’un prix, elles en avisent les autorités aéronautiques de l’autre Partie contractante ainsi que l’entreprise de transport aérien concernée. Les autorités aéronautiques qui reçoivent un avis d’insatisfaction en accusent réception et font part de leur accord ou de leur désaccord avec l’avis dans les dix (10) jours ouvrables suivant la réception de l’avis. Les autorités aéronautiques des deux Parties contractantes coopèrent afin d’obtenir les renseignements nécessaires à l’examen du prix visé par l’avis d’insatisfaction. Si les autorités aéronautiques de l’autre Partie contractante ont indiqué leur accord avec l’avis d’insatisfaction, les autorités aéronautiques des deux Parties contractantes prennent des mesures immédiates pour s’assurer que le prix n’est plus proposé ni exigé.
 
-<sup>7.</sup> Si un avis de désaccord a été donné conformément au par. 5 ou 6 du présent article, les autorités aéronautiques ayant reçu l’avis en accuseront réception dans les dix (10) jours, en indiquant si elles sont d’accord ou en désaccord. Les communications visées par le présent article peuvent se faire par lettre ou tout moyen de communication électronique qui permet de produire un texte imprimé.
+<sup>5.</sup> Les autorités aéronautiques d’une Partie contractante peuvent demander, en tout temps, la tenue de discussions techniques concernant les prix. À moins qu’il n’en soit autrement convenu entre les autorités aéronautiques, les discussions concernant les prix commencent au plus tard dans les dix (10) jours ouvrables suivant la réception d’une demande.
 
-<sup>8.</sup>
+<sup>6.</sup> Les conditions générales de transport sont assujetties aux lois et règlements nationaux de chaque Partie contractante. Chaque Partie contractante peut exiger que ces conditions générales soient notifiées à ses autorités aéronautiques ou déposées auprès de ces dernières. Si une Partie contractante prend des mesures de désapprobation visant une condition générale d’une entreprise désignée, elle en informe promptement l’autre Partie contractante.
 
-Aucun tarif n’entre ou demeure en vigueur:
-
-- a) s’il s’applique aux services de transport entre les territoires des Parties contractantes et si les autorités aéronautiques des deux Parties contractantes sont en désaccord avec celui-ci;
-- b) s’il s’applique aux services de transport entre le territoire de l’autre Partie contractante et celui d’un pays tiers, et si les autorités aéronautiques de cette Partie contractante sont en désaccord avec celui-ci.
-
-<sup>9.</sup> L’entreprise ou les entreprises de transport aérien désignées de chaque Partie contractante ont le droit d’égaler, en temps opportun, tout tarif licite offert au public et applicable aux services réguliers de transport entre les territoires des deux Parties contractantes, selon des modalités qui, sans être nécessairement identiques, présentent une équivalence générale en matière de routes, de type d’aéronef, de conditions applicables et de normes de service. De même, toute entreprise de transport aérien désignée de l’une ou l’autre des Parties contractantes a le droit d’égaler, en temps utile, tout tarif relatif au transport entre le territoire de l’autre Partie contractante et celui d’un pays tiers, à la condition qu’il n’en résulte pas un tarif moindre que ceux des entreprises bénéficiant des troisième et quatrième libertés dans le marché en question.
-
-<sup>10.</sup> Les tarifs établis conformément aux dispositions du présent article restent en vigueur jusqu’à ce que de nouveaux tarifs aient été établis conformément à ces dispositions. Ils ne peuvent cependant, en vertu du présent paragraphe, rester en vigueur plus de douze (12) mois après la date à laquelle ils auraient par ailleurs cessé d’avoir effet.
-
-<sup>11.</sup> Les autorités aéronautiques de chacune des Parties contractantes peuvent en tout temps demander des consultations au sujet des tarifs. Sauf entente contraire entre les autorités aéronautiques, ces consultations seront effectuées, oralement ou par écrit, dans les quinze (15) jours suivant la réception de la demande.
-
-<sup>12.</sup> Les autorités aéronautiques de chacune des Parties contractantes s’efforcent de veiller à ce que les tarifs imposés et perçus soient conformes aux tarifs légalement en vigueur.
+<sup>7.</sup> Les Parties contractantes peuvent exiger que les entreprises désignées mettent à la disposition du grand public des informations complètes concernant les prix et les conditions générales de transport.
 
 ###### Art. XII
 
@@ -205,9 +197,27 @@ Aucun tarif n’entre ou demeure en vigueur:
 
 <sup>3.</sup> Chaque Partie contractante s’engage à assurer à l’entreprise désignée de l’autre Partie contractante le libre transfert, au taux de change prévalant sur le marché, des excédents de recettes sur les dépenses réalisés sur son territoire en proportion raisonnable aux transports des passagers, des bagages, des marchandises et du courrier effectués par cette entreprise désignée. Si le service des paiements entre les Parties contractantes est réglé par un accord spécial, cet accord spécial sera applicable.
 
-###### Art. XIII[^17]
+**Art. XIII***[^19]* Taxation
 
-Les Parties contractantes se conforment aux dispositions pertinentes de la Convention entre le Canada et la Suisse en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune[^18], signée à Berne le 20 août 1976, et toute convention subséquente ou modification pouvant lui être apportée, relativement à l’exploitation d’aéronefs en trafic international.
+<sup>1.</sup> Les bénéfices ou revenus tirés de l’exploitation d’aéronefs en trafic international par une entreprise de transport aérien d’une Partie contractante, y compris ceux résultant de la participation à des ententes commerciales ou à des coentreprises avec d’autres entreprises de transport aérien, sont exemptés de tout impôt sur les bénéfices ou revenus imposé par le gouvernement de l’autre Partie contractante.
+
+<sup>2.</sup> Le capital et les actifs d’une entreprise de transport aérien d’une Partie contractante liés à l’exploitation d’aéronefs en trafic international sont exemptés de tout impôt sur le capital et sur les actifs imposé par le gouvernement de l’autre Partie contractante.
+
+<sup>3.</sup> Les gains tirés, par une entreprise de transport aérien d’une Partie contractante, de l’aliénation d’aéronefs exploités en trafic international et de biens meubles liés à l’exploitation de tels aéronefs sont exemptés de tout impôt sur les gains imposé par le gouvernement de l’autre Partie contractante.
+
+<sup>4.</sup>
+
+Pour l’application du présent article:
+
+- (a)
+  l’expression «bénéfices ou revenus» inclut les recettes brutes et les revenus tirés directement de l’exploitation d’aéronefs en trafic international, y compris:
+  - i) les montants tirés de l’affrètement ou de la location d’aéronefs;
+  - ii) les montants tirés de la vente de services de transport aérien, que ce soit pour le compte de l’entreprise de transport aérien en cause ou de toute autre entreprise de transport aérien; et
+  - iii) les intérêts sur les sommes générées directement par l’exploitation d’aéronefs en trafic international, à la condition que ces intérêts soient accessoires à cette exploitation;
+- (b) l’expression «trafic international» désigne le transport de personnes et/ou de marchandises, y compris du courrier, à l’exclusion du transport effectué principalement entre des points situés sur le territoire d’une Partie contractante; et
+- (c) l’expression «entreprise de transport aérien d’une Partie contractante» désigne, dans le cas de la Suisse, une entreprise de transport aérien résidant en Suisse aux fins de l’impôt sur le revenu et dans le cas du Canada, une entreprise de transport aérien résidant au Canada aux fins de l’impôt sur le revenu.
+
+<sup>5.</sup> Le présent article n’est pas applicable lorsqu’une convention en vue d’éviter la double imposition en matière d’impôt sur le revenu est applicable entre les deux Parties contractantes.
 
 ###### Art. XIV
 
@@ -249,7 +259,7 @@ Le présent Accord et toute modification qui y sera apportée seront enregistré
 
 Si une convention multilatérale générale sur les transports aériens entre en vigueur pour les deux Parties contractantes, les dispositions de cette convention prévaudront. Des consultations pourront avoir lieu, conformément à l’art. XIV du présent Accord, aux fins de déterminer dans quelle mesure le présent Accord est touché par les dispositions de la convention multilatérale.
 
-###### Art. XIX<sup>bis</sup>[^19]
+###### Art. XIX<sup>bis</sup>[^20]
 
 <sup>1.</sup> Les dispositions énoncées aux art. VI (Application des lois), VII (Normes de sécurité, certificats, brevets et licences), VI bis (Sûreté de l’aviation), VIII (Utilisation des aéroports et autres installations ), IX (Statistiques), X (Droits de douane et autres frais), XII (Ventes et transfert de fonds, représentants d’entreprises de transport aérien), XIII (Taxation) et XIV (Consultations) du présent Accord s’appliquent également aux vols nolisés exploités par une entreprise de transport aérien d’une Partie contractante vers le territoire de l’autre Partie contractante ou à partir de celui-ci, ainsi qu’à l’entreprise qui exploite ces vols.
 
@@ -259,7 +269,7 @@ Si une convention multilatérale générale sur les transports aériens entre en
 
 <sup>1.</sup> Le présent Accord sera appliqué provisoirement dès le jour de sa signature; il entrera en vigueur lorsque les Parties contractantes se seront notifié l’une l’autre l’accomplissement de leurs formalités constitutionnelles concernant la conclusion et l’entrée en vigueur des accords internationaux.
 
-<sup>2.</sup> A la date d’entrée en vigueur du présent Accord, l’Accord entre la Suisse et le Canada relatif aux services aériens, signé à Berne le 10 janvier 1958[^20], deviendra caduc. Il cessera provisoirement de s’appliquer dès le jour de la signature du présent Accord.
+<sup>2.</sup> A la date d’entrée en vigueur du présent Accord, l’Accord entre la Suisse et le Canada relatif aux services aériens, signé à Berne le 10 janvier 1958[^21], deviendra caduc. Il cessera provisoirement de s’appliquer dès le jour de la signature du présent Accord.
 
 *En foi de quoi,*les soussignés y étant dûment autorisés par leurs Gouvernements respectifs, ont signé le présent Accord.
 
@@ -269,79 +279,128 @@ Fait en deux exemplaires à Ottawa ce 20<sup>e</sup> jour de février 1975, en l
 |---|---|
 | E. Bernath | J. Mac Eachen |
 
-Annexe
+Annexe I
 
 # Tableau des routes
 
+Les Parties contractantes conviennent que les entreprises désignées par chacune d’elles peuvent exploiter les routes définies dans les sections applicables de la présente annexe, conformément aux notes spécifiées ci-après.
+
 Section I
 
-La route suivante peut être exploitée dans l’une ou l’autre des directions, ou les deux, par une entreprise ou des entreprises de transport aérien désignées par le gouvernement de la Suisse:
+Les entreprises désignées par les Parties contractantes peuvent exploiter des services aériens réguliers, mixtes et/ou tout-cargo, dans l’un ou l’autre sens ou dans les deux sens, entre des points situés sur les routes suivantes et conformément aux notes suivantes:
 
-| Points en Suisse | Points intermédiaires | Points au Canada | Points au-delà |
-|---|---|---|---|
-| Tout point<br>ou tous points | Tout point<br>ou tous points | Tout point<br>ou tous points | Tout point<br>ou tous points |
+a) Canada
 
-Notes
+| Points en deçà <br>du Canada | Points au Canada | Points intermédiaires | Points en Suisse | Points au-delà |
+|---|---|---|---|---|
+| Tout point <br>ou tous points | Tout point <br>ou tous points | Tout point <br>ou tous points | Tout point <br>ou tous points | Tout point <br>ou tous points |
 
-1. Tout point intermédiaire et/ou point au-delà peut être omis pour un ou tous les services, à condition que tous les services aient pour origine ou qu’ils se terminent en Suisse. Les points au Canada peuvent être desservis séparément ou en combinaison.
+1. Le trafic peut être embarqué aux points au Canada et débarqué aux points en Suisse, et inversement. Le trafic peut être embarqué aux points en deçà du Canada, aux points intermédiaires et aux points au delà et être débarqué aux points en Suisse, et inversement. Chaque entreprise désignée peut, sur l’un ou la totalité de ses vols et à son gré: i) desservir des points en Suisse de façon séparée ou combinée; ii) omettre tous points de la route, à condition que tous les services desservent au moins un des points au Canada sans restriction de direction ou d’ordre géographique.
 
-2. Seuls des droits de transit et des droits propres d’escale sont disponibles aux points intermédiaires et aux points au Canada. Aucun droit d’escale n’est disponible entre les points au Canada. L’entreprise ou les entreprises désignées de la Suisse peuvent, en tout point sur les routes spécifiées et à leur choix, transférer du trafic entre leurs aéronefs sans restriction quant au type ou au nombre d’aéronefs, pourvu qu’à l’aller, le transport au-delà de ce point soit une continuation du vol en partance de la Suisse, et qu’au retour, le transport à destination de la Suisse soit une continuation du vol en partance de ce point, et à la condition que tous les vols visés par le transfert aient la Suisse comme point de départ initial ou point de destination finale.
+2. Les droits de transit et les droits d’escale propres peuvent être exercés aux points au Canada, aux points intermédiaires et aux points en Suisse.
 
-3. Sous réserve des exigences réglementaires qui sont normalement appliquées par les autorités aéronautiques du Canada à l’égard de tels services, toute entreprise désignée de la Suisse peut conclure des ententes de coopération dans le but:
+b) Suisse
 
-- a) d’offrir des services convenus en partage de codes sur les routes spécifiées (c.-à-d. de vendre des titres de transport sous son propre code) sur les vols exploités par une ou des entreprises de transport aérien de la Suisse, du Canada ou d’un pays tiers;
-- b) de transporter du trafic sous le code de toute autre entreprise de transport aérien autorisée par les autorités aéronautiques du Canada à vendre des titres de transport sous son propre code sur des vols exploités par cette entreprise désignée de la Suisse.
+| Points en deçà <br>de la Suisse | Points en Suisse | Points intermédiaires | Points au Canada | Points au delà |
+|---|---|---|---|---|
+| Tout point <br>ou tous points | Tout point <br>ou tous points | Tout point <br>ou tous points | Tout point <br>ou tous points | Tout point <br>ou tous points |
 
-Les services de transport exploités en vertu d’un partage de codes entre des points au Canada sont limités aux vols exploités par une ou plusieurs entreprises de transport aérien autorisées par les autorités aéronautiques du Canada à assurer un service entre des points situés au Canada, et tous les vols assurés entre des points au Canada avec le code de la ou des entreprises de transport aérien désignées de la Suisse ne sont offerts que dans le cadre d’un voyage international.
+1. Le trafic peut être embarqué aux points en Suisse et débarqué aux points au Canada, et inversement. Le trafic peut être embarqué aux points en deçà de la Suisse, aux points intermédiaires et aux points au-delà et être débarqué aux points au Canada, et inversement. Chaque entreprise désignée peut, sur l’un ou la totalité de ses vols et à son gré: i) desservir des points au Canada de façon séparée ou combinée; ii) omettre tous points de la route, à condition que tous les services desservent au moins un des points en Suisse sans restriction de direction ou d’ordre géographique.
 
-Toutes les entreprises de transport aérien qui concluent des ententes de partage de codes doivent détenir les autorisations applicables à l’égard des routes concernées.
-
-Les autorités aéronautiques du Canada ne peuvent refuser à une entreprise ou à des entreprises de transport aérien désignées de la Suisse la permission d’assurer des services sur la base d’un partage de codes indiqués au par. 3 a) ci-dessus en se fondant sur le fait que l’entreprise ou les entreprises exploitant l’aéronef n’ont pas obtenu l’autorisation du Canada de transporter du trafic sous le code de l’entreprise ou des entreprises de transport aérien désignées de la Suisse.
+2. Les droits de transit et les droits d’escale propres peuvent être exercés aux points en Suisse, aux points intermédiaires et aux points au Canada.
 
 Section II
 
-La route suivante peut être exploitée dans l’une ou l’autre des directions, ou les deux, par une entreprise ou des entreprises de transport aérien désignées par le gouvernement du Canada:
+Souplesse opérationnelle
 
-| Points au Canada | Points intermédiaires | Points en Suisse | Points au-delà |
-|---|---|---|---|
-| Tout point<br>ou tous points | Tout point<br>ou tous points | Tout point<br>ou tous points | Tout point<br>ou tous points |
+1. Des numéros de vol différents peuvent être combinés pour une même exploitation d’aéronef. Les points en deçà du territoire de chaque Partie contractante peuvent être desservis avec ou sans changement d’aéronef ou de numéro de vol, et les entreprises désignées de chaque Partie contractante peuvent proposer et annoncer de tels services comme services directs.
 
-Notes
+2. Chaque Partie contractante permet aux entreprises désignées de l’autre Partie contractante de transférer du trafic entre leurs propres aéronefs en tous points de la route spécifiée et à leur gré, sans restriction quant au type, à la taille ou au nombre des aéronefs, à condition que, dans le sens aller, le transport au-delà de ces points soit une continuation du transport à partir de leur pays d’origine, et que, dans le sens retour, le transport vers leur pays d’origine soit une continuation d’un transport d’au-delà desdits points, et que tous les vols passagers et mixtes concernés par le transfert aient leur pays d’origine comme origine ou comme destination. Les Parties contractantes permettent aux entreprises de transport aérien de transférer du trafic entre aéronefs sans restriction aux fins des services en partage de codes.
 
-1. Tout point intermédiaire et/ou point au-delà peut être omis pour un ou tous les services, à condition que tous les services aient pour origine ou qu’ils se terminent au Canada. Les points en Suisse peuvent être desservis séparément ou en combinaison.
+Section III
 
-2. Seuls des droits de transit et des droits propres d’escale sont disponibles aux points intermédiaires et aux points en Suisse. Aucun droit d’escale n’est disponible entre les points en Suisse. L’entreprise ou les entreprises désignées du Canada peuvent, en tout point sur les routes spécifiées et à leur choix, transférer du trafic entre leurs aéronefs sans restriction quant au type ou au nombre d’aéronefs, pourvu qu’à l’aller, le transport au-delà de ce point soit une continuation du vol en partance du Canada, et qu’au retour, le transport à destination du Canada soit une continuation du vol en partance de ce point, et à la condition que tous les vols visés par le transfert aient le Canada comme point de départ initial ou point de destination finale.
+Partage de codes
 
-3. Des droits de cinquième liberté peuvent être exercés entre Zurich ou Genève (ou les deux) et les points suivants qui seront choisis par le Canada: a) quatre points dans les pays suivants: Pologne, Hongrie, Autriche, Yougoslavie, b) cinq points en Asie, y compris un point ou des points en Inde; et au-delà jusqu’au Canada, c) un point au Kenya et quatre points en Afrique au sud du tropique du Cancer. Pour chaque point au-delà, les droits de cinquième liberté ne seront pas exercés simultanément de Zurich et de Genève.
+a) Canada
 
-4. Sous réserve des exigences réglementaires qui sont normalement appliquées par les autorités aéronautiques de la Suisse à l’égard de tels services, toute entreprise désignée du Canada peut conclure des ententes de coopération dans le but:
+1. Sous réserve des prescriptions réglementaires que les autorités aéronautiques de la Suisse appliquent normalement aux opérations de cette nature, chaque entreprise désignée du Canada peut, à son gré, conclure des ententes de coopération aux fins suivantes:
 
-- a) d’offrir des services convenus en partage de codes sur les routes spécifiées (c.-à-d. de vendre des titres de transport sous son propre code) sur les vols exploités par une ou des entreprises de transport aérien du Canada, de la Suisse ou d’un pays tiers;
-- b) de transporter du trafic sous le code de toute autre entreprise de transport aérien autorisée par les autorités aéronautiques de la Suisse à vendre des titres de transport sous son propre code sur des vols exploités par cette entreprise désignée du Canada.
+- (a) proposer les services convenus sur les routes spécifiées en partage de codes (c’est à dire vendre les services de transport sous son propre code), à l’égard de vols exploités par toute entreprise ou toutes entreprises de transport aérien du Canada, de la Suisse et/ou d’un ou de plusieurs pays tiers, et/ou à l’égard des services de tous fournisseurs de transport de surface; et/ou
+- (b) transporter du trafic sous le code de toute autre entreprise de transport aérien que les autorités aéronautiques de la Suisse ont autorisée à vendre des services de transport sous son propre code sur des vols exploités par l’entreprise désignée du Canada.
 
-Les services de transport exploités en vertu d’un partage de codes entre des points en Suisse sont limités aux vols exploités par une ou plusieurs entreprises de transport aérien autorisées par les autorités aéronautiques de la Suisse à assurer un service entre des points situés en Suisse, et tous les vols assurés entre des points en Suisse avec le code de la ou des entreprises de transport aérien désignées du Canada ne sont offerts que dans le cadre d’un voyage international.
+2. Toutes les entreprises de transport aérien qui sont parties à des ententes de partage de codes doivent détenir les autorisations applicables à l’égard des routes concernées.
 
-Toutes les entreprises de transport aérien qui concluent des ententes de partage de codes doivent détenir les autorisations applicables à l’égard des routes concernées.
+3. Les services en partage de codes offerts par chaque entreprise désignée du Canada entre les points en Suisse se limitent aux vols exploités par des entreprises de transport aérien que les autorités aéronautiques de la Suisse autorisent à fournir des services entre les points en Suisse. Il ne peut être offert de services de transport entre les points en Suisse sous le code d’une entreprise désignée du Canada que dans le cadre d’un voyage international.
 
-Les autorités aéronautiques de la Suisse ne peuvent refuser à une entreprise ou à des entreprises de transport aérien désignées du Canada la permission d’assurer des services sur la base d’un partage de codes indiqués au par. 4 a) ci-dessus en se fondant sur le fait que l’entreprise ou les entreprises exploitant l’aéronef n’ont pas obtenu l’autorisation de la Suisse de transporter du trafic sous le code de l’entreprise ou des entreprises de transport aérien désignées du Canada.
+4. Les autorités aéronautiques de la Suisse ne refusent pas aux entreprises désignées du Canada le droit d’offrir les services en partage de code visés à l’alinéa 1(a) au motif que les entreprises de transport aérien qui exploitent les aéronefs ne sont pas autorisées par la Suisse à transporter du trafic sous les codes des entreprises désignées par le Canada.
+
+5. Toutes les parties aux ententes de partage de codes de la nature susdite veillent à ce que les passagers soient pleinement informés de l’identité de l’exploitant et du mode de transport pour chaque segment du voyage.
+
+b) Suisse
+
+1. Sous réserve des prescriptions réglementaires que les autorités aéronautiques du Canada appliquent normalement aux opérations de cette nature, chaque entreprise désignée de la Suisse peut, à son gré, conclure des ententes de coopération aux fins suivantes:
+
+- (a) proposer les services convenus sur les routes spécifiées en partage de codes (c’est à dire vendre les services de transport sous son propre code), à l’égard de vols exploités par toute entreprise ou toutes entreprises de transport aérien de la Suisse, du Canada et/ou d’un ou de plusieurs pays tiers, et/ou à l’égard des services de tous fournisseurs de transport de surface; et/ou
+- (b) transporter du trafic sous le code de toute autre entreprise de transport aérien que les autorités aéronautiques du Canada autorisent à vendre des services de transport sous son propre code sur des vols exploités par l’entreprise désignée de la Suisse.
+
+2. Toutes les entreprises de transport aérien qui sont parties à des ententes de partage de codes doivent détenir les autorisations applicables à l’égard des routes concernées.
+
+3. Les services en partage de codes offerts par chaque entreprise désignée de la Suisse entre les points au Canada se limitent aux vols exploités par des entreprises de transport aérien que les autorités aéronautiques du Canada autorisent à fournir des services entre les points au Canada. Il ne peut être offert de services de transport entre les points au Canada sous le code d’une entreprise désignée de la Suisse que dans le cadre d’un voyage international.
+
+4. Les autorités aéronautiques du Canada ne refusent pas aux entreprises désignées de la Suisse le droit d’offrir les services en partage de code visés à l’alinéa 1(a) au motif que les entreprises de transport aérien qui exploitent les aéronefs ne sont pas autorisées par le Canada à transporter du trafic sous les codes des entreprises désignées par la Suisse.
+
+5. Toutes les parties aux ententes de partage de codes de la nature susdite veillent à ce que les passagers soient pleinement informés de l’identité de l’exploitant et du mode de transport pour chaque segment du voyage.
+
+Section IV
+
+Services de transport intermodal
+
+Chaque Partie contractante permet aux entreprises désignées de l’autre Partie contractante, lorsqu’elles mènent des activités sur son territoire:
+
+- (a) d’utiliser sans restriction, relativement aux services convenus, tout transport de surface de marchandises à destination ou en provenance de tous points des territoires des Parties contractantes ou de pays tiers, y compris de tous les aéroports pourvus d’installations de dédouanement, accordant aussi, le cas échéant, le droit de transporter des marchandises sous douane conformément aux lois et règlements applicables;
+- (b) d’avoir accès aux services et aux installations de dédouanement des aéroports à l’égard des marchandises transportées par voie de surface ou aérienne; et
+- (c) de décider à leur gré d’assurer le transport de surface par leurs propres moyens ou dans le cadre d’ententes avec des transporteurs de surface, sous réserve des prescriptions réglementaires applicables, y compris de recourir aux services de transport de surface exploités par d’autres entreprises de transport aérien.
+
+Il est permis d’offrir de tels services de transport intermodal de marchandises à un prix unique de point à point pour le transport combiné aérien et de surface, à condition que les expéditeurs soient pleinement informés de l’identité de l’exploitant et du mode de transport pour chaque portion de trajet.
+
+Section V
+
+Services de transport intermodal
+
+Malgré l’art. IX (Propositions d’horaires) du présent Accord, chaque Partie contractante exige, pour des raisons de sécurité, que les entreprises désignées de l’autre Partie contractante notifient à ses autorités aéronautiques les services aériens devant être exploités entre des pays tiers et son territoire quatre-vingt-dix (90) jours à l’avance ou dans le délai plus court qu’autorisent ces autorités. Chacun des points peut être changé sur préavis de quatre-vingt-dix (90) jours donné aux autorités aéronautiques ou dans le délai plus court que ces dernières autorisent.
+
+Annexe II
+
+# Autorisation des entreprises désignées de la Suisse
+
+L’alinéa 1c) de l’art. IV (Révocation de l’autorisation d’exploitation) de l’Accord sur le transport aérien entre la Confédération suisse et le Canada prévoit que chaque Partie contractante a le pouvoir de prendre des mesures concernant les autorisations accordées aux entreprises désignées de l’autre Partie contractante au motif qu’une part substantielle de la propriété et le contrôle effectif de ces entreprises pourraient ne pas appartenir à des ressortissants de l’autre Partie contractante. Le gouvernement du Canada s’engage à ne pas prendre de mesures relativement aux autorisations accordées par les autorités aéronautiques canadiennes aux entreprises désignées par la Suisse en date du 24 septembre 2010, en raison de leur structure de capital social et de contrôle à cette date, pourvu que:
+
+1. les autorités aéronautiques de la Suisse exercent la surveillance nécessaire pour faire en sorte que les entreprises désignées de ce pays se conforment aux dispositions de l’Accord;
+
+2. les entreprises désignées maintiennent leur établissement principal en Suisse;
+
+3. les entreprises désignées conservent le contrôle opérationnel des aéronefs pendant qu’elles exploitent les services convenus, à moins d’autorisation contraire des autorités aéronautiques du Canada, et que ces activités soient menées conformément aux dispositions du certificat d’exploitation délivré aux entreprises désignées par les autorités aéronautiques du Canada;
+
+4. si la structure de capital social et de contrôle étrangère ou le nom ou la marque d’une entreprise désignée changent, les autorités aéronautiques de la Suisse en avisent les autorités aéronautiques du Canada afin qu’elles examinent l’acceptabilité de ce changement dans le contexte de l’art. IV.
 
 [^1]: RO 1976 870; FF 1975 II 33
 [^2]: Art. 1er al.l let.d de l’AF du 17 déc. 1975 (RO 1976 757)
 [^3]: RS 0.748.0
-[^4]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
+[^4]: Nouvelle teneur selon l’art. 1 du Prot. du 29 janv. 2019, en vigueur depuis le 22 juin 2021 (RO 2021 441).
 [^5]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
-[^6]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
+[^6]: Nouvelle teneur selon l’art. 2 du Prot. du 29 janv. 2019, en vigueur depuis le 22 juin 2021 (RO 2021 441).
 [^7]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
-[^8]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
-[^9]: Introduit par la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
-[^10]: RS 0.748.710.1
-[^11]: RS 0.748.710.2
-[^12]: RS 0.748.710.3
-[^13]: RS 0.748.710.31
-[^14]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
-[^15]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
+[^8]: Nouvelle teneur selon l’art. 2 du Prot. du 29 janv. 2019, en vigueur depuis le 22 juin 2021 (RO 2021 441).
+[^9]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
+[^10]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
+[^11]: Introduit par la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
+[^12]: RS 0.748.710.1
+[^13]: RS 0.748.710.2
+[^14]: RS 0.748.710.3
+[^15]: RS 0.748.710.31
 [^16]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
 [^17]: Nouvelle teneur selon la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
-[^18]: RO 1977 1526. Voir actuellement la conv. du 5 mai 1997 (RS 0.672.923.21).
-[^19]: Introduit par la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
-[^20]: [RO 1961 1095]
+[^18]: Nouvele teneur selon l’art. 3 du Prot. du 29 janv. 2019, en vigueur depuis le 22 juin 2021 (RO 2021 441).
+[^19]: Nouvelle teneur selon l’art. 4 du Prot. du 29 janv. 2019, en vigueur depuis le 22 juin 2021 (RO 2021 441).
+[^20]: Introduit par la modification du 13 juin 2005, en vigueur depuis le 17 mai 2006 (RO 2006 3345).
+[^21]: [RO 1961 1095]
