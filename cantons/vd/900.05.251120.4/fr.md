@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "900.05.251120.4"
 title: "ARRÊTÉ sur l'aide à la consommation et au commerce local, en faveur des secteurs économiques durablement impactés par la crise économique liée au coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/200656/fr"
+version: "2021-06-23"
+source: "https://www.lexfind.ch/tolv/210487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33093"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.12.2020 (Actuelle)
-Document généré le : 17.03.2021
+Entrée en vigueur dès le 23.06.2021 (Actuelle)
+Document généré le : 11.11.2021
 
 ARRÊTÉ
 900.05.251120.4
@@ -27,7 +27,7 @@ arrête
 [A] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 
 situation particulière (RS 818.101.26)
-[B] Constitution du 14.04.2003 du Canton de Vaud (BLV 101.01)
+[B] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [C] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
 Section I
@@ -59,7 +59,9 @@ surplus, par le fonds de lutte contre le chômage.
 
 3 Il est géré par le département en charge de l'économie[D] (ci-après : le département).
 
-[D] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[D]
+
+Voir l'organigramme de l'Etat de Vaud
 
 Art. 3
 
@@ -158,16 +160,17 @@ d'affaires réalisé grâce aux offres publiées sur Welcome.
 
 Art. 11
 
-Durée
+Durée 1
 
 1 Les aides octroyées par l'Etat s'appliquent aux offres publiées sur la plateforme Welcome dès son
 
 ouverture de la plateforme et jusqu'à l'épuisement de l'enveloppe financière de 17,5 millions de francs,
 mais au plus tard au 31 août 2021, date à laquelle l'opération prend fin.
-2 La validité des bons vendus échoit le 31 août 2021.
-3 L'échéance des bons vendus au travers de l'opération welQome réalisée entre le 24 juin et le 24
+2 La validité des bons vendus échoit le 31 décembre 2021.
+3 L'échéance des bons vendus au travers de l'opération Welcome réalisée entre le 24 juin et le 24
 
-septembre 2020, initialement fixée à la date du 31 janvier 2021, est prolongée jusqu'au 31 août 2021.
+septembre 2020, initialement fixée à la date du 31 janvier 2021, est prolongée jusqu'au 31 décembre
+2021.
 
 Art. 12
 
@@ -192,6 +195,12 @@ influencent la détermination du résultat imposable de la période fiscale dura
 encaissés; les données du département de l'économie, de l'innovation et du sport peuvent être
 requises.
 
+1
+
+Modifié par le arrêté du 16.06.2021 entré en vigueur le 23.06.2021
+
+3
+
 Section III
 Art. 14
 
@@ -202,11 +211,9 @@ Montant des aides
 
 l'aide à l'achat d'abonnements annuels Mobilis « adulte », « junior » et « senior ».
 
-3
-
 Art. 15
 
-Principes
+Principes 1
 
 1 L'Etat met en vente sur la plateforme welcome des bons valables lors de l'achat d'abonnements
 
@@ -236,7 +243,7 @@ au prix de 75 francs, des bons d'une valeur de 750 francs, valables uniquement p
 abonnement annuel 10 à 12 zones et plus.
 
 3 L'offre est limitée à un bon par abonnement et par personne. Le cumul de bons est interdit.
-4 L'offre est valable jusqu'au 31 août 2021.
+4 L'offre est valable jusqu'au 31 décembre 2021.
 
 Section IV
 Art. 16
@@ -250,6 +257,10 @@ Entrée en vigueur
 
 Annexes
 1. Charte d'engagement vis-à-vis des entreprises bénéficiaires de l'aide de l'opération Welcome 2
+
+1
+
+Modifié par le arrêté du 16.06.2021 entré en vigueur le 23.06.2021
 
 4
 
