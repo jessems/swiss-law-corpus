@@ -1,0 +1,47 @@
+---
+jurisdiction: "CH"
+eli: "https://fedlex.data.admin.ch/eli/cc/2021/525"
+title: "Scambio di note del 23 giugno 2021 tra la Svizzera e l’Unione europea concernente il recepimento del regolamento (UE) 2021/954 su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per i cittadini di paesi terzi regolarmente soggiornanti o residenti nel territorio degli Stati membri durante la pandemia di COVID-19 (Sviluppo dell’acquis di Schengen)"
+lang: "it"
+version: "2021-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/525/20210623/it/xml/fedlex-data-admin-ch-eli-cc-2021-525-20210623-it-xml-2.xml"
+format: "akn"
+---
+
+0.362.381.002
+
+<sup>RU</sup>**2021** 525
+
+Scambio di note del 23 giugno 2021 <br>tra la Svizzera e l’Unione europea concernente il recepimento <br>del regolamento (UE) 2021/954 su un quadro per il rilascio, la verifica <br>e l’accettazione di certificati interoperabili di vaccinazione, di test <br>e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per i cittadini di paesi terzi regolarmente soggiornanti <br>o residenti nel territorio degli Stati membri durante la pandemia <br>di COVID-19
+
+(Sviluppo dell’acquis di Schengen)
+
+Entrato in vigore il 23 giugno 2021
+
+(Stato 23 giugno 2021)
+
+Traduzione
+
+| Missione della Svizzera presso l’Unione europea | Bruxelles, 23 giugno 2021 Segretariato generale del <br>Consiglio dell’Unione europea Direzione generale Giustizia e affari interni Bruxelles |
+|---|---|
+
+La Missione della Svizzera presso l’Unione europea porge i complimenti al Segretariato generale del Consiglio dell’Unione europea e ha l’onore di accusare ricezione della notifica del Consiglio del 14 giugno 2021, emessa in virtù dell’articolo 7 paragrafo 2 lettera a primo periodo dell’Accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, firmato a Lussemburgo il 26 ottobre 2004[^1], riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen (qui di seguito Accordo di associazione), del tenore seguente:
+
+«Conformemente all’articolo 7 paragrafo 2 lettera a primo periodo in combinazione con l’articolo 14 paragrafo 1 dell’Accordo riguardante l’associazione della Svizzera all’acquis di Schengen, l’adozione dell’atto seguente è notificata alla Svizzera:
+
+- Regolamento del Parlamento europeo e del Consiglio su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili di vaccinazione, di test e di guarigione in relazione alla COVID-19 (certificato COVID digitale dell’UE) per i cittadini di paesi terzi regolarmente soggiornanti o residenti nel territorio degli Stati membri durante la pandemia di COVID-19
+- Documento del Consiglio: PE-CONS 26/21
+- Data di adozione: 11 giugno 2021»[^2]
+
+Conformemente all’articolo 7 paragrafo 2 lettera a secondo periodo dell’Accordo di associazione, la Missione della Svizzera presso l’Unione europea informa il Segretariato generale del Consiglio dell’Unione europea che la Svizzera accetta e si impegna a trasporre nel proprio ordinamento giuridico interno il contenuto dell’atto annesso alla notifica del Consiglio. L’atto in questione costituisce parte integrante della presente nota di risposta.
+
+Conformemente all’articolo 7 paragrafo 3 dell’Accordo di associazione, la notifica del Consiglio dell’Unione europea del 14 giugno 2021 e la presente nota di risposta instaurano diritti e obblighi tra la Svizzera e l’Unione europea e costituiscono pertanto un accordo tra la Svizzera e l’Unione europea.
+
+Il presente Accordo entrerà in vigore alla data della presente nota di risposta e potrà essere denunciato alle condizioni contenute negli articoli 7 e 17 dell’Accordo di associazione.
+
+Una copia della presente nota è trasmessa alla Commissione europea, Segretariato generale, SG.B.2, Bruxelles.
+
+La Missione della Svizzera presso l’Unione europea coglie l’occasione per rinnovare al Segretariato generale del Consiglio dell’Unione europea le assicurazioni della più alta considerazione.
+
+[^1]: RS 0.362.31
+[^2]: Regolamento (UE) 2021/954 del Parlamento europeo e del Consiglio, del 14 giugno 2021, su un quadro per il rilascio, la verifica e l’accettazione di certificati interoperabili relativi alla vaccinazione, ai test e alla guarigione in relazione alla COVID−19 (certificato COVID digitale dell’UE) per i cittadini di paesi terzi regolarmente soggiornanti o regolarmente residenti nel territorio degli Stati membri durante la pandemia di COVID-19, versione della GU L 211 del 15.6.2021, pag. 24.
