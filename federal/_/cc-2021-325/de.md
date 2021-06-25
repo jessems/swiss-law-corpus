@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Verordnung vom 4. Juni 2021 über Zertifikate zum Nachweis einer Covid-19-Impfung, einer Covid-19-Genesung oder eines Covid-19-Testergebnisses (Covid-19-Verordnung Zertifikate)"
 lang: "de"
-version: "2021-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210607/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210607-de-xml-1.xml"
+version: "2021-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210626-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung<br>über Zertifikate zum Nachweis einer <br>Covid-19-Impfung, einer C
 
 (Covid-19-Verordnung Zertifikate)
 
-vom 4. Juni 2021 (Stand am 7. Juni 2021)
+vom 4. Juni 2021 (Stand am 26. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -394,7 +394,7 @@ Anhang 2
   Beginn der Gültigkeit:
   - a. für eine Impfung mit zwei Dosen eines in der Schweiz zugelassenen mRNA-Impfstoffs: am Tag der Verabreichung der zweiten Dosis;
   - b. für Personen mit einer zurückliegenden bestätigten Sars-CoV-2-Infektion: am Tag der Verabreichung der einzigen Dosis eines in der Schweiz zugelassenen mRNA-Impfstoffs.
-- 1.2 Gültigkeitsdauer: 180 Tage ab Verabreichung der letzten Dosis.
+- 1.2 Gültigkeitsdauer: 365 Tage ab Verabreichung der letzten Dosis.
 
 ## 2 Angaben zum verabreichten Impfstoff
 
@@ -439,7 +439,7 @@ Anhang 4
 - [tab]
   Die Dauer wird ab der Probeentnahme berechnet und beträgt:
   - a. für PCR-Tests: 72 Stunden;
-  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard: 24 Stunden.
+  - b. für Sars-CoV-2-Schnelltests zur Fachanwendung gemäss diagnostischem Standard: 48 Stunden.
 
 ## 3 Angaben zum durchgeführten Test
 

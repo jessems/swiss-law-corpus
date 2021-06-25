@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2021-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210607/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210607-fr-xml-1.xml"
+version: "2021-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210626/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210626-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (Etat le 7 juin 2021)
+du 4 juin 2021 (Etat le 26 juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -394,7 +394,7 @@ Annexe 2
   Début de la validité:
   - a. pour la vaccination avec deux doses d’un vaccin à ARNm autorisé en Suisse: le jour de l’administration de la seconde dose;
   - b. pour les personnes ayant contracté le SARS-CoV-2 de manière attestée: le jour de l’administration de la dose unique d’un vaccin à ARNm autorisé en Suisse.
-- 1.2 Durée de validité: 180 jours à partir de l’administration de la dernière dose.
+- 1.2 Durée de validité: 365 jours à partir de l’administration de la dernière dose.
 
 ## 2 Indications concernant le vaccin administré
 
@@ -439,7 +439,7 @@ Annexe 4
 La durée de validité, calculée à partir du prélèvement de l’échantillon, est de:
 
 - a. 72 heures pour le test PCR;
-- b. 24 heures pour le test rapide SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic».
+- b. 48 heures pour le test rapide SARS-CoV-2 avec application par un professionnel selon le «standard diagnostic».
 
 ## 3 Indications concernant le test effectué
 
