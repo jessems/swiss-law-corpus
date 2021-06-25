@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 lang: "fr"
-version: "2020-05-12"
-source: "https://www.lexfind.ch/tolv/201069/fr"
+version: "2021-06-26"
+source: "https://www.lexfind.ch/tolv/218184/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31246"
 format: "pdf"
 ---
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
 
-Texte en vigueur
-Dernières modifications au 12 mai 2020
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 26 juin 2021
 
 Loi sur la nationalité genevoise
 (LNat)
@@ -77,15 +78,12 @@ mois précédant le dépôt de sa requête.(7)
 2 Il doit indiquer la commune dont il veut obtenir le droit de cité.
 3 Il a le choix entre sa commune de domicile, l’une de celles où il a résidé précédemment ou la commune
 d’origine de son conjoint, respectivement de son partenaire enregistré, genevois. (7)
-Art. 6(6)
-
-Conjoint, partenaire enregistré et enfants(7)
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
-1 Lorsque
-
-la requête émane d’un Confédéré marié ou lié par un partenariat enregistré, celle-ci n’inclut le
+Art. 6(6)
+Conjoint, partenaire enregistré et enfants(7)
+1 Lorsque la requête émane d’un Confédéré marié ou lié par un partenariat enregistré, celle-ci n’inclut le
 conjoint, respectivement le partenaire enregistré, que si ce dernier y consent par écrit. (7)
 2 Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de
 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité
@@ -140,20 +138,18 @@ d) avoir une situation permettant de subvenir à ses besoins et à ceux des memb
 charge;
 e) ne pas être, par sa faute ou par abus, à la charge des organismes responsables de l’assistance publique;
 f) s’être intégré dans la communauté genevoise, et respecter les droits fondamentaux garantis par la
-constitution de la République et canton de Genève, du 14 octobre 2012.(11)
+constitution de la République et canton de Genève, du 14 octobre 2012. (11)
 Art. 13
 Procédure
 1 L’étranger adresse sa demande de naturalisation au Conseil d’Etat.
 2 Il doit indiquer la commune dont il veut obtenir le droit de cité.
 3 Il a le choix entre la commune où il réside ou l’une de celles où il a résidé.
-Art. 14
-
-Enquête
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
+Art. 14
+Enquête
 1 Le Conseil d’Etat délègue au département chargé d’appliquer la présente loi la compétence de procéder à
-
 une enquête sur la personnalité du candidat et sur celle des membres de sa famille; il s’assure notamment que
 les conditions fixées à l’article 12 de la présente loi sont remplies.
 2 Il peut déléguer cette tâche à la commune dans laquelle la demande de naturalisation est présentée si celleci le souhaite.
@@ -179,7 +175,7 @@ choisie.(4)
 conformément à l’article 30, alinéa 1, lettre x, de la loi sur l’administration des communes, du 13 avril 1984.(4)
 3 Le cas échéant, la délibération du conseil municipal a lieu à huis clos et en présence de la majorité des
 membres du conseil; chaque conseiller municipal doit être informé, au moins 5 jours ouvrables d’avance, des
-noms des candidats et de la date à laquelle la séance a lieu.(4)
+noms des candidats et de la date à laquelle la séance a lieu. (4)
 4 Le conseil municipal transmet au Conseil d’Etat le contenu de sa délibération. En cas de refus, il motive sa
 décision sur la base de l’article 12 de la présente loi et en informe le candidat. (4)
 Art. 17(8)
@@ -204,11 +200,12 @@ le montant est fixé dans le règlement d’application de la présente loi.
 la décision prise au sujet de la requête.
 3 Le règlement d’application de la présente loi fixe, conformément au principe de la couverture des frais générés
 par les différents types de procédure, un émolument pour les candidats de moins de 25 ans (procédure allégée),
-un émolument pour les candidats de plus de 25 ans (procédure individuelle) et un émolument pour les couples
-(procédure pour couple), ainsi qu’un émolument par enfant compris dans les différents types de procédure.
-silgeneve, 3
+
+Source SILGENEVE PUBLIC, 3
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
+un émolument pour les candidats de plus de 25 ans (procédure individuelle) et un émolument pour les couples
+(procédure pour couple), ainsi qu’un émolument par enfant compris dans les différents types de procédure.
 Art. 23(1)
 Art. 24
 Prestation de serment
@@ -272,14 +269,15 @@ Bourgeoisie d’honneur
 1 Le Grand Conseil, sur proposition du Conseil d’Etat, peut décerner gratuitement la bourgeoisie d’honneur à
 un Confédéré ou à un étranger qui a rendu au canton ou à la Suisse des services importants ou qui s’est
 distingué par ses mérites.
-2 La bourgeoisie d’honneur est personnelle et intransmissible; elle n’a pas les effets d’une naturalisation et ne
-confère pas le droit de cité genevois.
-Effets
-silgeneve, 4
+
+Source SILGENEVE PUBLIC, 4
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
-3 L’acquisition de la bourgeoisie d’honneur prend effet à la date de l’entrée en vigueur de la loi votée par le
+2 La bourgeoisie d’honneur est personnelle et intransmissible; elle n’a pas les effets d’une naturalisation et ne
 
+confère pas le droit de cité genevois.
+Effets
+3 L’acquisition de la bourgeoisie d’honneur prend effet à la date de l’entrée en vigueur de la loi votée par le
 Grand Conseil.
 
 Chapitre III
@@ -346,14 +344,15 @@ nationalité genevoise, s’ils remplissent les conditions précitées sous rés
 3 Le mineur qui présente une demande de libération à titre individuel doit produire l’assentiment de son
 représentant légal.
 Art. 34
+
 Procédure
-1 La demande de libération des liens de la nationalité genevoise est adressée au Conseil d’Etat; ce dernier en
-donne connaissance à la commune d’origine du candidat.
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
-2 Si le Conseil d’Etat estime, après avoir fait procéder à une enquête, que la demande peut être acceptée, il
+1 La demande de libération des liens de la nationalité genevoise est adressée au Conseil d’Etat; ce dernier en
 
+donne connaissance à la commune d’origine du candidat.
+2 Si le Conseil d’Etat estime, après avoir fait procéder à une enquête, que la demande peut être acceptée, il
 établit un acte de libération des liens de la nationalité genevoise mentionnant toutes les personnes comprises
 dans sa décision.
 3 Le Conseil d’Etat notifie sa décision :
@@ -418,13 +417,13 @@ c) à la date de l’arrêté du Conseil d’Etat, pour le Confédéré ou l’�
 été annulée en vertu de l’article 35 de la présente loi;
 d) à la date de la décision de l’autorité fédérale, pour l’étranger à qui la nationalité genevoise a été retirée en
 vertu des articles 37 ou 38 de la présente loi.
+Source SILGENEVE PUBLIC, 6
+
+rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
 
 Titre IV
 
 Acquisition et perte du droit de cité communal
-silgeneve, 6
-
-rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
 
 Chapitre I
 
@@ -435,11 +434,11 @@ Conditions
 Le citoyen genevois peut demander d’acquérir :
 a) le droit de cité de sa commune de domicile s’il y a résidé d’une manière effective pendant 2 ans dont les
 12 mois qui précèdent sa requête;
-b) le droit de cité de son conjoint ou de son partenaire enregistré lorsqu’il était célibataire.(7)
+b) le droit de cité de son conjoint ou de son partenaire enregistré lorsqu’il était célibataire. (7)
 Art. 41
 Conjoint, partenaire enregistré et enfants(7)
 1 Lorsque la requête émane d’un citoyen marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint
-ou le partenaire enregistré que si ce dernier y consent par écrit. (7)
+ou le partenaire enregistré que si ce dernier y consent par écrit.(7)
 2 Ses enfants mineurs sont compris dans sa requête; toutefois, ils doivent y consentir par écrit s’ils ont plus de
 16 ans. L’assentiment du représentant légal est en outre nécessaire si le candidat n’exerce pas sur eux l’autorité
 parentale.
@@ -487,15 +486,16 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 ou au maire de la commune concernée d’être libéré du droit de cité communal, s’il est domicilié en dehors de
 la commune.
 Art. 50
+
 Procédure
+Source SILGENEVE PUBLIC, 7
+
+rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
 1 Le candidat présente sa requête sur une formule ad hoc au conseil administratif ou au maire de la commune
+
 de laquelle il entend renoncer au droit de cité.
 2 Le citoyen genevois mineur qui présente une demande de libération de droit de cité communal doit produire
 l’assentiment de son représentant légal.
-silgeneve, 7
-
-rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
-
 Art. 51
 Décision
 1 Le conseil administratif ou le maire libère le requérant, de même que ses enfants mineurs et son conjoint ou
@@ -549,20 +549,17 @@ Dispositions transitoires
 de son entrée en vigueur, lesquelles restent régies par l’ancien droit.
 Art. 58(15) Dérogation temporaire aux articles 24 et 25, alinéa 3
 1 En raison de la situation sanitaire et des prescriptions en matière d’hygiène et de distance sociale en vue de
-contenir et d'atténuer l’épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars
-2020, il peut être dérogé, jusqu’au 30 juin 2021, à la prestation de serment publique, notamment en procédant
-par écrit à l’engagement solennel prévu à l’article 24.
+contenir et d’atténuer l’épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars
+2020, il peut être dérogé, jusqu’au 30 juin 2022, à la prestation de serment publique, notamment en procédant
+par écrit à l’engagement solennel prévu à l’article 24.(16)
 2 En dérogation à l’article 25, alinéa 3, l’acquisition de la nationalité genevoise intervient à la date à laquelle le
 Conseil d’Etat prend acte de l’engagement écrit.
 
 RSG
+A 4 05
 
 Intitulé
-
-A 4 05 L sur la nationalité genevoise
-Modifications :
-1. a. : 23
-2. n.t. : 22/3
+L sur la nationalité genevoise
 
 Date
 d'adoption
@@ -573,15 +570,12 @@ vigueur
 13.03.1992
 
 21.07.1992
-
-16.12.1994
-18.12.1997
-
-11.02.1995
-07.02.1998
-silgeneve, 8
+Source SILGENEVE PUBLIC, 8
 
 rsGE A 4 05: Loi sur la nationalité genevoise (LNat)
+Modifications :
+1. a. : 23
+2. n.t. : 22/3
 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1,
 21, 22/1;
 a. : 16/4
@@ -609,9 +603,14 @@ a. : 3
 14. n.t. : rectification selon 7C/1, B 2 05
 (34/3a, 34/3b, 45, 52)
 15. n. : 58
+16. n.t. : 58/1
 
+16.12.1994
+18.12.1997
 23.01.1998
 
+11.02.1995
+07.02.1998
 21.03.1998
 
 14.05.1998
@@ -653,7 +652,9 @@ a. : 3
 14.05.2019
 
 12.05.2020
+29.04.2021
 
 12.05.2020
+26.06.2021
 
-silgeneve, 9
+Source SILGENEVE PUBLIC, 9
