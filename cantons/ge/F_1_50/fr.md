@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 lang: "fr"
-version: "2018-07-28"
-source: "https://www.lexfind.ch/tolv/201413/fr"
+version: "2021-06-26"
+source: "https://www.lexfind.ch/tolv/218520/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31004"
 format: "pdf"
 ---
 
 rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
 
-Texte en vigueur
-Dernières modifications au 28 juillet 2018
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 26 juin 2021
 
 Loi sur l’organisation des
 établissements et le statut du
@@ -75,13 +76,13 @@ Art. 5
 Gouvernance
 1 Le directeur est chargé de la direction et de l’administration de l’établissement, conformément à la présente
 loi et aux instructions du département chargé de la sécurité (ci-après : département) et de la direction générale.
-2 Il prend toutes mesures nécessaires au bon fonctionnement de l’établissement et à l’organisation du travail,
-selon les aptitudes et les besoins du personnel pénitentiaire.
-silgeneve, 1
+Source SILGENEVE PUBLIC, 1
 
 rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
-3 Chaque établissement se dote d’un conseil de direction adapté à sa taille, lequel assiste le directeur dans
+2 Il prend toutes mesures nécessaires au bon fonctionnement de l’établissement et à l’organisation du travail,
 
+selon les aptitudes et les besoins du personnel pénitentiaire.
+3 Chaque établissement se dote d’un conseil de direction adapté à sa taille, lequel assiste le directeur dans
 l’accomplissement de ses tâches. Tout gardien-chef est membre de droit de ce conseil.
 4 L’organisation de l’établissement est définie par sa direction et validée par la direction générale.
 
@@ -147,14 +148,12 @@ Art. 11
 Obligation de service
 Les membres du personnel pénitentiaire doivent tout leur temps à leurs fonctions et sont tenus de se soumettre
 aux horaires de service.
-Art. 12
-
-Activité hors service
-silgeneve, 2
+Source SILGENEVE PUBLIC, 2
 
 rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+Art. 12
+Activité hors service
 1 Les membres du personnel pénitentiaire ne peuvent exercer une activité incompatible avec la dignité de leur
-
 fonction ou qui peut porter préjudice à l’accomplissement de leurs devoirs de service.
 2 Ils ne peuvent exercer aucune activité rémunérée sans l’autorisation du conseiller d’Etat chargé du
 département.
@@ -219,13 +218,13 @@ favoriser la mobilité interne, notamment l’accès aux fonctions de cadre pour
 mesure d’acquérir les compétences requises.
 7 Des formations spécialisées sont dispensées en fonction des besoins du service et des souhaits de
 développement personnel des personnes concernées.
-8 Les formations sont adaptées à l’accomplissement des diverses missions des agents de détention et tiennent
-compte de leur évolution et du contexte sécuritaire et pénitentiaire genevois.
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
 
 rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
-9 Les alinéas 6 à 8 s’appliquent par analogie s’agissant du développement personnel des directeurs et de leurs
+8 Les formations sont adaptées à l’accomplissement des diverses missions des agents de détention et tiennent
 
+compte de leur évolution et du contexte sécuritaire et pénitentiaire genevois.
+9 Les alinéas 6 à 8 s’appliquent par analogie s’agissant du développement personnel des directeurs et de leurs
 suppléants.
 Art. 19
 Serment
@@ -285,12 +284,14 @@ et de 3 mois pour les fonctionnaires nommés pour une durée indéterminée.
 détention de son obligation de travailler.
 6 Les cas de résiliation des rapports de service avec effet immédiat sont réservés.
 7 L’article 23 demeure réservé.
-8 La résiliation des rapports de service du directeur et de son suppléant est soumise à la loi générale relative au
-personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4
-décembre 1997, et à ses dispositions d’application.
-silgeneve, 4
+
+Source SILGENEVE PUBLIC, 4
 
 rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+8 La résiliation des rapports de service du directeur et de son suppléant est soumise à la loi générale relative au
+
+personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4
+décembre 1997, et à ses dispositions d’application.
 Art. 23
 Mise à la retraite d’un membre du personnel pénitentiaire pour cause d’invalidité
 1 Tout membre du personnel pénitentiaire qui est devenu incapable en permanence de subvenir aux devoirs de
@@ -352,14 +353,12 @@ l’article 26 et est invité à se déterminer sur les faits qui lui sont repro
 son choix.
 2 Sauf les cas de crime ou de délit, la dégradation pour une durée déterminée ou la révocation ne peut être
 prononcée sans qu’une enquête administrative, dont le membre du personnel pénitentiaire concerné est
-immédiatement informé, ait été ordonnée par le conseiller d’Etat chargé du département et sans que l’intéressé
-ait été entendu par ce magistrat.
-
-silgeneve, 5
+Source SILGENEVE PUBLIC, 5
 
 rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+immédiatement informé, ait été ordonnée par le conseiller d’Etat chargé du département et sans que l’intéressé
+ait été entendu par ce magistrat.
 3 Les résultats de l’enquête administrative et la sanction disciplinaire proposée sont communiqués à l’intéressé
-
 afin que ce dernier soit en mesure de présenter ses observations.
 4 Dans les cas visés à l’alinéa 2, l’intéressé est informé dès l’ouverture de l’enquête administrative qu’il a le droit
 de se faire assister du conseil de son choix.
@@ -399,9 +398,9 @@ Art. 31
 Habillement
 1 Les agents de détention sont armés et équipés aux frais de l’Etat.
 2 Sauf dispositions contraires, les agents de détention portent l’uniforme.
-Art. 32
-Caisse de prévoyance
-Le personnel pénitentiaire est affilié à la Caisse de prévoyance de l’Etat de Genève (CPEG).
+Art. 32(2) Caisse de prévoyance
+Les membres du personnel pénitentiaire sont affiliés à la Caisse de prévoyance des fonctionnaires de police et
+des établissements pénitentiaires.
 
 Chapitre V
 
@@ -418,17 +417,19 @@ Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 Art. 36
 Dispositions transitoires
-1 La présente loi est applicable dès son entrée en vigueur au personnel pénitentiaire jusqu’alors soumis à la loi
-générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics
-médicaux, du 4 décembre 1997.
-2 Le personnel pénitentiaire affilié à la Caisse de prévoyance des fonctionnaires de police et des établissements
-pénitentiaires (CP) au moment de l’entrée en vigueur de la présente loi a le libre choix de rester affilié à cette
-caisse ou de s’affilier à la Caisse de prévoyance de l’Etat de Genève (CPEG), tout frais de rachat ou de
-silgeneve, 6
+1 La loi sur l’organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, est
+applicable dès son entrée en vigueur au personnel pénitentiaire jusqu’alors soumis à la loi générale relative au
+personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4
+décembre 1997.(2)
+Source SILGENEVE PUBLIC, 6
 
 rsGE F 1 50: Loi sur l’organisation des établissements et le statut du personnel ...
+2 Le personnel pénitentiaire affilié à la Caisse de prévoyance des fonctionnaires de police et des établissements
+
+pénitentiaires (CP) au moment de l’entrée en vigueur de la présente loi a le libre choix de rester affilié à cette
+caisse ou de s’affilier à la Caisse de prévoyance de l’Etat de Genève (CPEG), tout frais de rachat ou de
 rattrapage étant à la charge du membre du personnel concerné. Le Conseil d’Etat prévoit par voie réglementaire
-le délai dans lequel l’intéressé doit faire valoir son choix.
+le délai dans lequel l’intéressé doit faire valoir son choix.(2)
 3 S’agissant de l’âge de la retraite fixé à l’article 15 de la présente loi, demeurent réservées les dispositions
 transitoires prévues dans la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de
 prévoyance des fonctionnaires de police et des établissements pénitentiaires, du 3 décembre 2010, ainsi que
@@ -457,6 +458,18 @@ d’une lettre d’engagement entre le 1er janvier 2018 et l’entrée en vigueu
 d’activité.(1)
 8 Dès le 1er janvier 2019, à défaut de remplir les conditions posées à l’alinéa 6, les agents de détention ne
 bénéficient d’aucun droit à la prise en charge de l’assurance-maladie ni au versement d’une indemnité.(1)
+Modification du 29 avril 2021
+9 Le personnel pénitentiaire affilié à la Caisse de prévoyance de l’Etat de Genève (CPEG) au moment de l’entrée
+en vigueur de la loi modifiant la loi sur l'organisation des établissements et le statut du personnel pénitentiaires,
+du 29 avril 2021, a le libre choix de rester affilié à cette caisse ou de s’affilier à la Caisse de prévoyance des
+fonctionnaires de police et des établissements pénitentiaires (CP), tout éventuel frais de rachat ou de rattrapage
+prévu par la loi sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires
+(LCPFP) et la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des
+fonctionnaires de police et des établissements pénitentiaires (LPRCP) étant à la charge du membre du
+personnel concerné. Le Conseil d’Etat prévoit par voie réglementaire le délai dans lequel l’intéressé doit faire
+valoir son choix.(2)
+10 Les articles 15 et 32 de la présente loi ne sont pas applicables aux membres du personnel pénitentiaire, qui
+demeurent affiliés à la Caisse de prévoyance de l’Etat de Genève (CPEG), conformément à l’alinéa 9. (2)
 
 RSG
 
@@ -467,6 +480,7 @@ L sur l’organisation des
 personnel pénitentiaires
 Modifications :
 1. n. : 36/6, 36/7, 36/8
+2. n. : 36/9, 36/10; n.t. : 32, 36/1, 36/2
 F 1 50
 
 Date
@@ -480,7 +494,9 @@ vigueur
 01.03.2017
 
 25.05.2018
+29.04.2021
 
 28.07.2018
+26.06.2021
 
-silgeneve, 7
+Source SILGENEVE PUBLIC, 7
