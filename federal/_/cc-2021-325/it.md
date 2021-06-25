@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordinanza del 4 giugno 2021 concernente i certificati attestanti l’avvenuta vaccinazione anti-COVID-19, la guarigione dalla COVID-19 o il risultato di un test COVID-19 (Ordinanza sui certificati COVID-19)"
 lang: "it"
-version: "2021-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210607/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210607-it-xml-1.xml"
+version: "2021-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20210626/it/xml/fedlex-data-admin-ch-eli-cc-2021-325-20210626-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza<br>concernente i certificati attestanti l’avvenuta vaccinazione anti
 
 (Ordinanza sui certificati COVID-19)
 
-del 4 giugno 2021 (Stato 7 giugno 2021)
+del 4 giugno 2021 (Stato 26 giugno 2021)
 
 Il Consiglio federale svizzero,
 
@@ -394,7 +394,7 @@ Allegato 2
   Inizio della validità:
   - a. per una vaccinazione con due dosi di un vaccino mRNA omologato in Svizzera: il giorno della somministrazione della seconda dose;
   - b. per le persone con una pregressa infezione da SARS-CoV-2 confermata: il giorno della somministrazione della dose unica di un vaccino mRNA omologato in Svizzera.
-- 1.2 Durata di validità di un certificato di vaccinazione COVID-19: 180 giorni calcolati dalla somministrazione dell’ultima dose.
+- 1.2 Durata di validità di un certificato di vaccinazione COVID-19: 365 giorni calcolati dalla somministrazione dell’ultima dose.
 
 ## 2 Informazioni sul vaccino somministrato
 
@@ -439,7 +439,7 @@ Allegato 4
 La durata è calcolata a partire dal prelievo del campione ed è di:
 
 - a. 72 ore per il test PCR;
-- b. 24 ore per il test rapido SARS-CoV-2 per l’uso professionale secondo lo standard diagnostico.
+- b. 48 ore per il test rapido SARS-CoV-2 per l’uso professionale secondo lo standard diagnostico.
 
 ## 3 Informazioni sul test eseguito
 
