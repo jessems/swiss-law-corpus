@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210531/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210531-de-xml-1.xml"
+version: "2021-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20210626-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 31. Mai 2021)
+vom 16. Januar 2019 (Stand am 26. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -683,7 +683,7 @@ Anhang 2
 | 12010. Füttern von wildlebenden Tieren und das Einrichten von Salzlecken in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> VEJ) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> WZVV) | [tab]150 |
 | 12011. Nichtmitführen der vorgeschriebenen Ausweise während der Jagd (Art. 18 Abs. 4 JSG), je fehlender Ausweis | [tab]20 |
 | XIII. Bundesgesetz vom 21. Juni 1991**[^35]** über die Fischerei (BGF) |  |
-| 13001. Fangen von Fischen oder Krebsen während der Schonzeit (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 1 Abs. 1–3 VBGF[^36]), je Fisch oder Krebs | [tab]100 |
+| 13001. Fangen von Fischen oder Krebsen während der Schonzeit (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 1 Abs. 1–3 VBGF[^36]), je Fisch <br>oder Krebs | [tab]100 |
 | 13002. Unterschreiten der Fangmindestmasse (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2 Abs. 1 und 4 VBGF), je Fisch oder Krebs | [tab]100 |
 | 13003. Missachtung von Fangverboten (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2*a* VBGF), je Fisch oder Krebs | [tab]150 |
 | XIV. Bundesgesetz vom 23. März 2001**[^37]** über das Gewerbe der Reisenden |  |
@@ -691,14 +691,16 @@ Anhang 2
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. ... |  |
-| XVI. Covid-19-Verordnung besondere Lage vom 19. Juni 2020**[^38]** |  |
-| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]200 |
-| 16002. Teilnahme an einer unzulässigen Veranstaltung (Art. 13 Bst. d i.V.m. Art. 6 Abs. 1, 1<sup>bis</sup>, 1<sup>ter</sup> oder 2 Covid-19-Verordnung besondere Lage) | 100 |
-| 16003. Unbefugtes Nichttragen einer Gesichtsmaske in Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen und Aussenbereichen von Einrichtungen und Betrieben, einschliesslich Märkten, Messen und Grossveranstaltungen, in Wartebereichen von Bahn, Bus, Tram und Seilbahnen oder in Bahnhöfen, Flughäfen oder anderen Zugangsbereichen des öffentlichen Verkehrs (Art. 13 Bst. f i.V.m. Art. 3*a* Abs. 1, 3*b* Abs. 1, 2 und 2<sup>bis</sup> sowie 6*b* Abs. 4 Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16004. ... | [tab]50 |
-| 16005. Verstoss als Gast gegen die Sitzpflicht in Restaurations- und Barbetrieben (Art. 13 Bst. h i.V.m. Art. 5*a* Abs. 2 Bst. b Covid-19-Verordnung besondere Lage) | 100 |
-| 16006. Unbefugtes Nichttragen einer Gesichtsmaske an einer politischen oder zivilgesellschaftlichen Kundgebung oder einer Unterschriftensammlung (Art. 13 Bst. i i.V.m. Art. 6*c* Abs. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
-| 16007. Verstoss als Besucherin oder Besucher gegen die Sitzpflicht an einer Veranstaltung vor Publikum oder einer Grossveranstaltung (Art. 13 Bst. h i.V.m. Art. 6 Abs. 1<sup>bis</sup> Bst. c und 6*b*<sup>bis</sup> Bst. d Covid-19-Verordnung besondere Lage) | 100 |
+| XVI. Covid-19-Verordnung besondere Lage vom 23. Juni 2021**<sup>[^38]</sup>** |  |
+| 16001. Durchführung einer unzulässigen privaten Veranstaltung (Art. 28 Bst. c i.V.m. Art. 14 Abs. 3 Covid-19-Verordnung besondere Lage) | [tab]200 |
+| 16002. Unbefugtes Nichttragen einer Gesichtsmaske in geschlossenen Bereichen von Fahrzeugen des öffentlichen Verkehrs, in öffentlich zugänglichen Innenräumen von Einrichtungen und Betrieben oder an Veranstaltungen (Art. 28 Bst. e i.V.m. Art. 5 Abs. 1, 6 Abs. 1 oder 14 Abs. 2 Bst. a Covid-19-Verordnung besondere Lage) | [tab]100 |
+| 16003. Verstoss als Gast gegen die Sitzpflicht in Restaurations-, Bar- und Clubbetrieben (Art. 28 Bst. f i.V.m. Art. 12 Abs. 1 Bst. a Ziff. 2 Covid-19-Verordnung besondere Lage) | [tab]100 |
+| [tab] | [tab] |
+| [tab] | [tab] |
+| [tab] | [tab] |
+| [tab] | [tab] |
+| [tab] | [tab] |
+| [tab] | [tab] |
 | **XVII.****Epidemiengesetz vom 28. September 2012**[^39]**(EpG) i.V.m. <br>****Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 27. Januar 2021**[^40] | [tab] |
 | 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf <br>Sars-Cov-2 mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 7 Abs. 1 Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]200 |
 | [tab]17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 und 2 <br>Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs) | [tab]100 |
