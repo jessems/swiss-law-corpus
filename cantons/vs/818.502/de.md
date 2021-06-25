@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "818.502"
-title: "Beschluss COVID-19 betreffend Grossveranstaltungen, grosse Fachmessen und Pilotveranstaltungen"
+title: "Beschluss Covid-19 betreffend Grossveranstaltungen, grosse Fachmessen und Publikumsmessen"
 lang: "de"
-version: "2021-06-01"
-source: "https://www.lexfind.ch/tolv/206805/de"
+version: "2021-06-26"
+source: "https://www.lexfind.ch/tolv/207582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33487"
 format: "pdf"
 ---
@@ -12,56 +12,44 @@ format: "pdf"
 818.502
 
 Beschluss
-COVID-19 betreffend Grossveranstaltungen,
-grosse Fachmessen und Pilotveranstaltungen
-vom 09.06.2021 (Stand 01.06.2021)
+Covid-19 betreffend Grossveranstaltungen,
+grosse Fachmessen und Publikumsmessen
+vom 05.07.2021 (Stand 26.06.2021)
 
 Der Staatsrat des Kantons Wallis
-eingesehen Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG);
-eeingesehen die Artikel 6a, 6b bis, 6bter, 6bquater et 6bquinquies der Verordnung
-über Massnahmen in der besonderen Lage zur Bekämpfung der COVID19-Epidemie vom 19. Juni 2020 (COVID-19-Verordnung besondere Lage);
-eingesehen den Artikel 57 Absatz 3 der Kantonsverfassung;
+eingesehen Artikel 40 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 28. September 2012 (Epidemiegesetz, EpG);
+eingesehen die Artikel 16 und 18 der Verordnung über Massnahmen in der
+besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 23. Juni
+2021 (Covid-19-Verordnung besondere Lage);
+eingesehen Artikel 57 Absatz 3 der Kantonsverfassung;
 auf Vorschlag des für die Sicherheit zuständigen Departements,
 beschliesst:
 Art. 1
 
-Zuständige kantonale Behörde für die Bewilligung von Grossveranstaltungen, grossen Fachmessen und Pilotveranstaltungen
+Zuständige kantonale Behörde für die Bewilligung von Grossveranstaltungen, grossen Fachmessen und Publikumsmessen
 
-Das Departement für Sicherheit, Institutionen und Sport (nachfolgend: Departement) wird zur kantonalen Behörde gemäss den Artikeln 6a und 6b
-der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie (nachfolgend: Verordnung des Bundes) ernannt, um folgende Veranstaltungen zu bewilligen:
+Das Departement für Sicherheit, Institutionen und Sport (nachfolgend: Departement) wird zur kantonalen Behörde gemäss den Artikeln 16 und 18
+der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (nachfolgend: Verordnung des Bundes) ernannt, um folgende Veranstaltungen zu bewilligen:
 1
 
 a)
-
 b)
 
-c)
+Grossveranstaltungen mit mehr als 1'000 Personen pro Tag;
+Fach- und Publikumsmessen mit mehr als 1'000 Personen pro Tag.
 
-5 Pilotveranstaltungen von mindestens 300 bis maximal 600 Personen pro Tag in Innenräumen und maximal 1'000 Personen im Freien,
-vom 1. Juni bis 30. Juni 2021;
-Grossveranstaltungen von mehr als 1’000 bis maximal 3’000 Personen pro Tag und maximal 5'000 Personen im Freien, wobei für das
-Publikum eine Sitzpflicht besteht, vom 1. Juli bis 19. August;
-grosse Fachmessen mit mehr als 1’000 Besuchern ab dem 1. Juli
-2021;
+Der Staatsrat bleibt zuständig für die Anordnung der erforderlichen Massnahmen zur Verhinderung der Ausbreitung der Covid-19-Epidemie innerhalb der Bevölkerung oder in bestimmten Personengruppen.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 818.502
-d)
-
-Grossveranstaltungen von 1’000 bis maximal 10’000 Personen pro
-Tag, jedoch ohne Begrenzung der Personenzahl im Freien, wobei für
-das Publikum eine Sitzpflicht besteht, ab dem 20. August 2021.
-
-Der Staatsrat bleibt zuständig für die Anordnung der erforderlichen Massnahmen zur Verhinderung der Ausbreitung der COVID-19-Epidemie innerhalb der Bevölkerung oder in bestimmten Personengruppen.
-2
-
 Art. 2
 
 Zuständige Behörde zur Abgabe einer Stellungnahme zum
-Schutzkonzept von Grossveranstaltungen, grossen Fachmessen und Pilotveranstaltungen
+Schutzkonzept von Grossveranstaltungen, Fach- und Publikumsmessen
 
 Die kantonale Walliser Rettungsorganisation (KWRO) hat folgende Aufgaben:
 1
@@ -71,9 +59,9 @@ a)
 b)
 c)
 
-Unterstützung und Beratung der Organisatoren aller Grossveranstaltungen, grossen Fachmessen und Pilotveranstaltungen betreffend deren Schutzkonzepte;
+Unterstützung und Beratung der Organisatoren von Grossveranstaltungen und Fach- und Publikumsmessen betreffend deren Schutzkonzepte;
 auf Verlangen des Organisators, Abgabe einer Stellungnahme zu seinem Schutzkonzept;
-Beantwortung aller Fragen zu COVID-19 mit Ausnahme jener, welche
+Beantwortung aller Fragen zu Covid-19 mit Ausnahme jener, welche
 die folgenden Bereiche betreffen:
 1.
 Quarantäne und Isolation in der Zuständigkeit der Gesundheitsförderung Wallis,
@@ -85,11 +73,9 @@ Art. 3
 Form und Einreichung des Bewilligungsgesuches
 
 Das Bewilligungsgesuch zur Organisation einer Grossveranstaltung, einer
-grossen Fachmesse und einer Pilotveranstaltung ist vor der Veranstaltung
-an den Gemeinderat der Gemeinde zur richten, in der die Veranstaltung
-stattfinden soll, zusammen mit der obligatorischen Stellungnahme der
-KWRO betreffend das in Artikel 4 der Verordnung des Bundes vorgesehene
-Schutzkonzept.
+Fach- oder Publikumsmesse ist vor der Veranstaltung an den Gemeinderat
+der Gemeinde zu richten, in der die Veranstaltung stattfinden soll, zusammen mit der obligatorischen Stellungnahme der KWRO betreffend das in
+Artikel 10 der Verordnung des Bundes vorgesehene Schutzkonzept.
 1
 
 Der Gemeinderat leitet das Gesuch zusammen mit seiner Vormeinung an
@@ -99,37 +85,39 @@ das Departement weiter.
 Die Erteilung weiterer Bewilligungen durch den Gemeinderat im Zusammenhang mit der Organisation einer Veranstaltung bleibt vorbehalten.
 3
 
-2
-
-818.502
 Art. 4
 
 Inhalt des Bewilligungsgesuches
 
 Das Bewilligungsgesuch zur Organisation einer Grossveranstaltung, einer
-grossen Fachmesse oder einer Pilotveranstaltung muss insbesondere folgende Angaben enthalten:
+Fach- oder Publikumsmesse muss insbesondere folgende Angaben enthalten:
 1
 
 a)
 b)
 
+2
+
+Art der Veranstaltung;
+Name, des verantwortlichen Organisators und seine vollständigen
+Personalien:
+1.
+bei natürlichen Personen: Name, Vorname, Geburtsdatum,
+Wohnadresse und Nationalität, Telefonnummer, E-Mail-Adresse,
+
+818.502
+2.
 c)
 d)
 e)
 f)
 
-Art der Veranstaltung;
-Name des verantwortlichen Organisators und seine vollständigen Personalien:
-1.
-bei natürlichen Personen: Name, Vorname, Geburtsdatum,
-Wohnadresse und Nationalität, Telefonnummer, E-Mail-Adresse,
-2.
 bei juristischen Personen: Name des Unternehmens, Adresse,
 Sitz, Telefonnummer, E-Mail-Adresse;
-Ort, Zeit und Datum der Veranstaltung;
-Umriss des Veranstaltungsortes, nötigenfalls auf einer Karte eingezeichnet sowie die entsprechenden Zugänge;
+Ort und Zeit der Veranstaltung;
+Umrisse des Veranstaltungsortes, nötigenfalls auf einer Karte eingezeichnet sowie die entsprechenden Zugänge;
 Anzahl der zu erwartenden Teilnehmer;
-Schutzkonzept gemäss Artikel 4 der Verordnung des Bundes und ihres Anhangs 1, aufgrund einer eigens für die betreffende Veranstaltung erstellten Risikoanalyse, zusammen mit der entsprechenden
+Schutzkonzept gemäss Artikel 10 der Verordnung des Bundes und ihres Anhangs 1, aufgrund einer eigens für die betreffende Veranstaltung erstellten Risikoanalyse, zusammen mit der entsprechenden
 Stellungnahme der KWRO.
 
 Der Organisator muss dem Gemeinderat oder dem Departement alle Dokumente oder Informationen zur Verfügung stellen, die für die Bearbeitung
@@ -148,8 +136,9 @@ Art. 6
 Entscheid des Departements
 
 Das Departement trifft einen Entscheid, welcher dem Organisator der
-Grossveranstaltung, der grossen Fachmesse oder der Pilotveranstaltung
-eröffnet und dem Gemeinderat und den betroffenen kantonalen Departementen mitgeteilt wird.
+Grossveranstaltung, der Fach- oder Publikumsmesse eröffnet und dem
+Gemeinderat und den betroffenen kantonalen Departementen mitgeteilt
+wird.
 1
 
 Es erhebt eine Gebühr von 90 bis 1'650 Franken für die Bearbeitung des
@@ -157,9 +146,6 @@ Bewilligungsgesuches oder für das Verfahren zur Verweigerung oder zum
 Widerruf einer solchen Bewilligung.
 2
 
-3
-
-818.502
 Art. 7
 
 Beschwerde
@@ -170,11 +156,14 @@ Der Entscheid des Departements kann innerhalb von 30 Tagen nach seiner Eröffnun
 Das Beschwerdeverfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 2
 
+3
+
+818.502
 Art. 8
 
 Meldung
 
-Der Organisator und der Gemeinderat sind verpflichtet, dem Departement
+Der Organisator und der Gemeindrat sind verpflichtet, dem Departement
 unverzüglich jene Tatsachen zu melden, die:
 1
 
@@ -199,8 +188,8 @@ Der Kantonsarzt informiert das Departement unverzüglich über alle Änderungen:
 a)
 b)
 
-der epidemiologischen Situation im Kanton oder in der Region, in der
-die Veranstaltung stattfindet;
+der epidemiologischen Lage im Kanton oder in der Region, in der die
+Veranstaltung stattfindet;
 seiner Kapazitäten, mutmasslich infizierte Personen zu identifizieren
 und zu informieren, was dazu führen könnte, die Bewilligung nicht zu
 erteilen und den Entscheid zu widerrufen oder zusätzliche Einschränkungen nötig machen könnte.
@@ -208,45 +197,16 @@ erteilen und den Entscheid zu widerrufen oder zusätzliche Einschränkungen nöt
 Das Departement entscheidet, ob die Mitteilung zur Verweigerung der Bewilligung, zum Widerruf des Entscheids oder zu zusätzlichen Einschränkungen führt.
 2
 
-Art. 10
-
-Zuständige kommunale Behörde für die Bewilligung von Publikumsveranstaltungen
-
-Der Gemeinderat ist zuständig für die Bewilligung von Publikumsveranstaltungen mit:
-1
-
-a)
-b)
 4
-
-maximal 100 Personen in Innenräumen und maximal 300 Personen
-im Freien, ab dem 1. Juni 2021;
-weniger als 1'000 Personen pro Tag, ab dem 1. Juli 2021.
-
-818.502
-Das Bewilligungsgesuch zur Organisation einer Veranstaltung im Sinne
-von Absatz 1 ist grundsätzlich mindestens 2 Monate vor der Veranstaltung
-an den Gemeinderat der Gemeinde zur richten, in der die Veranstaltung
-stattfinden soll.
-2
-
-Dem Gesuch ist gegebenenfalls die Stellungnahme der KWRO betreffend
-das in Artikel 4 der Verordnung des Bundes vorgesehene Schutzkonzept
-beizulegen.
-3
-
-5
 
 818.502
 
 Änderungstabelle - Nach Beschluss
 Beschluss
-09.06.2021
-
-6
+05.07.2021
 
 Inkrafttreten
-01.06.2021
+26.06.2021
 
 Element
 Erlass
@@ -255,7 +215,9 @@ Erlass
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2021-074
+RO/AGS 2021-099
+
+5
 
 818.502
 
@@ -263,16 +225,16 @@ RO/AGS 2021-074
 Element
 Erlass
 
+6
+
 Beschluss
-09.06.2021
+05.07.2021
 
 Inkrafttreten
-01.06.2021
+26.06.2021
 
 Änderung
 Erstfassung
 
 Quelle Publikation
-RO/AGS 2021-074
-
-7
+RO/AGS 2021-099
