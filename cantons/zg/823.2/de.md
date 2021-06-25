@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "823.2"
 title: "Verordnung über den Verkehr mit Heilmitteln"
 lang: "de"
-version: "2011-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/823.2/versions/819/show_as_json"
+version: "2021-06-26"
+source: "https://bgs.zg.ch/api/de/texts_of_law/823.2/versions/2245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20389"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Verkehr mit Heilmitteln
 
 (Heilmittelverordnung, HMV)
 
-Vom 30. Juni 2009 (Stand 1. Mai 2011)
+Vom 30. Juni 2009 (Stand 26. Juni 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -45,9 +45,9 @@ beschliesst:
 
 <sup>2</sup> Mit der Erteilung einer Bewilligung zur Führung einer öffentlichen Apotheke oder Drogerie gilt diese Bewilligung im Rahmen der Abgabekompetenz als erteilt.
 
-<sup>3</sup> Werden Arzneimittel nach eigener Formel (Hausspezialitäten) defekturmässig hergestellt, sind diese der Kantonalen Heilmittelkontrolle vor der ersten Abgabe zur Genehmigung vorzulegen. Es sind die für die Beurteilung erforderlichen Angaben und Unterlagen, insbesondere die Bezeichnung, die Zusammensetzung, die Kennzeichnung und die Arzneimittelinformation einzureichen.
+<sup>3</sup> Werden Arzneimittel nach eigener Formel (Hausspezialitäten) defekturmässig hergestellt, sind diese der Kantonsapothekerin oder dem Kantonsapotheker 30 Tage vor der ersten Abgabe schriftlich zu melden. Es sind die für die Beurteilung erforderlichen Angaben und Unterlagen, insbesondere die Bezeichnung, die Zusammensetzung, die Kennzeichnung und die Arzneimittelinformation einzureichen. \*
 
-<sup>4</sup> Die Kantonale Heilmittelkontrolle führt ein Verzeichnis der genehmigten Hausspezialitäten. Sie löscht diese nach zehn Jahren aus dem Verzeichnis. Soll die Hausspezialität über diesen Zeitpunkt hinaus defekturmässig hergestellt werden, ist eine erneute Genehmigung erforderlich.
+<sup>4</sup> Die Kantonsapothekerin oder der Kantonsapotheker führt ein Verzeichnis der gemeldeten Hausspezialitäten. Die Kantonsapothekerin oder der Kantonsapotheker löscht diese nach zehn Jahren aus dem Verzeichnis. Soll die Hausspezialität über diesen Zeitpunkt hinaus defekturmässig hergestellt werden, ist eine erneute Meldung erforderlich. \*
 
 ###### § 4 Versandhandelsbewilligung
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>2</sup> Bei auffälligen Rezepten überzeugt sich die Abgabestelle, dass das Rezept von einer berechtigten Person ausgestellt wurde.
 
-<sup>3</sup> Auffällige oder missbräuchlich verwendete Rezepte sind zurückzubehalten und der Kantonalen Heilmittelkontrolle zuzustellen.
+<sup>3</sup> Auffällige oder missbräuchlich verwendete Rezepte sind zurückzubehalten und der Kantonsapothekerin oder dem Kantonsapotheker zuzustellen. \*
 
 <sup>4</sup> Auf Rezepten für verschreibungspflichtige Heilmittel sind bei jeder Abgabe der Name der Apotheke, die abgegebene Menge und das Datum der Abgabe zu vermerken.
 
@@ -131,7 +131,7 @@ beschliesst:
 
 ###### § 13 Plangenehmigung
 
-<sup>1</sup> Wird ein Detailhandelsgeschäft neu eingerichtet, verlegt, umgebaut oder werden seine Einrichtungen wesentlich verändert, so sind die entsprechenden Pläne vor Baubeginn der Kantonalen Heilmittelkontrolle zur Genehmigung vorzulegen.
+<sup>1</sup> Wird ein Detailhandelsgeschäft neu eingerichtet, verlegt, umgebaut oder werden seine Einrichtungen wesentlich verändert, so sind die entsprechenden Pläne vor Baubeginn der Kantonsapothekerin oder dem Kantonsapotheker zur Genehmigung vorzulegen. \*
 
 ###### § 14 Fachtechnisch verantwortliche Person
 
@@ -143,9 +143,9 @@ beschliesst:
 
 ###### § 15 Abgabebeschränkungen und Vermittlung
 
-<sup>1</sup> Arzneimittel der Abgabekategorien A bis D dürfen nicht in Selbstbedienung angeboten werden.
+<sup>1</sup> Arzneimittel der Abgabekategorien A, B und D dürfen nicht in Selbstbedienung angeboten werden. \*
 
-<sup>2</sup> Arzneimittel der Abgabekategorien A bis D dürfen nur im Rahmen von Haus- und Bestandesbesuchen sowie im Notfall ausserhalb der ständigen Geschäftsräume abgeben werden. Die Kantonale Heilmittelkontrolle kann für Arzneimittel der Abgabekategorie C und D die Abgabe an Messen und Ausstellungen bewilligen.
+<sup>2</sup> Arzneimittel der Abgabekategorien A, B und D dürfen nur im Rahmen von Haus- und Bestandesbesuchen sowie im Notfall ausserhalb der ständigen Geschäftsräume abgeben werden. Die Kantonsapothekerin oder der Kantonsapotheker kann für Arzneimittel der Abgabekategorie D die Abgabe an Messen und Ausstellungen bewilligen. \*
 
 <sup>3</sup> Es ist verboten, Arzneimittel an Personen abzugeben, von denen die abgebende Person weiss oder annehmen muss, dass sie sie missbräuchlich verwenden.
 
@@ -167,7 +167,7 @@ beschliesst:
 
 ###### § 19 Verzeichnis
 
-<sup>1</sup> Die Kantonale Heilmittelkontrolle kann über Detailhandelsgeschäfte, die nicht bereits im Medizinalberuferegister im Sinne des Medizinalberufegesetzes[^18] enthalten sind, ein Verzeichnis mit folgenden Angaben auch im Internet veröffentlichen:
+<sup>1</sup> Die Kantonsapothekerin oder der Kantonsapotheker kann über Detailhandelsgeschäfte, die nicht bereits im Medizinalberuferegister im Sinne des Medizinalberufegesetzes[^18] enthalten sind, ein Verzeichnis mit folgenden Angaben auch im Internet veröffentlichen: \*
 
 - a) Name und Adresse des Detailhandelsgeschäfts;
 - b) fachlich verantwortliche Person;
@@ -258,12 +258,26 @@ GS 30, 191
 | 12.04.2011 | 01.05.2011 | § 21 Abs. 1, a) | eingefügt | GS 31, 111 |
 | 12.04.2011 | 01.05.2011 | § 21 Abs. 1, b) | eingefügt | GS 31, 111 |
 | 12.04.2011 | 01.05.2011 | § 21 Abs. 1, c) | eingefügt | GS 31, 111 |
+| 22.06.2021 | 26.06.2021 | § 3 Abs. 3 | geändert | GS 2021/034 |
+| 22.06.2021 | 26.06.2021 | § 3 Abs. 4 | geändert | GS 2021/034 |
+| 22.06.2021 | 26.06.2021 | § 8 Abs. 3 | geändert | GS 2021/034 |
+| 22.06.2021 | 26.06.2021 | § 13 Abs. 1 | geändert | GS 2021/034 |
+| 22.06.2021 | 26.06.2021 | § 15 Abs. 1 | geändert | GS 2021/034 |
+| 22.06.2021 | 26.06.2021 | § 15 Abs. 2 | geändert | GS 2021/034 |
+| 22.06.2021 | 26.06.2021 | § 19 Abs. 1 | geändert | GS 2021/034 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.06.2009 | 11.07.2009 | Erstfassung | GS 30, 191 |
+| § 3 Abs. 3 | 22.06.2021 | 26.06.2021 | geändert | GS 2021/034 |
+| § 3 Abs. 4 | 22.06.2021 | 26.06.2021 | geändert | GS 2021/034 |
+| § 8 Abs. 3 | 22.06.2021 | 26.06.2021 | geändert | GS 2021/034 |
+| § 13 Abs. 1 | 22.06.2021 | 26.06.2021 | geändert | GS 2021/034 |
+| § 15 Abs. 1 | 22.06.2021 | 26.06.2021 | geändert | GS 2021/034 |
+| § 15 Abs. 2 | 22.06.2021 | 26.06.2021 | geändert | GS 2021/034 |
+| § 19 Abs. 1 | 22.06.2021 | 26.06.2021 | geändert | GS 2021/034 |
 | § 21 Abs. 1 | 12.04.2011 | 01.05.2011 | geändert | GS 31, 111 |
 | § 21 Abs. 1, a) | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
 | § 21 Abs. 1, b) | 12.04.2011 | 01.05.2011 | eingefügt | GS 31, 111 |
