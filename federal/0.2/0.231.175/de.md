@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Vertrag von Marrakesch vom 27. Juni 2013 über die Erleichterung des Zugangs zu veröffentlichten Werken für blinde, sehbehinderte oder sonst lesebehinderte Menschen (mit vereinbarten Erklärungen)"
 lang: "de"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20200511/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20200511-de-xml-1.xml"
+version: "2021-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20210628/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20210628-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2020
 
 In Kraft getreten für die Schweiz am 11. Mai 2020
 
-(Stand am 11. Mai 2020)
+(Stand am 28. Juni 2021)
 
 Die Vertragsparteien,
 
@@ -290,22 +290,26 @@ Vereinbarte Erklärung zu Artikel 10 Absatz 2
 
 In Bezug auf Werke, die Werke im Sinne von Artikel 2 Buchstabe a) dieses Vertrags bilden, einschliesslich Werke in Audioformat, gelten die in diesem Vertrag vorgesehenen Beschränkungen und Ausnahmen *mutatis mutandis* und sofern für die Erstellung, Verbreitung und Bereitstellung des Werkexemplars in einer zugänglichen Form an die Begünstigten notwendig auch für die verwandten Schutzrechte.
 
-Geltungsbereich am 5. März 2020
+Geltungsbereich am 28. Juni 2021
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 26. Juli | 2018 | 26. Oktober | 2018 |
 | Argentinien | 1. April | 2015 | 30. September | 2016 |
 | Aserbaidschan* | 24. September | 2018 B | 24. Dezember | 2018 |
+| Äthiopien | 2. November | 2020 | 2. Februar | 2021 |
 | Australien* | 10. Dezember | 2015 | 30. September | 2016 |
+| Belarus | 22. Juli | 2020 | 22. Oktober | 2020 |
 | Belize | 9. November | 2018 B | 9. Februar | 2019 |
 | Bolivien | 12. März | 2019 B | 12. Juni | 2019 |
+| Bosnien und Herzegowina | 20. Januar | 2021 | 20. April | 2021 |
 | Botsuana | 5. Oktober | 2016 B | 5. Januar | 2017 |
 | Brasilien | 11. Dezember | 2015 | 30. September | 2016 |
 | Burkina Faso | 31. Juli | 2017 | 31. Oktober | 2017 |
 | Chile | 10. Mai | 2016 | 30. September | 2016 |
 | Cook-Inseln | 19. März | 2019 B | 19. Juni | 2019 |
 | Costa Rica | 9. Oktober | 2017 | 9. Januar | 2018 |
+| Côte d’Ivoire | 17. September | 2020 | 17. Dezember | 2020 |
 | Dominikanische Republik* | 5. Juni | 2018 | 5. September | 2018 |
 | Ecuador | 29. Juni | 2016 | 30. September | 2016 |
 | El Salvador | 1. Oktober | 2014 | 30. September | 2016 |
@@ -314,6 +318,7 @@ Geltungsbereich am 5. März 2020
 | Guatemala | 29. Juni | 2016 | 30. September | 2016 |
 | Honduras | 29. März | 2017 B | 29. Juni | 2017 |
 | Indien | 24. Juni | 2014 | 30. September | 2016 |
+| Indonesien | 28. Januar | 2020 | 28. April | 2021 |
 | Israel | 21. März | 2016 B | 30. September | 2016 |
 | Japan* | 1. Oktober | 2018 B | 1. Januar | 2019 |
 | Jordanien | 26. Juni | 2018 | 26. September | 2018 |
@@ -323,6 +328,7 @@ Geltungsbereich am 5. März 2020
 | Kenia | 2. Juni | 2017 | 2. September | 2017 |
 | Kirgisistan | 15. Mai | 2017 B | 15. August | 2017 |
 | Kiribati | 31. Juli | 2019 B | 31. Oktober | 2019 |
+| Komoren | 25. Januar | 2021 | 25. April | 2021 |
 | Korea (Nord-) | 19. Februar | 2016 | 30. September | 2016 |
 | Korea (Süd-) | 8. Oktober | 2015 | 30. September | 2016 |
 | Lesotho | 30. April | 2018 B | 30. Juli | 2018 |
@@ -331,6 +337,7 @@ Geltungsbereich am 5. März 2020
 | Mali | 16. Dezember | 2014 | 30. September | 2016 |
 | Marokko* | 15. Mai | 2019 | 15. August | 2019 |
 | Marshallinseln | 8. Februar | 2019 B | 8. Mai | 2019 |
+| Mauritius | 11. Januar | 2021 | 11. April | 2021 |
 | Mexiko | 29. Juli | 2015 | 30. September | 2016 |
 | Moldau | 19. Februar | 2018 | 19. Mai | 2018 |
 | Mongolei | 23. September | 2015 | 30. September | 2016 |
@@ -343,22 +350,34 @@ Geltungsbereich am 5. März 2020
 | Peru | 2. Februar | 2016 | 30. September | 2016 |
 | Philippinen | 18. Dezember | 2018 B | 18. März | 2019 |
 | Russland | 8. Februar | 2018 B | 8. Mai | 2018 |
+| San Marino | 2. Juni | 2020 | 2. September | 2020 |
+| São Tomé und Príncipe | 15. Oktober | 2020 | 15. Januar | 2021 |
 | Saudi-Arabien | 21. November | 2018 B | 21. Februar | 2019 |
 | Schweiz | 11. Februar | 2020 | 11. Mai | 2020 |
 | Serbien | 24. Februar | 2020 B | 24. Mai | 2020 |
 | Simbabwe | 12. September | 2019 | 12. Dezember | 2019 |
 | Singapur | 30. März | 2015 B | 30. September | 2016 |
 | Sri Lanka | 5. Oktober | 2016 B | 5. Januar | 2017 |
+| St. Lucia | 11. Juni | 2020 | 11. September | 2020 |
 | St. Vincent und die Grenadinen | 5. September | 2016 B | 5. Dezember | 2016 |
 | Tadschikistan | 27. Februar | 2019 B | 27. Mai | 2019 |
+| Tansania | 8. April | 2020 | 8. Juli | 2020 |
 | Thailand | 28. Januar | 2019 B | 28. April | 2019 |
 | Trinidad und Tobago | 4. Oktober | 2019 B | 4. Januar | 2020 |
 | Tunesien | 7. September | 2016 | 7. Dezember | 2016 |
+| Turkmenistan | 15. Oktober | 2020 B | 15. Januar | 2021 |
 | Uganda | 23. April | 2018 | 23. Juli | 2018 |
 | Uruguay | 1. Dezember | 2014 | 30. September | 2016 |
+| Vanuatu | 6. Mai | 2020 | 6. August | 2020 |
 | Venezuela | 2. Oktober | 2019 B | 2. Januar | 2020 |
 | Vereinigte Arabische Emirate | 15. Oktober | 2014 B | 30. September | 2016 |
+| Vereinigtes Königreich | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Gibraltar | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Guernsey | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Insel Man | 1. Oktober | 2020 | 1. Januar | 2021 |
+| Jersey | 1. Oktober | 2020 | 1. Januar | 2021 |
 | Vereinigte Staaten | 8. Februar | 2019 | 8. Mai | 2019 |
+| Zentralafrikanische Republik | 19. August | 2020 | 19. November | 2020 |
 | * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 des BB vom 21. Juni 2019 (AS 2020 1013).

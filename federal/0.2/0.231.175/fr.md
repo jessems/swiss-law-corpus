@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Traité de Marrakech du 27 juin 2013 visant à faciliter l'accès des aveugles, des déficients visuels et des personnes ayant d'autres difficultés de lecture des textes imprimés aux uvres publiées (avec décl. communes)"
 lang: "fr"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20200511/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20200511-fr-xml-1.xml"
+version: "2021-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20210628/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20210628-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 février 2020
 
 Entré en vigueur pour la Suisse le 11 mai 2020
 
-(Etat le 11 mai 2020)
+(Etat le 28 juin 2021)
 
 Les Parties contractantes,
 
@@ -290,7 +290,7 @@ Déclaration commune concernant l’art. 10.2)
 
 Il est entendu que lorsqu’une œuvre constitue une œuvre au sens de l’art. 2.a) du présent Traité, y compris les œuvres sous forme audio, les limitations et exceptions prévues dans le présent Traité s’appliquent *mutatis mutandis* aux droits connexes dans la mesure nécessaire pour réaliser l’exemplaire en format accessible, le distribuer et le mettre à la disposition des personnes bénéficiaires.
 
-Champ d’application le 5 mars 2020
+Champ d’application le 28 juin 2021
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -299,27 +299,33 @@ Champ d’application le 5 mars 2020
 | Argentine | 1<sup>er</sup> avril | 2015 | 30 septembre | 2016 |
 | Australie* | 10 décembre | 2015 | 30 septembre | 2016 |
 | Azerbaïdjan* | 24 septembre | 2018 A | 24 décembre | 2018 |
+| Bélarus | 22 juillet | 2020 | 22 octobre | 2020 |
 | Belize | 9 novembre | 2018 A | 9 février | 2019 |
 | Bolivie | 12 mars | 2019 A | 12 juin | 2019 |
 | Botswana | 5 octobre | 2016 A | 5 janvier | 2017 |
 | Brésil | 11 décembre | 2015 | 30 septembre | 2016 |
+| Bosnie et Herzégovine | 20 janvier | 2021 | 20 avril | 2021 |
 | Burkina Faso | 31 juillet | 2017 | 31 octobre | 2017 |
 | Canada* | 30 juin | 2016 A | 30 septembre | 2016 |
 | Cap-Vert | 22 février | 2019 A | 22 mai | 2019 |
 | Chili | 10 mai | 2016 | 30 septembre | 2016 |
+| Comores | 25 janvier | 2021 | 25 avril | 2021 |
 | Corée (Nord) | 19 février | 2016 | 30 septembre | 2016 |
 | Corée (Sud) | 8 octobre | 2015 | 30 septembre | 2016 |
 | Costa Rica | 9 octobre | 2017 | 9 janvier | 2018 |
+| Côte d’Ivoire | 17 septembre | 2020 | 17 décembre | 2020 |
 | El Salvador | 1<sup>er</sup> octobre | 2014 | 30 septembre | 2016 |
 | Émirats arabes unis | 15 octobre | 2014 A | 30 septembre | 2016 |
 | Équateur | 29 juin | 2016 | 30 septembre | 2016 |
 | États-Unis | 8 février | 2019 | 8 mai | 2019 |
+| Éthiopie | 2 novembre | 2020 | 2 février | 2021 |
 | Ghana | 11 mai | 2018 | 11 août | 2018 |
 | Guatemala | 29 juin | 2016 | 30 septembre | 2016 |
 | Honduras | 29 mars | 2017 A | 29 juin | 2017 |
 | Îles Cook | 19 mars | 2019 A | 19 juin | 2019 |
 | Îles Marshall | 8 février | 2019 A | 8 mai | 2019 |
 | Inde | 24 juin | 2014 | 30 septembre | 2016 |
+| Indonésie | 28 janvier | 2020 | 28 avril | 2021 |
 | Israël | 21 mars | 2016 A | 30 septembre | 2016 |
 | Japon* | 1<sup>er</sup> octobre | 2018 A | 1<sup>er</sup> janvier | 2019 |
 | Jordanie | 26 juin | 2018 | 26 septembre | 2018 |
@@ -331,6 +337,7 @@ Champ d’application le 5 mars 2020
 | Malawi | 14 juillet | 2017 A | 14 octobre | 2017 |
 | Mali | 16 décembre | 2014 | 30 septembre | 2016 |
 | Maroc* | 15 mai | 2019 | 15 août | 2019 |
+| Maurice | 11 janvier | 2021 | 11 avril | 2021 |
 | Mexique | 29 juillet | 2015 | 30 septembre | 2016 |
 | Moldova | 19 février | 2018 | 19 mai | 2018 |
 | Mongolie | 23 septembre | 2015 | 30 septembre | 2016 |
@@ -344,22 +351,28 @@ Champ d’application le 5 mars 2020
 | Philippines | 18 décembre | 2018 A | 18 mars | 2019 |
 | Pérou | 2 février | 2016 | 30 septembre | 2016 |
 | Qatar | 24 octobre | 2018 A | 24 janvier | 2019 |
-| Russie | 8 février | 2018 A | 8 mai | 2018 |
-| République dominicaine* | 5 juin | 2018 | 5 septembre | 2018 |
-| Saint-Vincent-et-les Grenadines | 5 septembre | 2016 A | 5 décembre | 2016 |
-| Serbie | 24 février | 2020 A | 24 mai | 2020 |
-| Singapour | 30 mars | 2015 A | 30 septembre | 2016 |
-| Sri Lanka | 5 octobre | 2016 A | 5 janvier | 2017 |
+| République centrafricaine | 19 août | 2020 | 19 novembre | 2020 |
+| Royaume-Uni | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Gibraltar | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Guernesey | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Jersey | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Île de Man | 1<sup>er</sup> octobre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Saint-Marin | 2 juin | 2020 | 2 septembre | 2020 |
+| Sainte-Lucie | 11 juin | 2020 | 11 septembre | 2020 |
+| Sao Tomé-et-Principe | 15 octobre | 2020 | 15 janvier | 2021 |
 | Suisse | 11 février | 2020 | 11 mai | 2020 |
 | Tadjikistan | 27 février | 2019 A | 27 mai | 2019 |
+| Tanzanie | 8 avril | 2020 | 8 juillet | 2020 |
 | Thaïlande | 28 janvier | 2019 A | 28 avril | 2019 |
 | Trinité-et-Tobago | 4 octobre | 2019 A | 4 janvier | 2020 |
 | Tunisie | 7 septembre | 2016 | 7 décembre | 2016 |
+| Turkménistan | 15 octobre | 2020 A | 15 janvier | 2021 |
 | Union européenne (UE) | 1<sup>er</sup> octobre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Uruguay | 1<sup>er</sup> décembre | 2014 | 30 septembre | 2016 |
+| Vanuatu | 6 mai | 2020 | 6 août | 2020 |
 | Venezuela | 2 octobre | 2019 A | 2 janvier | 2020 |
 | Zimbabwe | 12 septembre | 2019 | 12 décembre | 2019 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/> Français > Savoirs > Traités administrés par l’OMPI ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/> Français > Savoirs > Traités administrés par l’OMPI ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: art. 1, al. 1 de l’AF du 21 juin 2019 (RO 2020 1013)
 [^2]: RS 0.109

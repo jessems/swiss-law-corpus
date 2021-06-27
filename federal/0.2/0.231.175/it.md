@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Trattato di Marrakech del 27 giugno 2013 volto a facilitare l'accesso alle opere pubblicate per le persone non vedenti, con disabilità visive o con altre difficoltà nella lettura di testi a stampa (con Dichiarazioni concordate)"
 lang: "it"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20200511/it/xml/fedlex-data-admin-ch-eli-cc-2020-186-20200511-it-xml-1.xml"
+version: "2021-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20210628/it/xml/fedlex-data-admin-ch-eli-cc-2020-186-20210628-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato dalla Svizzera con strumento depositato l’11 febbraio 2020
 
 Entrato in vigore per la Svizzera l’11 maggio 2020
 
-(Stato 11 maggio 2020)
+(Stato 28 giugno 2021)
 
 Le Parti contraenti,
 
@@ -290,7 +290,7 @@ In merito all’art. 10 par. 2
 
 Resta inteso che per le opere, anche in formato audio, che rientrano nella definizione di cui all’articolo 2 lettera a, le limitazioni e le eccezioni previste dal presente Trattato si applicano, in quanto compatibili, ai diritti affini necessari per produrne esemplari in formato accessibile, distribuirli e renderli disponibili ai beneficiari.
 
-Campo d’applicazione il 5 marzo 2020
+Campo d’applicazione il 28 giugno 2021
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -300,20 +300,26 @@ Campo d’applicazione il 5 marzo 2020
 | Australia* | 10 dicembre | 2015 | 30 settembre | 2016 |
 | Azerbaigian* | 24 settembre | 2018 A | 24 dicembre | 2018 |
 | Belize | 9 novembre | 2018 A | 9 febbraio | 2019 |
+| Bielorussia | 22 luglio | 2020 | 22 ottobre | 2020 |
 | Bolivia | 12 marzo | 2019 A | 12 giugno | 2019 |
+| Bosnia ed Erzegovina | 20 gennaio | 2021 | 20 aprile | 2021 |
 | Botswana | 5 ottobre | 2016 A | 5 gennaio | 2017 |
 | Brasile | 11 dicembre | 2015 | 30 settembre | 2016 |
 | Burkina Faso | 31 luglio | 2017 | 31 ottobre | 2017 |
 | Canada* | 30 giugno | 2016 A | 30 settembre | 2016 |
 | Capo Verde | 22 febbraio | 2019 A | 22 maggio | 2019 |
+| Centrafricana, Repubblica | 19 agosto | 2020 | 19 novembre | 2020 |
 | Cile | 10 maggio | 2016 | 30 settembre | 2016 |
+| Comore | 25 gennaio | 2021 | 25 aprile | 2021 |
 | Corea (Nord) | 19 febbraio | 2016 | 30 settembre | 2016 |
 | Corea (Sud) | 8 ottobre | 2015 | 30 settembre | 2016 |
+| Costa d’Avorio | 17 settembre | 2020 | 17 dicembre | 2020 |
 | Costa Rica | 9 ottobre | 2017 | 9 gennaio | 2018 |
 | Dominicana, Repubblica* | 5 giugno | 2018 | 5 settembre | 2018 |
 | Ecuador | 29 giugno | 2016 | 30 settembre | 2016 |
 | El Salvador | 1° ottobre | 2014 | 30 settembre | 2016 |
 | Emirati Arabi Uniti | 15 ottobre | 2014 A | 30 settembre | 2016 |
+| Etiopia | 2 novembre | 2020 | 2 febbraio | 2021 |
 | Filippine | 18 dicembre | 2018 A | 18 marzo | 2019 |
 | Ghana | 11 maggio | 2018 | 11 agosto | 2018 |
 | Giappone* | 1° ottobre | 2018 A | 1° gennaio | 2019 |
@@ -321,6 +327,7 @@ Campo d’applicazione il 5 marzo 2020
 | Guatemala | 29 giugno | 2016 | 30 settembre | 2016 |
 | Honduras | 29 marzo | 2017 A | 29 giugno | 2017 |
 | India | 24 giugno | 2014 | 30 settembre | 2016 |
+| Indonesia | 28 gennaio | 2020 | 28 aprile | 2021 |
 | Isole Cook | 19 marzo | 2019 A | 19 giugno | 2019 |
 | Isole Marshall | 8 febbraio | 2019 A | 8 maggio | 2019 |
 | Israele | 21 marzo | 2016 A | 30 settembre | 2016 |
@@ -332,6 +339,7 @@ Campo d’applicazione il 5 marzo 2020
 | Malawi | 14 luglio | 2017 A | 14 ottobre | 2017 |
 | Mali | 16 dicembre | 2014 | 30 settembre | 2016 |
 | Marocco* | 15 maggio | 2019 | 15 agosto | 2019 |
+| Maurizio | 11 gennaio | 2021 | 11 aprile | 2021 |
 | Messico | 29 luglio | 2015 | 30 settembre | 2016 |
 | Moldova | 19 febbraio | 2018 | 19 maggio | 2018 |
 | Mongolia | 23 settembre | 2015 | 30 settembre | 2016 |
@@ -344,19 +352,30 @@ Campo d’applicazione il 5 marzo 2020
 | Perù | 2 febbraio | 2016 | 30 settembre | 2016 |
 | Qatar | 24 ottobre | 2018 A | 24 gennaio | 2019 |
 | Russia | 8 febbraio | 2018 A | 8 maggio | 2018 |
+| Regno Unito | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Gibilterra | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Guernesey | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Jersey | 1° ottobre | 2020 | 1° gennaio | 2021 |
+| Man, Isola di | 1° ottobre | 2020 | 1° gennaio | 2021 |
 | Saint Vincent e Grenadine | 5 settembre | 2016 A | 5 dicembre | 2016 |
+| San Marino | 2 giugno | 2020 | 2 settembre | 2020 |
+| Santa Lucia | 11 giugno | 2020 | 11 settembre | 2020 |
+| São Tomé e Príncipe | 15 ottobre | 2020 | 15 gennaio | 2021 |
 | Serbia | 24 febbraio | 2020 A | 24 maggio | 2020 |
 | Singapore | 30 marzo | 2015 A | 30 settembre | 2016 |
 | Sri Lanka | 5 ottobre | 2016 A | 5 gennaio | 2017 |
 | Stati Uniti | 8 febbraio | 2019 | 8 maggio | 2019 |
 | Svizzera | 11 febbraio | 2020 | 11 maggio | 2020 |
 | Tagikistan | 27 febbraio | 2019 A | 27 maggio | 2019 |
+| Tanzania | 8 aprile | 2020 | 8 luglio | 2020 |
 | Thailandia | 28 gennaio | 2019 A | 28 aprile | 2019 |
 | Trinidad e Tobago | 4 ottobre | 2019 A | 4 gennaio | 2020 |
 | Tunisia | 7 settembre | 2016 | 7 dicembre | 2016 |
+| Turkmenistan | 15 ottobre | 2020 A | 15 gennaio | 2021 |
 | Uganda | 23 aprile | 2018 | 23 luglio | 2018 |
 | Unione europea (UE) | 1° ottobre | 2018 | 1° gennaio | 2019 |
 | Uruguay | 1° dicembre | 2014 | 30 settembre | 2016 |
+| Vanuatu | 6 maggio | 2020 | 6 agosto | 2020 |
 | Venezuela | 2 ottobre | 2019 A | 2 gennaio | 2020 |
 | Zimbabwe | 12 settembre | 2019 | 12 dicembre | 2019 |
 | <sup>*</sup> Riserve e dichiarazioniLe riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
