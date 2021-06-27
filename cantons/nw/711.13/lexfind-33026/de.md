@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "711.13"
 title: "Verordnung zur Bekämpfung der Verbreitung des Coronavirus"
 lang: "de"
-version: "2021-04-29"
-source: "https://www.lexfind.ch/tolv/206554/de"
+version: "2021-06-28"
+source: "https://www.lexfind.ch/tolv/207374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33026"
 format: "pdf"
 ---
@@ -32,30 +32,11 @@ Bevölkerung und bestimmten Personengruppen zur Bekämpfung der Covid-19-Epidemi
 
 §2
 
-Zusätzliche Massnahmen für die Schulen
+Aufgehoben11
 
-1 Lehrpersonen der Kindergarten- und Primarstufe, Jugendliche in
-Schulen der Sekundarstufe I sowie deren Lehrpersonen und weiteres in
-diesen Schulen tätiges Personal müssen bei Präsenzunterricht eine Gesichtsmaske tragen. Ausgenommen sind Situationen, in denen das Tragen einer Maske den Unterricht wesentlich erschwert.
-2 Für Aktivitäten in den Bereichen Sport und Kultur in Klassen der Sekundarstufe I gelten die Vorgaben für den nichtprofessionellen Bereich
-der Art. 6e und 6f der Covid-19-Verordnung besondere Lage3 mit Ausnahme der Beschränkung der Gruppengrösse.
-
-Stand: 29. April 2021
-
-1
-
-711.13
 § 2a
 
-Kantonale Covid-19-Verordnung
-
-Ferienverlängerung und Fernunterricht an Schulen7
-
-1 An der Volksschule und den 1. bis 3. Klassen der Mittelschule werden
-die Weihnachtsferien 2020 um drei Tage bis zum 6. Januar 2021 verlängert.
-2 An der Sekundarstufe II der Mittelschule und der Berufsfachschule
-wird in den ersten beiden Schulwochen vom 4. bis zum 15. Januar 2021
-Fernunterricht erteilt.
+Aufgehoben11
 
 §3
 
@@ -65,7 +46,14 @@ Aufgehoben8
 
 Aufgehoben10
 
+Stand: 28. Juni 2021
+
+1
+
+711.13
 § 4a
+
+Kantonale Covid-19-Verordnung
 
 Covid-19-Impfungen durch Apothekerinnen und Apotheker8
 
@@ -88,13 +76,7 @@ Diese Verordnung tritt am 4. November 2020 in Kraft.
 2 Sie wird gemäss Art. 11 des Gesetzes über die amtlichen Publikationen (Publikationsgesetz)5 ausserordentlich veröffentlicht. Die ausserordentliche Veröffentlichung erfolgt insbesondere durch Abgabe einer Medienmitteilung und Bekanntmachung im Online-Verfahren.
 3
 
-2
-
 Die ordentliche Publikation ist sobald als möglich nachzuholen.
-
-Kantonale Covid-19-Verordnung
-
-711.13
 
 ____________________
 1
@@ -121,8 +103,9 @@ SR 818.101.1
 10
 Fassung gemäss Regierungsratsbeschluss vom 27. April 2021, A 2021, 825; in Kraft
 seit 29. April 2021
+11
+Fassung gemäss Regierungsratsbeschluss vom 25. Juni 2021, A 2021, ….; in Kraft seit
+28. Juni 2021
 2
 
-Stand: 29. April 2021
-
-3
+2
