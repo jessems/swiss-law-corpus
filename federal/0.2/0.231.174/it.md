@@ -4,8 +4,8 @@ sr: "0.231.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/263"
 title: "Trattato di Pechino del 24 giugno 2012 sulle interpretazioni ed esecuzioni audiovisive (con Dichiarazione)"
 lang: "it"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20200511/it/xml/fedlex-data-admin-ch-eli-cc-2020-263-20200511-it-xml-1.xml"
+version: "2021-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20210628/it/xml/fedlex-data-admin-ch-eli-cc-2020-263-20210628-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Trattato di Pechino sulle interpretazioni ed esecuzioni audiovisive
 
-Concluso a Pechino il 24 giugno 2012
+Concluso a Pechino il 24 giugno 2012<br>Approvato dall’Assemblea federale il 21 giugno 2019[^1]<br>Ratificato dalla Svizzera con strumento depositato l’11 febbraio 2020<br>Entrato in vigore per la Svizzera l’11 maggio 2020
 
-Approvato dall’Assemblea federale il 21 giugno 2019[^1]
-
-Ratificato dalla Svizzera con strumento depositato l’11 febbraio 2020
-
-Entrato in vigore per la Svizzera l’11 maggio 2020
-
-(Stato 11 maggio 2020)
+(Stato 29 agosto 2022)
 
 Le Parti contraenti,
 
@@ -291,42 +285,58 @@ In merito all’art. 16
 
 La dichiarazione concordata in merito all’articolo 12 (Obblighi in materia di informazioni sulla gestione dei diritti) del WCT si applica, in quanto compatibile, anche all’articolo 16 (Obblighi in materia di informazioni sulla gestione dei diritti) del presente Trattato.
 
-Campo d’applicazione il 15 aprile 2020
+Campo d’applicazione il 29 agosto 2022
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 25 luglio | 2017 A | 28 aprile | 2020 |
+| Armenia | 17 dicembre | 2020 A | 17 marzo | 2021 |
 | Belize | 9 novembre | 2018 A | 28 aprile | 2020 |
 | Botswana | 20 novembre | 2013 | 28 aprile | 2020 |
 | Burkina Faso | 31 luglio | 2017 | 28 aprile | 2020 |
 | Cambogia | 27 marzo | 2019 A | 28 aprile | 2020 |
+| Centrafricana, Repubblica | 19 agosto | 2020 | 19 novembre | 2020 |
 | Cile | 22 giugno | 2015 | 28 aprile | 2020 |
 | Cina<sup>*</sup> | 9 luglio | 2014 | 28 aprile | 2020 |
-| Corea (Sud) | 19 febbraio | 2016 | 28 aprile | 2020 |
+| Comore | 25 gennaio | 2021 A | 25 aprile | 2021 |
+| Corea del Nord | 22 aprile | 2020 A | 22 luglio | 2020 |
+| Corea del Sud | 19 febbraio | 2016 | 28 aprile | 2020 |
+| Costa Rica | 13 novembre | 2020 | 13 febbraio | 2021 |
+| Ecuador | 3 maggio | 2021 A | 3 agosto | 2021 |
 | El Salvador | 10 ottobre | 2016 | 28 aprile | 2020 |
 | Emirati Arabi Uniti | 15 ottobre | 2014 A | 28 aprile | 2020 |
+| Filippine | 28 aprile | 2021 A | 28 luglio | 2021 |
 | Gabon | 21 settembre | 2016 A | 28 aprile | 2020 |
 | Giappone<sup>*</sup> | 10 giugno | 2014 A | 28 aprile | 2020 |
 | Indonesia | 28 gennaio | 2020 | 28 aprile | 2020 |
 | Isole Cook | 19 marzo | 2019 A | 28 aprile | 2020 |
 | Isole Marshall | 8 febbraio | 2019 A | 28 aprile | 2020 |
-| Kenya | 12 settembre | 2019 | 28 aprile | 2020 |
+| Kenya | 15 novembre | 2019 | 28 aprile | 2020 |
+| Kiribati | 22 marzo | 2021 A | 22 giugno | 2021 |
+| Liechtenstein | 22 settembre | 2021 A | 22 dicembre | 2021 |
 | Mali | 23 ottobre | 2018 | 28 aprile | 2020 |
+| Marocco | 22 aprile | 2022 | 22 luglio | 2022 |
+| Messico<sup>*</sup> | 7 luglio | 2022 | 7 ottobre | 2022 |
 | Moldova | 4 settembre | 2015 | 28 aprile | 2020 |
 | Nigeria | 4 ottobre | 2017 A | 28 aprile | 2020 |
+| Panama | 23 marzo | 2022 A | 23 giugno | 2022 |
 | Perù<sup>*</sup> | 27 settembre | 2018 | 28 aprile | 2020 |
 | Qatar | 3 luglio | 2015 | 28 aprile | 2020 |
 | Repubblica Dominicana | 5 giugno | 2018 A | 28 aprile | 2020 |
 | Russia | 19 ottobre | 2015 A | 28 aprile | 2020 |
 | Saint Vincent e Grenadine | 5 settembre | 2016 A | 28 aprile | 2020 |
 | Samoa<sup>*</sup> | 9 maggio | 2017 A | 28 aprile | 2020 |
+| São Tomé e Príncipe | 15 ottobre | 2020 | 15 gennaio | 2021 |
 | Siria | 18 marzo | 2013 | 28 aprile | 2020 |
 | Slovacchia<sup>*</sup> | 22 maggio | 2014 A | 28 aprile | 2020 |
 | Svizzera<sup>*</sup> | 11 febbraio | 2020 | 11 maggio | 2020 |
+| Togo | 20 gennaio | 2021 | 20 aprile | 2021 |
 | Trinidad e Tobago | 4 ottobre | 2019 A | 28 aprile | 2020 |
 | Tunisia | 21 luglio | 2016 | 28 aprile | 2020 |
+| Uganda | 28 gennaio | 2022 | 28 aprile | 2022 |
+| Vanuatu | 6 maggio | 2020 A | 6 agosto | 2020 |
 | Zimbabwe | 12 settembre | 2019 | 28 aprile | 2020 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell'Organizzazione mondiale della proprietà intellettuale: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Dichiarazione
 

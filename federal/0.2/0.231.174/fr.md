@@ -4,8 +4,8 @@ sr: "0.231.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/263"
 title: "Traité de Beijing du 24 juin 2012 sur les interprétations et exécutions audiovisuelles (avec Décl.)"
 lang: "fr"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20200511/fr/xml/fedlex-data-admin-ch-eli-cc-2020-263-20200511-fr-xml-1.xml"
+version: "2021-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20210628/fr/xml/fedlex-data-admin-ch-eli-cc-2020-263-20210628-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 11 février 2020
 
 Entré en vigueur pour la Suisse le 11 mai 2020
 
-(Etat le 11 mai 2020)
+(Etat le 28 juin 2021)
 
 Les Parties contractantes,
 
@@ -291,44 +291,53 @@ Déclaration commune concernant l’art. 16
 
 La déclaration commune concernant l’art. 12 (sur les obligations relatives à l’information sur le régime des droits) du WCT est applicable mutatis mutandis à l’art. 16 (sur les obligations relatives à l’information sur le régime des droits) du traité.
 
-# Champ d’application le 15 avril 2020[^7]
+# Champ d’application le 28 juin 2021[^7]
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 25 juillet | 2017 A | 28 avril | 2020 |
+| Arménie | 17 décembre | 2020 A | 17 mars | 2021 |
 | Belize | 9 novembre | 2018 A | 28 avril | 2020 |
 | Botswana | 20 novembre | 2013 | 28 avril | 2020 |
 | Burkina Faso | 31 juillet | 2017 | 28 avril | 2020 |
 | Cambodge | 27 mars | 2019 A | 28 avril | 2020 |
 | Chili | 22 juin | 2015 | 28 avril | 2020 |
 | Chine<sup>*</sup> | 9 juillet | 2014 | 28 avril | 2020 |
+| Comores | 25 janvier | 2021 A | 25 avril | 2021 |
+| Corée (Nord) | 22 avril | 2020 A | 22 juillet | 2020 |
 | Corée (Sud) | 19 février | 2016 | 28 avril | 2020 |
+| Costa Rica | 13 novembre | 2020 | 13 février | 2021 |
 | El Salvador | 10 octobre | 2016 | 28 avril | 2020 |
-| Emirats arabes unis | 15 octobre | 2014 A | 28 avril | 2020 |
+| Émirats arabes unis | 15 octobre | 2014 A | 28 avril | 2020 |
+| Équateur | 3 mai | 2021 A | 3 août | 2021 |
 | Gabon | 21 septembre | 2016 A | 28 avril | 2020 |
 | Îles Cook | 19 mars | 2019 A | 28 avril | 2020 |
 | Îles Marshall | 8 février | 2019 A | 28 avril | 2020 |
 | Indonésie | 28 janvier | 2020 | 28 avril | 2020 |
 | Japon<sup>*</sup> | 10 juin | 2014 A | 28 avril | 2020 |
 | Kenya | 12 septembre | 2019 | 28 avril | 2020 |
+| Kiribati | 22 mars | 2021 A | 22 juin | 2021 |
 | Mali | 23 octobre | 2018 | 28 avril | 2020 |
 | Moldova | 4 septembre | 2015 | 28 avril | 2020 |
 | Nigéria | 4 octobre | 2017 A | 28 avril | 2020 |
 | Pérou<sup>*</sup> | 27 septembre | 2018 | 28 avril | 2020 |
+| Philippines | 28 avril | 2021 A | 28 juillet | 2021 |
 | Qatar | 3 juillet | 2015 | 28 avril | 2020 |
-| Russie | 19 octobre | 2015 A | 28 avril | 2020 |
+| République centrafricaine | 19 août | 2020 | 19 novembre | 2020 |
 | République dominicaine | 5 juin | 2018 A | 28 avril | 2020 |
+| Russie | 19 octobre | 2015 A | 28 avril | 2020 |
 | Saint-Vincent-et-les Grenadines | 5 septembre | 2016 A | 28 avril | 2020 |
 | Samoa<sup>*</sup> | 9 mai | 2017 A | 28 avril | 2020 |
+| Sao Tomé-et-Principe | 15 octobre | 2020 | 15 janvier | 2021 |
 | Slovaquie<sup>*</sup> | 22 mai | 2014 A | 28 avril | 2020 |
 | Suisse<sup>*</sup> | 11 février | 2020 | 11 mai | 2020 |
 | Syrie | 18 mars | 2013 | 28 avril | 2020 |
+| Togo | 20 janvier | 2021 | 20 avril | 2021 |
 | Trinité-et-Tobago | 4 octobre | 2019 A | 28 avril | 2020 |
 | Tunisie | 21 juillet | 2016 | 28 avril | 2020 |
+| Vanuatu | 6 mai | 2020 A | 6 août | 2020 |
 | Zimbabwe | 12 septembre | 2019 | 28 avril | 2020 |
-
-- <sup>*</sup> Réserves et déclarations.
-- Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 # Déclaration
 
@@ -342,5 +351,5 @@ Conformément à l’art. 11.2) et 3), la Suisse accorde, en lieu et place du dr
 [^4]: RS 0.231.171
 [^5]: RS 0.632.20, Annexe 1C
 [^6]: RS 0.231.151
-[^7]: Une version du champ d’application mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+[^7]: RO 2020 1361; 2021 421. Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: (https://fedlex.admin.ch/fr/Treaty).
 [^8]: RS 231.1
