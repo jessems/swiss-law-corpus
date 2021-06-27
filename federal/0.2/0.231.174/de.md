@@ -4,14 +4,14 @@ sr: "0.231.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/263"
 title: "Vertrag von Peking vom 24. Juni 2012 über den Schutz von audiovisuellen Darbietungen (mit Erkl.)"
 lang: "de"
-version: "2020-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20200511/de/xml/fedlex-data-admin-ch-eli-cc-2020-263-20200511-de-xml-1.xml"
+version: "2021-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/263/20210628/de/xml/fedlex-data-admin-ch-eli-cc-2020-263-20210628-de-xml-3.xml"
 format: "akn"
 ---
 
 0.231.174
 
-AS **2020** 1361
+AS **2020** 1361; BBl **2018** 591
 
 Übersetzung
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2020
 
 In Kraft getreten für die Schweiz am 11. Mai 2020
 
-(Stand am 11. Mai 2020)
+(Stand am 28. Juni 2021)
 
 Die Vertragsparteien,
 
@@ -291,18 +291,21 @@ Zu Art. 16
 
 Die vereinbarte Erklärung zu Artikel 12 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) des WIPO-Urheberrechtsvertrags (WCT) gilt *mut**a**tis mutandis* auch für Artikel 16 (Pflichten in Bezug auf Informationen für die Wahrnehmung der Rechte) dieses Vertrags.
 
-Geltungsbereich am 15. April 2020
+Geltungsbereich am 28. Juni 2021
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 25. Juli | 2017 B | 28. April | 2020 |
+| Armenien | 17. Dezember | 2020 B | 17. März | 2021 |
 | Belize | 9. November | 2018 B | 28. April | 2020 |
 | Botsuana | 20. November | 2013 | 28. April | 2020 |
 | Burkina Faso | 31. Juli | 2017 | 28. April | 2020 |
 | Chile | 22. Juni | 2015 | 28. April | 2020 |
 | China* | 9. Juli | 2014 | 28. April | 2020 |
 | Cook-Inseln | 19. März | 2019 B | 28. April | 2020 |
+| Costa Rica | 13. November | 2020 | 13. Februar | 2021 |
 | Dominikanische Republik | 5. Juni | 2018 B | 28. April | 2020 |
+| Ecuador | 3. Mai | 2021 B | 3. August | 2021 |
 | El Salvador | 10. Oktober | 2016 | 28. April | 2020 |
 | Gabun | 21. September | 2016 B | 28. April | 2020 |
 | Indonesien | 28. Januar | 2020 | 28. April | 2020 |
@@ -310,22 +313,30 @@ Geltungsbereich am 15. April 2020
 | Kambodscha | 27. März | 2019 B | 28. April | 2020 |
 | Katar | 3. Juli | 2015 | 28. April | 2020 |
 | Kenia | 12. September | 2019 | 28. April | 2020 |
+| Kiribati | 22. März | 2021 B | 22. Juni | 2021 |
+| Komoren | 25. Januar | 2021 B | 25. April | 2021 |
+| Korea (Nord-) | 22. April | 2020 B | 22. Juli | 2020 |
 | Korea (Süd-) | 19. Februar | 2016 | 28. April | 2020 |
 | Mali | 23. Oktober | 2018 | 28. April | 2020 |
 | Marshallinseln | 8. Februar | 2019 B | 28. April | 2020 |
 | Moldau | 4. September | 2015 | 28. April | 2020 |
 | Nigeria | 4. Oktober | 2017 B | 28. April | 2020 |
 | Peru* | 27. September | 2018 | 28. April | 2020 |
+| Philippinen | 28. April | 2021 B | 28. Juli | 2021 |
 | Russland | 19. Oktober | 2015 B | 28. April | 2020 |
 | Samoa* | 9. Mai | 2017 B | 28. April | 2020 |
+| São Tomé und Príncipe | 15. Oktober | 2020 | 15. Januar | 2021 |
 | Schweiz* | 11. Februar | 2020 | 11. Mai | 2020 |
 | Simbabwe | 12. September | 2019 | 28. April | 2020 |
 | Slowakei* | 22. Mai | 2014 B | 28. April | 2020 |
 | St. Vincent und die Grenadinen | 5. September | 2016 B | 28. April | 2020 |
 | Syrien | 18. März | 2013 | 28. April | 2020 |
+| Togo | 20. Januar | 2021 | 20. April | 2021 |
 | Trinidad und Tobago | 4. Oktober | 2019 B | 28. April | 2020 |
 | Tunesien | 21. Juli | 2016 | 28. April | 2020 |
+| Vanuatu | 6. Mai | 2020 B | 6. August | 2020 |
 | Vereinigte Arabische Emirate | 15. Oktober | 2014 B | 28. April | 2020 |
+| Zentralafrikanische Republik | 19. August | 2020 | 19. November | 2020 |
 
 - * Vorbehalte und Erklärungen.
 - Die Vorbehalte und Erklärungen, mit Ausnahme diejenigen der Schweiz, werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/ > Français > Savoirs > Traités administrés par l’OMPI eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
@@ -338,7 +349,7 @@ Erklärung zu Art. 11 Abs. 1:
 
 Die Schweiz gewährt für die Sendung, die Weitersendung oder den öffentlichen Empfang einer audiovisuellen Festlegung, welche von einer im Handel erhältlichen audiovisuellen Festlegung ausgeht, anstelle eines ausschliesslichen Rechts nach Artikel 11 Absatz 1 einen Vergütungsanspruch nach Artikel 35 des Urheberrechtsgesetzes vom 9. Oktober 1992[^7], welcher der Kollektivverwertung und dem Grundsatz der Gegenseitigkeit unterstellt ist.
 
-[^1]: AS 2020 1359; BBl 2018 591
+[^1]: AS 2020 1359
 [^2]: SR 0.230
 [^3]: SR 0.231.171.1
 [^4]: SR 0.231.171
