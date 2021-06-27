@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 915.110"
 title: "Reglement über die Unterstützung von Riehener Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20915.110/versions/5244/show_as_json"
+version: "2021-06-28"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20915.110/versions/5283/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33457"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Unterstützung von Riehener Unternehmen im Zusammenhang mit 
 
 (Covid-19-Härtefallreglement)
 
-Vom 13. April 2021 (Stand 1. Mai 2021)
+Vom 13. April 2021 (Stand 28. Juni 2021)
 
 Der Gemeinderat Riehen
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Zweck
 
-<sup>1</sup> Aufgrund der schwierigen wirtschaftlichen Situation für Unternehmen wegen der COVID-19-Pandemie soll über Härtefallbeiträge sowie die Einrichtung einer Anlaufstelle eine rasche Hilfe ermöglicht werden.
+<sup>1</sup> Aufgrund der schwierigen wirtschaftlichen Situation für Unternehmen wegen der COVID-19-Pandemie soll über Mietzins- und Härtefallbeiträge sowie die Einrichtung einer Anlaufstelle eine rasche Hilfe ermöglicht werden. \*
 
 ###### § 2 COVID-19-Anlaufstelle für Unternehmen
 
@@ -43,11 +43,40 @@ beschliesst:
 
 <sup>3</sup> Die Gewährung von Beiträgen kann abgelehnt werden, falls die Existenz des Unternehmens oder des selbständig Erwerbenden mit grösster Wahrscheinlichkeit mit dem Härtefallbeitrag nicht gesichert werden kann oder noch unausgeschöpfte Unterstützungsmöglichkeiten von Bund und Kanton bestehen.
 
+###### § 3a \* Mietzinsbeiträge
+
+<sup>1</sup> Vermieterinnen und Vermieter von Geschäftsliegenschaften in der Gemeinde Riehen erhalten einen Mietzinsbeitrag, wenn sie keinen Anspruch auf eine Mietzinsunterstützung gemäss dringlichem Grossratsbeschluss zur Ausrichtung von weiteren Beiträgen an Vermieterinnen und Vermietern von Geschäftsräumlichkeiten zur Unterstützung für baselstädtische Unternehmen im Zusammenhang mit der Covid-19-Pandemie (COVID-19-GRB-Mietzinsunterstützung II) vom 3. Februar 2021 haben, da
+
+- a) sie Partei eines Mietverhältnisses zwischen sich nahestehenden Personen sind oder
+- b) ihre Mieterschaft nur indirekt durch behördliche COVID-19-Pademiemassnahmen betroffen ist.
+
+<sup>2</sup> Eine nach diesem Reglement massgebliche Betroffenheit durch behördliche COVID-19-Pandemiemassnahmen liegt vor, wenn die Mieterschaft in der Zeit, für welche Mietzinsbeiträge beantragt werden, verglichen mit der entsprechenden Periode im 2019 eine Umsatzeinbusse von mindestens einem Drittel erlitten hat. Ist die Umsatzeinbusse geringer, so besteht kein Anspruch auf Mietzinsbeiträge.
+
+<sup>3</sup> Die weiteren Voraussetzungen für die Ausrichtung der Mietzinsbeiträge und deren Höhe richten sich sinngemäss nach den Ziff. 1, 4, 5 und 10 des COVID-19-GRB-Mietzinsunterstützung II.
+
+###### § 3b \* Einreichung des Gesuchs
+
+<sup>1</sup> Die Vermieterinnen und Vermieter reichen das Gesuch zusammen mit dem geltenden Mietvertrag, einer von beiden Mietparteien unterzeichneten Einigung über die Mietzinsreduktion sowie einer Bestätigung der Mieterschaft über die Umsatzeinbusse bei der Gemeindeverwaltung ein.
+
+<sup>2</sup> Die Mieterschaft hat ausserdem zu bestätigen, dass sie alles unternimmt, um Kündigungen oder Schlechterstellungen von Arbeitnehmenden zu verhindern.
+
+<sup>3</sup> Mit Einreichung des Gesuchs ermächtigen die Mietparteien die Gemeindeverwaltung, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung der Daten.
+
+<sup>4</sup> Das Gesuch ist bis zum 31. Oktober 2021 einzureichen.
+
+###### § 3c \* Prüfung des Gesuchs
+
+<sup>1</sup> Über ordnungsgemäss und vollständig eingereichte Gesuche entscheidet der Gemeinderat abschliessend.
+
+###### § 3d \* Unrechtmässig bezogene Beiträge
+
+<sup>1</sup> Beiträge, die auf der Grundlage falscher Angaben zugesprochen wurden, können zurückgefordert werden.
+
 ###### § 4 Finanzierung und Höhe der Beiträge
 
-<sup>1</sup> Für die Gewährung von Härtefallbeiträgen wird ein Betrag von CHF 200'000 bereitgestellt.
+<sup>1</sup> Für die Gewährung von Mietzins- und Härtefallbeiträgen wird ein Betrag von CHF 200'000 bereitgestellt. \*
 
-<sup>2</sup> Im Einzelfall werden Beiträge von maximal CHF 20'000 ausgerichtet.
+<sup>2</sup> Die Härtefallbeiträge sind auf maximal CHF 20'000 pro Einzelfall limitiert. \*
 
 *Schlussbestimmung*
 
@@ -60,9 +89,23 @@ KB 28.04.2021
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 13.04.2021 | 01.05.2021 | Erlass | Erstfassung | KB 28.04.2021 |
+| 15.06.2021 | 28.06.2021 | § 1 Abs. 1 | geändert | KB 23.06.2021 |
+| 15.06.2021 | 28.06.2021 | § 3a | eingefügt | KB 23.06.2021 |
+| 15.06.2021 | 28.06.2021 | § 3b | eingefügt | KB 23.06.2021 |
+| 15.06.2021 | 28.06.2021 | § 3c | eingefügt | KB 23.06.2021 |
+| 15.06.2021 | 28.06.2021 | § 3d | eingefügt | KB 23.06.2021 |
+| 15.06.2021 | 28.06.2021 | § 4 Abs. 1 | geändert | KB 23.06.2021 |
+| 15.06.2021 | 28.06.2021 | § 4 Abs. 2 | geändert | KB 23.06.2021 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 13.04.2021 | 01.05.2021 | Erstfassung | KB 28.04.2021 |
+| § 1 Abs. 1 | 15.06.2021 | 28.06.2021 | geändert | KB 23.06.2021 |
+| § 3a | 15.06.2021 | 28.06.2021 | eingefügt | KB 23.06.2021 |
+| § 3b | 15.06.2021 | 28.06.2021 | eingefügt | KB 23.06.2021 |
+| § 3c | 15.06.2021 | 28.06.2021 | eingefügt | KB 23.06.2021 |
+| § 3d | 15.06.2021 | 28.06.2021 | eingefügt | KB 23.06.2021 |
+| § 4 Abs. 1 | 15.06.2021 | 28.06.2021 | geändert | KB 23.06.2021 |
+| § 4 Abs. 2 | 15.06.2021 | 28.06.2021 | geändert | KB 23.06.2021 |
