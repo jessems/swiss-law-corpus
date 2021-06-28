@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinance 3 of 19 June 2020 on Measures to Combat the Coronavirus (COVID-19) (COVID-19 Ordinance 3)"
 lang: "en"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210626/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210626-en-xml-1.xml"
+version: "2021-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210629/en/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210629-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Ordinance 3<br>on Measures to Combat the <br>Coronavirus (COVID-19)
 
 (COVID-19 Ordinance 3)
 
-of 19 June 2020 (Status as of 26 June 2021
+of 19 June 2020 (Status as of 29 June 2021)
 
 The Swiss Federal Council,
 
@@ -486,7 +486,7 @@ The following persons are not regarded as being at high risk:
 
 <sup>12</sup> The FDHA shall continually update Annex 7 based on the state of science.[^84]
 
-<sup>13</sup> For the general protection of employees, Article 10 of the COVID-19 Special Situation Ordinance of 19 June 2020[^85] applies.
+<sup>13</sup> For the general protection of employees, Article 25 of the COVID-19 Special Situation Ordinance of 23 June 2021[^85] applies.
 
 # Chapter 5 Final Provisions
 
@@ -1150,7 +1150,8 @@ Annex 6
 ### 3.3 Sars-CoV-2 self-tests
 
 - 3.3.1 The Confederation shall pay the costs of a maximum of five Sars-CoV-2 self-tests per person within any period of 30 days, provided they are supplied by pharmacies.
-- 3.3.2
+- 3.3.2 ...
+- 3.3.3
   The following persons are not entitled to have the costs of Sars-CoV-2 self-tests covered:
   - a. persons who have been vaccinated as defined in Annex 2 number 1.1 of the COVID-19 Special Situation Ordinance of 23 June 2021[^103], provided the final dose of the vaccine was administered less than 365 days prior to the test; in the case of the Janssen vaccine, the period is 365 days from the 22 day after the vaccine is administered in full;
   - b. persons who have been infected with Sars-CoV-2 and who have recovered, for 6 months from the 11th day after confirmation of the infection.

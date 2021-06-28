@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210626/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210626-de-xml-1.xml"
+version: "2021-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210629/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210629-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
 
 (Covid-19-Verordnung 3)
 
-vom 19. Juni 2020 (Stand am 26. Juni 2021)
+vom 19. Juni 2020 (Stand am 29. Juni 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1097,7 +1097,8 @@ Anhang 6
 ### 3.3 Sars-CoV-2-Selbsttests
 
 - 3.3.1 Der Bund übernimmt die Kosten von maximal fünf Sars-CoV-2-Selbsttests pro Person innerhalb von 30 Tagen, sofern sie durch Apotheken abgegeben werden.
-- 3.3.2
+- 3.3.2 ...
+- 3.3.3
   Folgende Personen haben keinen Anspruch auf die Kostenübernahme von Sars-CoV-2-Selbsttests:
   - a. Geimpfte Personen im Sinne von Anhang 2 Ziffer 1.1 der Covid-19-Verordnung besondere Lage vom 23. Juni 2021[^104], sofern die Impfung weniger als 365 Tage ab Verabreichung der letzten Dosis zurückliegt; beim Impfstoff von Janssen beträgt die Dauer 365 Tage ab dem 22. Tag nach erfolgter Impfung;
   - b. Personen, die sich mit Sars-CoV-2 angesteckt haben und als genesen gelten, während 6 Monaten ab dem 11. Tag nach der Bestätigung der Ansteckung.
