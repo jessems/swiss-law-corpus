@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2021-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210626/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210626-fr-xml-1.xml"
+version: "2021-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210629/fr/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210629-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance 3<br>sur les mesures destinées à lutter contre le coronavirus<br>(C
 
 (Ordonnance 3 COVID-19)
 
-du 19 juin 2020 (Etat le 26 juin 2021)
+du 19 juin 2020 (Etat le 29 juin 2021)
 
 Le Conseil fédéral suisse,
 
@@ -1149,7 +1149,8 @@ Annexe 6
 ### 3.3 Autotests SARS-CoV-2
 
 - 3.3.1 La Confédération prend en charge les coûts pour 5 autotests SARS-CoV-2 au maximum par personne sur 30 jours, à condition qu’ils aient été remis par une pharmacie.
-- 3.3.2
+- 3.3.2 ...
+- 3.3.3
   Les personnes suivantes n’ont pas droit à la prise en charge des coûts des autotests SARS-CoV-2:
   - a. les personnes vaccinées selon l’annexe 2, ch. 1.1, de l’ordonnance COVID-19 du 23 juin 2021 situation particulière[^104], pour autant que la vaccination remonte à moins de 365 jours à compter de l’administration de la deuxième dose; pour le vaccin Janssen, la durée est de 365 jours à compter du 22<sup>e</sup> jour suivant la vaccination;
   - b. les personnes qui ont contracté le SARS-CoV-2 et qui sont considérées comme guéries, durant 6 mois à compter du 11<sup>e</sup> jour suivant la confirmation de l’infection.
