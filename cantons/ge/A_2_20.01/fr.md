@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2021-06-16"
-source: "https://www.lexfind.ch/tolv/206855/fr"
+version: "2021-06-30"
+source: "https://www.lexfind.ch/tolv/207410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Texte en vigueur
-Dernières modifications au 16 juin 2021
+Dernières modifications au 30 juin 2021
 
 Règlement sur les commissions
 officielles
@@ -64,14 +64,15 @@ j) la commission de formation professionnelle nature et environnement;
 k) la commission de formation professionnelle santé et social;
 l) la commission de formation professionnelle technique;
 m) la commission d'examen pour l'obtention du brevet professionnel de clerc;
-n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité. (59)
+n) la commission de l’enfance, de la jeunesse et du soutien à la parentalité; (59)
+o) la commission pluridisciplinaire de recommandation sur les mesures de pédagogie spécialisée. (60)
 Art. 4(49) Département de la sécurité, de la population et de la santé(58)
 Dépendent du département de la sécurité, de la population et de la santé :(58)
 a) le conseil consultatif de sécurité;
-b) la commission consultative de sécurité municipale;
 silgeneve, 1
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+b) la commission consultative de sécurité municipale;
 c) la commission d'évaluation de la dangerosité;
 d) la commission de la protection de la population;
 e) la commission cantonale de tir;
@@ -92,13 +93,13 @@ r) la commission de taxation des agents d'affaires;
 s) la commission de taxation des agents intermédiaires;
 t) la commission de surveillance des agents en fonds de commerce;
 u) la commission consultative en matière de planification hospitalière; (58)
-v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée;(58)
+v) la commission consultative des transports sanitaires urgents et de l’aide sanitaire associée; (58)
 w) la commission de coordination du réseau de soins;(58)
 x) la commission consultative en matière d'addictions;(58)
 y) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(58)
-z) la commission consultative chargée d’évaluer les formations des psychologues; (58)
-aa) la commission de surveillance des professions de la santé et des droits des patients;(58)
+z) la commission consultative chargée d’évaluer les formations des psychologues;(58)
+aa) la commission de surveillance des professions de la santé et des droits des patients; (58)
 bb) la commission chargée de statuer sur les demandes de levée du secret professionnel; (58)
 cc) la commission de surveillance en matière d’assistance au suicide;(58)
 dd) la commission cantonale d’éthique de la recherche;(58)
@@ -132,10 +133,10 @@ p) la commission consultative de l'usine d'incinération des ordures ménagères
 q) la commission cantonale de protection contre le bruit;
 r) la commission de suivi des projets d'assainissement du bruit des routes;
 s) la commission consultative pour la gestion du Rhône et de l’Arve;
-t) la commission des ports;
 silgeneve, 2
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+t) la commission des ports;
 u) la commission de la pêche;
 v) la commission foncière agricole;
 w) la commission d'affermage agricole;
@@ -195,15 +196,15 @@ informations requises par la loi. Un curriculum vitae doit permettre à l’auto
 candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
 3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
 défaut, la candidature est radiée.
-4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
-issues des milieux professionnels ou associatifs, l’entité concernée propose son ou ses représentants au sein
-de la commission.
+
 silgeneve, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-5 Lorsque
+4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
 
-le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes,
+issues des milieux professionnels ou associatifs, l’entité concernée propose son ou ses représentants au sein
+de la commission.
+5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes,
 l’expérience et les compétences déterminent le choix de l’autorité compétente.
 Art. 10
 Procédure lors du choix de membres par le Grand Conseil
@@ -260,12 +261,13 @@ fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des
 pièces nécessaires.
 Art. 18A(52) Recours à la vidéoconférence
-1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
-consentent ou que de justes motifs le commandent, notamment en cas d’urgence ou d’épidémie.
-2 Le président apprécie l’existence de justes motifs.
 silgeneve, 4
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
+
+consentent ou que de justes motifs le commandent, notamment en cas d’urgence ou d’épidémie.
+2 Le président apprécie l’existence de justes motifs.
 Art. 19
 Suppléance
 1 En cas d’absence prévue d’un titulaire, lorsque la loi ou le règlement prévoit la désignation de membres
@@ -324,12 +326,13 @@ b) chambre des architectes et des ingénieurs;(36)
 c) commission de surveillance des professions de la santé et des droits des patients. (36)
 4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
-5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
-de la santé et des droits des patients sont rémunérés à raison de 85 francs par heure.(16)
-6 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétairejuriste en application de l’article 2, alinéa 2, du règlement d’exécution de la loi d’application de la loi fédérale
 silgeneve, 5
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+5 En dérogation à l'alinéa 2, les membres et les suppléants de la commission de surveillance des professions
+
+de la santé et des droits des patients sont rémunérés à raison de 85 francs par heure.(16)
+6 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétairejuriste en application de l’article 2, alinéa 2, du règlement d’exécution de la loi d’application de la loi fédérale
 sur le droit foncier rural, du 26 janvier 1994, est rémunéré pour les travaux extraordinaires effectués, tels que
 rédaction d’un jugement, d’une décision, d’un arrêt ou d’un projet d’arrêté, à raison de 150 francs par heure.(16)
 7 En dérogation aux alinéas 1 et 2, les membres de la commission cantonale pour les expériences sur les
@@ -345,7 +348,7 @@ sont rémunérés à raison de 200 francs par heure.(25)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
 12 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée. (45)
+commission au secrétariat général du département auquel la commission est rattachée.(45)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -387,16 +390,14 @@ de l’institution ou dépasse 100 000 francs.
 Chapitre V
 
 Information du public
+silgeneve, 6
 
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 Art. 31
 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés
 de nomination des membres des commissions officielles.
-silgeneve, 6
-
-rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports
-
 annuels d’activité des commissions, dans les 4 semaines qui suivent leur réception.
 Art. 32
 Chancellerie d’Etat et départements
@@ -455,9 +456,6 @@ a. : 4/x, 4/y, 4/z, 4/aa
 a. : 6/a, 6/b, 6/c, 6/d, 6/j
 13. n. : 5/k
 14. a. : 3/h
-15. n. : 8/u; a. : 7/j
-16. n. : 8/v, 24/3d, (d. : 24/5-7 >> 24/6-8)
-24/5
 
 Date
 d'adoption
@@ -501,16 +499,15 @@ vigueur
 
 21.08.2012
 14.11.2012
-12.12.2012
-12.12.2012
 
 29.08.2012
-01.01.2013
-19.12.2012
 01.01.2013
 silgeneve, 7
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+15. n. : 8/u; a. : 7/j
+16. n. : 8/v, 24/3d, (d. : 24/5-7 >> 24/6-8)
+24/5
 17. n. : 3/aa, 3/bb
 18. n. : 4/kk
 19. n. : 8/w
@@ -562,6 +559,13 @@ n.t. : 4 (note), 4 phr. 1, 7 (note), 7 phr. 1;
 a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 4/cc (d. : 4/dd-rr >> 4/u-ii)
 59. n. : 3/n
+60. n. : 3/o
+
+12.12.2012
+12.12.2012
+
+19.12.2012
+01.01.2013
 
 20.03.2013
 26.06.2013
@@ -660,7 +664,12 @@ a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 30.04.2021
 
 09.06.2021
+23.06.2021
 
 16.06.2021
-
+30.06.2021
 silgeneve, 8
+
+rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+
+silgeneve, 9
