@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Beschluss Nr. 2/2019 vom 13. Dezember 2019 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz zu den Übergangsmassnahmen zur Aufrechterhaltung eines reibungslosen Eisenbahnverkehrs zwischen der Schweiz und der Europäischen Union"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210101-de-xml-1.xml"
+version: "2021-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210630/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210630-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Angenommen am 13. Dezember 2019
 
 In Kraft getreten für die Schweiz am 13. Dezember 2019
 
-(Stand am 1. Januar 2021)
+(Stand am 30. Juni 2021)
 
 Originaltext
 
@@ -129,15 +129,15 @@ Die Kommission veröffentlicht die Liste der notifizierten schweizerischen Stell
 
 <sup>2.</sup> Die Schweiz notifiziert der Agentur die in Absatz 1 genannten nationalen Vorschriften zwecks Veröffentlichung über das IT-System nach Artikel 27 der Verordnung (EU) 2016/796.
 
-<sup>3.</sup> Anhang 1 des Abkommens führt die nationalen Vorschriften und Sonderfälle auf, die möglicherweise nicht mit dem Recht der Europäischen Union vereinbar sind. Ist die Vereinbarkeit mit dem Unionsrecht bis zum 30. Juni 2021 nicht hergestellt, dürfen diese nationalen Vorschriften und Sonderfälle nicht mehr angewandt werden, es sei denn, der Gemeinsame Ausschuss beschliesst etwas anderes.
+<sup>3.</sup> Anhang 1 des Abkommens führt die nationalen Vorschriften und Sonderfälle auf, die möglicherweise nicht mit dem Recht der Europäischen Union vereinbar sind. Ist die Vereinbarkeit mit dem Unionsrecht bis zum 31. Dezember 2021 nicht hergestellt, dürfen diese nationalen Vorschriften und Sonderfälle nicht mehr angewandt werden, es sei denn, der Gemischte Ausschuss beschliesst etwas anderes.[^11]
 
 ###### Art. 7
 
-<sup>1.</sup> Der Beschluss Nr. 1/2013[^11] des Gemischten Ausschusses wird mit Wirkung ab dem Inkrafttreten dieses Beschlusses aufgehoben.
+<sup>1.</sup> Der Beschluss Nr. 1/2013[^12] des Gemischten Ausschusses wird mit Wirkung ab dem Inkrafttreten dieses Beschlusses aufgehoben.
 
 <sup>2.</sup> Artikel 2 Absatz 1 und Artikel 3 Absatz 1 des Beschlusses Nr. 1/2013 des Gemischten Ausschusses gelten für diejenigen Mitgliedstaaten, die die Agentur und die Kommission nach Artikel 57 Absatz 2 der Richtlinie (EU) 2016/797 oder nach Artikel 33 Absatz 2 der Richtlinie (EU) 2016/798 notifiziert haben, weiterhin bis zum 16. Juni 2020.
 
-2*a*. Artikel 2 Absatz 1 und/oder Artikel 3 Absatz 1 des Beschlusses Nr. 1/2013 des Gemischten Ausschusses gelten für diejenigen Mitgliedstaaten, die die Agentur und die Kommission nach Artikel 57 Absatz 2*a* der Richtlinie (EU) 2016/797 oder nach Artikel 33 Absatz 2*a* der Richtlinie (EU) 2016/798 notifiziert haben, weiterhin bis zum 31. Oktober 2020.[^12]
+2*a*. Artikel 2 Absatz 1 und/oder Artikel 3 Absatz 1 des Beschlusses Nr. 1/2013 des Gemischten Ausschusses gelten für diejenigen Mitgliedstaaten, die die Agentur und die Kommission nach Artikel 57 Absatz 2*a* der Richtlinie (EU) 2016/797 oder nach Artikel 33 Absatz 2*a* der Richtlinie (EU) 2016/798 notifiziert haben, weiterhin bis zum 31. Oktober 2020.[^13]
 
 <sup>3.</sup> Die nach dem Beschluss Nr. 1/2013 des Gemischten Ausschusses anerkannten EG-Konformitäts- oder Gebrauchstauglichkeitserklärungen, EG-Prüfbescheinigungen und EG-Prüferklärungen werden weiterhin gemäss den Bedingungen, unter denen sie ausgestellt wurden, anerkannt.
 
@@ -147,7 +147,7 @@ Die Kommission veröffentlicht die Liste der notifizierten schweizerischen Stell
 
 Dieser Beschluss tritt am 13. Dezember 2019 in Kraft.
 
-Die Artikel 2, 3, 4 und 5 gelten bis zum 31. Dezember 2021.[^13]
+Die Artikel 2, 3, 4 und 5 gelten bis zum 31. Dezember 2021.[^14]
 
 Brüssel, 13. Dezember 2019
 
@@ -156,7 +156,7 @@ Brüssel, 13. Dezember 2019
 
 Anhang 1
 
-...[^14]
+...[^15]
 
 [^1]: SR 0.740.72
 [^2]: AS 2014 225
@@ -168,7 +168,8 @@ Anhang 1
 [^8]: Durchführungsverordnung (EU) 2018/763 der Kommission vom 9. April 2018 über die praktischen Festlegungen für die Erteilung von einheitlichen Sicherheits-bescheinigungen an Eisenbahnunternehmen gemäss der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 653/2007 der Kommission, ABl. L 129 vom 25.5.2018, S. 49.
 [^9]: Durchführungsverordnung (EU) 2018/545 der Kommission vom 4. April 2018 über die praktischen Modalitäten für die Genehmigung für das Inverkehrbringen von Schienenfahrzeugen und die Genehmigung von Schienenfahrzeugtypen gemäss der Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates, ABl. L 90 vom 6.4.2018, S. 66.
 [^10]: Fassung gemäss Art. 2 des Beschlusses 2/2020 des Gemischten Landverkehrsausschusses vom 11. Dez. 2020, in Kraft für die Schweiz seit 11. Dez. 2020 (AS 2021 14).
-[^11]: [AS 2014 225]
-[^12]: Eingefügt durch Beschluss des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 19. Juni 2020, in Kraft für die Schweiz seit 19. Juni 2020 (AS 2020 2899).
-[^13]: Fassung gemäss Art. 3 des Beschlusses 2/2020 des Gemischten Landverkehrsausschusses vom 11. Dez. 2020, in Kraft für die Schweiz seit 11. Dez. 2020 (AS 2021 14).
-[^14]: Der Inhalt des Anhangs wurde in SR 0.740.72 eingefügt und kann auch unter AS 2020 287 konsultiert werden.
+[^11]: Fassung gemäss Art. 2 des Beschlusses 1/2021 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 30. Juni 2021, in Kraft für die Schweiz seit 30. Juni 2021 (AS 2021 477).
+[^12]: [AS 2014 225]
+[^13]: Eingefügt durch Beschluss des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz vom 19. Juni 2020, in Kraft für die Schweiz seit 19. Juni 2020 (AS 2020 2899).
+[^14]: Fassung gemäss Art. 3 des Beschlusses 2/2020 des Gemischten Landverkehrsausschusses vom 11. Dez. 2020, in Kraft für die Schweiz seit 11. Dez. 2020 (AS 2021 14).
+[^15]: Der Inhalt des Anhangs wurde in SR 0.740.72 eingefügt und kann auch unter AS 2020 287 konsultiert werden.

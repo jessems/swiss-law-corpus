@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Décision n<sup>o</sup> 2/2019 du Comité des transports terrestres Communauté/Suisse du 13 décembre 2019 sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l'Union européenne"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210101-fr-xml-1.xml"
+version: "2021-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210630/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210630-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Adoptée le 13 décembre 2019
 
 Entrée en vigueur pour la Suisse le 13 décembre 2019
 
-(Etat le 1<sup>er</sup> janvier 2021)
+(Etat le 30 juin 2021)
 
 Texte original
 
@@ -129,15 +129,15 @@ La Commission rend publique la liste des organismes notifiés suisses.
 
 <sup>2.</sup> La Suisse notifie les règles nationales visées au par. 1 à l’Agence en vue de leur publication au moyen du système informatique visé à l’art. 27 du règlement (UE) 2016/796.
 
-<sup>3.</sup> L’annexe 1 identifie les règles nationales et cas spécifiques applicables qui sont potentiellement incompatibles avec le droit de l’Union. Si la compatibilité avec le droit de l’Union n’a pas été établie au 30 juin 2021, ces règles nationales et cas spécifiques ne peuvent plus être appliqués sauf si le Comité mixte en décide autrement.
+<sup>3.</sup> L’annexe 1 identifie les règles nationales et cas spécifiques applicables qui sont potentiellement incompatibles avec le droit de l’Union. Si la compatibilité avec le droit de l’Union n’a pas été établie au 31 décembre 2021, ces règles nationales et cas spécifiques ne peuvent plus être appliqués sauf si le Comité mixte en décide autrement.[^11]
 
 ###### Art. 7
 
-<sup>1.</sup> La décision n<sup>o</sup> 1/2013[^11] du Comité mixte est abrogée avec effet à la date d’entrée en vigueur de la présente décision.
+<sup>1.</sup> La décision n<sup>o</sup> 1/2013[^12] du Comité mixte est abrogée avec effet à la date d’entrée en vigueur de la présente décision.
 
 <sup>2.</sup> L’art. 2, par. 1 et l’art. 3, par. 1, de la décision n<sup>o</sup>1/2013 du Comité mixte continuent de s’appliquer jusqu’au 16 juin 2020 en ce qui concerne les États membres qui ont notifié l’Agence et la Commission en vertu de l’art. 57, par. 2, de la directive (UE) 2016/797 ou de l’art. 33, par. 2, de la directive (UE) 2016/798.
 
-2*bis*. L’art. 2, par. 1, et/ou l’art. 3, par. 1, de la décision n<sup>o</sup> 1/2013 du Comité mixte continuent de s’appliquer jusqu’au 31 octobre 2020 en ce qui concerne les États membres qui ont notifié l’Agence et la Commission en vertu de l’art. 57, par. 2*bis*, de la directive (UE) 2016/797 ou de l’art. 33, par. 2*bis*, de la directive (UE) 2016/798.[^12]
+2*bis*. L’art. 2, par. 1, et/ou l’art. 3, par. 1, de la décision n<sup>o</sup> 1/2013 du Comité mixte continuent de s’appliquer jusqu’au 31 octobre 2020 en ce qui concerne les États membres qui ont notifié l’Agence et la Commission en vertu de l’art. 57, par. 2*bis*, de la directive (UE) 2016/797 ou de l’art. 33, par. 2*bis*, de la directive (UE) 2016/798.[^13]
 
 <sup>3.</sup> Les déclarations «CE» de conformité ou d’aptitude à l’emploi, les certificats «CE» de vérification et les déclarations «CE» de vérification reconnus conformément à la décision n<sup>o</sup> 1/2013 du Comité mixte restent reconnus conformément aux conditions dans lesquelles ils ont été délivrés.
 
@@ -147,7 +147,7 @@ La Commission rend publique la liste des organismes notifiés suisses.
 
 La présente décision entre en vigueur le jour de son adoption.
 
-Les art. 2, 3, 4 et 5 s’appliquent jusqu’au 31 décembre 2021.[^13]
+Les art. 2, 3, 4 et 5 s’appliquent jusqu’au 31 décembre 2021.[^14]
 
 Fait à Bruxelles, le 13 décembre 2019.
 
@@ -156,7 +156,7 @@ Fait à Bruxelles, le 13 décembre 2019.
 
 Annexe 1
 
-... [^14]
+... [^15]
 
 [^1]: RS 0.740.72
 [^2]: Décision no 1/2013 du Comité des transports terrestres Communauté/Suisse du 6 décembre 2013 modifiant l’annexe 1 de l’accord entre la Communauté européenne et la Confédération suisse sur le transport de marchandises et de voyageurs par rail et par route (RO 2014 225).
@@ -168,7 +168,8 @@ Annexe 1
 [^8]: Règlement d’exécution (UE) 2018/763 de la Commission du 9 avril 2018 établissant les modalités pratiques de la délivrance des certificats de sécurité uniques aux entreprises ferroviaires en application de la directive (UE) 2016/798 du Parlement européen et du Conseil, et abrogeant le règlement (CE) no 653/2007 de la Commission (JO L 129 du 25.5.2018, p. 49).
 [^9]: Règlement d’exécution (UE) 2018/545 de la Commission du 4 avril 2018 établissant les modalités pratiques du processus d’autorisation des véhicules ferroviaires et d’autorisation par type de véhicule ferroviaire conformément à la directive (UE) 2016/797 du Parlement européen et du Conseil (JO L 90 du 6.4.2018, p. 66).
 [^10]: Nouvelle teneur selon l’art. 2 de la D no 2/2020 du Comité sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l’Union européenne du 11 déc. 2020, en vigueur pour la Suisse depuis le 11 déc. 2020 (RO 2021 14).
-[^11]: [RO 2014 225]
-[^12]: Introduit par la D du Comité des transports terrestres Communauté/Suisse du 19 juin 2020, en vigueur pour la Suisse depuis le 19 juin 2020 (RO 2020 2899).
-[^13]: Nouvelle teneur selon l’art. 3 de la D no 2/2020 du Comité sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l’Union européenne du 11 déc. 2020, en vigueur pour la Suisse depuis le 11 déc. 2020 (RO 2021 14).
-[^14]: Le contenu de l’annexe a été inséré dans le RS 0.740.72 et peut également être consulté dans le RO 2020 287.
+[^11]: Nouvelle teneur selon l’art. 2 de la D no 1/2021 du Comité des transports terrestres Communauté/Suisse du 30 juin 2021, en vigueur pour la Suisse depuis le 30 juin 2021 (RO 2021 477).
+[^12]: [RO 2014 225]
+[^13]: Introduit par la D du Comité des transports terrestres Communauté/Suisse du 19 juin 2020, en vigueur pour la Suisse depuis le 19 juin 2020 (RO 2020 2899).
+[^14]: Nouvelle teneur selon l’art. 3 de la D no 2/2020 du Comité sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l’Union européenne du 11 déc. 2020, en vigueur pour la Suisse depuis le 11 déc. 2020 (RO 2021 14).
+[^15]: Le contenu de l’annexe a été inséré dans le RS 0.740.72 et peut également être consulté dans le RO 2020 287.
