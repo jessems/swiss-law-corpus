@@ -3,16 +3,17 @@ jurisdiction: "GE"
 number: "J 6 26.04"
 title: "Règlement fixant la participation financière des père et mère aux frais de placement, ainsi qu’aux mesures de soutien et de protection du mineur"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/201652/fr"
+version: "2021-06-30"
+source: "https://www.lexfind.ch/tolv/218745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31776"
 format: "pdf"
 ---
 
 rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
 
-Texte en vigueur
-Refonte
+Source SILGENEVE PUBLIC
+
+Dernières modifications au 30 juin 2021
 
 Règlement fixant la participation
 financière des père et mère aux
@@ -44,16 +45,17 @@ Chapitre I
 
 Dispositions générales
 
-Art. 1
+Art. 1(1)
 Principe
-Les frais de placement résidentiel, ainsi que les repas en structure d'enseignement spécialisé de jour et les
-autres frais mentionnés par le présent règlement, sont à la charge de l'Etat, dans la mesure où ils ne sont pas
-couverts par la participation financière des père et mère.
+Les frais de placement résidentiel, ainsi que les repas en structures d’enseignement spécialisé ou à caractère
+résidentiel et les autres frais mentionnés par le présent règlement, sont à la charge de l’Etat, dans la mesure
+où ils ne sont pas couverts par la participation financière des père et mère.
 Art. 2
 But
 Le présent règlement a pour but de fixer :
 a) la participation financière des père et mère lors de placements résidentiels;
-b) la contribution des père et mère aux repas en structure d'enseignement spécialisé de jour;
+b) la contribution des père et mère aux repas en structures d’enseignement spécialisé ou à caractère
+résidentiel;(1)
 c) la participation financière des père et mère aux autres frais mentionnés par le présent règlement;
 d) les règles en matière de participations financières.
 Art. 3
@@ -66,15 +68,15 @@ le présent règlement. Si le mineur dispose d’un revenu régulier de par son 
 astreint à y participer dans une juste proportion.
 3 Le service de protection des mineurs est compétent pour les aides financières apportées aux mineurs qui font
 l'objet d'une mesure de protection ou d'une décision de placement ordonné par le pouvoir judiciaire.
+Source SILGENEVE PUBLIC, 1
+
+rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
 4 En cas de placement extra-cantonal, lorsque le for est déplacé dans un autre canton mais que le canton de
+
 Genève reste compétent pour la prise en charge du placement et des frais y relatifs, le service de protection
 des mineurs continue à assurer le financement de manière subsidiaire à la participation financière des père et
 mère.
-silgeneve, 1
-
-rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
 5 La décision fixant le montant de cette participation financière vaut titre de mainlevée définitive au sens de
-
 l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 6 La part du financement du placement non couvert par la participation financière des père et mère, cas échéant
 par le mineur, est à la charge de l'Etat.
@@ -102,8 +104,8 @@ c) auprès de parents nourriciers au sens de l'ordonnance fédérale sur le plac
 d) dans une structure à caractère résidentiel au sens de l’article 33, alinéa 1, lettre c, de la loi sur l'instruction
 publique, du 17 septembre 2015;
 e) lors d'une hospitalisation dite sociale au sein des Hôpitaux universitaires de Genève;
-f) dans une structure de jour ou à caractère résidentiel de l'office médico-pédagogique offrant des prestations
-pédago-thérapeutiques.
+f) dans une structure d’enseignement spécialisé, une structure thérapeutique à caractère résidentiel ou un
+centre thérapeutique de jour de l’office médico-pédagogique.(1)
 Art. 5
 Montant de la participation financière
 1 Lors de placements résidentiels au sens de l'article 4, la participation financière aux frais de placement et
@@ -117,18 +119,19 @@ concurrence des frais effectifs. Une directive fixe ces frais et leur montant.
 présent règlement, au mois de novembre pour le 1er janvier de l'année qui suit, en fonction de l'indice genevois
 des prix à la consommation du mois de septembre de l'année en cours.
 
-Section 2
+Section 2(1)
 
-Structure d'enseignement spécialisé de jour
+Structures d’enseignement spécialisé
 
 Art. 6
 Repas
-1 Lorsqu'un élève est accueilli dans une structure d'enseignement spécialisé de jour (excepté les classes
-intégrées au sein des établissements scolaires ordinaires) au sens de l’article 33, alinéa 1, lettre c, de la loi sur
-l'instruction publique, du 17 septembre 2015, l'office médico-pédagogique facture une participation aux frais de
-repas fixée à 7,50 francs.
-2 Ces frais de repas ne sont pas facturés lorsque l'élève est simultanément en placement résidentiel au sens
-du présent règlement.
+1 Lorsqu’un élève est accueilli dans une structure d’enseignement spécialisé (à l’exception des classes
+intégrées au sein d’un établissement régulier) au sens de l’article 33, alinéa 1, lettres b et c, de la loi sur
+l’instruction publique, du 17 septembre 2015, l’office médico-pédagogique facture une participation aux frais de
+repas fixée à 7,50 francs. Les cas d’application de la loi sur l’accueil à journée continue, du 22 mars 2019,
+demeurent réservés.(1)
+2 Ces frais de repas ne sont pas facturés lorsque l’élève est simultanément en placement résidentiel au sens
+de l’article 4, lettre d, du présent règlement.(1)
 3 Ces frais sont perçus sur la base de la présence effective de l'élève.
 
 Chapitre III
@@ -139,15 +142,17 @@ Art. 7
 Placements résidentiels
 1 Si les père et mère font ménage commun, ils participent ensemble au financement et sont solidairement
 responsables du paiement au sens de l'article 143, alinéa 2, du code des obligations.
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
 2 Lorsque les père et mère ne font pas ménage commun, la participation financière est perçue auprès du dernier
+
 parent qui avait la garde de fait du mineur et qui, le cas échéant, perçoit les contributions d'entretien fixées
 judiciairement, les rentes et les éventuels droits pécuniaires auxquels le mineur a droit.
 3 Lorsque le mineur est sous tutelle, en application de l'article 289, alinéa 2, du code civil suisse, du 10
 décembre 1907, l'office de l'enfance et de la jeunesse ou l'office médico-pédagogique perçoit auprès des père
 et mère les contributions d'entretien fixées judiciairement, les éventuelles rentes ainsi que tout autre droit
-silgeneve, 2
-
-rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
 pécuniaire auxquels le mineur a droit. Ces prestations servent intégralement à payer les frais de placement
 effectifs et autres frais liés à l'enfant.
 Art. 8
@@ -156,13 +161,14 @@ Calcul de la participation financière
 2 Un rabais fondé sur le revenu déterminant unifié est accordé aux père et mère, selon le barème ci-après :
 Niveau de
 revenu
+
+1
+
 Limite du
 revenu familial
 pour 1 enfant*
 Rabais
 *
-
-1
 
 2
 
@@ -189,7 +195,9 @@ Rabais
 
 0%
 
-dès le 2e enfant à charge, ajouter 7 500 francs par enfant au revenu pour déterminer la limite du revenu familial
+e
+
+dès le 2 enfant à charge, ajouter 7 500 francs par enfant au revenu pour déterminer la limite du revenu familial
 
 3 Les limites de revenus sont exprimées en francs, calculées en application de la loi sur le revenu déterminant
 
@@ -232,7 +240,6 @@ financière des père et mère aux
 frais de placement, ainsi qu’aux
 mesures de soutien et de
 protection du mineur
-Modification : néant
 
 Date
 d'adoption
@@ -244,4 +251,15 @@ vigueur
 
 01.01.2021
 
-silgeneve, 3
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 6 26.04: Règlement fixant la participation financière des père et mère aux ...
+Modifications :
+1. n.t. : 1, 2/b, 4/f, section 2 du chap. II, 6/1,
+6/2
+
+23.06.2021
+
+30.06.2021
+
+Source SILGENEVE PUBLIC, 4
