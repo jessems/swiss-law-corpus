@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)"
 lang: "de"
-version: "2021-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210619/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210619-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die gesetzlichen Grundlagen <br>für Verordnungen des Bund
 
 (Covid-19-Gesetz)
 
-vom 25. September 2020 (Stand am 19. Juni 2021)
+vom 25. September 2020 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 

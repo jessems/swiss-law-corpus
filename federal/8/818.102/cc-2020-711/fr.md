@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2021-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210619/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210619-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (Etat le 19 juin 2021)
+du 25 septembre 2020 (Etat le 1<sup>er</sup> juillet 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -90,7 +90,7 @@ La Confédération prend les mesures suivantes, en étroite collaboration avec l
 - d. définir un plan de vaccination garantissant que le plus grand nombre de volontaires possibles puissent se faire vacciner d’ici fin mai 2021 au plus tard;
 - e. permettre d’assouplir, de raccourcir ou d’abolir progressivement l’obligation de quarantaine si des mesures de rechange telles que la vaccination ou les tests réguliers peuvent garantir une réduction comparable de la propagation du virus.[^11]
 
-###### Art. 3a[^12] Personnes vaccinée
+###### Art. 3a[^12] Personnes vaccinées
 
 <sup>1</sup> Les personnes vaccinées contre le COVID-19 au moyen d’un vaccin autorisé dont il est prouvé qu’il prévient la transmission du virus ne sont soumises à aucune quarantaine.
 
