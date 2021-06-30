@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Verordnung vom 26. Juni 2019 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsverordnung, RLV)"
 short: "RLV"
 lang: "de"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20190801/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20190801-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2019-413-20210701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Rohrleitungsanlagen zur Beförderung flüssiger <br>oder ga
 
 (Rohrleitungsverordnung, RLV)
 
-vom 26. Juni 2019 (Stand am 1. August 2019)
+vom 26. Juni 2019 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -279,7 +279,7 @@ Dem Gesuch sind folgende Unterlagen beizulegen:
 
 <sup>1</sup> Das Gesuch um eine Bewilligung für die Inbetriebnahme der Anlage oder einzelner Anlageteile ist von der Unternehmung nach der Erstellung oder der Änderung der Rohrleitungsanlage dem BFE einzureichen.
 
-<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Einsatzpläne nach Artikel 58 RLSV[^6] oder allfällige Änderungen dieser Pläne informiert worden sind.
+<sup>2</sup> Dem Gesuch ist eine Bestätigung beizulegen, wonach die zuständigen Ereignisdienste über die Erstellung oder die Änderung der Rohrleitungsanlage informiert worden sind.[^6]
 
 <sup>3</sup> Das BFE erteilt die Bewilligung, wenn eine generelle Betriebsbewilligung vorliegt, die Voraussetzungen nach Artikel 30 Absatz 2 Buchstaben a und b RLG erfüllt sind und die technische Abnahmeprüfung nach Artikel 22 erfolgreich durchgeführt wurde. Zudem ordnet es die notwendigen Anpassungen des Betriebsreglements nach Artikel 26 an.
 
@@ -316,8 +316,8 @@ Es umfasst insbesondere die folgenden Angaben über den Betrieb der Anlage:
 - b. den Betrieb und die Instandhaltung der Stationen und der verschiedenen Leitungsabschnitte;
 - c. die Pflichtenhefte für die Kontrolle und den Unterhalt von Stationen und Leitungen;
 - d. das Konzept über die Information der betroffenen Grundeigentümer und Grundeigentümerinnen sowie der betroffenen Gemeinden;
-- e. die Organisation zur Behebung von Schäden und die Einsatzpläne;
-- f. das Konzept für die Schadensminimierung;
+- e.[^7] die Organisation zur Behebung von Schäden;
+- f.[^8] ...
 - g. das Vorgehen bei Bauarbeiten Dritter;
 - h. die Liste des Reparaturmaterials.
 
@@ -432,7 +432,7 @@ Strafbar im Sinne von Artikel 45 RLG ist:
 
 ###### Art. 35 Aufhebung eines anderen Erlasses
 
-Die Rohrleitungsverordnung vom 2. Februar 2000[^7] wird aufgehoben.
+Die Rohrleitungsverordnung vom 2. Februar 2000[^9] wird aufgehoben.
 
 ###### Art. 36 Änderung anderer Erlasse
 
@@ -460,13 +460,15 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^8]
+…[^10]
 
 [^1]: SR 746.1
 [^2]: SR 746.12
 [^3]: SR 814.012
 [^4]: SR 746.12
 [^5]: SR 746.12
-[^6]: SR 746.12
-[^7]: [AS 2000 746, 2006 4889 Anhang 2 Ziff. 4, 2008 2745 Anhang Ziff. 4, 2013 749 Ziff. III, 2015 4791 Anhang Ziff. 1]
-[^8]: Die Änderungen können unter AS 2019 2205 konsultiert werden.
+[^6]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^7]: Fassung gemäss Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^8]: Aufgehoben durch Anhang 2 Ziff. 3 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
+[^9]: [AS 2000 746; 2006 4889 Anhang 2 Ziff. 4; 2008 2745 Anhang Ziff. 4; 2013 749 Ziff. III; 2015 4791 Anhang Ziff. 1]
+[^10]: Die Änderungen können unter AS 2019 2205 konsultiert werden.

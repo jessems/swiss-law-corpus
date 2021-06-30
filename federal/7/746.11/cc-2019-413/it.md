@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Ordinanza del 26 giugno 2019 sugli impianti di trasporto in condotta di combustibili o carburanti liquidi o gassosi (Ordinanza sugli impianti di trasporto in condotta, OITC)"
 short: "OITC"
 lang: "it"
-version: "2019-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20190801/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20190801-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2019-413-20210701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli impianti di trasporto in condotta di combustibili o carburant
 
 (Ordinanza sugli impianti di trasporto in condotta, OITC)
 
-del 26 giugno 2019 (Stato 1° agosto 2019)
+del 26 giugno 2019 (Stato 1° luglio 2021) (Stato 1° luglio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -279,7 +279,7 @@ La domanda è corredata dei documenti seguenti:
 
 <sup>1</sup> L’impresa presenta all’UFE la domanda per la messa in esercizio dell’impianto o di singole parti dell’impianto al termine della costruzione o dopo la modifica dell’impianto di trasporto in condotta.
 
-<sup>2</sup> La domanda di autorizzazione deve contenere la conferma dei servizi d’intervento interessati di essere stati informati in merito ai nuovi piani d’intervento secondo l’articolo 58 OSITC[^6] o alla loro modifica.
+<sup>2</sup> La domanda di autorizzazione deve contenere la conferma secondo cui i servizi d’intervento interessati sono stati informati in merito alla costruzione o alla modifica dell’impianto di trasporto in condotta.[^6]
 
 <sup>3</sup> L’UFE rilascia l’autorizzazione in presenza di un’autorizzazione d’esercizio generale, se sono soddisfatte le condizioni di cui all’articolo 30 capoverso 2 lettere a e b LITC e dopo il superamento del collaudo tecnico secondo l’articolo 22. Inoltre ordina i necessari adeguamenti del regolamento d’esercizio secondo l’articolo 26.
 
@@ -316,8 +316,8 @@ Comprende in particolare le seguenti indicazioni sull’esercizio dell’impiant
 - b. l’esercizio e la manutenzione delle stazioni e dei diversi segmenti della condotta;
 - c. gli elenchi degli obblighi per il controllo e la manutenzione di stazioni e condotte;
 - d. il concetto per l’informazione ai proprietari e ai Comuni interessati;
-- e. l’organizzazione delle riparazioni in caso di avarie e piani d’intervento;
-- f. il piano per contenere al minimo i danni;
+- e.[^7] l’organizzazione delle riparazioni in caso di avarie;
+- f.[^8] ...
 - g. le procedure in caso di lavori edili eseguiti da terzi;
 - h. l’elenco dei materiali per le riparazioni.
 
@@ -432,7 +432,7 @@ Sono considerati lavori di costruzione ai sensi dell’articolo 28 LITC:
 
 ###### Art. 35 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 febbraio 2000[^7] sugli impianti di trasporto in condotta è abrogata.
+L’ordinanza del 2 febbraio 2000[^9] sugli impianti di trasporto in condotta è abrogata.
 
 ###### Art. 36 Modifica di altri atti normativi
 
@@ -460,13 +460,15 @@ Allegato
 
 I seguenti atti normativi sono modificati come segue:
 
-...[^8]
+...[^10]
 
 [^1]: RS 746.1
 [^2]: RS 746.12
 [^3]: RS 814.012
 [^4]: RS 746.12
 [^5]: RS 746.12
-[^6]: RS 746.12
-[^7]: [RU 2000 746, 2006 4889 all. 2 n. 4, 2008 2745 all. n. 4, 2013 749 III, 2015 4791 all. n. 1]
-[^8]: Le mod. possono consultate alla RU 2019 2205.
+[^6]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^7]: Nuovo testo giusta l’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, in vigore dal 1° lug. 2021 (RU 2021 348).
+[^8]: Abrogata dall’all. 2 n. 3 dell’O del 4 giu. 2021 sulla sicurezza degli impianti di trasporto in condotta, con effetto dal 1° lug. 2021 (RU 2021 348).
+[^9]: [RU 2000 746, 2006 4889 all. 2 n. 4, 2008 2745 all. n. 4, 2013 749 III, 2015 4791 all. n. 1]
+[^10]: Le mod. possono consultate alla RU 2019 2205.
