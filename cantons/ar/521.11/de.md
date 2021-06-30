@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/521.11/versions/1005/show_as_json"
+version: "2021-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.11/versions/1335/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2095"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Polizeigesetz \*
 
 (Polizeiverordnung, PolV)
 
-vom 10.12.2002 (Stand 01.01.2016)
+vom 10.12.2002 (Stand 01.07.2021)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -95,20 +95,20 @@ verordnet:
 
 <sup>2</sup> Es kann die Polizeiangehörigen zum Besuch von Fort- und Weiterbildungskursen verpflichten und vorübergehend zu anderen Amtsstellen abkommandieren.
 
-<sup>3</sup> Die fachliche Weiterbildung im Anschluss an die Polizeischule und in den Folgejahren erfolgt in enger Zusammenarbeit mit dem Schweizerischen Polizei- Institut, dem Ostschweizer Polizeikonkordat, der Ostschweizer Polizeikommandantenkonferenz sowie weiteren Ausbildungsstätten des In- und Auslandes.
+<sup>3</sup> Die fachliche Weiterbildung im Anschluss an die Polizeiausbildung und in den Folgejahren erfolgt in enger Zusammenarbeit mit dem Schweizerischen Polizei-Institut, dem Ostschweizer Polizeikonkordat, der Ostschweizer Polizeikommandantenkonferenz sowie weiteren Ausbildungsstätten des In- und Auslandes. \*
 
 ###### Art. 11 Rückerstattung der Ausbildungskosten
 
-<sup>1</sup> Polizeiangehörige, die während der Polizeischule oder im Verlauf der ersten fünf Jahre nach Abschluss der Polizeischule freiwillig aus der Kantonspolizei austreten, oder Polizeiangehörige, denen in dieser Zeit fristlos gekündigt wird aus Gründen, die sie zu vertreten haben, haben dem Kanton die Ausbildungskosten zurückzuerstatten. \*
+<sup>1</sup> Polizeiangehörige, die während der Polizeiausbildung oder im Verlauf der ersten vier Jahre nach Abschluss der eidgenössischen Berufsprüfung freiwillig aus der Kantonspolizei austreten, oder Polizeiangehörige, denen in dieser Zeit fristlos gekündigt wird aus Gründen, die sie zu vertreten haben, haben dem Kanton die Ausbildungskosten zurückzuerstatten. \*
 
 <sup>1<sup>bis</sup></sup> Zurückzuerstatten sind: \*
 
-- a) während der Polizeischule
+- a) \* während der Polizeiausbildung
 - b) im ersten Jahr
 - c) im zweiten Jahr
 - d) im dritten Jahr
 - e) im vierten Jahr
-- f) im fünften Jahr
+- f) \* …
 
 <sup>2</sup> Der Regierungsrat kann in begründeten Fällen Ausnahmen von der Rückerstattungspflicht vorsehen.
 
@@ -287,6 +287,7 @@ verordnet:
 - e) \* Polizei-Korporalin / Polizei-Korporal (Kpl)
 - f) \* Polizei-Gefreite (Gfr)
 - g) \* Polizistin / Polizist (Pol)
+- g<sup>bis</sup> \* Polizistin / Polizist in Ausbildung (Pol i A)
 - h) Polizeiaspirantin / Polizeiaspirant
 
 ###### Art. 29 Begriff und Zuständigkeit
@@ -309,8 +310,9 @@ verordnet:
 
 <sup>1</sup> Für Beförderungen sind folgende Dienstjahre eine weitere Voraussetzung:
 
-- a) \* Polizistin / Polizist: Erfolgreicher Abschluss der Polizeischule
-- b) \* Polizei-Gefreite: 4 Jahre nach Abschluss der Polizeischule
+- a) \* Polizistin / Polizist in Ausbildung: Bestehen der Prüfung der Einsatzfähigkeit (PEF)
+- a<sup>bis</sup>) \* Polizistin / Polizist: Erfolgreicher Abschluss der eidgenössischen Berufsprüfung
+- b) \* Polizei-Gefreite: 3 Jahre nach Abschluss der eidgenössischen Berufsprüfung bzw. 4 Jahre nach Bestehen der PEF
 - c) \* Polizei-Korporalin / Polizei-Korporal: 3 Jahre seit der Beförderung zur oder zum Polizei-Gefreiten
 - d) \* Polizei-Wachtmeisterin 2 / Polizei-Wachtmeister 2: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
 - e) \* Polizei-Wachtmeisterin 1 / Polizei-Wachtmeister 1: 4 Jahre seit der Beförderung zur Polizei-Korporalin / zum Polizei-Korporal
@@ -560,6 +562,14 @@ Lf. Nr. / Abl. 806
 | 11.05.2015 | 01.01.2016 | Art. 50 Abs. 1, b) | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 52 Abs. 4 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 55 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 24.11.2020 | 01.07.2021 | Art. 10 Abs. 3 | geändert | 1410 / 27.11.2020 |
+| 24.11.2020 | 01.07.2021 | Art. 11 Abs. 1 | geändert | 1410 / 27.11.2020 |
+| 24.11.2020 | 01.07.2021 | Art. 11 Abs. 1<sup>bis</sup>, a) | geändert | 1410 / 27.11.2020 |
+| 24.11.2020 | 01.07.2021 | Art. 11 Abs. 1<sup>bis</sup>, f) | aufgehoben | 1410 / 27.11.2020 |
+| 24.11.2020 | 01.07.2021 | Art. 28 Abs. 1, g<sup>bis</sup> | eingefügt | 1410 / 27.11.2020 |
+| 24.11.2020 | 01.07.2021 | Art. 31 Abs. 1, a) | geändert | 1410 / 27.11.2020 |
+| 24.11.2020 | 01.07.2021 | Art. 31 Abs. 1, a<sup>bis</sup>) | eingefügt | 1410 / 27.11.2020 |
+| 24.11.2020 | 01.07.2021 | Art. 31 Abs. 1, b) | geändert | 1410 / 27.11.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -573,8 +583,12 @@ Lf. Nr. / Abl. 806
 | Art. 7 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
 | Art. 7a | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
 | Art. 9 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 10 Abs. 3 | 24.11.2020 | 01.07.2021 | geändert | 1410 / 27.11.2020 |
 | Art. 11 Abs. 1 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 11 Abs. 1 | 24.11.2020 | 01.07.2021 | geändert | 1410 / 27.11.2020 |
 | Art. 11 Abs. 1<sup>bis</sup> | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
+| Art. 11 Abs. 1<sup>bis</sup>, a) | 24.11.2020 | 01.07.2021 | geändert | 1410 / 27.11.2020 |
+| Art. 11 Abs. 1<sup>bis</sup>, f) | 24.11.2020 | 01.07.2021 | aufgehoben | 1410 / 27.11.2020 |
 | Art. 12a | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
 | Art. 12b | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
 | Art. 12c | 02.03.2010 | 15.03.2010 | eingefügt | 1145 / 2010, S. 261 |
@@ -595,10 +609,14 @@ Lf. Nr. / Abl. 806
 | Art. 28 Abs. 1, e) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
 | Art. 28 Abs. 1, f) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
 | Art. 28 Abs. 1, g) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 28 Abs. 1, g<sup>bis</sup> | 24.11.2020 | 01.07.2021 | eingefügt | 1410 / 27.11.2020 |
 | Art. 29 Abs. 2 | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
 | Art. 29 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 31 Abs. 1, a) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, a) | 24.11.2020 | 01.07.2021 | geändert | 1410 / 27.11.2020 |
+| Art. 31 Abs. 1, a<sup>bis</sup>) | 24.11.2020 | 01.07.2021 | eingefügt | 1410 / 27.11.2020 |
 | Art. 31 Abs. 1, b) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
+| Art. 31 Abs. 1, b) | 24.11.2020 | 01.07.2021 | geändert | 1410 / 27.11.2020 |
 | Art. 31 Abs. 1, c) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
 | Art. 31 Abs. 1, d) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
 | Art. 31 Abs. 1, e) | 02.03.2010 | 15.03.2010 | geändert | 1145 / 2010, S. 261 |
