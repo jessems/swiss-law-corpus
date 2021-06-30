@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2020-08-26"
-source: "https://www.lexfind.ch/tolv/201126/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207524/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Texte en vigueur
-Dernières modifications au 26 août 2020
+Dernières modifications au 1er juillet 2021
 
 Règlement fixant le statut des
 membres du corps enseignant
@@ -142,13 +142,11 @@ silgeneve, 2
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
-Art. 6(32)
-Cahiers des charges
+Art. 6(32) Cahiers des charges
 1 Les activités et responsabilités des membres du corps enseignant sont décrites dans des cahiers des charges.
 2 Ces cahiers des charges sont négociés paritairement dans le cadre de la commission définie au titre XI,
 articles 160 à 164.
-Art. 7(32)
-Durée du travail et horaire réglementaire – Principes généraux
+Art. 7(32) Durée du travail et horaire réglementaire – Principes généraux
 1 La durée normale de travail équivaut, en moyenne, à 1 800 heures par année, ce qui correspond à 40 heures
 par semaine.
 2 Cette durée normale de travail comprend, d'une part, un temps de travail avec les élèves et, d'autre part, un
@@ -263,9 +261,7 @@ Art. 11
 Personnel enseignant à temps partiel
 Les membres du corps enseignant occupés à temps partiel ne peuvent exercer une activité incompatible avec
 leur fonction ou qui peut porter préjudice à l’accomplissement des devoirs de service.
-Art. 12(35)
-
-Exercice d’un mandat électif
+Art. 12(35) Exercice d’un mandat électif
 silgeneve, 4
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
@@ -497,28 +493,26 @@ Art. 29
 Congés spéciaux
 1 Les membres du corps enseignant ont droit aux congés spéciaux suivants :
 a) mariage ou partenariat enregistré
-1 semaine avec
-traitement plein(5)
+1 semaine avec traitement
+plein(5)
 b) mariage ou partenariat enregistré
 1 jour(5)
 d’un enfant, d’un frère, d’une sœur,
 d’un beau-frère, d’une belle-sœur,
-d’un enfant du conjoint ou partenaire
-enregistré
-Dans les autres cas d’invitation à un
-mariage ou à un partenariat enregistré,
-une retenue de la moitié du traitement
-est opérée
-c) dècès du conjoint, du partenaire
+d’un enfant du conjoint ou partenaire enregistré
+Dans les autres cas d’invitation à un mariage ou à
+un partenariat enregistré, une retenue de la moitié
+du traitement est opérée
+c) dècès du conjoint, du partenaire enregistré, du
 1 semaine(53)
-enregistré, du père, de la mère,
+père, de la mère,
 d’un enfant
-d) décès d’un ascendant ou d’un
+d) décès d’un ascendant ou d’un descendant au 2e
 3 jours(53)
-descendant au 2e degré
-e) décès d’un ascendant ou d’un
+degré
+e) décès d’un ascendant ou d’un descendant au 1er
 2 jours(53)
-descendant au 1er degré du conjoint
+degré du conjoint
 ou du partenaire enregistré
 f) décès d’un ascendant ou descendant
 1 jour(53)
@@ -526,91 +520,96 @@ e
 au 2 degré du conjoint ou du partenaire
 enregistré, d’un oncle, d’une tante,
 d’un neveu, d’une nièce
-g) décès d’un frère, d’une soeur, d’un
+g) décès d’un frère, d’une soeur, d’un beau-frère,
 2 jours(53)
-beau-frère, d’une belle-soeur, d’un
-gendre, d’une bru
-h) décès d’autres personnes : temps
-½ jour à 1 jour(53)
-nécessaire pour assister aux obsèques
+d’une belle-soeur, d’un gendre, d’une bru
+h) décès d’autres personnes : temps nécessaire pour ½ jour à 1 jour(53)
+assister aux obsèques
 i) maladie grave de père, mère, conjoint
 3 semaines par année
 ou partenaire enregistré, enfant ou
-moyennant certificat
+moyennant certificat médical
+d’une personne en faveur de laquelle
+dès le 1er jour (sauf pour les
+le membre du personnel remplit une obligation
+enfants jusqu’à 10 ans)
 silgeneve, 8
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
-d’une personne en faveur de laquelle
-le membre du personnel remplit une
-obligation d’entretien, et qui fait
+d’entretien, et qui fait
 ménage commun avec lui
-ou lorsque ces personnes ne font pas
-ménage commun avec l’intéressé
+ou lorsque ces personnes ne font pas ménage
+commun avec l’intéressé
 
-médical dès le 1er jour
-(sauf pour les enfants
-jusqu’à 10 ans)
-
-2 semaines par année,
-avec retenue d’un quart
-du traitement(53)
-j) déménagement (une seule fois par an) 2 jours(53)
+2 semaines par année, avec
+retenue d’un quart du
+traitement(53)
+j) déménagement (une seule fois par an)
+2 jours(53)
 k) titres universitaires
-2 semaines avec
-traitement plein; la
-3e semaine, retenue
+2 semaines avec traitement
+plein; la 3e semaine, retenue
 d’un quart du traitement;
-1° En cas d’examens, sous forme de travaux écrits ou de
-présentation orale, permettant d'obtenir des crédits en vue
-d'obtenir un titre exigé, un congé de 2 semaines avec maintien
-du traitement plein peut être accordé; une 3 e semaine de
-congé peut être accordée mais elle entraîne une retenue d’un
-quart de traitement; à partir de la 4e semaine, le traitement est
-supprimé. Les différents congés pris dans le courant d’une
-année scolaire s’additionnent pour le calcul de la retenue;
-2° En cas d'examens, sous forme de travaux écrits ou de
-présentation orale, permettant d'obtenir des crédits en vue de
-l'obtention d'un titre auprès de l'IUFE, ou d'une autre haute
-école pédagogique équivalente, un congé peut être accordé
-sur présentation d'une attestation de l'institut ou de la haute
-école concerné-e :
+1°
+En cas d’examens, sous forme de travaux écrits ou de présentation orale,
+permettant d'obtenir des crédits en vue d'obtenir un titre exigé, un congé de 2
+semaines avec maintien du traitement plein peut être accordé; une 3e semaine
+de congé peut être accordée mais elle entraîne une retenue d’un quart de
+traitement; à partir de la 4e semaine, le traitement est supprimé. Les différents
+congés pris dans le courant d’une année scolaire s’additionnent pour le calcul
+de la retenue;
+2°
+En cas d'examens, sous forme de travaux écrits ou de présentation orale,
+permettant d'obtenir des crédits en vue de l'obtention d'un titre auprès de
+l'IUFE, ou d'une autre haute école pédagogique équivalente, un congé peut
+être accordé sur présentation d'une attestation de l'institut ou de la haute école
+concerné-e :
 – 2 jours avec maintien du traitement plein pour un examen,
-– 1 semaine avec maintien du traitement plein pour 2
-examens,
-– 2 semaines avec maintien du traitement plein au
-maximum s'il y a 3 examens ou plus.
-Les différents congés pris dans le courant d'une année
-scolaire s'additionnent pour le calcul de la retenue, comme
-indiqué sous chiffre 1.
-3° Lorsqu’il s’agit d’examens en vue de l’obtention d’un titre qui
-n’est pas nécessaire à la carrière de la maîtresse ou du maître,
-les congés sont accordés à raison de 2 jours par examen,
-jusqu’à concurrence du maximum annuel prévu sous chiffre
-1.(53)
-l) un congé sans retenue de traitement est accordé pour assister aux
-séances convoquées par l’autorité scolaire, politique ou judiciaire
-concernant un tiers.(53)
+– 1 semaine avec maintien du traitement plein pour 2 examens,
+– 2 semaines avec maintien du traitement plein au maximum s'il y a 3
+examens ou plus.
+Les différents congés pris dans le courant d'une année scolaire s'additionnent
+pour le calcul de la retenue, comme indiqué sous chiffre 1.
+3°
+Lorsqu’il s’agit d’examens en vue de l’obtention d’un titre qui n’est pas
+nécessaire à la carrière de la maîtresse ou du maître, les congés sont
+accordés à raison de 2 jours par examen, jusqu’à concurrence du maximum
+annuel prévu sous chiffre 1.(53)
+l) un congé sans retenue de traitement est accordé pour assister aux séances
+convoquées par l’autorité scolaire, politique ou judiciaire concernant un tiers. (53)
 2 La date du congé coïncide avec l’événement qui le justifie.
 3 L’autorité scolaire est compétente pour fixer, d’entente avec l’intéressé, les modalités du congé.
+Art. 29A(54) Congé spécial pour prise en charge d'un enfant gravement atteint dans sa santé
+1 Si le membre du personnel a droit à une allocation de prise en charge au sens des articles 16n à 16s de la loi
+fédérale sur les allocations pour perte de gain en cas de service, de maternité et de paternité, du 25 septembre
+1952, il a droit à un congé spécial de prise en charge de 14 semaines au plus.
+2 Pendant la durée de ce congé, le traitement est versé à hauteur de l'allocation de prise en charge octroyée
+selon la loi fédérale sur les allocations pour perte de gain en cas de service, de maternité et de paternité, du
+25 septembre 1952.
+3 Ce congé doit être pris dans un délai-cadre de 18 mois. Le délai-cadre commence à courir le premier jour de
+l'absence visée à l'alinéa 1.
 Art. 30
 Congé maternité
 1 En cas de maternité, l’intéressée a droit à un congé avec traitement plein pour son accouchement pour autant
 qu’elle exerce une activité faisant l’objet d’une rétribution mensuelle.
 2 La durée de ce congé est fixée :
 a) pendant les 6 premiers mois, à 3 semaines. Demeurent réservées les dispositions de la loi fédérale sur les
-allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952, et de la loi
-instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(2)
+allocations pour perte de gain en cas de service, de maternité et de paternité, du 25 septembre 1952, et
+de la loi instituant une assurance en cas de maternité et d'adoption, du 21 avril 2005;(54)
 b) au-delà du 6e mois, à 20 semaines.
-3 Le jour de l’accouchement est compté dans la période de congé maternité.
-4 Si, pour des raisons médicales attestées par le médecin-conseil de l'Etat, l'absence doit durer plus de 20
-semaines, les dispositions relatives à la maladie sont applicables dès le premier jour d'absence.
-5 Le congé maternité ne peut être cumulé avec celui octroyé selon l'article 31.(53)
-Art. 30A(53) Congé d'adoption
+3 En cas d’hospitalisation ininterrompue du nouveau-né durant 2 semaines au moins immédiatement après sa
+naissance, la durée du congé est prolongée d’une durée équivalente à celle de l’hospitalisation, mais de
+8 semaines au plus.(54)
+4 Le jour de l’accouchement est compté dans la période de congé maternité. (54)
+5 Si, pour des raisons médicales attestées par le médecin-conseil de l'Etat, l'absence doit durer plus de 20
+semaines, les dispositions relatives à la maladie sont applicables dès le premier jour d'absence. (54)
 silgeneve, 9
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
-1 En cas de placement d’un enfant de moins de 10 ans en vue de son adoption, un congé d’adoption avec
+6 Le congé maternité ne peut être cumulé avec celui octroyé selon l'article 31.(54)
 
+Art. 30A(53) Congé d'adoption
+1 En cas de placement d’un enfant de moins de 10 ans en vue de son adoption, un congé d’adoption avec
 traitement est accordé au membre du corps enseignant, pour autant qu'il exerce une activité faisant l'objet d'une
 rétribution mensuelle, sous réserve de l'alinéa 2.
 2 En cas d'adoption conjointe, le membre du corps enseignant a droit au congé d’adoption s'il est seul
@@ -663,14 +662,13 @@ du congé parental.
 Art. 31A(53) Congé parental sans traitement
 1 Un congé parental sans traitement, de 2 ans au maximum, par naissance, adoption ou accueil d'un ou de
 plusieurs enfants, non fractionnable, peut être accordé au membre du corps enseignant bénéficiant d'un congé
-octroyé selon les articles 30, 30A, 30B et 31. Il se termine au plus tard la veille de l'entrée en scolarité de
-l'enfant. Les dates de début et de fin du congé parental sans traitement respectent le principe général de priorité
-aux prestations d'enseignement et sont fixées dans une directive départementale.
 silgeneve, 10
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+octroyé selon les articles 30, 30A, 30B et 31. Il se termine au plus tard la veille de l'entrée en scolarité de
+l'enfant. Les dates de début et de fin du congé parental sans traitement respectent le principe général de priorité
+aux prestations d'enseignement et sont fixées dans une directive départementale.
 2 Le bénéficiaire du congé parental sans traitement peut poursuivre une activité à temps partiel d'entente avec
-
 la hiérarchie. Toutefois, les exigences de l'article 45, alinéa 1, lettre c, doivent être remplies, sauf dans des
 situations particulières justifiées.
 3 La demande de congé parental sans traitement doit être présentée 3 mois à l'avance, par la voie hiérarchique,
@@ -706,7 +704,7 @@ concernées avant le 28 février.(32)
 du droit aux vacances et à la compensation des heures sont interrompues. Elles reprennent dès le retour en
 fonction.(48)
 6 Les bénéficiaires d’un congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente
-sans l'accord de la conseillère ou du conseiller d'Etat chargé du département.(40)
+sans l'accord de la conseillère ou du conseiller d'Etat chargé du département. (40)
 7 A l’expiration du congé, le droit au travail est garanti. (32)
 8 Les membres du personnel enseignant qui obtiennent ce congé sont réputés démissionnaires à la fin de celuici s’ils ne reprennent pas leur fonction à la fin des 3 ans.(32)
 9 En dérogation aux alinéas 1, 2, 3 et 7, les membres du corps enseignant qui atteignent l'âge leur donnant droit
@@ -729,14 +727,13 @@ engagement, un exemplaire de toute loi et tout règlement fixant le statut et la
 enseignant ainsi que les prestations sociales.
 2 Chaque membre du personnel enseignant reçoit tout document pouvant lui être utile pour l’accomplissement
 de sa tâche.
-Art. 35
-
-Certificat
 silgeneve, 11
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
-1 A la fin des rapports de service, le membre du personnel enseignant faisant l’objet d’une rétribution mensuelle
 
+Art. 35
+Certificat
+1 A la fin des rapports de service, le membre du personnel enseignant faisant l’objet d’une rétribution mensuelle
 reçoit un certificat de sa hiérarchie portant sur la nature et la durée du travail ainsi que sur la qualité de son
 travail et son comportement. A la demande expresse du membre du personnel enseignant, le certificat ne porte
 que sur la nature et la durée du travail.
@@ -784,8 +781,8 @@ personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
 
 Chapitre IX
 
-Entretien de service, interdiction de mettre fin aux rapports de
-service, proposition de réintégration
+Entretien de service, interdiction de mettre fin aux rapports de service,
+proposition de réintégration
 (7)
 
 Art. 40(7) Entretien de service
@@ -801,11 +798,12 @@ rappelle le droit de se faire accompagner.
 éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le membre du personnel dans un délai de
 14 jours, dès réception du compte rendu de l'entretien de service.(25)
 Procédure écrite
-6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
-se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
 silgeneve, 12
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+6 Le droit d'être entendu est exercé de manière écrite dans les situations où un entretien de service ne peut pas
+
+se dérouler dans les locaux de l'administration en raison, notamment, de la détention du membre du personnel,
 de sa disparition, de son absence pour cause de maladie ou d'accident, ou de sa non-comparution alors qu'il a
 été dûment convoqué.(25)
 7 Le supérieur hiérarchique transmet par écrit au membre du personnel les faits qui lui sont reprochés et lui
@@ -814,7 +812,7 @@ Art. 40A(7) Résiliation en temps inopportun
 1 Les articles 336c et 336d du code des obligations sont applicables par analogie, sous réserve de l'alinéa 2.
 2 Après l'accouchement, le délai de protection de la mère est de 20 semaines.
 3 Les cas de révocation, selon l'article 142, alinéa 1, lettre c, chiffre 2, de la loi sur l'instruction publique, et de
-résiliation pour motif fondé (période probatoire), avec effet immédiat, demeurent réservés. (42)
+résiliation pour motif fondé (période probatoire), avec effet immédiat, demeurent réservés.(42)
 Art. 40B(48)
 Art. 41
 Non-licenciement pour fait syndical
@@ -862,16 +860,16 @@ Art. 47(11) Lettre de nomination
 a) la fonction occupée par le fonctionnaire;
 b) le taux d'activité;
 c) la classe et le traitement initial;
-d) l'affiliation à la Caisse de prévoyance de l’Etat de Genève.(37)
 silgeneve, 13
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
-2 Toute
-
+d) l'affiliation à la Caisse de prévoyance de l’Etat de Genève.(37)
 modification portant sur les points mentionnés à l'alinéa 1 fait l'objet d'une nouvelle lettre de la
 conseillère ou du conseiller d'Etat chargé du département pour les lettres a et c, du secrétaire général,
 respectivement du directeur général avec l'accord du secrétaire général, lorsque cet accord est exigé par la
 conseillère ou le conseiller d'Etat, pour la lettre b.
+2 Toute
+
 Art. 48(37) Entretiens individuels après la période probatoire
 1 En règle générale une fois tous les 3 ans, des entretiens individuels réunissant le directeur d'établissement
 ou, sur délégation du directeur, un doyen et le membre du personnel enseignant ont lieu.
@@ -890,7 +888,7 @@ ou un enseignement dans une autre école ou, le cas échéant, dans un autre niv
 ou secondaire, y inclus le tertiaire B) que celui pour lequel il a été nommé. En principe, un changement
 d'affectation ne peut entraîner de diminution de salaire. Sont réservés les cas individuels de changements
 d'affectation intervenant comme alternative à la résiliation des rapports de service pour motif fondé au sens de
-l'article 141, alinéa 3, de la loi sur l'instruction publique.(46)
+l'article 141, alinéa 3, de la loi sur l'instruction publique. (46)
 2 Tout fonctionnaire peut demander son changement d’affectation.
 
 Chapitre II
@@ -924,13 +922,13 @@ associations professionnelles concernées de l'école et un expert du domaine d'
 2 La représentante ou le représentant du corps enseignant veille en particulier au déroulement régulier de la
 procédure et vérifie si la candidate ou le candidat est titulaire des titres exigés.
 Art. 51B(17)
+silgeneve, 14
+
+rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Chapitre III
 
 Domicile
-silgeneve, 14
-
-rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
 
 Art. 52(11) Domicile et résidence
 Si la fonction occupée ou un intérêt public le commande, le fonctionnaire peut être tenu d'avoir le domicile et
@@ -990,17 +988,17 @@ c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel ensei
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le
 membre du personnel dispose des qualifications professionnelles et personnelles requises pour
 occuper le nouveau poste,
-5° la révocation, notamment en cas de violations incompatibles avec la mission éducative. (43)
+5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.(43)
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt
 public le commande, en dérogation au délai de résiliation ordinaire de 3 mois pour la fin d'un mois.
-Art. 57(7)
-
-Procédure pour sanctions disciplinaires
 silgeneve, 15
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
+Art. 57(7)
+
+Procédure pour sanctions disciplinaires
 En général
-dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en
+1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en
 particulier celles relatives à l'établissement des faits (art. 18 et suivants).
 Sanctions de la compétence du département
 2 Les sanctions qui sont de la compétence d'une autorité du département sont notifiées par lettre motivée après
@@ -1017,8 +1015,6 @@ requièrent l'administration.
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication
 du rapport.(30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
-1 Les
-
 Art. 58(7) Suspension provisoire
 1 Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat peut, de
 son propre chef ou à la demande de l'intéressé, suspendre provisoirement le membre du personnel enseignant
@@ -1074,7 +1070,7 @@ fonctionnaire.
 7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un
 établissement public genevois, une fondation de droit public genevoise ou toute autre entité qui se réfère, pour
 son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du
-pouvoir judiciaire et des établissements publics médicaux (21), du 4 décembre 1997.
+pouvoir judiciaire et des établissements publics médicaux(21), du 4 décembre 1997.
 Art. 63
 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service d'entente
@@ -1085,7 +1081,7 @@ une autre fonction.
 3 L'incapacité de remplir les devoirs de service, à moins qu'elle ne soit reconnue d'un commun accord par la
 conseillère ou le conseiller d'Etat chargé du département, la caisse de prévoyance et le fonctionnaire, doit être
 constatée à la suite d'un examen médical approfondi pratiqué par le médecin-conseil de l'Etat en collaboration
-avec le médecin de la caisse de prévoyance et le ou les médecins traitants de l'intéressée ou de l’intéressé. (11)
+avec le médecin de la caisse de prévoyance et le ou les médecins traitants de l'intéressée ou de l’intéressé.(11)
 Art. 64(7) Résiliation des rapports de service pour motif fondé
 1 La conseillère ou le conseiller d'Etat chargé du département peut, pour motif fondé, résilier, d'entente avec
 l'office du personnel de l'Etat, les rapports de service d'un fonctionnaire ou d'une fonctionnaire. La décision est
@@ -1128,7 +1124,7 @@ de la chambre administrative de la Cour de justice.(48)
 silgeneve, 17
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
 
@@ -1184,8 +1180,8 @@ déterminée. Dans ce cas, l’engagement correspond à une période dûment pr�
 au maximum;(43)
 d) l’indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, de 2 ans ou, si le contrat est de durée déterminée,
-le fait qu’il prend fin à son échéance, sous réserve de l’article 76;(43)
-f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
+le fait qu’il prend fin à son échéance, sous réserve de l’article 76; (43)
+f) la charge de l’enseignement et la répartition des périodes hebdomadaires;(37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le nombre de périodes hebdomadaires confiées à la chargée ou au chargé d’enseignement dépend
 prioritairement des besoins de l’administration et n’est pas nécessairement identique d’une année scolaire à
@@ -1309,9 +1305,8 @@ de justice.(48)
 
 Titre IV
 
-Dispositions générales relatives à la formation professionnelle
-initiale et au perfectionnement professionnel des maîtresses et
-maîtres
+Dispositions générales relatives à la formation professionnelle initiale
+et au perfectionnement professionnel des maîtresses et maîtres
 
 Art. 81
 Enseignement primaire
@@ -1327,6 +1322,7 @@ perfectionnement professionnel des membres du corps enseignant primaire.
 Art. 82
 
 Autres enseignements(10)
+
 silgeneve, 20
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
@@ -1400,14 +1396,14 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 2 La lettre d'engagement mentionne notamment :
 
 a) la délégation de compétence du département à l’autorité d’engagement;(37)
-b) l'engagement en qualité de maîtresse ou maître en formation dans l'enseignement professionnel; (20)
+b) l'engagement en qualité de maîtresse ou maître en formation dans l'enseignement professionnel;(20)
 c) le fait que l’engagement est de durée indéterminée. Exceptionnellement, le contrat peut être de durée
 déterminée. Dans ce cas, l’engagement correspond à une période dûment précisée, d’une année scolaire
 au maximum;(43)
 d) l'indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, d’un an après l'obtention du titre professionnel requis,
-acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance;(43)
-f) la charge de l'enseignement et la répartition des périodes hebdomadaires; (37)
+acquis en emploi ou, si le contrat est de durée déterminée, le fait qu’il prend fin à son échéance; (43)
+f) la charge de l'enseignement et la répartition des périodes hebdomadaires;(37)
 g) l'obligation de tenir l'employeur régulièrement informé de la progression de la formation en vue de
 l'obtention du titre requis, notamment de tout arrêt, suspension, élimination ou échec définitif de la
 formation;(20)
@@ -1459,11 +1455,10 @@ suivants).
 2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV
-Art. 93(43)
 
 Fin des rapports de service
 
-Principe
+Art. 93(43) Principe
 silgeneve, 22
 
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, ...
@@ -1691,16 +1686,20 @@ Conseil d'Etat.(48)
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour
 de justice.(48)
 
-Titre VII
+Titre
 
-Dispositions relatives aux suppléantes et suppléants dans
-l'enseignement primaire et dans l'enseignement spécialisé
+VII
+
+(27)
 
 Chapitre I
 
-Définition, engagement
+Dispositions relatives aux suppléantes et suppléants
+l'enseignement primaire et dans l'enseignement spécialisé
 
-(27)
+dans
+
+Définition, engagement
 
 Art. 113(27) Suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé
 1 Est suppléante ou suppléant dans l'enseignement primaire ou dans l'enseignement spécialisé la maîtresse ou
@@ -1833,7 +1832,7 @@ Art. 127(20) Recours
 1 Dans les cas prévus à l'article 144 de la loi sur l'instruction publique et aux articles 35, 121, lettre b, 124, alinéa
 3, et 126 du présent règlement, l'intéressée ou l'intéressé a le droit de recourir auprès de la chambre
 administrative de la Cour de justice.(48)
-2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice (23).
+2 Le recours est déposé au greffe de la chambre administrative de la Cour de justice(23).
 3 La procédure de recours est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 4 Le membre du personnel enseignant qui fait l'objet d'un blâme peut porter l'affaire, dans un délai de 10 jours,
 devant la conseillère ou le conseiller d'Etat chargé du département. La décision sur recours ouvre la voie de
@@ -1843,23 +1842,33 @@ Conseil d'Etat.(48)
 6 La décision sur recours du Conseil d'Etat peut faire l'objet d'un recours à la chambre administrative de la Cour
 de justice.(48)
 
-Titre VIII
+Titre
 
-Dispositions relatives aux suppléantes et suppléants dans
-l'enseignement secondaire
+VIII
 
 Chapitre I
 
+(20)
+
+(20)
+
+Dispositions relatives aux
+l'enseignement secondaire
+
+suppléantes
+
+et
+
+suppléants
+
+dans
+
 Définition, engagement
-
-(20)
-
-(20)
 
 Art. 128(20) Suppléante ou suppléant dans l'enseignement secondaire
 1 Est suppléante ou suppléant dans l’enseignement secondaire la maîtresse ou le maître détenteur du titre d'une
 haute école exigé pour l'enseignement secondaire, engagé pour une durée dûment précisée inférieure à une
-année scolaire ou engagé pour une durée égale à une année scolaire. (37)
+année scolaire ou engagé pour une durée égale à une année scolaire.(37)
 2 Les suppléantes et les suppléants ne sont engagés que dans la mesure où il y a pénurie de fonctionnaires,
 de chargées et chargés d’enseignement et de maîtresses et maîtres stagiaires en responsabilité.
 3 Ils sont encadrés par la direction de l'établissement scolaire. (37)
@@ -1886,7 +1895,7 @@ année scolaire et exceptionnellement à une année scolaire;
 d) l’indication du traitement;
 e) les conditions d'engagement dans une autre catégorie de personnel enseignant et de résiliation de
 l’engagement;(43)
-f) la charge de l’enseignement et la répartition des périodes hebdomadaires;(37)
+f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le renouvellement ne peut avoir lieu que si l'engagement d'une ou d'un fonctionnaire, d'une chargée ou d'un
 chargé d'enseignement, ou d'une maîtresse ou d'un maître stagiaire ne se révèle pas possible. (37)
@@ -2160,7 +2169,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 
 tarif établi par le département qui tient compte du niveau de complexité de la prestation fournie ainsi que des
 qualifications professionnelles requises à cet effet.
-3 Pour le surplus, les articles 153, 154, 157 et 158 du présent règlement s’appliquent par analogie. (27)
+3 Pour le surplus, les articles 153, 154, 157 et 158 du présent règlement s’appliquent par analogie.(27)
 
 Titre XI
 
@@ -2232,7 +2241,7 @@ l’enseignement secondaire, du 30 août 2000.(20)
 Art. 166(20) Entrée en vigueur
 Le présent règlement entre en vigueur le 1er septembre 2002.
 Art. 167(20) Dispositions transitoires
-1 Pour les membres du corps enseignant en 3 e année probatoire au 1er septembre 2007, l'article 46, alinéa 2,
+1 Pour les membres du corps enseignant en 3e année probatoire au 1er septembre 2007, l'article 46, alinéa 2,
 s'applique dans son ancienne teneur du 12 juin 2002.
 Modification du 10 novembre 2010
 2 Les personnes en formation auprès de l'institut universitaire de formation des enseignants pour l'obtention de
@@ -2248,14 +2257,14 @@ de la loi sur l'instruction publique, du 6 novembre 1940, et aux articles 35, 95
 règlement. Au surplus, l'article 112, alinéas 2 à 6, est applicable.(42)
 Ces conditions sont étendues à l'année scolaire 2011-2012 aux ayants droit qui n'ont pas pu achever leur
 formation pour une cause de maternité, d'accident, de maladie ou, cas échéant, dans le respect des
-engagements pris par l'autorité scolaire en matière de durée des études avant le 1er septembre 2010. Les cas
+engagements pris par l'autorité scolaire en matière de durée des études avant le 1 er septembre 2010. Les cas
 d'abus sont réservés.(37)
 Modifications du 24 février 2016
 3 Les membres du corps enseignant engagés pour l’année scolaire 2015-2016 restent soumis aux dispositions
 du présent règlement dans sa teneur en vigueur au 31 décembre 2015, s’agissant des règles concernant le
 non-renouvellement et la résiliation des rapports de service, et ce jusqu’à la fin de l’année scolaire 2015-2016.(43)
 4 Les dispositions du présent règlement concernant les collaborateurs nommés s’appliquent aux collaborateurs
-stabilisés avant l’entrée en vigueur de la loi sur l’instruction publique, du 17 septembre 2015. (43)
+stabilisés avant l’entrée en vigueur de la loi sur l’instruction publique, du 17 septembre 2015.(43)
 
 RSG
 
@@ -2567,6 +2576,8 @@ n.t. : 27/2
 53. n. : 30B, 31A;
 n.t. : 27/2, 30/5, 30A, 31;
 a. : 29/1c, 29/1d (d. : 29/1e-n >> 29/1c-l)
+54. n. : 29A, (d. : 30/3-5 >> 30/4-6) 30/3;
+n.t. : 30/2a
 
 22.06.2016
 
@@ -2597,5 +2608,9 @@ a. : 29/1c, 29/1d (d. : 29/1e-n >> 29/1c-l)
 
 12.02.2020
 26.08.2020
+
+23.06.2021
+
+01.07.2021
 
 silgeneve, 37
