@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP)"
 short: "OIP"
 lang: "fr"
-version: "2021-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210427/fr/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210427-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’indication des prix
 
 (OIP)**[^1]**
 
-du 11 décembre 1978 (Etat le 27 avril 2021)
+du 11 décembre 1978 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -256,19 +256,26 @@ Outre le prix à payer effectivement, il est nécessaire de préciser au moins l
 
 <sup>1</sup> Les indications des prix doivent mettre clairement en évidence la marchandise et l’unité de vente ou le genre et l’unité des prestations de services et les tarifs auxquels le prix se rapporte.
 
-<sup>2</sup> Les marchandises et les prestations de services doivent être désignées de façon aisément lisible selon leurs critères essentiels tels que la marque, le type, la sorte, la qualité et les caractéristiques.[^54]
+<sup>2</sup> Les marchandises et les prestations de services doivent être désignées de façon aisément lisible ou clairement audible selon leurs critères essentiels tels que la marque, le type, la sorte, la qualité et les caractéristiques.[^54]
+
+<sup>2bis</sup>
+
+Les critères essentiels doivent figurer dans le moyen publicitaire. Ils peuvent également être indiqués par un renvoi à une source numérique si:
+
+- a. le renvoi dans le moyen publicitaire est aisément lisible ou clairement audible, et que
+- b. les critères essentiels sont directement accessibles, bien visibles et aisément lisibles dans la source numérique.[^55]
 
 <sup>3</sup> L’indication des prix doit correspondre à l’illustration ou au texte se rapportant à la marchandise désignée.
 
 <sup>4</sup> Les prescriptions plus sévères s’appliquant à la spécification, que contiennent d’autres actes législatifs sont réservées.
 
-###### Art. 15[^55] Indication fallacieuse de prix
+###### Art. 15[^56] Indication fallacieuse de prix
 
 Les dispositions concernant l’indication fallacieuse de prix (art. 16 à 18) s’appliquent aussi à la publicité.
 
 # Chapitre 5 Indication fallacieuse de prix
 
-###### Art. 16[^56] Indication d’autres prix
+###### Art. 16[^57] Indication d’autres prix
 
 <sup>1</sup>
 
@@ -278,7 +285,7 @@ Le vendeur peut indiquer un prix comparatif en sus du prix à payer effectivemen
 - b. s’il va effectivement offrir la marchandise ou la prestation de service à ce prix avec effet immédiat (prix de lancement);
 - c. si d’autres vendeurs offrent effectivement à ce prix une part prépondérante des marchandises ou des prestations de services identiques dans le secteur du marché entrant en considération (comparaison avec la concurrence).
 
-<sup>2</sup> En cas de prix de lancement ou de comparaison avec la concurrence, il doit ressortir de l’annonce de quel genre de comparaison de prix il s’agit. Sur demande, le vendeur doit rendre vraisemblable que les conditions justifiant l’indication de prix comparatifs selon l’al. 1 sont remplies.[^57]
+<sup>2</sup> En cas de prix de lancement ou de comparaison avec la concurrence, il doit ressortir de l’annonce de quel genre de comparaison de prix il s’agit. Sur demande, le vendeur doit rendre vraisemblable que les conditions justifiant l’indication de prix comparatifs selon l’al. 1 sont remplies.[^58]
 
 <sup>3</sup> Le prix comparatif selon l’al. 1, let. a et b, peut être indiqué pendant la moitié de la période durant laquelle il a été ou sera pratiqué, mais au maximum pendant deux mois.
 
@@ -290,17 +297,17 @@ Le vendeur peut indiquer un prix comparatif en sus du prix à payer effectivemen
 
 <sup>1</sup> L’indication en chiffres de réductions de prix, de bonifications, d’avantages procurés par des campagnes de reprise ou d’échange ainsi que de cadeaux, etc., est assimilée à celle d’autres prix en sus du prix à payer effectivement.
 
-<sup>2</sup> L’obligation d’indiquer les prix et de donner les spécifications prévues dans la présente ordonnance s’applique à de telles mentions. Sont exceptées les indications concernant plusieurs produits de même nature, des produits différents, des groupes de produits ou des assortiments, à condition que le taux ou le montant de la réduction soit le même.[^58]
+<sup>2</sup> L’obligation d’indiquer les prix et de donner les spécifications prévues dans la présente ordonnance s’applique à de telles mentions. Sont exceptées les indications concernant plusieurs produits de même nature, des produits différents, des groupes de produits ou des assortiments, à condition que le taux ou le montant de la réduction soit le même.[^59]
 
-<sup>3</sup> L’al. 2 s’applique par analogie aux prestations de services.[^59]
+<sup>3</sup> L’al. 2 s’applique par analogie aux prestations de services.[^60]
 
-###### Art. 18[^60] Producteurs, importateurs et grossistes
+###### Art. 18[^61] Producteurs, importateurs et grossistes
 
 <sup>1</sup> Les présentes prescriptions sur l’indication fallacieuse de prix s’appliquent aussi aux producteurs, aux importateurs et aux grossistes.
 
-<sup>2</sup> Les producteurs, les importateurs et les grossistes peuvent indiquer aux consommateurs des prix ou des prix indicatifs ou mettre à leur disposition des listes ou catalogues de prix. S’il s’agit de prix recommandés non contraignants, cela doit être clairement indiqué. Est réservée la législation fédérale sur les cartels et autres restrictions à la concurrence.[^61]
+<sup>2</sup> Les producteurs, les importateurs et les grossistes peuvent indiquer aux consommateurs des prix ou des prix indicatifs ou mettre à leur disposition des listes ou catalogues de prix. S’il s’agit de prix recommandés non contraignants, cela doit être clairement indiqué. Est réservée la législation fédérale sur les cartels et autres restrictions à la concurrence.[^62]
 
-###### Art. 19[^62]
+###### Art. 19[^63]
 
 # Chapitre 6 Vendeurs assujettis à l’obligation d’indiquer les prix
 
@@ -310,7 +317,7 @@ L’obligation d’indiquer les prix et de faire de la publicité conformément 
 
 # Chapitre 7 Dispositions pénales
 
-###### Art. 21[^63]
+###### Art. 21[^64]
 
 Les infractions à la présente ordonnance sont poursuivies conformément aux dispositions de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale.
 
@@ -322,9 +329,9 @@ Les infractions à la présente ordonnance sont poursuivies conformément aux di
 
 <sup>2</sup> La procédure est régie par le droit cantonal.
 
-###### Art. 23[^64] Haute surveillance exercée par la Confédération
+###### Art. 23[^65] Haute surveillance exercée par la Confédération
 
-<sup>1</sup> La Confédération exerce la haute surveillance par l’intermédiaire du Secrétariat d’État à l’économie (SECO), au sein du Département fédéral de l’économie, de la formation et de la recherche[^65].
+<sup>1</sup> La Confédération exerce la haute surveillance par l’intermédiaire du Secrétariat d’État à l’économie (SECO), au sein du Département fédéral de l’économie, de la formation et de la recherche[^66].
 
 <sup>2</sup> Le SECO peut établir des instructions à l’intention des cantons, leur adresser des circulaires, leur demander des informations et des documents et dénoncer les infractions aux autorités cantonales compétentes.
 
@@ -332,15 +339,15 @@ Les infractions à la présente ordonnance sont poursuivies conformément aux di
 
 ###### Art. 24 Modification du droit en vigueur
 
-…[^66]
+…[^67]
 
 ###### Art. 25 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1979.
 
-# Dispositions transitoires de la modification du 21 janvier 2004[^67]
+# Dispositions transitoires de la modification du 21 janvier 2004[^68]
 
-Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,[^68] les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en vitrine que dans la publicité, être indiquées séparément et de manière aisément lisible.
+Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,[^69] les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en vitrine que dans la publicité, être indiquées séparément et de manière aisément lisible.
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988 (RO 1988 241).
 [^2]: RS 241
@@ -395,18 +402,19 @@ Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,[^68] les contributions a
 [^51]: Introduit par le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010 (RO 2009 5821).
 [^52]: Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er juil. 2015 (RO 2014 4161).
 [^53]: Abrogé par le ch. II de l’O du 5 nov. 2014, avec effet au 1er juil. 2015 (RO 2014 4161).
-[^54]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
-[^55]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988 (RO 1988 241).
-[^56]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999 (RO 1999 1637).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959). Erratum le 27 avr. 2021, ne concerne que le texte italien (RO 2021 245).
-[^58]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
-[^59]: Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988 (RO 1988 241).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999 (RO 1999 1637).
-[^61]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
-[^62]: Abrogé par le ch. I de l’O du 23 août 1995, avec effet au 1er nov. 1995 (RO 1995 4186).
-[^63]: Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
-[^64]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
-[^65]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^66]: Les mod. peuvent être consultées au RO 1978 2081.
-[^67]: RO 2004 827
-[^68]: Le 1er juin 2005.
+[^54]: Nouvelle teneur selon le ch. I de l’O du 19 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 340).
+[^55]: Introduit par le ch. I de l’O du 19 mai 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 340).
+[^56]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988 (RO 1988 241).
+[^57]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999 (RO 1999 1637).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959). Erratum le 27 avr. 2021, ne concerne que le texte italien (RO 2021 245).
+[^59]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
+[^60]: Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988 (RO 1988 241).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999 (RO 1999 1637).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
+[^63]: Abrogé par le ch. I de l’O du 23 août 1995, avec effet au 1er nov. 1995 (RO 1995 4186).
+[^64]: Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4161).
+[^65]: Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
+[^66]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^67]: Les mod. peuvent être consultées au RO 1978 2081.
+[^68]: RO 2004 827
+[^69]: Le 1er juin 2005.
