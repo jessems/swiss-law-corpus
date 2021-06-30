@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.200"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "de"
-version: "2018-10-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/2637/show_as_json"
+version: "2021-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.200/versions/2985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1522"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung
 
 (EG StPO)
 
-Vom 16.03.2010 (Stand 01.10.2018)
+Vom 16.03.2010 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -187,6 +187,10 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat kann mit geeigneten Anstalten und Einrichtungen Verträge über den Vollzug von Strafen in der Form der Halbgefangenschaft und des Arbeits- und Wohnexternats sowie Massnahmen gemäss den Art. 59–61 und 63 StGB abschliessen. Er ordnet die Aufsicht über diese Anstalten und Einrichtungen gemäss Art. 379 StGB.
 
+<sup>4</sup> Zur Bewachung und Betreuung von Personen in den kantonalen Vollzugsanstalten können private Sicherheitsdienste beigezogen werden. \*
+
+<sup>5</sup> Private Sicherheitsdienste, die Aufgaben gemäss Absatz 4 wahrnehmen, unterstehen der Aufsicht und dem Weisungsrecht der Vollzugsbehörde gemäss § 14 Abs. 1 und sind von dieser auszubilden. \*
+
 ## 2.4. Aufsichtsbehörde
 
 ###### § 17 Grundsatz
@@ -249,13 +253,17 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann dafür Weisungen erlassen.
 
-###### § 24 Mitteilung an andere Behörden
+###### § 24 Mitteilung an andere Behörden und Dritte \*
 
 <sup>1</sup> Die urteilende Behörde teilt rechtskräftige Entscheide, die gestützt auf die Strafbestimmungen in der Tier- und Umweltschutzgesetzgebung ergangen sind, den dafür zuständigen Vollzugsbehörden mit.
 
 <sup>2</sup> Sie teilt der zuständigen Behörde Entscheide betreffend Personen mit, die eine bewilligungsbedürftige Tätigkeit gemäss § 57 des Gesetzes über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^4] ausüben.
 
+<sup>2<sup>bis</sup></sup> Die urteilende Behörde kann den rechtskräftigen Entscheid der sachverständigen Person zustellen, die im Rahmen des Verfahrens ein Gutachten gemäss den Art. 182–191 StPO erstattet hat. \*
+
 <sup>3</sup> Die Staatsanwaltschaften informieren andere Behörden über Strafverfahren und verfahrensabschliessende Entscheide, wenn diese für die Erfüllung ihrer Aufgaben darauf angewiesen sind und dieser Mitteilung kein überwiegendes privates Interesse entgegensteht.
+
+<sup>4</sup> Die Staatsanwaltschaften können medizinischen Hilfskräften, Ärzten und Spitälern Einsicht in Obduktionsgutachten gewähren, wenn sie die das Gutachten betreffende Person vor dem Tod medizinisch betreut haben. \*
 
 ###### § 25 Bekanntmachung von Entscheiden
 
@@ -295,7 +303,8 @@ beschliesst:
 - b) Anordnung der nicht invasiven Probenahmen für die DNA-Analyse gemäss Art. 255 Abs. 2 lit. a StPO,
 - c) Anordnung des Erstellens eines DNA-Profils von Spuren gemäss Art. 255 Abs. 2 lit. b StPO,
 - d) Anordnung der Observation im Ermittlungsverfahren gemäss den Art. 282 f. StPO,
-- e) Führung einer verdeckt ermittelnden Person gemäss Art. 291 StPO.
+- e) \* …
+- f) \* Anordnung einer verdeckten Fahndung im Ermittlungsverfahren gemäss den Art. 298a–298d StPO.
 
 <sup>2</sup> Der Regierungsrat bezeichnet durch Verordnung die polizeilichen Kaderfunktionen, welchen die Zuständigkeiten gemäss Absatz 1 zukommen.
 
@@ -345,15 +354,43 @@ beschliesst:
 
 <sup>1</sup> Für Strafbefehle der Gemeinderäte und anderer Verwaltungsbehörden für Zuwiderhandlungen gegen kantonale Strafbestimmungen gelten die Verfahrensbestimmungen gemäss den Art. 355–357 StPO sinngemäss, wenn keine kantonalrechtliche Spezialbestimmung abweichende Regeln festlegt.
 
-###### § 38 Bussenerhebung durch die Polizei
+###### § 38 \* …
 
-<sup>1</sup> Der Regierungsrat kann durch Verordnung Polizeiorgane ermächtigen, bei bestimmten, geringfügigen Übertretungen von Polizeivorschriften eine Busse von maximal Fr. 300.– unter Einräumung einer Bedenkfrist zu verhängen oder, wenn die betroffene Person einverstanden ist, sofort gegen Quittung zu erheben.
+###### § 38a \* Ordnungsbussenverfahren; Allgemeines
 
-<sup>2</sup> Gemeinderäte können im Bereich der Strafbestimmungen von kommunalen Reglementen einen Bussenkatalog erlassen, der ihre Polizeiorgane ermächtigt, die festgesetzten Bussen unter Einräumung einer Bedenkfrist zu verhängen, oder, wenn die betroffene Person einverstanden ist, sofort gegen Quittung zu erheben. Die maximale Bussenhöhe beträgt Fr. 300.–.
+<sup>1</sup> Die Durchführung des Ordnungsbussenverfahrens richtet sich nach den Bestimmungen des Ordnungsbussengesetzes (OBG) vom 18. März 2016[^5].
 
-<sup>3</sup> Sind mehrere geringfügige Übertretungen gleichzeitig zu ahnden, beträgt die maximale Bussenhöhe für alle Übertretungen höchstens Fr. 600.–.
+<sup>2</sup> Die Einleitung eines ordentlichen Strafverfahrens bleibt in allen Fällen vorbehalten.
 
-<sup>4</sup> Die Einleitung eines ordentlichen Strafverfahrens bleibt in allen Fällen vorbehalten.
+###### § 38b \* Übertretungstatbestände des Bundesrechts
+
+<sup>1</sup> Der Regierungsrat legt durch Verordnung die Polizeiorgane und Behörden fest, die zur Erhebung von Ordnungsbussen für die bundesrechtlichen Übertretungstatbestände gemäss Art. 2 Abs. 1 OBG zuständig sind.
+
+<sup>2</sup> Er legt zudem durch Verordnung fest, unter welchen Voraussetzungen die Gemeinden private Sicherheitsdienste zur Erhebung von Ordnungsbussen im ruhenden Verkehr beiziehen können.
+
+###### § 38c \* Übertretungstatbestände des kantonalen Rechts
+
+<sup>1</sup> Mit Ordnungsbusse wird bestraft, wer eine Übertretung begeht, die
+
+- a) in einem der folgenden Gesetze aufgeführt ist:
+  -  Gesundheitsgesetz (GesG) vom 20. Januar 2009[^6],
+  -  Hundegesetz (HuG) vom 15. März 2011[^7],
+  -  Gesetz über die Gewährleistung der öffentlichen Sicherheit (Polizeigesetz, PolG) vom 6. Dezember 2005[^8],
+  -  Gesetz über den vorbeugenden Brandschutz (Brandschutzgesetz) vom 21. Februar 1989[^9],
+  -  Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^10],
+  -  Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern (EG Umweltrecht, EG UWR) vom 4. September 2007[^11],
+  -  Gesetz über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken (Gastgewerbegesetz, GGG) vom 25. November 1997[^12].
+- b) in einem Dekret oder einer Verordnung aufgeführt ist, das beziehungsweise die sich auf ein Gesetz gemäss Absatz 1 lit. a Ziff. 1–7 stützt.
+
+<sup>2</sup> Der Regierungsrat legt durch Verordnung fest:
+
+- a) die zur Erhebung von Ordnungsbussen für die kantonalrechtlichen Übertretungstatbestände zuständigen Polizeiorgane und Behörden,
+- b) die kantonalrechtlichen Übertretungstatbestände, die gemäss Absatz 1 mit Ordnungsbusse zu belegen sind, und
+- c) die Bussenhöhe.
+
+###### § 38d \* Übertretungstatbestände des kommunalen Rechts
+
+<sup>1</sup> Die Gemeinderäte können im Bereich der Strafbestimmungen der kommunalen Reglemente einen Ordnungsbussenkatalog erlassen, der ihre Polizeiorgane ermächtigt, die festgesetzten Ordnungsbussen zu erheben.
 
 ###### § 39 Nachträgliche Entscheide
 
@@ -419,7 +456,7 @@ beschliesst:
 
 ###### § 45 Geldstrafen, Bussen, Verfügung über eingezogene und verfallene Gegenstände
 
-<sup>1</sup> Die von den kantonalen Behörden verhängten Geldstrafen, Bussen, eingezogenen Gegenstände, verfallen erklärten Geschenke und anderen Zuwendungen fallen, vorbehältlich Art. 73 StGB und der Bestimmungen des Bundesgesetzes über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^5], gemäss Art. 374 StGB dem Kanton zu. \*
+<sup>1</sup> Die von den kantonalen Behörden verhängten Geldstrafen, Bussen, eingezogenen Gegenstände, verfallen erklärten Geschenke und anderen Zuwendungen fallen, vorbehältlich Art. 73 StGB und der Bestimmungen des Bundesgesetzes über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^13], gemäss Art. 374 StGB dem Kanton zu. \*
 
 <sup>2</sup> Eingezogene Gegenstände sind der Staatsanwaltschaft abzuliefern. Sie trifft die sachgemässen Verfügungen.
 
@@ -473,7 +510,7 @@ beschliesst:
 
 ###### § 50 Information an Private
 
-<sup>1</sup> Opfer gemäss Art. 1 des Bundesgesetzes über die Hilfe an Opfern von Straftaten (Opferhilfegesetz, OHG) vom 4. Oktober 1991[^6] werden auf begründetes schriftliches Gesuch hin informiert:
+<sup>1</sup> Opfer gemäss Art. 1 des Bundesgesetzes über die Hilfe an Opfern von Straftaten (Opferhilfegesetz, OHG) vom 4. Oktober 1991[^14] werden auf begründetes schriftliches Gesuch hin informiert:
 
 - a) im Voraus über Zeitpunkt und Dauer eines Urlaubs oder einer Vollzugsunterbrechung sowie die vorzeitige oder definitive Entlassung der gefangenen Person, und
 - b) über eine Flucht der gefangenen Person und deren Beendigung.
@@ -520,7 +557,7 @@ beschliesst:
 
 ###### § 55a \* Beschwerderecht
 
-<sup>1</sup> Das Beschwerdeverfahren gegen Entscheide der Vollzugsbehörden betreffend den Straf- und Massnahmenvollzug richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^7].
+<sup>1</sup> Das Beschwerdeverfahren gegen Entscheide der Vollzugsbehörden betreffend den Straf- und Massnahmenvollzug richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^15].
 
 <sup>2</sup> Für die Beurteilung von Beschwerden gegen Entscheide betreffend die Kosten des Vollzugs, die Aufhebung einer Massnahme (Art. 59–61, 63 und 64 Abs. 1 StGB), die Entlassung aus dem Straf- und Massnahmenvollzug oder den Aufschub der Landesverweisung ist das Verwaltungsgericht zuständig.
 
@@ -541,8 +578,20 @@ beschliesst:
 <sup>2</sup> Die für den Datenschutz zuständige Person hat folgende Aufgaben:
 
 - a) sie berät und unterstützt die Mitarbeitenden der Organisationseinheit bei der Bearbeitung von Personendaten hinsichtlich der Einhaltung der Datenschutzvorschriften und der Datensicherheit,
-- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^8] vor,
+- b) sie nimmt Datenschutz-Folgenabschätzungen gemäss § 17a des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006[^16] vor,
 - c) sie ist Ansprechperson der beauftragten Person für Öffentlichkeit und Datenschutz.
+
+###### § 55d \* Datenbearbeitungs- und Informationssysteme
+
+<sup>1</sup> Die Strafverfolgungs- und Strafvollzugsbehörden sowie weitere beteiligte Behörden können Datenbearbeitungs- und Informationssysteme mit gemeinsamer Datenhaltung betreiben.
+
+<sup>2</sup> Die beteiligten Behörden können dabei Daten und Prozessinformationen, die sie zur Erfüllung ihrer Aufgaben benötigen, elektronisch austauschen.
+
+<sup>3</sup> Die Oberstaatsanwaltschaft trägt die Hauptverantwortung für den Datenschutz gemäss § 29 Abs. 2 IDAG.
+
+<sup>4</sup> Die Löschung der Daten, die sich auf Strafverfahren beziehen, erfolgt nach den Aktenaufbewahrungsvorschriften gemäss Art. 103 StPO.
+
+<sup>5</sup> Der Regierungsrat regelt Betrieb, Organisation, Datenbearbeitung, Datenzugriff und Aufbewahrung durch Verordnung.
 
 # 13. Übergangs- und Schlussbestimmungen
 
@@ -586,7 +635,7 @@ Datum der Veröffentlichung: 26. April 2010
 
 Ablauf der Referendumsfrist: 26. Juli 2010
 
-Inkrafttreten: 1. Januar 2011[^9]
+Inkrafttreten: 1. Januar 2011[^17]
 
 2010/5-03
 
@@ -620,6 +669,19 @@ Inkrafttreten: 1. Januar 2011[^9]
 | 20.03.2018 | 01.10.2018 | § 51 Abs. 3 | geändert | 2018/5-01 |
 | 20.03.2018 | 01.10.2018 | Titel 12.4 | eingefügt | 2018/5-01 |
 | 20.03.2018 | 01.10.2018 | § 55a | eingefügt | 2018/5-01 |
+| 08.12.2020 | 01.07.2021 | § 16 Abs. 4 | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 16 Abs. 5 | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 24 | Titel geändert | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 24 Abs. 2<sup>bis</sup> | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 24 Abs. 4 | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 30 Abs. 1, lit. e) | aufgehoben | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 30 Abs. 1, lit. f) | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 38 | aufgehoben | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 38a | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 38b | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 38c | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 38d | eingefügt | 2021/07-03 |
+| 08.12.2020 | 01.07.2021 | § 55d | eingefügt | 2021/07-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -636,7 +698,19 @@ Inkrafttreten: 1. Januar 2011[^9]
 | § 10 Abs. 1 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 13 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 14 Abs. 3 | 20.03.2018 | 01.10.2018 | aufgehoben | 2018/5-01 |
+| § 16 Abs. 4 | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 16 Abs. 5 | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 24 | 08.12.2020 | 01.07.2021 | Titel geändert | 2021/07-03 |
+| § 24 Abs. 2<sup>bis</sup> | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 24 Abs. 4 | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 30 Abs. 1, lit. e) | 08.12.2020 | 01.07.2021 | aufgehoben | 2021/07-03 |
+| § 30 Abs. 1, lit. f) | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 38 | 08.12.2020 | 01.07.2021 | aufgehoben | 2021/07-03 |
+| § 38a | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 38b | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 38c | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
+| § 38d | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | Titel 10. | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
 | § 45 Abs. 1 | 01.03.2016 | 31.12.2017 | geändert | 2017/9-02 |
 | § 46 Abs. 1, lit. d) | 20.03.2018 | 01.10.2018 | geändert | 2018/5-01 |
@@ -650,14 +724,23 @@ Inkrafttreten: 1. Januar 2011[^9]
 | Titel 12.<sup>bis</sup> | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 55b | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
 | § 55c | 09.01.2018 | 01.08.2018 | eingefügt | 2018/4-09 |
+| § 55d | 08.12.2020 | 01.07.2021 | eingefügt | 2021/07-03 |
 | § 57a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 
 [^1]: SR 312.0
 [^2]: SAR 253.050
 [^3]: SR 311.0
 [^4]: SAR 531.200
-[^5]: SR 312.4
-[^6]: SR 312.5
-[^7]: SAR 271.200
-[^8]: SAR 150.700
-[^9]: RRB vom 23. Juni 2010
+[^5]: SR 314.1
+[^6]: SAR 301.100
+[^7]: SAR 393.400
+[^8]: SAR 531.200
+[^9]: SAR 585.100
+[^10]: SAR 713.100
+[^11]: SAR 781.200
+[^12]: SAR 970.100
+[^13]: SR 312.4
+[^14]: SR 312.5
+[^15]: SAR 271.200
+[^16]: SAR 150.700
+[^17]: RRB vom 23. Juni 2010
