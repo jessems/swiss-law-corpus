@@ -4,8 +4,8 @@ sr: "0.748.127.194.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/13"
 title: "Accordo del 2 maggio 2001 tra il Consiglio federale svizzero e il Governo della Repubblica dell'India concernente il traffico aereo di linea (con all.)"
 lang: "it"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20200311/it/xml/fedlex-data-admin-ch-eli-cc-2005-13-20200311-it-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/13/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2005-13-20210701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ Traduzione
 
 Accordo <br>tra il Consiglio federale svizzero e <br>il Governo della Repubblica dell’India <br>concernente il traffico aereo di linea
 
-Concluso il 2 maggio 2001
+Concluso il 2 maggio 2001<br>Entrato in vigore mediante scambio di note l’11 gennaio 2002
 
-Entrato in vigore mediante scambio di note l’11 gennaio 2002
-
-(Stato 11 marzo 2020)
+(Stato 1° luglio 2021)
 
 Considerando che la Confederazione Svizzera <br>e <br>la Repubblica dell’India,
 
@@ -344,17 +342,17 @@ Linea 3 – Per la o le imprese designate dalla Svizzera
 (d) Ciascuna impresa designata può servire punti intermedi e/o punti oltre non specificati nelle sezioni I e II, a condizione che non siano esercitati diritti di traffico in quinta libertà.
 
 [^1]: RS 0.748.0
-[^2]: Nuovo testo giusta l’art. 1 del Prot. dell’11 mar. 2020, applicato provvisoriamente dall’11 mar. 2020 (RU 2021 521).
-[^3]: Nuovo testo giusta l’art. 2 del Prot. dell’11 mar. 2020, applicato provvisoriamente dall’11 mar. 2020 (RU 2021 521).
+[^2]: Nuovo testo giusta l’art. 1 del Prot. dell’11 mar. 2020, in vigore mediante scambio di note dal 1° lug. 2021 (RU 2021 521; 2022 271).
+[^3]: Nuovo testo giusta l’art. 2 del Prot. dell’11 mar. 2020, in vigore mediante scambio di note dal 1° lug. 2021 (RU 2021 521; 2022 271).
 [^4]: Questo par. del testo originale francese è stato rettificato mediante scambio di note del 20 mar. 2003 e dell’11 ago. 2004. La mod. è entrata in vigore l’11 ago. 2004. Lo scambio di note non è pubblicato nella RU.
-[^5]: Nuovo testo giusta l’art. 3 del Prot. dell’11 mar. 2020, applicato provvisoriamente dall’11 mar. 2020 (RU 2021 521).
+[^5]: Nuovo testo giusta l’art. 3 del Prot. dell’11 mar. 2020, in vigore mediante scambio di note dal 1° lug. 2021 (RU 2021 521; 2022 271).
 [^6]: RS 0.748.710.1
 [^7]: RS 0.748.710.2
 [^8]: RS 0.748.710.3
 [^9]: RS 0.748.710.31
-[^10]: Nuovo testo giusta l’art. 4 del Prot. dell’11 mar. 2020, applicato provvisoriamente dall’11 mar. 2020 (RU 2021 521).
-[^11]: Introdotto dall’art. 5 del Prot. dell’11 mar. 2020, applicato provvisoriamente dall’11 mar. 2020 (RU 2021 521).
-[^12]: Nuovo testo giusta l’art. 6 del Prot. dell’11 mar. 2020, applicato provvisoriamente dall’11 mar. 2020 (RU 2021 521).
+[^10]: Nuovo testo giusta l’art. 4 del Prot. dell’11 mar. 2020, in vigore mediante scambio di note dal 1° lug. 2021 (RU 2021 521; 2022 271).
+[^11]: Introdotto dall’art. 5 del Prot. dell’11 mar. 2020, in vigore mediante scambio di note dal 1° lug. 2021 (RU 2021 521; 2022 271).
+[^12]: Nuovo testo giusta l’art. 6 del Prot. dell’11 mar. 2020, in vigore mediante scambio di note dal 1° lug. 2021 (RU 2021 521; 2022 271).
 [^13]: v. nota 4 a piè di pagina.
 [^14]: v. nota 4 a piè di pagina.
 [^15]: [RU 1949 1612; 1987 581]
