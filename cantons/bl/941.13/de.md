@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941.13"
 title: "Verordnung über die Pflegeheimliste"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189774/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207326/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4170"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Pflegeheimliste
-Vom 5. Dezember 1995 (Stand 1. Juli 2020)
+Vom 5. Dezember 1995 (Stand 1. Juli 2021)
 
 Der Regierungsrat,
 gestützt auf § 74 der Verfassung des Kantons Basel-Landschaft vom 17. Mai
@@ -244,6 +244,16 @@ Inhalt geändert
 
 GS 2020.065
 
+01.06.2021
+
+01.07.2021
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2021.048
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.345
@@ -393,6 +403,16 @@ Inhalt geändert
 
 GS 2020.065
 
+Anhang 1
+
+01.06.2021
+
+01.07.2021
+
+Inhalt geändert
+
+GS 2021.048
+
 Anhang 2
 
 15.03.2016
@@ -437,7 +457,7 @@ GS 2019.080
 
 GS 32.345
 
-Anhang zu SGS 941.13, Stand 01.07.2020
+Anhang zu SGS 941.13, Stand 01.07.2021
 
 1
 
@@ -472,12 +492,9 @@ Füllinsdorf
 Altersheimstiftung Bürgergemeinde Gelterkinden
 Gelterkinden
 «zum eibach»
-Spitex CASA GmbH
-Hölstein
 Rosengarten Seniorenzentrum Laufental
 Laufen
-Laufen/
-BreitenZentrum Passwang
+Laufen/BreitenZentrum Passwang
 bach
 Alters- und Pflegeheim Homburg
 Läufelfingen
@@ -513,8 +530,7 @@ Senevita Sonnenpark AG
 Pratteln
 Alters- und Pflegeheim Moosmatt
 Reigoldswil
-9
-Senevita, Projekt auf dem Stöcklin-Areal
+Senevita, Projekt auf dem Stöcklin-Areal 9
 Reinach/Aesch
 Seniorenzentrum Aumatt
 Reinach
@@ -543,12 +559,6 @@ davon Demenzbetten
 
 4
 
-2
-
-13
-26
-
-8
 130
 
 35
@@ -566,6 +576,11 @@ davon Demenzbetten
 139
 
 24
+
+2
+
+13
+26
 
 40
 165
@@ -588,7 +603,7 @@ davon Demenzbetten
 
 24
 
-Fassung vom 11. August 2020 (GS 2020.065), rückwirkend in Kraft seit 1. Juli 2020.
+Fassung vom 01.06.2021 (GS 2021.048), in Kraft seit 1. Juli 2021.
 Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
 3 Davon werden 32 Betten als Gerontopsychiatriebetten betrieben (ehemals 24 Betten Psychiatrie Baselland).
 4 Integratives Pflegekonzept, Menschen mit einer demenziellen Erkrankung werden aufgenommen.
@@ -614,7 +629,7 @@ Gemäss Leistungsvereinbarung mit Gemeinde Allschwil.
 10
 29
 
-Anhang zu SGS 941.13, Stand 01.01.2020
+Anhang zu SGS 941.13, Stand 01.07.2021
 
 2
 
@@ -629,7 +644,7 @@ Thürnen
 
 138
 57
-3'324
+3'316
 
 21
 13
