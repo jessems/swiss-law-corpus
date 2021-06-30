@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/200234/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/208148/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2018 (Actuelle)
-Document généré le : 25.02.2021
+Entrée en vigueur dès le 01.07.2021 jusqu'au 31.08.2021 (Actuelle)
+Document généré le : 24.08.2021
 
 LOI
 sur le Grand Conseil
@@ -419,7 +419,7 @@ BLV 171.01.1)
 
 Art. 18
 
-Indemnités pour les séances du Grand Conseil
+Indemnités pour les séances du Grand Conseil 18
 
 1 L'indemnité de présence est fixée par séance.
 2 Lorsque, trente minutes après l'heure de convocation d'une séance, le quorum n'est pas atteint, la
@@ -429,6 +429,10 @@ séance est renvoyée. Les indemnités de présence et de déplacement sont dues
 
 député.
 
+4 Les indemnités des séances plénières sont dues aux députés lors d'absence pour maternité,
+
+paternité, ou adoption, pour une durée et aux conditions égales aux congés offerts au personnel de
+l'Etat de Vaud soumis à la loi sur le personnel.
 [D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
 
 BLV 171.01.1)
@@ -478,6 +482,12 @@ compris le président et les deux vice-présidents.
 2 Le secrétaire général participe aux séances avec voix consultative ; le chancelier peut être invité.
 3 Pour le surplus, le Bureau s'organise librement, sous réserve de l'article 22.
 
+18
+
+Modifié par la loi du 20.04.2021 entrée en vigueur le 01.07.2021
+
+7
+
 Art. 22
 
 Election
@@ -490,8 +500,6 @@ aux vacances dans les meilleurs délais.
 
 pendant une année. A l'issue de son année présidentielle, le président est réputé démissionnaire du
 Bureau.
-
-7
 
 3 L'élection des membres du Bureau a lieu au scrutin de liste ; l'élection chaque année du président et
 
@@ -538,6 +546,12 @@ Grand Conseil.
 BLV 171.01.1)
 [E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
 
+3
+
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+
+8
+
 Art. 24
 
 Compétence en cas d'absence prolongée d'un député
@@ -553,12 +567,6 @@ Organisation
 1 Le Bureau se réunit régulièrement, aussi souvent que les affaires l'exigent, sur convocation du
 
 président ou à la demande de la majorité de ses membres.
-
-3
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-
-8
 
 2 Le Bureau peut décider d'inviter à l'une ou l'autre de ses séances, à titre consultatif, des personnes
 
@@ -621,6 +629,8 @@ Conseil par l'intermédiaire de son président.
 personnel, en matières financière, comptable et informatique, sous réserve des dispositions contenues
 dans la présente loi.
 
+9
+
 Art. 28
 
 Mission et tâche du Service
@@ -638,8 +648,6 @@ Collaboration de l'administration
 1 Les services de l'administration apportent leur appui au Secrétariat général du Grand Conseil dans
 
 l'accomplissement de sa mission.
-
-9
 
 Art. 30
 
@@ -686,6 +694,14 @@ réserve des dispositions particulières prévues par la présente loi.
 
 législature 2013-2017 (BLV 171.015)
 
+Modifié par la loi du 13.12.2017 entrée en vigueur le 01.03.2018
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+11 Modifié par la loi du 04.06.2013 entrée en vigueur le 01.09.2013
+17
+7
+
+10
+
 Section IV
 Art. 32
 
@@ -704,15 +720,6 @@ groupe existant.
 4 Les groupes sont reconnus par le Bureau du Grand Conseil en exercice avant le début de la législature
 
 et pour toute la durée de celle-ci.
-
-Modifié par la loi du 13.12.2017 entrée en vigueur le 01.03.2018
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-11 Modifié par la loi du 04.06.2013 entrée en vigueur le 01.09.2013
-13 Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
-17
-7
-
-10
 
 Art. 32a
 
@@ -754,6 +761,12 @@ Conseil ou à un autre service de l'Etat pour se réunir.
 
 3 Les réunions de ces groupes ne donnent lieu à aucune indemnité.
 
+13
+
+Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
+
+11
+
 Section V
 Art. 34
 
@@ -775,15 +788,6 @@ Budget du Grand Conseil
 Budget, investissement, personnel 7
 
 1 Le Grand Conseil dispose pour ses besoins propres de ressources financières inscrites au budget.
-
-13
-7
-
-Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-11
-
 2 La procédure budgétaire décidée par le Conseil d'Etat s'applique sous réserve de la présente loi.
 3 Suivant les instructions du Bureau, le Secrétariat général élabore un projet de budget, qui est transmis
 
@@ -825,6 +829,12 @@ ou égal à un million de francs et par la Commission des finances au-delà.
 
 sur proposition du Bureau du Grand Conseil. La Commission des finances est nantie du préavis du
 Département des finances[H] .
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+12
+
 [H] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
 [I] Loi du 20.09.2005 sur les finances (BLV 610.11)
 
@@ -845,12 +855,6 @@ Type de commissions 7
 surveillance, thématiques ou ad hoc. Il est en outre institué une commission de rédaction.
 
 2 Dans des cas exceptionnels, une commission d'enquête parlementaire peut être instituée.
-
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-12
 
 Art. 38
 
@@ -896,6 +900,12 @@ commissions, l'article 10, alinéas 3 à 5 est applicable par analogie.
 
 peuvent mandater des experts.
 
+7
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+13
+
 6 Les moyens des commissions de surveillance sont réservés.
 
 Art. 40
@@ -916,11 +926,6 @@ Vacance et remplacement
 [D] Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil (
 
 BLV 171.01.1)
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-13
 
 Art. 42
 
@@ -970,6 +975,7 @@ de minorité sont soumis à la même procédure que les rapports de majorité, p
 
 commission doit en informer par écrit le Bureau du Grand Conseil et établir une communication à
 l'attention des députés. Le règlement définit les modalités.
+14
 
 Section II
 
@@ -991,11 +997,6 @@ sans suppléants.
 2 Elles sont élues par le Grand Conseil lors de la première réunion de chaque législature, et pour la
 
 durée de celle-ci.
-13
-
-Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
-
-14
 
 3 Elles sont constituées en tenant compte du poids respectif des groupes politiques
 
@@ -1047,6 +1048,14 @@ c) Commission des finances 7
 
 sur les objets relevant de la compétence de cette dernière en vertu de la loi sur les finances[I].
 
+13
+7
+
+Modifié par la loi du 24.03.2015 entrée en vigueur le 01.07.2017
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+
+15
+
 2 A leur demande, les membres du Conseil d'Etat peuvent être présents lors de la discussion du budget,
 
 des comptes et des crédits supplémentaires de leur département.
@@ -1058,12 +1067,6 @@ ou de leurs collaborateurs.
 4 L'article 43 est applicable aux autres objets traités par la Commission des finances.
 
 [I] Loi du 20.09.2005 sur les finances (BLV 610.11)
-
-7
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-
-15
 
 Art. 50
 
@@ -1120,6 +1123,14 @@ communication en fonction de la nature des informations requises.
 
 commissions en matière de gestion et de finances.
 
+7
+10
+
+Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
+Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
+
+16
+
 [J] Loi du 12.03.2013 sur le Contrôle cantonal des finances (BLV 614.11)
 [K] Loi du 12.03.2013 sur la Cour des comptes (BLV 614.05)
 
@@ -1131,14 +1142,6 @@ Interférences
 
 particulier d'une autre commission, les commissions en matière de gestion et de finances consultent la
 commission concernée.
-
-7
-10
-
-Modifié par la loi du 05.04.2011 entrée en vigueur le 01.07.2011
-Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
-
-16
 
 Art. 52
 
@@ -1188,6 +1191,8 @@ mission.
 
 avoir informé le Conseil d'Etat.
 
+17
+
 Sous-section II
 Art. 54
 
@@ -1208,14 +1213,6 @@ des problèmes ;
 présente au Grand Conseil un rapport sur la gestion de l'année précédente et, cas échéant, sur des
 faits de l'année en cours dans la mesure où ils sont en relation avec la gestion de l'année
 précédente ;
-
-6
-10
-
-Modifié par la loi du 08.03.2011 entrée en vigueur le 01.06.2011
-Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
-
-17
 
 -
 
@@ -1266,10 +1263,18 @@ Compétence
 
 -
 
+6
+10
+
 préavise sur le budget, la planification financière, le rapport sur l'endettement, les crédits
 supplémentaires, les comptes de l'Etat, les plafonds d'emprunts, la loi annuelle d'impôt et, le cas
 échéant, sur les propositions de mesures d'assainissement, conformément à l'article 165 de la
 Constitution cantonale [A] ;
+
+Modifié par la loi du 08.03.2011 entrée en vigueur le 01.06.2011
+Modifié par la loi du 12.03.2013 entrée en vigueur le 01.01.2014
+
+18
 
 -
 
@@ -1285,8 +1290,6 @@ s'assure qu'il a été tenu compte des observations présentées précédemment 
 exécute les mandats spécifiques que le Grand Conseil lui confie.
 [A] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [I] Loi du 20.09.2005 sur les finances (BLV 610.11)
-
-18
 
 Art. 56a
 
@@ -1338,11 +1341,6 @@ au fonctionnement de la Commission de haute surveillance.
 4 Pour le surplus, les tâches et moyens de la Commission de haute surveillance sont définis par une loi
 
 spéciale.
-
-5 Un député ne peut siéger à la fois dans la Commission de présentation et dans la Commission de
-
-haute surveillance.
-
 2
 12
 6
@@ -1352,6 +1350,10 @@ Modifié par la loi du 24.09.2013 entrée en vigueur le 01.01.2014
 Modifié par la loi du 08.03.2011 entrée en vigueur le 01.06.2011
 
 19
+
+5 Un député ne peut siéger à la fois dans la Commission de présentation et dans la Commission de
+
+haute surveillance.
 
 Section III
 Art. 59
