@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Federal Act of 25 September 2020 on the Statutory Principles for Federal Council Ordinances on Combating the COVID-19 Epidemic (COVID-19 Act)"
 lang: "en"
-version: "2021-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210619/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210619-en-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20210701/en/xml/fedlex-data-admin-ch-eli-cc-2020-711-20210701-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Federal Act<br>on the Statutory Principles <br>for Federal Council Ordinances on
 
 (COVID-19 Act)
 
-of 25 September 2020 (Status as of 19 June 2021)
+of 25 September 2020 (Status as of 1 July 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -341,8 +341,8 @@ The Federal Council shall take the following measures in the media industry:
 - c. The subscription costs for the basic text services from the news agency Keystone-SDA shall, in relation to the rights of use for electronic media, be covered at the tariffs applicable on 1 June 2020 from as yet unused revenues from the radio and television charges; a cost ceiling of 10 million francs must be complied with.
 - d.[^69]
   The Federal Office of Communications may in response to an application make payments from radio and television fee revenues to the following private radio and television companies:
-  - 1. commercial radio stations with a valid FM licence,
-  - 2. complementary radio stations with a licence,
+  - 1. commercial radio stations with a valid FM licence;
+  - 2. complementary radio stations with a licence;
   - 3. licensed regional TV stations.
 
 <sup>1bis</sup> The payments under paragraph 1 letter d shall be made on the basis of the documented fall in revenues from advertising and sponsorship between 2019 and 2021, whereby a maximum of 20 million francs may be paid. The provision of this assistance is conditional on the recipient providing a written assurance to the Federal Office of Communications that it will repay the money received if it pays a dividend for 2021.[^70]
@@ -545,9 +545,9 @@ The Federal Council shall regulate the implementation of the measures under this
 [^78]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
 [^79]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
 [^80]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2023 (AS 2021 153; BBl 2021 285).
-[^81]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Dec. 2020 to 31 June 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285).
+[^81]: Inserted by No I of the FA of 18 Dec. 2020 (Culture. Hardship Cases. Sport, Unemployment Insurance, Fixed Penalty Fines), in force from 1 Dec. 2020 to 31 Dic 2021 (AS 2020 5821, 2021 153 354; BBl 2020 8819, 2021 285 1093).
 [^82]: SR 837.0
-[^83]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021, Abs. 1 in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2021 153, 2021 354; BBl 2021 28. 2021 1935).
+[^83]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021, para. 1 in force from 1 Sept. 2020 to 31 Dec. 2021 (AS 2021 153, 2021 354; BBl 2021 285. 2021 1935).
 [^84]: SR 837.0
 [^85]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2022 (AS 2021 153; BBl 2021 285).
 [^86]: Inserted by No I of the FA of 19 March 2021 (Hardship Cases, Unemployment Insurance, Childcare, Creative Artists, Events), in force from 20 March 2021 to 31 Dec. 2021 (AS 2021 153; BBl 2021 285).
