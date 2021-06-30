@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.15"
 title: "Entschädigungsreglement der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2021-01-01"
-source: "https://zh.odat.ch/cc/182.15-111.html"
+version: "2021-07-01"
+source: "https://zh.odat.ch/cc/182.15-113.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23707"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -124,24 +124,27 @@ Der Spesenersatz der Mitglieder des Synodalrates richtet sich sinngemäss nach d
 
 ## II. Entschädigung Kommissionen[^6]
 
-###### Art. 15a[^6] Grundentschädigung
+###### Art. 15a[^7] Präsidentin oder Präsident der Aufsichtskommission über Kirchgemeinden und Zweckverbände
 
-Den Mitgliedern der Aufsichtskommission über Kirchgemeinden und Zweckverbände wird folgende Grundentschädigung ausgerichtet:
+<sup>1</sup> Die Entschädigung der Präsidentin oder des Präsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 21, Leistungsstufe 12, gemäss Anstellungsordnung[^8].
 
-- a. für die Mitglieder Fr. 3000 pro Jahr,
-- b. für die Vizepräsidentin oder den Vizepräsidenten Fr. 4500 pro Jahr,
-- c. für die Präsidentin oder den Präsidenten Fr. 6000 pro Jahr.
+<sup>2</sup> Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
-###### Art. 15b[^6] Entschädigung für Visitationen und Sitzungen
+###### Art. 15b[^7] Vizepräsidentinnen oder Vizepräsidenten der Aufsichtskommission über Kirchgemeinden und Zweckverbände
 
-Die Entschädigung für die Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände für Visitationen und Sitzungen beträgt:
+<sup>1</sup> Die Entschädigung der Vizepräsidentinnen oder Vizepräsidenten bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 20, Leistungsstufe 12, gemäss Anstellungsordnung.
 
-- a. für Visitationen pauschal Fr. 240,
-- b. für Sitzungen Fr. 60 pro Stunde.
+<sup>2</sup> Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
 
-###### Art. 15c[^6] Spesenersatz
+###### Art. 15c[^7] Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände
 
-Der Spesenersatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
+<sup>1</sup> Die Entschädigung der Mitglieder bemisst sich nach dem zeitlichen Jahresaufwand. Grundlage für die Bemessung ist die Lohnklasse 19, Leistungsstufe 12, gemäss Anstellungsordnung.
+
+<sup>2</sup> Die Auszahlung erfolgt monatlich gemäss dem Arbeitsrapport.
+
+###### Art. 15d[^9] Spesenersatz der Mitglieder der Aufsichtskommission über Kirchgemeinden und Zweckverbände
+
+Der Spesensatz richtet sich sinngemäss nach den Bestimmungen der Anstellungsordnung.
 
 # C. Rekurskommission
 
@@ -175,3 +178,6 @@ Für den Synodalrat beträgt die Jahresentschädigung ab dem 1. Januar 2010 bis 
 [^4]: Fassung gemäss Berichtigung vom 2. Juli 2010 (OS 65, 479).
 [^5]: Eingefügt durch B vom 10. September 2020 (OS 75, 479; ABl 2020-09-25). In Kraft seit 1. Januar 2021.
 [^6]: Eingefügt durch B vom 12. April 2018 (OS 73, 197; ABl 2018-05-04). In Kraft seit 1. Juli 2018.
+[^7]: Fassung gemäss B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
+[^8]: LS 182.41.
+[^9]: Eingefügt durch B vom 15. April 2021 (OS 76, 195; ABl 2021-04-30). In Kraft seit 1. Juli 2021.
