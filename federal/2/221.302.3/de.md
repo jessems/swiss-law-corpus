@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2007-534-20200101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2007-534-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Zulassung und Beaufsichtigung <br>der Revisorinnen und R
 
 (Revisionsaufsichtsverordnung, RAV)
 
-vom 22. August 2007 (Stand am 1. Januar 2020)
+vom 22. August 2007 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -98,7 +98,7 @@ Ein Revisionsunternehmen verfügt über eine genügende Führungsstruktur zur Ü
 - a. ein internes Qualitätssicherungssystem aufweist;
 - b. die Angemessenheit und die Wirksamkeit der Grundsätze und Massnahmen der Qualitätssicherung überwacht.
 
-<sup>2</sup> …[^13]
+<sup>2</sup> ...[^13]
 
 ###### Art. 9a[^14] Zulassung von Revisionsunternehmen mit Sitz im Ausland
 
@@ -157,9 +157,9 @@ Die Aufsichtsbehörde erteilt Zulassungen an staatlich beaufsichtigte Revisionsu
 - a<sup>bis</sup>.[^25] Personen nach Artikel 1*b* BankG;
 - b. Versicherungsunternehmen gemäss Versicherungsaufsichtsgesetz vom 17. Dezember 2004[^26];
 - c.[^27] Fondsleitungen und Verwalter von Kollektivvermögen gemäss FINIG, Anlagefonds, SICAV, Kommanditgesellschaften für kollektive Kapitalanlagen, SICAF, Depotbanken sowie Vertreterinnen und Vertreter ausländischer kollektiver Kapitalanlagen gemäss Kollektivanlagengesetz vom 23. Juni 2006[^28];
-- d.[^29] …
+- d.[^29] ...
 
-<sup>2</sup> …[^30]
+<sup>2</sup> ...[^30]
 
 ###### Art. 11b[^31] Ausreichende Organisation
 
@@ -287,9 +287,9 @@ Die Vorschriften zur Unabhängigkeit (Art. 11 RAG und 728 OR) sind bei der Prüf
 
 ###### Art. 13
 
-<sup>1</sup> …[^59]
+<sup>1</sup> ...[^59]
 
-<sup>2</sup> …[^60]
+<sup>2</sup> ...[^60]
 
 ###### Art. 14 Mitwirkungspflicht
 
@@ -359,7 +359,7 @@ Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
 - g<sup>bis</sup>.[^70] gegebenenfalls Hinweise zur Gewährleistung der Nachvollziehbarkeit der Einträge, insbesondere bei Umstrukturierungen;
 - h. gegebenenfalls einen Hinweis auf die Mitgliedschaft in einem Berufsverband;
 - i. gegebenenfalls spezialgesetzliche Zulassungen im Schweizer Prüfwesen, einschliesslich des Namens und der Adresse der Zulassungsbehörde;
-- j.[^71] …
+- j.[^71] ...
 
 ###### Art. 21[^72] Spezialgesetzliche Zulassungen
 
@@ -511,7 +511,7 @@ Die Aufsichtsbehörde anerkennt ein Prüfungsreglement, wenn:
 
 <sup>1</sup> Die Direktorin oder der Direktor sowie das Personal der Aufsichtsbehörde müssen von der Revisionsbranche unabhängig sein.
 
-<sup>2</sup> …[^84]
+<sup>2</sup> ...[^84]
 
 ###### Art. 36 Paritätisches Organ des Vorsorgewerkes
 
@@ -547,7 +547,7 @@ Die Gebühr pro Zulassung beträgt für:[^87]
 - a. natürliche Personen: 800 Franken;
 - b. Revisionsunternehmen: 1500 Franken.
 
-<sup>3</sup> …[^88]
+<sup>3</sup> ...[^88]
 
 <sup>4</sup> Bei aussergewöhnlichem Aufwand wird die doppelte Gebühr erhoben. Auslagen werden gesondert in Rechnung gestellt.
 
@@ -555,7 +555,7 @@ Die Gebühr pro Zulassung beträgt für:[^87]
 
 <sup>6</sup> Stellt ein staatlich beaufsichtigtes Revisionsunternehmen mehrere Zulassungsgesuche gleichzeitig, so werden die Zulassungsgebühren nach Aufwand erhoben.[^89]
 
-<sup>7</sup> …[^90]
+<sup>7</sup> ...[^90]
 
 <sup>8</sup> Prüft ein staatlich beaufsichtigtes Revisionsunternehmen nur Personen nach Artikel 1*b* BankG[^91] (Art. 11*a* Abs. 1 Bst. a<sup>bis</sup>), so beträgt die Gebühr 1500 Franken.[^92]
 
@@ -569,7 +569,7 @@ Die Gebühr pro Zulassung beträgt für:[^87]
 
 <sup>1</sup> Für übrige Verfügungen und Dienstleistungen wird eine Gebühr nach Zeitaufwand erhoben. Der Stundenansatz beträgt 250 Franken.
 
-<sup>2</sup> …[^93]
+<sup>2</sup> ...[^93]
 
 ###### Art. 41 Anpassung an die Teuerung
 
@@ -581,7 +581,7 @@ Das Eidgenössische Justiz- und Polizeidepartement kann die Gebührenansätze an
 
 <sup>2</sup> Die Aufsichtsabgabe ergibt sich aus dem Verhältnis der Prüfhonorare des einzelnen Revisionsunternehmens zur Summe aller Prüfhonorare, welche die staatlich beaufsichtigten Revisionsunternehmen verbuchen. Sie beträgt mindestens 10 000 Franken.
 
-<sup>2bis</sup> …[^94]
+<sup>2bis</sup> ...[^94]
 
 <sup>2ter</sup> Die Aufsichtsabgabe für staatlich beaufsichtigte Revisionsunternehmen, die nur Personen nach Artikel 1*b* BankG[^95] prüfen, beträgt mindestens 2500 Franken.[^96]
 
@@ -704,21 +704,22 @@ II
 
 Die nachfolgenden Verordnungen werden wie folgt geändert:
 
-…[^112]
+...[^112]
 
 Anhang 2
 
 (Art. 10 Abs. 2)
 
-# Liste der anerkannten ausländischen Revisionsaufsichtsbehörden
+# Liste der anerkannten ausländischen<br>Revisionsaufsichtsbehörden
 
 - Australien Australian Securities and Investments Commission (ASIC)
-- Belgien College van Toezicht op de Bedrijfsrevisoren / Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
+- Belgien College van Toezicht op de Bedrijfsrevisoren / <br> Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
 - Bermuda Bermuda Public Accountability Board
 - Brasilien Comissão de Valores Mobiliários (CVM)
 - Bulgarien Commission for Public Oversight of Statutory Auditors (CPOSA)
+- China China Securities Regulatory Commission (CSRC)
 - Dänemark Danish Business Authority (DBA)
-- Deutschland Abschlussprüferaufsichtstelle (APAS)
+- Deutschland Abschlussprüferaufsichtsstelle (APAS)
 - Finnland Finnish Patent and Registration Office, Auditor Oversight Unit (PRH)
 - Frankreich Haut Conseil du commissariat aux comptes (H3C)
 - Griechenland Hellenic Accounting and Auditing Standards Oversight Board (ELTE)
@@ -734,9 +735,9 @@ Anhang 2
 - Kanada Canadian Public Accountability Board (CPAB)
 - Katar Qatar Financial Centre Authority (QFC)
 - Kroatien Croatian Audit Public Oversight Committee (APOC)
-- Lettland Ministry of Finance, Department of Taxes Administration and Accounting Policy, Audit Oversight Commission
+- Lettland Ministry of Finance, Department of Taxes Administration and<br> Accounting Policy, Audit Oversight Commission
 - Liechtenstein Finanzmarktaufsicht (FMA)
-- Litauen Authority of Audit, Accounting, Property Valuation and Insolvency Management (AAAPVIM)
+- Litauen Authority of Audit, Accounting, Property Valuation and <br> Insolvency Management (AAAPVIM)
 - Luxemburg Commission de Surveillance du Secteur Financier (CSSF)
 - Malta Ministry of Finance, The Economy & Investment
 - Mauritius Financial Reporting Council (FRC)
@@ -754,7 +755,10 @@ Anhang 2
 - Spanien Accounting and Auditing Institute
 - Südafrika Independent Regulatory Board for Auditors (IRBA)
 - Südkorea Financial Services Commission (FSC), Securities and Futures Commission (SFC) und Financial Supervisory Service (FSS)
-- [tab] Taiwan (Chinesisches Taipei) Financial Supervisory Commission (FSC)
+- Taiwan Financial Supervisory Commission (FSC)
+
+(Chinesisches Taipei)
+
 - Thailand Securities and Exchange Commission (SEC)
 - Tschechien Public Audit Oversight Board (RVDA)
 - Türkei Public Oversight Accounting and Auditing Standards Authority (POA) und Capital Markets Board of Turkey (CMB)

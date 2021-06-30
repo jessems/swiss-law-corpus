@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordonnance du 22 août 2007 sur l'agrément et la surveillance des réviseurs (Ordonnance sur la surveillance de la révision, OSRev)"
 short: "OSRev"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-534-20200101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-534-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’agrément et la surveillance des réviseurs
 
 (Ordonnance sur la surveillance de la révision, OSRev)
 
-du 22 août 2007 (Etat le 1<sup>er</sup> janvier 2020)
+du 22 août 2007 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral,
 
@@ -710,26 +710,28 @@ Annexe 2
 
 (art. 10, al. 2)
 
-# Liste des autorités étrangères de surveillance de la révision reconnues
+# Liste des autorités étrangères de surveillance <br>de la révision reconnues
 
 - Afrique du Sud Independent Regulatory Board for Auditors (IRBA)
-- Allemagne Abschlussprüferaufsichtsstelle (APAS)
+- Allemagne Abschlussprüferaufsichtstelle (APAS)
 - Australie Australian Securities and Investments Commission (ASIC)
 - Autriche Abschlussprüferaufsichtsbehörde (APAB)
-- Belgique College van Toezicht op de Bedrijfsrevisoren / Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
+- Belgique College van Toezicht op de Bedrijfsrevisoren / <br> Collège de Supervision des Réviseurs d’Entreprises (CTBR/CSRE)
 - Bermudes Bermuda Public Accountability Board (BPAB)
 - Brésil Comissão de Valores Mobiliários (CVM)
 - Bulgarie Commission for Public Oversight of Statutory Auditors (CPOSA)
 - Canada Canadian Public Accountability Board (CPAB)
-- Corée du sud Financial Services Commission (FSC), Securities and Futures Commission (SFC) et Financial Supervisory Service (FSS)
+- Chine China Securities Regulatory Commission (CSRC)
+- Corée du Sud Financial Services Commission (FSC), Securities and Futures Commission (SFC) et Financial Supervisory Service (FSS)
 - Croatie Croatian Audit Public Oversight Committee (APOC)
 - Danemark Danish Business Authority (DBA)
 - Espagne Accounting and Auditing Institute
+- États-Unis Public Company Accounting Oversight Board (PCAOB)
 - Finlande Finnish Patent and Registration Office, Auditor Oversight Unit (PRH)
 - France Haut Conseil du commissariat aux comptes (H3C)
 - Grèce Hellenic Accounting and Auditing Standards Oversight Board (ELTE)
 - Guernsey Guernsey Registry
-- Hongrie Auditors’ Public Oversight Authority (Ministry for National Economy)
+- Hongrie Auditors’ Public Oversight Authority (Ministry for National <br> Economy)
 - Île de Man Isle of Man Financial Services Authority (IoMFSA)
 - Indonésie Pusat Pembinaan Profesi Keuangan (PPPK), Secretariat General, Ministry of Finance
 - Irlande Irish Auditing & Accounting Supervisory Authority (IAASA)
@@ -737,15 +739,14 @@ Annexe 2
 - Italie Commissione Nazionale per le Società e la Borsa (CONSOB)
 - Japon Certified Public Accountants and Auditing Oversight Board (CPAAOB)
 - Jersey Jersey Financial Services Commission (JFSC)
-- Lettonie Ministry of Finance, Department of Taxes Administration and
-- Accounting Policy, Audit Oversight Commission
+- Lettonie Ministry of Finance, Department of Taxes Administration and<br> Accounting Policy, Audit Oversight Commission
 - Liechtenstein Finanzmarktaufsicht (FMA)
-- Lituanie Authority of Audit, Accounting, Property Valuation and Insolvency Management (AAAPVIM)
+- Lituanie Authority of Audit, Accounting, Property Valuation and <br> Insolvency Management (AAAPVIM)
 - Luxembourg Commission de Surveillance du Secteur Financier (CSSF)
 - Malte Ministry of Finance, The Economy & Investment
 - Maurice Financial Reporting Council (FRC)
 - Norvège Finanstilsynet
-- Nouvelle-Zélande Financial Markets Authority (FMA)
+- Nouvelle- Zélande Financial Markets Authority (FMA)
 - Pays-Bas Authority for the Financial Markets (AFM)
 - Pologne Audit Oversight Commission (AOC)
 - Portugal Securities Market Commission
@@ -756,11 +757,13 @@ Annexe 2
 - Slovaquie Auditing Oversight Authority
 - Slovénie Agency for Public Oversight of Auditing (APOA)
 - Suède Swedish Inspectorate of Auditors
-- [tab] Taïwan (Taipei chinois) Financial Supervisory Commission (FSC)
+- Taïwan Financial Supervisory Commission (FSC)
+
+(Taipei chinois)
+
 - Tchéquie Public Audit Oversight Board (RVDA)
 - Thaïlande Securities and Exchange Commission (SEC)
 - Turquie Public Oversight Accounting and Auditing Standards Authority (POA) et Capital Markets Board of Turkey (CMB)
-- États-Unis Public Company Accounting Oversight Board (PCAOB)
 
 [^1]: RS 221.302
 [^2]: RS 220
