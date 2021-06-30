@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "311.1"
 title: "Gesetz über das kantonale Strafrecht"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/119983/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21722"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über das kantonale Strafrecht (KStrG)
-vom 09.04.2009 (Stand 01.01.2020)
+vom 09.04.2009 (Stand 01.07.2021)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 335 Absatz 1 des Schweizerischen Strafgesetzbuches
@@ -135,13 +135,10 @@ b
 andere zur Nachtruhezeit durch übermässigen Lärm stört,
 sich öffentlich ein unanständiges Benehmen zuschulden kommen lässt.
 
-Art. 13
-Abgabe von Suchtmitteln an Jugendliche
-1
-Wer einer Person unter 18 Jahren Spirituosen oder Tabak abgibt, ohne die elterliche Sorge innezuhaben, wird mit Busse bestraft.
-2
+Art. 13 *
 
-Wer einer Person unter 16 Jahren alkoholische Getränke abgibt, ohne die elterliche Sorge innezuhaben, wird mit Busse bestraft.
+…
+
 Art. 14
 Falscher Alarm
 1
@@ -155,16 +152,16 @@ Verweigerung der Namensangabe
 Wer einer Behörde oder einem ihrer Organe, die sich ordnungsgemäss ausweisen, auf berechtigte Aufforderung hin die Angaben zum Namen oder zur
 Wohn- oder Meldeadresse verweigert oder unrichtige Angaben macht, wird mit
 Busse bis zu 1000 Franken bestraft. *
-
-311.1
-
-4
-
 Art. 16
 Beschädigung von Bekanntmachungen
 1
 Wer öffentlich angeschlagene amtliche Bekanntmachungen oder befugterweise angebrachte Plakate böswillig wegnimmt, abreisst, entstellt oder besudelt,
 wird mit Busse bis zu 1000 Franken bestraft.
+
+311.1
+
+4
+
 Art. 17
 Gefährdung durch Tiere
 1
@@ -227,22 +224,27 @@ Inkraftsetzung auf den 1. Januar 2011
 Beschluss
 09.04.2009
 10.02.2019
+07.03.2021
 
 Inkrafttreten
 01.01.2011
 01.01.2020
+01.07.2021
 
 Element
 Erlass
 Art. 15 Abs. 1
+Art. 13
 
 Änderung
 Erstfassung
 geändert
+aufgehoben
 
 BAG-Fundstelle
 10-57
 19-077
+21-044
 
 7
 
@@ -251,20 +253,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 13
 Art. 15 Abs. 1
 
 Beschluss
 09.04.2009
+07.03.2021
 10.02.2019
 
 Inkrafttreten
 01.01.2011
+01.07.2021
 01.01.2020
 
 Änderung
 Erstfassung
+aufgehoben
 geändert
 
 BAG-Fundstelle
 10-57
+21-044
 19-077
