@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/5"
 title: "Verordnung zum Spezialfonds Härtefallunterstützungen für Unternehmen im Zusammenhang mit der Covid-19-Pandemie"
 lang: "de"
-version: "2021-04-27"
-source: "https://www.lexfind.ch/tolv/206294/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207439/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33135"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ VIII A/61/5
 Verordnung zum Spezialfonds Härtefallunterstützungen
 für Unternehmen im Zusammenhang mit der Covid-19Pandemie
 (kantonale Härtefallverordnung, kHFV)
-Vom 22. Dezember 2020 (Stand 27. April 2021)
+Vom 22. Dezember 2020 (Stand 1. Juli 2021)
 
 Der Regierungsrat,
 gestützt auf die Covid-19-Härtefallverordnung1),
@@ -77,6 +77,12 @@ H = 0.025 (A1 + A2) ≤ 1 000 000 ≤ 40 000 pro VZÄ
 *
 2b
 …… *
+2c
+Ist der Umsatz des Unternehmens im Vergleich zum durchschnittlichen
+der Jahre 2018 und 2019 um mehr als 70 Prozent zurückgegangen, berechnet sich der individuelle Härtefallbeitrag (H) nach folgender Formel (in Franken), wobei die Fixkostenmaximierung nach Absatz 1 diesfalls nicht gilt und
+höchstens der jeweils tiefste Betrag zur Auszahlung gelangt:
+H = 0.5 (A1 + A2) - B - C - D - E ≤ 0.15 (A1 + A2) ≤ 1 500 000 ≤ 120 000 pro
+VZÄ *
 3
 Für die Formeln in den Absätzen 2 und 2a gilt: *
 A1:
@@ -94,6 +100,14 @@ Beiträge aus dem kantonalen Fonds zur vorübergehenden Unterstützung von Selbs
 F: *
 ……
 VZÄ: * Vollzeitäquivalent.
+3a
+Die VZÄ werden auf ganze Zahlen aufgerundet. *
+3b
+Der eigene Aufwand für externes Personal im Durchschnitt der Jahre 2018
+und 2019 im Umfang von 100 000 Franken entspricht im vorliegenden Zusammenhang einem VZÄ. *
+3c
+Bei unentgeltlicher Tätigkeit entfällt die Beitragsbeschränkung anhand der
+VZÄ. *
 4
 …… *
 4a
@@ -102,6 +116,10 @@ hart trifft, kann abweichend von Absatz 2a der Wert pro VZÄ bis höchstens
 80 000 und der Beitragssatz bis zwanzig Prozent erhöht werden. *
 5
 Es besteht weder Anspruch auf Unterstützung noch auf vollständige Ausschöpfung des sich nach diesem Artikel ergebenden Beitrags. *
+
+2
+
+VIII A/61/5
 Art. 3a *
 
 Unterstützungsbeiträge für Unternehmen mit einem Jahresumsatz über fünf Millionen Franken
@@ -115,21 +133,30 @@ a.
 der Umsatzrückgang nach Artikel 5 Covid-19-Härtefallverordnung
 wird mit dem tatsächlichen Fixkostenanteil multipliziert;
 b.
-fällt der damit errechnete Beitrag tiefer aus als der errechnete Beitrag gemäss Artikel 3 Absatz 2, gelangt letztere Berechnung (mit
+fällt der damit errechnete Beitrag tiefer aus als der errechnete Bei trag gemäss Artikel 3 Absatz 2, gelangt letztere Berechnung (mit
 Ausnahme des Maximalbeitrags) zur Anwendung;
 c.
 in jedem Fall erhält ein Unternehmen maximal den bundesrechtlich
 festgelegten Beitrag gemäss Artikel 8b–8d Covid-19-Härtefallverordnung.
 1
 
-2
+Art. 3b *
 
-VIII A/61/5
+Unterstützungsbeiträge für individuelle kantonale Härtefälle
+
+Ergänzend zu bereits erbrachten kantonalen Leistungen zur Abfederung
+der Folgen der Covid-19-Pandemie, können die Härtefallbeiträge nach Artikel 3 und 3a für Unternehmen der Tourismus- oder Eventbranche im Rahmen und unter den Voraussetzungen von Artikel 15 Covid-19-Härtefallverordnung maximal verdreifacht werden.
+2
+Unternehmen, deren branchenspezifische Covid-19-Finanzhilfe geringer
+ausgefallen ist als eine Härtefallhilfe nach bisherigem Recht ausfallen würde,
+kann der Differenzbetrag gestützt auf und im Rahmen von Artikel 15 Covid19-Härtefallverordnung ausbezahlt werden.
+1
+
 Art. 4
 
 Beitragsgesuche
 
-Beitragsgesuche sind bis spätestens am 31. Dezember 2021 bei der Kontaktstelle für Wirtschaft einzureichen.
+Beitragsgesuche sind bis spätestens am 30. September 2021 bei der Kontaktstelle für Wirtschaft einzureichen. *
 2
 Die Gesuche sind digital einzureichen. Es werden keine Einzelberatungen
 angeboten.
@@ -145,7 +172,11 @@ d. *
 Jahresrechnungen 2018 und 2019 (falls vorhanden revidiert) sowie
 provisorische Jahresrechnung 2020 oder mindestens Abrechnung
 zum mehrwertsteuerpflichtigen Umsatz über 12 konsekutive Monate 2020/21;
-e.
+1
+
+3
+
+VIII A/61/5
 unterschriebene Kopie der Identitätskarte (hinten und vorne, farbig);
 e1. *
 Beleg über nötige Massnahmen, welche zum Schutz der Liquidität
@@ -172,11 +203,8 @@ gegebenenfalls weitere Dokumente, namentlich Bestätigungen
 4
 Unternehmen nach Artikel 5b Covid-19-Härtefallverordnung haben den
 Umsatz des Jahres 2020 nicht zu belegen (Bst. d) und brauchen die in Absatz 3 Buchstabe e1 und i bezeichneten Unterlagen nicht einzureichen. *
-1
+e.
 
-3
-
-VIII A/61/5
 Art. 5
 
 Gesuchprüfung, Auszahlung
@@ -200,7 +228,11 @@ Missbrauchbekämpfung
 Die kantonale Finanzkontrolle führt laufend Stichproben durch. Sie kann
 Hilfspersonen beiziehen. Dabei überprüft sie die Gesuchunterlagen vertieft
 und namentlich auch die Mittelverwendung nach Artikel 6 Covid-19-Härtefallverordnung. *
-2
+1
+
+4
+
+VIII A/61/5
 Sie kann Beiträge zurückfordern, namentlich wenn: *
 a.
 sich Gesuchangaben als unrichtig oder unvollständig erweisen;
@@ -211,9 +243,9 @@ verwendet.
 3
 Verstösse gegen diese Verordnung können mit Busse bis zu 5000 Franken
 geahndet werden. In schweren Fällen erfolgt eine Verzeigung.
-1
+2
 
-4
+5
 
 VIII A/61/5
 
@@ -598,7 +630,7 @@ Sachüberschrift geänd.
 
 SBE 2021 11
 
-5
+6
 
 VIII A/61/5
 Beschluss
@@ -681,7 +713,67 @@ eingefügt
 
 SBE 2021 11
 
-6
+29.06.2021
+
+01.07.2021
+
+Art. 3 Abs. 2c
+
+eingefügt
+
+SBE 2021 18
+
+29.06.2021
+
+01.07.2021
+
+Art. 3 Abs. 3a
+
+eingefügt
+
+SBE 2021 18
+
+29.06.2021
+
+01.07.2021
+
+Art. 3 Abs. 3b
+
+eingefügt
+
+SBE 2021 18
+
+29.06.2021
+
+01.07.2021
+
+Art. 3 Abs. 3c
+
+eingefügt
+
+SBE 2021 18
+
+29.06.2021
+
+01.07.2021
+
+Art. 3b
+
+eingefügt
+
+SBE 2021 18
+
+29.06.2021
+
+01.07.2021
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2021 18
+
+7
 
 VIII A/61/5
 
@@ -956,6 +1048,16 @@ aufgehoben
 
 SBE 2021 11
 
+Art. 3 Abs. 2c
+
+29.06.2021
+
+01.07.2021
+
+eingefügt
+
+SBE 2021 18
+
 Art. 3 Abs. 3
 
 01.02.2021
@@ -1026,6 +1128,49 @@ eingefügt
 
 SBE 2021 04
 
+Art. 3 Abs. 3a
+
+29.06.2021
+
+01.07.2021
+
+eingefügt
+
+SBE 2021 18
+
+Art. 3 Abs. 3b
+
+29.06.2021
+
+01.07.2021
+
+eingefügt
+
+SBE 2021 18
+
+Art. 3 Abs. 3c
+
+29.06.2021
+
+01.07.2021
+
+eingefügt
+
+SBE 2021 18
+
+8
+
+VIII A/61/5
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 3 Abs. 4
 
 01.02.2021
@@ -1066,19 +1211,6 @@ geändert
 
 SBE 2021 04
 
-7
-
-VIII A/61/5
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
-
 Art. 3a
 
 27.04.2021
@@ -1088,6 +1220,26 @@ Art. 3a
 eingefügt
 
 SBE 2021 11
+
+Art. 3b
+
+29.06.2021
+
+01.07.2021
+
+eingefügt
+
+SBE 2021 18
+
+Art. 4 Abs. 1
+
+29.06.2021
+
+01.07.2021
+
+geändert
+
+SBE 2021 18
 
 Art. 4 Abs. 3, d.
 
@@ -1149,4 +1301,4 @@ geändert
 
 SBE 2021 07
 
-8
+9
