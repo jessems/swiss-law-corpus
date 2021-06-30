@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "212.81"
 title: "Gesetz über das Sozialversicherungsgericht"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188472/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207305/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22135"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ j. die Familienzulagen (FamZG)25.
 2 Im Weiteren ist das Sozialversicherungsgericht, soweit es das Bundesrecht vorschreibt oder zulässt, als einzige kantonale Gerichtsinstanz
 zuständig für:
 a.40 Klagen nach Art. 73 des Bundesgesetzes über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG)18 einschliesslich der freiwilligen Vorsorge der Personalfürsorgestiftungen gemäss Art. 89 a Abs. 5 und 6 des Schweizerischen Zivilgesetzbuches
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 1
 
@@ -94,7 +94,6 @@ Vorschlagsrecht zu.
 Wohnsitz.30
 4 Die Amtsdauer der Mitglieder und der Ersatzmitglieder beträgt
 sechs Jahre.
-5 Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder5.
 
 2
 
@@ -102,11 +101,21 @@ Gesetz über das Sozialversicherungsgericht (GSVGer)
 
 212.81
 
+5 Das Plenum gemäss § 6 Abs. 1 kann den Beschäftigungsgrad einzelner Mitglieder mit deren Einverständnis im Rahmen der gesamten
+Stellenprozente verändern. Mit dem Ausscheiden eines betroffenen
+Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.41
+6 Der Kantonsrat regelt die Besoldung der Mitglieder und die Entschädigung der Ersatzmitglieder5.
+
 § 5 a.37 Für die Offenlegung von Interessenbindungen gilt § 7 Offenlegung
 von InteressenGOG4.
 bindungen
 
-§ 5 b.28 1 Das Amt eines vollamtlichen Mitglieds des Sozialversiche- Unvereinrungsgerichts ist mit einer anderen hauptberuflichen Tätigkeit sowie der barkeit
+28
+
+1
+
+§ 5 b.
+Das Amt eines vollamtlichen Mitglieds des Sozialversiche- Unvereinrungsgerichts ist mit einer anderen hauptberuflichen Tätigkeit sowie der barkeit
 berufsmässigen Vertretung dritter Personen vor den Gerichten oder den
 Verwaltungsbehörden unvereinbar.
 2 Das Amt eines teilamtlichen Mitglieds sowie eines Ersatzmitglieds
@@ -126,22 +135,24 @@ a. gegen die Mitwirkung von Angehörigen des Gerichts in einer Kammer,
 b. gegen das Mitglied einer Kammer als Einzelrichterin oder Einzelrichter.
 3 Ist eine Kammer bei der Behandlung eines Ausstandsbegehrens
 nicht mehr ordentlich besetzt, wird sie durch voll- oder teilamtliche Mitglieder einer andern Kammer ergänzt.
-§ 6.31 1 Das Plenum besteht aus den vollamtlichen und teilamt- Plenum und
-Kammern
-lichen Mitgliedern.
-2 Es regelt organisatorische und personelle Angelegenheiten sowie
-Fragen der Selbstverwaltung und legt die Anzahl Kammern fest, in die
-sich das Gericht gliedert.
-3 Jedes anwesende Mitglied ist verpflichtet, seine Stimme abzugeben.
-Bei Stimmengleichheit zählt die Stimme der Vorsitzenden oder des Vorsitzenden doppelt.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 3
 
 212.81
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
+
+Plenum und
+Kammern
+
+§ 6.31 1 Das Plenum besteht aus den vollamtlichen und teilamtlichen Mitgliedern.
+2 Es regelt organisatorische und personelle Angelegenheiten sowie
+Fragen der Selbstverwaltung und legt die Anzahl Kammern fest, in die
+sich das Gericht gliedert.
+3 Jedes anwesende Mitglied ist verpflichtet, seine Stimme abzugeben.
+Bei Stimmengleichheit zählt die Stimme der Vorsitzenden oder des Vorsitzenden doppelt.
 
 Verordnungsrecht
 
@@ -178,25 +189,20 @@ Vorsitz
 § 10. 1 Das vorsitzende Mitglied trifft die prozessleitenden Anordnungen. Es kann diese Befugnis einem Mitglied des Gerichts oder
 einer Gerichtsschreiberin oder einem Gerichtsschreiber übertragen.40
 2 Das vorsitzende Mitglied kann Verweise erteilen und Ordnungsbussen auferlegen. Es kann diese Befugnisse einem Mitglied des Gerichts übertragen.
-
-Einzelrichterliche
-Zuständigkeit
-
-§ 11.40 1 Die voll- und teilamtlichen Mitglieder des Gerichts entscheiden als Einzelrichterinnen und Einzelrichter Streitigkeiten, deren
-Streitwert Fr. 30 000 nicht übersteigt.
-2 Sie treffen in diesem Bereich die prozessleitenden Anordnungen.
-Diese Befugnisse können sie einer Gerichtsschreiberin oder einem Gerichtsschreiber übertragen.
-3 Sie können Verweise erteilen und Ordnungsbussen auferlegen.
-
 4
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
 
 212.81
 
+§ 11.40 1 Die voll- und teilamtlichen Mitglieder des Gerichts ent- Einzelscheiden als Einzelrichterinnen und Einzelrichter Streitigkeiten, deren richterliche
+Zuständigkeit
+Streitwert Fr. 30 000 nicht übersteigt.
+2 Sie treffen in diesem Bereich die prozessleitenden Anordnungen.
+Diese Befugnisse können sie einer Gerichtsschreiberin oder einem Gerichtsschreiber übertragen.
+3 Sie können Verweise erteilen und Ordnungsbussen auferlegen.
 4 In Fällen von grundsätzlicher Bedeutung kann das Verfahren der
 Kammer zur Behandlung in ordentlicher Besetzung überwiesen werden.
-
 § 12.37 Ergänzend finden sinngemäss Anwendung:
 a. § 5 a VRG3 zum Ausstand,
 b.40 Art. 194 und 196 ZPO zur Rechtshilfe.
@@ -223,6 +229,15 @@ Sache selber sind auch für die Beigeladenen verbindlich.
 § 16. 1 Einer Partei, der die nötigen Mittel fehlen und deren Be- Unentgeltliche
 gehren nicht aussichtslos erscheint, wird in kostenpflichtigen Verfahren Rechtspflege
 auf Gesuch die Bezahlung von Verfahrenskosten und Kostenvorschüssen erlassen.40
+
+1. 7. 21 - 113
+
+5
+
+212.81
+
+Gesetz über das Sozialversicherungsgericht (GSVGer)
+
 2 Es wird ihr überdies auf Gesuch eine unentgeltliche Rechtsvertretung bestellt, wenn sie nicht in der Lage ist, ihre Rechte im Verfahren
 selbst zu wahren.
 3 Juristischen Personen wird die unentgeltliche Rechtspflege nicht
@@ -230,13 +245,6 @@ gewährt.
 4 Eine Partei, der die unentgeltliche Rechtspflege gewährt wurde,
 ist zur Nachzahlung verpflichtet, sobald sie dazu in der Lage ist. Der
 Anspruch des Kantons verjährt zehn Jahre nach Abschluss des Verfahrens.
-1. 7. 20 - 109
-
-5
-
-212.81
-
-Gesetz über das Sozialversicherungsgericht (GSVGer)
 
 Aufschiebende
 Wirkung und
@@ -273,16 +281,6 @@ Stellungnahmen
 3 Es kann ein weiterer Schriftenwechsel angeordnet oder, wenn es
 die Umstände rechtfertigen, zur mündlichen Verhandlung vorgeladen
 werden.31
-4 Die Parteien werden zur Ergänzung ihrer Ausführungen aufgefordert, soweit letztere unvollständig oder unklar sind.
-
-Rechtsauskünfte
-
-§ 20.40 Die Gerichtsschreiberinnen und Gerichtsschreiber erteilen Rechtsauskünfte.
-
-Vorinstanz
-
-§ 21.31 1 Die Vorinstanz reicht die massgeblichen Akten systematisch erfasst ein.
-2 Sie kann sich vernehmen lassen. Das Gericht kann sie dazu verpflichten.
 
 6
 
@@ -290,6 +288,13 @@ Gesetz über das Sozialversicherungsgericht (GSVGer)
 
 212.81
 
+4 Die Parteien werden zur Ergänzung ihrer Ausführungen aufgefordert, soweit letztere unvollständig oder unklar sind.
+
+§ 20.40 Die Gerichtsschreiberinnen und Gerichtsschreiber ertei- Rechtsauskünfte
+len Rechtsauskünfte.
+§ 21.31 1 Die Vorinstanz reicht die massgeblichen Akten systema- Vorinstanz
+tisch erfasst ein.
+2 Sie kann sich vernehmen lassen. Das Gericht kann sie dazu verpflichten.
 § 22. 1 Die Parteien haben Anspruch auf Einsicht in die Akten. Akteneinsicht
 Die Wahrung wichtiger öffentlicher und schutzwürdiger privater Interessen durch das Gericht bleibt vorbehalten.
 2 Die Information über Gerichtsverfahren und die Akteneinsicht
@@ -312,18 +317,8 @@ der Parteien nicht gebunden.
 ändern oder dieser mehr zusprechen, als sie verlangt hat. Den Parteien
 wird vorher Gelegenheit zur Stellungnahme sowie zum Rückzug der
 Beschwerde gegeben.
-§ 26. 1 Das Gericht kann die Angelegenheit zu neuer Entscheidung Rückweisung
-an die Vorinstanz zurückweisen, besonders wenn mit dem angefochtenen
-Entscheid nicht auf die Sache eingetreten oder der Sachverhalt ungenügend festgestellt wurde.
-2 Im Verwaltungsverfahren sind neue tatsächliche Behauptungen
-und die Bezeichnung neuer Beweismittel zulässig. Dem neuen Entscheid
-wird die rechtliche Beurteilung zugrunde gelegt, mit der die Rückweisung begründet wurde.30
-§ 27. 1 Die Entscheide werden schriftlich mitgeteilt. Sie enthalten Inhalt und
-die Besetzung des Gerichts, eine Begründung, das Dispositiv und eine Mitteilung der
-Entscheide
-Rechtsmittelbelehrung.31
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 7
 
@@ -331,6 +326,22 @@ Rechtsmittelbelehrung.31
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
 
+Rückweisung
+
+§ 26. 1 Das Gericht kann die Angelegenheit zu neuer Entscheidung
+an die Vorinstanz zurückweisen, besonders wenn mit dem angefochtenen
+Entscheid nicht auf die Sache eingetreten oder der Sachverhalt ungenügend festgestellt wurde.
+2 Im Verwaltungsverfahren sind neue tatsächliche Behauptungen
+und die Bezeichnung neuer Beweismittel zulässig. Dem neuen Entscheid
+wird die rechtliche Beurteilung zugrunde gelegt, mit der die Rückweisung begründet wurde.30
+
+Inhalt und
+Mitteilung der
+Entscheide
+
+§ 27. 1 Die Entscheide werden schriftlich mitgeteilt. Sie enthalten
+die Besetzung des Gerichts, eine Begründung, das Dispositiv und eine
+Rechtsmittelbelehrung.31
 2 Das Gericht kann Entscheide ohne Begründung mitteilen und den
 Parteien anzeigen, dass sie innert 30 Tagen schriftlich die Begründung
 verlangen können, ansonst der Entscheid in Rechtskraft erwachse. Die
@@ -363,27 +374,21 @@ einzureichen.
 2 Nach Ablauf von zehn Jahren seit der Mitteilung des Entscheids
 ist ein Revisionsgesuch nur noch aus den in § 29 lit. b und c genannten
 Gründen zulässig.30
-
-Gesuch
-
-§ 31.31 1 Das Revisionsgesuch muss die Revisionsgründe angeben
-sowie die für den Fall einer neuen Anordnung in der Sache gestellten
-Anträge enthalten, und es ist nachzuweisen, dass die Frist gemäss § 30
-eingehalten wurde.
-2 Beweismittel sollen beigelegt oder, soweit dies nicht möglich ist,
-genau bezeichnet werden.
-
-Ergänzende
-Bestimmungen
-
-§ 32. Das Revisionsverfahren richtet sich im Übrigen sinngemäss
-nach der Zivilprozessordnung12.
-
 8
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
 
 212.81
+
+§ 31.31 1 Das Revisionsgesuch muss die Revisionsgründe angeben Gesuch
+sowie die für den Fall einer neuen Anordnung in der Sache gestellten
+Anträge enthalten, und es ist nachzuweisen, dass die Frist gemäss § 30
+eingehalten wurde.
+2 Beweismittel sollen beigelegt oder, soweit dies nicht möglich ist,
+genau bezeichnet werden.
+§ 32. Das Revisionsverfahren richtet sich im Übrigen sinngemäss Ergänzende
+Bestimmungen
+nach der Zivilprozessordnung12.
 
 E. Kosten und Entschädigungen
 § 33.31 1 Das Verfahren ist kostenlos, soweit dies von andern Ge- Kosten35
@@ -409,21 +414,24 @@ F. Schiedsgericht
 § 35.36 Das Schiedsgericht beurteilt als einzige kantonale Instanz Allgemeines
 Streitigkeiten nach Art. 89 KVG20, Art. 57 UVG21, Art. 26 Abs. 4 und 1. Zuständigkeit
 Art. 27bis IVG16 sowie Art. 27 MVG22.
-§ 36.31 1 Das Schiedsgericht ist dem Sozialversicherungsgericht 2. Stellung und
-Aufsicht
-angegliedert und untersteht seiner administrativen Aufsicht.
-2 Über Ausstandsbegehren sowie Rechtsverzögerungs- und Rechtsverweigerungsbeschwerden entscheiden die voll- und teilamtlichen Mitglieder einer Kammer des Sozialversicherungsgerichts, der weder das
-leitende Mitglied des Schiedsgerichts noch seine Stellvertretung angehören.36
-3 Das Sozialversicherungsgericht erlässt eine Verordnung gemäss den
-§§ 38 Abs. 3 und 47 Abs. 2. Die Verordnung unterliegt der Genehmigung durch den Kantonsrat.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 9
 
 212.81
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
+
+2. Stellung und
+Aufsicht
+
+§ 36.31 1 Das Schiedsgericht ist dem Sozialversicherungsgericht
+angegliedert und untersteht seiner administrativen Aufsicht.
+2 Über Ausstandsbegehren sowie Rechtsverzögerungs- und Rechtsverweigerungsbeschwerden entscheiden die voll- und teilamtlichen Mitglieder einer Kammer des Sozialversicherungsgerichts, der weder das
+leitende Mitglied des Schiedsgerichts noch seine Stellvertretung angehören.36
+3 Das Sozialversicherungsgericht erlässt eine Verordnung gemäss den
+§§ 38 Abs. 3 und 47 Abs. 2. Die Verordnung unterliegt der Genehmigung durch den Kantonsrat.
 
 3. Ergänzendes
 Recht
@@ -466,32 +474,26 @@ Verfahrensbestimmungen
 Mitglied
 
 § 42.31 Das leitende Mitglied des Schiedsgerichts
-a. trifft unter Vorbehalt von § 50 die prozessleitenden Anordnungen,
+a.40 trifft unter Vorbehalt von § 50 die prozessleitenden Anordnungen,
 wobei es diese Befugnis einer Gerichtsschreiberin oder einem Gerichtsschreiber übertragen kann,
 b. leitet die Sühnverhandlung und führt das Instruktionsverfahren
 durch,
-c. erlässt Erledigungsverfügungen, ausgenommen Nichteintretensentscheide.
-
-2. Berufsgeheimnis
-
-§ 43.31 Die Parteien sind von der Pflicht zur Wahrung des Berufsgeheimnisses entbunden, soweit dies zur Feststellung des Sachverhalts
-oder zur Wahrung ihrer Interessen in der streitigen Angelegenheit erforderlich ist.
-
-Verfahrenseinleitung
-
-§ 44.31 1 Die Klage wird schriftlich und mit kurzer Begründung bei
-der Kanzlei des Sozialversicherungsgerichts eingereicht.
-2 Die Gegenpartei erhält Gelegenheit zur freiwilligen vorläufigen
-Stellungnahme.
-
-40
-
 10
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
 
+c.
+
 212.81
 
+erlässt Erledigungsverfügungen, ausgenommen Nichteintretensentscheide.
+
+§ 43.31 Die Parteien sind von der Pflicht zur Wahrung des Berufs- 2. Berufsgeheimnisses entbunden, soweit dies zur Feststellung des Sachverhalts geheimnis
+oder zur Wahrung ihrer Interessen in der streitigen Angelegenheit erforderlich ist.
+§ 44.31 1 Die Klage wird schriftlich und mit kurzer Begründung bei Verfahrenseinleitung
+der Kanzlei des Sozialversicherungsgerichts eingereicht.
+2 Die Gegenpartei erhält Gelegenheit zur freiwilligen vorläufigen
+Stellungnahme.
 § 45.31 1 Das leitende Mitglied führt eine Sühnverhandlung durch, Sühnverfahren
 wenn
 1. Sühnverhandlung
@@ -512,20 +514,24 @@ verhandlung aussergerichtlich einigen werden, kann das leitende Mitglied im Einv
 nichts anderes vereinbart haben, wird sie ihnen bei einem Vergleich je
 zur Hälfte und in den übrigen Fällen nach richterlichem Ermessen auferlegt.
 3 Wird der Prozess im Sühnverfahren erledigt, werden keine Entschädigungen zugesprochen. Abweichende Vereinbarungen der Parteien bleiben vorbehalten.36
-§ 48.30 1 Findet keine Sühnverhandlung statt oder kann der Rechts- Instruktionsstreit im Sühnverfahren nicht erledigt werden, wird der klägerischen verfahren
-Partei Gelegenheit gegeben, die Klagebegründung zu ergänzen und 1. Schriftenwechsel;
-weitere Beweismittel einzureichen.
-Beweis2 Im Übrigen richten sich der Schriftenwechsel und die Durchfüh- verfahren
-rung eines Beweisverfahrens nach den Bestimmungen, wie sie vor dem
-Sozialversicherungsgericht gelten.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 11
 
 212.81
 
 Gesetz über das Sozialversicherungsgericht (GSVGer)
+
+Instruktionsverfahren
+1. Schriftenwechsel;
+Beweisverfahren
+
+§ 48.30 1 Findet keine Sühnverhandlung statt oder kann der Rechtsstreit im Sühnverfahren nicht erledigt werden, wird der klägerischen
+Partei Gelegenheit gegeben, die Klagebegründung zu ergänzen und
+weitere Beweismittel einzureichen.
+2 Im Übrigen richten sich der Schriftenwechsel und die Durchführung eines Beweisverfahrens nach den Bestimmungen, wie sie vor dem
+Sozialversicherungsgericht gelten.
 
 2. Bezeichnung
 der weiteren
@@ -564,10 +570,6 @@ a. Das EG KVG vom 13. Juni 1999: . . .32
 b. Das Gesetz über Kinderzulagen für Arbeitnehmer vom 8. Juni
 1958: . . .32
 c. Das Landwirtschaftsgesetz vom 2. September 1979: . . .32
-d. Das Gesetz über die Zusatzleistungen zur eidgenössischen Alters-,
-Hinterlassenen- und Invalidenversicherung vom 7. Februar 1971: . . .32
-e. Das Gesetz über den Rechtsschutz in Verwaltungssachen vom
-24. Mai 1959: . . .32
 
 12
 
@@ -575,9 +577,16 @@ Gesetz über das Sozialversicherungsgericht (GSVGer)
 
 212.81
 
+d. Das Gesetz über die Zusatzleistungen zur eidgenössischen Alters-,
+Hinterlassenen- und Invalidenversicherung vom 7. Februar 1971: . . .32
+e. Das Gesetz über den Rechtsschutz in Verwaltungssachen vom
+24. Mai 1959: . . .32
+
 Übergangsbestimmungen zur Änderung vom 30. August 2004
 (OS 59, 398)
-1 Die geänderten Bestimmungen finden auch auf Verfahren Anwendung, die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung
+1
+
+Die geänderten Bestimmungen finden auch auf Verfahren Anwendung, die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung
 rechtshängig sind.
 2 Die Zuständigkeit und die Zusammensetzung des Organs, bei dem
 ein Verfahren im Zeitpunkt des Inkrafttretens rechtshängig ist, richtet
@@ -599,8 +608,19 @@ LS 161.
 7 LS 832.01.
 8 LS 836.1.
 9 LS 910.1; heute: Landwirtschaftsgesetz.
-10 SR 173.110.
-11 SR 210.
+2
+
+1. 7. 21 - 113
+
+13
+
+212.81
+10
+
+Gesetz über das Sozialversicherungsgericht (GSVGer)
+
+SR 173.110.
+SR 210.
 12 SR 272.
 13 SR 312.5.
 14 SR 830.1.
@@ -609,20 +629,8 @@ LS 161.
 17 SR 831.30.
 18 SR 831.40.
 19 SR 831.42.
-2
-
-1. 7. 20 - 109
-
-13
-
-212.81
-
-20
-
-Gesetz über das Sozialversicherungsgericht (GSVGer)
-
-SR 832.10.
-SR 832.20.
+20 SR 832.10.
+21 SR 832.20.
 22 SR 833.1.
 23 SR 834.1.
 24 SR 836.1.
@@ -651,10 +659,23 @@ und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessg
 In Kraft seit 1. Januar 2011.
 38 Fassung gemäss Einführungsgesetz zum Krankenversicherungsgesetz vom
 29. April 2019 (OS 75, 174; ABl 2016-10-07). In Kraft seit 1. April 2020.
-39 Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In
+11
+
+14
+
+Gesetz über das Sozialversicherungsgericht (GSVGer)
+
+212.81
+
+39
+
+Eingefügt durch G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In
 Kraft seit 1. Juni 2020.
 40 Fassung gemäss G vom 25. November 2019 (OS 75, 270; ABl 2018-06-01). In
 Kraft seit 1. Juni 2020.
-21
+41 Eingefügt durch G vom 30. November 2020 (OS 76, 198; ABl 2020-02-28). In
+Kraft seit 1. Juli 2021.
 
-14
+1. 7. 21 - 113
+
+15
