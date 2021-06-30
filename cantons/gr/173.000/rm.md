@@ -1,22 +1,24 @@
 ---
 jurisdiction: "GR"
 number: "173.000"
-title: "Gerichtsorganisationsgesetz"
+title: "Gerichtsorganisationsgesetz - Achtung von der Justizreform 3 betroffen; siehe AGS 2023-008 und AGS 2024-003"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/51233/rm"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/242132/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9702"
 format: "pdf"
 ---
 
 173.000
 
-Lescha davart l'organisaziun giudiziala (LOG)
-dals 16-06-2010 (versiun dals 01-01-2017)
+Lescha davart l'organisaziun giudiziala - Attenziun:
+pertutgà da la Refurma da las dretgiras 3; guardar CUL
+2023-008 e CUL 2024-003 (LOG)
+dals 16-06-2010 (versiun dals 01-07-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 31 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 23 da mars 2010 3),
+suenter avair gì invista da la missiva da la regenza dals 23 da mars 20103),
 concluda:
 
 1. Introducziun
@@ -40,12 +42,7 @@ Ella sa cumpona:
 a)
 da la scheffa u dal schef dal departament ch'è cumpetent per la giustia
 (presidi); e
-b)
-da las presidentas e dals presidents da la dretgira chantunala e da la dretgira
-administrativa.
-3
-Ella vegn appellada d'in organ da la giurisdicziun, sch'igl exista unitad davart il
-conflict da cumpetenza.
+
 1)
 2)
 3)
@@ -59,6 +56,14 @@ pagina 795
 1
 
 173.000
+b)
+
+da las presidentas e dals presidents da la dretgira chantunala e da la dretgira
+administrativa.
+3
+Ella vegn appellada d'in organ da la giurisdicziun, sch'igl exista unitad davart il
+conflict da cumpetenza.
+
 2. Disposiziuns cuminaivlas
 2.1. ORGANISAZIUN GENERALA
 Art. 3
@@ -100,7 +105,12 @@ Avant ch'entrar en uffizi fan las derschadras ed ils derschaders, las commembras
 ils commembers da las autoritads da mediaziun sco er las actuaras ed ils actuars in
 sarament u in'empermischun solenna ch'ellas u ch'els adempleschian
 conscienziusamain lur obligaziuns.
+
 2
+
+173.000
+2
+
 Il sarament u l'empermischun solenna fan:
 a)
 las presidentas ed ils presidents da la dretgira chantunala e da la dretgira
@@ -110,9 +120,6 @@ las commembras ed ils commembers da la dretgira chantunala e da la dretgira
 administrativa davant la presidenta u davant il president da la dretgira;
 c) * las presidentas ed ils presidents da las dretgiras regiunalas davant la dretgira
 chantunala (dretgira cumplessiva);
-2
-
-173.000
 d) * las commembras ed ils commembers da la dretgira regiunala davant la
 presidenta u davant il president da la dretgira regiunala;
 e) * las commembras ed ils commembers da las autoritads da mediaziun sco er lur
@@ -158,6 +165,10 @@ e represchenta la dretgira vers anora.
 2
 La chanzlia fa las controllas da gestiun e procura per las lavurs generalas da
 chanzlia.
+
+3
+
+173.000
 Art. 8a *
 Creaziun e classificaziun da plazzas
 1
@@ -167,12 +178,7 @@ cussegl grond las propostas per stgaffir plazzas.
 Per mintga dretgira regiunala fixescha la dretgira chantunala ils pertschients da
 plazzas per l'actuariat e per il persunal da chanzlia sin basa da la chargia da lavur
 respectiva e suenter avair tadlà las dretgiras regiunalas.
-
 3
-
-173.000
-3
-
 Sin basa da propostas correspundentas da l'uffizi chantunal da persunal e suenter
 avair tadlà las dretgiras regiunalas classifitgescha la dretgira chantunala las plazzas
 da las commembras e dals commembers da las dretgiras regiunalas sco er da las
@@ -215,17 +221,15 @@ Las dretgiras, ils uffizis da mediaziun e las autoritads da mediaziun han access
 datas ch'els dovran per ademplir lur incumbensas legalas.
 2
 L'access a las datas po avair lieu tras ina procedura d'invista.
-3
-Dal rest valan las disposiziuns da la lescha davart ils registers d'abitantas e
-d'abitants e davart ulteriurs registers da persunas e d'objects 1).
-
-1)
 
 4
 
-DG 171.200
-
 173.000
+3
+
+Dal rest valan las disposiziuns da la lescha davart ils registers d'abitantas e
+d'abitants e davart ulteriurs registers da persunas e d'objects4).
+
 2.2. TRACTATIVA
 Art. 9
 Direcziun da la procedura
@@ -264,27 +268,29 @@ Art. 12
 Linguas uffizialas
 1
 La determinaziun da las linguas uffizialas sa drizza tenor la lescha da linguas dal
-chantun Grischun2).
+chantun Grischun5).
 Art. 13
 Secret d'uffizi
 1
 Las derschadras ed ils derschaders, las commembras ed ils commembers da las
 autoritads da mediaziun, las actuaras ed ils actuars sco er il persunal da chanzlia èn
 obligads a la discreziun.
-2
-Il secret d'uffizi vala er per expertas e per experts, per interpretas e per interprets
-sco er per ulteriuras persunas participadas. La parsura u il parsura sto far attents ellas
-ed els a l'obligaziun da discreziun sco er a las consequenzas penalas en cas ch'ellas e
-ch'els violeschan questa obligaziun.
-2)
+4)
+5)
 
+DG 171.200
 DG 492.100
 
 5
 
 173.000
-3
+2
 
+Il secret d'uffizi vala er per expertas e per experts, per interpretas e per interprets
+sco er per ulteriuras persunas participadas. La parsura u il parsura sto far attents ellas
+ed els a l'obligaziun da discreziun sco er a las consequenzas penalas en cas ch'ellas e
+ch'els violeschan questa obligaziun.
+3
 La dretgira chantunala respectivamain la dretgira administrativa decida davart la
 liberaziun dal secret d'uffizi per la deposiziun davant dretgira u en la procedura
 penala sco er per l'ediziun d'actas. *
@@ -336,13 +342,14 @@ Art. 16
 Decisiuns giudizialas
 1
 La dretgira renda accessiblas sias decisiuns a la publicitad en ina furma adequata.
-2
-La dretgira chantunala e la dretgira administrativa publitgeschan sentenzias
-impurtantas.
-
 6
 
 173.000
+2
+
+La dretgira chantunala e la dretgira administrativa publitgeschan sentenzias
+impurtantas.
+
 3. Autoritads giudizialas
 3.1. DRETGIRA CHANTUNALA E DRETGIRA
 ADMINISTRATIVA
@@ -384,18 +391,20 @@ Sche la dretgira chantunala u sche la dretgira administrativa na po betg vegnir
 occupada cumplettamain tras las atgnas derschadras u tras ils agens derschaders
 pervia da motivs d'impediment u da recusaziun, vegnan clamads las commembras ed
 ils commembers da l'autra dretgira.
-3
-Sin il conclus da la cumissiun dal cussegl grond ch'è cumpetenta per la giustia pon
-– sche necessari – vegnir incumbensads las presidentas ed ils presidents da la
-dretgira regiunala sco derschadras suppleantas e sco derschaders suppleants. *
 
 7
 
 173.000
+3
+
+Sin il conclus da la cumissiun dal cussegl grond ch'è cumpetenta per la giustia pon
+– sche necessari – vegnir incumbensads las presidentas ed ils presidents da la
+dretgira regiunala sco derschadras suppleantas e sco derschaders suppleants. *
 Art. 20
 Dretgira cumplessiva
 1
-La dretgira cumplessiva sa raduna sut il presidi da la presidenta u dal president.
+A la dretgira cumplessiva appartegnan las commembras ed ils commembers
+ordinaris. Ella sa raduna sut il presidi da la presidenta u dal president. *
 2
 Sias incumbensas:
 a)
@@ -444,14 +453,15 @@ auters organs. Ella fa ina recumandaziun per mauns dal cussegl grond.
 En scrutinis separads elegia il cussegl grond la presidenta u il president, la
 vicepresidenta u il vicepresident sco er las ulteriuras commembras ed ils ulteriurs
 commembers da la dretgira respectiva.
-4
-Tar l'elecziun da las derschadras e dals derschaders da la dretgira chantunala e da la
-dretgira administrativa ston las trais linguas uffizialas dal chantun vegnir
-resguardadas adequatamain. *
 
 8
 
 173.000
+4
+
+Tar l'elecziun da las derschadras e dals derschaders da la dretgira chantunala e da la
+dretgira administrativa ston las trais linguas uffizialas dal chantun vegnir
+resguardadas adequatamain. *
 Art. 23
 Premissas d'elegibladad
 1
@@ -488,6 +498,63 @@ sco er a la dretgira pertutgada la pussaivladad da prender posiziun.
 2
 La cumissiun trametta las posiziuns al cussegl grond per laschar prender
 enconuschientscha.
+Art. 27a *
+
+Elecziun da derschadras e derschaders extraordinaris
+1. circumstanzas extraordinarias
+1
+Derschadras e derschaders extraordinaris pon vegnir elegids:
+a)
+per la durada da l'impediment, sch'ina derschadra u in derschader è
+previsiblamain impedì durant plirs mais d'exequir l'uffizi pervia da la
+restricziun da la sanadad corporala, spiertala u psichica u per auters motivs
+persunals;
+
+9
+
+173.000
+b)
+
+per maximalmain 2 onns, sch'ina dretgira n'è betg pli en cas da liquidar
+dispitas giuridicas entaifer in termin adequat pervia d'ina chargia da lavur
+extraordinariamain gronda u sch'igl è da temair ch'in tal stadi resultia pervia
+d'in augment extraordinari da la chargia da lavur.
+
+Art. 27b *
+2. premissas d'elegibladad ed occupaziuns accessoricas
+1
+La limita da vegliadetgna ed il proporz da fracziun na valan betg per las
+derschadras ed ils derschaders extraordinaris.
+2
+Actuaras ed actuars èn elegibels sco derschadras e derschaders extraordinaris.
+3
+Derschadras e derschaders extraordinaris en uffizi principal dastgan exequir
+occupaziuns accessoricas sut las medemas premissas sco las commembras ed ils
+commembers da las dretgiras regiunalas en uffizi principal.
+4
+Per las derschadras ed ils derschaders extraordinaris valan dal rest las medemas
+regulaziuns sco per las derschadras ed ils derschaders ordinaris.
+Art. 27c *
+Cumpetenza e procedura
+1
+La cumissiun dal Cussegl grond ch'è cumpetenta per la giustia ha la cumpetenza
+definitiva per l'elecziun da derschadras e derschaders extraordinaris.
+2
+Cun l'elecziun supplementara fixescha ella il dumber da derschadras e derschaders
+extraordinaris, lur grad d'occupaziun e la durada da la relaziun d'occupaziun. In
+credit posteriur n'è betg necessari.
+3
+La procedura da l'elecziun supplementara po vegnir iniziada:
+a)
+sin dumonda da la Dretgira chantunala u da la Dretgira administrativa;
+b)
+d'uffizi.
+4
+En cas d'urgenza poi vegnir desistì da publitgar uffizialmain plazzas
+extraordinarias, sch'ina occupaziun da buna qualitad è garantida.
+5
+Dal rest vala l'artitgel 22 confurm al senn per la procedura da l'elecziun
+supplementara.
 
 3.1.3. Actuariat
 Art. 28
@@ -501,9 +568,9 @@ scolaziun da giurisprudenza e che posseda per regla ina patenta d'advocata u
 d'advocat.
 Art. 29 *
 
-…
+10
 
-9
+…
 
 173.000
 Art. 30
@@ -560,7 +627,7 @@ Sche la derschadra singula u sch'il derschader singul na po betg vegnir remplazz
 tras ina substituta u tras in substitut, designescha la dretgira chantunala ina
 substituziun extraordinaria.
 
-10
+11
 
 173.000
 3
@@ -616,7 +683,7 @@ da las derschadras e dals derschaders en uffizi principal.
 Sche la lavur tar la dretgira chantunala da mesiras repressivas pretenda quai, po la
 dretgira chantunala midar in uffizi principal en in uffizi cumplain.
 
-11
+12
 
 173.000
 Art. 37
@@ -635,6 +702,58 @@ las ulteriuras derschadras ed ils ulteriurs derschaders.
 Las vicepresidentas ed ils vicepresidents en uffizi accessoric vegnan elegids tras las
 dretgiras regiunalas or dal ravugl da las derschadras e dals derschaders en uffizi
 accessoric. *
+Art. 37a *
+
+Elecziun da derschadras e derschaders extraordinaris
+1. circumstanzas extraordinarias
+1
+Derschadras e derschaders extraordinaris pon vegnir elegids:
+a)
+per la durada da l'impediment, sch'igl è avant maun ina situaziun
+extraordinaria en il senn da l'artitgel 27a alinea 1 litera a ch'ina dretgira
+regiunala n'è betg en cas da dumagnar cun las derschadras ed ils derschaders
+en uffizi principal ed en uffizi accessoric;
+b)
+per maximalmain 2 onns, sch'igl è avant maun ina situaziun extraordinaria en
+il senn da l'artitgel 27a alinea 1 litera b ch'ina dretgira regiunala n'è betg en
+cas da dumagnar cun las derschadras ed ils derschaders en uffizi principal ed
+en uffizi accessoric.
+Art. 37b *
+2. premissas d'elegibladad ed occupaziuns accessoricas
+1
+Derschadras e derschaders extraordinaris n'èn betg suttamess ad ina limita da
+vegliadetgna.
+2
+Actuaras ed actuars èn elegibels sco derschadras e derschaders extraordinaris.
+3
+Per las derschadras ed ils derschaders extraordinaris valan dal rest las medemas
+regulaziuns sco per las derschadras ed ils derschaders regiunals en uffizi cumplain
+ed en uffizi principal.
+Art. 37c *
+3. cumpetenza e procedura
+1
+La cumissiun dal Cussegl grond ch'è cumpetenta per la giustia ha la cumpetenza
+definitiva per l'elecziun supplementara.
+2
+Cun l'elecziun supplementara fixescha ella il dumber da derschadras e derschaders
+extraordinaris, lur grad d'occupaziun e la durada da la relaziun d'occupaziun. In
+credit posteriur n'è betg necessari.
+3
+La procedura da l'elecziun supplementara po vegnir iniziada:
+a)
+sin dumonda da la Dretgira chantunala;
+b)
+d'uffizi.
+4
+En cas d'urgenza poi vegnir desistì da publitgar uffizialmain plazzas
+extraordinarias, sch'ina occupaziun da buna qualitad è garantida.
+13
+
+173.000
+5
+
+Dal rest vala l'artitgel 22 confurm al senn per la procedura da l'elecziun
+supplementara.
 Art. 38
 Occupaziuns accessoricas
 1
@@ -673,21 +792,21 @@ Sch'i n'è betg pussaivel d'occupar ina dretgira regiunala cun sias atgnas dersc
 e cun ses agens derschaders, po la dretgira chantunala la cumplettar cun derschadras
 e cun derschaders d'ina dretgira vischina u declerar in'autra dretgira sco
 cumpetenta. *
-
-12
-
-173.000
 Art. 41
 Incumbensas presidialas
 1
 La presidenta u il president maina tut las sesidas, uschenavant ch'il presidi en ina
 chombra n'è betg vegnì surdà a la vicepresidenta u al vicepresident ubain ad in'autra
 derschadra u ad in auter derschader.
+
+14
+
+173.000
 Art. 42
 Administraziun giudiziala
 1
 Mintga dretgira regiunala nominescha ina cumissiun administrativa che consista da
-tschintg commembras e commembers e ch'è – cun resalva da disposiziuns
+tschintg commembras e commembers ordinaris e ch'è – cun resalva da disposiziuns
 divergentas – cumpetenta per elecziuns, per dumondas dal dretg da persunal e per
 ulteriuras fatschentas da l'administraziun giudiziala. *
 2
@@ -726,18 +845,17 @@ Cumposiziun ed elecziun
 1
 La dretgira regiunala elegia ina mediatura u in mediatur ed ina substituta u in
 substitut per ina perioda d'uffizi da 4 onns. *
-13
-
-173.000
 2
-
 Elecziuns cumplementaras durant la perioda d'uffizi èn pussaivlas.
+3
 La dretgira regiunala publitgescha uffizialmain las plazzas ch'èn d'occupar. *
 4
 La cumposiziun da l'uffizi da mediaziun sto vegnir annunziada a l'autoritad da
 surveglianza e sto vegnir publitgada uffizialmain.
-3
 
+15
+
+173.000
 Art. 47
 Premissas d'elegibladad ed occupaziuns accessoricas
 1
@@ -786,16 +904,15 @@ Cumposiziun
 L'autoritad da mediaziun per dumondas da locaziun sa cumpona:
 a)
 da la mediatura u dal mediatur (presidi);
-14
-
-173.000
 b)
-c)
-
 da mintgamai ina represchentanza da la partida da las locatarias e dals
 locataris sco er da la partida da las locaturas e dals locaturs;
+c)
 da mintgamai ina substituta u in substitut.
 
+16
+
+173.000
 Art. 53
 Elecziun
 1
@@ -838,21 +955,20 @@ D'EGUALITAD
 Art. 57
 Dumber e posiziun
 1
-Per dispitas tenor la lescha d'egualitad 1) exista in'autoritad chantunala da
+Per dispitas tenor la lescha d'egualitad 6) exista in'autoritad chantunala da
 mediaziun.
-
-1)
-
-CS 151.1
-
-15
-
-173.000
 2
-
 L'autoritad da mediaziun per dumondas d'egualitad è independenta areguard la
 materia. En quai che reguarda l'administraziun è ella integrada en la dretgira
 regiunala da la Plessur. *
+
+6)
+
+CS 151.1
+
+17
+
+173.000
 Art. 58
 Cumposiziun
 1
@@ -900,15 +1016,16 @@ En dumondas da la giurisdicziun na dastgan ni las instanzas giudizialas
 surordinadas ni autoritads administrativas far prescripziuns u dar instrucziuns a las
 dretgiras ed a las autoritads da mediaziun. Exceptadas da quai èn decisiuns da refusa
 en ina procedura da meds legals.
-16
-
-173.000
 Art. 63
 Cumpetenzas
 1
 Cunter stadis cuntraris a l'urden intervegna l'autoritad da surveglianza cumpetenta
 d'uffizi u sin basa d'in recurs.
+18
+
+173.000
 2
+
 Ella po spezialmain:
 a)
 intimar las autoritads falliblas – sche necessari cun fixar in termin –
@@ -938,9 +1055,6 @@ destituziun da l'uffizi.
 2
 La responsabladad civila e penala resta resalvada.
 
-17
-
-173.000
 5.2. SURVEGLIANZA DA LA DRETGIRA CHANTUNALA
 Art. 65
 Princip
@@ -959,7 +1073,15 @@ commembras e cunter lur commembers ston vegnir inoltrads a la dretgira
 chantunala. *
 2
 Per la procedura da recurs valan dal rest las disposiziuns da la lescha davart la
-giurisdicziun administrativa1).
+giurisdicziun administrativa7).
+
+7)
+
+DG 370.100
+
+19
+
+173.000
 Art. 67
 Cumpetenza
 1
@@ -987,14 +1109,6 @@ ulteriurs organs da la giurisdicziun ch'èn suttamess a sia surveglianza.
 4
 Ils dretgs spezials d'infurmaziun sa drizzan tenor la legislaziun davart il cussegl
 grond.
-
-1)
-
-18
-
-DG 370.100
-
-173.000
 Art. 69
 Cumpetenza
 1
@@ -1019,7 +1133,11 @@ chantunal da finanzas.
 2
 La dretgira chantunala examinescha ed approvescha il preventiv ed il quint da las
 dretgiras regiunalas. *
+20
+
+173.000
 2bis
+
 Lura examinescha la controlla chantunala da finanzas ils preventivs ed ils quints
 da las dretgiras regiunalas sco er da la dretgira chantunala e da la dretgira
 administrativa per mauns da la cumissiun da gestiun dal cussegl grond. *
@@ -1048,26 +1166,32 @@ Art. 73 *
 
 …
 
-19
-
-173.000
 7. Disposiziuns finalas
 Art. 74
 Aboliziun da relaschs
 1
 Cun l'entrada en vigur da questa lescha vegn abolida la lescha davart l'organisaziun
-giudiziala dals 31 d'avust 20061).
+giudiziala dals 31 d'avust 20068).
 2
 Sche relaschs vertents renvieschan a disposiziuns che vegnan abolidas tras questa
 lescha, vegnan applitgadas las disposiziuns correspundentas da questa lescha.
 Art. 75
 Midada da relaschs
 1
-La midada da leschas vegn reglada en l'agiunta 2).
+La midada da leschas vegn reglada en l'agiunta9).
 Art. 76 *
+
+8)
+9)
 
 …
 
+CUL 2006, FUC 4554 e CUL 2007, FUC 1039; DG 173.000
+L'agiunta n'è betg cuntegnida en il DG. Vesair FUC 2010, 2575 ss.
+
+21
+
+173.000
 Art. 76a *
 Disposiziuns transitoricas
 1
@@ -1099,28 +1223,18 @@ vigur legala.
 Art. 77
 Referendum ed entrada en vigur
 1
-Questa lescha è suttamessa al referendum facultativ 3).
-1)
-2)
-3)
+Questa lescha è suttamessa al referendum facultativ10).
+2
+La regenza fixescha il termin da l'entrada en vigur11).
 
-20
+10)
 
-CUL 2006, FUC 4554 e CUL 2007, FUC 1039; DG 173.000
-L'agiunta n'è betg cuntegnida en il DG. Vesair FUC 2010, 2575 ss.
 Il termin da referendum è scadì ils 29 da settember 2009. Entaifer quest termin n'èn vegnids
 inoltrads nagins referendums.
-
-173.000
-2
-
-4)
-
-La regenza fixescha il termin da l'entrada en vigur 4).
-
+11)
 messa en vigur cun CR dals 21 da december 2010 per il 1. da schaner 2011
 
-21
+22
 
 173.000
 
@@ -1188,8 +1302,6 @@ Conclus
 02-02-2016
 02-02-2016
 
-22
-
 Entrada en vigur
 01-01-2011
 01-01-2013
@@ -1439,6 +1551,8 @@ Publicaziun en la CUL
 2016-001
 2016-001
 
+23
+
 173.000
 Conclus
 02-02-2016
@@ -1449,6 +1563,16 @@ Conclus
 02-02-2016
 02-02-2016
 02-02-2016
+16-02-2021
+16-02-2021
+16-02-2021
+16-02-2021
+16-02-2021
+16-02-2021
+16-02-2021
+16-02-2021
+
+24
 
 Entrada en vigur
 01-01-2017
@@ -1459,6 +1583,14 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-07-2021
+01-07-2021
+01-07-2021
+01-07-2021
+01-07-2021
+01-07-2021
+01-07-2021
+01-07-2021
 
 Element
 Art. 69 al. 1
@@ -1469,6 +1601,14 @@ Art. 71 al. 4
 Art. 73
 Art. 76
 Art. 76a
+Art. 20 al. 1
+Art. 27a
+Art. 27b
+Art. 27c
+Art. 37a
+Art. 37b
+Art. 37c
+Art. 42 al. 1
 
 Modificaziun
 midada
@@ -1479,6 +1619,14 @@ integraziun
 aboliziun
 aboliziun
 integraziun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
 
 Publicaziun en la CUL
 2016-001
@@ -1489,8 +1637,14 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2016-001
-
-23
+2021-020
+2021-020
+2021-020
+2021-020
+2021-020
+2021-020
+2021-020
+2021-020
 
 173.000
 
@@ -1508,11 +1662,15 @@ Art. 8c
 Art. 13 al. 3
 Art. 15 al. 5
 Art. 19 al. 3
+Art. 20 al. 1
 Art. 20 al. 3
 Art. 21 al. 1
 Art. 21 al. 1bis
 Art. 22 al. 4
 Art. 24
+Art. 27a
+Art. 27b
+Art. 27c
 Art. 29
 Art. 32
 Art. 32 al. 2
@@ -1528,10 +1686,14 @@ Art. 36 al. 3
 Art. 36 al. 3
 Art. 36 al. 4
 Art. 37 al. 2
+Art. 37a
+Art. 37b
+Art. 37c
 Art. 38 al. 1
 Art. 38 al. 2
 Art. 39 al. 1
 Art. 40 al. 2
+Art. 42 al. 1
 Art. 42 al. 1
 Art. 42 al. 2
 Art. 44
@@ -1549,16 +1711,6 @@ Art. 51 al. 1
 Art. 51 al. 2
 Art. 53 al. 1
 Art. 54 al. 1
-Art. 55
-Art. 56 al. 1
-Art. 56 al. 2
-Art. 56 al. 3
-Art. 57 al. 2
-Art. 61
-Art. 66 al. 1
-Art. 67 al. 1
-
-24
 
 Conclus
 16-06-2010
@@ -1573,11 +1725,15 @@ Conclus
 02-02-2016
 02-02-2016
 02-02-2016
+16-02-2021
 15-12-2015
 15-12-2015
 15-12-2015
 02-02-2016
 02-02-2016
+16-02-2021
+16-02-2021
+16-02-2021
 02-02-2016
 02-02-2016
 02-02-2016
@@ -1593,19 +1749,15 @@ Conclus
 02-02-2016
 02-02-2016
 02-02-2016
+16-02-2021
+16-02-2021
+16-02-2021
 02-02-2016
 02-02-2016
 02-02-2016
 02-02-2016
 02-02-2016
-02-02-2016
-02-02-2016
-02-02-2016
-02-02-2016
-02-02-2016
-02-02-2016
-02-02-2016
-02-02-2016
+16-02-2021
 02-02-2016
 02-02-2016
 02-02-2016
@@ -1636,11 +1788,15 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-07-2021
 01-01-2016
 01-01-2016
 01-01-2016
 01-01-2017
 01-01-2017
+01-07-2021
+01-07-2021
+01-07-2021
 01-01-2017
 01-01-2017
 01-01-2017
@@ -1656,19 +1812,15 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-07-2021
+01-07-2021
+01-07-2021
 01-01-2017
 01-01-2017
 01-01-2017
 01-01-2017
 01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
-01-01-2017
+01-07-2021
 01-01-2017
 01-01-2017
 01-01-2017
@@ -1701,9 +1853,13 @@ integraziun
 midada
 midada
 midada
+midada
 integraziun
 midada
 aboliziun
+integraziun
+integraziun
+integraziun
 aboliziun
 midada dal titel
 aboliziun
@@ -1719,13 +1875,10 @@ midada
 midada
 midada
 midada
+integraziun
+integraziun
+integraziun
 midada
-midada
-midada
-midada
-midada
-midada
-aboliziun
 midada
 midada
 midada
@@ -1735,7 +1888,6 @@ midada
 aboliziun
 midada
 midada
-aboliziun
 midada
 midada
 midada
@@ -1745,7 +1897,7 @@ midada
 midada
 aboliziun
 midada
-aboliziun
+midada
 midada
 midada
 
@@ -1761,11 +1913,15 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2016-001
+2021-020
 2015-051
 2015-051
 2015-051
 2016-001
 2016-001
+2021-020
+2021-020
+2021-020
 2016-001
 2016-001
 2016-001
@@ -1779,19 +1935,15 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2016-001
+2021-020
+2021-020
+2021-020
 2016-001
 2016-001
 2016-001
 2016-001
 2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
-2016-001
+2021-020
 2016-001
 2016-001
 2016-001
@@ -1809,8 +1961,18 @@ Publicaziun en la CUL
 2016-001
 2016-001
 
+25
+
 173.000
 Element
+Art. 55
+Art. 56 al. 1
+Art. 56 al. 2
+Art. 56 al. 3
+Art. 57 al. 2
+Art. 61
+Art. 66 al. 1
+Art. 67 al. 1
 Art. 69 al. 1
 Art. 71 al. 2
 Art. 71 al. 2bis
@@ -1820,7 +1982,17 @@ Art. 73
 Art. 76
 Art. 76a
 
+26
+
 Conclus
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
+02-02-2016
 02-02-2016
 02-02-2016
 02-02-2016
@@ -1839,8 +2011,24 @@ Entrada en vigur
 01-01-2017
 01-01-2017
 01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
+01-01-2017
 
 Modificaziun
+aboliziun
+midada
+midada
+aboliziun
+midada
+aboliziun
+midada
+midada
 midada
 midada
 integraziun
@@ -1859,5 +2047,11 @@ Publicaziun en la CUL
 2016-001
 2016-001
 2016-001
-
-25
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
+2016-001
