@@ -1,0 +1,278 @@
+---
+jurisdiction: "FR"
+number: "731.3.11"
+title: "Übergangsreglement über die Brandbekämpfung und die Hilfeleistungen"
+lang: "fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207530/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33530"
+format: "pdf"
+---
+
+731.3.11
+Règlement transitoire sur la défense incendie et les secours
+(RTDIS)
+du 21.06.2021 (version entrée en vigueur le 01.07.2021)
+
+Le Conseil d'Etat du canton de Fribourg
+Vu la loi du 26 mars 2021 sur la défense incendie et les secours (LDIS);
+Sur la proposition de la Direction de la sécurité et de la justice,
+
+Arrête:
+1
+
+Commission provisoire
+
+Art. 1
+1
+La Commission cantonale provisoire de défense incendie et secours (ciaprès: la CDIS provisoire) se réunit aussi souvent que nécessaire. En outre,
+elle est convoquée sur décision de son président ou de sa présidente ou à la
+demande de trois membres.
+2
+Elle prend ses décisions en séance. Toutefois, en cas d'urgence, elle peut se
+prononcer par voie de circulation.
+3
+Elle peut faire appel à des spécialistes qui n'ont cependant pas le droit de
+vote.
+4
+Pour le surplus, la CDIS provisoire s'organise elle-même.
+2
+
+Organisation générale
+
+Art. 2
+Dangers relevant des sapeurs-pompiers
+1
+Les dangers relevant des sapeurs-pompiers sont ceux qui sont liés:
+a) au feu;
+b) aux éléments naturels;
+c) aux effondrements;
+d) aux atteintes à l'environnement;
+e) aux activités radioactives, biologiques et chimiques.
+
+1
+
+731.3.11
+
+Défense incendie et secours – R transitoire
+
+Art. 3
+Analyse des risques
+1
+L'analyse des risques tient notamment compte de critères pondérés liés à la
+densité de la population et à la densité d'emplois, aux risques particuliers et
+aux dangers naturels.
+2
+Elle est effectuée pour l'ensemble du territoire cantonal par kilomètre carré.
+Art. 4
+Objectifs de performance
+1
+Les objectifs de performance permettent d'organiser le découpage opérationnel en fonction d'analyses isochroniques.
+2
+Les objectifs de performance sont arrêtés en tenant compte des recommandations en la matière de la Coordination suisse des sapeurs-pompiers.
+3
+Les objectifs de performance sont des indicateurs d'efficacité du dispositif à
+l'endroit des autorités mais ne sont aucunement des standards de sécurité minimaux pour les administré-e-s.
+Art. 5
+Couverture des risques – En général
+1
+La couverture des risques du canton est organisée en tenant compte, en premier lieu, des risques les plus élevés.
+2
+De plus, la couverture des risques les plus élevés doit intégrer l'engagement
+rapide d'une seconde base de départ.
+3
+La CDIS provisoire détermine le niveau de risques à partir duquel les objectifs de performance ne s'appliquent plus.
+Art. 6
+Couverture des risques – Bases de départ
+1
+Une base de départ couvre les risques d'un périmètre, lequel est déterminé
+en particulier par les missions et les objectifs de performance de la base de
+départ.
+Art. 7
+Couverture des risques – Zones frontalières
+1
+Pour les zones frontalières, la CDIS provisoire, avec le concours des préfets
+concernés, détermine l'emplacement des bases de départ, ou elle sélectionne
+et reconnaît des dispositifs sapeurs-pompiers d'autres cantons au bénéfice
+d'une partie du territoire fribourgeois. Le cas échéant, le Conseil d'Etat, sur le
+préavis de l'Etablissement cantonal d'assurance des bâtiments (ci-après:
+l'ECAB), approuve les conventions intercantonales nécessaires, conformément à la législation spéciale.
+2
+D'entente avec les cantons concernés, les bases de départ fribourgeoises
+peuvent également servir à la défense incendie et aux secours des zones frontalières.
+2
+
+731.3.11
+
+Défense incendie et secours – R transitoire
+
+3
+
+Gouvernance politique et administrative
+
+Art. 8
+Découpage institutionnel
+1
+Dans le cadre du découpage institutionnel, il est tenu compte de l'ensemble
+des communes du territoire fribourgeois ainsi que des locaux sapeurs-pompiers existants, de sorte qu'aucune commune ou groupe de communes ne se
+retrouvent exclus.
+2
+Avant d'établir et de proposer le découpage institutionnel, la Conférence des
+préfets prend en considération l'avis des communes.
+Art. 9
+Organisation des associations de communes
+1
+Chaque commune fait partie d'une ou de plusieurs associations de communes, sous réserve de l'alinéa 2. En cas de participation multiple, la répartition des frais doit être équitable et tenir compte de cette intégration multiple.
+2
+Sous réserve de l'approbation préalable du Conseil d'Etat et sur le préavis de
+l'ECAB, les communes fribourgeoises frontalières peuvent être membres de
+regroupements de sapeurs-pompiers extracantonaux. Elles ne sont alors pas
+soumises à l'obligation de faire partie d'une association de communes fribourgeoise. Sauf conventions contraires, elles assument néanmoins leur part des
+frais d'intervention mutualisés.
+3
+Une commune extracantonale peut également intégrer une association de
+communes fribourgeoise. Sauf convention contraire, elle assume sa part des
+frais d'intervention mutualisés.
+4
+
+Organisation opérationnelle
+
+Art. 10
+Organisation cantonale des sapeurs-pompiers
+1
+Le périmètre de chaque association de communes est composé d'un bataillon.
+Art. 11
+Organisation opérationnelle des sapeurs-pompiers
+1
+En fonction des missions et des dotations attribuées à la base de départ, la
+compagnie, au sens de l'article 26 al. 2 LDIS, peut se doter de sections et de
+groupes nécessaires à son fonctionnement.
+
+3
+
+731.3.11
+
+Défense incendie et secours – R transitoire
+
+Art. 12
+Etat-major cantonal des sapeurs-pompiers
+1
+En matière de défense incendie et de secours, l'état-major cantonal des sapeurs-pompiers, créé par la réglementation sur l'assurance immobilière, la
+prévention et les secours en matière de feu et d'éléments naturels, est chargé
+de:
+a) veiller à l'établissement de plans d'intervention et de coordination au niveau cantonal pour la prévention de catastrophes ou d'événements majeurs, conformément aux exigences en la matière;
+b) se tenir prêt à un engagement en cas de catastrophes ou d'événements
+majeurs;
+c) prononcer et prendre toutes les mesures nécessaires en cas de catastrophes ou d'événements majeurs;
+d) exécuter les décisions de l'organe cantonal de conduite.
+2
+Ses autres attributions sont précisées dans la réglementation sur l'assurance
+immobilière, la prévention et les secours en matière de feu et d'éléments naturels.
+Art. 13
+Bataillons de sapeurs-pompiers
+1
+Chaque bataillon de sapeurs-pompiers est doté d'un état-major.
+2
+L'état-major du bataillon est composé:
+a) d'un commandant ou d'une commandante de bataillon;
+b) d'un remplaçant ou d'une remplaçante;
+c) des commandants ou commandantes des compagnies;
+d) de la ou des personnes responsables en matière de matériel et de formation;
+e) si nécessaire, de la ou des personnes responsables en matière d'administration, de finances et d'autres tâches spécifiques.
+Art. 14
+Commandant ou commandante de bataillon
+1
+Le commandant ou la commandante de bataillon a notamment les attributions suivantes:
+a) organiser, gérer et conduire le bataillon;
+b) s'assurer que les compagnies du bataillon sont aptes à remplir leurs missions et à répondre en tout temps aux alarmes.
+2
+Ses autres attributions sont précisées par l'ECAB.
+3
+Lors de l'accomplissement de ses attributions, le commandant ou la commandante de bataillon est secondé-e par son état-major.
+4
+
+731.3.11
+
+Défense incendie et secours – R transitoire
+
+Art. 15
+Compagnies de sapeurs-pompiers
+1
+Les compagnies de sapeurs-pompiers sont placées sous la conduite de l'étatmajor du bataillon, et plus particulièrement du commandant ou de la commandante de bataillon.
+2
+Les compagnies sont dirigées par un commandant ou une commandante de
+compagnie.
+3
+La compagnie est composée:
+a) d'un commandant ou d'une commandante de compagnie;
+b) d'un remplaçant ou d'une remplaçante;
+c) de cadres;
+d) de chef-fe-s d'intervention;
+e) de spécialistes;
+f)
+de sapeurs-pompiers.
+Art. 16
+Commandant ou commandante de compagnie
+1
+Le commandant ou la commandante de compagnie a notamment les attributions suivantes:
+a) conduire la compagnie;
+b) veiller à ce que les bases de départ de la compagnie soient aptes à remplir leurs missions;
+c) veiller au respect des normes, des directives techniques et des prescriptions de sécurité.
+2
+Ses autres attributions sont précisées par l'ECAB.
+3
+Lors de l'accomplissement de ses attributions, le commandant ou la commandante de compagnie est secondé-e par ses cadres.
+Art. 17
+Bases de départ de sapeurs-pompiers
+1
+L'effectif d'une base de départ de sapeurs-pompiers dépend des missions qui
+lui sont attribuées.
+2
+La CDIS provisoire détermine les effectifs nécessaires.
+
+5
+
+731.3.11
+
+Défense incendie et secours – R transitoire
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+21.06.2021
+
+Acte
+
+Type de
+modification
+acte de base
+
+Entrée en
+vigueur
+01.07.2021
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.07.2021
+
+Source (ROF depuis 2002)
+
+2021_073
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+
+Type de
+modification
+acte de base
+
+Adoption
+21.06.2021
+
+6
+
+2021_073
