@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2018-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/91b79ada-f0a6-4d38-a8d7-f75771585bf2/html"
+version: "2021-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ced96b42-0b69-4165-884a-16a7c8df2e64/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "portal-html"
 ---
@@ -203,6 +203,8 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 <sup>2</sup> Lorsque, trente minutes après l'heure de convocation d'une séance, le quorum n'est pas atteint, la séance est renvoyée. Les indemnités de présence et de déplacement sont dues aux députés présents.
 
 <sup>3</sup> Le règlement[^7] précise les cas où l'indemnité est supprimée ou réduite en raison de l'absence du député.
+
+<sup>4</sup> Les indemnités des séances plénières sont dues aux députés lors d'absence pour maternité, paternité, ou adoption, pour une durée et aux conditions égales aux congés offerts au personnel de l'Etat de Vaud soumis à la loi sur le personnel.
 
 ###### Art. 19 Indemnités pour les autres séances ou rencontres
 
