@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.1"
 title: "Strassengesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/190878/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22137"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ k. Wildschutzanlagen,
 l.
 Böschungen, deren Bewirtschaftung und Unterhalt dem Anstösser nicht zugemutet werden kann.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 1
 
@@ -121,7 +121,7 @@ a. mündlich in der ersten oder nötigenfalls in einer weitern Orientierungsvers
 b. schriftlich im Antrag zur Kreditbewilligung, im Kreditbeschluss oder
 durch besondern Bericht.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 3
 
@@ -170,13 +170,14 @@ die Gemeinde Rekurs erheben.24
 
 § 17.23 1 Gegen das Projekt kann innerhalb der Auflagefrist Einsprache erhoben werden. Die Legitimation bestimmt sich nach der Rekurs- und Beschwerdelegitimation gemäss dem Verwaltungsrechtspflegegesetz. In ihren schutzwürdigen Interessen berührte Gemeinden haben
 ein selbstständiges Einspracherecht.
-2 Mit der Einsprache können alle Mängel des Projekts geltend ge4
+
+4
 
 Strassengesetz (StrG)
 
 722.1
 
-macht werden. Mit der Bekanntmachung der Auflage kann unter persönlicher Anzeige angeordnet werden, dass Einsprachen gegen die Enteignung sowie Entschädigungsbegehren, Bestreitungen von Beitragsforderungen und Begehren um Durchführung von Anpassungsarbeiten
+2 Mit der Einsprache können alle Mängel des Projekts geltend gemacht werden. Mit der Bekanntmachung der Auflage kann unter persönlicher Anzeige angeordnet werden, dass Einsprachen gegen die Enteignung sowie Entschädigungsbegehren, Bestreitungen von Beitragsforderungen und Begehren um Durchführung von Anpassungsarbeiten
 innert der Auflagefrist eingereicht werden müssen; die zusätzlich nötigen Projektunterlagen sind mit aufzulegen.
 3 Im Enteignungsverfahren sind Einsprachen ausgeschlossen
 a. gegen das Projekt,
@@ -202,7 +203,7 @@ mäss Landwirtschaftsgesetz11.
 3 Die Landumlegung wird von dem gemäss Planungs- und Baugesetz
 oder Landwirtschaftsgesetz zuständigen Organ auf Antrag des Bauträgers angeordnet; im Übrigen gelten die entsprechenden Gesetze.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 5
 
@@ -221,7 +222,13 @@ Vorkehren
 § 23. Bei der Ausführung der Strassenbauten sind die notwendigen Massnahmen zur Sicherung des Baus, zur Vermeidung von Gefahren
 für Personen und Sachen sowie zum Schutze der Anlieger vor unzumutbaren Belästigungen zu treffen; notwendige Zufahrten und Zugänge zu
 Grundstücken sind nach Möglichkeit benützbar zu halten. Auf den Betrieb öffentlicher Verkehrsmittel ist Rücksicht zu nehmen.
-§ 24.25
+
+Bahntransport
+von Aushub
+und Gesteinskörnung
+
+§ 24.25, 36 Für den Bahntransport von Aushub und Gesteinskörnung
+gilt § 232 a Abs. 1 des Planungs- und Baugesetzes8 sinngemäss.
 
 III. Unterhalt und Betrieb
 Grundsätze
@@ -246,7 +253,6 @@ Pflichten Dritter
 verantwortlich. Kommt er dieser Pflicht trotz schriftlicher Aufforderung
 nicht innert nützlicher Frist nach, wird die Reinigung auf seine Kosten
 durch das den Unterhalt besorgende Gemeinwesen durchgeführt.
-
 6
 
 Strassengesetz (StrG)
@@ -283,7 +289,7 @@ ken entsprechend dem Stand des zürcherischen Baukostenindexes am
 der seitherigen Entwicklung des Indexes. Mindestens zwei Drittel dieses Betrags sind für den Bau des Uferweges am Zürichsee einzusetzen.
 Ein im Budget eingestellter Betrag, der nicht beansprucht wurde, verfällt.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 7
 
@@ -369,7 +375,7 @@ der Strasseneigentümer im Aufhebungsbeschluss die Massnahmen, die
 zur Erhaltung einer Verbindung dieser Grundstücke mit dem öffentlichen Strassennetz unerlässlich sind; es steht ihm zu diesem Zweck das
 Enteignungsrecht zu.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 9
 
@@ -457,7 +463,7 @@ pauschalen Betrag.
 Rechnungsjahr je Kilometer seines Strassennetzes.
 3 Die Faktoren werden alle drei Jahre durch den Regierungsrat festgesetzt, der dabei die durch städtische Verhältnisse bedingten Mehrkosten angemessen berücksichtigt.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 11
 
@@ -541,7 +547,7 @@ privaten Zwecken allgemein oder im Einzelfall übertragen.
 2 Er hat Begehren auf Regelung des Sondergebrauchs zu entsprechen, wenn die Gemeinde den Unterhalt besorgt; die Einnahmen sind
 dabei an die Ersatzforderung gegenüber dem Staat anzurechnen.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 13
 
@@ -620,7 +626,7 @@ Der Regierungsrat regelt durch Verordnung die Beiträge für Trottoire, welche d
 Beiträge leistet. Im Übrigen regeln die Gemeinden die Beiträge
 durch Verordnungen, die der Genehmigung durch den Regierungsrat bedürfen.
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 15
 
@@ -701,7 +707,7 @@ b. das Einführungsgesetz zum Nationalstrassengesetz vom 24. März
 1963: . . .15
 c. das Gesetz über die Verkehrsabgaben und den Vollzug des Strassenverkehrsrechts des Bundes (Verkehrsabgabengesetz) vom 11. September 1966: . . .15
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 17
 
@@ -796,7 +802,7 @@ Kraft seit 1. April 2016.
 2014).
 12
 
-1. 7. 20 - 109
+1. 7. 21 - 113
 
 19
 
@@ -810,5 +816,7 @@ Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). I
 1. Februar 2019.
 35 Fassung gemäss G vom 18. November 2019 (OS 75, 308; ABl 2018-12-07). In
 Kraft seit 1. August 2020.
+36 Eingefügt durch G vom 31. August 2020 (OS 76, 156; ABl 2019-04-12). In Kraft
+seit 1. Juli 2021.
 
 20
