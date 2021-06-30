@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/18770/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207630/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Ordonnance fixant les attributions des Directions du Conseil
 d'Etat et de la Chancellerie d'Etat (OADir)
-du 12.03.2002 (version entrée en vigueur le 01.04.2019)
+du 12.03.2002 (version entrée en vigueur le 01.07.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu les articles 45, 46 et 48 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration;
@@ -240,7 +240,7 @@ les assurances patrimoniales de l'Etat;
 k) le cadastre;
 l)
 le registre foncier;
-m) l'informatique;
+m) la digitalisation et les systèmes d'information de l'Etat;
 n) le contentieux relatif aux encaissements;
 o) les règles d'organisation et de gestion de l'administration;
 p) les relations avec la Société de la Loterie de la Suisse romande;
@@ -389,6 +389,7 @@ Elément touché
 15.05.2017
 02.04.2019
 02.04.2019
+28.06.2021
 
 Acte
 Art. 3
@@ -408,8 +409,8 @@ Art. 2
 Art. 5
 Art. 3
 Art. 3
-Art. 3
 Art. 9
+Art. 3
 Art. 9
 Art. 6
 Art. 5
@@ -429,6 +430,7 @@ Art. 9
 Art. 9
 Art. 4 al. 1, r)
 Art. 8 al. 1, d)
+Art. 7 al. 1, m)
 
 Type de
 modification
@@ -471,6 +473,7 @@ modifié
 modifié
 introduit
 abrogé
+modifié
 
 Entrée en
 vigueur
@@ -513,13 +516,13 @@ vigueur
 01.06.2017
 01.04.2019
 01.04.2019
+01.07.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2003
-01.03.2016
 
 Source (ROF depuis 2002)
 
@@ -540,10 +543,10 @@ Source (ROF depuis 2002)
 2010_130
 2010_130
 2010_153
-2010_144
+2010_138
 2010_138
 2010_144
-2010_138
+2010_144
 2011_090
 2011_135
 2011_135
@@ -562,30 +565,28 @@ Source (ROF depuis 2002)
 2017_041
 2019_023
 2019_023
+2021_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Préambule
 
 Type de
 modification
 acte de base
-modifié
 
 Adoption
 12.03.2002
-29.02.2016
 
 8
 
 2002_034
-2016_032
 
 122.0.12
 
 Attributions des Directions et de la Chancellerie – O
 Elément touché
+Préambule
 Art. 2
 Art. 2
 Art. 2
@@ -611,6 +612,7 @@ Art. 6
 Art. 6
 Art. 6
 Art. 7
+Art. 7 al. 1, m)
 Art. 8
 Art. 8
 Art. 8
@@ -642,7 +644,9 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -665,6 +669,7 @@ modifié
 introduit
 
 Adoption
+29.02.2016
 03.06.2008
 09.12.2008
 23.11.2010
@@ -690,6 +695,7 @@ Adoption
 15.09.2009
 27.09.2011
 06.03.2012
+28.06.2021
 03.06.2008
 13.04.2010
 06.12.2011
@@ -707,6 +713,7 @@ Adoption
 
 Entrée en
 vigueur
+01.03.2016
 01.07.2008
 01.08.2009
 01.01.2011
@@ -732,6 +739,7 @@ vigueur
 01.01.2010
 01.10.2011
 01.04.2012
+01.07.2021
 01.07.2008
 01.05.2010
 01.01.2012
@@ -746,6 +754,7 @@ vigueur
 01.03.2016
 
 Source (ROF depuis 2002)
+2016_032
 2008_058
 2008_146
 2010_130
@@ -756,8 +765,8 @@ Source (ROF depuis 2002)
 2006_161
 2008_105
 2010_153
-2010_144
 2010_138
+2010_144
 2012_020
 2012_021
 2007_126
@@ -771,14 +780,15 @@ Source (ROF depuis 2002)
 2009_102
 2011_090
 2012_021
+2021_087
 2008_058
 2010_047
 2011_135
 2014_052
 2019_023
 2005_049
-2010_144
 2010_138
+2010_144
 2015_134
 2016_149
 2017_041

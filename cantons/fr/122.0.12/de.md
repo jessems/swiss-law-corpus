@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/18770/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.12
 Verordnung über die Zuständigkeitsbereiche der
 Direktionen des Staatsrats und der Staatskanzlei (ZDirV)
-vom 12.03.2002 (Fassung in Kraft getreten am 01.04.2019)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45, 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
@@ -235,7 +235,7 @@ die Versicherung der Vermögenswerte des Staates;
 k) die Katastervermessung;
 l)
 das Grundbuch;
-m) die Informatik;
+m) die Digitalisierung und die Informationssysteme des Staates;
 n) die Eintreibung von Forderungen des Staates;
 o) die Grundsätze für die Organisation und Führung der Verwaltung;
 p) die Beziehungen zur Gesellschaft der Loterie de la Suisse Romande;
@@ -377,6 +377,7 @@ Beschluss
 15.05.2017
 02.04.2019
 02.04.2019
+28.06.2021
 
 Berührtes Element
 Erlass
@@ -397,8 +398,8 @@ Art. 2
 Art. 5
 Art. 3
 Art. 3
-Art. 3
 Art. 9
+Art. 3
 Art. 9
 Art. 6
 Art. 5
@@ -418,6 +419,7 @@ Art. 9
 Art. 9
 Art. 4 Abs. 1, r)
 Art. 8 Abs. 1, d)
+Art. 7 Abs. 1, m)
 
 Änderungstyp
 Grunderlass
@@ -459,6 +461,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
 
 Inkrafttreten
 01.01.2003
@@ -500,6 +503,7 @@ Inkrafttreten
 01.06.2017
 01.04.2019
 01.04.2019
+01.07.2021
 
 Quelle (ASF seit 2002)
 2002_034
@@ -519,10 +523,10 @@ Quelle (ASF seit 2002)
 2010_130
 2010_130
 2010_153
-2010_144
+2010_138
 2010_138
 2010_144
-2010_138
+2010_144
 2011_090
 2011_135
 2011_135
@@ -541,29 +545,26 @@ Quelle (ASF seit 2002)
 2017_041
 2019_023
 2019_023
+2021_087
 
 Inkrafttreten
 01.01.2003
 01.03.2016
 01.07.2008
-01.08.2009
 
 Quelle (ASF seit 2002)
 2002_034
 2016_032
 2008_058
-2008_146
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Ingress
 Art. 2
-Art. 2
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 geändert
 
@@ -571,12 +572,12 @@ Beschluss
 12.03.2002
 29.02.2016
 03.06.2008
-09.12.2008
 
 8
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 2
 Art. 2
 Art. 2
 Art. 2
@@ -600,6 +601,7 @@ Art. 6
 Art. 6
 Art. 6
 Art. 7
+Art. 7 Abs. 1, m)
 Art. 8
 Art. 8
 Art. 8
@@ -628,7 +630,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -651,6 +655,7 @@ geändert
 eingefügt
 
 Beschluss
+09.12.2008
 23.11.2010
 27.05.2014
 07.12.2015
@@ -674,6 +679,7 @@ Beschluss
 15.09.2009
 27.09.2011
 06.03.2012
+28.06.2021
 03.06.2008
 13.04.2010
 06.12.2011
@@ -690,6 +696,7 @@ Beschluss
 9
 
 Inkrafttreten
+01.08.2009
 01.01.2011
 01.07.2014
 01.01.2016
@@ -713,6 +720,7 @@ Inkrafttreten
 01.01.2010
 01.10.2011
 01.04.2012
+01.07.2021
 01.07.2008
 01.05.2010
 01.01.2012
@@ -728,6 +736,7 @@ Inkrafttreten
 
 122.0.12
 Quelle (ASF seit 2002)
+2008_146
 2010_130
 2014_052
 2015_134
@@ -736,8 +745,8 @@ Quelle (ASF seit 2002)
 2006_161
 2008_105
 2010_153
-2010_144
 2010_138
+2010_144
 2012_020
 2012_021
 2007_126
@@ -751,14 +760,15 @@ Quelle (ASF seit 2002)
 2009_102
 2011_090
 2012_021
+2021_087
 2008_058
 2010_047
 2011_135
 2014_052
 2019_023
 2005_049
-2010_144
 2010_138
+2010_144
 2015_134
 2016_149
 2017_041
