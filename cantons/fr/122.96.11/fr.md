@@ -1,20 +1,22 @@
 ---
 jurisdiction: "FR"
 number: "122.96.11"
-title: "Verordnung über das Informatik- und Telekommunikationsmanagement in der Kantonsverwaltung"
+title: "Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192665/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207632/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5184"
 format: "pdf"
 ---
 
 122.96.11
-Ordonnance sur la gestion de l'informatique et des
-télécommunications dans l'administration cantonale
-du 03.11.2015 (version entrée en vigueur le 01.01.2021)
+Ordonnance sur la gouvernance de la digitalisation et des
+systèmes d'information de l'Etat
+du 28.06.2021 (version entrée en vigueur le 01.07.2021)
 
 Le Conseil d'Etat du canton de Fribourg
+Vu la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration (LOCEA);
+Vu la loi du 18 décembre 2020 sur la cyberadministration (LCyb);
 Sur la proposition de la Direction des finances,
 
 Arrête:
@@ -23,420 +25,571 @@ Arrête:
 Dispositions générales
 
 Art. 1
-But et objet
+Objet
 1
-La présente ordonnance a pour but d'assurer la gestion efficace et rationnelle
-des outils informatiques et de télécommunication ainsi que des systèmes d'information au sein de l'administration cantonale.
-2
-A cet effet, elle institue les organes spécialisés nécessaires, fixe les attributions des autorités et organes compétents et définit les instruments de gestion
-et de conduite appropriés pour permettre un bon fonctionnement du matériel
-et des technologies de l'information et des télécommunications, compte tenu
-de l'évolution rapide et permanente dans ces domaines.
+La présente ordonnance a pour objet:
+a) l'organisation de la gouvernance de la digitalisation et des systèmes
+d'information de l'Etat;
+b) la mise en œuvre de procédures et normes reconnues dans le cadre de la
+digitalisation et des systèmes d'information, communes à l'ensemble de
+l'Etat, notamment dans les domaines de la gestion de projets, de la gestion des prestations et de la sécurité.
 Art. 2
+Champ d'application
+1
+La présente ordonnance est applicable à l'ensemble de l'administration cantonale fribourgeoise, y compris aux établissements personnalisés de l'Etat, à
+l'exception des établissements visés à l'alinéa 2, ainsi qu'aux autorités judiciaires et au Grand Conseil. Elle est applicable à l'unité informatique spécialisée de la Police cantonale et au Centre de compétences Fritic dans les limites
+fixées par les Annexes 5 et 6 à la présente ordonnance.
+
+1
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Sous réserve de l'alinéa 3 du présent article, elle n'est pas applicable aux
+unités suivantes, lesquelles bénéficient d'une autonomie organisationnelle les
+habilitant à déterminer de manière autonome leur stratégie informatique et à
+gérer de manière autonome leurs systèmes informatiques (ci-après: les unités
+autonomes):
+a) Université (Uni);
+b) Office cantonal du matériel scolaire (OCMS);
+c) Office de la circulation et de la navigation (OCN);
+d) Etablissement cantonal d'assurance des bâtiments (ECAB);
+e) Etablissement d'assurance des animaux de rente (Sanima);
+f)
+Caisse publique de chômage (CPCh);
+g) Haute Ecole spécialisée de Suisse occidentale//Fribourg (HES-SO//FR);
+h) hôpital fribourgeois (HFR);
+i)
+Réseau fribourgeois de soins en santé mentale (RFSM);
+j)
+Etablissement cantonal des assurances sociales (ECAS);
+k) Caisse de prévoyance du personnel de l'Etat (CPPEF);
+l)
+Etablissement cantonal de promotion foncière (ECPF).
+3
+Les unités autonomes doivent utiliser les applications informatiques de gestion communes à l'administration cantonale prescrites par les services centraux ou par les Directions.
+4
+Les unités autonomes ou des tiers peuvent conclure des conventions avec le
+Service de l'informatique et des télécommunications (ci-après: le SITel) en
+vue de bénéficier des prestations de celui-ci. Ces prestations sont fournies
+contre rémunération.
+2
+
+Art. 3
 Définitions
 1
-Par système d'information, on entend un ensemble organisé de ressources
-permettant de collecter, regrouper, classifier, traiter et diffuser de l'information.
+Dans la présente ordonnance, le terme ou l'expression:
+a) bénéficiaire désigne toute entité bénéficiant des prestations du SITel;
+b) digitalisation désigne l'automatisation de processus par des moyens informatiques et des mesures d'organisation;
+c) système d'information désigne un ensemble organisé de ressources pour
+créer, collecter, grouper, classifier, traiter et diffuser de l'information à
+l'aide de moyens informatiques;
+d) projet désigne les réalisations informatiques constituées d'un ensemble
+d'outils, méthodes ou prestations et ayant comme finalité la digitalisation ou les systèmes d'information;
+
 2
-Par système informatique, on entend un ensemble de moyens, matériels et
-logiciels permettant le traitement, la conservation et la transmission des informations sous forme électronique.
-3
-Par domaine d'activité, on entend un ensemble d'acteurs poursuivant un objectif commun ou partageant des systèmes d'information.
 
-1
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
-Gestion de l'informatique dans l'administration cantonale – O
+e)
+
+f)
 
 2
 
 122.96.11
 
-Organisation
+moyen informatique désigne un ensemble de ressources matérielles et
+logicielles constituées de technologies de l'information et de la communication;
+prestation standard désigne les prestations en matière de digitalisation
+ou de systèmes d'information, gérées de manière centralisée par le SITel et fournies aux bénéficiaires de manière uniforme.
+Organisation et compétences
 
-Art. 3
+Art. 4
 Conseil d'Etat
 1
-Le Conseil d'Etat exerce les attributions suivantes:
-a) il fixe les orientations stratégiques;
-b) il adopte la politique de sécurité des systèmes d'information;
-c) il approuve le schéma directeur des systèmes d'information;
-d) il approuve le schéma directeur informatique cantonal;
-e) il décide, dans le cadre du processus budgétaire, de l'enveloppe budgétaire informatique;
-f)
-il nomme les membres de la Commission informatique de l'Etat (ciaprès: la CIE);
-g) il institue les commissions spécialisées et en nomme les membres.
-Art. 3a
+Le Conseil d'Etat exerce notamment les attributions suivantes:
+a) il définit les orientations stratégiques de l'Etat concernant la digitalisation et les systèmes d'information et en supervise la mise en œuvre;
+b) il fixe le cadre politique et réglementaire, notamment en matière de sécurité informatique, dans lequel doivent évoluer la digitalisation et les
+systèmes d'information de l'Etat;
+c) il décide, dans le cadre du processus budgétaire annuel, des moyens nécessaires à la digitalisation et au fonctionnement des systèmes d'information de l'Etat;
+d) il adopte le Plan directeur de la digitalisation et des systèmes d'information (ci-après: le PDI).
+Art. 5
 Délégation du Conseil d'Etat – Mission et attributions
 1
 La Délégation du Conseil d'Etat en matière de digitalisation et de systèmes
 d'information (ci-après: la DSI) a pour mission:
 a) de faciliter la gouvernance de la digitalisation et des systèmes d'information;
 b) d'assurer la conduite opérationnelle de la transformation digitale de
-l'Etat de Fribourg;
-c) de proposer au Conseil d'Etat les mesures nécessaires à la transformation digitale de l'Etat de Fribourg et de veiller à leur mise en œuvre.
+l'Etat;
+c) de proposer au Conseil d'Etat les mesures nécessaires au développement de la digitalisation et des systèmes d'information de l'Etat et de
+veiller à la mise en œuvre des décisions prises par le Conseil d'Etat à cet
+effet.
 2
 Elle a en particulier les attributions suivantes:
-a) elle valide les documents à soumettre au Conseil d'Etat pour approbation;
-b) elle supervise la planification et le suivi budgétaire dans le domaine informatique;
-c) elle décide des projets informatiques importants et suit le portefeuille de
-projets, en particulier sous les aspects de la conduite, des finances et du
-respect des priorités fixées par le Conseil d'Etat;
-d) elle assure l'arbitrage dans le domaine informatique;
-e) elle donne son préavis sur les ordonnances et directives, sur les
-concepts et sur toutes les questions importantes en matière d'informatique, notamment celles qui nécessitent une décision du Conseil d'Etat.
+a) elle examine et préavise le PDI à l'intention du Conseil d'Etat;
+b) elle adopte le Schéma directeur de la digitalisation et des systèmes d'information (ci-après: le SDI);
 
-2
+3
 
-Gestion de l'informatique dans l'administration cantonale – O
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+c)
+d)
+e)
+
+f)
+g)
 
 122.96.11
 
-Art. 3b
+elle assure l'arbitrage entre les bénéficiaires, le SITel et les commissions spécialisées;
+elle répartit les affaires entre les différentes commissions spécialisées,
+en fonction de leurs domaines de compétences et attributions;
+elle porte la responsabilité du portefeuille de projets, en particulier sous
+les aspects de la conduite, des finances et du respect des priorités fixées
+par le Conseil d'Etat;
+elle participe à l'élaboration du budget informatique annuel en veillant à
+sa conformité avec le PDI;
+elle agit comme commission spécialisée au sens de l'article 15 al. 1 de
+la présente ordonnance pour certains projets et sujets transversaux.
+
+Art. 6
 Délégation du Conseil d'Etat – Fonctionnement
 1
 La DSI siège, sur convocation de son président ou de sa présidente, aussi
 souvent que les affaires l'exigent.
 2
-Son secrétariat est assumé par le Service de l'informatique et des télécommunications.
-3
 Le chancelier d'Etat ou la chancelière d'Etat et le directeur ou la directrice
-du Service de l'informatique et des télécommunications assistent aux
-réunions de la DSI et disposent d'une voix consultative.
-Art. 4
+du SITel assistent aux réunions de la DSI et disposent d'une voix consultative. Le SITel assure son secrétariat.
+3
+La DSI peut inviter des personnes représentant les bénéficiaires lors de ses
+séances pour qu'elles puissent exprimer leur point de vue sur des sujets particuliers touchant à leur domaine de compétence.
+Art. 7
+Commission informatique de l'Etat
+1
+La Commission informatique de l'Etat (CIE) est l'organe consultatif de la
+DSI pour les questions informatiques. Elle est rattachée administrativement à
+la Direction des finances.
+2
+Elle est présidée par le président ou la présidente de la DSI et comprend, en
+outre, six à dix membres nommés par le Conseil d'Etat, sur le préavis de la
+DSI, à savoir:
+a) les présidents ou présidentes des commissions spécialisées;
+b) des membres actifs dans le domaine de l'informatique mais ne faisant
+pas partie des commissions spécialisées.
+3
+Le SITel y est représenté avec voix consultative et en assure le secrétariat.
+4
+Elle préavise le portefeuille de projets ainsi que le budget informatique annuel à l'intention de la DSI.
+
+4
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Art. 8
+Directions
+1
+Sauf disposition contraire de la présente ordonnance, les Directions sont, en
+matière de digitalisation et de systèmes d'information de l'Etat, en charge de
+l'organisation et des processus digitaux dans leurs domaines de compétences
+respectifs.
+2
+Elles coordonnent et valident les besoins des bénéficiaires qui leur sont subordonnés ou rattachés.
+Art. 9
 Direction des finances
 1
-La Direction des finances conclut les conventions de prestations informatiques avec les tiers et les entités de l'administration cantonale bénéficiant
-d'une autonomie organisationnelle et de gestion les habilitant à déterminer de
-manière autonome leur stratégie informatique et à gérer de manière indépendante leur équipement informatique.
-Art. 5
+La Direction des finances conclut les conventions engageant le SITel et les
+unités autonomes ou les tiers.
+2
+Elle adopte les directives concernant la digitalisation et les systèmes d'information de l'Etat élaborées par le SITel. Elle peut soumettre ces directives
+pour approbation à la DSI. L'article 30 al. 3 de la présente ordonnance est réservé.
+Art. 10
+Chancellerie d'Etat
+1
+La Chancellerie d'Etat gère les relations institutionnelles dans le cadre de la
+digitalisation.
+2
+Elle fait évoluer, en collaboration avec le SITel, la stratégie de cyberadministration qui est soumise à la DSI pour préavis à l'intention du Conseil
+d'Etat.
+Art. 11
+Service du personnel et d'organisation
+1
+Le Service du personnel et d'organisation (ci-après: le SPO) intervient à la
+demande d'une Direction dans les processus de digitalisation lorsque les implications sur l'organisation ou sur le personnel sont d'une certaine ampleur.
+2
+En collaboration avec le SITel, le SPO analyse les besoins de nouvelles
+compétences et de formations dans le domaine de la digitalisation et propose
+des offres adaptées.
+3
+Il analyse, en collaboration avec le SITel, les demandes des bénéficiaires en
+ressources humaines liées aux projets et les préavise.
+Art. 12
+
+Service de l'informatique et des télécommunications – En général
+1
+Le SITel est le service central de l'Etat en matière de digitalisation et des
+systèmes d'information.
+
+5
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Il a pour mission générale de développer, d'entretenir, d'exploiter et de faire
+évoluer les systèmes d'information de l'Etat, en collaboration avec les bénéficiaires conformément aux orientations stratégiques du Conseil d'Etat.
+3
+Le SITel est garant du bon fonctionnement des systèmes d'information de
+l'Etat, en particulier de leur organisation, de leurs composants applicatifs et
+de leurs infrastructures.
+2
+
+Art. 13
 
 Service de l'informatique et des télécommunications – Attributions
 1
-Le Service de l'informatique et des télécommunications (ci-après: le SITel)
-assure la disponibilité des moyens informatiques et de télécommunication nécessaires au bon fonctionnement de l'administration cantonale.
-2
-Il assume en particulier les tâches suivantes:
-a) il propose à l'intention de la DSI, par domaine d'activité et conjointement avec les unités administratives, les orientations stratégiques et les
-schémas directeurs et veille à leur mise en œuvre;
-b) il fournit des prestations informatiques en conformité avec les orientations et les objectifs définis;
-c) il propose les critères de priorisation des projets et leur déclenchement
-en fonction des ressources disponibles;
-d) il gère les portefeuilles de projets informatiques en veillant à une affectation du budget informatique entre les domaines d'activité en conformité avec les priorités fixées par le Conseil d'Etat;
-e) il propose et met en œuvre la politique de sécurité des systèmes d'information;
-f)
-il accomplit les tâches qui lui incombent en vertu des dispositions sur la
-sécurité des données personnelles;
-g) il contribue à l'harmonisation des systèmes d'information en vue d'améliorer la collaboration et les échanges d'informations;
-
-3
-
-Gestion de l'informatique dans l'administration cantonale – O
-
-122.96.11
-
-h)
-
-il élabore les directives techniques et les instructions nécessaires en vue
-d'optimiser et de simplifier le traitement de l'information;
-i)
-il propose des solutions informatiques, procède à l'acquisition du matériel et des logiciels et négocie les contrats de service, en recherchant la
-rationalisation, la standardisation et la mutualisation des technologies
-de l'information, sous réserve des domaines d'activité exigeant des
-connaissances et compétences particulières;
-j)
-il garantit la maintenance et l'exploitation de l'infrastructure et des logiciels qu'il a fournis et assure, en relation avec ces logiciels, la formation
-et l'assistance des utilisateurs et utilisatrices dans le respect des niveaux
-de service requis;
-k) il applique des mesures de contrôle et de maîtrise des coûts en matière
-d'informatique et de télécommunication;
-l)
-il met en application les conventions de prestations informatiques visées
-à l'article 4 let. b;
-m) il exerce les tâches relevant du champ d'application de la présente ordonnance qui ne sont pas attribuées à un autre organe par la législation
+Le SITel a, notamment, les attributions suivantes:
+a) il élabore le PDI et le SDI qu'il soumet à la DSI;
+b) il établit et gère le portefeuille de projets ainsi que l'évolution des prestations standard eu égard au budget alloué par le Conseil d'Etat en tenant compte des demandes des bénéficiaires et des travaux effectués par
+les commissions spécialisées et la DSI;
+c) il élabore des directives qu'il soumet pour adoption à la Direction des finances;
+d) il exerce les tâches relevant du champ d'application de la présente ordonnance qui ne sont pas attribuées à un autre organe par la législation
 ou la présente ordonnance.
-3
-Sont réservées les attributions, dans le domaine informatique, de l'Université et des hautes écoles appartenant à la Haute Ecole spécialisée de Suisse occidentale.
-Art. 6
+Art. 14
 
-Service de l'informatique et des télécommunications – Collaboration
+Service de l'informatique et des télécommunications – Prestations
 1
-Le SITel accomplit ses tâches en étroite collaboration avec les Directions du
-Conseil d'Etat, les unités administratives et toutes les entités bénéficiant de
-ses prestations. Celles-ci transmettent au SITel toutes les informations utiles
-à l'exercice de ses tâches, de celles de la DSI, de la CIE et des commissions
-spécialisées.
+Le SITel fournit aux bénéficiaires les types suivants de prestations:
+a) des prestations de conseil et de gouvernance informatique;
+b) des prestations de gestion de projets et de maintenance applicative;
+c) des prestations standard.
+Art. 15
+Commissions spécialisées – En général
+1
+Des commissions informatiques spécialisées (les commissions spécialisées)
+peuvent être instituées par le Conseil d'Etat dans les domaines dans lesquels
+les enjeux informatiques et financiers sont importants. Leurs spécificités sont
+traitées en annexe de la présente ordonnance.
 2
-Le SITel conseille et assiste les unités administratives dans la définition,
-l'organisation et la conduite de projets. Il collabore à l'engagement de leur
-personnel informatique.
-3
-Il assure la coordination avec la Confédération, les cantons, les communes
-et d'autres organes publics ou privés en matière de technologies de l'information et de télécommunication.
+Elles ont pour mission, dans leurs domaines de compétence respectifs:
+a) de soutenir la DSI dans la mise en œuvre des orientations stratégiques
+de l'Etat;
 
-4
+6
 
-Gestion de l'informatique dans l'administration cantonale – O
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+b)
+
+c)
+d)
+e)
 
 122.96.11
 
-Art. 7
+de soutenir la DSI dans le maintien de l'équilibre entre les objectifs
+fixés par le Conseil d'Etat en matière de digitalisation et de systèmes
+d'information et les moyens qui y sont alloués;
+de soutenir la DSI pour le pilotage du portefeuille de projets;
+de gérer les dossiers spéciaux dans leurs domaines de compétence respectifs;
+de traiter les affaires transmises par la DSI.
 
-Commission informatique de l'Etat (CIE) – Institution et composition
+Art. 16
+Commissions spécialisées – Composition
 1
-La Commission informatique de l'Etat (CIE) est l'organe consultatif du
-Conseil d'Etat pour les questions informatiques. Elle est rattachée administrativement à la Direction des finances.
+Le Conseil d'Etat nomme les membres des commissions spécialisées, sur le
+préavis de la DSI. Les dispositions particulières applicables à la composition
+des commissions spécialisées qui figurent en annexe demeurent réservées.
 2
-Elle est présidée par le conseiller d'Etat-Directeur ou la conseillère d'EtatDirectrice des finances et comprend, en outre, six à dix membres nommés par
-le Conseil d'Etat, à savoir:
-a) quatre à sept membres choisis au sein des entités bénéficiant des prestations du SITel; dans leur ensemble, ces membres doivent être représentatifs des différents domaines d'activité de l'administration cantonale;
-b) deux ou trois membres actifs dans le domaine de l'informatique mais ne
-faisant pas partie des entités bénéficiant des prestations du SITel; ces
-membres peuvent être choisis à l'extérieur de l'administration cantonale.
-3
-Le directeur ou la directrice du SITel participe aux séances avec voix
-consultative.
-4
-La CIE peut faire appel à des experts ou expertes externes.
-Art. 8
-Commission informatique de l'Etat (CIE) – Attributions
+Le SITel est représenté, avec voix consultative, au sein de chaque commission spécialisée.
+Art. 17
+Commissions spécialisées – Attributions générales
 1
-La CIE est l'organe de liaison entre la DSI et les commissions spécialisées.
-a) …
-b) …
-c) …
-d) …
-e) …
+Chaque commission spécialisée, à l'exception de la Commission des secrétaires généraux pour l'informatique, dispose dans son domaine de compétence
+des attributions générales suivantes:
+a) elle analyse les demandes des bénéficiaires concernant la digitalisation
+et les systèmes d'information en s'assurant de leur cohérence et propose
+leur intégration dans le portefeuille de projets qu'elle soumet à la DSI;
+b) elle propose un ordre de priorité des projets en fonction des moyens financiers alloués et de critères prédéfinis;
+c) elle assure l'arbitrage des besoins financiers entre les bénéficiaires;
+d) elle collabore avec les bénéficiaires et le SITel dans la mise en œuvre
+de projets et prestations standard;
+e) elle propose des variantes du portefeuille de projets pour lesquelles une
+décision de nature stratégique ou politique doit être prise.
+Art. 18
+Commissions spécialisées – Fonctionnement et indemnités
+1
+Les commissions spécialisées sont organisées conformément aux dispositions du règlement sur l'organisation et le fonctionnement des commissions
+de l'Etat.
 2
-Elle préavise les projets importants à l'intention de la DSI.
-Art. 9
-
-…
-
-Art. 10
-Commission informatique de l'Etat (CIE) – Indemnités
-1
-Les membres de la CIE sont indemnisés conformément aux dispositions de
-l'ordonnance concernant la rémunération des membres des commissions de
-l'Etat.
-Art. 11
-Commissions spécialisées
-1
-En cas de besoin, des commissions spécialisées sont instituées afin d'assurer
-la planification, le pilotage et la réalisation de projets dans des domaines d'activité exigeant des connaissances et des compétences particulières.
-5
-
-Gestion de l'informatique dans l'administration cantonale – O
-
-122.96.11
-
-Chaque commission spécialisée est présidée par le membre de la CIE représentant le domaine d'activité concerné.
-3
-…
-4
-La composition, les compétences, les attributions et le fonctionnement des
-commissions spécialisées sont réglés dans les annexes de la présente ordonnance.
-5
 Les membres des commissions spécialisées sont indemnisés conformément
 aux dispositions de l'ordonnance concernant la rémunération des membres
 des commissions de l'Etat.
-2
-
-3
-
-Instruments de gestion et de conduite
-
-Art. 12
-Politique de sécurité des systèmes d'information
-1
-La politique de sécurité des systèmes d'information définit les objectifs généraux et les principes de mise en œuvre de la protection des informations, en
-particulier des données personnelles, afin de garantir en tout temps leur disponibilité, leur intégrité et leur confidentialité.
-2
-Elle tient compte des exigences de sécurité liées à la protection des données
-personnelles et est soumise, pour avis, à l'Autorité cantonale de la transparence et de la protection des données.
-3
-Elle est régulièrement mise à jour et portée à la connaissance des utilisateurs
-et utilisatrices sous une forme appropriée.
-Art. 13
-Schéma directeur des systèmes d'information
-1
-Le schéma directeur des systèmes d'information définit, pour une période
-donnée, les objectifs, les étapes et les projets d'évolution d'un système d'information pour un domaine d'activité.
-2
-Il est conforme aux orientations stratégiques fixées et coordonné avec le
-plan financier.
-Art. 14
-Schéma directeur informatique cantonal
-1
-Le schéma directeur informatique cantonal définit, pour une période donnée, les principaux projets techniques propres à chaque domaine d'activité, en
-tenant compte des nouvelles technologies de l'information et de la télécommunication.
-2
-Il anticipe les moyens requis pour la réalisation des projets d'évolution des
-systèmes d'information et des portefeuilles de projets.
-3
-Il est fondé sur les orientations stratégiques fixées et coordonné avec le plan
-financier.
-6
-
-Gestion de l'informatique dans l'administration cantonale – O
-
-122.96.11
-
-Art. 15
-Portefeuilles de projets informatiques
-1
-Un portefeuille de projets est un référentiel réunissant l'ensemble des informations relatives aux projets. Il fournit les outils de contrôle nécessaires à
-leur suivi.
-2
-Il est aligné sur le schéma directeur des systèmes d'information et le schéma
-directeur informatique cantonal.
-3
-Il est tenu par domaine d'activité afin que l'allocation des ressources humaines et financières soit optimisée.
-4
-
-Dispositions finales
-
-Art. 16
-Abrogation
-1
-L'arrêté du 22 décembre 1987 concernant la gestion de l'informatique dans
-l'administration cantonale, l'enseignement et les établissements de l'Etat (RSF
-122.96.11) est abrogé.
-Art. 17
-Modification
-1
-Le règlement du 29 juin 1999 sur la sécurité des données personnelles (RSF
-17.15) est modifié comme il suit:
-…
-Art. 18
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur immédiatement.
-A1
-
-ANNEXE 1 – Commission informatique dans le domaine de
-l'enseignement
-
-Art. A1-1 Institution et statut
-1
-Il est institué une Commission informatique dans le domaine de l'enseignement (ci-après: CIEns).
-2
-…
-Art. A1-2 Composition
-1
-La CIEns est composée de sept à dix membres, dont la personne responsable du domaine d'activité au sein du SITel ainsi que la personne responsable du Centre de compétences Fritic. Les autres membres sont nommés par
-le Conseil d'Etat.
 
 7
 
-Gestion de l'informatique dans l'administration cantonale – O
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
-Art. A1-3 Attributions – En général
+Art. 19
+Bénéficiaires
 1
-La CIEns a les attributions suivantes:
-a) elle préavise le concept général se rapportant aux technologies de l'information et de la communication dans l'enseignement, en veillant à
-supprimer les incompatibilités et à promouvoir toutes les synergies possibles, et veille à sa mise en œuvre;
-b) elle élabore les orientations et propose à la DSI le portefeuille des projets pédagogiques, administratifs et techniques relevant de son domaine
-de compétence;
-c) elle préavise, à l'intention de la DSI, les directives techniques et d'organisation élaborées par le SITel en collaboration avec le Centre de compétences Fritic;
-d) elle harmonise le choix des outils informatiques utilisés dans les écoles;
-e) elle coordonne les demandes budgétaires des écoles cantonales;
-f)
-elle arbitre les éventuels différends entre les écoles cantonales;
-g) elle organise des groupes de travail et propose à la DSI la constitution
-de comités de pilotage des projets;
-h) elle soutient le Centre de compétences Fritic dans ses tâches de coordination.
-Art. A1-4 Attributions – Domaine de compétence
-1
-Le domaine de compétence de la CIEns s'étend:
-a) aux écoles secondaires du deuxième degré, aux écoles professionnelles,
-au Centre de perfectionnement interprofessionnel, aux centres de formation de l'Institut agricole de l'Etat de Fribourg, à la Haute Ecole pédagogique, au Conservatoire ainsi qu'aux autres écoles et services qui
-font usage des moyens informatiques et des télécommunications mis à
-disposition par le SITel dans le domaine de l'enseignement;
-b) aux enseignants et enseignantes, élèves, étudiants et étudiantes ainsi
-qu'au personnel technique ou administratif faisant usage des systèmes
-d'information des écoles de tous les degrés d'enseignement.
+Les bénéficiaires sont en charge du processus digitalisé dans leur domaine
+de compétence.
 2
-Les moyens qui relèvent de la compétence des communes sont réservés.
-Art. A1-5 Fonctionnement
+Les bénéficiaires ont les attributions suivantes:
+a) ils établissent leurs besoins et les font valider auprès de leur hiérarchie;
+b) ils fixent les critères qui relèvent de leur métier et de leurs processus
+pour le choix des solutions, valident les rapports d'évaluation et déterminent les améliorations attendues en termes d'efficacité et d'efficience;
+c) ils assurent le pilotage des projets avec le concours du SITel;
+d) ils participent au processus de budgétisation, de planification et de suivi
+financier;
+e) ils participent avec le SITel au maintien, à l'évolution et à la transformation des solutions existantes;
+f)
+ils organisent et assurent le support du processus d'affaire au sein de
+leur propre unité;
+g) ils conçoivent et fournissent les prestations de cyberadministration et
+assurent le support du processus d'affaire, dans le respect du cadre défini par l'Etat concernant la cyberadministration.
+Art. 20
+Prestataires externes
 1
-La CIEns désigne en son sein les membres qui constituent son Bureau. Le
-Bureau est chargé de préparer les séances de la CIEns, de traiter et de suivre
-les affaires courantes. Il procède par ailleurs à une analyse des projets qu'il
-transmet ensuite à la CIEns avec, le cas échéant, un préavis.
+L'externalisation du traitement de données et de la gestion d'outils informatiques au sens des articles 27 et suivants LCyb ainsi que l'appel à des prestataires externes sont mis en œuvre sous la responsabilité du SITel.
+2
+La procédure d'acquisition des prestations externes en matière de digitalisation et de systèmes d'information est régie par le droit applicable en matière
+de marchés publics. Le SITel est le service organisateur.
+3
+Le SITel s'assure de l'adéquation des solutions fournies par les prestataires
+externes avec les critères et les besoins des bénéficiaires, d'une part, et avec
+les exigences informatiques, d'autre part.
+4
+Le SITel gère les fournisseurs, procède à l'acquisition du matériel et des logiciels et négocie l'ensemble des contrats informatiques, en recherchant la rationalisation, la standardisation et la mutualisation des technologies de l'information. Il prend en compte à cet égard les critères et besoins des bénéficiaires
+et, à leur demande, les intègre dans les discussions.
+Art. 21
+Sécurité informatique et protection des données
+1
+Le SITel est responsable de la sécurité des moyens informatiques de l'Etat.
+Il utilise pour ce faire les standards et normes reconnus en la matière.
 8
 
-Gestion de l'informatique dans l'administration cantonale – O
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
-Le secrétariat de la CIEns est assumé par le Centre de compétences Fritic.
-Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat lui sont applicables.
+Les bénéficiaires et le SITel garantissent, dans le cadre des attributions qui
+leur sont conférées par la présente ordonnance et eu égard à leurs responsabilités en la matière, le respect des règles en matière de protection des données,
+notamment en cas de sous-traitance de prestations.
 2
+
+Art. 22
+Participation à des organisations intercantonales
+1
+L'Etat participe à des organisations intercantonales en matière de digitalisation et de systèmes d'information.
+2
+Le SITel est préalablement informé et collabore sur les aspects informatiques.
 3
 
-A2
+Mode de collaboration
 
-ANNEXE 2 – Commission de la cyberadministration
-
-Art. A2-1 Institution et statut
+Art. 23
+Planification
 1
-Il est institué une commission spécialisée dans le domaine de la cyberadministration (Commission de la cyberadministration, CoCyb).
+Le SITel conseille les bénéficiaires et coordonne la planification des systèmes d'information.
 2
-…
-Art. A2-2 Composition
-1
-La CoCyb est composée de sept à treize membres.
-2
-Elle est présidée par le chancelier ou la chancelière d'Etat.
+Les bénéficiaires transmettent leurs demandes de projets et de budgets opérationnels au SITel qui les intègre dans le portefeuille de projets et les consolide dans le cadre de la gestion de l'enveloppe informatique et du processus
+budgétaire de l'Etat.
 3
-Les autres membres sont nommés par le Conseil d'Etat.
-Art. A2-3 Attributions
+Sur la base de règles et de critères préétablis par les instances de gouvernance, le SITel organise et documente les travaux de priorisation et de budgétisation effectués par les bénéficiaires, les Directions, les commissions spécialisées, la DSI.
+Art. 24
+Gestion des projets informatiques
 1
-La CoCyb a les attributions suivantes pour ce qui relève de la cyberadministration:
-a) préparer les documents de base, comme la stratégie et le plan de mise
-en œuvre, ainsi que le portefeuille de projets;
-b) préparer ou préaviser les autres projets de documents (ordonnances, directives, concepts. prises de position, etc.);
-c) promouvoir et soutenir les initiatives de cyberadministration;
-d) coordonner la mise en œuvre de la stratégie, exercer le contrôle de sa
-mise en œuvre et arbitrer d'éventuels désaccords entre organes de mise
-en œuvre;
-e) superviser la coordination des démarches et l'échange d'expérience et
-d'information entre l'administration cantonale et les organes de cyberadministration de la Confédération, des cantons et des communes fribourgeoises;
-f)
-décider de la représentation dans les organes techniques au niveau intercantonal;
-g) décider du concept de communication et superviser sa mise en œuvre.
-Art. A2-4 Fonctionnement
-1
-Le fonctionnement de la CoCyb est régi par le règlement sur l'organisation
-et le fonctionnement des commissions de l'Etat.
+Le pilotage d'un projet est assumé par le ou la bénéficiaire qui assure le rôle
+de mandant. Cette personne est secondée dans la direction opérationnelle par
+une personne représentant le SITel pour les aspects informatiques qui collabore étroitement avec une personne représentant le ou la bénéficiaire pour les
+processus.
+2
+La personne représentant le ou la bénéficiaire est notamment en charge de la
+définition des besoins du ou de la bénéficiaire, des critères déterminants dans
+le choix des solutions, des processus, des bases légales, de l'organisation, de
+la communication, des tests, de la formation et de la coordination relevant du
+métier du ou de la bénéficiaire.
+
 9
 
-Gestion de l'informatique dans l'administration cantonale – O
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
-La CoCyb dispose d'un secrétariat permanent, subordonné à la Chancellerie
-d'Etat et pourvu des ressources techniques et juridiques nécessaires à l'exécution de ses tâches.
-2
+La personne représentant le SITel est notamment en charge de l'application
+de la méthode, de la gestion financière, de la gestion des fournisseurs, de l'architecture, de l'ingénierie et du déploiement dans le système d'information,
+des critères ainsi que de la coordination relevant des métiers de l'informatique.
+3
 
-A3
-
-ANNEXE 3 – Commission informatique des autorités judiciaires
-
-Art. A3-1 Institution et statut
+Art. 25
+Maintien en condition opérationnelle
 1
-Il est institué une commission informatique spécialisée dans le domaine judiciaire dénommée Commission informatique des autorités judiciaires
-(CIAJ).
+L'exploitation, la maintenance et le support informatique sont de la responsabilité du SITel. Le support portant sur les processus, les fonctions et les
+données du métier des bénéficiaires est assuré par ces derniers.
 2
-…
-Art. A3-2 Composition
+En matière de cyberadministration, le support aux usagers et usagères portant sur les processus, les fonctions et les données du métier des bénéficiaires
+est assuré par ces derniers. Le SITel assure le support technique en arrièreplan.
+3
+Le SITel met en place et gère les outils centraux de gestion du support, in cluant la remédiation aux incidents et problèmes, qui permettent la coordination entre les usagers ou usagères, les bénéficiaires, le SITel et les sous-traitants.
+4
+Pour les demandes de maintenance issues des besoins des bénéficiaires, les
+priorités sont fixées en accord avec les bénéficiaires dans le cadre du budget
+alloué. Les demandes de maintenance d'une certaine ampleur doivent être gérées en tant que projet.
+4
+
+Instruments de gouvernance
+
+Art. 26
+Plan directeur de la digitalisation et des systèmes d'information
 1
-La CIAJ est composée des personnes suivantes, nommées par le Conseil
-d'Etat:
-a) un ou une juge cantonal e qui la préside;
-b) le ou la secrétaire général–e du Tribunal cantonal qui en assume le secrétariat;
+Le PDI met en œuvre les orientations stratégiques du Conseil d'Etat en matière de digitalisation et de systèmes d'information figurant dans le programme gouvernemental. Les orientations stratégiques fixées par le PDI incluent le domaine de la cyberadministration.
+2
+Le PDI poursuit les objectifs suivants:
+a) il établit le cadre de référence pour la mise en œuvre de la digitalisation
+et des systèmes d'information de l'Etat;
+b) il présente les systèmes d'information du futur en mettant l'accent sur
+l'aspect fonctionnel tel qu'il sera perçu par les métiers de l'Etat, par les
+habitants et habitantes du canton et par les milieux économiques, dans
+un langage et sous une forme accessibles à un large public.
+3
+Il est établi ou mis à jour au début de chaque nouvelle législature.
+4
+Il est élaboré en collaboration avec les bénéficiaires et les commissions spécialisées.
+10
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Art. 27
+
+Schéma directeur de la digitalisation et des systèmes d'information
+1
+Le SDI est l'instrument de portée technique matérialisant les orientations
+stratégiques du Conseil d'Etat en matière de digitalisation et de systèmes d'information de l'Etat. Il s'adresse aux destinataires internes de l'Etat.
+2
+Il poursuit les objectifs suivants:
+a) il complète le PDI sous l'angle des technologies devant être mises en
+œuvre et des standards à respecter;
+b) il fixe les axes stratégiques au niveau des technologies, de la gestion des
+ressources et de la gouvernance technique;
+c) il fait le lien entre le PDI, le portefeuille de projets, les prestations standard et les directives.
+3
+Le SITel soumet le projet de SDI à la DSI en vue de son adoption. Il est établi ou mis à jour chaque année.
+4
+Lors de l'élaboration du projet de SDI par le SITel, ce dernier doit tenir
+compte des informations et remarques faites par les commissions spécialisées
+dans leur domaine de compétence.
+Art. 28
+Portefeuille de projets
+1
+Le portefeuille de projets est l'instrument de gestion des projets de digitalisation et de systèmes d'information de l'Etat d'un point de vue financier
+comme d'un point de vue informatique.
+2
+Il comprend l'ensemble des projets liés à la digitalisation et aux systèmes
+d'information de l'Etat, mentionne leur priorité, leur statut, l'état d'avancement de ces derniers et fournit les outils de contrôle nécessaires à la priorisation et au suivi des projets.
+3
+En tenant compte de la priorisation effectuée par la DSI et les commissions
+spécialisées, il est établi et tenu de manière dynamique par le SITel, sur la
+base du SDI et du PDI. Il est révisé périodiquement.
+Art. 29
+Méthode de gestion de projets
+1
+Sur la proposition du SITel et le préavis de la DSI, la Direction des finances
+propose au Conseil d'Etat une méthode de gestion de projets applicable à la
+mise en œuvre de la digitalisation et des systèmes d'information de l'Etat.
+2
+Une fois adoptée par le Conseil d'Etat, cette méthode est obligatoire à l'ensemble de l'Etat.
+3
+La mise en œuvre de cette méthode se fonde sur une directive du SITel et
+l'organisation de formations régulières faites par le SPO.
+
+11
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Art. 30
+Directives
+1
+Le SITel élabore des directives, qu'il soumet pour adoption à la Direction
+des finances, applicables à l'ensemble des autorités visées à l'article 2 de la
+présente ordonnance et qui portent notamment sur:
+a) la mise en œuvre de la méthode de gestion de projets adoptée par le
+Conseil d'Etat, traitant du processus de réalisation des projets et des
+rôles et responsabilités;
+b) l'architecture des systèmes d'information de l'Etat;
+c) les normes, à savoir la définition des produits, interfaces ou technologies qui découlent de l'architecture d'entreprise et qui sont nécessaires
+pour assurer l'interopérabilité, la rentabilité ou la sécurité des systèmes
+d'information de l'Etat;
+d) les prestations du SITel au sens de l'article 14 de la présente ordonnance
+ainsi que le prix de ces dernières lorsqu'elles sont facturées;
+e) le pilotage de la digitalisation ainsi que l'exploitation des systèmes d'information de l'Etat.
+2
+La Direction des finances peut soumettre à la DSI une directive aux fins de
+validation.
+3
+La compétence du SITel d'adopter des directives techniques reste réservée.
+Art. 31
+Enveloppe budgétaire informatique
+1
+Le Conseil d'Etat alloue chaque année une enveloppe budgétaire informatique nécessaire à la digitalisation et au fonctionnement des systèmes d'information de l'Etat.
+2
+Cette enveloppe budgétaire informatique est gérée par le SITel qui suit les
+instructions données par la Direction des finances, notamment la directive
+portant sur les réallocations, ainsi que la directive budgétaire concernant la
+priorisation des projets informatiques.
+3
+Le SITel établit un rapport financier annuel sur l'ensemble de l'enveloppe
+informatique de l'Etat.
+4
+L'Inspection des finances surveille la gestion de l'enveloppe informatique.
+
+12
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+5
+
+122.96.11
+
+Droit transitoire
+
+Art. 32
+1
+Les prestations informatiques fournies aux unités autonomes ainsi qu'à des
+tiers au moment de l'entrée en vigueur de la présente ordonnance doivent,
+dans les deux ans suivant cette entrée en vigueur, être formalisées dans des
+conventions idoines conclues avec la Direction des finances.
+A1
+
+ANNEXE 1 – Commission informatique des autorités judiciaires
+(art. 15)
+
+Art. A1-1 Statut
+1
+La Commission informatique des autorités judiciaires (ci-après: la CIAJ) est
+une commission spécialisée au sens de l'article 15 dont le domaine de compétence s'étend à l'ensemble des autorités judiciaires telles qu'elles sont définies
+à l'article 3 de la loi du 31 mai 2010 sur la justice, à l'exception des préfets.
+2
+Elle est rattachée administrativement à la Direction de la sécurité et de la
+justice et est présidée par un ou une juge cantonal-e.
+3
+Elle est dotée d'un bureau dont la présidence est assurée par le ou la secrétaire général-e du Tribunal cantonal.
+Art. A1-2 Composition
+1
+La CIAJ est composée comme il suit:
+a) un ou une juge cantonal-e qui la préside;
+b) le ou la secrétaire général-e du Tribunal cantonal qui en assume le secrétariat;
 c) un magistrat ou une magistrate représentant le Ministère public et le
 Tribunal des mesures de contrainte;
 d) un magistrat ou une magistrate représentant les tribunaux d'arrondissement;
@@ -447,675 +600,361 @@ g) une personne représentant la Direction de la sécurité et de la justice;
 h) une personne représentant le SITel;
 i)
 une personne représentant le Conseil de la magistrature.
-Art. A3-3 Attributions
-1
-La CIAJ a les attributions suivantes:
-a) établir les besoins, définir les orientations générales du système d'information des autorités judiciaires et veiller à leur mise en œuvre;
-b) adopter, si nécessaire et après les avoir fait valider par la DSI, les dispositions sur l'équipement informatique spécifiquement applicables aux
-autorités judiciaires;
-c) proposer à la DSI le portefeuille de projets relevant de son domaine de
-compétence et lui soumettre toute autre demande;
-10
 
-Gestion de l'informatique dans l'administration cantonale – O
+13
 
-d)
-
-e)
-f)
-g)
-h)
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
-préaviser, à l'intention de la DSI, les directives élaborées par le SITel et
-se prononcer lors de consultations ayant trait à l'informatique et aux télécommunications;
-choisir, sous réserve des compétences de la DSI, les applications logicielles utilisées par les autorités judiciaires;
-préaviser les demandes budgétaires des autorités judiciaires;
-arbitrer les éventuels différends en matière informatique entre les autorités judiciaires;
-organiser des groupes de travail et proposer à la DSI la constitution de
-comités de pilotage des projets.
+Art. A1-3 Attributions
+1
+La CIAJ a les attributions suivantes:
+a) elle définit les orientations générales de la digitalisation et du système
+d'information des autorités judiciaires et veille à leur mise en œuvre;
+b) elle définit les besoins et collabore aux choix des applications logicielles;
+c) elle préavise les demandes budgétaires des autorités judiciaires en matière de digitalisation et de système d'information;
+d) elle arbitre les éventuels différends des autorités judiciaires en matière
+de digitalisation et de système d'information.
+A2
 
-Art. A3-4 Domaine de compétence
+ANNEXE 2 – Commission informatique dans l'enseignement
+(art. 15)
+
+Art. A2-1 Statut
 1
-Le domaine de compétence de la CIAJ s'étend aux autorités judiciaires telles
-qu'elles sont définies à l'article 3 de la loi du 31 mai 2010 sur la justice, à
-l'exception des préfectures.
-Art. A3-5 Bureau
-1
-La CIAJ désigne les membres qui constituent son Bureau. Le Bureau est
-chargé de préparer les séances de la CIAJ, de traiter et de suivre les affaires
-courantes. Il procède par ailleurs à une analyse des demandes et des projets
-qu'il transmet ensuite à la CIAJ avec, le cas échéant, un préavis.
+La Commission informatique de l'enseignement (CIEns) est une commission spécialisée au sens de l'article 15.
 2
-La présidence du Bureau est assumée par le ou la secrétaire général–e du
-Tribunal cantonal.
+Elle est rattachée administrativement à la Direction de l'instruction publique, de la culture et du sport et est présidée par un ou une chef -fe de service de l'enseignement auprès de la Direction de l'instruction publique, de la
+culture et du sport, de la Direction de l'économie et de l'emploi ou de la Direction des institutions, de l'agriculture et des forêts.
 3
-Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables.
+
+Son secrétariat est assumé par le Centre de compétences Fritic.
+
+Art. A2-2 Domaine de compétence
+1
+Le domaine de compétence de la CIEns s'étend:
+a) aux écoles secondaires du deuxième degré, aux écoles professionnelles,
+au Centre de perfectionnement interprofessionnel, aux centres de formation de l'Institut agricole de l'Etat de Fribourg, à la Haute Ecole pédagogique, au Conservatoire ainsi qu'aux autres écoles et services qui
+font usage des moyens informatiques mis à leur disposition par le SITel
+dans le domaine de l'enseignement;
+b) aux enseignants et enseignantes, élèves, étudiants et étudiantes ainsi
+qu'au personnel technique ou administratif faisant usage des systèmes
+d'information des écoles de tous les degrés d'enseignement mentionnés
+à la lettre a ci-dessus.
+2
+
+Les domaines qui relèvent de la compétence des communes sont réservés.
+
+14
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Art. A2-3 Attributions spécifiques
+1
+La CIEns a les attributions spécifiques suivantes:
+a) elle préavise le concept général se rapportant aux technologies de l'information et de la communication dans l'enseignement, en veillant à assurer la cohérence et à promouvoir toutes les synergies possibles, et supervise la mise en œuvre de ce concept;
+b) elle élabore les orientations et propose à la DSI l'intégration des projets
+pédagogiques, administratifs et techniques relevant de son domaine de
+compétence dans le portefeuille de projets;
+c) elle harmonise le choix des outils informatiques pédagogiques relevant
+de la compétence cantonale;
+d) elle propose les outils informatiques administratifs utilisés dans les
+écoles et collabore à leur choix;
+e) elle coordonne les demandes budgétaires des écoles cantonales;
+f)
+elle sert d'organe d'arbitrage en cas de conflits ou de difficultés particulières dans le domaine de l'éducation;
+g) elle soutient le Centre de compétences Fritic dans ses tâches de coordination;
+h) elle décide des concepts de communication et supervise leur mise en
+œuvre;
+i)
+elle arbitre si nécessaire les priorités des demandes d'évolution des applications.
+A3
+
+ANNEXE 3 – Commission de cyberadministration (art. 15)
+
+Art. A3-1 Statut
+1
+La Commission de cyberadministration (CoCyb) est une commission spécialisée au sens de l'article 15.
+2
+Elle est rattachée administrativement à la Chancellerie d'Etat, et le chancelier ou la chancelière d'Etat la préside.
+3
+Son secrétariat est assuré par le Secrétariat de cyberadministration de l'Etat.
+Art. A3-2 Composition
+1
+La CoCyb est composée de sept à treize membres nommés par le Conseil
+d'Etat.
+2
+Elle compte au moins une personne représentant chaque Direction, une personne représentant les préfectures et une personne représentant les communes.
+15
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Art. A3-3 Attributions spécifiques
+1
+La CoCyb a les attributions spécifiques suivantes:
+a) elle propose et/ou soutient les projets de cyberadministration dans le
+cadre du PDI, en tenant compte des développements sur le plan national;
+b) elle est consultée sur les projets de documents en lien avec la cyberadministration (lois, ordonnances, directives, stratégies, concepts, etc.);
+c) elle promeut l'élaboration et la réalisation d'initiatives en lien avec la
+cyberadministration;
+d) elle coordonne la mise en œuvre du PDI dans le domaine de la cyberadministration;
+e) elle coordonne la collaboration de l'Etat aux projets de cyberadministration menés par les communes fribourgeoises;
+f)
+elle se tient informée des démarches et des échanges d'expériences et
+d'informations entre l'administration cantonale et les organes de la cyberadministration de la Confédération et des autres cantons;
+g) elle valide, à l'attention de la DSI, le projet de budget informatique dans
+le domaine de la cyberadministration.
+2
+Les membres de la CoCyb intervenant en qualité de représentant d'une Direction, des préfectures ou des communes assurent en outre le rôle de relais
+entre la CoCyb et les organisations représentées. Ils facilitent la mise en
+œuvre des projets de cyberadministration soutenus par la CoCyb à leur échelon et la tiennent informée de leur avancement. Ils peuvent demander à la CoCyb de proposer et/ou de soutenir la réalisation de projets de cyberadministration spécifiques.
 A4
 
 ANNEXE 4 – Commission des secrétaires généraux pour
-l'informatique
+l'informatique (art. 15)
 
-Art. A4-1 Institution et statut
+Art. A4-1 Statut
 1
-Il est institué une Commission des secrétaires généraux pour l'informatique
-(ci-après: CSGI) afin que l'équilibre entre les objectifs fixés et les moyens alloués à l'informatique pour les domaines qui ne sont pas couverts par d'autres
-commissions spécialisées soit assuré.
+La Commission des secrétaires généraux pour l'informatique (CSGI) est une
+commission spécialisée au sens de l'article 15.
 2
-…
+Elle est rattachée administrativement à la Chancellerie d'Etat et est présidée
+par un ou une secrétaire général-e.
+Art. A4-2 Domaine de compétence
+La CSGI couvre les domaines qui ne sont pas couverts par d'autres commissions spécialisées.
+1
 
-11
+16
 
-Gestion de l'informatique dans l'administration cantonale – O
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
-Art. A4-2 Composition
+Art. A4-3 Attributions spécifiques
 1
-La Conférence des secrétaires généraux (ci-après: CSG) siège sous la forme
-de la CSGI lorsque des dossiers relevant de cette dernière sont inscrits à son
-ordre du jour.
-2
-Elle est présidée par la personne représentant la CSG au sein de la CIE.
-3
-Le Service de l'informatique et des télécommunications (SITel) est représenté au sein de la CSGI avec voix consultative.
-Art. A4-3 Attributions
-1
-La CSGI a les attributions suivantes:
-a) elle coordonne et préavise les demandes de budget en rapport avec les
-projets relevant de son domaine de compétence;
-b) elle assure la conformité du portefeuille de projets avec les orientations
-stratégiques fixées par le Conseil d'Etat (programme gouvernemental et
-plan financier), le priorise et le propose à la DSI;
-c) elle supervise le déroulement général des projets du portefeuille.
-Art. A4-4 Fonctionnement et indemnisation
-1
-Le secrétariat de la CSGI est assuré par le secrétariat de la CSG.
-2
-Les membres de la CSGI ne sont pas indemnisés.
-3
-Pour le surplus, les dispositions du règlement sur l'organisation et le fonctionnement des commissions de l'Etat sont applicables.
+La CSGI a les attributions spécifiques suivantes:
+a) elle prend connaissance de l'écart entre les ambitions et les moyens
+pour les projets relevant de son domaine;
+b) elle décide, en collaboration étroite avec le SITel, des principes harmonisés par lesquels chacune des Directions doit effectuer sa propre priorisation dans le domaine de compétence de la CSGI;
+c) elle analyse les demandes et les projets et, le cas échéant, les intègre
+dans le portefeuille de projets qu'elle propose à la DSI;
+d) elle présente à la DSI un portefeuille de projets directement réalisables
+ou un choix de variantes directement réalisables pour lesquelles une décision de nature stratégique ou politique doit être prise;
+e) elle est à la disposition des comités de pilotage des projets pour traiter
+de difficultés particulières;
+f)
+elle préavise, le cas échéant, les politiques spécialisées élaborées par le
+SITel.
+A5
 
-12
+ANNEXE 5 – Unité informatique spécialisée de la Police cantonale
+(art. 2 al. 1)
+
+Art. A5-1 Dispositions générales
+1
+L'unité informatique spécialisée de la Police cantonale est une unité à statut
+particulier en matière de technologies de l'information et de la communication.
+2
+Son périmètre d'activités comprend, d'une part, les outils de gestion administrative et, d'autre part, les outils du domaine de l'informatique policière.
+Sur le plan organisationnel, il couvre l'informatique de l'ensemble de l'organisation de la Police cantonale.
+3
+En tant que bénéficiaire, elle dispose notamment des attributions définies à
+l'article 19 portant sur les outils de gestion administrative.
+4
+Pour des motifs sécuritaires et en raison des moyens d'engagement très spécialisés d'un service d'urgence ou intégrés au niveau national, l'unité informatique spécialisée de la Police cantonale dispose en plus, dans le domaine de
+l'informatique policière, des attributions énoncées dans les articles suivants.
+
+17
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
 
 122.96.11
 
-Gestion de l'informatique dans l'administration cantonale – O
+Art. A5-2 Compétences supplémentaires en matière d'informatique policière
+1
+Sur le plan fonctionnel, les compétences supplémentaires concernent les applications spécifiques du métier de la police, les équipements spécifiques du
+métier de la police, les infrastructures informatiques (centre de calcul, y compris serveurs et stockage), à l'exception du réseau informatique cantonal, de
+la communication unifiée et de l'environnement utilisateur de l'administration
+cantonale.
+Art. A5-3 Attributions dans le domaine de l'informatique policière
+1
+Les attributions de l'unité informatique spécialisée de la Police cantonale
+sont les suivantes:
+a) elle choisit les solutions informatiques policières, procède à l'acquisition du matériel et des logiciels policiers et négocie les contrats de service;
+b) elle met en œuvre les projets informatiques policiers validés par la commission spécialisée dont elle dépend; le SITel peut participer aux comités de pilotage;
+c) elle assure la formation et l'assistance du personnel policier;
+d) elle crée et met à disposition la documentation et les documents de formation correspondant aux solutions informatiques policières et aux
+prestations qu'elle fournit;
+e) elle assure l'évolution fonctionnelle, la maintenance, l'exploitation et
+l'assistance du personnel concernant les solutions informatiques policières qu'elle fournit;
+f)
+elle élabore le SDI en ce qui concerne le domaine policier et le soumet,
+pour préavis, à la commission spécialisée dont elle dépend.
+2
+Elle est responsable de la sécurité des données personnelles dans son champ
+de compétences supplémentaires.
+3
+Dans le cadre de ses attributions, elle s'assure de la compatibilité des solutions informatiques du domaine de la police avec les systèmes d'information
+de l'Etat. Elle collabore avec le SITel lorsque les solutions qu'elle met en
+œuvre touchent de manière transversale à la digitalisation ou aux systèmes
+d'information de l'Etat ou exigent des connaissances et compétences informatiques spécifiques.
+
+18
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+A6
+
+122.96.11
+
+ANNEXE 6 – Centre de compétences Fritic (art. 2 al. 1)
+
+Art. A6-1 Dispositions générales
+1
+Le Centre de compétences Fritic (Fritic) est un centre pédagogique cantonal
+des technologies de l'information et de la communication dans l'enseignement, subordonné à la Direction de l'instruction publique, de la culture et du
+sport.
+2
+Le périmètre d'activités de Fritic comprend, d'une part, les outils de gestion
+administrative (programme d'harmonisation de l'administration des écoles –
+programme HAE – et ses suites) et, d'autre part, les outils pédagogiques. Sur
+le plan organisationnel, il couvre le même périmètre que celui de la CIEns
+ainsi que les institutions de pédagogie spécialisées relevant de la compétence
+du Service de l'enseignement spécialisé et des mesures d'aide.
+3
+En tant que bénéficiaire, il dispose notamment des attributions définies à
+l'article 19 portant sur les outils de gestion administrative définis à l'alinéa 2
+ci-dessus. Dans ce cadre, il règle et organise ses relations avec les entités organisationnelles et les usagers et usagères relevant de son domaine de compétence, notamment en ce qui concerne le support.
+4
+En raison des moyens informatiques très spécialisés du domaine pédagogique ainsi que de l'ampleur de la population concernée, Fritic dispose en
+plus, dans le domaine pédagogique, des attributions énoncées dans les articles
+suivants.
+Art. A6-2 Compétences supplémentaires pour l'informatique pédagogique
+1
+Sur le plan fonctionnel, les compétences supplémentaires concernent les applications pédagogiques, les équipements spécifiques nécessaires à l'enseignement et les prestations informatiques en lien avec la pédagogie du canton
+de Fribourg.
+Art. A6-3 Attributions
+1
+Les attributions de Fritic sont les suivantes:
+a) il choisit les solutions informatiques pédagogiques, procède à l'acquisition de matériel et de logiciels pédagogiques et négocie les contrats de
+service;
+b) il met en œuvre les projets informatiques pédagogiques préalablement
+validés par la commission spécialisée dont il dépend; le SITel peut participer aux comités de pilotage;
+c) il assure la formation et l'assistance du personnel enseignant;
+
+19
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+d)
+
+il crée et met à disposition la documentation et les documents de formation correspondant aux solutions informatiques pédagogiques et aux
+prestations qu'il fournit;
+e) il assure l'évolution fonctionnelle, la maintenance, l'exploitation et l'assistance des usagers et usagères en ce qui concerne les solutions informatiques pédagogiques qu'il fournit;
+f)
+il participe à l'élaboration de la stratégie cantonale d'intégration des médias et des technologies de l'information et de la communication (MITIC) et en pilote la mise en œuvre;
+g) il élabore le SDI en ce qui concerne le domaine de l'éducation et le soumet, pour préavis, à la commission spécialisée dont il dépend;
+h) il gère le budget informatique pédagogique hors enveloppe budgétaire
+informatique; les montants de l'enveloppe informatique concernant les
+outils de gestion administrative et les services standard sont gérés selon
+les articles 19 et 31.
+2
+Fritic est responsable de la sécurité des données personnelles dans son
+champ de compétences supplémentaires.
+3
+Dans le cadre de ses attributions, Fritic s'assure de la compatibilité des solutions informatiques du domaine de l'éducation avec les systèmes d'information de l'Etat. Il collabore avec le SITel lorsque les solutions mises en œuvre
+par Fritic touchent de manière transversale à la digitalisation ou aux systèmes
+d'information de l'Etat ou exigent des connaissances et compétences informatiques spécifiques.
+4
+Les compétences de Fritic en lien avec les communes demeurent réservées.
+A7
+
+ANNEXE 7 – Commission informatique des infrastructures
+(art. 15)
+
+Art. A7-1 Statut
+1
+La Commission informatique des infrastructures (CIInfra) est une commission spécialisée au sens de l'article 15, instituée par la présente ordonnance.
+2
+Elle est rattachée administrativement à la Direction des finances et est présidée par un ou une chef-fe de service ou par un directeur ou une directrice
+d'une unité informatique de l'Etat.
+3
+Son secrétariat est assumé par l'un de ses membres suivant un tournus déci dé collégialement pour chaque séance. En cas de divergence, son président
+ou sa présidente tranche.
+
+20
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
+Art. A7-2 Domaine de compétence
+1
+Le domaine de compétence de la CIInfra s'étend de manière transversale à
+l'ensemble des infrastructures informatiques soutenant le développement,
+l'entretien, l'exploitation et l'évolution de la digitalisation et des systèmes
+d'information de l'Etat.
+Art. A7-3 Attributions spécifiques
+1
+La CIInfra a les attributions spécifiques suivantes:
+a) elle préavise le concept général du SITel se rapportant aux infrastructures de la digitalisation et des systèmes d'information de l'Etat, en
+veillant à assurer la cohérence et à promouvoir toutes les synergies possibles, tout en portant une attention particulière à la sécurité informatique et aux risques liés à l'obsolescence technologique;
+b) elle préavise les demandes budgétaires spécifiques des infrastructures
+de la digitalisation et des systèmes d'information;
+c) elle promeut l'échange de bonnes pratiques liées aux infrastructures de
+la digitalisation et des systèmes d'information entre le SITel et les unités autonomes.
+
+21
+
+Gouvernance de la digitalisation et des systèmes d'information de l'Etat – O
+
+122.96.11
+
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-03.11.2015
-22.08.2017
-22.08.2017
-22.08.2017
-22.08.2017
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-12.02.2019
-12.02.2019
-12.02.2019
-12.02.2019
-12.02.2019
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
+28.06.2021
 
 Acte
-Art. 4
-Art. 4
-Art. A1-3
-Section A3
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 2, a)
-Art. 9 al. 2, b)
-Art. 9 al. 2, c)
-Art. 9 al. 2, d)
-Art. 9 al. 3
-Art. 9 al. 4
-Section A4
-Art. A4-1
-Art. A4-2
-Art. A4-3
-Art. A4-4
-Art. 3 al. 1, g)
-Art. 3a
-Art. 3b
-Art. 5 al. 2, a)
-Art. 6 al. 1
-Art. 7 al. 1
-Art. 8 al. 1
-Art. 8 al. 1, a)
-Art. 8 al. 1, b)
-Art. 8 al. 1, c)
-Art. 8 al. 1, d)
-Art. 8 al. 1, e)
-Art. 8 al. 2
-Art. 9
-Art. 11 al. 3
-Art. A1-1 al. 2
-Art. A1-2 al. 1
-Art. A1-3 al. 1, b)
-Art. A1-3 al. 1, c)
-Art. A1-3 al. 1, g)
-Art. A1-3 al. 1, h)
-Art. A1-5 al. 2
-Art. A2-1 al. 2
-Art. A3-1 al. 2
-Art. A3-2 al. 1
-Art. A3-3 al. 1, b)
-Art. A3-3 al. 1, c)
-Art. A3-3 al. 1, d)
-Art. A3-3 al. 1, e)
-Art. A3-3 al. 1, h)
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-13
 
 Entrée en
 vigueur
-03.11.2015
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-12.02.2019
-12.02.2019
-12.02.2019
-12.02.2019
-12.02.2019
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Source (ROF depuis 2002)
-2015_111
-2017_072
-2017_072
-2017_072
-2017_072
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2019_012
-2019_012
-2019_012
-2019_012
-2019_012
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-
-122.96.11
-
-Gestion de l'informatique dans l'administration cantonale – O
-Adoption
-
-Elément touché
-
-14.12.2020
-14.12.2020
-
-Art. A4-1 al. 2
-Art. A4-3 al. 1, b)
-
-Type de
-modification
-abrogé
-modifié
-
-Entrée en
-vigueur
-01.01.2021
-01.01.2021
+01.07.2021
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-03.11.2015
-01.01.2021
-01.01.2021
-01.01.2021
-01.10.2017
-01.10.2017
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-08.10.2018
-01.01.2021
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-01.01.2021
-01.01.2021
-01.01.2021
-01.10.2017
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.10.2017
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
+01.07.2021
 
 Source (ROF depuis 2002)
 
-2020_185
-2020_185
+2021_087
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 3 al. 1, g)
-Art. 3a
-Art. 3b
-Art. 4
-Art. 4
-Art. 5 al. 2, a)
-Art. 6 al. 1
-Art. 7 al. 1
-Art. 8 al. 1
-Art. 8 al. 1, a)
-Art. 8 al. 1, b)
-Art. 8 al. 1, c)
-Art. 8 al. 1, d)
-Art. 8 al. 1, e)
-Art. 8 al. 2
-Art. 9
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 2
-Art. 9 al. 2, a)
-Art. 9 al. 2, b)
-Art. 9 al. 2, c)
-Art. 9 al. 2, d)
-Art. 9 al. 3
-Art. 9 al. 4
-Art. 11 al. 3
-Art. A1-1 al. 2
-Art. A1-2 al. 1
-Art. A1-3
-Art. A1-3 al. 1, b)
-Art. A1-3 al. 1, c)
-Art. A1-3 al. 1, g)
-Art. A1-3 al. 1, h)
-Art. A1-5 al. 2
-Art. A2-1 al. 2
-Section A3
-Art. A3-1 al. 2
-Art. A3-2 al. 1
-Art. A3-3 al. 1, b)
-Art. A3-3 al. 1, c)
 
 Type de
 modification
 acte de base
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-titre modifié
-abrogé
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-abrogé
-modifié
-modifié
-modifié
 
 Adoption
-03.11.2015
-14.12.2020
-14.12.2020
-14.12.2020
-22.08.2017
-22.08.2017
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-08.10.2018
-14.12.2020
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-08.10.2018
-14.12.2020
-14.12.2020
-14.12.2020
-22.08.2017
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-22.08.2017
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
+28.06.2021
 
-14
+22
 
-2015_111
-2020_185
-2020_185
-2020_185
-2017_072
-2017_072
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2018_087
-2020_185
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2018_087
-2020_185
-2020_185
-2020_185
-2017_072
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2020_185
-2017_072
-2020_185
-2020_185
-2020_185
-2020_185
-
-122.96.11
-
-Gestion de l'informatique dans l'administration cantonale – O
-Elément touché
-Art. A3-3 al. 1, d)
-Art. A3-3 al. 1, e)
-Art. A3-3 al. 1, h)
-Section A4
-Art. A4-1
-Art. A4-1 al. 2
-Art. A4-2
-Art. A4-3
-Art. A4-3 al. 1, b)
-Art. A4-4
-
-Type de
-modification
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-introduit
-introduit
-modifié
-introduit
-
-Adoption
-14.12.2020
-14.12.2020
-14.12.2020
-12.02.2019
-12.02.2019
-14.12.2020
-12.02.2019
-12.02.2019
-14.12.2020
-12.02.2019
-
-15
-
-Entrée en
-vigueur
-01.01.2021
-01.01.2021
-01.01.2021
-12.02.2019
-12.02.2019
-01.01.2021
-12.02.2019
-12.02.2019
-01.01.2021
-12.02.2019
-
-Source (ROF depuis 2002)
-2020_185
-2020_185
-2020_185
-2019_012
-2019_012
-2020_185
-2019_012
-2019_012
-2020_185
-2019_012
+2021_087
