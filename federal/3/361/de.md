@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Bundesgesetz vom 13. Juni 2008 über die polizeilichen Informationssysteme des Bundes (BPI)"
 short: "BPI"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20190301/de/xml/fedlex-data-admin-ch-eli-cc-2008-698-20190301-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2008-698-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die polizeilichen Informationssysteme <br>des Bundes
 
 (BPI)
 
-vom 13. Juni 2008 (Stand am 1. März 2019)
+vom 13. Juni 2008 (Stand am 1. Juli 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -355,27 +355,29 @@ Die folgenden Stellen haben zur Erfüllung der Aufgaben nach Absatz 2 mittels Ab
 - b<sup>bis</sup>.[^55] das SEM zur Erfüllung der Aufgaben nach Absatz 2 Buchstabe i;
 - c. die Strassenverkehrsämter der Kantone.
 
-<sup>6</sup> Der Zugriff auf Daten des N-SIS kann über eine gemeinsame Schnittstelle von anderen polizeilichen Informationssystemen aus erfolgen, soweit die Benutzenden die entsprechenden Berechtigungen haben.
+<sup>6</sup> Soweit der NDB N-SIS-Daten bearbeitet, findet das Schengen-Datenschutzgesetz vom 28. September 2018[^56] Anwendung.[^57]
 
-<sup>7</sup> Daten aus dem automatisierten Polizeifahndungssystem und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^56] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.
+<sup>7</sup> Der Zugriff auf Daten des N-SIS kann über eine gemeinsame Schnittstelle von anderen Informationssystemen aus erfolgen, soweit die Benutzenden die entsprechenden Berechtigungen haben.[^58]
 
-<sup>8</sup>
+<sup>8</sup> Daten aus dem automatisierten Polizeifahndungssystem, aus dem automatisierten Fingerabdruck-Identifikationssystem nach Artikel 354 StGB und aus dem zentralen Migrationsinformationssystem nach Artikel 1 des Bundesgesetzes vom 20. Juni 2003[^59] über das Informationssystem für den Ausländer- und den Asylbereich dürfen, soweit erforderlich, in einem automatisierten Verfahren in das N-SIS überführt werden.[^60]
+
+<sup>9</sup>
 
 Der Bundesrat regelt, gestützt auf die Schengen-Assoziierungsabkommen:
 
 - a. die Zugriffsberechtigung für die Bearbeitung der verschiedenen Datenkategorien;
 - b. die Aufbewahrungsdauer der Daten, die Datensicherheit und die Zusammenarbeit mit anderen Bundesbehörden und den Kantonen;
-- c. die Behörden nach Absatz 4, die Datenkategorien direkt in den N-SIS eingeben dürfen;
+- c. die Behörden nach Absatz 4, die Datenkategorien direkt in das N-SIS eingeben dürfen;
 - d. die Behörden und die Dritten, denen Daten im Einzelfall bekannt gegeben werden können;
 - e. die Rechte der betroffenen Personen, insbesondere das Recht auf Auskunftserteilung, Einsichtnahme, Berichtigung und Vernichtung der sie betreffenden Daten;
 - f.
   die Pflicht, betroffene Personen über die Vernichtung von Ausschreibungen im N-SIS nach Absatz 4 nachträglich zu informieren, wenn:
   - 1. die Aufnahme der Ausschreibung in das N-SIS für diese Personen nicht erkennbar war,
-  - 2. nicht überwiegende Interessen der Strafverfolgung oder Dritter entstehen, und
+  - 2. nicht überwiegende Interessen der Strafverfolgung oder Dritter entgegenstehen, und
   - 3. die nachträgliche Mitteilung nicht mit einem unverhältnismässigen Aufwand verbunden ist;
-- g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.
+- g. die Verantwortung der Organe des Bundes und der Kantone für den Datenschutz.[^61]
 
-<sup>9</sup> Hinsichtlich der Rechte nach Absatz 8 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^57] vorbehalten.[^58]
+<sup>10</sup> Hinsichtlich der Rechte nach Absatz 9 Buchstaben e und f bleiben Artikel 8 dieses Gesetzes und die Artikel 63–66 NDG[^62] vorbehalten.[^63]
 
 ###### Art. 17 Nationaler Polizeiindex
 
@@ -411,11 +413,11 @@ Zugriff auf diese Daten mittels eines automatisierten Abrufverfahrens haben:
 - e. die Meldestelle für Geldwäscherei;
 - f. die Polizeibehörden der Kantone;
 - g. der mit der Führung des automatisierten Polizeifahndungssystems betraute Dienst;
-- h. das BJ, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^59];
+- h. das BJ, zur Erfüllung der Aufgaben nach dem Rechtshilfegesetz vom 20. März 1981[^64];
 - i. das Grenzwachtkorps und die Zollfahndung;
 - j die militärische Sicherheit;
 - k. die Militärjustizbehörden;
-- l. die Behörde, die nach Artikel 21 Absatz 1 BWIS[^60] mit der Durchführung von Personensicherheitsprüfungen betraut ist.
+- l. die Behörde, die nach Artikel 21 Absatz 1 BWIS[^65] mit der Durchführung von Personensicherheitsprüfungen betraut ist.
 
 <sup>5</sup> Der Bundesrat ist ermächtigt, den Umfang des Zugriffs im Index für die Benutzenden nach Absatz 4 einzuschränken. Diese Einschränkung kann sowohl den Umfang der in Absatz 3 aufgeführten Daten wie auch die Systeme nach Absatz 1 betreffen.
 
@@ -442,7 +444,7 @@ Die kantonalen Behörden entscheiden, ob sie ihr System an den Nationalen Polize
 
 <sup>5</sup> Das System enthält ausserdem, getrennt von anderen Daten, Daten aus Geschäften der für Ausweisschriften und für die Suche nach vermissten Personen zuständigen Stellen.
 
-<sup>6</sup> Der Zugriff auf dieses System mittels automatisiertem Abrufverfahren ist den Mitarbeitenden von fedpol und dem BJ zur Erfüllung der ihm im Rahmen des Rechtshilfegesetzes vom 20. März 1981[^61] übertragenen Aufgaben vorbehalten.
+<sup>6</sup> Der Zugriff auf dieses System mittels automatisiertem Abrufverfahren ist den Mitarbeitenden von fedpol und dem BJ zur Erfüllung der ihm im Rahmen des Rechtshilfegesetzes vom 20. März 1981[^66] übertragenen Aufgaben vorbehalten.
 
 # 4. Abschnitt: Schlussbestimmungen
 
@@ -472,7 +474,7 @@ Die Koordination von Bestimmungen anderer Erlasse mit diesem Gesetz wird in Anha
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 5. Dezember 2008[^62]
+Datum des Inkrafttretens: 5. Dezember 2008[^67]
 
 Anhang 1
 
@@ -480,13 +482,13 @@ Anhang 1
 
 # Änderung bisherigen Rechts
 
-…[^63]
+...[^68]
 
 Anhang 2
 
 (Art. 21)
 
-…[^64]
+...[^69]
 
 [^1]: SR 101
 [^2]: BBl 2006 5061
@@ -543,12 +545,17 @@ Anhang 2
 [^53]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 [^54]: Fassung gemäss Ziff. I der V vom 12. Dez. 2008 über die Anpassung gesetzlicher Bestimmungen infolge Überführung der nachrichtendienstlichen Teile des Dienstes für Analyse und Prävention zum VBS, in Kraft seit 1. Jan. 2009 (AS 2008 6261).
 [^55]: Eingefügt durch Anhang Ziff. 3 des BG vom 20. Juni 2014 (Sorgfalts- und Meldepflichtverletzungen durch Luftverkehrsunternehmen, Informationssysteme), in Kraft seit 1. Okt. 2015 (AS 2015 3023; BBl 2013 2561).
-[^56]: SR 142.51
-[^57]: SR 121
-[^58]: Fassung gemäss Anhang Ziff. II 7 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^59]: SR 351.1
-[^60]: SR 120
-[^61]: SR 351.1
-[^62]: BRB vom 15. Okt. 2008 (AS 2008 5005).
-[^63]: Die Änderungen können unter AS 2008 4989 konsultiert werden.
-[^64]: Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
+[^56]: SR 235.3
+[^57]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 (AS 2021 365; BBl 2020 3465).
+[^58]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 (AS 2021 365; BBl 2020 3465).
+[^59]: SR 142.51
+[^60]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 (AS 2021 365; BBl 2020 3465).
+[^61]: Fassung gemäss Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 (AS 2021 365; BBl 2020 3465).
+[^62]: SR 121
+[^63]: Eingefügt durch Anhang 1 Ziff. 5 des BB vom 18. Dez. 2020 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Rechtsgrundlagen über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS), in Kraft seit 1. Juli 2021 (AS 2021 365; BBl 2020 3465).
+[^64]: SR 351.1
+[^65]: SR 120
+[^66]: SR 351.1
+[^67]: BRB vom 15. Okt. 2008 (AS 2008 5005).
+[^68]: Die Änderungen können unter AS 2008 4989 konsultiert werden.
+[^69]: Die Koordinationsbestimmungen können unter AS 2008 4989 konsultiert werden.
