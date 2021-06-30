@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
 title: "Federal Act of 25 September 2015 on the Intelligence Service (Intelligence Service Act, IntelSA)"
 short: "IntelSA"
 lang: "en"
-version: "2020-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20200324/en/xml/fedlex-data-admin-ch-eli-cc-2017-494-20200324-en-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/494/20210701/en/xml/fedlex-data-admin-ch-eli-cc-2017-494-20210701-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act<br>on the Intelligence Service
 
 (Intelligence Service Act, IntelSA)
 
-of 25 September 2015 (Status as of 24 March 2020)
+of 25 September 2015 (Status as of 1 July 2021)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of Articles 54 paragraph 1 and 173 paragraph 2 of the Federal Constitution[^1],<br>and having considered the Federal Council Dispatch dated 19 February 2014[^2],
+on the basis of Articles 54 paragraph 1, 123 paragraph 1 and 173 paragraph 2 of the Federal Constitution[^1],[^2]<br>and having considered the Federal Council Dispatch dated 19 February 2014[^3],
 
 decrees:
 
@@ -130,7 +130,7 @@ The FIS shall take measures to guarantee the protection, safety and security of 
   - 3. employees of companies that provide the FIS with services on its premises;
 - b. carry out checks of rooms and spaces in FIS facilities to verify whether the regulations on protecting classified information are being complied with;
 - c. monitor archive rooms, strong rooms and storerooms and the access zones to the FIS premises using video transmission and recording devices;
-- d. operate telecommunications jammers in accordance with Article 34 paragraph 1<sup>ter</sup> of the Telecommunications Act of 30 April 1997[^3] on premises that it uses.
+- d. operate telecommunications jammers in accordance with Article 34 paragraph 1<sup>ter</sup> of the Telecommunications Act of 30 April 1997[^4] on premises that it uses.
 
 <sup>2</sup> The FIS shall operate a secure computer network for its information systems that must in particular be protected against access by unauthorised persons.
 
@@ -216,7 +216,7 @@ Human sources are persons who:
 - b. provide the FIS with services that assist in the fulfilment of tasks in terms of this Act;
 - c. support the FIS in procuring information.
 
-<sup>2</sup> The FIS may pay human sources appropriately for their activities. Where this is necessary in order to protect the sources or to gather further information, the payment shall not be regarded as taxable income or as income in terms of the Federal Act of 20 December 1946[^4] on Old-Age and Survivors' Insurance.
+<sup>2</sup> The FIS may pay human sources appropriately for their activities. Where this is necessary in order to protect the sources or to gather further information, the payment shall not be regarded as taxable income or as income in terms of the Federal Act of 20 December 1946[^5] on Old-Age and Survivors' Insurance.
 
 <sup>3</sup> The FIS shall take the measures required to protect the life and limb of human sources. Such measures may also be taken in respect of persons closely associated with human sources.
 
@@ -226,7 +226,7 @@ Human sources are persons who:
 
 ###### Art. 16 Alerts on persons and property
 
-<sup>1</sup> The FIS may arrange for alerts to be issued in the computerised police search system in accordance with Article 15 paragraph 1 of the Federal Act of 13 June 2008[^5] on the Federal Police Information Systems (FPISA) and in the national part of the Schengen Information System in accordance with Article 16 paragraph 2 FPISA in respect of persons and vehicles.
+<sup>1</sup> The FIS may arrange for alerts to be issued in the computerised police search system in accordance with Article 15 paragraph 1 of the Federal Act of 13 June 2008[^6] on the Federal Police Information Systems (FPISA) and in the national part of the Schengen Information System in accordance with Article 16 paragraph 2 FPISA in respect of persons and vehicles.
 
 <sup>2</sup>
 
@@ -237,7 +237,7 @@ An alert in respect of a person or a vehicle is only permitted if there is reaso
 - c. the vehicle will be used for a different specific threat to internal or external security in accordance with Article 6 paragraph 1 letter a;
 - d. the whereabouts of a person or a vehicle must be established in order to safeguard other important national interests in accordance with Article 3.
 
-<sup>3</sup> The alert may not be issued in order to monitor the vehicle of a third party that belongs to any of the professions mentioned in Articles 171–173 of the Criminal Procedure Code (CrimPC)[^6].
+<sup>3</sup> The alert may not be issued in order to monitor the vehicle of a third party that belongs to any of the professions mentioned in Articles 171–173 of the Criminal Procedure Code (CrimPC)[^7].
 
 ## Section 2 Cover Stories and Alias Identities
 
@@ -292,7 +292,7 @@ The use of an alias identity to gather information is only permitted for a purpo
 A specific threat to internal or external security is established if a significant legal interest such as the life and limb or the liberty of persons or the existence and functioning of the state is affected and the threat comes from:
 
 - a. terrorist activities in the sense of attempts to influence or change the framework of the state that are realised or encouraged by committing or threatening to commit serious offences or by spreading fear and alarm;
-- b. espionage in terms of Articles 272–274 and 301 of the Criminal Code (SCC)[^7] and Articles 86 and 93 of the Military Criminal Code of 13 June 1927[^8];
+- b. espionage in terms of Articles 272–274 and 301 of the Criminal Code (SCC)[^8] and Articles 86 and 93 of the Military Criminal Code of 13 June 1927[^9];
 - c. ABC proliferation or the illegal trade in radioactive substances, war material and other armaments;
 - d. an attack on critical infrastructure; or
 - e. violent extremist activities in the sense of efforts by organisations that reject democratic and constitutional values and which commit, incite or endorse acts of violence in order to achieve their objectives.
@@ -301,7 +301,7 @@ A specific threat to internal or external security is established if a significa
 
 <sup>4</sup> They may file a report without having to be requested to do so if they identify a specific threat to internal or external security in terms of paragraph 2.
 
-<sup>5</sup> The Federal Council shall specify in an ordinance the organisations that are required to provide information; these include in particular public and private organisations that do not form part of the Federal Administration but which issue legislation or first-instance rulings as defined in Article 5 of the Administrative Procedure Act of 20 December 1968[^9] or which fulfil executive tasks that have been delegated to them by the Confederation; the cantons are not regarded as such organisations.
+<sup>5</sup> The Federal Council shall specify in an ordinance the organisations that are required to provide information; these include in particular public and private organisations that do not form part of the Federal Administration but which issue legislation or first-instance rulings as defined in Article 5 of the Administrative Procedure Act of 20 December 1968[^10] or which fulfil executive tasks that have been delegated to them by the Confederation; the cantons are not regarded as such organisations.
 
 ###### Art. 20 Special obligation to provide information and report
 
@@ -318,11 +318,11 @@ The following authorities are obliged to provide the FIS with information in ord
 - g. authorities responsible for diplomatic and consular matters;
 - h. authorities responsible for authorising dealings with certain goods;
 - i. authorities responsible for the operation of computer systems;
-- j. authorities that are responsible for the supervision of the financial markets and for accepting reports of suspicions of money laundering in cases of financing terrorism and ABC proliferation activities in accordance with the Anti-Money Laundering Act of 10 October 1997[^10].
+- j. authorities that are responsible for the supervision of the financial markets and for accepting reports of suspicions of money laundering in cases of financing terrorism and ABC proliferation activities in accordance with the Anti-Money Laundering Act of 10 October 1997[^11].
 
 <sup>2</sup> The authorities listed in paragraph 1 are required to preserve secrecy in relation to third parties with regard to the request and any information provided. They are permitted to inform their superiors and supervision bodies.
 
-<sup>3</sup> The authorities listed in paragraph 1 shall file a report without having to be requested to do so if they identify a specific and serious threat to internal or external security.[^11]
+<sup>3</sup> The authorities listed in paragraph 1 shall file a report without having to be requested to do so if they identify a specific and serious threat to internal or external security.[^12]
 
 <sup>4</sup> The Federal Council shall specify in an unpublished list which activities and intelligence must be reported to the FIS without a request being required. It shall specify the extent of the obligation to report and the procedure for providing information.
 
@@ -334,7 +334,7 @@ In the case of information in terms of Article 19 or 20, the statutory protectio
 
 <sup>1</sup> In the event of any differences of opinion between the FIS and another unit of the Federal Administration with regard to an obligation to provide information in accordance with Article 19 or 20, the relevant joint supervisory authority shall make the final decision.
 
-<sup>2</sup> In the case of differences of opinion between the FIS and an organisation, officer or authority that does not form part of the Federal Administration with regard to an obligation to provide information in accordance with Article 19 or 20, the Federal Administrative Court shall decide in accordance with Article 36*a* of the Administrative Court Act of 17 June 2005[^12].
+<sup>2</sup> In the case of differences of opinion between the FIS and an organisation, officer or authority that does not form part of the Federal Administration with regard to an obligation to provide information in accordance with Article 19 or 20, the Federal Administrative Court shall decide in accordance with Article 36*a* of the Administrative Court Act of 17 June 2005[^13].
 
 ###### Art. 23 Reports and information from third parties
 
@@ -361,7 +361,7 @@ Insofar as it is necessary to identify, prevent or repel a specific threat to in
 - a. from a natural person or legal entity that carries out transport operations for commercial gain or provides or arranges means of transport: information about a service that it has provided;
 - b. from private operators of security infrastructures, in particular image transmission and image recording devices: the handover of recordings, including recordings of events in public locations.
 
-<sup>2</sup> The FIS may also obtain information in accordance with Article 15 of the Federal Act of 18 March 2016[^13] on the Surveillance of Postal and Telecommunications Traffic (SPTA).[^14]
+<sup>2</sup> The FIS may also obtain information in accordance with Article 15 of the Federal Act of 18 March 2016[^14] on the Surveillance of Postal and Telecommunications Traffic (SPTA).[^15]
 
 ## Section 4 Information Gathering Measures requiring Authorisation
 
@@ -371,8 +371,8 @@ Insofar as it is necessary to identify, prevent or repel a specific threat to in
 
 The following information gathering measures require authorisation:
 
-- a.[^15] surveillance of post and telecommunications and requests for marginal data relating to post and telecommunications in accordance with the SPTA[^16];
-- a<sup>bis</sup>.[^17] the use of special technical devices to monitor telecommunications, to record transmissions or to identify a person or object or to ascertain their location if monitoring in accordance with letter a has been unsuccessful, would be without prospect of success or would be unreasonably difficult and the licences under telecommunications law for the special technical devices have been obtained;
+- a.[^16] surveillance of post and telecommunications and requests for marginal data relating to post and telecommunications in accordance with the SPTA[^17];
+- a<sup>bis</sup>.[^18] the use of special technical devices to monitor telecommunications, to record transmissions or to identify a person or object or to ascertain their location if monitoring in accordance with letter a has been unsuccessful, would be without prospect of success or would be unreasonably difficult and the licences under telecommunications law for the special technical devices have been obtained;
 - b. the use of localisation devices to establish the location and the movements of persons or objects;
 - c. the use of monitoring devices in order to listen to and record words spoken in non-public places or to observe and record events at non-public or not generally accessible locations;
 - d.
@@ -401,7 +401,7 @@ The FIS may order an information gathering measure requiring authorisation if:
 
 <sup>1</sup> The FIS may also order an information gathering measure requiring authorisation in relation to a third party if there is reason to believe that the person from whom it is intended to gather the information is using premises, vehicles or storage facilities belonging to the third party or the latter’s postal addresses, telecommunication connection points, computer systems or computer networks in order to transmit, receive or store information.
 
-<sup>2</sup> The measure may not be ordered if the third party belongs to one of the professional groups mentioned in Articles 171–173 CrimPC[^18].
+<sup>2</sup> The measure may not be ordered if the third party belongs to one of the professional groups mentioned in Articles 171–173 CrimPC[^19].
 
 ###### Art. 29 Authorisation procedure
 
@@ -520,7 +520,7 @@ The following must be considered in relation to the protection of sources:
 
 <sup>5</sup> It may store data separately from information gathering measures abroad that are comparable with information gathering measures requiring authorisation if this is required because of the volume of data, confidentiality or security.
 
-<sup>6</sup> FIS employees deployed abroad shall be insured during their mission under the Federal Act of 19 June 1992[^19] on Military Insurance against Illness and Accident.
+<sup>6</sup> FIS employees deployed abroad shall be insured during their mission under the Federal Act of 19 June 1992[^20] on Military Insurance against Illness and Accident.
 
 <sup>7</sup> The FIS shall ensure the protection of its employees deployed abroad.
 
@@ -818,7 +818,7 @@ It contains:
 
 <sup>2</sup> It shall ensure that personal data originating from information gathering measures requiring authorisation that is not related to the specific threat situation is not used and is destroyed at the latest 30 days after conclusion of the measure.
 
-<sup>3</sup> If the information gathering measure requiring authorisation relates to a person who belongs to any of professional groups mentioned in Articles 171–173 CrimPC[^20], data that is not related to the specific threat situation shall be separated and destroyed under the supervision[^21] of the Federal Administrative Court. If the information gathering measure requiring authorisation relates to another person, data about which a person has the right to refuse to testify in accordance with Articles 171–173 CrimPC must also be destroyed.
+<sup>3</sup> If the information gathering measure requiring authorisation relates to a person who belongs to any of professional groups mentioned in Articles 171–173 CrimPC[^21], data that is not related to the specific threat situation shall be separated and destroyed under the supervision[^22] of the Federal Administrative Court. If the information gathering measure requiring authorisation relates to another person, data about which a person has the right to refuse to testify in accordance with Articles 171–173 CrimPC must also be destroyed.
 
 <sup>4</sup> In specific cases and subject to compliance with Article 5 paragraphs 5–8, it may also store personal data in the information system provided for this purpose in accordance with Article 47 paragraph 1, provided it contains information required to fulfil tasks in accordance with Article 6 paragraph 1.
 
@@ -847,7 +847,7 @@ The FIS shall ensure before disclosing any personal data or products that the pe
 
 <sup>3</sup> The FIS shall always disclose data from information gathering measures requiring authorisation to a prosecution authority if it contains specific evidence of an offence in connection with the prosecution of which the prosecution authority would have been entitled to order a comparable criminal procedural measure.
 
-<sup>4</sup> The FIS shall advise the prosecution authorities of the origin of the data. The subsequent procedure is governed by the CrimPC[^22] or the Military Criminal Procedure Code of 23 March 1979[^23].
+<sup>4</sup> The FIS shall advise the prosecution authorities of the origin of the data. The subsequent procedure is governed by the CrimPC[^23] or the Military Criminal Procedure Code of 23 March 1979[^24].
 
 ###### Art. 61 Disclosure of personal data to foreign authorities
 
@@ -855,7 +855,7 @@ The FIS shall ensure before disclosing any personal data or products that the pe
 
 <sup>2</sup>
 
-If the legislation of the receiving state does not guarantee appropriate data protection, the personal data may be disclosed to this state in derogation from Article 6 paragraph 2 of the Federal Act of 19 June 1992[^24] on Data Protection (FADP) only if Switzerland maintains diplomatic relations with that state and one of the following requirements is met:
+If the legislation of the receiving state does not guarantee appropriate data protection, the personal data may be disclosed to this state in derogation from Article 6 paragraph 2 of the Federal Act of 19 June 1992[^25] on Data Protection (FADP) only if Switzerland maintains diplomatic relations with that state and one of the following requirements is met:
 
 - a. Switzerland is required by law or by an international agreement to disclose the personal data to the state.
 - b. Disclosure is required to safeguard an overriding public security interest in Switzerland or in the receiving state such as preventing a serious criminal offence which is also a serious offence in Switzerland or bringing its perpetrators to justice.
@@ -867,7 +867,7 @@ If the legislation of the receiving state does not guarantee appropriate data pr
 
 <sup>4</sup> It may disclose personal data online to foreign security agencies whose states guarantee an appropriate standard of data protection and with which Switzerland has concluded an agreement in accordance with Article 70 paragraph 3.
 
-<sup>5</sup> Personal data may not be disclosed to a foreign security agency if the person concerned will be exposed to the risk of being punished twice or of serious harm to his or her life, limb or freedom in terms of the Convention of 4 November 1950[^25] on the Protection of Human Rights and Fundamental Freedoms or other international agreements that Switzerland has ratified.
+<sup>5</sup> Personal data may not be disclosed to a foreign security agency if the person concerned will be exposed to the risk of being punished twice or of serious harm to his or her life, limb or freedom in terms of the Convention of 4 November 1950[^26] on the Protection of Human Rights and Fundamental Freedoms or other international agreements that Switzerland has ratified.
 
 <sup>6</sup> If the personal data is required in legal proceedings, the relevant provisions on mutual assistance apply.
 
@@ -881,7 +881,7 @@ The disclosure of personal data to third parties is only permitted if:
 
 ###### Art. 63 Right to information
 
-<sup>1</sup> The right to information relating to the ESD, OSINT portal and Quattro P information systems, the administrative data in GEVER FIS and data in the storage systems in accordance with Articles 36 paragraph 5 and 58 is governed by the FADP[^26].
+<sup>1</sup> The right to information relating to the ESD, OSINT portal and Quattro P information systems, the administrative data in GEVER FIS and data in the storage systems in accordance with Articles 36 paragraph 5 and 58 is governed by the FADP[^27].
 
 <sup>2</sup>
 
@@ -904,7 +904,7 @@ If a person requests information on whether the FIS is processing data on them i
 
 <sup>1</sup> The FDPIC shall conduct an examination in accordance with Article 63 paragraph 3 if so requested by the applicant.
 
-<sup>2</sup> It shall notify the applicant either that no data relating to the applicant has been unlawfully processed or that it has identified errors relating to the deferral of the provision of information and has made a recommendation as defined in Article 27 FADP[^27] to the FIS in respect of their rectification.
+<sup>2</sup> It shall notify the applicant either that no data relating to the applicant has been unlawfully processed or that it has identified errors relating to the deferral of the provision of information and has made a recommendation as defined in Article 27 FADP[^28] to the FIS in respect of their rectification.
 
 <sup>3</sup> It shall notify the applicant that he or she may request the Federal Administrative Court to review this notification or the implementation of the recommendation.
 
@@ -926,7 +926,7 @@ If a person requests information on whether the FIS is processing data on them i
 
 ###### Art. 67 Exception from the principle of freedom of information
 
-The Freedom of Information Act of 17 December 2004[^28] does not apply to access to official documents relating to information gathering in terms of this Act.
+The Freedom of Information Act of 17 December 2004[^29] does not apply to access to official documents relating to information gathering in terms of this Act.
 
 ## Section 5 Archiving
 
@@ -934,7 +934,7 @@ The Freedom of Information Act of 17 December 2004[^28] does not apply to access
 
 <sup>1</sup> The FIS shall offer data and files that are no longer required or that are earmarked for destruction to the Federal Archives. The Federal Archives shall archive data and files from the FIS in specially secured rooms. They are subject to a 50‑year retention period.
 
-<sup>2</sup> For archive materials that originate from foreign security services, the Federal Council may extend the retention period on several occasions for a limited period in accordance with Article 12 of the Archiving Act of 26 June 1998[^29] if the foreign security service concerned expresses reservations against any inspection.
+<sup>2</sup> For archive materials that originate from foreign security services, the Federal Council may extend the retention period on several occasions for a limited period in accordance with Article 12 of the Archiving Act of 26 June 1998[^30] if the foreign security service concerned expresses reservations against any inspection.
 
 <sup>3</sup> The FIS may in specific cases inspect personal data during the retention period that it has passed to the Federal Archives for archiving in order to assess specific threats to internal or external security or to safeguard any other overriding public interest.
 
@@ -1013,17 +1013,19 @@ An organisation or group shall be removed from the watch list if:
 
 <sup>1</sup> The Federal Council may ban an organisation or group that directly or indirectly propagates, supports or otherwise promotes terrorist or violent-extremist activities and thus poses a specific threat to internal or external security.
 
-<sup>2</sup> A ban shall be based on a corresponding resolution from the United Nations or the Organisation for Security and Cooperation in Europe; the Federal Council shall consult the committees responsible for security policy.
+<sup>2</sup> A ban shall be based on a United Nations resolution on a ban or on sanctions; the Federal Council shall consult the committees responsible for security policy.[^31]
 
 <sup>3</sup> A ban may be imposed for a maximum of five years. If the requirements are still met on expiry of this period, the ban may be extended for a maximum of five further years.
 
-<sup>4</sup> Any person who on Swiss territory participates in a group or organisation banned under paragraph 1, supports it by providing human or other resources, organises propaganda campaigns for its aims, recruits for it or in any other way promotes its activities shall, unless more stringent criminal provisions apply, be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+<sup>4</sup> Any person who on Swiss territory participates in an organisation or group banned under paragraph 1, supports it by providing human or other resources, organises propaganda campaigns for its aims, recruits for it or in any other way promotes its activities shall, be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^32]
 
-<sup>5</sup> It is an offence for any person to commit the foregoing offence outside Switzerland if that person is arrested in Switzerland and not extradited. Article 7 paragraphs 4 and 5 SCC[^30] applies.
+<sup>4bis</sup> The court may reduce the penalty in accordance with paragraph 4 (Art. 48*a*SCC[^33]) if the offender makes an effort to foil the further activities of the organisation or group.[^34]
 
-<sup>6</sup> The general provisions of the Criminal Code on the forfeiture of assets, in particular Articles 70 paragraphs 5 and 72, apply.
+<sup>5</sup> It is an offence for any person to commit the foregoing offence outside Switzerland if that person is arrested in Switzerland and not extradited. Article 7 paragraphs 4 and 5 SCC[^35] applies.
 
-<sup>7</sup> The responsible authorities shall notify the Office of the Attorney General of Switzerland, the FIS and the Federal Office of Police of any judgments, penalty orders and decisions to dismiss proceedings immediately and free of charge, providing copies of all related documents.
+<sup>6</sup> The prosecution and adjudication of acts under paragraphs 4 and 5 are subject to federal jurisdiction.[^36]
+
+<sup>7</sup> The responsible authorities shall notify the FIS of any judgments, penalty orders and decisions to dismiss proceedings immediately and free of charge, providing copies of all related documents.[^37]
 
 ## Section 2 Control and Supervision of the FIS
 
@@ -1056,7 +1058,7 @@ He or she may be removed from the post by the Federal Council before the expiry 
 
 <sup>3</sup> It constitutes itself. It shall regulate its organisation and its working methods in its own procedural rules.
 
-<sup>4</sup> The employment contracts of the head and the staff of the independent supervisory authority are governed by the Federal Personnel Act of 24 March 2000[^31]. The head is not subject to the assessment system in accordance with Article 4 paragraph 3 of the Federal Personnel Act.[^32]
+<sup>4</sup> The employment contracts of the head and the staff of the independent supervisory authority are governed by the Federal Personnel Act of 24 March 2000[^38]. The head is not subject to the assessment system in accordance with Article 4 paragraph 3 of the Federal Personnel Act.[^39]
 
 ###### Art. 78 Tasks, rights to information and recommendations of the supervisory authority
 
@@ -1103,7 +1105,7 @@ The Federal Council shall regulate:
 
 ###### Art. 81 Parliamentary oversight
 
-<sup>1</sup> Parliamentary oversight of the activities of the FIS and the cantonal executive authorities acting on behalf of the Confederation in implementing this Act is the responsibility in their respective spheres of the CDel and the Finance Delegation in accordance with the Parliament Act of 13 December 2002[^33].
+<sup>1</sup> Parliamentary oversight of the activities of the FIS and the cantonal executive authorities acting on behalf of the Confederation in implementing this Act is the responsibility in their respective spheres of the CDel and the Finance Delegation in accordance with the Parliament Act of 13 December 2002[^40].
 
 <sup>2</sup> Cantonal parliamentary supervisory bodies may oversee implementation in accordance with Article 85 paragraph 1.
 
@@ -1117,7 +1119,7 @@ The Federal Council shall regulate:
 
 <sup>4</sup> The cantonal supervisory authority may inspect the data that the canton is processing on behalf of the Confederation. Inspection may be refused if essential security interests so require.
 
-<sup>5</sup> The Federal Council shall regulate the inspection procedure. In the case of disputes, an action may be brought in the Federal Supreme Court in accordance with Article 120 paragraph 1 letter b of the Federal Supreme Court Act of 17 June 2005[^34].
+<sup>5</sup> The Federal Council shall regulate the inspection procedure. In the case of disputes, an action may be brought in the Federal Supreme Court in accordance with Article 120 paragraph 1 letter b of the Federal Supreme Court Act of 17 June 2005[^41].
 
 <sup>6</sup> The Federal Council shall regulate the support given to the cantonal supervisory authority by federal agencies.
 
@@ -1131,7 +1133,7 @@ The Federal Council shall regulate:
 
 <sup>3</sup> The period allowed for filing the appeal against an order for an information gathering measure requiring authorisation begins on the day that notice of the measure is received.
 
-<sup>4</sup> Appeal decisions of the Federal Administrative Court may be appealed to the Federal Supreme Court. The procedure is governed by the Federal Supreme Court Act of 17 June 2005[^35].
+<sup>4</sup> Appeal decisions of the Federal Administrative Court may be appealed to the Federal Supreme Court. The procedure is governed by the Federal Supreme Court Act of 17 June 2005[^42].
 
 # Chapter 7 Final Provisions
 
@@ -1163,7 +1165,7 @@ The repeal and the amendment of other enactments are regulated in the Annex.
 
 ###### Art. 87 Coordination with the Amendment of 25 September 2015 of the Civilian Service Act
 
-…[^36]
+…[^43]
 
 ###### Art. 88 Referendum and commencement
 
@@ -1171,7 +1173,7 @@ The repeal and the amendment of other enactments are regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 September 2017[^37]
+Commencement date: 1 September 2017[^44]
 
 Annex
 
@@ -1181,50 +1183,57 @@ Annex
 
 I
 
-The Federal Act of 3 October 2008[^38] on Responsibilities in the Area of the Civilian Intelligence Service is repealed.
+The Federal Act of 3 October 2008[^45] on Responsibilities in the Area of the Civilian Intelligence Service is repealed.
 
 II
 
 The legislation below is amended as follows:
 
-...[^39]
+...[^46]
 
 [^1]: SR 101
-[^2]: BBl 2014 2105
-[^3]: SR 784.10
-[^4]: SR 831.10
-[^5]: SR 361
-[^6]: SR 312.0
-[^7]: SR 311.0
-[^8]: SR 321.0
-[^9]: SR 172.021
-[^10]: SR 955.0
-[^11]: The correction of the FA Drafting Committee of 12 March 2020, published 24 March 2020, relates to the French text only (AS 2020 1057).
-[^12]: SR 173.32
-[^13]: SR 780.1
-[^14]: Amended by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^2]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^3]: BBl 2014 2105
+[^4]: SR 784.10
+[^5]: SR 831.10
+[^6]: SR 361
+[^7]: SR 312.0
+[^8]: SR 311.0
+[^9]: SR 321.0
+[^10]: SR 172.021
+[^11]: SR 955.0
+[^12]: The correction of the FA Drafting Committee of 12 March 2020, published 24 March 2020, relates to the French text only (AS 2020 1057).
+[^13]: SR 173.32
+[^14]: SR 780.1
 [^15]: Amended by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^16]: SR 780.1
-[^17]: Inserted by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
-[^18]: SR 312.0
-[^19]: SR 833.1
-[^20]: SR 312.0
-[^21]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
-[^22]: SR 312.0
-[^23]: SR 322.1
-[^24]: SR 235.1
-[^25]: SR 0.101
-[^26]: SR 235.1
+[^16]: Amended by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^17]: SR 780.1
+[^18]: Inserted by Art. 46 No 2 of the FA of 18 March 2016 on the Surveillance of Postal and Telecommunications Traffic, in force since 1 March 2018 (AS 2018 117; BBl 2013 2683).
+[^19]: SR 312.0
+[^20]: SR 833.1
+[^21]: SR 312.0
+[^22]: Corrected by the Federal Assembly Drafting Committee (Art. 58 para. 1 ParlA; SR 171.10).
+[^23]: SR 312.0
+[^24]: SR 322.1
+[^25]: SR 235.1
+[^26]: SR 0.101
 [^27]: SR 235.1
-[^28]: SR 152.3
-[^29]: SR 152.1
-[^30]: SR 311.0
-[^31]: SR 172.220.1
-[^32]: The correction of the FA Drafting Committee of 12 March 2020, published 24 March 2020, relates to the French text only (AS 2020 1057).
-[^33]: SR 171.10
-[^34]: SR 173.110
-[^35]: SR 173.110
-[^36]: The coordination provision may be consulted under AS 2017 4095.
-[^37]: FCD of 16 Aug. 2017.
-[^38]: [AS 2009 6565, 2012 3745 Annex No 1 5525, 2014 3223]
-[^39]: The amendments may be consulted under AS 2017 4095.
+[^28]: SR 235.1
+[^29]: SR 152.3
+[^30]: SR 152.1
+[^31]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^32]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^33]: SR 311.0
+[^34]: Inserted by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^35]: SR 311.0
+[^36]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^37]: Amended by Annex No II 1 of the FA of 25 Sept. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime, in force since 1 July 2021 (AS 2021 360; BBl 2018 6427).
+[^38]: SR 172.220.1
+[^39]: The correction of the FA Drafting Committee of 12 March 2020, published 24 March 2020, relates to the French text only (AS 2020 1057).
+[^40]: SR 171.10
+[^41]: SR 173.110
+[^42]: SR 173.110
+[^43]: The coordination provision may be consulted under AS 2017 4095.
+[^44]: FCD of 16 Aug. 2017.
+[^45]: [AS 2009 6565, 2012 3745 Annex No 1 5525, 2014 3223]
+[^46]: The amendments may be consulted under AS 2017 4095.
