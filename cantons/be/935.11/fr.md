@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.11"
 title: "Gastgewerbegesetz"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/202032/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207280/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19510"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'hôtellerie et la restauration (LHR)
-du 11.11.1993 (état au 01.01.2021)
+du 11.11.1993 (état au 01.07.2021)
 
 Le Grand Conseil du canton de Berne,
 vu les articles 31 et 32quater de la Constitution fédérale,
@@ -284,11 +284,10 @@ l'ensemble de l'établissement.
 Art. 13
 Nuits libres
 1
-Le service compétent de la Direction de l'économie publique fixe les nuits
-libres cantonales. *
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement fixe les nuits libres cantonales. *
 2
 
-Les préfets et les préfètes fixent les nuits libres régionales.
+Les préfets et les préfètes fixent les nuits libres régionales. *
 
 3
 
@@ -436,9 +435,11 @@ RSB 935.90
 Art. 20
 Formation
 1
-Le service compétent de la Direction de l'économie publique reconnaît les diplômes d'associations professionnelles bernoises comme certificats bernois de
-capacité d'hôtellerie et de restauration, dans la mesure où ils sanctionnent l'acquisition des connaissances de base généralement reconnues permettre de
-gérer un établissement d'hôtellerie et de restauration et de l'éthique professionnelle, notamment celles figurant dans les règlements et directives des associations suisses de la profession. *
+Le service compétent de la Direction de l’économie, de l’énergie et de l’environnement reconnaît les diplômes d’associations professionnelles bernoises
+comme certificats bernois de capacité d’hôtellerie et de restauration, dans la
+mesure où ils sanctionnent l’acquisition des connaissances de base généralement reconnues pour permettre de gérer un établissement d’hôtellerie et de
+restauration et de l’éthique professionnelle, notamment celles figurant dans les
+règlements et directives des associations suisses de la profession. *
 2
 
 Il reconnaît, après avoir entendu les associations professionnelles, les autres
@@ -514,8 +515,8 @@ l'établissement et de consulter les livres, si cela est nécessaire pour l'acco
 Art. 24
 Contrôle des clients
 1
-A des fins de sécurité, les clients et les clientes hébergés dans un établissement d'hôtellerie font l'objet d'un contrôle conformément aux instructions de la
-Direction de l'économie publique.
+A des fins de sécurité, les clients et les clientes hébergés dans un établissement d’hôtellerie font l’objet d’un contrôle conformément aux instructions de la
+Direction de l’économie, de l’énergie et de l’environnement. *
 2
 
 Les documents sont conservés en bon ordre pendant au moins cinq ans et
@@ -557,25 +558,21 @@ L'accès des boîtes de nuit est interdit aux jeunes de moins de 18 ans.
 Art. 27 *
 Protection contre le tabagisme passif
 1
-Il est interdit de fumer dans les espaces intérieurs accessibles au public des
-établissements qui nécessitent une autorisation d’exploiter ou une autorisation
-unique selon la présente loi.
+Il est interdit de fumer, de consommer des produits du tabac chauffés et d’utiliser des cigarettes électroniques au sens de l’article 14c, alinéa 3 de la loi du 4
+novembre 1992 sur le commerce et l’industrie (LCI) 1) dans les espaces intérieurs accessibles au public des établissements qui nécessitent une autorisation d’exploiter ou une autorisation unique selon la présente loi. *
 2
 
-Il est permis de fumer en plein air et dans les fumoirs (lieux clos équipés d’un
-système de ventilation distinct).
+Les activités interdites à l’alinéa 1 restent permises en plein air et dans les fumoirs (lieux clos équipés d’un système de ventilation distinct). *
 3
 
 La personne responsable d’espaces intérieurs accessibles au public ainsi que
-les employés et autres auxiliaires instruits par elle mettent en oeuvre l’interdiction de fumer
+les employés et autres auxiliaires instruits par elle mettent en œuvre l’interdiction visée à l’alinéa 1 *
 a
 
 en aménageant ces espaces intérieurs de sorte qu’ils soient exempts de
 fumée;
-b
-en signalant l’interdiction de fumer, par exemple par des affichettes;
-c
-en enjoignant aux usagers de ne pas fumer;
+b * en signalant cette interdiction, par exemple par des affichettes;
+c * en enjoignant aux clients et clientes de ne pas fumer, de ne pas consommer de produits du tabac chauffés et de ne pas utiliser de cigarettes électroniques;
 d
 en excluant, le cas échéant, les personnes qui ne respectent pas l’interdiction.
 4
@@ -586,25 +583,28 @@ Boissons sans alcool
 1
 Les établissements d'hôtellerie et de restauration avec débit d'alcool proposent un choix d'au moins trois boissons sans alcool qui, à quantité égale,
 sont moins chères que la boisson alcoolique la moins chère.
-Art. 29
-Interdiction de servir de l'alcool
-1
-Il est interdit de servir et de vendre
-a
-b
-c
 
-des boissons alcooliques aux jeunes de moins de 16 ans ainsi qu'aux
-élèves soumis à la scolarité obligatoire,
-des boissons alcooliques distillées aux jeunes de moins de 18 ans,
-des boissons alcooliques à des personnes en état d'ébriété, et
+1)
+
+RSB 930.1
 
 11
 
 935.11
 
-d
+Art. 29
+Interdiction de servir de l'alcool
+1
+Il est interdit de servir et de vendre
+a
 
+des boissons alcooliques aux jeunes de moins de 16 ans ainsi qu'aux
+élèves soumis à la scolarité obligatoire,
+b
+des boissons alcooliques distillées aux jeunes de moins de 18 ans,
+c
+des boissons alcooliques à des personnes en état d'ébriété, et
+d
 des boissons alcooliques dans des distributeurs automatiques accessibles au public.
 2
 Il est en outre interdit *
@@ -626,8 +626,7 @@ La vente et la consommation de boissons alcooliques sont interdites dans les
 établissements d'hôtellerie et de restauration sans alcool. 1)
 Art. 29a * Interdiction de faire de la publicité
 1
-L’interdiction de faire de la publicité est réglée par la loi du 4 novembre 1992
-sur le commerce et l'industrie (LCI)2).
+L’interdiction de faire de la publicité est réglée par la LCI. *
 Art. 30
 Action en justice
 1
@@ -645,19 +644,16 @@ Le préfet ou la préfète est l'autorité qui délivre les autorisations selon 
 Les demandes sont déposées à la commune où se situe le projet; celle-ci
 examine et transmet les demandes avec son préavis à l'autorité qui délivre les
 autorisations. *
-3
-
 1)
-2)
-
-…*
 
 Ancien alinéa 3
-RSB 930.1
 
 935.11
+3
 
 12
+
+…*
 
 Art. 32
 Transmission *
@@ -698,29 +694,30 @@ Fermeture
 L'autorité qui délivre les autorisations ordonne la fermeture d'un établissement
 a
 b
+c
+d
+e
+f
 
 lorsqu'il est exploité sans autorisation;
 lorsqu'il n'y a pas de personne responsable ou qu'elle ne possède pas les
 aptitudes requises;
-c
 lorsque la tranquillité ou l'ordre dans un établissement sont sérieusement
 troublés ou des personnes directement menacées;
-d
 lorsque la sécurité n'est plus assurée;
-e
 lorsque les améliorations nécessaires de l'établissement ou de ses installations n'ont pas été effectuées en dépit d'une sommation écrite, ou
-f
 lorsque les redevances selon l'article 41 n'ont pas été payées en dépit
 d'une sommation écrite.
-2
-Elle peut en outre ordonner la fermeture temporaire de l’établissement jusqu’à
-trois mois lorsque la personne responsable ne remplit qu’insuffisamment ses
-obligations. *
 
 13
 
 935.11
 
+2
+
+Elle peut en outre ordonner la fermeture temporaire de l’établissement jusqu’à
+trois mois lorsque la personne responsable ne remplit qu’insuffisamment ses
+obligations. *
 3
 
 La décision doit indiquer si la fermeture est ordonnée en vertu de l’alinéa 1 ou
@@ -767,19 +764,18 @@ l’acquisition d’une formation selon l’article 20 ou la fréquentation de c
 spécialisés,
 la mise à disposition d’un service d’ordre.
 
+935.11
+
+14
+
 8 Redevances
 Art. 41
 Principe
 1
 Le canton perçoit pour les autorisations qui comprennent le droit de servir ou
-de vendre des boissons alcooliques une redevance d'alcool qu'il verse au
-Fonds de lutte contre les toxicomanies de la Direction cantonale de la santé
-publique et de la prévoyance sociale aux fins de lutter contre l'alcoolisme.
-
-935.11
-
-14
-
+de vendre des boissons alcooliques une redevance d’alcool qu’il verse au
+Fonds de lutte contre la toxicomanie selon l’article 70 de la loi du 11 juin 2001
+sur l’aide sociale (LASoc)1) aux fins de lutter contre l’alcoolisme. *
 2
 
 Les redevances sont fixées à la réception de l'établissement et perçues annuellement pour les autorisations d'exploiter; pour les autorisations uniques,
@@ -813,7 +809,8 @@ CHF 20 à 300
 Art. 43
 Evaluation
 1
-La Direction de l'économie publique édicte des directives pour évaluer la redevance d'alcool et fixe le montant de l'indemnité de perception.
+La Direction de l’économie, de l’énergie et de l’environnement édicte des directives pour évaluer la redevance d'alcool et fixe le montant de l’indemnité de
+perception. *
 2
 
 Les directives tiennent compte
@@ -834,11 +831,18 @@ Perception
 1
 L'autorité qui délivre les autorisations perçoit les redevances ou charge la
 commune où se trouve l'établissement d'en assurer la perception.
+1)
+
+RSB 860.1
+
+15
 2
 
-a
+935.11
 
 Répondent solidairement de la redevance annuelle
+
+a
 
 toutes les personnes qui ont dirigé l'établissement en question au cours
 de l'année, ainsi que
@@ -847,11 +851,6 @@ le ou la propriétaire de l'immeuble.
 3
 La redevance est réduite de quatre cinquièmes sur requête si l'établissement
 reste fermé pendant plus de six mois.
-
-15
-
-935.11
-
 Art. 45
 Recouvrement
 1
@@ -890,27 +889,21 @@ Art. 48
 Voies de droit
 1
 Les recours formés contre les décisions rendues en vertu de la présente loi
-sont jugés par la Direction de l'économie publique. *
+sont jugés par la Direction de l’économie, de l’énergie et de l’environnement. *
 2
 
 Les décisions rendues par les associations professionnelles bernoises d'hôtellerie et de restauration concernant l'admission aux cours et aux examens ou
 le refus de délivrer un certificat de capacité selon l'article 20 ne peuvent être attaquées que si elles sont liées à la reprise d'un établissement d'hôtellerie et de
 restauration.
-3
-
-Au surplus, la loi de coordination du 21 mars 1994 (LCoord) 1) et la loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA) 2) sont applicables. *
-
-1)
-2)
-
-RSB 724.1
-RSB 155.21
 
 935.11
 
 16
 
+3
+
+Au surplus, la loi de coordination du 21 mars 1994 (LCoord) 1) et la loi du 23
+mai 1989 sur la procédure et la juridiction administratives (LPJA) 2) sont applicables. *
 Art. 49
 Dispositions pénales *
 1
@@ -932,8 +925,8 @@ f* …
 2
 Sera puni d’une amende de 40 à 2000 francs quiconque, en tant que client ou
 cliente, n’a pas quitté un établissement d’hôtellerie et de restauration à l’heure
-de fermeture ou ne respecte pas l’interdiction de fumer selon l’article 27, alinéa
-1. *
+de fermeture ou ne respecte pas l’interdiction de fumer, de consommer des
+produits du tabac chauffés et d’utiliser des cigarettes électroniques selon l’article 27, alinéa 1. *
 Art. 50 *
 
 …
@@ -951,33 +944,36 @@ a
 b
 c
 d
+e
+f
+
+1)
+2)
 
 d'autres autorités chargées de l'exécution de la présente loi,
 la police du feu et la police des denrées alimentaires,
 la Régie fédérale des alcools,
 les services cantonaux chargés de l’exécution du droit du travail et des
 étrangers,
-e
 les services cantonaux chargés de la formation professionnelle,
-f
 l'Office de contrôle de la Convention collective nationale de travail pour
 les hôtels, restaurants et cafés, et
-g
-les autorités de poursuite pénale.
-3
-L’ouverture ou la reprise d’un établissement ainsi que l’organisation d’une manifestation peuvent en outre être communiquées aux autorités fiscales.
-4
-
-L'autorité qui délivre les autorisations est compétente pour les communications prescrites par la loi sur l'alcool1).2)
-1)
-2)
-
-RS 680
-Ancien alinéa 3
+RSB 724.1
+RSB 155.21
 
 17
 
 935.11
+
+g
+
+les autorités de poursuite pénale.
+L’ouverture ou la reprise d’un établissement ainsi que l’organisation d’une manifestation peuvent en outre être communiquées aux autorités fiscales.
+3
+
+4
+
+L'autorité qui délivre les autorisations est compétente pour les communications prescrites par la loi sur l'alcool1).2)
 
 10 Dispositions transitoires et finales
 Art. 52
@@ -998,7 +994,7 @@ Fonds de l'hôtellerie et de la restauration
 1
 L'avoir du Fonds de l'hôtellerie et de la restauration est transféré au Fonds de
 l'hôtellerie conformément à la loi du 12 février 1990 sur l'encouragement du
-tourisme1).
+tourisme3).
 2
 
 Il est employé en premier lieu pour honorer les engagements pris en vertu de
@@ -1016,6 +1012,19 @@ d'établissements ainsi que les redevances de patente et de permis.
 
 Les catégories d'établissements qui disparaissent avec le nouveau droit
 doivent en général être adaptées à ce dernier.
+
+1)
+2)
+3)
+
+RS 680
+Ancien alinéa 3
+Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
+
+935.11
+
+18
+
 3
 
 Si, pour des raisons particulières, l'adaptation est impossible, les établissements sont maintenus.
@@ -1025,17 +1034,9 @@ Modification d'actes législatifs
 Les actes législatifs ci-après sont modifiés comme suit:
 1.
 2.
-1)
-2)
 
-Loi du 12 février sur l'encouragement du tourisme (RSB 935.211)2)
+Loi du 12 février sur l'encouragement du tourisme (RSB 935.211)1)
 Loi du 3 décembre 1961 sur les œuvres sociales (RSB 860.1)
-Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
-Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
-
-935.11
-
-18
 
 Art. 57
 Abrogation de textes législatifs
@@ -1061,12 +1062,16 @@ dans un délai de deux ans à compter de l'entrée en vigueur de la présente mo
 
 Berne, le 11 novembre 1993
 
-ACE n° 1205 du 13 avril 1994:
-entrée en vigueur le 1er juillet 1994
-
 Au nom du Grand Conseil,
 le président: Bieri
 le vice-chancelier: Krähenbühl
+
+ACE n° 1205 du 13 avril 1994:
+entrée en vigueur le 1er juillet 1994
+
+1)
+
+Abrogée par L du 20. 6. 2005 sur le développement du tourisme (LDT); RSB 935.211
 
 19
 
@@ -1305,6 +1310,21 @@ Décision
 10.06.2020
 10.06.2020
 10.06.2020
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
 
 20
 Entrée en vigueur
@@ -1320,6 +1340,21 @@ Entrée en vigueur
 01.01.2021
 01.01.2021
 01.01.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 
 Elément
 
@@ -1339,6 +1374,21 @@ Art. 17
 Art. 17 al. 1
 Art. 17 al. 2
 Art. 17 al. 3
+Art. 13 al. 1
+Art. 13 al. 2
+Art. 20 al. 1
+Art. 24 al. 1
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 27 al. 3, b
+Art. 27 al. 3, c
+Art. 29a al. 1
+Art. 41 al. 1
+Art. 43 al. 1
+Art. 48 al. 1
+Art. 48 al. 3
+Art. 49 al. 2
 
 modifié
 modifié
@@ -1352,6 +1402,21 @@ titre modifié
 modifié
 abrogé
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 08-51
 09-26
@@ -1365,6 +1430,21 @@ abrogé
 20-115
 20-115
 20-115
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
+21-044
 
 21
 
@@ -1382,6 +1462,8 @@ Art. 10
 Art. 10 al. 1
 Art. 10 al. 2
 Art. 13 al. 1
+Art. 13 al. 1
+Art. 13 al. 2
 Art. 14
 Art. 15 al. 3
 Art. 16 al. 1
@@ -1392,11 +1474,19 @@ Art. 17 al. 2
 Art. 17 al. 3
 Art. 18a
 Art. 20 al. 1
+Art. 20 al. 1
 Art. 21a
+Art. 24 al. 1
 Art. 27
+Art. 27 al. 1
+Art. 27 al. 2
+Art. 27 al. 3
+Art. 27 al. 3, b
+Art. 27 al. 3, c
 Art. 29 al. 2
 Art. 29 al. 3
 Art. 29a
+Art. 29a al. 1
 Art. 31
 Art. 31 al. 1
 Art. 31 al. 2
@@ -1406,16 +1496,6 @@ Art. 32 al. 1
 Art. 32 al. 2
 Art. 32 al. 3
 Art. 33
-Art. 34
-Art. 35
-Art. 36
-Art. 37 al. 3
-Art. 38 al. 2
-Art. 38 al. 3
-Art. 38 al. 4
-Art. 39
-Art. 40
-Art. 48 al. 1
 
 11.11.1993
 21.11.2007
@@ -1424,6 +1504,8 @@ Art. 48 al. 1
 10.04.2000
 10.04.2000
 29.10.1997
+07.03.2021
+07.03.2021
 21.11.2007
 21.11.2007
 10.04.2000
@@ -1434,11 +1516,19 @@ Art. 48 al. 1
 10.06.2020
 07.06.2012
 29.10.1997
+07.03.2021
 13.06.2018
+07.03.2021
 10.09.2008
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
+07.03.2021
 21.11.2007
 21.11.2007
 12.06.2006
+07.03.2021
 10.04.2000
 10.04.2000
 10.04.2000
@@ -1446,16 +1536,6 @@ Art. 48 al. 1
 10.04.2000
 10.04.2000
 10.04.2000
-21.11.2007
-10.04.2000
-10.04.2000
-10.04.2000
-10.04.2000
-28.03.2006
-21.11.2007
-21.11.2007
-21.11.2007
-21.11.2007
 21.11.2007
 10.04.2000
 
@@ -1467,6 +1547,8 @@ Entrée en vigueur
 01.12.2000
 01.12.2000
 01.01.1998
+01.07.2021
+01.07.2021
 01.07.2008
 01.07.2008
 01.12.2000
@@ -1477,11 +1559,19 @@ Entrée en vigueur
 01.01.2021
 01.04.2013
 01.01.1998
+01.07.2021
 01.05.2019
+01.07.2021
 01.07.2009
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
+01.07.2021
 01.07.2008
 01.07.2008
 01.01.2007
+01.07.2021
 01.12.2000
 01.12.2000
 01.12.2000
@@ -1489,16 +1579,6 @@ Entrée en vigueur
 01.12.2000
 01.12.2000
 01.12.2000
-01.07.2008
-01.12.2000
-01.12.2000
-01.12.2000
-01.12.2000
-01.01.2010
-01.07.2008
-01.07.2008
-01.07.2008
-01.07.2008
 01.07.2008
 01.12.2000
 
@@ -1514,6 +1594,8 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1523,11 +1605,19 @@ abrogé
 abrogé
 introduit
 modifié
-introduit
-modifié
-modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
 titre modifié
 modifié
 modifié
@@ -1537,16 +1627,6 @@ modifié
 modifié
 modifié
 abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
 
 94-37
 08-51
@@ -1555,6 +1635,8 @@ modifié
 00-74
 00-74
 97-94
+21-044
+21-044
 08-51
 08-51
 00-74
@@ -1565,11 +1647,19 @@ modifié
 20-115
 13-1
 97-94
+21-044
 19-013
+21-044
 09-26
+21-044
+21-044
+21-044
+21-044
+21-044
 08-51
 08-51
 06-131
+21-044
 00-74
 00-74
 00-74
@@ -1577,16 +1667,6 @@ modifié
 00-74
 00-74
 00-74
-08-51
-00-74
-00-74
-00-74
-00-74
-08-134, 09-90
-08-51
-08-51
-08-51
-08-51
 08-51
 00-74
 
@@ -1598,11 +1678,26 @@ Elément
 
 Décision
 
+Art. 34
+Art. 35
+Art. 36
+Art. 37 al. 3
+Art. 38 al. 2
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 39
+Art. 40
+Art. 41 al. 1
+Art. 43 al. 1
 Art. 48 al. 1
+Art. 48 al. 1
+Art. 48 al. 1
+Art. 48 al. 3
 Art. 48 al. 3
 Art. 49
 Art. 49 al. 1
 Art. 49 al. 1, f
+Art. 49 al. 2
 Art. 49 al. 2
 Art. 49 al. 2
 Art. 49 al. 3
@@ -1611,13 +1706,28 @@ Art. 51
 Titre T1
 Art. T1-1
 
-29.10.2008
 10.04.2000
+10.04.2000
+10.04.2000
+28.03.2006
+21.11.2007
+21.11.2007
+21.11.2007
+21.11.2007
+21.11.2007
+07.03.2021
+07.03.2021
+10.04.2000
+29.10.2008
+07.03.2021
+10.04.2000
+07.03.2021
 10.04.2000
 21.11.2007
 21.11.2007
 14.12.2004
 10.09.2008
+07.03.2021
 21.11.2007
 21.11.2007
 21.11.2007
@@ -1625,13 +1735,28 @@ Art. T1-1
 13.06.2018
 
 Entrée en vigueur
-01.01.2009
 01.12.2000
+01.12.2000
+01.12.2000
+01.01.2010
+01.07.2008
+01.07.2008
+01.07.2008
+01.07.2008
+01.07.2008
+01.07.2021
+01.07.2021
+01.12.2000
+01.01.2009
+01.07.2021
+01.12.2000
+01.07.2021
 01.12.2000
 01.07.2008
 01.07.2008
 01.01.2007
 01.07.2009
+01.07.2021
 01.07.2008
 01.07.2008
 01.07.2008
@@ -1642,11 +1767,26 @@ Modification
 
 Référence ROB
 
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 titre modifié
 modifié
 abrogé
+modifié
 modifié
 modifié
 abrogé
@@ -1655,13 +1795,28 @@ modifié
 introduit
 introduit
 
-08-123
 00-74
+00-74
+00-74
+08-134, 09-90
+08-51
+08-51
+08-51
+08-51
+08-51
+21-044
+21-044
+00-74
+08-123
+21-044
+00-74
+21-044
 00-74
 08-51
 08-51
 06-129
 09-26
+21-044
 08-51
 08-51
 08-51
