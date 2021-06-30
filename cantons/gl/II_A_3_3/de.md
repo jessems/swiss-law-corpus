@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2021-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2236/show_as_json"
+version: "2021-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2238/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.06.2021)
+Vom 21.03.2006 (Stand 01.07.2021)
 
 Der Regierungsrat,
 
@@ -651,9 +651,10 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Zivilstands- und Bürgerrechtsdienst
   -  Zivilstandsamt
 - e. Hauptabteilung Staats- und Jugendanwaltschaft (gemäss Art. 25 Abs. 1 RVOG administrativ zugewiesen)
-  -  Abteilung Allgemeines
-  -  Abteilung Verkehr und Übertretungen
-  -  Abteilung Jugend
+  -  Abteilung Staats- und Jugendanwaltschaft
+  -  …
+  -  Kanzlei
+  -  Fachstelle Administrativmassnahmen
 - f. Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
   -  Gebäudeversicherung im Monopol
   -  Kulturschadenfonds
@@ -740,6 +741,11 @@ SBE IX/6 318
 | 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 1. | geändert | SBE 2021 13 |
 | 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 2. | eingefügt | SBE 2021 13 |
 | 04.05.2021 | 01.06.2021 | Art. A2-6 Abs. 1, c., 2.1. | eingefügt | SBE 2021 13 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 1. | geändert | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 2. | aufgehoben | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 3. | aufgehoben | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.1. | eingefügt | SBE 2021 14 |
+| 11.05.2021 | 01.07.2021 | Art. A2-6 Abs. 1, e., 0.2. | eingefügt | SBE 2021 14 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -817,6 +823,11 @@ SBE IX/6 318
 | Art. A2-6 Abs. 1, d., 1.4. | 25.06.2019 | 01.07.2019 | eingefügt | SBE 2019 13 |
 | Art. A2-6 Abs. 1, d., 5. | 18.12.2018 | 01.01.2019 | geändert | SBE 2018 51 |
 | Art. A2-6 Abs. 1, d., 5.1. | 18.12.2018 | 01.01.2019 | eingefügt | SBE 2018 51 |
+| Art. A2-6 Abs. 1, e., 1. | 11.05.2021 | 01.07.2021 | geändert | SBE 2021 14 |
+| Art. A2-6 Abs. 1, e., 2. | 11.05.2021 | 01.07.2021 | aufgehoben | SBE 2021 14 |
+| Art. A2-6 Abs. 1, e., 3. | 11.05.2021 | 01.07.2021 | aufgehoben | SBE 2021 14 |
+| Art. A2-6 Abs. 1, e., 0.1. | 11.05.2021 | 01.07.2021 | eingefügt | SBE 2021 14 |
+| Art. A2-6 Abs. 1, e., 0.2. | 11.05.2021 | 01.07.2021 | eingefügt | SBE 2021 14 |
 | Art. A2-6 Abs. 1, f., 0.3. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
 | Art. A2-6 Abs. 1, f., 0.4. | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
 
