@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Verordnung vom 21. September 2018 über die Arzneimittel (Arzneimittelverordnung, VAM)"
 short: "VAM"
 lang: "de"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20210201-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2018-588-20210701-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Arzneimittel
 
 (Arzneimittelverordnung, VAM)
 
-vom 21. September 2018 (Stand am 1. Februar 2021)
+vom 21. September 2018 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -1164,7 +1164,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^29]: Doc.Ref.EMEA/CHMP/SWP/4447/00 vom 1. Juni 2006. Der Text kann bei der EMA bezogen werden: www.ema.europa.eu.
 [^30]: SR 814.911
 [^31]: AS 2004 4037
-[^32]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann beim BAG abgerufen werden: www.bag.admin.ch. Er gilt in der Fassung vom 1. April 2020.
+[^32]: Der Text dieses Anhangs wird in der AS und in der SR nicht publiziert (Art. 5 des Publikationsgesetzes vom 18. Juni 2004; SR 170.512). Er kann abgerufen werden unter www.bag.admin.ch > Medizin & Forschung > Medikamente & Medizinprodukte > Erleichterte Abgabe von Arzneimitteln.
 [^33]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^34]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^35]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
@@ -1175,7 +1175,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^40]: Der Text der Richtlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^41]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
 [^42]: Der Text der Leitlinie kann beim Schweizerischen Heilmittelinstitut, 3003 Bern kostenlos eingesehen werden. Die weiteren Bezugsmöglichkeiten sind aufgeführt unter www.swissmedic.ch.
-[^43]: [AS 2001 3420, 2003 4793 Ziff. I 1, 2004 4037 Ziff. I 3 4057 Anhang 3 Ziff. 1, 2005 2695 Ziff. II 6, 2007 1961 Anhang 7 Ziff. 2, 2008 4377 Anhang 5 Ziff. 1, 2009 2643, 2010 1295 4039, 2016 277 Anhang Ziff. 1 1171 Ziff. I 4, 2017 2787 Ziff. II]
-[^44]: [AS 2001 3010, 2006 4705 Ziff. II 79, 2007 2235 Anhang Ziff. 2, 2008 1919, 2015 5019 Ziff. I 3]
+[^43]: [AS 2001 3420; 2003 4793 Ziff. I 1; 2004 4037 Ziff. I 3 4057 Anhang 3 Ziff. 1; 2005 2695 Ziff. II 6; 2007 1961 Anhang 7 Ziff. 2; 2008 4377 Anhang 5 Ziff. 1; 2009 2643; 2010 1295, 4039; 2016 277 Anhang Ziff. 1 1171 Ziff. I 4; 2017 2787 Ziff. II]
+[^44]: [AS 2001 3010; 2006 4705 Ziff. II 79; 2007 2235 Anhang Ziff. 2; 2008 1919; 2015 5019 Ziff. I 3]
 [^45]: [AS 2001 3025]
 [^46]: Die Änderungen können unter AS 2018 3577 konsultiert werden.
