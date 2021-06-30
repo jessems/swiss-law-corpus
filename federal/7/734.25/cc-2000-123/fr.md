@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/123"
 title: "Ordonnance du 2 février 2000 sur la procédure d'approbation des plans d'installations électriques (OPIE)"
 short: "OPIE"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2000-123-20210101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/123/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-123-20210701-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la procédure d’approbation des plans des installations éle
 
 (OPIE)
 
-du 2 février 2000 (Etat le 1<sup>er</sup> janvier 2021)
+du 2 février 2000 (Etat le 1<sup>er</sup> juillet 2021)
 
 Le Conseil fédéral suisse,
 
@@ -37,8 +37,8 @@ La présente ordonnance régit:
 - c.
   la procédure d’approbation des plans relative à l’établissement ou à la modification:
   - 1. des installations à haute tension,
-  - 2. des installations de production d’énergie d’une puissance supérieure à 30 kVA reliées à un réseau de distribution,
-  - 3. des installations électriques à courant faible, pour autant qu’elles soient soumises à l’approbation obligatoire en vertu de l’art. 8*a*, al. 1, de l’ordonnance du 30 mars 1994 sur les installations électriques à courant faible[^3].[^4]
+  - 2.[^3] ...
+  - 3. des installations électriques à courant faible, pour autant qu’elles soient soumises à l’approbation obligatoire en vertu de l’art. 8*a*, al. 1, de l’ordonnance du 30 mars 1994 sur les installations électriques à courant faible[^4].[^5]
 
 <sup>2</sup> Elle est applicable dans son intégralité à l’établissement et à la modification des réseaux de distribution à basse tension situés dans des aires de protection au sens du droit fédéral ou cantonal. Les autres installations à basse tension sont approuvées par l’Inspection fédérale des installations à courant fort (inspection) lors des contrôles réguliers. À cet effet, les propriétaires mettent à jour continuellement les plans et les dossiers.
 
@@ -46,15 +46,15 @@ La présente ordonnance régit:
 
 Elle n’est pas applicable à l’établissement ou à la modification:
 
-- a. des installations définies à l’art. 2 de l’ordonnance du 6 septembre 1989 sur les installations électriques à basse tension[^5], pour autant qu’il ne s’agisse pas d’installations relevant de l’al. 1, let. b;
-- b. des matériels définis à l’art. 1, al. 1, de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension[^6];
-- c. des matériels définis à l’art. 1, al. 1, de l’ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles[^7].
+- a.[^6] des installations définies à l’art. 2 de l’ordonnance du 7 novembre 2001 sur les installations à basse tension[^7];
+- b. des matériels définis à l’art. 1, al. 1, de l’ordonnance du 9 avril 1997 sur les matériels électriques à basse tension[^8];
+- c. des matériels définis à l’art. 1, al. 1, de l’ordonnance du 2 mars 1998 sur les appareils et les systèmes de protection destinés à être utilisés en atmosphères explosibles[^9].
 
-<sup>4</sup> Les installations électriques destinées exclusivement ou principalement à l’exploitation de lignes de chemins de fer ou de trolleybus sont régies par l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires[^8].
+<sup>4</sup> Les installations électriques destinées exclusivement ou principalement à l’exploitation de lignes de chemins de fer ou de trolleybus sont régies par l’ordonnance du 2 février 2000 sur la procédure d’approbation des plans des installations ferroviaires[^10].
 
-# Section 1a[^9] Procédure de plan sectoriel
+# Section 1a[^11] Procédure de plan sectoriel
 
-###### Art. 1a[^10] Examen de l’obligation de fixer un projet dans un plan sectoriel
+###### Art. 1a[^12] Examen de l’obligation de fixer un projet dans un plan sectoriel
 
 <sup>1</sup> L’Office fédéral de l’énergie (OFEN) vérifie si un projet concernant une ligne d’une tension nominale égale ou supérieure à 220 kV doit être fixé dans un plan sectoriel (obligation de fixer un projet dans un plan sectoriel). Cet examen est réalisé d’office ou sur demande de l’inspection ou du requérant. L’OFEN peut demander à ce dernier les documents appropriés.
 
@@ -62,11 +62,11 @@ Elle n’est pas applicable à l’établissement ou à la modification:
 
 <sup>3</sup> S’il constate que le projet n’a pas d’effet considérable sur l’aménagement du territoire et sur l’environnement, il indique au requérant que le projet n’est pas soumis à l’obligation d’être fixé dans un plan sectoriel. Dans le cas contraire, il examine s’il existe des motifs de déroger à cette obligation et si la procédure de plan sectoriel doit être engagée.
 
-###### Art. 1b[^11] Exceptions à l’obligation de fixer un projet dans un plan sectoriel et procédure
+###### Art. 1b[^13] Exceptions à l’obligation de fixer un projet dans un plan sectoriel et procédure
 
 <sup>1</sup>
 
-Les projets suivants concernant des lignes d’une tension nominale égale ou supérieure à 220 kV peuvent être approuvés sans être fixés dans un plan sectoriel si les dispositions de l’ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)[^12] peuvent vraisemblablement être respectées et si les possibilités d’adjonction à d’autres lignes ou à d’autres infrastructures ont été exploitées:
+Les projets suivants concernant des lignes d’une tension nominale égale ou supérieure à 220 kV peuvent être approuvés sans être fixés dans un plan sectoriel si les dispositions de l’ordonnance du 23 décembre 1999 sur la protection contre le rayonnement non ionisant (ORNI)[^14] peuvent vraisemblablement être respectées et si les possibilités d’adjonction à d’autres lignes ou à d’autres infrastructures ont été exploitées:
 
 - a. création de nouvelles lignes ne dépassant pas cinq kilomètres, dans la mesure où elles ne portent pas atteinte aux objectifs des aires protégées au sens du droit fédéral ou du droit cantonal;
 - b. remplacement, modification ou développement de lignes, dans la mesure où leur tracé n’est pas déplacé ou l’est sur une longueur ne dépassant pas cinq kilomètres et les conflits relatifs aux objectifs des aires protégées au sens du droit fédéral ou du droit cantonal peuvent être aplanis par des mesures de substitution;
@@ -75,11 +75,11 @@ Les projets suivants concernant des lignes d’une tension nominale égale ou su
 
 <sup>2</sup> L’OFEN consulte les services compétents de la Confédération et des cantons concernés au sujet des documents remis par le requérant. Il peut également consulter des organisations nationales de protection de l’environnement. Après examen des prises de position reçues, l’OFEN décide si une procédure de plan sectoriel doit être menée.
 
-###### Art. 1c[^13] Information préalable
+###### Art. 1c[^15] Information préalable
 
-Un projet qui est vraisemblablement assujetti à l’obligation d’être fixé dans un plan sectoriel et dont la nécessité a été confirmée par la Commission fédérale de l’électricité (art. 22, al. 2<sup>bis</sup>, de la loi du 23 mars 2007 sur l’approvisionnement en électricité[^14]) ou qui est démontrée d’une autre manière peut être inscrit dans le plan sectoriel comme information préalable.
+Un projet qui est vraisemblablement assujetti à l’obligation d’être fixé dans un plan sectoriel et dont la nécessité a été confirmée par la Commission fédérale de l’électricité (art. 22, al. 2<sup>bis</sup>, de la loi du 23 mars 2007 sur l’approvisionnement en électricité[^16]) ou qui est démontrée d’une autre manière peut être inscrit dans le plan sectoriel comme information préalable.
 
-###### Art. 1d[^15] Préparation de la procédure de plan sectoriel
+###### Art. 1d[^17] Préparation de la procédure de plan sectoriel
 
 <sup>1</sup>
 
@@ -95,7 +95,7 @@ Avant de demander à l’OFEN de mener une procédure de plan sectoriel pour un 
 
 <sup>3</sup> Avec l’approbation des cantons concernés, le requérant peut également proposer une seule zone de planification dans les cas où la marge de manœuvre pour plusieurs zones de planification n’est pas considérée comme suffisante. Une telle proposition doit être motivée de manière détaillée.
 
-###### Art. 1e[^16] Initialisation de la procédure de plan sectoriel
+###### Art. 1e[^18] Initialisation de la procédure de plan sectoriel
 
 <sup>1</sup> Le requérant demande à l’OFEN de mener la procédure de plan sectoriel.
 
@@ -121,19 +121,19 @@ Après réception des prises de position, l’OFEN forme dans les deux mois un g
 - g. organisations nationales de protection de l’environnement;
 - h. requérant.
 
-###### Art. 1f[^17] Détermination de la zone de planification
+###### Art. 1f[^19] Détermination de la zone de planification
 
 <sup>1</sup> L’OFEN transmet au groupe d’accompagnement les documents sur la zone de planification en vue d’une prise de position. Il peut organiser une visite des zones de planification potentielles avec ledit groupe.
 
 <sup>2</sup> Sur la base d’un examen d’ensemble, le groupe d’accompagnement recommande une zone de planification à l’OFEN dans les deux mois suivant la réception de tous les documents nécessaires. La zone de planification doit être suffisamment grande pour permettre l’élaboration de plusieurs corridors de planification.
 
-<sup>3</sup> L’OFEN établit le projet de la fiche d’objet et son rapport sur la zone de planification en s’appuyant sur la recommandation du groupe d’accompagnement et ouvre la procédure de consultation et de participation en vertu de l’art. 19 de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^18].
+<sup>3</sup> L’OFEN établit le projet de la fiche d’objet et son rapport sur la zone de planification en s’appuyant sur la recommandation du groupe d’accompagnement et ouvre la procédure de consultation et de participation en vertu de l’art. 19 de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^20].
 
 <sup>4</sup> Après avoir remanié le projet de la fiche d’objet et son rapport, l’OFEN mène une procédure de consultation des offices. Dans les deux mois suivant la clôture de cette procédure, il demande au Conseil fédéral de déterminer la zone de planification.
 
 <sup>5</sup> Dans les cas visés à l’art. 1*d*, al. 3, et en cas de réponse unanime des membres du groupe d’accompagnement, l’OFEN peut renoncer à la détermination formelle de la zone de planification et communiquer cette dernière directement au requérant.
 
-###### Art. 1g[^19] Détermination du corridor de planification
+###### Art. 1g[^21] Détermination du corridor de planification
 
 <sup>1</sup> En règle générale, le requérant élabore au moins deux corridors de planification avec la participation des cantons concernés et fournit les documents nécessaires à l’OFEN.
 
@@ -141,7 +141,7 @@ Après réception des prises de position, l’OFEN forme dans les deux mois un g
 
 <sup>3</sup> Dans un délai de deux mois à compter de la réception de tous les documents nécessaires, le groupe d’accompagnement recommande à l’OFEN, sur la base d’un examen d’ensemble, un corridor de planification et la technologie de transport à utiliser, telle qu’une ligne aérienne ou une ligne souterraine.
 
-<sup>4</sup> L’OFEN établit le projet de la fiche d’objet et son rapport sur le corridor de planification et la technologie de transport à utiliser en s’appuyant sur la recommandation du groupe d’accompagnement et ouvre la procédure de consultation et de participation en vertu de l’art. 19 OAT[^20].
+<sup>4</sup> L’OFEN établit le projet de la fiche d’objet et son rapport sur le corridor de planification et la technologie de transport à utiliser en s’appuyant sur la recommandation du groupe d’accompagnement et ouvre la procédure de consultation et de participation en vertu de l’art. 19 OAT[^22].
 
 <sup>5</sup>
 
@@ -156,19 +156,19 @@ Après avoir remanié le projet de la fiche d’objet et son rapport, l’OFEN m
 
 <sup>1</sup>
 
-Les dossiers de demande soumis à l’approbation de l’inspection doivent contenir toutes les indications nécessaires à l’appréciation du projet, en particulier celles qui concernent:[^21]
+Les dossiers de demande soumis à l’approbation de l’inspection doivent contenir toutes les indications nécessaires à l’appréciation du projet, en particulier celles qui concernent:[^23]
 
-- a.[^22] l’exploitant, l’emplacement, le genre et la conception de l’installation projetée, ainsi que sa situation par rapport aux installations existantes;
+- a.[^24] l’exploitant, l’emplacement, le genre et la conception de l’installation projetée, ainsi que sa situation par rapport aux installations existantes;
 - b. les raisons du projet;
 - c. tous les aspects liés à la sécurité;
 - d. les interactions éventuelles avec d’autres installations ou objets;
 - e. l’incidence sur l’environnement et le paysage;
 - f. le respect des exigences de l’aménagement du territoire, en particulier des plans directeurs et des plans d’affectation cantonaux;
-- g.[^23] le résultat des investigations sur la nécessité de mener une procédure de plan sectoriel et, le cas échéant, le résultat de cette procédure.
+- g.[^25] le résultat des investigations sur la nécessité de mener une procédure de plan sectoriel et, le cas échéant, le résultat de cette procédure.
 
-<sup>1bis</sup> Si les projets concernent un premier raccordement ou un raccordement plus performant au réseau électrique des biens-fonds ou des groupes d’habitations situés en dehors de la zone à bâtir, une décision du canton entrée en force qui autorise le raccordement doit être jointe aux documents.[^24]
+<sup>1bis</sup> Si les projets concernent un premier raccordement ou un raccordement plus performant au réseau électrique des biens-fonds ou des groupes d’habitations situés en dehors de la zone à bâtir, une décision du canton entrée en force qui autorise le raccordement doit être jointe aux documents.[^26]
 
-<sup>1ter</sup> Si des expropriations sont nécessaires, il faut compléter la demande par les documents visés à l’art. 28 de la loi fédérale du 20 juin 1930 sur l’expropriation[^25].[^26]
+<sup>1ter</sup> Si des expropriations sont nécessaires, il faut compléter la demande par les documents visés à l’art. 28 de la loi fédérale du 20 juin 1930 sur l’expropriation[^27].[^28]
 
 <sup>2</sup> L’inspection édicte des directives précisant la nature, la présentation, la teneur et le nombre des documents qui doivent lui être soumis.
 
@@ -182,7 +182,7 @@ Les dossiers de demande soumis à l’approbation de l’inspection doivent cont
 
 <sup>1</sup> Les installations électriques à courant faible situées dans une zone d’interactions avec une installation à courant fort en projet doivent figurer dans les documents accompagnant le projet d’installation à courant fort.
 
-<sup>2</sup> Si, à la suite de l’établissement d’une installation électrique à courant fort, l’approbation visée à l’art. 8*a*, al. 1, de l’ordonnance du 30 mars 1994 sur les installations électriques à courant faible[^27] doit être requise pour une installation à courant faible existante, les documents accompagnant le plan de l’installation électrique à courant fort doivent indiquer également quelles mesures sont prévues pour la protection de l’installation à courant faible.
+<sup>2</sup> Si, à la suite de l’établissement d’une installation électrique à courant fort, l’approbation visée à l’art. 8*a*, al. 1, de l’ordonnance du 30 mars 1994 sur les installations électriques à courant faible[^29] doit être requise pour une installation à courant faible existante, les documents accompagnant le plan de l’installation électrique à courant fort doivent indiquer également quelles mesures sont prévues pour la protection de l’installation à courant faible.
 
 <sup>3</sup> Les exploitants d’installations à courant faible sont tenus de fournir gratuitement toutes les informations nécessaires à l’élaboration des documents accompagnant le plan.
 
@@ -196,11 +196,11 @@ L’inspection adopte des directives en matière de piquetage.
 
 <sup>2</sup> Elle évalue les avis reçus, recueille les preuves nécessaires et, le cas échéant, ordonne des visites des lieux. Elle oeuvre à concilier les vues des parties.
 
-<sup>3</sup> Elle peut renoncer à mener des négociations sur les oppositions si une conciliation entre les parties paraît vouée à l’échec.[^28]
+<sup>3</sup> Elle peut renoncer à mener des négociations sur les oppositions si une conciliation entre les parties paraît vouée à l’échec.[^30]
 
-###### Art. 6[^29] Procédure menée par l’OFEN[^30]
+###### Art. 6[^31] Procédure menée par l’OFEN[^32]
 
-<sup>1</sup> Si, dans un délai de six mois après réception des oppositions et des avis des cantons et des autorités fédérales concernées, aucun accord ne peut être trouvé entre les opposants et les autorités, l’inspection transmet le dossier, accompagné d’un rapport sur l’état de la procédure, à l’OFEN[^31] pour décision.
+<sup>1</sup> Si, dans un délai de six mois après réception des oppositions et des avis des cantons et des autorités fédérales concernées, aucun accord ne peut être trouvé entre les opposants et les autorités, l’inspection transmet le dossier, accompagné d’un rapport sur l’état de la procédure, à l’OFEN[^33] pour décision.
 
 <sup>2</sup> L’OFEN peut prolonger raisonnablement le délai dans des cas exceptionnels.
 
@@ -208,13 +208,13 @@ L’inspection adopte des directives en matière de piquetage.
 
 <sup>4</sup> Il peut réunir des preuves complémentaires, ordonner la visite des lieux et mener des négociations sur les oppositions.
 
-###### Art. 6a[^32]
+###### Art. 6a[^34]
 
 ###### Art. 7 Modifications du plan pendant la procédure
 
 Si des modifications importantes sont apportées au projet initial par suite de la procédure d’approbation des plans, le plan modifié doit être une nouvelle fois soumis aux organes concernés pour avis et, au besoin, mis à l’enquête publique.
 
-###### Art. 8 Délais de traitement pour l’inspection[^33]
+###### Art. 8 Délais de traitement pour l’inspection[^35]
 
 <sup>1</sup>
 
@@ -228,11 +228,11 @@ En règle générale, l’inspection traite la demande d’approbation des plans
 Les délais de traitement ne courent pas pendant le temps nécessaire:
 
 - a. à l’adaptation ou à la modification des documents par le requérant;
-- b. à la réalisation d’expertises ou de rapports complémentaires.[^34]
+- b. à la réalisation d’expertises ou de rapports complémentaires.[^36]
 
 <sup>3</sup> Dans le cas d’une procédure d’approbation des plans simplifiée, le délai applicable à l’ensemble de la procédure ne doit pas en règle générale dépasser 20 jours ouvrables.
 
-###### Art. 8a[^35] Délais de traitement pour l’OFEN
+###### Art. 8a[^37] Délais de traitement pour l’OFEN
 
 <sup>1</sup>
 
@@ -249,17 +249,17 @@ Les délais de traitement ne courent pas pendant le temps nécessaire:
 - a. à l’adaptation ou à la modification des documents par le requérant;
 - b. à la réalisation d’expertises ou de rapports complémentaires.
 
-###### Art. 8b[^36] Suspension
+###### Art. 8b[^38] Suspension
 
 Si le requérant a besoin de plus de trois mois pour adapter les documents de demande, élaborer des variantes de projet ou mener des négociations avec les autorités et les opposants, la procédure est suspendue jusqu’à ce que sa réouverture soit demandée.
 
-###### Art. 9 Autorisation partielle[^37]
+###### Art. 9 Autorisation partielle[^39]
 
-<sup>1</sup> …[^38]
+<sup>1</sup> …[^40]
 
 <sup>2</sup> Une autorisation partielle peut être octroyée pour les tronçons non contestés, pour autant qu’il ne soit pas préjugé des ouvrages contestés.
 
-###### Art. 9a[^39] Exceptions à l’obligation d’approbation des plans
+###### Art. 9a[^41] Exceptions à l’obligation d’approbation des plans
 
 <sup>1</sup> Aucune approbation des plans n’est nécessaire pour des travaux d’entretien et des petites modifications techniques des installations lorsqu’aucune conséquence particulière pour l’environnement n’est à escompter.
 
@@ -276,7 +276,7 @@ On entend par travaux d’entretien tous les travaux destinés à assurer l’ex
 On entend par petites modifications techniques, les modifications qui n’altèrent pas sensiblement l’aspect extérieur de l’installation:
 
 - a. le remplacement des fils de terre par des fils de terre avec conducteurs à fibres optiques intégrés ainsi que leur utilisation pour acheminer les données de l’exploitant ou de tiers;
-- b. les mesures visant à optimiser les phases, les pertes et le bruit des lignes, pour autant que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI[^40] ne soit pas augmenté durablement;
+- b. les mesures visant à optimiser les phases, les pertes et le bruit des lignes, pour autant que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI[^42] ne soit pas augmenté durablement;
 - c. le remplacement des isolants par des isolants d’un autre type de construction;
 - d. le remplacement des câbles dans les canalisations existantes par des câbles d’un autre type de construction, pour autant que la configuration dans les tubes ne change pas et que le courant déterminant visé à l’annexe 1, ch. 13, al. 2, ORNI ne soit pas augmenté durablement, et
 - e. le remplacement de transformateurs sur des stations existantes par des transformateurs de même type dotés d’une puissance supérieure.
@@ -287,19 +287,19 @@ On entend par petites modifications techniques, les modifications qui n’altèr
 
 <sup>6</sup> L’exploitant documente à l’intention de l’inspection les modifications et les travaux d’entretien effectués.
 
-###### Art. 9b[^41] Zones réservées et alignements
+###### Art. 9b[^43] Zones réservées et alignements
 
 <sup>1</sup> La présente section s’applique par analogie à la détermination des zones réservées et des alignements.
 
 <sup>2</sup> L’OFEN est compétent pour déterminer les zones réservées.
 
-###### Art. 9c[^42] Assouplissements de la procédure
+###### Art. 9c[^44] Assouplissements de la procédure
 
 Lorsqu’un projet concerne une installation d’une tension nominale égale ou inférieure à 36 kV qui n’est pas située dans une aire protégée au sens du droit fédéral ou d’un traité international et qui, de plus, ne requiert pas de dérogation sur le plan de la protection de l’environnement, l’autorité chargée de l’approbation renonce à consulter les autorités spécialisées de la Confédération, dans la mesure où elle peut évaluer le projet grâce à la prise de position du canton.
 
-###### Art. 9d[^43] Acquisition et renouvellement de servitudes et d’autres droits
+###### Art. 9d[^45] Acquisition et renouvellement de servitudes et d’autres droits
 
-Si des droits doivent être renouvelés ou acquis en plus pour une installation existante au bénéfice d’une décision entrée en force sans que celle-ci ne soit modifiée sur le plan architectural, la procédure relève exclusivement de la loi fédérale du 20 juin 1930 sur l’expropriation[^44] et aucune approbation des plans n’est requise.
+Si des droits doivent être renouvelés ou acquis en plus pour une installation existante au bénéfice d’une décision entrée en force sans que celle-ci ne soit modifiée sur le plan architectural, la procédure relève exclusivement de la loi fédérale du 20 juin 1930 sur l’expropriation[^46] et aucune approbation des plans n’est requise.
 
 # Section 3 Début des travaux et mise en service
 
@@ -313,7 +313,7 @@ L’autorité compétente peut permettre, par le biais de l’approbation des pl
 
 - a. il n’y a pas d’opposition non traitée;
 - b. il n’a été émis aucune objection par les cantons concernés et les services spécialisés de la Confédération, et
-- c. le début des travaux n’entraîne aucune modification irréversible.[^45]
+- c. le début des travaux n’entraîne aucune modification irréversible.[^47]
 
 <sup>2</sup> Si pendant l’exécution des travaux des raisons impératives de s’écarter du plan approuvé se font jour, l’inspection en est informée sans délai. Dans le cas de modifications qui pourraient être approuvées selon la procédure simplifiée, l’inspection prend une décision sans que les plans modifiés fassent l’objet d’une nouvelle procédure d’approbation.
 
@@ -347,17 +347,17 @@ L’inspection contrôle, en général au cours de l’année suivant l’achèv
 
 <sup>3</sup> Les mesures prises ou prévues par suite de modifications des conditions sont soumises à l’approbation de l’inspection, avec les documents y relatifs.
 
-# Section 5 Frais de publication[^46]
+# Section 5 Frais de publication[^48]
 
-###### Art. 16[^47]
+###### Art. 16[^49]
 
-###### Art. 17 …[^48]
+###### Art. 17 …[^50]
 
 Les frais de publication de la demande sont à la charge du requérant. Ils sont encaissés directement par l’organe de publication auprès de ce dernier.
 
 # Section 6 Dispositions finales
 
-###### Art. 17a[^49] Dispositions transitoires relatives à la modification du 9 octobre 2013
+###### Art. 17a[^51] Dispositions transitoires relatives à la modification du 9 octobre 2013
 
 <sup>1</sup> Les art. 1*b* à 1*d* s’appliquent uniquement pour les procédures de plan sectoriel pour lesquelles les documents visés à l’art. 1*b*, al. 3, de la présente ordonnance sont déposés après l’entrée en vigueur de la présente modification. Toutes les autres procédures de plan sectoriel continuent d’être menées en vertu du droit précédemment en vigueur.
 
@@ -365,11 +365,11 @@ Les frais de publication de la demande sont à la charge du requérant. Ils sont
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort[^50] est abrogée.
+L’ordonnance du 26 juin 1991 sur la procédure d’approbation des projets d’installations à courant fort[^52] est abrogée.
 
 ###### Art. 19 Modification du droit en vigueur
 
-…[^51]
+…[^53]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -377,52 +377,54 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2000.
 
 [^1]: RS 734.0
 [^2]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^3]: RS 734.1
-[^4]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^5]: [RO 1989 1834, 1992 2499 art. 15 ch. 1, 1997 1008 annexe ch. 3, 1998 54 annexe ch. 4, 1999 704 ch. II 20, 2000 762 ch. I 4. RO 2002 128 art. 43]. Voir actuellement l’O du 7 nov. 2001 (RS 734.27).
-[^6]: [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2. RO 2016 105 art. 29]. Voir actuellement l’O du 25 nov. 2015 (RS 734.26).
-[^7]: [RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509 annexe ch. 4. RO 2016 143 art. 23]. Voir actuellement l’O du 25 nov. 2015 (RS 734.6).
-[^8]: RS 742.142.1
-[^9]: Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^11]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^12]: RS 814.710
+[^3]: Abrogé par le ch. I de l’O du 4 juin 2021, avec effet au 1er juil. 2021 (RO 2021 371).
+[^4]: RS 734.1
+[^5]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 4 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 371).
+[^7]: RS 734.27
+[^8]: [RO 1997 1016, 2000 734 art. 19 ch. 2 762 ch. I 3, 2007 4477 ch. IV 23, 2009 6243 annexe 3 ch. II 4, 2010 2583 annexe 4 ch. II 1 2749 ch. I 1, 2013 3509 annexe ch. 2. RO 2016 105 art. 29]. Voir actuellement l’O du 25 nov. 2015 (RS 734.26).
+[^9]: [RO 1998 963, 2007 4477 ch. IV 26, 2010 2583 annexe 4 ch. II 2 2749 ch. I 2, 2013 3509 annexe ch. 4. RO 2016 143 art. 23]. Voir actuellement l’O du 25 nov. 2015 (RS 734.6).
+[^10]: RS 742.142.1
+[^11]: Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
 [^13]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^14]: RS 734.7
+[^14]: RS 814.710
 [^15]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^16]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^17]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^18]: RS 700.1
+[^16]: RS 734.7
+[^17]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^18]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
 [^19]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
 [^20]: RS 700.1
-[^21]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^23]: Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
-[^24]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^25]: RS 711
-[^26]: Introduit par le ch. I 5 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^27]: RS 734.1
-[^28]: Introduit par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
-[^29]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^31]: Nouvelle expression selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509). Il a été tenu compte de cette mod. dans tout le texte.
-[^32]: Introduit par le ch. I de l’O du 24 juin 2009 (RO 2009 3507). Abrogé par le ch. I de l’O du 9 oct. 2013, avec effet au 1er déc. 2013 (RO 2013 3509).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^35]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^36]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^38]: Abrogé par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1367).
-[^39]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^40]: RS 814.710
-[^41]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^42]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^21]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^22]: RS 700.1
+[^23]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^25]: Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^26]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^27]: RS 711
+[^28]: Introduit par le ch. I 5 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^29]: RS 734.1
+[^30]: Introduit par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er sept. 2009 (RO 2009 3507).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^33]: Nouvelle expression selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509). Il a été tenu compte de cette mod. dans tout le texte.
+[^34]: Introduit par le ch. I de l’O du 24 juin 2009 (RO 2009 3507). Abrogé par le ch. I de l’O du 9 oct. 2013, avec effet au 1er déc. 2013 (RO 2013 3509).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^37]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^38]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^40]: Abrogé par le ch. I de l’O du 3 avr. 2019, avec effet au 1er juin 2019 (RO 2019 1367).
+[^41]: Introduit par le ch. I de l’O du 9 oct. 2013 (RO 2013 3509). Nouvelle teneur selon le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^42]: RS 814.710
 [^43]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
-[^44]: RS 711
-[^45]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^46]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
-[^47]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
-[^48]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
-[^49]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
-[^50]: [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
-[^51]: Les mod. peuvent être consultées au RO 2000 734.
+[^44]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^45]: Introduit par le ch. I de l’O du 3 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1367).
+[^46]: RS 711
+[^47]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^48]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
+[^49]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^50]: Abrogé par l’annexe 2 ch. 3 de l’O du 22 nov. 2006 sur les émoluments de l’OFEN, avec effet au 1er janv. 2007 (RO 2006 4889).
+[^51]: Introduit par le ch. I de l’O du 9 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3509).
+[^52]: [RO 1991 1476, 1992 638 2499 art. 15 ch. 2, 1997 1016 annexe ch. 4, 1998 54 annexe ch. 3, 1999 704 ch. II 19 754 annexe ch. 2]
+[^53]: Les mod. peuvent être consultées au RO 2000 734.
