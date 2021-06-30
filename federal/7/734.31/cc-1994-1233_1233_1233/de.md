@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233"
 title: "Verordnung vom 30. März 1994 über elektrische Leitungen (Leitungsverordnung, LeV)"
 short: "LeV"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20200601/de/xml/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20200601-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1233_1233_1233/20210701/de/xml/fedlex-data-admin-ch-eli-cc-1994-1233_1233_1233-20210701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über elektrische Leitungen
 
 (Leitungsverordnung, LeV)
 
-vom 30. März 1994 (Stand am 1. Juni 2020)
+vom 30. März 1994 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -55,7 +55,7 @@ Die Bestimmungen für die Erstellung gelten für bestehende Leitungen, wenn:
 
 <sup>1</sup> Für Erstellung, Betrieb und Instandhaltung von elektrischen Leitungen gelten zudem die Bestimmungen der Starkstromverordnung vom 30. März 1994[^6] sowie der Schwachstromverordnung vom 30. März 1994[^7].
 
-<sup>2</sup> …[^8]
+<sup>2</sup> ...[^8]
 
 ###### Art. 4 Begriffe
 
@@ -141,7 +141,7 @@ Die für die Erteilung einer Baubewilligung oder die Genehmigung von Nutzungsän
 
 ###### Art. 11b Grundsatz
 
-<sup>1</sup> Ob ein Vorhaben an einer Leitung mit einer Nennspannung von unter 220 kV und einer Frequenz von 50 Hz als Erdkabel auszuführen ist, bestimmt sich insbesondere nach Artikel 15*c* des Elektrizitätsgesetzes sowie nach den Bestimmungen dieses Kapitels.
+<sup>1</sup> Ob ein Vorhaben an einer Leitung mit einer Nennspannung von unter 220 kV und einer Frequenz von 50 Hz als Erdkabel oder als Freileitung auszuführen ist, bestimmt sich insbesondere nach Artikel 15*c* des Elektrizitätsgesetzes sowie nach den Bestimmungen dieses Kapitels.[^21]
 
 <sup>2</sup> Der Mehrkostenfaktor gemäss Artikel 15*c* Absatz 2 des Elektrizitätsgesetzes beträgt 2,0.
 
@@ -165,7 +165,7 @@ Zu den voraussichtlichen Gesamtkosten gehören die folgenden Kosten im Zusammenh
 
 <sup>3</sup> Die voraussichtlichen Gesamtkosten sind über einen Zeitraum zu ermitteln, welcher der Lebensdauer der langlebigsten Komponente der zu vergleichenden Ausführungen entspricht.
 
-<sup>4</sup> Die Kosten nach Absatz 2 sind unter Anwendung der Kapitalwertmethode zu bewerten. Dabei ist ein Diskontierungssatz einzusetzen, der dem durchschnittlichen Kapitalkostensatz nach Artikel 13 Absatz 3 Buchstabe b der Stromversorgungsverordnung vom 14. März 2008[^21], abzüglich des im Zeitpunkt des Vergleichs geltenden Teuerungssatzes der Konsumentenpreise, entspricht.
+<sup>4</sup> Die Kosten nach Absatz 2 sind unter Anwendung der Kapitalwertmethode zu bewerten. Dabei ist ein Diskontierungssatz einzusetzen, der dem durchschnittlichen Kapitalkostensatz nach Artikel 13 Absatz 3 Buchstabe b der Stromversorgungsverordnung vom 14. März 2008[^22], abzüglich des im Zeitpunkt des Vergleichs geltenden Teuerungssatzes der Konsumentenpreise, entspricht.
 
 <sup>5</sup> Für die Ermittlung der Kosten der Energieverluste ist der Preis des langfristigsten Future-Produkts für Lieferverträge für Strom am schweizerischen Terminmarkt zu verwenden.
 
@@ -180,11 +180,11 @@ Das Vorhaben ist trotz Einhaltung des Mehrkostenfaktors als Freileitung auszufü
 - a. das Vorhaben eine bestehende Freileitung betrifft und nicht mehr als vier Spannweiten umfasst; oder
 - b. die vom Vorhaben betroffene Leitung mit einer bestehenden Freileitung gebündelt werden kann, deren Nennspannung gleich oder höher ist als diejenige der vom Vorhaben betroffenen Leitung.
 
-###### Art. 11e Überschreitung des Mehrkostenfaktors
+###### Art. 11e[^23] Überschreitung des Mehrkostenfaktors
 
-Ein konkretes Vorhaben kann trotz Überschreitung des Mehrkostenfaktors teilweise oder vollständig als Erdkabel ausgeführt werden, wenn die den Mehrkostenfaktor überschreitenden Gesamtkosten nicht als anrechenbare Kosten im Sinne von Artikel 15 des Stromversorgungsgesetzes vom 23. März 2007[^22] geltend gemacht werden.
+Ein konkretes Vorhaben kann trotz Überschreitung des Mehrkostenfaktors teilweise oder vollständig als Erdkabel ausgeführt werden, wenn der Betriebsinhaber im Plangenehmigungsverfahren nachweist, dass ein Dritter die den Mehrkostenfaktor überschreitenden Kosten trägt.
 
-## 1a. Kapitel:[^23] Freileitungen
+## 1a. Kapitel:[^24] Freileitungen
 
 ### 1. Abschnitt: Schwachstromfreileitungen
 
@@ -700,7 +700,7 @@ Kabel müssen an den Enden sowie an zugänglichen Stellen eindeutig, dauerhaft u
 
 <sup>2</sup>
 
-Ohne Kabelschutzrohre muss die Verlegetiefe im Erdreich betragen:
+Die Verlegetiefe von Kabelleitungen muss im Erdreich betragen:[^25]
 
 - a. für Schwachstromkabel mindestens 0,4 m;
 - b. für Niederspannungskabel mindestens 0,6 m;
@@ -708,7 +708,7 @@ Ohne Kabelschutzrohre muss die Verlegetiefe im Erdreich betragen:
 
 <sup>3</sup> Können die Verlegetiefen nach Absatz 2 nicht eingehalten werden, sind zusätzliche Schutzmassnahmen, insbesondere gegen mechanische Beschädigungen zu treffen.
 
-<sup>4</sup> Der Kabelschutz von Starkstromkabeln muss in jedem Fall mindestens 0,4 m überdeckt werden. Die Kontrollstelle kann Ausnahmen bewilligen.
+<sup>4</sup> Die Kontrollstelle kann Ausnahmen bewilligen.[^26]
 
 ###### Art. 69 Verlegung in Kabelschutzrohren
 
@@ -746,9 +746,9 @@ Ohne Kabelschutzrohre muss die Verlegetiefe im Erdreich betragen:
 
 <sup>3</sup> Die den auftretenden Mantelspannungen entsprechenden Sicherheitsabstände sind bei Kabeln mit einseitig geerdeten oder ausgekreuzt geerdeten Metallmänteln einzuhalten.
 
-<sup>4</sup> Die Erdung von Schwachstromkabelleitungen richtet sich nach den Bestimmungen der Schwachstromverordnung vom 30. März 1994[^24].
+<sup>4</sup> Die Erdung von Schwachstromkabelleitungen richtet sich nach den Bestimmungen der Schwachstromverordnung vom 30. März 1994[^27].
 
-<sup>5</sup> Die Erdung von Starkstromkabelleitungen richtet sich nach den Bestimmungen der Starkstromverordnung vom 30. März 1994[^25].
+<sup>5</sup> Die Erdung von Starkstromkabelleitungen richtet sich nach den Bestimmungen der Starkstromverordnung vom 30. März 1994[^28].
 
 ### 2. Abschnitt: Besondere Bestimmungen für Starkstromkabelleitungen
 
@@ -786,12 +786,12 @@ Die Trassees der Hochspannungskabelleitungen müssen markiert werden (z. B. durc
 
 <sup>1</sup>
 
-Annäherungen, Parallelführungen und Kreuzungen von Freileitungen unter sich auf gemeinsamen Tragwerken sind nur zulässig, wenn:[^26]
+Annäherungen, Parallelführungen und Kreuzungen von Freileitungen unter sich auf gemeinsamen Tragwerken sind nur zulässig, wenn:[^29]
 
 - a. alle Leitungen dem gleichen Betriebsinhaber unterstellt sind;
 - b. die beteiligten Betriebsinhaber Erstellung, Betrieb und Instandhaltung schriftlich vereinbart haben.
 
-<sup>2</sup> …[^27]
+<sup>2</sup> ...[^30]
 
 <sup>3</sup> Freileitungen sind so zu planen und zu erstellen, dass wenig Kreuzungen mit anderen Freileitungen entstehen.
 
@@ -840,7 +840,7 @@ Abspannstellen von Niederspannungsleitungen an Mauerwerken oder Gebäuden müsse
 
 ###### Art. 85 Parallelführungen von Schwachstrom- und Hochspannungsleitungen<br>auf gemeinsamen Tragwerken
 
-<sup>1</sup> …[^28]
+<sup>1</sup> ...[^31]
 
 <sup>2</sup> Auf der ganzen Länge der Parallelführung müssen die blanken Hochspannungsleiter durch starre Befestigungen gehalten werden. Die Schwachstromleiter müssen den Bestimmungen über die mechanische Sicherheit der Hochspannungsleiter entsprechen.
 
@@ -850,7 +850,7 @@ Abspannstellen von Niederspannungsleitungen an Mauerwerken oder Gebäuden müsse
 
 ###### Art. 86 Kreuzungen von Schwachstrom- und Hochspannungsleitungen <br>auf gemeinsamen Tragwerken
 
-<sup>1</sup> …[^29]
+<sup>1</sup> ...[^32]
 
 <sup>2</sup> Kreuzungen von Schwachstromleitungen mit Hochspannungs-Luftkabeln sind auf gemeinsamen Tragwerken zulässig.
 
@@ -1035,7 +1035,7 @@ Die Abstände zwischen Kabelleitung und Schienenunterkante müssen betragen:
 
 <sup>3</sup> Der mechanische Kabelschutz darf die Eigenschaften des Oberbaus nicht beeinträchtigen.
 
-<sup>4</sup> Metallene Schutzverkleidungen und Kabelarmaturen im Nahbereich der Gleise müssen den Artikeln 42–46 der Eisenbahnverordnung vom 23. November 1983[^30] entsprechen.[^31]
+<sup>4</sup> Metallene Schutzverkleidungen und Kabelarmaturen im Nahbereich der Gleise müssen den Artikeln 42–46 der Eisenbahnverordnung vom 23. November 1983[^33] entsprechen.[^34]
 
 ###### Art. 104 Unterführung von Hochspannungsfreileitungen unter Bahnbrücken
 
@@ -1163,7 +1163,7 @@ Elektrische Leitungen sind so zu planen und zu erstellen, dass sie einen geplant
 
 <sup>2</sup> Tragwerke sind speziell zu schützen, wenn die Gefahr ihrer Beschädigung durch Fahrzeuge besteht. Der Horizontalabstand von Fundamentsockeln und Schaftteilen zur äusseren Standspurgrenze muss mindestens 5 m betragen.
 
-###### Art. 116[^32] Zusätzliche Bewilligung
+###### Art. 116[^35] Zusätzliche Bewilligung
 
 Leitungsteile von Freileitungen innerhalb der Baulinienabstände von Nationalstrassen müssen auch vom Bundesamt für Strassen bewilligt werden.
 
@@ -1216,13 +1216,13 @@ Wird eine Hochspannungsfreileitung unter einer Strassenbrücke hindurchgeführt,
 
 ### 5. Abschnitt: Annäherungen, Parallelführungen und Kreuzungen <br>elektrischer Leitungen mit Rohrleitungsanlagen
 
-###### Art. 123 Parallelführung
+###### Art. 123[^36] Unterirdische Rohrleitungen und Nebenanlagen
 
 <sup>1</sup>
 
-Sollen Freileitungen und Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963[^33] unterstellt sind, parallel geführt werden, so ist abzuklären:
+Für die Erstellung von elektrischen Leitungen in einem Abstand von weniger als 30 m zu Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktober 1963[^37] unterstellt sind, ist abzuklären:
 
-- a. ob durch induktive Kopplungen unzulässig hohe elektrische Spannungen an den Rohrleitungen oder an den dazugehörenden Fernmelde- und Fernsteuerungsanlagen auftreten können;
+- a. ob die zulässigen Spannungen nach Anhang 4 der Starkstromverordnung vom 30. März 1994[^38] an der Rohrleitungsanlage nicht überschritten werden;
 - b. welche Schutzmassnahmen zu treffen sind.
 
 <sup>2</sup>
@@ -1230,24 +1230,18 @@ Sollen Freileitungen und Rohrleitungen, die dem Rohrleitungsgesetz vom 4. Oktobe
 Die Abklärung ist nur in Bezug auf die Fernmelde- und Fernsteuerungsanlagen vorzunehmen, wenn die Rohrleitung:
 
 - a. ohne elektrische Isolation direkt im Erdreich verlegt ist;
-- b. auf der Parallelstrecke geerdet ist;
+- b. auf der Parallelstrecke geerdet ist; oder
 - c. aus nicht leitendem Material besteht.
 
-<sup>3</sup> Die Abklärung erübrigt sich vollständig, wenn der Sternpunkt des Hochspannungsnetzes von der Erde isoliert betrieben wird oder mit Erdschlusslöschung versehen ist.
+<sup>3</sup> Sie erübrigt sich vollständig, wenn der Sternpunkt des Hochspannungsnetzes von der Erde isoliert betrieben wird oder mit Erdschlusslöschung versehen ist.
 
 <sup>4</sup> Der Gefahr der Gleichstrom- und der Wechselstromkorrosion ist Rechnung zu tragen.
 
-###### Art. 124 Abstand
+<sup>5</sup> Im Schutzbereich einer Nebenanlage nach Artikel 2 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021[^39] dürfen keine elektrischen Hochspannungsanlagen erstellt werden.
 
-<sup>1</sup> Die Abstände bei Annäherungen, Parallelführungen und Kreuzungen von elektrischen Leitungen mit Rohrleitungen, die dem Rohrleitungsgesetz unterstellt sind, bestimmen sich nach Anhang 19.
+<sup>6</sup> Der Nachweis der Einhaltung der zulässigen Berührungsspannungen ist der Kontrollstelle im Rahmen des Plangenehmigungsgesuches oder auf Verlangen vorzulegen.
 
-<sup>2</sup>
-
-Die Kontrollstellen können kleinere Abstände bewilligen, wenn:
-
-- a. die Sicherheit durch zusätzliche Schutzmassnahmen gewährleistet ist;
-- b. Bedienungs- und Instandhaltungsarbeiten an den Rohrleitungsanlagen (einschliesslich Löscharbeiten) nicht behindert werden; und
-- c. das Bedienungspersonal nicht gefährdet wird.
+###### Art. 124[^40]
 
 ###### Art. 125 Oberirdische Rohrleitungen
 
@@ -1275,9 +1269,15 @@ Die Bestimmungen dieser Verordnung gelten sinngemäss, wenn Hochspannungsleitung
 
 <sup>2</sup> Nicht als Tankanlagen gelten Heizöltanks in Häusern und ähnliche Kleinanlagen.
 
-###### Art. 130 Abstand zu Unterflur-Tankanlagen
+###### Art. 130[^41] Abstand zu Unterflur-Tankanlagen
 
-Der Horizontalabstand zwischen Freileitungen und Unterflur-Tankanlagen muss mindestens 10 m betragen.
+<sup>1</sup> Der Horizontalabstand zwischen Freileitungen und Unterflur-Tankanlagen muss mindestens 10 m betragen.
+
+<sup>2</sup> Der Horizontalabstand zwischen Hochspannungskabelleitungen und Unterflur-Tankanlagen muss mindestens 10 m plus 0,5 m pro kA Erdschlussstrom betragen.
+
+<sup>3</sup> Der Horizontalabstand zwischen Niederspannungskabelleitungen mit einer zusätzlichen Isolationsschicht und Unterflur-Tankanlagen muss mindestens 0,5 m (Erdschicht) betragen.
+
+<sup>4</sup> Beträgt der Direktabstand zwischen Unterflur-Tankanlagen und Kabelleitungen im Erdreich weniger als 10 m, so sorgt der Inhaber der Kabelleitung dafür, dass entweichende brennbare Gase und Flüssigkeiten nicht über Kabelkanäle und Kabelrohre in Gebäude eindringen.
 
 ###### Art. 131 Abstand zu Überflur-Tankanlagen
 
@@ -1302,11 +1302,7 @@ Der Horizontalabstand zwischen Freileitungen und Überflur-Tankanlagen muss betr
 
 <sup>3</sup> Elektrische Leitungen, die bei Katastrophenfällen in Tankanlagen unentbehrlich sind, müssen besonders geschützt werden.
 
-###### Art. 133 Abstand von Kabelleitungen
-
-<sup>1</sup> Für die Annäherung und Parallelführung von Kabelleitungen und Tankanlagen gelten die Abstände nach Anhang 19.
-
-<sup>2</sup> Beträgt der Direktabstand zwischen Tankanlagen und Kabelleitungen im Erdreich weniger als 10 m, so muss der Inhaber der Kabelleitung dafür sorgen, dass entweichende brennbare Gase und Flüssigkeiten nicht über Kabelkanäle und Kabelrohre in Gebäude eindringen.
+###### Art. 133[^42]
 
 ###### Art. 134 Erdungsanlagen
 
@@ -1348,7 +1344,7 @@ Die Betriebsinhaber von Starkstromleitungen der lokalen oder regionalen Stromver
 
 ###### Art. 139 Arbeiten an Starkstromleitungen
 
-Für das Arbeiten an Starkstromleitungen gelten die Bestimmungen der Starkstromverordnung vom 30. März 1994[^34].
+Für das Arbeiten an Starkstromleitungen gelten die Bestimmungen der Starkstromverordnung vom 30. März 1994[^43].
 
 ###### Art. 140 Arbeiten an Kabelleitungen
 
@@ -1376,15 +1372,15 @@ Für das Arbeiten an Starkstromleitungen gelten die Bestimmungen der Starkstromv
 
 # 4. Titel: Schlussbestimmungen
 
-###### Art. 143[^35]
+###### Art. 143[^44]
 
 ###### Art. 144 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Juli 1933[^36] über die Parallelführungen und Kreuzungen elektrischer Leitungen unter sich und mit Eisenbahnen wird aufgehoben.
+Die Verordnung vom 7. Juli 1933[^45] über die Parallelführungen und Kreuzungen elektrischer Leitungen unter sich und mit Eisenbahnen wird aufgehoben.
 
 ###### Art. 145 Änderung bisherigen Rechts
 
-…[^37]
+...[^46]
 
 ###### Art. 146 Übergangsbestimmung
 
@@ -1405,7 +1401,7 @@ Anhang 1
 - 3 *Bündelleiter:* zwei oder mehr parallele Leiter (Teilleiter), die elektrisch leitend miteinander verbunden und zur Reduktion der elektrischen Randfeldstärke, üblicherweise durch Feldabstandhalter, voneinander distanziert sind.
 - 4 *Draht:* Leiter mit nur einem massiven Querschnitt.
 - 5 *Erdleiter:* mit der Erde verbundener Leiter zur Ableitung von Blitzströmen und zur Rückführung von Erdschlussströmen.
-- 6 *Fahrleitungsanlage:* Elektrische Anlage nach Anhang 4, Buchstabe c der Eisenbahnverordnung vom 23. November 1983[^38].
+- 6 *Fahrleitungsanlage:* Elektrische Anlage nach Anhang 4, Buchstabe c der Eisenbahnverordnung vom 23. November 1983[^47].
 - 7 *Feldabstandhalter:* Abstandhalter zwischen den Teilleitern eines Bündelleiters.
 - 8 *Freileitung:* elektrische Leitung, die oberirdisch im Freien verlegt ist und deren Leiter zwischen den Stützpunkten frei hängen.
 - 9 *Gleis:* Schienen, Befestigungsmittel, Schwellen und darunterliegender Schotter- oder Betonkörper. Der Betontrog einer Brücke gehört nicht zum Gleis.
@@ -1610,7 +1606,7 @@ Anhang 5
 | *) Medianwert der mit Rahmenantenne gemessenen Störfeldstärke, bezogen auf eine Distanz von 20 m vom nächsten Leiter. |  |  |
 
 - 2. Da das Störvermögen unter anderem von den örtlichen und klimatischen Verhältnissen abhängt, sind die Einzelheiten der Messung von Fall zu Fall zwischen den interessierten Kreisen und der Generaldirektion PTT Telecom zu vereinbaren.
-- 3. Messanordnungen und Messmethoden richten sich nach der CISPR[^39]-Publikation 16, Ziffer 21.
+- 3. Messanordnungen und Messmethoden richten sich nach der CISPR[^48]-Publikation 16, Ziffer 21.
 
 Anhang 6
 
@@ -2332,35 +2328,6 @@ Anhang 18
 
 Anhang 19
 
-(Art. 124 und 133)
-
-# Rohrleitungsanlagen
-
-## 1 Mindesthorizontalabstände bei Annäherungen <br>und Parallelführungen von Starkstromanlagen <br>und Rohrleitungsanlagen
-
-| Starkstromanlagen | Rohrleitungsanlagen |  |  |  |
-|---|---|---|---|---|
-|  | Rohrleitung | Molchschleusen <br>und Ausbläser | Pump- und <br>Kompressorenstationen | DRM-Stationen, übrige Nebenanlagen |
-| blanke oder isolierte Leiter von Freileitungen: |  |  |  |  |
-| bis 50 kV | 3 m | 10 m | 30 m | 10 m |
-| über 50 kV | 10 m | 30 m | 30 m | 10 m |
-| Kraftwerke, Unterwerke, Schaltanlagen, inkl. Erdungen |  |  |  |  |
-| bis 100 kV | 10 m + 0,5 m/kA Erdschlussstrom | 30 m | 50 m | 10 m + 0,5 m/kA Erdschlussstrom |
-| über 100 kV | 30 m | 30 m | 50 m | 30 m |
-| Tragwerke inkl. Erdungen |  |  |  |  |
-| bis 50 kV | 3 m | 10 m | 30 m | 10 m |
-| über 50 kV | 3 m + 0,5 m/kA Erdschlussstrom | 30 m | 30 m | 10 m + 0,5 m/kA Erdschlussstrom |
-
-## 2 Mindestabstände zwischen unterirdischen Schwach- oder <br>Starkstromkabelleitungen und Rohrleitungsanlagen
-
-| Kabelleitungen | bis 50 kV | über 50 kV |
-|---|---|---|
-| zur Rohrleitung parallelführende <br>Kabelleitungen | 2 m Erdschicht | 3 m + 0,5 m/kA Erdschlussstrom |
-| Kabelabstand zu Nebenanlagen | 2 m Erdschicht | 10 m + 0,5 m/kA Erdschlussstrom |
-| Kreuzung einer Schwach- oder Starkstromkabelleitung<br>mit einer Rohrleitung | 0,5 m |  |
-
-Weist die Kabelleitung eine zusätzliche Isolation auf, so kann der Abstand auf 0,5 m <br>Erdschicht reduziert werden. Vorbehalten bleibt Artikel 11 RLSV.
-
 Anhang 20
 
 # Inhaltsverzeichnis
@@ -2412,7 +2379,7 @@ Anhänge:
 - 16 Holzmasten für Regelleitungen
 - 17 Abstände bei Parallelführungen und Kreuzungen von elektrischen Leitungen unter sich
 - 18 Bahnprofil
-- 19 Rohrleitungsanlagen
+- 19 ...
 - 20 Inhaltsverzeichnis
 
 [^1]: SR 734.0
@@ -2435,22 +2402,31 @@ Anhänge:
 [^18]: Eingefügt durch Ziff. II 2 der V vom 24. Juni 2009, in Kraft seit 1. Sept. 2009 (AS 2009 3507).
 [^19]: SR 814.710
 [^20]: Eingefügt durch Ziff. I der V vom 3. April 2019, in Kraft seit 1. Juni 2020 (AS 2019 1377).
-[^21]: SR 734.71
-[^22]: SR 734.7
-[^23]: Ursprünglich 1. Kapitel.
-[^24]: SR 734.1
-[^25]: SR 734.2
-[^26]: Fassung gemäss Anhang Ziff. 5 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 54).
-[^27]: Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 54).
-[^28]: Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 54).
-[^29]: Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 54).
-[^30]: SR 742.141.1
-[^31]: Fassung gemäss Beilage 2 Ziff. II 4 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
-[^32]: Fassung gemäss Anhang der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
-[^33]: SR 746.1
-[^34]: SR 734.2
-[^35]: Aufgehoben durch Ziff. IV 25 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^36]: [BS 4 848]
-[^37]: Die Änderung kann unter AS 1994 1233 konsultiert werden.
-[^38]: SR 742.141.1
-[^39]: Comité International Spécial des Perturbations Radioélectriques.
+[^21]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 330).
+[^22]: SR 734.71
+[^23]: Fassung gemäss Ziff. I der V vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 330).
+[^24]: Ursprünglich 1. Kapitel.
+[^25]: Fassung gemäss Anhang 2 Ziff. 2 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^26]: Fassung gemäss Anhang 2 Ziff. 2 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^27]: SR 734.1
+[^28]: SR 734.2
+[^29]: Fassung gemäss Anhang Ziff. 5 der V vom 8. Dez. 1997, in Kraft seit 1. Jan. 1998 (AS 1998 54).
+[^30]: Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 54).
+[^31]: Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 54).
+[^32]: Aufgehoben durch Anhang Ziff. 5 der V vom 8. Dez. 1997, mit Wirkung seit 1. Jan. 1998 (AS 1998 54).
+[^33]: SR 742.141.1
+[^34]: Fassung gemäss Beilage 2 Ziff. II 4 der V vom 16. Nov. 2011, in Kraft seit 1. Juli 2012 (AS 2011 6233).
+[^35]: Fassung gemäss Anhang der V vom 19. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2263).
+[^36]: Fassung gemäss Anhang 2 Ziff. 2 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^37]: SR 746.1
+[^38]: SR 734.2
+[^39]: SR 746.12
+[^40]: Aufgehoben durch Anhang 2 Ziff. 2 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
+[^41]: Fassung gemäss Anhang 2 Ziff. 2 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 348).
+[^42]: Aufgehoben durch Anhang 2 Ziff. 2 der Rohrleitungssicherheitsverordnung vom 4. Juni 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 348).
+[^43]: SR 734.2
+[^44]: Aufgehoben durch Ziff. IV 25 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^45]: [BS 4 848]
+[^46]: Die Änderung kann unter AS 1994 1233 konsultiert werden.
+[^47]: SR 742.141.1
+[^48]: Comité International Spécial des Perturbations Radioélectriques.
