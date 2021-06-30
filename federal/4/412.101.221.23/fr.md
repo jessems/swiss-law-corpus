@@ -4,16 +4,16 @@ sr: "412.101.221.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/819"
 title: "Ordonnance du SEFRI du 30 octobre 2009 sur la formation professionnelle initiale de mouleuse/mouleur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20180101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-819-20180101-fr-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2009-819-20210701-fr-xml-3.xml"
 format: "akn"
 ---
 
 412.101.221.23
 
-Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de mouleuse/mouleur avec certificat fédéral de capacité (CFC)**[^1]***
+Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de mouleuse/mouleur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 30 octobre 2009 (Etat le 1<sup>er</sup> janvier 2018)
+du 30 octobre 2009 (État le 1<sup>er</sup> juillet 2021)
 
 | 30905 | Mouleuse CFC/Mouleur CFC Formenbauerin EFZ/Formenbauer EFZ Costruttrice di modelli e stampi AFC/ Costruttore di modelli e stampi AFC |
 |---|---|
@@ -22,7 +22,7 @@ Le Secrétariat d’État à la formation, à la recherche et à l’innovation 
 
 vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4, al. 4, de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
 
-arrête:*[^5]*
+arrête:[^5]
 
 # Section 1 Objet et durée
 
@@ -30,8 +30,8 @@ arrête:*[^5]*
 
 Les mouleurs de niveau CFC maîtrisent notamment les activités suivantes et se distinguent par les comportements ci-après:
 
-- a. ils fabriquent des moules et des modèles pour différentes techniques et applications;
-- b. ils conçoivent des moules et des modèles et les réalisent manuellement ou mécaniquement; ils utilisent à cette fin la CAO et la FAO avec une approche ciblée et globale;
+- a.[^6] ils fabriquent des moules, des modèles et des outils pour différentes techniques de production;
+- b.[^7] ils fabriquent des prototypes et produisent des pièces composées de matières diverses pour toutes sortes d’applications; ils conçoivent les produits et les réalisent manuellement ou mécaniquement; ils utilisent à cette fin des technologies numériques telles que la conception assistée par ordinateur (CAO) et la fabrication assistée par ordinateur (FAO) avec une approche ciblée tout en considérant la globalité des aspects;
 - c. ils pensent et agissent en fonction des désirs des clients et dans une optique économique; ils élaborent des solutions transversales; ils exécutent les mandats et les projets qui leur ont été confiés de manière systématique et autonome;
 - d. ils travaillent en respectant les principes de la sécurité au travail, de la protection de la santé et de la protection de l’environnement.
 
@@ -64,30 +64,22 @@ Lors de la première et de la deuxième année, la formation de base comprend le
 
 Lors de la troisième et de la quatrième année, la formation approfondie comprend les compétences suivantes:
 
-- a1 maîtrise de la CAO;
-- a2 utilisation de l’outil FAO;
-- a3 modèles pour les fonderies;
-- a4 modèles pour les designers;
-- a5[^6] thermomoulage;
-- a6 modèles pour l’architecture;
-- a7 fabrication de prototypes;
-- a8 prototypage rapide;
-- a9 moules d’injection;
-- a10 fabrication de gabarits;
-- a11 moules rotatifs;
-- a12 fabrication de matrices;
-- a13 coffrage;
-- a14 réalisation d’objets;
-- a15 développement, essais et échantillonnage;
-- a16 réalisation de formes spécifiques aux clients;
-- a17 moules en matière composite;
-- a18 ingénierie;
-- a19 réalisation de pièces en matière composite.
-- [tab] <sup>5</sup> Durant la formation approfondie, chaque personne en formation acquiert au moins une compétence choisie parmi les compétences a3 à a19. Elle intègre à cette fin les compétences a1 et a2.
+- S1 conception CAO étendue;
+- S2 traitement par FAO;
+- S3 modèles pour les fonderies;
+- S4 modèles pour les designers;
+- S5 thermomoulage;
+- S6 fabrication de prototypes;
+- S7 prototypage rapide / fabrication additive;
+- S8 fabrication de gabarits et d’outillages spécialisés;
+- S9 fabrication de matrices;
+- S10 développements, essais et échantillonnage;
+- S11 modèles en matière composite et réalisation de pièces.[^8]
+- [tab] <sup>5</sup> Durant la formation approfondie, chaque personne en formation acquiert au moins une compétence choisie parmi les compétences S3 à S11. Elle intègre à cette fin les compétences S1 et S2.[^9]
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
-###### Art. 4[^7]
+###### Art. 4[^10]
 
 <sup>1</sup> Dès le début de la formation, les prestataires de la formation remettent et expliquent aux personnes en formation les directives et les recommandations en matière de sécurité au travail, de protection de la santé et de protection de l’environnement, en particulier celles relatives à la communication des dangers (symboles de danger, pictogrammes, signes d’interdiction) dans ces trois domaines.
 
@@ -105,7 +97,7 @@ Lors de la troisième et de la quatrième année, la formation approfondie compr
 
 <sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 jours et demi par semaine.
 
-<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 2360 périodes d’enseignement. Parmi celles-ci, 240 périodes sont consacrées à l’enseignement du sport.
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 2120 périodes d’enseignement. Parmi celles-ci, 200 périodes sont consacrées à l’enseignement du sport.[^11]
 
 <sup>3</sup> Les cours interentreprises comprennent au total 26 jours de cours au minimum et 30 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
 
@@ -119,9 +111,9 @@ Lors de la troisième et de la quatrième année, la formation approfondie compr
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 7[^8] Plan de formation
+###### Art. 7[^12] Plan de formation
 
-<sup>1</sup> Un plan de formation, édicté par l’organisation compétente du monde du travail et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^13] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.[^14]
 
 <sup>2</sup>
 
@@ -132,17 +124,17 @@ Le plan de formation:
 - c. désigne l’organe responsable des cours interentreprises et définit l’organisation des cours ainsi que leur répartition sur la durée de la formation professionnelle initiale;
 - d. établit un rapport direct entre les compétences opérationnelles et la procédure de qualification et décrit les modalités de cette dernière.
 
-<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à promouvoir la qualité de la formation professionnelle initiale avec indication des sources.[^9]
+<sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, avec indication du nom de l’organisme auprès duquel ils peuvent être obtenus.[^15]
 
 ###### Art. 8 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^16].
 
-# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^17]
 
-###### Art. 9 Exigences minimales posées aux formateurs
+###### Art. 9 Exigences posées aux formateurs[^18]
 
-Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, let. a et b, OFPr, sont remplies par:
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^19]
 
 - a. les mouleurs CFC justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les modeleurs techniques qualifiés justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation;
@@ -152,25 +144,27 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 ###### Art. 10 Nombre maximal de personnes en formation
 
-<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^11]
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^20]
 
-<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^12]
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^21]
 
-<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle ou d’une qualification équivalente dans le domaine de la personne en formation.[^13]
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle ou d’une qualification équivalente dans le domaine de la personne en formation.[^22]
 
-<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^14]
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^23]
 
 <sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation et dossier des prestations
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^24]
 
-###### Art. 11 Dossier de formation[^15]
+###### Art. 11 Dossier de formation[^25]
 
 <sup>1</sup> La personne en formation constitue un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants accomplis ainsi que les compétences et l’expérience acquises dans l’entreprise.
 
-<sup>2</sup> et <sup>3</sup> …[^16]
+<sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.[^26]
 
-###### Art. 11a[^17] Rapport de formation
+<sup>3</sup> …[^27]
+
+###### Art. 11a[^28] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -180,7 +174,7 @@ Les exigences minimales posées aux formateurs au sens de l’art. 44, al. 1, le
 
 <sup>4</sup> Si les objectifs liés aux mesures fixées ne sont pas atteints ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 12 Dossier des prestations fournies à l’école professionnelle[^18]
+###### Art. 12 Dossier des prestations fournies à l’école professionnelle[^29]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -198,21 +192,26 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
   - 2. a effectué 3 ans au minimum de cette expérience professionnelle dans le domaine d’activité des mouleurs CFC, et
   - 3. rend crédible son aptitude à satisfaire aux exigences de l’examen final (art. 15).
 
-###### Art. 14 Objet des procédures de qualification
+###### Art. 14[^30] Objet
 
-Les procédures de qualification visent à démontrer que les compétences décrites à l’art. 3, al. 3 et 4, ont été acquises.
+Les procédures de qualification visent à démontrer que les compétences décrites à l’art. 3 ont été acquises.
 
 ###### Art. 15 Étendue et organisation de la procédure de qualification avec examen final
 
-<sup>1</sup> …[^19]
+<sup>1</sup> …[^31]
 
 <sup>2</sup>
 
 L’examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
-- a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 36 à 120 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. L’examen concerne la compétence b4 de la formation de base, les compétences a1 et a2 et une compétence choisie parmi les compétences a3 à a19 de la formation approfondie mentionnées à l’art 3, al. 4. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- a.[^32]
+  travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 36 à 120 heures; les règles suivantes s’appliquent:
+  - 1. ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale,
+  - 2. l’examen concerne la compétence b4 de la formation de base, les compétences S1 et S2 et une autre compétence acquise durant la formation approfondie,
+  - 3. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
+  - 4. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
 - b. connaissances professionnelles d’une durée de 4 à 5 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^20].
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^33].
 - [tab] <sup>3</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
 ###### Art. 16 Conditions de réussite, calcul et pondération des notes
@@ -221,8 +220,8 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 La procédure de qualification avec examen final est réussie si:
 
-- a.[^21] la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
-- b.[^22] …
+- a.[^34] la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
+- b.[^35] …
 - c. la note globale est supérieure ou égale à 4.
 
 <sup>2</sup>
@@ -230,7 +229,7 @@ La procédure de qualification avec examen final est réussie si:
 La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes ci-après:
 
 - a. la moyenne, arrondie à une note entière ou à une demi-note, des huit notes du domaine d’enseignement «mécanique» figurant dans les bulletins semestriels;
-- b. la moyenne, arrondie à une note entière ou à une demi-note, des quatre notes du domaine d’enseignement «moulage» figurant dans les bulletins semestriels.[^23]
+- b.[^36] la moyenne, arrondie à une note entière ou à une demi-note, des huit notes du domaine d’enseignement «moulage» figurant dans les bulletins semestriels.[^37]
 
 <sup>3</sup>
 
@@ -239,7 +238,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - a. travail pratique: 40 %;
 - b. connaissances professionnelles: 20 %;
 - c. culture générale: 20 %;
-- d. note d’expérience: 20 %.[^24]
+- d. note d’expérience: 20 %.[^38]
 
 ###### Art. 17 Répétitions
 
@@ -255,8 +254,8 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 
 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-- a.[^25] …
-- b.[^26] travail pratique: 50 %;
+- a.[^39] …
+- b.[^40] travail pratique: 50 %;
 - c. connaissances professionnelles: 30 %;
 - d. culture générale: 20 %.
 
@@ -266,40 +265,44 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi une procédure de qualification reçoit le certificat fédéral de capacité (CFC).
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «mouleuse CFC»/«mouleur CFC».[^27]
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «mouleuse CFC»/«mouleur CFC».[^41]
 
 <sup>3</sup>
 
-Si le CFC a été obtenu par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
+Si le CFC a été obtenu selon la procédure de qualification avec examen final, le bulletin de notes mentionne:[^42]
 
 - a. la note globale;
-- b. la note de l’examen partiel, les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 18, al. 1, la note d’expérience.
+- b.[^43] les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 18, al. 1, la note d’expérience.
 
-# Section 10 Commission suisse pour le développement professionnel et la qualité
+# Section 10[^44] Développement de la qualité et organisation
 
 ###### Art. 20
 
 <sup>1</sup>
 
-La Commission suisse pour le développement professionnel et la qualité (commission) comprend:
+La Commission suisse pour le développement de la profession et la qualité de la formation des mouleurs CFC (commission) comprend:
 
-- a. quatre à six représentants de SWISS FORM;
-- b. un représentant du corps des enseignants spécialisés;
-- c. au moins un représentant de la Confédération et au moins un représentant des cantons.
+- a. 4 à 6 représentants de l’association SWISS FORM Verband Schweizerischer Modellbaubetriebe;
+- b. 1 représentant des enseignants des connaissances professionnelles;
+- c. au moins 1 représentant de la Confédération et au moins 1 représentant des cantons.
 
-<sup>2</sup> Les régions linguistiques sont représentées équitablement.
+<sup>2</sup>
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^28]. Elle s’auto-constitue.
+La composition de la commission doit également:
+
+- a. tendre à une représentation paritaire des sexes;
+- b. garantir une représentation équitable des régions linguistiques.
+
+<sup>3</sup> La commission se constitue elle-même.
 
 <sup>4</sup>
 
-Elle est chargée notamment des tâches suivantes:
+Elle est notamment chargée des tâches suivantes:
 
-- a. examiner régulièrement, au moins tous les 5 ans, l’ordonnance et le plan de formation en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
-- b. demander à l’organisation du monde du travail compétente de proposer au SEFRI des modifications de l’ordonnance, pour autant que les développements constatés requièrent une adaptation de cette dernière;
-- c. proposer à l’organisation du monde du travail compétente de modifier le plan de formation, pour autant que les développements constatés requièrent une adaptation de ce dernier;
-- d. prendre position sur les instruments de validation des acquis de l’expérience;
-- e. prendre position sur les instruments servant à promouvoir la qualité de la formation professionnelle initiale, en particulier sur les dispositions d’exécution relatives aux procédures de qualification.[^29]
+- a. examiner la présente ordonnance et le plan de formation au moins tous les 5 ans en fonction des développements économiques, technologiques, écologiques et didactiques; intégrer, le cas échéant, de nouveaux aspects organisationnels de la formation professionnelle initiale;
+- b. identifier les développements qui requièrent une modification de l’ordonnance et demander à l’organisation du monde du travail compétente de proposer au SEFRI les modifications voulues;
+- c. identifier les développements qui requièrent une adaptation du plan de formation et proposer à l’organisation du monde du travail compétente d’effectuer les adaptations voulues;
+- d. prendre position sur les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives à la procédure de qualification avec examen final.
 
 # Section 11 Dispositions finales
 
@@ -309,8 +312,8 @@ Elle est chargée notamment des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 février 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de modeleur technique qualifié[^30];
-- b. le programme d’enseignement professionnel du 20 février 1998 pour les modeleurs techniques qualifiés[^31].
+- a. le règlement du 20 février 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de modeleur technique qualifié[^45];
+- b. le programme d’enseignement professionnel du 20 février 1998 pour les modeleurs techniques qualifiés[^46].
 
 <sup>2</sup> L’approbation du règlement du 16 avril 1997 concernant les cours d’introduction pour les modeleurs techniques qualifiés est révoquée.
 
@@ -320,11 +323,19 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2015 l’examen de fin d’apprentissage de modeleur technique qualifié verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 22a[^32] Dispositions transitoires relatives à la modification du 22 février 2016
+###### Art. 22a[^47] Dispositions transitoires relatives à la modification du 22 février 2016
 
 <sup>1</sup> Les personnes qui ont commencé leur formation avant la modification du 22 février 2016 l’achèvent selon l’ancien droit.
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2021 l’examen de fin d’apprentissage de mouleur CFC verront leurs prestations appréciées selon l’ancien droit.
+
+###### Art. 22b[^48] Dispositions transitoires relatives à la modification 1<sup>er</sup> juin 2021
+
+<sup>1</sup> Les personnes qui ont commencé leur formation de mouleur CFC avant l’entrée en vigueur de la modification du 1<sup>er</sup> juin 2021 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2026.
+
+<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final de mouleur CFC jusqu’au 31 décembre 2026 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
+
+<sup>3</sup> Les modifications des dispositions relatives aux procédures de qualification, au certificat et au titre (art. 14 à 19) sont applicables au 1<sup>er</sup> janvier 2025.
 
 ###### Art. 23 Entrée en vigueur
 
@@ -339,30 +350,46 @@ Sont abrogés:
 [^3]: RS 412.101
 [^4]: RS 822.115
 [^5]: Nouvelle teneur selon le ch. I 91 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^7]: Nouvelle teneur selon le ch. II 91 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^9]: Nouvelle teneur selon le ch. III 25 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
-[^10]: RS 412.101.241
-[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^8]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^10]: Nouvelle teneur selon le ch. II 91 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
 [^12]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^16]: Abrogés par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
-[^17]: Introduit par le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^19]: Abrogé par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
-[^20]: RS 412.101.241
+[^13]: Le plan de formation du 1er juin 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^16]: RS 412.101.241
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
 [^21]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^22]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
 [^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^25]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
-[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^28]: [RO 1996 1651, 2000 1157, 2008 5949 ch. II. RO 2009 6137 ch. II 1]
+[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^27]: Abrogé par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
+[^28]: Introduit par le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
 [^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^30]: FF 1998 3202
-[^31]: FF 1998 3202
-[^32]: Introduit par le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^31]: Abrogé par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
+[^32]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^33]: RS 412.101.241
+[^34]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^35]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
+[^36]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^37]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^38]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^39]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
+[^40]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^41]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^42]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^43]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^44]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^45]: FF 1998 3202
+[^46]: FF 1998 3202
+[^47]: Introduit par le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^48]: Introduit par le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
