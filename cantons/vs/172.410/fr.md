@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/2834/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/2836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance<br>concernant le traitement des employés de l'Etat du Valais \*
 
-du 10.07.1997 (état 01.01.2021)
+du 10.07.1997 (état 01.07.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -583,6 +583,22 @@ ordonne:
 
 <sup>2</sup> … \*
 
+###### Art. 37b \* Congé pour la prise en charge d'un enfant gravement atteint dans sa santé en raison d'une maladie ou d'un accident
+
+<sup>1</sup> Si l'employé a droit à une allocation de prise en charge au sens des articles 16n à 16s LAPG parce que son enfant est gravement atteint dans sa santé en raison d'une maladie ou d'un accident, il a droit à un congé de prise en charge de quatorze semaines au plus.
+
+<sup>2</sup> Le congé de prise en charge doit être pris dans un délai-cadre de 18 mois. Le délai-cadre commence à courir le jour pour lequel la première indemnité journalière est versée.
+
+<sup>3</sup> Si les deux parents travaillent, chacun a droit à un congé de prise en charge de sept semaines au plus. Ils peuvent convenir de se partager le congé de manière différente.
+
+<sup>4</sup> Le congé peut être pris en une fois ou sous la forme de journées en tenant compte dans la mesure du possible de l'organisation de l'entité.
+
+<sup>5</sup> L'indemnité de la caisse de compensation appartient à l'employeur qui poursuit le versement du traitement dans sa totalité.
+
+<sup>6</sup> Si la caisse de compensation décide que le collaborateur ne remplit pas les conditions de l'octroi d'une allocation de prise en charge au sens des articles 16n à 16s LAPG, le congé qu'il aurait pris est considéré comme un congé non payé, voire comme une compensation de ses soldes horaires, la prise de vacances et/ou de congés fidélité.
+
+<sup>7</sup> Les articles 16n à 16s LAPG s'appliquent.
+
 ###### Art. 37c \* Enterrement d'un collègue de service ou d'un membre de la famille proche d'un collègue de service
 
 <sup>1</sup> Lors de l’enterrement d'un collègue de service ou d'un membre de la famille proche de ce dernier, le chef de service est responsable de désigner les employés qui s'y rendront. Dans ce cas, la durée effective de l'enterrement ainsi que le temps de déplacement peuvent être comptabilisés quelle que soit l'heure de l'ensevelissement, jusqu'à concurrence de la durée ordinaire d'une journée de travail (8h24).
@@ -1003,6 +1019,7 @@ RCV RO/AGS 1997 f 166 | d 166
 | 23.12.2020 | 01.01.2021 | Art. 37a | titre modifié | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 37a al. 1 | modifié | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 37a al. 2 | abrogé | RO/AGS 2020-129 |
+| 23.12.2020 | 01.07.2021 | Art. 37b | introduit | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 37c | introduit | RO/AGS 2020-129 |
 
 # Tableau des modifications par disposition
@@ -1230,6 +1247,7 @@ RCV RO/AGS 1997 f 166 | d 166
 | Art. 37a al. 1 | 23.12.2020 | 01.01.2021 | modifié | RO/AGS 2020-129 |
 | Art. 37a al. 2 | 22.06.2011 | 01.07.2011 | modifié | BO/Abl. 26/2011 |
 | Art. 37a al. 2 | 23.12.2020 | 01.01.2021 | abrogé | RO/AGS 2020-129 |
+| Art. 37b | 23.12.2020 | 01.07.2021 | introduit | RO/AGS 2020-129 |
 | Art. 37c | 23.12.2020 | 01.01.2021 | introduit | RO/AGS 2020-129 |
 | Art. 38 al. 1 | 27.09.2000 | 13.10.2000 | modifié | BO/Abl. 41/2000 |
 | Art. 38 al. 1 | 22.06.2011 | 01.07.2011 | modifié | BO/Abl. 26/2011 |

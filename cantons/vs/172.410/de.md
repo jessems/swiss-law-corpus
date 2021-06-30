@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/2834/show_as_json"
+version: "2021-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.410/versions/2836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Besoldung der Angestellten des Staates Wallis \*
 
-vom 10.07.1997 (Stand 01.01.2021)
+vom 10.07.1997 (Stand 01.07.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -583,6 +583,22 @@ verordnet:
 
 <sup>2</sup> … \*
 
+###### Art. 37b \* Urlaub für die Betreuung eines Kindes, das aufgrund einer Krankheit oder eines Unfalls schwer beeinträchtigt ist
+
+<sup>1</sup> Hat der Arbeitnehmer Anspruch auf eine Betreuungsentschädigung im Sinne von Artikel 16n bis 16s EOG, weil sein Kind wegen Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat er Anspruch auf einen Betreuungsurlaub von höchstens vierzehn Wochen.
+
+<sup>2</sup> Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld bezahlt wird.
+
+<sup>3</sup> Wenn beide Elternteile arbeiten, hat jeder Anspruch auf einen Betreuungsurlaub von bis zu sieben Wochen. Sie können vereinbaren, den Urlaub auf andere Weise zu teilen.
+
+<sup>4</sup> Der Urlaub kann auf einmal oder tageweise bezogen werden, wobei die Organisation der Einheit zu berücksichtigen ist.
+
+<sup>5</sup> Die Entschädigung der Ausgleichskasse gehört dem Arbeitgeber, welcher weiterhin den vollen Lohn auszahlt.
+
+<sup>6</sup> Stellt die Ausgleichskasse fest, dass der Arbeitnehmer die Voraussetzungen für die Gewährung von Betreuungsgeld im Sinne der Artikel 16n bis 16s EOG nicht erfüllt, so gilt der Urlaub, den er genommen hätte, als unbezahlter Urlaub oder als Kompensation von seinem Stundenguthaben, Ferienbezug und/oder Treueurlaub.
+
+<sup>7</sup> Es gelten die Artikel 16n bis 16s EOG.
+
 ###### Art. 37c \* Beerdigung eines Mitarbeiters oder eines engen Familienmitglieds eines Mitarbeiters
 
 <sup>1</sup> Bei der Beerdigung eines Mitarbeiters oder eines engen Familienangehörigen eines Mitarbeiters entscheidet der Dienstchef welche Mitarbeiter teilnehmen dürfen. In diesem Fall können die tatsächliche Dauer der Beerdigung und die Reisezeit unabhängig vom Zeitpunkt der Abdankungsfeier verbucht werden, höchstens jedoch bis zur normalen Arbeitszeit (8 Std. 24 Min.).
@@ -1003,6 +1019,7 @@ CSW RO/AGS 1997 f 166 | d 166
 | 23.12.2020 | 01.01.2021 | Art. 37a | Titel geändert | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 37a Abs. 1 | geändert | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 37a Abs. 2 | aufgehoben | RO/AGS 2020-129 |
+| 23.12.2020 | 01.07.2021 | Art. 37b | eingefügt | RO/AGS 2020-129 |
 | 23.12.2020 | 01.01.2021 | Art. 37c | eingefügt | RO/AGS 2020-129 |
 
 # Änderungstabelle - Nach Artikel
@@ -1230,6 +1247,7 @@ CSW RO/AGS 1997 f 166 | d 166
 | Art. 37a Abs. 1 | 23.12.2020 | 01.01.2021 | geändert | RO/AGS 2020-129 |
 | Art. 37a Abs. 2 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
 | Art. 37a Abs. 2 | 23.12.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-129 |
+| Art. 37b | 23.12.2020 | 01.07.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 37c | 23.12.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-129 |
 | Art. 38 Abs. 1 | 27.09.2000 | 13.10.2000 | geändert | BO/Abl. 41/2000 |
 | Art. 38 Abs. 1 | 22.06.2011 | 01.07.2011 | geändert | BO/Abl. 26/2011 |
