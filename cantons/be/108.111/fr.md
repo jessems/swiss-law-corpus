@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.111"
 title: "Verordnung über die Archivierung"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/132496/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/242217/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23600"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur l'archivage (OArch)
-du 04.11.2009 (état au 01.01.2017)
+du 04.11.2009 (état au 01.07.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 9, alinéa 2, 11, 15, alinéa 2 et 27 de la loi du 31 mars 2009 sur
@@ -41,16 +41,13 @@ elles accomplissent des tâches de droit public à elles confiées;
 c
 les tâches des Archives de l’Etat et la communication de leurs fonds.
 2
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques règle par voie d’ordonnance la gestion des archives
-a
+La Direction de l’intérieur et de la justice règle par voie d’ordonnance la gestion des archives *
+a * de l’administration décentralisée de la Direction de l’intérieur et de la justice,
 b
-
-1)
-
-de l’administration décentralisée de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques,
 des communes, de leurs établissements et des collectivités soumises à la
 loi du 16 mars 1998 sur les communes (LCo)2).
+
+1)
 
 RSB 108.1
 RSB 170.11
@@ -353,12 +350,12 @@ Elles n’effectuent des recherches approfondies que sur mandat de la Chanceller
 Art. 19
 Archivage des documents électroniques
 1
-Les Archives de l’Etat gèrent un centre pour la conservation définitive de do cuments électroniques. Elles sont conseillées par l’Office d’informatique et d’organisation.
+Les Archives de l’Etat gèrent un centre pour la conservation définitive de documents électroniques. Elles sont conseillées par l’Office d’informatique et d’organisation.
 Art. 20
 Surveillance spécialisée
 1
 Les Archives de l’Etat surveillent la section historique des archives communales et les archives de l’administration cantonale décentralisée de la Direction
-de la justice, des affaires communales et des affaires ecclésiastiques en collaboration avec cette Direction.
+de l’intérieur et de la justice en collaboration avec cette Direction. *
 2
 
 Elles sont l’organe cantonal spécialisé dans le domaine de la surveillance des
@@ -366,7 +363,7 @@ archives communales.
 Art. 21
 Registre des armoiries *
 1
-Les Archives de l’Etat tiennent le registre des armoiries du canton et le re gistre des armoiries des communes. *
+Les Archives de l’Etat tiennent le registre des armoiries du canton et le registre des armoiries des communes. *
 
 5 Communication des fonds des Archives de l’Etat
 Art. 22
@@ -378,18 +375,18 @@ dans la salle de lecture des Archives.
 
 Les Archives de l’Etat peuvent fournir des copies à la place des originaux
 lorsque la protection des archives l’exige.
+3
+
+Les demandes de consultation de documents contenant des données personnelles conformément à l’article 20 LArch sont présentées par écrit accompagnées d’une justification.
 
 108.111
 
 8
 
-3
-
-Les demandes de consultation de documents contenant des données personnelles conformément à l’article 20 LArch sont présentées par écrit accompagnées d’une justification.
 Art. 23
 Consultation sur Internet
 1
-Les Archives de l’Etat peuvent mettre des instruments de recherche électro niques et des photos à disposition sur Internet dans la mesure où ceux-ci sont
+Les Archives de l’Etat peuvent mettre des instruments de recherche électroniques et des photos à disposition sur Internet dans la mesure où ceux-ci sont
 accessibles au public au sens des articles 16 à 18 LArch.
 2
 
@@ -399,7 +396,7 @@ Art. 24
 Restriction à la communication pour des raisons conservatoires
 1
 Les Archives de l’Etat peuvent restreindre ou refuser la consultation de certaines catégories d’archives ou de certains documents lorsque, en raison de
-leur âge et de leur état, les archives concernées ne peuvent pas être présen tées ou ne le peuvent qu’avec des mesures de protection particulières.
+leur âge et de leur état, les archives concernées ne peuvent pas être présentées ou ne le peuvent qu’avec des mesures de protection particulières.
 Art. 25
 
 Restriction à la communication pour cause de travail disproportionné
@@ -416,13 +413,17 @@ Communication de données extraites de registres paroissiaux
 1
 Les Archives de l’Etat sont habilitées à communiquer des données extraites
 de registres paroissiaux à des personnes privées (art. 11 de la loi du 19 février
-1986 sur la protection des données [LCPD]1)). Celles-ci peuvent également acquérir des copies de ces registres.
+1986 sur la protection des données [LCPD]3)). Celles-ci peuvent également acquérir des copies de ces registres.
 Art. 27
 Prêt
 1
 Les Archives de l’Etat peuvent prêter des archives aux autorités de l’administration cantonale.
+2
 
-1)
+A des fins de recherche scientifique, elles peuvent aussi prêter des archives à
+d’autres Archives, dans la mesure où celles-ci offrent la garantie d’un traitement approprié de ces documents.
+
+3)
 
 RSB 152.04
 
@@ -430,10 +431,6 @@ RSB 152.04
 
 108.111
 
-2
-
-A des fins de recherche scientifique, elles peuvent aussi prêter des archives à
-d’autres Archives, dans la mesure où celles-ci offrent la garantie d’un traitement approprié de ces documents.
 3
 
 Des archives peuvent sur demande être prêtées à l’extérieur afin d’être exposées
@@ -474,11 +471,6 @@ Règlement d’utilisation
 1
 Les Archives de l’Etat fixent les détails de la communication de leurs fonds
 dans un règlement d’utilisation.
-
-108.111
-
-10
-
 Art. 31
 Exclusion
 1
@@ -486,6 +478,10 @@ Les utilisateurs et les utilisatrices qui contreviennent gravement ou de façon
 répétée au règlement d’utilisation ou aux directives du personnel des Archives
 de l’Etat peuvent se voir interdire la consultation des archives par l’archiviste
 cantonal ou l’archiviste cantonale.
+
+108.111
+
+10
 
 6. Dispositions transitoires et dispositions finales
 Art. 32
@@ -503,8 +499,8 @@ Les actes législatifs suivants sont modifiés:
 2.
 
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
-Chancellerie d’Etat (Ordonnance d’organisation CHA, OO CHA)1):
-Ordonnance du 16 décembre 1998 sur les communes (OCo)2):
+Chancellerie d’Etat (Ordonnance d’organisation CHA, OO CHA)4):
+Ordonnance du 16 décembre 1998 sur les communes (OCo)5):
 
 Art. 34
 Abrogation d’actes législatifs
@@ -525,8 +521,8 @@ La présente ordonnance entre en vigueur le 1er janvier 2010.
 
 Berne, le 4 novembre 2009
 
-1)
-2)
+4)
+5)
 
 RSB 152.211
 RSB 170.111
@@ -545,12 +541,18 @@ Décision
 19.02.2014
 09.11.2016
 09.11.2016
+07.04.2021
+07.04.2021
+07.04.2021
 
 Entrée en vigueur
 01.01.2010
 01.06.2014
 01.01.2017
 01.01.2017
+01.07.2021
+01.07.2021
+01.07.2021
 
 Elément
 
@@ -562,16 +564,25 @@ Texte législatif
 Art. 11 al. 1
 Art. 21
 Art. 21 al. 1
+Art. 1 al. 2
+Art. 1 al. 2, a
+Art. 20 al. 1
 
 première version
 abrogé
 titre modifié
+modifié
+modifié
+modifié
 modifié
 
 09-137
 14-28
 16-074
 16-074
+21-033
+21-033
+21-033
 
 108.111
 
@@ -583,18 +594,27 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 2
+Art. 1 al. 2, a
 Art. 11 al. 1
+Art. 20 al. 1
 Art. 21
 Art. 21 al. 1
 
 04.11.2009
+07.04.2021
+07.04.2021
 19.02.2014
+07.04.2021
 09.11.2016
 09.11.2016
 
 Entrée en vigueur
 01.01.2010
+01.07.2021
+01.07.2021
 01.06.2014
+01.07.2021
 01.01.2017
 01.01.2017
 
@@ -603,11 +623,17 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
 abrogé
+modifié
 titre modifié
 modifié
 
 09-137
+21-033
+21-033
 14-28
+21-033
 16-074
 16-074
