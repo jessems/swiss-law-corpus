@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/193062/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Arbeitszeit
 (Arbeitszeitverordnung)
-Vom 4. Oktober 2011 (Stand 1. Januar 2021)
+Vom 4. Oktober 2011 (Stand 1. Juli 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 30 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19941),
@@ -292,7 +292,8 @@ einen Zwölftel bis auf maximal die Hälfte des Anspruchs. *
 Folgende Arbeitsausfälle haben keine Kürzung der Ferien zur Folge: *
 a) obligatorische Dienstleistungen und Beförderungsdienste;
 b) Mutterschaftsurlaub;
-c) Vaterschaftsurlaub.
+c) * Vaterschaftsurlaub;
+d) * Betreuungsurlaub.
 § 21
 Bezug
 1
@@ -357,6 +358,42 @@ Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des
 Kindes bezogen werden.
 3
 Er kann wochen- oder tageweise bezogen werden.
+§ 24b *
+
+Urlaub für die Betreuung eines gesundheitlich schwer
+beeinträchtigten Kindes
+1
+Hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine Betreuungsentschädigung nach den Art. 16n–16s EOG1), weil ihr oder sein Kind wegen
+Krankheit oder Unfall gesundheitlich schwer beeinträchtigt ist, so hat sie
+oder er Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 14
+Wochen.
+2
+Der Betreuungsurlaub ist innerhalb einer Rahmenfrist von 18 Monaten zu
+beziehen. Die Rahmenfrist beginnt mit dem Tag, für den das erste Taggeld
+bezogen wird.
+3
+Haben beide Eltern Anspruch auf die Betreuungsentschädigung, so hat jeder Elternteil Anspruch auf einen Betreuungsurlaub von höchstens sieben
+Wochen. Sie können eine abweichende Aufteilung des Urlaubs wählen.
+4
+Der Urlaub kann am Stück oder tageweise bezogen werden.
+5
+Die vorgesetzte Stelle ist über die Modalitäten des Urlaubsbezugs sowie
+über Änderungen unverzüglich zu informieren.
+6
+Nach Ablauf der Probezeit darf der Kanton das Arbeitsverhältnis nicht
+kündigen, solange der Anspruch auf Betreuungsurlaub besteht, längstens
+aber während sechs Monaten ab dem Tag, an dem die Rahmenfrist zu laufen
+beginnt. Die Kündigung, die während dieser Sperrfrist erklärt wird, ist nichtig; ist dagegen die Kündigung vor Beginn einer solchen Frist erfolgt, aber
+die Kündigungsfrist bis dahin noch nicht abgelaufen, so wird deren Ablauf
+unterbrochen und erst nach Beendigung der Sperrfrist fortgesetzt.
+
+1)
+
+SR 834.1
+
+9
+
+154.214
 § 25
 Bewilligung von Urlaub
 1
@@ -382,10 +419,6 @@ Der Regierungsrat kann für Einzelpersonen oder Personengruppen Ausnahmen bewill
 3
 Wird nach festen Arbeitszeiten gearbeitet, kann mit Zustimmung der Direktion auf eine zusätzliche Arbeitszeiterfassung verzichtet werden. Besonderheiten wie Überstundenarbeit, bezahlte Absenzen (Ferien, Krankheit,
 Unfall, Weiterbildung usw.) und dergleichen sind jedoch aufzeichnungspflichtig.
-
-9
-
-154.214
 § 27
 Leistungserfassung
 1
@@ -394,6 +427,10 @@ Arbeitszeit einzelnen Leistungen bzw. Kostenträgern (Produkte, Projekte,
 Dienstleistungen u.ä.) zugeordnet.
 2
 Die Erfassung der Leistungen erfolgt nach den Richtlinien der Finanzdirektion und den Vorgaben der Amtsleitung.
+
+10
+
+154.214
 § 28
 Verantwortlichkeiten
 1
@@ -409,9 +446,6 @@ auswerten und stichprobenweise Kontrollen bezüglich der Einhaltung der
 Arbeitszeitbestimmungen durchführen.
 
 9. … *
-
-10
-
 § 29 *
 
 …
@@ -424,96 +458,11 @@ Arbeitszeitbestimmungen durchführen.
 
 …
 
-154.214
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-04.10.2011
-26.08.2014
-15.12.2020
-15.12.2020
-15.12.2020
-
-Inkrafttreten
-01.01.2012
-01.01.2015
-01.01.2021
-01.01.2021
-01.01.2021
-
-15.12.2020
-15.12.2020
-15.12.2020
-15.12.2020
-15.12.2020
-15.12.2020
-
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-01.01.2021
-
-Element
-Erlass
-§ 3 Abs. 3
-§ 20 Abs. 4
-§ 20 Abs. 5
-§ 24 Abs. 1,
-g)
-§ 24a
-§ 25 Abs. 1
-Titel 9.
-§ 29
-§ 30
-§ 31
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-aufgehoben
-
-GS Fundstelle
-GS 31, 301
-GS 2014/047
-GS 2020/088
-GS 2020/088
-GS 2020/088
-
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-GS 2020/088
-GS 2020/088
-GS 2020/088
-GS 2020/088
-GS 2020/088
-GS 2020/088
-
 11
 
 154.214
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-§ 3 Abs. 3
-§ 20 Abs. 4
-§ 20 Abs. 5
-§ 24 Abs. 1, g)
-§ 24a
-§ 25 Abs. 1
-Titel 9.
-§ 29
-§ 30
-§ 31
+Änderungstabelle - Nach Beschluss
 
 12
 
@@ -523,6 +472,123 @@ Beschluss
 15.12.2020
 15.12.2020
 15.12.2020
+
+Inkrafttreten
+01.01.2012
+01.01.2015
+01.01.2021
+01.01.2021
+01.07.2021
+
+15.12.2020
+
+01.07.2021
+
+15.12.2020
+
+01.01.2021
+
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+
+01.01.2021
+01.07.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Erlass
+§ 3 Abs. 3
+§ 20 Abs. 4
+§ 20 Abs. 5
+§ 20 Abs. 5,
+c)
+§ 20 Abs. 5,
+d)
+§ 24 Abs. 1,
+g)
+§ 24a
+§ 24b
+§ 25 Abs. 1
+Titel 9.
+§ 29
+§ 30
+§ 31
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+GS 31, 301
+GS 2014/047
+GS 2020/088
+GS 2020/088
+GS 2021/032
+
+eingefügt
+
+GS 2021/032
+
+aufgehoben
+
+GS 2020/088
+
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+
+154.214
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+§ 3 Abs. 3
+§ 20 Abs. 4
+§ 20 Abs. 5
+§ 20 Abs. 5, c)
+§ 20 Abs. 5, d)
+§ 24 Abs. 1, g)
+§ 24a
+§ 24b
+§ 25 Abs. 1
+Titel 9.
+§ 29
+§ 30
+§ 31
+
+Beschluss
+04.10.2011
+26.08.2014
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 15.12.2020
 15.12.2020
 15.12.2020
@@ -535,8 +601,11 @@ Inkrafttreten
 01.01.2015
 01.01.2021
 01.01.2021
+01.07.2021
+01.07.2021
 01.01.2021
 01.01.2021
+01.07.2021
 01.01.2021
 01.01.2021
 01.01.2021
@@ -548,7 +617,10 @@ Erstfassung
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
 aufgehoben
+eingefügt
 eingefügt
 geändert
 aufgehoben
@@ -561,6 +633,8 @@ GS 31, 301
 GS 2014/047
 GS 2020/088
 GS 2020/088
+GS 2021/032
+GS 2021/032
 GS 2020/088
 GS 2020/088
 GS 2020/088
@@ -568,3 +642,6 @@ GS 2020/088
 GS 2020/088
 GS 2020/088
 GS 2020/088
+GS 2020/088
+
+13
