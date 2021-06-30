@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.11"
 title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191695/de"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 866.1.11
 Reglement über die Beschäftigung und den Arbeitsmarkt
 (BAMR)
-vom 02.07.2012 (Fassung in Kraft getreten am 01.11.2020)
+vom 02.07.2012 (Fassung in Kraft getreten am 01.07.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 6. Oktober 2010 über die Beschäftigung und den
@@ -212,21 +212,8 @@ ein.
 
 Art. 13
 
-Anmeldung der Stellensuchenden (Art. 32 BAMG) durch die
-Gemeinden
-1
-Gemeinden mit einer Bevölkerung von mehr als 5000 Einwohnerinnen und
-Einwohnern und die Bezirkshauptorte des Kantons können die Befugnis für
-die Anmeldung der stellensuchenden Personen behalten. Sie setzen das Amt
-darüber in Kenntnis.
-2
-Das Gemeindearbeitsamt füllt gemeinsam mit der stellensuchenden Person
-die Formulare aus, die benötigt werden, um sich arbeitslos zu melden. Es ist
-zuständig für die Überprüfung des Wohnsitzes und meldet dem zuständigen
-RAV alle Änderungen.
-3
-Für alle weiteren Informationen zur Arbeitslosensituation der stellensuchenden Person übergibt das Gemeindearbeitsamt ihr die Adresse des zuständigen
-RAV und die Adressen der Arbeitslosenkassen im Kanton.
+…
+
 Art. 14
 Abmeldeverfahren (Art. 32 BAMG)
 1
@@ -234,13 +221,6 @@ Die RAV sind für die Abmeldung der stellensuchenden Personen zuständig.
 2
 Die stellensuchende Person oder die für die Sozialhilfe zuständige Behörde
 kann für die Abmeldung eine begründete Verfügung im Sinne des Verfahrensrechts verlangen.
-
-5
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
 2.3
 
 Ausführung des ArG
@@ -259,7 +239,12 @@ Verfahren zum Jugendarbeitsschutz (Art. 50 BAMG)
 Meldungen und Gesuche für Bewilligungen oder Ausnahmen nach der Bundesgesetzgebung über den Jugendarbeitsschutz müssen beim Arbeitsinspektorat eingereicht werden, das anschliessend eine Verfügung erlässt.
 2
 Gesuche für Bewilligungen oder Ausnahmen müssen in der Regel eine Woche vor Beginn der Arbeiten eingereicht werden.
-3
+5
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Das Arbeitsinspektorat übergibt der BAMK eine jährliche Statistik über die
 Verfügungen, die gemäss Absatz 1 erlassen wurden.
 4
@@ -272,18 +257,14 @@ Arbeitnehmende gemäss Artikel 4 der eidgenössischen Jugendarbeitsschutzverordn
 6
 Fehlen begleitende Massnahme nach Absatz 5, so gibt das Arbeitsinspektorat eine negative Stellungnahme zum Gesuch um eine Bildungsbewilligung
 ab.
+3
+
 Art. 17
 Zwangsmassnahmen der Verwaltungsbehörde (Art. 53 BAMG)
 1
 Besteht ein Verdacht auf Verstoss gegen die Bundesgesetzgebung und weigert sich der Betrieb, bei der Feststellung des Sachverhalts mitzuwirken, so
 kann das Arbeitsinspektorat das Verbot, Räume und Einrichtungen zu benutzen, die Beschlagnahme von Substanzen und Gegenständen und die umgehende Schliessung des Betriebs anordnen.
-
-6
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
+2
 In seiner Verfügung weist das Arbeitsinspektorat den fehlbaren Betrieb darauf hin, dass beim Wegfallen der Gründe, die zur Verhängung der Massnahme geführt haben, die Zwangsmassnahme aufgehoben werden kann. Die
 Aufhebung der Zwangsmassnahme wird ebenfalls vom Arbeitsinspektorat
 verfügt.
@@ -297,7 +278,12 @@ Verfügungen, die gemäss Absatz 1 erlassen wurden.
 Die Behörden, die namentlich für die Kantons- oder Gemeindepolizei, die
 Baupolizei, die Feuer- und Sanitätspolizei zuständig sind, können bei der
 Ausführung von Zwangsmassnahmen beigezogen werden.
-2
+
+6
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
 
 2.4
 
@@ -322,13 +308,6 @@ Entschädigung des beauftragten Kontrollorgans.
 2
 Der Leistungsauftrag regelt ausserdem den Inhalt der Kontrollberichte, die
 die Ergebnisse der nach Bundesrecht ausgeführten Kontrollen enthalten.
-
-7
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
 Art. 20
 Zwangsmassnahmen der Verwaltungsbehörde (Art. 69 BAMG)
 1
@@ -349,7 +328,13 @@ im Kanton Freiburg.
 3
 Die Einstellung des Betriebs wird auf den schriftlichen und begründeten
 Antrag der mit der Kontrolle beauftragten Personen hin angeordnet.
-4
+
+7
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Erachtet das Amt die Bedingungen als erfüllt, so erlässt es umgehend eine
 Verfügung zur Einstellung des Betriebs.
 5
@@ -368,12 +353,7 @@ Baupolizei, die Feuer- und Sanitätspolizei zuständig sind, können bei der
 Ausführung von Zwangsmassnahmen beigezogen werden. Die für die
 Kontrolle zuständigen Personen müssen sicherstellen, dass die Verfügung
 umgesetzt wird.
-
-8
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
+4
 
 2.6
 
@@ -397,9 +377,18 @@ die Leistungen der Arbeitslosenversicherung, einer anderen Sozialversicherung od
 c) die Scheinselbständigkeit;
 d) die Beschäftigung von ausländischen Arbeitnehmenden in Verletzung
 von Bestimmungen des Ausländerrechts;
-e) die Beschäftigung von Arbeitnehmenden, die der Quellensteuer unterstehen, aber nicht bei den Steuerbehörden gemeldet sind;
+8
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
+e)
 f)
+
+die Beschäftigung von Arbeitnehmenden, die der Quellensteuer unterstehen, aber nicht bei den Steuerbehörden gemeldet sind;
 die Ausführung von Arbeiten durch Arbeitnehmende oder Selbständigerwerbende, die ihren Lohn oder ihr Einkommen nicht oder nur teilweise deklarieren.
+
 Art. 21b Organisation
 1
 Das Amt ist das kantonale Kontroll- und Sanktionsorgan. Es ist für die korrekte Umsetzung der kantonalen Strategie zur Bekämpfung der Schwarzarbeit verantwortlich.
@@ -410,19 +399,9 @@ Ermittlungen durch;
 b) erstellt Kontroll- und Ermittlungsberichte und übermittelt diese den zuständigen Behörden;
 c) ordnet die vorsorglichen Massnahmen nach Artikel 77 Abs. 1 BAMG
 an;
-
-9
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
-d)
-
-übermittelt der Staatsanwaltschaft im Rahmen der Anwendung des
+d) übermittelt der Staatsanwaltschaft im Rahmen der Anwendung des
 BGSA die Unterlagen zu Verstössen, die von Amtes wegen verfolgt
 werden.
-
 Art. 21c Koordination (Art. 72 BAMG)
 1
 Die Direktion bezeichnet eine Beauftragte oder einen Beauftragten für die
@@ -442,9 +421,16 @@ Die Übermittlung der Informationen an die Strafbehörden wird in der Strafproze
 3
 Die Aufbewahrung und die Vernichtung des gesammelten Materials werden
 in der Bundesgesetzgebung geregelt.
-4
+9
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Das Amt darf die Daten, die es bei der Erfüllung seiner Aufgaben beschafft
 hat, zu den Bedingungen gemäss Gesetz über den Datenschutz für eine Wiederverwendung zu Zwecken der Bekämpfung der Schwarzarbeit aufbewahren.
+4
+
 Art. 22
 Leistungsauftrag (Art. 75 BAMG)
 1
@@ -453,13 +439,6 @@ Entschädigung des beauftragten Kontrollorgans.
 2
 Der Leistungsauftrag regelt ausserdem den Inhalt der Kontrollprotokolle,
 welche die Ergebnisse der nach Bundesrecht ausgeführten Kontrollen enthalten, und legt die Regeln für die Untersuchung der Dossiers fest.
-
-10
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
 Art. 23
 Zwangsmassnahmen der Verwaltungsbehörde (Art. 77 BAMG)
 1
@@ -483,7 +462,13 @@ oder mindestens die Hälfte des angestellten Personals keine Aufenthalts- oder A
 c) wenn Arbeitnehmende am Arbeitsort untergebracht sind;
 d) wenn die Sicherheit der Arbeitnehmenden nicht gewährleistet ist;
 e) auf Verlangen der zuständigen Oberamtfrau oder des zuständigen Oberamtmanns.
-3
+
+10
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Die Zwangsmassnahmen nach Artikel 77 Abs. 1 BAMG können direkt von
 den Inspektorinnen oder Inspektoren der Arbeitsmarktüberwachung und von
 den Inspektorinnen oder Inspektoren von beauftragten Dritten vorsorglich
@@ -495,18 +480,12 @@ Erachtet das Amt die Voraussetzungen nach Absatz 1 und 2 als erfüllt, so
 erlässt es umgehend eine Verfügung nach Artikel 77 BAMG. In seiner Verfügung weist das Amt den fehlbaren Betrieb darauf hin, dass beim Wegfallen
 der Gründe, die der Verfügung zugrunde liegen, die Zwangsmassnahme aufgehoben werden kann. Die Aufhebung der Betriebseinstellung wird ebenfalls
 vom Amt verfügt.
-
-11
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
+5
 Das Amt informiert die BAMK, die für die Kontrollen zuständigen Personen, die zuständige paritätische Kommission und gegebenenfalls die Auftraggeberin oder den Auftraggeber und die Bauherrschaft über seine Verfügungen.
 6
 Eine allfällige Beschwerde gegen eine Massnahme oder eine Verfügung im
 Sinne der Absätze 1–5 hat keine aufschiebende Wirkung.
-5
+3
 
 Art. 23a Ausbildung
 1
@@ -522,6 +501,13 @@ Unternehmen zu. Das Amt kann jederzeit die Ausbildungsbestätigung der Inspektor
 Im Hinblick auf einen ordnungsgemässen und koordinierten Vollzug der
 Massnahmen zur Bekämpfung der Schwarzarbeit lädt das Amt das Personal
 der beauftragten Dritten zu einer administrativen Schulung mit den Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung ein.
+
+11
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Art. 23b Legitimation und Vereidigung (Art. 74c, 74f und 75a BAMG)
 1
 Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung werden
@@ -532,13 +518,6 @@ Die Inspektorinnen und Inspektoren, die beim Inkrafttreten dieses Reglements ber
 3
 Die Inspektorinnen und Inspektoren der beauftragten Dritten werden nach
 der Validierung ihrer Ausbildung gemäss Artikel 23a Abs. 3 ebenfalls vereidigt. Der Legitimationsausweis wird ihnen bei der Vereidigung übergeben.
-
-12
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
 Art. 23c Ermittlungen und Observationen (Art. 74e BAMG)
 1
 Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung können
@@ -565,24 +544,26 @@ von der Staatsanwaltschaft genehmigt werden.
 Die Arbeitsmarktüberwachung, oder, falls eine Untersuchung eröffnet wurde, die Staatsanwaltschaft, teilt der Person, die observiert wurde, spätestens
 beim Abschluss der Ermittlung die Gründe für die Observation, ihre Art und
 Dauer mit.
-5
+
+12
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Diese Mitteilung wird verschoben oder es wird darauf verzichtet, wenn eine
 der folgenden Bedingungen erfüllt ist:
 a) Überwiegende öffentliche oder private Interessen müssen unbedingt geschützt werden.
 b) Die beschafften Informationen werden nicht als Beweise verwendet. In
 diesem Fall werden die beschafften Daten innerhalb von drei Monaten
 nach der Observation vernichtet.
+5
+
 Art. 23d Einvernahmen (Art. 74e BAMG)
 1
 Im Anschluss an eine Kontrolle am Arbeitsplatz oder an eine Vorermittlung
 kann die Arbeitsmarktüberwachung jede der Schwarzarbeit verdächtigte Person sowie Auskunftspersonen zu einer Einvernahme vorladen.
-
-13
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
+2
 Bei der Einvernahme wird die Person, die der Schwarzarbeit oder der Beschäftigung von Schwarzarbeitenden verdächtigt wird, über den Straftatverdacht informiert. Sie wird über ihre Rechte informiert.
 3
 Nach ihrer Einvernahme unterzeichnet die einvernommene Person das Einvernahmeprotokoll und erhält eine Kopie davon.
@@ -590,8 +571,6 @@ Nach ihrer Einvernahme unterzeichnet die einvernommene Person das Einvernahmepro
 Die zu einer Einvernahme vorgeladene Person, die der Einvernahme unbegründet fernbleibt, kann wegen Verletzung der Mitwirkungspflicht nach Artikel 18 BGSA sanktioniert werden. Die Staatsanwaltschaft kann zudem die
 Vorführung der vorgeladenen Person anordnen, wenn ihr diese Massnahme
 vorher schriftlich angedroht wurde.
-2
-
 3
 
 Kantonale Massnahmen
@@ -613,7 +592,15 @@ b) im Sinne der Bundesgesetzgebung vermittlungsfähig sind;
 c) nur bedingt leistungsfähig oder beschränkt beschäftigungsfähig sind,
 sofern sie von einer besonderen Betreuungseinrichtung im Sinne von
 Artikel 86 BAMG betreut werden;
-d) in den sechs Monaten vor der Bewilligung der Massnahme nicht wegen
+13
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
+d)
+
+in den sechs Monaten vor der Bewilligung der Massnahme nicht wegen
 Ablehnung einer Stelle ihre Anspruchsberechtigung verloren haben;
 e) mindestens alle zwei Monate an einem Beratungsgespräch im RAV teilnehmen und persönlich intensiv nach einer Stelle suchen;
 f)
@@ -622,15 +609,7 @@ sie sich verpflichten, den Pflichten nach Buchstabe e dieser Bestimmung nachzuko
 g) das Schweizer Bürgerrecht besitzen oder über eine Niederlassungsbewilligung (C) oder eine Aufenthaltsbewilligung (B) verfügen, die in
 eine Niederlassungsbewilligung umgewandelt werden kann, sofern ihnen eine Arbeitsbewilligung in der Schweiz ausgestellt werden kann,
 oder
-14
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
-h)
-
-über einen Ausweis für vorläufig aufgenommene Ausländer (F) verfügen, der in eine Aufenthaltsbewilligung umgewandelt werden kann, sofern der Bund keiner Kostenerstattungspflicht im Sinne der Asylgesetzgebung mehr nachkommen muss und sofern ihnen eine Arbeitsbewilligung in der Schweiz ausgestellt werden kann;
+h) über einen Ausweis für vorläufig aufgenommene Ausländer (F) verfügen, der in eine Aufenthaltsbewilligung umgewandelt werden kann, sofern der Bund keiner Kostenerstattungspflicht im Sinne der Asylgesetzgebung mehr nachkommen muss und sofern ihnen eine Arbeitsbewilligung in der Schweiz ausgestellt werden kann;
 i)
 mindestens 18 Jahre alt sind und das Alter noch nicht erreicht haben,
 das zum Bezug einer AHV-Rente berechtigt;
@@ -657,19 +636,18 @@ Verfahren und Voraussetzungen für die Gewährung (Art. 81 und
 82 Abs. 2 BAMG)
 1
 Die stellensuchende Person richtet ein schriftliches Gesuch um eine kantonale Massnahme zur beruflichen Wiedereingliederung an das RAV.
-2
-Das RAV prüft als Erstes, ob die betroffene Person die Bedingungen für den
-Empfang von Leistungen im Sinne dieses Reglements erfüllt.
-3
-Danach prüft das RAV das Gesuch unter Berücksichtigung der vom Amt
-festgelegten Kontingente und der Priorität, die den Personen mit einem ausgewiesenen Bedarf nach einer derartigen Massnahme eingeräumt wird.
-
-15
+14
 
 866.1.11
 
 Beschäftigung und Arbeitsmarkt – R
 
+Das RAV prüft als Erstes, ob die betroffene Person die Bedingungen für den
+Empfang von Leistungen im Sinne dieses Reglements erfüllt.
+3
+Danach prüft das RAV das Gesuch unter Berücksichtigung der vom Amt
+festgelegten Kontingente und der Priorität, die den Personen mit einem ausgewiesenen Bedarf nach einer derartigen Massnahme eingeräumt wird.
+4
 Für die Gewährung der Massnahmen werden insbesondere folgende Kriterien geprüft: das berufliche Wiedereingliederungsziel, die Bildung und die
 Berufserfahrung der stellensuchenden Person, die Anzahl und die Qualität
 der Arbeitsbemühungen während der Rahmenfrist der Arbeitslosenversicherung, allfällige Einstellungsverfahren, die im Rahmen der Verwaltung des
@@ -682,7 +660,7 @@ nicht als vorrangig.
 Für Personen, die von der besonderen Betreuungseinrichtung im Sinne von
 Artikel 86 BAMG betreut werden, gelten die Voraussetzungen nach Absatz 4
 und 5 nicht als wesentlich.
-4
+2
 
 Art. 27
 Art und Dauer der Leistungen (Art. 84 BAMG)
@@ -694,6 +672,13 @@ Beschäftigungsprogramme im Sinne des BAMG werden anfänglich für
 höchstens drei Monate gewährt. Sofern das Eingliederungsziel dies rechtfertigt, können die Programme bis zur maximalen Dauer, die nach diesem Gesetz vorgesehen ist, verlängert werden.
 3
 Beschäftigungsprogramme, die verlängert werden, gelten als für die gesamte Dauer des Vertrags vereinbart, insbesondere in Bezug auf den Anschluss an die Sozialversicherungen.
+
+15
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Art. 28
 
 Besondere Betreuungseinrichtung für bestimmte Leistungsempfängerinnen und -empfänger (Art. 86 BAMG) – Arbeitsweise
@@ -702,17 +687,9 @@ Die RAV, die für die Sozialhilfe zuständigen Behörden und die übrigen zustä
 der stellensuchenden Person zukommen, die für ihre berufliche Eingliederung notwendig sind. Sie übermitteln namentlich folgende Informationen:
 Identifikationsdaten und Kontaktdaten, soziodemographische Daten, Angaben zu bisher ausgeführten Berufen und zur Bildung und Sozialdaten zur
 Arbeits- und Erwerbsfähigkeit.
-
-16
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
+2
 Die Betreuungseinrichtung kann von den zuständigen Behörden der Sozialhilfe den Abschluss eines Vertrags zur sozialen Eingliederung im Sinne des
 Sozialhilfegesetzes verlangen. Das im erwähnten Gesetz vorgesehene Verfahren bleibt vorbehalten.
-2
-
 Art. 29
 
 Besondere Betreuungseinrichtung für bestimmte Leistungsempfängerinnen und -empfänger (Art. 86 BAMG) – Massnahmenkatalog, Art der Massnahmen und Finanzierung
@@ -729,6 +706,13 @@ c) neue Massnahmen, welche die Betreuungseinrichtung je nach Bedarf
 vorschlägt, sofern diese im Vorfeld von der BAMK genehmigt wurden;
 die BAMK lässt dem Amt eine Empfehlung zur Frage zukommen, von
 wem diese Massnahmen finanziert werden sollen; eine gemeinsame Finanzierung der neuen Massnahmen bleibt vorbehalten.
+
+16
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Art. 30
 
 Besondere Einrichtung für Jugendliche – Kantonale Kommission
@@ -747,15 +731,7 @@ und von dieser ins anschliessende Berufsleben.
 3
 Sie erfüllt unter anderem die folgenden Aufgaben:
 a) sie formuliert Vorschläge für die Realisierung des kantonalen Aktionsplans;
-17
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
-b)
-
-sie formuliert Vorschläge zur Einführung von Regeln, die eine gesicherte Finanzierung und die Koordination der Massnahmen ermöglichen;
+b) sie formuliert Vorschläge zur Einführung von Regeln, die eine gesicherte Finanzierung und die Koordination der Massnahmen ermöglichen;
 c) sie sorgt für die Koordination der Umsetzung, der Entwicklung und der
 Bewertung der Massnahmen durch die zuständigen Partner;
 d) sie informiert die BAMK und den Staatsrat über ihre Tätigkeit.
@@ -775,6 +751,12 @@ sind. Die Beteiligung weiterer Personen an der Betreuung bleibt vorbehalten.
 Die Plattform Jugendliche informiert die kantonale Kommission für Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung regelmässig über
 die Entwicklung der Situation der Jugendlichen, die am Ende der obligatorischen Schulzeit oder in den folgenden Jahren noch keine Lösung für die
 berufliche Zukunft gefunden haben.
+17
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Art. 32
 
 …
@@ -793,16 +775,9 @@ Die Löhne in Programmen bei Unternehmen entsprechen den gesamtarbeitsvertraglic
 4
 Das Unternehmen, das Beschäftigungsprogramme organisiert, beteiligt sich
 zu 75 % am Lohn, der vom Amt festgelegt wird.
-18
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
+5
 Die Beteiligung des Unternehmens kann abhängig vom Profil der stellensuchenden Person und von der Schulung, die das Unternehmen bietet, gesenkt
 werden. Sie beträgt jedoch mindestens 40 % des Lohns, der vom Amt festgelegt wird.
-5
-
 Art. 33
 
 Berufliche Vorsorge der Leistungsempfängerinnen und -empfänger (Art. 91 BAMG)
@@ -820,8 +795,20 @@ Beiträge an die Prämien von Erwerbsausfallversicherungen werden Personen gewä
 a) Anspruch auf Entschädigungsleistungen der Arbeitslosenversicherung
 im Sinne des AVIG haben oder einen Lohn im Rahmen einer beruflichen Wiedereingliederungsmassnahme nach BAMG beziehen;
 b) im Kanton Freiburg wohnhaft sind;
-c) mit einer Erwerbsausfallversicherung einen Vertrag abgeschlossen haben, dessen versicherter Betrag mindestens 50 % des versicherten Verdiensts im Sinne des AVIG oder des im Rahmen einer beruflichen Wiedereingliederungsmassnahme nach BAMG bezahlten Lohns beträgt;
-d) die vom Staatsrat beim Vermögen festgelegten Bedingungen erfüllen.
+
+18
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
+c)
+
+d)
+
+mit einer Erwerbsausfallversicherung einen Vertrag abgeschlossen haben, dessen versicherter Betrag mindestens 50 % des versicherten Verdiensts im Sinne des AVIG oder des im Rahmen einer beruflichen Wiedereingliederungsmassnahme nach BAMG bezahlten Lohns beträgt;
+die vom Staatsrat beim Vermögen festgelegten Bedingungen erfüllen.
+
 Art. 35
 
 Beiträge an die Prämien von Erwerbsausfallversicherungen (Art.
@@ -836,15 +823,7 @@ Beiträge an die Prämien von Erwerbsausfallversicherungen (Art.
 Der Subventionsantrag muss auf dem entsprechenden Formular an die öffentliche Arbeitslosenkasse gerichtet werden. Folgende Dokumente müssen
 dem Gesuch beigelegt werden:
 a) ein Identitätsausweis der gesuchstellenden Person;
-19
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
-b)
-
-eine Wohnsitzbescheinigung der gesuchstellenden Person und jedes erwachsenen Familienmitglieds, das im gleichen Haushalt wohnt;
+b) eine Wohnsitzbescheinigung der gesuchstellenden Person und jedes erwachsenen Familienmitglieds, das im gleichen Haushalt wohnt;
 c) das Versicherungsangebot der Erwerbsausfallversicherung oder der
 Versicherungsvertrag;
 d) der Vertrag mit dem Amt im Rahmen der Massnahme zur beruflichen
@@ -866,6 +845,12 @@ Der Beitragsanspruch beginnt mit dem Monat, in dem das Gesuch gestellt
 wurde, sofern die Anspruchsbedingungen ab diesem Datum erfüllt sind.
 2
 Die Beiträge werden auf Vorweisen des Belegs über die Zahlung der Prämien für die Erwerbsausfallversicherung ausgezahlt.
+19
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Art. 38
 
 Beiträge an die Prämien von Erwerbsausfallversicherungen (Art.
@@ -886,13 +871,6 @@ Service Check – Arbeitsweise (Art. 95 und 96 Abs. 2 BAMG)
 Falls die Inkassotätigkeit und die Rückzahlung einer privaten, nicht gewinnorientierten Institution übertragen werden, führt das Amt eine öffentliche
 Ausschreibung für die Wahl der Institution durch. Es gilt die Gesetzgebung
 über das öffentliche Beschaffungswesen.
-
-20
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
 Art. 40
 
 Interinstitutionelle Zusammenarbeit – Finanzierung und Organisation (Art. 98–100 BAMG)
@@ -912,6 +890,13 @@ Gebühren und Kosten – Beträge (Art. 115 BAMG)
 Bei Erlass einer Verfügung ist die zuständige Behörde befugt, der betroffenen Person die Verfahrenskosten zu belasten. Diese umfassen:
 a) eine Gebühr von 50 bis 1000 Franken;
 b) die Auslagen, insbesondere die Honorare von Fachpersonen, die gezahlten Entschädigungen und die übrigen durch die Untersuchung verursachten Ausgaben.
+
+20
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 5 Schlussbestimmungen
 Art. 43
 Aufhebung bisherigen Rechts
@@ -929,29 +914,17 @@ des Bundesgesetzes vom 20. März 1981 über die Heimarbeit (SGF
 d) der Beschluss vom 22. Oktober 1880 betreffend Anwendung der verschiedenen Gesetze über die Heiligung der Sonn- und Festtage (SGF
 865.11);
 e) die Ausführungsverordnung vom 18. Dezember 2007 zur Bundesgesetzgebung gegen die Schwarzarbeit (SGF 866.0.22);
-
-21
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
 f)
-g)
-h)
-
-i)
-
 die Verordnung vom 2. Juni 2004 über die flankierenden Massnahmen
 zum freien Personenverkehr (SGF 866.0.31);
-das Reglement vom 6. Juli 1999 über die Beschäftigung und die
+g) das Reglement vom 6. Juli 1999 über die Beschäftigung und die
 Arbeitslosenhilfe (SGF 866.1.11);
-das Ausführungsreglement vom 23. Juni 1998 zum Dekret über die
+h) das Ausführungsreglement vom 23. Juni 1998 zum Dekret über die
 berufliche Eingliederung von Jugendlichen nach der Ausbildung (SGF
 866.1.41);
+i)
 das Ausführungsreglement vom 18. August 2009 zum kantonalen Plan
 zur Stützung der Wirtschaft und zur Krisenbewältigung im Kanton Freiburg (Erwerbsausfallversicherung für Stellensuchende) (SGF 900.62).
-
 Art. 44
 Änderung bisherigen Rechts – Subventionen
 1
@@ -964,6 +937,12 @@ Art. 45
 Das Ausführungsreglement vom 30. November 1999 zum Sozialhilfegesetz
 (SGF 831.0.11) wird wie folgt geändert:
 ...
+21
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+
 Art. 46
 Änderung bisherigen Rechts – Ausländische Arbeitskräfte
 1
@@ -983,12 +962,6 @@ Art. A1-1
 1
 Das monatliche Gehalt wird von der Logistik der arbeitsmarktlichen Massnahmen unter Berücksichtigung des Alters der Teilnehmenden, deren Bildung, deren Berufserfahrung und deren familiären Unterstützungspflichten
 festgelegt:
-
-22
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
 Kriterien
 
 Monatliches
@@ -1084,10 +1057,32 @@ mehr
 Versicherter
 Verdienst
 
+22
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+Kriterien
+
+Monatliches
+Grundgehalt
+
 UniversiFr. 3650
 täts-/ Fachhochschulabschluss –
 50 Jahre und
 mehr
+
+Mindestens 5
+Jahre
+Berufserfahrung
+
+Mindestens
+10 Jahre
+Berufserfahrung
+
+Pro unterhaltsberechtigtes Kind
+
+Höchstens
 
 + Fr. 300
 
@@ -1121,12 +1116,6 @@ Fr. 2756
 Universitäts-/Fachhochschulabschluss
 
 Fr. 3320
-
-23
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
 
 A2
 
@@ -1171,6 +1160,19 @@ Fr. 144
 Fr. 165.60
 
 Fr. 187.20
+
+23
+
+866.1.11
+
+Beschäftigung und Arbeitsmarkt – R
+Versicherter Verdienst
+
+Subventionen Ein unterhaltsberechtigtes
+Kind (+ 15 %)
+
+Mehrere unterhaltsberechtigte Kinder
+(+ 30 %)
 
 von Fr. 2001 bis
 2500
@@ -1222,18 +1224,11 @@ Beitragsberechtigt sind nur Stellensuchende oder Teilnehmerinnen und Teilnehmer 
 dieser Betrag wird pro Familienmitglied der Gesuchstellerin oder des Gesuchstellers um 15'000 Franken erhöht.
 2
 Das anrechenbare Vermögen ist das Reinvermögen gemäss der letzten Steuerveranlagung. Vom anrechenbaren Vermögen werden abgezogen: Immobilien oder Teile von Immobilien, die Eigentum der Gesuchstellerin oder des Gesuchstellers sind und ihr oder ihm als Hauptwohnung dienen, sowie das Vermögen aus der individuellen Vorsorge der Gesuchstellerin oder des Gesuchstellers.
-
-24
-
-866.1.11
-
-Beschäftigung und Arbeitsmarkt – R
-
+3
 Hat sich das Vermögen der Gesuchstellerin oder des Gesuchstellers zwischen dem massgeblichen Zeitpunkt der letzten Steuerveranlagung und dem
 Einreichen des Gesuches verändert, so muss der Beweis dafür erbracht werden.
-3
 
-25
+24
 
 866.1.11
 
@@ -1395,7 +1390,7 @@ geändert
 geändert
 geändert
 
-26
+25
 
 Inkrafttreten
 01.08.2012
@@ -1522,6 +1517,7 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
+28.06.2021
 
 Berührtes Element
 Art. 26 Abs. 1
@@ -1541,6 +1537,7 @@ Art. 32
 Art. 32a
 Art. 38 Abs. 2
 Abschnitt A1
+Art. 13
 
 Änderungstyp
 geändert
@@ -1560,6 +1557,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+aufgehoben
 
 Inkrafttreten
 01.11.2020
@@ -1579,6 +1577,7 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.07.2021
 
 Quelle (ASF seit 2002)
 2020_115
@@ -1598,6 +1597,7 @@ Quelle (ASF seit 2002)
 2020_115
 2020_115
 2020_115
+2021_085
 
 Inkrafttreten
 01.08.2012
@@ -1613,8 +1613,7 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
-01.11.2020
-01.11.2020
+01.07.2021
 01.11.2020
 01.11.2020
 01.11.2020
@@ -1643,8 +1642,7 @@ Quelle (ASF seit 2002)
 2020_115
 2020_115
 2020_115
-2020_115
-2020_115
+2021_085
 2020_115
 2020_115
 2020_115
@@ -1674,6 +1672,7 @@ Art. 10 Abs. 1
 Art. 12
 Art. 12 Abs. 1
 Art. 12 Abs. 4
+Art. 13
 Art. 13 Abs. 2
 Art. 13 Abs. 3
 Art. 14 Abs. 1
@@ -1687,8 +1686,6 @@ Art. 21 Abs. 1
 Art. 21a
 Art. 21b
 Art. 21c
-Art. 21d
-Art. 22 Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1704,6 +1701,7 @@ geändert
 Titel geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1717,8 +1715,6 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
 
 Beschluss
 02.07.2012
@@ -1734,8 +1730,7 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
+28.06.2021
 22.09.2020
 22.09.2020
 22.09.2020
@@ -1750,12 +1745,14 @@ Beschluss
 22.09.2020
 22.09.2020
 
-27
+26
 
 866.1.11
 
 Beschäftigung und Arbeitsmarkt – R
 Berührtes Element
+Art. 21d
+Art. 22 Abs. 2
 Art. 23 Abs. 1
 Art. 23 Abs. 1, b)
 Art. 23 Abs. 1, c)
@@ -1797,6 +1794,8 @@ Art. 38 Abs. 2
 Abschnitt A1
 
 Änderungstyp
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1877,8 +1876,10 @@ Beschluss
 22.09.2020
 22.09.2020
 22.09.2020
+22.09.2020
+22.09.2020
 
-28
+27
 
 Inkrafttreten
 01.11.2020
@@ -1920,8 +1921,12 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.11.2020
+01.11.2020
 
 Quelle (ASF seit 2002)
+2020_115
+2020_115
 2020_115
 2020_115
 2020_115

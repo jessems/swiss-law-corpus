@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "866.1.11"
 title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191695/fr"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "pdf"
 ---
 
 866.1.11
 Règlement sur l'emploi et le marché du travail (REMT)
-du 02.07.2012 (version entrée en vigueur le 01.11.2020)
+du 02.07.2012 (version entrée en vigueur le 01.07.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 6 octobre 2010 sur l'emploi et le marché du travail (LEMT);
@@ -212,19 +212,8 @@ leur inscription.
 
 Art. 13
 
-Inscription des demandeurs et demandeuses d'emploi (art. 32
-LEMT) par les communes
-1
-Les communes qui ont une population supérieure à 5000 habitants ou les
-chefs-lieux des districts du canton peuvent conserver la compétence d'inscrire
-les demandeurs et demandeuses d'emploi. Ils en informent le Service.
-2
-L'office communal du travail remplit avec les demandeurs et demandeuses
-d'emploi les formules nécessaires à leur inscription au chômage. Il est compétent pour vérifier leur domicile et signale toute modification à l'ORP compétent.
-3
-Pour tout renseignement relatif à la situation de chômage des demandeurs et
-demandeuses d'emploi, il remet à ces derniers l'adresse de l'ORP compétent
-ainsi que les adresses des caisses de chômage du canton.
+…
+
 Art. 14
 Procédure de désinscription (art. 32 LEMT)
 1
@@ -243,17 +232,9 @@ Activités prohibées durant les dimanches et les jours fériés (art.
 49 LEMT)
 1
 La législation fédérale est applicable à l'engagement de travailleurs et travailleuses durant les dimanches et les jours fériés.
-
-5
-
-866.1.11
-
-Emploi et marché du travail – R
-
+2
 Il est en outre interdit, notamment pour les personnes exerçant une profession indépendante, de se livrer à des activités professionnelles troublant la
 tranquillité publique, telles des activités manifestes ou bruyantes, sous réserve d'une autorisation de l'autorité compétente.
-2
-
 Art. 16
 
 Procédure en matière de protection des jeunes travailleurs et travailleuses (art. 50 LEMT)
@@ -263,7 +244,13 @@ législation fédérale en matière de protection des jeunes travailleurs et tra
 2
 Les demandes d'autorisation et de dérogation doivent être déposées, en règle
 générale, une semaine avant le début de la prestation de travail.
-3
+
+5
+
+866.1.11
+
+Emploi et marché du travail – R
+
 L'inspection du travail livre annuellement à la CEMT une statistique de ses
 décisions rendues selon l'alinéa 1.
 4
@@ -276,6 +263,8 @@ au travail pour les jeunes travailleurs et travailleuses, selon l'article 4 de l
 6
 En l'absence de mesures d'accompagnement selon l'alinéa 5, l'inspection du
 travail préavise négativement la demande d'autorisation de former.
+3
+
 Art. 17
 Mesures de contrainte administrative (art. 53 LEMT)
 1
@@ -293,16 +282,16 @@ Les décisions de mesures de contrainte ont le caractère de décisions incident
 4
 L'inspection du travail livre annuellement à la CEMT une statistique de ses
 décisions rendues selon l'alinéa 1.
+5
+Les autorités compétentes notamment en matière de police cantonale ou
+communale, de police des constructions, de police du feu et de police sanitaire peuvent être appelées à collaborer à l'application des mesures de
+contrainte administrative.
+
 6
 
 866.1.11
 
 Emploi et marché du travail – R
-
-Les autorités compétentes notamment en matière de police cantonale ou
-communale, de police des constructions, de police du feu et de police sanitaire peuvent être appelées à collaborer à l'application des mesures de
-contrainte administrative.
-5
 
 2.4
 
@@ -341,6 +330,15 @@ b) refuse aux personnes chargées des contrôles l'accès au chantier ou à
 l'entreprise;
 c) n'est pas en mesure de fournir les pièces qui doivent être immédiatement disponibles lors d'un contrôle en vertu des prescriptions fédérales;
 d) ne fournit pas, dans un délai raisonnable, les pièces nécessaires à l'établissement des faits.
+2
+On entend par suspension immédiate l'arrêt sans délai de l'activité de l'entreprise, de même que l'interdiction de ses futures activités dans le canton de
+Fribourg.
+3
+La suspension de l'activité de l'entreprise est ordonnée sur la proposition
+écrite et motivée des personnes chargées des contrôles.
+S'il estime que les conditions sont remplies, le Service rend sans délai une
+décision de suspension de l'activité de l'entreprise.
+4
 
 7
 
@@ -348,15 +346,6 @@ d) ne fournit pas, dans un délai raisonnable, les pièces nécessaires à l'ét
 
 Emploi et marché du travail – R
 
-On entend par suspension immédiate l'arrêt sans délai de l'activité de l'entreprise, de même que l'interdiction de ses futures activités dans le canton de
-Fribourg.
-3
-La suspension de l'activité de l'entreprise est ordonnée sur la proposition
-écrite et motivée des personnes chargées des contrôles.
-4
-S'il estime que les conditions sont remplies, le Service rend sans délai une
-décision de suspension de l'activité de l'entreprise.
-5
 Dans sa décision, le Service avise l'entreprise que la mesure de contrainte
 peut être levée lorsqu'il est constaté que les causes ayant justifié la suspension
 de l'activité ont disparu. La levée de la suspension fait également l'objet d'une
@@ -373,7 +362,7 @@ Les autorités compétentes notamment en matière de police cantonale ou
 communale, de police des constructions, de police du feu et de police sanitaire peuvent être appelées à collaborer à l'application des mesures de
 contrainte administrative. Il appartient aux personnes chargées des contrôles
 de s'assurer que la décision soit appliquée.
-2
+5
 
 2.6
 
@@ -396,22 +385,20 @@ sociales obligatoires;
 b) l'exécution non déclarée de travaux par des travailleurs et travailleuses
 percevant des prestations de l'assurance-chômage, d'une autre assurance
 sociale ou de l'aide sociale;
+c) l'indépendance fictive;
+d) l'occupation de travailleurs et travailleuses étrangers en infraction aux
+dispositions du droit des étrangers;
+e) l'emploi de travailleurs et travailleuses soumis à l'impôt à la source non
+annoncés aux autorités fiscales;
+
 8
 
 866.1.11
 
 Emploi et marché du travail – R
 
-c)
-d)
-e)
 f)
 
-l'indépendance fictive;
-l'occupation de travailleurs et travailleuses étrangers en infraction aux
-dispositions du droit des étrangers;
-l'emploi de travailleurs et travailleuses soumis à l'impôt à la source non
-annoncés aux autorités fiscales;
 les travaux exécutés par des travailleurs et travailleuses ou par des indépendants et indépendantes qui ne déclarent pas aux autorités fiscales
 tout ou partie de leur salaire ou de leur revenu.
 
@@ -443,19 +430,18 @@ Celles-ci ne pourront en aucun cas être divulguées à des tiers.
 2
 La transmission des informations aux autorités pénales est réglée par le code
 de procédure pénale.
+3
+Pour le surplus, la conservation et la destruction du matériel recueilli sont
+réglées par la législation fédérale.
+4
+Le Service peut, aux conditions posées par la loi sur la protection des données, conserver les données qu'il a recueillies dans l'accomplissement de ses
+tâches, en vue de leur réutilisation à des fins de lutte contre le travail au noir.
 
 9
 
 866.1.11
 
 Emploi et marché du travail – R
-
-Pour le surplus, la conservation et la destruction du matériel recueilli sont
-réglées par la législation fédérale.
-4
-Le Service peut, aux conditions posées par la loi sur la protection des données, conserver les données qu'il a recueillies dans l'accomplissement de ses
-tâches, en vue de leur réutilisation à des fins de lutte contre le travail au noir.
-3
 
 Art. 22
 Mandat de prestations (art. 75 LEMT)
@@ -487,6 +473,12 @@ entreprise ou au minimum la moitié du personnel engagé sont dépourvus d'autor
 c) des travailleurs et travailleuses sont hébergés sur le lieu de travail;
 d) la sécurité des travailleurs et travailleuses n'est pas assurée;
 e) à la demande du préfet compétent.
+3
+Les mesures prévues à l'article 77 al. 1 LEMT peuvent être prononcées à
+titre provisoire directement par les inspecteurs et inspectrices SMT ainsi que
+par les inspecteurs et inspectrices du tiers délégué. Elles sont notifiées sans
+délai, par écrit, à la personne ou à l'entreprise concernée. La copie de cette
+notification est transmise au Service pour instruction.
 
 10
 
@@ -494,12 +486,6 @@ e) à la demande du préfet compétent.
 
 Emploi et marché du travail – R
 
-Les mesures prévues à l'article 77 al. 1 LEMT peuvent être prononcées à
-titre provisoire directement par les inspecteurs et inspectrices SMT ainsi que
-par les inspecteurs et inspectrices du tiers délégué. Elles sont notifiées sans
-délai, par écrit, à la personne ou à l'entreprise concernée. La copie de cette
-notification est transmise au Service pour instruction.
-4
 S'il estime que les conditions prévues aux alinéas 1 et 2 sont remplies, le
 Service rend sans délai une décision selon l'article 77 LEMT. Dans sa décision, il avise l'entreprise que la mesure de contrainte pourra être levée lorsqu'il aura pu constater que les causes ayant justifié la décision ont disparu. La
 levée de la suspension fait également l'objet d'une décision du Service.
@@ -509,7 +495,7 @@ des contrôles, à la commission paritaire concernée et, le cas échéant, à l
 6
 Un recours éventuel contre une mesure ou une décision au sens des alinéas
 1 à 5 ne déploie aucun effet suspensif.
-3
+4
 
 Art. 23a Formation
 1
@@ -535,17 +521,16 @@ Les inspecteurs et inspectrices SMT en fonction lors de l'entrée en vigueur
 du présent règlement ne pourront exercer des fonctions accrues en qualité
 d'agents ou agentes de la police judiciaire que s'ils remplissent les exigences
 prévues à l'article 23a.
+3
+Les inspecteurs et inspectrices du tiers mandaté sont également assermentés
+sous réserve de la validation de formation selon l'article 23a al. 3. La carte de
+légitimation leur est délivrée lors de l'assermentation.
 
 11
 
 866.1.11
 
 Emploi et marché du travail – R
-
-Les inspecteurs et inspectrices du tiers mandaté sont également assermentés
-sous réserve de la validation de formation selon l'article 23a al. 3. La carte de
-légitimation leur est délivrée lors de l'assermentation.
-3
 
 Art. 23c Enquêtes et observation (art. 74e LEMT)
 1
@@ -581,16 +566,17 @@ Art. 23d Auditions (art. 74e LEMT)
 1
 A la suite d'un contrôle sur le lieu de travail et/ou d'une enquête préliminaire, l'inspection SMT peut citer aux fins d'audition toute personne suspectée d'exercer du travail au noir ainsi que toute personne appelée à donner des
 renseignements.
+2
+Lors de l'audition, la personne suspectée de travailler au noir ou d'employer
+une personne au noir est informée des soupçons d'infractions qui reposent sur
+elle. Elle est informée de ses droits.
+
 12
 
 866.1.11
 
 Emploi et marché du travail – R
 
-Lors de l'audition, la personne suspectée de travailler au noir ou d'employer
-une personne au noir est informée des soupçons d'infractions qui reposent sur
-elle. Elle est informée de ses droits.
-3
 A l'issue de l'audition, la personne entendue signe le procès-verbal d'audition et en reçoit une copie.
 4
 La personne citée qui ne se présente pas à une audition sans justes motifs
@@ -598,7 +584,7 @@ peut faire l'objet d'une sanction pour violation de l'obligation de collaborer e
 vertu de l'article 18 LTN. Un mandat d'amener peut en outre être décerné
 contre cette personne par le Ministère public, si elle a été menacée par écrit
 de cette mesure.
-2
+3
 
 3
 
@@ -626,19 +612,17 @@ s'engagent à répondre aux obligations décrites à la lettre e ci-avant;
 g) sont de nationalité suisse ou titulaires d'un permis d'établissement (C)
 ou de séjour (B) susceptible de déboucher sur l'octroi d'un permis d'établissement, à la condition qu'ils puissent disposer d'une autorisation de
 travailler en Suisse, ou
-
+h) font l'objet d'une décision d'admission provisoire (F) susceptible de déboucher sur une autorisation de séjour, à la condition que la Confédération ne soit plus soumise à l'obligation de rembourser les frais au sens
+de la législation sur l'asile et que ces personnes puissent disposer d'une
+autorisation de travailler en Suisse;
 13
 
 866.1.11
 
 Emploi et marché du travail – R
 
-h)
-
-font l'objet d'une décision d'admission provisoire (F) susceptible de déboucher sur une autorisation de séjour, à la condition que la Confédération ne soit plus soumise à l'obligation de rembourser les frais au sens
-de la législation sur l'asile et que ces personnes puissent disposer d'une
-autorisation de travailler en Suisse;
 i)
+
 sont âgés de 18 ans au moins et n'ont pas atteint l'âge ouvrant droit à
 une rente AVS;
 j)
@@ -666,13 +650,7 @@ de bénéficiaire au sens du présent règlement.
 3
 L'ORP analyse ensuite la requête en fonction des quotas arrêtés par le Service et de la priorité à donner aux assuré-e-s pour lesquels la nécessité d'une
 telle mesure est avérée.
-
-14
-
-866.1.11
-
-Emploi et marché du travail – R
-
+4
 Les mesures sont octroyées en fonction de critères tels que l'objectif de réinsertion professionnelle envisagé, la formation et l'expérience professionnelle
 du demandeur ou de la demandeuse d'emploi, le nombre et la qualité de ses
 recherches d'emploi durant son délai cadre d'assurance-chômage, les éventuelles procédures de justification ouvertes dans le cadre de la gestion du dossier d'assurance-chômage, les mesures du marché du travail octroyées au
@@ -681,11 +659,17 @@ et l'état de santé ainsi que l'éventuelle obligation d'entretien de la famill
 5
 La requête d'un ou d'une bénéficiaire qui a fait l'objet d'une sanction durant
 son délai cadre fédéral ou qui a déjà, par le passé, profité d'une mesure cantonale de réinsertion professionnelle n'est pas considérée comme prioritaire.
-6
+
+14
+
+866.1.11
+
+Emploi et marché du travail – R
+
 Les critères décrits aux alinéas 4 et 5 de la présente disposition ne sont pas
 considérés comme essentiels en ce qui concerne les personnes prises en
 charge par la structure particulière au sens de l'article 86 LEMT.
-4
+6
 
 Art. 27
 Genre et durée des prestations (art. 84 LEMT)
@@ -716,13 +700,6 @@ concerne la capacité de travail et de gain.
 La structure peut demander aux autorités d'aide sociale compétentes la
 conclusion d'un contrat d'insertion sociale au sens de la loi sur l'aide sociale,
 la procédure prévue dans cette loi demeurant réservée.
-
-15
-
-866.1.11
-
-Emploi et marché du travail – R
-
 Art. 29
 
 Structure particulière de prise en charge de certains bénéficiaires
@@ -735,11 +712,20 @@ Les mesures qui peuvent figurer dans le catalogue sont les suivantes:
 a) les mesures qui sont énumérées dans la LEMT et dont le financement
 est assuré par le Fonds cantonal de l'emploi;
 b) les mesures au sens des dispositions sur l'aide sociale, dont le financement est assuré par les autorités compétentes en matière d'aide sociale;
-c) de nouvelles mesures, proposées par la structure selon ses besoins, à la
+15
+
+866.1.11
+
+Emploi et marché du travail – R
+
+c)
+
+de nouvelles mesures, proposées par la structure selon ses besoins, à la
 condition qu'elles aient été préalablement approuvées par la CEMT;
 cette dernière préavise, à l'intention du Service, par quel dispositif leur
 financement doit être pris en charge; un financement conjoint demeure
 réservé pour ces nouvelles mesures.
+
 Art. 30
 
 Structure particulière pour les jeunes – Commission cantonale
@@ -761,13 +747,6 @@ c) elle veille à la coordination, par les partenaires concernés, de la mise en
 d) elle informe la CEMT ainsi que le Conseil d'Etat sur ses activités.
 4
 Le Service en assure la gestion.
-
-16
-
-866.1.11
-
-Emploi et marché du travail – R
-
 Art. 31
 Structure particulière pour les jeunes – Plate-forme Jeunes
 1
@@ -779,11 +758,19 @@ La Plate-forme Jeunes est encadrée par des personnes issues des services
 chargés respectivement de l'emploi et de la lutte contre le chômage, de l'instruction publique, de la formation professionnelle, des questions de migration
 et des questions sociales. La participation d'autres personnes à l'encadrement
 demeure réservée.
-3
+
+16
+
+866.1.11
+
+Emploi et marché du travail – R
+
 La Plate-forme Jeunes informe régulièrement la Commission cantonale pour
 les jeunes en difficulté d'insertion dans la vie professionnelle de l'évolution
 de la situation des jeunes qui n'ont pas trouvé de solutions de formation à la
 fin de leur scolarité obligatoire ou dans les années qui suivent.
+3
+
 Art. 32
 
 …
@@ -810,18 +797,8 @@ Prévoyance professionnelle des bénéficiaires (art. 91 LEMT)
 1
 Le Fonds cantonal de l'emploi verse une contribution à la prévoyance professionnelle des bénéficiaires:
 a) dont le contrat de travail est d'une durée d'au moins un mois;
-
-17
-
-866.1.11
-
-Emploi et marché du travail – R
-
-b)
-
-à hauteur du salaire coordonné selon la loi fédérale sur la prévoyance
+b) à hauteur du salaire coordonné selon la loi fédérale sur la prévoyance
 professionnelle vieillesse, survivants et invalidité.
-
 Art. 34
 
 Subventions aux primes d'assurance perte de gain (art. 94
@@ -831,12 +808,25 @@ Peuvent bénéficier de subventions au paiement des primes d'assurance perte
 de gain en cas de maladie les personnes qui:
 a) ont droit au versement d'indemnités de l'assurance-chômage au sens de
 la LACI ou d'un salaire dans le cadre des mesures de réinsertion professionnelle selon la LEMT;
-b) sont domiciliées dans le canton de Fribourg;
-c) ont contracté une assurance pour la perte de gain en cas de maladie,
+
+17
+
+866.1.11
+
+Emploi et marché du travail – R
+
+b)
+c)
+
+d)
+
+sont domiciliées dans le canton de Fribourg;
+ont contracté une assurance pour la perte de gain en cas de maladie,
 dont le montant assuré atteint au minimum 50 % du gain assuré au sens
 de la LACI ou du salaire versé dans le cadre des mesures de réinsertion
 professionnelle selon la LEMT;
-d) remplissent les conditions de fortune fixées par le Conseil d'Etat.
+remplissent les conditions de fortune fixées par le Conseil d'Etat.
+
 Art. 35
 
 Subventions aux primes d'assurance perte de gain (art. 94
@@ -860,18 +850,10 @@ gain en cas de maladie;
 d) le contrat passé avec le Service dans le cadre d'une mesure de réinsertion professionnelle au sens de la LEMT; ce document n'est pas nécessaire si la personne en question perçoit des indemnités journalières sur
 la base de la LACI;
 e) le dernier avis de taxation fiscale de la personne requérante.
-
-18
-
-866.1.11
-
-Emploi et marché du travail – R
-
+2
 La Caisse publique de chômage statue, par décision, sur le droit à la subvention et sur le montant de celle-ci. Elle peut s'adresser à toute autorité pour obtenir les renseignements complémentaires nécessaires au traitement de la demande.
 3
 La LEMT est applicable en ce qui concerne les voies de droit contre les décisions de la Caisse publique de chômage.
-2
-
 Art. 37
 
 Subventions aux primes d'assurance perte de gain (art. 94
@@ -879,9 +861,16 @@ LEMT) – Droit à la subvention et versements
 1
 Le droit à la subvention débute le mois au cours duquel la demande a été déposée, dans la mesure où les conditions au statut de bénéficiaire sont remplies
 dès cette date.
-2
+18
+
+866.1.11
+
+Emploi et marché du travail – R
+
 La subvention est versée sur présentation du justificatif du paiement des
 primes d'assurance perte de gain en cas de maladie.
+2
+
 Art. 38
 
 Subventions aux primes d'assurance perte de gain (art. 94
@@ -912,13 +901,6 @@ Le Service participe au financement de la collaboration interinstitutionnelle
 pour la part qui lui est dévolue.
 2
 Le Conseil d'Etat règle l'organisation de la collaboration interinstitutionnelle.
-
-19
-
-866.1.11
-
-Emploi et marché du travail – R
-
 Art. 41
 Obligations – Protection des données
 1
@@ -932,6 +914,13 @@ charge de la personne concernée les frais de procédure comprenant:
 a) un émolument de 50 à 1000 francs;
 b) les débours, comprenant notamment les honoraires des experts et expertes, les indemnités versées et les autres dépenses occasionnées par
 l'instruction.
+
+19
+
+866.1.11
+
+Emploi et marché du travail – R
+
 5
 
 Dispositions finales
@@ -960,19 +949,10 @@ g) le règlement du 6 juillet 1999 sur l'emploi et l'aide aux chômeurs (RSF
 h) le règlement du 23 juin 1998 d'exécution du décret relatif à l'insertion
 professionnelle des jeunes ayant terminé leur formation (RSF
 866.1.41);
-
-20
-
-866.1.11
-
-Emploi et marché du travail – R
-
 i)
-
 le règlement du 18 août 2009 d'exécution du plan cantonal de soutien en
 vue de contrer les effets de la crise dans le canton de Fribourg (assurance perte de gain pour demandeurs et demandeuses d'emploi) (RSF
 900.62) .
-
 Art. 44
 Modifications – Subventions
 1
@@ -985,6 +965,13 @@ Modifications – Aide sociale
 Le règlement du 30 novembre 1999 d'exécution de la loi sur l'aide sociale
 (RSF 831.0.11) est modifié comme il suit:
 ...
+
+20
+
+866.1.11
+
+Emploi et marché du travail – R
+
 Art. 46
 Modifications – Main-d'œuvre étrangère
 1
@@ -1041,26 +1028,6 @@ plus
 + Fr. 250
 
 Gain assuré
-
-21
-
-866.1.11
-
-Emploi et marché du travail – R
-Critères
-
-Salaire mensuel de base
-
-Expérience
-de cinq ans
-au minimum
-
-Expérience
-Par enfant à
-de dix ans au charge
-minimum
-
-Au maximum
 
 Avec CFC
 
@@ -1123,6 +1090,12 @@ ans et plus
 
 Gain assuré
 
+21
+
+866.1.11
+
+Emploi et marché du travail – R
+
 Pour les demandeurs et demandeuses d'emploi bénéficiant d'une mesure de
 réinsertion professionnelle sans avoir cotisé et sans avoir bénéficié d'une libération, la limite maximale du salaire se fonde sur les montants forfaitaires appliqués par les caisses de chômage dans le cadre de la LACI, à savoir:
 2
@@ -1173,16 +1146,6 @@ Fr. 124.20
 
 Fr. 140.40
 
-22
-
-866.1.11
-
-Emploi et marché du travail – R
-Gain assuré
-
-Subventions 1 enfant à charge (+ 15 %) Plus de 1 enfant à charge
-(+ 30 %)
-
 de Fr. 1501 à 2000 Fr. 144
 
 Fr. 165.60
@@ -1224,7 +1187,13 @@ Fr. 260
 Art. A2-2 Fortune déterminante
 1
 Seuls les demandeurs et demandeuses d'emploi ou les bénéficiaires de mesures complémentaires cantonales de réinsertion professionnelle dont la fortune déterminante est inférieure à 75'000 francs peuvent bénéficier d'un subside; ce montant est augmenté de 15'000 francs pour chaque membre de la famille du requérant ou de la requérante.
-2
+
+22
+
+866.1.11
+
+Emploi et marché du travail – R
+
 La fortune déterminante se compose de la fortune effective telle qu'elle ressort de la dernière taxation fiscale. L'immeuble ou partie d'immeuble propriété du requérant ou de la requérante qui lui sert d'habitation principale ainsi
 que la fortune constituée des mesures de prévoyance individuelle prises par le
 requérant ou la requérante sont déduits de la fortune effective.
@@ -1232,6 +1201,7 @@ requérant ou la requérante sont déduits de la fortune effective.
 Si la fortune du requérant ou de la requérante s'est modifiée entre le moment
 décisif de la dernière taxation fiscale et le dépôt de la requête, il lui appartient
 d'en apporter la preuve.
+2
 
 23
 
@@ -1525,6 +1495,7 @@ Elément touché
 22.09.2020
 22.09.2020
 22.09.2020
+28.06.2021
 
 Art. 25 al. 1, f)
 Art. 26 al. 1
@@ -1544,6 +1515,7 @@ Art. 32
 Art. 32a
 Art. 38 al. 2
 Section A1
+Art. 13
 
 Type de
 modification
@@ -1565,6 +1537,7 @@ abrogé
 introduit
 modifié
 modifié
+abrogé
 
 Entrée en
 vigueur
@@ -1586,6 +1559,7 @@ vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.07.2021
 
 Source (ROF depuis 2002)
 
@@ -1604,8 +1578,7 @@ vigueur
 01.11.2020
 01.11.2020
 01.11.2020
-01.11.2020
-01.11.2020
+01.07.2021
 01.11.2020
 01.11.2020
 01.11.2020
@@ -1637,6 +1610,7 @@ Source (ROF depuis 2002)
 2020_115
 2020_115
 2020_115
+2021_085
 
 Tableau des modifications – Par article
 Elément touché
@@ -1653,6 +1627,7 @@ Art. 10 al. 1
 Art. 12
 Art. 12 al. 1
 Art. 12 al. 4
+Art. 13
 Art. 13 al. 2
 Art. 13 al. 3
 Art. 14 al. 1
@@ -1663,8 +1638,6 @@ Art. 16 al. 6
 Art. 17 al. 4
 Art. 20 al. 7
 Art. 21 al. 1
-Art. 21a
-Art. 21b
 
 Type de
 modification
@@ -1681,6 +1654,7 @@ modifié
 titre modifié
 modifié
 modifié
+abrogé
 modifié
 modifié
 modifié
@@ -1691,8 +1665,6 @@ introduit
 modifié
 modifié
 modifié
-introduit
-introduit
 
 Adoption
 02.07.2012
@@ -1708,8 +1680,7 @@ Adoption
 22.09.2020
 22.09.2020
 22.09.2020
-22.09.2020
-22.09.2020
+28.06.2021
 22.09.2020
 22.09.2020
 22.09.2020
@@ -1736,8 +1707,7 @@ Adoption
 2020_115
 2020_115
 2020_115
-2020_115
-2020_115
+2021_085
 2020_115
 2020_115
 2020_115
@@ -1753,6 +1723,8 @@ Adoption
 
 Emploi et marché du travail – R
 Elément touché
+Art. 21a
+Art. 21b
 Art. 21c
 Art. 21d
 Art. 22 al. 2
@@ -1800,6 +1772,8 @@ Type de
 modification
 introduit
 introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -1842,6 +1816,8 @@ modifié
 modifié
 
 Adoption
+22.09.2020
+22.09.2020
 22.09.2020
 22.09.2020
 22.09.2020
@@ -1931,8 +1907,12 @@ vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.11.2020
+01.11.2020
 
 Source (ROF depuis 2002)
+2020_115
+2020_115
 2020_115
 2020_115
 2020_115
