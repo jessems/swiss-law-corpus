@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/883"
 title: "Verordnung vom 30. November 2012 über die Liquidität der Banken und Wertpapierhäuser (Liquiditätsverordnung, LiqV)"
 short: "LiqV"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20200101/de/xml/fedlex-data-admin-ch-eli-cc-2012-883-20200101-de-xml-1.xml"
+version: "2021-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/883/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2012-883-20210701-de-xml-2.xml"
 format: "akn"
 ---
 
 952.06
 
-Verordnung<br>über die Liquidität der Banken und Wertpapierhäuser**[^1]**
+Verordnung<br>über die Liquidität der Banken und Wertpapierhäuser[^1]
 
 (Liquiditätsverordnung, LiqV)
 
-vom 30. November 2012 (Stand am 1. Januar 2020)
+vom 30. November 2012 (Stand am 1. Juli 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -38,17 +38,9 @@ verordnet:
 
 <sup>2</sup> Sie hält eine ausreichend bemessene, nachhaltige Liquiditätsreserve gegen kurzfristig eintretende Verschlechterungen der Liquidität und sorgt für eine angemessene mittel- bis langfristige Finanzierung.[^6]
 
-# 2. Kapitel: Berichterstattung
+# 2. Kapitel: ...
 
-###### Art. 3 Datenerhebungen
-
-<sup>1</sup> Die FINMA kann von den Banken verlangen, über die Liquidität nach den Vorgaben des Basler Ausschusses für Bankenaufsicht[^7] Bericht zu erstatten.
-
-<sup>2</sup> Sie ist namentlich befugt, Daten zur Berechnung der Quote für strukturelle Liquidität (*Net Stable Funding Ratio,*NSFR) und bei Bedarf zu weiteren Beobachtungskennzahlen auf Stufe Finanzgruppe und Einzelinstitut zu erheben.[^8]
-
-###### Art. 4[^9] Aufgaben der Prüfgesellschaft
-
-Die Prüfgesellschaft hat die Richtigkeit der Berichterstattung zur NSFR und zu weiteren Beobachtungskennzahlen gemäss den technischen Ausführungsbestimmungen der FINMA zu bestätigen.
+###### Art. 3 und 4[^7]
 
 # 3. Kapitel: Liquiditätsanforderungen
 
@@ -68,9 +60,9 @@ Die Banken sind abgestimmt auf ihre Grösse sowie auf Art, Umfang, Komplexität 
 
 ###### Art. 7 Risikomess- und Steuerungssysteme
 
-<sup>1</sup> Die Banken richten angemessene Prozesse zur Identifizierung, Beurteilung, Steuerung und Überwachung von Liquiditätsrisiken ein. Insbesondere müssen sie für unterschiedlich lange Zeiträume eine Liquiditätsübersicht erstellen mit einer Gegenüberstellung der voraussichtlichen Mittelzuflüsse und -abflüsse aus Bilanz- und Ausserbilanzpositionen.[^10]
+<sup>1</sup> Die Banken richten angemessene Prozesse zur Identifizierung, Beurteilung, Steuerung und Überwachung von Liquiditätsrisiken ein. Insbesondere müssen sie für unterschiedlich lange Zeiträume eine Liquiditätsübersicht erstellen mit einer Gegenüberstellung der voraussichtlichen Mittelzuflüsse und -abflüsse aus Bilanz- und Ausserbilanzpositionen.[^8]
 
-<sup>2</sup> Sie identifizieren, steuern und überwachen die Liquiditätsrisiken sowie die Finanzierungsbedürfnisse der Finanzgruppe und der für das Liquiditätsrisiko wesentlichen Rechtseinheiten, Geschäftsfelder und Währungen. Dabei berücksichtigen sie rechtliche, regulatorische oder operative Beschränkungen für die Übertragbarkeit von Liquidität.[^11]
+<sup>2</sup> Sie identifizieren, steuern und überwachen die Liquiditätsrisiken sowie die Finanzierungsbedürfnisse der Finanzgruppe und der für das Liquiditätsrisiko wesentlichen Rechtseinheiten, Geschäftsfelder und Währungen. Dabei berücksichtigen sie rechtliche, regulatorische oder operative Beschränkungen für die Übertragbarkeit von Liquidität.[^9]
 
 <sup>3</sup> Sie identifizieren, steuern und überwachen die untertägigen Liquiditätsrisiken. Die eingegangenen Liquiditätsrisiken dürfen die Zahlungs- und Abwicklungsverpflichtungen und -systeme nicht beeinträchtigen.
 
@@ -84,7 +76,7 @@ Die Banken treffen Massnahmen zur Minderung ihrer Liquiditätsrisiken. Sie haben
 
 <sup>1</sup> Jede Bank muss für Liquiditätsrisiken verschiedene Stressszenarien aufstellen und darauf basierend Stresstests zu ihrer Liquiditätslage durchführen. Sie berücksichtigt dabei Zahlungsströme aus Ausserbilanzpositionen und anderen Eventualverbindlichkeiten, einschliesslich derjenigen aus Verbriefungszweckgesellschaften und anderen Zweckgesellschaften, bei denen sie als Liquiditätsgeberin auftritt oder aus vertraglichen oder Reputationsgründen materielle Liquiditätshilfe leisten muss.
 
-<sup>1bis</sup> Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^12] müssen ausschliesslich das Stressszenario nach Artikel 12 Absatz 1 für die Stresstests berücksichtigen.[^13]
+<sup>1bis</sup> Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^10] müssen ausschliesslich das Stressszenario nach Artikel 12 Absatz 1 für die Stresstests berücksichtigen.[^11]
 
 <sup>2</sup>
 
@@ -94,7 +86,7 @@ Bei der Auswahl der Stressszenarien sind zu berücksichtigen:
 - b. unterschiedlich lange Zeithorizonte;
 - c. unterschiedliche Schweregrade für Stressereignisse, inklusive des Szenarios eines Verlusts der unbesicherten Finanzierung wie auch der Einschränkung der besicherten Finanzierung.
 
-<sup>3</sup> Die Annahmen zu den Szenarien, insbesondere diejenigen über Mittelzuflüsse und -abflüsse und den Liquiditätswert der Vermögenswerte im Falle eines Stressereignisses, sind regelmässig sowie nach Eintritt eines Stressereignisses zu überprüfen.[^14]
+<sup>3</sup> Die Annahmen zu den Szenarien, insbesondere diejenigen über Mittelzuflüsse und -abflüsse und den Liquiditätswert der Vermögenswerte im Falle eines Stressereignisses, sind regelmässig sowie nach Eintritt eines Stressereignisses zu überprüfen.[^12]
 
 <sup>4</sup> In der Auswertung der Stresstests sind die Auswirkungen auf die Erfolgsrechnung zu analysieren.
 
@@ -104,11 +96,9 @@ Bei der Auswahl der Stressszenarien sind zu berücksichtigen:
 
 <sup>2</sup> Bei der Ausarbeitung des Notfallkonzepts sind insbesondere die Stressszenarien nach Artikel 9 Absatz 1 und die Ergebnisse der Stresstests zu berücksichtigen.
 
-###### Art. 11 Aufgaben der Prüfgesellschaft
+###### Art. 11[^13]
 
-Die Prüfgesellschaft hat die Erfüllung der qualitativen Anforderungen gemäss den technischen Ausführungsbestimmungen der FINMA zu den Artikeln 5–10 zu bestätigen.
-
-## 2. Abschnitt:[^15] Quantitative Anforderungen
+## 2. Abschnitt:[^14] Quantitative Anforderungen: Quote für kurzfristige Liquidität[^15]
 
 ###### Art. 12 Quote für kurzfristige Liquidität
 
@@ -116,7 +106,7 @@ Die Prüfgesellschaft hat die Erfüllung der qualitativen Anforderungen gemäss 
 
 <sup>2</sup> Die Erfüllung der LCR befreit die Banken nicht von der Pflicht, ausreichend bemessene Liquiditätsreserven nach Artikel 2 Absatz 2 zu halten und dabei die Ergebnisse der Stresstests nach Artikel 9 Absatz 1 zu berücksichtigen.
 
-###### Art. 13 Berechnung
+###### Art. 13 Berechnung der LCR[^16]
 
 Die LCR entspricht dem Quotienten aus:
 
@@ -131,7 +121,7 @@ Die LCR entspricht dem Quotienten aus:
 
 Die LCR ist auf Stufe Finanzgruppe und auf Stufe Einzelinstitut gesondert zu erfüllen für:
 
-- a.[^16] die Gesamtheit der Positionen nach den Artikeln 15*a*, 15*b* und 16 über sämtliche Währungen, umgerechnet in Schweizerfranken; und
+- a.[^17] die Gesamtheit der Positionen nach den Artikeln 15*a*, 15*b* und 16 über sämtliche Währungen, umgerechnet in Schweizerfranken; und
 - b. die Gesamtheit der Positionen nach den Artikeln 15*a,*15*b* und 16 in Schweizerfranken unter Berücksichtigung von Artikel 17.
 
 <sup>3</sup>
@@ -140,15 +130,15 @@ Die FINMA regelt:
 
 - a. inwieweit Holdinggesellschaften mit einer Bank als Tochtergesellschaft von der Erfüllung der LCR befreit werden können, wenn die Erfüllung der LCR der Holdinggesellschaft aus aufsichtsrechtlicher Sicht nicht angezeigt ist;
 - b. inwieweit bei Finanzgruppen mit Holdingstruktur die Obergesellschaft als Einzelinstitut von der Erfüllung der LCR befreit werden kann;
-- c.[^17] inwieweit für Banken der Kategorien 4 und 5 nach Anhang 3 der Bankenverordnung vom 30. April 2014[^18] (BankV) Erleichterungen beim Nachweis zur Erfüllung der LCR vorgesehen werden können.
+- c.[^18] inwieweit für Banken der Kategorien 4 und 5 nach Anhang 3 der Bankenverordnung vom 30. April 2014[^19] (BankV) Erleichterungen beim Nachweis zur Erfüllung der LCR vorgesehen werden können.
 
 <sup>4</sup> Sie kann im Einzelfall:
 
-a.[^19] von der aufsichtsrechtlichen Konsolidierungspflicht nach Artikel 7 der Eigenmittelverordnung vom 1. Juni 2012[^20] (ERV) abweichende Anordnungen erlassen, wenn dies erforderlich ist, um zusätzliche, aus Liquiditätsrisikoperspektive massgebliche Beteiligungen zu erfassen;
+a.[^20] von der aufsichtsrechtlichen Konsolidierungspflicht nach Artikel 7 der Eigenmittelverordnung vom 1. Juni 2012[^21] (ERV) abweichende Anordnungen erlassen, wenn dies erforderlich ist, um zusätzliche, aus Liquiditätsrisikoperspektive massgebliche Beteiligungen zu erfassen;
 
 b. höhere Anforderungen an die LCR einer Bank stellen, wenn dies wegen deren Geschäftsaktivitäten, den eingegangenen Liquiditätsrisiken, der Geschäftsstrategie, der Qualität des Liquiditätsrisikomanagements oder des Entwicklungsstands der verwendeten Techniken notwendig ist.
 
-<sup>5</sup> Finanziert sich ein Einzelinstitut zu einem bedeutenden Teil über Niederlassungen im Ausland, so kann die FINMA von ihm zusätzlich verlangen, die LCR zu berechnen, ohne die erwarteten Zuflüsse aus diesen Niederlassungen in die Berechnung einzubeziehen. Basierend auf ihrer Risikoeinschätzung kann sie in diesem Fall weitere Anforderungen an die Erfüllung der LCR festlegen.[^21]
+<sup>5</sup> Finanziert sich ein Einzelinstitut zu einem bedeutenden Teil über Niederlassungen im Ausland, so kann die FINMA von ihm zusätzlich verlangen, die LCR zu berechnen, ohne die erwarteten Zuflüsse aus diesen Niederlassungen in die Berechnung einzubeziehen. Basierend auf ihrer Risikoeinschätzung kann sie in diesem Fall weitere Anforderungen an die Erfüllung der LCR festlegen.[^22]
 
 <sup>6</sup> Sie kann auf Antrag der Bank ausländische Zweigniederlassungen in der Schweiz, deren Muttergesellschaft im Ausland einer Aufsicht und rechtlichen Anforderungen untersteht, die mit denen der Schweiz vergleichbar sind, von der Erfüllung der LCR befreien, wenn vergleichbare Angaben zur LCR auf konsolidierter Basis veröffentlicht werden.
 
@@ -177,7 +167,7 @@ Aktiva der Kategorie 1 umfassen folgende Vermögenswerte:
 - a. Münzen und Banknoten;
 - b. Zentralbankenguthaben einschliesslich Mindestreserven, soweit die Regelung der betreffenden Zentralbank ihren Abzug im Liquiditätsstress erlaubt;
 - c.
-  marktgängige Wertpapiere[^22], die Forderungen sind gegenüber:
+  marktgängige Wertpapiere[^23], die Forderungen sind gegenüber:
   - 1. einer Zentralregierung,
   - 2. einer Zentralbank,
   - 3. einer untergeordneten Gebietskörperschaft mit Haushaltsautonomie und dem Recht, Steuern zu erheben, oder einer sonstigen öffentlich-rechtlichen Körperschaft,
@@ -187,7 +177,7 @@ Aktiva der Kategorie 1 umfassen folgende Vermögenswerte:
   - 7. der Europäischen Union,
   - 8. multilateralen Entwicklungsbanken;
 - c<sup>bis</sup>. marktgängige Wertpapiere, die von den Institutionen nach Buchstabe c garantiert werden;
-- d. marktgängige Wertpapiere, die Forderungen gegenüber einer Zentralregierung oder einer Zentralbank in Landeswährung darstellen, die von der betreffenden Zentralregierung oder der Zentralbank in dem Land, in dem das Liquiditätsrisiko anfällt, oder im Herkunftsland der Bank begeben werden, wenn die Zentralregierung ein Risikogewicht von mehr als 0 Prozent nach Absatz 53 des Standardansatzes unter Basel II[^23] aufweist; sowie
+- d. marktgängige Wertpapiere, die Forderungen gegenüber einer Zentralregierung oder einer Zentralbank in Landeswährung darstellen, die von der betreffenden Zentralregierung oder der Zentralbank in dem Land, in dem das Liquiditätsrisiko anfällt, oder im Herkunftsland der Bank begeben werden, wenn die Zentralregierung ein Risikogewicht von mehr als 0 Prozent nach Absatz 53 des Standardansatzes unter Basel II[^24] aufweist; sowie
 - e. marktgängige Wertpapiere, die Forderungen gegenüber der Eidgenossenschaft oder der Schweizerischen Nationalbank (SNB) in Fremdwährung darstellen, bis zur Höhe des stressbedingten Nettomittelabflusses in der betreffenden Fremdwährung, in der das Liquiditätsrisiko eingegangen wird; dies gilt auch dann, wenn das Risikogewicht der Schweiz mehr als 0 Prozent nach Absatz 53 des Standardansatzes unter Basel II beträgt.
 
 <sup>2</sup>
@@ -211,11 +201,11 @@ Aktiva der Kategorie 2a umfassen folgende Vermögenswerte:
   - 1. einer Zentralregierung,
   - 2. einer Zentralbank,
   - 3. einer untergeordneten Gebietskörperschaft oder einer sonstigen öffentlich-rechtlichen Körperschaft,
-  - 4. und 5.[^24] …
+  - 4. und 5.[^25] ...
   - 6. multilateralen Entwicklungsbanken;
 - a<sup>bis</sup> marktgängige Wertpapiere, die von den Institutionen nach Buchstabe a garantiert werden;
 - b. marktgängige Unternehmensanleihen einschliesslich Geldmarktpapiere, wenn diese von Gesellschaften emittiert wurden, die weder allein noch verbunden mit anderen als Finanzinstitut nach Anhang 1 gelten; und
-- c.[^25] marktgängige, spezialgesetzlich gedeckte Schuldverschreibungen, die nicht von der Bank selbst oder einem mit ihr verbundenen anderen Finanzinstitut nach Anhang 1 emittiert wurden; Pfandbriefanleihen, begeben durch die Pfandbriefzentralen nach dem Pfandbriefgesetz vom 25. Juni 1930[^26] (PfG), können angerechnet werden.
+- c.[^26] marktgängige, spezialgesetzlich gedeckte Schuldverschreibungen, die nicht von der Bank selbst oder einem mit ihr verbundenen anderen Finanzinstitut nach Anhang 1 emittiert wurden; Pfandbriefanleihen, begeben durch die Pfandbriefzentralen nach dem Pfandbriefgesetz vom 25. Juni 1930[^27] (PfG), können angerechnet werden.
 - [tab] <sup>2</sup> Die marktgängigen Wertpapiere nach Absatz 1 Buchstaben a und a<sup>bis</sup> können nur der Kategorie 2a zugerechnet werden, wenn sie die folgenden Voraussetzungen erfüllen:
 - a. Sie weisen ein Risikogewicht von höchstens 20 Prozent gemäss Absatz 53 des Standardansatzes unter Basel II auf.
 - b. Es handelt sich nicht um eine Verbindlichkeit eines Finanzinstituts nach Anhang 1 oder einer mit einem Finanzinstitut verbundenen Gesellschaft. Ausgenommen hiervon sind Anleihen von Finanzinstituten, die von einer Zentralregierung oder von einer Regierung einer untergeordneten Gebietskörperschaft eingerichtet wurden, um in staatlichem Auftrag auf nicht-wettbewerblicher, nicht-gewinnorientierter Basis Förderdarlehen zu vergeben.
@@ -224,10 +214,10 @@ Aktiva der Kategorie 2a umfassen folgende Vermögenswerte:
 
 Die Unternehmensanleihen nach Absatz 1 Buchstabe b und die gedeckten Schuldverschreibungen nach Absatz 1 Buchstabe c können der Kategorie 2a zugerechnet werden, wenn sie:
 
-- a. mindestens über ein langfristiges Rating der Ratingklassen 1 oder 2 nach Anhang 2 der ERV[^27] verfügen;
+- a. mindestens über ein langfristiges Rating der Ratingklassen 1 oder 2 nach Anhang 2 der ERV[^28] verfügen;
 - b. sofern kein solches Rating vorliegt, über ein gleichwertiges kurzfristiges Rating einer von der FINMA anerkannten Ratingagentur verfügen;
 - c. zur Deckung von Abflüssen im Ausland dienen und über ein Rating einer von der jeweiligen nationalen Aufsichtsbehörde anerkannten Ratingagentur verfügen, das einem Rating nach Buchstabe a oder b gleichwertig ist; oder
-- d. über kein Rating nach den Buchstaben a–c verfügen, aber institutsintern mit einer Ausfallwahrscheinlichkeit bewertet werden, die einem Rating der Ratingklassen 1 oder 2 nach Anhang 2 ERV gleichkommt.[^28]
+- d. über kein Rating nach den Buchstaben a–c verfügen, aber institutsintern mit einer Ausfallwahrscheinlichkeit bewertet werden, die einem Rating der Ratingklassen 1 oder 2 nach Anhang 2 ERV gleichkommt.[^29]
 - [tab] <sup>4</sup> Aktiva der Kategorie 2a werden zum aktuellen Marktwert mit einem Wertabschlag von 15 Prozent bewertet.
 - [tab] <sup>5</sup> Die FINMA kann weitere Aktiva der Kategorie 2 (Aktiva der Kategorie 2b) bezeichnen, sofern diese:
 - a. sich nachweislich selbst unter angespannten Marktbedingungen an den Repo- oder Kassamärkten als eine verlässliche Liquiditätsquelle erwiesen haben; und
@@ -265,7 +255,7 @@ Vor der Berechnung der Obergrenzen nach Absatz 1 Buchstaben b und c:
 Aktiva der Kategorien 1 und 2, die im Ausland emittierte Wertpapiere, Anleihen oder Schuldverschreibungen darstellen, dürfen nur an den Bestand der HQLA angerechnet werden, wenn sie:
 
 - a. nach den Anforderungen der entsprechenden ausländischen Regulierung HQLA-Qualität aufweisen; oder
-- b. von der SNB als repofähig anerkannt sind.[^29]
+- b. von der SNB als repofähig anerkannt sind.[^30]
 
 <sup>6</sup> Massgeblich für die Erfüllung der LCR sind, unabhängig von ihrer Restlaufzeit, die HQLA, die gemäss Stressszenario am ersten Tag des 30-Tage-Horizonts gehalten werden. Nicht berücksichtigt werden HQLA, die nach Artikel 15*e* glattzustellen sind.
 
@@ -277,13 +267,13 @@ Die FINMA regelt:
 
 - a. welche Eigenschaften der HQLA ausschlaggebend dafür sind, damit auch gemäss Stressszenario in einem 30-Tage-Horizont zuverlässig Liquidität beschafft werden kann;
 - b. die operativen Anforderungen, denen die Bewirtschaftung der HQLA genügen muss, damit auch gemäss Stressszenario in einem 30-Tage-Horizont zuverlässig Liquidität beschafft werden kann;
-- c.[^30] die Vorgaben für eine angemessene Diversifizierung der HQLA.
+- c.[^31] die Vorgaben für eine angemessene Diversifizierung der HQLA.
 
 ###### Art. 15e HQLA: Glattstellung
 
 <sup>1</sup> Besicherte Finanzierungsgeschäfte werden glattgestellt, wenn sie den Austausch von HQLA beinhalten und innert 30 Kalendertagen fällig werden.
 
-<sup>2</sup> Als besicherte Finanzierungsgeschäfte gelten Sicherheitenswaps und Wertpapierfinanzierungen wie Repo-Geschäfte, Wertpapierleihgeschäfte und Wertpapierkredite.[^31]
+<sup>2</sup> Als besicherte Finanzierungsgeschäfte gelten Sicherheitenswaps und Wertpapierfinanzierungen wie Repo-Geschäfte, Wertpapierleihgeschäfte und Wertpapierkredite.[^32]
 
 <sup>3</sup> Liquiditätsabschöpfende Geschäfte der SNB werden unabhängig von der Art der Besicherung glattgestellt, falls sie innert 30 Kalendertagen fällig werden. Liquiditätszuführende Geschäfte der SNB werden nur glattgestellt, wenn sie durch HQLA besichert sind und innert 30 Kalendertagen fällig werden.
 
@@ -291,13 +281,13 @@ Die FINMA regelt:
 
 <sup>5</sup> Für Geschäfte mit der SNB, die eine vertragliche Kündigungsmöglichkeit enthalten, ist die Kündigungsfrist zur Bestimmung der Restlaufzeit massgebend.
 
-<sup>6</sup> Die FINMA erlässt technische Ausführungsbestimmungen für besicherte Finanzierungsgeschäfte in Fremdwährungen, in denen die Bank kein Konto bei der entsprechenden ausländischen Zentralbank besitzt.[^32]
+<sup>6</sup> Die FINMA erlässt technische Ausführungsbestimmungen für besicherte Finanzierungsgeschäfte in Fremdwährungen, in denen die Bank kein Konto bei der entsprechenden ausländischen Zentralbank besitzt.[^33]
 
 ###### Art. 16 Nettomittelabfluss
 
 <sup>1</sup> Der Nettomittelabfluss berechnet sich aus den gesamten Mittelabflüssen, die gemäss Stressszenario im 30-Tage-Horizont zu erwarten sind, abzüglich der gesamten Mittelzuflüsse, die im gleichen Zeitraum zu erwarten sind.
 
-<sup>2</sup> Bei der Berechnung dürfen die zu erwartenden Mittelzuflüsse nur bis zu einer Gesamthöhe von 75 Prozent der zu erwartenden Mittelabflüsse berücksichtigt werden. Die FINMA kann Wertpapierhäuser ohne Zentralbankkonto auf Antrag von dieser Begrenzung befreien.[^33]
+<sup>2</sup> Bei der Berechnung dürfen die zu erwartenden Mittelzuflüsse nur bis zu einer Gesamthöhe von 75 Prozent der zu erwartenden Mittelabflüsse berücksichtigt werden. Die FINMA kann Wertpapierhäuser ohne Zentralbankkonto auf Antrag von dieser Begrenzung befreien.[^34]
 
 <sup>3</sup> Die Mittelabflüsse berechnen sich, indem die Bilanz- und die Ausserbilanzpositionen entsprechend ihrer Abflusskategorie mit den massgeblichen Abflussraten nach Anhang 2 gewichtet werden.
 
@@ -355,9 +345,9 @@ Die FINMA regelt:
 
 <sup>5</sup> Die FINMA kann für Banken, die den geforderten Erfüllungsgrad unterschreiten, untermonatige Meldungen zur LCR mit einer zeitnahen Einreichungsfrist festlegen und zusätzliche Meldungen zur Liquiditätssituation definieren, die der Dauer und dem Ausmass der LCR-Unterschreitung angemessen sind.
 
-###### Art. 17c[^34] Liquiditätsnachweis
+###### Art. 17c[^35] Liquiditätsnachweis
 
-<sup>1</sup> Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfüllung der LCR (Liquiditätsnachweis). Sie kann für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^35] Erleichterungen vorsehen.
+<sup>1</sup> Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfüllung der LCR (Liquiditätsnachweis). Sie kann für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^36] Erleichterungen vorsehen.
 
 <sup>2</sup> Die Banken stützen sich für die Bewertung der im Liquiditätsnachweis aufgeführten Positionen auf den gemäss den Rechnungslegungsvorschriften erstellten Abschluss.
 
@@ -380,7 +370,7 @@ Die FINMA kann für Mittelab- und -zuflüsse zwischen einer Muttergesellschaft u
 
 ###### Art. 17e Offenlegung
 
-<sup>1</sup> Die Banken informieren die Öffentlichkeit regelmässig in angemessener Weise über ihre Liquiditätssituation und ihre LCR.[^36]
+<sup>1</sup> Die Banken informieren die Öffentlichkeit regelmässig in angemessener Weise über ihre Liquiditätssituation und ihre LCR.[^37]
 
 <sup>2</sup> Systemrelevante Banken legen die LCR als Tagesdurchschnitt der letzten 90 Tage offen. Besteht die Pflicht zu einer nur halbjährlichen Offenlegung, so sind die täglichen Daten der letzten 180 Tage zu verwenden.
 
@@ -388,19 +378,191 @@ Die FINMA kann für Mittelab- und -zuflüsse zwischen einer Muttergesellschaft u
 
 <sup>4</sup> Die FINMA regelt die Einzelheiten der Offenlegung. Sie bestimmt insbesondere, welche LCR-relevanten Informationen zusätzlich zur LCR offenzulegen sind.
 
-###### Art. 17f Prüfgesellschaften
+## 2a. Abschnitt: Quantitative Anforderungen: Finanzierungsquote[^38]
 
-Die Prüfgesellschaft hat die Richtigkeit der gemeldeten Daten des Liquiditätsnachweises und die Einhaltung der LCR gemäss den Vorgaben zum Prüfwesen zu bestätigen.
+###### Art. 17f[^39] Finanzierungsquote
+
+<sup>1</sup> Mit der Finanzierungsquote *(Net Stable Funding Ratio*, NSFR) soll sichergestellt werden, dass die stabile Finanzierung einer Bank über einen einjährigen Zeithorizont dauernd gewährleistet ist.
+
+<sup>2</sup> Die Finanzierung ist stabil, wenn die Aktiva sowie die Ausserbilanzpositionen nach Anhang 5 Ziffern 8, 9.1 und 9.2 dauerhaft und tragfähig finanziert sind.
+
+###### Art. 17g[^40] Berechnung der NSFR
+
+Die NSFR entspricht dem Quotienten aus:
+
+- a. der verfügbaren stabilen Finanzierung *(Available Stable Funding*, ASF) im Zähler;
+- b. der erforderlichen stabilen Finanzierung *(Required Stable Funding*, RSF) im Nenner.
+
+###### Art. 17h[^41] Erfüllung der Anforderungen an die NSFR
+
+<sup>1</sup> Die Bank erfüllt die Anforderungen an die NSFR, wenn der Quotient nach Artikel 17*g* mindestens 1 ist.
+
+<sup>2</sup> Die NSFR ist auf Stufe Finanzgruppe und auf Stufe Einzelinstitut für die Gesamtheit der Positionen nach den Artikeln 17*k* und 17*m* über sämtliche Währungen umgerechnet in Schweizerfranken zu erfüllen.
+
+<sup>3</sup>
+
+Für Einzelinstitute, die zu einer Finanzgruppe gehören, kann die FINMA zulassen, dass:
+
+- a. die Anforderungen an die NSFR aggregiert über mehrere in der Schweiz domizilierte Einzelinstitute erfüllt werden; oder
+- b. überschüssige Finanzierung eines in der Schweiz domizilierten Einzelinstituts für ein anderes in der Schweiz domiziliertes Einzelinstitut angerechnet wird.
+
+<sup>4</sup> Die Einzelinstitute nach Absatz 3, die in der Schweiz domiziliert sind, müssen jedoch eigenständig mindestens eine NSFR von 0,8 aufweisen.
+
+<sup>5</sup> Einzelinstitute mit wesentlichen inländischen systemrelevanten Funktionen müssen in jedem Fall auch eigenständig die NSFR erfüllen.
+
+<sup>6</sup> Artikel 14 Absätze 3–6 gilt sinngemäss.
+
+###### Art. 17i[^42] Berechnung besicherter Finanzierungsgeschäfte
+
+<sup>1</sup> Wertpapiere, die die Bank aus Reverse-Repo-Geschäften und Sicherheitenswaps erhält, sind nur dann als Aktiva zu erfassen, wenn die Bank Inhaberin der mit den Wertpapieren verbundenen Rechte wird und das Marktrisiko der Wertpapiere trägt.
+
+<sup>2</sup> Wertpapiere, die die Bank im Rahmen von Repo-Geschäften und Sicherheitenswaps verleiht und die dadurch belastet werden, sind nur dann als Aktiva zu erfassen, wenn die Bank Inhaberin der mit den Wertpapieren verbundenen Rechte bleibt und das Marktrisiko der Wertpapiere trägt.
+
+<sup>3</sup>
+
+Forderungen und Verbindlichkeiten dürfen nur miteinander verrechnet werden, wenn:
+
+- a. es sich um ein besichertes Finanzierungsgeschäft mit ein und derselben Gegenpartei handelt; und
+- b. die Bedingungen nach Absatz 33(i) des Basler Regelwerks zur Höchstverschuldungsquote *(Leverage Ratio)*[^43] erfüllt sind.
+
+<sup>4</sup>
+
+Die FINMA erlässt Ausführungsbestimmungen für die Berechnung:
+
+- a. in den Fällen, in denen die Restlaufzeit der belasteten Wertpapiere kürzer ist als die Laufzeit des besicherten Finanzierungsgeschäfts;
+- b. von teilweise besicherten Finanzierungsgeschäften;
+- c. von besicherten Finanzierungsgeschäften ohne Laufzeitbeschränkung.
+
+###### Art. 17j[^44] Berechnung von Verbindlichkeiten und Forderungen aus Derivatgeschäften
+
+<sup>1</sup> Verbindlichkeiten aus Derivatgeschäften berechnen sich anhand der negativen Wiederbeschaffungswerte der ausstehenden Kontrakte zum Marktpreis.
+
+<sup>2</sup> Forderungen aus Derivatgeschäften berechnen sich anhand der positiven Wiederbeschaffungswerte der ausstehenden Kontrakte zum Marktpreis.
+
+<sup>3</sup> Bestehen Verrechnungsvereinbarungen zwischen der Bank und ihrer Gegenpartei, die die Bedingungen der Absätze 8 und 9 im Anhang des Basler Regelwerks zur Leverage Ratio[^45] erfüllen, so sind für die durch diese Vereinbarungen gedeckten Derivategeschäfte die Netto-Wiederbeschaffungswerte massgeblich.
+
+<sup>4</sup> Bei der Berechnung der Verbindlichkeiten aus Derivatgeschäften sind die in Form von Nachschusszahlungen hinterlegten Sicherheiten unabhängig von der Art der Sicherheit vom Betrag des negativen Wiederbeschaffungswerts abzuziehen.
+
+<sup>5</sup> Bei der Berechnung der Forderungen aus Derivatgeschäften dürfen keine erhaltenen Sicherheiten vom Betrag des positiven Wiederbeschaffungswerts abgezogen werden, es sei denn, die Bank hat Sicherheiten aus Nachschusszahlungen in Form von Aktiva der Kategorie 1 nach Artikel 15*a* erhalten und die weiteren Bedingungen nach Absatz 25 des Basler Regelwerks zur Leverage Ratio sind erfüllt.
+
+###### Art. 17k[^46] Berechnung der ASF
+
+<sup>1</sup>
+
+Der Betrag der ASF berechnet sich, indem:
+
+- a. die Buchwerte der Verbindlichkeiten und des Eigenkapitals den ASF-Kategorien nach Anhang 4 zugewiesen und durch Multiplikation mit dem jeweiligen ASF-Faktor gewichtet werden; und
+- b. die nach Buchstabe a gewichteten Buchwerte über alle ASF-Kategorien addiert werden.
+
+<sup>2</sup> Der Buchwert von Eigenkapitalinstrumenten und Verbindlichkeiten, die anrechenbare Eigenmittel nach den Artikeln 21–30 ERV[^47] sind, bestimmt sich nach dem Wert vor Anwendung der Korrekturen nach den Artikeln 31–40 ERV.
+
+###### Art. 17l[^48] Bestimmung der Restlaufzeit von Eigenkapitalinstrumenten und Verbindlichkeiten
+
+<sup>1</sup> Bestehen bei Eigenkapitalinstrumenten und Verbindlichkeiten für die Anlegerinnen und Anleger oder die Gläubigerinnen und Gläubiger Optionen auf Kündigung, vorzeitigen Rückkauf oder Auflösung, so ist für die Bestimmung der Restlaufzeit davon auszugehen, dass die Optionen zum frühestmöglichen Zeitpunkt ausgeübt werden.
+
+<sup>2</sup> Besteht die Markterwartung von Anlegerinnen und Anlegern oder Gläubigerinnen und Gläubigern, dass die Bank namentlich aus Reputationsgründen Optionen zum Rückkauf von Eigenkapitalinstrumenten und von Verbindlichkeiten vor der vertraglich vereinbarten Fälligkeit ausübt, so sind die Eigenkapitalinstrumente und Verbindlichkeiten der ASF-Kategorie nach Anhang 4 zuzuweisen, die der erwarteten verkürzten Restlaufzeit entspricht.
+
+<sup>3</sup> Bestehen Verlängerungsoptionen, so ist davon auszugehen, dass weder die Bank noch die Anlegerinnen und Anleger oder die Gläubigerinnen und Gläubiger sie ausüben. Verlängerungsoptionen der Bank können dann berücksichtigt werden, wenn die Verlängerung keine negativen Reputationswirkungen nach sich zieht.
+
+<sup>4</sup> Für langfristige Verbindlichkeiten mit gestaffelten Fälligkeiten muss nur der Teil, der innerhalb eines Jahres fällig wird, der ASF-Kategorie mit einer Restlaufzeit von weniger als einem Jahr zugewiesen werden.
+
+<sup>5</sup> Kann ein Eigenkapitalinstrument oder eine Verbindlichkeit mehreren ASF-Kategorien zugeordnet werden, so ist die Kategorie mit dem niedrigsten ASF-Faktor massgebend.
+
+###### Art. 17m[^49] Berechnung der RSF
+
+<sup>1</sup>
+
+Der Betrag der RSF berechnet sich, indem:
+
+- a. die Buchwerte der Aktiva und Ausserbilanzpositionen den RSF-Kategorien nach Anhang 5 zugewiesen und durch Multiplikation mit dem jeweiligen RSF-Faktor gewichtet werden; und
+- b. die nach Buchstabe a gewichteten Buchwerte über alle RSF-Kategorien addiert werden.
+
+<sup>2</sup> Der Buchwert der Aktiva und Ausserbilanzpositionen berechnet sich nach ihrem im Abschluss ausgewiesenen Wert. Wertberichtigungen sind nach Absatz 52 des Standardansatzes unter Basel II und Absatz 12 des Basler Regelwerks zur Leverage Ratio[^50] zu berücksichtigen.
+
+<sup>3</sup> Bei der Berechnung des Buchwerts von lastenfreien Hypothekarforderungen für Wohnliegenschaften nach Anhang 5 Ziffer 5.1 sind die als Sicherheiten für Pfandbriefdarlehen nach PfG[^51] verpfändeten Aktiven gesamthaft in Abzug zu bringen.
+
+<sup>4</sup> Bei der Berechnung des Buchwerts von belasteten Hypothekarforderungen und der Dauer ihrer Belastung ist vom Buchwert und der Restlaufzeit der zu sichernden Pfandbriefdarlehen auszugehen.
+
+<sup>5</sup> Die FINMA erlässt Ausführungsbestimmungen zu den Berechnungen nach den Absätzen 3 und 4.
+
+<sup>6</sup> Sie kann auf Antrag der SNB die RSF-Faktoren von bestimmten Geschäften temporär reduzieren, soweit damit einer massgeblichen Erschwerung der Umsetzung der Geldpolitik entgegengewirkt werden kann.
+
+###### Art. 17n[^52] Bestimmung der Restlaufzeit von Aktiva und Ausserbilanzpositionen
+
+<sup>1</sup> Für die Bestimmung der Restlaufzeit von Aktiva und Ausserbilanzpositionen ist die vertraglich vereinbarte Laufzeit massgeblich.
+
+<sup>2</sup> Bestehen für die Gegenparteien oder die Schuldnerinnen und Schuldner Optionen auf Laufzeitverlängerung, so ist davon auszugehen, dass die Optionen ausgeübt werden. Beginnt die Laufzeitverlängerung ab dem Zeitpunkt der Ausübung einer Option, so ist davon auszugehen, dass die Gegenparteien oder die Schuldnerinnen und Schuldner die Option zum spätestmöglichen Zeitpunkt ausüben.
+
+<sup>3</sup> Besteht die Markterwartung von Gegenparteien oder Schuldnerinnen und Schuldnern, dass die Bank namentlich aus Reputationsgründen Optionen auf Laufzeitverlängerung ausübt, so sind die Aktiva und Ausserbilanzpositionen der RSF-Kategorie zuzuweisen, die der erwarteten verlängerten Restlaufzeit entspricht.
+
+<sup>4</sup> Bestehen Optionen auf vorzeitige Kündigung oder Rückzahlung, so ist davon auszugehen, dass die Bank, die Gegenparteien oder die Schuldnerinnen und Schuldner sie nicht ausüben.
+
+<sup>5</sup> Bei Tilgungsdarlehen, Ratenkrediten und Annuitätendarlehen darf nur der Teil, der innerhalb eines Jahres fällig wird, der RSF-Kategorie mit einer Restlaufzeit von weniger als einem Jahr zugewiesen werden.
+
+<sup>6</sup> Kann ein Aktivum oder eine Ausserbilanzposition mehreren RSF-Kategorien zugeordnet werden, so ist die Kategorie mit dem höchsten RSF-Faktor massgebend.
+
+###### Art. 17o[^53] Berechnung des Stichtags
+
+<sup>1</sup> Der für die Berechnung der NSFR massgebliche Stichtag ergibt sich aus den für die Bank massgeblichen Rechnungslegungsvorschriften.
+
+<sup>2</sup> Erlauben die Rechnungslegungsvorschriften der Bank sowohl das Erfüllungstags- als auch das Abschlusstagsprinzip, so kann die Bank das Erfüllungstagsprinzip auch dann anwenden, wenn die Rechnungslegung nach dem Abschlusstagsprinzip erfolgt.
+
+<sup>3</sup> Der ASF-Faktor für die aus dem Abschlusstagsprinzip entstehenden Verbindlichkeiten ergibt sich aus Anhang 4 Ziffer 6.4, der RSF-Faktor für die daraus entstehenden Forderungen aus Anhang 5 Ziffer 1.4.
+
+###### Art. 17p[^54] Bestimmung voneinander abhängiger Verbindlichkeiten und Forderungen
+
+<sup>1</sup> Die FINMA bestimmt die voneinander abhängigen Verbindlichkeiten und Forderungen, auf die ein ASF- und ein RSF-Faktor von 0 Prozent angewendet werden darf. Sie berücksichtigt dabei die internationalen Entwicklungen.
+
+<sup>2</sup>
+
+Die Anwendung eines ASF- und eines RSF-Faktors von 0 Prozent ist nur zulässig, wenn:
+
+- a. die einzelnen voneinander abhängigen Forderungen und Verbindlichkeiten klar identifizierbar sind;
+- b. die Laufzeit und der Grundbetrag der voneinander abhängigen Verbindlichkeiten und Forderungen identisch sind;
+- c. die aus der erhaltenen Finanzierung entstandene Verbindlichkeit mit der entsprechenden abhängigen Forderung übereinstimmt; und
+- d. die Gegenpartei einer Forderung nicht mit der Gegenpartei einer Verbindlichkeit identisch ist.
+
+###### Art. 17q[^55] Finanzierungsnachweis
+
+<sup>1</sup> Die FINMA bestimmt Form und Inhalt der Formulare für den Nachweis der Erfüllung der NSFR (Finanzierungsnachweis). Sie kann für Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^56] Erleichterungen vorsehen.
+
+<sup>2</sup> Die Banken stützen sich für die Bewertung der im Finanzierungsnachweis aufgeführten Positionen auf den gemäss den Rechnungslegungsvorschriften erstellten Abschluss.
+
+<sup>3</sup> Nicht systemrelevante Banken reichen den Finanzierungsnachweis quartalsweise innert 60 Kalendertagen ab dem letzten Kalendertag des Quartals bei der SNB ein. Banken der Kategorien 4 und 5 reichen ihn halbjährlich ein. Die FINMA kann einer Bank auf Antrag in begründeten Fällen erlauben, diesen Nachweis in grösseren Zeitabständen einzureichen.
+
+<sup>4</sup> Systemrelevante Banken reichen den Finanzierungsnachweis monatlich innert 30 Kalendertagen ab dem letzten Kalendertag des Monats bei der SNB ein.
+
+<sup>5</sup> Die FINMA kann gesonderte Meldepflichten für Banken festsetzen, die sich nach Artikel 14 Absatz 5 zu einem bedeutenden Teil über Niederlassungen im Ausland finanzieren.
+
+###### Art. 17r[^57] Gruppeninterne Finanzierungen
+
+Die FINMA kann für Finanzierungen innerhalb derselben Finanzgruppe von den Anhängen 4 und 5 abweichende ASF-Faktoren und RSF-Faktoren festlegen, namentlich wenn:
+
+- a. die gruppeninterne Gegenpartei selbst keine ausreichende stabile Finanzierung aufweist;
+- b. hierdurch nachteilige Effekte von Finanzierungen innerhalb derselben Finanzgruppe durch die asymmetrische Behandlung von Transaktionen mit Laufzeiten von bis zu sechs Monaten ausgeglichen werden; oder
+- c. es sich um gruppeninterne Eventualverpflichtungen aus Garantien entsprechend Anhang 5 Ziffer 9.2 handelt.
+
+###### Art. 17s[^58] Offenlegung
+
+<sup>1</sup> Die Banken informieren die Öffentlichkeit regelmässig in angemessener Weise über ihre Finanzierungssituation und ihre NSFR.
+
+<sup>2</sup> Die FINMA regelt die Einzelheiten der Offenlegung. Sie bestimmt insbesondere, welche NSFR-relevanten Informationen zusätzlich zur NSFR offenzulegen sind.
+
+## 2b. Abschnitt:[^59] Vereinfachung für besonders liquide <br>und gut kapitalisierte Banken der Kategorien 4 und 5
+
+###### Art. 17t
+
+Banken der Kategorien 4 und 5 nach Anhang 3 BankV[^60], die nach Artikel 47*a* ERV[^61] von der Einhaltung der Bestimmungen über die erforderlichen Eigenmittel dispensiert sind, sind auch von der Einhaltung der Bestimmungen über die Finanzierungsquote nach den Artikeln 17*f*–17*s* befreit.
 
 ## 3. Abschnitt: Quantitative Anforderung für privilegierte Einlagen
 
-###### Art. 18[^37]
+###### Art. 18[^62]
 
 <sup>1</sup>
 
 Die Banken melden der FINMA im Rahmen des allgemeinen Meldewesens die Summe:
 
-- a.[^38] der per Abschluss des Geschäftsjahres in den Bilanzpositionen nach Anhang 1 Ziffern 2.3 und 2.7 BankV[^39] ausgewiesenen Einlagen;
+- a.[^63] der per Abschluss des Geschäftsjahres in den Bilanzpositionen nach Anhang 1 Ziffern 2.3 und 2.7 BankV[^64] ausgewiesenen Einlagen;
 - b. der Einlagen nach Buchstabe a, die nach Artikel 37*a* BankG privilegiert sind;
 - c. der Einlagen nach Buchstabe b, die nach Artikel 37*h* BankG gesichert sind.
 
@@ -410,6 +572,25 @@ Die Banken melden der FINMA im Rahmen des allgemeinen Meldewesens die Summe:
 
 <sup>4</sup> Die FINMA kann ausnahmsweise verlangen, dass einzelne Banken den nach Absatz 1 Buchstabe c zu meldenden Betrag in geeigneter Weise offenlegen, wenn dies zum Schutz der nicht privilegierten Gläubigerinnen und Gläubiger als notwendig erscheint.
 
+## 4. Abschnitt:[^65] Beobachtungskennzahlen
+
+###### Art. 18a
+
+Die FINMA kann neben den Angaben zur LCR und zur NSFR Angaben zu weiteren Beobachtungskennzahlen auf den Stufen Finanzgruppe und Einzelinstitut unter Berücksichtigung von Grösse sowie Art, Umfang, Komplexität und Risikogehalt der Geschäftsaktivitäten einer Bank erheben, sofern sie für die Umsetzung dieser Verordnung erforderlich sind.
+
+## 5. Abschnitt:[^66] Aufgaben der Prüfgesellschaft
+
+###### Art. 18b
+
+<sup>1</sup>
+
+Die Prüfgesellschaft prüft gemäss den Vorgaben zum Prüfwesen, ob:
+
+- a. die qualitativen und quantitativen Anforderungen nach dieser Verordnung und den Ausführungsbestimmungen der FINMA erfüllt sind; und
+- b. die Angaben des Liquiditätsnachweises, des Finanzierungsnachweises und, sofern durch die FINMA gefordert, auch zu den Beobachtungskennzahlen richtig sind.
+
+<sup>2</sup> Sie bestätigt das Prüfergebnis.
+
 # 4. Kapitel: Besondere Bestimmungen für systemrelevante Banken
 
 ## 1. Abschnitt: Allgemeines
@@ -418,7 +599,7 @@ Die Banken melden der FINMA im Rahmen des allgemeinen Meldewesens die Summe:
 
 <sup>1</sup> Systemrelevante Banken müssen in der Lage sein, ihre Zahlungsverpflichtungen auch in aussergewöhnlichen Belastungssituationen zu erfüllen.
 
-<sup>2</sup> Sie haben neben den für alle Banken geltenden Anforderungen die besonderen quantitativen Liquiditätsanforderungen nach diesem Kapitel zu erfüllen.[^40]
+<sup>2</sup> Sie haben neben den für alle Banken geltenden Anforderungen die besonderen quantitativen Liquiditätsanforderungen nach diesem Kapitel zu erfüllen.[^67]
 
 ###### Art. 20 Konsolidierungskreis
 
@@ -475,7 +656,7 @@ Im 7-Tage-Horizont liegt eine Liquiditätslücke vor, wenn die Liquiditätsabfl�
 
 Der primäre Teil setzt sich zusammen aus:
 
-- a.[^41] Schuldpapieren von Staaten oder Zentralbanken und Schuldpapieren der Bank für Internationalen Zahlungsausgleich, des Internationalen Währungsfonds und multilateralen Entwicklungsbanken, die gemäss den Vorschriften zur Eigenmittelunterlegung ein Risikogewicht von 0 Prozent erhalten;
+- a.[^68] Schuldpapieren von Staaten oder Zentralbanken und Schuldpapieren der Bank für Internationalen Zahlungsausgleich, des Internationalen Währungsfonds und multilateralen Entwicklungsbanken, die gemäss den Vorschriften zur Eigenmittelunterlegung ein Risikogewicht von 0 Prozent erhalten;
 - b. Pfandbriefanleihen, begeben durch die Pfandbriefzentrale der schweizerischen Kantonalbanken AG oder die Pfandbriefbank schweizerischer Hypothekarinstitute AG;
 - c. Giroguthaben bei Zentralbanken und Bargeld.
 
@@ -523,13 +704,13 @@ Systemrelevante Banken weisen ihre Liquiditätssituation nach den Artikeln 23–
 - b. Liquiditätssituation unter dem vorgegebenen Stressszenario auf Stufe Einzelinstitut unter Einschluss aller Niederlassungen;
 - c. Liquiditätssituation unter dem vorgegebenen Stressszenario auf Stufe Einzelinstitut ohne Niederlassungen im Ausland;
 - d. Aufgliederung der liquiden, unbelasteten und frei verfügbaren Wertpapiere nach ISIN-Länderidentifikationsnummer auf Stufe Einzelinstitut ohne Niederlassungen im Ausland;
-- e.[^42] Liquiditätssituation entsprechend den Buchstaben a–c für ein Stressszenario, in dem besicherte Finanzierungen auf dem Repomarkt weiterhin möglich sind.
+- e.[^69] Liquiditätssituation entsprechend den Buchstaben a–c für ein Stressszenario, in dem besicherte Finanzierungen auf dem Repomarkt weiterhin möglich sind.
 
 <sup>2</sup> Systemrelevante Banken reichen der FINMA und der SNB zusätzlich monatlich, jeweils spätestens am letzten Kalendertag des Folgemonats, einen Bericht ein, der die wichtigsten Änderungen der Liquiditätssituation im Vergleich zum Vormonat beschreibt und die Gründe dafür aufzeigt.
 
 <sup>3</sup> Die FINMA bestimmt die Form der Berichterstattung.
 
-###### Art. 28a[^43] Innertagesliquidität
+###### Art. 28a[^70] Innertagesliquidität
 
 - [tab] Die FINMA kann Angaben zur Innertagesliquidität erheben.
 
@@ -549,9 +730,9 @@ Die FINMA zieht die SNB beim Vollzug dieser Verordnung beratend bei.
 
 <sup>1</sup> In den vom Basler Ausschuss vorgesehenen Beobachtungsperioden kann die FINMA von allen Banken eine darauf abgestimmte Berichterstattung verlangen.
 
-<sup>2</sup> Die Beobachtungsperiode endet gemäss den Vorgaben des Basler Ausschusses[^44], spätestens aber mit Einführung der NSFR.[^45]
+<sup>2</sup> Die Beobachtungsperiode endet gemäss den Vorgaben des Basler Ausschusses[^71], spätestens aber mit Einführung der NSFR.[^72]
 
-###### Art. 31a[^46] Übergangsbestimmungen zur Änderung vom 25. Juni 2014
+###### Art. 31a[^73] Übergangsbestimmungen zur Änderung vom 25. Juni 2014
 
 <sup>1</sup>
 
@@ -564,9 +745,13 @@ Die nicht systemrelevanten Banken erfüllen die LCR nach Artikel 14 Absätze 1 u
 
 <sup>2</sup> Die nicht systemrelevanten Banken reichen den Liquiditätsnachweis nach Artikel 17*c*im Jahr 2015 erstmals am 2. März und für die übrigen Monate des Jahres 2015 spätestens am 30. Kalendertag des Folgemonats bei der SNB ein.
 
+###### Art. 31b[^74] Übergangsbestimmung zur Änderung vom 11. September 2020
+
+Das Eidgenössische Finanzdepartement überprüft die Artikel 17*h* Absatz 3, 17*p* Absatz 2 Buchstabe b und die RSF-Faktoren nach Anhang 5 Ziffer 2 und 3.4 im Hinblick auf die Vergleichbarkeit und den Grad der Umsetzung in Rechtsordnungen von mass-geblichen ausländischen Finanzplätzen. Es erstattet dem Bundesrat, sobald es über gefestigte Kenntnisse verfügt, spätestens aber im Juni 2022, darüber Bericht und zeigt den allfälligen regulatorischen Anpassungsbedarf auf.
+
 ###### Art. 32 Änderung bisherigen Rechts
 
-…[^47]
+...[^75]
 
 ###### Art. 33 Inkrafttreten
 
@@ -640,7 +825,7 @@ Anhang 2
 | 2.6 Unbesicherte Schuldverschreibungen |  | 100 |
 | 2.7 Zusätzliche notwendige Einlagen in Zentralbankreserven |  | 100 |
 | 3. Besicherte Transaktionen und Sicherheitenswaps, die innert 30 Kalendertagen fällig werden, und bei denen die Sicherheiten nicht zur Deckung von Short-Positionen verwendet werden |  |  |
-| 3.1 Besicherte Finanzierungsgeschäfte mit der SNB, die durch Aktiva der Kategorie 2b oder Wertpapiere, die nicht HQLA sind («Nicht-HQLA»), besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden |  | 0 |
+| 3.1 Besicherte Finanzierungsgeschäfte mit der SNB, die durch Aktiva der Kategorie 2*b* oder Aktiva, die nicht HQLA sind («Nicht-HQLA»), besichert sind, und Sicherheitenswaps, die den Austausch von Aktiva der gleichen Kategorie beinhalten und nicht glattgestellt werden |  | 0 |
 | 3.2 Besicherte Finanzierungsgeschäfte, die durch Aktiva der Kategorie 2b oder Nicht-HQLA besichert sind und deren Gegenpartei: |  |  |
 | – die eigene Zentralregierung oder multilaterale Entwicklungsbanken sind; oder |  |  |
 | – inländische untergeordnete Gebietskörperschaften oder sonstige öffentlich-rechtliche Körperschaften mit einem Risikogewicht von höchstens <br>20 Prozent sind |  | 25 |
@@ -662,7 +847,7 @@ Anhang 2
 | 5.3 Erhöhter Liquiditätsbedarf aufgrund überschüssiger Sicherheiten, die von einer Bank im Zusammenhang mit Derivatgeschäften und anderen Transaktionen gehalten werden und die von der Gegenpartei vertraglich jederzeit zurückgerufen werden können |  | 100 |
 | 5.4 Erhöhter Liquiditätsbedarf im Zusammenhang mit Sicherheiten für Derivatgeschäfte und anderen Transaktionen, die von der meldepflichtigen Bank vertraglich geschuldet sind |  | 100 |
 | 5.5 Erhöhter Liquiditätsbedarf im Zusammenhang mit Derivatgeschäften und anderen Transaktionen, die eine Substitution der Sicherheiten durch die Gegenpartei mit Aktiva erlauben, die Nicht-HQLA sind |  | 100 |
-| 5.6 Erhöhter Liquiditätsbedarf aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Transaktionen |  | 100 Prozent des grössten absoluten Nettomittelabflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 Prozent nach internem Modellansatz |
+| 5.6 Erhöhter Liquiditätsbedarf aufgrund von Marktwertveränderungen bei Derivatgeschäften und anderen Transaktionen |  | 100 % des grössten absoluten Nettomittelflusses von Sicherheiten innert 30 Kalendertagen der letzten 24 Monate oder 100 % nach internem Modellansatz |
 | 5.7 Erhöhter Liquiditätsbedarf aufgrund von Bewertungsänderungen auf für Derivatgeschäfte und andere Transaktionen gestellte Sicherheiten, welche nicht Aktiva der Kategorie 1 sind |  | 20 |
 | 6. Verlust von Finanzierungsmöglichkeiten bei <br>forderungsunterlegten Wertpapieren *(Asset-Backed Securities, ABS),* gedeckten Schuldverschreibungen und sonstigen strukturierten Finanzierungsinstrumenten (dies gilt für alle innert 30 Kalendertagen fällig werden den Beträge und zurückgegebenen <br>Vermögenswerte) |  | 100 |
 | 7. Verlust von Finanzierungsmöglichkeiten aus <br>forderungsbesicherten Geldmarktpapieren *(Asset Backed Commercial Papers, ABCP),* Zweckgesellschaften *(Conduits),* Wertpapierfinanzierungs-vehikeln *(Securities Investment Vehicles)* und anderen <br>ähnlichen Finanzierungsfazilitäten |  |  |
@@ -682,7 +867,7 @@ Anhang 2
 | 8.1.5 gegenüber der schweizerischen Einlagensicherung |  | 50 |
 | 8.1.6 gegenüber allen anderen juristischen Personen und Geschäftskunden einschliesslich mit Finanzinstituten verbundener Gesellschaften |  | 100 |
 | 8.2 Verbindlichkeiten aus unbedingt widerrufbaren, nicht beanspruchten und nicht fest zugesagten Kredit- und <br>Liquiditätsfazilitäten |  | 0 |
-| 9. Sonstige Eventualverpflichtungen zur Mittelbereitstellung wie Garantien, Akkreditive, widerrufbare Kredit- und Liquiditätsfazilitäten |  |  |
+| 9. Sonstige Eventualverpflichtungen zur Mittelbereitstellung wie Garantien und Akkreditive |  |  |
 | 9.1 Handelsfinanzierung (vergangenheitsbezogener Ansatz) |  | 100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags |
 | 9.2 Garantien und Akkreditive, die nicht mit Handelsfinanzierungen zusammenhängen (vergangenheitsbezogener Ansatz) |  | 100 Prozent des durchschnittlichen Nettomittelabflusses über das gesamte Portfolio innert 30 Kalendertagen der letzten 24 Monate oder 5 Prozent des ausstehenden Nominalbetrags |
 | 9.3 Nicht vertragliche Verpflichtungen wie: |  |  |
@@ -697,7 +882,6 @@ Anhang 2
 | 12. Short-Positionen der Bank gedeckt durch besicherte Finanzierungsgeschäfte |  | 0 |
 | 13. Sonstige vertragliche Mittelabflüsse innert 30 Tagen (wie Abflüsse zur Deckung von ungedeckten Wertpapierfinanzierungen, ungedeckten Short-Positionen, Dividenden oder vertraglichen Zinszahlungen) |  | 100 |
 | 14. Vertragliche Verpflichtungen, Kreditausleihungen zu erneuern *(**«*Rollover*»**),*wenn diese vertraglichen Verpflichtungen nicht bereits in anderen Abflusskategorien erfasst sind: |  |  |
-| [tab] |  |  |
 | 14.1 gegenüber Privatkundinnen und Privatkunden, Kleinunternehmen, Nichtfinanzunternehmen und anderen juristischen Personen einschliesslich mit Finanzinstituten verbundener Gesellschaften |  | 100 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. positiv ist. 0 Prozent, wenn die Differenz zwischen den Abflüssen nach 14.1 und der Hälfte der Zuflüsse gemäss Anhang 3, Ziffer 5.1 und 5.2. negativ ist. |
 | 14.2 gegenüber Finanzinstituten |  | 100 |
 | 15. Gruppeninterne Mittelabflüsse <br>(nur für Einzelinstitut) |  | <br>100 |
@@ -720,13 +904,110 @@ Anhang 3
 | 2. Innert 30 Kalendertagen fällig werdende, besicherte Finanzierungsgeschäfte, Margenkredite und Sicherheitenswaps, wenn die Sicherheiten zur Deckung von Short Positionen verwendet werden |  | 0 |
 | 3. Der berichtenden Bank gewährte Kredit- und Liquiditätsfazilitäten |  | 0 |
 | 4. Operative Einlagen bei anderen Finanzinstituten (einschliesslich Einlagen beim Zentralinstitut eines Finanzverbundes) |  | 0 |
-| [tab] | [tab] | [tab] |
 | 5. Sonstige Zuflüsse nach Gegenpartei |  |  |
 | 5.1 Vertragliche Forderungen gegenüber Privatkundinnen und Privatkunden und Kleinunternehmen |  | 50 |
 | 5.2 Vertragliche Forderungen gegenüber Nicht-Finanzinstituten und allen anderen juristischen Personen aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten |  | 50 |
 | 5.3 Vertragliche Forderungen gegenüber Finanzinstituten und Zentralbanken aus anderen Geschäften als den in den obigen Zuflusskategorien aufgeführten |  | 100 |
 | 6. Sonstige vertragliche Mittelzuflüsse innert 30 Kalendertagen |  |  |
+| 6.1 Nettomittelzufluss aus Derivatgeschäften |  | 100 |
+| 6.2 Vertragliche Zuflüsse aus innert 30 Kalendertagen fällig werdenden Wertpapieren, die nicht HQLA sind und die an keiner anderen Stelle bereits berücksichtigt wurden |  | 100 |
+| 6.3 Vertraglich vereinbarte, unwiderrufliche und nicht bereits an anderer Stelle berücksichtigte Mittelzuflüsse innert der nächsten 30 Tage |  | 100 |
 | 7. Gruppeninterne Mittelzuflüsse innert 30 Kalendertagen (nur für Einzelinstitut) |  | 100 |
+
+Anhang 4
+
+(Art. 17*k*)
+
+# Gewichtungsfaktoren der verfügbaren stabilen Finanzierung (ASF)
+
+| ASF-Kategorien | Gewichtungsfaktor (in Prozent) |
+|---|---|
+| 1.1 Gesamtsumme aus hartem und zusätzlichem Kernkapital sowie aus Ergänzungskapital entsprechend den anrechenbaren Eigenmitteln nach den Artikeln 21–30 ERV[^76], vor Anwendung der Korrekturen nach den Artikeln 31–40 ERV und ohne den Anteil derjenigen Kapitalinstrumente des Ergänzungskapitals, deren Restlaufzeit kürzer als ein Jahr ist | 100 |
+| 1.2 Eigenkapitalinstrumente, die nicht unter die ASF-Kategorie 1.1 fallen, mit einer effektiven Restlaufzeit entsprechend den Bestimmungen von Artikel 17*l*von einem Jahr oder mehr | 100 |
+| 1.3 Verbindlichkeiten inklusive Termineinlagen sowie Aufnahmen besicherter und unbesicherter Mittel mit einer effektiven Restlaufzeit von einem Jahr oder mehr | 100 |
+| 1.4 Latente Steuerverbindlichkeiten *(deferred tax liabilities)*, wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, ein Jahr oder mehr in der Zukunft liegt. | 100 |
+| 1.5 Instrumente aus Minderheitsanteilen *(minority interests)* mit einer effektiven Restlaufzeit von einem Jahr oder mehr | 100 |
+| 2 Stabile Sichteinlagen und Termineinlagen von Privatkundinnen und -kunden sowie Kleinunternehmen mit einer Restlaufzeit von weniger als einem Jahr | 95 |
+| 3 Weniger stabile Sichteinlagen und Termineinlagen von Privatkundinnen und -kunden sowie Kleinunternehmen mit einer Restlaufzeit von weniger als einem Jahr | 90 |
+| 4 Einlagen von Banken aus einem genossenschaftlichen Finanzverbund bei ihrem Zentralinstitut, die sich aufgrund gemeinsamer Aufgabenerfüllung und gesetzlicher, statutarischer oder vertraglicher Bedingungen ergeben | 85 |
+| 5.1 Einlagen von Zentralregierungen, untergeordneten Gebietskörperschaften und sonstigen öffentlich-rechtlichen Körperschaften, multilateralen Entwicklungsbanken, nationalen Entwicklungsbanken sowie Nicht-Finanzinstituten sowie Aufnahmen unbesicherter und besicherter Mittel bei diesen Institutionen, mit einer Restlaufzeit von weniger als einem Jahr | 50 |
+| 5.2 Operative Einlagen | 50 |
+| 5.3 Alle übrigen Einlagen sowie Aufnahmen unbesicherter und besicherter Mittel, die nicht in den vorstehenden ASF-Kategorien enthalten sind, mit einer Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr, einschliesslich Einlagen von Zentralbanken und Finanzinstituten und Mittelaufnahmen <br>bei diesen | 50 |
+| 5.4 Latente Steuerverbindlichkeiten *(deferred tax liabilities)*, wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, mindestens sechs Monate und weniger als ein Jahr in der Zukunft liegt | 50 |
+| 5.5 Instrumente aus Minderheitsanteilen *(minority interests)* mit einer effektiven Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr | 50 |
+| 6.1 Alle Verbindlichkeiten und Eigenkapitalinstrumente mit einer Restlaufzeit von weniger als sechs Monaten, die nicht in den vorstehenden ASF-Kategorien enthalten sind, einschliesslich Einlagen von Zentralbanken und Finanzinstituten sowie Aufnahmen unbesicherter und besicherter Mittel bei diesen | 0 |
+| 6.2 Verbindlichkeiten ohne feste Laufzeit einschliesslich latenter Steuerverbindlichkeiten *(deferred tax liabilities)*, wenn das nächstmögliche Datum, an dem eine solche Verbindlichkeit fällig werden könnte, weniger als sechs Monate in der Zukunft liegt, und Instrumente aus Minderheitsanteilen *(minority interests)* mit einer effektiven Restlaufzeit von weniger als sechs Monaten | 0 |
+| 6.3 Verbindlichkeiten aus Derivatgeschäften nach Artikel 17*j* Absätze 1 und 4 abzüglich Forderungen aus Derivatgeschäften nach Artikel 17*j* Absätze 2 und 5, wenn die Verbindlichkeiten aus Derivatgeschäften grösser sind als die Forderungen aus Derivatgeschäften | 0 |
+| 6.4 Verbindlichkeiten aus einem nach dem Abschlusstagsprinzip verbuchten Kauf *(trade date payables)* von Finanzinstrumenten, Devisen und Rohstoffen: | 0 |
+| a. die innerhalb der standardmässigen Erfüllungsfrist oder des für die jeweilige Transaktion handelsüblichen Zeitraums erfüllt werden; oderb. bei deren Nichterfüllung zu erwarten ist, dass die Erfüllung noch erfolgt. |  |
+| 6.5 Bei Verbindlichkeiten aus Derivatgeschäften die erhaltenen Sicherheiten aus Ersteinschuss- und Nachschusszahlungen, die nicht mit Forderungen aus Derivatgeschäften verrechnet werden dürfen | 0 |
+| 6.6 Verbindlichkeiten, die nach Artikel 17*p* von Forderungen abhängig sind | 0 |
+
+Anhang 5
+
+(Art. 17*m*)
+
+# Gewichtungsfaktoren der erforderlichen stabilen Finanzierung (RSF)
+
+| RSF-Kategorien | Gewichtungsfaktor (in %) |
+|---|---|
+| 1.1 Unmittelbar verfügbare Münzen und Banknoten | [tab]0 |
+| 1.2 Zentralbankguthaben einschliesslich: | 0 |
+| a. der Mindestreserve, wenn die Regelung der betreffenden Zentralbank keine Haltung über einen längerfristigen Zeitraum verlangt; |  |
+| b. der Überschussreserve; und |  |
+| c. der Guthaben auf Girokonten bei der Zentralbank, die aus Repo-Geschäften resultieren. |  |
+| 1.3 Alle übrigen Forderungen gegenüber Zentralbanken mit einer Restlaufzeit von weniger als sechs Monaten, insbesondere Forderungen aus Schuldverschreibungen, die von Zentralbanken emittiert wurden | 0 |
+| 1.4 Forderungen aufgrund eines nach dem Abschlusstagsprinzip verbuchten Verkaufs *(trade date receivables)* von Finanzinstrumenten, Devisen und Rohstoffen: | 0 |
+| a. die innerhalb des standardmässigen Erfüllungszeitraums oder des für die jeweilige Transaktion handelsüblichen Zeitraums erfüllt werden; oder |  |
+| b. bei deren Nichterfüllung zu erwarten ist, dass die Erfüllung noch erfolgt. |  |
+| 1.5 Forderungen, die nach Artikel 17*p* von Verbindlichkeiten abhängig sind | 0 |
+| 1.6 Lastenfreie Aktiva der Kategorie 1 nach Artikel 15*a*, sofern sie nicht unter die RSF-Kategorien 1.1–1.3 fallen | 0 |
+| 1.7 Weniger als sechs Monate belastete Aktiva der Kategorie 1 nach Artikel 15*a* | 0 |
+| 1.8 Belastete Aktiva der Kategorie 1 nach Artikel 15*a* im Zusammenhang mit liquiditätszuführenden Operationen von Zentralbanken (aus Sicht der Zentralbank) | 0 |
+| 1.9 Unbedingt widerrufliche Kredit- und Liquiditätsfazilitäten für alle Kundinnen und Kunden | 0 |
+| [tab] |  |
+| [tab] |  |
+| 2 Unter Vorbehalt der RSF-Kategorie 3.4 lastenfreie und für weniger als sechs Monate belastete Einlagen bei Finanzinstituten sowie Ausleihungen an diese mit einer Restlaufzeit von weniger als sechs Monaten, wenn: | 10 |
+| a. die Einlagen sowie die Ausleihungen mit Aktiva der Kategorie 1 nach Artikel 15*a* oder Kategorie 2*a* nach Artikel 15*b* besichert sind; und |  |
+| b. die Bank die erhaltenen Sicherheiten während der gesamten Laufzeit der Einlage oder der Ausleihung frei weiter verpfänden kann *(rehypothecation).* |  |
+| 3.1 Lastenfreie Aktiva der Kategorie 2*a* nach Artikel 15*b* Absätze 1–4 | 15 |
+| 3.2 Für weniger als sechs Monate belastete Aktiva der Kategorie 2*a*nach Artikel 15*b* Absätze 1–4 | 15 |
+| 3.3 Belastete Aktiva der Kategorie 2*a* nach Artikel 15*b*im Zusammenhang mit liquiditätszuführenden Operationen von Zentralbanken (aus Sicht der Zentralbank) | 15 |
+| 3.4 Unter Vorbehalt der RSF-Kategorien 4.4 und 6.6 alle übrigen lastenfreien und für weniger als sechs Monate belasteten Einlagen bei Finanzinstituten sowie Ausleihungen an diese mit einer Restlaufzeit von weniger als sechs Monaten, die nicht unter die RSF-Kategorie 2 fallen | 15 |
+| 4.1 Lastenfreie und für weniger als sechs Monate belastete Aktiva der Kategorie 2*b* nach Artikel 15*b* Absätze 5 und 6 | 50 |
+| 4.2 Aktiva, die für mindestens sechs Monate und weniger als ein Jahr belastet sind und einen RSF-Faktor von 50 % oder weniger zugewiesen bekämen, wenn sie lastenfrei wären | 50 |
+| 4.3 Sämtliche Einlagen bei Finanzinstituten, Ausleihungen an diese sowie Forderungen gegenüber Zentralbanken mit einer Restlaufzeit von mindestens sechs Monaten und weniger als einem Jahr | 50 |
+| 4.4 Operative Einlagen bei anderen Finanzinstituten auf die ein ASF-Faktor von 50 % nach ASF-Kategorie 5.2 angewendet wird | 50 |
+| 4.5 Alle übrigen Aktiva mit einer Restlaufzeit von weniger als einem Jahr, welche lastenfrei oder für weniger als ein Jahr belastet sind. | 50 |
+| 5.1 Lastenfreie Hypothekarforderungen für Wohnliegenschaften mit einer Restlaufzeit von einem Jahr oder mehr und einem Risikogewicht von 35 % oder weniger nach dem Standardansatz unter Basel II für Kreditrisiken | 65 |
+| 5.2 Alle übrigen lastenfreien Einlagen sowie Ausleihungen: | 65 |
+| a. mit einer Restlaufzeit von einem Jahr oder mehr;b. mit einem Risikogewicht von 35 % oder weniger nach dem Standardansatz unter Basel II für Kreditrisiken; |  |
+| c. die nicht unter die RSF-Kategorien 2, 3.4, 4.3 oder 4.4 fallen; und |  |
+| d. die weder Einlagen bei Finanzinstituten noch Ausleihungen an diese darstellen. |  |
+| 5.3 Aktiva, die für weniger als ein Jahr belastet sind und unter die RSF-Kategorien 5.1 und 5.2 fielen, wenn sie lastenfrei wären | 65 |
+| 6.1 In bar, in Wertpapieren oder anderen Aktiva einbezahlte Ersteinschussmargen für Derivatgeschäfte und in bar oder in anderen Aktiva einbezahlte Beträge an den Ausfallfonds einer zentralen Gegenpartei, es sei denn, die in Wertpapieren oder anderen Aktiva einbezahlten Ersteinschussmargen für Derivatgeschäfte erhalten einen höheren RSF-Faktor. In diesem Fall gilt der höhere RSF-Faktor | 85 |
+| 6.2 Sonstige lastenfreie, nicht notleidende Einlagen sowie Ausleihungen mit einem Risikogewicht von mehr als 35 % nach dem Standardansatz unter Basel II für Kreditrisiken und mit einer Restlaufzeit von einem Jahr oder mehr, ohne Einlagen bei Finanzinstituten sowie Ausleihungen an diese | 85 |
+| 6.3 Lastenfreie, nicht ausgefallene Wertpapiere mit einer Restlaufzeit von mindestens einem Jahr, die nicht als HQLA zulässig sind, einschliesslich börsengehandelter Aktien, sofern sie nicht unter die RSF-Kategorie 5.1 fallen | 85 |
+| 6.4 Physisch gehandelte Rohstoffe einschliesslich Edelmetallen | 85 |
+| 6.5 Aktiva, die für weniger als ein Jahr belastet sind und unter <br>die RSF-Kategorien 6.1–6.4 fielen, wenn sie lastenfrei wären | 85 |
+| 6.6 Ausleihungen von Banken aus einem genossenschaftlichen Finanzverbund an ihr Zentralinstitut, die sich aus gemeinsamer Aufgabenerfüllung und gesetzlichen, statutarischen oder vertraglichen Bedingungen ergeben | 85 |
+| 7.1 Alle Aktiva, die für ein Jahr oder länger belastet sind | 100 |
+| 7.2 Forderungen aus Derivatgeschäften nach Artikel 17j Absätze 2 und 5, abzüglich Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absätze 1 und 4, wenn die Forderungen aus Derivatgeschäften grösser sind als die Verbindlichkeiten aus Derivatgeschäften | 100 |
+| 7.3 20 % des Bruttobetrages der Verbindlichkeiten aus Derivatgeschäften nach Artikel 17j Absatz 1 vor Abzug der geleisteten Nachschusszahlungen | 100 |
+| 7.4 Alle übrigen Aktiva, die nicht in den vorstehenden Kategorien enthalten sind, namentlich: | [tab]100 |
+| a. notleidende Einlagen; |  |
+| b. Einlagen bei Finanzinstituten sowie Ausleihungen an diese mit einer Restlaufzeit von einem Jahr oder mehr; |  |
+| c. nicht börsengehandelte Aktien; |  |
+| d. Sachanlagen; |  |
+| e. Positionen, die von den anrechenbaren Eigenmitteln abzuziehen sind; |  |
+| f. zurückbehaltene Forderungen; |  |
+| g. Versicherungsvermögenswerte (*insurance assets*); |  |
+| h. Beteiligungen an Tochtergesellschaften; |  |
+| i. ausgefallene Wertpapiere. |  |
+| 7.5 Aktiva, die für weniger als ein Jahr belastet sind und unter <br>die RSF-Kategorien 7.1–7.4 fielen, wenn sie lastenfrei wären | [tab]100 |
+| 8 Bedingt widerrufliche sowie unwiderrufliche Kredit- und Liquiditätsfazilitäten für alle Kundinnen und Kunden | 5 % des jeweils nicht <br>in Anspruch genommenen Teils |
+| 9.1 Eventualverpflichtungen im Zusammenhang mit Handelsfinanzierungen | 5 % des ausstehenden Nominalbetrags |
+| 9.2 Eventualverpflichtungen aus Garantien und Akkreditiven, – die nicht mit Handelsfinanzierungen zusammenhängen |  |
 
 [^1]: Fassung gemäss Anhang 1 Ziff. II 11 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 [^2]: SR 952.0
@@ -734,44 +1015,73 @@ Anhang 3
 [^4]: Fassung gemäss Anhang 1 Ziff. II 11 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 [^5]: Fassung gemäss Anhang 1 Ziff. II 11 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
 [^6]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^7]: Basler Ausschuss für Bankenaufsicht – Basel III: International framework for liquidity risk measurement, standards and monitoring, Dezember 2010, abrufbar unter www.bis.org/bcbs/basel3.htm
+[^7]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 1. Juli 2021 (AS 2020 3921).
 [^8]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
 [^9]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^10]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^11]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^12]: SR 952.02
-[^13]: Eingefügt durch Ziff. III der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
-[^14]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^15]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015, Art. 17e Abs. 2 und 3 in Kraft seit 1. Jan. 2017 (AS 2014 2321).
-[^16]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^17]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^18]: SR 952.02
-[^19]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^20]: SR 952.03
-[^21]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^22]: Ausdruck gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^23]: Basler Ausschuss für Bankenaufsicht – Basel II: International Convergence of Capital Measurement and Capital Standards A Revised Framework Comprehensive Version; abrufbar unter: www.bis.org > Monetary & financial stability > Basel Committee on Banking Supervision > Basel III > Related Information Basel II – June 2006 (comprehensive version)
-[^24]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7635).
-[^25]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^26]: SR 211.423.4
-[^27]: SR 952.03
-[^28]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^10]: SR 952.02
+[^11]: Eingefügt durch Ziff. III der V vom 27. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4623).
+[^12]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
+[^13]: Aufgehoben durch Ziff. I der V vom 11. Sept. 2020, mit Wirkung seit 1. Juli 2021 (AS 2020 3921).
+[^14]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015, Art. 17e Abs. 2 und 3 in Kraft seit 1. Jan. 2017 (AS 2014 2321).
+[^15]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^16]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^17]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^18]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^19]: SR 952.02
+[^20]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^21]: SR 952.03
+[^22]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^23]: Ausdruck gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^24]: Basler Ausschuss für Bankenaufsicht – Basel II: International Convergence of Capital Measurement and Capital Standards A Revised Framework Comprehensive Version; abrufbar unter: www.bis.org > Monetary & financial stability > Basel Committee on Banking Supervision > Basel III > Related Information Basel II – June 2006 (comprehensive version)
+[^25]: Aufgehoben durch Ziff. I der V vom 22. Nov. 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 7635).
+[^26]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^27]: SR 211.423.4
+[^28]: SR 952.03
 [^29]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
 [^30]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
 [^31]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^32]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^33]: Fassung gemäss Anhang 1 Ziff. II 11 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
-[^34]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^35]: SR 952.02
-[^36]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^37]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^38]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^39]: SR 952.02
-[^40]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^41]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^42]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^43]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
-[^44]: Basler Ausschuss für Bankenaufsicht - Basel III: The Liquidity Coverage Ratio and liquidity risk monitoring tools; abrufbar unter: www.bis.org > Monetary & financial stability > Basel Committee on Banking Supervision > Basel III > Basel III: Liquidity (January 2013)
-[^45]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^46]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
-[^47]: Die Änderung kann unter AS 2012 7251 konsultiert werden.
+[^32]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^33]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^34]: Fassung gemäss Anhang 1 Ziff. II 11 der Finanzinstitutsverordnung vom 6. Nov. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 4633).
+[^35]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^36]: SR 952.02
+[^37]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^38]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^39]: Eingefügt durch Ziff. I der V vom 25. Juni 2014 (AS 2014 2321). Fassung gemäss Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^40]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^41]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^42]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^43]: Basler Ausschuss für Bankenaufsicht (2014): Basel III Leverage Ratio Framework and Disclosure Requirements; abrufbar unter www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
+[^44]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^45]: Basler Ausschuss für Bankenaufsicht (2014): Basel III Leverage Ratio Framework and Disclosure Requirements; abrufbar unter www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
+[^46]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^47]: SR 952.03
+[^48]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^49]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^50]: Basler Ausschuss für Bankenaufsicht (2014): Basel III Leverage Ratio Framework and Disclosure Requirements; abrufbar unter www.bis.org > Committees & associations > Basel Committee on Banking Supervision > Publications
+[^51]: SR 211.423.4
+[^52]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^53]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^54]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^55]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^56]: SR 952.02
+[^57]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^58]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^59]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^60]: SR 952.02
+[^61]: SR 952.03
+[^62]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
+[^63]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^64]: SR 952.02
+[^65]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^66]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^67]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
+[^68]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^69]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^70]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7635).
+[^71]: Basler Ausschuss für Bankenaufsicht - Basel III: The Liquidity Coverage Ratio and liquidity risk monitoring tools; abrufbar unter: www.bis.org > Monetary & financial stability > Basel Committee on Banking Supervision > Basel III > Basel III: Liquidity (January 2013)
+[^72]: Fassung gemäss Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
+[^73]: Eingefügt durch Ziff. I der V vom 25. Juni 2014, in Kraft seit 1. Jan. 2015 (AS 2014 2321).
+[^74]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020, in Kraft seit 1. Juli 2021 (AS 2020 3921).
+[^75]: Die Änderung kann unter AS 2012 7251 konsultiert werden.
+[^76]: SR 952.03
