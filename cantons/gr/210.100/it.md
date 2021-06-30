@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "it"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/185595/it"
+version: "2021-07-01"
+source: "https://www.lexfind.ch/tolv/207358/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9298"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.100
 
 Legge d'introduzione al Codice civile svizzero1) * (LICC)
-del 12 giugno 1994 (stato 1 aprile 2019)
+del 12 giugno 1994 (stato 1 luglio 2021)
 
 accettata dal Popolo il 12 giugno 19942)
 
@@ -695,6 +695,11 @@ Art. 50b
 3. Esecuzione sostitutiva
 1
 L'autorità di protezione dei minori e degli adulti può accollare i costi dell'esecuzione sostitutiva ai curatori che colpevolmente non adempiono ai loro doveri.
+Art. 50c *
+4. Contributi
+1
+Il Cantone si fa carico dei contributi per le assicurazioni sociali di curatori privati
+per le curatele da essi assunte.
 Art. 51
 
 IV. Ricovero a scopo di assistenza
@@ -728,6 +733,10 @@ Art. 52
 Per il trasferimento in un altro istituto è necessaria una nuova decisione di ricovero.
 2
 La competenza si conforma a quella per la dimissione.
+
+14
+
+210.100
 Art. 53
 3. Dimissione
 1
@@ -736,9 +745,6 @@ adulti gli ha delegato la competenza relativa alla dimissione.
 2
 Se la competenza per la dimissione spetta all'autorità di protezione dei minori e degli adulti, l'istituto deve presentare una proposta motivata appena le condizioni per il
 ricovero non sono più adempite.
-14
-
-210.100
 Art. 54
 
 4. Assistenza e cure successive al ricovero
@@ -777,7 +783,12 @@ a) Ordine
 L'autorità di protezione dei minori e degli adulti può ordinare misure ambulatoriali
 che appaiano adeguate a impedire un ricovero a scopo di assistenza o a evitare una
 ricaduta.
+
+15
+
+210.100
 2
+
 Essa può imporre all'interessato segnatamente:
 a)
 di ricorrere regolarmente a una consulenza o a un accompagnamento professionali e di attenersi alle disposizioni a ciò associate;
@@ -792,10 +803,6 @@ di osservare ulteriori istruzioni sul comportamento.
 3
 Le misure ambulatoriali possono fare parte dell'assistenza e delle cure successive al
 ricovero.
-
-15
-
-210.100
 Art. 55a
 b) Vigilanza e revoca
 1
@@ -829,6 +836,10 @@ se l'autorità viene adita nei casi stabiliti dal Codice civile.
 3
 L'apertura di un procedimento va comunicata all'interessato e ai suoi rappresentanti
 legali.
+
+16
+
+210.100
 Art. 58
 
 3. Direzione del procedimento e istruzione
@@ -847,10 +858,6 @@ c)
 concessione del gratuito patrocinio;
 d)
 emanazione di decisioni di stralcio e di non entrata nel merito.
-
-16
-
-210.100
 Art. 58a
 b) Audizione
 1
@@ -889,8 +896,13 @@ Rientrano nella competenza individuale del responsabile o del suo supplente:
 a)
 l'ordine o la revoca dell'effetto sospensivo nella procedura di impugnazione
 (art. 450c e art. 450e);
+17
+
+210.100
 b)
+
 l'emanazione di decisioni d'esecuzione (art. 450g).
+
 Art. 59b
 c) Competenza individuale nella protezione dei minori
 1
@@ -903,35 +915,29 @@ b)
 nuovo disciplinamento dell'autorità parentale in caso di accordo tra i genitori o
 di decesso di un genitore, nonché approvazione di contratti di mantenimento
 (art. 134 cpv. 3, art. 287);
-
-17
-
-210.100
 c)
-d)
-e)
-f)
-g)
-h)
-i)
-j)
-k)
-
 nuovo disciplinamento delle relazioni personali in caso di accordo tra i genitori, senza modifica dell'autorità parentale o del contributo di mantenimento
 (art. 134 cpv. 4);
+d)
 presentazione di un'istanza che ordini una rappresentanza del figlio in procedure di divorzio o di separazione (art. 146 cpv. 2 n. 2, art. 299 cpv. 2 lett. b
 CPC);
+e)
 consenso all'adozione di un minore sotto tutela (art. 265 cpv. 3);
+f)
 trasferimento dell'autorità parentale da un genitore all'altro a richiesta congiunta dei genitori (art. 298 cpv. 3);
+g)
 trasferimento dell'autorità parentale congiunta a richiesta congiunta
 (art. 298a cpv. 1);
+h)
 nomina di un curatore per l'accertamento della paternità e per disciplinare il
 mantenimento (art. 309, art. 308 cpv. 2);
+i)
 ordine di compilazione di un inventario e di consegna periodica di conti e rap porti sulla sostanza del figlio (art. 318 cpv. 3, art. 322 cpv. 2);
+j)
 autorizzazione di prelevamenti sulla sostanza del figlio (art. 320 cpv. 2);
+k)
 ordine di istituire una curatela di rappresentanza per salvaguardare i diritti
 successori dell'infante concepito (art. 544 cpv. 1bis).
-
 Art. 59c
 d) Competenza individuale nella protezione degli adulti
 1
@@ -951,9 +957,14 @@ determinazione del potere di rappresentare in caso di misure mediche
 (art. 381, art. 382 cpv. 3);
 e)
 compilazione di un inventario, nonché ordine di compilare un inventario pubblico (art. 405 cpv. 2 e 3);
+18
+
+210.100
 f)
+
 avvio e trasferimento della misura in corso all'autorità di protezione dei minori
 e degli adulti del nuovo domicilio (art. 442, 444).
+
 Art. 60
 5. Autorità giudiziaria di reclamo
 1
@@ -964,9 +975,6 @@ cantonale.
 3
 Non trovano applicazione le disposizioni sulla sospensione del termine, nonché su
 nuovi fatti e mezzi di prova.
-18
-
-210.100
 Art. 61
 
 VI. Disposizioni comuni
@@ -1001,7 +1009,11 @@ chi detiene l'autorità parentale o del genitore tenuto al mantenimento.
 In presenza di circostanze particolari, si può rinunciare a riscuotere spese procedurali, se la procedura non è stata avviata in modo temerario o sconsiderato.
 4
 In procedimenti dinanzi all'autorità di protezione dei minori e degli adulti non vengono di norma concesse ripetibili.
+19
+
+210.100
 5
+
 Per il resto, la riscossione di spese procedurali si conforma alla legislazione
 sull'amministrazione della giustizia civile.
 Art. 63a
@@ -1011,10 +1023,6 @@ I costi delle misure sono a carico dell'interessato o di chi detiene l'autorità
 2
 In via subordinata sono a carico dell'ente pubblico competente per l'assistenza di
 diritto pubblico. Sono applicabili le disposizioni corrispondenti.
-
-19
-
-210.100
 Art. 63b *
 Spese in relazione a misure mediche
 1
@@ -1057,14 +1065,15 @@ b)
 la direzione degli uffici dei curatori professionali;
 c)
 il ricovero a scopo di assistenza;
-d)
-le spese della procedura e delle misure, segnatamente le tasse, nonché il compenso e il rimborso spese per i curatori;
-e)
-il compenso per i membri a titolo accessorio dell'autorità.
-
 20
 
 210.100
+d)
+e)
+
+le spese della procedura e delle misure, segnatamente le tasse, nonché il compenso e il rimborso spese per i curatori;
+il compenso per i membri a titolo accessorio dell'autorità.
+
 2.3. DEL DIRITTO SUCCESSORIO
 2.3.1. Diritto successorio legale e disposizioni testamentarie
 Art. 67
@@ -1108,12 +1117,13 @@ I comuni devono adottare le misure necessarie per la custodia sicura di testamen
 contratti successori. *
 2
 Va tenuto un registro speciale delle entrate e delle uscite.
-3
-I testamenti e i contratti successori devono essere registrati nonché custoditi in busta chiusa in un luogo sicuro e inaccessibile ai non autorizzati.
 
 21
 
 210.100
+3
+
+I testamenti e i contratti successori devono essere registrati nonché custoditi in busta chiusa in un luogo sicuro e inaccessibile ai non autorizzati.
 Art. 71
 3. Consegna
 1
@@ -1157,14 +1167,16 @@ circostanza;
 se gli eredi chiedono l'inventario pubblico;
 4.
 se un erede chiede esplicitamente l'apposizione dei sigilli all'eredità.
+
+22
+
+210.100
 2
+
 Nei casi elencati nel capoverso 1 cifre 1 e 2 del presente articolo gli eredi, i coinquilini del testatore e la sovrastanza del suo comune di domicilio sono tenuti a darne
 immediato avviso al giudice unico presso il tribunale regionale. *
 3
 L'apposizione dei sigilli viene eseguita dal giudice unico presso il del tribunale re gionale o da un altro dipendente del tribunale regionale. *
-22
-
-210.100
 Art. 75
 2. Inventario assicurativo
 1
@@ -1207,17 +1219,16 @@ Le cose mobili la cui custodia comporta spese eccessive o notevoli svantaggi, po
 il massimo possibile.
 3
 I fondi possono essere alienati soltanto con il consenso di tutti gli eredi.
+
+23
+
+210.100
 Art. 79
 4. Continuazione dell'azienda
 1
 L'amministratore dell'eredità deve provvedere affinché l’azienda del testatore venga continuata nell'interesse degli eredi e dei creditori, se l'interruzione dell'esercizio
 dell'azienda potrebbe danneggiare l'eredità.
-
-23
-
-210.100
 2
-
 Se il giudice unico presso il tribunale regionale autorizza la continuazione
 dell'azienda del testatore da parte di un coerede, egli prenderà pure una decisione su
 eventuali istanze di garanzia dei coeredi. *
@@ -1253,13 +1264,6 @@ del giudice unico presso il tribunale regionale. *
 2
 L'amministratore dell'eredità è tenuto a comunicare al giudice unico presso il tribunale regionale la conclusione della sua attività. *
 
-2.3.3. Divisione dell'eredità
-Art. 84
-I. Valore di attribuzione dei fondi
-1
-Se gli eredi non riescono a trovare un'intesa sul valore di attribuzione dei fondi ai
-sensi dell'articolo 618, il giudice unico presso il tribunale regionale è competente per
-la nomina dei periti; di regola egli incarica la commissione ufficiale di stima. *
 1)
 
 24
@@ -1267,10 +1271,15 @@ la nomina dei periti; di regola egli incarica la commissione ufficiale di stima.
 CSC 219.300
 
 210.100
+2.3.3. Divisione dell'eredità
+Art. 84
+I. Valore di attribuzione dei fondi
+1
+Se gli eredi non riescono a trovare un'intesa sul valore di attribuzione dei fondi ai
+sensi dell'articolo 618, il giudice unico presso il tribunale regionale è competente per
+la nomina dei periti; di regola egli incarica la commissione ufficiale di stima. *
 2
-
 L'impugnazione si conforma al Codice di procedura civile. *
-
 Art. 85
 II. Azione di divisione dell'eredità
 1
@@ -1310,14 +1319,6 @@ Sono accessori di un immobile tenore uso locale, ai sensi dell'articolo 644, fin
 quando non sia provato uso contrario, specialmente:
 1.
 le chiavi appartenenti all'edificio;
-2.
-le controfinestre;
-3.
-gli impianti mobili per bagni e lavatoi, forni e focolari, in quanto non siano
-presenti i relativi impianti, connessi con l'edificio in modo fisso e richiesti dalla consuetudine locale per l'uso delle abitazioni;
-4.
-piedestalli per botti, scansie e simili, come pure estintori.
-
 1)
 
 RS 210
@@ -1325,6 +1326,15 @@ RS 210
 25
 
 210.100
+2.
+3.
+4.
+
+le controfinestre;
+gli impianti mobili per bagni e lavatoi, forni e focolari, in quanto non siano
+presenti i relativi impianti, connessi con l'edificio in modo fisso e richiesti dalla consuetudine locale per l'uso delle abitazioni;
+piedestalli per botti, scansie e simili, come pure estintori.
+
 2.4.2. Divieto di frazionamento
 Art. 88
 Dimensione della parcella
@@ -1368,10 +1378,6 @@ Art. 94 *
 
 …
 
-Art. 95 *
-
-…
-
 1)
 
 26
@@ -1379,6 +1385,10 @@ Art. 95 *
 Ora Dipartimento dell'economia pubblica e socialità
 
 210.100
+Art. 95 *
+
+…
+
 Art. 96
 
 VIII. Piante
@@ -1428,7 +1438,6 @@ sullo stesso mediante il pagamento di un importo il quale, di regola, sarà ugua
 metà delle spese di costruzione; quest'importo potrà essere adeguatamente ridotto,
 qualora il muro venga usato in misura minore. Il muro diventa così comproprietà dei
 due vicini.
-
 27
 
 210.100
@@ -2916,6 +2925,7 @@ Decisione
 02.09.2016
 25.10.2018
 25.10.2018
+18.02.2021
 
 48
 
@@ -2961,6 +2971,7 @@ Entrata in vigore
 01.01.2018
 01.04.2019
 01.04.2019
+01.07.2021
 
 Elemento
 Art. 147d
@@ -3004,6 +3015,7 @@ Art. 153a cpv. 1
 Art. 63b
 Art. 131 cpv. 1, 2.
 Art. 131 cpv. 1, 3.
+Art. 50c
 
 Cambiamento
 introduzione
@@ -3047,6 +3059,7 @@ modifica
 introduzione
 modifica
 introduzione
+introduzione
 
 Rimando AGS
 2015-005
@@ -3086,6 +3099,7 @@ Rimando AGS
 2017-023
 2019-001
 2019-001
+2021-021
 
 210.100
 
@@ -3393,6 +3407,7 @@ Art. 38 cpv. 1, b)
 Art. 38 cpv. 1, c)
 Art. 38 cpv. 1, d)
 Art. 38 cpv. 1, e)
+Art. 50c
 Art. 51 cpv. 1, b)
 Art. 63b
 Art. 69
@@ -3447,7 +3462,6 @@ Art. 128 cpv. 5
 Art. 130 cpv. 2
 Art. 131 cpv. 1, 2.
 Art. 131 cpv. 1, 2.
-Art. 131 cpv. 1, 3.
 
 50
 
@@ -3463,6 +3477,7 @@ Decisione
 13.01.2015
 13.01.2015
 13.01.2015
+18.02.2021
 13.01.2015
 02.09.2016
 16.06.2010
@@ -3517,7 +3532,6 @@ Decisione
 10.03.1996
 06.12.2004
 25.10.2018
-25.10.2018
 
 Entrata in vigore
 01.07.2007
@@ -3531,6 +3545,7 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2016
+01.07.2021
 01.01.2016
 01.01.2018
 01.01.2011
@@ -3585,7 +3600,6 @@ Entrata in vigore
 01.01.1997
 01.11.2005
 01.04.2019
-01.04.2019
 
 Cambiamento
 modifica titolo
@@ -3599,6 +3613,7 @@ modifica
 modifica
 modifica
 modifica
+introduzione
 modifica
 introduzione
 revisione totale
@@ -3653,7 +3668,6 @@ modifica
 modifica
 modifica
 modifica
-introduzione
 
 Rimando AGS
 2010, 2483
@@ -3664,6 +3678,7 @@ Rimando AGS
 2015-005
 2015-005
 2015-005
+2021-021
 2015-005
 2017-023
 2010, 2483
@@ -3699,10 +3714,10 @@ Rimando AGS
 2010, 2483
 2006, 3311
 2019-001
-2019-001
 
 210.100
 Elemento
+Art. 131 cpv. 1, 3.
 Art. 131 cpv. 2, 1.
 Art. 131 cpv. 2, 2.
 Art. 132 cpv. 1
@@ -3746,6 +3761,7 @@ Art. 160a
 Art. 163
 
 Decisione
+25.10.2018
 26.11.2000
 06.12.2004
 15.06.2010
@@ -3789,6 +3805,7 @@ Decisione
 07.12.2011
 
 Entrata in vigore
+01.04.2019
 01.01.2001
 01.11.2005
 01.01.2011
@@ -3832,6 +3849,7 @@ Entrata in vigore
 01.01.2013
 
 Cambiamento
+introduzione
 modifica
 modifica
 modifica
@@ -3875,6 +3893,7 @@ introduzione
 revisione totale
 
 Rimando AGS
+2019-001
 2010, 2483
 2010, 2483
 2016-001
